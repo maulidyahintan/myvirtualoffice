@@ -8,7 +8,7 @@ export const IdeaSchema = z.object({
   series: z.string().describe('series id from kantor.config.json'),
   age: z.enum(AGE_GROUPS),
   moralMessage: z.string(),
-  format: z.enum(FORMATS).describe("'standard' = 16:9 video 3–5 minutes, 'short' = vertical YouTube Shorts < 60 seconds"),
+  format: z.enum(FORMATS).describe("'standard' = 16:9 video 5–8 minutes, 'short' = vertical YouTube Shorts < 60 seconds"),
   reason: z.string().describe('reason based on research data'),
   references: z.array(z.string()),
 });
@@ -63,10 +63,36 @@ export const SceneSchema = z.object({
   prayer: z.object({ arabic: z.string(), latin: z.string(), meaning: z.string() }).optional(),
   props: z.array(z.enum(SCENE_PROPS)).max(3).optional().describe('supporting props around characters'),
   actions: z
-    .array(z.object({ character: z.enum(CHARACTERS), action: z.enum(ACTIONS), heldItem: z.enum(HELD_ITEMS).optional() }))
-    .max(3)
+    .array(
+      z.object({
+        character: z.enum(CHARACTERS),
+        action: z.enum(ACTIONS),
+        heldItem: z.enum(HELD_ITEMS).optional(),
+        at: z.string().optional().describe('words of the narration where this action starts; omit = whole scene'),
+      }),
+    )
+    .max(6)
     .optional()
-    .describe('what characters are doing in this scene'),
+    .describe('what characters are doing in this scene; several per character when things happen in order'),
+  lightningAt: z.array(z.string()).max(4).optional().describe('words of the narration where lightning flashes (storm backgrounds)'),
+  cutaways: z
+    .array(z.object({ background: z.enum(BACKGROUNDS), at: z.string(), until: z.string().optional() }))
+    .max(4)
+    .optional()
+    .describe('another place shown full screen without characters, from words `at` until words `until` (stories of prophets: places & symbols only)'),
+  requestedAction: z
+    .object({
+      name: z.string().describe('new action id in kebab-case English, e.g. tearing-book'),
+      character: z.enum(CHARACTERS),
+      description: z.string().describe('what the movement looks like, in Indonesian'),
+    })
+    .optional()
+    .describe('only when the story needs a movement that no action covers; use the closest action meanwhile'),
+  moods: z
+    .array(z.object({ character: z.enum(CHARACTERS), expression: z.enum(EXPRESSIONS), at: z.string().optional() }))
+    .max(6)
+    .optional()
+    .describe('a character whose expression differs from the scene expression, optionally from words of the narration on'),
 });
 
 export const DirectorSchema = z.object({ scenes: z.array(SceneSchema) });

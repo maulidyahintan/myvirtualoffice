@@ -89,6 +89,25 @@ const GulunganBenang: React.FC<{ f: number }> = ({ f }) => {
   );
 };
 
+/** Bola kecil yang didorong-dorong Mochi dengan kaki depan. */
+const BolaMochi: React.FC<{ f: number }> = ({ f }) => {
+  const geser = Math.sin(f / 20) * 18;
+  return (
+    <g transform={`translate(${2 + geser} 362) rotate(${geser * 10}) scale(1.45)`}>
+      <circle r={22} fill="#5FA8E8" stroke="#3E7FBF" strokeWidth={2.5} />
+      <path d="M-22 0 Q0 -12 22 0" stroke="#FFE07A" strokeWidth={7} fill="none" />
+      <path d="M-20 9 Q0 -3 20 9" stroke="#F28C8C" strokeWidth={5} fill="none" opacity={0.9} />
+      <circle cx={-8} cy={-10} r={4} fill="#fff" opacity={0.6} />
+    </g>
+  );
+};
+
+/** Little pink tongue flicking out of the mouth (licking a cheek). */
+const LickingTongue: React.FC<{ f: number }> = ({ f }) => {
+  const out = Math.max(0, Math.sin(f / 3.5));
+  return <ellipse cx={124} cy={264 + out * 6} rx={7} ry={3 + out * 7} fill="#F28C9A" stroke="#C0605A" strokeWidth={1.5} />;
+};
+
 export const Mochi: React.FC<RigProps> = (r) => {
   const warna = useWarnaMochi();
   const { f, expression, tutup } = r;
@@ -111,7 +130,7 @@ export const Mochi: React.FC<RigProps> = (r) => {
 
   return (
     <g transform={`translate(0 ${lompat})`}>
-      {main ? <GulunganBenang f={f} /> : null}
+      {main ? r.heldItem === 'ball' ? <BolaMochi f={f} /> : <GulunganBenang f={f} /> : null}
       <path d={jalurEkor(f, kaget || senang)} stroke={warna.mochiBelang} strokeWidth={kaget ? 30 : 24} fill="none" strokeLinecap="round" strokeLinejoin="round" />
       <path d={jalurEkor(f, kaget || senang)} stroke={warna.mochi} strokeWidth={kaget ? 24 : 18} fill="none" strokeLinecap="round" strokeLinejoin="round" />
       <g transform={`translate(120 380) scale(${mengembang} ${napas * mengembang}) translate(-120 -380)`}>
@@ -174,6 +193,7 @@ export const Mochi: React.FC<RigProps> = (r) => {
           <path d="M120 257 q-7 10 -14 4 M120 257 q7 10 14 4" stroke={g} strokeWidth={3} fill="none" strokeLinecap="round" />
         )}
         <path d="M70 252 L38 245 M70 261 L40 265 M170 252 L202 245 M170 261 L200 265" stroke={g} strokeWidth={2.5} strokeLinecap="round" />
+        {r.action === 'licking' ? <LickingTongue f={f} /> : null}
       </g>
     </g>
   );

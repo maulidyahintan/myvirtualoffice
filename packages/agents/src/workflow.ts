@@ -9,12 +9,33 @@ import {
   isoToLocal,
   latestFile,
   listEpisodes,
+  weekPlan,
+  DAY_CONTENT_LABEL,
+  publishPlan,
+  DAY_NAMES,
+  compilationChapters,
+  withChapters,
+  AI_VOICES,
+  childFriendlyTempo,
+  voiceFilter,
+  needsPlaylist,
+  facebookConnection,
+  needsFacebookPost,
+  actionSlug,
+  getActionRequest,
+  mergeActionRequest,
+  saveActionRequest,
+  notify,
+  episodeTitle,
+  canPerform,
   loadConfig,
   allowedBackgrounds,
   visualStyle,
   needsHumanVoice,
   mixesArabicAndIndonesian,
+  fillPrayerCards,
   setAiVoiceProgress,
+  setSceneRevisionProgress,
   ensureDir,
   type Background,
   paths,
@@ -28,10 +49,11 @@ import {
   type Episode,
   SCRIPT_WORD_LIMIT,
   scriptWordCount,
+  type Speaker,
 } from '@kantor/shared';
 import { fetchSurah, BASMALAH } from './quran.ts';
 import { runAgent } from './run-agent.ts';
-import { AiVoiceUnavailable, speak } from './tts.ts';
+import { AiVoiceUnavailable, speak, wavSeconds } from './tts.ts';
 import { IllustrationUnavailable, drawPicture, illustrationReady } from './illustrate.ts';
 import {
   IllustratorSchema,
@@ -47,8 +69,10 @@ import {
   DirectorSchema,
 } from './schemas.ts';
 import { kantorTools, TOOL_LAPORAN, TOOL_RISET } from './youtube/tools.ts';
-import { renderEpisode, renderScenePreview } from './render.ts';
+import { renderEpisode, renderScenePreview, ffmpeg, durasiAudio, renderCompilationVideo, renderThumbnail } from './render.ts';
 import { makePrivate, uploadEpisode } from './youtube/upload.ts';
+import { deleteFacebookVideo, postToFacebook } from './facebook.ts';
+import { collectMetrics } from './metrics.ts';
 import { removeFromPlaylist, addToPlaylist } from './youtube/playlist.ts';
 
 const log = (id: string | undefined, by: string) => (message: string) => {
@@ -67,7 +91,7 @@ function formatInfo(ep: Episode): string {
   const { min, max } = SCRIPT_WORD_LIMIT[ep.idea.format ?? 'standard'];
   return (ep.idea.format ?? 'standard') === 'short'
     ? `FORMAT: YouTube Shorts (video vertikal 9:16, total < 60 detik, naskah ${min}–${max} kata). Ikuti aturan bagian "Format Shorts" di peranmu.`
-    : `FORMAT: Video biasa (16:9, MAKSIMAL 5 menit, naskah ${min}–${max} kata). Langsung ke inti cerita, tidak bertele-tele.`;
+    : `FORMAT: Video biasa (16:9, 5–8 menit, naskah ${min}–${max} kata). Cerita utuh dan hidup, tapi tidak bertele-tele.`;
 }
 
 function seriesList() {
@@ -133,9 +157,14 @@ export async function writeScript(id: string) {
       e.script = script;
     });
 
-    // too long → back to the writer to tighten it before spending a review on it
+    // too long or too short → back to the writer before spending a review on it
     const limit = SCRIPT_WORD_LIMIT[ep.idea.format ?? 'standard'];
     const words = scriptWordCount(script);
+    if (words < limit.min && round < cfg.maxAutoRevisions && !ep.previousRecordings?.length) {
+      log(id, 'penulis')(`Naskah ${words} kata, kurang dari ${limit.min} kata — dikembangkan`);
+      feedback = `Naskah terlalu pendek: ${words} kata, minimal ${limit.min} kata (target ${limit.min}–${limit.max}). Kembangkan ceritanya, bukan diulang-ulang: tambah satu kejadian kecil yang memajukan konflik, dialog Mamas ↔ Ibu yang hidup, momen lucu Mochi, dan contoh penerapan pelajaran dalam keseharian. Pesan moral tetap satu dan jelas.`;
+      continue;
+    }
     // a revision of an already-recorded script must not be condensed: that would change narration that is reused
     if (words > limit.max && round < cfg.maxAutoRevisions && !ep.previousRecordings?.length) {
       log(id, 'penulis')(`Naskah ${words} kata, melebihi batas ${limit.max} kata — dipadatkan`);
@@ -274,9 +303,27 @@ async function directMemorization(ep: Episode) {
 
 // ---------------------------------------------------------------- METADATA
 /** Metadata YouTube dari Channel Manager, sesuai format episode (Shorts / video biasa). */
-async function requestMetadata(ep: Episode) {
+/** One line per video in a compilation, with what it is about, for the metadata writer. */
+function compilationContents(ep: Episode): string {
+  return (ep.compilation?.items ?? [])
+    .map((x, i) => {
+      let about = '';
+      try {
+        const src = getEpisode(x.id);
+        about = src.memorization ? `hafalan Surat ${src.memorization.surahName}` : (src.script?.summary ?? src.idea.moralMessage);
+      } catch {
+        // source removed after the compilation was made: the title is enough
+      }
+      return `${i + 1}. ${x.title}${about ? ` — ${about.slice(0, 200)}` : ''}`;
+    })
+    .join('\n');
+}
+
+async function requestMetadata(ep: Episode, arahan?: string) {
   const format = ep.idea.format ?? 'standard';
-  const isi = ep.memorization
+  const isi = ep.compilation
+    ? `JENIS: kompilasi, beberapa video channel digabung jadi satu video panjang (untuk diputar lama/berulang oleh orang tua).\nJudul kompilasi dari pemilik channel: ${ep.idea.title}\nIsi, urut:\n${compilationContents(ep)}\n\nJudul harus jelas menyebut ini kumpulan (misal "Kumpulan ..."/"... untuk Anak"), deskripsi menyebut isi videonya. Daftar isi dengan waktu ditambahkan otomatis, jangan menulisnya.`
+    : ep.memorization
     ? `JENIS: video hafalan surat.\nSurat ${ep.memorization.surahName} (${ep.memorization.surahMeaning}), ${ep.memorization.verses.filter((a) => a.number > 0).length} ayat, tiap ayat diulang ${ep.idea.memorization?.repetitions ?? 1}x.`
     : `Seri: ${ep.idea.series}\n\nNaskah:\n${JSON.stringify(ep.script, null, 2)}`;
   const metadata = await runAgent({
@@ -284,21 +331,43 @@ async function requestMetadata(ep: Episode) {
     schema: MetadataSchema,
     maxTurns: 4,
     onProgress: log(ep.id, 'channel-manager'),
-    prompt: `${formatInfo(ep)}\nNama channel: ${loadConfig().channelName}\nUsia: ${ep.idea.age}\n${isi}\n\nBuat metadata YouTube untuk ${format === 'short' ? 'Shorts' : 'video biasa'} ini, sesuai aturan format ${format === 'short' ? 'Shorts' : 'video biasa'} di peranmu.`,
+    prompt: [
+      `${formatInfo(ep)}\nNama channel: ${loadConfig().channelName}\nUsia: ${ep.idea.age}\n${isi}`,
+      ep.metadata ? `Metadata sekarang:\n${JSON.stringify(ep.metadata, null, 1)}` : '',
+      arahan
+        ? `Arahan pemilik channel untuk judul & SEO (WAJIB diikuti, tapi tetap tepat sasaran: kata kunci yang benar-benar dicari orang tua di depan, jujur sesuai isi video, tanpa clickbait; dalil ditulis dengan nama surat & nomor ayat yang benar):\n${arahan}`
+        : '',
+      `Buat metadata YouTube untuk ${format === 'short' ? 'Shorts' : 'video biasa'} ini, sesuai aturan format ${format === 'short' ? 'Shorts' : 'video biasa'} di peranmu.`,
+    ]
+      .filter(Boolean)
+      .join('\n\n'),
   });
   return normalizeMetadata(metadata, format);
 }
 
-/** Regenerate metadata (title, description, tags) according to episode format, e.g. for twin format version. */
-export async function regenerateMetadata(id: string) {
+/**
+ * Regenerate metadata (title, description, tags) according to episode format, e.g. for twin format version,
+ * optionally following the owner's direction. A rendered video's thumbnail follows the new thumbnail text.
+ */
+export async function regenerateMetadata(id: string, arahan?: string) {
   const ep = getEpisode(id);
-  if (!ep.script && !ep.memorization) throw new Error('Episode belum punya naskah');
-  log(id, 'channel-manager')(`Menyusun metadata ${ep.idea.format === 'short' ? 'Shorts' : 'video biasa'}`);
-  const metadata = await requestMetadata(ep);
+  if (!ep.script && !ep.memorization && !ep.compilation) throw new Error('Episode belum punya naskah');
+  log(id, 'channel-manager')(`Menyusun metadata ${ep.idea.format === 'short' ? 'Shorts' : 'video biasa'}${arahan ? ` sesuai arahan: ${arahan.slice(0, 80)}` : ''}`);
+  const metadata = await requestMetadata(ep, arahan);
+  // compilation: keep the chapter list of the rendered video in the description
+  if (ep.compilation) metadata.description = withChapters(metadata.description, compilationChapters(ep));
   updateEpisode(id, (e) => {
     e.metadata = metadata;
   });
   log(id, 'channel-manager')(`Metadata baru: "${metadata.title}"`);
+  // Shorts have no custom thumbnail; a rendered regular video gets its cover redrawn with the new text
+  const updated = getEpisode(id);
+  if (updated.render?.thumbnail && updated.idea.format !== 'short') {
+    const thumbnail = await renderThumbnail(updated, log(id, 'video-creator'));
+    updateEpisode(id, (e) => {
+      if (e.render) e.render = { ...e.render, thumbnail, time: new Date().toISOString() };
+    });
+  }
 }
 
 // ---------------------------------------------------------------- SUTRADARA + METADATA
@@ -331,6 +400,7 @@ export async function direct(id: string) {
   ]);
 
   const scenes = alignWithScript(ep, direction.scenes);
+  recordActionRequests(id, scenes.map((scene, index) => ({ scene, index })));
   const reuse = reuseRecordings(ep, scenes);
   updateEpisode(id, (e) => {
     e.scenes = scenes;
@@ -406,10 +476,12 @@ export async function reviseDirection(id: string) {
       'Susun ulang adegannya.',
     ].join('\n\n'),
   });
+  const revised = alignWithScript(ep, direction.scenes);
   updateEpisode(id, (e) => {
-    e.scenes = alignWithScript(ep, direction.scenes);
+    e.scenes = revised;
     e.directionFeedback = undefined;
   });
+  recordActionRequests(id, revised.map((scene, index) => ({ scene, index })));
   const hasAudio = Boolean(ep.audioFile) || Boolean(ep.audioParts?.length) || Boolean(ep.audioPerScene?.some(Boolean));
   if (hasAudio) return render(id);
   setStatus(id, 'needs_audio', 'orchestrator', 'Adegan direvisi; siap direkam');
@@ -419,17 +491,34 @@ export async function reviseDirection(id: string) {
 function alignWithScript(ep: Episode, scenes: Scene[]): Scene[] {
   // Safety: narration must match script exactly (because it's already/will be recorded)
   const pick = backgroundPicker();
-  return ep.script!.scenes.map((n, i) => normalizeScene(n, scenes[i] ?? scenes.at(-1)!, pick));
+  const aligned = ep.script!.scenes.map((n, i) => normalizeScene(n, scenes[i] ?? scenes.at(-1)!, pick));
+  // a scene that recites a prayer aloud but got no prayer card: show the Arabic from the script's evidence
+  const filled = fillPrayerCards(aligned, ep.script!.evidences);
+  if (filled.length) log(ep.id, 'sutradara')(`Kartu doa (teks Arab) dipasang otomatis di adegan ${filled.map((i) => i + 1).join(', ')}`);
+  return aligned;
+}
+
+/**
+ * Movements the Director asked to be built because no action covers them: each becomes (or joins) an action
+ * request the owner can have built from the "Aksi Baru" page.
+ */
+function recordActionRequests(episodeId: string, scenes: { scene: Scene; index: number }[]) {
+  const now = new Date().toISOString();
+  for (const { scene, index } of scenes) {
+    const wanted = scene.requestedAction;
+    const name = wanted ? actionSlug(wanted.name) : undefined;
+    if (!wanted || !name || !scene.characters.includes(wanted.character)) continue;
+    saveActionRequest(mergeActionRequest(getActionRequest(name), { ...wanted, name }, { episodeId, scene: index + 1 }, now));
+    log(episodeId, 'sutradara')(`Adegan ${index + 1} butuh aksi baru "${name}" (${wanted.description}); bisa dibuatkan di halaman Aksi Baru`);
+  }
 }
 
 /** One Director scene made safe: narration, speaker & type copied verbatim, sensible actions, allowed background. */
 function normalizeScene(n: Pick<Scene, 'type' | 'speaker' | 'narration'>, s: Scene, pick: (bg: Background) => Background): Scene {
   const characters = s.characters.slice();
   if (n.speaker !== 'narrator' && !characters.includes(n.speaker)) characters.push(n.speaker);
-  // actions only for characters present, and sensible (Mochi: sleep/play; Mamas/Mother: anything except sleep)
-  const actions = s.actions?.filter(
-    (x) => characters.includes(x.character) && (x.character === 'mochi' ? x.action === 'sleeping' || x.action === 'playing' : x.action !== 'sleeping'),
-  );
+  // actions only for characters present, and only ones that character can do
+  const actions = s.actions?.filter((x) => characters.includes(x.character) && canPerform(x.character, x.action));
   return {
     ...s,
     background: pick(s.background),
@@ -469,6 +558,28 @@ export async function fillAiVoices(id: string, sceneNo?: number) {
 }
 
 /** With a scene number (1-based) only that scene is filled; without, every empty scene. */
+/**
+ * Shape a generated AI voice into the character, so render can leave AI voices untouched: raise the pitch
+ * when the speaker asks for it (a child from a male voice), and slow it down when it speaks faster than
+ * young children can follow.
+ */
+async function withAiVoiceEffects(audio: Buffer, text: string, speaker: Speaker, dir: string): Promise<Buffer> {
+  const filter = voiceFilter({ pitch: AI_VOICES[speaker].pitch ?? 0, tempo: childFriendlyTempo(text, wavSeconds(audio)) });
+  if (!filter) return audio;
+  const tag = `ai-pitch-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 6)}`;
+  const input = path.join(dir, `${tag}-in.wav`);
+  const output = path.join(dir, `${tag}-out.wav`);
+  fs.writeFileSync(input, audio);
+  try {
+    const out = await ffmpeg(['-hide_banner', '-loglevel', 'error', '-y', '-i', input, '-af', filter, output]);
+    if (!fs.existsSync(output)) throw new Error(`Efek suara AI gagal dipasang: ${out.slice(0, 200)}`);
+    return fs.readFileSync(output);
+  } finally {
+    fs.rmSync(input, { force: true });
+    fs.rmSync(output, { force: true });
+  }
+}
+
 async function fillAiVoicesNow(id: string, sceneNo?: number) {
   const ep = getEpisode(id);
   const say = log(id, 'pengisi-suara');
@@ -505,7 +616,7 @@ async function fillAiVoicesNow(id: string, sceneNo?: number) {
     setAiVoiceProgress(id, i);
     let audio: Buffer;
     try {
-      audio = await speak(scenes[i].narration, scenes[i].speaker);
+      audio = await withAiVoiceEffects(await speak(scenes[i].narration, scenes[i].speaker), scenes[i].narration, scenes[i].speaker, dir);
     } catch (e) {
       if (!(e instanceof AiVoiceUnavailable)) throw e;
       stopped = e.message;
@@ -544,7 +655,16 @@ async function fillAiVoicesNow(id: string, sceneNo?: number) {
  * Fix one scene (1-based) from the owner's note, narration unchanged: an AI-illustration scene gets a new
  * picture, any other scene is redone by the Director. Then only that scene is rendered as a preview.
  */
+/** Fix one scene at the owner's request; the episode page shows it as in progress until this ends. */
 export async function reviseScene(id: string, sceneNo: number, note: string) {
+  try {
+    await reviseSceneNow(id, sceneNo, note);
+  } finally {
+    setSceneRevisionProgress(id, null);
+  }
+}
+
+async function reviseSceneNow(id: string, sceneNo: number, note: string) {
   const ep = getEpisode(id);
   const i = sceneNo - 1;
   const scene = ep.scenes?.[i];
@@ -604,6 +724,7 @@ export async function reviseScene(id: string, sceneNo: number, note: string) {
       const before = e.scenes![i];
       e.scenes![i] = { ...normalizeScene(before, result.scene, backgroundPicker()), illustration: before.illustration };
     });
+    recordActionRequests(id, [{ scene: getEpisode(id).scenes![i], index: i }]);
   }
 
   const say = log(id, 'video-creator');
@@ -701,6 +822,7 @@ export async function illustrateEpisode(id: string, sceneNo?: number) {
 // ---------------------------------------------------------------- RENDER
 export async function render(id: string) {
   const ep = getEpisode(id);
+  if (ep.idea.type === 'compilation') return renderCompilation(id);
   // per-scene recordings are merged during the render, so they count as audio too
   const hasAudio = Boolean(ep.audioFile) || Boolean(ep.audioParts?.length) || Boolean(ep.audioPerScene?.some(Boolean));
   setStatus(id, 'rendering', 'video-creator', hasAudio ? 'Render dengan rekaman suara' : 'Render pratinjau tanpa suara');
@@ -724,6 +846,55 @@ export async function render(id: string) {
 }
 
 // ---------------------------------------------------------------- UPLOAD
+/**
+ * Compilation: join the chosen videos, then title/description (with chapter times) from the Channel Manager
+ * and a cover. The metadata falls back to a plain text when the agent is unavailable, so the video is
+ * never lost over it; it can be rewritten later from the episode page.
+ */
+async function renderCompilation(id: string) {
+  const ep = getEpisode(id);
+  const say = log(id, 'video-creator');
+  setStatus(id, 'rendering', 'video-creator', `Menggabungkan ${ep.compilation?.items.length ?? 0} video`);
+  const { video, items } = await renderCompilationVideo(ep, say);
+  const total = (await durasiAudio(path.join(paths.renders(), video))) || items.at(-1)!.start! + 60;
+  let joined = updateEpisode(id, (e) => {
+    e.compilation = { items };
+  });
+  say(`Video kompilasi jadi: ${Math.round(total / 60)} menit`);
+
+  if (!joined.metadata) {
+    let metadata;
+    try {
+      metadata = await requestMetadata(joined);
+    } catch (e) {
+      log(id, 'channel-manager')(`Metadata otomatis gagal (${(e as Error).message}); memakai judul kompilasi, bisa dibuat ulang nanti`);
+      metadata = normalizeMetadata({
+        title: joined.idea.title,
+        description: `${joined.idea.title}: kumpulan video ${loadConfig().channelName} untuk anak, bisa diputar berurutan.`,
+        tags: ['kumpulan video anak', 'cerita islami anak', 'kartun islami'],
+        thumbnailText: joined.idea.title.split(/\s+/).slice(0, 3).join(' '),
+      });
+    }
+    joined = updateEpisode(id, (e) => {
+      e.metadata = metadata;
+    });
+  }
+  joined = updateEpisode(id, (e) => {
+    e.metadata!.description = withChapters(e.metadata!.description, compilationChapters(e));
+  });
+
+  const thumbnail = await renderThumbnail(joined, say);
+  updateEpisode(id, (e) => {
+    e.render = {
+      video,
+      thumbnail,
+      time: new Date().toISOString(),
+      scenes: items.map((x, i) => ({ start: x.start!, duration: (items[i + 1]?.start ?? total) - x.start! })),
+    };
+  });
+  setStatus(id, 'needs_video_approval', 'video-creator', 'Kompilasi siap ditonton & disetujui');
+}
+
 export async function upload(id: string, publishTime?: string) {
   const ep = getEpisode(id);
   setStatus(id, 'uploading', 'channel-manager', 'Upload ke YouTube');
@@ -740,6 +911,45 @@ export async function upload(id: string, publishTime?: string) {
   );
   // new version uploaded → old uploads (before edit) are hidden
   await withdrawOldVideos(id);
+  // the same video on the Facebook Page, scheduled at the same time
+  if (facebookConnection() && publishTime) await sendToFacebook(id);
+}
+
+/**
+ * Post an uploaded episode to the connected Facebook Page at its YouTube publish time. Without an id: every
+ * scheduled episode not on Facebook yet. Failures are logged and never undo the YouTube upload.
+ */
+export async function sendToFacebook(id?: string) {
+  const daftar = id ? [getEpisode(id)] : listEpisodes().filter((e) => needsFacebookPost(e));
+  for (const ep of daftar) {
+    const catat = log(ep.id, 'channel-manager');
+    if (!ep.youtube?.publishTime) {
+      catat('Facebook dilewati: video YouTube-nya private (belum dijadwalkan tayang)');
+      continue;
+    }
+    try {
+      // an older version of this episode already on Facebook: remove it if it hasn't gone live yet
+      const old = ep.facebook;
+      if (old) {
+        if (old.publishTime && new Date(old.publishTime).getTime() > Date.now()) {
+          await deleteFacebookVideo(old.videoId).then(
+            () => catat('Postingan Facebook versi lama (belum tayang) dihapus'),
+            (e) => catat(`Postingan Facebook versi lama gagal dihapus: ${(e as Error).message}`),
+          );
+        } else catat(`Versi lama sudah tayang di Facebook (${old.url}); hapus manual kalau tidak diperlukan`);
+      }
+      catat(`Mengirim ke Page Facebook${ep.idea.format === 'short' ? ' (Reels, atau video biasa kalau lebih dari 90 detik)' : ' sebagai video'}`);
+      const post = await postToFacebook(ep, ep.youtube.publishTime);
+      updateEpisode(ep.id, (e) => {
+        e.facebook = post;
+      });
+      catat(post.publishTime ? `Terjadwal di Facebook ${post.publishTime}: ${post.url}` : `Tayang di Facebook: ${post.url}`);
+    } catch (e) {
+      catat(`Gagal mengirim ke Facebook: ${(e as Error).message}`);
+      notify({ title: `Gagal mengirim ke Facebook: ${episodeTitle(ep)}`, message: (e as Error).message, link: `/episode/${ep.id}` });
+    }
+  }
+  console.log(`✅ Facebook: ${daftar.length} video diproses`);
 }
 
 /**
@@ -747,7 +957,7 @@ export async function upload(id: string, publishTime?: string) {
  * sudah diupload tapi belum tercatat masuk playlist.
  */
 export async function addToPlaylists(id?: string) {
-  const daftar = id ? [getEpisode(id)] : listEpisodes().filter((e) => e.youtube && !e.youtube.playlist);
+  const daftar = id ? [getEpisode(id)] : listEpisodes().filter((e) => needsPlaylist(e));
   for (const ep of daftar) {
     if (!ep.youtube) {
       log(ep.id, 'channel-manager')('Belum diupload ke YouTube, belum bisa dimasukkan ke playlist');
@@ -755,10 +965,21 @@ export async function addToPlaylists(id?: string) {
     }
     try {
       const result = await addToPlaylist(ep, ep.youtube.videoId);
+      // was in another playlist (e.g. a Short in the video playlist, before Shorts got their own): take it out there
+      const old = ep.youtube.playlist;
+      let moved = '';
+      if (old && old.id !== result.id) {
+        try {
+          await removeFromPlaylist(old.id, ep.youtube.videoId);
+          moved = `; dikeluarkan dari playlist "${old.name}"`;
+        } catch (e) {
+          moved = `; gagal dikeluarkan dari playlist "${old.name}": ${(e as Error).message}`;
+        }
+      }
       updateEpisode(ep.id, (e) => {
-        if (e.youtube) e.youtube.playlist = {name: result.name, id: result.id };
+        if (e.youtube) e.youtube.playlist = { name: result.name, id: result.id };
       });
-      log(ep.id, 'channel-manager')(result.message);
+      log(ep.id, 'channel-manager')(result.message + moved);
     } catch (e) {
       log(ep.id, 'channel-manager')(`Gagal memasukkan ke playlist: ${(e as Error).message}`);
     }
@@ -816,6 +1037,9 @@ export async function buildPublishPlan(arahan?: string) {
       `Sudah tayang: ${hitung((e) => e.status === 'published')}`,
       terjadwal.length ? `Sudah terjadwal:\n${terjadwal.join('\n')}` : 'Belum ada video terjadwal.',
       cfg.publishPlan ? `Rencana saat ini:\n${JSON.stringify({ ...cfg.publishPlan, reason: undefined }, null, 2)}` : '',
+      `Pola mingguan slot video biasa (tetap, diatur pemilik; Shorts tidak terikat): ${weekPlan(publishPlan(cfg))
+        .map((k, h) => `${DAY_NAMES[h]} ${DAY_CONTENT_LABEL[k].toLowerCase()}`)
+        .join(', ')}. Kompilasi = video 20–60 menit. Susun jam & jumlah slot dengan memperhitungkan pola ini.`,
       arahan ? `Arahan pemilik channel: ${arahan}` : '',
       'Susun rencana jadwal tayang channel.',
     ]
@@ -828,6 +1052,8 @@ export async function buildPublishPlan(arahan?: string) {
       videosPerDay: result.videosPerDay,
       days: [...new Set(result.days)].sort(),
       slots: result.slots,
+      // the week plan (which day carries stories, memorization, compilations) is the owner's choice: keep it
+      weekPlan: loadConfig().publishPlan?.weekPlan,
       reason: result.reason,
       by: 'channel-manager',
       modified: new Date().toISOString(),
@@ -838,12 +1064,14 @@ export async function buildPublishPlan(arahan?: string) {
 
 // ---------------------------------------------------------------- LAPORAN
 export async function report() {
+  // fresh numbers for the monetization part of the report
+  await collectMetrics().catch((e) => log(undefined, 'channel-manager')(`Metrik tidak bisa diperbarui: ${(e as Error).message}`));
   const result = await runAgent({
     peran: 'channel-manager',
     schema: ReportSchema,
     mcpServers: { kantor: kantorTools },
     mcpTools: TOOL_LAPORAN,
-    maxTurns: 8,
+    maxTurns: 10,
     onProgress: log(undefined, 'channel-manager'),
     prompt: `Tanggal hari ini: ${new Date().toISOString().slice(0, 10)}. Buat laporan performa channel.`,
   });

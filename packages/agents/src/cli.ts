@@ -9,20 +9,24 @@
 //   npm run kantor -- ilustrasi <id> [adegan]  (gambar AI gratis untuk adegan penting; nomor adegan = gambar ulang)
 //   npm run kantor -- upload <id> [2026-11-01T16:30:00+07:00]
 //   npm run kantor -- shorts <id> [jumlah] ["arahan"]  (pecah video biasa jadi beberapa Shorts)
-//   npm run kantor -- metadata <id> [render]  (buat ulang judul/deskripsi sesuai format, lalu render)
+//   npm run kantor -- shorts-pilih <id> <3,4,7> ["arahan"]  (satu Shorts dari adegan pilihan pemilik)
+//   npm run kantor -- metadata <id> [render|-] ["arahan"]  (buat ulang judul/deskripsi/SEO, bisa dengan arahan)
 //   npm run kantor -- rencana ["arahan"]  (Channel Manager menyusun rencana jadwal tayang)
 //   npm run kantor -- playlist [id]    (masukkan video ke playlist sesuai tipenya; tanpa id: semua yang belum)
+//   npm run kantor -- facebook [id]    (kirim video terjadwal ke Page Facebook; tanpa id: semua yang belum)
+//   npm run kantor -- metrik           (catat angka YouTube & Facebook hari ini untuk menu Monetisasi)
 //   npm run kantor -- tarik <id>        (jadikan private upload lama episode yang diedit ulang)
 //   npm run kantor -- chat <agen>       (agen membalas pesan terakhir di kolom chat)
 //   npm run kantor -- harian           (riset harian kalau sudah waktunya; dipanggil penjadwal)
 //   npm run kantor -- harian-pasang    (pasang penjadwal macOS) | harian-lepas
 //   npm run kantor -- laporan
 //   npm run kantor -- status
+//   npm run kantor -- aksi-baru <nama> | aksi-setujui <nama> | aksi-tolak <nama>  (Pembuat Aksi: aksi baru yang diminta Sutradara)
 import './env.ts';
-import { CHAT_AGENTS, contentDuration, getEpisode, autoShortsCount, listEpisodes, setStatus, STATUS_LABEL, markDone, markBusy, addChatMessage, type ChatAgent, aiJobMarker, isBusy } from '@kantor/shared';
+import { CHAT_AGENTS, contentDuration, getEpisode, autoShortsCount, listEpisodes, setStatus, STATUS_LABEL, markDone, markBusy, addChatMessage, type ChatAgent, aiJobMarker, isBusy, shortsSplitMarker, parseSceneSelection } from '@kantor/shared';
 import { replyToChat } from './chat.ts';
 import { uninstallScheduler, installScheduler, runDailyResearchIfDue } from './automation.ts';
-import { splitIntoShorts } from './shorts.ts';
+import { shortFromScenes, splitIntoShorts } from './shorts.ts';
 import {
   regenerateMetadata,
   report,
@@ -39,9 +43,23 @@ import {
   withdrawOldVideos,
   writeScript,
   upload,
+  sendToFacebook,
 } from './workflow.ts';
+import { approveActionRequest, buildActionRequest, rejectActionRequest } from './actionBuilder.ts';
+
+import { collectMetrics, collectMetricsIfDue } from './metrics.ts';
 
 const [cmd, arg1, arg2, arg3] = process.argv.slice(2);
+
+/** Run a job under a busy marker, so the dashboard shows it as running until it ends. */
+async function runMarked(marker: string, job: () => Promise<unknown>) {
+  markBusy(marker);
+  try {
+    await job();
+  } finally {
+    markDone(marker);
+  }
+}
 
 async function main() {
   switch (cmd) {
@@ -57,7 +75,16 @@ async function main() {
     // Daily research - English + Indonesian alias
     case 'daily':
     case 'harian':
+      await collectMetricsIfDue();
       return runDailyResearchIfDue();
+    case 'metrics':
+    case 'metrik':
+      markBusy('metrik');
+      try {
+        return void (await collectMetrics());
+      } finally {
+        markDone('metrik');
+      }
     case 'daily-install':
     case 'harian-pasang':
       return installScheduler();
@@ -82,6 +109,12 @@ async function main() {
     case 'ai-voice':
     case 'suara-ai':
       return oneAtATime(need(arg1), () => fillAiVoices(arg1, arg2 ? Number(arg2) : undefined));
+    case 'aksi-baru':
+      return runMarked(`aksi-${need(arg1)}`, () => buildActionRequest(arg1));
+    case 'aksi-setujui':
+      return runMarked(`aksi-${need(arg1)}`, () => approveActionRequest(arg1));
+    case 'aksi-tolak':
+      return runMarked(`aksi-${need(arg1)}`, () => rejectActionRequest(arg1));
     case 'revise-scene':
     case 'revisi-adegan':
       return oneAtATime(need(arg1), () => reviseScene(arg1, Number(arg2), arg3 ?? ''));
@@ -94,19 +127,30 @@ async function main() {
       return upload(need(arg1), arg2 ? new Date(arg2).toISOString() : undefined);
     case 'shorts': {
       const id = need(arg1);
-      markBusy(`shorts-${id}`);
+      markBusy(shortsSplitMarker(id));
       try {
         const count = Math.min(5, Math.max(1, Number(arg2) || autoShortsCount(contentDuration(getEpisode(id)))));
         return void (await splitIntoShorts(id, count, arg3, render));
       } finally {
-        markDone(`shorts-${id}`);
+        markDone(shortsSplitMarker(id));
+      }
+    }
+    case 'shorts-pilih': {
+      // one Short from the scenes the owner picked, e.g. "3,4,7"
+      const id = need(arg1);
+      markBusy(shortsSplitMarker(id));
+      try {
+        return void (await shortFromScenes(id, parseSceneSelection(arg2 ?? '', getEpisode(id).scenes?.length ?? 0), arg3, render));
+      } finally {
+        markDone(shortsSplitMarker(id));
       }
     }
     case 'metadata': {
       const id = need(arg1);
       markBusy(`${id}-metadata`);
       try {
-        await regenerateMetadata(id);
+        // metadata <id> [render|-] ["arahan"]
+        await regenerateMetadata(id, arg3);
       } finally {
         markDone(`${id}-metadata`);
       }
@@ -127,6 +171,13 @@ async function main() {
         return await addToPlaylists(arg1);
       } finally {
         markDone('playlist');
+      }
+    case 'facebook':
+      markBusy('facebook');
+      try {
+        return await sendToFacebook(arg1);
+      } finally {
+        markDone('facebook');
       }
     // Withdraw - English + Indonesian alias
     case 'withdraw':
@@ -160,7 +211,7 @@ async function main() {
       }
       return;
     default:
-      console.log('Commands: research|riset | daily|harian | daily-install|harian-pasang | daily-uninstall|harian-lepas | chat <agent> | write|tulis <id> | memorization|hafalan <id> | direct|sutradara <id> | render <id> | upload <id> [schedule] | shorts <id> [count] | metadata <id> [render] | plan|rencana [guidance] | playlist [id] | withdraw|tarik <id> | report|laporan | status');
+      console.log('Commands: research|riset | daily|harian | daily-install|harian-pasang | daily-uninstall|harian-lepas | chat <agent> | write|tulis <id> | memorization|hafalan <id> | direct|sutradara <id> | render <id> | upload <id> [schedule] | shorts <id> [count] | metadata <id> [render] | plan|rencana [guidance] | playlist [id] | facebook [id] | metrics|metrik | withdraw|tarik <id> | report|laporan | status');
   }
 }
 
@@ -189,6 +240,10 @@ function need(id?: string): string {
 
 main().catch((e: unknown) => {
   let pesan = e instanceof Error ? e.message : String(e);
+  // the Mac was offline or DNS failed for a moment (Wi-Fi switch, waking from sleep, VPN): nothing was sent
+  if (/ENOTFOUND|EAI_AGAIN|ECONNRESET|ETIMEDOUT|ENETUNREACH|ECONNREFUSED|socket hang up|fetch failed/.test(pesan)) {
+    pesan = `Koneksi internet terputus saat menghubungi server (${pesan.match(/ENOTFOUND|EAI_AGAIN|ECONNRESET|ETIMEDOUT|ENETUNREACH|ECONNREFUSED|socket hang up|fetch failed/)?.[0]}). Belum ada yang terkirim. Cek internet, lalu tekan "Kembalikan ke langkah terakhir yang berhasil" dan ulangi.`;
+  }
   // Google refuses the stored YouTube login (expired/revoked) — say what to do instead of the raw code
   if (/invalid_grant/.test(pesan)) {
     pesan =

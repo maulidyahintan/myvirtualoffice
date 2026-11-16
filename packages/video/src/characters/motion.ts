@@ -82,6 +82,14 @@ export interface RigProps {
   /** sedang melakukan apa (memegang benda, membaca Al-Qur'an, tidur, ...) */
   action?: Action;
   heldItem?: HeldItem;
+  /** A child holding Mochi in the arms: calm, or licking the child's cheek. */
+  carriedCat?: 'calm' | 'licking';
+  /** Opening the front door: how far the left arm is stretched to the handle (0..1). */
+  reach?: number;
+  /** Frames since the current action started (a blanket dropping over the child, a fright). */
+  actionFrames?: number;
+  /** Someone else is talking and this character listens. */
+  listening?: boolean;
 }
 
 /**

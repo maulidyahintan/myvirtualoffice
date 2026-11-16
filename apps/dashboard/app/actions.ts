@@ -6,6 +6,18 @@ import { revalidatePath } from 'next/cache';
 import { redirect } from 'next/navigation';
 import {
   addLog,
+  markNotificationsRead,
+  parseSceneSelection,
+  selectionProblem,
+  getActionRequest,
+  updateActionRequest,
+  moveSubtitleLine,
+  subtitleLines,
+  subtitleStarts,
+  SPEECH_BREATH_SECONDS,
+  SUBTITLE_MAX_WORDS,
+  connectFacebook,
+  disconnectFacebook,
   createEpisodeFromIdea,
   getEpisode,
   loadConfig,
@@ -15,6 +27,7 @@ import {
   updateEpisode,
   MUSIC_TYPES,
   MAX_PITCH,
+  clampSpeakingTempo,
   CHARACTER_PITCH_LIMITS,
   SPEAKERS,
   SHORTS_LIMIT_SECONDS,
@@ -25,6 +38,9 @@ import {
   MIN_SCHEDULE_GAP_MINUTES,
   FORMAT_CHOICES,
   publishPlan,
+  weekPlan,
+  DAY_CONTENT_LABEL,
+  type DayContent,
   type PublishSlot,
   AGE_GROUPS,
   type FormatChoice,
@@ -38,10 +54,16 @@ import {
   CHARACTERS,
   aiJobMarker,
   aiVoiceInProgress,
+  needsHumanVoice,
   setAiVoiceProgress,
+  setSceneRevisionProgress,
+  sceneRevisionInProgress,
   isBusy,
+  markStarting,
+  shortsSplitMarker,
   deleteBlockers,
   deleteEpisode,
+  compilationSources,
   DEFAULT_CHARACTER_LOOKS,
   DEFAULT_CHARACTER_PROFILES,
   BACKGROUND_LABEL,
@@ -142,6 +164,41 @@ export async function createMemorization(form: FormData) {
   redirect(`/episode/${ep.id}`);
 }
 
+/** Buat kompilasi dari video-video yang dipilih (urut sesuai pilihan), lalu langsung digabung. */
+export async function createCompilation(form: FormData) {
+  const judul = teks(form, 'judul').slice(0, 100);
+  const usia = teks(form, 'usia') as AgeGroup;
+  const boleh = new Map(compilationSources().map((e) => [e.id, e]));
+  const dipilih = [...new Set(form.getAll('video').map(String))].filter((id) => boleh.has(id));
+  if (!judul) throw new Error('Isi judul kompilasi dulu');
+  if (dipilih.length < 2) throw new Error('Pilih minimal 2 video untuk kompilasi');
+  const ep = createEpisodeFromIdea(
+    {
+      title: judul,
+      series: 'kompilasi',
+      age: AGE_GROUPS.includes(usia) ? usia : '1-10',
+      moralMessage: `Kumpulan ${dipilih.length} video`,
+      format: 'standard',
+      type: 'compilation',
+      reason: 'Kompilasi dari pemilik channel',
+      references: [],
+    },
+    'pemilik',
+  );
+  updateEpisode(ep.id, (e) => {
+    e.compilation = {
+      items: dipilih.map((id) => {
+        const src = boleh.get(id)!;
+        return { id, title: src.metadata?.title ?? src.script?.title ?? src.idea.title };
+      }),
+    };
+  });
+  setStatus(ep.id, 'rendering', 'pemilik', `Kompilasi ${dipilih.length} video dibuat; menggabungkan video`);
+  runOfficeCommand(['render', ep.id], ep.id);
+  segarkan();
+  redirect(`/episode/${ep.id}`);
+}
+
 /** Simpan waktu mulai tiap bacaan hafalan (koreksi manual) lalu render ulang. */
 export async function saveMemorizationTiming(form: FormData) {
   const id = teks(form, 'id');
@@ -224,6 +281,50 @@ export async function saveManualScript(form: FormData) {
     e.script = naskah;
     e.log.push({ time: new Date().toISOString(), by: 'pemilik', message: 'Naskah diedit manual' });
   });
+  segarkan(id);
+}
+
+/** Tahap di mana pemilik boleh menghapus adegan sendiri (sebelum video diupload, tanpa pekerjaan AI berjalan). */
+const TAHAP_HAPUS_ADEGAN = ['needs_script_approval', 'needs_audio', 'needs_video_approval', 'error'];
+
+/**
+ * Hapus satu adegan langsung, tanpa meminta revisi ke Penulis: dari naskah, adegan Sutradara, dan rekaman
+ * per adegannya, supaya semua urutan tetap sejajar. Video yang sudah dirender jadi tidak cocok lagi, jadi
+ * episode kembali ke tahap rekam untuk dirender ulang. Rekaman satu file (berurutan) tidak bisa dipotong
+ * per adegan, jadi penghapusan ditolak selama rekaman itu ada.
+ */
+export async function deleteScriptScene(form: FormData) {
+  const id = teks(form, 'id');
+  const i = Number(teks(form, 'adegan')) - 1;
+  if (form.get('yakin') !== 'on') return;
+  const ep = getEpisode(id);
+  const jumlah = ep.script?.scenes.length ?? 0;
+  if (!TAHAP_HAPUS_ADEGAN.includes(ep.status) || ep.idea.type === 'memorization' || !(i >= 0 && i < jumlah) || jumlah <= 1) return;
+  if (isBusy(aiJobMarker(id)) || aiVoiceInProgress(id) !== undefined) return;
+  if (ep.status !== 'needs_script_approval' && (ep.audioFile || ep.audioParts?.length)) return;
+  const narasi = ep.script!.scenes[i].narration;
+  const adaRender = Boolean(ep.render);
+  updateEpisode(id, (e) => {
+    e.script!.scenes.splice(i, 1);
+    if (e.scenes?.length === jumlah) e.scenes.splice(i, 1);
+    if (e.audioPerScene?.length === jumlah) e.audioPerScene.splice(i, 1);
+    if (e.sceneOffsets?.length === jumlah) e.sceneOffsets.splice(i, 1);
+    if (e.aiVoiceScenes?.length === jumlah) e.aiVoiceScenes.splice(i, 1);
+    if (e.scenePreviews) {
+      // pratinjau per adegan memakai nomor urut: buang yang dihapus, geser yang sesudahnya
+      const geser: Record<string, string> = {};
+      for (const [k, f] of Object.entries(e.scenePreviews)) {
+        const n = Number(k);
+        if (n < i) geser[n] = f;
+        else if (n > i) geser[n - 1] = f;
+      }
+      e.scenePreviews = Object.keys(geser).length ? geser : undefined;
+    }
+  });
+  addLog(id, 'pemilik', `Adegan ${i + 1} dihapus: "${narasi.slice(0, 80)}${narasi.length > 80 ? '…' : ''}"`);
+  if (adaRender && ['needs_video_approval', 'error'].includes(ep.status)) {
+    setStatus(id, 'needs_audio', 'pemilik', `Adegan ${i + 1} dihapus; render ulang videonya`);
+  }
   segarkan(id);
 }
 
@@ -369,16 +470,41 @@ export async function splitIntoShorts(form: FormData) {
   mulaiPecahShorts(id, jumlah, teks(form, 'arahan'));
 }
 
+/** One Short from the scenes the owner ticked; the Director only writes its title and description. */
+export async function shortFromPickedScenes(form: FormData) {
+  const id = teks(form, 'id');
+  const ep = getEpisode(id);
+  const picked = parseSceneSelection(form.getAll('adegan').map(String), ep.scenes?.length ?? 0);
+  const seconds = ep.render?.scenes?.map((s) => s.duration) ?? [];
+  if (selectionProblem(seconds, picked) || isBusy(shortsSplitMarker(id))) return;
+  const arahan = teks(form, 'arahan');
+  addLog(id, 'pemilik', `Minta Shorts dari adegan ${picked.join(', ')}${arahan ? `: ${arahan.slice(0, 80)}` : ''}`);
+  markStarting(shortsSplitMarker(id));
+  runOfficeCommand(['shorts-pilih', id, picked.join(','), ...(arahan ? [arahan] : [])], `${id}-shorts`);
+  segarkan(id);
+  redirect('/board');
+}
+
 function mulaiPecahShorts(id: string, jumlah: number, arahan = '') {
+  if (isBusy(shortsSplitMarker(id))) return;
   addLog(id, 'pemilik', `Minta ${jumlah} Shorts dari inti video${arahan ? `: ${arahan.slice(0, 80)}` : ''}`);
+  // shown as in progress right away, before the worker process is up
+  markStarting(shortsSplitMarker(id));
   runOfficeCommand(['shorts', id, String(jumlah), ...(arahan ? [arahan] : [])], `${id}-shorts`);
   segarkan(id);
+  // the new Shorts appear on the work board one by one, so follow the progress there
+  redirect('/board');
 }
 
 /** Channel Manager membuat ulang judul, deskripsi & tags sesuai format episode. */
 export async function regenerateMetadata(form: FormData) {
   const id = teks(form, 'id');
-  runOfficeCommand(['metadata', id], `${id}-metadata`);
+  if (isBusy(`${id}-metadata`)) return;
+  const arahan = teks(form, 'arahan');
+  if (arahan) addLog(id, 'pemilik', `Minta judul & SEO diubah: ${arahan.slice(0, 120)}`);
+  // shown as busy right away, before the worker is up
+  markStarting(`${id}-metadata`);
+  runOfficeCommand(['metadata', id, '-', ...(arahan ? [arahan] : [])], `${id}-metadata`);
   segarkan(id);
 }
 
@@ -407,6 +533,11 @@ export async function savePublishPlan(form: FormData) {
     videosPerDay: Math.min(6, Math.max(1, Number(teks(form, 'videoPerHari')) || 1)),
     days: hari.sort(),
     slots: [...new Map(slot.map((s) => [`${s.time}-${s.format}`, s])).values()].sort((a, b) => a.time.localeCompare(b.time)),
+    // isi slot video biasa per hari (Minggu–Sabtu): cerita / hafalan / kompilasi / bebas
+    weekPlan: Array.from({ length: 7 }, (_, h) => {
+      const v = teks(form, `isiHari-${h}`) as DayContent;
+      return v in DAY_CONTENT_LABEL ? v : weekPlan(lama)[h];
+    }),
     reason: lama.reason,
     by: 'owner',
     modified: new Date().toISOString(),
@@ -429,10 +560,58 @@ export async function savePlaylists(form: FormData) {
 }
 
 /** Masukkan video yang sudah diupload tapi belum masuk playlist. */
+/**
+ * Hubungkan Page Facebook: App ID & App Secret dari aplikasi Meta + token pengguna dari Graph API Explorer.
+ * App Secret hanya dipakai untuk menukar token, tidak disimpan. Hasil/galat ditampilkan di Pengaturan.
+ */
+export async function connectFacebookPage(form: FormData) {
+  let pesan: string;
+  try {
+    const conn = await connectFacebook({ appId: teks(form, 'appId'), appSecret: teks(form, 'appSecret'), userToken: teks(form, 'token'), page: teks(form, 'page') });
+    pesan = `ok:Terhubung ke Page "${conn.pageName}"`;
+  } catch (e) {
+    pesan = `gagal:${(e as Error).message}`;
+  }
+  revalidatePath('/settings');
+  redirect(`/settings?facebook=${encodeURIComponent(pesan)}#facebook`);
+}
+
+export async function disconnectFacebookPage() {
+  disconnectFacebook();
+  revalidatePath('/settings');
+}
+
+/** Kirim ke Page Facebook: satu episode, atau tanpa id semua video terjadwal yang belum ada di Facebook. */
+export async function sendToFacebook(form: FormData) {
+  const id = teks(form, 'id');
+  runOfficeCommand(id ? ['facebook', id] : ['facebook'], id || undefined);
+  revalidatePath('/settings');
+  revalidatePath('/published');
+  if (id) segarkan(id);
+}
+
 export async function addAllToPlaylists() {
   runOfficeCommand(['playlist']);
   revalidatePath('/published');
   revalidatePath('/settings');
+}
+
+/** Catat ulang angka YouTube & Facebook hari ini (menu Monetisasi). */
+export async function refreshMetrics() {
+  runOfficeCommand(['metrik']);
+  revalidatePath('/monetization');
+}
+
+const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
+
+/** Target tanggal monetisasi per platform; kosong = tanpa target. */
+export async function saveMonetizationGoals(form: FormData) {
+  const cfg = loadConfig();
+  const date = (key: string) => (ISO_DATE.test(teks(form, key)) ? teks(form, key) : undefined);
+  const goals = { youtube: date('youtube'), facebook: date('facebook') };
+  cfg.monetizationGoals = goals.youtube || goals.facebook ? goals : undefined;
+  saveConfig(cfg);
+  revalidatePath('/monetization');
 }
 
 /** Pengaturan riset harian otomatis + pasang/lepas penjadwal macOS. */
@@ -488,6 +667,13 @@ export async function restoreFromDraft(form: FormData) {
 export async function recover(form: FormData) {
   const id = teks(form, 'id');
   const ep = getEpisode(id);
+  if (ep.idea.type === 'compilation' && !ep.render) {
+    // a compilation has no script or recording: just join the videos again
+    setStatus(id, 'rendering', 'pemilik', 'Dipulihkan; menggabungkan video lagi');
+    runOfficeCommand(['render', id], id);
+    segarkan(id);
+    return;
+  }
   const status = ep.render ? 'needs_video_approval' : ep.scenes ? 'needs_audio' : ep.script ? 'needs_script_approval' : 'idea';
   setStatus(id, status, 'pemilik', 'Dipulihkan');
   segarkan(id);
@@ -533,7 +719,8 @@ export async function saveCharacterVoices(form: FormData) {
       ? undefined
       : {
           pitch: Math.max(CHARACTER_PITCH_LIMITS.min, Math.min(CHARACTER_PITCH_LIMITS.max, Number(teks(form, `${p}-nada`)) || 0)),
-          tempo: Math.max(70, Math.min(140, Number(teks(form, `${p}-tempo`)) || 100)) / 100,
+          // children's education: speech may be slowed down, never sped up
+          tempo: clampSpeakingTempo((Number(teks(form, `${p}-tempo`)) || 100) / 100),
         };
   const suara: NonNullable<typeof cfg.characterVoices> = {};
   for (const p of SPEAKERS) {
@@ -549,18 +736,41 @@ export async function saveCharacterVoices(form: FormData) {
 /** Isi SATU adegan yang belum direkam dengan suara AI gratis (bacaan Arab tetap rekam sendiri). */
 export async function fillAiVoices(form: FormData) {
   const id = teks(form, 'id');
-  const adegan = Number(teks(form, 'adegan'));
-  if (!Number.isInteger(adegan) || adegan < 1) return;
+  // with a scene number: only that scene; without: every empty scene, one after another
+  const adegan = teks(form, 'adegan') ? Number(teks(form, 'adegan')) : undefined;
+  if (adegan !== undefined && (!Number.isInteger(adegan) || adegan < 1)) return;
   // one AI job per episode at a time; the progress mark is written right now (before the worker starts)
   // so a second click in between is refused and the scene shows its loading state immediately
   if (isBusy(aiJobMarker(id)) || aiVoiceInProgress(id) !== undefined) return;
-  setAiVoiceProgress(id, adegan - 1);
-  addLog(id, 'pemilik', `Minta adegan ${adegan} diisi suara AI`);
-  runOfficeCommand(['suara-ai', id, String(adegan)], id);
+  const ep = getEpisode(id);
+  const pertama = adegan
+    ? adegan - 1
+    : (ep.scenes ?? []).findIndex((s, i) => !ep.audioPerScene?.[i] && !needsHumanVoice(s));
+  if (pertama < 0) return;
+  setAiVoiceProgress(id, pertama);
+  addLog(id, 'pemilik', adegan ? `Minta adegan ${adegan} diisi suara AI` : 'Minta semua adegan kosong diisi suara AI satu per satu');
+  runOfficeCommand(adegan ? ['suara-ai', id, String(adegan)] : ['suara-ai', id], id);
   segarkan(id);
 }
 
-/** Hapus permanen episode di Arsip (ditolak / error), setelah pemilik mencentang konfirmasi. */
+/**
+ * Pemilik memutuskan adegan berbacaan Arab (misal ajakan mengulang doa dalam huruf Latin) boleh dibacakan
+ * suara AI, atau membatalkannya supaya kembali direkam sendiri. Rekaman yang sudah ada tidak diubah.
+ */
+export async function setSceneAiVoiceAllowed(form: FormData) {
+  const id = teks(form, 'id');
+  const i = Number(teks(form, 'adegan')) - 1;
+  const boleh = teks(form, 'boleh') === 'ya';
+  const ep = getEpisode(id);
+  if (!ep.scenes?.[i] || ep.idea.type === 'memorization' || Boolean(ep.scenes[i].aiVoiceAllowed) === boleh) return;
+  updateEpisode(id, (e) => {
+    e.scenes![i].aiVoiceAllowed = boleh || undefined;
+  });
+  addLog(id, 'pemilik', boleh ? `Adegan ${i + 1} boleh memakai suara AI (walau ada bacaan Arab)` : `Adegan ${i + 1} kembali direkam sendiri (bacaan Arab)`);
+  segarkan(id);
+}
+
+/** Hapus permanen episode di Draft atau Arsip (ditolak / error), setelah pemilik mencentang konfirmasi. */
 export async function deleteArchivedEpisode(form: FormData) {
   const id = teks(form, 'id');
   if (form.get('yakin') !== 'on') return;
@@ -570,7 +780,7 @@ export async function deleteArchivedEpisode(form: FormData) {
   revalidatePath('/board');
   // back to the board as it was (filters, open columns) when deleted from a card
   const kembali = teks(form, 'kembali');
-  redirect(kembali.startsWith('/board') ? kembali : '/board?open=arsip');
+  redirect(kembali.startsWith('/board') ? kembali : `/board?open=${ep.draftedAt ? 'draft' : 'arsip'}`);
 }
 
 /**
@@ -633,10 +843,12 @@ export async function editSceneText(form: FormData) {
 export async function reviseOneScene(form: FormData) {
   const id = teks(form, 'id');
   // one AI helper job per episode at a time (repeated clicks would spend the free quota twice)
-  if (isBusy(aiJobMarker(id))) return;
+  if (isBusy(aiJobMarker(id)) || sceneRevisionInProgress(id) !== undefined) return;
   const adegan = teks(form, 'adegan');
   const arahan = teks(form, 'arahan');
   if (!arahan) return;
+  // marked before the worker starts, so the page shows the scene as being fixed right away
+  setSceneRevisionProgress(id, Number(adegan) - 1);
   addLog(id, 'pemilik', `Minta adegan ${adegan} diperbaiki: ${arahan.slice(0, 80)}`);
   runOfficeCommand(['revisi-adegan', id, adegan, arahan], id);
   segarkan(id);
@@ -764,4 +976,84 @@ export async function deleteRecordings(form: FormData) {
     if (e.memorization) e.memorization.segmentStarts = undefined;
   });
   segarkan(id);
+}
+
+/**
+ * Move one subtitle line of a rendered scene: a little earlier/later (`geser` seconds), or to the moment the
+ * owner marked while watching (`waktu` = seconds into the video). Takes effect at the next render.
+ */
+export async function moveSubtitle(form: FormData) {
+  const id = teks(form, 'id');
+  const sceneIndex = Number(teks(form, 'adegan')) - 1;
+  const line = Number(teks(form, 'baris'));
+  const nudge = Number(teks(form, 'geser'));
+  const markedAt = Number(teks(form, 'waktu'));
+  const ep = getEpisode(id);
+  const scene = ep.scenes?.[sceneIndex];
+  const rendered = ep.render?.scenes?.[sceneIndex];
+  if (!scene || !rendered || !Number.isInteger(line) || line < 0) return;
+  const lines = subtitleLines(scene.narration, SUBTITLE_MAX_WORDS[ep.idea.format === 'short' ? 'short' : 'standard']);
+  if (line >= lines.length) return;
+  const speech = Math.max(1, rendered.duration - SPEECH_BREATH_SECONDS);
+  const shifts = scene.subtitleShifts ?? [];
+  const current = subtitleStarts(lines, speech, shifts)[line];
+  const wanted = teks(form, 'waktu') && Number.isFinite(markedAt) ? markedAt - rendered.start : current + (Number.isFinite(nudge) ? nudge : 0);
+  updateEpisode(id, (e) => {
+    const s = e.scenes?.[sceneIndex];
+    if (s) s.subtitleShifts = moveSubtitleLine(lines, speech, shifts, line, wanted);
+  });
+  segarkan(id);
+}
+
+/** Have the action builder write an action the Director asked for (on its own branch, with a sample clip). */
+export async function buildAction(form: FormData) {
+  await startActionJob(form, 'aksi-baru', { status: 'building', note: 'Menyiapkan salinan proyek untuk Pembuat Aksi…' });
+}
+
+/** Merge a built action into the project after the owner watched its sample. */
+export async function approveAction(form: FormData) {
+  await startActionJob(form, 'aksi-setujui', { note: 'Menggabungkan aksi ke proyek…' });
+}
+
+/** Drop a built action (or a request the owner does not want). */
+export async function rejectAction(form: FormData) {
+  await startActionJob(form, 'aksi-tolak', { note: 'Membuang aksi ini…' });
+}
+
+async function startActionJob(form: FormData, command: string, change: Parameters<typeof updateActionRequest>[1]) {
+  const name = teks(form, 'nama');
+  const marker = `aksi-${name}`;
+  if (!getActionRequest(name) || isBusy(marker)) return;
+  markStarting(marker);
+  updateActionRequest(name, change);
+  runOfficeCommand([command, name], marker);
+  revalidatePath('/action-requests');
+}
+
+/** Let the Director redo a scene with an action that was just built for it. */
+export async function applyNewAction(form: FormData) {
+  const name = teks(form, 'nama');
+  const id = teks(form, 'id');
+  const scene = Number(teks(form, 'adegan'));
+  const request = getActionRequest(name);
+  if (!request || request.status !== 'approved' || !Number.isInteger(scene) || scene < 1) return;
+  if (isBusy(aiJobMarker(id)) || sceneRevisionInProgress(id) !== undefined) return;
+  setSceneRevisionProgress(id, scene - 1);
+  const arahan = `Pakai aksi baru "${name}" di adegan ini: ${request.description}`;
+  addLog(id, 'pemilik', `Minta adegan ${scene} memakai aksi baru "${name}"`);
+  runOfficeCommand(['revisi-adegan', id, String(scene), arahan], id);
+  segarkan(id);
+  redirect(`/episode/${id}`);
+}
+
+/** Mark one notification read (the owner opened it). */
+export async function markNotificationRead(id: string) {
+  markNotificationsRead(id);
+  revalidatePath('/', 'layout');
+}
+
+/** Mark every notification read. */
+export async function markAllNotificationsRead() {
+  markNotificationsRead();
+  revalidatePath('/', 'layout');
 }

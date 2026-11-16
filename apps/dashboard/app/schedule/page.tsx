@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { PlatformIcons } from '@/components/PlatformIcons';
 import {
   FORMAT_LABEL,
   isoToLocal,
@@ -10,6 +11,9 @@ import {
   publishPlan,
   isBusy,
   addDays,
+  weekPlan,
+  DAY_CONTENT_LABEL,
+  DAY_CONTENT_ICON,
   type Episode,
   type PublishPlan,
 } from '@kantor/shared';
@@ -63,23 +67,24 @@ export default async function HalamanJadwal({ searchParams }: { searchParams: Pr
 
   return (
     <div className="stack">
-      <div className="row" style={{ justifyContent: 'space-between' }}>
-        <div>
-          <h1>📅 Jadwal Tayang</h1>
-          <div className="muted kecil">
-            Saat menyetujui video, jadwalnya otomatis terisi slot kosong paling dekat (hari ini/besok lebih dulu), dan tetap bisa kamu ganti tanggal & jamnya. Rekomendasi di kalender bergeser sendiri setiap ada video yang terjadwal.
+      <div className="stack" style={{ gap: 6 }}>
+        {/* title on the left, the calendar/list switch on the right */}
+        <div className="row" style={{ justifyContent: 'space-between', alignItems: 'center' }}>
+          <h1 style={{ margin: 0 }}>📅 Jadwal Tayang</h1>
+          <div className="row">
+            <AutoRefresh aktif={sibuk} detik={6} />
+            <nav className="pilih-tampilan" aria-label="Pilih tampilan">
+              <Link href={tautan('kalender')} className={tampilan === 'kalender' ? 'aktif' : ''}>
+                🗓️ Kalender
+              </Link>
+              <Link href={tautan('daftar')} className={tampilan === 'daftar' ? 'aktif' : ''}>
+                ☰ Daftar
+              </Link>
+            </nav>
           </div>
         </div>
-        <div className="row">
-          <AutoRefresh aktif={sibuk} detik={6} />
-          <nav className="pilih-tampilan" aria-label="Pilih tampilan">
-            <Link href={tautan('kalender')} className={tampilan === 'kalender' ? 'aktif' : ''}>
-              🗓️ Kalender
-            </Link>
-            <Link href={tautan('daftar')} className={tampilan === 'daftar' ? 'aktif' : ''}>
-              ☰ Daftar
-            </Link>
-          </nav>
+        <div className="muted kecil">
+          Saat menyetujui video, jadwalnya otomatis terisi slot kosong paling dekat (hari ini/besok lebih dulu), dan tetap bisa kamu ganti tanggal & jamnya. Rekomendasi di kalender bergeser sendiri setiap ada video yang terjadwal.
         </div>
       </div>
 
@@ -133,17 +138,19 @@ function KalenderBulan({
   tautan: (t: string, b?: string) => string;
 }) {
   const awal = `${bulan}-01`;
-  // bulan berjalan: mulai dari minggu ini, 5 minggu ke depan (melewati batas bulan) supaya jadwal mendatang terlihat
-  const berjalan = bulan === hariIni.slice(0, 7);
-  const titikAwal = berjalan ? hariIni : awal;
-  const geser = URUTAN_HARI.indexOf(addDays(titikAwal, 0).day);
-  let sel = Array.from({ length: berjalan ? 35 : 42 }, (_, n) => addDays(titikAwal, n - geser));
-  // bulan lain: 6 minggu cukup; minggu terakhir yang seluruhnya bulan depan dibuang
-  if (!berjalan) while (sel.length > 28 && sel.slice(-7).every((h) => !h.date.startsWith(bulan))) sel = sel.slice(0, -7);
-  const judulKalender = berjalan
-    ? `${tglPendek(sel[0].date, { day: 'numeric', month: 'short' })} – ${tglPendek(sel.at(-1)!.date, { day: 'numeric', month: 'short', year: 'numeric' })}`
-    : tglPendek(awal, { month: 'long', year: 'numeric' });
   const [th, bl] = bulan.split('-').map(Number);
+  const berjalan = bulan === hariIni.slice(0, 7);
+  // satu bulan penuh, Senin sebelum tanggal 1 sampai Minggu sesudah akhir bulan; bulan berjalan diperpanjang
+  // sampai minimal 2 minggu ke depan, supaya jadwal mendatang di awal bulan depan tetap terlihat
+  const akhirBulan = new Date(Date.UTC(th, bl, 0)).toISOString().slice(0, 10);
+  const duaMinggu = addDays(hariIni, 14).date;
+  const akhir = berjalan && duaMinggu > akhirBulan ? duaMinggu : akhirBulan;
+  const geser = URUTAN_HARI.indexOf(addDays(awal, 0).day);
+  const hariTampil = Math.round((Date.parse(`${akhir}T00:00:00Z`) - Date.parse(`${awal}T00:00:00Z`)) / 86_400_000) + 1 + geser;
+  const sel = Array.from({ length: Math.ceil(hariTampil / 7) * 7 }, (_, n) => addDays(awal, n - geser));
+  const judulKalender = akhir > akhirBulan
+    ? `${tglPendek(awal, { month: 'long' })} – ${tglPendek(sel.at(-1)!.date, { day: 'numeric', month: 'short', year: 'numeric' })}`
+    : tglPendek(awal, { month: 'long', year: 'numeric' });
   const geserBulan = (n: number) => {
     const d = new Date(Date.UTC(th, bl - 1 + n, 1));
     return d.toISOString().slice(0, 7);
@@ -163,7 +170,7 @@ function KalenderBulan({
           </Link>
           {berjalan ? null : (
             <Link href={tautan('kalender', hariIni.slice(0, 7))} className="kecil">
-              Kembali ke minggu ini
+              Kembali ke bulan ini
             </Link>
           )}
         </div>
@@ -189,7 +196,7 @@ function KalenderBulan({
         ))}
         {sel.map(({ date: tanggal, day: hari }) => {
           const hariItu = isi.filter((x) => x.local.startsWith(tanggal));
-          const luar = !berjalan && !tanggal.startsWith(bulan);
+          const luar = !tanggal.startsWith(bulan) && !(berjalan && tanggal > hariIni);
           const libur = !rencana.days.includes(hari);
           const kelas = ['kalender-sel', luar && 'luar', tanggal === hariIni && 'hari-ini', tanggal < hariIni && 'lewat', libur && 'libur']
             .filter(Boolean)
@@ -212,12 +219,18 @@ function KalenderBulan({
                   <Link key={x.ep.id} href={`/episode/${x.ep.id}`} className={`jadwal-chip ${k.kelas}`} title={`${judulDari(x.ep)} · ${k.label}`}>
                     <span className="jadwal-jam">
                       {x.local.slice(11)} {x.ep.idea.format === 'short' ? '📱' : '🎬'}
+                      {x.recommendation ? null : <PlatformIcons ep={x.ep} />}
                     </span>
                     <span className="jadwal-judul">{judulDari(x.ep)}</span>
                   </Link>
                 );
               })}
               {libur && !luar ? <span className="kalender-libur kecil">tidak tayang</span> : null}
+              {!libur && !luar && weekPlan(rencana)[hari] !== 'all' ? (
+                <span className="kalender-libur kecil">
+                  {DAY_CONTENT_ICON[weekPlan(rencana)[hari]]} {DAY_CONTENT_LABEL[weekPlan(rencana)[hari]].toLowerCase()}
+                </span>
+              ) : null}
             </div>
           );
         })}
@@ -249,6 +262,7 @@ function DaftarHari({ hariIni, lokalSekarang, isi, rencana }: { hariIni: string;
                   <span style={{ fontVariantNumeric: 'tabular-nums' }}>{x.local.slice(11)}</span>
                   <span>{x.ep.idea.format === 'short' ? '📱' : '🎬'}</span>
                   <Link href={`/episode/${x.ep.id}`}>{judulDari(x.ep)}</Link>
+                  {x.recommendation ? null : <PlatformIcons ep={x.ep} />}
                   {x.recommendation ? <span className="muted">(rekomendasi, menunggu persetujuanmu)</span> : <span className={`badge ${k.kelas === 'tayang' ? 'selesai' : 'tunggu'}`}>{k.label}</span>}
                 </div>
               );
@@ -274,6 +288,16 @@ function PanelRencana({ rencana, zona, sibuk }: { rencana: PublishPlan; zona: st
         <div className="kecil">
           <div>
             <b>{rencana.videosPerDay} video per hari</b> · {rencana.days.length === 7 ? 'setiap hari' : rencana.days.map((h) => DAY_NAMES[h]).join(', ')}
+          </div>
+          <div style={{ marginTop: 6 }}>
+            <b>Pola mingguan video biasa</b> <span className="muted">(Shorts tidak terikat)</span>
+            <div className="pola-minggu">
+              {URUTAN_HARI.map((h) => (
+                <span key={h} className={`pola-hari pola-${weekPlan(rencana)[h]}`}>
+                  <b>{DAY_NAMES[h]}</b> {DAY_CONTENT_ICON[weekPlan(rencana)[h]]} {DAY_CONTENT_LABEL[weekPlan(rencana)[h]]}
+                </span>
+              ))}
+            </div>
           </div>
           <ul style={{ margin: '6px 0', paddingLeft: 18 }}>
             {rencana.slots.map((s) => (
@@ -320,6 +344,23 @@ function PanelRencana({ rencana, zona, sibuk }: { rencana: PublishPlan; zona: st
                 <input type="checkbox" name="hari" value={i} defaultChecked={rencana.days.includes(i)} /> {h}
               </label>
             ))}
+          </div>
+          <div className="stack" style={{ gap: 6 }}>
+            <span className="kecil">Isi slot video biasa tiap hari (yang tidak cocok menunggu hari jenisnya; Shorts tidak terikat)</span>
+            <div className="pola-minggu">
+              {URUTAN_HARI.map((h) => (
+                <label key={h} className="kecil stack" style={{ gap: 2 }}>
+                  {DAY_NAMES[h]}
+                  <select name={`isiHari-${h}`} defaultValue={weekPlan(rencana)[h]}>
+                    {(['story', 'memorization', 'compilation', 'all'] as const).map((k) => (
+                      <option key={k} value={k}>
+                        {DAY_CONTENT_ICON[k]} {DAY_CONTENT_LABEL[k]}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+              ))}
+            </div>
           </div>
           <div className="stack" style={{ gap: 6 }}>
             <span className="kecil">Jam tayang ({zona}); kosongkan untuk menghapus</span>

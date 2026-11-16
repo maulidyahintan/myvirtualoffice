@@ -11,6 +11,8 @@ import {
   dailySchedulerFile,
   listEpisodes,
   seriesPlaylist,
+  formatPlaylist,
+  needsPlaylist,
   dailyResearchSettings,
   isBusy,
   memorizationVoice,
@@ -27,6 +29,10 @@ import {
   characterLooks,
   characterProfile,
   paths,
+  facebookConnection,
+  needsFacebookPost,
+  clampSpeakingTempo,
+  SPEAKING_TEMPO_LIMITS,
 } from '@kantor/shared';
 import {
   deleteMusic,
@@ -39,12 +45,18 @@ import {
   saveCharacters,
   saveBackgrounds,
   saveVisualStyle,
+  connectFacebookPage,
+  disconnectFacebookPage,
+  sendToFacebook,
 } from '../actions';
 import path from 'node:path';
 import { Collapsible } from '@/components/Collapsible';
 import { SubmitButton } from '@/components/SubmitButton';
 
-const NAMA_SPEAKERS = { narrator: '📖 Narator', mother: '🧕 Ibu', mamas: '👦 Mamas', mochi: '🐱 Mochi', memorization: '🕌 Bacaan hafalan' } as const;
+/** Tempo field range in percent, from the speaking tempo limits. */
+const TEMPO_PERCENT = { min: SPEAKING_TEMPO_LIMITS.min * 100, max: SPEAKING_TEMPO_LIMITS.max * 100 };
+
+const NAMA_SPEAKERS = { narrator: '📖 Narator', mother: '🧕 Ibu', mamas: '👦 Mamas', mochi: '🐱 Mochi', friend: '🧒 Teman Mamas', memorization: '🕌 Bacaan hafalan' } as const;
 
 export const dynamic = 'force-dynamic';
 
@@ -53,7 +65,9 @@ const INFO: Record<MusicType, { title: string; part: string }> = {
   outro: { title: '🎶 Musik penutup', part: 'outro' },
 } as const;
 
-export default function Pengaturan() {
+export default async function Pengaturan({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
+  const sp = await searchParams;
+  const hasilFacebook = typeof sp.facebook === 'string' ? sp.facebook : undefined;
   return (
     <div className="stack">
       <div>
@@ -71,6 +85,7 @@ export default function Pengaturan() {
         <PengaturanVolume />
         <PengaturanSuara />
         <PengaturanPlaylist />
+        <PengaturanFacebook hasil={hasilFacebook} />
         <PengaturanRisetHarian />
         <PengaturanInstruksi />
       </div>
@@ -151,7 +166,8 @@ function PengaturanSuara() {
         <p className="muted kecil" style={{ margin: 0 }}>
           Cerita yang direkam <b>per adegan</b> (Studio Rekam): tiap adegan diberi efek sesuai pembicaranya. Video <b>hafalan</b>: seluruh
           bacaan diberi efek suara anak-anak, lebih pelan (otomatis, bisa dimatikan per episode di Studio). <b>Nada</b> dalam semiton: +
-          terdengar lebih kecil seperti anak-anak, − lebih berat. <b>Tempo</b> 100% = kecepatan bicaramu, di bawah 100% lebih pelan.
+          terdengar lebih kecil seperti anak-anak, − lebih berat. <b>Tempo</b> 100% = kecepatan bicaramu, di bawah 100% lebih pelan. Supaya
+          mudah dipahami anak, suara tidak pernah dipercepat (maksimal 100%).
         </p>
         {[...SPEAKERS, 'memorization' as const].map((p) => {
           const s = p === 'memorization' ? memorizationVoice(cfg) : speakerVoice(p, cfg);
@@ -177,7 +193,15 @@ function PengaturanSuara() {
                 </label>
                 <label className="kecil">
                   Tempo (%)
-                  <input type="number" name={`${p}-tempo`} min={70} max={140} step={1} defaultValue={Math.round(s.tempo * 100)} style={{ width: 80 }} />
+                  <input
+                    type="number"
+                    name={`${p}-tempo`}
+                    min={TEMPO_PERCENT.min}
+                    max={TEMPO_PERCENT.max}
+                    step={1}
+                    defaultValue={Math.round(clampSpeakingTempo(s.tempo) * 100)}
+                    style={{ width: 80 }}
+                  />
                 </label>
                 <label className="kecil" style={{ display: 'flex', gap: 6, alignItems: 'center' }}>
                   <input type="checkbox" name={`${p}-reset`} /> kembalikan ke bawaan
@@ -196,9 +220,9 @@ function PengaturanSuara() {
 function PengaturanPlaylist() {
   const cfg = loadConfig();
   const tanpaSetelan = { ...cfg, seri: cfg.series.map(({ playlist: _, ...s }) => s) };
-  const belum = listEpisodes().filter((e) => e.youtube && !e.youtube.playlist).length;
+  const belum = listEpisodes().filter((e) => needsPlaylist(e, cfg)).length;
   const sibuk = isBusy('playlist');
-  const dipakai = [...new Set(cfg.series.map((s) => seriesPlaylist(s.id, cfg)))];
+  const dipakai = [...new Set(cfg.series.flatMap((s) => [seriesPlaylist(s.id, cfg), formatPlaylist(seriesPlaylist(s.id, cfg), 'short')]))];
   return (
     <Collapsible
       id="playlist"
@@ -206,8 +230,9 @@ function PengaturanPlaylist() {
       ringkasan={`${dipakai.length} playlist · ${belum ? `${belum} video belum masuk` : 'semua video sudah masuk'}`}
     >
       <p className="muted kecil" style={{ margin: 0 }}>
-        Setiap video yang diupload langsung dimasukkan ke playlist sesuai seri/tipenya (video biasa & Shorts). Playlist dicari berdasarkan
-        nama di channel; kalau belum ada, dibuat otomatis (publik). Kosongkan untuk memakai bawaan.
+        Setiap video yang diupload langsung dimasukkan ke playlist sesuai seri/tipenya. Shorts punya playlist sendiri: nama playlist
+        ditambah &quot;Shorts&quot; (misal Hafalan → Hafalan Shorts). Playlist dicari berdasarkan nama di channel; kalau belum ada, dibuat
+        otomatis (publik). Kosongkan untuk memakai bawaan.
       </p>
       <form action={savePlaylists} className="stack" style={{ gap: 8 }}>
         {cfg.series.map((s) => (
@@ -239,13 +264,98 @@ function PengaturanPlaylist() {
         <p className="kecil">⏳ Memasukkan video ke playlist…</p>
       ) : belum ? (
         <form action={addAllToPlaylists}>
-          <SubmitButton className="sekunder" teksProses="Memproses…">📂 Masukkan {belum} video yang sudah diupload ke playlist</SubmitButton>
+          <SubmitButton className="sekunder" teksProses="Memproses…">📂 Masukkan / pindahkan {belum} video ke playlist yang benar</SubmitButton>
         </form>
       ) : (
         <p className="kecil muted" style={{ margin: 0 }}>
           Semua video yang sudah diupload sudah masuk playlist.
         </p>
       )}
+    </Collapsible>
+  );
+}
+
+/** Page Facebook: video yang dijadwalkan di YouTube ikut terjadwal di Page pada jam yang sama (Shorts → Reels). */
+function PengaturanFacebook({ hasil }: { hasil?: string }) {
+  const conn = facebookConnection();
+  const belum = conn ? listEpisodes().filter((e) => needsFacebookPost(e)).length : 0;
+  const sibuk = isBusy('facebook');
+  const [jenis, ...isi] = (hasil ?? '').split(':');
+  const pesan = isi.join(':');
+  return (
+    <Collapsible
+      id="facebook"
+      judul="📘 Facebook"
+      ringkasan={conn ? `Terhubung: ${conn.pageName}` : 'Belum terhubung'}
+      bawaanBuka={Boolean(hasil)}
+      ingat={!hasil}
+    >
+      {hasil ? <p className={jenis === 'ok' ? 'kecil' : 'peringatan kecil'}>{jenis === 'ok' ? '✅ ' : '⚠️ '}{pesan}</p> : null}
+      <p className="muted kecil" style={{ margin: 0 }}>
+        Setiap video yang dijadwalkan tayang di YouTube otomatis ikut dijadwalkan di Page Facebook pada jam yang sama: video biasa sebagai
+        video Page (dengan thumbnail), Shorts sebagai Reels. Video yang diupload private tidak dikirim. Hanya Page yang bisa dihubungkan;
+        profil pribadi (juga mode profesional) tidak bisa diposting oleh aplikasi.
+      </p>
+      {conn ? (
+        <div className="stack" style={{ gap: 8 }}>
+          <div className="kecil">
+            Page:{' '}
+            <a href={`https://www.facebook.com/${conn.pageId}`} target="_blank" rel="noreferrer">
+              {conn.pageName} ↗
+            </a>{' '}
+            <span className="muted">· terhubung {new Date(conn.connectedAt).toLocaleDateString('id-ID')}</span>
+          </div>
+          {sibuk ? (
+            <p className="kecil">⏳ Mengirim video ke Facebook…</p>
+          ) : belum ? (
+            <form action={sendToFacebook}>
+              <SubmitButton className="sekunder" teksProses="Memproses…">📘 Kirim {belum} video terjadwal ke Facebook</SubmitButton>
+            </form>
+          ) : (
+            <p className="kecil muted" style={{ margin: 0 }}>Semua video terjadwal sudah ada di Facebook.</p>
+          )}
+          <form action={disconnectFacebookPage}>
+            <SubmitButton className="sekunder" teksProses="Memutus…">Putuskan Page</SubmitButton>
+          </form>
+        </div>
+      ) : null}
+      <details>
+        <summary className="kecil">{conn ? 'Hubungkan ulang / ganti Page' : 'Cara menghubungkan Page (sekali saja)'}</summary>
+        <ol className="kecil" style={{ paddingLeft: 20 }}>
+          <li>
+            Buka <a href="https://developers.facebook.com/apps" target="_blank" rel="noreferrer">developers.facebook.com/apps</a> → <b>Buat Aplikasi</b>{' '}
+            → pilih kasus penggunaan untuk <b>mengelola Page</b> (atau &quot;Lainnya&quot; → tipe <b>Bisnis</b>).
+          </li>
+          <li>
+            Di <b>Pengaturan Aplikasi → Dasar</b>, salin <b>ID Aplikasi</b> dan <b>Kunci Rahasia Aplikasi</b>.
+          </li>
+          <li>
+            Buka <a href="https://developers.facebook.com/tools/explorer" target="_blank" rel="noreferrer">Graph API Explorer</a>, pilih aplikasi tadi,
+            &quot;Token Pengguna&quot;, tambahkan izin <code>pages_show_list</code>, <code>pages_read_engagement</code>, <code>pages_manage_posts</code>{' '}
+            (dan <code>publish_video</code> kalau ada) → <b>Generate Access Token</b> → login dan <b>centang Page Anda</b>. Salin tokennya.
+          </li>
+          <li>Tempel ketiganya di bawah. Token ditukar menjadi token Page yang tidak kedaluwarsa; Kunci Rahasia tidak disimpan.</li>
+        </ol>
+        <form action={connectFacebookPage} className="stack" style={{ gap: 8 }}>
+          <label className="kecil">
+            ID Aplikasi
+            <input type="text" name="appId" required inputMode="numeric" autoComplete="off" />
+          </label>
+          <label className="kecil">
+            Kunci Rahasia Aplikasi
+            <input type="password" name="appSecret" required autoComplete="off" />
+          </label>
+          <label className="kecil">
+            Token pengguna (dari Graph API Explorer)
+            <input type="password" name="token" required autoComplete="off" />
+          </label>
+          <label className="kecil">
+            ID atau link Page <span className="muted">(boleh kosong kalau akun hanya punya satu Page)</span>
+            <input type="text" name="page" defaultValue={conn?.pageId ?? ''} placeholder="https://www.facebook.com/profile.php?id=…" />
+          </label>
+          <SubmitButton teksProses="Menghubungkan…">📘 Hubungkan Page</SubmitButton>
+        </form>
+      </details>
     </Collapsible>
   );
 }

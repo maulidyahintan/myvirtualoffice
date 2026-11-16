@@ -1,4 +1,5 @@
 import React, { useId } from 'react';
+import { isSadLike } from './emotion';
 import { mixPose, eatingPhase, noise, noiseS, type ArmPose, type RigProps } from './motion';
 import { Quran } from '../props/ItemArt';
 import { heldItemArt } from './Mamas';
@@ -28,7 +29,7 @@ const W_ASLI = {
 };
 
 /** Original palette; only the parts whose base color was changed in Settings are recomputed. */
-function paletIbu({ base, changed }: ReturnType<typeof useLook>) {
+export function paletIbu({ base, changed }: ReturnType<typeof useLook>) {
   const w = { ...W_ASLI };
   if (changed('skin')) Object.assign(w, { kulit: base.skin, kulitTerang: shade(base.skin, 0.45), kulitGelap: shade(base.skin, -0.2) });
   if (changed('hijab')) {
@@ -50,6 +51,9 @@ function paletIbu({ base, changed }: ReturnType<typeof useLook>) {
   return w;
 }
 
+/** Left arm stretched down-sideways to a door handle at her waist height. */
+const MOTHER_DOOR_REACH: ArmPose = { bahu: 60, siku: -6 };
+
 function poseIbu(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
   const { f, expression, bicara, lambai } = r;
   // posisi dasar: kedua tangan bertaut lembut di depan
@@ -65,6 +69,11 @@ function poseIbu(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
   const pegang: ArmPose = { bahu: 8 + taut, siku: -88 };
   const kiriAksi: ArmPose = bicara ? { bahu: 6 + noise(f / 24, r.seed + 5) * 22, siku: 30 + noise(f / 24, r.seed + 5) * 60 } : bertaut;
   switch (r.action) {
+    case 'hugging': {
+      // the right arm lies over the child (HugArm); the left one hangs relaxed at her side
+      const relaxed: ArmPose = { bahu: 6 + Math.sin(f / 40), siku: 8 };
+      return { kiri: relaxed, kanan: relaxed };
+    }
     case 'reading-quran':
       return { kiri: { bahu: -16, siku: -70 }, kanan: { bahu: -16, siku: -70 } };
     case 'praying': {
@@ -99,6 +108,8 @@ export const Mother: React.FC<RigProps> = (r) => {
   const w = paletIbu(useLook('mother'));
   const { f, expression, bicara } = r;
   const pose = poseIbu(r);
+  // opening the front door: the left arm stretches down-sideways to the handle
+  if (r.action === 'opening-door') pose.kiri = mixPose(pose.kiri, MOTHER_DOOR_REACH, r.reach ?? 0);
   const kibar = Math.sin(f / 28) * 3 + (r.jalan !== null ? Math.sin(r.jalan * 2) * 3 : 0);
   const kibarBawah = Math.sin(f / 34 + 1) * 4 + (r.jalan !== null ? Math.sin(r.jalan) * 8 : 0);
 
@@ -108,12 +119,15 @@ export const Mother: React.FC<RigProps> = (r) => {
     miring += noiseS(f / 14, r.seed + 4) * 3;
     turun = r.mulut.buka * 1.5;
   }
-  if (expression === 'sad') {
+  if (isSadLike(expression)) {
     miring += 4;
     turun += 3;
   }
   if (expression === 'thinking') miring += 5;
   if (r.action === 'reading-quran') turun += 4;
+  // hugging the child at her side: the right arm is drawn over the child (HugArm), the head leans towards it
+  const hugging = r.action === 'hugging';
+  if (hugging) miring += 7;
   const tanganDepan = r.action !== undefined && r.action !== 'sleeping';
   const alisNaik = bicara ? Math.max(0, noiseS(f / 11, r.seed + 7)) : 0;
 
@@ -154,6 +168,9 @@ export const Mother: React.FC<RigProps> = (r) => {
           <stop offset="1" stopColor={w.abayaGelap} />
         </linearGradient>
       </defs>
+      <g transform={hugging ? `translate(0 ${MOTHER_KNEEL_DROP})` : undefined}>
+      {hugging ? <KneelingAbaya w={w} id={id} /> : (
+      <>
       {/* abaya navy, ujung bawah bergoyang pelan */}
       <path
         d={`M80 186 Q64 290 ${44 + kibarBawah} 386 Q120 400 ${196 + kibarBawah} 386 Q176 290 160 186 Z`}
@@ -168,10 +185,12 @@ export const Mother: React.FC<RigProps> = (r) => {
       <path d={`M${46 + kibarBawah} 380 Q120 394 ${194 + kibarBawah} 380`} stroke={w.abayaAksen} strokeWidth={5} fill="none" strokeLinecap="round" />
       <ellipse cx={100 + (r.jalan !== null ? Math.sin(r.jalan) * 8 : 0)} cy={394} rx={16} ry={7} fill={w.sepatu} />
       <ellipse cx={140 - (r.jalan !== null ? Math.sin(r.jalan) * 8 : 0)} cy={394} rx={16} ry={7} fill={w.sepatu} />
+      </>
+      )}
 
       {/* lengan keluar dari bawah kerudung (saat beraksi, tangan di depan kerudung) */}
       {tanganDepan ? null : tangan(false)}
-      {tanganDepan ? null : tangan(true)}
+      {tanganDepan || hugging ? null : tangan(true)}
 
       {/* kepala + kerudung */}
       <g transform={`translate(0 ${turun}) rotate(${miring} 120 180) translate(120 180) scale(1.12) translate(-120 -180)`}>
@@ -194,6 +213,7 @@ export const Mother: React.FC<RigProps> = (r) => {
         <path d="M80 86 Q120 60 160 86" stroke={w.ciput} strokeWidth={4} fill="none" strokeLinecap="round" />
         <g transform="translate(120 108)">
           <Face
+            frame={f}
             expression={expression}
             gaya="mother"
             kulit={w.kulit}
@@ -207,13 +227,29 @@ export const Mother: React.FC<RigProps> = (r) => {
         </g>
       </g>
 
-      {tanganDepan ? tangan(false) : null}
-      {tanganDepan ? tangan(true) : null}
+      {/* hugging: both arms are drawn around the child (HugArms) */}
+      {tanganDepan && !hugging ? tangan(false) : null}
+      {tanganDepan && !hugging ? tangan(true) : null}
       {r.action === 'reading-quran' ? (
         <g transform={`translate(120 ${258 + Math.sin(f / 30) * 1.5}) scale(1.3)`}>
           <Quran buka />
         </g>
       ) : null}
+      </g>
     </g>
   );
 };
+
+/** Mother kneels to hug a child at its height: drawn this much lower (rig px), the abaya spread on the floor. */
+export const MOTHER_KNEEL_DROP = 80;
+
+/** Kneeling abaya: the upper body down to the hips, and the skirt spread around the knees on the floor. */
+const KneelingAbaya: React.FC<{ w: ReturnType<typeof paletIbu>; id: string }> = ({ w, id }) => (
+  <>
+    <path d="M20 320 Q28 262 76 250 L164 250 Q214 262 222 320 Z" fill={`url(#abaya-${id})`} stroke={w.abayaBayang} strokeWidth={3} strokeLinejoin="round" />
+    <path d="M80 186 Q66 230 70 262 L170 262 Q174 230 160 186 Z" fill={`url(#abaya-${id})`} stroke={w.abayaBayang} strokeWidth={3} strokeLinejoin="round" />
+    <path d="M26 312 Q120 330 216 312" stroke={w.abayaAksen} strokeWidth={5} fill="none" strokeLinecap="round" />
+    <path d="M120 214 L120 300" stroke={w.abayaAksen} strokeWidth={5} strokeLinecap="round" />
+    <path d="M90 262 Q84 290 70 316 M150 262 Q156 290 170 316" stroke={w.abayaBayang} strokeWidth={4} fill="none" strokeLinecap="round" />
+  </>
+);

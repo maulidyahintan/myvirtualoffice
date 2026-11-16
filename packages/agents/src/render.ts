@@ -6,7 +6,6 @@ import {
   ensureDir,
   memorizationFilter,
   pitchFilter,
-  voiceFilter,
   FPS,
   introOutroFrames,
   sceneFrames,
@@ -14,9 +13,12 @@ import {
   loadConfig,
   paths,
   memorizationSegments,
-  speakerVoice,
+  sceneVoiceFilter,
   visualStyle,
+  thumbnailPlan,
   updateEpisode,
+  getEpisode,
+  type CompilationItem,
   type Episode,
   type EpisodeVideoProps,
   type KnownKeys,
@@ -252,17 +254,10 @@ async function siapkanAudioPerScene(ep: Episode, onLine?: (s: string) => void) {
   }
   const files = per.slice(0, jumlah) as string[];
   const jeda = files.map((_, i) => JEDA_PER_ADEGAN + (!hafal && ep.scenes?.[i]?.type === 'question' ? JEDA_PERTANYAAN : 0));
-  // cerita: efek suara per pembicara (Ibu, Mamas, …); memorization: satu efek suara anak-anak untuk semua ayat
+  // story: each speaker's voice, Arabic recitations the memorization voice; memorization: that voice for every verse
   const cfg = loadConfig();
   const memorizationEffect = memorizationFilter(ep, cfg);
-  const efek = files.map((_, i) =>
-    hafal
-      ? memorizationEffect
-      : // AI voices already sound like the character; the effect is only for the owner's own voice
-        ep.characterEffects !== false && ep.scenes?.[i] && !ep.aiVoiceScenes?.[i]
-        ? voiceFilter(speakerVoice(ep.scenes[i].speaker, cfg))
-        : undefined,
-  );
+  const efek = files.map((_, i) => (hafal ? memorizationEffect : sceneVoiceFilter(ep, i, cfg)));
   const { file, mulai, durasi, olahan } = await gabungAudio(ep.id, files, { jeda, rapikan: true, efek, mulaiDari: ep.sceneOffsets }, onLine);
   ep.audioFile = file;
 
@@ -373,13 +368,9 @@ export async function renderEpisode(ep: Episode, onLine?: (s: string) => void): 
   const propsFile = path.join(dir, `${ep.id}.props.json`);
   fs.writeFileSync(propsFile, JSON.stringify(props));
 
-  const pertama = ep.scenes.find((a) => a.characters.length > 0) ?? ep.scenes[0];
+  // each playlist has its own look and episodes vary within it (see thumbnailPlan)
   const thumbProps: KnownKeys<ThumbnailProps> = {
-    text: ep.metadata?.thumbnailText ?? props.title,
-    background: pertama.background,
-    characters: pertama.characters.length ? pertama.characters : ['mother', 'mamas'],
-    ...(memorization ? { subtitle: 'Hafalan Surat' } : {}),
-    expression: 'happy',
+    ...thumbnailPlan(ep, ep.metadata?.thumbnailText ?? props.title, cfg),
     characterLooks: cfg.characterLooks,
   };
   const thumbPropsFile = path.join(dir, `${ep.id}.thumb.json`);
@@ -421,4 +412,70 @@ export async function renderScenePreview(ep: Episode, index: number, onLine?: (s
   await jalankan(['render', 'src/index.ts', 'Episode', path.join(paths.renders(), file), `--props=${previewProps}`, `--frames=${first}-${last}`], onLine);
   fs.rmSync(previewProps, { force: true });
   return file;
+}
+
+/**
+ * Compilation: join the finished videos of other episodes, in order, into one long video. The sources are
+ * re-encoded together (robust against small differences between renders); nothing is re-rendered. Returns
+ * the video file and where each source starts, for the chapter list.
+ */
+export async function renderCompilationVideo(ep: Episode, onLine?: (s: string) => void): Promise<{ video: string; items: CompilationItem[] }> {
+  const items = ep.compilation?.items ?? [];
+  if (items.length < 2) throw new Error('Kompilasi butuh minimal 2 video');
+  const dir = ensureDir(paths.renders());
+  const files = items.map((x) => {
+    let src: Episode;
+    try {
+      src = getEpisode(x.id);
+    } catch {
+      throw new Error(`Video "${x.title}" (${x.id}) sudah tidak ada`);
+    }
+    const file = src.render?.video ? path.join(dir, src.render.video) : '';
+    if (!file || !fs.existsSync(file)) throw new Error(`Video "${x.title}" belum dirender atau filenya hilang`);
+    return file;
+  });
+
+  // where each video starts in the compilation
+  const placed: CompilationItem[] = [];
+  let t = 0;
+  for (const [i, f] of files.entries()) {
+    placed.push({ ...items[i], start: Math.round(t * 10) / 10 });
+    t += await durasiAudio(f);
+  }
+
+  const list = path.join(dir, `${ep.id}.concat.txt`);
+  fs.writeFileSync(list, files.map((f) => `file '${f.replace(/'/g, "'\\''")}'`).join('\n'));
+  const video = `${ep.id}.mp4`;
+  const out = path.join(dir, video);
+  fs.rmSync(out, { force: true });
+  onLine?.(`Menggabungkan ${files.length} video (±${Math.round(t / 60)} menit)`);
+  const log = await ffmpeg([
+    '-hide_banner', '-loglevel', 'error', '-y',
+    '-f', 'concat', '-safe', '0', '-i', list,
+    // same size & frame rate for every part, in case an older render differs (Remotion's ffmpeg has no
+    // pad/fps filters; all sources are 16:9 already, so a plain scale doesn't distort)
+    '-vf', 'scale=w=1920:h=1080', '-r', '30',
+    '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p',
+    '-c:a', 'aac', '-b:a', '192k', '-ar', '48000',
+    '-movflags', '+faststart',
+    out,
+  ]);
+  fs.rmSync(list, { force: true });
+  if (!fs.existsSync(out)) throw new Error(`Gagal menggabungkan video: ${log.trim().split("\n").slice(-4).join(" | ")}`);
+  return { video, items: placed };
+}
+
+/** Thumbnail of a video (compilations too) from its metadata text, in its playlist cover style. */
+export async function renderThumbnail(ep: Episode, onLine?: (s: string) => void): Promise<string> {
+  const cfg = loadConfig();
+  const dir = ensureDir(paths.renders());
+  const thumbProps: KnownKeys<ThumbnailProps> = {
+    ...thumbnailPlan(ep, ep.metadata?.thumbnailText ?? ep.idea.title, cfg),
+    characterLooks: cfg.characterLooks,
+  };
+  const thumbPropsFile = path.join(dir, `${ep.id}.thumb.json`);
+  fs.writeFileSync(thumbPropsFile, JSON.stringify(thumbProps));
+  const thumbnail = `${ep.id}.png`;
+  await jalankan(['still', 'src/index.ts', 'Thumbnail', path.join(dir, thumbnail), `--props=${thumbPropsFile}`], onLine);
+  return thumbnail;
 }

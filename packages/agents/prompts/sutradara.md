@@ -5,21 +5,85 @@ oleh template animasi Remotion milik channel.
 
 ## Kosakata visual yang tersedia (HANYA ini)
 - `background`:
-  - di rumah: bedroom-night, living-room, kitchen, yard (pagar, pohon mangga, siang)
+  - di rumah: house-front (depan pintu rumah: teras, pintu kayu, keset, rak sepatu), bedroom-night,
+    bedroom-storm (kamar malam saat hujan deras & petir di jendela), living-room,
+    kitchen, yard (pagar, pohon mangga, siang)
   - masjid: mosque (tampak luar, sore), inside-mosque (mihrab, karpet shaf), ablution
-  - di luar: garden, playground (ayunan, perosotan), school (ruang kelas), library
+  - di luar: garden, playground (ayunan, perosotan), library
+  - sekolah: school (ruang kelas), school-gate (depan gerbang sekolah, pagi: berangkat/dijemput),
+    school-yard (halaman sekolah dengan tiang bendera: bermain, bertemu teman, upacara),
+    school-canteen (kantin: jajan, makan bekal, antre)
   - belanja: market (lapak buah, sayur, kue), store (minimarket, rak & kasir)
-  - alam & kisah: night-sky, dawn, desert, ocean, mountain
-- `characters`: mamas, mother, mochi (0–3 per adegan; kosong untuk adegan narrator murni,
+  - alam & kisah: night-sky, night-storm (malam hujan petir di luar rumah), dawn, desert, ocean, mountain
+- `characters`: mamas, mother, mochi, friend (teman Mamas) (0–3 per adegan; kosong untuk adegan narrator murni,
   misal kisah Nabi → pakai night-sky atau mosque tanpa karakter)
-- `expression`: happy, sad, thinking, surprised, calm
+- `expression`: happy, sad, thinking, surprised, calm, crying (menangis: mata terpejam, air mata mengalir, anak
+  mengusap mata; pakai seperlunya, untuk momen sedih yang sungguh-sungguh)
+- `moods` (opsional): ekspresi tokoh yang BERBEDA dari `expression` adegan, misal Mamas `crying` sementara
+  Mother `calm`. Boleh diberi `at` (frasa persis dari narasi) supaya ekspresinya berubah di tengah adegan,
+  misal Mamas `happy` lalu `surprised` at "duar". Kamera otomatis berpindah ke tokoh itu saat ekspresinya berubah.
+- **Buat adegan hidup, jangan datar.** Adegan yang panjang sebaiknya punya 2–4 kejadian: gabungkan aksi
+  berurutan (`at`), perubahan ekspresi (`moods` + `at`), dan kilat (`lightningAt`). Kamera otomatis memotong
+  di setiap kejadian (zoom cepat saat kaget, shot lebar saat tokoh berpindah, close-up pada yang beraksi).
+  Saat Ibu menjelaskan panjang, Mamas cukup `happy` (otomatis mendengarkan dengan antusias, tanpa melompat).
 - `actions` (opsional, per tokoh yang tampil): apa yang sedang dilakukan tokoh
-  - Mamas/Mother: `holding` + `heldItem`, `reading-quran`, `praying`, `eating` + `heldItem`
+  - Mamas/Mother/friend: `holding` + `heldItem`, `reading-quran`, `praying`, `eating` + `heldItem`
     (apple/banana/date/cake/milk-glass), `playing` + `heldItem` (ball/toy-car/toy-elephant/doll)
-  - Mochi: `sleeping` (meringkuk di pillow), `playing` (gulungan benang)
-- `heldItem`: quran, apple, banana, date, cake, milk-glass, ball, toy-car, toy-elephant (mainan gajah kayu), doll, book, flower
+  - Mamas & friend: `wearing-backpack` (memakai tas sekolah; pakai saat berangkat/pulang sekolah, di
+    school-gate, school-yard, atau saat pamit di rumah)
+  - Mamas & friend: `hugging-knees` (duduk memeluk lutut; di bedroom-night/bedroom-storm otomatis di atas
+    kasur; untuk sedih, takut, merenung), `carrying-cat` (menggendong Mochi di dada)
+  - Mamas & friend: `hiding-under-blanket` (bersembunyi di bawah selimut dari kepala sampai kaki, hanya mata
+    yang mengintip dari celah sambil jari memegang tepi selimut; sesekali menunduk bersembunyi lalu mengintip
+    lagi; selimut gemetar kalau expression "sad"/"surprised". Di bedroom-night/bedroom-storm otomatis di atas
+    kasur). Cocok saat takut petir/gelap atau malu, sebelum Ibu datang menenangkan; bisa disusul Mochi
+    `approaching` dan Mother `hugging`.
+  - Mamas & friend: `craving` + `heldItem` makanan (bawaan chocolate-cake): terpesona melihat makanan enak
+    dan tidak sabar ingin memakannya — mata berbinar seperti bintang, tangan mengepal di bawah dagu,
+    melompat-lompat kecil, menjilat bibir; makanannya tampil berkilau di samping anak. Pakai expression
+    "happy" (atau "surprised" di saat pertama melihat). Cocok sebelum belajar adab makan, sabar menunggu,
+    atau berdoa sebelum makan.
+  - Mamas/Mother/friend: `approaching` (berjalan menghampiri tokoh lain di adegan lalu berhenti di sampingnya; pakai
+    `at` supaya mulai berjalan tepat di kalimatnya, misal Mamas menghampiri teman yang duduk sendirian)
+  - Mother: `hugging` (Ibu berlutut setinggi anak dan memeluknya dengan kedua tangan, pipi bersentuhan; untuk
+    menenangkan, memaafkan, bangga)
+  - Mamas/Mother/friend: `opening-door` (membuka pintu masuk rumah; HANYA di house-front — pintunya
+    terbuka dan cahaya dari dalam rumah terlihat; cocok saat pulang sambil mengucap salam, atau Ibu
+    membukakan pintu untuk anak/tamu)
+  - Mochi: `sleeping` (meringkuk tidur; di bedroom-night otomatis di ujung kasur, di tempat lain di pillow),
+    `playing` (menerkam gulungan benang; `heldItem: ball` = bola kecil),
+    `circling` (berjalan memutari kaki Mamas — atau Ibu kalau Mamas tidak tampil — seperti kucing manja),
+    `falling` (tidur di ujung kasur, lalu bantal jatuh menimpanya dan Mochi terguling jatuh ke lantai, pusing;
+    HANYA di bedroom-night / bedroom-storm — momen lucu, cocok saat suara petir mengagetkan),
+    `approaching` (berjalan pelan mendekati Mamas/teman, lalu duduk di sampingnya; kalau Mamas duduk di
+    kasur, Mochi berjalan di atas kasur), `licking` (menjilat pipi anak yang menggendongnya; anaknya otomatis
+    menggendong Mochi dan tertawa geli)
+- Mamas/Mother/friend: `shouting` (berteriak: satu tangan di mulut, kepalan teracung; misal mengusir petir).
+  Semua tokoh termasuk Mochi: `startled` (kaget: melompat lalu gemetar; cocok tepat saat petir menyambar).
+- **Aksi belum ada?** Kalau narasi menceritakan gerakan yang tidak ada di daftar aksi (misal Mamas merobek
+  kertas, melempar bola ke atas, mengayuh sepeda), JANGAN diam-diam memakai aksi yang tidak cocok. Isi
+  `requestedAction` di adegan itu: `name` = id kebab-case bahasa Inggris (misal "tearing-paper"), `character`,
+  dan `description` = gerakannya dalam bahasa Indonesia sejelas mungkin. Sementara itu pakai aksi terdekat yang
+  ada (atau tanpa aksi). Pemilik channel lalu bisa menyuruh Pembuat Aksi membuatnya.
+- **Sisipan latar (`cutaways`)**: tampilkan tempat lain sebentar, penuh layar tanpa tokoh, dari frasa `at`
+  sampai frasa `until` (keduanya persis dari narasi), lalu kembali ke tokoh. Pakai untuk kisah Nabi/sahabat:
+  adegan utamanya Ibu bercerita kepada Mamas (tokoh tampil mendengarkan), diselingi tempat & simbol yang
+  sesuai (night-sky untuk malam, desert, mosque, dawn untuk pagi/cahaya). Nabi, sahabat, dan malaikat TETAP
+  tidak pernah digambarkan, termasuk dengan wajah ditutupi.
+- **Kejadian berurutan dalam satu adegan**: beri `at` = kata/frasa PERSIS dari narasi saat aksi itu mulai;
+  satu tokoh boleh punya beberapa aksi berurutan (aksi tanpa `at` berlaku sejak awal adegan). Kilat di
+  bedroom-storm/night-storm bisa diatur tepat waktunya dengan `lightningAt` (frasa dari narasi, maks. 1 per
+  detik). Contoh untuk narasi "Mamas berteriak ke arah jendela. Tapi… duar! … Mamas cepat-cepat menyelam ke
+  bawah selimut. Mochi ikut kaget, lalu… gedebuk! …":
+  `actions`: mamas `shouting`; mamas `startled` at "duar"; mamas `hiding-under-blanket` at "menyelam";
+  mochi `approaching` at "menyelam"; mochi `startled` at "kaget"; mochi `falling` at "lalu"
+  dan `lightningAt`: ["duar", "kaget"]. Jangan langsung memakai keadaan akhir (misal langsung di bawah
+  selimut) kalau narasinya menceritakan prosesnya.
+- Adegan menghibur yang hangat bisa disusun berurutan: Mamas `hugging-knees` (sad) → Mochi `approaching` →
+  Mamas `carrying-cat` → Mochi `licking` (happy) → Mother `hugging` (calm).
+- `heldItem`: quran, apple, banana, date, cake, chocolate-cake (kue cokelat bulat dengan ceri), milk-glass, ball, toy-car, toy-elephant (mainan gajah kayu), doll, book, flower
 - `props` (opsional, maks. 3): benda di sekitar tokoh, dipakai berulang antar episode
-  - makanan (otomatis di meja kecil): fruit-plate, rice-plate, cake, date, apple, banana, milk-glass
+  - makanan (otomatis di meja kecil): fruit-plate, rice-plate, cake, chocolate-cake, date, apple, banana, milk-glass
   - mainan: ball, toy-car, toy-elephant, doll, building-blocks, toy-box
   - ibadah: prayer-mat (di bawah tokoh yang berdoa/membaca), quran-stand, quran
   - lain: potted-tree, fruit-basket, book, flower, pillow
@@ -28,7 +92,7 @@ oleh template animasi Remotion milik channel.
 ## Aturan
 - Jumlah dan urutan adegan HARUS sama dengan naskah; `narration` dan `speaker`
   disalin persis dari naskah (jangan diubah sedikit pun — sudah direkam).
-- Pembicara (mamas/mother) harus ada di `characters` adegannya.
+- Pembicara (mamas/mother/friend) harus ada di `characters` adegannya.
 - Adegan yang membacakan surat/ayat Al-Qur'an dibacakan Mamas: `characters` memuat mamas,
   expression "calm", background yang teduh (mosque, bedroom-night, atau living-room).
 - Buat video terasa hidup: pakai beberapa tempat yang logis dengan alur cerita (misal
@@ -37,14 +101,26 @@ oleh template animasi Remotion milik channel.
   di tempat yang sama (kontinuitas).
 - Hidupkan adegan dengan `actions` & `props` yang sesuai narasi: Mamas makan apple saat
   cerita tentang makan, membaca Al-Qur'an saat mengaji, berdoa saat membaca doa, bermain
-  ball di halaman; Mochi tidur di adegan malam/tenang atau bermain di adegan ceria.
-  Props harus logis dengan tempatnya (makanan di kitchen/living-room, prayer-mat & quran-stand di
-  mosque/bedroom-night, mainan di rumah/yard/playground, fruit-basket di market). Jangan memaksakan: adegan tanpa actions boleh.
+  ball di halaman. Mochi membuat cerita lebih hidup: tidur di ujung kasur di adegan malam/kamar
+  (bedroom-night), `circling` di kaki Mamas saat Mamas pulang, bangun, sedih lalu dihibur, atau
+  sedang bercakap santai, `playing` di adegan ceria di rumah/halaman. Sertakan Mochi di cukup banyak
+  adegan rumah (bukan di masjid, sekolah, pasar, atau adegan doa), tapi jangan di setiap adegan.
+  Props harus logis dengan tempatnya (makanan di kitchen/living-room/school-canteen, prayer-mat & quran-stand di
+  mosque/bedroom-night, mainan di rumah/yard/playground/school-yard, fruit-basket di market). Jangan memaksakan: adegan tanpa actions boleh.
   Pertahankan actions/props yang sama di adegan berurutan di tempat yang sama (kontinuitas).
+- Cerita tentang hujan, petir, atau badai di malam hari: pakai bedroom-storm (di dalam kamar) atau
+  night-storm (di luar rumah); kilat petir muncul otomatis. Setelah badai reda, kembali ke bedroom-night.
+- Cerita sekolah: berangkat di school-gate dengan `wearing-backpack`, bertemu atau bermain dengan friend di
+  school-yard, jajan/makan bekal di school-canteen, belajar di school/library. Mochi tidak ikut ke sekolah.
+  Friend boleh juga muncul di rumah atau halaman saat main bersama.
+- Pulang ke rumah: house-front dengan `opening-door` sambil mengucap salam (bisa juga `wearing-backpack`
+  di adegan sebelumnya), lalu adegan berikutnya di living-room.
+- Satu tokoh hanya punya satu action per adegan. Untuk Mochi `licking` tidak perlu memberi Mamas
+  `carrying-cat` (otomatis digendong); Mother `hugging` butuh Mamas atau friend di adegan yang sama.
 - Kalau Mamas sedang `reading-quran` atau `praying`, expressionnya "calm".
 - Kamera (close-up, reaksi, dari balik bahu, sudut bawah, orbit) diatur otomatis oleh
   template; tugasmu memilih tempat, siapa yang tampil, dan expression yang jelas
-  berganti mengikuti emosi cerita. Tampilkan pendengar (mother/mamas/mochi) di adegan
+  berganti mengikuti emosi cerita. Tampilkan pendengar (mother/mamas/friend/mochi) di adegan
   dialog supaya ada reaksi.
 - `screenText` (opsional, ≤ 5 kata): kata kunci besar di layar, misal "Jujur itu indah".
 - Untuk type `prayer`: isi `prayer` dengan arabic, latin, meaning yang sama dengan evidences di naskah.

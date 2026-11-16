@@ -134,12 +134,36 @@ export interface Scene {
   props?: SceneProp[];
   /** What specific characters are doing (holding items, reading Quran, sleeping, ...). */
   actions?: CharacterAction[];
+  /** Words of the narration at which lightning flashes (storm backgrounds only; at most one per second). */
+  lightningAt?: string[];
+  /**
+   * Expression of one character that differs from the scene's `expression` (e.g. Mamas crying while Mother
+   * stays calm), from the words `at` on (whole scene without `at`).
+   */
+  moods?: CharacterMood[];
+  /**
+   * Other places shown full screen for a while, without the characters (e.g. the night sky, the desert, the
+   * dawn while a story about the Prophet ﷺ is told), from the words `at` until the words `until`.
+   */
+  cutaways?: { background: Background; at: string; until?: string }[];
+  /** Owner's corrections to when each subtitle line appears (seconds, + = later), per line. */
+  subtitleShifts?: (number | null)[];
+  /**
+   * A movement the story needs that no action covers yet (e.g. tearing a book): the Director asks for it to
+   * be built, and meanwhile uses the closest existing action.
+   */
+  requestedAction?: { name: string; character: Character; description: string };
   /**
    * AI illustration of what is happening (story told by the narrator, an object being discussed). Used
    * only when the episode's visual style is 'ai-illustration'; the scene then shows the picture full
    * screen instead of the animated characters.
    */
   illustration?: SceneIllustration;
+  /**
+   * Owner chose the AI voice for this scene although it contains an Arabic recitation (e.g. a short
+   * repeat-after-me of a prayer in Latin letters); the scene then no longer asks for an own recording.
+   */
+  aiVoiceAllowed?: boolean;
 }
 
 export interface SceneIllustration {
@@ -152,11 +176,23 @@ export interface SceneIllustration {
 /** 'animation' = drawn characters & backgrounds (default); 'ai-illustration' = plus AI pictures for key scenes. */
 export type VisualStyle = 'animation' | 'ai-illustration';
 
+export interface CharacterMood {
+  character: Character;
+  expression: Expression;
+  /** Words of the narration from which this expression shows. */
+  at?: string;
+}
+
 export interface CharacterAction {
   character: Character;
   action: Action;
   /** Item being held/eaten/played with */
   heldItem?: HeldItem;
+  /**
+   * Words of the narration at which this action starts (e.g. "menyelam"); without it the action lasts the
+   * whole scene. A character can have several actions in one scene, each starting at its own words.
+   */
+  at?: string;
 }
 
 export interface YouTubeMetadata {
@@ -170,6 +206,16 @@ export interface LogEntry {
   time: string;
   by: string;
   message: string;
+}
+
+/** One video inside a compilation, in playing order. */
+export interface CompilationItem {
+  /** Source episode id */
+  id: string;
+  /** Title shown as the chapter name */
+  title: string;
+  /** Second where it starts in the compilation; filled by the render */
+  start?: number;
 }
 
 export interface Episode {
@@ -200,6 +246,8 @@ export interface Episode {
   previousRecordings?: { narration: string; file: string | null; offset: number | null; ai?: boolean }[];
   scenes?: Scene[];
   metadata?: YouTubeMetadata;
+  /** Videos joined into this compilation (only for compilation type), in playing order. */
+  compilation?: { items: CompilationItem[] };
   /** Verse text + visuals (only for memorization type) */
   memorization?: {
     surahName: string;
@@ -237,6 +285,8 @@ export interface Episode {
   /** false = no voice effects (story: character effects per scene, memorization: children's voice). Default: use effects. */
   characterEffects?: boolean;
   youtube?: { videoId: string; url: string; publishTime?: string; playlist?: { name: string; id: string } };
+  /** Same video on the connected Facebook Page: standard video as a Page video, Shorts as a Reel. */
+  facebook?: { videoId: string; url: string; kind: 'video' | 'reel'; publishTime?: string; pageId: string };
   /** Publish time selected when video was approved (ISO); holds slot during upload. */
   selectedSchedule?: string;
   /**
@@ -275,6 +325,8 @@ export interface EpisodeVideoProps {
   sceneFrames?: number[];
   introFrame?: number;
   outroFrame?: number;
+  /** Speed of the opening music so the whole track fits the opening (1 = normal). */
+  introMusicRate?: number;
 }
 
 export type RecordingMode = 'sequential' | 'per-scene';
@@ -297,6 +349,14 @@ export interface ThumbnailProps {
   expression: Expression;
   /** Character colors from channel settings. */
   characterLooks?: CharacterLooks;
+  /** AI illustration (path in packages/video/public) used instead of the drawn background. */
+  illustration?: string;
+  /** Playlist label shown as a pill above the title, e.g. "🕋 ASBABUN NUZUL". */
+  badge?: string;
+  /** Playlist accent color (pill, title outline, bottom stripe). */
+  accent?: string;
+  /** Text on the right and characters on the left (alternates between episodes for variety). */
+  mirror?: boolean;
 }
 
 /** Single publish time in a day, for specific format or all. */
@@ -306,12 +366,21 @@ export interface PublishSlot {
   format: Format | 'all';
 }
 
+/** Content of the regular-video slot on one weekday. */
+export type DayContent = ContentType | 'all';
+
 export interface PublishPlan {
   /** Maximum videos published per day (all formats) */
   videosPerDay: number;
   /** Publish days, 0 = Sunday … 6 = Saturday */
   days: number[];
   slots: PublishSlot[];
+  /**
+   * What the regular-video (16:9) slot carries on each weekday, index 0 = Sunday … 6 = Saturday: a story,
+   * a memorization video, a compilation, or anything ('all'). Empty = the default week (see weekPlan).
+   * Shorts are not affected.
+   */
+  weekPlan?: DayContent[];
   /** Channel Manager explanation (Markdown) */
   reason?: string;
   by: 'channel-manager' | 'owner';
@@ -340,6 +409,7 @@ export interface CharacterLooks {
   mamas?: { skin?: string; cap?: string; shirt?: string; pants?: string };
   mother?: { skin?: string; hijab?: string; dress?: string };
   mochi?: { fur?: string; belly?: string };
+  friend?: { skin?: string; hair?: string; shirt?: string; pants?: string };
 }
 
 export interface AppConfig {
@@ -356,6 +426,8 @@ export interface AppConfig {
   }[];
   /** Cache playlist name → YouTube playlist ID (filled automatically when playlist found/created). */
   youtubePlaylists?: Record<string, string>;
+  /** Target dates (YYYY-MM-DD) the owner wants each platform to be monetized by. */
+  monetizationGoals?: { youtube?: string; facebook?: string };
   maxAutoRevisions: number;
   defaultPublishTime: string;
   timeZone: string;
@@ -364,7 +436,7 @@ export interface AppConfig {
   /** Publish schedule plan from Channel Manager (owner can edit); basis for default schedule when approving video. */
   publishPlan?: PublishPlan;
   /** Voice effect per speaker (overrides DEFAULT_CHARACTER_VOICE). */
-  characterVoices?: Partial<Record<'narrator' | 'mother' | 'mamas' | 'mochi', { pitch: number; tempo: number }>>;
+  characterVoices?: Partial<Record<Speaker, { pitch: number; tempo: number }>>;
   /** Name & personality per speaker, read by the agents (overrides DEFAULT_CHARACTER_PROFILES). */
   characters?: Partial<Record<Speaker, CharacterProfile>>;
   /** Colors of the drawn characters (overrides DEFAULT_CHARACTER_LOOKS). */

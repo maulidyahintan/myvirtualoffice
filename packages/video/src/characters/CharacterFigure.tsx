@@ -5,6 +5,10 @@ import { eatingPhase, eyelid, talkingMouth, type Mouth, type RigProps } from './
 import { Mother } from './Mother';
 import { Mamas } from './Mamas';
 import { Mochi } from './Mochi';
+import { Friend } from './Friend';
+import { cravingHop } from './craving';
+import { shoutMouth, startleJump, startleTremble } from './reactions';
+import { sobBounce } from './emotion';
 
 /** Cara karakter muncul di adegan. */
 export type Entrance = 'kiri' | 'kanan' | 'muncul' | 'ada';
@@ -26,9 +30,19 @@ interface Props {
   diam?: boolean;
   action?: Action;
   heldItem?: HeldItem;
+  /** fase langkah dari luar (tokoh yang terus berjalan, misal Mochi berputar di kaki Mamas) */
+  langkah?: number;
+  /** a child carrying Mochi (drawn in the child's arms) */
+  carriedCat?: 'calm' | 'licking';
+  /** opening the front door: arm stretched to the handle (0..1) */
+  reach?: number;
+  /** scene frame at which the current action started (actions that change during the scene) */
+  actionStart?: number;
+  /** someone else is talking: a happy child listens keenly instead of hopping */
+  listening?: boolean;
 }
 
-const SEED: Record<KarakterId, number> = { mamas: 1, mother: 2, mochi: 3 };
+const SEED: Record<KarakterId, number> = { mamas: 1, mother: 2, mochi: 3, friend: 4 };
 export const DURASI_JALAN = 34;
 
 export const CharacterFigure: React.FC<Props> = ({
@@ -43,6 +57,11 @@ export const CharacterFigure: React.FC<Props> = ({
   diam,
   action,
   heldItem,
+  langkah,
+  carriedCat,
+  reach,
+  actionStart = 0,
+  listening = false,
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -68,6 +87,7 @@ export const CharacterFigure: React.FC<Props> = ({
   } else if (cara === 'muncul') {
     skalaMuncul = spring({ frame: frame - (offset % 9), fps, config: { damping: 11, stiffness: 140 } });
   }
+  if (jalan === null && langkah !== undefined) jalan = langkah;
 
   // --- napas, pindah tumpuan, tekanan saat bicara
   const napas = Math.sin(f / 24);
@@ -90,7 +110,16 @@ export const CharacterFigure: React.FC<Props> = ({
       naik += Math.sin(t * Math.PI) * 30;
       regang += Math.sin(t * Math.PI) * 0.08;
     }
-    if (id === 'mamas' && expression === 'happy' && !bicara && !action) {
+    // can't wait to eat: quick little hops
+    if (action === 'craving') naik += cravingHop(f);
+    // crying: the shoulders jerk with every sob
+    naik += sobBounce(expression, f);
+    // fright: a jump the moment it happens, then trembling
+    if (action === 'startled') {
+      naik += startleJump(frame - actionStart);
+      geserMasuk += startleTremble(frame - actionStart);
+    }
+    if ((id === 'mamas' || id === 'friend') && expression === 'happy' && !bicara && !action && !listening) {
       const p = (f % 50) / 50;
       if (p < 0.4) {
         const t = p / 0.4;
@@ -105,17 +134,21 @@ export const CharacterFigure: React.FC<Props> = ({
   const sx = (1 - napas * 0.006 + tekanBicara * 0.5 - regang * 0.6) * skalaMuncul;
 
   const rig: RigProps = {
-    expression,
+    expression: action === 'startled' ? 'surprised' : expression,
     bicara,
     lambai,
     f,
     tutup: eyelid(f, seed),
-    mulut: bicara && id !== 'mochi' ? talkingMouth(f, seed) : action === 'eating' ? mulutMakan(f) : { buka: 0, bulat: 0 },
+    mulut: mouthFor(id, f, seed, bicara, action),
     lihatX: lihat,
     seed,
     jalan,
     action,
     heldItem,
+    carriedCat,
+    reach,
+    actionFrames: frame - actionStart,
+    listening,
   };
 
   return (
@@ -134,10 +167,19 @@ export const CharacterFigure: React.FC<Props> = ({
         {id === 'mamas' && <Mamas {...rig} />}
         {id === 'mother' && <Mother {...rig} />}
         {id === 'mochi' && <Mochi {...rig} />}
+        {id === 'friend' && <Friend {...rig} />}
       </g>
     </svg>
   );
 };
+
+/** Mouth for the frame: shouting wide open, talking, eating, else closed. */
+function mouthFor(id: KarakterId, f: number, seed: number, bicara: boolean, action?: Action): Mouth {
+  if (action === 'shouting') return shoutMouth(f);
+  if (bicara && id !== 'mochi') return talkingMouth(f, seed);
+  if (action === 'eating') return mulutMakan(f);
+  return { buka: 0, bulat: 0 };
+}
 
 /** Mouth saat makan: terbuka menyambut makanan, lalu mengunyah. */
 function mulutMakan(f: number): Mouth {
@@ -148,4 +190,4 @@ function mulutMakan(f: number): Mouth {
 }
 
 /** Tinggi relatif tiap karakter supaya proporsinya masuk akal. */
-export const CHARACTER_SCALE: Record<KarakterId, number> = { mamas: 0.82, mother: 1.22, mochi: 0.5 };
+export const CHARACTER_SCALE: Record<KarakterId, number> = { mamas: 0.82, mother: 1.22, mochi: 0.5, friend: 0.86 };

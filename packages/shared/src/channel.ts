@@ -8,7 +8,7 @@ import {
   DEFAULT_CHARACTER_PROFILES,
   SPEAKERS,
 } from './constants.ts';
-import type { AppConfig, Background, CharacterLooks, CharacterProfile, Episode, RecordingMode, Scene, Speaker, VisualStyle } from './types.ts';
+import type { Action, AppConfig, Background, Character, CharacterLooks, CharacterProfile, Episode, Evidence, RecordingMode, Scene, Speaker, VisualStyle } from './types.ts';
 
 export function characterProfile(cfg: AppConfig, id: Speaker): CharacterProfile {
   const own = cfg.characters?.[id];
@@ -28,6 +28,7 @@ export function characterLooks(cfg: AppConfig): Required<{ [K in keyof Character
     mamas: { ...DEFAULT_CHARACTER_LOOKS.mamas, ...own.mamas },
     mother: { ...DEFAULT_CHARACTER_LOOKS.mother, ...own.mother },
     mochi: { ...DEFAULT_CHARACTER_LOOKS.mochi, ...own.mochi },
+    friend: { ...DEFAULT_CHARACTER_LOOKS.friend, ...own.friend },
   };
 }
 
@@ -83,21 +84,112 @@ function hasArabicRecitation(text: string): boolean {
   return ARABIC_MARKS.test(text) || (text.match(ARABIC_WORDS)?.length ?? 0) >= 2;
 }
 
+const indonesianWords = (text: string) => text.match(INDONESIAN_WORDS)?.length ?? 0;
+
+/** Lowercase letters only, to compare a narration with a prayer's Latin text. */
+const lettersOnly = (text: string) => text.toLowerCase().replace(/[^a-z]/g, '');
+
+type SpokenScene = Pick<Scene, 'type' | 'narration'> & { prayer?: { latin?: string }; aiVoiceAllowed?: boolean };
+
+/** Whether the spoken narration itself contains an Arabic recitation (what is said, not what is shown). */
+export function speaksArabic(scene: SpokenScene): boolean {
+  if (hasArabicRecitation(scene.narration)) return true;
+  // the prayer card's Latin wording read aloud, even without recognisable words or marks
+  const latin = lettersOnly(scene.prayer?.latin ?? '');
+  if (latin.length >= 12 && lettersOnly(scene.narration).includes(latin.slice(0, 12))) return true;
+  // a prayer scene whose narration is not clearly Indonesian is treated as a recitation, to be safe
+  if (scene.type === 'prayer' || scene.prayer) return indonesianWords(scene.narration) < 3 || (scene.narration.match(ARABIC_WORDS)?.length ?? 0) > 0;
+  return false;
+}
+
 /**
- * Scenes the AI voice must NOT read: prayers and anything with an Arabic recitation (script, marked or
- * plain transliteration), because TTS gets makhraj & tajwid wrong. These stay for the owner to record.
+ * Scenes the AI voice must NOT read: the narration contains an Arabic recitation (script, marked or plain
+ * transliteration, or the prayer's Latin wording), because TTS gets makhraj & tajwid wrong. A prayer scene
+ * that only speaks the meaning in Indonesian may use the AI voice; its prayer card still shows the Arabic.
  */
-export function needsHumanVoice(scene: Pick<Scene, 'type' | 'narration'> & { prayer?: unknown }): boolean {
-  return scene.type === 'prayer' || Boolean(scene.prayer) || hasArabicRecitation(scene.narration);
+export function needsHumanVoice(scene: SpokenScene): boolean {
+  // the owner may decide the AI voice is good enough for this scene
+  if (scene.aiVoiceAllowed) return false;
+  return speaksArabic(scene);
 }
 
 /**
  * A scene that mixes an Arabic recitation with Indonesian sentences (intro or meaning). Every recitation
  * must be a scene of its own, so it can be recorded/uploaded separately and the AI voice can read the rest.
  */
-export function mixesArabicAndIndonesian(scene: Pick<Scene, 'type' | 'narration'>): boolean {
-  if (!(scene.type === 'prayer' || hasArabicRecitation(scene.narration))) return false;
-  return (scene.narration.match(INDONESIAN_WORDS)?.length ?? 0) >= 3;
+export function mixesArabicAndIndonesian(scene: SpokenScene): boolean {
+  // read entirely by the AI voice: no separate recitation upload, so no need to split it
+  if (scene.aiVoiceAllowed) return false;
+  const recites = hasArabicRecitation(scene.narration) || (scene.prayer?.latin ? speaksArabic({ ...scene, type: 'story', prayer: scene.prayer }) : false);
+  return recites && indonesianWords(scene.narration) >= 3;
+}
+
+/**
+ * The script's evidence (prayer, verse, dzikir) whose Latin wording this narration recites, so a scene
+ * that reads it aloud can show its Arabic text. Matched on the opening of the Latin text, which is enough
+ * for a repeated first half ("Ayo ulang! Alhamdulillahilladzi kasani...").
+ */
+export function recitedEvidence(narration: string, evidences: Evidence[]): Evidence | undefined {
+  const spoken = lettersOnly(narration);
+  return evidences.find((e) => {
+    const latin = lettersOnly(e.latin ?? '');
+    return Boolean(e.arabicText) && latin.length >= 12 && spoken.includes(latin.slice(0, 12));
+  });
+}
+
+/**
+ * Give every scene that recites one of the script's evidences aloud a prayer card with its Arabic text,
+ * when the Director left it out. The Arabic comes from the reviewed evidence, never written anew by AI.
+ * Returns the 0-based indexes of the scenes that got a card.
+ */
+export function fillPrayerCards(scenes: Scene[], evidences: Evidence[]): number[] {
+  const filled: number[] = [];
+  scenes.forEach((s, i) => {
+    if (s.prayer || !speaksArabic(s)) return;
+    const e = recitedEvidence(s.narration, evidences);
+    if (!e?.arabicText) return;
+    s.prayer = { arabic: e.arabicText, latin: e.latin ?? '', meaning: `${e.translation} (${e.source.split(/[,;]/)[0].trim()})` };
+    s.type = 'prayer';
+    filled.push(i);
+  });
+  return filled;
+}
+
+/** The drawn children. */
+export const CHILDREN: readonly Character[] = ['mamas', 'friend'];
+
+/**
+ * Who may perform the actions that not everybody can do. Actions missing here are for Mamas, Mother and the
+ * friend (not the cat). The Director sometimes gives a cat action to Mamas, or a hug to the cat.
+ */
+const ACTION_PERFORMERS: Partial<Record<Action, readonly Character[]>> = {
+  sleeping: ['mochi'],
+  circling: ['mochi'],
+  falling: ['mochi'],
+  // Mochi walks up to a child; a child or Mother walks up to the first other person in the scene
+  approaching: ['mochi', 'mamas', 'mother', 'friend'],
+  licking: ['mochi'],
+  playing: ['mamas', 'mother', 'mochi', 'friend'],
+  'wearing-backpack': CHILDREN,
+  'hugging-knees': CHILDREN,
+  'carrying-cat': CHILDREN,
+  craving: CHILDREN,
+  'hiding-under-blanket': CHILDREN,
+  startled: ['mamas', 'mother', 'mochi', 'friend'],
+  hugging: ['mother'],
+};
+
+/** Actions only the cat can do (curl up asleep, circle someone's legs, fall off the bed, come closer, lick). */
+export const MOCHI_ONLY_ACTIONS: readonly Action[] = (Object.keys(ACTION_PERFORMERS) as Action[]).filter(
+  (a) => ACTION_PERFORMERS[a]?.length === 1 && ACTION_PERFORMERS[a]?.[0] === 'mochi',
+);
+/** Actions only the children can do (school bag, hugging their knees, carrying the cat). */
+export const CHILD_ONLY_ACTIONS: readonly Action[] = (Object.keys(ACTION_PERFORMERS) as Action[]).filter((a) => ACTION_PERFORMERS[a] === CHILDREN);
+
+/** Whether a character can perform this scene action. */
+export function canPerform(character: Character, action: Action): boolean {
+  const performers = ACTION_PERFORMERS[action];
+  return performers ? performers.includes(character) : character !== 'mochi';
 }
 
 /** Visual style used when rendering this episode (episode choice, else the channel default). */

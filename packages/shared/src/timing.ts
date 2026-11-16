@@ -11,11 +11,11 @@ const QUESTION_PAUSE_SECONDS = 3; // Child given time to think
 const RECORDED_WORDS_PER_SECOND = 1.2;
 
 /**
- * Script length limits (narration words). Standard videos stay under 5 minutes: 320 words at the
- * recorded pace ≈ 4.4 minutes of content, plus intro/outro.
+ * Script length limits (narration words). Standard videos run 5–8 minutes: at the recorded pace
+ * 350 words ≈ 4:50 and 560 words ≈ 7:45 of content, plus intro/outro.
  */
 export const SCRIPT_WORD_LIMIT: Record<Format, { min: number; max: number }> = {
-  standard: { min: 220, max: 320 },
+  standard: { min: 350, max: 560 },
   short: { min: 45, max: 65 },
 };
 
@@ -70,6 +70,35 @@ export function sceneFrames(scenes: Scene[], audioDurationSeconds?: number, scen
     const seconds = countWords(a.narration) / WORDS_PER_SECOND + 1 + (a.type === 'question' ? QUESTION_PAUSE_SECONDS : 0);
     return Math.round(Math.max(3, seconds) * FPS);
   });
+}
+
+/** Samples quieter than this (about -60 dBFS) count as silence at the end of a music track. */
+const SILENCE_AMPLITUDE = 0.001;
+
+/**
+ * Length of a track up to its last audible sample, so silence padded at the end of a music file does not count
+ * as music. `channels` hold samples between -1 and 1; returns 0 for a silent track.
+ */
+export function audibleSeconds(channels: ArrayLike<number>[], sampleRate: number): number {
+  let lastAudible = -1;
+  for (const samples of channels) {
+    for (let i = samples.length - 1; i > lastAudible; i--) {
+      if (Math.abs(samples[i]) > SILENCE_AMPLITUDE) {
+        lastAudible = i;
+        break;
+      }
+    }
+  }
+  return sampleRate > 0 ? (lastAudible + 1) / sampleRate : 0;
+}
+
+/**
+ * Playback speed for the opening music so the whole track fits the opening instead of being cut off:
+ * 1 when it already fits, otherwise the track length divided by the opening length.
+ */
+export function introMusicPlaybackRate(musicSeconds: number | undefined, introFrames: number): number {
+  if (!musicSeconds || introFrames <= 0) return 1;
+  return Math.max(1, (musicSeconds * FPS) / introFrames);
 }
 
 /** Intro/outro length: format default, extended to match music (limited to format maximum). */
