@@ -75,6 +75,8 @@ export const SCENE_PROPS = [
  * on the bed in the bedrooms).
  * Anyone but Mochi: shouting (hands cupped around the wide-open mouth, calling out towards the window).
  * Everyone: startled (jumps with fright, then trembles), e.g. at a thunderclap.
+ * Mochi only: hiding-behind-sofa (hops slowly behind a sofa and hides; only its fluffy tail pokes up over the
+ * backrest, swaying gently).
  */
 export const ACTIONS = [
   'holding',
@@ -96,6 +98,7 @@ export const ACTIONS = [
   'hiding-under-blanket',
   'shouting',
   'startled',
+  'hiding-behind-sofa',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;
