@@ -13,6 +13,7 @@ const DRAPED = Number.POSITIVE_INFINITY;
 import { childShoutArms, childStartleArms } from './reactions';
 import { Mochi } from './Mochi';
 import { lipLick, sparkleTwinkle } from './craving';
+import { childScratchArms, questionMarkBob, scratchHeadTilt, SCRATCH_HEAD_DUCK_PX, SCRATCH_SHOULDER_LIFT_PX } from './scratchingHead';
 import { Face } from './Face';
 import { shade, useLook } from './looks';
 
@@ -197,6 +198,17 @@ const CarriedMochi: React.FC<{ f: number; licking: boolean }> = ({ f, licking })
   );
 };
 
+/** Where the little question mark floats: above the head, on the side away from the scratching hand. */
+const QUESTION_MARK = { x: 52, y: 34 };
+
+/** A small question mark floating softly beside the head of a puzzled child. */
+const PuzzledQuestionMark: React.FC<{ f: number }> = ({ f }) => (
+  <g transform={`translate(${QUESTION_MARK.x} ${QUESTION_MARK.y + questionMarkBob(f)}) rotate(-12)`}>
+    <path d="M-9 -10 Q-9 -22 0 -22 Q10 -22 10 -12 Q10 -5 3 -2 Q0 0 0 6" stroke="#5C7FB0" strokeWidth={6} fill="none" strokeLinecap="round" strokeLinejoin="round" />
+    <circle cx={0} cy={16} r={3.8} fill="#5C7FB0" />
+  </g>
+);
+
 function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
   const { f, expression, bicara, lambai } = r;
   const ayun = Math.sin(f / 26) * 3;
@@ -237,6 +249,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return childShoutArms(f);
     case 'startled':
       return childStartleArms(f);
+    case 'scratching-head':
+      return childScratchArms(f);
     case 'hugging-knees':
     case 'hiding-under-blanket': {
       // both forearms wrapped around the knees in front of the chest
@@ -323,6 +337,13 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   // sitting with the head resting low over the knees; leaning away, giggling, while Mochi licks the cheek
   if (huggingKnees) turun += 8;
   if (licked) miring -= 7;
+  // puzzled: the head tilts and ducks towards the hand scratching the cap
+  const scratching = r.action === 'scratching-head';
+  if (scratching) {
+    miring = scratchHeadTilt(f);
+    turun += SCRATCH_HEAD_DUCK_PX;
+  }
+  const frontShoulderLift = scratching ? SCRATCH_SHOULDER_LIFT_PX : 0;
   const alisNaik = bicara ? Math.max(0, noiseS(f / 10, r.seed + 7)) : 0;
   const rambutAyun = Math.sin(f / 14) * 1.5;
   const langkah = r.jalan !== null ? Math.sin(r.jalan) * 20 : 0;
@@ -330,7 +351,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   const tangan = (kanan: boolean) => (
     <Arm
       x={kanan ? 164 : 76}
-      y={216}
+      y={kanan ? 216 - frontShoulderLift : 216}
       cermin={kanan}
       pose={kanan ? pose.kanan : pose.kiri}
       atas={50}
@@ -461,6 +482,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
         </g>
       </g>
 
+      {scratching ? <PuzzledQuestionMark f={f} /> : null}
       {r.carriedCat ? <CarriedMochi f={f} licking={licked} /> : null}
       {r.carriedCat ? tangan(false) : null}
       {tangan(true)}
