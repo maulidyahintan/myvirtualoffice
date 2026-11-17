@@ -4,7 +4,7 @@ import { FPS } from '@kantor/shared/constants';
 import { Episode, calculateEpisodeMetadata } from './Episode';
 import { Thumbnail } from './Thumbnail';
 import { PROTOTYPE_3D_DURATION, Prototype3D } from './Prototype3D';
-import { Avatar, Banner, IkonStill, LogoStill } from './brand/Branding';
+import { Avatar, AvatarMoon, Banner, FacebookCover, IkonStill, LogoStill } from './brand/Branding';
 import { LogoAnimasi } from './brand/LogoAnimasi';
 import { withLooks } from './characters/looks';
 import { sampleEpisode, sampleMemorization, sampleShort, sampleThumbnail } from './samples';
@@ -54,6 +54,8 @@ export const Root: React.FC = () => (
     <Still id="Logo" component={LogoStill} width={1600} height={600} />
     <Still id="LogoIkon" component={IkonStill} width={1000} height={1000} />
     <Still id="Avatar" component={Avatar} width={800} height={800} />
+    <Still id="AvatarBulan" component={AvatarMoon} width={800} height={800} />
     <Still id="Banner" component={Banner} width={2560} height={1440} />
+    <Still id="SampulFacebook" component={FacebookCover} width={1640} height={624} />
   </>
 );
