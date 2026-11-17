@@ -2,8 +2,8 @@
 import type { Action, Character, CharacterAction, Scene } from '@kantor/shared/types';
 
 const CHILDREN: readonly Character[] = ['mamas', 'friend'];
-/** Actions a child does sitting on the bed when the room has one. */
-const BED_ACTIONS: readonly Action[] = ['hugging-knees', 'hiding-under-blanket'];
+/** Actions a child does sitting (or lying) on the bed when the room has one. */
+const BED_ACTIONS: readonly Action[] = ['hugging-knees', 'hiding-under-blanket', 'sleeping-in-bed'];
 
 export interface Staging {
   /** Child sitting on the bed hugging its knees or hiding under the blanket (bedrooms in standard videos). */

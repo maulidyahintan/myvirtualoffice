@@ -19,7 +19,7 @@ describe('canPerform', () => {
   });
 
   it('lets Mamas and Mother do every action that is not cat-only', () => {
-    const humanActions = ACTIONS.filter((action) => !MOCHI_ONLY_ACTIONS.includes(action) && !CHILD_ONLY_ACTIONS.includes(action) && action !== 'hugging' && action !== 'scratching-head');
+    const humanActions = ACTIONS.filter((action) => !MOCHI_ONLY_ACTIONS.includes(action) && !CHILD_ONLY_ACTIONS.includes(action) && action !== 'hugging' && action !== 'scratching-head' && action !== 'sleeping-in-bed');
     for (const action of humanActions) {
       expect(canPerform('mamas', action)).toBe(true);
       expect(canPerform('mother', action)).toBe(true);
@@ -57,6 +57,13 @@ describe('canPerform', () => {
     expect(canPerform('friend', 'scratching-head')).toBe(false);
     expect(canPerform('mother', 'scratching-head')).toBe(false);
     expect(canPerform('mochi', 'scratching-head')).toBe(false);
+  });
+
+  it('lets only Mamas sleep tucked in bed', () => {
+    expect(canPerform('mamas', 'sleeping-in-bed')).toBe(true);
+    expect(canPerform('friend', 'sleeping-in-bed')).toBe(false);
+    expect(canPerform('mother', 'sleeping-in-bed')).toBe(false);
+    expect(canPerform('mochi', 'sleeping-in-bed')).toBe(false);
   });
 
   it('lets everyone but the cat open the front door', () => {
