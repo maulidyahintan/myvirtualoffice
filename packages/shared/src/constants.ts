@@ -98,6 +98,8 @@ export const SCENE_PROPS = [
  * Mochi only: hiding-under-sofa (trots to a sofa and slips under it; only its orange tail sticks out, trembling gently).
  * Mochi only: hiding-behind-sofa (hops slowly behind a sofa and hides; only its fluffy tail pokes up over the
  * backrest, swaying gently).
+ * Mamas only: doing-wudhu (does wudhu at a small tap, slowly and in order: washes the hands, rinses the mouth,
+ * washes the face with both palms, then lifts and washes the feet; the tap and its water are drawn with him).
  */
 export const ACTIONS = [
   'holding',
@@ -126,6 +128,7 @@ export const ACTIONS = [
   'turning-on-flashlight',
   'hiding-under-sofa',
   'hiding-behind-sofa',
+  'doing-wudhu',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;
