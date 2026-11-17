@@ -86,6 +86,8 @@ export const SCENE_PROPS = [
  * on the bed in the bedrooms).
  * Anyone but Mochi: shouting (hands cupped around the wide-open mouth, calling out towards the window).
  * Everyone: startled (jumps with fright, then trembles), e.g. at a thunderclap.
+ * Mamas only: stacking-blocks (sits cross-legged on a play carpet, picking up toy blocks one by one and slowly
+ * stacking them into a tall tower).
  */
 export const ACTIONS = [
   'holding',
@@ -107,6 +109,7 @@ export const ACTIONS = [
   'hiding-under-blanket',
   'shouting',
   'startled',
+  'stacking-blocks',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;

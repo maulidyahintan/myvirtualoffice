@@ -47,6 +47,9 @@ oleh template animasi Remotion milik channel.
     melompat-lompat kecil, menjilat bibir; makanannya tampil berkilau di samping anak. Pakai expression
     "happy" (atau "surprised" di saat pertama melihat). Cocok sebelum belajar adab makan, sabar menunggu,
     atau berdoa sebelum makan.
+  - Mamas saja: `stacking-blocks` (duduk bersila di karpet main, mengambil balok satu per satu dan menumpuknya
+    pelan-pelan menjadi menara tinggi; baloknya otomatis tampil). Cocok di living-room saat bermain sendiri
+    dengan tekun, sabar, atau sebelum diajak merapikan mainan; menaranya bertambah ±1 balok tiap 2,7 detik.
   - Mamas/Mother/friend: `approaching` (berjalan menghampiri tokoh lain di adegan lalu berhenti di sampingnya; pakai
     `at` supaya mulai berjalan tepat di kalimatnya, misal Mamas menghampiri teman yang duduk sendirian)
   - Mother: `hugging` (Ibu berlutut setinggi anak dan memeluknya dengan kedua tangan, pipi bersentuhan; untuk
