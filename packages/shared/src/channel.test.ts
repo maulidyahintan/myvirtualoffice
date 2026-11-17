@@ -52,6 +52,13 @@ describe('canPerform', () => {
     expect(canPerform('mochi', 'hiding-under-blanket')).toBe(false);
   });
 
+  it('gives the collapsing block tower to the children only', () => {
+    expect(canPerform('mamas', 'blocks-collapsing')).toBe(true);
+    expect(canPerform('friend', 'blocks-collapsing')).toBe(true);
+    expect(canPerform('mother', 'blocks-collapsing')).toBe(false);
+    expect(canPerform('mochi', 'blocks-collapsing')).toBe(false);
+  });
+
   it('lets everyone but the cat open the front door', () => {
     for (const character of ['mamas', 'mother', 'friend'] as const) expect(canPerform(character, 'opening-door')).toBe(true);
     expect(canPerform('mochi', 'opening-door')).toBe(false);

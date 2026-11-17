@@ -13,6 +13,7 @@ const DRAPED = Number.POSITIVE_INFINITY;
 import { childShoutArms, childStartleArms } from './reactions';
 import { Mochi } from './Mochi';
 import { lipLick, sparkleTwinkle } from './craving';
+import { BlockTower } from './BlockTower';
 import { Face } from './Face';
 import { shade, useLook } from './looks';
 
@@ -316,6 +317,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   // hiding under the blanket the child sits too, peeking out with the eyes level
   const sitting = huggingKnees || underBlanket;
   const craving = r.action === 'craving';
+  const blocksCollapsing = r.action === 'blocks-collapsing';
   // looking down: sad, reading, hugging the knees; a little down at the treat while craving
   const lookingDown = (isSadLike(expression) && !underBlanket) || r.action === 'reading-quran' || huggingKnees;
   const gazeDown = lookingDown ? 1 : Number(craving) * 0.7;
@@ -408,6 +410,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {r.action === 'wearing-backpack' ? <BackpackStraps /> : null}
       {sitting ? <SittingLegs k={k} id={id} /> : null}
       {craving ? <CravingTreat item={r.heldItem ?? 'chocolate-cake'} f={f} /> : null}
+      {blocksCollapsing ? <BlockTower elapsed={r.actionFrames ?? 0} /> : null}
 
       {/* lengan (saat menggendong Mochi digambar sesudah Mochi) */}
       {expression === 'thinking' || r.carriedCat ? null : tangan(false)}
@@ -452,7 +455,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
             tutup={licked ? 1 : r.tutup}
             mulut={r.mulut}
             bicara={bicara}
-            lihatX={craving ? 1 : r.lihatX}
+            lihatX={craving || blocksCollapsing ? 1 : r.lihatX}
             lihatY={gazeDown}
             starEyes={craving}
             lickLips={craving && !bicara ? lipLick(f) : 0}

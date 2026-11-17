@@ -47,6 +47,10 @@ oleh template animasi Remotion milik channel.
     melompat-lompat kecil, menjilat bibir; makanannya tampil berkilau di samping anak. Pakai expression
     "happy" (atau "surprised" di saat pertama melihat). Cocok sebelum belajar adab makan, sabar menunggu,
     atau berdoa sebelum makan.
+  - Mamas & friend: `blocks-collapsing` (menara balok di samping anak bergoyang lalu runtuh pelan, balok-balok
+    berjatuhan dan berserakan di karpet; anak menoleh melihatnya). Pakai `at` di kalimat saat menara runtuh,
+    dengan expression "surprised" atau "sad"; cocok di living-room/playground untuk belajar sabar, tidak
+    marah, mencoba lagi, atau membereskan mainan.
   - Mamas/Mother/friend: `approaching` (berjalan menghampiri tokoh lain di adegan lalu berhenti di sampingnya; pakai
     `at` supaya mulai berjalan tepat di kalimatnya, misal Mamas menghampiri teman yang duduk sendirian)
   - Mother: `hugging` (Ibu berlutut setinggi anak dan memeluknya dengan kedua tangan, pipi bersentuhan; untuk
