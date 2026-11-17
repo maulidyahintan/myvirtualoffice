@@ -10,10 +10,9 @@
       "scene": 9
     }
   ],
-  "status": "ready",
+  "status": "approved",
   "created": "2026-11-16T13:58:58.317Z",
-  "updated": "2026-11-17T10:08:27.222Z",
-  "note": "Belum bisa digabung (simpan atau commit dulu perubahan yang terbuka): Command failed: git merge --no-ff action/hiding-behind-sofa -m feat(video): merge the 'hiding-behind-sofa' action approved by the owner -m Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n",
-  "branch": "action/hiding-behind-sofa",
+  "updated": "2026-11-17T10:33:52.627Z",
+  "note": "Sudah digabung ke proyek dan siap dipakai Sutradara.",
   "sample": "aksi-hiding-behind-sofa.mp4"
 }

@@ -10,10 +10,9 @@
       "scene": 3
     }
   ],
-  "status": "ready",
+  "status": "approved",
   "created": "2026-11-17T09:59:52.471Z",
-  "updated": "2026-11-17T10:29:40.959Z",
-  "note": "Belum bisa digabung (simpan atau commit dulu perubahan yang terbuka): Command failed: git merge --no-ff action/blocks-collapsing -m feat(video): merge the 'blocks-collapsing' action approved by the owner -m Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n",
-  "branch": "action/blocks-collapsing",
+  "updated": "2026-11-17T10:31:59.211Z",
+  "note": "Sudah digabung ke proyek dan siap dipakai Sutradara.",
   "sample": "aksi-blocks-collapsing.mp4"
 }
