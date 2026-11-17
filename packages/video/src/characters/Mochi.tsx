@@ -13,6 +13,8 @@ function useWarnaMochi() {
 }
 import { random, noiseS, type RigProps } from './motion';
 import { MochiUnderSofa } from './UnderSofa';
+import { PokingTail } from './Sofa';
+import { sofaHop } from './sofaHide';
 
 /** Ekor dari beberapa ruas yang bergelombang seperti ekor kucing sungguhan. */
 function jalurEkor(f: number, tegak: boolean): string {
@@ -110,6 +112,19 @@ const LickingTongue: React.FC<{ f: number }> = ({ f }) => {
   return <ellipse cx={124} cy={264 + out * 6} rx={7} ry={3 + out * 7} fill="#F28C9A" stroke="#C0605A" strokeWidth={1.5} />;
 };
 
+/** Mochi hopping behind the sofa (drawn in front by CharacterFigure); once there only its tail pokes up. */
+const MochiBehindSofa: React.FC<RigProps> = (r) => {
+  const warna = useWarnaMochi();
+  const elapsed = r.actionFrames ?? 0;
+  const hop = sofaHop(elapsed);
+  if (hop.hidden) return <PokingTail f={r.f} elapsed={elapsed} colors={{ fur: warna.mochi, stripe: warna.mochiBelang, tip: warna.mochiPerut }} />;
+  return (
+    <g transform={`translate(${hop.x} ${-hop.lift})`}>
+      <Mochi {...r} action={undefined} />
+    </g>
+  );
+};
+
 export const Mochi: React.FC<RigProps> = (r) => {
   const warna = useWarnaMochi();
   const faceless = useFaceless();
@@ -126,6 +141,7 @@ export const Mochi: React.FC<RigProps> = (r) => {
       />
     );
   }
+  if (r.action === 'hiding-behind-sofa') return <MochiBehindSofa {...r} />;
   const main = r.action === 'playing';
   const g = warna.garis;
   const kaget = expression === 'surprised';

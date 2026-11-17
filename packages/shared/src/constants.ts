@@ -96,6 +96,8 @@ export const SCENE_PROPS = [
  * Mother only: turning-on-flashlight (raises a small flashlight, presses its button, and a warm yellow beam fades
  * in, pointed gently at Mamas).
  * Mochi only: hiding-under-sofa (trots to a sofa and slips under it; only its orange tail sticks out, trembling gently).
+ * Mochi only: hiding-behind-sofa (hops slowly behind a sofa and hides; only its fluffy tail pokes up over the
+ * backrest, swaying gently).
  */
 export const ACTIONS = [
   'holding',
@@ -123,6 +125,7 @@ export const ACTIONS = [
   'stacking-blocks',
   'turning-on-flashlight',
   'hiding-under-sofa',
+  'hiding-behind-sofa',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;

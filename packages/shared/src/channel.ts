@@ -175,6 +175,7 @@ const ACTION_PERFORMERS: Partial<Record<Action, readonly Character[]>> = {
   // Mochi walks up to a child; a child or Mother walks up to the first other person in the scene
   approaching: ['mochi', 'mamas', 'mother', 'friend'],
   licking: ['mochi'],
+  'hiding-behind-sofa': ['mochi'],
   playing: ['mamas', 'mother', 'mochi', 'friend'],
   'wearing-backpack': CHILDREN,
   'hugging-knees': CHILDREN,

@@ -9,6 +9,7 @@ import { Friend } from './Friend';
 import { cravingHop } from './craving';
 import { shoutMouth, startleJump, startleTremble } from './reactions';
 import { sobBounce } from './emotion';
+import { Sofa } from './Sofa';
 
 /** Cara karakter muncul di adegan. */
 export type Entrance = 'kiri' | 'kanan' | 'muncul' | 'ada';
@@ -169,6 +170,8 @@ export const CharacterFigure: React.FC<Props> = ({
         {id === 'mochi' && <Mochi {...rig} />}
         {id === 'friend' && <Friend {...rig} />}
       </g>
+      {/* outside the body's sway, so the sofa stays still in front of the hiding cat */}
+      {action === 'hiding-behind-sofa' && <Sofa />}
     </svg>
   );
 };
