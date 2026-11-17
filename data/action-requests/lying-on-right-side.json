@@ -1,0 +1,20 @@
+{
+  "name": "lying-on-right-side",
+  "description": "Mamas berbaring di kasur miring ke sisi kanan tubuh, tangan kanan di bawah pipi, kepala di bantal, kaki sedikit ditekuk; bisa diawali tengkurap lalu berputar pelan ke kanan.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184",
+      "scene": 11
+    },
+    {
+      "episodeId": "mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184",
+      "scene": 13
+    }
+  ],
+  "status": "requested",
+  "created": "2026-11-17T09:48:31.384Z",
+  "updated": "2026-11-17T09:48:31.384Z"
+}

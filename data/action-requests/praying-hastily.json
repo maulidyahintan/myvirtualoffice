@@ -1,0 +1,16 @@
+{
+  "name": "praying-hastily",
+  "description": "Mamas shalat dengan gerakan terburu-buru: berdiri, rukuk, dan sujud dengan cepat sekali, kepala sesekali menoleh ke arah luar seperti teringat lapangan.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "kenapa-shalat-kita-lima-waktu-hadiah-dar-f9e5",
+      "scene": 6
+    }
+  ],
+  "status": "requested",
+  "created": "2026-11-17T09:52:46.393Z",
+  "updated": "2026-11-17T09:52:46.393Z"
+}

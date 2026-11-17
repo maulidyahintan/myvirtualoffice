@@ -1,0 +1,19 @@
+{
+  "name": "blocks-collapsing",
+  "description": "Menara balok di samping Mamas goyang lalu runtuh pelan, balok-balok berjatuhan berserakan di karpet.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "mati-lampu-malam-malam-mamas-takut-ibu-a-893c",
+      "scene": 3
+    }
+  ],
+  "status": "ready",
+  "created": "2026-11-17T09:59:52.471Z",
+  "updated": "2026-11-17T10:29:40.959Z",
+  "note": "Belum bisa digabung (simpan atau commit dulu perubahan yang terbuka): Command failed: git merge --no-ff action/blocks-collapsing -m feat(video): merge the 'blocks-collapsing' action approved by the owner -m Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n",
+  "branch": "action/blocks-collapsing",
+  "sample": "aksi-blocks-collapsing.mp4"
+}

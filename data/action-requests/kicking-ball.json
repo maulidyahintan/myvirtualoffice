@@ -1,0 +1,16 @@
+{
+  "name": "kicking-ball",
+  "description": "Mamas mengambil ancang-ancang lalu menendang bola keras-keras dengan satu kaki; bola melambung meleset ke samping, Mamas menatap arah bola.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "kenapa-shalat-kita-lima-waktu-hadiah-dar-f9e5",
+      "scene": 4
+    }
+  ],
+  "status": "requested",
+  "created": "2026-11-17T09:52:46.393Z",
+  "updated": "2026-11-17T09:52:46.393Z"
+}

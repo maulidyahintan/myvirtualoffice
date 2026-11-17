@@ -1,0 +1,16 @@
+{
+  "name": "hiding-behind-pillow",
+  "description": "Mochi yang kaget menyelinap pelan ke balik bantal di kasur, hanya ekornya yang menyembul dan bergoyang pelan.",
+  "characters": [
+    "mochi"
+  ],
+  "scenes": [
+    {
+      "episodeId": "mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184",
+      "scene": 3
+    }
+  ],
+  "status": "requested",
+  "created": "2026-11-17T09:48:31.384Z",
+  "updated": "2026-11-17T09:48:31.384Z"
+}

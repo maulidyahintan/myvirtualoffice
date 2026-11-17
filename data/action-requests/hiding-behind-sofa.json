@@ -12,8 +12,8 @@
   ],
   "status": "ready",
   "created": "2026-11-16T13:58:58.317Z",
-  "updated": "2026-11-16T14:05:19.917Z",
-  "note": "Aksi `hiding-behind-sofa` sudah jadi, khusus untuk Mochi. Mochi melompat pelan dalam satu lengkungan selama sekitar 1,2 detik, dari samping sofa ke balik sandarannya. Setelah itu tubuhnya tidak terlihat lagi, lalu ekornya yang mengembang naik perlahan dari balik sandaran dan bergoyang ke kiri dan kanan setiap 3 detik. Sofa hijau toska yang senada dengan sofa ruang tamu ikut digambar di depan Mochi, sehingga aksi ini bisa dipakai di latar mana pun. Semua typecheck dan test sudah lolos. Satu hal perlu dicek di klip: posisi awal Mochi di samping sofa dan sofanya sendiri cukup lebar, jadi bisa saja menutupi tokoh yang berdiri di sebelahnya.",
+  "updated": "2026-11-17T10:08:27.222Z",
+  "note": "Belum bisa digabung (simpan atau commit dulu perubahan yang terbuka): Command failed: git merge --no-ff action/hiding-behind-sofa -m feat(video): merge the 'hiding-behind-sofa' action approved by the owner -m Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n",
   "branch": "action/hiding-behind-sofa",
   "sample": "aksi-hiding-behind-sofa.mp4"
 }

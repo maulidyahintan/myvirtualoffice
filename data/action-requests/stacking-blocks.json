@@ -1,0 +1,19 @@
+{
+  "name": "stacking-blocks",
+  "description": "Mamas duduk di karpet, mengambil balok satu per satu dan menumpuknya pelan-pelan menjadi menara tinggi.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "mati-lampu-malam-malam-mamas-takut-ibu-a-893c",
+      "scene": 1
+    }
+  ],
+  "status": "ready",
+  "created": "2026-11-17T09:59:52.471Z",
+  "updated": "2026-11-17T10:08:31.554Z",
+  "note": "Mamas duduk bersila di karpet bundar dan mengambil balok warna-warni satu per satu dari tumpukan di depan lututnya. Tiap balok ia bawa dengan lengkungan pelan ke atas menara di sampingnya, kira-kira satu balok tiap 2,7 detik, sampai menaranya enam tingkat. Setelah itu tangannya kembali ke pangkuan. Gerak tangan dan rumusnya sudah dites, tetapi gambarnya belum saya lihat sendiri; mohon dicek di klip contoh, terutama posisi tangan dan menaranya.",
+  "branch": "action/stacking-blocks",
+  "sample": "aksi-stacking-blocks.mp4"
+}

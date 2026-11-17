@@ -1,0 +1,19 @@
+{
+  "name": "turning-on-flashlight",
+  "description": "Ibu memegang senter kecil, menekan tombolnya, lalu cahaya kuning hangat menyala dan diarahkan lembut ke Mamas.",
+  "characters": [
+    "mother"
+  ],
+  "scenes": [
+    {
+      "episodeId": "mati-lampu-malam-malam-mamas-takut-ibu-a-893c",
+      "scene": 4
+    }
+  ],
+  "status": "ready",
+  "created": "2026-11-17T09:59:52.471Z",
+  "updated": "2026-11-17T10:29:29.868Z",
+  "note": "Belum bisa digabung (simpan atau commit dulu perubahan yang terbuka): Command failed: git merge --no-ff action/turning-on-flashlight -m feat(video): merge the 'turning-on-flashlight' action approved by the owner -m Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n",
+  "branch": "action/turning-on-flashlight",
+  "sample": "aksi-turning-on-flashlight.mp4"
+}

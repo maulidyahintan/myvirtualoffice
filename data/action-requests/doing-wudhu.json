@@ -1,0 +1,16 @@
+{
+  "name": "doing-wudhu",
+  "description": "Mamas berwudhu di keran: membasuh tangan, berkumur, membasuh wajah dengan kedua telapak tangan, lalu membasuh kaki; gerakan pelan dan tertib.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184",
+      "scene": 5
+    }
+  ],
+  "status": "requested",
+  "created": "2026-11-17T09:48:31.384Z",
+  "updated": "2026-11-17T09:48:31.384Z"
+}

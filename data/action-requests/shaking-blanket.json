@@ -1,0 +1,21 @@
+{
+  "name": "shaking-blanket",
+  "description": "Mamas berdiri di samping kasur memegang ujung selimut dengan kedua tangan lalu mengibaskannya naik-turun; kalau kuat, selimut melayang pelan lalu jatuh.",
+  "characters": [
+    "mamas",
+    "mother"
+  ],
+  "scenes": [
+    {
+      "episodeId": "mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184",
+      "scene": 8
+    },
+    {
+      "episodeId": "mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184",
+      "scene": 9
+    }
+  ],
+  "status": "requested",
+  "created": "2026-11-17T09:48:31.384Z",
+  "updated": "2026-11-17T09:48:31.384Z"
+}

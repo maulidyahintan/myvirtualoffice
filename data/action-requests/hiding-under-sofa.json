@@ -1,0 +1,19 @@
+{
+  "name": "hiding-under-sofa",
+  "description": "Mochi berlari kecil lalu menyelinap ke bawah sofa, hanya ekor oranyenya yang mencuat keluar dan bergetar pelan.",
+  "characters": [
+    "mochi"
+  ],
+  "scenes": [
+    {
+      "episodeId": "mati-lampu-malam-malam-mamas-takut-ibu-a-893c",
+      "scene": 6
+    }
+  ],
+  "status": "ready",
+  "created": "2026-11-17T09:59:52.471Z",
+  "updated": "2026-11-17T10:29:22.867Z",
+  "note": "Belum bisa digabung (simpan atau commit dulu perubahan yang terbuka): Command failed: git merge --no-ff action/hiding-under-sofa -m feat(video): merge the 'hiding-under-sofa' action approved by the owner -m Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n",
+  "branch": "action/hiding-under-sofa",
+  "sample": "aksi-hiding-under-sofa.mp4"
+}
