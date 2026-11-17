@@ -15,6 +15,7 @@ import { random, noiseS, type RigProps } from './motion';
 import { MochiUnderSofa } from './UnderSofa';
 import { PokingTail } from './Sofa';
 import { sofaHop } from './sofaHide';
+import { MochiBehindPillow } from './Pillow';
 
 /** Ekor dari beberapa ruas yang bergelombang seperti ekor kucing sungguhan. */
 function jalurEkor(f: number, tegak: boolean): string {
@@ -142,6 +143,16 @@ export const Mochi: React.FC<RigProps> = (r) => {
     );
   }
   if (r.action === 'hiding-behind-sofa') return <MochiBehindSofa {...r} />;
+  if (r.action === 'hiding-behind-pillow') {
+    return (
+      <MochiBehindPillow
+        f={f}
+        elapsed={r.actionFrames ?? 0}
+        colors={{ fur: warna.mochi, stripe: warna.mochiBelang, tip: warna.mochiPerut }}
+        renderMochi={(step) => <Mochi {...r} action={undefined} jalan={step} />}
+      />
+    );
+  }
   const main = r.action === 'playing';
   const g = warna.garis;
   const kaget = expression === 'surprised';

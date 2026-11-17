@@ -98,6 +98,8 @@ export const SCENE_PROPS = [
  * Mochi only: hiding-under-sofa (trots to a sofa and slips under it; only its orange tail sticks out, trembling gently).
  * Mochi only: hiding-behind-sofa (hops slowly behind a sofa and hides; only its fluffy tail pokes up over the
  * backrest, swaying gently).
+ * Mochi only: hiding-behind-pillow (startled, creeps slowly and low behind a big pillow on the bed; only its tail
+ * pokes up over the pillow, swaying gently).
  */
 export const ACTIONS = [
   'holding',
@@ -126,6 +128,7 @@ export const ACTIONS = [
   'turning-on-flashlight',
   'hiding-under-sofa',
   'hiding-behind-sofa',
+  'hiding-behind-pillow',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;
