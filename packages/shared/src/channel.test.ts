@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { ACTIONS, DEFAULT_CHARACTER_LOOKS } from './constants.ts';
 import type { AppConfig } from './types.ts';
-import { CHILD_ONLY_ACTIONS, MOCHI_ONLY_ACTIONS, canPerform, characterLooks } from './channel.ts';
+import { CHILD_ONLY_ACTIONS, MOCHI_ONLY_ACTIONS, canPerform, characterLooks, faceStyleOf } from './channel.ts';
 
 describe('canPerform', () => {
   it('lets Mochi do its own actions and play', () => {
@@ -70,5 +70,12 @@ describe('characterLooks', () => {
     const looks = characterLooks({ characterLooks: { friend: { shirt: '#123456' } } } as AppConfig);
     expect(looks.friend.shirt).toBe('#123456');
     expect(looks.friend.hair).toBe(DEFAULT_CHARACTER_LOOKS.friend.hair);
+  });
+});
+
+describe('faceStyleOf', () => {
+  it('draws characters faceless unless the owner chose faces', () => {
+    expect(faceStyleOf({} as AppConfig)).toBe('faceless');
+    expect(faceStyleOf({ faceStyle: 'faces' } as AppConfig)).toBe('faces');
   });
 });

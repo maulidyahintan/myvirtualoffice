@@ -11,6 +11,7 @@ import {
   BACKGROUNDS,
   EXPRESSIONS,
   addLog,
+  faceStyleOf,
   getActionRequest,
   loadConfig,
   notify,
@@ -148,7 +149,7 @@ async function renderSample(request: ActionRequest, sample: BuilderResult['sampl
     expression: sample.expression,
     actions: [{ character: actor, action: request.name }],
   } as unknown as Scene;
-  const props = { channelName: cfg.channelName, seriesName: 'Contoh aksi baru', title: request.name, scenes: [scene], characterLooks: cfg.characterLooks };
+  const props = { channelName: cfg.channelName, seriesName: 'Contoh aksi baru', title: request.name, scenes: [scene], characterLooks: cfg.characterLooks, faceStyle: faceStyleOf(cfg) };
   const propsFile = path.join(worktree, 'contoh-aksi.props.json');
   fs.writeFileSync(propsFile, JSON.stringify(props));
   const output = path.join(paths.renders(), sampleFile(request.name));

@@ -1,5 +1,6 @@
 import type {
   EXPRESSIONS,
+  FACE_STYLES,
   EpisodeStatus,
   CHAT_AGENTS,
   ACTIONS,
@@ -19,6 +20,7 @@ export type { EpisodeStatus };
 export type Background = (typeof BACKGROUNDS)[number];
 export type Character = (typeof CHARACTERS)[number];
 export type Expression = (typeof EXPRESSIONS)[number];
+export type FaceStyle = (typeof FACE_STYLES)[number];
 export type SceneType = (typeof SCENE_TYPES)[number];
 export type AgeGroup = (typeof AGE_GROUPS)[number];
 export type Format = (typeof FORMATS)[number];
@@ -321,6 +323,8 @@ export interface EpisodeVideoProps {
   music?: VideoMusic;
   /** Character colors from channel settings. */
   characterLooks?: CharacterLooks;
+  /** How characters' faces are drawn (Settings → Karakter); faceless by default. */
+  faceStyle?: FaceStyle;
   /** Filled automatically by calculateMetadata. */
   sceneFrames?: number[];
   introFrame?: number;
@@ -349,6 +353,8 @@ export interface ThumbnailProps {
   expression: Expression;
   /** Character colors from channel settings. */
   characterLooks?: CharacterLooks;
+  /** How characters' faces are drawn (Settings → Karakter); faceless by default. */
+  faceStyle?: FaceStyle;
   /** AI illustration (path in packages/video/public) used instead of the drawn background. */
   illustration?: string;
   /** Playlist label shown as a pill above the title, e.g. "🕋 ASBABUN NUZUL". */
@@ -441,6 +447,8 @@ export interface AppConfig {
   characters?: Partial<Record<Speaker, CharacterProfile>>;
   /** Colors of the drawn characters (overrides DEFAULT_CHARACTER_LOOKS). */
   characterLooks?: CharacterLooks;
+  /** How characters' faces are drawn (Settings → Karakter); faceless by default. */
+  faceStyle?: FaceStyle;
   /** Default visual style for new renders (episodes can override). */
   visualStyle?: VisualStyle;
   /** Backgrounds the Director must not use. */

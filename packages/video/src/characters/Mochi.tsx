@@ -1,6 +1,6 @@
 import React from 'react';
 import { warna as warnaTema } from '../theme';
-import { shade, useLook } from './looks';
+import { shade, useFaceless, useLook } from './looks';
 
 /** Theme colors with Mochi's fur/belly from Settings (original palette when unchanged). */
 function useWarnaMochi() {
@@ -32,6 +32,7 @@ function jalurEkor(f: number, tegak: boolean): string {
 /** Mochi tidur meringkuk: badan bulat rendah, kepala di atas kaki depan, ekor melingkar, "Zzz". */
 const MochiTidur: React.FC<{ f: number }> = ({ f }) => {
   const warna = useWarnaMochi();
+  const faceless = useFaceless();
   const g = warna.garis;
   const napas = 1 + Math.sin(f / 30) * 0.035;
   return (
@@ -50,10 +51,10 @@ const MochiTidur: React.FC<{ f: number }> = ({ f }) => {
         <path d="M100 328 L98 282 L72 308 Z" fill={warna.mochi} stroke={warna.mochiBelang} strokeWidth={3} strokeLinejoin="round" />
         <ellipse cx={68} cy={340} rx={50} ry={40} fill={warna.mochi} stroke={warna.mochiBelang} strokeWidth={3} />
         <ellipse cx={68} cy={358} rx={22} ry={13} fill={warna.mochiPerut} />
-        <path d="M44 340 q9 5 18 0 M76 340 q9 5 18 0" stroke={g} strokeWidth={4} fill="none" strokeLinecap="round" />
+        {faceless ? null : <path d="M44 340 q9 5 18 0 M76 340 q9 5 18 0" stroke={g} strokeWidth={4} fill="none" strokeLinecap="round" />}
         <ellipse cx={36} cy={352} rx={7} ry={4} fill={warna.pipi} opacity={0.5} />
         <ellipse cx={100} cy={352} rx={7} ry={4} fill={warna.pipi} opacity={0.5} />
-        <path d="M63 352 L73 352 L68 358 Z" fill="#C0605A" />
+        {faceless ? null : <path d="M63 352 L73 352 L68 358 Z" fill="#C0605A" />}
       </g>
       {/* Zzz melayang naik */}
       {[0, 1, 2].map((i) => {
@@ -110,6 +111,7 @@ const LickingTongue: React.FC<{ f: number }> = ({ f }) => {
 
 export const Mochi: React.FC<RigProps> = (r) => {
   const warna = useWarnaMochi();
+  const faceless = useFaceless();
   const { f, expression, tutup } = r;
   if (r.action === 'sleeping') return <MochiTidur f={f} />;
   const main = r.action === 'playing';
@@ -162,6 +164,8 @@ export const Mochi: React.FC<RigProps> = (r) => {
         <ellipse cx={120} cy={232} rx={66} ry={55} fill={warna.mochi} stroke={warna.mochiBelang} strokeWidth={3} />
         <path d="M100 184 L106 204 M120 180 L120 202 M140 184 L134 204" stroke={warna.mochiBelang} strokeWidth={6} strokeLinecap="round" />
         <ellipse cx={120} cy={258} rx={30} ry={18} fill={warna.mochiPerut} />
+        {faceless ? null : (
+          <>
         {senang && mataBuka ? (
           <>
             <path d="M86 234 q12 -14 24 0" stroke={g} strokeWidth={5} fill="none" strokeLinecap="round" />
@@ -184,8 +188,13 @@ export const Mochi: React.FC<RigProps> = (r) => {
             <path d="M132 232 q10 5 20 0" stroke={g} strokeWidth={4} fill="none" strokeLinecap="round" />
           </>
         )}
+          </>
+        )}
         <ellipse cx={80} cy={252} rx={9} ry={5} fill={warna.pipi} opacity={0.5} />
         <ellipse cx={160} cy={252} rx={9} ry={5} fill={warna.pipi} opacity={0.5} />
+        {/* faceless: no nose, mouth or whiskers either */}
+        {faceless ? null : (
+          <>
         <path d="M114 250 L126 250 L120 257 Z" fill="#C0605A" />
         {kaget ? (
           <ellipse cx={120} cy={266} rx={5} ry={6} fill="#8A3434" />
@@ -194,6 +203,8 @@ export const Mochi: React.FC<RigProps> = (r) => {
         )}
         <path d="M70 252 L38 245 M70 261 L40 265 M170 252 L202 245 M170 261 L200 265" stroke={g} strokeWidth={2.5} strokeLinecap="round" />
         {r.action === 'licking' ? <LickingTongue f={f} /> : null}
+          </>
+        )}
       </g>
     </g>
   );

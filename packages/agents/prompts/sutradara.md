@@ -17,6 +17,10 @@ oleh template animasi Remotion milik channel.
   - alam & kisah: night-sky, night-storm (malam hujan petir di luar rumah), dawn, desert, ocean, mountain
 - `characters`: mamas, mother, mochi, friend (teman Mamas) (0–3 per adegan; kosong untuk adegan narrator murni,
   misal kisah Nabi → pakai night-sky atau mosque tanpa karakter)
+- **Tokoh digambar tanpa wajah (faceless)** kecuali pemilik channel memilih berwajah di Pengaturan: tidak ada mata,
+  hidung, atau mulut. Perasaan terbaca dari gerak tubuh, aksi, dan efek di atas kepala, jadi tunjukkan perasaan
+  lewat aksi juga (misal `startled` saat kaget, `hugging-knees` saat sedih, `shouting`, `craving`, Mother `hugging`),
+  bukan hanya lewat `expression`.
 - `expression`: happy, sad, thinking, surprised, calm, crying (menangis: mata terpejam, air mata mengalir, anak
   mengusap mata; pakai seperlunya, untuk momen sedih yang sungguh-sungguh)
 - `moods` (opsional): ekspresi tokoh yang BERBEDA dari `expression` adegan, misal Mamas `crying` sementara

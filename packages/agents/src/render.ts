@@ -25,6 +25,7 @@ import {
   type Format,
   type AppConfig,
   type VideoMusic,
+  faceStyleOf,
   type ThumbnailProps,
 } from '@kantor/shared';
 
@@ -364,6 +365,7 @@ export async function renderEpisode(ep: Episode, onLine?: (s: string) => void): 
     memorization,
     music: musikVideo(cfg, ep.idea.format ?? 'standard'),
     characterLooks: cfg.characterLooks,
+    faceStyle: faceStyleOf(cfg),
   };
   const propsFile = path.join(dir, `${ep.id}.props.json`);
   fs.writeFileSync(propsFile, JSON.stringify(props));
@@ -372,6 +374,7 @@ export async function renderEpisode(ep: Episode, onLine?: (s: string) => void): 
   const thumbProps: KnownKeys<ThumbnailProps> = {
     ...thumbnailPlan(ep, ep.metadata?.thumbnailText ?? props.title, cfg),
     characterLooks: cfg.characterLooks,
+    faceStyle: faceStyleOf(cfg),
   };
   const thumbPropsFile = path.join(dir, `${ep.id}.thumb.json`);
   fs.writeFileSync(thumbPropsFile, JSON.stringify(thumbProps));
@@ -472,6 +475,7 @@ export async function renderThumbnail(ep: Episode, onLine?: (s: string) => void)
   const thumbProps: KnownKeys<ThumbnailProps> = {
     ...thumbnailPlan(ep, ep.metadata?.thumbnailText ?? ep.idea.title, cfg),
     characterLooks: cfg.characterLooks,
+    faceStyle: faceStyleOf(cfg),
   };
   const thumbPropsFile = path.join(dir, `${ep.id}.thumb.json`);
   fs.writeFileSync(thumbPropsFile, JSON.stringify(thumbProps));

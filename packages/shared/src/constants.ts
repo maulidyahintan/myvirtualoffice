@@ -40,6 +40,17 @@ export const CONTENT_TYPES = ['story', 'memorization', 'compilation'] as const;
 
 export const CHARACTERS = ['mamas', 'mother', 'mochi', 'friend'] as const;
 
+/**
+ * How characters' faces are drawn: 'faceless' (no eyes, nose or mouth, only rosy cheeks; feelings show through
+ * the body and the effects above the head) or 'faces'. Faceless is the channel default.
+ */
+export const FACE_STYLES = ['faceless', 'faces'] as const;
+export const DEFAULT_FACE_STYLE: (typeof FACE_STYLES)[number] = 'faceless';
+export const FACE_STYLE_LABEL: Record<(typeof FACE_STYLES)[number], string> = {
+  faceless: 'Tanpa wajah (faceless): tanpa mata, hidung & mulut',
+  faces: 'Berwajah: mata, alis, hidung & mulut',
+};
+
 export const EXPRESSIONS = ['happy', 'sad', 'thinking', 'surprised', 'calm', 'crying'] as const;
 
 /** Small items that characters can hold (can also be placed in scene). */

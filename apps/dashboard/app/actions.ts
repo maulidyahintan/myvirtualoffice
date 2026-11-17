@@ -6,6 +6,8 @@ import { revalidatePath } from 'next/cache';
 import { redirect } from 'next/navigation';
 import {
   addLog,
+  FACE_STYLES,
+  type FaceStyle,
   markNotificationsRead,
   parseSceneSelection,
   selectionProblem,
@@ -1056,4 +1058,14 @@ export async function markNotificationRead(id: string) {
 export async function markAllNotificationsRead() {
   markNotificationsRead();
   revalidatePath('/', 'layout');
+}
+
+/** How every character's face is drawn in videos rendered from now on (faceless or with faces). */
+export async function saveFaceStyle(form: FormData) {
+  const chosen = teks(form, 'gayaWajah');
+  if (!(FACE_STYLES as readonly string[]).includes(chosen)) return;
+  const cfg = loadConfig();
+  cfg.faceStyle = chosen as FaceStyle;
+  saveConfig(cfg);
+  revalidatePath('/settings');
 }

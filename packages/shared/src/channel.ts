@@ -6,9 +6,10 @@ import {
   CHARACTERS,
   DEFAULT_CHARACTER_LOOKS,
   DEFAULT_CHARACTER_PROFILES,
+  DEFAULT_FACE_STYLE,
   SPEAKERS,
 } from './constants.ts';
-import type { Action, AppConfig, Background, Character, CharacterLooks, CharacterProfile, Episode, Evidence, RecordingMode, Scene, Speaker, VisualStyle } from './types.ts';
+import type { Action, AppConfig, Background, Character, CharacterLooks, CharacterProfile, Episode, FaceStyle, Evidence, RecordingMode, Scene, Speaker, VisualStyle } from './types.ts';
 
 export function characterProfile(cfg: AppConfig, id: Speaker): CharacterProfile {
   const own = cfg.characters?.[id];
@@ -22,6 +23,11 @@ export function speakerNames(cfg: AppConfig): Record<Speaker, string> {
 }
 
 /** Character colors with the owner's overrides applied on top of the defaults. */
+/** How the channel draws faces: the owner's choice, else faceless. */
+export function faceStyleOf(cfg: AppConfig): FaceStyle {
+  return cfg.faceStyle ?? DEFAULT_FACE_STYLE;
+}
+
 export function characterLooks(cfg: AppConfig): Required<{ [K in keyof CharacterLooks]-?: Required<NonNullable<CharacterLooks[K]>> }> {
   const own = cfg.characterLooks ?? {};
   return {
