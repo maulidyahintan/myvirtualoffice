@@ -185,6 +185,7 @@ const ACTION_PERFORMERS: Partial<Record<Action, readonly Character[]>> = {
   startled: ['mamas', 'mother', 'mochi', 'friend'],
   'scratching-head': ['mamas'],
   'sleeping-in-bed': ['mamas'],
+  'stacking-blocks': ['mamas'],
   hugging: ['mother'],
 };
 
