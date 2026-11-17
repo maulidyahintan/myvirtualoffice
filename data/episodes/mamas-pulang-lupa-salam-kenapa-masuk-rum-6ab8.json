@@ -1,7 +1,7 @@
 {
   "id": "mamas-pulang-lupa-salam-kenapa-masuk-rum-6ab8",
   "created": "2026-11-13T01:01:30.473Z",
-  "modified": "2026-11-17T10:02:02.143Z",
+  "modified": "2026-11-17T10:35:27.781Z",
   "status": "needs_audio",
   "idea": {
     "title": "Mamas Pulang, Lupa Salam! Kenapa Masuk Rumah Harus Sebut Nama Allah?",
@@ -322,6 +322,51 @@
       "time": "2026-11-17T10:02:02.143Z",
       "by": "pembuat-aksi",
       "message": "Aksi baru \"scratching-head\" sudah tersedia untuk adegan 4; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-17T10:33:52.628Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"hiding-behind-sofa\" sudah tersedia untuk adegan 9; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-17T10:35:13.229Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 4: Pakai aksi baru \"scratching-head\" di adegan ini: Mamas menggaruk-garuk peci biru"
+    },
+    {
+      "time": "2026-11-17T10:35:18.264Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-17T10:35:19.089Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 4"
+    },
+    {
+      "time": "2026-11-17T10:35:19.091Z",
+      "by": "video-creator",
+      "message": "Adegan 4 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-17T10:35:19.771Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 9: Pakai aksi baru \"hiding-behind-sofa\" di adegan ini: Mochi melompat pelan ke bali"
+    },
+    {
+      "time": "2026-11-17T10:35:27.231Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-17T10:35:27.780Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 9"
+    },
+    {
+      "time": "2026-11-17T10:35:27.781Z",
+      "by": "video-creator",
+      "message": "Adegan 9 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
     }
   ],
   "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
@@ -580,7 +625,15 @@
       ],
       "expression": "thinking",
       "screenText": "Apa yang Mamas lupa?",
+      "props": [
+        "pillow"
+      ],
       "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Mamas garuk-garuk"
+        },
         {
           "character": "mochi",
           "action": "approaching",
@@ -592,11 +645,6 @@
           "at": "lalu malah tiduran"
         }
       ],
-      "requestedAction": {
-        "name": "scratching-head",
-        "character": "mamas",
-        "description": "Mamas menggaruk-garuk peci birunya dengan satu tangan sambil memiringkan kepala, wajah bingung."
-      },
       "moods": [
         {
           "character": "mother",
@@ -756,13 +804,18 @@
           "character": "mochi",
           "action": "startled",
           "at": "kaget sekali"
+        },
+        {
+          "character": "mochi",
+          "action": "hiding-behind-sofa",
+          "at": "Mochi melompat"
+        },
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Mamas berhenti"
         }
       ],
-      "requestedAction": {
-        "name": "hiding-behind-sofa",
-        "character": "mochi",
-        "description": "Mochi melompat pelan ke balik sofa lalu bersembunyi, hanya ekornya yang mengembang menyembul dari balik sandaran sofa dan bergoyang pelan."
-      },
       "moods": [
         {
           "character": "mochi",

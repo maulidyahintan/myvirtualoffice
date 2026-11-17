@@ -1,7 +1,7 @@
 {
   "id": "mati-lampu-malam-malam-mamas-takut-ibu-a-893c",
   "created": "2026-11-17T05:12:26.749Z",
-  "modified": "2026-11-17T10:28:30.974Z",
+  "modified": "2026-11-17T10:35:12.508Z",
   "status": "needs_audio",
   "idea": {
     "title": "Mati Lampu Malam-Malam! Mamas Takut, Ibu Ajak Baca Ayat Kursi",
@@ -217,6 +217,126 @@
       "time": "2026-11-17T10:28:30.974Z",
       "by": "pembuat-aksi",
       "message": "Aksi baru \"sleeping-in-bed\" sudah tersedia untuk adegan 16; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-17T10:31:59.212Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"blocks-collapsing\" sudah tersedia untuk adegan 3; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-17T10:32:56.128Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"stacking-blocks\" sudah tersedia untuk adegan 1; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-17T10:33:36.185Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"turning-on-flashlight\" sudah tersedia untuk adegan 4; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-17T10:33:44.560Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"hiding-under-sofa\" sudah tersedia untuk adegan 6; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-17T10:34:31.138Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 1: Pakai aksi baru \"stacking-blocks\" di adegan ini: Mamas duduk di karpet, mengambi"
+    },
+    {
+      "time": "2026-11-17T10:34:39.017Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-17T10:34:39.583Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 1"
+    },
+    {
+      "time": "2026-11-17T10:34:39.585Z",
+      "by": "video-creator",
+      "message": "Adegan 1 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-17T10:34:40.412Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 3: Pakai aksi baru \"blocks-collapsing\" di adegan ini: Menara balok di samping Mamas"
+    },
+    {
+      "time": "2026-11-17T10:34:47.157Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-17T10:34:47.714Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 3"
+    },
+    {
+      "time": "2026-11-17T10:34:47.715Z",
+      "by": "video-creator",
+      "message": "Adegan 3 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-17T10:34:48.540Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 4: Pakai aksi baru \"turning-on-flashlight\" di adegan ini: Ibu memegang senter kecil"
+    },
+    {
+      "time": "2026-11-17T10:34:55.866Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-17T10:34:56.410Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 4"
+    },
+    {
+      "time": "2026-11-17T10:34:56.411Z",
+      "by": "video-creator",
+      "message": "Adegan 4 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-17T10:34:57.181Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 6: Pakai aksi baru \"hiding-under-sofa\" di adegan ini: Mochi berlari kecil lalu meny"
+    },
+    {
+      "time": "2026-11-17T10:35:04.130Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-17T10:35:04.688Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 6"
+    },
+    {
+      "time": "2026-11-17T10:35:04.689Z",
+      "by": "video-creator",
+      "message": "Adegan 6 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-17T10:35:05.480Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 16: Pakai aksi baru \"sleeping-in-bed\" di adegan ini: Mamas berbaring miring ke kanan"
+    },
+    {
+      "time": "2026-11-17T10:35:11.950Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-17T10:35:12.507Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 16"
+    },
+    {
+      "time": "2026-11-17T10:35:12.508Z",
+      "by": "video-creator",
+      "message": "Adegan 16 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
     }
   ],
   "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
@@ -374,21 +494,17 @@
       ],
       "expression": "happy",
       "screenText": "Mati lampu!",
-      "props": [
-        "building-blocks"
-      ],
       "actions": [
+        {
+          "character": "mamas",
+          "action": "stacking-blocks"
+        },
         {
           "character": "mamas",
           "action": "startled",
           "at": "pet"
         }
       ],
-      "requestedAction": {
-        "name": "stacking-blocks",
-        "character": "mamas",
-        "description": "Mamas duduk di karpet, mengambil balok satu per satu dan menumpuknya pelan-pelan menjadi menara tinggi."
-      },
       "moods": [
         {
           "character": "mamas",
@@ -446,15 +562,15 @@
         },
         {
           "character": "mamas",
-          "action": "startled",
+          "action": "blocks-collapsing",
           "at": "Gedubrak"
+        },
+        {
+          "character": "mamas",
+          "action": "startled",
+          "at": "Mamas jadi makin kaget"
         }
-      ],
-      "requestedAction": {
-        "name": "blocks-collapsing",
-        "character": "mamas",
-        "description": "Menara balok di samping Mamas goyang lalu runtuh pelan, balok-balok berjatuhan berserakan di karpet."
-      }
+      ]
     },
     {
       "type": "story",
@@ -476,15 +592,15 @@
           "action": "approaching"
         },
         {
+          "character": "mother",
+          "action": "turning-on-flashlight",
+          "at": "Ibu nyalakan senter"
+        },
+        {
           "character": "mamas",
           "action": "hugging-knees"
         }
       ],
-      "requestedAction": {
-        "name": "turning-on-flashlight",
-        "character": "mother",
-        "description": "Ibu memegang senter kecil, menekan tombolnya, lalu cahaya kuning hangat menyala dan diarahkan lembut ke Mamas."
-      },
       "moods": [
         {
           "character": "mamas",
@@ -551,15 +667,24 @@
         {
           "character": "mochi",
           "action": "startled",
+          "at": "Aaaaa"
+        },
+        {
+          "character": "mochi",
+          "action": "hiding-under-sofa",
           "at": "Mochi langsung kabur"
+        },
+        {
+          "character": "mamas",
+          "action": "hugging-knees",
+          "at": "Tapi hati Mamas"
         }
       ],
-      "requestedAction": {
-        "name": "hiding-under-sofa",
-        "character": "mochi",
-        "description": "Mochi berlari kecil lalu menyelinap ke bawah sofa, hanya ekor oranyenya yang mencuat keluar dan bergetar pelan."
-      },
       "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        },
         {
           "character": "mamas",
           "expression": "sad",
@@ -869,15 +994,15 @@
       ],
       "actions": [
         {
+          "character": "mamas",
+          "action": "sleeping-in-bed",
+          "at": "Mamas pun tidur"
+        },
+        {
           "character": "mochi",
           "action": "sleeping"
         }
-      ],
-      "requestedAction": {
-        "name": "sleeping-in-bed",
-        "character": "mamas",
-        "description": "Mamas berbaring miring ke kanan di kasur, berselimut sampai dada, mata terpejam, napas naik-turun pelan dan tenang."
-      }
+      ]
     }
   ],
   "metadata": {
