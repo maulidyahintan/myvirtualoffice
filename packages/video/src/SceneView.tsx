@@ -963,6 +963,9 @@ export const SceneView: React.FC<{
             if (i === iPembuka) lihatX = -1;
             if (jalanAnak.has(i)) lihatX = jalanAnak.get(i)!.facing;
             if (aksiIni?.action === 'shouting') lihatX = 1;
+            // Mother points her flashlight at Mamas, so she turns towards him
+            const iMamas = urut.indexOf('mamas');
+            if (aksiIni?.action === 'turning-on-flashlight' && iMamas >= 0 && iMamas !== i) lihatX = Math.sign(xs[iMamas] - xs[i]);
             return (
               <React.Fragment key={id}>
               {keliling && !keliling.depan ? keliling.el : null}

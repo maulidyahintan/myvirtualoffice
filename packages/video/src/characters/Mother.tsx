@@ -4,6 +4,8 @@ import { mixPose, eatingPhase, noise, noiseS, type ArmPose, type RigProps } from
 import { Quran } from '../props/ItemArt';
 import { heldItemArt } from './Mamas';
 import { Arm } from './Arm';
+import { Flashlight } from './Flashlight';
+import { beamDirection, flashlightArms } from './flashlightMotion';
 import { Face } from './Face';
 import { shade, useLook } from './looks';
 
@@ -85,6 +87,8 @@ function poseIbu(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
     case 'holding':
     case 'playing':
       return { kiri: kiriAksi, kanan: pegang };
+    case 'turning-on-flashlight':
+      return flashlightArms(r.actionFrames ?? 0, beamDirection(r.lihatX), bertaut);
   }
   if (expression === 'surprised') {
     // kedua tangan terangkat ke dada
@@ -145,7 +149,7 @@ export const Mother: React.FC<RigProps> = (r) => {
       warnaTangan={w.kulit}
       garis={w.abayaBayang}
       manset={w.abayaAksen}
-      pegang={kanan ? heldItemArt({ ...r, action: r.action === 'playing' ? 'holding' : r.action }) : undefined}
+      pegang={heldInHand(r, kanan)}
     />
   );
 
@@ -239,6 +243,15 @@ export const Mother: React.FC<RigProps> = (r) => {
     </g>
   );
 };
+
+/** What the given hand holds: the flashlight in the hand on the child's side, else the held item (right hand). */
+function heldInHand(r: RigProps, rightHand: boolean): React.ReactNode {
+  if (r.action === 'turning-on-flashlight') {
+    const direction = beamDirection(r.lihatX);
+    return rightHand === (direction === 1) ? <Flashlight elapsed={r.actionFrames ?? 0} frame={r.f} direction={direction} /> : undefined;
+  }
+  return rightHand ? heldItemArt({ ...r, action: r.action === 'playing' ? 'holding' : r.action }) : undefined;
+}
 
 /** Mother kneels to hug a child at its height: drawn this much lower (rig px), the abaya spread on the floor. */
 export const MOTHER_KNEEL_DROP = 80;

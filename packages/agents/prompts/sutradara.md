@@ -51,6 +51,9 @@ oleh template animasi Remotion milik channel.
     `at` supaya mulai berjalan tepat di kalimatnya, misal Mamas menghampiri teman yang duduk sendirian)
   - Mother: `hugging` (Ibu berlutut setinggi anak dan memeluknya dengan kedua tangan, pipi bersentuhan; untuk
     menenangkan, memaafkan, bangga)
+  - Mother: `turning-on-flashlight` (Ibu mengangkat senter kecil, menekan tombolnya, lalu cahaya kuning hangat
+    menyala pelan dan diarahkan lembut ke Mamas; cocok saat mati lampu atau gelap di malam berbadai, sebelum
+    Ibu menenangkan Mamas)
   - Mamas/Mother/friend: `opening-door` (membuka pintu masuk rumah; HANYA di house-front — pintunya
     terbuka dan cahaya dari dalam rumah terlihat; cocok saat pulang sambil mengucap salam, atau Ibu
     membukakan pintu untuk anak/tamu)
