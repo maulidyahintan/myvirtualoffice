@@ -84,6 +84,8 @@ export const SCENE_PROPS = [
  * eager to eat it: star eyes, hands under the chin, little hops, licking the lips.
  * Children only: hiding-under-blanket (sits wrapped in a blanket from head to toe, only the eyes peeking out;
  * on the bed in the bedrooms).
+ * Children only: blocks-collapsing (a block tower beside the child wobbles, then slowly topples, the blocks
+ * landing scattered on the carpet; the child watches it).
  * Anyone but Mochi: shouting (hands cupped around the wide-open mouth, calling out towards the window).
  * Everyone: startled (jumps with fright, then trembles), e.g. at a thunderclap.
  * Mamas only: scratching-head (puzzled: tilts the head and scratches the side of his cap with one hand).
@@ -108,6 +110,7 @@ export const ACTIONS = [
   'opening-door',
   'craving',
   'hiding-under-blanket',
+  'blocks-collapsing',
   'shouting',
   'startled',
   'scratching-head',

@@ -28,6 +28,8 @@ const MOVE_HOLD_FRAMES: Partial<Record<Action, number>> = {
   approaching: 120,
   falling: 75,
   'hiding-under-blanket': 30,
+  // the blocks scatter wide beside the child: stay wide until they have landed
+  'blocks-collapsing': 110,
   'hugging-knees': 30,
   'opening-door': 45,
   circling: 90,
