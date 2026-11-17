@@ -91,6 +91,8 @@ export const SCENE_PROPS = [
  * Mamas only: scratching-head (puzzled: tilts the head and scratches the side of his cap with one hand).
  * Mamas only: sleeping-in-bed (asleep on his right side, eyes closed, tucked in up to the chest, breathing slowly;
  * on the bed in the bedrooms).
+ * Mamas only: falling-asleep (lies on his right side in bed, the eyes slowly drooping shut, breathing slowly, then
+ * sound asleep with a small smile while little "z"s float up; on the bed in the bedrooms).
  * Mamas only: stacking-blocks (sits cross-legged on a play carpet, picking up toy blocks one by one and slowly
  * stacking them into a tall tower).
  * Mother only: turning-on-flashlight (raises a small flashlight, presses its button, and a warm yellow beam fades
@@ -126,6 +128,7 @@ export const ACTIONS = [
   'startled',
   'scratching-head',
   'sleeping-in-bed',
+  'falling-asleep',
   'stacking-blocks',
   'turning-on-flashlight',
   'hiding-under-sofa',

@@ -24,6 +24,11 @@ import { SleepingInBed } from './SleepingInBed';
 import { childSleepArms } from './sleepMotion';
 import { wudhuMotion } from './wudhu';
 import { BareLegs, WudhuTap } from './WudhuTap';
+import { FALLING_ASLEEP_FACE, drowsyEyelid } from './fallingAsleep';
+import { SleepyZs } from './SleepyZs';
+
+/** Without a known start the child has already fallen asleep. */
+const ASLEEP = Number.POSITIVE_INFINITY;
 import { shade, useLook } from './looks';
 
 // Mamas: anak laki-laki ±4 tahun. Peci rajut biru, baju koko putih
@@ -261,6 +266,7 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
     case 'scratching-head':
       return childScratchArms(f);
     case 'sleeping-in-bed':
+    case 'falling-asleep':
       return childSleepArms(f);
     case 'stacking-blocks':
       return stackingArms(r.actionFrames ?? TOWER_BUILT, f);
@@ -364,7 +370,8 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     turun += SCRATCH_HEAD_DUCK_PX;
   }
   // asleep the head lies still on the pillow
-  const sleeping = r.action === 'sleeping-in-bed';
+  const fallingAsleep = r.action === 'falling-asleep';
+  const sleeping = r.action === 'sleeping-in-bed' || fallingAsleep;
   if (sleeping) miring = 0;
   // at the tap the head bows over the water and the front shoulder dips towards the lifted foot
   const wudhu = r.action === 'doing-wudhu' ? wudhuMotion(r.actionFrames ?? f) : null;
@@ -376,6 +383,11 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   // washing the face and mouth, the back hand comes in front of the head
   const backArmInFront = Boolean(r.carriedCat || wudhu);
   const backArmBehindBody = expression === 'thinking' && !backArmInFront;
+  const asleepFrames = r.actionFrames ?? ASLEEP;
+  let eyesShut = licked || sleeping ? 1 : r.tutup;
+  if (fallingAsleep) eyesShut = Math.max(r.tutup, drowsyEyelid(asleepFrames));
+  let faceExpression = licked ? 'happy' : expression;
+  if (fallingAsleep) faceExpression = FALLING_ASLEEP_FACE;
   const alisNaik = bicara ? Math.max(0, noiseS(f / 10, r.seed + 7)) : 0;
   const rambutAyun = Math.sin(f / 14) * 1.5;
   const langkah = r.jalan !== null ? Math.sin(r.jalan) * 20 : 0;
@@ -502,10 +514,10 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
           <Face
             frame={f}
             listening={r.listening}
-            expression={licked ? 'happy' : expression}
+            expression={faceExpression}
             gaya="anak"
             kulit={k.kulit}
-            tutup={licked || sleeping ? 1 : r.tutup}
+            tutup={eyesShut}
             mulut={r.mulut}
             bicara={bicara}
             lihatX={craving || blocksCollapsing || stacking ? 1 : r.lihatX}
@@ -541,7 +553,13 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       ) : null}
     </g>
   );
-  return sleeping ? <SleepingInBed f={f}>{body}</SleepingInBed> : body;
+  if (!sleeping) return body;
+  return (
+    <g>
+      <SleepingInBed f={f}>{body}</SleepingInBed>
+      {fallingAsleep ? <SleepyZs f={f} elapsed={asleepFrames} /> : null}
+    </g>
+  );
 };
 
 /** Benda di tangan kanan layar sesuai aksi (bola yang dipantulkan digambar terpisah). */
