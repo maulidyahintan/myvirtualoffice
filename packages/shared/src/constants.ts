@@ -93,6 +93,8 @@ export const SCENE_PROPS = [
  * on the bed in the bedrooms).
  * Mamas only: stacking-blocks (sits cross-legged on a play carpet, picking up toy blocks one by one and slowly
  * stacking them into a tall tower).
+ * Mother only: turning-on-flashlight (raises a small flashlight, presses its button, and a warm yellow beam fades
+ * in, pointed gently at Mamas).
  */
 export const ACTIONS = [
   'holding',
@@ -118,6 +120,7 @@ export const ACTIONS = [
   'scratching-head',
   'sleeping-in-bed',
   'stacking-blocks',
+  'turning-on-flashlight',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;
