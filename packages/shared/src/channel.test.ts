@@ -19,7 +19,7 @@ describe('canPerform', () => {
   });
 
   it('lets Mamas and Mother do every action that is not cat-only', () => {
-    const humanActions = ACTIONS.filter((action) => !MOCHI_ONLY_ACTIONS.includes(action) && !CHILD_ONLY_ACTIONS.includes(action) && action !== 'hugging' && action !== 'scratching-head' && action !== 'sleeping-in-bed' && action !== 'stacking-blocks' && action !== 'turning-on-flashlight');
+    const humanActions = ACTIONS.filter((action) => !MOCHI_ONLY_ACTIONS.includes(action) && !CHILD_ONLY_ACTIONS.includes(action) && action !== 'hugging' && action !== 'scratching-head' && action !== 'sleeping-in-bed' && action !== 'falling-asleep' && action !== 'stacking-blocks' && action !== 'turning-on-flashlight');
     for (const action of humanActions) {
       expect(canPerform('mamas', action)).toBe(true);
       expect(canPerform('mother', action)).toBe(true);
@@ -69,6 +69,13 @@ describe('canPerform', () => {
     expect(canPerform('friend', 'sleeping-in-bed')).toBe(false);
     expect(canPerform('mother', 'sleeping-in-bed')).toBe(false);
     expect(canPerform('mochi', 'sleeping-in-bed')).toBe(false);
+  });
+
+  it('lets only Mamas fall asleep in bed', () => {
+    expect(canPerform('mamas', 'falling-asleep')).toBe(true);
+    expect(canPerform('friend', 'falling-asleep')).toBe(false);
+    expect(canPerform('mother', 'falling-asleep')).toBe(false);
+    expect(canPerform('mochi', 'falling-asleep')).toBe(false);
   });
 
   it('gives the collapsing block tower to the children only', () => {

@@ -22,6 +22,11 @@ describe('stageInteractions', () => {
     expect(stageInteractions(s, { hasBed: true }).sitterOnBed).toBe('mamas');
   });
 
+  it('lays Mamas falling asleep on the bed in a bedroom', () => {
+    const s = scene(['mamas'], [{ character: 'mamas', action: 'falling-asleep' }]);
+    expect(stageInteractions(s, { hasBed: true }).sitterOnBed).toBe('mamas');
+  });
+
   it('lets Mochi walk up to the child on the bed first', () => {
     const s = scene(['mother', 'mamas', 'mochi'], [
       { character: 'mamas', action: 'hugging-knees' },
