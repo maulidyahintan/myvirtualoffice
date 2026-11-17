@@ -91,6 +91,9 @@ oleh template animasi Remotion milik channel.
   berkumur, membasuh wajah dengan kedua telapak, lalu mengangkat dan membasuh kaki; tiap tahap ±3 detik, lalu
   berulang). Paling cocok di ablution (atau mosque), pakai expression "calm"/"happy"; untuk belajar wudhu atau
   bersiap shalat.
+- Mamas saja: `kicking-ball` (ancang-ancang lalu menendang bola keras dengan satu kaki; bola melambung meleset ke
+  samping dan Mamas menatap serta menunjuk ke arah bola; sekali jalan, pakai `at` supaya tendangannya pas). Cocok
+  di yard, garden, playground, atau school-yard saat bermain bola.
 - **Aksi belum ada?** Kalau narasi menceritakan gerakan yang tidak ada di daftar aksi (misal Mamas merobek
   kertas, melempar bola ke atas, mengayuh sepeda), JANGAN diam-diam memakai aksi yang tidak cocok. Isi
   `requestedAction` di adegan itu: `name` = id kebab-case bahasa Inggris (misal "tearing-paper"), `character`,
