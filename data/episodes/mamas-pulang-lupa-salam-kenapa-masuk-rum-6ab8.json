@@ -1,7 +1,7 @@
 {
   "id": "mamas-pulang-lupa-salam-kenapa-masuk-rum-6ab8",
   "created": "2026-11-13T01:01:30.473Z",
-  "modified": "2026-11-16T14:10:08.094Z",
+  "modified": "2026-11-17T10:02:02.143Z",
   "status": "needs_audio",
   "idea": {
     "title": "Mamas Pulang, Lupa Salam! Kenapa Masuk Rumah Harus Sebut Nama Allah?",
@@ -317,6 +317,11 @@
       "time": "2026-11-16T14:10:08.094Z",
       "by": "pengisi-suara",
       "message": "11 adegan diisi suara AI · rekam sendiri adegan 11, 12, 14"
+    },
+    {
+      "time": "2026-11-17T10:02:02.143Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"scratching-head\" sudah tersedia untuk adegan 4; klik \"Pakai di adegan\" di halaman Aksi Baru"
     }
   ],
   "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",

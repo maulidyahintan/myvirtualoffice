@@ -1,8 +1,8 @@
 {
   "id": "kenapa-shalat-kita-lima-waktu-hadiah-dar-f9e5",
   "created": "2026-11-14T02:36:16.636Z",
-  "modified": "2026-11-16T14:00:39.375Z",
-  "status": "needs_script_approval",
+  "modified": "2026-11-17T09:52:46.396Z",
+  "status": "needs_audio",
   "idea": {
     "title": "Kenapa Shalat Kita Lima Waktu? Hadiah dari Malam Isra Mi'raj",
     "series": "asbabun-nuzul",
@@ -54,9 +54,49 @@
       "time": "2026-11-16T14:00:39.375Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-11-17T09:51:58.818Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-11-17T09:51:59.764Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-11-17T09:52:15.089Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-17T09:52:45.946Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-17T09:52:46.392Z",
+      "by": "sutradara",
+      "message": "Kartu doa (teks Arab) dipasang otomatis di adegan 13"
+    },
+    {
+      "time": "2026-11-17T09:52:46.394Z",
+      "by": "sutradara",
+      "message": "Adegan 4 butuh aksi baru \"kicking-ball\" (Mamas mengambil ancang-ancang lalu menendang bola keras-keras dengan satu kaki; bola melambung meleset ke samping, Mamas menatap arah bola.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-17T09:52:46.394Z",
+      "by": "sutradara",
+      "message": "Adegan 6 butuh aksi baru \"praying-hastily\" (Mamas shalat dengan gerakan terburu-buru: berdiri, rukuk, dan sujud dengan cepat sekali, kepala sesekali menoleh ke arah luar seperti teringat lapangan.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-17T09:52:46.396Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
     }
   ],
-  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
   "script": {
     "title": "Kenapa Shalat Kita Lima Waktu? Hadiah dari Malam Isra Mi'raj",
     "summary": "Mamas menunda shalat Ashar karena asyik main bola, lalu shalat dengan terburu-buru. Setelah shalat, Ibu bercerita di dalam masjid. Kisahnya disampaikan narator: shalat diwajibkan pada malam Isra Mi'raj. Awalnya 50 waktu, lalu menjadi 5 waktu, tetapi pahalanya tetap seperti 50 (HR. Bukhari no. 349, Muslim no. 162). Mamas berniat menjaga shalat lima waktu. Ia membaca QS. Al-Isra: 1, lalu berdoa dengan QS. Ibrahim: 40. Nabi ﷺ, malaikat, dan Buraq tidak digambar. Visual kisahnya hanya langit malam, gurun, dan cahaya.",
@@ -207,5 +247,594 @@
       "Pastikan visual scene 8–9 benar-benar tanpa siluet atau sosok apa pun, termasuk hewan tunggangan.",
       "Pastikan latar inside-mosque saat Ibu duduk bersama Mamas di pojok masjid terlihat wajar, misalnya area keluarga atau serambi."
     ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Assalamu'alaikum, adik-adik! Sore itu, Mamas dan Ali sedang asyik main bola di halaman, lalu adzan Ashar berkumandang.",
+      "background": "yard",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Kenapa lima waktu?",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "playing",
+          "heldItem": "ball"
+        },
+        {
+          "character": "friend",
+          "action": "playing",
+          "heldItem": "ball"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "friend",
+          "expression": "surprised",
+          "at": "lalu adzan Ashar"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "friend",
+      "narration": "Mas, dengar! Itu adzan. Yuk, kita ke masjid dulu!",
+      "background": "yard",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "happy",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "friend",
+          "action": "holding",
+          "heldItem": "ball"
+        },
+        {
+          "character": "mamas",
+          "action": "playing",
+          "heldItem": "ball"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Sebentar, Ali. Satu gol lagi! Kenapa sih shalat harus lima kali sehari? Banyak sekali.",
+      "background": "yard",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "happy",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "playing",
+          "heldItem": "ball"
+        },
+        {
+          "character": "friend",
+          "action": "holding",
+          "heldItem": "ball"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Kenapa sih"
+        },
+        {
+          "character": "friend",
+          "expression": "surprised",
+          "at": "Satu gol lagi"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Ali sudah berlari ke masjid. Mamas menendang bola keras-keras. Bola meleset, lalu mendarat tepat di samping Mochi! Mochi melompat tinggi, lalu pura-pura sibuk menjilati ekornya.",
+      "background": "yard",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "playing",
+          "heldItem": "ball"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        },
+        {
+          "character": "mochi",
+          "action": "startled",
+          "at": "Mochi melompat"
+        },
+        {
+          "character": "mochi",
+          "action": "playing",
+          "heldItem": "ball",
+          "at": "pura-pura"
+        }
+      ],
+      "requestedAction": {
+        "name": "kicking-ball",
+        "character": "mamas",
+        "description": "Mamas mengambil ancang-ancang lalu menendang bola keras-keras dengan satu kaki; bola melambung meleset ke samping, Mamas menatap arah bola."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Bola meleset"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "pura-pura"
+        },
+        {
+          "character": "mochi",
+          "expression": "surprised",
+          "at": "Mochi melompat"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Mas, Ali benar. Bola bisa menunggu, shalat jangan ditunda. Yuk, berangkat. Sepulang shalat, Ibu ceritakan rahasia lima waktu.",
+      "background": "house-front",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "ball"
+        },
+        {
+          "character": "mother",
+          "action": "approaching"
+        },
+        {
+          "character": "mochi",
+          "action": "circling",
+          "at": "Yuk, berangkat"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Sepulang shalat"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas ikut shalat berjamaah. Tapi gerakannya cepat sekali, karena pikirannya masih di lapangan. Selesai shalat, Ibu mengajak Mamas duduk di pojok masjid.",
+      "background": "inside-mosque",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "props": [
+        "prayer-mat"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        },
+        {
+          "character": "mother",
+          "action": "approaching",
+          "at": "Selesai shalat"
+        }
+      ],
+      "requestedAction": {
+        "name": "praying-hastily",
+        "character": "mamas",
+        "description": "Mamas shalat dengan gerakan terburu-buru: berdiri, rukuk, dan sujud dengan cepat sekali, kepala sesekali menoleh ke arah luar seperti teringat lapangan."
+      }
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Mas, tadi shalatnya buru-buru, seperti dikejar kucing. Padahal shalat itu hadiah istimewa dari Allah. Mau tahu ceritanya?",
+      "background": "inside-mosque",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "props": [
+        "prayer-mat"
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "hadiah istimewa"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Mau tahu"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Dahulu, pada suatu malam, Allah memperjalankan Nabi Muhammad shallallahu 'alaihi wa sallam. Dari Masjidil Haram di Makkah, sampai Masjidil Aqsa di Palestina. Peristiwa ini disebut Isra. Lalu Nabi dinaikkan ke langit yang sangat tinggi. Itulah Mi'raj. Di sanalah Allah mewajibkan shalat untuk kita.",
+      "background": "inside-mosque",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "happy",
+      "screenText": "Isra Mi'raj",
+      "props": [
+        "prayer-mat"
+      ],
+      "cutaways": [
+        {
+          "background": "night-sky",
+          "at": "Dahulu",
+          "until": "Dari Masjidil Haram"
+        },
+        {
+          "background": "mosque",
+          "at": "Dari Masjidil Haram",
+          "until": "Peristiwa ini"
+        },
+        {
+          "background": "night-sky",
+          "at": "Lalu Nabi dinaikkan",
+          "until": "Di sanalah"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        },
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Di sanalah"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Awalnya, shalat diwajibkan lima puluh kali sehari semalam. Dalam perjalanan pulang, Nabi Musa 'alaihissalam berpesan, umatmu tidak akan sanggup. Maka Nabi memohon keringanan kepada Allah, berkali-kali. Akhirnya, shalat menjadi lima waktu. Tetapi pahalanya tetap seperti lima puluh! Setiap shalat dihitung sepuluh.",
+      "background": "inside-mosque",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "happy",
+      "screenText": "5 waktu, pahala 50",
+      "props": [
+        "prayer-mat"
+      ],
+      "cutaways": [
+        {
+          "background": "desert",
+          "at": "Awalnya",
+          "until": "Akhirnya"
+        },
+        {
+          "background": "dawn",
+          "at": "Akhirnya",
+          "until": "Tetapi pahalanya"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        },
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Tetapi pahalanya"
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "speaker": "narrator",
+      "narration": "Adik-adik, Allah sudah memberi keringanan yang begitu besar. Menurut kalian, apa yang harus Mamas lakukan dengan hadiah ini? Coba pikirkan dulu, ya...",
+      "background": "inside-mosque",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "thinking",
+      "screenText": "Apa yang Mamas lakukan?",
+      "props": [
+        "prayer-mat"
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Wah, dari lima puluh jadi lima! Ibu, Mamas malu tadi buru-buru. Mulai sekarang, Mamas mau jaga shalat lima waktu. Tepat waktu, pelan-pelan, dan tidak ditunda karena main bola!",
+      "background": "inside-mosque",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "happy",
+      "screenText": "Jaga shalat lima waktu",
+      "props": [
+        "prayer-mat"
+      ],
+      "actions": [
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Mulai sekarang"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised"
+        },
+        {
+          "character": "mamas",
+          "expression": "sad",
+          "at": "Mamas malu"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Mulai sekarang"
+        },
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Masyaallah, itu jawaban yang tepat, Mas. Shalat yang dijaga adalah cara kita berterima kasih kepada Allah. Kisah malam Isra itu Allah sebutkan di awal Surah Al-Isra. Yuk, Mas baca ayat pertamanya.",
+      "background": "inside-mosque",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "happy",
+      "props": [
+        "prayer-mat",
+        "quran-stand"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "quran",
+          "at": "Yuk, Mas baca"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Subḥānalladzī asrā bi'abdihī lailam minal-masjidil-ḥarāmi ilal-masjidil-aqṣalladzī bāraknā ḥaulahū linuriyahū min āyātinā, innahū huwas-samī'ul-baṣīr.",
+      "background": "inside-mosque",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "QS. Al-Isra': 1",
+      "props": [
+        "prayer-mat",
+        "quran-stand"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "reading-quran"
+        }
+      ],
+      "prayer": {
+        "arabic": "سُبْحَانَ الَّذِي أَسْرَىٰ بِعَبْدِهِ لَيْلًا مِّنَ الْمَسْجِدِ الْحَرَامِ إِلَى الْمَسْجِدِ الْأَقْصَى الَّذِي بَارَكْنَا حَوْلَهُ لِنُرِيَهُ مِنْ آيَاتِنَا ۚ إِنَّهُ هُوَ السَّمِيعُ الْبَصِيرُ",
+        "latin": "Subḥānalladzī asrā bi'abdihī lailam minal-masjidil-ḥarāmi ilal-masjidil-aqṣalladzī bāraknā ḥaulahū linuriyahū min āyātinā, innahū huwas-samī'ul-baṣīr.",
+        "meaning": "Mahasuci Allah, yang telah memperjalankan hamba-Nya pada malam hari dari Masjidil Haram ke Masjidil Aqsa yang telah Kami berkahi sekelilingnya, agar Kami perlihatkan kepadanya sebagian tanda-tanda kebesaran Kami. Sesungguhnya Dia Maha Mendengar, Maha Melihat. (QS. Al-Isra' (17): 1)"
+      }
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya: Mahasuci Allah, yang telah memperjalankan hamba-Nya pada malam hari, dari Masjidil Haram ke Masjidil Aqsa, yang telah Kami berkahi sekelilingnya, agar Kami perlihatkan kepadanya sebagian tanda-tanda kebesaran Kami. Sesungguhnya Dia Maha Mendengar, Maha Melihat. Sekarang, yuk kita berdoa agar dimudahkan menjaga shalat.",
+      "background": "inside-mosque",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "props": [
+        "prayer-mat",
+        "quran-stand"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "reading-quran"
+        },
+        {
+          "character": "mamas",
+          "action": "praying",
+          "at": "Sekarang, yuk"
+        },
+        {
+          "character": "mother",
+          "action": "praying",
+          "at": "Sekarang, yuk"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Rabbij'alnī muqīmash-shalāti wa min dzurriyyatī, rabbanā wa taqabbal du'ā'.",
+      "background": "inside-mosque",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "QS. Ibrahim: 40",
+      "prayer": {
+        "arabic": "رَبِّ اجْعَلْنِي مُقِيمَ الصَّلَاةِ وَمِن ذُرِّيَّتِي ۚ رَبَّنَا وَتَقَبَّلْ دُعَاءِ",
+        "latin": "Rabbij'alnī muqīmash-shalāti wa min dzurriyyatī, rabbanā wa taqabbal du'ā'.",
+        "meaning": "Ya Tuhanku, jadikanlah aku dan anak cucuku orang yang tetap mendirikan shalat. Ya Tuhan kami, perkenankanlah doaku. (QS. Ibrahim (14): 40)"
+      },
+      "props": [
+        "prayer-mat"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        },
+        {
+          "character": "mother",
+          "action": "praying"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Artinya: Ya Tuhanku, jadikanlah aku dan anak cucuku orang yang tetap mendirikan shalat. Ya Tuhan kami, kabulkanlah doaku. Adik-adik, lima waktu itu hadiah dari Allah. Yuk, kita jaga bersama Mamas. Wassalamu'alaikum warahmatullahi wabarakatuh!",
+      "background": "house-front",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Lima waktu, hadiah Allah",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "opening-door"
+        },
+        {
+          "character": "mochi",
+          "action": "circling",
+          "at": "Adik-adik"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "calm"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Adik-adik"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Kenapa Shalat Lima Waktu? Kisah Isra Mi'raj untuk Anak | Mamas",
+    "description": "Kenapa shalat lima waktu? Lewat kisah Isra Mi'raj untuk anak, Mamas belajar bahwa shalat adalah hadiah istimewa dari Allah.\n\nSore itu Mamas asyik main bola bersama Ali sampai menunda shalat Ashar, lalu shalat dengan terburu-buru. Selesai shalat, Ibu bercerita di masjid tentang malam Isra Mi'raj. Pada malam itu shalat diwajibkan 50 kali, lalu diringankan menjadi 5 waktu, tetapi pahalanya tetap seperti 50. Mamas pun berniat menjaga shalatnya.\n\nPelajaran hari ini:\n• Shalat lima waktu adalah hadiah dari Allah pada malam Mi'raj.\n• Shalat jangan ditunda karena bermain, dan dikerjakan dengan tenang.\n• Menjaga shalat adalah cara kita berterima kasih kepada Allah.\n\nDalil dalam video:\n• QS. Al-Isra' (17): 1, tentang perjalanan Isra\n• HR. Bukhari no. 349 dan HR. Muslim no. 162, tentang shalat 50 yang menjadi 5 waktu\n• Doa dari QS. Ibrahim (14): 40, \"Rabbij'alnī muqīmash-shalāti wa min dzurriyyatī...\"\n\nCatatan: Nabi ﷺ dan malaikat tidak digambarkan. Visual kisah hanya berupa langit malam, gurun, dan cahaya.\n\nAyah dan Bunda, yuk temani si kecil menonton. Lalu ajak ia mengamalkan doanya bersama setelah shalat. Tonton juga kisah Mamas lainnya di channel Tasnie Office.\n\n#CeritaIslamiAnak #IsraMiraj #ShalatLimaWaktu",
+    "tags": [
+      "cerita islami anak",
+      "kisah isra mi'raj untuk anak",
+      "kenapa shalat lima waktu",
+      "shalat lima waktu untuk anak",
+      "isra mi'raj",
+      "sejarah perintah shalat",
+      "kisah nabi untuk anak",
+      "belajar shalat anak",
+      "doa agar rajin shalat",
+      "rabbij'alni muqimas shalah",
+      "surat al isra ayat 1",
+      "kartun islami anak",
+      "cerita anak muslim",
+      "mamas tasnie office"
+    ],
+    "thumbnailText": "Kenapa Shalat 5 Waktu?"
   }
 }

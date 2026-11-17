@@ -1,8 +1,8 @@
 {
   "id": "mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184",
   "created": "2026-11-16T10:18:01.203Z",
-  "modified": "2026-11-16T14:00:44.975Z",
-  "status": "needs_script_approval",
+  "modified": "2026-11-17T09:48:31.395Z",
+  "status": "needs_audio",
   "idea": {
     "title": "Mamas Belum Ngantuk: 4 Kebiasaan Tidur Rasulullah ﷺ bersama Ibu",
     "series": "kisah-sebelum-tidur",
@@ -53,9 +53,84 @@
       "time": "2026-11-16T14:00:44.975Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-11-17T09:47:33.066Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-11-17T09:47:33.985Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-11-17T09:47:54.340Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-17T09:48:31.007Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-17T09:48:31.385Z",
+      "by": "sutradara",
+      "message": "Adegan 2 butuh aksi baru \"rolling-in-bed\" (Mamas berbaring di kasur lalu berguling pelan ke kiri, ke kanan, lalu tengkurap dengan gelisah; gerakan lembut, tidak heboh.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-17T09:48:31.386Z",
+      "by": "sutradara",
+      "message": "Adegan 3 butuh aksi baru \"hiding-behind-pillow\" (Mochi yang kaget menyelinap pelan ke balik bantal di kasur, hanya ekornya yang menyembul dan bergoyang pelan.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-17T09:48:31.387Z",
+      "by": "sutradara",
+      "message": "Adegan 5 butuh aksi baru \"doing-wudhu\" (Mamas berwudhu di keran: membasuh tangan, berkumur, membasuh wajah dengan kedua telapak tangan, lalu membasuh kaki; gerakan pelan dan tertib.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-17T09:48:31.388Z",
+      "by": "sutradara",
+      "message": "Adegan 7 butuh aksi baru \"drying-face-with-towel\" (Ibu berlutut setinggi Mamas dan mengeringkan wajah Mamas dengan handuk kecil, menepuk-nepuk lembut.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-17T09:48:31.389Z",
+      "by": "sutradara",
+      "message": "Adegan 8 butuh aksi baru \"shaking-blanket\" (Mamas berdiri di samping kasur memegang ujung selimut dengan kedua tangan lalu mengibaskannya naik-turun; kalau kuat, selimut melayang pelan lalu jatuh.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-17T09:48:31.389Z",
+      "by": "sutradara",
+      "message": "Adegan 9 butuh aksi baru \"shaking-blanket\" (Ibu memegang ujung seprai/selimut dengan kedua tangan lalu mengibaskannya pelan dan lembut di atas kasur sebagai contoh.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-17T09:48:31.390Z",
+      "by": "sutradara",
+      "message": "Adegan 10 butuh aksi baru \"shaking-pillow\" (Mamas memegang bantal dengan kedua tangan dan mengibaskannya pelan-pelan sekali di atas kasur.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-17T09:48:31.391Z",
+      "by": "sutradara",
+      "message": "Adegan 11 butuh aksi baru \"lying-on-right-side\" (Mamas berbaring di kasur miring ke sisi kanan tubuh, tangan kanan di bawah pipi, kepala di bantal, kaki sedikit ditekuk; bisa diawali tengkurap lalu berputar pelan ke kanan.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-17T09:48:31.392Z",
+      "by": "sutradara",
+      "message": "Adegan 13 butuh aksi baru \"lying-on-right-side\" (Mamas berbaring di kasur miring ke sisi kanan tubuh, tangan kanan di bawah pipi, kepala di bantal, kaki sedikit ditekuk.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-17T09:48:31.393Z",
+      "by": "sutradara",
+      "message": "Adegan 16 butuh aksi baru \"falling-asleep\" (Mamas berbaring miring ke kanan, mata pelan-pelan terpejam, napas naik-turun pelan, tertidur pulas dengan senyum kecil.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-17T09:48:31.395Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
     }
   ],
-  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
   "script": {
     "title": "Mamas Belum Ngantuk: 4 Kebiasaan Tidur Rasulullah ﷺ bersama Ibu",
     "summary": "Sudah malam, tapi Mamas belum ngantuk. Ia mencoba menghitung kambing, tapi malah menirukan suara kambing sampai Mochi kaget. Ibu lalu mengajaknya melakukan empat kebiasaan tidur yang diajarkan Rasulullah ﷺ. Setiap kebiasaan menjadi satu bab: berwudhu, mengibaskan kasur (selimut Mamas sempat terbang menutupi Mochi), berbaring miring ke kanan, lalu membaca doa \"Bismikallāhumma amūtu wa aḥyā\". Hati Mamas jadi tenang dan ia pun tertidur. Di akhir cerita, adik-adik diajak melakukannya malam ini. Panjang naskah ±423 kata, sekitar 6 menit.",
@@ -201,5 +276,642 @@
       "Cek ejaan transliterasi latin di layar dan pelafalan suara AI untuk doa di scene 14. Pastikan 'Bismika' tidak terbaca 'Bismilla'.",
       "Cek visual scene 12: ikon 'Mamas miring ke kanan' harus benar-benar menghadap atau berbaring di sisi kanan tubuh, jangan terbalik. Cek juga gerakan selimut di scene 8 tetap lembut dan tidak terlalu ramai."
     ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Assalamu'alaikum, adik-adik! Malam sudah gelap, tapi mata Mamas masih terbuka lebar.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Mamas Belum Ngantuk",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "mata Mamas"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ibu, Mamas belum ngantuk! Mamas sudah guling ke kiri. Guling ke kanan. Tengkurap juga. Mamas masih ingat main bola sama Ali tadi sore. Mata Mamas tetap melek, Bu!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mother",
+          "action": "approaching"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "requestedAction": {
+        "name": "rolling-in-bed",
+        "character": "mamas",
+        "description": "Mamas berbaring di kasur lalu berguling pelan ke kiri, ke kanan, lalu tengkurap dengan gelisah; gerakan lembut, tidak heboh."
+      },
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "happy"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "main bola"
+        },
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Mata Mamas tetap melek"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas lalu mencoba menghitung kambing. Satu, dua, tiga... Sampai sepuluh, Mamas malah duduk dan menirukan suara kambing. Mbeeek! Mochi kaget, lalu bersembunyi di balik bantal.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mamas",
+          "action": "shouting",
+          "at": "Mbeeek"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        },
+        {
+          "character": "mochi",
+          "action": "startled",
+          "at": "Mochi kaget"
+        }
+      ],
+      "requestedAction": {
+        "name": "hiding-behind-pillow",
+        "character": "mochi",
+        "description": "Mochi yang kaget menyelinap pelan ke balik bantal di kasur, hanya ekornya yang menyembul dan bergoyang pelan."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Sampai sepuluh"
+        },
+        {
+          "character": "mochi",
+          "expression": "surprised",
+          "at": "Mochi kaget"
+        },
+        {
+          "character": "mother",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Hihi, kambingnya malah bikin ramai, ya. Mas, Ibu punya ide. Rasulullah shallallahu 'alaihi wa sallam mengajarkan kebiasaan sebelum tidur. Kita lakukan satu per satu, seperti membaca buku. Setiap kebiasaan satu bab. Siap?",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "4 Kebiasaan Tidur",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Ibu punya ide"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Siap"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Bab satu: berwudhu dulu. Ibu menggandeng Mamas ke tempat wudhu. Mamas membasuh tangan, berkumur, membasuh wajah, sampai kaki. Persis seperti wudhu mau shalat.",
+      "background": "ablution",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "Bab 1: Berwudhu",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "approaching",
+          "at": "Ibu menggandeng"
+        }
+      ],
+      "requestedAction": {
+        "name": "doing-wudhu",
+        "character": "mamas",
+        "description": "Mamas berwudhu di keran: membasuh tangan, berkumur, membasuh wajah dengan kedua telapak tangan, lalu membasuh kaki; gerakan pelan dan tertib."
+      }
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Brrr, airnya dingin, Bu! Tapi wajah Mamas jadi segar. Kenapa sih kita wudhu sebelum tidur?",
+      "background": "ablution",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "happy",
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Brrr"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "segar"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Kenapa"
+        },
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Karena Rasulullah mengajarkannya, Mas. Kalau mau tidur, berwudhulah seperti wudhu untuk shalat. Jadi kita tidur dalam keadaan bersih dan suci. Hati pun lebih tenang.",
+      "background": "ablution",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "Tidur dalam keadaan suci",
+      "requestedAction": {
+        "name": "drying-face-with-towel",
+        "character": "mother",
+        "description": "Ibu berlutut setinggi Mamas dan mengeringkan wajah Mamas dengan handuk kecil, menepuk-nepuk lembut."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Bab dua: mengibaskan kasur. Mamas semangat sekali. Ia mengibas selimut kuat-kuat. Wusss! Selimutnya terbang, lalu jatuh menutupi Mochi. Selimut itu bergerak-gerak sendiri. Meong! Mochi keluar dengan bulu berantakan.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Bab 2: Kibaskan Kasur",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        },
+        {
+          "character": "mochi",
+          "action": "falling",
+          "at": "jatuh menutupi Mochi"
+        },
+        {
+          "character": "mochi",
+          "action": "startled",
+          "at": "Meong"
+        }
+      ],
+      "requestedAction": {
+        "name": "shaking-blanket",
+        "character": "mamas",
+        "description": "Mamas berdiri di samping kasur memegang ujung selimut dengan kedua tangan lalu mengibaskannya naik-turun; kalau kuat, selimut melayang pelan lalu jatuh."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Wusss"
+        },
+        {
+          "character": "mother",
+          "expression": "surprised",
+          "at": "jatuh menutupi Mochi"
+        },
+        {
+          "character": "mochi",
+          "expression": "surprised",
+          "at": "Meong"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Aduh, kasihan Mochi. Pelan-pelan saja, Mas. Pegang ujungnya, lalu kibaskan dengan lembut, begini. Rasulullah mengajarkan kita mengibaskan kasur sebelum berbaring. Sebab kita tidak tahu apa yang ada di atasnya.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "circling"
+        }
+      ],
+      "requestedAction": {
+        "name": "shaking-blanket",
+        "character": "mother",
+        "description": "Ibu memegang ujung seprai/selimut dengan kedua tangan lalu mengibaskannya pelan dan lembut di atas kasur sebagai contoh."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking"
+        },
+        {
+          "character": "mochi",
+          "expression": "sad"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Wah, lihat, Bu! Ada remah biskuit. Ada bola kecil punya Mochi juga! Untung dikibas dulu. Kalau tidak, punggung Mamas bisa gatal. Mamas lalu mengibas bantalnya juga, pelan-pelan sekali.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "playing",
+          "heldItem": "ball",
+          "at": "bola kecil"
+        }
+      ],
+      "requestedAction": {
+        "name": "shaking-pillow",
+        "character": "mamas",
+        "description": "Mamas memegang bantal dengan kedua tangan dan mengibaskannya pelan-pelan sekali di atas kasur."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Wah"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Untung"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Bab tiga: berbaring miring ke kanan. Mamas langsung melompat dan tengkurap lagi. Ibu tersenyum, lalu membantu Mamas berbaring miring ke kanan. Begitulah cara berbaring yang diajarkan Rasulullah. Mochi pun ikut meringkuk di dekat kaki Mamas.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Bab 3: Miring ke Kanan",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mother",
+          "action": "approaching",
+          "at": "Ibu tersenyum"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping",
+          "at": "meringkuk"
+        }
+      ],
+      "requestedAction": {
+        "name": "lying-on-right-side",
+        "character": "mamas",
+        "description": "Mamas berbaring di kasur miring ke sisi kanan tubuh, tangan kanan di bawah pipi, kepala di bantal, kaki sedikit ditekuk; bisa diawali tengkurap lalu berputar pelan ke kanan."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "melompat"
+        },
+        {
+          "character": "mother",
+          "expression": "happy",
+          "at": "Ibu tersenyum"
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "speaker": "narrator",
+      "narration": "Adik-adik, sudah tiga bab. Berwudhu, mengibaskan kasur, berbaring miring ke kanan. Menurut adik, apa yang Mamas lakukan di bab terakhir? ... Ya, betul! Berdoa sebelum tidur.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "screenText": "Bab terakhir apa?",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Ya, betul"
+        },
+        {
+          "character": "mother",
+          "expression": "happy",
+          "at": "Ya, betul"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Bab empat: berdoa. Rasulullah membaca doa pendek ini saat mau tidur. Doanya pendek, jadi mudah dihafal. Yuk, Mas, kita baca bersama, pelan-pelan.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Bab 4: Berdoa",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "requestedAction": {
+        "name": "lying-on-right-side",
+        "character": "mamas",
+        "description": "Mamas berbaring di kasur miring ke sisi kanan tubuh, tangan kanan di bawah pipi, kepala di bantal, kaki sedikit ditekuk."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Bismikallāhumma amūtu wa aḥyā.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas"
+      ],
+      "expression": "calm",
+      "screenText": "Doa Sebelum Tidur",
+      "prayer": {
+        "arabic": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+        "latin": "Bismikallāhumma amūtu wa aḥyā.",
+        "meaning": "Dengan nama-Mu ya Allah, aku mati dan aku hidup. (HR. Bukhari no. 6324)"
+      },
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya, dengan nama-Mu ya Allah, aku mati dan aku hidup. Maksudnya, tidur itu seperti istirahat yang sangat dalam. Allah menjaga kita sepanjang malam. Besok pagi, Allah membangunkan kita lagi. Jadi Mamas tidak perlu khawatir, ya.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Allah menjaga kita",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Allah menjaga kita"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "night-sky",
+          "at": "Allah menjaga kita sepanjang malam",
+          "until": "Besok pagi"
+        },
+        {
+          "background": "dawn",
+          "at": "Besok pagi",
+          "until": "Jadi Mamas"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "tidak perlu khawatir"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Hati Mamas jadi tenang. Matanya pelan-pelan terpejam. Mamas tertidur dengan senyum kecil, Mochi mendengkur di dekat kakinya. Adik-adik, kalau belum ngantuk, jangan gelisah. Ikuti kebiasaan Rasulullah, yuk. Malam ini kita coba juga: berwudhu, kibaskan kasur, miring ke kanan, lalu berdoa. Selamat tidur. Wassalamu'alaikum.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Selamat tidur",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "night-sky",
+          "at": "Selamat tidur",
+          "until": "Wassalamu'alaikum"
+        }
+      ],
+      "requestedAction": {
+        "name": "falling-asleep",
+        "character": "mamas",
+        "description": "Mamas berbaring miring ke kanan, mata pelan-pelan terpejam, napas naik-turun pelan, tertidur pulas dengan senyum kecil."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "senyum kecil"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Doa Sebelum Tidur & Adab Tidur Rasulullah ﷺ | Mamas Belum Ngantuk",
+    "description": "Doa sebelum tidur dan 4 adab tidur Rasulullah ﷺ untuk anak, lewat kisah sebelum tidur Mamas yang belum ngantuk bersama Ibu dan kucing Mochi.\n\nMalam sudah gelap, tapi Mamas masih melek. Menghitung kambing malah bikin ramai! Ibu lalu mengajak Mamas melakukan kebiasaan tidur Rasulullah ﷺ satu per satu. Hati Mamas jadi tenang, dan ia pun tertidur.\n\nPelajaran hari ini:\n• Berwudhu sebelum tidur, seperti wudhu untuk shalat\n• Mengibaskan kasur dengan lembut, lalu berbaring miring ke kanan\n• Membaca doa \"Bismikallāhumma amūtu wa aḥyā\" (Dengan nama-Mu ya Allah, aku mati dan aku hidup)\n\nSumber dalil:\n• Wudhu & miring ke kanan: HR. Bukhari no. 247 dan Muslim no. 2710, dari Al-Bara' bin 'Azib ra.\n• Mengibaskan kasur: HR. Bukhari no. 6320, dari Abu Hurairah ra.\n• Doa sebelum tidur: HR. Bukhari no. 6324, dari Hudzaifah bin Al-Yaman ra.\n\nAyah dan Bunda, yuk dampingi si kecil mencoba empat kebiasaan ini malam ini, lalu baca doanya bersama pelan-pelan. Tonton juga kisah sebelum tidur Mamas lainnya.\n\n#CeritaIslamiAnak #DoaSebelumTidur #KisahSebelumTidur",
+    "tags": [
+      "doa sebelum tidur",
+      "doa sebelum tidur untuk anak",
+      "adab tidur rasulullah",
+      "adab sebelum tidur anak",
+      "cerita islami anak",
+      "kisah sebelum tidur",
+      "dongeng sebelum tidur islami",
+      "wudhu sebelum tidur",
+      "tidur miring ke kanan sunnah",
+      "bismikallahumma amutu wa ahya",
+      "sunnah sebelum tidur",
+      "cerita anak muslim",
+      "belajar doa harian anak",
+      "mamas dan ibu",
+      "kartun islami anak"
+    ],
+    "thumbnailText": "Belum Ngantuk?"
   }
 }

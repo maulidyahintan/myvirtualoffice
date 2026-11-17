@@ -1,8 +1,8 @@
 {
   "id": "mati-lampu-malam-malam-mamas-takut-ibu-a-893c",
   "created": "2026-11-17T05:12:26.749Z",
-  "modified": "2026-11-17T05:12:26.749Z",
-  "status": "idea",
+  "modified": "2026-11-17T10:28:30.974Z",
+  "status": "needs_audio",
   "idea": {
     "title": "Mati Lampu Malam-Malam! Mamas Takut, Ibu Ajak Baca Ayat Kursi",
     "series": "kisah-sebelum-tidur",
@@ -16,12 +16,944 @@
       "QS Al-Baqarah: 255; HR. Bukhari no. 2311 (keutamaan Ayat Kursi sebelum tidur)"
     ]
   },
-  "revisionCount": 0,
+  "revisionCount": 1,
   "log": [
     {
       "time": "2026-11-17T05:12:26.749Z",
       "by": "riset",
       "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-11-17T09:54:25.812Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-11-17T09:54:26.632Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-11-17T09:55:34.362Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-17T09:55:34.747Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-11-17T09:56:06.247Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-17T09:56:06.646Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-11-17T09:56:48.770Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-17T09:56:49.226Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-11-17T09:57:24.779Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-17T09:57:25.273Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-11-17T09:59:03.253Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-11-17T09:59:04.190Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-11-17T09:59:17.629Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-17T09:59:52.095Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-17T09:59:52.471Z",
+      "by": "sutradara",
+      "message": "Kartu doa (teks Arab) dipasang otomatis di adegan 13"
+    },
+    {
+      "time": "2026-11-17T09:59:52.472Z",
+      "by": "sutradara",
+      "message": "Adegan 1 butuh aksi baru \"stacking-blocks\" (Mamas duduk di karpet, mengambil balok satu per satu dan menumpuknya pelan-pelan menjadi menara tinggi.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-17T09:59:52.473Z",
+      "by": "sutradara",
+      "message": "Adegan 3 butuh aksi baru \"blocks-collapsing\" (Menara balok di samping Mamas goyang lalu runtuh pelan, balok-balok berjatuhan berserakan di karpet.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-17T09:59:52.474Z",
+      "by": "sutradara",
+      "message": "Adegan 4 butuh aksi baru \"turning-on-flashlight\" (Ibu memegang senter kecil, menekan tombolnya, lalu cahaya kuning hangat menyala dan diarahkan lembut ke Mamas.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-17T09:59:52.475Z",
+      "by": "sutradara",
+      "message": "Adegan 6 butuh aksi baru \"hiding-under-sofa\" (Mochi berlari kecil lalu menyelinap ke bawah sofa, hanya ekor oranyenya yang mencuat keluar dan bergetar pelan.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-17T09:59:52.475Z",
+      "by": "sutradara",
+      "message": "Adegan 16 butuh aksi baru \"sleeping-in-bed\" (Mamas berbaring miring ke kanan di kasur, berselimut sampai dada, mata terpejam, napas naik-turun pelan dan tenang.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-17T09:59:52.477Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-11-17T10:00:41.412Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-17T10:00:42.332Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 14 adegan dengan suara AI gratis (adegan 13, 15 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-11-17T10:01:09.189Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/14)"
+    },
+    {
+      "time": "2026-11-17T10:01:16.038Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/14)"
+    },
+    {
+      "time": "2026-11-17T10:01:40.763Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/14)"
+    },
+    {
+      "time": "2026-11-17T10:01:48.855Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (4/14)"
+    },
+    {
+      "time": "2026-11-17T10:01:58.943Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 5 diisi suara AI (5/14)"
+    },
+    {
+      "time": "2026-11-17T10:02:09.930Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 6 diisi suara AI (6/14)"
+    },
+    {
+      "time": "2026-11-17T10:02:39.761Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 7 diisi suara AI (7/14)"
+    },
+    {
+      "time": "2026-11-17T10:02:51.477Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 8 diisi suara AI (8/14)"
+    },
+    {
+      "time": "2026-11-17T10:02:59.866Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 9 diisi suara AI (9/14)"
+    },
+    {
+      "time": "2026-11-17T10:03:08.520Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 10 diisi suara AI (10/14)"
+    },
+    {
+      "time": "2026-11-17T10:03:18.452Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 11 diisi suara AI (11/14)"
+    },
+    {
+      "time": "2026-11-17T10:03:45.442Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 12 diisi suara AI (12/14)"
+    },
+    {
+      "time": "2026-11-17T10:03:58.072Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 14 diisi suara AI (13/14)"
+    },
+    {
+      "time": "2026-11-17T10:04:11.680Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 16 diisi suara AI (14/14)"
+    },
+    {
+      "time": "2026-11-17T10:04:11.681Z",
+      "by": "pengisi-suara",
+      "message": "14 adegan diisi suara AI · rekam sendiri adegan 13, 15"
+    },
+    {
+      "time": "2026-11-17T10:28:30.974Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"sleeping-in-bed\" sudah tersedia untuk adegan 16; klik \"Pakai di adegan\" di halaman Aksi Baru"
     }
-  ]
+  ],
+  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
+  "script": {
+    "title": "Mati Lampu Malam-Malam! Mamas Takut, Ibu Ajak Baca Ayat Kursi",
+    "summary": "Suatu malam lampu tiba-tiba padam saat Mamas bermain balok di ruang tamu. Mamas ketakutan. Dia mencoba berteriak keras-keras, tapi takutnya malah bertambah. Di kamar, bayangan besar di dinding membuatnya kaget, padahal itu cuma Mochi. Mamas lalu bertanya, siapa yang menjaganya kalau Ibu tidur? Ibu menjelaskan bahwa Allah tidak pernah mengantuk dan tidak pernah tidur (QS Al-Baqarah: 255). Ibu juga bercerita bahwa Rasulullah ﷺ membenarkan: orang yang membaca Ayat Kursi sebelum tidur akan terus dijaga Allah sampai pagi (HR. Bukhari no. 2311). Mamas mengikuti bacaan Ayat Kursi pelan-pelan bersama Ibu, membaca doa sebelum tidur (HR. Bukhari no. 6324), lalu tidur dengan tenang.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Assalamu'alaikum, adik-adik! Malam itu Mamas sedang menyusun menara balok di ruang tamu. Tiba-tiba… pet! Semua lampu padam.",
+        "visualDirection": "Ruang tamu malam, Mamas duduk di karpet dengan menara balok tinggi, lalu ruangan meredup perlahan menjadi gelap biru lembut tanpa kedipan."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ibu! Ibu! Gelap sekali! Mamas tidak bisa lihat apa-apa!",
+        "visualDirection": "Ruang tamu gelap kebiruan, hanya siluet Mamas yang memeluk lutut dengan mata terbuka lebar."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mochi juga kaget. Dia melompat ke pangkuan Mamas. Gedubrak! Menara balok Mamas runtuh semua. Mamas jadi makin kaget.",
+        "visualDirection": "Ruang tamu remang, Mochi melompat ke pangkuan Mamas dan balok-balok berjatuhan pelan ke karpet."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Tenang, Mas. Ibu di sini. Ini mati lampu, listriknya sedang padam. Ibu nyalakan senter dulu, ya.",
+        "visualDirection": "Ibu datang dari arah dapur sambil menyalakan senter, cahaya kuning hangat menerangi wajah Mamas yang lega."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ibu, Mamas masih takut. Pojok sana gelap sekali. Mamas mau tutup mata, terus teriak kencang-kencang saja, biar takutnya pergi!",
+        "visualDirection": "Ruang tamu diterangi senter, Mamas menunjuk pojok ruangan yang gelap sambil memejamkan mata rapat-rapat."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas pun berteriak, \"Aaaaa!\" Mochi langsung kabur ke bawah sofa. Yang kelihatan cuma ekornya yang gemetar. Tapi hati Mamas malah makin deg-degan.",
+        "visualDirection": "Mamas menutup telinga dan membuka mulut lebar, Mochi bersembunyi di bawah sofa dengan ekor oranye mencuat keluar, suasana tetap tenang dan lucu."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Mas, berteriak tidak membuat takutnya hilang, ya. Kasihan Mochi jadi ikut takut. Yuk, kita ke kamar. Sudah waktunya tidur.",
+        "visualDirection": "Ibu berjongkok mengusap kepala Mamas, lalu menggandengnya sambil membawa senter, Mochi mengintip dari bawah sofa."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Di kamar, Ibu menaruh senter di meja. Tiba-tiba ada bayangan besar di dinding. Telinganya runcing, ekornya panjang. Mamas berbisik, \"Ibu, itu apa?\"",
+        "visualDirection": "Kamar malam diterangi senter di meja, bayangan besar bertelinga runcing tampak di dinding, Mamas memeluk bantal di kasur."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Coba lihat baik-baik, Mas. Itu bayangan Mochi! Dia duduk di depan senter, jadi bayangannya kelihatan besar.",
+        "visualDirection": "Kamar malam, kamera bergeser ke Mochi yang duduk santai di depan senter sambil menjilat kaki, Mamas tertawa kecil."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Hihi, ternyata Mochi! Tapi Ibu, nanti kalau Ibu tidur, siapa yang jaga Mamas? Lampunya kan masih mati.",
+        "visualDirection": "Mamas berbaring berselimut di kasur, menatap Ibu yang duduk di tepi tempat tidur, Mochi naik ke ujung kasur."
+      },
+      {
+        "type": "question",
+        "speaker": "narrator",
+        "narration": "Adik-adik, menurut adik, siapa yang selalu menjaga kita, walaupun semua orang sedang tidur? Coba pikirkan dulu, ya.",
+        "visualDirection": "Langit malam tenang penuh bintang di luar jendela kamar, ada jeda hening sejenak."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Allah, Mas. Ibu bisa mengantuk. Ayah juga bisa tidur. Tapi Allah tidak pernah mengantuk. Allah juga tidak pernah tidur. Itu ada di Ayat Kursi. Surat Al-Baqarah, ayat dua ratus lima puluh lima. Ada juga hadits riwayat Bukhari. Siapa membaca Ayat Kursi sebelum tidur, Allah menjaganya sampai pagi. Rasulullah ﷺ membenarkan hal itu. Yuk, Mamas ikuti Ibu pelan-pelan, ya.",
+        "visualDirection": "Kamar malam yang hangat, Ibu tersenyum lembut sambil menggenggam tangan Mamas, cahaya senter menerangi mereka berdua."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Allahu laa ilaaha illaa huwal hayyul qayyuum, laa ta'khudzuhuu sinatuw wa laa naum, lahuu maa fis samaawaati wa maa fil ardh, man dzal ladzii yasyfa'u 'indahuu illaa bi idznih, ya'lamu maa baina aidiihim wa maa khalfahum, wa laa yuhiithuuna bisyai'im min 'ilmihii illaa bimaa syaa', wasi'a kursiyyuhus samaawaati wal ardh, wa laa ya'uuduhuu hifzhuhumaa, wa huwal 'aliyyul 'azhiim.",
+        "visualDirection": "Mamas duduk bersila di kasur dengan tangan di pangkuan, membaca dengan khusyuk di samping Ibu, Mochi meringkuk tenang."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Ibu membaca, Mamas mengikuti pelan-pelan, sepotong demi sepotong. Masyaa Allah, pintar. Di ayat itu, Allah memberi tahu kita bahwa Allah tidak mengantuk dan tidak tidur. Allah menjaga langit dan bumi, dan Allah tidak merasa lelah. Sekarang, kita baca doa sebelum tidur, ya.",
+        "visualDirection": "Ibu mengusap kepala Mamas dengan bangga, di jendela tampak langit malam berbintang yang damai."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Allahumma bismika amuutu wa ahyaa.",
+        "visualDirection": "Mamas berbaring miring ke kanan dengan tangan menengadah kecil, Ibu menyelimutinya pelan."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Artinya, ya Allah, dengan nama-Mu aku mati dan aku hidup. Mamas pun tidur dengan tenang, ditemani Mochi yang mendengkur pelan. Adik-adik, kalau gelap dan takut, ingat Allah selalu menjaga kita. Jangan lupa baca Ayat Kursi sebelum tidur, ya. Wassalamu'alaikum!",
+        "visualDirection": "Kamar malam yang damai, Mamas tertidur tersenyum, Mochi meringkuk di dekat kakinya, senter redup lembut di meja."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَنْ ذَا الَّذِي يَشْفَعُ عِنْدَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ",
+        "latin": "Allahu laa ilaaha illaa huwal hayyul qayyuum, laa ta'khudzuhuu sinatuw wa laa naum, lahuu maa fis samaawaati wa maa fil ardh, man dzal ladzii yasyfa'u 'indahuu illaa bi idznih, ya'lamu maa baina aidiihim wa maa khalfahum, wa laa yuhiithuuna bisyai'im min 'ilmihii illaa bimaa syaa', wasi'a kursiyyuhus samaawaati wal ardh, wa laa ya'uuduhuu hifzhuhumaa, wa huwal 'aliyyul 'azhiim.",
+        "translation": "Allah, tidak ada tuhan selain Dia, Yang Maha Hidup lagi terus-menerus mengurus makhluk-Nya. Dia tidak mengantuk dan tidak tidur. Milik-Nya apa yang ada di langit dan di bumi. Tidak ada yang dapat memberi syafaat di sisi-Nya tanpa izin-Nya. Dia mengetahui apa yang ada di hadapan mereka dan di belakang mereka, dan mereka tidak mengetahui sesuatu pun dari ilmu-Nya kecuali apa yang Dia kehendaki. Kursi-Nya meliputi langit dan bumi, dan Dia tidak merasa berat memelihara keduanya. Dan Dia Maha Tinggi lagi Maha Agung.",
+        "source": "QS Al-Baqarah [2]: 255 (Ayat Kursi)"
+      },
+      {
+        "type": "hadits",
+        "translation": "Dalam kisah Abu Hurairah radhiyallahu 'anhu yang menjaga harta zakat, ia diberi tahu: 'Jika engkau berbaring di tempat tidurmu, bacalah Ayat Kursi, maka akan senantiasa ada penjaga dari Allah untukmu dan setan tidak akan mendekatimu sampai pagi.' Nabi ﷺ bersabda: 'Dia telah berkata benar kepadamu, padahal dia pendusta. Itu adalah setan.'",
+        "source": "HR. Bukhari no. 2311 (Kitab Al-Wakalah)"
+      },
+      {
+        "type": "doa",
+        "arabicText": "اللَّهُمَّ بِاسْمِكَ أَمُوتُ وَأَحْيَا",
+        "latin": "Allahumma bismika amuutu wa ahyaa.",
+        "translation": "Ya Allah, dengan nama-Mu aku mati dan aku hidup.",
+        "source": "HR. Bukhari no. 6324, dari Hudzaifah radhiyallahu 'anhu (Kitab Ad-Da'awat)"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Syariat aman. Tidak ada visualisasi Nabi, sahabat, atau malaikat. Abu Hurairah hanya ada di data dalil, tidak muncul di narasi atau visual. Ketiga dalil punya sumber yang spesifik.",
+      "Panjang (394 kata), tempo, dan alurnya sudah pas. Konfliknya kecil dan jelas: gelap, berteriak, lalu salah sangka melihat bayangan. Penyelesaiannya juga jelas: Allah tidak tidur, membaca Ayat Kursi, lalu doa. Ada satu momen interaktif di scene 11.",
+      "Perilaku negatif (berteriak) sudah ada konsekuensinya: Mochi takut dan Mamas makin deg-degan. Ibu juga sudah mengoreksinya dengan lembut di scene 7. Bagus.",
+      "Pemisahan bacaan Arab sudah benar. Scene 13 (Ayat Kursi) dan scene 15 (doa) hanya berisi latin, dengan pembicara mamas. Artinya ada di scene 14 dan 16.",
+      "Scene 14 (opsional): kalimat 'Ibu membaca, Mamas mengikuti pelan-pelan, sepotong demi sepotong' diucapkan Ibu dengan sudut pandang orang ketiga, jadi terasa janggal. Pindahkan kalimat ini ke scene narator tersendiri sebelum scene 13, misalnya 'Ibu membaca sepotong demi sepotong. Mamas mengikuti pelan-pelan.' Sisa scene 14 dimulai dari 'Masyaa Allah, pintar.'",
+      "Scene 4 (opsional): dialognya 'Ibu nyalakan senter dulu, ya', tapi di visual senternya sudah menyala saat Ibu datang. Samakan: Ibu datang dulu, baru senter dinyalakan.",
+      "Scene 6 (catatan produksi): teriakan 'Aaaaa!' harus berupa suara lembut atau lucu yang volumenya rendah, bukan teriakan keras. Ini supaya tidak melanggar aturan 'tidak ada suara keras'.",
+      "Scene 16 (opsional): untuk usia 4–6, kata 'aku mati' di arti doa bisa diberi satu kalimat penjelasan singkat. Misalnya: 'Tidur itu seperti istirahat panjang, lalu Allah bangunkan kita lagi.' Ini supaya anak tidak bingung atau takut."
+    ],
+    "humanCheck": [
+      "QS Al-Baqarah [2]: 255 (Ayat Kursi): cocokkan teks Arab dengan mushaf. Periksa transliterasi latin di scene 13 kata per kata, terutama 'sinatuw wa laa naum', 'bisyai'im', 'wa laa ya'uuduhuu hifzhuhumaa', dan 'wal 'aliyyul 'azhiim'. Periksa juga terjemahnya (bandingkan dengan terjemah Kemenag).",
+      "HR. Bukhari no. 2311 (Kitab Al-Wakalah), kisah Abu Hurairah menjaga zakat Ramadhan: pastikan nomornya benar. Pastikan juga ringkasan di scene 12 ('Allah menjaganya sampai pagi' dan 'Rasulullah ﷺ membenarkan') bisa diterima. Lafaz aslinya adalah 'akan senantiasa ada penjaga dari Allah dan setan tidak mendekatimu sampai pagi', dan ucapan itu awalnya keluar dari setan, lalu dibenarkan Nabi ﷺ.",
+      "Doa sebelum tidur 'Allahumma bismika amuutu wa ahyaa' (اللَّهُمَّ بِاسْمِكَ أَمُوتُ وَأَحْيَا), bersumber HR. Bukhari no. 6324 dari Hudzaifah: cek ulang nomornya. Cek juga urutan lafaznya. Sepengetahuan saya, banyak riwayat Bukhari (misalnya no. 6312 dan 6314) memakai lafaz 'Bismika Allahumma amuutu wa ahyaa' (باسمك اللهم), jadi urutan 'Allahumma bismika' perlu dicocokkan dengan riwayat no. 6324. Saya tidak 100% yakin soal ini.",
+      "Pastikan tingkat ketakutannya sesuai untuk usia 4–6: adegan gelap dan bayangan besar di dinding (scene 8) harus tetap lembut di visual akhir, tanpa kedipan atau efek mengagetkan."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Assalamu'alaikum, adik-adik! Malam itu Mamas sedang menyusun menara balok di ruang tamu. Tiba-tiba… pet! Semua lampu padam.",
+      "background": "living-room",
+      "characters": [
+        "mamas"
+      ],
+      "expression": "happy",
+      "screenText": "Mati lampu!",
+      "props": [
+        "building-blocks"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "startled",
+          "at": "pet"
+        }
+      ],
+      "requestedAction": {
+        "name": "stacking-blocks",
+        "character": "mamas",
+        "description": "Mamas duduk di karpet, mengambil balok satu per satu dan menumpuknya pelan-pelan menjadi menara tinggi."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "pet"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ibu! Ibu! Gelap sekali! Mamas tidak bisa lihat apa-apa!",
+      "background": "living-room",
+      "characters": [
+        "mamas"
+      ],
+      "expression": "surprised",
+      "props": [
+        "building-blocks"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "shouting"
+        },
+        {
+          "character": "mamas",
+          "action": "hugging-knees",
+          "at": "Mamas tidak bisa"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mochi juga kaget. Dia melompat ke pangkuan Mamas. Gedubrak! Menara balok Mamas runtuh semua. Mamas jadi makin kaget.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "surprised",
+      "props": [
+        "building-blocks"
+      ],
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "startled"
+        },
+        {
+          "character": "mamas",
+          "action": "carrying-cat",
+          "at": "Dia melompat"
+        },
+        {
+          "character": "mamas",
+          "action": "startled",
+          "at": "Gedubrak"
+        }
+      ],
+      "requestedAction": {
+        "name": "blocks-collapsing",
+        "character": "mamas",
+        "description": "Menara balok di samping Mamas goyang lalu runtuh pelan, balok-balok berjatuhan berserakan di karpet."
+      }
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Tenang, Mas. Ibu di sini. Ini mati lampu, listriknya sedang padam. Ibu nyalakan senter dulu, ya.",
+      "background": "living-room",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "props": [
+        "building-blocks"
+      ],
+      "actions": [
+        {
+          "character": "mother",
+          "action": "approaching"
+        },
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        }
+      ],
+      "requestedAction": {
+        "name": "turning-on-flashlight",
+        "character": "mother",
+        "description": "Ibu memegang senter kecil, menekan tombolnya, lalu cahaya kuning hangat menyala dan diarahkan lembut ke Mamas."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Ibu nyalakan senter"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ibu, Mamas masih takut. Pojok sana gelap sekali. Mamas mau tutup mata, terus teriak kencang-kencang saja, biar takutnya pergi!",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "sad",
+      "props": [
+        "building-blocks"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Mamas mau tutup mata"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas pun berteriak, \"Aaaaa!\" Mochi langsung kabur ke bawah sofa. Yang kelihatan cuma ekornya yang gemetar. Tapi hati Mamas malah makin deg-degan.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "surprised",
+      "props": [
+        "building-blocks"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "shouting"
+        },
+        {
+          "character": "mochi",
+          "action": "startled",
+          "at": "Mochi langsung kabur"
+        }
+      ],
+      "requestedAction": {
+        "name": "hiding-under-sofa",
+        "character": "mochi",
+        "description": "Mochi berlari kecil lalu menyelinap ke bawah sofa, hanya ekor oranyenya yang mencuat keluar dan bergetar pelan."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad",
+          "at": "Tapi hati Mamas"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Mas, berteriak tidak membuat takutnya hilang, ya. Kasihan Mochi jadi ikut takut. Yuk, kita ke kamar. Sudah waktunya tidur.",
+      "background": "living-room",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "props": [
+        "building-blocks"
+      ],
+      "actions": [
+        {
+          "character": "mother",
+          "action": "hugging"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Yuk"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Di kamar, Ibu menaruh senter di meja. Tiba-tiba ada bayangan besar di dinding. Telinganya runcing, ekornya panjang. Mamas berbisik, \"Ibu, itu apa?\"",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mamas",
+          "action": "startled",
+          "at": "Tiba-tiba"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Tiba-tiba"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Coba lihat baik-baik, Mas. Itu bayangan Mochi! Dia duduk di depan senter, jadi bayangannya kelihatan besar.",
+      "background": "bedroom-night",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Dia duduk"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Itu bayangan Mochi"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Hihi, ternyata Mochi! Tapi Ibu, nanti kalau Ibu tidur, siapa yang jaga Mamas? Lampunya kan masih mati.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "carrying-cat"
+        },
+        {
+          "character": "mamas",
+          "action": "hugging-knees",
+          "at": "Tapi Ibu"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Tapi Ibu"
+        },
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "speaker": "narrator",
+      "narration": "Adik-adik, menurut adik, siapa yang selalu menjaga kita, walaupun semua orang sedang tidur? Coba pikirkan dulu, ya.",
+      "background": "night-sky",
+      "characters": [],
+      "expression": "thinking",
+      "screenText": "Siapa menjaga kita?"
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Allah, Mas. Ibu bisa mengantuk. Ayah juga bisa tidur. Tapi Allah tidak pernah mengantuk. Allah juga tidak pernah tidur. Itu ada di Ayat Kursi. Surat Al-Baqarah, ayat dua ratus lima puluh lima. Ada juga hadits riwayat Bukhari. Siapa membaca Ayat Kursi sebelum tidur, Allah menjaganya sampai pagi. Rasulullah ﷺ membenarkan hal itu. Yuk, Mamas ikuti Ibu pelan-pelan, ya.",
+      "background": "bedroom-night",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Allah tidak pernah tidur",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        },
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Yuk"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "night-sky",
+          "at": "Tapi Allah tidak pernah mengantuk",
+          "until": "Itu ada di Ayat Kursi"
+        },
+        {
+          "background": "dawn",
+          "at": "Allah menjaganya sampai pagi",
+          "until": "Yuk"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Allahu laa ilaaha illaa huwal hayyul qayyuum, laa ta'khudzuhuu sinatuw wa laa naum, lahuu maa fis samaawaati wa maa fil ardh, man dzal ladzii yasyfa'u 'indahuu illaa bi idznih, ya'lamu maa baina aidiihim wa maa khalfahum, wa laa yuhiithuuna bisyai'im min 'ilmihii illaa bimaa syaa', wasi'a kursiyyuhus samaawaati wal ardh, wa laa ya'uuduhuu hifzhuhumaa, wa huwal 'aliyyul 'azhiim.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Ayat Kursi",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "prayer": {
+        "arabic": "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَنْ ذَا الَّذِي يَشْفَعُ عِنْدَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ",
+        "latin": "Allahu laa ilaaha illaa huwal hayyul qayyuum, laa ta'khudzuhuu sinatuw wa laa naum, lahuu maa fis samaawaati wa maa fil ardh, man dzal ladzii yasyfa'u 'indahuu illaa bi idznih, ya'lamu maa baina aidiihim wa maa khalfahum, wa laa yuhiithuuna bisyai'im min 'ilmihii illaa bimaa syaa', wasi'a kursiyyuhus samaawaati wal ardh, wa laa ya'uuduhuu hifzhuhumaa, wa huwal 'aliyyul 'azhiim.",
+        "meaning": "Allah, tidak ada tuhan selain Dia, Yang Maha Hidup lagi terus-menerus mengurus makhluk-Nya. Dia tidak mengantuk dan tidak tidur. Milik-Nya apa yang ada di langit dan di bumi. Tidak ada yang dapat memberi syafaat di sisi-Nya tanpa izin-Nya. Dia mengetahui apa yang ada di hadapan mereka dan di belakang mereka, dan mereka tidak mengetahui sesuatu pun dari ilmu-Nya kecuali apa yang Dia kehendaki. Kursi-Nya meliputi langit dan bumi, dan Dia tidak merasa berat memelihara keduanya. Dan Dia Maha Tinggi lagi Maha Agung. (QS Al-Baqarah [2]: 255 (Ayat Kursi))"
+      }
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Ibu membaca, Mamas mengikuti pelan-pelan, sepotong demi sepotong. Masyaa Allah, pintar. Di ayat itu, Allah memberi tahu kita bahwa Allah tidak mengantuk dan tidak tidur. Allah menjaga langit dan bumi, dan Allah tidak merasa lelah. Sekarang, kita baca doa sebelum tidur, ya.",
+      "background": "bedroom-night",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        },
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Masyaa Allah"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "night-sky",
+          "at": "Allah menjaga langit dan bumi",
+          "until": "Sekarang"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Masyaa Allah"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Allahumma bismika amuutu wa ahyaa.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "Doa sebelum tidur",
+      "prayer": {
+        "arabic": "اللَّهُمَّ بِاسْمِكَ أَمُوتُ وَأَحْيَا",
+        "latin": "Allahumma bismika amuutu wa ahyaa.",
+        "meaning": "Ya Allah, dengan nama-Mu aku mati dan aku hidup."
+      },
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Artinya, ya Allah, dengan nama-Mu aku mati dan aku hidup. Mamas pun tidur dengan tenang, ditemani Mochi yang mendengkur pelan. Adik-adik, kalau gelap dan takut, ingat Allah selalu menjaga kita. Jangan lupa baca Ayat Kursi sebelum tidur, ya. Wassalamu'alaikum!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Allah selalu menjaga",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "requestedAction": {
+        "name": "sleeping-in-bed",
+        "character": "mamas",
+        "description": "Mamas berbaring miring ke kanan di kasur, berselimut sampai dada, mata terpejam, napas naik-turun pelan dan tenang."
+      }
+    }
+  ],
+  "metadata": {
+    "title": "Ayat Kursi Sebelum Tidur | Mamas Takut Gelap Saat Mati Lampu",
+    "description": "Cerita sebelum tidur untuk anak tentang membaca Ayat Kursi sebelum tidur. Mamas takut gelap saat mati lampu, lalu belajar bahwa Allah selalu menjaga kita.\n\nMalam itu lampu tiba-tiba padam saat Mamas menyusun menara balok. Mamas ketakutan dan berteriak kencang, tapi takutnya malah bertambah. Di kamar, ada bayangan besar di dinding. Ternyata itu bayangan Mochi! Mamas lalu bertanya, \"Siapa yang menjaga Mamas kalau Ibu tidur?\" Ibu menjelaskan dengan lembut, lalu mengajak Mamas membaca Ayat Kursi dan doa sebelum tidur.\n\nPelajaran hari ini:\n• Allah tidak pernah mengantuk dan tidak pernah tidur. Allah selalu menjaga kita.\n• Berteriak tidak menghilangkan rasa takut. Lebih baik tenang dan ingat Allah.\n• Membiasakan Ayat Kursi dan doa sebelum tidur.\n\nDalil:\n• QS Al-Baqarah [2]: 255 (Ayat Kursi)\n• HR. Bukhari no. 2311: membaca Ayat Kursi saat berbaring, akan ada penjaga dari Allah sampai pagi. Nabi ﷺ membenarkan ucapan itu.\n• Doa sebelum tidur \"Allahumma bismika amuutu wa ahyaa\", HR. Bukhari no. 6324\n\nAyah dan Bunda, yuk dampingi si kecil menonton dan membaca Ayat Kursi bersama sebelum tidur. Tonton juga kisah sebelum tidur Mamas lainnya di channel Tasnie Office.\n\n#CeritaIslamiAnak #AyatKursi #KisahSebelumTidur",
+    "tags": [
+      "cerita islami anak",
+      "kisah sebelum tidur",
+      "ayat kursi untuk anak",
+      "ayat kursi sebelum tidur",
+      "doa sebelum tidur anak",
+      "cerita anak takut gelap",
+      "mati lampu cerita anak",
+      "dongeng islami sebelum tidur",
+      "kartun islami anak",
+      "belajar ayat kursi",
+      "allah tidak pernah tidur",
+      "cerita anak muslim",
+      "Mamas dan Ibu",
+      "Tasnie Office"
+    ],
+    "thumbnailText": "Takut Gelap? Ayat Kursi!"
+  },
+  "audioPerScene": [
+    "audio/mati-lampu-malam-malam-mamas-takut-ibu-a-893c-adegan-1-ai-mwkivghv.wav",
+    "audio/mati-lampu-malam-malam-mamas-takut-ibu-a-893c-adegan-2-ai-mwkivls5.wav",
+    "audio/mati-lampu-malam-malam-mamas-takut-ibu-a-893c-adegan-3-ai-mwkiw4ux.wav",
+    "audio/mati-lampu-malam-malam-mamas-takut-ibu-a-893c-adegan-4-ai-mwkiwb3q.wav",
+    "audio/mati-lampu-malam-malam-mamas-takut-ibu-a-893c-adegan-5-ai-mwkiwivy.wav",
+    "audio/mati-lampu-malam-malam-mamas-takut-ibu-a-893c-adegan-6-ai-mwkiwrd5.wav",
+    "audio/mati-lampu-malam-malam-mamas-takut-ibu-a-893c-adegan-7-ai-mwkixeds.wav",
+    "audio/mati-lampu-malam-malam-mamas-takut-ibu-a-893c-adegan-8-ai-mwkixnf8.wav",
+    "audio/mati-lampu-malam-malam-mamas-takut-ibu-a-893c-adegan-9-ai-mwkixtw9.wav",
+    "audio/mati-lampu-malam-malam-mamas-takut-ibu-a-893c-adegan-10-ai-mwkiy0kn.wav",
+    "audio/mati-lampu-malam-malam-mamas-takut-ibu-a-893c-adegan-11-ai-mwkiy88h.wav",
+    "audio/mati-lampu-malam-malam-mamas-takut-ibu-a-893c-adegan-12-ai-mwkiyt28.wav",
+    null,
+    "audio/mati-lampu-malam-malam-mamas-takut-ibu-a-893c-adegan-14-ai-mwkiz2t2.wav",
+    null,
+    "audio/mati-lampu-malam-malam-mamas-takut-ibu-a-893c-adegan-16-ai-mwkizdb1.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true
+  ],
+  "recordingMode": "per-scene"
 }

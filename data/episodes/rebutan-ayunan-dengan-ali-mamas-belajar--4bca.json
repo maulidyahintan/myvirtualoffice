@@ -1,8 +1,8 @@
 {
   "id": "rebutan-ayunan-dengan-ali-mamas-belajar--4bca",
   "created": "2026-11-17T05:12:26.751Z",
-  "modified": "2026-11-17T05:12:26.751Z",
-  "status": "idea",
+  "modified": "2026-11-17T09:56:44.734Z",
+  "status": "needs_script_approval",
   "idea": {
     "title": "Rebutan Ayunan dengan Ali! Mamas Belajar Antri dan Sabar",
     "series": "kisah-sebelum-tidur",
@@ -16,12 +16,195 @@
       "QS Al-Baqarah: 153"
     ]
   },
-  "revisionCount": 0,
+  "revisionCount": 1,
   "log": [
     {
       "time": "2026-11-17T05:12:26.751Z",
       "by": "riset",
       "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-11-17T09:54:18.028Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-11-17T09:54:18.883Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-11-17T09:55:08.064Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-17T09:55:33.672Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-17T09:55:34.080Z",
+      "by": "penulis",
+      "message": "Naskah 286 kata, kurang dari 350 kata — dikembangkan"
+    },
+    {
+      "time": "2026-11-17T09:55:34.080Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-11-17T09:56:22.953Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-17T09:56:23.418Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-11-17T09:56:44.260Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-17T09:56:44.734Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
     }
-  ]
+  ],
+  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "script": {
+    "title": "Rebutan Ayunan dengan Ali! Mamas Belajar Antri dan Sabar",
+    "summary": "Di taman bermain hanya ada satu ayunan. Mamas dan Ali berebut sampai ayunannya miring dan berhenti. Ali jadi sedih, dan malah Mochi yang duduk di ayunan. Ibu mengajak mereka bergantian sambil berhitung sampai dua puluh. Usaha pertama Mamas gagal karena ia tidak sabar dan menarik tali ayunan, sampai Ali hampir jatuh. Mamas minta maaf. Lalu Ibu mengajarinya cara menunggu, yaitu membantu mendorong Ali sambil berhitung bersama. Di tengah hitungan, Mochi terguling lucu di rumput. Ali juga minta maaf, dan mereka bergantian dengan gembira. Ibu menjelaskan bahwa Allah bersama orang-orang yang sabar (QS Al-Baqarah: 153), lalu memberi contoh sabar menunggu giliran di masjid, di kantin, dan saat bermain.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Assalamu'alaikum, adik-adik! Sore itu, Mamas dan Ali pergi ke taman bermain bersama Ibu. Di sana hanya ada satu ayunan. Mereka langsung berlari, dan sampai di ayunan bersamaan!",
+        "visualDirection": "Playground sore yang hangat, Mamas dan Ali berlari menuju satu ayunan, Ibu berjalan di belakang, Mochi berlari kecil mengejar."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Aku duluan! Aku yang pegang talinya duluan!",
+        "visualDirection": "Mamas memegang tali ayunan erat-erat dengan wajah ngotot."
+      },
+      {
+        "type": "story",
+        "speaker": "friend",
+        "narration": "Tidak, Mamas! Aku yang sampai duluan. Aku juga mau main!",
+        "visualDirection": "Ali memegang tali ayunan di sisi lain dengan wajah cemberut."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas menarik tali kuat-kuat. Ali juga menarik dari sisi lain. Ayunan jadi miring dan berhenti. Tidak ada yang bisa naik. Dua-duanya cemberut, tangannya sampai merah.",
+        "visualDirection": "Ayunan miring diam di tengah, Mamas dan Ali sama-sama menarik talinya, suasana tegang tapi tenang."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Akhirnya Ali melepaskan tali. Wajahnya sedih. Ia duduk di bangku sambil menunduk. Tiba-tiba, hup! Mochi melompat ke ayunan dan duduk santai di sana. Meong!",
+        "visualDirection": "Ali duduk sedih di bangku, sementara Mochi duduk santai di atas ayunan sambil mengibaskan ekornya."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Lho, Mochi! Itu bukan giliranmu! Ibu, aku mau main ayunan sekarang. Tapi Ali juga mau. Bagaimana, dong?",
+        "visualDirection": "Mamas menunjuk Mochi dengan mata melotot lucu, lalu menoleh ke Ibu dengan bingung, Mochi menguap santai."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Lihat, Mas. Karena berebut, tidak ada yang bisa main. Malah Mochi yang dapat ayunan. Ali juga jadi sedih. Bagaimana kalau bergantian? Ali naik dulu, karena tadi Ali sedih. Kita hitung sampai dua puluh, lalu giliran Mamas.",
+        "visualDirection": "Ibu berjongkok di samping Mamas, lalu mengangkat Mochi dari ayunan dengan lembut, Ali mulai tersenyum."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Ali mulai berayun. Satu, dua, tiga, empat, lima... Mamas tidak tahan lagi. Ia memegang tali ayunan. \"Sudah, sudah! Sekarang giliranku!\" Ayunan jadi oleng. Ali hampir terjatuh. \"Aduh, Mamas! Aku kaget!\"",
+        "visualDirection": "Ali berayun pelan, Mamas meraih tali ayunan dengan wajah tidak sabar, ayunan oleng dan Ali berpegangan erat dengan wajah terkejut."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Belum, Mas. Baru hitungan kelima. Kalau ayunan ditarik tiba-tiba, Ali bisa jatuh dan sakit. Menunggu memang tidak mudah. Itu namanya sabar. Sambil menunggu, Mamas bisa bantu dorong Ali pelan-pelan. Kita berhitung bersama, ya.",
+        "visualDirection": "Ibu memegang bahu Mamas dengan lembut, Mamas melepaskan tali sambil cemberut kecil."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas menunduk. \"Maaf ya, Ali,\" katanya pelan. Ali mengangguk. Lalu Mamas mendorong Ali pelan-pelan. Mereka berhitung bersama. Setiap hitungan, ekor Mochi ikut bergoyang. Pada hitungan sepuluh, Mochi mencoba menangkap sandal Ali. Hap! Meleset! Mochi terguling di rumput. Mamas dan Ali tertawa. Delapan belas, sembilan belas, dua puluh!",
+        "visualDirection": "Mamas mendorong ayunan Ali dengan pelan sambil berhitung, Mochi melompat ke arah sandal Ali lalu terguling lucu di rumput, keduanya tertawa."
+      },
+      {
+        "type": "story",
+        "speaker": "friend",
+        "narration": "Sekarang giliran Mamas! Ayo, aku dorong kamu! Maaf ya, tadi aku juga berebut. Ternyata bergantian lebih seru!",
+        "visualDirection": "Ali turun dari ayunan dan mempersilakan Mamas duduk, lalu mendorongnya pelan, keduanya tertawa gembira."
+      },
+      {
+        "type": "question",
+        "speaker": "narrator",
+        "narration": "Adik-adik, kalau adik mau main ayunan, tapi teman sedang memakainya, apa yang sebaiknya adik lakukan? Yuk, pikirkan sebentar...",
+        "visualDirection": "Playground tenang, ayunan bergoyang pelan, Mochi duduk menatap ke arah penonton."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Pintar! Kita menunggu giliran dengan sabar. Bergantian itu adil, dan teman jadi senang. Ada ayat Al-Qur'an tentang orang yang sabar. Coba Mamas baca, ya.",
+        "visualDirection": "Ibu duduk di bangku taman bersama Mamas dan Ali, semuanya tersenyum, langit sore mulai jingga."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Innallāha ma'aṣ-ṣābirīn.",
+        "visualDirection": "Mamas membaca dengan suara pelan dan jelas, latar langit sore yang tenang di taman bermain."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, sesungguhnya Allah bersama orang-orang yang sabar. Ayat ini ada di surat Al-Baqarah ayat seratus lima puluh tiga. Jadi kalau Mamas sabar menunggu giliran, Allah bersama Mamas. Sabar menunggu giliran bisa di mana saja, Mas. Saat antri wudhu di masjid. Saat antri jajan di kantin sekolah. Juga saat bergantian main bola dengan Ali.",
+        "visualDirection": "Ibu mengusap kepala Mamas dengan lembut, Ali dan Mochi duduk di sebelahnya."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Malam itu, sebelum tidur, Mamas tersenyum. Ternyata menunggu giliran tidak terasa lama, kalau sambil membantu teman. Besok, kalau main bersama teman, kita bergantian dan sabar menunggu, ya. Antri itu keren! Wassalamu'alaikum, adik-adik.",
+        "visualDirection": "Kamar malam yang tenang, Mamas berbaring tersenyum di tempat tidur, Mochi meringkuk di dekat kakinya."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "يَا أَيُّهَا الَّذِينَ آمَنُوا اسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ ۚ إِنَّ اللَّهَ مَعَ الصَّابِرِينَ",
+        "latin": "Yā ayyuhalladzīna āmanusta'īnū biṣ-ṣabri waṣ-ṣalāh, innallāha ma'aṣ-ṣābirīn.",
+        "translation": "Wahai orang-orang yang beriman, mohonlah pertolongan (kepada Allah) dengan sabar dan shalat. Sesungguhnya Allah bersama orang-orang yang sabar. (Yang dibaca dalam naskah adalah potongan akhir ayat: \"Innallāha ma'aṣ-ṣābirīn\".)",
+        "source": "QS Al-Baqarah [2]: 153"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Aturan syariat aman. Tidak ada visualisasi Nabi, sahabat, malaikat, atau Allah. Dalil QS Al-Baqarah: 153 sudah benar sumbernya, potongan ayatnya, dan terjemahnya. Tidak ada klaim keutamaan amalan yang dikarang.",
+      "Bacaan Arab sudah terpisah dengan benar. Scene 14 hanya berisi lafaz latin dan dibacakan oleh `mamas`. Pengantarnya ada di scene 13 dan artinya di scene 15, jadi tidak tercampur.",
+      "Kualitas konten anak bagus. Konfliknya jelas: berebut sampai tidak ada yang bisa main. Kesalahan kedua ada akibatnya, yaitu Ali hampir jatuh, lalu diselesaikan dengan minta maaf dari kedua anak. Solusinya konkret: membantu mendorong sambil berhitung. Mochi jadi humor ringan yang pas, dan ada momen interaktif di scene 12.",
+      "Panjang naskah 402 kata, masih dalam batas. Temponya mengalir dan tidak bertele-tele.",
+      "Saran kecil (opsional) untuk scene 8 dan 10: narator membacakan kalimat langsung Mamas dan Ali (\"Sudah, sudah! Sekarang giliranku!\", \"Aduh, Mamas! Aku kaget!\", \"Maaf ya, Ali\"). Kalau pakai suara AI, ini bisa terdengar janggal karena suara narator yang mengucapkan dialog anak. Pertimbangkan memecahnya menjadi scene pendek dengan `speaker: mamas` atau `speaker: friend`.",
+      "Saran kecil (opsional) untuk scene 7 dan 15: ada kalimat Ibu yang lebih dari 12 kata, misalnya \"Ayat ini ada di surat Al-Baqarah ayat seratus lima puluh tiga.\" Kalimat itu bisa dipecah: \"Ayat ini ada di surat Al-Baqarah. Ayat ke-153.\"",
+      "Saran kecil (opsional) untuk scene 15: kalimat \"Allah bersama Mamas\" bisa dilengkapi supaya maknanya jelas untuk anak, misalnya \"Allah menolong dan sayang pada Mamas.\" Ini sesuai tafsir umum bahwa 'bersama' di ayat ini berarti pertolongan dan dukungan Allah."
+    ],
+    "humanCheck": [
+      "Dalil 1, sumber: QS Al-Baqarah [2]: 153. Cek nomor ayatnya di mushaf.",
+      "Dalil 1, teks Arab: يَا أَيُّهَا الَّذِينَ آمَنُوا اسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ ۚ إِنَّ اللَّهَ مَعَ الصَّابِرِينَ. Cocokkan harakatnya dengan mushaf.",
+      "Dalil 1, latin yang dibaca Mamas di scene 14: \"Innallāha ma'aṣ-ṣābirīn\". Pastikan pelafalan suara (TTS atau rekaman) benar dan tidak salah makhraj.",
+      "Dalil 1, terjemah: \"Sesungguhnya Allah bersama orang-orang yang sabar.\" Cocokkan dengan terjemah Kemenag.",
+      "Penjelasan di scene 15, \"kalau Mamas sabar menunggu giliran, Allah bersama Mamas\". Pastikan Anda nyaman dengan penerapan ayat ini ke kesabaran sehari-hari anak. Menurut saya ini wajar, tapi tetap putuskan sendiri.",
+      "Judul \"Rebutan Ayunan dengan Ali! Mamas Belajar Antri dan Sabar\". Pastikan thumbnail sesuai isi video dan tidak berlebihan."
+    ]
+  }
 }
