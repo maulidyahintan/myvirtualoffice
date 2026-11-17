@@ -61,7 +61,10 @@ oleh template animasi Remotion milik channel.
     HANYA di bedroom-night / bedroom-storm — momen lucu, cocok saat suara petir mengagetkan),
     `approaching` (berjalan pelan mendekati Mamas/teman, lalu duduk di sampingnya; kalau Mamas duduk di
     kasur, Mochi berjalan di atas kasur), `licking` (menjilat pipi anak yang menggendongnya; anaknya otomatis
-    menggendong Mochi dan tertawa geli)
+    menggendong Mochi dan tertawa geli),
+    `hiding-under-sofa` (berlari kecil lalu menyelinap ke bawah sofa, hanya ekor oranyenya yang mencuat dan
+    bergetar pelan; sofanya ikut tergambar, paling cocok di living-room; untuk Mochi yang takut, malu, atau
+    bermain petak umpet)
 - Mamas/Mother/friend: `shouting` (berteriak: satu tangan di mulut, kepalan teracung; misal mengusir petir).
   Semua tokoh termasuk Mochi: `startled` (kaget: melompat lalu gemetar; cocok tepat saat petir menyambar).
 - Mamas saja: `scratching-head` (bingung: kepala miring sambil satu tangan menggaruk peci, tanda tanya kecil

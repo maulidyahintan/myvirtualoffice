@@ -183,6 +183,7 @@ const ACTION_PERFORMERS: Partial<Record<Action, readonly Character[]>> = {
   'hiding-under-blanket': CHILDREN,
   startled: ['mamas', 'mother', 'mochi', 'friend'],
   'scratching-head': ['mamas'],
+  'hiding-under-sofa': ['mochi'],
   hugging: ['mother'],
 };
 

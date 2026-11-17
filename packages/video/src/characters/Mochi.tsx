@@ -12,6 +12,7 @@ function useWarnaMochi() {
   };
 }
 import { random, noiseS, type RigProps } from './motion';
+import { MochiUnderSofa } from './UnderSofa';
 
 /** Ekor dari beberapa ruas yang bergelombang seperti ekor kucing sungguhan. */
 function jalurEkor(f: number, tegak: boolean): string {
@@ -114,6 +115,17 @@ export const Mochi: React.FC<RigProps> = (r) => {
   const faceless = useFaceless();
   const { f, expression, tutup } = r;
   if (r.action === 'sleeping') return <MochiTidur f={f} />;
+  if (r.action === 'hiding-under-sofa') {
+    return (
+      <MochiUnderSofa
+        f={f}
+        elapsed={r.actionFrames ?? 0}
+        fur={warna.mochi}
+        stripe={warna.mochiBelang}
+        renderMochi={(step) => <Mochi {...r} action={undefined} jalan={step} lihatX={-1} />}
+      />
+    );
+  }
   const main = r.action === 'playing';
   const g = warna.garis;
   const kaget = expression === 'surprised';
