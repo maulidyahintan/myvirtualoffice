@@ -15,6 +15,8 @@ import { Mochi } from './Mochi';
 import { lipLick, sparkleTwinkle } from './craving';
 import { childScratchArms, questionMarkBob, scratchHeadTilt, SCRATCH_HEAD_DUCK_PX, SCRATCH_SHOULDER_LIFT_PX } from './scratchingHead';
 import { Face } from './Face';
+import { SleepingInBed } from './SleepingInBed';
+import { childSleepArms } from './sleepMotion';
 import { shade, useLook } from './looks';
 
 // Mamas: anak laki-laki ±4 tahun. Peci rajut biru, baju koko putih
@@ -251,6 +253,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return childStartleArms(f);
     case 'scratching-head':
       return childScratchArms(f);
+    case 'sleeping-in-bed':
+      return childSleepArms(f);
     case 'hugging-knees':
     case 'hiding-under-blanket': {
       // both forearms wrapped around the knees in front of the chest
@@ -343,6 +347,9 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     miring = scratchHeadTilt(f);
     turun += SCRATCH_HEAD_DUCK_PX;
   }
+  // asleep the head lies still on the pillow
+  const sleeping = r.action === 'sleeping-in-bed';
+  if (sleeping) miring = 0;
   const frontShoulderLift = scratching ? SCRATCH_SHOULDER_LIFT_PX : 0;
   const alisNaik = bicara ? Math.max(0, noiseS(f / 10, r.seed + 7)) : 0;
   const rambutAyun = Math.sin(f / 14) * 1.5;
@@ -366,7 +373,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     />
   );
 
-  return (
+  const body = (
     <g transform={sitting ? 'translate(0 64)' : undefined}>
       <defs>
         <pattern id={`motif-${id}`} width={10} height={10} patternUnits="userSpaceOnUse">
@@ -470,7 +477,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
             expression={licked ? 'happy' : expression}
             gaya="anak"
             kulit={k.kulit}
-            tutup={licked ? 1 : r.tutup}
+            tutup={licked || sleeping ? 1 : r.tutup}
             mulut={r.mulut}
             bicara={bicara}
             lihatX={craving ? 1 : r.lihatX}
@@ -504,6 +511,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       ) : null}
     </g>
   );
+  return sleeping ? <SleepingInBed f={f}>{body}</SleepingInBed> : body;
 };
 
 /** Benda di tangan kanan layar sesuai aksi (bola yang dipantulkan digambar terpisah). */

@@ -42,8 +42,8 @@ const BLANKET_APPROACH_GAP_X = 300;
 const APPROACH_DELAY_FRAMES = 12;
 /** A cutaway without an end shows its place this long (seconds). */
 const DEFAULT_CUTAWAY_SECONDS = 4;
-/** Actions done sitting down: such a character does not walk into the scene. */
-const SITTING_ACTIONS: readonly Action[] = ['hugging-knees', 'hiding-under-blanket'];
+/** Actions done sitting or lying down: such a character does not walk into the scene. */
+const SITTING_ACTIONS: readonly Action[] = ['hugging-knees', 'hiding-under-blanket', 'sleeping-in-bed'];
 /** A child diving from the floor onto the bed: frames in the air and height of the leap. */
 const DIVE_FRAMES = 14;
 const DIVE_ARC_HEIGHT = 150;
