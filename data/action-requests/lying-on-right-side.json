@@ -14,7 +14,8 @@
       "scene": 13
     }
   ],
-  "status": "requested",
+  "status": "failed",
   "created": "2026-11-17T09:48:31.384Z",
-  "updated": "2026-11-17T09:48:31.384Z"
+  "updated": "2026-11-17T10:51:08.532Z",
+  "note": "Hasil pembuat aksi tidak sesuai format: [\n  {\n    \"expected\": \"object\",\n    \"code\": \"invalid_type\",\n    \"path\": [],\n    \"message\": \"Invalid input: expected object, received undefined\"\n  }\n]"
 }

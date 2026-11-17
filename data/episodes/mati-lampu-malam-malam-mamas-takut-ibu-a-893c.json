@@ -1,8 +1,8 @@
 {
   "id": "mati-lampu-malam-malam-mamas-takut-ibu-a-893c",
   "created": "2026-11-17T05:12:26.749Z",
-  "modified": "2026-11-17T10:35:12.508Z",
-  "status": "needs_audio",
+  "modified": "2026-11-17T10:49:08.388Z",
+  "status": "needs_video_approval",
   "idea": {
     "title": "Mati Lampu Malam-Malam! Mamas Takut, Ibu Ajak Baca Ayat Kursi",
     "series": "kisah-sebelum-tidur",
@@ -337,9 +337,34 @@
       "time": "2026-11-17T10:35:12.508Z",
       "by": "video-creator",
       "message": "Adegan 16 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-17T10:39:05.920Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 13 diupload"
+    },
+    {
+      "time": "2026-11-17T10:44:25.919Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 15 diupload"
+    },
+    {
+      "time": "2026-11-17T10:44:28.982Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-11-17T10:44:29.865Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-17T10:49:08.388Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
     }
   ],
-  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
+  "statusNote": "Video siap ditonton & disetujui",
   "script": {
     "title": "Mati Lampu Malam-Malam! Mamas Takut, Ibu Ajak Baca Ayat Kursi",
     "summary": "Suatu malam lampu tiba-tiba padam saat Mamas bermain balok di ruang tamu. Mamas ketakutan. Dia mencoba berteriak keras-keras, tapi takutnya malah bertambah. Di kamar, bayangan besar di dinding membuatnya kaget, padahal itu cuma Mochi. Mamas lalu bertanya, siapa yang menjaganya kalau Ibu tidur? Ibu menjelaskan bahwa Allah tidak pernah mengantuk dan tidak pernah tidur (QS Al-Baqarah: 255). Ibu juga bercerita bahwa Rasulullah ﷺ membenarkan: orang yang membaca Ayat Kursi sebelum tidur akan terus dijaga Allah sampai pagi (HR. Bukhari no. 2311). Mamas mengikuti bacaan Ayat Kursi pelan-pelan bersama Ibu, membaca doa sebelum tidur (HR. Bukhari no. 6324), lalu tidur dengan tenang.",
@@ -1039,9 +1064,9 @@
     "audio/mati-lampu-malam-malam-mamas-takut-ibu-a-893c-adegan-10-ai-mwkiy0kn.wav",
     "audio/mati-lampu-malam-malam-mamas-takut-ibu-a-893c-adegan-11-ai-mwkiy88h.wav",
     "audio/mati-lampu-malam-malam-mamas-takut-ibu-a-893c-adegan-12-ai-mwkiyt28.wav",
-    null,
+    "audio/mati-lampu-malam-malam-mamas-takut-ibu-a-893c-adegan-13-mwkk898d.mp3",
     "audio/mati-lampu-malam-malam-mamas-takut-ibu-a-893c-adegan-14-ai-mwkiz2t2.wav",
-    null,
+    "audio/mati-lampu-malam-malam-mamas-takut-ibu-a-893c-adegan-15-mwkkf457.mp3",
     "audio/mati-lampu-malam-malam-mamas-takut-ibu-a-893c-adegan-16-ai-mwkizdb1.wav"
   ],
   "sceneOffsets": [
@@ -1080,5 +1105,77 @@
     false,
     true
   ],
-  "recordingMode": "per-scene"
+  "recordingMode": "per-scene",
+  "audioFile": "audio/mati-lampu-malam-malam-mamas-takut-ibu-a-893c-gabung.wav",
+  "render": {
+    "video": "mati-lampu-malam-malam-mamas-takut-ibu-a-893c.mp4",
+    "thumbnail": "mati-lampu-malam-malam-mamas-takut-ibu-a-893c.png",
+    "scenes": [
+      {
+        "start": 5,
+        "duration": 17.2
+      },
+      {
+        "start": 22.2,
+        "duration": 7.833333333333333
+      },
+      {
+        "start": 30.033333333333335,
+        "duration": 16.266666666666666
+      },
+      {
+        "start": 46.3,
+        "duration": 12.333333333333334
+      },
+      {
+        "start": 58.63333333333333,
+        "duration": 14.133333333333333
+      },
+      {
+        "start": 72.76666666666667,
+        "duration": 16.3
+      },
+      {
+        "start": 89.06666666666666,
+        "duration": 14.166666666666666
+      },
+      {
+        "start": 103.23333333333333,
+        "duration": 19.4
+      },
+      {
+        "start": 122.63333333333334,
+        "duration": 12.033333333333333
+      },
+      {
+        "start": 134.66666666666666,
+        "duration": 12.7
+      },
+      {
+        "start": 147.36666666666667,
+        "duration": 15.866666666666667
+      },
+      {
+        "start": 163.23333333333332,
+        "duration": 45.46666666666667
+      },
+      {
+        "start": 208.7,
+        "duration": 68.76666666666667
+      },
+      {
+        "start": 277.46666666666664,
+        "duration": 32.2
+      },
+      {
+        "start": 309.6666666666667,
+        "duration": 7.666666666666667
+      },
+      {
+        "start": 317.3333333333333,
+        "duration": 31.8
+      }
+    ],
+    "time": "2026-11-17T10:49:08.387Z"
+  }
 }
