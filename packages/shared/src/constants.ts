@@ -95,6 +95,7 @@ export const SCENE_PROPS = [
  * stacking them into a tall tower).
  * Mother only: turning-on-flashlight (raises a small flashlight, presses its button, and a warm yellow beam fades
  * in, pointed gently at Mamas).
+ * Mochi only: hiding-under-sofa (trots to a sofa and slips under it; only its orange tail sticks out, trembling gently).
  */
 export const ACTIONS = [
   'holding',
@@ -121,6 +122,7 @@ export const ACTIONS = [
   'sleeping-in-bed',
   'stacking-blocks',
   'turning-on-flashlight',
+  'hiding-under-sofa',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;
