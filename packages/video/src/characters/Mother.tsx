@@ -6,6 +6,8 @@ import { heldItemArt } from './Mamas';
 import { Arm } from './Arm';
 import { Flashlight } from './Flashlight';
 import { beamDirection, flashlightArms } from './flashlightMotion';
+import { Towel } from './Towel';
+import { towelArms } from './towelMotion';
 import { Face } from './Face';
 import { shade, useLook } from './looks';
 
@@ -89,6 +91,8 @@ function poseIbu(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return { kiri: kiriAksi, kanan: pegang };
     case 'turning-on-flashlight':
       return flashlightArms(r.actionFrames ?? 0, beamDirection(r.lihatX), bertaut);
+    case 'drying-face-with-towel':
+      return towelArms(r.actionFrames ?? 0);
   }
   if (expression === 'surprised') {
     // kedua tangan terangkat ke dada
@@ -132,6 +136,9 @@ export const Mother: React.FC<RigProps> = (r) => {
   // hugging the child at her side: the right arm is drawn over the child (HugArm), the head leans towards it
   const hugging = r.action === 'hugging';
   if (hugging) miring += 7;
+  // drying the child's face she kneels too, leaning her head towards the child
+  const kneeling = hugging || r.action === 'drying-face-with-towel';
+  if (r.action === 'drying-face-with-towel') miring += MOTHER_TOWEL_LEAN_DEG;
   const tanganDepan = r.action !== undefined && r.action !== 'sleeping';
   const alisNaik = bicara ? Math.max(0, noiseS(f / 11, r.seed + 7)) : 0;
 
@@ -172,8 +179,8 @@ export const Mother: React.FC<RigProps> = (r) => {
           <stop offset="1" stopColor={w.abayaGelap} />
         </linearGradient>
       </defs>
-      <g transform={hugging ? `translate(0 ${MOTHER_KNEEL_DROP})` : undefined}>
-      {hugging ? <KneelingAbaya w={w} id={id} /> : (
+      <g transform={kneeling ? `translate(0 ${MOTHER_KNEEL_DROP})` : undefined}>
+      {kneeling ? <KneelingAbaya w={w} id={id} /> : (
       <>
       {/* abaya navy, ujung bawah bergoyang pelan */}
       <path
@@ -250,11 +257,14 @@ function heldInHand(r: RigProps, rightHand: boolean): React.ReactNode {
     const direction = beamDirection(r.lihatX);
     return rightHand === (direction === 1) ? <Flashlight elapsed={r.actionFrames ?? 0} frame={r.f} direction={direction} /> : undefined;
   }
+  if (r.action === 'drying-face-with-towel') return rightHand ? <Towel /> : undefined;
   return rightHand ? heldItemArt({ ...r, action: r.action === 'playing' ? 'holding' : r.action }) : undefined;
 }
 
 /** Mother kneels to hug a child at its height: drawn this much lower (rig px), the abaya spread on the floor. */
 export const MOTHER_KNEEL_DROP = 80;
+/** Mother's head leans this far (degrees) towards the child whose face she dries. */
+const MOTHER_TOWEL_LEAN_DEG = 6;
 
 /** Kneeling abaya: the upper body down to the hips, and the skirt spread around the knees on the floor. */
 const KneelingAbaya: React.FC<{ w: ReturnType<typeof paletIbu>; id: string }> = ({ w, id }) => (

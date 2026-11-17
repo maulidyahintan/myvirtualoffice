@@ -61,6 +61,8 @@ oleh template animasi Remotion milik channel.
   - Mother: `turning-on-flashlight` (Ibu mengangkat senter kecil, menekan tombolnya, lalu cahaya kuning hangat
     menyala pelan dan diarahkan lembut ke Mamas; cocok saat mati lampu atau gelap di malam berbadai, sebelum
     Ibu menenangkan Mamas)
+  - Mother: `drying-face-with-towel` (Ibu berlutut setinggi Mamas dan menepuk-nepuk lembut wajahnya dengan handuk
+    kecil sampai kering; sertakan Mamas di adegan; cocok setelah berwudu, cuci muka, kehujanan, atau habis menangis)
   - Mamas/Mother/friend: `opening-door` (membuka pintu masuk rumah; HANYA di house-front — pintunya
     terbuka dan cahaya dari dalam rumah terlihat; cocok saat pulang sambil mengucap salam, atau Ibu
     membukakan pintu untuk anak/tamu)

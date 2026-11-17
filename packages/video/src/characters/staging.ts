@@ -15,6 +15,8 @@ export interface Staging {
   approachTarget?: Character;
   /** Child Mother hugs at her side. */
   hugged?: Character;
+  /** Child whose face Mother dries with a towel, standing at her right. */
+  dried?: Character;
 }
 
 export function stageInteractions(scene: Pick<Scene, 'characters' | 'actions'>, options: { hasBed: boolean }): Staging {
@@ -32,9 +34,13 @@ export function stageInteractions(scene: Pick<Scene, 'characters' | 'actions'>, 
   const carrier = children.find((id) => actionOf(id) === 'carrying-cat') ?? (mochiAction === 'licking' ? children[0] : undefined);
   const approachTarget = mochiAction === 'approaching' ? (sitterOnBed ?? children[0] ?? (present('mother') ? 'mother' : undefined)) : undefined;
   const hugged = actionOf('mother') === 'hugging' ? children.find((id) => id !== sitterOnBed && id !== carrier) ?? children.find((id) => id !== sitterOnBed) : undefined;
+  // drying a face: Mamas when he is free (not on the bed, not carrying Mochi), else the other child
+  const free = children.filter((id) => id !== sitterOnBed && id !== carrier);
+  const dried = actionOf('mother') === 'drying-face-with-towel' ? free.find((id) => id === 'mamas') ?? free[0] : undefined;
 
   return {
     sitterOnBed,
+    dried,
     carrier,
     carriedCat: carrier ? (mochiAction === 'licking' ? 'licking' : 'calm') : undefined,
     approachTarget,
