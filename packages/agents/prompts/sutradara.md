@@ -85,6 +85,10 @@ oleh template animasi Remotion milik channel.
 - Mamas saja: `sleeping-in-bed` (tidur berbaring miring ke kanan di kasur, berselimut sampai dada, mata terpejam,
   napas naik-turun pelan; di bedroom-night/bedroom-storm otomatis di atas kasur; pakai expression "calm"; cocok
   saat Mamas sudah tidur setelah berdoa, atau Ibu menemani Mamas yang terlelap).
+- Mamas saja: `doing-wudhu` (berwudhu di keran kecil yang ikut tergambar, pelan dan tertib: membasuh tangan,
+  berkumur, membasuh wajah dengan kedua telapak, lalu mengangkat dan membasuh kaki; tiap tahap ±3 detik, lalu
+  berulang). Paling cocok di ablution (atau mosque), pakai expression "calm"/"happy"; untuk belajar wudhu atau
+  bersiap shalat.
 - **Aksi belum ada?** Kalau narasi menceritakan gerakan yang tidak ada di daftar aksi (misal Mamas merobek
   kertas, melempar bola ke atas, mengayuh sepeda), JANGAN diam-diam memakai aksi yang tidak cocok. Isi
   `requestedAction` di adegan itu: `name` = id kebab-case bahasa Inggris (misal "tearing-paper"), `character`,

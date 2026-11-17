@@ -22,6 +22,8 @@ import { BlockTower } from './BlockTower';
 import { Face } from './Face';
 import { SleepingInBed } from './SleepingInBed';
 import { childSleepArms } from './sleepMotion';
+import { wudhuMotion } from './wudhu';
+import { BareLegs, WudhuTap } from './WudhuTap';
 import { shade, useLook } from './looks';
 
 // Mamas: anak laki-laki ±4 tahun. Peci rajut biru, baju koko putih
@@ -262,6 +264,10 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return childSleepArms(f);
     case 'stacking-blocks':
       return stackingArms(r.actionFrames ?? TOWER_BUILT, f);
+    case 'doing-wudhu': {
+      const { kiri, kanan } = wudhuMotion(r.actionFrames ?? f);
+      return { kiri, kanan };
+    }
     case 'hugging-knees':
     case 'hiding-under-blanket': {
       // both forearms wrapped around the knees in front of the chest
@@ -360,7 +366,16 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   // asleep the head lies still on the pillow
   const sleeping = r.action === 'sleeping-in-bed';
   if (sleeping) miring = 0;
-  const frontShoulderLift = scratching ? SCRATCH_SHOULDER_LIFT_PX : 0;
+  // at the tap the head bows over the water and the front shoulder dips towards the lifted foot
+  const wudhu = r.action === 'doing-wudhu' ? wudhuMotion(r.actionFrames ?? f) : null;
+  if (wudhu) {
+    miring += wudhu.headTiltDeg;
+    turun += wudhu.headDuckPx;
+  }
+  const frontShoulderLift = (scratching ? SCRATCH_SHOULDER_LIFT_PX : 0) - (wudhu?.shoulderDropPx ?? 0);
+  // washing the face and mouth, the back hand comes in front of the head
+  const backArmInFront = Boolean(r.carriedCat || wudhu);
+  const backArmBehindBody = expression === 'thinking' && !backArmInFront;
   const alisNaik = bicara ? Math.max(0, noiseS(f / 10, r.seed + 7)) : 0;
   const rambutAyun = Math.sin(f / 14) * 1.5;
   const langkah = r.jalan !== null ? Math.sin(r.jalan) * 20 : 0;
@@ -421,7 +436,8 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {stacking ? <PlayRug /> : null}
 
       {/* kaki & sandal */}
-      {sitting ? null : [0, 1].map((i) => (
+      {wudhu ? <BareLegs k={k} id={id} footLiftPx={wudhu.footLiftPx} /> : null}
+      {sitting || wudhu ? null : [0, 1].map((i) => (
         <g key={i} transform={`rotate(${(i ? -1 : 1) * langkah} ${103 + i * 34} 316)`}>
           <rect x={90 + i * 34} y={312} width={26} height={60} rx={11} fill={`url(#celana-${id})`} />
           {/* sepatu putih */}
@@ -432,7 +448,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       ))}
 
       {/* lengan di belakang badan saat tangan menyilang */}
-      {expression === 'thinking' ? tangan(false) : null}
+      {backArmBehindBody ? tangan(false) : null}
 
       {/* baju koko */}
       <path
@@ -450,7 +466,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {blocksCollapsing ? <BlockTower elapsed={r.actionFrames ?? 0} /> : null}
 
       {/* lengan (saat menggendong Mochi digambar sesudah Mochi) */}
-      {expression === 'thinking' || r.carriedCat ? null : tangan(false)}
+      {backArmBehindBody || backArmInFront ? null : tangan(false)}
 
       {/* kepala */}
       <g transform={`translate(0 ${turun}) rotate(${miring} 120 196) translate(120 196) scale(1.14) translate(-120 -196)`}>
@@ -504,7 +520,8 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {scratching ? <PuzzledQuestionMark f={f} /> : null}
       {stacking ? <BlockPlay k={k} elapsed={r.actionFrames ?? TOWER_BUILT} /> : null}
       {r.carriedCat ? <CarriedMochi f={f} licking={licked} /> : null}
-      {r.carriedCat ? tangan(false) : null}
+      {wudhu ? <WudhuTap f={f} /> : null}
+      {backArmInFront ? tangan(false) : null}
       {tangan(true)}
 
       {/* mushaf terbuka di depan dada, dipegang kedua tangan */}
