@@ -193,8 +193,13 @@ export async function buildActionRequest(name: string) {
 export async function approveActionRequest(name: string) {
   const request = getActionRequest(name);
   if (!request?.branch || request.status !== 'ready') throw new Error(`Aksi ${name} belum siap digabung`);
+  // a branch merged by hand (e.g. after resolving a conflict with another new action) only needs tidying up
+  const alreadyMerged = await git(['merge-base', '--is-ancestor', request.branch, 'HEAD']).then(
+    () => true,
+    () => false,
+  );
   try {
-    await git(['merge', '--no-ff', request.branch, '-m', `feat(video): merge the '${name}' action approved by the owner`, '-m', CO_AUTHOR]);
+    if (!alreadyMerged) await git(['merge', '--no-ff', request.branch, '-m', `feat(video): merge the '${name}' action approved by the owner`, '-m', CO_AUTHOR]);
   } catch (error) {
     await git(['merge', '--abort']).catch(() => undefined); // nothing to abort when the merge did not start
     const reason = error instanceof Error ? error.message : String(error);
