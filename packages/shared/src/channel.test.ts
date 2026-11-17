@@ -19,7 +19,7 @@ describe('canPerform', () => {
   });
 
   it('lets Mamas and Mother do every action that is not cat-only', () => {
-    const humanActions = ACTIONS.filter((action) => !MOCHI_ONLY_ACTIONS.includes(action) && !CHILD_ONLY_ACTIONS.includes(action) && action !== 'hugging' && action !== 'scratching-head' && action !== 'sleeping-in-bed' && action !== 'stacking-blocks' && action !== 'turning-on-flashlight');
+    const humanActions = ACTIONS.filter((action) => !MOCHI_ONLY_ACTIONS.includes(action) && !CHILD_ONLY_ACTIONS.includes(action) && action !== 'hugging' && action !== 'scratching-head' && action !== 'sleeping-in-bed' && action !== 'stacking-blocks' && action !== 'turning-on-flashlight' && action !== 'drying-face-with-towel');
     for (const action of humanActions) {
       expect(canPerform('mamas', action)).toBe(true);
       expect(canPerform('mother', action)).toBe(true);
@@ -50,6 +50,11 @@ describe('canPerform', () => {
     expect(canPerform('friend', 'hiding-under-blanket')).toBe(true);
     expect(canPerform('mother', 'hiding-under-blanket')).toBe(false);
     expect(canPerform('mochi', 'hiding-under-blanket')).toBe(false);
+  });
+
+  it("lets only Mother dry a child's face with a towel", () => {
+    expect(canPerform('mother', 'drying-face-with-towel')).toBe(true);
+    for (const character of ['mamas', 'friend', 'mochi'] as const) expect(canPerform(character, 'drying-face-with-towel')).toBe(false);
   });
 
   it('lets only Mochi hide under the sofa', () => {

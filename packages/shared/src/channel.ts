@@ -190,6 +190,7 @@ const ACTION_PERFORMERS: Partial<Record<Action, readonly Character[]>> = {
   'hiding-under-sofa': ['mochi'],
   hugging: ['mother'],
   'turning-on-flashlight': ['mother'],
+  'drying-face-with-towel': ['mother'],
 };
 
 /** Actions only the cat can do (curl up asleep, circle someone's legs, fall off the bed, come closer, lick). */

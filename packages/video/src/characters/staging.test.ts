@@ -46,6 +46,14 @@ describe('stageInteractions', () => {
     expect(stageInteractions(scene(['mother'], [{ character: 'mother', action: 'hugging' }]), { hasBed: false }).hugged).toBeUndefined();
   });
 
+  it('picks Mamas as the child whose face Mother dries, else the friend, and nobody without a child', () => {
+    const drying = [{ character: 'mother' as const, action: 'drying-face-with-towel' as const }];
+    expect(stageInteractions(scene(['friend', 'mother', 'mamas'], drying), { hasBed: false }).dried).toBe('mamas');
+    expect(stageInteractions(scene(['mother', 'friend'], drying), { hasBed: false }).dried).toBe('friend');
+    expect(stageInteractions(scene(['mother'], drying), { hasBed: false }).dried).toBeUndefined();
+    expect(stageInteractions(scene(['mother', 'mamas']), { hasBed: false }).dried).toBeUndefined();
+  });
+
   it('ignores actions of characters that are not in the scene', () => {
     const s = scene(['mamas'], [{ character: 'mochi', action: 'licking' }]);
     expect(stageInteractions(s, { hasBed: false }).carrier).toBeUndefined();
