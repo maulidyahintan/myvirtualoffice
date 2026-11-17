@@ -31,28 +31,36 @@ export const IkonStill: React.FC = () => (
 
 /**
  * Channel profile picture 800x800 (YouTube and Facebook crop it to a circle, so everything that matters is in
- * the middle): faceless Mamas waving in front of the crescent moon.
+ * the middle): the Tasnie logo across the top, faceless Mother and Mamas standing side by side below it.
  */
 export const Avatar: React.FC = () => (
-  <AbsoluteFill style={{ background: `radial-gradient(circle at 50% 40%, #FFF6E4 0%, #FFE0EA 55%, #F7B9CD 100%)` }}>
+  <AbsoluteFill style={{ background: `radial-gradient(circle at 50% 45%, #FFF6E4 0%, #FFE0EA 55%, #F7B9CD 100%)` }}>
     <svg viewBox="0 0 800 800" style={{ position: 'absolute', inset: 0 }}>
-      <circle cx={400} cy={400} r={300} fill="#FFFFFF" opacity={0.35} />
-      <Kilau x={150} y={300} r={22} warnaIsi={WARNA_BRAND.emas} />
-      <Kilau x={660} y={330} r={16} />
-      <Kilau x={640} y={560} r={18} warnaIsi={WARNA_BRAND.pink} />
+      <circle cx={400} cy={430} r={300} fill="#FFFFFF" opacity={0.35} />
+      <Kilau x={140} y={380} r={18} warnaIsi={WARNA_BRAND.emas} />
+      <Kilau x={665} y={420} r={14} />
+      <Kilau x={640} y={600} r={16} warnaIsi={WARNA_BRAND.pink} />
     </svg>
-    {/* the crescent behind, Mamas in front */}
-    <div style={{ position: 'absolute', left: 400 - AVATAR_MOON_SIZE / 2 + 60, top: 70 }}>
-      <IkonBulan ukuran={AVATAR_MOON_SIZE} />
+    {/* the logo across the top, inside the circle */}
+    <AbsoluteFill style={{ alignItems: 'center', top: AVATAR_LOGO_TOP }}>
+      <Logo tinggi={AVATAR_LOGO_HEIGHT} />
+    </AbsoluteFill>
+    {/* Mother and Mamas side by side */}
+    <div style={{ position: 'absolute', left: 400 - AVATAR_MOTHER_HEIGHT * 0.6 + 40, top: AVATAR_FLOOR - AVATAR_MOTHER_HEIGHT }}>
+      <CharacterFigure id="mother" expression="happy" bicara={false} tinggi={AVATAR_MOTHER_HEIGHT} lihatX={1} diam />
     </div>
-    <div style={{ position: 'absolute', left: 400 - (AVATAR_MAMAS_HEIGHT * 0.6) / 2, top: 800 - AVATAR_MAMAS_HEIGHT - 20 }}>
+    <div style={{ position: 'absolute', left: 400 - 20, top: AVATAR_FLOOR - AVATAR_MAMAS_HEIGHT }}>
       <CharacterFigure id="mamas" expression="happy" bicara={false} tinggi={AVATAR_MAMAS_HEIGHT} lambai diam />
     </div>
   </AbsoluteFill>
 );
 
-const AVATAR_MOON_SIZE = 380;
-const AVATAR_MAMAS_HEIGHT = 560;
+const AVATAR_LOGO_TOP = 130;
+const AVATAR_LOGO_HEIGHT = 120;
+/** Feet of Mother and Mamas, a little above the bottom of the circle. */
+const AVATAR_FLOOR = 760;
+const AVATAR_MOTHER_HEIGHT = 470;
+const AVATAR_MAMAS_HEIGHT = 340;
 
 /** The former profile picture: the crescent moon icon only. */
 export const AvatarMoon: React.FC = () => (
