@@ -10,10 +10,9 @@
       "scene": 16
     }
   ],
-  "status": "ready",
+  "status": "approved",
   "created": "2026-11-17T09:48:31.384Z",
-  "updated": "2026-11-17T10:49:43.039Z",
-  "note": "Aksi baru `falling-asleep` sudah dibuat dan semua typecheck serta 338 test lolos. Mamas berbaring miring ke kanan di atas bantal (di latar kamar tidur otomatis di atas kasur), berselimut sampai dada, dengan tangan terlipat di depan dada dan napas naik-turun pelan. Selimut dan posisi berbaring sama dengan `sleeping-in-bed`, walaupun selimut tidak ada di permintaan. Kelopak matanya pelan-pelan turun dalam sekitar 4–5 detik, sempat sedikit terangkat dua kali seperti menahan kantuk, lalu terpejam dengan wajah tenang dan senyum kecil tertutup. Setelah itu muncul tiga huruf \"z\" kecil yang melayang naik dan memudar perlahan. Huruf \"z\" ini tambahan dari saya karena gaya default channel tanpa wajah, sehingga mata yang terpejam tidak akan terlihat di klip.",
-  "branch": "action/falling-asleep",
+  "updated": "2026-11-17T21:54:41.786Z",
+  "note": "Sudah digabung ke proyek dan siap dipakai Sutradara.",
   "sample": "aksi-falling-asleep.mp4"
 }

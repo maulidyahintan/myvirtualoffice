@@ -10,8 +10,9 @@
       "scene": 10
     }
   ],
-  "status": "failed",
+  "status": "approved",
   "created": "2026-11-17T09:48:31.384Z",
-  "updated": "2026-11-17T10:51:19.335Z",
-  "note": "Hasil pembuat aksi tidak sesuai format: [\n  {\n    \"expected\": \"object\",\n    \"code\": \"invalid_type\",\n    \"path\": [],\n    \"message\": \"Invalid input: expected object, received undefined\"\n  }\n]"
+  "updated": "2026-11-18T01:48:20.452Z",
+  "note": "Sudah digabung ke proyek dan siap dipakai Sutradara.",
+  "sample": "aksi-shaking-pillow.mp4"
 }

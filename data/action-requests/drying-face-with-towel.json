@@ -10,10 +10,9 @@
       "scene": 7
     }
   ],
-  "status": "ready",
+  "status": "approved",
   "created": "2026-11-17T09:48:31.384Z",
-  "updated": "2026-11-17T10:46:03.935Z",
-  "note": "Aksi baru `drying-face-with-towel` sudah dibuat, dan semua typecheck serta 338 test lolos. Belum saya lihat hasil gambarnya, jadi klip contoh perlu dicek dulu. Gerakannya: Ibu berlutut setinggi Mamas yang berdiri di sebelah kanannya, lalu kepalanya condong ke arah Mamas. Tangan kanannya pelan-pelan membawa handuk biru muda bergaris pink ke pipi Mamas, lalu menepuk-nepuk lembut sambil handuknya bergeser perlahan antara pipi dan dahi. Hanya Ibu yang boleh memakai aksi ini, dan Mamas otomatis ditempatkan di dekatnya (kalau Mamas tidak ada, temannya yang dipakai).",
-  "branch": "action/drying-face-with-towel",
+  "updated": "2026-11-17T18:16:17.647Z",
+  "note": "Sudah digabung ke proyek dan siap dipakai Sutradara.",
   "sample": "aksi-drying-face-with-towel.mp4"
 }

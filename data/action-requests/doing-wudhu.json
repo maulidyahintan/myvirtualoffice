@@ -10,10 +10,9 @@
       "scene": 5
     }
   ],
-  "status": "ready",
+  "status": "approved",
   "created": "2026-11-17T09:48:31.384Z",
-  "updated": "2026-11-17T10:40:27.827Z",
-  "note": "Mamas sekarang bisa berwudhu di keran kecil yang ikut tergambar bersama airnya. Urutannya pelan dan tertib, tiap tahap ±3 detik lalu berulang: membasuh kedua tangan di bawah air, membawa air ke mulut untuk berkumur, mengusap wajah dengan kedua telapak dari dahi ke dagu, lalu mengangkat kaki dan membasuhnya. Untuk aksi ini celana Mamas digulung dan kakinya tanpa sepatu. Typecheck dan semua test lolos, tapi gerakannya belum saya lihat sebagai gambar, jadi tolong cek klipnya, terutama tahap membasuh kaki: kaki yang diangkat sebagian tertutup ujung baju koko, dan tangannya hanya sampai bagian atas kaki.",
-  "branch": "action/doing-wudhu",
+  "updated": "2026-11-17T16:58:17.957Z",
+  "note": "Sudah digabung ke proyek dan siap dipakai Sutradara.",
   "sample": "aksi-doing-wudhu.mp4"
 }
