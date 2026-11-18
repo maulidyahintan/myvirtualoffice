@@ -110,6 +110,8 @@ export const SCENE_PROPS = [
  * watches it go, pointing after it).
  * Mamas only: lying-on-right-side (lies awake on his right side in bed, the right hand under the cheek, the head on
  * the pillow and the legs slightly bent; he first lies flat on his tummy, then slowly rolls onto his right side).
+ * Mamas only: praying-hastily (prays in a hurry: standing, bowing and prostrating follow each other very quickly,
+ * and now and then the head turns outside as if he remembers the playground).
  */
 export const ACTIONS = [
   'holding',
@@ -144,6 +146,7 @@ export const ACTIONS = [
   'hiding-behind-pillow',
   'kicking-ball',
   'lying-on-right-side',
+  'praying-hastily',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;

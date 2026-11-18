@@ -104,6 +104,10 @@ oleh template animasi Remotion milik channel.
   kanan: tangan kanan di bawah pipi, kepala di bantal, kaki sedikit ditekuk, mata masih terbuka; di
   bedroom-night/bedroom-storm otomatis di atas kasur; pakai expression "calm"/"happy"; cocok saat Ibu mengajarkan
   adab tidur sesuai sunnah, miring ke kanan, sebelum berdoa tidur).
+- Mamas saja: `praying-hastily` (shalat terburu-buru: berdiri bersedekap, rukuk, dan sujud bergantian cepat sekali,
+  kepala sesekali menoleh ke luar seperti teringat lapangan). Untuk cerita teguran "shalat jangan buru-buru" di
+  mosque/inside-mosque/living-room, pakai expression "thinking"/"happy"; sesudahnya tunjukkan shalat yang tenang
+  dengan `praying`.
 - **Aksi belum ada?** Kalau narasi menceritakan gerakan yang tidak ada di daftar aksi (misal Mamas merobek
   kertas, melempar bola ke atas, mengayuh sepeda), JANGAN diam-diam memakai aksi yang tidak cocok. Isi
   `requestedAction` di adegan itu: `name` = id kebab-case bahasa Inggris (misal "tearing-paper"), `character`,
