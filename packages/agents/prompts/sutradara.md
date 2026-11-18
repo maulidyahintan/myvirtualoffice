@@ -114,6 +114,10 @@ oleh template animasi Remotion milik channel.
 - Mamas/Mother: `shaking-blanket` (berdiri memegang ujung atas selimut dengan kedua tangan lalu mengibaskannya
   naik-turun beberapa kali; kibasan kuat membuat selimut melayang pelan lalu jatuh perlahan, berulang; selimutnya
   ikut tergambar; cocok di bedroom-night saat merapikan kasur, bangun tidur, atau membersihkan debu dari selimut).
+- Mamas saja: `shaking-pillow` (memegang bantal dengan kedua tangan, mengangkatnya pelan lalu mengibaskannya sekali
+  di atas kasur, beberapa bulu halus melayang, lalu bantal dipegang tenang; bantalnya ikut tergambar; paling cocok
+  di bedroom-night, pakai `at` supaya kibasannya pas; cocok saat merapikan tempat tidur sebelum tidur, mengikuti
+  sunnah mengibaskan kasur sebelum berbaring).
 - **Aksi belum ada?** Kalau narasi menceritakan gerakan yang tidak ada di daftar aksi (misal Mamas merobek
   kertas, melempar bola ke atas, mengayuh sepeda), JANGAN diam-diam memakai aksi yang tidak cocok. Isi
   `requestedAction` di adegan itu: `name` = id kebab-case bahasa Inggris (misal "tearing-paper"), `character`,

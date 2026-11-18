@@ -35,6 +35,8 @@ const ROLLED_ON_SIDE = Number.POSITIVE_INFINITY;
 import { backView, bodyRoll, rollTransform, rollingArms } from './rollingInBed';
 import { ShakenBlanket } from './ShakenBlanket';
 import { CHILD_BLANKET_RIG, shakingBlanketArms } from './shakingBlanket';
+import { pillowArms } from './pillowShake';
+import { ShakenPillow } from './ShakenPillow';
 
 /** Without a known start the child has already fallen asleep. */
 const ASLEEP = Number.POSITIVE_INFINITY;
@@ -295,6 +297,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return lyingOnSideArms(f, r.actionFrames ?? ROLLED_ON_SIDE);
     case 'rolling-in-bed':
       return rollingArms(bodyRoll(r.actionFrames ?? f, f), f);
+    case 'shaking-pillow':
+      return pillowArms(r.actionFrames ?? f);
     case 'stacking-blocks':
       return stackingArms(r.actionFrames ?? TOWER_BUILT, f);
     case 'doing-wudhu': {
@@ -438,9 +442,10 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   const kickLegDeg = kickFrames === null ? 0 : kickLegAngle(kickFrames);
   const frontShoulderLift =(scratching ? SCRATCH_SHOULDER_LIFT_PX : 0) - (wudhu?.shoulderDropPx ?? 0);
   // washing the face and mouth, the back hand comes in front of the head
-  // shaking out a blanket both hands hold its edge in front of the body
+  // shaking out a blanket or a pillow, both hands hold its edge in front of the body
   const shakingBlanket = r.action === 'shaking-blanket';
-  const backArmInFront = Boolean(r.carriedCat || wudhu || shakingBlanket);
+  const shakingPillow = r.action === 'shaking-pillow';
+  const backArmInFront = Boolean(r.carriedCat || wudhu || shakingBlanket || shakingPillow);
   const backArmBehindBody = expression === 'thinking' && !backArmInFront;
   const asleepFrames = r.actionFrames ?? ASLEEP;
   let eyesShut = licked || sleeping ? 1 : r.tutup;
@@ -595,6 +600,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {wudhu ? <WudhuTap f={f} /> : null}
       {kickFrames === null ? null : <KickedBall elapsed={kickFrames} />}
       {shakingBlanket ? <ShakenBlanket elapsed={r.actionFrames ?? f} rig={CHILD_BLANKET_RIG} /> : null}
+      {shakingPillow ? <ShakenPillow elapsed={r.actionFrames ?? f} /> : null}
       {backArmInFront ? tangan(false) : null}
       {tangan(true)}
 
