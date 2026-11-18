@@ -1,7 +1,7 @@
 {
   "id": "mamas-pulang-lupa-salam-kenapa-masuk-rum-6ab8",
   "created": "2026-11-13T01:01:30.473Z",
-  "modified": "2026-11-17T10:35:27.781Z",
+  "modified": "2026-11-18T02:15:32.228Z",
   "status": "needs_audio",
   "idea": {
     "title": "Mamas Pulang, Lupa Salam! Kenapa Masuk Rumah Harus Sebut Nama Allah?",
@@ -367,6 +367,36 @@
       "time": "2026-11-17T10:35:27.781Z",
       "by": "video-creator",
       "message": "Adegan 9 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-18T02:15:15.554Z",
+      "by": "pemilik",
+      "message": "Adegan 11, 12 dan 14 (lafaz Arab pendek) boleh memakai suara AI"
+    },
+    {
+      "time": "2026-11-18T02:15:16.570Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 3 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-11-18T02:15:23.435Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 11 diisi suara AI (1/3)"
+    },
+    {
+      "time": "2026-11-18T02:15:27.158Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 12 diisi suara AI (2/3)"
+    },
+    {
+      "time": "2026-11-18T02:15:32.227Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 14 diisi suara AI (3/3)"
+    },
+    {
+      "time": "2026-11-18T02:15:32.228Z",
+      "by": "pengisi-suara",
+      "message": "3 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
     }
   ],
   "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
@@ -895,7 +925,8 @@
           "character": "mochi",
           "action": "circling"
         }
-      ]
+      ],
+      "aiVoiceAllowed": true
     },
     {
       "type": "prayer",
@@ -928,7 +959,8 @@
           "character": "mamas",
           "expression": "happy"
         }
-      ]
+      ],
+      "aiVoiceAllowed": true
     },
     {
       "type": "story",
@@ -1005,7 +1037,8 @@
           "action": "holding",
           "heldItem": "cake"
         }
-      ]
+      ],
+      "aiVoiceAllowed": true
     },
     {
       "type": "story",
@@ -1079,10 +1112,10 @@
     "audio/mamas-pulang-lupa-salam-kenapa-masuk-rum-6ab8-adegan-8-ai-mwjca1e7.wav",
     "audio/mamas-pulang-lupa-salam-kenapa-masuk-rum-6ab8-adegan-9-ai-mwjcak9n.wav",
     "audio/mamas-pulang-lupa-salam-kenapa-masuk-rum-6ab8-adegan-10-ai-mwjcb446.wav",
-    null,
-    null,
+    "audio/mamas-pulang-lupa-salam-kenapa-masuk-rum-6ab8-adegan-11-ai-mwlhoc2x.wav",
+    "audio/mamas-pulang-lupa-salam-kenapa-masuk-rum-6ab8-adegan-12-ai-mwlhoeyb.wav",
     "audio/mamas-pulang-lupa-salam-kenapa-masuk-rum-6ab8-adegan-13-ai-mwjcbhc4.wav",
-    null,
+    "audio/mamas-pulang-lupa-salam-kenapa-masuk-rum-6ab8-adegan-14-ai-mwlhoiv7.wav",
     "audio/mamas-pulang-lupa-salam-kenapa-masuk-rum-6ab8-adegan-15-ai-mwjcbsrh.wav"
   ],
   "sceneOffsets": [
@@ -1113,10 +1146,10 @@
     true,
     true,
     true,
-    false,
-    false,
     true,
-    false,
+    true,
+    true,
+    true,
     true
   ],
   "recordingMode": "per-scene"
