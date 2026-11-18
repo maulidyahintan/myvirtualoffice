@@ -33,6 +33,8 @@ import { legBend, lyingOnSideArms } from './lyingOnSideMotion';
 /** Without a known start the child has already rolled onto the right side. */
 const ROLLED_ON_SIDE = Number.POSITIVE_INFINITY;
 import { backView, bodyRoll, rollTransform, rollingArms } from './rollingInBed';
+import { ShakenBlanket } from './ShakenBlanket';
+import { CHILD_BLANKET_RIG, shakingBlanketArms } from './shakingBlanket';
 
 /** Without a known start the child has already fallen asleep. */
 const ASLEEP = Number.POSITIVE_INFINITY;
@@ -305,6 +307,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       const { kiri, kanan } = hastyPrayerMotion(r.actionFrames ?? f);
       return { kiri, kanan };
     }
+    case 'shaking-blanket':
+      return shakingBlanketArms(r.actionFrames ?? f, CHILD_BLANKET_RIG);
     case 'hugging-knees':
     case 'hiding-under-blanket': {
       // both forearms wrapped around the knees in front of the chest
@@ -434,7 +438,9 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   const kickLegDeg = kickFrames === null ? 0 : kickLegAngle(kickFrames);
   const frontShoulderLift =(scratching ? SCRATCH_SHOULDER_LIFT_PX : 0) - (wudhu?.shoulderDropPx ?? 0);
   // washing the face and mouth, the back hand comes in front of the head
-  const backArmInFront = Boolean(r.carriedCat || wudhu);
+  // shaking out a blanket both hands hold its edge in front of the body
+  const shakingBlanket = r.action === 'shaking-blanket';
+  const backArmInFront = Boolean(r.carriedCat || wudhu || shakingBlanket);
   const backArmBehindBody = expression === 'thinking' && !backArmInFront;
   const asleepFrames = r.actionFrames ?? ASLEEP;
   let eyesShut = licked || sleeping ? 1 : r.tutup;
@@ -588,6 +594,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {r.carriedCat ? <CarriedMochi f={f} licking={licked} /> : null}
       {wudhu ? <WudhuTap f={f} /> : null}
       {kickFrames === null ? null : <KickedBall elapsed={kickFrames} />}
+      {shakingBlanket ? <ShakenBlanket elapsed={r.actionFrames ?? f} rig={CHILD_BLANKET_RIG} /> : null}
       {backArmInFront ? tangan(false) : null}
       {tangan(true)}
 

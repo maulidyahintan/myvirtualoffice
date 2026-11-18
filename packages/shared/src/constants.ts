@@ -114,6 +114,8 @@ export const SCENE_PROPS = [
  * the pillow and the legs slightly bent; he first lies flat on his tummy, then slowly rolls onto his right side).
  * Mamas only: praying-hastily (prays in a hurry: standing, bowing and prostrating follow each other very quickly,
  * and now and then the head turns outside as if he remembers the playground).
+ * Mamas and Mother: shaking-blanket (stands holding the top edge of a blanket with both hands and flaps it up and
+ * down; after a strong flap the blanket floats softly up, then slowly falls; e.g. beside the bed).
  */
 export const ACTIONS = [
   'holding',
@@ -150,6 +152,7 @@ export const ACTIONS = [
   'kicking-ball',
   'lying-on-right-side',
   'praying-hastily',
+  'shaking-blanket',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;

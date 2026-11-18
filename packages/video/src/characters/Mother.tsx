@@ -8,6 +8,8 @@ import { Flashlight } from './Flashlight';
 import { beamDirection, flashlightArms } from './flashlightMotion';
 import { Towel } from './Towel';
 import { towelArms } from './towelMotion';
+import { ShakenBlanket } from './ShakenBlanket';
+import { MOTHER_BLANKET_RIG, shakingBlanketArms } from './shakingBlanket';
 import { Face } from './Face';
 import { shade, useLook } from './looks';
 
@@ -93,6 +95,8 @@ function poseIbu(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return flashlightArms(r.actionFrames ?? 0, beamDirection(r.lihatX), bertaut);
     case 'drying-face-with-towel':
       return towelArms(r.actionFrames ?? 0);
+    case 'shaking-blanket':
+      return shakingBlanketArms(r.actionFrames ?? f, MOTHER_BLANKET_RIG);
   }
   if (expression === 'surprised') {
     // kedua tangan terangkat ke dada
@@ -238,6 +242,7 @@ export const Mother: React.FC<RigProps> = (r) => {
         </g>
       </g>
 
+      {r.action === 'shaking-blanket' ? <ShakenBlanket elapsed={r.actionFrames ?? f} rig={MOTHER_BLANKET_RIG} /> : null}
       {/* hugging: both arms are drawn around the child (HugArms) */}
       {tanganDepan && !hugging ? tangan(false) : null}
       {tanganDepan && !hugging ? tangan(true) : null}
