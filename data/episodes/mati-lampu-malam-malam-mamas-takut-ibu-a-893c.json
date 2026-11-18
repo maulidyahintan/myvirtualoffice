@@ -1,7 +1,7 @@
 {
   "id": "mati-lampu-malam-malam-mamas-takut-ibu-a-893c",
   "created": "2026-11-17T05:12:26.749Z",
-  "modified": "2026-11-17T10:49:08.388Z",
+  "modified": "2026-11-18T06:42:14.327Z",
   "status": "needs_video_approval",
   "idea": {
     "title": "Mati Lampu Malam-Malam! Mamas Takut, Ibu Ajak Baca Ayat Kursi",
@@ -362,6 +362,46 @@
       "time": "2026-11-17T10:49:08.388Z",
       "by": "video-creator",
       "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-18T05:48:39.041Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-11-18T05:48:40.018Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-18T05:53:12.303Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-18T06:41:19.674Z",
+      "by": "pemilik",
+      "message": "Minta adegan 13 diperbaiki: ubah arabnya saja ga usah arti, karena ayatnya terpotong"
+    },
+    {
+      "time": "2026-11-18T06:41:20.698Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 13: ubah arabnya saja ga usah arti, karena ayatnya terpotong"
+    },
+    {
+      "time": "2026-11-18T06:41:45.589Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-18T06:41:46.159Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 13"
+    },
+    {
+      "time": "2026-11-18T06:42:14.327Z",
+      "by": "video-creator",
+      "message": "Pratinjau adegan 13 siap. Kalau sudah cocok, render ulang video lengkap."
     }
   ],
   "statusNote": "Video siap ditonton & disetujui",
@@ -951,6 +991,12 @@
       ],
       "expression": "calm",
       "screenText": "Ayat Kursi",
+      "prayer": {
+        "arabic": "اللَّهُ لَا إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَنْ ذَا الَّذِي يَشْفَعُ عِنْدَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ",
+        "latin": "Allahu laa ilaaha illaa huwal hayyul qayyuum, laa ta'khudzuhuu sinatuw wa laa naum, lahuu maa fis samaawaati wa maa fil ardh, man dzal ladzii yasyfa'u 'indahuu illaa bi idznih, ya'lamu maa baina aidiihim wa maa khalfahum, wa laa yuhiithuuna bisyai'im min 'ilmihii illaa bimaa syaa', wasi'a kursiyyuhus samaawaati wal ardh, wa laa ya'uuduhuu hifzhuhumaa, wa huwal 'aliyyul 'azhiim.",
+        "meaning": "Allah, tidak ada tuhan selain Dia, Yang Maha Hidup lagi terus-menerus mengurus makhluk-Nya. Dia tidak mengantuk dan tidak tidur. Milik-Nya apa yang ada di langit dan di bumi. Tidak ada yang dapat memberi syafaat di sisi-Nya tanpa izin-Nya. Dia mengetahui apa yang ada di hadapan mereka dan di belakang mereka, dan mereka tidak mengetahui sesuatu pun dari ilmu-Nya kecuali apa yang Dia kehendaki. Kursi-Nya meliputi langit dan bumi, dan Dia tidak merasa berat memelihara keduanya. Dan Dia Maha Tinggi lagi Maha Agung. (QS Al-Baqarah [2]: 255 (Ayat Kursi))",
+        "arabicOnly": true
+      },
       "props": [
         "pillow"
       ],
@@ -960,11 +1006,6 @@
           "action": "sleeping"
         }
       ],
-      "prayer": {
-        "arabic": "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَنْ ذَا الَّذِي يَشْفَعُ عِنْدَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ",
-        "latin": "Allahu laa ilaaha illaa huwal hayyul qayyuum, laa ta'khudzuhuu sinatuw wa laa naum, lahuu maa fis samaawaati wa maa fil ardh, man dzal ladzii yasyfa'u 'indahuu illaa bi idznih, ya'lamu maa baina aidiihim wa maa khalfahum, wa laa yuhiithuuna bisyai'im min 'ilmihii illaa bimaa syaa', wasi'a kursiyyuhus samaawaati wal ardh, wa laa ya'uuduhuu hifzhuhumaa, wa huwal 'aliyyul 'azhiim.",
-        "meaning": "Allah, tidak ada tuhan selain Dia, Yang Maha Hidup lagi terus-menerus mengurus makhluk-Nya. Dia tidak mengantuk dan tidak tidur. Milik-Nya apa yang ada di langit dan di bumi. Tidak ada yang dapat memberi syafaat di sisi-Nya tanpa izin-Nya. Dia mengetahui apa yang ada di hadapan mereka dan di belakang mereka, dan mereka tidak mengetahui sesuatu pun dari ilmu-Nya kecuali apa yang Dia kehendaki. Kursi-Nya meliputi langit dan bumi, dan Dia tidak merasa berat memelihara keduanya. Dan Dia Maha Tinggi lagi Maha Agung. (QS Al-Baqarah [2]: 255 (Ayat Kursi))"
-      },
       "blackout": {
         "flashlight": true
       }
@@ -1217,6 +1258,9 @@
         "duration": 31.8
       }
     ],
-    "time": "2026-11-17T10:49:08.387Z"
+    "time": "2026-11-18T05:53:12.302Z"
+  },
+  "scenePreviews": {
+    "12": "mati-lampu-malam-malam-mamas-takut-ibu-a-893c-adegan-13.mp4"
   }
 }
