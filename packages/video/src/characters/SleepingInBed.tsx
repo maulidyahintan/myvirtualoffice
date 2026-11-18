@@ -3,7 +3,7 @@
 import React from 'react';
 import { SLEEP_PILLOW, lyingTransform, sleepBlanketFold, sleepBlanketPath, sleepBreathLift } from './sleepMotion';
 
-const PILLOW = { base: '#F6EEDC', shade: '#E2D4B8' } as const;
+export const PILLOW ={ base: '#F6EEDC', shade: '#E2D4B8' } as const;
 const BLANKET = { base: '#F2A7B5', shade: '#D98597', fold: '#FBD3DA', dots: '#FFF6E0' } as const;
 /** Little dots printed on the blanket (rig px). */
 const BLANKET_DOTS = [

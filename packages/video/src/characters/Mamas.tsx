@@ -26,6 +26,11 @@ import { wudhuMotion } from './wudhu';
 import { BareLegs, WudhuTap } from './WudhuTap';
 import { FALLING_ASLEEP_FACE, drowsyEyelid } from './fallingAsleep';
 import { SleepyZs } from './SleepyZs';
+import { LyingOnRightSide } from './LyingOnRightSide';
+import { legBend, lyingOnSideArms } from './lyingOnSideMotion';
+
+/** Without a known start the child has already rolled onto the right side. */
+const ROLLED_ON_SIDE = Number.POSITIVE_INFINITY;
 
 /** Without a known start the child has already fallen asleep. */
 const ASLEEP = Number.POSITIVE_INFINITY;
@@ -268,6 +273,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
     case 'sleeping-in-bed':
     case 'falling-asleep':
       return childSleepArms(f);
+    case 'lying-on-right-side':
+      return lyingOnSideArms(f, r.actionFrames ?? ROLLED_ON_SIDE);
     case 'stacking-blocks':
       return stackingArms(r.actionFrames ?? TOWER_BUILT, f);
     case 'doing-wudhu': {
@@ -372,7 +379,11 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   // asleep the head lies still on the pillow
   const fallingAsleep = r.action === 'falling-asleep';
   const sleeping = r.action === 'sleeping-in-bed' || fallingAsleep;
-  if (sleeping) miring = 0;
+  // lying awake on the right side the head rests still on the pillow too, the legs drawn up a little
+  const lyingOnSide = r.action === 'lying-on-right-side';
+  const rolledFrames = r.actionFrames ?? ROLLED_ON_SIDE;
+  const legTilt = lyingOnSide ? legBend(rolledFrames) : 0;
+  if (sleeping || lyingOnSide) miring = 0;
   // at the tap the head bows over the water and the front shoulder dips towards the lifted foot
   const wudhu = r.action === 'doing-wudhu' ? wudhuMotion(r.actionFrames ?? f) : null;
   if (wudhu) {
@@ -450,7 +461,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {/* kaki & sandal */}
       {wudhu ? <BareLegs k={k} id={id} footLiftPx={wudhu.footLiftPx} /> : null}
       {sitting || wudhu ? null : [0, 1].map((i) => (
-        <g key={i} transform={`rotate(${(i ? -1 : 1) * langkah} ${103 + i * 34} 316)`}>
+        <g key={i} transform={`rotate(${(i ? -1 : 1) * langkah + legTilt} ${103 + i * 34} 316)`}>
           <rect x={90 + i * 34} y={312} width={26} height={60} rx={11} fill={`url(#celana-${id})`} />
           {/* sepatu putih */}
           <path d={`M${80 + i * 40} 388 Q${78 + i * 40} 368 ${100 + i * 40} 366 Q${122 + i * 40} 368 ${122 + i * 40} 388 Z`} fill={k.sandal} />
@@ -553,6 +564,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       ) : null}
     </g>
   );
+  if (lyingOnSide) return <LyingOnRightSide f={f} elapsed={rolledFrames}>{body}</LyingOnRightSide>;
   if (!sleeping) return body;
   return (
     <g>
