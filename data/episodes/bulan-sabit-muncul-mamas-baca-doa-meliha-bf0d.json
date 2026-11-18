@@ -1,8 +1,8 @@
 {
   "id": "bulan-sabit-muncul-mamas-baca-doa-meliha-bf0d",
   "created": "2026-11-18T01:43:36.224Z",
-  "modified": "2026-11-18T01:43:36.224Z",
-  "status": "idea",
+  "modified": "2026-11-18T06:54:39.628Z",
+  "status": "needs_video_approval",
   "idea": {
     "title": "Bulan Sabit Muncul! Mamas Baca Doa Melihat Hilal",
     "series": "doa-harian",
@@ -15,12 +15,429 @@
       "https://www.liputan6.com/islami/read/6245502/kalender-hijriah-1447-1448-h-jadwal-puasa-dan-hari-raya (awal Rajab 1448 H = 10 Des 2026)"
     ]
   },
-  "revisionCount": 0,
+  "revisionCount": 1,
   "log": [
     {
       "time": "2026-11-18T01:43:36.224Z",
       "by": "riset",
       "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-11-18T06:46:03.531Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-11-18T06:46:04.525Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-11-18T06:46:26.122Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-18T06:46:26.656Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-11-18T06:46:58.555Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-18T06:46:59.223Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-11-18T06:47:14.931Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-18T06:47:15.474Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-11-18T06:47:36.740Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-18T06:47:37.212Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-2"
+    },
+    {
+      "time": "2026-11-18T06:47:56.282Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-18T06:47:56.838Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-11-18T06:48:18.026Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-18T06:48:18.574Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-11-18T06:49:32.947Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-11-18T06:49:39.311Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-11-18T06:49:47.500Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-18T06:49:59.179Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-18T06:49:59.752Z",
+      "by": "sutradara",
+      "message": "Adegan 1 butuh aksi baru \"pointing-at-sky\" (Mamas mendongak dan mengangkat satu tangan tinggi, jarinya menunjuk ke langit arah bulan sabit, badan sedikit berjinjit karena senang.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-18T06:49:59.755Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-11-18T06:53:24.033Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-18T06:53:25.013Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 3 adegan dengan suara AI gratis (adegan 3 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-11-18T06:53:32.207Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/3)"
+    },
+    {
+      "time": "2026-11-18T06:53:38.815Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 3 diupload"
+    },
+    {
+      "time": "2026-11-18T06:53:39.066Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/3)"
+    },
+    {
+      "time": "2026-11-18T06:53:49.492Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (3/3)"
+    },
+    {
+      "time": "2026-11-18T06:53:49.493Z",
+      "by": "pengisi-suara",
+      "message": "3 adegan diisi suara AI · rekam sendiri adegan 3"
+    },
+    {
+      "time": "2026-11-18T06:53:53.893Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-11-18T06:53:54.734Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-18T06:54:39.628Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
     }
-  ]
+  ],
+  "statusNote": "Video siap ditonton & disetujui",
+  "script": {
+    "title": "Bulan Sabit Muncul! Mamas Baca Doa Melihat Hilal",
+    "summary": "Selepas maghrib, Mamas melihat bulan sabit kecil rendah di langit barat dari halaman rumah. Ibu bilang itu hilal, bulan baru ciptaan Allah. Lalu Ibu mengajak Mamas membaca doa melihat hilal (HR. At-Tirmidzi no. 3451). Pesannya: setiap melihat bulan baru, kita berdoa dulu kepada Allah. Bulan juga ciptaan Allah.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ibu, lihat! Ada bulan sabit kecil di langit!",
+        "visualDirection": "Halaman rumah (yard) tak lama setelah maghrib, langit senja jingga keunguan mulai gelap; Mamas menunjuk bulan sabit tipis yang rendah dekat cakrawala barat, Mochi duduk di sampingnya ikut mendongak sambil memiringkan kepala."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Itu hilal, Mas. Bulan baru ciptaan Allah. Yuk, kita berdoa!",
+        "visualDirection": "Halaman rumah (yard) senja yang mulai gelap, bulan sabit tipis rendah di atas cakrawala barat dan satu-dua bintang lembut muncul; Ibu berjongkok di samping Mamas sambil tersenyum mengajak berdoa."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Allahumma ahlilhu 'alaina bil yumni wal iman, was salamati wal islam, rabbi wa rabbukallah.",
+        "visualDirection": "Halaman rumah (yard) senja yang mulai gelap; Mamas dan Ibu menengadahkan kedua tangan berdoa dengan kepala sedikit menunduk, bulan sabit kecil tampak rendah di cakrawala barat, Mochi duduk diam dengan ekor melingkar."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, ya Allah, beri kami berkah dan iman. Beri kami selamat dan Islam. Tuhanku dan Tuhanmu, Allah. Lihat bulan baru? Berdoa, yuk!",
+        "visualDirection": "Halaman rumah (yard) senja yang mulai gelap; Ibu memeluk Mamas yang tersenyum, Mochi menguap lucu dan bersandar di kaki Mamas, bulan sabit bersinar lembut rendah di langit barat."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "doa",
+        "arabicText": "اللَّهُمَّ أَهْلِلْهُ عَلَيْنَا بِالْيُمْنِ وَالْإِيمَانِ، وَالسَّلَامَةِ وَالْإِسْلَامِ، رَبِّي وَرَبُّكَ اللَّهُ",
+        "latin": "Allahumma ahlilhu 'alaina bil yumni wal iman, was salamati wal islam, rabbi wa rabbukallah.",
+        "translation": "Ya Allah, terbitkanlah bulan ini kepada kami dengan membawa keberkahan dan iman, keselamatan dan Islam. Tuhanku dan Tuhanmu (wahai bulan) adalah Allah.",
+        "source": "HR. At-Tirmidzi no. 3451, dari Thalhah bin 'Ubaidillah radhiyallahu 'anhu; At-Tirmidzi menilainya hasan gharib."
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Syariat aman. Tidak ada gambar Nabi, sahabat, atau malaikat. Yang digambar hanya Mamas, Ibu, Mochi, dan bulan sabit.",
+      "Dalil: lafaz latin dan Arab sesuai dengan riwayat At-Tirmidzi no. 3451 dari Thalhah bin 'Ubaidillah. Sumbernya ditulis spesifik, lengkap dengan penilaian 'hasan gharib' dari At-Tirmidzi.",
+      "Bacaan Arab sudah terpisah dengan benar. Scene 3 hanya berisi doa (latin). Artinya ada di scene 4 dalam bahasa Indonesia. Tidak ada yang tercampur.",
+      "Format Shorts terpenuhi: 54 kata (batas 45–65), satu konsep, tanpa salam dan tanpa adegan pertanyaan. Itu wajar untuk Shorts.",
+      "Cocok untuk usia 1–3. Kalimatnya pendek, ajakannya diulang ('Yuk, kita berdoa!' dan 'Berdoa, yuk!'), dan tidak ada yang menakutkan.",
+      "Visual sesuai astronomi: hilal tampak rendah di langit barat sesaat setelah maghrib. Latar 'yard' termasuk latar yang diizinkan.",
+      "Saran opsional (scene 4): 'Tuhanku dan Tuhanmu, Allah' bisa membingungkan anak, karena tidak jelas siapa 'mu'. Bisa diganti 'Tuhanku dan Tuhanmu, wahai bulan, adalah Allah.' Tambahannya sekitar 3 kata, total tetap ≤ 65.",
+      "Saran opsional (judul): tanda seru di 'Bulan Sabit Muncul!' tidak menyesatkan, jadi masih aman. Kalau ingin lebih tenang, bisa ganti dengan 'Doa Melihat Bulan Baru bersama Mamas'."
+    ],
+    "humanCheck": [
+      "Dalil 1: HR. At-Tirmidzi no. 3451, dari Thalhah bin 'Ubaidillah radhiyallahu 'anhu. Tolong cek nomornya di kitab atau aplikasi hadits (misalnya Sunan At-Tirmidzi, Kitab Ad-Da'awat). Penomoran bisa berbeda antar-cetakan.",
+      "Teks Arab dalil 1: اللَّهُمَّ أَهْلِلْهُ عَلَيْنَا بِالْيُمْنِ وَالْإِيمَانِ، وَالسَّلَامَةِ وَالْإِسْلَامِ، رَبِّي وَرَبُّكَ اللَّهُ. Cocokkan harakat dan urutan katanya dengan sumber.",
+      "Latin dalil 1: 'Allahumma ahlilhu 'alaina bil yumni wal iman, was salamati wal islam, rabbi wa rabbukallah.' Pastikan pelafalannya benar saat dibaca suara AI di scene 3.",
+      "Derajat hadits: At-Tirmidzi menilainya hasan gharib. Sanadnya memuat perawi yang dinilai lemah (Sulaiman bin Sufyan). Al-Albani menshahihkannya karena ada riwayat penguat (Silsilah Ash-Shahihah no. 1816). Tolong pastikan Anda nyaman memakai hadits dengan status ini, sesuai aturan channel 'shahih/hasan saja'.",
+      "Terjemah di scene 4 diringkas untuk balita ('beri kami berkah dan iman. Beri kami selamat dan Islam'). Tolong pastikan ringkasan ini masih dianggap cukup setia pada makna aslinya: 'terbitkanlah bulan ini kepada kami dengan membawa keberkahan dan iman, keselamatan dan Islam'."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ibu, lihat! Ada bulan sabit kecil di langit!",
+      "background": "yard-evening",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "surprised",
+      "screenText": "Bulan sabit!",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "approaching"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "night-sky",
+          "at": "Ada bulan sabit kecil"
+        }
+      ],
+      "requestedAction": {
+        "name": "pointing-at-sky",
+        "character": "mamas",
+        "description": "Mamas mendongak dan mengangkat satu tangan tinggi, jarinya menunjuk ke langit arah bulan sabit, badan sedikit berjinjit karena senang."
+      },
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Itu hilal, Mas. Bulan baru ciptaan Allah. Yuk, kita berdoa!",
+      "background": "yard-evening",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Itu hilal"
+        },
+        {
+          "character": "mother",
+          "action": "approaching",
+          "at": "Yuk"
+        },
+        {
+          "character": "mochi",
+          "action": "circling"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "night-sky",
+          "at": "Bulan baru ciptaan Allah",
+          "until": "Yuk"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Itu hilal"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Yuk"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Allahumma ahlilhu 'alaina bil yumni wal iman, was salamati wal islam, rabbi wa rabbukallah.",
+      "background": "yard-evening",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "اللَّهُمَّ أَهْلِلْهُ عَلَيْنَا بِالْيُمْنِ وَالْإِيمَانِ، وَالسَّلَامَةِ وَالْإِسْلَامِ، رَبِّي وَرَبُّكَ اللَّهُ",
+        "latin": "Allahumma ahlilhu 'alaina bil yumni wal iman, was salamati wal islam, rabbi wa rabbukallah.",
+        "meaning": "Ya Allah, terbitkanlah bulan ini kepada kami dengan membawa keberkahan dan iman, keselamatan dan Islam. Tuhanku dan Tuhanmu (wahai bulan) adalah Allah. (HR. At-Tirmidzi no. 3451)"
+      },
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        },
+        {
+          "character": "mother",
+          "action": "praying"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya, ya Allah, beri kami berkah dan iman. Beri kami selamat dan Islam. Tuhanku dan Tuhanmu, Allah. Lihat bulan baru? Berdoa, yuk!",
+      "background": "yard-evening",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Lihat hilal, berdoa",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "circling"
+        },
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Lihat bulan baru"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "night-sky",
+          "at": "Tuhanku dan Tuhanmu",
+          "until": "Lihat bulan baru"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Doa Melihat Hilal untuk Anak | Mamas Lihat Bulan Sabit",
+    "description": "Doa melihat hilal (bulan sabit baru) untuk anak: Mamas dan Ibu berdoa selepas maghrib. Sumber: HR. At-Tirmidzi no. 3451 (hasan gharib).\n#Shorts #DoaHarian #CeritaIslamiAnak",
+    "tags": [
+      "doa melihat hilal",
+      "doa melihat bulan baru untuk anak",
+      "doa harian anak",
+      "cerita islami anak",
+      "shorts islami anak",
+      "hilal bulan sabit",
+      "belajar doa anak muslim",
+      "Mamas dan Ibu"
+    ],
+    "thumbnailText": "Doa Melihat Hilal"
+  },
+  "audioPerScene": [
+    "audio/bulan-sabit-muncul-mamas-baca-doa-meliha-bf0d-adegan-1-ai-mwlrm17y.wav",
+    "audio/bulan-sabit-muncul-mamas-baca-doa-meliha-bf0d-adegan-2-ai-mwlrm6ih.wav",
+    "audio/bulan-sabit-muncul-mamas-baca-doa-meliha-bf0d-adegan-3-mwlrm6bh.mp3",
+    "audio/bulan-sabit-muncul-mamas-baca-doa-meliha-bf0d-adegan-4-ai-mwlrmek2.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    false,
+    true
+  ],
+  "recordingMode": "per-scene",
+  "audioFile": "audio/bulan-sabit-muncul-mamas-baca-doa-meliha-bf0d-gabung.wav",
+  "render": {
+    "video": "bulan-sabit-muncul-mamas-baca-doa-meliha-bf0d.mp4",
+    "scenes": [
+      {
+        "start": 1.5,
+        "duration": 9.133333333333333
+      },
+      {
+        "start": 10.633333333333333,
+        "duration": 10.8
+      },
+      {
+        "start": 21.433333333333334,
+        "duration": 30.966666666666665
+      },
+      {
+        "start": 52.4,
+        "duration": 23.366666666666667
+      }
+    ],
+    "time": "2026-11-18T06:54:39.627Z"
+  }
 }
