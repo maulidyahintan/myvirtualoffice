@@ -123,6 +123,8 @@ oleh template animasi Remotion milik channel.
   `requestedAction` di adegan itu: `name` = id kebab-case bahasa Inggris (misal "tearing-paper"), `character`,
   dan `description` = gerakannya dalam bahasa Indonesia sejelas mungkin. Sementara itu pakai aksi terdekat yang
   ada (atau tanpa aksi). Pemilik channel lalu bisa menyuruh Pembuat Aksi membuatnya.
+- **Bacaan panjang di kartu doa** (misal Ayat Kursi): isi `prayer.arabicOnly: true` supaya kartu hanya
+  menampilkan tulisan Arab (latin dan artinya tidak muat dan membuat tulisannya terpotong).
 - **Lampu padam (`blackout`)**: ruangan menjadi gelap (tokoh tetap terlihat samar) dari frasa `at` (tanpa `at` =
   gelap sepanjang adegan). Senter menyalakan lingkaran cahaya hangat dari frasa `flashlightAt`, atau sejak awal
   dengan `flashlight: true`. Pakai di SEMUA adegan selama listrik padam supaya konsisten, bukan hanya di adegan

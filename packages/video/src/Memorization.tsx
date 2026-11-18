@@ -5,17 +5,12 @@ import { Backdrop, DARK_BACKGROUNDS, AmbienceLayer } from './backgrounds/Backdro
 import { stageStyle, transitionStyle, clampCamera } from './SceneView';
 import { CharacterFigure } from './characters/CharacterFigure';
 import { arabicFont, titleFont, textFont, warna } from './theme';
+import { arabicFontSize } from './arabicText';
 
 // Satu ayat dalam video hafalan. Ayat bisa dibaca berulang (ulang),
 // latar tetap sama selama pengulangan, hanya penanda bacaan yang berganti.
 
 /** Ukuran huruf Arab menyesuaikan panjang ayat supaya selalu muat. */
-function ukuranArab(text: string, vertikal: boolean): number {
-  const n = text.length;
-  const dasar = n < 40 ? 104 : n < 80 ? 88 : n < 140 ? 72 : n < 220 ? 60 : 50;
-  return vertikal ? Math.round(dasar * 0.82) : dasar;
-}
-
 /** Medali number ayat (gaya hiasan akhir ayat di mushaf). */
 const NomorAyat: React.FC<{ number: number; ukuran: number }> = ({ number, ukuran }) => (
   <svg width={ukuran} height={ukuran} viewBox="0 0 100 100">
@@ -135,7 +130,7 @@ export const VerseView: React.FC<{
             style={{
               fontFamily: arabicFont,
               fontWeight: 700,
-              fontSize: ukuranArab(verse.arabic, vertikal),
+              fontSize: arabicFontSize(verse.arabic, vertikal),
               lineHeight: 1.75,
               color: warna.teksGelap,
               textShadow: `0 0 ${18 * (1 - denyut)}px rgba(232,176,74,0.9)`,

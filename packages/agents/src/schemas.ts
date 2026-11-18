@@ -60,7 +60,10 @@ export const SceneSchema = z.object({
   characters: z.array(z.enum(CHARACTERS)).max(3),
   expression: z.enum(EXPRESSIONS),
   screenText: z.string().optional(),
-  prayer: z.object({ arabic: z.string(), latin: z.string(), meaning: z.string() }).optional(),
+  prayer: z
+    .object({ arabic: z.string(), latin: z.string(), meaning: z.string(), arabicOnly: z.boolean().optional() })
+    .optional()
+    .describe('arabicOnly: card shows only the Arabic, for a long recitation (e.g. Ayat Kursi)'),
   props: z.array(z.enum(SCENE_PROPS)).max(3).optional().describe('supporting props around characters'),
   actions: z
     .array(

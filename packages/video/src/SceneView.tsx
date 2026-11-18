@@ -11,6 +11,7 @@ import { isSadLike } from './characters/emotion';
 import { actionBeat, beatShots, moodBeat } from './camera/beatShots';
 import { IllustrationLayer } from './illustration/IllustrationLayer';
 import { CutawayLayer } from './camera/CutawayLayer';
+import { arabicFontSize } from './arabicText';
 import { BlackoutLayer } from './camera/BlackoutLayer';
 import { blackoutDarkness, lightPool } from './camera/blackout';
 import { cutawayWindows } from './camera/cutaways';
@@ -428,12 +429,19 @@ const TeksLayar: React.FC<{ text: string; gelap: boolean; besar?: boolean }> = (
   );
 };
 
+/** Arabic size on a prayer card that also shows latin and meaning (px). */
+const PRAYER_ARABIC_PX = 76;
+const PRAYER_ARABIC_VERTICAL_PX = 64;
+
 const KartuDoa: React.FC<{ prayer: NonNullable<AdeganData['prayer']>; title?: string }> = ({ prayer, title }) => {
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
   const vertikal = height > width;
   const masuk = spring({ frame, fps, config: { damping: 14, stiffness: 90 } });
   const melayang = Math.sin(frame / 30) * 6;
+  // alone on the card the Arabic sizes itself to its length; with latin and meaning it keeps the fixed size
+  const fixedArabicSize = vertikal ? PRAYER_ARABIC_VERTICAL_PX : PRAYER_ARABIC_PX;
+  const arabicSize = prayer.arabicOnly ? arabicFontSize(prayer.arabic, vertikal) : fixedArabicSize;
   return (
     <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'center' }}>
       {/* kilau lembut di sekitar kartu */}
@@ -469,11 +477,15 @@ const KartuDoa: React.FC<{ prayer: NonNullable<AdeganData['prayer']>; title?: st
         {title ? (
           <div style={{ fontFamily: titleFont, fontSize: 52, fontWeight: 700, color: '#2F6F5E', marginBottom: 20 }}>{title}</div>
         ) : null}
-        <div dir="rtl" style={{ fontFamily: arabicFont, fontSize: vertikal ? 64 : 76, lineHeight: 1.7, color: warna.teksGelap, fontWeight: 700 }}>
+        <div dir="rtl" style={{ fontFamily: arabicFont, fontSize: arabicSize, lineHeight: 1.7, color: warna.teksGelap, fontWeight: 700 }}>
           {prayer.arabic}
         </div>
-        <div style={{ fontFamily: textFont, fontStyle: 'italic', fontSize: 40, color: '#5A5470', marginTop: 18 }}>{prayer.latin}</div>
-        <div style={{ fontFamily: textFont, fontWeight: 700, fontSize: 40, color: '#2F6F5E', marginTop: 18 }}>“{prayer.meaning}”</div>
+        {prayer.arabicOnly ? null : (
+          <>
+            <div style={{ fontFamily: textFont, fontStyle: 'italic', fontSize: 40, color: '#5A5470', marginTop: 18 }}>{prayer.latin}</div>
+            <div style={{ fontFamily: textFont, fontWeight: 700, fontSize: 40, color: '#2F6F5E', marginTop: 18 }}>“{prayer.meaning}”</div>
+          </>
+        )}
       </div>
     </AbsoluteFill>
   );
