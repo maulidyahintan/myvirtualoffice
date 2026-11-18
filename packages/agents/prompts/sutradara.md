@@ -94,6 +94,10 @@ oleh template animasi Remotion milik channel.
 - Mamas saja: `falling-asleep` (berbaring miring ke kanan di kasur, mata pelan-pelan terpejam, napas naik-turun
   pelan, lalu tertidur pulas dengan senyum kecil dan huruf "z" kecil melayang; di bedroom-night/bedroom-storm
   otomatis di atas kasur; cocok saat Mamas mulai mengantuk lalu terlelap, misal sesudah berdoa sebelum tidur).
+- Mamas saja: `shaking-pillow` (memegang bantal dengan kedua tangan, mengangkatnya pelan lalu mengibaskannya sekali
+  di atas kasur, beberapa bulu halus melayang, lalu bantal dipegang tenang; bantalnya ikut tergambar; paling cocok
+  di bedroom-night, pakai `at` supaya kibasannya pas; cocok saat merapikan tempat tidur sebelum tidur, mengikuti
+  sunnah mengibaskan kasur sebelum berbaring).
 - **Aksi belum ada?** Kalau narasi menceritakan gerakan yang tidak ada di daftar aksi (misal Mamas merobek
   kertas, melempar bola ke atas, mengayuh sepeda), JANGAN diam-diam memakai aksi yang tidak cocok. Isi
   `requestedAction` di adegan itu: `name` = id kebab-case bahasa Inggris (misal "tearing-paper"), `character`,

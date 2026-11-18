@@ -26,6 +26,8 @@ import { wudhuMotion } from './wudhu';
 import { BareLegs, WudhuTap } from './WudhuTap';
 import { FALLING_ASLEEP_FACE, drowsyEyelid } from './fallingAsleep';
 import { SleepyZs } from './SleepyZs';
+import { pillowArms } from './pillowShake';
+import { ShakenPillow } from './ShakenPillow';
 
 /** Without a known start the child has already fallen asleep. */
 const ASLEEP = Number.POSITIVE_INFINITY;
@@ -268,6 +270,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
     case 'sleeping-in-bed':
     case 'falling-asleep':
       return childSleepArms(f);
+    case 'shaking-pillow':
+      return pillowArms(r.actionFrames ?? f);
     case 'stacking-blocks':
       return stackingArms(r.actionFrames ?? TOWER_BUILT, f);
     case 'doing-wudhu': {
@@ -381,7 +385,9 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   }
   const frontShoulderLift = (scratching ? SCRATCH_SHOULDER_LIFT_PX : 0) - (wudhu?.shoulderDropPx ?? 0);
   // washing the face and mouth, the back hand comes in front of the head
-  const backArmInFront = Boolean(r.carriedCat || wudhu);
+  // shaking a pillow, both hands hold its corners in front of it
+  const shakingPillow = r.action === 'shaking-pillow';
+  const backArmInFront = Boolean(r.carriedCat || wudhu || shakingPillow);
   const backArmBehindBody = expression === 'thinking' && !backArmInFront;
   const asleepFrames = r.actionFrames ?? ASLEEP;
   let eyesShut = licked || sleeping ? 1 : r.tutup;
@@ -533,6 +539,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {stacking ? <BlockPlay k={k} elapsed={r.actionFrames ?? TOWER_BUILT} /> : null}
       {r.carriedCat ? <CarriedMochi f={f} licking={licked} /> : null}
       {wudhu ? <WudhuTap f={f} /> : null}
+      {shakingPillow ? <ShakenPillow elapsed={r.actionFrames ?? f} /> : null}
       {backArmInFront ? tangan(false) : null}
       {tangan(true)}
 
