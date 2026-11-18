@@ -104,6 +104,8 @@ export const SCENE_PROPS = [
  * backrest, swaying gently).
  * Mamas only: doing-wudhu (does wudhu at a small tap, slowly and in order: washes the hands, rinses the mouth,
  * washes the face with both palms, then lifts and washes the feet; the tap and its water are drawn with him).
+ * Mamas and Mother: shaking-blanket (stands holding the top edge of a blanket with both hands and flaps it up and
+ * down; after a strong flap the blanket floats softly up, then slowly falls; e.g. beside the bed).
  */
 export const ACTIONS = [
   'holding',
@@ -135,6 +137,7 @@ export const ACTIONS = [
   'hiding-behind-sofa',
   'doing-wudhu',
   'drying-face-with-towel',
+  'shaking-blanket',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;
