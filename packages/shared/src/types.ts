@@ -148,6 +148,11 @@ export interface Scene {
    * dawn while a story about the Prophet ﷺ is told), from the words `at` until the words `until`.
    */
   cutaways?: { background: Background; at: string; until?: string }[];
+  /**
+   * A power cut: the room is dark from the words `at` (the whole scene without it), and a flashlight lights a
+   * warm pool from the words `flashlightAt` on, or from the start with `flashlight`.
+   */
+  blackout?: { at?: string; flashlight?: boolean; flashlightAt?: string };
   /** Owner's corrections to when each subtitle line appears (seconds, + = later), per line. */
   subtitleShifts?: (number | null)[];
   /**

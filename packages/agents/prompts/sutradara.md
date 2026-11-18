@@ -123,6 +123,10 @@ oleh template animasi Remotion milik channel.
   `requestedAction` di adegan itu: `name` = id kebab-case bahasa Inggris (misal "tearing-paper"), `character`,
   dan `description` = gerakannya dalam bahasa Indonesia sejelas mungkin. Sementara itu pakai aksi terdekat yang
   ada (atau tanpa aksi). Pemilik channel lalu bisa menyuruh Pembuat Aksi membuatnya.
+- **Lampu padam (`blackout`)**: ruangan menjadi gelap (tokoh tetap terlihat samar) dari frasa `at` (tanpa `at` =
+  gelap sepanjang adegan). Senter menyalakan lingkaran cahaya hangat dari frasa `flashlightAt`, atau sejak awal
+  dengan `flashlight: true`. Pakai di SEMUA adegan selama listrik padam supaya konsisten, bukan hanya di adegan
+  saat lampu padam.
 - **Sisipan latar (`cutaways`)**: tampilkan tempat lain sebentar, penuh layar tanpa tokoh, dari frasa `at`
   sampai frasa `until` (keduanya persis dari narasi), lalu kembali ke tokoh. Pakai untuk kisah Nabi/sahabat:
   adegan utamanya Ibu bercerita kepada Mamas (tokoh tampil mendengarkan), diselingi tempat & simbol yang

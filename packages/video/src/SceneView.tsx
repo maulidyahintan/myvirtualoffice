@@ -11,6 +11,8 @@ import { isSadLike } from './characters/emotion';
 import { actionBeat, beatShots, moodBeat } from './camera/beatShots';
 import { IllustrationLayer } from './illustration/IllustrationLayer';
 import { CutawayLayer } from './camera/CutawayLayer';
+import { BlackoutLayer } from './camera/BlackoutLayer';
+import { blackoutDarkness, lightPool } from './camera/blackout';
 import { cutawayWindows } from './camera/cutaways';
 import { MOTHER_KNEEL_DROP } from './characters/Mother';
 import { MOTHER_RIG_HEIGHT, TOWEL_CHILD_OFFSET_RIG } from './characters/towelMotion';
@@ -41,6 +43,14 @@ const APPROACH_GAP_X = 170;
 const BLANKET_APPROACH_GAP_X = 300;
 /** Frames into the scene before Mochi starts walking. */
 const APPROACH_DELAY_FRAMES = 12;
+/** Where a flashlight shines from in a power cut: in Mother's hand, else on the table of the room. */
+const FLASHLIGHT_FROM_MOTHER = { x: 70, y: 150 };
+const FLASHLIGHT_SPOT: Partial<Record<AdeganData['background'], { x: number; y: number }>> = {
+  'bedroom-night': { x: 1050, y: 660 },
+  'bedroom-storm': { x: 1050, y: 660 },
+  'living-room': { x: 1450, y: 620 },
+};
+const DEFAULT_FLASHLIGHT_SPOT = { x: 1400, y: 620 };
 /** A cutaway without an end shows its place this long (seconds). */
 const DEFAULT_CUTAWAY_SECONDS = 4;
 /** Actions done sitting or lying down: such a character does not walk into the scene. */
@@ -800,6 +810,18 @@ export const SceneView: React.FC<{
     fokus: sekarang.focus ? titikFokus(sekarang.focus) : undefined,
   });
   const kam = lensa.kam;
+  // a power cut: the room goes dark at its words, and a flashlight lights a warm pool near Mother (or the table)
+  const blackoutStart = data.blackout ? (data.blackout.at ? (phraseFrame(data.narration, data.blackout.at, transisi, speechFrames) ?? 0) : 0) : undefined;
+  const darkness = blackoutStart === undefined || isDoa ? 0 : blackoutDarkness(frame, blackoutStart);
+  const lightStart = data.blackout?.flashlightAt
+    ? phraseFrame(data.narration, data.blackout.flashlightAt, transisi, speechFrames)
+    : data.blackout?.flashlight
+      ? 0
+      : undefined;
+  const iSenter = urut.indexOf('mother');
+  const lightStage =
+    iSenter >= 0 ? { x: wajah[iSenter].x + FLASHLIGHT_FROM_MOTHER.x, y: wajah[iSenter].y + FLASHLIGHT_FROM_MOTHER.y } : (FLASHLIGHT_SPOT[data.background] ?? DEFAULT_FLASHLIGHT_SPOT);
+  const lightScreen = { x: fw / 2 + (lightStage.x - kam.x) * kam.z, y: fh / 2 + (lightStage.y - kam.y) * kam.z };
   // hentakan kecil saat pindah shot (cut), supaya potongan terasa hidup tapi tidak mengagetkan
   const hentak = iShot > 0 ? 1 + 0.025 * Math.max(0, 1 - (frame - sekarang.mulai) / 8) : 1;
 
@@ -1043,6 +1065,9 @@ export const SceneView: React.FC<{
           style={{ backgroundColor: '#DDE5FF', opacity: lightningAt(frame, lightningCues.length ? lightningCues : undefined).strength * LIGHTNING_OVERLAY_OPACITY, pointerEvents: 'none' }}
         />
       ) : null}
+
+      {/* a power cut darkens the room; a flashlight lights a warm pool */}
+      {darkness > 0 ? <BlackoutLayer darkness={darkness} pool={lightPool(frame, lightStart)} light={lightScreen} zoom={kam.z} /> : null}
 
       {/* another place shown for a while (night sky, desert, dawn), without the characters */}
       {cutaways.length && !isDoa ? <CutawayLayer windows={cutaways} /> : null}

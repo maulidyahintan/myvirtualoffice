@@ -75,6 +75,10 @@ export const SceneSchema = z.object({
     .optional()
     .describe('what characters are doing in this scene; several per character when things happen in order'),
   lightningAt: z.array(z.string()).max(4).optional().describe('words of the narration where lightning flashes (storm backgrounds)'),
+  blackout: z
+    .object({ at: z.string().optional(), flashlight: z.boolean().optional(), flashlightAt: z.string().optional() })
+    .optional()
+    .describe('power cut: dark from words `at` (whole scene without it); a flashlight lights a warm pool from `flashlightAt` or from the start'),
   cutaways: z
     .array(z.object({ background: z.enum(BACKGROUNDS), at: z.string(), until: z.string().optional() }))
     .max(4)
