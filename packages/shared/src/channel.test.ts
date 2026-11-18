@@ -19,7 +19,7 @@ describe('canPerform', () => {
   });
 
   it('lets Mamas and Mother do every action that is not cat-only', () => {
-    const humanActions = ACTIONS.filter((action) => !MOCHI_ONLY_ACTIONS.includes(action) && !CHILD_ONLY_ACTIONS.includes(action) && action !== 'hugging' && action !== 'scratching-head' && action !== 'sleeping-in-bed' && action !== 'stacking-blocks' && action !== 'turning-on-flashlight' && action !== 'doing-wudhu' && action !== 'drying-face-with-towel' && action !== 'falling-asleep' && action !== 'kicking-ball' && action !== 'lying-on-right-side' && action !== 'praying-hastily');
+    const humanActions = ACTIONS.filter((action) => !MOCHI_ONLY_ACTIONS.includes(action) && !CHILD_ONLY_ACTIONS.includes(action) && action !== 'hugging' && action !== 'scratching-head' && action !== 'sleeping-in-bed' && action !== 'stacking-blocks' && action !== 'turning-on-flashlight' && action !== 'doing-wudhu' && action !== 'drying-face-with-towel' && action !== 'falling-asleep' && action !== 'kicking-ball' && action !== 'lying-on-right-side' && action !== 'praying-hastily' && action !== 'rolling-in-bed');
     for (const action of humanActions) {
       expect(canPerform('mamas', action)).toBe(true);
       expect(canPerform('mother', action)).toBe(true);
@@ -86,6 +86,11 @@ describe('canPerform', () => {
   it('lets only Mamas lie on his right side in bed', () => {
     expect(canPerform('mamas', 'lying-on-right-side')).toBe(true);
     for (const character of ['friend', 'mother', 'mochi'] as const) expect(canPerform(character, 'lying-on-right-side')).toBe(false);
+  });
+
+  it('lets only Mamas roll restlessly in bed', () => {
+    expect(canPerform('mamas', 'rolling-in-bed')).toBe(true);
+    for (const character of ['friend', 'mother', 'mochi'] as const) expect(canPerform(character, 'rolling-in-bed')).toBe(false);
   });
 
   it('gives the collapsing block tower to the children only', () => {

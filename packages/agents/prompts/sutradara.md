@@ -90,6 +90,9 @@ oleh template animasi Remotion milik channel.
 - Mamas saja: `sleeping-in-bed` (tidur berbaring miring ke kanan di kasur, berselimut sampai dada, mata terpejam,
   napas naik-turun pelan; di bedroom-night/bedroom-storm otomatis di atas kasur; pakai expression "calm"; cocok
   saat Mamas sudah tidur setelah berdoa, atau Ibu menemani Mamas yang terlelap).
+- Mamas saja: `rolling-in-bed` (berbaring di kasur berselimut lalu berguling pelan ke kiri, ke kanan, lalu
+  tengkurap dengan gelisah; di bedroom-night/bedroom-storm otomatis di atas kasur; cocok saat Mamas belum bisa
+  tidur, misal gelisah karena petir atau memikirkan sesuatu).
 - Mamas saja: `doing-wudhu` (berwudhu di keran kecil yang ikut tergambar, pelan dan tertib: membasuh tangan,
   berkumur, membasuh wajah dengan kedua telapak, lalu mengangkat dan membasuh kaki; tiap tahap ±3 detik, lalu
   berulang). Paling cocok di ablution (atau mosque), pakai expression "calm"/"happy"; untuk belajar wudhu atau
