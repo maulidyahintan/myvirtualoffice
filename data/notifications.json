@@ -1,0 +1,65 @@
+[
+  {
+    "id": "ee4dc840-f0c5-4575-bb8f-5809c40efb53",
+    "time": "2026-11-17T10:51:19.336Z",
+    "kind": "error",
+    "title": "Gagal membuat aksi baru \"shaking-pillow\"",
+    "message": "Hasil pembuat aksi tidak sesuai format: [\n  {\n    \"expected\": \"object\",\n    \"code\": \"invalid_type\",\n    \"path\": [],\n    \"message\": \"Invalid input: expected object, received undefined\"\n  }\n]",
+    "link": "/action-requests",
+    "read": false
+  },
+  {
+    "id": "6dc30071-4e65-4edb-a539-fcae687002f8",
+    "time": "2026-11-17T10:51:16.414Z",
+    "kind": "error",
+    "title": "Gagal membuat aksi baru \"shaking-blanket\"",
+    "message": "Hasil pembuat aksi tidak sesuai format: [\n  {\n    \"expected\": \"object\",\n    \"code\": \"invalid_type\",\n    \"path\": [],\n    \"message\": \"Invalid input: expected object, received undefined\"\n  }\n]",
+    "link": "/action-requests",
+    "read": false
+  },
+  {
+    "id": "56eb53c4-a9f6-42a9-87f0-8f5e4161c9be",
+    "time": "2026-11-17T10:51:13.800Z",
+    "kind": "error",
+    "title": "Gagal membuat aksi baru \"rolling-in-bed\"",
+    "message": "Hasil pembuat aksi tidak sesuai format: [\n  {\n    \"expected\": \"object\",\n    \"code\": \"invalid_type\",\n    \"path\": [],\n    \"message\": \"Invalid input: expected object, received undefined\"\n  }\n]",
+    "link": "/action-requests",
+    "read": false
+  },
+  {
+    "id": "b343d318-3f46-4d4c-9dc2-3de5704fab4b",
+    "time": "2026-11-17T10:51:11.014Z",
+    "kind": "error",
+    "title": "Gagal membuat aksi baru \"praying-hastily\"",
+    "message": "Hasil pembuat aksi tidak sesuai format: [\n  {\n    \"expected\": \"object\",\n    \"code\": \"invalid_type\",\n    \"path\": [],\n    \"message\": \"Invalid input: expected object, received undefined\"\n  }\n]",
+    "link": "/action-requests",
+    "read": false
+  },
+  {
+    "id": "f420d656-5c81-49db-ac15-8d3ae2b492b8",
+    "time": "2026-11-17T10:51:08.533Z",
+    "kind": "error",
+    "title": "Gagal membuat aksi baru \"lying-on-right-side\"",
+    "message": "Hasil pembuat aksi tidak sesuai format: [\n  {\n    \"expected\": \"object\",\n    \"code\": \"invalid_type\",\n    \"path\": [],\n    \"message\": \"Invalid input: expected object, received undefined\"\n  }\n]",
+    "link": "/action-requests",
+    "read": false
+  },
+  {
+    "id": "d1786811-9dea-44cd-9266-a233fdaa78db",
+    "time": "2026-11-17T10:51:00.759Z",
+    "kind": "error",
+    "title": "Gagal membuat aksi baru \"kicking-ball\"",
+    "message": "Hasil pembuat aksi tidak sesuai format: [\n  {\n    \"expected\": \"object\",\n    \"code\": \"invalid_type\",\n    \"path\": [],\n    \"message\": \"Invalid input: expected object, received undefined\"\n  }\n]",
+    "link": "/action-requests",
+    "read": false
+  },
+  {
+    "id": "211294e6-4045-47db-af3a-d9eea9fa94b0",
+    "time": "2026-11-17T10:50:57.815Z",
+    "kind": "error",
+    "title": "Gagal membuat aksi baru \"hiding-behind-pillow\"",
+    "message": "Hasil pembuat aksi tidak sesuai format: [\n  {\n    \"expected\": \"object\",\n    \"code\": \"invalid_type\",\n    \"path\": [],\n    \"message\": \"Invalid input: expected object, received undefined\"\n  }\n]",
+    "link": "/action-requests",
+    "read": false
+  }
+]
