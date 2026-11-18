@@ -23,6 +23,7 @@ import { Face } from './Face';
 import { SleepingInBed } from './SleepingInBed';
 import { childSleepArms } from './sleepMotion';
 import { wudhuMotion } from './wudhu';
+import { hastyBodyTransform, hastyPrayerMotion } from './hastyPrayer';
 import { BareLegs, WudhuTap } from './WudhuTap';
 import { FALLING_ASLEEP_FACE, drowsyEyelid } from './fallingAsleep';
 import { SleepyZs } from './SleepyZs';
@@ -274,6 +275,10 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       const { kiri, kanan } = wudhuMotion(r.actionFrames ?? f);
       return { kiri, kanan };
     }
+    case 'praying-hastily': {
+      const { kiri, kanan } = hastyPrayerMotion(r.actionFrames ?? f);
+      return { kiri, kanan };
+    }
     case 'hugging-knees':
     case 'hiding-under-blanket': {
       // both forearms wrapped around the knees in front of the chest
@@ -358,7 +363,17 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   const blocksCollapsing = r.action === 'blocks-collapsing';
   // looking down: sad, reading, hugging the knees; a little down at the treat or the blocks
   const lookingDown = (isSadLike(expression) && !underBlanket) || r.action === 'reading-quran' || huggingKnees;
-  const gazeDown = lookingDown ? 1 : Number(craving || stacking) * 0.7;
+  // praying in a hurry: the body crouches for rukuk and sujud, the head now and then turns outside
+  const hasty = r.action === 'praying-hastily' ? hastyPrayerMotion(r.actionFrames ?? f) : null;
+  if (hasty) {
+    miring += hasty.headTiltDeg;
+    turun += hasty.headDuckPx;
+  }
+  const gazeDown = hasty?.gazeDown ?? (lookingDown ? 1 : Number(craving || stacking) * 0.7);
+  let gazeX = craving || blocksCollapsing || stacking ? 1 : r.lihatX;
+  if (hasty) gazeX = hasty.gazeX;
+  let bodyTransform = sitting ? 'translate(0 64)' : undefined;
+  if (hasty) bodyTransform = hastyBodyTransform(hasty.bodyScaleY);
   const licked = r.carriedCat === 'licking';
   // sitting with the head resting low over the knees; leaning away, giggling, while Mochi licks the cheek
   if (huggingKnees) turun += 8;
@@ -411,7 +426,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   );
 
   const body = (
-    <g transform={sitting ? 'translate(0 64)' : undefined}>
+    <g transform={bodyTransform}>
       <defs>
         <pattern id={`motif-${id}`} width={10} height={10} patternUnits="userSpaceOnUse">
           <rect width={10} height={10} fill={k.panel} />
@@ -520,7 +535,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
             tutup={eyesShut}
             mulut={r.mulut}
             bicara={bicara}
-            lihatX={craving || blocksCollapsing || stacking ? 1 : r.lihatX}
+            lihatX={gazeX}
             lihatY={gazeDown}
             starEyes={craving}
             lickLips={craving && !bicara ? lipLick(f) : 0}
