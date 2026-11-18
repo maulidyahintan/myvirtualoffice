@@ -17,3 +17,6 @@ data/suara-ai.json
 packages/video/public/ilustrasi/*
 !packages/video/public/ilustrasi/.gitkeep
 data/ilustrasi-ai.json
+
+# macOS folder metadata
+.DS_Store
