@@ -1,7 +1,7 @@
 {
   "id": "mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184",
   "created": "2026-11-16T10:18:01.203Z",
-  "modified": "2026-11-17T09:48:31.395Z",
+  "modified": "2026-11-18T01:50:14.658Z",
   "status": "needs_audio",
   "idea": {
     "title": "Mamas Belum Ngantuk: 4 Kebiasaan Tidur Rasulullah ﷺ bersama Ibu",
@@ -128,6 +128,256 @@
       "time": "2026-11-17T09:48:31.395Z",
       "by": "orchestrator",
       "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-11-17T16:58:17.958Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"doing-wudhu\" sudah tersedia untuk adegan 5; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-17T18:16:17.648Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"drying-face-with-towel\" sudah tersedia untuk adegan 7; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-17T21:54:41.787Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"falling-asleep\" sudah tersedia untuk adegan 16; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-18T01:44:57.247Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"hiding-behind-pillow\" sudah tersedia untuk adegan 3; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-18T01:45:46.955Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"lying-on-right-side\" sudah tersedia untuk adegan 11; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-18T01:45:46.955Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"lying-on-right-side\" sudah tersedia untuk adegan 13; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-18T01:47:35.141Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"rolling-in-bed\" sudah tersedia untuk adegan 2; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-18T01:47:43.705Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"shaking-blanket\" sudah tersedia untuk adegan 8; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-18T01:47:43.705Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"shaking-blanket\" sudah tersedia untuk adegan 9; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-18T01:48:20.453Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"shaking-pillow\" sudah tersedia untuk adegan 10; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-18T01:48:37.602Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 5: Pakai aksi baru \"doing-wudhu\" di adegan ini: Mamas berwudhu di keran: membasuh t"
+    },
+    {
+      "time": "2026-11-18T01:48:43.204Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-18T01:48:43.812Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 5"
+    },
+    {
+      "time": "2026-11-18T01:48:43.813Z",
+      "by": "video-creator",
+      "message": "Adegan 5 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-18T01:48:44.578Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 7: Pakai aksi baru \"drying-face-with-towel\" di adegan ini: Ibu berlutut setinggi Ma"
+    },
+    {
+      "time": "2026-11-18T01:48:49.168Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-18T01:48:50.207Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 7"
+    },
+    {
+      "time": "2026-11-18T01:48:50.208Z",
+      "by": "video-creator",
+      "message": "Adegan 7 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-18T01:48:50.905Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 16: Pakai aksi baru \"falling-asleep\" di adegan ini: Mamas berbaring miring ke kanan,"
+    },
+    {
+      "time": "2026-11-18T01:48:57.479Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-18T01:48:58.037Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 16"
+    },
+    {
+      "time": "2026-11-18T01:48:58.038Z",
+      "by": "video-creator",
+      "message": "Adegan 16 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-18T01:48:58.722Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 3: Pakai aksi baru \"hiding-behind-pillow\" di adegan ini: Mochi yang kaget menyelina"
+    },
+    {
+      "time": "2026-11-18T01:49:05.851Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-18T01:49:06.403Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 3"
+    },
+    {
+      "time": "2026-11-18T01:49:06.405Z",
+      "by": "video-creator",
+      "message": "Adegan 3 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-18T01:49:18.774Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 11: Pakai aksi baru \"lying-on-right-side\" di adegan ini: Mamas berbaring di kasur mi"
+    },
+    {
+      "time": "2026-11-18T01:49:27.923Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-18T01:49:28.476Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 11"
+    },
+    {
+      "time": "2026-11-18T01:49:28.477Z",
+      "by": "video-creator",
+      "message": "Adegan 11 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-18T01:49:29.161Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 13: Pakai aksi baru \"lying-on-right-side\" di adegan ini: Mamas berbaring di kasur mi"
+    },
+    {
+      "time": "2026-11-18T01:49:33.752Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-18T01:49:34.667Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 13"
+    },
+    {
+      "time": "2026-11-18T01:49:34.668Z",
+      "by": "video-creator",
+      "message": "Adegan 13 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-18T01:49:43.710Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 2: Pakai aksi baru \"rolling-in-bed\" di adegan ini: Mamas berbaring di kasur lalu be"
+    },
+    {
+      "time": "2026-11-18T01:49:50.109Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-18T01:49:50.668Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 2"
+    },
+    {
+      "time": "2026-11-18T01:49:50.669Z",
+      "by": "video-creator",
+      "message": "Adegan 2 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-18T01:49:51.343Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 8: Pakai aksi baru \"shaking-blanket\" di adegan ini: Mamas berdiri di samping kasur "
+    },
+    {
+      "time": "2026-11-18T01:49:58.400Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-18T01:49:58.957Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 8"
+    },
+    {
+      "time": "2026-11-18T01:49:58.958Z",
+      "by": "video-creator",
+      "message": "Adegan 8 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-18T01:49:59.634Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 9: Pakai aksi baru \"shaking-blanket\" di adegan ini: Mamas berdiri di samping kasur "
+    },
+    {
+      "time": "2026-11-18T01:50:06.594Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-18T01:50:07.152Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 9"
+    },
+    {
+      "time": "2026-11-18T01:50:07.153Z",
+      "by": "video-creator",
+      "message": "Adegan 9 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-18T01:50:07.840Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 10: Pakai aksi baru \"shaking-pillow\" di adegan ini: Mamas memegang bantal dengan ked"
+    },
+    {
+      "time": "2026-11-18T01:50:14.105Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-18T01:50:14.657Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 10"
+    },
+    {
+      "time": "2026-11-18T01:50:14.658Z",
+      "by": "video-creator",
+      "message": "Adegan 10 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
     }
   ],
   "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
@@ -327,22 +577,19 @@
       "actions": [
         {
           "character": "mamas",
-          "action": "hugging-knees"
+          "action": "rolling-in-bed",
+          "at": "guling ke kiri"
         },
         {
           "character": "mother",
-          "action": "approaching"
+          "action": "approaching",
+          "at": "Mamas masih ingat"
         },
         {
           "character": "mochi",
           "action": "sleeping"
         }
       ],
-      "requestedAction": {
-        "name": "rolling-in-bed",
-        "character": "mamas",
-        "description": "Mamas berbaring di kasur lalu berguling pelan ke kiri, ke kanan, lalu tengkurap dengan gelisah; gerakan lembut, tidak heboh."
-      },
       "moods": [
         {
           "character": "mother",
@@ -392,13 +639,13 @@
           "character": "mochi",
           "action": "startled",
           "at": "Mochi kaget"
+        },
+        {
+          "character": "mochi",
+          "action": "hiding-behind-pillow",
+          "at": "bersembunyi di balik bantal"
         }
       ],
-      "requestedAction": {
-        "name": "hiding-behind-pillow",
-        "character": "mochi",
-        "description": "Mochi yang kaget menyelinap pelan ke balik bantal di kasur, hanya ekornya yang menyembul dan bergoyang pelan."
-      },
       "moods": [
         {
           "character": "mamas",
@@ -470,13 +717,25 @@
           "character": "mother",
           "action": "approaching",
           "at": "Ibu menggandeng"
+        },
+        {
+          "character": "mamas",
+          "action": "doing-wudhu",
+          "at": "Mamas membasuh"
         }
       ],
-      "requestedAction": {
-        "name": "doing-wudhu",
-        "character": "mamas",
-        "description": "Mamas berwudhu di keran: membasuh tangan, berkumur, membasuh wajah dengan kedua telapak tangan, lalu membasuh kaki; gerakan pelan dan tertib."
-      }
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Ibu menggandeng"
+        },
+        {
+          "character": "mamas",
+          "expression": "calm",
+          "at": "Mamas membasuh"
+        }
+      ]
     },
     {
       "type": "story",
@@ -521,11 +780,12 @@
       ],
       "expression": "calm",
       "screenText": "Tidur dalam keadaan suci",
-      "requestedAction": {
-        "name": "drying-face-with-towel",
-        "character": "mother",
-        "description": "Ibu berlutut setinggi Mamas dan mengeringkan wajah Mamas dengan handuk kecil, menepuk-nepuk lembut."
-      },
+      "actions": [
+        {
+          "character": "mother",
+          "action": "drying-face-with-towel"
+        }
+      ],
       "moods": [
         {
           "character": "mamas",
@@ -550,6 +810,11 @@
       ],
       "actions": [
         {
+          "character": "mamas",
+          "action": "shaking-blanket",
+          "at": "Ia mengibas"
+        },
+        {
           "character": "mochi",
           "action": "sleeping"
         },
@@ -564,11 +829,6 @@
           "at": "Meong"
         }
       ],
-      "requestedAction": {
-        "name": "shaking-blanket",
-        "character": "mamas",
-        "description": "Mamas berdiri di samping kasur memegang ujung selimut dengan kedua tangan lalu mengibaskannya naik-turun; kalau kuat, selimut melayang pelan lalu jatuh."
-      },
       "moods": [
         {
           "character": "mamas",
@@ -603,23 +863,33 @@
       ],
       "actions": [
         {
+          "character": "mamas",
+          "action": "shaking-blanket",
+          "at": "Pegang ujungnya"
+        },
+        {
           "character": "mochi",
           "action": "circling"
         }
       ],
-      "requestedAction": {
-        "name": "shaking-blanket",
-        "character": "mother",
-        "description": "Ibu memegang ujung seprai/selimut dengan kedua tangan lalu mengibaskannya pelan dan lembut di atas kasur sebagai contoh."
-      },
       "moods": [
         {
           "character": "mamas",
           "expression": "thinking"
         },
         {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "kibaskan dengan lembut"
+        },
+        {
           "character": "mochi",
           "expression": "sad"
+        },
+        {
+          "character": "mochi",
+          "expression": "calm",
+          "at": "Rasulullah mengajarkan"
         }
       ]
     },
@@ -643,13 +913,13 @@
           "action": "playing",
           "heldItem": "ball",
           "at": "bola kecil"
+        },
+        {
+          "character": "mamas",
+          "action": "shaking-pillow",
+          "at": "Mamas lalu mengibas bantalnya"
         }
       ],
-      "requestedAction": {
-        "name": "shaking-pillow",
-        "character": "mamas",
-        "description": "Mamas memegang bantal dengan kedua tangan dan mengibaskannya pelan-pelan sekali di atas kasur."
-      },
       "moods": [
         {
           "character": "mamas",
@@ -658,6 +928,16 @@
         },
         {
           "character": "mamas",
+          "expression": "happy",
+          "at": "Untung"
+        },
+        {
+          "character": "mamas",
+          "expression": "calm",
+          "at": "pelan-pelan sekali"
+        },
+        {
+          "character": "mother",
           "expression": "happy",
           "at": "Untung"
         }
@@ -680,6 +960,11 @@
       ],
       "actions": [
         {
+          "character": "mamas",
+          "action": "lying-on-right-side",
+          "at": "tengkurap lagi"
+        },
+        {
           "character": "mother",
           "action": "approaching",
           "at": "Ibu tersenyum"
@@ -694,16 +979,16 @@
           "at": "meringkuk"
         }
       ],
-      "requestedAction": {
-        "name": "lying-on-right-side",
-        "character": "mamas",
-        "description": "Mamas berbaring di kasur miring ke sisi kanan tubuh, tangan kanan di bawah pipi, kepala di bantal, kaki sedikit ditekuk; bisa diawali tengkurap lalu berputar pelan ke kanan."
-      },
       "moods": [
         {
           "character": "mamas",
           "expression": "happy",
           "at": "melompat"
+        },
+        {
+          "character": "mamas",
+          "expression": "calm",
+          "at": "Begitulah"
         },
         {
           "character": "mother",
@@ -763,15 +1048,14 @@
       ],
       "actions": [
         {
+          "character": "mamas",
+          "action": "lying-on-right-side"
+        },
+        {
           "character": "mochi",
           "action": "sleeping"
         }
       ],
-      "requestedAction": {
-        "name": "lying-on-right-side",
-        "character": "mamas",
-        "description": "Mamas berbaring di kasur miring ke sisi kanan tubuh, tangan kanan di bawah pipi, kepala di bantal, kaki sedikit ditekuk."
-      },
       "moods": [
         {
           "character": "mamas",
@@ -867,6 +1151,10 @@
       ],
       "actions": [
         {
+          "character": "mamas",
+          "action": "falling-asleep"
+        },
+        {
           "character": "mochi",
           "action": "sleeping"
         }
@@ -878,11 +1166,6 @@
           "until": "Wassalamu'alaikum"
         }
       ],
-      "requestedAction": {
-        "name": "falling-asleep",
-        "character": "mamas",
-        "description": "Mamas berbaring miring ke kanan, mata pelan-pelan terpejam, napas naik-turun pelan, tertidur pulas dengan senyum kecil."
-      },
       "moods": [
         {
           "character": "mamas",

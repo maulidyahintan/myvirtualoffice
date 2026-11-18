@@ -1,7 +1,7 @@
 {
   "id": "kenapa-shalat-kita-lima-waktu-hadiah-dar-f9e5",
   "created": "2026-11-14T02:36:16.636Z",
-  "modified": "2026-11-17T09:52:46.396Z",
+  "modified": "2026-11-18T01:49:43.024Z",
   "status": "needs_audio",
   "idea": {
     "title": "Kenapa Shalat Kita Lima Waktu? Hadiah dari Malam Isra Mi'raj",
@@ -94,6 +94,61 @@
       "time": "2026-11-17T09:52:46.396Z",
       "by": "orchestrator",
       "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-11-18T01:45:05.674Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"kicking-ball\" sudah tersedia untuk adegan 4; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-18T01:46:44.153Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"praying-hastily\" sudah tersedia untuk adegan 6; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-18T01:49:07.085Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 4: Pakai aksi baru \"kicking-ball\" di adegan ini: Mamas mengambil ancang-ancang lalu"
+    },
+    {
+      "time": "2026-11-18T01:49:17.529Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-18T01:49:18.088Z",
+      "by": "sutradara",
+      "message": "Adegan 4 butuh aksi baru \"grooming-tail\" (Mochi duduk, menarik ekor oranyenya ke depan dengan kaki depan, lalu menjilatinya pelan-pelan dengan cuek, sesekali melirik ke Mamas seolah tidak terjadi apa-apa (pura-pura sibuk setelah kaget).); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-18T01:49:18.088Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 4"
+    },
+    {
+      "time": "2026-11-18T01:49:18.089Z",
+      "by": "video-creator",
+      "message": "Adegan 4 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-18T01:49:35.361Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 6: Pakai aksi baru \"praying-hastily\" di adegan ini: Mamas shalat dengan gerakan ter"
+    },
+    {
+      "time": "2026-11-18T01:49:42.475Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-18T01:49:43.023Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 6"
+    },
+    {
+      "time": "2026-11-18T01:49:43.024Z",
+      "by": "video-creator",
+      "message": "Adegan 6 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
     }
   ],
   "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
@@ -382,6 +437,11 @@
           "heldItem": "ball"
         },
         {
+          "character": "mamas",
+          "action": "kicking-ball",
+          "at": "Mamas menendang"
+        },
+        {
           "character": "mochi",
           "action": "sleeping"
         },
@@ -389,18 +449,12 @@
           "character": "mochi",
           "action": "startled",
           "at": "Mochi melompat"
-        },
-        {
-          "character": "mochi",
-          "action": "playing",
-          "heldItem": "ball",
-          "at": "pura-pura"
         }
       ],
       "requestedAction": {
-        "name": "kicking-ball",
-        "character": "mamas",
-        "description": "Mamas mengambil ancang-ancang lalu menendang bola keras-keras dengan satu kaki; bola melambung meleset ke samping, Mamas menatap arah bola."
+        "name": "grooming-tail",
+        "character": "mochi",
+        "description": "Mochi duduk, menarik ekor oranyenya ke depan dengan kaki depan, lalu menjilatinya pelan-pelan dengan cuek, sesekali melirik ke Mamas seolah tidak terjadi apa-apa (pura-pura sibuk setelah kaget)."
       },
       "moods": [
         {
@@ -417,6 +471,11 @@
           "character": "mochi",
           "expression": "surprised",
           "at": "Mochi melompat"
+        },
+        {
+          "character": "mochi",
+          "expression": "calm",
+          "at": "pura-pura"
         }
       ]
     },
@@ -475,7 +534,13 @@
       "actions": [
         {
           "character": "mamas",
-          "action": "praying"
+          "action": "praying-hastily",
+          "at": "Tapi gerakannya"
+        },
+        {
+          "character": "mamas",
+          "action": "praying",
+          "at": "Selesai shalat"
         },
         {
           "character": "mother",
@@ -483,11 +548,18 @@
           "at": "Selesai shalat"
         }
       ],
-      "requestedAction": {
-        "name": "praying-hastily",
-        "character": "mamas",
-        "description": "Mamas shalat dengan gerakan terburu-buru: berdiri, rukuk, dan sujud dengan cepat sekali, kepala sesekali menoleh ke arah luar seperti teringat lapangan."
-      }
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Tapi gerakannya"
+        },
+        {
+          "character": "mamas",
+          "expression": "calm",
+          "at": "Selesai shalat"
+        }
+      ]
     },
     {
       "type": "story",
