@@ -106,6 +106,8 @@ export const SCENE_PROPS = [
  * washes the face with both palms, then lifts and washes the feet; the tap and its water are drawn with him).
  * Mochi only: hiding-behind-pillow (startled, creeps slowly and low behind a big pillow on the bed; only its tail
  * pokes up over the pillow, swaying gently).
+ * Mamas only: kicking-ball (winds up and kicks a ball hard with one foot; it flies up and off to the side and he
+ * watches it go, pointing after it).
  */
 export const ACTIONS = [
   'holding',
@@ -138,6 +140,7 @@ export const ACTIONS = [
   'doing-wudhu',
   'drying-face-with-towel',
   'hiding-behind-pillow',
+  'kicking-ball',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;

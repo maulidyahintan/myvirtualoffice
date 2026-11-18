@@ -97,6 +97,9 @@ oleh template animasi Remotion milik channel.
 - Mamas saja: `falling-asleep` (berbaring miring ke kanan di kasur, mata pelan-pelan terpejam, napas naik-turun
   pelan, lalu tertidur pulas dengan senyum kecil dan huruf "z" kecil melayang; di bedroom-night/bedroom-storm
   otomatis di atas kasur; cocok saat Mamas mulai mengantuk lalu terlelap, misal sesudah berdoa sebelum tidur).
+- Mamas saja: `kicking-ball` (ancang-ancang lalu menendang bola keras dengan satu kaki; bola melambung meleset ke
+  samping dan Mamas menatap serta menunjuk ke arah bola; sekali jalan, pakai `at` supaya tendangannya pas). Cocok
+  di yard, garden, playground, atau school-yard saat bermain bola.
 - **Aksi belum ada?** Kalau narasi menceritakan gerakan yang tidak ada di daftar aksi (misal Mamas merobek
   kertas, melempar bola ke atas, mengayuh sepeda), JANGAN diam-diam memakai aksi yang tidak cocok. Isi
   `requestedAction` di adegan itu: `name` = id kebab-case bahasa Inggris (misal "tearing-paper"), `character`,

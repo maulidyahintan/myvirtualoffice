@@ -30,6 +30,8 @@ import { SleepyZs } from './SleepyZs';
 /** Without a known start the child has already fallen asleep. */
 const ASLEEP = Number.POSITIVE_INFINITY;
 import { shade, useLook } from './looks';
+import { kickArms, kickGazeY, kickHeadTilt, kickLegAngle } from './kickingBall';
+import { KickedBall } from './KickedBall';
 
 // Mamas: anak laki-laki ±4 tahun. Peci rajut biru, baju koko putih
 // berkerah abu-abu, kancing kayu, panel bawah abu-abu bermotif, saku di dada.
@@ -274,6 +276,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       const { kiri, kanan } = wudhuMotion(r.actionFrames ?? f);
       return { kiri, kanan };
     }
+    case 'kicking-ball':
+      return kickArms(r.actionFrames ?? 0, f);
     case 'hugging-knees':
     case 'hiding-under-blanket': {
       // both forearms wrapped around the knees in front of the chest
@@ -379,7 +383,11 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     miring += wudhu.headTiltDeg;
     turun += wudhu.headDuckPx;
   }
-  const frontShoulderLift = (scratching ? SCRATCH_SHOULDER_LIFT_PX : 0) - (wudhu?.shoulderDropPx ?? 0);
+  // kicking the ball: the front leg swings, the gaze and head follow the flying ball
+  const kickFrames = r.action === 'kicking-ball' ? (r.actionFrames ?? 0) : null;
+  if (kickFrames !== null) miring += kickHeadTilt(kickFrames);
+  const kickLegDeg = kickFrames === null ? 0 : kickLegAngle(kickFrames);
+  const frontShoulderLift =(scratching ? SCRATCH_SHOULDER_LIFT_PX : 0) - (wudhu?.shoulderDropPx ?? 0);
   // washing the face and mouth, the back hand comes in front of the head
   const backArmInFront = Boolean(r.carriedCat || wudhu);
   const backArmBehindBody = expression === 'thinking' && !backArmInFront;
@@ -450,7 +458,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {/* kaki & sandal */}
       {wudhu ? <BareLegs k={k} id={id} footLiftPx={wudhu.footLiftPx} /> : null}
       {sitting || wudhu ? null : [0, 1].map((i) => (
-        <g key={i} transform={`rotate(${(i ? -1 : 1) * langkah} ${103 + i * 34} 316)`}>
+        <g key={i} transform={`rotate(${(i ? -1 : 1) * langkah + i * kickLegDeg} ${103 + i * 34} 316)`}>
           <rect x={90 + i * 34} y={312} width={26} height={60} rx={11} fill={`url(#celana-${id})`} />
           {/* sepatu putih */}
           <path d={`M${80 + i * 40} 388 Q${78 + i * 40} 368 ${100 + i * 40} 366 Q${122 + i * 40} 368 ${122 + i * 40} 388 Z`} fill={k.sandal} />
@@ -520,8 +528,8 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
             tutup={eyesShut}
             mulut={r.mulut}
             bicara={bicara}
-            lihatX={craving || blocksCollapsing || stacking ? 1 : r.lihatX}
-            lihatY={gazeDown}
+            lihatX={craving || blocksCollapsing || stacking || kickFrames !== null ? 1 : r.lihatX}
+            lihatY={kickFrames === null ? gazeDown : kickGazeY(kickFrames)}
             starEyes={craving}
             lickLips={craving && !bicara ? lipLick(f) : 0}
             alisNaik={alisNaik}
@@ -533,6 +541,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {stacking ? <BlockPlay k={k} elapsed={r.actionFrames ?? TOWER_BUILT} /> : null}
       {r.carriedCat ? <CarriedMochi f={f} licking={licked} /> : null}
       {wudhu ? <WudhuTap f={f} /> : null}
+      {kickFrames === null ? null : <KickedBall elapsed={kickFrames} />}
       {backArmInFront ? tangan(false) : null}
       {tangan(true)}
 
