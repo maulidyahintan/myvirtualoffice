@@ -100,6 +100,10 @@ oleh template animasi Remotion milik channel.
 - Mamas saja: `kicking-ball` (ancang-ancang lalu menendang bola keras dengan satu kaki; bola melambung meleset ke
   samping dan Mamas menatap serta menunjuk ke arah bola; sekali jalan, pakai `at` supaya tendangannya pas). Cocok
   di yard, garden, playground, atau school-yard saat bermain bola.
+- Mamas saja: `lying-on-right-side` (berbaring di kasur, mula-mula tengkurap lalu pelan-pelan berputar miring ke
+  kanan: tangan kanan di bawah pipi, kepala di bantal, kaki sedikit ditekuk, mata masih terbuka; di
+  bedroom-night/bedroom-storm otomatis di atas kasur; pakai expression "calm"/"happy"; cocok saat Ibu mengajarkan
+  adab tidur sesuai sunnah, miring ke kanan, sebelum berdoa tidur).
 - **Aksi belum ada?** Kalau narasi menceritakan gerakan yang tidak ada di daftar aksi (misal Mamas merobek
   kertas, melempar bola ke atas, mengayuh sepeda), JANGAN diam-diam memakai aksi yang tidak cocok. Isi
   `requestedAction` di adegan itu: `name` = id kebab-case bahasa Inggris (misal "tearing-paper"), `character`,

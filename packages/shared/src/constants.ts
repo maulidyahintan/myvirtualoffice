@@ -108,6 +108,8 @@ export const SCENE_PROPS = [
  * pokes up over the pillow, swaying gently).
  * Mamas only: kicking-ball (winds up and kicks a ball hard with one foot; it flies up and off to the side and he
  * watches it go, pointing after it).
+ * Mamas only: lying-on-right-side (lies awake on his right side in bed, the right hand under the cheek, the head on
+ * the pillow and the legs slightly bent; he first lies flat on his tummy, then slowly rolls onto his right side).
  */
 export const ACTIONS = [
   'holding',
@@ -141,6 +143,7 @@ export const ACTIONS = [
   'drying-face-with-towel',
   'hiding-behind-pillow',
   'kicking-ball',
+  'lying-on-right-side',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;
