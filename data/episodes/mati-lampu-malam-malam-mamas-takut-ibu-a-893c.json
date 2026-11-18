@@ -536,7 +536,10 @@
           "expression": "surprised",
           "at": "pet"
         }
-      ]
+      ],
+      "blackout": {
+        "at": "pet"
+      }
     },
     {
       "type": "story",
@@ -560,7 +563,8 @@
           "action": "hugging-knees",
           "at": "Mamas tidak bisa"
         }
-      ]
+      ],
+      "blackout": {}
     },
     {
       "type": "story",
@@ -595,7 +599,8 @@
           "action": "startled",
           "at": "Mamas jadi makin kaget"
         }
-      ]
+      ],
+      "blackout": {}
     },
     {
       "type": "story",
@@ -636,7 +641,10 @@
           "expression": "happy",
           "at": "Ibu nyalakan senter"
         }
-      ]
+      ],
+      "blackout": {
+        "flashlightAt": "Ibu nyalakan senter"
+      }
     },
     {
       "type": "story",
@@ -668,7 +676,10 @@
           "expression": "thinking",
           "at": "Mamas mau tutup mata"
         }
-      ]
+      ],
+      "blackout": {
+        "flashlight": true
+      }
     },
     {
       "type": "story",
@@ -715,7 +726,10 @@
           "expression": "sad",
           "at": "Tapi hati Mamas"
         }
-      ]
+      ],
+      "blackout": {
+        "flashlight": true
+      }
     },
     {
       "type": "story",
@@ -747,7 +761,10 @@
           "expression": "happy",
           "at": "Yuk"
         }
-      ]
+      ],
+      "blackout": {
+        "flashlight": true
+      }
     },
     {
       "type": "story",
@@ -780,7 +797,10 @@
           "expression": "surprised",
           "at": "Tiba-tiba"
         }
-      ]
+      ],
+      "blackout": {
+        "flashlight": true
+      }
     },
     {
       "type": "story",
@@ -817,7 +837,10 @@
           "expression": "happy",
           "at": "Itu bayangan Mochi"
         }
-      ]
+      ],
+      "blackout": {
+        "flashlight": true
+      }
     },
     {
       "type": "story",
@@ -854,7 +877,10 @@
           "character": "mother",
           "expression": "calm"
         }
-      ]
+      ],
+      "blackout": {
+        "flashlight": true
+      }
     },
     {
       "type": "question",
@@ -908,7 +934,10 @@
           "character": "mamas",
           "expression": "happy"
         }
-      ]
+      ],
+      "blackout": {
+        "flashlight": true
+      }
     },
     {
       "type": "prayer",
@@ -935,6 +964,9 @@
         "arabic": "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَنْ ذَا الَّذِي يَشْفَعُ عِنْدَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ",
         "latin": "Allahu laa ilaaha illaa huwal hayyul qayyuum, laa ta'khudzuhuu sinatuw wa laa naum, lahuu maa fis samaawaati wa maa fil ardh, man dzal ladzii yasyfa'u 'indahuu illaa bi idznih, ya'lamu maa baina aidiihim wa maa khalfahum, wa laa yuhiithuuna bisyai'im min 'ilmihii illaa bimaa syaa', wasi'a kursiyyuhus samaawaati wal ardh, wa laa ya'uuduhuu hifzhuhumaa, wa huwal 'aliyyul 'azhiim.",
         "meaning": "Allah, tidak ada tuhan selain Dia, Yang Maha Hidup lagi terus-menerus mengurus makhluk-Nya. Dia tidak mengantuk dan tidak tidur. Milik-Nya apa yang ada di langit dan di bumi. Tidak ada yang dapat memberi syafaat di sisi-Nya tanpa izin-Nya. Dia mengetahui apa yang ada di hadapan mereka dan di belakang mereka, dan mereka tidak mengetahui sesuatu pun dari ilmu-Nya kecuali apa yang Dia kehendaki. Kursi-Nya meliputi langit dan bumi, dan Dia tidak merasa berat memelihara keduanya. Dan Dia Maha Tinggi lagi Maha Agung. (QS Al-Baqarah [2]: 255 (Ayat Kursi))"
+      },
+      "blackout": {
+        "flashlight": true
       }
     },
     {
@@ -975,7 +1007,10 @@
           "expression": "happy",
           "at": "Masyaa Allah"
         }
-      ]
+      ],
+      "blackout": {
+        "flashlight": true
+      }
     },
     {
       "type": "prayer",
@@ -1001,7 +1036,10 @@
           "character": "mamas",
           "action": "praying"
         }
-      ]
+      ],
+      "blackout": {
+        "flashlight": true
+      }
     },
     {
       "type": "story",
@@ -1027,7 +1065,10 @@
           "character": "mochi",
           "action": "sleeping"
         }
-      ]
+      ],
+      "blackout": {
+        "flashlight": true
+      }
     }
   ],
   "metadata": {
