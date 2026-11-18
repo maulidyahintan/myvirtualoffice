@@ -26,6 +26,7 @@ import { wudhuMotion } from './wudhu';
 import { BareLegs, WudhuTap } from './WudhuTap';
 import { FALLING_ASLEEP_FACE, drowsyEyelid } from './fallingAsleep';
 import { SleepyZs } from './SleepyZs';
+import { backView, bodyRoll, rollTransform, rollingArms } from './rollingInBed';
 
 /** Without a known start the child has already fallen asleep. */
 const ASLEEP = Number.POSITIVE_INFINITY;
@@ -137,6 +138,18 @@ const ShortHair: React.FC<{ k: ChildPalette }> = ({ k }) => (
     <path d="M86 58 Q110 46 140 50" stroke="#FFFFFF" strokeWidth={4} fill="none" opacity={0.18} strokeLinecap="round" />
   </>
 );
+
+/** The back of the head, covering the face while the child lies on the tummy; the cap stays on top. */
+const BackOfHead: React.FC<{ k: ChildPalette; id: string; headwear: ChildHeadwear; opacity: number }> = ({ k, id, headwear, opacity }) => {
+  if (opacity <= 0) return null;
+  return (
+    <g opacity={opacity}>
+      <path d="M120 62 C170 62 196 98 195 138 C194 180 162 200 120 200 C78 200 46 180 45 138 C44 98 70 62 120 62 Z" fill={k.rambut} />
+      <path d="M84 150 Q120 170 156 150" stroke={shade(k.rambut, 0.2)} strokeWidth={4} fill="none" strokeLinecap="round" opacity={0.6} />
+      {headwear === 'knit-cap' ? <KnitCap k={k} id={id} /> : <ShortHair k={k} />}
+    </g>
+  );
+};
 
 /** Left arm stretched sideways, slightly up, to a door handle. */
 const CHILD_DOOR_REACH: ArmPose = { bahu: 95, siku: -8 };
@@ -268,6 +281,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
     case 'sleeping-in-bed':
     case 'falling-asleep':
       return childSleepArms(f);
+    case 'rolling-in-bed':
+      return rollingArms(bodyRoll(r.actionFrames ?? f, f), f);
     case 'stacking-blocks':
       return stackingArms(r.actionFrames ?? TOWER_BUILT, f);
     case 'doing-wudhu': {
@@ -372,7 +387,11 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   // asleep the head lies still on the pillow
   const fallingAsleep = r.action === 'falling-asleep';
   const sleeping = r.action === 'sleeping-in-bed' || fallingAsleep;
-  if (sleeping) miring = 0;
+  // rolling restlessly in bed he lies the same way, but awake
+  const rolling = r.action === 'rolling-in-bed';
+  const rollDeg = rolling ? bodyRoll(r.actionFrames ?? f, f) : 0;
+  const lyingInBed = sleeping || rolling;
+  if (lyingInBed) miring = 0;
   // at the tap the head bows over the water and the front shoulder dips towards the lifted foot
   const wudhu = r.action === 'doing-wudhu' ? wudhuMotion(r.actionFrames ?? f) : null;
   if (wudhu) {
@@ -527,6 +546,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
             alisNaik={alisNaik}
           />
         </g>
+        {rolling ? <BackOfHead k={k} id={id} headwear={headwear} opacity={backView(rollDeg)} /> : null}
       </g>
 
       {scratching ? <PuzzledQuestionMark f={f} /> : null}
@@ -553,10 +573,10 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       ) : null}
     </g>
   );
-  if (!sleeping) return body;
+  if (!lyingInBed) return body;
   return (
     <g>
-      <SleepingInBed f={f}>{body}</SleepingInBed>
+      <SleepingInBed f={f}>{rolling ? <g transform={rollTransform(rollDeg)}>{body}</g> : body}</SleepingInBed>
       {fallingAsleep ? <SleepyZs f={f} elapsed={asleepFrames} /> : null}
     </g>
   );
