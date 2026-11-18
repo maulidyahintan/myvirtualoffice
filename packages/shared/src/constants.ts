@@ -118,6 +118,8 @@ export const SCENE_PROPS = [
  * down; after a strong flap the blanket floats softly up, then slowly falls; e.g. beside the bed).
  * Mamas only: shaking-pillow (holds a pillow by its top corners with both hands, lifts it slowly and gives it one
  * soft flap over the bed, a few fluffs floating off, then holds it still).
+ * Mochi only: grooming-tail (sits, pulls its orange tail round to the front with a front paw and slowly licks it,
+ * nonchalant, now and then glancing at Mamas as if nothing happened; e.g. pretending to be busy after a fright).
  */
 export const ACTIONS = [
   'holding',
@@ -156,6 +158,7 @@ export const ACTIONS = [
   'praying-hastily',
   'shaking-blanket',
   'shaking-pillow',
+  'grooming-tail',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;
