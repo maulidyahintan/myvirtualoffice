@@ -7,7 +7,8 @@ oleh template animasi Remotion milik channel.
 - `background`:
   - di rumah: house-front (depan pintu rumah: teras, pintu kayu, keset, rak sepatu), bedroom-night,
     bedroom-storm (kamar malam saat hujan deras & petir di jendela), living-room,
-    kitchen, yard (pagar, pohon mangga, siang)
+    kitchen, yard (pagar, pohon mangga, siang), yard-evening (halaman rumah selepas maghrib: langit senja, bulan
+    sabit tipis/hilal di barat, jendela menyala; untuk melihat hilal atau cerita sore-malam di luar rumah)
   - masjid: mosque (tampak luar, sore), inside-mosque (mihrab, karpet shaf), ablution
   - di luar: garden, playground (ayunan, perosotan), library
   - sekolah: school (ruang kelas), school-gate (depan gerbang sekolah, pagi: berangkat/dijemput),

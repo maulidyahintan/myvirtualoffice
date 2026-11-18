@@ -99,6 +99,15 @@ const Isi: React.FC<{ id: LatarId }> = ({ id }) => {
           <rect x={1590} y={900} width={120} height={200} rx={40} fill="#D08F64" />
         </>
       );
+    case 'yard-evening':
+      return (
+        <>
+          <Semak x={150} y={1000} r={150} warna="#2A4A34" terang="#3D6A48" />
+          <Semak x={1790} y={1010} r={140} warna="#284632" terang="#3A6445" />
+          <Rumput x={-20} lebar={520} tinggi={200} warna="#24442E" />
+          <Rumput x={1440} lebar={500} tinggi={190} warna="#24442E" seed={3} />
+        </>
+      );
     case 'garden':
     case 'yard':
     case 'playground':
