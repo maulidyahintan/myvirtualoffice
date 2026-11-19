@@ -393,10 +393,25 @@ export const EDITABLE_PROMPTS = {
 /** Pace every AI voice keeps: the audience are young children who must follow every word. */
 const CHILD_PACE = 'dengan tempo pelan dan jelas yang mudah dipahami anak kecil, tidak terburu-buru, dan beri jeda di setiap koma dan titik';
 
-export const AI_VOICES: Record<(typeof SPEAKERS)[number], { voice: string; style: string; pitch?: number }> = {
+/** How a voice sounds on one model: the Gemini voice and the pitch shift (semitones) applied after it. */
+export interface AiVoiceSound {
+  voice: string;
+  pitch?: number;
+}
+
+/**
+ * AI voice per speaker. `fallback` is the sound on the older model, when the newest one does not suit it there
+ * (Mamas's raised man's voice breaks up on the older model, so it uses a young voice instead).
+ */
+export const AI_VOICES: Record<(typeof SPEAKERS)[number], AiVoiceSound & { style: string; fallback?: AiVoiceSound }> = {
   narrator: { voice: 'Vindemiatrix', style: `Bacakan dengan hangat, tenang, dan pelan seperti mendongeng sebelum tidur untuk anak-anak, ${CHILD_PACE}` },
   mother: { voice: 'Sulafat', style: `Ucapkan dengan lembut, sabar, dan penuh kasih seperti seorang ibu berbicara kepada anaknya, ${CHILD_PACE}` },
-  mamas: { voice: 'Achird', style: `Ucapkan dengan ceria dan polos seperti anak laki-laki berumur empat tahun, ${CHILD_PACE}`, pitch: 4 },
+  mamas: {
+    voice: 'Achird',
+    style: `Ucapkan dengan ceria dan polos seperti anak laki-laki berumur empat tahun, ${CHILD_PACE}`,
+    pitch: 4,
+    fallback: { voice: 'Leda', pitch: 1.5 },
+  },
   mochi: { voice: 'Puck', style: `Ucapkan dengan lucu dan riang, ${CHILD_PACE}` },
-  friend: { voice: 'Fenrir', style: `Ucapkan dengan riang seperti anak laki-laki berumur lima tahun, ${CHILD_PACE}`, pitch: 4 },
+  friend: { voice: 'Sadachbia', style: `Ucapkan dengan riang seperti anak laki-laki berumur lima tahun, ${CHILD_PACE}`, pitch: 2 },
 };

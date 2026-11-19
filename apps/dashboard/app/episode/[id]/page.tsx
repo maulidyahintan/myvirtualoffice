@@ -49,6 +49,7 @@ import {
   FORMAT_CHOICES,
   FORMAT_CHOICE_LABEL,
   type Episode,
+  MAIN_AI_VOICE_MODEL,
 } from '@kantor/shared';
 import {
   regenerateMetadata,
@@ -86,6 +87,12 @@ import { ShortsScenePicker, type PickableScene } from '@/components/ShortsSceneP
 import { Badge } from '@/components/Badge';
 import { AskAgentButton } from '@/components/AskAgentButton';
 import { SubmitButton } from '@/components/SubmitButton';
+
+/** Which model spoke an AI voice, when it is known: " · model utama" or " · model cadangan". */
+function aiVoiceModelNote(model: string | undefined): string {
+  if (!model) return '';
+  return model === MAIN_AI_VOICE_MODEL ? ' · model utama' : ' · model cadangan';
+}
 
 export const dynamic = 'force-dynamic';
 
@@ -592,7 +599,9 @@ function RekamanPerAdegan({ ep }: { ep: Episode }) {
             <b>
               {per[i] ? '✅' : '⬜'} {d.title}
             </b>
-            {per[i] && ep.aiVoiceScenes?.[i] ? <span className="label-suara ai">🤖 suara AI</span> : null}
+            {per[i] && ep.aiVoiceScenes?.[i] ? (
+              <span className="label-suara ai">🤖 suara AI{aiVoiceModelNote(ep.aiVoiceModels?.[per[i]])}</span>
+            ) : null}
             {!per[i] && !hafalan && ep.scenes?.[i] && needsHumanVoice(ep.scenes[i]) ? (
               <span className="label-suara arab">✋ bacaan Arab, rekam sendiri</span>
             ) : null}

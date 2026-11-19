@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { aiVoiceModelOrder, dateInZone, formatWait, midnightInZone, nextQuotaReset, quotaDay, quotaResetText } from './aiVoiceQuota.ts';
+import { dateInZone, formatWait, midnightInZone, nextQuotaReset, quotaDay, quotaResetText } from './aiVoiceQuota.ts';
 
 describe('quotaDay', () => {
   it('counts the day in Pacific time, not in UTC or Jakarta', () => {
@@ -69,19 +69,3 @@ describe('quotaResetText', () => {
   });
 });
 
-describe('aiVoiceModelOrder', () => {
-  const MODELS = ['newest', 'older'];
-
-  it('always tries the newest model first, so a character keeps one voice', () => {
-    expect(aiVoiceModelOrder(MODELS)).toEqual(['newest', 'older']);
-  });
-
-  it('falls back to the older model only once the newest is used up today', () => {
-    expect(aiVoiceModelOrder(MODELS, ['newest'])).toEqual(['older']);
-    expect(aiVoiceModelOrder(MODELS, ['newest', 'older'])).toEqual([]);
-  });
-
-  it('tries only the model forced in the environment', () => {
-    expect(aiVoiceModelOrder(MODELS, ['older'], 'older')).toEqual(['older']);
-  });
-});

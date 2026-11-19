@@ -15,7 +15,8 @@ import {
   DAY_NAMES,
   compilationChapters,
   withChapters,
-  AI_VOICES,
+  aiVoiceFor,
+  episodeVoiceModel,
   childFriendlyTempo,
   voiceFilter,
   needsPlaylist,
@@ -53,7 +54,7 @@ import {
 } from '@kantor/shared';
 import { fetchSurah, BASMALAH } from './quran.ts';
 import { runAgent } from './run-agent.ts';
-import { AiVoiceUnavailable, speak, wavSeconds } from './tts.ts';
+import { AiVoiceUnavailable, speak, wavSeconds, type SpokenVoice } from './tts.ts';
 import { IllustrationUnavailable, drawPicture, illustrationReady } from './illustrate.ts';
 import {
   IllustratorSchema,
@@ -563,8 +564,8 @@ export async function fillAiVoices(id: string, sceneNo?: number) {
  * when the speaker asks for it (a child from a male voice), and slow it down when it speaks faster than
  * young children can follow.
  */
-async function withAiVoiceEffects(audio: Buffer, text: string, speaker: Speaker, dir: string): Promise<Buffer> {
-  const filter = voiceFilter({ pitch: AI_VOICES[speaker].pitch ?? 0, tempo: childFriendlyTempo(text, wavSeconds(audio)) });
+async function withAiVoiceEffects({ audio, model }: SpokenVoice, text: string, speaker: Speaker, dir: string): Promise<Buffer> {
+  const filter = voiceFilter({ pitch: aiVoiceFor(speaker, model).pitch, tempo: childFriendlyTempo(text, wavSeconds(audio)) });
   if (!filter) return audio;
   const tag = `ai-pitch-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 6)}`;
   const input = path.join(dir, `${tag}-in.wav`);
@@ -615,8 +616,12 @@ async function fillAiVoicesNow(id: string, sceneNo?: number) {
   for (const i of targets) {
     setAiVoiceProgress(id, i);
     let audio: Buffer;
+    let model: string;
     try {
-      audio = await withAiVoiceEffects(await speak(scenes[i].narration, scenes[i].speaker), scenes[i].narration, scenes[i].speaker, dir);
+      // one episode keeps one voice model, so a character never changes voice within a video
+      const spokenVoice = await speak(scenes[i].narration, scenes[i].speaker, episodeVoiceModel(getEpisode(id)));
+      model = spokenVoice.model;
+      audio = await withAiVoiceEffects(spokenVoice, scenes[i].narration, scenes[i].speaker, dir);
     } catch (e) {
       if (!(e instanceof AiVoiceUnavailable)) throw e;
       stopped = e.message;
@@ -633,6 +638,7 @@ async function fillAiVoicesNow(id: string, sceneNo?: number) {
       e.sceneOffsets = Array.from({ length: n }, (_, k) => e.sceneOffsets?.[k] ?? null);
       e.aiVoiceScenes = Array.from({ length: n }, (_, k) => e.aiVoiceScenes?.[k] ?? false);
       e.aiVoiceScenes[i] = true;
+      e.aiVoiceModels = { ...e.aiVoiceModels, [`audio/${name}`]: model };
       e.recordingMode = 'per-scene';
     });
     done.push(i);

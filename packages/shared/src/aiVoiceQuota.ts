@@ -96,16 +96,6 @@ export function aiVoiceUsage(now = new Date()): AiVoiceUsage {
   }
 }
 
-/**
- * The models to try, best first: the newest model always comes first while it still has quota today, so one
- * character keeps one voice; the older model only fills in once the newest is used up. `forced` (from the
- * environment) tries only that model.
- */
-export function aiVoiceModelOrder(models: readonly string[], exhausted: readonly string[] = [], forced?: string): string[] {
-  if (forced) return [forced];
-  return models.filter((model) => !exhausted.includes(model));
-}
-
 export function saveAiVoiceUsage(usage: AiVoiceUsage): void {
   writeJsonAtomic(usageFile(), usage);
 }
