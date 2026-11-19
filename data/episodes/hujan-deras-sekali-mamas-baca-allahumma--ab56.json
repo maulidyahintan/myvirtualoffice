@@ -1,8 +1,8 @@
 {
   "id": "hujan-deras-sekali-mamas-baca-allahumma--ab56",
   "created": "2026-11-19T04:51:38.170Z",
-  "modified": "2026-11-19T04:54:57.254Z",
-  "status": "needs_script_approval",
+  "modified": "2026-11-19T05:10:08.168Z",
+  "status": "needs_video_approval",
   "idea": {
     "title": "Hujan Deras Sekali! Mamas Baca \"Allahumma Hawalaina wa Laa 'Alaina\"",
     "series": "doa-harian",
@@ -54,9 +54,84 @@
       "time": "2026-11-19T04:54:57.254Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-11-19T05:02:16.720Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-11-19T05:02:20.950Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-11-19T05:02:30.756Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T05:02:35.091Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T05:02:35.783Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-11-19T05:07:55.549Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-19T05:07:56.684Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 3 adegan dengan suara AI gratis (adegan 3 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-11-19T05:08:04.581Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/3)"
+    },
+    {
+      "time": "2026-11-19T05:08:12.080Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/3)"
+    },
+    {
+      "time": "2026-11-19T05:08:13.297Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 3 diupload"
+    },
+    {
+      "time": "2026-11-19T05:08:22.503Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (3/3)"
+    },
+    {
+      "time": "2026-11-19T05:08:22.503Z",
+      "by": "pengisi-suara",
+      "message": "3 adegan diisi suara AI · rekam sendiri adegan 3"
+    },
+    {
+      "time": "2026-11-19T05:08:28.161Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-11-19T05:08:29.299Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-19T05:10:08.168Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
     }
   ],
-  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "statusNote": "Video siap ditonton & disetujui",
   "script": {
     "title": "Hujan Deras Sekali! Mamas Baca \"Allahumma Hawalaina wa Laa 'Alaina\"",
     "summary": "Hujan turun deras sekali dan Mamas merasa takut. Ibu menenangkannya: Allah yang mengatur hujan. Mereka lalu membaca doa saat hujan deras, \"Allahumma hawalaina wa laa 'alaina\". Doa ini memohon agar hujan turun di sekitar kami, bukan di atas kami. Pesannya: kalau hujan deras, jangan panik, ingat Allah lalu berdoa.",
@@ -114,5 +189,193 @@
       "Pastikan teks doa di layar (scene 3) memakai ejaan latin dan harakat Arab yang sama persis dengan bagian dalil.",
       "Pastikan visual hujan tetap tenang. Tidak boleh ada kilat atau suara guntur keras. Tidak ada musik instrumen, hanya efek suara hujan yang lembut."
     ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Tik tik tik! Wah, hujannya deras sekali! Mamas takut, Bu.",
+      "background": "rainy-window",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "surprised",
+      "screenText": "Hujan deras!",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "startled",
+          "at": "Wah"
+        },
+        {
+          "character": "mamas",
+          "action": "hugging-knees",
+          "at": "Mamas takut"
+        },
+        {
+          "character": "mochi",
+          "action": "hiding-under-sofa",
+          "at": "deras sekali"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad",
+          "at": "Mamas takut"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Jangan takut, Mas. Allah yang mengatur hujan. Kita minta hujan turun di tempat yang butuh. Yuk, berdoa bersama!",
+      "background": "rainy-window",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mother",
+          "action": "approaching"
+        },
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Allah yang mengatur"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Yuk"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Allahumma hawalaina wa laa 'alaina.",
+      "background": "rainy-window",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "اللَّهُمَّ حَوَالَيْنَا وَلَا عَلَيْنَا",
+        "latin": "Allāhumma ḥawālainā wa lā 'alainā",
+        "meaning": "Ya Allah, (turunkanlah hujan) di sekitar kami, bukan di atas kami. (HR. Bukhari no. 1014, Muslim no. 897)"
+      },
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        },
+        {
+          "character": "mother",
+          "action": "praying"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya, ya Allah, turunkan hujan di sekitar kami. Bukan di atas kami. Hujan deras datang? Ingat Allah, lalu berdoa, ya!",
+      "background": "rainy-window",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Ingat Allah, berdoa",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "approaching"
+        },
+        {
+          "character": "mochi",
+          "action": "circling",
+          "at": "Hujan deras datang"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Doa Saat Hujan Deras | Allahumma Hawalaina wa Laa 'Alaina",
+    "description": "Doa saat hujan deras untuk anak: Mamas takut hujan, lalu Ibu mengajaknya berdoa \"Allahumma hawalaina wa laa 'alaina\" agar hujan turun di sekitar kami, bukan di atas kami. Sumber: HR. Bukhari no. 1014 dan HR. Muslim no. 897, dari Anas bin Malik radhiyallahu 'anhu.\n#Shorts #DoaHarian #CeritaIslamiAnak",
+    "tags": [
+      "doa saat hujan deras",
+      "allahumma hawalaina wa laa alaina",
+      "doa hujan untuk anak",
+      "doa harian anak",
+      "cerita islami anak",
+      "belajar doa anak balita",
+      "mamas dan ibu",
+      "shorts islami anak"
+    ],
+    "thumbnailText": "Doa Hujan Deras"
+  },
+  "audioPerScene": [
+    "audio/hujan-deras-sekali-mamas-baca-allahumma--ab56-adegan-1-ai-mwn3a9gk.wav",
+    "audio/hujan-deras-sekali-mamas-baca-allahumma--ab56-adegan-2-ai-mwn3af8w.wav",
+    "audio/hujan-deras-sekali-mamas-baca-allahumma--ab56-adegan-3-mwn3ag6o.mp3",
+    "audio/hujan-deras-sekali-mamas-baca-allahumma--ab56-adegan-4-ai-mwn3anac.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    false,
+    true
+  ],
+  "recordingMode": "per-scene",
+  "audioFile": "audio/hujan-deras-sekali-mamas-baca-allahumma--ab56-gabung.wav",
+  "render": {
+    "video": "hujan-deras-sekali-mamas-baca-allahumma--ab56.mp4",
+    "scenes": [
+      {
+        "start": 1.5,
+        "duration": 8.266666666666667
+      },
+      {
+        "start": 9.766666666666667,
+        "duration": 13.6
+      },
+      {
+        "start": 23.366666666666667,
+        "duration": 12.366666666666667
+      },
+      {
+        "start": 35.733333333333334,
+        "duration": 17.666666666666668
+      }
+    ],
+    "time": "2026-11-19T05:10:08.167Z"
   }
 }
