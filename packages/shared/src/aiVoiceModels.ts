@@ -37,3 +37,28 @@ export function aiVoiceModelOrder(
   const allowed = episodeModel ? models.filter((model) => model === episodeModel) : models;
   return allowed.filter((model) => !exhausted.includes(model));
 }
+
+/** How the owner calls a model on the dashboard. */
+export function aiVoiceModelLabel(model: string): string {
+  return model === MAIN_AI_VOICE_MODEL ? 'model utama' : 'model cadangan';
+}
+
+/**
+ * Why an episode cannot get AI voices right now: every model is used up today, or the model the episode
+ * already speaks with is (it waits instead of switching voice). Undefined when it can.
+ */
+export function aiVoiceBlock(
+  usage: { exhaustedAt?: string; exhaustedModels?: string[] },
+  episodeModel?: string,
+): { kind: 'all' } | { kind: 'episode-model'; model: string } | undefined {
+  if (usage.exhaustedAt) return { kind: 'all' };
+  if (episodeModel && usage.exhaustedModels?.includes(episodeModel)) return { kind: 'episode-model', model: episodeModel };
+  return undefined;
+}
+
+/** The AI voice helper's last run, when it stopped early or failed: its message, to show the owner why. */
+export function lastAiVoiceProblem(log: readonly { by: string; message: string }[]): string | undefined {
+  const last = [...log].reverse().find((entry) => entry.by === 'pengisi-suara');
+  if (!last) return undefined;
+  return /berhenti:|gagal/i.test(last.message) ? last.message : undefined;
+}

@@ -624,8 +624,8 @@ async function fillAiVoicesNow(id: string, sceneNo?: number) {
       model = spokenVoice.model;
       audio = await withAiVoiceEffects(spokenVoice, scenes[i].narration, scenes[i].speaker, dir);
     } catch (e) {
-      if (!(e instanceof AiVoiceUnavailable)) throw e;
-      stopped = e.message;
+      // any failure is told on the episode page, not only in the command's own log
+      stopped = e instanceof AiVoiceUnavailable ? e.message : `adegan ${i + 1} gagal: ${e instanceof Error ? e.message : String(e)}`;
       break;
     }
     const name = `${id}-adegan-${i + 1}-ai-${Date.now().toString(36)}.wav`;

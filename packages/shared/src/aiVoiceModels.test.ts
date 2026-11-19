@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { AI_VOICE_MODELS, aiVoiceFor, aiVoiceModelOrder, episodeVoiceModel } from './aiVoiceModels.ts';
+import { AI_VOICE_MODELS, aiVoiceBlock, aiVoiceFor, aiVoiceModelLabel, aiVoiceModelOrder, episodeVoiceModel, lastAiVoiceProblem } from './aiVoiceModels.ts';
 
 const [MAIN, OLDER] = AI_VOICE_MODELS;
 
@@ -49,5 +49,44 @@ describe('aiVoiceModelOrder', () => {
 
   it('tries only the model forced in the environment', () => {
     expect(aiVoiceModelOrder(AI_VOICE_MODELS, { forced: OLDER, exhausted: [OLDER] })).toEqual([OLDER]);
+  });
+});
+
+describe('aiVoiceBlock', () => {
+  it('blocks every episode once all models are used up today', () => {
+    expect(aiVoiceBlock({ exhaustedAt: '2026-11-19T10:00:00Z' })).toEqual({ kind: 'all' });
+  });
+
+  it("blocks an episode whose own model is used up, even though the other model still has quota", () => {
+    expect(aiVoiceBlock({ exhaustedModels: [MAIN] }, MAIN)).toEqual({ kind: 'episode-model', model: MAIN });
+  });
+
+  it('lets a new episode use the model that is left', () => {
+    expect(aiVoiceBlock({ exhaustedModels: [MAIN] })).toBeUndefined();
+    expect(aiVoiceBlock({ exhaustedModels: [MAIN] }, OLDER)).toBeUndefined();
+  });
+});
+
+describe('aiVoiceModelLabel', () => {
+  it('names the models the way the owner knows them', () => {
+    expect(aiVoiceModelLabel(MAIN)).toBe('model utama');
+    expect(aiVoiceModelLabel(OLDER)).toBe('model cadangan');
+  });
+});
+
+describe('lastAiVoiceProblem', () => {
+  const said = (message: string) => ({ by: 'pengisi-suara', message });
+
+  it("is the AI voice helper's last message when it stopped early or failed", () => {
+    const stop = '0 adegan diisi suara AI · berhenti: jatah habis';
+    expect(lastAiVoiceProblem([said('Adegan 1 diisi suara AI (1/2)'), { by: 'pemilik', message: 'Minta' }, said(stop)])).toBe(stop);
+  });
+
+  it('is nothing when the last run went well, even after an earlier problem', () => {
+    expect(lastAiVoiceProblem([said('berhenti: jatah habis'), said('2 adegan diisi suara AI · semua adegan sudah ada suaranya')])).toBeUndefined();
+  });
+
+  it('is nothing before the helper ever ran', () => {
+    expect(lastAiVoiceProblem([{ by: 'pemilik', message: 'Naskah disetujui' }])).toBeUndefined();
   });
 });
