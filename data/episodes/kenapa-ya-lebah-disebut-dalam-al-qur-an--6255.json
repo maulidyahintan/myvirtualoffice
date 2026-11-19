@@ -1,0 +1,123 @@
+{
+  "id": "kenapa-ya-lebah-disebut-dalam-al-qur-an--6255",
+  "created": "2026-11-19T05:11:18.638Z",
+  "modified": "2026-11-19T09:47:00.942Z",
+  "status": "needs_script_approval",
+  "idea": {
+    "title": "Kenapa Ya Lebah Disebut dalam Al-Qur'an? Madu Ada Obatnya!",
+    "series": "kenapa-ya",
+    "age": "7-10",
+    "moralMessage": "Allah mengajari lebah membuat sarang dan madu yang menjadi obat (QS An-Nahl: 68–69). Lebah rajin, teratur, dan bermanfaat. Kita juga bisa menjadi anak yang rajin dan bermanfaat bagi orang lain.",
+    "format": "short",
+    "reason": "Shorts ini menjadi pintu masuk mini-seri Hewan dalam Al-Qur'an dan dipasang sebagai related video ke episode Semut. Formatnya satu pertanyaan \"kenapa\" yang selesai kurang dari 60 detik. Visualnya lebah, sarang di gunung dan pohon, serta tetes madu (latar garden/mountain), tanpa manusia. Celahnya besar karena Shorts sejenis berbahasa Indonesia hanya mendapat 5–175 views/hari, dengan produksi seadanya.",
+    "references": [
+      "QS An-Nahl (16): 68–69",
+      "https://www.youtube.com/watch?v=cjI_E80iVzU (4 Kisah Hewan dalam Al-Qur'an, ±175 views/hari)",
+      "https://www.youtube.com/watch?v=zHo-j1XEdo4 (ZaytoonClub, Animals Allah Mentions, ±393 views/hari, bahasa Inggris)"
+    ]
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-11-19T05:11:18.638Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-11-19T09:46:01.978Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-11-19T09:46:06.436Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-11-19T09:46:29.337Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T09:46:29.836Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-11-19T09:47:00.524Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T09:47:00.942Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    }
+  ],
+  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "script": {
+    "title": "Kenapa Ya Lebah Disebut dalam Al-Qur'an? Madu Ada Obatnya!",
+    "summary": "Mamas melihat lebah di taman dan bertanya kenapa lebah disebut dalam Al-Qur'an. Ibu menjelaskan bahwa Allah mengajari lebah membuat sarang di gunung dan di pohon, lalu lebah menghasilkan madu yang menjadi obat (QS An-Nahl: 68–69). Pesannya: lebah itu rajin dan bermanfaat, jadi kita juga bisa menjadi anak yang rajin dan bermanfaat.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Wah, lebah! Ibu, kenapa lebah disebut dalam Al-Qur'an?",
+        "visualDirection": "Garden yang cerah dan tenang: Mamas menunjuk seekor lebah di bunga, sementara Mochi mundur pelan dengan mata membulat."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Karena Allah mengajari lebah, Mas. Lebah membuat sarang di gunung dan pohon. Lalu keluarlah madu yang manis. Nama suratnya pun An-Nahl, artinya lebah.",
+        "visualDirection": "Latar mountain yang damai: sarang lebah menggantung di dahan pohon, lebah terbang perlahan, dan tetes madu keemasan menetes lembut, tanpa manusia."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Fīhi syifā'un lin-nās.",
+        "visualDirection": "Close-up tetes madu yang berkilau lembut di atas sarang lebah dengan cahaya pagi yang hangat."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, di dalamnya ada obat bagi manusia. Lebah itu rajin dan bermanfaat. Yuk, jadi anak rajin yang bermanfaat juga!",
+        "visualDirection": "Kembali di garden: Ibu tersenyum di samping Mamas yang mengangguk semangat, dan Mochi menjilat sedikit madu dari sendok kecil lalu mengedip senang."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "وَأَوْحَىٰ رَبُّكَ إِلَى النَّحْلِ أَنِ اتَّخِذِي مِنَ الْجِبَالِ بُيُوتًا وَمِنَ الشَّجَرِ وَمِمَّا يَعْرِشُونَ",
+        "latin": "Wa auḥā rabbuka ilan-naḥli anittakhidzī minal-jibāli buyūtaw wa minasy-syajari wa mimmā ya'risyūn",
+        "translation": "Dan Tuhanmu mengilhamkan kepada lebah, \"Buatlah sarang-sarang di gunung-gunung, di pohon-pohon kayu, dan di tempat-tempat yang dibuat manusia.\"",
+        "source": "QS An-Nahl (16): 68"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "فِيهِ شِفَاءٌ لِّلنَّاسِ",
+        "latin": "Fīhi syifā'un lin-nās",
+        "translation": "Di dalamnya terdapat obat bagi manusia.",
+        "source": "QS An-Nahl (16): 69 (potongan ayat)"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8,
+    "notes": [
+      "Scene 2: jawaban 'Karena Allah mengajari lebah' kurang tepat sebagai alasan lebah disebut dalam Al-Qur'an. Saran: 'Karena lebah adalah tanda kebesaran Allah, Mas. Allah mengajari lebah membuat sarang di gunung dan pohon.' Ini sesuai ujung QS An-Nahl: 69 ('inna fī dzālika la-āyatan li qaumin yatafakkarūn'). Jumlah kata tetap di bawah 65.",
+      "Scene 2 ke scene 3: tambahkan pengantar singkat di akhir scene 2, misalnya 'Allah berfirman tentang madu…', agar penonton tahu scene 3 adalah ayat Al-Qur'an, bukan ucapan biasa Mamas.",
+      "Judul: 'Madu Ada Obatnya!' janggal dan maknanya bergeser. Ganti dengan 'Ada Obat di Dalam Madu!' agar sesuai ayat 'fīhi syifā'un lin-nās'.",
+      "Scene 4 (visual): sebaiknya Mochi tidak digambarkan menjilat madu, karena madu tidak dianjurkan untuk kucing dan bisa ditiru anak. Ganti dengan Mochi mengendus bunga atau mengedip senang di samping Mamas.",
+      "Sudah sesuai: tidak ada visualisasi Nabi, sahabat, atau malaikat. Bacaan Arab (scene 3) berada di scene sendiri dan memakai speaker mamas, artinya terpisah di scene 4. 53 kata, satu konsep, pesan moral jelas."
+    ],
+    "humanCheck": [
+      "QS An-Nahl (16): 68. Cocokkan teks Arab 'وَأَوْحَىٰ رَبُّكَ إِلَى النَّحْلِ أَنِ اتَّخِذِي مِنَ الْجِبَالِ بُيُوتًا وَمِنَ الشَّجَرِ وَمِمَّا يَعْرِشُونَ', latin, dan terjemahnya dengan mushaf dan terjemah Kemenag.",
+      "QS An-Nahl (16): 69 (potongan). Cocokkan 'فِيهِ شِفَاءٌ لِّلنَّاسِ' / 'Fīhi syifā'un lin-nās' / 'Di dalamnya terdapat obat bagi manusia'. Pastikan potongannya tepat dan tidak mengubah makna.",
+      "Tulisan latin 'anittakhidzī' dan 'buyūtaw' di ayat 68 (bacaan bersambung). Cocokkan dengan pedoman transliterasi channel.",
+      "Kalimat 'An-Nahl artinya lebah': sudah benar, cukup dicek ulang.",
+      "'Lebah itu rajin' adalah pengamatan umum, bukan isi ayat. Pastikan kalimatnya tidak terdengar seperti tafsir ayat.",
+      "Kalau saran scene 2 dipakai, cek juga kutipan ujung ayat 69: 'inna fī dzālika la-āyatan li qaumin yatafakkarūn'."
+    ]
+  }
+}

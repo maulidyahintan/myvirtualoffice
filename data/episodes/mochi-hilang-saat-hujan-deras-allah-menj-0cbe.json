@@ -1,0 +1,199 @@
+{
+  "id": "mochi-hilang-saat-hujan-deras-allah-menj-0cbe",
+  "created": "2026-11-19T05:11:18.638Z",
+  "modified": "2026-11-19T09:48:02.383Z",
+  "status": "needs_script_approval",
+  "idea": {
+    "title": "Mochi Hilang Saat Hujan Deras! Allah Menjaga Semua Makhluk-Nya",
+    "series": "kisah-sebelum-tidur",
+    "age": "4-6",
+    "moralMessage": "Allah yang memberi rezeki dan menjaga setiap makhluk, termasuk kucing kecil (QS Hud: 6). Kita juga menyayangi hewan karena berbuat baik kepada setiap makhluk bernyawa ada pahalanya (HR Bukhari 2363, Muslim 2244).",
+    "format": "standard",
+    "reason": "Video ini memakai tema \"takut lalu ditenangkan\" yang sudah terbukti: Shorts Takut Gelap retensi 75% dan +22 subscriber, tema petir paling banyak ditonton di Facebook. Musim hujan Nov–Des juga sedang berjalan. Mochi menjadi tokoh utama, jadi seluruh visual tanpa manusia: night-storm, yard, teras masjid, lalu kembali ke house-front. Keluarga cukup disebut lewat narasi. Konflik dan penyelesaiannya jelas, cocok untuk durasi 5–6 menit.",
+    "references": [
+      "QS Hud (11): 6",
+      "HR Bukhari no. 2363 & Muslim no. 2244 (pahala berbuat baik kepada setiap makhluk bernyawa)",
+      "Video kita: Takut Gelap? Ingat Allah Tidak Pernah Tidur (9.319 views, 75% retensi)",
+      "https://www.youtube.com/watch?v=eTrw9c43wpg (Adik Takut Tidur Sendirian, ±9.100 views/hari)"
+    ]
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-11-19T05:11:18.638Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-11-19T09:45:53.427Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-11-19T09:46:00.945Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-11-19T09:47:24.611Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T09:47:25.218Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-11-19T09:48:01.967Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T09:48:02.383Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    }
+  ],
+  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "script": {
+    "title": "Mochi Hilang Saat Hujan Deras! Allah Menjaga Semua Makhluk-Nya",
+    "summary": "Sore yang mendung, Mochi mengejar daun kering sampai keluar pagar. Lalu hujan deras turun dan Mochi tersesat. Mamas ingin langsung keluar mencarinya, tapi Ibu melarang karena ada petir. Ibu lalu mengajak Mamas berdoa dan membaca QS Hud: 6. Ayat itu mengingatkan bahwa Allah memberi rezeki dan menjaga setiap makhluk. Sementara itu, Mochi menemukan teras masjid yang kering dan semangkuk air minum. Di sana ada momen lucu dengan seekor katak. Setelah hujan reda, Mochi pulang mendengar panggilan Mamas. Ibu menjelaskan bahwa menyayangi hewan itu berpahala (HR Bukhari & Muslim). Cerita ditutup dengan doa sesudah hujan. Semua adegan tidak menampilkan tokoh manusia. Suara Mamas dan Ibu terdengar dari luar layar.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Assalamu'alaikum, adik-adik! Sore itu langit mendung, dan Mochi sedang asyik mengejar daun kering di halaman.",
+        "visualDirection": "Halaman rumah saat senja yang mendung, Mochi melompat-lompat mengejar sehelai daun kering."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Wuuush! Angin bertiup kencang. Daun itu terbang keluar pagar. Mochi ikut melompat mengejarnya. Jauh, jauh sekali. Lalu, byuuur! Hujan deras turun.",
+        "visualDirection": "Halaman rumah, daun terbang melewati pagar yang terbuka, Mochi berlari menyusul, lalu rintik hujan mulai turun deras."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Duaaar! Petir menyambar. Mochi kaget dan berlari tanpa arah. Ia mencoba pulang, ke kiri, lalu ke kanan. Tapi semua jalan terlihat sama. Bulunya kuyup. Badannya gemetar. Meong... Aduh, Mochi tersesat!",
+        "visualDirection": "Malam hujan petir di luar rumah, Mochi basah kuyup berdiri bingung di jalan. Kilat cukup ditampilkan sebagai cahaya lembut, tanpa kedipan cepat."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ibu! Keranjang Mochi kosong! Mochi belum pulang! Mochi pasti kedinginan. Mamas mau cari Mochi sekarang, ya, Bu!",
+        "visualDirection": "Dekat jendela saat hujan deras, keranjang Mochi kosong di lantai. Suara Mamas terdengar dari luar layar dan tidak ada tokoh manusia yang tampak."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Tunggu, Mas. Di luar hujan deras dan ada petir. Bahaya kalau Mamas keluar sekarang. Nanti Mamas yang sakit. Kita tunggu hujannya reda, ya.",
+        "visualDirection": "Jendela dengan air hujan mengalir di kaca, keranjang kosong masih terlihat. Suara Ibu lembut dari luar layar."
+      },
+      {
+        "type": "question",
+        "speaker": "narrator",
+        "narration": "Adik-adik, Mamas sedih dan khawatir. Menurut adik, apa yang bisa Mamas lakukan sekarang? Ayo, pikirkan sebentar, ya...",
+        "visualDirection": "Close-up keranjang Mochi yang kosong dengan selimut kecil di dalamnya, suasana tenang dengan suara hujan pelan."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Kita memang tidak bisa keluar. Tapi kita bisa berdoa. Mochi tidak pernah sendirian, Mas. Allah selalu menjaganya. Allah juga yang memberi rezeki semua makhluk. Mamas ingat ayatnya? Yuk, baca bersama Ibu.",
+        "visualDirection": "Jendela saat hujan, cahaya lampu rumah yang hangat memantul di kaca. Suara Ibu dari luar layar."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Wa mā min dābbatin fil-arḍi illā 'alallāhi rizquhā.",
+        "visualDirection": "Langit malam berawan dengan cahaya lembut yang menembus awan hujan, tenang dan damai."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, tidak ada satu pun makhluk bergerak di bumi, kecuali Allah yang memberi rezekinya. Semut, burung, ikan, juga Mochi. Sekarang kita berdoa. Ya Allah, jagalah Mochi kami.",
+        "visualDirection": "Jendela saat hujan mulai sedikit mereda, setetes air meluncur pelan di kaca."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Sementara itu, Mochi terus berjalan pelan. Lalu ia melihat cahaya lampu. Itu masjid dekat rumah! Di terasnya ada sudut yang kering dan hangat. Ada juga semangkuk air bersih. Pak marbot biasa menaruhnya untuk kucing yang lewat. Mochi minum sampai segar. Alhamdulillah.",
+        "visualDirection": "Teras masjid pada malam hujan, lampu kuning hangat, Mochi meringkuk di sudut kering dan minum dari mangkuk kecil."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Tiba-tiba, kwok! Seekor katak melompat di depan Mochi. Mochi kaget, melompat mundur, dan... plung! Masuk genangan air. Hihi, Mochi basah lagi! Kataknya juga kabur ketakutan.",
+        "visualDirection": "Teras masjid, seekor katak kecil melompat, Mochi terlonjak lucu dan jatuh ke genangan dangkal. Gerakannya lembut dan tidak mengagetkan."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Tak lama, hujan berhenti. Dari jauh terdengar suara memanggil. Mochiii! Mochiii! Itu suara Mamas dan Ibu. Telinga Mochi langsung tegak. Ia berlari secepatnya. Meooong! Mochi pulang!",
+        "visualDirection": "Depan pintu rumah setelah hujan reda, lantai teras basah, cahaya senter terlihat dari kejauhan, Mochi berlari gembira menuju pintu."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Alhamdulillah, Mochi selamat, Mas. Allah yang menjaga Mochi. Allah menunjukkan tempat berteduh dan air minum untuknya. Kita juga harus sayang hewan. Rasulullah shallallahu 'alaihi wasallam bersabda, berbuat baik kepada setiap makhluk bernyawa ada pahalanya. Yuk, sekarang kita baca doa sesudah hujan.",
+        "visualDirection": "Depan pintu rumah, Mochi duduk di atas keset dibungkus handuk kecil, terlihat lega. Suara Ibu dari luar layar."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Muṭirnā bi faḍlillāhi wa raḥmatih.",
+        "visualDirection": "Dekat jendela, hujan sudah berhenti, tetes air berkilau di kaca, Mochi tidur di ambang jendela."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Artinya, kita diberi hujan karena karunia dan rahmat Allah. Mulai malam itu, Mamas selalu menutup pagar dan menjaga Mochi. Selamat tidur, adik-adik. Wassalamu'alaikum.",
+        "visualDirection": "Langit malam cerah setelah hujan dengan bintang-bintang kecil, suasana hening dan menenangkan."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "وَمَا مِن دَآبَّةٍ فِى ٱلْأَرْضِ إِلَّا عَلَى ٱللَّهِ رِزْقُهَا",
+        "latin": "Wa mā min dābbatin fil-arḍi illā 'alallāhi rizquhā",
+        "translation": "Dan tidak ada satu pun makhluk bergerak (bernyawa) di bumi melainkan semuanya dijamin Allah rezekinya.",
+        "source": "QS Hud (11): 6"
+      },
+      {
+        "type": "hadits",
+        "arabicText": "فِي كُلِّ كَبِدٍ رَطْبَةٍ أَجْرٌ",
+        "latin": "Fī kulli kabidin raṭbatin ajr",
+        "translation": "Pada setiap (berbuat baik kepada) makhluk yang bernyawa ada pahalanya.",
+        "source": "HR Bukhari no. 2363 dan Muslim no. 2244"
+      },
+      {
+        "type": "doa",
+        "arabicText": "مُطِرْنَا بِفَضْلِ اللَّهِ وَرَحْمَتِهِ",
+        "latin": "Muṭirnā bi faḍlillāhi wa raḥmatih",
+        "translation": "Kita diberi hujan karena karunia dan rahmat Allah.",
+        "source": "HR Bukhari no. 846 dan Muslim no. 71"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Secara umum naskah lolos. Tidak ada visual Nabi, sahabat, atau malaikat. Ketiga dalil sesuai dengan yang saya ketahui. Bacaan Arab sudah dipisah di scene sendiri (scene 8 dan 14) dan dibaca oleh `mamas`. Ada momen interaktif di scene 6. Panjangnya sekitar 360–365 kata menurut hitungan saya, jadi masih dalam batas, meski mepet di batas bawah.",
+      "Scene 2 dan 15 (sebab-akibat kurang jelas): scene 15 bilang 'Mamas selalu menutup pagar', padahal tidak pernah diceritakan siapa yang membiarkan pagar terbuka. Tambahkan satu kalimat pendek di scene 2. Contoh: 'Pagar lupa ditutup.' Atau di scene 13, Mamas mengaku: 'Tadi Mamas lupa tutup pagar, Bu.' Dengan begitu kelalaiannya punya penyelesaian yang jelas.",
+      "Scene 3 (efek suara): 'Duaaar!' sebaiknya dibacakan dengan efek petir yang pelan dan jauh, jangan keras. Ini sesuai aturan visual dan suara yang tenang. Tulis juga di visualDirection: 'suara guntur lembut, tidak mengagetkan'.",
+      "Scene 13 (kalimat terlalu panjang untuk usia 4–6): pecah kalimat hadits jadi dua. Contoh: 'Rasulullah shallallahu 'alaihi wasallam bersabda. Berbuat baik kepada makhluk bernyawa, ada pahalanya.' Kalimat 'Allah menunjukkan tempat berteduh dan air minum untuknya' juga bisa dipendekkan.",
+      "Scene 13 (pesan moral bisa lebih kena): hubungkan hadits dengan kebaikan Pak marbot yang menaruh air untuk kucing. Contoh: 'Seperti Pak marbot yang memberi Mochi minum. Itu berpahala!' Anak jadi punya contoh nyata dari ceritanya sendiri.",
+      "Summary: kalimat 'Semua adegan tidak menampilkan tokoh manusia' tidak wajib menurut pedoman, karena Mamas dan Ibu boleh digambar. Kalau memang sengaja dibuat tanpa wajah, biarkan saja. Kalau tidak, scene 12 dan 13 bisa menampilkan Mamas memeluk Mochi supaya lebih hangat.",
+      "Opsional, kalau mau menambah sedikit isi tanpa bertele-tele: di scene 12 tambahkan satu kalimat Mamas saat bertemu Mochi. Contoh: 'Mochi! Alhamdulillah!' Ini menambah emosi dan menjauhkan naskah dari batas bawah 350 kata."
+    ],
+    "humanCheck": [
+      "Dalil 1 – Ayat: QS Hud (11): 6. Teks: وَمَا مِن دَآبَّةٍ فِى ٱلْأَرْضِ إِلَّا عَلَى ٱللَّهِ رِزْقُهَا. Latin: 'Wa mā min dābbatin fil-arḍi illā 'alallāhi rizquhā'. Arti: 'Dan tidak ada satu pun makhluk bergerak di bumi melainkan dijamin Allah rezekinya.' Cek kesesuaian teks dengan mushaf. Ini hanya potongan awal ayat, jadi pastikan pemotongannya tidak mengubah makna.",
+      "Dalil 2 – Hadits: 'Fī kulli kabidin raṭbatin ajr' (فِي كُلِّ كَبِدٍ رَطْبَةٍ أَجْرٌ). Sumber: HR Bukhari no. 2363 dan Muslim no. 2244 (kisah memberi minum anjing). Cek nomor hadits, karena penomoran bisa beda antar-edisi. Cek juga parafrase di scene 13: 'berbuat baik kepada setiap makhluk bernyawa ada pahalanya'.",
+      "Dalil 3 – Doa sesudah hujan: 'Muṭirnā bi faḍlillāhi wa raḥmatih' (مُطِرْنَا بِفَضْلِ اللَّهِ وَرَحْمَتِهِ). Sumber: HR Bukhari no. 846 dan Muslim no. 71, dari Zaid bin Khalid al-Juhani. Cek nomor hadits. Perlu diingat, lafaz ini aslinya ucapan orang beriman di dalam hadits qudsi, lalu umum diamalkan sebagai dzikir sesudah hujan. Pastikan Anda nyaman menyebutnya 'doa sesudah hujan'.",
+      "Pastikan latin di scene 8 dan 14 sama persis dengan teks Arabnya, dan pelafalan suara AI Mamas benar, terutama ḍ, ṭ, dan 'ain.",
+      "Cek hasil render: kilat dan suara petir di scene 2–3 harus lembut, tanpa kedipan cepat. Adegan Mochi tersesat dan gemetar juga jangan terlalu menakutkan untuk anak 4–6 tahun.",
+      "Judul 'Mochi Hilang Saat Hujan Deras!' menurut saya bukan clickbait karena sesuai isi cerita. Pastikan thumbnail juga tidak berlebihan, misalnya tanpa ekspresi panik atau tulisan yang terlalu dramatis."
+    ]
+  }
+}

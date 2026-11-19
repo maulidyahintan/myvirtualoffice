@@ -1,0 +1,204 @@
+{
+  "id": "semut-kecil-berteriak-ayo-masuk-sarang-k-12dd",
+  "created": "2026-11-19T05:11:18.638Z",
+  "modified": "2026-11-19T09:48:42.085Z",
+  "status": "needs_script_approval",
+  "idea": {
+    "title": "Semut Kecil Berteriak, \"Ayo Masuk Sarang!\" Kisah Lembah Semut di Surat An-Naml",
+    "series": "kisah-sebelum-tidur",
+    "age": "4-6",
+    "moralMessage": "Semut kecil saja peduli dan mengingatkan teman-temannya agar selamat. Kita juga saling menjaga dan tidak menyakiti hewan kecil. Ditutup dengan doa syukur dari QS An-Naml ayat 19 (\"Rabbi auzi'ni an asykura ni'matak...\").",
+    "format": "standard",
+    "reason": "Pencarian \"hewan dalam Al-Qur'an\" hampir tidak punya pesaing berbahasa Indonesia yang bagus (Diyaz Kids ±5 views/hari, video buku cerita 11–32/hari). Versi rapi hanya ada dalam bahasa Inggris (ZaytoonClub ±188/hari). Tokoh utamanya semut, jadi sesuai arahan tanpa gambar manusia. Nabi Sulaiman dan pasukannya tidak digambar. Cukup tampilkan sudut pandang semut: tanah bergetar dan debu di kejauhan (latar desert/garden). Sebagai video standard, ini bisa menambah jam tonton YPP.",
+    "references": [
+      "QS An-Naml (27): 18–19",
+      "https://www.youtube.com/watch?v=F6E36520VsE (ZaytoonClub, Quran Animal Stories, bahasa Inggris)",
+      "https://www.youtube.com/watch?v=-XvFZmSUugM (Diyaz Kids, 5 Hewan dalam Al-Qur'an, ±5 views/hari)",
+      "https://www.youtube.com/watch?v=s9WSuERTu8k (buku anak hewan dalam Al-Qur'an, 32 views/hari)"
+    ]
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-11-19T05:11:18.638Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-11-19T09:45:48.692Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-11-19T09:45:56.608Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-11-19T09:47:22.077Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T09:48:03.292Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T09:48:03.791Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-11-19T09:48:41.694Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T09:48:42.085Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    }
+  ],
+  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "script": {
+    "title": "Semut Kecil Berteriak, \"Ayo Masuk Sarang!\" Kisah Lembah Semut di Surat An-Naml",
+    "summary": "Sore hari di taman, biskuit Mamas dikerubungi semut. Mamas mau menyiram semut-semut itu dengan air, sedangkan Mochi mencoba menangkapnya lalu bersin karena hidungnya kena tanah. Ibu menahan Mamas dan berjanji akan bercerita sebelum tidur. Malamnya, narator menceritakan kisah dari QS An-Naml ayat 18–19. Ada seekor semut kecil yang melihat tanah bergetar dan debu di kejauhan. Ia berseru agar teman-temannya masuk ke sarang supaya tidak terinjak tanpa sengaja oleh pasukan Nabi Sulaiman 'alaihissalam. Nabi Sulaiman tersenyum lalu bersyukur kepada Allah. Mamas menyesal, lalu berjanji menjaga hewan kecil dan mengingatkan Ali. Cerita ditutup dengan doa syukur dari QS An-Naml ayat 19. Nabi Sulaiman dan pasukannya tidak digambar. Kisahnya hanya diperlihatkan dari sudut pandang semut.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Assalamu'alaikum, adik-adik! Sore ini, biskuit Mamas di taman tiba-tiba dikerubungi semut.",
+        "visualDirection": "Taman sore yang tenang, Mamas duduk di tikar dan menatap kaget barisan semut di piring biskuitnya, Mochi di sampingnya."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ih, semutnya banyak sekali! Biskuit Mamas jadi kotor. Mamas siram saja pakai air, biar pergi semua!",
+        "visualDirection": "Di taman, Mamas cemberut, berdiri, lalu mengangkat gayung berisi air ke arah barisan semut."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mochi ikut melompat mau menangkap semut. Eh, hidungnya malah kena tanah. Hacih! Mochi bersin sampai terguling.",
+        "visualDirection": "Di taman, Mochi menerkam ke tanah, bersin dengan lucu, lalu terguling pelan di rumput, sementara Mamas menoleh heran."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Eh, tunggu dulu, Mas. Kalau disiram, semutnya bisa hanyut dan tenggelam. Kasihan, lho. Semut juga makhluk Allah.",
+        "visualDirection": "Ibu datang ke taman dengan langkah tenang, lalu memegang lembut tangan Mamas yang masih memegang gayung."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Tapi Bu, semut kan kecil sekali. Memangnya semut tahu kalau ada bahaya?",
+        "visualDirection": "Di taman, Mamas menurunkan gayung dan menatap Ibu dengan wajah penasaran."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Tahu, dong. Allah menceritakannya di Al-Qur'an. Nanti malam sebelum tidur, Ibu ceritakan, ya. Sekarang, biskuitnya kita angkat pelan-pelan saja.",
+        "visualDirection": "Di taman, Ibu tersenyum sambil mengangkat piring biskuit dengan hati-hati, dan semut-semut tetap berbaris aman di tanah."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Malam pun tiba. Mamas berbaring memeluk guling. Mochi meringkuk di ujung kasur. Ibu mulai bercerita. Dahulu kala, ada seorang nabi bernama Nabi Sulaiman 'alaihissalam. Allah memberinya kerajaan dan pasukan yang sangat besar. Suatu hari, pasukan Nabi Sulaiman berjalan dan sampai di sebuah lembah. Lembah itu adalah rumah bagi banyak sekali semut.",
+        "visualDirection": "Kamar malam dengan lampu redup yang hangat, Mamas memeluk guling, Mochi meringkuk, Ibu duduk di tepi kasur; lalu transisi lembut ke lembah gurun dilihat dari dekat tanah, penuh lubang sarang dan semut yang sibuk, tanpa sosok manusia."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Tanah mulai bergetar. Debu terlihat di kejauhan. Seekor semut kecil melihatnya. Ia tidak lari sendirian. Ia memikirkan teman-temannya.",
+        "visualDirection": "Di gurun, butiran pasir bergetar pelan dan kepulan debu tampak samar di cakrawala, sementara seekor semut kecil menoleh dari atas batu."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Semut itu berseru kepada semua semut. Allah menceritakan seruannya dalam Surat An-Naml ayat delapan belas. Artinya, 'Wahai semut-semut, masuklah ke sarang kalian, agar kalian tidak terinjak oleh Sulaiman dan pasukannya, sedangkan mereka tidak menyadari.' Semut-semut pun bergegas masuk ke sarang. Mereka semua selamat. Nabi Sulaiman mendengar perkataan semut itu, lalu beliau tersenyum. Beliau bersyukur kepada Allah dan berdoa.",
+        "visualDirection": "Di gurun, semut kecil berdiri di atas batu dan mengangkat antenanya, lalu barisan semut masuk ke sarang dengan rapi sampai lembah tenang dan tersiram cahaya matahari yang lembut sebagai simbol rasa syukur."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Wah, semutnya baik sekali, Bu! Dia ingat teman-temannya. Tapi tadi sore Mamas hampir menyiram semut. Mamas jadi sedih.",
+        "visualDirection": "Kembali ke kamar malam, Mamas duduk di kasur dengan mata berbinar, lalu menunduk menyesal sambil memeluk guling."
+      },
+      {
+        "type": "question",
+        "speaker": "narrator",
+        "narration": "Adik-adik, menurut kalian, apa yang sebaiknya Mamas lakukan kalau bertemu semut lagi? Coba pikirkan sebentar, ya.",
+        "visualDirection": "Kamar malam yang hening, Mamas memandang ke arah penonton dengan wajah berpikir, Mochi memiringkan kepala, lalu ada jeda tenang."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Tidak apa-apa, Mas. Untung Mamas mau berhenti. Semut kecil saja peduli dan menjaga temannya. Kita juga harus saling menjaga, dan tidak menyakiti hewan kecil. Kalau ada semut di makanan, pindahkan makanannya pelan-pelan. Jangan disiram atau diinjak.",
+        "visualDirection": "Di kamar malam, Ibu mengusap kepala Mamas dengan lembut, wajahnya teduh, dan Mamas mendengarkan sambil mengangguk."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Besok Mamas taruh remah biskuit jauh dari piring, buat semut. Mamas juga mau ingatkan Ali supaya hati-hati, tidak menginjak semut!",
+        "visualDirection": "Di kamar malam, Mamas tersenyum semangat dan mengacungkan jari, lalu Mochi menguap lebar dan mengibaskan ekornya."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Pintar, anak Ibu. Nabi Sulaiman bersyukur atas nikmat Allah. Yuk, kita baca doa syukur yang sama, dari Surat An-Naml ayat sembilan belas.",
+        "visualDirection": "Di kamar malam, Ibu dan Mamas duduk berdampingan sambil mengangkat kedua tangan bersiap berdoa."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Rabbi auzi'nī an asykura ni'matakallatī an'amta 'alayya wa 'alā wālidayya wa an a'mala ṣāliḥan tarḍāhu wa adkhilnī biraḥmatika fī 'ibādikaṣ-ṣāliḥīn.",
+        "visualDirection": "Di kamar malam yang tenang, Mamas berdoa dengan khusyuk sambil menengadahkan tangan, Ibu mendampingi, dan cahaya lampu terasa hangat."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, ya Allah, jadikan aku pandai bersyukur atas nikmat-Mu kepadaku dan kepada orang tuaku. Bantu aku berbuat baik yang Engkau ridai. Masukkan aku ke dalam golongan hamba-Mu yang saleh. Selamat tidur, adik-adik, sayangi hewan kecil, ya. Wassalamu'alaikum!",
+        "visualDirection": "Di kamar malam, Ibu menyelimuti Mamas yang mulai terpejam, Mochi tidur meringkuk, lalu lampu meredup perlahan."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "حَتَّىٰٓ إِذَآ أَتَوْا۟ عَلَىٰ وَادِ ٱلنَّمْلِ قَالَتْ نَمْلَةٌ يَٰٓأَيُّهَا ٱلنَّمْلُ ٱدْخُلُوا۟ مَسَٰكِنَكُمْ لَا يَحْطِمَنَّكُمْ سُلَيْمَٰنُ وَجُنُودُهُۥ وَهُمْ لَا يَشْعُرُونَ",
+        "latin": "Ḥattā iżā ataw 'alā wādin-namli qālat namlatuy yā ayyuhan-namludkhulū masākinakum lā yaḥṭimannakum sulaimānu wa junūduhū wa hum lā yasy'urūn.",
+        "translation": "Hingga ketika mereka sampai di lembah semut, berkatalah seekor semut, \"Wahai semut-semut, masuklah ke dalam sarang-sarangmu, agar kamu tidak diinjak oleh Sulaiman dan bala tentaranya, sedangkan mereka tidak menyadari.\"",
+        "source": "QS An-Naml (27): 18"
+      },
+      {
+        "type": "doa",
+        "arabicText": "فَتَبَسَّمَ ضَاحِكًا مِّن قَوْلِهَا وَقَالَ رَبِّ أَوْزِعْنِىٓ أَنْ أَشْكُرَ نِعْمَتَكَ ٱلَّتِىٓ أَنْعَمْتَ عَلَىَّ وَعَلَىٰ وَٰلِدَىَّ وَأَنْ أَعْمَلَ صَٰلِحًا تَرْضَىٰهُ وَأَدْخِلْنِى بِرَحْمَتِكَ فِى عِبَادِكَ ٱلصَّٰلِحِينَ",
+        "latin": "Rabbi auzi'nī an asykura ni'matakallatī an'amta 'alayya wa 'alā wālidayya wa an a'mala ṣāliḥan tarḍāhu wa adkhilnī biraḥmatika fī 'ibādikaṣ-ṣāliḥīn.",
+        "translation": "Maka dia (Sulaiman) tersenyum, tertawa karena (mendengar) perkataan semut itu, dan dia berdoa, \"Ya Tuhanku, anugerahkanlah aku ilham untuk tetap mensyukuri nikmat-Mu yang telah Engkau anugerahkan kepadaku dan kepada kedua orang tuaku, dan untuk mengerjakan kebajikan yang Engkau ridai; dan masukkanlah aku dengan rahmat-Mu ke dalam golongan hamba-hamba-Mu yang saleh.\"",
+        "source": "QS An-Naml (27): 19 (yang dibaca sebagai doa hanya bagian setelah \"Rabbi\")"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Lolos. Tidak ada visualisasi Nabi Sulaiman atau pasukannya. Kisah hanya terlihat dari sudut pandang semut, dan visualnya tertulis 'tanpa sosok manusia'. Teks Arab QS 27:18 dan 27:19 sesuai mushaf. Doa di scene 15 dibacakan oleh mamas dan berdiri sendiri. Pengantarnya di scene 14 dan artinya di scene 16 sudah dipisah.",
+      "Panjang naskah 387 kata, masih dalam batas. Alurnya runtut: konflik di taman, kisah sebelum tidur, lalu Mamas menyesal, ada pertanyaan, solusi praktis, dan doa. Perilaku negatif (mau menyiram semut) dihentikan dan diselesaikan dengan baik.",
+      "Kolom sumber bukti kedua: tulisan 'yang dibaca sebagai doa hanya bagian setelah \"Rabbi\"' kurang tepat, karena kata 'Rabbi' ikut dibaca. Ganti menjadi: 'QS An-Naml (27): 19 — yang dibaca sebagai doa mulai dari \"Rabbi auzi'nī...\" sampai akhir ayat'.",
+      "Scene 8 (opsional, untuk kehati-hatian): kalimat 'Tanah mulai bergetar. Debu terlihat di kejauhan.' tidak ada di ayat. Ini dramatisasi, jadi sebaiknya dibuat lebih umum agar tidak terkesan menambah kisah. Contoh: 'Seekor semut kecil melihat pasukan besar itu datang.' Visual debu samar di cakrawala tetap boleh.",
+      "Scene 9 (opsional): 'Mereka semua selamat.' tidak disebut tegas dalam ayat, walaupun tersirat. Sebaiknya diganti dengan kalimat yang aman, misalnya 'Semut-semut pun bergegas masuk ke sarang.' saja, atau 'Semut-semut pun aman di sarangnya.'",
+      "Scene 16 (opsional): terjemahan ringkasnya menghilangkan kata 'dengan rahmat-Mu'. Saran: 'Masukkan aku, dengan rahmat-Mu, ke dalam golongan hamba-Mu yang saleh.'",
+      "Scene 7 (opsional): narator berkata 'Ibu mulai bercerita', tapi yang bercerita tetap suara narator. Supaya tidak membingungkan, cukup tulis 'Ibu pun bercerita.' lalu lanjutkan. Alternatifnya, tambahkan satu kalimat pendek dari Ibu sebagai pembuka kisah.",
+      "Scene 2 (visual, minor): gayung tiba-tiba ada di taman. Tambahkan detail ember atau gayung di dekat tanaman, supaya masuk akal."
+    ],
+    "humanCheck": [
+      "Dalil 1: QS An-Naml (27): 18. Cocokkan teks Arab 'حَتَّىٰٓ إِذَآ أَتَوْا۟ عَلَىٰ وَادِ ٱلنَّمْلِ ... وَهُمْ لَا يَشْعُرُونَ', latinnya, dan terjemahan Kemenag 'Hingga ketika mereka sampai di lembah semut...' dengan mushaf atau Qur'an Kemenag.",
+      "Dalil 2: QS An-Naml (27): 19. Cocokkan teks Arab 'فَتَبَسَّمَ ضَاحِكًا مِّن قَوْلِهَا وَقَالَ رَبِّ أَوْزِعْنِىٓ ... فِى عِبَادِكَ ٱلصَّٰلِحِينَ' dan terjemahan Kemenag. Pastikan juga transliterasi doa di scene 15 ('Rabbi auzi'nī an asykura ni'matakallatī ... fī 'ibādikaṣ-ṣāliḥīn') dibaca dengan benar oleh pengisi suara.",
+      "Klaim scene 7 bahwa Allah memberi Nabi Sulaiman kerajaan dan pasukan besar. Rujukannya QS An-Naml 16–17 dan QS Shad 35. Pastikan Anda nyaman dengan ringkasan ini.",
+      "Detail dramatisasi yang tidak ada di ayat: 'tanah bergetar', 'debu di kejauhan' (scene 8), dan 'mereka semua selamat' (scene 9). Putuskan apakah dipertahankan atau dihaluskan.",
+      "Terjemahan ringkas doa di scene 16 dan terjemahan ringkas ayat 18 di scene 9 adalah parafrase. Pastikan maknanya tidak bergeser.",
+      "Pesan praktis 'taruh remah biskuit untuk semut' (scene 13). Pastikan Anda setuju dengan saran ini untuk orang tua penonton."
+    ]
+  }
+}
