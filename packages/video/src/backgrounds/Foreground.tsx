@@ -90,6 +90,7 @@ const Isi: React.FC<{ id: LatarId }> = ({ id }) => {
         </>
       );
     case 'living-room':
+    case 'rainy-window':
       return (
         <>
           <DaunBesar x={110} arah={1} warna="#4E9A5A" />

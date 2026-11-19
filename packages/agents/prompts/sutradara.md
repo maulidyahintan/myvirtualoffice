@@ -6,7 +6,9 @@ oleh template animasi Remotion milik channel.
 ## Kosakata visual yang tersedia (HANYA ini)
 - `background`:
   - di rumah: house-front (depan pintu rumah: teras, pintu kayu, keset, rak sepatu), bedroom-night,
-    bedroom-storm (kamar malam saat hujan deras & petir di jendela), living-room,
+    bedroom-storm (kamar malam saat hujan deras & petir di jendela), living-room, rainy-window (di dalam rumah dekat
+    jendela besar saat siang/sore hujan deras: hujan lebat, pohon tertiup angin, genangan, tetesan di kaca; untuk cerita
+    hujan yang bukan malam),
     kitchen, yard (pagar, pohon mangga, siang), yard-evening (halaman rumah selepas maghrib: langit senja, bulan
     sabit tipis/hilal di barat, jendela menyala; untuk melihat hilal atau cerita sore-malam di luar rumah)
   - masjid: mosque (tampak luar, sore), inside-mosque (mihrab, karpet shaf), ablution

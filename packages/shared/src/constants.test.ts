@@ -17,6 +17,11 @@ describe('school backgrounds', () => {
     for (const background of ['school', 'school-gate', 'school-yard', 'school-canteen'] as const) expect(BACKGROUNDS).toContain(background);
   });
 
+  it('has a rainy window for stories about heavy rain', () => {
+    expect(BACKGROUNDS).toContain('rainy-window');
+    expect(BACKGROUND_LABEL['rainy-window']).toBe('dekat jendela saat hujan deras');
+  });
+
   it('has an evening yard for seeing the new moon', () => {
     expect(BACKGROUNDS).toContain('yard-evening');
     expect(BACKGROUND_LABEL['yard-evening']).toBe('halaman rumah senja');
