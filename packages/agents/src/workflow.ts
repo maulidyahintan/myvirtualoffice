@@ -54,6 +54,7 @@ import {
 } from '@kantor/shared';
 import { fetchSurah, BASMALAH } from './quran.ts';
 import { runAgent } from './run-agent.ts';
+import { ownerRequestLines } from './researchRequest.ts';
 import { AiVoiceUnavailable, speak, wavSeconds, type SpokenVoice } from './tts.ts';
 import { IllustrationUnavailable, drawPicture, illustrationReady } from './illustrate.ts';
 import {
@@ -116,7 +117,7 @@ export async function research(guidance?: string, minIdeas = 3) {
       `Tanggal hari ini: ${new Date().toISOString().slice(0, 10)}.`,
       `Seri yang tersedia:\n${seriesList()}`,
       oldReport ? `Laporan performa terakhir dari Channel Manager:\n${oldReport}` : '',
-      guidance ? `Arahan khusus dari pemilik channel: ${guidance}` : '',
+      ...ownerRequestLines(guidance),
       `Lakukan riset dan usulkan minimal ${minIdeas} ide episode.`,
     ]
       .filter(Boolean)
