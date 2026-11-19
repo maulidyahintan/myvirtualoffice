@@ -19,6 +19,11 @@ import { Mochi } from './Mochi';
 import { lipLick, sparkleTwinkle } from './craving';
 import { childScratchArms, questionMarkBob, scratchHeadTilt, SCRATCH_HEAD_DUCK_PX, SCRATCH_SHOULDER_LIFT_PX } from './scratchingHead';
 import { BlockTower } from './BlockTower';
+import { BeeFlower, PointingFinger } from './BeeFlower';
+import { curiousHead, leanAngle, leanTransform, pointingArms } from './pointingAtBee';
+
+/** Without a known start the child is already leaning in and the bee already circles the flower. */
+const BEE_CIRCLING = Number.POSITIVE_INFINITY;
 import { Face } from './Face';
 import { SleepingInBed } from './SleepingInBed';
 import { childSleepArms } from './sleepMotion';
@@ -307,6 +312,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
     }
     case 'kicking-ball':
       return kickArms(r.actionFrames ?? 0, f);
+    case 'pointing-at-bee':
+      return pointingArms(r.actionFrames ?? BEE_CIRCLING, f);
     case 'shaking-blanket':
       return shakingBlanketArms(r.actionFrames ?? f, CHILD_BLANKET_RIG);
     case 'hugging-knees':
@@ -397,9 +404,19 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   const blocksCollapsing = r.action === 'blocks-collapsing';
   // looking down: sad, reading, hugging the knees; a little down at the treat or the blocks
   const lookingDown = (isSadLike(expression) && !underBlanket) || r.action === 'reading-quran' || huggingKnees;
-  const gazeDown = lookingDown ? 1 : Number(craving || stacking) * 0.7;
-  const gazeX = craving || blocksCollapsing || stacking || r.action === 'kicking-ball' ? 1 : r.lihatX;
-  const bodyTransform = sitting ? 'translate(0 64)' : undefined;
+  let gazeDown = lookingDown ? 1 : Number(craving || stacking) * 0.7;
+  // curious about the bee: leaning towards the flower, the head tilted and the eyes on the bee
+  const pointingBee = r.action === 'pointing-at-bee';
+  const beeElapsed = r.actionFrames ?? BEE_CIRCLING;
+  const curious = pointingBee ? curiousHead(beeElapsed) : null;
+  if (curious) {
+    gazeDown = curious.gazeY;
+    miring += curious.tiltDeg;
+    turun += curious.duckPx;
+  }
+  const gazeX = craving || blocksCollapsing || stacking || pointingBee || r.action === 'kicking-ball' ? 1 : r.lihatX;
+  let bodyTransform = sitting ? 'translate(0 64)' : undefined;
+  if (pointingBee) bodyTransform = leanTransform(leanAngle(beeElapsed, f));
   const licked = r.carriedCat === 'licking';
   // sitting with the head resting low over the knees; leaning away, giggling, while Mochi licks the cheek
   if (huggingKnees) turun += 8;
@@ -595,6 +612,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {shakingPillow ? <ShakenPillow elapsed={r.actionFrames ?? f} /> : null}
       {backArmInFront ? tangan(false) : null}
       {tangan(true)}
+      {pointingBee ? <PointingFinger pose={pose.kanan} skin={k.kulit} outline={k.garis} /> : null}
 
       {/* mushaf terbuka di depan dada, dipegang kedua tangan */}
       {r.action === 'reading-quran' ? (
@@ -613,6 +631,14 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       ) : null}
     </g>
   );
+  if (pointingBee) {
+    return (
+      <g>
+        {body}
+        <BeeFlower f={f} elapsed={beeElapsed} />
+      </g>
+    );
+  }
   if (lyingOnSide) return <LyingOnRightSide f={f} elapsed={rolledFrames}>{body}</LyingOnRightSide>;
   if (!lyingInBed) return body;
   return (
