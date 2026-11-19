@@ -1,0 +1,16 @@
+{
+  "name": "pointing-at-sky",
+  "description": "Mamas mendongak dan mengangkat satu tangan tinggi, jarinya menunjuk ke langit arah bulan sabit, badan sedikit berjinjit karena senang.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "bulan-sabit-muncul-mamas-baca-doa-meliha-bf0d",
+      "scene": 1
+    }
+  ],
+  "status": "requested",
+  "created": "2026-11-18T06:49:59.751Z",
+  "updated": "2026-11-18T06:49:59.751Z"
+}
