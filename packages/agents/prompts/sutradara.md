@@ -111,10 +111,12 @@ oleh template animasi Remotion milik channel.
   kanan: tangan kanan di bawah pipi, kepala di bantal, kaki sedikit ditekuk, mata masih terbuka; di
   bedroom-night/bedroom-storm otomatis di atas kasur; pakai expression "calm"/"happy"; cocok saat Ibu mengajarkan
   adab tidur sesuai sunnah, miring ke kanan, sebelum berdoa tidur).
-- Mamas saja: `praying-hastily` (shalat terburu-buru: berdiri bersedekap, rukuk, dan sujud bergantian cepat sekali,
-  kepala sesekali menoleh ke luar seperti teringat lapangan). Untuk cerita teguran "shalat jangan buru-buru" di
-  mosque/inside-mosque/living-room, pakai expression "thinking"/"happy"; sesudahnya tunjukkan shalat yang tenang
-  dengan `praying`.
+- Anak (Mamas/friend): `performing-salah` (shalat dengan tenang, digambar dari samping di atas sajadah menghadap
+  kiblat: berdiri bersedekap, rukuk, i'tidal, sujud, duduk di antara dua sujud, sujud lagi, tiap gerakan tuma'ninah).
+  Pakai untuk adegan SHALAT (gerakan shalat). `praying` hanya untuk BERDOA (menengadahkan tangan), bukan shalat.
+- Mamas saja: `praying-hastily` (shalat terburu-buru dari samping: gerakan yang sama bergantian cepat sekali,
+  kepala sesekali menoleh ke belakang seperti teringat lapangan). Untuk cerita teguran "shalat jangan buru-buru" di
+  mosque/inside-mosque/living-room; sesudahnya tunjukkan shalat yang tenang dengan `performing-salah`.
 - Mamas/Mother: `shaking-blanket` (berdiri memegang ujung atas selimut dengan kedua tangan lalu mengibaskannya
   naik-turun beberapa kali; kibasan kuat membuat selimut melayang pelan lalu jatuh perlahan, berulang; selimutnya
   ikut tergambar; cocok di bedroom-night saat merapikan kasur, bangun tidur, atau membersihkan debu dari selimut).

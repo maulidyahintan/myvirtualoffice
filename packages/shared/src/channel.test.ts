@@ -123,6 +123,11 @@ describe('canPerform', () => {
     for (const character of ['friend', 'mother', 'mochi'] as const) expect(canPerform(character, 'praying-hastily')).toBe(false);
   });
 
+  it('lets both children perform the prayer, but not Mother or Mochi', () => {
+    for (const character of ['mamas', 'friend'] as const) expect(canPerform(character, 'performing-salah')).toBe(true);
+    for (const character of ['mother', 'mochi'] as const) expect(canPerform(character, 'performing-salah')).toBe(false);
+  });
+
   it('lets only Mamas do wudhu at the tap', () => {
     expect(canPerform('mamas', 'doing-wudhu')).toBe(true);
     for (const character of ['friend', 'mother', 'mochi'] as const) expect(canPerform(character, 'doing-wudhu')).toBe(false);
