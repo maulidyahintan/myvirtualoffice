@@ -1,7 +1,7 @@
 {
   "id": "kenapa-shalat-kita-lima-waktu-hadiah-dar-f9e5",
   "created": "2026-11-14T02:36:16.636Z",
-  "modified": "2026-11-19T05:30:01.778Z",
+  "modified": "2026-11-19T09:48:45.731Z",
   "status": "needs_video_approval",
   "idea": {
     "title": "Kenapa Shalat Kita Lima Waktu? Hadiah dari Malam Isra Mi'raj",
@@ -307,6 +307,21 @@
     },
     {
       "time": "2026-11-19T05:30:01.778Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-19T09:44:44.136Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-11-19T09:44:45.326Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-19T09:48:45.731Z",
       "by": "video-creator",
       "message": "Video siap ditonton & disetujui"
     }
@@ -1192,6 +1207,6 @@
         "duration": 34.5
       }
     ],
-    "time": "2026-11-19T05:30:01.777Z"
+    "time": "2026-11-19T09:48:45.730Z"
   }
 }
