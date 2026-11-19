@@ -1,10 +1,9 @@
 // Suara AI gratis: Gemini TTS lewat API key Google AI Studio. Dipakai dengan proyek TANPA akun penagihan,
 // jadi tidak pernah ada biaya — kalau jatah gratis habis, Google menolak (429) dan adegan sisanya
 // direkam sendiri oleh pemilik channel.
-import { AI_VOICES, aiVoiceUsage, loadConfig, quotaResetText, saveAiVoiceUsage, type Speaker } from '@kantor/shared';
+import { AI_VOICE_MODELS, aiVoiceFor, aiVoiceModelLabel, aiVoiceModelOrder, aiVoiceUsage, loadConfig, quotaResetText, saveAiVoiceUsage, type Speaker } from '@kantor/shared';
 
-/** Newest first; the first one that exists for this key is remembered in the usage file. */
-const MODELS = ['gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-preview-tts'];
+const MODELS = AI_VOICE_MODELS;
 const SAMPLE_RATE = 24_000;
 const WAV_HEADER_BYTES = 44;
 const BYTES_PER_SAMPLE = 2;
@@ -43,21 +42,39 @@ export function wavSeconds(file: Buffer): number {
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
-/** Speak one scene's narration in the speaker's voice; returns a WAV file. */
-export async function speak(text: string, speaker: Speaker): Promise<Buffer> {
+/** Google now and then answers without any audio; it usually works when asked again. */
+const NO_AUDIO_RETRIES = 2;
+
+/** A generated voice and the model that spoke it (the pitch to apply depends on it, see aiVoiceFor). */
+export interface SpokenVoice {
+  audio: Buffer;
+  model: string;
+}
+
+/**
+ * Speak one scene's narration in the speaker's voice as a WAV file. `episodeModel` keeps an episode on the
+ * model its other AI voices came from: when that model is used up, it waits instead of switching voice.
+ */
+export async function speak(text: string, speaker: Speaker, episodeModel?: string): Promise<SpokenVoice> {
   const key = process.env.GEMINI_API_KEY?.trim();
   if (!key) throw new AiVoiceUnavailable('GEMINI_API_KEY belum diisi di .env');
   const usage = aiVoiceUsage();
   if (usage.exhaustedAt) throw new AiVoiceUnavailable(`Jatah suara AI gratis hari ini sudah habis; terisi lagi ${quotaResetText(new Date(), loadConfig().timeZone)}`);
 
-  const { voice, style } = AI_VOICES[speaker];
   const forced = process.env.GEMINI_TTS_MODEL?.trim();
-  const ordered = forced ? [forced] : usage.model ? [usage.model, ...MODELS.filter((m) => m !== usage.model)] : MODELS;
-  const models = ordered.filter((m) => !usage.exhaustedModels?.includes(m));
-  const body = JSON.stringify({
-    contents: [{ parts: [{ text: `${style}: ${spoken(text)}` }] }],
-    generationConfig: { responseModalities: ['AUDIO'], speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: voice } } } },
-  });
+  const models = aiVoiceModelOrder(MODELS, { exhausted: usage.exhaustedModels, forced, episodeModel });
+  if (!models.length && episodeModel) {
+    throw new AiVoiceUnavailable(
+      `Episode ini sudah memakai suara ${aiVoiceModelLabel(episodeModel)}, dan jatahnya habis hari ini; supaya suaranya tidak tercampur, lanjutkan setelah terisi lagi ${quotaResetText(new Date(), loadConfig().timeZone)}`,
+    );
+  }
+  const bodyFor = (model: string) => {
+    const { voice, style } = aiVoiceFor(speaker, model);
+    return JSON.stringify({
+      contents: [{ parts: [{ text: `${style}: ${spoken(text)}` }] }],
+      generationConfig: { responseModalities: ['AUDIO'], speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: voice } } } },
+    });
+  };
 
   for (const model of models) {
     // per-minute limits are short waits; the daily limit means stop for today
@@ -65,16 +82,19 @@ export async function speak(text: string, speaker: Speaker): Promise<Buffer> {
       const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
         method: 'POST',
         headers: { 'content-type': 'application/json', 'x-goog-api-key': key },
-        body,
+        body: bodyFor(model),
       });
       const raw = await res.text();
       if (res.ok) {
         const data = JSON.parse(raw) as { candidates?: { content?: { parts?: { inlineData?: { data?: string } }[] } }[] };
         const b64 = data.candidates?.[0]?.content?.parts?.find((p) => p.inlineData?.data)?.inlineData?.data;
-        if (!b64) throw new Error('Suara AI tidak mengembalikan audio');
+        if (!b64) {
+          if (attempt < NO_AUDIO_RETRIES) continue;
+          throw new AiVoiceUnavailable(`Google tidak mengirim suara (sudah dicoba ${NO_AUDIO_RETRIES + 1} kali); coba lagi sebentar lagi, atau ubah sedikit kalimat adegannya`);
+        }
         const now = aiVoiceUsage();
         saveAiVoiceUsage({ ...now, model, requests: now.requests + 1, characters: now.characters + text.length });
-        return wav(Buffer.from(b64, 'base64'));
+        return { audio: wav(Buffer.from(b64, 'base64')), model };
       }
       if (res.status === 404) break; // model not available for this key → try the next one
       if (res.status === 429) {
@@ -99,7 +119,12 @@ export async function speak(text: string, speaker: Speaker): Promise<Buffer> {
       throw new Error(`Suara AI gagal (${res.status}): ${raw.slice(0, 200)}`);
     }
   }
-  if (aiVoiceUsage().exhaustedModels?.length) {
+  const exhausted = aiVoiceUsage().exhaustedModels ?? [];
+  if (episodeModel && exhausted.includes(episodeModel)) {
+    throw new AiVoiceUnavailable(`Jatah suara ${aiVoiceModelLabel(episodeModel)} habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi ${quotaResetText(new Date(), loadConfig().timeZone)}`);
+  }
+  // only when every model is used up is the whole day done (one used-up model still leaves the other)
+  if (MODELS.every((model) => exhausted.includes(model))) {
     saveAiVoiceUsage({ ...aiVoiceUsage(), exhaustedAt: new Date().toISOString() });
     throw new AiVoiceUnavailable(`Jatah suara AI gratis hari ini sudah habis (±10 adegan per model per hari); terisi lagi ${quotaResetText(new Date(), loadConfig().timeZone)}`);
   }

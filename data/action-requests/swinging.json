@@ -1,0 +1,16 @@
+{
+  "name": "swinging",
+  "description": "Ali duduk di dudukan ayunan, kedua tangan memegang tali, lalu berayun maju-mundur pelan dengan kaki terjulur saat maju dan ditekuk saat mundur.",
+  "characters": [
+    "friend"
+  ],
+  "scenes": [
+    {
+      "episodeId": "rebutan-ayunan-dengan-ali-mamas-belajar--4bca",
+      "scene": 8
+    }
+  ],
+  "status": "requested",
+  "created": "2026-11-19T05:11:19.952Z",
+  "updated": "2026-11-19T05:11:19.952Z"
+}

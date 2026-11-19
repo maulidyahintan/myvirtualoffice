@@ -10,10 +10,9 @@
       "scene": 4
     }
   ],
-  "status": "ready",
+  "status": "approved",
   "created": "2026-11-18T01:49:18.087Z",
-  "updated": "2026-11-18T02:17:42.733Z",
-  "note": "Saya buat aksi `grooming-tail` untuk Mochi. Mochi duduk, lalu dalam 1 detik menarik ekor oranyenya ke depan dengan kaki depan yang terangkat. Setelah itu ia menunduk dan memiringkan kepala, lalu menjilat ekornya dua kali pelan-pelan dengan mata setengah terpejam yang cuek. Lalu kepalanya terangkat dan matanya terbuka untuk melirik Mamas seolah tidak terjadi apa-apa, dan pola ini berulang. Pemeriksaan tipe di ketiga paket dan seluruh test lolos, tapi klip contohnya belum saya lihat, jadi posisi ujung ekor terhadap lidah perlu dicek di hasil render.",
-  "branch": "action/grooming-tail",
+  "updated": "2026-11-19T05:10:43.275Z",
+  "note": "Sudah digabung ke proyek dan siap dipakai Sutradara.",
   "sample": "aksi-grooming-tail.mp4"
 }

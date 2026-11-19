@@ -88,7 +88,8 @@ export function aiVoiceUsage(now = new Date()): AiVoiceUsage {
   const today = quotaDay(now);
   try {
     const usage = JSON.parse(fs.readFileSync(usageFile(), 'utf8')) as AiVoiceUsage;
-    return usage.date === today ? usage : { date: today, requests: 0, characters: 0, model: usage.model };
+    // a new quota day starts fresh: every model has its quota again, so none is remembered as the one in use
+    return usage.date === today ? usage : { date: today, requests: 0, characters: 0 };
   } catch {
     // no usage yet (or an unreadable file): a fresh day
     return { date: today, requests: 0, characters: 0 };

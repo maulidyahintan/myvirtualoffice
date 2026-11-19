@@ -1,8 +1,8 @@
 {
   "id": "kenapa-shalat-kita-lima-waktu-hadiah-dar-f9e5",
   "created": "2026-11-14T02:36:16.636Z",
-  "modified": "2026-11-19T04:53:27.961Z",
-  "status": "needs_audio",
+  "modified": "2026-11-19T09:48:45.731Z",
+  "status": "needs_video_approval",
   "idea": {
     "title": "Kenapa Shalat Kita Lima Waktu? Hadiah dari Malam Isra Mi'raj",
     "series": "asbabun-nuzul",
@@ -259,9 +259,74 @@
       "time": "2026-11-19T04:53:27.961Z",
       "by": "pengisi-suara",
       "message": "11 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-11-19T05:01:16.264Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-11-19T05:01:17.115Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-19T05:05:17.996Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-19T05:10:43.276Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"grooming-tail\" sudah tersedia untuk adegan 4; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-19T06:00:00.000Z",
+      "by": "pemilik",
+      "message": "Adegan dirapikan: shalat berjamaah bersama Ali (rukuk & sujud dari samping), obrolan dengan Ibu pindah ke depan masjid, ekspresi & benda disesuaikan; adegan 6 perlu suara baru"
+    },
+    {
+      "time": "2026-11-19T05:24:29.571Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 1 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-11-19T05:24:43.071Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 6 diisi suara AI (1/1)"
+    },
+    {
+      "time": "2026-11-19T05:24:43.072Z",
+      "by": "pengisi-suara",
+      "message": "1 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-11-19T05:25:10.886Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-19T05:30:01.778Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-19T09:44:44.136Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-11-19T09:44:45.326Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-19T09:48:45.731Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
     }
   ],
-  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
+  "statusNote": "Video siap ditonton & disetujui",
   "script": {
     "title": "Kenapa Shalat Kita Lima Waktu? Hadiah dari Malam Isra Mi'raj",
     "summary": "Mamas menunda shalat Ashar karena asyik main bola, lalu shalat dengan terburu-buru. Setelah shalat, Ibu bercerita di dalam masjid. Kisahnya disampaikan narator: shalat diwajibkan pada malam Isra Mi'raj. Awalnya 50 waktu, lalu menjadi 5 waktu, tetapi pahalanya tetap seperti 50 (HR. Bukhari no. 349, Muslim no. 162). Mamas berniat menjaga shalat lima waktu. Ia membaca QS. Al-Isra: 1, lalu berdoa dengan QS. Ibrahim: 40. Nabi ﷺ, malaikat, dan Buraq tidak digambar. Visual kisahnya hanya langit malam, gurun, dan cahaya.",
@@ -451,6 +516,12 @@
           "expression": "surprised",
           "at": "lalu adzan Ashar"
         }
+      ],
+      "cutaways": [
+        {
+          "background": "mosque",
+          "at": "lalu adzan Ashar"
+        }
       ]
     },
     {
@@ -469,14 +540,8 @@
       ],
       "actions": [
         {
-          "character": "friend",
-          "action": "holding",
-          "heldItem": "ball"
-        },
-        {
           "character": "mamas",
-          "action": "playing",
-          "heldItem": "ball"
+          "action": "playing"
         },
         {
           "character": "mochi",
@@ -501,13 +566,7 @@
       "actions": [
         {
           "character": "mamas",
-          "action": "playing",
-          "heldItem": "ball"
-        },
-        {
-          "character": "friend",
-          "action": "holding",
-          "heldItem": "ball"
+          "action": "playing"
         },
         {
           "character": "mochi",
@@ -516,14 +575,9 @@
       ],
       "moods": [
         {
-          "character": "mamas",
+          "character": "friend",
           "expression": "thinking",
           "at": "Kenapa sih"
-        },
-        {
-          "character": "friend",
-          "expression": "surprised",
-          "at": "Satu gol lagi"
         }
       ]
     },
@@ -559,6 +613,11 @@
           "character": "mochi",
           "action": "startled",
           "at": "Mochi melompat"
+        },
+        {
+          "character": "mochi",
+          "action": "grooming-tail",
+          "at": "pura-pura sibuk"
         }
       ],
       "requestedAction": {
@@ -631,11 +690,11 @@
     {
       "type": "story",
       "speaker": "narrator",
-      "narration": "Mamas ikut shalat berjamaah. Tapi gerakannya cepat sekali, karena pikirannya masih di lapangan. Selesai shalat, Ibu mengajak Mamas duduk di pojok masjid.",
+      "narration": "Mamas dan Ali ikut shalat Ashar berjamaah. Ali shalat dengan tenang. Tapi gerakan Mamas cepat sekali, karena pikirannya masih di lapangan. Selesai shalat, Ibu sudah menunggu di depan masjid.",
       "background": "inside-mosque",
       "characters": [
         "mamas",
-        "mother"
+        "friend"
       ],
       "expression": "calm",
       "props": [
@@ -643,9 +702,17 @@
       ],
       "actions": [
         {
+          "character": "friend",
+          "action": "performing-salah"
+        },
+        {
+          "character": "mamas",
+          "action": "performing-salah"
+        },
+        {
           "character": "mamas",
           "action": "praying-hastily",
-          "at": "Tapi gerakannya"
+          "at": "Tapi gerakan Mamas"
         },
         {
           "character": "mamas",
@@ -653,8 +720,8 @@
           "at": "Selesai shalat"
         },
         {
-          "character": "mother",
-          "action": "approaching",
+          "character": "friend",
+          "action": "praying",
           "at": "Selesai shalat"
         }
       ],
@@ -675,7 +742,7 @@
       "type": "story",
       "speaker": "mother",
       "narration": "Mas, tadi shalatnya buru-buru, seperti dikejar kucing. Padahal shalat itu hadiah istimewa dari Allah. Mau tahu ceritanya?",
-      "background": "inside-mosque",
+      "background": "mosque",
       "characters": [
         "mamas",
         "mother"
@@ -705,7 +772,7 @@
       "type": "story",
       "speaker": "narrator",
       "narration": "Dahulu, pada suatu malam, Allah memperjalankan Nabi Muhammad shallallahu 'alaihi wa sallam. Dari Masjidil Haram di Makkah, sampai Masjidil Aqsa di Palestina. Peristiwa ini disebut Isra. Lalu Nabi dinaikkan ke langit yang sangat tinggi. Itulah Mi'raj. Di sanalah Allah mewajibkan shalat untuk kita.",
-      "background": "inside-mosque",
+      "background": "mosque",
       "characters": [
         "mamas",
         "mother"
@@ -722,7 +789,7 @@
           "until": "Dari Masjidil Haram"
         },
         {
-          "background": "mosque",
+          "background": "desert",
           "at": "Dari Masjidil Haram",
           "until": "Peristiwa ini"
         },
@@ -748,7 +815,7 @@
       "type": "story",
       "speaker": "narrator",
       "narration": "Awalnya, shalat diwajibkan lima puluh kali sehari semalam. Dalam perjalanan pulang, Nabi Musa 'alaihissalam berpesan, umatmu tidak akan sanggup. Maka Nabi memohon keringanan kepada Allah, berkali-kali. Akhirnya, shalat menjadi lima waktu. Tetapi pahalanya tetap seperti lima puluh! Setiap shalat dihitung sepuluh.",
-      "background": "inside-mosque",
+      "background": "mosque",
       "characters": [
         "mamas",
         "mother"
@@ -786,7 +853,7 @@
       "type": "question",
       "speaker": "narrator",
       "narration": "Adik-adik, Allah sudah memberi keringanan yang begitu besar. Menurut kalian, apa yang harus Mamas lakukan dengan hadiah ini? Coba pikirkan dulu, ya...",
-      "background": "inside-mosque",
+      "background": "mosque",
       "characters": [
         "mamas",
         "mother"
@@ -807,7 +874,7 @@
       "type": "story",
       "speaker": "mamas",
       "narration": "Wah, dari lima puluh jadi lima! Ibu, Mamas malu tadi buru-buru. Mulai sekarang, Mamas mau jaga shalat lima waktu. Tepat waktu, pelan-pelan, dan tidak ditunda karena main bola!",
-      "background": "inside-mosque",
+      "background": "mosque",
       "characters": [
         "mamas",
         "mother"
@@ -838,10 +905,6 @@
           "character": "mamas",
           "expression": "happy",
           "at": "Mulai sekarang"
-        },
-        {
-          "character": "mother",
-          "expression": "calm"
         }
       ]
     },
@@ -849,7 +912,7 @@
       "type": "story",
       "speaker": "mother",
       "narration": "Masyaallah, itu jawaban yang tepat, Mas. Shalat yang dijaga adalah cara kita berterima kasih kepada Allah. Kisah malam Isra itu Allah sebutkan di awal Surah Al-Isra. Yuk, Mas baca ayat pertamanya.",
-      "background": "inside-mosque",
+      "background": "mosque",
       "characters": [
         "mamas",
         "mother"
@@ -878,7 +941,7 @@
       "type": "prayer",
       "speaker": "mamas",
       "narration": "Subḥānalladzī asrā bi'abdihī lailam minal-masjidil-ḥarāmi ilal-masjidil-aqṣalladzī bāraknā ḥaulahū linuriyahū min āyātinā, innahū huwas-samī'ul-baṣīr.",
-      "background": "inside-mosque",
+      "background": "mosque",
       "characters": [
         "mamas",
         "mother"
@@ -905,7 +968,7 @@
       "type": "story",
       "speaker": "mother",
       "narration": "Artinya: Mahasuci Allah, yang telah memperjalankan hamba-Nya pada malam hari, dari Masjidil Haram ke Masjidil Aqsa, yang telah Kami berkahi sekelilingnya, agar Kami perlihatkan kepadanya sebagian tanda-tanda kebesaran Kami. Sesungguhnya Dia Maha Mendengar, Maha Melihat. Sekarang, yuk kita berdoa agar dimudahkan menjaga shalat.",
-      "background": "inside-mosque",
+      "background": "mosque",
       "characters": [
         "mamas",
         "mother"
@@ -936,7 +999,7 @@
       "type": "prayer",
       "speaker": "mamas",
       "narration": "Rabbij'alnī muqīmash-shalāti wa min dzurriyyatī, rabbanā wa taqabbal du'ā'.",
-      "background": "inside-mosque",
+      "background": "mosque",
       "characters": [
         "mamas",
         "mother"
@@ -1025,7 +1088,7 @@
     "audio/kenapa-shalat-kita-lima-waktu-hadiah-dar-f9e5-adegan-3-ai-mwlrneyf.wav",
     "audio/kenapa-shalat-kita-lima-waktu-hadiah-dar-f9e5-adegan-4-ai-mwn2nzu3.wav",
     "audio/kenapa-shalat-kita-lima-waktu-hadiah-dar-f9e5-adegan-5-ai-mwn2o8kb.wav",
-    "audio/kenapa-shalat-kita-lima-waktu-hadiah-dar-f9e5-adegan-6-ai-mwn2ofkx.wav",
+    "audio/kenapa-shalat-kita-lima-waktu-hadiah-dar-f9e5-adegan-6-ai-mwn3vnwe.wav",
     "audio/kenapa-shalat-kita-lima-waktu-hadiah-dar-f9e5-adegan-7-ai-mwn2om5y.wav",
     "audio/kenapa-shalat-kita-lima-waktu-hadiah-dar-f9e5-adegan-8-ai-mwn2pyxp.wav",
     "audio/kenapa-shalat-kita-lima-waktu-hadiah-dar-f9e5-adegan-9-ai-mwn2q951.wav",
@@ -1073,5 +1136,77 @@
     false,
     true
   ],
-  "recordingMode": "per-scene"
+  "recordingMode": "per-scene",
+  "audioFile": "audio/kenapa-shalat-kita-lima-waktu-hadiah-dar-f9e5-gabung.wav",
+  "render": {
+    "video": "kenapa-shalat-kita-lima-waktu-hadiah-dar-f9e5.mp4",
+    "thumbnail": "kenapa-shalat-kita-lima-waktu-hadiah-dar-f9e5.png",
+    "scenes": [
+      {
+        "start": 5,
+        "duration": 17.033333333333335
+      },
+      {
+        "start": 22.033333333333335,
+        "duration": 8.166666666666666
+      },
+      {
+        "start": 30.2,
+        "duration": 13.333333333333334
+      },
+      {
+        "start": 43.53333333333333,
+        "duration": 21.533333333333335
+      },
+      {
+        "start": 65.06666666666666,
+        "duration": 20.266666666666666
+      },
+      {
+        "start": 85.33333333333333,
+        "duration": 23.1
+      },
+      {
+        "start": 108.43333333333334,
+        "duration": 17.166666666666668
+      },
+      {
+        "start": 125.6,
+        "duration": 40.5
+      },
+      {
+        "start": 166.1,
+        "duration": 35.1
+      },
+      {
+        "start": 201.2,
+        "duration": 20.233333333333334
+      },
+      {
+        "start": 221.43333333333334,
+        "duration": 26.966666666666665
+      },
+      {
+        "start": 248.4,
+        "duration": 23.566666666666666
+      },
+      {
+        "start": 271.96666666666664,
+        "duration": 28.666666666666668
+      },
+      {
+        "start": 300.6333333333333,
+        "duration": 35.93333333333333
+      },
+      {
+        "start": 336.56666666666666,
+        "duration": 19.633333333333333
+      },
+      {
+        "start": 356.2,
+        "duration": 34.5
+      }
+    ],
+    "time": "2026-11-19T09:48:45.730Z"
+  }
 }

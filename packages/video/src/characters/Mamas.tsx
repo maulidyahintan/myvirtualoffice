@@ -23,7 +23,7 @@ import { Face } from './Face';
 import { SleepingInBed } from './SleepingInBed';
 import { childSleepArms } from './sleepMotion';
 import { wudhuMotion } from './wudhu';
-import { hastyBodyTransform, hastyPrayerMotion } from './hastyPrayer';
+import { PrayingChild } from './PrayingChild';
 import { BareLegs, WudhuTap } from './WudhuTap';
 import { FALLING_ASLEEP_FACE, drowsyEyelid } from './fallingAsleep';
 import { SleepyZs } from './SleepyZs';
@@ -311,10 +311,6 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return kickArms(r.actionFrames ?? 0, f);
     case 'pointing-at-sky':
       return pointingArms(r.actionFrames ?? f, f);
-    case 'praying-hastily': {
-      const { kiri, kanan } = hastyPrayerMotion(r.actionFrames ?? f);
-      return { kiri, kanan };
-    }
     case 'shaking-blanket':
       return shakingBlanketArms(r.actionFrames ?? f, CHILD_BLANKET_RIG);
     case 'hugging-knees':
@@ -372,6 +368,10 @@ export const Mamas: React.FC<RigProps> = (r) => <Child {...r} look={paletMamas(u
 export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfit; headwear: ChildHeadwear }> = ({ look: k, outfit, headwear, ...r }) => {
   const id = useId().replace(/:/g, '');
   const { f, expression, bicara } = r;
+  // the prayer itself is drawn from the side, so standing, bowing and prostrating read clearly
+  if (r.action === 'performing-salah' || r.action === 'praying-hastily') {
+    return <PrayingChild k={k} id={id} elapsed={r.actionFrames ?? f} hasty={r.action === 'praying-hastily'} />;
+  }
   const pose = poseMamas(r);
   // opening the front door: the left arm stretches out to the handle
   if (r.action === 'opening-door') pose.kiri = mixPose(pose.kiri, CHILD_DOOR_REACH, r.reach ?? 0);
@@ -401,17 +401,9 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   const blocksCollapsing = r.action === 'blocks-collapsing';
   // looking down: sad, reading, hugging the knees; a little down at the treat or the blocks
   const lookingDown = (isSadLike(expression) && !underBlanket) || r.action === 'reading-quran' || huggingKnees;
-  // praying in a hurry: the body crouches for rukuk and sujud, the head now and then turns outside
-  const hasty = r.action === 'praying-hastily' ? hastyPrayerMotion(r.actionFrames ?? f) : null;
-  if (hasty) {
-    miring += hasty.headTiltDeg;
-    turun += hasty.headDuckPx;
-  }
-  const gazeDown = hasty?.gazeDown ?? (lookingDown ? 1 : Number(craving || stacking) * 0.7);
-  let gazeX = craving || blocksCollapsing || stacking || r.action === 'kicking-ball' ? 1 : r.lihatX;
-  if (hasty) gazeX = hasty.gazeX;
-  let bodyTransform = sitting ? 'translate(0 64)' : undefined;
-  if (hasty) bodyTransform = hastyBodyTransform(hasty.bodyScaleY);
+  const gazeDown = lookingDown ? 1 : Number(craving || stacking) * 0.7;
+  const gazeX = craving || blocksCollapsing || stacking || r.action === 'kicking-ball' ? 1 : r.lihatX;
+  const bodyTransform = sitting ? 'translate(0 64)' : undefined;
   const licked = r.carriedCat === 'licking';
   // sitting with the head resting low over the knees; leaning away, giggling, while Mochi licks the cheek
   if (huggingKnees) turun += 8;
@@ -449,7 +441,6 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   if (sky) {
     miring += sky.headTiltDeg;
     turun -= sky.headLiftPx;
-    gazeX = sky.gazeX;
   }
   const frontShoulderLift =(scratching ? SCRATCH_SHOULDER_LIFT_PX : 0) - (wudhu?.shoulderDropPx ?? 0) + (sky?.shoulderLiftPx ?? 0);
   // washing the face and mouth, the back hand comes in front of the head
@@ -598,7 +589,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
             tutup={eyesShut}
             mulut={r.mulut}
             bicara={bicara}
-            lihatX={gazeX}
+            lihatX={sky?.gazeX ?? gazeX}
             lihatY={sky?.gazeY ?? (kickFrames === null ? gazeDown : kickGazeY(kickFrames))}
             starEyes={craving}
             lickLips={craving && !bicara ? lipLick(f) : 0}

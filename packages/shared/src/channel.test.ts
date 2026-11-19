@@ -123,6 +123,11 @@ describe('canPerform', () => {
     for (const character of ['friend', 'mother', 'mochi'] as const) expect(canPerform(character, 'praying-hastily')).toBe(false);
   });
 
+  it('lets both children perform the prayer, but not Mother or Mochi', () => {
+    for (const character of ['mamas', 'friend'] as const) expect(canPerform(character, 'performing-salah')).toBe(true);
+    for (const character of ['mother', 'mochi'] as const) expect(canPerform(character, 'performing-salah')).toBe(false);
+  });
+
   it('lets only Mamas do wudhu at the tap', () => {
     expect(canPerform('mamas', 'doing-wudhu')).toBe(true);
     for (const character of ['friend', 'mother', 'mochi'] as const) expect(canPerform(character, 'doing-wudhu')).toBe(false);
@@ -151,6 +156,11 @@ describe('canPerform', () => {
   it('lets only Mochi hide behind the pillow', () => {
     expect(canPerform('mochi', 'hiding-behind-pillow')).toBe(true);
     for (const character of ['mamas', 'mother', 'friend'] as const) expect(canPerform(character, 'hiding-behind-pillow')).toBe(false);
+  });
+
+  it('lets only Mochi groom its tail', () => {
+    expect(canPerform('mochi', 'grooming-tail')).toBe(true);
+    for (const character of ['mamas', 'mother', 'friend'] as const) expect(canPerform(character, 'grooming-tail')).toBe(false);
   });
 
   it('lets everyone but the cat open the front door', () => {

@@ -6,6 +6,8 @@ import { useLightningFlash } from './LightningCues';
 import { SchoolCanteen, SchoolGate, SchoolYard } from './SchoolScenes';
 import { HouseFront } from './HouseFront';
 import { EveningYard } from './EveningYard';
+import { RainyWindow } from './RainyWindow';
+import { BeeGarden, Honeycomb } from './Bees';
 
 const W = 1920;
 const H = 1080;
@@ -883,7 +885,10 @@ export const Backdrop: React.FC<{ id: LatarId }> = ({ id }) => (
     {id === 'house-front' && <HouseFront />}
     {id === 'night-storm' && <StormyNight />}
     {id === 'living-room' && <RuangTamu />}
+    {id === 'rainy-window' && <RainyWindow />}
     {id === 'garden' && <Taman />}
+    {id === 'bee-garden' && <BeeGarden />}
+    {id === 'honeycomb' && <Honeycomb />}
     {id === 'mosque' && <Masjid />}
     {id === 'kitchen' && <Dapur />}
     {id === 'night-sky' && <LangitMalam />}
