@@ -1014,7 +1014,7 @@ export async function buildAction(form: FormData) {
 
 /** Merge a built action into the project after the owner watched its sample. */
 export async function approveAction(form: FormData) {
-  await startActionJob(form, 'aksi-setujui', { note: 'Menggabungkan aksi ke proyek…' });
+  await startActionJob(form, 'aksi-setujui', { note: 'Menggabungkan aksi ke proyek…', problem: undefined });
 }
 
 /** Drop a built action (or a request the owner does not want). */
