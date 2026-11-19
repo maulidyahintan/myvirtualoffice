@@ -83,7 +83,10 @@ oleh template animasi Remotion milik channel.
     cocok di living-room saat Mochi takut, malu, atau bermain petak umpet; pakai `at` supaya lompatannya pas),
     `hiding-behind-pillow` (menyelinap pelan sambil merunduk ke balik bantal besar di kasur, hanya ekornya yang
     menyembul dan bergoyang pelan; bantalnya ikut tergambar, cocok di bedroom-night / bedroom-storm saat Mochi
-    kaget atau takut, misal oleh petir; pakai expression "surprised")
+    kaget atau takut, misal oleh petir; pakai expression "surprised"),
+    `jumping-over-puddle` (berlari kecil lalu melompat ringan melewati genangan air kecil, mendarat lembut di
+    seberangnya, lalu menoleh ke belakang melihat genangan sambil ekornya bergoyang; genangannya ikut tergambar,
+    cocok di yard, garden, atau house-front sesudah hujan; sekali jalan, pakai `at` supaya lompatannya pas)
 - Mamas/Mother/friend: `shouting` (berteriak: satu tangan di mulut, kepalan teracung; misal mengusir petir).
   Semua tokoh termasuk Mochi: `startled` (kaget: melompat lalu gemetar; cocok tepat saat petir menyambar).
 - Mamas saja: `scratching-head` (bingung: kepala miring sambil satu tangan menggaruk peci, tanda tanya kecil
