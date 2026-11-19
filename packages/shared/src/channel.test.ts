@@ -19,7 +19,7 @@ describe('canPerform', () => {
   });
 
   it('lets Mamas and Mother do every action that is not cat-only', () => {
-    const humanActions = ACTIONS.filter((action) => !MOCHI_ONLY_ACTIONS.includes(action) && !CHILD_ONLY_ACTIONS.includes(action) && action !== 'hugging' && action !== 'scratching-head' && action !== 'sleeping-in-bed' && action !== 'stacking-blocks' && action !== 'turning-on-flashlight' && action !== 'doing-wudhu' && action !== 'drying-face-with-towel' && action !== 'falling-asleep' && action !== 'kicking-ball' && action !== 'lying-on-right-side' && action !== 'praying-hastily' && action !== 'rolling-in-bed' && action !== 'shaking-pillow');
+    const humanActions = ACTIONS.filter((action) => !MOCHI_ONLY_ACTIONS.includes(action) && !CHILD_ONLY_ACTIONS.includes(action) && action !== 'hugging' && action !== 'scratching-head' && action !== 'sleeping-in-bed' && action !== 'stacking-blocks' && action !== 'turning-on-flashlight' && action !== 'doing-wudhu' && action !== 'drying-face-with-towel' && action !== 'falling-asleep' && action !== 'kicking-ball' && action !== 'lying-on-right-side' && action !== 'praying-hastily' && action !== 'rolling-in-bed' && action !== 'shaking-pillow' && action !== 'pointing-at-sky');
     for (const action of humanActions) {
       expect(canPerform('mamas', action)).toBe(true);
       expect(canPerform('mother', action)).toBe(true);
@@ -131,6 +131,11 @@ describe('canPerform', () => {
   it('lets only Mamas kick the ball', () => {
     expect(canPerform('mamas', 'kicking-ball')).toBe(true);
     for (const character of ['friend', 'mother', 'mochi'] as const) expect(canPerform(character, 'kicking-ball')).toBe(false);
+  });
+
+  it('lets only Mamas point at the sky', () => {
+    expect(canPerform('mamas', 'pointing-at-sky')).toBe(true);
+    for (const character of ['friend', 'mother', 'mochi'] as const) expect(canPerform(character, 'pointing-at-sky')).toBe(false);
   });
 
   it('lets only Mother turn on the flashlight', () => {

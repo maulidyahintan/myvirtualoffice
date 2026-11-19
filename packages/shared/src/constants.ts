@@ -119,6 +119,8 @@ export const SCENE_PROPS = [
  * down; after a strong flap the blanket floats softly up, then slowly falls; e.g. beside the bed).
  * Mamas only: shaking-pillow (holds a pillow by its top corners with both hands, lifts it slowly and gives it one
  * soft flap over the bed, a few fluffs floating off, then holds it still).
+ * Mamas only: pointing-at-sky (looks up happily, raises one hand high and points at the sky towards the crescent
+ * moon, bobbing softly on tiptoe).
  */
 export const ACTIONS = [
   'holding',
@@ -157,6 +159,7 @@ export const ACTIONS = [
   'praying-hastily',
   'shaking-blanket',
   'shaking-pillow',
+  'pointing-at-sky',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;
