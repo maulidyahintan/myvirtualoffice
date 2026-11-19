@@ -1,0 +1,426 @@
+{
+  "id": "hafalan-surat-al-kafirun-b2f3",
+  "created": "2026-11-19T04:52:05.820Z",
+  "modified": "2026-11-19T04:53:59.116Z",
+  "status": "needs_video_approval",
+  "idea": {
+    "title": "Hafalan Surat Al-Kafirun",
+    "series": "memorization",
+    "age": "1-10",
+    "moralMessage": "Menghafal Surat Al-Kafirun (Orang-Orang kafir)",
+    "type": "memorization",
+    "memorization": {
+      "surah": 109,
+      "surahName": "Al-Kafirun",
+      "verseFrom": 1,
+      "verseTo": 6,
+      "repetitions": 1,
+      "basmalah": true
+    },
+    "reason": "Ide hafalan dari pemilik channel",
+    "references": [],
+    "format": "short"
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-11-19T04:52:05.820Z",
+      "by": "pemilik",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-11-19T04:52:05.820Z",
+      "by": "pemilik",
+      "message": "Kembaran Shorts dari episode hafalan-surat-al-kafirun-0a3a"
+    },
+    {
+      "time": "2026-11-19T04:52:05.824Z",
+      "by": "pemilik",
+      "message": "Mengambil teks surat"
+    },
+    {
+      "time": "2026-11-19T04:52:06.863Z",
+      "by": "orchestrator",
+      "message": "Mengambil teks Surat Al-Kafirun dari equran.id"
+    },
+    {
+      "time": "2026-11-19T04:52:06.986Z",
+      "by": "orchestrator",
+      "message": "Teks surat siap dicek pemilik channel"
+    },
+    {
+      "time": "2026-11-19T04:52:30.441Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-11-19T04:52:31.192Z",
+      "by": "sutradara",
+      "message": "Memilih latar sesuai arti ayat & menyusun metadata"
+    },
+    {
+      "time": "2026-11-19T04:52:34.639Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T04:52:35.845Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T04:52:36.694Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: baca surat ayat demi ayat, jeda ±1 detik antar bacaan"
+    },
+    {
+      "time": "2026-11-19T04:53:14.852Z",
+      "by": "pemilik",
+      "message": "Bagian 1 rekaman diupload (1.0 MB), total 1 bagian"
+    },
+    {
+      "time": "2026-11-19T04:53:15.849Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-19T04:53:59.116Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    }
+  ],
+  "twin": "hafalan-surat-al-kafirun-0a3a",
+  "statusNote": "Video siap ditonton & disetujui",
+  "memorization": {
+    "surahName": "Al-Kafirun",
+    "surahMeaning": "Orang-Orang kafir",
+    "verses": [
+      {
+        "number": 0,
+        "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "meaning": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang.",
+        "background": "dawn",
+        "moods": [
+          "light"
+        ]
+      },
+      {
+        "number": 1,
+        "arabic": "قُلْ يٰٓاَيُّهَا الْكٰفِرُوْنَۙ",
+        "latin": "Qul yā ayyuhal-kāfirūn(a).",
+        "meaning": "Katakanlah (Nabi Muhammad), “Wahai orang-orang kafir,",
+        "background": "desert",
+        "moods": []
+      },
+      {
+        "number": 2,
+        "arabic": "لَآ اَعْبُدُ مَا تَعْبُدُوْنَۙ",
+        "latin": "Lā a‘budu mā ta‘budūn(a).",
+        "meaning": "aku tidak akan menyembah apa yang kamu sembah.",
+        "background": "mosque",
+        "moods": [
+          "light"
+        ]
+      },
+      {
+        "number": 3,
+        "arabic": "وَلَآ اَنْتُمْ عٰبِدُوْنَ مَآ اَعْبُدُۚ",
+        "latin": "Wa lā antum ‘ābidūna mā a‘bud(u).",
+        "meaning": "Kamu juga bukan penyembah apa yang aku sembah.",
+        "background": "mosque",
+        "moods": [
+          "light"
+        ]
+      },
+      {
+        "number": 4,
+        "arabic": "وَلَآ اَنَا۠ عَابِدٌ مَّا عَبَدْتُّمْۙ",
+        "latin": "Wa lā ana ‘ābidum mā ‘abattum.",
+        "meaning": "Aku juga tidak pernah menjadi penyembah apa yang kamu sembah.",
+        "background": "mosque",
+        "moods": [
+          "light"
+        ]
+      },
+      {
+        "number": 5,
+        "arabic": "وَلَآ اَنْتُمْ عٰبِدُوْنَ مَآ اَعْبُدُۗ",
+        "latin": "Wa lā antum ‘ābidūna mā a‘bud(u).",
+        "meaning": "Kamu tidak pernah (pula) menjadi penyembah apa yang aku sembah.",
+        "background": "mosque",
+        "moods": [
+          "light"
+        ]
+      },
+      {
+        "number": 6,
+        "arabic": "لَكُمْ دِيْنُكُمْ وَلِيَ دِيْنِ ࣖ",
+        "latin": "Lakum dīnukum wa liya dīn(i).",
+        "meaning": "Untukmu agamamu dan untukku agamaku.”",
+        "background": "night-sky",
+        "moods": [
+          "stars"
+        ]
+      }
+    ],
+    "segmentEffect": "aresample=48000,asetrate=57082,aresample=48000,atempo=0.71476"
+  },
+  "script": {
+    "title": "Hafalan Surat Al-Kafirun",
+    "summary": "Surat ke-109 (Orang-Orang kafir), 6 ayat. Tiap ayat dibaca 1x.",
+    "scenes": [
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "visualDirection": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang."
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Qul yā ayyuhal-kāfirūn(a).",
+        "visualDirection": "Katakanlah (Nabi Muhammad), “Wahai orang-orang kafir,"
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Lā a‘budu mā ta‘budūn(a).",
+        "visualDirection": "aku tidak akan menyembah apa yang kamu sembah."
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Wa lā antum ‘ābidūna mā a‘bud(u).",
+        "visualDirection": "Kamu juga bukan penyembah apa yang aku sembah."
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Wa lā ana ‘ābidum mā ‘abattum.",
+        "visualDirection": "Aku juga tidak pernah menjadi penyembah apa yang kamu sembah."
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Wa lā antum ‘ābidūna mā a‘bud(u).",
+        "visualDirection": "Kamu tidak pernah (pula) menjadi penyembah apa yang aku sembah."
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Lakum dīnukum wa liya dīn(i).",
+        "visualDirection": "Untukmu agamamu dan untukku agamaku.”"
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "translation": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang.",
+        "source": "Basmalah"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "قُلْ يٰٓاَيُّهَا الْكٰفِرُوْنَۙ",
+        "latin": "Qul yā ayyuhal-kāfirūn(a).",
+        "translation": "Katakanlah (Nabi Muhammad), “Wahai orang-orang kafir,",
+        "source": "QS. Al-Kafirun: 1"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "لَآ اَعْبُدُ مَا تَعْبُدُوْنَۙ",
+        "latin": "Lā a‘budu mā ta‘budūn(a).",
+        "translation": "aku tidak akan menyembah apa yang kamu sembah.",
+        "source": "QS. Al-Kafirun: 2"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "وَلَآ اَنْتُمْ عٰبِدُوْنَ مَآ اَعْبُدُۚ",
+        "latin": "Wa lā antum ‘ābidūna mā a‘bud(u).",
+        "translation": "Kamu juga bukan penyembah apa yang aku sembah.",
+        "source": "QS. Al-Kafirun: 3"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "وَلَآ اَنَا۠ عَابِدٌ مَّا عَبَدْتُّمْۙ",
+        "latin": "Wa lā ana ‘ābidum mā ‘abattum.",
+        "translation": "Aku juga tidak pernah menjadi penyembah apa yang kamu sembah.",
+        "source": "QS. Al-Kafirun: 4"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "وَلَآ اَنْتُمْ عٰبِدُوْنَ مَآ اَعْبُدُۗ",
+        "latin": "Wa lā antum ‘ābidūna mā a‘bud(u).",
+        "translation": "Kamu tidak pernah (pula) menjadi penyembah apa yang aku sembah.",
+        "source": "QS. Al-Kafirun: 5"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "لَكُمْ دِيْنُكُمْ وَلِيَ دِيْنِ ࣖ",
+        "latin": "Lakum dīnukum wa liya dīn(i).",
+        "translation": "Untukmu agamamu dan untukku agamaku.”",
+        "source": "QS. Al-Kafirun: 6"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 10,
+    "notes": [
+      "Teks diambil otomatis dari equran.id (Kemenag RI), tidak ditulis AI."
+    ],
+    "humanCheck": [
+      "Cocokkan teks Arab & harakat dengan mushaf kamu.",
+      "Pastikan rentang ayat sesuai yang ingin dihafalkan."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Bismillāhir-raḥmānir-raḥīm(i).",
+      "background": "dawn",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "meaning": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Qul yā ayyuhal-kāfirūn(a).",
+      "background": "desert",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "قُلْ يٰٓاَيُّهَا الْكٰفِرُوْنَۙ",
+        "latin": "Qul yā ayyuhal-kāfirūn(a).",
+        "meaning": "Katakanlah (Nabi Muhammad), “Wahai orang-orang kafir,"
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Lā a‘budu mā ta‘budūn(a).",
+      "background": "mosque",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "لَآ اَعْبُدُ مَا تَعْبُدُوْنَۙ",
+        "latin": "Lā a‘budu mā ta‘budūn(a).",
+        "meaning": "aku tidak akan menyembah apa yang kamu sembah."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Wa lā antum ‘ābidūna mā a‘bud(u).",
+      "background": "mosque",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "وَلَآ اَنْتُمْ عٰبِدُوْنَ مَآ اَعْبُدُۚ",
+        "latin": "Wa lā antum ‘ābidūna mā a‘bud(u).",
+        "meaning": "Kamu juga bukan penyembah apa yang aku sembah."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Wa lā ana ‘ābidum mā ‘abattum.",
+      "background": "mosque",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "وَلَآ اَنَا۠ عَابِدٌ مَّا عَبَدْتُّمْۙ",
+        "latin": "Wa lā ana ‘ābidum mā ‘abattum.",
+        "meaning": "Aku juga tidak pernah menjadi penyembah apa yang kamu sembah."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Wa lā antum ‘ābidūna mā a‘bud(u).",
+      "background": "mosque",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "وَلَآ اَنْتُمْ عٰبِدُوْنَ مَآ اَعْبُدُۗ",
+        "latin": "Wa lā antum ‘ābidūna mā a‘bud(u).",
+        "meaning": "Kamu tidak pernah (pula) menjadi penyembah apa yang aku sembah."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Lakum dīnukum wa liya dīn(i).",
+      "background": "night-sky",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "لَكُمْ دِيْنُكُمْ وَلِيَ دِيْنِ ࣖ",
+        "latin": "Lakum dīnukum wa liya dīn(i).",
+        "meaning": "Untukmu agamamu dan untukku agamaku.”"
+      }
+    }
+  ],
+  "metadata": {
+    "title": "Hafalan Surat Al-Kafirun untuk Anak | 6 Ayat",
+    "description": "Yuk hafalan Surat Al-Kafirun (6 ayat) bersama! Surat ini mengajarkan kita teguh beribadah hanya kepada Allah. Teks & terjemah: Kemenag RI via equran.id.\n#Shorts #HafalanSurat #CeritaIslamiAnak",
+    "tags": [
+      "hafalan surat al kafirun",
+      "surat al kafirun untuk anak",
+      "hafalan juz amma anak",
+      "belajar mengaji anak",
+      "surat pendek untuk anak",
+      "hafalan surat pendek",
+      "murottal anak",
+      "shorts islami anak"
+    ],
+    "thumbnailText": "Al-Kafirun"
+  },
+  "recordingMode": "sequential",
+  "audioParts": [
+    "audio/hafalan-surat-al-kafirun-b2f3-mwn2r6xt-1.mp3"
+  ],
+  "audioFile": "audio/hafalan-surat-al-kafirun-b2f3-mwn2r6xt-1.mp3",
+  "render": {
+    "video": "hafalan-surat-al-kafirun-b2f3.mp4",
+    "scenes": [
+      {
+        "start": 1.5,
+        "duration": 11.333333333333334
+      },
+      {
+        "start": 12.833333333333334,
+        "duration": 8.366666666666667
+      },
+      {
+        "start": 21.2,
+        "duration": 8.366666666666667
+      },
+      {
+        "start": 29.566666666666666,
+        "duration": 10.733333333333333
+      },
+      {
+        "start": 40.3,
+        "duration": 10.133333333333333
+      },
+      {
+        "start": 50.43333333333333,
+        "duration": 10.733333333333333
+      },
+      {
+        "start": 61.166666666666664,
+        "duration": 8.933333333333334
+      }
+    ],
+    "time": "2026-11-19T04:53:59.115Z"
+  }
+}

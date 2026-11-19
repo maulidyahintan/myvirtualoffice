@@ -1,0 +1,28 @@
+{
+  "id": "sambung-ayat-bareng-mamas-bisa-lanjutkan-0e97",
+  "created": "2026-11-19T04:16:48.224Z",
+  "modified": "2026-11-19T04:16:48.224Z",
+  "status": "idea",
+  "idea": {
+    "title": "Sambung Ayat bareng Mamas! Bisa Lanjutkan Surat An-Nasr?",
+    "series": "hafalan",
+    "age": "1-10",
+    "moralMessage": "Mengulang hafalan (murajaah) membuat ayat tetap tersimpan di hati. Salah sedikit tidak apa-apa, yang penting terus mencoba.",
+    "format": "short",
+    "reason": "Format sambung ayat sedang sangat ramai di Shorts Indonesia: RSIA 'Sambung Surat Al-Falaq' ±134.629 views/hari dan 'Sambung An-Nas' ±22.234 views/hari. Semua pembanding berupa rekaman live santri, belum ada versi animasi yang tenang. Kita pakai An-Nasr karena surat ini sudah terbukti di channel kita (725 views). Alurnya: Ibu membaca awal ayat, ada jeda 2 detik untuk penonton menjawab, lalu Mamas melanjutkan. Mamas sempat lupa, lalu Ibu menyemangati. Konsepnya berbeda dari ide 'Tebak Lanjutan 3 Qul' yang berformat panjang. Kalau berhasil, format ini bisa jadi seri mingguan.",
+    "references": [
+      "https://www.youtube.com/watch?v=5Ke2qy7GYvc (Sambung Surat Al-Falaq Bersama Santri Cilik – 134.629 views/hari)",
+      "https://www.youtube.com/watch?v=msMFoOuBUjY (Anak-Anak Sambung Surat An-Nas – 22.234 views/hari)",
+      "https://www.youtube.com/watch?v=6EJ-Mk3U7Js (Hafalan An-Nasr – channel kita, 725 views)",
+      "QS An-Nasr 110:1–3"
+    ]
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-11-19T04:16:48.224Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "id": "hujan-reda-kenapa-ya-kita-bilang-muthirn-786f",
+  "created": "2026-11-19T04:51:38.171Z",
+  "modified": "2026-11-19T04:54:35.139Z",
+  "status": "needs_script_approval",
+  "idea": {
+    "title": "Hujan Reda! Kenapa Ya Kita Bilang \"Muthirna bi Fadhlillahi wa Rahmatih\"?",
+    "series": "kenapa-ya",
+    "age": "7-10",
+    "moralMessage": "Hujan turun karena karunia dan rahmat Allah, bukan karena bintang atau kebetulan. Setelah hujan kita bersyukur dengan mengucapkan \"Muthirna bi fadhlillahi wa rahmatih\" (HR. Bukhari no. 846, Muslim no. 71, dari Zaid bin Khalid). Ada fakta sederhana: hujan menyirami tanah, mengisi sungai, dan menumbuhkan tanaman. Visual berupa langit cerah, genangan, dan pelangi.",
+    "format": "short",
+    "reason": "Seri 'Kenapa Ya' paling cocok untuk pertanyaan sebab-akibat bagi usia 7–10. Hasil pencarian 'doa setelah hujan anak' hampir tidak memunculkan video anak tentang doa ini. Yang muncul hanya doa saat hujan dan lagu bermusik (Alula Aisy, Omar & Hana), yang bertentangan dengan aturan tanpa musik kita. Short ini memasangkan Short hawalaina dalam satu playlist musim hujan, tanpa mengulang isi.",
+    "references": [
+      "https://www.youtube.com/watch?v=Om_t_zqP31I",
+      "https://www.youtube.com/watch?v=NeK_DMeZZTc",
+      "https://www.youtube.com/watch?v=8QcOO47bo9w",
+      "HR. Bukhari no. 846; HR. Muslim no. 71"
+    ]
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-11-19T04:51:38.171Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-11-19T04:53:55.040Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-11-19T04:53:57.888Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-11-19T04:54:15.826Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T04:54:16.207Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-11-19T04:54:34.740Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T04:54:35.139Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    }
+  ],
+  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "script": {
+    "title": "Hujan Reda! Kenapa Kita Bilang \"Muthirna bi Fadhlillahi wa Rahmatih\"?",
+    "summary": "Hujan baru reda dan Mamas bertanya kenapa kita mengucapkan \"muthirna\". Ibu menjelaskan bahwa hujan datang dari Allah, bukan dari bintang atau kebetulan. Hujan menyirami tanah, mengisi sungai, dan membuat tanaman tumbuh. Lalu mereka mengucapkan dzikir setelah hujan bersama-sama (HR. Bukhari no. 846, Muslim no. 71).",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ibu, hujannya sudah reda! Kenapa kita ucapkan muthirna?",
+        "visualDirection": "Teras depan rumah (house-front) setelah hujan, langit mulai cerah, Mamas menunjuk genangan sementara Mochi mengibaskan kaki basahnya dengan lucu."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Karena hujan datang dari Allah, Mas. Bukan dari bintang atau kebetulan. Hujan menyirami tanah dan sungai. Tanaman pun tumbuh subur. Yuk, ucapkan bersama!",
+        "visualDirection": "Halaman rumah (yard) yang basah dan segar, Ibu berjongkok di samping Mamas menunjuk tanaman yang berembun, pelangi lembut muncul di langit."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Muthirna bi fadhlillahi wa rahmatih.",
+        "visualDirection": "Halaman rumah dengan pelangi tenang di langit, Mamas dan Ibu menengadahkan wajah dengan senyum syukur, teks latin muncul pelan di layar."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya: kami diberi hujan. Karena karunia dan rahmat Allah. Hujan reda? Ucapkan, ya!",
+        "visualDirection": "Halaman rumah cerah dengan genangan memantulkan pelangi, Mamas tersenyum lebar sementara Mochi melompati genangan kecil."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "hadits",
+        "arabicText": "مُطِرْنَا بِفَضْلِ اللَّهِ وَرَحْمَتِهِ",
+        "latin": "Muthirna bi fadhlillahi wa rahmatih",
+        "translation": "Kami diberi hujan karena karunia dan rahmat Allah. (Bagian dari hadits qudsi: orang yang mengucapkannya beriman kepada Allah dan tidak percaya pada bintang. Orang yang berkata hujan turun karena bintang ini dan itu berarti kufur kepada Allah dan percaya pada bintang.)",
+        "source": "HR. Bukhari no. 846 dan Muslim no. 71, dari Zaid bin Khalid al-Juhani radhiyallahu 'anhu"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 9,
+    "notes": [
+      "Lolos. Naskahnya 49 kata, membahas satu konsep (dzikir setelah hujan), dan dalilnya lengkap dengan sumber yang jelas.",
+      "Pemisahan bacaan Arab sudah benar. Scene 3 hanya berisi bacaan latin dan dibacakan oleh Mamas. Arti doanya ditaruh di scene 4 secara terpisah.",
+      "Syariat aman. Tidak ada visualisasi Nabi, sahabat, atau malaikat. Pesan 'hujan dari Allah, bukan dari bintang' sesuai dengan isi hadits Zaid bin Khalid.",
+      "Opsional: kata 'kebetulan' di scene 2 tidak disebut dalam hadits. Maknanya tetap benar secara akidah, jadi boleh dipertahankan. Kalau ingin lebih dekat dengan dalil, cukup tulis 'Bukan karena bintang.'",
+      "Opsional: scene 1 berlatar house-front lalu scene 2 pindah ke yard. Pastikan perpindahannya terasa wajar, misalnya Mamas dan Ibu keluar dari teras ke halaman.",
+      "Opsional: judulnya cukup panjang untuk Shorts. Bisa dipersingkat, misalnya 'Hujan Reda, Ucapkan Doa Ini!' Judulnya tetap jujur dan tidak clickbait."
+    ],
+    "humanCheck": [
+      "Dalil 1 — HR. Bukhari no. 846 dan Muslim no. 71, dari Zaid bin Khalid al-Juhani ra. Cek nomor hadits di kedua kitab. Cek juga teks Arabnya: مُطِرْنَا بِفَضْلِ اللَّهِ وَرَحْمَتِهِ.",
+      "Latin 'Muthirna bi fadhlillahi wa rahmatih' dan artinya 'Kami diberi hujan karena karunia dan rahmat Allah'. Pastikan teks yang muncul di layar dan pelafalan suara Mamas tepat.",
+      "Ringkasan hadits qudsi di kolom terjemah: orang yang mengucapkannya disebut beriman, sedangkan orang yang menisbatkan hujan pada bintang disebut kufur. Pastikan isinya sesuai dengan redaksi aslinya.",
+      "Konteks waktu: dalam hadits, kalimat ini diucapkan setelah hujan turun, sedangkan naskah memakai momen 'hujan reda'. Ini masih sesuai dengan anjuran membacanya setelah hujan, tapi silakan pastikan Anda setuju dengan pembingkaian ini."
+    ]
+  }
+}
