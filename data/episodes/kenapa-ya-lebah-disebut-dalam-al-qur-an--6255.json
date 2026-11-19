@@ -1,8 +1,8 @@
 {
   "id": "kenapa-ya-lebah-disebut-dalam-al-qur-an--6255",
   "created": "2026-11-19T05:11:18.638Z",
-  "modified": "2026-11-19T09:47:00.942Z",
-  "status": "needs_script_approval",
+  "modified": "2026-11-19T10:38:58.963Z",
+  "status": "needs_video_approval",
   "idea": {
     "title": "Kenapa Ya Lebah Disebut dalam Al-Qur'an? Madu Ada Obatnya!",
     "series": "kenapa-ya",
@@ -52,9 +52,119 @@
       "time": "2026-11-19T09:47:00.942Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-11-19T10:26:24.131Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-11-19T10:26:25.021Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-11-19T10:26:33.892Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T10:26:39.524Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T10:26:40.095Z",
+      "by": "sutradara",
+      "message": "Adegan 1 butuh aksi baru \"pointing-at-bee\" (Mamas menunjuk seekor lebah kecil yang hinggap di bunga sambil sedikit membungkuk dengan penasaran; lebah terbang pelan memutari bunga.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-19T10:26:40.097Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-11-19T10:32:11.601Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 1 diubah"
+    },
+    {
+      "time": "2026-11-19T10:34:03.428Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 1 diubah"
+    },
+    {
+      "time": "2026-11-19T10:34:42.342Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 1 diubah"
+    },
+    {
+      "time": "2026-11-19T10:35:56.399Z",
+      "by": "pemilik",
+      "message": "Adegan 3 dihapus: \"Fīhi syifā'un lin-nās.\""
+    },
+    {
+      "time": "2026-11-19T10:36:03.141Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 2 diubah"
+    },
+    {
+      "time": "2026-11-19T10:37:42.811Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 3 diubah"
+    },
+    {
+      "time": "2026-11-19T10:37:47.395Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-19T10:37:48.350Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 3 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-11-19T10:37:54.065Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/3)"
+    },
+    {
+      "time": "2026-11-19T10:38:07.285Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/3)"
+    },
+    {
+      "time": "2026-11-19T10:38:18.559Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/3)"
+    },
+    {
+      "time": "2026-11-19T10:38:18.559Z",
+      "by": "pengisi-suara",
+      "message": "3 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-11-19T10:38:21.142Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-11-19T10:38:22.068Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-19T10:38:58.963Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-19T11:30:00.000Z",
+      "by": "pemilik",
+      "message": "Adegan dirapikan: taman dengan pohon bersarang lebah, lebah beterbangan, sisipan sarang madu, Ibu memegang toples madu; adegan 1 tanpa kaget/getar"
     }
   ],
-  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "statusNote": "Video siap ditonton & disetujui",
   "script": {
     "title": "Kenapa Ya Lebah Disebut dalam Al-Qur'an? Madu Ada Obatnya!",
     "summary": "Mamas melihat lebah di taman dan bertanya kenapa lebah disebut dalam Al-Qur'an. Ibu menjelaskan bahwa Allah mengajari lebah membuat sarang di gunung dan di pohon, lalu lebah menghasilkan madu yang menjadi obat (QS An-Nahl: 68–69). Pesannya: lebah itu rajin dan bermanfaat, jadi kita juga bisa menjadi anak yang rajin dan bermanfaat.",
@@ -62,25 +172,19 @@
       {
         "type": "story",
         "speaker": "mamas",
-        "narration": "Wah, lebah! Ibu, kenapa lebah disebut dalam Al-Qur'an?",
+        "narration": "Wah, ada lebah bu! lucu ya, kecil banget",
         "visualDirection": "Garden yang cerah dan tenang: Mamas menunjuk seekor lebah di bunga, sementara Mochi mundur pelan dengan mata membulat."
       },
       {
         "type": "story",
         "speaker": "mother",
-        "narration": "Karena Allah mengajari lebah, Mas. Lebah membuat sarang di gunung dan pohon. Lalu keluarlah madu yang manis. Nama suratnya pun An-Nahl, artinya lebah.",
+        "narration": "Lebah itu spesial loh mas, dia disebut dalam Al Qur'an. Nama suratnya An-Nahl, artinya lebah. Lebah hewan yang hebat. Lebah membuat sarang di gunung dan pohon. Lalu keluarlah madu yang manis.",
         "visualDirection": "Latar mountain yang damai: sarang lebah menggantung di dahan pohon, lebah terbang perlahan, dan tetes madu keemasan menetes lembut, tanpa manusia."
       },
       {
         "type": "story",
-        "speaker": "mamas",
-        "narration": "Fīhi syifā'un lin-nās.",
-        "visualDirection": "Close-up tetes madu yang berkilau lembut di atas sarang lebah dengan cahaya pagi yang hangat."
-      },
-      {
-        "type": "story",
         "speaker": "mother",
-        "narration": "Artinya, di dalamnya ada obat bagi manusia. Lebah itu rajin dan bermanfaat. Yuk, jadi anak rajin yang bermanfaat juga!",
+        "narration": "Di dalamnya ada obat bagi manusia. Lebah itu rajin dan bermanfaat. Mamas bisa belajar dari lebah, jadi anak yang rajin dan bermanfaat seperti lebah.",
         "visualDirection": "Kembali di garden: Ibu tersenyum di samping Mamas yang mengangguk semangat, dan Mochi menjilat sedikit madu dari sendok kecil lalu mengedip senang."
       }
     ],
@@ -119,5 +223,156 @@
       "'Lebah itu rajin' adalah pengamatan umum, bukan isi ayat. Pastikan kalimatnya tidak terdengar seperti tafsir ayat.",
       "Kalau saran scene 2 dipakai, cek juga kutipan ujung ayat 69: 'inna fī dzālika la-āyatan li qaumin yatafakkarūn'."
     ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Wah, ada lebah bu! lucu ya, kecil banget",
+      "background": "bee-garden",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Tentang lebah (surat An Nahl)",
+      "props": [
+        "flower"
+      ],
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "circling"
+        }
+      ],
+      "requestedAction": {
+        "name": "pointing-at-bee",
+        "character": "mamas",
+        "description": "Mamas menunjuk seekor lebah kecil yang hinggap di bunga sambil sedikit membungkuk dengan penasaran; lebah terbang pelan memutari bunga."
+      }
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Lebah itu spesial loh mas, dia disebut dalam Al Qur'an. Nama suratnya An-Nahl, artinya lebah. Lebah hewan yang hebat. Lebah membuat sarang di gunung dan pohon. Lalu keluarlah madu yang manis.",
+      "background": "bee-garden",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "props": [
+        "flower"
+      ],
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "circling",
+          "at": "Nama suratnya"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "mountain",
+          "at": "Lebah membuat sarang",
+          "until": "dan pohon"
+        },
+        {
+          "background": "honeycomb",
+          "at": "Lalu keluarlah madu"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Di dalamnya ada obat bagi manusia. Lebah itu rajin dan bermanfaat. Mamas bisa belajar dari lebah, jadi anak yang rajin dan bermanfaat seperti lebah.",
+      "background": "bee-garden",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Rajin & bermanfaat",
+      "props": [
+        "flower"
+      ],
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding",
+          "heldItem": "honey-jar"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Lebah itu"
+        },
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Mamas bisa belajar"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Kenapa Lebah Disebut dalam Al-Qur'an? Madu Ada Obatnya!",
+    "description": "Kenapa lebah disebut dalam Al-Qur'an? Mamas dan Ibu belajar bahwa Allah mengajari lebah membuat sarang, lalu dari lebah keluar madu yang di dalamnya ada obat bagi manusia (QS An-Nahl: 68–69).\n#Shorts #CeritaIslamiAnak #KenapaYa",
+    "tags": [
+      "kenapa lebah disebut dalam al quran",
+      "surat an nahl untuk anak",
+      "lebah dalam al quran",
+      "madu obat dalam al quran",
+      "cerita islami anak",
+      "kenapa ya islami anak",
+      "belajar al quran anak",
+      "shorts islami anak",
+      "Mamas dan Ibu"
+    ],
+    "thumbnailText": "Lebah di Al-Qur'an?"
+  },
+  "audioPerScene": [
+    "audio/kenapa-ya-lebah-disebut-dalam-al-qur-an--6255-adegan-1-ai-mwnf2f4g.wav",
+    "audio/kenapa-ya-lebah-disebut-dalam-al-qur-an--6255-adegan-2-ai-mwnf2pbo.wav",
+    "audio/kenapa-ya-lebah-disebut-dalam-al-qur-an--6255-adegan-3-ai-mwnf2y0t.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/kenapa-ya-lebah-disebut-dalam-al-qur-an--6255-adegan-1-ai-mwnf2f4g.wav": "gemini-2.5-flash-preview-tts",
+    "audio/kenapa-ya-lebah-disebut-dalam-al-qur-an--6255-adegan-2-ai-mwnf2pbo.wav": "gemini-2.5-flash-preview-tts",
+    "audio/kenapa-ya-lebah-disebut-dalam-al-qur-an--6255-adegan-3-ai-mwnf2y0t.wav": "gemini-2.5-flash-preview-tts"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/kenapa-ya-lebah-disebut-dalam-al-qur-an--6255-gabung.wav",
+  "render": {
+    "video": "kenapa-ya-lebah-disebut-dalam-al-qur-an--6255.mp4",
+    "scenes": [
+      {
+        "start": 1.5,
+        "duration": 6.3
+      },
+      {
+        "start": 7.8,
+        "duration": 28.8
+      },
+      {
+        "start": 36.6,
+        "duration": 20.533333333333335
+      }
+    ],
+    "time": "2026-11-19T10:38:58.963Z"
   }
 }
