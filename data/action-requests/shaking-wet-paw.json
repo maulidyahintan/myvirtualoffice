@@ -1,0 +1,19 @@
+{
+  "name": "shaking-wet-paw",
+  "description": "Mochi berdiri di teras yang basah, mengangkat satu kaki depan lalu mengibaskannya cepat beberapa kali seperti membuang air, bergantian kaki kiri dan kanan, lalu menjilat kakinya sebentar dengan lucu.",
+  "characters": [
+    "mochi"
+  ],
+  "scenes": [
+    {
+      "episodeId": "hujan-reda-kenapa-ya-kita-bilang-muthirn-786f",
+      "scene": 1
+    }
+  ],
+  "status": "ready",
+  "created": "2026-11-19T05:02:58.605Z",
+  "updated": "2026-11-19T05:14:10.459Z",
+  "note": "Aksi baru `shaking-wet-paw` sudah jadi, khusus untuk Mochi. Mochi mengangkat kaki depan kiri dan mengibaskannya beberapa kali sampai tetes air kecil terciprat ke samping, lalu kaki kanan juga begitu. Setelah itu ia mengangkat kaki kanan ke mulut dan menjilatnya sebentar, lalu berhenti sejenak sebelum mengulang. Satu putaran sekitar 7 detik dan geraknya dibuat halus (tetes air muncul dan hilang pelan); typecheck ketiga paket dan semua test lolos, tetapi klipnya belum kulihat dirender.",
+  "branch": "action/shaking-wet-paw",
+  "sample": "aksi-shaking-wet-paw.mp4"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "gripping-swing-rope",
+  "description": "Mamas berdiri di samping ayunan dan memegang tali ayunan erat-erat dengan kedua tangan, badan condong ke depan dengan sikap ngotot.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "rebutan-ayunan-dengan-ali-mamas-belajar--4bca",
+      "scene": 2
+    }
+  ],
+  "status": "requested",
+  "created": "2026-11-19T05:11:19.952Z",
+  "updated": "2026-11-19T05:11:19.952Z"
+}

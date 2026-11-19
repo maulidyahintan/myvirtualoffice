@@ -1,0 +1,19 @@
+{
+  "name": "jumping-over-puddle",
+  "description": "Mochi berlari kecil lalu melompat ringan melewati genangan air kecil di halaman, mendarat dengan lembut di seberangnya, lalu menoleh ke belakang melihat genangan sambil ekornya bergoyang.",
+  "characters": [
+    "mochi"
+  ],
+  "scenes": [
+    {
+      "episodeId": "hujan-reda-kenapa-ya-kita-bilang-muthirn-786f",
+      "scene": 4
+    }
+  ],
+  "status": "ready",
+  "created": "2026-11-19T05:02:58.605Z",
+  "updated": "2026-11-19T05:13:47.731Z",
+  "note": "Aksi baru `jumping-over-puddle` untuk Mochi: Mochi berlari kecil dari kiri menuju genangan air kecil di tanah (genangannya ikut tergambar, dengan riak pelan), melompat ringan dalam lengkungan di atasnya, lalu mendarat lembut di seberang sambil badannya sedikit memipih. Setelah itu Mochi menoleh ke belakang ke arah genangan dan ekornya bergoyang pelan. Gerakannya cuma sekali jalan, jadi Sutradara perlu memakai `at` supaya lompatannya pas dengan narasi. Semua typecheck dan test lolos (447 test).",
+  "branch": "action/jumping-over-puddle",
+  "sample": "aksi-jumping-over-puddle.mp4"
+}
