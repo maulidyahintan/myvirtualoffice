@@ -1,7 +1,7 @@
 {
   "id": "kenapa-shalat-kita-lima-waktu-hadiah-dar-f9e5",
   "created": "2026-11-14T02:36:16.636Z",
-  "modified": "2026-11-18T01:49:43.024Z",
+  "modified": "2026-11-19T04:53:27.961Z",
   "status": "needs_audio",
   "idea": {
     "title": "Kenapa Shalat Kita Lima Waktu? Hadiah dari Malam Isra Mi'raj",
@@ -149,6 +149,116 @@
       "time": "2026-11-18T01:49:43.024Z",
       "by": "video-creator",
       "message": "Adegan 6 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-18T06:54:04.890Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-18T06:54:09.909Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 14 adegan dengan suara AI gratis (adegan 13, 15 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-11-18T06:54:18.640Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/14)"
+    },
+    {
+      "time": "2026-11-18T06:54:26.339Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/14)"
+    },
+    {
+      "time": "2026-11-18T06:54:36.666Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/14)"
+    },
+    {
+      "time": "2026-11-18T06:54:36.880Z",
+      "by": "pengisi-suara",
+      "message": "3 adegan diisi suara AI · berhenti: Jatah suara AI gratis hari ini sudah habis (±10 adegan per model per hari); terisi lagi hari ini pukul 15.00 WIB (±1 jam 5 menit lagi) · rekam sendiri adegan 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16"
+    },
+    {
+      "time": "2026-11-18T07:01:44.461Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 13 diupload"
+    },
+    {
+      "time": "2026-11-18T07:04:57.913Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 15 diupload"
+    },
+    {
+      "time": "2026-11-19T04:50:34.997Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-19T04:50:35.956Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 11 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-11-19T04:50:45.676Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (1/11)"
+    },
+    {
+      "time": "2026-11-19T04:50:56.989Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 5 diisi suara AI (2/11)"
+    },
+    {
+      "time": "2026-11-19T04:51:06.082Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 6 diisi suara AI (3/11)"
+    },
+    {
+      "time": "2026-11-19T04:51:14.618Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 7 diisi suara AI (4/11)"
+    },
+    {
+      "time": "2026-11-19T04:52:17.823Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 8 diisi suara AI (5/11)"
+    },
+    {
+      "time": "2026-11-19T04:52:31.047Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 9 diisi suara AI (6/11)"
+    },
+    {
+      "time": "2026-11-19T04:52:39.317Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 10 diisi suara AI (7/11)"
+    },
+    {
+      "time": "2026-11-19T04:52:50.620Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 11 diisi suara AI (8/11)"
+    },
+    {
+      "time": "2026-11-19T04:53:00.208Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 12 diisi suara AI (9/11)"
+    },
+    {
+      "time": "2026-11-19T04:53:15.175Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 14 diisi suara AI (10/11)"
+    },
+    {
+      "time": "2026-11-19T04:53:27.960Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 16 diisi suara AI (11/11)"
+    },
+    {
+      "time": "2026-11-19T04:53:27.961Z",
+      "by": "pengisi-suara",
+      "message": "11 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
     }
   ],
   "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
@@ -908,5 +1018,60 @@
       "mamas tasnie office"
     ],
     "thumbnailText": "Kenapa Shalat 5 Waktu?"
-  }
+  },
+  "audioPerScene": [
+    "audio/kenapa-shalat-kita-lima-waktu-hadiah-dar-f9e5-adegan-1-ai-mwlrn11q.wav",
+    "audio/kenapa-shalat-kita-lima-waktu-hadiah-dar-f9e5-adegan-2-ai-mwlrn6zj.wav",
+    "audio/kenapa-shalat-kita-lima-waktu-hadiah-dar-f9e5-adegan-3-ai-mwlrneyf.wav",
+    "audio/kenapa-shalat-kita-lima-waktu-hadiah-dar-f9e5-adegan-4-ai-mwn2nzu3.wav",
+    "audio/kenapa-shalat-kita-lima-waktu-hadiah-dar-f9e5-adegan-5-ai-mwn2o8kb.wav",
+    "audio/kenapa-shalat-kita-lima-waktu-hadiah-dar-f9e5-adegan-6-ai-mwn2ofkx.wav",
+    "audio/kenapa-shalat-kita-lima-waktu-hadiah-dar-f9e5-adegan-7-ai-mwn2om5y.wav",
+    "audio/kenapa-shalat-kita-lima-waktu-hadiah-dar-f9e5-adegan-8-ai-mwn2pyxp.wav",
+    "audio/kenapa-shalat-kita-lima-waktu-hadiah-dar-f9e5-adegan-9-ai-mwn2q951.wav",
+    "audio/kenapa-shalat-kita-lima-waktu-hadiah-dar-f9e5-adegan-10-ai-mwn2qfir.wav",
+    "audio/kenapa-shalat-kita-lima-waktu-hadiah-dar-f9e5-adegan-11-ai-mwn2qo8r.wav",
+    "audio/kenapa-shalat-kita-lima-waktu-hadiah-dar-f9e5-adegan-12-ai-mwn2qvn1.wav",
+    "audio/kenapa-shalat-kita-lima-waktu-hadiah-dar-f9e5-adegan-13-mwlrwl1n.mp3",
+    "audio/kenapa-shalat-kita-lima-waktu-hadiah-dar-f9e5-adegan-14-ai-mwn2r76u.wav",
+    "audio/kenapa-shalat-kita-lima-waktu-hadiah-dar-f9e5-adegan-15-mwls0qbb.mp3",
+    "audio/kenapa-shalat-kita-lima-waktu-hadiah-dar-f9e5-adegan-16-ai-mwn2rh1x.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true
+  ],
+  "recordingMode": "per-scene"
 }
