@@ -10,10 +10,9 @@
       "scene": 1
     }
   ],
-  "status": "ready",
+  "status": "approved",
   "created": "2026-11-18T06:49:59.751Z",
-  "updated": "2026-11-19T05:14:06.542Z",
-  "note": "Aksi baru `pointing-at-sky` sudah dibuat dan hanya bisa dilakukan Mamas. Dalam sekitar 0,8 detik Mamas pelan-pelan mendongak dan menengok ke atas kanan, lalu mengangkat tangan depannya tinggi dengan jari telunjuk menunjuk ke arah bulan sabit. Badannya berjinjit dan naik-turun pelan karena senang, dan typecheck serta semua test sudah lolos; posisi tangan terhadap kepala dan bentuk jari baru saya hitung, jadi perlu dicek di klip contoh.",
-  "branch": "action/pointing-at-sky",
+  "updated": "2026-11-19T10:49:40.348Z",
+  "note": "Sudah digabung ke proyek dan siap dipakai Sutradara.",
   "sample": "aksi-pointing-at-sky.mp4"
 }
