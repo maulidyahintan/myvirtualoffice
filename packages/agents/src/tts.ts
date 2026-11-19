@@ -1,7 +1,7 @@
 // Suara AI gratis: Gemini TTS lewat API key Google AI Studio. Dipakai dengan proyek TANPA akun penagihan,
 // jadi tidak pernah ada biaya — kalau jatah gratis habis, Google menolak (429) dan adegan sisanya
 // direkam sendiri oleh pemilik channel.
-import { AI_VOICES, aiVoiceUsage, loadConfig, quotaResetText, saveAiVoiceUsage, type Speaker } from '@kantor/shared';
+import { AI_VOICES, aiVoiceModelOrder, aiVoiceUsage, loadConfig, quotaResetText, saveAiVoiceUsage, type Speaker } from '@kantor/shared';
 
 /** Newest first; the first one that exists for this key is remembered in the usage file. */
 const MODELS = ['gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-preview-tts'];
@@ -52,8 +52,7 @@ export async function speak(text: string, speaker: Speaker): Promise<Buffer> {
 
   const { voice, style } = AI_VOICES[speaker];
   const forced = process.env.GEMINI_TTS_MODEL?.trim();
-  const ordered = forced ? [forced] : usage.model ? [usage.model, ...MODELS.filter((m) => m !== usage.model)] : MODELS;
-  const models = ordered.filter((m) => !usage.exhaustedModels?.includes(m));
+  const models = aiVoiceModelOrder(MODELS, usage.exhaustedModels, forced);
   const body = JSON.stringify({
     contents: [{ parts: [{ text: `${style}: ${spoken(text)}` }] }],
     generationConfig: { responseModalities: ['AUDIO'], speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: voice } } } },
