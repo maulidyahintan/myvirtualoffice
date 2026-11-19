@@ -1,0 +1,285 @@
+{
+  "id": "ayat-kursi-untuk-anak-allah-tidak-pernah-0b3e",
+  "created": "2026-11-18T07:08:42.561Z",
+  "modified": "2026-11-18T07:12:47.328Z",
+  "status": "rejected",
+  "idea": {
+    "title": "Ayat Kursi untuk Anak: Allah Tidak Pernah Tidur",
+    "series": "kisah-sebelum-tidur",
+    "age": "4-6",
+    "moralMessage": "Saat gelap dan takut, ingat bahwa Allah tidak pernah mengantuk dan tidak pernah tidur (QS Al-Baqarah: 255). Ayat Kursi sebelum tidur adalah penjagaan dari Allah (HR. Bukhari no. 2311).",
+    "format": "short",
+    "reason": "Ini versi panjang yang direkomendasikan Channel Manager dari pola video terbaik kita, Takut Gelap (8.632 views, 76% durasi ditonton, 21 subscriber). Konfliknya baru (mati lampu di living-room, lalu pindah ke bedroom-night) dan dalilnya baru (Ayat Kursi), jadi bukan pengulangan versi An-Nas. Cerita akhlak berdurasi 10+ menit di kanal lain mendapat 7.000–23.000 views/hari. Masuk ke inti dalam 20 detik pertama.",
+    "references": [
+      "Video kita: Takut Gelap? Ingat Allah Tidak Pernah Tidur (43QIbkC4TFs)",
+      "https://www.youtube.com/watch?v=gu0p3WF3r4U (Kabi – Lupa Berdoa, 7.844 views/hari)",
+      "QS Al-Baqarah: 255; HR. Bukhari no. 2311 (keutamaan Ayat Kursi sebelum tidur)"
+    ]
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-11-18T07:08:42.561Z",
+      "by": "sutradara",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-11-18T07:08:42.570Z",
+      "by": "sutradara",
+      "message": "Shorts 2 dari episode mati-lampu-malam-malam-mamas-takut-ibu-a-893c: adegan 10, 14, 15. Inti dalil video ini: Mamas bertanya siapa yang menjaganya, Ibu menjawab bahwa Allah tidak mengantuk dan tidak tidur (Ayat Kursi), lalu ditutup doa sebelum tidur."
+    },
+    {
+      "time": "2026-11-18T07:08:42.570Z",
+      "by": "sutradara",
+      "message": "Menunggu giliran render"
+    },
+    {
+      "time": "2026-11-18T07:10:23.464Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-18T07:10:57.833Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-18T07:12:47.328Z",
+      "by": "pemilik",
+      "message": "ga nyambung"
+    }
+  ],
+  "source": {
+    "id": "mati-lampu-malam-malam-mamas-takut-ibu-a-893c",
+    "scenes": [
+      9,
+      13,
+      14
+    ]
+  },
+  "script": {
+    "title": "Ayat Kursi untuk Anak: Allah Tidak Pernah Tidur",
+    "summary": "Suatu malam lampu tiba-tiba padam saat Mamas bermain balok di ruang tamu. Mamas ketakutan. Dia mencoba berteriak keras-keras, tapi takutnya malah bertambah. Di kamar, bayangan besar di dinding membuatnya kaget, padahal itu cuma Mochi. Mamas lalu bertanya, siapa yang menjaganya kalau Ibu tidur? Ibu menjelaskan bahwa Allah tidak pernah mengantuk dan tidak pernah tidur (QS Al-Baqarah: 255). Ibu juga bercerita bahwa Rasulullah ﷺ membenarkan: orang yang membaca Ayat Kursi sebelum tidur akan terus dijaga Allah sampai pagi (HR. Bukhari no. 2311). Mamas mengikuti bacaan Ayat Kursi pelan-pelan bersama Ibu, membaca doa sebelum tidur (HR. Bukhari no. 6324), lalu tidur dengan tenang.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Hihi, ternyata Mochi! Tapi Ibu, nanti kalau Ibu tidur, siapa yang jaga Mamas? Lampunya kan masih mati.",
+        "visualDirection": "Mamas berbaring berselimut di kasur, menatap Ibu yang duduk di tepi tempat tidur, Mochi naik ke ujung kasur."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Ibu membaca, Mamas mengikuti pelan-pelan, sepotong demi sepotong. Masyaa Allah, pintar. Di ayat itu, Allah memberi tahu kita bahwa Allah tidak mengantuk dan tidak tidur. Allah menjaga langit dan bumi, dan Allah tidak merasa lelah. Sekarang, kita baca doa sebelum tidur, ya.",
+        "visualDirection": "Ibu mengusap kepala Mamas dengan bangga, di jendela tampak langit malam berbintang yang damai."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Allahumma bismika amuutu wa ahyaa.",
+        "visualDirection": "Mamas berbaring miring ke kanan dengan tangan menengadah kecil, Ibu menyelimutinya pelan."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَنْ ذَا الَّذِي يَشْفَعُ عِنْدَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ",
+        "latin": "Allahu laa ilaaha illaa huwal hayyul qayyuum, laa ta'khudzuhuu sinatuw wa laa naum, lahuu maa fis samaawaati wa maa fil ardh, man dzal ladzii yasyfa'u 'indahuu illaa bi idznih, ya'lamu maa baina aidiihim wa maa khalfahum, wa laa yuhiithuuna bisyai'im min 'ilmihii illaa bimaa syaa', wasi'a kursiyyuhus samaawaati wal ardh, wa laa ya'uuduhuu hifzhuhumaa, wa huwal 'aliyyul 'azhiim.",
+        "translation": "Allah, tidak ada tuhan selain Dia, Yang Maha Hidup lagi terus-menerus mengurus makhluk-Nya. Dia tidak mengantuk dan tidak tidur. Milik-Nya apa yang ada di langit dan di bumi. Tidak ada yang dapat memberi syafaat di sisi-Nya tanpa izin-Nya. Dia mengetahui apa yang ada di hadapan mereka dan di belakang mereka, dan mereka tidak mengetahui sesuatu pun dari ilmu-Nya kecuali apa yang Dia kehendaki. Kursi-Nya meliputi langit dan bumi, dan Dia tidak merasa berat memelihara keduanya. Dan Dia Maha Tinggi lagi Maha Agung.",
+        "source": "QS Al-Baqarah [2]: 255 (Ayat Kursi)"
+      },
+      {
+        "type": "hadits",
+        "translation": "Dalam kisah Abu Hurairah radhiyallahu 'anhu yang menjaga harta zakat, ia diberi tahu: 'Jika engkau berbaring di tempat tidurmu, bacalah Ayat Kursi, maka akan senantiasa ada penjaga dari Allah untukmu dan setan tidak akan mendekatimu sampai pagi.' Nabi ﷺ bersabda: 'Dia telah berkata benar kepadamu, padahal dia pendusta. Itu adalah setan.'",
+        "source": "HR. Bukhari no. 2311 (Kitab Al-Wakalah)"
+      },
+      {
+        "type": "doa",
+        "arabicText": "اللَّهُمَّ بِاسْمِكَ أَمُوتُ وَأَحْيَا",
+        "latin": "Allahumma bismika amuutu wa ahyaa.",
+        "translation": "Ya Allah, dengan nama-Mu aku mati dan aku hidup.",
+        "source": "HR. Bukhari no. 6324, dari Hudzaifah radhiyallahu 'anhu (Kitab Ad-Da'awat)"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Syariat aman. Tidak ada visualisasi Nabi, sahabat, atau malaikat. Abu Hurairah hanya ada di data dalil, tidak muncul di narasi atau visual. Ketiga dalil punya sumber yang spesifik.",
+      "Panjang (394 kata), tempo, dan alurnya sudah pas. Konfliknya kecil dan jelas: gelap, berteriak, lalu salah sangka melihat bayangan. Penyelesaiannya juga jelas: Allah tidak tidur, membaca Ayat Kursi, lalu doa. Ada satu momen interaktif di scene 11.",
+      "Perilaku negatif (berteriak) sudah ada konsekuensinya: Mochi takut dan Mamas makin deg-degan. Ibu juga sudah mengoreksinya dengan lembut di scene 7. Bagus.",
+      "Pemisahan bacaan Arab sudah benar. Scene 13 (Ayat Kursi) dan scene 15 (doa) hanya berisi latin, dengan pembicara mamas. Artinya ada di scene 14 dan 16.",
+      "Scene 14 (opsional): kalimat 'Ibu membaca, Mamas mengikuti pelan-pelan, sepotong demi sepotong' diucapkan Ibu dengan sudut pandang orang ketiga, jadi terasa janggal. Pindahkan kalimat ini ke scene narator tersendiri sebelum scene 13, misalnya 'Ibu membaca sepotong demi sepotong. Mamas mengikuti pelan-pelan.' Sisa scene 14 dimulai dari 'Masyaa Allah, pintar.'",
+      "Scene 4 (opsional): dialognya 'Ibu nyalakan senter dulu, ya', tapi di visual senternya sudah menyala saat Ibu datang. Samakan: Ibu datang dulu, baru senter dinyalakan.",
+      "Scene 6 (catatan produksi): teriakan 'Aaaaa!' harus berupa suara lembut atau lucu yang volumenya rendah, bukan teriakan keras. Ini supaya tidak melanggar aturan 'tidak ada suara keras'.",
+      "Scene 16 (opsional): untuk usia 4–6, kata 'aku mati' di arti doa bisa diberi satu kalimat penjelasan singkat. Misalnya: 'Tidur itu seperti istirahat panjang, lalu Allah bangunkan kita lagi.' Ini supaya anak tidak bingung atau takut."
+    ],
+    "humanCheck": [
+      "QS Al-Baqarah [2]: 255 (Ayat Kursi): cocokkan teks Arab dengan mushaf. Periksa transliterasi latin di scene 13 kata per kata, terutama 'sinatuw wa laa naum', 'bisyai'im', 'wa laa ya'uuduhuu hifzhuhumaa', dan 'wal 'aliyyul 'azhiim'. Periksa juga terjemahnya (bandingkan dengan terjemah Kemenag).",
+      "HR. Bukhari no. 2311 (Kitab Al-Wakalah), kisah Abu Hurairah menjaga zakat Ramadhan: pastikan nomornya benar. Pastikan juga ringkasan di scene 12 ('Allah menjaganya sampai pagi' dan 'Rasulullah ﷺ membenarkan') bisa diterima. Lafaz aslinya adalah 'akan senantiasa ada penjaga dari Allah dan setan tidak mendekatimu sampai pagi', dan ucapan itu awalnya keluar dari setan, lalu dibenarkan Nabi ﷺ.",
+      "Doa sebelum tidur 'Allahumma bismika amuutu wa ahyaa' (اللَّهُمَّ بِاسْمِكَ أَمُوتُ وَأَحْيَا), bersumber HR. Bukhari no. 6324 dari Hudzaifah: cek ulang nomornya. Cek juga urutan lafaznya. Sepengetahuan saya, banyak riwayat Bukhari (misalnya no. 6312 dan 6314) memakai lafaz 'Bismika Allahumma amuutu wa ahyaa' (باسمك اللهم), jadi urutan 'Allahumma bismika' perlu dicocokkan dengan riwayat no. 6324. Saya tidak 100% yakin soal ini.",
+      "Pastikan tingkat ketakutannya sesuai untuk usia 4–6: adegan gelap dan bayangan besar di dinding (scene 8) harus tetap lembut di visual akhir, tanpa kedipan atau efek mengagetkan."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Hihi, ternyata Mochi! Tapi Ibu, nanti kalau Ibu tidur, siapa yang jaga Mamas? Lampunya kan masih mati.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "carrying-cat"
+        },
+        {
+          "character": "mamas",
+          "action": "hugging-knees",
+          "at": "Tapi Ibu"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Tapi Ibu"
+        },
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ],
+      "blackout": {
+        "flashlight": true
+      }
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Ibu membaca, Mamas mengikuti pelan-pelan, sepotong demi sepotong. Masyaa Allah, pintar. Di ayat itu, Allah memberi tahu kita bahwa Allah tidak mengantuk dan tidak tidur. Allah menjaga langit dan bumi, dan Allah tidak merasa lelah. Sekarang, kita baca doa sebelum tidur, ya.",
+      "background": "bedroom-night",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        },
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Masyaa Allah"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "night-sky",
+          "at": "Allah menjaga langit dan bumi",
+          "until": "Sekarang"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Masyaa Allah"
+        }
+      ],
+      "blackout": {
+        "flashlight": true
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Allahumma bismika amuutu wa ahyaa.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "Doa sebelum tidur",
+      "prayer": {
+        "arabic": "اللَّهُمَّ بِاسْمِكَ أَمُوتُ وَأَحْيَا",
+        "latin": "Allahumma bismika amuutu wa ahyaa.",
+        "meaning": "Ya Allah, dengan nama-Mu aku mati dan aku hidup."
+      },
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        }
+      ],
+      "blackout": {
+        "flashlight": true
+      }
+    }
+  ],
+  "metadata": {
+    "title": "Ayat Kursi untuk Anak: Allah Tidak Pernah Tidur",
+    "description": "Saat Mamas bertanya siapa yang menjaganya di malam gelap, Ibu menjelaskan isi Ayat Kursi: Allah tidak mengantuk dan tidak tidur (QS Al-Baqarah: 255), lalu mengajak membaca doa sebelum tidur.\n#Shorts #AyatKursi #DoaSebelumTidur",
+    "tags": [
+      "ayat kursi",
+      "ayat kursi untuk anak",
+      "doa sebelum tidur",
+      "QS Al-Baqarah 255",
+      "cerita anak muslim",
+      "kartun islami anak",
+      "belajar doa anak",
+      "Allah menjaga kita"
+    ],
+    "thumbnailText": "Siapa Menjaga Kita?"
+  },
+  "recordingMode": "per-scene",
+  "audioPerScene": [
+    "audio/ayat-kursi-untuk-anak-allah-tidak-pernah-0b3e-adegan-1.wav",
+    "audio/ayat-kursi-untuk-anak-allah-tidak-pernah-0b3e-adegan-2.wav",
+    "audio/ayat-kursi-untuk-anak-allah-tidak-pernah-0b3e-adegan-3.mp3"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null
+  ],
+  "statusNote": "ga nyambung",
+  "audioFile": "audio/ayat-kursi-untuk-anak-allah-tidak-pernah-0b3e-gabung.wav",
+  "render": {
+    "video": "ayat-kursi-untuk-anak-allah-tidak-pernah-0b3e.mp4",
+    "scenes": [
+      {
+        "start": 1.5,
+        "duration": 12.7
+      },
+      {
+        "start": 14.2,
+        "duration": 33.86666666666667
+      },
+      {
+        "start": 48.06666666666667,
+        "duration": 8.666666666666666
+      }
+    ],
+    "time": "2026-11-18T07:10:57.833Z"
+  }
+}

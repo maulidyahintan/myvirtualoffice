@@ -1,8 +1,8 @@
 {
   "id": "mati-lampu-malam-malam-mamas-takut-ibu-a-893c",
   "created": "2026-11-17T05:12:26.749Z",
-  "modified": "2026-11-18T06:42:14.327Z",
-  "status": "needs_video_approval",
+  "modified": "2026-11-18T07:08:42.572Z",
+  "status": "scheduled",
   "idea": {
     "title": "Mati Lampu Malam-Malam! Mamas Takut, Ibu Ajak Baca Ayat Kursi",
     "series": "kisah-sebelum-tidur",
@@ -402,9 +402,84 @@
       "time": "2026-11-18T06:42:14.327Z",
       "by": "video-creator",
       "message": "Pratinjau adegan 13 siap. Kalau sudah cocok, render ulang video lengkap."
+    },
+    {
+      "time": "2026-11-18T06:45:11.737Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-11-18T06:45:12.642Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-18T06:50:49.497Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-18T07:05:31.887Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-11-18 16:00"
+    },
+    {
+      "time": "2026-11-18T07:05:32.794Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-11-18T07:05:53.945Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak\""
+    },
+    {
+      "time": "2026-11-18T07:05:53.947Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-11-18T09:00:00.000Z"
+    },
+    {
+      "time": "2026-11-18T07:05:53.950Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-11-18T07:06:02.862Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-11-18T07:06:31.867Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-18T09:00:00.000Z: https://www.facebook.com/1383005048238430/videos/1802668154137342"
+    },
+    {
+      "time": "2026-11-18T07:06:40.121Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-18T09:00:00.000Z: https://www.facebook.com/1383005048238430/videos/2179654292942581"
+    },
+    {
+      "time": "2026-11-18T07:08:21.955Z",
+      "by": "pemilik",
+      "message": "Minta 2 Shorts dari inti video"
+    },
+    {
+      "time": "2026-11-18T07:08:22.942Z",
+      "by": "sutradara",
+      "message": "Menyiapkan 2 Shorts: memotong rekaman per adegan"
+    },
+    {
+      "time": "2026-11-18T07:08:25.683Z",
+      "by": "sutradara",
+      "message": "Memilih adegan yang paling penting & bermakna"
+    },
+    {
+      "time": "2026-11-18T07:08:42.572Z",
+      "by": "sutradara",
+      "message": "2 Shorts dibuat: takut-gelap-saat-mati-lampu-berteriak-bu-07d4, ayat-kursi-untuk-anak-allah-tidak-pernah-0b3e"
     }
   ],
-  "statusNote": "Video siap ditonton & disetujui",
+  "statusNote": "Terjadwal tayang 2026-11-18T09:00:00.000Z",
   "script": {
     "title": "Mati Lampu Malam-Malam! Mamas Takut, Ibu Ajak Baca Ayat Kursi",
     "summary": "Suatu malam lampu tiba-tiba padam saat Mamas bermain balok di ruang tamu. Mamas ketakutan. Dia mencoba berteriak keras-keras, tapi takutnya malah bertambah. Di kamar, bayangan besar di dinding membuatnya kaget, padahal itu cuma Mochi. Mamas lalu bertanya, siapa yang menjaganya kalau Ibu tidur? Ibu menjelaskan bahwa Allah tidak pernah mengantuk dan tidak pernah tidur (QS Al-Baqarah: 255). Ibu juga bercerita bahwa Rasulullah ﷺ membenarkan: orang yang membaca Ayat Kursi sebelum tidur akan terus dijaga Allah sampai pagi (HR. Bukhari no. 2311). Mamas mengikuti bacaan Ayat Kursi pelan-pelan bersama Ibu, membaca doa sebelum tidur (HR. Bukhari no. 6324), lalu tidur dengan tenang.",
@@ -1258,9 +1333,27 @@
         "duration": 31.8
       }
     ],
-    "time": "2026-11-18T05:53:12.302Z"
+    "time": "2026-11-18T06:50:49.496Z"
   },
-  "scenePreviews": {
-    "12": "mati-lampu-malam-malam-mamas-takut-ibu-a-893c-adegan-13.mp4"
-  }
+  "selectedSchedule": "2026-11-18T09:00:00.000Z",
+  "youtube": {
+    "videoId": "9rCUEfc4Vyk",
+    "url": "https://www.youtube.com/watch?v=9rCUEfc4Vyk",
+    "publishTime": "2026-11-18T09:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak",
+      "id": "PLUgYsxxA9xw8"
+    }
+  },
+  "facebook": {
+    "videoId": "2179654292942581",
+    "url": "https://www.facebook.com/1383005048238430/videos/2179654292942581",
+    "kind": "video",
+    "publishTime": "2026-11-18T09:00:00.000Z",
+    "pageId": "1383005048238430"
+  },
+  "derivatives": [
+    "takut-gelap-saat-mati-lampu-berteriak-bu-07d4",
+    "ayat-kursi-untuk-anak-allah-tidak-pernah-0b3e"
+  ]
 }
