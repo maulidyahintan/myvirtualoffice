@@ -1,8 +1,8 @@
 {
   "id": "hujan-deras-sekali-mamas-baca-allahumma--ab56",
   "created": "2026-11-19T04:51:38.170Z",
-  "modified": "2026-11-19T05:10:08.168Z",
-  "status": "needs_video_approval",
+  "modified": "2026-11-19T09:47:59.078Z",
+  "status": "scheduled",
   "idea": {
     "title": "Hujan Deras Sekali! Mamas Baca \"Allahumma Hawalaina wa Laa 'Alaina\"",
     "series": "doa-harian",
@@ -129,9 +129,54 @@
       "time": "2026-11-19T05:10:08.168Z",
       "by": "video-creator",
       "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-19T09:44:26.876Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-11-19T09:44:27.786Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-19T09:46:11.860Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-19T09:47:32.593Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-11-20 18:30"
+    },
+    {
+      "time": "2026-11-19T09:47:37.055Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-11-19T09:47:43.845Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-11-19T09:47:43.845Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-11-20T11:30:00.000Z"
+    },
+    {
+      "time": "2026-11-19T09:47:43.848Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-11-19T09:47:59.078Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-20T11:30:00.000Z: https://www.facebook.com/reel/902576602944258"
     }
   ],
-  "statusNote": "Video siap ditonton & disetujui",
+  "statusNote": "Terjadwal tayang 2026-11-20T11:30:00.000Z",
   "script": {
     "title": "Hujan Deras Sekali! Mamas Baca \"Allahumma Hawalaina wa Laa 'Alaina\"",
     "summary": "Hujan turun deras sekali dan Mamas merasa takut. Ibu menenangkannya: Allah yang mengatur hujan. Mereka lalu membaca doa saat hujan deras, \"Allahumma hawalaina wa laa 'alaina\". Doa ini memohon agar hujan turun di sekitar kami, bukan di atas kami. Pesannya: kalau hujan deras, jangan panik, ingat Allah lalu berdoa.",
@@ -376,6 +421,23 @@
         "duration": 17.666666666666668
       }
     ],
-    "time": "2026-11-19T05:10:08.167Z"
+    "time": "2026-11-19T09:46:11.859Z"
+  },
+  "selectedSchedule": "2026-11-20T11:30:00.000Z",
+  "youtube": {
+    "videoId": "4AEWzl54d2o",
+    "url": "https://www.youtube.com/watch?v=4AEWzl54d2o",
+    "publishTime": "2026-11-20T11:30:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
+  },
+  "facebook": {
+    "videoId": "902576602944258",
+    "url": "https://www.facebook.com/reel/902576602944258",
+    "kind": "reel",
+    "publishTime": "2026-11-20T11:30:00.000Z",
+    "pageId": "1383005048238430"
   }
 }
