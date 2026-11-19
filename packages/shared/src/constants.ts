@@ -10,6 +10,8 @@ export const BACKGROUNDS = [
   'living-room',
   'rainy-window',
   'garden',
+  'bee-garden',
+  'honeycomb',
   'mosque',
   'kitchen',
   'night-sky',
@@ -56,7 +58,7 @@ export const FACE_STYLE_LABEL: Record<(typeof FACE_STYLES)[number], string> = {
 export const EXPRESSIONS = ['happy', 'sad', 'thinking', 'surprised', 'calm', 'crying'] as const;
 
 /** Small items that characters can hold (can also be placed in scene). */
-export const HELD_ITEMS = ['quran', 'apple', 'banana', 'date', 'cake', 'chocolate-cake', 'milk-glass', 'ball', 'toy-car', 'toy-elephant', 'doll', 'book', 'flower'] as const;
+export const HELD_ITEMS = ['quran', 'apple', 'banana', 'date', 'cake', 'chocolate-cake', 'milk-glass', 'ball', 'toy-car', 'toy-elephant', 'doll', 'book', 'flower', 'honey-jar'] as const;
 
 /** Supporting props in scene (placed on floor/small table around characters). */
 export const SCENE_PROPS = [
@@ -306,6 +308,8 @@ export const BACKGROUND_LABEL: Record<(typeof BACKGROUNDS)[number], string> = {
   'night-storm': 'malam hujan petir (luar rumah)',
   'living-room': 'ruang tamu',
   garden: 'taman',
+  'bee-garden': 'taman dengan pohon sarang lebah',
+  honeycomb: 'sarang lebah & madu (dekat)',
   mosque: 'masjid',
   kitchen: 'dapur',
   'night-sky': 'langit malam',

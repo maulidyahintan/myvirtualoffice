@@ -110,6 +110,7 @@ const Isi: React.FC<{ id: LatarId }> = ({ id }) => {
         </>
       );
     case 'garden':
+    case 'bee-garden':
     case 'yard':
     case 'playground':
       return (
