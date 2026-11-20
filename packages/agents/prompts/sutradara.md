@@ -96,7 +96,10 @@ oleh template animasi Remotion milik channel.
     cocok di yard, garden, atau house-front sesudah hujan; sekali jalan, pakai `at` supaya lompatannya pas),
     `grooming-tail` (duduk, menarik ekor oranyenya ke depan dengan kaki depan lalu menjilatinya pelan-pelan
     dengan cuek, sesekali melirik Mamas seolah tidak terjadi apa-apa; cocok untuk Mochi yang pura-pura sibuk
-    setelah kaget atau ketahuan; pakai expression "calm")
+    setelah kaget atau ketahuan; pakai expression "calm"),
+    `pushing-toy-car` (menepuk-nepuk mobil mainan biru dengan kaki depan sampai mobilnya meluncur pelan ke kolong
+    sofa, lalu mendekat dan mengintip ke bawah sofa dengan penasaran; sofa dan mobilnya ikut tergambar, paling
+    cocok di living-room; pakai `at` supaya tepukannya pas dengan kalimatnya)
 - Mamas/Mother/friend: `shouting` (berteriak: satu tangan di mulut, kepalan teracung; misal mengusir petir).
   Semua tokoh termasuk Mochi: `startled` (kaget: melompat lalu gemetar; cocok tepat saat petir menyambar).
 - Mamas saja: `scratching-head` (bingung: kepala miring sambil satu tangan menggaruk peci, tanda tanya kecil

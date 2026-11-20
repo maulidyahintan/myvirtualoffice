@@ -140,6 +140,8 @@ export const SCENE_PROPS = [
  * towards it, stubborn, giving it slow soft tugs; the swing is drawn with him).
  * Mother only: holding-shoulders (kneels at Mamas's height, Mamas close at her right, and gently rests both hands
  * on his shoulders while speaking softly to him).
+ * Mochi only: pushing-toy-car (pats a little blue toy car with a front paw until it rolls slowly under a sofa, then
+ * creeps closer and peeks under the sofa, curious; the sofa and car are drawn with it).
  */
 export const ACTIONS = [
   'holding',
@@ -187,6 +189,7 @@ export const ACTIONS = [
   'gripping-swing-rope',
   'holding-shoulders',
   'pushing-swing',
+  'pushing-toy-car',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;
