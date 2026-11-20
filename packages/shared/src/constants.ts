@@ -134,6 +134,8 @@ export const SCENE_PROPS = [
  * moon, bobbing softly on tiptoe).
  * Mamas only: drawing-with-crayon (sits cross-legged on the grass with a sheet of paper in front of him, slowly
  * scribbling with a crayon, now and then lifting his head to look at what he is drawing, then drawing on).
+ * Mamas only: gripping-swing-rope (stands beside a swing, holding its rope tightly with both hands and leaning in
+ * towards it, stubborn, giving it slow soft tugs; the swing is drawn with him).
  */
 export const ACTIONS = [
   'holding',
@@ -178,6 +180,7 @@ export const ACTIONS = [
   'pointing-at-sky',
   'pointing-at-bee',
   'drawing-with-crayon',
+  'gripping-swing-rope',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;
