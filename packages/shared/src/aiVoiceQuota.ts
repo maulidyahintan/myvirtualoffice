@@ -19,6 +19,8 @@ export interface AiVoiceUsage {
   exhaustedModels?: string[];
   /** Set when every model's daily free quota ran out */
   exhaustedAt?: string;
+  /** Voices made today per model (each model has its own small daily quota). */
+  modelRequests?: Record<string, number>;
 }
 
 /** Calendar date ("YYYY-MM-DD") of an instant in a time zone. */

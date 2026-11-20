@@ -50,6 +50,7 @@ import {
   FORMAT_CHOICE_LABEL,
   type Episode,
   aiVoiceBlock,
+  aiVoiceUsageSummary,
   aiVoiceModelLabel,
   episodeVoiceModel,
   lastAiVoiceProblem,
@@ -153,7 +154,7 @@ const suaraAiSiap = () => envAda('GEMINI_API_KEY');
  * Free AI voice use in the current quota day for this episode: `blocked` says why it cannot be filled now (every
  * model used up, or the model this episode already speaks with), with when the quota refills.
  */
-function pemakaianSuaraAi(ep: Episode): { requests: number; exhausted: boolean; blocked?: string; reset: string } {
+function pemakaianSuaraAi(ep: Episode): { summary: string; exhausted: boolean; blocked?: string; reset: string } {
   const usage = aiVoiceUsage();
   const reset = quotaResetText(new Date(), loadConfig().timeZone);
   const block = aiVoiceBlock(usage, episodeVoiceModel(ep));
@@ -162,7 +163,7 @@ function pemakaianSuaraAi(ep: Episode): { requests: number; exhausted: boolean; 
   if (block?.kind === 'episode-model') {
     blocked = `Episode ini memakai suara ${aiVoiceModelLabel(block.model)}, dan jatahnya habis hari ini. Supaya suara tokohnya tidak tercampur, adegan lain diisi setelah terisi lagi ${reset}.`;
   }
-  return { requests: usage.requests, exhausted: Boolean(block), blocked, reset };
+  return { summary: aiVoiceUsageSummary(usage), exhausted: Boolean(block), blocked, reset };
 }
 
 /** Status suara AI gratis di atas daftar rekaman: cara pakai, jatah hari ini, atau cara menyiapkannya. */
@@ -217,10 +218,11 @@ function IsiSuaraAi({ ep }: { ep: Episode }) {
         )}
       </SubmitButton>
       {masalahTerakhir && !sibuk && !pakai.blocked ? <span className="kecil peringatan">⚠️ Terakhir: {masalahTerakhir}</span> : null}
+      {pakai.blocked ? <span className="kecil peringatan">⏸️ {pakai.blocked} Rekam sendiri atau tunggu jatahnya terisi.</span> : null}
       <span className="kecil muted">
         {pakai.blocked
-          ? `${pakai.blocked} Rekam sendiri atau tunggu jatahnya terisi.`
-          : `Diisi satu per satu, berurutan; adegan yang sedang dikerjakan ditandai ⏳. Bisa juga per adegan lewat tombol 🤖 di adegannya. Bacaan Arab tetap rekam sendiri. Jatah Google ±20 adegan per hari; hari ini terpakai ${pakai.requests}, jatah baru ${pakai.reset}.`}
+          ? `Hari ini: ${pakai.summary}.`
+          : `Diisi satu per satu, berurutan; adegan yang sedang dikerjakan ditandai ⏳. Bisa juga per adegan lewat tombol 🤖 di adegannya. Bacaan Arab tetap rekam sendiri. Hari ini: ${pakai.summary}; jatah baru ${pakai.reset}. Isi satu episode sampai selesai dulu, supaya jatah satu model cukup untuk episode itu.`}
       </span>
     </form>
   );

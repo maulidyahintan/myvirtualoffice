@@ -42,8 +42,8 @@ export function wavSeconds(file: Buffer): number {
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
-/** Google now and then answers without any audio; it usually works when asked again. */
-const NO_AUDIO_RETRIES = 2;
+/** Google now and then answers without any audio; asked once more it usually works (each try uses quota). */
+const NO_AUDIO_RETRIES = 1;
 
 /** A generated voice and the model that spoke it (the pitch to apply depends on it, see aiVoiceFor). */
 export interface SpokenVoice {
@@ -93,7 +93,8 @@ export async function speak(text: string, speaker: Speaker, episodeModel?: strin
           throw new AiVoiceUnavailable(`Google tidak mengirim suara (sudah dicoba ${NO_AUDIO_RETRIES + 1} kali); coba lagi sebentar lagi, atau ubah sedikit kalimat adegannya`);
         }
         const now = aiVoiceUsage();
-        saveAiVoiceUsage({ ...now, model, requests: now.requests + 1, characters: now.characters + text.length });
+        const modelRequests = { ...now.modelRequests, [model]: (now.modelRequests?.[model] ?? 0) + 1 };
+        saveAiVoiceUsage({ ...now, model, modelRequests, requests: now.requests + 1, characters: now.characters + text.length });
         return { audio: wav(Buffer.from(b64, 'base64')), model };
       }
       if (res.status === 404) break; // model not available for this key → try the next one

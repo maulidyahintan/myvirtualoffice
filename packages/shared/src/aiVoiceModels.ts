@@ -62,3 +62,16 @@ export function lastAiVoiceProblem(log: readonly { by: string; message: string }
   if (!last) return undefined;
   return /berhenti:|gagal/i.test(last.message) ? last.message : undefined;
 }
+
+/** Google's free quota per model per day, roughly (failed attempts count too). */
+export const FREE_VOICES_PER_MODEL_PER_DAY = 10;
+
+/** Today's voices per model for the owner, e.g. "model utama 9 · model cadangan 4 (±10 per model per hari)". */
+export function aiVoiceUsageSummary(usage: { modelRequests?: Record<string, number>; exhaustedModels?: string[] }): string {
+  const parts = AI_VOICE_MODELS.map((model) => {
+    const used = usage.modelRequests?.[model] ?? 0;
+    const done = usage.exhaustedModels?.includes(model) ? ' (habis)' : '';
+    return `${aiVoiceModelLabel(model)} ${used}${done}`;
+  });
+  return `${parts.join(' · ')} — jatah Google ±${FREE_VOICES_PER_MODEL_PER_DAY} suara per model per hari`;
+}

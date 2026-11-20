@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { AI_VOICE_MODELS, aiVoiceBlock, aiVoiceFor, aiVoiceModelLabel, aiVoiceModelOrder, episodeVoiceModel, lastAiVoiceProblem } from './aiVoiceModels.ts';
+import { AI_VOICE_MODELS, aiVoiceBlock, aiVoiceUsageSummary, aiVoiceFor, aiVoiceModelLabel, aiVoiceModelOrder, episodeVoiceModel, lastAiVoiceProblem } from './aiVoiceModels.ts';
 
 const [MAIN, OLDER] = AI_VOICE_MODELS;
 
@@ -88,5 +88,18 @@ describe('lastAiVoiceProblem', () => {
 
   it('is nothing before the helper ever ran', () => {
     expect(lastAiVoiceProblem([{ by: 'pemilik', message: 'Naskah disetujui' }])).toBeUndefined();
+  });
+});
+
+describe('aiVoiceUsageSummary', () => {
+  it("shows today's voices per model and which are used up", () => {
+    const summary = aiVoiceUsageSummary({ modelRequests: { [MAIN]: 9, [OLDER]: 4 }, exhaustedModels: [MAIN] });
+    expect(summary).toContain('model utama 9 (habis)');
+    expect(summary).toContain('model cadangan 4');
+    expect(summary).toContain('±10 suara per model per hari');
+  });
+
+  it('starts at zero on a new day', () => {
+    expect(aiVoiceUsageSummary({})).toContain('model utama 0 · model cadangan 0');
   });
 });
