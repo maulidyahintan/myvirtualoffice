@@ -18,6 +18,7 @@ import { blackoutDarkness, lightPool } from './camera/blackout';
 import { cutawayWindows } from './camera/cutaways';
 import { MOTHER_KNEEL_DROP } from './characters/Mother';
 import { MOTHER_RIG_HEIGHT, TOWEL_CHILD_OFFSET_RIG } from './characters/towelMotion';
+import { SHOULDERS_CHILD_OFFSET_RIG } from './characters/holdingShoulders';
 import { approach, bedClimbY, childApproachGoal, hugArmAims } from './characters/interactions';
 import { drawOrder, mochiLeavesRow, rowAtStart, stageInteractions } from './characters/staging';
 import { FRONT_DOOR, FrontDoor } from './backgrounds/HouseFront';
@@ -56,7 +57,7 @@ const DEFAULT_FLASHLIGHT_SPOT = { x: 1400, y: 620 };
 /** A cutaway without an end shows its place this long (seconds). */
 const DEFAULT_CUTAWAY_SECONDS = 4;
 /** Actions done sitting or lying down: such a character does not walk into the scene. */
-const SITTING_ACTIONS: readonly Action[] = ['hugging-knees', 'hiding-under-blanket', 'sleeping-in-bed', 'falling-asleep', 'lying-on-right-side', 'rolling-in-bed', 'stacking-blocks', 'grooming-tail'];
+const SITTING_ACTIONS: readonly Action[] = ['hugging-knees', 'hiding-under-blanket', 'sleeping-in-bed', 'falling-asleep', 'lying-on-right-side', 'rolling-in-bed', 'stacking-blocks', 'grooming-tail', 'drawing-with-crayon'];
 /** A child diving from the floor onto the bed: frames in the air and height of the leap. */
 const DIVE_FRAMES = 14;
 const DIVE_ARC_HEIGHT = 150;
@@ -743,6 +744,11 @@ export const SceneView: React.FC<{
   // face dried with a towel: the child stands at Mother's right, within reach of her kneeling arm
   const iDikeringkan = staging.dried ? urut.indexOf(staging.dried) : -1;
   if (iIbu >= 0 && iDikeringkan >= 0) xs[iDikeringkan] = xs[iIbu] + (TOWEL_CHILD_OFFSET_RIG * tinggiDari('mother')) / MOTHER_RIG_HEIGHT;
+  // shoulders held: the child stands close at Mother's right, within reach of both her kneeling arms
+  const iDipegangBahu = staging.heldByShoulders ? urut.indexOf(staging.heldByShoulders) : -1;
+  if (iIbu >= 0 && iDipegangBahu >= 0) xs[iDipegangBahu] = xs[iIbu] + (SHOULDERS_CHILD_OFFSET_RIG * tinggiDari('mother')) / MOTHER_RIG_HEIGHT;
+  // the child Mother touches with her own arms (towel, hands on the shoulders) is drawn behind her
+  const iDisentuh = iDikeringkan >= 0 ? iDikeringkan : iDipegangBahu;
   // a child walking up to someone (action 'approaching'): from its spot to beside them, legs stepping
   const jalanAnak = new Map<number, { step: number | null; facing: -1 | 1 }>();
   urut.forEach((id, i) => {
@@ -769,7 +775,8 @@ export const SceneView: React.FC<{
   const bukaPintu = iPembuka >= 0 ? doorOpen(sejakPintu) : 0;
   // Mother is drawn before the child she hugs, so her arm can lie over the child
   // ...and drawn after the child whose face she dries, so the towel lies on the child's face
-  const urutanGambar = iDikeringkan >= 0 && iIbu >= 0 ? drawOrder(urut.length, iDikeringkan, iIbu) : drawOrder(urut.length, iIbu, iDipeluk);
+  // ...and after the child whose shoulders she holds, so her hands lie on the child's shoulders
+  const urutanGambar = iDisentuh >= 0 && iIbu >= 0 ? drawOrder(urut.length, iDisentuh, iIbu) : drawOrder(urut.length, iIbu, iDipeluk);
   const iPembicara = urut.findIndex((id) => id === data.speaker);
 
   // titik wajah tiap karakter & tengah rombongan, untuk membidik kamera
@@ -986,17 +993,20 @@ export const SceneView: React.FC<{
             // di Shorts karakter langsung muncul (berjalan masuk terlalu lama untuk video < 60 detik)
             const dalamPelukan = Boolean(staging.hugged) && (id === 'mother' || id === staging.hugged);
             // Mother and the child whose face she dries are already together and keep still too
-            const dikeringkan = Boolean(staging.dried) && (id === 'mother' || id === staging.dried);
+            // ...and so do Mother and the child whose shoulders she holds
+            const disentuh =
+              (Boolean(staging.dried) && (id === 'mother' || id === staging.dried)) ||
+              (Boolean(staging.heldByShoulders) && (id === 'mother' || id === staging.heldByShoulders));
             // someone sitting (hugging the knees, under a blanket) is already there instead of walking in
             const duduk = SITTING_ACTIONS.includes(aktif.actions?.find((a) => a.character === id)?.action ?? 'holding');
-            const masuk: Entrance = sebelumnya.includes(id) || dalamPelukan || dikeringkan || i === iPembuka || duduk ? 'ada' : vertikal || xs[i] === 960 ? 'muncul' : xs[i] < 960 ? 'kiri' : 'kanan';
+            const masuk: Entrance = sebelumnya.includes(id) || dalamPelukan || disentuh || i === iPembuka || duduk ? 'ada' : vertikal || xs[i] === 960 ? 'muncul' : xs[i] < 960 ? 'kiri' : 'kanan';
             const aksiIni = aktif.actions?.find((a) => a.character === id);
             const gaya = gerakHidup(id, i, frame, {
               bicara: data.speaker === id,
               mendengar: i !== iPembicara && iPembicara >= 0,
               lihatX,
               // the hug pair stays still, so Mother's arm stays on the child's shoulders
-              beraksi: (!!aksiIni && aksiIni.action !== 'circling') || dalamPelukan || dikeringkan,
+              beraksi: (!!aksiIni && aksiIni.action !== 'circling') || dalamPelukan || disentuh,
               aksi: aksiIni?.action,
             });
             if (gaya.lihatX !== undefined) lihatX = gaya.lihatX;
@@ -1010,8 +1020,9 @@ export const SceneView: React.FC<{
             if (aksiIni?.action === 'turning-on-flashlight' && iMamas >= 0 && iMamas !== i) lihatX = Math.sign(xs[iMamas] - xs[i]);
             // Mochi grooming its tail glances sideways at Mamas
             if (aksiIni?.action === 'grooming-tail' && iMamas >= 0 && iMamas !== i) lihatX = Math.sign(xs[iMamas] - xs[i]);
-            // Mother and the child whose face she dries look at each other (the child stands at her right)
-            if (dikeringkan) lihatX = id === 'mother' ? 1 : -1;
+            // Mother and the child whose face she dries (or whose shoulders she holds) look at each other (the child
+            // stands at her right)
+            if (disentuh) lihatX = id === 'mother' ? 1 : -1;
             return (
               <React.Fragment key={id}>
               {keliling && !keliling.depan ? keliling.el : null}
