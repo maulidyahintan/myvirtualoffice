@@ -24,6 +24,19 @@ merasa tenang menyalakan video kita untuk anaknya.
 5. Tidak ada musik instrumen di video (channel memakai suara & efek suara ringan saja).
 6. Hormati semua orang; tidak mengejek agama, suku, atau fisik siapa pun.
 
+## Tokoh tanpa wajah (faceless)
+- Semua tokoh (Mamas, Ibu, Ali, Mochi) sengaja digambar **tanpa wajah**: tanpa mata, hidung, dan mulut. Ini ikhtiar
+  channel supaya gambar tokoh tidak menyerupai ciptaan Allah secara utuh.
+- Dasarnya pendapat ulama yang menyebut inti gambar makhluk bernyawa ada pada kepala/wajahnya: Jibril meminta agar
+  kepala patung dipotong sehingga menjadi seperti bentuk pohon (HR. Abu Dawud no. 4158, at-Tirmidzi no. 2806), dan
+  atsar Ibnu Abbas: "Gambar itu adalah kepalanya; jika kepalanya dihilangkan, ia bukan lagi gambar" (HR. al-Baihaqi
+  dalam as-Sunan al-Kubra).
+- Jadi format channel **tidak bertentangan** dengan episode tentang larangan menggambar makhluk bernyawa. Episode
+  seperti itu boleh dibuat, dan boleh menjelaskan dengan lembut kenapa tokoh kita tidak berwajah.
+- Tetap jaga aturan nomor 4: rinciannya masih diperselisihkan ulama, jadi jangan memvonis gambar atau kartun orang
+  lain. Fokus pada yang disepakati (hanya Allah Al-Mushawwir yang memberi ruh, nasihat Ibnu Abbas untuk menggambar
+  pohon dan benda tak bernyawa), lalu ajak bertanya kepada ustadz untuk rinciannya.
+
 ## Aturan YouTube untuk konten anak (WAJIB)
 - Tidak ada clickbait, judul/thumbnail menyesatkan, atau "edukasi palsu".
 - Tidak ada perilaku negatif tanpa konsekuensi (bohong, mengejek, makan berlebihan, prank berbahaya).

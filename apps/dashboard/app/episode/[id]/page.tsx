@@ -49,6 +49,10 @@ import {
   FORMAT_CHOICES,
   FORMAT_CHOICE_LABEL,
   type Episode,
+  aiVoiceBlock,
+  aiVoiceModelLabel,
+  episodeVoiceModel,
+  lastAiVoiceProblem,
 } from '@kantor/shared';
 import {
   regenerateMetadata,
@@ -86,6 +90,11 @@ import { ShortsScenePicker, type PickableScene } from '@/components/ShortsSceneP
 import { Badge } from '@/components/Badge';
 import { AskAgentButton } from '@/components/AskAgentButton';
 import { SubmitButton } from '@/components/SubmitButton';
+
+/** Which model spoke an AI voice, when it is known: " · model utama" or " · model cadangan". */
+function aiVoiceModelNote(model: string | undefined): string {
+  return model ? ` · ${aiVoiceModelLabel(model)}` : '';
+}
 
 export const dynamic = 'force-dynamic';
 
@@ -140,10 +149,20 @@ function envAda(...nama: string[]): boolean {
 
 const suaraAiSiap = () => envAda('GEMINI_API_KEY');
 
-/** Free AI voice use in the current quota day, and when the quota refills (in the channel's time zone). */
-function pemakaianSuaraAi(): { requests: number; exhausted: boolean; reset: string } {
+/**
+ * Free AI voice use in the current quota day for this episode: `blocked` says why it cannot be filled now (every
+ * model used up, or the model this episode already speaks with), with when the quota refills.
+ */
+function pemakaianSuaraAi(ep: Episode): { requests: number; exhausted: boolean; blocked?: string; reset: string } {
   const usage = aiVoiceUsage();
-  return { requests: usage.requests, exhausted: Boolean(usage.exhaustedAt), reset: quotaResetText(new Date(), loadConfig().timeZone) };
+  const reset = quotaResetText(new Date(), loadConfig().timeZone);
+  const block = aiVoiceBlock(usage, episodeVoiceModel(ep));
+  let blocked: string | undefined;
+  if (block?.kind === 'all') blocked = `Jatah suara AI gratis sudah habis; terisi lagi ${reset}.`;
+  if (block?.kind === 'episode-model') {
+    blocked = `Episode ini memakai suara ${aiVoiceModelLabel(block.model)}, dan jatahnya habis hari ini. Supaya suara tokohnya tidak tercampur, adegan lain diisi setelah terisi lagi ${reset}.`;
+  }
+  return { requests: usage.requests, exhausted: Boolean(block), blocked, reset };
 }
 
 /** Status suara AI gratis di atas daftar rekaman: cara pakai, jatah hari ini, atau cara menyiapkannya. */
@@ -164,7 +183,7 @@ function IsiSuaraAi({ ep }: { ep: Episode }) {
       </details>
     );
   }
-  const pakai = pemakaianSuaraAi();
+  const pakai = pemakaianSuaraAi(ep);
   if (effectiveRecordingMode(ep) !== 'per-scene') {
     // AI voice fills scenes one by one, so it needs the per-scene mode: offer the switch as a clear button
     const adaRekaman = Boolean(ep.audioFile || ep.audioParts?.length);
@@ -184,6 +203,7 @@ function IsiSuaraAi({ ep }: { ep: Episode }) {
   }
   const dikerjakan = aiVoiceInProgress(ep.id);
   const sibuk = dikerjakan !== undefined || isBusy(aiJobMarker(ep.id));
+  const masalahTerakhir = lastAiVoiceProblem(ep.log);
   return (
     <form action={fillAiVoices} className="stack" style={{ gap: 4 }}>
       <Id id={ep.id} />
@@ -196,9 +216,10 @@ function IsiSuaraAi({ ep }: { ep: Episode }) {
           `🤖 Isi semua adegan dengan suara AI (${bisaAi} adegan)`
         )}
       </SubmitButton>
+      {masalahTerakhir && !sibuk && !pakai.blocked ? <span className="kecil peringatan">⚠️ Terakhir: {masalahTerakhir}</span> : null}
       <span className="kecil muted">
-        {pakai.exhausted
-          ? `Jatah suara AI gratis sudah habis; terisi lagi ${pakai.reset}. Rekam sendiri atau tunggu jatahnya terisi.`
+        {pakai.blocked
+          ? `${pakai.blocked} Rekam sendiri atau tunggu jatahnya terisi.`
           : `Diisi satu per satu, berurutan; adegan yang sedang dikerjakan ditandai ⏳. Bisa juga per adegan lewat tombol 🤖 di adegannya. Bacaan Arab tetap rekam sendiri. Jatah Google ±20 adegan per hari; hari ini terpakai ${pakai.requests}, jatah baru ${pakai.reset}.`}
       </span>
     </form>
@@ -206,9 +227,9 @@ function IsiSuaraAi({ ep }: { ep: Episode }) {
 }
 
 /** Tooltip for a disabled AI voice button: another scene is busy (index, -1 = unknown) or the quota ran out. */
-function alasanTombolSuaraAi(sedangDikerjakan: number | undefined, pakai: { exhausted: boolean; reset: string }): string | undefined {
+function alasanTombolSuaraAi(sedangDikerjakan: number | undefined, pakai: { blocked?: string }): string | undefined {
   if (sedangDikerjakan !== undefined) return `Tunggu adegan ${sedangDikerjakan >= 0 ? sedangDikerjakan + 1 : 'lain'} selesai dulu`;
-  if (pakai.exhausted) return `Jatah suara AI gratis habis; terisi lagi ${pakai.reset}`;
+  if (pakai.blocked) return pakai.blocked;
   return undefined;
 }
 
@@ -225,7 +246,7 @@ function TombolSuaraAi({ ep, index }: { ep: Episode; index: number }) {
     );
   }
   const sibuk = dikerjakan !== undefined || isBusy(aiJobMarker(ep.id));
-  const pakai = pemakaianSuaraAi();
+  const pakai = pemakaianSuaraAi(ep);
   const alasan = alasanTombolSuaraAi(sibuk ? dikerjakan ?? -1 : undefined, pakai);
   return (
     <form action={fillAiVoices}>
@@ -592,7 +613,9 @@ function RekamanPerAdegan({ ep }: { ep: Episode }) {
             <b>
               {per[i] ? '✅' : '⬜'} {d.title}
             </b>
-            {per[i] && ep.aiVoiceScenes?.[i] ? <span className="label-suara ai">🤖 suara AI</span> : null}
+            {per[i] && ep.aiVoiceScenes?.[i] ? (
+              <span className="label-suara ai">🤖 suara AI{aiVoiceModelNote(ep.aiVoiceModels?.[per[i]])}</span>
+            ) : null}
             {!per[i] && !hafalan && ep.scenes?.[i] && needsHumanVoice(ep.scenes[i]) ? (
               <span className="label-suara arab">✋ bacaan Arab, rekam sendiri</span>
             ) : null}

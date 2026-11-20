@@ -1,8 +1,8 @@
 {
   "id": "mamas-pulang-lupa-salam-kenapa-masuk-rum-6ab8",
   "created": "2026-11-13T01:01:30.473Z",
-  "modified": "2026-11-18T02:15:32.228Z",
-  "status": "needs_audio",
+  "modified": "2026-11-19T09:44:47.079Z",
+  "status": "scheduled",
   "idea": {
     "title": "Mamas Pulang, Lupa Salam! Kenapa Masuk Rumah Harus Sebut Nama Allah?",
     "series": "kisah-sebelum-tidur",
@@ -397,9 +397,64 @@
       "time": "2026-11-18T02:15:32.228Z",
       "by": "pengisi-suara",
       "message": "3 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-11-19T05:02:00.169Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-11-19T05:02:03.822Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-19T05:12:27.934Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-19T09:43:28.996Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-11-20 16:00"
+    },
+    {
+      "time": "2026-11-19T09:43:29.979Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-11-19T09:43:55.807Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak\""
+    },
+    {
+      "time": "2026-11-19T09:43:55.808Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-11-20T09:00:00.000Z"
+    },
+    {
+      "time": "2026-11-19T09:43:55.810Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-11-19T09:44:04.036Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-11-19T09:44:40.881Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-20T09:00:00.000Z: https://www.facebook.com/1383005048238430/videos/1141840098203874"
+    },
+    {
+      "time": "2026-11-19T09:44:47.079Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-20T09:00:00.000Z: https://www.facebook.com/1383005048238430/videos/1819905052583121"
     }
   ],
-  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
+  "statusNote": "Terjadwal tayang 2026-11-20T09:00:00.000Z",
   "script": {
     "title": "Mamas Pulang, Lupa Salam! Kenapa Masuk Rumah Harus Sebut Nama Allah?",
     "summary": "Mamas pulang dari masjid dengan perut lapar. Ia berlari masuk rumah dan lupa mengucap Bismillah dan salam. Ibu menjelaskan dengan lembut. Di Surat An-Nur ayat 61, Allah menyuruh kita memberi salam saat masuk rumah, dan salam adalah doa yang penuh berkah. Ibu juga menyampaikan sabda Rasulullah ﷺ: kalau kita menyebut nama Allah saat masuk rumah dan saat makan, setan tidak dapat tempat menginap dan tidak dapat makan malam (HR. Muslim no. 2018). Mamas mencoba lagi, tapi keliru. Ia berlari dan meneriakkan salam cepat-cepat, lupa Bismillah lagi, sandalnya terlempar, dan Mochi kaget lalu bersembunyi di balik sofa. Ibu membimbingnya: salam itu doa, jadi diucapkan dengan jelas, tidak sambil berteriak dan berlari, nama Allah disebut dulu, dan kalau buru-buru kita gampang lupa. Ibu juga memberi contoh dari kebiasaannya sendiri setiap pulang dari pasar. Mamas minta maaf kepada Mochi, merapikan sandal, lalu masuk pelan-pelan sambil mengucap Bismillah dan salam. Ibu menjawab salamnya. Ada momen lucu saat Mochi mengendus kue cokelat, lalu Mamas membaca Bismillah sebelum makan. Di penutup, narator memberi contoh untuk sehari-hari: pulang sekolah, berkunjung ke rumah Nenek, dan menjawab salam. Episode ini sengaja tidak memakai doa masuk rumah dari riwayat yang derajatnya diperselisihkan.",
@@ -1152,5 +1207,90 @@
     true,
     true
   ],
-  "recordingMode": "per-scene"
+  "recordingMode": "per-scene",
+  "audioFile": "audio/mamas-pulang-lupa-salam-kenapa-masuk-rum-6ab8-gabung.wav",
+  "render": {
+    "video": "mamas-pulang-lupa-salam-kenapa-masuk-rum-6ab8.mp4",
+    "thumbnail": "mamas-pulang-lupa-salam-kenapa-masuk-rum-6ab8.png",
+    "scenes": [
+      {
+        "start": 5,
+        "duration": 17.066666666666666
+      },
+      {
+        "start": 22.066666666666666,
+        "duration": 12.5
+      },
+      {
+        "start": 34.56666666666667,
+        "duration": 10.6
+      },
+      {
+        "start": 45.166666666666664,
+        "duration": 27.1
+      },
+      {
+        "start": 72.26666666666667,
+        "duration": 29.133333333333333
+      },
+      {
+        "start": 101.4,
+        "duration": 9.866666666666667
+      },
+      {
+        "start": 111.26666666666667,
+        "duration": 25.766666666666666
+      },
+      {
+        "start": 137.03333333333333,
+        "duration": 20.566666666666666
+      },
+      {
+        "start": 157.6,
+        "duration": 48.6
+      },
+      {
+        "start": 206.2,
+        "duration": 48.93333333333333
+      },
+      {
+        "start": 255.13333333333333,
+        "duration": 10.066666666666666
+      },
+      {
+        "start": 265.2,
+        "duration": 4.2
+      },
+      {
+        "start": 269.4,
+        "duration": 30.566666666666666
+      },
+      {
+        "start": 299.96666666666664,
+        "duration": 6.5
+      },
+      {
+        "start": 306.46666666666664,
+        "duration": 39.43333333333333
+      }
+    ],
+    "time": "2026-11-19T05:12:27.933Z"
+  },
+  "selectedSchedule": "2026-11-20T09:00:00.000Z",
+  "youtube": {
+    "videoId": "NrNsDIKXfRo",
+    "url": "https://www.youtube.com/watch?v=NrNsDIKXfRo",
+    "publishTime": "2026-11-20T09:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak",
+      "id": "PLUgYsxxA9xw8"
+    }
+  },
+  "facebook": {
+    "videoId": "1819905052583121",
+    "url": "https://www.facebook.com/1383005048238430/videos/1819905052583121",
+    "kind": "video",
+    "publishTime": "2026-11-20T09:00:00.000Z",
+    "pageId": "1383005048238430"
+  }
 }

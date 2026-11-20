@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { AI_VOICES, BACKGROUNDS, BACKGROUND_LABEL } from './constants.ts';
+import { AI_VOICES, BACKGROUNDS, BACKGROUND_LABEL, HELD_ITEMS } from './constants.ts';
 
 describe('backgrounds', () => {
   it('include the stormy bedroom and the stormy night', () => {
@@ -15,6 +15,16 @@ describe('backgrounds', () => {
 describe('school backgrounds', () => {
   it('cover arriving, the yard and the canteen besides the classroom', () => {
     for (const background of ['school', 'school-gate', 'school-yard', 'school-canteen'] as const) expect(BACKGROUNDS).toContain(background);
+  });
+
+  it('has the bee garden and the honeycomb for stories about the bee', () => {
+    expect(BACKGROUNDS).toEqual(expect.arrayContaining(['bee-garden', 'honeycomb']));
+    expect(HELD_ITEMS).toContain('honey-jar');
+  });
+
+  it('has a rainy window for stories about heavy rain', () => {
+    expect(BACKGROUNDS).toContain('rainy-window');
+    expect(BACKGROUND_LABEL['rainy-window']).toBe('dekat jendela saat hujan deras');
   });
 
   it('has an evening yard for seeing the new moon', () => {

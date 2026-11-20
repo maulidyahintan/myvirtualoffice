@@ -17,6 +17,8 @@ import { PokingTail } from './Sofa';
 import { sofaHop } from './sofaHide';
 import { MochiBehindPillow } from './Pillow';
 import { MochiOverPuddle } from './Puddle';
+import { GroomedTail, GroomingTongue } from './GroomedTail';
+import { eyesOpen, groomingHead } from './groomingTail';
 
 /** Where the tail joins the body (rig px), the pivot of a tail wag. */
 const TAIL_BASE_X = 184;
@@ -191,20 +193,26 @@ export const Mochi: React.FC<RigProps & MochiPoseProps> = (r) => {
   const miring = noiseS(f / 40, r.seed) * 6 + (expression === 'thinking' ? 12 : 0) + (r.headTiltDeg ?? 0);
   // sesekali melompat kecil kalau senang
   const lompat = senang ? -Math.max(0, Math.sin(f / 12)) * 10 : 0;
-  const mataBuka = tutup < 0.9;
+  const grooming = r.action === 'grooming-tail';
+  const elapsed = r.actionFrames ?? 0;
+  // grooming: content half-shut eyes while licking, open while glancing at Mamas
+  const mataBuka = tutup < 0.9 && (!grooming || eyesOpen(elapsed));
+  const head = grooming ? groomingHead(elapsed) : { bow: 0, tilt: 0 };
 
   return (
     <g transform={`translate(0 ${lompat})`}>
       {main ? r.heldItem === 'ball' ? <BolaMochi f={f} /> : <GulunganBenang f={f} /> : null}
-      <g transform={`rotate(${r.tailWagDeg ?? 0} ${TAIL_BASE_X} ${TAIL_BASE_Y})`}>
-        <path d={jalurEkor(f, kaget || senang)} stroke={warna.mochiBelang} strokeWidth={kaget ? 30 : 24} fill="none" strokeLinecap="round" strokeLinejoin="round" />
-        <path d={jalurEkor(f, kaget || senang)} stroke={warna.mochi} strokeWidth={kaget ? 24 : 18} fill="none" strokeLinecap="round" strokeLinejoin="round" />
-      </g>
+      {grooming ? null : (
+        <g transform={`rotate(${r.tailWagDeg ?? 0} ${TAIL_BASE_X} ${TAIL_BASE_Y})`}>
+          <path d={jalurEkor(f, kaget || senang)} stroke={warna.mochiBelang} strokeWidth={kaget ? 30 : 24} fill="none" strokeLinecap="round" strokeLinejoin="round" />
+          <path d={jalurEkor(f, kaget || senang)} stroke={warna.mochi} strokeWidth={kaget ? 24 : 18} fill="none" strokeLinecap="round" strokeLinejoin="round" />
+        </g>
+      )}
       <g transform={`translate(120 380) scale(${mengembang} ${napas * mengembang}) translate(-120 -380)`}>
         <ellipse cx={120} cy={326} rx={72} ry={58} fill={warna.mochi} stroke={warna.mochiBelang} strokeWidth={3} />
         <ellipse cx={120} cy={342} rx={40} ry={36} fill={warna.mochiPerut} />
         <path d="M70 300 Q78 296 82 306 M66 322 Q74 318 78 328 M170 300 Q162 296 158 306" stroke={warna.mochiBelang} strokeWidth={5} fill="none" strokeLinecap="round" />
-        <ellipse
+        {grooming ? null : <ellipse
           cx={88 - (main ? Math.max(0, Math.sin(f / 6)) * 22 : 0)}
           cy={378 - (r.jalan !== null ? Math.max(0, Math.sin(r.jalan)) * 8 : 0) - (main ? Math.max(0, Math.sin(f / 6)) * 26 : 0)}
           rx={20}
@@ -212,11 +220,13 @@ export const Mochi: React.FC<RigProps & MochiPoseProps> = (r) => {
           fill={warna.mochi}
           stroke={warna.mochiBelang}
           strokeWidth={3}
-        />
+        />}
         <ellipse cx={152} cy={378 - (r.jalan !== null ? Math.max(0, -Math.sin(r.jalan)) * 8 : 0)} rx={20} ry={11} fill={warna.mochi} stroke={warna.mochiBelang} strokeWidth={3} />
       </g>
+      {grooming ? <GroomedTail elapsed={elapsed} colors={{ fur: warna.mochi, stripe: warna.mochiBelang }} /> : null}
 
-      {/* kepala */}
+      {/* kepala (bowed and tilted to the tail while grooming) */}
+      <g transform={`translate(0 ${head.bow}) rotate(${head.tilt} 120 300)`}>
       <g transform={`rotate(${miring} 120 270)`}>
         <g transform={`rotate(${-kedut(1)} 84 196)`}>
           <path d="M62 222 L70 158 L110 194 Z" fill={warna.mochi} stroke={warna.mochiBelang} strokeWidth={3} strokeLinejoin="round" />
@@ -268,8 +278,10 @@ export const Mochi: React.FC<RigProps & MochiPoseProps> = (r) => {
         )}
         <path d="M70 252 L38 245 M70 261 L40 265 M170 252 L202 245 M170 261 L200 265" stroke={g} strokeWidth={2.5} strokeLinecap="round" />
         {r.action === 'licking' ? <LickingTongue f={f} /> : null}
+        {grooming ? <GroomingTongue elapsed={elapsed} /> : null}
           </>
         )}
+      </g>
       </g>
     </g>
   );

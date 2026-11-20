@@ -11,6 +11,7 @@ export * from './voice.ts';
 export * from './monetization.ts';
 export * from './metricsStore.ts';
 export * from './aiVoiceQuota.ts';
+export * from './aiVoiceModels.ts';
 export * from './shortsCoverage.ts';
 export * from './sceneTimeline.ts';
 export * from './subtitleTiming.ts';

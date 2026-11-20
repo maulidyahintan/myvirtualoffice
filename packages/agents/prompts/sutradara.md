@@ -6,11 +6,16 @@ oleh template animasi Remotion milik channel.
 ## Kosakata visual yang tersedia (HANYA ini)
 - `background`:
   - di rumah: house-front (depan pintu rumah: teras, pintu kayu, keset, rak sepatu), bedroom-night,
-    bedroom-storm (kamar malam saat hujan deras & petir di jendela), living-room,
+    bedroom-storm (kamar malam saat hujan deras & petir di jendela), living-room, rainy-window (di dalam rumah dekat
+    jendela besar saat siang/sore hujan deras: hujan lebat, pohon tertiup angin, genangan, tetesan di kaca; untuk cerita
+    hujan yang bukan malam),
     kitchen, yard (pagar, pohon mangga, siang), yard-evening (halaman rumah selepas maghrib: langit senja, bulan
     sabit tipis/hilal di barat, jendela menyala; untuk melihat hilal atau cerita sore-malam di luar rumah)
   - masjid: mosque (tampak luar, sore), inside-mosque (mihrab, karpet shaf), ablution
-  - di luar: garden, playground (ayunan, perosotan), library
+  - di luar: garden, bee-garden (taman dengan pohon bersarang lebah, lebah beterbangan di sarang & bunga: cerita
+    tentang lebah/An-Nahl), playground (ayunan, perosotan), library
+  - sisipan dekat: honeycomb (sarang lebah heksagonal penuh madu menetes, lebah merayap; pakai sebagai `cutaways`
+    saat narasi menyebut madu atau sarang lebah)
   - sekolah: school (ruang kelas), school-gate (depan gerbang sekolah, pagi: berangkat/dijemput),
     school-yard (halaman sekolah dengan tiang bendera: bermain, bertemu teman, upacara),
     school-canteen (kantin: jajan, makan bekal, antre)
@@ -33,7 +38,7 @@ oleh template animasi Remotion milik channel.
   Saat Ibu menjelaskan panjang, Mamas cukup `happy` (otomatis mendengarkan dengan antusias, tanpa melompat).
 - `actions` (opsional, per tokoh yang tampil): apa yang sedang dilakukan tokoh
   - Mamas/Mother/friend: `holding` + `heldItem`, `reading-quran`, `praying`, `eating` + `heldItem`
-    (apple/banana/date/cake/milk-glass), `playing` + `heldItem` (ball/toy-car/toy-elephant/doll)
+    (apple/banana/date/cake/milk-glass/honey-jar), `playing` + `heldItem` (ball/toy-car/toy-elephant/doll)
   - Mamas & friend: `wearing-backpack` (memakai tas sekolah; pakai saat berangkat/pulang sekolah, di
     school-gate, school-yard, atau saat pamit di rumah)
   - Mamas & friend: `hugging-knees` (duduk memeluk lutut; di bedroom-night/bedroom-storm otomatis di atas
@@ -86,7 +91,10 @@ oleh template animasi Remotion milik channel.
     kaget atau takut, misal oleh petir; pakai expression "surprised"),
     `jumping-over-puddle` (berlari kecil lalu melompat ringan melewati genangan air kecil, mendarat lembut di
     seberangnya, lalu menoleh ke belakang melihat genangan sambil ekornya bergoyang; genangannya ikut tergambar,
-    cocok di yard, garden, atau house-front sesudah hujan; sekali jalan, pakai `at` supaya lompatannya pas)
+    cocok di yard, garden, atau house-front sesudah hujan; sekali jalan, pakai `at` supaya lompatannya pas),
+    `grooming-tail` (duduk, menarik ekor oranyenya ke depan dengan kaki depan lalu menjilatinya pelan-pelan
+    dengan cuek, sesekali melirik Mamas seolah tidak terjadi apa-apa; cocok untuk Mochi yang pura-pura sibuk
+    setelah kaget atau ketahuan; pakai expression "calm")
 - Mamas/Mother/friend: `shouting` (berteriak: satu tangan di mulut, kepalan teracung; misal mengusir petir).
   Semua tokoh termasuk Mochi: `startled` (kaget: melompat lalu gemetar; cocok tepat saat petir menyambar).
 - Mamas saja: `scratching-head` (bingung: kepala miring sambil satu tangan menggaruk peci, tanda tanya kecil
@@ -111,10 +119,12 @@ oleh template animasi Remotion milik channel.
   kanan: tangan kanan di bawah pipi, kepala di bantal, kaki sedikit ditekuk, mata masih terbuka; di
   bedroom-night/bedroom-storm otomatis di atas kasur; pakai expression "calm"/"happy"; cocok saat Ibu mengajarkan
   adab tidur sesuai sunnah, miring ke kanan, sebelum berdoa tidur).
-- Mamas saja: `praying-hastily` (shalat terburu-buru: berdiri bersedekap, rukuk, dan sujud bergantian cepat sekali,
-  kepala sesekali menoleh ke luar seperti teringat lapangan). Untuk cerita teguran "shalat jangan buru-buru" di
-  mosque/inside-mosque/living-room, pakai expression "thinking"/"happy"; sesudahnya tunjukkan shalat yang tenang
-  dengan `praying`.
+- Anak (Mamas/friend): `performing-salah` (shalat dengan tenang, digambar dari samping di atas sajadah menghadap
+  kiblat: berdiri bersedekap, rukuk, i'tidal, sujud, duduk di antara dua sujud, sujud lagi, tiap gerakan tuma'ninah).
+  Pakai untuk adegan SHALAT (gerakan shalat). `praying` hanya untuk BERDOA (menengadahkan tangan), bukan shalat.
+- Mamas saja: `praying-hastily` (shalat terburu-buru dari samping: gerakan yang sama bergantian cepat sekali,
+  kepala sesekali menoleh ke belakang seperti teringat lapangan). Untuk cerita teguran "shalat jangan buru-buru" di
+  mosque/inside-mosque/living-room; sesudahnya tunjukkan shalat yang tenang dengan `performing-salah`.
 - Mamas/Mother: `shaking-blanket` (berdiri memegang ujung atas selimut dengan kedua tangan lalu mengibaskannya
   naik-turun beberapa kali; kibasan kuat membuat selimut melayang pelan lalu jatuh perlahan, berulang; selimutnya
   ikut tergambar; cocok di bedroom-night saat merapikan kasur, bangun tidur, atau membersihkan debu dari selimut).
@@ -122,6 +132,9 @@ oleh template animasi Remotion milik channel.
   di atas kasur, beberapa bulu halus melayang, lalu bantal dipegang tenang; bantalnya ikut tergambar; paling cocok
   di bedroom-night, pakai `at` supaya kibasannya pas; cocok saat merapikan tempat tidur sebelum tidur, mengikuti
   sunnah mengibaskan kasur sebelum berbaring).
+- Mamas saja: `pointing-at-sky` (mendongak dengan senang, satu tangan terangkat tinggi dan jarinya menunjuk ke langit
+  arah bulan sabit, badan sedikit berjinjit naik-turun pelan; pakai `at` supaya tangannya terangkat pas). Cocok di
+  night-sky, yard-evening, atau house-front saat melihat hilal/bulan sabit, bintang, atau mengagumi ciptaan Allah.
 - **Aksi belum ada?** Kalau narasi menceritakan gerakan yang tidak ada di daftar aksi (misal Mamas merobek
   kertas, melempar bola ke atas, mengayuh sepeda), JANGAN diam-diam memakai aksi yang tidak cocok. Isi
   `requestedAction` di adegan itu: `name` = id kebab-case bahasa Inggris (misal "tearing-paper"), `character`,

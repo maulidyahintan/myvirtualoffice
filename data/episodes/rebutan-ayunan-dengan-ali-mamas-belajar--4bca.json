@@ -1,8 +1,8 @@
 {
   "id": "rebutan-ayunan-dengan-ali-mamas-belajar--4bca",
   "created": "2026-11-17T05:12:26.751Z",
-  "modified": "2026-11-17T09:56:44.734Z",
-  "status": "needs_script_approval",
+  "modified": "2026-11-19T10:29:11.377Z",
+  "status": "needs_audio",
   "idea": {
     "title": "Rebutan Ayunan dengan Ali! Mamas Belajar Antri dan Sabar",
     "series": "kisah-sebelum-tidur",
@@ -72,9 +72,169 @@
       "time": "2026-11-17T09:56:44.734Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-11-19T05:10:30.502Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-11-19T05:10:31.803Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-11-19T05:10:43.786Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T05:11:19.587Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T05:11:19.953Z",
+      "by": "sutradara",
+      "message": "Adegan 2 butuh aksi baru \"gripping-swing-rope\" (Mamas berdiri di samping ayunan dan memegang tali ayunan erat-erat dengan kedua tangan, badan condong ke depan dengan sikap ngotot.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-19T05:11:19.953Z",
+      "by": "sutradara",
+      "message": "Adegan 4 butuh aksi baru \"tugging-swing-rope\" (Mamas dan Ali masing-masing memegang satu tali ayunan dari sisi berlawanan lalu menariknya kuat-kuat ke arah sendiri; dudukan ayunan jadi miring dan diam di tengah, keduanya bertahan sambil cemberut.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-19T05:11:19.954Z",
+      "by": "sutradara",
+      "message": "Adegan 5 butuh aksi baru \"sitting-on-swing\" (Mochi melompat ringan ke dudukan ayunan lalu duduk santai di atasnya sambil mengibaskan ekor, ayunan bergoyang pelan.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-19T05:11:19.954Z",
+      "by": "sutradara",
+      "message": "Adegan 8 butuh aksi baru \"swinging\" (Ali duduk di dudukan ayunan, kedua tangan memegang tali, lalu berayun maju-mundur pelan dengan kaki terjulur saat maju dan ditekuk saat mundur.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-19T05:11:19.955Z",
+      "by": "sutradara",
+      "message": "Adegan 10 butuh aksi baru \"pushing-swing\" (Mamas berdiri di belakang ayunan yang dinaiki Ali, kedua telapak tangan mendorong punggung/dudukan ayunan pelan-pelan setiap kali ayunan kembali, sambil menganggukkan kepala seperti berhitung.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-19T05:11:19.956Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-11-19T10:21:19.334Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-19T10:21:20.249Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 15 adegan dengan suara AI gratis (adegan 14 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-11-19T10:21:30.419Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/15)"
+    },
+    {
+      "time": "2026-11-19T10:25:09.673Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 14 diupload"
+    },
+    {
+      "time": "2026-11-19T10:25:18.026Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-19T10:25:19.042Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 14 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-11-19T10:25:25.247Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (1/14)"
+    },
+    {
+      "time": "2026-11-19T10:25:31.873Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (2/14)"
+    },
+    {
+      "time": "2026-11-19T10:25:41.739Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (3/14)"
+    },
+    {
+      "time": "2026-11-19T10:25:42.036Z",
+      "by": "pengisi-suara",
+      "message": "3 adegan diisi suara AI · berhenti: Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 34 menit lagi) · rekam sendiri adegan 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16"
+    },
+    {
+      "time": "2026-11-19T10:28:04.989Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-19T10:28:05.849Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 11 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-11-19T10:28:05.857Z",
+      "by": "pengisi-suara",
+      "message": "0 adegan diisi suara AI · berhenti: Episode ini sudah memakai suara model utama, dan jatahnya habis hari ini; supaya suaranya tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 32 menit lagi) · rekam sendiri adegan 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16"
+    },
+    {
+      "time": "2026-11-19T10:28:41.923Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-19T10:28:42.890Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 11 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-11-19T10:28:42.899Z",
+      "by": "pengisi-suara",
+      "message": "0 adegan diisi suara AI · berhenti: Episode ini sudah memakai suara model utama, dan jatahnya habis hari ini; supaya suaranya tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 31 menit lagi) · rekam sendiri adegan 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16"
+    },
+    {
+      "time": "2026-11-19T10:29:01.349Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-19T10:29:02.262Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 11 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-11-19T10:29:02.271Z",
+      "by": "pengisi-suara",
+      "message": "0 adegan diisi suara AI · berhenti: Episode ini sudah memakai suara model utama, dan jatahnya habis hari ini; supaya suaranya tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 31 menit lagi) · rekam sendiri adegan 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16"
+    },
+    {
+      "time": "2026-11-19T10:29:10.560Z",
+      "by": "pemilik",
+      "message": "Minta adegan 5 diisi suara AI"
+    },
+    {
+      "time": "2026-11-19T10:29:11.368Z",
+      "by": "pengisi-suara",
+      "message": "Membuat suara AI untuk adegan 5"
+    },
+    {
+      "time": "2026-11-19T10:29:11.377Z",
+      "by": "pengisi-suara",
+      "message": "0 adegan diisi suara AI · berhenti: Episode ini sudah memakai suara model utama, dan jatahnya habis hari ini; supaya suaranya tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 31 menit lagi) · rekam sendiri adegan 5"
     }
   ],
-  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
   "script": {
     "title": "Rebutan Ayunan dengan Ali! Mamas Belajar Antri dan Sabar",
     "summary": "Di taman bermain hanya ada satu ayunan. Mamas dan Ali berebut sampai ayunannya miring dan berhenti. Ali jadi sedih, dan malah Mochi yang duduk di ayunan. Ibu mengajak mereka bergantian sambil berhitung sampai dua puluh. Usaha pertama Mamas gagal karena ia tidak sabar dan menarik tali ayunan, sampai Ali hampir jatuh. Mamas minta maaf. Lalu Ibu mengajarinya cara menunggu, yaitu membantu mendorong Ali sambil berhitung bersama. Di tengah hitungan, Mochi terguling lucu di rumput. Ali juga minta maaf, dan mereka bergantian dengan gembira. Ibu menjelaskan bahwa Allah bersama orang-orang yang sabar (QS Al-Baqarah: 153), lalu memberi contoh sabar menunggu giliran di masjid, di kantin, dan saat bermain.",
@@ -206,5 +366,558 @@
       "Penjelasan di scene 15, \"kalau Mamas sabar menunggu giliran, Allah bersama Mamas\". Pastikan Anda nyaman dengan penerapan ayat ini ke kesabaran sehari-hari anak. Menurut saya ini wajar, tapi tetap putuskan sendiri.",
       "Judul \"Rebutan Ayunan dengan Ali! Mamas Belajar Antri dan Sabar\". Pastikan thumbnail sesuai isi video dan tidak berlebihan."
     ]
-  }
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Assalamu'alaikum, adik-adik! Sore itu, Mamas dan Ali pergi ke taman bermain bersama Ibu. Di sana hanya ada satu ayunan. Mereka langsung berlari, dan sampai di ayunan bersamaan!",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "friend",
+        "mother"
+      ],
+      "expression": "happy",
+      "screenText": "Satu ayunan, dua anak",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "approaching",
+          "at": "Mereka langsung berlari"
+        },
+        {
+          "character": "friend",
+          "action": "approaching",
+          "at": "Mereka langsung berlari"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "bersamaan"
+        },
+        {
+          "character": "friend",
+          "expression": "surprised",
+          "at": "bersamaan"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Aku duluan! Aku yang pegang talinya duluan!",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "sad",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "shouting"
+        }
+      ],
+      "requestedAction": {
+        "name": "gripping-swing-rope",
+        "character": "mamas",
+        "description": "Mamas berdiri di samping ayunan dan memegang tali ayunan erat-erat dengan kedua tangan, badan condong ke depan dengan sikap ngotot."
+      }
+    },
+    {
+      "type": "story",
+      "speaker": "friend",
+      "narration": "Tidak, Mamas! Aku yang sampai duluan. Aku juga mau main!",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "sad",
+      "actions": [
+        {
+          "character": "friend",
+          "action": "shouting"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas menarik tali kuat-kuat. Ali juga menarik dari sisi lain. Ayunan jadi miring dan berhenti. Tidak ada yang bisa naik. Dua-duanya cemberut, tangannya sampai merah.",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "sad",
+      "requestedAction": {
+        "name": "tugging-swing-rope",
+        "character": "mamas",
+        "description": "Mamas dan Ali masing-masing memegang satu tali ayunan dari sisi berlawanan lalu menariknya kuat-kuat ke arah sendiri; dudukan ayunan jadi miring dan diam di tengah, keduanya bertahan sambil cemberut."
+      }
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Akhirnya Ali melepaskan tali. Wajahnya sedih. Ia duduk di bangku sambil menunduk. Tiba-tiba, hup! Mochi melompat ke ayunan dan duduk santai di sana. Meong!",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "sad",
+      "actions": [
+        {
+          "character": "friend",
+          "action": "hugging-knees",
+          "at": "Ia duduk di bangku"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Tiba-tiba"
+        }
+      ],
+      "requestedAction": {
+        "name": "sitting-on-swing",
+        "character": "mochi",
+        "description": "Mochi melompat ringan ke dudukan ayunan lalu duduk santai di atasnya sambil mengibaskan ekor, ayunan bergoyang pelan."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "hup"
+        },
+        {
+          "character": "mochi",
+          "expression": "happy",
+          "at": "hup"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Lho, Mochi! Itu bukan giliranmu! Ibu, aku mau main ayunan sekarang. Tapi Ali juga mau. Bagaimana, dong?",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Ibu, aku mau"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Ibu, aku mau"
+        },
+        {
+          "character": "mochi",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Lihat, Mas. Karena berebut, tidak ada yang bisa main. Malah Mochi yang dapat ayunan. Ali juga jadi sedih. Bagaimana kalau bergantian? Ali naik dulu, karena tadi Ali sedih. Kita hitung sampai dua puluh, lalu giliran Mamas.",
+      "background": "playground",
+      "characters": [
+        "mother",
+        "mamas",
+        "friend"
+      ],
+      "expression": "calm",
+      "screenText": "Yuk, bergantian",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "approaching"
+        }
+      ],
+      "moods": [
+        {
+          "character": "friend",
+          "expression": "sad"
+        },
+        {
+          "character": "friend",
+          "expression": "happy",
+          "at": "Ali naik dulu"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Ali mulai berayun. Satu, dua, tiga, empat, lima... Mamas tidak tahan lagi. Ia memegang tali ayunan. \"Sudah, sudah! Sekarang giliranku!\" Ayunan jadi oleng. Ali hampir terjatuh. \"Aduh, Mamas! Aku kaget!\"",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "approaching",
+          "at": "Ia memegang tali"
+        },
+        {
+          "character": "friend",
+          "action": "startled",
+          "at": "Ali hampir terjatuh"
+        }
+      ],
+      "requestedAction": {
+        "name": "swinging",
+        "character": "friend",
+        "description": "Ali duduk di dudukan ayunan, kedua tangan memegang tali, lalu berayun maju-mundur pelan dengan kaki terjulur saat maju dan ditekuk saat mundur."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Mamas tidak tahan"
+        },
+        {
+          "character": "friend",
+          "expression": "surprised",
+          "at": "Ayunan jadi oleng"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Belum, Mas. Baru hitungan kelima. Kalau ayunan ditarik tiba-tiba, Ali bisa jatuh dan sakit. Menunggu memang tidak mudah. Itu namanya sabar. Sambil menunggu, Mamas bisa bantu dorong Ali pelan-pelan. Kita berhitung bersama, ya.",
+      "background": "playground",
+      "characters": [
+        "mother",
+        "mamas",
+        "friend"
+      ],
+      "expression": "calm",
+      "screenText": "Menunggu itu sabar",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "approaching"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Sambil menunggu"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas menunduk. \"Maaf ya, Ali,\" katanya pelan. Ali mengangguk. Lalu Mamas mendorong Ali pelan-pelan. Mereka berhitung bersama. Setiap hitungan, ekor Mochi ikut bergoyang. Pada hitungan sepuluh, Mochi mencoba menangkap sandal Ali. Hap! Meleset! Mochi terguling di rumput. Mamas dan Ali tertawa. Delapan belas, sembilan belas, dua puluh!",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "playing",
+          "at": "Setiap hitungan"
+        },
+        {
+          "character": "mochi",
+          "action": "startled",
+          "at": "Hap"
+        }
+      ],
+      "requestedAction": {
+        "name": "pushing-swing",
+        "character": "mamas",
+        "description": "Mamas berdiri di belakang ayunan yang dinaiki Ali, kedua telapak tangan mendorong punggung/dudukan ayunan pelan-pelan setiap kali ayunan kembali, sambil menganggukkan kepala seperti berhitung."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Lalu Mamas mendorong"
+        },
+        {
+          "character": "mochi",
+          "expression": "surprised",
+          "at": "Hap"
+        },
+        {
+          "character": "mochi",
+          "expression": "happy",
+          "at": "Mamas dan Ali tertawa"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "friend",
+      "narration": "Sekarang giliran Mamas! Ayo, aku dorong kamu! Maaf ya, tadi aku juga berebut. Ternyata bergantian lebih seru!",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Bergantian lebih seru!",
+      "actions": [
+        {
+          "character": "friend",
+          "action": "approaching"
+        },
+        {
+          "character": "mochi",
+          "action": "circling"
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "speaker": "narrator",
+      "narration": "Adik-adik, kalau adik mau main ayunan, tapi teman sedang memakainya, apa yang sebaiknya adik lakukan? Yuk, pikirkan sebentar...",
+      "background": "playground",
+      "characters": [
+        "mochi"
+      ],
+      "expression": "thinking",
+      "screenText": "Apa yang adik lakukan?"
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Pintar! Kita menunggu giliran dengan sabar. Bergantian itu adil, dan teman jadi senang. Ada ayat Al-Qur'an tentang orang yang sabar. Coba Mamas baca, ya.",
+      "background": "playground",
+      "characters": [
+        "mother",
+        "mamas",
+        "friend"
+      ],
+      "expression": "happy",
+      "screenText": "Sabar menunggu giliran"
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Innallāha ma'aṣ-ṣābirīn.",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "mother",
+        "friend"
+      ],
+      "expression": "calm",
+      "screenText": "QS Al-Baqarah: 153",
+      "prayer": {
+        "arabic": "إِنَّ اللَّهَ مَعَ الصَّابِرِينَ",
+        "latin": "Innallāha ma'aṣ-ṣābirīn.",
+        "meaning": "Sesungguhnya Allah bersama orang-orang yang sabar. (QS Al-Baqarah [2]: 153)"
+      },
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya, sesungguhnya Allah bersama orang-orang yang sabar. Ayat ini ada di surat Al-Baqarah ayat seratus lima puluh tiga. Jadi kalau Mamas sabar menunggu giliran, Allah bersama Mamas. Sabar menunggu giliran bisa di mana saja, Mas. Saat antri wudhu di masjid. Saat antri jajan di kantin sekolah. Juga saat bergantian main bola dengan Ali.",
+      "background": "playground",
+      "characters": [
+        "mother",
+        "mamas",
+        "friend"
+      ],
+      "expression": "calm",
+      "screenText": "Allah bersama orang sabar",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Jadi kalau Mamas"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "ablution",
+          "at": "Saat antri wudhu di masjid",
+          "until": "Saat antri jajan"
+        },
+        {
+          "background": "school-canteen",
+          "at": "Saat antri jajan di kantin sekolah",
+          "until": "Juga saat bergantian"
+        },
+        {
+          "background": "yard",
+          "at": "Juga saat bergantian main bola",
+          "until": "dengan Ali"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Jadi kalau Mamas"
+        },
+        {
+          "character": "friend",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Malam itu, sebelum tidur, Mamas tersenyum. Ternyata menunggu giliran tidak terasa lama, kalau sambil membantu teman. Besok, kalau main bersama teman, kita bergantian dan sabar menunggu, ya. Antri itu keren! Wassalamu'alaikum, adik-adik.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Antri itu keren!",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "falling-asleep"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Sabar Menunggu Giliran | Mamas dan Ali Belajar Antri Main Ayunan",
+    "description": "Cerita anak islami tentang sabar menunggu giliran dan antri. Mamas dan Ali berebut satu ayunan di taman bermain, lalu belajar bergantian dengan adil.\n\nSore itu Mamas dan Ali sampai di ayunan bersamaan. Mereka saling tarik tali, ayunan jadi miring, dan tidak ada yang bisa main. Malah Mochi yang naik ayunan! Ibu lalu mengajak mereka bergantian sambil berhitung sampai dua puluh. Mamas sempat tidak sabar dan menarik tali sampai Ali hampir jatuh. Mamas pun minta maaf, lalu belajar cara menunggu yang menyenangkan: membantu mendorong teman sambil berhitung bersama.\n\nPelajaran hari ini:\n• Berebut membuat semua tidak bisa bermain, sedangkan bergantian itu adil dan seru.\n• Menunggu giliran dengan sabar, tidak menarik atau mendorong teman.\n• Minta maaf kalau salah, dan bantu teman sambil menunggu.\n\nDalil: \"Innallāha ma'aṣ-ṣābirīn\", artinya: Sesungguhnya Allah bersama orang-orang yang sabar. (QS Al-Baqarah [2]: 153)\n\nAyah dan Bunda, yuk temani si kecil menonton. Setelah itu ajak ia berlatih antri, misalnya saat wudhu di masjid, jajan di kantin, atau bermain bersama teman. Tonton juga cerita sebelum tidur Mamas lainnya di seri Kisah Sebelum Tidur.\n\n#CeritaIslamiAnak #KisahSebelumTidur #AkhlakAnak",
+    "tags": [
+      "cerita islami anak",
+      "cerita anak sabar",
+      "belajar antri untuk anak",
+      "sabar menunggu giliran",
+      "cerita anak bergantian",
+      "kisah sebelum tidur",
+      "dongeng islami anak",
+      "akhlak anak muslim",
+      "Al-Baqarah 153 untuk anak",
+      "Allah bersama orang yang sabar",
+      "cerita anak minta maaf",
+      "kartun islami anak",
+      "pendidikan karakter anak",
+      "Mamas dan Ibu",
+      "cerita anak 4-6 tahun"
+    ],
+    "thumbnailText": "Ayo Gantian, Ya!"
+  },
+  "audioPerScene": [
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-1-ai-mwnehc4y.wav",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-2-ai-mwnemdby.wav",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-3-ai-mwnemig0.wav",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-4-ai-mwnemq22.wav",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-14-mwnem1bb.mp3",
+    null,
+    null
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "aiVoiceModels": {
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-1-ai-mwnehc4y.wav": "gemini-3.1-flash-tts-preview",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-2-ai-mwnemdby.wav": "gemini-3.1-flash-tts-preview",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-3-ai-mwnemig0.wav": "gemini-3.1-flash-tts-preview",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-4-ai-mwnemq22.wav": "gemini-3.1-flash-tts-preview"
+  },
+  "recordingMode": "per-scene"
 }

@@ -1,8 +1,8 @@
 {
   "id": "hafalan-surat-al-kafirun-0a3a",
   "created": "2026-11-19T04:52:05.817Z",
-  "modified": "2026-11-19T04:54:22.218Z",
-  "status": "needs_video_approval",
+  "modified": "2026-11-19T04:56:35.573Z",
+  "status": "scheduled",
   "idea": {
     "title": "Hafalan Surat Al-Kafirun",
     "series": "memorization",
@@ -87,10 +87,40 @@
       "time": "2026-11-19T04:54:22.218Z",
       "by": "video-creator",
       "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-19T04:56:07.568Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-11-19 16:00"
+    },
+    {
+      "time": "2026-11-19T04:56:08.411Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-11-19T04:56:22.717Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Hafalan\""
+    },
+    {
+      "time": "2026-11-19T04:56:22.718Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-11-19T09:00:00.000Z"
+    },
+    {
+      "time": "2026-11-19T04:56:22.720Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-11-19T04:56:35.573Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-19T09:00:00.000Z: https://www.facebook.com/1383005048238430/videos/1360973099403458"
     }
   ],
   "twin": "hafalan-surat-al-kafirun-b2f3",
-  "statusNote": "Video siap ditonton & disetujui",
+  "statusNote": "Terjadwal tayang 2026-11-19T09:00:00.000Z",
   "memorization": {
     "surahName": "Al-Kafirun",
     "surahMeaning": "Orang-Orang kafir",
@@ -424,5 +454,22 @@
       }
     ],
     "time": "2026-11-19T04:54:22.217Z"
+  },
+  "selectedSchedule": "2026-11-19T09:00:00.000Z",
+  "youtube": {
+    "videoId": "CnQSB57d-zs",
+    "url": "https://www.youtube.com/watch?v=CnQSB57d-zs",
+    "publishTime": "2026-11-19T09:00:00.000Z",
+    "playlist": {
+      "name": "Hafalan",
+      "id": "PLQpeKIzmWSxQ"
+    }
+  },
+  "facebook": {
+    "videoId": "1360973099403458",
+    "url": "https://www.facebook.com/1383005048238430/videos/1360973099403458",
+    "kind": "video",
+    "publishTime": "2026-11-19T09:00:00.000Z",
+    "pageId": "1383005048238430"
   }
 }

@@ -1,0 +1,124 @@
+{
+  "id": "wuuush-angin-kencang-datang-yuk-baca-doa-d189",
+  "created": "2026-11-19T05:11:18.638Z",
+  "modified": "2026-11-19T10:27:48.034Z",
+  "status": "needs_script_approval",
+  "idea": {
+    "title": "Wuuush! Angin Kencang Datang, Yuk Baca Doa Angin",
+    "series": "doa-harian",
+    "age": "1-3",
+    "moralMessage": "Saat angin kencang, kita tidak panik. Kita meminta kebaikan angin kepada Allah dan berlindung dari keburukannya: \"Allahumma inni as-aluka khairaha wa a'udzu bika min syarriha\" (HR Abu Dawud no. 5097, Ibnu Majah no. 3727, sahih).",
+    "format": "short",
+    "reason": "Shorts ini melengkapi seri cuaca yang paling banyak ditonton di Facebook (petir/guruh) dan doa hujan di YouTube, di tengah musim hujan. Satu doa pendek diulang 3 kali, sesuai untuk usia 1–3. Visualnya pohon bergoyang di yard dan bulu Mochi tertiup angin, tanpa manusia. Doa angin belum ada di daftar episode kita.",
+    "references": [
+      "HR Abu Dawud no. 5097; Ibnu Majah no. 3727 (doa ketika angin bertiup)",
+      "Facebook kita: Anak Takut Petir? Guruh Bertasbih (views tertinggi di Page)",
+      "Video kita: Doa Saat Hujan Turun untuk Anak (477 views/28 hari)"
+    ]
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-11-19T05:11:18.638Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-11-19T10:26:42.545Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-11-19T10:26:43.415Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-11-19T10:27:14.508Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T10:27:14.875Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-11-19T10:27:47.619Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T10:27:48.034Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    }
+  ],
+  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "script": {
+    "title": "Wuuush! Angin Kencang Datang, Yuk Baca Doa Angin",
+    "summary": "Angin kencang bertiup di halaman rumah. Pohon bergoyang dan bulu Mochi berkibar. Adik-adik diajak tetap tenang dan membaca doa pendek saat angin bertiup: meminta kebaikan angin kepada Allah dan berlindung dari keburukannya. Panjang naskah 47 kata, cocok untuk usia 1–3 tahun.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Wuuush! Angin kencang datang! Pohon dan daun-daun bergoyang. Bulu Mochi ikut berkibar. Tenang, jangan panik. Yuk, baca doa angin!",
+        "visualDirection": "Halaman rumah (yard) siang berawan. Pohon bergoyang pelan, daun beterbangan lembut, dan Mochi duduk sambil bulunya tertiup angin. Suasananya tenang, tidak menakutkan."
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Allāhumma innī as-aluka khairahā, wa a'ūdzu bika min syarrihā.",
+        "visualDirection": "Masih di halaman rumah (yard). Angin mereda perlahan, teks latin doa muncul pelan di layar, dan Mochi duduk tenang di dekat pohon."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Artinya, ya Allah, aku minta kebaikan angin ini. Aku berlindung dari keburukannya.",
+        "visualDirection": "Halaman rumah (yard). Daun jatuh perlahan dan cahaya matahari mengintip dari balik awan. Mochi menggeliat santai."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Angin kencang datang lagi? Tenang, baca doa angin, ya!",
+        "visualDirection": "Halaman rumah (yard) yang tenang. Pohon bergoyang lembut dan Mochi melompat kecil mengejar sehelai daun. Penutupnya ceria."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "hadits",
+        "arabicText": "الرِّيحُ مِنْ رَوْحِ اللَّهِ، تَأْتِي بِالرَّحْمَةِ وَتَأْتِي بِالْعَذَابِ، فَإِذَا رَأَيْتُمُوهَا فَلَا تَسُبُّوهَا، وَسَلُوا اللَّهَ خَيْرَهَا، وَاسْتَعِيذُوا بِاللَّهِ مِنْ شَرِّهَا",
+        "latin": "Ar-rīḥu min rauḥillāh, ta'tī bir-raḥmati wa ta'tī bil-'adzāb, fa idzā ra'aitumūhā fa lā tasubbūhā, wa salullāha khairahā, wasta'īdzū billāhi min syarrihā.",
+        "translation": "Angin itu termasuk rahmat Allah. Ia bisa datang membawa rahmat dan bisa datang membawa azab. Jika kalian melihatnya, janganlah kalian mencelanya. Mintalah kepada Allah kebaikannya dan berlindunglah kepada Allah dari keburukannya.",
+        "source": "HR. Abu Dawud no. 5097 dan Ibnu Majah no. 3727, dari Abu Hurairah; dinilai sahih oleh al-Albani."
+      },
+      {
+        "type": "doa",
+        "arabicText": "اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَهَا، وَأَعُوذُ بِكَ مِنْ شَرِّهَا",
+        "latin": "Allāhumma innī as-aluka khairahā, wa a'ūdzu bika min syarrihā.",
+        "translation": "Ya Allah, aku memohon kepada-Mu kebaikan angin ini, dan aku berlindung kepada-Mu dari keburukannya.",
+        "source": "Lafaz pendek ini adalah bagian awal doa Nabi ﷺ ketika angin bertiup kencang, diriwayatkan oleh Aisyah dalam HR. Muslim no. 899. Lafaz lengkapnya: Allāhumma innī as-aluka khairahā wa khaira mā fīhā wa khaira mā ursilat bih, wa a'ūdzu bika min syarrihā wa syarri mā fīhā wa syarri mā ursilat bih. Perintah meminta kebaikan angin dan berlindung dari keburukannya ada dalam HR. Abu Dawud no. 5097 dan Ibnu Majah no. 3727."
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 9,
+    "notes": [
+      "Lolos. Panjang naskah 49 kata (sesuai batas Shorts 45–65), satu konsep, bahasa sangat sederhana untuk usia 1–3, dan ada pengulangan 'Tenang, baca doa angin'.",
+      "Syariat: hanya Mochi yang tampil, tidak ada visualisasi Nabi, sahabat, atau malaikat. Tidak ada keutamaan yang dikarang. Sumber jujur menyebut lafaz yang dipakai adalah potongan awal doa HR. Muslim no. 899.",
+      "Bacaan Arab terpisah dengan benar: doa di scene 2 sendiri, pengantar di scene 1, arti di scene 3. Ini doa, bukan ayat Al-Qur'an, jadi speaker narrator boleh.",
+      "Opsional: ringkasan menulis 47 kata, padahal naskah 49 kata. Samakan supaya metadata konsisten.",
+      "Opsional: scene 1 'Tenang, jangan panik' bisa diganti 'Tenang, jangan takut' karena lebih akrab untuk balita.",
+      "Opsional: terjemah 'rauhillah' bisa ditulis 'dari rahmat (kelapangan) Allah' supaya lebih harfiah. Ini hanya di metadata dalil, tidak dibacakan."
+    ],
+    "humanCheck": [
+      "Cek HR. Muslim no. 899 (dari Aisyah): pastikan teks Arab dan latin lafaz lengkapnya 'Allāhumma innī as-aluka khairahā wa khaira mā fīhā wa khaira mā ursilat bih, wa a'ūdzu bika min syarrihā wa syarri mā fīhā wa syarri mā ursilat bih'.",
+      "Cek potongan doa yang dibacakan di scene 2: 'اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَهَا، وَأَعُوذُ بِكَ مِنْ شَرِّهَا'. Pastikan Anda setuju memakai lafaz pendek ini. AI kurang yakin apakah ada riwayat lain yang memuatnya secara utuh. Pilihan paling aman: pakai lafaz lengkap Muslim no. 899.",
+      "Cek HR. Abu Dawud no. 5097 dan Ibnu Majah no. 3727 (dari Abu Hurairah): teks Arab 'الرِّيحُ مِنْ رَوْحِ اللَّهِ ... وَاسْتَعِيذُوا بِاللَّهِ مِنْ شَرِّهَا', nomor hadits, dan penilaian sahih al-Albani.",
+      "Cek terjemah 'rauhillah' (termasuk rahmat Allah) di metadata dalil.",
+      "Cek transliterasi 'as-aluka' (أَسْأَلُكَ) dan 'a'ūdzu' supaya pengisi suara mengucapkannya dengan benar.",
+      "Cek hasil gambar: Mochi tetap tanpa wajah dan anginnya tidak tampak seperti badai yang menakutkan."
+    ]
+  }
+}

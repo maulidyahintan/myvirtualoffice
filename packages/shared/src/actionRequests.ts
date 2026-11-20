@@ -41,6 +41,8 @@ export interface ActionRequest {
   branch?: string;
   /** Sample clip in data/renders. */
   sample?: string;
+  /** Why the last approval could not merge it (shown as a warning until it merges). */
+  problem?: string;
 }
 
 const NAME_PATTERN = /^[a-z][a-z0-9]*(-[a-z0-9]+){0,4}$/;

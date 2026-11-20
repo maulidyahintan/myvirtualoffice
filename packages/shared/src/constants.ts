@@ -8,7 +8,10 @@ export const BACKGROUNDS = [
   'house-front',
   'night-storm',
   'living-room',
+  'rainy-window',
   'garden',
+  'bee-garden',
+  'honeycomb',
   'mosque',
   'kitchen',
   'night-sky',
@@ -55,7 +58,7 @@ export const FACE_STYLE_LABEL: Record<(typeof FACE_STYLES)[number], string> = {
 export const EXPRESSIONS = ['happy', 'sad', 'thinking', 'surprised', 'calm', 'crying'] as const;
 
 /** Small items that characters can hold (can also be placed in scene). */
-export const HELD_ITEMS = ['quran', 'apple', 'banana', 'date', 'cake', 'chocolate-cake', 'milk-glass', 'ball', 'toy-car', 'toy-elephant', 'doll', 'book', 'flower'] as const;
+export const HELD_ITEMS = ['quran', 'apple', 'banana', 'date', 'cake', 'chocolate-cake', 'milk-glass', 'ball', 'toy-car', 'toy-elephant', 'doll', 'book', 'flower', 'honey-jar'] as const;
 
 /** Supporting props in scene (placed on floor/small table around characters). */
 export const SCENE_PROPS = [
@@ -113,7 +116,9 @@ export const SCENE_PROPS = [
  * watches it go, pointing after it).
  * Mamas only: lying-on-right-side (lies awake on his right side in bed, the right hand under the cheek, the head on
  * the pillow and the legs slightly bent; he first lies flat on his tummy, then slowly rolls onto his right side).
- * Mamas only: praying-hastily (prays in a hurry: standing, bowing and prostrating follow each other very quickly,
+ * Children: performing-salah (performs the prayer calmly, seen from the side on a prayer mat: standing with folded
+ * hands, rukuk, i'tidal, sujud, sitting, sujud again, holding each posture).
+ * Mamas only: praying-hastily (prays in a hurry, seen from the side: the same postures follow each other very quickly,
  * and now and then the head turns outside as if he remembers the playground).
  * Mamas and Mother: shaking-blanket (stands holding the top edge of a blanket with both hands and flaps it up and
  * down; after a strong flap the blanket floats softly up, then slowly falls; e.g. beside the bed).
@@ -121,6 +126,10 @@ export const SCENE_PROPS = [
  * soft flap over the bed, a few fluffs floating off, then holds it still).
  * Mochi only: jumping-over-puddle (trots up to a small puddle on the ground, hops lightly over it, lands softly on
  * the far side, then looks back at the puddle while its tail wags gently; the puddle is drawn with it).
+ * Mochi only: grooming-tail (sits, pulls its orange tail round to the front with a front paw and slowly licks it,
+ * nonchalant, now and then glancing at Mamas as if nothing happened; e.g. pretending to be busy after a fright).
+ * Mamas only: pointing-at-sky (looks up happily, raises one hand high and points at the sky towards the crescent
+ * moon, bobbing softly on tiptoe).
  */
 export const ACTIONS = [
   'holding',
@@ -157,9 +166,12 @@ export const ACTIONS = [
   'kicking-ball',
   'lying-on-right-side',
   'praying-hastily',
+  'performing-salah',
   'shaking-blanket',
   'shaking-pillow',
   'jumping-over-puddle',
+  'grooming-tail',
+  'pointing-at-sky',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;
@@ -302,6 +314,8 @@ export const BACKGROUND_LABEL: Record<(typeof BACKGROUNDS)[number], string> = {
   'night-storm': 'malam hujan petir (luar rumah)',
   'living-room': 'ruang tamu',
   garden: 'taman',
+  'bee-garden': 'taman dengan pohon sarang lebah',
+  honeycomb: 'sarang lebah & madu (dekat)',
   mosque: 'masjid',
   kitchen: 'dapur',
   'night-sky': 'langit malam',
@@ -312,6 +326,7 @@ export const BACKGROUND_LABEL: Record<(typeof BACKGROUNDS)[number], string> = {
   school: 'sekolah',
   'school-gate': 'gerbang sekolah',
   'school-yard': 'halaman sekolah',
+  'rainy-window': 'dekat jendela saat hujan deras',
   'school-canteen': 'kantin sekolah',
   yard: 'halaman rumah',
   'yard-evening': 'halaman rumah senja',
@@ -388,10 +403,25 @@ export const EDITABLE_PROMPTS = {
 /** Pace every AI voice keeps: the audience are young children who must follow every word. */
 const CHILD_PACE = 'dengan tempo pelan dan jelas yang mudah dipahami anak kecil, tidak terburu-buru, dan beri jeda di setiap koma dan titik';
 
-export const AI_VOICES: Record<(typeof SPEAKERS)[number], { voice: string; style: string; pitch?: number }> = {
+/** How a voice sounds on one model: the Gemini voice and the pitch shift (semitones) applied after it. */
+export interface AiVoiceSound {
+  voice: string;
+  pitch?: number;
+}
+
+/**
+ * AI voice per speaker. `fallback` is the sound on the older model, when the newest one does not suit it there
+ * (Mamas's raised man's voice breaks up on the older model, so it uses a young voice instead).
+ */
+export const AI_VOICES: Record<(typeof SPEAKERS)[number], AiVoiceSound & { style: string; fallback?: AiVoiceSound }> = {
   narrator: { voice: 'Vindemiatrix', style: `Bacakan dengan hangat, tenang, dan pelan seperti mendongeng sebelum tidur untuk anak-anak, ${CHILD_PACE}` },
   mother: { voice: 'Sulafat', style: `Ucapkan dengan lembut, sabar, dan penuh kasih seperti seorang ibu berbicara kepada anaknya, ${CHILD_PACE}` },
-  mamas: { voice: 'Achird', style: `Ucapkan dengan ceria dan polos seperti anak laki-laki berumur empat tahun, ${CHILD_PACE}`, pitch: 4 },
+  mamas: {
+    voice: 'Achird',
+    style: `Ucapkan dengan ceria dan polos seperti anak laki-laki berumur empat tahun, ${CHILD_PACE}`,
+    pitch: 4,
+    fallback: { voice: 'Leda', pitch: 1.5 },
+  },
   mochi: { voice: 'Puck', style: `Ucapkan dengan lucu dan riang, ${CHILD_PACE}` },
-  friend: { voice: 'Fenrir', style: `Ucapkan dengan riang seperti anak laki-laki berumur lima tahun, ${CHILD_PACE}`, pitch: 4 },
+  friend: { voice: 'Sadachbia', style: `Ucapkan dengan riang seperti anak laki-laki berumur lima tahun, ${CHILD_PACE}`, pitch: 2 },
 };
