@@ -1,7 +1,7 @@
 {
   "id": "boleh-menggambar-apa-saja-nasihat-ibnu-a-e75f",
   "created": "2026-11-19T10:15:23.815Z",
-  "modified": "2026-11-19T10:40:54.300Z",
+  "modified": "2026-11-20T10:39:07.077Z",
   "status": "needs_audio",
   "idea": {
     "title": "Boleh Menggambar Apa Saja? Nasihat Ibnu Abbas: Gambarlah Pohon!",
@@ -122,6 +122,31 @@
       "time": "2026-11-19T10:40:54.300Z",
       "by": "pengisi-suara",
       "message": "0 adegan diisi suara AI · berhenti: Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 19 menit lagi) · rekam sendiri adegan 2, 4"
+    },
+    {
+      "time": "2026-11-20T10:23:27.306Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"drawing-with-crayon\" sudah tersedia untuk adegan 1; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-20T10:38:59.153Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 1: Pakai aksi baru \"drawing-with-crayon\" di adegan ini: Mamas duduk bersila di rump"
+    },
+    {
+      "time": "2026-11-20T10:39:06.504Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-20T10:39:07.076Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 1"
+    },
+    {
+      "time": "2026-11-20T10:39:07.077Z",
+      "by": "video-creator",
+      "message": "Adegan 1 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
     }
   ],
   "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
@@ -211,19 +236,13 @@
       "actions": [
         {
           "character": "mamas",
-          "action": "holding",
-          "heldItem": "book"
+          "action": "drawing-with-crayon"
         },
         {
           "character": "mochi",
           "action": "sleeping"
         }
       ],
-      "requestedAction": {
-        "name": "drawing-with-crayon",
-        "character": "mamas",
-        "description": "Mamas duduk bersila di rumput dengan kertas di depannya, memegang krayon dan menggoreskannya pelan di kertas, sesekali mengangkat kepala melihat objek yang digambar lalu menggambar lagi."
-      },
       "moods": [
         {
           "character": "mother",

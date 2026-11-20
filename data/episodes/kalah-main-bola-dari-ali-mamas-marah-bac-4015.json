@@ -1,8 +1,8 @@
 {
   "id": "kalah-main-bola-dari-ali-mamas-marah-bac-4015",
   "created": "2026-11-18T01:43:36.223Z",
-  "modified": "2026-11-19T10:28:35.393Z",
-  "status": "needs_script_approval",
+  "modified": "2026-11-20T10:40:49.249Z",
+  "status": "needs_audio",
   "idea": {
     "title": "Kalah Main Bola dari Ali, Mamas Marah? Baca A'udzubillah",
     "series": "kisah-sebelum-tidur",
@@ -72,9 +72,124 @@
       "time": "2026-11-19T10:28:35.393Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-11-20T05:19:10.365Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-11-20T05:19:11.267Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-11-20T05:19:18.000Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-20T05:19:28.292Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-20T05:19:28.740Z",
+      "by": "sutradara",
+      "message": "Adegan 1 butuh aksi baru \"stomping-arms-crossed\" (Mamas berdiri membelakangi gawang, bahu turun, kedua tangan terlipat di dada, lalu menghentakkan kaki pelan dua kali tanda kesal (tidak berteriak).); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-20T05:19:28.741Z",
+      "by": "sutradara",
+      "message": "Adegan 2 butuh aksi baru \"holding-shoulders\" (Ibu berjongkok setinggi Mamas dan memegang kedua bahu Mamas dengan lembut sambil berbicara pelan.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-20T05:19:28.743Z",
+      "by": "sutradara",
+      "message": "Adegan 4 butuh aksi baru \"shaking-hands\" (Mamas mengulurkan tangan kanan dan bersalaman dengan Ali, kedua anak sedikit condong ke depan dengan ceria, tangan digoyang pelan dua kali.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-20T05:19:28.744Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-11-20T10:26:02.355Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"holding-shoulders\" sudah tersedia untuk adegan 2; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-20T10:31:14.840Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"shaking-hands\" sudah tersedia untuk adegan 4; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-20T10:34:18.340Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"stomping-arms-crossed\" sudah tersedia untuk adegan 1; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-20T10:39:15.935Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 2: Pakai aksi baru \"holding-shoulders\" di adegan ini: Ibu berjongkok setinggi Mamas"
+    },
+    {
+      "time": "2026-11-20T10:39:21.493Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-20T10:39:22.058Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 2"
+    },
+    {
+      "time": "2026-11-20T10:39:22.059Z",
+      "by": "video-creator",
+      "message": "Adegan 2 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-20T10:40:30.064Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 4: Pakai aksi baru \"shaking-hands\" di adegan ini: Mamas mengulurkan tangan kanan da"
+    },
+    {
+      "time": "2026-11-20T10:40:35.785Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-20T10:40:36.339Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 4"
+    },
+    {
+      "time": "2026-11-20T10:40:36.341Z",
+      "by": "video-creator",
+      "message": "Adegan 4 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-20T10:40:43.294Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 1: Pakai aksi baru \"stomping-arms-crossed\" di adegan ini: Mamas berdiri membelakang"
+    },
+    {
+      "time": "2026-11-20T10:40:48.535Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-20T10:40:49.248Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 1"
+    },
+    {
+      "time": "2026-11-20T10:40:49.249Z",
+      "by": "video-creator",
+      "message": "Adegan 1 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
     }
   ],
-  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
   "script": {
     "title": "Kalah Main Bola dari Ali, Mamas Marah? Baca A'udzubillah",
     "summary": "Mamas kalah main bola dari Ali, lalu marah dan ingin pulang. Ibu mengajaknya menarik napas dan membaca A'udzubillahi minasy syaithanir rajim, seperti yang diajarkan Nabi Muhammad ﷺ saat marah. Hati Mamas jadi tenang. Ia minta maaf, bersalaman dengan Ali, lalu mengajak main lagi. Pesannya: kalah itu tidak apa-apa, berteman lebih penting.",
@@ -133,5 +248,169 @@
       "Terjemah atau ringkasan hadits ('dua orang saling mencela... Aku tahu satu kalimat... hilanglah marah yang ia rasakan') sudah sesuai makna hadits. Mohon cek kembali redaksinya.",
       "Cek visual: tokoh Mamas, Ibu, dan Ali tetap tanpa wajah, termasuk di close-up scene 3. Animasi Mochi berguling harus tetap tenang dan tidak overstimulating."
     ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Gol! Ali menang lagi. Mamas kalah! Huh, Mamas marah! Mamas mau pulang saja!",
+      "background": "yard",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "sad",
+      "screenText": "Kalah, marah?",
+      "props": [
+        "ball"
+      ],
+      "actions": [
+        {
+          "character": "friend",
+          "action": "playing",
+          "heldItem": "ball"
+        },
+        {
+          "character": "mamas",
+          "action": "stomping-arms-crossed",
+          "at": "Huh"
+        },
+        {
+          "character": "mochi",
+          "action": "startled",
+          "at": "Huh"
+        }
+      ],
+      "moods": [
+        {
+          "character": "friend",
+          "expression": "happy"
+        },
+        {
+          "character": "mochi",
+          "expression": "surprised",
+          "at": "Huh"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Mas, tarik napas dulu. Nabi Muhammad ﷺ mengajarkan, kalau marah, baca ini. Yuk, ikuti Ibu.",
+      "background": "yard",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mochi",
+          "action": "circling",
+          "at": "Yuk"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "kalau marah"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "A'udzubillahi minasy syaithanir rajim.",
+      "background": "yard",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+        "latin": "A'udzubillahi minasy syaithanir rajim",
+        "meaning": "Aku berlindung kepada Allah dari setan yang terkutuk. (HR. al-Bukhari no. 3282 dan Muslim no. 2610)"
+      },
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Hhh... Hati Mamas jadi tenang. Ali, maaf, ya. Salaman, yuk! Ayo main lagi! Kalah tidak apa-apa. Teman lebih penting!",
+      "background": "yard",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Teman lebih penting",
+      "props": [
+        "ball"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "approaching",
+          "at": "Ali, maaf"
+        },
+        {
+          "character": "mamas",
+          "action": "shaking-hands",
+          "at": "Salaman"
+        },
+        {
+          "character": "mochi",
+          "action": "playing",
+          "heldItem": "ball",
+          "at": "Teman lebih penting"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "calm"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Salaman"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Marah? Baca A'udzubillah | Mamas Kalah Main Bola",
+    "description": "Mamas kalah main bola dari Ali dan marah. Ibu mengajaknya menarik napas dan membaca doa saat marah, A'udzubillahi minasy syaithanir rajim, lalu Mamas minta maaf dan bermain lagi (HR. al-Bukhari no. 3282 dan Muslim no. 2610).\n#Shorts #DoaHarian #CeritaIslamiAnak",
+    "tags": [
+      "doa saat marah",
+      "doa ketika marah untuk anak",
+      "a'udzubillah",
+      "cerita islami anak",
+      "adab islami anak",
+      "belajar tidak marah",
+      "kalah tidak apa-apa",
+      "shorts islami anak",
+      "kisah sebelum tidur",
+      "akhlak anak muslim"
+    ],
+    "thumbnailText": "Marah? Baca Ini"
   }
 }

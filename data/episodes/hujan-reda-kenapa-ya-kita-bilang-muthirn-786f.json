@@ -1,7 +1,7 @@
 {
   "id": "hujan-reda-kenapa-ya-kita-bilang-muthirn-786f",
   "created": "2026-11-19T04:51:38.171Z",
-  "modified": "2026-11-19T05:20:45.514Z",
+  "modified": "2026-11-20T10:39:41.882Z",
   "status": "scheduled",
   "idea": {
     "title": "Hujan Reda! Kenapa Ya Kita Bilang \"Muthirna bi Fadhlillahi wa Rahmatih\"?",
@@ -178,6 +178,31 @@
       "time": "2026-11-19T05:20:45.514Z",
       "by": "channel-manager",
       "message": "Terjadwal di Facebook 2026-11-20T05:00:00.000Z: https://www.facebook.com/reel/2527325437678691"
+    },
+    {
+      "time": "2026-11-20T05:25:11.102Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"jumping-over-puddle\" sudah tersedia untuk adegan 4; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-20T10:39:22.744Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 4: Pakai aksi baru \"jumping-over-puddle\" di adegan ini: Mochi berlari kecil lalu me"
+    },
+    {
+      "time": "2026-11-20T10:39:27.963Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-20T10:39:28.689Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 4"
+    },
+    {
+      "time": "2026-11-20T10:39:41.882Z",
+      "by": "video-creator",
+      "message": "Pratinjau adegan 4 siap. Kalau sudah cocok, render ulang video lengkap."
     }
   ],
   "statusNote": "Terjadwal tayang 2026-11-20T05:00:00.000Z",
@@ -361,21 +386,16 @@
       ],
       "actions": [
         {
+          "character": "mochi",
+          "action": "jumping-over-puddle",
+          "at": "Karena karunia"
+        },
+        {
           "character": "mother",
           "action": "hugging",
           "at": "Hujan reda?"
-        },
-        {
-          "character": "mochi",
-          "action": "playing",
-          "heldItem": "ball"
         }
       ],
-      "requestedAction": {
-        "name": "jumping-over-puddle",
-        "character": "mochi",
-        "description": "Mochi berlari kecil lalu melompat ringan melewati genangan air kecil di halaman, mendarat dengan lembut di seberangnya, lalu menoleh ke belakang melihat genangan sambil ekornya bergoyang."
-      },
       "moods": [
         {
           "character": "mother",
@@ -458,5 +478,8 @@
     "kind": "reel",
     "publishTime": "2026-11-20T05:00:00.000Z",
     "pageId": "1383005048238430"
+  },
+  "scenePreviews": {
+    "3": "hujan-reda-kenapa-ya-kita-bilang-muthirn-786f-adegan-4.mp4"
   }
 }

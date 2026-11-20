@@ -1,8 +1,8 @@
 {
   "id": "kenapa-ya-lebah-disebut-dalam-al-qur-an--6255",
   "created": "2026-11-19T05:11:18.638Z",
-  "modified": "2026-11-19T10:38:58.963Z",
-  "status": "needs_video_approval",
+  "modified": "2026-11-20T10:39:55.752Z",
+  "status": "scheduled",
   "idea": {
     "title": "Kenapa Ya Lebah Disebut dalam Al-Qur'an? Madu Ada Obatnya!",
     "series": "kenapa-ya",
@@ -162,9 +162,104 @@
       "time": "2026-11-19T11:30:00.000Z",
       "by": "pemilik",
       "message": "Adegan dirapikan: taman dengan pohon bersarang lebah, lebah beterbangan, sisipan sarang madu, Ibu memegang toples madu; adegan 1 tanpa kaget/getar"
+    },
+    {
+      "time": "2026-11-20T05:14:45.244Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-11-20T05:14:46.180Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-20T05:15:27.309Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-20T05:22:00.266Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-11-20T05:22:01.168Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-20T05:22:39.530Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-20T05:24:34.728Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"pointing-at-bee\" sudah tersedia untuk adegan 1; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-20T10:34:18.007Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-11-21 12:00"
+    },
+    {
+      "time": "2026-11-20T10:34:19.213Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-11-20T10:34:25.255Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-11-20T10:34:25.255Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-11-21T05:00:00.000Z"
+    },
+    {
+      "time": "2026-11-20T10:34:25.256Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-11-20T10:34:29.049Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-11-20T10:34:41.904Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-21T05:00:00.000Z: https://www.facebook.com/reel/1504646262722475"
+    },
+    {
+      "time": "2026-11-20T10:34:46.338Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-21T05:00:00.000Z: https://www.facebook.com/reel/1127967506825963"
+    },
+    {
+      "time": "2026-11-20T10:39:42.857Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 1: Pakai aksi baru \"pointing-at-bee\" di adegan ini: Mamas menunjuk seekor lebah kec"
+    },
+    {
+      "time": "2026-11-20T10:39:49.359Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-20T10:39:49.918Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 1"
+    },
+    {
+      "time": "2026-11-20T10:39:55.752Z",
+      "by": "video-creator",
+      "message": "Pratinjau adegan 1 siap. Kalau sudah cocok, render ulang video lengkap."
     }
   ],
-  "statusNote": "Video siap ditonton & disetujui",
+  "statusNote": "Terjadwal tayang 2026-11-21T05:00:00.000Z",
   "script": {
     "title": "Kenapa Ya Lebah Disebut dalam Al-Qur'an? Madu Ada Obatnya!",
     "summary": "Mamas melihat lebah di taman dan bertanya kenapa lebah disebut dalam Al-Qur'an. Ibu menjelaskan bahwa Allah mengajari lebah membuat sarang di gunung dan di pohon, lalu lebah menghasilkan madu yang menjadi obat (QS An-Nahl: 68–69). Pesannya: lebah itu rajin dan bermanfaat, jadi kita juga bisa menjadi anak yang rajin dan bermanfaat.",
@@ -236,21 +331,31 @@
         "mochi"
       ],
       "expression": "happy",
-      "screenText": "Tentang lebah (surat An Nahl)",
+      "screenText": "Lebah An-Nahl",
       "props": [
         "flower"
       ],
       "actions": [
         {
+          "character": "mamas",
+          "action": "pointing-at-bee"
+        },
+        {
           "character": "mochi",
           "action": "circling"
         }
       ],
-      "requestedAction": {
-        "name": "pointing-at-bee",
-        "character": "mamas",
-        "description": "Mamas menunjuk seekor lebah kecil yang hinggap di bunga sambil sedikit membungkuk dengan penasaran; lebah terbang pelan memutari bunga."
-      }
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "lucu ya"
+        }
+      ]
     },
     {
       "type": "story",
@@ -373,6 +478,26 @@
         "duration": 20.533333333333335
       }
     ],
-    "time": "2026-11-19T10:38:58.963Z"
+    "time": "2026-11-20T05:22:39.528Z"
+  },
+  "selectedSchedule": "2026-11-21T05:00:00.000Z",
+  "youtube": {
+    "videoId": "eDmd2_j7SgU",
+    "url": "https://www.youtube.com/watch?v=eDmd2_j7SgU",
+    "publishTime": "2026-11-21T05:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
+  },
+  "facebook": {
+    "videoId": "1127967506825963",
+    "url": "https://www.facebook.com/reel/1127967506825963",
+    "kind": "reel",
+    "publishTime": "2026-11-21T05:00:00.000Z",
+    "pageId": "1383005048238430"
+  },
+  "scenePreviews": {
+    "0": "kenapa-ya-lebah-disebut-dalam-al-qur-an--6255-adegan-1.mp4"
   }
 }

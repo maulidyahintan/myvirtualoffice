@@ -1,7 +1,7 @@
 {
   "id": "bulan-sabit-muncul-mamas-baca-doa-meliha-bf0d",
   "created": "2026-11-18T01:43:36.224Z",
-  "modified": "2026-11-19T10:49:40.350Z",
+  "modified": "2026-11-20T10:40:09.863Z",
   "status": "scheduled",
   "idea": {
     "title": "Bulan Sabit Muncul! Mamas Baca Doa Melihat Hilal",
@@ -246,6 +246,26 @@
       "time": "2026-11-19T10:49:40.350Z",
       "by": "pembuat-aksi",
       "message": "Aksi baru \"pointing-at-sky\" sudah tersedia untuk adegan 1; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-20T10:39:56.649Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 1: Pakai aksi baru \"pointing-at-sky\" di adegan ini: Mamas mendongak dan mengangkat "
+    },
+    {
+      "time": "2026-11-20T10:40:02.093Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-20T10:40:02.651Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 1"
+    },
+    {
+      "time": "2026-11-20T10:40:09.863Z",
+      "by": "video-creator",
+      "message": "Pratinjau adegan 1 siap. Kalau sudah cocok, render ulang video lengkap."
     }
   ],
   "statusNote": "Terjadwal tayang 2026-11-18T11:30:00.000Z",
@@ -324,6 +344,11 @@
       "screenText": "Bulan sabit!",
       "actions": [
         {
+          "character": "mamas",
+          "action": "pointing-at-sky",
+          "at": "lihat"
+        },
+        {
           "character": "mochi",
           "action": "approaching"
         }
@@ -334,11 +359,6 @@
           "at": "Ada bulan sabit kecil"
         }
       ],
-      "requestedAction": {
-        "name": "pointing-at-sky",
-        "character": "mamas",
-        "description": "Mamas mendongak dan mengangkat satu tangan tinggi, jarinya menunjuk ke langit arah bulan sabit, badan sedikit berjinjit karena senang."
-      },
       "moods": [
         {
           "character": "mother",
@@ -531,5 +551,8 @@
     "kind": "reel",
     "publishTime": "2026-11-18T11:30:00.000Z",
     "pageId": "1383005048238430"
+  },
+  "scenePreviews": {
+    "0": "bulan-sabit-muncul-mamas-baca-doa-meliha-bf0d-adegan-1.mp4"
   }
 }

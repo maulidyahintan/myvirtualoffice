@@ -1,7 +1,7 @@
 {
   "id": "rebutan-ayunan-dengan-ali-mamas-belajar--4bca",
   "created": "2026-11-17T05:12:26.751Z",
-  "modified": "2026-11-19T10:29:11.377Z",
+  "modified": "2026-11-20T10:41:06.568Z",
   "status": "needs_audio",
   "idea": {
     "title": "Rebutan Ayunan dengan Ali! Mamas Belajar Antri dan Sabar",
@@ -232,6 +232,171 @@
       "time": "2026-11-19T10:29:11.377Z",
       "by": "pengisi-suara",
       "message": "0 adegan diisi suara AI · berhenti: Episode ini sudah memakai suara model utama, dan jatahnya habis hari ini; supaya suaranya tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 31 menit lagi) · rekam sendiri adegan 5"
+    },
+    {
+      "time": "2026-11-20T10:24:59.053Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"gripping-swing-rope\" sudah tersedia untuk adegan 2; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-20T10:28:02.063Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"pushing-swing\" sudah tersedia untuk adegan 10; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-20T10:32:37.637Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"sitting-on-swing\" sudah tersedia untuk adegan 5; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-20T10:36:19.748Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-20T10:36:20.601Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 11 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-11-20T10:36:30.862Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 5 diisi suara AI (1/11)"
+    },
+    {
+      "time": "2026-11-20T10:36:36.494Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"swinging\" sudah tersedia untuk adegan 8; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-20T10:36:40.243Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 6 diisi suara AI (2/11)"
+    },
+    {
+      "time": "2026-11-20T10:36:51.651Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 7 diisi suara AI (3/11)"
+    },
+    {
+      "time": "2026-11-20T10:37:04.396Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 8 diisi suara AI (4/11)"
+    },
+    {
+      "time": "2026-11-20T10:37:15.644Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 9 diisi suara AI (5/11)"
+    },
+    {
+      "time": "2026-11-20T10:37:15.892Z",
+      "by": "pengisi-suara",
+      "message": "5 adegan diisi suara AI · berhenti: Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 23 menit lagi) · rekam sendiri adegan 10, 11, 12, 13, 15, 16"
+    },
+    {
+      "time": "2026-11-20T10:38:25.487Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"tugging-swing-rope\" sudah tersedia untuk adegan 4; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-20T10:39:07.793Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 2: Pakai aksi baru \"gripping-swing-rope\" di adegan ini: Mamas berdiri di samping ay"
+    },
+    {
+      "time": "2026-11-20T10:39:14.649Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-20T10:39:15.212Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 2"
+    },
+    {
+      "time": "2026-11-20T10:39:15.214Z",
+      "by": "video-creator",
+      "message": "Adegan 2 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-20T10:40:10.776Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 10: Pakai aksi baru \"pushing-swing\" di adegan ini: Mamas berdiri di belakang ayunan "
+    },
+    {
+      "time": "2026-11-20T10:40:19.182Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-20T10:40:19.738Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 10"
+    },
+    {
+      "time": "2026-11-20T10:40:19.740Z",
+      "by": "video-creator",
+      "message": "Adegan 10 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-20T10:40:37.023Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 5: Pakai aksi baru \"sitting-on-swing\" di adegan ini: Mochi melompat ringan ke duduk"
+    },
+    {
+      "time": "2026-11-20T10:40:41.777Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-20T10:40:42.608Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 5"
+    },
+    {
+      "time": "2026-11-20T10:40:42.608Z",
+      "by": "video-creator",
+      "message": "Adegan 5 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-20T10:40:49.939Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 8: Pakai aksi baru \"swinging\" di adegan ini: Ali duduk di dudukan ayunan, kedua tan"
+    },
+    {
+      "time": "2026-11-20T10:40:59.003Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-20T10:40:59.549Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 8"
+    },
+    {
+      "time": "2026-11-20T10:40:59.550Z",
+      "by": "video-creator",
+      "message": "Adegan 8 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-20T10:41:00.218Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 4: Pakai aksi baru \"tugging-swing-rope\" di adegan ini: Mamas dan Ali masing-masing "
+    },
+    {
+      "time": "2026-11-20T10:41:06.018Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-20T10:41:06.567Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 4"
+    },
+    {
+      "time": "2026-11-20T10:41:06.568Z",
+      "by": "video-creator",
+      "message": "Adegan 4 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
     }
   ],
   "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
@@ -419,14 +584,22 @@
       "actions": [
         {
           "character": "mamas",
-          "action": "shouting"
+          "action": "gripping-swing-rope",
+          "at": "Aku yang pegang talinya"
         }
       ],
-      "requestedAction": {
-        "name": "gripping-swing-rope",
-        "character": "mamas",
-        "description": "Mamas berdiri di samping ayunan dan memegang tali ayunan erat-erat dengan kedua tangan, badan condong ke depan dengan sikap ngotot."
-      }
+      "moods": [
+        {
+          "character": "friend",
+          "expression": "surprised",
+          "at": "Aku yang pegang talinya"
+        },
+        {
+          "character": "mochi",
+          "expression": "surprised",
+          "at": "Aku yang pegang talinya"
+        }
+      ]
     },
     {
       "type": "story",
@@ -453,14 +626,22 @@
       "background": "playground",
       "characters": [
         "mamas",
-        "friend"
+        "mochi"
       ],
       "expression": "sad",
-      "requestedAction": {
-        "name": "tugging-swing-rope",
-        "character": "mamas",
-        "description": "Mamas dan Ali masing-masing memegang satu tali ayunan dari sisi berlawanan lalu menariknya kuat-kuat ke arah sendiri; dudukan ayunan jadi miring dan diam di tengah, keduanya bertahan sambil cemberut."
-      }
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "tugging-swing-rope"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mochi",
+          "expression": "surprised",
+          "at": "Ayunan jadi miring"
+        }
+      ]
     },
     {
       "type": "story",
@@ -481,15 +662,10 @@
         },
         {
           "character": "mochi",
-          "action": "approaching",
-          "at": "Tiba-tiba"
+          "action": "sitting-on-swing",
+          "at": "hup"
         }
       ],
-      "requestedAction": {
-        "name": "sitting-on-swing",
-        "character": "mochi",
-        "description": "Mochi melompat ringan ke dudukan ayunan lalu duduk santai di atasnya sambil mengibaskan ekor, ayunan bergoyang pelan."
-      },
       "moods": [
         {
           "character": "mamas",
@@ -498,7 +674,7 @@
         },
         {
           "character": "mochi",
-          "expression": "happy",
+          "expression": "calm",
           "at": "hup"
         }
       ]
@@ -584,21 +760,31 @@
       "expression": "happy",
       "actions": [
         {
+          "character": "friend",
+          "action": "swinging",
+          "at": "Ali mulai berayun"
+        },
+        {
           "character": "mamas",
           "action": "approaching",
+          "at": "Mamas tidak tahan"
+        },
+        {
+          "character": "mamas",
+          "action": "gripping-swing-rope",
           "at": "Ia memegang tali"
         },
         {
           "character": "friend",
           "action": "startled",
           "at": "Ali hampir terjatuh"
+        },
+        {
+          "character": "mochi",
+          "action": "startled",
+          "at": "Aduh, Mamas"
         }
       ],
-      "requestedAction": {
-        "name": "swinging",
-        "character": "friend",
-        "description": "Ali duduk di dudukan ayunan, kedua tangan memegang tali, lalu berayun maju-mundur pelan dengan kaki terjulur saat maju dan ditekuk saat mundur."
-      },
       "moods": [
         {
           "character": "mamas",
@@ -606,9 +792,19 @@
           "at": "Mamas tidak tahan"
         },
         {
+          "character": "mamas",
+          "expression": "sad",
+          "at": "Sudah, sudah"
+        },
+        {
           "character": "friend",
           "expression": "surprised",
           "at": "Ayunan jadi oleng"
+        },
+        {
+          "character": "mochi",
+          "expression": "surprised",
+          "at": "Aduh, Mamas"
         }
       ]
     },
@@ -649,11 +845,15 @@
       "background": "playground",
       "characters": [
         "mamas",
-        "friend",
         "mochi"
       ],
       "expression": "happy",
       "actions": [
+        {
+          "character": "mamas",
+          "action": "pushing-swing",
+          "at": "Lalu Mamas mendorong"
+        },
         {
           "character": "mochi",
           "action": "playing",
@@ -665,11 +865,6 @@
           "at": "Hap"
         }
       ],
-      "requestedAction": {
-        "name": "pushing-swing",
-        "character": "mamas",
-        "description": "Mamas berdiri di belakang ayunan yang dinaiki Ali, kedua telapak tangan mendorong punggung/dudukan ayunan pelan-pelan setiap kali ayunan kembali, sambil menganggukkan kepala seperti berhitung."
-      },
       "moods": [
         {
           "character": "mamas",
@@ -864,11 +1059,11 @@
     "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-2-ai-mwnemdby.wav",
     "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-3-ai-mwnemig0.wav",
     "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-4-ai-mwnemq22.wav",
-    null,
-    null,
-    null,
-    null,
-    null,
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-5-ai-mwoughl9.wav",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-6-ai-mwougotu.wav",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-7-ai-mwougxmq.wav",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-8-ai-mwouh7gp.wav",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-9-ai-mwouhg56.wav",
     null,
     null,
     null,
@@ -900,11 +1095,11 @@
     true,
     true,
     true,
-    false,
-    false,
-    false,
-    false,
-    false,
+    true,
+    true,
+    true,
+    true,
+    true,
     false,
     false,
     false,
@@ -917,7 +1112,12 @@
     "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-1-ai-mwnehc4y.wav": "gemini-3.1-flash-tts-preview",
     "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-2-ai-mwnemdby.wav": "gemini-3.1-flash-tts-preview",
     "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-3-ai-mwnemig0.wav": "gemini-3.1-flash-tts-preview",
-    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-4-ai-mwnemq22.wav": "gemini-3.1-flash-tts-preview"
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-4-ai-mwnemq22.wav": "gemini-3.1-flash-tts-preview",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-5-ai-mwoughl9.wav": "gemini-3.1-flash-tts-preview",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-6-ai-mwougotu.wav": "gemini-3.1-flash-tts-preview",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-7-ai-mwougxmq.wav": "gemini-3.1-flash-tts-preview",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-8-ai-mwouh7gp.wav": "gemini-3.1-flash-tts-preview",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-9-ai-mwouhg56.wav": "gemini-3.1-flash-tts-preview"
   },
   "recordingMode": "per-scene"
 }
