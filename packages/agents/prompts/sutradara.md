@@ -91,7 +91,10 @@ oleh template animasi Remotion milik channel.
     kaget atau takut, misal oleh petir; pakai expression "surprised"),
     `grooming-tail` (duduk, menarik ekor oranyenya ke depan dengan kaki depan lalu menjilatinya pelan-pelan
     dengan cuek, sesekali melirik Mamas seolah tidak terjadi apa-apa; cocok untuk Mochi yang pura-pura sibuk
-    setelah kaget atau ketahuan; pakai expression "calm")
+    setelah kaget atau ketahuan; pakai expression "calm"),
+    `sitting-on-swing` (melompat ringan ke dudukan ayunan kayu lalu duduk santai sambil mengibaskan ekor,
+    ayunannya bergoyang pelan; ayunannya ikut tergambar, cocok di playground / garden / yard saat Mochi
+    bersantai atau ikut bermain; pakai expression "calm")
 - Mamas/Mother/friend: `shouting` (berteriak: satu tangan di mulut, kepalan teracung; misal mengusir petir).
   Semua tokoh termasuk Mochi: `startled` (kaget: melompat lalu gemetar; cocok tepat saat petir menyambar).
 - Mamas saja: `scratching-head` (bingung: kepala miring sambil satu tangan menggaruk peci, tanda tanya kecil

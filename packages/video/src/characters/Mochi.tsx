@@ -18,6 +18,7 @@ import { sofaHop } from './sofaHide';
 import { MochiBehindPillow } from './Pillow';
 import { GroomedTail, GroomingTongue } from './GroomedTail';
 import { eyesOpen, groomingHead } from './groomingTail';
+import { MochiOnSwing, SwingTail } from './Swing';
 
 /** Ekor dari beberapa ruas yang bergelombang seperti ekor kucing sungguhan. */
 function jalurEkor(f: number, tegak: boolean): string {
@@ -168,17 +169,20 @@ export const Mochi: React.FC<RigProps> = (r) => {
   };
   const miring = noiseS(f / 40, r.seed) * 6 + (expression === 'thinking' ? 12 : 0);
   // sesekali melompat kecil kalau senang
-  const lompat = senang ? -Math.max(0, Math.sin(f / 12)) * 10 : 0;
+  // (except on the swing, where it stays seated)
+  const onSwing = r.action === 'sitting-on-swing';
+  const lompat = senang && !onSwing ? -Math.max(0, Math.sin(f / 12)) * 10 : 0;
   const grooming = r.action === 'grooming-tail';
   const elapsed = r.actionFrames ?? 0;
   // grooming: content half-shut eyes while licking, open while glancing at Mamas
   const mataBuka = tutup < 0.9 && (!grooming || eyesOpen(elapsed));
   const head = grooming ? groomingHead(elapsed) : { bow: 0, tilt: 0 };
 
-  return (
+  const figure = (
     <g transform={`translate(0 ${lompat})`}>
       {main ? r.heldItem === 'ball' ? <BolaMochi f={f} /> : <GulunganBenang f={f} /> : null}
-      {grooming ? null : (
+      {onSwing ? <SwingTail f={f} colors={{ fur: warna.mochi, stripe: warna.mochiBelang }} /> : null}
+      {grooming || onSwing ? null : (
         <>
           <path d={jalurEkor(f, kaget || senang)} stroke={warna.mochiBelang} strokeWidth={kaget ? 30 : 24} fill="none" strokeLinecap="round" strokeLinejoin="round" />
           <path d={jalurEkor(f, kaget || senang)} stroke={warna.mochi} strokeWidth={kaget ? 24 : 18} fill="none" strokeLinecap="round" strokeLinejoin="round" />
@@ -261,4 +265,5 @@ export const Mochi: React.FC<RigProps> = (r) => {
       </g>
     </g>
   );
+  return onSwing ? <MochiOnSwing elapsed={elapsed}>{figure}</MochiOnSwing> : figure;
 };
