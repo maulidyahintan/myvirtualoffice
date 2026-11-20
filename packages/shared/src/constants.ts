@@ -126,6 +126,8 @@ export const SCENE_PROPS = [
  * soft flap over the bed, a few fluffs floating off, then holds it still).
  * Mochi only: grooming-tail (sits, pulls its orange tail round to the front with a front paw and slowly licks it,
  * nonchalant, now and then glancing at Mamas as if nothing happened; e.g. pretending to be busy after a fright).
+ * Mamas only: pointing-at-bee (leans forward a little, curious, and points at a small bee resting on a flower in front
+ * of him; the bee takes off and slowly circles the flower while his finger follows it; the flower and bee are drawn with him).
  * Mamas only: pointing-at-sky (looks up happily, raises one hand high and points at the sky towards the crescent
  * moon, bobbing softly on tiptoe).
  */
@@ -169,6 +171,7 @@ export const ACTIONS = [
   'shaking-pillow',
   'grooming-tail',
   'pointing-at-sky',
+  'pointing-at-bee',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;
