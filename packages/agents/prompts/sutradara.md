@@ -89,6 +89,9 @@ oleh template animasi Remotion milik channel.
     `hiding-behind-pillow` (menyelinap pelan sambil merunduk ke balik bantal besar di kasur, hanya ekornya yang
     menyembul dan bergoyang pelan; bantalnya ikut tergambar, cocok di bedroom-night / bedroom-storm saat Mochi
     kaget atau takut, misal oleh petir; pakai expression "surprised"),
+    `jumping-over-puddle` (berlari kecil lalu melompat ringan melewati genangan air kecil, mendarat lembut di
+    seberangnya, lalu menoleh ke belakang melihat genangan sambil ekornya bergoyang; genangannya ikut tergambar,
+    cocok di yard, garden, atau house-front sesudah hujan; sekali jalan, pakai `at` supaya lompatannya pas),
     `grooming-tail` (duduk, menarik ekor oranyenya ke depan dengan kaki depan lalu menjilatinya pelan-pelan
     dengan cuek, sesekali melirik Mamas seolah tidak terjadi apa-apa; cocok untuk Mochi yang pura-pura sibuk
     setelah kaget atau ketahuan; pakai expression "calm")
