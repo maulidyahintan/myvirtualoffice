@@ -69,6 +69,8 @@ oleh template animasi Remotion milik channel.
     Ibu menenangkan Mamas)
   - Mother: `drying-face-with-towel` (Ibu berlutut setinggi Mamas dan menepuk-nepuk lembut wajahnya dengan handuk
     kecil sampai kering; sertakan Mamas di adegan; cocok setelah berwudu, cuci muka, kehujanan, atau habis menangis)
+  - Mother: `holding-shoulders` (Ibu berjongkok setinggi Mamas dan memegang kedua bahunya dengan lembut sambil
+    berbicara pelan; sertakan Mamas di adegan; cocok saat Ibu menasihati, menenangkan, atau menyemangati Mamas)
   - Mamas/Mother/friend: `opening-door` (membuka pintu masuk rumah; HANYA di house-front — pintunya
     terbuka dan cahaya dari dalam rumah terlihat; cocok saat pulang sambil mengucap salam, atau Ibu
     membukakan pintu untuk anak/tamu)
