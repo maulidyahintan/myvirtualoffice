@@ -7,6 +7,7 @@ import { Mamas } from './Mamas';
 import { Mochi } from './Mochi';
 import { Friend } from './Friend';
 import { cravingHop } from './craving';
+import { tiptoeLift } from './pointingAtSky';
 import { shoutMouth, startleJump, startleTremble } from './reactions';
 import { sobBounce } from './emotion';
 import { Sofa } from './Sofa';
@@ -113,6 +114,8 @@ export const CharacterFigure: React.FC<Props> = ({
     }
     // can't wait to eat: quick little hops
     if (action === 'craving') naik += cravingHop(f);
+    // pointing at the sky: up on tiptoe, bobbing softly with joy
+    if (action === 'pointing-at-sky') naik += tiptoeLift(frame - actionStart, f);
     // crying: the shoulders jerk with every sob
     naik += sobBounce(expression, f);
     // fright: a jump the moment it happens, then trembling

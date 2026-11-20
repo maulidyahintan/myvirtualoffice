@@ -19,8 +19,8 @@ import { Mochi } from './Mochi';
 import { lipLick, sparkleTwinkle } from './craving';
 import { childScratchArms, questionMarkBob, scratchHeadTilt, SCRATCH_HEAD_DUCK_PX, SCRATCH_SHOULDER_LIFT_PX } from './scratchingHead';
 import { BlockTower } from './BlockTower';
-import { BeeFlower, PointingFinger } from './BeeFlower';
-import { curiousHead, leanAngle, leanTransform, pointingArms } from './pointingAtBee';
+import { BeeFlower, PointingFinger as BeePointingFinger } from './BeeFlower';
+import { curiousHead, leanAngle, leanTransform, pointingArms as beePointingArms } from './pointingAtBee';
 
 /** Without a known start the child is already leaning in and the bee already circles the flower. */
 const BEE_CIRCLING = Number.POSITIVE_INFINITY;
@@ -48,6 +48,8 @@ const ASLEEP = Number.POSITIVE_INFINITY;
 import { shade, useLook } from './looks';
 import { kickArms, kickGazeY, kickHeadTilt, kickLegAngle } from './kickingBall';
 import { KickedBall } from './KickedBall';
+import { pointingArms, skyLook } from './pointingAtSky';
+import { PointingFinger } from './PointingFinger';
 
 // Mamas: anak laki-laki ±4 tahun. Peci rajut biru, baju koko putih
 // berkerah abu-abu, kancing kayu, panel bawah abu-abu bermotif, saku di dada.
@@ -313,7 +315,9 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
     case 'kicking-ball':
       return kickArms(r.actionFrames ?? 0, f);
     case 'pointing-at-bee':
-      return pointingArms(r.actionFrames ?? BEE_CIRCLING, f);
+      return beePointingArms(r.actionFrames ?? BEE_CIRCLING, f);
+    case 'pointing-at-sky':
+      return pointingArms(r.actionFrames ?? f, f);
     case 'shaking-blanket':
       return shakingBlanketArms(r.actionFrames ?? f, CHILD_BLANKET_RIG);
     case 'hugging-knees':
@@ -449,7 +453,13 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   const kickFrames = r.action === 'kicking-ball' ? (r.actionFrames ?? 0) : null;
   if (kickFrames !== null) miring += kickHeadTilt(kickFrames);
   const kickLegDeg = kickFrames === null ? 0 : kickLegAngle(kickFrames);
-  const frontShoulderLift =(scratching ? SCRATCH_SHOULDER_LIFT_PX : 0) - (wudhu?.shoulderDropPx ?? 0);
+  // pointing at the sky: the head tilts back to look up at the raised hand
+  const sky = r.action === 'pointing-at-sky' ? skyLook(r.actionFrames ?? f) : null;
+  if (sky) {
+    miring += sky.headTiltDeg;
+    turun -= sky.headLiftPx;
+  }
+  const frontShoulderLift =(scratching ? SCRATCH_SHOULDER_LIFT_PX : 0) - (wudhu?.shoulderDropPx ?? 0) + (sky?.shoulderLiftPx ?? 0);
   // washing the face and mouth, the back hand comes in front of the head
   // shaking out a blanket or a pillow, both hands hold its edge in front of the body
   const shakingBlanket = r.action === 'shaking-blanket';
@@ -464,6 +474,9 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   const alisNaik = bicara ? Math.max(0, noiseS(f / 10, r.seed + 7)) : 0;
   const rambutAyun = Math.sin(f / 14) * 1.5;
   const langkah = r.jalan !== null ? Math.sin(r.jalan) * 20 : 0;
+  const frontHandArt = sky ? (
+    <PointingFinger armAngleDeg={pose.kanan.bahu + pose.kanan.siku} mirrored skin={k.kulit} outline={k.garis} />
+  ) : heldItemArt(r);
 
   const tangan = (kanan: boolean) => (
     <Arm
@@ -479,7 +492,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       warnaTangan={k.kulit}
       garis={k.garis}
       lenganBaju={{ panjang: 36, warna: k.lengan, garis: k.bajuGaris }}
-      pegang={kanan ? heldItemArt(r) : undefined}
+      pegang={kanan ? frontHandArt : undefined}
     />
   );
 
@@ -593,8 +606,8 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
             tutup={eyesShut}
             mulut={r.mulut}
             bicara={bicara}
-            lihatX={gazeX}
-            lihatY={kickFrames === null ? gazeDown : kickGazeY(kickFrames)}
+            lihatX={sky?.gazeX ?? gazeX}
+            lihatY={sky?.gazeY ?? (kickFrames === null ? gazeDown : kickGazeY(kickFrames))}
             starEyes={craving}
             lickLips={craving && !bicara ? lipLick(f) : 0}
             alisNaik={alisNaik}
@@ -612,7 +625,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {shakingPillow ? <ShakenPillow elapsed={r.actionFrames ?? f} /> : null}
       {backArmInFront ? tangan(false) : null}
       {tangan(true)}
-      {pointingBee ? <PointingFinger pose={pose.kanan} skin={k.kulit} outline={k.garis} /> : null}
+      {pointingBee ? <BeePointingFinger pose={pose.kanan} skin={k.kulit} outline={k.garis} /> : null}
 
       {/* mushaf terbuka di depan dada, dipegang kedua tangan */}
       {r.action === 'reading-quran' ? (

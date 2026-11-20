@@ -1,7 +1,7 @@
 {
   "id": "bulan-sabit-muncul-mamas-baca-doa-meliha-bf0d",
   "created": "2026-11-18T01:43:36.224Z",
-  "modified": "2026-11-18T07:12:06.777Z",
+  "modified": "2026-11-19T10:49:40.350Z",
   "status": "scheduled",
   "idea": {
     "title": "Bulan Sabit Muncul! Mamas Baca Doa Melihat Hilal",
@@ -241,6 +241,11 @@
       "time": "2026-11-18T07:12:06.777Z",
       "by": "channel-manager",
       "message": "Terjadwal di Facebook 2026-11-18T11:30:00.000Z: https://www.facebook.com/reel/1407293347864324"
+    },
+    {
+      "time": "2026-11-19T10:49:40.350Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"pointing-at-sky\" sudah tersedia untuk adegan 1; klik \"Pakai di adegan\" di halaman Aksi Baru"
     }
   ],
   "statusNote": "Terjadwal tayang 2026-11-18T11:30:00.000Z",

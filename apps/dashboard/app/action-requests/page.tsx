@@ -90,8 +90,9 @@ function RequestCard({ request }: { request: ActionRequest }) {
       </div>
       <p style={{ margin: 0 }}>{request.description}</p>
       <div className="kecil muted">Tokoh: {request.characters.map((c) => names[c as keyof typeof names] ?? c).join(', ')}</div>
-      {request.note && request.status !== 'building' ? (
-        <p className={`kecil ${request.status === 'failed' ? 'peringatan' : 'muted'}`} style={{ margin: 0, whiteSpace: 'pre-wrap' }}>
+      {request.note && request.status !== 'building' && !busy ? (
+        <p className={`kecil ${request.status === 'failed' || request.problem ? 'peringatan' : 'muted'}`} style={{ margin: 0, whiteSpace: 'pre-wrap' }}>
+          {request.problem ? '⚠️ ' : ''}
           {request.note}
         </p>
       ) : null}
