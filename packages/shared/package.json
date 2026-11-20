@@ -11,7 +11,8 @@
     "./sceneTimeline": "./src/sceneTimeline.ts",
     "./subtitleTiming": "./src/subtitleTiming.ts",
     "./shortsSelection": "./src/shortsSelection.ts",
-    "./notifications": "./src/notifications.ts"
+    "./notifications": "./src/notifications.ts",
+    "./productContent": "./src/productContent.ts"
   },
   "scripts": {
     "typecheck": "tsc --noEmit -p ."

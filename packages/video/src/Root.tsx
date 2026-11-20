@@ -7,11 +7,22 @@ import { PROTOTYPE_3D_DURATION, Prototype3D } from './Prototype3D';
 import { Avatar, AvatarMoon, Banner, FacebookCover, IkonStill, LogoStill } from './brand/Branding';
 import { LogoAnimasi } from './brand/LogoAnimasi';
 import { withLooks } from './characters/looks';
+import { COVER_SIZE, ProductCover, ProductPage, type ProductCoverProps, type ProductPageProps } from './products/ProductPages';
+import { A4 } from './products/pageLayout';
+
+const SAMPLE_PRODUCT_PAGE: ProductPageProps = {
+  productTitle: 'Contoh worksheet',
+  channelName: 'Tasnie Channel',
+  spec: { kind: 'worksheet', page: { type: 'coloring', title: 'Mewarnai masjid', item: 'mosque', caption: 'Warnai masjid tempat kita shalat berjamaah' } },
+};
+const SAMPLE_PRODUCT_COVER: ProductCoverProps = { title: 'Contoh produk', typeLabel: 'Worksheet', points: ['Siap cetak A4'] };
 import { sampleEpisode, sampleMemorization, sampleShort, sampleThumbnail } from './samples';
 
 // characters use the colors from the props' characterLooks (Settings → Karakter)
 const EpisodeDenganWarna = withLooks(Episode);
 const ThumbnailDenganWarna = withLooks(Thumbnail);
+const ProductPageWithLooks = withLooks(ProductPage);
+const ProductCoverWithLooks = withLooks(ProductCover);
 
 export const Root: React.FC = () => (
   <>
@@ -49,6 +60,9 @@ export const Root: React.FC = () => (
     {/* prototipe tokoh 3D */}
     <Composition id="Prototipe3D" component={Prototype3D} width={1920} height={1080} fps={FPS} durationInFrames={PROTOTYPE_3D_DURATION} />
     <Still id="Thumbnail" component={ThumbnailDenganWarna} width={1280} height={720} defaultProps={sampleThumbnail} />
+    {/* digital products: printable A4 pages and the marketplace cover */}
+    <Still id="ProductPage" component={ProductPageWithLooks} width={A4.width} height={A4.height} defaultProps={SAMPLE_PRODUCT_PAGE} />
+    <Still id="ProductCover" component={ProductCoverWithLooks} width={COVER_SIZE} height={COVER_SIZE} defaultProps={SAMPLE_PRODUCT_COVER} />
     {/* branding channel */}
     <Composition id="LogoAnimasi" component={LogoAnimasi} width={1920} height={1080} fps={FPS} durationInFrames={FPS * 3} />
     <Still id="Logo" component={LogoStill} width={1600} height={600} />
