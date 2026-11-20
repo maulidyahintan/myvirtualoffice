@@ -16,3 +16,14 @@ export function gitFailure(error: unknown): string {
   const said = [failed.stderr, failed.stdout].map((text) => text?.trim()).filter(Boolean).join('\n');
   return said || failed.message || String(error);
 }
+
+/**
+ * A merge lock left behind by a crashed approval is ignored after this long (ms); a real merge with its
+ * catch-up build and checks finishes well within it.
+ */
+export const MERGE_LOCK_STALE_MS = 60 * 60 * 1000;
+
+/** Whether a merge lock taken at `takenAtMs` was left behind (now `nowMs`). */
+export function isStaleMergeLock(takenAtMs: number, nowMs: number): boolean {
+  return nowMs - takenAtMs > MERGE_LOCK_STALE_MS;
+}
