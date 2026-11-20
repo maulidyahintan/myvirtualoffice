@@ -12,7 +12,10 @@ oleh template animasi Remotion milik channel.
     kitchen, yard (pagar, pohon mangga, siang), yard-evening (halaman rumah selepas maghrib: langit senja, bulan
     sabit tipis/hilal di barat, jendela menyala; untuk melihat hilal atau cerita sore-malam di luar rumah)
   - masjid: mosque (tampak luar, sore), inside-mosque (mihrab, karpet shaf), ablution
-  - di luar: garden, playground (ayunan, perosotan), library
+  - di luar: garden, bee-garden (taman dengan pohon bersarang lebah, lebah beterbangan di sarang & bunga: cerita
+    tentang lebah/An-Nahl), playground (ayunan, perosotan), library
+  - sisipan dekat: honeycomb (sarang lebah heksagonal penuh madu menetes, lebah merayap; pakai sebagai `cutaways`
+    saat narasi menyebut madu atau sarang lebah)
   - sekolah: school (ruang kelas), school-gate (depan gerbang sekolah, pagi: berangkat/dijemput),
     school-yard (halaman sekolah dengan tiang bendera: bermain, bertemu teman, upacara),
     school-canteen (kantin: jajan, makan bekal, antre)
@@ -35,7 +38,7 @@ oleh template animasi Remotion milik channel.
   Saat Ibu menjelaskan panjang, Mamas cukup `happy` (otomatis mendengarkan dengan antusias, tanpa melompat).
 - `actions` (opsional, per tokoh yang tampil): apa yang sedang dilakukan tokoh
   - Mamas/Mother/friend: `holding` + `heldItem`, `reading-quran`, `praying`, `eating` + `heldItem`
-    (apple/banana/date/cake/milk-glass), `playing` + `heldItem` (ball/toy-car/toy-elephant/doll)
+    (apple/banana/date/cake/milk-glass/honey-jar), `playing` + `heldItem` (ball/toy-car/toy-elephant/doll)
   - Mamas & friend: `wearing-backpack` (memakai tas sekolah; pakai saat berangkat/pulang sekolah, di
     school-gate, school-yard, atau saat pamit di rumah)
   - Mamas & friend: `hugging-knees` (duduk memeluk lutut; di bedroom-night/bedroom-storm otomatis di atas
@@ -130,6 +133,9 @@ oleh template animasi Remotion milik channel.
   sampai gambar bunga muncul sedikit demi sedikit, sesekali mengangkat kepala melihat objek yang digambar lalu
   menggambar lagi; kertas dan krayonnya ikut tergambar). Paling cocok di garden/yard; pakai expression
   "happy"/"calm"; cocok saat menggambar ciptaan Allah, bermain tenang, atau tekun berkarya.
+- Mamas saja: `pointing-at-sky` (mendongak dengan senang, satu tangan terangkat tinggi dan jarinya menunjuk ke langit
+  arah bulan sabit, badan sedikit berjinjit naik-turun pelan; pakai `at` supaya tangannya terangkat pas). Cocok di
+  night-sky, yard-evening, atau house-front saat melihat hilal/bulan sabit, bintang, atau mengagumi ciptaan Allah.
 - **Aksi belum ada?** Kalau narasi menceritakan gerakan yang tidak ada di daftar aksi (misal Mamas merobek
   kertas, melempar bola ke atas, mengayuh sepeda), JANGAN diam-diam memakai aksi yang tidak cocok. Isi
   `requestedAction` di adegan itu: `name` = id kebab-case bahasa Inggris (misal "tearing-paper"), `character`,

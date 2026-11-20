@@ -13,6 +13,7 @@ import { IllustrationLayer } from './illustration/IllustrationLayer';
 import { CutawayLayer } from './camera/CutawayLayer';
 import { arabicFontSize } from './arabicText';
 import { BlackoutLayer } from './camera/BlackoutLayer';
+import { BeesAboveCharacters } from './backgrounds/Bees';
 import { blackoutDarkness, lightPool } from './camera/blackout';
 import { cutawayWindows } from './camera/cutaways';
 import { MOTHER_KNEEL_DROP } from './characters/Mother';
@@ -1058,6 +1059,8 @@ export const SceneView: React.FC<{
               mulai={transisi + 6}
             />
           ) : null}
+          {/* small creatures of the place that fly in front of the characters, so they stay visible */}
+          {data.background === 'bee-garden' ? <BeesAboveCharacters /> : null}
         </div>
 
         {/* lapisan depan: perabot/tanaman kabur yang menyapu cepat saat kamera bergerak */}

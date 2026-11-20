@@ -1,8 +1,8 @@
 {
   "id": "menangis-minta-mainan-di-toko-mamas-bela-3e5a",
   "created": "2026-11-16T09:46:16.333Z",
-  "modified": "2026-11-16T09:46:16.333Z",
-  "status": "idea",
+  "modified": "2026-11-19T10:29:03.556Z",
+  "status": "needs_script_approval",
   "idea": {
     "title": "Menangis Minta Mainan di Toko? Mamas Belajar Sabar & Bersyukur",
     "series": "kisah-sebelum-tidur",
@@ -16,12 +16,130 @@
       "https://www.youtube.com/watch?v=eQkVqwBMiw0"
     ]
   },
-  "revisionCount": 0,
+  "revisionCount": 1,
   "log": [
     {
       "time": "2026-11-16T09:46:16.333Z",
       "by": "riset",
       "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-11-19T10:27:15.859Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-11-19T10:27:16.839Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-11-19T10:27:54.538Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T10:27:54.979Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-11-19T10:28:25.937Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T10:28:26.339Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-11-19T10:28:39.758Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T10:28:40.313Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-11-19T10:29:03.116Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T10:29:03.556Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
     }
-  ]
+  ],
+  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "script": {
+    "title": "Menangis Minta Mainan di Toko? Mamas Belajar Bilang \"Nanti Saja\"",
+    "summary": "Di toko, Mamas merengek minta mobil mainan. Ibu tetap tenang dan menjelaskan bahwa menangis tidak membuat Ibu membelikannya. Ibu lalu mengingatkan sabda Rasulullah ﷺ bahwa kaya itu hati yang merasa cukup. Mamas berhenti merengek dan bilang \"nanti saja, Bu\". Ia teringat mobil birunya di rumah, lalu bersyukur dengan mengucap Alhamdulillah. Di rumah, Mochi ikut asyik mendorong mobil biru itu.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ibu, Mamas mau mobil itu! Huaaa! Belikan sekarang, Bu!",
+        "visualDirection": "Di store, Mamas menutup muka dengan kedua tangan dan bahunya terguncang di depan rak mobil mainan polos tanpa merek, sementara Ibu berjongkok tenang di sampingnya."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Mas, menangis tidak membuat Ibu membelikannya. Mobil biru di rumah masih bagus, kan? Kata Rasulullah ﷺ, kaya itu hati yang merasa cukup. Yuk, bilang nanti saja.",
+        "visualDirection": "Di store, Ibu memegang tangan Mamas dengan lembut, lorong toko sepi dan cahayanya hangat."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Hiks... nanti saja, Bu. Mobil biru di rumah juga seru! Mamas mau bersyukur.",
+        "visualDirection": "Di store, Mamas mengusap pipi dengan punggung tangan lalu menggandeng Ibu keluar; Ibu tampak lega, bahunya rileks, mengelus kepala Mamas."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Alhamdulillāh.",
+        "visualDirection": "Di living-room, Mamas memeluk mobil birunya dan Mochi lucu mendorong mobil itu dengan kakinya sampai meluncur ke bawah sofa."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "hadits",
+        "arabicText": "لَيْسَ الْغِنَى عَنْ كَثْرَةِ الْعَرَضِ، وَلَكِنَّ الْغِنَى غِنَى النَّفْسِ",
+        "latin": "Laisal ghinā 'an katsratil 'araḍ, wa lākinnal ghinā ghinan nafs.",
+        "translation": "Kaya itu bukan karena banyaknya harta, tetapi kaya itu adalah kayanya hati (merasa cukup).",
+        "source": "HR. al-Bukhari no. 6446 dan Muslim no. 1051, dari Abu Hurairah radhiyallahu 'anhu"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
+        "latin": "Al-ḥamdu lillāhi rabbil 'ālamīn.",
+        "translation": "Segala puji bagi Allah, Tuhan seluruh alam.",
+        "source": "QS. Al-Fatihah: 2"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Naskah lolos. Tidak ada Nabi, sahabat, atau malaikat yang digambar. Rasulullah ﷺ hanya disebut lewat dialog Ibu, dan latarnya toko serta ruang tamu.",
+      "Hadits 'laisal ghina 'an katsratil 'aradh' sudah benar, sumbernya ada di HR. al-Bukhari no. 6446 dan Muslim no. 1051 dari Abu Hurairah. Hadits ini masyhur dan muttafaq 'alaih. Parafrase Ibu 'kaya itu hati yang merasa cukup' setia pada maknanya dan pas untuk usia 4–6.",
+      "Pemisahan bacaan Arab sudah benar. Scene 4 hanya berisi 'Alhamdulillāh' tanpa pengantar dan tanpa arti. Scene 2 tidak memuat lafaz Arab, hanya parafrase berbahasa Indonesia.",
+      "Perilaku negatif (merengek) ada penyelesaiannya. Ibu tegas tapi lembut: menangis tidak membuat Ibu membelikannya. Mamas lalu berubah sikap ('nanti saja, Bu') dan bersyukur. Pesan moralnya jelas.",
+      "Panjang 49 kata, sesuai format Shorts. Tanpa salam dan tanpa adegan pertanyaan juga wajar untuk Shorts.",
+      "Saran kecil (tidak wajib): dalil kedua mencantumkan ayat lengkap QS. Al-Fatihah: 2, padahal yang dibaca hanya kalimat dzikir 'Alhamdulillāh'. Ada dua pilihan. Pertama, ubah tipe dalil menjadi dzikir dengan teks 'الْحَمْدُ لِلّٰهِ' saja, lalu sebut QS. Al-Fatihah: 2 sebagai rujukan lafaznya. Kedua, biarkan Mamas membaca ayat lengkap 'Al-ḥamdu lillāhi rabbil 'ālamīn' (speaker mamas sudah sesuai). Pilihan ini supaya bacaan di layar sama dengan dalil yang ditampilkan.",
+      "Saran audio: tangisan 'Huaaa!' di scene 1 dibuat pelan dan singkat, jangan menjerit keras. Ini supaya tidak overstimulating bagi anak.",
+      "Saran visual: di scene 4, sebaiknya mobil cukup meluncur pelan di lantai, tidak sampai ke bawah sofa. Dengan begitu penutup tidak terasa 'mainannya hilang' dan tetap hangat penuh syukur."
+    ],
+    "humanCheck": [
+      "Dalil 1 (hadits): lafaz 'لَيْسَ الْغِنَى عَنْ كَثْرَةِ الْعَرَضِ، وَلَكِنَّ الْغِنَى غِنَى النَّفْسِ'. Sumbernya HR. al-Bukhari no. 6446 dan Muslim no. 1051 dari Abu Hurairah radhiyallahu 'anhu. Cocokkan nomor hadits dengan edisi yang dipakai, karena penomoran Muslim bisa berbeda antar-edisi. Cek juga terjemah 'kaya itu adalah kayanya hati (merasa cukup)'.",
+      "Dalil 2 (ayat): 'الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ', yaitu QS. Al-Fatihah: 2, dengan terjemah 'Segala puji bagi Allah, Tuhan seluruh alam'. Putuskan apakah dalil ini tetap ditampilkan sebagai ayat lengkap, padahal di scene 4 Mamas hanya mengucap 'Alhamdulillāh'.",
+      "Cek transliterasi latin hadits ('Laisal ghinā 'an katsratil 'araḍ, wa lākinnal ghinā ghinan nafs') sesuai standar transliterasi channel.",
+      "Pastikan rak mainan di toko benar-benar polos tanpa logo atau merek, dan tidak menyerupai produk atau karakter tertentu.",
+      "Dengarkan hasil suara tangisan di scene 1, pastikan tidak keras dan tidak mengagetkan."
+    ]
+  }
 }
