@@ -124,10 +124,32 @@ export const SCENE_PROPS = [
  * down; after a strong flap the blanket floats softly up, then slowly falls; e.g. beside the bed).
  * Mamas only: shaking-pillow (holds a pillow by its top corners with both hands, lifts it slowly and gives it one
  * soft flap over the bed, a few fluffs floating off, then holds it still).
+ * Mochi only: jumping-over-puddle (trots up to a small puddle on the ground, hops lightly over it, lands softly on
+ * the far side, then looks back at the puddle while its tail wags gently; the puddle is drawn with it).
  * Mochi only: grooming-tail (sits, pulls its orange tail round to the front with a front paw and slowly licks it,
  * nonchalant, now and then glancing at Mamas as if nothing happened; e.g. pretending to be busy after a fright).
+ * Mamas only: pointing-at-bee (leans forward a little, curious, and points at a small bee resting on a flower in front
+ * of him; the bee takes off and slowly circles the flower while his finger follows it; the flower and bee are drawn with him).
  * Mamas only: pointing-at-sky (looks up happily, raises one hand high and points at the sky towards the crescent
  * moon, bobbing softly on tiptoe).
+ * Friend only: swinging (sits on a swing seat holding both ropes and swings slowly back and forth, the legs
+ * stretched out on the way forward and tucked under the seat on the way back; the swing is drawn with him).
+ * Mamas only: stomping-arms-crossed (sulks with his back to a football goal: shoulders drooping, both arms folded
+ * across the chest, he gently stamps one foot twice in annoyance, without shouting).
+ * Mamas only: shaking-hands (holds out his hand to the friend, who takes it; both lean in a little, cheerfully,
+ * and the clasped hands bob gently up and down twice).
+ * Mamas only: pushing-swing (stands behind a swing Ali sits on, at his right, and each time it swings back gently
+ * pushes Ali's back with both palms, nodding once per push as if counting; Ali and the swing are drawn with him).
+ * Mamas only: drawing-with-crayon (sits cross-legged on the grass with a sheet of paper in front of him, slowly
+ * scribbling with a crayon, now and then lifting his head to look at what he is drawing, then drawing on).
+ * Mamas only: gripping-swing-rope (stands beside a swing, holding its rope tightly with both hands and leaning in
+ * towards it, stubborn, giving it slow soft tugs; the swing is drawn with him).
+ * Mother only: holding-shoulders (kneels at Mamas's height, Mamas close at her right, and gently rests both hands
+ * on his shoulders while speaking softly to him).
+ * Mochi only: pushing-toy-car (pats a little blue toy car with a front paw until it rolls slowly under a sofa, then
+ * creeps closer and peeks under the sofa, curious; the sofa and car are drawn with it).
+ * Mochi only: sitting-on-swing (hops lightly onto the seat of a wooden swing and sits there relaxed, its tail
+ * dangling and wagging, while the swing sways slowly; the swing is drawn with it).
  * Mamas only: tugging-swing-rope (Mamas and Ali, drawn with him, each grip one rope of a swing from opposite sides
  * and pull it hard towards themselves, leaning back and pouting; the seat hangs tilted and still in the middle).
  */
@@ -169,8 +191,19 @@ export const ACTIONS = [
   'performing-salah',
   'shaking-blanket',
   'shaking-pillow',
+  'jumping-over-puddle',
   'grooming-tail',
   'pointing-at-sky',
+  'swinging',
+  'pointing-at-bee',
+  'drawing-with-crayon',
+  'gripping-swing-rope',
+  'holding-shoulders',
+  'pushing-swing',
+  'pushing-toy-car',
+  'shaking-hands',
+  'sitting-on-swing',
+  'stomping-arms-crossed',
   'tugging-swing-rope',
 ] as const;
 
