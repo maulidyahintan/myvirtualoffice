@@ -132,6 +132,8 @@ export const SCENE_PROPS = [
  * of him; the bee takes off and slowly circles the flower while his finger follows it; the flower and bee are drawn with him).
  * Mamas only: pointing-at-sky (looks up happily, raises one hand high and points at the sky towards the crescent
  * moon, bobbing softly on tiptoe).
+ * Mamas only: drawing-with-crayon (sits cross-legged on the grass with a sheet of paper in front of him, slowly
+ * scribbling with a crayon, now and then lifting his head to look at what he is drawing, then drawing on).
  */
 export const ACTIONS = [
   'holding',
@@ -175,6 +177,7 @@ export const ACTIONS = [
   'grooming-tail',
   'pointing-at-sky',
   'pointing-at-bee',
+  'drawing-with-crayon',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;

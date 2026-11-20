@@ -50,6 +50,8 @@ import { kickArms, kickGazeY, kickHeadTilt, kickLegAngle } from './kickingBall';
 import { KickedBall } from './KickedBall';
 import { pointingArms, skyLook } from './pointingAtSky';
 import { PointingFinger } from './PointingFinger';
+import { crayonArms, crayonHead } from './drawingWithCrayon';
+import { Crayon, CrayonDrawing, GrassPatch } from './CrayonDrawing';
 
 // Mamas: anak laki-laki ±4 tahun. Peci rajut biru, baju koko putih
 // berkerah abu-abu, kancing kayu, panel bawah abu-abu bermotif, saku di dada.
@@ -308,6 +310,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return pillowArms(r.actionFrames ?? f);
     case 'stacking-blocks':
       return stackingArms(r.actionFrames ?? TOWER_BUILT, f);
+    case 'drawing-with-crayon':
+      return crayonArms(r.actionFrames ?? f, f);
     case 'doing-wudhu': {
       const { kiri, kanan } = wudhuMotion(r.actionFrames ?? f);
       return { kiri, kanan };
@@ -402,13 +406,14 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   const underBlanket = r.action === 'hiding-under-blanket';
   // hiding under the blanket the child sits too, peeking out with the eyes level
   const stacking = r.action === 'stacking-blocks';
-  // stacking blocks the child sits cross-legged on a play carpet
-  const sitting = huggingKnees || underBlanket || stacking;
+  // stacking blocks the child sits cross-legged on a play carpet; drawing with a crayon, on the grass
+  const drawing = r.action === 'drawing-with-crayon' ? crayonHead(r.actionFrames ?? f) : null;
+  const sitting = huggingKnees || underBlanket || stacking || drawing !== null;
   const craving = r.action === 'craving';
   const blocksCollapsing = r.action === 'blocks-collapsing';
   // looking down: sad, reading, hugging the knees; a little down at the treat or the blocks
   const lookingDown = (isSadLike(expression) && !underBlanket) || r.action === 'reading-quran' || huggingKnees;
-  let gazeDown = lookingDown ? 1 : Number(craving || stacking) * 0.7;
+  let gazeDown = drawing?.gazeY ?? (lookingDown ? 1 : Number(craving || stacking) * 0.7);
   // curious about the bee: leaning towards the flower, the head tilted and the eyes on the bee
   const pointingBee = r.action === 'pointing-at-bee';
   const beeElapsed = r.actionFrames ?? BEE_CIRCLING;
@@ -418,7 +423,10 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     miring += curious.tiltDeg;
     turun += curious.duckPx;
   }
-  const gazeX = craving || blocksCollapsing || stacking || pointingBee || r.action === 'kicking-ball' ? 1 : r.lihatX;
+  const lookingAside = craving || blocksCollapsing || stacking || pointingBee || r.action === 'kicking-ball';
+  const gazeX = drawing?.gazeX ?? (lookingAside ? 1 : r.lihatX);
+  // bowed over the paper while drawing, the head lifted while looking at what he draws
+  if (drawing) turun += drawing.dropPx;
   let bodyTransform = sitting ? 'translate(0 64)' : undefined;
   if (pointingBee) bodyTransform = leanTransform(leanAngle(beeElapsed, f));
   const licked = r.carriedCat === 'licking';
@@ -532,6 +540,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
 
       {r.action === 'wearing-backpack' ? <BackpackBag /> : null}
       {stacking ? <PlayRug /> : null}
+      {drawing ? <GrassPatch /> : null}
 
       {/* kaki & sandal */}
       {wudhu ? <BareLegs k={k} id={id} footLiftPx={wudhu.footLiftPx} /> : null}
@@ -618,6 +627,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
 
       {scratching ? <PuzzledQuestionMark f={f} /> : null}
       {stacking ? <BlockPlay k={k} elapsed={r.actionFrames ?? TOWER_BUILT} /> : null}
+      {drawing ? <CrayonDrawing k={k} elapsed={r.actionFrames ?? f} /> : null}
       {r.carriedCat ? <CarriedMochi f={f} licking={licked} /> : null}
       {wudhu ? <WudhuTap f={f} /> : null}
       {kickFrames === null ? null : <KickedBall elapsed={kickFrames} />}
@@ -667,5 +677,6 @@ export function heldItemArt(r: RigProps): React.ReactNode {
   if (r.action === 'holding' || r.action === 'eating') return <ItemArt id={r.heldItem ?? 'apple'} skala={1.35} />;
   if (r.action === 'playing' && r.heldItem && r.heldItem !== 'ball') return <ItemArt id={r.heldItem} skala={1.35} />;
   if (r.action === 'stacking-blocks') return heldBlock(r.actionFrames ?? TOWER_BUILT);
+  if (r.action === 'drawing-with-crayon') return <Crayon />;
   return null;
 }

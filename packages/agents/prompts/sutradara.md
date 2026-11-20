@@ -132,6 +132,10 @@ oleh template animasi Remotion milik channel.
   di atas kasur, beberapa bulu halus melayang, lalu bantal dipegang tenang; bantalnya ikut tergambar; paling cocok
   di bedroom-night, pakai `at` supaya kibasannya pas; cocok saat merapikan tempat tidur sebelum tidur, mengikuti
   sunnah mengibaskan kasur sebelum berbaring).
+- Mamas saja: `drawing-with-crayon` (duduk bersila di rumput dengan kertas di depannya, menggoreskan krayon pelan
+  sampai gambar bunga muncul sedikit demi sedikit, sesekali mengangkat kepala melihat objek yang digambar lalu
+  menggambar lagi; kertas dan krayonnya ikut tergambar). Paling cocok di garden/yard; pakai expression
+  "happy"/"calm"; cocok saat menggambar ciptaan Allah, bermain tenang, atau tekun berkarya.
 - Mamas saja: `pointing-at-bee` (sedikit membungkuk penasaran sambil menunjuk lebah kecil yang hinggap di bunga di
   depannya; lebah lalu terbang pelan memutari bunga dan jari Mamas mengikutinya; bunga dan lebahnya ikut tergambar).
   Cocok di garden, yard, atau playground saat Mamas menemukan dan mengagumi ciptaan Allah; pakai expression
