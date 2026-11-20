@@ -69,6 +69,8 @@ oleh template animasi Remotion milik channel.
     Ibu menenangkan Mamas)
   - Mother: `drying-face-with-towel` (Ibu berlutut setinggi Mamas dan menepuk-nepuk lembut wajahnya dengan handuk
     kecil sampai kering; sertakan Mamas di adegan; cocok setelah berwudu, cuci muka, kehujanan, atau habis menangis)
+  - Mother: `holding-shoulders` (Ibu berjongkok setinggi Mamas dan memegang kedua bahunya dengan lembut sambil
+    berbicara pelan; sertakan Mamas di adegan; cocok saat Ibu menasihati, menenangkan, atau menyemangati Mamas)
   - Mamas/Mother/friend: `opening-door` (membuka pintu masuk rumah; HANYA di house-front — pintunya
     terbuka dan cahaya dari dalam rumah terlihat; cocok saat pulang sambil mengucap salam, atau Ibu
     membukakan pintu untuk anak/tamu)
@@ -89,6 +91,9 @@ oleh template animasi Remotion milik channel.
     `hiding-behind-pillow` (menyelinap pelan sambil merunduk ke balik bantal besar di kasur, hanya ekornya yang
     menyembul dan bergoyang pelan; bantalnya ikut tergambar, cocok di bedroom-night / bedroom-storm saat Mochi
     kaget atau takut, misal oleh petir; pakai expression "surprised"),
+    `jumping-over-puddle` (berlari kecil lalu melompat ringan melewati genangan air kecil, mendarat lembut di
+    seberangnya, lalu menoleh ke belakang melihat genangan sambil ekornya bergoyang; genangannya ikut tergambar,
+    cocok di yard, garden, atau house-front sesudah hujan; sekali jalan, pakai `at` supaya lompatannya pas),
     `grooming-tail` (duduk, menarik ekor oranyenya ke depan dengan kaki depan lalu menjilatinya pelan-pelan
     dengan cuek, sesekali melirik Mamas seolah tidak terjadi apa-apa; cocok untuk Mochi yang pura-pura sibuk
     setelah kaget atau ketahuan; pakai expression "calm"),
@@ -132,9 +137,24 @@ oleh template animasi Remotion milik channel.
   di atas kasur, beberapa bulu halus melayang, lalu bantal dipegang tenang; bantalnya ikut tergambar; paling cocok
   di bedroom-night, pakai `at` supaya kibasannya pas; cocok saat merapikan tempat tidur sebelum tidur, mengikuti
   sunnah mengibaskan kasur sebelum berbaring).
+- Mamas saja: `drawing-with-crayon` (duduk bersila di rumput dengan kertas di depannya, menggoreskan krayon pelan
+  sampai gambar bunga muncul sedikit demi sedikit, sesekali mengangkat kepala melihat objek yang digambar lalu
+  menggambar lagi; kertas dan krayonnya ikut tergambar). Paling cocok di garden/yard; pakai expression
+  "happy"/"calm"; cocok saat menggambar ciptaan Allah, bermain tenang, atau tekun berkarya.
+- Mamas saja: `pointing-at-bee` (sedikit membungkuk penasaran sambil menunjuk lebah kecil yang hinggap di bunga di
+  depannya; lebah lalu terbang pelan memutari bunga dan jari Mamas mengikutinya; bunga dan lebahnya ikut tergambar).
+  Cocok di garden, yard, atau playground saat Mamas menemukan dan mengagumi ciptaan Allah; pakai expression
+  "surprised"/"happy".
 - Mamas saja: `pointing-at-sky` (mendongak dengan senang, satu tangan terangkat tinggi dan jarinya menunjuk ke langit
   arah bulan sabit, badan sedikit berjinjit naik-turun pelan; pakai `at` supaya tangannya terangkat pas). Cocok di
   night-sky, yard-evening, atau house-front saat melihat hilal/bulan sabit, bintang, atau mengagumi ciptaan Allah.
+- Mamas saja: `pushing-swing` (berdiri di belakang ayunan yang dinaiki Ali di sebelah kanannya; tiap ayunan kembali,
+  kedua telapak tangannya mendorong punggung Ali pelan-pelan sambil mengangguk seperti berhitung; ayunan dan Ali ikut
+  tergambar, jadi jangan tambahkan `friend` di adegan itu). Cocok di playground, yard, atau garden saat bermain
+  bergantian, berbagi mainan, atau menolong teman.
+- Mamas saja: `gripping-swing-rope` (berdiri di samping ayunan, memegang tali ayunan erat-erat dengan kedua tangan,
+  badan condong ke arah tali dengan sikap ngotot sambil menariknya pelan; ayunannya ikut tergambar; pakai `at` supaya
+  tangannya meraih tali pas). Cocok di playground saat Mamas tidak mau bergantian main ayunan atau belum mau pulang.
 - **Aksi belum ada?** Kalau narasi menceritakan gerakan yang tidak ada di daftar aksi (misal Mamas merobek
   kertas, melempar bola ke atas, mengayuh sepeda), JANGAN diam-diam memakai aksi yang tidak cocok. Isi
   `requestedAction` di adegan itu: `name` = id kebab-case bahasa Inggris (misal "tearing-paper"), `character`,
