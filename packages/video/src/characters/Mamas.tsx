@@ -45,6 +45,10 @@ import { kickArms, kickGazeY, kickHeadTilt, kickLegAngle } from './kickingBall';
 import { KickedBall } from './KickedBall';
 import { pointingArms, skyLook } from './pointingAtSky';
 import { PointingFinger } from './PointingFinger';
+import { handshakeArms } from './shakingHands';
+
+/** Without a known start the hands are already clasped after the shake. */
+const HANDS_CLASPED = Number.POSITIVE_INFINITY;
 
 // Mamas: anak laki-laki ±4 tahun. Peci rajut biru, baju koko putih
 // berkerah abu-abu, kancing kayu, panel bawah abu-abu bermotif, saku di dada.
@@ -311,6 +315,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return kickArms(r.actionFrames ?? 0, f);
     case 'pointing-at-sky':
       return pointingArms(r.actionFrames ?? f, f);
+    case 'shaking-hands':
+      return handshakeArms(r.actionFrames ?? HANDS_CLASPED, r.handshakeSide ?? 1);
     case 'shaking-blanket':
       return shakingBlanketArms(r.actionFrames ?? f, CHILD_BLANKET_RIG);
     case 'hugging-knees':
@@ -402,7 +408,9 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   // looking down: sad, reading, hugging the knees; a little down at the treat or the blocks
   const lookingDown = (isSadLike(expression) && !underBlanket) || r.action === 'reading-quran' || huggingKnees;
   const gazeDown = lookingDown ? 1 : Number(craving || stacking) * 0.7;
-  const gazeX = craving || blocksCollapsing || stacking || r.action === 'kicking-ball' ? 1 : r.lihatX;
+  let gazeX = craving || blocksCollapsing || stacking || r.action === 'kicking-ball' ? 1 : r.lihatX;
+  // shaking hands, the child looks at the friend whose hand it holds
+  if (r.action === 'shaking-hands') gazeX = r.handshakeSide ?? 1;
   const bodyTransform = sitting ? 'translate(0 64)' : undefined;
   const licked = r.carriedCat === 'licking';
   // sitting with the head resting low over the knees; leaning away, giggling, while Mochi licks the cheek

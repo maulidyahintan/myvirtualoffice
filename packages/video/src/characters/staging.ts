@@ -17,6 +17,9 @@ export interface Staging {
   hugged?: Character;
   /** Child whose face Mother dries with a towel, standing at her right. */
   dried?: Character;
+  /** Child holding out a hand to shake, and the other child who takes it. */
+  handshakeGiver?: Character;
+  handshakePartner?: Character;
 }
 
 export function stageInteractions(scene: Pick<Scene, 'characters' | 'actions'>, options: { hasBed: boolean }): Staging {
@@ -37,6 +40,9 @@ export function stageInteractions(scene: Pick<Scene, 'characters' | 'actions'>, 
   // drying a face: Mamas when he is free (not on the bed, not carrying Mochi), else the other child
   const free = children.filter((id) => id !== sitterOnBed && id !== carrier);
   const dried = actionOf('mother') === 'drying-face-with-towel' ? free.find((id) => id === 'mamas') ?? free[0] : undefined;
+  // shaking hands: the other free child, not busy with an action of its own, takes the offered hand
+  const handshakeGiver = free.find((id) => actionOf(id) === 'shaking-hands');
+  const handshakePartner = handshakeGiver ? free.find((id) => id !== handshakeGiver && id !== dried && actionOf(id) === undefined) : undefined;
 
   return {
     sitterOnBed,
@@ -45,6 +51,8 @@ export function stageInteractions(scene: Pick<Scene, 'characters' | 'actions'>, 
     carriedCat: carrier ? (mochiAction === 'licking' ? 'licking' : 'calm') : undefined,
     approachTarget,
     hugged,
+    handshakeGiver,
+    handshakePartner,
   };
 }
 
