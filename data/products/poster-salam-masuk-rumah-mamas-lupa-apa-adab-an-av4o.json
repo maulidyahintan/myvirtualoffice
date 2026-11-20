@@ -1,0 +1,64 @@
+{
+  "id": "poster-salam-masuk-rumah-mamas-lupa-apa-adab-an-av4o",
+  "type": "poster",
+  "title": "Poster Adab Masuk Rumah: Bismillah dan Salam",
+  "episodeId": "salam-masuk-rumah-mamas-lupa-apa-adab-an-fa84",
+  "status": "needs_review",
+  "created": "2026-11-20T13:20:06.168Z",
+  "updated": "2026-11-20T13:21:10.693Z",
+  "note": "Siap ditinjau: periksa isi dan dalilnya, lalu setujui.",
+  "content": {
+    "kind": "poster",
+    "heading": "Adab Masuk Rumah",
+    "arabic": "بِسْمِ اللَّهِ، السَّلَامُ عَلَيْكُمْ",
+    "latin": "Bismillāh. Assalāmu'alaikum.",
+    "meaning": "Dengan nama Allah. Semoga keselamatan untuk kalian.",
+    "source": "Perintah salam saat masuk rumah: QS. An-Nur: 61. Menyebut nama Allah saat masuk rumah: HR. Muslim no. 2018.",
+    "points": [
+      "Ucapkan Bismillah saat masuk rumah.",
+      "Beri salam kepada keluarga di rumah.",
+      "Masuk dengan tenang dan sopan.",
+      "Sebut nama Allah juga sebelum makan."
+    ],
+    "background": "house-front"
+  },
+  "listings": {
+    "lynk": {
+      "title": "Poster Adab Masuk Rumah Anak Muslim: Bismillah & Salam PDF A4",
+      "description": "Poster adab masuk rumah untuk anak muslim. Isi paket: 1 halaman poster PDF ukuran A4 yang siap dicetak. Ada bacaan \"Bismillāh. Assalāmu'alaikum.\" dalam teks Arab berharakat, latin yang mudah dibaca anak, dan artinya dalam bahasa Indonesia. Sumbernya ditulis jelas: QS. An-Nur: 61 dan HR. Muslim no. 2018. Ada juga 4 poin adab praktis yang singkat. Cocok untuk anak usia 4–8 tahun. Membantu anak terbiasa menyebut nama Allah dan memberi salam setiap kali masuk rumah. Poster ini menemani episode \"Salam Masuk Rumah: Mamas Lupa Apa?\" di Tasnie Channel. Cara pakai: unduh file PDF, cetak di kertas A4, lalu tempel di dekat pintu rumah atau di kamar anak. Untuk pemakaian pribadi, tidak untuk dijual ulang.",
+      "priceIdr": 10000,
+      "tags": [
+        "poster anak muslim",
+        "adab masuk rumah",
+        "doa masuk rumah",
+        "salam",
+        "bismillah",
+        "printable islami",
+        "PDF A4",
+        "edukasi anak"
+      ]
+    },
+    "shopee": {
+      "title": "Poster Doa Adab Masuk Rumah Anak Muslim Bismillah Salam PDF Siap Cetak A4 Produk Digital",
+      "description": "PRODUK DIGITAL. File PDF dikirim lewat chat atau tautan setelah pembayaran. Tidak ada barang fisik yang dikirim.\n\nIsi paket: 1 halaman poster PDF ukuran A4 yang siap dicetak.\n- Bacaan \"Bismillāh. Assalāmu'alaikum.\" dalam teks Arab berharakat\n- Latin yang mudah dibaca anak dan arti dalam bahasa Indonesia\n- Sumber dalil yang jelas: QS. An-Nur: 61 dan HR. Muslim no. 2018\n- 4 poin adab masuk rumah yang singkat dan praktis\n\nUsia: cocok untuk anak 4–8 tahun.\nManfaat: anak terbiasa menyebut nama Allah dan memberi salam kepada keluarga setiap kali masuk rumah. Poster ini menemani episode \"Salam Masuk Rumah: Mamas Lupa Apa?\" di Tasnie Channel.\n\nCara pakai: unduh file PDF, cetak di kertas A4, lalu tempel di dekat pintu atau di kamar anak.\n\nUntuk pemakaian pribadi, tidak untuk dijual ulang.",
+      "priceIdr": 10000,
+      "tags": [
+        "poster islami anak",
+        "adab masuk rumah",
+        "doa masuk rumah",
+        "salam anak muslim",
+        "printable anak",
+        "produk digital",
+        "PDF A4",
+        "poster doa"
+      ]
+    }
+  },
+  "files": {
+    "pdf": "poster-salam-masuk-rumah-mamas-lupa-apa-adab-an-av4o.pdf",
+    "cover": "sampul.jpg",
+    "previews": [
+      "pratinjau-1.jpg"
+    ]
+  }
+}
