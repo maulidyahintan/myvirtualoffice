@@ -19,6 +19,11 @@ import { Mochi } from './Mochi';
 import { lipLick, sparkleTwinkle } from './craving';
 import { childScratchArms, questionMarkBob, scratchHeadTilt, SCRATCH_HEAD_DUCK_PX, SCRATCH_SHOULDER_LIFT_PX } from './scratchingHead';
 import { BlockTower } from './BlockTower';
+import { BeeFlower, PointingFinger as BeePointingFinger } from './BeeFlower';
+import { curiousHead, leanAngle, leanTransform, pointingArms as beePointingArms } from './pointingAtBee';
+
+/** Without a known start the child is already leaning in and the bee already circles the flower. */
+const BEE_CIRCLING = Number.POSITIVE_INFINITY;
 import { Face } from './Face';
 import { SleepingInBed } from './SleepingInBed';
 import { childSleepArms } from './sleepMotion';
@@ -46,7 +51,18 @@ import { KickedBall } from './KickedBall';
 import { pointingArms, skyLook } from './pointingAtSky';
 import { PointingFinger } from './PointingFinger';
 import { shinAngle, swingTransform, swingingArms } from './swinging';
-import { SwingLegs, SwingRopes, SwingSeat } from './Swing';
+import { SwingLegs, SwingRopes, SwingSeat } from './ChildSwing';
+import { SULK_LOOK, foldedArms, stampLiftPx, stampPuff } from './stompingArmsCrossed';
+import { StampPuff, SulkingGoal } from './SulkingGoal';
+import { countingNodPx, pushLeanTransform, pushingArms } from './pushingSwing';
+import { LEAN_PIVOT, ropeGripArms, ropeLean, ropeLook } from './swingRopeGrip';
+import { SwingRope } from './SwingRope';
+import { crayonArms, crayonHead } from './drawingWithCrayon';
+import { Crayon, CrayonDrawing, GrassPatch } from './CrayonDrawing';
+import { handshakeArms } from './shakingHands';
+
+/** Without a known start the hands are already clasped after the shake. */
+const HANDS_CLASPED = Number.POSITIVE_INFINITY;
 
 // Mamas: anak laki-laki ±4 tahun. Peci rajut biru, baju koko putih
 // berkerah abu-abu, kancing kayu, panel bawah abu-abu bermotif, saku di dada.
@@ -305,18 +321,30 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return pillowArms(r.actionFrames ?? f);
     case 'stacking-blocks':
       return stackingArms(r.actionFrames ?? TOWER_BUILT, f);
+    case 'drawing-with-crayon':
+      return crayonArms(r.actionFrames ?? f, f);
     case 'doing-wudhu': {
       const { kiri, kanan } = wudhuMotion(r.actionFrames ?? f);
       return { kiri, kanan };
     }
     case 'kicking-ball':
       return kickArms(r.actionFrames ?? 0, f);
+    case 'pointing-at-bee':
+      return beePointingArms(r.actionFrames ?? BEE_CIRCLING, f);
     case 'pointing-at-sky':
       return pointingArms(r.actionFrames ?? f, f);
     case 'swinging':
       return swingingArms();
+    case 'shaking-hands':
+      return handshakeArms(r.actionFrames ?? HANDS_CLASPED, r.handshakeSide ?? 1);
+    case 'gripping-swing-rope':
+      return ropeGripArms(r.actionFrames ?? f, f);
     case 'shaking-blanket':
       return shakingBlanketArms(r.actionFrames ?? f, CHILD_BLANKET_RIG);
+    case 'stomping-arms-crossed':
+      return foldedArms(r.actionFrames ?? f, f);
+    case 'pushing-swing':
+      return pushingArms(r.actionFrames ?? f);
     case 'hugging-knees':
     case 'hiding-under-blanket': {
       // both forearms wrapped around the knees in front of the chest
@@ -399,15 +427,43 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   const underBlanket = r.action === 'hiding-under-blanket';
   // hiding under the blanket the child sits too, peeking out with the eyes level
   const stacking = r.action === 'stacking-blocks';
-  // stacking blocks the child sits cross-legged on a play carpet
-  const sitting = huggingKnees || underBlanket || stacking;
+  // stacking blocks the child sits cross-legged on a play carpet; drawing with a crayon, on the grass
+  const drawing = r.action === 'drawing-with-crayon' ? crayonHead(r.actionFrames ?? f) : null;
+  const sitting = huggingKnees || underBlanket || stacking || drawing !== null;
   const craving = r.action === 'craving';
   const blocksCollapsing = r.action === 'blocks-collapsing';
   // looking down: sad, reading, hugging the knees; a little down at the treat or the blocks
   const lookingDown = (isSadLike(expression) && !underBlanket) || r.action === 'reading-quran' || huggingKnees;
-  const gazeDown = lookingDown ? 1 : Number(craving || stacking) * 0.7;
-  const gazeX = craving || blocksCollapsing || stacking || r.action === 'kicking-ball' ? 1 : r.lihatX;
-  const bodyTransform = sitting ? 'translate(0 64)' : undefined;
+  let gazeDown = drawing?.gazeY ?? (lookingDown ? 1 : Number(craving || stacking) * 0.7);
+  // curious about the bee: leaning towards the flower, the head tilted and the eyes on the bee
+  const pointingBee = r.action === 'pointing-at-bee';
+  const beeElapsed = r.actionFrames ?? BEE_CIRCLING;
+  const curious = pointingBee ? curiousHead(beeElapsed) : null;
+  if (curious) {
+    gazeDown = curious.gazeY;
+    miring += curious.tiltDeg;
+    turun += curious.duckPx;
+  }
+  // pushing the swing: watching Ali, leaning into each push and nodding once per push as if counting
+  const pushFrames = r.action === 'pushing-swing' ? (r.actionFrames ?? f) : null;
+  if (pushFrames !== null) turun += countingNodPx(pushFrames);
+  const lookingAside = craving || blocksCollapsing || stacking || pointingBee || pushFrames !== null || r.action === 'kicking-ball';
+  let gazeX = drawing?.gazeX ?? (lookingAside ? 1 : r.lihatX);
+  // shaking hands, the child looks at the friend whose hand it holds
+  if (r.action === 'shaking-hands') gazeX = r.handshakeSide ?? 1;
+  // bowed over the paper while drawing, the head lifted while looking at what he draws
+  if (drawing) turun += drawing.dropPx;
+  let bodyTransform = sitting ? 'translate(0 64)' : undefined;
+  if (pointingBee) bodyTransform = leanTransform(leanAngle(beeElapsed, f));
+  if (pushFrames !== null) bodyTransform = pushLeanTransform(pushFrames);
+  // gripping the swing rope the whole body leans in towards it from the feet; the rope itself hangs straight
+  const ropeFrames = r.action === 'gripping-swing-rope' ? (r.actionFrames ?? f) : null;
+  const ropeLeanDeg = ropeFrames === null ? 0 : ropeLean(ropeFrames, f);
+  const ropeGaze = ropeFrames === null ? null : ropeLook(ropeFrames);
+  if (ropeGaze) {
+    bodyTransform = `rotate(${ropeLeanDeg} ${LEAN_PIVOT.x} ${LEAN_PIVOT.y})`;
+    miring += ropeGaze.headTiltDeg;
+  }
   const licked = r.carriedCat === 'licking';
   // sitting with the head resting low over the knees; leaning away, giggling, while Mochi licks the cheek
   if (huggingKnees) turun += 8;
@@ -446,6 +502,16 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     miring += sky.headTiltDeg;
     turun -= sky.headLiftPx;
   }
+  // sulking: the shoulders droop, the head bows and turns a little away, one foot stamps twice
+  const sulk = r.action === 'stomping-arms-crossed' ? SULK_LOOK : null;
+  const sulkFrames = r.actionFrames ?? f;
+  if (sulk) {
+    miring += sulk.headTiltDeg;
+    turun += sulk.headDuckPx;
+  }
+  const stampPx = sulk ? stampLiftPx(sulkFrames) : 0;
+  const puff = sulk ? stampPuff(sulkFrames) : null;
+  const shoulderDrop = sulk?.shoulderDropPx ?? 0;
   const frontShoulderLift =(scratching ? SCRATCH_SHOULDER_LIFT_PX : 0) - (wudhu?.shoulderDropPx ?? 0) + (sky?.shoulderLiftPx ?? 0);
   // washing the face and mouth, the back hand comes in front of the head
   // shaking out a blanket or a pillow, both hands hold its edge in front of the body
@@ -470,7 +536,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   const tangan = (kanan: boolean) => (
     <Arm
       x={kanan ? 164 : 76}
-      y={kanan ? 216 - frontShoulderLift : 216}
+      y={(kanan ? 216 - frontShoulderLift : 216) + shoulderDrop}
       cermin={kanan}
       pose={kanan ? pose.kanan : pose.kiri}
       atas={50}
@@ -520,13 +586,20 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       </defs>
 
       {r.action === 'wearing-backpack' ? <BackpackBag /> : null}
+      {ropeGaze ? (
+        <g transform={`rotate(${-ropeLeanDeg} ${LEAN_PIVOT.x} ${LEAN_PIVOT.y})`}>
+          <SwingRope />
+        </g>
+      ) : null}
       {stacking ? <PlayRug /> : null}
       {swingFrames === null ? null : <SwingRopes />}
+      {sulk ? <SulkingGoal /> : null}
+      {drawing ? <GrassPatch /> : null}
 
       {/* kaki & sandal */}
       {wudhu ? <BareLegs k={k} id={id} footLiftPx={wudhu.footLiftPx} /> : null}
       {sitting || wudhu || swingFrames !== null ? null : [0, 1].map((i) => (
-        <g key={i} transform={`rotate(${(i ? -1 : 1) * langkah + i * kickLegDeg + legTilt} ${103 + i * 34} 316)`}>
+        <g key={i} transform={`translate(0 ${-i * stampPx}) rotate(${(i ? -1 : 1) * langkah + i * kickLegDeg + legTilt} ${103 + i * 34} 316)`}>
           <rect x={90 + i * 34} y={312} width={26} height={60} rx={11} fill={`url(#celana-${id})`} />
           {/* sepatu putih */}
           <path d={`M${80 + i * 40} 388 Q${78 + i * 40} 368 ${100 + i * 40} 366 Q${122 + i * 40} 368 ${122 + i * 40} 388 Z`} fill={k.sandal} />
@@ -534,6 +607,8 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
           <ellipse cx={95 + i * 40} cy={373} rx={8} ry={3} fill="#FFFFFF" />
         </g>
       ))}
+
+      {puff === null ? null : <StampPuff progress={puff} />}
 
       {/* lengan di belakang badan saat tangan menyilang */}
       {backArmBehindBody ? tangan(false) : null}
@@ -598,8 +673,8 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
             tutup={eyesShut}
             mulut={r.mulut}
             bicara={bicara}
-            lihatX={sky?.gazeX ?? gazeX}
-            lihatY={sky?.gazeY ?? (kickFrames === null ? gazeDown : kickGazeY(kickFrames))}
+            lihatX={ropeGaze?.gazeX ?? sky?.gazeX ?? sulk?.gazeX ?? gazeX}
+            lihatY={sky?.gazeY ?? sulk?.gazeY ?? (kickFrames === null ? gazeDown : kickGazeY(kickFrames))}
             starEyes={craving}
             lickLips={craving && !bicara ? lipLick(f) : 0}
             alisNaik={alisNaik}
@@ -610,6 +685,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
 
       {scratching ? <PuzzledQuestionMark f={f} /> : null}
       {stacking ? <BlockPlay k={k} elapsed={r.actionFrames ?? TOWER_BUILT} /> : null}
+      {drawing ? <CrayonDrawing k={k} elapsed={r.actionFrames ?? f} /> : null}
       {r.carriedCat ? <CarriedMochi f={f} licking={licked} /> : null}
       {wudhu ? <WudhuTap f={f} /> : null}
       {kickFrames === null ? null : <KickedBall elapsed={kickFrames} />}
@@ -617,6 +693,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {shakingPillow ? <ShakenPillow elapsed={r.actionFrames ?? f} /> : null}
       {backArmInFront ? tangan(false) : null}
       {tangan(true)}
+      {pointingBee ? <BeePointingFinger pose={pose.kanan} skin={k.kulit} outline={k.garis} /> : null}
 
       {/* mushaf terbuka di depan dada, dipegang kedua tangan */}
       {r.action === 'reading-quran' ? (
@@ -635,6 +712,14 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       ) : null}
     </g>
   );
+  if (pointingBee) {
+    return (
+      <g>
+        {body}
+        <BeeFlower f={f} elapsed={beeElapsed} />
+      </g>
+    );
+  }
   if (lyingOnSide) return <LyingOnRightSide f={f} elapsed={rolledFrames}>{body}</LyingOnRightSide>;
   if (swingFrames !== null) return <g transform={swingTransform(swingFrames)}>{body}</g>;
   if (!lyingInBed) return body;
@@ -651,5 +736,6 @@ export function heldItemArt(r: RigProps): React.ReactNode {
   if (r.action === 'holding' || r.action === 'eating') return <ItemArt id={r.heldItem ?? 'apple'} skala={1.35} />;
   if (r.action === 'playing' && r.heldItem && r.heldItem !== 'ball') return <ItemArt id={r.heldItem} skala={1.35} />;
   if (r.action === 'stacking-blocks') return heldBlock(r.actionFrames ?? TOWER_BUILT);
+  if (r.action === 'drawing-with-crayon') return <Crayon />;
   return null;
 }

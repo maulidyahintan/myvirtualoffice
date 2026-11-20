@@ -8,9 +8,11 @@ import { Mochi } from './Mochi';
 import { Friend } from './Friend';
 import { cravingHop } from './craving';
 import { tiptoeLift } from './pointingAtSky';
+import { handshakeLean } from './shakingHands';
 import { shoutMouth, startleJump, startleTremble } from './reactions';
 import { sobBounce } from './emotion';
 import { Sofa } from './Sofa';
+import { PushedSwing } from './PushedSwing';
 
 /** Cara karakter muncul di adegan. */
 export type Entrance = 'kiri' | 'kanan' | 'muncul' | 'ada';
@@ -42,6 +44,8 @@ interface Props {
   actionStart?: number;
   /** someone else is talking: a happy child listens keenly instead of hopping */
   listening?: boolean;
+  /** shaking hands: the side the other child stands on (-1 screen left, 1 screen right) */
+  handshakeSide?: -1 | 1;
 }
 
 const SEED: Record<KarakterId, number> = { mamas: 1, mother: 2, mochi: 3, friend: 4 };
@@ -64,6 +68,7 @@ export const CharacterFigure: React.FC<Props> = ({
   reach,
   actionStart = 0,
   listening = false,
+  handshakeSide = 1,
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -134,6 +139,8 @@ export const CharacterFigure: React.FC<Props> = ({
       }
     }
   }
+  // shaking hands: the whole body leans a little towards the friend, pivoting on the feet
+  const lean = action === 'shaking-hands' ? handshakeLean(frame - actionStart, handshakeSide) : 0;
   const sy = (1 + napas * 0.01 + tekanBicara + regang) * skalaMuncul;
   const sx = (1 - napas * 0.006 + tekanBicara * 0.5 - regang * 0.6) * skalaMuncul;
 
@@ -153,6 +160,7 @@ export const CharacterFigure: React.FC<Props> = ({
     reach,
     actionFrames: frame - actionStart,
     listening,
+    handshakeSide,
   };
 
   return (
@@ -167,7 +175,9 @@ export const CharacterFigure: React.FC<Props> = ({
       }}
     >
       <ellipse cx={120} cy={392} rx={(78 + napas * 2) * (1 - naik / 120)} ry={10} fill="rgba(0,0,0,0.15)" />
-      <g transform={`translate(${goyang} ${-naik}) translate(120 392) scale(${sx} ${sy}) translate(-120 -392)`}>
+      {/* behind the body and outside its sway, so Ali's swing hangs still behind the pushing child */}
+      {action === 'pushing-swing' && <PushedSwing elapsed={frame - actionStart} f={f} />}
+      <g transform={`translate(${goyang} ${-naik}) rotate(${lean} 120 392) translate(120 392) scale(${sx} ${sy}) translate(-120 -392)`}>
         {id === 'mamas' && <Mamas {...rig} />}
         {id === 'mother' && <Mother {...rig} />}
         {id === 'mochi' && <Mochi {...rig} />}
