@@ -2,13 +2,13 @@
 // channel's look: the logo, the faceless characters and a footer saying it is for personal use.
 import React from 'react';
 import { AbsoluteFill, Img } from 'remotion';
-import type { FlashcardsContent, PosterContent, WorksheetPage } from '@kantor/shared/productContent';
+import type { FlashcardsContent, PosterContent, ProductPageSpec, WorksheetPage } from '@kantor/shared/productContent';
 import type { CharacterLooks, FaceStyle } from '@kantor/shared/types';
 import { Logo } from '../brand/Logo';
 import { CharacterFigure } from '../characters/CharacterFigure';
 import { arabicFont, textFont, titleFont, warna } from '../theme';
 import { ColoringArt } from './ColoringArt';
-import { A4, FOOTER_PX, HEADER_PX, PAGE_MARGIN_PX, TRACES_PER_ROW, cardBoxes, contentBox, matchingOrder, tracingRows } from './pageLayout';
+import { A4, FOOTER_PX, HEADER_PX, PAGE_MARGIN_PX, TRACES_PER_ROW, cardBoxes, contentBox, coverTitleSize, matchingOrder, tracingRows } from './pageLayout';
 
 const INK = warna.teksGelap;
 const SOFT = '#7A7383';
@@ -16,13 +16,6 @@ const ACCENT = '#2F6F5E';
 const PAPER = '#FFFDF7';
 const TRACE = '#B9B4C2';
 
-/** What one printed page shows. */
-export type ProductPageSpec =
-  | { kind: 'worksheet'; page: WorksheetPage }
-  | { kind: 'poster'; poster: PosterContent }
-  | { kind: 'flashcards'; cards: FlashcardsContent['cards'] }
-  | { kind: 'story'; image?: string; text: string; pageNumber: number }
-  | { kind: 'title'; title: string; subtitle: string };
 
 export type ProductPageProps = {
   spec: ProductPageSpec;
@@ -296,13 +289,16 @@ export const ProductCover: React.FC<ProductCoverProps> = ({ title, typeLabel, pr
     <div style={{ position: 'absolute', right: 90, top: 100, background: ACCENT, color: '#FFFFFF', fontFamily: titleFont, fontSize: 64, fontWeight: 700, padding: '18px 44px', borderRadius: 60 }}>
       {typeLabel}
     </div>
-    <div style={{ position: 'absolute', left: 90, top: 300, width: 760, fontFamily: titleFont, fontWeight: 700, fontSize: 110, color: INK, lineHeight: 1.1 }}>{title}</div>
-    <div style={{ position: 'absolute', left: 90, top: 780, width: 720, fontFamily: textFont, fontSize: 50, color: INK }}>
-      {points.slice(0, 4).map((point, i) => (
-        <div key={i} style={{ marginBottom: 18 }}>
-          ✅ {point}
-        </div>
-      ))}
+    {/* title and selling points flow down together, so a long title never runs into them */}
+    <div style={{ position: 'absolute', left: 90, top: 290, width: 760, display: 'flex', flexDirection: 'column', gap: 36 }}>
+      <div style={{ fontFamily: titleFont, fontWeight: 700, fontSize: coverTitleSize(title), color: INK, lineHeight: 1.1 }}>{title}</div>
+      <div style={{ fontFamily: textFont, fontSize: 46, color: INK }}>
+        {points.slice(0, 3).map((point, i) => (
+          <div key={i} style={{ marginBottom: 14 }}>
+            ✅ {point}
+          </div>
+        ))}
+      </div>
     </div>
     {preview ? (
       <Img
@@ -310,9 +306,9 @@ export const ProductCover: React.FC<ProductCoverProps> = ({ title, typeLabel, pr
         style={{ position: 'absolute', right: 120, top: 330, width: 620, height: (620 * A4.height) / A4.width, borderRadius: 24, transform: 'rotate(4deg)', boxShadow: '0 30px 80px rgba(0,0,0,0.25)', border: '10px solid #FFFFFF' }}
       />
     ) : null}
-    <div style={{ position: 'absolute', left: 120, bottom: 0, display: 'flex', alignItems: 'flex-end' }}>
-      <CharacterFigure id="mother" expression="happy" bicara={false} tinggi={560} lihatX={1} diam />
-      <CharacterFigure id="mamas" expression="happy" bicara={false} tinggi={400} lambai diam />
+    <div style={{ position: 'absolute', left: 110, bottom: 0, display: 'flex', alignItems: 'flex-end' }}>
+      <CharacterFigure id="mother" expression="happy" bicara={false} tinggi={440} lihatX={1} diam />
+      <CharacterFigure id="mamas" expression="happy" bicara={false} tinggi={320} lambai diam />
     </div>
     <div style={{ position: 'absolute', right: 90, bottom: 70, fontFamily: textFont, fontSize: 46, color: INK, background: '#FFFFFFCC', padding: '14px 30px', borderRadius: 30 }}>
       PDF siap cetak · produk digital

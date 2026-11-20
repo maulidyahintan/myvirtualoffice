@@ -50,3 +50,11 @@ export interface BundleContent {
 }
 
 export type ProductContent = WorksheetContent | PosterContent | FlashcardsContent | StorybookContent | BundleContent;
+
+/** What one printed page of a product shows (drawn by the video package's ProductPage still). */
+export type ProductPageSpec =
+  | { kind: 'worksheet'; page: WorksheetPage }
+  | { kind: 'poster'; poster: PosterContent }
+  | { kind: 'flashcards'; cards: FlashcardsContent['cards'] }
+  | { kind: 'story'; image?: string; text: string; pageNumber: number }
+  | { kind: 'title'; title: string; subtitle: string };

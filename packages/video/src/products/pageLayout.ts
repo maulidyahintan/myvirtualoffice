@@ -87,3 +87,16 @@ export function matchingOrder(count: number, seed: number): number[] {
   if (count > 1 && order.every((value, index) => value === index)) return order.map((_, i) => (i + 1) % count);
   return order;
 }
+
+/** Cover title sizes (px) by title length, so a long title still leaves room for the selling points. */
+const COVER_TITLE_STEPS: readonly (readonly [maxChars: number, sizePx: number])[] = [
+  [24, 120],
+  [40, 100],
+  [60, 84],
+];
+const COVER_TITLE_LONGEST_PX = 72;
+
+/** Font size (px) of the cover title. */
+export function coverTitleSize(title: string): number {
+  return COVER_TITLE_STEPS.find(([maxChars]) => title.length <= maxChars)?.[1] ?? COVER_TITLE_LONGEST_PX;
+}

@@ -23,3 +23,4 @@ data/ilustrasi-ai.json
 
 # product files (PDF, covers, previews); the product JSON is kept
 data/products/*/
+data/produk-harian.json

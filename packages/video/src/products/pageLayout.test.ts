@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { A4, CARDS_PER_PAGE, MAX_TRACING_ROWS, PAGE_MARGIN_PX, cardBoxes, chunk, contentBox, matchingOrder, tracingRows } from './pageLayout';
+import { A4, CARDS_PER_PAGE, MAX_TRACING_ROWS, PAGE_MARGIN_PX, cardBoxes, chunk, contentBox, coverTitleSize, matchingOrder, tracingRows } from './pageLayout';
 
 const inside = (box: { x: number; y: number; width: number; height: number }) =>
   box.x >= PAGE_MARGIN_PX && box.y >= PAGE_MARGIN_PX && box.x + box.width <= A4.width - PAGE_MARGIN_PX + 0.5 && box.y + box.height <= A4.height - PAGE_MARGIN_PX + 0.5;
@@ -40,5 +40,14 @@ describe('matchingOrder', () => {
 
   it('never leaves every item across from its own match', () => {
     for (let seed = 1; seed < 50; seed++) expect(matchingOrder(4, seed).every((value, index) => value === index)).toBe(false);
+  });
+});
+
+describe('coverTitleSize', () => {
+  it('shrinks the title as it gets longer', () => {
+    const short = coverTitleSize('Doa Hujan');
+    const long = coverTitleSize('Poster Adab Masuk Rumah: Bismillah dan Salam untuk Anak Muslim');
+    expect(long).toBeLessThan(short);
+    expect(coverTitleSize('x'.repeat(200))).toBeGreaterThanOrEqual(60);
   });
 });
