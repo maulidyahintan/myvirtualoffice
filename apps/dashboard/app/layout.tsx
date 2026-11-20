@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 import { Fredoka, Plus_Jakarta_Sans } from 'next/font/google';
-import { listEpisodes, loadConfig, WAITING_STATUSES, listActionRequests, listNotifications } from '@kantor/shared';
+import { listEpisodes, loadConfig, WAITING_STATUSES, listActionRequests,
+  listProducts,
+  productsWaitingForOwner, listNotifications } from '@kantor/shared';
 import { NotificationBell } from '@/components/NotificationBell';
 import { FloatingChat } from '@/components/FloatingChat';
 import { TasnieLogo } from '@/components/TasnieLogo';
@@ -29,6 +31,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   const siapTayang = episodes.filter((e) => e.status === 'needs_video_approval' && !e.draftedAt).length;
   // actions the Director asked for, waiting for the owner to have them built or approved
   const aksiMenunggu = listActionRequests().filter((r) => r.status === 'requested' || r.status === 'ready').length;
+  // digital products to review, or ready to upload by hand
+  const produkMenunggu = productsWaitingForOwner(listProducts());
 
   const grup: MenuGroup[] = [
     { title: 'Beranda', item: [{ href: '/', ikon: '🏢', label: 'Kantor' }] },
@@ -47,6 +51,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       item: [
         { href: '/schedule', ikon: '📅', label: 'Jadwal Tayang', badge: siapTayang },
         { href: '/published', ikon: '🎬', label: 'Video Tayang' },
+        { href: '/products', ikon: '🛍️', label: 'Produk', badge: produkMenunggu },
       ],
     },
     {

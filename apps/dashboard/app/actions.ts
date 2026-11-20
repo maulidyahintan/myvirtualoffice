@@ -72,6 +72,12 @@ import {
   EDITABLE_PROMPTS,
   type Background,
   type CharacterLooks,
+  PRODUCT_TYPES,
+  MARKETPLACES,
+  DEFAULT_DAILY_PRODUCT,
+  getProduct,
+  updateProduct,
+  statusAfterListing,
 } from '@kantor/shared';
 import { runOfficeCommand, localToIso } from '@/lib/runner';
 
@@ -625,7 +631,7 @@ export async function saveDailyResearch(form: FormData) {
   cfg.dailyResearch = { active: aktif, time: jam, ideaCount: jumlahIde };
   saveConfig(cfg);
   // penjadwal ikut dipasang/dilepas, supaya cukup satu tombol
-  runOfficeCommand([aktif ? 'harian-pasang' : 'harian-lepas']);
+  runOfficeCommand([aktif || cfg.dailyProduct?.active !== false ? 'harian-pasang' : 'harian-lepas']);
   revalidatePath('/settings');
 }
 
@@ -1068,4 +1074,52 @@ export async function saveFaceStyle(form: FormData) {
   cfg.faceStyle = chosen as FaceStyle;
   saveConfig(cfg);
   revalidatePath('/settings');
+}
+
+// ---------------------------------------------------------------- products
+
+/** Make one product now (type and episode chosen automatically when left empty). */
+export async function makeProductNow(form: FormData) {
+  if (isBusy('produk')) return;
+  const type = PRODUCT_TYPES.find((t) => t === teks(form, 'jenis'));
+  const episode = teks(form, 'episode');
+  // an empty type lets the maker choose; the episode is optional
+  const args = ['produk', type ?? ''];
+  if (episode) args.push(episode);
+  markStarting('produk');
+  runOfficeCommand(args, 'produk');
+  revalidatePath('/products');
+}
+
+/** The owner checked the content and its sources: ready to upload by hand. */
+export async function approveProduct(form: FormData) {
+  updateProduct(teks(form, 'id'), { status: 'ready', note: 'Disetujui: unggah ke lynk.id dan Shopee, lalu tandai sudah diunggah.' });
+  revalidatePath('/products');
+}
+
+export async function rejectProduct(form: FormData) {
+  updateProduct(teks(form, 'id'), { status: 'rejected', note: 'Ditolak pemilik channel.' });
+  revalidatePath('/products');
+}
+
+/** Mark a product uploaded on one marketplace, with the link to its listing when given. */
+export async function markProductListed(form: FormData) {
+  const product = getProduct(teks(form, 'id'));
+  const market = MARKETPLACES.find((m) => m === teks(form, 'pasar'));
+  if (!product || !market) return;
+  const url = teks(form, 'url');
+  const listed = { ...product.listed, [market]: { at: new Date().toISOString(), ...(/^https?:\/\//.test(url) ? { url } : {}) } };
+  updateProduct(product.id, { listed, status: statusAfterListing(listed) });
+  revalidatePath('/products');
+}
+
+/** Daily product setting; the scheduler stays installed while daily research or daily products are on. */
+export async function saveDailyProduct(form: FormData) {
+  const cfg = loadConfig();
+  const active = form.get('aktif') === 'on';
+  const time = /^([01]\d|2[0-3]):[0-5]\d$/.test(teks(form, 'jam')) ? teks(form, 'jam') : DEFAULT_DAILY_PRODUCT.time;
+  cfg.dailyProduct = { active, time };
+  saveConfig(cfg);
+  runOfficeCommand([active || cfg.dailyResearch?.active ? 'harian-pasang' : 'harian-lepas']);
+  revalidatePath('/products');
 }

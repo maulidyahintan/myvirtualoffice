@@ -164,6 +164,25 @@ export function isDailyProductDue(settings: DailyProductSettings, localDate: str
 
 export const DEFAULT_DAILY_PRODUCT: DailyProductSettings = { active: true, time: '09:00' };
 
+/** How the products page groups products, in this order (rejected ones last, folded away). */
+export const PRODUCT_SECTIONS: readonly { title: string; statuses: readonly ProductStatus[] }[] = [
+  { title: 'Perlu ditinjau', statuses: ['needs_review'] },
+  { title: 'Siap diunggah', statuses: ['ready'] },
+  { title: 'Sedang dibuat', statuses: ['making', 'failed'] },
+  { title: 'Sudah dijual', statuses: ['listed'] },
+  { title: 'Ditolak', statuses: ['rejected'] },
+];
+
+/** Products waiting for the owner: to review, or ready to upload by hand. */
+export function productsWaitingForOwner(products: readonly Pick<Product, 'status'>[]): number {
+  return products.filter((p) => p.status === 'needs_review' || p.status === 'ready').length;
+}
+
+/** After the owner marks one marketplace uploaded: listed once every marketplace has it. */
+export function statusAfterListing(listed: Product['listed']): ProductStatus {
+  return MARKETPLACES.every((market) => listed?.[market]) ? 'listed' : 'ready';
+}
+
 // ---------------------------------------------------------------- store
 
 const productsDir = () => {

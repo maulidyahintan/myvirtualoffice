@@ -8,6 +8,10 @@ import {
   listingProblems,
   nextProductType,
   productId,
+  productsWaitingForOwner,
+  statusAfterListing,
+  PRODUCT_SECTIONS,
+  PRODUCT_STATUSES,
   type ProductListing,
 } from './products.ts';
 
@@ -105,5 +109,21 @@ describe('isDailyProductDue', () => {
     expect(isDailyProductDue(settings, '2026-11-20', '08:59', '2026-11-19')).toBe(false);
     expect(isDailyProductDue(settings, '2026-11-20', '10:00', '2026-11-20')).toBe(false);
     expect(isDailyProductDue({ ...settings, active: false }, '2026-11-20', '10:00', undefined)).toBe(false);
+  });
+});
+
+describe('products page', () => {
+  it('shows every status in exactly one section', () => {
+    const shown = PRODUCT_SECTIONS.flatMap((section) => section.statuses);
+    expect([...shown].sort()).toEqual([...PRODUCT_STATUSES].sort());
+  });
+
+  it('counts the products waiting for the owner', () => {
+    expect(productsWaitingForOwner([{ status: 'needs_review' }, { status: 'ready' }, { status: 'listed' }, { status: 'making' }])).toBe(2);
+  });
+
+  it('stays ready to upload until both marketplaces have it', () => {
+    expect(statusAfterListing({ lynk: { at: '2026-11-20' } })).toBe('ready');
+    expect(statusAfterListing({ lynk: { at: '2026-11-20' }, shopee: { at: '2026-11-20', url: 'https://shopee.co.id/x' } })).toBe('listed');
   });
 });
