@@ -1,8 +1,8 @@
 {
   "id": "kenapa-shalat-kita-lima-waktu-hadiah-dar-f9e5",
   "created": "2026-11-14T02:36:16.636Z",
-  "modified": "2026-11-19T09:48:45.731Z",
-  "status": "needs_video_approval",
+  "modified": "2026-11-19T10:11:45.116Z",
+  "status": "scheduled",
   "idea": {
     "title": "Kenapa Shalat Kita Lima Waktu? Hadiah dari Malam Isra Mi'raj",
     "series": "asbabun-nuzul",
@@ -324,9 +324,49 @@
       "time": "2026-11-19T09:48:45.731Z",
       "by": "video-creator",
       "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-19T10:10:34.430Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-11-21 16:00"
+    },
+    {
+      "time": "2026-11-19T10:10:35.457Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-11-19T10:10:58.356Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Asbabun Nuzul\""
+    },
+    {
+      "time": "2026-11-19T10:10:58.358Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-11-21T09:00:00.000Z"
+    },
+    {
+      "time": "2026-11-19T10:10:58.361Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-11-19T10:11:00.948Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-11-19T10:11:41.945Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-21T09:00:00.000Z: https://www.facebook.com/1383005048238430/videos/1105213852505494"
+    },
+    {
+      "time": "2026-11-19T10:11:45.116Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-21T09:00:00.000Z: https://www.facebook.com/1383005048238430/videos/29215373238112249"
     }
   ],
-  "statusNote": "Video siap ditonton & disetujui",
+  "statusNote": "Terjadwal tayang 2026-11-21T09:00:00.000Z",
   "script": {
     "title": "Kenapa Shalat Kita Lima Waktu? Hadiah dari Malam Isra Mi'raj",
     "summary": "Mamas menunda shalat Ashar karena asyik main bola, lalu shalat dengan terburu-buru. Setelah shalat, Ibu bercerita di dalam masjid. Kisahnya disampaikan narator: shalat diwajibkan pada malam Isra Mi'raj. Awalnya 50 waktu, lalu menjadi 5 waktu, tetapi pahalanya tetap seperti 50 (HR. Bukhari no. 349, Muslim no. 162). Mamas berniat menjaga shalat lima waktu. Ia membaca QS. Al-Isra: 1, lalu berdoa dengan QS. Ibrahim: 40. Nabi ﷺ, malaikat, dan Buraq tidak digambar. Visual kisahnya hanya langit malam, gurun, dan cahaya.",
@@ -1208,5 +1248,22 @@
       }
     ],
     "time": "2026-11-19T09:48:45.730Z"
+  },
+  "selectedSchedule": "2026-11-21T09:00:00.000Z",
+  "youtube": {
+    "videoId": "Ids-Thv-g0Y",
+    "url": "https://www.youtube.com/watch?v=Ids-Thv-g0Y",
+    "publishTime": "2026-11-21T09:00:00.000Z",
+    "playlist": {
+      "name": "Asbabun Nuzul",
+      "id": "PLD-usmJsNuYc"
+    }
+  },
+  "facebook": {
+    "videoId": "29215373238112249",
+    "url": "https://www.facebook.com/1383005048238430/videos/29215373238112249",
+    "kind": "video",
+    "publishTime": "2026-11-21T09:00:00.000Z",
+    "pageId": "1383005048238430"
   }
 }
