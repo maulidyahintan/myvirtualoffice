@@ -132,6 +132,8 @@ export const SCENE_PROPS = [
  * of him; the bee takes off and slowly circles the flower while his finger follows it; the flower and bee are drawn with him).
  * Mamas only: pointing-at-sky (looks up happily, raises one hand high and points at the sky towards the crescent
  * moon, bobbing softly on tiptoe).
+ * Friend only: swinging (sits on a swing seat holding both ropes and swings slowly back and forth, the legs
+ * stretched out on the way forward and tucked under the seat on the way back; the swing is drawn with him).
  * Mamas only: stomping-arms-crossed (sulks with his back to a football goal: shoulders drooping, both arms folded
  * across the chest, he gently stamps one foot twice in annoyance, without shouting).
  * Mamas only: shaking-hands (holds out his hand to the friend, who takes it; both lean in a little, cheerfully,
@@ -190,6 +192,7 @@ export const ACTIONS = [
   'jumping-over-puddle',
   'grooming-tail',
   'pointing-at-sky',
+  'swinging',
   'pointing-at-bee',
   'drawing-with-crayon',
   'gripping-swing-rope',
