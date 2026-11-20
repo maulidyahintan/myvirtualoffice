@@ -45,6 +45,7 @@ import { kickArms, kickGazeY, kickHeadTilt, kickLegAngle } from './kickingBall';
 import { KickedBall } from './KickedBall';
 import { pointingArms, skyLook } from './pointingAtSky';
 import { PointingFinger } from './PointingFinger';
+import { countingNodPx, pushLeanTransform, pushingArms } from './pushingSwing';
 
 // Mamas: anak laki-laki ±4 tahun. Peci rajut biru, baju koko putih
 // berkerah abu-abu, kancing kayu, panel bawah abu-abu bermotif, saku di dada.
@@ -313,6 +314,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return pointingArms(r.actionFrames ?? f, f);
     case 'shaking-blanket':
       return shakingBlanketArms(r.actionFrames ?? f, CHILD_BLANKET_RIG);
+    case 'pushing-swing':
+      return pushingArms(r.actionFrames ?? f);
     case 'hugging-knees':
     case 'hiding-under-blanket': {
       // both forearms wrapped around the knees in front of the chest
@@ -402,8 +405,12 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   // looking down: sad, reading, hugging the knees; a little down at the treat or the blocks
   const lookingDown = (isSadLike(expression) && !underBlanket) || r.action === 'reading-quran' || huggingKnees;
   const gazeDown = lookingDown ? 1 : Number(craving || stacking) * 0.7;
-  const gazeX = craving || blocksCollapsing || stacking || r.action === 'kicking-ball' ? 1 : r.lihatX;
-  const bodyTransform = sitting ? 'translate(0 64)' : undefined;
+  // pushing the swing: watching Ali, leaning into each push and nodding once per push as if counting
+  const pushFrames = r.action === 'pushing-swing' ? (r.actionFrames ?? f) : null;
+  if (pushFrames !== null) turun += countingNodPx(pushFrames);
+  const gazeX = craving || blocksCollapsing || stacking || r.action === 'kicking-ball' || pushFrames !== null ? 1 : r.lihatX;
+  const leanTransform = pushFrames === null ? undefined : pushLeanTransform(pushFrames);
+  const bodyTransform = sitting ? 'translate(0 64)' : leanTransform;
   const licked = r.carriedCat === 'licking';
   // sitting with the head resting low over the knees; leaning away, giggling, while Mochi licks the cheek
   if (huggingKnees) turun += 8;

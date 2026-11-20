@@ -132,6 +132,10 @@ oleh template animasi Remotion milik channel.
 - Mamas saja: `pointing-at-sky` (mendongak dengan senang, satu tangan terangkat tinggi dan jarinya menunjuk ke langit
   arah bulan sabit, badan sedikit berjinjit naik-turun pelan; pakai `at` supaya tangannya terangkat pas). Cocok di
   night-sky, yard-evening, atau house-front saat melihat hilal/bulan sabit, bintang, atau mengagumi ciptaan Allah.
+- Mamas saja: `pushing-swing` (berdiri di belakang ayunan yang dinaiki Ali di sebelah kanannya; tiap ayunan kembali,
+  kedua telapak tangannya mendorong punggung Ali pelan-pelan sambil mengangguk seperti berhitung; ayunan dan Ali ikut
+  tergambar, jadi jangan tambahkan `friend` di adegan itu). Cocok di playground, yard, atau garden saat bermain
+  bergantian, berbagi mainan, atau menolong teman.
 - **Aksi belum ada?** Kalau narasi menceritakan gerakan yang tidak ada di daftar aksi (misal Mamas merobek
   kertas, melempar bola ke atas, mengayuh sepeda), JANGAN diam-diam memakai aksi yang tidak cocok. Isi
   `requestedAction` di adegan itu: `name` = id kebab-case bahasa Inggris (misal "tearing-paper"), `character`,
