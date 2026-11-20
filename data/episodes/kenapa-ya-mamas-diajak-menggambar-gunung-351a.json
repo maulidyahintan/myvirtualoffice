@@ -1,0 +1,230 @@
+{
+  "id": "kenapa-ya-mamas-diajak-menggambar-gunung-351a",
+  "created": "2026-11-19T10:15:23.813Z",
+  "modified": "2026-11-19T10:24:57.795Z",
+  "status": "needs_script_approval",
+  "idea": {
+    "title": "Kenapa Ya Mamas Diajak Menggambar Gunung dan Pohon? Mengenal Allah Al-Mushawwir",
+    "series": "kenapa-ya",
+    "age": "7-10",
+    "moralMessage": "Hanya Allah Al-Mushawwir yang bisa membentuk makhluk dan memberinya ruh (QS Al-Hasyr 59:24). Kita tidak meniru ciptaan Allah. Kita juga tidak pernah menggambar Nabi, malaikat, atau Allah. Ibnu Abbas menasihati agar menggambar pohon dan benda yang tidak bernyawa (HR Bukhari 2225, Muslim 2110). Ciptaan Allah itu indah, jadi kita gambar alam-Nya sambil bersyukur. Kalau ada pertanyaan lain soal gambar, tanyakan kepada ustadz. Di akhir video, ajak anak bertasbih.",
+    "format": "standard",
+    "reason": "Short dewasa 'Gambar Itu HARAM!' ditonton ±11.700 kali per hari (total 3,35 juta). Untuk kata kunci versi anak, hampir tidak ada video (0–42 views/hari). Ini permintaan langsung pemilik channel, dan video panjang menambah jam tonton YPP. Alurnya dibuat begini: Mamas ingin menggambar, Ibu menjelaskan dengan lembut, lalu Mamas menggambar gunung, pohon, dan masjid di ruang tamu. Dalil fokus pada yang disepakati (Al-Hasyr 24; Bukhari 5951/Muslim 2108 dengan bahasa lembut, 'akan diminta menghidupkan, padahal hanya Allah yang bisa'). Soal kartun yang khilafiyah tidak dibahas tajam. WAJIB direview ustadz.",
+    "references": [
+      "Gambar Itu HARAM! — Manjilah Arbaya https://www.youtube.com/watch?v=YPfWBUEfXJE",
+      "Hukum buat gambar kartun — dr. Richard Lee https://www.youtube.com/watch?v=2mwNj_RVE6I",
+      "Hukum gambar menyerupai makhluk hidup — Ustadz Khalid Basalamah https://www.youtube.com/watch?v=GegGtmZ1ySg",
+      "HR Bukhari 2225 & Muslim 2110 (nasihat Ibnu Abbas kepada pelukis) https://www.thehouseofislam.com/hadiths/bukhari?n=2225",
+      "HR Bukhari 5950 & 5951; Muslim 2108 & 2109",
+      "QS Al-Hasyr 59:24 (Al-Khaliq, Al-Bari', Al-Mushawwir)"
+    ]
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-11-19T10:15:23.813Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-11-19T10:21:01.902Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-11-19T10:21:02.831Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-11-19T10:22:44.028Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T10:22:44.426Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-11-19T10:23:27.090Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T10:23:27.499Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-11-19T10:24:16.718Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T10:24:17.111Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-11-19T10:24:57.347Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T10:24:57.795Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    }
+  ],
+  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "script": {
+    "title": "Kenapa Ya Mamas Diajak Menggambar Gunung dan Pohon? Mengenal Allah Al-Mushawwir",
+    "summary": "Mamas ingin menggambar Mochi lengkap dengan wajahnya. Ibu bercerita bahwa Allah Al-Mushawwir yang membentuk Mochi dan memberinya ruh (QS Al-Hasyr 59:24). Mamas lalu bertanya, bolehkah ia menggambar wajah Mochi dengan lengkap. Narator menyampaikan nasihat Ibnu Abbas kepada seorang pembuat gambar: kalau tetap ingin menggambar, gambarlah pohon dan benda yang tidak bernyawa (HR al-Bukhari 2225, semakna dalam Muslim 2110). Ibu menjelaskan dengan lembut bahwa ia senang menggambar yang tidak bernyawa. Ibu juga menyampaikan pesan sebagian ulama: kalau menggambar makhluk hidup, jangan dibuat lengkap dengan wajahnya. Kita tidak pernah menggambar Nabi, malaikat, apalagi Allah, dan pertanyaan lain soal gambar ditanyakan kepada ustadz. Mamas kemudian menggambar gunung, pohon, dan masjid, sementara Mochi malah tidur di atas gambar matahari. Episode ditutup dengan bertasbih bersama.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Assalamu'alaikum, adik-adik! Sore ini Mamas duduk di ruang tamu, memegang krayon baru warna-warni.",
+        "visualDirection": "Ruang tamu (living-room) sore yang hangat, Mamas duduk bersila di depan meja pendek dengan kertas putih dan sekotak krayon."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ibu, lihat! Mamas mau menggambar Mochi. Lengkap pakai mata, hidung, kumis, dan mulut. Nanti Mamas tempel di dinding kamar!",
+        "visualDirection": "Ruang tamu, Mamas mengangkat krayon dengan semangat ke arah Ibu yang datang membawa segelas air, Mochi duduk di dekat sofa."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Tiba-tiba Mochi melompat ke meja. Ia duduk tepat di atas kertas. Ekornya menyapu krayon sampai berjatuhan ke lantai. Ibu tersenyum, lalu duduk di samping Mamas.",
+        "visualDirection": "Ruang tamu, Mochi duduk santai di atas kertas, krayon berguling pelan ke lantai, Ibu duduk di samping Mamas sambil tersenyum lewat bahasa tubuhnya."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Hihi, modelnya malah duduk di kertas. Mas, siapa ya yang membentuk Mochi? Allah, kan? Allah membentuk tubuhnya, lalu memberinya ruh. Karena ada ruh, Mochi bisa bernapas, mengeong, dan berlari. Salah satu nama Allah adalah Al-Mushawwir. Artinya, Yang Maha Membentuk rupa. Yuk, Mas baca surat Al-Hasyr ayat dua puluh empat.",
+        "visualDirection": "Ruang tamu, Ibu mengelus Mochi dengan lembut sambil berbicara kepada Mamas yang menyimak."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Huwallāhul-khāliqul-bāri'ul-muṣawwiru lahul-asmā'ul-ḥusnā, yusabbiḥu lahū mā fis-samāwāti wal-arḍ, wa huwal-'azīzul-ḥakīm.",
+        "visualDirection": "Ruang tamu, Mamas duduk tegak dengan tangan di pangkuan membaca ayat, cahaya sore lembut masuk dari jendela."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, Dialah Allah Yang Menciptakan, Yang Mengadakan, Yang Membentuk rupa. Dia punya nama-nama yang terbaik. Semua yang di langit dan di bumi bertasbih kepada-Nya. Dialah Yang Mahaperkasa, Mahabijaksana.",
+        "visualDirection": "Ruang tamu, Ibu menunjuk ke luar jendela yang memperlihatkan langit sore dan pepohonan."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Bu, Mamas sudah mulai bikin bulatan kepalanya, lho. Kalau Mamas gambar wajah Mochi lengkap, boleh nggak? Mamas jadi penasaran.",
+        "visualDirection": "Ruang tamu, Mamas memegang krayon sambil menatap Ibu dengan penasaran, di kertas ada satu bulatan kecil."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Dulu, ada seorang laki-laki datang kepada Ibnu Abbas, sahabat Nabi. Pekerjaannya membuat gambar makhluk bernyawa. Ibnu Abbas menyampaikan sabda Rasulullah ﷺ. Orang yang membuat gambar seperti itu, kelak akan diminta meniupkan ruh ke dalamnya. Padahal ia tidak akan pernah bisa.",
+        "visualDirection": "Latar gurun (desert) saat senja yang tenang tanpa tokoh apa pun, hanya pasir, langit jingga, dan cahaya lembut."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Laki-laki itu sedih sekali. Lalu Ibnu Abbas menasihatinya dengan lembut. Kalau kamu tetap ingin menggambar, gambarlah pohon, dan apa saja yang tidak punya ruh.",
+        "visualDirection": "Latar gurun (desert) tanpa tokoh, kamera perlahan menyorot sebatang pohon kurma yang berdiri di bawah langit senja."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Nah, Mas. Hanya Allah yang bisa memberi ruh. Karena itu, Ibu senang menggambar yang tidak bernyawa. Sebagian ulama juga berpesan, kalau menggambar makhluk hidup, jangan dibuat lengkap dengan wajahnya. Kita juga tidak pernah menggambar Nabi, malaikat, apalagi Allah. Kalau Mas ingin tahu lebih banyak, nanti kita tanya Pak Ustadz di masjid, ya.",
+        "visualDirection": "Ruang tamu, Ibu merangkul bahu Mamas dengan hangat, Mamas mengangguk pelan."
+      },
+      {
+        "type": "question",
+        "speaker": "narrator",
+        "narration": "Adik-adik, menurut kalian, Mamas bisa menggambar apa saja, ya? Yang indah, tapi tidak punya ruh. Coba sebutkan satu!",
+        "visualDirection": "Ruang tamu, Mamas mengetuk-ngetuk dagu sambil berpikir, kertas kosong baru di depannya, jeda tenang beberapa detik."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Mamas tahu! Gunung, pohon, dan masjid! Itu semua nggak punya ruh. Ayo, Mochi, geser sedikit, ya. Mamas mau menggambar!",
+        "visualDirection": "Ruang tamu, Mamas mengangkat kertas baru dengan gembira, Mochi pindah perlahan ke ujung meja."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas menggambar gunung biru, pohon hijau, dan masjid berkubah kuning. Di langit, ada matahari bulat yang besar. Eh, Mochi malah tidur melingkar di atas mataharinya! Mamas tertawa, \"Mochi, itu matahari, bukan bantal!\"",
+        "visualDirection": "Ruang tamu, gambar krayon gunung, pohon, dan masjid terlihat di kertas, Mochi tidur melingkar menutupi gambar matahari, Mamas tertawa memegang perut."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Wah, indah sekali, Mas. Gunung, pohon, dan langit itu ciptaan Allah. Setiap kita menggambarnya, kita ingat kepada Allah dan bersyukur. Yuk, kita bertasbih bersama.",
+        "visualDirection": "Transisi lembut dari gambar Mamas ke pemandangan gunung (mountain) asli yang hijau dengan langit cerah, tanpa tokoh."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Subḥānallāhi wa biḥamdihī, subḥānallāhil-'aẓīm.",
+        "visualDirection": "Ruang tamu, Mamas dan Ibu duduk berdampingan dengan tenang, Mochi tidur di atas kertas gambar."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Artinya, Mahasuci Allah dan segala puji bagi-Nya, Mahasuci Allah Yang Mahaagung. Yuk, adik-adik, gambar alam ciptaan Allah sambil bersyukur. Wassalamu'alaikum!",
+        "visualDirection": "Kamar (bedroom-night) dengan lampu hangat, gambar gunung dan masjid karya Mamas sudah ditempel di dinding kamar, Mamas melambai pelan."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "هُوَ اللّٰهُ الْخَالِقُ الْبَارِئُ الْمُصَوِّرُ لَهُ الْاَسْمَاۤءُ الْحُسْنٰىۗ يُسَبِّحُ لَهٗ مَا فِى السَّمٰوٰتِ وَالْاَرْضِۚ وَهُوَ الْعَزِيْزُ الْحَكِيْمُ",
+        "latin": "Huwallāhul-khāliqul-bāri'ul-muṣawwiru lahul-asmā'ul-ḥusnā, yusabbiḥu lahū mā fis-samāwāti wal-arḍ, wa huwal-'azīzul-ḥakīm.",
+        "translation": "Dialah Allah Yang Menciptakan, Yang Mengadakan, Yang Membentuk rupa. Dia memiliki nama-nama yang terbaik. Apa yang di langit dan di bumi bertasbih kepada-Nya. Dialah Yang Mahaperkasa, Mahabijaksana.",
+        "source": "QS Al-Hasyr 59:24"
+      },
+      {
+        "type": "hadits",
+        "arabicText": "مَنْ صَوَّرَ صُورَةً فَإِنَّ اللَّهَ مُعَذِّبُهُ حَتَّى يَنْفُخَ فِيهَا الرُّوحَ، وَلَيْسَ بِنَافِخٍ فِيهَا أَبَدًا ... إِنْ أَبَيْتَ إِلَّا أَنْ تَصْنَعَ، فَعَلَيْكَ بِهَذَا الشَّجَرِ، كُلِّ شَيْءٍ لَيْسَ فِيهِ رُوحٌ",
+        "translation": "Ibnu Abbas menyampaikan sabda Rasulullah ﷺ: 'Siapa yang membuat gambar (makhluk bernyawa), Allah akan mengazabnya sampai ia meniupkan ruh ke dalamnya, dan ia tidak akan pernah bisa meniupkannya.' Ketika laki-laki itu sangat sedih, Ibnu Abbas berkata: 'Jika kamu tetap ingin membuatnya, gambarlah pohon ini, dan segala sesuatu yang tidak memiliki ruh.' (Di naskah, bagian azab disampaikan dengan bahasa lembut: 'akan diminta meniupkan ruh, padahal tidak akan pernah bisa'.)",
+        "source": "HR. al-Bukhari no. 2225 (lafaz al-Bukhari); semakna dalam Muslim no. 2110 dengan redaksi 'فاصنع الشجر وما لا نفس له' (dari Sa'id bin Abil Hasan, dari Ibnu Abbas radhiyallahu 'anhuma)"
+      },
+      {
+        "type": "atsar",
+        "translation": "Ibnu Abbas berkata: 'Gambar itu adalah kepalanya; jika kepalanya dihilangkan, ia bukan lagi gambar.' Atsar ini menjadi dasar pesan sebagian ulama di scene 10: kalau menggambar makhluk hidup, jangan dibuat lengkap dengan wajahnya. Rinciannya diperselisihkan ulama, karena itu naskah memakai kata 'sebagian ulama' dan mengajak bertanya kepada ustadz.",
+        "source": "HR. al-Baihaqi dalam as-Sunan al-Kubra (atsar Ibnu Abbas radhiyallahu 'anhuma); lihat juga HR. Abu Dawud no. 4158 dan at-Tirmidzi no. 2806 (perintah memotong kepala patung sehingga menjadi seperti bentuk pohon)"
+      },
+      {
+        "type": "doa",
+        "arabicText": "سُبْحَانَ اللهِ وَبِحَمْدِهِ، سُبْحَانَ اللهِ الْعَظِيمِ",
+        "latin": "Subḥānallāhi wa biḥamdihī, subḥānallāhil-'aẓīm.",
+        "translation": "Mahasuci Allah dan segala puji bagi-Nya, Mahasuci Allah Yang Mahaagung. (Dua kalimat yang ringan di lisan, berat di timbangan, dan dicintai Ar-Rahman.)",
+        "source": "HR. al-Bukhari no. 6406; Muslim no. 2694 (dari Abu Hurairah radhiyallahu 'anhu)"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Lolos. Tidak ada tokoh suci yang digambar. Scene 8–9 (kisah Ibnu Abbas) memakai latar gurun tanpa tokoh. Semua dalil punya sumber spesifik. Bacaan Arab terpisah dengan benar: ayat di scene 5 dan tasbih di scene 15 berdiri sendiri, artinya di scene 6 dan 16. Ayat dibacakan oleh pembicara mamas. Panjang 395 kata, masih dalam batas. Ada momen interaktif di scene 11. Pesan moral jelas.",
+      "Perbaikan opsional (tidak wajib) — scene 8: kalimat 'Orang yang membuat gambar seperti itu, kelak akan diminta meniupkan ruh ke dalamnya.' panjangnya 13 kata. Pecah jadi dua, misalnya: 'Orang yang membuat gambar seperti itu akan diminta sesuatu. Ia diminta meniupkan ruh ke dalamnya.'",
+      "Perbaikan opsional — scene 10: kalimat 'Sebagian ulama juga berpesan, kalau menggambar makhluk hidup, jangan dibuat lengkap dengan wajahnya.' (13 kata) dan 'Kalau Mas ingin tahu lebih banyak, nanti kita tanya Pak Ustadz di masjid, ya.' (14 kata) melewati batas 12 kata. Pecah masing-masing jadi dua kalimat.",
+      "Saran kejelasan — scene 10: pertanyaan Mamas 'boleh nggak?' belum dijawab langsung. Kalimat 'Ibu senang menggambar yang tidak bernyawa' terasa menggantung. Pertimbangkan: 'Jadi, yuk kita pilih menggambar yang tidak bernyawa.' Ini tetap lembut dan tidak memvonis.",
+      "Saran agar anak tidak cemas — scene 10: anak 7–10 tahun yang pernah menggambar kucing di sekolah bisa khawatir setelah mendengar scene 8. Tambahkan satu kalimat menenangkan dari Ibu, misalnya: 'Mas belum tahu sebelumnya, jadi tidak apa-apa. Sekarang Mas sudah belajar.' Jangan tambahkan dalil baru."
+    ],
+    "humanCheck": [
+      "Dalil 1 — QS Al-Hasyr 59:24. Cocokkan teks Arab, latin 'Huwallāhul-khāliqul-bāri'ul-muṣawwiru lahul-asmā'ul-ḥusnā, yusabbiḥu lahū mā fis-samāwāti wal-arḍ, wa huwal-'azīzul-ḥakīm', dan terjemahnya di mushaf/terjemah Kemenag.",
+      "Dalil 2 — HR. al-Bukhari no. 2225, kisah Sa'id bin Abil Hasan yang datang kepada Ibnu Abbas. Cek lafaz 'مَنْ صَوَّرَ صُورَةً فَإِنَّ اللَّهَ مُعَذِّبُهُ حَتَّى يَنْفُخَ فِيهَا الرُّوحَ وَلَيْسَ بِنَافِخٍ فِيهَا أَبَدًا' dan 'إِنْ أَبَيْتَ إِلَّا أَنْ تَصْنَعَ فَعَلَيْكَ بِهَذَا الشَّجَرِ كُلِّ شَيْءٍ لَيْسَ فِيهِ رُوحٌ'. Cek juga riwayat semakna di Muslim no. 2110 ('فاصنع الشجر وما لا نفس له').",
+      "Pastikan Anda nyaman dengan cara scene 8 menyampaikan sabda Nabi ﷺ secara diperhalus. Kata 'diazab sampai meniupkan ruh' diganti jadi 'akan diminta meniupkan ruh, padahal tidak akan pernah bisa'. Maknanya didukung hadits lain ('يقال لهم أحيوا ما خلقتم', HR. al-Bukhari no. 5951), tapi tetap berupa parafrase.",
+      "Dalil 3 — atsar Ibnu Abbas 'الصورة الرأس، فإذا قطع الرأس فليس بصورة' (al-Baihaqi, as-Sunan al-Kubra). Nomor jilid/halaman tidak dicantumkan, jadi verifikasi sumbernya. Cek juga hadits Jibril tentang memotong kepala patung (HR. Abu Dawud no. 4158, at-Tirmidzi no. 2806).",
+      "Dalil 4 — 'Subḥānallāhi wa biḥamdihī, subḥānallāhil-'aẓīm' (HR. al-Bukhari no. 6406; Muslim no. 2694, dari Abu Hurairah). Cek teks Arab, latin, dan nomor haditsnya.",
+      "Pastikan pembahasan soal gambar makhluk bernyawa sudah sesuai sikap channel. Naskah sudah memakai kata 'sebagian ulama' dan mengajak bertanya ke ustadz. Naskah tidak memvonis kartun orang lain.",
+      "Pastikan visual scene 8, 9, dan 14 benar-benar tanpa tokoh. Tidak boleh ada siluet manusia yang bisa dikira Ibnu Abbas atau laki-laki pembuat gambar."
+    ]
+  }
+}
