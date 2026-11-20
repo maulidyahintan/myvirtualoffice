@@ -27,7 +27,7 @@ export const PlayRug: React.FC = () => (
 );
 
 /** Legs folded cross-legged on the carpet, in front of the body. */
-const CrossedLegs: React.FC<{ k: ChildPalette }> = ({ k }) => (
+export const CrossedLegs: React.FC<{ k: ChildPalette }> = ({ k }) => (
   <g>
     <rect x={58} y={300} width={80} height={28} rx={14} fill={k.celana} stroke={k.garis} strokeWidth={2} transform="rotate(-4 98 314)" />
     <rect x={102} y={300} width={80} height={28} rx={14} fill={k.celanaTerang} stroke={k.garis} strokeWidth={2} transform="rotate(4 142 314)" />
