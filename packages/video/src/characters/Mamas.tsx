@@ -45,6 +45,8 @@ import { kickArms, kickGazeY, kickHeadTilt, kickLegAngle } from './kickingBall';
 import { KickedBall } from './KickedBall';
 import { pointingArms, skyLook } from './pointingAtSky';
 import { PointingFinger } from './PointingFinger';
+import { LEAN_PIVOT, ropeGripArms, ropeLean, ropeLook } from './swingRopeGrip';
+import { SwingRope } from './SwingRope';
 
 // Mamas: anak laki-laki ±4 tahun. Peci rajut biru, baju koko putih
 // berkerah abu-abu, kancing kayu, panel bawah abu-abu bermotif, saku di dada.
@@ -311,6 +313,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return kickArms(r.actionFrames ?? 0, f);
     case 'pointing-at-sky':
       return pointingArms(r.actionFrames ?? f, f);
+    case 'gripping-swing-rope':
+      return ropeGripArms(r.actionFrames ?? f, f);
     case 'shaking-blanket':
       return shakingBlanketArms(r.actionFrames ?? f, CHILD_BLANKET_RIG);
     case 'hugging-knees':
@@ -403,7 +407,15 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   const lookingDown = (isSadLike(expression) && !underBlanket) || r.action === 'reading-quran' || huggingKnees;
   const gazeDown = lookingDown ? 1 : Number(craving || stacking) * 0.7;
   const gazeX = craving || blocksCollapsing || stacking || r.action === 'kicking-ball' ? 1 : r.lihatX;
-  const bodyTransform = sitting ? 'translate(0 64)' : undefined;
+  let bodyTransform = sitting ? 'translate(0 64)' : undefined;
+  // gripping the swing rope the whole body leans in towards it from the feet; the rope itself hangs straight
+  const ropeFrames = r.action === 'gripping-swing-rope' ? (r.actionFrames ?? f) : null;
+  const ropeLeanDeg = ropeFrames === null ? 0 : ropeLean(ropeFrames, f);
+  const ropeGaze = ropeFrames === null ? null : ropeLook(ropeFrames);
+  if (ropeGaze) {
+    bodyTransform = `rotate(${ropeLeanDeg} ${LEAN_PIVOT.x} ${LEAN_PIVOT.y})`;
+    miring += ropeGaze.headTiltDeg;
+  }
   const licked = r.carriedCat === 'licking';
   // sitting with the head resting low over the knees; leaning away, giggling, while Mochi licks the cheek
   if (huggingKnees) turun += 8;
@@ -514,6 +526,11 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       </defs>
 
       {r.action === 'wearing-backpack' ? <BackpackBag /> : null}
+      {ropeGaze ? (
+        <g transform={`rotate(${-ropeLeanDeg} ${LEAN_PIVOT.x} ${LEAN_PIVOT.y})`}>
+          <SwingRope />
+        </g>
+      ) : null}
       {stacking ? <PlayRug /> : null}
 
       {/* kaki & sandal */}
@@ -589,7 +606,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
             tutup={eyesShut}
             mulut={r.mulut}
             bicara={bicara}
-            lihatX={sky?.gazeX ?? gazeX}
+            lihatX={ropeGaze?.gazeX ?? sky?.gazeX ?? gazeX}
             lihatY={sky?.gazeY ?? (kickFrames === null ? gazeDown : kickGazeY(kickFrames))}
             starEyes={craving}
             lickLips={craving && !bicara ? lipLick(f) : 0}
