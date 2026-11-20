@@ -45,6 +45,8 @@ import { kickArms, kickGazeY, kickHeadTilt, kickLegAngle } from './kickingBall';
 import { KickedBall } from './KickedBall';
 import { pointingArms, skyLook } from './pointingAtSky';
 import { PointingFinger } from './PointingFinger';
+import { shinAngle, swingTransform, swingingArms } from './swinging';
+import { SwingLegs, SwingRopes, SwingSeat } from './Swing';
 
 // Mamas: anak laki-laki ±4 tahun. Peci rajut biru, baju koko putih
 // berkerah abu-abu, kancing kayu, panel bawah abu-abu bermotif, saku di dada.
@@ -311,6 +313,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return kickArms(r.actionFrames ?? 0, f);
     case 'pointing-at-sky':
       return pointingArms(r.actionFrames ?? f, f);
+    case 'swinging':
+      return swingingArms();
     case 'shaking-blanket':
       return shakingBlanketArms(r.actionFrames ?? f, CHILD_BLANKET_RIG);
     case 'hugging-knees':
@@ -447,6 +451,8 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   // shaking out a blanket or a pillow, both hands hold its edge in front of the body
   const shakingBlanket = r.action === 'shaking-blanket';
   const shakingPillow = r.action === 'shaking-pillow';
+  // on the swing the child sits on the seat holding the ropes, the legs swinging with it
+  const swingFrames = r.action === 'swinging' ? (r.actionFrames ?? f) : null;
   const backArmInFront = Boolean(r.carriedCat || wudhu || shakingBlanket || shakingPillow);
   const backArmBehindBody = expression === 'thinking' && !backArmInFront;
   const asleepFrames = r.actionFrames ?? ASLEEP;
@@ -515,10 +521,11 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
 
       {r.action === 'wearing-backpack' ? <BackpackBag /> : null}
       {stacking ? <PlayRug /> : null}
+      {swingFrames === null ? null : <SwingRopes />}
 
       {/* kaki & sandal */}
       {wudhu ? <BareLegs k={k} id={id} footLiftPx={wudhu.footLiftPx} /> : null}
-      {sitting || wudhu ? null : [0, 1].map((i) => (
+      {sitting || wudhu || swingFrames !== null ? null : [0, 1].map((i) => (
         <g key={i} transform={`rotate(${(i ? -1 : 1) * langkah + i * kickLegDeg + legTilt} ${103 + i * 34} 316)`}>
           <rect x={90 + i * 34} y={312} width={26} height={60} rx={11} fill={`url(#celana-${id})`} />
           {/* sepatu putih */}
@@ -543,6 +550,8 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
 
       {r.action === 'wearing-backpack' ? <BackpackStraps /> : null}
       {huggingKnees || underBlanket ? <SittingLegs k={k} id={id} /> : null}
+      {swingFrames === null ? null : <SwingSeat />}
+      {swingFrames === null ? null : <SwingLegs k={k} id={id} shinDeg={shinAngle(swingFrames)} />}
       {craving ? <CravingTreat item={r.heldItem ?? 'chocolate-cake'} f={f} /> : null}
       {blocksCollapsing ? <BlockTower elapsed={r.actionFrames ?? 0} /> : null}
 
@@ -627,6 +636,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     </g>
   );
   if (lyingOnSide) return <LyingOnRightSide f={f} elapsed={rolledFrames}>{body}</LyingOnRightSide>;
+  if (swingFrames !== null) return <g transform={swingTransform(swingFrames)}>{body}</g>;
   if (!lyingInBed) return body;
   return (
     <g>
