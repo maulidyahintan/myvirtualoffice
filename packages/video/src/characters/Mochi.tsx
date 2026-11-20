@@ -16,8 +16,21 @@ import { MochiUnderSofa } from './UnderSofa';
 import { PokingTail } from './Sofa';
 import { sofaHop } from './sofaHide';
 import { MochiBehindPillow } from './Pillow';
+import { MochiOverPuddle } from './Puddle';
 import { GroomedTail, GroomingTongue } from './GroomedTail';
 import { eyesOpen, groomingHead } from './groomingTail';
+
+/** Where the tail joins the body (rig px), the pivot of a tail wag. */
+const TAIL_BASE_X = 184;
+const TAIL_BASE_Y = 352;
+
+/** Extra posing used by Mochi's own actions (e.g. looking back over the shoulder after jumping a puddle). */
+interface MochiPoseProps {
+  /** extra swing of the whole tail around its base (degrees) */
+  tailWagDeg?: number;
+  /** extra tilt of the head (degrees, negative = towards the left) */
+  headTiltDeg?: number;
+}
 
 /** Ekor dari beberapa ruas yang bergelombang seperti ekor kucing sungguhan. */
 function jalurEkor(f: number, tegak: boolean): string {
@@ -128,7 +141,7 @@ const MochiBehindSofa: React.FC<RigProps> = (r) => {
   );
 };
 
-export const Mochi: React.FC<RigProps> = (r) => {
+export const Mochi: React.FC<RigProps & MochiPoseProps> = (r) => {
   const warna = useWarnaMochi();
   const faceless = useFaceless();
   const { f, expression, tutup } = r;
@@ -155,6 +168,17 @@ export const Mochi: React.FC<RigProps> = (r) => {
       />
     );
   }
+  if (r.action === 'jumping-over-puddle') {
+    return (
+      <MochiOverPuddle
+        f={f}
+        elapsed={r.actionFrames ?? 0}
+        renderMochi={(pose, tailWagDeg) => (
+          <Mochi {...r} action={undefined} jalan={pose.step} lihatX={pose.lookX} headTiltDeg={pose.headTiltDeg} tailWagDeg={tailWagDeg} />
+        )}
+      />
+    );
+  }
   const main = r.action === 'playing';
   const g = warna.garis;
   const kaget = expression === 'surprised';
@@ -166,7 +190,7 @@ export const Mochi: React.FC<RigProps> = (r) => {
     const t = f % 90;
     return random(Math.floor(f / 90) + s) > 0.5 && t < 8 ? Math.sin((t / 8) * Math.PI) * 14 : 0;
   };
-  const miring = noiseS(f / 40, r.seed) * 6 + (expression === 'thinking' ? 12 : 0);
+  const miring = noiseS(f / 40, r.seed) * 6 + (expression === 'thinking' ? 12 : 0) + (r.headTiltDeg ?? 0);
   // sesekali melompat kecil kalau senang
   const lompat = senang ? -Math.max(0, Math.sin(f / 12)) * 10 : 0;
   const grooming = r.action === 'grooming-tail';
@@ -179,10 +203,10 @@ export const Mochi: React.FC<RigProps> = (r) => {
     <g transform={`translate(0 ${lompat})`}>
       {main ? r.heldItem === 'ball' ? <BolaMochi f={f} /> : <GulunganBenang f={f} /> : null}
       {grooming ? null : (
-        <>
+        <g transform={`rotate(${r.tailWagDeg ?? 0} ${TAIL_BASE_X} ${TAIL_BASE_Y})`}>
           <path d={jalurEkor(f, kaget || senang)} stroke={warna.mochiBelang} strokeWidth={kaget ? 30 : 24} fill="none" strokeLinecap="round" strokeLinejoin="round" />
           <path d={jalurEkor(f, kaget || senang)} stroke={warna.mochi} strokeWidth={kaget ? 24 : 18} fill="none" strokeLinecap="round" strokeLinejoin="round" />
-        </>
+        </g>
       )}
       <g transform={`translate(120 380) scale(${mengembang} ${napas * mengembang}) translate(-120 -380)`}>
         <ellipse cx={120} cy={326} rx={72} ry={58} fill={warna.mochi} stroke={warna.mochiBelang} strokeWidth={3} />
