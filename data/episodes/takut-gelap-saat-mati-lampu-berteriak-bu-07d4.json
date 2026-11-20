@@ -1,8 +1,8 @@
 {
   "id": "takut-gelap-saat-mati-lampu-berteriak-bu-07d4",
   "created": "2026-11-18T07:08:42.547Z",
-  "modified": "2026-11-18T07:13:26.679Z",
-  "status": "rejected",
+  "modified": "2026-11-20T11:09:06.299Z",
+  "status": "scheduled",
   "idea": {
     "title": "Takut Gelap Saat Mati Lampu? Berteriak Bukan Solusinya",
     "series": "kisah-sebelum-tidur",
@@ -47,6 +47,61 @@
       "time": "2026-11-18T07:13:26.679Z",
       "by": "pemilik",
       "message": "ga nyambung"
+    },
+    {
+      "time": "2026-11-20T11:08:26.187Z",
+      "by": "pemilik",
+      "message": "Dipulihkan"
+    },
+    {
+      "time": "2026-11-20T11:08:28.874Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-11-22 12:00"
+    },
+    {
+      "time": "2026-11-20T11:08:29.510Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-11-20T11:08:35.268Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-11-20T11:08:35.269Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-11-22T05:00:00.000Z"
+    },
+    {
+      "time": "2026-11-20T11:08:35.270Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-11-20T11:08:44.859Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-11-20T11:08:50.640Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-11-20T11:08:51.492Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-22T05:00:00.000Z: https://www.facebook.com/reel/2091446741554534"
+    },
+    {
+      "time": "2026-11-20T11:09:00.849Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-22T05:00:00.000Z: https://www.facebook.com/reel/1680768793662050"
+    },
+    {
+      "time": "2026-11-20T11:09:06.298Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-22T05:00:00.000Z: https://www.facebook.com/reel/1175700088324087"
     }
   ],
   "source": {
@@ -270,7 +325,7 @@
     null,
     null
   ],
-  "statusNote": "ga nyambung",
+  "statusNote": "Terjadwal tayang 2026-11-22T05:00:00.000Z",
   "audioFile": "audio/takut-gelap-saat-mati-lampu-berteriak-bu-07d4-gabung.wav",
   "render": {
     "video": "takut-gelap-saat-mati-lampu-berteriak-bu-07d4.mp4",
@@ -289,5 +344,22 @@
       }
     ],
     "time": "2026-11-18T07:10:23.463Z"
+  },
+  "selectedSchedule": "2026-11-22T05:00:00.000Z",
+  "youtube": {
+    "videoId": "d7v_L33l0M0",
+    "url": "https://www.youtube.com/watch?v=d7v_L33l0M0",
+    "publishTime": "2026-11-22T05:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
+  },
+  "facebook": {
+    "videoId": "1175700088324087",
+    "url": "https://www.facebook.com/reel/1175700088324087",
+    "kind": "reel",
+    "publishTime": "2026-11-22T05:00:00.000Z",
+    "pageId": "1383005048238430"
   }
 }

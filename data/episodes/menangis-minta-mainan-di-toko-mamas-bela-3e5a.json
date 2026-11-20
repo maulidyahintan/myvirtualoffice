@@ -1,8 +1,8 @@
 {
   "id": "menangis-minta-mainan-di-toko-mamas-bela-3e5a",
   "created": "2026-11-16T09:46:16.333Z",
-  "modified": "2026-11-20T10:40:29.388Z",
-  "status": "needs_audio",
+  "modified": "2026-11-20T11:00:56.525Z",
+  "status": "scheduled",
   "idea": {
     "title": "Menangis Minta Mainan di Toko? Mamas Belajar Sabar & Bersyukur",
     "series": "kisah-sebelum-tidur",
@@ -177,9 +177,74 @@
       "time": "2026-11-20T10:40:29.388Z",
       "by": "video-creator",
       "message": "Adegan 4 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-20T10:53:19.687Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-11-20T10:53:20.638Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-20T10:53:54.151Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-20T11:00:23.625Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-11-21 18:30"
+    },
+    {
+      "time": "2026-11-20T11:00:24.605Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-11-20T11:00:30.318Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-11-20T11:00:30.319Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-11-21T11:30:00.000Z"
+    },
+    {
+      "time": "2026-11-20T11:00:30.320Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-11-20T11:00:34.030Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-11-20T11:00:39.915Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-11-20T11:00:47.229Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-21T11:30:00.000Z: https://www.facebook.com/reel/1018937997144111"
+    },
+    {
+      "time": "2026-11-20T11:00:52.007Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-21T11:30:00.000Z: https://www.facebook.com/reel/1407636421186143"
+    },
+    {
+      "time": "2026-11-20T11:00:56.525Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-21T11:30:00.000Z: https://www.facebook.com/reel/2249546718996051"
     }
   ],
-  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
+  "statusNote": "Terjadwal tayang 2026-11-21T11:30:00.000Z",
   "script": {
     "title": "Menangis Minta Mainan di Toko? Mamas Belajar Bilang \"Nanti Saja\"",
     "summary": "Di toko, Mamas merengek minta mobil mainan. Ibu tetap tenang dan menjelaskan bahwa menangis tidak membuat Ibu membelikannya. Ibu lalu mengingatkan sabda Rasulullah ﷺ bahwa kaya itu hati yang merasa cukup. Mamas berhenti merengek dan bilang \"nanti saja, Bu\". Ia teringat mobil birunya di rumah, lalu bersyukur dengan mengucap Alhamdulillah. Di rumah, Mochi ikut asyik mendorong mobil biru itu.",
@@ -413,5 +478,45 @@
     "audio/menangis-minta-mainan-di-toko-mamas-bela-3e5a-adegan-3-ai-mwouew7e.wav": "gemini-3.1-flash-tts-preview",
     "audio/menangis-minta-mainan-di-toko-mamas-bela-3e5a-adegan-4-ai-mwoug40l.wav": "gemini-3.1-flash-tts-preview"
   },
-  "recordingMode": "per-scene"
+  "recordingMode": "per-scene",
+  "audioFile": "audio/menangis-minta-mainan-di-toko-mamas-bela-3e5a-gabung.wav",
+  "render": {
+    "video": "menangis-minta-mainan-di-toko-mamas-bela-3e5a.mp4",
+    "scenes": [
+      {
+        "start": 1.5,
+        "duration": 11.1
+      },
+      {
+        "start": 12.6,
+        "duration": 20.166666666666668
+      },
+      {
+        "start": 32.766666666666666,
+        "duration": 11.833333333333334
+      },
+      {
+        "start": 44.6,
+        "duration": 6.1
+      }
+    ],
+    "time": "2026-11-20T10:53:54.149Z"
+  },
+  "selectedSchedule": "2026-11-21T11:30:00.000Z",
+  "youtube": {
+    "videoId": "jB9Xajpprdg",
+    "url": "https://www.youtube.com/watch?v=jB9Xajpprdg",
+    "publishTime": "2026-11-21T11:30:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
+  },
+  "facebook": {
+    "videoId": "2249546718996051",
+    "url": "https://www.facebook.com/reel/2249546718996051",
+    "kind": "reel",
+    "publishTime": "2026-11-21T11:30:00.000Z",
+    "pageId": "1383005048238430"
+  }
 }
