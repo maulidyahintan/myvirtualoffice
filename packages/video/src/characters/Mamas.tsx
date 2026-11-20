@@ -50,6 +50,8 @@ import { kickArms, kickGazeY, kickHeadTilt, kickLegAngle } from './kickingBall';
 import { KickedBall } from './KickedBall';
 import { pointingArms, skyLook } from './pointingAtSky';
 import { PointingFinger } from './PointingFinger';
+import { SULK_LOOK, foldedArms, stampLiftPx, stampPuff } from './stompingArmsCrossed';
+import { StampPuff, SulkingGoal } from './SulkingGoal';
 import { countingNodPx, pushLeanTransform, pushingArms } from './pushingSwing';
 import { LEAN_PIVOT, ropeGripArms, ropeLean, ropeLook } from './swingRopeGrip';
 import { SwingRope } from './SwingRope';
@@ -335,6 +337,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return ropeGripArms(r.actionFrames ?? f, f);
     case 'shaking-blanket':
       return shakingBlanketArms(r.actionFrames ?? f, CHILD_BLANKET_RIG);
+    case 'stomping-arms-crossed':
+      return foldedArms(r.actionFrames ?? f, f);
     case 'pushing-swing':
       return pushingArms(r.actionFrames ?? f);
     case 'hugging-knees':
@@ -494,6 +498,16 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     miring += sky.headTiltDeg;
     turun -= sky.headLiftPx;
   }
+  // sulking: the shoulders droop, the head bows and turns a little away, one foot stamps twice
+  const sulk = r.action === 'stomping-arms-crossed' ? SULK_LOOK : null;
+  const sulkFrames = r.actionFrames ?? f;
+  if (sulk) {
+    miring += sulk.headTiltDeg;
+    turun += sulk.headDuckPx;
+  }
+  const stampPx = sulk ? stampLiftPx(sulkFrames) : 0;
+  const puff = sulk ? stampPuff(sulkFrames) : null;
+  const shoulderDrop = sulk?.shoulderDropPx ?? 0;
   const frontShoulderLift =(scratching ? SCRATCH_SHOULDER_LIFT_PX : 0) - (wudhu?.shoulderDropPx ?? 0) + (sky?.shoulderLiftPx ?? 0);
   // washing the face and mouth, the back hand comes in front of the head
   // shaking out a blanket or a pillow, both hands hold its edge in front of the body
@@ -516,7 +530,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   const tangan = (kanan: boolean) => (
     <Arm
       x={kanan ? 164 : 76}
-      y={kanan ? 216 - frontShoulderLift : 216}
+      y={(kanan ? 216 - frontShoulderLift : 216) + shoulderDrop}
       cermin={kanan}
       pose={kanan ? pose.kanan : pose.kiri}
       atas={50}
@@ -572,12 +586,13 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
         </g>
       ) : null}
       {stacking ? <PlayRug /> : null}
+      {sulk ? <SulkingGoal /> : null}
       {drawing ? <GrassPatch /> : null}
 
       {/* kaki & sandal */}
       {wudhu ? <BareLegs k={k} id={id} footLiftPx={wudhu.footLiftPx} /> : null}
       {sitting || wudhu ? null : [0, 1].map((i) => (
-        <g key={i} transform={`rotate(${(i ? -1 : 1) * langkah + i * kickLegDeg + legTilt} ${103 + i * 34} 316)`}>
+        <g key={i} transform={`translate(0 ${-i * stampPx}) rotate(${(i ? -1 : 1) * langkah + i * kickLegDeg + legTilt} ${103 + i * 34} 316)`}>
           <rect x={90 + i * 34} y={312} width={26} height={60} rx={11} fill={`url(#celana-${id})`} />
           {/* sepatu putih */}
           <path d={`M${80 + i * 40} 388 Q${78 + i * 40} 368 ${100 + i * 40} 366 Q${122 + i * 40} 368 ${122 + i * 40} 388 Z`} fill={k.sandal} />
@@ -585,6 +600,8 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
           <ellipse cx={95 + i * 40} cy={373} rx={8} ry={3} fill="#FFFFFF" />
         </g>
       ))}
+
+      {puff === null ? null : <StampPuff progress={puff} />}
 
       {/* lengan di belakang badan saat tangan menyilang */}
       {backArmBehindBody ? tangan(false) : null}
@@ -647,8 +664,8 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
             tutup={eyesShut}
             mulut={r.mulut}
             bicara={bicara}
-            lihatX={ropeGaze?.gazeX ?? sky?.gazeX ?? gazeX}
-            lihatY={sky?.gazeY ?? (kickFrames === null ? gazeDown : kickGazeY(kickFrames))}
+            lihatX={ropeGaze?.gazeX ?? sky?.gazeX ?? sulk?.gazeX ?? gazeX}
+            lihatY={sky?.gazeY ?? sulk?.gazeY ?? (kickFrames === null ? gazeDown : kickGazeY(kickFrames))}
             starEyes={craving}
             lickLips={craving && !bicara ? lipLick(f) : 0}
             alisNaik={alisNaik}

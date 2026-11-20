@@ -132,6 +132,8 @@ export const SCENE_PROPS = [
  * of him; the bee takes off and slowly circles the flower while his finger follows it; the flower and bee are drawn with him).
  * Mamas only: pointing-at-sky (looks up happily, raises one hand high and points at the sky towards the crescent
  * moon, bobbing softly on tiptoe).
+ * Mamas only: stomping-arms-crossed (sulks with his back to a football goal: shoulders drooping, both arms folded
+ * across the chest, he gently stamps one foot twice in annoyance, without shouting).
  * Mamas only: shaking-hands (holds out his hand to the friend, who takes it; both lean in a little, cheerfully,
  * and the clasped hands bob gently up and down twice).
  * Mamas only: pushing-swing (stands behind a swing Ali sits on, at his right, and each time it swings back gently
@@ -196,6 +198,7 @@ export const ACTIONS = [
   'pushing-toy-car',
   'shaking-hands',
   'sitting-on-swing',
+  'stomping-arms-crossed',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;

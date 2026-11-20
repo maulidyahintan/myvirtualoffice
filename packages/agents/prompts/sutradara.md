@@ -151,6 +151,10 @@ oleh template animasi Remotion milik channel.
 - Mamas saja: `pointing-at-sky` (mendongak dengan senang, satu tangan terangkat tinggi dan jarinya menunjuk ke langit
   arah bulan sabit, badan sedikit berjinjit naik-turun pelan; pakai `at` supaya tangannya terangkat pas). Cocok di
   night-sky, yard-evening, atau house-front saat melihat hilal/bulan sabit, bintang, atau mengagumi ciptaan Allah.
+- Mamas saja: `stomping-arms-crossed` (berdiri membelakangi gawang bola dengan bahu turun dan kedua tangan terlipat
+  di dada, lalu menghentakkan satu kaki pelan dua kali tanda kesal, tanpa berteriak; gawangnya ikut tergambar; pakai
+  `at` supaya hentakannya pas, expression "sad"). Cocok di playground, yard, atau school-yard saat Mamas kesal
+  karena kalah main bola atau tidak diajak bermain, sebelum belajar bersabar.
 - Mamas saja: `shaking-hands` (mengulurkan tangan dan bersalaman dengan Ali; Ali ikut menyambut tangannya, keduanya
   sedikit condong ke depan dengan ceria dan tangan digoyang pelan dua kali; tampilkan `friend` di adegan tanpa aksi
   sendiri; pakai `at` supaya salamannya pas). Cocok di school-gate, school-yard, playground, atau mosque saat bertemu
