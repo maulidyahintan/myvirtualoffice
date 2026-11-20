@@ -90,6 +90,8 @@ export interface RigProps {
   actionFrames?: number;
   /** Someone else is talking and this character listens. */
   listening?: boolean;
+  /** Shaking hands: the side the other child stands on (-1 screen left, 1 screen right). */
+  handshakeSide?: -1 | 1;
 }
 
 /**

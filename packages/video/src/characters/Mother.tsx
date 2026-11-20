@@ -8,6 +8,7 @@ import { Flashlight } from './Flashlight';
 import { beamDirection, flashlightArms } from './flashlightMotion';
 import { Towel } from './Towel';
 import { towelArms } from './towelMotion';
+import { SHOULDERS_LEAN_DEG, holdingShouldersArms } from './holdingShoulders';
 import { ShakenBlanket } from './ShakenBlanket';
 import { MOTHER_BLANKET_RIG, shakingBlanketArms } from './shakingBlanket';
 import { Face } from './Face';
@@ -95,6 +96,8 @@ function poseIbu(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return flashlightArms(r.actionFrames ?? 0, beamDirection(r.lihatX), bertaut);
     case 'drying-face-with-towel':
       return towelArms(r.actionFrames ?? 0);
+    case 'holding-shoulders':
+      return holdingShouldersArms(r.actionFrames ?? 0);
     case 'shaking-blanket':
       return shakingBlanketArms(r.actionFrames ?? f, MOTHER_BLANKET_RIG);
   }
@@ -141,8 +144,10 @@ export const Mother: React.FC<RigProps> = (r) => {
   const hugging = r.action === 'hugging';
   if (hugging) miring += 7;
   // drying the child's face she kneels too, leaning her head towards the child
-  const kneeling = hugging || r.action === 'drying-face-with-towel';
+  const kneeling = hugging || r.action === 'drying-face-with-towel' || r.action === 'holding-shoulders';
   if (r.action === 'drying-face-with-towel') miring += MOTHER_TOWEL_LEAN_DEG;
+  // holding the child's shoulders she kneels too, her head leaning a little towards the child
+  if (r.action === 'holding-shoulders') miring += SHOULDERS_LEAN_DEG;
   const tanganDepan = r.action !== undefined && r.action !== 'sleeping';
   const alisNaik = bicara ? Math.max(0, noiseS(f / 11, r.seed + 7)) : 0;
 
