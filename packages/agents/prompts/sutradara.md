@@ -145,6 +145,10 @@ oleh template animasi Remotion milik channel.
 - Mamas saja: `pointing-at-sky` (mendongak dengan senang, satu tangan terangkat tinggi dan jarinya menunjuk ke langit
   arah bulan sabit, badan sedikit berjinjit naik-turun pelan; pakai `at` supaya tangannya terangkat pas). Cocok di
   night-sky, yard-evening, atau house-front saat melihat hilal/bulan sabit, bintang, atau mengagumi ciptaan Allah.
+- Mamas saja: `pushing-swing` (berdiri di belakang ayunan yang dinaiki Ali di sebelah kanannya; tiap ayunan kembali,
+  kedua telapak tangannya mendorong punggung Ali pelan-pelan sambil mengangguk seperti berhitung; ayunan dan Ali ikut
+  tergambar, jadi jangan tambahkan `friend` di adegan itu). Cocok di playground, yard, atau garden saat bermain
+  bergantian, berbagi mainan, atau menolong teman.
 - Mamas saja: `gripping-swing-rope` (berdiri di samping ayunan, memegang tali ayunan erat-erat dengan kedua tangan,
   badan condong ke arah tali dengan sikap ngotot sambil menariknya pelan; ayunannya ikut tergambar; pakai `at` supaya
   tangannya meraih tali pas). Cocok di playground saat Mamas tidak mau bergantian main ayunan atau belum mau pulang.

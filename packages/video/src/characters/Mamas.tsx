@@ -50,6 +50,7 @@ import { kickArms, kickGazeY, kickHeadTilt, kickLegAngle } from './kickingBall';
 import { KickedBall } from './KickedBall';
 import { pointingArms, skyLook } from './pointingAtSky';
 import { PointingFinger } from './PointingFinger';
+import { countingNodPx, pushLeanTransform, pushingArms } from './pushingSwing';
 import { LEAN_PIVOT, ropeGripArms, ropeLean, ropeLook } from './swingRopeGrip';
 import { SwingRope } from './SwingRope';
 import { crayonArms, crayonHead } from './drawingWithCrayon';
@@ -328,6 +329,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return ropeGripArms(r.actionFrames ?? f, f);
     case 'shaking-blanket':
       return shakingBlanketArms(r.actionFrames ?? f, CHILD_BLANKET_RIG);
+    case 'pushing-swing':
+      return pushingArms(r.actionFrames ?? f);
     case 'hugging-knees':
     case 'hiding-under-blanket': {
       // both forearms wrapped around the knees in front of the chest
@@ -427,12 +430,16 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     miring += curious.tiltDeg;
     turun += curious.duckPx;
   }
-  const lookingAside = craving || blocksCollapsing || stacking || pointingBee || r.action === 'kicking-ball';
+  // pushing the swing: watching Ali, leaning into each push and nodding once per push as if counting
+  const pushFrames = r.action === 'pushing-swing' ? (r.actionFrames ?? f) : null;
+  if (pushFrames !== null) turun += countingNodPx(pushFrames);
+  const lookingAside = craving || blocksCollapsing || stacking || pointingBee || pushFrames !== null || r.action === 'kicking-ball';
   const gazeX = drawing?.gazeX ?? (lookingAside ? 1 : r.lihatX);
   // bowed over the paper while drawing, the head lifted while looking at what he draws
   if (drawing) turun += drawing.dropPx;
   let bodyTransform = sitting ? 'translate(0 64)' : undefined;
   if (pointingBee) bodyTransform = leanTransform(leanAngle(beeElapsed, f));
+  if (pushFrames !== null) bodyTransform = pushLeanTransform(pushFrames);
   // gripping the swing rope the whole body leans in towards it from the feet; the rope itself hangs straight
   const ropeFrames = r.action === 'gripping-swing-rope' ? (r.actionFrames ?? f) : null;
   const ropeLeanDeg = ropeFrames === null ? 0 : ropeLean(ropeFrames, f);
