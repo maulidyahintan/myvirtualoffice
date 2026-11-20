@@ -144,6 +144,8 @@ export const SCENE_PROPS = [
  * on his shoulders while speaking softly to him).
  * Mochi only: pushing-toy-car (pats a little blue toy car with a front paw until it rolls slowly under a sofa, then
  * creeps closer and peeks under the sofa, curious; the sofa and car are drawn with it).
+ * Mochi only: sitting-on-swing (hops lightly onto the seat of a wooden swing and sits there relaxed, its tail
+ * dangling and wagging, while the swing sways slowly; the swing is drawn with it).
  */
 export const ACTIONS = [
   'holding',
@@ -193,6 +195,7 @@ export const ACTIONS = [
   'pushing-swing',
   'pushing-toy-car',
   'shaking-hands',
+  'sitting-on-swing',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;

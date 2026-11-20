@@ -99,7 +99,10 @@ oleh template animasi Remotion milik channel.
     setelah kaget atau ketahuan; pakai expression "calm"),
     `pushing-toy-car` (menepuk-nepuk mobil mainan biru dengan kaki depan sampai mobilnya meluncur pelan ke kolong
     sofa, lalu mendekat dan mengintip ke bawah sofa dengan penasaran; sofa dan mobilnya ikut tergambar, paling
-    cocok di living-room; pakai `at` supaya tepukannya pas dengan kalimatnya)
+    cocok di living-room; pakai `at` supaya tepukannya pas dengan kalimatnya),
+    `sitting-on-swing` (melompat ringan ke dudukan ayunan kayu lalu duduk santai sambil mengibaskan ekor,
+    ayunannya bergoyang pelan; ayunannya ikut tergambar, cocok di playground / garden / yard saat Mochi
+    bersantai atau ikut bermain; pakai expression "calm")
 - Mamas/Mother/friend: `shouting` (berteriak: satu tangan di mulut, kepalan teracung; misal mengusir petir).
   Semua tokoh termasuk Mochi: `startled` (kaget: melompat lalu gemetar; cocok tepat saat petir menyambar).
 - Mamas saja: `scratching-head` (bingung: kepala miring sambil satu tangan menggaruk peci, tanda tanya kecil

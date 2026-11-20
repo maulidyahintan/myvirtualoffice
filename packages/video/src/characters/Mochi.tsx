@@ -19,6 +19,7 @@ import { MochiBehindPillow } from './Pillow';
 import { MochiOverPuddle } from './Puddle';
 import { GroomedTail, GroomingTongue } from './GroomedTail';
 import { eyesOpen, groomingHead } from './groomingTail';
+import { MochiOnSwing, SwingTail } from './Swing';
 import { MochiPushingToyCar } from './ToyCarUnderSofa';
 import { patPaw, peekPose } from './pushingToyCar';
 import type { Action } from '@kantor/shared/types';
@@ -205,7 +206,9 @@ export const Mochi: React.FC<RigProps & MochiPoseProps> = (r) => {
   };
   const miring = noiseS(f / 40, r.seed) * 6 + (expression === 'thinking' ? 12 : 0) + (r.headTiltDeg ?? 0);
   // sesekali melompat kecil kalau senang
-  const lompat = senang ? -Math.max(0, Math.sin(f / 12)) * 10 : 0;
+  // (except on the swing, where it stays seated)
+  const onSwing = r.action === 'sitting-on-swing';
+  const lompat = senang && !onSwing ? -Math.max(0, Math.sin(f / 12)) * 10 : 0;
   const grooming = r.action === 'grooming-tail';
   const elapsed = r.actionFrames ?? 0;
   // grooming: content half-shut eyes while licking, open while glancing at Mamas
@@ -219,7 +222,8 @@ export const Mochi: React.FC<RigProps & MochiPoseProps> = (r) => {
   const body = (
     <g transform={`translate(0 ${lompat})`}>
       {main ? r.heldItem === 'ball' ? <BolaMochi f={f} /> : <GulunganBenang f={f} /> : null}
-      {grooming ? null : (
+      {onSwing ? <SwingTail f={f} colors={{ fur: warna.mochi, stripe: warna.mochiBelang }} /> : null}
+      {grooming || onSwing ? null : (
         <g transform={`rotate(${r.tailWagDeg ?? 0} ${TAIL_BASE_X} ${TAIL_BASE_Y})`}>
           <path d={jalurEkor(f, kaget || senang)} stroke={warna.mochiBelang} strokeWidth={kaget ? 30 : 24} fill="none" strokeLinecap="round" strokeLinejoin="round" />
           <path d={jalurEkor(f, kaget || senang)} stroke={warna.mochi} strokeWidth={kaget ? 24 : 18} fill="none" strokeLinecap="round" strokeLinejoin="round" />
@@ -302,5 +306,6 @@ export const Mochi: React.FC<RigProps & MochiPoseProps> = (r) => {
       </g>
     </g>
   );
+  if (onSwing) return <MochiOnSwing elapsed={elapsed}>{body}</MochiOnSwing>;
   return pushing ? <MochiPushingToyCar elapsed={elapsed} renderMochi={() => body} /> : body;
 };
