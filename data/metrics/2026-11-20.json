@@ -1,8 +1,8 @@
 {
   "date": "2026-11-20",
-  "takenAt": "2026-11-20T05:03:35.764Z",
+  "takenAt": "2026-11-20T11:01:05.460Z",
   "youtube": {
-    "subscribers": 109,
+    "subscribers": 110,
     "watchHours365": 58.7,
     "shortsViews90": 15726,
     "recent": {
@@ -15,7 +15,7 @@
   "facebook": {
     "followers": 3,
     "videoViews": 87,
-    "activeVideos": 35,
+    "activeVideos": 37,
     "minutesViewed60": null
   }
 }

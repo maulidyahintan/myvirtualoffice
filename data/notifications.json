@@ -1,5 +1,14 @@
 [
   {
+    "id": "7f99a08f-e954-45d9-a14f-99e464750032",
+    "time": "2026-11-20T05:24:46.629Z",
+    "kind": "error",
+    "title": "Aksi \"drawing-with-crayon\" belum bisa digabung",
+    "message": "Belum bisa digabung: Auto-merging packages/agents/prompts/sutradara.md\nCONFLICT (content): Merge conflict in packages/agents/prompts/sutradara.md\nAuto-merging packages/shared/src/channel.test.ts\nCONFLICT (content): Merge conflict in packages/shared/src/channel.test.ts\nAuto-merging packages/shared/sr",
+    "link": "/action-requests",
+    "read": true
+  },
+  {
     "id": "ee4dc840-f0c5-4575-bb8f-5809c40efb53",
     "time": "2026-11-17T10:51:19.336Z",
     "kind": "error",
