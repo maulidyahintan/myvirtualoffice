@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { actionSlug, mergeActionRequest, type ActionRequest } from './actionRequests.ts';
+import { actionSlug, mergeActionRequest, sceneUsesAction, type ActionRequest } from './actionRequests.ts';
 
 const NOW = '2026-11-14T10:00:00.000Z';
 
@@ -39,5 +39,16 @@ describe('mergeActionRequest', () => {
     expect(mergeActionRequest(failed, incoming, { episodeId: 'ep-3', scene: 2 }, NOW).status).toBe('requested');
     const building: ActionRequest = { ...failed, status: 'building' };
     expect(mergeActionRequest(building, incoming, { episodeId: 'ep-3', scene: 2 }, NOW).status).toBe('building');
+  });
+});
+
+describe('sceneUsesAction', () => {
+  it('is true once the scene has the action', () => {
+    expect(sceneUsesAction({ actions: [{ character: 'mamas', action: 'swinging' as never }] }, 'swinging')).toBe(true);
+  });
+
+  it('is false for a scene without it, or no scene at all', () => {
+    expect(sceneUsesAction({ actions: [] }, 'swinging')).toBe(false);
+    expect(sceneUsesAction(undefined, 'swinging')).toBe(false);
   });
 });

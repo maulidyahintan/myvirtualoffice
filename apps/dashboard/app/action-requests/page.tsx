@@ -6,6 +6,7 @@ import {
   listActionRequests,
   speakerNames,
   loadConfig,
+  sceneUsesAction,
   type ActionRequest,
   type ActionRequestStatus,
 } from '@kantor/shared';
@@ -23,6 +24,15 @@ const BADGE: Record<ActionRequestStatus, string> = {
   rejected: '',
   failed: 'error',
 };
+
+/** The scene (1-based) of an episode, if the episode and scene still exist. */
+function sceneOf(id: string, scene: number) {
+  try {
+    return getEpisode(id).scenes?.[scene - 1];
+  } catch {
+    return undefined; // the episode was deleted meanwhile
+  }
+}
 
 function episodeTitle(id: string): string {
   try {
@@ -106,7 +116,10 @@ function RequestCard({ request }: { request: ActionRequest }) {
             <span>
               Dibutuhkan di <Link href={`/episode/${ref.episodeId}`}>{episodeTitle(ref.episodeId)}</Link> · adegan {ref.scene}
             </span>
-            {request.status === 'approved' ? (
+            {request.status === 'approved' && sceneUsesAction(sceneOf(ref.episodeId, ref.scene), request.name) ? (
+              <span className="badge sibuk">✓ sudah dipakai</span>
+            ) : null}
+            {request.status === 'approved' && !sceneUsesAction(sceneOf(ref.episodeId, ref.scene), request.name) ? (
               <form action={applyNewAction}>
                 <input type="hidden" name="nama" value={request.name} />
                 <input type="hidden" name="id" value={ref.episodeId} />

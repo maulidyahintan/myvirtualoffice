@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { ACTIONS } from './constants.ts';
 import { paths } from './store.ts';
-import type { Character } from './types.ts';
+import type { Character, Scene } from './types.ts';
 
 export const ACTION_REQUEST_STATUSES = ['requested', 'building', 'ready', 'approved', 'rejected', 'failed'] as const;
 export type ActionRequestStatus = (typeof ACTION_REQUEST_STATUSES)[number];
@@ -93,6 +93,11 @@ const dir = () => {
   fs.mkdirSync(d, { recursive: true });
   return d;
 };
+
+/** Whether a scene already uses the action (the Director put it in after "Pakai di adegan"). */
+export function sceneUsesAction(scene: Pick<Scene, 'actions'> | undefined, action: string): boolean {
+  return Boolean(scene?.actions?.some((step) => step.action === action));
+}
 
 export function listActionRequests(): ActionRequest[] {
   return fs
