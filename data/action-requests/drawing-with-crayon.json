@@ -10,10 +10,9 @@
       "scene": 1
     }
   ],
-  "status": "ready",
+  "status": "approved",
   "created": "2026-11-19T10:26:37.404Z",
-  "updated": "2026-11-19T10:47:41.970Z",
-  "note": "Aksi baru `drawing-with-crayon` sudah siap, khusus untuk Mamas. Ia duduk bersila di atas rumput dengan selembar kertas di depannya dan krayon merah di tangan kanan, lalu menggores pelan-pelan sambil menunduk. Gambar bunga kecil (batang, kelopak, daun, lalu matahari kecil) muncul sedikit demi sedikit. Kira-kira tiap 3,5 detik ia mengangkat kepala dengan lembut dan menatap ke samping ke benda yang sedang digambarnya, lalu menunduk dan menggambar lagi. Typecheck ketiga paket dan semua 508 test lolos. Gerakannya belum saya lihat dalam bentuk render, jadi tolong cek klip contohnya.",
-  "branch": "action/drawing-with-crayon",
+  "updated": "2026-11-20T10:23:27.305Z",
+  "note": "Sudah digabung ke proyek dan siap dipakai Sutradara.",
   "sample": "aksi-drawing-with-crayon.mp4"
 }

@@ -1,0 +1,18 @@
+{
+  "name": "shaking-hands",
+  "description": "Mamas mengulurkan tangan kanan dan bersalaman dengan Ali, kedua anak sedikit condong ke depan dengan ceria, tangan digoyang pelan dua kali.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "kalah-main-bola-dari-ali-mamas-marah-bac-4015",
+      "scene": 4
+    }
+  ],
+  "status": "approved",
+  "created": "2026-11-20T05:19:28.739Z",
+  "updated": "2026-11-20T10:31:14.839Z",
+  "note": "Sudah digabung ke proyek dan siap dipakai Sutradara.",
+  "sample": "aksi-shaking-hands.mp4"
+}

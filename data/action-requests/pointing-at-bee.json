@@ -10,10 +10,9 @@
       "scene": 1
     }
   ],
-  "status": "ready",
+  "status": "approved",
   "created": "2026-11-19T10:26:40.094Z",
-  "updated": "2026-11-19T10:47:46.692Z",
-  "note": "Aksi `pointing-at-bee` sudah jadi. Mamas pelan-pelan membungkuk sedikit ke arah bunga merah muda di depannya. Kepalanya miring dan matanya melihat ke bawah, lalu tangan kanannya terangkat menunjuk dengan jari telunjuk. Lebah kecil bergaris kuning mula-mula hinggap di atas bunga, lalu terbang pelan memutari bunga satu putaran tiap 5 detik, lewat di depan lalu di belakangnya. Jari Mamas ikut bergerak lembut mengikuti lebah. Semua pengecekan tipe dan test lolos. Catatan: bunganya berdiri sekitar 50 px di luar sisi kanan kotak gambar Mamas, jadi jangan menaruh tokoh lain tepat di kanannya.",
-  "branch": "action/pointing-at-bee",
+  "updated": "2026-11-20T05:24:34.727Z",
+  "note": "Sudah digabung ke proyek dan siap dipakai Sutradara.",
   "sample": "aksi-pointing-at-bee.mp4"
 }

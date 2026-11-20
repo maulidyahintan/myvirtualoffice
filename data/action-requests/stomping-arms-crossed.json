@@ -1,0 +1,18 @@
+{
+  "name": "stomping-arms-crossed",
+  "description": "Mamas berdiri membelakangi gawang, bahu turun, kedua tangan terlipat di dada, lalu menghentakkan kaki pelan dua kali tanda kesal (tidak berteriak).",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "kalah-main-bola-dari-ali-mamas-marah-bac-4015",
+      "scene": 1
+    }
+  ],
+  "status": "approved",
+  "created": "2026-11-20T05:19:28.739Z",
+  "updated": "2026-11-20T10:34:18.339Z",
+  "note": "Sudah digabung ke proyek dan siap dipakai Sutradara.",
+  "sample": "aksi-stomping-arms-crossed.mp4"
+}
