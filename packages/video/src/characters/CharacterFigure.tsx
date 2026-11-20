@@ -12,6 +12,7 @@ import { handshakeLean } from './shakingHands';
 import { shoutMouth, startleJump, startleTremble } from './reactions';
 import { sobBounce } from './emotion';
 import { Sofa } from './Sofa';
+import { PushedSwing } from './PushedSwing';
 
 /** Cara karakter muncul di adegan. */
 export type Entrance = 'kiri' | 'kanan' | 'muncul' | 'ada';
@@ -174,6 +175,8 @@ export const CharacterFigure: React.FC<Props> = ({
       }}
     >
       <ellipse cx={120} cy={392} rx={(78 + napas * 2) * (1 - naik / 120)} ry={10} fill="rgba(0,0,0,0.15)" />
+      {/* behind the body and outside its sway, so Ali's swing hangs still behind the pushing child */}
+      {action === 'pushing-swing' && <PushedSwing elapsed={frame - actionStart} f={f} />}
       <g transform={`translate(${goyang} ${-naik}) rotate(${lean} 120 392) translate(120 392) scale(${sx} ${sy}) translate(-120 -392)`}>
         {id === 'mamas' && <Mamas {...rig} />}
         {id === 'mother' && <Mother {...rig} />}

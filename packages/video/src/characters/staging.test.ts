@@ -77,6 +77,14 @@ describe('stageInteractions', () => {
     expect(stageInteractions(scene(['mamas', 'friend']), { hasBed: false }).handshakeGiver).toBeUndefined();
   });
 
+  it('picks Mamas as the child whose shoulders Mother holds, else the friend, and nobody without a child', () => {
+    const holding = [{ character: 'mother' as const, action: 'holding-shoulders' as const }];
+    expect(stageInteractions(scene(['friend', 'mother', 'mamas'], holding), { hasBed: false }).heldByShoulders).toBe('mamas');
+    expect(stageInteractions(scene(['mother', 'friend'], holding), { hasBed: false }).heldByShoulders).toBe('friend');
+    expect(stageInteractions(scene(['mother'], holding), { hasBed: false }).heldByShoulders).toBeUndefined();
+    expect(stageInteractions(scene(['mother', 'mamas']), { hasBed: false }).heldByShoulders).toBeUndefined();
+  });
+
   it('ignores actions of characters that are not in the scene', () => {
     const s = scene(['mamas'], [{ character: 'mochi', action: 'licking' }]);
     expect(stageInteractions(s, { hasBed: false }).carrier).toBeUndefined();
