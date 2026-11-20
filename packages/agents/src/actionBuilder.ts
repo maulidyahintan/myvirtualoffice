@@ -22,7 +22,7 @@ import {
   type Scene,
 } from '@kantor/shared';
 import { toolDecision } from './actionGuard.ts';
-import { gitFailure, mergeTreeConflicts } from './actionMerge.ts';
+import { gitFailure, isStaleMergeLock, mergeTreeConflicts } from './actionMerge.ts';
 
 const run = promisify(execFile);
 const MAX_OUTPUT_BYTES = 20 * 1024 * 1024;
@@ -252,8 +252,42 @@ async function syncWithProject(request: ActionRequest, branch: string) {
   if (pending) await git(['commit', '-q', '--no-edit', '-m', message, '-m', CO_AUTHOR], worktree);
 }
 
-/** Merge an approved action into the project and tell the episodes that asked for it. */
+const MERGE_LOCK_POLL_MS = 3000;
+const mergeLockDir = () => path.join(paths.data(), '.action-merge.lock');
+
+/**
+ * Approvals merge one at a time: several approved together each checked the project before the others had
+ * merged, then clashed. The lock is a directory (created atomically); one left by a crash goes stale.
+ */
+async function withMergeLock<T>(work: () => Promise<T>): Promise<T> {
+  const lock = mergeLockDir();
+  for (;;) {
+    try {
+      fs.mkdirSync(lock);
+      break;
+    } catch {
+      // another approval is merging: wait for it, unless its lock was left behind by a crash
+      const takenAt = fs.statSync(lock, { throwIfNoEntry: false })?.mtimeMs;
+      if (takenAt !== undefined && isStaleMergeLock(takenAt, Date.now())) fs.rmSync(lock, { recursive: true, force: true });
+      else await new Promise((resolve) => setTimeout(resolve, MERGE_LOCK_POLL_MS));
+    }
+  }
+  try {
+    return await work();
+  } finally {
+    fs.rmSync(lock, { recursive: true, force: true });
+  }
+}
+
+/** Merge an approved action into the project (one approval at a time) and tell the episodes that asked for it. */
 export async function approveActionRequest(name: string) {
+  const request = getActionRequest(name);
+  if (!request?.branch || request.status !== 'ready') throw new Error(`Aksi ${name} belum siap digabung`);
+  updateActionRequest(name, { note: 'Menunggu giliran digabung (aksi lain sedang digabung)…' });
+  await withMergeLock(() => mergeApprovedAction(name));
+}
+
+async function mergeApprovedAction(name: string) {
   const request = getActionRequest(name);
   if (!request?.branch || request.status !== 'ready') throw new Error(`Aksi ${name} belum siap digabung`);
   // a branch merged by hand (e.g. after resolving a conflict with another new action) only needs tidying up
@@ -264,6 +298,7 @@ export async function approveActionRequest(name: string) {
   try {
     if (!alreadyMerged) {
       // built from an older version of the project: bring it up to date first, so the merge itself is clean
+      updateActionRequest(name, { note: 'Menggabungkan aksi ke proyek…' });
       const preview = await git(['merge-tree', '--write-tree', '--name-only', 'HEAD', request.branch]).catch((error: { stdout?: string }) => ({ stdout: error.stdout ?? '' }));
       if (mergeTreeConflicts(preview.stdout).length) {
         updateActionRequest(name, { note: 'Menyesuaikan aksi dengan versi proyek terbaru (ada bentrokan dengan aksi atau fitur lain)…' });
