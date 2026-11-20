@@ -128,6 +128,8 @@ export const SCENE_PROPS = [
  * nonchalant, now and then glancing at Mamas as if nothing happened; e.g. pretending to be busy after a fright).
  * Mamas only: pointing-at-sky (looks up happily, raises one hand high and points at the sky towards the crescent
  * moon, bobbing softly on tiptoe).
+ * Mochi only: pushing-toy-car (pats a little blue toy car with a front paw until it rolls slowly under a sofa, then
+ * creeps closer and peeks under the sofa, curious; the sofa and car are drawn with it).
  */
 export const ACTIONS = [
   'holding',
@@ -169,6 +171,7 @@ export const ACTIONS = [
   'shaking-pillow',
   'grooming-tail',
   'pointing-at-sky',
+  'pushing-toy-car',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;
