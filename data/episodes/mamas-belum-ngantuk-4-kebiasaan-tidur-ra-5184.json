@@ -1,7 +1,7 @@
 {
   "id": "mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184",
   "created": "2026-11-16T10:18:01.203Z",
-  "modified": "2026-11-18T01:50:14.658Z",
+  "modified": "2026-11-20T10:40:00.871Z",
   "status": "needs_audio",
   "idea": {
     "title": "Mamas Belum Ngantuk: 4 Kebiasaan Tidur Rasulullah ﷺ bersama Ibu",
@@ -378,6 +378,96 @@
       "time": "2026-11-18T01:50:14.658Z",
       "by": "video-creator",
       "message": "Adegan 10 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-20T05:15:11.033Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-20T05:15:14.303Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 15 adegan dengan suara AI gratis (adegan 14 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-11-20T05:15:14.315Z",
+      "by": "pengisi-suara",
+      "message": "0 adegan diisi suara AI · berhenti: Jatah suara AI gratis hari ini sudah habis (±10 adegan per model per hari); terisi lagi hari ini pukul 15.00 WIB (±2 jam 45 menit lagi) · rekam sendiri adegan 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16"
+    },
+    {
+      "time": "2026-11-20T05:16:11.615Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 14 diupload"
+    },
+    {
+      "time": "2026-11-20T05:17:00.987Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 14 diubah; rekamannya perlu direkam ulang"
+    },
+    {
+      "time": "2026-11-20T05:17:22.097Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 14 diupload"
+    },
+    {
+      "time": "2026-11-20T10:38:07.046Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-20T10:38:08.191Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 15 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-11-20T10:38:15.626Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/15)"
+    },
+    {
+      "time": "2026-11-20T10:38:28.590Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/15)"
+    },
+    {
+      "time": "2026-11-20T10:38:42.416Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/15)"
+    },
+    {
+      "time": "2026-11-20T10:38:57.096Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (4/15)"
+    },
+    {
+      "time": "2026-11-20T10:39:09.787Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 5 diisi suara AI (5/15)"
+    },
+    {
+      "time": "2026-11-20T10:39:18.413Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 6 diisi suara AI (6/15)"
+    },
+    {
+      "time": "2026-11-20T10:39:28.171Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 7 diisi suara AI (7/15)"
+    },
+    {
+      "time": "2026-11-20T10:39:43.472Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 8 diisi suara AI (8/15)"
+    },
+    {
+      "time": "2026-11-20T10:39:57.457Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 9 diisi suara AI (9/15)"
+    },
+    {
+      "time": "2026-11-20T10:40:00.871Z",
+      "by": "pengisi-suara",
+      "message": "9 adegan diisi suara AI · berhenti: Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 20 menit lagi) · rekam sendiri adegan 10, 11, 12, 13, 15, 16"
     }
   ],
   "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
@@ -466,7 +556,7 @@
       {
         "type": "prayer",
         "speaker": "mamas",
-        "narration": "Bismikallāhumma amūtu wa aḥyā.",
+        "narration": "Allahumma bismika amūtu wa aḥyā",
         "visualDirection": "bedroom-night: close-up Mamas berbaring miring ke kanan membaca doa dengan mata setengah terpejam, cahaya lampu tidur lembut."
       },
       {
@@ -1066,7 +1156,7 @@
     {
       "type": "prayer",
       "speaker": "mamas",
-      "narration": "Bismikallāhumma amūtu wa aḥyā.",
+      "narration": "Allahumma bismika amūtu wa aḥyā",
       "background": "bedroom-night",
       "characters": [
         "mamas"
@@ -1196,5 +1286,71 @@
       "kartun islami anak"
     ],
     "thumbnailText": "Belum Ngantuk?"
+  },
+  "audioPerScene": [
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-1-ai-mwouiqfd.wav",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-2-ai-mwouj0fh.wav",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-3-ai-mwoujb3i.wav",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-4-ai-mwoujmf9.wav",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-5-ai-mwoujw7s.wav",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-6-ai-mwouk2vg.wav",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-7-ai-mwoukaeg.wav",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-8-ai-mwoukm7h.wav",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-9-ai-mwoukwzz.wav",
+    null,
+    null,
+    null,
+    null,
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-14-mwoj22b0.mp3",
+    null,
+    null
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "recordingMode": "per-scene",
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "aiVoiceModels": {
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-1-ai-mwouiqfd.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-2-ai-mwouj0fh.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-3-ai-mwoujb3i.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-4-ai-mwoujmf9.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-5-ai-mwoujw7s.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-6-ai-mwouk2vg.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-7-ai-mwoukaeg.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-8-ai-mwoukm7h.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-9-ai-mwoukwzz.wav": "gemini-2.5-flash-preview-tts"
   }
 }
