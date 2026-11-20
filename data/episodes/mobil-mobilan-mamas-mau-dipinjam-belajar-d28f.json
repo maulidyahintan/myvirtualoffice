@@ -1,7 +1,7 @@
 {
   "id": "mobil-mobilan-mamas-mau-dipinjam-belajar-d28f",
   "created": "2026-11-04T01:25:32.576Z",
-  "modified": "2026-11-18T06:46:14.194Z",
+  "modified": "2026-11-20T11:09:18.451Z",
   "status": "scheduled",
   "idea": {
     "title": "Mobil-Mobilan Mamas Mau Dipinjam! Belajar Berbagi",
@@ -1353,7 +1353,6 @@
     }
   },
   "derivatives": [
-    "belajar-berbagi-mainan-mamas-senang-kala-34b0",
     "hadits-berbagi-untuk-anak-ingin-teman-ba-38c7"
   ]
 }
