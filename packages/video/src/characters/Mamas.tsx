@@ -55,6 +55,10 @@ import { LEAN_PIVOT, ropeGripArms, ropeLean, ropeLook } from './swingRopeGrip';
 import { SwingRope } from './SwingRope';
 import { crayonArms, crayonHead } from './drawingWithCrayon';
 import { Crayon, CrayonDrawing, GrassPatch } from './CrayonDrawing';
+import { handshakeArms } from './shakingHands';
+
+/** Without a known start the hands are already clasped after the shake. */
+const HANDS_CLASPED = Number.POSITIVE_INFINITY;
 
 // Mamas: anak laki-laki ±4 tahun. Peci rajut biru, baju koko putih
 // berkerah abu-abu, kancing kayu, panel bawah abu-abu bermotif, saku di dada.
@@ -325,6 +329,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return beePointingArms(r.actionFrames ?? BEE_CIRCLING, f);
     case 'pointing-at-sky':
       return pointingArms(r.actionFrames ?? f, f);
+    case 'shaking-hands':
+      return handshakeArms(r.actionFrames ?? HANDS_CLASPED, r.handshakeSide ?? 1);
     case 'gripping-swing-rope':
       return ropeGripArms(r.actionFrames ?? f, f);
     case 'shaking-blanket':
@@ -434,7 +440,9 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   const pushFrames = r.action === 'pushing-swing' ? (r.actionFrames ?? f) : null;
   if (pushFrames !== null) turun += countingNodPx(pushFrames);
   const lookingAside = craving || blocksCollapsing || stacking || pointingBee || pushFrames !== null || r.action === 'kicking-ball';
-  const gazeX = drawing?.gazeX ?? (lookingAside ? 1 : r.lihatX);
+  let gazeX = drawing?.gazeX ?? (lookingAside ? 1 : r.lihatX);
+  // shaking hands, the child looks at the friend whose hand it holds
+  if (r.action === 'shaking-hands') gazeX = r.handshakeSide ?? 1;
   // bowed over the paper while drawing, the head lifted while looking at what he draws
   if (drawing) turun += drawing.dropPx;
   let bodyTransform = sitting ? 'translate(0 64)' : undefined;

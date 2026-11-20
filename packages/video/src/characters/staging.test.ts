@@ -68,6 +68,15 @@ describe('stageInteractions', () => {
     expect(stageInteractions(scene(['mother', 'mamas']), { hasBed: false }).dried).toBeUndefined();
   });
 
+  it('lets the friend take the hand Mamas holds out to shake, but only when the friend is free', () => {
+    const shaking = [{ character: 'mamas' as const, action: 'shaking-hands' as const }];
+    expect(stageInteractions(scene(['mamas', 'friend'], shaking), { hasBed: false })).toMatchObject({ handshakeGiver: 'mamas', handshakePartner: 'friend' });
+    expect(stageInteractions(scene(['mamas'], shaking), { hasBed: false }).handshakePartner).toBeUndefined();
+    const busy = [...shaking, { character: 'friend' as const, action: 'carrying-cat' as const }];
+    expect(stageInteractions(scene(['mamas', 'friend'], busy), { hasBed: false }).handshakePartner).toBeUndefined();
+    expect(stageInteractions(scene(['mamas', 'friend']), { hasBed: false }).handshakeGiver).toBeUndefined();
+  });
+
   it('picks Mamas as the child whose shoulders Mother holds, else the friend, and nobody without a child', () => {
     const holding = [{ character: 'mother' as const, action: 'holding-shoulders' as const }];
     expect(stageInteractions(scene(['friend', 'mother', 'mamas'], holding), { hasBed: false }).heldByShoulders).toBe('mamas');

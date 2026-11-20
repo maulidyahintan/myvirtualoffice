@@ -20,6 +20,7 @@ import { MOTHER_KNEEL_DROP } from './characters/Mother';
 import { MOTHER_RIG_HEIGHT, TOWEL_CHILD_OFFSET_RIG } from './characters/towelMotion';
 import { SHOULDERS_CHILD_OFFSET_RIG } from './characters/holdingShoulders';
 import { approach, bedClimbY, childApproachGoal, hugArmAims } from './characters/interactions';
+import { handshakePair } from './characters/shakingHands';
 import { drawOrder, mochiLeavesRow, rowAtStart, stageInteractions } from './characters/staging';
 import { FRONT_DOOR, FrontDoor } from './backgrounds/HouseFront';
 import { DOOR_STANCE_X, doorOpen, doorReach, placeAroundDoor } from './backgrounds/door';
@@ -749,6 +750,11 @@ export const SceneView: React.FC<{
   if (iIbu >= 0 && iDipegangBahu >= 0) xs[iDipegangBahu] = xs[iIbu] + (SHOULDERS_CHILD_OFFSET_RIG * tinggiDari('mother')) / MOTHER_RIG_HEIGHT;
   // the child Mother touches with her own arms (towel, hands on the shoulders) is drawn behind her
   const iDisentuh = iDikeringkan >= 0 ? iDikeringkan : iDipegangBahu;
+  // shaking hands: the two children stand close enough for their reaching hands to meet
+  const iSalam = staging.handshakeGiver ? urut.indexOf(staging.handshakeGiver) : -1;
+  const iDisalami = staging.handshakePartner ? urut.indexOf(staging.handshakePartner) : -1;
+  const salaman = iSalam >= 0 && iDisalami >= 0 ? handshakePair(xs[iSalam], xs[iDisalami], { giver: tinggiDari(urut[iSalam]), partner: tinggiDari(urut[iDisalami]) }) : undefined;
+  if (salaman) [xs[iSalam], xs[iDisalami]] = [salaman.giverX, salaman.partnerX];
   // a child walking up to someone (action 'approaching'): from its spot to beside them, legs stepping
   const jalanAnak = new Map<number, { step: number | null; facing: -1 | 1 }>();
   urut.forEach((id, i) => {
@@ -999,14 +1005,17 @@ export const SceneView: React.FC<{
               (Boolean(staging.heldByShoulders) && (id === 'mother' || id === staging.heldByShoulders));
             // someone sitting (hugging the knees, under a blanket) is already there instead of walking in
             const duduk = SITTING_ACTIONS.includes(aktif.actions?.find((a) => a.character === id)?.action ?? 'holding');
-            const masuk: Entrance = sebelumnya.includes(id) || dalamPelukan || disentuh || i === iPembuka || duduk ? 'ada' : vertikal || xs[i] === 960 ? 'muncul' : xs[i] < 960 ? 'kiri' : 'kanan';
+            // the two children shaking hands already stand together and move as one pair
+            const bersalaman = Boolean(salaman) && (i === iSalam || i === iDisalami);
+            const sisiSalam = i === iDisalami ? salaman?.partnerSide : salaman?.side;
+            const masuk: Entrance = sebelumnya.includes(id) || dalamPelukan || disentuh || bersalaman || i === iPembuka || duduk ? 'ada' : vertikal || xs[i] === 960 ? 'muncul' : xs[i] < 960 ? 'kiri' : 'kanan';
             const aksiIni = aktif.actions?.find((a) => a.character === id);
             const gaya = gerakHidup(id, i, frame, {
               bicara: data.speaker === id,
               mendengar: i !== iPembicara && iPembicara >= 0,
               lihatX,
               // the hug pair stays still, so Mother's arm stays on the child's shoulders
-              beraksi: (!!aksiIni && aksiIni.action !== 'circling') || dalamPelukan || disentuh,
+              beraksi: (!!aksiIni && aksiIni.action !== 'circling') || dalamPelukan || disentuh || bersalaman,
               aksi: aksiIni?.action,
             });
             if (gaya.lihatX !== undefined) lihatX = gaya.lihatX;
@@ -1047,11 +1056,13 @@ export const SceneView: React.FC<{
                   offset={i * 37}
                   lihatX={lihatX}
                   masuk={masuk}
-                  action={aksiIni?.action}
+                  action={bersalaman ? 'shaking-hands' : aksiIni?.action}
                   heldItem={aksiIni?.heldItem}
                   carriedCat={staging.carrier === id ? staging.carriedCat : undefined}
                   reach={i === iPembuka ? doorReach(sejakPintu) : undefined}
-                  actionStart={startOf(id)}
+                  // the friend takes the hand in step with Mamas, so both hands shake together
+                  actionStart={bersalaman ? startOf(urut[iSalam]) : startOf(id)}
+                  handshakeSide={bersalaman ? sisiSalam : undefined}
                   listening={iPembicara >= 0 && i !== iPembicara}
                   langkah={jalanAnak.get(i)?.step ?? undefined}
                 />
