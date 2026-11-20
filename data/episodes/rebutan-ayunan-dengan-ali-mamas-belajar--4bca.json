@@ -1,7 +1,7 @@
 {
   "id": "rebutan-ayunan-dengan-ali-mamas-belajar--4bca",
   "created": "2026-11-17T05:12:26.751Z",
-  "modified": "2026-11-19T05:11:19.956Z",
+  "modified": "2026-11-19T10:29:11.377Z",
   "status": "needs_audio",
   "idea": {
     "title": "Rebutan Ayunan dengan Ali! Mamas Belajar Antri dan Sabar",
@@ -122,6 +122,116 @@
       "time": "2026-11-19T05:11:19.956Z",
       "by": "orchestrator",
       "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-11-19T10:21:19.334Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-19T10:21:20.249Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 15 adegan dengan suara AI gratis (adegan 14 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-11-19T10:21:30.419Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/15)"
+    },
+    {
+      "time": "2026-11-19T10:25:09.673Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 14 diupload"
+    },
+    {
+      "time": "2026-11-19T10:25:18.026Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-19T10:25:19.042Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 14 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-11-19T10:25:25.247Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (1/14)"
+    },
+    {
+      "time": "2026-11-19T10:25:31.873Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (2/14)"
+    },
+    {
+      "time": "2026-11-19T10:25:41.739Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (3/14)"
+    },
+    {
+      "time": "2026-11-19T10:25:42.036Z",
+      "by": "pengisi-suara",
+      "message": "3 adegan diisi suara AI · berhenti: Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 34 menit lagi) · rekam sendiri adegan 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16"
+    },
+    {
+      "time": "2026-11-19T10:28:04.989Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-19T10:28:05.849Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 11 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-11-19T10:28:05.857Z",
+      "by": "pengisi-suara",
+      "message": "0 adegan diisi suara AI · berhenti: Episode ini sudah memakai suara model utama, dan jatahnya habis hari ini; supaya suaranya tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 32 menit lagi) · rekam sendiri adegan 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16"
+    },
+    {
+      "time": "2026-11-19T10:28:41.923Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-19T10:28:42.890Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 11 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-11-19T10:28:42.899Z",
+      "by": "pengisi-suara",
+      "message": "0 adegan diisi suara AI · berhenti: Episode ini sudah memakai suara model utama, dan jatahnya habis hari ini; supaya suaranya tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 31 menit lagi) · rekam sendiri adegan 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16"
+    },
+    {
+      "time": "2026-11-19T10:29:01.349Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-19T10:29:02.262Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 11 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-11-19T10:29:02.271Z",
+      "by": "pengisi-suara",
+      "message": "0 adegan diisi suara AI · berhenti: Episode ini sudah memakai suara model utama, dan jatahnya habis hari ini; supaya suaranya tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 31 menit lagi) · rekam sendiri adegan 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16"
+    },
+    {
+      "time": "2026-11-19T10:29:10.560Z",
+      "by": "pemilik",
+      "message": "Minta adegan 5 diisi suara AI"
+    },
+    {
+      "time": "2026-11-19T10:29:11.368Z",
+      "by": "pengisi-suara",
+      "message": "Membuat suara AI untuk adegan 5"
+    },
+    {
+      "time": "2026-11-19T10:29:11.377Z",
+      "by": "pengisi-suara",
+      "message": "0 adegan diisi suara AI · berhenti: Episode ini sudah memakai suara model utama, dan jatahnya habis hari ini; supaya suaranya tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 31 menit lagi) · rekam sendiri adegan 5"
     }
   ],
   "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
@@ -748,5 +858,66 @@
       "cerita anak 4-6 tahun"
     ],
     "thumbnailText": "Ayo Gantian, Ya!"
-  }
+  },
+  "audioPerScene": [
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-1-ai-mwnehc4y.wav",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-2-ai-mwnemdby.wav",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-3-ai-mwnemig0.wav",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-4-ai-mwnemq22.wav",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-14-mwnem1bb.mp3",
+    null,
+    null
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "aiVoiceModels": {
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-1-ai-mwnehc4y.wav": "gemini-3.1-flash-tts-preview",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-2-ai-mwnemdby.wav": "gemini-3.1-flash-tts-preview",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-3-ai-mwnemig0.wav": "gemini-3.1-flash-tts-preview",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-4-ai-mwnemq22.wav": "gemini-3.1-flash-tts-preview"
+  },
+  "recordingMode": "per-scene"
 }
