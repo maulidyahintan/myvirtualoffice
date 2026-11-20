@@ -85,11 +85,26 @@ export const BeeGarden: React.FC = () => (
     {[640, 820, 1000, 1360, 1520, 1720].map((x, i) => (
       <BungaGoyang key={x} x={x} y={900 + (i % 2) * 40} warnaKelopak={['#F7A6C1', '#FFD36E', '#C9A6F7'][i % 3]} i={i} />
     ))}
-    <Bee seed={7} x={820} y={820} radiusX={70} radiusY={50} />
-    <Bee seed={8} x={1440} y={830} radiusX={90} radiusY={50} />
-    <Bee seed={9} x={1700} y={800} radiusX={60} radiusY={40} />
     <DaunJatuh jumlah={4} warnaDaun="#7CBF6E" />
   </>
+);
+
+/**
+ * Bees drawn in front of the characters (on the same stage and camera), buzzing just above Mamas and Mother and
+ * between them: low bees by the flowers were hidden by the characters, the bushes and the subtitles.
+ */
+const BEES_ABOVE_CHARACTERS = [
+  { seed: 7, x: 760, y: 300, radiusX: 80, radiusY: 45 },
+  { seed: 8, x: 1060, y: 340, radiusX: 70, radiusY: 40 },
+  { seed: 9, x: 1420, y: 300, radiusX: 80, radiusY: 45 },
+];
+
+export const BeesAboveCharacters: React.FC = () => (
+  <svg viewBox={`0 0 ${W} ${H}`} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', overflow: 'visible', pointerEvents: 'none' }}>
+    {BEES_ABOVE_CHARACTERS.map((bee) => (
+      <Bee key={bee.seed} {...bee} scale={1.3} />
+    ))}
+  </svg>
 );
 
 const CELL_RADIUS = 58;
