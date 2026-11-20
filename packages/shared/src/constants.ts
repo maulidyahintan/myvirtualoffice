@@ -124,10 +124,16 @@ export const SCENE_PROPS = [
  * down; after a strong flap the blanket floats softly up, then slowly falls; e.g. beside the bed).
  * Mamas only: shaking-pillow (holds a pillow by its top corners with both hands, lifts it slowly and gives it one
  * soft flap over the bed, a few fluffs floating off, then holds it still).
+ * Mochi only: jumping-over-puddle (trots up to a small puddle on the ground, hops lightly over it, lands softly on
+ * the far side, then looks back at the puddle while its tail wags gently; the puddle is drawn with it).
  * Mochi only: grooming-tail (sits, pulls its orange tail round to the front with a front paw and slowly licks it,
  * nonchalant, now and then glancing at Mamas as if nothing happened; e.g. pretending to be busy after a fright).
+ * Mamas only: pointing-at-bee (leans forward a little, curious, and points at a small bee resting on a flower in front
+ * of him; the bee takes off and slowly circles the flower while his finger follows it; the flower and bee are drawn with him).
  * Mamas only: pointing-at-sky (looks up happily, raises one hand high and points at the sky towards the crescent
  * moon, bobbing softly on tiptoe).
+ * Mamas only: drawing-with-crayon (sits cross-legged on the grass with a sheet of paper in front of him, slowly
+ * scribbling with a crayon, now and then lifting his head to look at what he is drawing, then drawing on).
  * Mamas only: gripping-swing-rope (stands beside a swing, holding its rope tightly with both hands and leaning in
  * towards it, stubborn, giving it slow soft tugs; the swing is drawn with him).
  */
@@ -169,8 +175,11 @@ export const ACTIONS = [
   'performing-salah',
   'shaking-blanket',
   'shaking-pillow',
+  'jumping-over-puddle',
   'grooming-tail',
   'pointing-at-sky',
+  'pointing-at-bee',
+  'drawing-with-crayon',
   'gripping-swing-rope',
 ] as const;
 

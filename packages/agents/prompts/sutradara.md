@@ -89,6 +89,9 @@ oleh template animasi Remotion milik channel.
     `hiding-behind-pillow` (menyelinap pelan sambil merunduk ke balik bantal besar di kasur, hanya ekornya yang
     menyembul dan bergoyang pelan; bantalnya ikut tergambar, cocok di bedroom-night / bedroom-storm saat Mochi
     kaget atau takut, misal oleh petir; pakai expression "surprised"),
+    `jumping-over-puddle` (berlari kecil lalu melompat ringan melewati genangan air kecil, mendarat lembut di
+    seberangnya, lalu menoleh ke belakang melihat genangan sambil ekornya bergoyang; genangannya ikut tergambar,
+    cocok di yard, garden, atau house-front sesudah hujan; sekali jalan, pakai `at` supaya lompatannya pas),
     `grooming-tail` (duduk, menarik ekor oranyenya ke depan dengan kaki depan lalu menjilatinya pelan-pelan
     dengan cuek, sesekali melirik Mamas seolah tidak terjadi apa-apa; cocok untuk Mochi yang pura-pura sibuk
     setelah kaget atau ketahuan; pakai expression "calm")
@@ -129,6 +132,14 @@ oleh template animasi Remotion milik channel.
   di atas kasur, beberapa bulu halus melayang, lalu bantal dipegang tenang; bantalnya ikut tergambar; paling cocok
   di bedroom-night, pakai `at` supaya kibasannya pas; cocok saat merapikan tempat tidur sebelum tidur, mengikuti
   sunnah mengibaskan kasur sebelum berbaring).
+- Mamas saja: `drawing-with-crayon` (duduk bersila di rumput dengan kertas di depannya, menggoreskan krayon pelan
+  sampai gambar bunga muncul sedikit demi sedikit, sesekali mengangkat kepala melihat objek yang digambar lalu
+  menggambar lagi; kertas dan krayonnya ikut tergambar). Paling cocok di garden/yard; pakai expression
+  "happy"/"calm"; cocok saat menggambar ciptaan Allah, bermain tenang, atau tekun berkarya.
+- Mamas saja: `pointing-at-bee` (sedikit membungkuk penasaran sambil menunjuk lebah kecil yang hinggap di bunga di
+  depannya; lebah lalu terbang pelan memutari bunga dan jari Mamas mengikutinya; bunga dan lebahnya ikut tergambar).
+  Cocok di garden, yard, atau playground saat Mamas menemukan dan mengagumi ciptaan Allah; pakai expression
+  "surprised"/"happy".
 - Mamas saja: `pointing-at-sky` (mendongak dengan senang, satu tangan terangkat tinggi dan jarinya menunjuk ke langit
   arah bulan sabit, badan sedikit berjinjit naik-turun pelan; pakai `at` supaya tangannya terangkat pas). Cocok di
   night-sky, yard-evening, atau house-front saat melihat hilal/bulan sabit, bintang, atau mengagumi ciptaan Allah.
