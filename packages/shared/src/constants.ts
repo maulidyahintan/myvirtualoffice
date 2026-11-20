@@ -150,6 +150,8 @@ export const SCENE_PROPS = [
  * creeps closer and peeks under the sofa, curious; the sofa and car are drawn with it).
  * Mochi only: sitting-on-swing (hops lightly onto the seat of a wooden swing and sits there relaxed, its tail
  * dangling and wagging, while the swing sways slowly; the swing is drawn with it).
+ * Mamas only: tugging-swing-rope (Mamas and Ali, drawn with him, each grip one rope of a swing from opposite sides
+ * and pull it hard towards themselves, leaning back and pouting; the seat hangs tilted and still in the middle).
  */
 export const ACTIONS = [
   'holding',
@@ -202,6 +204,7 @@ export const ACTIONS = [
   'shaking-hands',
   'sitting-on-swing',
   'stomping-arms-crossed',
+  'tugging-swing-rope',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;

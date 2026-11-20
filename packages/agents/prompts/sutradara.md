@@ -169,6 +169,10 @@ oleh template animasi Remotion milik channel.
 - Mamas saja: `gripping-swing-rope` (berdiri di samping ayunan, memegang tali ayunan erat-erat dengan kedua tangan,
   badan condong ke arah tali dengan sikap ngotot sambil menariknya pelan; ayunannya ikut tergambar; pakai `at` supaya
   tangannya meraih tali pas). Cocok di playground saat Mamas tidak mau bergantian main ayunan atau belum mau pulang.
+- Mamas saja: `tugging-swing-rope` (Mamas dan Ali berebut ayunan: masing-masing memegang satu tali dari sisi
+  berlawanan dan menariknya kuat-kuat ke arah sendiri sambil condong ke belakang dan cemberut; dudukan ayunan miring
+  diam di tengah; ayunan dan Ali IKUT TERGAMBAR, jadi jangan tambahkan "friend" di adegan itu). Cocok di playground,
+  yard, atau garden untuk cerita bertengkar berebut mainan sebelum belajar bergantian dan berbagi.
 - **Aksi belum ada?** Kalau narasi menceritakan gerakan yang tidak ada di daftar aksi (misal Mamas merobek
   kertas, melempar bola ke atas, mengayuh sepeda), JANGAN diam-diam memakai aksi yang tidak cocok. Isi
   `requestedAction` di adegan itu: `name` = id kebab-case bahasa Inggris (misal "tearing-paper"), `character`,

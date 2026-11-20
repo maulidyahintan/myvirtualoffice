@@ -50,6 +50,7 @@ import { kickArms, kickGazeY, kickHeadTilt, kickLegAngle } from './kickingBall';
 import { KickedBall } from './KickedBall';
 import { pointingArms, skyLook } from './pointingAtSky';
 import { PointingFinger } from './PointingFinger';
+import { tuggingArms } from './swingTugMotion';
 import { shinAngle, swingTransform, swingingArms } from './swinging';
 import { SwingLegs, SwingRopes, SwingSeat } from './ChildSwing';
 import { SULK_LOOK, foldedArms, stampLiftPx, stampPuff } from './stompingArmsCrossed';
@@ -333,6 +334,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return beePointingArms(r.actionFrames ?? BEE_CIRCLING, f);
     case 'pointing-at-sky':
       return pointingArms(r.actionFrames ?? f, f);
+    case 'tugging-swing-rope':
+      return tuggingArms(f);
     case 'swinging':
       return swingingArms();
     case 'shaking-hands':
@@ -447,7 +450,9 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   // pushing the swing: watching Ali, leaning into each push and nodding once per push as if counting
   const pushFrames = r.action === 'pushing-swing' ? (r.actionFrames ?? f) : null;
   if (pushFrames !== null) turun += countingNodPx(pushFrames);
-  const lookingAside = craving || blocksCollapsing || stacking || pointingBee || pushFrames !== null || r.action === 'kicking-ball';
+  // tugging the swing rope: a pout, glaring at the other child across the swing
+  const tugging = r.action === 'tugging-swing-rope';
+  const lookingAside = craving || blocksCollapsing || stacking || pointingBee || pushFrames !== null || tugging || r.action === 'kicking-ball';
   let gazeX = drawing?.gazeX ?? (lookingAside ? 1 : r.lihatX);
   // shaking hands, the child looks at the friend whose hand it holds
   if (r.action === 'shaking-hands') gazeX = r.handshakeSide ?? 1;
@@ -676,6 +681,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
             lihatX={ropeGaze?.gazeX ?? sky?.gazeX ?? sulk?.gazeX ?? gazeX}
             lihatY={sky?.gazeY ?? sulk?.gazeY ?? (kickFrames === null ? gazeDown : kickGazeY(kickFrames))}
             starEyes={craving}
+            pout={tugging}
             lickLips={craving && !bicara ? lipLick(f) : 0}
             alisNaik={alisNaik}
           />
