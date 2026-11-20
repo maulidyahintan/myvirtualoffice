@@ -128,6 +128,8 @@ export const SCENE_PROPS = [
  * nonchalant, now and then glancing at Mamas as if nothing happened; e.g. pretending to be busy after a fright).
  * Mamas only: pointing-at-sky (looks up happily, raises one hand high and points at the sky towards the crescent
  * moon, bobbing softly on tiptoe).
+ * Mother only: holding-shoulders (kneels at Mamas's height, Mamas close at her right, and gently rests both hands
+ * on his shoulders while speaking softly to him).
  */
 export const ACTIONS = [
   'holding',
@@ -169,6 +171,7 @@ export const ACTIONS = [
   'shaking-pillow',
   'grooming-tail',
   'pointing-at-sky',
+  'holding-shoulders',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;
