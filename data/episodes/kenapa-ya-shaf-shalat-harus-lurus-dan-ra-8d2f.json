@@ -1,8 +1,8 @@
 {
   "id": "kenapa-ya-shaf-shalat-harus-lurus-dan-ra-8d2f",
   "created": "2026-11-19T04:16:48.224Z",
-  "modified": "2026-11-19T04:16:48.224Z",
-  "status": "idea",
+  "modified": "2026-11-19T10:27:55.749Z",
+  "status": "needs_script_approval",
   "idea": {
     "title": "Kenapa Ya Shaf Shalat Harus Lurus dan Rapat?",
     "series": "kenapa-ya",
@@ -15,12 +15,105 @@
       "HR. Bukhari no. 723 & Muslim no. 433: \"Luruskan shaf kalian, karena lurusnya shaf termasuk kesempurnaan shalat\""
     ]
   },
-  "revisionCount": 0,
+  "revisionCount": 1,
   "log": [
     {
       "time": "2026-11-19T04:16:48.224Z",
       "by": "riset",
       "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-11-19T10:26:56.740Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-11-19T10:26:57.607Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-11-19T10:27:22.559Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T10:27:23.041Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-11-19T10:27:55.308Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T10:27:55.749Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
     }
-  ]
+  ],
+  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "script": {
+    "title": "Kenapa Ya Shaf Shalat Harus Lurus dan Rapat? #Shorts",
+    "summary": "Mamas dan Ali shalat berjamaah tapi berdiri berjauhan, jadi ada celah besar di shaf. Ibu menyampaikan sabda Nabi ﷺ bahwa lurusnya shaf termasuk kesempurnaan shalat. Di shalat berikutnya, Mamas mengajak Ali merapatkan barisan pelan-pelan tanpa mendorong. Pesan: shaf lurus dan rapat menyempurnakan shalat.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Kenapa ya, shaf shalat harus lurus dan rapat? Lihat! Mamas dan Ali berdiri berjauhan. Ada celah besar di tengah.",
+        "visualDirection": "Di dalam masjid, Mamas dan Ali berdiri di shaf dengan celah lebar di antara mereka, Mochi mengintip penasaran dari balik pintu."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Mas, Nabi shallallahu 'alaihi wa sallam bersabda. Luruskan shaf kalian. Lurusnya shaf termasuk kesempurnaan shalat.",
+        "visualDirection": "Di ruang tamu sepulang dari masjid, Ibu duduk lembut menjelaskan kepada Mamas dan Ali yang mendengarkan."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ayo, Ali, kita rapat! Bahu dekat bahu, kaki dekat kaki. Pelan-pelan, tidak mendorong.",
+        "visualDirection": "Di dalam masjid pada shalat berikutnya, Mamas bergeser pelan mendekati Ali hingga shaf lurus dan rapat, suasana tenang."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Shaf lurus, shalat makin sempurna. Rapatkan shaf, ya!",
+        "visualDirection": "Di dalam masjid, barisan Mamas dan Ali terlihat rapi dan rapat dengan cahaya lembut dari jendela."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "hadits",
+        "arabicText": "سَوُّوا صُفُوفَكُمْ، فَإِنَّ تَسْوِيَةَ الصَّفِّ مِنْ تَمَامِ الصَّلَاةِ",
+        "latin": "Sawwū ṣufūfakum, fa inna taswiyataṣ-ṣaffi min tamāmiṣ-ṣalāh.",
+        "translation": "Luruskanlah shaf-shaf kalian, karena lurusnya shaf termasuk kesempurnaan shalat.",
+        "source": "HR. Muslim no. 433 (dari Anas bin Malik); semakna dengan HR. Bukhari no. 723 dengan lafaz \"min iqāmatiṣ-ṣalāh\" (termasuk menegakkan shalat)"
+      },
+      {
+        "type": "atsar",
+        "translation": "Anas bin Malik berkata: Setiap orang dari kami menempelkan bahunya dengan bahu temannya dan kakinya dengan kaki temannya (dalam shaf).",
+        "source": "HR. Bukhari no. 725"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 9,
+    "notes": [
+      "Opsional: di scene 2, ganti panggilan 'Mas,' menjadi 'Mas, Ali,' karena Ali juga ikut mendengarkan nasihat Ibu. Total kata tetap di bawah 65.",
+      "Opsional: di scene 1, pastikan Mochi terlihat di luar area shalat (di ambang pintu atau teras masjid), jangan berkeliaran di dalam masjid.",
+      "Opsional: supaya lebih ringkas, latar scene 2 bisa dipindah dari ruang tamu ke 'mosque' (halaman masjid) seusai shalat, jadi tidak bolak-balik latar dalam Shorts 55 kata.",
+      "Total 55 kata (19+15+13+8), sesuai batas Shorts. Satu konsep, alur hook-masalah-dalil-perbaikan jelas, adab 'tidak mendorong' bagus.",
+      "Tidak ada bacaan Arab di scene mana pun, jadi tidak ada masalah pemisahan bacaan. Tidak ada visualisasi Nabi atau sahabat."
+    ],
+    "humanCheck": [
+      "HR. Muslim no. 433 (dari Anas bin Malik): 'سَوُّوا صُفُوفَكُمْ، فَإِنَّ تَسْوِيَةَ الصَّفِّ مِنْ تَمَامِ الصَّلَاةِ'. Latin: 'Sawwū ṣufūfakum, fa inna taswiyataṣ-ṣaffi min tamāmiṣ-ṣalāh'. Arti: 'Luruskanlah shaf-shaf kalian, karena lurusnya shaf termasuk kesempurnaan shalat.' Cek nomor, teks, dan terjemahannya.",
+      "HR. Bukhari no. 723: lafaz 'فَإِنَّ تَسْوِيَةَ الصُّفُوفِ مِنْ إِقَامَةِ الصَّلَاةِ' (termasuk menegakkan shalat). Cek nomornya sesuai edisi yang dipakai.",
+      "HR. Bukhari no. 725 (atsar Anas): 'وَكَانَ أَحَدُنَا يُلْزِقُ مَنْكِبَهُ بِمَنْكِبِ صَاحِبِهِ وَقَدَمَهُ بِقَدَمِهِ'. Cek nomornya (penomoran Fath al-Bari) dan terjemahan 'menempelkan bahu dengan bahu, kaki dengan kaki'.",
+      "Pastikan ringkasan sabda Nabi di narasi scene 2 ('Luruskan shaf kalian. Lurusnya shaf termasuk kesempurnaan shalat.') tidak mengubah makna hadits.",
+      "Pastikan visual di masjid hanya menampilkan Mamas dan Ali tanpa wajah, tanpa sosok imam atau orang dewasa lain yang digambar, dan Mochi tidak berada di area shalat."
+    ]
+  }
 }
