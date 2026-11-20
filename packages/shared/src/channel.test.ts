@@ -19,7 +19,7 @@ describe('canPerform', () => {
   });
 
   it('lets Mamas and Mother do every action that is not cat-only', () => {
-    const humanActions = ACTIONS.filter((action) => !MOCHI_ONLY_ACTIONS.includes(action) && !CHILD_ONLY_ACTIONS.includes(action) && action !== 'hugging' && action !== 'scratching-head' && action !== 'sleeping-in-bed' && action !== 'stacking-blocks' && action !== 'turning-on-flashlight' && action !== 'doing-wudhu' && action !== 'drying-face-with-towel' && action !== 'falling-asleep' && action !== 'kicking-ball' && action !== 'lying-on-right-side' && action !== 'praying-hastily' && action !== 'rolling-in-bed' && action !== 'shaking-pillow' && action !== 'pointing-at-sky');
+    const humanActions = ACTIONS.filter((action) => !MOCHI_ONLY_ACTIONS.includes(action) && !CHILD_ONLY_ACTIONS.includes(action) && action !== 'hugging' && action !== 'scratching-head' && action !== 'sleeping-in-bed' && action !== 'stacking-blocks' && action !== 'turning-on-flashlight' && action !== 'doing-wudhu' && action !== 'drying-face-with-towel' && action !== 'falling-asleep' && action !== 'kicking-ball' && action !== 'lying-on-right-side' && action !== 'praying-hastily' && action !== 'rolling-in-bed' && action !== 'shaking-pillow' && action !== 'pointing-at-sky' && action !== 'tugging-swing-rope');
     for (const action of humanActions) {
       expect(canPerform('mamas', action)).toBe(true);
       expect(canPerform('mother', action)).toBe(true);
@@ -43,6 +43,13 @@ describe('canPerform', () => {
     expect(canPerform('friend', 'craving')).toBe(true);
     expect(canPerform('mother', 'craving')).toBe(false);
     expect(canPerform('mochi', 'craving')).toBe(false);
+  });
+
+  it('lets only Mamas tug the swing rope (Ali is drawn with him)', () => {
+    expect(canPerform('mamas', 'tugging-swing-rope')).toBe(true);
+    expect(canPerform('friend', 'tugging-swing-rope')).toBe(false);
+    expect(canPerform('mother', 'tugging-swing-rope')).toBe(false);
+    expect(canPerform('mochi', 'tugging-swing-rope')).toBe(false);
   });
 
   it('lets only the children hide under the blanket', () => {

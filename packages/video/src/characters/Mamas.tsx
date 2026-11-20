@@ -45,6 +45,7 @@ import { kickArms, kickGazeY, kickHeadTilt, kickLegAngle } from './kickingBall';
 import { KickedBall } from './KickedBall';
 import { pointingArms, skyLook } from './pointingAtSky';
 import { PointingFinger } from './PointingFinger';
+import { tuggingArms } from './swingTugMotion';
 
 // Mamas: anak laki-laki ±4 tahun. Peci rajut biru, baju koko putih
 // berkerah abu-abu, kancing kayu, panel bawah abu-abu bermotif, saku di dada.
@@ -311,6 +312,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return kickArms(r.actionFrames ?? 0, f);
     case 'pointing-at-sky':
       return pointingArms(r.actionFrames ?? f, f);
+    case 'tugging-swing-rope':
+      return tuggingArms(f);
     case 'shaking-blanket':
       return shakingBlanketArms(r.actionFrames ?? f, CHILD_BLANKET_RIG);
     case 'hugging-knees':
@@ -402,7 +405,9 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   // looking down: sad, reading, hugging the knees; a little down at the treat or the blocks
   const lookingDown = (isSadLike(expression) && !underBlanket) || r.action === 'reading-quran' || huggingKnees;
   const gazeDown = lookingDown ? 1 : Number(craving || stacking) * 0.7;
-  const gazeX = craving || blocksCollapsing || stacking || r.action === 'kicking-ball' ? 1 : r.lihatX;
+  // tugging the swing rope: a pout, glaring at the other child across the swing
+  const tugging = r.action === 'tugging-swing-rope';
+  const gazeX = craving || blocksCollapsing || stacking || tugging || r.action === 'kicking-ball' ? 1 : r.lihatX;
   const bodyTransform = sitting ? 'translate(0 64)' : undefined;
   const licked = r.carriedCat === 'licking';
   // sitting with the head resting low over the knees; leaning away, giggling, while Mochi licks the cheek
@@ -592,6 +597,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
             lihatX={sky?.gazeX ?? gazeX}
             lihatY={sky?.gazeY ?? (kickFrames === null ? gazeDown : kickGazeY(kickFrames))}
             starEyes={craving}
+            pout={tugging}
             lickLips={craving && !bicara ? lipLick(f) : 0}
             alisNaik={alisNaik}
           />

@@ -128,6 +128,8 @@ export const SCENE_PROPS = [
  * nonchalant, now and then glancing at Mamas as if nothing happened; e.g. pretending to be busy after a fright).
  * Mamas only: pointing-at-sky (looks up happily, raises one hand high and points at the sky towards the crescent
  * moon, bobbing softly on tiptoe).
+ * Mamas only: tugging-swing-rope (Mamas and Ali, drawn with him, each grip one rope of a swing from opposite sides
+ * and pull it hard towards themselves, leaning back and pouting; the seat hangs tilted and still in the middle).
  */
 export const ACTIONS = [
   'holding',
@@ -169,6 +171,7 @@ export const ACTIONS = [
   'shaking-pillow',
   'grooming-tail',
   'pointing-at-sky',
+  'tugging-swing-rope',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;
