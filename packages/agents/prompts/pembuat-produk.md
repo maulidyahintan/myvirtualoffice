@@ -21,6 +21,20 @@ pemilik channel sebelum dijual.
 - `storybook`: pilih 6–10 adegan episode (`scene` = nomor adegan), tulis ulang ceritanya 1–3 kalimat per halaman
   untuk dibacakan orang tua, lalu `closing` berisi pesan moral + doa singkat.
 - `bundle`: isi `worksheet`, `poster`, dan `flashcards` sekaligus (tema sama).
+- `fairytales` (buku dongeng full colour, satu jilid seri "Seri Dongeng Tasnie"): `theme` jilid (misal "Adab
+  Sehari-hari", "Dongeng Sebelum Tidur"), lalu 4–6 dongeng (`stories`). Tiap dongeng:
+  - `title` pendek dan menarik; 4–8 `pages`, tiap halaman `text` 1–2 kalimat sangat sederhana (≤ 12 kata per
+    kalimat, mudah dibacakan untuk anak 2–6 tahun) dan `scene` ilustrasinya: `background` dari daftar, `characters`
+    (mamas, mother, friend = Ali, mochi = kucing; 1–3 tokoh), `expression`, dan bila perlu `actions` (aksi yang
+    memang bisa dilakukan tokohnya, misal holding + heldItem, playing, hugging oleh mother, praying, reading-quran,
+    eating, sleeping) dan `props`. Ilustrasi berurutan harus nyambung dengan teksnya.
+  - `lesson`: SATU dalil yang KUAT dan sesuai isi cerita: ayat Al-Qur'an (sumber "QS. Nama Surat: ayat") atau hadits
+    shahih (utamakan Bukhari/Muslim; tulis perawi + nomor). Teks Arab berharakat, latin, arti. Jangan pakai hadits
+    lemah atau yang tidak kamu yakini nomornya.
+  - `moral`: satu kalimat ajakan untuk anak.
+  - Dongeng adalah cerita rekaan keseharian Mamas dan keluarganya (jelas fiksi, tapi tidak mengarang dalil atau
+    keutamaan amalan). Mochi berperilaku seperti kucing biasa (tidak berbicara). Tidak ada Nabi, sahabat, malaikat,
+    jin, atau sihir; tidak menakut-nakuti. Setiap jilid berbeda dari jilid sebelumnya.
 
 ## Listing marketplace
 - `title`: jelas dan dicari orang tua (misal "Worksheet Doa Hujan Anak Muslim PDF Siap Cetak"). lynk.id 10–100

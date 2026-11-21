@@ -8,7 +8,7 @@ import { Logo } from '../brand/Logo';
 import { CharacterFigure } from '../characters/CharacterFigure';
 import { arabicFont, textFont, titleFont, warna } from '../theme';
 import { ColoringArt } from './ColoringArt';
-import { A4, FOOTER_PX, HEADER_PX, PAGE_MARGIN_PX, TRACES_PER_ROW, cardBoxes, contentBox, coverTitleSize, matchingOrder, tracingRows } from './pageLayout';
+import { A4, FOOTER_PX, HEADER_PX, PAGE_MARGIN_PX, TRACES_PER_ROW, cardBoxes, contentBox, coverTitleSize, matchingOrder, tracingFontSize, tracingRows } from './pageLayout';
 
 const INK = warna.teksGelap;
 const SOFT = '#7A7383';
@@ -74,7 +74,7 @@ const TracingPage: React.FC<{ page: Extract<WorksheetPage, { type: 'tracing' }> 
                 y={row.height * 0.72}
                 textAnchor="middle"
                 fontFamily={font}
-                fontSize={row.height * 0.62}
+                fontSize={tracingFontSize(letter, cell, row.height)}
                 fontWeight={700}
                 fill={k === 0 ? INK : 'none'}
                 stroke={k === 0 ? 'none' : TRACE}
@@ -247,7 +247,7 @@ export const ProductPage: React.FC<ProductPageProps> = ({ spec, productTitle, ch
         <FlashcardsPage cards={spec.cards} />
       </>
     );
-  } else {
+  } else if (spec.kind === 'worksheet') {
     const { page } = spec;
     const subtitle = 'instruction' in page ? page.instruction : undefined;
     body = (
@@ -278,6 +278,9 @@ export type ProductCoverProps = {
   faceStyle?: FaceStyle;
 };
 
+/** A type label longer than this is set smaller so it never runs into the logo. */
+const LONG_LABEL_CHARS = 16;
+
 /** COVER_SIZE×COVER_SIZE marketplace cover: title, type, a page preview and the faceless characters. */
 export const COVER_SIZE = 1600;
 
@@ -286,7 +289,7 @@ export const ProductCover: React.FC<ProductCoverProps> = ({ title, typeLabel, pr
     <div style={{ position: 'absolute', left: 90, top: 80 }}>
       <Logo tinggi={150} />
     </div>
-    <div style={{ position: 'absolute', right: 90, top: 100, background: ACCENT, color: '#FFFFFF', fontFamily: titleFont, fontSize: 64, fontWeight: 700, padding: '18px 44px', borderRadius: 60 }}>
+    <div style={{ position: 'absolute', right: 90, top: 100, maxWidth: 640, textAlign: 'center', background: ACCENT, color: '#FFFFFF', fontFamily: titleFont, fontSize: typeLabel.length > LONG_LABEL_CHARS ? 46 : 64, fontWeight: 700, padding: '18px 44px', borderRadius: 60 }}>
       {typeLabel}
     </div>
     {/* title and selling points flow down together, so a long title never runs into them */}
@@ -303,7 +306,7 @@ export const ProductCover: React.FC<ProductCoverProps> = ({ title, typeLabel, pr
     {preview ? (
       <Img
         src={preview}
-        style={{ position: 'absolute', right: 120, top: 330, width: 620, height: (620 * A4.height) / A4.width, borderRadius: 24, transform: 'rotate(4deg)', boxShadow: '0 30px 80px rgba(0,0,0,0.25)', border: '10px solid #FFFFFF' }}
+        style={{ position: 'absolute', right: 120, top: 330, width: 620, height: (620 * A4.height) / A4.width, objectFit: 'cover', borderRadius: 24, transform: 'rotate(4deg)', boxShadow: '0 30px 80px rgba(0,0,0,0.25)', border: '10px solid #FFFFFF' }}
       />
     ) : null}
     <div style={{ position: 'absolute', left: 110, bottom: 0, display: 'flex', alignItems: 'flex-end' }}>

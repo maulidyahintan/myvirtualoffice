@@ -1091,6 +1091,16 @@ export async function makeProductNow(form: FormData) {
   revalidatePath('/products');
 }
 
+/** Draw a product's pages again from its saved content (after the page drawings changed). */
+export async function redrawProductNow(form: FormData) {
+  const id = teks(form, 'id');
+  if (!getProduct(id) || isBusy(`produk-${id}`)) return;
+  markStarting(`produk-${id}`);
+  updateProduct(id, { status: 'making', note: 'Menggambar ulang halaman…' });
+  runOfficeCommand(['produk-gambar-ulang', id], `produk-${id}`);
+  revalidatePath('/products');
+}
+
 /** The owner checked the content and its sources: ready to upload by hand. */
 export async function approveProduct(form: FormData) {
   updateProduct(teks(form, 'id'), { status: 'ready', note: 'Disetujui: unggah ke lynk.id dan Shopee, lalu tandai sudah diunggah.' });

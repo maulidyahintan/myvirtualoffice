@@ -665,7 +665,9 @@ export const SceneView: React.FC<{
   transisi?: number;
   /** tempat berbeda dari adegan sebelumnya → dibuka dengan shot lebar */
   latarBaru?: boolean;
-}> = ({ data, durasi, denganSubtitle, indeks = 0, sebelumnya = [], transisi = 0, latarBaru = true }) => {
+  /** one calm wide shot for the whole scene (a book illustration: everyone in view, no camera beats) */
+  wideShot?: boolean;
+}> = ({ data, durasi, denganSubtitle, indeks = 0, sebelumnya = [], transisi = 0, latarBaru = true, wideShot = false }) => {
   const frame = useCurrentFrame();
   const { fps, width: fw, height: fh } = useVideoConfig();
   const vertikal = fh > fw;
@@ -826,6 +828,7 @@ export const SceneView: React.FC<{
     // the whole fall must stay in view: one wide shot for the scene
     rencana.splice(0, rencana.length, { shot: 'lebar', mulai: 0, durasi });
   }
+  if (wideShot) rencana.splice(0, rencana.length, { shot: 'lebar', mulai: 0, durasi });
   // karakter yang baru berjalan masuk harus terlihat: jangan buka dengan close-up
   if (adaYangBaru && ['dekat', 'reaksi', 'bahu'].includes(rencana[0].shot)) rencana[0].shot = 'sedang';
   const iShot = Math.max(0, rencana.findLastIndex((r) => frame >= r.mulai));

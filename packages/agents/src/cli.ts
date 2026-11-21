@@ -27,7 +27,7 @@ import './env.ts';
 import { CHAT_AGENTS, contentDuration, getEpisode, autoShortsCount, listEpisodes, setStatus, STATUS_LABEL, markDone, markBusy, addChatMessage, type ChatAgent, aiJobMarker, isBusy, shortsSplitMarker, parseSceneSelection, PRODUCT_TYPES } from '@kantor/shared';
 import { replyToChat } from './chat.ts';
 import { uninstallScheduler, installScheduler, runDailyResearchIfDue } from './automation.ts';
-import { makeProduct, runDailyProductIfDue } from './productMaker.ts';
+import { makeProduct, redrawProduct, runDailyProductIfDue } from './productMaker.ts';
 import { shortFromScenes, splitIntoShorts } from './shorts.ts';
 import {
   regenerateMetadata,
@@ -80,6 +80,9 @@ async function main() {
       await collectMetricsIfDue();
       await runDailyResearchIfDue();
       return runDailyProductIfDue();
+    case 'produk-gambar-ulang':
+    case 'product-redraw':
+      return void (await redrawProduct(need(arg1)));
     case 'produk':
     case 'product':
     {

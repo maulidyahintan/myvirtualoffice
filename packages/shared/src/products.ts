@@ -9,7 +9,7 @@ import type { ProductContent } from './productContent.ts';
 
 export * from './productContent.ts';
 
-export const PRODUCT_TYPES = ['worksheet', 'poster', 'flashcards', 'storybook', 'bundle'] as const;
+export const PRODUCT_TYPES = ['worksheet', 'poster', 'flashcards', 'storybook', 'bundle', 'fairytales'] as const;
 export type ProductType = (typeof PRODUCT_TYPES)[number];
 
 export const PRODUCT_TYPE_LABEL: Record<ProductType, string> = {
@@ -18,6 +18,7 @@ export const PRODUCT_TYPE_LABEL: Record<ProductType, string> = {
   flashcards: 'Flashcard',
   storybook: 'Buku cerita',
   bundle: 'Bundle episode',
+  fairytales: 'Buku dongeng full colour',
 };
 
 export const PRODUCT_STATUSES = ['making', 'needs_review', 'ready', 'listed', 'rejected', 'failed'] as const;
@@ -64,6 +65,8 @@ export interface Product {
   /** Files in data/products/<id>/: the PDF to sell, the cover, and page previews. */
   files?: { pdf?: string; cover?: string; previews?: string[] };
   listings?: Record<Marketplace, ProductListing>;
+  /** Selling points on the cover (kept to redraw it). */
+  coverPoints?: string[];
   /** Marked by the owner after uploading by hand. */
   listed?: Partial<Record<Marketplace, { at: string; url?: string }>>;
 }
@@ -75,6 +78,7 @@ export const DEFAULT_PRICE_IDR: Record<ProductType, number> = {
   flashcards: 20_000,
   storybook: 25_000,
   bundle: 39_000,
+  fairytales: 35_000,
 };
 
 /** Price range accepted for a digital product (rupiah). */
@@ -90,6 +94,8 @@ const MAX_TAGS = 10;
 
 /** Product types that need an episode (their pictures or story come from it). */
 export const EPISODE_PRODUCT_TYPES: readonly ProductType[] = ['storybook', 'bundle'];
+/** Product types with their own stories, never tied to an episode. */
+export const STANDALONE_PRODUCT_TYPES: readonly ProductType[] = ['fairytales'];
 
 /** The type to make next: the one made least recently, in the listed order on a tie. */
 export function nextProductType(recentFirst: readonly ProductType[]): ProductType {
@@ -114,6 +120,7 @@ interface EpisodeForProduct {
  * type yet. Undefined when none is left (types that need an episode then wait).
  */
 export function episodeForProduct(type: ProductType, episodes: readonly EpisodeForProduct[], products: readonly Pick<Product, 'type' | 'episodeId'>[]): string | undefined {
+  if (STANDALONE_PRODUCT_TYPES.includes(type)) return undefined;
   const used = new Set(products.filter((p) => p.type === type && p.episodeId).map((p) => p.episodeId));
   return [...episodes]
     .filter((ep) => ep.rendered && ep.isStory && !used.has(ep.id))
@@ -181,6 +188,12 @@ export function productsWaitingForOwner(products: readonly Pick<Product, 'status
 /** After the owner marks one marketplace uploaded: listed once every marketplace has it. */
 export function statusAfterListing(listed: Product['listed']): ProductStatus {
   return MARKETPLACES.every((market) => listed?.[market]) ? 'listed' : 'ready';
+}
+
+/** The volume number of the next fairy tale book: one past the highest made so far (rejected ones included, so numbers never repeat). */
+export function nextFairyTaleVolume(products: readonly Pick<Product, 'content'>[]): number {
+  const volumes = products.map((p) => (p.content?.kind === 'fairytales' ? p.content.volume : 0));
+  return Math.max(0, ...volumes) + 1;
 }
 
 // ---------------------------------------------------------------- store

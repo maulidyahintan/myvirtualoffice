@@ -18,7 +18,7 @@ import {
   type Marketplace,
   type Product,
 } from '@kantor/shared';
-import { approveProduct, makeProductNow, markProductListed, rejectProduct, saveDailyProduct } from '../actions';
+import { approveProduct, makeProductNow, markProductListed, redrawProductNow, rejectProduct, saveDailyProduct } from '../actions';
 import { AutoRefresh } from '@/components/AutoRefresh';
 import { CopyButton } from '@/components/CopyButton';
 import { SubmitButton } from '@/components/SubmitButton';
@@ -164,6 +164,12 @@ function ProductCard({ product }: { product: Product }) {
             <IdField id={product.id} />
             <SubmitButton className="sekunder" teksProses="…">
               ❌ Tolak
+            </SubmitButton>
+          </form>
+          <form action={redrawProductNow}>
+            <IdField id={product.id} />
+            <SubmitButton className="sekunder" teksProses="Memulai…" title="Gambar halaman lagi dari isi yang sama, tanpa menulis ulang">
+              🎨 Gambar ulang
             </SubmitButton>
           </form>
         </div>

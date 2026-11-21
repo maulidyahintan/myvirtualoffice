@@ -9,6 +9,7 @@ import {
   nextProductType,
   productId,
   productsWaitingForOwner,
+  nextFairyTaleVolume,
   statusAfterListing,
   PRODUCT_SECTIONS,
   PRODUCT_STATUSES,
@@ -32,7 +33,11 @@ describe('nextProductType', () => {
   });
 
   it('goes back to the type made longest ago once every type was made', () => {
-    expect(nextProductType(['bundle', 'storybook', 'flashcards', 'poster', 'worksheet'])).toBe('worksheet');
+    expect(nextProductType(['fairytales', 'bundle', 'storybook', 'flashcards', 'poster', 'worksheet'])).toBe('worksheet');
+  });
+
+  it('makes the newest type (the fairy tale book) once the others were all made', () => {
+    expect(nextProductType(['bundle', 'storybook', 'flashcards', 'poster', 'worksheet'])).toBe('fairytales');
   });
 });
 
@@ -54,6 +59,10 @@ describe('episodeForProduct', () => {
 
   it('lets another product type use the same episode', () => {
     expect(episodeForProduct('bundle', episodes, [{ type: 'storybook', episodeId: 'new' }])).toBe('new');
+  });
+
+  it('never ties a fairy tale book to an episode', () => {
+    expect(episodeForProduct('fairytales', episodes, [])).toBeUndefined();
   });
 
   it('is undefined when every episode already has one', () => {
@@ -125,5 +134,16 @@ describe('products page', () => {
   it('stays ready to upload until both marketplaces have it', () => {
     expect(statusAfterListing({ lynk: { at: '2026-11-20' } })).toBe('ready');
     expect(statusAfterListing({ lynk: { at: '2026-11-20' }, shopee: { at: '2026-11-20', url: 'https://shopee.co.id/x' } })).toBe('listed');
+  });
+});
+
+describe('nextFairyTaleVolume', () => {
+  it('starts the series at volume 1', () => {
+    expect(nextFairyTaleVolume([{ content: undefined }])).toBe(1);
+  });
+
+  it('continues after the highest volume made so far', () => {
+    const book = (volume: number) => ({ content: { kind: 'fairytales' as const, series: 'Seri Dongeng Tasnie', volume, theme: 't', stories: [] } });
+    expect(nextFairyTaleVolume([book(1), book(3), { content: undefined }])).toBe(4);
   });
 });

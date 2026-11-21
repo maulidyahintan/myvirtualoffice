@@ -100,3 +100,19 @@ const COVER_TITLE_LONGEST_PX = 72;
 export function coverTitleSize(title: string): number {
   return COVER_TITLE_STEPS.find(([maxChars]) => title.length <= maxChars)?.[1] ?? COVER_TITLE_LONGEST_PX;
 }
+
+/** Arabic vowel marks and the small alif: drawn above or below a letter, so they add no width. */
+const ARABIC_MARKS = /[ً-ٰٟۖ-ۭ]/g;
+/** Rough width of one letter as a share of the font size (Arabic letters join, so they are a little narrower). */
+const LETTER_WIDTH_SHARE = 0.55;
+/** A letter or word fills at most this share of its cell, leaving room between the traces. */
+const CELL_FILL_SHARE = 0.85;
+/** A single letter is drawn this high in its row. */
+const LETTER_HEIGHT_SHARE = 0.62;
+
+/** Font size (px) that fits a letter or a short word in a tracing cell: words get smaller so they never overlap. */
+export function tracingFontSize(text: string, cellWidth: number, rowHeight: number): number {
+  const letters = Math.max(1, text.replace(ARABIC_MARKS, '').replace(/\s/g, '').length);
+  const fitsWidth = (cellWidth * CELL_FILL_SHARE) / (letters * LETTER_WIDTH_SHARE);
+  return Math.min(rowHeight * LETTER_HEIGHT_SHARE, fitsWidth);
+}
