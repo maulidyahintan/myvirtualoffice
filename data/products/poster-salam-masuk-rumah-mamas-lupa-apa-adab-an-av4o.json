@@ -5,8 +5,8 @@
   "episodeId": "salam-masuk-rumah-mamas-lupa-apa-adab-an-fa84",
   "status": "needs_review",
   "created": "2026-11-20T13:20:06.168Z",
-  "updated": "2026-11-20T13:21:10.693Z",
-  "note": "Siap ditinjau: periksa isi dan dalilnya, lalu setujui.",
+  "updated": "2026-11-21T02:12:36.117Z",
+  "note": "Digambar ulang: periksa lagi lalu setujui.",
   "content": {
     "kind": "poster",
     "heading": "Adab Masuk Rumah",
@@ -60,5 +60,10 @@
     "previews": [
       "pratinjau-1.jpg"
     ]
-  }
+  },
+  "coverPoints": [
+    "Siap cetak A4",
+    "Teks Arab berharakat + latin",
+    "Dengan sumber Al-Qur'an & hadits"
+  ]
 }
