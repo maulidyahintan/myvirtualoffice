@@ -308,7 +308,7 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
     case 'shouting':
       return childShoutArms(f);
     case 'startled':
-      return childStartleArms(f);
+      return childStartleArms(r.actionFrames ?? f);
     case 'scratching-head':
       return childScratchArms(f);
     case 'sleeping-in-bed':

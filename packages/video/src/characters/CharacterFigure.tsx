@@ -9,7 +9,7 @@ import { Friend } from './Friend';
 import { cravingHop } from './craving';
 import { tiptoeLift } from './pointingAtSky';
 import { handshakeLean } from './shakingHands';
-import { shoutMouth, startleJump, startleTremble } from './reactions';
+import { shoutMouth, startleJump } from './reactions';
 import { sobBounce } from './emotion';
 import { Sofa } from './Sofa';
 import { SwingTug } from './SwingTug';
@@ -127,8 +127,8 @@ export const CharacterFigure: React.FC<Props> = ({
     naik += sobBounce(expression, f);
     // fright: a jump the moment it happens, then trembling
     if (action === 'startled') {
+      // a quick jump, then still: no shivering
       naik += startleJump(frame - actionStart);
-      geserMasuk += startleTremble(frame - actionStart);
     }
     if ((id === 'mamas' || id === 'friend') && expression === 'happy' && !bicara && !action && !listening) {
       const p = (f % 50) / 50;

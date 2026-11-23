@@ -5,18 +5,17 @@ import type { ArmPose, Mouth } from './motion';
 const STARTLE_JUMP_FRAMES = 16;
 const STARTLE_JUMP_HEIGHT = 40;
 const TREMBLE_SPEED = 1.9;
-const TREMBLE_PX = 2.2;
+/** After the fright the arms come down to the chest over this many frames, then stay still. */
+const STARTLE_SETTLE_FRAMES = 24;
+/** Arms flung up the moment of the fright, and the calmer pose they settle in (hands in front of the chest). */
+const STARTLE_ARMS_UP = { bahu: 118, siku: 34 };
+const STARTLE_ARMS_CHEST = { bahu: 20, siku: -120 };
 const SHOUT_PULSE_PERIOD = 4;
 
 /** Height of the fright jump `elapsed` frames after being startled (rig px, ≥ 0). */
 export function startleJump(elapsed: number): number {
   if (elapsed < 0 || elapsed >= STARTLE_JUMP_FRAMES) return 0;
   return Math.sin((elapsed / STARTLE_JUMP_FRAMES) * Math.PI) * STARTLE_JUMP_HEIGHT;
-}
-
-/** Sideways shiver after the jump (rig px); still during the jump itself. */
-export function startleTremble(elapsed: number): number {
-  return elapsed < STARTLE_JUMP_FRAMES ? 0 : Math.sin(elapsed * TREMBLE_SPEED) * TREMBLE_PX;
 }
 
 /** Wide-open shouting mouth, pulsing a little with each call. */
@@ -33,8 +32,16 @@ export function childShoutArms(frame: number): { kiri: ArmPose; kanan: ArmPose }
   return { kiri: { bahu: 115 + shake, siku: 45 }, kanan: { bahu: -105, siku: -112 } };
 }
 
-/** Child's arms flung up in fright, shaking. */
-export function childStartleArms(frame: number): { kiri: ArmPose; kanan: ArmPose } {
-  const shake = Math.sin(frame * TREMBLE_SPEED) * 4;
-  return { kiri: { bahu: 118 + shake, siku: 34 }, kanan: { bahu: 118 - shake, siku: 34 } };
+/**
+ * Child's arms in a fright, `elapsed` frames after it: flung up at once, then brought down to the chest and
+ * held still (a shaking pose looked odd and never calmed down).
+ */
+export function childStartleArms(elapsed: number): { kiri: ArmPose; kanan: ArmPose } {
+  const t = Math.min(1, Math.max(0, (elapsed - STARTLE_JUMP_FRAMES) / STARTLE_SETTLE_FRAMES));
+  const eased = t * t * (3 - 2 * t);
+  const pose: ArmPose = {
+    bahu: STARTLE_ARMS_UP.bahu + (STARTLE_ARMS_CHEST.bahu - STARTLE_ARMS_UP.bahu) * eased,
+    siku: STARTLE_ARMS_UP.siku + (STARTLE_ARMS_CHEST.siku - STARTLE_ARMS_UP.siku) * eased,
+  };
+  return { kiri: pose, kanan: pose };
 }
