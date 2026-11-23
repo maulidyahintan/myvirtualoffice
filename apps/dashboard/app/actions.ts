@@ -14,6 +14,7 @@ import {
   getActionRequest,
   updateActionRequest,
   moveSubtitleLine,
+  withEditedScene,
   alignedLineStarts,
   subtitleLines,
   subtitleStarts,
@@ -797,6 +798,21 @@ export async function deleteArchivedEpisode(form: FormData) {
  * adegan jadi cerita biasa tanpa teks Arab. Rekaman lama adegan itu tidak cocok lagi, jadi dilepas
  * (file tidak dihapus) dan episode kembali ke tahap rekam bila perlu.
  */
+/** The owner edits one scene of the script (narration, visual direction) before approving it. */
+export async function editScriptScene(form: FormData) {
+  const id = teks(form, 'id');
+  const index = Number(teks(form, 'adegan')) - 1;
+  const ep = getEpisode(id);
+  if (ep.status !== 'needs_script_approval' || !ep.script) return;
+  const script = withEditedScene(ep.script, index, String(form.get('narasi') ?? ''), String(form.get('arahan') ?? ''));
+  if (!script) return;
+  updateEpisode(id, (e) => {
+    e.script = script;
+  });
+  addLog(id, 'pemilik', `Narasi adegan ${index + 1} diubah sebelum naskah disetujui`);
+  segarkan(id);
+}
+
 export async function editSceneText(form: FormData) {
   const id = teks(form, 'id');
   const i = Number(teks(form, 'adegan')) - 1;

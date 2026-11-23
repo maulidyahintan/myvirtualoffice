@@ -55,6 +55,7 @@ import {
   aiVoiceModelLabel,
   episodeVoiceModel,
   lastAiVoiceProblem,
+  MAX_SCENE_NARRATION_CHARS,
 } from '@kantor/shared';
 import {
   regenerateMetadata,
@@ -71,6 +72,7 @@ import {
   generateIllustrations,
   reviseOneScene,
   editSceneText,
+  editScriptScene,
   deleteScriptScene,
   setSceneAiVoiceAllowed,
   deleteArchivedEpisode,
@@ -297,6 +299,33 @@ function HapusAdegan({ ep, index }: { ep: Episode; index: number }) {
           </SubmitButton>
         </form>
       )}
+    </details>
+  );
+}
+
+/** At the script stage: edit one scene's narration (and visual direction) before approving the script. */
+function UbahNaskahAdegan({ ep, index }: { ep: Episode; index: number }) {
+  const scene = ep.script?.scenes[index];
+  if (!scene || ep.status !== 'needs_script_approval' || ep.scenes) return null;
+  return (
+    <details className="kecil">
+      <summary>✏️ Ubah narasi</summary>
+      <form action={editScriptScene} className="stack" style={{ marginTop: 8, gap: 6 }}>
+        <Id id={ep.id} />
+        <input type="hidden" name="adegan" value={index + 1} />
+        <label>
+          Narasi (yang dibacakan)
+          <textarea name="narasi" rows={3} required maxLength={MAX_SCENE_NARRATION_CHARS} defaultValue={scene.narration} />
+        </label>
+        <label>
+          Arahan gambar untuk Sutradara (opsional)
+          <input type="text" name="arahan" defaultValue={scene.visualDirection} />
+        </label>
+        <span className="muted">Perubahan langsung masuk ke naskah; setelah itu setujui naskahnya seperti biasa.</span>
+        <SubmitButton type="submit" className="sekunder" teksProses="Menyimpan…">
+          💾 Simpan adegan {index + 1}
+        </SubmitButton>
+      </form>
     </details>
   );
 }
@@ -1542,7 +1571,7 @@ export default async function HalamanEpisode({
                     </div>
                     <div className="narasi-baca">{a.narration}</div>
                     {'visualDirection' in a ? <div className="kecil muted">🎬 {a.visualDirection}</div> : null}
-                    {ep.scenes ? <PerbaikiAdegan ep={ep} index={i} /> : null}
+                    {ep.scenes ? <PerbaikiAdegan ep={ep} index={i} /> : <UbahNaskahAdegan ep={ep} index={i} />}
                     <HapusAdegan ep={ep} index={i} />
                   </div>
                 </div>
