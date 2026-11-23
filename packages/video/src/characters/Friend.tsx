@@ -28,4 +28,7 @@ function friendPalette({ base }: ReturnType<typeof useLook>): ChildPalette {
   };
 }
 
-export const Friend: React.FC<RigProps> = (r) => <Child {...r} look={friendPalette(useLook('friend'))} outfit="tshirt" headwear="hair" />;
+/** Ali's colours from Settings → Karakter (for pictures drawn outside the rig, like the side-view swing). */
+export const useFriendPalette = (): ChildPalette => friendPalette(useLook('friend'));
+
+export const Friend: React.FC<RigProps> = (r) => <Child {...r} look={useFriendPalette()} outfit="tshirt" headwear="hair" />;

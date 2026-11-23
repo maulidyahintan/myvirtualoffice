@@ -12,8 +12,7 @@ import { handshakeLean } from './shakingHands';
 import { shoutMouth, startleJump } from './reactions';
 import { sobBounce } from './emotion';
 import { Sofa } from './Sofa';
-import { SwingTug } from './SwingTug';
-import { PushedSwing } from './PushedSwing';
+import { SideSwingPicture } from './SideSwing';
 
 /** Cara karakter muncul di adegan. */
 export type Entrance = 'kiri' | 'kanan' | 'muncul' | 'ada';
@@ -75,7 +74,8 @@ export const CharacterFigure: React.FC<Props> = ({
   const { fps } = useVideoConfig();
   const f = frame + offset;
   const seed = SEED[id] ?? 0;
-  const swingTug = id === 'mamas' && action === 'tugging-swing-rope';
+  // pushing or tugging the swing, Mamas, Ali and the swing are one side-view picture
+  const swingPicture = id === 'mamas' && (action === 'tugging-swing-rope' || action === 'pushing-swing') ? action : undefined;
   const cara: Entrance = diam ? 'ada' : masuk;
 
   // --- masuk: berjalan dari sisi layar atau pop dengan pegas
@@ -176,12 +176,13 @@ export const CharacterFigure: React.FC<Props> = ({
         transform: `translateX(${geserMasuk}px)`,
       }}
     >
-      {/* tugging the swing: Mamas, Ali and the swing are one still picture with their own shadows */}
-      {swingTug ? <SwingTug {...rig} /> : <ellipse cx={120} cy={392} rx={(78 + napas * 2) * (1 - naik / 120)} ry={10} fill="rgba(0,0,0,0.15)" />}
-      {/* behind the body and outside its sway, so Ali's swing hangs still behind the pushing child */}
-      {action === 'pushing-swing' && <PushedSwing elapsed={frame - actionStart} f={f} />}
+      {swingPicture ? (
+        <SideSwingPicture action={swingPicture} elapsed={frame - actionStart} id={`ayunan-${id}`} />
+      ) : (
+        <ellipse cx={120} cy={392} rx={(78 + napas * 2) * (1 - naik / 120)} ry={10} fill="rgba(0,0,0,0.15)" />
+      )}
       <g transform={`translate(${goyang} ${-naik}) rotate(${lean} 120 392) translate(120 392) scale(${sx} ${sy}) translate(-120 -392)`}>
-        {id === 'mamas' && !swingTug && <Mamas {...rig} />}
+        {id === 'mamas' && !swingPicture && <Mamas {...rig} />}
         {id === 'mother' && <Mother {...rig} />}
         {id === 'mochi' && <Mochi {...rig} />}
         {id === 'friend' && <Friend {...rig} />}

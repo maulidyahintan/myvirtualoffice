@@ -138,8 +138,8 @@ export const SCENE_PROPS = [
  * across the chest, he gently stamps one foot twice in annoyance, without shouting).
  * Mamas only: shaking-hands (holds out his hand to the friend, who takes it; both lean in a little, cheerfully,
  * and the clasped hands bob gently up and down twice).
- * Mamas only: pushing-swing (stands behind a swing Ali sits on, at his right, and each time it swings back gently
- * pushes Ali's back with both palms, nodding once per push as if counting; Ali and the swing are drawn with him).
+ * Mamas only: pushing-swing (seen from the side: stands behind a swing Ali rides, holding the rope, and each time it
+ * swings back pushes Ali's back with both hands, leaning in; Ali and the swing are drawn with him).
  * Mamas only: drawing-with-crayon (sits cross-legged on the grass with a sheet of paper in front of him, slowly
  * scribbling with a crayon, now and then lifting his head to look at what he is drawing, then drawing on).
  * Mamas only: gripping-swing-rope (stands beside a swing, holding its rope tightly with both hands and leaning in
@@ -150,8 +150,8 @@ export const SCENE_PROPS = [
  * creeps closer and peeks under the sofa, curious; the sofa and car are drawn with it).
  * Mochi only: sitting-on-swing (hops lightly onto the seat of a wooden swing and sits there relaxed, its tail
  * dangling and wagging, while the swing sways slowly; the swing is drawn with it).
- * Mamas only: tugging-swing-rope (Mamas and Ali, drawn with him, each grip one rope of a swing from opposite sides
- * and pull it hard towards themselves, leaning back and pouting; the seat hangs tilted and still in the middle).
+ * Mamas only: tugging-swing-rope (the swing seen from the front: Mamas and Ali, drawn with him, each grip the rope on
+ * their side with both hands and pull it towards themselves, leaning back; the seat is dragged and tips to and fro).
  */
 export const ACTIONS = [
   'holding',

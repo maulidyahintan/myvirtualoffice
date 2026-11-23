@@ -50,12 +50,10 @@ import { kickArms, kickGazeY, kickHeadTilt, kickLegAngle } from './kickingBall';
 import { KickedBall } from './KickedBall';
 import { pointingArms, skyLook } from './pointingAtSky';
 import { PointingFinger } from './PointingFinger';
-import { tuggingArms } from './swingTugMotion';
 import { shinAngle, swingTransform, swingingArms } from './swinging';
 import { SwingLegs, SwingRopes, SwingSeat } from './ChildSwing';
 import { SULK_LOOK, foldedArms, stampLiftPx, stampPuff } from './stompingArmsCrossed';
 import { StampPuff, SulkingGoal } from './SulkingGoal';
-import { countingNodPx, pushLeanTransform, pushingArms } from './pushingSwing';
 import { LEAN_PIVOT, ropeGripArms, ropeLean, ropeLook } from './swingRopeGrip';
 import { SwingRope } from './SwingRope';
 import { crayonArms, crayonHead } from './drawingWithCrayon';
@@ -334,8 +332,6 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return beePointingArms(r.actionFrames ?? BEE_CIRCLING, f);
     case 'pointing-at-sky':
       return pointingArms(r.actionFrames ?? f, f);
-    case 'tugging-swing-rope':
-      return tuggingArms(f);
     case 'swinging':
       return swingingArms();
     case 'shaking-hands':
@@ -346,8 +342,6 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return shakingBlanketArms(r.actionFrames ?? f, CHILD_BLANKET_RIG);
     case 'stomping-arms-crossed':
       return foldedArms(r.actionFrames ?? f, f);
-    case 'pushing-swing':
-      return pushingArms(r.actionFrames ?? f);
     case 'hugging-knees':
     case 'hiding-under-blanket': {
       // both forearms wrapped around the knees in front of the chest
@@ -397,7 +391,10 @@ export type ChildOutfit = 'koko' | 'tshirt';
 export type ChildHeadwear = 'knit-cap' | 'hair';
 
 /** Mamas: blue knitted cap and baju koko. */
-export const Mamas: React.FC<RigProps> = (r) => <Child {...r} look={paletMamas(useLook('mamas'))} outfit="koko" headwear="knit-cap" />;
+/** Mamas's colours from Settings → Karakter (for pictures drawn outside the rig, like the side-view swing). */
+export const useMamasPalette = (): ChildPalette => paletMamas(useLook('mamas'));
+
+export const Mamas: React.FC<RigProps> = (r) => <Child {...r} look={useMamasPalette()} outfit="koko" headwear="knit-cap" />;
 
 /** A drawn child (Mamas, his friend): shared body, face and motion; outfit and headwear differ. */
 export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfit; headwear: ChildHeadwear }> = ({ look: k, outfit, headwear, ...r }) => {
@@ -447,12 +444,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     miring += curious.tiltDeg;
     turun += curious.duckPx;
   }
-  // pushing the swing: watching Ali, leaning into each push and nodding once per push as if counting
-  const pushFrames = r.action === 'pushing-swing' ? (r.actionFrames ?? f) : null;
-  if (pushFrames !== null) turun += countingNodPx(pushFrames);
-  // tugging the swing rope: a pout, glaring at the other child across the swing
-  const tugging = r.action === 'tugging-swing-rope';
-  const lookingAside = craving || blocksCollapsing || stacking || pointingBee || pushFrames !== null || tugging || r.action === 'kicking-ball';
+  const lookingAside = craving || blocksCollapsing || stacking || pointingBee || r.action === 'kicking-ball';
   let gazeX = drawing?.gazeX ?? (lookingAside ? 1 : r.lihatX);
   // shaking hands, the child looks at the friend whose hand it holds
   if (r.action === 'shaking-hands') gazeX = r.handshakeSide ?? 1;
@@ -460,7 +452,6 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   if (drawing) turun += drawing.dropPx;
   let bodyTransform = sitting ? 'translate(0 64)' : undefined;
   if (pointingBee) bodyTransform = leanTransform(leanAngle(beeElapsed, f));
-  if (pushFrames !== null) bodyTransform = pushLeanTransform(pushFrames);
   // gripping the swing rope the whole body leans in towards it from the feet; the rope itself hangs straight
   const ropeFrames = r.action === 'gripping-swing-rope' ? (r.actionFrames ?? f) : null;
   const ropeLeanDeg = ropeFrames === null ? 0 : ropeLean(ropeFrames, f);
@@ -681,7 +672,6 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
             lihatX={ropeGaze?.gazeX ?? sky?.gazeX ?? sulk?.gazeX ?? gazeX}
             lihatY={sky?.gazeY ?? sulk?.gazeY ?? (kickFrames === null ? gazeDown : kickGazeY(kickFrames))}
             starEyes={craving}
-            pout={tugging}
             lickLips={craving && !bicara ? lipLick(f) : 0}
             alisNaik={alisNaik}
           />
