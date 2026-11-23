@@ -3,7 +3,8 @@ import { AbsoluteFill, Easing, interpolate, spring, useCurrentFrame, useVideoCon
 import type { Action, Scene as AdeganData, Character as KarakterId } from '@kantor/shared/types';
 import { Backdrop, DARK_BACKGROUNDS, STORM_BACKGROUNDS } from './backgrounds/Backdrop';
 import { LightningCuesProvider, lightningAt } from './backgrounds/LightningCues';
-import { activeActions, didEarlier, expressionAt, hasTimedActions, phraseFrame, timeActions } from '@kantor/shared/sceneTimeline';
+import { activeActions, didEarlier, expressionAt, hasTimedActions, timeActions } from '@kantor/shared/sceneTimeline';
+import { alignedLineStarts, phraseLocator, type SpeechAlignment } from '@kantor/shared/speechAlignment';
 import { SPEECH_BREATH_SECONDS as BREATH_SECONDS, SUBTITLE_MAX_WORDS, subtitleLines, subtitleStarts } from '@kantor/shared/subtitleTiming';
 import { MochiFall } from './characters/MochiFall';
 import { HugArms } from './characters/HugArm';
@@ -302,12 +303,13 @@ const WARNA_PEMBICARA: Record<string, { nama: string; warna: string }> = {
 };
 
 /** Subtitle ala karaoke: kata muncul satu per satu sesuai perkiraan waktu bicara. */
-const Subtitle: React.FC<{ text: string; durasi: number; speaker: string; mulai: number; shifts?: (number | null)[] }> = ({
+const Subtitle: React.FC<{ text: string; durasi: number; speaker: string; mulai: number; shifts?: (number | null)[]; alignment?: SpeechAlignment }> = ({
   text,
   durasi,
   speaker,
   mulai,
   shifts,
+  alignment,
 }) => {
   const { fps, width, height } = useVideoConfig();
   const vertikal = height > width;
@@ -317,7 +319,9 @@ const Subtitle: React.FC<{ text: string; durasi: number; speaker: string; mulai:
   // ends a breath before the scene does; the owner's corrections move single lines
   const potongan = subtitleLines(text, SUBTITLE_MAX_WORDS[vertikal ? 'short' : 'standard']);
   const speechSeconds = Math.max(1, durasi / fps - BREATH_SECONDS);
-  const awal = subtitleStarts(potongan, speechSeconds, shifts).map((s) => Math.round(s * fps));
+  // a line starts where the recording says its first word, when the recording's pauses were measured
+  const base = alignment ? alignedLineStarts(text, potongan, alignment) : undefined;
+  const awal = subtitleStarts(potongan, speechSeconds, shifts, base).map((s) => Math.round(s * fps));
   const aktif = Math.max(0, awal.findLastIndex((start) => frame >= start));
   const awalPotongan = awal[aktif];
   const lokal = frame - awalPotongan;
@@ -678,22 +682,24 @@ export const SceneView: React.FC<{
   const durasiIsi = durasi - transisi;
   // actions that change during the scene start at their words in the narration (`at`)
   const speechFrames = Math.max(1, durasiIsi - fps * BREATH_SECONDS);
-  const timed = timeActions(data.actions ?? [], data.narration, transisi, speechFrames);
+  // when each phrase is spoken: from the recording's pauses when measured at render, else spread by word weight
+  const cueFrame = phraseLocator(data.narration, transisi, speechFrames, fps, data.speechAlignment);
+  const timed = timeActions(data.actions ?? [], data.narration, transisi, speechFrames, cueFrame);
   const sequenced = hasTimedActions(data.actions);
   const nowActions = sequenced ? activeActions(timed, frame) : timed;
   const aktif: AdeganData = sequenced ? { ...data, actions: nowActions } : data;
   const startOf = (id: KarakterId) => nowActions.find((a) => a.character === id)?.startFrame ?? 0;
   // each character's own expression (moods), changing at its words; else the scene's expression
   const ekspresi = (id: KarakterId) =>
-    expressionAt(data.moods, id, frame, { narration: data.narration, expression: data.expression, speechStart: transisi, speechFrames });
+    expressionAt(data.moods, id, frame, { narration: data.narration, expression: data.expression, speechStart: transisi, speechFrames, locate: cueFrame });
   const cutaways = cutawayWindows(
     data.cutaways ?? [],
-    (words) => phraseFrame(data.narration, words, transisi, speechFrames),
+    cueFrame,
     durasi,
     Math.round(fps * DEFAULT_CUTAWAY_SECONDS),
   );
   const lightningCues = (data.lightningAt ?? [])
-    .map((words) => phraseFrame(data.narration, words, transisi, speechFrames))
+    .map((words) => cueFrame(words))
     .filter((cue): cue is number => cue !== undefined);
 
 
@@ -803,7 +809,7 @@ export const SceneView: React.FC<{
   // a character whose expression changes at its words is a beat too
   const moodBeats = (data.moods ?? [])
     .filter((m) => m.at && data.characters.includes(m.character))
-    .map((m) => ({ mood: m, frame: phraseFrame(data.narration, m.at ?? '', transisi, speechFrames) }))
+    .map((m) => ({ mood: m, frame: cueFrame(m.at ?? '') }))
     .filter((m): m is { mood: typeof m.mood; frame: number } => m.frame !== undefined && m.frame > 0)
     .map((m) => moodBeat(m.mood.expression, m.frame, m.mood.character));
   // pendengar: tokoh manusia selain speaker (Mochi kalau hanya dia)
@@ -840,10 +846,10 @@ export const SceneView: React.FC<{
   });
   const kam = lensa.kam;
   // a power cut: the room goes dark at its words, and a flashlight lights a warm pool near Mother (or the table)
-  const blackoutStart = data.blackout ? (data.blackout.at ? (phraseFrame(data.narration, data.blackout.at, transisi, speechFrames) ?? 0) : 0) : undefined;
+  const blackoutStart = data.blackout ? (data.blackout.at ? (cueFrame(data.blackout.at) ?? 0) : 0) : undefined;
   const darkness = blackoutStart === undefined || isDoa ? 0 : blackoutDarkness(frame, blackoutStart);
   const lightStart = data.blackout?.flashlightAt
-    ? phraseFrame(data.narration, data.blackout.flashlightAt, transisi, speechFrames)
+    ? cueFrame(data.blackout.flashlightAt)
     : data.blackout?.flashlight
       ? 0
       : undefined;
@@ -1136,7 +1142,7 @@ export const SceneView: React.FC<{
 
       {data.type === 'question' ? <TitikBerpikir mulai={durasi - fps * 3} gelap={gelap} /> : null}
 
-      {denganSubtitle && !isDoa ? <Subtitle text={data.narration} durasi={durasiIsi} speaker={data.speaker} mulai={transisi} shifts={data.subtitleShifts} /> : null}
+      {denganSubtitle && !isDoa ? <Subtitle text={data.narration} durasi={durasiIsi} speaker={data.speaker} mulai={transisi} shifts={data.subtitleShifts} alignment={data.speechAlignment} /> : null}
     </AbsoluteFill>
     </LightningCuesProvider>
   );

@@ -8,6 +8,7 @@ import {
   aiVoiceInProgress,
   sceneRevisionInProgress,
   sceneSubtitleTimeline,
+  alignedLineStarts,
   SUBTITLE_MAX_WORDS,
   SUBTITLE_NUDGE_SECONDS,
   shortsSplitMarker,
@@ -382,6 +383,11 @@ function AudioBacaanArab({ ep, index }: { ep: Episode; index: number }) {
  * Subtitle lines of a rendered story with their moment in the video, for the timing editor; undefined when
  * the video has no per-scene timing (memorization videos, renders from before the timing was stored).
  */
+/** Subtitle line starts from a scene's measured recording pauses, when they were measured at render. */
+function lineStartsFor(narration: string, alignment: NonNullable<NonNullable<Episode['render']>['scenes']>[number]['speechAlignment']) {
+  return alignment ? (lines: string[]) => alignedLineStarts(narration, lines, alignment) : undefined;
+}
+
 function subtitleRows(ep: Episode): SubtitleSceneRow[] | undefined {
   const rendered = ep.render?.scenes;
   if (ep.idea.type === 'memorization' || !ep.scenes?.length || !rendered || rendered.length !== ep.scenes.length) return undefined;
@@ -389,7 +395,22 @@ function subtitleRows(ep: Episode): SubtitleSceneRow[] | undefined {
   return ep.scenes.flatMap((scene, i) =>
     scene.type === 'prayer' && scene.prayer
       ? []
-      : [{ scene: i + 1, speaker: scene.speaker, lines: sceneSubtitleTimeline(scene.narration, rendered[i], maxWords, scene.subtitleShifts) }],
+      : [
+          {
+            scene: i + 1,
+            speaker: scene.speaker,
+            lines: sceneSubtitleTimeline(
+              scene.narration,
+              {
+                ...rendered[i],
+                // the same line starts as the video: from the recording's pauses when they were measured
+                lineStarts: lineStartsFor(scene.narration, rendered[i].speechAlignment),
+              },
+              maxWords,
+              scene.subtitleShifts,
+            ),
+          },
+        ],
   );
 }
 

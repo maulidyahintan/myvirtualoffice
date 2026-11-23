@@ -12,7 +12,8 @@
     "./subtitleTiming": "./src/subtitleTiming.ts",
     "./shortsSelection": "./src/shortsSelection.ts",
     "./notifications": "./src/notifications.ts",
-    "./productContent": "./src/productContent.ts"
+    "./productContent": "./src/productContent.ts",
+    "./speechAlignment": "./src/speechAlignment.ts"
   },
   "scripts": {
     "typecheck": "tsc --noEmit -p ."

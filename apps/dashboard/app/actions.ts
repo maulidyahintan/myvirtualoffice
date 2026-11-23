@@ -14,6 +14,7 @@ import {
   getActionRequest,
   updateActionRequest,
   moveSubtitleLine,
+  alignedLineStarts,
   subtitleLines,
   subtitleStarts,
   SPEECH_BREATH_SECONDS,
@@ -1004,11 +1005,13 @@ export async function moveSubtitle(form: FormData) {
   if (line >= lines.length) return;
   const speech = Math.max(1, rendered.duration - SPEECH_BREATH_SECONDS);
   const shifts = scene.subtitleShifts ?? [];
-  const current = subtitleStarts(lines, speech, shifts)[line];
+  // the video starts each line where the recording says it, when its pauses were measured at render
+  const aligned = rendered.speechAlignment ? alignedLineStarts(scene.narration, lines, rendered.speechAlignment) : undefined;
+  const current = subtitleStarts(lines, speech, shifts, aligned)[line];
   const wanted = teks(form, 'waktu') && Number.isFinite(markedAt) ? markedAt - rendered.start : current + (Number.isFinite(nudge) ? nudge : 0);
   updateEpisode(id, (e) => {
     const s = e.scenes?.[sceneIndex];
-    if (s) s.subtitleShifts = moveSubtitleLine(lines, speech, shifts, line, wanted);
+    if (s) s.subtitleShifts = moveSubtitleLine(lines, speech, shifts, line, wanted, aligned);
   });
   segarkan(id);
 }

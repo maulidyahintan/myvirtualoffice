@@ -172,6 +172,8 @@ export interface Scene {
    * repeat-after-me of a prayer in Latin letters); the scene then no longer asks for an own recording.
    */
   aiVoiceAllowed?: boolean;
+  /** Pauses of the scene's recording and its length, measured at render time to put cues and subtitles on the voice. */
+  speechAlignment?: { pauses: { start: number; end: number }[]; seconds: number };
 }
 
 export interface SceneIllustration {
@@ -288,7 +290,7 @@ export interface Episode {
     thumbnail?: string;
     time: string;
     /** Start second & duration of each scene (memorization: each verse) in rendered video, for Recording Studio. */
-    scenes?: { start: number; duration: number }[];
+    scenes?: { start: number; duration: number; speechAlignment?: { pauses: { start: number; end: number }[]; seconds: number } }[];
   };
   /** Shift recording pitch (semitones, + higher, − lower); speech speed stays same. */
   voicePitch?: number;

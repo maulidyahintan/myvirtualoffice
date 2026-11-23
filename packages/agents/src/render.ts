@@ -2,6 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { spawn } from 'node:child_process';
+import { SILENCE_FILTER, parseSilences } from './speechPauses.ts';
 import {
   ensureDir,
   memorizationFilter,
@@ -27,6 +28,7 @@ import {
   type VideoMusic,
   faceStyleOf,
   type ThumbnailProps,
+  type SpeechAlignment,
 } from '@kantor/shared';
 
 function jalankan(args: string[], onLine?: (s: string) => void): Promise<void> {
@@ -278,6 +280,8 @@ async function siapkanAudioPerScene(ep: Episode, onLine?: (s: string) => void) {
     }
     hafal.segmentStarts = mulaiSegmen;
   }
+  // where each scene's voice pauses, so actions and subtitles land on its words (story scenes only)
+  const alignment = hafal ? undefined : await Promise.all(olahan.map((f, i) => speechAlignmentOf(f, durasi[i])));
   hapusOlahan(olahan);
   updateEpisode(ep.id, (e) => {
     e.audioFile = file;
@@ -286,7 +290,13 @@ async function siapkanAudioPerScene(ep: Episode, onLine?: (s: string) => void) {
       e.memorization.segmentEffect = memorizationEffect;
     }
   });
-  return hafal ? undefined : mulai;
+  return hafal ? undefined : { mulai, alignment };
+}
+
+/** The pauses of one processed scene recording (in packages/video/public) and its length. */
+async function speechAlignmentOf(file: string, seconds: number): Promise<SpeechAlignment> {
+  const out = await ffmpeg(['-hide_banner', '-i', path.join(paths.videoPkg(), 'public', file), '-af', SILENCE_FILTER, '-f', 'null', '-']);
+  return { pauses: parseSilences(out), seconds };
 }
 
 /** Musik pembuka/penutup dari pengaturan; file yang hilang dilewati. */
@@ -304,8 +314,11 @@ export async function renderEpisode(ep: Episode, onLine?: (s: string) => void): 
   const dir = ensureDir(paths.renders());
 
   let mulaiScene: number[] | undefined;
+  let alignment: SpeechAlignment[] | undefined;
   if (ep.recordingMode === 'per-scene') {
-    mulaiScene = await siapkanAudioPerScene(ep, onLine);
+    const prepared = await siapkanAudioPerScene(ep, onLine);
+    mulaiScene = prepared?.mulai;
+    alignment = prepared?.alignment;
   } else if ((ep.audioParts?.length ?? 0) > 1) {
     const { file, olahan } = await gabungAudio(ep.id, ep.audioParts!, {}, onLine);
     hapusOlahan(olahan);
@@ -355,10 +368,9 @@ export async function renderEpisode(ep: Episode, onLine?: (s: string) => void): 
     title: ep.script?.title ?? ep.idea.title,
     seriesName: cfg.series.find((s) => s.id === ep.idea.series)?.name ?? '',
     // AI pictures only in the 'ai-illustration' style; a picture not drawn yet keeps the animation
-    scenes:
-      visualStyle(ep, cfg) === 'ai-illustration'
-        ? ep.scenes
-        : ep.scenes.map(({ illustration: _, ...scene }) => scene),
+    scenes: (visualStyle(ep, cfg) === 'ai-illustration' ? ep.scenes : ep.scenes.map(({ illustration: _, ...scene }) => scene)).map((scene, i) =>
+      alignment?.[i] ? { ...scene, speechAlignment: alignment[i] } : scene,
+    ),
     audioFile: audioRender && nada ? await shiftPitch(ep.id, audioRender, nada, onLine) : audioRender,
     sceneStarts: mulaiScene,
     format: ep.idea.format ?? 'standard',
@@ -383,7 +395,11 @@ export async function renderEpisode(ep: Episode, onLine?: (s: string) => void): 
   const video = `${ep.id}.mp4`;
   await jalankan(['render', 'src/index.ts', 'Episode', path.join(dir, video), `--props=${propsFile}`], onLine);
   // Shorts tidak memakai thumbnail kustom (YouTube memilih frame dari video)
-  const scenes = await waktuScene(props);
+  // keep each scene's measured pauses with its timing, for the subtitle editor on the dashboard
+  const scenes = (await waktuScene(props)).map((timing, i) => {
+    const speechAlignment = props.scenes[i]?.speechAlignment;
+    return speechAlignment ? { ...timing, speechAlignment } : timing;
+  });
   if (props.format === 'short') return { video, thumbnail: undefined, scenes };
   const thumbnail = `${ep.id}.png`;
   await jalankan(['still', 'src/index.ts', 'Thumbnail', path.join(dir, thumbnail), `--props=${thumbPropsFile}`], onLine);
@@ -403,7 +419,11 @@ export async function renderScenePreview(ep: Episode, index: number, onLine?: (s
   if (props.scenes.length !== ep.scenes.length) return undefined;
   const cfg = loadConfig();
   const { illustration, ...scene } = ep.scenes[index];
-  props.scenes[index] = visualStyle(ep, cfg) === 'ai-illustration' && illustration ? { ...scene, illustration } : scene;
+  // the recording did not change, so its measured pauses still hold (unless the narration was rewritten)
+  const previous = props.scenes[index];
+  const speechAlignment = previous.narration === scene.narration ? previous.speechAlignment : undefined;
+  const revised = { ...scene, ...(speechAlignment ? { speechAlignment } : {}) };
+  props.scenes[index] = visualStyle(ep, cfg) === 'ai-illustration' && illustration ? { ...revised, illustration } : revised;
   props.characterLooks = cfg.characterLooks;
 
   const timing = (await waktuScene(props))[index];
