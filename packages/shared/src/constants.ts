@@ -152,6 +152,8 @@ export const SCENE_PROPS = [
  * dangling and wagging, while the swing sways slowly; the swing is drawn with it).
  * Mamas only: tugging-swing-rope (the swing seen from the front: Mamas and Ali, drawn with him, each grip the rope on
  * their side with both hands and pull it towards themselves, leaning back; the seat is dragged and tips to and fro).
+ * Mother and Mamas: covering-mouth-with-hand (shows how to yawn politely: slowly raises the right palm and rests it in
+ * front of the mouth, the eyes half closing, lowers it again and nods gently; Mother does it seated).
  * Mochi only: chasing-leaf (makes small soft hops after a dry leaf drifting slowly in front of it, reaching up with a
  * front paw to try to pat it; the leaf is drawn with it).
  */
@@ -207,6 +209,7 @@ export const ACTIONS = [
   'sitting-on-swing',
   'stomping-arms-crossed',
   'tugging-swing-rope',
+  'covering-mouth-with-hand',
   'chasing-leaf',
 ] as const;
 

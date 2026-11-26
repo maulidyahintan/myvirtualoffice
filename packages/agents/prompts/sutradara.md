@@ -176,6 +176,10 @@ oleh template animasi Remotion milik channel.
   berlawanan dan menariknya kuat-kuat ke arah sendiri sambil condong ke belakang dan cemberut; dudukan ayunan miring
   diam di tengah; ayunan dan Ali IKUT TERGAMBAR, jadi jangan tambahkan "friend" di adegan itu). Cocok di playground,
   yard, atau garden untuk cerita bertengkar berebut mainan sebelum belajar bergantian dan berbagi.
+- Mother/Mamas: `covering-mouth-with-hand` (mengangkat telapak tangan kanan pelan-pelan dan menempelkannya di depan
+  mulut seperti sedang menguap, mata setengah terpejam, lalu menurunkannya dan mengangguk lembut; Ibu melakukannya
+  sambil duduk). Cocok di bedroom-night atau living-room saat Ibu mengajari adab menguap (menutup mulut dengan
+  tangan) dan Mamas menirukannya.
 - **Aksi belum ada?** Kalau narasi menceritakan gerakan yang tidak ada di daftar aksi (misal Mamas merobek
   kertas, melempar bola ke atas, mengayuh sepeda), JANGAN diam-diam memakai aksi yang tidak cocok. Isi
   `requestedAction` di adegan itu: `name` = id kebab-case bahasa Inggris (misal "tearing-paper"), `character`,
