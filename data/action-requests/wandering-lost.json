@@ -1,0 +1,16 @@
+{
+  "name": "wandering-lost",
+  "description": "Mochi yang basah kuyup berjalan bingung menoleh ke kiri lalu ke kanan, berhenti, badannya gemetar pelan, lalu mengeong lirih.",
+  "characters": [
+    "mochi"
+  ],
+  "scenes": [
+    {
+      "episodeId": "mochi-hilang-saat-hujan-deras-allah-menj-0cbe",
+      "scene": 3
+    }
+  ],
+  "status": "requested",
+  "created": "2026-11-22T00:42:51.616Z",
+  "updated": "2026-11-22T00:42:51.616Z"
+}

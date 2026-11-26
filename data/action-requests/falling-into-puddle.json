@@ -1,0 +1,16 @@
+{
+  "name": "falling-into-puddle",
+  "description": "Seekor katak kecil melompat di depan Mochi; Mochi terlonjak mundur dengan lucu lalu mendarat pelan di genangan dangkal, cipratan air kecil, Mochi mengibaskan badannya sementara katak melompat pergi.",
+  "characters": [
+    "mochi"
+  ],
+  "scenes": [
+    {
+      "episodeId": "mochi-hilang-saat-hujan-deras-allah-menj-0cbe",
+      "scene": 11
+    }
+  ],
+  "status": "requested",
+  "created": "2026-11-22T00:42:51.616Z",
+  "updated": "2026-11-22T00:42:51.616Z"
+}

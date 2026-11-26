@@ -1,0 +1,16 @@
+{
+  "name": "drinking-from-bowl",
+  "description": "Mochi berjalan pelan ke sudut teras yang kering, menunduk ke mangkuk kecil berisi air, lalu menjilat airnya pelan-pelan sambil ekornya bergoyang lega.",
+  "characters": [
+    "mochi"
+  ],
+  "scenes": [
+    {
+      "episodeId": "mochi-hilang-saat-hujan-deras-allah-menj-0cbe",
+      "scene": 10
+    }
+  ],
+  "status": "requested",
+  "created": "2026-11-22T00:42:51.616Z",
+  "updated": "2026-11-22T00:42:51.616Z"
+}

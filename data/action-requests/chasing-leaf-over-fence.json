@@ -1,0 +1,16 @@
+{
+  "name": "chasing-leaf-over-fence",
+  "description": "Daun kering tertiup angin melewati pagar, Mochi berlari lalu melompat melewati celah pagar yang terbuka mengejar daun itu sampai menjauh.",
+  "characters": [
+    "mochi"
+  ],
+  "scenes": [
+    {
+      "episodeId": "mochi-hilang-saat-hujan-deras-allah-menj-0cbe",
+      "scene": 2
+    }
+  ],
+  "status": "requested",
+  "created": "2026-11-22T00:42:51.616Z",
+  "updated": "2026-11-22T00:42:51.616Z"
+}

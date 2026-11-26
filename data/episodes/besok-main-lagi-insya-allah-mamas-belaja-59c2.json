@@ -1,0 +1,133 @@
+{
+  "id": "besok-main-lagi-insya-allah-mamas-belaja-59c2",
+  "created": "2026-11-21T00:33:27.914Z",
+  "modified": "2026-11-24T13:25:34.140Z",
+  "status": "error",
+  "idea": {
+    "title": "Besok Main Lagi, Insya Allah! Mamas Belajar Kalimat Baik",
+    "series": "doa-harian",
+    "age": "1-3",
+    "moralMessage": "Kalau mau melakukan sesuatu besok, kita bilang \"Insya Allah\", artinya \"jika Allah menghendaki\" (QS Al-Kahfi ayat 23–24). Satu konsep saja, diulang 3 kali: Mamas pamit pulang dari main dengan Ali, \"Besok main lagi, Insya Allah!\" Mochi ikut bereaksi. Penutup: ajakan menepati janji.",
+    "format": "short",
+    "reason": "Shorts ini jadi pintu masuk ke episode panjang 'Janji Main Bola Batal!' (bisa ditautkan lewat related video), meniru pola Shorts 'Takut Gelap' yang berhasil. Shorts 'Mengucap InsyaAllah' dari Dunia Kecil Nara hanya 2 views/hari dan 'Janji Main Besok!' dari Nufa Studio 60 views/hari, sementara topik induknya mencapai 10 ribu views/hari. Versi balita yang tenang dan tanpa musik belum ada.",
+    "references": [
+      "https://www.youtube.com/watch?v=rlIBN9c9Oy8",
+      "https://www.youtube.com/watch?v=iGxlNgPg51k",
+      "QS Al-Kahfi 18:23-24"
+    ]
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-11-21T00:33:27.914Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-11-23T10:49:49.941Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-11-23T10:49:51.169Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-11-23T10:50:19.808Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-23T10:50:20.258Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-11-23T10:50:47.705Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-23T10:50:48.176Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-11-24T13:25:30.948Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-11-24T13:25:32.096Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-11-24T13:25:34.140Z",
+      "by": "sutradara",
+      "message": "Agen channel-manager tidak mengembalikan JSON: You've hit your weekly limit · resets Nov 26 at 11am (Asia/Jakarta)"
+    }
+  ],
+  "statusNote": "Agen channel-manager tidak mengembalikan JSON: You've hit your weekly limit · resets Nov 26 at 11am (Asia/Jakarta)",
+  "script": {
+    "title": "Besok Main Lagi, Insya Allah! Mamas Belajar Kalimat Baik",
+    "summary": "Sore hari Mamas pamit pulang setelah bermain dengan Ali. Ali bertanya, \"Besok main lagi?\" Mamas menjawab, \"Besok main lagi, Insya Allah!\" Ibu memuji Mamas dan menjelaskan dengan singkat bahwa Insya Allah artinya \"jika Allah menghendaki\". Kalimat ini diajarkan Allah di Surat Al-Kahfi ayat 23–24. Kalimat \"Besok main lagi, Insya Allah!\" diulang tiga kali. Video ditutup dengan ajakan menepati janji. Panjang naskah 53 kata, kurang dari 60 detik.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "friend",
+        "narration": "Mamas, sudah sore. Besok kita main bola lagi, ya?",
+        "visualDirection": "yard-evening: langit senja oranye lembut, Ali memeluk bola dan melambai ke Mamas, Mochi duduk di dekat pagar."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Besok main lagi, Insya Allah! Dadah, Ali!",
+        "visualDirection": "yard-evening: Mamas melambai dengan ceria, Mochi melompat kecil lalu ikut mengangkat satu kaki depan seperti melambai."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Pintar, Mas! Itu kalimat baik. Insya Allah artinya jika Allah menghendaki. Allah mengajarkannya di Surat Al-Kahfi. Yuk, bilang bersama. Besok main lagi, Insya Allah!",
+        "visualDirection": "house-front: Ibu berjongkok menyambut Mamas di teras sambil mengelus kepalanya, Mochi menggosokkan badan ke kaki Mamas, suasana hangat dan tenang."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Ayo, adik-adik juga bilang. Besok main lagi, Insya Allah! Lalu tepati janjinya, ya!",
+        "visualDirection": "yard: pagi yang cerah, Mamas dan Ali bermain bola lagi bersama sesuai janji, Mochi berguling senang di rumput."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "وَلَا تَقُولَنَّ لِشَيْءٍ إِنِّي فَاعِلٌ ذَٰلِكَ غَدًا ۝ إِلَّا أَنْ يَشَاءَ اللَّهُ",
+        "latin": "Wa lā taqūlanna lisyai'in innī fā'ilun żālika gadā. Illā ay yasyā'allāh.",
+        "translation": "Dan jangan sekali-kali engkau mengatakan terhadap sesuatu, \"Aku pasti melakukan itu besok pagi,\" kecuali (dengan mengucapkan), \"Insya Allah\" (jika Allah menghendaki).",
+        "source": "QS. Al-Kahf (18): 23–24"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 9,
+    "notes": [
+      "Saya hitung ulang naskahnya: 9 + 7 + 24 + 13 = 53 kata. Masih dalam batas Shorts (45–65 kata). Dengan tempo 1,4 kata per detik, durasinya sekitar 38 detik ditambah jeda, jadi tetap di bawah 60 detik.",
+      "Isinya cocok untuk usia 1–3 tahun. Hanya ada satu konsep, yaitu mengucapkan Insya Allah. Kalimat 'Besok main lagi, Insya Allah!' diulang tiga kali, dan semua kalimat pendek (≤ 12 kata).",
+      "Syariat aman. Tidak ada Nabi, sahabat, atau malaikat yang digambar. Ayat yang dipakai (QS. Al-Kahf 18:23–24) tepat untuk tema ini, dan teks Arab, latin, serta terjemahnya sesuai dengan terjemah Kemenag.",
+      "Nilai plus: adegan 4 mengajak anak menepati janji, dan visualnya menunjukkan janji itu benar-benar ditepati. Ini sekaligus menghindari salah paham bahwa 'Insya Allah' boleh dipakai sebagai alasan untuk tidak menepati janji.",
+      "Aturan pemisahan bacaan Arab: 'Insya Allah' di adegan 2–4 saya anggap ungkapan sehari-hari yang sudah diserap ke bahasa Indonesia, bukan bacaan dzikir atau ayat. Karena itu tidak wajib dipisah ke adegan sendiri. Ayatnya juga tidak dibacakan di narasi, jadi aturan `pembicara: mamas` tidak berlaku di sini.",
+      "Saran opsional (tidak wajib): adegan 3 berisi 5 kalimat dan agak padat untuk balita. Kalau mau, kalimat 'Itu kalimat baik.' bisa dibuang. Jumlah kata tetap di atas 45.",
+      "Latarnya konsisten dan semuanya ada di daftar resmi: yard-evening, lalu house-front, lalu yard di pagi hari. Visualnya tenang, tidak ada ajakan komersial, dan judulnya tidak clickbait."
+    ],
+    "humanCheck": [
+      "Dalil QS. Al-Kahf (18): 23–24. Mohon cocokkan teks Arab 'وَلَا تَقُولَنَّ لِشَيْءٍ إِنِّي فَاعِلٌ ذَٰلِكَ غَدًا ۝ إِلَّا أَنْ يَشَاءَ اللَّهُ' dengan mushaf.",
+      "Latin: 'Wa lā taqūlanna lisyai'in innī fā'ilun żālika gadā. Illā ay yasyā'allāh.' Mohon pastikan transliterasinya sesuai pedoman channel (gadā dibaca waqaf di akhir ayat 23).",
+      "Terjemah: 'Dan jangan sekali-kali engkau mengatakan terhadap sesuatu, \"Aku pasti melakukan itu besok pagi,\" kecuali (dengan mengucapkan), \"Insya Allah\"'. Mohon bandingkan dengan Terjemah Kemenag. Redaksi resminya mungkin 'kecuali (dengan mengatakan)'.",
+      "Penjelasan Ibu 'Insya Allah artinya jika Allah menghendaki' dan 'Allah mengajarkannya di Surat Al-Kahfi'. Mohon pastikan penyederhanaan ini bisa diterima.",
+      "Mohon putuskan apakah 'Insya Allah' di tengah dialog memang tidak perlu dipisah ke adegan sendiri sesuai aturan pemisahan bacaan Arab channel. Saya menganggapnya ungkapan sehari-hari, tapi keputusan akhir ada di tangan Anda.",
+      "Visual Mochi 'mengangkat satu kaki depan seperti melambai'. Mohon pastikan hasil gambarnya tetap tenang dan tidak berlebihan."
+    ]
+  }
+}

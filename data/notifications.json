@@ -1,5 +1,23 @@
 [
   {
+    "id": "2ea75044-bb8f-4f91-90e7-a52f1ddd2657",
+    "time": "2026-11-26T07:33:04.341Z",
+    "kind": "error",
+    "title": "Gagal mengirim ke Facebook: Hafalan Surat Quraisy untuk Anak | 4 Ayat",
+    "message": "Facebook: HTTP 503",
+    "link": "/episode/hafalan-surat-quraisy-1361",
+    "read": false
+  },
+  {
+    "id": "9738e7a6-809a-4e05-85a0-d5eea1164cec",
+    "time": "2026-11-24T13:25:34.141Z",
+    "kind": "error",
+    "title": "Gagal: Besok Main Lagi, Insya Allah! Mamas Belajar Kalimat Baik",
+    "message": "Agen channel-manager tidak mengembalikan JSON: You've hit your weekly limit · resets Nov 26 at 11am (Asia/Jakarta)",
+    "link": "/episode/besok-main-lagi-insya-allah-mamas-belaja-59c2",
+    "read": true
+  },
+  {
     "id": "7f99a08f-e954-45d9-a14f-99e464750032",
     "time": "2026-11-20T05:24:46.629Z",
     "kind": "error",

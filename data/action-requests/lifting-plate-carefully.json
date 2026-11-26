@@ -1,0 +1,16 @@
+{
+  "name": "lifting-plate-carefully",
+  "description": "Ibu berjongkok, mengangkat piring biskuit dari tikar dengan kedua tangan pelan-pelan dan hati-hati, lalu berdiri sambil memperlihatkan barisan semut yang tetap berbaris aman di tanah.",
+  "characters": [
+    "mother"
+  ],
+  "scenes": [
+    {
+      "episodeId": "semut-kecil-berteriak-ayo-masuk-sarang-k-12dd",
+      "scene": 6
+    }
+  ],
+  "status": "requested",
+  "created": "2026-11-22T00:42:51.197Z",
+  "updated": "2026-11-22T00:42:51.197Z"
+}

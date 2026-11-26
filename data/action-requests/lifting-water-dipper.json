@@ -1,0 +1,16 @@
+{
+  "name": "lifting-water-dipper",
+  "description": "Mamas berdiri dengan bahu tegang dan cemberut, lalu mengangkat gayung berisi air dengan kedua tangan dan mengarahkannya ke barisan semut di tanah, seolah siap menyiram (air belum tumpah).",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "semut-kecil-berteriak-ayo-masuk-sarang-k-12dd",
+      "scene": 2
+    }
+  ],
+  "status": "requested",
+  "created": "2026-11-22T00:42:51.197Z",
+  "updated": "2026-11-22T00:42:51.197Z"
+}
