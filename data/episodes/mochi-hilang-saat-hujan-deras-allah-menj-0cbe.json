@@ -1,8 +1,8 @@
 {
   "id": "mochi-hilang-saat-hujan-deras-allah-menj-0cbe",
   "created": "2026-11-19T05:11:18.638Z",
-  "modified": "2026-11-19T09:48:02.383Z",
-  "status": "needs_script_approval",
+  "modified": "2026-11-26T06:37:16.538Z",
+  "status": "needs_video_approval",
   "idea": {
     "title": "Mochi Hilang Saat Hujan Deras! Allah Menjaga Semua Makhluk-Nya",
     "series": "kisah-sebelum-tidur",
@@ -53,9 +53,199 @@
       "time": "2026-11-19T09:48:02.383Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-11-22T00:41:58.332Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-11-22T00:42:03.758Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-11-22T00:42:23.992Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-22T00:42:51.146Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-22T00:42:51.602Z",
+      "by": "sutradara",
+      "message": "Kartu doa (teks Arab) dipasang otomatis di adegan 8"
+    },
+    {
+      "time": "2026-11-22T00:42:51.618Z",
+      "by": "sutradara",
+      "message": "Adegan 1 butuh aksi baru \"chasing-leaf\" (Mochi melompat-lompat kecil mengejar sehelai daun kering yang melayang pelan di halaman, kaki depannya mencoba menepuk daun.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-22T00:42:51.620Z",
+      "by": "sutradara",
+      "message": "Adegan 2 butuh aksi baru \"chasing-leaf-over-fence\" (Daun kering tertiup angin melewati pagar, Mochi berlari lalu melompat melewati celah pagar yang terbuka mengejar daun itu sampai menjauh.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-22T00:42:51.620Z",
+      "by": "sutradara",
+      "message": "Adegan 3 butuh aksi baru \"wandering-lost\" (Mochi yang basah kuyup berjalan bingung menoleh ke kiri lalu ke kanan, berhenti, badannya gemetar pelan, lalu mengeong lirih.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-22T00:42:51.621Z",
+      "by": "sutradara",
+      "message": "Adegan 10 butuh aksi baru \"drinking-from-bowl\" (Mochi berjalan pelan ke sudut teras yang kering, menunduk ke mangkuk kecil berisi air, lalu menjilat airnya pelan-pelan sambil ekornya bergoyang lega.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-22T00:42:51.622Z",
+      "by": "sutradara",
+      "message": "Adegan 11 butuh aksi baru \"falling-into-puddle\" (Seekor katak kecil melompat di depan Mochi; Mochi terlonjak mundur dengan lucu lalu mendarat pelan di genangan dangkal, cipratan air kecil, Mochi mengibaskan badannya sementara katak melompat pergi.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-22T00:42:51.631Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-11-22T00:43:19.391Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-22T00:43:29.048Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 13 adegan dengan suara AI gratis (adegan 8, 14 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-11-22T00:43:38.689Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/13)"
+    },
+    {
+      "time": "2026-11-22T00:43:49.329Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/13)"
+    },
+    {
+      "time": "2026-11-22T00:44:01.520Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/13)"
+    },
+    {
+      "time": "2026-11-22T00:44:01.782Z",
+      "by": "pengisi-suara",
+      "message": "3 adegan diisi suara AI · berhenti: Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi hari ini pukul 15.00 WIB (±7 jam 16 menit lagi) · rekam sendiri adegan 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15"
+    },
+    {
+      "time": "2026-11-23T10:21:44.540Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-23T10:21:45.308Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 10 adegan dengan suara AI gratis (adegan 8, 14 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-11-23T10:22:04.669Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (1/10)"
+    },
+    {
+      "time": "2026-11-23T10:22:13.557Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 5 diisi suara AI (2/10)"
+    },
+    {
+      "time": "2026-11-23T10:22:21.120Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 6 diisi suara AI (3/10)"
+    },
+    {
+      "time": "2026-11-23T10:22:30.688Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 7 diisi suara AI (4/10)"
+    },
+    {
+      "time": "2026-11-23T10:23:13.658Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 9 diisi suara AI (5/10)"
+    },
+    {
+      "time": "2026-11-23T10:23:28.833Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 10 diisi suara AI (6/10)"
+    },
+    {
+      "time": "2026-11-23T10:23:38.422Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 11 diisi suara AI (7/10)"
+    },
+    {
+      "time": "2026-11-23T10:23:48.257Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 12 diisi suara AI (8/10)"
+    },
+    {
+      "time": "2026-11-23T10:23:48.486Z",
+      "by": "pengisi-suara",
+      "message": "8 adegan diisi suara AI · berhenti: Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 36 menit lagi) · rekam sendiri adegan 8, 13, 14, 15"
+    },
+    {
+      "time": "2026-11-24T13:23:34.373Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-24T13:23:35.507Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 2 adegan dengan suara AI gratis (adegan 8, 14 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-11-24T13:23:48.442Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 13 diisi suara AI (1/2)"
+    },
+    {
+      "time": "2026-11-24T13:23:58.029Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 15 diisi suara AI (2/2)"
+    },
+    {
+      "time": "2026-11-24T13:23:58.030Z",
+      "by": "pengisi-suara",
+      "message": "2 adegan diisi suara AI · rekam sendiri adegan 8, 14"
+    },
+    {
+      "time": "2026-11-26T06:28:08.697Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 8 diupload"
+    },
+    {
+      "time": "2026-11-26T06:31:09.110Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 14 diupload"
+    },
+    {
+      "time": "2026-11-26T06:31:12.773Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-11-26T06:31:13.964Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-26T06:37:16.538Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
     }
   ],
-  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "statusNote": "Video siap ditonton & disetujui",
   "script": {
     "title": "Mochi Hilang Saat Hujan Deras! Allah Menjaga Semua Makhluk-Nya",
     "summary": "Sore yang mendung, Mochi mengejar daun kering sampai keluar pagar. Lalu hujan deras turun dan Mochi tersesat. Mamas ingin langsung keluar mencarinya, tapi Ibu melarang karena ada petir. Ibu lalu mengajak Mamas berdoa dan membaca QS Hud: 6. Ayat itu mengingatkan bahwa Allah memberi rezeki dan menjaga setiap makhluk. Sementara itu, Mochi menemukan teras masjid yang kering dan semangkuk air minum. Di sana ada momen lucu dengan seekor katak. Setelah hujan reda, Mochi pulang mendengar panggilan Mamas. Ibu menjelaskan bahwa menyayangi hewan itu berpahala (HR Bukhari & Muslim). Cerita ditutup dengan doa sesudah hujan. Semua adegan tidak menampilkan tokoh manusia. Suara Mamas dan Ibu terdengar dari luar layar.",
@@ -195,5 +385,1122 @@
       "Cek hasil render: kilat dan suara petir di scene 2–3 harus lembut, tanpa kedipan cepat. Adegan Mochi tersesat dan gemetar juga jangan terlalu menakutkan untuk anak 4–6 tahun.",
       "Judul 'Mochi Hilang Saat Hujan Deras!' menurut saya bukan clickbait karena sesuai isi cerita. Pastikan thumbnail juga tidak berlebihan, misalnya tanpa ekspresi panik atau tulisan yang terlalu dramatis."
     ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Assalamu'alaikum, adik-adik! Sore itu langit mendung, dan Mochi sedang asyik mengejar daun kering di halaman.",
+      "background": "yard-evening",
+      "characters": [
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Mochi Hilang!",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "playing"
+        }
+      ],
+      "requestedAction": {
+        "name": "chasing-leaf",
+        "character": "mochi",
+        "description": "Mochi melompat-lompat kecil mengejar sehelai daun kering yang melayang pelan di halaman, kaki depannya mencoba menepuk daun."
+      }
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Wuuush! Angin bertiup kencang. Daun itu terbang keluar pagar. Mochi ikut melompat mengejarnya. Jauh, jauh sekali. Lalu, byuuur! Hujan deras turun.",
+      "background": "yard-evening",
+      "characters": [
+        "mochi"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "playing"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "night-storm",
+          "at": "byuuur"
+        }
+      ],
+      "requestedAction": {
+        "name": "chasing-leaf-over-fence",
+        "character": "mochi",
+        "description": "Daun kering tertiup angin melewati pagar, Mochi berlari lalu melompat melewati celah pagar yang terbuka mengejar daun itu sampai menjauh."
+      },
+      "moods": [
+        {
+          "character": "mochi",
+          "expression": "surprised",
+          "at": "byuuur"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Duaaar! Petir menyambar. Mochi kaget dan berlari tanpa arah. Ia mencoba pulang, ke kiri, lalu ke kanan. Tapi semua jalan terlihat sama. Bulunya kuyup. Badannya gemetar. Meong... Aduh, Mochi tersesat!",
+      "background": "night-storm",
+      "characters": [
+        "mochi"
+      ],
+      "expression": "sad",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "startled",
+          "at": "Duaaar"
+        }
+      ],
+      "lightningAt": [
+        "Duaaar"
+      ],
+      "requestedAction": {
+        "name": "wandering-lost",
+        "character": "mochi",
+        "description": "Mochi yang basah kuyup berjalan bingung menoleh ke kiri lalu ke kanan, berhenti, badannya gemetar pelan, lalu mengeong lirih."
+      },
+      "moods": [
+        {
+          "character": "mochi",
+          "expression": "surprised",
+          "at": "Duaaar"
+        },
+        {
+          "character": "mochi",
+          "expression": "sad",
+          "at": "Bulunya"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ibu! Keranjang Mochi kosong! Mochi belum pulang! Mochi pasti kedinginan. Mamas mau cari Mochi sekarang, ya, Bu!",
+      "background": "rainy-window",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "sad",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "approaching",
+          "at": "Mamas mau cari"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised"
+        },
+        {
+          "character": "mamas",
+          "expression": "sad",
+          "at": "Mochi pasti kedinginan"
+        },
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Tunggu, Mas. Di luar hujan deras dan ada petir. Bahaya kalau Mamas keluar sekarang. Nanti Mamas yang sakit. Kita tunggu hujannya reda, ya.",
+      "background": "rainy-window",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "speaker": "narrator",
+      "narration": "Adik-adik, Mamas sedih dan khawatir. Menurut adik, apa yang bisa Mamas lakukan sekarang? Ayo, pikirkan sebentar, ya...",
+      "background": "rainy-window",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "thinking",
+      "screenText": "Apa yang bisa dilakukan?",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Kita memang tidak bisa keluar. Tapi kita bisa berdoa. Mochi tidak pernah sendirian, Mas. Allah selalu menjaganya. Allah juga yang memberi rezeki semua makhluk. Mamas ingat ayatnya? Yuk, baca bersama Ibu.",
+      "background": "rainy-window",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "Kita bisa berdoa",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mother",
+          "action": "hugging"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Mamas ingat ayatnya"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Yuk"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Wa mā min dābbatin fil-arḍi illā 'alallāhi rizquhā.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "QS Hud: 6",
+      "props": [
+        "prayer-mat",
+        "quran-stand"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "reading-quran"
+        },
+        {
+          "character": "mother",
+          "action": "reading-quran"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "night-sky",
+          "at": "illā"
+        }
+      ],
+      "prayer": {
+        "arabic": "وَمَا مِن دَآبَّةٍ فِى ٱلْأَرْضِ إِلَّا عَلَى ٱللَّهِ رِزْقُهَا",
+        "latin": "Wa mā min dābbatin fil-arḍi illā 'alallāhi rizquhā",
+        "meaning": "Dan tidak ada satu pun makhluk bergerak (bernyawa) di bumi melainkan semuanya dijamin Allah rezekinya. (QS Hud (11): 6)"
+      }
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya, tidak ada satu pun makhluk bergerak di bumi, kecuali Allah yang memberi rezekinya. Semut, burung, ikan, juga Mochi. Sekarang kita berdoa. Ya Allah, jagalah Mochi kami.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "Allah memberi rezeki",
+      "props": [
+        "prayer-mat",
+        "quran-stand"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying",
+          "at": "Sekarang kita berdoa"
+        },
+        {
+          "character": "mother",
+          "action": "praying",
+          "at": "Sekarang kita berdoa"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Sementara itu, Mochi terus berjalan pelan. Lalu ia melihat cahaya lampu. Itu masjid dekat rumah! Di terasnya ada sudut yang kering dan hangat. Ada juga semangkuk air bersih. Pak marbot biasa menaruhnya untuk kucing yang lewat. Mochi minum sampai segar. Alhamdulillah.",
+      "background": "mosque",
+      "characters": [
+        "mochi"
+      ],
+      "expression": "sad",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "sleeping",
+          "at": "Mochi minum"
+        }
+      ],
+      "requestedAction": {
+        "name": "drinking-from-bowl",
+        "character": "mochi",
+        "description": "Mochi berjalan pelan ke sudut teras yang kering, menunduk ke mangkuk kecil berisi air, lalu menjilat airnya pelan-pelan sambil ekornya bergoyang lega."
+      },
+      "moods": [
+        {
+          "character": "mochi",
+          "expression": "surprised",
+          "at": "Itu masjid"
+        },
+        {
+          "character": "mochi",
+          "expression": "happy",
+          "at": "Mochi minum"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Tiba-tiba, kwok! Seekor katak melompat di depan Mochi. Mochi kaget, melompat mundur, dan... plung! Masuk genangan air. Hihi, Mochi basah lagi! Kataknya juga kabur ketakutan.",
+      "background": "mosque",
+      "characters": [
+        "mochi"
+      ],
+      "expression": "surprised",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "startled",
+          "at": "kwok"
+        }
+      ],
+      "requestedAction": {
+        "name": "falling-into-puddle",
+        "character": "mochi",
+        "description": "Seekor katak kecil melompat di depan Mochi; Mochi terlonjak mundur dengan lucu lalu mendarat pelan di genangan dangkal, cipratan air kecil, Mochi mengibaskan badannya sementara katak melompat pergi."
+      },
+      "moods": [
+        {
+          "character": "mochi",
+          "expression": "happy",
+          "at": "Hihi"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Tak lama, hujan berhenti. Dari jauh terdengar suara memanggil. Mochiii! Mochiii! Itu suara Mamas dan Ibu. Telinga Mochi langsung tegak. Ia berlari secepatnya. Meooong! Mochi pulang!",
+      "background": "house-front",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "shouting",
+          "at": "Mochiii"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Ia berlari"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mochi",
+          "expression": "surprised",
+          "at": "Telinga Mochi"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Meooong"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Alhamdulillah, Mochi selamat, Mas. Allah yang menjaga Mochi. Allah menunjukkan tempat berteduh dan air minum untuknya. Kita juga harus sayang hewan. Rasulullah shallallahu 'alaihi wasallam bersabda, berbuat baik kepada setiap makhluk bernyawa ada pahalanya. Yuk, sekarang kita baca doa sesudah hujan.",
+      "background": "house-front",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Sayangi semua makhluk",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "licking"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Muṭirnā bi faḍlillāhi wa raḥmatih.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "مُطِرْنَا بِفَضْلِ اللَّهِ وَرَحْمَتِهِ",
+        "latin": "Muṭirnā bi faḍlillāhi wa raḥmatih",
+        "meaning": "Kita diberi hujan karena karunia dan rahmat Allah. (HR Bukhari no. 846 dan Muslim no. 71)"
+      },
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Artinya, kita diberi hujan karena karunia dan rahmat Allah. Mulai malam itu, Mamas selalu menutup pagar dan menjaga Mochi. Selamat tidur, adik-adik. Wassalamu'alaikum.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Allah Maha Menjaga",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "falling-asleep"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "night-sky",
+          "at": "Selamat tidur"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Allah Menjaga Semua Makhluk | Mochi Tersesat Saat Hujan Deras",
+    "description": "Cerita islami anak sebelum tidur: Mochi tersesat saat hujan deras. Dari sini Mamas belajar bahwa Allah menjaga semua makhluk-Nya dan memberi mereka rezeki.\n\nSore itu langit mendung. Mochi, kucing oranye keluarga Mamas, mengejar daun kering sampai keluar pagar. Lalu hujan deras turun dan ada petir, sampai Mochi tersesat. Mamas ingin langsung mencarinya. Tapi Ibu mengajaknya tetap di rumah dulu, membaca ayat, dan berdoa. Sementara itu, Mochi menemukan teras masjid yang kering dan semangkuk air minum. Setelah hujan reda, Mochi pulang karena mendengar panggilan Mamas.\n\nPelajaran hari ini:\n• Allah menjaga setiap makhluk dan memberi mereka rezeki.\n• Kalau ada petir, tetap aman di rumah lalu berdoa.\n• Menyayangi hewan itu berpahala.\n\nDalil dalam video:\n• QS Hud (11): 6. Tidak ada satu pun makhluk bergerak di bumi, kecuali Allah yang menjamin rezekinya.\n• \"Pada setiap makhluk bernyawa ada pahala.\" (HR Bukhari no. 2363 dan Muslim no. 2244)\n• Doa sesudah hujan: Muṭirnā bi faḍlillāhi wa raḥmatih. (HR Bukhari no. 846 dan Muslim no. 71)\n\nAyah dan Bunda, yuk temani si kecil menonton. Ajak juga ia membaca doa sesudah hujan bersama. Tonton kisah sebelum tidur lainnya bersama Mamas, Ibu, dan Mochi.\n\n#CeritaIslamiAnak #KisahSebelumTidur #DoaSesudahHujan",
+    "tags": [
+      "cerita islami anak",
+      "kisah sebelum tidur",
+      "dongeng islami anak",
+      "cerita anak muslim",
+      "allah menjaga semua makhluk",
+      "allah memberi rezeki semua makhluk",
+      "qs hud ayat 6",
+      "doa sesudah hujan",
+      "doa setelah hujan untuk anak",
+      "menyayangi hewan dalam islam",
+      "cerita kucing tersesat",
+      "cerita anak hujan deras",
+      "Mamas dan Mochi",
+      "pendidikan islam anak usia dini",
+      "kartun islami tanpa musik"
+    ],
+    "thumbnailText": "Mochi Tersesat Saat Hujan"
+  },
+  "audioPerScene": [
+    "audio/mochi-hilang-saat-hujan-deras-allah-menj-0cbe-adegan-1-ai-mwr45r90.wav",
+    "audio/mochi-hilang-saat-hujan-deras-allah-menj-0cbe-adegan-2-ai-mwr45zgt.wav",
+    "audio/mochi-hilang-saat-hujan-deras-allah-menj-0cbe-adegan-3-ai-mwr468vg.wav",
+    "audio/mochi-hilang-saat-hujan-deras-allah-menj-0cbe-adegan-4-ai-mwt49h8c.wav",
+    "audio/mochi-hilang-saat-hujan-deras-allah-menj-0cbe-adegan-5-ai-mwt49o37.wav",
+    "audio/mochi-hilang-saat-hujan-deras-allah-menj-0cbe-adegan-6-ai-mwt49txa.wav",
+    "audio/mochi-hilang-saat-hujan-deras-allah-menj-0cbe-adegan-7-ai-mwt4a1b4.wav",
+    "audio/mochi-hilang-saat-hujan-deras-allah-menj-0cbe-adegan-8-mwx68703.mp3",
+    "audio/mochi-hilang-saat-hujan-deras-allah-menj-0cbe-adegan-9-ai-mwt4aygm.wav",
+    "audio/mochi-hilang-saat-hujan-deras-allah-menj-0cbe-adegan-10-ai-mwt4ba66.wav",
+    "audio/mochi-hilang-saat-hujan-deras-allah-menj-0cbe-adegan-11-ai-mwt4bhkk.wav",
+    "audio/mochi-hilang-saat-hujan-deras-allah-menj-0cbe-adegan-12-ai-mwt4bp5r.wav",
+    "audio/mochi-hilang-saat-hujan-deras-allah-menj-0cbe-adegan-13-ai-mwuq71av.wav",
+    "audio/mochi-hilang-saat-hujan-deras-allah-menj-0cbe-adegan-14-mwx6c27n.mp3",
+    "audio/mochi-hilang-saat-hujan-deras-allah-menj-0cbe-adegan-15-ai-mwuq78p6.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/mochi-hilang-saat-hujan-deras-allah-menj-0cbe-adegan-1-ai-mwr45r90.wav": "gemini-3.1-flash-tts-preview",
+    "audio/mochi-hilang-saat-hujan-deras-allah-menj-0cbe-adegan-2-ai-mwr45zgt.wav": "gemini-3.1-flash-tts-preview",
+    "audio/mochi-hilang-saat-hujan-deras-allah-menj-0cbe-adegan-3-ai-mwr468vg.wav": "gemini-3.1-flash-tts-preview",
+    "audio/mochi-hilang-saat-hujan-deras-allah-menj-0cbe-adegan-4-ai-mwt49h8c.wav": "gemini-3.1-flash-tts-preview",
+    "audio/mochi-hilang-saat-hujan-deras-allah-menj-0cbe-adegan-5-ai-mwt49o37.wav": "gemini-3.1-flash-tts-preview",
+    "audio/mochi-hilang-saat-hujan-deras-allah-menj-0cbe-adegan-6-ai-mwt49txa.wav": "gemini-3.1-flash-tts-preview",
+    "audio/mochi-hilang-saat-hujan-deras-allah-menj-0cbe-adegan-7-ai-mwt4a1b4.wav": "gemini-3.1-flash-tts-preview",
+    "audio/mochi-hilang-saat-hujan-deras-allah-menj-0cbe-adegan-9-ai-mwt4aygm.wav": "gemini-3.1-flash-tts-preview",
+    "audio/mochi-hilang-saat-hujan-deras-allah-menj-0cbe-adegan-10-ai-mwt4ba66.wav": "gemini-3.1-flash-tts-preview",
+    "audio/mochi-hilang-saat-hujan-deras-allah-menj-0cbe-adegan-11-ai-mwt4bhkk.wav": "gemini-3.1-flash-tts-preview",
+    "audio/mochi-hilang-saat-hujan-deras-allah-menj-0cbe-adegan-12-ai-mwt4bp5r.wav": "gemini-3.1-flash-tts-preview",
+    "audio/mochi-hilang-saat-hujan-deras-allah-menj-0cbe-adegan-13-ai-mwuq71av.wav": "gemini-3.1-flash-tts-preview",
+    "audio/mochi-hilang-saat-hujan-deras-allah-menj-0cbe-adegan-15-ai-mwuq78p6.wav": "gemini-3.1-flash-tts-preview"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/mochi-hilang-saat-hujan-deras-allah-menj-0cbe-gabung.wav",
+  "render": {
+    "video": "mochi-hilang-saat-hujan-deras-allah-menj-0cbe.mp4",
+    "thumbnail": "mochi-hilang-saat-hujan-deras-allah-menj-0cbe.png",
+    "scenes": [
+      {
+        "start": 5,
+        "duration": 14.933333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0,
+              "end": 0.424458
+            },
+            {
+              "start": 3.755625,
+              "end": 4.773312
+            },
+            {
+              "start": 6.171479,
+              "end": 6.723542
+            },
+            {
+              "start": 8.186813,
+              "end": 8.797104
+            },
+            {
+              "start": 9.9375,
+              "end": 10.292396
+            },
+            {
+              "start": 13.925417,
+              "end": 14.32
+            }
+          ],
+          "seconds": 14.32
+        }
+      },
+      {
+        "start": 19.933333333333334,
+        "duration": 22.9,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.020417,
+              "end": 2.408729
+            },
+            {
+              "start": 4.494646,
+              "end": 5.313667
+            },
+            {
+              "start": 7.969208,
+              "end": 8.971771
+            },
+            {
+              "start": 11.12925,
+              "end": 11.939979
+            },
+            {
+              "start": 14.781792,
+              "end": 15.955708
+            },
+            {
+              "start": 16.579687,
+              "end": 17.327333
+            },
+            {
+              "start": 19.773375,
+              "end": 20.279
+            },
+            {
+              "start": 21.954958,
+              "end": 22.32
+            }
+          ],
+          "seconds": 22.32
+        }
+      },
+      {
+        "start": 42.833333333333336,
+        "duration": 30.333333333333332,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0,
+              "end": 0.397729
+            },
+            {
+              "start": 1.877833,
+              "end": 2.589271
+            },
+            {
+              "start": 4.234312,
+              "end": 5.060313
+            },
+            {
+              "start": 6.354229,
+              "end": 6.837958
+            },
+            {
+              "start": 8.861375,
+              "end": 9.763479
+            },
+            {
+              "start": 11.336396,
+              "end": 11.894458
+            },
+            {
+              "start": 12.9605,
+              "end": 13.334187
+            },
+            {
+              "start": 14.651729,
+              "end": 15.499854
+            },
+            {
+              "start": 18.661771,
+              "end": 19.603146
+            },
+            {
+              "start": 21.068083,
+              "end": 21.851208
+            },
+            {
+              "start": 23.565104,
+              "end": 24.618771
+            },
+            {
+              "start": 25.628917,
+              "end": 26.247729
+            },
+            {
+              "start": 27.334458,
+              "end": 27.812958
+            },
+            {
+              "start": 29.303979,
+              "end": 29.728
+            }
+          ],
+          "seconds": 29.73
+        }
+      },
+      {
+        "start": 73.16666666666667,
+        "duration": 17.166666666666668,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.720583,
+              "end": 2.217542
+            },
+            {
+              "start": 5.017042,
+              "end": 5.489604
+            },
+            {
+              "start": 8.12875,
+              "end": 8.662812
+            },
+            {
+              "start": 12.306437,
+              "end": 12.832271
+            },
+            {
+              "start": 16.137542,
+              "end": 16.550979
+            }
+          ],
+          "seconds": 16.55
+        }
+      },
+      {
+        "start": 90.33333333333333,
+        "duration": 17.266666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.892687,
+              "end": 2.427354
+            },
+            {
+              "start": 6.609854,
+              "end": 7.348458
+            },
+            {
+              "start": 10.205,
+              "end": 10.958896
+            },
+            {
+              "start": 11.508021,
+              "end": 11.883875
+            },
+            {
+              "start": 13.514479,
+              "end": 14.273229
+            }
+          ],
+          "seconds": 16.68
+        }
+      },
+      {
+        "start": 107.6,
+        "duration": 17.666666666666668,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.239167,
+              "end": 1.952375
+            },
+            {
+              "start": 4.948583,
+              "end": 5.999875
+            },
+            {
+              "start": 7.048,
+              "end": 7.549062
+            },
+            {
+              "start": 9.943917,
+              "end": 10.969792
+            },
+            {
+              "start": 11.667979,
+              "end": 12.163146
+            },
+            {
+              "start": 13.677187,
+              "end": 14.076
+            }
+          ],
+          "seconds": 14.08
+        }
+      },
+      {
+        "start": 125.26666666666667,
+        "duration": 22.733333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.233375,
+              "end": 3.810854
+            },
+            {
+              "start": 6.648937,
+              "end": 7.435646
+            },
+            {
+              "start": 10.074771,
+              "end": 10.707479
+            },
+            {
+              "start": 12.969542,
+              "end": 13.840958
+            },
+            {
+              "start": 17.166292,
+              "end": 18.052875
+            },
+            {
+              "start": 19.469458,
+              "end": 20.253187
+            },
+            {
+              "start": 21.715104,
+              "end": 22.125167
+            }
+          ],
+          "seconds": 22.13
+        }
+      },
+      {
+        "start": 148,
+        "duration": 12.033333333333333,
+        "speechAlignment": {
+          "pauses": [],
+          "seconds": 11.43
+        }
+      },
+      {
+        "start": 160.03333333333333,
+        "duration": 26.433333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.432625,
+              "end": 1.963167
+            },
+            {
+              "start": 6.009083,
+              "end": 6.48575
+            },
+            {
+              "start": 9.911583,
+              "end": 10.726208
+            },
+            {
+              "start": 11.984917,
+              "end": 12.416917
+            },
+            {
+              "start": 13.75225,
+              "end": 14.2455
+            },
+            {
+              "start": 15.37675,
+              "end": 15.904333
+            },
+            {
+              "start": 16.987875,
+              "end": 18.133896
+            },
+            {
+              "start": 20.222708,
+              "end": 21.588958
+            },
+            {
+              "start": 22.956833,
+              "end": 23.515896
+            },
+            {
+              "start": 25.482187,
+              "end": 25.84
+            }
+          ],
+          "seconds": 25.84
+        }
+      },
+      {
+        "start": 186.46666666666667,
+        "duration": 37.13333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.012708,
+              "end": 2.6715
+            },
+            {
+              "start": 5.557833,
+              "end": 6.919
+            },
+            {
+              "start": 7.456396,
+              "end": 8.007521
+            },
+            {
+              "start": 10.188646,
+              "end": 11.485208
+            },
+            {
+              "start": 13.788292,
+              "end": 14.835417
+            },
+            {
+              "start": 16.085021,
+              "end": 16.551667
+            },
+            {
+              "start": 19.472083,
+              "end": 20.74925
+            },
+            {
+              "start": 23.098875,
+              "end": 24.243917
+            },
+            {
+              "start": 25.074562,
+              "end": 25.45
+            },
+            {
+              "start": 28.489979,
+              "end": 29.722896
+            },
+            {
+              "start": 32.922708,
+              "end": 33.928479
+            },
+            {
+              "start": 36.155708,
+              "end": 36.52
+            }
+          ],
+          "seconds": 36.52
+        }
+      },
+      {
+        "start": 223.6,
+        "duration": 24.133333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.537854,
+              "end": 2.303208
+            },
+            {
+              "start": 2.500958,
+              "end": 3.582229
+            },
+            {
+              "start": 7.113896,
+              "end": 7.840271
+            },
+            {
+              "start": 9.195833,
+              "end": 9.745917
+            },
+            {
+              "start": 11.801833,
+              "end": 12.247396
+            },
+            {
+              "start": 12.604229,
+              "end": 13.514687
+            },
+            {
+              "start": 15.996,
+              "end": 16.629521
+            },
+            {
+              "start": 19.495458,
+              "end": 20.297792
+            }
+          ],
+          "seconds": 23.52
+        }
+      },
+      {
+        "start": 247.73333333333332,
+        "duration": 24.9,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.377521,
+              "end": 1.880667
+            },
+            {
+              "start": 3.257333,
+              "end": 4.153729
+            },
+            {
+              "start": 5.06875,
+              "end": 5.497521
+            },
+            {
+              "start": 7.418396,
+              "end": 8.415167
+            },
+            {
+              "start": 9.628708,
+              "end": 10.046396
+            },
+            {
+              "start": 11.230958,
+              "end": 12.154396
+            },
+            {
+              "start": 14.564167,
+              "end": 15.616167
+            },
+            {
+              "start": 17.741604,
+              "end": 18.247208
+            },
+            {
+              "start": 20.509562,
+              "end": 21.279812
+            },
+            {
+              "start": 22.089937,
+              "end": 22.504833
+            },
+            {
+              "start": 23.869833,
+              "end": 24.32
+            }
+          ],
+          "seconds": 24.32
+        }
+      },
+      {
+        "start": 272.6333333333333,
+        "duration": 29.866666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 4.272625,
+              "end": 4.900729
+            },
+            {
+              "start": 6.973646,
+              "end": 7.609521
+            },
+            {
+              "start": 11.782167,
+              "end": 12.669792
+            },
+            {
+              "start": 14.957271,
+              "end": 15.592313
+            },
+            {
+              "start": 19.141708,
+              "end": 19.801979
+            },
+            {
+              "start": 24.3705,
+              "end": 25.323062
+            }
+          ],
+          "seconds": 29.27
+        }
+      },
+      {
+        "start": 302.5,
+        "duration": 4.766666666666667,
+        "speechAlignment": {
+          "pauses": [],
+          "seconds": 4.14
+        }
+      },
+      {
+        "start": 307.26666666666665,
+        "duration": 23.166666666666668,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.653354,
+              "end": 2.143
+            },
+            {
+              "start": 4.209208,
+              "end": 4.583333
+            },
+            {
+              "start": 7.966042,
+              "end": 8.927708
+            },
+            {
+              "start": 13.729437,
+              "end": 14.094146
+            },
+            {
+              "start": 15.516229,
+              "end": 16.473
+            },
+            {
+              "start": 18.574938,
+              "end": 19.176125
+            }
+          ],
+          "seconds": 21.6
+        }
+      }
+    ],
+    "time": "2026-11-26T06:37:16.537Z"
   }
 }
