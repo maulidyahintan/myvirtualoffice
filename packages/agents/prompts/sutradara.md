@@ -102,7 +102,10 @@ oleh template animasi Remotion milik channel.
     cocok di living-room; pakai `at` supaya tepukannya pas dengan kalimatnya),
     `sitting-on-swing` (melompat ringan ke dudukan ayunan kayu lalu duduk santai sambil mengibaskan ekor,
     ayunannya bergoyang pelan; ayunannya ikut tergambar, cocok di playground / garden / yard saat Mochi
-    bersantai atau ikut bermain; pakai expression "calm")
+    bersantai atau ikut bermain; pakai expression "calm"),
+    `chasing-leaf` (melompat-lompat kecil mengejar sehelai daun kering yang melayang pelan di depannya, kaki
+    depannya terangkat mencoba menepuk daun; daunnya ikut tergambar, cocok di yard / garden / yard-evening saat
+    Mochi bermain riang di halaman; pakai expression "happy")
 - Mamas/Mother/friend: `shouting` (berteriak: satu tangan di mulut, kepalan teracung; misal mengusir petir).
   Semua tokoh termasuk Mochi: `startled` (kaget: melompat lalu gemetar; cocok tepat saat petir menyambar).
 - Mamas saja: `scratching-head` (bingung: kepala miring sambil satu tangan menggaruk peci, tanda tanya kecil

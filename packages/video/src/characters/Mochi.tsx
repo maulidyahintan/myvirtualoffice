@@ -21,8 +21,17 @@ import { GroomedTail, GroomingTongue } from './GroomedTail';
 import { eyesOpen, groomingHead } from './groomingTail';
 import { MochiOnSwing, SwingTail } from './Swing';
 import { MochiPushingToyCar } from './ToyCarUnderSofa';
-import { patPaw, peekPose } from './pushingToyCar';
+import { patPaw, peekPose, type PawOffset } from './pushingToyCar';
+import { MochiChasingLeaf } from './FloatingLeaf';
+import { leafHop, swipePaw } from './chasingLeaf';
 import type { Action } from '@kantor/shared/types';
+
+/** Front paw reaching out for actions that use it (patting the toy car, swiping at the leaf). */
+function actionPaw(action: Action | undefined, elapsed: number): PawOffset {
+  if (action === 'pushing-toy-car') return patPaw(elapsed);
+  if (action === 'chasing-leaf') return swipePaw(elapsed);
+  return { dx: 0, lift: 0 };
+}
 
 /** Bow and tilt of the head for actions that move it (grooming the tail, peeking under the sofa). */
 function actionHead(action: Action | undefined, elapsed: number): { bow: number; tilt: number } {
@@ -208,16 +217,19 @@ export const Mochi: React.FC<RigProps & MochiPoseProps> = (r) => {
   // sesekali melompat kecil kalau senang
   // (except on the swing, where it stays seated)
   const onSwing = r.action === 'sitting-on-swing';
-  const lompat = senang && !onSwing ? -Math.max(0, Math.sin(f / 12)) * 10 : 0;
+  const happyHop = senang && !onSwing ? -Math.max(0, Math.sin(f / 12)) * 10 : 0;
   const grooming = r.action === 'grooming-tail';
   const elapsed = r.actionFrames ?? 0;
+  // chasing the leaf: small soft hops, the front paw swiping up at the leaf on its left
+  const chasing = r.action === 'chasing-leaf';
+  const lompat = chasing ? -leafHop(elapsed) : happyHop;
   // grooming: content half-shut eyes while licking, open while glancing at Mamas
   const mataBuka = tutup < 0.9 && (!grooming || eyesOpen(elapsed));
   const head = actionHead(r.action, elapsed);
   const pushing = r.action === 'pushing-toy-car';
   // pushing the toy car: the front paw pats the car, the eyes follow it to the sofa on the left
-  const paw = pushing ? patPaw(elapsed) : { dx: 0, lift: 0 };
-  const lookX = pushing ? -1 : r.lihatX;
+  const paw = actionPaw(r.action, elapsed);
+  const lookX = pushing || chasing ? -1 : r.lihatX;
 
   const body = (
     <g transform={`translate(0 ${lompat})`}>
@@ -306,6 +318,7 @@ export const Mochi: React.FC<RigProps & MochiPoseProps> = (r) => {
       </g>
     </g>
   );
+  if (chasing) return <MochiChasingLeaf elapsed={elapsed}>{body}</MochiChasingLeaf>;
   if (onSwing) return <MochiOnSwing elapsed={elapsed}>{body}</MochiOnSwing>;
   return pushing ? <MochiPushingToyCar elapsed={elapsed} renderMochi={() => body} /> : body;
 };
