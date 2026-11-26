@@ -106,6 +106,9 @@ oleh template animasi Remotion milik channel.
     `chasing-leaf` (melompat-lompat kecil mengejar sehelai daun kering yang melayang pelan di depannya, kaki
     depannya terangkat mencoba menepuk daun; daunnya ikut tergambar, cocok di yard / garden / yard-evening saat
     Mochi bermain riang di halaman; pakai expression "happy"),
+    `drinking-from-bowl` (berjalan pelan ke mangkuk kecil berisi air di lantai, menunduk lalu menjilat airnya
+    pelan-pelan dengan mata terpejam lega sambil ekornya bergoyang; mangkuknya ikut tergambar, cocok di
+    house-front / yard / kitchen saat Mochi haus atau berteduh di teras yang kering; pakai expression "calm"),
     `falling-into-puddle` (seekor katak kecil melompat ke depan Mochi; Mochi terlonjak mundur dengan lucu lalu
     mendarat pelan di genangan dangkal dengan cipratan kecil, lalu mengibaskan badannya sementara kataknya melompat
     pergi; katak dan genangannya ikut tergambar, cocok di yard / garden / house-front sesudah hujan; sekali jalan,

@@ -156,6 +156,8 @@ export const SCENE_PROPS = [
  * front of the mouth, the eyes half closing, lowers it again and nods gently; Mother does it seated).
  * Mochi only: chasing-leaf (makes small soft hops after a dry leaf drifting slowly in front of it, reaching up with a
  * front paw to try to pat it; the leaf is drawn with it).
+ * Mochi only: drinking-from-bowl (walks slowly up to a small water bowl on the floor, bows its head down and laps the
+ * water slowly, eyes shut in relief, its tail wagging gently; the bowl is drawn with it).
  * Mochi only: falling-into-puddle (a little frog hops up in front of Mochi; Mochi startles, leaps back in a funny arc
  * and lands softly in a shallow puddle with a small splash, then shakes its body dry while the frog hops away; the
  * frog and puddle are drawn with it).
@@ -222,6 +224,7 @@ export const ACTIONS = [
   'tugging-swing-rope',
   'covering-mouth-with-hand',
   'chasing-leaf',
+  'drinking-from-bowl',
   'falling-into-puddle',
   'lifting-water-dipper',
   'lifting-plate-carefully',
