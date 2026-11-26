@@ -1,8 +1,8 @@
 {
   "id": "boleh-menggambar-apa-saja-nasihat-ibnu-a-e75f",
   "created": "2026-11-19T10:15:23.815Z",
-  "modified": "2026-11-20T10:39:07.077Z",
-  "status": "needs_audio",
+  "modified": "2026-11-23T10:42:53.505Z",
+  "status": "scheduled",
   "idea": {
     "title": "Boleh Menggambar Apa Saja? Nasihat Ibnu Abbas: Gambarlah Pohon!",
     "series": "kenapa-ya",
@@ -147,9 +147,79 @@
       "time": "2026-11-20T10:39:07.077Z",
       "by": "video-creator",
       "message": "Adegan 1 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-22T00:41:26.574Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-22T00:41:27.754Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 2 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-11-22T00:41:42.440Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (1/2)"
+    },
+    {
+      "time": "2026-11-22T00:41:49.552Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (2/2)"
+    },
+    {
+      "time": "2026-11-22T00:41:49.552Z",
+      "by": "pengisi-suara",
+      "message": "2 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-11-22T00:43:11.666Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-11-22T00:43:21.275Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-22T00:47:25.057Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-23T10:42:30.769Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-11-24 18:30"
+    },
+    {
+      "time": "2026-11-23T10:42:31.859Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-11-23T10:42:37.865Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-11-23T10:42:37.865Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-11-24T11:30:00.000Z"
+    },
+    {
+      "time": "2026-11-23T10:42:37.866Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-11-23T10:42:53.505Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-24T11:30:00.000Z: https://www.facebook.com/reel/1709551267462715"
     }
   ],
-  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
+  "statusNote": "Terjadwal tayang 2026-11-24T11:30:00.000Z",
   "script": {
     "title": "Boleh Menggambar Apa Saja? Nasihat Ibnu Abbas: Gambarlah Pohon!",
     "summary": "Mamas ingin menggambar Mochi. Ibu menyampaikan nasihat Ibnu Abbas: gambarlah pohon dan benda yang tidak bernyawa, seperti gunung, laut, dan langit. Mamas kagum lalu mengucapkan Subhānallāh. Naskah ini 51 kata dalam 4 scene. Catatan: dalam HR. Bukhari 2225, Ibnu Abbas tidak menyebut bacaan Subhanallah. Karena itu, ajakan bertasbih tidak dinisbatkan kepadanya. Ajakan itu diambil dari QS. Ali 'Imran: 191 tentang memuji Allah saat merenungkan ciptaan-Nya.",
@@ -389,9 +459,9 @@
   },
   "audioPerScene": [
     "audio/boleh-menggambar-apa-saja-nasihat-ibnu-a-e75f-adegan-1-ai-mwnf66yt.wav",
-    null,
+    "audio/boleh-menggambar-apa-saja-nasihat-ibnu-a-e75f-adegan-2-ai-mwr439k4.wav",
     "audio/boleh-menggambar-apa-saja-nasihat-ibnu-a-e75f-adegan-3-mwnf5ynm.mp3",
-    null
+    "audio/boleh-menggambar-apa-saja-nasihat-ibnu-a-e75f-adegan-4-ai-mwr43f1q.wav"
   ],
   "sceneOffsets": [
     null,
@@ -402,11 +472,53 @@
   "recordingMode": "per-scene",
   "aiVoiceScenes": [
     true,
+    true,
     false,
-    false,
-    false
+    true
   ],
   "aiVoiceModels": {
-    "audio/boleh-menggambar-apa-saja-nasihat-ibnu-a-e75f-adegan-1-ai-mwnf66yt.wav": "gemini-2.5-flash-preview-tts"
+    "audio/boleh-menggambar-apa-saja-nasihat-ibnu-a-e75f-adegan-1-ai-mwnf66yt.wav": "gemini-2.5-flash-preview-tts",
+    "audio/boleh-menggambar-apa-saja-nasihat-ibnu-a-e75f-adegan-2-ai-mwr439k4.wav": "gemini-2.5-flash-preview-tts",
+    "audio/boleh-menggambar-apa-saja-nasihat-ibnu-a-e75f-adegan-4-ai-mwr43f1q.wav": "gemini-2.5-flash-preview-tts"
+  },
+  "audioFile": "audio/boleh-menggambar-apa-saja-nasihat-ibnu-a-e75f-gabung.wav",
+  "render": {
+    "video": "boleh-menggambar-apa-saja-nasihat-ibnu-a-e75f.mp4",
+    "scenes": [
+      {
+        "start": 1.5,
+        "duration": 8.133333333333333
+      },
+      {
+        "start": 9.633333333333333,
+        "duration": 23.033333333333335
+      },
+      {
+        "start": 32.666666666666664,
+        "duration": 2.5
+      },
+      {
+        "start": 35.166666666666664,
+        "duration": 13.333333333333334
+      }
+    ],
+    "time": "2026-11-22T00:47:25.056Z"
+  },
+  "selectedSchedule": "2026-11-24T11:30:00.000Z",
+  "youtube": {
+    "videoId": "f_9sDFje-Vw",
+    "url": "https://www.youtube.com/watch?v=f_9sDFje-Vw",
+    "publishTime": "2026-11-24T11:30:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
+  },
+  "facebook": {
+    "videoId": "1709551267462715",
+    "url": "https://www.facebook.com/reel/1709551267462715",
+    "kind": "reel",
+    "publishTime": "2026-11-24T11:30:00.000Z",
+    "pageId": "1383005048238430"
   }
 }

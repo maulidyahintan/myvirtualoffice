@@ -1,8 +1,8 @@
 {
   "id": "salam-masuk-rumah-mamas-lupa-apa-adab-an-fa84",
   "created": "2026-11-20T11:21:20.262Z",
-  "modified": "2026-11-20T11:22:38.841Z",
-  "status": "needs_video_approval",
+  "modified": "2026-11-20T13:08:00.774Z",
+  "status": "scheduled",
   "idea": {
     "title": "Salam Masuk Rumah: Mamas Lupa Apa? | Adab Anak Muslim",
     "series": "kisah-sebelum-tidur",
@@ -42,6 +42,56 @@
       "time": "2026-11-20T11:22:38.841Z",
       "by": "video-creator",
       "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-20T13:07:30.277Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-11-24 12:00"
+    },
+    {
+      "time": "2026-11-20T13:07:31.125Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-11-20T13:07:36.486Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-11-20T13:07:36.487Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-11-24T05:00:00.000Z"
+    },
+    {
+      "time": "2026-11-20T13:07:36.489Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-11-20T13:07:40.511Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-11-20T13:07:45.659Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-11-20T13:07:54.318Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-24T05:00:00.000Z: https://www.facebook.com/reel/1602483551633829"
+    },
+    {
+      "time": "2026-11-20T13:07:57.154Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-24T05:00:00.000Z: https://www.facebook.com/reel/1168979075629064"
+    },
+    {
+      "time": "2026-11-20T13:08:00.774Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-24T05:00:00.000Z: https://www.facebook.com/reel/1174985978404323"
     }
   ],
   "source": {
@@ -253,7 +303,7 @@
     null,
     null
   ],
-  "statusNote": "Video siap ditonton & disetujui",
+  "statusNote": "Terjadwal tayang 2026-11-24T05:00:00.000Z",
   "audioFile": "audio/salam-masuk-rumah-mamas-lupa-apa-adab-an-fa84-gabung.wav",
   "render": {
     "video": "salam-masuk-rumah-mamas-lupa-apa-adab-an-fa84.mp4",
@@ -272,5 +322,22 @@
       }
     ],
     "time": "2026-11-20T11:22:38.841Z"
+  },
+  "selectedSchedule": "2026-11-24T05:00:00.000Z",
+  "youtube": {
+    "videoId": "FePxauANXg8",
+    "url": "https://www.youtube.com/watch?v=FePxauANXg8",
+    "publishTime": "2026-11-24T05:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
+  },
+  "facebook": {
+    "videoId": "1174985978404323",
+    "url": "https://www.facebook.com/reel/1174985978404323",
+    "kind": "reel",
+    "publishTime": "2026-11-24T05:00:00.000Z",
+    "pageId": "1383005048238430"
   }
 }
