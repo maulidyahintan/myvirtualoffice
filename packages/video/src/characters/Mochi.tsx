@@ -24,6 +24,8 @@ import { MochiPushingToyCar } from './ToyCarUnderSofa';
 import { patPaw, peekPose, type PawOffset } from './pushingToyCar';
 import { MochiChasingLeaf } from './FloatingLeaf';
 import { leafHop, swipePaw } from './chasingLeaf';
+import { DrinkingTongue, MochiDrinkingFromBowl } from './WaterBowl';
+import { drinkingBow, drinkingTailWag, eyesShutWhileDrinking, walkStep } from './drinkingFromBowl';
 import type { Action } from '@kantor/shared/types';
 
 /** Front paw reaching out for actions that use it (patting the toy car, swiping at the leaf). */
@@ -40,7 +42,14 @@ function actionHead(action: Action | undefined, elapsed: number): { bow: number;
     const { bow, tilt } = peekPose(elapsed);
     return { bow, tilt };
   }
+  if (action === 'drinking-from-bowl') return { bow: drinkingBow(elapsed), tilt: 0 };
   return { bow: 0, tilt: 0 };
+}
+
+/** Swing of the tail around its base (degrees): a relieved wag while drinking, else the given pose. */
+function actionTailWag(action: Action | undefined, elapsed: number, poseWagDeg: number | undefined): number {
+  if (action === 'drinking-from-bowl') return drinkingTailWag(elapsed);
+  return poseWagDeg ?? 0;
 }
 
 /** Where the tail joins the body (rig px), the pivot of a tail wag. */
@@ -217,14 +226,17 @@ export const Mochi: React.FC<RigProps & MochiPoseProps> = (r) => {
   // sesekali melompat kecil kalau senang
   // (except on the swing, where it stays seated)
   const onSwing = r.action === 'sitting-on-swing';
-  const happyHop = senang && !onSwing ? -Math.max(0, Math.sin(f / 12)) * 10 : 0;
+  // drinking from the bowl: walks in, bows to the water and laps it, eyes shut (no happy hops meanwhile)
+  const drinking = r.action === 'drinking-from-bowl';
+  const happyHop = senang && !onSwing && !drinking ? -Math.max(0, Math.sin(f / 12)) * 10 : 0;
   const grooming = r.action === 'grooming-tail';
   const elapsed = r.actionFrames ?? 0;
   // chasing the leaf: small soft hops, the front paw swiping up at the leaf on its left
   const chasing = r.action === 'chasing-leaf';
   const lompat = chasing ? -leafHop(elapsed) : happyHop;
   // grooming: content half-shut eyes while licking, open while glancing at Mamas
-  const mataBuka = tutup < 0.9 && (!grooming || eyesOpen(elapsed));
+  const mataBuka = tutup < 0.9 && (!grooming || eyesOpen(elapsed)) && !(drinking && eyesShutWhileDrinking(elapsed));
+  const step = drinking ? walkStep(elapsed) : r.jalan;
   const head = actionHead(r.action, elapsed);
   const pushing = r.action === 'pushing-toy-car';
   // pushing the toy car: the front paw pats the car, the eyes follow it to the sofa on the left
@@ -236,7 +248,7 @@ export const Mochi: React.FC<RigProps & MochiPoseProps> = (r) => {
       {main ? r.heldItem === 'ball' ? <BolaMochi f={f} /> : <GulunganBenang f={f} /> : null}
       {onSwing ? <SwingTail f={f} colors={{ fur: warna.mochi, stripe: warna.mochiBelang }} /> : null}
       {grooming || onSwing ? null : (
-        <g transform={`rotate(${r.tailWagDeg ?? 0} ${TAIL_BASE_X} ${TAIL_BASE_Y})`}>
+        <g transform={`rotate(${actionTailWag(r.action, elapsed, r.tailWagDeg)} ${TAIL_BASE_X} ${TAIL_BASE_Y})`}>
           <path d={jalurEkor(f, kaget || senang)} stroke={warna.mochiBelang} strokeWidth={kaget ? 30 : 24} fill="none" strokeLinecap="round" strokeLinejoin="round" />
           <path d={jalurEkor(f, kaget || senang)} stroke={warna.mochi} strokeWidth={kaget ? 24 : 18} fill="none" strokeLinecap="round" strokeLinejoin="round" />
         </g>
@@ -247,14 +259,14 @@ export const Mochi: React.FC<RigProps & MochiPoseProps> = (r) => {
         <path d="M70 300 Q78 296 82 306 M66 322 Q74 318 78 328 M170 300 Q162 296 158 306" stroke={warna.mochiBelang} strokeWidth={5} fill="none" strokeLinecap="round" />
         {grooming ? null : <ellipse
           cx={88 - (main ? Math.max(0, Math.sin(f / 6)) * 22 : 0) + paw.dx}
-          cy={378 - (r.jalan !== null ? Math.max(0, Math.sin(r.jalan)) * 8 : 0) - (main ? Math.max(0, Math.sin(f / 6)) * 26 : 0) - paw.lift}
+          cy={378 - (step !== null ? Math.max(0, Math.sin(step)) * 8 : 0) - (main ? Math.max(0, Math.sin(f / 6)) * 26 : 0) - paw.lift}
           rx={20}
           ry={11}
           fill={warna.mochi}
           stroke={warna.mochiBelang}
           strokeWidth={3}
         />}
-        <ellipse cx={152} cy={378 - (r.jalan !== null ? Math.max(0, -Math.sin(r.jalan)) * 8 : 0)} rx={20} ry={11} fill={warna.mochi} stroke={warna.mochiBelang} strokeWidth={3} />
+        <ellipse cx={152} cy={378 - (step !== null ? Math.max(0, -Math.sin(step)) * 8 : 0)} rx={20} ry={11} fill={warna.mochi} stroke={warna.mochiBelang} strokeWidth={3} />
       </g>
       {grooming ? <GroomedTail elapsed={elapsed} colors={{ fur: warna.mochi, stripe: warna.mochiBelang }} /> : null}
 
@@ -312,6 +324,7 @@ export const Mochi: React.FC<RigProps & MochiPoseProps> = (r) => {
         <path d="M70 252 L38 245 M70 261 L40 265 M170 252 L202 245 M170 261 L200 265" stroke={g} strokeWidth={2.5} strokeLinecap="round" />
         {r.action === 'licking' ? <LickingTongue f={f} /> : null}
         {grooming ? <GroomingTongue elapsed={elapsed} /> : null}
+        {drinking ? <DrinkingTongue elapsed={elapsed} /> : null}
           </>
         )}
       </g>
@@ -319,6 +332,7 @@ export const Mochi: React.FC<RigProps & MochiPoseProps> = (r) => {
     </g>
   );
   if (chasing) return <MochiChasingLeaf elapsed={elapsed}>{body}</MochiChasingLeaf>;
+  if (drinking) return <MochiDrinkingFromBowl elapsed={elapsed}>{body}</MochiDrinkingFromBowl>;
   if (onSwing) return <MochiOnSwing elapsed={elapsed}>{body}</MochiOnSwing>;
   return pushing ? <MochiPushingToyCar elapsed={elapsed} renderMochi={() => body} /> : body;
 };
