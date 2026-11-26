@@ -161,6 +161,10 @@ oleh template animasi Remotion milik channel.
   di dada, lalu menghentakkan satu kaki pelan dua kali tanda kesal, tanpa berteriak; gawangnya ikut tergambar; pakai
   `at` supaya hentakannya pas, expression "sad"). Cocok di playground, yard, atau school-yard saat Mamas kesal
   karena kalah main bola atau tidak diajak bermain, sebelum belajar bersabar.
+- Mamas saja: `lifting-water-dipper` (berdiri cemberut dengan bahu tegang, lalu pelan-pelan mengangkat gayung berisi
+  air dengan kedua tangan dan mengarahkannya ke barisan semut di tanah, seolah siap menyiram; air belum tumpah, gayung
+  dan semutnya ikut tergambar; pakai `at` supaya angkatannya pas, expression "sad"). Cocok di garden atau yard saat
+  Mamas kesal pada semut, sebelum diingatkan untuk menyayangi makhluk kecil ciptaan Allah.
 - Mamas saja: `shaking-hands` (mengulurkan tangan dan bersalaman dengan Ali; Ali ikut menyambut tangannya, keduanya
   sedikit condong ke depan dengan ceria dan tangan digoyang pelan dua kali; tampilkan `friend` di adegan tanpa aksi
   sendiri; pakai `at` supaya salamannya pas). Cocok di school-gate, school-yard, playground, atau mosque saat bertemu
