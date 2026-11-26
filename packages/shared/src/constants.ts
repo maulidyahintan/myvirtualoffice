@@ -156,6 +156,9 @@ export const SCENE_PROPS = [
  * front of the mouth, the eyes half closing, lowers it again and nods gently; Mother does it seated).
  * Mochi only: chasing-leaf (makes small soft hops after a dry leaf drifting slowly in front of it, reaching up with a
  * front paw to try to pat it; the leaf is drawn with it).
+ * Mother only: lifting-plate-carefully (crouches behind a small mat, slowly lifts a plate of biscuits off it with both
+ * hands, then stands up holding it and looks down at the row of ants still marching safely across the mat; the mat,
+ * plate and ants are drawn with her).
  */
 export const ACTIONS = [
   'holding',
@@ -211,6 +214,7 @@ export const ACTIONS = [
   'tugging-swing-rope',
   'covering-mouth-with-hand',
   'chasing-leaf',
+  'lifting-plate-carefully',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;

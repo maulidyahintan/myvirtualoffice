@@ -180,6 +180,10 @@ oleh template animasi Remotion milik channel.
   mulut seperti sedang menguap, mata setengah terpejam, lalu menurunkannya dan mengangguk lembut; Ibu melakukannya
   sambil duduk). Cocok di bedroom-night atau living-room saat Ibu mengajari adab menguap (menutup mulut dengan
   tangan) dan Mamas menirukannya.
+- Mother saja: `lifting-plate-carefully` (Ibu berjongkok di balik tikar kecil, mengangkat piring biskuit dari tikar
+  dengan kedua tangan pelan-pelan dan hati-hati, lalu berdiri sambil memegang piringnya dan menunduk melihat barisan
+  semut yang tetap berbaris aman di tikar; tikar, piring, dan semutnya ikut tergambar). Cocok di garden atau yard
+  untuk cerita piknik saat Ibu mengajari menyayangi makhluk kecil dan tidak mengganggu semut.
 - **Aksi belum ada?** Kalau narasi menceritakan gerakan yang tidak ada di daftar aksi (misal Mamas merobek
   kertas, melempar bola ke atas, mengayuh sepeda), JANGAN diam-diam memakai aksi yang tidak cocok. Isi
   `requestedAction` di adegan itu: `name` = id kebab-case bahasa Inggris (misal "tearing-paper"), `character`,
