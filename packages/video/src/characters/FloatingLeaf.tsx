@@ -8,7 +8,7 @@ const LEAF_OUTLINE = '#A35F22';
 const LEAF_VEIN = '#8C4E1A';
 
 /** A small dry autumn leaf with a stem and veins, centred on its own origin. */
-const DryLeaf: React.FC<{ x: number; y: number; rotate: number }> = ({ x, y, rotate }) => (
+export const DryLeaf: React.FC<{ x: number; y: number; rotate: number }> = ({ x, y, rotate }) => (
   <g transform={`translate(${x} ${y}) rotate(${rotate})`}>
     <path d="M-20 0 Q-10 -13 6 -11 Q16 -8 20 0 Q16 8 6 11 Q-10 13 -20 0 Z" fill={LEAF_FILL} stroke={LEAF_OUTLINE} strokeWidth={2} strokeLinejoin="round" />
     <path d="M-20 0 L20 0 M-8 0 L-2 -8 M-8 0 L-2 8 M4 0 L10 -7 M4 0 L10 7" stroke={LEAF_VEIN} strokeWidth={1.5} fill="none" strokeLinecap="round" />

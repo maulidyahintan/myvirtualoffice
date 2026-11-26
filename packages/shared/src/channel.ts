@@ -181,6 +181,7 @@ const ACTION_PERFORMERS: Partial<Record<Action, readonly Character[]>> = {
   'pushing-toy-car': ['mochi'],
   'sitting-on-swing': ['mochi'],
   'chasing-leaf': ['mochi'],
+  'chasing-leaf-over-fence': ['mochi'],
   playing: ['mamas', 'mother', 'mochi', 'friend'],
   'wearing-backpack': CHILDREN,
   'hugging-knees': CHILDREN,

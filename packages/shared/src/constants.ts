@@ -161,6 +161,9 @@ export const SCENE_PROPS = [
  * Mother only: lifting-plate-carefully (crouches behind a small mat, slowly lifts a plate of biscuits off it with both
  * hands, then stands up holding it and looks down at the row of ants still marching safely across the mat; the mat,
  * plate and ants are drawn with her).
+ * Mochi only: chasing-leaf-over-fence (a dry leaf blows past and floats over a low wooden fence; Mochi runs after it,
+ * hops lightly through an open gap in the fence and keeps running after the leaf until it is far away; the fence and
+ * leaf are drawn with it).
  */
 export const ACTIONS = [
   'holding',
@@ -218,6 +221,7 @@ export const ACTIONS = [
   'chasing-leaf',
   'lifting-water-dipper',
   'lifting-plate-carefully',
+  'chasing-leaf-over-fence',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;
