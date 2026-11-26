@@ -57,6 +57,7 @@ import {
   lastAiVoiceProblem,
   MAX_SCENE_NARRATION_CHARS,
   evidenceText,
+  explainAgentError,
 } from '@kantor/shared';
 import {
   regenerateMetadata,
@@ -1085,6 +1086,7 @@ function PanelAksi({ ep, jadwalTerlaluDekat = false }: { ep: Episode; jadwalTerl
         <div className="panel aksi stack">
           <h2>{ep.status === 'error' ? '⚠️ Ada masalah' : 'Ditolak'}</h2>
           {ep.statusNote ? <p className="peringatan">{ep.statusNote}</p> : null}
+          {explainAgentError(ep.statusNote) ? <p className="kecil">💡 {explainAgentError(ep.statusNote)}</p> : null}
           <form action={recover}>
             <Id id={ep.id} />
             <SubmitButton type="submit">↩️ Kembalikan ke langkah terakhir yang berhasil</SubmitButton>
