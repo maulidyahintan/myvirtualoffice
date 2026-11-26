@@ -158,6 +158,17 @@ export const SCENE_PROPS = [
  * front paw to try to pat it; the leaf is drawn with it).
  * Mochi only: drinking-from-bowl (walks slowly up to a small water bowl on the floor, bows its head down and laps the
  * water slowly, eyes shut in relief, its tail wagging gently; the bowl is drawn with it).
+ * Mochi only: falling-into-puddle (a little frog hops up in front of Mochi; Mochi startles, leaps back in a funny arc
+ * and lands softly in a shallow puddle with a small splash, then shakes its body dry while the frog hops away; the
+ * frog and puddle are drawn with it).
+ * Mamas only: lifting-water-dipper (stands cross, frowning with tense raised shoulders, then slowly lifts a dipper of
+ * water with both hands and aims it at a row of ants on the ground, as if about to pour; the water never spills).
+ * Mother only: lifting-plate-carefully (crouches behind a small mat, slowly lifts a plate of biscuits off it with both
+ * hands, then stands up holding it and looks down at the row of ants still marching safely across the mat; the mat,
+ * plate and ants are drawn with her).
+ * Mochi only: chasing-leaf-over-fence (a dry leaf blows past and floats over a low wooden fence; Mochi runs after it,
+ * hops lightly through an open gap in the fence and keeps running after the leaf until it is far away; the fence and
+ * leaf are drawn with it).
  */
 export const ACTIONS = [
   'holding',
@@ -214,6 +225,10 @@ export const ACTIONS = [
   'covering-mouth-with-hand',
   'chasing-leaf',
   'drinking-from-bowl',
+  'falling-into-puddle',
+  'lifting-water-dipper',
+  'lifting-plate-carefully',
+  'chasing-leaf-over-fence',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;

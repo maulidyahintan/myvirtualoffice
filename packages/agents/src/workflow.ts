@@ -51,6 +51,7 @@ import {
   SCRIPT_WORD_LIMIT,
   scriptWordCount,
   type Speaker,
+  isLiveOnFacebook,
 } from '@kantor/shared';
 import { fetchSurah, BASMALAH } from './quran.ts';
 import { runAgent } from './run-agent.ts';
@@ -957,6 +958,28 @@ export async function sendToFacebook(id?: string) {
     }
   }
   console.log(`✅ Facebook: ${daftar.length} video diproses`);
+}
+
+/**
+ * Post an episode that already aired on Facebook to the Page again, right away, as a new post (the first post
+ * stays). Each repost is recorded, so the dashboard shows it (purple Facebook icon).
+ */
+export async function repostToFacebook(id: string) {
+  const ep = getEpisode(id);
+  const catat = log(ep.id, 'channel-manager');
+  if (!isLiveOnFacebook(ep)) throw new Error('Episode ini belum tayang di Facebook, jadi belum bisa diunggah ulang');
+  try {
+    catat('Mengunggah ulang ke Page Facebook sekarang (postingan baru, yang lama tetap)');
+    const post = await postToFacebook(ep);
+    updateEpisode(ep.id, (e) => {
+      e.facebookReposts = [...(e.facebookReposts ?? []), { videoId: post.videoId, url: post.url, kind: post.kind, at: new Date().toISOString() }];
+    });
+    catat(`Diunggah ulang di Facebook: ${post.url}`);
+  } catch (e) {
+    catat(`Gagal mengunggah ulang ke Facebook: ${(e as Error).message}`);
+    notify({ title: `Gagal mengunggah ulang ke Facebook: ${episodeTitle(ep)}`, message: (e as Error).message, link: `/episode/${ep.id}` });
+    throw e;
+  }
 }
 
 /**

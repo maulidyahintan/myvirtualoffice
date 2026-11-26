@@ -46,6 +46,7 @@ import {
   writeScript,
   upload,
   sendToFacebook,
+  repostToFacebook,
 } from './workflow.ts';
 import { approveActionRequest, buildActionRequest, rejectActionRequest } from './actionBuilder.ts';
 
@@ -184,6 +185,14 @@ async function main() {
         return await addToPlaylists(arg1);
       } finally {
         markDone('playlist');
+      }
+    case 'facebook-ulang':
+    case 'facebook-repost':
+      markBusy(`facebook-ulang-${need(arg1)}`);
+      try {
+        return await repostToFacebook(arg1);
+      } finally {
+        markDone(`facebook-ulang-${arg1}`);
       }
     case 'facebook':
       markBusy('facebook');

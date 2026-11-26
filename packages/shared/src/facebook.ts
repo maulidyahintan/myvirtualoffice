@@ -76,6 +76,20 @@ export async function connectFacebook(opts: { appId: string; appSecret: string; 
  * Uploaded to YouTube with a publish time still ahead, but not yet on the connected Facebook Page. Private
  * uploads (no publish time) are left out: they are not meant to be public yet.
  */
+/** On the Facebook Page: not yet, posted, or posted again by the owner after it aired. */
+export type FacebookState = 'none' | 'posted' | 'reposted';
+
+export function facebookState(ep: Pick<Episode, 'facebook' | 'facebookReposts'>): FacebookState {
+  if (ep.facebookReposts?.length) return 'reposted';
+  return ep.facebook?.videoId ? 'posted' : 'none';
+}
+
+/** Whether the Facebook post has aired: posted right away, or its scheduled time has passed. */
+export function isLiveOnFacebook(ep: Pick<Episode, 'facebook'>, now: Date = new Date()): boolean {
+  if (!ep.facebook?.videoId) return false;
+  return !ep.facebook.publishTime || new Date(ep.facebook.publishTime).getTime() <= now.getTime();
+}
+
 /** Where an episode is uploaded: on YouTube (scheduled or live) and/or posted to the Facebook Page. */
 export function publishedPlatforms(ep: Pick<Episode, 'youtube' | 'facebook'>): { youtube: boolean; facebook: boolean } {
   return { youtube: Boolean(ep.youtube?.videoId), facebook: Boolean(ep.facebook?.videoId) };

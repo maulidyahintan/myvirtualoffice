@@ -299,6 +299,8 @@ export interface Episode {
   youtube?: { videoId: string; url: string; publishTime?: string; playlist?: { name: string; id: string } };
   /** Same video on the connected Facebook Page: standard video as a Page video, Shorts as a Reel. */
   facebook?: { videoId: string; url: string; kind: 'video' | 'reel'; publishTime?: string; pageId: string };
+  /** Posted again to the Facebook Page by the owner after it aired (newest last); the first post stays. */
+  facebookReposts?: { videoId: string; url: string; kind: 'video' | 'reel'; at: string }[];
   /** Publish time selected when video was approved (ISO); holds slot during upload. */
   selectedSchedule?: string;
   /**

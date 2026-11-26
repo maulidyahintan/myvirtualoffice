@@ -17,6 +17,8 @@ import { PokingTail } from './Sofa';
 import { sofaHop } from './sofaHide';
 import { MochiBehindPillow } from './Pillow';
 import { MochiOverPuddle } from './Puddle';
+import { MochiIntoPuddle } from './FrogPuddle';
+import { MochiOverFence } from './FenceGap';
 import { GroomedTail, GroomingTongue } from './GroomedTail';
 import { eyesOpen, groomingHead } from './groomingTail';
 import { MochiOnSwing, SwingTail } from './Swing';
@@ -55,6 +57,8 @@ function actionTailWag(action: Action | undefined, elapsed: number, poseWagDeg: 
 /** Where the tail joins the body (rig px), the pivot of a tail wag. */
 const TAIL_BASE_X = 184;
 const TAIL_BASE_Y = 352;
+/** While shaking dry, the tail swings this many times as far as the body leans. */
+const SHAKE_TAIL_FOLLOW = 2;
 
 /** Extra posing used by Mochi's own actions (e.g. looking back over the shoulder after jumping a puddle). */
 interface MochiPoseProps {
@@ -210,6 +214,27 @@ export const Mochi: React.FC<RigProps & MochiPoseProps> = (r) => {
         )}
       />
     );
+  }
+  if (r.action === 'falling-into-puddle') {
+    return (
+      <MochiIntoPuddle
+        f={f}
+        elapsed={r.actionFrames ?? 0}
+        renderMochi={(pose) => (
+          <Mochi
+            {...r}
+            action={undefined}
+            jalan={null}
+            lihatX={pose.lookX}
+            expression={pose.startled ? 'surprised' : expression}
+            tailWagDeg={pose.tiltDeg * SHAKE_TAIL_FOLLOW}
+          />
+        )}
+      />
+    );
+  }
+  if (r.action === 'chasing-leaf-over-fence') {
+    return <MochiOverFence elapsed={r.actionFrames ?? 0} renderMochi={(step) => <Mochi {...r} action={undefined} jalan={step} lihatX={1} />} />;
   }
   const main = r.action === 'playing';
   const g = warna.garis;

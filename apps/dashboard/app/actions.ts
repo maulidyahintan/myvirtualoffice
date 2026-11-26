@@ -80,6 +80,7 @@ import {
   getProduct,
   updateProduct,
   statusAfterListing,
+  isLiveOnFacebook,
 } from '@kantor/shared';
 import { runOfficeCommand, localToIso } from '@/lib/runner';
 
@@ -598,6 +599,19 @@ export async function sendToFacebook(form: FormData) {
   revalidatePath('/settings');
   revalidatePath('/published');
   if (id) segarkan(id);
+}
+
+/** Post an episode that already aired on Facebook to the Page again, right away. */
+export async function repostToFacebookNow(form: FormData) {
+  const id = teks(form, 'id');
+  const marker = `facebook-ulang-${id}`;
+  const ep = getEpisode(id);
+  if (!isLiveOnFacebook(ep) || isBusy(marker)) return;
+  markStarting(marker);
+  addLog(id, 'pemilik', 'Minta unggah ulang ke Facebook sekarang');
+  runOfficeCommand(['facebook-ulang', id], id);
+  revalidatePath('/published');
+  segarkan(id);
 }
 
 export async function addAllToPlaylists() {
