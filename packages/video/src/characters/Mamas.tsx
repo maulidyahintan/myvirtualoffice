@@ -60,6 +60,8 @@ import { SwingRope } from './SwingRope';
 import { crayonArms, crayonHead } from './drawingWithCrayon';
 import { Crayon, CrayonDrawing, GrassPatch } from './CrayonDrawing';
 import { handshakeArms } from './shakingHands';
+import { CROSS_LOOK, dipperArms, shoulderRaisePx } from './waterDipper';
+import { AntRow, WaterDipper } from './DipperAndAnts';
 
 /** Without a known start the hands are already clasped after the shake. */
 const HANDS_CLASPED = Number.POSITIVE_INFINITY;
@@ -343,6 +345,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return shakingBlanketArms(r.actionFrames ?? f, CHILD_BLANKET_RIG);
     case 'stomping-arms-crossed':
       return foldedArms(r.actionFrames ?? f, f);
+    case 'lifting-water-dipper':
+      return dipperArms(r.actionFrames ?? f, f);
     case 'covering-mouth-with-hand':
       return coverMouthArms(r.actionFrames ?? f, CHILD_COVER_RIG);
     case 'hugging-knees':
@@ -508,9 +512,16 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     miring += sulk.headTiltDeg;
     turun += sulk.headDuckPx;
   }
+  // cross with the ants: tense raised shoulders, a frown and the eyes on the ants while lifting the dipper
+  const dipperFrames = r.action === 'lifting-water-dipper' ? (r.actionFrames ?? f) : null;
+  const cross = dipperFrames === null ? null : CROSS_LOOK;
+  if (cross) {
+    miring += cross.headTiltDeg;
+    turun += cross.headDuckPx;
+  }
   const stampPx = sulk ? stampLiftPx(sulkFrames) : 0;
   const puff = sulk ? stampPuff(sulkFrames) : null;
-  const shoulderDrop = sulk?.shoulderDropPx ?? 0;
+  const shoulderDrop = (sulk?.shoulderDropPx ?? 0) - (dipperFrames === null ? 0 : shoulderRaisePx(dipperFrames));
   const frontShoulderLift =(scratching ? SCRATCH_SHOULDER_LIFT_PX : 0) - (wudhu?.shoulderDropPx ?? 0) + (sky?.shoulderLiftPx ?? 0);
   // washing the face and mouth, the back hand comes in front of the head
   // shaking out a blanket or a pillow, both hands hold its edge in front of the body
@@ -518,7 +529,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   const shakingPillow = r.action === 'shaking-pillow';
   // on the swing the child sits on the seat holding the ropes, the legs swinging with it
   const swingFrames = r.action === 'swinging' ? (r.actionFrames ?? f) : null;
-  const backArmInFront = Boolean(r.carriedCat || wudhu || shakingBlanket || shakingPillow);
+  const backArmInFront = Boolean(r.carriedCat || wudhu || shakingBlanket || shakingPillow || cross);
   const backArmBehindBody = expression === 'thinking' && !backArmInFront;
   const asleepFrames = r.actionFrames ?? ASLEEP;
   let eyesShut = licked || sleeping ? 1 : r.tutup;
@@ -613,6 +624,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       ))}
 
       {puff === null ? null : <StampPuff progress={puff} />}
+      {cross ? <AntRow f={f} /> : null}
 
       {/* lengan di belakang badan saat tangan menyilang */}
       {backArmBehindBody ? tangan(false) : null}
@@ -677,11 +689,12 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
             tutup={eyesShut}
             mulut={r.mulut}
             bicara={bicara}
-            lihatX={ropeGaze?.gazeX ?? sky?.gazeX ?? sulk?.gazeX ?? gazeX}
-            lihatY={sky?.gazeY ?? sulk?.gazeY ?? (kickFrames === null ? gazeDown : kickGazeY(kickFrames))}
+            lihatX={ropeGaze?.gazeX ?? sky?.gazeX ?? sulk?.gazeX ?? cross?.gazeX ?? gazeX}
+            lihatY={sky?.gazeY ?? sulk?.gazeY ?? cross?.gazeY ?? (kickFrames === null ? gazeDown : kickGazeY(kickFrames))}
             starEyes={craving}
             lickLips={craving && !bicara ? lipLick(f) : 0}
             alisNaik={alisNaik}
+            pout={cross !== null}
           />
         </g>
         {rolling ? <BackOfHead k={k} id={id} headwear={headwear} opacity={backView(rollDeg)} /> : null}
@@ -695,6 +708,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {kickFrames === null ? null : <KickedBall elapsed={kickFrames} />}
       {shakingBlanket ? <ShakenBlanket elapsed={r.actionFrames ?? f} rig={CHILD_BLANKET_RIG} /> : null}
       {shakingPillow ? <ShakenPillow elapsed={r.actionFrames ?? f} /> : null}
+      {dipperFrames === null ? null : <WaterDipper elapsed={dipperFrames} f={f} />}
       {backArmInFront ? tangan(false) : null}
       {tangan(true)}
       {pointingBee ? <BeePointingFinger pose={pose.kanan} skin={k.kulit} outline={k.garis} /> : null}
