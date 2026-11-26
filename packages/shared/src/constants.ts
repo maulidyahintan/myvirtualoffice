@@ -158,6 +158,9 @@ export const SCENE_PROPS = [
  * front paw to try to pat it; the leaf is drawn with it).
  * Mamas only: lifting-water-dipper (stands cross, frowning with tense raised shoulders, then slowly lifts a dipper of
  * water with both hands and aims it at a row of ants on the ground, as if about to pour; the water never spills).
+ * Mother only: lifting-plate-carefully (crouches behind a small mat, slowly lifts a plate of biscuits off it with both
+ * hands, then stands up holding it and looks down at the row of ants still marching safely across the mat; the mat,
+ * plate and ants are drawn with her).
  */
 export const ACTIONS = [
   'holding',
@@ -214,6 +217,7 @@ export const ACTIONS = [
   'covering-mouth-with-hand',
   'chasing-leaf',
   'lifting-water-dipper',
+  'lifting-plate-carefully',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;
