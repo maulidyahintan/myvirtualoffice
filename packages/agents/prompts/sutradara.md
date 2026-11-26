@@ -105,7 +105,11 @@ oleh template animasi Remotion milik channel.
     bersantai atau ikut bermain; pakai expression "calm"),
     `chasing-leaf` (melompat-lompat kecil mengejar sehelai daun kering yang melayang pelan di depannya, kaki
     depannya terangkat mencoba menepuk daun; daunnya ikut tergambar, cocok di yard / garden / yard-evening saat
-    Mochi bermain riang di halaman; pakai expression "happy")
+    Mochi bermain riang di halaman; pakai expression "happy"),
+    `falling-into-puddle` (seekor katak kecil melompat ke depan Mochi; Mochi terlonjak mundur dengan lucu lalu
+    mendarat pelan di genangan dangkal dengan cipratan kecil, lalu mengibaskan badannya sementara kataknya melompat
+    pergi; katak dan genangannya ikut tergambar, cocok di yard / garden / house-front sesudah hujan; sekali jalan,
+    pakai `at` supaya kataknya muncul pas dengan kalimatnya)
 - Mamas/Mother/friend: `shouting` (berteriak: satu tangan di mulut, kepalan teracung; misal mengusir petir).
   Semua tokoh termasuk Mochi: `startled` (kaget: melompat lalu gemetar; cocok tepat saat petir menyambar).
 - Mamas saja: `scratching-head` (bingung: kepala miring sambil satu tangan menggaruk peci, tanda tanya kecil

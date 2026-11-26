@@ -17,7 +17,7 @@ const SHINE_PATH = 'M92 389 Q104 386 116 388';
 const SHINE_PX = 3;
 
 /** Puddle drawn flat on the ground, with a soft highlight and a slow ripple. */
-const Puddle: React.FC<{ f: number }> = ({ f }) => {
+export const Puddle: React.FC<{ f: number }> = ({ f }) => {
   const ripple = (f % RIPPLE_PERIOD_FRAMES) / RIPPLE_PERIOD_FRAMES;
   return (
     <g>

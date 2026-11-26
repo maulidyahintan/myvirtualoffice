@@ -154,6 +154,9 @@ export const SCENE_PROPS = [
  * their side with both hands and pull it towards themselves, leaning back; the seat is dragged and tips to and fro).
  * Mochi only: chasing-leaf (makes small soft hops after a dry leaf drifting slowly in front of it, reaching up with a
  * front paw to try to pat it; the leaf is drawn with it).
+ * Mochi only: falling-into-puddle (a little frog hops up in front of Mochi; Mochi startles, leaps back in a funny arc
+ * and lands softly in a shallow puddle with a small splash, then shakes its body dry while the frog hops away; the
+ * frog and puddle are drawn with it).
  */
 export const ACTIONS = [
   'holding',
@@ -208,6 +211,7 @@ export const ACTIONS = [
   'stomping-arms-crossed',
   'tugging-swing-rope',
   'chasing-leaf',
+  'falling-into-puddle',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;
