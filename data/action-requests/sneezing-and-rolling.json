@@ -1,0 +1,16 @@
+{
+  "name": "sneezing-and-rolling",
+  "description": "Mochi menerkam ke tanah sampai hidungnya menyentuh tanah, kepalanya tersentak ke belakang saat bersin lucu 'hacih', lalu badannya terguling pelan ke samping di rumput dan bangun lagi sambil menggeleng-gelengkan kepala.",
+  "characters": [
+    "mochi"
+  ],
+  "scenes": [
+    {
+      "episodeId": "semut-kecil-berteriak-ayo-masuk-sarang-k-12dd",
+      "scene": 3
+    }
+  ],
+  "status": "requested",
+  "created": "2026-11-22T00:42:51.197Z",
+  "updated": "2026-11-22T00:42:51.197Z"
+}

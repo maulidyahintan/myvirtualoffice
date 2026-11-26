@@ -1,0 +1,27 @@
+{
+  "id": "kuis-sambung-ayat-bareng-mamas-10-surat--2671",
+  "created": "2026-11-23T06:56:05.219Z",
+  "modified": "2026-11-23T06:56:05.221Z",
+  "status": "idea",
+  "idea": {
+    "title": "Kuis Sambung Ayat bareng Mamas! 10 Surat Pendek Juz 30, Adik Bisa Lanjutkan?",
+    "series": "hafalan",
+    "age": "1-10",
+    "moralMessage": "Al-Qur'an yang sering diulang akan menempel di hati. Kalau lupa, tidak apa-apa. Kita ulangi lagi dengan sabar dan gembira.",
+    "format": "standard",
+    "reason": "Kuis 'Sambung Ayat Juz 30' Fathanah Quiz bertambah 6.769 views per hari. Tapi semua kuis sejenis ditujukan untuk remaja atau dewasa (madeForKids false), dan belum ada versi anak dengan tokoh. Hafalan surat pendek kita ditonton 55–64% (Al-Falaq, Al-Lahab, Al-Ikhlas). Format kuis 6–8 menit mencakup Al-Kautsar, Al-'Ashr, An-Nasr, Al-Lahab, Al-Kafirun, Al-Ma'un, Al-Fil, Quraisy, dan 3 Qul. Formatnya berbeda dari ide murajaah 3 Qul yang hanya mengulang, dan cocok untuk menambah jam tonton YPP. Alurnya: Mamas membaca potongan ayat, jeda 3 detik untuk adik menjawab, lalu Ibu membaca lanjutannya. Setiap ayat ditulis lengkap dengan nama surat dan nomor ayat.",
+    "references": [
+      "https://www.youtube.com/watch?v=eoSK9wso3lg (Sambung Ayat Juz 30 – Fathanah Quiz ID, 6.769 views/hari)",
+      "https://www.youtube.com/watch?v=TX1QkPKQkEs (Murottal Juz 30 Metode Ummi Anak, 9.175 views/hari)",
+      "Data internal: Hafalan Al-Lahab 2.580 views, ditonton 41%; Al-Falaq 60%; Al-Ikhlas 53%"
+    ]
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-11-23T06:56:05.219Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    }
+  ]
+}

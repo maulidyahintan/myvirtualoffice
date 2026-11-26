@@ -1,0 +1,577 @@
+{
+  "id": "takut-sendirian-di-kamar-ingat-la-tahzan-1faa",
+  "created": "2026-11-23T06:56:05.223Z",
+  "modified": "2026-11-26T07:23:02.575Z",
+  "status": "scheduled",
+  "idea": {
+    "title": "Takut Sendirian di Kamar? Ingat \"La Tahzan, Innallaha Ma'ana\"",
+    "series": "kisah-sebelum-tidur",
+    "age": "4-6",
+    "moralMessage": "Kita tidak pernah benar-benar sendirian. Allah selalu bersama kita, jadi hati boleh tenang.",
+    "format": "short",
+    "reason": "Meneruskan rumus Shorts kita yang paling berhasil ('Takut Gelap? Ingat Allah Tidak Pernah Tidur': 10.266 views, ditonton 77%, 27 subscriber baru) dengan dalil baru yang belum pernah dipakai. Pencarian 'takut tidur sendiri islami' tidak mengembalikan video Indonesia baru, jadi kompetitornya sedikit. Video 'Tidak Takut Lagi, Allah Menjagaku' (Kabi) bertambah 7.637 views per hari, tapi durasinya 10,8 menit. Konsepnya satu dan bisa selesai di bawah 60 detik. Kalimat pembuka: 'Ibu ke dapur… Mamas sendirian. Takut!' Dalilnya QS. At-Taubah: 40. Narator cukup menyebut asal kalimat ini tanpa memvisualkan kisah gua Tsur. Shorts ini dihubungkan (related video) ke video panjang Ayat Kursi atau tidur sendiri.",
+    "references": [
+      "Data internal: https://www.youtube.com/watch?v=43QIbkC4TFs (Takut Gelap? Ingat Allah Tidak Pernah Tidur, ditonton 77%)",
+      "https://www.youtube.com/watch?v=gx2kh3vCeVA (Tidak Takut Lagi, Allah Menjagaku – Kabi, 7.637 views/hari)",
+      "QS. At-Taubah: 40"
+    ]
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-11-23T06:56:05.223Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-11-23T10:49:04.904Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-11-23T10:49:05.904Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-11-23T10:49:28.153Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-23T10:49:28.644Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-11-23T10:49:52.427Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-23T10:49:52.816Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-11-26T06:38:34.518Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 1 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-11-26T06:38:46.841Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 2 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-11-26T06:39:41.878Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 4 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-11-26T06:39:45.698Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-11-26T06:39:46.777Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-11-26T06:39:54.333Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-26T06:40:03.016Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-26T06:40:03.463Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-11-26T06:43:50.587Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-26T06:43:54.184Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 3 adegan dengan suara AI gratis (adegan 3 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-11-26T06:44:01.809Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/3)"
+    },
+    {
+      "time": "2026-11-26T06:45:08.931Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/3)"
+    },
+    {
+      "time": "2026-11-26T06:45:20.661Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (3/3)"
+    },
+    {
+      "time": "2026-11-26T06:45:20.662Z",
+      "by": "pengisi-suara",
+      "message": "3 adegan diisi suara AI · rekam sendiri adegan 3"
+    },
+    {
+      "time": "2026-11-26T07:13:41.408Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 3 diupload"
+    },
+    {
+      "time": "2026-11-26T07:13:43.355Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-11-26T07:13:44.421Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-26T07:14:29.308Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-26T07:22:22.961Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-11-26 18:30"
+    },
+    {
+      "time": "2026-11-26T07:22:24.214Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-11-26T07:22:38.094Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-11-26T07:22:38.094Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-11-26T11:30:00.000Z"
+    },
+    {
+      "time": "2026-11-26T07:22:38.095Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-11-26T07:22:42.214Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-11-26T07:22:55.796Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-26T11:30:00.000Z: https://www.facebook.com/reel/3473168169523266"
+    },
+    {
+      "time": "2026-11-26T07:23:02.575Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-26T11:30:00.000Z: https://www.facebook.com/reel/2458766914649938"
+    }
+  ],
+  "statusNote": "Terjadwal tayang 2026-11-26T11:30:00.000Z",
+  "script": {
+    "title": "Takut Sendirian di Kamar? Ingat \"La Tahzan, Innallaha Ma'ana\"",
+    "summary": "Ibu pergi ke dapur, jadi Mamas sendirian di kamar dan merasa takut. Mochi juga ikut bersembunyi. Dari dapur, Ibu mengingatkan Mamas pada kalimat yang pernah diucapkan Rasulullah ﷺ dan diabadikan dalam Al-Qur'an: \"Lā taḥzan, innallāha ma'anā\" (QS. At-Taubah: 40). Hati Mamas jadi tenang karena kita tidak pernah benar-benar sendirian. Allah selalu bersama kita. Kisah gua Tsur cukup disebut sekilas lewat suara Ibu, tidak divisualkan.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Ibu ke dapur… Mamas sendirian di kamar. Takut! Ia berfikir akan ada hantu atau orang asing.",
+        "visualDirection": "Kamar malam yang redup dan tenang. Mamas memeluk selimut di kasur, sementara ekor oranye Mochi menyembul lucu dari balik bantal."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Mas, Rasulullah ﷺ pernah mengucapkan kalimat ini. Ada di Al-Qur'an.",
+        "visualDirection": "Kamar malam. Pintu kamar terbuka sedikit dan cahaya hangat dari arah dapur masuk. Suara Ibu terdengar dari luar, Mamas menoleh ke pintu."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Lā taḥzan, innallāha ma'anā.",
+        "visualDirection": "Kamar malam. Mamas duduk tegak di kasur dan membaca pelan dengan tangan di dada. Cahaya lampu tidur bersinar lembut."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Artinya, jangan sedih, Allah bersama kita. Jadi dimanapun kita, selalu ada Allah yg menemani dan menjaga kita. Mamas tersenyum. Mochi keluar dari bantal. Kita tidak pernah sendirian. Allah selalu bersama kita!",
+        "visualDirection": "Kamar malam yang hangat. Mamas tersenyum lega sambil memeluk Mochi yang sudah keluar dari balik bantal, lalu muncul teks lembut \"Allah bersama kita\"."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا",
+        "latin": "Lā taḥzan, innallāha ma'anā.",
+        "translation": "Janganlah engkau bersedih, sesungguhnya Allah bersama kita.",
+        "source": "QS. At-Taubah: 40"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Saya menyetujui naskah ini. Ada satu konsep (Allah bersama kita saat takut sendirian), panjangnya sekitar 51 kata (masih ≤ 65), dan dalilnya punya sumber yang spesifik.",
+      "Dari sisi syariat aman. Tidak ada visualisasi Rasulullah ﷺ, Abu Bakar, atau gua Tsur. Rasulullah hanya disebut lewat suara Ibu.",
+      "Pemisahan bacaan Arab sudah benar. Scene 3 hanya berisi lafaz latin dan diucapkan `pembicara: mamas`. Artinya baru muncul di scene 4.",
+      "Perbaikan kecil (tidak wajib): ringkasan menyebut 'Kisah gua Tsur cukup disebut sekilas lewat suara Ibu', padahal di naskah gua Tsur tidak disebut sama sekali. Samakan ringkasan dengan naskah supaya tidak membingungkan. Caranya: hapus kalimat itu dari ringkasan, atau ganti scene 2 jadi 'Mas, Rasulullah ﷺ pernah bilang ini waktu di gua. Ada di Al-Qur'an. Yuk, baca!'. Pastikan total kata tetap ≤ 65.",
+      "Saran kecil di scene 2: Ibu bilang 'baca bareng', tapi yang terdengar hanya Mamas. Tidak masalah, tapi bisa diganti 'Yuk, Mas baca!' supaya sesuai dengan yang terdengar.",
+      "Kata 'Takut!' di scene 1 sebaiknya dibaca dengan suara lembut, tidak dikejutkan atau dikeraskan, supaya tidak terlalu ramai untuk anak usia 4–6. Visual kamar redup juga jangan dibuat menyeramkan (tanpa bayangan gelap atau efek suara seram)."
+    ],
+    "humanCheck": [
+      "Dalil QS. At-Taubah: 40. Cek bahwa lafaz 'لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا' benar bagian dari ayat 40 (…إِذْ يَقُولُ لِصَاحِبِهِ لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا…) dan harakatnya sesuai mushaf.",
+      "Latin 'Lā taḥzan, innallāha ma'anā' dan terjemah 'Janganlah engkau bersedih, sesungguhnya Allah bersama kita.' Cocokkan dengan terjemah Kemenag yang dipakai channel.",
+      "Klaim di scene 2, 'Rasulullah ﷺ pernah mengucapkan kalimat ini', merujuk pada ucapan Nabi ﷺ kepada Abu Bakar di gua Tsur saat hijrah. Pastikan pemilik channel nyaman dengan penyebutan ini tanpa konteks kisahnya.",
+      "Pesan 'Kita tidak pernah sendirian, Allah selalu bersama kita' dipahami sebagai kebersamaan Allah lewat ilmu, penjagaan, dan pertolongan-Nya (ma'iyyah). Cek bahwa kalimat ini tidak menimbulkan salah paham untuk anak.",
+      "Pastikan suara AI untuk lafaz Arab di scene 3 dibaca dengan makhraj yang benar (ḥ pada 'taḥzan', 'ain pada 'ma'anā') dan pelan (≤ 1,4 kata/detik)."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Ibu ke dapur… Mamas sendirian di kamar. Takut! Ia berfikir akan ada hantu atau orang asing.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "sad",
+      "screenText": "Takut sendirian?",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mamas",
+          "action": "hiding-under-blanket",
+          "at": "Takut!"
+        },
+        {
+          "character": "mochi",
+          "action": "hiding-behind-pillow",
+          "at": "Takut!"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mochi",
+          "expression": "surprised",
+          "at": "Takut!"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Mas, Rasulullah ﷺ pernah mengucapkan kalimat ini. Ada di Al-Qur'an.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hiding-under-blanket"
+        },
+        {
+          "character": "mamas",
+          "action": "hugging-knees",
+          "at": "Rasulullah"
+        },
+        {
+          "character": "mother",
+          "action": "approaching"
+        },
+        {
+          "character": "mochi",
+          "action": "hiding-behind-pillow"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Rasulullah"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Lā taḥzan, innallāha ma'anā.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا",
+        "latin": "Lā taḥzan, innallāha ma'anā.",
+        "meaning": "Janganlah engkau bersedih, sesungguhnya Allah bersama kita. (QS. At-Taubah: 40)"
+      },
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "hiding-behind-pillow"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Artinya, jangan sedih, Allah bersama kita. Jadi dimanapun kita, selalu ada Allah yg menemani dan menjaga kita. Mamas tersenyum. Mochi keluar dari bantal. Kita tidak pernah sendirian. Allah selalu bersama kita!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Allah bersama kita",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "hiding-behind-pillow"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Mochi keluar dari bantal"
+        },
+        {
+          "character": "mochi",
+          "action": "licking",
+          "at": "Kita tidak pernah sendirian"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Mamas tersenyum"
+        },
+        {
+          "character": "mochi",
+          "expression": "happy",
+          "at": "Mochi keluar dari bantal"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Takut Sendirian? Ingat La Tahzan Innallaha Ma'ana",
+    "description": "Takut sendirian di kamar? Mamas belajar kalimat \"Lā taḥzan, innallāha ma'anā\", artinya jangan sedih, Allah bersama kita (QS. At-Taubah: 40).\n#Shorts #CeritaIslamiAnak #KisahSebelumTidur",
+    "tags": [
+      "la tahzan innallaha ma'ana",
+      "takut sendirian anak",
+      "cerita islami anak",
+      "kisah sebelum tidur",
+      "Allah bersama kita",
+      "QS At-Taubah 40",
+      "cerita anak muslim",
+      "anak takut gelap",
+      "shorts islami anak"
+    ],
+    "thumbnailText": "Allah Bersama Kita"
+  },
+  "audioPerScene": [
+    "audio/takut-sendirian-di-kamar-ingat-la-tahzan-1faa-adegan-1-ai-mwx6smfj.wav",
+    "audio/takut-sendirian-di-kamar-ingat-la-tahzan-1faa-adegan-2-ai-mwx6u281.wav",
+    "audio/takut-sendirian-di-kamar-ingat-la-tahzan-1faa-adegan-3-mwx7urku.mp3",
+    "audio/takut-sendirian-di-kamar-ingat-la-tahzan-1faa-adegan-4-ai-mwx6ub9w.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    false,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/takut-sendirian-di-kamar-ingat-la-tahzan-1faa-adegan-1-ai-mwx6smfj.wav": "gemini-3.1-flash-tts-preview",
+    "audio/takut-sendirian-di-kamar-ingat-la-tahzan-1faa-adegan-2-ai-mwx6u281.wav": "gemini-3.1-flash-tts-preview",
+    "audio/takut-sendirian-di-kamar-ingat-la-tahzan-1faa-adegan-4-ai-mwx6ub9w.wav": "gemini-3.1-flash-tts-preview"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/takut-sendirian-di-kamar-ingat-la-tahzan-1faa-gabung.wav",
+  "render": {
+    "video": "takut-sendirian-di-kamar-ingat-la-tahzan-1faa.mp4",
+    "scenes": [
+      {
+        "start": 1.5,
+        "duration": 15.6,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.266708,
+              "end": 1.712
+            },
+            {
+              "start": 2.886042,
+              "end": 3.754646
+            },
+            {
+              "start": 6.701562,
+              "end": 7.72425
+            },
+            {
+              "start": 8.756562,
+              "end": 9.6715
+            },
+            {
+              "start": 10.964021,
+              "end": 11.33275
+            },
+            {
+              "start": 12.642333,
+              "end": 13.074375
+            },
+            {
+              "start": 14.593479,
+              "end": 15
+            }
+          ],
+          "seconds": 15
+        }
+      },
+      {
+        "start": 17.1,
+        "duration": 12.066666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.170021,
+              "end": 1.753
+            },
+            {
+              "start": 5.584479,
+              "end": 6.038667
+            },
+            {
+              "start": 11.103354,
+              "end": 11.48
+            }
+          ],
+          "seconds": 11.48
+        }
+      },
+      {
+        "start": 29.166666666666668,
+        "duration": 7.766666666666667,
+        "speechAlignment": {
+          "pauses": [],
+          "seconds": 7.16
+        }
+      },
+      {
+        "start": 36.93333333333333,
+        "duration": 29.933333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.70325,
+              "end": 2.085
+            },
+            {
+              "start": 3.553062,
+              "end": 4.111312
+            },
+            {
+              "start": 6.183813,
+              "end": 6.999333
+            },
+            {
+              "start": 7.939188,
+              "end": 8.307854
+            },
+            {
+              "start": 10.192292,
+              "end": 10.687354
+            },
+            {
+              "start": 15.464354,
+              "end": 16.561917
+            },
+            {
+              "start": 18.165583,
+              "end": 18.853833
+            },
+            {
+              "start": 21.307417,
+              "end": 22.3165
+            },
+            {
+              "start": 24.607937,
+              "end": 25.264917
+            },
+            {
+              "start": 27.856687,
+              "end": 28.32
+            }
+          ],
+          "seconds": 28.32
+        }
+      }
+    ],
+    "time": "2026-11-26T07:14:29.307Z"
+  },
+  "selectedSchedule": "2026-11-26T11:30:00.000Z",
+  "youtube": {
+    "videoId": "IWPuaFcrEBM",
+    "url": "https://www.youtube.com/watch?v=IWPuaFcrEBM",
+    "publishTime": "2026-11-26T11:30:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
+  },
+  "facebook": {
+    "videoId": "2458766914649938",
+    "url": "https://www.facebook.com/reel/2458766914649938",
+    "kind": "reel",
+    "publishTime": "2026-11-26T11:30:00.000Z",
+    "pageId": "1383005048238430"
+  }
+}

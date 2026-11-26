@@ -1,8 +1,8 @@
 {
   "id": "mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184",
   "created": "2026-11-16T10:18:01.203Z",
-  "modified": "2026-11-20T10:40:00.871Z",
-  "status": "needs_audio",
+  "modified": "2026-11-23T10:42:31.259Z",
+  "status": "scheduled",
   "idea": {
     "title": "Mamas Belum Ngantuk: 4 Kebiasaan Tidur Rasulullah ﷺ bersama Ibu",
     "series": "kisah-sebelum-tidur",
@@ -468,9 +468,99 @@
       "time": "2026-11-20T10:40:00.871Z",
       "by": "pengisi-suara",
       "message": "9 adegan diisi suara AI · berhenti: Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 20 menit lagi) · rekam sendiri adegan 10, 11, 12, 13, 15, 16"
+    },
+    {
+      "time": "2026-11-22T00:38:38.987Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-22T00:38:39.740Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 6 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-11-22T00:38:54.779Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 10 diisi suara AI (1/6)"
+    },
+    {
+      "time": "2026-11-22T00:39:10.088Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 11 diisi suara AI (2/6)"
+    },
+    {
+      "time": "2026-11-22T00:39:22.965Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 12 diisi suara AI (3/6)"
+    },
+    {
+      "time": "2026-11-22T00:39:34.143Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 13 diisi suara AI (4/6)"
+    },
+    {
+      "time": "2026-11-22T00:40:14.183Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 15 diisi suara AI (5/6)"
+    },
+    {
+      "time": "2026-11-22T00:40:31.211Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 16 diisi suara AI (6/6)"
+    },
+    {
+      "time": "2026-11-22T00:40:31.212Z",
+      "by": "pengisi-suara",
+      "message": "6 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-11-22T00:41:14.530Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-11-22T00:41:15.560Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-22T00:48:42.068Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-23T10:41:05.556Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-11-24 16:00"
+    },
+    {
+      "time": "2026-11-23T10:41:06.736Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-11-23T10:41:36.598Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak\""
+    },
+    {
+      "time": "2026-11-23T10:41:36.600Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-11-24T09:00:00.000Z"
+    },
+    {
+      "time": "2026-11-23T10:41:36.601Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-11-23T10:42:31.259Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-24T09:00:00.000Z: https://www.facebook.com/1383005048238430/videos/1154142890432258"
     }
   ],
-  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
+  "statusNote": "Terjadwal tayang 2026-11-24T09:00:00.000Z",
   "script": {
     "title": "Mamas Belum Ngantuk: 4 Kebiasaan Tidur Rasulullah ﷺ bersama Ibu",
     "summary": "Sudah malam, tapi Mamas belum ngantuk. Ia mencoba menghitung kambing, tapi malah menirukan suara kambing sampai Mochi kaget. Ibu lalu mengajaknya melakukan empat kebiasaan tidur yang diajarkan Rasulullah ﷺ. Setiap kebiasaan menjadi satu bab: berwudhu, mengibaskan kasur (selimut Mamas sempat terbang menutupi Mochi), berbaring miring ke kanan, lalu membaca doa \"Bismikallāhumma amūtu wa aḥyā\". Hati Mamas jadi tenang dan ia pun tertidur. Di akhir cerita, adik-adik diajak melakukannya malam ini. Panjang naskah ±423 kata, sekitar 6 menit.",
@@ -1297,13 +1387,13 @@
     "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-7-ai-mwoukaeg.wav",
     "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-8-ai-mwoukm7h.wav",
     "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-9-ai-mwoukwzz.wav",
-    null,
-    null,
-    null,
-    null,
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-10-ai-mwr3zo6y.wav",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-11-ai-mwr40007.wav",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-12-ai-mwr409xv.wav",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-13-ai-mwr40ike.wav",
     "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-14-mwoj22b0.mp3",
-    null,
-    null
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-15-ai-mwr41dgj.wav",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-16-ai-mwr41qlm.wav"
   ],
   "sceneOffsets": [
     null,
@@ -1334,13 +1424,13 @@
     true,
     true,
     true,
+    true,
+    true,
+    true,
+    true,
     false,
-    false,
-    false,
-    false,
-    false,
-    false,
-    false
+    true,
+    true
   ],
   "aiVoiceModels": {
     "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-1-ai-mwouiqfd.wav": "gemini-2.5-flash-preview-tts",
@@ -1351,6 +1441,101 @@
     "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-6-ai-mwouk2vg.wav": "gemini-2.5-flash-preview-tts",
     "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-7-ai-mwoukaeg.wav": "gemini-2.5-flash-preview-tts",
     "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-8-ai-mwoukm7h.wav": "gemini-2.5-flash-preview-tts",
-    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-9-ai-mwoukwzz.wav": "gemini-2.5-flash-preview-tts"
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-9-ai-mwoukwzz.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-10-ai-mwr3zo6y.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-11-ai-mwr40007.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-12-ai-mwr409xv.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-13-ai-mwr40ike.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-15-ai-mwr41dgj.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-16-ai-mwr41qlm.wav": "gemini-2.5-flash-preview-tts"
+  },
+  "audioFile": "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-gabung.wav",
+  "render": {
+    "video": "mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184.mp4",
+    "thumbnail": "mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184.png",
+    "scenes": [
+      {
+        "start": 5,
+        "duration": 10.933333333333334
+      },
+      {
+        "start": 15.933333333333334,
+        "duration": 20.566666666666666
+      },
+      {
+        "start": 36.5,
+        "duration": 26.433333333333334
+      },
+      {
+        "start": 62.93333333333333,
+        "duration": 24.033333333333335
+      },
+      {
+        "start": 86.96666666666667,
+        "duration": 20.266666666666666
+      },
+      {
+        "start": 107.23333333333333,
+        "duration": 11.266666666666667
+      },
+      {
+        "start": 118.5,
+        "duration": 19.366666666666667
+      },
+      {
+        "start": 137.86666666666667,
+        "duration": 29.233333333333334
+      },
+      {
+        "start": 167.1,
+        "duration": 23.466666666666665
+      },
+      {
+        "start": 190.56666666666666,
+        "duration": 22.533333333333335
+      },
+      {
+        "start": 213.1,
+        "duration": 25.966666666666665
+      },
+      {
+        "start": 239.06666666666666,
+        "duration": 26.066666666666666
+      },
+      {
+        "start": 265.1333333333333,
+        "duration": 19.033333333333335
+      },
+      {
+        "start": 284.1666666666667,
+        "duration": 7.666666666666667
+      },
+      {
+        "start": 291.8333333333333,
+        "duration": 27.466666666666665
+      },
+      {
+        "start": 319.3,
+        "duration": 39.9
+      }
+    ],
+    "time": "2026-11-22T00:48:42.067Z"
+  },
+  "selectedSchedule": "2026-11-24T09:00:00.000Z",
+  "youtube": {
+    "videoId": "UbvSl20g8ko",
+    "url": "https://www.youtube.com/watch?v=UbvSl20g8ko",
+    "publishTime": "2026-11-24T09:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak",
+      "id": "PLUgYsxxA9xw8"
+    }
+  },
+  "facebook": {
+    "videoId": "1154142890432258",
+    "url": "https://www.facebook.com/1383005048238430/videos/1154142890432258",
+    "kind": "video",
+    "publishTime": "2026-11-24T09:00:00.000Z",
+    "pageId": "1383005048238430"
   }
 }

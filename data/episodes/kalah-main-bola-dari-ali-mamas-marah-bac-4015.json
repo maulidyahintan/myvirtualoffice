@@ -1,8 +1,8 @@
 {
   "id": "kalah-main-bola-dari-ali-mamas-marah-bac-4015",
   "created": "2026-11-18T01:43:36.223Z",
-  "modified": "2026-11-20T10:50:45.509Z",
-  "status": "needs_audio",
+  "modified": "2026-11-23T10:54:52.041Z",
+  "status": "scheduled",
   "idea": {
     "title": "Kalah Main Bola dari Ali, Mamas Marah? Baca A'udzubillah",
     "series": "kisah-sebelum-tidur",
@@ -202,9 +202,109 @@
       "time": "2026-11-20T10:50:45.509Z",
       "by": "pengisi-suara",
       "message": "0 adegan diisi suara AI · berhenti: Jatah suara AI gratis hari ini sudah habis (±10 adegan per model per hari); terisi lagi besok pukul 15.00 WIB (±21 jam 9 menit lagi) · rekam sendiri adegan 1, 2, 3, 4"
+    },
+    {
+      "time": "2026-11-22T00:38:27.145Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-22T00:38:28.367Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 3 adegan dengan suara AI gratis (adegan 3 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-11-22T00:38:37.005Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/3)"
+    },
+    {
+      "time": "2026-11-22T00:38:46.178Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/3)"
+    },
+    {
+      "time": "2026-11-22T00:39:10.921Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (3/3)"
+    },
+    {
+      "time": "2026-11-22T00:39:10.921Z",
+      "by": "pengisi-suara",
+      "message": "3 adegan diisi suara AI · rekam sendiri adegan 3"
+    },
+    {
+      "time": "2026-11-22T00:42:57.502Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 3 diupload"
+    },
+    {
+      "time": "2026-11-22T00:43:04.242Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-11-22T00:43:14.754Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-22T00:47:31.236Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-23T10:54:07.756Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-11-25 12:00"
+    },
+    {
+      "time": "2026-11-23T10:54:10.491Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-11-23T10:54:17.483Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-11-23T10:54:17.484Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-11-25T05:00:00.000Z"
+    },
+    {
+      "time": "2026-11-23T10:54:17.485Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-11-23T10:54:24.615Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-11-23T10:54:29.045Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-11-23T10:54:36.080Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-25T05:00:00.000Z: https://www.facebook.com/reel/946788311703291"
+    },
+    {
+      "time": "2026-11-23T10:54:42.164Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-25T05:00:00.000Z: https://www.facebook.com/reel/1388083267729074"
+    },
+    {
+      "time": "2026-11-23T10:54:52.041Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-25T05:00:00.000Z: https://www.facebook.com/reel/1943417247070031"
     }
   ],
-  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
+  "statusNote": "Terjadwal tayang 2026-11-25T05:00:00.000Z",
   "script": {
     "title": "Kalah Main Bola dari Ali, Mamas Marah? Baca A'udzubillah",
     "summary": "Mamas kalah main bola dari Ali, lalu marah dan ingin pulang. Ibu mengajaknya menarik napas dan membaca A'udzubillahi minasy syaithanir rajim, seperti yang diajarkan Nabi Muhammad ﷺ saat marah. Hati Mamas jadi tenang. Ia minta maaf, bersalaman dengan Ali, lalu mengajak main lagi. Pesannya: kalah itu tidak apa-apa, berteman lebih penting.",
@@ -427,5 +527,69 @@
       "akhlak anak muslim"
     ],
     "thumbnailText": "Marah? Baca Ini"
+  },
+  "audioPerScene": [
+    "audio/kalah-main-bola-dari-ali-mamas-marah-bac-4015-adegan-1-ai-mwr3zah8.wav",
+    "audio/kalah-main-bola-dari-ali-mamas-marah-bac-4015-adegan-2-ai-mwr3zhjz.wav",
+    "audio/kalah-main-bola-dari-ali-mamas-marah-bac-4015-adegan-3-mwr44vh1.mp3",
+    "audio/kalah-main-bola-dari-ali-mamas-marah-bac-4015-adegan-4-ai-mwr400nc.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    false,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/kalah-main-bola-dari-ali-mamas-marah-bac-4015-adegan-1-ai-mwr3zah8.wav": "gemini-3.1-flash-tts-preview",
+    "audio/kalah-main-bola-dari-ali-mamas-marah-bac-4015-adegan-2-ai-mwr3zhjz.wav": "gemini-3.1-flash-tts-preview",
+    "audio/kalah-main-bola-dari-ali-mamas-marah-bac-4015-adegan-4-ai-mwr400nc.wav": "gemini-3.1-flash-tts-preview"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/kalah-main-bola-dari-ali-mamas-marah-bac-4015-gabung.wav",
+  "render": {
+    "video": "kalah-main-bola-dari-ali-mamas-marah-bac-4015.mp4",
+    "scenes": [
+      {
+        "start": 1.5,
+        "duration": 15.266666666666667
+      },
+      {
+        "start": 16.766666666666666,
+        "duration": 13.666666666666666
+      },
+      {
+        "start": 30.433333333333334,
+        "duration": 10
+      },
+      {
+        "start": 40.43333333333333,
+        "duration": 20.133333333333333
+      }
+    ],
+    "time": "2026-11-22T00:47:31.235Z"
+  },
+  "selectedSchedule": "2026-11-25T05:00:00.000Z",
+  "youtube": {
+    "videoId": "X-beezYyvD4",
+    "url": "https://www.youtube.com/watch?v=X-beezYyvD4",
+    "publishTime": "2026-11-25T05:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
+  },
+  "facebook": {
+    "videoId": "1943417247070031",
+    "url": "https://www.facebook.com/reel/1943417247070031",
+    "kind": "reel",
+    "publishTime": "2026-11-25T05:00:00.000Z",
+    "pageId": "1383005048238430"
   }
 }

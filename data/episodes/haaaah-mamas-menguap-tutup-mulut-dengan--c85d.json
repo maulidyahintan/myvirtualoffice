@@ -1,0 +1,553 @@
+{
+  "id": "haaaah-mamas-menguap-tutup-mulut-dengan--c85d",
+  "created": "2026-11-23T06:56:05.223Z",
+  "modified": "2026-11-26T07:14:49.612Z",
+  "status": "needs_video_approval",
+  "idea": {
+    "title": "Haaaah… Mamas Menguap! Tutup Mulut dengan Tangan, Ya",
+    "series": "doa-harian",
+    "age": "1-3",
+    "moralMessage": "Kalau menguap, kita tahan sebisanya dan tutup mulut dengan tangan. Itu adab yang diajarkan Rasulullah ﷺ.",
+    "format": "short",
+    "reason": "Shorts menjelang tidur sedang sangat ramai: 'Doa Sebelum Tidur untuk Anak' (Dunia Arsyila) 10.746 views per hari dan 'DOA SEBELUM TIDUR' (Kastari Sentra) 8.462 views per hari. Doa tidur sendiri sudah ada di daftar ide kita, jadi episode ini masuk lewat adab kecil yang jarang dibuat: menguap. Konsepnya satu dan mudah ditiru balita, dengan pengulangan 'tutup mulut… pakai tangan'. Mochi ikut menguap dengan lucu. Dalilnya: 'Jika salah seorang dari kalian menguap, hendaklah ia menahan mulutnya dengan tangannya' (HR. Muslim no. 2995). Shorts ini cocok menjadi pintu masuk ke playlist 'Sebelum Tidur'.",
+    "references": [
+      "https://www.youtube.com/watch?v=cAuh2MOZYOc (Doa Sebelum Tidur untuk Anak – Dunia Arsyila, 10.746 views/hari)",
+      "https://www.youtube.com/watch?v=bJkgPPAlglY (DOA SEBELUM TIDUR – Kastari Sentra, 8.462 views/hari)",
+      "HR. Muslim no. 2995"
+    ]
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-11-23T06:56:05.223Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-11-23T10:49:18.837Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-11-23T10:49:19.828Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-11-23T10:49:40.512Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-23T10:49:40.970Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-11-23T10:50:06.746Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-23T10:50:07.276Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-11-26T06:34:20.212Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 1 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-11-26T06:34:50.626Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 3 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-11-26T06:36:28.336Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 4 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-11-26T06:37:00.697Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 3 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-11-26T06:37:24.835Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 4 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-11-26T06:37:29.421Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-11-26T06:37:31.105Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-11-26T06:37:41.920Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-26T06:37:46.597Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-26T06:37:47.142Z",
+      "by": "sutradara",
+      "message": "Adegan 1 butuh aksi baru \"yawning-wide\" (Mamas duduk di kasur, merentangkan kedua tangan ke atas sambil menguap lebar dengan kepala sedikit mendongak, bahu terangkat lalu turun pelan seperti mengantuk. Tanpa menutup mulut (karena belum tahu adabnya).); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-26T06:37:47.143Z",
+      "by": "sutradara",
+      "message": "Adegan 2 butuh aksi baru \"covering-mouth-with-hand\" (Ibu duduk di tepi kasur, mengangkat telapak tangan kanan dan menempelkannya pelan di depan bagian mulut, memperagakan cara menutup mulut saat menguap, lalu mengangguk lembut ke arah Mamas.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-26T06:37:47.144Z",
+      "by": "sutradara",
+      "message": "Adegan 3 butuh aksi baru \"covering-mouth-with-hand\" (Mamas menempelkan telapak tangan kanan di depan bagian mulut seperti menahan menguap, lalu menoleh ke arah Ibu dengan kepala sedikit miring karena penasaran.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-26T06:37:47.144Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-11-26T06:43:40.061Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-26T06:43:40.877Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 4 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-11-26T06:43:46.539Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/4)"
+    },
+    {
+      "time": "2026-11-26T06:43:53.293Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/4)"
+    },
+    {
+      "time": "2026-11-26T06:43:59.220Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/4)"
+    },
+    {
+      "time": "2026-11-26T06:44:22.479Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (4/4)"
+    },
+    {
+      "time": "2026-11-26T06:44:22.480Z",
+      "by": "pengisi-suara",
+      "message": "4 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-11-26T07:13:51.705Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-11-26T07:13:52.924Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-26T07:14:49.612Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    }
+  ],
+  "statusNote": "Video siap ditonton & disetujui",
+  "script": {
+    "title": "Haaaah… Mamas Menguap! Tutup Mulut dengan Tangan, Ya",
+    "summary": "Menjelang tidur, Mamas menguap lebar dan Mochi ikut menguap. Ibu mengajarkan adab menguap: tahan sebisanya, lalu tutup mulut dengan tangan. Mamas langsung menirunya sambil mengulang \"tutup mulut… pakai tangan!\", lalu mengajak adik-adik ikut melakukannya. Dalilnya HR. Muslim no. 2995.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Haaaah… Mamas menguap lebar! Hoaaam!",
+        "visualDirection": "bedroom-night: Mamas duduk di kasur dan menguap lebar, Mochi di sampingnya ikut menguap dengan lucu, lampu tidur temaram."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Eits, Mas. Kalau menguap, tahan sebisanya, ya. Lalu tutup mulut pakai tangan.",
+        "visualDirection": "bedroom-night: Ibu duduk di tepi kasur, tersenyum lembut sambil memperagakan menutup mulut dengan tangan."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Kenapa harus ditutup bu ?",
+        "visualDirection": "bedroom-night: Mamas menutup mulut dengan tangan kanannya, lalu menoleh ke Mochi yang menutup mulutnya dengan kaki depan secara lucu."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Begitu adab yang diajarkan Rasulullah shallallahu 'alaihi wasallam. Menguap itu dari setan. Jika kita menguap, hendaklah ia menahan sebisa mungkin dan menahan mulutnya dengan tangannya, karena setan akan masuk.",
+        "visualDirection": "bedroom-night: Ibu memeluk Mamas yang menutup mulut dengan tangan, Mochi meringkuk mengantuk di dekat bantal, suasana tenang dan hangat."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "hadits",
+        "arabicText": "إِذَا تَثَاوَبَ أَحَدُكُمْ فَلْيُمْسِكْ بِيَدِهِ عَلَى فِيهِ فَإِنَّ الشَّيْطَانَ يَدْخُلُ",
+        "latin": "Idzā tatsā-aba aḥadukum falyumsik biyadihi 'alā fīhi, fa innasy-syaithāna yadkhul.",
+        "translation": "Jika salah seorang dari kalian menguap, hendaklah ia menahan mulutnya dengan tangannya, karena setan akan masuk.",
+        "source": "HR. Muslim no. 2995, dari Abu Sa'id al-Khudri radhiyallahu 'anhu"
+      },
+      {
+        "type": "hadits",
+        "translation": "Menguap itu dari setan. Jika salah seorang dari kalian menguap, hendaklah ia menahannya sebisa mungkin.",
+        "source": "HR. Muslim no. 2994 (juga HR. al-Bukhari no. 6223), dari Abu Hurairah radhiyallahu 'anhu. Dasar kalimat 'tahan sebisanya'."
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Format Shorts sudah sesuai. Naskahnya 53 kata, hanya satu konsep (adab menguap), dan tidak ada salam pembuka atau adegan pertanyaan. Itu wajar untuk Shorts.",
+      "Cocok untuk usia 1–3. Semua kalimat pendek (≤ 12 kata). Kalimat kunci \"Tutup mulut… pakai tangan!\" diulang 3 kali, jadi mudah ditiru. Ajakan di akhir juga interaktif.",
+      "Pilihan yang tepat: kata 'setan' tidak diucapkan di narasi. Untuk balita ini tidak menakut-nakuti, dan dalil lengkapnya tetap ada di bagian evidences.",
+      "Tidak ada visualisasi Nabi, sahabat, atau malaikat. Shalawat hanya diucapkan di narasi. Tidak ada scene bacaan Arab atau ayat, jadi aturan pemisahan bacaan Arab dan aturan pembicara mamas tidak berlaku di sini.",
+      "Perbaiki latin di evidence 1 supaya sesuai teks Arab تَثَاوَبَ. Ganti 'tatsā-aba' menjadi 'tatsāwaba'. Usulan lengkapnya: \"Idzā tatsāwaba aḥadukum falyumsik biyadihi 'alā fīhi, fa innasy-syaithāna yadkhul.\"",
+      "Opsional: di visualDirection scene 3, cukup tulis 'menutup mulut dengan tangannya' tanpa kata 'kanan'. Haditsnya hanya menyebut 'biyadihi' (dengan tangannya). Ulama berbeda pendapat soal tangan kanan atau kiri, jadi lebih aman tidak dirinci (aturan nomor 4).",
+      "Opsional: evidence 2 belum punya teks Arab dan latin. Itu tidak masalah karena tidak dibacakan. Kalau mau ditampilkan di deskripsi, kamu bisa tambahkan lafaz Muslim no. 2994: \"التَّثَاؤُبُ مِنَ الشَّيْطَانِ، فَإِذَا تَثَاءَبَ أَحَدُكُمْ فَلْيَكْظِمْ مَا اسْتَطَاعَ\"."
+    ],
+    "humanCheck": [
+      "Dalil 1: HR. Muslim no. 2995, dari Abu Sa'id al-Khudri. Cocokkan teks Arab \"إِذَا تَثَاوَبَ أَحَدُكُمْ فَلْيُمْسِكْ بِيَدِهِ عَلَى فِيهِ فَإِنَّ الشَّيْطَانَ يَدْخُلُ\" dan terjemahnya dengan kitab atau situs hadits tepercaya. Periksa juga nomornya menurut penomoran Fuad Abdul Baqi.",
+      "Dalil 2: HR. Muslim no. 2994, dari Abu Hurairah: \"Menguap itu dari setan… hendaklah ia menahannya sebisa mungkin.\" Pastikan nomornya benar.",
+      "Dalil 2 (rujukan tambahan): HR. al-Bukhari no. 6223. Pastikan nomor ini memuat perintah menahan menguap sebisanya ('falyaruddahu mastatha'a'). Lafaznya berbeda dari Muslim, jadi kalau ragu cukup cantumkan Muslim saja.",
+      "Perbaiki latin dalil 1 dari 'tatsā-aba' menjadi 'tatsāwaba' sebelum tayang.",
+      "Pastikan visual Mochi menutup mulut dengan kaki depan tetap lucu dan tenang, tidak berlebihan.",
+      "Cek ulang judul 'Haaaah… Mamas Menguap!'. Pastikan thumbnail sesuai isi video dan tidak terasa clickbait."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Haaaah… Mamas menguap lebar! Hoaaam!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Hoaaam!",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Hoaaam"
+        }
+      ],
+      "requestedAction": {
+        "name": "yawning-wide",
+        "character": "mamas",
+        "description": "Mamas duduk di kasur, merentangkan kedua tangan ke atas sambil menguap lebar dengan kepala sedikit mendongak, bahu terangkat lalu turun pelan seperti mengantuk. Tanpa menutup mulut (karena belum tahu adabnya)."
+      },
+      "moods": [
+        {
+          "character": "mochi",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Eits, Mas. Kalau menguap, tahan sebisanya, ya. Lalu tutup mulut pakai tangan.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "requestedAction": {
+        "name": "covering-mouth-with-hand",
+        "character": "mother",
+        "description": "Ibu duduk di tepi kasur, mengangkat telapak tangan kanan dan menempelkannya pelan di depan bagian mulut, memperagakan cara menutup mulut saat menguap, lalu mengangguk lembut ke arah Mamas."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Eits"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "tutup mulut"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Kenapa harus ditutup bu ?",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head"
+        },
+        {
+          "character": "mochi",
+          "action": "grooming-tail"
+        }
+      ],
+      "requestedAction": {
+        "name": "covering-mouth-with-hand",
+        "character": "mamas",
+        "description": "Mamas menempelkan telapak tangan kanan di depan bagian mulut seperti menahan menguap, lalu menoleh ke arah Ibu dengan kepala sedikit miring karena penasaran."
+      },
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        },
+        {
+          "character": "mochi",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Begitu adab yang diajarkan Rasulullah shallallahu 'alaihi wasallam. Menguap itu dari setan. Jika kita menguap, hendaklah ia menahan sebisa mungkin dan menahan mulutnya dengan tangannya, karena setan akan masuk.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Tutup mulutmu, ya",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Jika kita menguap"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Jika kita menguap"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Adab Menguap untuk Anak: Tutup Mulut dengan Tangan!",
+    "description": "Adab menguap untuk anak: Mamas mengantuk dan menguap lebar, lalu Ibu mengajarkan cara menahannya sebisanya dan menutup mulut dengan tangan. Dalil: HR. Muslim no. 2994 & 2995, HR. al-Bukhari no. 6223.\n#Shorts #AdabIslami #CeritaIslamiAnak",
+    "tags": [
+      "adab menguap",
+      "adab menguap untuk anak",
+      "tutup mulut saat menguap",
+      "adab islami anak",
+      "cerita islami anak",
+      "shorts islami anak",
+      "belajar adab balita",
+      "hadits menguap",
+      "Mamas dan Ibu"
+    ],
+    "thumbnailText": "Tutup Mulutnya, Ya!"
+  },
+  "audioPerScene": [
+    "audio/haaaah-mamas-menguap-tutup-mulut-dengan--c85d-adegan-1-ai-mwx6sanc.wav",
+    "audio/haaaah-mamas-menguap-tutup-mulut-dengan--c85d-adegan-2-ai-mwx6sfv0.wav",
+    "audio/haaaah-mamas-menguap-tutup-mulut-dengan--c85d-adegan-3-ai-mwx6skfn.wav",
+    "audio/haaaah-mamas-menguap-tutup-mulut-dengan--c85d-adegan-4-ai-mwx6t2do.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/haaaah-mamas-menguap-tutup-mulut-dengan--c85d-adegan-1-ai-mwx6sanc.wav": "gemini-3.1-flash-tts-preview",
+    "audio/haaaah-mamas-menguap-tutup-mulut-dengan--c85d-adegan-2-ai-mwx6sfv0.wav": "gemini-3.1-flash-tts-preview",
+    "audio/haaaah-mamas-menguap-tutup-mulut-dengan--c85d-adegan-3-ai-mwx6skfn.wav": "gemini-3.1-flash-tts-preview",
+    "audio/haaaah-mamas-menguap-tutup-mulut-dengan--c85d-adegan-4-ai-mwx6t2do.wav": "gemini-3.1-flash-tts-preview"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/haaaah-mamas-menguap-tutup-mulut-dengan--c85d-gabung.wav",
+  "render": {
+    "video": "haaaah-mamas-menguap-tutup-mulut-dengan--c85d.mp4",
+    "scenes": [
+      {
+        "start": 1.5,
+        "duration": 9.166666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.435542,
+              "end": 2.189938
+            },
+            {
+              "start": 3.253896,
+              "end": 3.623438
+            },
+            {
+              "start": 5.411917,
+              "end": 6.462354
+            },
+            {
+              "start": 8.145604,
+              "end": 8.582
+            }
+          ],
+          "seconds": 8.58
+        }
+      },
+      {
+        "start": 10.666666666666666,
+        "duration": 10.966666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.826042,
+              "end": 2.409333
+            },
+            {
+              "start": 3.654229,
+              "end": 4.270458
+            },
+            {
+              "start": 6.156583,
+              "end": 6.917792
+            },
+            {
+              "start": 7.67375,
+              "end": 8.090625
+            },
+            {
+              "start": 10.003854,
+              "end": 10.36
+            }
+          ],
+          "seconds": 10.36
+        }
+      },
+      {
+        "start": 21.633333333333333,
+        "duration": 6.666666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.406646,
+              "end": 1.854958
+            },
+            {
+              "start": 5.538542,
+              "end": 6.045
+            }
+          ],
+          "seconds": 6.05
+        }
+      },
+      {
+        "start": 28.3,
+        "duration": 24.1,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 5.612917,
+              "end": 6.67375
+            },
+            {
+              "start": 9.229521,
+              "end": 10.28225
+            },
+            {
+              "start": 11.724854,
+              "end": 12.341188
+            },
+            {
+              "start": 15.389896,
+              "end": 16.28275
+            },
+            {
+              "start": 19.092312,
+              "end": 19.972042
+            },
+            {
+              "start": 22.119167,
+              "end": 22.527
+            }
+          ],
+          "seconds": 22.53
+        }
+      }
+    ],
+    "time": "2026-11-26T07:14:49.612Z"
+  }
+}

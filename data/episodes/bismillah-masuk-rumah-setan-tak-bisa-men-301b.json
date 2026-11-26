@@ -1,8 +1,8 @@
 {
   "id": "bismillah-masuk-rumah-setan-tak-bisa-men-301b",
   "created": "2026-11-20T11:21:20.274Z",
-  "modified": "2026-11-20T11:23:57.879Z",
-  "status": "needs_video_approval",
+  "modified": "2026-11-20T13:07:22.810Z",
+  "status": "scheduled",
   "idea": {
     "title": "Bismillah Masuk Rumah, Setan Tak Bisa Menginap!",
     "series": "kisah-sebelum-tidur",
@@ -42,6 +42,46 @@
       "time": "2026-11-20T11:23:57.879Z",
       "by": "video-creator",
       "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-20T13:06:55.290Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-11-23 18:30"
+    },
+    {
+      "time": "2026-11-20T13:06:56.231Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-11-20T13:07:01.685Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-11-20T13:07:01.686Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-11-23T11:30:00.000Z"
+    },
+    {
+      "time": "2026-11-20T13:07:01.688Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-11-20T13:07:05.510Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-11-20T13:07:20.195Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-23T11:30:00.000Z: https://www.facebook.com/reel/1172634215452644"
+    },
+    {
+      "time": "2026-11-20T13:07:22.810Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-23T11:30:00.000Z: https://www.facebook.com/reel/4621773078068716"
     }
   ],
   "source": {
@@ -289,7 +329,7 @@
     null,
     null
   ],
-  "statusNote": "Video siap ditonton & disetujui",
+  "statusNote": "Terjadwal tayang 2026-11-23T11:30:00.000Z",
   "audioFile": "audio/bismillah-masuk-rumah-setan-tak-bisa-men-301b-gabung.wav",
   "render": {
     "video": "bismillah-masuk-rumah-setan-tak-bisa-men-301b.mp4",
@@ -312,5 +352,22 @@
       }
     ],
     "time": "2026-11-20T11:23:57.879Z"
+  },
+  "selectedSchedule": "2026-11-23T11:30:00.000Z",
+  "youtube": {
+    "videoId": "XOtMbGZ5nGU",
+    "url": "https://www.youtube.com/watch?v=XOtMbGZ5nGU",
+    "publishTime": "2026-11-23T11:30:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
+  },
+  "facebook": {
+    "videoId": "4621773078068716",
+    "url": "https://www.facebook.com/reel/4621773078068716",
+    "kind": "reel",
+    "publishTime": "2026-11-23T11:30:00.000Z",
+    "pageId": "1383005048238430"
   }
 }

@@ -1,0 +1,211 @@
+{
+  "id": "ibu-memanggil-mamas-pura-pura-tidak-deng-35b0",
+  "created": "2026-11-22T00:55:23.186Z",
+  "modified": "2026-11-23T10:52:06.720Z",
+  "status": "needs_script_approval",
+  "idea": {
+    "title": "Ibu Memanggil, Mamas Pura-Pura Tidak Dengar! Belajar Segera Menjawab \"Iya, Bu\"",
+    "series": "kisah-sebelum-tidur",
+    "age": "4-6",
+    "moralMessage": "Allah memerintahkan kita berkata baik dan lembut kepada orang tua (QS. Al-Isra: 23). Saat Ibu memanggil, kita segera menjawab \"Iya, Bu\" walaupun sedang asyik bermain. Pura-pura tidak dengar membuat Ibu sedih. Konsekuensinya ditampilkan dengan lembut: Mamas tertinggal kabar gembira dari Ibu, lalu meminta maaf.",
+    "format": "standard",
+    "reason": "Kabi 'Pura-Pura Tidak Mendengar' mendapat 7.057 views/hari, tetapi berdurasi 14 menit, terlalu panjang untuk usia 4–6. Kita bisa membuat versi 5–6 menit dengan konflik jelas: Mamas main bola dengan Ali di yard-evening, Ibu memanggil dari house-front. Belum ada di daftar episode. Ide 'Kenapa Ya Ibu Disebut Tiga Kali' membahas keutamaan ibu, bukan adab menjawab panggilan. Konflik keseharian seperti ini mudah dibuka dengan hook kuat di 10 detik pertama, yang memang dibutuhkan video panjang kita (retensi sekarang 14–29%).",
+    "references": [
+      "https://www.youtube.com/watch?v=bkNN7CxjLs0",
+      "QS. Al-Isra: 23",
+      "QS. Luqman: 14"
+    ]
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-11-22T00:55:23.186Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-11-23T10:49:34.592Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-11-23T10:49:35.589Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-11-23T10:50:58.814Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-23T10:50:59.358Z",
+      "by": "penulis",
+      "message": "Naskah 347 kata, kurang dari 350 kata — dikembangkan"
+    },
+    {
+      "time": "2026-11-23T10:50:59.359Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-11-23T10:51:37.778Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-23T10:51:38.221Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-11-23T10:52:06.187Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-23T10:52:06.720Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    }
+  ],
+  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "script": {
+    "title": "Ibu Memanggil, Mamas Pura-Pura Tidak Dengar! Belajar Segera Menjawab \"Iya, Bu\"",
+    "summary": "Sore itu Mamas asyik main bola dengan Ali. Ibu memanggil dua kali, tapi Mamas pura-pura tidak dengar. Akibatnya Mamas tidak sempat mengobrol dengan Nenek di telepon. Padahal Nenek ingin bercerita bahwa besok ia akan datang membawa kue pisang. Ibu tidak marah, tapi sedih. Mamas jujur dan meminta maaf. Ibu memaafkannya lalu mengajarkan QS. Al-Isra: 23: kita harus berkata baik dan mulia kepada orang tua. Salah satu caranya, segera menjawab \"Iya, Bu\", lalu datang. Contohnya saat sedang menyusun balok lalu dipanggil makan. Episode ditutup dengan latihan menjawab panggilan (Mochi ikut melompat ke pangkuan Ibu) dan doa untuk orang tua dari QS. Al-Isra: 24.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Assalamu'alaikum, adik-adik! Sore itu, Mamas sedang asyik main bola bersama Ali di halaman rumah.",
+        "visualDirection": "yard-evening: langit senja jingga, Mamas dan Ali menendang bola, Mochi duduk di rumput memperhatikan."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Mamas! Mas, sini sebentar, Nak! Ibu mau bilang sesuatu!",
+        "visualDirection": "house-front: Ibu berdiri di depan pintu sambil memegang telepon dan melambaikan tangan ke arah halaman."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ssst, Ali. Mamas pura-pura tidak dengar saja, ya. Nanggung, sebentar lagi Mamas bikin gol!",
+        "visualDirection": "yard-evening: Mamas berbisik ke Ali sambil menahan bola di kaki, badannya membelakangi rumah."
+      },
+      {
+        "type": "story",
+        "speaker": "friend",
+        "narration": "Tapi, Mas, itu Ibu memanggil, lho. Suaranya keras sekali. Kasihan Ibu menunggu di depan pintu.",
+        "visualDirection": "yard-evening: Ali menunjuk ke arah rumah dengan ragu, bola diam di antara mereka."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Ibu memanggil sekali lagi. \"Mamas, ada kabar gembira, lho!\" Tapi Mamas tetap menendang bola. Ibu menunggu sebentar. Tidak ada jawaban. Lalu Ibu masuk ke rumah dengan pelan.",
+        "visualDirection": "house-front: Ibu menunggu sebentar, lalu perlahan masuk dan menutup pintu, halaman terlihat di kejauhan."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Tiba-tiba, bola menggelinding ke arah Mochi. Mochi memeluk bola itu erat-erat, lalu berguling-guling di rumput! Mamas dan Ali tertawa. Mamas mengambil bolanya. Tapi hatinya tidak tenang. Mamas teringat suara Ibu tadi. Langit mulai gelap. Ali pamit pulang, dan Mamas masuk ke rumah.",
+        "visualDirection": "yard-evening: Mochi berguling sambil memeluk bola, Mamas terdiam sejenak memegang bola, lalu Ali melambai pulang dan Mamas berjalan ke pintu."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Mas, tadi Nenek menelepon. Nenek bilang, besok Nenek mau datang ke rumah kita! Nenek juga mau membawakan kue pisang kesukaan Mamas. Nenek ingin sekali mengobrol dengan Mamas. Tapi teleponnya sudah ditutup. Nenek mau istirahat dulu.",
+        "visualDirection": "living-room: Ibu duduk di sofa dan meletakkan telepon di meja, Mamas berdiri di dekat pintu."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas kaget. \"Yaah, Mamas mau bicara sama Nenek! Kenapa Ibu tidak bilang?\" Ibu menjawab pelan, \"Ibu sudah memanggil dua kali, Mas.\" Mamas menunduk. Mamas memang dengar. Mamas hanya pura-pura tidak dengar. Mamas bertanya pelan, \"Ibu marah, ya?\" Ibu menggeleng. \"Ibu tidak marah, Mas. Ibu cuma sedih, karena Mamas tidak menjawab.\" Mamas jadi ikut sedih.",
+        "visualDirection": "living-room: Mamas menunduk dengan bahu turun, Ibu duduk diam di sampingnya, Mochi mendekat pelan."
+      },
+      {
+        "type": "question",
+        "speaker": "narrator",
+        "narration": "Adik-adik, menurut kalian, apa yang harus Mamas lakukan sekarang? Ayo, pikirkan dulu, ya...",
+        "visualDirection": "living-room: gambar diam sejenak, Mamas memandangi Ibu, cahaya lampu hangat."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ibu, maafkan Mamas, ya. Tadi Mamas dengar, tapi pura-pura tidak dengar. Mamas cuma mau terus main. Mamas tidak mau begitu lagi. Lain kali, kalau Ibu memanggil, Mamas langsung jawab.",
+        "visualDirection": "living-room: Mamas memegang tangan Ibu, Mochi menggesekkan kepala ke kaki Mamas."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Ibu maafkan, Nak. Terima kasih sudah jujur. Mas, Allah menyuruh kita berkata baik dan lembut kepada orang tua. Itu ada di Al-Qur'an, surat Al-Isra ayat dua puluh tiga. Yuk, Mamas baca bagian akhirnya.",
+        "visualDirection": "bedroom-night: Ibu duduk di tepi kasur, Mamas sudah berselimut, lampu tidur temaram."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Wa qul lahumā qaulan karīmā.",
+        "visualDirection": "bedroom-night: Mamas duduk di kasur sambil membaca dengan tenang, Ibu mendengarkan di sampingnya."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, ucapkanlah kepada keduanya perkataan yang mulia. Menjawab \"Iya, Bu\" dengan segera, itu juga perkataan yang mulia. Walaupun sedang asyik main, jawab dulu, lalu datang ke Ibu. Misalnya, Mamas sedang menyusun balok, lalu Ibu memanggil untuk makan. Mamas jawab \"Iya, Bu\", taruh baloknya, lalu datang. Mudah, kan? Dengan begitu, Ibu tahu Mamas mendengar. Ibu jadi senang.",
+        "visualDirection": "bedroom-night: Ibu mengusap kepala Mamas dengan lembut, Mochi meringkuk di ujung kasur."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Ibu lalu mencoba memanggil. \"Mamas?\" Mamas langsung menjawab, \"Iya, Bu!\" Mochi juga ikut menjawab, \"Meooong!\" Lalu Mochi melompat ke pangkuan Ibu, seperti mau bilang, \"Mochi juga datang!\" Ibu dan Mamas tertawa bersama. Ibu berjanji, besok Mamas boleh bercerita sepuasnya kepada Nenek. Sebelum tidur, Mamas berdoa untuk Ibu dan Ayah.",
+        "visualDirection": "bedroom-night: Mochi mengeong lalu melompat ke pangkuan Ibu, Mamas dan Ibu tertawa, lalu Mamas menengadahkan tangan."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Rabbirhamhumā kamā rabbayānī shaghīrā.",
+        "visualDirection": "bedroom-night: Mamas menengadahkan kedua tangan berdoa, Ibu ikut mengaminkan dengan tenang."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Artinya, ya Allah, sayangilah keduanya, sebagaimana mereka mendidikku waktu aku kecil. Kalau Ibu memanggil, adik-adik jawab apa? \"Iya, Bu!\" Wassalamu'alaikum, selamat tidur, adik-adik.",
+        "visualDirection": "bedroom-night: Ibu menyelimuti Mamas, Mochi tidur meringkuk, lampu kamar perlahan meredup."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "وَقُل لَّهُمَا قَوْلًا كَرِيمًا",
+        "latin": "Wa qul lahumā qaulan karīmā.",
+        "translation": "Dan ucapkanlah kepada keduanya perkataan yang mulia.",
+        "source": "QS. Al-Isra' (17): 23"
+      },
+      {
+        "type": "doa",
+        "arabicText": "رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا",
+        "latin": "Rabbirhamhumā kamā rabbayānī shaghīrā.",
+        "translation": "Wahai Tuhanku, sayangilah keduanya sebagaimana mereka berdua telah mendidikku pada waktu kecil.",
+        "source": "QS. Al-Isra' (17): 24"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Syariat aman. Tidak ada visualisasi Nabi, sahabat, atau malaikat. Kedua dalil sumbernya jelas: QS. Al-Isra' 17:23 dan 17:24. Lafaz dan terjemahnya sesuai yang saya ketahui. Tidak ada klaim keutamaan amalan yang dikarang.",
+      "Bacaan Arab sudah terpisah dengan benar. Scene 12 (ayat) dan scene 15 (doa) hanya berisi latin dan dibacakan oleh `mamas`. Pengantar ada di scene 11, arti ada di scene 13 dan 16.",
+      "Panjang 422 kata, masih dalam batas. Ada momen interaktif di scene 9 dan ajakan menjawab di scene 16. Perilaku negatif (pura-pura tidak dengar) punya akibat yang wajar: tidak sempat bicara dengan Nenek. Lalu ada kejujuran, minta maaf, dan dimaafkan. Pesan moralnya jelas dan tidak menakut-nakuti.",
+      "Perbaikan kecil yang disarankan (tidak wajib): latar melompat di scene 10 ke 11. Mamas minta maaf di living-room, lalu Ibu langsung menjawab 'Ibu maafkan, Nak' di bedroom-night dengan Mamas sudah berselimut. Pilihan perbaikan: (a) ubah visual scene 11 ke living-room dan pindahkan ke kamar mulai scene 12, atau (b) tambah satu kalimat narator, misalnya 'Malamnya, sebelum tidur, Ibu duduk di samping Mamas.'",
+      "Perbaikan kecil: scene 11 menulis Mamas 'sudah berselimut', tapi scene 12 menulis Mamas 'duduk di kasur'. Samakan posisinya supaya gambar konsisten.",
+      "Perbaikan kecil di teks Arab pada evidences doa. Di mushaf, 'رَّبِّ' bertasydid karena bersambung dengan 'وَقُل' sebelumnya. Kalau ditampilkan berdiri sendiri, lebih tepat 'رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا'. Pilihan lain: tampilkan lengkap 'وَقُل رَّبِّ ارْحَمْهُمَا...'.",
+      "Opsional: kalimat Ali di scene 4, 'Suaranya keras sekali', bisa diganti 'Ibu sudah memanggil, lho.' Tujuannya supaya Ibu tidak terkesan berteriak."
+    ],
+    "humanCheck": [
+      "Dalil 1 – QS. Al-Isra' (17): 23, potongan akhir ayat. Arab: وَقُل لَّهُمَا قَوْلًا كَرِيمًا. Latin: Wa qul lahumā qaulan karīmā. Arti: 'Dan ucapkanlah kepada keduanya perkataan yang mulia.' Cocokkan dengan mushaf dan terjemah Kemenag.",
+      "Dalil 2 – QS. Al-Isra' (17): 24, doa untuk orang tua. Arab: رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا (cek tasydid di awal 'رَّبِّ'). Latin: Rabbirhamhumā kamā rabbayānī shaghīrā. Arti: 'Wahai Tuhanku, sayangilah keduanya sebagaimana mereka berdua telah mendidikku pada waktu kecil.' Cocokkan dengan mushaf.",
+      "Scene 13 menyebut 'Menjawab \"Iya, Bu\" dengan segera, itu juga perkataan yang mulia.' Ini contoh penerapan dari ayat, bukan tafsir langsung. Pastikan Anda nyaman dengan cara penyampaian ini.",
+      "Scene 11 menyebut 'Allah menyuruh kita berkata baik dan lembut kepada orang tua.' Cek bahwa ringkasan ini sesuai makna ayat 23.",
+      "Pastikan pelafalan latin di scene 12 dan 15 dibaca TTS atau pengisi suara dengan benar (panjang-pendek dan huruf 'sh' untuk ص)."
+    ]
+  }
+}
