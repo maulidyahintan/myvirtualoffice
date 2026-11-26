@@ -18,6 +18,7 @@ import { sofaHop } from './sofaHide';
 import { MochiBehindPillow } from './Pillow';
 import { MochiOverPuddle } from './Puddle';
 import { MochiIntoPuddle } from './FrogPuddle';
+import { MochiOverFence } from './FenceGap';
 import { GroomedTail, GroomingTongue } from './GroomedTail';
 import { eyesOpen, groomingHead } from './groomingTail';
 import { MochiOnSwing, SwingTail } from './Swing';
@@ -222,6 +223,9 @@ export const Mochi: React.FC<RigProps & MochiPoseProps> = (r) => {
         )}
       />
     );
+  }
+  if (r.action === 'chasing-leaf-over-fence') {
+    return <MochiOverFence elapsed={r.actionFrames ?? 0} renderMochi={(step) => <Mochi {...r} action={undefined} jalan={step} lihatX={1} />} />;
   }
   const main = r.action === 'playing';
   const g = warna.garis;

@@ -11,6 +11,9 @@ import { towelArms } from './towelMotion';
 import { SHOULDERS_LEAN_DEG, holdingShouldersArms } from './holdingShoulders';
 import { ShakenBlanket } from './ShakenBlanket';
 import { MOTHER_BLANKET_RIG, shakingBlanketArms } from './shakingBlanket';
+import { MOTHER_COVER_RIG, coverMouthArms, nodDropPx, yawnEyelid } from './coveringMouth';
+import { ANTS_HEAD_TILT_DEG, GAZE_AHEAD, GAZE_DOWN, antsGaze, crouchDropPx, plateArms } from './plateLifting';
+import { AntRow, BiscuitPlate, CrouchingAbaya, PicnicMat } from './BiscuitPlate';
 import { Face } from './Face';
 import { shade, useLook } from './looks';
 
@@ -100,6 +103,10 @@ function poseIbu(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return holdingShouldersArms(r.actionFrames ?? 0);
     case 'shaking-blanket':
       return shakingBlanketArms(r.actionFrames ?? f, MOTHER_BLANKET_RIG);
+    case 'covering-mouth-with-hand':
+      return coverMouthArms(r.actionFrames ?? f, MOTHER_COVER_RIG);
+    case 'lifting-plate-carefully':
+      return plateArms(r.actionFrames ?? f);
   }
   if (expression === 'surprised') {
     // kedua tangan terangkat ke dada
@@ -144,10 +151,20 @@ export const Mother: React.FC<RigProps> = (r) => {
   const hugging = r.action === 'hugging';
   if (hugging) miring += 7;
   // drying the child's face she kneels too, leaning her head towards the child
-  const kneeling = hugging || r.action === 'drying-face-with-towel' || r.action === 'holding-shoulders';
+  // covering her mouth she sits (the abaya spread as when kneeling), then nods softly towards Mamas
+  const coveringMouth = r.action === 'covering-mouth-with-hand';
+  const kneeling = hugging || coveringMouth || r.action === 'drying-face-with-towel' || r.action === 'holding-shoulders';
+  const coverFrames = r.actionFrames ?? f;
+  if (coveringMouth) turun += nodDropPx(coverFrames, MOTHER_COVER_RIG);
   if (r.action === 'drying-face-with-towel') miring += MOTHER_TOWEL_LEAN_DEG;
   // holding the child's shoulders she kneels too, her head leaning a little towards the child
   if (r.action === 'holding-shoulders') miring += SHOULDERS_LEAN_DEG;
+  // lifting the plate she crouches and stands up again, then looks down at the ants with her head tilted
+  const liftingPlate = r.action === 'lifting-plate-carefully';
+  const plateFrames = r.actionFrames ?? f;
+  const plateDrop = liftingPlate ? crouchDropPx(plateFrames) : 0;
+  if (liftingPlate) miring += antsGaze(plateFrames) * ANTS_HEAD_TILT_DEG;
+  const bodyDrop = kneeling ? MOTHER_KNEEL_DROP : plateDrop;
   const tanganDepan = r.action !== undefined && r.action !== 'sleeping';
   const alisNaik = bicara ? Math.max(0, noiseS(f / 11, r.seed + 7)) : 0;
 
@@ -188,8 +205,18 @@ export const Mother: React.FC<RigProps> = (r) => {
           <stop offset="1" stopColor={w.abayaGelap} />
         </linearGradient>
       </defs>
-      <g transform={kneeling ? `translate(0 ${MOTHER_KNEEL_DROP})` : undefined}>
-      {kneeling ? <KneelingAbaya w={w} id={id} /> : (
+      <g transform={bodyDrop ? `translate(0 ${bodyDrop})` : undefined}>
+      {liftingPlate ? (
+        <>
+          <CrouchingAbaya elapsed={plateFrames} fill={`url(#abaya-${id})`} stroke={w.abayaBayang} accent={w.abayaAksen} shoe={w.sepatu} />
+          <g transform={`translate(0 ${-plateDrop})`}>
+            <PicnicMat />
+            <AntRow elapsed={plateFrames} />
+          </g>
+        </>
+      ) : null}
+      {kneeling ? <KneelingAbaya w={w} id={id} /> : null}
+      {kneeling || liftingPlate ? null : (
       <>
       {/* abaya navy, ujung bawah bergoyang pelan */}
       <path
@@ -237,17 +264,23 @@ export const Mother: React.FC<RigProps> = (r) => {
             expression={expression}
             gaya="mother"
             kulit={w.kulit}
-            tutup={r.tutup}
+            tutup={coveringMouth ? Math.max(r.tutup, yawnEyelid(coverFrames)) : r.tutup}
             mulut={r.mulut}
             bicara={bicara}
             lihatX={r.lihatX}
-            lihatY={r.action === 'reading-quran' ? 1 : 0.6}
+            lihatY={liftingPlate ? GAZE_AHEAD + (GAZE_DOWN - GAZE_AHEAD) * antsGaze(plateFrames) : readingGaze(r)}
             alisNaik={alisNaik}
           />
         </g>
       </g>
 
       {r.action === 'shaking-blanket' ? <ShakenBlanket elapsed={r.actionFrames ?? f} rig={MOTHER_BLANKET_RIG} /> : null}
+      {/* the plate sits on stage (undo the crouch), under her hands gripping its rim */}
+      {liftingPlate ? (
+        <g transform={`translate(0 ${-plateDrop})`}>
+          <BiscuitPlate elapsed={plateFrames} />
+        </g>
+      ) : null}
       {/* hugging: both arms are drawn around the child (HugArms) */}
       {tanganDepan && !hugging ? tangan(false) : null}
       {tanganDepan && !hugging ? tangan(true) : null}
@@ -269,6 +302,11 @@ function heldInHand(r: RigProps, rightHand: boolean): React.ReactNode {
   }
   if (r.action === 'drying-face-with-towel') return rightHand ? <Towel /> : undefined;
   return rightHand ? heldItemArt({ ...r, action: r.action === 'playing' ? 'holding' : r.action }) : undefined;
+}
+
+/** Where her eyes look vertically when not lifting the plate: down into the Qur'an while reading, else ahead. */
+function readingGaze(r: RigProps): number {
+  return r.action === 'reading-quran' ? GAZE_DOWN : GAZE_AHEAD;
 }
 
 /** Mother kneels to hug a child at its height: drawn this much lower (rig px), the abaya spread on the floor. */

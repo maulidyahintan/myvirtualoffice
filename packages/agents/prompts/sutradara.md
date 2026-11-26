@@ -109,7 +109,11 @@ oleh template animasi Remotion milik channel.
     `falling-into-puddle` (seekor katak kecil melompat ke depan Mochi; Mochi terlonjak mundur dengan lucu lalu
     mendarat pelan di genangan dangkal dengan cipratan kecil, lalu mengibaskan badannya sementara kataknya melompat
     pergi; katak dan genangannya ikut tergambar, cocok di yard / garden / house-front sesudah hujan; sekali jalan,
-    pakai `at` supaya kataknya muncul pas dengan kalimatnya)
+    pakai `at` supaya kataknya muncul pas dengan kalimatnya),
+    `chasing-leaf-over-fence` (daun kering tertiup angin melayang melewati pagar kayu rendah; Mochi berlari
+    mengejarnya, melompat ringan lewat celah pagar yang terbuka, lalu terus berlari mengejar daun sampai menjauh dan
+    hilang dari layar; pagar dan daunnya ikut tergambar, cocok di yard / garden / yard-evening; sekali jalan, pakai
+    `at` supaya lompatannya pas, dan jadikan adegan terakhir Mochi di tempat itu)
 - Mamas/Mother/friend: `shouting` (berteriak: satu tangan di mulut, kepalan teracung; misal mengusir petir).
   Semua tokoh termasuk Mochi: `startled` (kaget: melompat lalu gemetar; cocok tepat saat petir menyambar).
 - Mamas saja: `scratching-head` (bingung: kepala miring sambil satu tangan menggaruk peci, tanda tanya kecil
@@ -165,6 +169,10 @@ oleh template animasi Remotion milik channel.
   di dada, lalu menghentakkan satu kaki pelan dua kali tanda kesal, tanpa berteriak; gawangnya ikut tergambar; pakai
   `at` supaya hentakannya pas, expression "sad"). Cocok di playground, yard, atau school-yard saat Mamas kesal
   karena kalah main bola atau tidak diajak bermain, sebelum belajar bersabar.
+- Mamas saja: `lifting-water-dipper` (berdiri cemberut dengan bahu tegang, lalu pelan-pelan mengangkat gayung berisi
+  air dengan kedua tangan dan mengarahkannya ke barisan semut di tanah, seolah siap menyiram; air belum tumpah, gayung
+  dan semutnya ikut tergambar; pakai `at` supaya angkatannya pas, expression "sad"). Cocok di garden atau yard saat
+  Mamas kesal pada semut, sebelum diingatkan untuk menyayangi makhluk kecil ciptaan Allah.
 - Mamas saja: `shaking-hands` (mengulurkan tangan dan bersalaman dengan Ali; Ali ikut menyambut tangannya, keduanya
   sedikit condong ke depan dengan ceria dan tangan digoyang pelan dua kali; tampilkan `friend` di adegan tanpa aksi
   sendiri; pakai `at` supaya salamannya pas). Cocok di school-gate, school-yard, playground, atau mosque saat bertemu
@@ -180,6 +188,14 @@ oleh template animasi Remotion milik channel.
   berlawanan dan menariknya kuat-kuat ke arah sendiri sambil condong ke belakang dan cemberut; dudukan ayunan miring
   diam di tengah; ayunan dan Ali IKUT TERGAMBAR, jadi jangan tambahkan "friend" di adegan itu). Cocok di playground,
   yard, atau garden untuk cerita bertengkar berebut mainan sebelum belajar bergantian dan berbagi.
+- Mother/Mamas: `covering-mouth-with-hand` (mengangkat telapak tangan kanan pelan-pelan dan menempelkannya di depan
+  mulut seperti sedang menguap, mata setengah terpejam, lalu menurunkannya dan mengangguk lembut; Ibu melakukannya
+  sambil duduk). Cocok di bedroom-night atau living-room saat Ibu mengajari adab menguap (menutup mulut dengan
+  tangan) dan Mamas menirukannya.
+- Mother saja: `lifting-plate-carefully` (Ibu berjongkok di balik tikar kecil, mengangkat piring biskuit dari tikar
+  dengan kedua tangan pelan-pelan dan hati-hati, lalu berdiri sambil memegang piringnya dan menunduk melihat barisan
+  semut yang tetap berbaris aman di tikar; tikar, piring, dan semutnya ikut tergambar). Cocok di garden atau yard
+  untuk cerita piknik saat Ibu mengajari menyayangi makhluk kecil dan tidak mengganggu semut.
 - **Aksi belum ada?** Kalau narasi menceritakan gerakan yang tidak ada di daftar aksi (misal Mamas merobek
   kertas, melempar bola ke atas, mengayuh sepeda), JANGAN diam-diam memakai aksi yang tidak cocok. Isi
   `requestedAction` di adegan itu: `name` = id kebab-case bahasa Inggris (misal "tearing-paper"), `character`,

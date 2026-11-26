@@ -58,6 +58,7 @@ import {
   MAX_SCENE_NARRATION_CHARS,
   evidenceText,
   explainAgentError,
+  isLiveOnFacebook,
 } from '@kantor/shared';
 import {
   regenerateMetadata,
@@ -75,6 +76,7 @@ import {
   reviseOneScene,
   editSceneText,
   editScriptScene,
+  repostToFacebookNow,
   deleteScriptScene,
   setSceneAiVoiceAllowed,
   deleteArchivedEpisode,
@@ -1709,10 +1711,26 @@ export default async function HalamanEpisode({
 /** Status di Page Facebook: link postingannya, atau tombol kirim kalau Page terhubung dan video sudah dijadwalkan. */
 function KeFacebook({ ep }: { ep: Episode }) {
   if (ep.facebook) {
+    const reposting = isBusy(`facebook-ulang-${ep.id}`);
     return (
-      <a href={ep.facebook.url} target="_blank" rel="noreferrer">
-        Buka di Facebook ({ep.facebook.kind === 'reel' ? 'Reels' : 'video'}) ↗
-      </a>
+      <div className="stack" style={{ gap: 6 }}>
+        <a href={ep.facebook.url} target="_blank" rel="noreferrer">
+          Buka di Facebook ({ep.facebook.kind === 'reel' ? 'Reels' : 'video'}) ↗
+        </a>
+        {ep.facebookReposts?.map((repost, i) => (
+          <a key={repost.videoId} className="kecil" href={repost.url} target="_blank" rel="noreferrer">
+            🔁 Unggahan ulang {i + 1} ({new Date(repost.at).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' })}) ↗
+          </a>
+        ))}
+        {isLiveOnFacebook(ep) && facebookConnection() ? (
+          <form action={repostToFacebookNow}>
+            <Id id={ep.id} />
+            <SubmitButton className="sekunder" disabled={reposting} teksProses="Memulai…">
+              {reposting ? '⏳ Mengunggah ulang ke Facebook…' : '🔁 Upload ulang di Facebook sekarang'}
+            </SubmitButton>
+          </form>
+        ) : null}
+      </div>
     );
   }
   if (!facebookConnection()) return null;
