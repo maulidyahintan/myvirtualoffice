@@ -11,6 +11,7 @@ import { towelArms } from './towelMotion';
 import { SHOULDERS_LEAN_DEG, holdingShouldersArms } from './holdingShoulders';
 import { ShakenBlanket } from './ShakenBlanket';
 import { MOTHER_BLANKET_RIG, shakingBlanketArms } from './shakingBlanket';
+import { MOTHER_COVER_RIG, coverMouthArms, nodDropPx, yawnEyelid } from './coveringMouth';
 import { Face } from './Face';
 import { shade, useLook } from './looks';
 
@@ -100,6 +101,8 @@ function poseIbu(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return holdingShouldersArms(r.actionFrames ?? 0);
     case 'shaking-blanket':
       return shakingBlanketArms(r.actionFrames ?? f, MOTHER_BLANKET_RIG);
+    case 'covering-mouth-with-hand':
+      return coverMouthArms(r.actionFrames ?? f, MOTHER_COVER_RIG);
   }
   if (expression === 'surprised') {
     // kedua tangan terangkat ke dada
@@ -144,7 +147,11 @@ export const Mother: React.FC<RigProps> = (r) => {
   const hugging = r.action === 'hugging';
   if (hugging) miring += 7;
   // drying the child's face she kneels too, leaning her head towards the child
-  const kneeling = hugging || r.action === 'drying-face-with-towel' || r.action === 'holding-shoulders';
+  // covering her mouth she sits (the abaya spread as when kneeling), then nods softly towards Mamas
+  const coveringMouth = r.action === 'covering-mouth-with-hand';
+  const kneeling = hugging || coveringMouth || r.action === 'drying-face-with-towel' || r.action === 'holding-shoulders';
+  const coverFrames = r.actionFrames ?? f;
+  if (coveringMouth) turun += nodDropPx(coverFrames, MOTHER_COVER_RIG);
   if (r.action === 'drying-face-with-towel') miring += MOTHER_TOWEL_LEAN_DEG;
   // holding the child's shoulders she kneels too, her head leaning a little towards the child
   if (r.action === 'holding-shoulders') miring += SHOULDERS_LEAN_DEG;
@@ -237,7 +244,7 @@ export const Mother: React.FC<RigProps> = (r) => {
             expression={expression}
             gaya="mother"
             kulit={w.kulit}
-            tutup={r.tutup}
+            tutup={coveringMouth ? Math.max(r.tutup, yawnEyelid(coverFrames)) : r.tutup}
             mulut={r.mulut}
             bicara={bicara}
             lihatX={r.lihatX}

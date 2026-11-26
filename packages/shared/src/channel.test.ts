@@ -69,6 +69,12 @@ describe('canPerform', () => {
     for (const character of ['mamas', 'friend', 'mochi'] as const) expect(canPerform(character, 'holding-shoulders')).toBe(false);
   });
 
+  it('lets only Mother and Mamas cover the mouth with a hand while yawning', () => {
+    expect(canPerform('mother', 'covering-mouth-with-hand')).toBe(true);
+    expect(canPerform('mamas', 'covering-mouth-with-hand')).toBe(true);
+    for (const character of ['friend', 'mochi'] as const) expect(canPerform(character, 'covering-mouth-with-hand')).toBe(false);
+  });
+
   it('lets only Mamas and Mother shake out a blanket', () => {
     expect(canPerform('mamas', 'shaking-blanket')).toBe(true);
     expect(canPerform('mother', 'shaking-blanket')).toBe(true);

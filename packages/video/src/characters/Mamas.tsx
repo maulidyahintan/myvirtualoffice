@@ -25,6 +25,7 @@ import { curiousHead, leanAngle, leanTransform, pointingArms as beePointingArms 
 /** Without a known start the child is already leaning in and the bee already circles the flower. */
 const BEE_CIRCLING = Number.POSITIVE_INFINITY;
 import { Face } from './Face';
+import { CHILD_COVER_RIG, coverMouthArms, nodDropPx, yawnEyelid } from './coveringMouth';
 import { SleepingInBed } from './SleepingInBed';
 import { childSleepArms } from './sleepMotion';
 import { wudhuMotion } from './wudhu';
@@ -342,6 +343,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return shakingBlanketArms(r.actionFrames ?? f, CHILD_BLANKET_RIG);
     case 'stomping-arms-crossed':
       return foldedArms(r.actionFrames ?? f, f);
+    case 'covering-mouth-with-hand':
+      return coverMouthArms(r.actionFrames ?? f, CHILD_COVER_RIG);
     case 'hugging-knees':
     case 'hiding-under-blanket': {
       // both forearms wrapped around the knees in front of the chest
@@ -520,6 +523,11 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   const asleepFrames = r.actionFrames ?? ASLEEP;
   let eyesShut = licked || sleeping ? 1 : r.tutup;
   if (fallingAsleep) eyesShut = Math.max(r.tutup, drowsyEyelid(asleepFrames));
+  // covering the mouth as in a yawn: the eyes half close behind the hand, then the head nods softly
+  if (r.action === 'covering-mouth-with-hand') {
+    eyesShut = Math.max(r.tutup, yawnEyelid(r.actionFrames ?? f));
+    turun += nodDropPx(r.actionFrames ?? f, CHILD_COVER_RIG);
+  }
   let faceExpression = licked ? 'happy' : expression;
   if (fallingAsleep) faceExpression = FALLING_ASLEEP_FACE;
   const alisNaik = bicara ? Math.max(0, noiseS(f / 10, r.seed + 7)) : 0;
