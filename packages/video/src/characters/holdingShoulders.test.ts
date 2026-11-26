@@ -7,8 +7,10 @@ import {
   RUB_RIG,
   SHOULDERS_REACH_FRAMES,
   SHOULDERS_REST_POSE,
+  SHOULDERS_CHILD_OFFSET_RIG,
+  LAP_POSE,
   childShoulders,
-  handTargets,
+  handTarget,
   holdingShouldersArms,
   shoulderRub,
   shouldersReach,
@@ -29,29 +31,31 @@ const distance = (a: Point, b: Point): number => Math.hypot(a.x - b.x, a.y - b.y
 const step = (a: ArmPose, b: ArmPose): number => Math.max(Math.abs(a.bahu - b.bahu), Math.abs(a.siku - b.siku));
 
 describe('holdingShoulders', () => {
-  it('places the child at Mother right, its shoulders at her shoulder height and within reach of both arms', () => {
-    const { near, far } = childShoulders();
-    expect(near.x).toBeGreaterThan(MOTHER_RIGHT_SHOULDER.x);
-    expect(far.x).toBeGreaterThan(near.x);
-    expect(Math.abs(near.y - MOTHER_LEFT_SHOULDER.y)).toBeLessThan(10);
-    expect(distance(MOTHER_LEFT_SHOULDER, near)).toBeLessThan(ARM_LENGTH);
-    expect(distance(MOTHER_RIGHT_SHOULDER, far)).toBeLessThan(ARM_LENGTH);
+  it('places the child beside Mother, clear of her kneeling body, its near shoulder within reach of her right arm', () => {
+    const { near } = childShoulders();
+    // Mother's kneeling body reaches about 80 rig units right of her centre; the child's body is narrower
+    expect(SHOULDERS_CHILD_OFFSET_RIG).toBeGreaterThanOrEqual(140);
+    expect(near.x).toBeGreaterThan(MOTHER_RIGHT_SHOULDER.x + 40);
+    expect(Math.abs(near.y - MOTHER_RIGHT_SHOULDER.y)).toBeLessThan(12);
+    expect(distance(MOTHER_RIGHT_SHOULDER, near)).toBeLessThan(ARM_LENGTH);
   });
 
-  it('starts with both arms resting and brings them up smoothly', () => {
+  it('starts with both arms resting and brings the right one up smoothly', () => {
     expect(holdingShouldersArms(0)).toEqual({ kiri: SHOULDERS_REST_POSE, kanan: SHOULDERS_REST_POSE });
     expect(shouldersReach(SHOULDERS_REACH_FRAMES / 2)).toBeCloseTo(0.5);
     expect(shouldersReach(SHOULDERS_REACH_FRAMES * 3)).toBe(1);
   });
 
-  it('rests the left hand on the near shoulder and the right hand on the far shoulder once reached', () => {
+  it("rests the right hand on the child's near shoulder and the left one in her lap, below her chest", () => {
+    const lap = armEnd(MOTHER_LEFT_SHOULDER, LAP_POSE, MOTHER_UPPER_ARM, MOTHER_FOREARM);
+    expect(lap.y).toBeGreaterThan(MOTHER_LEFT_SHOULDER.y + 60);
+    expect(lap.x).toBeGreaterThan(MOTHER_LEFT_SHOULDER.x);
     for (let f = SHOULDERS_REACH_FRAMES; f < 300; f += 7) {
-      const { left, right } = hands(f);
-      const targets = handTargets(f);
-      expect(left.x).toBeCloseTo(targets.near.x, 3);
-      expect(left.y).toBeCloseTo(targets.near.y, 3);
-      expect(right.x).toBeCloseTo(targets.far.x, 3);
-      expect(right.y).toBeCloseTo(targets.far.y, 3);
+      const { right } = hands(f);
+      const target = handTarget(f);
+      expect(right.x).toBeCloseTo(target.x, 3);
+      expect(right.y).toBeCloseTo(target.y, 3);
+      expect(holdingShouldersArms(f).kiri).toEqual(LAP_POSE);
     }
   });
 

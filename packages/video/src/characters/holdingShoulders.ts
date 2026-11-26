@@ -1,14 +1,20 @@
-// Mother holding the child's shoulders (action 'holding-shoulders'): she kneels at the child's height with the
-// child close at her right, slowly brings both hands up and rests them on the child's shoulders (the right
-// hand on the far shoulder, the left one across her chest on the near shoulder), then keeps them there with a
-// slow, soft rub while she talks quietly. Pure functions of the frames since the action started, in Mother's
-// kneeling rig (inside her kneel drop), unit-tested.
+// Mother holding the child's shoulder (action 'holding-shoulders'): she kneels at the child's height with the
+// child standing beside her at her right, clear of her body, slowly brings her right hand up and rests it on the
+// child's near shoulder with a slow, soft rub while she talks quietly; her other hand stays in her lap (reaching
+// across her chest for the far shoulder looked odd from the front, and the child stood half hidden behind her).
+// Pure functions of the frames since the action started, in Mother's kneeling rig (inside her kneel drop),
+// unit-tested.
 import type { Point } from './interactions';
 import { mixPose, type ArmPose } from './motion';
 import { MOTHER_FOREARM, MOTHER_UPPER_ARM, reachPose } from './towelMotion';
 
-/** The child stands this far to the right of Mother's centre, in Mother's rig units (240×400 rig). */
-export const SHOULDERS_CHILD_OFFSET_RIG = 90;
+/**
+ * The child stands this far to the right of Mother's centre, in Mother's rig units (240×400 rig): clear of her
+ * kneeling body, yet within reach of her right arm.
+ */
+export const SHOULDERS_CHILD_OFFSET_RIG = 150;
+/** The hand rests on top of the near shoulder, a little towards the neck (Mother's rig units). */
+const HAND_ON_SHOULDER: Point = { x: 10, y: -6 };
 /** Mother's head leans this far (degrees) towards the child she holds. */
 export const SHOULDERS_LEAN_DEG = 5;
 
@@ -33,6 +39,8 @@ export const RUB_RIG = 3;
 
 /** Both arms resting on her knees before she reaches out. */
 export const SHOULDERS_REST_POSE: ArmPose = { bahu: 10, siku: -30 };
+/** The hand that stays behind rests in her lap: the elbow bent and the forearm turned in over her knees. */
+export const LAP_POSE: ArmPose = { bahu: -4, siku: -72 };
 
 const clamp01 = (t: number): number => Math.min(1, Math.max(0, t));
 /** Smooth start and stop, so nothing jerks. */
@@ -62,20 +70,18 @@ export function shoulderRub(elapsed: number): number {
   return Math.sin((holding / RUB_PERIOD_FRAMES) * 2 * Math.PI) * RUB_RIG;
 }
 
-/** Where both hands rest now: on the child's shoulders, rubbing softly together. */
-export function handTargets(elapsed: number): { near: Point; far: Point } {
-  const { near, far } = childShoulders();
-  const rub = shoulderRub(elapsed);
-  return { near: { x: near.x + rub, y: near.y }, far: { x: far.x + rub, y: far.y } };
+/** Where the right hand rests now: on top of the child's near shoulder, rubbing softly. */
+export function handTarget(elapsed: number): Point {
+  const { near } = childShoulders();
+  return { x: near.x + HAND_ON_SHOULDER.x + shoulderRub(elapsed), y: near.y + HAND_ON_SHOULDER.y };
 }
 
-/** Both arms: the left one across her chest to the near shoulder, the right (mirrored) one to the far shoulder. */
+/** The right arm (towards the child) reaches for the near shoulder; the left hand stays resting in her lap. */
 export function holdingShouldersArms(elapsed: number): { kiri: ArmPose; kanan: ArmPose } {
-  const { near, far } = handTargets(elapsed);
-  const leftOnShoulder = reachPose(MOTHER_LEFT_SHOULDER, near, MOTHER_UPPER_ARM, MOTHER_FOREARM);
+  const target = handTarget(elapsed);
   // the right arm is drawn mirrored: mirror the target around the shoulder to use the unmirrored convention
-  const mirroredFar = { x: 2 * MOTHER_RIGHT_SHOULDER.x - far.x, y: far.y };
-  const rightOnShoulder = reachPose(MOTHER_RIGHT_SHOULDER, mirroredFar, MOTHER_UPPER_ARM, MOTHER_FOREARM);
+  const mirrored = { x: 2 * MOTHER_RIGHT_SHOULDER.x - target.x, y: target.y };
+  const rightOnShoulder = reachPose(MOTHER_RIGHT_SHOULDER, mirrored, MOTHER_UPPER_ARM, MOTHER_FOREARM);
   const reach = shouldersReach(elapsed);
-  return { kiri: mixPose(SHOULDERS_REST_POSE, leftOnShoulder, reach), kanan: mixPose(SHOULDERS_REST_POSE, rightOnShoulder, reach) };
+  return { kiri: mixPose(SHOULDERS_REST_POSE, LAP_POSE, reach), kanan: mixPose(SHOULDERS_REST_POSE, rightOnShoulder, reach) };
 }
