@@ -56,6 +56,8 @@ import {
   episodeVoiceModel,
   lastAiVoiceProblem,
   MAX_SCENE_NARRATION_CHARS,
+  evidenceText,
+  evidencesText,
 } from '@kantor/shared';
 import {
   regenerateMetadata,
@@ -94,6 +96,7 @@ import { ShortsScenePicker, type PickableScene } from '@/components/ShortsSceneP
 import { Badge } from '@/components/Badge';
 import { AskAgentButton } from '@/components/AskAgentButton';
 import { SubmitButton } from '@/components/SubmitButton';
+import { CopyButton } from '@/components/CopyButton';
 
 /** Which model spoke an AI voice, when it is known: " · model utama" or " · model cadangan". */
 function aiVoiceModelNote(model: string | undefined): string {
@@ -1585,11 +1588,20 @@ export default async function HalamanEpisode({
 
           {ep.script?.evidences.length ? (
             <div className="panel">
-              <h2>Dalil yang dipakai (wajib dicek)</h2>
+              <div className="row" style={{ justifyContent: 'space-between', gap: 8 }}>
+                <h2 style={{ margin: 0 }}>Dalil yang dipakai (wajib dicek)</h2>
+                <CopyButton text={evidencesText(ep.script.evidences)} label="Salin semua dalil" />
+              </div>
               {ep.script.evidences.map((d, i) => (
                 <div key={i} className="dalil">
-                  <div className="kecil">
-                    <b>{d.type}</b> · {d.source}
+                  <div className="row kecil" style={{ justifyContent: 'space-between', gap: 8 }}>
+                    <span>
+                      <b>{d.type}</b> · {d.source}
+                    </span>
+                    <span className="row" style={{ gap: 6 }}>
+                      {d.arabicText ? <CopyButton text={d.arabicText} label="Salin Arab" /> : null}
+                      <CopyButton text={evidenceText(d)} label="Salin" />
+                    </span>
                   </div>
                   {d.arabicText ? <div className="arab">{d.arabicText}</div> : null}
                   {d.latin ? (

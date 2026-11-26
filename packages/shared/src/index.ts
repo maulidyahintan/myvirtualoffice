@@ -19,5 +19,6 @@ export * from './actionRequests.ts';
 export * from './products.ts';
 export * from './speechAlignment.ts';
 export * from './scriptEdit.ts';
+export * from './evidenceText.ts';
 export * from './shortsSelection.ts';
 export * from './notifications.ts';
