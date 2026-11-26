@@ -14,8 +14,9 @@
       "scene": 4
     }
   ],
-  "status": "building",
+  "status": "approved",
   "created": "2026-11-22T00:42:51.616Z",
-  "updated": "2026-11-26T10:27:38.608Z",
-  "note": "Pembuat aksi sedang menulis gerakannya…"
+  "updated": "2026-11-26T10:31:39.041Z",
+  "note": "Sudah digabung ke proyek dan siap dipakai Sutradara.",
+  "sample": "aksi-chasing-leaf.mp4"
 }

@@ -15,8 +15,10 @@
       "scene": 3
     }
   ],
-  "status": "building",
+  "status": "ready",
   "created": "2026-11-26T06:37:47.141Z",
-  "updated": "2026-11-26T10:27:29.722Z",
-  "note": "Pembuat aksi sedang menulis gerakannya…"
+  "updated": "2026-11-26T10:31:58.974Z",
+  "note": "Menyesuaikan aksi dengan versi proyek terbaru (ada bentrokan dengan aksi atau fitur lain)…",
+  "branch": "action/covering-mouth-with-hand",
+  "sample": "aksi-covering-mouth-with-hand.mp4"
 }

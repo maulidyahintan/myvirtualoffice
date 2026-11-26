@@ -1,0 +1,16 @@
+{
+  "name": "waving-goodbye",
+  "description": "Mamas berdiri menghadap Ali, mengangkat satu tangan tinggi lalu melambai ke kiri-kanan pelan beberapa kali dengan ceria sambil sedikit berjinjit, tanda pamit pulang.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "besok-main-lagi-insya-allah-mamas-belaja-59c2",
+      "scene": 2
+    }
+  ],
+  "status": "requested",
+  "created": "2026-11-26T10:31:27.191Z",
+  "updated": "2026-11-26T10:31:27.191Z"
+}

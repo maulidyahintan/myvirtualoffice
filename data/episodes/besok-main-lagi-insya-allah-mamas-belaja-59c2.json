@@ -1,8 +1,8 @@
 {
   "id": "besok-main-lagi-insya-allah-mamas-belaja-59c2",
   "created": "2026-11-21T00:33:27.914Z",
-  "modified": "2026-11-24T13:25:34.140Z",
-  "status": "error",
+  "modified": "2026-11-26T10:31:27.193Z",
+  "status": "needs_audio",
   "idea": {
     "title": "Besok Main Lagi, Insya Allah! Mamas Belajar Kalimat Baik",
     "series": "doa-harian",
@@ -67,9 +67,34 @@
       "time": "2026-11-24T13:25:34.140Z",
       "by": "sutradara",
       "message": "Agen channel-manager tidak mengembalikan JSON: You've hit your weekly limit · resets Nov 26 at 11am (Asia/Jakarta)"
+    },
+    {
+      "time": "2026-11-26T10:31:11.347Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-11-26T10:31:17.944Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-26T10:31:26.645Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-26T10:31:27.192Z",
+      "by": "sutradara",
+      "message": "Adegan 2 butuh aksi baru \"waving-goodbye\" (Mamas berdiri menghadap Ali, mengangkat satu tangan tinggi lalu melambai ke kiri-kanan pelan beberapa kali dengan ceria sambil sedikit berjinjit, tanda pamit pulang.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-26T10:31:27.193Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
     }
   ],
-  "statusNote": "Agen channel-manager tidak mengembalikan JSON: You've hit your weekly limit · resets Nov 26 at 11am (Asia/Jakarta)",
+  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
   "script": {
     "title": "Besok Main Lagi, Insya Allah! Mamas Belajar Kalimat Baik",
     "summary": "Sore hari Mamas pamit pulang setelah bermain dengan Ali. Ali bertanya, \"Besok main lagi?\" Mamas menjawab, \"Besok main lagi, Insya Allah!\" Ibu memuji Mamas dan menjelaskan dengan singkat bahwa Insya Allah artinya \"jika Allah menghendaki\". Kalimat ini diajarkan Allah di Surat Al-Kahfi ayat 23–24. Kalimat \"Besok main lagi, Insya Allah!\" diulang tiga kali. Video ditutup dengan ajakan menepati janji. Panjang naskah 53 kata, kurang dari 60 detik.",
@@ -129,5 +154,135 @@
       "Mohon putuskan apakah 'Insya Allah' di tengah dialog memang tidak perlu dipisah ke adegan sendiri sesuai aturan pemisahan bacaan Arab channel. Saya menganggapnya ungkapan sehari-hari, tapi keputusan akhir ada di tangan Anda.",
       "Visual Mochi 'mengangkat satu kaki depan seperti melambai'. Mohon pastikan hasil gambarnya tetap tenang dan tidak berlebihan."
     ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "friend",
+      "narration": "Mamas, sudah sore. Besok kita main bola lagi, ya?",
+      "background": "yard-evening",
+      "characters": [
+        "friend",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Besok main lagi?",
+      "actions": [
+        {
+          "character": "friend",
+          "action": "holding",
+          "heldItem": "ball"
+        },
+        {
+          "character": "mochi",
+          "action": "grooming-tail"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mochi",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Besok main lagi, Insya Allah! Dadah, Ali!",
+      "background": "yard-evening",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "shaking-hands",
+          "at": "Dadah, Ali"
+        },
+        {
+          "character": "mochi",
+          "action": "circling"
+        }
+      ],
+      "requestedAction": {
+        "name": "waving-goodbye",
+        "character": "mamas",
+        "description": "Mamas berdiri menghadap Ali, mengangkat satu tangan tinggi lalu melambai ke kiri-kanan pelan beberapa kali dengan ceria sambil sedikit berjinjit, tanda pamit pulang."
+      }
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Pintar, Mas! Itu kalimat baik. Insya Allah artinya jika Allah menghendaki. Allah mengajarkannya di Surat Al-Kahfi. Yuk, bilang bersama. Besok main lagi, Insya Allah!",
+      "background": "yard-evening",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Yuk, bilang bersama"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Ayo, adik-adik juga bilang. Besok main lagi, Insya Allah! Lalu tepati janjinya, ya!",
+      "background": "yard",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Tepati janjimu!",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "kicking-ball",
+          "at": "Lalu tepati"
+        },
+        {
+          "character": "mochi",
+          "action": "playing",
+          "heldItem": "ball"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Besok Main Lagi, Insya Allah! | Mamas Belajar Kalimat Baik",
+    "description": "Mamas belajar mengucapkan Insya Allah saat berjanji main lagi dengan Ali, lalu menepati janjinya. Kalimat baik ini Allah ajarkan dalam QS. Al-Kahf (18): 23–24.\n#Shorts #InsyaAllah #CeritaIslamiAnak",
+    "tags": [
+      "insya allah untuk anak",
+      "belajar insya allah",
+      "kalimat baik anak muslim",
+      "cerita islami anak",
+      "shorts islami anak",
+      "adab berjanji anak",
+      "surat al kahfi ayat 23 24",
+      "kartun islami balita",
+      "menepati janji anak"
+    ],
+    "thumbnailText": "Insya Allah!"
   }
 }
