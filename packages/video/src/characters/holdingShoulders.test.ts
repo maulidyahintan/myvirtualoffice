@@ -36,8 +36,15 @@ describe('holdingShoulders', () => {
     // Mother's kneeling body reaches about 80 rig units right of her centre; the child's body is narrower
     expect(SHOULDERS_CHILD_OFFSET_RIG).toBeGreaterThanOrEqual(140);
     expect(near.x).toBeGreaterThan(MOTHER_RIGHT_SHOULDER.x + 40);
-    expect(Math.abs(near.y - MOTHER_RIGHT_SHOULDER.y)).toBeLessThan(12);
+    expect(Math.abs(near.y - MOTHER_RIGHT_SHOULDER.y)).toBeLessThan(20);
     expect(distance(MOTHER_RIGHT_SHOULDER, near)).toBeLessThan(ARM_LENGTH);
+  });
+
+  it("holds the child below its head, not on its cheek", () => {
+    // the child's head, seen from the front, comes down to about rig y 214 at the near shoulder (child rig)
+    const { near } = childShoulders();
+    const chinInMotherRig = 400 - (400 - 214) * (0.82 / 1.22) - 80;
+    expect(near.y).toBeGreaterThan(chinInMotherRig);
   });
 
   it('starts with both arms resting and brings the right one up smoothly', () => {

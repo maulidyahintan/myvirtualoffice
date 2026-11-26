@@ -13,8 +13,8 @@ import { MOTHER_FOREARM, MOTHER_UPPER_ARM, reachPose } from './towelMotion';
  * kneeling body, yet within reach of her right arm.
  */
 export const SHOULDERS_CHILD_OFFSET_RIG = 150;
-/** The hand rests on top of the near shoulder, a little towards the neck (Mother's rig units). */
-const HAND_ON_SHOULDER: Point = { x: 10, y: -6 };
+/** The hand rests just on the outer shoulder (Mother's rig units). */
+const HAND_ON_SHOULDER: Point = { x: 4, y: 0 };
 /** Mother's head leans this far (degrees) towards the child she holds. */
 export const SHOULDERS_LEAN_DEG = 5;
 
@@ -26,8 +26,12 @@ const RIG_HEIGHT = 400;
 const RIG_CENTRE_X = 120;
 /** Mother is drawn this much lower while kneeling (same as MOTHER_KNEEL_DROP, rig units). */
 const KNEEL_DROP_RIG = 80;
-/** The top of the child's shoulders, in the child's rig, and the child's size relative to Mother (0.82 / 1.22). */
-const CHILD_NEAR_SHOULDER: Point = { x: 80, y: 208 };
+/**
+ * Where Mother holds the child, in the child's rig: the outer edge of the near shoulder, where it meets the upper
+ * arm. The top of the shoulder lies under the child's big cheek seen from the front, so a hand there sat on the
+ * face. The child's size relative to Mother is 0.82 / 1.22.
+ */
+const CHILD_NEAR_SHOULDER: Point = { x: 66, y: 228 };
 const CHILD_FAR_SHOULDER: Point = { x: 160, y: 208 };
 const CHILD_TO_MOTHER_SCALE = 0.82 / 1.22;
 
