@@ -57,7 +57,6 @@ import {
   lastAiVoiceProblem,
   MAX_SCENE_NARRATION_CHARS,
   evidenceText,
-  evidencesText,
 } from '@kantor/shared';
 import {
   regenerateMetadata,
@@ -1588,10 +1587,6 @@ export default async function HalamanEpisode({
 
           {ep.script?.evidences.length ? (
             <div className="panel">
-              <div className="row" style={{ justifyContent: 'space-between', gap: 8 }}>
-                <h2 style={{ margin: 0 }}>Dalil yang dipakai (wajib dicek)</h2>
-                <CopyButton text={evidencesText(ep.script.evidences)} label="Salin semua dalil" />
-              </div>
               {ep.script.evidences.map((d, i) => (
                 <div key={i} className="dalil">
                   <div className="row kecil" style={{ justifyContent: 'space-between', gap: 8 }}>
