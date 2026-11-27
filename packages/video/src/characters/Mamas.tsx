@@ -62,6 +62,7 @@ import { Crayon, CrayonDrawing, GrassPatch } from './CrayonDrawing';
 import { handshakeArms } from './shakingHands';
 import { CROSS_LOOK, dipperArms, shoulderRaisePx } from './waterDipper';
 import { AntRow, WaterDipper } from './DipperAndAnts';
+import { yawnArms, yawnHead, yawnMouth, yawnShoulderLiftPx } from './yawningWide';
 
 /** Without a known start the hands are already clasped after the shake. */
 const HANDS_CLASPED = Number.POSITIVE_INFINITY;
@@ -349,6 +350,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return dipperArms(r.actionFrames ?? f, f);
     case 'covering-mouth-with-hand':
       return coverMouthArms(r.actionFrames ?? f, CHILD_COVER_RIG);
+    case 'yawning-wide':
+      return yawnArms(r.actionFrames ?? f, f);
     case 'hugging-knees':
     case 'hiding-under-blanket': {
       // both forearms wrapped around the knees in front of the chest
@@ -436,7 +439,10 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   const stacking = r.action === 'stacking-blocks';
   // stacking blocks the child sits cross-legged on a play carpet; drawing with a crayon, on the grass
   const drawing = r.action === 'drawing-with-crayon' ? crayonHead(r.actionFrames ?? f) : null;
-  const sitting = huggingKnees || underBlanket || stacking || drawing !== null;
+  // yawning wide the child sits too (on the bed in the bedrooms), stretching both arms up
+  const yawnFrames = r.action === 'yawning-wide' ? (r.actionFrames ?? f) : null;
+  const yawn = yawnFrames === null ? null : yawnHead(yawnFrames, f);
+  const sitting = huggingKnees || underBlanket || stacking || drawing !== null || yawn !== null;
   const craving = r.action === 'craving';
   const blocksCollapsing = r.action === 'blocks-collapsing';
   // looking down: sad, reading, hugging the knees; a little down at the treat or the blocks
@@ -519,9 +525,13 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     miring += cross.headTiltDeg;
     turun += cross.headDuckPx;
   }
+  if (yawn) {
+    miring += yawn.tiltDeg;
+    turun += yawn.dropPx;
+  }
   const stampPx = sulk ? stampLiftPx(sulkFrames) : 0;
   const puff = sulk ? stampPuff(sulkFrames) : null;
-  const shoulderDrop = (sulk?.shoulderDropPx ?? 0) - (dipperFrames === null ? 0 : shoulderRaisePx(dipperFrames));
+  const shoulderDrop = (sulk?.shoulderDropPx ?? 0) - (dipperFrames === null ? 0 : shoulderRaisePx(dipperFrames)) - (yawnFrames === null ? 0 : yawnShoulderLiftPx(yawnFrames));
   const frontShoulderLift =(scratching ? SCRATCH_SHOULDER_LIFT_PX : 0) - (wudhu?.shoulderDropPx ?? 0) + (sky?.shoulderLiftPx ?? 0);
   // washing the face and mouth, the back hand comes in front of the head
   // shaking out a blanket or a pillow, both hands hold its edge in front of the body
@@ -539,6 +549,8 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     eyesShut = Math.max(r.tutup, yawnEyelid(r.actionFrames ?? f));
     turun += nodDropPx(r.actionFrames ?? f, CHILD_COVER_RIG);
   }
+  // yawning wide: the eyes squeeze shut, then stay half closed and drowsy
+  if (yawn) eyesShut = Math.max(eyesShut, yawn.eyelid);
   let faceExpression = licked ? 'happy' : expression;
   if (fallingAsleep) faceExpression = FALLING_ASLEEP_FACE;
   const alisNaik = bicara ? Math.max(0, noiseS(f / 10, r.seed + 7)) : 0;
@@ -640,7 +652,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {outfit === 'koko' ? <KokoDetails k={k} id={id} /> : <TShirtDetails k={k} />}
 
       {r.action === 'wearing-backpack' ? <BackpackStraps /> : null}
-      {huggingKnees || underBlanket ? <SittingLegs k={k} id={id} /> : null}
+      {huggingKnees || underBlanket || yawn ? <SittingLegs k={k} id={id} /> : null}
       {swingFrames === null ? null : <SwingSeat />}
       {swingFrames === null ? null : <SwingLegs k={k} id={id} shinDeg={shinAngle(swingFrames)} />}
       {craving ? <CravingTreat item={r.heldItem ?? 'chocolate-cake'} f={f} /> : null}
@@ -687,10 +699,10 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
             gaya="anak"
             kulit={k.kulit}
             tutup={eyesShut}
-            mulut={r.mulut}
+            mulut={yawnFrames === null ? r.mulut : yawnMouth(r.mulut, yawnFrames)}
             bicara={bicara}
             lihatX={ropeGaze?.gazeX ?? sky?.gazeX ?? sulk?.gazeX ?? cross?.gazeX ?? gazeX}
-            lihatY={sky?.gazeY ?? sulk?.gazeY ?? cross?.gazeY ?? (kickFrames === null ? gazeDown : kickGazeY(kickFrames))}
+            lihatY={yawn?.gazeY ?? sky?.gazeY ?? sulk?.gazeY ?? cross?.gazeY ?? (kickFrames === null ? gazeDown : kickGazeY(kickFrames))}
             starEyes={craving}
             lickLips={craving && !bicara ? lipLick(f) : 0}
             alisNaik={alisNaik}

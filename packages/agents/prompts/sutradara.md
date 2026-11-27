@@ -195,6 +195,10 @@ oleh template animasi Remotion milik channel.
   mulut seperti sedang menguap, mata setengah terpejam, lalu menurunkannya dan mengangguk lembut; Ibu melakukannya
   sambil duduk). Cocok di bedroom-night atau living-room saat Ibu mengajari adab menguap (menutup mulut dengan
   tangan) dan Mamas menirukannya.
+- Mamas saja: `yawning-wide` (duduk di kasur, merentangkan kedua tangan ke atas pelan-pelan sambil menguap lebar
+  TANPA menutup mulut, kepala sedikit mendongak dan bahu terangkat, lalu tangan turun ke lutut dan bahu melorot,
+  mata setengah terpejam mengantuk; di bedroom-night/bedroom-storm otomatis di atas kasur). Cocok di awal cerita
+  adab menguap, sebelum Ibu mengajarinya `covering-mouth-with-hand`.
 - Mother saja: `lifting-plate-carefully` (Ibu berjongkok di balik tikar kecil, mengangkat piring biskuit dari tikar
   dengan kedua tangan pelan-pelan dan hati-hati, lalu berdiri sambil memegang piringnya dan menunduk melihat barisan
   semut yang tetap berbaris aman di tikar; tikar, piring, dan semutnya ikut tergambar). Cocok di garden atau yard
