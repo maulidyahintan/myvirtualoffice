@@ -1038,6 +1038,9 @@ export const SceneView: React.FC<{
             if (aksiIni?.action === 'turning-on-flashlight' && iMamas >= 0 && iMamas !== i) lihatX = Math.sign(xs[iMamas] - xs[i]);
             // Mochi grooming its tail glances sideways at Mamas
             if (aksiIni?.action === 'grooming-tail' && iMamas >= 0 && iMamas !== i) lihatX = Math.sign(xs[iMamas] - xs[i]);
+            // Mamas waving goodbye faces Ali
+            const iAli = urut.indexOf('friend');
+            if (aksiIni?.action === 'waving-goodbye' && iAli >= 0 && iAli !== i) lihatX = Math.sign(xs[iAli] - xs[i]);
             // Mother and the child whose face she dries (or whose shoulders she holds) look at each other (the child
             // stands at her right)
             if (disentuh) lihatX = id === 'mother' ? 1 : -1;

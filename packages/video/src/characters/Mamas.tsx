@@ -63,6 +63,7 @@ import { handshakeArms } from './shakingHands';
 import { CROSS_LOOK, dipperArms, shoulderRaisePx } from './waterDipper';
 import { AntRow, WaterDipper } from './DipperAndAnts';
 import { yawnArms, yawnHead, yawnMouth, yawnShoulderLiftPx } from './yawningWide';
+import { waveLook, wavingArms } from './wavingGoodbye';
 
 /** Without a known start the hands are already clasped after the shake. */
 const HANDS_CLASPED = Number.POSITIVE_INFINITY;
@@ -336,6 +337,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return beePointingArms(r.actionFrames ?? BEE_CIRCLING, f);
     case 'pointing-at-sky':
       return pointingArms(r.actionFrames ?? f, f);
+    case 'waving-goodbye':
+      return wavingArms(r.actionFrames ?? f);
     case 'swinging':
       return swingingArms();
     case 'shaking-hands':
@@ -511,6 +514,9 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     miring += sky.headTiltDeg;
     turun -= sky.headLiftPx;
   }
+  // waving goodbye: the head sways gently with the waving hand
+  const wave = r.action === 'waving-goodbye' ? waveLook(r.actionFrames ?? f) : null;
+  if (wave) miring += wave.headTiltDeg;
   // sulking: the shoulders droop, the head bows and turns a little away, one foot stamps twice
   const sulk = r.action === 'stomping-arms-crossed' ? SULK_LOOK : null;
   const sulkFrames = r.actionFrames ?? f;
@@ -532,7 +538,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   const stampPx = sulk ? stampLiftPx(sulkFrames) : 0;
   const puff = sulk ? stampPuff(sulkFrames) : null;
   const shoulderDrop = (sulk?.shoulderDropPx ?? 0) - (dipperFrames === null ? 0 : shoulderRaisePx(dipperFrames)) - (yawnFrames === null ? 0 : yawnShoulderLiftPx(yawnFrames));
-  const frontShoulderLift =(scratching ? SCRATCH_SHOULDER_LIFT_PX : 0) - (wudhu?.shoulderDropPx ?? 0) + (sky?.shoulderLiftPx ?? 0);
+  const frontShoulderLift =(scratching ? SCRATCH_SHOULDER_LIFT_PX : 0) - (wudhu?.shoulderDropPx ?? 0) + (sky?.shoulderLiftPx ?? 0) + (wave?.shoulderLiftPx ?? 0);
   // washing the face and mouth, the back hand comes in front of the head
   // shaking out a blanket or a pillow, both hands hold its edge in front of the body
   const shakingBlanket = r.action === 'shaking-blanket';
