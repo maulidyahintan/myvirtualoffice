@@ -261,6 +261,11 @@ describe('canPerform', () => {
     for (const character of ['mamas', 'mother', 'friend'] as const) expect(canPerform(character, 'chasing-leaf-over-fence')).toBe(false);
   });
 
+  it('lets only Mochi sneeze and roll over in the grass', () => {
+    expect(canPerform('mochi', 'sneezing-and-rolling')).toBe(true);
+    for (const character of ['mamas', 'mother', 'friend'] as const) expect(canPerform(character, 'sneezing-and-rolling')).toBe(false);
+  });
+
   it('lets everyone but the cat open the front door', () => {
     for (const character of ['mamas', 'mother', 'friend'] as const) expect(canPerform(character, 'opening-door')).toBe(true);
     expect(canPerform('mochi', 'opening-door')).toBe(false);

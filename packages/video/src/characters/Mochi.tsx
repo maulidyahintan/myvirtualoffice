@@ -25,6 +25,7 @@ import { MochiOnSwing, SwingTail } from './Swing';
 import { MochiPushingToyCar } from './ToyCarUnderSofa';
 import { patPaw, peekPose, type PawOffset } from './pushingToyCar';
 import { MochiChasingLeaf } from './FloatingLeaf';
+import { MochiSneezingAndRolling } from './SneezingCat';
 import { leafHop, swipePaw } from './chasingLeaf';
 import { DrinkingTongue, MochiDrinkingFromBowl } from './WaterBowl';
 import { drinkingBow, drinkingTailWag, eyesShutWhileDrinking, walkStep } from './drinkingFromBowl';
@@ -66,6 +67,8 @@ interface MochiPoseProps {
   tailWagDeg?: number;
   /** extra tilt of the head (degrees, negative = towards the left) */
   headTiltDeg?: number;
+  /** extra bow of the head (rig px, positive = down) */
+  headBowPx?: number;
 }
 
 /** Ekor dari beberapa ruas yang bergelombang seperti ekor kucing sungguhan. */
@@ -236,6 +239,24 @@ export const Mochi: React.FC<RigProps & MochiPoseProps> = (r) => {
   if (r.action === 'chasing-leaf-over-fence') {
     return <MochiOverFence elapsed={r.actionFrames ?? 0} renderMochi={(step) => <Mochi {...r} action={undefined} jalan={step} lihatX={1} />} />;
   }
+  if (r.action === 'sneezing-and-rolling') {
+    return (
+      <MochiSneezingAndRolling
+        elapsed={r.actionFrames ?? 0}
+        renderMochi={(pose) => (
+          <Mochi
+            {...r}
+            action={undefined}
+            jalan={null}
+            tutup={pose.eyesShut ? 1 : tutup}
+            expression={pose.sneezing ? 'surprised' : expression}
+            headBowPx={pose.headBowPx}
+            headTiltDeg={pose.headTiltDeg}
+          />
+        )}
+      />
+    );
+  }
   const main = r.action === 'playing';
   const g = warna.garis;
   const kaget = expression === 'surprised';
@@ -296,7 +317,7 @@ export const Mochi: React.FC<RigProps & MochiPoseProps> = (r) => {
       {grooming ? <GroomedTail elapsed={elapsed} colors={{ fur: warna.mochi, stripe: warna.mochiBelang }} /> : null}
 
       {/* kepala (bowed and tilted to the tail while grooming) */}
-      <g transform={`translate(0 ${head.bow}) rotate(${head.tilt} 120 300)`}>
+      <g transform={`translate(0 ${head.bow + (r.headBowPx ?? 0)}) rotate(${head.tilt} 120 300)`}>
       <g transform={`rotate(${miring} 120 270)`}>
         <g transform={`rotate(${-kedut(1)} 84 196)`}>
           <path d="M62 222 L70 158 L110 194 Z" fill={warna.mochi} stroke={warna.mochiBelang} strokeWidth={3} strokeLinejoin="round" />
