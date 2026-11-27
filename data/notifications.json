@@ -1,12 +1,21 @@
 [
   {
+    "id": "d0e76b4a-7b9c-4386-87b9-659f5388ad49",
+    "time": "2026-11-26T10:57:39.082Z",
+    "kind": "error",
+    "title": "Gagal: Kisah Turunnya Surat Al-Kautsar: Hadiah Sungai Indah dari Allah untuk Rasulullah ﷺ",
+    "message": "Agen sutradara tidak mengembalikan JSON: You've hit your session limit · resets 10:30pm (Asia/Jakarta)",
+    "link": "/episode/kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8",
+    "read": true
+  },
+  {
     "id": "2ea75044-bb8f-4f91-90e7-a52f1ddd2657",
     "time": "2026-11-26T07:33:04.341Z",
     "kind": "error",
     "title": "Gagal mengirim ke Facebook: Hafalan Surat Quraisy untuk Anak | 4 Ayat",
     "message": "Facebook: HTTP 503",
     "link": "/episode/hafalan-surat-quraisy-1361",
-    "read": false
+    "read": true
   },
   {
     "id": "9738e7a6-809a-4e05-85a0-d5eea1164cec",
