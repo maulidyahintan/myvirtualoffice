@@ -1,8 +1,8 @@
 {
   "id": "kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8",
   "created": "2026-11-23T06:56:05.223Z",
-  "modified": "2026-11-23T10:52:38.463Z",
-  "status": "needs_script_approval",
+  "modified": "2026-11-26T10:57:39.081Z",
+  "status": "error",
   "idea": {
     "title": "Kenapa Turun Surat Al-Kautsar? Hadiah Sungai Indah dari Allah untuk Rasulullah ﷺ",
     "series": "asbabun-nuzul",
@@ -72,9 +72,29 @@
       "time": "2026-11-23T10:52:38.463Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-11-26T10:57:00.862Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 14 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-11-26T10:57:34.692Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-11-26T10:57:35.846Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-11-26T10:57:39.081Z",
+      "by": "sutradara",
+      "message": "Agen sutradara tidak mengembalikan JSON: You've hit your session limit · resets 10:30pm (Asia/Jakarta)"
     }
   ],
-  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "statusNote": "Agen sutradara tidak mengembalikan JSON: You've hit your session limit · resets 10:30pm (Asia/Jakarta)",
   "script": {
     "title": "Kisah Turunnya Surat Al-Kautsar: Hadiah Sungai Indah dari Allah untuk Rasulullah ﷺ",
     "summary": "Mamas pulang sekolah dengan sedih karena Raka mengejek bacaan Iqra-nya yang lambat. Mamas ingin membalas ejekan itu. Sebelum tidur, Ibu menceritakan bagaimana Surat Al-Kautsar turun, dari hadits Anas bin Malik (HR. Muslim no. 400). Rasulullah ﷺ tertidur sebentar, lalu mengangkat kepala sambil tersenyum dan membacakan surat yang baru turun. Beliau juga menjelaskan bahwa Al-Kautsar adalah sungai yang dijanjikan Allah untuk beliau. Ibu menegaskan bahwa mengejek teman itu tidak baik dan bahwa ayat ini khusus tentang Rasulullah ﷺ. Kita cukup meneladani beliau: tidak membalas ejekan, lalu shalat sebagai tanda syukur. Raka tetap teman Mamas. Mamas juga belajar menjaga adab terhadap buku Iqra. Dalam visual, Nabi ﷺ dan para sahabat tidak digambarkan. Yang tampil hanya langit malam, gurun, dan cahaya.",
@@ -160,7 +180,7 @@
       {
         "type": "question",
         "speaker": "narrator",
-        "narration": "Nah, adik-adik, kalau besok Raka mengejek lagi, apa yang sebaiknya Mamas lakukan? Coba pikirkan dulu, ya.",
+        "narration": "Nah, adik-adik, kalau besok Raka mengejek lagi, apa yang sebaiknya Mamas lakukan?",
         "visualDirection": "Kamar malam yang hening, Mamas berpikir sambil mengelus Mochi, ada jeda tenang beberapa detik."
       },
       {
