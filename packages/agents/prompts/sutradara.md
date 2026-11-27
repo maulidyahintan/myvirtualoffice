@@ -116,7 +116,11 @@ oleh template animasi Remotion milik channel.
     `chasing-leaf-over-fence` (daun kering tertiup angin melayang melewati pagar kayu rendah; Mochi berlari
     mengejarnya, melompat ringan lewat celah pagar yang terbuka, lalu terus berlari mengejar daun sampai menjauh dan
     hilang dari layar; pagar dan daunnya ikut tergambar, cocok di yard / garden / yard-evening; sekali jalan, pakai
-    `at` supaya lompatannya pas, dan jadikan adegan terakhir Mochi di tempat itu)
+    `at` supaya lompatannya pas, dan jadikan adegan terakhir Mochi di tempat itu),
+    `wandering-lost` (Mochi yang basah kuyup berjalan pelan dengan bingung sambil menoleh ke kiri lalu ke kanan,
+    berhenti, badannya gemetar pelan dengan tetes air menetes dari bulunya, lalu mengeong lirih "meong..."; cocok
+    di night-storm / rainy-window / house-front / yard saat Mochi tersesat kehujanan dan mencari jalan pulang;
+    sekali jalan, pakai `at` supaya eongannya pas dengan kalimatnya; pakai expression "sad")
 - Mamas/Mother/friend: `shouting` (berteriak: satu tangan di mulut, kepalan teracung; misal mengusir petir).
   Semua tokoh termasuk Mochi: `startled` (kaget: melompat lalu gemetar; cocok tepat saat petir menyambar).
 - Mamas saja: `scratching-head` (bingung: kepala miring sambil satu tangan menggaruk peci, tanda tanya kecil
