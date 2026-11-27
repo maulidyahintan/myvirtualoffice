@@ -169,6 +169,8 @@ export const SCENE_PROPS = [
  * Mochi only: chasing-leaf-over-fence (a dry leaf blows past and floats over a low wooden fence; Mochi runs after it,
  * hops lightly through an open gap in the fence and keeps running after the leaf until it is far away; the fence and
  * leaf are drawn with it).
+ * Mochi only: sneezing-and-rolling (pounces down until its nose touches the ground, its head jerks back in a funny
+ * "Hacih!" sneeze, then it rolls slowly over onto its side in the grass and gets back up, shaking its head).
  * Mamas only: yawning-wide (sits on the bed, slowly stretches both arms up and yawns wide with the mouth uncovered,
  * the head tipped back a little and the shoulders lifting, then lowers his hands onto his knees, drowsy; on the bed
  * in the bedrooms).
@@ -236,6 +238,7 @@ export const ACTIONS = [
   'lifting-water-dipper',
   'lifting-plate-carefully',
   'chasing-leaf-over-fence',
+  'sneezing-and-rolling',
   'yawning-wide',
   'wandering-lost',
   'waving-goodbye',

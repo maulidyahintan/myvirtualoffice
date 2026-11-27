@@ -117,6 +117,10 @@ oleh template animasi Remotion milik channel.
     mengejarnya, melompat ringan lewat celah pagar yang terbuka, lalu terus berlari mengejar daun sampai menjauh dan
     hilang dari layar; pagar dan daunnya ikut tergambar, cocok di yard / garden / yard-evening; sekali jalan, pakai
     `at` supaya lompatannya pas, dan jadikan adegan terakhir Mochi di tempat itu),
+    `sneezing-and-rolling` (menerkam ke tanah sampai hidungnya menyentuh tanah, kepalanya tersentak ke belakang saat
+    bersin lucu "Hacih!", lalu terguling pelan ke samping di rumput dan bangun lagi sambil menggeleng-gelengkan
+    kepala; tulisan "Hacih!" ikut tergambar, cocok di garden / yard / playground saat Mochi bermain di rumput atau
+    mencium bunga; sekali jalan, pakai `at` supaya bersinnya pas dengan kalimatnya; pakai expression "calm"),
     `wandering-lost` (Mochi yang basah kuyup berjalan pelan dengan bingung sambil menoleh ke kiri lalu ke kanan,
     berhenti, badannya gemetar pelan dengan tetes air menetes dari bulunya, lalu mengeong lirih "meong..."; cocok
     di night-storm / rainy-window / house-front / yard saat Mochi tersesat kehujanan dan mencari jalan pulang;
