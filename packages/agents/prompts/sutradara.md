@@ -120,7 +120,11 @@ oleh template animasi Remotion milik channel.
     `sneezing-and-rolling` (menerkam ke tanah sampai hidungnya menyentuh tanah, kepalanya tersentak ke belakang saat
     bersin lucu "Hacih!", lalu terguling pelan ke samping di rumput dan bangun lagi sambil menggeleng-gelengkan
     kepala; tulisan "Hacih!" ikut tergambar, cocok di garden / yard / playground saat Mochi bermain di rumput atau
-    mencium bunga; sekali jalan, pakai `at` supaya bersinnya pas dengan kalimatnya; pakai expression "calm")
+    mencium bunga; sekali jalan, pakai `at` supaya bersinnya pas dengan kalimatnya; pakai expression "calm"),
+    `wandering-lost` (Mochi yang basah kuyup berjalan pelan dengan bingung sambil menoleh ke kiri lalu ke kanan,
+    berhenti, badannya gemetar pelan dengan tetes air menetes dari bulunya, lalu mengeong lirih "meong..."; cocok
+    di night-storm / rainy-window / house-front / yard saat Mochi tersesat kehujanan dan mencari jalan pulang;
+    sekali jalan, pakai `at` supaya eongannya pas dengan kalimatnya; pakai expression "sad")
 - Mamas/Mother/friend: `shouting` (berteriak: satu tangan di mulut, kepalan teracung; misal mengusir petir).
   Semua tokoh termasuk Mochi: `startled` (kaget: melompat lalu gemetar; cocok tepat saat petir menyambar).
 - Mamas saja: `scratching-head` (bingung: kepala miring sambil satu tangan menggaruk peci, tanda tanya kecil
@@ -199,10 +203,18 @@ oleh template animasi Remotion milik channel.
   mulut seperti sedang menguap, mata setengah terpejam, lalu menurunkannya dan mengangguk lembut; Ibu melakukannya
   sambil duduk). Cocok di bedroom-night atau living-room saat Ibu mengajari adab menguap (menutup mulut dengan
   tangan) dan Mamas menirukannya.
+- Mamas saja: `yawning-wide` (duduk di kasur, merentangkan kedua tangan ke atas pelan-pelan sambil menguap lebar
+  TANPA menutup mulut, kepala sedikit mendongak dan bahu terangkat, lalu tangan turun ke lutut dan bahu melorot,
+  mata setengah terpejam mengantuk; di bedroom-night/bedroom-storm otomatis di atas kasur). Cocok di awal cerita
+  adab menguap, sebelum Ibu mengajarinya `covering-mouth-with-hand`.
 - Mother saja: `lifting-plate-carefully` (Ibu berjongkok di balik tikar kecil, mengangkat piring biskuit dari tikar
   dengan kedua tangan pelan-pelan dan hati-hati, lalu berdiri sambil memegang piringnya dan menunduk melihat barisan
   semut yang tetap berbaris aman di tikar; tikar, piring, dan semutnya ikut tergambar). Cocok di garden atau yard
   untuk cerita piknik saat Ibu mengajari menyayangi makhluk kecil dan tidak mengganggu semut.
+- Mamas saja: `waving-goodbye` (menghadap Ali, mengangkat satu tangan tinggi lalu melambai ke kiri-kanan pelan
+  beberapa kali dengan ceria sambil sedikit berjinjit; tampilkan `friend` di adegan supaya Mamas menghadapnya; pakai
+  `at` supaya lambaiannya pas, expression "happy"). Cocok di playground, school-gate, atau yard-evening saat pamit
+  pulang setelah bermain, sambil mengucap salam.
 - **Aksi belum ada?** Kalau narasi menceritakan gerakan yang tidak ada di daftar aksi (misal Mamas merobek
   kertas, melempar bola ke atas, mengayuh sepeda), JANGAN diam-diam memakai aksi yang tidak cocok. Isi
   `requestedAction` di adegan itu: `name` = id kebab-case bahasa Inggris (misal "tearing-paper"), `character`,

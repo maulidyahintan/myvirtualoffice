@@ -19,6 +19,7 @@ import { MochiBehindPillow } from './Pillow';
 import { MochiOverPuddle } from './Puddle';
 import { MochiIntoPuddle } from './FrogPuddle';
 import { MochiOverFence } from './FenceGap';
+import { MochiWanderingLost } from './WetLostMochi';
 import { GroomedTail, GroomingTongue } from './GroomedTail';
 import { eyesOpen, groomingHead } from './groomingTail';
 import { MochiOnSwing, SwingTail } from './Swing';
@@ -232,6 +233,16 @@ export const Mochi: React.FC<RigProps & MochiPoseProps> = (r) => {
             expression={pose.startled ? 'surprised' : expression}
             tailWagDeg={pose.tiltDeg * SHAKE_TAIL_FOLLOW}
           />
+        )}
+      />
+    );
+  }
+  if (r.action === 'wandering-lost') {
+    return (
+      <MochiWanderingLost
+        elapsed={r.actionFrames ?? 0}
+        renderMochi={(pose) => (
+          <Mochi {...r} action={undefined} expression="sad" jalan={pose.step} lihatX={pose.lookX} headTiltDeg={pose.headTiltDeg} />
         )}
       />
     );
