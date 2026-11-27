@@ -1,8 +1,8 @@
 {
   "id": "ibu-memanggil-mamas-pura-pura-tidak-deng-35b0",
   "created": "2026-11-22T00:55:23.186Z",
-  "modified": "2026-11-23T10:52:06.720Z",
-  "status": "needs_script_approval",
+  "modified": "2026-11-27T06:45:00.985Z",
+  "status": "needs_audio",
   "idea": {
     "title": "Ibu Memanggil, Mamas Pura-Pura Tidak Dengar! Belajar Segera Menjawab \"Iya, Bu\"",
     "series": "kisah-sebelum-tidur",
@@ -67,9 +67,109 @@
       "time": "2026-11-23T10:52:06.720Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-11-27T06:34:44.791Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 5 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-11-27T06:35:32.133Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 6 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-11-27T06:35:52.302Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 7 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-11-27T06:36:43.947Z",
+      "by": "pemilik",
+      "message": "Adegan 9 dihapus: \"Adik-adik, menurut kalian, apa yang harus Mamas lakukan sekarang? Ayo, pikirkan …\""
+    },
+    {
+      "time": "2026-11-27T06:37:48.406Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-11-27T06:37:49.688Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-11-27T06:38:07.285Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-27T06:38:37.100Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-27T06:38:37.648Z",
+      "by": "sutradara",
+      "message": "Adegan 2 butuh aksi baru \"waving-to-call\" (Ibu berdiri di depan pintu, satu tangan memegang telepon di dada, tangan lain melambai pelan ke arah halaman sambil memanggil anak.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-27T06:38:37.649Z",
+      "by": "sutradara",
+      "message": "Adegan 3 butuh aksi baru \"whispering-to-friend\" (Mamas condong ke arah Ali, satu jari di depan mulut tanda 'ssst', lalu tangan menutupi sisi mulut seperti berbisik, kaki menahan bola, badan membelakangi rumah.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-27T06:38:37.651Z",
+      "by": "sutradara",
+      "message": "Adegan 4 butuh aksi baru \"pointing-at-house\" (Ali menoleh ragu lalu menunjuk pelan ke arah rumah di belakang Mamas, bahu sedikit terangkat.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-27T06:38:37.652Z",
+      "by": "sutradara",
+      "message": "Adegan 13 butuh aksi baru \"jumping-into-lap\" (Mochi mengeong, lalu melompat ringan ke pangkuan Ibu yang duduk di tepi kasur, berputar sekali dan duduk manis sambil mengibaskan ekor.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-27T06:38:37.653Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-11-27T06:43:25.936Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-27T06:43:26.856Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 13 adegan dengan suara AI gratis (adegan 11, 14 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-11-27T06:43:34.114Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/13)"
+    },
+    {
+      "time": "2026-11-27T06:43:40.693Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/13)"
+    },
+    {
+      "time": "2026-11-27T06:43:55.333Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/13)"
+    },
+    {
+      "time": "2026-11-27T06:44:04.687Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (4/13)"
+    },
+    {
+      "time": "2026-11-27T06:45:00.985Z",
+      "by": "pengisi-suara",
+      "message": "4 adegan diisi suara AI · berhenti: Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi hari ini pukul 15.00 WIB (±1 jam 15 menit lagi) · rekam sendiri adegan 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15"
     }
   ],
-  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
   "script": {
     "title": "Ibu Memanggil, Mamas Pura-Pura Tidak Dengar! Belajar Segera Menjawab \"Iya, Bu\"",
     "summary": "Sore itu Mamas asyik main bola dengan Ali. Ibu memanggil dua kali, tapi Mamas pura-pura tidak dengar. Akibatnya Mamas tidak sempat mengobrol dengan Nenek di telepon. Padahal Nenek ingin bercerita bahwa besok ia akan datang membawa kue pisang. Ibu tidak marah, tapi sedih. Mamas jujur dan meminta maaf. Ibu memaafkannya lalu mengajarkan QS. Al-Isra: 23: kita harus berkata baik dan mulia kepada orang tua. Salah satu caranya, segera menjawab \"Iya, Bu\", lalu datang. Contohnya saat sedang menyusun balok lalu dipanggil makan. Episode ditutup dengan latihan menjawab panggilan (Mochi ikut melompat ke pangkuan Ibu) dan doa untuk orang tua dari QS. Al-Isra: 24.",
@@ -101,19 +201,19 @@
       {
         "type": "story",
         "speaker": "narrator",
-        "narration": "Ibu memanggil sekali lagi. \"Mamas, ada kabar gembira, lho!\" Tapi Mamas tetap menendang bola. Ibu menunggu sebentar. Tidak ada jawaban. Lalu Ibu masuk ke rumah dengan pelan.",
+        "narration": "Ibu memanggil sekali lagi. \"Mamas, ada kabar gembira, lho!\" Tapi Mamas tetap menendang bola. Ibu menunggu sebentar. Tidak ada jawaban. Lalu Ibu masuk ke rumah.",
         "visualDirection": "house-front: Ibu menunggu sebentar, lalu perlahan masuk dan menutup pintu, halaman terlihat di kejauhan."
       },
       {
         "type": "story",
         "speaker": "narrator",
-        "narration": "Tiba-tiba, bola menggelinding ke arah Mochi. Mochi memeluk bola itu erat-erat, lalu berguling-guling di rumput! Mamas dan Ali tertawa. Mamas mengambil bolanya. Tapi hatinya tidak tenang. Mamas teringat suara Ibu tadi. Langit mulai gelap. Ali pamit pulang, dan Mamas masuk ke rumah.",
+        "narration": "Mamas tetap bermain bola. Tapi hatinya tidak tenang. Mamas teringat suara Ibu tadi. Langit mulai gelap. Ali pamit pulang, dan Mamas masuk ke rumah.",
         "visualDirection": "yard-evening: Mochi berguling sambil memeluk bola, Mamas terdiam sejenak memegang bola, lalu Ali melambai pulang dan Mamas berjalan ke pintu."
       },
       {
         "type": "story",
         "speaker": "mother",
-        "narration": "Mas, tadi Nenek menelepon. Nenek bilang, besok Nenek mau datang ke rumah kita! Nenek juga mau membawakan kue pisang kesukaan Mamas. Nenek ingin sekali mengobrol dengan Mamas. Tapi teleponnya sudah ditutup. Nenek mau istirahat dulu.",
+        "narration": "Mas, tadi Nenek menelepon. Nenek bilang, besok Nenek mau datang ke rumah kita! Nenek juga mau membawakan kue pisang kesukaan Mamas. Nenek ingin sekali mengobrol dengan Mamas. Tapi teleponnya sudah ditutup.",
         "visualDirection": "living-room: Ibu duduk di sofa dan meletakkan telepon di meja, Mamas berdiri di dekat pintu."
       },
       {
@@ -121,12 +221,6 @@
         "speaker": "narrator",
         "narration": "Mamas kaget. \"Yaah, Mamas mau bicara sama Nenek! Kenapa Ibu tidak bilang?\" Ibu menjawab pelan, \"Ibu sudah memanggil dua kali, Mas.\" Mamas menunduk. Mamas memang dengar. Mamas hanya pura-pura tidak dengar. Mamas bertanya pelan, \"Ibu marah, ya?\" Ibu menggeleng. \"Ibu tidak marah, Mas. Ibu cuma sedih, karena Mamas tidak menjawab.\" Mamas jadi ikut sedih.",
         "visualDirection": "living-room: Mamas menunduk dengan bahu turun, Ibu duduk diam di sampingnya, Mochi mendekat pelan."
-      },
-      {
-        "type": "question",
-        "speaker": "narrator",
-        "narration": "Adik-adik, menurut kalian, apa yang harus Mamas lakukan sekarang? Ayo, pikirkan dulu, ya...",
-        "visualDirection": "living-room: gambar diam sejenak, Mamas memandangi Ibu, cahaya lampu hangat."
       },
       {
         "type": "story",
@@ -207,5 +301,584 @@
       "Scene 11 menyebut 'Allah menyuruh kita berkata baik dan lembut kepada orang tua.' Cek bahwa ringkasan ini sesuai makna ayat 23.",
       "Pastikan pelafalan latin di scene 12 dan 15 dibaca TTS atau pengisi suara dengan benar (panjang-pendek dan huruf 'sh' untuk ص)."
     ]
-  }
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Assalamu'alaikum, adik-adik! Sore itu, Mamas sedang asyik main bola bersama Ali di halaman rumah.",
+      "background": "yard-evening",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Ibu Memanggil",
+      "actions": [
+        {
+          "character": "friend",
+          "action": "playing",
+          "heldItem": "ball"
+        },
+        {
+          "character": "mamas",
+          "action": "kicking-ball",
+          "at": "asyik main bola"
+        },
+        {
+          "character": "mochi",
+          "action": "chasing-leaf"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Mamas! Mas, sini sebentar, Nak! Ibu mau bilang sesuatu!",
+      "background": "house-front",
+      "characters": [
+        "mother"
+      ],
+      "expression": "happy",
+      "requestedAction": {
+        "name": "waving-to-call",
+        "character": "mother",
+        "description": "Ibu berdiri di depan pintu, satu tangan memegang telepon di dada, tangan lain melambai pelan ke arah halaman sambil memanggil anak."
+      }
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ssst, Ali. Mamas pura-pura tidak dengar saja, ya. Nanggung, sebentar lagi Mamas bikin gol!",
+      "background": "yard-evening",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "ball"
+        },
+        {
+          "character": "mochi",
+          "action": "circling"
+        }
+      ],
+      "requestedAction": {
+        "name": "whispering-to-friend",
+        "character": "mamas",
+        "description": "Mamas condong ke arah Ali, satu jari di depan mulut tanda 'ssst', lalu tangan menutupi sisi mulut seperti berbisik, kaki menahan bola, badan membelakangi rumah."
+      },
+      "moods": [
+        {
+          "character": "friend",
+          "expression": "surprised",
+          "at": "pura-pura tidak dengar"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "friend",
+      "narration": "Tapi, Mas, itu Ibu memanggil, lho. Suaranya keras sekali. Kasihan Ibu menunggu di depan pintu.",
+      "background": "yard-evening",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "ball"
+        }
+      ],
+      "requestedAction": {
+        "name": "pointing-at-house",
+        "character": "friend",
+        "description": "Ali menoleh ragu lalu menunjuk pelan ke arah rumah di belakang Mamas, bahu sedikit terangkat."
+      },
+      "moods": [
+        {
+          "character": "friend",
+          "expression": "sad",
+          "at": "Kasihan Ibu"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Ibu memanggil sekali lagi. \"Mamas, ada kabar gembira, lho!\" Tapi Mamas tetap menendang bola. Ibu menunggu sebentar. Tidak ada jawaban. Lalu Ibu masuk ke rumah.",
+      "background": "house-front",
+      "characters": [
+        "mother"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "opening-door",
+          "at": "Lalu Ibu masuk"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "yard-evening",
+          "at": "Tapi Mamas tetap menendang bola",
+          "until": "Ibu menunggu sebentar"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "sad",
+          "at": "Tidak ada jawaban"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas tetap bermain bola. Tapi hatinya tidak tenang. Mamas teringat suara Ibu tadi. Langit mulai gelap. Ali pamit pulang, dan Mamas masuk ke rumah.",
+      "background": "yard-evening",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "kicking-ball"
+        },
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "ball",
+          "at": "Tapi hatinya"
+        },
+        {
+          "character": "mochi",
+          "action": "playing",
+          "heldItem": "ball"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Tapi hatinya"
+        },
+        {
+          "character": "friend",
+          "expression": "calm",
+          "at": "Ali pamit"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Mas, tadi Nenek menelepon. Nenek bilang, besok Nenek mau datang ke rumah kita! Nenek juga mau membawakan kue pisang kesukaan Mamas. Nenek ingin sekali mengobrol dengan Mamas. Tapi teleponnya sudah ditutup.",
+      "background": "living-room",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "circling"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Tapi teleponnya"
+        },
+        {
+          "character": "mother",
+          "expression": "calm",
+          "at": "Tapi teleponnya"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas kaget. \"Yaah, Mamas mau bicara sama Nenek! Kenapa Ibu tidak bilang?\" Ibu menjawab pelan, \"Ibu sudah memanggil dua kali, Mas.\" Mamas menunduk. Mamas memang dengar. Mamas hanya pura-pura tidak dengar. Mamas bertanya pelan, \"Ibu marah, ya?\" Ibu menggeleng. \"Ibu tidak marah, Mas. Ibu cuma sedih, karena Mamas tidak menjawab.\" Mamas jadi ikut sedih.",
+      "background": "living-room",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "sad",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "startled"
+        },
+        {
+          "character": "mamas",
+          "action": "hugging-knees",
+          "at": "Mamas menunduk"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Mamas jadi ikut sedih"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised"
+        },
+        {
+          "character": "mother",
+          "expression": "calm"
+        },
+        {
+          "character": "mamas",
+          "expression": "sad",
+          "at": "Mamas menunduk"
+        },
+        {
+          "character": "mother",
+          "expression": "sad",
+          "at": "Ibu cuma sedih"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ibu, maafkan Mamas, ya. Tadi Mamas dengar, tapi pura-pura tidak dengar. Mamas cuma mau terus main. Mamas tidak mau begitu lagi. Lain kali, kalau Ibu memanggil, Mamas langsung jawab.",
+      "background": "living-room",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "sad",
+      "screenText": "Jujur dan minta maaf",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "circling"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        },
+        {
+          "character": "mamas",
+          "expression": "calm",
+          "at": "Lain kali"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Ibu maafkan, Nak. Terima kasih sudah jujur. Mas, Allah menyuruh kita berkata baik dan lembut kepada orang tua. Itu ada di Al-Qur'an, surat Al-Isra ayat dua puluh tiga. Yuk, Mamas baca bagian akhirnya.",
+      "background": "bedroom-night",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "hugging"
+        },
+        {
+          "character": "mother",
+          "action": "holding-shoulders",
+          "at": "Mas, Allah menyuruh"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Terima kasih"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Wa qul lahumā qaulan karīmā.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "وَقُل لَّهُمَا قَوْلًا كَرِيمًا",
+        "latin": "Wa qul lahumā qaulan karīmā.",
+        "meaning": "Dan ucapkanlah kepada keduanya perkataan yang mulia. (QS. Al-Isra' 17: 23)"
+      },
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "reading-quran",
+          "heldItem": "quran"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya, ucapkanlah kepada keduanya perkataan yang mulia. Menjawab \"Iya, Bu\" dengan segera, itu juga perkataan yang mulia. Walaupun sedang asyik main, jawab dulu, lalu datang ke Ibu. Misalnya, Mamas sedang menyusun balok, lalu Ibu memanggil untuk makan. Mamas jawab \"Iya, Bu\", taruh baloknya, lalu datang. Mudah, kan? Dengan begitu, Ibu tahu Mamas mendengar. Ibu jadi senang.",
+      "background": "bedroom-night",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Segera jawab \"Iya, Bu\"",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Misalnya"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Mudah, kan?"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Ibu lalu mencoba memanggil. \"Mamas?\" Mamas langsung menjawab, \"Iya, Bu!\" Mochi juga ikut menjawab, \"Meooong!\" Lalu Mochi melompat ke pangkuan Ibu, seperti mau bilang, \"Mochi juga datang!\" Ibu dan Mamas tertawa bersama. Ibu berjanji, besok Mamas boleh bercerita sepuasnya kepada Nenek. Sebelum tidur, Mamas berdoa untuk Ibu dan Ayah.",
+      "background": "bedroom-night",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        },
+        {
+          "character": "mochi",
+          "action": "startled",
+          "at": "Meooong"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Lalu Mochi melompat"
+        },
+        {
+          "character": "mamas",
+          "action": "praying",
+          "at": "Sebelum tidur"
+        }
+      ],
+      "requestedAction": {
+        "name": "jumping-into-lap",
+        "character": "mochi",
+        "description": "Mochi mengeong, lalu melompat ringan ke pangkuan Ibu yang duduk di tepi kasur, berputar sekali dan duduk manis sambil mengibaskan ekor."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "calm",
+          "at": "Sebelum tidur"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Rabbirhamhumā kamā rabbayānī shaghīrā.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "Doa untuk orang tua",
+      "prayer": {
+        "arabic": "رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا",
+        "latin": "Rabbirhamhumā kamā rabbayānī shaghīrā.",
+        "meaning": "Wahai Tuhanku, sayangilah keduanya sebagaimana mereka berdua telah mendidikku pada waktu kecil. (QS. Al-Isra' 17: 24)"
+      },
+      "props": [
+        "prayer-mat"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        },
+        {
+          "character": "mother",
+          "action": "praying"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Artinya, ya Allah, sayangilah keduanya, sebagaimana mereka mendidikku waktu aku kecil. Kalau Ibu memanggil, adik-adik jawab apa? \"Iya, Bu!\" Wassalamu'alaikum, selamat tidur, adik-adik.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "\"Iya, Bu!\"",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "lying-on-right-side"
+        },
+        {
+          "character": "mamas",
+          "action": "falling-asleep",
+          "at": "Wassalamu'alaikum"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Iya, Bu!"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Adab Menjawab Panggilan Ibu | Kisah Sebelum Tidur Mamas",
+    "description": "Cerita anak islami tentang adab menjawab panggilan Ibu. Mamas belajar segera menjawab \"Iya, Bu\" dan berkata baik kepada orang tua.\n\nSore itu Mamas asyik main bola bersama Ali. Ibu memanggil dua kali, tapi Mamas pura-pura tidak dengar. Akibatnya Mamas tidak sempat mengobrol dengan Nenek di telepon. Ibu tidak marah, tapi sedih. Mamas lalu jujur dan meminta maaf. Ibu memaafkannya dan mengajarkan cara menjawab panggilan dengan perkataan yang mulia.\n\nPelajaran hari ini:\n• Kalau dipanggil orang tua, segera jawab \"Iya, Bu\", lalu datang.\n• Pura-pura tidak dengar membuat orang tua sedih.\n• Berani jujur dan meminta maaf saat berbuat salah.\n\nDalil:\n\"Dan ucapkanlah kepada keduanya perkataan yang mulia.\" (QS. Al-Isra' [17]: 23)\nDoa untuk orang tua: \"Rabbirhamhumā kamā rabbayānī shaghīrā\", artinya \"Wahai Tuhanku, sayangilah keduanya sebagaimana mereka berdua telah mendidikku pada waktu kecil.\" (QS. Al-Isra' [17]: 24)\n\nAyah dan Bunda, yuk temani si kecil menonton, lalu berlatih bersama menjawab \"Iya, Bu\" di rumah. Tonton juga cerita lain di seri Kisah Sebelum Tidur bersama Mamas.\n\n#CeritaIslamiAnak #AdabKepadaOrangTua #KisahSebelumTidur",
+    "tags": [
+      "cerita islami anak",
+      "kisah sebelum tidur",
+      "dongeng islami anak",
+      "adab kepada orang tua",
+      "menjawab panggilan ibu",
+      "adab menjawab panggilan orang tua untuk anak",
+      "berbakti kepada orang tua untuk anak",
+      "birrul walidain anak",
+      "doa untuk orang tua",
+      "rabbirhamhuma kama rabbayani shaghira",
+      "QS Al-Isra ayat 23",
+      "cerita anak jujur dan minta maaf",
+      "akhlak anak muslim",
+      "cerita anak usia 4-6 tahun",
+      "Mamas dan Ibu"
+    ],
+    "thumbnailText": "Dipanggil Ibu, Jawab Apa?"
+  },
+  "audioPerScene": [
+    "audio/ibu-memanggil-mamas-pura-pura-tidak-deng-35b0-adegan-1-ai-mwym7vq8.wav",
+    "audio/ibu-memanggil-mamas-pura-pura-tidak-deng-35b0-adegan-2-ai-mwym80sz.wav",
+    "audio/ibu-memanggil-mamas-pura-pura-tidak-deng-35b0-adegan-3-ai-mwym8c3o.wav",
+    "audio/ibu-memanggil-mamas-pura-pura-tidak-deng-35b0-adegan-4-ai-mwym8jbi.wav",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "aiVoiceModels": {
+    "audio/ibu-memanggil-mamas-pura-pura-tidak-deng-35b0-adegan-1-ai-mwym7vq8.wav": "gemini-3.1-flash-tts-preview",
+    "audio/ibu-memanggil-mamas-pura-pura-tidak-deng-35b0-adegan-2-ai-mwym80sz.wav": "gemini-3.1-flash-tts-preview",
+    "audio/ibu-memanggil-mamas-pura-pura-tidak-deng-35b0-adegan-3-ai-mwym8c3o.wav": "gemini-3.1-flash-tts-preview",
+    "audio/ibu-memanggil-mamas-pura-pura-tidak-deng-35b0-adegan-4-ai-mwym8jbi.wav": "gemini-3.1-flash-tts-preview"
+  },
+  "recordingMode": "per-scene"
 }

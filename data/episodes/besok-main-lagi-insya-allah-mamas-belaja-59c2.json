@@ -1,8 +1,8 @@
 {
   "id": "besok-main-lagi-insya-allah-mamas-belaja-59c2",
   "created": "2026-11-21T00:33:27.914Z",
-  "modified": "2026-11-26T10:31:27.193Z",
-  "status": "needs_audio",
+  "modified": "2026-11-27T06:34:38.777Z",
+  "status": "needs_video_approval",
   "idea": {
     "title": "Besok Main Lagi, Insya Allah! Mamas Belajar Kalimat Baik",
     "series": "doa-harian",
@@ -92,9 +92,59 @@
       "time": "2026-11-26T10:31:27.193Z",
       "by": "orchestrator",
       "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-11-26T10:54:47.903Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-26T10:54:49.064Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 4 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-11-26T10:54:56.200Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/4)"
+    },
+    {
+      "time": "2026-11-26T10:55:03.632Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/4)"
+    },
+    {
+      "time": "2026-11-26T10:55:15.137Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/4)"
+    },
+    {
+      "time": "2026-11-26T10:55:22.666Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (4/4)"
+    },
+    {
+      "time": "2026-11-26T10:55:22.667Z",
+      "by": "pengisi-suara",
+      "message": "4 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-11-27T06:34:02.421Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-11-27T06:34:03.663Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-27T06:34:38.777Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
     }
   ],
-  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
+  "statusNote": "Video siap ditonton & disetujui",
   "script": {
     "title": "Besok Main Lagi, Insya Allah! Mamas Belajar Kalimat Baik",
     "summary": "Sore hari Mamas pamit pulang setelah bermain dengan Ali. Ali bertanya, \"Besok main lagi?\" Mamas menjawab, \"Besok main lagi, Insya Allah!\" Ibu memuji Mamas dan menjelaskan dengan singkat bahwa Insya Allah artinya \"jika Allah menghendaki\". Kalimat ini diajarkan Allah di Surat Al-Kahfi ayat 23–24. Kalimat \"Besok main lagi, Insya Allah!\" diulang tiga kali. Video ditutup dengan ajakan menepati janji. Panjang naskah 53 kata, kurang dari 60 detik.",
@@ -284,5 +334,121 @@
       "menepati janji anak"
     ],
     "thumbnailText": "Insya Allah!"
+  },
+  "audioPerScene": [
+    "audio/besok-main-lagi-insya-allah-mamas-belaja-59c2-adegan-1-ai-mwxfrah3.wav",
+    "audio/besok-main-lagi-insya-allah-mamas-belaja-59c2-adegan-2-ai-mwxfrg7j.wav",
+    "audio/besok-main-lagi-insya-allah-mamas-belaja-59c2-adegan-3-ai-mwxfrp34.wav",
+    "audio/besok-main-lagi-insya-allah-mamas-belaja-59c2-adegan-4-ai-mwxfruw8.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/besok-main-lagi-insya-allah-mamas-belaja-59c2-adegan-1-ai-mwxfrah3.wav": "gemini-3.1-flash-tts-preview",
+    "audio/besok-main-lagi-insya-allah-mamas-belaja-59c2-adegan-2-ai-mwxfrg7j.wav": "gemini-3.1-flash-tts-preview",
+    "audio/besok-main-lagi-insya-allah-mamas-belaja-59c2-adegan-3-ai-mwxfrp34.wav": "gemini-3.1-flash-tts-preview",
+    "audio/besok-main-lagi-insya-allah-mamas-belaja-59c2-adegan-4-ai-mwxfruw8.wav": "gemini-3.1-flash-tts-preview"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/besok-main-lagi-insya-allah-mamas-belaja-59c2-gabung.wav",
+  "render": {
+    "video": "besok-main-lagi-insya-allah-mamas-belaja-59c2.mp4",
+    "scenes": [
+      {
+        "start": 1.5,
+        "duration": 9.166666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 8.199604,
+              "end": 8.584917
+            }
+          ],
+          "seconds": 8.58
+        }
+      },
+      {
+        "start": 10.666666666666666,
+        "duration": 9.766666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.517083,
+              "end": 1.949354
+            },
+            {
+              "start": 3.5445,
+              "end": 3.981792
+            },
+            {
+              "start": 6.196625,
+              "end": 7.037646
+            }
+          ],
+          "seconds": 9.14
+        }
+      },
+      {
+        "start": 20.433333333333334,
+        "duration": 20.9,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 4.232271,
+              "end": 4.681542
+            },
+            {
+              "start": 9.634896,
+              "end": 10.339917
+            },
+            {
+              "start": 13.442437,
+              "end": 13.945396
+            },
+            {
+              "start": 15.168396,
+              "end": 15.978083
+            },
+            {
+              "start": 18.078937,
+              "end": 18.50025
+            }
+          ],
+          "seconds": 20.32
+        }
+      },
+      {
+        "start": 41.333333333333336,
+        "duration": 13.833333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.299313,
+              "end": 4.006354
+            },
+            {
+              "start": 6.478562,
+              "end": 6.884771
+            },
+            {
+              "start": 8.054333,
+              "end": 9.178187
+            }
+          ],
+          "seconds": 12.2
+        }
+      }
+    ],
+    "time": "2026-11-27T06:34:38.776Z"
   }
 }

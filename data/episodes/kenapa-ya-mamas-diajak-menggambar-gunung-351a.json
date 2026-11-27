@@ -1,8 +1,8 @@
 {
   "id": "kenapa-ya-mamas-diajak-menggambar-gunung-351a",
   "created": "2026-11-19T10:15:23.813Z",
-  "modified": "2026-11-19T10:24:57.795Z",
-  "status": "needs_script_approval",
+  "modified": "2026-11-27T06:45:49.397Z",
+  "status": "needs_audio",
   "idea": {
     "title": "Kenapa Ya Mamas Diajak Menggambar Gunung dan Pohon? Mengenal Allah Al-Mushawwir",
     "series": "kenapa-ya",
@@ -75,9 +75,104 @@
       "time": "2026-11-19T10:24:57.795Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-11-27T06:38:20.479Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 3 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-11-27T06:39:16.053Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 4 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-11-27T06:40:20.005Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 7 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-11-27T06:41:47.384Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 10 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-11-27T06:42:42.759Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 12 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-11-27T06:43:20.374Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-11-27T06:43:21.647Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-11-27T06:43:41.037Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-27T06:44:02.712Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-27T06:44:03.151Z",
+      "by": "sutradara",
+      "message": "Adegan 13 butuh aksi baru \"sleeping-on-drawing\" (Mochi berjalan pelan ke kertas gambar Mamas di karpet, berputar sekali lalu tidur meringkuk melingkar tepat di atas gambar matahari kuning, ekornya menutupi sebagian kertas, napas naik-turun pelan.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-27T06:44:03.153Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-11-27T06:44:46.058Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-27T06:44:47.269Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 14 adegan dengan suara AI gratis (adegan 5, 15 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-11-27T06:44:55.619Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/14)"
+    },
+    {
+      "time": "2026-11-27T06:45:06.468Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/14)"
+    },
+    {
+      "time": "2026-11-27T06:45:11.149Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/14)"
+    },
+    {
+      "time": "2026-11-27T06:45:29.065Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (4/14)"
+    },
+    {
+      "time": "2026-11-27T06:45:43.717Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 6 diisi suara AI (5/14)"
+    },
+    {
+      "time": "2026-11-27T06:45:49.397Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 7 diisi suara AI (6/14)"
     }
   ],
-  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
   "script": {
     "title": "Kenapa Ya Mamas Diajak Menggambar Gunung dan Pohon? Mengenal Allah Al-Mushawwir",
     "summary": "Mamas ingin menggambar Mochi lengkap dengan wajahnya. Ibu bercerita bahwa Allah Al-Mushawwir yang membentuk Mochi dan memberinya ruh (QS Al-Hasyr 59:24). Mamas lalu bertanya, bolehkah ia menggambar wajah Mochi dengan lengkap. Narator menyampaikan nasihat Ibnu Abbas kepada seorang pembuat gambar: kalau tetap ingin menggambar, gambarlah pohon dan benda yang tidak bernyawa (HR al-Bukhari 2225, semakna dalam Muslim 2110). Ibu menjelaskan dengan lembut bahwa ia senang menggambar yang tidak bernyawa. Ibu juga menyampaikan pesan sebagian ulama: kalau menggambar makhluk hidup, jangan dibuat lengkap dengan wajahnya. Kita tidak pernah menggambar Nabi, malaikat, apalagi Allah, dan pertanyaan lain soal gambar ditanyakan kepada ustadz. Mamas kemudian menggambar gunung, pohon, dan masjid, sementara Mochi malah tidur di atas gambar matahari. Episode ditutup dengan bertasbih bersama.",
@@ -97,13 +192,13 @@
       {
         "type": "story",
         "speaker": "narrator",
-        "narration": "Tiba-tiba Mochi melompat ke meja. Ia duduk tepat di atas kertas. Ekornya menyapu krayon sampai berjatuhan ke lantai. Ibu tersenyum, lalu duduk di samping Mamas.",
+        "narration": "Ibu tersenyum, lalu duduk di samping Mamas.",
         "visualDirection": "Ruang tamu, Mochi duduk santai di atas kertas, krayon berguling pelan ke lantai, Ibu duduk di samping Mamas sambil tersenyum lewat bahasa tubuhnya."
       },
       {
         "type": "story",
         "speaker": "mother",
-        "narration": "Hihi, modelnya malah duduk di kertas. Mas, siapa ya yang membentuk Mochi? Allah, kan? Allah membentuk tubuhnya, lalu memberinya ruh. Karena ada ruh, Mochi bisa bernapas, mengeong, dan berlari. Salah satu nama Allah adalah Al-Mushawwir. Artinya, Yang Maha Membentuk rupa. Yuk, Mas baca surat Al-Hasyr ayat dua puluh empat.",
+        "narration": "Mas, tahu tidak siapa yang membentuk Mochi? Allah, kan? Allah membentuk tubuhnya, lalu memberinya ruh. Karena ada ruh, Mochi bisa bernapas, mengeong, dan berlari. Salah satu nama Allah adalah Al-Mushawwir. Artinya, Yang Maha Membentuk rupa.",
         "visualDirection": "Ruang tamu, Ibu mengelus Mochi dengan lembut sambil berbicara kepada Mamas yang menyimak."
       },
       {
@@ -121,7 +216,7 @@
       {
         "type": "story",
         "speaker": "mamas",
-        "narration": "Bu, Mamas sudah mulai bikin bulatan kepalanya, lho. Kalau Mamas gambar wajah Mochi lengkap, boleh nggak? Mamas jadi penasaran.",
+        "narration": "Mamas gambar berarti bentuk rupa Mochi juga ya bu ?",
         "visualDirection": "Ruang tamu, Mamas memegang krayon sambil menatap Ibu dengan penasaran, di kertas ada satu bulatan kecil."
       },
       {
@@ -139,7 +234,7 @@
       {
         "type": "story",
         "speaker": "mother",
-        "narration": "Nah, Mas. Hanya Allah yang bisa memberi ruh. Karena itu, Ibu senang menggambar yang tidak bernyawa. Sebagian ulama juga berpesan, kalau menggambar makhluk hidup, jangan dibuat lengkap dengan wajahnya. Kita juga tidak pernah menggambar Nabi, malaikat, apalagi Allah. Kalau Mas ingin tahu lebih banyak, nanti kita tanya Pak Ustadz di masjid, ya.",
+        "narration": "Nah, Mas. Hanya Allah yang bisa memberi ruh. Jadi Mamas gambar yang tidak bernyawa saja ya, Mochinya tidak usah dulu. Sebagian ulama juga berpesan, kalau menggambar makhluk hidup, jangan dibuat lengkap dengan wajahnya. Kita juga tidak pernah menggambar Nabi, malaikat, apalagi Allah. Kalau Mas ingin tahu lebih banyak, nanti kita tanya Pak Ustadz di masjid, ya.",
         "visualDirection": "Ruang tamu, Ibu merangkul bahu Mamas dengan hangat, Mamas mengangguk pelan."
       },
       {
@@ -151,7 +246,7 @@
       {
         "type": "story",
         "speaker": "mamas",
-        "narration": "Mamas tahu! Gunung, pohon, dan masjid! Itu semua nggak punya ruh. Ayo, Mochi, geser sedikit, ya. Mamas mau menggambar!",
+        "narration": "Mamas tahu! Gunung, pohon, dan masjid! Mamas bisa gambar itu kan bu ? Gambar yang bagus dan keren.",
         "visualDirection": "Ruang tamu, Mamas mengangkat kertas baru dengan gembira, Mochi pindah perlahan ke ujung meja."
       },
       {
@@ -226,5 +321,552 @@
       "Pastikan pembahasan soal gambar makhluk bernyawa sudah sesuai sikap channel. Naskah sudah memakai kata 'sebagian ulama' dan mengajak bertanya ke ustadz. Naskah tidak memvonis kartun orang lain.",
       "Pastikan visual scene 8, 9, dan 14 benar-benar tanpa tokoh. Tidak boleh ada siluet manusia yang bisa dikira Ibnu Abbas atau laki-laki pembuat gambar."
     ]
-  }
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Assalamu'alaikum, adik-adik! Sore ini Mamas duduk di ruang tamu, memegang krayon baru warna-warni.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Allah Al-Mushawwir",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "drawing-with-crayon"
+        },
+        {
+          "character": "mochi",
+          "action": "playing"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ibu, lihat! Mamas mau menggambar Mochi. Lengkap pakai mata, hidung, kumis, dan mulut. Nanti Mamas tempel di dinding kamar!",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "drawing-with-crayon"
+        },
+        {
+          "character": "mother",
+          "action": "holding",
+          "heldItem": "milk-glass"
+        },
+        {
+          "character": "mochi",
+          "action": "grooming-tail",
+          "at": "Lengkap pakai mata"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mochi",
+          "expression": "calm"
+        },
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Ibu tersenyum, lalu duduk di samping Mamas.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "approaching",
+          "at": "lalu duduk"
+        },
+        {
+          "character": "mochi",
+          "action": "grooming-tail"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Mas, tahu tidak siapa yang membentuk Mochi? Allah, kan? Allah membentuk tubuhnya, lalu memberinya ruh. Karena ada ruh, Mochi bisa bernapas, mengeong, dan berlari. Salah satu nama Allah adalah Al-Mushawwir. Artinya, Yang Maha Membentuk rupa.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Yang Maha Membentuk Rupa",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "circling",
+          "at": "Mochi bisa bernapas"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Al-Mushawwir"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Huwallāhul-khāliqul-bāri'ul-muṣawwiru lahul-asmā'ul-ḥusnā, yusabbiḥu lahū mā fis-samāwāti wal-arḍ, wa huwal-'azīzul-ḥakīm.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "QS Al-Hasyr: 24",
+      "prayer": {
+        "arabic": "هُوَ اللّٰهُ الْخَالِقُ الْبَارِئُ الْمُصَوِّرُ لَهُ الْاَسْمَاۤءُ الْحُسْنٰىۗ يُسَبِّحُ لَهٗ مَا فِى السَّمٰوٰتِ وَالْاَرْضِۚ وَهُوَ الْعَزِيْزُ الْحَكِيْمُ",
+        "latin": "Huwallāhul-khāliqul-bāri'ul-muṣawwiru lahul-asmā'ul-ḥusnā, yusabbiḥu lahū mā fis-samāwāti wal-arḍ, wa huwal-'azīzul-ḥakīm.",
+        "meaning": "Dialah Allah Yang Menciptakan, Yang Mengadakan, Yang Membentuk rupa. Dia memiliki nama-nama yang terbaik. Apa yang di langit dan di bumi bertasbih kepada-Nya. Dialah Yang Mahaperkasa, Mahabijaksana. (QS Al-Hasyr 59:24)"
+      }
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya, Dialah Allah Yang Menciptakan, Yang Mengadakan, Yang Membentuk rupa. Dia punya nama-nama yang terbaik. Semua yang di langit dan di bumi bertasbih kepada-Nya. Dialah Yang Mahaperkasa, Mahabijaksana.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "cutaways": [
+        {
+          "background": "garden",
+          "at": "Semua yang di langit",
+          "until": "Dialah Yang Mahaperkasa"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Mamas gambar berarti bentuk rupa Mochi juga ya bu ?",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Dulu, ada seorang laki-laki datang kepada Ibnu Abbas, sahabat Nabi. Pekerjaannya membuat gambar makhluk bernyawa. Ibnu Abbas menyampaikan sabda Rasulullah ﷺ. Orang yang membuat gambar seperti itu, kelak akan diminta meniupkan ruh ke dalamnya. Padahal ia tidak akan pernah bisa.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "cutaways": [
+        {
+          "background": "desert",
+          "at": "Dulu, ada seorang",
+          "until": "Padahal ia tidak"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Padahal ia tidak"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Laki-laki itu sedih sekali. Lalu Ibnu Abbas menasihatinya dengan lembut. Kalau kamu tetap ingin menggambar, gambarlah pohon, dan apa saja yang tidak punya ruh.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "Gambarlah pohon",
+      "cutaways": [
+        {
+          "background": "desert",
+          "at": "Laki-laki itu",
+          "until": "dan apa saja"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "dan apa saja"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Nah, Mas. Hanya Allah yang bisa memberi ruh. Jadi Mamas gambar yang tidak bernyawa saja ya, Mochinya tidak usah dulu. Sebagian ulama juga berpesan, kalau menggambar makhluk hidup, jangan dibuat lengkap dengan wajahnya. Kita juga tidak pernah menggambar Nabi, malaikat, apalagi Allah. Kalau Mas ingin tahu lebih banyak, nanti kita tanya Pak Ustadz di masjid, ya.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Hanya Allah memberi ruh",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Mochinya tidak usah dulu"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "mosque",
+          "at": "nanti kita tanya",
+          "until": "di masjid, ya"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "nanti kita tanya"
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "speaker": "narrator",
+      "narration": "Adik-adik, menurut kalian, Mamas bisa menggambar apa saja, ya? Yang indah, tapi tidak punya ruh. Coba sebutkan satu!",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "screenText": "Gambar apa, ya?",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Mamas tahu! Gunung, pohon, dan masjid! Mamas bisa gambar itu kan bu ? Gambar yang bagus dan keren.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "drawing-with-crayon",
+          "at": "Gambar yang bagus"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Mamas bisa gambar"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas menggambar gunung biru, pohon hijau, dan masjid berkubah kuning. Di langit, ada matahari bulat yang besar. Eh, Mochi malah tidur melingkar di atas mataharinya! Mamas tertawa, \"Mochi, itu matahari, bukan bantal!\"",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "drawing-with-crayon"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping",
+          "at": "Mochi malah tidur"
+        }
+      ],
+      "requestedAction": {
+        "name": "sleeping-on-drawing",
+        "character": "mochi",
+        "description": "Mochi berjalan pelan ke kertas gambar Mamas di karpet, berputar sekali lalu tidur meringkuk melingkar tepat di atas gambar matahari kuning, ekornya menutupi sebagian kertas, napas naik-turun pelan."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Eh, Mochi"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Mamas tertawa"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Wah, indah sekali, Mas. Gunung, pohon, dan langit itu ciptaan Allah. Setiap kita menggambarnya, kita ingat kepada Allah dan bersyukur. Yuk, kita bertasbih bersama.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Setiap kita menggambarnya"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "mountain",
+          "at": "Gunung, pohon",
+          "until": "Setiap kita menggambarnya"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Subḥānallāhi wa biḥamdihī, subḥānallāhil-'aẓīm.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "سُبْحَانَ اللهِ وَبِحَمْدِهِ، سُبْحَانَ اللهِ الْعَظِيمِ",
+        "latin": "Subḥānallāhi wa biḥamdihī, subḥānallāhil-'aẓīm.",
+        "meaning": "Mahasuci Allah dan segala puji bagi-Nya, Mahasuci Allah Yang Mahaagung. (HR. al-Bukhari no. 6406; Muslim no. 2694)"
+      },
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        },
+        {
+          "character": "mother",
+          "action": "praying"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Artinya, Mahasuci Allah dan segala puji bagi-Nya, Mahasuci Allah Yang Mahaagung. Yuk, adik-adik, gambar alam ciptaan Allah sambil bersyukur. Wassalamu'alaikum!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Gambar alam, bersyukur",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "mountain",
+          "at": "Yuk, adik-adik",
+          "until": "Wassalamu'alaikum"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Kenapa Ya Mamas Menggambar Pohon? | Mengenal Allah Al-Mushawwir",
+    "description": "Kenapa ya kita diajak menggambar gunung dan pohon? Cerita islami anak tentang Allah Al-Mushawwir, Yang Maha Membentuk rupa dan memberi ruh.\n\nSore itu Mamas ingin menggambar Mochi, kucingnya, lengkap dengan wajahnya. Ibu bercerita bahwa Allah-lah yang membentuk Mochi lalu memberinya ruh. Narator menyampaikan nasihat Ibnu Abbas kepada seorang pembuat gambar. Akhirnya Mamas memilih menggambar gunung, pohon, dan masjid. Eh, Mochi malah tidur di atas gambar mataharinya!\n\nPelajaran hari ini:\n• Al-Mushawwir artinya Allah Yang Maha Membentuk rupa. Hanya Allah yang bisa memberi ruh.\n• Kita bisa menggambar alam dan benda tak bernyawa sambil mengingat Allah dan bersyukur.\n• Kalau ada pertanyaan agama, kita tanyakan kepada ustadz.\n\nDalil dalam video:\n• QS Al-Hasyr 59:24\n• Nasihat Ibnu Abbas: HR. al-Bukhari no. 2225; semakna dalam HR. Muslim no. 2110\n• Atsar Ibnu Abbas tentang kepala gambar: HR. al-Baihaqi dalam as-Sunan al-Kubra\n• Dzikir \"Subhanallahi wa bihamdihi, subhanallahil 'azhim\": HR. al-Bukhari no. 6406; Muslim no. 2694\n\nAyah dan Bunda, yuk temani si kecil menonton, lalu menggambar alam ciptaan Allah bersama. Rincian hukum gambar masih dibahas para ulama, jadi silakan tanyakan kepada ustadz yang terpercaya. Tonton juga episode lain dari seri Kenapa Ya.\n\n#CeritaIslamiAnak #AsmaulHusna #KenapaYa",
+    "tags": [
+      "cerita islami anak",
+      "kartun islami anak",
+      "kenapa ya",
+      "Al-Mushawwir",
+      "asmaul husna untuk anak",
+      "mengenal nama Allah untuk anak",
+      "QS Al-Hasyr ayat 24",
+      "nasihat Ibnu Abbas",
+      "hukum menggambar makhluk bernyawa untuk anak",
+      "menggambar pohon dan gunung",
+      "subhanallahi wa bihamdihi",
+      "dzikir anak",
+      "belajar islam anak 7-10 tahun",
+      "Mamas dan Ibu",
+      "cerita anak muslim bahasa Indonesia"
+    ],
+    "thumbnailText": "Kenapa Gambar Pohon?"
+  },
+  "audioPerScene": [
+    "audio/kenapa-ya-mamas-diajak-menggambar-gunung-351a-adegan-1-ai-mwym9mm8.wav",
+    "audio/kenapa-ya-mamas-diajak-menggambar-gunung-351a-adegan-2-ai-mwym9uzn.wav",
+    "audio/kenapa-ya-mamas-diajak-menggambar-gunung-351a-adegan-3-ai-mwym9ylo.wav",
+    "audio/kenapa-ya-mamas-diajak-menggambar-gunung-351a-adegan-4-ai-mwymacfb.wav",
+    null,
+    "audio/kenapa-ya-mamas-diajak-menggambar-gunung-351a-adegan-6-ai-mwymanqb.wav",
+    "audio/kenapa-ya-mamas-diajak-menggambar-gunung-351a-adegan-7-ai-mwymas44.wav",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "aiVoiceModels": {
+    "audio/kenapa-ya-mamas-diajak-menggambar-gunung-351a-adegan-1-ai-mwym9mm8.wav": "gemini-2.5-flash-preview-tts",
+    "audio/kenapa-ya-mamas-diajak-menggambar-gunung-351a-adegan-2-ai-mwym9uzn.wav": "gemini-2.5-flash-preview-tts",
+    "audio/kenapa-ya-mamas-diajak-menggambar-gunung-351a-adegan-3-ai-mwym9ylo.wav": "gemini-2.5-flash-preview-tts",
+    "audio/kenapa-ya-mamas-diajak-menggambar-gunung-351a-adegan-4-ai-mwymacfb.wav": "gemini-2.5-flash-preview-tts",
+    "audio/kenapa-ya-mamas-diajak-menggambar-gunung-351a-adegan-6-ai-mwymanqb.wav": "gemini-2.5-flash-preview-tts",
+    "audio/kenapa-ya-mamas-diajak-menggambar-gunung-351a-adegan-7-ai-mwymas44.wav": "gemini-2.5-flash-preview-tts"
+  },
+  "recordingMode": "per-scene"
 }
