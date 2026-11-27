@@ -1,7 +1,7 @@
 {
   "id": "semut-kecil-berteriak-ayo-masuk-sarang-k-12dd",
   "created": "2026-11-19T05:11:18.638Z",
-  "modified": "2026-11-26T06:39:38.376Z",
+  "modified": "2026-11-26T10:53:40.236Z",
   "status": "needs_video_approval",
   "idea": {
     "title": "Semut Kecil Berteriak, \"Ayo Masuk Sarang!\" Kisah Lembah Semut di Surat An-Naml",
@@ -238,6 +238,16 @@
       "time": "2026-11-26T06:39:38.376Z",
       "by": "video-creator",
       "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-26T10:52:17.614Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"lifting-plate-carefully\" sudah tersedia untuk adegan 6; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-26T10:53:40.235Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"lifting-water-dipper\" sudah tersedia untuk adegan 2; klik \"Pakai di adegan\" di halaman Aksi Baru"
     }
   ],
   "statusNote": "Video siap ditonton & disetujui",

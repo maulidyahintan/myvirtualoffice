@@ -15,10 +15,9 @@
       "scene": 3
     }
   ],
-  "status": "ready",
+  "status": "approved",
   "created": "2026-11-26T06:37:47.141Z",
-  "updated": "2026-11-26T10:31:58.974Z",
-  "note": "Menyesuaikan aksi dengan versi proyek terbaru (ada bentrokan dengan aksi atau fitur lain)…",
-  "branch": "action/covering-mouth-with-hand",
+  "updated": "2026-11-26T10:33:04.204Z",
+  "note": "Sudah digabung ke proyek dan siap dipakai Sutradara.",
   "sample": "aksi-covering-mouth-with-hand.mp4"
 }

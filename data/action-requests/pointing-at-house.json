@@ -1,0 +1,16 @@
+{
+  "name": "pointing-at-house",
+  "description": "Ali menoleh ragu lalu menunjuk pelan ke arah rumah di belakang Mamas, bahu sedikit terangkat.",
+  "characters": [
+    "friend"
+  ],
+  "scenes": [
+    {
+      "episodeId": "ibu-memanggil-mamas-pura-pura-tidak-deng-35b0",
+      "scene": 4
+    }
+  ],
+  "status": "requested",
+  "created": "2026-11-27T06:38:37.647Z",
+  "updated": "2026-11-27T06:38:37.647Z"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "jumping-into-lap",
+  "description": "Mochi mengeong, lalu melompat ringan ke pangkuan Ibu yang duduk di tepi kasur, berputar sekali dan duduk manis sambil mengibaskan ekor.",
+  "characters": [
+    "mochi"
+  ],
+  "scenes": [
+    {
+      "episodeId": "ibu-memanggil-mamas-pura-pura-tidak-deng-35b0",
+      "scene": 13
+    }
+  ],
+  "status": "requested",
+  "created": "2026-11-27T06:38:37.647Z",
+  "updated": "2026-11-27T06:38:37.647Z"
+}

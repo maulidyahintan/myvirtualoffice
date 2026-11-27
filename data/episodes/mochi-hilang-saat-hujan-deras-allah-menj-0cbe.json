@@ -1,7 +1,7 @@
 {
   "id": "mochi-hilang-saat-hujan-deras-allah-menj-0cbe",
   "created": "2026-11-19T05:11:18.638Z",
-  "modified": "2026-11-26T10:31:39.042Z",
+  "modified": "2026-11-26T10:57:08.815Z",
   "status": "needs_video_approval",
   "idea": {
     "title": "Mochi Hilang Saat Hujan Deras! Allah Menjaga Semua Makhluk-Nya",
@@ -248,6 +248,21 @@
       "time": "2026-11-26T10:31:39.042Z",
       "by": "pembuat-aksi",
       "message": "Aksi baru \"chasing-leaf\" sudah tersedia untuk adegan 1; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-26T10:54:33.378Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"chasing-leaf-over-fence\" sudah tersedia untuk adegan 2; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-26T10:55:57.893Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"falling-into-puddle\" sudah tersedia untuk adegan 11; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-26T10:57:08.815Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"drinking-from-bowl\" sudah tersedia untuk adegan 10; klik \"Pakai di adegan\" di halaman Aksi Baru"
     }
   ],
   "statusNote": "Video siap ditonton & disetujui",
