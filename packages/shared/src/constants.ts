@@ -171,6 +171,8 @@ export const SCENE_PROPS = [
  * leaf are drawn with it).
  * Mochi only: wandering-lost (soaking wet and lost, walks slowly and uncertainly while turning its head to the left
  * and then to the right, stops, trembles softly with drops dripping off its fur, then gives a small sad meow).
+ * Mamas only: waving-goodbye (faces Ali, raises one hand high and waves it slowly left and right a few times,
+ * cheerfully bobbing a little on tiptoe, saying goodbye before going home).
  */
 export const ACTIONS = [
   'holding',
@@ -232,6 +234,7 @@ export const ACTIONS = [
   'lifting-plate-carefully',
   'chasing-leaf-over-fence',
   'wandering-lost',
+  'waving-goodbye',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;
