@@ -86,8 +86,39 @@ const ARABIC_WORDS =
 const INDONESIAN_WORDS =
   /\b(yuk|ayo|mari|artinya|supaya|agar|kita|kami|adik|berdoa|baca|bacalah|kata|yang|dan|untuk|aku|kamu|tunjukilah|lindungilah|ampunilah|berilah|jangan|dengan|tidak|ini|itu|sebelum|sesudah|setelah|mamas|ibu)\b/gi;
 
+/**
+ * Honorifics said after a name inside an Indonesian sentence ("Rasulullah shallallāhu 'alaihi wa sallam",
+ * "Allah subhānahu wa ta'ālā"). They are part of everyday speech, not a recitation to be recorded, so the
+ * AI voice may read them. Each phrase lists its words as spelling variants.
+ */
+const HONORIFIC_PHRASES: string[][][] = [
+  [['shallallahu', 'shalallahu', 'shollallahu', 'sallallahu', 'salallahu'], ['alaihi'], ['wa'], ['sallam', 'salam']],
+  [['subhanahu'], ['wa'], ['taala']],
+  [['radhiyallahu', 'radiyallahu'], ['anhuma', 'anhum', 'anhu', 'anha']],
+  [['alaihis', 'alaihi'], ['salam', 'sallam']],
+];
+
+/** Apostrophes and combining marks that may sit between the letters of a transliterated word. */
+const LETTER_GAP = String.raw`[\p{M}'‘’ʿʾ]*`;
+
+/** A word matched letter by letter, whatever marks or apostrophes the transliteration adds. */
+const looseWord = (word: string) => [...word].map((letter) => letter + LETTER_GAP).join('');
+
+const HONORIFICS = new RegExp(
+  HONORIFIC_PHRASES.map(
+    (phrase) => String.raw`(?<!\p{L})` + phrase.map((variants) => `(?:${variants.map(looseWord).join('|')})`).join(String.raw`[\s'‘’ʿʾ-]*`) + String.raw`(?![\p{L}\p{M}])`,
+  ).join('|'),
+  'giu',
+);
+
+/** The text without honorifics; decomposed first so marked letters (ā = a + mark) match the plain spelling. */
+function withoutHonorifics(text: string): string {
+  return text.normalize('NFD').replace(HONORIFICS, ' ').normalize('NFC');
+}
+
 function hasArabicRecitation(text: string): boolean {
-  return ARABIC_MARKS.test(text) || (text.match(ARABIC_WORDS)?.length ?? 0) >= 2;
+  const spoken = withoutHonorifics(text);
+  return ARABIC_MARKS.test(spoken) || (spoken.match(ARABIC_WORDS)?.length ?? 0) >= 2;
 }
 
 const indonesianWords = (text: string) => text.match(INDONESIAN_WORDS)?.length ?? 0;

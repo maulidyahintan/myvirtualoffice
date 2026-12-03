@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { ACTIONS, DEFAULT_CHARACTER_LOOKS } from './constants.ts';
 import type { AppConfig } from './types.ts';
-import { CHILD_ONLY_ACTIONS, MOCHI_ONLY_ACTIONS, canPerform, characterLooks, faceStyleOf } from './channel.ts';
+import { CHILD_ONLY_ACTIONS, MOCHI_ONLY_ACTIONS, canPerform, characterLooks, faceStyleOf, mixesArabicAndIndonesian, needsHumanVoice } from './channel.ts';
 
 describe('canPerform', () => {
   it('lets Mochi do its own actions and play', () => {
@@ -306,5 +306,29 @@ describe('faceStyleOf', () => {
   it('draws characters faceless unless the owner chose faces', () => {
     expect(faceStyleOf({} as AppConfig)).toBe('faceless');
     expect(faceStyleOf({ faceStyle: 'faces' } as AppConfig)).toBe('faces');
+  });
+});
+
+describe('needsHumanVoice with honorifics', () => {
+  const story = (narration: string) => ({ type: 'story' as const, narration });
+
+  it('lets the AI voice read a sentence whose only Arabic is the salawat after Rasulullah', () => {
+    const scene = story("Ibu jelaskan pelan-pelan, ya. Rasulullah shallallāhu 'alaihi wa sallam bersabda, mimpi yang baik datangnya dari Allah.");
+    expect(needsHumanVoice(scene)).toBe(false);
+    expect(mixesArabicAndIndonesian(scene)).toBe(false);
+  });
+
+  it.each([
+    'Nabi Muhammad sallallahu alaihi wasallam sangat sayang anak-anak.',
+    'Allah subhānahu wa ta‘ālā Maha Melihat.',
+    "Abu Bakar radhiyallāhu 'anhu adalah sahabat Nabi.",
+    "Nabi Musa 'alaihis-salām berdoa kepada Allah.",
+  ])('does not count the honorific in "%s" as a recitation', (narration) => {
+    expect(needsHumanVoice(story(narration))).toBe(false);
+  });
+
+  it('still asks for a human voice when a real recitation follows the honorific', () => {
+    const scene = story("Rasulullah shallallāhu 'alaihi wa sallam mengajarkan: A'ūdzu billāhi minasy-syaithānir-rajīm.");
+    expect(needsHumanVoice(scene)).toBe(true);
   });
 });
