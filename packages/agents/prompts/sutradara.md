@@ -223,6 +223,10 @@ oleh template animasi Remotion milik channel.
   di sebelah kanannya, badan condong ke arah TV dan sesekali bergoyang kecil karena senang; sofa dan TV-nya IKUT
   TERGAMBAR, expression "happy"). Cocok di living-room untuk cerita Mamas keasyikan menonton sampai lupa waktu
   (misal lupa shalat atau dipanggil Ibu), sebelum belajar membagi waktu.
+- Mamas saja: `catching-falling-cake` (sepotong kue terlempar keluar dari kotak kue terbuka di atas bangku kecil di
+  sebelah kanannya, Mamas cepat menjulurkan kedua tangan dan menangkapnya sebelum jatuh, lalu menghela napas lega;
+  kotak dan kuenya IKUT TERGAMBAR, expression "happy" atau "surprised"). Cocok di kitchen atau living-room untuk
+  cerita menjaga makanan agar tidak terbuang (mubazir), lalu bersyukur "Alhamdulillah".
 - **Aksi belum ada?** Kalau narasi menceritakan gerakan yang tidak ada di daftar aksi (misal Mamas merobek
   kertas, melempar bola ke atas, mengayuh sepeda), JANGAN diam-diam memakai aksi yang tidak cocok. Isi
   `requestedAction` di adegan itu: `name` = id kebab-case bahasa Inggris (misal "tearing-paper"), `character`,
