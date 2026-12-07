@@ -1,0 +1,16 @@
+{
+  "name": "lifting-book-high",
+  "description": "Mamas cepat-cepat mengangkat buku Iqra tinggi-tinggi dengan kedua tangan di atas kepala supaya tidak diduduki kucing, lalu tertawa kecil.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8",
+      "scene": 5
+    }
+  ],
+  "status": "requested",
+  "created": "2026-11-27T06:47:26.164Z",
+  "updated": "2026-11-27T06:47:26.164Z"
+}

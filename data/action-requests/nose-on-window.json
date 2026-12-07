@@ -1,0 +1,16 @@
+{
+  "name": "nose-on-window",
+  "description": "Mochi berdiri di ambang jendela kamar, menempelkan hidungnya ke kaca dengan penasaran sambil ekornya bergoyang pelan, lalu menoleh ke Mamas.",
+  "characters": [
+    "mochi"
+  ],
+  "scenes": [
+    {
+      "episodeId": "ali-cerita-hantu-di-sekolah-mamas-jadi-t-30ae",
+      "scene": 8
+    }
+  ],
+  "status": "requested",
+  "created": "2026-11-28T23:35:30.541Z",
+  "updated": "2026-11-28T23:35:30.541Z"
+}

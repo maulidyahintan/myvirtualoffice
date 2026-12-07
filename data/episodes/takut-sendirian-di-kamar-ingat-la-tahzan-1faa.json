@@ -1,7 +1,7 @@
 {
   "id": "takut-sendirian-di-kamar-ingat-la-tahzan-1faa",
   "created": "2026-11-23T06:56:05.223Z",
-  "modified": "2026-11-26T07:23:02.575Z",
+  "modified": "2026-11-27T08:31:44.092Z",
   "status": "scheduled",
   "idea": {
     "title": "Takut Sendirian di Kamar? Ingat \"La Tahzan, Innallaha Ma'ana\"",
@@ -182,6 +182,21 @@
       "time": "2026-11-26T07:23:02.575Z",
       "by": "channel-manager",
       "message": "Terjadwal di Facebook 2026-11-26T11:30:00.000Z: https://www.facebook.com/reel/2458766914649938"
+    },
+    {
+      "time": "2026-11-27T08:31:28.040Z",
+      "by": "pemilik",
+      "message": "Minta unggah ulang ke Facebook sekarang"
+    },
+    {
+      "time": "2026-11-27T08:31:30.259Z",
+      "by": "channel-manager",
+      "message": "Mengunggah ulang ke Page Facebook sekarang (postingan baru, yang lama tetap)"
+    },
+    {
+      "time": "2026-11-27T08:31:44.092Z",
+      "by": "channel-manager",
+      "message": "Diunggah ulang di Facebook: https://www.facebook.com/reel/2028379261191401"
     }
   ],
   "statusNote": "Terjadwal tayang 2026-11-26T11:30:00.000Z",
@@ -573,5 +588,13 @@
     "kind": "reel",
     "publishTime": "2026-11-26T11:30:00.000Z",
     "pageId": "1383005048238430"
-  }
+  },
+  "facebookReposts": [
+    {
+      "videoId": "2028379261191401",
+      "url": "https://www.facebook.com/reel/2028379261191401",
+      "kind": "reel",
+      "at": "2026-11-27T08:31:44.090Z"
+    }
+  ]
 }

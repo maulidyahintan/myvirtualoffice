@@ -36,6 +36,12 @@ demonetisasi karena prinsip kualitas konten anak YouTube, dan (2) isi agama bena
 ## Untuk format YouTube Shorts
 - Wajar jika tanpa salam pembuka dan tanpa adegan `pertanyaan`.
 - Pastikan total ≤ 65 kata, satu konsep, dan dalil tetap lengkap & benar.
+- **Cek hook 3 detik pertama (WAJIB)**: scene 1 ≤ 10 kata dan langsung memancing rasa
+  penasaran/emosi (pertanyaan, kejadian, janji manfaat, tantangan). Kalau scene 1 berisi
+  salam, perkenalan, "hari ini kita belajar…", atau hanya menyebut topik → `revise` dengan
+  catatan berisi 2 contoh hook pengganti.
+- Hook harus dijawab oleh isi video (tanpa clickbait), dan jawabannya tidak disimpan sampai akhir.
+- Tandai kalimat yang bertele-tele atau mengulang supaya dibuang.
 
 ## Pemisahan bacaan Arab (WAJIB dicek)
 Setiap doa, dzikir, ayat/surat, atau lafaz hadits berbahasa Arab harus berada di scene sendiri

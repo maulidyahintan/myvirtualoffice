@@ -1,0 +1,861 @@
+{
+  "id": "lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55",
+  "created": "2026-11-29T05:41:30.714Z",
+  "modified": "2026-12-07T10:21:12.278Z",
+  "status": "needs_audio",
+  "idea": {
+    "title": "Lantai Bergoyang! Mamas Takut Gempa, Ibu Ajak Merunduk dan Mengingat Allah",
+    "series": "kisah-sebelum-tidur",
+    "age": "4-6",
+    "moralMessage": "Saat gempa, kita tidak panik. Kita merunduk, melindungi kepala, dan berpegangan. Hati jadi tenang dengan mengingat Allah (QS. Ar-Ra'd: 28). Setelah itu kita bersyukur karena Allah menjaga kita.",
+    "format": "standard",
+    "reason": "Tema 'takut + menenangkan' adalah tema terkuat kita: video 'Takut Gelap' ditonton rata-rata 79%. Video simulasi gempa di TK mendapat sekitar 20.000 views per hari walaupun kualitasnya rendah, dan belum ada versi cerita islami. Gempa juga kejadian nyata yang sering dialami anak Indonesia. Dibuat sebagai video panjang supaya menambah jam tonton YPP, dengan pembuka langsung ke masalah.",
+    "references": [
+      "https://www.youtube.com/watch?v=quWAHHKz7n4",
+      "https://www.youtube.com/watch?v=0SaQ0g8s_Po",
+      "QS. Ar-Ra'd: 28",
+      "Panduan BMKG: merunduk, lindungi kepala, berpegangan"
+    ]
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-11-29T05:41:30.714Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-03T11:16:05.455Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-03T11:16:06.425Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-03T11:17:32.685Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-03T11:17:33.273Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-03T11:17:56.743Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-03T11:17:57.253Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-07T06:27:46.605Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 3 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-07T06:28:28.666Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 7 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-07T06:29:20.716Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 12 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-07T06:29:55.218Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-07T06:29:55.899Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-07T06:30:09.358Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-07T06:30:43.167Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-07T06:30:43.656Z",
+      "by": "sutradara",
+      "message": "Adegan 2 butuh aksi baru \"dashing-under-desk\" (Mochi terlonjak kaget lalu berlari cepat tapi lembut menyelinap ke kolong meja belajar kayu, meringkuk di bawahnya sambil mengintip keluar; meja belajarnya ikut tergambar.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-07T06:30:43.657Z",
+      "by": "sutradara",
+      "message": "Adegan 5 butuh aksi baru \"ducking-under-desk\" (Mamas berjongkok merunduk di bawah meja belajar kayu yang kokoh, satu tangan menutupi kepala dan tangan lain memegang kaki meja erat-erat; meja ikut tergambar, Ibu merunduk di sampingnya.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-07T06:30:43.658Z",
+      "by": "sutradara",
+      "message": "Adegan 16 butuh aksi baru \"covering-head-with-paws\" (Mochi meringkuk di ujung kasur dengan ekor melingkar, lalu menutup kepalanya dengan kedua kaki depan seperti sedang latihan berlindung saat gempa, sesekali mengintip lucu dari sela kakinya.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-07T06:30:43.659Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-07T10:19:42.193Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-07T10:19:43.116Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 14 adegan dengan suara AI gratis (adegan 13, 15 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-07T10:19:52.180Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/14)"
+    },
+    {
+      "time": "2026-12-07T10:20:01.034Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/14)"
+    },
+    {
+      "time": "2026-12-07T10:20:07.150Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/14)"
+    },
+    {
+      "time": "2026-12-07T10:20:18.536Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (4/14)"
+    },
+    {
+      "time": "2026-12-07T10:21:12.276Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 5 diisi suara AI (5/14)"
+    },
+    {
+      "time": "2026-12-07T10:21:12.278Z",
+      "by": "pengisi-suara",
+      "message": "5 adegan diisi suara AI · berhenti: Episode ini sudah memakai suara model utama, dan jatahnya habis hari ini; supaya suaranya tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 39 menit lagi) · rekam sendiri adegan 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16"
+    }
+  ],
+  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
+  "script": {
+    "title": "Lantai Bergoyang! Mamas Takut Gempa, Ibu Ajak Merunduk dan Mengingat Allah",
+    "summary": "Malam hari, lantai kamar Mamas tiba-tiba bergoyang karena gempa. Mamas panik dan mau lari keluar. Ibu menahannya dengan lembut lalu mengajak merunduk di bawah meja, melindungi kepala, dan berpegangan. Mochi ternyata sudah merunduk lebih dulu. Sambil menunggu, Ibu dan Mamas berdoa kepada Allah. Setelah guncangan berhenti, mereka keluar ke teras pelan-pelan, dan alhamdulillah semua selamat. Saat mau tidur, Mamas masih deg-degan. Ibu mengingatkan bahwa hati menjadi tenang dengan mengingat Allah (QS. Ar-Ra'd: 28). Mereka bersyukur, membaca doa tidur, lalu tidur dengan tenang.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Assalamu'alaikum, adik-adik! Malam itu, Mamas sedang menyusun balok di kamar. Tiba-tiba, lantai bergoyang!",
+        "visualDirection": "bedroom-night: Mamas duduk di lantai kamar dengan menara balok, Mochi tidur di dekatnya, lalu kamar mulai bergoyang pelan."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Lampu kamar berayun-ayun. Balok-balok Mamas runtuh. Buku-buku jatuh dari rak. Mochi mengeong kaget, lalu melesat masuk ke kolong meja belajar.",
+        "visualDirection": "bedroom-night: lampu gantung berayun pelan, balok berjatuhan, buku jatuh dari rak, Mochi berlari ke bawah meja belajar; guncangan digambarkan lembut, tanpa kedip cepat."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ibu! Ibu! Lantainya goyang! Mamas takut!",
+        "visualDirection": "bedroom-night: Mamas berdiri panik dan berlari ke arah pintu kamar, Ibu masuk dari pintu."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Mas, berhenti dulu! Jangan lari, ya. Lantainya sedang goyang. Kalau lari, Mamas bisa jatuh atau tertimpa barang. Ayo ikut Ibu. Kita merunduk di bawah meja yang kuat, lindungi kepala dengan tangan, dan pegangan kaki meja erat-erat.",
+        "visualDirection": "bedroom-night: Ibu memegang tangan Mamas dengan lembut dan menunjuk meja belajar yang kokoh."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas merunduk di samping Ibu. Tangan kecilnya menutup kepala. Eh, ternyata Mochi sudah di situ duluan! Ekornya melingkar, kepalanya ditutup dengan kedua kaki depan. Mochi pintar juga, ya! Lampu masih berayun, tapi meja melindungi mereka.",
+        "visualDirection": "bedroom-night: Ibu dan Mamas merunduk di bawah meja sambil melindungi kepala dan memegang kaki meja; Mochi di sebelah mereka menutup kepala dengan kaki depannya, lucu."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Sambil menunggu, kita ingat Allah, ya, Mas. Allah yang menjaga kita, di mana pun kita berada. Ayo bilang pelan-pelan: Ya Allah, lindungi kami.",
+        "visualDirection": "bedroom-night: di bawah meja, Ibu merangkul Mamas dengan satu tangan dan berbisik menenangkan."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ya Allah, lindungi kami. Ya Allah, lindungi kami. Bu, Mamas masih takut.",
+        "visualDirection": "bedroom-night: Mamas memegang kaki meja erat-erat sambil berdoa, tubuhnya merapat ke Ibu."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Pelan-pelan, goyangannya berhenti. Kamar jadi sunyi. Ibu menggandeng Mamas keluar ke teras dengan hati-hati. Mereka memakai sandal dan berjalan, tidak berlari. Para tetangga juga keluar dengan tenang. Ali melambai dari rumah sebelah. Alhamdulillah, semua selamat.",
+        "visualDirection": "house-front malam hari: Ibu menggandeng Mamas yang memakai sandal di teras, Mochi di gendongan Ibu, Ali melambai dari halaman rumah sebelah; suasana tenang."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Bu, Mamas masih deg-degan. Dada Mamas dug-dug-dug. Kalau nanti goyang lagi, gimana? Mamas jadi tidak bisa tidur.",
+        "visualDirection": "bedroom-night: kamar sudah rapi kembali, Mamas berbaring di kasur sambil memandang lampu, Ibu duduk di tepi kasur."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Tidak apa-apa merasa takut, Mas. Semua orang juga bisa takut. Tadi Mamas sudah hebat. Mamas tidak jadi lari. Mamas merunduk, melindungi kepala, dan berpegangan. Mamas juga ingat Allah. Nah, sekarang Ibu mau tanya.",
+        "visualDirection": "bedroom-night: Ibu mengusap kepala Mamas dengan lembut, Mochi naik ke ujung kasur."
+      },
+      {
+        "type": "question",
+        "speaker": "narrator",
+        "narration": "Adik-adik, menurut kalian, apa yang bisa membuat hati Mamas tenang lagi? Ayo, coba pikirkan dulu...",
+        "visualDirection": "bedroom-night: Mamas memiringkan kepala seperti berpikir, cahaya lampu tidur redup dan hangat."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Hati jadi tenang kalau kita mengingat Allah. Allah sendiri yang berfirman di dalam Al-Qur'an, surat Ar-Ra'd ayat dua puluh delapan.",
+        "visualDirection": "bedroom-night: Ibu tersenyum memberi semangat, Mamas duduk bersila di kasur siap membaca."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Alladzīna āmanū wa taṭma'innu qulūbuhum bidzikrillāh. Alā bidzikrillāhi taṭma'innul qulūb.",
+        "visualDirection": "bedroom-night: Mamas membaca ayat dengan tangan di pangkuan, suasana hening dan tenang."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, ingatlah, hanya dengan mengingat Allah hati menjadi tenang. Allah Maha Melihat, Mas. Allah tahu Mamas sedang takut. Jadi kalau ada gempa, kita tidak panik. Merunduk, lindungi kepala, berpegangan, lalu ingat Allah. Setelah aman, kita bersyukur, alhamdulillah. Yuk, sekarang kita baca doa tidur bersama.",
+        "visualDirection": "bedroom-night: Ibu memeluk Mamas, Mamas mulai tersenyum dan berbaring, Ibu menyelimutinya."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Bismikallāhumma amūtu wa aḥyā.",
+        "visualDirection": "bedroom-night: Mamas berbaring miring ke kanan dengan mata terpejam, Ibu duduk di sampingnya."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Artinya, dengan nama-Mu ya Allah, aku mati dan aku hidup. Mochi melompat ke kasur, lalu menutup kepalanya dengan kaki lagi, seperti latihan gempa. Mamas tertawa kecil. Tak lama, Mamas tertidur dengan tenang. Adik-adik, ingat ya, kalau ada gempa, jangan panik dan ingat Allah. Wassalamu'alaikum!",
+        "visualDirection": "bedroom-night: Mochi meringkuk di kaki Mamas sambil menutup kepala dengan kakinya, Mamas tertidur pulas, lampu tidur meredup perlahan."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "الَّذِينَ آمَنُوا وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ اللَّهِ ۗ أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ",
+        "latin": "Alladzīna āmanū wa taṭma'innu qulūbuhum bidzikrillāh. Alā bidzikrillāhi taṭma'innul qulūb.",
+        "translation": "(Yaitu) orang-orang yang beriman dan hati mereka menjadi tenang dengan mengingat Allah. Ingatlah, hanya dengan mengingat Allah hati menjadi tenang.",
+        "source": "QS. Ar-Ra'd [13]: 28"
+      },
+      {
+        "type": "doa",
+        "arabicText": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+        "latin": "Bismikallāhumma amūtu wa aḥyā.",
+        "translation": "Dengan nama-Mu ya Allah, aku mati dan aku hidup.",
+        "source": "HR. al-Bukhari no. 6324, dari Hudzaifah bin al-Yaman radhiyallahu 'anhu"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Syariat aman. Tidak ada gambar Nabi, sahabat, atau malaikat. Dua dalil sudah punya sumber yang spesifik dan setahu saya benar. Ayat dibaca oleh mamas (scene 13). Doa dan ayat berbahasa Arab sudah punya scene sendiri tanpa terjemah (scene 13 dan 15).",
+      "Arahan visual bertentangan dengan aturan tokoh tanpa wajah. Scene 12 'Ibu tersenyum', scene 14 'Mamas mulai tersenyum', dan scene 15 'mata terpejam' mengandaikan mulut dan mata. Ganti dengan bahasa tubuh, misalnya 'bahu Mamas mulai rileks', 'Ibu mengangguk memberi semangat', 'Mamas berbaring diam, siap tidur'.",
+      "Scene 4: kalimat 'Kita merunduk di bawah meja yang kuat, lindungi kepala dengan tangan, dan pegangan kaki meja erat-erat.' lebih dari 12 kata. Pecah jadi tiga kalimat: 'Kita merunduk di bawah meja. Lindungi kepala dengan tangan. Pegang kaki meja erat-erat.'",
+      "Scene 9 vs 14: Mamas bertanya 'Kalau nanti goyang lagi, gimana?' tapi tidak dijawab langsung. Di scene 14, tambahkan satu kalimat singkat, misalnya 'Kalau goyang lagi, kita lakukan hal yang sama, ya.' Pertanyaan anak jadi terjawab, dan jawabannya juga mengingatkan bahwa gempa susulan memang bisa terjadi.",
+      "Scene 14: 'Artinya, ingatlah, hanya dengan mengingat Allah hati menjadi tenang' hanya menerjemahkan bagian akhir ayat, padahal Mamas membaca ayat lengkap. Tulis 'Di akhir ayat itu, artinya: ...' supaya tidak dianggap terjemah lengkap.",
+      "Opsional: Mochi menutup kepala dengan kaki depan (scene 5 dan 16) itu lucu, tapi jelas khayalan. Masih bisa diterima sebagai humor, asal narator tidak menyampaikannya sebagai fakta tentang kucing."
+    ],
+    "humanCheck": [
+      "Dalil 1: QS. Ar-Ra'd [13]: 28. Cek teks Arab 'الَّذِينَ آمَنُوا وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ اللَّهِ ۗ أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ', latinnya, dan terjemahnya terhadap mushaf atau terjemah Kemenag.",
+      "Dalil 2: Doa sebelum tidur 'بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا' (Bismikallāhumma amūtu wa aḥyā), sumbernya HR. al-Bukhari no. 6324 dari Hudzaifah bin al-Yaman. Cek nomor hadits dan perawinya (lafaz serupa juga ada dari Abu Dzar di al-Bukhari no. 6325).",
+      "Panduan keselamatan gempa: merunduk di bawah meja kuat, lindungi kepala, berpegangan, keluar setelah guncangan berhenti, pakai alas kaki, dan jangan berlari. Pastikan sesuai anjuran BMKG/BNPB untuk anak.",
+      "Pastikan nada cerita tidak terlalu menakutkan untuk anak 4–6 tahun, terutama penonton yang pernah mengalami gempa. Cek juga bahwa animasi guncangan lembut, tanpa suara keras atau kedip cepat.",
+      "Pastikan semua visual yang dihasilkan tetap tanpa wajah (tanpa mata dan senyum) sesuai pedoman channel."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Assalamu'alaikum, adik-adik! Malam itu, Mamas sedang menyusun balok di kamar. Tiba-tiba, lantai bergoyang!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Lantai bergoyang!",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "stacking-blocks"
+        },
+        {
+          "character": "mamas",
+          "action": "startled",
+          "at": "Tiba-tiba"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Tiba-tiba"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Lampu kamar berayun-ayun. Balok-balok Mamas runtuh. Buku-buku jatuh dari rak. Mochi mengeong kaget, lalu melesat masuk ke kolong meja belajar.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "surprised",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "blocks-collapsing",
+          "at": "Balok-balok"
+        },
+        {
+          "character": "mochi",
+          "action": "startled",
+          "at": "Mochi mengeong"
+        }
+      ],
+      "requestedAction": {
+        "name": "dashing-under-desk",
+        "character": "mochi",
+        "description": "Mochi terlonjak kaget lalu berlari cepat tapi lembut menyelinap ke kolong meja belajar kayu, meringkuk di bawahnya sambil mengintip keluar; meja belajarnya ikut tergambar."
+      }
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ibu! Ibu! Lantainya goyang! Mamas takut!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "surprised",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "startled"
+        },
+        {
+          "character": "mother",
+          "action": "approaching",
+          "at": "Lantainya goyang"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "crying",
+          "at": "Mamas takut"
+        },
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Mas, berhenti dulu! Jangan lari, ya. Lantainya sedang goyang. Kalau lari, Mamas bisa jatuh atau tertimpa barang. Ayo ikut Ibu. Kita merunduk di bawah meja yang kuat, lindungi kepala dengan tangan, dan pegangan kaki meja erat-erat.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "Jangan lari!",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Ayo ikut Ibu"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas merunduk di samping Ibu. Tangan kecilnya menutup kepala. Eh, ternyata Mochi sudah di situ duluan! Ekornya melingkar, kepalanya ditutup dengan kedua kaki depan. Mochi pintar juga, ya! Lampu masih berayun, tapi meja melindungi mereka.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Merunduk, lindungi kepala",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        }
+      ],
+      "requestedAction": {
+        "name": "ducking-under-desk",
+        "character": "mamas",
+        "description": "Mamas berjongkok merunduk di bawah meja belajar kayu yang kokoh, satu tangan menutupi kepala dan tangan lain memegang kaki meja erat-erat; meja ikut tergambar, Ibu merunduk di sampingnya."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Eh, ternyata"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Mochi pintar"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Sambil menunggu, kita ingat Allah, ya, Mas. Allah yang menjaga kita, di mana pun kita berada. Ayo bilang pelan-pelan: Ya Allah, lindungi kami.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Ingat Allah",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "hugging"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ya Allah, lindungi kami. Ya Allah, lindungi kami. Bu, Mamas masih takut.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        },
+        {
+          "character": "mamas",
+          "action": "hugging-knees",
+          "at": "Bu, Mamas masih takut"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad",
+          "at": "Bu, Mamas masih takut"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Pelan-pelan, goyangannya berhenti. Kamar jadi sunyi. Ibu menggandeng Mamas keluar ke teras dengan hati-hati. Mereka memakai sandal dan berjalan, tidak berlari. Para tetangga juga keluar dengan tenang. Ali melambai dari rumah sebelah. Alhamdulillah, semua selamat.",
+      "background": "house-front",
+      "characters": [
+        "mamas",
+        "mother",
+        "friend"
+      ],
+      "expression": "calm",
+      "screenText": "Alhamdulillah, selamat",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "opening-door",
+          "at": "Ibu menggandeng"
+        },
+        {
+          "character": "friend",
+          "action": "approaching",
+          "at": "Para tetangga"
+        },
+        {
+          "character": "mamas",
+          "action": "waving-goodbye",
+          "at": "Ali melambai"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Ali melambai"
+        },
+        {
+          "character": "friend",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Bu, Mamas masih deg-degan. Dada Mamas dug-dug-dug. Kalau nanti goyang lagi, gimana? Mamas jadi tidak bisa tidur.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "sad",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "rolling-in-bed"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Kalau nanti"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Tidak apa-apa merasa takut, Mas. Semua orang juga bisa takut. Tadi Mamas sudah hebat. Mamas tidak jadi lari. Mamas merunduk, melindungi kepala, dan berpegangan. Mamas juga ingat Allah. Nah, sekarang Ibu mau tanya.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Mamas hebat!",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mochi",
+          "action": "circling"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Tadi Mamas sudah hebat"
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "speaker": "narrator",
+      "narration": "Adik-adik, menurut kalian, apa yang bisa membuat hati Mamas tenang lagi? Ayo, coba pikirkan dulu...",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "screenText": "Hati tenang karena?",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Hati jadi tenang kalau kita mengingat Allah. Allah sendiri yang berfirman di dalam Al-Qur'an, surat Ar-Ra'd ayat dua puluh delapan.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "QS. Ar-Ra'd: 28",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Alladzīna āmanū wa taṭma'innu qulūbuhum bidzikrillāh. Alā bidzikrillāhi taṭma'innul qulūb.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "الَّذِينَ آمَنُوا وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ اللَّهِ ۗ أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ",
+        "latin": "Alladzīna āmanū wa taṭma'innu qulūbuhum bidzikrillāh. Alā bidzikrillāhi taṭma'innul qulūb.",
+        "meaning": "(Yaitu) orang-orang yang beriman dan hati mereka menjadi tenang dengan mengingat Allah. Ingatlah, hanya dengan mengingat Allah hati menjadi tenang. (QS. Ar-Ra'd [13]: 28)"
+      }
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya, ingatlah, hanya dengan mengingat Allah hati menjadi tenang. Allah Maha Melihat, Mas. Allah tahu Mamas sedang takut. Jadi kalau ada gempa, kita tidak panik. Merunduk, lindungi kepala, berpegangan, lalu ingat Allah. Setelah aman, kita bersyukur, alhamdulillah. Yuk, sekarang kita baca doa tidur bersama.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Hati tenang, ingat Allah",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "hugging"
+        },
+        {
+          "character": "mamas",
+          "action": "lying-on-right-side",
+          "at": "Yuk, sekarang"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Setelah aman"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Bismikallāhumma amūtu wa aḥyā.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "Doa sebelum tidur",
+      "prayer": {
+        "arabic": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+        "latin": "Bismikallāhumma amūtu wa aḥyā.",
+        "meaning": "Dengan nama-Mu ya Allah, aku mati dan aku hidup. (HR. al-Bukhari no. 6324)"
+      },
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "lying-on-right-side"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Artinya, dengan nama-Mu ya Allah, aku mati dan aku hidup. Mochi melompat ke kasur, lalu menutup kepalanya dengan kaki lagi, seperti latihan gempa. Mamas tertawa kecil. Tak lama, Mamas tertidur dengan tenang. Adik-adik, ingat ya, kalau ada gempa, jangan panik dan ingat Allah. Wassalamu'alaikum!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Jangan panik, ingat Allah",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Mochi melompat"
+        },
+        {
+          "character": "mamas",
+          "action": "falling-asleep",
+          "at": "Tak lama"
+        }
+      ],
+      "requestedAction": {
+        "name": "covering-head-with-paws",
+        "character": "mochi",
+        "description": "Mochi meringkuk di ujung kasur dengan ekor melingkar, lalu menutup kepalanya dengan kedua kaki depan seperti sedang latihan berlindung saat gempa, sesekali mengintip lucu dari sela kakinya."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Mamas tertawa kecil"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Apa yang Dilakukan Saat Gempa? | Mamas Belajar Tenang & Ingat Allah",
+    "description": "Apa yang harus anak lakukan saat gempa? Dalam cerita islami anak ini, Mamas belajar merunduk, melindungi kepala, berpegangan, dan mengingat Allah.\n\nMalam itu, lantai kamar Mamas tiba-tiba bergoyang. Mamas panik dan mau lari keluar. Ibu menahannya dengan lembut lalu mengajaknya merunduk di bawah meja yang kuat. Ternyata Mochi sudah berlindung di sana lebih dulu! Setelah guncangan berhenti, mereka keluar ke teras pelan-pelan. Alhamdulillah, semua selamat. Saat mau tidur, Mamas masih deg-degan. Ibu mengajaknya mengingat Allah supaya hatinya tenang.\n\nPelajaran hari ini:\n• Saat gempa, jangan berlari. Merunduk, lindungi kepala, dan berpegangan.\n• Merasa takut itu wajar. Hati jadi tenang dengan mengingat Allah.\n• Setelah aman, kita bersyukur dan berdoa sebelum tidur.\n\nDalil:\n• \"Ingatlah, hanya dengan mengingat Allah hati menjadi tenang.\" (QS. Ar-Ra'd [13]: 28)\n• Doa sebelum tidur: Bismikallāhumma amūtu wa aḥyā (HR. al-Bukhari no. 6324, dari Hudzaifah bin al-Yaman)\n\nAyah dan Bunda, yuk temani si kecil menonton lalu berlatih bersama di rumah: tunjukkan meja yang kuat dan cara melindungi kepala. Simak juga episode Kisah Sebelum Tidur lainnya bersama Mamas dan Ibu.\n\n#CeritaIslamiAnak #KisahSebelumTidur #SiagaGempa",
+    "tags": [
+      "cerita islami anak",
+      "kisah sebelum tidur",
+      "cerita anak gempa",
+      "apa yang dilakukan saat gempa",
+      "edukasi gempa untuk anak",
+      "mitigasi gempa anak",
+      "cara menghadapi gempa untuk anak",
+      "doa sebelum tidur anak",
+      "dzikir menenangkan hati",
+      "surat ar-rad ayat 28",
+      "cerita anak muslim",
+      "kartun islami anak",
+      "mengatasi rasa takut anak",
+      "Mamas dan Ibu",
+      "cerita anak 4-6 tahun"
+    ],
+    "thumbnailText": "Gempa? Jangan Panik!"
+  },
+  "audioPerScene": [
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-1-ai-mxd4ckc3.wav",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-2-ai-mxd4cr5z.wav",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-3-ai-mxd4cvvx.wav",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-4-ai-mxd4d4o5.wav",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-5-ai-mxd4ea4z.wav",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "aiVoiceModels": {
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-1-ai-mxd4ckc3.wav": "gemini-3.1-flash-tts-preview",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-2-ai-mxd4cr5z.wav": "gemini-3.1-flash-tts-preview",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-3-ai-mxd4cvvx.wav": "gemini-3.1-flash-tts-preview",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-4-ai-mxd4d4o5.wav": "gemini-3.1-flash-tts-preview",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-5-ai-mxd4ea4z.wav": "gemini-3.1-flash-tts-preview"
+  },
+  "recordingMode": "per-scene"
+}

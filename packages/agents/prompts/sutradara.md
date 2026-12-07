@@ -219,6 +219,10 @@ oleh template animasi Remotion milik channel.
   beberapa kali dengan ceria sambil sedikit berjinjit; tampilkan `friend` di adegan supaya Mamas menghadapnya; pakai
   `at` supaya lambaiannya pas, expression "happy"). Cocok di playground, school-gate, atau yard-evening saat pamit
   pulang setelah bermain, sambil mengucap salam.
+- Mamas saja: `watching-tv-hugging-pillow` (duduk di sofa memeluk bantal di dada, asyik menonton televisi yang menyala
+  di sebelah kanannya, badan condong ke arah TV dan sesekali bergoyang kecil karena senang; sofa dan TV-nya IKUT
+  TERGAMBAR, expression "happy"). Cocok di living-room untuk cerita Mamas keasyikan menonton sampai lupa waktu
+  (misal lupa shalat atau dipanggil Ibu), sebelum belajar membagi waktu.
 - **Aksi belum ada?** Kalau narasi menceritakan gerakan yang tidak ada di daftar aksi (misal Mamas merobek
   kertas, melempar bola ke atas, mengayuh sepeda), JANGAN diam-diam memakai aksi yang tidak cocok. Isi
   `requestedAction` di adegan itu: `name` = id kebab-case bahasa Inggris (misal "tearing-paper"), `character`,
@@ -294,5 +298,9 @@ oleh template animasi Remotion milik channel.
 
 ## Format Shorts (jika diminta FORMAT: YouTube Shorts)
 - Layar vertikal sempit: maksimal 2 karakter manusia per adegan (Mochi boleh jadi yang ketiga).
-- `screenText` ≤ 3 kata, dipakai di adegan pertama (hook) dan adegan terakhir (pesan).
+- Video langsung dibuka dengan adegan 1 (tanpa kartu intro), jadi adegan 1 adalah hook:
+  `screenText` WAJIB diisi dengan inti hook (≤ 4 kata, misal "Gelas pecah!" atau "Kenapa ya?"),
+  karakter sudah di tengah aksi/ekspresi yang jelas sejak frame pertama (kaget, penasaran,
+  senang), bukan baru masuk atau berdiri diam.
+- `screenText` ≤ 3 kata di adegan lain; dipakai juga di adegan terakhir (pesan).
 - Maksimal 2 background untuk seluruh video, kecuali cerita benar-benar pindah tempat.

@@ -1,0 +1,454 @@
+{
+  "id": "hafalan-surat-al-fil-fc2f",
+  "created": "2026-11-27T09:14:29.070Z",
+  "modified": "2026-11-27T10:14:31.798Z",
+  "status": "scheduled",
+  "idea": {
+    "title": "Hafalan Surat Al-Fil",
+    "series": "memorization",
+    "age": "1-10",
+    "moralMessage": "Menghafal Surat Al-Fil (Gajah)",
+    "type": "memorization",
+    "memorization": {
+      "surah": 105,
+      "surahName": "Al-Fil",
+      "verseFrom": 1,
+      "verseTo": 5,
+      "repetitions": 1,
+      "basmalah": true
+    },
+    "reason": "Ide hafalan dari pemilik channel",
+    "references": [],
+    "format": "short"
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-11-27T09:14:29.070Z",
+      "by": "pemilik",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-11-27T09:14:29.071Z",
+      "by": "pemilik",
+      "message": "Kembaran Shorts dari episode hafalan-surat-al-fil-54c9"
+    },
+    {
+      "time": "2026-11-27T09:14:29.075Z",
+      "by": "pemilik",
+      "message": "Mengambil teks surat"
+    },
+    {
+      "time": "2026-11-27T09:14:30.219Z",
+      "by": "orchestrator",
+      "message": "Mengambil teks Surat Al-Fil dari equran.id"
+    },
+    {
+      "time": "2026-11-27T09:14:30.465Z",
+      "by": "orchestrator",
+      "message": "Teks surat siap dicek pemilik channel"
+    },
+    {
+      "time": "2026-11-27T09:14:39.241Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-11-27T09:14:40.020Z",
+      "by": "sutradara",
+      "message": "Memilih latar sesuai arti ayat & menyusun metadata"
+    },
+    {
+      "time": "2026-11-27T09:14:43.487Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-27T09:14:50.389Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-27T09:14:50.928Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: baca surat ayat demi ayat, jeda ±1 detik antar bacaan"
+    },
+    {
+      "time": "2026-11-27T09:15:35.621Z",
+      "by": "pemilik",
+      "message": "Bagian 1 rekaman diupload (0.9 MB), total 1 bagian"
+    },
+    {
+      "time": "2026-11-27T09:15:39.110Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-27T09:16:17.114Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-27T09:21:51.708Z",
+      "by": "pemilik",
+      "message": "Waktu bacaan dikoreksi manual"
+    },
+    {
+      "time": "2026-11-27T09:22:00.876Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-27T09:23:11.505Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-27T10:14:10.510Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-11-30 12:00"
+    },
+    {
+      "time": "2026-11-27T10:14:11.759Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-11-27T10:14:18.956Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Hafalan Shorts\""
+    },
+    {
+      "time": "2026-11-27T10:14:18.956Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-11-30T05:00:00.000Z"
+    },
+    {
+      "time": "2026-11-27T10:14:18.957Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-11-27T10:14:31.798Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-30T05:00:00.000Z: https://www.facebook.com/reel/1436927791763799"
+    }
+  ],
+  "twin": "hafalan-surat-al-fil-54c9",
+  "statusNote": "Terjadwal tayang 2026-11-30T05:00:00.000Z",
+  "memorization": {
+    "surahName": "Al-Fil",
+    "surahMeaning": "Gajah",
+    "verses": [
+      {
+        "number": 0,
+        "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "meaning": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang.",
+        "background": "dawn",
+        "moods": [
+          "light"
+        ]
+      },
+      {
+        "number": 1,
+        "arabic": "اَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِاَصْحٰبِ الْفِيْلِۗ",
+        "latin": "Alam tara kaifa fa‘ala rabbuka bi'aṣḥābil-fīl(i).",
+        "meaning": "Tidakkah engkau (Nabi Muhammad) memperhatikan bagaimana Tuhanmu telah bertindak terhadap pasukan bergajah?",
+        "background": "desert",
+        "moods": []
+      },
+      {
+        "number": 2,
+        "arabic": "اَلَمْ يَجْعَلْ كَيْدَهُمْ فِيْ تَضْلِيْلٍۙ",
+        "latin": "Alam yaj‘al kaidahum fī taḍlīl(in).",
+        "meaning": "Bukankah Dia telah menjadikan tipu daya mereka itu sia-sia?",
+        "background": "desert",
+        "moods": []
+      },
+      {
+        "number": 3,
+        "arabic": "وَّاَرْسَلَ عَلَيْهِمْ طَيْرًا اَبَابِيْلَۙ",
+        "latin": "Wa arsala ‘alaihim ṭairan abābīl(a).",
+        "meaning": "Dia mengirimkan kepada mereka burung yang berbondong-bondong",
+        "background": "desert",
+        "moods": [
+          "birds"
+        ]
+      },
+      {
+        "number": 4,
+        "arabic": "تَرْمِيْهِمْ بِحِجَارَةٍ مِّنْ سِجِّيْلٍۙ",
+        "latin": "Tarmīhim biḥijāratim min sijjīl(in).",
+        "meaning": "yang melempari mereka dengan batu dari tanah liat yang dibakar,",
+        "background": "desert",
+        "moods": [
+          "birds"
+        ]
+      },
+      {
+        "number": 5,
+        "arabic": "فَجَعَلَهُمْ كَعَصْفٍ مَّأْكُوْلٍ ࣖ ",
+        "latin": "Fa ja‘alahum ka‘aṣfim ma'kūl(in).",
+        "meaning": "sehingga Dia menjadikan mereka seperti daun-daun yang dimakan (ulat).",
+        "background": "desert",
+        "moods": [
+          "leaves"
+        ]
+      }
+    ],
+    "segmentEffect": "aresample=48000,asetrate=57082,aresample=48000,atempo=0.71476",
+    "segmentStarts": [
+      0,
+      9,
+      17,
+      25,
+      33,
+      44
+    ]
+  },
+  "script": {
+    "title": "Hafalan Surat Al-Fil",
+    "summary": "Surat ke-105 (Gajah), 5 ayat. Tiap ayat dibaca 1x.",
+    "scenes": [
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "visualDirection": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang."
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Alam tara kaifa fa‘ala rabbuka bi'aṣḥābil-fīl(i).",
+        "visualDirection": "Tidakkah engkau (Nabi Muhammad) memperhatikan bagaimana Tuhanmu telah bertindak terhadap pasukan bergajah?"
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Alam yaj‘al kaidahum fī taḍlīl(in).",
+        "visualDirection": "Bukankah Dia telah menjadikan tipu daya mereka itu sia-sia?"
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Wa arsala ‘alaihim ṭairan abābīl(a).",
+        "visualDirection": "Dia mengirimkan kepada mereka burung yang berbondong-bondong"
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Tarmīhim biḥijāratim min sijjīl(in).",
+        "visualDirection": "yang melempari mereka dengan batu dari tanah liat yang dibakar,"
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Fa ja‘alahum ka‘aṣfim ma'kūl(in).",
+        "visualDirection": "sehingga Dia menjadikan mereka seperti daun-daun yang dimakan (ulat)."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "translation": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang.",
+        "source": "Basmalah"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "اَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِاَصْحٰبِ الْفِيْلِۗ",
+        "latin": "Alam tara kaifa fa‘ala rabbuka bi'aṣḥābil-fīl(i).",
+        "translation": "Tidakkah engkau (Nabi Muhammad) memperhatikan bagaimana Tuhanmu telah bertindak terhadap pasukan bergajah?",
+        "source": "QS. Al-Fil: 1"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "اَلَمْ يَجْعَلْ كَيْدَهُمْ فِيْ تَضْلِيْلٍۙ",
+        "latin": "Alam yaj‘al kaidahum fī taḍlīl(in).",
+        "translation": "Bukankah Dia telah menjadikan tipu daya mereka itu sia-sia?",
+        "source": "QS. Al-Fil: 2"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "وَّاَرْسَلَ عَلَيْهِمْ طَيْرًا اَبَابِيْلَۙ",
+        "latin": "Wa arsala ‘alaihim ṭairan abābīl(a).",
+        "translation": "Dia mengirimkan kepada mereka burung yang berbondong-bondong",
+        "source": "QS. Al-Fil: 3"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "تَرْمِيْهِمْ بِحِجَارَةٍ مِّنْ سِجِّيْلٍۙ",
+        "latin": "Tarmīhim biḥijāratim min sijjīl(in).",
+        "translation": "yang melempari mereka dengan batu dari tanah liat yang dibakar,",
+        "source": "QS. Al-Fil: 4"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "فَجَعَلَهُمْ كَعَصْفٍ مَّأْكُوْلٍ ࣖ ",
+        "latin": "Fa ja‘alahum ka‘aṣfim ma'kūl(in).",
+        "translation": "sehingga Dia menjadikan mereka seperti daun-daun yang dimakan (ulat).",
+        "source": "QS. Al-Fil: 5"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 10,
+    "notes": [
+      "Teks diambil otomatis dari equran.id (Kemenag RI), tidak ditulis AI."
+    ],
+    "humanCheck": [
+      "Cocokkan teks Arab & harakat dengan mushaf kamu.",
+      "Pastikan rentang ayat sesuai yang ingin dihafalkan."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Bismillāhir-raḥmānir-raḥīm(i).",
+      "background": "dawn",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "meaning": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Alam tara kaifa fa‘ala rabbuka bi'aṣḥābil-fīl(i).",
+      "background": "desert",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "اَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِاَصْحٰبِ الْفِيْلِۗ",
+        "latin": "Alam tara kaifa fa‘ala rabbuka bi'aṣḥābil-fīl(i).",
+        "meaning": "Tidakkah engkau (Nabi Muhammad) memperhatikan bagaimana Tuhanmu telah bertindak terhadap pasukan bergajah?"
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Alam yaj‘al kaidahum fī taḍlīl(in).",
+      "background": "desert",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "اَلَمْ يَجْعَلْ كَيْدَهُمْ فِيْ تَضْلِيْلٍۙ",
+        "latin": "Alam yaj‘al kaidahum fī taḍlīl(in).",
+        "meaning": "Bukankah Dia telah menjadikan tipu daya mereka itu sia-sia?"
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Wa arsala ‘alaihim ṭairan abābīl(a).",
+      "background": "desert",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "وَّاَرْسَلَ عَلَيْهِمْ طَيْرًا اَبَابِيْلَۙ",
+        "latin": "Wa arsala ‘alaihim ṭairan abābīl(a).",
+        "meaning": "Dia mengirimkan kepada mereka burung yang berbondong-bondong"
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Tarmīhim biḥijāratim min sijjīl(in).",
+      "background": "desert",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "تَرْمِيْهِمْ بِحِجَارَةٍ مِّنْ سِجِّيْلٍۙ",
+        "latin": "Tarmīhim biḥijāratim min sijjīl(in).",
+        "meaning": "yang melempari mereka dengan batu dari tanah liat yang dibakar,"
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Fa ja‘alahum ka‘aṣfim ma'kūl(in).",
+      "background": "desert",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "فَجَعَلَهُمْ كَعَصْفٍ مَّأْكُوْلٍ ࣖ ",
+        "latin": "Fa ja‘alahum ka‘aṣfim ma'kūl(in).",
+        "meaning": "sehingga Dia menjadikan mereka seperti daun-daun yang dimakan (ulat)."
+      }
+    }
+  ],
+  "metadata": {
+    "title": "Hafalan Surat Al-Fil untuk Anak | 5 Ayat Pendek",
+    "description": "Yuk hafalan Surat Al-Fil (Gajah), 5 ayat, tentang pasukan bergajah yang ingin merusak Ka'bah lalu dikalahkan Allah dengan burung Ababil. Teks & terjemah QS. Al-Fil (105): 1–5 dari Kemenag RI via equran.id. Dampingi adik-adik mengulang bersama, ya!\n\n#Shorts #HafalanSurat #JuzAmma",
+    "tags": [
+      "hafalan surat al fil",
+      "surat al fil untuk anak",
+      "hafalan juz amma anak",
+      "surat pendek untuk anak",
+      "belajar mengaji anak",
+      "murottal anak al fil",
+      "cerita islami anak",
+      "shorts islami anak"
+    ],
+    "thumbnailText": "Al-Fil"
+  },
+  "recordingMode": "sequential",
+  "audioParts": [
+    "audio/hafalan-surat-al-fil-fc2f-mwyrndxd-1.mp3"
+  ],
+  "audioFile": "audio/hafalan-surat-al-fil-fc2f-mwyrndxd-1.mp3",
+  "render": {
+    "video": "hafalan-surat-al-fil-fc2f.mp4",
+    "scenes": [
+      {
+        "start": 1.5,
+        "duration": 9
+      },
+      {
+        "start": 10.5,
+        "duration": 8
+      },
+      {
+        "start": 18.5,
+        "duration": 8
+      },
+      {
+        "start": 26.5,
+        "duration": 8
+      },
+      {
+        "start": 34.5,
+        "duration": 11
+      },
+      {
+        "start": 45.5,
+        "duration": 14.833333333333334
+      }
+    ],
+    "time": "2026-11-27T09:23:11.504Z"
+  },
+  "selectedSchedule": "2026-11-30T05:00:00.000Z",
+  "youtube": {
+    "videoId": "n3PfNhxD8ZM",
+    "url": "https://www.youtube.com/watch?v=n3PfNhxD8ZM",
+    "publishTime": "2026-11-30T05:00:00.000Z",
+    "playlist": {
+      "name": "Hafalan Shorts",
+      "id": "PLCRBfD4cosHY"
+    }
+  },
+  "facebook": {
+    "videoId": "1436927791763799",
+    "url": "https://www.facebook.com/reel/1436927791763799",
+    "kind": "reel",
+    "publishTime": "2026-11-30T05:00:00.000Z",
+    "pageId": "1383005048238430"
+  }
+}

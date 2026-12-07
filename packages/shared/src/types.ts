@@ -83,6 +83,8 @@ export interface Idea {
   /** Empty = 'story'. */
   type?: ContentType;
   memorization?: MemorizationInfo;
+  /** Shorts: the opening line that stops the swipe in the first 3 seconds (spoken first, or shown big in memorization). */
+  hook?: string;
   reason: string;
   references: string[];
 }
@@ -331,6 +333,8 @@ export interface EpisodeVideoProps {
   format?: Format;
   /** Filled for memorization video; story scenes ignored. */
   memorization?: MemorizationVideo;
+  /** Memorization Shorts: big text over the first seconds, since a Short opens without an intro card. */
+  hook?: string;
   /** Intro & outro music from channel settings. */
   music?: VideoMusic;
   /** Character colors from channel settings. */

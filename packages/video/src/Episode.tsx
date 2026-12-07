@@ -13,6 +13,7 @@ import {
 import { getAudioData, getAudioDurationInSeconds } from '@remotion/media-utils';
 import type { EpisodeVideoProps, MemorizationVideo } from '@kantor/shared/types';
 import { FPS, FORMAT_SPEC, INTRO_MUSIC_GAIN } from '@kantor/shared/constants';
+import { HOOK_SECONDS } from '@kantor/shared/shortsHook';
 import { audibleSeconds, introMusicPlaybackRate, introOutroFrames, sceneFrames, memorizationFrames, memorizationSegments, totalFrames } from '@kantor/shared/timing';
 import { SceneView, stageStyle, clampCamera } from './SceneView';
 import { VerseView } from './Memorization';
@@ -119,6 +120,38 @@ const Intro: React.FC<{ seriesName: string; title: string; durasi: number }> = (
   );
 };
 
+const HOOK_POP_FRAMES = 8;
+const HOOK_FADE_FRAMES = 10;
+
+/** Teks hook besar di awal Shorts hafalan: Shorts tanpa kartu intro, jadi inilah yang menahan penonton. */
+const HookBanner: React.FC<{ text: string; durasi: number }> = ({ text, durasi }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const pop = spring({ frame, fps, config: { damping: 11, stiffness: 180 }, durationInFrames: HOOK_POP_FRAMES * 2 });
+  const hilang = interpolate(frame, [durasi - HOOK_FADE_FRAMES, durasi], [1, 0], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
+  return (
+    <AbsoluteFill style={{ alignItems: 'center', paddingTop: 300, paddingLeft: 50, paddingRight: 50, opacity: hilang }}>
+      <div
+        style={{
+          fontFamily: titleFont,
+          fontWeight: 700,
+          fontSize: 76,
+          lineHeight: 1.12,
+          textAlign: 'center',
+          color: '#fff',
+          background: warna.mochiBelang,
+          padding: '18px 36px',
+          borderRadius: 36,
+          boxShadow: '0 10px 0 rgba(0,0,0,0.18)',
+          transform: `scale(${0.6 + pop * 0.4}) rotate(${(1 - pop) * -4}deg)`,
+        }}
+      >
+        {text}
+      </div>
+    </AbsoluteFill>
+  );
+};
+
 const Outro: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
@@ -215,6 +248,7 @@ export const Episode: React.FC<EpisodeVideoProps> = ({
   introFrame,
   outroFrame,
   introMusicRate = 1,
+  hook,
 }) => {
   const frames = sceneFrameCounts ?? (memorization ? memorizationFrames(memorization.verses, memorization.repetitions) : sceneFrames(scenes));
   const bawaan = introOutroFrames(format);
@@ -273,17 +307,26 @@ export const Episode: React.FC<EpisodeVideoProps> = ({
 
   return (
     <AbsoluteFill style={{ backgroundColor: '#000' }}>
-      <Sequence durationInFrames={intro} name="Intro">
-        <Intro seriesName={seriesName} title={title} durasi={intro} />
-      </Sequence>
+      {/* Shorts have no intro (0 frames): a zero-length Sequence is invalid in Remotion */}
+      {intro > 0 ? (
+        <Sequence durationInFrames={intro} name="Intro">
+          <Intro seriesName={seriesName} title={title} durasi={intro} />
+        </Sequence>
+      ) : null}
 
       {isi}
+
+      {hook ? (
+        <Sequence from={intro} durationInFrames={HOOK_SECONDS * FPS} name="Hook">
+          <HookBanner text={hook} durasi={HOOK_SECONDS * FPS} />
+        </Sequence>
+      ) : null}
 
       <Sequence from={mulai - TRANSISI} durationInFrames={outro} name="Outro">
         <Outro />
       </Sequence>
 
-      {music?.intro ? (
+      {music?.intro && intro > 0 ? (
         <Sequence durationInFrames={intro} name="Musik pembuka">
           <Musik src={music.intro} volume={music.volume * INTRO_MUSIC_GAIN} durasi={intro} playbackRate={introMusicRate} />
         </Sequence>

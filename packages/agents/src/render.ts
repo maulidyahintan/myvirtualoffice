@@ -2,6 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { spawn } from 'node:child_process';
+import { memorizationShortHook } from '@kantor/shared/shortsHook';
 import { SILENCE_FILTER, parseSilences } from './speechPauses.ts';
 import {
   ensureDir,
@@ -375,6 +376,7 @@ export async function renderEpisode(ep: Episode, onLine?: (s: string) => void): 
     sceneStarts: mulaiScene,
     format: ep.idea.format ?? 'standard',
     memorization,
+    hook: memorizationShortHook(ep),
     music: musikVideo(cfg, ep.idea.format ?? 'standard'),
     characterLooks: cfg.characterLooks,
     faceStyle: faceStyleOf(cfg),
