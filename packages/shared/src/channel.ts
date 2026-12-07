@@ -239,6 +239,8 @@ const ACTION_PERFORMERS: Partial<Record<Action, readonly Character[]>> = {
   'shaking-pillow': ['mamas'],
   'pointing-at-sky': ['mamas'],
   'waving-goodbye': ['mamas'],
+  // Mother is drawn inside Mamas's picture, kneeling beside the desk
+  'ducking-under-desk': ['mamas'],
   swinging: ['friend'],
   'stomping-arms-crossed': ['mamas'],
   'pushing-swing': ['mamas'],

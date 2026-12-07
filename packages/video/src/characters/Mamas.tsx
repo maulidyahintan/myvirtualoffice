@@ -64,6 +64,7 @@ import { CROSS_LOOK, dipperArms, shoulderRaisePx } from './waterDipper';
 import { AntRow, WaterDipper } from './DipperAndAnts';
 import { yawnArms, yawnHead, yawnMouth, yawnShoulderLiftPx } from './yawningWide';
 import { waveLook, wavingArms } from './wavingGoodbye';
+import { FULLY_DUCKED, childDuck, duckingChildArms } from './duckingUnderDesk';
 
 /** Without a known start the hands are already clasped after the shake. */
 const HANDS_CLASPED = Number.POSITIVE_INFINITY;
@@ -355,6 +356,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return coverMouthArms(r.actionFrames ?? f, CHILD_COVER_RIG);
     case 'yawning-wide':
       return yawnArms(r.actionFrames ?? f, f);
+    case 'ducking-under-desk':
+      return duckingChildArms(r.actionFrames ?? FULLY_DUCKED);
     case 'hugging-knees':
     case 'hiding-under-blanket': {
       // both forearms wrapped around the knees in front of the chest
@@ -445,7 +448,9 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   // yawning wide the child sits too (on the bed in the bedrooms), stretching both arms up
   const yawnFrames = r.action === 'yawning-wide' ? (r.actionFrames ?? f) : null;
   const yawn = yawnFrames === null ? null : yawnHead(yawnFrames, f);
-  const sitting = huggingKnees || underBlanket || stacking || drawing !== null || yawn !== null;
+  // crouched under the desk, knees up like sitting, the head ducked towards the hand covering it
+  const duck = r.action === 'ducking-under-desk' ? childDuck(r.actionFrames ?? FULLY_DUCKED) : null;
+  const sitting = huggingKnees || underBlanket || stacking || drawing !== null || yawn !== null || duck !== null;
   const craving = r.action === 'craving';
   const blocksCollapsing = r.action === 'blocks-collapsing';
   // looking down: sad, reading, hugging the knees; a little down at the treat or the blocks
@@ -535,10 +540,14 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     miring += yawn.tiltDeg;
     turun += yawn.dropPx;
   }
+  if (duck) {
+    miring += duck.tiltDeg;
+    turun += duck.dropPx;
+  }
   const stampPx = sulk ? stampLiftPx(sulkFrames) : 0;
   const puff = sulk ? stampPuff(sulkFrames) : null;
   const shoulderDrop = (sulk?.shoulderDropPx ?? 0) - (dipperFrames === null ? 0 : shoulderRaisePx(dipperFrames)) - (yawnFrames === null ? 0 : yawnShoulderLiftPx(yawnFrames));
-  const frontShoulderLift =(scratching ? SCRATCH_SHOULDER_LIFT_PX : 0) - (wudhu?.shoulderDropPx ?? 0) + (sky?.shoulderLiftPx ?? 0) + (wave?.shoulderLiftPx ?? 0);
+  const frontShoulderLift =(scratching ? SCRATCH_SHOULDER_LIFT_PX : 0) - (wudhu?.shoulderDropPx ?? 0) + (sky?.shoulderLiftPx ?? 0) + (wave?.shoulderLiftPx ?? 0) + (duck?.shoulderLiftPx ?? 0);
   // washing the face and mouth, the back hand comes in front of the head
   // shaking out a blanket or a pillow, both hands hold its edge in front of the body
   const shakingBlanket = r.action === 'shaking-blanket';
@@ -658,7 +667,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {outfit === 'koko' ? <KokoDetails k={k} id={id} /> : <TShirtDetails k={k} />}
 
       {r.action === 'wearing-backpack' ? <BackpackStraps /> : null}
-      {huggingKnees || underBlanket || yawn ? <SittingLegs k={k} id={id} /> : null}
+      {huggingKnees || underBlanket || yawn || duck ? <SittingLegs k={k} id={id} /> : null}
       {swingFrames === null ? null : <SwingSeat />}
       {swingFrames === null ? null : <SwingLegs k={k} id={id} shinDeg={shinAngle(swingFrames)} />}
       {craving ? <CravingTreat item={r.heldItem ?? 'chocolate-cake'} f={f} /> : null}

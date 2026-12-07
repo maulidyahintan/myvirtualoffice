@@ -215,6 +215,10 @@ oleh template animasi Remotion milik channel.
   beberapa kali dengan ceria sambil sedikit berjinjit; tampilkan `friend` di adegan supaya Mamas menghadapnya; pakai
   `at` supaya lambaiannya pas, expression "happy"). Cocok di playground, school-gate, atau yard-evening saat pamit
   pulang setelah bermain, sambil mengucap salam.
+- Mamas saja: `ducking-under-desk` (berjongkok merunduk di bawah meja belajar kayu yang kokoh, satu tangan menutupi
+  kepala dan tangan lain memegang kaki meja erat-erat; meja dan Ibu yang berlutut merunduk di sampingnya IKUT
+  TERGAMBAR, jadi jangan tambahkan "mother" di adegan itu). Cocok di living-room, school, atau library saat cerita
+  gempa bumi atau latihan siaga bencana, ketika Ibu mengajari berlindung dengan tenang sambil berdoa.
 - **Aksi belum ada?** Kalau narasi menceritakan gerakan yang tidak ada di daftar aksi (misal Mamas merobek
   kertas, melempar bola ke atas, mengayuh sepeda), JANGAN diam-diam memakai aksi yang tidak cocok. Isi
   `requestedAction` di adegan itu: `name` = id kebab-case bahasa Inggris (misal "tearing-paper"), `character`,
