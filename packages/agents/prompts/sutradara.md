@@ -215,6 +215,10 @@ oleh template animasi Remotion milik channel.
   beberapa kali dengan ceria sambil sedikit berjinjit; tampilkan `friend` di adegan supaya Mamas menghadapnya; pakai
   `at` supaya lambaiannya pas, expression "happy"). Cocok di playground, school-gate, atau yard-evening saat pamit
   pulang setelah bermain, sambil mengucap salam.
+- Mamas saja: `watching-tv-hugging-pillow` (duduk di sofa memeluk bantal di dada, asyik menonton televisi yang menyala
+  di sebelah kanannya, badan condong ke arah TV dan sesekali bergoyang kecil karena senang; sofa dan TV-nya IKUT
+  TERGAMBAR, expression "happy"). Cocok di living-room untuk cerita Mamas keasyikan menonton sampai lupa waktu
+  (misal lupa shalat atau dipanggil Ibu), sebelum belajar membagi waktu.
 - **Aksi belum ada?** Kalau narasi menceritakan gerakan yang tidak ada di daftar aksi (misal Mamas merobek
   kertas, melempar bola ke atas, mengayuh sepeda), JANGAN diam-diam memakai aksi yang tidak cocok. Isi
   `requestedAction` di adegan itu: `name` = id kebab-case bahasa Inggris (misal "tearing-paper"), `character`,
