@@ -9,6 +9,20 @@ export const IdeaSchema = z.object({
   age: z.enum(AGE_GROUPS),
   moralMessage: z.string(),
   format: z.enum(FORMATS).describe("'standard' = 16:9 video 5–8 minutes, 'short' = vertical YouTube Shorts < 60 seconds"),
+  hook: z
+    .string()
+    .optional()
+    .describe('Shorts only: the opening line (max 10 words) that stops viewers from swiping in the first 3 seconds'),
+  memorization: z
+    .object({
+      surah: z.number().int().min(1).max(114),
+      surahName: z.string(),
+      verseFrom: z.number().int().min(1),
+      verseTo: z.number().int().min(1).describe('at most 3 verses after verseFrom - 1'),
+      repetitions: z.number().int().min(1).max(3).describe('how many times each verse is recited'),
+    })
+    .optional()
+    .describe('Only for a memorization Short (a surah portion of 1–3 verses with its meaning); the verse text is fetched from equran.id'),
   reason: z.string().describe('reason based on research data'),
   references: z.array(z.string()),
 });

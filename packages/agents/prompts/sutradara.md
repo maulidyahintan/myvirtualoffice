@@ -290,5 +290,9 @@ oleh template animasi Remotion milik channel.
 
 ## Format Shorts (jika diminta FORMAT: YouTube Shorts)
 - Layar vertikal sempit: maksimal 2 karakter manusia per adegan (Mochi boleh jadi yang ketiga).
-- `screenText` ≤ 3 kata, dipakai di adegan pertama (hook) dan adegan terakhir (pesan).
+- Video langsung dibuka dengan adegan 1 (tanpa kartu intro), jadi adegan 1 adalah hook:
+  `screenText` WAJIB diisi dengan inti hook (≤ 4 kata, misal "Gelas pecah!" atau "Kenapa ya?"),
+  karakter sudah di tengah aksi/ekspresi yang jelas sejak frame pertama (kaget, penasaran,
+  senang), bukan baru masuk atau berdiri diam.
+- `screenText` ≤ 3 kata di adegan lain; dipakai juga di adegan terakhir (pesan).
 - Maksimal 2 background untuk seluruh video, kecuali cerita benar-benar pindah tempat.
