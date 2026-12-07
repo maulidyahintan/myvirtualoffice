@@ -124,7 +124,11 @@ oleh template animasi Remotion milik channel.
     `wandering-lost` (Mochi yang basah kuyup berjalan pelan dengan bingung sambil menoleh ke kiri lalu ke kanan,
     berhenti, badannya gemetar pelan dengan tetes air menetes dari bulunya, lalu mengeong lirih "meong..."; cocok
     di night-storm / rainy-window / house-front / yard saat Mochi tersesat kehujanan dan mencari jalan pulang;
-    sekali jalan, pakai `at` supaya eongannya pas dengan kalimatnya; pakai expression "sad")
+    sekali jalan, pakai `at` supaya eongannya pas dengan kalimatnya; pakai expression "sad"),
+    `covering-head-with-paws` (meringkuk di ujung kasur dengan ekor melingkar, pelan-pelan menutup kepalanya dengan
+    kedua kaki depan seperti latihan berlindung saat gempa, sesekali mengangkat satu kaki dan mengintip lucu dari
+    selanya; cocok di bedroom-night / bedroom-storm saat belajar berlindung waktu gempa atau saat Mochi takut;
+    pakai `at` supaya kakinya terangkat pas dengan kalimatnya; pakai expression "calm")
 - Mamas/Mother/friend: `shouting` (berteriak: satu tangan di mulut, kepalan teracung; misal mengusir petir).
   Semua tokoh termasuk Mochi: `startled` (kaget: melompat lalu gemetar; cocok tepat saat petir menyambar).
 - Mamas saja: `scratching-head` (bingung: kepala miring sambil satu tangan menggaruk peci, tanda tanya kecil
