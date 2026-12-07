@@ -178,6 +178,8 @@ export const SCENE_PROPS = [
  * and then to the right, stops, trembles softly with drops dripping off its fur, then gives a small sad meow).
  * Mamas only: waving-goodbye (faces Ali, raises one hand high and waves it slowly left and right a few times,
  * cheerfully bobbing a little on tiptoe, saying goodbye before going home).
+ * Mochi only: covering-head-with-paws (curled up at the foot of the bed with its tail wrapped round, slowly covers its
+ * head with both front paws like an earthquake drill, now and then lifting one paw to peek out cutely; bedrooms).
  */
 export const ACTIONS = [
   'holding',
@@ -242,6 +244,7 @@ export const ACTIONS = [
   'yawning-wide',
   'wandering-lost',
   'waving-goodbye',
+  'covering-head-with-paws',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;

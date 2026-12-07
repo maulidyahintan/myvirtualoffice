@@ -27,6 +27,7 @@ import { MochiPushingToyCar } from './ToyCarUnderSofa';
 import { patPaw, peekPose, type PawOffset } from './pushingToyCar';
 import { MochiChasingLeaf } from './FloatingLeaf';
 import { MochiSneezingAndRolling } from './SneezingCat';
+import { MochiCoveringHead } from './MochiCoveringHead';
 import { leafHop, swipePaw } from './chasingLeaf';
 import { DrinkingTongue, MochiDrinkingFromBowl } from './WaterBowl';
 import { drinkingBow, drinkingTailWag, eyesShutWhileDrinking, walkStep } from './drinkingFromBowl';
@@ -198,6 +199,10 @@ export const Mochi: React.FC<RigProps & MochiPoseProps> = (r) => {
     );
   }
   if (r.action === 'hiding-behind-sofa') return <MochiBehindSofa {...r} />;
+  if (r.action === 'covering-head-with-paws') {
+    const colors = { fur: warna.mochi, stripe: warna.mochiBelang, belly: warna.mochiPerut, cheek: warna.pipi, line: warna.garis };
+    return <MochiCoveringHead f={f} elapsed={r.actionFrames ?? 0} colors={colors} faceless={faceless} />;
+  }
   if (r.action === 'hiding-behind-pillow') {
     return (
       <MochiBehindPillow

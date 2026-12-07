@@ -720,11 +720,13 @@ export const SceneView: React.FC<{
       ? { start: sequenced ? startOf('mochi') : transisi + Math.round(fps * FALL_DELAY_SECONDS), landing: { x: kasur.x - 110, y: 885 } }
       : undefined;
   const mochiStartledOnBed = aksiMochi === 'startled' && mochiOnBed ? mochiOnBed : undefined;
+  // Mochi curled up at the foot of the bed, covering its head with its paws
+  const mochiCoveringOnBed = aksiMochi === 'covering-head-with-paws' ? (mochiOnBed ?? bedFoot) : undefined;
   const dikelilingi = aksiMochi === 'circling' ? (['mamas', 'mother'] as const).find((id) => data.characters.includes(id)) : undefined;
   // touching characters: a child on the bed, Mochi carried or walking up to someone, Mother hugging a child
   const staging = isDoa ? {} : stageInteractions(aktif, { hasBed: Boolean(bedFoot) });
   const bedSeat = staging.sitterOnBed && bedFoot ? { x: bedFoot.x + BED_SEAT_OFFSET.x, y: bedFoot.y + BED_SEAT_OFFSET.y } : undefined;
-  const mochiLepas = Boolean(kasur || dikelilingi || mochiStartledOnBed || mochiLeavesRow(staging));
+  const mochiLepas = Boolean(kasur || dikelilingi || mochiStartledOnBed || mochiCoveringOnBed || mochiLeavesRow(staging));
   // abaikan id karakter lama yang sudah tidak ada (misal dari episode sebelum konsep berubah)
   const urut = isDoa
     ? []
@@ -802,7 +804,7 @@ export const SceneView: React.FC<{
     const i = urut.indexOf(id);
     if (i >= 0) return wajah[i];
     if (id === staging.sitterOnBed && bedSeat) return { x: bedSeat.x, y: bedSeat.y - tinggiDari(id) * 0.55 };
-    const mochiSpot = id === 'mochi' ? (mochiOnBed ?? kasur) : undefined;
+    const mochiSpot = id === 'mochi' ? (mochiOnBed ?? kasur ?? mochiCoveringOnBed) : undefined;
     if (mochiSpot) return { x: mochiSpot.x, y: mochiSpot.y - tinggiDari('mochi') * 0.45 };
     return tengah;
   };
@@ -953,6 +955,11 @@ export const SceneView: React.FC<{
             {mochiStartledOnBed ? (
               <div style={{ position: 'absolute', left: mochiStartledOnBed.x - (tinggiDari('mochi') * 240) / 400 / 2, top: mochiStartledOnBed.y - tinggiDari('mochi') }}>
                 <CharacterFigure id="mochi" expression="surprised" bicara={false} tinggi={tinggiDari('mochi')} offset={37} lihatX={1} masuk="ada" action="startled" actionStart={startOf('mochi')} />
+              </div>
+            ) : null}
+            {mochiCoveringOnBed ? (
+              <div style={{ position: 'absolute', left: mochiCoveringOnBed.x - (tinggiDari('mochi') * 240) / 400 / 2, top: mochiCoveringOnBed.y - tinggiDari('mochi') }}>
+                <CharacterFigure id="mochi" expression="calm" bicara={false} tinggi={tinggiDari('mochi')} offset={37} masuk="ada" action="covering-head-with-paws" actionStart={startOf('mochi')} />
               </div>
             ) : null}
             {bedSeat && staging.sitterOnBed && sedangLoncat && loncatDari !== undefined ? (
