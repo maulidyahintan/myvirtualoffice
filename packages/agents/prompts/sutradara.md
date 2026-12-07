@@ -85,6 +85,10 @@ oleh template animasi Remotion milik channel.
     `hiding-under-sofa` (berlari kecil lalu menyelinap ke bawah sofa, hanya ekor oranyenya yang mencuat dan
     bergetar pelan; sofanya ikut tergambar, paling cocok di living-room; untuk Mochi yang takut, malu, atau
     bermain petak umpet)
+    `dashing-under-desk` (terlonjak kaget, lalu berlari cepat tapi lembut menyelinap ke kolong meja belajar kayu dan
+    meringkuk di bawahnya, sesekali mencondongkan badan mengintip keluar; meja belajarnya ikut tergambar, cocok di
+    living-room / bedroom-night / library saat Mochi kaget oleh suara keras atau takut; sekali jalan, pakai `at`
+    supaya kagetnya pas dengan kalimatnya),
     menggendong Mochi dan tertawa geli), `hiding-behind-sofa` (melompat pelan ke balik sofa lalu bersembunyi,
     hanya ekornya yang mengembang menyembul dari balik sandaran dan bergoyang pelan; sofanya ikut tergambar,
     cocok di living-room saat Mochi takut, malu, atau bermain petak umpet; pakai `at` supaya lompatannya pas),
