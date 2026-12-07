@@ -1,0 +1,19 @@
+{
+  "name": "watching-tv-hugging-pillow",
+  "description": "Mamas duduk di sofa menghadap televisi yang menyala, memeluk bantal di dada, badan condong ke depan dengan asyik, sesekali bergoyang kecil karena senang.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "libur-sekolah-mamas-mau-nonton-terus-ken-4b88",
+      "scene": 1
+    }
+  ],
+  "status": "ready",
+  "created": "2026-12-07T06:28:04.666Z",
+  "updated": "2026-12-07T10:22:22.619Z",
+  "note": "Aksi baru `watching-tv-hugging-pillow` (khusus Mamas): Mamas duduk di sofa hijau sambil memeluk bantal kuning di dada, matanya menatap televisi yang menyala di sebelah kanannya. Di awal adegan badannya pelan-pelan condong ke arah TV, lalu kira-kira tiap 4 detik ia bergoyang kecil ke kiri-kanan dan meloncat sedikit karena senang, sambil memeluk bantalnya lebih erat. Warna layar TV berganti pelan dan ada matahari kecil tersenyum di layarnya, tanpa kedip cepat. Sofa dan TV ikut tergambar bersama Mamas. Typecheck untuk shared, video, dan agents lolos, dan semua 867 test lolos.",
+  "branch": "action/watching-tv-hugging-pillow",
+  "sample": "aksi-watching-tv-hugging-pillow.mp4"
+}

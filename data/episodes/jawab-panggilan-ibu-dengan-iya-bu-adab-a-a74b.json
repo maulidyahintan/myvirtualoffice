@@ -1,0 +1,342 @@
+{
+  "id": "jawab-panggilan-ibu-dengan-iya-bu-adab-a-a74b",
+  "created": "2026-12-02T12:24:12.251Z",
+  "modified": "2026-12-02T23:38:15.807Z",
+  "status": "scheduled",
+  "idea": {
+    "title": "Jawab Panggilan Ibu dengan \"Iya, Bu\" – Adab Anak Muslim",
+    "series": "kisah-sebelum-tidur",
+    "age": "4-6",
+    "moralMessage": "Allah memerintahkan kita berkata baik dan lembut kepada orang tua (QS. Al-Isra: 23). Saat Ibu memanggil, kita segera menjawab \"Iya, Bu\" walaupun sedang asyik bermain. Pura-pura tidak dengar membuat Ibu sedih. Konsekuensinya ditampilkan dengan lembut: Mamas tertinggal kabar gembira dari Ibu, lalu meminta maaf.",
+    "format": "short",
+    "reason": "Kabi 'Pura-Pura Tidak Mendengar' mendapat 7.057 views/hari, tetapi berdurasi 14 menit, terlalu panjang untuk usia 4–6. Kita bisa membuat versi 5–6 menit dengan konflik jelas: Mamas main bola dengan Ali di yard-evening, Ibu memanggil dari house-front. Belum ada di daftar episode. Ide 'Kenapa Ya Ibu Disebut Tiga Kali' membahas keutamaan ibu, bukan adab menjawab panggilan. Konflik keseharian seperti ini mudah dibuka dengan hook kuat di 10 detik pertama, yang memang dibutuhkan video panjang kita (retensi sekarang 14–29%).",
+    "references": [
+      "https://www.youtube.com/watch?v=bkNN7CxjLs0",
+      "QS. Al-Isra: 23",
+      "QS. Luqman: 14"
+    ]
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-12-02T12:24:12.251Z",
+      "by": "sutradara",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-02T12:24:12.257Z",
+      "by": "sutradara",
+      "message": "Shorts pilihan dari episode ibu-memanggil-mamas-pura-pura-tidak-deng-35b0: adegan 11, 12. Dipilih pemilik channel. Potongan ini menggabungkan bacaan ayat QS. Al-Isra: 23 oleh Mamas dengan penjelasan Ibu yang sederhana dan bisa langsung dipraktikkan: jawab \"Iya, Bu\", taruh mainan, lalu datang."
+    },
+    {
+      "time": "2026-12-02T12:24:12.258Z",
+      "by": "sutradara",
+      "message": "Menunggu giliran render"
+    },
+    {
+      "time": "2026-12-02T12:24:12.260Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-02T12:29:28.120Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-02T23:37:52.917Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-03 12:00"
+    },
+    {
+      "time": "2026-12-02T23:37:54.461Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-02T23:38:00.177Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-12-02T23:38:00.178Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-03T05:00:00.000Z"
+    },
+    {
+      "time": "2026-12-02T23:38:00.181Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-12-02T23:38:15.807Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-12-03T05:00:00.000Z: https://www.facebook.com/reel/1499218798825335"
+    }
+  ],
+  "source": {
+    "id": "ibu-memanggil-mamas-pura-pura-tidak-deng-35b0",
+    "scenes": [
+      10,
+      11
+    ]
+  },
+  "script": {
+    "title": "Jawab Panggilan Ibu dengan \"Iya, Bu\" – Adab Anak Muslim",
+    "summary": "Sore itu Mamas asyik main bola dengan Ali. Ibu memanggil dua kali, tapi Mamas pura-pura tidak dengar. Akibatnya Mamas tidak sempat mengobrol dengan Nenek di telepon. Padahal Nenek ingin bercerita bahwa besok ia akan datang membawa kue pisang. Ibu tidak marah, tapi sedih. Mamas jujur dan meminta maaf. Ibu memaafkannya lalu mengajarkan QS. Al-Isra: 23: kita harus berkata baik dan mulia kepada orang tua. Salah satu caranya, segera menjawab \"Iya, Bu\", lalu datang. Contohnya saat sedang menyusun balok lalu dipanggil makan. Episode ditutup dengan latihan menjawab panggilan (Mochi ikut melompat ke pangkuan Ibu) dan doa untuk orang tua dari QS. Al-Isra: 24.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Wa qul lahumā qaulan karīmā.",
+        "visualDirection": "bedroom-night: Mamas duduk di kasur sambil membaca dengan tenang, Ibu mendengarkan di sampingnya."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, ucapkanlah kepada keduanya perkataan yang mulia. Menjawab \"Iya, Bu\" dengan segera, itu juga perkataan yang mulia. Walaupun sedang asyik main, jawab dulu, lalu datang ke Ibu. Misalnya, Mamas sedang menyusun balok, lalu Ibu memanggil untuk makan. Mamas jawab \"Iya, Bu\", taruh baloknya, lalu datang. Mudah, kan? Dengan begitu, Ibu tahu Mamas mendengar. Ibu jadi senang.",
+        "visualDirection": "bedroom-night: Ibu mengusap kepala Mamas dengan lembut, Mochi meringkuk di ujung kasur."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "وَقُل لَّهُمَا قَوْلًا كَرِيمًا",
+        "latin": "Wa qul lahumā qaulan karīmā.",
+        "translation": "Dan ucapkanlah kepada keduanya perkataan yang mulia.",
+        "source": "QS. Al-Isra' (17): 23"
+      },
+      {
+        "type": "doa",
+        "arabicText": "رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا",
+        "latin": "Rabbirhamhumā kamā rabbayānī shaghīrā.",
+        "translation": "Wahai Tuhanku, sayangilah keduanya sebagaimana mereka berdua telah mendidikku pada waktu kecil.",
+        "source": "QS. Al-Isra' (17): 24"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Syariat aman. Tidak ada visualisasi Nabi, sahabat, atau malaikat. Kedua dalil sumbernya jelas: QS. Al-Isra' 17:23 dan 17:24. Lafaz dan terjemahnya sesuai yang saya ketahui. Tidak ada klaim keutamaan amalan yang dikarang.",
+      "Bacaan Arab sudah terpisah dengan benar. Scene 12 (ayat) dan scene 15 (doa) hanya berisi latin dan dibacakan oleh `mamas`. Pengantar ada di scene 11, arti ada di scene 13 dan 16.",
+      "Panjang 422 kata, masih dalam batas. Ada momen interaktif di scene 9 dan ajakan menjawab di scene 16. Perilaku negatif (pura-pura tidak dengar) punya akibat yang wajar: tidak sempat bicara dengan Nenek. Lalu ada kejujuran, minta maaf, dan dimaafkan. Pesan moralnya jelas dan tidak menakut-nakuti.",
+      "Perbaikan kecil yang disarankan (tidak wajib): latar melompat di scene 10 ke 11. Mamas minta maaf di living-room, lalu Ibu langsung menjawab 'Ibu maafkan, Nak' di bedroom-night dengan Mamas sudah berselimut. Pilihan perbaikan: (a) ubah visual scene 11 ke living-room dan pindahkan ke kamar mulai scene 12, atau (b) tambah satu kalimat narator, misalnya 'Malamnya, sebelum tidur, Ibu duduk di samping Mamas.'",
+      "Perbaikan kecil: scene 11 menulis Mamas 'sudah berselimut', tapi scene 12 menulis Mamas 'duduk di kasur'. Samakan posisinya supaya gambar konsisten.",
+      "Perbaikan kecil di teks Arab pada evidences doa. Di mushaf, 'رَّبِّ' bertasydid karena bersambung dengan 'وَقُل' sebelumnya. Kalau ditampilkan berdiri sendiri, lebih tepat 'رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا'. Pilihan lain: tampilkan lengkap 'وَقُل رَّبِّ ارْحَمْهُمَا...'.",
+      "Opsional: kalimat Ali di scene 4, 'Suaranya keras sekali', bisa diganti 'Ibu sudah memanggil, lho.' Tujuannya supaya Ibu tidak terkesan berteriak."
+    ],
+    "humanCheck": [
+      "Dalil 1 – QS. Al-Isra' (17): 23, potongan akhir ayat. Arab: وَقُل لَّهُمَا قَوْلًا كَرِيمًا. Latin: Wa qul lahumā qaulan karīmā. Arti: 'Dan ucapkanlah kepada keduanya perkataan yang mulia.' Cocokkan dengan mushaf dan terjemah Kemenag.",
+      "Dalil 2 – QS. Al-Isra' (17): 24, doa untuk orang tua. Arab: رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا (cek tasydid di awal 'رَّبِّ'). Latin: Rabbirhamhumā kamā rabbayānī shaghīrā. Arti: 'Wahai Tuhanku, sayangilah keduanya sebagaimana mereka berdua telah mendidikku pada waktu kecil.' Cocokkan dengan mushaf.",
+      "Scene 13 menyebut 'Menjawab \"Iya, Bu\" dengan segera, itu juga perkataan yang mulia.' Ini contoh penerapan dari ayat, bukan tafsir langsung. Pastikan Anda nyaman dengan cara penyampaian ini.",
+      "Scene 11 menyebut 'Allah menyuruh kita berkata baik dan lembut kepada orang tua.' Cek bahwa ringkasan ini sesuai makna ayat 23.",
+      "Pastikan pelafalan latin di scene 12 dan 15 dibaca TTS atau pengisi suara dengan benar (panjang-pendek dan huruf 'sh' untuk ص)."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Wa qul lahumā qaulan karīmā.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "وَقُل لَّهُمَا قَوْلًا كَرِيمًا",
+        "latin": "Wa qul lahumā qaulan karīmā.",
+        "meaning": "Dan ucapkanlah kepada keduanya perkataan yang mulia. (QS. Al-Isra' 17: 23)"
+      },
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "reading-quran",
+          "heldItem": "quran"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya, ucapkanlah kepada keduanya perkataan yang mulia. Menjawab \"Iya, Bu\" dengan segera, itu juga perkataan yang mulia. Walaupun sedang asyik main, jawab dulu, lalu datang ke Ibu. Misalnya, Mamas sedang menyusun balok, lalu Ibu memanggil untuk makan. Mamas jawab \"Iya, Bu\", taruh baloknya, lalu datang. Mudah, kan? Dengan begitu, Ibu tahu Mamas mendengar. Ibu jadi senang.",
+      "background": "bedroom-night",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Segera jawab \"Iya, Bu\"",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Misalnya"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Mudah, kan?"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Jawab Panggilan Ibu dengan \"Iya, Bu\" – Adab Anak Muslim",
+    "description": "Belajar adab kepada orang tua: saat Ibu memanggil, segera jawab \"Iya, Bu\" walaupun sedang asyik bermain, karena Allah memerintahkan kita berkata mulia kepada orang tua (QS. Al-Isra: 23).\n#Shorts #AdabAnakMuslim #BirrulWalidain",
+    "tags": [
+      "adab kepada orang tua",
+      "menjawab panggilan ibu",
+      "cerita anak muslim",
+      "QS Al-Isra 23",
+      "qaulan karima",
+      "birrul walidain",
+      "akhlak anak islami",
+      "kartun islami anak",
+      "Mamas dan Ibu"
+    ],
+    "thumbnailText": "\"Iya, Bu!\""
+  },
+  "recordingMode": "per-scene",
+  "audioPerScene": [
+    "audio/jawab-panggilan-ibu-dengan-iya-bu-adab-a-a74b-adegan-1.mp3",
+    "audio/jawab-panggilan-ibu-dengan-iya-bu-adab-a-a74b-adegan-2.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null
+  ],
+  "statusNote": "Terjadwal tayang 2026-12-03T05:00:00.000Z",
+  "audioFile": "audio/jawab-panggilan-ibu-dengan-iya-bu-adab-a-a74b-gabung.wav",
+  "render": {
+    "video": "jawab-panggilan-ibu-dengan-iya-bu-adab-a-a74b.mp4",
+    "scenes": [
+      {
+        "start": 1.5,
+        "duration": 6.4,
+        "speechAlignment": {
+          "pauses": [],
+          "seconds": 5.81
+        }
+      },
+      {
+        "start": 7.9,
+        "duration": 46.43333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.616854,
+              "end": 2.308354
+            },
+            {
+              "start": 6.411292,
+              "end": 7.633042
+            },
+            {
+              "start": 8.230292,
+              "end": 8.798937
+            },
+            {
+              "start": 11.186479,
+              "end": 11.772583
+            },
+            {
+              "start": 13.934563,
+              "end": 15.010687
+            },
+            {
+              "start": 17.272958,
+              "end": 17.868729
+            },
+            {
+              "start": 18.958896,
+              "end": 19.46475
+            },
+            {
+              "start": 21.234833,
+              "end": 22.369667
+            },
+            {
+              "start": 23.490229,
+              "end": 24.139042
+            },
+            {
+              "start": 26.172125,
+              "end": 26.803354
+            },
+            {
+              "start": 29.447271,
+              "end": 30.414938
+            },
+            {
+              "start": 31.174,
+              "end": 31.694979
+            },
+            {
+              "start": 32.643354,
+              "end": 33.406146
+            },
+            {
+              "start": 34.815146,
+              "end": 35.278708
+            },
+            {
+              "start": 36.355438,
+              "end": 37.046333
+            },
+            {
+              "start": 37.726292,
+              "end": 38.757083
+            },
+            {
+              "start": 40.025271,
+              "end": 40.446
+            },
+            {
+              "start": 42.372521,
+              "end": 43.105229
+            }
+          ],
+          "seconds": 44.83
+        }
+      }
+    ],
+    "time": "2026-12-02T12:29:28.119Z"
+  },
+  "selectedSchedule": "2026-12-03T05:00:00.000Z",
+  "youtube": {
+    "videoId": "yAPYdEI7nWg",
+    "url": "https://www.youtube.com/watch?v=yAPYdEI7nWg",
+    "publishTime": "2026-12-03T05:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
+  },
+  "facebook": {
+    "videoId": "1499218798825335",
+    "url": "https://www.facebook.com/reel/1499218798825335",
+    "kind": "reel",
+    "publishTime": "2026-12-03T05:00:00.000Z",
+    "pageId": "1383005048238430"
+  }
+}

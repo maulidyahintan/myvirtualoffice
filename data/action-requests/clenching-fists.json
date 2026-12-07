@@ -1,0 +1,16 @@
+{
+  "name": "clenching-fists",
+  "description": "Mamas duduk dengan bahu tegang, kedua tangan kecilnya mengepal di depan dada lalu digoyangkan pelan tanda kesal, tanpa berteriak.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8",
+      "scene": 4
+    }
+  ],
+  "status": "requested",
+  "created": "2026-11-27T06:47:26.164Z",
+  "updated": "2026-11-27T06:47:26.164Z"
+}

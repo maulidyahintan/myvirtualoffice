@@ -1,7 +1,7 @@
 {
   "id": "wuuush-angin-kencang-datang-yuk-baca-doa-d189",
   "created": "2026-11-19T05:11:18.638Z",
-  "modified": "2026-11-26T10:31:39.042Z",
+  "modified": "2026-11-27T08:12:48.593Z",
   "status": "needs_video_approval",
   "idea": {
     "title": "Wuuush! Angin Kencang Datang, Yuk Baca Doa Angin",
@@ -157,6 +157,76 @@
       "time": "2026-11-26T10:31:39.042Z",
       "by": "pembuat-aksi",
       "message": "Aksi baru \"chasing-leaf\" sudah tersedia untuk adegan 4; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-27T07:48:54.079Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 4: Pakai aksi baru \"chasing-leaf\" di adegan ini: Mochi melompat-lompat kecil mengej"
+    },
+    {
+      "time": "2026-11-27T07:49:01.236Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-27T07:49:01.795Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 4"
+    },
+    {
+      "time": "2026-11-27T07:49:17.817Z",
+      "by": "video-creator",
+      "message": "Pratinjau adegan 4 siap. Kalau sudah cocok, render ulang video lengkap."
+    },
+    {
+      "time": "2026-11-27T08:03:42.016Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-27T08:04:24.940Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-27T08:12:22.056Z",
+      "by": "pemilik",
+      "message": "Minta ilustrasi AI untuk adegan penting"
+    },
+    {
+      "time": "2026-11-27T08:12:23.299Z",
+      "by": "ilustrator",
+      "message": "Memilih adegan yang perlu digambar"
+    },
+    {
+      "time": "2026-11-27T08:12:29.480Z",
+      "by": "ilustrator",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-27T08:12:30.038Z",
+      "by": "ilustrator",
+      "message": "Adegan yang digambar: 1, 4"
+    },
+    {
+      "time": "2026-11-27T08:12:40.072Z",
+      "by": "ilustrator",
+      "message": "Ilustrasi adegan 1 selesai (1/2)"
+    },
+    {
+      "time": "2026-11-27T08:12:44.955Z",
+      "by": "pemilik",
+      "message": "Dipindah ke Draft (tidak ditayangkan dulu)"
+    },
+    {
+      "time": "2026-11-27T08:12:48.593Z",
+      "by": "ilustrator",
+      "message": "Ilustrasi adegan 4 selesai (2/2)"
+    },
+    {
+      "time": "2026-11-27T08:12:48.593Z",
+      "by": "ilustrator",
+      "message": "2 ilustrasi siap. Cek di halaman episode, lalu render ulang supaya masuk ke video."
     }
   ],
   "statusNote": "Video siap ditonton & disetujui",
@@ -271,7 +341,11 @@
           "expression": "calm",
           "at": "Tenang"
         }
-      ]
+      ],
+      "illustration": {
+        "prompt": "A strong wind sweeping through a quiet garden in the afternoon, seen from a short distance: tall trees bending gently to one side and many green and yellow leaves swirling clearly through the air. Soft grey-blue sky with drifting clouds, calm and not scary, no lightning.",
+        "image": "ilustrasi/wuuush-angin-kencang-datang-yuk-baca-doa-d189-1-mwypegp3.jpg"
+      }
     },
     {
       "type": "prayer",
@@ -331,7 +405,7 @@
       "actions": [
         {
           "character": "mochi",
-          "action": "playing"
+          "action": "chasing-leaf"
         },
         {
           "character": "mamas",
@@ -344,11 +418,6 @@
           "at": "Mintalah kepada Allah"
         }
       ],
-      "requestedAction": {
-        "name": "chasing-leaf",
-        "character": "mochi",
-        "description": "Mochi melompat kecil mengejar sehelai daun yang melayang pelan tertiup angin, menepuknya dengan kaki depan, lalu duduk lagi sambil mengibaskan ekor."
-      },
       "moods": [
         {
           "character": "mamas",
@@ -360,7 +429,11 @@
           "expression": "calm",
           "at": "Mintalah kepada Allah"
         }
-      ]
+      ],
+      "illustration": {
+        "prompt": "A wide, peaceful countryside seen from afar: a gentle breeze pushing soft white and grey rain clouds over green rice fields and a small river, with grass and flowers leaning lightly in the wind. Warm morning light breaks through the clouds and the colors feel fresh and hopeful.",
+        "image": "ilustrasi/wuuush-angin-kencang-datang-yuk-baca-doa-d189-4-mwypen9o.jpg"
+      }
     }
   ],
   "metadata": {
@@ -519,6 +592,8 @@
         }
       }
     ],
-    "time": "2026-11-26T07:12:03.573Z"
-  }
+    "time": "2026-11-27T08:04:24.939Z"
+  },
+  "visualStyle": "ai-illustration",
+  "draftedAt": "2026-11-27T08:12:44.954Z"
 }

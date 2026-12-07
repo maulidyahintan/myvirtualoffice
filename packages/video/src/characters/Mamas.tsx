@@ -64,6 +64,8 @@ import { CROSS_LOOK, dipperArms, shoulderRaisePx } from './waterDipper';
 import { AntRow, WaterDipper } from './DipperAndAnts';
 import { yawnArms, yawnHead, yawnMouth, yawnShoulderLiftPx } from './yawningWide';
 import { waveLook, wavingArms } from './wavingGoodbye';
+import { TV_GAZE, pillowHugArms, pillowSquash, tvBodyTransform, tvHeadDuckPx } from './watchingTv';
+import { HuggedPillow, SofaLegs, SofaSeat, Television } from './TvSofa';
 
 /** Without a known start the hands are already clasped after the shake. */
 const HANDS_CLASPED = Number.POSITIVE_INFINITY;
@@ -355,6 +357,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return coverMouthArms(r.actionFrames ?? f, CHILD_COVER_RIG);
     case 'yawning-wide':
       return yawnArms(r.actionFrames ?? f, f);
+    case 'watching-tv-hugging-pillow':
+      return pillowHugArms(r.actionFrames ?? f, f);
     case 'hugging-knees':
     case 'hiding-under-blanket': {
       // both forearms wrapped around the knees in front of the chest
@@ -445,7 +449,9 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   // yawning wide the child sits too (on the bed in the bedrooms), stretching both arms up
   const yawnFrames = r.action === 'yawning-wide' ? (r.actionFrames ?? f) : null;
   const yawn = yawnFrames === null ? null : yawnHead(yawnFrames, f);
-  const sitting = huggingKnees || underBlanket || stacking || drawing !== null || yawn !== null;
+  // watching TV he sits on a sofa hugging a pillow, leaning in towards the screen at his right
+  const tvFrames = r.action === 'watching-tv-hugging-pillow' ? (r.actionFrames ?? f) : null;
+  const sitting = huggingKnees || underBlanket || stacking || drawing !== null || yawn !== null || tvFrames !== null;
   const craving = r.action === 'craving';
   const blocksCollapsing = r.action === 'blocks-collapsing';
   // looking down: sad, reading, hugging the knees; a little down at the treat or the blocks
@@ -468,6 +474,12 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   if (drawing) turun += drawing.dropPx;
   let bodyTransform = sitting ? 'translate(0 64)' : undefined;
   if (pointingBee) bodyTransform = leanTransform(leanAngle(beeElapsed, f));
+  if (tvFrames !== null) {
+    bodyTransform = tvBodyTransform(tvFrames);
+    turun += tvHeadDuckPx(tvFrames);
+    gazeX = TV_GAZE.x;
+    gazeDown = TV_GAZE.y;
+  }
   // gripping the swing rope the whole body leans in towards it from the feet; the rope itself hangs straight
   const ropeFrames = r.action === 'gripping-swing-rope' ? (r.actionFrames ?? f) : null;
   const ropeLeanDeg = ropeFrames === null ? 0 : ropeLean(ropeFrames, f);
@@ -727,6 +739,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {shakingBlanket ? <ShakenBlanket elapsed={r.actionFrames ?? f} rig={CHILD_BLANKET_RIG} /> : null}
       {shakingPillow ? <ShakenPillow elapsed={r.actionFrames ?? f} /> : null}
       {dipperFrames === null ? null : <WaterDipper elapsed={dipperFrames} f={f} />}
+      {tvFrames === null ? null : <HuggedPillow squash={pillowSquash(tvFrames)} />}
       {backArmInFront ? tangan(false) : null}
       {tangan(true)}
       {pointingBee ? <BeePointingFinger pose={pose.kanan} skin={k.kulit} outline={k.garis} /> : null}
@@ -753,6 +766,16 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       <g>
         {body}
         <BeeFlower f={f} elapsed={beeElapsed} />
+      </g>
+    );
+  }
+  if (tvFrames !== null) {
+    return (
+      <g>
+        <SofaSeat />
+        {body}
+        <SofaLegs k={k} id={id} />
+        <Television f={f} />
       </g>
     );
   }

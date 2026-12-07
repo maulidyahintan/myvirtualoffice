@@ -1,0 +1,1103 @@
+{
+  "id": "besok-tampil-hafalan-di-depan-kelas-mama-b4b4",
+  "created": "2026-12-03T00:26:29.274Z",
+  "modified": "2026-12-07T10:19:24.172Z",
+  "status": "needs_audio",
+  "idea": {
+    "title": "Besok Tampil Hafalan di Depan Kelas! Mamas Gugup, Ibu Ajarkan Doa \"Rabbisyrah Li Shadri\"",
+    "series": "kisah-sebelum-tidur",
+    "age": "4-6",
+    "moralMessage": "Gugup itu wajar. Kita berdoa kepada Allah agar dada dilapangkan dan urusan dimudahkan (QS. Thaha: 25–28), lalu berusaha sebaik mungkin. Hasilnya kita serahkan kepada Allah.",
+    "format": "standard",
+    "reason": "Pencarian 'doa rabbisyrah li shadri anak' tidak menemukan satu video pun, jadi celahnya bersih. Tema 'takut lalu tenang' terbukti paling kuat di channel: Takut Gelap ditonton 82% dan membawa 30 subscriber, La Tahzan jadi Reel FB terbaik. Waktunya juga pas dengan pentas dan ujian akhir semester bulan Desember. Kisah Nabi Musa cukup disebut lewat narator, tanpa visual tokoh. Latar: bedroom-night, school.",
+    "references": [
+      "QS. Thaha 20: 25–28 (doa Nabi Musa)",
+      "Takut Gelap? Ingat Allah Tidak Pernah Tidur – https://www.youtube.com/watch?v=43QIbkC4TFs (11.103 views, ditonton 82%)",
+      "Pencarian YouTube 'doa rabbisyrahli shadri anak': 0 hasil",
+      "Takut Gelap Saat Tidur? Baca Doa Ini – Fay Teman Virtual https://www.youtube.com/watch?v=V0oOhxCQkQo (4.712 views/hari)"
+    ]
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-12-03T00:26:29.274Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-03T11:15:08.814Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-03T11:15:09.504Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-03T11:15:59.671Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-03T11:16:30.169Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-03T11:16:30.634Z",
+      "by": "penulis",
+      "message": "Naskah 311 kata, kurang dari 350 kata — dikembangkan"
+    },
+    {
+      "time": "2026-12-03T11:16:30.635Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-03T11:17:14.143Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-03T11:17:14.614Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-03T11:17:47.722Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-03T11:17:48.197Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-2"
+    },
+    {
+      "time": "2026-12-03T11:18:18.265Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-03T11:18:18.750Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-03T11:18:49.161Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-03T11:18:49.664Z",
+      "by": "reviewer",
+      "message": "Batas revisi otomatis tercapai — diserahkan ke manusia dengan catatan."
+    },
+    {
+      "time": "2026-12-03T11:18:49.665Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-04T13:24:05.455Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 5 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-04T13:24:22.858Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 8 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-04T13:24:43.944Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-04T13:24:44.919Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-04T13:25:03.333Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-04T13:25:32.841Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-04T13:25:33.338Z",
+      "by": "sutradara",
+      "message": "Kartu doa (teks Arab) dipasang otomatis di adegan 14"
+    },
+    {
+      "time": "2026-12-04T13:25:33.339Z",
+      "by": "sutradara",
+      "message": "Adegan 4 butuh aksi baru \"jumping-and-sleeping-on-book\" (Mochi melompat ke atas kasur, menyenggol buku hafalan kecil sampai buku jatuh pelan ke lantai, lalu Mochi ikut turun dan berbaring santai meringkuk tidur di atas buku itu sambil mengeong pelan.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-04T13:25:33.339Z",
+      "by": "sutradara",
+      "message": "Adegan 12 butuh aksi baru \"yawning-and-moving-to-pillow\" (Mochi yang tidur di atas buku bangun, menguap lebar sekali sambil meregangkan badan, lalu berjalan malas dan naik ke atas bantal Mamas, meringkuk tidur lagi di sana.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-04T13:25:33.341Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-04T13:26:09.612Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-04T13:26:10.467Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 14 adegan dengan suara AI gratis (adegan 10, 14 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-04T13:26:17.941Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/14)"
+    },
+    {
+      "time": "2026-12-04T13:26:18.101Z",
+      "by": "pengisi-suara",
+      "message": "1 adegan diisi suara AI · berhenti: Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±18 jam 34 menit lagi) · rekam sendiri adegan 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16"
+    },
+    {
+      "time": "2026-12-06T08:25:31.298Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-06T08:25:31.998Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 13 adegan dengan suara AI gratis (adegan 10, 14 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-06T08:25:52.890Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (1/13)"
+    },
+    {
+      "time": "2026-12-06T08:26:19.488Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (2/13)"
+    },
+    {
+      "time": "2026-12-06T08:26:32.109Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (3/13)"
+    },
+    {
+      "time": "2026-12-06T08:26:40.384Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 5 diisi suara AI (4/13)"
+    },
+    {
+      "time": "2026-12-06T08:26:51.176Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 6 diisi suara AI (5/13)"
+    },
+    {
+      "time": "2026-12-06T08:27:02.103Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 7 diisi suara AI (6/13)"
+    },
+    {
+      "time": "2026-12-06T08:27:08.693Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 8 diisi suara AI (7/13)"
+    },
+    {
+      "time": "2026-12-06T08:27:18.132Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 9 diisi suara AI (8/13)"
+    },
+    {
+      "time": "2026-12-06T08:27:33.519Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 11 diisi suara AI (9/13)"
+    },
+    {
+      "time": "2026-12-06T08:27:47.158Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 12 diisi suara AI (10/13)"
+    },
+    {
+      "time": "2026-12-06T08:27:56.734Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 13 diisi suara AI (11/13)"
+    },
+    {
+      "time": "2026-12-06T08:28:05.073Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 15 diisi suara AI (12/13)"
+    },
+    {
+      "time": "2026-12-06T08:28:05.156Z",
+      "by": "pengisi-suara",
+      "message": "12 adegan diisi suara AI · berhenti: Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±23 jam 32 menit lagi) · rekam sendiri adegan 10, 14, 16"
+    },
+    {
+      "time": "2026-12-07T06:21:46.132Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 10 diupload"
+    },
+    {
+      "time": "2026-12-07T06:22:10.543Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 14 diupload"
+    },
+    {
+      "time": "2026-12-07T10:19:14.712Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-07T10:19:15.707Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 1 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-07T10:19:24.171Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 16 diisi suara AI (1/1)"
+    },
+    {
+      "time": "2026-12-07T10:19:24.172Z",
+      "by": "pengisi-suara",
+      "message": "1 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    }
+  ],
+  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
+  "script": {
+    "title": "Mamas Gugup Tampil Hafalan – Belajar Doa Nabi Musa (QS. Thaha 25–28)",
+    "summary": "Malam sebelum tampil hafalan Surat Al-Ikhlas, Mamas gugup. Ia takut lupa dan ditertawakan teman. Saat latihan, ayat ketiga hilang dari ingatannya. Mochi malah tidur di atas buku hafalan, dan Mamas ingin bersembunyi di bawah selimut. Ibu bercerita bahwa ia juga pernah gugup. Lalu Ibu menceritakan Nabi Musa yang berdoa ketika mendapat tugas berat. Mamas belajar doa \"Rabbisyrah li shadri\" (QS. Thaha: 25–28) dan tahu doa ini bisa dibaca setiap kali gugup. Ia berlatih lagi pelan-pelan dan menyerahkan hasilnya kepada Allah. Keesokan harinya Mamas berani tampil di kelas, dan Ali ingin belajar doanya juga.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Assalamu'alaikum, adik-adik! Malam ini Mamas belum bisa tidur. Besok pagi, Mamas harus tampil hafalan di depan kelas.",
+        "visualDirection": "bedroom-night: Mamas duduk di kasur memeluk bantal, lampu tidur temaram, Mochi bergelung di ujung kasur."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ibu, perut Mamas rasanya aneh. Tangan Mamas juga dingin. Besok Mamas harus baca Surat Al-Ikhlas di depan teman-teman! Bagaimana kalau Mamas lupa? Nanti teman-teman tertawa.",
+        "visualDirection": "bedroom-night: Ibu masuk kamar dan duduk di samping Mamas yang memegangi perutnya."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Oh, itu namanya gugup, Mas. Hati kita sedang khawatir, jadi badan ikut terasa aneh. Yuk, kita latihan dulu sebentar. Ibu dengarkan, ya.",
+        "visualDirection": "bedroom-night: Ibu membuka buku hafalan kecil dan meletakkannya di pangkuan Mamas."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas mulai membaca. Ayat pertama lancar. Ayat kedua juga lancar. Tiba-tiba Mamas berhenti. Ayat ketiga hilang dari kepalanya! Saat itu Mochi melompat ke kasur. Buku hafalan jatuh ke lantai. Mochi ikut turun, lalu tidur di atas bukunya. Meong!",
+        "visualDirection": "bedroom-night: Mamas bingung menggaruk peci birunya, lalu Mochi melompat, buku jatuh pelan, dan Mochi berbaring santai di atas buku."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Tuh kan, Mamas lupa! Mamas tidak mau sekolah besok. Mamas sembunyi saja di bawah selimut!",
+        "visualDirection": "bedroom-night: Mamas menarik selimut sampai menutupi kepala, hanya peci birunya yang sedikit terlihat."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Mas, gugup itu wajar. Ibu juga pernah gugup. Dulu waktu kecil, Ibu disuruh membaca puisi di depan kelas. Lutut Ibu sampai gemetar! Tapi bersembunyi tidak membuat hati tenang. Mau tahu caranya supaya hati lebih lapang?",
+        "visualDirection": "bedroom-night: Ibu mengelus selimut dengan lembut, Mamas perlahan membuka selimut dan mengintip."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Dulu, Allah memberi Nabi Musa tugas yang sangat berat. Beliau harus menemui Fir'aun, raja yang sombong. Nabi Musa tidak bersembunyi. Beliau berdoa kepada Allah. Beliau memohon agar dadanya dilapangkan dan lidahnya dilancarkan.",
+        "visualDirection": "desert: gurun luas di bawah langit senja dengan cahaya lembut, tanpa tokoh apa pun."
+      },
+      {
+        "type": "question",
+        "speaker": "narrator",
+        "narration": "Menurut adik-adik, kalau kita gugup, apa yang sebaiknya kita lakukan dulu?",
+        "visualDirection": "bedroom-night: Mamas dan Ibu diam berpikir, Mochi mengangkat kepala dari buku, jeda tenang."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Betul! Kita berdoa dulu, lalu berusaha. Ini doa Nabi Musa, ada di dalam Al-Qur'an, di Surat Thaha. Yuk, Mas ikuti Ibu pelan-pelan. Angkat tangannya, ya.",
+        "visualDirection": "bedroom-night: Ibu dan Mamas duduk berhadapan, Mamas mengangkat kedua tangannya untuk berdoa."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Rabbisyraḥ lī ṣadrī, wa yassir lī amrī, waḥlul 'uqdatan min lisānī, yafqahū qaulī.",
+        "visualDirection": "bedroom-night: Mamas berdoa dengan kepala tertunduk dan tangan menengadah, cahaya lampu tidur hangat."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, ya Allah, lapangkanlah dadaku. Mudahkanlah urusanku. Lepaskanlah kaku dari lidahku. Supaya mereka mengerti ucapanku. Setelah berdoa, kita berusaha sebaik mungkin. Hasilnya kita serahkan kepada Allah. Doa ini boleh Mas baca setiap kali gugup. Misalnya sebelum diperiksa dokter, atau saat bertemu teman baru.",
+        "visualDirection": "bedroom-night: Ibu memegang tangan Mamas dengan lembut, suasana tenang."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas menarik napas pelan. Mamas berkata, \"Mochi, pinjam bukunya, ya.\" Mochi menguap lebar sekali, lalu pindah... ke atas bantal Mamas! Mamas tertawa kecil. Mamas berlatih sekali lagi, pelan-pelan. Kali ini lancar sampai akhir! Lalu Mamas tidur dengan tenang.",
+        "visualDirection": "bedroom-night: Mochi menguap dan pindah ke bantal, Mamas tertawa lalu membaca buku dengan santai, kemudian berbaring berselimut di samping Mochi."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Besok paginya, Mamas maju ke depan kelas. Tangannya masih sedikit dingin. Semua teman memandang Mamas. Tapi Mamas membaca doa Nabi Musa dalam hati, menarik napas, lalu mulai membaca.",
+        "visualDirection": "school: Mamas berdiri di depan kelas, Ali duduk di barisan depan, bangku-bangku lain terlihat dari belakang tanpa tokoh, cahaya pagi masuk dari jendela."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Bismillāhir-raḥmānir-raḥīm. Qul huwallāhu aḥad. Allāhuṣ-ṣamad. Lam yalid wa lam yūlad. Wa lam yakul lahū kufuwan aḥad.",
+        "visualDirection": "school: Mamas membaca hafalan sambil berdiri tegak, Ali mendengarkan dari barisan depan, bangku lain kosong terlihat dari belakang tanpa tokoh."
+      },
+      {
+        "type": "story",
+        "speaker": "friend",
+        "narration": "Masya Allah, Mamas! Bacaanmu jelas sekali. Besok giliranku. Aku juga deg-degan. Ajari aku doanya, ya!",
+        "visualDirection": "school: Ali mengacungkan dua jempol dengan ceria saat Mamas kembali ke tempat duduk."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Adik-adik, kalau gugup, jangan bersembunyi. Berdoa, berusaha, lalu serahkan hasilnya kepada Allah. Wassalamu'alaikum!",
+        "visualDirection": "school: Mamas dan Ali duduk bersebelahan melihat buku hafalan, suasana kelas hangat dan tenang."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "قَالَ رَبِّ اشْرَحْ لِي صَدْرِي ۝ وَيَسِّرْ لِي أَمْرِي ۝ وَاحْلُلْ عُقْدَةً مِّن لِّسَانِي ۝ يَفْقَهُوا قَوْلِي",
+        "latin": "Rabbisyraḥ lī ṣadrī, wa yassir lī amrī, waḥlul 'uqdatan min lisānī, yafqahū qaulī.",
+        "translation": "(Musa) berkata, \"Ya Tuhanku, lapangkanlah dadaku, mudahkanlah untukku urusanku, dan lepaskanlah kekakuan dari lidahku, agar mereka mengerti perkataanku.\"",
+        "source": "QS. Thaha (20): 25–28"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "اذْهَبْ إِلَىٰ فِرْعَوْنَ إِنَّهُ طَغَىٰ",
+        "latin": "Iżhab ilā fir'auna innahū ṭagā.",
+        "translation": "Pergilah kepada Fir'aun; sesungguhnya dia telah melampaui batas. (Perintah Allah kepada Nabi Musa sebelum beliau berdoa; dasar kisah di narasi.)",
+        "source": "QS. Thaha (20): 24"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝ وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ",
+        "latin": "Qul huwallāhu aḥad. Allāhuṣ-ṣamad. Lam yalid wa lam yūlad. Wa lam yakul lahū kufuwan aḥad.",
+        "translation": "Katakanlah, \"Dialah Allah Yang Maha Esa. Allah tempat meminta segala sesuatu. Dia tidak beranak dan tidak diperanakkan. Dan tidak ada sesuatu pun yang setara dengan Dia.\"",
+        "source": "QS. Al-Ikhlas (112): 1–4"
+      }
+    ]
+  },
+  "review": {
+    "decision": "needs_revision",
+    "score": 8,
+    "notes": [
+      "Masalah utama (adab terhadap Al-Qur'an), scene 4, 11, 12: buku hafalan berisi ayat Al-Qur'an jatuh ke lantai, lalu Mochi tidur di atasnya. Adegan ini dibuat lucu dan tidak diluruskan. Untuk channel Islami, ini memberi contoh kurang beradab terhadap tulisan Al-Qur'an. Pilih salah satu perbaikan: (a) Mochi tidur di atas peci atau selimut Mamas, bukan di atas buku hafalan; atau (b) bukunya tetap jatuh, tapi Ibu segera mengambilnya dengan lembut dan berkata singkat, misalnya: 'Buku ini ada ayat Al-Qur'an, Mas. Kita jaga baik-baik, ya.' Lalu buku diletakkan di tempat yang tinggi. Pilihan (b) sekalian mengajarkan adab. Sesuaikan scene 12: lelucon 'Mochi, pinjam bukunya' diganti, misalnya Mochi langsung pindah ke bantal.",
+      "Scene 13–14 (visual tidak cocok dengan narasi): narasi berbunyi 'Semua teman memandang Mamas', tapi di scene 14 bangkunya digambarkan kosong. Ubah arahan visual. Contoh: kamera fokus pada Mamas dan Ali dari sudut dekat, teman lain tidak terlihat di bingkai. Jangan tampilkan bangku kosong.",
+      "Opsional, scene 7: kalimat 'Nabi Musa tidak bersembunyi' sudah aman. Kalau mau lebih jujur pada kisahnya, boleh ditambah 'Nabi Musa juga merasa berat' sebelum 'Beliau berdoa kepada Allah'. Ini sesuai QS. Thaha: 45, saat Nabi Musa dan Nabi Harun menyampaikan rasa takut mereka. Pesannya jadi lebih kuat: gugup itu wajar, lalu berdoa.",
+      "Yang sudah baik dan perlu dipertahankan: bacaan Arab terpisah di scene 10 dan 14 dengan pembicara mamas. Kisah Nabi Musa diceritakan narator dengan visual gurun tanpa tokoh. Ada momen interaktif di scene 8. Perilaku bersembunyi diselesaikan dengan jelas. Panjang naskah 394 kata dan alurnya mengalir. Kalimatnya pendek dan cocok untuk usia 4–6 tahun."
+    ],
+    "humanCheck": [
+      "Dalil 1 – QS. Thaha (20): 25–28. Teks: قَالَ رَبِّ اشْرَحْ لِي صَدْرِي ۝ وَيَسِّرْ لِي أَمْرِي ۝ وَاحْلُلْ عُقْدَةً مِّن لِّسَانِي ۝ يَفْقَهُوا قَوْلِي. Latin di scene 10 sengaja tanpa 'qāla', itu wajar untuk dibaca sebagai doa. Cocokkan teks Arab, latin, dan terjemahnya dengan mushaf dan terjemah Kemenag.",
+      "Dalil 2 – QS. Thaha (20): 24: اذْهَبْ إِلَىٰ فِرْعَوْنَ إِنَّهُ طَغَىٰ. Ayat ini menjadi dasar narasi scene 7. Pastikan 'raja yang sombong' bisa diterima sebagai penyederhanaan dari 'melampaui batas'.",
+      "Dalil 3 – QS. Al-Ikhlas (112): 1–4, dibaca lengkap dengan basmalah di scene 14. Cocokkan latinnya, terutama 'Wa lam yakul lahū kufuwan aḥad' (dengan idgham), dan terjemahnya.",
+      "Scene 11 berbunyi 'Doa ini boleh Mas baca setiap kali gugup'. Ini memakai doa Qur'ani untuk kebutuhan umum dan tidak menyebut keutamaan khusus. Menurut saya aman, tapi mohon dikonfirmasi bahwa kalimat ini tidak terkesan sebagai klaim fadhilah.",
+      "Putuskan perbaikan adegan buku hafalan dan Mochi (scene 4, 11, 12) sesuai standar adab channel.",
+      "Cek pelafalan TTS untuk huruf berdiakritik (ḥ, ṣ, 'uqdatan, ṭagā) supaya bacaan Arabnya tidak salah ucap."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Assalamu'alaikum, adik-adik! Malam ini Mamas belum bisa tidur. Besok pagi, Mamas harus tampil hafalan di depan kelas.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "screenText": "Mamas gugup",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ibu, perut Mamas rasanya aneh. Tangan Mamas juga dingin. Besok Mamas harus baca Surat Al-Ikhlas di depan teman-teman! Bagaimana kalau Mamas lupa? Nanti teman-teman tertawa.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "sad",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mother",
+          "action": "approaching"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Oh, itu namanya gugup, Mas. Hati kita sedang khawatir, jadi badan ikut terasa aneh. Yuk, kita latihan dulu sebentar. Ibu dengarkan, ya.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mother",
+          "action": "holding",
+          "heldItem": "book",
+          "at": "Yuk, kita latihan"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Yuk, kita latihan"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas mulai membaca. Ayat pertama lancar. Ayat kedua juga lancar. Tiba-tiba Mamas berhenti. Ayat ketiga hilang dari kepalanya! Saat itu Mochi melompat ke kasur. Buku hafalan jatuh ke lantai. Mochi ikut turun, lalu tidur di atas bukunya. Meong!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "book"
+        },
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Tiba-tiba Mamas berhenti"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Saat itu Mochi melompat"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping",
+          "at": "lalu tidur di atas bukunya"
+        }
+      ],
+      "requestedAction": {
+        "name": "jumping-and-sleeping-on-book",
+        "character": "mochi",
+        "description": "Mochi melompat ke atas kasur, menyenggol buku hafalan kecil sampai buku jatuh pelan ke lantai, lalu Mochi ikut turun dan berbaring santai meringkuk tidur di atas buku itu sambil mengeong pelan."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Tiba-tiba Mamas berhenti"
+        },
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Buku hafalan jatuh"
+        },
+        {
+          "character": "mochi",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Tuh kan, Mamas lupa! Mamas tidak mau sekolah besok. Mamas sembunyi saja di bawah selimut!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "sad",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hiding-under-blanket",
+          "at": "Mamas sembunyi saja"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "crying",
+          "at": "Tuh kan"
+        },
+        {
+          "character": "mamas",
+          "expression": "sad",
+          "at": "Mamas sembunyi saja"
+        },
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Mas, gugup itu wajar. Ibu juga pernah gugup. Dulu waktu kecil, Ibu disuruh membaca puisi di depan kelas. Lutut Ibu sampai gemetar! Tapi bersembunyi tidak membuat hati tenang. Mau tahu caranya supaya hati lebih lapang?",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hiding-under-blanket"
+        },
+        {
+          "character": "mamas",
+          "action": "hugging-knees",
+          "at": "Mau tahu caranya"
+        },
+        {
+          "character": "mother",
+          "action": "holding-shoulders",
+          "at": "Mau tahu caranya"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Lutut Ibu sampai gemetar"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Mau tahu caranya"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Dulu, Allah memberi Nabi Musa tugas yang sangat berat. Beliau harus menemui Fir'aun, raja yang sombong. Nabi Musa tidak bersembunyi. Beliau berdoa kepada Allah. Beliau memohon agar dadanya dilapangkan dan lidahnya dilancarkan.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "Doa Nabi Musa",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "desert",
+          "at": "Dulu, Allah memberi",
+          "until": "Beliau berdoa kepada Allah"
+        },
+        {
+          "background": "dawn",
+          "at": "Beliau berdoa kepada Allah",
+          "until": "Beliau memohon"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "speaker": "narrator",
+      "narration": "Menurut adik-adik, kalau kita gugup, apa yang sebaiknya kita lakukan dulu?",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "screenText": "Gugup? Lakukan apa?",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Betul! Kita berdoa dulu, lalu berusaha. Ini doa Nabi Musa, ada di dalam Al-Qur'an, di Surat Thaha. Yuk, Mas ikuti Ibu pelan-pelan. Angkat tangannya, ya.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Berdoa dulu",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying",
+          "at": "Angkat tangannya"
+        },
+        {
+          "character": "mother",
+          "action": "praying",
+          "at": "Angkat tangannya"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "calm",
+          "at": "Angkat tangannya"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Rabbisyraḥ lī ṣadrī, wa yassir lī amrī, waḥlul 'uqdatan min lisānī, yafqahū qaulī.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "QS. Thaha: 25–28",
+      "prayer": {
+        "arabic": "قَالَ رَبِّ اشْرَحْ لِي صَدْرِي ۝ وَيَسِّرْ لِي أَمْرِي ۝ وَاحْلُلْ عُقْدَةً مِّن لِّسَانِي ۝ يَفْقَهُوا قَوْلِي",
+        "latin": "Rabbisyraḥ lī ṣadrī, wa yassir lī amrī, waḥlul 'uqdatan min lisānī, yafqahū qaulī.",
+        "meaning": "(Musa) berkata, \"Ya Tuhanku, lapangkanlah dadaku, mudahkanlah untukku urusanku, dan lepaskanlah kekakuan dari lidahku, agar mereka mengerti perkataanku.\" (QS. Thaha: 25–28)"
+      },
+      "props": [
+        "prayer-mat"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        },
+        {
+          "character": "mother",
+          "action": "praying"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya, ya Allah, lapangkanlah dadaku. Mudahkanlah urusanku. Lepaskanlah kaku dari lidahku. Supaya mereka mengerti ucapanku. Setelah berdoa, kita berusaha sebaik mungkin. Hasilnya kita serahkan kepada Allah. Doa ini boleh Mas baca setiap kali gugup. Misalnya sebelum diperiksa dokter, atau saat bertemu teman baru.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Berdoa, berusaha, tawakal",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders",
+          "at": "Setelah berdoa"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Doa ini boleh"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas menarik napas pelan. Mamas berkata, \"Mochi, pinjam bukunya, ya.\" Mochi menguap lebar sekali, lalu pindah... ke atas bantal Mamas! Mamas tertawa kecil. Mamas berlatih sekali lagi, pelan-pelan. Kali ini lancar sampai akhir! Lalu Mamas tidur dengan tenang.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Mochi menguap"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping",
+          "at": "ke atas bantal Mamas"
+        },
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "book",
+          "at": "Mamas berlatih"
+        },
+        {
+          "character": "mamas",
+          "action": "falling-asleep",
+          "at": "Lalu Mamas tidur"
+        }
+      ],
+      "requestedAction": {
+        "name": "yawning-and-moving-to-pillow",
+        "character": "mochi",
+        "description": "Mochi yang tidur di atas buku bangun, menguap lebar sekali sambil meregangkan badan, lalu berjalan malas dan naik ke atas bantal Mamas, meringkuk tidur lagi di sana."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "calm"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Mamas tertawa kecil"
+        },
+        {
+          "character": "mamas",
+          "expression": "calm",
+          "at": "Lalu Mamas tidur"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Besok paginya, Mamas maju ke depan kelas. Tangannya masih sedikit dingin. Semua teman memandang Mamas. Tapi Mamas membaca doa Nabi Musa dalam hati, menarik napas, lalu mulai membaca.",
+      "background": "school",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "calm",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "approaching"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking"
+        },
+        {
+          "character": "mamas",
+          "expression": "calm",
+          "at": "Tapi Mamas membaca"
+        },
+        {
+          "character": "friend",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Bismillāhir-raḥmānir-raḥīm. Qul huwallāhu aḥad. Allāhuṣ-ṣamad. Lam yalid wa lam yūlad. Wa lam yakul lahū kufuwan aḥad.",
+      "background": "school",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "calm",
+      "screenText": "Surat Al-Ikhlas",
+      "moods": [
+        {
+          "character": "friend",
+          "expression": "happy"
+        }
+      ],
+      "prayer": {
+        "arabic": "قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝ وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ",
+        "latin": "Qul huwallāhu aḥad. Allāhuṣ-ṣamad. Lam yalid wa lam yūlad. Wa lam yakul lahū kufuwan aḥad.",
+        "meaning": "Katakanlah, \"Dialah Allah Yang Maha Esa. Allah tempat meminta segala sesuatu. Dia tidak beranak dan tidak diperanakkan. Dan tidak ada sesuatu pun yang setara dengan Dia.\" (QS. Al-Ikhlas (112): 1–4)"
+      }
+    },
+    {
+      "type": "story",
+      "speaker": "friend",
+      "narration": "Masya Allah, Mamas! Bacaanmu jelas sekali. Besok giliranku. Aku juga deg-degan. Ajari aku doanya, ya!",
+      "background": "school",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "shaking-hands",
+          "at": "Ajari aku doanya"
+        }
+      ],
+      "moods": [
+        {
+          "character": "friend",
+          "expression": "thinking",
+          "at": "Aku juga deg-degan"
+        },
+        {
+          "character": "friend",
+          "expression": "happy",
+          "at": "Ajari aku doanya"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Adik-adik, kalau gugup, jangan bersembunyi. Berdoa, berusaha, lalu serahkan hasilnya kepada Allah. Wassalamu'alaikum!",
+      "background": "school",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "happy",
+      "screenText": "Gugup? Berdoalah dulu",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "book"
+        },
+        {
+          "character": "friend",
+          "action": "holding",
+          "heldItem": "book"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Doa Saat Gugup untuk Anak | Mamas Berani Tampil Hafalan",
+    "description": "Doa saat gugup untuk anak: doa Nabi Musa \"Rabbisyrah li shadri\" (QS. Thaha: 25–28). Simak kisah Mamas yang gugup sebelum tampil hafalan Al-Ikhlas.\n\nMalam sebelum tampil, Mamas takut lupa dan ditertawakan teman. Ayat ketiga hilang dari ingatannya, dan Mochi malah tidur di atas buku hafalan! Ibu lalu bercerita tentang Nabi Musa yang berdoa saat mendapat tugas berat. Esok paginya, Mamas berani tampil di depan kelas.\n\nPelajaran hari ini:\n• Gugup itu wajar, tapi bersembunyi tidak membuat hati tenang.\n• Berdoa dulu, lalu berusaha sebaik mungkin.\n• Hasilnya kita serahkan kepada Allah.\n\nDalil:\n• \"Rabbisyrah li shadri, wa yassir li amri, wahlul 'uqdatan min lisani, yafqahu qauli.\" Artinya: Ya Tuhanku, lapangkanlah dadaku, mudahkanlah untukku urusanku, dan lepaskanlah kekakuan dari lidahku, agar mereka mengerti perkataanku. (QS. Thaha [20]: 25–28)\n• Perintah Allah kepada Nabi Musa menemui Fir'aun (QS. Thaha [20]: 24)\n• Hafalan Mamas: QS. Al-Ikhlas [112]: 1–4\n\nAyah dan Bunda, yuk dampingi si kecil menonton dan hafalkan doa ini bersama sebelum ia menghadapi hal baru. Tonton juga kisah sebelum tidur Mamas lainnya.\n\n#CeritaIslamiAnak #DoaHarian #KisahSebelumTidur",
+    "tags": [
+      "doa saat gugup",
+      "doa saat gugup untuk anak",
+      "doa nabi musa",
+      "rabbisyrah li shadri",
+      "doa QS Thaha 25-28",
+      "cerita islami anak",
+      "kisah sebelum tidur anak",
+      "dongeng islami anak",
+      "cerita anak berani",
+      "hafalan surat al ikhlas anak",
+      "doa harian anak muslim",
+      "kisah nabi musa untuk anak",
+      "belajar doa anak tk",
+      "kartun islami anak indonesia"
+    ],
+    "thumbnailText": "Doa Saat Gugup"
+  },
+  "audioPerScene": [
+    "audio/besok-tampil-hafalan-di-depan-kelas-mama-b4b4-adegan-1-ai-mx90orbo.wav",
+    "audio/besok-tampil-hafalan-di-depan-kelas-mama-b4b4-adegan-2-ai-mxbku4fp.wav",
+    "audio/besok-tampil-hafalan-di-depan-kelas-mama-b4b4-adegan-3-ai-mxbkuoyn.wav",
+    "audio/besok-tampil-hafalan-di-depan-kelas-mama-b4b4-adegan-4-ai-mxbkuyp5.wav",
+    "audio/besok-tampil-hafalan-di-depan-kelas-mama-b4b4-adegan-5-ai-mxbkv534.wav",
+    "audio/besok-tampil-hafalan-di-depan-kelas-mama-b4b4-adegan-6-ai-mxbkvdew.wav",
+    "audio/besok-tampil-hafalan-di-depan-kelas-mama-b4b4-adegan-7-ai-mxbkvlud.wav",
+    "audio/besok-tampil-hafalan-di-depan-kelas-mama-b4b4-adegan-8-ai-mxbkvqxe.wav",
+    "audio/besok-tampil-hafalan-di-depan-kelas-mama-b4b4-adegan-9-ai-mxbkvy7m.wav",
+    "audio/besok-tampil-hafalan-di-depan-kelas-mama-b4b4-adegan-10-mxcvud5d.mp3",
+    "audio/besok-tampil-hafalan-di-depan-kelas-mama-b4b4-adegan-11-ai-mxbkwa30.wav",
+    "audio/besok-tampil-hafalan-di-depan-kelas-mama-b4b4-adegan-12-ai-mxbkwklw.wav",
+    "audio/besok-tampil-hafalan-di-depan-kelas-mama-b4b4-adegan-13-ai-mxbkwrzw.wav",
+    "audio/besok-tampil-hafalan-di-depan-kelas-mama-b4b4-adegan-14-mxcvuvzg.mp3",
+    "audio/besok-tampil-hafalan-di-depan-kelas-mama-b4b4-adegan-15-ai-mxbkwyfk.wav",
+    "audio/besok-tampil-hafalan-di-depan-kelas-mama-b4b4-adegan-16-ai-mxd4byq1.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/besok-tampil-hafalan-di-depan-kelas-mama-b4b4-adegan-1-ai-mx90orbo.wav": "gemini-3.1-flash-tts-preview",
+    "audio/besok-tampil-hafalan-di-depan-kelas-mama-b4b4-adegan-2-ai-mxbku4fp.wav": "gemini-3.1-flash-tts-preview",
+    "audio/besok-tampil-hafalan-di-depan-kelas-mama-b4b4-adegan-3-ai-mxbkuoyn.wav": "gemini-3.1-flash-tts-preview",
+    "audio/besok-tampil-hafalan-di-depan-kelas-mama-b4b4-adegan-4-ai-mxbkuyp5.wav": "gemini-3.1-flash-tts-preview",
+    "audio/besok-tampil-hafalan-di-depan-kelas-mama-b4b4-adegan-5-ai-mxbkv534.wav": "gemini-3.1-flash-tts-preview",
+    "audio/besok-tampil-hafalan-di-depan-kelas-mama-b4b4-adegan-6-ai-mxbkvdew.wav": "gemini-3.1-flash-tts-preview",
+    "audio/besok-tampil-hafalan-di-depan-kelas-mama-b4b4-adegan-7-ai-mxbkvlud.wav": "gemini-3.1-flash-tts-preview",
+    "audio/besok-tampil-hafalan-di-depan-kelas-mama-b4b4-adegan-8-ai-mxbkvqxe.wav": "gemini-3.1-flash-tts-preview",
+    "audio/besok-tampil-hafalan-di-depan-kelas-mama-b4b4-adegan-9-ai-mxbkvy7m.wav": "gemini-3.1-flash-tts-preview",
+    "audio/besok-tampil-hafalan-di-depan-kelas-mama-b4b4-adegan-11-ai-mxbkwa30.wav": "gemini-3.1-flash-tts-preview",
+    "audio/besok-tampil-hafalan-di-depan-kelas-mama-b4b4-adegan-12-ai-mxbkwklw.wav": "gemini-3.1-flash-tts-preview",
+    "audio/besok-tampil-hafalan-di-depan-kelas-mama-b4b4-adegan-13-ai-mxbkwrzw.wav": "gemini-3.1-flash-tts-preview",
+    "audio/besok-tampil-hafalan-di-depan-kelas-mama-b4b4-adegan-15-ai-mxbkwyfk.wav": "gemini-3.1-flash-tts-preview",
+    "audio/besok-tampil-hafalan-di-depan-kelas-mama-b4b4-adegan-16-ai-mxd4byq1.wav": "gemini-3.1-flash-tts-preview"
+  },
+  "recordingMode": "per-scene"
+}

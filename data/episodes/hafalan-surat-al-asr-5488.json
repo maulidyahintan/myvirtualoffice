@@ -1,0 +1,348 @@
+{
+  "id": "hafalan-surat-al-asr-5488",
+  "created": "2026-12-04T12:24:47.516Z",
+  "modified": "2026-12-04T13:28:46.076Z",
+  "status": "scheduled",
+  "idea": {
+    "title": "Hafalan Surat Al-'Asr",
+    "series": "memorization",
+    "age": "1-10",
+    "moralMessage": "Menghafal Surat Al-'Asr (Masa)",
+    "type": "memorization",
+    "memorization": {
+      "surah": 103,
+      "surahName": "Al-'Asr",
+      "verseFrom": 1,
+      "verseTo": 3,
+      "repetitions": 1,
+      "basmalah": true
+    },
+    "reason": "Ide hafalan dari pemilik channel",
+    "references": [],
+    "format": "short"
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-12-04T12:24:47.516Z",
+      "by": "pemilik",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-04T12:24:47.518Z",
+      "by": "pemilik",
+      "message": "Mengambil teks surat"
+    },
+    {
+      "time": "2026-12-04T12:24:48.274Z",
+      "by": "orchestrator",
+      "message": "Mengambil teks Surat Al-'Asr dari equran.id"
+    },
+    {
+      "time": "2026-12-04T12:24:48.562Z",
+      "by": "orchestrator",
+      "message": "Teks surat siap dicek pemilik channel"
+    },
+    {
+      "time": "2026-12-04T12:24:58.681Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-04T12:24:59.375Z",
+      "by": "sutradara",
+      "message": "Memilih latar sesuai arti ayat & menyusun metadata"
+    },
+    {
+      "time": "2026-12-04T12:25:02.004Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-04T12:25:07.590Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-04T12:25:08.138Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: baca surat ayat demi ayat, jeda ±1 detik antar bacaan"
+    },
+    {
+      "time": "2026-12-04T12:33:35.867Z",
+      "by": "pemilik",
+      "message": "Bagian 1 rekaman diupload (0.6 MB), total 1 bagian"
+    },
+    {
+      "time": "2026-12-04T12:33:42.314Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-04T12:35:04.820Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-04T13:28:25.229Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-07 12:00"
+    },
+    {
+      "time": "2026-12-04T13:28:26.201Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-04T13:28:33.004Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Hafalan Shorts\""
+    },
+    {
+      "time": "2026-12-04T13:28:33.005Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-07T05:00:00.000Z"
+    },
+    {
+      "time": "2026-12-04T13:28:33.005Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-12-04T13:28:46.076Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-12-07T05:00:00.000Z: https://www.facebook.com/reel/4564368933706505"
+    }
+  ],
+  "statusNote": "Terjadwal tayang 2026-12-07T05:00:00.000Z",
+  "memorization": {
+    "surahName": "Al-'Asr",
+    "surahMeaning": "Masa",
+    "verses": [
+      {
+        "number": 0,
+        "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "meaning": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang.",
+        "background": "dawn",
+        "moods": [
+          "light"
+        ]
+      },
+      {
+        "number": 1,
+        "arabic": "وَالْعَصْرِۙ",
+        "latin": "Wal-‘aṣr(i).",
+        "meaning": "Demi masa,",
+        "background": "yard-evening",
+        "moods": [
+          "birds"
+        ]
+      },
+      {
+        "number": 2,
+        "arabic": "اِنَّ الْاِنْسَانَ لَفِيْ خُسْرٍۙ",
+        "latin": "Innal-insāna lafī khusr(in).",
+        "meaning": "sesungguhnya manusia benar-benar berada dalam kerugian,",
+        "background": "yard-evening",
+        "moods": []
+      },
+      {
+        "number": 3,
+        "arabic": "اِلَّا الَّذِيْنَ اٰمَنُوْا وَعَمِلُوا الصّٰلِحٰتِ وَتَوَاصَوْا بِالْحَقِّ ەۙ وَتَوَاصَوْا بِالصَّبْرِ ࣖ",
+        "latin": "Illal-lażīna āmanū wa ‘amiluṣ-ṣāliḥāti wa tawāṣau bil-ḥaqq(i), wa tawāṣau biṣ-ṣabr(i).",
+        "meaning": "kecuali orang-orang yang beriman dan beramal saleh serta saling menasihati untuk kebenaran dan kesabaran.",
+        "background": "mosque",
+        "moods": [
+          "light"
+        ]
+      }
+    ],
+    "segmentEffect": "aresample=48000,asetrate=57082,aresample=48000,atempo=0.71476"
+  },
+  "script": {
+    "title": "Hafalan Surat Al-'Asr",
+    "summary": "Surat ke-103 (Masa), 3 ayat. Tiap ayat dibaca 1x.",
+    "scenes": [
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "visualDirection": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang."
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Wal-‘aṣr(i).",
+        "visualDirection": "Demi masa,"
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Innal-insāna lafī khusr(in).",
+        "visualDirection": "sesungguhnya manusia benar-benar berada dalam kerugian,"
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Illal-lażīna āmanū wa ‘amiluṣ-ṣāliḥāti wa tawāṣau bil-ḥaqq(i), wa tawāṣau biṣ-ṣabr(i).",
+        "visualDirection": "kecuali orang-orang yang beriman dan beramal saleh serta saling menasihati untuk kebenaran dan kesabaran."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "translation": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang.",
+        "source": "Basmalah"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "وَالْعَصْرِۙ",
+        "latin": "Wal-‘aṣr(i).",
+        "translation": "Demi masa,",
+        "source": "QS. Al-'Asr: 1"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "اِنَّ الْاِنْسَانَ لَفِيْ خُسْرٍۙ",
+        "latin": "Innal-insāna lafī khusr(in).",
+        "translation": "sesungguhnya manusia benar-benar berada dalam kerugian,",
+        "source": "QS. Al-'Asr: 2"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "اِلَّا الَّذِيْنَ اٰمَنُوْا وَعَمِلُوا الصّٰلِحٰتِ وَتَوَاصَوْا بِالْحَقِّ ەۙ وَتَوَاصَوْا بِالصَّبْرِ ࣖ",
+        "latin": "Illal-lażīna āmanū wa ‘amiluṣ-ṣāliḥāti wa tawāṣau bil-ḥaqq(i), wa tawāṣau biṣ-ṣabr(i).",
+        "translation": "kecuali orang-orang yang beriman dan beramal saleh serta saling menasihati untuk kebenaran dan kesabaran.",
+        "source": "QS. Al-'Asr: 3"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 10,
+    "notes": [
+      "Teks diambil otomatis dari equran.id (Kemenag RI), tidak ditulis AI."
+    ],
+    "humanCheck": [
+      "Cocokkan teks Arab & harakat dengan mushaf kamu.",
+      "Pastikan rentang ayat sesuai yang ingin dihafalkan."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Bismillāhir-raḥmānir-raḥīm(i).",
+      "background": "dawn",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "meaning": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Wal-‘aṣr(i).",
+      "background": "yard-evening",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "وَالْعَصْرِۙ",
+        "latin": "Wal-‘aṣr(i).",
+        "meaning": "Demi masa,"
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Innal-insāna lafī khusr(in).",
+      "background": "yard-evening",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "اِنَّ الْاِنْسَانَ لَفِيْ خُسْرٍۙ",
+        "latin": "Innal-insāna lafī khusr(in).",
+        "meaning": "sesungguhnya manusia benar-benar berada dalam kerugian,"
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Illal-lażīna āmanū wa ‘amiluṣ-ṣāliḥāti wa tawāṣau bil-ḥaqq(i), wa tawāṣau biṣ-ṣabr(i).",
+      "background": "mosque",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "اِلَّا الَّذِيْنَ اٰمَنُوْا وَعَمِلُوا الصّٰلِحٰتِ وَتَوَاصَوْا بِالْحَقِّ ەۙ وَتَوَاصَوْا بِالصَّبْرِ ࣖ",
+        "latin": "Illal-lażīna āmanū wa ‘amiluṣ-ṣāliḥāti wa tawāṣau bil-ḥaqq(i), wa tawāṣau biṣ-ṣabr(i).",
+        "meaning": "kecuali orang-orang yang beriman dan beramal saleh serta saling menasihati untuk kebenaran dan kesabaran."
+      }
+    }
+  ],
+  "metadata": {
+    "title": "Hafalan Surat Al-'Asr untuk Anak | Demi Masa, 3 Ayat",
+    "description": "Ayo hafalan Surat Al-'Asr (QS. 103, 3 ayat) bersama, adik-adik! Allah bersumpah demi masa: manusia merugi, kecuali yang beriman, beramal saleh, dan saling menasihati dalam kebenaran dan kesabaran. Teks & terjemah: Kemenag RI via equran.id.\n#Shorts #HafalanSurat #JuzAmma",
+    "tags": [
+      "hafalan surat al asr",
+      "surat al asr untuk anak",
+      "hafalan juz amma anak",
+      "murojaah surat pendek",
+      "belajar mengaji anak",
+      "surat al ashr",
+      "demi masa",
+      "shorts islami anak",
+      "hafalan quran anak"
+    ],
+    "thumbnailText": "Al-'Asr"
+  },
+  "recordingMode": "sequential",
+  "audioParts": [
+    "audio/hafalan-surat-al-asr-5488-mx8yszg2-1.mp3"
+  ],
+  "audioFile": "audio/hafalan-surat-al-asr-5488-mx8yszg2-1.mp3",
+  "render": {
+    "video": "hafalan-surat-al-asr-5488.mp4",
+    "scenes": [
+      {
+        "start": 1.5,
+        "duration": 7.8
+      },
+      {
+        "start": 9.3,
+        "duration": 3.3
+      },
+      {
+        "start": 12.6,
+        "duration": 6.166666666666667
+      },
+      {
+        "start": 18.766666666666666,
+        "duration": 21.366666666666667
+      }
+    ],
+    "time": "2026-12-04T12:35:04.819Z"
+  },
+  "selectedSchedule": "2026-12-07T05:00:00.000Z",
+  "youtube": {
+    "videoId": "2xK24Vjy4b8",
+    "url": "https://www.youtube.com/watch?v=2xK24Vjy4b8",
+    "publishTime": "2026-12-07T05:00:00.000Z",
+    "playlist": {
+      "name": "Hafalan Shorts",
+      "id": "PLCRBfD4cosHY"
+    }
+  },
+  "facebook": {
+    "videoId": "4564368933706505",
+    "url": "https://www.facebook.com/reel/4564368933706505",
+    "kind": "reel",
+    "publishTime": "2026-12-07T05:00:00.000Z",
+    "pageId": "1383005048238430"
+  }
+}

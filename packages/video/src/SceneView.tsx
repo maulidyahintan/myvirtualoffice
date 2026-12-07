@@ -14,6 +14,7 @@ import { IllustrationLayer } from './illustration/IllustrationLayer';
 import { CutawayLayer } from './camera/CutawayLayer';
 import { arabicFontSize } from './arabicText';
 import { BlackoutLayer } from './camera/BlackoutLayer';
+import { framePairs, pairShiftToFit } from './camera/pairFraming';
 import { BeesAboveCharacters } from './backgrounds/Bees';
 import { blackoutDarkness, lightPool } from './camera/blackout';
 import { cutawayWindows } from './camera/cutaways';
@@ -59,7 +60,7 @@ const DEFAULT_FLASHLIGHT_SPOT = { x: 1400, y: 620 };
 /** A cutaway without an end shows its place this long (seconds). */
 const DEFAULT_CUTAWAY_SECONDS = 4;
 /** Actions done sitting or lying down: such a character does not walk into the scene. */
-const SITTING_ACTIONS: readonly Action[] = ['hugging-knees', 'hiding-under-blanket', 'sleeping-in-bed', 'falling-asleep', 'lying-on-right-side', 'rolling-in-bed', 'stacking-blocks', 'grooming-tail', 'drawing-with-crayon', 'sitting-on-swing', 'yawning-wide'];
+const SITTING_ACTIONS: readonly Action[] = ['hugging-knees', 'hiding-under-blanket', 'sleeping-in-bed', 'falling-asleep', 'lying-on-right-side', 'rolling-in-bed', 'stacking-blocks', 'grooming-tail', 'drawing-with-crayon', 'sitting-on-swing', 'yawning-wide', 'watching-tv-hugging-pillow'];
 /** A child diving from the floor onto the bed: frames in the air and height of the leap. */
 const DIVE_FRAMES = 14;
 const DIVE_ARC_HEIGHT = 150;
@@ -720,11 +721,13 @@ export const SceneView: React.FC<{
       ? { start: sequenced ? startOf('mochi') : transisi + Math.round(fps * FALL_DELAY_SECONDS), landing: { x: kasur.x - 110, y: 885 } }
       : undefined;
   const mochiStartledOnBed = aksiMochi === 'startled' && mochiOnBed ? mochiOnBed : undefined;
+  // Mochi curled up at the foot of the bed, covering its head with its paws
+  const mochiCoveringOnBed = aksiMochi === 'covering-head-with-paws' ? (mochiOnBed ?? bedFoot) : undefined;
   const dikelilingi = aksiMochi === 'circling' ? (['mamas', 'mother'] as const).find((id) => data.characters.includes(id)) : undefined;
   // touching characters: a child on the bed, Mochi carried or walking up to someone, Mother hugging a child
   const staging = isDoa ? {} : stageInteractions(aktif, { hasBed: Boolean(bedFoot) });
   const bedSeat = staging.sitterOnBed && bedFoot ? { x: bedFoot.x + BED_SEAT_OFFSET.x, y: bedFoot.y + BED_SEAT_OFFSET.y } : undefined;
-  const mochiLepas = Boolean(kasur || dikelilingi || mochiStartledOnBed || mochiLeavesRow(staging));
+  const mochiLepas = Boolean(kasur || dikelilingi || mochiStartledOnBed || mochiCoveringOnBed || mochiLeavesRow(staging));
   // abaikan id karakter lama yang sudah tidak ada (misal dari episode sebelum konsep berubah)
   const urut = isDoa
     ? []
@@ -758,6 +761,12 @@ export const SceneView: React.FC<{
   if (iIbu >= 0 && iDipegangBahu >= 0) xs[iDipegangBahu] = xs[iIbu] + (SHOULDERS_CHILD_OFFSET_RIG * tinggiDari('mother')) / MOTHER_RIG_HEIGHT;
   // the child Mother touches with her own arms (towel, hands on the shoulders) is drawn behind her
   const iDisentuh = iDikeringkan >= 0 ? iDikeringkan : iDipegangBahu;
+  // on the narrow Shorts stage the child at her right could stand past its edge: move them both left
+  if (iIbu >= 0 && iDisentuh >= 0) {
+    const shift = pairShiftToFit(xs[iDisentuh], (tinggiDari(urut[iDisentuh]) * 240) / 400 / 2, fw);
+    xs[iIbu] -= shift;
+    xs[iDisentuh] -= shift;
+  }
   // shaking hands: the two children stand close enough for their reaching hands to meet
   const iSalam = staging.handshakeGiver ? urut.indexOf(staging.handshakeGiver) : -1;
   const iDisalami = staging.handshakePartner ? urut.indexOf(staging.handshakePartner) : -1;
@@ -795,14 +804,19 @@ export const SceneView: React.FC<{
 
   // titik wajah tiap karakter & tengah rombongan, untuk membidik kamera
   const wajah = urut.map((id, i) => ({ x: xs[i], y: lantai - tinggiDari(id) * 0.62 }));
+  // Mother and the child she touches or hugs share one picture: every shot of either aims between them
+  const wajahKamera = framePairs(wajah, [
+    [iIbu, iDisentuh],
+    [iIbu, iDipeluk],
+  ]);
   const tinggiMaks = urut.length ? Math.max(...urut.map(tinggiDari)) : 0;
   const tengah = urut.length ? { x: xs.reduce((a, b) => a + b, 0) / xs.length, y: lantai - tinggiMaks * 0.55 } : { x: 960, y: 560 };
   /** Where a character's face is now: in the row, on the bed, or Mochi on the bed. */
   const titikFokus = (id: KarakterId): { x: number; y: number } => {
     const i = urut.indexOf(id);
-    if (i >= 0) return wajah[i];
+    if (i >= 0) return wajahKamera[i];
     if (id === staging.sitterOnBed && bedSeat) return { x: bedSeat.x, y: bedSeat.y - tinggiDari(id) * 0.55 };
-    const mochiSpot = id === 'mochi' ? (mochiOnBed ?? kasur) : undefined;
+    const mochiSpot = id === 'mochi' ? (mochiOnBed ?? kasur ?? mochiCoveringOnBed) : undefined;
     if (mochiSpot) return { x: mochiSpot.x, y: mochiSpot.y - tinggiDari('mochi') * 0.45 };
     return tengah;
   };
@@ -840,7 +854,7 @@ export const SceneView: React.FC<{
   const iShot = Math.max(0, rencana.findLastIndex((r) => frame >= r.mulai));
   const sekarang = rencana[iShot];
   const t = interpolate(frame - sekarang.mulai, [0, sekarang.durasi], [0, 1], { extrapolateRight: 'clamp', easing: Easing.inOut(Easing.sin) });
-  const lensa = hitungLensa(sekarang.shot, t, { wajah, tengah, iPembicara, iPendengar }, frame, fw, fh, {
+  const lensa = hitungLensa(sekarang.shot, t, { wajah: wajahKamera, tengah, iPembicara, iPendengar }, frame, fw, fh, {
     lokal: frame - sekarang.mulai,
     fokus: sekarang.focus ? titikFokus(sekarang.focus) : undefined,
   });
@@ -953,6 +967,11 @@ export const SceneView: React.FC<{
             {mochiStartledOnBed ? (
               <div style={{ position: 'absolute', left: mochiStartledOnBed.x - (tinggiDari('mochi') * 240) / 400 / 2, top: mochiStartledOnBed.y - tinggiDari('mochi') }}>
                 <CharacterFigure id="mochi" expression="surprised" bicara={false} tinggi={tinggiDari('mochi')} offset={37} lihatX={1} masuk="ada" action="startled" actionStart={startOf('mochi')} />
+              </div>
+            ) : null}
+            {mochiCoveringOnBed ? (
+              <div style={{ position: 'absolute', left: mochiCoveringOnBed.x - (tinggiDari('mochi') * 240) / 400 / 2, top: mochiCoveringOnBed.y - tinggiDari('mochi') }}>
+                <CharacterFigure id="mochi" expression="calm" bicara={false} tinggi={tinggiDari('mochi')} offset={37} masuk="ada" action="covering-head-with-paws" actionStart={startOf('mochi')} />
               </div>
             ) : null}
             {bedSeat && staging.sitterOnBed && sedangLoncat && loncatDari !== undefined ? (

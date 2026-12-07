@@ -1,0 +1,16 @@
+{
+  "name": "sitting-on-remote",
+  "description": "Mochi melompat ke sofa dan duduk santai tepat di atas remot televisi, menutupi tombolnya dengan badannya, lalu menoleh ke Mamas sambil mengibaskan ekor seolah berkata 'sudah cukup'.",
+  "characters": [
+    "mochi"
+  ],
+  "scenes": [
+    {
+      "episodeId": "libur-sekolah-mamas-mau-nonton-terus-ken-4b88",
+      "scene": 13
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-07T06:28:04.666Z",
+  "updated": "2026-12-07T06:28:04.666Z"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "pointing-at-price-tag",
+  "description": "Ali sedikit membungkuk di depan rak toko dan menunjuk label harga kecil di bawah bros bunga pink, lalu menoleh ke Mamas.",
+  "characters": [
+    "friend"
+  ],
+  "scenes": [
+    {
+      "episodeId": "mamas-mau-beri-hadiah-untuk-ibu-tapi-uan-a6e6",
+      "scene": 4
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-01T06:27:24.395Z",
+  "updated": "2026-12-01T06:27:24.395Z"
+}
