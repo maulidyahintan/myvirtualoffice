@@ -178,6 +178,8 @@ export const SCENE_PROPS = [
  * and then to the right, stops, trembles softly with drops dripping off its fur, then gives a small sad meow).
  * Mamas only: waving-goodbye (faces Ali, raises one hand high and waves it slowly left and right a few times,
  * cheerfully bobbing a little on tiptoe, saying goodbye before going home).
+ * Mochi only: dashing-under-desk (jumps with fright, then dashes quickly but smoothly under a wooden study desk and
+ * lies curled up beneath it, now and then leaning out to peek; the desk is drawn with it).
  */
 export const ACTIONS = [
   'holding',
@@ -242,6 +244,7 @@ export const ACTIONS = [
   'yawning-wide',
   'wandering-lost',
   'waving-goodbye',
+  'dashing-under-desk',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;

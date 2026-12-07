@@ -13,6 +13,7 @@ function useWarnaMochi() {
 }
 import { random, noiseS, type RigProps } from './motion';
 import { MochiUnderSofa } from './UnderSofa';
+import { MochiUnderDesk } from './StudyDesk';
 import { PokingTail } from './Sofa';
 import { sofaHop } from './sofaHide';
 import { MochiBehindPillow } from './Pillow';
@@ -198,6 +199,24 @@ export const Mochi: React.FC<RigProps & MochiPoseProps> = (r) => {
     );
   }
   if (r.action === 'hiding-behind-sofa') return <MochiBehindSofa {...r} />;
+  if (r.action === 'dashing-under-desk') {
+    return (
+      <MochiUnderDesk
+        elapsed={r.actionFrames ?? 0}
+        renderMochi={(pose) => (
+          <Mochi
+            {...r}
+            action={undefined}
+            jalan={pose.step}
+            lihatX={pose.lookX}
+            expression={pose.startled ? 'surprised' : expression}
+            headBowPx={pose.headBowPx}
+            headTiltDeg={pose.headTiltDeg}
+          />
+        )}
+      />
+    );
+  }
   if (r.action === 'hiding-behind-pillow') {
     return (
       <MochiBehindPillow

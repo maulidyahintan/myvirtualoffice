@@ -276,6 +276,11 @@ describe('canPerform', () => {
     for (const character of ['mamas', 'mother', 'friend'] as const) expect(canPerform(character, 'sneezing-and-rolling')).toBe(false);
   });
 
+  it('lets only Mochi dash under the study desk', () => {
+    expect(canPerform('mochi', 'dashing-under-desk')).toBe(true);
+    for (const character of ['mamas', 'mother', 'friend'] as const) expect(canPerform(character, 'dashing-under-desk')).toBe(false);
+  });
+
   it('lets only Mamas stretch and yawn wide on the bed', () => {
     expect(canPerform('mamas', 'yawning-wide')).toBe(true);
     for (const character of ['mother', 'mochi', 'friend'] as const) expect(canPerform(character, 'yawning-wide')).toBe(false);
