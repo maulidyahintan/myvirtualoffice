@@ -223,6 +223,11 @@ oleh template animasi Remotion milik channel.
   di sebelah kanannya, badan condong ke arah TV dan sesekali bergoyang kecil karena senang; sofa dan TV-nya IKUT
   TERGAMBAR, expression "happy"). Cocok di living-room untuk cerita Mamas keasyikan menonton sampai lupa waktu
   (misal lupa shalat atau dipanggil Ibu), sebelum belajar membagi waktu.
+- Mamas saja: `knocking-door` (berdiri di depan pintu kamar yang tertutup di sebelah kanannya, mengangkat tangan
+  kanan dan mengetuk pelan tiga kali dengan buku jari, "tok, tok, tok", sambil sedikit menunduk sopan, lalu
+  menurunkan tangan ke samping badan dan menunggu; pintunya IKUT TERGAMBAR, pakai `at` supaya ketukannya pas,
+  expression "calm"). Cocok di living-room untuk cerita adab meminta izin (mengetuk pintu dan mengucap salam)
+  sebelum masuk kamar Ibu atau Ayah.
 - **Aksi belum ada?** Kalau narasi menceritakan gerakan yang tidak ada di daftar aksi (misal Mamas merobek
   kertas, melempar bola ke atas, mengayuh sepeda), JANGAN diam-diam memakai aksi yang tidak cocok. Isi
   `requestedAction` di adegan itu: `name` = id kebab-case bahasa Inggris (misal "tearing-paper"), `character`,
