@@ -1,0 +1,16 @@
+{
+  "name": "chasing-ball-and-rolling",
+  "description": "Mochi berlari mengejar bola yang menggelinding pelan, lalu kakinya tergelincir di rumput sehingga ia berguling lucu satu kali, kemudian duduk tegak lagi sambil menggeleng-gelengkan kepala.",
+  "characters": [
+    "mochi"
+  ],
+  "scenes": [
+    {
+      "episodeId": "janji-main-bola-batal-kenapa-ya-kita-bil-c2f9",
+      "scene": 3
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-02T12:21:52.299Z",
+  "updated": "2026-12-02T12:21:52.299Z"
+}

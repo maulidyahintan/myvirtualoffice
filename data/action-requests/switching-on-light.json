@@ -1,0 +1,16 @@
+{
+  "name": "switching-on-light",
+  "description": "Mamas melompat turun dari kasur, berlari kecil ke saklar di dinding, berjinjit lalu menekan saklar sehingga kamar menjadi terang.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282",
+      "scene": 5
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-01T06:26:01.780Z",
+  "updated": "2026-12-01T06:26:01.780Z"
+}
