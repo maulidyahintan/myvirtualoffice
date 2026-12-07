@@ -182,6 +182,8 @@ export const SCENE_PROPS = [
  * at his right, leaning in towards it and now and then wiggling a little with joy; the sofa and TV are drawn with him).
  * Mochi only: covering-head-with-paws (curled up at the foot of the bed with its tail wrapped round, slowly covers its
  * head with both front paws like an earthquake drill, now and then lifting one paw to peek out cutely; bedrooms).
+ * Mamas only: peeking-into-box-sneakily (stands at a cake box on a little stool, glances carefully right and left as
+ * if afraid of being caught, then slowly lifts its lid step by step and peeks in; the box and stool are drawn with him).
  */
 export const ACTIONS = [
   'holding',
@@ -248,6 +250,7 @@ export const ACTIONS = [
   'waving-goodbye',
   'watching-tv-hugging-pillow',
   'covering-head-with-paws',
+  'peeking-into-box-sneakily',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;
