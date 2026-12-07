@@ -14,6 +14,7 @@ import { IllustrationLayer } from './illustration/IllustrationLayer';
 import { CutawayLayer } from './camera/CutawayLayer';
 import { arabicFontSize } from './arabicText';
 import { BlackoutLayer } from './camera/BlackoutLayer';
+import { framePairs, pairShiftToFit } from './camera/pairFraming';
 import { BeesAboveCharacters } from './backgrounds/Bees';
 import { blackoutDarkness, lightPool } from './camera/blackout';
 import { cutawayWindows } from './camera/cutaways';
@@ -758,6 +759,12 @@ export const SceneView: React.FC<{
   if (iIbu >= 0 && iDipegangBahu >= 0) xs[iDipegangBahu] = xs[iIbu] + (SHOULDERS_CHILD_OFFSET_RIG * tinggiDari('mother')) / MOTHER_RIG_HEIGHT;
   // the child Mother touches with her own arms (towel, hands on the shoulders) is drawn behind her
   const iDisentuh = iDikeringkan >= 0 ? iDikeringkan : iDipegangBahu;
+  // on the narrow Shorts stage the child at her right could stand past its edge: move them both left
+  if (iIbu >= 0 && iDisentuh >= 0) {
+    const shift = pairShiftToFit(xs[iDisentuh], (tinggiDari(urut[iDisentuh]) * 240) / 400 / 2, fw);
+    xs[iIbu] -= shift;
+    xs[iDisentuh] -= shift;
+  }
   // shaking hands: the two children stand close enough for their reaching hands to meet
   const iSalam = staging.handshakeGiver ? urut.indexOf(staging.handshakeGiver) : -1;
   const iDisalami = staging.handshakePartner ? urut.indexOf(staging.handshakePartner) : -1;
@@ -795,12 +802,17 @@ export const SceneView: React.FC<{
 
   // titik wajah tiap karakter & tengah rombongan, untuk membidik kamera
   const wajah = urut.map((id, i) => ({ x: xs[i], y: lantai - tinggiDari(id) * 0.62 }));
+  // Mother and the child she touches or hugs share one picture: every shot of either aims between them
+  const wajahKamera = framePairs(wajah, [
+    [iIbu, iDisentuh],
+    [iIbu, iDipeluk],
+  ]);
   const tinggiMaks = urut.length ? Math.max(...urut.map(tinggiDari)) : 0;
   const tengah = urut.length ? { x: xs.reduce((a, b) => a + b, 0) / xs.length, y: lantai - tinggiMaks * 0.55 } : { x: 960, y: 560 };
   /** Where a character's face is now: in the row, on the bed, or Mochi on the bed. */
   const titikFokus = (id: KarakterId): { x: number; y: number } => {
     const i = urut.indexOf(id);
-    if (i >= 0) return wajah[i];
+    if (i >= 0) return wajahKamera[i];
     if (id === staging.sitterOnBed && bedSeat) return { x: bedSeat.x, y: bedSeat.y - tinggiDari(id) * 0.55 };
     const mochiSpot = id === 'mochi' ? (mochiOnBed ?? kasur) : undefined;
     if (mochiSpot) return { x: mochiSpot.x, y: mochiSpot.y - tinggiDari('mochi') * 0.45 };
@@ -840,7 +852,7 @@ export const SceneView: React.FC<{
   const iShot = Math.max(0, rencana.findLastIndex((r) => frame >= r.mulai));
   const sekarang = rencana[iShot];
   const t = interpolate(frame - sekarang.mulai, [0, sekarang.durasi], [0, 1], { extrapolateRight: 'clamp', easing: Easing.inOut(Easing.sin) });
-  const lensa = hitungLensa(sekarang.shot, t, { wajah, tengah, iPembicara, iPendengar }, frame, fw, fh, {
+  const lensa = hitungLensa(sekarang.shot, t, { wajah: wajahKamera, tengah, iPembicara, iPendengar }, frame, fw, fh, {
     lokal: frame - sekarang.mulai,
     fokus: sekarang.focus ? titikFokus(sekarang.focus) : undefined,
   });
