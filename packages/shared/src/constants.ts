@@ -178,6 +178,9 @@ export const SCENE_PROPS = [
  * and then to the right, stops, trembles softly with drops dripping off its fur, then gives a small sad meow).
  * Mamas only: waving-goodbye (faces Ali, raises one hand high and waves it slowly left and right a few times,
  * cheerfully bobbing a little on tiptoe, saying goodbye before going home).
+ * Mamas only: writing-schedule (sits cross-legged on the carpet beside Mother, drawing his daily schedule on a big
+ * sheet of paper with crayons: a television, a ball, a broom and the Qur'an, each with a little scribbled word; after
+ * each picture he turns to Mother and nods softly; the carpet, paper and crayon are drawn with him).
  */
 export const ACTIONS = [
   'holding',
@@ -242,6 +245,7 @@ export const ACTIONS = [
   'yawning-wide',
   'wandering-lost',
   'waving-goodbye',
+  'writing-schedule',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;

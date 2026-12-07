@@ -59,6 +59,8 @@ import { LEAN_PIVOT, ropeGripArms, ropeLean, ropeLook } from './swingRopeGrip';
 import { SwingRope } from './SwingRope';
 import { crayonArms, crayonHead } from './drawingWithCrayon';
 import { Crayon, CrayonDrawing, GrassPatch } from './CrayonDrawing';
+import { crayonColor, scheduleArms, scheduleHead } from './writingSchedule';
+import { ScheduleDrawing } from './ScheduleDrawing';
 import { handshakeArms } from './shakingHands';
 import { CROSS_LOOK, dipperArms, shoulderRaisePx } from './waterDipper';
 import { AntRow, WaterDipper } from './DipperAndAnts';
@@ -327,6 +329,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return stackingArms(r.actionFrames ?? TOWER_BUILT, f);
     case 'drawing-with-crayon':
       return crayonArms(r.actionFrames ?? f, f);
+    case 'writing-schedule':
+      return scheduleArms(r.actionFrames ?? f, f);
     case 'doing-wudhu': {
       const { kiri, kanan } = wudhuMotion(r.actionFrames ?? f);
       return { kiri, kanan };
@@ -442,15 +446,21 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   const stacking = r.action === 'stacking-blocks';
   // stacking blocks the child sits cross-legged on a play carpet; drawing with a crayon, on the grass
   const drawing = r.action === 'drawing-with-crayon' ? crayonHead(r.actionFrames ?? f) : null;
+  // drawing a schedule on the carpet beside Mother, now and then turning to her and nodding
+  const schedule = r.action === 'writing-schedule' ? scheduleHead(r.actionFrames ?? f, r.lihatX) : null;
+  if (schedule) {
+    miring += schedule.tiltDeg;
+    turun += schedule.dropPx;
+  }
   // yawning wide the child sits too (on the bed in the bedrooms), stretching both arms up
   const yawnFrames = r.action === 'yawning-wide' ? (r.actionFrames ?? f) : null;
   const yawn = yawnFrames === null ? null : yawnHead(yawnFrames, f);
-  const sitting = huggingKnees || underBlanket || stacking || drawing !== null || yawn !== null;
+  const sitting = huggingKnees || underBlanket || stacking || drawing !== null || schedule !== null || yawn !== null;
   const craving = r.action === 'craving';
   const blocksCollapsing = r.action === 'blocks-collapsing';
   // looking down: sad, reading, hugging the knees; a little down at the treat or the blocks
   const lookingDown = (isSadLike(expression) && !underBlanket) || r.action === 'reading-quran' || huggingKnees;
-  let gazeDown = drawing?.gazeY ?? (lookingDown ? 1 : Number(craving || stacking) * 0.7);
+  let gazeDown = drawing?.gazeY ?? schedule?.gazeY ?? (lookingDown ? 1 : Number(craving || stacking) * 0.7);
   // curious about the bee: leaning towards the flower, the head tilted and the eyes on the bee
   const pointingBee = r.action === 'pointing-at-bee';
   const beeElapsed = r.actionFrames ?? BEE_CIRCLING;
@@ -461,7 +471,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     turun += curious.duckPx;
   }
   const lookingAside = craving || blocksCollapsing || stacking || pointingBee || r.action === 'kicking-ball';
-  let gazeX = drawing?.gazeX ?? (lookingAside ? 1 : r.lihatX);
+  let gazeX = drawing?.gazeX ?? schedule?.gazeX ?? (lookingAside ? 1 : r.lihatX);
   // shaking hands, the child looks at the friend whose hand it holds
   if (r.action === 'shaking-hands') gazeX = r.handshakeSide ?? 1;
   // bowed over the paper while drawing, the head lifted while looking at what he draws
@@ -624,7 +634,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
           <SwingRope />
         </g>
       ) : null}
-      {stacking ? <PlayRug /> : null}
+      {stacking || schedule ? <PlayRug /> : null}
       {swingFrames === null ? null : <SwingRopes />}
       {sulk ? <SulkingGoal /> : null}
       {drawing ? <GrassPatch /> : null}
@@ -721,6 +731,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {scratching ? <PuzzledQuestionMark f={f} /> : null}
       {stacking ? <BlockPlay k={k} elapsed={r.actionFrames ?? TOWER_BUILT} /> : null}
       {drawing ? <CrayonDrawing k={k} elapsed={r.actionFrames ?? f} /> : null}
+      {schedule ? <ScheduleDrawing k={k} elapsed={r.actionFrames ?? f} /> : null}
       {r.carriedCat ? <CarriedMochi f={f} licking={licked} /> : null}
       {wudhu ? <WudhuTap f={f} /> : null}
       {kickFrames === null ? null : <KickedBall elapsed={kickFrames} />}
@@ -773,5 +784,6 @@ export function heldItemArt(r: RigProps): React.ReactNode {
   if (r.action === 'playing' && r.heldItem && r.heldItem !== 'ball') return <ItemArt id={r.heldItem} skala={1.35} />;
   if (r.action === 'stacking-blocks') return heldBlock(r.actionFrames ?? TOWER_BUILT);
   if (r.action === 'drawing-with-crayon') return <Crayon />;
+  if (r.action === 'writing-schedule') return <Crayon color={crayonColor(r.actionFrames ?? r.f)} />;
   return null;
 }
