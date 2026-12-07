@@ -14,7 +14,7 @@ import { getAudioData, getAudioDurationInSeconds } from '@remotion/media-utils';
 import type { EpisodeVideoProps, MemorizationVideo } from '@kantor/shared/types';
 import { FPS, FORMAT_SPEC, INTRO_MUSIC_GAIN } from '@kantor/shared/constants';
 import { HOOK_SECONDS } from '@kantor/shared/shortsHook';
-import { audibleSeconds, introMusicPlaybackRate, introOutroFrames, sceneFrames, memorizationFrames, memorizationSegments, totalFrames } from '@kantor/shared/timing';
+import { audibleSeconds, introMusicPlaybackRate, introOutroFrames, openingAndClosingFrames, sceneFrames, memorizationFrames, memorizationSegments, totalFrames } from '@kantor/shared/timing';
 import { SceneView, stageStyle, clampCamera } from './SceneView';
 import { VerseView } from './Memorization';
 import { Backdrop } from './backgrounds/Backdrop';
@@ -253,6 +253,8 @@ export const Episode: React.FC<EpisodeVideoProps> = ({
   const frames = sceneFrameCounts ?? (memorization ? memorizationFrames(memorization.verses, memorization.repetitions) : sceneFrames(scenes));
   const bawaan = introOutroFrames(format);
   const intro = introFrame ?? bawaan.intro;
+  // an action sample clip has no closing (0 frames): nothing is drawn or played after the last scene
+  const hasClosing = (outroFrame ?? bawaan.outro) > 0;
   const outro = (outroFrame ?? bawaan.outro) + TRANSISI;
   let mulai = intro;
 
@@ -322,16 +324,18 @@ export const Episode: React.FC<EpisodeVideoProps> = ({
         </Sequence>
       ) : null}
 
-      <Sequence from={mulai - TRANSISI} durationInFrames={outro} name="Outro">
-        <Outro />
-      </Sequence>
+      {hasClosing ? (
+        <Sequence from={mulai - TRANSISI} durationInFrames={outro} name="Outro">
+          <Outro />
+        </Sequence>
+      ) : null}
 
       {music?.intro && intro > 0 ? (
         <Sequence durationInFrames={intro} name="Musik pembuka">
           <Musik src={music.intro} volume={music.volume * INTRO_MUSIC_GAIN} durasi={intro} playbackRate={introMusicRate} />
         </Sequence>
       ) : null}
-      {music?.outro ? (
+      {music?.outro && hasClosing ? (
         <Sequence from={mulai - TRANSISI} durationInFrames={outro} name="Musik penutup">
           <Musik src={music.outro} volume={music.volume} durasi={outro} />
         </Sequence>
@@ -354,9 +358,14 @@ export const calculateEpisodeMetadata: CalculateMetadataFunction<EpisodeVideoPro
   const format = props.format ?? 'standard';
   const detik = async (m?: string) => (m ? getAudioDurationInSeconds(staticFile(m)) : undefined);
   // trailing silence in the music file is not music: only the audible part is fitted into the opening
-  const introMusic = props.music?.intro ? await getAudioData(staticFile(props.music.intro)) : undefined;
+  const introMusic = props.music?.intro && !props.isActionPreview ? await getAudioData(staticFile(props.music.intro)) : undefined;
   const introMusicSeconds = introMusic ? audibleSeconds(introMusic.channelWaveforms, introMusic.sampleRate) : undefined;
-  const { intro: introFrame, outro: outroFrame } = introOutroFrames(format, introMusicSeconds, await detik(props.music?.outro));
+  const { intro: introFrame, outro: outroFrame } = openingAndClosingFrames(
+    format,
+    introMusicSeconds,
+    props.isActionPreview ? undefined : await detik(props.music?.outro),
+    props.isActionPreview,
+  );
   // the whole opening tune plays, sped up to fit, instead of being cut off at the end of the opening
   const introMusicRate = introMusicPlaybackRate(introMusicSeconds, introFrame);
   return {
