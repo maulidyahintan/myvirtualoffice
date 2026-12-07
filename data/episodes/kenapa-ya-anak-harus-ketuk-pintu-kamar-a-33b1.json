@@ -1,8 +1,8 @@
 {
   "id": "kenapa-ya-anak-harus-ketuk-pintu-kamar-a-33b1",
   "created": "2026-11-27T01:15:29.887Z",
-  "modified": "2026-11-27T01:15:29.887Z",
-  "status": "idea",
+  "modified": "2026-12-06T08:33:05.871Z",
+  "status": "scheduled",
   "idea": {
     "title": "Kenapa Ya Anak Harus Ketuk Pintu Kamar Ayah-Ibu di Tiga Waktu? (QS An-Nur 58)",
     "series": "kenapa-ya",
@@ -15,12 +15,541 @@
       "https://www.youtube.com/watch?v=0AIHtgomvBc"
     ]
   },
-  "revisionCount": 0,
+  "revisionCount": 1,
   "log": [
     {
       "time": "2026-11-27T01:15:29.887Z",
       "by": "riset",
       "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-11-27T10:26:21.488Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-11-27T10:26:26.888Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-11-27T10:26:52.446Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-27T10:26:53.060Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-11-27T10:27:21.182Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-27T10:27:21.612Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-03T11:14:19.421Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 1 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-03T11:14:48.079Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 4 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-03T11:14:50.297Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-03T11:14:50.976Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-03T11:14:59.014Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-03T11:15:06.216Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-03T11:15:06.762Z",
+      "by": "sutradara",
+      "message": "Adegan 1 butuh aksi baru \"knocking-door\" (Mamas berdiri di depan pintu kamar yang tertutup, mengangkat tangan kanan dan mengetuk pintu pelan tiga kali dengan buku jari (tok, tok, tok) sambil sedikit menunduk sopan, lalu menunggu dengan tangan di samping badan. Pintunya ikut tergambar.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-03T11:15:06.762Z",
+      "by": "sutradara",
+      "message": "Adegan 4 butuh aksi baru \"knocking-door\" (Mamas berdiri di depan pintu kamar yang tertutup, mengangkat tangan kanan dan mengetuk pintu pelan tiga kali dengan buku jari (tok, tok, tok) sambil sedikit menunduk sopan, lalu menunggu dengan tangan di samping badan. Pintunya ikut tergambar.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-03T11:15:06.763Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-03T11:21:08.984Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-03T11:21:09.687Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 4 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-03T11:21:17.961Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/4)"
+    },
+    {
+      "time": "2026-12-03T11:21:22.291Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/4)"
+    },
+    {
+      "time": "2026-12-03T11:21:35.361Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/4)"
+    },
+    {
+      "time": "2026-12-03T11:21:35.477Z",
+      "by": "pengisi-suara",
+      "message": "3 adegan diisi suara AI · berhenti: Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±20 jam 38 menit lagi) · rekam sendiri adegan 4"
+    },
+    {
+      "time": "2026-12-04T13:23:11.855Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-04T13:23:12.989Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 1 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-04T13:23:18.177Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (1/1)"
+    },
+    {
+      "time": "2026-12-04T13:23:18.178Z",
+      "by": "pengisi-suara",
+      "message": "1 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-12-06T08:25:37.892Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-06T08:25:38.578Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-06T08:26:21.272Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-06T08:32:44.564Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-07 18:30"
+    },
+    {
+      "time": "2026-12-06T08:32:45.481Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-06T08:32:50.639Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-12-06T08:32:50.640Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-07T11:30:00.000Z"
+    },
+    {
+      "time": "2026-12-06T08:32:50.641Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-12-06T08:33:05.871Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-12-07T11:30:00.000Z: https://www.facebook.com/reel/1146822918249667"
     }
-  ]
+  ],
+  "statusNote": "Terjadwal tayang 2026-12-07T11:30:00.000Z",
+  "script": {
+    "title": "Kenapa Harus Ketuk Pintu Kamar Ayah-Ibu? (QS. An-Nur: 58) #Shorts",
+    "summary": "Malam hari, Mamas mengetuk pintu kamar Ibu, sedangkan Mochi langsung masuk begitu saja. Mamas bertanya kenapa harus mengetuk dulu. Ibu menjelaskan bahwa Allah mengajarkan anak meminta izin pada tiga waktu, yaitu sebelum Subuh, saat istirahat siang, dan setelah Isya (QS. An-Nur: 58). Pesannya: ketuk pintu dan minta izin dulu.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Malam-malam, Mamas mau masuk kamar Ibu. Tok, tok, tok! Mamas ketuk dulu.",
+        "visualDirection": "bedroom-night: Mamas mengetuk pintu kamar dengan sopan, sementara Mochi mendorong pintu dengan kepalanya lalu menyelinap masuk. Suasananya lucu dan tenang."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Boleh masuk, Bu? Kenapa harus ketuk dulu?",
+        "visualDirection": "bedroom-night: Mamas berdiri di ambang pintu sambil memiringkan kepala tanda penasaran, Ibu duduk di tepi kasur sambil memangku Mochi."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Allah mengajarkannya di Surat An-Nur ayat 58. Anak minta izin di tiga waktu. Sebelum Subuh, istirahat siang, dan setelah Isya. Itu waktu Ayah-Ibu beristirahat.",
+        "visualDirection": "bedroom-night: Ibu menjelaskan dengan lembut, lalu muncul tiga ikon sederhana bergantian: langit fajar, matahari siang, dan bulan malam."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Yuk, ketuk pintu dan minta izin dulu!",
+        "visualDirection": "living-room: Mamas mengetuk pintu sambil tersenyum, dan Mochi duduk manis menunggu di sampingnya. Penutupnya hangat."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "يَا أَيُّهَا الَّذِينَ آمَنُوا لِيَسْتَأْذِنكُمُ الَّذِينَ مَلَكَتْ أَيْمَانُكُمْ وَالَّذِينَ لَمْ يَبْلُغُوا الْحُلُمَ مِنكُمْ ثَلَاثَ مَرَّاتٍ ۚ مِّن قَبْلِ صَلَاةِ الْفَجْرِ وَحِينَ تَضَعُونَ ثِيَابَكُم مِّنَ الظَّهِيرَةِ وَمِن بَعْدِ صَلَاةِ الْعِشَاءِ ۚ ثَلَاثُ عَوْرَاتٍ لَّكُمْ",
+        "latin": "Yā ayyuhalladzīna āmanū liyasta'dzinkumulladzīna malakat aimānukum walladzīna lam yablughul-ḥuluma minkum tsalātsa marrāt, min qabli ṣalātil-fajri wa ḥīna taḍa'ūna tsiyābakum minaẓ-ẓahīrati wa min ba'di ṣalātil-'isyā', tsalātsu 'aurātil lakum",
+        "translation": "Wahai orang-orang yang beriman, hendaklah hamba sahaya (laki-laki dan perempuan) yang kamu miliki dan orang-orang yang belum balig di antara kamu meminta izin kepada kamu pada tiga waktu: sebelum salat Subuh, ketika kamu menanggalkan pakaian (luar)mu di tengah hari, dan setelah salat Isya. (Itulah) tiga aurat (waktu yang biasanya terbuka) bagi kamu.",
+        "source": "QS. An-Nur: 58"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8,
+    "notes": [
+      "Opsional, scene 2: Mamas bertanya 'Boleh masuk, Bu?', tapi Ibu tidak menjawab. Tambahkan jawaban singkat di awal scene 3, misalnya 'Boleh, Mas.' (+2 kata, total tetap ≤ 65). Dengan begitu anak melihat contoh izin yang dijawab.",
+      "Opsional, scene 1/4: Mochi yang 'nyelonong' baru diselesaikan lewat kalimat 'Mochi juga belajar'. Supaya penyelesaiannya terlihat jelas, buat visual scene 4 menampilkan Mochi menunggu di luar pintu sampai dibukakan, bukan cuma duduk di samping Mamas.",
+      "Opsional, scene 1: kata 'nyelonong' itu bahasa gaul ringan. Boleh tetap dipakai karena lucu, atau diganti 'langsung masuk saja!' supaya lebih baku.",
+      "Opsional, scene 3: kalimat 'Itu waktu Ayah-Ibu beristirahat' adalah penyederhanaan dari 'tiga aurat'. Ini wajar untuk anak, tapi pastikan tidak ada visual kamar yang menampilkan aurat atau pakaian yang ditanggalkan.",
+      "Opsional, scene 4: latar living-room tidak menyambung dengan pintu kamar di scene 1–3. Pertimbangkan tetap memakai bedroom-night, atau buat visualnya jelas menampilkan pintu kamar yang terlihat dari ruang tamu."
+    ],
+    "humanCheck": [
+      "Dalil QS. An-Nur: 58 (potongan ayat sampai 'tsalātsu 'aurātil lakum'): cocokkan teks Arab dengan mushaf standar, termasuk harakat dan tanda waqaf ۚ.",
+      "Transliterasi latin QS. An-Nur: 58: cek ejaan seperti 'liyasta'dzinkumulladzīna', 'yablughul-ḥuluma', dan 'minaẓ-ẓahīrati'.",
+      "Terjemah QS. An-Nur: 58: pastikan sesuai terjemah Kemenag RI. Versi Kemenag kira-kira berbunyi 'meminta izin kepada kamu pada tiga kali (kesempatan)... (Itulah) tiga aurat (waktu) bagi kamu'. Naskah memakai 'pada tiga waktu' dan tambahan '(waktu yang biasanya terbuka)'. Putuskan apakah tambahan tafsiran itu boleh ditampilkan sebagai terjemah atau perlu ditandai sebagai penjelasan.",
+      "Pesan penutup 'ketuk dan minta izin dulu' dibuat umum, padahal ayat 58 khusus menyebut tiga waktu. Untuk anak yang sudah balig, perintah minta izin berlaku setiap waktu (ayat 59). Pastikan penyederhanaan ini tidak membuat penonton salah paham, misalnya mengira izin hanya perlu di tiga waktu."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Malam-malam, Mamas mau masuk kamar Ibu. Tok, tok, tok! Mamas ketuk dulu.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Ketuk dulu!",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "approaching",
+          "at": "Malam-malam"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Tok, tok, tok"
+        }
+      ],
+      "requestedAction": {
+        "name": "knocking-door",
+        "character": "mamas",
+        "description": "Mamas berdiri di depan pintu kamar yang tertutup, mengangkat tangan kanan dan mengetuk pintu pelan tiga kali dengan buku jari (tok, tok, tok) sambil sedikit menunduk sopan, lalu menunggu dengan tangan di samping badan. Pintunya ikut tergambar."
+      }
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Boleh masuk, Bu? Kenapa harus ketuk dulu?",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Kenapa"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Kenapa"
+        },
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Allah mengajarkannya di Surat An-Nur ayat 58. Anak minta izin di tiga waktu. Sebelum Subuh, istirahat siang, dan setelah Isya. Itu waktu Ayah-Ibu beristirahat.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "dawn",
+          "at": "Sebelum Subuh",
+          "until": "istirahat siang"
+        },
+        {
+          "background": "yard",
+          "at": "istirahat siang",
+          "until": "setelah Isya"
+        },
+        {
+          "background": "night-sky",
+          "at": "setelah Isya",
+          "until": "Itu waktu"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Yuk, ketuk pintu dan minta izin dulu!",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Minta izin dulu",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "circling"
+        }
+      ],
+      "requestedAction": {
+        "name": "knocking-door",
+        "character": "mamas",
+        "description": "Mamas berdiri di depan pintu kamar yang tertutup, mengangkat tangan kanan dan mengetuk pintu pelan tiga kali dengan buku jari (tok, tok, tok) sambil sedikit menunduk sopan, lalu menunggu dengan tangan di samping badan. Pintunya ikut tergambar."
+      }
+    }
+  ],
+  "metadata": {
+    "title": "Kenapa Harus Ketuk Pintu Kamar Ayah-Ibu? | Adab Minta Izin",
+    "description": "Kenapa harus ketuk pintu kamar Ayah-Ibu? Mamas belajar adab minta izin pada tiga waktu: sebelum Subuh, istirahat siang, dan setelah Isya (QS. An-Nur: 58).\n#Shorts #AdabIslami #CeritaIslamiAnak",
+    "tags": [
+      "ketuk pintu sebelum masuk",
+      "adab minta izin",
+      "adab masuk kamar orang tua",
+      "QS An-Nur ayat 58",
+      "adab islami anak",
+      "cerita islami anak",
+      "kenapa ya",
+      "shorts islami anak",
+      "belajar adab anak muslim"
+    ],
+    "thumbnailText": "Ketuk Dulu, Ya!"
+  },
+  "audioPerScene": [
+    "audio/kenapa-ya-anak-harus-ketuk-pintu-kamar-a-33b1-adegan-1-ai-mx7gs5mw.wav",
+    "audio/kenapa-ya-anak-harus-ketuk-pintu-kamar-a-33b1-adegan-2-ai-mx7gs8z6.wav",
+    "audio/kenapa-ya-anak-harus-ketuk-pintu-kamar-a-33b1-adegan-3-ai-mx7gsj27.wav",
+    "audio/kenapa-ya-anak-harus-ketuk-pintu-kamar-a-33b1-adegan-4-ai-mx90kwm7.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/kenapa-ya-anak-harus-ketuk-pintu-kamar-a-33b1-adegan-1-ai-mx7gs5mw.wav": "gemini-2.5-flash-preview-tts",
+    "audio/kenapa-ya-anak-harus-ketuk-pintu-kamar-a-33b1-adegan-2-ai-mx7gs8z6.wav": "gemini-2.5-flash-preview-tts",
+    "audio/kenapa-ya-anak-harus-ketuk-pintu-kamar-a-33b1-adegan-3-ai-mx7gsj27.wav": "gemini-2.5-flash-preview-tts",
+    "audio/kenapa-ya-anak-harus-ketuk-pintu-kamar-a-33b1-adegan-4-ai-mx90kwm7.wav": "gemini-2.5-flash-preview-tts"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/kenapa-ya-anak-harus-ketuk-pintu-kamar-a-33b1-gabung.wav",
+  "render": {
+    "video": "kenapa-ya-anak-harus-ketuk-pintu-kamar-a-33b1.mp4",
+    "scenes": [
+      {
+        "start": 1.5,
+        "duration": 13.6,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.76275,
+              "end": 2.323062
+            },
+            {
+              "start": 5.418,
+              "end": 6.591229
+            },
+            {
+              "start": 6.761042,
+              "end": 8.023958
+            },
+            {
+              "start": 8.195771,
+              "end": 9.482687
+            },
+            {
+              "start": 9.638708,
+              "end": 10.986604
+            }
+          ],
+          "seconds": 13.01
+        }
+      },
+      {
+        "start": 15.1,
+        "duration": 5.866666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.786833,
+              "end": 2.74
+            }
+          ],
+          "seconds": 5.27
+        }
+      },
+      {
+        "start": 20.966666666666665,
+        "duration": 25.433333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.535521,
+              "end": 2.906458
+            },
+            {
+              "start": 6.336688,
+              "end": 7.908396
+            },
+            {
+              "start": 8.459833,
+              "end": 8.881583
+            },
+            {
+              "start": 11.277229,
+              "end": 12.953812
+            },
+            {
+              "start": 14.103813,
+              "end": 15.556167
+            },
+            {
+              "start": 16.797125,
+              "end": 18.185958
+            },
+            {
+              "start": 19.693104,
+              "end": 21.116896
+            },
+            {
+              "start": 24.324792,
+              "end": 24.832
+            }
+          ],
+          "seconds": 24.83
+        }
+      },
+      {
+        "start": 46.4,
+        "duration": 6.833333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0,
+              "end": 0.36975
+            },
+            {
+              "start": 2.583104,
+              "end": 2.967042
+            }
+          ],
+          "seconds": 5.21
+        }
+      }
+    ],
+    "time": "2026-12-06T08:26:21.271Z"
+  },
+  "selectedSchedule": "2026-12-07T11:30:00.000Z",
+  "youtube": {
+    "videoId": "FVIBIvQ6mEk",
+    "url": "https://www.youtube.com/watch?v=FVIBIvQ6mEk",
+    "publishTime": "2026-12-07T11:30:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
+  },
+  "facebook": {
+    "videoId": "1146822918249667",
+    "url": "https://www.facebook.com/reel/1146822918249667",
+    "kind": "reel",
+    "publishTime": "2026-12-07T11:30:00.000Z",
+    "pageId": "1383005048238430"
+  }
 }

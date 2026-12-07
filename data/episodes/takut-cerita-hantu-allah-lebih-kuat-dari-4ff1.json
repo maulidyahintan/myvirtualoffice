@@ -1,0 +1,320 @@
+{
+  "id": "takut-cerita-hantu-allah-lebih-kuat-dari-4ff1",
+  "created": "2026-12-03T10:53:08.400Z",
+  "modified": "2026-12-03T11:02:45.681Z",
+  "status": "scheduled",
+  "idea": {
+    "title": "Takut Cerita Hantu? Allah Lebih Kuat dari Apa Pun",
+    "series": "kisah-sebelum-tidur",
+    "age": "4-6",
+    "moralMessage": "Cerita seram membuat teman takut, jadi jangan disebarkan. Ali menyadari kesalahannya dan meminta maaf. Saat takut, kita berlindung kepada Allah dengan doa \"A'udzu bi kalimatillahit tammati min syarri ma khalaq\" (HR. Muslim no. 2708). Allah lebih kuat dari apa pun.",
+    "format": "short",
+    "reason": "Laporan Channel Manager menyarankan seri 'Mamas Tidak Takut Lagi'. Takut gelap, petir, dokter, laut, dan monster bawah kasur sudah ada di antrean. Takut karena cerita hantu dari teman belum ada, padahal ini keluhan nyata orang tua. Konfliknya kuat: Ali berbuat salah, ada konsekuensinya, lalu minta maaf. Ini sesuai aturan YouTube tentang perilaku negatif yang harus berakibat. Versi cerita Indonesia hampir tidak ada; Shorts 'Kak Aishwa mimpi buruk' hanya ±331 views/hari. Latar: school-yard, bedroom-night.",
+    "references": [
+      "https://www.youtube.com/watch?v=7ClQOej5lT4",
+      "https://www.youtube.com/watch?v=V0oOhxCQkQo",
+      "HR. Muslim no. 2708 (Khaulah binti Hakim)"
+    ]
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-12-03T10:53:08.400Z",
+      "by": "sutradara",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-03T10:53:08.409Z",
+      "by": "sutradara",
+      "message": "Shorts pilihan dari episode ali-cerita-hantu-di-sekolah-mamas-jadi-t-30ae: adegan 7, 8. Dipilih pemilik channel. Potongan ini menangkap rasa takut anak yang sangat umum sesudah mendengar cerita hantu, lalu Ibu menenangkannya dengan lembut: menunjukkan kenyataannya di jendela dan mengingatkan bahwa Allah lebih kuat dari apa pun."
+    },
+    {
+      "time": "2026-12-03T10:53:08.410Z",
+      "by": "sutradara",
+      "message": "Menunggu giliran render"
+    },
+    {
+      "time": "2026-12-03T10:53:08.413Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-03T10:53:54.107Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-03T11:02:21.333Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-05 12:00"
+    },
+    {
+      "time": "2026-12-03T11:02:22.127Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-03T11:02:28.068Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-12-03T11:02:28.068Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-05T05:00:00.000Z"
+    },
+    {
+      "time": "2026-12-03T11:02:28.069Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-12-03T11:02:45.681Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-12-05T05:00:00.000Z: https://www.facebook.com/reel/1685418096560253"
+    }
+  ],
+  "source": {
+    "id": "ali-cerita-hantu-di-sekolah-mamas-jadi-t-30ae",
+    "scenes": [
+      6,
+      7
+    ]
+  },
+  "script": {
+    "title": "Takut Cerita Hantu? Allah Lebih Kuat dari Apa Pun",
+    "summary": "Di halaman sekolah, Ali bercerita ada hantu di pohon dekat rumah Mamas. Malamnya Mamas tidak bisa tidur. Ia sudah menghitung domba dan bersembunyi di dalam selimut, tapi tetap takut. Mamas menjerit saat ada bayangan melompat, padahal itu cuma Mochi. Ibu mengajak Mamas melihat jendela bersama. Ibu menjelaskan bahwa cerita seram dibuat untuk menakut-nakuti dan Allah lebih kuat dari apa pun. Lalu Ibu mengajarkan doa perlindungan dari HR. Muslim no. 2708. Besok paginya, Ali sadar ceritanya membuat teman takut. Ali meminta maaf dan berjanji bercerita yang lucu saja. Mamas memaafkannya.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Kata Ali, ada hantu di pohon kita, Bu. Mamas sudah tutup mata kuat-kuat. Mamas juga sudah sembunyi di dalam selimut. Tapi malah makin kebayang terus. Mamas mau tidur pakai lampu terang saja, Bu.",
+        "visualDirection": "bedroom-night; Mamas duduk memeluk lutut di samping Ibu, dan Mochi mendengkur di bantal."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Cerita seperti itu dibuat untuk menakut-nakuti, Mas. Yuk, kita lihat jendela bersama. Tuh, pohonnya cuma berisi daun dan sarang burung. Lihat, Mochi saja berani menempelkan hidung ke kaca. Ibu melihat pohon itu setiap hari. Ingat, Allah yang menciptakan semuanya. Allah lebih kuat dari apa pun.",
+        "visualDirection": "bedroom-night; Ibu dan Mamas berdiri di dekat jendela, Mochi menempelkan hidung ke kaca, dan di luar terlihat pohon biasa di bawah sinar bulan."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "hadits",
+        "arabicText": "مَنْ نَزَلَ مَنْزِلًا ثُمَّ قَالَ: أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ، لَمْ يَضُرَّهُ شَيْءٌ حَتَّى يَرْتَحِلَ مِنْ مَنْزِلِهِ ذَلِكَ",
+        "latin": "Man nazala manzilan tsumma qāla: a'ūdzu bikalimātillāhit tāmmāti min syarri mā khalaq, lam yadhurrahu syai'un hattā yartahila min manzilihi dzālik.",
+        "translation": "Barang siapa singgah di suatu tempat lalu mengucapkan, 'Aku berlindung dengan kalimat-kalimat Allah yang sempurna dari keburukan makhluk yang Dia ciptakan', tidak ada sesuatu pun yang membahayakannya sampai ia pergi dari tempat itu.",
+        "source": "HR. Muslim no. 2708, dari Khaulah binti Hakim radhiyallahu 'anha"
+      },
+      {
+        "type": "doa",
+        "arabicText": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
+        "latin": "A'ūdzu bikalimātillāhit tāmmāti min syarri mā khalaq.",
+        "translation": "Aku berlindung dengan kalimat-kalimat Allah yang sempurna dari keburukan makhluk yang Dia ciptakan.",
+        "source": "HR. Muslim no. 2708"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Kata Ali, ada hantu di pohon kita, Bu. Mamas sudah tutup mata kuat-kuat. Mamas juga sudah sembunyi di dalam selimut. Tapi malah makin kebayang terus. Mamas mau tidur pakai lampu terang saja, Bu.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "sad",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Cerita seperti itu dibuat untuk menakut-nakuti, Mas. Yuk, kita lihat jendela bersama. Tuh, pohonnya cuma berisi daun dan sarang burung. Lihat, Mochi saja berani menempelkan hidung ke kaca. Ibu melihat pohon itu setiap hari. Ingat, Allah yang menciptakan semuanya. Allah lebih kuat dari apa pun.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Allah Maha Kuat",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Lihat, Mochi"
+        },
+        {
+          "character": "mother",
+          "action": "holding-shoulders",
+          "at": "Ingat, Allah"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "yard-evening",
+          "at": "Tuh, pohonnya",
+          "until": "Lihat, Mochi"
+        }
+      ],
+      "requestedAction": {
+        "name": "nose-on-window",
+        "character": "mochi",
+        "description": "Mochi berdiri di ambang jendela kamar, menempelkan hidungnya ke kaca dengan penasaran sambil ekornya bergoyang pelan, lalu menoleh ke Mamas."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Allah lebih kuat"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Takut Cerita Hantu? Allah Lebih Kuat dari Apa Pun",
+    "description": "Mamas tidak bisa tidur karena takut cerita hantu dari Ali. Ibu menenangkannya dan mengingatkan bahwa Allah lebih kuat dari apa pun. Di episode lengkap, Ibu mengajarkan doa saat takut \"A'udzu bi kalimatillahit tammati min syarri ma khalaq\" (HR. Muslim no. 2708).\n#Shorts #CeritaAnakMuslim #DoaAnak",
+    "tags": [
+      "takut cerita hantu",
+      "cerita anak muslim",
+      "anak takut gelap",
+      "doa saat takut",
+      "a'udzu bi kalimatillahit tammati",
+      "Allah lebih kuat",
+      "akhlak anak islami",
+      "kartun islami anak",
+      "Mamas dan Ibu"
+    ],
+    "thumbnailText": "Takut Hantu?"
+  },
+  "recordingMode": "per-scene",
+  "audioPerScene": [
+    "audio/takut-cerita-hantu-allah-lebih-kuat-dari-4ff1-adegan-1.wav",
+    "audio/takut-cerita-hantu-allah-lebih-kuat-dari-4ff1-adegan-2.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null
+  ],
+  "statusNote": "Terjadwal tayang 2026-12-05T05:00:00.000Z",
+  "audioFile": "audio/takut-cerita-hantu-allah-lebih-kuat-dari-4ff1-gabung.wav",
+  "render": {
+    "video": "takut-cerita-hantu-allah-lebih-kuat-dari-4ff1.mp4",
+    "scenes": [
+      {
+        "start": 1.5,
+        "duration": 24.133333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 5.248729,
+              "end": 5.855875
+            },
+            {
+              "start": 9.552896,
+              "end": 10.339208
+            },
+            {
+              "start": 14.29175,
+              "end": 15.016063
+            },
+            {
+              "start": 18.947604,
+              "end": 19.597333
+            }
+          ],
+          "seconds": 23.53
+        }
+      },
+      {
+        "start": 25.633333333333333,
+        "duration": 36.733333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 5.162771,
+              "end": 6.078146
+            },
+            {
+              "start": 6.47,
+              "end": 7.000083
+            },
+            {
+              "start": 8.844667,
+              "end": 10.448708
+            },
+            {
+              "start": 11.113854,
+              "end": 11.666937
+            },
+            {
+              "start": 15.089354,
+              "end": 16.33775
+            },
+            {
+              "start": 17.569042,
+              "end": 18.10825
+            },
+            {
+              "start": 21.507021,
+              "end": 23.079771
+            },
+            {
+              "start": 25.697187,
+              "end": 27.129896
+            },
+            {
+              "start": 28.034229,
+              "end": 28.609729
+            },
+            {
+              "start": 31.147063,
+              "end": 32.552208
+            }
+          ],
+          "seconds": 35.15
+        }
+      }
+    ],
+    "time": "2026-12-03T10:53:54.107Z"
+  },
+  "selectedSchedule": "2026-12-05T05:00:00.000Z",
+  "youtube": {
+    "videoId": "Gqakv-G7IvE",
+    "url": "https://www.youtube.com/watch?v=Gqakv-G7IvE",
+    "publishTime": "2026-12-05T05:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
+  },
+  "facebook": {
+    "videoId": "1685418096560253",
+    "url": "https://www.facebook.com/reel/1685418096560253",
+    "kind": "reel",
+    "publishTime": "2026-12-05T05:00:00.000Z",
+    "pageId": "1383005048238430"
+  }
+}
