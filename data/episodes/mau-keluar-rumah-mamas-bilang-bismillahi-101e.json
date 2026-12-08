@@ -1,8 +1,8 @@
 {
   "id": "mau-keluar-rumah-mamas-bilang-bismillahi-101e",
   "created": "2026-12-07T05:55:53.303Z",
-  "modified": "2026-12-07T05:55:53.303Z",
-  "status": "idea",
+  "modified": "2026-12-08T08:22:17.299Z",
+  "status": "needs_script_approval",
   "idea": {
     "title": "Mau Keluar Rumah? Mamas Bilang \"Bismillahi Tawakkaltu 'alallah\"",
     "series": "doa-harian",
@@ -17,12 +17,107 @@
     ],
     "hook": "Sebelum pintu dibuka, Mamas bilang apa, ya?"
   },
-  "revisionCount": 0,
+  "revisionCount": 1,
   "log": [
     {
       "time": "2026-12-07T05:55:53.303Z",
       "by": "riset",
       "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-08T08:20:57.982Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-08T08:21:12.584Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-08T08:21:42.059Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-08T08:21:42.958Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-08T08:22:16.882Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-08T08:22:17.299Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
     }
-  ]
+  ],
+  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "script": {
+    "title": "Mau Keluar Rumah? Mamas Bilang \"Bismillahi Tawakkaltu 'alallah\"",
+    "summary": "Shorts doa harian untuk usia 1–3 tahun. Mamas sudah memakai sepatu di depan pintu. Mochi ikut menunggu. Ibu mengajak Mamas membaca doa keluar rumah sebelum pintu dibuka. Arti doanya dijelaskan singkat: Allah menjaga kita. Video ditutup dengan pesan yang mudah diingat, \"Bismillah dulu, ya!\". Satu konsep, latar house-front, ±55 kata, kurang dari 60 detik.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Sebelum pintu dibuka, Mamas bilang apa, ya?",
+        "visualDirection": "house-front: Mamas bersepatu berdiri di depan pintu rumah yang tertutup, tangannya hampir menyentuh gagang pintu, Mochi duduk di sampingnya menatap pintu, suasana pagi cerah dan tenang."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Mau keluar rumah, Mas? Baca doa dulu, yuk. Ikuti Ibu pelan-pelan.",
+        "visualDirection": "house-front: Ibu berjongkok di samping Mamas dan menunjuk lembut ke pintu, Mamas menarik tangannya dari gagang pintu dan mengangguk, Mochi ikut duduk tegak seolah siap mendengar."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Bismillāhi tawakkaltu 'alallāh, wa lā ḥaula wa lā quwwata illā billāh.",
+        "visualDirection": "house-front: Mamas menengadahkan kedua tangan di depan pintu, Ibu di sampingnya ikut berdoa, tulisan latin doa muncul pelan di layar, Mochi diam dengan ekor melingkar."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, dengan nama Allah. Aku berserah diri kepada Allah. Tiada daya dan kekuatan kecuali dengan Allah. Allah menjaga kita di jalan. Mau keluar rumah? Bismillah dulu, ya!",
+        "visualDirection": "house-front: pintu terbuka dan cahaya pagi masuk, Mamas menggandeng tangan Ibu melangkah keluar dengan ceria, Mochi melompat kecil mengikuti lalu berhenti di ambang pintu dan melambaikan ekor."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "doa",
+        "arabicText": "بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+        "latin": "Bismillāhi tawakkaltu 'alallāh, wa lā ḥaula wa lā quwwata illā billāh.",
+        "translation": "Dengan nama Allah, aku bertawakal (berserah diri) kepada Allah. Tiada daya dan tiada kekuatan kecuali dengan (pertolongan) Allah.",
+        "source": "Doa keluar rumah. HR. Abu Dawud no. 5095 dan at-Tirmidzi no. 3426 (dinilai hasan shahih oleh at-Tirmidzi, dishahihkan al-Albani)"
+      },
+      {
+        "type": "hadits",
+        "translation": "Apabila seseorang keluar dari rumahnya lalu mengucapkan: 'Bismillāhi tawakkaltu 'alallāh, wa lā ḥaula wa lā quwwata illā billāh', maka dikatakan kepadanya: 'Engkau telah diberi petunjuk, dicukupi, dan dijaga.' Setan pun menjauh darinya. (Dasar kalimat 'Allah menjaga kita' di narasi.)",
+        "source": "HR. Abu Dawud no. 5095 dan at-Tirmidzi no. 3426, dari Anas bin Malik radhiyallahu 'anhu"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "LOLOS. Hook scene 1 hanya 7 kata. Isinya pertanyaan yang memancing rasa penasaran, lalu langsung dijawab di scene 3. Tidak ada salam pembuka. Ini sudah sesuai aturan Shorts.",
+      "Jumlah kata 56, masih dalam batas 45–65. Satu konsep: doa keluar rumah. Dengan tempo maksimal 1,4 kata/detik, durasinya sekitar 40 detik. Aman di bawah 60 detik tanpa perlu mempercepat suara.",
+      "Bacaan doa (scene 3) berada di scene sendiri dan hanya berisi latin. Pengantar ada di scene 2, arti di scene 4. Pemisahan ini sudah benar.",
+      "Tidak ada visualisasi Nabi, sahabat, atau malaikat. Hanya Mamas, Ibu, dan Mochi di latar house-front, latar yang diizinkan.",
+      "Saran kecil (opsional), scene 3 visualDirection: 'Mamas menengadahkan kedua tangan'. Mengangkat tangan tidak disebut dalam hadits doa keluar rumah. Kebiasaan umumnya doa ini diucapkan sambil berdiri/berjalan biasa. Supaya anak tidak belajar tata cara yang tidak ada dasarnya, ganti dengan: 'Mamas berdiri tenang di depan pintu, tangan di samping badan, mengucapkan doa; Ibu di sampingnya ikut membaca pelan.'",
+      "Saran kecil (opsional), scene 4: 'Allah menjaga kita di jalan.' Hadits menyebut 'engkau dijaga' tanpa kata 'di jalan', dan disampaikan sebagai janji bagi yang membaca. Agar lebih tepat dan tidak terdengar mutlak, ganti dengan: 'Insya Allah, Allah menjaga kita.' Jumlah kata hampir sama.",
+      "Saran kecil (opsional), scene 4 cukup padat untuk usia 1–3 (27 kata). Jika ingin lebih ringan, terjemahan bisa dibuat lebih pendek: 'Artinya, dengan nama Allah. Aku berserah kepada Allah. Semua kekuatan dari Allah.' Total kata tetap di atas 45."
+    ],
+    "humanCheck": [
+      "Dalil 1 (doa): Lafaz Arab 'بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ'. Latin: 'Bismillāhi tawakkaltu 'alallāh, wa lā ḥaula wa lā quwwata illā billāh'. Sumber: HR. Abu Dawud no. 5095 dan at-Tirmidzi no. 3426. Cocokkan dengan kitab/Hisnul Muslim. Catatan: riwayat at-Tirmidzi tidak memakai huruf 'wa' sebelum 'lā ḥaula'; lafaz dengan 'wa' adalah riwayat Abu Dawud. Keduanya benar.",
+      "Dalil 2 (hadits keutamaan, dari Anas bin Malik): '...dikatakan kepadanya: Engkau telah diberi petunjuk, dicukupi, dan dijaga. Setan pun menjauh darinya.' Sumber: HR. Abu Dawud no. 5095, at-Tirmidzi no. 3426. Cek penilaian derajatnya: at-Tirmidzi menyebut 'hasan shahih gharib', al-Albani menshahihkan (Shahih Abu Dawud / Shahih at-Tirmidzi). Ada ulama yang mempermasalahkan 'an'anah Ibnu Juraij dalam sanadnya. Pastikan pemilik channel nyaman memakainya. Umumnya hadits ini masyhur dan dipakai luas di buku doa harian.",
+      "Terjemahan di scene 4 ('Tiada daya dan kekuatan kecuali dengan Allah') sesuai dengan terjemahan umum. Cek kembali jika memakai versi yang disederhanakan.",
+      "Pastikan tulisan latin di layar (scene 3) sama persis dengan audio, termasuk tanda panjang/diakritik, dan mudah dibaca.",
+      "Pastikan suara AI melafalkan doa dengan makhraj yang benar, terutama 'ḥaula', 'quwwata', dan 'tawakkaltu', dengan tempo lambat."
+    ]
+  }
 }

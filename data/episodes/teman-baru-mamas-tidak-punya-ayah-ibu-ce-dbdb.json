@@ -1,8 +1,8 @@
 {
   "id": "teman-baru-mamas-tidak-punya-ayah-ibu-ce-dbdb",
   "created": "2026-12-08T08:16:52.280Z",
-  "modified": "2026-12-08T08:16:52.280Z",
-  "status": "idea",
+  "modified": "2026-12-08T08:23:47.187Z",
+  "status": "needs_script_approval",
   "idea": {
     "title": "Teman Baru Mamas Tidak Punya Ayah! Ibu Ceritakan Janji Rasulullah ﷺ untuk Penyayang Anak Yatim",
     "series": "kisah-sebelum-tidur",
@@ -23,6 +23,188 @@
       "time": "2026-12-08T08:16:52.280Z",
       "by": "riset",
       "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-08T08:20:13.727Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-08T08:20:22.700Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-08T08:21:50.682Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-08T08:21:52.195Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-08T08:22:35.480Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-08T08:22:36.059Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-08T08:23:09.672Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-08T08:23:10.281Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-08T08:23:15.523Z",
+      "by": "tulis",
+      "message": "Agen reviewer tidak mengembalikan JSON: You've hit your session limit · resets 7:10pm (Asia/Jakarta)"
+    },
+    {
+      "time": "2026-12-08T08:23:47.187Z",
+      "by": "pemilik",
+      "message": "Dipulihkan"
     }
-  ]
+  ],
+  "statusNote": "Dipulihkan",
+  "script": {
+    "title": "Mamas Belajar Menyayangi Teman Yatim | Kabar Gembira dari Rasulullah ﷺ",
+    "summary": "Di kantin sekolah, Ali hampir bertanya \"Ayahmu mana?\" kepada Fatih. Fatih teman baru yang sudah seminggu selalu diantar kakeknya. Mamas ragu dan memilih bertanya kepada Ibu dulu. Di rumah, Ibu menjelaskan bahwa Fatih anak yatim, jadi pertanyaan seperti itu bisa membuatnya sedih. Ibu lalu mengajarkan sabda Rasulullah ﷺ: orang yang mengasuh anak yatim akan dekat dengan beliau di surga (HR. al-Bukhari no. 5304). Esok harinya Mamas dan Ali tidak menanyakan soal ayah Fatih. Mamas membagi bekal. Fatih awalnya malu dan ragu, lalu menerima rotinya. Setelah itu mereka mengajak Fatih bermain bola. Fatih hanya disebut di narasi dan tidak digambar. Naskah ±403 kata. Dengan tempo baca anak 1,2–1,4 kata/detik termasuk jeda, durasinya sekitar 5–5,5 menit.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Assalamu'alaikum, adik-adik! Sudah seminggu ada teman baru di kelas Mamas. Namanya Fatih. Fatih anak yang pendiam. Ia lebih sering duduk sendiri dan jarang bicara.",
+        "visualDirection": "Ruang kelas pagi yang cerah; Mamas dan Ali duduk di bangku sambil menoleh ke arah bangku depan (Fatih tidak digambar), suasana hangat."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Saat istirahat, Mamas dan Ali makan bekal di kantin. Fatih duduk sendirian di ujung meja. Kotak bekalnya belum dibuka.",
+        "visualDirection": "Kantin sekolah yang tenang; Mamas dan Ali duduk berdua membuka kotak bekal, ujung meja tampak sepi dengan satu kotak bekal tertutup."
+      },
+      {
+        "type": "story",
+        "speaker": "friend",
+        "narration": "Mas, Fatih selalu diantar kakeknya, ya? Tadi pagi juga kakeknya. Ayahnya ke mana, ya? Yuk, kita tanya langsung!",
+        "visualDirection": "Kantin sekolah; Ali mencondongkan badan ke arah Mamas sambil berbisik penasaran, Mamas memegang sendok."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Ali sudah berdiri dan hampir memanggil, 'Fatih, ayahmu…' Mamas cepat menarik lengan baju Ali. Entah kenapa, hati Mamas terasa tidak enak.",
+        "visualDirection": "Kantin sekolah; Ali setengah berdiri dengan tangan terangkat, Mamas memegang lengan baju Ali dengan gestur ragu."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Eh, Li, tunggu dulu. Mamas juga penasaran. Tapi Mamas mau tanya Ibu dulu, ya. Besok Mamas ceritakan.",
+        "visualDirection": "Kantin sekolah; Mamas menggeleng pelan kepada Ali, Ali duduk kembali sambil mengangkat bahu."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Sore harinya, Mamas duduk di ruang tamu bersama Ibu. Mochi melompat ke pangkuan Mamas. Bluk! Bantal kursi jatuh ke lantai. Mochi malah tidur di atas bantal itu.",
+        "visualDirection": "Ruang tamu sore yang hangat; Mamas duduk di sofa di samping Ibu, Mochi meringkuk santai di atas bantal yang jatuh di lantai."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Bu, teman baru Mamas namanya Fatih. Dia selalu diantar kakeknya. Ali mau tanya, 'Ayahmu mana?' Boleh, kan, Bu? Kan cuma bertanya.",
+        "visualDirection": "Ruang tamu; Mamas menghadap Ibu sambil bercerita dengan tangan bergerak, Ibu mendengarkan dengan tenang."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Mas, Ibu dengar dari Bu Guru, ayah Fatih sudah wafat. Ayahnya sudah kembali kepada Allah. Anak yang ayahnya sudah wafat disebut anak yatim. Kalau ditanya 'Ayahmu mana?', Fatih bisa teringat ayahnya. Lalu hatinya jadi sedih.",
+        "visualDirection": "Ruang tamu; Ibu merangkul bahu Mamas dengan lembut, suasana tenang dan teduh."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Wah, untung tadi Mamas belum bertanya, Bu. Mamas tidak mau Fatih sedih. Tapi Mamas harus bagaimana?",
+        "visualDirection": "Ruang tamu; Mamas memeluk lututnya sambil berpikir, Mochi mendekat dan menyandarkan kepala ke kaki Mamas."
+      },
+      {
+        "type": "question",
+        "speaker": "narrator",
+        "narration": "Adik-adik, apa yang bisa Mamas lakukan? Supaya Fatih senang di sekolah? Coba pikirkan sebentar, ya.",
+        "visualDirection": "Ruang tamu; Mamas dan Ibu diam sejenak, Mochi memiringkan kepala, beri jeda hening beberapa detik."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Banyak, Mas! Ajak Fatih bermain bersama. Bagi bekal Mamas dengannya. Sapa dia setiap pagi. Dan jangan tanya hal yang membuatnya sedih. Sayangi Fatih seperti saudara sendiri.",
+        "visualDirection": "Ruang tamu; Ibu menghitung dengan jarinya satu per satu, Mamas mengangguk semangat."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Rasulullah shallallahu 'alaihi wa sallam punya kabar gembira untuk orang yang mengasuh anak yatim. Yuk, Mamas tirukan sabda beliau.",
+        "visualDirection": "Ruang tamu; Ibu duduk berhadapan dengan Mamas, cahaya sore lembut masuk dari jendela."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ana wa kāfilul yatīmi fil jannati hākadzā.",
+        "visualDirection": "Ruang tamu; Mamas duduk rapi dan membaca dengan khusyuk, Ibu mendengarkan."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, 'Aku dan orang yang mengasuh anak yatim, di surga seperti ini.' Lalu Rasulullah berisyarat dengan jari telunjuk dan jari tengahnya. Dekat sekali, kan, Mas? Mamas memang belum bisa mengasuh. Tapi Mamas bisa mulai dari menyayangi.",
+        "visualDirection": "Ruang tamu; Ibu mengangkat jari telunjuk dan jari tengahnya, Mamas menirukan dengan kagum, Mochi ikut mengangkat kaki depannya dengan lucu."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Esok harinya, Mamas berbisik kepada Ali, 'Li, jangan tanya soal ayahnya, ya. Nanti Fatih sedih. Kita ajak main saja!' Ali mengangguk pelan. 'Untung kemarin aku belum bertanya,' katanya. Mereka duduk di samping Fatih. Mamas membagi roti pisangnya. Fatih diam sebentar. Ia tampak malu dan ragu. 'Ambil saja, Fatih. Mamas bawa dua,' kata Mamas sambil tersenyum. Pelan-pelan, Fatih mengambil roti itu. 'Terima kasih,' bisiknya. Ali berkata, 'Fatih, nanti main bola bareng, yuk!'",
+        "visualDirection": "Kantin sekolah; Mamas dan Ali pindah duduk ke ujung meja, Mamas menyodorkan roti ke arah tepi bingkai (luar frame, Fatih tidak digambar), Ali memegang bola."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Fatih tertawa dan ikut berlari ke halaman. Mamas mengangkat dua jarinya diam-diam, teringat sabda Rasulullah. Adik-adik, yuk sayangi teman yatim di sekitar kita. Ajak bermain, berbagi bekal, dan jaga hatinya. Wassalamu'alaikum.",
+        "visualDirection": "Halaman sekolah yang cerah; Mamas dan Ali berlari riang mengejar bola, Mamas menoleh sambil mengangkat dua jari, suasana tenang dan hangat."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "hadits",
+        "arabicText": "أَنَا وَكَافِلُ الْيَتِيمِ فِي الْجَنَّةِ هَكَذَا، وَأَشَارَ بِالسَّبَّابَةِ وَالْوُسْطَى، وَفَرَّجَ بَيْنَهُمَا شَيْئًا",
+        "latin": "Ana wa kāfilul yatīmi fil jannati hākadzā.",
+        "translation": "\"Aku dan orang yang mengasuh anak yatim di surga seperti ini.\" Beliau berisyarat dengan jari telunjuk dan jari tengah, dan sedikit merenggangkan keduanya.",
+        "source": "HR. al-Bukhari no. 5304, dari Sahl bin Sa'd radhiyallahu 'anhu"
+      }
+    ]
+  },
+  "review": {
+    "decision": "needs_revision",
+    "score": 8,
+    "notes": [
+      "KONTINUITAS (wajib diperbaiki), scene 1 vs scene 3: Scene 1 bilang Fatih teman baru 'pagi ini'. Tapi di scene 3 Ali bilang 'Fatih selalu diantar kakeknya'. Kalau baru datang hari ini, belum ada kata 'selalu'. Ganti scene 1 jadi misalnya: 'Assalamu'alaikum, adik-adik! Sudah seminggu ada teman baru di kelas Mamas. Namanya Fatih.' Kalimat lain di scene 1 biarkan.",
+      "JUDUL (wajib diperbaiki): 'Teman Baru Mamas Tidak Punya Ayah!' terlalu sensasional. Tanda seru dan kesedihan anak yatim dipakai sebagai umpan klik. Ini dekat ke clickbait dan kurang menjaga perasaan penonton yatim. Contoh pengganti: 'Mamas Belajar Menyayangi Teman Yatim | Kabar Gembira dari Rasulullah ﷺ' atau 'Kenapa Mamas Tidak Jadi Bertanya? Belajar Menjaga Hati Teman Yatim'.",
+      "Ringkasan: ganti '±400 kata, kira-kira 5,5 menit' supaya sesuai naskah: 379 kata. Dengan tempo suara anak maksimal 1,4 kata/detik, durasinya sekitar 4,5–5 menit termasuk jeda. Kalau perlu durasi aman di atas 5 menit, tambah 20–40 kata di scene 15. Misalnya Fatih awalnya ragu lalu menerima roti. Jangan mengulang pesan.",
+      "Scene 10 (opsional): kalimat tanya 13 kata, lewat dari batas 12 kata. Pecah jadi: 'Adik-adik, apa yang bisa Mamas lakukan? Supaya Fatih senang di sekolah?'",
+      "Visual scene 15 (opsional): 'menyodorkan roti ke arah kursi di sebelahnya' bisa terlihat seperti kursi kosong. Lebih baik 'Mamas menyodorkan roti ke arah tepi bingkai (luar frame)'. Fatih tetap tidak digambar.",
+      "Bagian yang sudah baik dan JANGAN diubah: Fatih hanya muncul di narasi dan tidak digambar. Bacaan hadits ada di scene sendiri (scene 13, pembicara mamas). Pengantar (scene 12) dan arti (scene 14) dipisah. Kalimat 'Mamas memang belum bisa mengasuh. Tapi Mamas bisa mulai dari menyayangi' mencegah anggapan bahwa berbagi bekal sama dengan kafil yatim. Perilaku Ali yang hampir bertanya diselesaikan dengan jelas di scene 15. Momen interaktif dan pesan penutup sudah jelas.",
+      "Pemeriksaan syariat: tidak ada visualisasi Nabi, sahabat, atau malaikat. Ibu yang memperagakan isyarat dua jari tidak menggambarkan Nabi, jadi tidak masalah. Tidak ada klaim keutamaan tambahan di luar isi hadits."
+    ],
+    "humanCheck": [
+      "DALIL 1. Sumber: HR. al-Bukhari no. 5304 (Kitab ath-Thalaq), dari Sahl bin Sa'd radhiyallahu 'anhu. Teks Arab: «أَنَا وَكَافِلُ الْيَتِيمِ فِي الْجَنَّةِ هَكَذَا» وَأَشَارَ بِالسَّبَّابَةِ وَالْوُسْطَى، وَفَرَّجَ بَيْنَهُمَا شَيْئًا. Latin: 'Ana wa kāfilul yatīmi fil jannati hākadzā.' Terjemah: 'Aku dan orang yang mengasuh anak yatim di surga seperti ini.' Beliau berisyarat dengan jari telunjuk dan jari tengah, dan sedikit merenggangkan keduanya. Hadits ini juga ada di al-Bukhari no. 6005. Cocokkan nomornya dengan edisi yang Anda pakai, karena penomoran bisa berbeda antar edisi.",
+      "Terjemah 'kāfil' sebagai 'orang yang mengasuh': maknanya juga mencakup orang yang menanggung kebutuhan anak yatim. Pastikan Anda setuju dengan pilihan kata ini untuk anak 4–6 tahun.",
+      "Kepekaan tema: pastikan cara menjelaskan kematian ayah ('sudah wafat, sudah kembali kepada Allah') cukup lembut untuk penonton yang mungkin juga yatim.",
+      "Latar scene 1 'ruang kelas': pastikan latar `school` memang menampilkan ruang kelas. Kalau tidak, pakai latar lain yang diizinkan.",
+      "Durasi audio sebenarnya setelah TTS: 379 kata pada tempo ≤1,4 kata/detik bisa di bawah 5 menit. Cek hasil render."
+    ]
+  }
 }

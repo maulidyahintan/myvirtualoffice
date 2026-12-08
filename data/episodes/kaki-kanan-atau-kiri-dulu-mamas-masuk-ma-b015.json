@@ -1,8 +1,8 @@
 {
   "id": "kaki-kanan-atau-kiri-dulu-mamas-masuk-ma-b015",
   "created": "2026-12-08T08:16:52.280Z",
-  "modified": "2026-12-08T08:16:52.280Z",
-  "status": "idea",
+  "modified": "2026-12-08T08:20:56.049Z",
+  "status": "needs_script_approval",
   "idea": {
     "title": "Kaki Kanan atau Kiri Dulu? Mamas Masuk Masjid, Baca \"Allahummaftah Li Abwaba Rahmatik\"",
     "series": "doa-harian",
@@ -17,12 +17,116 @@
     ],
     "hook": "Kaki kanan atau kiri dulu? Mamas mau masuk masjid!"
   },
-  "revisionCount": 0,
+  "revisionCount": 1,
   "log": [
     {
       "time": "2026-12-08T08:16:52.280Z",
       "by": "riset",
       "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-08T08:19:53.451Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-08T08:19:59.133Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-08T08:20:23.673Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-08T08:20:24.532Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-08T08:20:55.184Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-08T08:20:56.049Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
     }
-  ]
+  ],
+  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "script": {
+    "title": "Kaki Kanan atau Kiri Dulu? Doa Masuk Masjid untuk Anak",
+    "summary": "Mamas berdiri di depan pintu masjid dan bingung, kaki mana yang masuk dulu. Ibu mengajarkan: kaki kanan dulu, karena Rasulullah ﷺ suka mendahulukan yang kanan. Lalu Mamas membaca doa masuk masjid, \"Allahummaftah lii abwaaba rahmatik\". Masjid itu rumah Allah, jadi kita masuk dengan sopan.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Kaki kanan atau kiri dulu? Mamas mau masuk masjid!",
+        "visualDirection": "Di halaman masjid yang tenang, Mamas berdiri di depan pintu dengan satu kaki terangkat ragu-ragu, sementara Mochi memiringkan kepala di sampingnya."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Kanan dulu, Mas! Rasulullah shallallahu 'alaihi wa sallam suka mendahulukan yang kanan. Langkahkan kaki kanan, lalu berdoa.",
+        "visualDirection": "Ibu berjongkok di samping Mamas di depan pintu masjid dan menunjuk lembut ke kaki kanannya; Mochi ikut mengangkat kaki depannya dengan lucu."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Allahummaftah lii abwaaba rahmatik.",
+        "visualDirection": "Mamas melangkah masuk dengan kaki kanan ke dalam masjid yang terang dan sejuk, kedua tangan menengadah berdoa."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, ya Allah, bukakanlah pintu-pintu rahmat-Mu. Masjid itu rumah Allah. Kita masuk dengan sopan. Kaki kanan, lalu berdoa, ya!",
+        "visualDirection": "Di dalam masjid yang lapang dan hening, Ibu dan Mamas duduk tenang di atas karpet, cahaya lembut masuk dari jendela."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "doa",
+        "arabicText": "اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ",
+        "latin": "Allahummaftah lii abwaaba rahmatik",
+        "translation": "Ya Allah, bukakanlah untukku pintu-pintu rahmat-Mu.",
+        "source": "HR. Muslim no. 713, dari Abu Humaid atau Abu Usaid radhiyallahu 'anhu"
+      },
+      {
+        "type": "hadits",
+        "arabicText": "كَانَ النَّبِيُّ صلى الله عليه وسلم يُعْجِبُهُ التَّيَمُّنُ فِي تَنَعُّلِهِ وَتَرَجُّلِهِ وَطُهُورِهِ وَفِي شَأْنِهِ كُلِّهِ",
+        "translation": "Nabi ﷺ suka mendahulukan yang kanan saat memakai sandal, menyisir rambut, bersuci, dan dalam semua urusannya.",
+        "source": "HR. al-Bukhari no. 168 dan Muslim no. 268, dari Aisyah radhiyallahu 'anha"
+      },
+      {
+        "type": "hadits",
+        "arabicText": "وَمَا اجْتَمَعَ قَوْمٌ فِي بَيْتٍ مِنْ بُيُوتِ اللَّهِ يَتْلُونَ كِتَابَ اللَّهِ وَيَتَدَارَسُونَهُ بَيْنَهُمْ إِلَّا نَزَلَتْ عَلَيْهِمُ السَّكِينَةُ",
+        "translation": "Tidaklah suatu kaum berkumpul di salah satu rumah Allah (masjid), membaca Kitab Allah dan mempelajarinya bersama, kecuali turun kepada mereka ketenangan. (Dasar penyebutan masjid sebagai rumah Allah.)",
+        "source": "HR. Muslim no. 2699, dari Abu Hurairah radhiyallahu 'anhu"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 9,
+    "notes": [
+      "Lolos. Hook di scene 1 cuma 8 kata dan langsung memancing penasaran. Hook itu dijawab di scene 2, tidak ditahan sampai akhir, jadi tidak clickbait. Naskah ±50 kata, satu konsep, cocok untuk Shorts.",
+      "Pemisahan bacaan Arab sudah benar. Scene 3 hanya berisi lafaz doa latin dan dibacakan Mamas. Artinya baru muncul di scene 4.",
+      "Tidak ada visualisasi Nabi, sahabat, atau malaikat. Rasulullah ﷺ hanya disebut lewat dialog.",
+      "Disarankan (tidak wajib): ubah visual scene 3 'kedua tangan menengadah berdoa' menjadi 'Mamas melangkah masuk dengan kaki kanan sambil membaca doa pelan, tangan di samping badan'. Alasannya, doa masuk masjid tidak dibaca sambil mengangkat tangan. Visual sekarang bisa membuat anak dan orang tua mengira itu bagian dari sunnahnya.",
+      "Disarankan (tidak wajib) untuk usia 1–3: kata 'mendahulukan' di scene 2 bisa diganti yang lebih sederhana. Contohnya: 'Rasulullah shallallahu 'alaihi wa sallam suka yang kanan dulu.'",
+      "Opsional: hook di scene 1 diucapkan Mamas, tapi Mamas menyebut dirinya sendiri dengan kata ganti orang ketiga. Bisa dibuat lebih natural: 'Bu, kaki kanan atau kiri dulu, ya?' (7 kata). Naskah sekarang tetap boleh dipakai.",
+      "Opsional: tambahkan dalil yang khusus soal masuk masjid dengan kaki kanan. Dalil itu adalah atsar Anas: 'Termasuk sunnah, jika engkau masuk masjid, mulailah dengan kaki kanan…' (HR. al-Hakim 1/218 dan al-Baihaqi; dinilai hasan oleh al-Albani dalam ash-Shahihah no. 2478). Tanpa dalil ini, klaim di naskah tetap benar karena berdasar hadits umum at-tayammun."
+    ],
+    "humanCheck": [
+      "Dalil 1 (doa masuk masjid): cek HR. Muslim no. 713, dari Abu Humaid atau Abu Usaid. Teksnya: اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ, latinnya 'Allahummaftah lii abwaaba rahmatik', artinya 'Ya Allah, bukakanlah untukku pintu-pintu rahmat-Mu'. Pastikan nomor hadits sesuai dengan penomoran edisi yang dipakai channel (Fuad Abdul Baqi).",
+      "Dalil 2 (mendahulukan yang kanan): cek HR. al-Bukhari no. 168 dan Muslim no. 268, dari Aisyah. Teksnya: كَانَ النَّبِيُّ صلى الله عليه وسلم يُعْجِبُهُ التَّيَمُّنُ فِي تَنَعُّلِهِ وَتَرَجُّلِهِ وَطُهُورِهِ وَفِي شَأْنِهِ كُلِّهِ. Redaksi di Muslim sedikit berbeda, jadi pastikan teks yang ditampilkan mengikuti redaksi al-Bukhari.",
+      "Dalil 3 (masjid = rumah Allah): cek HR. Muslim no. 2699, dari Abu Hurairah. Potongan teksnya: وَمَا اجْتَمَعَ قَوْمٌ فِي بَيْتٍ مِنْ بُيُوتِ اللَّهِ يَتْلُونَ كِتَابَ اللَّهِ وَيَتَدَارَسُونَهُ بَيْنَهُمْ إِلَّا نَزَلَتْ عَلَيْهِمُ السَّكِينَةُ. Ini potongan dari hadits yang panjang, jadi pastikan pemotongannya tidak mengubah makna.",
+      "Pastikan penulisan latin doa ('Allahummaftah lii abwaaba rahmatik') diucapkan dengan benar oleh suara AI Mamas, termasuk panjang-pendek bacaan dan huruf 'h' pada 'iftah'.",
+      "Pertimbangkan apakah perlu menambahkan dalil yang khusus tentang kaki kanan saat masuk masjid (atsar Anas, HR. al-Hakim; hasan menurut al-Albani). Status atsar ini perlu diverifikasi kalau mau dipakai.",
+      "Cek visual scene 3: jangan sampai ada gerakan mengangkat tangan saat membaca doa masuk masjid.",
+      "Cek visual: Mochi (kucing) ikut sampai pintu masjid. Pastikan Mochi tidak digambarkan masuk ke area shalat dengan cara yang terkesan tidak sopan."
+    ]
+  }
 }

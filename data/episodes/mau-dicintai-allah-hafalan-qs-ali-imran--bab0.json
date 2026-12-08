@@ -1,8 +1,8 @@
 {
   "id": "mau-dicintai-allah-hafalan-qs-ali-imran--bab0",
   "created": "2026-12-07T05:58:23.530Z",
-  "modified": "2026-12-07T05:58:23.530Z",
-  "status": "idea",
+  "modified": "2026-12-08T08:20:51.822Z",
+  "status": "needs_script_approval",
   "idea": {
     "title": "Mau Dicintai Allah? Hafalan QS Ali 'Imran 133–134 untuk Anak",
     "series": "hafalan",
@@ -32,6 +32,89 @@
       "time": "2026-12-07T05:58:23.530Z",
       "by": "riset",
       "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-08T08:20:39.351Z",
+      "by": "dashboard",
+      "message": "Mengambil teks surat"
+    },
+    {
+      "time": "2026-12-08T08:20:50.937Z",
+      "by": "orchestrator",
+      "message": "Mengambil teks Surat Ali 'Imran dari equran.id"
+    },
+    {
+      "time": "2026-12-08T08:20:51.822Z",
+      "by": "orchestrator",
+      "message": "Teks surat siap dicek pemilik channel"
     }
-  ]
+  ],
+  "statusNote": "Teks surat siap dicek pemilik channel",
+  "memorization": {
+    "surahName": "Ali 'Imran",
+    "surahMeaning": "Keluarga Imran",
+    "verses": [
+      {
+        "number": 133,
+        "arabic": "۞ وَسَارِعُوْٓا اِلٰى مَغْفِرَةٍ مِّنْ رَّبِّكُمْ وَجَنَّةٍ عَرْضُهَا السَّمٰوٰتُ وَالْاَرْضُۙ  اُعِدَّتْ لِلْمُتَّقِيْنَۙ",
+        "latin": "Wa sāri‘ū ilā magfiratim mir rabbikum wa jannatin ‘arḍuhas-samāwātu wal-arḍ(u), u‘iddat lil-muttaqīn(a).",
+        "meaning": "Bersegeralah menuju ampunan dari Tuhanmu dan surga (yang) luasnya (seperti) langit dan bumi yang disediakan bagi orang-orang yang bertakwa,",
+        "background": "night-sky",
+        "moods": []
+      },
+      {
+        "number": 134,
+        "arabic": "الَّذِيْنَ يُنْفِقُوْنَ فِى السَّرَّۤاءِ وَالضَّرَّۤاءِ وَالْكٰظِمِيْنَ الْغَيْظَ وَالْعَافِيْنَ عَنِ النَّاسِۗ وَاللّٰهُ يُحِبُّ الْمُحْسِنِيْنَۚ ",
+        "latin": "Al-lażīna yunfiqūna fis-sarrā'i waḍ-ḍarrā'i wal-kāẓimīnal gaiẓa wal-‘āfīna ‘anin-nās(i), wallāhu yuḥibbul-muḥsinīn(a).",
+        "meaning": "(yaitu) orang-orang yang selalu berinfak, baik di waktu lapang maupun sempit, orang-orang yang mengendalikan kemurkaannya, dan orang-orang yang memaafkan (kesalahan) orang lain. Allah mencintai orang-orang yang berbuat kebaikan.",
+        "background": "night-sky",
+        "moods": []
+      }
+    ]
+  },
+  "script": {
+    "title": "Hafalan Surat Ali 'Imran (ayat 133–134)",
+    "summary": "Surat ke-3 (Keluarga Imran), 200 ayat. Tiap ayat dibaca 1x.",
+    "scenes": [
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Wa sāri‘ū ilā magfiratim mir rabbikum wa jannatin ‘arḍuhas-samāwātu wal-arḍ(u), u‘iddat lil-muttaqīn(a).",
+        "visualDirection": "Bersegeralah menuju ampunan dari Tuhanmu dan surga (yang) luasnya (seperti) langit dan bumi yang disediakan bagi orang-orang yang bertakwa,"
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Al-lażīna yunfiqūna fis-sarrā'i waḍ-ḍarrā'i wal-kāẓimīnal gaiẓa wal-‘āfīna ‘anin-nās(i), wallāhu yuḥibbul-muḥsinīn(a).",
+        "visualDirection": "(yaitu) orang-orang yang selalu berinfak, baik di waktu lapang maupun sempit, orang-orang yang mengendalikan kemurkaannya, dan orang-orang yang memaafkan (kesalahan) orang lain. Allah mencintai orang-orang yang berbuat kebaikan."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "۞ وَسَارِعُوْٓا اِلٰى مَغْفِرَةٍ مِّنْ رَّبِّكُمْ وَجَنَّةٍ عَرْضُهَا السَّمٰوٰتُ وَالْاَرْضُۙ  اُعِدَّتْ لِلْمُتَّقِيْنَۙ",
+        "latin": "Wa sāri‘ū ilā magfiratim mir rabbikum wa jannatin ‘arḍuhas-samāwātu wal-arḍ(u), u‘iddat lil-muttaqīn(a).",
+        "translation": "Bersegeralah menuju ampunan dari Tuhanmu dan surga (yang) luasnya (seperti) langit dan bumi yang disediakan bagi orang-orang yang bertakwa,",
+        "source": "QS. Ali 'Imran: 133"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "الَّذِيْنَ يُنْفِقُوْنَ فِى السَّرَّۤاءِ وَالضَّرَّۤاءِ وَالْكٰظِمِيْنَ الْغَيْظَ وَالْعَافِيْنَ عَنِ النَّاسِۗ وَاللّٰهُ يُحِبُّ الْمُحْسِنِيْنَۚ ",
+        "latin": "Al-lażīna yunfiqūna fis-sarrā'i waḍ-ḍarrā'i wal-kāẓimīnal gaiẓa wal-‘āfīna ‘anin-nās(i), wallāhu yuḥibbul-muḥsinīn(a).",
+        "translation": "(yaitu) orang-orang yang selalu berinfak, baik di waktu lapang maupun sempit, orang-orang yang mengendalikan kemurkaannya, dan orang-orang yang memaafkan (kesalahan) orang lain. Allah mencintai orang-orang yang berbuat kebaikan.",
+        "source": "QS. Ali 'Imran: 134"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 10,
+    "notes": [
+      "Teks diambil otomatis dari equran.id (Kemenag RI), tidak ditulis AI."
+    ],
+    "humanCheck": [
+      "Cocokkan teks Arab & harakat dengan mushaf kamu.",
+      "Pastikan rentang ayat sesuai yang ingin dihafalkan."
+    ]
+  }
 }

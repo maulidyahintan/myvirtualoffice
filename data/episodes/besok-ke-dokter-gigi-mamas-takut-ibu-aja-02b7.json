@@ -1,7 +1,7 @@
 {
   "id": "besok-ke-dokter-gigi-mamas-takut-ibu-aja-02b7",
   "created": "2026-11-22T00:55:23.185Z",
-  "modified": "2026-12-04T12:32:20.409Z",
+  "modified": "2026-12-08T08:25:26.820Z",
   "status": "needs_video_approval",
   "idea": {
     "title": "Besok ke Dokter Gigi! Mamas Takut, Ibu Ajak Bilang \"Hasbunallah wa Ni'mal Wakil\"",
@@ -226,6 +226,21 @@
     },
     {
       "time": "2026-12-04T12:32:20.409Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-08T08:18:28.678Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-08T08:18:29.437Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-08T08:25:26.820Z",
       "by": "video-creator",
       "message": "Video siap ditonton & disetujui"
     }
@@ -1374,6 +1389,6 @@
         }
       }
     ],
-    "time": "2026-12-04T12:32:20.407Z"
+    "time": "2026-12-08T08:25:26.820Z"
   }
 }
