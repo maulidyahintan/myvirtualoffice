@@ -47,7 +47,7 @@ export interface Stroke {
   drawn: boolean;
 }
 
-function ellipseLoop(cx: number, cy: number, radius: (angle: number) => { rx: number; ry: number }, samples: number): Point[] {
+export function ellipseLoop(cx: number, cy: number, radius: (angle: number) => { rx: number; ry: number }, samples: number): Point[] {
   return Array.from({ length: samples + 1 }, (_, i) => {
     const angle = (i / samples) * 2 * Math.PI;
     const { rx, ry } = radius(angle);
@@ -79,14 +79,14 @@ export const STROKES: readonly Stroke[] = [
 
 const segmentLength = (a: Point, b: Point): number => Math.hypot(b.x - a.x, b.y - a.y);
 
-function strokeLength(points: readonly Point[]): number {
+export function strokeLength(points: readonly Point[]): number {
   return points.slice(1).reduce((sum, p, i) => sum + segmentLength(points[i], p), 0);
 }
 
 const TOTAL_LENGTH = STROKES.reduce((sum, s) => sum + strokeLength(s.points), 0);
 
 /** The start of a polyline up to `length` along it. */
-function truncate(points: readonly Point[], length: number): Point[] {
+export function truncate(points: readonly Point[], length: number): Point[] {
   const out: Point[] = [points[0]];
   let left = length;
   for (let i = 1; i < points.length && left > 0; i++) {

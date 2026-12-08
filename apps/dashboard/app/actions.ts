@@ -1068,7 +1068,8 @@ async function startActionJob(form: FormData, command: string, change: Parameter
   markStarting(marker);
   updateActionRequest(name, change);
   runOfficeCommand([command, name], marker);
-  revalidatePath('/action-requests');
+  // No revalidatePath here: a revalidating action re-renders the page as a navigation that scrolls to the top.
+  // The page's StayInPlaceForm refreshes it with router.refresh(), which keeps the owner's scroll position.
 }
 
 /** Let the Director redo a scene with an action that was just built for it. */

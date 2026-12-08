@@ -1,7 +1,7 @@
 {
   "id": "kenapa-ya-anak-harus-ketuk-pintu-kamar-a-33b1",
   "created": "2026-11-27T01:15:29.887Z",
-  "modified": "2026-12-06T08:33:05.871Z",
+  "modified": "2026-12-08T07:57:13.039Z",
   "status": "scheduled",
   "idea": {
     "title": "Kenapa Ya Anak Harus Ketuk Pintu Kamar Ayah-Ibu di Tiga Waktu? (QS An-Nur 58)",
@@ -191,6 +191,16 @@
       "time": "2026-12-06T08:33:05.871Z",
       "by": "channel-manager",
       "message": "Terjadwal di Facebook 2026-12-07T11:30:00.000Z: https://www.facebook.com/reel/1146822918249667"
+    },
+    {
+      "time": "2026-12-08T07:57:13.039Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"knocking-door\" sudah tersedia untuk adegan 1; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-08T07:57:13.039Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"knocking-door\" sudah tersedia untuk adegan 4; klik \"Pakai di adegan\" di halaman Aksi Baru"
     }
   ],
   "statusNote": "Terjadwal tayang 2026-12-07T11:30:00.000Z",

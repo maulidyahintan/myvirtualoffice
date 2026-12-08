@@ -28,6 +28,7 @@ import { MochiPushingToyCar } from './ToyCarUnderSofa';
 import { patPaw, peekPose, type PawOffset } from './pushingToyCar';
 import { MochiChasingLeaf } from './FloatingLeaf';
 import { MochiSneezingAndRolling } from './SneezingCat';
+import { MochiPawingAtTv } from './TvScreen';
 import { MochiCoveringHead } from './MochiCoveringHead';
 import { leafHop, swipePaw } from './chasingLeaf';
 import { DrinkingTongue, MochiDrinkingFromBowl } from './WaterBowl';
@@ -72,6 +73,8 @@ interface MochiPoseProps {
   headTiltDeg?: number;
   /** extra bow of the head (rig px, positive = down) */
   headBowPx?: number;
+  /** front paw raised by the caller (e.g. patting the TV screen), instead of the action's own paw */
+  frontPaw?: PawOffset;
 }
 
 /** Ekor dari beberapa ruas yang bergelombang seperti ekor kucing sungguhan. */
@@ -292,6 +295,17 @@ export const Mochi: React.FC<RigProps & MochiPoseProps> = (r) => {
       />
     );
   }
+  if (r.action === 'pawing-at-tv-screen') {
+    return (
+      <MochiPawingAtTv
+        f={f}
+        elapsed={r.actionFrames ?? 0}
+        renderMochi={(pose) => (
+          <Mochi {...r} action={undefined} jalan={null} lihatX={-1} frontPaw={pose.paw} headTiltDeg={pose.headTiltDeg} />
+        )}
+      />
+    );
+  }
   const main = r.action === 'playing';
   const g = warna.garis;
   const kaget = expression === 'surprised';
@@ -321,7 +335,7 @@ export const Mochi: React.FC<RigProps & MochiPoseProps> = (r) => {
   const head = actionHead(r.action, elapsed);
   const pushing = r.action === 'pushing-toy-car';
   // pushing the toy car: the front paw pats the car, the eyes follow it to the sofa on the left
-  const paw = actionPaw(r.action, elapsed);
+  const paw = r.frontPaw ?? actionPaw(r.action, elapsed);
   const lookX = pushing || chasing ? -1 : r.lihatX;
 
   const body = (

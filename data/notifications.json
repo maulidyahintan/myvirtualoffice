@@ -1,12 +1,39 @@
 [
   {
+    "id": "da30496f-9aa0-45e5-a3cb-e7caaff6e469",
+    "time": "2026-12-08T08:00:39.854Z",
+    "kind": "error",
+    "title": "Aksi \"ducking-under-desk\" belum bisa digabung",
+    "message": "Belum bisa digabung: Auto-merging packages/agents/prompts/sutradara.md\nAuto-merging packages/shared/src/channel.test.ts\nCONFLICT (content): Merge conflict in packages/shared/src/channel.test.ts\nAuto-merging packages/shared/src/channel.ts\nAuto-merging packages/shared/src/constants.ts\nCONFLICT (conten",
+    "link": "/action-requests",
+    "read": false
+  },
+  {
+    "id": "9c6484ad-a46e-42af-a384-19bdb5dea124",
+    "time": "2026-12-07T13:42:21.518Z",
+    "kind": "error",
+    "title": "Gagal membuat aksi baru \"brushing-teeth\"",
+    "message": "Hasil pembuat aksi tidak sesuai format: [\n  {\n    \"expected\": \"object\",\n    \"code\": \"invalid_type\",\n    \"path\": [],\n    \"message\": \"Invalid input: expected object, received undefined\"\n  }\n]",
+    "link": "/action-requests",
+    "read": false
+  },
+  {
+    "id": "b2878300-3297-4830-96ae-d512cdeab7c1",
+    "time": "2026-12-07T13:42:09.555Z",
+    "kind": "error",
+    "title": "Gagal membuat aksi baru \"putting-toys-in-box\"",
+    "message": "Hasil pembuat aksi tidak sesuai format: [\n  {\n    \"expected\": \"object\",\n    \"code\": \"invalid_type\",\n    \"path\": [],\n    \"message\": \"Invalid input: expected object, received undefined\"\n  }\n]",
+    "link": "/action-requests",
+    "read": true
+  },
+  {
     "id": "fe834963-31c4-4358-805f-ce6ef6d7fd60",
     "time": "2026-12-07T13:32:08.775Z",
     "kind": "error",
     "title": "Aksi \"ducking-under-desk\" belum bisa digabung",
     "message": "Belum bisa digabung: error: Your local changes to the following files would be overwritten by merge:\n\tpackages/agents/prompts/sutradara.md\n\tpackages/shared/src/constants.ts\n\tpackages/video/src/SceneView.tsx\nPlease commit your changes or stash them before you merge.\nAborting\nMerge with strategy ort f",
     "link": "/action-requests",
-    "read": false
+    "read": true
   },
   {
     "id": "74156e71-0512-43fc-a523-5f716b34c8e4",
@@ -15,7 +42,7 @@
     "title": "Aksi \"writing-schedule\" belum bisa digabung",
     "message": "Belum bisa digabung: error: Your local changes to the following files would be overwritten by merge:\n\tpackages/agents/prompts/sutradara.md\n\tpackages/shared/src/constants.ts\n\tpackages/video/src/SceneView.tsx\nPlease commit your changes or stash them before you merge.\nAborting\nMerge with strategy ort f",
     "link": "/action-requests",
-    "read": false
+    "read": true
   },
   {
     "id": "32fe6f52-db3d-4635-93e7-4fe54588859d",

@@ -129,6 +129,10 @@ oleh template animasi Remotion milik channel.
     berhenti, badannya gemetar pelan dengan tetes air menetes dari bulunya, lalu mengeong lirih "meong..."; cocok
     di night-storm / rainy-window / house-front / yard saat Mochi tersesat kehujanan dan mencari jalan pulang;
     sekali jalan, pakai `at` supaya eongannya pas dengan kalimatnya; pakai expression "sad"),
+    `pawing-at-tv-screen` (Mochi melompat ke depan televisi, berdiri dengan kaki belakang dan menepuk-nepuk gambar
+    bola di layar dengan kaki depan, lalu duduk lagi dan memiringkan kepala dengan bingung karena bolanya tidak bisa
+    ditangkap; televisi dan tanda tanya kecil ikut tergambar, cocok di living-room saat Mochi ikut menonton; sekali
+    jalan, pakai `at` supaya tepukannya pas dengan kalimatnya; pakai expression "calm"),
     `covering-head-with-paws` (meringkuk di ujung kasur dengan ekor melingkar, pelan-pelan menutup kepalanya dengan
     kedua kaki depan seperti latihan berlindung saat gempa, sesekali mengangkat satu kaki dan mengintip lucu dari
     selanya; cocok di bedroom-night / bedroom-storm saat belajar berlindung waktu gempa atau saat Mochi takut;
@@ -174,6 +178,11 @@ oleh template animasi Remotion milik channel.
   sampai gambar bunga muncul sedikit demi sedikit, sesekali mengangkat kepala melihat objek yang digambar lalu
   menggambar lagi; kertas dan krayonnya ikut tergambar). Paling cocok di garden/yard; pakai expression
   "happy"/"calm"; cocok saat menggambar ciptaan Allah, bermain tenang, atau tekun berkarya.
+- Mamas saja: `writing-schedule` (duduk bersila di karpet di samping Ibu, menggambar jadwal di kertas besar dengan
+  krayon warna-warni: televisi, bola, sapu, lalu Al-Qur'an, tiap gambar diberi coretan tulisan kecil; sesudah tiap
+  gambar menoleh ke Ibu sambil mengangguk pelan; karpet, kertas, dan krayonnya ikut tergambar). Paling cocok di
+  living-room bersama Ibu; pakai expression "happy"/"calm"; cocok saat belajar membagi waktu antara menonton,
+  bermain, membantu beres-beres, dan mengaji.
 - Mamas saja: `pointing-at-bee` (sedikit membungkuk penasaran sambil menunjuk lebah kecil yang hinggap di bunga di
   depannya; lebah lalu terbang pelan memutari bunga dan jari Mamas mengikutinya; bunga dan lebahnya ikut tergambar).
   Cocok di garden, yard, atau playground saat Mamas menemukan dan mengagumi ciptaan Allah; pakai expression
@@ -231,6 +240,19 @@ oleh template animasi Remotion milik channel.
   di sebelah kanannya, badan condong ke arah TV dan sesekali bergoyang kecil karena senang; sofa dan TV-nya IKUT
   TERGAMBAR, expression "happy"). Cocok di living-room untuk cerita Mamas keasyikan menonton sampai lupa waktu
   (misal lupa shalat atau dipanggil Ibu), sebelum belajar membagi waktu.
+- Mamas saja: `peeking-into-box-sneakily` (berdiri di depan kotak kue di atas bangku kecil, melirik ke kanan dan ke
+  kiri dengan hati-hati seolah takut ketahuan, lalu pelan-pelan membuka tutupnya sedikit demi sedikit dan mengintip ke
+  dalam; kotak kue dan bangkunya IKUT TERGAMBAR, expression "thinking" atau "surprised"). Cocok di kitchen atau
+  living-room untuk cerita Mamas tergoda mengambil kue tanpa izin, sebelum belajar meminta izin dan jujur.
+- Mamas saja: `knocking-door` (berdiri di depan pintu kamar yang tertutup di sebelah kanannya, mengangkat tangan
+  kanan dan mengetuk pelan tiga kali dengan buku jari, "tok, tok, tok", sambil sedikit menunduk sopan, lalu
+  menurunkan tangan ke samping badan dan menunggu; pintunya IKUT TERGAMBAR, pakai `at` supaya ketukannya pas,
+  expression "calm"). Cocok di living-room untuk cerita adab meminta izin (mengetuk pintu dan mengucap salam)
+  sebelum masuk kamar Ibu atau Ayah.
+- Mamas saja: `catching-falling-cake` (sepotong kue terlempar keluar dari kotak kue terbuka di atas bangku kecil di
+  sebelah kanannya, Mamas cepat menjulurkan kedua tangan dan menangkapnya sebelum jatuh, lalu menghela napas lega;
+  kotak dan kuenya IKUT TERGAMBAR, expression "happy" atau "surprised"). Cocok di kitchen atau living-room untuk
+  cerita menjaga makanan agar tidak terbuang (mubazir), lalu bersyukur "Alhamdulillah".
 - **Aksi belum ada?** Kalau narasi menceritakan gerakan yang tidak ada di daftar aksi (misal Mamas merobek
   kertas, melempar bola ke atas, mengayuh sepeda), JANGAN diam-diam memakai aksi yang tidak cocok. Isi
   `requestedAction` di adegan itu: `name` = id kebab-case bahasa Inggris (misal "tearing-paper"), `character`,

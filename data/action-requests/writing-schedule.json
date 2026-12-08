@@ -10,11 +10,9 @@
       "scene": 12
     }
   ],
-  "status": "ready",
+  "status": "approved",
   "created": "2026-12-07T06:28:04.666Z",
-  "updated": "2026-12-07T13:31:52.530Z",
-  "note": "Belum bisa digabung: error: Your local changes to the following files would be overwritten by merge:\n\tpackages/agents/prompts/sutradara.md\n\tpackages/shared/src/constants.ts\n\tpackages/video/src/SceneView.tsx\nPlease commit your changes or stash them before you merge.\nAborting\nMerge with strategy ort failed.",
-  "branch": "action/writing-schedule",
-  "sample": "aksi-writing-schedule.mp4",
-  "problem": "Belum bisa digabung: error: Your local changes to the following files would be overwritten by merge:\n\tpackages/agents/prompts/sutradara.md\n\tpackages/shared/src/constants.ts\n\tpackages/video/src/SceneView.tsx\nPlease commit your changes or stash them before you merge.\nAborting\nMerge with strategy ort failed."
+  "updated": "2026-12-08T07:58:28.273Z",
+  "note": "Sudah digabung ke proyek dan siap dipakai Sutradara.",
+  "sample": "aksi-writing-schedule.mp4"
 }

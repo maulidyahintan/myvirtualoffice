@@ -1,6 +1,9 @@
 import Link from 'next/link';
 import {
+  ACTION_REQUEST_GROUP_LABEL,
+  ACTION_REQUEST_GROUPS,
   ACTION_REQUEST_STATUS_LABEL,
+  groupActionRequests,
   getEpisode,
   isBusy,
   listActionRequests,
@@ -13,6 +16,7 @@ import {
 import { approveAction, buildAction, rejectAction, applyNewAction } from '../actions';
 import { AutoRefresh } from '@/components/AutoRefresh';
 import { SubmitButton } from '@/components/SubmitButton';
+import { StayInPlaceForm } from '@/components/StayInPlaceForm';
 
 export const dynamic = 'force-dynamic';
 
@@ -34,6 +38,15 @@ function sceneOf(id: string, scene: number) {
   }
 }
 
+/** Whether an episode still waits to air; a deleted one no longer waits for anything. */
+function isEpisodeWaiting(id: string): boolean {
+  try {
+    return getEpisode(id).status !== 'published';
+  } catch {
+    return false; // the episode was deleted after it asked for the action
+  }
+}
+
 function episodeTitle(id: string): string {
   try {
     const ep = getEpisode(id);
@@ -45,10 +58,10 @@ function episodeTitle(id: string): string {
 }
 
 const NamedForm: React.FC<{ action: (form: FormData) => Promise<void>; name: string; children: React.ReactNode }> = ({ action, name, children }) => (
-  <form action={action}>
+  <StayInPlaceForm action={action}>
     <input type="hidden" name="nama" value={name} />
     {children}
-  </form>
+  </StayInPlaceForm>
 );
 
 function RequestActions({ request, busy }: { request: ActionRequest; busy: boolean }) {
@@ -139,7 +152,8 @@ function RequestCard({ request }: { request: ActionRequest }) {
 export default function NewActionsPage() {
   const requests = listActionRequests();
   const running = requests.some((r) => r.status === 'building' || isBusy(`aksi-${r.name}`));
-  const open = requests.filter((r) => r.status !== 'rejected');
+  const groups = groupActionRequests(requests, isEpisodeWaiting);
+  const hasOpenRequests = ACTION_REQUEST_GROUPS.some((group) => groups[group].length > 0);
   return (
     <div className="stack">
       <div className="row" style={{ justifyContent: 'space-between' }}>
@@ -152,10 +166,19 @@ export default function NewActionsPage() {
         </div>
         <AutoRefresh aktif={running} detik={8} />
       </div>
-      {open.length === 0 ? (
-        <div className="panel muted">Belum ada permintaan aksi baru. Sutradara menambahkannya ke sini saat sebuah adegan butuh gerakan yang belum ada.</div>
+      {hasOpenRequests ? (
+        ACTION_REQUEST_GROUPS.filter((group) => groups[group].length > 0).map((group) => (
+          <section key={group} className="stack" aria-labelledby={`grup-${group}`}>
+            <h2 id={`grup-${group}`} style={{ margin: '8px 0 0' }}>
+              {ACTION_REQUEST_GROUP_LABEL[group]} <span className="muted kecil">({groups[group].length})</span>
+            </h2>
+            {groups[group].map((request) => (
+              <RequestCard key={request.name} request={request} />
+            ))}
+          </section>
+        ))
       ) : (
-        open.map((request) => <RequestCard key={request.name} request={request} />)
+        <div className="panel muted">Belum ada permintaan aksi baru. Sutradara menambahkannya ke sini saat sebuah adegan butuh gerakan yang belum ada.</div>
       )}
     </div>
   );

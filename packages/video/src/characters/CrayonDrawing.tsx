@@ -62,10 +62,10 @@ export const CrayonDrawing: React.FC<{ k: ChildPalette; elapsed: number }> = ({ 
 );
 
 /** The crayon in the front hand, its tip leaning down onto the paper (drawn from the grip under the palm). */
-export const Crayon: React.FC = () => (
+export const Crayon: React.FC<{ color?: string }> = ({ color = CRAYON_COLOR }) => (
   <g transform={`rotate(${CRAYON_TILT_DEG})`}>
-    <rect x={-CRAYON_WIDTH_PX / 2} y={CRAYON_TIP_LENGTH_PX - CRAYON_LENGTH_PX} width={CRAYON_WIDTH_PX} height={CRAYON_LENGTH_PX - 4} rx={2} fill={CRAYON_COLOR} />
+    <rect x={-CRAYON_WIDTH_PX / 2} y={CRAYON_TIP_LENGTH_PX - CRAYON_LENGTH_PX} width={CRAYON_WIDTH_PX} height={CRAYON_LENGTH_PX - 4} rx={2} fill={color} />
     <rect x={-CRAYON_WIDTH_PX / 2} y={CRAYON_TIP_LENGTH_PX - CRAYON_LENGTH_PX + 6} width={CRAYON_WIDTH_PX} height={8} fill={CRAYON_WRAPPER} />
-    <path d={`M${-CRAYON_WIDTH_PX / 2} ${CRAYON_TIP_LENGTH_PX - 4} L${CRAYON_WIDTH_PX / 2} ${CRAYON_TIP_LENGTH_PX - 4} L0 ${CRAYON_TIP_LENGTH_PX} Z`} fill={CRAYON_COLOR} />
+    <path d={`M${-CRAYON_WIDTH_PX / 2} ${CRAYON_TIP_LENGTH_PX - 4} L${CRAYON_WIDTH_PX / 2} ${CRAYON_TIP_LENGTH_PX - 4} L0 ${CRAYON_TIP_LENGTH_PX} Z`} fill={color} />
   </g>
 );

@@ -1,5 +1,12 @@
 import { describe, expect, it } from 'vitest';
-import { actionSlug, mergeActionRequest, sceneUsesAction, type ActionRequest } from './actionRequests.ts';
+import {
+  actionRequestGroup,
+  actionSlug,
+  groupActionRequests,
+  mergeActionRequest,
+  sceneUsesAction,
+  type ActionRequest,
+} from './actionRequests.ts';
 
 const NOW = '2026-11-14T10:00:00.000Z';
 
@@ -50,5 +57,45 @@ describe('sceneUsesAction', () => {
   it('is false for a scene without it, or no scene at all', () => {
     expect(sceneUsesAction({ actions: [] }, 'swinging')).toBe(false);
     expect(sceneUsesAction(undefined, 'swinging')).toBe(false);
+  });
+});
+
+describe('actionRequestGroup', () => {
+  const waiting = (id: string) => id === 'ep-waiting';
+  const at = (status: ActionRequest['status'], ...episodeIds: string[]) => ({
+    status,
+    scenes: episodeIds.map((episodeId) => ({ episodeId, scene: 1 })),
+  });
+
+  it('puts approved actions in "used" and built ones in "preview"', () => {
+    expect(actionRequestGroup(at('approved', 'ep-aired'), waiting)).toBe('used');
+    expect(actionRequestGroup(at('ready', 'ep-aired'), waiting)).toBe('preview');
+  });
+
+  it('hides rejected requests', () => {
+    expect(actionRequestGroup(at('rejected', 'ep-waiting'), waiting)).toBeUndefined();
+  });
+
+  it('splits unbuilt requests by whether any of their episodes still waits to air', () => {
+    for (const status of ['requested', 'building', 'failed'] as const) {
+      expect(actionRequestGroup(at(status, 'ep-aired', 'ep-waiting'), waiting)).toBe('notBuiltWaiting');
+      expect(actionRequestGroup(at(status, 'ep-aired'), waiting)).toBe('notBuiltAired');
+    }
+  });
+});
+
+describe('groupActionRequests', () => {
+  it('keeps the original order inside each section', () => {
+    const requests = [
+      { name: 'a', status: 'ready' as const, scenes: [] },
+      { name: 'b', status: 'approved' as const, scenes: [] },
+      { name: 'c', status: 'ready' as const, scenes: [] },
+      { name: 'd', status: 'rejected' as const, scenes: [] },
+    ];
+    const groups = groupActionRequests(requests, () => true);
+    expect(groups.preview.map((r) => r.name)).toEqual(['a', 'c']);
+    expect(groups.used.map((r) => r.name)).toEqual(['b']);
+    expect(groups.notBuiltWaiting).toEqual([]);
+    expect(groups.notBuiltAired).toEqual([]);
   });
 });

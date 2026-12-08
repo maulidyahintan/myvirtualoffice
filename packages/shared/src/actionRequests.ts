@@ -86,6 +86,45 @@ export function mergeActionRequest(
   };
 }
 
+/** The sections of the new-actions page, most urgent for the owner first. */
+export const ACTION_REQUEST_GROUPS = ['preview', 'notBuiltWaiting', 'notBuiltAired', 'used'] as const;
+export type ActionRequestGroup = (typeof ACTION_REQUEST_GROUPS)[number];
+
+export const ACTION_REQUEST_GROUP_LABEL: Record<ActionRequestGroup, string> = {
+  preview: '🎞️ Sudah ada preview',
+  notBuiltWaiting: '🛠️ Belum dibuat · episodenya belum tayang',
+  notBuiltAired: '📺 Belum dibuat · episodenya sudah tayang',
+  used: '✅ Sudah dipakai',
+};
+
+/**
+ * Which section a request belongs to, or undefined for rejected ones (hidden).
+ * A request not built yet counts as "aired" only when none of its episodes is still waiting to air,
+ * so building it can no longer help a video on its way out.
+ */
+export function actionRequestGroup(
+  request: Pick<ActionRequest, 'status' | 'scenes'>,
+  isEpisodeWaiting: (episodeId: string) => boolean,
+): ActionRequestGroup | undefined {
+  if (request.status === 'rejected') return undefined;
+  if (request.status === 'approved') return 'used';
+  if (request.status === 'ready') return 'preview';
+  return request.scenes.some((ref) => isEpisodeWaiting(ref.episodeId)) ? 'notBuiltWaiting' : 'notBuiltAired';
+}
+
+/** Requests split into page sections, keeping their order inside each section. */
+export function groupActionRequests<T extends Pick<ActionRequest, 'status' | 'scenes'>>(
+  requests: T[],
+  isEpisodeWaiting: (episodeId: string) => boolean,
+): Record<ActionRequestGroup, T[]> {
+  const groups: Record<ActionRequestGroup, T[]> = { preview: [], notBuiltWaiting: [], notBuiltAired: [], used: [] };
+  for (const request of requests) {
+    const group = actionRequestGroup(request, isEpisodeWaiting);
+    if (group) groups[group].push(request);
+  }
+  return groups;
+}
+
 // ---- store: data/action-requests/<name>.json
 
 const dir = () => {

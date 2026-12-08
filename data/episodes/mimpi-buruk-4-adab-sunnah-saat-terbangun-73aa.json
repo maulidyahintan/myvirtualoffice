@@ -1,0 +1,388 @@
+{
+  "id": "mimpi-buruk-4-adab-sunnah-saat-terbangun-73aa",
+  "created": "2026-12-08T08:10:25.929Z",
+  "modified": "2026-12-08T08:13:14.681Z",
+  "status": "scheduled",
+  "idea": {
+    "title": "Mimpi Buruk? 4 Adab Sunnah Saat Terbangun untuk Anak",
+    "series": "kenapa-ya",
+    "age": "7-10",
+    "moralMessage": "Mimpi buruk datang dari setan dan tidak bisa mencelakakan kita. Kalau terbangun karena mimpi buruk, kita meludah ringan ke kiri 3 kali, berlindung kepada Allah, tidak menceritakannya, lalu pindah posisi tidur. Dalilnya HR. al-Bukhari no. 6995 dan Muslim no. 2261 dari Abu Qatadah, serta HR. Muslim no. 2262 dari Jabir. Hati jadi tenang karena Allah yang menjaga.",
+    "format": "short",
+    "reason": "Pencarian 'anak mimpi buruk' kuat: Shorts 'Dzikir Harianku' ±4.494 views/hari, PRADAN ±2.065/hari. Semuanya Shorts ≤30 detik yang hanya membacakan teks doa. Belum ada yang menjelaskan 4 langkah sunnah lewat cerita. Tema tidur/takut adalah pemenang kita ('Takut Gelap' retensi 79%, 28 subscriber). Episode standard menambah jam tonton YPP dan bisa dipasangkan dengan ide Shorts 'Mamas Mimpi Buruk!' yang sudah ada di antrean. Latar: bedroom-night, night-sky.",
+    "references": [
+      "https://www.youtube.com/watch?v=HEjGWrN6cuI",
+      "https://www.youtube.com/watch?v=G7izNgrTJXU",
+      "https://www.youtube.com/watch?v=dSkkLP-eTVg",
+      "HR. al-Bukhari no. 6995; HR. Muslim no. 2261, 2262"
+    ]
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-12-08T08:10:25.929Z",
+      "by": "sutradara",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-08T08:10:25.940Z",
+      "by": "sutradara",
+      "message": "Shorts pilihan dari episode mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282: adegan 10, 11, 12. Dipilih pemilik channel. Potongan ini langsung menjawab pertanyaan judul video asli (kenapa mimpi buruk tidak perlu diceritakan) dan merangkum empat langkah sunnah yang praktis dan mudah ditiru anak saat terbangun karena mimpi buruk."
+    },
+    {
+      "time": "2026-12-08T08:10:25.941Z",
+      "by": "sutradara",
+      "message": "Menunggu giliran render"
+    },
+    {
+      "time": "2026-12-08T08:10:25.944Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-08T08:11:08.914Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-08T08:12:45.020Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-08 18:30"
+    },
+    {
+      "time": "2026-12-08T08:12:49.734Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-08T08:12:57.038Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-12-08T08:12:57.038Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-08T11:30:00.000Z"
+    },
+    {
+      "time": "2026-12-08T08:12:57.040Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-12-08T08:13:14.681Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-12-08T11:30:00.000Z: https://www.facebook.com/reel/2234156247166022"
+    }
+  ],
+  "source": {
+    "id": "mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282",
+    "scenes": [
+      9,
+      10,
+      11
+    ]
+  },
+  "script": {
+    "title": "Mimpi Buruk? 4 Adab Sunnah Saat Terbangun untuk Anak",
+    "summary": "Tengah malam, Mamas terbangun karena mimpi dikejar monster. Ia ingin menceritakan semuanya, juga kepada Ali besok, dan tidak mau tidur lagi. Ibu menjelaskan dengan lembut. Mimpi buruk datang dari setan dan tidak bisa mencelakakan kita. Rasulullah ﷺ mengajarkan empat langkah: meniup ringan ke kiri tiga kali, berlindung kepada Allah, tidak menceritakannya, lalu pindah posisi tidur. Mamas mempraktikkannya dan bisa tidur lagi dengan tenang karena Allah yang menjaga.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Rasulullah berpesan, mimpi buruk jangan diceritakan kepada siapa pun. Coba pikir, Mas. Kalau Mamas cerita ke Ali, Mamas jadi ingat lagi rasa takutnya. Ali juga bisa ikut takut. Lebih baik kita lupakan saja.",
+        "visualDirection": "Kamar, Ibu mengusap kepala Mamas dengan lembut, suasana mulai tenang."
+      },
+      {
+        "type": "question",
+        "speaker": "narrator",
+        "narration": "Nah, adik-adik, kalau terbangun karena mimpi buruk, apa yang sebaiknya Mamas lakukan?",
+        "visualDirection": "Langit malam yang tenang dengan bulan sabit dan bintang berkelip pelan."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Rasulullah mengajarkan empat langkah. Pertama, tiup ringan ke kiri tiga kali, seperti meludah kecil tanpa banyak ludah. Kedua, berlindung kepada Allah dari setan, tiga kali. Ketiga, jangan ceritakan mimpinya. Keempat, pindah posisi tidur.",
+        "visualDirection": "Kamar, Ibu menghitung dengan jari satu sampai empat, Mamas memperhatikan dengan serius."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "hadits",
+        "arabicText": "الرُّؤْيَا الصَّالِحَةُ مِنَ اللَّهِ، وَالْحُلُمُ مِنَ الشَّيْطَانِ، فَإِذَا حَلَمَ أَحَدُكُمْ حُلُمًا يَخَافُهُ فَلْيَبْصُقْ عَنْ يَسَارِهِ، وَلْيَتَعَوَّذْ بِاللَّهِ مِنْ شَرِّهَا، فَإِنَّهَا لَا تَضُرُّهُ",
+        "latin": "Ar-ru'yash-shāliḥatu minallāh, wal-ḥulmu minasy-syaithān, fa idzā ḥalama aḥadukum ḥulman yakhāfuhu falyabshuq 'an yasārihi, walyata'awwadz billāhi min syarrihā, fa innahā lā tadhurruhu.",
+        "translation": "Mimpi yang baik datang dari Allah, dan mimpi buruk datang dari setan. Jika salah seorang dari kalian bermimpi sesuatu yang ia takuti, hendaklah ia meludah (meniup ringan) ke kirinya dan berlindung kepada Allah dari keburukannya, karena mimpi itu tidak akan mencelakakannya.",
+        "source": "HR. al-Bukhari no. 6995, dari Abu Qatadah radhiyallahu 'anhu"
+      },
+      {
+        "type": "hadits",
+        "arabicText": "فَإِنْ رَأَى رُؤْيَا حَسَنَةً فَلْيُبْشِرْ وَلَا يُخْبِرْ إِلَّا مَنْ يُحِبُّ، وَإِنْ رَأَى مَا يَكْرَهُ فَلْيَتْفُلْ عَنْ يَسَارِهِ ثَلَاثًا، وَلْيَتَعَوَّذْ بِاللَّهِ مِنْ شَرِّ الشَّيْطَانِ وَشَرِّهَا، وَلَا يُحَدِّثْ بِهَا أَحَدًا، فَإِنَّهَا لَنْ تَضُرَّهُ",
+        "translation": "Jika ia melihat mimpi yang baik, hendaklah ia bergembira dan tidak menceritakannya kecuali kepada orang yang ia cintai. Jika ia melihat mimpi yang tidak ia sukai, hendaklah ia meludah ringan ke kirinya tiga kali, berlindung kepada Allah dari keburukan setan dan keburukan mimpi itu, dan jangan menceritakannya kepada siapa pun, karena mimpi itu tidak akan mencelakakannya.",
+        "source": "HR. Muslim no. 2261, dari Abu Qatadah radhiyallahu 'anhu"
+      },
+      {
+        "type": "hadits",
+        "arabicText": "إِذَا رَأَى أَحَدُكُمُ الرُّؤْيَا يَكْرَهُهَا فَلْيَبْصُقْ عَنْ يَسَارِهِ ثَلَاثًا، وَلْيَسْتَعِذْ بِاللَّهِ مِنَ الشَّيْطَانِ ثَلَاثًا، وَلْيَتَحَوَّلْ عَنْ جَنْبِهِ الَّذِي كَانَ عَلَيْهِ",
+        "translation": "Jika salah seorang dari kalian melihat mimpi yang tidak ia sukai, hendaklah ia meludah ringan ke kirinya tiga kali, berlindung kepada Allah dari setan tiga kali, dan berpindah dari sisi tubuh yang tadinya ia tiduri.",
+        "source": "HR. Muslim no. 2262, dari Jabir bin Abdillah radhiyallahu 'anhu"
+      },
+      {
+        "type": "doa",
+        "arabicText": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+        "latin": "A'ūdzu billāhi minasy-syaithānir-rajīm",
+        "translation": "Aku berlindung kepada Allah dari setan yang terkutuk.",
+        "source": "Lafaz isti'adzah dari QS. An-Nahl: 98 (\"fasta'idz billāhi minasy-syaithānir-rajīm\"); dibaca tiga kali sesuai perintah dalam HR. Muslim no. 2262"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ",
+        "latin": "Allāhu lā ilāha illā huwal-ḥayyul-qayyūm, lā ta'khudzuhū sinatuw wa lā naum",
+        "translation": "Allah, tidak ada Tuhan selain Dia, Yang Mahahidup, Yang terus-menerus mengurus makhluk-Nya. Dia tidak mengantuk dan tidak tidur. (Dasar ucapan Ibu: \"Allah tidak pernah tidur.\")",
+        "source": "QS. Al-Baqarah: 255"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Rasulullah berpesan, mimpi buruk jangan diceritakan kepada siapa pun. Coba pikir, Mas. Kalau Mamas cerita ke Ali, Mamas jadi ingat lagi rasa takutnya. Ali juga bisa ikut takut. Lebih baik kita lupakan saja.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Jangan diceritakan",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Lebih baik"
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "speaker": "narrator",
+      "narration": "Nah, adik-adik, kalau terbangun karena mimpi buruk, apa yang sebaiknya Mamas lakukan?",
+      "background": "night-sky",
+      "characters": [],
+      "expression": "thinking",
+      "screenText": "Apa yang dilakukan?"
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Rasulullah mengajarkan empat langkah. Pertama, tiup ringan ke kiri tiga kali, seperti meludah kecil tanpa banyak ludah. Kedua, berlindung kepada Allah dari setan, tiga kali. Ketiga, jangan ceritakan mimpinya. Keempat, pindah posisi tidur.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Empat langkah",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "requestedAction": {
+        "name": "counting-on-fingers",
+        "character": "mother",
+        "description": "Ibu duduk di tepi kasur, mengangkat satu tangan dan menghitung dengan jari satu per satu dari satu sampai empat, sambil mengangguk pelan ke arah Mamas setiap menambah jari."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Mimpi Buruk? 4 Adab Sunnah Saat Terbangun untuk Anak",
+    "description": "Adab mimpi buruk untuk anak muslim: tiup ringan ke kiri 3 kali, berlindung kepada Allah, jangan diceritakan, lalu pindah posisi tidur (HR. al-Bukhari no. 6995, Muslim no. 2261 & 2262).\n#Shorts #AdabTidur #CeritaAnakMuslim",
+    "tags": [
+      "mimpi buruk",
+      "adab mimpi buruk",
+      "doa mimpi buruk anak",
+      "adab tidur anak muslim",
+      "sunnah sebelum tidur",
+      "cerita anak islami",
+      "kartun anak muslim",
+      "belajar adab islam",
+      "Mamas dan Ibu",
+      "Tasnie Office"
+    ],
+    "thumbnailText": "Mimpi Buruk?"
+  },
+  "recordingMode": "per-scene",
+  "audioPerScene": [
+    "audio/mimpi-buruk-4-adab-sunnah-saat-terbangun-73aa-adegan-1.wav",
+    "audio/mimpi-buruk-4-adab-sunnah-saat-terbangun-73aa-adegan-2.wav",
+    "audio/mimpi-buruk-4-adab-sunnah-saat-terbangun-73aa-adegan-3.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null
+  ],
+  "statusNote": "Terjadwal tayang 2026-12-08T11:30:00.000Z",
+  "audioFile": "audio/mimpi-buruk-4-adab-sunnah-saat-terbangun-73aa-gabung.wav",
+  "render": {
+    "video": "mimpi-buruk-4-adab-sunnah-saat-terbangun-73aa.mp4",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 25.366666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.037229,
+              "end": 3.576958
+            },
+            {
+              "start": 8.082104,
+              "end": 8.951313
+            },
+            {
+              "start": 10.524167,
+              "end": 11.111521
+            },
+            {
+              "start": 13.449667,
+              "end": 14.003458
+            },
+            {
+              "start": 17.240104,
+              "end": 17.954021
+            },
+            {
+              "start": 20.307187,
+              "end": 21.174
+            },
+            {
+              "start": 22.192021,
+              "end": 22.564292
+            },
+            {
+              "start": 24.305771,
+              "end": 24.750292
+            }
+          ],
+          "seconds": 24.75
+        }
+      },
+      {
+        "start": 25.366666666666667,
+        "duration": 13,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0.803042,
+              "end": 1.262312
+            },
+            {
+              "start": 2.343083,
+              "end": 3.067312
+            },
+            {
+              "start": 5.692479,
+              "end": 6.457104
+            },
+            {
+              "start": 8.995667,
+              "end": 9.434
+            }
+          ],
+          "seconds": 9.43
+        }
+      },
+      {
+        "start": 38.36666666666667,
+        "duration": 29.4,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.996583,
+              "end": 4.663167
+            },
+            {
+              "start": 5.594271,
+              "end": 6.1635
+            },
+            {
+              "start": 8.938479,
+              "end": 9.510083
+            },
+            {
+              "start": 12.945937,
+              "end": 13.88125
+            },
+            {
+              "start": 14.704896,
+              "end": 15.225792
+            },
+            {
+              "start": 19.200542,
+              "end": 20.177771
+            },
+            {
+              "start": 21.019729,
+              "end": 21.583396
+            },
+            {
+              "start": 23.423833,
+              "end": 24.35875
+            },
+            {
+              "start": 25.158312,
+              "end": 25.841042
+            },
+            {
+              "start": 27.405604,
+              "end": 27.791958
+            }
+          ],
+          "seconds": 27.79
+        }
+      }
+    ],
+    "time": "2026-12-08T08:11:08.914Z"
+  },
+  "selectedSchedule": "2026-12-08T11:30:00.000Z",
+  "youtube": {
+    "videoId": "c5z86b8ZuLQ",
+    "url": "https://www.youtube.com/watch?v=c5z86b8ZuLQ",
+    "publishTime": "2026-12-08T11:30:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
+  },
+  "facebook": {
+    "videoId": "2234156247166022",
+    "url": "https://www.facebook.com/reel/2234156247166022",
+    "kind": "reel",
+    "publishTime": "2026-12-08T11:30:00.000Z",
+    "pageId": "1383005048238430"
+  }
+}

@@ -10,10 +10,9 @@
       "scene": 2
     }
   ],
-  "status": "ready",
+  "status": "approved",
   "created": "2026-12-07T06:30:43.655Z",
-  "updated": "2026-12-07T10:21:22.018Z",
-  "note": "Aksi baru untuk Mochi, `dashing-under-desk`: Mochi terlonjak kaget dengan mata membulat, lalu berlari cepat tapi lembut ke meja belajar kayu. Ia merunduk, menyelinap ke kolong meja lewat belakang kaki depannya, lalu meringkuk di sana. Kira-kira tiap 4 detik ia mencondongkan badan, mengangkat dan memiringkan kepala, lalu mengintip ke kanan. Meja belajarnya (dengan laci dan kenop) ikut tergambar.",
-  "branch": "action/dashing-under-desk",
+  "updated": "2026-12-07T13:36:54.352Z",
+  "note": "Sudah digabung ke proyek dan siap dipakai Sutradara.",
   "sample": "aksi-dashing-under-desk.mp4"
 }
