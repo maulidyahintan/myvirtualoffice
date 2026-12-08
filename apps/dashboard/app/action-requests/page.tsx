@@ -13,6 +13,7 @@ import {
 import { approveAction, buildAction, rejectAction, applyNewAction } from '../actions';
 import { AutoRefresh } from '@/components/AutoRefresh';
 import { SubmitButton } from '@/components/SubmitButton';
+import { StayInPlaceForm } from '@/components/StayInPlaceForm';
 
 export const dynamic = 'force-dynamic';
 
@@ -45,10 +46,10 @@ function episodeTitle(id: string): string {
 }
 
 const NamedForm: React.FC<{ action: (form: FormData) => Promise<void>; name: string; children: React.ReactNode }> = ({ action, name, children }) => (
-  <form action={action}>
+  <StayInPlaceForm action={action}>
     <input type="hidden" name="nama" value={name} />
     {children}
-  </form>
+  </StayInPlaceForm>
 );
 
 function RequestActions({ request, busy }: { request: ActionRequest; busy: boolean }) {
