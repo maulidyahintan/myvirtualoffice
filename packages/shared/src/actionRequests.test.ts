@@ -67,25 +67,26 @@ describe('actionRequestGroup', () => {
     scenes: episodeIds.map((episodeId) => ({ episodeId, scene: 1 })),
   });
 
-  it('puts approved actions in "used" and built ones in "preview"', () => {
-    expect(actionRequestGroup(at('approved', 'ep-aired'), waiting)).toBe('used');
+  it('puts merged and rejected requests in "done"', () => {
+    expect(actionRequestGroup(at('approved', 'ep-waiting'), waiting)).toBe('done');
+    expect(actionRequestGroup(at('rejected', 'ep-waiting'), waiting)).toBe('done');
+  });
+
+  it('keeps a built action in "preview" even when its episodes aired, so the owner can still decide', () => {
+    expect(actionRequestGroup(at('ready', 'ep-waiting'), waiting)).toBe('preview');
     expect(actionRequestGroup(at('ready', 'ep-aired'), waiting)).toBe('preview');
   });
 
-  it('hides rejected requests', () => {
-    expect(actionRequestGroup(at('rejected', 'ep-waiting'), waiting)).toBeUndefined();
-  });
-
-  it('splits unbuilt requests by whether any of their episodes still waits to air', () => {
+  it('moves an unbuilt request from "todo" to "missed" once none of its episodes waits to air', () => {
     for (const status of ['requested', 'building', 'failed'] as const) {
-      expect(actionRequestGroup(at(status, 'ep-aired', 'ep-waiting'), waiting)).toBe('notBuiltWaiting');
-      expect(actionRequestGroup(at(status, 'ep-aired'), waiting)).toBe('notBuiltAired');
+      expect(actionRequestGroup(at(status, 'ep-aired', 'ep-waiting'), waiting)).toBe('todo');
+      expect(actionRequestGroup(at(status, 'ep-aired'), waiting)).toBe('missed');
     }
   });
 });
 
 describe('groupActionRequests', () => {
-  it('keeps the original order inside each section', () => {
+  it('keeps the original order inside each column', () => {
     const requests = [
       { name: 'a', status: 'ready' as const, scenes: [] },
       { name: 'b', status: 'approved' as const, scenes: [] },
@@ -94,8 +95,8 @@ describe('groupActionRequests', () => {
     ];
     const groups = groupActionRequests(requests, () => true);
     expect(groups.preview.map((r) => r.name)).toEqual(['a', 'c']);
-    expect(groups.used.map((r) => r.name)).toEqual(['b']);
-    expect(groups.notBuiltWaiting).toEqual([]);
-    expect(groups.notBuiltAired).toEqual([]);
+    expect(groups.done.map((r) => r.name)).toEqual(['b', 'd']);
+    expect(groups.todo).toEqual([]);
+    expect(groups.missed).toEqual([]);
   });
 });

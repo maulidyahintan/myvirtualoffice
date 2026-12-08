@@ -11,6 +11,7 @@ import {
   loadConfig,
   sceneUsesAction,
   type ActionRequest,
+  type ActionRequestGroup,
   type ActionRequestStatus,
 } from '@kantor/shared';
 import { approveAction, buildAction, rejectAction, applyNewAction } from '../actions';
@@ -19,6 +20,16 @@ import { SubmitButton } from '@/components/SubmitButton';
 import { StayInPlaceForm } from '@/components/StayInPlaceForm';
 
 export const dynamic = 'force-dynamic';
+
+/** Columns folded into a narrow strip unless opened, like the drafts on the work board. */
+const FOLDED_GROUPS: readonly ActionRequestGroup[] = ['done'];
+
+const EMPTY_COLUMN_TEXT: Record<ActionRequestGroup, string> = {
+  todo: 'Tidak ada permintaan yang perlu dibuat.',
+  preview: 'Belum ada aksi yang siap ditinjau.',
+  missed: 'Permintaan yang belum dibuat pindah ke sini otomatis saat semua episodenya sudah tayang.',
+  done: 'Aksi yang sudah digabung atau ditolak.',
+};
 
 const BADGE: Record<ActionRequestStatus, string> = {
   requested: 'tunggu',
@@ -104,11 +115,11 @@ function RequestCard({ request }: { request: ActionRequest }) {
   const names = speakerNames(loadConfig());
   const busy = isBusy(`aksi-${request.name}`);
   return (
-    <div className="panel stack" style={{ gap: 8 }}>
+    <article className="kartu stack" style={{ gap: 8 }}>
       <div className="row" style={{ justifyContent: 'space-between', gap: 8 }}>
-        <h2 style={{ margin: 0 }}>
+        <div className="judul" style={{ margin: 0 }}>
           <code>{request.name}</code>
-        </h2>
+        </div>
         <span className={`badge ${BADGE[request.status]}`}>{ACTION_REQUEST_STATUS_LABEL[request.status]}</span>
       </div>
       <p style={{ margin: 0 }}>{request.description}</p>
@@ -145,17 +156,58 @@ function RequestCard({ request }: { request: ActionRequest }) {
           </div>
         ))}
       </div>
-    </div>
+    </article>
   );
 }
 
-export default function NewActionsPage() {
+/** One board column; a folded one is a narrow strip that opens it. */
+function BoardColumn({ group, requests, isFolded, toggleHref }: { group: ActionRequestGroup; requests: ActionRequest[]; isFolded: boolean; toggleHref?: string }) {
+  const title = ACTION_REQUEST_GROUP_LABEL[group];
+  if (isFolded && toggleHref) {
+    return (
+      <Link href={toggleHref} scroll={false} className="kolom-lipat kolom-draft" title={`Tampilkan ${title}`}>
+        <span className="kolom-lipat-jumlah">{requests.length}</span>
+        <span className="kolom-lipat-judul">{title}</span>
+      </Link>
+    );
+  }
+  return (
+    <section className={`kolom ${FOLDED_GROUPS.includes(group) ? 'kolom-draft' : ''}`} aria-label={title}>
+      <h3>
+        {title} <span>{requests.length}</span>
+        {toggleHref ? (
+          <Link href={toggleHref} scroll={false} className="kolom-tutup" title={`Sembunyikan ${title}`}>
+            ✕
+          </Link>
+        ) : null}
+      </h3>
+      {/* each column scrolls on its own, the board stays as tall as the screen */}
+      <div className="kolom-isi">
+        {requests.length === 0 ? <div className="kecil muted">{EMPTY_COLUMN_TEXT[group]}</div> : null}
+        {requests.map((request) => (
+          <RequestCard key={request.name} request={request} />
+        ))}
+      </div>
+    </section>
+  );
+}
+
+export default async function NewActionsPage({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
+  const sp = await searchParams;
+  const opened = new Set(String(sp.open ?? '').split(',').filter(Boolean));
   const requests = listActionRequests();
   const running = requests.some((r) => r.status === 'building' || isBusy(`aksi-${r.name}`));
   const groups = groupActionRequests(requests, isEpisodeWaiting);
-  const hasOpenRequests = ACTION_REQUEST_GROUPS.some((group) => groups[group].length > 0);
+  const isFolded = (group: ActionRequestGroup) => FOLDED_GROUPS.includes(group) && !opened.has(group);
+  const toggleHref = (group: ActionRequestGroup) => {
+    if (!FOLDED_GROUPS.includes(group)) return undefined;
+    const next = new Set(opened);
+    if (next.has(group)) next.delete(group);
+    else next.add(group);
+    return next.size ? `/action-requests?open=${[...next].join(',')}` : '/action-requests';
+  };
   return (
-    <div className="stack">
+    <div className="stack halaman-papan">
       <div className="row" style={{ justifyContent: 'space-between' }}>
         <div>
           <h1>🧩 Aksi Baru</h1>
@@ -166,20 +218,11 @@ export default function NewActionsPage() {
         </div>
         <AutoRefresh aktif={running} detik={8} />
       </div>
-      {hasOpenRequests ? (
-        ACTION_REQUEST_GROUPS.filter((group) => groups[group].length > 0).map((group) => (
-          <section key={group} className="stack" aria-labelledby={`grup-${group}`}>
-            <h2 id={`grup-${group}`} style={{ margin: '8px 0 0' }}>
-              {ACTION_REQUEST_GROUP_LABEL[group]} <span className="muted kecil">({groups[group].length})</span>
-            </h2>
-            {groups[group].map((request) => (
-              <RequestCard key={request.name} request={request} />
-            ))}
-          </section>
-        ))
-      ) : (
-        <div className="panel muted">Belum ada permintaan aksi baru. Sutradara menambahkannya ke sini saat sebuah adegan butuh gerakan yang belum ada.</div>
-      )}
+      <div className="board" style={{ gridTemplateColumns: ACTION_REQUEST_GROUPS.map((group) => (isFolded(group) ? '46px' : 'minmax(260px, 1fr)')).join(' ') }}>
+        {ACTION_REQUEST_GROUPS.map((group) => (
+          <BoardColumn key={group} group={group} requests={groups[group]} isFolded={isFolded(group)} toggleHref={toggleHref(group)} />
+        ))}
+      </div>
     </div>
   );
 }

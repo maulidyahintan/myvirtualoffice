@@ -86,42 +86,38 @@ export function mergeActionRequest(
   };
 }
 
-/** The sections of the new-actions page, most urgent for the owner first. */
-export const ACTION_REQUEST_GROUPS = ['preview', 'notBuiltWaiting', 'notBuiltAired', 'used'] as const;
+/** The columns of the new-actions board, in order; "done" is folded away like the work board's drafts. */
+export const ACTION_REQUEST_GROUPS = ['todo', 'preview', 'missed', 'done'] as const;
 export type ActionRequestGroup = (typeof ACTION_REQUEST_GROUPS)[number];
 
 export const ACTION_REQUEST_GROUP_LABEL: Record<ActionRequestGroup, string> = {
-  preview: '🎞️ Sudah ada preview',
-  notBuiltWaiting: '🛠️ Belum dibuat · episodenya belum tayang',
-  notBuiltAired: '📺 Belum dibuat · episodenya sudah tayang',
-  used: '✅ Sudah dipakai',
+  todo: '📋 TODO',
+  preview: '🎞️ PREVIEW',
+  missed: '⏭️ Terlewatkan',
+  done: '✅ DONE',
 };
 
 /**
- * Which section a request belongs to, or undefined for rejected ones (hidden).
- * A request not built yet counts as "aired" only when none of its episodes is still waiting to air,
- * so building it can no longer help a video on its way out.
+ * Which column a request belongs to. Merged and rejected requests are done; a built one waits in "preview"
+ * for the owner's decision. One not built yet is "missed" once none of its episodes still waits to air,
+ * since building it can no longer help a video on its way out.
  */
 export function actionRequestGroup(
   request: Pick<ActionRequest, 'status' | 'scenes'>,
   isEpisodeWaiting: (episodeId: string) => boolean,
-): ActionRequestGroup | undefined {
-  if (request.status === 'rejected') return undefined;
-  if (request.status === 'approved') return 'used';
+): ActionRequestGroup {
+  if (request.status === 'approved' || request.status === 'rejected') return 'done';
   if (request.status === 'ready') return 'preview';
-  return request.scenes.some((ref) => isEpisodeWaiting(ref.episodeId)) ? 'notBuiltWaiting' : 'notBuiltAired';
+  return request.scenes.some((ref) => isEpisodeWaiting(ref.episodeId)) ? 'todo' : 'missed';
 }
 
-/** Requests split into page sections, keeping their order inside each section. */
+/** Requests split into board columns, keeping their order inside each column. */
 export function groupActionRequests<T extends Pick<ActionRequest, 'status' | 'scenes'>>(
   requests: T[],
   isEpisodeWaiting: (episodeId: string) => boolean,
 ): Record<ActionRequestGroup, T[]> {
-  const groups: Record<ActionRequestGroup, T[]> = { preview: [], notBuiltWaiting: [], notBuiltAired: [], used: [] };
-  for (const request of requests) {
-    const group = actionRequestGroup(request, isEpisodeWaiting);
-    if (group) groups[group].push(request);
-  }
+  const groups: Record<ActionRequestGroup, T[]> = { todo: [], preview: [], missed: [], done: [] };
+  for (const request of requests) groups[actionRequestGroup(request, isEpisodeWaiting)].push(request);
   return groups;
 }
 
