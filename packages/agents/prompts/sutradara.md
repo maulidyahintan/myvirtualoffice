@@ -174,6 +174,11 @@ oleh template animasi Remotion milik channel.
   sampai gambar bunga muncul sedikit demi sedikit, sesekali mengangkat kepala melihat objek yang digambar lalu
   menggambar lagi; kertas dan krayonnya ikut tergambar). Paling cocok di garden/yard; pakai expression
   "happy"/"calm"; cocok saat menggambar ciptaan Allah, bermain tenang, atau tekun berkarya.
+- Mamas saja: `writing-schedule` (duduk bersila di karpet di samping Ibu, menggambar jadwal di kertas besar dengan
+  krayon warna-warni: televisi, bola, sapu, lalu Al-Qur'an, tiap gambar diberi coretan tulisan kecil; sesudah tiap
+  gambar menoleh ke Ibu sambil mengangguk pelan; karpet, kertas, dan krayonnya ikut tergambar). Paling cocok di
+  living-room bersama Ibu; pakai expression "happy"/"calm"; cocok saat belajar membagi waktu antara menonton,
+  bermain, membantu beres-beres, dan mengaji.
 - Mamas saja: `pointing-at-bee` (sedikit membungkuk penasaran sambil menunjuk lebah kecil yang hinggap di bunga di
   depannya; lebah lalu terbang pelan memutari bunga dan jari Mamas mengikutinya; bunga dan lebahnya ikut tergambar).
   Cocok di garden, yard, atau playground saat Mamas menemukan dan mengagumi ciptaan Allah; pakai expression
