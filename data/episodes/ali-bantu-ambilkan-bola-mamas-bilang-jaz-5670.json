@@ -1,8 +1,8 @@
 {
   "id": "ali-bantu-ambilkan-bola-mamas-bilang-jaz-5670",
   "created": "2026-11-21T00:33:27.914Z",
-  "modified": "2026-11-21T00:33:27.914Z",
-  "status": "idea",
+  "modified": "2026-12-06T08:33:56.296Z",
+  "status": "scheduled",
   "idea": {
     "title": "Ali Bantu Ambilkan Bola! Mamas Bilang \"Jazakallahu Khairan\"",
     "series": "doa-harian",
@@ -17,12 +17,545 @@
       "HR. at-Tirmidzi no. 2035"
     ]
   },
-  "revisionCount": 0,
+  "revisionCount": 1,
   "log": [
     {
       "time": "2026-11-21T00:33:27.914Z",
       "by": "riset",
       "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-11-27T10:27:10.344Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-11-27T10:27:11.777Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-11-27T10:27:13.889Z",
+      "by": "tulis",
+      "message": "Agen penulis tidak mengembalikan JSON: You've hit your session limit · resets 6pm (Asia/Jakarta)"
+    },
+    {
+      "time": "2026-11-28T23:34:17.612Z",
+      "by": "pemilik",
+      "message": "Dipulihkan"
+    },
+    {
+      "time": "2026-11-28T23:34:18.951Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-11-28T23:34:20.008Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-11-28T23:34:51.653Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-28T23:34:52.158Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-11-28T23:35:21.727Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-28T23:35:22.157Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-03T11:14:02.666Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 4 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-03T11:14:05.354Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-03T11:14:06.033Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-03T11:14:12.085Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-03T11:14:23.039Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-03T11:14:23.677Z",
+      "by": "sutradara",
+      "message": "Adegan 1 butuh aksi baru \"peeking-into-bush\" (Mochi merunduk pelan di depan semak, menjulurkan kepala mengintip ke dalam semak tempat bola masuk, ekor oranyenya mengembang besar dan tegak karena penasaran sekaligus waspada; semak dan bolanya ikut tergambar.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-03T11:14:23.678Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-03T11:19:15.846Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-03T11:19:18.165Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 2 adegan dengan suara AI gratis (adegan 2, 3 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-03T11:19:27.527Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/2)"
+    },
+    {
+      "time": "2026-12-03T11:19:39.277Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (2/2)"
+    },
+    {
+      "time": "2026-12-03T11:19:39.277Z",
+      "by": "pengisi-suara",
+      "message": "2 adegan diisi suara AI · rekam sendiri adegan 2, 3"
+    },
+    {
+      "time": "2026-12-06T08:30:54.418Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 3 diubah"
+    },
+    {
+      "time": "2026-12-06T08:31:02.345Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 3 diupload"
+    },
+    {
+      "time": "2026-12-06T08:31:10.755Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 2 diupload"
+    },
+    {
+      "time": "2026-12-06T08:31:12.653Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-06T08:31:13.576Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-06T08:31:42.088Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-06T08:33:35.871Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-08 12:00"
+    },
+    {
+      "time": "2026-12-06T08:33:36.573Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-06T08:33:41.714Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-12-06T08:33:41.714Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-08T05:00:00.000Z"
+    },
+    {
+      "time": "2026-12-06T08:33:41.716Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-12-06T08:33:56.296Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-12-08T05:00:00.000Z: https://www.facebook.com/reel/1633257641352012"
     }
-  ]
+  ],
+  "statusNote": "Terjadwal tayang 2026-12-08T05:00:00.000Z",
+  "script": {
+    "title": "Ali Bantu Ambilkan Bola! Mamas Bilang \"Jazakallahu Khairan\"",
+    "summary": "Bola Mamas masuk semak dan Ali mengambilkannya. Mamas berterima kasih sambil mendoakan Ali: \"Jazakallahu khairan\", lalu Ali menjawab \"Wa iyyaka\". Adik-adik belajar bahwa kalau dibantu, kita mendoakan kebaikan untuk orang yang membantu, dan diajak mengucapkannya kepada Ibu hari ini. Dalil: HR. at-Tirmidzi no. 2035.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Yah, bola Mamas masuk semak! Mochi mengintip, ekornya mengembang. Ali cepat mengambilkan bolanya. Mamas bilang apa, ya?",
+        "visualDirection": "Halaman rumah (yard) siang yang cerah: bola menggelinding ke semak, Mochi mengintip dengan ekor mengembang, lalu Ali menyerahkan bola kepada Mamas."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Jazakallahu khairan.",
+        "visualDirection": "Di halaman rumah, Mamas memeluk bolanya dan menghadap Ali dengan hangat, Mochi duduk manis di dekat kakinya."
+      },
+      {
+        "type": "prayer",
+        "speaker": "friend",
+        "narration": "Wa iyyakum",
+        "visualDirection": "Di halaman rumah, Ali melambaikan tangan dengan ramah ke arah Mamas, suasana tenang dan ceria."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Artinya, semoga Allah membalasmu dengan kebaikan. Ali menjawab, dan kamu juga. Kata Rasulullah, ini pujian yang sangat baik. Dibantu teman? Jangan lupa berterima kasih dan mendoakan dia, ya!",
+        "visualDirection": "Di halaman rumah, Mamas dan Ali bermain bola lagi dengan gembira, lalu Mamas berlari kecil ke arah Ibu yang berdiri di teras sambil Mochi mengikuti."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "hadits",
+        "arabicText": "مَنْ صُنِعَ إِلَيْهِ مَعْرُوفٌ فَقَالَ لِفَاعِلِهِ: جَزَاكَ اللَّهُ خَيْرًا، فَقَدْ أَبْلَغَ فِي الثَّنَاءِ",
+        "latin": "Man shuni'a ilaihi ma'rufun fa qala li fa'ilihi: jazakallahu khairan, faqad ablagha fits-tsana'",
+        "translation": "Barangsiapa diberi kebaikan lalu berkata kepada pelakunya: 'Jazakallahu khairan (semoga Allah membalasmu dengan kebaikan)', maka sungguh ia telah sangat baik dalam memuji.",
+        "source": "HR. at-Tirmidzi no. 2035, dari Usamah bin Zaid radhiyallahu 'anhu; dinilai hasan oleh at-Tirmidzi"
+      },
+      {
+        "type": "doa",
+        "arabicText": "وَإِيَّاكَ",
+        "latin": "Wa iyyaka",
+        "translation": "Dan kepadamu juga.",
+        "source": "Ucapan balasan yang lazim dipakai kaum muslimin untuk menjawab 'Jazakallahu khairan', yaitu mendoakan kembali orang tersebut. Ini adab yang umum, bukan lafaz dari hadits tertentu, jadi di naskah tidak disebut sebagai sabda Nabi."
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8,
+    "notes": [
+      "Scene 4: ajakan 'ucapkan juga untuk Ibu' kurang tepat karena untuk perempuan lafaznya 'Jazakillahu khairan'. Ganti menjadi 'ucapkan juga untuk teman dan keluarga', atau sebutkan singkat bahwa untuk Ibu diucapkan 'Jazakillahu khairan'.",
+      "Scene 4: kalimat 'Ali menjawab, dan kamu juga.' bisa membingungkan anak 1–3 tahun. Usul: 'Wa iyyaka artinya, kamu juga.'",
+      "Scene 4 (opsional): tambahkan 'shallallahu 'alaihi wasallam' setelah 'Rasulullah'. Kalau kata terlalu terbatas, tampilkan 'ﷺ' sebagai teks di layar.",
+      "Scene 1 (visual): 'ekornya mengembang' biasanya tanda kucing kaget atau takut. Kalau maksudnya penasaran, pakai 'ekornya bergoyang'.",
+      "Scene 4 (visual): Ibu digambarkan berdiri di teras, padahal latarnya yard. Pastikan teras terlihat di latar yard; kalau tidak, ubah menjadi 'Ibu berdiri di halaman'.",
+      "Sudah benar: bacaan Arab ada di scene sendiri (scene 2 dan 3), tidak ada visualisasi Nabi atau sahabat, 51 kata, satu konsep, dan 'Wa iyyaka' tidak diklaim sebagai hadits."
+    ],
+    "humanCheck": [
+      "Dalil hadits: cocokkan teks Arab 'مَنْ صُنِعَ إِلَيْهِ مَعْرُوفٌ فَقَالَ لِفَاعِلِهِ: جَزَاكَ اللَّهُ خَيْرًا، فَقَدْ أَبْلَغَ فِي الثَّنَاءِ' dengan kitabnya. Sumber: HR. at-Tirmidzi no. 2035, dari Usamah bin Zaid, dinilai hasan. Nomor bisa berbeda di cetakan lain.",
+      "Cek kembali terjemahan 'maka sungguh ia telah sangat baik dalam memuji', sekaligus parafrase narasi 'Kata Rasulullah, ini pujian yang sangat baik'.",
+      "'Wa iyyaka' (وَإِيَّاكَ) – 'Dan kepadamu juga': pastikan semua penanda di naskah dan judul menyebutnya sebagai adab umum, bukan hadits.",
+      "Putuskan apakah ajakan untuk Ibu memakai lafaz 'Jazakillahu khairan' atau kalimatnya dibuat umum.",
+      "Pastikan judul tidak terkesan clickbait (menurut saya aman karena sesuai isi)."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Yah, bola Mamas masuk semak! Mochi mengintip, ekornya mengembang. Ali cepat mengambilkan bolanya. Mamas bilang apa, ya?",
+      "background": "yard",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "surprised",
+      "screenText": "Bilang apa?",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "kicking-ball",
+          "at": "Yah"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Mochi mengintip"
+        },
+        {
+          "character": "friend",
+          "action": "approaching",
+          "at": "Ali cepat"
+        },
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Mamas bilang apa"
+        }
+      ],
+      "requestedAction": {
+        "name": "peeking-into-bush",
+        "character": "mochi",
+        "description": "Mochi merunduk pelan di depan semak, menjulurkan kepala mengintip ke dalam semak tempat bola masuk, ekor oranyenya mengembang besar dan tegak karena penasaran sekaligus waspada; semak dan bolanya ikut tergambar."
+      },
+      "moods": [
+        {
+          "character": "friend",
+          "expression": "happy",
+          "at": "Ali cepat"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Mamas bilang apa"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Jazakallahu khairan.",
+      "background": "yard",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "happy",
+      "prayer": {
+        "arabic": "جَزَاكَ اللَّهُ خَيْرًا",
+        "latin": "Jazakallahu khairan",
+        "meaning": "Semoga Allah membalasmu dengan kebaikan. (HR. at-Tirmidzi no. 2035)"
+      },
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "ball"
+        },
+        {
+          "character": "mochi",
+          "action": "circling"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "friend",
+      "narration": "Wa iyyakum",
+      "background": "yard",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "happy",
+      "prayer": {
+        "arabic": "وَإِيَّاكَ",
+        "latin": "Wa iyyaka",
+        "meaning": "Dan kepadamu juga."
+      },
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "ball"
+        },
+        {
+          "character": "mochi",
+          "action": "grooming-tail"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mochi",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Artinya, semoga Allah membalasmu dengan kebaikan. Ali menjawab, dan kamu juga. Kata Rasulullah, ini pujian yang sangat baik. Dibantu teman? Jangan lupa berterima kasih dan mendoakan dia, ya!",
+      "background": "yard",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Doakan yang membantu",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "ball"
+        },
+        {
+          "character": "friend",
+          "action": "playing",
+          "heldItem": "ball",
+          "at": "Dibantu teman"
+        },
+        {
+          "character": "mochi",
+          "action": "chasing-leaf",
+          "at": "Kata Rasulullah"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Jazakallahu Khairan | Mamas Berterima Kasih ke Ali",
+    "description": "Belajar ucapan Jazakallahu khairan untuk anak: Ali mengambilkan bola Mamas, lalu Mamas berterima kasih sambil mendoakan kebaikan untuk Ali. Dalil: HR. at-Tirmidzi no. 2035 (hasan).\n#Shorts #DoaHarian #CeritaIslamiAnak",
+    "tags": [
+      "jazakallahu khairan",
+      "jazakallahu khairan untuk anak",
+      "cara berterima kasih dalam islam",
+      "doa harian anak",
+      "adab islami anak",
+      "cerita islami anak",
+      "belajar berterima kasih anak",
+      "shorts islami anak",
+      "lagu doa anak tanpa musik",
+      "mamas dan ali"
+    ],
+    "thumbnailText": "Jazakallahu Khairan"
+  },
+  "audioPerScene": [
+    "audio/ali-bantu-ambilkan-bola-mamas-bilang-jaz-5670-adegan-1-ai-mx7gpsf9.wav",
+    "audio/ali-bantu-ambilkan-bola-mamas-bilang-jaz-5670-adegan-2-mxbl0xpe.mp3",
+    "audio/ali-bantu-ambilkan-bola-mamas-bilang-jaz-5670-adegan-3-mxbl0r7s.mp3",
+    "audio/ali-bantu-ambilkan-bola-mamas-bilang-jaz-5670-adegan-4-ai-mx7gq1ho.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    false,
+    false,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/ali-bantu-ambilkan-bola-mamas-bilang-jaz-5670-adegan-1-ai-mx7gpsf9.wav": "gemini-2.5-flash-preview-tts",
+    "audio/ali-bantu-ambilkan-bola-mamas-bilang-jaz-5670-adegan-4-ai-mx7gq1ho.wav": "gemini-2.5-flash-preview-tts"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/ali-bantu-ambilkan-bola-mamas-bilang-jaz-5670-gabung.wav",
+  "render": {
+    "video": "ali-bantu-ambilkan-bola-mamas-bilang-jaz-5670.mp4",
+    "scenes": [
+      {
+        "start": 1.5,
+        "duration": 14.966666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0.966062,
+              "end": 1.405437
+            },
+            {
+              "start": 3.664854,
+              "end": 4.803583
+            },
+            {
+              "start": 6.204021,
+              "end": 6.941833
+            },
+            {
+              "start": 8.259604,
+              "end": 9.166917
+            },
+            {
+              "start": 11.382312,
+              "end": 12.504208
+            }
+          ],
+          "seconds": 14.37
+        }
+      },
+      {
+        "start": 16.466666666666665,
+        "duration": 3.7666666666666666,
+        "speechAlignment": {
+          "pauses": [],
+          "seconds": 3.17
+        }
+      },
+      {
+        "start": 20.233333333333334,
+        "duration": 1.8,
+        "speechAlignment": {
+          "pauses": [],
+          "seconds": 1.18
+        }
+      },
+      {
+        "start": 22.033333333333335,
+        "duration": 21.566666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.18725,
+              "end": 1.6775
+            },
+            {
+              "start": 5.148333,
+              "end": 5.923042
+            },
+            {
+              "start": 6.882833,
+              "end": 7.532188
+            },
+            {
+              "start": 8.676146,
+              "end": 9.549021
+            },
+            {
+              "start": 10.661979,
+              "end": 11.298708
+            },
+            {
+              "start": 13.627271,
+              "end": 14.525396
+            },
+            {
+              "start": 15.504708,
+              "end": 16.204396
+            },
+            {
+              "start": 17.906021,
+              "end": 18.337229
+            }
+          ],
+          "seconds": 19.99
+        }
+      }
+    ],
+    "time": "2026-12-06T08:31:42.088Z"
+  },
+  "selectedSchedule": "2026-12-08T05:00:00.000Z",
+  "youtube": {
+    "videoId": "Rj3_dGpJFwI",
+    "url": "https://www.youtube.com/watch?v=Rj3_dGpJFwI",
+    "publishTime": "2026-12-08T05:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
+  },
+  "facebook": {
+    "videoId": "1633257641352012",
+    "url": "https://www.facebook.com/reel/1633257641352012",
+    "kind": "reel",
+    "publishTime": "2026-12-08T05:00:00.000Z",
+    "pageId": "1383005048238430"
+  }
 }

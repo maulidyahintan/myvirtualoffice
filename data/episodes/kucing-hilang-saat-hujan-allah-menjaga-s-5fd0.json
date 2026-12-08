@@ -1,0 +1,407 @@
+{
+  "id": "kucing-hilang-saat-hujan-allah-menjaga-s-5fd0",
+  "created": "2026-12-01T13:18:11.042Z",
+  "modified": "2026-12-01T13:30:59.894Z",
+  "status": "scheduled",
+  "idea": {
+    "title": "Kucing Hilang Saat Hujan, Allah Menjaga Semua Makhluk",
+    "series": "kisah-sebelum-tidur",
+    "age": "4-6",
+    "moralMessage": "Allah yang memberi rezeki dan menjaga setiap makhluk, termasuk kucing kecil (QS Hud: 6). Kita juga menyayangi hewan karena berbuat baik kepada setiap makhluk bernyawa ada pahalanya (HR Bukhari 2363, Muslim 2244).",
+    "format": "short",
+    "reason": "Video ini memakai tema \"takut lalu ditenangkan\" yang sudah terbukti: Shorts Takut Gelap retensi 75% dan +22 subscriber, tema petir paling banyak ditonton di Facebook. Musim hujan Nov–Des juga sedang berjalan. Mochi menjadi tokoh utama, jadi seluruh visual tanpa manusia: night-storm, yard, teras masjid, lalu kembali ke house-front. Keluarga cukup disebut lewat narasi. Konflik dan penyelesaiannya jelas, cocok untuk durasi 5–6 menit.",
+    "references": [
+      "QS Hud (11): 6",
+      "HR Bukhari no. 2363 & Muslim no. 2244 (pahala berbuat baik kepada setiap makhluk bernyawa)",
+      "Video kita: Takut Gelap? Ingat Allah Tidak Pernah Tidur (9.319 views, 75% retensi)",
+      "https://www.youtube.com/watch?v=eTrw9c43wpg (Adik Takut Tidur Sendirian, ±9.100 views/hari)"
+    ]
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-12-01T13:18:11.042Z",
+      "by": "sutradara",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-01T13:18:11.053Z",
+      "by": "sutradara",
+      "message": "Shorts pilihan dari episode mochi-hilang-saat-hujan-deras-allah-menj-0cbe: adegan 4, 5, 7. Dipilih pemilik channel. Potongan ini memperlihatkan rasa sayang Mamas kepada Mochi, nasihat Ibu agar tetap aman saat hujan petir, lalu ajakan bertawakal karena Allah menjaga dan memberi rezeki semua makhluk."
+    },
+    {
+      "time": "2026-12-01T13:18:11.054Z",
+      "by": "sutradara",
+      "message": "Menunggu giliran render"
+    },
+    {
+      "time": "2026-12-01T13:18:11.057Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-01T13:19:48.056Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-01T13:30:12.112Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-02 18:30"
+    },
+    {
+      "time": "2026-12-01T13:30:13.181Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-01T13:30:33.006Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-12-01T13:30:33.007Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-02T11:30:00.000Z"
+    },
+    {
+      "time": "2026-12-01T13:30:33.008Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-12-01T13:30:59.894Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-12-02T11:30:00.000Z: https://www.facebook.com/reel/1462656286019329"
+    }
+  ],
+  "source": {
+    "id": "mochi-hilang-saat-hujan-deras-allah-menj-0cbe",
+    "scenes": [
+      3,
+      4,
+      6
+    ]
+  },
+  "script": {
+    "title": "Kucing Hilang Saat Hujan, Allah Menjaga Semua Makhluk",
+    "summary": "Sore yang mendung, Mochi mengejar daun kering sampai keluar pagar. Lalu hujan deras turun dan Mochi tersesat. Mamas ingin langsung keluar mencarinya, tapi Ibu melarang karena ada petir. Ibu lalu mengajak Mamas berdoa dan membaca QS Hud: 6. Ayat itu mengingatkan bahwa Allah memberi rezeki dan menjaga setiap makhluk. Sementara itu, Mochi menemukan teras masjid yang kering dan semangkuk air minum. Di sana ada momen lucu dengan seekor katak. Setelah hujan reda, Mochi pulang mendengar panggilan Mamas. Ibu menjelaskan bahwa menyayangi hewan itu berpahala (HR Bukhari & Muslim). Cerita ditutup dengan doa sesudah hujan. Semua adegan tidak menampilkan tokoh manusia. Suara Mamas dan Ibu terdengar dari luar layar.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ibu! Keranjang Mochi kosong! Mochi belum pulang! Mochi pasti kedinginan. Mamas mau cari Mochi sekarang, ya, Bu!",
+        "visualDirection": "Dekat jendela saat hujan deras, keranjang Mochi kosong di lantai. Suara Mamas terdengar dari luar layar dan tidak ada tokoh manusia yang tampak."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Tunggu, Mas. Di luar hujan deras dan ada petir. Bahaya kalau Mamas keluar sekarang. Nanti Mamas yang sakit. Kita tunggu hujannya reda, ya.",
+        "visualDirection": "Jendela dengan air hujan mengalir di kaca, keranjang kosong masih terlihat. Suara Ibu lembut dari luar layar."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Kita memang tidak bisa keluar. Tapi kita bisa berdoa. Mochi tidak pernah sendirian, Mas. Allah selalu menjaganya. Allah juga yang memberi rezeki semua makhluk. Mamas ingat ayatnya? Yuk, baca bersama Ibu.",
+        "visualDirection": "Jendela saat hujan, cahaya lampu rumah yang hangat memantul di kaca. Suara Ibu dari luar layar."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "وَمَا مِن دَآبَّةٍ فِى ٱلْأَرْضِ إِلَّا عَلَى ٱللَّهِ رِزْقُهَا",
+        "latin": "Wa mā min dābbatin fil-arḍi illā 'alallāhi rizquhā",
+        "translation": "Dan tidak ada satu pun makhluk bergerak (bernyawa) di bumi melainkan semuanya dijamin Allah rezekinya.",
+        "source": "QS Hud (11): 6"
+      },
+      {
+        "type": "hadits",
+        "arabicText": "فِي كُلِّ كَبِدٍ رَطْبَةٍ أَجْرٌ",
+        "latin": "Fī kulli kabidin raṭbatin ajr",
+        "translation": "Pada setiap (berbuat baik kepada) makhluk yang bernyawa ada pahalanya.",
+        "source": "HR Bukhari no. 2363 dan Muslim no. 2244"
+      },
+      {
+        "type": "doa",
+        "arabicText": "مُطِرْنَا بِفَضْلِ اللَّهِ وَرَحْمَتِهِ",
+        "latin": "Muṭirnā bi faḍlillāhi wa raḥmatih",
+        "translation": "Kita diberi hujan karena karunia dan rahmat Allah.",
+        "source": "HR Bukhari no. 846 dan Muslim no. 71"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Secara umum naskah lolos. Tidak ada visual Nabi, sahabat, atau malaikat. Ketiga dalil sesuai dengan yang saya ketahui. Bacaan Arab sudah dipisah di scene sendiri (scene 8 dan 14) dan dibaca oleh `mamas`. Ada momen interaktif di scene 6. Panjangnya sekitar 360–365 kata menurut hitungan saya, jadi masih dalam batas, meski mepet di batas bawah.",
+      "Scene 2 dan 15 (sebab-akibat kurang jelas): scene 15 bilang 'Mamas selalu menutup pagar', padahal tidak pernah diceritakan siapa yang membiarkan pagar terbuka. Tambahkan satu kalimat pendek di scene 2. Contoh: 'Pagar lupa ditutup.' Atau di scene 13, Mamas mengaku: 'Tadi Mamas lupa tutup pagar, Bu.' Dengan begitu kelalaiannya punya penyelesaian yang jelas.",
+      "Scene 3 (efek suara): 'Duaaar!' sebaiknya dibacakan dengan efek petir yang pelan dan jauh, jangan keras. Ini sesuai aturan visual dan suara yang tenang. Tulis juga di visualDirection: 'suara guntur lembut, tidak mengagetkan'.",
+      "Scene 13 (kalimat terlalu panjang untuk usia 4–6): pecah kalimat hadits jadi dua. Contoh: 'Rasulullah shallallahu 'alaihi wasallam bersabda. Berbuat baik kepada makhluk bernyawa, ada pahalanya.' Kalimat 'Allah menunjukkan tempat berteduh dan air minum untuknya' juga bisa dipendekkan.",
+      "Scene 13 (pesan moral bisa lebih kena): hubungkan hadits dengan kebaikan Pak marbot yang menaruh air untuk kucing. Contoh: 'Seperti Pak marbot yang memberi Mochi minum. Itu berpahala!' Anak jadi punya contoh nyata dari ceritanya sendiri.",
+      "Summary: kalimat 'Semua adegan tidak menampilkan tokoh manusia' tidak wajib menurut pedoman, karena Mamas dan Ibu boleh digambar. Kalau memang sengaja dibuat tanpa wajah, biarkan saja. Kalau tidak, scene 12 dan 13 bisa menampilkan Mamas memeluk Mochi supaya lebih hangat.",
+      "Opsional, kalau mau menambah sedikit isi tanpa bertele-tele: di scene 12 tambahkan satu kalimat Mamas saat bertemu Mochi. Contoh: 'Mochi! Alhamdulillah!' Ini menambah emosi dan menjauhkan naskah dari batas bawah 350 kata."
+    ],
+    "humanCheck": [
+      "Dalil 1 – Ayat: QS Hud (11): 6. Teks: وَمَا مِن دَآبَّةٍ فِى ٱلْأَرْضِ إِلَّا عَلَى ٱللَّهِ رِزْقُهَا. Latin: 'Wa mā min dābbatin fil-arḍi illā 'alallāhi rizquhā'. Arti: 'Dan tidak ada satu pun makhluk bergerak di bumi melainkan dijamin Allah rezekinya.' Cek kesesuaian teks dengan mushaf. Ini hanya potongan awal ayat, jadi pastikan pemotongannya tidak mengubah makna.",
+      "Dalil 2 – Hadits: 'Fī kulli kabidin raṭbatin ajr' (فِي كُلِّ كَبِدٍ رَطْبَةٍ أَجْرٌ). Sumber: HR Bukhari no. 2363 dan Muslim no. 2244 (kisah memberi minum anjing). Cek nomor hadits, karena penomoran bisa beda antar-edisi. Cek juga parafrase di scene 13: 'berbuat baik kepada setiap makhluk bernyawa ada pahalanya'.",
+      "Dalil 3 – Doa sesudah hujan: 'Muṭirnā bi faḍlillāhi wa raḥmatih' (مُطِرْنَا بِفَضْلِ اللَّهِ وَرَحْمَتِهِ). Sumber: HR Bukhari no. 846 dan Muslim no. 71, dari Zaid bin Khalid al-Juhani. Cek nomor hadits. Perlu diingat, lafaz ini aslinya ucapan orang beriman di dalam hadits qudsi, lalu umum diamalkan sebagai dzikir sesudah hujan. Pastikan Anda nyaman menyebutnya 'doa sesudah hujan'.",
+      "Pastikan latin di scene 8 dan 14 sama persis dengan teks Arabnya, dan pelafalan suara AI Mamas benar, terutama ḍ, ṭ, dan 'ain.",
+      "Cek hasil render: kilat dan suara petir di scene 2–3 harus lembut, tanpa kedipan cepat. Adegan Mochi tersesat dan gemetar juga jangan terlalu menakutkan untuk anak 4–6 tahun.",
+      "Judul 'Mochi Hilang Saat Hujan Deras!' menurut saya bukan clickbait karena sesuai isi cerita. Pastikan thumbnail juga tidak berlebihan, misalnya tanpa ekspresi panik atau tulisan yang terlalu dramatis."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ibu! Keranjang Mochi kosong! Mochi belum pulang! Mochi pasti kedinginan. Mamas mau cari Mochi sekarang, ya, Bu!",
+      "background": "rainy-window",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "sad",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "approaching",
+          "at": "Mamas mau cari"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised"
+        },
+        {
+          "character": "mamas",
+          "expression": "sad",
+          "at": "Mochi pasti kedinginan"
+        },
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Tunggu, Mas. Di luar hujan deras dan ada petir. Bahaya kalau Mamas keluar sekarang. Nanti Mamas yang sakit. Kita tunggu hujannya reda, ya.",
+      "background": "rainy-window",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Kita memang tidak bisa keluar. Tapi kita bisa berdoa. Mochi tidak pernah sendirian, Mas. Allah selalu menjaganya. Allah juga yang memberi rezeki semua makhluk. Mamas ingat ayatnya? Yuk, baca bersama Ibu.",
+      "background": "rainy-window",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "Kita bisa berdoa",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mother",
+          "action": "hugging"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Mamas ingat ayatnya"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Yuk"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Kucing Hilang Saat Hujan, Allah Menjaga Semua Makhluk",
+    "description": "Kisah anak muslim: Mochi belum pulang saat hujan deras dan petir. Ibu mengajak Mamas tetap aman di rumah, lalu berdoa karena Allah menjaga dan memberi rezeki semua makhluk (QS Hud: 6). Menyayangi hewan juga berpahala (HR Bukhari 2363, Muslim 2244).\n#Shorts #KisahAnakMuslim #MenyayangiHewan",
+    "tags": [
+      "kucing hilang saat hujan",
+      "cerita anak muslim",
+      "Allah menjaga semua makhluk",
+      "QS Hud ayat 6",
+      "menyayangi hewan",
+      "kisah islami anak",
+      "tawakal untuk anak",
+      "kartun islami anak",
+      "Mamas dan Mochi",
+      "adab anak muslim"
+    ],
+    "thumbnailText": "Mochi Belum Pulang"
+  },
+  "recordingMode": "per-scene",
+  "audioPerScene": [
+    "audio/kucing-hilang-saat-hujan-allah-menjaga-s-5fd0-adegan-1.wav",
+    "audio/kucing-hilang-saat-hujan-allah-menjaga-s-5fd0-adegan-2.wav",
+    "audio/kucing-hilang-saat-hujan-allah-menjaga-s-5fd0-adegan-3.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null
+  ],
+  "statusNote": "Terjadwal tayang 2026-12-02T11:30:00.000Z",
+  "audioFile": "audio/kucing-hilang-saat-hujan-allah-menjaga-s-5fd0-gabung.wav",
+  "render": {
+    "video": "kucing-hilang-saat-hujan-allah-menjaga-s-5fd0.mp4",
+    "scenes": [
+      {
+        "start": 1.5,
+        "duration": 17.133333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.708417,
+              "end": 2.196562
+            },
+            {
+              "start": 5.01225,
+              "end": 5.476042
+            },
+            {
+              "start": 8.1255,
+              "end": 8.652729
+            },
+            {
+              "start": 12.040625,
+              "end": 12.817771
+            },
+            {
+              "start": 16.129583,
+              "end": 16.532083
+            }
+          ],
+          "seconds": 16.53
+        }
+      },
+      {
+        "start": 18.633333333333333,
+        "duration": 18.166666666666668,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.000792,
+              "end": 2.554458
+            },
+            {
+              "start": 6.961187,
+              "end": 7.732854
+            },
+            {
+              "start": 10.740667,
+              "end": 11.54
+            },
+            {
+              "start": 12.110208,
+              "end": 12.513396
+            },
+            {
+              "start": 14.063729,
+              "end": 15.034312
+            }
+          ],
+          "seconds": 17.56
+        }
+      },
+      {
+        "start": 36.8,
+        "duration": 24.9,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.4005,
+              "end": 4.001542
+            },
+            {
+              "start": 7.002813,
+              "end": 7.822917
+            },
+            {
+              "start": 10.610458,
+              "end": 11.262437
+            },
+            {
+              "start": 13.659375,
+              "end": 14.567729
+            },
+            {
+              "start": 18.067833,
+              "end": 18.999854
+            },
+            {
+              "start": 20.490729,
+              "end": 21.320771
+            },
+            {
+              "start": 21.464375,
+              "end": 21.819229
+            },
+            {
+              "start": 22.857771,
+              "end": 23.295292
+            }
+          ],
+          "seconds": 23.3
+        }
+      }
+    ],
+    "time": "2026-12-01T13:19:48.055Z"
+  },
+  "selectedSchedule": "2026-12-02T11:30:00.000Z",
+  "youtube": {
+    "videoId": "s2TesGSwHY0",
+    "url": "https://www.youtube.com/watch?v=s2TesGSwHY0",
+    "publishTime": "2026-12-02T11:30:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
+  },
+  "facebook": {
+    "videoId": "1462656286019329",
+    "url": "https://www.facebook.com/reel/1462656286019329",
+    "kind": "reel",
+    "publishTime": "2026-12-02T11:30:00.000Z",
+    "pageId": "1383005048238430"
+  }
+}

@@ -14,7 +14,7 @@ import { shoutMouth, startleJump } from './reactions';
 import { sobBounce } from './emotion';
 import { Sofa } from './Sofa';
 import { SideSwingPicture } from './SideSwing';
-import { MotherBesideDesk, StudyDesk } from './StudyDesk';
+import { MotherBesideDesk, StudyDesk } from './DuckingDesk';
 
 /** Cara karakter muncul di adegan. */
 export type Entrance = 'kiri' | 'kanan' | 'muncul' | 'ada';

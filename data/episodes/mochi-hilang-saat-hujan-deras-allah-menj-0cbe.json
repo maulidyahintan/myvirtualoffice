@@ -1,8 +1,8 @@
 {
   "id": "mochi-hilang-saat-hujan-deras-allah-menj-0cbe",
   "created": "2026-11-19T05:11:18.638Z",
-  "modified": "2026-11-26T10:57:08.815Z",
-  "status": "needs_video_approval",
+  "modified": "2026-12-01T13:18:11.056Z",
+  "status": "scheduled",
   "idea": {
     "title": "Mochi Hilang Saat Hujan Deras! Allah Menjaga Semua Makhluk-Nya",
     "series": "kisah-sebelum-tidur",
@@ -263,9 +263,179 @@
       "time": "2026-11-26T10:57:08.815Z",
       "by": "pembuat-aksi",
       "message": "Aksi baru \"drinking-from-bowl\" sudah tersedia untuk adegan 10; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-27T07:44:58.783Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"wandering-lost\" sudah tersedia untuk adegan 3; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-27T07:48:06.407Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 2: Pakai aksi baru \"chasing-leaf-over-fence\" di adegan ini: Daun kering tertiup ang"
+    },
+    {
+      "time": "2026-11-27T07:48:15.257Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-27T07:48:15.814Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 2"
+    },
+    {
+      "time": "2026-11-27T07:48:35.711Z",
+      "by": "video-creator",
+      "message": "Pratinjau adegan 2 siap. Kalau sudah cocok, render ulang video lengkap."
+    },
+    {
+      "time": "2026-11-27T07:48:36.845Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 1: Pakai aksi baru \"chasing-leaf\" di adegan ini: Mochi melompat-lompat kecil mengej"
+    },
+    {
+      "time": "2026-11-27T07:48:40.982Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-27T07:48:41.906Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 1"
+    },
+    {
+      "time": "2026-11-27T07:48:52.936Z",
+      "by": "video-creator",
+      "message": "Pratinjau adegan 1 siap. Kalau sudah cocok, render ulang video lengkap."
+    },
+    {
+      "time": "2026-11-27T07:49:48.892Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 10: Pakai aksi baru \"drinking-from-bowl\" di adegan ini: Mochi berjalan pelan ke sudu"
+    },
+    {
+      "time": "2026-11-27T07:49:56.738Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-27T07:49:57.295Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 10"
+    },
+    {
+      "time": "2026-11-27T07:50:23.455Z",
+      "by": "video-creator",
+      "message": "Pratinjau adegan 10 siap. Kalau sudah cocok, render ulang video lengkap."
+    },
+    {
+      "time": "2026-11-27T07:50:24.639Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 11: Pakai aksi baru \"falling-into-puddle\" di adegan ini: Seekor katak kecil melompat"
+    },
+    {
+      "time": "2026-11-27T07:50:32.177Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-27T07:50:32.741Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 11"
+    },
+    {
+      "time": "2026-11-27T07:50:48.589Z",
+      "by": "video-creator",
+      "message": "Pratinjau adegan 11 siap. Kalau sudah cocok, render ulang video lengkap."
+    },
+    {
+      "time": "2026-11-27T07:51:50.665Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 3: Pakai aksi baru \"wandering-lost\" di adegan ini: Mochi yang basah kuyup berjalan "
+    },
+    {
+      "time": "2026-11-27T07:51:58.382Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-27T07:51:58.927Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 3"
+    },
+    {
+      "time": "2026-11-27T07:52:31.521Z",
+      "by": "video-creator",
+      "message": "Pratinjau adegan 3 siap. Kalau sudah cocok, render ulang video lengkap."
+    },
+    {
+      "time": "2026-11-27T07:54:08.264Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-27T07:59:16.427Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-27T08:22:05.706Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-11-29 16:00"
+    },
+    {
+      "time": "2026-11-27T08:22:06.820Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-11-27T08:22:41.788Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak\""
+    },
+    {
+      "time": "2026-11-27T08:22:41.789Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-11-29T09:00:00.000Z"
+    },
+    {
+      "time": "2026-11-27T08:22:41.792Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-11-27T08:22:44.641Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-11-27T08:23:28.611Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-29T09:00:00.000Z: https://www.facebook.com/1383005048238430/videos/972040722383241"
+    },
+    {
+      "time": "2026-11-27T08:24:11.639Z",
+      "by": "channel-manager",
+      "message": "Gagal mengirim ke Facebook: Facebook: HTTP 503"
+    },
+    {
+      "time": "2026-12-01T13:17:57.577Z",
+      "by": "pemilik",
+      "message": "Minta Shorts dari adegan 4, 5, 7"
+    },
+    {
+      "time": "2026-12-01T13:17:58.746Z",
+      "by": "sutradara",
+      "message": "Menyiapkan Shorts dari adegan pilihan pemilik: 4, 5, 7"
+    },
+    {
+      "time": "2026-12-01T13:18:11.056Z",
+      "by": "sutradara",
+      "message": "1 Shorts dibuat: kucing-hilang-saat-hujan-allah-menjaga-s-5fd0"
     }
   ],
-  "statusNote": "Video siap ditonton & disetujui",
+  "statusNote": "Terjadwal tayang 2026-11-29T09:00:00.000Z",
   "script": {
     "title": "Mochi Hilang Saat Hujan Deras! Allah Menjaga Semua Makhluk-Nya",
     "summary": "Sore yang mendung, Mochi mengejar daun kering sampai keluar pagar. Lalu hujan deras turun dan Mochi tersesat. Mamas ingin langsung keluar mencarinya, tapi Ibu melarang karena ada petir. Ibu lalu mengajak Mamas berdoa dan membaca QS Hud: 6. Ayat itu mengingatkan bahwa Allah memberi rezeki dan menjaga setiap makhluk. Sementara itu, Mochi menemukan teras masjid yang kering dan semangkuk air minum. Di sana ada momen lucu dengan seekor katak. Setelah hujan reda, Mochi pulang mendengar panggilan Mamas. Ibu menjelaskan bahwa menyayangi hewan itu berpahala (HR Bukhari & Muslim). Cerita ditutup dengan doa sesudah hujan. Semua adegan tidak menampilkan tokoh manusia. Suara Mamas dan Ibu terdengar dari luar layar.",
@@ -420,14 +590,9 @@
       "actions": [
         {
           "character": "mochi",
-          "action": "playing"
+          "action": "chasing-leaf"
         }
-      ],
-      "requestedAction": {
-        "name": "chasing-leaf",
-        "character": "mochi",
-        "description": "Mochi melompat-lompat kecil mengejar sehelai daun kering yang melayang pelan di halaman, kaki depannya mencoba menepuk daun."
-      }
+      ]
     },
     {
       "type": "story",
@@ -441,24 +606,13 @@
       "actions": [
         {
           "character": "mochi",
-          "action": "playing"
+          "action": "chasing-leaf-over-fence",
+          "at": "Daun itu terbang"
         }
       ],
       "cutaways": [
         {
           "background": "night-storm",
-          "at": "byuuur"
-        }
-      ],
-      "requestedAction": {
-        "name": "chasing-leaf-over-fence",
-        "character": "mochi",
-        "description": "Daun kering tertiup angin melewati pagar, Mochi berlari lalu melompat melewati celah pagar yang terbuka mengejar daun itu sampai menjauh."
-      },
-      "moods": [
-        {
-          "character": "mochi",
-          "expression": "surprised",
           "at": "byuuur"
         }
       ]
@@ -477,16 +631,16 @@
           "character": "mochi",
           "action": "startled",
           "at": "Duaaar"
+        },
+        {
+          "character": "mochi",
+          "action": "wandering-lost",
+          "at": "Ia mencoba pulang"
         }
       ],
       "lightningAt": [
         "Duaaar"
       ],
-      "requestedAction": {
-        "name": "wandering-lost",
-        "character": "mochi",
-        "description": "Mochi yang basah kuyup berjalan bingung menoleh ke kiri lalu ke kanan, berhenti, badannya gemetar pelan, lalu mengeong lirih."
-      },
       "moods": [
         {
           "character": "mochi",
@@ -496,7 +650,7 @@
         {
           "character": "mochi",
           "expression": "sad",
-          "at": "Bulunya"
+          "at": "Ia mencoba pulang"
         }
       ]
     },
@@ -703,15 +857,14 @@
       "actions": [
         {
           "character": "mochi",
-          "action": "sleeping",
-          "at": "Mochi minum"
+          "action": "wandering-lost"
+        },
+        {
+          "character": "mochi",
+          "action": "drinking-from-bowl",
+          "at": "Ada juga semangkuk"
         }
       ],
-      "requestedAction": {
-        "name": "drinking-from-bowl",
-        "character": "mochi",
-        "description": "Mochi berjalan pelan ke sudut teras yang kering, menunduk ke mangkuk kecil berisi air, lalu menjilat airnya pelan-pelan sambil ekornya bergoyang lega."
-      },
       "moods": [
         {
           "character": "mochi",
@@ -720,8 +873,13 @@
         },
         {
           "character": "mochi",
+          "expression": "calm",
+          "at": "Ada juga semangkuk"
+        },
+        {
+          "character": "mochi",
           "expression": "happy",
-          "at": "Mochi minum"
+          "at": "Alhamdulillah"
         }
       ]
     },
@@ -737,15 +895,10 @@
       "actions": [
         {
           "character": "mochi",
-          "action": "startled",
-          "at": "kwok"
+          "action": "falling-into-puddle",
+          "at": "Tiba-tiba"
         }
       ],
-      "requestedAction": {
-        "name": "falling-into-puddle",
-        "character": "mochi",
-        "description": "Seekor katak kecil melompat di depan Mochi; Mochi terlonjak mundur dengan lucu lalu mendarat pelan di genangan dangkal, cipratan air kecil, Mochi mengibaskan badannya sementara katak melompat pergi."
-      },
       "moods": [
         {
           "character": "mochi",
@@ -1521,6 +1674,26 @@
         }
       }
     ],
-    "time": "2026-11-26T06:37:16.537Z"
-  }
+    "time": "2026-11-27T07:59:16.425Z"
+  },
+  "selectedSchedule": "2026-11-29T09:00:00.000Z",
+  "youtube": {
+    "videoId": "Xl7-X9svbPQ",
+    "url": "https://www.youtube.com/watch?v=Xl7-X9svbPQ",
+    "publishTime": "2026-11-29T09:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak",
+      "id": "PLUgYsxxA9xw8"
+    }
+  },
+  "facebook": {
+    "videoId": "972040722383241",
+    "url": "https://www.facebook.com/1383005048238430/videos/972040722383241",
+    "kind": "video",
+    "publishTime": "2026-11-29T09:00:00.000Z",
+    "pageId": "1383005048238430"
+  },
+  "derivatives": [
+    "kucing-hilang-saat-hujan-allah-menjaga-s-5fd0"
+  ]
 }

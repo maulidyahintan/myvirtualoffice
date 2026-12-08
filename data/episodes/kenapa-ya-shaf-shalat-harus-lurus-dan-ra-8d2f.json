@@ -1,8 +1,8 @@
 {
   "id": "kenapa-ya-shaf-shalat-harus-lurus-dan-ra-8d2f",
   "created": "2026-11-19T04:16:48.224Z",
-  "modified": "2026-11-26T07:26:00.471Z",
-  "status": "needs_video_approval",
+  "modified": "2026-11-27T08:16:56.164Z",
+  "status": "scheduled",
   "idea": {
     "title": "Kenapa Ya Shaf Shalat Harus Lurus dan Rapat?",
     "series": "kenapa-ya",
@@ -161,9 +161,39 @@
       "time": "2026-11-26T07:26:00.471Z",
       "by": "video-creator",
       "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-27T08:16:29.600Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-11-28 18:30"
+    },
+    {
+      "time": "2026-11-27T08:16:30.691Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-11-27T08:16:39.710Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-11-27T08:16:39.711Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-11-28T11:30:00.000Z"
+    },
+    {
+      "time": "2026-11-27T08:16:39.713Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-11-27T08:16:56.164Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-28T11:30:00.000Z: https://www.facebook.com/reel/1695474165556305"
     }
   ],
-  "statusNote": "Video siap ditonton & disetujui",
+  "statusNote": "Terjadwal tayang 2026-11-28T11:30:00.000Z",
   "script": {
     "title": "Kenapa Ya Shaf Shalat Harus Lurus dan Rapat? #Shorts",
     "summary": "Mamas dan Ali shalat berjamaah tapi berdiri berjauhan, jadi ada celah besar di shaf. Ibu menyampaikan sabda Nabi ﷺ bahwa lurusnya shaf termasuk kesempurnaan shalat. Di shalat berikutnya, Mamas mengajak Ali merapatkan barisan pelan-pelan tanpa mendorong. Pesan: shaf lurus dan rapat menyempurnakan shalat.",
@@ -482,5 +512,22 @@
       }
     ],
     "time": "2026-11-26T07:26:00.471Z"
+  },
+  "selectedSchedule": "2026-11-28T11:30:00.000Z",
+  "youtube": {
+    "videoId": "3JcuXfZPUpg",
+    "url": "https://www.youtube.com/watch?v=3JcuXfZPUpg",
+    "publishTime": "2026-11-28T11:30:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
+  },
+  "facebook": {
+    "videoId": "1695474165556305",
+    "url": "https://www.facebook.com/reel/1695474165556305",
+    "kind": "reel",
+    "publishTime": "2026-11-28T11:30:00.000Z",
+    "pageId": "1383005048238430"
   }
 }

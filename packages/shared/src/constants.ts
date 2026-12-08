@@ -178,6 +178,12 @@ export const SCENE_PROPS = [
  * and then to the right, stops, trembles softly with drops dripping off its fur, then gives a small sad meow).
  * Mamas only: waving-goodbye (faces Ali, raises one hand high and waves it slowly left and right a few times,
  * cheerfully bobbing a little on tiptoe, saying goodbye before going home).
+ * Mochi only: dashing-under-desk (jumps with fright, then dashes quickly but smoothly under a wooden study desk and
+ * lies curled up beneath it, now and then leaning out to peek; the desk is drawn with it).
+ * Mamas only: watching-tv-hugging-pillow (sits on a sofa hugging a pillow at his chest, absorbed in a switched-on TV
+ * at his right, leaning in towards it and now and then wiggling a little with joy; the sofa and TV are drawn with him).
+ * Mochi only: covering-head-with-paws (curled up at the foot of the bed with its tail wrapped round, slowly covers its
+ * head with both front paws like an earthquake drill, now and then lifting one paw to peek out cutely; bedrooms).
  * Mamas only: ducking-under-desk (crouches under a sturdy wooden study desk with his head ducked, one hand covering
  * his head and the other gripping a desk leg tightly; the desk and Mother kneeling and ducking beside it are drawn
  * with him).
@@ -245,6 +251,9 @@ export const ACTIONS = [
   'yawning-wide',
   'wandering-lost',
   'waving-goodbye',
+  'dashing-under-desk',
+  'watching-tv-hugging-pillow',
+  'covering-head-with-paws',
   'ducking-under-desk',
 ] as const;
 
@@ -274,7 +283,8 @@ export const INTRO_MUSIC_GAIN = 1.625;
 export const FORMAT_SPEC = {
   // the opening stays short (at most 5 s, longer intro music fades out) so children reach the story quickly
   standard: { width: 1920, height: 1080, introSeconds: 3, outroSeconds: 4, maxIntroSeconds: 5, maxOutroSeconds: 12 },
-  short: { width: 1080, height: 1920, introSeconds: 1.5, outroSeconds: 2, maxIntroSeconds: 3, maxOutroSeconds: 4 },
+  // a Short has no opening card: viewers decide in the first 3 s whether to swipe, so it opens on the hook itself
+  short: { width: 1080, height: 1920, introSeconds: 0, outroSeconds: 2, maxIntroSeconds: 0, maxOutroSeconds: 4 },
 } as const;
 
 /** Voice pitch shift limit (semitones). Beyond this voice starts sounding unnatural. */

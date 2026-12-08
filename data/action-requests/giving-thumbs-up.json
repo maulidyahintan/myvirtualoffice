@@ -1,0 +1,16 @@
+{
+  "name": "giving-thumbs-up",
+  "description": "Ibu tersenyum lembut sambil mengangkat satu tangan dan mengacungkan jempol pelan ke arah Mamas, lalu mengangguk pelan.",
+  "characters": [
+    "mother"
+  ],
+  "scenes": [
+    {
+      "episodeId": "selesai-dari-kamar-mandi-mamas-bilang-gh-58db",
+      "scene": 4
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-03T11:13:16.300Z",
+  "updated": "2026-12-03T11:13:16.300Z"
+}

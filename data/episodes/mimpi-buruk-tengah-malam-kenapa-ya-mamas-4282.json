@@ -1,8 +1,8 @@
 {
   "id": "mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282",
   "created": "2026-11-27T01:15:29.886Z",
-  "modified": "2026-11-27T01:15:29.886Z",
-  "status": "idea",
+  "modified": "2026-12-04T12:37:12.527Z",
+  "status": "needs_video_approval",
   "idea": {
     "title": "Mimpi Buruk Tengah Malam! Kenapa Ya Mamas Tidak Perlu Menceritakannya?",
     "series": "kenapa-ya",
@@ -23,6 +23,1545 @@
       "time": "2026-11-27T01:15:29.886Z",
       "by": "riset",
       "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-11-27T10:26:34.889Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-11-27T10:26:39.603Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-11-27T10:28:06.990Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-27T10:28:07.533Z",
+      "by": "penulis",
+      "message": "Bacaan Arab masih bercampur kalimat Indonesia di scene 6 — dipisahkan"
+    },
+    {
+      "time": "2026-11-27T10:28:07.535Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-11-27T10:28:09.648Z",
+      "by": "tulis",
+      "message": "Agen penulis tidak mengembalikan JSON: You've hit your session limit · resets 6pm (Asia/Jakarta)"
+    },
+    {
+      "time": "2026-11-28T23:33:47.282Z",
+      "by": "pemilik",
+      "message": "Dipulihkan"
+    },
+    {
+      "time": "2026-12-01T06:21:59.760Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 5 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-01T06:24:56.271Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 11 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-01T06:25:19.161Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-01T06:25:20.344Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-01T06:25:38.080Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-01T06:26:01.377Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-01T06:26:01.781Z",
+      "by": "sutradara",
+      "message": "Adegan 4 butuh aksi baru \"spreading-arms-wide\" (Mamas duduk di kasur lalu merentangkan kedua tangan lebar-lebar ke samping dan ke atas, seolah menggambarkan monster yang sangat besar, badan sedikit condong ke depan.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-01T06:26:01.782Z",
+      "by": "sutradara",
+      "message": "Adegan 5 butuh aksi baru \"switching-on-light\" (Mamas melompat turun dari kasur, berlari kecil ke saklar di dinding, berjinjit lalu menekan saklar sehingga kamar menjadi terang.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-01T06:26:01.783Z",
+      "by": "sutradara",
+      "message": "Adegan 12 butuh aksi baru \"counting-on-fingers\" (Ibu duduk di tepi kasur, mengangkat satu tangan dan menghitung dengan jari satu per satu dari satu sampai empat, sambil mengangguk pelan ke arah Mamas setiap menambah jari.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-01T06:26:01.785Z",
+      "by": "sutradara",
+      "message": "Adegan 13 butuh aksi baru \"blowing-left-lightly\" (Mamas duduk di kasur, menoleh ke kiri lalu meniup ringan tiga kali dengan bibir dimonyongkan kecil, seperti meludah kecil tanpa ludah, kepala sedikit maju setiap tiupan, lalu kembali menghadap depan.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-01T06:26:01.786Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-01T06:26:43.410Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-01T06:26:44.490Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 14 adegan dengan suara AI gratis (adegan 6, 14 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-01T06:26:57.150Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/14)"
+    },
+    {
+      "time": "2026-12-01T06:27:46.527Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/14)"
+    },
+    {
+      "time": "2026-12-01T06:27:53.046Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/14)"
+    },
+    {
+      "time": "2026-12-01T06:27:53.184Z",
+      "by": "pengisi-suara",
+      "message": "3 adegan diisi suara AI · berhenti: Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi hari ini pukul 15.00 WIB (±1 jam 32 menit lagi) · rekam sendiri adegan 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16"
+    },
+    {
+      "time": "2026-12-02T04:24:16.365Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-02T04:24:17.540Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 11 adegan dengan suara AI gratis (adegan 6, 14 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-02T04:24:28.073Z",
+      "by": "pengisi-suara",
+      "message": "0 adegan diisi suara AI · berhenti: adegan 4 gagal: fetch failed · rekam sendiri adegan 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16"
+    },
+    {
+      "time": "2026-12-02T12:17:03.093Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-02T12:17:04.122Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 11 adegan dengan suara AI gratis (adegan 6, 14 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-02T12:17:16.211Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (1/11)"
+    },
+    {
+      "time": "2026-12-02T12:17:24.673Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 5 diisi suara AI (2/11)"
+    },
+    {
+      "time": "2026-12-02T12:17:31.161Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 7 diisi suara AI (3/11)"
+    },
+    {
+      "time": "2026-12-02T12:18:11.032Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 8 diisi suara AI (4/11)"
+    },
+    {
+      "time": "2026-12-02T12:18:19.269Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 9 diisi suara AI (5/11)"
+    },
+    {
+      "time": "2026-12-02T12:18:31.782Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 10 diisi suara AI (6/11)"
+    },
+    {
+      "time": "2026-12-02T12:18:37.498Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 11 diisi suara AI (7/11)"
+    },
+    {
+      "time": "2026-12-02T12:19:02.129Z",
+      "by": "pengisi-suara",
+      "message": "7 adegan diisi suara AI · berhenti: Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±19 jam 41 menit lagi) · rekam sendiri adegan 6, 12, 13, 14, 15, 16"
+    },
+    {
+      "time": "2026-12-03T11:06:26.230Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-03T11:06:31.213Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 4 adegan dengan suara AI gratis (adegan 6, 14 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-03T11:06:42.463Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 12 diisi suara AI (1/4)"
+    },
+    {
+      "time": "2026-12-03T11:06:51.503Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 13 diisi suara AI (2/4)"
+    },
+    {
+      "time": "2026-12-03T11:07:03.728Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 15 diisi suara AI (3/4)"
+    },
+    {
+      "time": "2026-12-03T11:07:21.518Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 16 diisi suara AI (4/4)"
+    },
+    {
+      "time": "2026-12-03T11:07:21.518Z",
+      "by": "pengisi-suara",
+      "message": "4 adegan diisi suara AI · rekam sendiri adegan 6, 14"
+    },
+    {
+      "time": "2026-12-03T11:11:01.545Z",
+      "by": "pemilik",
+      "message": "Minta adegan 6 diisi suara AI"
+    },
+    {
+      "time": "2026-12-03T11:11:02.766Z",
+      "by": "pengisi-suara",
+      "message": "Membuat suara AI untuk adegan 6"
+    },
+    {
+      "time": "2026-12-03T11:11:13.903Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 6 diisi suara AI (1/1)"
+    },
+    {
+      "time": "2026-12-03T11:11:13.904Z",
+      "by": "pengisi-suara",
+      "message": "1 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-12-04T12:32:33.341Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 14 diubah"
+    },
+    {
+      "time": "2026-12-04T12:32:43.547Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 14 diupload"
+    },
+    {
+      "time": "2026-12-04T12:32:45.575Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-04T12:32:46.566Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-04T12:37:12.527Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
     }
-  ]
+  ],
+  "statusNote": "Video siap ditonton & disetujui",
+  "script": {
+    "title": "Mimpi Buruk Tengah Malam! Kenapa Ya Mamas Tidak Perlu Menceritakannya?",
+    "summary": "Tengah malam, Mamas terbangun karena mimpi dikejar monster. Ia ingin menceritakan semuanya, juga kepada Ali besok, dan tidak mau tidur lagi. Ibu menjelaskan dengan lembut. Mimpi buruk datang dari setan dan tidak bisa mencelakakan kita. Rasulullah ﷺ mengajarkan empat langkah: meniup ringan ke kiri tiga kali, berlindung kepada Allah, tidak menceritakannya, lalu pindah posisi tidur. Mamas mempraktikkannya dan bisa tidur lagi dengan tenang karena Allah yang menjaga.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Assalamu'alaikum, adik-adik! Tengah malam yang sunyi, Mamas tiba-tiba terbangun sambil berteriak.",
+        "visualDirection": "Kamar malam yang remang, Mamas duduk tegak di kasur sambil memeluk selimut, Mochi tidur meringkuk di ujung kasur."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ibuuu! Mamas mimpi dikejar monster hitam besar! Dia lari kencang sekali. Terus Mamas jatuh di dekat pohon, terus monsternya…",
+        "visualDirection": "Kamar malam, Ibu bergegas masuk membawa lampu kecil, Mamas melambaikan tangan dengan gelisah."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Sst, Ibu di sini, Mas. Sini, peluk Ibu dulu. Ceritanya cukup sampai situ saja, ya.",
+        "visualDirection": "Kamar malam, Ibu duduk di tepi kasur dan memeluk Mamas dengan hangat."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Lho, kenapa, Bu? Mamas mau cerita semuanya. Besok Mamas juga mau cerita ke Ali di sekolah. Biar Ali tahu monsternya seram sekali!",
+        "visualDirection": "Kamar malam, Mamas melepas pelukan dan merentangkan tangan lebar-lebar seolah menggambarkan monster besar."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas lalu melompat dari kasur dan menyalakan semua lampu. \"Pokoknya Mamas tidak mau tidur lagi!\" katanya.",
+        "visualDirection": "Kamar menjadi terang, Mamas berdiri di dekat saklar, Mochi terlihat lucu dengan kaos kaki di atas kepalanya di dalam keranjang baju."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Hihi, lihat, Mochi sampai ikut kaget. Ayo duduk sini, Mas. Ibu jelaskan pelan-pelan, ya. Rasulullah shallallāhu 'alaihi wa sallam bersabda, mimpi yang baik datangnya dari Allah. Sedangkan mimpi buruk datangnya dari setan.",
+        "visualDirection": "Kamar terang, Ibu tersenyum sambil menepuk kasur di sebelahnya, Mochi mengintip dari keranjang."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Dari setan? Berarti monsternya bisa datang beneran ke kamar Mamas, Bu?",
+        "visualDirection": "Kamar, Mamas duduk merapat ke Ibu sambil melirik ke arah jendela yang gelap."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Tidak, Mas. Rasulullah bersabda, mimpi buruk itu tidak akan mencelakakan kita. Monsternya hanya ada di dalam mimpi. Setan cuma ingin kita takut dan sedih. Dan ingat, Mas, Allah selalu menjaga kita. Allah tidak pernah tidur.",
+        "visualDirection": "Kamar, Ibu menunjuk ke luar jendela yang memperlihatkan langit malam penuh bintang yang tenang."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Oh, begitu. Tapi kenapa Mamas tidak boleh menceritakannya, Bu? Ke Ali juga tidak boleh?",
+        "visualDirection": "Kamar, Mamas memiringkan kepala dengan penasaran, Mochi naik kembali ke kasur."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Rasulullah berpesan, mimpi buruk jangan diceritakan kepada siapa pun. Coba pikir, Mas. Kalau Mamas cerita ke Ali, Mamas jadi ingat lagi rasa takutnya. Ali juga bisa ikut takut. Lebih baik kita lupakan saja.",
+        "visualDirection": "Kamar, Ibu mengusap kepala Mamas dengan lembut, suasana mulai tenang."
+      },
+      {
+        "type": "question",
+        "speaker": "narrator",
+        "narration": "Nah, adik-adik, kalau terbangun karena mimpi buruk, apa yang sebaiknya Mamas lakukan?",
+        "visualDirection": "Langit malam yang tenang dengan bulan sabit dan bintang berkelip pelan."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Rasulullah mengajarkan empat langkah. Pertama, tiup ringan ke kiri tiga kali, seperti meludah kecil tanpa banyak ludah. Kedua, berlindung kepada Allah dari setan, tiga kali. Ketiga, jangan ceritakan mimpinya. Keempat, pindah posisi tidur.",
+        "visualDirection": "Kamar, Ibu menghitung dengan jari satu sampai empat, Mamas memperhatikan dengan serius."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas menoleh ke kiri. Fuh, fuh, fuh. Tiga kali tiupan kecil. Lalu Mamas dan Ibu membaca bersama dengan suara pelan.",
+        "visualDirection": "Kamar yang lampunya mulai diredupkan, Mamas menoleh ke kiri dan meniup pelan, Ibu di sampingnya."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "A'ūdzu billāhi minasy-syaithānir-rajīm. A'ūdzu billāhi minasy-syaithānir-rajīm.",
+        "visualDirection": "Kamar malam yang remang, Mamas duduk tenang menengadahkan tangan, Ibu berdoa di sebelahnya."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, aku berlindung kepada Allah dari setan yang terkutuk. Sekarang Mamas tidurnya miring ke sisi yang lain, ya. Nanti kalau Mamas mimpi indah, itu dari Allah. Mimpi baik boleh diceritakan kepada orang yang Mamas sayangi.",
+        "visualDirection": "Kamar malam, Ibu merapikan selimut sementara Mamas berbaring kembali."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas berbalik ke sisi lain. Eh, ekor Mochi menggelitik hidungnya. Mamas terkikik pelan. \"Bu, hati Mamas sudah tenang. Allah yang menjaga Mamas. Besok Mamas cerita mimpi bagus ke Ibu saja!\" Adik-adik, kalau mimpi buruk, jangan takut dan jangan diceritakan. Ingat empat langkahnya, ya. Wassalamu'alaikum!",
+        "visualDirection": "Kamar malam yang damai, Mamas tidur miring tersenyum, ekor Mochi melingkar di dekat bantal, Ibu mematikan lampu."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "hadits",
+        "arabicText": "الرُّؤْيَا الصَّالِحَةُ مِنَ اللَّهِ، وَالْحُلُمُ مِنَ الشَّيْطَانِ، فَإِذَا حَلَمَ أَحَدُكُمْ حُلُمًا يَخَافُهُ فَلْيَبْصُقْ عَنْ يَسَارِهِ، وَلْيَتَعَوَّذْ بِاللَّهِ مِنْ شَرِّهَا، فَإِنَّهَا لَا تَضُرُّهُ",
+        "latin": "Ar-ru'yash-shāliḥatu minallāh, wal-ḥulmu minasy-syaithān, fa idzā ḥalama aḥadukum ḥulman yakhāfuhu falyabshuq 'an yasārihi, walyata'awwadz billāhi min syarrihā, fa innahā lā tadhurruhu.",
+        "translation": "Mimpi yang baik datang dari Allah, dan mimpi buruk datang dari setan. Jika salah seorang dari kalian bermimpi sesuatu yang ia takuti, hendaklah ia meludah (meniup ringan) ke kirinya dan berlindung kepada Allah dari keburukannya, karena mimpi itu tidak akan mencelakakannya.",
+        "source": "HR. al-Bukhari no. 6995, dari Abu Qatadah radhiyallahu 'anhu"
+      },
+      {
+        "type": "hadits",
+        "arabicText": "فَإِنْ رَأَى رُؤْيَا حَسَنَةً فَلْيُبْشِرْ وَلَا يُخْبِرْ إِلَّا مَنْ يُحِبُّ، وَإِنْ رَأَى مَا يَكْرَهُ فَلْيَتْفُلْ عَنْ يَسَارِهِ ثَلَاثًا، وَلْيَتَعَوَّذْ بِاللَّهِ مِنْ شَرِّ الشَّيْطَانِ وَشَرِّهَا، وَلَا يُحَدِّثْ بِهَا أَحَدًا، فَإِنَّهَا لَنْ تَضُرَّهُ",
+        "translation": "Jika ia melihat mimpi yang baik, hendaklah ia bergembira dan tidak menceritakannya kecuali kepada orang yang ia cintai. Jika ia melihat mimpi yang tidak ia sukai, hendaklah ia meludah ringan ke kirinya tiga kali, berlindung kepada Allah dari keburukan setan dan keburukan mimpi itu, dan jangan menceritakannya kepada siapa pun, karena mimpi itu tidak akan mencelakakannya.",
+        "source": "HR. Muslim no. 2261, dari Abu Qatadah radhiyallahu 'anhu"
+      },
+      {
+        "type": "hadits",
+        "arabicText": "إِذَا رَأَى أَحَدُكُمُ الرُّؤْيَا يَكْرَهُهَا فَلْيَبْصُقْ عَنْ يَسَارِهِ ثَلَاثًا، وَلْيَسْتَعِذْ بِاللَّهِ مِنَ الشَّيْطَانِ ثَلَاثًا، وَلْيَتَحَوَّلْ عَنْ جَنْبِهِ الَّذِي كَانَ عَلَيْهِ",
+        "translation": "Jika salah seorang dari kalian melihat mimpi yang tidak ia sukai, hendaklah ia meludah ringan ke kirinya tiga kali, berlindung kepada Allah dari setan tiga kali, dan berpindah dari sisi tubuh yang tadinya ia tiduri.",
+        "source": "HR. Muslim no. 2262, dari Jabir bin Abdillah radhiyallahu 'anhu"
+      },
+      {
+        "type": "doa",
+        "arabicText": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+        "latin": "A'ūdzu billāhi minasy-syaithānir-rajīm",
+        "translation": "Aku berlindung kepada Allah dari setan yang terkutuk.",
+        "source": "Lafaz isti'adzah dari QS. An-Nahl: 98 (\"fasta'idz billāhi minasy-syaithānir-rajīm\"); dibaca tiga kali sesuai perintah dalam HR. Muslim no. 2262"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ",
+        "latin": "Allāhu lā ilāha illā huwal-ḥayyul-qayyūm, lā ta'khudzuhū sinatuw wa lā naum",
+        "translation": "Allah, tidak ada Tuhan selain Dia, Yang Mahahidup, Yang terus-menerus mengurus makhluk-Nya. Dia tidak mengantuk dan tidak tidur. (Dasar ucapan Ibu: \"Allah tidak pernah tidur.\")",
+        "source": "QS. Al-Baqarah: 255"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Assalamu'alaikum, adik-adik! Tengah malam yang sunyi, Mamas tiba-tiba terbangun sambil berteriak.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Mimpi Buruk",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "sleeping-in-bed"
+        },
+        {
+          "character": "mamas",
+          "action": "startled",
+          "at": "tiba-tiba terbangun"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "tiba-tiba terbangun"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ibuuu! Mamas mimpi dikejar monster hitam besar! Dia lari kencang sekali. Terus Mamas jatuh di dekat pohon, terus monsternya…",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "sad",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mother",
+          "action": "approaching",
+          "at": "Ibuuu"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Sst, Ibu di sini, Mas. Sini, peluk Ibu dulu. Ceritanya cukup sampai situ saja, ya.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "peluk Ibu"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Lho, kenapa, Bu? Mamas mau cerita semuanya. Besok Mamas juga mau cerita ke Ali di sekolah. Biar Ali tahu monsternya seram sekali!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "requestedAction": {
+        "name": "spreading-arms-wide",
+        "character": "mamas",
+        "description": "Mamas duduk di kasur lalu merentangkan kedua tangan lebar-lebar ke samping dan ke atas, seolah menggambarkan monster yang sangat besar, badan sedikit condong ke depan."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Biar Ali"
+        },
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas lalu melompat dari kasur dan menyalakan semua lampu. \"Pokoknya Mamas tidak mau tidur lagi!\" katanya.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "surprised",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "shouting",
+          "at": "Pokoknya"
+        },
+        {
+          "character": "mochi",
+          "action": "startled",
+          "at": "menyalakan semua lampu"
+        }
+      ],
+      "requestedAction": {
+        "name": "switching-on-light",
+        "character": "mamas",
+        "description": "Mamas melompat turun dari kasur, berlari kecil ke saklar di dinding, berjinjit lalu menekan saklar sehingga kamar menjadi terang."
+      },
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Hihi, lihat, Mochi sampai ikut kaget. Ayo duduk sini, Mas. Ibu jelaskan pelan-pelan, ya. Rasulullah shallallāhu 'alaihi wa sallam bersabda, mimpi yang baik datangnya dari Allah. Sedangkan mimpi buruk datangnya dari setan.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Mimpi buruk dari setan",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "hiding-behind-pillow"
+        },
+        {
+          "character": "mother",
+          "action": "holding-shoulders",
+          "at": "Ayo duduk"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "happy",
+          "at": "Hihi"
+        },
+        {
+          "character": "mother",
+          "expression": "calm",
+          "at": "Rasulullah"
+        },
+        {
+          "character": "mochi",
+          "expression": "surprised"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Rasulullah"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Dari setan? Berarti monsternya bisa datang beneran ke kamar Mamas, Bu?",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "sad",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mochi",
+          "action": "hiding-behind-pillow"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Tidak, Mas. Rasulullah bersabda, mimpi buruk itu tidak akan mencelakakan kita. Monsternya hanya ada di dalam mimpi. Setan cuma ingin kita takut dan sedih. Dan ingat, Mas, Allah selalu menjaga kita. Allah tidak pernah tidur.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "Allah selalu menjaga",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "night-sky",
+          "at": "Allah selalu menjaga kita",
+          "until": "Allah tidak pernah tidur"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Monsternya hanya"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Oh, begitu. Tapi kenapa Mamas tidak boleh menceritakannya, Bu? Ke Ali juga tidak boleh?",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Tapi kenapa"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Ke Ali"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Rasulullah berpesan, mimpi buruk jangan diceritakan kepada siapa pun. Coba pikir, Mas. Kalau Mamas cerita ke Ali, Mamas jadi ingat lagi rasa takutnya. Ali juga bisa ikut takut. Lebih baik kita lupakan saja.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Jangan diceritakan",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Lebih baik"
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "speaker": "narrator",
+      "narration": "Nah, adik-adik, kalau terbangun karena mimpi buruk, apa yang sebaiknya Mamas lakukan?",
+      "background": "night-sky",
+      "characters": [],
+      "expression": "thinking",
+      "screenText": "Apa yang dilakukan?"
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Rasulullah mengajarkan empat langkah. Pertama, tiup ringan ke kiri tiga kali, seperti meludah kecil tanpa banyak ludah. Kedua, berlindung kepada Allah dari setan, tiga kali. Ketiga, jangan ceritakan mimpinya. Keempat, pindah posisi tidur.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Empat langkah",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "requestedAction": {
+        "name": "counting-on-fingers",
+        "character": "mother",
+        "description": "Ibu duduk di tepi kasur, mengangkat satu tangan dan menghitung dengan jari satu per satu dari satu sampai empat, sambil mengangguk pelan ke arah Mamas setiap menambah jari."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas menoleh ke kiri. Fuh, fuh, fuh. Tiga kali tiupan kecil. Lalu Mamas dan Ibu membaca bersama dengan suara pelan.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "requestedAction": {
+        "name": "blowing-left-lightly",
+        "character": "mamas",
+        "description": "Mamas duduk di kasur, menoleh ke kiri lalu meniup ringan tiga kali dengan bibir dimonyongkan kecil, seperti meludah kecil tanpa ludah, kepala sedikit maju setiap tiupan, lalu kembali menghadap depan."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "A'ūdzu billāhi minasy-syaithānir-rajīm. A'ūdzu billāhi minasy-syaithānir-rajīm.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+        "latin": "A'ūdzu billāhi minasy-syaithānir-rajīm",
+        "meaning": "Aku berlindung kepada Allah dari setan yang terkutuk."
+      },
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        },
+        {
+          "character": "mother",
+          "action": "praying"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya, aku berlindung kepada Allah dari setan yang terkutuk. Sekarang Mamas tidurnya miring ke sisi yang lain, ya. Nanti kalau Mamas mimpi indah, itu dari Allah. Mimpi baik boleh diceritakan kepada orang yang Mamas sayangi.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "lying-on-right-side",
+          "at": "Sekarang Mamas"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "mimpi indah"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas berbalik ke sisi lain. Eh, ekor Mochi menggelitik hidungnya. Mamas terkikik pelan. \"Bu, hati Mamas sudah tenang. Allah yang menjaga Mamas. Besok Mamas cerita mimpi bagus ke Ibu saja!\" Adik-adik, kalau mimpi buruk, jangan takut dan jangan diceritakan. Ingat empat langkahnya, ya. Wassalamu'alaikum!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Allah yang menjaga",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "lying-on-right-side"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "ekor Mochi"
+        },
+        {
+          "character": "mamas",
+          "action": "falling-asleep",
+          "at": "Adik-adik, kalau"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping",
+          "at": "Ingat empat"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "terkikik"
+        },
+        {
+          "character": "mamas",
+          "expression": "calm",
+          "at": "Adik-adik, kalau"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Adab Mimpi Buruk untuk Anak | Kenapa Ya Tidak Perlu Diceritakan?",
+    "description": "Apa yang sebaiknya dilakukan anak saat mimpi buruk? Di seri Kenapa Ya, Mamas belajar adab mimpi buruk sesuai sunnah Rasulullah ﷺ bersama Ibu.\n\nTengah malam, Mamas terbangun karena mimpi dikejar monster. Ia ingin menceritakannya kepada Ali di sekolah. Ia juga tidak mau tidur lagi. Ibu menjelaskan dengan lembut bahwa mimpi buruk datang dari setan dan tidak bisa mencelakakan kita. Allah selalu menjaga kita dan Allah tidak pernah tidur.\n\nPelajaran hari ini:\n• Mimpi baik datang dari Allah, mimpi buruk datang dari setan.\n• Ada 4 langkah saat mimpi buruk: meniup ringan ke kiri 3x, membaca ta'awudz 3x, tidak menceritakannya, lalu pindah posisi tidur.\n• Mimpi baik boleh diceritakan kepada orang yang kita sayangi.\n\nDalil:\n• HR. al-Bukhari no. 6995 dan HR. Muslim no. 2261 (dari Abu Qatadah radhiyallahu 'anhu)\n• HR. Muslim no. 2262 (dari Jabir bin Abdillah radhiyallahu 'anhu)\n• Lafaz ta'awudz: QS. An-Nahl: 98\n• Allah tidak mengantuk dan tidak tidur: QS. Al-Baqarah: 255\n\nAyah dan Bunda, yuk temani si kecil menonton, lalu praktikkan keempat langkahnya bersama sebelum tidur. Tonton juga episode lain di seri Kenapa Ya untuk belajar adab sehari-hari bersama Mamas.\n\n#CeritaIslamiAnak #AdabTidur #KenapaYa",
+    "tags": [
+      "cerita islami anak",
+      "adab mimpi buruk",
+      "mimpi buruk anak islam",
+      "apa yang dilakukan saat mimpi buruk",
+      "doa mimpi buruk untuk anak",
+      "adab tidur anak muslim",
+      "sunnah mimpi buruk",
+      "taawudz untuk anak",
+      "hadits tentang mimpi",
+      "kenapa ya mamas",
+      "kartun islami anak",
+      "belajar adab islami anak",
+      "anak takut tidur sendiri",
+      "cerita sebelum tidur islami"
+    ],
+    "thumbnailText": "Mimpi Buruk? Jangan Takut!"
+  },
+  "audioPerScene": [
+    "audio/mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282-adegan-1-ai-mx4bdx4t.wav",
+    "audio/mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282-adegan-2-ai-mx4bez8f.wav",
+    "audio/mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282-adegan-3-ai-mx4bf49h.wav",
+    "audio/mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282-adegan-4-ai-mx63ca7l.wav",
+    "audio/mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282-adegan-5-ai-mx63cgqo.wav",
+    "audio/mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282-adegan-6-ai-mx7gf7ji.wav",
+    "audio/mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282-adegan-7-ai-mx63clqw.wav",
+    "audio/mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282-adegan-8-ai-mx63dgic.wav",
+    "audio/mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282-adegan-9-ai-mx63dmv8.wav",
+    "audio/mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282-adegan-10-ai-mx63dwis.wav",
+    "audio/mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282-adegan-11-ai-mx63e0xk.wav",
+    "audio/mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282-adegan-12-ai-mx7g9e3h.wav",
+    "audio/mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282-adegan-13-ai-mx7g9l2l.wav",
+    "audio/mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282-adegan-14-mx8yrv2x.mp3",
+    "audio/mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282-adegan-15-ai-mx7g9ui7.wav",
+    "audio/mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282-adegan-16-ai-mx7ga88b.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282-adegan-1-ai-mx4bdx4t.wav": "gemini-3.1-flash-tts-preview",
+    "audio/mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282-adegan-2-ai-mx4bez8f.wav": "gemini-3.1-flash-tts-preview",
+    "audio/mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282-adegan-3-ai-mx4bf49h.wav": "gemini-3.1-flash-tts-preview",
+    "audio/mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282-adegan-4-ai-mx63ca7l.wav": "gemini-3.1-flash-tts-preview",
+    "audio/mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282-adegan-5-ai-mx63cgqo.wav": "gemini-3.1-flash-tts-preview",
+    "audio/mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282-adegan-7-ai-mx63clqw.wav": "gemini-3.1-flash-tts-preview",
+    "audio/mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282-adegan-8-ai-mx63dgic.wav": "gemini-3.1-flash-tts-preview",
+    "audio/mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282-adegan-9-ai-mx63dmv8.wav": "gemini-3.1-flash-tts-preview",
+    "audio/mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282-adegan-10-ai-mx63dwis.wav": "gemini-3.1-flash-tts-preview",
+    "audio/mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282-adegan-11-ai-mx63e0xk.wav": "gemini-3.1-flash-tts-preview",
+    "audio/mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282-adegan-12-ai-mx7g9e3h.wav": "gemini-3.1-flash-tts-preview",
+    "audio/mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282-adegan-13-ai-mx7g9l2l.wav": "gemini-3.1-flash-tts-preview",
+    "audio/mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282-adegan-15-ai-mx7g9ui7.wav": "gemini-3.1-flash-tts-preview",
+    "audio/mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282-adegan-16-ai-mx7ga88b.wav": "gemini-3.1-flash-tts-preview",
+    "audio/mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282-adegan-6-ai-mx7gf7ji.wav": "gemini-3.1-flash-tts-preview"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282-gabung.wav",
+  "render": {
+    "video": "mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282.mp4",
+    "thumbnail": "mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282.png",
+    "scenes": [
+      {
+        "start": 5,
+        "duration": 12.6,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.670896,
+              "end": 4.710021
+            },
+            {
+              "start": 7.039125,
+              "end": 7.950458
+            },
+            {
+              "start": 11.609813,
+              "end": 12
+            }
+          ],
+          "seconds": 12
+        }
+      },
+      {
+        "start": 17.6,
+        "duration": 19.166666666666668,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 7.4905,
+              "end": 7.973521
+            },
+            {
+              "start": 10.976562,
+              "end": 11.484417
+            },
+            {
+              "start": 18.185333,
+              "end": 18.547708
+            }
+          ],
+          "seconds": 18.55
+        }
+      },
+      {
+        "start": 36.766666666666666,
+        "duration": 12.566666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0.950708,
+              "end": 1.712208
+            },
+            {
+              "start": 3.779333,
+              "end": 4.698458
+            },
+            {
+              "start": 5.057958,
+              "end": 5.842167
+            },
+            {
+              "start": 6.659354,
+              "end": 7.887792
+            },
+            {
+              "start": 8.954313,
+              "end": 9.550313
+            },
+            {
+              "start": 11.570708,
+              "end": 11.994
+            }
+          ],
+          "seconds": 11.99
+        }
+      },
+      {
+        "start": 49.333333333333336,
+        "duration": 18.766666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0.859771,
+              "end": 1.230708
+            },
+            {
+              "start": 2.899854,
+              "end": 3.547583
+            },
+            {
+              "start": 7.104188,
+              "end": 7.834854
+            },
+            {
+              "start": 12.302625,
+              "end": 12.864917
+            },
+            {
+              "start": 17.707604,
+              "end": 18.159437
+            }
+          ],
+          "seconds": 18.16
+        }
+      },
+      {
+        "start": 68.1,
+        "duration": 13.433333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.378354,
+              "end": 1.775333
+            },
+            {
+              "start": 4.006188,
+              "end": 4.561917
+            },
+            {
+              "start": 7.211625,
+              "end": 8.309646
+            },
+            {
+              "start": 8.92325,
+              "end": 9.280437
+            },
+            {
+              "start": 11.034021,
+              "end": 11.741396
+            },
+            {
+              "start": 12.455813,
+              "end": 12.84
+            }
+          ],
+          "seconds": 12.84
+        }
+      },
+      {
+        "start": 81.53333333333333,
+        "duration": 25.166666666666668,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.290271,
+              "end": 2.777562
+            },
+            {
+              "start": 4.824583,
+              "end": 5.599375
+            },
+            {
+              "start": 7.761396,
+              "end": 8.205917
+            },
+            {
+              "start": 10.042729,
+              "end": 11.217854
+            },
+            {
+              "start": 14.911229,
+              "end": 16.005271
+            },
+            {
+              "start": 19.269896,
+              "end": 20.102562
+            }
+          ],
+          "seconds": 24.56
+        }
+      },
+      {
+        "start": 106.7,
+        "duration": 9.833333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.044479,
+              "end": 2.813604
+            },
+            {
+              "start": 3.926979,
+              "end": 4.30225
+            },
+            {
+              "start": 8.807479,
+              "end": 9.2455
+            }
+          ],
+          "seconds": 9.25
+        }
+      },
+      {
+        "start": 116.53333333333333,
+        "duration": 25.8,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.683771,
+              "end": 2.217812
+            },
+            {
+              "start": 3.985437,
+              "end": 4.640646
+            },
+            {
+              "start": 8.817104,
+              "end": 9.639729
+            },
+            {
+              "start": 12.826021,
+              "end": 13.708396
+            },
+            {
+              "start": 17.167312,
+              "end": 18.069312
+            },
+            {
+              "start": 22.190521,
+              "end": 22.967021
+            },
+            {
+              "start": 24.782375,
+              "end": 25.2
+            }
+          ],
+          "seconds": 25.2
+        }
+      },
+      {
+        "start": 142.33333333333334,
+        "duration": 12.8,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0,
+              "end": 0.37375
+            },
+            {
+              "start": 3.268042,
+              "end": 3.812
+            },
+            {
+              "start": 4.694146,
+              "end": 5.088625
+            },
+            {
+              "start": 8.403583,
+              "end": 9.149479
+            },
+            {
+              "start": 11.783792,
+              "end": 12.187479
+            }
+          ],
+          "seconds": 12.19
+        }
+      },
+      {
+        "start": 155.13333333333333,
+        "duration": 24.133333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.884083,
+              "end": 3.395083
+            },
+            {
+              "start": 7.675813,
+              "end": 8.490208
+            },
+            {
+              "start": 9.982375,
+              "end": 10.55725
+            },
+            {
+              "start": 12.780417,
+              "end": 13.300229
+            },
+            {
+              "start": 16.3725,
+              "end": 17.059979
+            },
+            {
+              "start": 19.291979,
+              "end": 20.112188
+            },
+            {
+              "start": 23.079083,
+              "end": 23.544937
+            }
+          ],
+          "seconds": 23.54
+        }
+      },
+      {
+        "start": 179.26666666666668,
+        "duration": 13.033333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0.803042,
+              "end": 1.262312
+            },
+            {
+              "start": 2.343083,
+              "end": 3.067312
+            },
+            {
+              "start": 5.692479,
+              "end": 6.457104
+            },
+            {
+              "start": 8.995667,
+              "end": 9.434
+            }
+          ],
+          "seconds": 9.43
+        }
+      },
+      {
+        "start": 192.3,
+        "duration": 27,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.785083,
+              "end": 4.438438
+            },
+            {
+              "start": 5.311625,
+              "end": 5.840979
+            },
+            {
+              "start": 8.479604,
+              "end": 9.028229
+            },
+            {
+              "start": 12.28275,
+              "end": 13.187875
+            },
+            {
+              "start": 13.957437,
+              "end": 14.470812
+            },
+            {
+              "start": 18.229729,
+              "end": 19.169417
+            },
+            {
+              "start": 19.958604,
+              "end": 20.506354
+            },
+            {
+              "start": 22.238958,
+              "end": 23.130708
+            },
+            {
+              "start": 23.891042,
+              "end": 24.547146
+            },
+            {
+              "start": 26.028354,
+              "end": 26.4
+            }
+          ],
+          "seconds": 26.4
+        }
+      },
+      {
+        "start": 219.3,
+        "duration": 22.3,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.268187,
+              "end": 4.584688
+            },
+            {
+              "start": 5.454521,
+              "end": 6.217583
+            },
+            {
+              "start": 6.956042,
+              "end": 7.816417
+            },
+            {
+              "start": 8.71575,
+              "end": 9.537396
+            },
+            {
+              "start": 10.769187,
+              "end": 11.216146
+            },
+            {
+              "start": 12.725396,
+              "end": 13.897917
+            },
+            {
+              "start": 14.785708,
+              "end": 15.348167
+            },
+            {
+              "start": 16.900417,
+              "end": 17.260354
+            },
+            {
+              "start": 18.745792,
+              "end": 19.155125
+            },
+            {
+              "start": 21.278063,
+              "end": 21.68
+            }
+          ],
+          "seconds": 21.68
+        }
+      },
+      {
+        "start": 241.6,
+        "duration": 7.366666666666666,
+        "speechAlignment": {
+          "pauses": [],
+          "seconds": 6.78
+        }
+      },
+      {
+        "start": 248.96666666666667,
+        "duration": 25.566666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.630313,
+              "end": 2.139187
+            },
+            {
+              "start": 5.250583,
+              "end": 5.625938
+            },
+            {
+              "start": 8.258917,
+              "end": 9.057083
+            },
+            {
+              "start": 13.415729,
+              "end": 14.026
+            },
+            {
+              "start": 17.217708,
+              "end": 17.633146
+            },
+            {
+              "start": 19.4175,
+              "end": 20.269417
+            }
+          ],
+          "seconds": 24.97
+        }
+      },
+      {
+        "start": 274.53333333333336,
+        "duration": 38.4,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.334979,
+              "end": 1.707208
+            },
+            {
+              "start": 3.584583,
+              "end": 4.727458
+            },
+            {
+              "start": 4.930875,
+              "end": 5.589333
+            },
+            {
+              "start": 8.485229,
+              "end": 9.745271
+            },
+            {
+              "start": 12.085354,
+              "end": 13.366729
+            },
+            {
+              "start": 13.779771,
+              "end": 14.431104
+            },
+            {
+              "start": 16.329979,
+              "end": 17.041729
+            },
+            {
+              "start": 18.873812,
+              "end": 19.777833
+            },
+            {
+              "start": 20.554917,
+              "end": 20.918208
+            },
+            {
+              "start": 23.390833,
+              "end": 24.813167
+            },
+            {
+              "start": 25.687708,
+              "end": 26.231479
+            },
+            {
+              "start": 27.609979,
+              "end": 28.012187
+            },
+            {
+              "start": 31.021417,
+              "end": 31.957333
+            },
+            {
+              "start": 33.657438,
+              "end": 34.518958
+            },
+            {
+              "start": 36.384208,
+              "end": 36.8
+            }
+          ],
+          "seconds": 36.8
+        }
+      }
+    ],
+    "time": "2026-12-04T12:37:12.526Z"
+  }
 }

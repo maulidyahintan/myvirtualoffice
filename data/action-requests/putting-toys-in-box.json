@@ -1,0 +1,16 @@
+{
+  "name": "putting-toys-in-box",
+  "description": "Mamas berjongkok memungut mainan (mobil, balok, gajah kayu) dari lantai satu per satu lalu memasukkannya dengan rapi ke kotak mainan, kemudian menutup kotaknya dan berdiri tersenyum puas.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "janji-main-bola-batal-kenapa-ya-kita-bil-c2f9",
+      "scene": 16
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-02T12:21:52.299Z",
+  "updated": "2026-12-02T12:21:52.299Z"
+}

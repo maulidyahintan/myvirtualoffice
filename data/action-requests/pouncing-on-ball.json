@@ -1,0 +1,16 @@
+{
+  "name": "pouncing-on-ball",
+  "description": "Mochi tiba-tiba melompat ringan ke atas bola di dekat pintu, berusaha berdiri di atasnya, bola bergulir pelan sehingga Mochi oleng lucu lalu turun dan duduk di sampingnya sambil mengibaskan ekor.",
+  "characters": [
+    "mochi"
+  ],
+  "scenes": [
+    {
+      "episodeId": "janji-main-bola-batal-kenapa-ya-kita-bil-c2f9",
+      "scene": 13
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-02T12:21:52.299Z",
+  "updated": "2026-12-02T12:21:52.299Z"
+}

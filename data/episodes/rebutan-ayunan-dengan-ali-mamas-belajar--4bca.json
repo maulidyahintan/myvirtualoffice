@@ -1,7 +1,7 @@
 {
   "id": "rebutan-ayunan-dengan-ali-mamas-belajar--4bca",
   "created": "2026-11-17T05:12:26.751Z",
-  "modified": "2026-11-26T10:59:34.046Z",
+  "modified": "2026-11-27T09:12:03.774Z",
   "status": "scheduled",
   "idea": {
     "title": "Rebutan Ayunan dengan Ali! Mamas Belajar Antri dan Sabar",
@@ -557,6 +557,21 @@
       "time": "2026-11-26T10:59:34.046Z",
       "by": "channel-manager",
       "message": "Diunggah ulang di Facebook: https://www.facebook.com/1383005048238430/videos/1494458085919691"
+    },
+    {
+      "time": "2026-11-27T09:11:53.737Z",
+      "by": "pemilik",
+      "message": "Minta Shorts dari adegan 12, 13, 14, 15"
+    },
+    {
+      "time": "2026-11-27T09:11:54.947Z",
+      "by": "sutradara",
+      "message": "Menyiapkan Shorts dari adegan pilihan pemilik: 12, 13, 14, 15"
+    },
+    {
+      "time": "2026-11-27T09:12:03.774Z",
+      "by": "sutradara",
+      "message": "1 Shorts dibuat: sabar-menunggu-giliran-main-ayunan-doa-a-78d2"
     }
   ],
   "statusNote": "Terjadwal tayang 2026-11-25T09:00:00.000Z",
@@ -1936,5 +1951,8 @@
       "kind": "video",
       "at": "2026-11-26T10:59:34.043Z"
     }
+  ],
+  "derivatives": [
+    "sabar-menunggu-giliran-main-ayunan-doa-a-78d2"
   ]
 }

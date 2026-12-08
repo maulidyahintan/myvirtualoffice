@@ -1,0 +1,16 @@
+{
+  "name": "holding-hands-walking",
+  "description": "Mamas menggenggam tangan Ibu erat-erat, lalu keduanya berjalan bergandengan meninggalkan teras rumah.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "besok-ke-dokter-gigi-mamas-takut-ibu-aja-02b7",
+      "scene": 13
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-02T12:20:09.281Z",
+  "updated": "2026-12-02T12:20:09.281Z"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "mau-dicintai-allah-hafalan-qs-ali-imran--bab0",
+  "created": "2026-12-07T05:58:23.530Z",
+  "modified": "2026-12-07T05:58:23.530Z",
+  "status": "idea",
+  "idea": {
+    "title": "Mau Dicintai Allah? Hafalan QS Ali 'Imran 133–134 untuk Anak",
+    "series": "hafalan",
+    "age": "7-10",
+    "moralMessage": "Allah menyiapkan surga bagi orang bertakwa: yang berinfak saat lapang maupun sempit, menahan marah, dan memaafkan orang lain. Allah mencintai orang yang berbuat baik (QS. Ali 'Imran: 133–134).",
+    "format": "short",
+    "reason": "Hafalan adalah format kita yang paling stabil (1,5–4 ribu views per Shorts, 5–14 subscriber baru). Potongan ayat beserta artinya banyak ditonton, dan tantangan sambung ayat sedang meledak (RSIA, 28.941 views/hari). Ayat ini nyambung dengan tema 'maaf' minggu ini. Kedua ayatnya cukup panjang, jadi dibaca 1 kali saja agar tetap di bawah 60 detik. Hook jujur karena ayat 134 ditutup dengan 'wallahu yuhibbul muhsinin'.",
+    "references": [
+      "QS. Ali 'Imran: 133–134 (teks dari equran.id)",
+      "https://www.youtube.com/watch?v=X-6XhdTcMsc (Sambung Ayat, RSIA Channel, 28.941 views/hari)",
+      "Statistik kita: Hafalan Al-Lahab 3.877 views, Al-Ma'un 3.019 views (28 hari)"
+    ],
+    "type": "memorization",
+    "hook": "Mau dicintai Allah? Ayat ini menyebut caranya!",
+    "memorization": {
+      "surah": 3,
+      "surahName": "Ali 'Imran",
+      "verseFrom": 133,
+      "verseTo": 134,
+      "repetitions": 1,
+      "basmalah": false
+    }
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-12-07T05:58:23.530Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "knocking-door",
+  "description": "Mamas berdiri di depan pintu kamar yang tertutup, mengangkat tangan kanan dan mengetuk pintu pelan tiga kali dengan buku jari (tok, tok, tok) sambil sedikit menunduk sopan, lalu menunggu dengan tangan di samping badan. Pintunya ikut tergambar.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "kenapa-ya-anak-harus-ketuk-pintu-kamar-a-33b1",
+      "scene": 1
+    },
+    {
+      "episodeId": "kenapa-ya-anak-harus-ketuk-pintu-kamar-a-33b1",
+      "scene": 4
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-03T11:15:06.761Z",
+  "updated": "2026-12-03T11:15:06.761Z"
+}

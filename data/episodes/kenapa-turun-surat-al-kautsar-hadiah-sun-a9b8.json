@@ -1,8 +1,8 @@
 {
   "id": "kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8",
   "created": "2026-11-23T06:56:05.223Z",
-  "modified": "2026-11-26T10:57:39.081Z",
-  "status": "error",
+  "modified": "2026-12-03T10:52:05.283Z",
+  "status": "scheduled",
   "idea": {
     "title": "Kenapa Turun Surat Al-Kautsar? Hadiah Sungai Indah dari Allah untuk Rasulullah ﷺ",
     "series": "asbabun-nuzul",
@@ -92,9 +92,294 @@
       "time": "2026-11-26T10:57:39.081Z",
       "by": "sutradara",
       "message": "Agen sutradara tidak mengembalikan JSON: You've hit your session limit · resets 10:30pm (Asia/Jakarta)"
+    },
+    {
+      "time": "2026-11-27T06:46:35.629Z",
+      "by": "pemilik",
+      "message": "Dipulihkan"
+    },
+    {
+      "time": "2026-11-27T06:46:40.840Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-11-27T06:46:41.926Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-11-27T06:46:57.394Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-27T06:47:25.679Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-27T06:47:26.165Z",
+      "by": "sutradara",
+      "message": "Adegan 4 butuh aksi baru \"clenching-fists\" (Mamas duduk dengan bahu tegang, kedua tangan kecilnya mengepal di depan dada lalu digoyangkan pelan tanda kesal, tanpa berteriak.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-27T06:47:26.167Z",
+      "by": "sutradara",
+      "message": "Adegan 5 butuh aksi baru \"lifting-book-high\" (Mamas cepat-cepat mengangkat buku Iqra tinggi-tinggi dengan kedua tangan di atas kepala supaya tidak diduduki kucing, lalu tertawa kecil.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-27T06:47:26.168Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-11-27T07:38:52.448Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-27T07:38:53.681Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 15 adegan dengan suara AI gratis (adegan 9 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-11-27T07:38:53.706Z",
+      "by": "pengisi-suara",
+      "message": "0 adegan diisi suara AI · berhenti: Jatah suara AI gratis hari ini sudah habis (±10 adegan per model per hari); terisi lagi hari ini pukul 15.00 WIB (±21 menit lagi) · rekam sendiri adegan 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16"
+    },
+    {
+      "time": "2026-11-27T09:23:07.284Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-27T09:23:09.378Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 15 adegan dengan suara AI gratis (adegan 9 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-11-27T09:23:18.441Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/15)"
+    },
+    {
+      "time": "2026-11-27T09:23:30.425Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/15)"
+    },
+    {
+      "time": "2026-11-27T09:23:37.916Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/15)"
+    },
+    {
+      "time": "2026-11-27T09:23:38.052Z",
+      "by": "pengisi-suara",
+      "message": "3 adegan diisi suara AI · berhenti: Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±22 jam 36 menit lagi) · rekam sendiri adegan 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16"
+    },
+    {
+      "time": "2026-11-28T23:33:21.337Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-28T23:33:22.609Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 12 adegan dengan suara AI gratis (adegan 9 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-11-28T23:33:32.662Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (1/12)"
+    },
+    {
+      "time": "2026-11-28T23:33:42.614Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 5 diisi suara AI (2/12)"
+    },
+    {
+      "time": "2026-11-28T23:33:52.758Z",
+      "by": "pengisi-suara",
+      "message": "2 adegan diisi suara AI · berhenti: adegan 6 gagal: Suara AI gagal (503): {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n · rekam sendiri adegan 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16"
+    },
+    {
+      "time": "2026-11-28T23:35:08.063Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-28T23:35:09.125Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 10 adegan dengan suara AI gratis (adegan 9 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-11-28T23:35:19.152Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 6 diisi suara AI (1/10)"
+    },
+    {
+      "time": "2026-11-28T23:36:11.599Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 7 diisi suara AI (2/10)"
+    },
+    {
+      "time": "2026-11-28T23:36:21.002Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 8 diisi suara AI (3/10)"
+    },
+    {
+      "time": "2026-11-28T23:36:21.089Z",
+      "by": "pengisi-suara",
+      "message": "3 adegan diisi suara AI · berhenti: Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi hari ini pukul 15.00 WIB (±8 jam 24 menit lagi) · rekam sendiri adegan 9, 10, 11, 12, 13, 14, 15, 16"
+    },
+    {
+      "time": "2026-12-01T06:00:27.374Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-01T06:00:32.757Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 7 adegan dengan suara AI gratis (adegan 9 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-01T06:00:44.480Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 10 diisi suara AI (1/7)"
+    },
+    {
+      "time": "2026-12-01T06:00:55.871Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 11 diisi suara AI (2/7)"
+    },
+    {
+      "time": "2026-12-01T06:01:33.556Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 12 diisi suara AI (3/7)"
+    },
+    {
+      "time": "2026-12-01T06:01:53.284Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 13 diisi suara AI (4/7)"
+    },
+    {
+      "time": "2026-12-01T06:02:21.153Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 14 diisi suara AI (5/7)"
+    },
+    {
+      "time": "2026-12-01T06:02:54.323Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 15 diisi suara AI (6/7)"
+    },
+    {
+      "time": "2026-12-01T06:05:28.385Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 16 diisi suara AI (7/7)"
+    },
+    {
+      "time": "2026-12-01T06:05:28.387Z",
+      "by": "pengisi-suara",
+      "message": "7 adegan diisi suara AI · rekam sendiri adegan 9"
+    },
+    {
+      "time": "2026-12-03T04:49:29.486Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 9 diupload"
+    },
+    {
+      "time": "2026-12-03T04:49:33.935Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-03T04:49:37.937Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-03T04:58:11.135Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-03T10:39:41.710Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-04 16:00"
+    },
+    {
+      "time": "2026-12-03T10:39:42.692Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-03T10:40:20.706Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Asbabun Nuzul\""
+    },
+    {
+      "time": "2026-12-03T10:40:20.708Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-04T09:00:00.000Z"
+    },
+    {
+      "time": "2026-12-03T10:40:20.710Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-12-03T10:41:05.501Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-12-04T09:00:00.000Z: https://www.facebook.com/1383005048238430/videos/1115842334622145"
+    },
+    {
+      "time": "2026-12-03T10:42:07.714Z",
+      "by": "pemilik",
+      "message": "Minta Shorts dari adegan 6, 12"
+    },
+    {
+      "time": "2026-12-03T10:42:08.422Z",
+      "by": "sutradara",
+      "message": "Menyiapkan Shorts dari adegan pilihan pemilik: 6, 12"
+    },
+    {
+      "time": "2026-12-03T10:42:17.418Z",
+      "by": "sutradara",
+      "message": "1 Shorts dibuat: surat-al-kautsar-untuk-anak-hadiah-sunga-c217"
+    },
+    {
+      "time": "2026-12-03T10:43:39.835Z",
+      "by": "pemilik",
+      "message": "Minta Shorts dari adegan 9, 10"
+    },
+    {
+      "time": "2026-12-03T10:43:40.775Z",
+      "by": "sutradara",
+      "message": "Menyiapkan Shorts dari adegan pilihan pemilik: 9, 10"
+    },
+    {
+      "time": "2026-12-03T10:43:48.400Z",
+      "by": "sutradara",
+      "message": "1 Shorts dibuat: surat-al-kautsar-artinya-untuk-anak-hafa-ac87"
+    },
+    {
+      "time": "2026-12-03T10:51:56.208Z",
+      "by": "pemilik",
+      "message": "Minta Shorts dari adegan 13, 14"
+    },
+    {
+      "time": "2026-12-03T10:51:56.907Z",
+      "by": "sutradara",
+      "message": "Menyiapkan Shorts dari adegan pilihan pemilik: 13, 14"
+    },
+    {
+      "time": "2026-12-03T10:52:05.283Z",
+      "by": "sutradara",
+      "message": "1 Shorts dibuat: diejek-teman-belajar-dari-surat-al-kauts-f082"
     }
   ],
-  "statusNote": "Agen sutradara tidak mengembalikan JSON: You've hit your session limit · resets 10:30pm (Asia/Jakarta)",
+  "statusNote": "Terjadwal tayang 2026-12-04T09:00:00.000Z",
   "script": {
     "title": "Kisah Turunnya Surat Al-Kautsar: Hadiah Sungai Indah dari Allah untuk Rasulullah ﷺ",
     "summary": "Mamas pulang sekolah dengan sedih karena Raka mengejek bacaan Iqra-nya yang lambat. Mamas ingin membalas ejekan itu. Sebelum tidur, Ibu menceritakan bagaimana Surat Al-Kautsar turun, dari hadits Anas bin Malik (HR. Muslim no. 400). Rasulullah ﷺ tertidur sebentar, lalu mengangkat kepala sambil tersenyum dan membacakan surat yang baru turun. Beliau juga menjelaskan bahwa Al-Kautsar adalah sungai yang dijanjikan Allah untuk beliau. Ibu menegaskan bahwa mengejek teman itu tidak baik dan bahwa ayat ini khusus tentang Rasulullah ﷺ. Kita cukup meneladani beliau: tidak membalas ejekan, lalu shalat sebagai tanda syukur. Raka tetap teman Mamas. Mamas juga belajar menjaga adab terhadap buku Iqra. Dalam visual, Nabi ﷺ dan para sahabat tidak digambarkan. Yang tampil hanya langit malam, gurun, dan cahaya.",
@@ -233,5 +518,1157 @@
       "Pastikan rekaman suara dan efek suara tidak memakai musik instrumen, terutama di scene 9 saat Mamas membaca surat.",
       "Pastikan tokoh Raka hanya disebut lewat narasi atau dialog Mamas, dan tidak muncul secara visual di gambar mana pun."
     ]
-  }
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Assalamu'alaikum, adik-adik! Malam ini Mamas masuk kamar sambil cemberut. Buku Iqra-nya dipeluk erat-erat.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "sad",
+      "screenText": "Kisah Al-Kautsar",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "approaching",
+          "at": "Malam ini"
+        },
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "book",
+          "at": "Buku Iqra-nya"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ibu, tadi di sekolah Raka bilang Mamas lambat. Katanya, baca Iqra Mamas seperti siput. Teman-teman lain ikut tertawa.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "sad",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Ya Allah, pasti rasanya sedih sekali, ya, Mas. Lalu, Mamas bilang apa ke Raka?",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Mamas diam saja. Tapi besok Mamas mau balas! Mamas mau bilang, 'Kamu seperti kura-kura!' Biar dia juga ditertawakan.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "sad",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "requestedAction": {
+        "name": "clenching-fists",
+        "character": "mamas",
+        "description": "Mamas duduk dengan bahu tegang, kedua tangan kecilnya mengepal di depan dada lalu digoyangkan pelan tanda kesal, tanpa berteriak."
+      },
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "thinking",
+          "at": "Tapi besok"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Tiba-tiba Mochi melompat ke kasur. Dia mau duduk di atas buku Iqra Mamas, ekornya bergoyang-goyang. Mamas cepat mengangkat bukunya. 'Mochi, ini buku Iqra, bukan bantal!' Mamas jadi tertawa kecil.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "surprised",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Tiba-tiba"
+        },
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "book",
+          "at": "Mamas cepat mengangkat"
+        }
+      ],
+      "requestedAction": {
+        "name": "lifting-book-high",
+        "character": "mamas",
+        "description": "Mamas cepat-cepat mengangkat buku Iqra tinggi-tinggi dengan kedua tangan di atas kepala supaya tidak diduduki kucing, lalu tertawa kecil."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Mamas jadi tertawa"
+        },
+        {
+          "character": "mother",
+          "expression": "happy",
+          "at": "Mamas jadi tertawa"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Mas, kalau ejekan dibalas ejekan, hati kita ikut panas. Rasulullah ﷺ dulu juga pernah dibenci dan dikata-katai orang. Mau dengar hadiah apa yang Allah berikan untuk beliau?",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mamas",
+          "action": "carrying-cat"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Mau dengar"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Sahabat Anas bin Malik bercerita. Suatu hari, Rasulullah ﷺ sedang bersama para sahabat. Beliau tertidur sebentar. Lalu beliau mengangkat kepala sambil tersenyum.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "night-sky",
+          "at": "Suatu hari",
+          "until": "Beliau tertidur sebentar"
+        },
+        {
+          "background": "desert",
+          "at": "Beliau tertidur sebentar"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Para sahabat bertanya, kenapa beliau tersenyum. Beliau menjawab, baru saja turun kepadaku sebuah surat. Lalu beliau membacakan Surat Al-Kautsar. Mamas sudah hafal surat ini. Yuk, dengarkan Mamas membacanya.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "desert",
+          "at": "Para sahabat",
+          "until": "Beliau menjawab"
+        },
+        {
+          "background": "dawn",
+          "at": "Beliau menjawab",
+          "until": "Mamas sudah hafal"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Mamas sudah hafal"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Bismillāhirraḥmānirraḥīm. Innā a‘ṭainākal-kautsar. Faṣalli lirabbika wanḥar. Inna syāni’aka huwal-abtar.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ ۝ فَصَلِّ لِرَبِّكَ وَانْحَرْ ۝ إِنَّ شَانِئَكَ هُوَ الْأَبْتَرُ",
+        "latin": "Innā a‘ṭainākal-kautsar. Faṣalli lirabbika wanḥar. Inna syāni’aka huwal-abtar.",
+        "meaning": "Sesungguhnya Kami telah memberimu Al-Kautsar. Maka shalatlah karena Tuhanmu, dan berkurbanlah. Sesungguhnya orang yang membencimu, dialah yang terputus. (QS. Al-Kautsar: 1–3)"
+      }
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Pintar, Mas. Artinya: Sesungguhnya Kami telah memberimu Al-Kautsar. Maka shalatlah karena Tuhanmu, dan berkurbanlah. Sesungguhnya orang yang membencimu, dialah yang terputus.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "happy",
+      "screenText": "QS. Al-Kautsar: 1–3",
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "calm",
+          "at": "Artinya"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ibu, Al-Kautsar itu apa, sih? Terus, kenapa Allah menyuruh shalat, bukan menyuruh membalas?",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Rasulullah ﷺ sendiri yang menjelaskannya, Mas. Al-Kautsar adalah sungai yang dijanjikan Allah untuk beliau. Di sana ada kebaikan yang banyak. Ada telaga yang akan didatangi umat beliau pada hari kiamat. Gelas-gelasnya sebanyak bintang di langit.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "HR. Muslim no. 400",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "night-sky",
+          "at": "Al-Kautsar adalah sungai"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Lihat, Mas. Ada orang yang membenci Rasulullah ﷺ, tapi Allah justru memberi beliau hadiah yang sangat indah. Allah tidak menyuruh membalas. Allah menyuruh shalat dan berkurban, sebagai tanda syukur atas hadiah itu. Ayat ini khusus tentang Rasulullah ﷺ. Kita meneladani beliau, ya. Mengejek teman itu tidak baik, Mas. Allah tidak suka. Tapi Raka tetap teman Mamas. Mungkin dia belum tahu kalau mengejek itu menyakiti.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Tidak membalas ejekan",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders",
+          "at": "Kita meneladani"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Tapi Raka tetap"
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "speaker": "narrator",
+      "narration": "Nah, adik-adik, kalau besok Raka mengejek lagi, apa yang sebaiknya Mamas lakukan?",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "screenText": "Apa yang Mamas lakukan?",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "carrying-cat"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Mamas tidak jadi bilang kura-kura. Besok Mamas mau tersenyum, lalu mengajak Raka membaca Iqra bersama. Kalau Mamas sedih, Mamas shalat dan berdoa kepada Allah. Mamas juga mau bilang alhamdulillah, karena Mamas sudah bisa membaca.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "book"
+        },
+        {
+          "character": "mochi",
+          "action": "circling"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Ibu memeluk Mamas. Membaca pelan itu tidak apa-apa, yang penting terus belajar. Mochi menguap lebar, lalu mendekati buku Iqra lagi. Mamas memindahkan Mochi pelan-pelan ke bantal, lalu menaruh Iqra di meja. Adik-adik, kalau ada yang mengejek, jangan dibalas, ya. Kita shalat sebagai tanda syukur, karena Allah selalu memberi kebaikan. Wassalamu'alaikum!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Jangan balas ejekan",
+      "props": [
+        "pillow",
+        "book"
+      ],
+      "actions": [
+        {
+          "character": "mother",
+          "action": "hugging"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Mochi menguap"
+        },
+        {
+          "character": "mamas",
+          "action": "carrying-cat",
+          "at": "Mamas memindahkan"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping",
+          "at": "lalu menaruh Iqra"
+        },
+        {
+          "character": "mamas",
+          "action": "falling-asleep",
+          "at": "Adik-adik"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Kisah Turunnya Surat Al-Kautsar | Asbabun Nuzul untuk Anak",
+    "description": "Kisah turunnya Surat Al-Kautsar untuk anak: hadiah sungai indah dari Allah untuk Rasulullah ﷺ, dan pelajaran untuk tidak membalas ejekan teman.\n\nMamas pulang sekolah dengan sedih. Raka mengejek bacaan Iqra-nya yang lambat, dan Mamas ingin membalasnya. Sebelum tidur, Ibu menceritakan bagaimana Surat Al-Kautsar turun. Rasulullah ﷺ tertidur sebentar, lalu mengangkat kepala sambil tersenyum dan membacakan surat yang baru turun. Beliau juga menjelaskan bahwa Al-Kautsar adalah sungai yang dijanjikan Allah untuk beliau.\n\nPelajaran hari ini:\n• Ejekan tidak perlu dibalas dengan ejekan. Mengejek teman itu tidak baik.\n• Saat sedih, kita shalat dan berdoa sebagai tanda syukur kepada Allah.\n• Membaca pelan tidak apa-apa, yang penting terus belajar dan menjaga adab terhadap buku Iqra.\n\nDalil:\nQS. Al-Kautsar: 1–3\nHadits Anas bin Malik tentang turunnya Surat Al-Kautsar dan penjelasan tentang Al-Kautsar (HR. Muslim no. 400)\n\nDalam video ini, Nabi ﷺ dan para sahabat tidak digambarkan. Kisah beliau disampaikan lewat narator dengan visual langit, gurun, dan cahaya.\n\nAyah dan Bunda, yuk dampingi adik menonton. Setelah itu, ajak adik bercerita: apa yang akan ia lakukan kalau diejek teman? Tonton juga kisah lain di seri Asbabun Nuzul.\n\n#CeritaIslamiAnak #AsbabunNuzul #SuratAlKautsar",
+    "tags": [
+      "cerita islami anak",
+      "asbabun nuzul",
+      "asbabun nuzul untuk anak",
+      "surat al kautsar",
+      "kisah turunnya surat al kautsar",
+      "asbabun nuzul surat al kautsar",
+      "arti surat al kautsar untuk anak",
+      "sungai al kautsar",
+      "kisah rasulullah untuk anak",
+      "cerita anak tidak membalas ejekan",
+      "akhlak anak muslim",
+      "cerita sebelum tidur islami",
+      "belajar iqra anak",
+      "kartun islami anak indonesia",
+      "Mamas dan Ibu"
+    ],
+    "thumbnailText": "Hadiah Al-Kautsar"
+  },
+  "audioPerScene": [
+    "audio/kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8-adegan-1-ai-mwyrxb1k.wav",
+    "audio/kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8-adegan-2-ai-mwyrxkag.wav",
+    "audio/kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8-adegan-3-ai-mwyrxq2k.wav",
+    "audio/kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8-adegan-4-ai-mx11qkj9.wav",
+    "audio/kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8-adegan-5-ai-mx11qs7p.wav",
+    "audio/kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8-adegan-6-ai-mx11supb.wav",
+    "audio/kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8-adegan-7-ai-mx11tz64.wav",
+    "audio/kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8-adegan-8-ai-mx11u6fd.wav",
+    "audio/kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8-adegan-9-mx72sadk.mp3",
+    "audio/kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8-adegan-10-ai-mx4ag7n3.wav",
+    "audio/kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8-adegan-11-ai-mx4aggfx.wav",
+    "audio/kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8-adegan-12-ai-mx4ah9iq.wav",
+    "audio/kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8-adegan-13-ai-mx4ahoqq.wav",
+    "audio/kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8-adegan-14-ai-mx4aia8u.wav",
+    "audio/kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8-adegan-15-ai-mx4aizu9.wav",
+    "audio/kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8-adegan-16-ai-mx4amapr.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8-adegan-1-ai-mwyrxb1k.wav": "gemini-3.1-flash-tts-preview",
+    "audio/kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8-adegan-2-ai-mwyrxkag.wav": "gemini-3.1-flash-tts-preview",
+    "audio/kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8-adegan-3-ai-mwyrxq2k.wav": "gemini-3.1-flash-tts-preview",
+    "audio/kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8-adegan-4-ai-mx11qkj9.wav": "gemini-3.1-flash-tts-preview",
+    "audio/kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8-adegan-5-ai-mx11qs7p.wav": "gemini-3.1-flash-tts-preview",
+    "audio/kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8-adegan-6-ai-mx11supb.wav": "gemini-3.1-flash-tts-preview",
+    "audio/kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8-adegan-7-ai-mx11tz64.wav": "gemini-3.1-flash-tts-preview",
+    "audio/kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8-adegan-8-ai-mx11u6fd.wav": "gemini-3.1-flash-tts-preview",
+    "audio/kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8-adegan-10-ai-mx4ag7n3.wav": "gemini-3.1-flash-tts-preview",
+    "audio/kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8-adegan-11-ai-mx4aggfx.wav": "gemini-3.1-flash-tts-preview",
+    "audio/kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8-adegan-12-ai-mx4ah9iq.wav": "gemini-3.1-flash-tts-preview",
+    "audio/kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8-adegan-13-ai-mx4ahoqq.wav": "gemini-3.1-flash-tts-preview",
+    "audio/kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8-adegan-14-ai-mx4aia8u.wav": "gemini-3.1-flash-tts-preview",
+    "audio/kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8-adegan-15-ai-mx4aizu9.wav": "gemini-3.1-flash-tts-preview",
+    "audio/kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8-adegan-16-ai-mx4amapr.wav": "gemini-3.1-flash-tts-preview"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8-gabung.wav",
+  "render": {
+    "video": "kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8.mp4",
+    "thumbnail": "kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8.png",
+    "scenes": [
+      {
+        "start": 5,
+        "duration": 13.7,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.989917,
+              "end": 3.91025
+            },
+            {
+              "start": 5.146625,
+              "end": 5.502167
+            },
+            {
+              "start": 8.61825,
+              "end": 9.615208
+            },
+            {
+              "start": 10.766604,
+              "end": 11.139375
+            },
+            {
+              "start": 12.677312,
+              "end": 13.095
+            }
+          ],
+          "seconds": 13.1
+        }
+      },
+      {
+        "start": 18.7,
+        "duration": 21.6,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.577646,
+              "end": 2.170521
+            },
+            {
+              "start": 3.19625,
+              "end": 3.573167
+            },
+            {
+              "start": 5.067375,
+              "end": 5.572417
+            },
+            {
+              "start": 9.944313,
+              "end": 10.894
+            },
+            {
+              "start": 11.853396,
+              "end": 12.244625
+            },
+            {
+              "start": 16.179396,
+              "end": 17.191979
+            },
+            {
+              "start": 20.557312,
+              "end": 20.986646
+            }
+          ],
+          "seconds": 20.99
+        }
+      },
+      {
+        "start": 40.3,
+        "duration": 10.566666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.013688,
+              "end": 2.633292
+            },
+            {
+              "start": 5.657396,
+              "end": 6.605875
+            },
+            {
+              "start": 7.052625,
+              "end": 7.6305
+            },
+            {
+              "start": 9.502771,
+              "end": 9.98225
+            }
+          ],
+          "seconds": 9.98
+        }
+      },
+      {
+        "start": 50.86666666666667,
+        "duration": 16.066666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.674229,
+              "end": 3.40425
+            },
+            {
+              "start": 4.48875,
+              "end": 4.857042
+            },
+            {
+              "start": 6.738667,
+              "end": 7.312187
+            },
+            {
+              "start": 8.529146,
+              "end": 9.065896
+            },
+            {
+              "start": 11.792604,
+              "end": 12.291271
+            },
+            {
+              "start": 15.047583,
+              "end": 15.465
+            }
+          ],
+          "seconds": 15.47
+        }
+      },
+      {
+        "start": 66.93333333333334,
+        "duration": 25.166666666666668,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.605417,
+              "end": 2.197563
+            },
+            {
+              "start": 4.601042,
+              "end": 5.521854
+            },
+            {
+              "start": 8.980354,
+              "end": 9.61075
+            },
+            {
+              "start": 11.849312,
+              "end": 12.748
+            },
+            {
+              "start": 15.005083,
+              "end": 16.107208
+            },
+            {
+              "start": 17.345958,
+              "end": 17.863729
+            },
+            {
+              "start": 21.314208,
+              "end": 22.203333
+            }
+          ],
+          "seconds": 24.56
+        }
+      },
+      {
+        "start": 92.1,
+        "duration": 22.6,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.191604,
+              "end": 1.836604
+            },
+            {
+              "start": 4.926604,
+              "end": 5.457312
+            },
+            {
+              "start": 7.983417,
+              "end": 8.724917
+            },
+            {
+              "start": 11.661333,
+              "end": 12.136958
+            },
+            {
+              "start": 16.645917,
+              "end": 17.459167
+            },
+            {
+              "start": 21.591792,
+              "end": 22
+            }
+          ],
+          "seconds": 22
+        }
+      },
+      {
+        "start": 114.7,
+        "duration": 23.466666666666665,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.782146,
+              "end": 5.030667
+            },
+            {
+              "start": 6.338354,
+              "end": 6.893646
+            },
+            {
+              "start": 10.062271,
+              "end": 10.534625
+            },
+            {
+              "start": 12.595333,
+              "end": 13.895979
+            },
+            {
+              "start": 16.141708,
+              "end": 17.391708
+            },
+            {
+              "start": 18.024354,
+              "end": 18.518896
+            },
+            {
+              "start": 20.446229,
+              "end": 20.867271
+            },
+            {
+              "start": 22.450333,
+              "end": 22.868
+            }
+          ],
+          "seconds": 22.87
+        }
+      },
+      {
+        "start": 138.16666666666666,
+        "duration": 23.933333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.180438,
+              "end": 2.847021
+            },
+            {
+              "start": 5.055,
+              "end": 6.007687
+            },
+            {
+              "start": 7.075396,
+              "end": 8.092313
+            },
+            {
+              "start": 11.429812,
+              "end": 12.558937
+            },
+            {
+              "start": 13.243917,
+              "end": 13.61675
+            },
+            {
+              "start": 16.466562,
+              "end": 17.755458
+            },
+            {
+              "start": 20.00325,
+              "end": 20.823479
+            },
+            {
+              "start": 20.965563,
+              "end": 21.349687
+            },
+            {
+              "start": 22.881667,
+              "end": 23.32
+            }
+          ],
+          "seconds": 23.32
+        }
+      },
+      {
+        "start": 162.1,
+        "duration": 31.7,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0,
+              "end": 0.632979
+            },
+            {
+              "start": 27.302437,
+              "end": 31.096521
+            }
+          ],
+          "seconds": 31.1
+        }
+      },
+      {
+        "start": 193.8,
+        "duration": 23.9,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0,
+              "end": 0.527583
+            },
+            {
+              "start": 2.321729,
+              "end": 3.066062
+            },
+            {
+              "start": 4.266708,
+              "end": 4.920438
+            },
+            {
+              "start": 9.611917,
+              "end": 10.645417
+            },
+            {
+              "start": 11.337083,
+              "end": 11.730313
+            },
+            {
+              "start": 15.973583,
+              "end": 16.915
+            },
+            {
+              "start": 20.489146,
+              "end": 20.947479
+            }
+          ],
+          "seconds": 23.32
+        }
+      },
+      {
+        "start": 217.7,
+        "duration": 13.7,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.492333,
+              "end": 2.226625
+            },
+            {
+              "start": 5.231771,
+              "end": 6.141333
+            },
+            {
+              "start": 6.641854,
+              "end": 7.245021
+            },
+            {
+              "start": 9.814104,
+              "end": 10.508917
+            },
+            {
+              "start": 12.687667,
+              "end": 13.089917
+            }
+          ],
+          "seconds": 13.09
+        }
+      },
+      {
+        "start": 231.4,
+        "duration": 25.6,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 6.104917,
+              "end": 6.773125
+            },
+            {
+              "start": 11.893146,
+              "end": 12.583333
+            },
+            {
+              "start": 15.264958,
+              "end": 16.082083
+            },
+            {
+              "start": 20.808542,
+              "end": 21.539062
+            }
+          ],
+          "seconds": 24.99
+        }
+      },
+      {
+        "start": 257,
+        "duration": 46.3,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 13.054354,
+              "end": 13.941937
+            },
+            {
+              "start": 16.309583,
+              "end": 16.699729
+            },
+            {
+              "start": 22.650083,
+              "end": 23.558083
+            },
+            {
+              "start": 28.292979,
+              "end": 28.954625
+            },
+            {
+              "start": 31.221146,
+              "end": 32.060396
+            },
+            {
+              "start": 34.834688,
+              "end": 35.316667
+            },
+            {
+              "start": 36.909896,
+              "end": 37.670396
+            },
+            {
+              "start": 40.713729,
+              "end": 41.247583
+            }
+          ],
+          "seconds": 45.7
+        }
+      },
+      {
+        "start": 303.3,
+        "duration": 14.166666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.277562,
+              "end": 3.243604
+            },
+            {
+              "start": 6.279708,
+              "end": 7.339104
+            },
+            {
+              "start": 10.128187,
+              "end": 10.571
+            }
+          ],
+          "seconds": 10.57
+        }
+      },
+      {
+        "start": 317.46666666666664,
+        "duration": 28.533333333333335,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 4.403771,
+              "end": 5.01025
+            },
+            {
+              "start": 8.240292,
+              "end": 8.67375
+            },
+            {
+              "start": 12.966542,
+              "end": 13.820729
+            },
+            {
+              "start": 15.514812,
+              "end": 15.891125
+            },
+            {
+              "start": 16.955312,
+              "end": 17.365021
+            },
+            {
+              "start": 19.583521,
+              "end": 20.375208
+            },
+            {
+              "start": 22.038812,
+              "end": 22.458417
+            },
+            {
+              "start": 23.996646,
+              "end": 24.549583
+            }
+          ],
+          "seconds": 27.93
+        }
+      },
+      {
+        "start": 346,
+        "duration": 38.86666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.290792,
+              "end": 3.028104
+            },
+            {
+              "start": 8.798521,
+              "end": 9.719292
+            },
+            {
+              "start": 14.927354,
+              "end": 15.816187
+            },
+            {
+              "start": 19.578729,
+              "end": 19.974771
+            },
+            {
+              "start": 22.15025,
+              "end": 23.300542
+            },
+            {
+              "start": 27.906979,
+              "end": 28.765229
+            },
+            {
+              "start": 34.612208,
+              "end": 35.360437
+            },
+            {
+              "start": 36.923375,
+              "end": 37.28
+            }
+          ],
+          "seconds": 37.28
+        }
+      }
+    ],
+    "time": "2026-12-03T04:58:11.134Z"
+  },
+  "selectedSchedule": "2026-12-04T09:00:00.000Z",
+  "youtube": {
+    "videoId": "aH23Zzf_JVw",
+    "url": "https://www.youtube.com/watch?v=aH23Zzf_JVw",
+    "publishTime": "2026-12-04T09:00:00.000Z",
+    "playlist": {
+      "name": "Asbabun Nuzul",
+      "id": "PLD-usmJsNuYc"
+    }
+  },
+  "facebook": {
+    "videoId": "1115842334622145",
+    "url": "https://www.facebook.com/1383005048238430/videos/1115842334622145",
+    "kind": "video",
+    "publishTime": "2026-12-04T09:00:00.000Z",
+    "pageId": "1383005048238430"
+  },
+  "derivatives": [
+    "surat-al-kautsar-untuk-anak-hadiah-sunga-c217",
+    "surat-al-kautsar-artinya-untuk-anak-hafa-ac87",
+    "diejek-teman-belajar-dari-surat-al-kauts-f082"
+  ]
 }

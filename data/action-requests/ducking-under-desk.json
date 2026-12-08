@@ -1,0 +1,20 @@
+{
+  "name": "ducking-under-desk",
+  "description": "Mamas berjongkok merunduk di bawah meja belajar kayu yang kokoh, satu tangan menutupi kepala dan tangan lain memegang kaki meja erat-erat; meja ikut tergambar, Ibu merunduk di sampingnya.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55",
+      "scene": 5
+    }
+  ],
+  "status": "ready",
+  "created": "2026-12-07T06:30:43.655Z",
+  "updated": "2026-12-07T13:32:08.775Z",
+  "note": "Belum bisa digabung: error: Your local changes to the following files would be overwritten by merge:\n\tpackages/agents/prompts/sutradara.md\n\tpackages/shared/src/constants.ts\n\tpackages/video/src/SceneView.tsx\nPlease commit your changes or stash them before you merge.\nAborting\nMerge with strategy ort failed.",
+  "branch": "action/ducking-under-desk",
+  "sample": "aksi-ducking-under-desk.mp4",
+  "problem": "Belum bisa digabung: error: Your local changes to the following files would be overwritten by merge:\n\tpackages/agents/prompts/sutradara.md\n\tpackages/shared/src/constants.ts\n\tpackages/video/src/SceneView.tsx\nPlease commit your changes or stash them before you merge.\nAborting\nMerge with strategy ort failed."
+}

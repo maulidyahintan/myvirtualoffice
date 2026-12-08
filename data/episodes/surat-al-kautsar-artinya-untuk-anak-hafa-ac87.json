@@ -1,0 +1,279 @@
+{
+  "id": "surat-al-kautsar-artinya-untuk-anak-hafa-ac87",
+  "created": "2026-12-03T10:43:48.394Z",
+  "modified": "2026-12-03T10:51:08.787Z",
+  "status": "scheduled",
+  "idea": {
+    "title": "Surat Al-Kautsar & Artinya untuk Anak | Hafalan Mamas",
+    "series": "asbabun-nuzul",
+    "age": "7-10",
+    "moralMessage": "Kalau ada yang berkata buruk tentang kita, Allah tetap memberi kebaikan. Balasan kita adalah shalat dan bersyukur, bukan membalas ejekan.",
+    "format": "short",
+    "reason": "Al-Kautsar adalah surat terpendek, dan ide hafalannya sudah ada. Episode ini bisa dipasangkan dengannya dalam satu playlist agar penonton pindah dari hafalan ke kisah. Format asbabun nuzul kita sudah terbukti: Shorts An-Nas ditonton 91,5% dan Arti An-Nas 88%. Kisah Al-Fil bertahan 56 detik, rata-rata terlama di antara video panjang kita. Sumbernya shahih: Anas bin Malik menceritakan Rasulullah ﷺ tertidur sebentar, lalu mengangkat kepala sambil tersenyum dan membaca surat yang baru turun. Beliau lalu menjelaskan bahwa Al-Kautsar adalah sungai di surga (HR. Muslim no. 400). Visual hanya cahaya, langit malam, dan gurun. Nabi tidak digambarkan. Mamas dan Ibu menceritakan kisahnya di kamar.",
+    "references": [
+      "HR. Muslim no. 400 (hadits Anas tentang turunnya Surat Al-Kautsar)",
+      "QS. Al-Kautsar: 1–3",
+      "Data internal: 'Kisah Pasukan Gajah & Surat Al-Fil' 841 views, rata-rata 56 dtk; 'Surat An-Nas: Berlindung dari Bisikan Jahat' ditonton 91,5%"
+    ]
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-12-03T10:43:48.394Z",
+      "by": "sutradara",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-03T10:43:48.399Z",
+      "by": "sutradara",
+      "message": "Shorts pilihan dari episode kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8: adegan 9, 10. Dipilih pemilik channel. Mamas melantunkan Surat Al-Kautsar dengan lengkap lalu Ibu menjelaskan artinya, jadi anak bisa menghafal surat pendek sekaligus memahami pesannya dalam waktu kurang dari satu menit."
+    },
+    {
+      "time": "2026-12-03T10:43:48.399Z",
+      "by": "sutradara",
+      "message": "Menunggu giliran render"
+    },
+    {
+      "time": "2026-12-03T10:43:48.400Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-03T10:44:22.512Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-03T10:50:39.837Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-04 18:30"
+    },
+    {
+      "time": "2026-12-03T10:50:40.511Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-03T10:50:54.770Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Asbabun Nuzul Shorts\""
+    },
+    {
+      "time": "2026-12-03T10:50:54.771Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-04T11:30:00.000Z"
+    },
+    {
+      "time": "2026-12-03T10:50:54.772Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-12-03T10:51:08.787Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-12-04T11:30:00.000Z: https://www.facebook.com/reel/1042789458858231"
+    }
+  ],
+  "source": {
+    "id": "kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8",
+    "scenes": [
+      8,
+      9
+    ]
+  },
+  "script": {
+    "title": "Surat Al-Kautsar & Artinya untuk Anak | Hafalan Mamas",
+    "summary": "Mamas pulang sekolah dengan sedih karena Raka mengejek bacaan Iqra-nya yang lambat. Mamas ingin membalas ejekan itu. Sebelum tidur, Ibu menceritakan bagaimana Surat Al-Kautsar turun, dari hadits Anas bin Malik (HR. Muslim no. 400). Rasulullah ﷺ tertidur sebentar, lalu mengangkat kepala sambil tersenyum dan membacakan surat yang baru turun. Beliau juga menjelaskan bahwa Al-Kautsar adalah sungai yang dijanjikan Allah untuk beliau. Ibu menegaskan bahwa mengejek teman itu tidak baik dan bahwa ayat ini khusus tentang Rasulullah ﷺ. Kita cukup meneladani beliau: tidak membalas ejekan, lalu shalat sebagai tanda syukur. Raka tetap teman Mamas. Mamas juga belajar menjaga adab terhadap buku Iqra. Dalam visual, Nabi ﷺ dan para sahabat tidak digambarkan. Yang tampil hanya langit malam, gurun, dan cahaya.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Bismillāhirraḥmānirraḥīm. Innā a‘ṭainākal-kautsar. Faṣalli lirabbika wanḥar. Inna syāni’aka huwal-abtar.",
+        "visualDirection": "Kamar malam, Mamas duduk tegak membaca dengan khusyuk, tulisan latin ayat muncul perlahan di layar."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Pintar, Mas. Artinya: Sesungguhnya Kami telah memberimu Al-Kautsar. Maka shalatlah karena Tuhanmu, dan berkurbanlah. Sesungguhnya orang yang membencimu, dialah yang terputus.",
+        "visualDirection": "Kamar malam, Ibu tersenyum bangga, arti ayat muncul pelan di layar dengan huruf besar yang tenang."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ ۝ فَصَلِّ لِرَبِّكَ وَانْحَرْ ۝ إِنَّ شَانِئَكَ هُوَ الْأَبْتَرُ",
+        "latin": "Innā a‘ṭainākal-kautsar. Faṣalli lirabbika wanḥar. Inna syāni’aka huwal-abtar.",
+        "translation": "Sesungguhnya Kami telah memberimu Al-Kautsar. Maka shalatlah karena Tuhanmu, dan berkurbanlah. Sesungguhnya orang yang membencimu, dialah yang terputus.",
+        "source": "QS. Al-Kautsar: 1–3"
+      },
+      {
+        "type": "hadits",
+        "translation": "Dari Anas bin Malik: Ketika Rasulullah ﷺ berada di tengah kami, beliau tertidur sebentar. Lalu beliau mengangkat kepala sambil tersenyum. Kami bertanya, 'Apa yang membuatmu tersenyum, wahai Rasulullah?' Beliau menjawab, 'Baru saja turun kepadaku sebuah surat.' Lalu beliau membaca: Bismillāhirraḥmānirraḥīm, Innā a‘ṭainākal-kautsar... Kemudian beliau bersabda, 'Tahukah kalian apa Al-Kautsar itu? Ia adalah sungai yang dijanjikan Rabbku kepadaku. Padanya ada kebaikan yang banyak. Ia adalah telaga yang akan didatangi umatku pada hari kiamat, bejananya sebanyak bintang-bintang.'",
+        "source": "HR. Muslim no. 400"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Lolos. Tidak ada masalah syariat atau kualitas konten anak yang wajib direvisi. Panjang 411 kata sudah sesuai batas. Bacaan surat di scene 9 sudah memakai speaker mamas dan berdiri sendiri. Arti surat dipisah di scene 10. Nabi ﷺ dan sahabat tidak digambarkan karena scene 7, 8, dan 12 hanya berisi langit, gurun, dan cahaya.",
+      "Isi hadits Muslim no. 400 di scene 7, 8, dan 12 sesuai dengan matan yang dikenal. Isinya: Nabi tertidur sebentar, lalu mengangkat kepala sambil tersenyum. Beliau berkata baru saja turun kepadanya sebuah surat. Al-Kautsar adalah sungai yang dijanjikan Rabb, ada kebaikan yang banyak, berupa telaga yang didatangi umat pada hari kiamat, dan bejananya sebanyak bintang. Ini bagus karena tidak ditambah dengan rincian yang tidak ada di riwayat itu.",
+      "Perbaikan kecil (opsional), scene 8: kalimat 'Beliau menjawab, baru saja turun kepadaku sebuah surat' mencampur kalimat tidak langsung dengan kata 'kepadaku'. Pilih salah satu. Contoh: 'Beliau menjawab, \"Baru saja turun kepadaku sebuah surat.\"' Atau: 'Beliau menjawab, baru saja turun sebuah surat kepada beliau.'",
+      "Perbaikan kecil (opsional), scene 13: kalimat 'Mengejek teman itu tidak baik, Mas. Allah tidak suka' adalah klaim agama yang belum ada dalilnya di evidences. Ada dua pilihan. Pertama, tambahkan QS. Al-Hujurat: 11 ke evidences, cukup terjemahnya saja, tidak perlu dibacakan sebagai scene Arab. Kedua, lembutkan kalimatnya menjadi 'Mengejek teman itu menyakiti hati, Mas.'",
+      "Perbaikan kecil (opsional), scene 13: scene ini cukup panjang, sekitar 70 kata dalam satu giliran bicara Ibu. Sebaiknya dipecah jadi dua scene supaya temponya lebih enak. Scene pertama tentang hadiah, shalat, dan kurban. Scene kedua tentang 'ayat ini khusus Rasulullah', larangan mengejek, dan 'Raka tetap teman'.",
+      "Perbaikan kecil (opsional), scene 12: satu scene memakai dua latar, yaitu kamar malam lalu langit malam. Kalau sistem visual hanya mendukung satu latar per scene, pecah jadi dua scene. Kalimat tentang sungai dan telaga masuk ke latar night-sky.",
+      "Catatan positif: penegasan 'Ayat ini khusus tentang Rasulullah ﷺ' sudah tepat. Kalimat itu mencegah anak memakai kata 'abtar' untuk Raka. Keinginan Mamas membalas ejekan juga sudah selesai dengan jelas di scene 15."
+    ],
+    "humanCheck": [
+      "Dalil 1 – QS. Al-Kautsar: 1–3. Cek teks Arab: إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ ۝ فَصَلِّ لِرَبِّكَ وَانْحَرْ ۝ إِنَّ شَانِئَكَ هُوَ الْأَبْتَرُ. Cek latin di scene 9 dan evidences: 'Innā a‘ṭainākal-kautsar. Faṣalli lirabbika wanḥar. Inna syāni’aka huwal-abtar.' Cek terjemah di scene 10: 'Sesungguhnya Kami telah memberimu Al-Kautsar. Maka shalatlah karena Tuhanmu, dan berkurbanlah. Sesungguhnya orang yang membencimu, dialah yang terputus.' Bandingkan dengan mushaf dan terjemah Kemenag. Terjemah Kemenag memakai 'nikmat yang banyak' dan ada keterangan dalam kurung. Putuskan apakah kata 'Al-Kautsar' dibiarkan tanpa diterjemahkan.",
+      "Dalil 2 – HR. Muslim no. 400 (Kitab ash-Shalah, bab orang yang berpendapat basmalah termasuk ayat setiap surat), dari Anas bin Malik. Cek isinya: Nabi ﷺ 'aghfā ighfā'atan' (tertidur/terlelap sebentar), lalu mengangkat kepala sambil tersenyum. Beliau bersabda: 'Unzilat ‘alayya ānifan sūrah' (baru saja turun kepadaku sebuah surat), lalu membaca basmalah dan Al-Kautsar. Sabda berikutnya: 'Nahrun wa‘adanīhi Rabbī, ‘alaihi khairun katsīr, huwa haudhun tariduhu ‘alaihi ummatī yaumal-qiyāmah, āniyatuhu ‘adadun-nujūm.' Pastikan nomor 400 cocok dengan penomoran edisi yang dipakai (Fuad Abdul Baqi).",
+      "Pastikan penyebutan 'tertidur sebentar' untuk lafaz 'aghfā ighfā'atan' bisa diterima. Sebagian ulama memaknainya sebagai keadaan saat menerima wahyu.",
+      "Scene 13: klaim 'Mengejek teman itu tidak baik, Allah tidak suka.' Maknanya benar berdasarkan QS. Al-Hujurat: 11, tetapi dalil itu belum dicantumkan di evidences. Putuskan apakah dalilnya ditambahkan atau kalimatnya dilembutkan.",
+      "Scene 6: 'Rasulullah ﷺ dulu juga pernah dibenci dan dikata-katai orang.' Kalimat ini sengaja dibuat umum, tanpa menyebut nama al-‘Ash bin Wa'il dari riwayat asbabun nuzul yang sanadnya diperselisihkan. Pastikan penulis tidak menambahkan nama atau rincian itu.",
+      "Visual scene 12: cahaya berkelok seperti sungai di langit malam dipakai sebagai simbol Al-Kautsar. Cek apakah visual ini terasa terlalu 'menggambarkan' perkara gaib. Kalau iya, ganti dengan langit berbintang saja.",
+      "Pastikan rekaman suara dan efek suara tidak memakai musik instrumen, terutama di scene 9 saat Mamas membaca surat.",
+      "Pastikan tokoh Raka hanya disebut lewat narasi atau dialog Mamas, dan tidak muncul secara visual di gambar mana pun."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Bismillāhirraḥmānirraḥīm. Innā a‘ṭainākal-kautsar. Faṣalli lirabbika wanḥar. Inna syāni’aka huwal-abtar.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ ۝ فَصَلِّ لِرَبِّكَ وَانْحَرْ ۝ إِنَّ شَانِئَكَ هُوَ الْأَبْتَرُ",
+        "latin": "Innā a‘ṭainākal-kautsar. Faṣalli lirabbika wanḥar. Inna syāni’aka huwal-abtar.",
+        "meaning": "Sesungguhnya Kami telah memberimu Al-Kautsar. Maka shalatlah karena Tuhanmu, dan berkurbanlah. Sesungguhnya orang yang membencimu, dialah yang terputus. (QS. Al-Kautsar: 1–3)"
+      }
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Pintar, Mas. Artinya: Sesungguhnya Kami telah memberimu Al-Kautsar. Maka shalatlah karena Tuhanmu, dan berkurbanlah. Sesungguhnya orang yang membencimu, dialah yang terputus.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "happy",
+      "screenText": "QS. Al-Kautsar: 1–3",
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "calm",
+          "at": "Artinya"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Surat Al-Kautsar & Artinya untuk Anak | Hafalan Mamas",
+    "description": "Yuk hafalkan Surat Al-Kautsar (QS. Al-Kautsar: 1–3) bersama Mamas, lalu pahami artinya dengan penjelasan lembut dari Ibu. Kalau ada yang berkata buruk tentang kita, balasan kita adalah shalat dan bersyukur, bukan membalas ejekan.\n#Shorts #SuratAlKautsar #HafalanAnakMuslim",
+    "tags": [
+      "surat al kautsar",
+      "al kautsar dan artinya",
+      "hafalan surat pendek anak",
+      "juz amma anak",
+      "belajar al quran anak",
+      "kartun islami anak",
+      "cerita islami anak",
+      "Mamas Tasnie Office"
+    ],
+    "thumbnailText": "Hafal Al-Kautsar"
+  },
+  "recordingMode": "per-scene",
+  "audioPerScene": [
+    "audio/surat-al-kautsar-artinya-untuk-anak-hafa-ac87-adegan-1.mp3",
+    "audio/surat-al-kautsar-artinya-untuk-anak-hafa-ac87-adegan-2.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null
+  ],
+  "statusNote": "Terjadwal tayang 2026-12-04T11:30:00.000Z",
+  "audioFile": "audio/surat-al-kautsar-artinya-untuk-anak-hafa-ac87-gabung.wav",
+  "render": {
+    "video": "surat-al-kautsar-artinya-untuk-anak-hafa-ac87.mp4",
+    "scenes": [
+      {
+        "start": 1.5,
+        "duration": 31.7,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0,
+              "end": 0.632979
+            },
+            {
+              "start": 27.302437,
+              "end": 31.096521
+            }
+          ],
+          "seconds": 31.1
+        }
+      },
+      {
+        "start": 33.2,
+        "duration": 26.166666666666668,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0,
+              "end": 0.551792
+            },
+            {
+              "start": 2.454542,
+              "end": 3.228958
+            },
+            {
+              "start": 4.491042,
+              "end": 5.1835
+            },
+            {
+              "start": 10.132104,
+              "end": 11.210417
+            },
+            {
+              "start": 11.941167,
+              "end": 12.358292
+            },
+            {
+              "start": 16.819187,
+              "end": 17.816271
+            },
+            {
+              "start": 21.569937,
+              "end": 22.052
+            }
+          ],
+          "seconds": 24.56
+        }
+      }
+    ],
+    "time": "2026-12-03T10:44:22.511Z"
+  },
+  "selectedSchedule": "2026-12-04T11:30:00.000Z",
+  "youtube": {
+    "videoId": "SpFgIm4Wvfk",
+    "url": "https://www.youtube.com/watch?v=SpFgIm4Wvfk",
+    "publishTime": "2026-12-04T11:30:00.000Z",
+    "playlist": {
+      "name": "Asbabun Nuzul Shorts",
+      "id": "PLWBaWG4SyLFs"
+    }
+  },
+  "facebook": {
+    "videoId": "1042789458858231",
+    "url": "https://www.facebook.com/reel/1042789458858231",
+    "kind": "reel",
+    "publishTime": "2026-12-04T11:30:00.000Z",
+    "pageId": "1383005048238430"
+  }
+}

@@ -1,0 +1,941 @@
+{
+  "id": "libur-sekolah-mamas-mau-nonton-terus-ken-4b88",
+  "created": "2026-12-03T00:26:29.276Z",
+  "modified": "2026-12-07T10:21:00.798Z",
+  "status": "needs_audio",
+  "idea": {
+    "title": "Libur Sekolah, Mamas Mau Nonton Terus! Kenapa Ya Waktu Luang Itu Nikmat dari Allah?",
+    "series": "kenapa-ya",
+    "age": "7-10",
+    "moralMessage": "Waktu luang adalah nikmat yang sering dilalaikan (HR. Bukhari no. 6412). Saat libur kita tetap mengatur waktu: menonton secukupnya, lalu bermain di luar, membantu Ibu, dan mengaji.",
+    "format": "standard",
+    "reason": "Libur semester mulai pertengahan Desember dan screen time adalah keluhan utama orang tua saat libur. Belum ada episode bertema waktu atau libur di daftar kita. Seri kenapa-ya (7–10) membutuhkan topik 'kenapa' dengan dalil shahih yang jelas. Alurnya punya konflik kecil: Ali mengajak main bola, Mamas menolak karena menonton. Konsekuensinya jelas tanpa menggurui. Latar: living-room, yard, playground.",
+    "references": [
+      "HR. Bukhari no. 6412: \"Dua nikmat yang banyak manusia tertipu padanya: kesehatan dan waktu luang\"",
+      "Awas, Bumi Rusak! – Kabi https://www.youtube.com/watch?v=q_zBo9RWZ1A (contoh cerita akhlak harian, 9.706 views/hari)",
+      "Aku Berani Mengakui Kesalahan – Kabi https://www.youtube.com/watch?v=DZd1IGzN6NI (19.879 views/hari, cerita adab sehari-hari)"
+    ]
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-12-03T00:26:29.276Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-03T11:15:01.435Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-03T11:15:02.129Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-03T11:15:54.445Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-03T11:15:54.863Z",
+      "by": "penulis",
+      "message": "Naskah 340 kata, kurang dari 350 kata — dikembangkan"
+    },
+    {
+      "time": "2026-12-03T11:15:54.864Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-03T11:16:42.143Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-03T11:16:42.534Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-03T11:17:24.923Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-03T11:17:25.436Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-07T06:24:49.059Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 4 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-07T06:25:29.636Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 7 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-07T06:26:04.296Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 11 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-07T06:26:59.256Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 13 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-07T06:27:13.934Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-07T06:27:14.638Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-07T06:27:31.637Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-07T06:28:04.214Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-07T06:28:04.665Z",
+      "by": "sutradara",
+      "message": "Kartu doa (teks Arab) dipasang otomatis di adegan 8"
+    },
+    {
+      "time": "2026-12-07T06:28:04.666Z",
+      "by": "sutradara",
+      "message": "Adegan 1 butuh aksi baru \"watching-tv-hugging-pillow\" (Mamas duduk di sofa menghadap televisi yang menyala, memeluk bantal di dada, badan condong ke depan dengan asyik, sesekali bergoyang kecil karena senang.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-07T06:28:04.667Z",
+      "by": "sutradara",
+      "message": "Adegan 4 butuh aksi baru \"pawing-at-tv-screen\" (Mochi melompat ke depan televisi, berdiri dengan kaki belakang dan menepuk-nepuk gambar bola di layar dengan kaki depan, lalu duduk bingung sambil memiringkan kepala karena bolanya tidak bisa ditangkap.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-07T06:28:04.667Z",
+      "by": "sutradara",
+      "message": "Adegan 12 butuh aksi baru \"writing-schedule\" (Mamas duduk bersila di karpet di samping Ibu, menulis dan menggambar jadwal di kertas besar dengan krayon: gambar televisi, bola, sapu, dan Al-Qur'an, sesekali menoleh ke Ibu sambil mengangguk.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-07T06:28:04.668Z",
+      "by": "sutradara",
+      "message": "Adegan 13 butuh aksi baru \"sitting-on-remote\" (Mochi melompat ke sofa dan duduk santai tepat di atas remot televisi, menutupi tombolnya dengan badannya, lalu menoleh ke Mamas sambil mengibaskan ekor seolah berkata 'sudah cukup'.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-07T06:28:04.669Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-07T10:19:35.480Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-07T10:19:36.463Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 14 adegan dengan suara AI gratis (adegan 8, 15 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-07T10:19:44.604Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/14)"
+    },
+    {
+      "time": "2026-12-07T10:19:52.166Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/14)"
+    },
+    {
+      "time": "2026-12-07T10:19:59.808Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/14)"
+    },
+    {
+      "time": "2026-12-07T10:20:13.696Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (4/14)"
+    },
+    {
+      "time": "2026-12-07T10:20:25.426Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 5 diisi suara AI (5/14)"
+    },
+    {
+      "time": "2026-12-07T10:21:00.798Z",
+      "by": "pengisi-suara",
+      "message": "5 adegan diisi suara AI · berhenti: Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 39 menit lagi) · rekam sendiri adegan 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16"
+    }
+  ],
+  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
+  "script": {
+    "title": "Libur Sekolah, Mamas Mau Nonton Terus! Kenapa Ya Waktu Luang Itu Nikmat dari Allah?",
+    "summary": "Di hari pertama libur, Mamas menonton kartun sejak pagi. Ia menolak ajakan Ali bermain bola dan mengabaikan pengingat Ibu. Mochi lucu menepuk bola di layar televisi. Mamas baru sadar hari sudah sore. Lapangan sudah sepi, mata Mamas pegal, dan liburnya terasa rugi. Ibu menjelaskan hadits bahwa kesehatan dan waktu luang adalah dua nikmat yang sering membuat manusia tertipu (HR. Bukhari no. 6412). Mamas lalu membuat jadwal libur: menonton secukupnya, bermain di luar, membantu Ibu, dan mengaji. Keesokan harinya Mamas hampir menekan tombol 'lanjut', tetapi Mochi duduk di atas remot. Mamas pun mematikan televisi sendiri. Episode ditutup dengan doa agar Allah menolong kita berdzikir, bersyukur, dan beribadah dengan baik.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Assalamu'alaikum, adik-adik! Hari ini hari pertama libur sekolah. Sejak pagi, Mamas sudah duduk di depan televisi sambil memeluk bantal.",
+        "visualDirection": "Ruang tamu pagi yang cerah, Mamas duduk di sofa menghadap televisi, Mochi tidur di karpet."
+      },
+      {
+        "type": "story",
+        "speaker": "friend",
+        "narration": "Assalamu'alaikum, Mamas! Yuk, main bola di lapangan! Teman-teman sudah menunggu, lho.",
+        "visualDirection": "Teras depan rumah, Ali berdiri di depan pintu sambil memeluk bola dan melambai riang."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Wa'alaikumussalam. Nanti dulu, Ali. Satu episode lagi, ya! Kartunnya lagi seru.",
+        "visualDirection": "Ruang tamu, Mamas menjawab dari sofa tanpa menoleh dari televisi, Ali di ambang pintu tampak kecewa."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Satu episode jadi dua. Dua jadi lima. Ibu sempat mengingatkan, \"Mas, sudah lama, lho.\" Mamas menjawab, \"Sebentar lagi, Bu!\" Tiba-tiba Mochi melompat dan menepuk bola di layar televisi. Bolanya kok tidak bisa ditangkap? Mamas tertawa terbahak-bahak.",
+        "visualDirection": "Ruang tamu, Ibu menengok dari pintu dapur, lalu Mochi melompat ke depan televisi menepuk gambar bola dan duduk bingung memiringkan kepala."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Tapi tawanya berhenti. Langit di luar sudah oranye. Mamas berlari ke halaman. Lapangan sudah sepi. Dari jauh, Ali berjalan pulang dan berseru, \"Tadi seru sekali, Mamas! Kami menunggumu lama. Besok ikut, ya!\"",
+        "visualDirection": "Halaman rumah senja, Mamas berdiri sendirian memandang jalan, Ali kecil di kejauhan melambai sambil membawa bola."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ibu, hari ini cepat sekali habis. Mata Mamas pegal, kepala agak pusing. Mamas juga tidak main sama sekali. Padahal tadi pagi Mamas mau main sepeda juga. Kenapa ya, rasanya tidak enak?",
+        "visualDirection": "Ruang tamu senja, televisi sudah mati, Mamas duduk lesu di samping Ibu sambil mengucek mata."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Mas, waktu luang itu nikmat dari Allah. Tapi banyak orang tidak sadar, lalu menghabiskannya begitu saja. Rasulullah shallallahu 'alaihi wa sallam pernah bersabda tentang ini.",
+        "visualDirection": "Ruang tamu, Ibu mengelus kepala Mamas dengan lembut, Mochi meringkuk di pangkuan Mamas."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ni'matāni maghbūnun fīhimā katsīrun minan nās: ash-shiḥḥatu wal-farāgh.",
+        "visualDirection": "Ruang tamu, Mamas duduk tegak membaca dengan sungguh-sungguh, Ibu di sampingnya mendengarkan."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, ada dua nikmat yang banyak manusia tertipu padanya: kesehatan dan waktu luang. Diriwayatkan oleh Imam Bukhari. Tertipu artinya rugi tanpa sadar. Bayangkan Mas punya sekantong kue, lalu ditukar dengan satu permen kecil. Rugi, kan? Waktu yang sudah lewat juga tidak bisa diulang.",
+        "visualDirection": "Ruang tamu, Ibu menggerakkan tangan seolah memegang kantong besar lalu permen kecil, Mamas memperhatikan."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Berarti hari libur itu seperti sekantong kue, ya, Bu? Hari ini Mamas tukar semuanya dengan nonton saja. Mamas rugi, deh. Besok Mamas mau tukar dengan yang lebih bagus, Bu. Tapi bagaimana caranya?",
+        "visualDirection": "Ruang tamu, Mamas menunduk menyesal sambil memainkan ujung bantal, lalu menatap Ibu penuh harap."
+      },
+      {
+        "type": "question",
+        "speaker": "narrator",
+        "narration": "Nah, adik-adik, menurut kalian, bagaimana supaya libur Mamas besok tidak rugi lagi?",
+        "visualDirection": "Ruang tamu tenang, Mamas dan Ibu diam berpikir, Mochi menoleh ke arah penonton."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Yuk, kita buat jadwal libur. Nonton boleh, tapi secukupnya. Satu episode saja. Kalau episodenya habis, Mas sendiri yang mematikan televisi. Lalu main di luar, bantu Ibu, dan mengaji. Badan sehat, hati juga senang.",
+        "visualDirection": "Ruang tamu malam, Ibu dan Mamas menulis jadwal di kertas besar dengan gambar televisi, bola, sapu, dan Al-Qur'an."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Esok paginya, Mamas menonton satu episode. Episodenya selesai. Tangan Mamas sudah mau menekan tombol lanjut. Eh, Mochi malah duduk di atas remot! Mamas tertawa. \"Iya, Mochi. Sudah cukup.\" Lalu Mamas mematikan televisinya sendiri. Mamas main bola bersama Ali, membantu Ibu menyiram tanaman, dan mengaji sore hari. Ali senang sekali Mamas datang. Mochi ikut berlarian di luar rumah.",
+        "visualDirection": "Dari ruang tamu tempat Mochi duduk di atas remot, berganti ke taman bermain pagi tempat Mamas dan Ali menendang bola sementara Mochi mengejarnya di rumput."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Hari ini terasa panjang dan berkah, ya, Mas. Main sudah, bantu Ibu sudah, mengaji juga sudah. Yuk, kita berdoa supaya Allah menolong kita mensyukuri nikmat-Nya.",
+        "visualDirection": "Ruang tamu senja yang hangat, Ibu dan Mamas duduk bersila mengangkat tangan, Mochi tidur di dekat mereka."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Allāhumma a'innī 'alā dzikrika wa syukrika wa ḥusni 'ibādatik.",
+        "visualDirection": "Ruang tamu, Mamas menengadahkan tangan berdoa dengan khusyuk, cahaya senja lembut dari jendela."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, ya Allah, tolonglah aku untuk mengingat-Mu, bersyukur kepada-Mu, dan beribadah dengan baik kepada-Mu. Adik-adik, waktu luang itu nikmat. Yuk, atur waktu liburmu dengan baik, ya! Wassalamu'alaikum.",
+        "visualDirection": "Ruang tamu, Ibu dan Mamas melambai ke arah penonton sambil tersenyum, Mochi menguap di karpet."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "hadits",
+        "arabicText": "نِعْمَتَانِ مَغْبُونٌ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ: الصِّحَّةُ وَالْفَرَاغُ",
+        "latin": "Ni'matāni maghbūnun fīhimā katsīrun minan nās: ash-shiḥḥatu wal-farāgh.",
+        "translation": "Dua nikmat yang banyak manusia tertipu padanya: kesehatan dan waktu luang.",
+        "source": "HR. Bukhari no. 6412, dari Ibnu Abbas radhiyallahu 'anhuma"
+      },
+      {
+        "type": "doa",
+        "arabicText": "اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ",
+        "latin": "Allāhumma a'innī 'alā dzikrika wa syukrika wa ḥusni 'ibādatik.",
+        "translation": "Ya Allah, tolonglah aku untuk mengingat-Mu, bersyukur kepada-Mu, dan beribadah dengan baik kepada-Mu.",
+        "source": "HR. Abu Dawud no. 1522 dan an-Nasa'i no. 1303, dari Mu'adz bin Jabal radhiyallahu 'anhu (dishahihkan al-Albani)"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Opsional – Scene 14: sebutkan sumber doa secara lisan, misalnya 'Ini doa yang diajarkan Rasulullah ﷺ kepada sahabat Mu'adz bin Jabal.' Sekarang sumber doa hanya ada di bagian dalil, sedangkan sumber hadits di scene 9 sudah disebut lisan.",
+      "Opsional – Scene 9: pecah kalimat 13 kata 'Artinya, ada dua nikmat yang banyak manusia tertipu padanya: kesehatan dan waktu luang.' menjadi 'Artinya, ada dua nikmat. Banyak manusia tertipu padanya. Yaitu kesehatan dan waktu luang.'",
+      "Opsional – Scene 13: pecah kalimat 'Mamas main bola bersama Ali, membantu Ibu menyiram tanaman, dan mengaji sore hari.' menjadi dua kalimat agar ≤ 12 kata.",
+      "Opsional – Scene 5: narasi menyebut 'lapangan sudah sepi', tetapi gambarnya halaman rumah. Tambahkan di arahan visual bahwa Mamas memandang ke arah lapangan di ujung jalan, atau ganti narasi menjadi 'Di luar sudah sepi.'",
+      "Opsional – Scene 6: kalimat 'Padahal tadi pagi Mamas mau main sepeda juga' tidak memajukan cerita. Boleh dihapus supaya lebih ringkas.",
+      "Sudah baik: bacaan Arab terpisah di scene 8 dan 15 (dibaca Mamas, tanpa pengantar atau arti), tidak ada visualisasi Nabi atau sahabat, perilaku negatif ada konsekuensi dan penyelesaian, ada momen interaktif di scene 11, panjang 426 kata, dan perumpamaan kue–permen tepat untuk makna 'tertipu/rugi'."
+    ],
+    "humanCheck": [
+      "Hadits 1 – Sumber: HR. Bukhari no. 6412, dari Ibnu Abbas radhiyallahu 'anhuma. Teks: نِعْمَتَانِ مَغْبُونٌ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ: الصِّحَّةُ وَالْفَرَاغُ. Latin: 'Ni'matāni maghbūnun fīhimā katsīrun minan nās: ash-shiḥḥatu wal-farāgh.' Arti: 'Dua nikmat yang banyak manusia tertipu padanya: kesehatan dan waktu luang.' Cocokkan teks, latin, dan arti dengan kitab atau sumber tepercaya.",
+      "Doa – Sumber: HR. Abu Dawud no. 1522 dan an-Nasa'i no. 1303, dari Mu'adz bin Jabal radhiyallahu 'anhu, dishahihkan al-Albani. Teks: اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ. Latin: 'Allāhumma a'innī 'alā dzikrika wa syukrika wa ḥusni 'ibādatik.' Arti: 'Ya Allah, tolonglah aku untuk mengingat-Mu, bersyukur kepada-Mu, dan beribadah dengan baik kepada-Mu.' Nomor hadits an-Nasa'i bisa berbeda antar-cetakan; pastikan juga keterangan 'dishahihkan al-Albani' benar.",
+      "Konteks doa: dalam haditsnya doa ini dianjurkan di akhir setiap shalat, sedangkan di video dibaca saat senja sebagai doa umum. Naskah tidak mengklaim keutamaan apa pun; pastikan Ibu/Bapak nyaman dengan penempatan ini.",
+      "Penjelasan kata 'tertipu' (maghbūn) sebagai 'rugi tanpa sadar' lewat perumpamaan tukar-menukar kue: saya menilai sesuai makna bahasanya, tetapi mohon dipastikan.",
+      "Pelafalan latin oleh suara AI: pastikan huruf ḥ, gh, dan 'ain terdengar wajar dan tidak terlalu cepat."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Assalamu'alaikum, adik-adik! Hari ini hari pertama libur sekolah. Sejak pagi, Mamas sudah duduk di depan televisi sambil memeluk bantal.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Hari pertama libur",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "requestedAction": {
+        "name": "watching-tv-hugging-pillow",
+        "character": "mamas",
+        "description": "Mamas duduk di sofa menghadap televisi yang menyala, memeluk bantal di dada, badan condong ke depan dengan asyik, sesekali bergoyang kecil karena senang."
+      }
+    },
+    {
+      "type": "story",
+      "speaker": "friend",
+      "narration": "Assalamu'alaikum, Mamas! Yuk, main bola di lapangan! Teman-teman sudah menunggu, lho.",
+      "background": "house-front",
+      "characters": [
+        "friend"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "friend",
+          "action": "holding",
+          "heldItem": "ball"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Wa'alaikumussalam. Nanti dulu, Ali. Satu episode lagi, ya! Kartunnya lagi seru.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "happy",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "friend",
+          "action": "holding",
+          "heldItem": "ball"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "friend",
+          "expression": "sad",
+          "at": "Nanti dulu"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Satu episode jadi dua. Dua jadi lima. Ibu sempat mengingatkan, \"Mas, sudah lama, lho.\" Mamas menjawab, \"Sebentar lagi, Bu!\" Tiba-tiba Mochi melompat dan menepuk bola di layar televisi. Bolanya kok tidak bisa ditangkap? Mamas tertawa terbahak-bahak.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mother",
+          "action": "approaching",
+          "at": "Ibu sempat"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        },
+        {
+          "character": "mochi",
+          "action": "playing",
+          "heldItem": "ball",
+          "at": "Tiba-tiba"
+        }
+      ],
+      "requestedAction": {
+        "name": "pawing-at-tv-screen",
+        "character": "mochi",
+        "description": "Mochi melompat ke depan televisi, berdiri dengan kaki belakang dan menepuk-nepuk gambar bola di layar dengan kaki depan, lalu duduk bingung sambil memiringkan kepala karena bolanya tidak bisa ditangkap."
+      },
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "thinking",
+          "at": "Ibu sempat"
+        },
+        {
+          "character": "mochi",
+          "expression": "surprised",
+          "at": "Bolanya kok"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Tapi tawanya berhenti. Langit di luar sudah oranye. Mamas berlari ke halaman. Lapangan sudah sepi. Dari jauh, Ali berjalan pulang dan berseru, \"Tadi seru sekali, Mamas! Kami menunggumu lama. Besok ikut, ya!\"",
+      "background": "yard-evening",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "sad",
+      "actions": [
+        {
+          "character": "friend",
+          "action": "approaching",
+          "at": "Dari jauh"
+        },
+        {
+          "character": "friend",
+          "action": "holding",
+          "heldItem": "ball",
+          "at": "Kami menunggumu"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Langit di luar"
+        },
+        {
+          "character": "mamas",
+          "expression": "sad",
+          "at": "Lapangan sudah sepi"
+        },
+        {
+          "character": "friend",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ibu, hari ini cepat sekali habis. Mata Mamas pegal, kepala agak pusing. Mamas juga tidak main sama sekali. Padahal tadi pagi Mamas mau main sepeda juga. Kenapa ya, rasanya tidak enak?",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "sad",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Kenapa ya"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Kenapa ya"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Mas, waktu luang itu nikmat dari Allah. Tapi banyak orang tidak sadar, lalu menghabiskannya begitu saja. Rasulullah shallallahu 'alaihi wa sallam pernah bersabda tentang ini.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Waktu luang itu nikmat",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Tapi banyak"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Ni'matāni maghbūnun fīhimā katsīrun minan nās: ash-shiḥḥatu wal-farāgh.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "HR. Bukhari no. 6412",
+      "prayer": {
+        "arabic": "نِعْمَتَانِ مَغْبُونٌ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ: الصِّحَّةُ وَالْفَرَاغُ",
+        "latin": "Ni'matāni maghbūnun fīhimā katsīrun minan nās: ash-shiḥḥatu wal-farāgh.",
+        "meaning": "Dua nikmat yang banyak manusia tertipu padanya: kesehatan dan waktu luang. (HR. Bukhari no. 6412)"
+      }
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya, ada dua nikmat yang banyak manusia tertipu padanya: kesehatan dan waktu luang. Diriwayatkan oleh Imam Bukhari. Tertipu artinya rugi tanpa sadar. Bayangkan Mas punya sekantong kue, lalu ditukar dengan satu permen kecil. Rugi, kan? Waktu yang sudah lewat juga tidak bisa diulang.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Sehat & waktu luang",
+      "props": [
+        "cake"
+      ],
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "circling"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Bayangkan"
+        },
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Rugi, kan"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Berarti hari libur itu seperti sekantong kue, ya, Bu? Hari ini Mamas tukar semuanya dengan nonton saja. Mamas rugi, deh. Besok Mamas mau tukar dengan yang lebih bagus, Bu. Tapi bagaimana caranya?",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "props": [
+        "cake"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees",
+          "at": "Mamas rugi"
+        },
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Tapi bagaimana"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Mamas rugi"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad",
+          "at": "Mamas rugi"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Besok Mamas"
+        },
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "speaker": "narrator",
+      "narration": "Nah, adik-adik, menurut kalian, bagaimana supaya libur Mamas besok tidak rugi lagi?",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "screenText": "Supaya tidak rugi?",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Yuk, kita buat jadwal libur. Nonton boleh, tapi secukupnya. Satu episode saja. Kalau episodenya habis, Mas sendiri yang mematikan televisi. Lalu main di luar, bantu Ibu, dan mengaji. Badan sehat, hati juga senang.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Jadwal libur",
+      "props": [
+        "ball",
+        "quran"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "book"
+        },
+        {
+          "character": "mother",
+          "action": "holding-shoulders",
+          "at": "Kalau episodenya"
+        },
+        {
+          "character": "mochi",
+          "action": "playing",
+          "heldItem": "ball",
+          "at": "main di luar"
+        }
+      ],
+      "requestedAction": {
+        "name": "writing-schedule",
+        "character": "mamas",
+        "description": "Mamas duduk bersila di karpet di samping Ibu, menulis dan menggambar jadwal di kertas besar dengan krayon: gambar televisi, bola, sapu, dan Al-Qur'an, sesekali menoleh ke Ibu sambil mengangguk."
+      }
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Esok paginya, Mamas menonton satu episode. Episodenya selesai. Tangan Mamas sudah mau menekan tombol lanjut. Eh, Mochi malah duduk di atas remot! Mamas tertawa. \"Iya, Mochi. Sudah cukup.\" Lalu Mamas mematikan televisinya sendiri. Mamas main bola bersama Ali, membantu Ibu menyiram tanaman, dan mengaji sore hari. Ali senang sekali Mamas datang. Mochi ikut berlarian di luar rumah.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Sudah cukup",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Eh, Mochi"
+        },
+        {
+          "character": "mamas",
+          "action": "carrying-cat",
+          "at": "Iya, Mochi"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "playground",
+          "at": "Mamas main bola",
+          "until": "membantu Ibu"
+        },
+        {
+          "background": "garden",
+          "at": "membantu Ibu",
+          "until": "dan mengaji"
+        },
+        {
+          "background": "yard",
+          "at": "Mochi ikut berlarian"
+        }
+      ],
+      "requestedAction": {
+        "name": "sitting-on-remote",
+        "character": "mochi",
+        "description": "Mochi melompat ke sofa dan duduk santai tepat di atas remot televisi, menutupi tombolnya dengan badannya, lalu menoleh ke Mamas sambil mengibaskan ekor seolah berkata 'sudah cukup'."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Eh, Mochi"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Mamas tertawa"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Hari ini terasa panjang dan berkah, ya, Mas. Main sudah, bantu Ibu sudah, mengaji juga sudah. Yuk, kita berdoa supaya Allah menolong kita mensyukuri nikmat-Nya.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "props": [
+        "prayer-mat"
+      ],
+      "actions": [
+        {
+          "character": "mother",
+          "action": "hugging"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm",
+          "at": "Yuk, kita berdoa"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Allāhumma a'innī 'alā dzikrika wa syukrika wa ḥusni 'ibādatik.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ",
+        "latin": "Allāhumma a'innī 'alā dzikrika wa syukrika wa ḥusni 'ibādatik.",
+        "meaning": "Ya Allah, tolonglah aku untuk mengingat-Mu, bersyukur kepada-Mu, dan beribadah dengan baik kepada-Mu. (HR. Abu Dawud no. 1522, an-Nasa'i no. 1303)"
+      },
+      "props": [
+        "prayer-mat"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        },
+        {
+          "character": "mother",
+          "action": "praying"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya, ya Allah, tolonglah aku untuk mengingat-Mu, bersyukur kepada-Mu, dan beribadah dengan baik kepada-Mu. Adik-adik, waktu luang itu nikmat. Yuk, atur waktu liburmu dengan baik, ya! Wassalamu'alaikum.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Atur waktu liburmu",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "calm"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Adik-adik"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Kenapa Waktu Luang Nikmat dari Allah? | Mamas Nonton Terus Saat Libur",
+    "description": "Kenapa waktu luang itu nikmat dari Allah? Di hari pertama libur sekolah, Mamas menonton kartun seharian sampai lupa bermain dan lupa waktu.\n\nMamas menolak ajakan Ali bermain bola. Ia juga terus menjawab \"sebentar lagi\" setiap kali Ibu mengingatkan. Saat langit sudah oranye, lapangan sudah sepi dan mata Mamas pegal. Ibu lalu menjelaskan hadits tentang waktu luang dan mengajak Mamas membuat jadwal libur yang seimbang. Keesokan harinya, Mamas mematikan televisinya sendiri.\n\nPelajaran hari ini:\n• Kesehatan dan waktu luang adalah nikmat dari Allah.\n• Waktu yang sudah lewat tidak bisa diulang.\n• Menonton boleh, tapi secukupnya dan diatur dengan jadwal.\n\nDalil:\n\"Dua nikmat yang banyak manusia tertipu padanya: kesehatan dan waktu luang.\" (HR. Bukhari no. 6412)\nDoa: Allāhumma a'innī 'alā dzikrika wa syukrika wa ḥusni 'ibādatik. Artinya: \"Ya Allah, tolonglah aku untuk mengingat-Mu, bersyukur kepada-Mu, dan beribadah dengan baik kepada-Mu.\" (HR. Abu Dawud no. 1522, an-Nasa'i no. 1303)\n\nAyah dan Bunda, yuk dampingi ananda menonton, lalu susun jadwal libur bersama di rumah. Tonton juga episode lain dari seri Kenapa Ya bersama Mamas.\n\n#CeritaIslamiAnak #KenapaYa #LiburSekolah",
+    "tags": [
+      "cerita islami anak",
+      "kenapa ya",
+      "waktu luang nikmat dari Allah",
+      "hadits waktu luang untuk anak",
+      "cerita anak libur sekolah",
+      "mengatur waktu menonton anak",
+      "anak kecanduan nonton tv",
+      "kartun islami bahasa indonesia",
+      "hadits Bukhari kesehatan dan waktu luang",
+      "doa agar pandai bersyukur",
+      "akhlak anak muslim",
+      "cerita mamas dan ibu",
+      "jadwal libur anak",
+      "pendidikan islam anak"
+    ],
+    "thumbnailText": "Libur Kok Rugi?"
+  },
+  "audioPerScene": [
+    "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-1-ai-mxd4cehm.wav",
+    "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-2-ai-mxd4ckbp.wav",
+    "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-3-ai-mxd4cq7z.wav",
+    "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-4-ai-mxd4d0xm.wav",
+    "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-5-ai-mxd4d9zj.wav",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "aiVoiceModels": {
+    "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-1-ai-mxd4cehm.wav": "gemini-3.1-flash-tts-preview",
+    "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-2-ai-mxd4ckbp.wav": "gemini-3.1-flash-tts-preview",
+    "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-3-ai-mxd4cq7z.wav": "gemini-3.1-flash-tts-preview",
+    "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-4-ai-mxd4d0xm.wav": "gemini-3.1-flash-tts-preview",
+    "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-5-ai-mxd4d9zj.wav": "gemini-3.1-flash-tts-preview"
+  },
+  "recordingMode": "per-scene"
+}

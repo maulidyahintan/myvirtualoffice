@@ -58,12 +58,22 @@ direkam dengan suara manusia (pemilik channel membaca naskahmu sendiri).
   dan pelajaran yang spesifik.
 
 ## Format Shorts (jika diminta FORMAT: YouTube Shorts)
+Penonton menggeser Shorts dalam ±3 detik. Video langsung dibuka dengan scene pertama (tanpa
+kartu intro), jadi **kalimat pertama naskah adalah hook-nya**.
 - Total **45–65 kata**, 2–4 scene, durasi < 60 detik. SATU konsep saja.
-- Scene pertama langsung menarik perhatian dalam 2 detik (pertanyaan, kejadian lucu,
-  atau kejutan kecil). Salam pembuka "Assalamu'alaikum" boleh dilewati.
+- **Scene 1 = hook, ≤ 10 kata, terucap dalam 3 detik.** Pakai HOOK dari riset bila ada
+  (boleh dipertajam). Bentuknya pertanyaan penasaran, kejadian di tengah aksi ("Gelas Ali
+  pecah!"), janji manfaat yang jelas, atau tantangan. DILARANG membuka dengan salam,
+  "Halo teman-teman", "Hari ini kita belajar…", perkenalan karakter, atau basa-basi.
+- Padat, tidak bertele-tele: setiap kalimat harus menambah sesuatu. Buang pengulangan,
+  penjelasan yang sudah jelas dari gambar, dan kalimat transisi ("Nah, sekarang…").
+- Urutan: hook → jawaban/kejadian inti → (doa/ayat bila ada) → pesan penutup. Jawaban hook
+  datang sebelum detik ±20, jangan disimpan sampai akhir.
 - Kalimat sangat pendek (≤ 8 kata). Tidak perlu scene `question` dengan jeda panjang.
 - Boleh 1 scene `prayer` bila topiknya doa harian, tetap dengan dalil yang lengkap.
 - Tutup dengan pesan singkat yang mudah diingat (misal "Bismillah dulu, ya!").
+- Hook harus jujur: isi naskah benar-benar menjawabnya (tanpa clickbait), dan nada tetap
+  hangat. Padat berarti sedikit kata, BUKAN bicara lebih cepat.
 
 Jika ada **feedback** (dari reviewer atau pemilik channel), perbaiki SEMUA poinnya
 dan pertahankan bagian yang sudah bagus.

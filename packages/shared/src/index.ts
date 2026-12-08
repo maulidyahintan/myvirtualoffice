@@ -22,4 +22,5 @@ export * from './scriptEdit.ts';
 export * from './evidenceText.ts';
 export * from './agentErrors.ts';
 export * from './shortsSelection.ts';
+export * from './shortsHook.ts';
 export * from './notifications.ts';

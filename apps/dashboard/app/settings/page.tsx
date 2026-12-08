@@ -106,9 +106,13 @@ function PengaturanMusik({ jenis }: { jenis: (typeof MUSIC_TYPES)[number] }) {
     <Collapsible id={`musik-${jenis}`} judul={INFO[jenis].title} ringkasan={file ? '✅ terpasang' : 'belum ada'}>
       <p className="muted kecil" style={{ margin: 0 }}>
         Diputar di {INFO[jenis].part} semua video baru (termasuk hafalan). {INFO[jenis].part === 'intro' ? 'Intro' : 'Outro'} otomatis
-        memanjang mengikuti musik, maksimal {jenis === 'intro' ? biasa.maxIntroSeconds : biasa.maxOutroSeconds} detik untuk video biasa dan{' '}
-        {jenis === 'intro' ? short.maxIntroSeconds : short.maxOutroSeconds} detik untuk Shorts; musik yang lebih panjang dipudarkan. Pakai musik
-        buatan sendiri atau yang lisensinya jelas. Video yang sudah dirender tidak berubah.
+        memanjang mengikuti musik, maksimal {jenis === 'intro' ? biasa.maxIntroSeconds : biasa.maxOutroSeconds} detik untuk video biasa
+        {jenis === 'intro' ? (
+          ' (Shorts tanpa intro: langsung dibuka dengan hook supaya tidak digeser)'
+        ) : (
+          <> dan {short.maxOutroSeconds} detik untuk Shorts</>
+        )}
+        ; musik yang lebih panjang dipudarkan. Pakai musik buatan sendiri atau yang lisensinya jelas. Video yang sudah dirender tidak berubah.
       </p>
       {file ? (
         <>

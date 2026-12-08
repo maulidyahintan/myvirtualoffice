@@ -1,0 +1,605 @@
+{
+  "id": "hafalan-surat-al-humazah-54b2",
+  "created": "2026-12-02T23:37:18.595Z",
+  "modified": "2026-12-02T23:56:10.285Z",
+  "status": "scheduled",
+  "idea": {
+    "title": "Hafalan Surat Al-Humazah",
+    "series": "memorization",
+    "age": "1-10",
+    "moralMessage": "Menghafal Surat Al-Humazah (Pengumpat)",
+    "type": "memorization",
+    "memorization": {
+      "surah": 104,
+      "surahName": "Al-Humazah",
+      "verseFrom": 1,
+      "verseTo": 9,
+      "repetitions": 1,
+      "basmalah": true
+    },
+    "reason": "Ide hafalan dari pemilik channel",
+    "references": [],
+    "format": "standard"
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-12-02T23:37:18.595Z",
+      "by": "pemilik",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-02T23:37:18.614Z",
+      "by": "pemilik",
+      "message": "Mengambil teks surat"
+    },
+    {
+      "time": "2026-12-02T23:37:20.028Z",
+      "by": "orchestrator",
+      "message": "Mengambil teks Surat Al-Humazah dari equran.id"
+    },
+    {
+      "time": "2026-12-02T23:37:20.266Z",
+      "by": "orchestrator",
+      "message": "Teks surat siap dicek pemilik channel"
+    },
+    {
+      "time": "2026-12-02T23:38:10.665Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-02T23:38:11.728Z",
+      "by": "sutradara",
+      "message": "Memilih latar sesuai arti ayat & menyusun metadata"
+    },
+    {
+      "time": "2026-12-02T23:38:16.314Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-02T23:38:27.453Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-02T23:38:28.004Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: baca surat ayat demi ayat, jeda ±1 detik antar bacaan"
+    },
+    {
+      "time": "2026-12-02T23:39:08.384Z",
+      "by": "pemilik",
+      "message": "Bagian 1 rekaman diupload (1.1 MB), total 1 bagian"
+    },
+    {
+      "time": "2026-12-02T23:39:09.616Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-02T23:39:57.229Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-02T23:53:33.365Z",
+      "by": "pemilik",
+      "message": "Waktu bacaan dikoreksi manual"
+    },
+    {
+      "time": "2026-12-02T23:53:34.661Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-02T23:54:22.501Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-02T23:55:41.596Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-03 16:00"
+    },
+    {
+      "time": "2026-12-02T23:55:42.841Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-02T23:55:53.933Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Hafalan\""
+    },
+    {
+      "time": "2026-12-02T23:55:53.935Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-03T09:00:00.000Z"
+    },
+    {
+      "time": "2026-12-02T23:55:53.938Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-12-02T23:56:10.285Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-12-03T09:00:00.000Z: https://www.facebook.com/1383005048238430/videos/30105498485700888"
+    }
+  ],
+  "statusNote": "Terjadwal tayang 2026-12-03T09:00:00.000Z",
+  "memorization": {
+    "surahName": "Al-Humazah",
+    "surahMeaning": "Pengumpat",
+    "verses": [
+      {
+        "number": 0,
+        "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "meaning": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang.",
+        "background": "dawn",
+        "moods": [
+          "light"
+        ]
+      },
+      {
+        "number": 1,
+        "arabic": "وَيْلٌ لِّكُلِّ هُمَزَةٍ لُّمَزَةٍۙ",
+        "latin": "Wailul likulli humazatil-lumazah(tin).",
+        "meaning": "Celakalah setiap pengumpat lagi pencela",
+        "background": "night-sky",
+        "moods": []
+      },
+      {
+        "number": 2,
+        "arabic": " ۨالَّذِيْ جَمَعَ مَالًا وَّعَدَّدَهٗۙ",
+        "latin": "Allażī jama‘a mālaw wa ‘addadah(ū).",
+        "meaning": "yang mengumpulkan harta dan menghitung-hitungnya.",
+        "background": "market",
+        "moods": []
+      },
+      {
+        "number": 3,
+        "arabic": "يَحْسَبُ اَنَّ مَالَهٗٓ اَخْلَدَهٗۚ",
+        "latin": "Yaḥsabu anna mālahū akhladah(ū).",
+        "meaning": "Dia (manusia) mengira bahwa hartanya dapat mengekalkannya.",
+        "background": "market",
+        "moods": []
+      },
+      {
+        "number": 4,
+        "arabic": "كَلَّا لَيُنْۢبَذَنَّ فِى الْحُطَمَةِۖ",
+        "latin": "Kallā layumbażanna fil-ḥuṭamah(ti).",
+        "meaning": "Sekali-kali tidak! Pasti dia akan dilemparkan ke dalam (neraka) Hutamah.",
+        "background": "night-sky",
+        "moods": []
+      },
+      {
+        "number": 5,
+        "arabic": "وَمَآ اَدْرٰىكَ مَا الْحُطَمَةُ ۗ",
+        "latin": "Wa mā adrāka mal-ḥuṭamah(tu).",
+        "meaning": "Tahukah kamu apakah (neraka) Hutamah?",
+        "background": "night-sky",
+        "moods": []
+      },
+      {
+        "number": 6,
+        "arabic": "نَارُ اللّٰهِ الْمُوْقَدَةُۙ",
+        "latin": "Nārullāhil-mūqadah(tu).",
+        "meaning": "(Ia adalah) api (azab) Allah yang dinyalakan",
+        "background": "night-sky",
+        "moods": []
+      },
+      {
+        "number": 7,
+        "arabic": "الَّتِيْ تَطَّلِعُ عَلَى الْاَفْـِٕدَةِۗ",
+        "latin": "Allatī taṭṭali‘u ‘alal-af'idah(ti).",
+        "meaning": "yang (membakar) naik sampai ke hati.",
+        "background": "night-sky",
+        "moods": []
+      },
+      {
+        "number": 8,
+        "arabic": "اِنَّهَا عَلَيْهِمْ مُّؤْصَدَةٌۙ",
+        "latin": "Innahā ‘alaihim mu'ṣadah(tun).",
+        "meaning": "Sesungguhnya dia (api itu) tertutup rapat (sebagai hukuman) atas mereka,",
+        "background": "night-sky",
+        "moods": []
+      },
+      {
+        "number": 9,
+        "arabic": "فِيْ عَمَدٍ مُّمَدَّدَةٍ ࣖ",
+        "latin": "Fī ‘amadim mumaddadah(tin).",
+        "meaning": "(sedangkan mereka) diikat pada tiang-tiang yang panjang.",
+        "background": "night-sky",
+        "moods": []
+      }
+    ],
+    "segmentEffect": "aresample=48000,asetrate=57082,aresample=48000,atempo=0.71476",
+    "segmentStarts": [
+      0,
+      8,
+      14,
+      21,
+      28,
+      37,
+      43,
+      47,
+      53,
+      60
+    ]
+  },
+  "script": {
+    "title": "Hafalan Surat Al-Humazah",
+    "summary": "Surat ke-104 (Pengumpat), 9 ayat. Tiap ayat dibaca 1x.",
+    "scenes": [
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "visualDirection": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang."
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Wailul likulli humazatil-lumazah(tin).",
+        "visualDirection": "Celakalah setiap pengumpat lagi pencela"
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Allażī jama‘a mālaw wa ‘addadah(ū).",
+        "visualDirection": "yang mengumpulkan harta dan menghitung-hitungnya."
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Yaḥsabu anna mālahū akhladah(ū).",
+        "visualDirection": "Dia (manusia) mengira bahwa hartanya dapat mengekalkannya."
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Kallā layumbażanna fil-ḥuṭamah(ti).",
+        "visualDirection": "Sekali-kali tidak! Pasti dia akan dilemparkan ke dalam (neraka) Hutamah."
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Wa mā adrāka mal-ḥuṭamah(tu).",
+        "visualDirection": "Tahukah kamu apakah (neraka) Hutamah?"
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Nārullāhil-mūqadah(tu).",
+        "visualDirection": "(Ia adalah) api (azab) Allah yang dinyalakan"
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Allatī taṭṭali‘u ‘alal-af'idah(ti).",
+        "visualDirection": "yang (membakar) naik sampai ke hati."
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Innahā ‘alaihim mu'ṣadah(tun).",
+        "visualDirection": "Sesungguhnya dia (api itu) tertutup rapat (sebagai hukuman) atas mereka,"
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Fī ‘amadim mumaddadah(tin).",
+        "visualDirection": "(sedangkan mereka) diikat pada tiang-tiang yang panjang."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "translation": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang.",
+        "source": "Basmalah"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "وَيْلٌ لِّكُلِّ هُمَزَةٍ لُّمَزَةٍۙ",
+        "latin": "Wailul likulli humazatil-lumazah(tin).",
+        "translation": "Celakalah setiap pengumpat lagi pencela",
+        "source": "QS. Al-Humazah: 1"
+      },
+      {
+        "type": "ayat",
+        "arabicText": " ۨالَّذِيْ جَمَعَ مَالًا وَّعَدَّدَهٗۙ",
+        "latin": "Allażī jama‘a mālaw wa ‘addadah(ū).",
+        "translation": "yang mengumpulkan harta dan menghitung-hitungnya.",
+        "source": "QS. Al-Humazah: 2"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "يَحْسَبُ اَنَّ مَالَهٗٓ اَخْلَدَهٗۚ",
+        "latin": "Yaḥsabu anna mālahū akhladah(ū).",
+        "translation": "Dia (manusia) mengira bahwa hartanya dapat mengekalkannya.",
+        "source": "QS. Al-Humazah: 3"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "كَلَّا لَيُنْۢبَذَنَّ فِى الْحُطَمَةِۖ",
+        "latin": "Kallā layumbażanna fil-ḥuṭamah(ti).",
+        "translation": "Sekali-kali tidak! Pasti dia akan dilemparkan ke dalam (neraka) Hutamah.",
+        "source": "QS. Al-Humazah: 4"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "وَمَآ اَدْرٰىكَ مَا الْحُطَمَةُ ۗ",
+        "latin": "Wa mā adrāka mal-ḥuṭamah(tu).",
+        "translation": "Tahukah kamu apakah (neraka) Hutamah?",
+        "source": "QS. Al-Humazah: 5"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "نَارُ اللّٰهِ الْمُوْقَدَةُۙ",
+        "latin": "Nārullāhil-mūqadah(tu).",
+        "translation": "(Ia adalah) api (azab) Allah yang dinyalakan",
+        "source": "QS. Al-Humazah: 6"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "الَّتِيْ تَطَّلِعُ عَلَى الْاَفْـِٕدَةِۗ",
+        "latin": "Allatī taṭṭali‘u ‘alal-af'idah(ti).",
+        "translation": "yang (membakar) naik sampai ke hati.",
+        "source": "QS. Al-Humazah: 7"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "اِنَّهَا عَلَيْهِمْ مُّؤْصَدَةٌۙ",
+        "latin": "Innahā ‘alaihim mu'ṣadah(tun).",
+        "translation": "Sesungguhnya dia (api itu) tertutup rapat (sebagai hukuman) atas mereka,",
+        "source": "QS. Al-Humazah: 8"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "فِيْ عَمَدٍ مُّمَدَّدَةٍ ࣖ",
+        "latin": "Fī ‘amadim mumaddadah(tin).",
+        "translation": "(sedangkan mereka) diikat pada tiang-tiang yang panjang.",
+        "source": "QS. Al-Humazah: 9"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 10,
+    "notes": [
+      "Teks diambil otomatis dari equran.id (Kemenag RI), tidak ditulis AI."
+    ],
+    "humanCheck": [
+      "Cocokkan teks Arab & harakat dengan mushaf kamu.",
+      "Pastikan rentang ayat sesuai yang ingin dihafalkan."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Bismillāhir-raḥmānir-raḥīm(i).",
+      "background": "dawn",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "meaning": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Wailul likulli humazatil-lumazah(tin).",
+      "background": "night-sky",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "وَيْلٌ لِّكُلِّ هُمَزَةٍ لُّمَزَةٍۙ",
+        "latin": "Wailul likulli humazatil-lumazah(tin).",
+        "meaning": "Celakalah setiap pengumpat lagi pencela"
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Allażī jama‘a mālaw wa ‘addadah(ū).",
+      "background": "market",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": " ۨالَّذِيْ جَمَعَ مَالًا وَّعَدَّدَهٗۙ",
+        "latin": "Allażī jama‘a mālaw wa ‘addadah(ū).",
+        "meaning": "yang mengumpulkan harta dan menghitung-hitungnya."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Yaḥsabu anna mālahū akhladah(ū).",
+      "background": "market",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "يَحْسَبُ اَنَّ مَالَهٗٓ اَخْلَدَهٗۚ",
+        "latin": "Yaḥsabu anna mālahū akhladah(ū).",
+        "meaning": "Dia (manusia) mengira bahwa hartanya dapat mengekalkannya."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Kallā layumbażanna fil-ḥuṭamah(ti).",
+      "background": "night-sky",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "كَلَّا لَيُنْۢبَذَنَّ فِى الْحُطَمَةِۖ",
+        "latin": "Kallā layumbażanna fil-ḥuṭamah(ti).",
+        "meaning": "Sekali-kali tidak! Pasti dia akan dilemparkan ke dalam (neraka) Hutamah."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Wa mā adrāka mal-ḥuṭamah(tu).",
+      "background": "night-sky",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "وَمَآ اَدْرٰىكَ مَا الْحُطَمَةُ ۗ",
+        "latin": "Wa mā adrāka mal-ḥuṭamah(tu).",
+        "meaning": "Tahukah kamu apakah (neraka) Hutamah?"
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Nārullāhil-mūqadah(tu).",
+      "background": "night-sky",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "نَارُ اللّٰهِ الْمُوْقَدَةُۙ",
+        "latin": "Nārullāhil-mūqadah(tu).",
+        "meaning": "(Ia adalah) api (azab) Allah yang dinyalakan"
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Allatī taṭṭali‘u ‘alal-af'idah(ti).",
+      "background": "night-sky",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "الَّتِيْ تَطَّلِعُ عَلَى الْاَفْـِٕدَةِۗ",
+        "latin": "Allatī taṭṭali‘u ‘alal-af'idah(ti).",
+        "meaning": "yang (membakar) naik sampai ke hati."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Innahā ‘alaihim mu'ṣadah(tun).",
+      "background": "night-sky",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "اِنَّهَا عَلَيْهِمْ مُّؤْصَدَةٌۙ",
+        "latin": "Innahā ‘alaihim mu'ṣadah(tun).",
+        "meaning": "Sesungguhnya dia (api itu) tertutup rapat (sebagai hukuman) atas mereka,"
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Fī ‘amadim mumaddadah(tin).",
+      "background": "night-sky",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "فِيْ عَمَدٍ مُّمَدَّدَةٍ ࣖ",
+        "latin": "Fī ‘amadim mumaddadah(tin).",
+        "meaning": "(sedangkan mereka) diikat pada tiang-tiang yang panjang."
+      }
+    }
+  ],
+  "metadata": {
+    "title": "Hafalan Surat Al-Humazah untuk Anak | Belajar Tidak Mengejek",
+    "description": "Hafalan Surat Al-Humazah untuk anak, 9 ayat, dibacakan perlahan ayat demi ayat. Yuk, adik-adik menghafal bersama Mamas dan belajar tidak suka mengejek!\n\nSurat Al-Humazah (Pengumpat) adalah surat ke-104 dalam Al-Qur'an. Isinya 9 ayat. Surat ini mengingatkan kita bahwa Allah tidak suka orang yang mengumpat dan mencela orang lain. Surat ini juga mengingatkan bahwa harta tidak membuat manusia hidup selamanya.\n\nPelajaran hari ini:\n• Jaga lisan, jangan mengejek atau mencela teman.\n• Harta tidak membuat kita hidup kekal.\n• Ucapkan kata-kata yang baik dan menyenangkan hati orang lain.\n\nDalil pendukung: \"Wahai orang-orang yang beriman, janganlah suatu kaum mengolok-olok kaum yang lain…\" (QS. Al-Hujurat: 11).\n\nSumber teks Arab & terjemah: Al-Qur'an dan Terjemahannya, Kementerian Agama RI (via equran.id).\n\nAyah dan Bunda, yuk dampingi si kecil saat menonton. Ulangi satu ayat setiap hari sampai lancar, lalu ceritakan artinya dengan bahasa sederhana. Jangan lupa tonton juga video hafalan surat pendek lainnya di Tasnie Office.\n\n#HafalanSuratPendek #CeritaIslamiAnak #BelajarAlQuran",
+    "tags": [
+      "hafalan surat al humazah",
+      "surat al humazah untuk anak",
+      "hafalan surat pendek anak",
+      "juz amma anak",
+      "surat al humazah 9 ayat",
+      "arti surat al humazah",
+      "belajar mengaji anak",
+      "hafalan al quran anak",
+      "cerita islami anak",
+      "jangan mengejek teman",
+      "adab menjaga lisan anak",
+      "murottal anak",
+      "pendidikan islam anak usia dini",
+      "Mamas belajar Al-Quran"
+    ],
+    "thumbnailText": "Al-Humazah"
+  },
+  "recordingMode": "sequential",
+  "audioParts": [
+    "audio/hafalan-surat-al-humazah-54b2-mx6rp68m-1.mp3"
+  ],
+  "audioFile": "audio/hafalan-surat-al-humazah-54b2-mx6rp68m-1.mp3",
+  "render": {
+    "video": "hafalan-surat-al-humazah-54b2.mp4",
+    "thumbnail": "hafalan-surat-al-humazah-54b2.png",
+    "scenes": [
+      {
+        "start": 5,
+        "duration": 8
+      },
+      {
+        "start": 13,
+        "duration": 6
+      },
+      {
+        "start": 19,
+        "duration": 7
+      },
+      {
+        "start": 26,
+        "duration": 7
+      },
+      {
+        "start": 33,
+        "duration": 9
+      },
+      {
+        "start": 42,
+        "duration": 6
+      },
+      {
+        "start": 48,
+        "duration": 4
+      },
+      {
+        "start": 52,
+        "duration": 6
+      },
+      {
+        "start": 58,
+        "duration": 7
+      },
+      {
+        "start": 65,
+        "duration": 14.966666666666667
+      }
+    ],
+    "time": "2026-12-02T23:54:22.500Z"
+  },
+  "selectedSchedule": "2026-12-03T09:00:00.000Z",
+  "youtube": {
+    "videoId": "2cEoTuSI8RU",
+    "url": "https://www.youtube.com/watch?v=2cEoTuSI8RU",
+    "publishTime": "2026-12-03T09:00:00.000Z",
+    "playlist": {
+      "name": "Hafalan",
+      "id": "PLQpeKIzmWSxQ"
+    }
+  },
+  "facebook": {
+    "videoId": "30105498485700888",
+    "url": "https://www.facebook.com/1383005048238430/videos/30105498485700888",
+    "kind": "video",
+    "publishTime": "2026-12-03T09:00:00.000Z",
+    "pageId": "1383005048238430"
+  }
+}

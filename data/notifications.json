@@ -1,5 +1,131 @@
 [
   {
+    "id": "fe834963-31c4-4358-805f-ce6ef6d7fd60",
+    "time": "2026-12-07T13:32:08.775Z",
+    "kind": "error",
+    "title": "Aksi \"ducking-under-desk\" belum bisa digabung",
+    "message": "Belum bisa digabung: error: Your local changes to the following files would be overwritten by merge:\n\tpackages/agents/prompts/sutradara.md\n\tpackages/shared/src/constants.ts\n\tpackages/video/src/SceneView.tsx\nPlease commit your changes or stash them before you merge.\nAborting\nMerge with strategy ort f",
+    "link": "/action-requests",
+    "read": false
+  },
+  {
+    "id": "74156e71-0512-43fc-a523-5f716b34c8e4",
+    "time": "2026-12-07T13:31:52.530Z",
+    "kind": "error",
+    "title": "Aksi \"writing-schedule\" belum bisa digabung",
+    "message": "Belum bisa digabung: error: Your local changes to the following files would be overwritten by merge:\n\tpackages/agents/prompts/sutradara.md\n\tpackages/shared/src/constants.ts\n\tpackages/video/src/SceneView.tsx\nPlease commit your changes or stash them before you merge.\nAborting\nMerge with strategy ort f",
+    "link": "/action-requests",
+    "read": false
+  },
+  {
+    "id": "32fe6f52-db3d-4635-93e7-4fe54588859d",
+    "time": "2026-12-03T11:20:29.645Z",
+    "kind": "error",
+    "title": "Gagal: Doa Ketika Takut untuk Anak: A'udzu bi Kalimatillah",
+    "message": "The user has exceeded the number of videos they may upload.",
+    "link": "/episode/doa-ketika-takut-untuk-anak-a-udzu-bi-ka-f8ed",
+    "read": true
+  },
+  {
+    "id": "b6fef421-2e54-4d76-950e-eec1858b11c2",
+    "time": "2026-12-03T11:17:15.245Z",
+    "kind": "error",
+    "title": "Gagal: Doa Ketika Takut untuk Anak: A'udzu bi Kalimatillah",
+    "message": "The user has exceeded the number of videos they may upload.",
+    "link": "/episode/doa-ketika-takut-untuk-anak-a-udzu-bi-ka-f8ed",
+    "read": true
+  },
+  {
+    "id": "ba01afbe-60c9-45c9-9c46-43b5b6bcf00c",
+    "time": "2026-11-27T10:28:22.874Z",
+    "kind": "error",
+    "title": "Gagal: Besok ke Dokter Gigi! Mamas Takut, Ibu Ajak Bilang \"Hasbunallah wa Ni'mal Wakil\"",
+    "message": "Agen reviewer tidak mengembalikan JSON: You've hit your session limit · resets 6pm (Asia/Jakarta)",
+    "link": "/episode/besok-ke-dokter-gigi-mamas-takut-ibu-aja-02b7",
+    "read": true
+  },
+  {
+    "id": "73c052a4-6380-4552-8005-83c46754e480",
+    "time": "2026-11-27T10:28:22.358Z",
+    "kind": "error",
+    "title": "Gagal: Mamas Mau Beri Hadiah untuk Ibu, Tapi Uang Celengannya Sedikit!",
+    "message": "Agen reviewer tidak mengembalikan JSON: You've hit your session limit · resets 6pm (Asia/Jakarta)",
+    "link": "/episode/mamas-mau-beri-hadiah-untuk-ibu-tapi-uan-a6e6",
+    "read": true
+  },
+  {
+    "id": "b42a3026-01a6-4cec-bdbb-aada6331c2fe",
+    "time": "2026-11-27T10:28:09.648Z",
+    "kind": "error",
+    "title": "Gagal: Mimpi Buruk Tengah Malam! Kenapa Ya Mamas Tidak Perlu Menceritakannya?",
+    "message": "Agen penulis tidak mengembalikan JSON: You've hit your session limit · resets 6pm (Asia/Jakarta)",
+    "link": "/episode/mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282",
+    "read": true
+  },
+  {
+    "id": "42eae930-5b0a-4d93-894c-6701589487a8",
+    "time": "2026-11-27T10:28:03.630Z",
+    "kind": "error",
+    "title": "Gagal: Mamas Takut Cerita Hantu dari Ali, Ibu Mengajarkan Doa \"A'udzu bi Kalimatillahit Tammati\"",
+    "message": "Agen reviewer tidak mengembalikan JSON: You've hit your session limit · resets 6pm (Asia/Jakarta)",
+    "link": "/episode/ali-cerita-hantu-di-sekolah-mamas-jadi-t-30ae",
+    "read": true
+  },
+  {
+    "id": "6070475b-2514-499d-8471-1ca6f5cdde0b",
+    "time": "2026-11-27T10:27:35.931Z",
+    "kind": "error",
+    "title": "Gagal: Belum Bisa Bobo? Mamas Bilang \"Subhanallah, Alhamdulillah, Allahu Akbar\"",
+    "message": "Agen reviewer tidak mengembalikan JSON: You've hit your session limit · resets 6pm (Asia/Jakarta)",
+    "link": "/episode/belum-bisa-bobo-mamas-bilang-subhanallah-9014",
+    "read": true
+  },
+  {
+    "id": "abee92ff-0515-4749-ab5d-431f3b523c4d",
+    "time": "2026-11-27T10:27:23.368Z",
+    "kind": "error",
+    "title": "Gagal: Janji Main Bola Batal! Kenapa Ya Kita Bilang \"Insya Allah\"?",
+    "message": "Agen penulis tidak mengembalikan JSON: You've hit your session limit · resets 6pm (Asia/Jakarta)",
+    "link": "/episode/janji-main-bola-batal-kenapa-ya-kita-bil-c2f9",
+    "read": true
+  },
+  {
+    "id": "6d626e3d-1f9b-459b-8324-0532466301e8",
+    "time": "2026-11-27T10:27:13.890Z",
+    "kind": "error",
+    "title": "Gagal: Ali Bantu Ambilkan Bola! Mamas Bilang \"Jazakallahu Khairan\"",
+    "message": "Agen penulis tidak mengembalikan JSON: You've hit your session limit · resets 6pm (Asia/Jakarta)",
+    "link": "/episode/ali-bantu-ambilkan-bola-mamas-bilang-jaz-5670",
+    "read": true
+  },
+  {
+    "id": "839af3eb-fd06-450b-bfe5-39862c39f5f6",
+    "time": "2026-11-27T10:16:13.318Z",
+    "kind": "error",
+    "title": "Gagal: Kisah Nabi Sulaiman dan Semut | Cerita Anak Muslim An-Naml",
+    "message": "The user has exceeded the number of videos they may upload.",
+    "link": "/episode/kisah-nabi-sulaiman-dan-semut-cerita-ana-5c19",
+    "read": true
+  },
+  {
+    "id": "3307a2f4-6002-4ef2-a44e-61a9e8e78cc2",
+    "time": "2026-11-27T08:58:47.499Z",
+    "kind": "error",
+    "title": "Gagal mengirim ke Facebook: Kumpulan Cerita Islami Harian Anak | Anak Islami Sholeh Sholehah",
+    "message": "Facebook: HTTP 503",
+    "link": "/episode/kumpulan-cerita-islami-harian-anak-anak--dae5",
+    "read": true
+  },
+  {
+    "id": "ec570172-2dd2-497d-9633-50f3326071bc",
+    "time": "2026-11-27T08:24:11.643Z",
+    "kind": "error",
+    "title": "Gagal mengirim ke Facebook: Allah Menjaga Semua Makhluk | Mochi Tersesat Saat Hujan Deras",
+    "message": "Facebook: HTTP 503",
+    "link": "/episode/mochi-hilang-saat-hujan-deras-allah-menj-0cbe",
+    "read": true
+  },
+  {
     "id": "d0e76b4a-7b9c-4386-87b9-659f5388ad49",
     "time": "2026-11-26T10:57:39.082Z",
     "kind": "error",

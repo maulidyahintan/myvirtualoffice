@@ -1,8 +1,8 @@
 {
   "id": "belum-bisa-bobo-mamas-bilang-subhanallah-9014",
   "created": "2026-11-22T00:55:23.187Z",
-  "modified": "2026-11-22T00:55:23.187Z",
-  "status": "idea",
+  "modified": "2026-12-01T06:14:09.858Z",
+  "status": "scheduled",
   "idea": {
     "title": "Belum Bisa Bobo? Mamas Bilang \"Subhanallah, Alhamdulillah, Allahu Akbar\"",
     "series": "doa-harian",
@@ -22,6 +22,494 @@
       "time": "2026-11-22T00:55:23.187Z",
       "by": "riset",
       "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-11-27T10:26:50.449Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-11-27T10:26:55.683Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-11-27T10:27:33.315Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-27T10:27:33.781Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-11-27T10:27:35.930Z",
+      "by": "tulis",
+      "message": "Agen reviewer tidak mengembalikan JSON: You've hit your session limit · resets 6pm (Asia/Jakarta)"
+    },
+    {
+      "time": "2026-11-28T23:33:57.675Z",
+      "by": "pemilik",
+      "message": "Dipulihkan"
+    },
+    {
+      "time": "2026-11-28T23:34:33.107Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-11-28T23:34:34.300Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-11-28T23:34:41.303Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-28T23:34:49.498Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-28T23:34:50.060Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-11-28T23:34:56.766Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-28T23:34:57.824Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 3 adegan dengan suara AI gratis (adegan 3 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-11-28T23:35:05.259Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/3)"
+    },
+    {
+      "time": "2026-11-28T23:35:12.847Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/3)"
+    },
+    {
+      "time": "2026-11-28T23:35:23.528Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (3/3)"
+    },
+    {
+      "time": "2026-11-28T23:35:23.529Z",
+      "by": "pengisi-suara",
+      "message": "3 adegan diisi suara AI · rekam sendiri adegan 3"
+    },
+    {
+      "time": "2026-12-01T05:59:40.528Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 3 diubah"
+    },
+    {
+      "time": "2026-12-01T06:00:10.606Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 3 diupload"
+    },
+    {
+      "time": "2026-12-01T06:00:12.548Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-01T06:00:13.774Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-01T06:00:57.374Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-01T06:13:48.521Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-01 18:30"
+    },
+    {
+      "time": "2026-12-01T06:13:49.757Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-01T06:13:55.246Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-12-01T06:13:55.247Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-01T11:30:00.000Z"
+    },
+    {
+      "time": "2026-12-01T06:13:55.248Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-12-01T06:14:09.858Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-12-01T11:30:00.000Z: https://www.facebook.com/reel/1628938632315094"
     }
-  ]
+  ],
+  "statusNote": "Terjadwal tayang 2026-12-01T11:30:00.000Z",
+  "script": {
+    "title": "Belum Bisa Bobo? Mamas Bilang \"Subhanallah, Alhamdulillah, Allahu Akbar\"",
+    "summary": "Shorts untuk anak usia 1–3 tahun, sekitar 56 kata. Mamas belum bisa tidur. Ibu lalu mengajaknya mengingat Allah dengan tasbih, tahmid, dan takbir, seperti yang Rasulullah ﷺ ajarkan sebelum tidur. Ketiga kalimat dzikir dibaca dua kali dengan pelan, tanpa menghitung sampai 33, supaya videonya tetap di bawah 60 detik. Hanya ada satu konsep: dzikir sebelum tidur. Episode ini tidak menyebut doa Bismika Allahumma Ahya dan kebiasaan tidur lainnya, jadi tidak tumpang tindih dengan episode \"4 Kebiasaan Tidur Rasulullah\". Untuk deskripsi video: hitungan lengkap menurut hadits adalah 33 kali tasbih, 33 kali tahmid, dan 34 kali takbir (HR. al-Bukhari no. 6318, Muslim no. 2727).",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ibu, Mamas belum bisa bobo. Matanya melek terus!",
+        "visualDirection": "Di bedroom-night, Mamas duduk di kasur sambil memeluk bantal, Mochi menguap di ujung kasur, lampu tidur temaram."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Yuk, kita ingat Allah pelan-pelan. Rasulullah shallallahu 'alaihi wasallam mengajarkannya sebelum tidur. Ikuti Ibu, ya.",
+        "visualDirection": "Di bedroom-night, Ibu duduk di tepi kasur dan mengusap kepala Mamas dengan lembut. Tidak ada visual Rasulullah ﷺ, cukup cahaya bulan dari jendela."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Subhanallah, Subhanallah. Alhamdulillah, Alhamdulillah. Allahu Akbar, Allahu Akbar, Allahu Akbar.",
+        "visualDirection": "Di bedroom-night, Mamas berbaring berselimut sambil berdzikir pelan, tulisan latin tiap kalimat muncul lembut di layar."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Artinya: Allah Maha Suci. Segala puji bagi Allah. Allah Maha Besar. Mochi ikut meringkuk. Mamas pun bobo dengan nyaman. Mau bobo? Ingat Allah dulu, ya!",
+        "visualDirection": "Di bedroom-night, Mochi meringkuk di samping Mamas yang sudah tertidur tenang, Ibu mematikan lampu pelan-pelan."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "hadits",
+        "arabicText": "أَلَا أَدُلُّكُمَا عَلَى مَا هُوَ خَيْرٌ لَكُمَا مِنْ خَادِمٍ؟ إِذَا أَوَيْتُمَا إِلَى فِرَاشِكُمَا، أَوْ أَخَذْتُمَا مَضَاجِعَكُمَا، فَكَبِّرَا أَرْبَعًا وَثَلَاثِينَ، وَسَبِّحَا ثَلَاثًا وَثَلَاثِينَ، وَاحْمَدَا ثَلَاثًا وَثَلَاثِينَ، فَهَذَا خَيْرٌ لَكُمَا مِنْ خَادِمٍ",
+        "latin": "Alā adullukumā 'alā mā huwa khairun lakumā min khādim? Idzā awaitumā ilā firāsyikumā, au akhadztumā madhāji'akumā, fa kabbirā arba'an wa tsalātsīn, wa sabbihā tsalātsan wa tsalātsīn, wahmadā tsalātsan wa tsalātsīn, fa hādzā khairun lakumā min khādim.",
+        "translation": "Maukah aku tunjukkan kepada kalian berdua sesuatu yang lebih baik daripada seorang pembantu? Apabila kalian hendak tidur di tempat tidur, bertakbirlah 34 kali, bertasbihlah 33 kali, dan bertahmidlah 33 kali. Itu lebih baik bagi kalian daripada seorang pembantu. (Sabda Rasulullah ﷺ kepada Ali dan Fatimah radhiyallahu 'anhuma)",
+        "source": "HR. al-Bukhari no. 6318; HR. Muslim no. 2727"
+      },
+      {
+        "type": "doa",
+        "arabicText": "سُبْحَانَ اللهِ، الْحَمْدُ لِلّٰهِ، اللهُ أَكْبَرُ",
+        "latin": "Subhānallāh, Alhamdulillāh, Allāhu Akbar",
+        "translation": "Maha Suci Allah, segala puji bagi Allah, Allah Maha Besar. (Dzikir sebelum tidur. Hitungan lengkapnya 33 kali tasbih, 33 kali tahmid, dan 34 kali takbir; di video dibaca dua kali saja sebagai pengenalan untuk anak.)",
+        "source": "HR. al-Bukhari no. 6318; HR. Muslim no. 2727"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ibu, Mamas belum bisa bobo. Matanya melek terus!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "screenText": "Belum bisa bobo?",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "rolling-in-bed"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Yuk, kita ingat Allah pelan-pelan. Rasulullah shallallahu 'alaihi wasallam mengajarkannya sebelum tidur. Ikuti Ibu, ya.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Ikuti Ibu"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Subhanallah, Subhanallah. Alhamdulillah, Alhamdulillah. Allahu Akbar, Allahu Akbar, Allahu Akbar.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "سُبْحَانَ اللهِ، الْحَمْدُ لِلّٰهِ، اللهُ أَكْبَرُ",
+        "latin": "Subhānallāh, Alhamdulillāh, Allāhu Akbar",
+        "meaning": "Maha Suci Allah, segala puji bagi Allah, Allah Maha Besar. (HR. al-Bukhari no. 6318; Muslim no. 2727)"
+      },
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "lying-on-right-side"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Artinya: Allah Maha Suci. Segala puji bagi Allah. Allah Maha Besar. Mochi ikut meringkuk. Mamas pun bobo dengan nyaman. Mau bobo? Ingat Allah dulu, ya!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Ingat Allah dulu",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "falling-asleep"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Mochi ikut meringkuk"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping",
+          "at": "Mamas pun bobo"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "happy",
+          "at": "Mau bobo"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Dzikir Sebelum Tidur untuk Anak | Mamas Belum Bisa Bobo",
+    "description": "Dzikir sebelum tidur untuk anak: Mamas belum bisa bobo, lalu Ibu mengajaknya mengucap Subhanallah, Alhamdulillah, Allahu Akbar dengan pelan. Hitungan lengkapnya 33x tasbih, 33x tahmid, dan 34x takbir (HR. al-Bukhari no. 6318, Muslim no. 2727).\n#Shorts #DzikirSebelumTidur #DoaHarian",
+    "tags": [
+      "dzikir sebelum tidur",
+      "dzikir sebelum tidur untuk anak",
+      "subhanallah alhamdulillah allahu akbar",
+      "doa harian anak",
+      "cerita islami anak",
+      "adab tidur anak muslim",
+      "belajar dzikir untuk balita",
+      "shorts islami anak",
+      "Mamas dan Ibu"
+    ],
+    "thumbnailText": "Dzikir Sebelum Bobo"
+  },
+  "audioPerScene": [
+    "audio/belum-bisa-bobo-mamas-bilang-subhanallah-9014-adegan-1-ai-mx11sjzf.wav",
+    "audio/belum-bisa-bobo-mamas-bilang-subhanallah-9014-adegan-2-ai-mx11spu4.wav",
+    "audio/belum-bisa-bobo-mamas-bilang-subhanallah-9014-adegan-3-mx4afhik.mp3",
+    "audio/belum-bisa-bobo-mamas-bilang-subhanallah-9014-adegan-4-ai-mx11sy2u.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    false,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/belum-bisa-bobo-mamas-bilang-subhanallah-9014-adegan-1-ai-mx11sjzf.wav": "gemini-3.1-flash-tts-preview",
+    "audio/belum-bisa-bobo-mamas-bilang-subhanallah-9014-adegan-2-ai-mx11spu4.wav": "gemini-3.1-flash-tts-preview",
+    "audio/belum-bisa-bobo-mamas-bilang-subhanallah-9014-adegan-4-ai-mx11sy2u.wav": "gemini-3.1-flash-tts-preview"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/belum-bisa-bobo-mamas-bilang-subhanallah-9014-gabung.wav",
+  "render": {
+    "video": "belum-bisa-bobo-mamas-bilang-subhanallah-9014.mp4",
+    "scenes": [
+      {
+        "start": 1.5,
+        "duration": 10.666666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.208708,
+              "end": 1.787875
+            },
+            {
+              "start": 5.482792,
+              "end": 6.004708
+            },
+            {
+              "start": 7.007687,
+              "end": 7.40875
+            },
+            {
+              "start": 9.614646,
+              "end": 10.047708
+            }
+          ],
+          "seconds": 10.05
+        }
+      },
+      {
+        "start": 12.166666666666666,
+        "duration": 14.6,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.050833,
+              "end": 1.563875
+            },
+            {
+              "start": 4.388271,
+              "end": 5.243979
+            },
+            {
+              "start": 8.631646,
+              "end": 9.010813
+            },
+            {
+              "start": 11.381521,
+              "end": 12.240375
+            },
+            {
+              "start": 13.628146,
+              "end": 14
+            }
+          ],
+          "seconds": 14
+        }
+      },
+      {
+        "start": 26.766666666666666,
+        "duration": 12.4,
+        "speechAlignment": {
+          "pauses": [],
+          "seconds": 11.81
+        }
+      },
+      {
+        "start": 39.166666666666664,
+        "duration": 24.7,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.468729,
+              "end": 2.339583
+            },
+            {
+              "start": 4.868104,
+              "end": 5.790646
+            },
+            {
+              "start": 8.260708,
+              "end": 9.309604
+            },
+            {
+              "start": 9.914208,
+              "end": 10.291375
+            },
+            {
+              "start": 11.964104,
+              "end": 13.242
+            },
+            {
+              "start": 15.215854,
+              "end": 16.115667
+            },
+            {
+              "start": 18.405562,
+              "end": 19.458583
+            },
+            {
+              "start": 20.513042,
+              "end": 21.263417
+            },
+            {
+              "start": 22.689687,
+              "end": 23.12
+            }
+          ],
+          "seconds": 23.12
+        }
+      }
+    ],
+    "time": "2026-12-01T06:00:57.373Z"
+  },
+  "selectedSchedule": "2026-12-01T11:30:00.000Z",
+  "youtube": {
+    "videoId": "27L2QZbvZVI",
+    "url": "https://www.youtube.com/watch?v=27L2QZbvZVI",
+    "publishTime": "2026-12-01T11:30:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
+  },
+  "facebook": {
+    "videoId": "1628938632315094",
+    "url": "https://www.facebook.com/reel/1628938632315094",
+    "kind": "reel",
+    "publishTime": "2026-12-01T11:30:00.000Z",
+    "pageId": "1383005048238430"
+  }
 }

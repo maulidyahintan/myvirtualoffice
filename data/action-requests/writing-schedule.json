@@ -1,0 +1,20 @@
+{
+  "name": "writing-schedule",
+  "description": "Mamas duduk bersila di karpet di samping Ibu, menulis dan menggambar jadwal di kertas besar dengan krayon: gambar televisi, bola, sapu, dan Al-Qur'an, sesekali menoleh ke Ibu sambil mengangguk.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "libur-sekolah-mamas-mau-nonton-terus-ken-4b88",
+      "scene": 12
+    }
+  ],
+  "status": "ready",
+  "created": "2026-12-07T06:28:04.666Z",
+  "updated": "2026-12-07T13:31:52.530Z",
+  "note": "Belum bisa digabung: error: Your local changes to the following files would be overwritten by merge:\n\tpackages/agents/prompts/sutradara.md\n\tpackages/shared/src/constants.ts\n\tpackages/video/src/SceneView.tsx\nPlease commit your changes or stash them before you merge.\nAborting\nMerge with strategy ort failed.",
+  "branch": "action/writing-schedule",
+  "sample": "aksi-writing-schedule.mp4",
+  "problem": "Belum bisa digabung: error: Your local changes to the following files would be overwritten by merge:\n\tpackages/agents/prompts/sutradara.md\n\tpackages/shared/src/constants.ts\n\tpackages/video/src/SceneView.tsx\nPlease commit your changes or stash them before you merge.\nAborting\nMerge with strategy ort failed."
+}

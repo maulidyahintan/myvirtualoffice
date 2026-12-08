@@ -1,8 +1,8 @@
 {
   "id": "semut-kecil-berteriak-ayo-masuk-sarang-k-12dd",
   "created": "2026-11-19T05:11:18.638Z",
-  "modified": "2026-11-26T10:53:40.236Z",
-  "status": "needs_video_approval",
+  "modified": "2026-11-27T09:20:39.045Z",
+  "status": "scheduled",
   "idea": {
     "title": "Semut Kecil Berteriak, \"Ayo Masuk Sarang!\" Kisah Lembah Semut di Surat An-Naml",
     "series": "kisah-sebelum-tidur",
@@ -248,9 +248,239 @@
       "time": "2026-11-26T10:53:40.235Z",
       "by": "pembuat-aksi",
       "message": "Aksi baru \"lifting-water-dipper\" sudah tersedia untuk adegan 2; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-27T07:47:41.871Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"sneezing-and-rolling\" sudah tersedia untuk adegan 3; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-27T07:50:49.730Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 6: Pakai aksi baru \"lifting-plate-carefully\" di adegan ini: Ibu berjongkok, mengang"
+    },
+    {
+      "time": "2026-11-27T07:50:56.257Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-27T07:50:56.823Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 6"
+    },
+    {
+      "time": "2026-11-27T07:51:08.510Z",
+      "by": "video-creator",
+      "message": "Pratinjau adegan 6 siap. Kalau sudah cocok, render ulang video lengkap."
+    },
+    {
+      "time": "2026-11-27T07:51:09.582Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 2: Pakai aksi baru \"lifting-water-dipper\" di adegan ini: Mamas berdiri dengan bahu "
+    },
+    {
+      "time": "2026-11-27T07:51:16.825Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-27T07:51:17.379Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 2"
+    },
+    {
+      "time": "2026-11-27T07:51:27.272Z",
+      "by": "video-creator",
+      "message": "Pratinjau adegan 2 siap. Kalau sudah cocok, render ulang video lengkap."
+    },
+    {
+      "time": "2026-11-27T07:51:28.341Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 3: Pakai aksi baru \"sneezing-and-rolling\" di adegan ini: Mochi menerkam ke tanah sa"
+    },
+    {
+      "time": "2026-11-27T07:51:36.812Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-27T07:51:37.358Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 3"
+    },
+    {
+      "time": "2026-11-27T07:51:49.589Z",
+      "by": "video-creator",
+      "message": "Pratinjau adegan 3 siap. Kalau sudah cocok, render ulang video lengkap."
+    },
+    {
+      "time": "2026-11-27T07:59:17.512Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-27T08:03:40.858Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-27T08:12:00.903Z",
+      "by": "pemilik",
+      "message": "Dipindah ke Draft (tidak ditayangkan dulu)"
+    },
+    {
+      "time": "2026-11-27T08:24:28.637Z",
+      "by": "pemilik",
+      "message": "Dikeluarkan dari Draft"
+    },
+    {
+      "time": "2026-11-27T08:24:36.573Z",
+      "by": "pemilik",
+      "message": "Minta ilustrasi AI untuk adegan penting"
+    },
+    {
+      "time": "2026-11-27T08:24:37.756Z",
+      "by": "ilustrator",
+      "message": "Memilih adegan yang perlu digambar"
+    },
+    {
+      "time": "2026-11-27T08:24:46.756Z",
+      "by": "ilustrator",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-27T08:24:47.314Z",
+      "by": "ilustrator",
+      "message": "Adegan yang digambar: 1, 7, 8, 9"
+    },
+    {
+      "time": "2026-11-27T08:24:54.181Z",
+      "by": "ilustrator",
+      "message": "Ilustrasi adegan 1 selesai (1/4)"
+    },
+    {
+      "time": "2026-11-27T08:25:00.640Z",
+      "by": "ilustrator",
+      "message": "Ilustrasi adegan 7 selesai (2/4)"
+    },
+    {
+      "time": "2026-11-27T08:25:09.035Z",
+      "by": "ilustrator",
+      "message": "Ilustrasi adegan 8 selesai (3/4)"
+    },
+    {
+      "time": "2026-11-27T08:25:15.424Z",
+      "by": "ilustrator",
+      "message": "Ilustrasi adegan 9 selesai (4/4)"
+    },
+    {
+      "time": "2026-11-27T08:25:15.426Z",
+      "by": "ilustrator",
+      "message": "4 ilustrasi siap. Cek di halaman episode, lalu render ulang supaya masuk ke video."
+    },
+    {
+      "time": "2026-11-27T08:27:57.260Z",
+      "by": "pemilik",
+      "message": "Minta adegan dibuat lebih hidup dan sesuai cerita"
+    },
+    {
+      "time": "2026-11-27T08:27:58.465Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan: Buat lebih hidup dan sesuai cerita: setiap adegan latar, tokoh, ekspresi, benda "
+    },
+    {
+      "time": "2026-11-27T08:28:48.791Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-27T08:28:49.334Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-27T08:34:40.463Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-27T08:39:42.940Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-11-27 16:00"
+    },
+    {
+      "time": "2026-11-27T08:39:44.099Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-11-27T08:40:13.785Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak\""
+    },
+    {
+      "time": "2026-11-27T08:40:13.787Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-11-27T09:00:00.000Z"
+    },
+    {
+      "time": "2026-11-27T08:40:13.789Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-11-27T08:40:57.113Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-27T09:00:00.000Z: https://www.facebook.com/1383005048238430/videos/1456942569902216"
+    },
+    {
+      "time": "2026-11-27T08:41:01.994Z",
+      "by": "channel-manager",
+      "message": "Postingan Facebook versi lama (belum tayang) dihapus"
+    },
+    {
+      "time": "2026-11-27T08:41:01.996Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-11-27T08:41:42.378Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-27T09:00:00.000Z: https://www.facebook.com/1383005048238430/videos/1648333397089667"
+    },
+    {
+      "time": "2026-11-27T09:10:23.356Z",
+      "by": "pemilik",
+      "message": "Minta Shorts dari adegan 15, 16: Surat An - Naml (27) :19 - Tentang Nabi Sulaiman as"
+    },
+    {
+      "time": "2026-11-27T09:10:24.484Z",
+      "by": "sutradara",
+      "message": "Menyiapkan Shorts dari adegan pilihan pemilik: 15, 16"
+    },
+    {
+      "time": "2026-11-27T09:10:36.153Z",
+      "by": "sutradara",
+      "message": "1 Shorts dibuat: doa-nabi-sulaiman-doa-syukur-qs-an-naml--94a6"
+    },
+    {
+      "time": "2026-11-27T09:20:28.586Z",
+      "by": "pemilik",
+      "message": "Minta Shorts dari adegan 7, 8, 9: cerita nabi sulaiman as dan semut"
+    },
+    {
+      "time": "2026-11-27T09:20:29.715Z",
+      "by": "sutradara",
+      "message": "Menyiapkan Shorts dari adegan pilihan pemilik: 7, 8, 9"
+    },
+    {
+      "time": "2026-11-27T09:20:39.045Z",
+      "by": "sutradara",
+      "message": "1 Shorts dibuat: kisah-nabi-sulaiman-dan-semut-cerita-ana-5c19"
     }
   ],
-  "statusNote": "Video siap ditonton & disetujui",
+  "statusNote": "Terjadwal tayang 2026-11-27T09:00:00.000Z",
   "script": {
     "title": "Semut Kecil Berteriak, \"Ayo Masuk Sarang!\" Kisah Lembah Semut di Surat An-Naml",
     "summary": "Sore hari di taman, biskuit Mamas dikerubungi semut. Mamas mau menyiram semut-semut itu dengan air, sedangkan Mochi mencoba menangkapnya lalu bersin karena hidungnya kena tanah. Ibu menahan Mamas dan berjanji akan bercerita sebelum tidur. Malamnya, narator menceritakan kisah dari QS An-Naml ayat 18–19. Ada seekor semut kecil yang melihat tanah bergetar dan debu di kejauhan. Ia berseru agar teman-temannya masuk ke sarang supaya tidak terinjak tanpa sengaja oleh pasukan Nabi Sulaiman 'alaihissalam. Nabi Sulaiman tersenyum lalu bersyukur kepada Allah. Mamas menyesal, lalu berjanji menjaga hewan kecil dan mengingatkan Ali. Cerita ditutup dengan doa syukur dari QS An-Naml ayat 19. Nabi Sulaiman dan pasukannya tidak digambar. Kisahnya hanya diperlihatkan dari sudut pandang semut.",
@@ -401,20 +631,25 @@
         "mamas",
         "mochi"
       ],
-      "expression": "surprised",
+      "expression": "happy",
       "screenText": "Biskuit dikerubungi semut",
       "actions": [
         {
           "character": "mamas",
+          "action": "eating",
+          "heldItem": "cake"
+        },
+        {
+          "character": "mamas",
           "action": "startled",
           "at": "tiba-tiba"
+        },
+        {
+          "character": "mochi",
+          "action": "chasing-leaf"
         }
       ],
       "moods": [
-        {
-          "character": "mamas",
-          "expression": "happy"
-        },
         {
           "character": "mamas",
           "expression": "surprised",
@@ -432,11 +667,39 @@
         "mochi"
       ],
       "expression": "sad",
-      "requestedAction": {
-        "name": "lifting-water-dipper",
-        "character": "mamas",
-        "description": "Mamas berdiri dengan bahu tegang dan cemberut, lalu mengangkat gayung berisi air dengan kedua tangan dan mengarahkannya ke barisan semut di tanah, seolah siap menyiram (air belum tumpah)."
-      }
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "cake"
+        },
+        {
+          "character": "mamas",
+          "action": "lifting-water-dipper",
+          "at": "Mamas siram saja"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Biskuit Mamas"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised"
+        },
+        {
+          "character": "mamas",
+          "expression": "sad",
+          "at": "Biskuit Mamas"
+        },
+        {
+          "character": "mochi",
+          "expression": "surprised",
+          "at": "Mamas siram saja"
+        }
+      ]
     },
     {
       "type": "story",
@@ -447,16 +710,16 @@
         "mamas",
         "mochi"
       ],
-      "expression": "happy",
+      "expression": "calm",
       "actions": [
         {
-          "character": "mochi",
-          "action": "playing"
+          "character": "mamas",
+          "action": "lifting-water-dipper"
         },
         {
           "character": "mochi",
-          "action": "startled",
-          "at": "Hacih"
+          "action": "sneezing-and-rolling",
+          "at": "melompat"
         },
         {
           "character": "mamas",
@@ -464,16 +727,20 @@
           "at": "terguling"
         }
       ],
-      "requestedAction": {
-        "name": "sneezing-and-rolling",
-        "character": "mochi",
-        "description": "Mochi menerkam ke tanah sampai hidungnya menyentuh tanah, kepalanya tersentak ke belakang saat bersin lucu 'hacih', lalu badannya terguling pelan ke samping di rumput dan bangun lagi sambil menggeleng-gelengkan kepala."
-      },
       "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
         {
           "character": "mamas",
           "expression": "surprised",
           "at": "Hacih"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "terguling"
         }
       ]
     },
@@ -491,6 +758,10 @@
       "screenText": "Semut juga makhluk Allah",
       "actions": [
         {
+          "character": "mamas",
+          "action": "lifting-water-dipper"
+        },
+        {
           "character": "mother",
           "action": "approaching"
         },
@@ -498,6 +769,11 @@
           "character": "mother",
           "action": "holding-shoulders",
           "at": "Kasihan"
+        },
+        {
+          "character": "mochi",
+          "action": "grooming-tail",
+          "at": "Kalau disiram"
         }
       ],
       "moods": [
@@ -508,7 +784,7 @@
         {
           "character": "mamas",
           "expression": "thinking",
-          "at": "Kasihan"
+          "at": "Semut juga"
         }
       ]
     },
@@ -528,11 +804,19 @@
           "character": "mamas",
           "action": "scratching-head",
           "at": "Memangnya"
+        },
+        {
+          "character": "mochi",
+          "action": "grooming-tail"
         }
       ],
       "moods": [
         {
           "character": "mother",
+          "expression": "calm"
+        },
+        {
+          "character": "mochi",
           "expression": "calm"
         }
       ]
@@ -553,13 +837,29 @@
           "character": "mochi",
           "action": "circling",
           "at": "Nanti malam"
+        },
+        {
+          "character": "mother",
+          "action": "lifting-plate-carefully",
+          "at": "Sekarang, biskuitnya"
         }
       ],
-      "requestedAction": {
-        "name": "lifting-plate-carefully",
-        "character": "mother",
-        "description": "Ibu berjongkok, mengangkat piring biskuit dari tikar dengan kedua tangan pelan-pelan dan hati-hati, lalu berdiri sambil memperlihatkan barisan semut yang tetap berbaris aman di tanah."
-      }
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking"
+        },
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Allah menceritakannya"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Nanti malam"
+        }
+      ]
     },
     {
       "type": "story",
@@ -572,10 +872,14 @@
         "mochi"
       ],
       "expression": "calm",
+      "props": [
+        "pillow"
+      ],
       "actions": [
         {
           "character": "mamas",
-          "action": "lying-on-right-side"
+          "action": "lying-on-right-side",
+          "at": "Mamas berbaring"
         },
         {
           "character": "mochi",
@@ -585,13 +889,20 @@
       ],
       "cutaways": [
         {
-          "background": "dawn",
+          "background": "mountain",
           "at": "Dahulu kala",
           "until": "Suatu hari"
         },
         {
           "background": "desert",
           "at": "Suatu hari"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Ibu mulai bercerita"
         }
       ]
     },
@@ -638,6 +949,11 @@
         {
           "character": "mochi",
           "action": "sleeping"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Mamas jadi sedih"
         }
       ],
       "moods": [
@@ -648,7 +964,8 @@
         },
         {
           "character": "mother",
-          "expression": "calm"
+          "expression": "calm",
+          "at": "Tapi tadi sore"
         }
       ]
     },
@@ -666,12 +983,14 @@
       "actions": [
         {
           "character": "mamas",
-          "action": "scratching-head"
-        },
+          "action": "scratching-head",
+          "at": "apa yang sebaiknya"
+        }
+      ],
+      "moods": [
         {
           "character": "mochi",
-          "action": "approaching",
-          "at": "Coba pikirkan"
+          "expression": "calm"
         }
       ]
     },
@@ -686,6 +1005,7 @@
         "mochi"
       ],
       "expression": "calm",
+      "screenText": "Jangan sakiti hewan kecil",
       "actions": [
         {
           "character": "mother",
@@ -710,6 +1030,11 @@
           "character": "mamas",
           "expression": "happy",
           "at": "Untung"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Kalau ada semut"
         }
       ]
     },
@@ -735,6 +1060,10 @@
         {
           "character": "mochi",
           "expression": "calm"
+        },
+        {
+          "character": "mother",
+          "expression": "happy"
         }
       ]
     },
@@ -786,8 +1115,12 @@
       "prayer": {
         "arabic": "رَبِّ أَوْزِعْنِىٓ أَنْ أَشْكُرَ نِعْمَتَكَ ٱلَّتِىٓ أَنْعَمْتَ عَلَىَّ وَعَلَىٰ وَٰلِدَىَّ وَأَنْ أَعْمَلَ صَٰلِحًا تَرْضَىٰهُ وَأَدْخِلْنِى بِرَحْمَتِكَ فِى عِبَادِكَ ٱلصَّٰلِحِينَ",
         "latin": "Rabbi auzi'nī an asykura ni'matakallatī an'amta 'alayya wa 'alā wālidayya wa an a'mala ṣāliḥan tarḍāhu wa adkhilnī biraḥmatika fī 'ibādikaṣ-ṣāliḥīn.",
-        "meaning": "Ya Tuhanku, anugerahkanlah aku ilham untuk tetap mensyukuri nikmat-Mu yang telah Engkau anugerahkan kepadaku dan kepada kedua orang tuaku, dan untuk mengerjakan kebajikan yang Engkau ridai; dan masukkanlah aku dengan rahmat-Mu ke dalam golongan hamba-hamba-Mu yang saleh. (QS An-Naml: 19)"
+        "meaning": "Ya Tuhanku, anugerahkanlah aku ilham untuk tetap mensyukuri nikmat-Mu yang telah Engkau anugerahkan kepadaku dan kepada kedua orang tuaku, dan untuk mengerjakan kebajikan yang Engkau ridai; dan masukkanlah aku dengan rahmat-Mu ke dalam golongan hamba-hamba-Mu yang saleh. (QS An-Naml: 19)",
+        "arabicOnly": true
       },
+      "props": [
+        "prayer-mat"
+      ],
       "actions": [
         {
           "character": "mamas",
@@ -814,12 +1147,23 @@
       "actions": [
         {
           "character": "mamas",
+          "action": "lying-on-right-side"
+        },
+        {
+          "character": "mamas",
           "action": "falling-asleep",
           "at": "Selamat tidur"
         },
         {
           "character": "mochi",
           "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "happy",
+          "at": "Selamat tidur"
         }
       ]
     }
@@ -1408,6 +1752,28 @@
         }
       }
     ],
-    "time": "2026-11-26T06:39:38.375Z"
-  }
+    "time": "2026-11-27T08:34:40.462Z"
+  },
+  "visualStyle": "ai-illustration",
+  "selectedSchedule": "2026-11-27T09:00:00.000Z",
+  "youtube": {
+    "videoId": "cRpQnzGkYXE",
+    "url": "https://www.youtube.com/watch?v=cRpQnzGkYXE",
+    "publishTime": "2026-11-27T09:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak",
+      "id": "PLUgYsxxA9xw8"
+    }
+  },
+  "facebook": {
+    "videoId": "1648333397089667",
+    "url": "https://www.facebook.com/1383005048238430/videos/1648333397089667",
+    "kind": "video",
+    "publishTime": "2026-11-27T09:00:00.000Z",
+    "pageId": "1383005048238430"
+  },
+  "derivatives": [
+    "doa-nabi-sulaiman-doa-syukur-qs-an-naml--94a6",
+    "kisah-nabi-sulaiman-dan-semut-cerita-ana-5c19"
+  ]
 }

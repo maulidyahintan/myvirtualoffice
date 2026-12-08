@@ -1,8 +1,8 @@
 {
   "id": "haaaah-mamas-menguap-tutup-mulut-dengan--c85d",
   "created": "2026-11-23T06:56:05.223Z",
-  "modified": "2026-11-26T10:33:04.206Z",
-  "status": "needs_video_approval",
+  "modified": "2026-11-27T08:14:21.027Z",
+  "status": "scheduled",
   "idea": {
     "title": "Haaaah… Mamas Menguap! Tutup Mulut dengan Tangan, Ya",
     "series": "doa-harian",
@@ -177,9 +177,124 @@
       "time": "2026-11-26T10:33:04.206Z",
       "by": "pembuat-aksi",
       "message": "Aksi baru \"covering-mouth-with-hand\" sudah tersedia untuk adegan 3; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-27T07:46:27.053Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"yawning-wide\" sudah tersedia untuk adegan 1; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-27T07:49:18.991Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 2: Pakai aksi baru \"covering-mouth-with-hand\" di adegan ini: Ibu duduk di tepi kasu"
+    },
+    {
+      "time": "2026-11-27T07:49:25.798Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-27T07:49:26.356Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 2"
+    },
+    {
+      "time": "2026-11-27T07:49:33.968Z",
+      "by": "video-creator",
+      "message": "Pratinjau adegan 2 siap. Kalau sudah cocok, render ulang video lengkap."
+    },
+    {
+      "time": "2026-11-27T07:49:35.072Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 3: Pakai aksi baru \"covering-mouth-with-hand\" di adegan ini: Ibu duduk di tepi kasu"
+    },
+    {
+      "time": "2026-11-27T07:49:41.342Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-27T07:49:41.902Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 3"
+    },
+    {
+      "time": "2026-11-27T07:49:47.822Z",
+      "by": "video-creator",
+      "message": "Pratinjau adegan 3 siap. Kalau sudah cocok, render ulang video lengkap."
+    },
+    {
+      "time": "2026-11-27T07:52:46.718Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 1: Pakai aksi baru \"yawning-wide\" di adegan ini: Mamas duduk di kasur, merentangkan"
+    },
+    {
+      "time": "2026-11-27T07:52:50.849Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-27T07:52:51.739Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 1"
+    },
+    {
+      "time": "2026-11-27T07:52:57.589Z",
+      "by": "video-creator",
+      "message": "Pratinjau adegan 1 siap. Kalau sudah cocok, render ulang video lengkap."
+    },
+    {
+      "time": "2026-11-27T07:53:35.141Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-27T07:54:07.181Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-27T08:13:45.055Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-11-27 18:30"
+    },
+    {
+      "time": "2026-11-27T08:13:46.184Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-11-27T08:14:01.270Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-11-27T08:14:01.271Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-11-27T11:30:00.000Z"
+    },
+    {
+      "time": "2026-11-27T08:14:01.273Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-11-27T08:14:03.366Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-11-27T08:14:17.402Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-27T11:30:00.000Z: https://www.facebook.com/reel/1403142918565114"
+    },
+    {
+      "time": "2026-11-27T08:14:21.027Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-27T11:30:00.000Z: https://www.facebook.com/reel/2405360390206284"
     }
   ],
-  "statusNote": "Video siap ditonton & disetujui",
+  "statusNote": "Terjadwal tayang 2026-11-27T11:30:00.000Z",
   "script": {
     "title": "Haaaah… Mamas Menguap! Tutup Mulut dengan Tangan, Ya",
     "summary": "Menjelang tidur, Mamas menguap lebar dan Mochi ikut menguap. Ibu mengajarkan adab menguap: tahan sebisanya, lalu tutup mulut dengan tangan. Mamas langsung menirunya sambil mengulang \"tutup mulut… pakai tangan!\", lalu mengajak adik-adik ikut melakukannya. Dalilnya HR. Muslim no. 2995.",
@@ -263,7 +378,7 @@
       "actions": [
         {
           "character": "mamas",
-          "action": "hugging-knees"
+          "action": "yawning-wide"
         },
         {
           "character": "mochi",
@@ -271,11 +386,6 @@
           "at": "Hoaaam"
         }
       ],
-      "requestedAction": {
-        "name": "yawning-wide",
-        "character": "mamas",
-        "description": "Mamas duduk di kasur, merentangkan kedua tangan ke atas sambil menguap lebar dengan kepala sedikit mendongak, bahu terangkat lalu turun pelan seperti mengantuk. Tanpa menutup mulut (karena belum tahu adabnya)."
-      },
       "moods": [
         {
           "character": "mochi",
@@ -303,15 +413,15 @@
           "action": "holding-shoulders"
         },
         {
+          "character": "mother",
+          "action": "covering-mouth-with-hand",
+          "at": "Lalu tutup mulut"
+        },
+        {
           "character": "mochi",
           "action": "sleeping"
         }
       ],
-      "requestedAction": {
-        "name": "covering-mouth-with-hand",
-        "character": "mother",
-        "description": "Ibu duduk di tepi kasur, mengangkat telapak tangan kanan dan menempelkannya pelan di depan bagian mulut, memperagakan cara menutup mulut saat menguap, lalu mengangguk lembut ke arah Mamas."
-      },
       "moods": [
         {
           "character": "mamas",
@@ -345,15 +455,15 @@
           "action": "scratching-head"
         },
         {
+          "character": "mother",
+          "action": "covering-mouth-with-hand",
+          "at": "ditutup"
+        },
+        {
           "character": "mochi",
           "action": "grooming-tail"
         }
       ],
-      "requestedAction": {
-        "name": "covering-mouth-with-hand",
-        "character": "mamas",
-        "description": "Mamas menempelkan telapak tangan kanan di depan bagian mulut seperti menahan menguap, lalu menoleh ke arah Ibu dengan kepala sedikit miring karena penasaran."
-      },
       "moods": [
         {
           "character": "mother",
@@ -558,6 +668,23 @@
         }
       }
     ],
-    "time": "2026-11-26T07:14:49.612Z"
+    "time": "2026-11-27T07:54:07.180Z"
+  },
+  "selectedSchedule": "2026-11-27T11:30:00.000Z",
+  "youtube": {
+    "videoId": "mfnfHw9a2Sg",
+    "url": "https://www.youtube.com/watch?v=mfnfHw9a2Sg",
+    "publishTime": "2026-11-27T11:30:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
+  },
+  "facebook": {
+    "videoId": "2405360390206284",
+    "url": "https://www.facebook.com/reel/2405360390206284",
+    "kind": "reel",
+    "publishTime": "2026-11-27T11:30:00.000Z",
+    "pageId": "1383005048238430"
   }
 }

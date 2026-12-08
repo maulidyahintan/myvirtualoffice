@@ -1,8 +1,8 @@
 {
   "id": "besok-main-lagi-insya-allah-mamas-belaja-59c2",
   "created": "2026-11-21T00:33:27.914Z",
-  "modified": "2026-11-27T06:34:38.777Z",
-  "status": "needs_video_approval",
+  "modified": "2026-11-27T08:15:37.862Z",
+  "status": "scheduled",
   "idea": {
     "title": "Besok Main Lagi, Insya Allah! Mamas Belajar Kalimat Baik",
     "series": "doa-harian",
@@ -142,9 +142,84 @@
       "time": "2026-11-27T06:34:38.777Z",
       "by": "video-creator",
       "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-27T07:44:03.019Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"waving-goodbye\" sudah tersedia untuk adegan 2; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-27T07:52:32.781Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 2: Pakai aksi baru \"waving-goodbye\" di adegan ini: Mamas berdiri menghadap Ali, men"
+    },
+    {
+      "time": "2026-11-27T07:52:37.383Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-27T07:52:38.233Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 2"
+    },
+    {
+      "time": "2026-11-27T07:52:45.647Z",
+      "by": "video-creator",
+      "message": "Pratinjau adegan 2 siap. Kalau sudah cocok, render ulang video lengkap."
+    },
+    {
+      "time": "2026-11-27T07:52:58.649Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-27T07:53:34.043Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-27T08:15:05.473Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-11-28 12:00"
+    },
+    {
+      "time": "2026-11-27T08:15:06.539Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-11-27T08:15:16.021Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-11-27T08:15:16.021Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-11-28T05:00:00.000Z"
+    },
+    {
+      "time": "2026-11-27T08:15:16.024Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-11-27T08:15:19.861Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-11-27T08:15:32.606Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-28T05:00:00.000Z: https://www.facebook.com/reel/1091862277215745"
+    },
+    {
+      "time": "2026-11-27T08:15:37.862Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-28T05:00:00.000Z: https://www.facebook.com/reel/1930509241250803"
     }
   ],
-  "statusNote": "Video siap ditonton & disetujui",
+  "statusNote": "Terjadwal tayang 2026-11-28T05:00:00.000Z",
   "script": {
     "title": "Besok Main Lagi, Insya Allah! Mamas Belajar Kalimat Baik",
     "summary": "Sore hari Mamas pamit pulang setelah bermain dengan Ali. Ali bertanya, \"Besok main lagi?\" Mamas menjawab, \"Besok main lagi, Insya Allah!\" Ibu memuji Mamas dan menjelaskan dengan singkat bahwa Insya Allah artinya \"jika Allah menghendaki\". Kalimat ini diajarkan Allah di Surat Al-Kahfi ayat 23–24. Kalimat \"Besok main lagi, Insya Allah!\" diulang tiga kali. Video ditutup dengan ajakan menepati janji. Panjang naskah 53 kata, kurang dari 60 detik.",
@@ -250,19 +325,19 @@
       "actions": [
         {
           "character": "mamas",
-          "action": "shaking-hands",
+          "action": "waving-goodbye",
           "at": "Dadah, Ali"
+        },
+        {
+          "character": "friend",
+          "action": "holding",
+          "heldItem": "ball"
         },
         {
           "character": "mochi",
           "action": "circling"
         }
-      ],
-      "requestedAction": {
-        "name": "waving-goodbye",
-        "character": "mamas",
-        "description": "Mamas berdiri menghadap Ali, mengangkat satu tangan tinggi lalu melambai ke kiri-kanan pelan beberapa kali dengan ceria sambil sedikit berjinjit, tanda pamit pulang."
-      }
+      ]
     },
     {
       "type": "story",
@@ -449,6 +524,23 @@
         }
       }
     ],
-    "time": "2026-11-27T06:34:38.776Z"
+    "time": "2026-11-27T07:53:34.042Z"
+  },
+  "selectedSchedule": "2026-11-28T05:00:00.000Z",
+  "youtube": {
+    "videoId": "RxGweBweSqA",
+    "url": "https://www.youtube.com/watch?v=RxGweBweSqA",
+    "publishTime": "2026-11-28T05:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
+  },
+  "facebook": {
+    "videoId": "1930509241250803",
+    "url": "https://www.facebook.com/reel/1930509241250803",
+    "kind": "reel",
+    "publishTime": "2026-11-28T05:00:00.000Z",
+    "pageId": "1383005048238430"
   }
 }

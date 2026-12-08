@@ -1,0 +1,355 @@
+{
+  "id": "hafalan-surat-al-asr-2b00",
+  "created": "2026-12-04T12:24:35.528Z",
+  "modified": "2026-12-04T13:29:36.453Z",
+  "status": "scheduled",
+  "idea": {
+    "title": "Hafalan Surat Al-'Asr",
+    "series": "memorization",
+    "age": "1-10",
+    "moralMessage": "Menghafal Surat Al-'Asr (Masa)",
+    "type": "memorization",
+    "memorization": {
+      "surah": 103,
+      "surahName": "Al-'Asr",
+      "verseFrom": 1,
+      "verseTo": 3,
+      "repetitions": 1,
+      "basmalah": true
+    },
+    "reason": "Ide hafalan dari pemilik channel",
+    "references": [],
+    "format": "standard"
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-12-04T12:24:35.528Z",
+      "by": "pemilik",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-04T12:24:35.531Z",
+      "by": "pemilik",
+      "message": "Mengambil teks surat"
+    },
+    {
+      "time": "2026-12-04T12:24:36.458Z",
+      "by": "orchestrator",
+      "message": "Mengambil teks Surat Al-'Asr dari equran.id"
+    },
+    {
+      "time": "2026-12-04T12:24:36.647Z",
+      "by": "orchestrator",
+      "message": "Teks surat siap dicek pemilik channel"
+    },
+    {
+      "time": "2026-12-04T12:24:53.635Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-04T12:24:54.352Z",
+      "by": "sutradara",
+      "message": "Memilih latar sesuai arti ayat & menyusun metadata"
+    },
+    {
+      "time": "2026-12-04T12:24:56.786Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-04T12:25:11.270Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-04T12:25:11.708Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: baca surat ayat demi ayat, jeda ±1 detik antar bacaan"
+    },
+    {
+      "time": "2026-12-04T12:33:18.333Z",
+      "by": "pemilik",
+      "message": "Bagian 1 rekaman diupload (0.6 MB), total 1 bagian"
+    },
+    {
+      "time": "2026-12-04T12:33:22.385Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-04T12:35:08.452Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-04T13:29:11.240Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-07 16:00"
+    },
+    {
+      "time": "2026-12-04T13:29:12.190Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-04T13:29:24.698Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Hafalan\""
+    },
+    {
+      "time": "2026-12-04T13:29:24.699Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-07T09:00:00.000Z"
+    },
+    {
+      "time": "2026-12-04T13:29:24.701Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-12-04T13:29:36.453Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-12-07T09:00:00.000Z: https://www.facebook.com/1383005048238430/videos/1649621503014250"
+    }
+  ],
+  "statusNote": "Terjadwal tayang 2026-12-07T09:00:00.000Z",
+  "memorization": {
+    "surahName": "Al-'Asr",
+    "surahMeaning": "Masa",
+    "verses": [
+      {
+        "number": 0,
+        "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "meaning": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang.",
+        "background": "dawn",
+        "moods": [
+          "light"
+        ]
+      },
+      {
+        "number": 1,
+        "arabic": "وَالْعَصْرِۙ",
+        "latin": "Wal-‘aṣr(i).",
+        "meaning": "Demi masa,",
+        "background": "yard-evening",
+        "moods": [
+          "birds"
+        ]
+      },
+      {
+        "number": 2,
+        "arabic": "اِنَّ الْاِنْسَانَ لَفِيْ خُسْرٍۙ",
+        "latin": "Innal-insāna lafī khusr(in).",
+        "meaning": "sesungguhnya manusia benar-benar berada dalam kerugian,",
+        "background": "yard-evening",
+        "moods": [
+          "leaves"
+        ]
+      },
+      {
+        "number": 3,
+        "arabic": "اِلَّا الَّذِيْنَ اٰمَنُوْا وَعَمِلُوا الصّٰلِحٰتِ وَتَوَاصَوْا بِالْحَقِّ ەۙ وَتَوَاصَوْا بِالصَّبْرِ ࣖ",
+        "latin": "Illal-lażīna āmanū wa ‘amiluṣ-ṣāliḥāti wa tawāṣau bil-ḥaqq(i), wa tawāṣau biṣ-ṣabr(i).",
+        "meaning": "kecuali orang-orang yang beriman dan beramal saleh serta saling menasihati untuk kebenaran dan kesabaran.",
+        "background": "mosque",
+        "moods": [
+          "light"
+        ]
+      }
+    ],
+    "segmentEffect": "aresample=48000,asetrate=57082,aresample=48000,atempo=0.71476"
+  },
+  "script": {
+    "title": "Hafalan Surat Al-'Asr",
+    "summary": "Surat ke-103 (Masa), 3 ayat. Tiap ayat dibaca 1x.",
+    "scenes": [
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "visualDirection": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang."
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Wal-‘aṣr(i).",
+        "visualDirection": "Demi masa,"
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Innal-insāna lafī khusr(in).",
+        "visualDirection": "sesungguhnya manusia benar-benar berada dalam kerugian,"
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Illal-lażīna āmanū wa ‘amiluṣ-ṣāliḥāti wa tawāṣau bil-ḥaqq(i), wa tawāṣau biṣ-ṣabr(i).",
+        "visualDirection": "kecuali orang-orang yang beriman dan beramal saleh serta saling menasihati untuk kebenaran dan kesabaran."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "translation": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang.",
+        "source": "Basmalah"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "وَالْعَصْرِۙ",
+        "latin": "Wal-‘aṣr(i).",
+        "translation": "Demi masa,",
+        "source": "QS. Al-'Asr: 1"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "اِنَّ الْاِنْسَانَ لَفِيْ خُسْرٍۙ",
+        "latin": "Innal-insāna lafī khusr(in).",
+        "translation": "sesungguhnya manusia benar-benar berada dalam kerugian,",
+        "source": "QS. Al-'Asr: 2"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "اِلَّا الَّذِيْنَ اٰمَنُوْا وَعَمِلُوا الصّٰلِحٰتِ وَتَوَاصَوْا بِالْحَقِّ ەۙ وَتَوَاصَوْا بِالصَّبْرِ ࣖ",
+        "latin": "Illal-lażīna āmanū wa ‘amiluṣ-ṣāliḥāti wa tawāṣau bil-ḥaqq(i), wa tawāṣau biṣ-ṣabr(i).",
+        "translation": "kecuali orang-orang yang beriman dan beramal saleh serta saling menasihati untuk kebenaran dan kesabaran.",
+        "source": "QS. Al-'Asr: 3"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 10,
+    "notes": [
+      "Teks diambil otomatis dari equran.id (Kemenag RI), tidak ditulis AI."
+    ],
+    "humanCheck": [
+      "Cocokkan teks Arab & harakat dengan mushaf kamu.",
+      "Pastikan rentang ayat sesuai yang ingin dihafalkan."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Bismillāhir-raḥmānir-raḥīm(i).",
+      "background": "dawn",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "meaning": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Wal-‘aṣr(i).",
+      "background": "yard-evening",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "وَالْعَصْرِۙ",
+        "latin": "Wal-‘aṣr(i).",
+        "meaning": "Demi masa,"
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Innal-insāna lafī khusr(in).",
+      "background": "yard-evening",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "اِنَّ الْاِنْسَانَ لَفِيْ خُسْرٍۙ",
+        "latin": "Innal-insāna lafī khusr(in).",
+        "meaning": "sesungguhnya manusia benar-benar berada dalam kerugian,"
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Illal-lażīna āmanū wa ‘amiluṣ-ṣāliḥāti wa tawāṣau bil-ḥaqq(i), wa tawāṣau biṣ-ṣabr(i).",
+      "background": "mosque",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "اِلَّا الَّذِيْنَ اٰمَنُوْا وَعَمِلُوا الصّٰلِحٰتِ وَتَوَاصَوْا بِالْحَقِّ ەۙ وَتَوَاصَوْا بِالصَّبْرِ ࣖ",
+        "latin": "Illal-lażīna āmanū wa ‘amiluṣ-ṣāliḥāti wa tawāṣau bil-ḥaqq(i), wa tawāṣau biṣ-ṣabr(i).",
+        "meaning": "kecuali orang-orang yang beriman dan beramal saleh serta saling menasihati untuk kebenaran dan kesabaran."
+      }
+    }
+  ],
+  "metadata": {
+    "title": "Hafalan Surat Al-'Asr untuk Anak | Belajar Menghargai Waktu",
+    "description": "Hafalan Surat Al-'Asr untuk anak: yuk menghafal 3 ayat surat ke-103 ini bersama-sama, pelan-pelan dan diulang supaya mudah ditirukan.\n\nSurat Al-'Asr (Masa) terdiri dari 3 ayat. Setiap ayat dibacakan dengan tenang lalu diulang, sehingga adik-adik bisa menirukan sedikit demi sedikit. Cocok untuk anak usia 1–10 tahun yang baru mulai mengenal Juz Amma.\n\nArti singkat surat:\nAllah bersumpah demi masa. Sungguh, manusia benar-benar dalam kerugian. Kecuali orang yang beriman, beramal saleh, saling menasihati untuk kebenaran, dan saling menasihati untuk kesabaran.\n\nPelajaran hari ini:\n• Waktu itu berharga, jangan disia-siakan.\n• Beriman dan berbuat baik membuat kita beruntung.\n• Saling mengingatkan dalam kebaikan dan kesabaran.\n\nDalil: QS. Al-'Asr (103): 1–3.\nSumber teks Arab & terjemah: Kemenag RI (via equran.id).\n\nAyah dan Bunda, yuk dampingi si kecil mengulang tiap ayat bersama. Ulangi beberapa kali sehari, misalnya sebelum tidur atau selepas shalat, sampai hafalannya lancar. Jangan lupa tonton juga hafalan surat pendek lainnya di channel Tasnie Office.\n\n#HafalanSuratAnak #JuzAmma #CeritaIslamiAnak",
+    "tags": [
+      "hafalan surat al asr",
+      "surat al asr untuk anak",
+      "hafalan surat pendek anak",
+      "hafalan juz amma anak",
+      "surat al asr dan artinya",
+      "belajar mengaji anak",
+      "murottal anak surat al asr",
+      "surat pendek untuk anak",
+      "cerita islami anak",
+      "belajar menghargai waktu anak",
+      "hafalan quran anak",
+      "surat al asr 3 ayat",
+      "tasnie office"
+    ],
+    "thumbnailText": "Al-'Asr"
+  },
+  "recordingMode": "sequential",
+  "audioParts": [
+    "audio/hafalan-surat-al-asr-2b00-mx8yslws-1.mp3"
+  ],
+  "audioFile": "audio/hafalan-surat-al-asr-2b00-mx8yslws-1.mp3",
+  "render": {
+    "video": "hafalan-surat-al-asr-2b00.mp4",
+    "thumbnail": "hafalan-surat-al-asr-2b00.png",
+    "scenes": [
+      {
+        "start": 5,
+        "duration": 7.8
+      },
+      {
+        "start": 12.8,
+        "duration": 3.3
+      },
+      {
+        "start": 16.1,
+        "duration": 6.166666666666667
+      },
+      {
+        "start": 22.266666666666666,
+        "duration": 21.366666666666667
+      }
+    ],
+    "time": "2026-12-04T12:35:08.451Z"
+  },
+  "selectedSchedule": "2026-12-07T09:00:00.000Z",
+  "youtube": {
+    "videoId": "FAtB9OG39xI",
+    "url": "https://www.youtube.com/watch?v=FAtB9OG39xI",
+    "publishTime": "2026-12-07T09:00:00.000Z",
+    "playlist": {
+      "name": "Hafalan",
+      "id": "PLQpeKIzmWSxQ"
+    }
+  },
+  "facebook": {
+    "videoId": "1649621503014250",
+    "url": "https://www.facebook.com/1383005048238430/videos/1649621503014250",
+    "kind": "video",
+    "publishTime": "2026-12-07T09:00:00.000Z",
+    "pageId": "1383005048238430"
+  }
+}

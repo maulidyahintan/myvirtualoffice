@@ -1,0 +1,16 @@
+{
+  "name": "sniffing-coins",
+  "description": "Mochi memiringkan kepala dengan bingung, lalu menunduk mengendus-endus koin di telapak tangan Mamas, kumisnya bergerak pelan.",
+  "characters": [
+    "mochi"
+  ],
+  "scenes": [
+    {
+      "episodeId": "mamas-mau-beri-hadiah-untuk-ibu-tapi-uan-a6e6",
+      "scene": 3
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-01T06:27:24.395Z",
+  "updated": "2026-12-01T06:27:24.395Z"
+}

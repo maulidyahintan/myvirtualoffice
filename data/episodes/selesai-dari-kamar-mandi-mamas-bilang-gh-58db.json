@@ -1,8 +1,8 @@
 {
   "id": "selesai-dari-kamar-mandi-mamas-bilang-gh-58db",
   "created": "2026-11-27T01:15:29.888Z",
-  "modified": "2026-11-27T01:15:29.888Z",
-  "status": "idea",
+  "modified": "2026-12-07T06:01:05.328Z",
+  "status": "needs_video_approval",
   "idea": {
     "title": "Selesai dari Kamar Mandi, Mamas Bilang \"Ghufranaka\"",
     "series": "doa-harian",
@@ -16,12 +16,442 @@
       "HR. Abu Dawud no. 30; at-Tirmidzi no. 7; Ibnu Majah no. 300 (Aisyah)"
     ]
   },
-  "revisionCount": 0,
+  "revisionCount": 1,
   "log": [
     {
       "time": "2026-11-27T01:15:29.888Z",
       "by": "riset",
       "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-11-27T10:26:07.743Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-11-27T10:26:08.758Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-11-27T10:26:33.469Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-27T10:26:33.994Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-11-27T10:26:59.842Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-27T10:27:00.335Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-03T11:12:08.865Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 1 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-03T11:12:21.257Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 2 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-03T11:12:58.016Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 4 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-03T11:13:03.282Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-03T11:13:03.969Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-03T11:13:10.417Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-03T11:13:15.743Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-03T11:13:16.301Z",
+      "by": "sutradara",
+      "message": "Adegan 4 butuh aksi baru \"giving-thumbs-up\" (Ibu tersenyum lembut sambil mengangkat satu tangan dan mengacungkan jempol pelan ke arah Mamas, lalu mengangguk pelan.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-03T11:13:16.302Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-03T11:19:07.923Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-03T11:19:08.684Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 3 adegan dengan suara AI gratis (adegan 3 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-03T11:19:17.043Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/3)"
+    },
+    {
+      "time": "2026-12-03T11:19:23.384Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/3)"
+    },
+    {
+      "time": "2026-12-03T11:19:32.420Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (3/3)"
+    },
+    {
+      "time": "2026-12-03T11:19:32.422Z",
+      "by": "pengisi-suara",
+      "message": "3 adegan diisi suara AI · rekam sendiri adegan 3"
+    },
+    {
+      "time": "2026-12-07T06:00:18.193Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 3 diupload"
+    },
+    {
+      "time": "2026-12-07T06:00:19.780Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-07T06:00:20.731Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-07T06:01:05.328Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
     }
-  ]
+  ],
+  "statusNote": "Video siap ditonton & disetujui",
+  "script": {
+    "title": "Selesai dari Kamar Mandi, Mamas Bilang \"Ghufranaka\"",
+    "summary": "Mamas keluar dari kamar mandi tapi lupa berdoa. Ibu mengajaknya mengucap \"Ghufranaka\", doa pendek yang diajarkan Rasulullah ﷺ. Mochi ikut mengeong seolah ikut berdoa. Pesan untuk diingat: keluar kamar mandi, ucapkan Ghufranaka dulu.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas keluar dari kamar mandi. Dia buru-buru mau bermain. Eh, Mamas lupa sesuatu!",
+        "visualDirection": "Di dekat tempat wudhu, Mamas melangkah keluar dari pintu kamar mandi, Mochi duduk menunggu sambil menggoyangkan ekor, suasana pagi yang tenang."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Mas, habis dari kamar mandi, kita bilang apa hayo?",
+        "visualDirection": "Ibu berjongkok di samping Mamas di area tempat wudhu, tangannya lembut di bahu Mamas, Mochi menoleh ke arah mereka."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Ghufranaka.",
+        "visualDirection": "Mamas menengadahkan kedua tangan dengan tenang di samping Ibu, teks latin 'Ghufranaka' muncul pelan di layar."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, aku mohon ampunan-Mu, ya Allah. Rasulullah mengajarkan doa ini. Ingat, adik-adik! Keluar kamar mandi, jangan lupa baca doa dulu, ya!",
+        "visualDirection": "Di ruang tamu, Mamas tersenyum dalam gestur ceria sambil menggendong Mochi yang mengeong pelan, Ibu mengacungkan jempol dengan lembut."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "hadits",
+        "arabicText": "كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا خَرَجَ مِنَ الْغَائِطِ قَالَ: غُفْرَانَكَ",
+        "latin": "Ghufrānaka",
+        "translation": "Dari Aisyah radhiyallahu 'anha: Nabi ﷺ apabila keluar dari tempat buang hajat, beliau mengucapkan: \"Ghufranaka\" (Aku memohon ampunan-Mu, ya Allah).",
+        "source": "HR. Abu Dawud no. 30, at-Tirmidzi no. 7, Ibnu Majah no. 300; dinilai shahih oleh al-Albani"
+      },
+      {
+        "type": "doa",
+        "arabicText": "غُفْرَانَكَ",
+        "latin": "Ghufrānaka",
+        "translation": "Aku memohon ampunan-Mu (ya Allah).",
+        "source": "Doa keluar kamar mandi, HR. Abu Dawud no. 30, at-Tirmidzi no. 7, Ibnu Majah no. 300"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Lolos. Naskah ini sudah sesuai format Shorts: 50 kata, satu konsep, bahasanya sederhana untuk usia 1–3, dan dalilnya benar dengan sumber yang spesifik.",
+      "Pemisahan bacaan Arab sudah benar. Scene 3 hanya berisi 'Ghufranaka.' dan artinya ada di scene 4. Penyebutan 'Ghufranaka dulu' di scene 4 adalah pengingat, bukan bacaan doa, jadi boleh.",
+      "Saran kecil (tidak wajib), scene 3: 'menengadahkan kedua tangan' sebaiknya diganti 'kedua tangan terlipat tenang di depan dada'. Tidak ada dalil mengangkat tangan untuk dzikir Ghufranaka. Anak bisa mengira itu bagian dari sunnahnya.",
+      "Saran kecil, scene 4 (visualDirection): hapus kata 'tersenyum' dan cukup tulis 'gestur ceria' saja. Semua tokoh tidak berwajah, jadi jangan ada arahan ekspresi mulut atau mata.",
+      "Saran kecil, scene 4: 'Rasulullah mengajarkan doa ini' bisa diganti 'Rasulullah ﷺ mengajarkan doa ini' agar narator mengucapkan shalawat. Jumlah kata tetap di bawah 65.",
+      "Saran kecil, summary: ganti frasa 'Mochi ikut mengeong seolah ikut berdoa' menjadi 'Mochi ikut mengeong gembira'. Ini supaya tidak ada kesan hewan peliharaan ikut berdoa. Narasinya sendiri sudah aman.",
+      "Saran kecil, scene 1: kamar mandi divisualkan di latar 'ablution' (tempat wudhu). Pastikan visual menampilkan pintu kamar mandi dengan jelas. Mamas sudah berada di luar pintu saat doa dibaca di scene 3, dan itu sesuai adab: dzikir diucapkan di luar kamar mandi."
+    ],
+    "humanCheck": [
+      "Dalil 1 (hadits): Dari Aisyah radhiyallahu 'anha, 'كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا خَرَجَ مِنَ الْغَائِطِ قَالَ: غُفْرَانَكَ'. Sumber: HR. Abu Dawud no. 30, at-Tirmidzi no. 7, Ibnu Majah no. 300. Cocokkan nomor hadits dengan kitab cetakan atau aplikasi hadits yang dipakai. Penomoran bisa berbeda antaredisi. Catatan: at-Tirmidzi menilainya hasan gharib, al-Albani menilainya shahih.",
+      "Dalil 2 (doa): 'غُفْرَانَكَ' (Ghufrānaka) dengan arti 'Aku memohon ampunan-Mu (ya Allah)'. Sumbernya sama dengan dalil 1. Pastikan harakat dan transliterasi latin di layar sudah tepat.",
+      "Visual scene 3 dan 4: pastikan Mamas, Ibu, dan Mochi tetap tanpa wajah dan tidak ada ekspresi senyum yang digambar. Pastikan juga doa diucapkan di luar kamar mandi.",
+      "Saya AI dan bisa salah. Mohon pemilik channel memastikan sendiri kesahihan dan penomoran hadits sebelum video dipublikasikan."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas keluar dari kamar mandi. Dia buru-buru mau bermain. Eh, Mamas lupa sesuatu!",
+      "background": "ablution",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Lupa sesuatu?",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "approaching"
+        },
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Eh, Mamas lupa"
+        },
+        {
+          "character": "mochi",
+          "action": "circling"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Eh, Mamas lupa"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Mas, habis dari kamar mandi, kita bilang apa hayo?",
+      "background": "ablution",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Ghufranaka.",
+      "background": "ablution",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "Ghufranaka",
+      "prayer": {
+        "arabic": "غُفْرَانَكَ",
+        "latin": "Ghufrānaka",
+        "meaning": "Aku memohon ampunan-Mu (ya Allah). (HR. Abu Dawud no. 30, at-Tirmidzi no. 7, Ibnu Majah no. 300)"
+      },
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya, aku mohon ampunan-Mu, ya Allah. Rasulullah mengajarkan doa ini. Ingat, adik-adik! Keluar kamar mandi, jangan lupa baca doa dulu, ya!",
+      "background": "living-room",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Ucapkan Ghufranaka!",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "carrying-cat"
+        },
+        {
+          "character": "mochi",
+          "action": "licking",
+          "at": "Ingat, adik-adik"
+        }
+      ],
+      "requestedAction": {
+        "name": "giving-thumbs-up",
+        "character": "mother",
+        "description": "Ibu tersenyum lembut sambil mengangkat satu tangan dan mengacungkan jempol pelan ke arah Mamas, lalu mengangguk pelan."
+      },
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Doa Keluar Kamar Mandi: Ghufranaka | Doa Harian Anak",
+    "description": "Doa keluar kamar mandi untuk anak: Mamas belajar mengucap \"Ghufranaka\" (Aku memohon ampunan-Mu, ya Allah) bersama Ibu. Dalil: HR. Abu Dawud no. 30, at-Tirmidzi no. 7, Ibnu Majah no. 300.\n#Shorts #DoaHarian #CeritaIslamiAnak",
+    "tags": [
+      "doa keluar kamar mandi",
+      "ghufranaka",
+      "doa keluar kamar mandi untuk anak",
+      "doa harian anak",
+      "cerita islami anak",
+      "adab ke kamar mandi anak",
+      "belajar doa untuk balita",
+      "shorts islami anak"
+    ],
+    "thumbnailText": "Ghufranaka"
+  },
+  "audioPerScene": [
+    "audio/selesai-dari-kamar-mandi-mamas-bilang-gh-58db-adegan-1-ai-mx7gpkc3.wav",
+    "audio/selesai-dari-kamar-mandi-mamas-bilang-gh-58db-adegan-2-ai-mx7gpp87.wav",
+    "audio/selesai-dari-kamar-mandi-mamas-bilang-gh-58db-adegan-3-mxcv2rdc.mp3",
+    "audio/selesai-dari-kamar-mandi-mamas-bilang-gh-58db-adegan-4-ai-mx7gpw73.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    false,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/selesai-dari-kamar-mandi-mamas-bilang-gh-58db-adegan-1-ai-mx7gpkc3.wav": "gemini-2.5-flash-preview-tts",
+    "audio/selesai-dari-kamar-mandi-mamas-bilang-gh-58db-adegan-2-ai-mx7gpp87.wav": "gemini-2.5-flash-preview-tts",
+    "audio/selesai-dari-kamar-mandi-mamas-bilang-gh-58db-adegan-4-ai-mx7gpw73.wav": "gemini-2.5-flash-preview-tts"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/selesai-dari-kamar-mandi-mamas-bilang-gh-58db-gabung.wav",
+  "render": {
+    "video": "selesai-dari-kamar-mandi-mamas-bilang-gh-58db.mp4",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 13.566666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.858833,
+              "end": 5.104125
+            },
+            {
+              "start": 8.27975,
+              "end": 9.419354
+            },
+            {
+              "start": 9.703354,
+              "end": 10.461875
+            }
+          ],
+          "seconds": 12.97
+        }
+      },
+      {
+        "start": 13.566666666666666,
+        "duration": 7,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.462417,
+              "end": 3.891792
+            }
+          ],
+          "seconds": 6.41
+        }
+      },
+      {
+        "start": 20.566666666666666,
+        "duration": 3.066666666666667,
+        "speechAlignment": {
+          "pauses": [],
+          "seconds": 2.45
+        }
+      },
+      {
+        "start": 23.633333333333333,
+        "duration": 17.166666666666668,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.304167,
+              "end": 1.996917
+            },
+            {
+              "start": 4.900542,
+              "end": 5.784479
+            },
+            {
+              "start": 8.46775,
+              "end": 9.509604
+            },
+            {
+              "start": 10.623083,
+              "end": 11.261875
+            },
+            {
+              "start": 12.661021,
+              "end": 13.151417
+            }
+          ],
+          "seconds": 15.57
+        }
+      }
+    ],
+    "time": "2026-12-07T06:01:05.328Z"
+  }
 }
