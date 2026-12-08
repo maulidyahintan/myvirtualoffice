@@ -227,6 +227,11 @@ oleh template animasi Remotion milik channel.
   di sebelah kanannya, badan condong ke arah TV dan sesekali bergoyang kecil karena senang; sofa dan TV-nya IKUT
   TERGAMBAR, expression "happy"). Cocok di living-room untuk cerita Mamas keasyikan menonton sampai lupa waktu
   (misal lupa shalat atau dipanggil Ibu), sebelum belajar membagi waktu.
+- Mamas saja: `knocking-door` (berdiri di depan pintu kamar yang tertutup di sebelah kanannya, mengangkat tangan
+  kanan dan mengetuk pelan tiga kali dengan buku jari, "tok, tok, tok", sambil sedikit menunduk sopan, lalu
+  menurunkan tangan ke samping badan dan menunggu; pintunya IKUT TERGAMBAR, pakai `at` supaya ketukannya pas,
+  expression "calm"). Cocok di living-room untuk cerita adab meminta izin (mengetuk pintu dan mengucap salam)
+  sebelum masuk kamar Ibu atau Ayah.
 - Mamas saja: `catching-falling-cake` (sepotong kue terlempar keluar dari kotak kue terbuka di atas bangku kecil di
   sebelah kanannya, Mamas cepat menjulurkan kedua tangan dan menangkapnya sebelum jatuh, lalu menghela napas lega;
   kotak dan kuenya IKUT TERGAMBAR, expression "happy" atau "surprised"). Cocok di kitchen atau living-room untuk

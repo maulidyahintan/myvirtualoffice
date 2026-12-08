@@ -64,6 +64,8 @@ import { CROSS_LOOK, dipperArms, shoulderRaisePx } from './waterDipper';
 import { AntRow, WaterDipper } from './DipperAndAnts';
 import { yawnArms, yawnHead, yawnMouth, yawnShoulderLiftPx } from './yawningWide';
 import { waveLook, wavingArms } from './wavingGoodbye';
+import { knockLook, knockingArms } from './knockingDoor';
+import { KnockedDoor } from './KnockedDoor';
 import { TV_GAZE, pillowHugArms, pillowSquash, tvBodyTransform, tvHeadDuckPx } from './watchingTv';
 import { HuggedPillow, SofaLegs, SofaSeat, Television } from './TvSofa';
 import { catchArms, catchLook } from './catchingCake';
@@ -346,6 +348,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return pointingArms(r.actionFrames ?? f, f);
     case 'waving-goodbye':
       return wavingArms(r.actionFrames ?? f);
+    case 'knocking-door':
+      return knockingArms(r.actionFrames ?? f);
     case 'swinging':
       return swingingArms();
     case 'shaking-hands':
@@ -473,7 +477,14 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     miring += curious.tiltDeg;
     turun += curious.duckPx;
   }
-  const lookingAside = craving || blocksCollapsing || stacking || pointingBee || r.action === 'kicking-ball';
+  // knocking on the door at his right: the head bows a little towards it, the eyes on the door
+  const knockFrames = r.action === 'knocking-door' ? (r.actionFrames ?? f) : null;
+  if (knockFrames !== null) {
+    const bow = knockLook(knockFrames);
+    miring += bow.headTiltDeg;
+    turun += bow.headDuckPx;
+  }
+  const lookingAside = craving || blocksCollapsing || stacking || pointingBee || knockFrames !== null || r.action === 'kicking-ball';
   let gazeX = drawing?.gazeX ?? (lookingAside ? 1 : r.lihatX);
   // shaking hands, the child looks at the friend whose hand it holds
   if (r.action === 'shaking-hands') gazeX = r.handshakeSide ?? 1;
@@ -646,6 +657,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
         </clipPath>
       </defs>
 
+      {knockFrames === null ? null : <KnockedDoor elapsed={knockFrames} />}
       {r.action === 'wearing-backpack' ? <BackpackBag /> : null}
       {ropeGaze ? (
         <g transform={`rotate(${-ropeLeanDeg} ${LEAN_PIVOT.x} ${LEAN_PIVOT.y})`}>
