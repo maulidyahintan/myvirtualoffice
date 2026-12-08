@@ -249,6 +249,10 @@ oleh template animasi Remotion milik channel.
   sebelah kanannya, Mamas cepat menjulurkan kedua tangan dan menangkapnya sebelum jatuh, lalu menghela napas lega;
   kotak dan kuenya IKUT TERGAMBAR, expression "happy" atau "surprised"). Cocok di kitchen atau living-room untuk
   cerita menjaga makanan agar tidak terbuang (mubazir), lalu bersyukur "Alhamdulillah".
+- Mamas saja: `brushing-teeth` (berdiri di depan wastafel kecil memegang sikat gigi, menyikat gigi pelan-pelan: atas,
+  bawah, depan, lalu belakang, busa putih muncul di mulut, sesekali berkumur dari gelas kecil; wastafelnya IKUT
+  TERGAMBAR, expression "happy" atau "calm"). Cocok di kitchen atau bedroom-night untuk cerita menjaga kebersihan
+  (sikat gigi sebelum tidur, "kebersihan sebagian dari iman").
 - **Aksi belum ada?** Kalau narasi menceritakan gerakan yang tidak ada di daftar aksi (misal Mamas merobek
   kertas, melempar bola ke atas, mengayuh sepeda), JANGAN diam-diam memakai aksi yang tidak cocok. Isi
   `requestedAction` di adegan itu: `name` = id kebab-case bahasa Inggris (misal "tearing-paper"), `character`,
