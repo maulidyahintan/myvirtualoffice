@@ -1,8 +1,8 @@
 {
   "id": "kenapa-ya-bulan-rajab-disebut-bulan-hara-60b7",
   "created": "2026-12-07T05:55:53.302Z",
-  "modified": "2026-12-08T13:32:06.299Z",
-  "status": "needs_audio",
+  "modified": "2026-12-08T14:10:46.528Z",
+  "status": "scheduled",
   "idea": {
     "title": "Kenapa Ya Bulan Rajab Disebut Bulan Haram? (QS At-Taubah: 36)",
     "series": "kenapa-ya",
@@ -124,9 +124,69 @@
       "time": "2026-12-08T13:32:06.299Z",
       "by": "pengisi-suara",
       "message": "Adegan 2 diisi suara AI (2/4)"
+    },
+    {
+      "time": "2026-12-08T13:33:09.429Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/4)"
+    },
+    {
+      "time": "2026-12-08T13:33:55.699Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (4/4)"
+    },
+    {
+      "time": "2026-12-08T13:33:55.699Z",
+      "by": "pengisi-suara",
+      "message": "4 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-12-08T13:54:52.982Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-08T13:54:53.687Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-08T13:56:01.028Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-08T14:10:21.018Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-08 22:00"
+    },
+    {
+      "time": "2026-12-08T14:10:21.721Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-08T14:10:32.012Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-12-08T14:10:32.013Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-08T15:00:00.000Z"
+    },
+    {
+      "time": "2026-12-08T14:10:32.014Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-12-08T14:10:46.528Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-12-08T15:00:00.000Z: https://www.facebook.com/reel/1161734009781817"
     }
   ],
-  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
+  "statusNote": "Terjadwal tayang 2026-12-08T15:00:00.000Z",
   "script": {
     "title": "Kenapa Ya Bulan Rajab Disebut Bulan Haram? (QS At-Taubah: 36)",
     "summary": "Shorts (53 kata, 4 scene). Mamas bertanya kenapa harus lebih hati-hati saat Rajab datang. Ibu menjelaskan bahwa Rajab termasuk empat bulan haram yang Allah muliakan, bersama Dzulqa'dah, Dzulhijjah, dan Muharram. Allah melarang kita menganiaya diri di bulan-bulan itu (QS At-Taubah: 36). Kapan pun kita tidak boleh bertengkar, apalagi di bulan haram, dan kita perlu memperbanyak kebaikan. Naskah tidak memakai doa atau keutamaan Rajab yang dha'if. Revisi: arahan visual tidak lagi menyebut ekspresi wajah, ada penegasan 'apalagi' supaya larangan berlaku sepanjang tahun, dan frasa 'di bulan-bulan itu' sekarang sesuai makna ayat. Narasi scene 1 dan 2 tidak diubah.",
@@ -345,8 +405,8 @@
   "audioPerScene": [
     "audio/kenapa-ya-bulan-rajab-disebut-bulan-hara-60b7-adegan-1-ai-mxeqmhbl.wav",
     "audio/kenapa-ya-bulan-rajab-disebut-bulan-hara-60b7-adegan-2-ai-mxeqnms8.wav",
-    null,
-    null
+    "audio/kenapa-ya-bulan-rajab-disebut-bulan-hara-60b7-adegan-3-ai-mxeqozhw.wav",
+    "audio/kenapa-ya-bulan-rajab-disebut-bulan-hara-60b7-adegan-4-ai-mxeqpz76.wav"
   ],
   "sceneOffsets": [
     null,
@@ -357,12 +417,142 @@
   "aiVoiceScenes": [
     true,
     true,
-    false,
-    false
+    true,
+    true
   ],
   "aiVoiceModels": {
     "audio/kenapa-ya-bulan-rajab-disebut-bulan-hara-60b7-adegan-1-ai-mxeqmhbl.wav": "gemini-2.5-flash-preview-tts",
-    "audio/kenapa-ya-bulan-rajab-disebut-bulan-hara-60b7-adegan-2-ai-mxeqnms8.wav": "gemini-2.5-flash-preview-tts"
+    "audio/kenapa-ya-bulan-rajab-disebut-bulan-hara-60b7-adegan-2-ai-mxeqnms8.wav": "gemini-2.5-flash-preview-tts",
+    "audio/kenapa-ya-bulan-rajab-disebut-bulan-hara-60b7-adegan-3-ai-mxeqozhw.wav": "gemini-2.5-flash-preview-tts",
+    "audio/kenapa-ya-bulan-rajab-disebut-bulan-hara-60b7-adegan-4-ai-mxeqpz76.wav": "gemini-2.5-flash-preview-tts"
   },
-  "recordingMode": "per-scene"
+  "recordingMode": "per-scene",
+  "audioFile": "audio/kenapa-ya-bulan-rajab-disebut-bulan-hara-60b7-gabung.wav",
+  "render": {
+    "video": "kenapa-ya-bulan-rajab-disebut-bulan-hara-60b7.mp4",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 8.433333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.028083,
+              "end": 2.563937
+            },
+            {
+              "start": 5.878354,
+              "end": 6.425271
+            }
+          ],
+          "seconds": 7.83
+        }
+      },
+      {
+        "start": 8.433333333333334,
+        "duration": 15.033333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 4.317042,
+              "end": 5.018458
+            },
+            {
+              "start": 8.049875,
+              "end": 9.002542
+            },
+            {
+              "start": 10.080792,
+              "end": 10.442396
+            },
+            {
+              "start": 11.514188,
+              "end": 11.965833
+            },
+            {
+              "start": 13.026396,
+              "end": 13.382854
+            }
+          ],
+          "seconds": 14.45
+        }
+      },
+      {
+        "start": 23.466666666666665,
+        "duration": 16.8,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.781312,
+              "end": 2.630042
+            },
+            {
+              "start": 6.300562,
+              "end": 7.655687
+            },
+            {
+              "start": 8.640125,
+              "end": 9.121208
+            },
+            {
+              "start": 10.445729,
+              "end": 11.343271
+            },
+            {
+              "start": 13.135687,
+              "end": 14.423604
+            },
+            {
+              "start": 15.814125,
+              "end": 16.170958
+            }
+          ],
+          "seconds": 16.17
+        }
+      },
+      {
+        "start": 40.266666666666666,
+        "duration": 9.2,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0.839271,
+              "end": 1.270333
+            },
+            {
+              "start": 1.510792,
+              "end": 2.403167
+            },
+            {
+              "start": 4.375292,
+              "end": 4.977042
+            },
+            {
+              "start": 5.788146,
+              "end": 6.201812
+            }
+          ],
+          "seconds": 7.6
+        }
+      }
+    ],
+    "time": "2026-12-08T13:56:01.027Z"
+  },
+  "selectedSchedule": "2026-12-08T15:00:00.000Z",
+  "youtube": {
+    "videoId": "Dgkqxojvl-s",
+    "url": "https://www.youtube.com/watch?v=Dgkqxojvl-s",
+    "publishTime": "2026-12-08T15:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
+  },
+  "facebook": {
+    "videoId": "1161734009781817",
+    "url": "https://www.facebook.com/reel/1161734009781817",
+    "kind": "reel",
+    "publishTime": "2026-12-08T15:00:00.000Z",
+    "pageId": "1383005048238430"
+  }
 }

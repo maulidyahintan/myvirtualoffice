@@ -1,8 +1,8 @@
 {
   "id": "mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb",
   "created": "2026-12-07T05:58:23.528Z",
-  "modified": "2026-12-08T08:23:52.608Z",
-  "status": "needs_script_approval",
+  "modified": "2026-12-08T14:13:44.407Z",
+  "status": "needs_audio",
   "idea": {
     "title": "Mamas Lupa Tiga Kata Ajaib! Belajar Bilang Tolong, Maaf, dan Terima Kasih kepada Ali",
     "series": "kisah-sebelum-tidur",
@@ -80,9 +80,79 @@
       "time": "2026-12-08T08:23:52.608Z",
       "by": "pemilik",
       "message": "Dipulihkan"
+    },
+    {
+      "time": "2026-12-08T13:54:38.652Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-08T13:54:39.631Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-08T13:54:51.291Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-08T13:55:22.564Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-08T13:55:23.099Z",
+      "by": "sutradara",
+      "message": "Adegan 2 butuh aksi baru \"snatching-crayon\" (Mamas duduk di meja, menjulurkan tangan lalu menarik krayon merah dari tangan Ali dengan cepat tanpa bicara; Ali tersentak lalu menunduk sedih.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-08T13:55:23.099Z",
+      "by": "sutradara",
+      "message": "Adegan 4 butuh aksi baru \"knocking-over-milk-box\" (Mamas mewarnai terburu-buru, sikunya menyenggol kotak susu Ali sampai terguling dan susunya tumpah membasahi meja; Mamas kaget lalu memalingkan badan pura-pura tidak melihat.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-08T13:55:23.100Z",
+      "by": "sutradara",
+      "message": "Adegan 5 butuh aksi baru \"curling-on-belly\" (Mochi melompat ke kasur lalu bergulung meringkuk tepat di atas perut Mamas yang berselimut, sehingga Mamas tidak bisa bergerak; Ibu lalu mengangkat Mochi pelan-pelan dengan kedua tangan.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-08T13:55:23.101Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-08T14:10:46.393Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-08T14:10:47.111Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 14 adegan dengan suara AI gratis (adegan 10, 15 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-08T14:11:40.254Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/14)"
+    },
+    {
+      "time": "2026-12-08T14:12:21.283Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/14)"
+    },
+    {
+      "time": "2026-12-08T14:12:46.973Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/14)"
+    },
+    {
+      "time": "2026-12-08T14:13:44.407Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (4/14)"
     }
   ],
-  "statusNote": "Dipulihkan",
+  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
   "script": {
     "title": "Mamas Lupa Tiga Kata Ajaib! Belajar Bilang Tolong, Maaf, dan Terima Kasih kepada Ali",
     "summary": "Di kantin sekolah, Mamas merebut krayon Ali tanpa bilang \"tolong\". Lalu ia menumpahkan susu Ali dan diam saja tanpa bilang \"maaf\". Sepulang sekolah, Ali tidak mau membalas lambaian Mamas. Malamnya Mamas gelisah. Ibu mengajarkan tiga kata ajaib: tolong, maaf, dan terima kasih. Ibu memberi contoh dari Mochi dan dari kebiasaan di rumah, lalu menyampaikan hadits bahwa orang yang tidak berterima kasih kepada manusia belum bersyukur kepada Allah. Esok harinya Mamas meminta maaf dan membawa susu pengganti. Ali memaafkan, lalu Mamas berterima kasih dan mendoakan Ali dengan \"Jazākallāhu khairan\".",
@@ -222,5 +292,603 @@
       "Pastikan setelah revisi, scene 4 dan scene 16 masing-masing hanya memakai satu latar dari daftar yang diizinkan.",
       "Bu guru dan Ayah hanya disebut di narasi. Pastikan visualnya tidak menggambar mereka."
     ]
-  }
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Assalamu'alaikum, adik-adik! Siang itu di kantin sekolah, Mamas dan Ali sedang asyik menggambar bersama.",
+      "background": "school-canteen",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "happy",
+      "screenText": "Tiga Kata Ajaib",
+      "props": [
+        "milk-glass",
+        "book"
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas ingin mewarnai apel. Tapi krayon merah sedang dipakai Ali. Tanpa bilang apa-apa, Mamas langsung menarik krayon itu dari tangan Ali. Ali terdiam dan menunduk.",
+      "background": "school-canteen",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "happy",
+      "props": [
+        "milk-glass",
+        "book"
+      ],
+      "requestedAction": {
+        "name": "snatching-crayon",
+        "character": "mamas",
+        "description": "Mamas duduk di meja, menjulurkan tangan lalu menarik krayon merah dari tangan Ali dengan cepat tanpa bicara; Ali tersentak lalu menunduk sedih."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Tapi krayon merah"
+        },
+        {
+          "character": "friend",
+          "expression": "surprised",
+          "at": "langsung menarik"
+        },
+        {
+          "character": "friend",
+          "expression": "sad",
+          "at": "Ali terdiam"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "friend",
+      "narration": "Mamas, kok langsung diambil? Aku kan belum selesai mewarnai bunga.",
+      "background": "school-canteen",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "sad",
+      "props": [
+        "milk-glass",
+        "book"
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas buru-buru mewarnai. Sikunya menyenggol kotak susu Ali. Byur! Susu tumpah membasahi meja dan baju Ali. Mamas kaget, tapi malah pura-pura tidak melihat. Bu guru datang membantu Ali mengelap bajunya. Sepanjang siang, Ali tidak mau bermain dengan Mamas. Waktu pulang, Mamas melambai kepada Ali. Tapi Ali langsung berbalik dan pergi.",
+      "background": "school-canteen",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "surprised",
+      "props": [
+        "book"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "startled",
+          "at": "Byur"
+        },
+        {
+          "character": "friend",
+          "action": "startled",
+          "at": "Byur"
+        },
+        {
+          "character": "mamas",
+          "action": "waving-goodbye",
+          "at": "Mamas melambai"
+        }
+      ],
+      "requestedAction": {
+        "name": "knocking-over-milk-box",
+        "character": "mamas",
+        "description": "Mamas mewarnai terburu-buru, sikunya menyenggol kotak susu Ali sampai terguling dan susunya tumpah membasahi meja; Mamas kaget lalu memalingkan badan pura-pura tidak melihat."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "pura-pura tidak melihat"
+        },
+        {
+          "character": "friend",
+          "expression": "sad",
+          "at": "Bu guru datang"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Mamas melambai"
+        },
+        {
+          "character": "mamas",
+          "expression": "sad",
+          "at": "Ali langsung berbalik"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Malamnya, Mamas tidak bisa tidur. Mochi melompat ke kasur, lalu bergulung tepat di atas perut Mamas. Mamas jadi tidak bisa bergerak sama sekali! Ibu tertawa kecil dan mengangkat Mochi pelan-pelan. Mochi malah menjilat hidung Mamas, lalu bersin sendiri. Hatsyi! Mamas tertawa sebentar, lalu cemberut lagi.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "sad",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "rolling-in-bed"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Mochi melompat"
+        },
+        {
+          "character": "mochi",
+          "action": "licking",
+          "at": "Mochi malah menjilat"
+        }
+      ],
+      "requestedAction": {
+        "name": "curling-on-belly",
+        "character": "mochi",
+        "description": "Mochi melompat ke kasur lalu bergulung meringkuk tepat di atas perut Mamas yang berselimut, sehingga Mamas tidak bisa bergerak; Ibu lalu mengangkat Mochi pelan-pelan dengan kedua tangan."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "tidak bisa bergerak"
+        },
+        {
+          "character": "mother",
+          "expression": "happy",
+          "at": "Ibu tertawa kecil"
+        },
+        {
+          "character": "mochi",
+          "expression": "happy",
+          "at": "Mochi malah menjilat"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Mamas tertawa sebentar"
+        },
+        {
+          "character": "mamas",
+          "expression": "sad",
+          "at": "lalu cemberut lagi"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ibu, hatiku tidak enak. Tadi aku ambil krayon Ali, terus susunya tumpah gara-gara aku. Aku diam saja. Aku pikir, kalau diam, nanti Ali lupa sendiri. Tapi tadi Ali malah tidak mau melambai kepadaku, Bu.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "sad",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Mas, diam saja tidak membuat hati Ali sembuh. Ada tiga kata ajaib yang tadi Mamas lupa. Kalau mau pinjam, bilang 'tolong'. Kalau berbuat salah, bilang 'maaf'. Kalau dibantu, bilang 'terima kasih'. Lihat Mochi, Mas. Kalau mau masuk kamar, ia mengeong dulu di depan pintu. Mochi saja minta izin, masa Mamas langsung rebut?",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Tolong, Maaf, Terima Kasih",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Lihat Mochi"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Lihat Mochi"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "masa Mamas langsung rebut"
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "speaker": "narrator",
+      "narration": "Adik-adik, menurut kalian, kata ajaib apa yang harus Mamas ucapkan kepada Ali besok? ... Coba pikirkan, ya.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "screenText": "Kata ajaib apa?",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Kata terima kasih juga sangat penting, Mas. Rasulullah ﷺ bersabda:",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "hugging"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Lā yasykurullāha man lā yasykurun-nās.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "لَا يَشْكُرُ اللهَ مَنْ لَا يَشْكُرُ النَّاسَ",
+        "latin": "Lā yasykurullāha man lā yasykurun-nās.",
+        "meaning": "Tidak bersyukur kepada Allah orang yang tidak berterima kasih kepada manusia. (HR. Abu Dawud no. 4811, at-Tirmidzi no. 1954)"
+      },
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya, tidak bersyukur kepada Allah orang yang tidak berterima kasih kepada manusia. Jadi, saat Mamas bilang terima kasih kepada teman, Mamas juga sedang bersyukur kepada Allah. Di rumah juga begitu. Kalau Ibu mengambilkan minum atau Ayah membetulkan mainan, jangan lupa bilang terima kasih, ya.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Terima kasih = syukur",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "lying-on-right-side",
+          "at": "Di rumah juga begitu"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ali, maaf ya. Kemarin aku merebut krayonmu dan menumpahkan susumu. Aku tidak akan mengulanginya lagi. Ini aku bawakan susu kotak dari rumah, untuk mengganti susumu.",
+      "background": "school-canteen",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "calm",
+      "screenText": "Maaf ya, Ali",
+      "props": [
+        "book"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "milk-glass",
+          "at": "Ini aku bawakan"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "friend",
+          "expression": "surprised",
+          "at": "Ini aku bawakan"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "friend",
+      "narration": "Iya, Mamas, aku maafkan. Kemarin aku sedih. Tapi sekarang hatiku senang lagi. Ayo menggambar lagi! Kamu mau pakai krayon merah?",
+      "background": "school-canteen",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "happy",
+      "props": [
+        "book"
+      ],
+      "actions": [
+        {
+          "character": "friend",
+          "action": "holding",
+          "heldItem": "milk-glass"
+        }
+      ],
+      "moods": [
+        {
+          "character": "friend",
+          "expression": "sad",
+          "at": "Kemarin aku sedih"
+        },
+        {
+          "character": "friend",
+          "expression": "happy",
+          "at": "Tapi sekarang"
+        },
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Kamu mau pakai"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Tolong pinjami aku krayon merahnya, ya. Terima kasih, Ali! Kata Ibu, kita juga boleh mendoakan teman yang berbuat baik.",
+      "background": "school-canteen",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "happy",
+      "screenText": "Tolong & terima kasih",
+      "props": [
+        "book",
+        "milk-glass"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "shaking-hands",
+          "at": "Terima kasih, Ali"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Jazākallāhu khairan.",
+      "background": "school-canteen",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "جَزَاكَ اللهُ خَيْرًا",
+        "latin": "Jazākallāhu khairan.",
+        "meaning": "Semoga Allah membalasmu dengan kebaikan. (HR. at-Tirmidzi no. 2035)"
+      },
+      "props": [
+        "book"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        }
+      ],
+      "moods": [
+        {
+          "character": "friend",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Artinya, semoga Allah membalasmu dengan kebaikan. Tiga kata kecil membuat teman senang dan hati jadi tenang. Yuk, besok di sekolah pakai tiga kata ajaib: tolong, maaf, dan terima kasih! Wassalamu'alaikum, adik-adik. Di ujung kasur, Mochi tidur sambil memeluk krayon merah yang terjatuh.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Tolong, Maaf, Terima Kasih",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "sleeping-in-bed"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Tiga Kata Ajaib: Tolong, Maaf, Terima Kasih | Kisah Mamas dan Ali",
+    "description": "Cerita anak islami tentang tiga kata ajaib: tolong, maaf, dan terima kasih. Mamas belajar memperbaiki kesalahan kepada sahabatnya, Ali.\n\nDi kantin sekolah, Mamas mengambil krayon Ali tanpa bilang \"tolong\". Lalu susu Ali tumpah gara-gara Mamas, tapi Mamas diam saja. Ali jadi sedih dan tidak mau bermain. Malamnya Mamas gelisah. Ibu dengan lembut mengajarkan tiga kata ajaib, ditemani tingkah lucu Mochi si kucing. Esok harinya, Mamas berani meminta maaf kepada Ali dan membawakan susu pengganti.\n\nPelajaran hari ini:\n• Bilang \"tolong\" saat ingin meminjam.\n• Bilang \"maaf\" saat berbuat salah, jangan diam saja.\n• Bilang \"terima kasih\" dan doakan orang yang berbuat baik.\n\nDalil:\n\"Lā yasykurullāha man lā yasykurun-nās\" (Tidak bersyukur kepada Allah orang yang tidak berterima kasih kepada manusia). HR. Abu Dawud no. 4811 dan at-Tirmidzi no. 1954, dari Abu Hurairah.\nDoa \"Jazākallāhu khairan\" (Semoga Allah membalasmu dengan kebaikan). HR. at-Tirmidzi no. 2035, dari Usamah bin Zaid.\n\nAyah dan Bunda, yuk temani si kecil menonton. Ajak ia berlatih tiga kata ajaib di rumah. Tonton juga kisah sebelum tidur Mamas lainnya untuk belajar adab sehari-hari.\n\n#CeritaIslamiAnak #AdabAnakMuslim #KisahSebelumTidur",
+    "tags": [
+      "cerita islami anak",
+      "kisah sebelum tidur",
+      "tiga kata ajaib",
+      "tolong maaf terima kasih",
+      "belajar minta maaf untuk anak",
+      "adab anak muslim",
+      "cerita anak berani minta maaf",
+      "jazakallahu khairan artinya",
+      "hadits berterima kasih kepada manusia",
+      "akhlak anak islami",
+      "cerita anak sekolah islami",
+      "dongeng islami sebelum tidur",
+      "kartun islami anak",
+      "pendidikan karakter anak muslim"
+    ],
+    "thumbnailText": "Tiga Kata Ajaib"
+  },
+  "audioPerScene": [
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-1-ai-mxes2ijf.wav",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-2-ai-mxes3e75.wav",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-3-ai-mxes3y0s.wav",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-4-ai-mxes56c6.wav",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "aiVoiceModels": {
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-1-ai-mxes2ijf.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-2-ai-mxes3e75.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-3-ai-mxes3y0s.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-4-ai-mxes56c6.wav": "gemini-2.5-flash-preview-tts"
+  },
+  "recordingMode": "per-scene"
 }

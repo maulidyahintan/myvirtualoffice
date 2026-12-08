@@ -1,7 +1,7 @@
 {
   "id": "kue-untuk-tetangga-mamas-ingin-mencicipi-d12a",
   "created": "2026-11-30T08:28:35.354Z",
-  "modified": "2026-12-08T08:25:21.701Z",
+  "modified": "2026-12-08T13:52:24.933Z",
   "status": "needs_video_approval",
   "idea": {
     "title": "Kue untuk Tetangga, Mamas Ingin Mencicipi! Belajar Menjaga Amanah dari Ibu",
@@ -266,6 +266,21 @@
     },
     {
       "time": "2026-12-08T08:25:21.701Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-08T13:35:56.996Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-08T13:35:57.965Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-08T13:52:24.933Z",
       "by": "video-creator",
       "message": "Video siap ditonton & disetujui"
     }
@@ -1572,6 +1587,6 @@
         }
       }
     ],
-    "time": "2026-12-08T08:25:21.701Z"
+    "time": "2026-12-08T13:52:24.930Z"
   }
 }
