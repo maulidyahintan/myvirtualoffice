@@ -68,6 +68,11 @@ import { knockLook, knockingArms } from './knockingDoor';
 import { KnockedDoor } from './KnockedDoor';
 import { TV_GAZE, pillowHugArms, pillowSquash, tvBodyTransform, tvHeadDuckPx } from './watchingTv';
 import { HuggedPillow, SofaLegs, SofaSeat, Television } from './TvSofa';
+import { catchArms, catchLook } from './catchingCake';
+import { CakeBox, CaughtCake, ReliefPuff } from './CakeCatch';
+
+/** Without a known start the cake has already been caught and the sigh of relief is over. */
+const CAKE_CAUGHT = Number.POSITIVE_INFINITY;
 
 /** Without a known start the hands are already clasped after the shake. */
 const HANDS_CLASPED = Number.POSITIVE_INFINITY;
@@ -363,6 +368,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return yawnArms(r.actionFrames ?? f, f);
     case 'watching-tv-hugging-pillow':
       return pillowHugArms(r.actionFrames ?? f, f);
+    case 'catching-falling-cake':
+      return catchArms(r.actionFrames ?? CAKE_CAUGHT);
     case 'hugging-knees':
     case 'hiding-under-blanket': {
       // both forearms wrapped around the knees in front of the chest
@@ -558,9 +565,17 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     miring += yawn.tiltDeg;
     turun += yawn.dropPx;
   }
+  // catching the cake: the eyes follow it, then the shoulders and head sink with a sigh of relief
+  const catchFrames = r.action === 'catching-falling-cake' ? (r.actionFrames ?? CAKE_CAUGHT) : null;
+  const relief = catchFrames === null ? null : catchLook(catchFrames);
+  if (relief) {
+    turun += relief.headDropPx + relief.shoulderDropPx;
+    gazeX = relief.gazeX;
+    gazeDown = relief.gazeY;
+  }
   const stampPx = sulk ? stampLiftPx(sulkFrames) : 0;
   const puff = sulk ? stampPuff(sulkFrames) : null;
-  const shoulderDrop = (sulk?.shoulderDropPx ?? 0) - (dipperFrames === null ? 0 : shoulderRaisePx(dipperFrames)) - (yawnFrames === null ? 0 : yawnShoulderLiftPx(yawnFrames));
+  const shoulderDrop = (sulk?.shoulderDropPx ?? 0) - (dipperFrames === null ? 0 : shoulderRaisePx(dipperFrames)) - (yawnFrames === null ? 0 : yawnShoulderLiftPx(yawnFrames)) + (relief?.shoulderDropPx ?? 0);
   const frontShoulderLift =(scratching ? SCRATCH_SHOULDER_LIFT_PX : 0) - (wudhu?.shoulderDropPx ?? 0) + (sky?.shoulderLiftPx ?? 0) + (wave?.shoulderLiftPx ?? 0);
   // washing the face and mouth, the back hand comes in front of the head
   // shaking out a blanket or a pillow, both hands hold its edge in front of the body
@@ -580,6 +595,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   }
   // yawning wide: the eyes squeeze shut, then stay half closed and drowsy
   if (yawn) eyesShut = Math.max(eyesShut, yawn.eyelid);
+  if (relief) eyesShut = Math.max(eyesShut, relief.eyelid);
   let faceExpression = licked ? 'happy' : expression;
   if (fallingAsleep) faceExpression = FALLING_ASLEEP_FACE;
   const alisNaik = bicara ? Math.max(0, noiseS(f / 10, r.seed + 7)) : 0;
@@ -687,6 +703,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {swingFrames === null ? null : <SwingLegs k={k} id={id} shinDeg={shinAngle(swingFrames)} />}
       {craving ? <CravingTreat item={r.heldItem ?? 'chocolate-cake'} f={f} /> : null}
       {blocksCollapsing ? <BlockTower elapsed={r.actionFrames ?? 0} /> : null}
+      {catchFrames === null ? null : <CakeBox elapsed={catchFrames} />}
 
       {/* lengan (saat menggendong Mochi digambar sesudah Mochi) */}
       {backArmBehindBody || backArmInFront ? null : tangan(false)}
@@ -754,6 +771,8 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {tvFrames === null ? null : <HuggedPillow squash={pillowSquash(tvFrames)} />}
       {backArmInFront ? tangan(false) : null}
       {tangan(true)}
+      {catchFrames === null ? null : <CaughtCake elapsed={catchFrames} />}
+      {catchFrames === null ? null : <ReliefPuff elapsed={catchFrames} />}
       {pointingBee ? <BeePointingFinger pose={pose.kanan} skin={k.kulit} outline={k.garis} /> : null}
 
       {/* mushaf terbuka di depan dada, dipegang kedua tangan */}
