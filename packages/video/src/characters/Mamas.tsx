@@ -70,6 +70,8 @@ import { knockLook, knockingArms } from './knockingDoor';
 import { KnockedDoor } from './KnockedDoor';
 import { TV_GAZE, pillowHugArms, pillowSquash, tvBodyTransform, tvHeadDuckPx } from './watchingTv';
 import { HuggedPillow, SofaLegs, SofaSeat, Television } from './TvSofa';
+import { peekArms, peekLook } from './sneakyPeek';
+import { CakeBox as PeekedCakeBox } from './CakeBox';
 import { catchArms, catchLook } from './catchingCake';
 import { CakeBox, CaughtCake, ReliefPuff } from './CakeCatch';
 
@@ -372,6 +374,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return yawnArms(r.actionFrames ?? f, f);
     case 'watching-tv-hugging-pillow':
       return pillowHugArms(r.actionFrames ?? f, f);
+    case 'peeking-into-box-sneakily':
+      return peekArms(r.actionFrames ?? f);
     case 'catching-falling-cake':
       return catchArms(r.actionFrames ?? CAKE_CAUGHT);
     case 'hugging-knees':
@@ -557,6 +561,15 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   // waving goodbye: the head sways gently with the waving hand
   const wave = r.action === 'waving-goodbye' ? waveLook(r.actionFrames ?? f) : null;
   if (wave) miring += wave.headTiltDeg;
+  // peeking into the cake box: glancing right and left, then ducking to peek in as the lid opens
+  const peekFrames = r.action === 'peeking-into-box-sneakily' ? (r.actionFrames ?? f) : null;
+  const peek = peekFrames === null ? null : peekLook(peekFrames);
+  if (peek) {
+    miring += peek.headTiltDeg;
+    turun += peek.headDuckPx;
+    gazeX = peek.gazeX;
+    gazeDown = peek.gazeY;
+  }
   // sulking: the shoulders droop, the head bows and turns a little away, one foot stamps twice
   const sulk = r.action === 'stomping-arms-crossed' ? SULK_LOOK : null;
   const sulkFrames = r.actionFrames ?? f;
@@ -593,7 +606,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   const shakingPillow = r.action === 'shaking-pillow';
   // on the swing the child sits on the seat holding the ropes, the legs swinging with it
   const swingFrames = r.action === 'swinging' ? (r.actionFrames ?? f) : null;
-  const backArmInFront = Boolean(r.carriedCat || wudhu || shakingBlanket || shakingPillow || cross);
+  const backArmInFront = Boolean(r.carriedCat || wudhu || shakingBlanket || shakingPillow || cross || peek);
   const backArmBehindBody = expression === 'thinking' && !backArmInFront;
   const asleepFrames = r.actionFrames ?? ASLEEP;
   let eyesShut = licked || sleeping ? 1 : r.tutup;
@@ -780,6 +793,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {shakingPillow ? <ShakenPillow elapsed={r.actionFrames ?? f} /> : null}
       {dipperFrames === null ? null : <WaterDipper elapsed={dipperFrames} f={f} />}
       {tvFrames === null ? null : <HuggedPillow squash={pillowSquash(tvFrames)} />}
+      {peekFrames === null ? null : <PeekedCakeBox elapsed={peekFrames} />}
       {backArmInFront ? tangan(false) : null}
       {tangan(true)}
       {catchFrames === null ? null : <CaughtCake elapsed={catchFrames} />}
