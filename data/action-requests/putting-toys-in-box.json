@@ -10,7 +10,8 @@
       "scene": 16
     }
   ],
-  "status": "requested",
+  "status": "failed",
   "created": "2026-12-02T12:21:52.299Z",
-  "updated": "2026-12-02T12:21:52.299Z"
+  "updated": "2026-12-07T13:42:09.555Z",
+  "note": "Hasil pembuat aksi tidak sesuai format: [\n  {\n    \"expected\": \"object\",\n    \"code\": \"invalid_type\",\n    \"path\": [],\n    \"message\": \"Invalid input: expected object, received undefined\"\n  }\n]"
 }

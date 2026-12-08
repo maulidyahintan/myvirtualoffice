@@ -10,10 +10,9 @@
       "scene": 4
     }
   ],
-  "status": "ready",
+  "status": "approved",
   "created": "2026-12-07T06:28:04.666Z",
-  "updated": "2026-12-07T10:21:52.431Z",
-  "note": "Aksi baru `pawing-at-tv-screen` untuk Mochi sudah jadi dan lolos typecheck serta semua test, tapi belum saya lihat dalam bentuk klip. Mochi melompat dari kanan ke depan televisi kuno di atas lemari kayu, lalu berdiri dengan kaki belakang sambil condong ke layar. Ia menepuk-nepuk bola biru yang bergoyang pelan di layar sebanyak tiga kali, lalu duduk lagi dan perlahan memiringkan kepala dengan bingung sambil muncul tanda tanya kecil di atas kepalanya.",
-  "branch": "action/pawing-at-tv-screen",
+  "updated": "2026-12-08T08:01:59.524Z",
+  "note": "Sudah digabung ke proyek dan siap dipakai Sutradara.",
   "sample": "aksi-pawing-at-tv-screen.mp4"
 }

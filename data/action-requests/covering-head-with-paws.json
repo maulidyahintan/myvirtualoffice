@@ -10,10 +10,9 @@
       "scene": 16
     }
   ],
-  "status": "ready",
+  "status": "approved",
   "created": "2026-12-07T06:30:43.655Z",
-  "updated": "2026-12-07T10:22:06.947Z",
-  "note": "Aksi baru `covering-head-with-paws` sudah jadi untuk Mochi. Mochi meringkuk di ujung kasur dengan ekor melingkar, lalu pelan-pelan mengangkat kedua kaki depan ke atas kepala. Kepalanya ikut menunduk dan telinganya terlipat, seperti latihan berlindung saat gempa. Kira-kira setiap 3,5 detik ia mengangkat kaki kanannya sedikit, kepalanya terangkat, lalu satu matanya terbuka untuk mengintip sebelum bersembunyi lagi. Semua gerak dibuat pelan dan tanpa sentakan. Semua typecheck dan test lolos.",
-  "branch": "action/covering-head-with-paws",
+  "updated": "2026-12-07T13:34:19.383Z",
+  "note": "Sudah digabung ke proyek dan siap dipakai Sutradara.",
   "sample": "aksi-covering-head-with-paws.mp4"
 }

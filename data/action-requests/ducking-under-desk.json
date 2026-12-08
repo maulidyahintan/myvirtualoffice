@@ -12,9 +12,9 @@
   ],
   "status": "ready",
   "created": "2026-12-07T06:30:43.655Z",
-  "updated": "2026-12-07T13:32:08.775Z",
-  "note": "Belum bisa digabung: error: Your local changes to the following files would be overwritten by merge:\n\tpackages/agents/prompts/sutradara.md\n\tpackages/shared/src/constants.ts\n\tpackages/video/src/SceneView.tsx\nPlease commit your changes or stash them before you merge.\nAborting\nMerge with strategy ort failed.",
+  "updated": "2026-12-08T08:00:39.854Z",
+  "note": "Belum bisa digabung: Auto-merging packages/agents/prompts/sutradara.md\nAuto-merging packages/shared/src/channel.test.ts\nCONFLICT (content): Merge conflict in packages/shared/src/channel.test.ts\nAuto-merging packages/shared/src/channel.ts\nAuto-merging packages/shared/src/constants.ts\nCONFLICT (content): Merge conflict in packages/shared/src/constants.ts\nAuto-merging packages/video/src/SceneView.tsx\nCONFLICT (content): Merge conflict in packages/video/src/SceneView.tsx\nAuto-merging packages/video/src/characters/Mamas.tsx\nCONFLICT (content): Merge conflict in packages/video/src/characters/Mamas.tsx\nAutomatic merge failed; fix conflicts and then commit the result.",
   "branch": "action/ducking-under-desk",
   "sample": "aksi-ducking-under-desk.mp4",
-  "problem": "Belum bisa digabung: error: Your local changes to the following files would be overwritten by merge:\n\tpackages/agents/prompts/sutradara.md\n\tpackages/shared/src/constants.ts\n\tpackages/video/src/SceneView.tsx\nPlease commit your changes or stash them before you merge.\nAborting\nMerge with strategy ort failed."
+  "problem": "Belum bisa digabung: Auto-merging packages/agents/prompts/sutradara.md\nAuto-merging packages/shared/src/channel.test.ts\nCONFLICT (content): Merge conflict in packages/shared/src/channel.test.ts\nAuto-merging packages/shared/src/channel.ts\nAuto-merging packages/shared/src/constants.ts\nCONFLICT (content): Merge conflict in packages/shared/src/constants.ts\nAuto-merging packages/video/src/SceneView.tsx\nCONFLICT (content): Merge conflict in packages/video/src/SceneView.tsx\nAuto-merging packages/video/src/characters/Mamas.tsx\nCONFLICT (content): Merge conflict in packages/video/src/characters/Mamas.tsx\nAutomatic merge failed; fix conflicts and then commit the result."
 }
