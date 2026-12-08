@@ -178,12 +178,22 @@ export const SCENE_PROPS = [
  * and then to the right, stops, trembles softly with drops dripping off its fur, then gives a small sad meow).
  * Mamas only: waving-goodbye (faces Ali, raises one hand high and waves it slowly left and right a few times,
  * cheerfully bobbing a little on tiptoe, saying goodbye before going home).
+ * Mamas only: writing-schedule (sits cross-legged on the carpet beside Mother, drawing his daily schedule on a big
+ * sheet of paper with crayons: a television, a ball, a broom and the Qur'an, each with a little scribbled word; after
+ * each picture he turns to Mother and nods softly; the carpet, paper and crayon are drawn with him).
+ * Mochi only: dashing-under-desk (jumps with fright, then dashes quickly but smoothly under a wooden study desk and
+ * lies curled up beneath it, now and then leaning out to peek; the desk is drawn with it).
  * Mamas only: watching-tv-hugging-pillow (sits on a sofa hugging a pillow at his chest, absorbed in a switched-on TV
  * at his right, leaning in towards it and now and then wiggling a little with joy; the sofa and TV are drawn with him).
  * Mochi only: covering-head-with-paws (curled up at the foot of the bed with its tail wrapped round, slowly covers its
  * head with both front paws like an earthquake drill, now and then lifting one paw to peek out cutely; bedrooms).
  * Mamas only: peeking-into-box-sneakily (stands at a cake box on a little stool, glances carefully right and left as
  * if afraid of being caught, then slowly lifts its lid step by step and peeks in; the box and stool are drawn with him).
+ * Mamas only: knocking-door (stands before a closed bedroom door at his right, raises his right hand and softly knocks
+ * three times with the knuckles while bowing a little, then lowers the hand to his side and waits; the door is drawn
+ * with him).
+ * Mamas only: catching-falling-cake (a slice of cake pops out of an open cake box on a stool at his right, he quickly
+ * holds out both hands and catches it before it falls, then lets out a long sigh of relief; box and cake drawn with him).
  */
 export const ACTIONS = [
   'holding',
@@ -248,9 +258,13 @@ export const ACTIONS = [
   'yawning-wide',
   'wandering-lost',
   'waving-goodbye',
+  'dashing-under-desk',
   'watching-tv-hugging-pillow',
   'covering-head-with-paws',
   'peeking-into-box-sneakily',
+  'knocking-door',
+  'catching-falling-cake',
+  'writing-schedule',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;

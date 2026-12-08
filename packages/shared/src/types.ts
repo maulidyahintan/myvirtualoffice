@@ -335,6 +335,8 @@ export interface EpisodeVideoProps {
   memorization?: MemorizationVideo;
   /** Memorization Shorts: big text over the first seconds, since a Short opens without an intro card. */
   hook?: string;
+  /** A sample clip of a new action: no opening or closing, the clip starts and ends on the action. */
+  isActionPreview?: boolean;
   /** Intro & outro music from channel settings. */
   music?: VideoMusic;
   /** Character colors from channel settings. */
