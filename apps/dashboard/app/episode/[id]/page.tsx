@@ -1634,6 +1634,11 @@ export default async function HalamanEpisode({
 
           <div className="panel">
             <h2>Ide</h2>
+            {ep.idea.hook ? (
+              <p>
+                <b>Hook 3 detik pertama:</b> {ep.idea.hook}
+              </p>
+            ) : null}
             <p>
               <b>Pesan moral:</b> {ep.idea.moralMessage}
             </p>

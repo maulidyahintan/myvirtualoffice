@@ -1,0 +1,442 @@
+{
+  "id": "sabar-menunggu-giliran-main-ayunan-doa-a-78d2",
+  "created": "2026-11-27T09:12:03.761Z",
+  "modified": "2026-11-27T09:14:27.344Z",
+  "status": "scheduled",
+  "idea": {
+    "title": "Sabar Menunggu Giliran Main Ayunan | Doa Anak Muslim",
+    "series": "kisah-sebelum-tidur",
+    "age": "4-6",
+    "moralMessage": "Bergantian itu adil dan membuat teman senang. Allah bersama orang-orang yang sabar (QS Al-Baqarah: 153).",
+    "format": "short",
+    "reason": "Cerita akhlak panjang tentang antri dan pertemanan sangat diminati: Kabi 'Antri Itu Keren' 7.476 views/hari, 'Menjaga Persahabatan' 23.385 views/hari. Konfliknya alami antara Mamas dan Ali di playground, sesuai karakter Ali yang kadang beda pendapat lalu belajar mengalah. Durasi 6–7 menit untuk menambah jam tonton video panjang. Ada konsekuensi jelas saat merebut (ayunan berhenti, Ali sedih), lalu diselesaikan dengan baik.",
+    "references": [
+      "https://www.youtube.com/watch?v=HD4vJNpT_iw (Kabi – Antri Itu Keren, 7.476 views/hari)",
+      "https://www.youtube.com/watch?v=JMXsGakpKDk (Kabi – Menjaga Persahabatan, 23.385 views/hari)",
+      "QS Al-Baqarah: 153"
+    ]
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-11-27T09:12:03.761Z",
+      "by": "sutradara",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-11-27T09:12:03.772Z",
+      "by": "sutradara",
+      "message": "Shorts pilihan dari episode rebutan-ayunan-dengan-ali-mamas-belajar--4bca: adegan 12, 13, 14, 15. Dipilih pemilik channel. Potongan ini mengajak anak berpikir lewat pertanyaan, lalu memberi jawaban yang jelas. Jawabannya didukung ayat sabar yang dibaca Mamas, lalu ditutup contoh antri sehari-hari yang mudah ditiru."
+    },
+    {
+      "time": "2026-11-27T09:12:03.773Z",
+      "by": "sutradara",
+      "message": "Menunggu giliran render"
+    },
+    {
+      "time": "2026-11-27T09:12:03.775Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-27T09:13:13.530Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-27T09:13:46.043Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-11-29 18:30"
+    },
+    {
+      "time": "2026-11-27T09:13:47.062Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-11-27T09:13:56.360Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-11-27T09:13:56.361Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-11-29T11:30:00.000Z"
+    },
+    {
+      "time": "2026-11-27T09:13:56.362Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-11-27T09:14:00.521Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-11-27T09:14:23.323Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-29T11:30:00.000Z: https://www.facebook.com/1383005048238430/videos/1487091186858712"
+    },
+    {
+      "time": "2026-11-27T09:14:27.344Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-29T11:30:00.000Z: https://www.facebook.com/1383005048238430/videos/2123221664996404"
+    }
+  ],
+  "source": {
+    "id": "rebutan-ayunan-dengan-ali-mamas-belajar--4bca",
+    "scenes": [
+      11,
+      12,
+      13,
+      14
+    ]
+  },
+  "script": {
+    "title": "Sabar Menunggu Giliran Main Ayunan | Doa Anak Muslim",
+    "summary": "Di taman bermain hanya ada satu ayunan. Mamas dan Ali berebut sampai ayunannya miring dan berhenti. Ali jadi sedih, dan malah Mochi yang duduk di ayunan. Ibu mengajak mereka bergantian sambil berhitung sampai dua puluh. Usaha pertama Mamas gagal karena ia tidak sabar dan menarik tali ayunan, sampai Ali hampir jatuh. Mamas minta maaf. Lalu Ibu mengajarinya cara menunggu, yaitu membantu mendorong Ali sambil berhitung bersama. Di tengah hitungan, Mochi terguling lucu di rumput. Ali juga minta maaf, dan mereka bergantian dengan gembira. Ibu menjelaskan bahwa Allah bersama orang-orang yang sabar (QS Al-Baqarah: 153), lalu memberi contoh sabar menunggu giliran di masjid, di kantin, dan saat bermain.",
+    "scenes": [
+      {
+        "type": "question",
+        "speaker": "narrator",
+        "narration": "Adik-adik, kalau adik mau main ayunan, tapi teman sedang memakainya, apa yang sebaiknya adik lakukan? Yuk, pikirkan sebentar...",
+        "visualDirection": "Playground tenang, ayunan bergoyang pelan, Mochi duduk menatap ke arah penonton."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Pintar! Kita menunggu giliran dengan sabar. Bergantian itu adil, dan teman jadi senang. Ada ayat Al-Qur'an tentang orang yang sabar. Coba Mamas baca, ya.",
+        "visualDirection": "Ibu duduk di bangku taman bersama Mamas dan Ali, semuanya tersenyum, langit sore mulai jingga."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Innallāha ma'aṣ-ṣābirīn.",
+        "visualDirection": "Mamas membaca dengan suara pelan dan jelas, latar langit sore yang tenang di taman bermain."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, sesungguhnya Allah bersama orang-orang yang sabar. Ayat ini ada di surat Al-Baqarah ayat seratus lima puluh tiga. Jadi kalau Mamas sabar menunggu giliran, Allah bersama Mamas. Sabar menunggu giliran bisa di mana saja, Mas. Saat antri wudhu di masjid. Saat antri jajan di kantin sekolah. Juga saat bergantian main bola dengan Ali.",
+        "visualDirection": "Ibu mengusap kepala Mamas dengan lembut, Ali dan Mochi duduk di sebelahnya."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "يَا أَيُّهَا الَّذِينَ آمَنُوا اسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ ۚ إِنَّ اللَّهَ مَعَ الصَّابِرِينَ",
+        "latin": "Yā ayyuhalladzīna āmanusta'īnū biṣ-ṣabri waṣ-ṣalāh, innallāha ma'aṣ-ṣābirīn.",
+        "translation": "Wahai orang-orang yang beriman, mohonlah pertolongan (kepada Allah) dengan sabar dan shalat. Sesungguhnya Allah bersama orang-orang yang sabar. (Yang dibaca dalam naskah adalah potongan akhir ayat: \"Innallāha ma'aṣ-ṣābirīn\".)",
+        "source": "QS Al-Baqarah [2]: 153"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Aturan syariat aman. Tidak ada visualisasi Nabi, sahabat, malaikat, atau Allah. Dalil QS Al-Baqarah: 153 sudah benar sumbernya, potongan ayatnya, dan terjemahnya. Tidak ada klaim keutamaan amalan yang dikarang.",
+      "Bacaan Arab sudah terpisah dengan benar. Scene 14 hanya berisi lafaz latin dan dibacakan oleh `mamas`. Pengantarnya ada di scene 13 dan artinya di scene 15, jadi tidak tercampur.",
+      "Kualitas konten anak bagus. Konfliknya jelas: berebut sampai tidak ada yang bisa main. Kesalahan kedua ada akibatnya, yaitu Ali hampir jatuh, lalu diselesaikan dengan minta maaf dari kedua anak. Solusinya konkret: membantu mendorong sambil berhitung. Mochi jadi humor ringan yang pas, dan ada momen interaktif di scene 12.",
+      "Panjang naskah 402 kata, masih dalam batas. Temponya mengalir dan tidak bertele-tele.",
+      "Saran kecil (opsional) untuk scene 8 dan 10: narator membacakan kalimat langsung Mamas dan Ali (\"Sudah, sudah! Sekarang giliranku!\", \"Aduh, Mamas! Aku kaget!\", \"Maaf ya, Ali\"). Kalau pakai suara AI, ini bisa terdengar janggal karena suara narator yang mengucapkan dialog anak. Pertimbangkan memecahnya menjadi scene pendek dengan `speaker: mamas` atau `speaker: friend`.",
+      "Saran kecil (opsional) untuk scene 7 dan 15: ada kalimat Ibu yang lebih dari 12 kata, misalnya \"Ayat ini ada di surat Al-Baqarah ayat seratus lima puluh tiga.\" Kalimat itu bisa dipecah: \"Ayat ini ada di surat Al-Baqarah. Ayat ke-153.\"",
+      "Saran kecil (opsional) untuk scene 15: kalimat \"Allah bersama Mamas\" bisa dilengkapi supaya maknanya jelas untuk anak, misalnya \"Allah menolong dan sayang pada Mamas.\" Ini sesuai tafsir umum bahwa 'bersama' di ayat ini berarti pertolongan dan dukungan Allah."
+    ],
+    "humanCheck": [
+      "Dalil 1, sumber: QS Al-Baqarah [2]: 153. Cek nomor ayatnya di mushaf.",
+      "Dalil 1, teks Arab: يَا أَيُّهَا الَّذِينَ آمَنُوا اسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ ۚ إِنَّ اللَّهَ مَعَ الصَّابِرِينَ. Cocokkan harakatnya dengan mushaf.",
+      "Dalil 1, latin yang dibaca Mamas di scene 14: \"Innallāha ma'aṣ-ṣābirīn\". Pastikan pelafalan suara (TTS atau rekaman) benar dan tidak salah makhraj.",
+      "Dalil 1, terjemah: \"Sesungguhnya Allah bersama orang-orang yang sabar.\" Cocokkan dengan terjemah Kemenag.",
+      "Penjelasan di scene 15, \"kalau Mamas sabar menunggu giliran, Allah bersama Mamas\". Pastikan Anda nyaman dengan penerapan ayat ini ke kesabaran sehari-hari anak. Menurut saya ini wajar, tapi tetap putuskan sendiri.",
+      "Judul \"Rebutan Ayunan dengan Ali! Mamas Belajar Antri dan Sabar\". Pastikan thumbnail sesuai isi video dan tidak berlebihan."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "question",
+      "speaker": "narrator",
+      "narration": "Adik-adik, kalau adik mau main ayunan, tapi teman sedang memakainya, apa yang sebaiknya adik lakukan? Yuk, pikirkan sebentar...",
+      "background": "playground",
+      "characters": [
+        "mochi"
+      ],
+      "expression": "thinking",
+      "screenText": "Apa yang adik lakukan?"
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Pintar! Kita menunggu giliran dengan sabar. Bergantian itu adil, dan teman jadi senang. Ada ayat Al-Qur'an tentang orang yang sabar. Coba Mamas baca, ya.",
+      "background": "playground",
+      "characters": [
+        "mother",
+        "mamas",
+        "friend"
+      ],
+      "expression": "happy",
+      "screenText": "Sabar menunggu giliran"
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Innallāha ma'aṣ-ṣābirīn.",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "mother",
+        "friend"
+      ],
+      "expression": "calm",
+      "screenText": "QS Al-Baqarah: 153",
+      "prayer": {
+        "arabic": "إِنَّ اللَّهَ مَعَ الصَّابِرِينَ",
+        "latin": "Innallāha ma'aṣ-ṣābirīn.",
+        "meaning": "Sesungguhnya Allah bersama orang-orang yang sabar. (QS Al-Baqarah [2]: 153)"
+      },
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya, sesungguhnya Allah bersama orang-orang yang sabar. Ayat ini ada di surat Al-Baqarah ayat seratus lima puluh tiga. Jadi kalau Mamas sabar menunggu giliran, Allah bersama Mamas. Sabar menunggu giliran bisa di mana saja, Mas. Saat antri wudhu di masjid. Saat antri jajan di kantin sekolah. Juga saat bergantian main bola dengan Ali.",
+      "background": "playground",
+      "characters": [
+        "mother",
+        "mamas",
+        "friend"
+      ],
+      "expression": "calm",
+      "screenText": "Allah bersama orang sabar",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Jadi kalau Mamas"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "ablution",
+          "at": "Saat antri wudhu di masjid",
+          "until": "Saat antri jajan"
+        },
+        {
+          "background": "school-canteen",
+          "at": "Saat antri jajan di kantin sekolah",
+          "until": "Juga saat bergantian"
+        },
+        {
+          "background": "yard",
+          "at": "Juga saat bergantian main bola",
+          "until": "dengan Ali"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Jadi kalau Mamas"
+        },
+        {
+          "character": "friend",
+          "expression": "happy"
+        }
+      ],
+      "subtitleShifts": [
+        0,
+        0,
+        2,
+        4.5,
+        4.8,
+        5.8,
+        4,
+        3,
+        0
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Sabar Menunggu Giliran Main Ayunan | Doa Anak Muslim",
+    "description": "Mamas belajar sabar menunggu giliran dan bergantian main ayunan, karena Allah bersama orang-orang yang sabar (QS Al-Baqarah: 153). Cerita islami anak tentang antri dan adab berteman.\n#Shorts #CeritaIslamiAnak #BelajarSabar",
+    "tags": [
+      "sabar menunggu giliran",
+      "cerita islami anak",
+      "belajar antri",
+      "bergantian main",
+      "Al-Baqarah 153",
+      "innallaha ma'ash shabirin",
+      "akhlak anak muslim",
+      "kartun islami anak",
+      "Mamas dan Ali"
+    ],
+    "thumbnailText": "Sabar Tunggu Giliran"
+  },
+  "recordingMode": "per-scene",
+  "audioPerScene": [
+    "audio/sabar-menunggu-giliran-main-ayunan-doa-a-78d2-adegan-1.wav",
+    "audio/sabar-menunggu-giliran-main-ayunan-doa-a-78d2-adegan-2.wav",
+    "audio/sabar-menunggu-giliran-main-ayunan-doa-a-78d2-adegan-3.mp3",
+    "audio/sabar-menunggu-giliran-main-ayunan-doa-a-78d2-adegan-4.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "statusNote": "Terjadwal tayang 2026-11-29T11:30:00.000Z",
+  "audioFile": "audio/sabar-menunggu-giliran-main-ayunan-doa-a-78d2-gabung.wav",
+  "render": {
+    "video": "sabar-menunggu-giliran-main-ayunan-doa-a-78d2.mp4",
+    "scenes": [
+      {
+        "start": 1.5,
+        "duration": 16.466666666666665,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.455417,
+              "end": 2.194896
+            },
+            {
+              "start": 4.481125,
+              "end": 5.072042
+            },
+            {
+              "start": 6.918625,
+              "end": 7.695333
+            },
+            {
+              "start": 9.610583,
+              "end": 10.753292
+            },
+            {
+              "start": 11.077312,
+              "end": 11.522812
+            },
+            {
+              "start": 12.489437,
+              "end": 12.846396
+            }
+          ],
+          "seconds": 12.85
+        }
+      },
+      {
+        "start": 17.966666666666665,
+        "duration": 18.433333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.562667,
+              "end": 2.215583
+            },
+            {
+              "start": 5.5245,
+              "end": 6.281396
+            },
+            {
+              "start": 8.473542,
+              "end": 9.060917
+            },
+            {
+              "start": 11.151937,
+              "end": 12.178167
+            },
+            {
+              "start": 15.136833,
+              "end": 15.892333
+            }
+          ],
+          "seconds": 17.85
+        }
+      },
+      {
+        "start": 36.4,
+        "duration": 10.533333333333333,
+        "speechAlignment": {
+          "pauses": [],
+          "seconds": 9.95
+        }
+      },
+      {
+        "start": 46.93333333333333,
+        "duration": 41.3,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.626854,
+              "end": 2.199708
+            },
+            {
+              "start": 7.907875,
+              "end": 9.124833
+            },
+            {
+              "start": 12.35725,
+              "end": 12.861542
+            },
+            {
+              "start": 15.662146,
+              "end": 16.674729
+            },
+            {
+              "start": 17.701229,
+              "end": 18.089396
+            },
+            {
+              "start": 21.126292,
+              "end": 21.732667
+            },
+            {
+              "start": 23.653458,
+              "end": 24.665563
+            },
+            {
+              "start": 28.402833,
+              "end": 28.991437
+            },
+            {
+              "start": 31.610083,
+              "end": 32.167875
+            },
+            {
+              "start": 34.884187,
+              "end": 35.698187
+            },
+            {
+              "start": 39.327062,
+              "end": 39.6835
+            }
+          ],
+          "seconds": 39.68
+        }
+      }
+    ],
+    "time": "2026-11-27T09:13:13.529Z"
+  },
+  "selectedSchedule": "2026-11-29T11:30:00.000Z",
+  "youtube": {
+    "videoId": "9CcUCzWm9ts",
+    "url": "https://www.youtube.com/watch?v=9CcUCzWm9ts",
+    "publishTime": "2026-11-29T11:30:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
+  },
+  "facebook": {
+    "videoId": "2123221664996404",
+    "url": "https://www.facebook.com/1383005048238430/videos/2123221664996404",
+    "kind": "video",
+    "publishTime": "2026-11-29T11:30:00.000Z",
+    "pageId": "1383005048238430"
+  }
+}

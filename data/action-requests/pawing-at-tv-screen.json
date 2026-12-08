@@ -1,0 +1,19 @@
+{
+  "name": "pawing-at-tv-screen",
+  "description": "Mochi melompat ke depan televisi, berdiri dengan kaki belakang dan menepuk-nepuk gambar bola di layar dengan kaki depan, lalu duduk bingung sambil memiringkan kepala karena bolanya tidak bisa ditangkap.",
+  "characters": [
+    "mochi"
+  ],
+  "scenes": [
+    {
+      "episodeId": "libur-sekolah-mamas-mau-nonton-terus-ken-4b88",
+      "scene": 4
+    }
+  ],
+  "status": "ready",
+  "created": "2026-12-07T06:28:04.666Z",
+  "updated": "2026-12-07T10:21:52.431Z",
+  "note": "Aksi baru `pawing-at-tv-screen` untuk Mochi sudah jadi dan lolos typecheck serta semua test, tapi belum saya lihat dalam bentuk klip. Mochi melompat dari kanan ke depan televisi kuno di atas lemari kayu, lalu berdiri dengan kaki belakang sambil condong ke layar. Ia menepuk-nepuk bola biru yang bergoyang pelan di layar sebanyak tiga kali, lalu duduk lagi dan perlahan memiringkan kepala dengan bingung sambil muncul tanda tanya kecil di atas kepalanya.",
+  "branch": "action/pawing-at-tv-screen",
+  "sample": "aksi-pawing-at-tv-screen.mp4"
+}

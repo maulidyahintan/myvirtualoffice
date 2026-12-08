@@ -1,0 +1,16 @@
+{
+  "name": "brushing-teeth",
+  "description": "Mamas berdiri di depan wastafel memegang sikat gigi kecil, menyikat gigi pelan-pelan ke atas, bawah, depan, lalu belakang, dengan busa putih di mulut; sesekali berkumur.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "besok-ke-dokter-gigi-mamas-takut-ibu-aja-02b7",
+      "scene": 12
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-02T12:20:09.281Z",
+  "updated": "2026-12-02T12:20:09.281Z"
+}

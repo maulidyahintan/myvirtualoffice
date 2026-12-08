@@ -1,0 +1,214 @@
+{
+  "id": "bzzz-ada-lebah-di-taman-mamas-takut-ibu--f8bb",
+  "created": "2026-12-01T05:11:29.428Z",
+  "modified": "2026-12-03T11:17:40.574Z",
+  "status": "needs_script_approval",
+  "idea": {
+    "title": "Bzzz! Ada Lebah di Taman, Mamas Takut! Ibu Bilang Lebah pun Diberi Petunjuk oleh Allah",
+    "series": "kisah-sebelum-tidur",
+    "age": "4-6",
+    "moralMessage": "Kalau ada lebah, jangan dipukul. Tenang, menjauh pelan-pelan, dan ingat Allah. Lebah adalah makhluk Allah yang diberi tugas membuat madu (QS. An-Nahl: 68–69), dan Rasulullah ﷺ melarang membunuh lebah (HR. Abu Dawud no. 5267). Ditutup dengan doa dan ajakan menyayangi hewan.",
+    "format": "standard",
+    "reason": "Tema 'takut + menenangkan' terbukti paling kuat di channel kita: Shorts 'Takut Gelap' ditonton 82% dan menambah 30 subscriber. Video sejenis di luar juga ramai (Kabi 'Jangan Takut! Ada Allah' ±16 rb views/hari). Video panjang 5–6 menit ini memakai latar bee-garden dan honeycomb yang belum pernah dipakai untuk cerita takut, dan akan menambah jam tonton YPP. Konfliknya jelas: Mamas mau memukul lebah, lalu belajar menjauh dengan tenang.",
+    "references": [
+      "https://www.youtube.com/watch?v=0SaQ0g8s_Po (Kabi – Jangan Takut! Ada Allah, ±16 rb views/hari)",
+      "https://www.youtube.com/watch?v=f5JRoSu3AP8 (Husain & Syakira – Adab menyayangi hewan, ±190 rb views/hari)",
+      "QS. An-Nahl: 68–69",
+      "HR. Abu Dawud no. 5267 (larangan membunuh semut, lebah, hudhud, shurad)",
+      "Data channel: 'Takut Gelap? Ingat Allah Tidak Pernah Tidur' 11.027 views, 82% ditonton"
+    ]
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-12-01T05:11:29.428Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-03T11:15:42.448Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-03T11:15:43.344Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-03T11:17:14.459Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-03T11:17:15.007Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-03T11:17:40.023Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-03T11:17:40.574Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    }
+  ],
+  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "script": {
+    "title": "Bzzz! Ada Lebah di Taman, Mamas Takut! Ibu Bilang Lebah pun Diberi Petunjuk oleh Allah",
+    "summary": "Di taman bunga, Mamas takut melihat lebah. Ia mengibas-ngibaskan tangan dan mau memukulnya dengan ranting, tapi lebah itu malah terbang berputar-putar di dekatnya. Mochi ikut melompat menangkap lebah, lalu jatuh ke semak dengan kepala penuh kelopak bunga. Ibu mengajak Mamas tenang, menurunkan tangan, dan menjauh pelan-pelan. Lalu Ibu menunjuk sarang lebah dan menjelaskan bahwa Allah memberi petunjuk kepada lebah untuk membuat sarang dan madu (QS. An-Nahl: 68–69). Rasulullah ﷺ juga melarang membunuh lebah (HR. Abu Dawud no. 5267). Cerita ditutup dengan doa perlindungan dan ajakan menyayangi hewan. Panjang naskah ±450 kata, sekitar 6 menit.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Assalamu'alaikum, adik-adik! Sore itu Mamas dan Ibu sedang jalan-jalan di taman bunga, lalu terdengar suara... bzzz, bzzz!",
+        "visualDirection": "bee-garden sore yang hangat; Mamas dan Ibu berjalan di antara bunga, Mochi mengikuti di belakang, seekor lebah kecil terbang dekat bunga kuning."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ibu! Ada lebah di bunga kuning itu! Mamas takut! Mamas pukul pakai ranting saja, ya? Biar lebahnya pergi!",
+        "visualDirection": "bee-garden; Mamas mundur kaget sambil memungut ranting kecil dari tanah, Ibu menoleh ke arahnya."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Sebelum Ibu menjawab, Mamas mengibas-ngibaskan tangannya kuat-kuat. Hus! Hus! Eh, lebah itu malah terbang berputar-putar di dekat kepala Mamas. Bzzz! Bzzz! Mamas makin takut dan hampir menangis.",
+        "visualDirection": "bee-garden; Mamas mengayunkan tangan dan ranting dengan panik, lebah berputar di sekitar pecinya, gerakan tetap lembut dan tidak menegangkan."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mochi ikut melompat, mau menangkap lebah. Hap! Tapi Mochi meleset dan jatuh ke semak bunga. Waktu keluar, kepalanya penuh kelopak kuning, seperti memakai topi bunga!",
+        "visualDirection": "bee-garden; Mochi melompat tinggi, meleset, lalu jatuh ke semak dan muncul dengan kelopak kuning menumpuk di kepalanya, lucu."
+      },
+      {
+        "type": "question",
+        "speaker": "narrator",
+        "narration": "Adik-adik, menurut kalian, apa yang harus Mamas lakukan? Memukul lebahnya, atau ada cara yang lebih baik? Coba pikirkan dulu, ya...",
+        "visualDirection": "bee-garden; gambar berhenti sejenak dengan Mamas memegang ranting dan lebah melayang di dekat bunga, suasana tenang untuk jeda berpikir."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Mas, tangannya diam dulu, ya. Kalau dikibas-kibas, lebah jadi kaget. Lebah mengira kita mau menyerangnya. Ranting juga diletakkan. Yuk, kita tenang, lalu mundur pelan-pelan sambil ingat Allah.",
+        "visualDirection": "bee-garden; Ibu berjongkok di samping Mamas, memegang bahunya dengan lembut, ranting diletakkan di tanah."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas menarik napas panjang. Ia menurunkan tangan, lalu mundur pelan-pelan sambil menggandeng Ibu. Mochi ikut di belakang, menggoyang-goyangkan kepala membuang kelopak. Lebah itu kembali hinggap di bunga. Bzzz... suaranya makin pelan. Lebah itu tidak mengejar sama sekali.",
+        "visualDirection": "bee-garden; Mamas dan Ibu berjalan mundur perlahan sambil bergandengan, Mochi mengibaskan kelopak dari kepalanya, lebah tenang di atas bunga."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Wah, lebahnya tidak marah lagi! Tapi, Bu, kenapa tadi Mamas tidak boleh memukulnya? Kan lebah bisa menyengat?",
+        "visualDirection": "bee-garden; Mamas dan Ibu duduk di bangku taman agak jauh dari bunga, Mamas menatap Ibu dengan penasaran."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Lebah menyengat kalau merasa diganggu, Mas. Coba lihat sarang di pohon itu. Lebah-lebah sedang bekerja membuat madu. Allah sendiri yang memberi petunjuk kepada mereka. Ini ada di Al-Qur'an, surat An-Nahl ayat enam puluh delapan. Mamas ikuti Ibu, ya.",
+        "visualDirection": "honeycomb; dari kejauhan terlihat sarang lebah di dahan pohon, madu keemasan berkilau, lebah-lebah bekerja dengan tertib."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Wa auḥā rabbuka ilan-naḥli anittakhiżī minal-jibāli buyūtaw wa minasy-syajari wa mimmā ya‘risyūn.",
+        "visualDirection": "honeycomb; close-up sarang lebah yang tenang dengan cahaya sore keemasan, tanpa tokoh di layar."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, Tuhanmu mengilhamkan kepada lebah: buatlah sarang di gunung-gunung, di pohon-pohon, dan di tempat yang dibuat manusia. Di ayat berikutnya, Allah menyebut dari perut lebah keluar minuman yang warnanya bermacam-macam. Itulah madu. Di dalamnya ada obat bagi manusia.",
+        "visualDirection": "honeycomb; tetesan madu perlahan mengalir dari sarang, lebah keluar masuk dengan rapi."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Lebah itu makhluk Allah yang punya tugas penting, Mas. Rasulullah shallallahu 'alaihi wa sallam juga melarang kita membunuh lebah. Ini ada dalam hadits riwayat Abu Dawud. Jadi, kalau bertemu lebah, jangan dipukul. Tenang, menjauh pelan-pelan, dan ingat Allah.",
+        "visualDirection": "bee-garden; Ibu menjelaskan dengan lembut di bangku taman, Mamas mengangguk, sarang lebah terlihat kecil di kejauhan."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Oh, jadi madu di roti Mamas tiap pagi itu buatan lebah? Hebat sekali! Mamas tidak mau memukul lebah lagi. Mamas sayang lebah... tapi dari jauh saja, ya, Bu!",
+        "visualDirection": "bee-garden; Mamas tersenyum lewat gestur ceria sambil merentangkan tangan, Ibu tertawa, Mochi bersin kecil karena sisa kelopak di hidungnya."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Pintar! Kalau nanti Mamas takut lagi, kita minta perlindungan kepada Allah. Rasulullah mengajarkan doa ini. Yuk, kita baca bersama.",
+        "visualDirection": "yard-evening; Ibu dan Mamas berjalan pulang di halaman rumah saat senja, Mochi berlari kecil di depan mereka."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "A‘ūżu bikalimātillāhit-tāmmāti min syarri mā khalaq.",
+        "visualDirection": "yard-evening; Mamas menengadahkan kedua tangan berdoa di samping Ibu, langit senja jingga yang tenang."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Artinya, aku berlindung dengan kalimat-kalimat Allah yang sempurna dari kejahatan makhluk yang Dia ciptakan. Adik-adik, lebah itu makhluk Allah, jadi kita sayangi dan tidak kita sakiti, ya. Selamat tidur, wassalamu'alaikum!",
+        "visualDirection": "bedroom-night; Mamas berbaring tenang di kasur, Mochi meringkuk tidur di ujung kasur, lampu tidur temaram."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "وَأَوْحَىٰ رَبُّكَ إِلَى ٱلنَّحْلِ أَنِ ٱتَّخِذِى مِنَ ٱلْجِبَالِ بُيُوتًا وَمِنَ ٱلشَّجَرِ وَمِمَّا يَعْرِشُونَ",
+        "latin": "Wa auḥā rabbuka ilan-naḥli anittakhiżī minal-jibāli buyūtaw wa minasy-syajari wa mimmā ya‘risyūn.",
+        "translation": "Dan Tuhanmu mengilhamkan kepada lebah: \"Buatlah sarang-sarang di gunung-gunung, di pohon-pohon, dan di tempat-tempat yang dibuat manusia.\"",
+        "source": "QS. An-Nahl [16]: 68"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "ثُمَّ كُلِى مِن كُلِّ ٱلثَّمَرَٰتِ فَٱسْلُكِى سُبُلَ رَبِّكِ ذُلُلًا ۚ يَخْرُجُ مِنۢ بُطُونِهَا شَرَابٌ مُّخْتَلِفٌ أَلْوَٰنُهُۥ فِيهِ شِفَآءٌ لِّلنَّاسِ ۗ إِنَّ فِى ذَٰلِكَ لَءَايَةً لِّقَوْمٍ يَتَفَكَّرُونَ",
+        "latin": "Ṡumma kulī min kulliṡ-ṡamarāti faslukī subula rabbiki żululā, yakhruju mim buṭūnihā syarābum mukhtalifun alwānuhū fīhi syifā'ul lin-nās, inna fī żālika la'āyatal liqaumiy yatafakkarūn.",
+        "translation": "Kemudian makanlah dari segala macam buah-buahan, lalu tempuhlah jalan Tuhanmu yang telah dimudahkan. Dari perut lebah itu keluar minuman (madu) yang bermacam-macam warnanya, di dalamnya terdapat obat bagi manusia. Sungguh, pada yang demikian itu benar-benar terdapat tanda bagi orang yang berpikir.",
+        "source": "QS. An-Nahl [16]: 69 (disebut maknanya di narasi, tidak dibacakan lafaznya)"
+      },
+      {
+        "type": "hadits",
+        "arabicText": "إِنَّ النَّبِيَّ صلى الله عليه وسلم نَهَى عَنْ قَتْلِ أَرْبَعٍ مِنَ الدَّوَابِّ: النَّمْلَةُ وَالنَّحْلَةُ وَالْهُدْهُدُ وَالصُّرَدُ",
+        "translation": "Dari Ibnu Abbas radhiyallahu 'anhuma: Sesungguhnya Nabi ﷺ melarang membunuh empat jenis hewan: semut, lebah, burung hudhud, dan burung shurad.",
+        "source": "HR. Abu Dawud no. 5267; juga Ibnu Majah no. 3224 dan Ahmad. Dinilai shahih oleh al-Albani."
+      },
+      {
+        "type": "doa",
+        "arabicText": "أَعُوذُ بِكَلِمَاتِ اللهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
+        "latin": "A‘ūżu bikalimātillāhit-tāmmāti min syarri mā khalaq.",
+        "translation": "Aku berlindung dengan kalimat-kalimat Allah yang sempurna dari kejahatan makhluk yang Dia ciptakan.",
+        "source": "HR. Muslim no. 2708 (dari Khaulah binti Hakim) dan no. 2709 (dari Abu Hurairah, tentang seseorang yang tersengat kalajengking)."
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Lolos. Tidak ada Nabi, sahabat, atau malaikat yang digambar. Semua dalil punya sumber yang spesifik. Bacaan Arab ada di scene sendiri (scene 10 dan 15), dan keduanya dibaca oleh `mamas`. Panjangnya 397 kata, masih dalam batas 350–560.",
+      "Pesan moral jelas. Niat Mamas memukul lebah dan kibasan tangannya langsung berakibat: lebah malah berputar di dekatnya. Lalu ada jalan keluar yang konkret: tenang dan mundur pelan-pelan. Momen interaktif di scene 5 juga sudah pas.",
+      "Perbaikan kecil di scene 9: Ibu berkata \"Mamas ikuti Ibu, ya\", tapi di scene 10 Ibu tidak membaca, hanya Mamas. Ganti dengan \"Yuk, Mamas baca, ya.\" atau \"Kita baca bersama, ya.\"",
+      "Perbaikan kecil di metadata: summary menulis \"±450 kata\", padahal naskah 397 kata. Sesuaikan angkanya supaya tidak membingungkan.",
+      "Opsional di scene 11: arti ayat 68–69 cukup panjang untuk anak 4–6 tahun. Pertimbangkan memecahnya jadi kalimat yang lebih pendek (≤12 kata), misalnya \"Allah memberi tahu lebah. Buatlah sarang di gunung. Di pohon. Juga di rumah buatan manusia.\"",
+      "Opsional di scene 1: kalimat \"Sore itu Mamas dan Ibu sedang jalan-jalan di taman bunga, lalu terdengar suara...\" bisa dipecah jadi dua kalimat.",
+      "Opsional di scene 16: cerita berlangsung sore hari, lalu langsung pindah ke kamar malam dengan \"Selamat tidur\". Tambahkan satu frasa jembatan, misalnya \"Malamnya, Mamas berbaring di kasur...\", supaya perpindahannya mulus.",
+      "Opsional soal judul: judulnya akurat dan tidak menyesatkan, tapi cukup panjang. Pertimbangkan versi yang lebih ringkas, misalnya \"Mamas Takut Lebah! Ternyata Lebah Diberi Petunjuk oleh Allah\"."
+    ],
+    "humanCheck": [
+      "QS. An-Nahl [16]: 68: cocokkan teks Arab, latin (scene 10), dan terjemahan \"Dan Tuhanmu mengilhamkan kepada lebah: Buatlah sarang-sarang di gunung-gunung, di pohon-pohon, dan di tempat-tempat yang dibuat manusia\" dengan mushaf atau Terjemah Kemenag.",
+      "QS. An-Nahl [16]: 69: lafaznya tidak dibacakan, hanya maknanya di scene 11 (\"dari perut lebah keluar minuman yang warnanya bermacam-macam... di dalamnya ada obat bagi manusia\"). Pastikan ringkasan makna ini sesuai terjemah resmi.",
+      "Hadits larangan membunuh semut, lebah, hudhud, dan shurad (dari Ibnu Abbas): HR. Abu Dawud no. 5267, Ibnu Majah no. 3224, dan Ahmad. Dishahihkan al-Albani. Cek nomor hadits dan teks Arabnya. Scene 12 hanya menyebut \"riwayat Abu Dawud\", dan itu sudah cukup.",
+      "Doa A‘ūżu bikalimātillāhit-tāmmāti min syarri mā khalaq: HR. Muslim no. 2708 (dari Khaulah binti Hakim) dan no. 2709 (dari Abu Hurairah, kisah sengatan kalajengking). Cek nomor hadits, teks Arab, transliterasi latin (scene 15), dan terjemahan (scene 16).",
+      "Ada pendapat ulama yang membolehkan membunuh hewan yang benar-benar membahayakan. Pastikan Ibu setuju dengan pesan umum \"jangan dipukul, menjauh saja\", yang memang cocok untuk anak usia 4–6.",
+      "Penjelasan perilaku lebah (\"menyengat kalau merasa diganggu\", \"kibasan tangan membuat lebah kaget\") adalah fakta sains umum, bukan dalil. Pastikan tidak ada kesan bahwa ini bagian dari ayat atau hadits.",
+      "Visual: pastikan semua tokoh tetap tanpa wajah. Di scene 13 tertulis \"tersenyum lewat gestur\", jadi pastikan tidak tergambar mulut. Pastikan juga gerakan lebah di scene 3 tidak terlalu menegangkan atau cepat untuk balita."
+    ]
+  }
+}

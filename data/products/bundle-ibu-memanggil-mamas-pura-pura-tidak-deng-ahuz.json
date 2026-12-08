@@ -1,0 +1,287 @@
+{
+  "id": "bundle-ibu-memanggil-mamas-pura-pura-tidak-deng-ahuz",
+  "type": "bundle",
+  "title": "Bundle Adab kepada Ibu: Segera Menjawab \"Iya, Bu\"",
+  "episodeId": "ibu-memanggil-mamas-pura-pura-tidak-deng-35b0",
+  "status": "needs_review",
+  "created": "2026-11-30T08:28:35.435Z",
+  "updated": "2026-11-30T09:00:59.676Z",
+  "note": "Siap ditinjau: periksa isi dan dalilnya, lalu setujui.",
+  "content": {
+    "kind": "bundle",
+    "worksheet": {
+      "kind": "worksheet",
+      "pages": [
+        {
+          "type": "tracing",
+          "title": "Menebalkan Kata Keluarga",
+          "letters": [
+            "أُمّ",
+            "أَب",
+            "نَعَمْ",
+            "اللّٰه"
+          ],
+          "instruction": "Tebalkan kata-kata ini pelan-pelan, ya. أُمّ artinya ibu, أَب artinya ayah, نَعَمْ artinya iya. Lalu tebalkan kata Allah."
+        },
+        {
+          "type": "matching",
+          "title": "Kalau Ibu Memanggil…",
+          "pairs": [
+            {
+              "left": "Ibu memanggil \"Mamas!\"",
+              "right": "Jawab \"Iya, Bu!\""
+            },
+            {
+              "left": "Sedang asyik main bola",
+              "right": "Jawab dulu, lalu datang"
+            },
+            {
+              "left": "Sedang menyusun balok",
+              "right": "Taruh balok, lalu datang"
+            },
+            {
+              "left": "Ibu sedih karena tidak dijawab",
+              "right": "Minta maaf kepada Ibu"
+            },
+            {
+              "left": "Sebelum tidur",
+              "right": "Berdoa untuk Ibu dan Ayah"
+            }
+          ],
+          "instruction": "Tarik garis dari keadaan di kiri ke sikap yang baik di kanan."
+        },
+        {
+          "type": "quiz",
+          "title": "Ayo Ingat Cerita Mamas",
+          "questions": [
+            {
+              "question": "Apa yang Mamas lakukan saat Ibu memanggil pertama kali?",
+              "options": [
+                "Langsung datang",
+                "Pura-pura tidak dengar",
+                "Tidur"
+              ],
+              "answerIndex": 1
+            },
+            {
+              "question": "Kabar gembira apa yang Mamas lewatkan?",
+              "options": [
+                "Nenek mau datang",
+                "Ali pindah rumah",
+                "Mochi punya bola"
+              ],
+              "answerIndex": 0
+            },
+            {
+              "question": "Bagaimana perasaan Ibu waktu tidak dijawab?",
+              "options": [
+                "Senang",
+                "Marah sekali",
+                "Sedih"
+              ],
+              "answerIndex": 2
+            },
+            {
+              "question": "Kalau Ibu memanggil, kita jawab apa?",
+              "options": [
+                "\"Nanti saja!\"",
+                "\"Iya, Bu!\"",
+                "Diam saja"
+              ],
+              "answerIndex": 1
+            }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "Perkataan yang Mulia",
+          "questions": [
+            {
+              "question": "Allah menyuruh kita berkata kepada orang tua dengan…",
+              "options": [
+                "Perkataan yang mulia",
+                "Suara keras",
+                "Kata-kata kasar"
+              ],
+              "answerIndex": 0
+            },
+            {
+              "question": "Ayat itu ada di surat apa?",
+              "options": [
+                "Al-Fatihah",
+                "Al-Isra",
+                "An-Nas"
+              ],
+              "answerIndex": 1
+            },
+            {
+              "question": "Setelah salah, apa yang Mamas lakukan?",
+              "options": [
+                "Bersembunyi",
+                "Pura-pura lupa",
+                "Jujur dan minta maaf"
+              ],
+              "answerIndex": 2
+            }
+          ]
+        },
+        {
+          "type": "coloring",
+          "title": "Mewarnai Rumah Mamas",
+          "item": "house",
+          "caption": "Ini rumah tempat Ibu memanggil Mamas. Yuk, warnai rumahnya dengan warna kesukaanmu!"
+        },
+        {
+          "type": "coloring",
+          "title": "Mewarnai Langit Sore",
+          "item": "sun-and-cloud",
+          "caption": "Sore itu Mamas bermain di halaman. Warnai matahari dan awannya, lalu ingat: kalau dipanggil, jawab \"Iya, Bu!\""
+        }
+      ]
+    },
+    "poster": {
+      "kind": "poster",
+      "heading": "Jawab Ibu dengan Perkataan Mulia",
+      "arabic": "وَقُل لَّهُمَا قَوْلًا كَرِيمًا",
+      "latin": "Wa qul lahumā qaulan karīmā",
+      "meaning": "Dan ucapkanlah kepada keduanya (ibu dan ayah) perkataan yang mulia.",
+      "source": "QS. Al-Isra' 17: 23",
+      "points": [
+        "Kalau Ibu atau Ayah memanggil, segera jawab \"Iya, Bu\" / \"Iya, Yah\".",
+        "Walaupun sedang main, jawab dulu, taruh mainan, lalu datang.",
+        "Bicara kepada orang tua dengan suara lembut dan sopan.",
+        "Kalau salah, jujur dan minta maaf, ya."
+      ],
+      "background": "house-front"
+    },
+    "flashcards": {
+      "kind": "flashcards",
+      "cards": [
+        {
+          "front": "Perkataan yang Mulia",
+          "arabic": "وَقُل لَّهُمَا قَوْلًا كَرِيمًا",
+          "back": "Dan ucapkanlah kepada keduanya perkataan yang mulia. (QS. Al-Isra' 17: 23)"
+        },
+        {
+          "front": "Berbuat Baik kepada Orang Tua",
+          "arabic": "وَبِالْوَالِدَيْنِ إِحْسَانًا",
+          "back": "Dan berbuat baiklah kepada ibu bapak. (QS. Al-Isra' 17: 23)"
+        },
+        {
+          "front": "Jangan Berkata \"Ah\"",
+          "arabic": "فَلَا تَقُل لَّهُمَا أُفٍّ",
+          "back": "Maka janganlah berkata \"ah\" kepada keduanya. (QS. Al-Isra' 17: 23)"
+        },
+        {
+          "front": "Rendah Hati dan Sayang",
+          "arabic": "وَاخْفِضْ لَهُمَا جَنَاحَ الذُّلِّ مِنَ الرَّحْمَةِ",
+          "back": "Rendahkanlah dirimu kepada keduanya dengan penuh sayang. (QS. Al-Isra' 17: 24)"
+        },
+        {
+          "front": "Doa untuk Ibu dan Ayah",
+          "arabic": "رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا",
+          "back": "Wahai Tuhanku, sayangilah keduanya sebagaimana mereka mendidikku waktu kecil. (QS. Al-Isra' 17: 24)"
+        },
+        {
+          "front": "Bersyukur kepada Orang Tua",
+          "arabic": "أَنِ اشْكُرْ لِي وَلِوَالِدَيْكَ",
+          "back": "Bersyukurlah kepada-Ku dan kepada kedua orang tuamu. (QS. Luqman 31: 14)"
+        },
+        {
+          "front": "Amal yang Dicintai Allah",
+          "arabic": "الصَّلَاةُ عَلَى وَقْتِهَا ثُمَّ بِرُّ الْوَالِدَيْنِ",
+          "back": "Shalat tepat waktu, lalu berbakti kepada orang tua. (HR. Bukhari no. 527, Muslim no. 85)"
+        },
+        {
+          "front": "Siapa yang Paling Berhak?",
+          "arabic": "أُمُّكَ",
+          "back": "Ibumu (disebut tiga kali), lalu ayahmu. (HR. Bukhari no. 5971, Muslim no. 2548)"
+        },
+        {
+          "front": "Iya",
+          "arabic": "نَعَمْ",
+          "back": "Na'am artinya \"iya\". Jawab dengan segera saat dipanggil."
+        },
+        {
+          "front": "Ibu",
+          "arabic": "أُمّ",
+          "back": "Umm artinya ibu. Ibu sayang kepada kita."
+        },
+        {
+          "front": "Ayah",
+          "arabic": "أَب",
+          "back": "Ab artinya ayah. Ayah juga sayang kepada kita."
+        },
+        {
+          "front": "Saat Dipanggil",
+          "back": "Jawab \"Iya, Bu!\" dengan segera, jangan pura-pura tidak dengar."
+        },
+        {
+          "front": "Sedang Asyik Main",
+          "back": "Jawab dulu, taruh mainan, lalu datang ke Ibu."
+        },
+        {
+          "front": "Suara yang Lembut",
+          "back": "Bicara kepada Ibu dan Ayah dengan suara pelan dan sopan."
+        },
+        {
+          "front": "Kalau Berbuat Salah",
+          "back": "Jujur, lalu minta maaf: \"Ibu, maafkan aku, ya.\""
+        },
+        {
+          "front": "Membuat Ibu Senang",
+          "back": "Ibu senang kalau tahu kita mendengar dan datang."
+        }
+      ]
+    }
+  },
+  "listings": {
+    "lynk": {
+      "title": "Bundle Adab kepada Orang Tua Anak Muslim: Worksheet, Poster, Flashcard PDF",
+      "description": "Bundle PDF siap cetak ukuran A4 yang menemani episode Tasnie \"Ibu Memanggil, Mamas Pura-Pura Tidak Dengar\". Isinya: worksheet 6 halaman (menebalkan kata أُمّ, أَب, نَعَمْ, dan Allah; menjodohkan; kuis; mewarnai), 1 poster adab QS. Al-Isra' 17: 23 \"Wa qul lahumā qaulan karīmā\", dan 16 flashcard ayat, hadits shahih, serta adab kepada ibu dan ayah. Setiap dalil ada sumbernya. Cocok untuk anak usia 4–8 tahun. Membantu anak belajar segera menjawab \"Iya, Bu\", berbicara lembut, dan berdoa untuk orang tua. Cara pakai: unduh file PDF, cetak di rumah atau tempat fotokopi, lalu kerjakan bersama anak. Untuk pemakaian pribadi, tidak untuk dijual ulang.",
+      "priceIdr": 39000,
+      "tags": [
+        "adab anak muslim",
+        "berbakti orang tua",
+        "worksheet islami",
+        "poster doa anak",
+        "flashcard islami",
+        "birrul walidain",
+        "PDF siap cetak",
+        "QS Al-Isra 23",
+        "belajar Islam anak"
+      ]
+    },
+    "shopee": {
+      "title": "Bundle Worksheet Poster Flashcard Adab kepada Orang Tua Anak Muslim PDF Siap Cetak A4",
+      "description": "PRODUK DIGITAL, bukan barang fisik. File PDF dikirim lewat chat atau tautan setelah pembayaran, tidak ada barang yang dikirim ke alamat.\n\nIsi bundle (ukuran A4, siap cetak):\n- Worksheet 6 halaman: menebalkan kata أُمّ, أَب, نَعَمْ, dan Allah; menjodohkan sikap baik; 2 halaman kuis; 2 halaman mewarnai (rumah, matahari dan awan)\n- 1 poster adab QS. Al-Isra' 17: 23 \"Wa qul lahumā qaulan karīmā\" dengan teks Arab berharakat, latin, arti, dan 4 poin adab\n- 16 flashcard ayat, hadits shahih (Bukhari & Muslim), kosakata, dan adab kepada ibu dan ayah, semuanya dengan sumber\n\nUsia: 4–8 tahun. Menemani episode Tasnie Channel tentang segera menjawab \"Iya, Bu\" saat dipanggil. Manfaat: anak belajar berbicara lembut, jujur, minta maaf, dan berdoa untuk orang tua.\n\nCara pakai: unduh PDF, cetak, lalu kerjakan bersama anak. Untuk pemakaian pribadi, tidak untuk dijual ulang.",
+      "priceIdr": 39000,
+      "tags": [
+        "worksheet anak muslim",
+        "adab orang tua",
+        "poster islami anak",
+        "flashcard islami",
+        "birrul walidain",
+        "PDF printable",
+        "produk digital",
+        "lembar kerja anak",
+        "belajar Islam"
+      ]
+    }
+  },
+  "coverPoints": [
+    "Siap cetak A4",
+    "Worksheet + poster + flashcard",
+    "Dengan sumber ayat dan hadits",
+    "Untuk anak 4–8 tahun"
+  ],
+  "files": {
+    "pdf": "bundle-ibu-memanggil-mamas-pura-pura-tidak-deng-ahuz.pdf",
+    "cover": "sampul.jpg",
+    "previews": [
+      "pratinjau-1.jpg",
+      "pratinjau-2.jpg",
+      "pratinjau-3.jpg"
+    ]
+  }
+}

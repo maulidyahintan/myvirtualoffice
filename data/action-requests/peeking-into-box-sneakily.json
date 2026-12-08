@@ -1,0 +1,16 @@
+{
+  "name": "peeking-into-box-sneakily",
+  "description": "Mamas pelan-pelan membuka tutup kotak kue sambil melirik ke kanan dan ke kiri dengan hati-hati, seolah takut ketahuan.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "kue-untuk-tetangga-mamas-ingin-mencicipi-d12a",
+      "scene": 4
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-04T13:26:49.393Z",
+  "updated": "2026-12-04T13:26:49.393Z"
+}

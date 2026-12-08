@@ -59,11 +59,24 @@ import { LEAN_PIVOT, ropeGripArms, ropeLean, ropeLook } from './swingRopeGrip';
 import { SwingRope } from './SwingRope';
 import { crayonArms, crayonHead } from './drawingWithCrayon';
 import { Crayon, CrayonDrawing, GrassPatch } from './CrayonDrawing';
+import { crayonColor, scheduleArms, scheduleHead } from './writingSchedule';
+import { ScheduleDrawing } from './ScheduleDrawing';
 import { handshakeArms } from './shakingHands';
 import { CROSS_LOOK, dipperArms, shoulderRaisePx } from './waterDipper';
 import { AntRow, WaterDipper } from './DipperAndAnts';
 import { yawnArms, yawnHead, yawnMouth, yawnShoulderLiftPx } from './yawningWide';
 import { waveLook, wavingArms } from './wavingGoodbye';
+import { knockLook, knockingArms } from './knockingDoor';
+import { KnockedDoor } from './KnockedDoor';
+import { TV_GAZE, pillowHugArms, pillowSquash, tvBodyTransform, tvHeadDuckPx } from './watchingTv';
+import { HuggedPillow, SofaLegs, SofaSeat, Television } from './TvSofa';
+import { peekArms, peekLook } from './sneakyPeek';
+import { CakeBox as PeekedCakeBox } from './CakeBox';
+import { catchArms, catchLook } from './catchingCake';
+import { CakeBox, CaughtCake, ReliefPuff } from './CakeCatch';
+
+/** Without a known start the cake has already been caught and the sigh of relief is over. */
+const CAKE_CAUGHT = Number.POSITIVE_INFINITY;
 
 /** Without a known start the hands are already clasped after the shake. */
 const HANDS_CLASPED = Number.POSITIVE_INFINITY;
@@ -327,6 +340,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return stackingArms(r.actionFrames ?? TOWER_BUILT, f);
     case 'drawing-with-crayon':
       return crayonArms(r.actionFrames ?? f, f);
+    case 'writing-schedule':
+      return scheduleArms(r.actionFrames ?? f, f);
     case 'doing-wudhu': {
       const { kiri, kanan } = wudhuMotion(r.actionFrames ?? f);
       return { kiri, kanan };
@@ -339,6 +354,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return pointingArms(r.actionFrames ?? f, f);
     case 'waving-goodbye':
       return wavingArms(r.actionFrames ?? f);
+    case 'knocking-door':
+      return knockingArms(r.actionFrames ?? f);
     case 'swinging':
       return swingingArms();
     case 'shaking-hands':
@@ -355,6 +372,12 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return coverMouthArms(r.actionFrames ?? f, CHILD_COVER_RIG);
     case 'yawning-wide':
       return yawnArms(r.actionFrames ?? f, f);
+    case 'watching-tv-hugging-pillow':
+      return pillowHugArms(r.actionFrames ?? f, f);
+    case 'peeking-into-box-sneakily':
+      return peekArms(r.actionFrames ?? f);
+    case 'catching-falling-cake':
+      return catchArms(r.actionFrames ?? CAKE_CAUGHT);
     case 'hugging-knees':
     case 'hiding-under-blanket': {
       // both forearms wrapped around the knees in front of the chest
@@ -442,15 +465,23 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   const stacking = r.action === 'stacking-blocks';
   // stacking blocks the child sits cross-legged on a play carpet; drawing with a crayon, on the grass
   const drawing = r.action === 'drawing-with-crayon' ? crayonHead(r.actionFrames ?? f) : null;
+  // drawing a schedule on the carpet beside Mother, now and then turning to her and nodding
+  const schedule = r.action === 'writing-schedule' ? scheduleHead(r.actionFrames ?? f, r.lihatX) : null;
+  if (schedule) {
+    miring += schedule.tiltDeg;
+    turun += schedule.dropPx;
+  }
   // yawning wide the child sits too (on the bed in the bedrooms), stretching both arms up
   const yawnFrames = r.action === 'yawning-wide' ? (r.actionFrames ?? f) : null;
   const yawn = yawnFrames === null ? null : yawnHead(yawnFrames, f);
-  const sitting = huggingKnees || underBlanket || stacking || drawing !== null || yawn !== null;
+  // watching TV he sits on a sofa hugging a pillow, leaning in towards the screen at his right
+  const tvFrames = r.action === 'watching-tv-hugging-pillow' ? (r.actionFrames ?? f) : null;
+  const sitting = huggingKnees || underBlanket || stacking || drawing !== null || schedule !== null || yawn !== null || tvFrames !== null;
   const craving = r.action === 'craving';
   const blocksCollapsing = r.action === 'blocks-collapsing';
   // looking down: sad, reading, hugging the knees; a little down at the treat or the blocks
   const lookingDown = (isSadLike(expression) && !underBlanket) || r.action === 'reading-quran' || huggingKnees;
-  let gazeDown = drawing?.gazeY ?? (lookingDown ? 1 : Number(craving || stacking) * 0.7);
+  let gazeDown = drawing?.gazeY ?? schedule?.gazeY ?? (lookingDown ? 1 : Number(craving || stacking) * 0.7);
   // curious about the bee: leaning towards the flower, the head tilted and the eyes on the bee
   const pointingBee = r.action === 'pointing-at-bee';
   const beeElapsed = r.actionFrames ?? BEE_CIRCLING;
@@ -460,14 +491,27 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     miring += curious.tiltDeg;
     turun += curious.duckPx;
   }
-  const lookingAside = craving || blocksCollapsing || stacking || pointingBee || r.action === 'kicking-ball';
-  let gazeX = drawing?.gazeX ?? (lookingAside ? 1 : r.lihatX);
+  // knocking on the door at his right: the head bows a little towards it, the eyes on the door
+  const knockFrames = r.action === 'knocking-door' ? (r.actionFrames ?? f) : null;
+  if (knockFrames !== null) {
+    const bow = knockLook(knockFrames);
+    miring += bow.headTiltDeg;
+    turun += bow.headDuckPx;
+  }
+  const lookingAside = craving || blocksCollapsing || stacking || pointingBee || knockFrames !== null || r.action === 'kicking-ball';
+  let gazeX = drawing?.gazeX ?? schedule?.gazeX ?? (lookingAside ? 1 : r.lihatX);
   // shaking hands, the child looks at the friend whose hand it holds
   if (r.action === 'shaking-hands') gazeX = r.handshakeSide ?? 1;
   // bowed over the paper while drawing, the head lifted while looking at what he draws
   if (drawing) turun += drawing.dropPx;
   let bodyTransform = sitting ? 'translate(0 64)' : undefined;
   if (pointingBee) bodyTransform = leanTransform(leanAngle(beeElapsed, f));
+  if (tvFrames !== null) {
+    bodyTransform = tvBodyTransform(tvFrames);
+    turun += tvHeadDuckPx(tvFrames);
+    gazeX = TV_GAZE.x;
+    gazeDown = TV_GAZE.y;
+  }
   // gripping the swing rope the whole body leans in towards it from the feet; the rope itself hangs straight
   const ropeFrames = r.action === 'gripping-swing-rope' ? (r.actionFrames ?? f) : null;
   const ropeLeanDeg = ropeFrames === null ? 0 : ropeLean(ropeFrames, f);
@@ -517,6 +561,15 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   // waving goodbye: the head sways gently with the waving hand
   const wave = r.action === 'waving-goodbye' ? waveLook(r.actionFrames ?? f) : null;
   if (wave) miring += wave.headTiltDeg;
+  // peeking into the cake box: glancing right and left, then ducking to peek in as the lid opens
+  const peekFrames = r.action === 'peeking-into-box-sneakily' ? (r.actionFrames ?? f) : null;
+  const peek = peekFrames === null ? null : peekLook(peekFrames);
+  if (peek) {
+    miring += peek.headTiltDeg;
+    turun += peek.headDuckPx;
+    gazeX = peek.gazeX;
+    gazeDown = peek.gazeY;
+  }
   // sulking: the shoulders droop, the head bows and turns a little away, one foot stamps twice
   const sulk = r.action === 'stomping-arms-crossed' ? SULK_LOOK : null;
   const sulkFrames = r.actionFrames ?? f;
@@ -535,9 +588,17 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     miring += yawn.tiltDeg;
     turun += yawn.dropPx;
   }
+  // catching the cake: the eyes follow it, then the shoulders and head sink with a sigh of relief
+  const catchFrames = r.action === 'catching-falling-cake' ? (r.actionFrames ?? CAKE_CAUGHT) : null;
+  const relief = catchFrames === null ? null : catchLook(catchFrames);
+  if (relief) {
+    turun += relief.headDropPx + relief.shoulderDropPx;
+    gazeX = relief.gazeX;
+    gazeDown = relief.gazeY;
+  }
   const stampPx = sulk ? stampLiftPx(sulkFrames) : 0;
   const puff = sulk ? stampPuff(sulkFrames) : null;
-  const shoulderDrop = (sulk?.shoulderDropPx ?? 0) - (dipperFrames === null ? 0 : shoulderRaisePx(dipperFrames)) - (yawnFrames === null ? 0 : yawnShoulderLiftPx(yawnFrames));
+  const shoulderDrop = (sulk?.shoulderDropPx ?? 0) - (dipperFrames === null ? 0 : shoulderRaisePx(dipperFrames)) - (yawnFrames === null ? 0 : yawnShoulderLiftPx(yawnFrames)) + (relief?.shoulderDropPx ?? 0);
   const frontShoulderLift =(scratching ? SCRATCH_SHOULDER_LIFT_PX : 0) - (wudhu?.shoulderDropPx ?? 0) + (sky?.shoulderLiftPx ?? 0) + (wave?.shoulderLiftPx ?? 0);
   // washing the face and mouth, the back hand comes in front of the head
   // shaking out a blanket or a pillow, both hands hold its edge in front of the body
@@ -545,7 +606,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   const shakingPillow = r.action === 'shaking-pillow';
   // on the swing the child sits on the seat holding the ropes, the legs swinging with it
   const swingFrames = r.action === 'swinging' ? (r.actionFrames ?? f) : null;
-  const backArmInFront = Boolean(r.carriedCat || wudhu || shakingBlanket || shakingPillow || cross);
+  const backArmInFront = Boolean(r.carriedCat || wudhu || shakingBlanket || shakingPillow || cross || peek);
   const backArmBehindBody = expression === 'thinking' && !backArmInFront;
   const asleepFrames = r.actionFrames ?? ASLEEP;
   let eyesShut = licked || sleeping ? 1 : r.tutup;
@@ -557,6 +618,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   }
   // yawning wide: the eyes squeeze shut, then stay half closed and drowsy
   if (yawn) eyesShut = Math.max(eyesShut, yawn.eyelid);
+  if (relief) eyesShut = Math.max(eyesShut, relief.eyelid);
   let faceExpression = licked ? 'happy' : expression;
   if (fallingAsleep) faceExpression = FALLING_ASLEEP_FACE;
   const alisNaik = bicara ? Math.max(0, noiseS(f / 10, r.seed + 7)) : 0;
@@ -618,13 +680,14 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
         </clipPath>
       </defs>
 
+      {knockFrames === null ? null : <KnockedDoor elapsed={knockFrames} />}
       {r.action === 'wearing-backpack' ? <BackpackBag /> : null}
       {ropeGaze ? (
         <g transform={`rotate(${-ropeLeanDeg} ${LEAN_PIVOT.x} ${LEAN_PIVOT.y})`}>
           <SwingRope />
         </g>
       ) : null}
-      {stacking ? <PlayRug /> : null}
+      {stacking || schedule ? <PlayRug /> : null}
       {swingFrames === null ? null : <SwingRopes />}
       {sulk ? <SulkingGoal /> : null}
       {drawing ? <GrassPatch /> : null}
@@ -663,6 +726,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {swingFrames === null ? null : <SwingLegs k={k} id={id} shinDeg={shinAngle(swingFrames)} />}
       {craving ? <CravingTreat item={r.heldItem ?? 'chocolate-cake'} f={f} /> : null}
       {blocksCollapsing ? <BlockTower elapsed={r.actionFrames ?? 0} /> : null}
+      {catchFrames === null ? null : <CakeBox elapsed={catchFrames} />}
 
       {/* lengan (saat menggendong Mochi digambar sesudah Mochi) */}
       {backArmBehindBody || backArmInFront ? null : tangan(false)}
@@ -721,14 +785,19 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {scratching ? <PuzzledQuestionMark f={f} /> : null}
       {stacking ? <BlockPlay k={k} elapsed={r.actionFrames ?? TOWER_BUILT} /> : null}
       {drawing ? <CrayonDrawing k={k} elapsed={r.actionFrames ?? f} /> : null}
+      {schedule ? <ScheduleDrawing k={k} elapsed={r.actionFrames ?? f} /> : null}
       {r.carriedCat ? <CarriedMochi f={f} licking={licked} /> : null}
       {wudhu ? <WudhuTap f={f} /> : null}
       {kickFrames === null ? null : <KickedBall elapsed={kickFrames} />}
       {shakingBlanket ? <ShakenBlanket elapsed={r.actionFrames ?? f} rig={CHILD_BLANKET_RIG} /> : null}
       {shakingPillow ? <ShakenPillow elapsed={r.actionFrames ?? f} /> : null}
       {dipperFrames === null ? null : <WaterDipper elapsed={dipperFrames} f={f} />}
+      {tvFrames === null ? null : <HuggedPillow squash={pillowSquash(tvFrames)} />}
+      {peekFrames === null ? null : <PeekedCakeBox elapsed={peekFrames} />}
       {backArmInFront ? tangan(false) : null}
       {tangan(true)}
+      {catchFrames === null ? null : <CaughtCake elapsed={catchFrames} />}
+      {catchFrames === null ? null : <ReliefPuff elapsed={catchFrames} />}
       {pointingBee ? <BeePointingFinger pose={pose.kanan} skin={k.kulit} outline={k.garis} /> : null}
 
       {/* mushaf terbuka di depan dada, dipegang kedua tangan */}
@@ -756,6 +825,16 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       </g>
     );
   }
+  if (tvFrames !== null) {
+    return (
+      <g>
+        <SofaSeat />
+        {body}
+        <SofaLegs k={k} id={id} />
+        <Television f={f} />
+      </g>
+    );
+  }
   if (lyingOnSide) return <LyingOnRightSide f={f} elapsed={rolledFrames}>{body}</LyingOnRightSide>;
   if (swingFrames !== null) return <g transform={swingTransform(swingFrames)}>{body}</g>;
   if (!lyingInBed) return body;
@@ -773,5 +852,6 @@ export function heldItemArt(r: RigProps): React.ReactNode {
   if (r.action === 'playing' && r.heldItem && r.heldItem !== 'ball') return <ItemArt id={r.heldItem} skala={1.35} />;
   if (r.action === 'stacking-blocks') return heldBlock(r.actionFrames ?? TOWER_BUILT);
   if (r.action === 'drawing-with-crayon') return <Crayon />;
+  if (r.action === 'writing-schedule') return <Crayon color={crayonColor(r.actionFrames ?? r.f)} />;
   return null;
 }

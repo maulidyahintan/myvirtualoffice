@@ -181,6 +181,22 @@ export const SCENE_PROPS = [
  * Mochi only: pawing-at-tv-screen (hops in front of a television, stands on its hind legs and pats the ball on the
  * screen with its front paw a few times, then sits back down and tilts its head, puzzled, because the ball can't be
  * caught; the TV and a "?" are drawn with it).
+ * Mamas only: writing-schedule (sits cross-legged on the carpet beside Mother, drawing his daily schedule on a big
+ * sheet of paper with crayons: a television, a ball, a broom and the Qur'an, each with a little scribbled word; after
+ * each picture he turns to Mother and nods softly; the carpet, paper and crayon are drawn with him).
+ * Mochi only: dashing-under-desk (jumps with fright, then dashes quickly but smoothly under a wooden study desk and
+ * lies curled up beneath it, now and then leaning out to peek; the desk is drawn with it).
+ * Mamas only: watching-tv-hugging-pillow (sits on a sofa hugging a pillow at his chest, absorbed in a switched-on TV
+ * at his right, leaning in towards it and now and then wiggling a little with joy; the sofa and TV are drawn with him).
+ * Mochi only: covering-head-with-paws (curled up at the foot of the bed with its tail wrapped round, slowly covers its
+ * head with both front paws like an earthquake drill, now and then lifting one paw to peek out cutely; bedrooms).
+ * Mamas only: peeking-into-box-sneakily (stands at a cake box on a little stool, glances carefully right and left as
+ * if afraid of being caught, then slowly lifts its lid step by step and peeks in; the box and stool are drawn with him).
+ * Mamas only: knocking-door (stands before a closed bedroom door at his right, raises his right hand and softly knocks
+ * three times with the knuckles while bowing a little, then lowers the hand to his side and waits; the door is drawn
+ * with him).
+ * Mamas only: catching-falling-cake (a slice of cake pops out of an open cake box on a stool at his right, he quickly
+ * holds out both hands and catches it before it falls, then lets out a long sigh of relief; box and cake drawn with him).
  */
 export const ACTIONS = [
   'holding',
@@ -246,6 +262,13 @@ export const ACTIONS = [
   'wandering-lost',
   'waving-goodbye',
   'pawing-at-tv-screen',
+  'dashing-under-desk',
+  'watching-tv-hugging-pillow',
+  'covering-head-with-paws',
+  'peeking-into-box-sneakily',
+  'knocking-door',
+  'catching-falling-cake',
+  'writing-schedule',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;
@@ -274,7 +297,8 @@ export const INTRO_MUSIC_GAIN = 1.625;
 export const FORMAT_SPEC = {
   // the opening stays short (at most 5 s, longer intro music fades out) so children reach the story quickly
   standard: { width: 1920, height: 1080, introSeconds: 3, outroSeconds: 4, maxIntroSeconds: 5, maxOutroSeconds: 12 },
-  short: { width: 1080, height: 1920, introSeconds: 1.5, outroSeconds: 2, maxIntroSeconds: 3, maxOutroSeconds: 4 },
+  // a Short has no opening card: viewers decide in the first 3 s whether to swipe, so it opens on the hook itself
+  short: { width: 1080, height: 1920, introSeconds: 0, outroSeconds: 2, maxIntroSeconds: 0, maxOutroSeconds: 4 },
 } as const;
 
 /** Voice pitch shift limit (semitones). Beyond this voice starts sounding unnatural. */

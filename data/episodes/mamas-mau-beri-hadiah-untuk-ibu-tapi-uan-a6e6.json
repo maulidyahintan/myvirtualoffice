@@ -1,8 +1,8 @@
 {
   "id": "mamas-mau-beri-hadiah-untuk-ibu-tapi-uan-a6e6",
   "created": "2026-11-23T06:56:05.222Z",
-  "modified": "2026-11-23T06:56:05.222Z",
-  "status": "idea",
+  "modified": "2026-12-03T11:18:29.433Z",
+  "status": "scheduled",
   "idea": {
     "title": "Mamas Mau Beri Hadiah untuk Ibu, Tapi Uang Celengannya Sedikit!",
     "series": "kisah-sebelum-tidur",
@@ -22,6 +22,1603 @@
       "time": "2026-11-23T06:56:05.222Z",
       "by": "riset",
       "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-11-27T10:26:44.359Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-11-27T10:26:49.516Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-11-27T10:28:19.689Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-27T10:28:20.229Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-11-27T10:28:22.357Z",
+      "by": "tulis",
+      "message": "Agen reviewer tidak mengembalikan JSON: You've hit your session limit · resets 6pm (Asia/Jakarta)"
+    },
+    {
+      "time": "2026-11-28T23:33:42.170Z",
+      "by": "pemilik",
+      "message": "Dipulihkan"
+    },
+    {
+      "time": "2026-12-01T06:26:35.890Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-01T06:26:37.186Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-01T06:26:48.334Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-01T06:27:24.010Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-01T06:27:24.396Z",
+      "by": "sutradara",
+      "message": "Adegan 1 butuh aksi baru \"shaking-piggy-bank\" (Mamas duduk di karpet memegang celengan kecil dengan kedua tangan, mengocoknya pelan naik-turun di dekat telinga, lalu membukanya dan lima koin jatuh ke telapak tangannya.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-01T06:27:24.397Z",
+      "by": "sutradara",
+      "message": "Adegan 3 butuh aksi baru \"sniffing-coins\" (Mochi memiringkan kepala dengan bingung, lalu menunduk mengendus-endus koin di telapak tangan Mamas, kumisnya bergerak pelan.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-01T06:27:24.398Z",
+      "by": "sutradara",
+      "message": "Adegan 4 butuh aksi baru \"pointing-at-price-tag\" (Ali sedikit membungkuk di depan rak toko dan menunjuk label harga kecil di bawah bros bunga pink, lalu menoleh ke Mamas.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-01T06:27:24.399Z",
+      "by": "sutradara",
+      "message": "Adegan 6 butuh aksi baru \"patting-shoulder\" (Ali berdiri di samping Mamas dan menepuk-nepuk bahu Mamas pelan dua kali dengan ramah untuk menghibur.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-01T06:27:24.400Z",
+      "by": "sutradara",
+      "message": "Adegan 7 butuh aksi baru \"jumping-onto-table-jam\" (Mochi melompat ke atas meja dapur, menyenggol roti hingga jatuh, kakinya menginjak selai stroberi lalu turun meninggalkan jejak kaki kecil merah di lantai.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-01T06:27:24.401Z",
+      "by": "sutradara",
+      "message": "Adegan 9 butuh aksi baru \"wiping-cat-paw\" (Ibu berjongkok, memangku kaki depan Mochi dengan satu tangan lalu mengelapnya pelan-pelan dengan kain lap kecil sampai bersih dari selai.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-01T06:27:24.402Z",
+      "by": "sutradara",
+      "message": "Adegan 14 butuh aksi baru \"wiping-floor\" (Mamas berjongkok dan mengelap jejak kaki kecil di lantai dapur dengan kain lap, menggosok pelan ke kiri-kanan sampai bersih.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-01T06:27:24.403Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-01T06:27:47.477Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-01T06:27:48.227Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 14 adegan dengan suara AI gratis (adegan 12, 15 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-01T06:28:00.346Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/14)"
+    },
+    {
+      "time": "2026-12-01T06:28:00.349Z",
+      "by": "pengisi-suara",
+      "message": "1 adegan diisi suara AI · berhenti: Episode ini sudah memakai suara model utama, dan jatahnya habis hari ini; supaya suaranya tidak tercampur, lanjutkan setelah terisi lagi hari ini pukul 15.00 WIB (±1 jam 32 menit lagi) · rekam sendiri adegan 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16"
+    },
+    {
+      "time": "2026-12-02T04:24:23.900Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-02T04:24:24.895Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 13 adegan dengan suara AI gratis (adegan 12, 15 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-02T04:24:39.716Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (1/13)"
+    },
+    {
+      "time": "2026-12-02T04:24:51.417Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (2/13)"
+    },
+    {
+      "time": "2026-12-02T04:25:02.468Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (3/13)"
+    },
+    {
+      "time": "2026-12-02T04:25:11.056Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 5 diisi suara AI (4/13)"
+    },
+    {
+      "time": "2026-12-02T04:25:22.456Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 6 diisi suara AI (5/13)"
+    },
+    {
+      "time": "2026-12-02T04:26:16.170Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 7 diisi suara AI (6/13)"
+    },
+    {
+      "time": "2026-12-02T04:26:28.865Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 8 diisi suara AI (7/13)"
+    },
+    {
+      "time": "2026-12-02T04:26:39.784Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 9 diisi suara AI (8/13)"
+    },
+    {
+      "time": "2026-12-02T04:26:47.599Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 10 diisi suara AI (9/13)"
+    },
+    {
+      "time": "2026-12-02T04:26:57.027Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 11 diisi suara AI (10/13)"
+    },
+    {
+      "time": "2026-12-02T04:27:07.026Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 13 diisi suara AI (11/13)"
+    },
+    {
+      "time": "2026-12-02T04:27:07.092Z",
+      "by": "pengisi-suara",
+      "message": "11 adegan diisi suara AI · berhenti: Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi hari ini pukul 15.00 WIB (±3 jam 33 menit lagi) · rekam sendiri adegan 12, 14, 15, 16"
+    },
+    {
+      "time": "2026-12-02T12:16:54.288Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-02T12:16:55.583Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 2 adegan dengan suara AI gratis (adegan 12, 15 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-02T12:17:10.259Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 14 diisi suara AI (1/2)"
+    },
+    {
+      "time": "2026-12-02T12:17:24.615Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 16 diisi suara AI (2/2)"
+    },
+    {
+      "time": "2026-12-02T12:17:24.616Z",
+      "by": "pengisi-suara",
+      "message": "2 adegan diisi suara AI · rekam sendiri adegan 12, 15"
+    },
+    {
+      "time": "2026-12-03T10:32:38.782Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 15 diupload"
+    },
+    {
+      "time": "2026-12-03T10:32:48.798Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 12 diupload"
+    },
+    {
+      "time": "2026-12-03T10:32:51.754Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-03T10:32:52.936Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-03T10:37:36.988Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-03T11:02:10.248Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 15 diupload"
+    },
+    {
+      "time": "2026-12-03T11:02:12.410Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-03T11:02:13.334Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-03T11:07:24.105Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-03T11:16:51.859Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-06 16:00"
+    },
+    {
+      "time": "2026-12-03T11:16:52.847Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-03T11:17:53.974Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak\""
+    },
+    {
+      "time": "2026-12-03T11:17:53.975Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-06T09:00:00.000Z"
+    },
+    {
+      "time": "2026-12-03T11:17:53.978Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-12-03T11:18:29.433Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-12-06T09:00:00.000Z: https://www.facebook.com/1383005048238430/videos/1709602044113433"
     }
-  ]
+  ],
+  "statusNote": "Terjadwal tayang 2026-12-06T09:00:00.000Z",
+  "script": {
+    "title": "Mamas Mau Beri Hadiah untuk Ibu, Tapi Uang Celengannya Sedikit!",
+    "summary": "Mamas ingin memberi hadiah untuk Ibu, tapi isi celengannya cuma lima ribu. Di toko bersama Ali, ternyata bros bunga pink harganya dua puluh ribu. Di rumah, Mamas mencoba membuat roti selai, tapi Mochi melompat dan dapur jadi berantakan. Ibu menjelaskan dengan lembut bahwa hadiah tidak harus mahal. Membantu, berkata lembut, dan mendoakan Ibu adalah hadiah yang disukai Ibu dan Allah. Dalilnya hadits \"Tahādau taḥābbū\" (al-Adab al-Mufrad no. 594). Malamnya, Mamas memberi hadiah terakhir, yaitu doa untuk Ibu: \"Rabbighfir lī wa liwālidayya\" (QS. Nuh: 28).",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Assalamu'alaikum, adik-adik! Sore itu, Mamas mengocok celengannya. Kling... kling... Isinya cuma lima koin!",
+        "visualDirection": "Ruang tamu sore yang hangat, Mamas duduk di karpet sambil mengocok celengan, Mochi di sebelahnya."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Yaah, sedikit sekali. Padahal Mamas mau beri hadiah untuk Ibu. Ibu sudah capek merawat Mamas setiap hari. Mochi, kamu punya uang tidak?",
+        "visualDirection": "Ruang tamu, Mamas menatap lima koin di telapak tangannya, Mochi memiringkan kepala dengan bingung."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mochi cuma memiringkan kepala, lalu mengendus koin. Hihi, Mochi kan kucing, mana punya uang! Besoknya, Mamas pergi ke toko bersama Ali. Ayah Ali ikut menemani mereka. Di rak depan, ada bros bunga berwarna pink. Berkilau cantik sekali.",
+        "visualDirection": "Mochi mengendus koin di ruang tamu, lalu pindah ke toko yang tenang tempat Mamas dan Ali berdiri di depan rak berisi bros bunga pink (Ayah Ali tidak digambar)."
+      },
+      {
+        "type": "story",
+        "speaker": "friend",
+        "narration": "Wah, bagus sekali! Bros itu cocok untuk kerudung ibumu, Mas! Warnanya sama, pink. Tapi lihat, harganya dua puluh ribu.",
+        "visualDirection": "Toko, Ali menunjuk label harga di bawah bros bunga pink, Mamas ikut melihat."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Dua puluh ribu? Uang Mamas cuma lima ribu, Ali. Tidak cukup. Hadiahnya batal, deh. Mamas sedih.",
+        "visualDirection": "Toko, Mamas menunduk sambil menggenggam koinnya, bahunya turun lesu."
+      },
+      {
+        "type": "story",
+        "speaker": "friend",
+        "narration": "Jangan sedih, Mas. Kata ibuku, hadiah dari tangan sendiri itu istimewa. Aku juga pernah membuatkan gambar bunga untuk ibuku. Ibu pasti senang, walaupun sederhana. Ayo pulang, kita pikirkan bersama!",
+        "visualDirection": "Toko, Ali menepuk bahu Mamas dengan ramah, suasana kembali ceria."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Sampai di rumah, Mamas punya ide. Dia mau membuatkan roti selai untuk Ibu. Diam-diam, Mamas masuk ke dapur. Mamas mengambil roti dan selai stroberi pelan-pelan. Tapi tiba-tiba, Mochi melompat ke meja. Brukk! Rotinya jatuh. Kaki Mochi kena selai, lalu jejak kaki kecil menempel di lantai!",
+        "visualDirection": "Dapur, Mamas berjinjit memegang roti, Mochi melompat ke meja, roti jatuh, dan ada jejak kaki kucing merah di lantai."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Aduh, Mochi! Ibu... maaf, dapurnya jadi berantakan. Mamas cuma mau kasih hadiah. Uang Mamas sedikit, bros bunganya mahal. Sekarang rotinya juga jatuh. Mamas jadi bingung, Bu. Hadiah apa lagi, ya?",
+        "visualDirection": "Dapur, Ibu datang ke pintu, Mamas berdiri malu di dekat roti yang jatuh, Mochi duduk sambil menjilat kakinya."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Masya Allah, jadi Mas mau memberi Ibu hadiah? Ibu senang sekali dengan niat baikmu, Nak. Ayo, kita bersihkan dulu bersama. Mochi juga, ya. Sini kakinya, Ibu lap dulu.",
+        "visualDirection": "Dapur, Ibu berjongkok mengelap kaki Mochi dengan lap, Mamas memperhatikan dengan lega."
+      },
+      {
+        "type": "question",
+        "speaker": "narrator",
+        "narration": "Adik-adik, menurut kalian, hadiah apa yang bisa Mamas berikan tanpa uang? Coba pikirkan dulu, ya... Hmm...",
+        "visualDirection": "Dapur yang tenang, Mamas berpikir sambil memegang dagu, Mochi ikut duduk diam."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Mas, hadiah tidak harus mahal. Membantu Ibu, berkata lembut, dan mendoakan Ibu, itu hadiah yang Ibu suka. Allah juga suka anak yang berbakti. Rasulullah shallallahu 'alaihi wa sallam pernah bersabda tentang hadiah.",
+        "visualDirection": "Dapur, Ibu duduk sejajar dengan Mamas sambil memegang kedua tangannya dengan lembut."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Tahādau taḥābbū.",
+        "visualDirection": "Dapur bercahaya lembut, Ibu dan Mamas duduk berdampingan dengan tenang."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, saling memberi hadiahlah, niscaya kalian saling mencintai. Hadiahnya boleh kecil, Mas. Yang penting tulus dari hati. Tadi Mas berkata lembut dan mau membantu. Itu juga hadiah untuk Ibu.",
+        "visualDirection": "Dapur, Ibu tersenyum mengusap peci biru Mamas, Mamas mulai ceria lagi."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas tersenyum. Dia mengelap jejak kaki Mochi. Dia merapikan mainannya, lalu membawakan sandal Ibu. Mamas juga melipat handuk kecil bersama Ibu. 'Terima kasih, Ibu sayang,' katanya lembut. Malamnya, sebelum tidur, Mamas berbisik, 'Ibu, Mamas punya hadiah terakhir. Doa untuk Ibu.'",
+        "visualDirection": "Mamas mengelap lantai dapur dan membawakan sandal Ibu, lalu berpindah ke kamar malam dengan lampu redup tempat Mamas berbaring di samping Ibu."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Rabbighfir lī wa liwālidayya.",
+        "visualDirection": "Kamar malam yang tenang, Mamas menengadahkan kedua tangan berdoa, Ibu duduk di tepi kasur."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Artinya, ya Allah, ampunilah aku dan kedua orang tuaku. Ibu memeluk Mamas erat sekali. Kata Ibu, 'Ini hadiah paling indah, Mas.' Mochi ikut meringkuk di dekat mereka. Adik-adik, hadiah terbaik tidak harus mahal. Yuk, bantu dan doakan ibu kita malam ini. Wassalamu'alaikum!",
+        "visualDirection": "Kamar malam, Ibu memeluk Mamas di bawah selimut, Mochi meringkuk di ujung kasur, cahaya bulan lembut dari jendela."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "hadits",
+        "arabicText": "تَهَادَوْا تَحَابُّوا",
+        "latin": "Tahādau taḥābbū.",
+        "translation": "Saling memberi hadiahlah, niscaya kalian saling mencintai.",
+        "source": "HR. al-Bukhari dalam al-Adab al-Mufrad no. 594, dari Abu Hurairah radhiyallahu 'anhu; dihasankan oleh al-Albani (Shahih al-Adab al-Mufrad no. 462, Irwa' al-Ghalil no. 1601)"
+      },
+      {
+        "type": "doa",
+        "arabicText": "رَبِّ اغْفِرْ لِي وَلِوَالِدَيَّ",
+        "latin": "Rabbighfir lī wa liwālidayya.",
+        "translation": "Ya Tuhanku, ampunilah aku dan kedua orang tuaku.",
+        "source": "QS. Nuh: 28 (bagian awal ayat)"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Assalamu'alaikum, adik-adik! Sore itu, Mamas mengocok celengannya. Kling... kling... Isinya cuma lima koin!",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Hadiah untuk Ibu",
+      "props": [
+        "toy-box"
+      ],
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "circling"
+        }
+      ],
+      "requestedAction": {
+        "name": "shaking-piggy-bank",
+        "character": "mamas",
+        "description": "Mamas duduk di karpet memegang celengan kecil dengan kedua tangan, mengocoknya pelan naik-turun di dekat telinga, lalu membukanya dan lima koin jatuh ke telapak tangannya."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Isinya"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Yaah, sedikit sekali. Padahal Mamas mau beri hadiah untuk Ibu. Ibu sudah capek merawat Mamas setiap hari. Mochi, kamu punya uang tidak?",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "sad",
+      "props": [
+        "toy-box"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Mochi, kamu punya"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Mochi, kamu punya"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mochi cuma memiringkan kepala, lalu mengendus koin. Hihi, Mochi kan kucing, mana punya uang! Besoknya, Mamas pergi ke toko bersama Ali. Ayah Ali ikut menemani mereka. Di rak depan, ada bros bunga berwarna pink. Berkilau cantik sekali.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Hihi"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "store",
+          "at": "Besoknya"
+        }
+      ],
+      "requestedAction": {
+        "name": "sniffing-coins",
+        "character": "mochi",
+        "description": "Mochi memiringkan kepala dengan bingung, lalu menunduk mengendus-endus koin di telapak tangan Mamas, kumisnya bergerak pelan."
+      },
+      "moods": [
+        {
+          "character": "mochi",
+          "expression": "thinking"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "friend",
+      "narration": "Wah, bagus sekali! Bros itu cocok untuk kerudung ibumu, Mas! Warnanya sama, pink. Tapi lihat, harganya dua puluh ribu.",
+      "background": "store",
+      "characters": [
+        "friend",
+        "mamas"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "friend",
+          "action": "holding",
+          "heldItem": "flower"
+        }
+      ],
+      "requestedAction": {
+        "name": "pointing-at-price-tag",
+        "character": "friend",
+        "description": "Ali sedikit membungkuk di depan rak toko dan menunjuk label harga kecil di bawah bros bunga pink, lalu menoleh ke Mamas."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "harganya dua puluh ribu"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Dua puluh ribu? Uang Mamas cuma lima ribu, Ali. Tidak cukup. Hadiahnya batal, deh. Mamas sedih.",
+      "background": "store",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "sad",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "startled",
+          "at": "Dua puluh ribu"
+        },
+        {
+          "character": "mamas",
+          "action": "hugging-knees",
+          "at": "Hadiahnya batal"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised"
+        },
+        {
+          "character": "mamas",
+          "expression": "sad",
+          "at": "Tidak cukup"
+        },
+        {
+          "character": "friend",
+          "expression": "thinking"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "friend",
+      "narration": "Jangan sedih, Mas. Kata ibuku, hadiah dari tangan sendiri itu istimewa. Aku juga pernah membuatkan gambar bunga untuk ibuku. Ibu pasti senang, walaupun sederhana. Ayo pulang, kita pikirkan bersama!",
+      "background": "store",
+      "characters": [
+        "friend",
+        "mamas"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "friend",
+          "action": "approaching",
+          "at": "Jangan sedih"
+        },
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        }
+      ],
+      "requestedAction": {
+        "name": "patting-shoulder",
+        "character": "friend",
+        "description": "Ali berdiri di samping Mamas dan menepuk-nepuk bahu Mamas pelan dua kali dengan ramah untuk menghibur."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Ayo pulang"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Sampai di rumah, Mamas punya ide. Dia mau membuatkan roti selai untuk Ibu. Diam-diam, Mamas masuk ke dapur. Mamas mengambil roti dan selai stroberi pelan-pelan. Tapi tiba-tiba, Mochi melompat ke meja. Brukk! Rotinya jatuh. Kaki Mochi kena selai, lalu jejak kaki kecil menempel di lantai!",
+      "background": "kitchen",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "props": [
+        "fruit-plate"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "approaching",
+          "at": "Diam-diam"
+        },
+        {
+          "character": "mochi",
+          "action": "startled",
+          "at": "Brukk"
+        },
+        {
+          "character": "mamas",
+          "action": "startled",
+          "at": "Rotinya jatuh"
+        }
+      ],
+      "requestedAction": {
+        "name": "jumping-onto-table-jam",
+        "character": "mochi",
+        "description": "Mochi melompat ke atas meja dapur, menyenggol roti hingga jatuh, kakinya menginjak selai stroberi lalu turun meninggalkan jejak kaki kecil merah di lantai."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "tiba-tiba"
+        },
+        {
+          "character": "mochi",
+          "expression": "surprised",
+          "at": "Brukk"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Aduh, Mochi! Ibu... maaf, dapurnya jadi berantakan. Mamas cuma mau kasih hadiah. Uang Mamas sedikit, bros bunganya mahal. Sekarang rotinya juga jatuh. Mamas jadi bingung, Bu. Hadiah apa lagi, ya?",
+      "background": "kitchen",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "sad",
+      "props": [
+        "fruit-plate"
+      ],
+      "actions": [
+        {
+          "character": "mother",
+          "action": "approaching",
+          "at": "Ibu... maaf"
+        },
+        {
+          "character": "mochi",
+          "action": "grooming-tail"
+        },
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Mamas jadi bingung"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        },
+        {
+          "character": "mochi",
+          "expression": "calm"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Mamas jadi bingung"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Masya Allah, jadi Mas mau memberi Ibu hadiah? Ibu senang sekali dengan niat baikmu, Nak. Ayo, kita bersihkan dulu bersama. Mochi juga, ya. Sini kakinya, Ibu lap dulu.",
+      "background": "kitchen",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "props": [
+        "fruit-plate"
+      ],
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Mochi juga"
+        }
+      ],
+      "requestedAction": {
+        "name": "wiping-cat-paw",
+        "character": "mother",
+        "description": "Ibu berjongkok, memangku kaki depan Mochi dengan satu tangan lalu mengelapnya pelan-pelan dengan kain lap kecil sampai bersih dari selai."
+      }
+    },
+    {
+      "type": "question",
+      "speaker": "narrator",
+      "narration": "Adik-adik, menurut kalian, hadiah apa yang bisa Mamas berikan tanpa uang? Coba pikirkan dulu, ya... Hmm...",
+      "background": "kitchen",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "screenText": "Hadiah tanpa uang?",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head"
+        },
+        {
+          "character": "mochi",
+          "action": "grooming-tail"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Mas, hadiah tidak harus mahal. Membantu Ibu, berkata lembut, dan mendoakan Ibu, itu hadiah yang Ibu suka. Allah juga suka anak yang berbakti. Rasulullah shallallahu 'alaihi wa sallam pernah bersabda tentang hadiah.",
+      "background": "kitchen",
+      "characters": [
+        "mother",
+        "mamas"
+      ],
+      "expression": "calm",
+      "screenText": "Hadiah tak harus mahal",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Tahādau taḥābbū.",
+      "background": "kitchen",
+      "characters": [
+        "mother",
+        "mamas"
+      ],
+      "expression": "calm",
+      "screenText": "Tahādau taḥābbū",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya, saling memberi hadiahlah, niscaya kalian saling mencintai. Hadiahnya boleh kecil, Mas. Yang penting tulus dari hati. Tadi Mas berkata lembut dan mau membantu. Itu juga hadiah untuk Ibu.",
+      "background": "kitchen",
+      "characters": [
+        "mother",
+        "mamas"
+      ],
+      "expression": "happy",
+      "screenText": "Tulus dari hati",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Tadi Mas"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas tersenyum. Dia mengelap jejak kaki Mochi. Dia merapikan mainannya, lalu membawakan sandal Ibu. Mamas juga melipat handuk kecil bersama Ibu. 'Terima kasih, Ibu sayang,' katanya lembut. Malamnya, sebelum tidur, Mamas berbisik, 'Ibu, Mamas punya hadiah terakhir. Doa untuk Ibu.'",
+      "background": "kitchen",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "circling",
+          "at": "membawakan sandal"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "bedroom-night",
+          "at": "Malamnya",
+          "until": "Doa untuk Ibu"
+        }
+      ],
+      "requestedAction": {
+        "name": "wiping-floor",
+        "character": "mamas",
+        "description": "Mamas berjongkok dan mengelap jejak kaki kecil di lantai dapur dengan kain lap, menggosok pelan ke kiri-kanan sampai bersih."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Rabbighfir lī wa liwālidayya.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "رَبِّ اغْفِرْ لِي وَلِوَالِدَيَّ",
+        "latin": "Rabbighfir lī wa liwālidayya.",
+        "meaning": "Ya Tuhanku, ampunilah aku dan kedua orang tuaku. (QS. Nuh: 28)"
+      },
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Artinya, ya Allah, ampunilah aku dan kedua orang tuaku. Ibu memeluk Mamas erat sekali. Kata Ibu, 'Ini hadiah paling indah, Mas.' Mochi ikut meringkuk di dekat mereka. Adik-adik, hadiah terbaik tidak harus mahal. Yuk, bantu dan doakan ibu kita malam ini. Wassalamu'alaikum!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Bantu & doakan Ibu",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Ibu memeluk"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping",
+          "at": "Mochi ikut"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Hadiah untuk Ibu Tak Harus Mahal | Kisah Sebelum Tidur Mamas",
+    "description": "Cerita islami anak tentang hadiah untuk Ibu: Mamas belajar bahwa hadiah tidak harus mahal. Membantu, berkata lembut, dan mendoakan Ibu juga hadiah.\n\nMamas ingin memberi hadiah untuk Ibu, tapi celengannya hanya berisi lima ribu. Di toko bersama Ali, bros bunga pink ternyata dua puluh ribu. Di rumah, Mamas mencoba membuat roti selai, tapi Mochi melompat dan dapur jadi berantakan. Dengan lembut, Ibu menjelaskan arti hadiah yang tulus. Malamnya, Mamas memberi hadiah terakhir, yaitu doa untuk Ibu.\n\nPelajaran hari ini:\n• Hadiah tidak harus mahal, yang penting tulus dari hati.\n• Membantu orang tua dan berkata lembut adalah tanda berbakti.\n• Mendoakan orang tua adalah hadiah yang indah.\n\nDalil:\n\"Tahādau taḥābbū\" – Saling memberi hadiahlah, niscaya kalian saling mencintai. (HR. al-Bukhari dalam al-Adab al-Mufrad no. 594, dari Abu Hurairah; dihasankan al-Albani)\n\"Rabbighfir lī wa liwālidayya\" – Ya Tuhanku, ampunilah aku dan kedua orang tuaku. (QS. Nuh: 28)\n\nAyah dan Bunda, yuk temani si kecil menonton, lalu ajak ia membantu di rumah dan menghafal doa untuk orang tua. Tonton juga cerita lain di seri Kisah Sebelum Tidur bersama Mamas.\n\n#CeritaIslamiAnak #KisahSebelumTidur #BirrulWalidain",
+    "tags": [
+      "cerita islami anak",
+      "kisah sebelum tidur",
+      "dongeng islami anak",
+      "cerita anak berbakti kepada ibu",
+      "hadiah untuk ibu",
+      "hadiah tidak harus mahal",
+      "birrul walidain untuk anak",
+      "doa untuk orang tua",
+      "rabbighfirli waliwalidayya",
+      "hadits tahadau tahabbu",
+      "adab anak muslim",
+      "cerita mamas dan ibu",
+      "kartun islami anak indonesia",
+      "belajar akhlak anak 4-6 tahun"
+    ],
+    "thumbnailText": "Hadiah untuk Ibu"
+  },
+  "audioPerScene": [
+    "audio/mamas-mau-beri-hadiah-untuk-ibu-tapi-uan-a6e6-adegan-1-ai-mx4bf9w7.wav",
+    "audio/mamas-mau-beri-hadiah-untuk-ibu-tapi-uan-a6e6-adegan-2-ai-mx5mgi77.wav",
+    "audio/mamas-mau-beri-hadiah-untuk-ibu-tapi-uan-a6e6-adegan-3-ai-mx5mgr83.wav",
+    "audio/mamas-mau-beri-hadiah-untuk-ibu-tapi-uan-a6e6-adegan-4-ai-mx5mgzr6.wav",
+    "audio/mamas-mau-beri-hadiah-untuk-ibu-tapi-uan-a6e6-adegan-5-ai-mx5mh6dq.wav",
+    "audio/mamas-mau-beri-hadiah-untuk-ibu-tapi-uan-a6e6-adegan-6-ai-mx5mhf6f.wav",
+    "audio/mamas-mau-beri-hadiah-untuk-ibu-tapi-uan-a6e6-adegan-7-ai-mx5mikmf.wav",
+    "audio/mamas-mau-beri-hadiah-untuk-ibu-tapi-uan-a6e6-adegan-8-ai-mx5miuf4.wav",
+    "audio/mamas-mau-beri-hadiah-untuk-ibu-tapi-uan-a6e6-adegan-9-ai-mx5mj2ue.wav",
+    "audio/mamas-mau-beri-hadiah-untuk-ibu-tapi-uan-a6e6-adegan-10-ai-mx5mj8vh.wav",
+    "audio/mamas-mau-beri-hadiah-untuk-ibu-tapi-uan-a6e6-adegan-11-ai-mx5mjg5d.wav",
+    "audio/mamas-mau-beri-hadiah-untuk-ibu-tapi-uan-a6e6-adegan-12-mx7f1sws.mp3",
+    "audio/mamas-mau-beri-hadiah-untuk-ibu-tapi-uan-a6e6-adegan-13-ai-mx5mjnv4.wav",
+    "audio/mamas-mau-beri-hadiah-untuk-ibu-tapi-uan-a6e6-adegan-14-ai-mx63c5m8.wav",
+    "audio/mamas-mau-beri-hadiah-untuk-ibu-tapi-uan-a6e6-adegan-15-mx7g3k1x.mp3",
+    "audio/mamas-mau-beri-hadiah-untuk-ibu-tapi-uan-a6e6-adegan-16-ai-mx63cgp0.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/mamas-mau-beri-hadiah-untuk-ibu-tapi-uan-a6e6-adegan-1-ai-mx4bf9w7.wav": "gemini-3.1-flash-tts-preview",
+    "audio/mamas-mau-beri-hadiah-untuk-ibu-tapi-uan-a6e6-adegan-2-ai-mx5mgi77.wav": "gemini-3.1-flash-tts-preview",
+    "audio/mamas-mau-beri-hadiah-untuk-ibu-tapi-uan-a6e6-adegan-3-ai-mx5mgr83.wav": "gemini-3.1-flash-tts-preview",
+    "audio/mamas-mau-beri-hadiah-untuk-ibu-tapi-uan-a6e6-adegan-4-ai-mx5mgzr6.wav": "gemini-3.1-flash-tts-preview",
+    "audio/mamas-mau-beri-hadiah-untuk-ibu-tapi-uan-a6e6-adegan-5-ai-mx5mh6dq.wav": "gemini-3.1-flash-tts-preview",
+    "audio/mamas-mau-beri-hadiah-untuk-ibu-tapi-uan-a6e6-adegan-6-ai-mx5mhf6f.wav": "gemini-3.1-flash-tts-preview",
+    "audio/mamas-mau-beri-hadiah-untuk-ibu-tapi-uan-a6e6-adegan-7-ai-mx5mikmf.wav": "gemini-3.1-flash-tts-preview",
+    "audio/mamas-mau-beri-hadiah-untuk-ibu-tapi-uan-a6e6-adegan-8-ai-mx5miuf4.wav": "gemini-3.1-flash-tts-preview",
+    "audio/mamas-mau-beri-hadiah-untuk-ibu-tapi-uan-a6e6-adegan-9-ai-mx5mj2ue.wav": "gemini-3.1-flash-tts-preview",
+    "audio/mamas-mau-beri-hadiah-untuk-ibu-tapi-uan-a6e6-adegan-10-ai-mx5mj8vh.wav": "gemini-3.1-flash-tts-preview",
+    "audio/mamas-mau-beri-hadiah-untuk-ibu-tapi-uan-a6e6-adegan-11-ai-mx5mjg5d.wav": "gemini-3.1-flash-tts-preview",
+    "audio/mamas-mau-beri-hadiah-untuk-ibu-tapi-uan-a6e6-adegan-13-ai-mx5mjnv4.wav": "gemini-3.1-flash-tts-preview",
+    "audio/mamas-mau-beri-hadiah-untuk-ibu-tapi-uan-a6e6-adegan-14-ai-mx63c5m8.wav": "gemini-3.1-flash-tts-preview",
+    "audio/mamas-mau-beri-hadiah-untuk-ibu-tapi-uan-a6e6-adegan-16-ai-mx63cgp0.wav": "gemini-3.1-flash-tts-preview"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/mamas-mau-beri-hadiah-untuk-ibu-tapi-uan-a6e6-gabung.wav",
+  "render": {
+    "video": "mamas-mau-beri-hadiah-untuk-ibu-tapi-uan-a6e6.mp4",
+    "thumbnail": "mamas-mau-beri-hadiah-untuk-ibu-tapi-uan-a6e6.png",
+    "scenes": [
+      {
+        "start": 5,
+        "duration": 14.666666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.817729,
+              "end": 3.531979
+            },
+            {
+              "start": 4.661708,
+              "end": 5.064292
+            },
+            {
+              "start": 7.261188,
+              "end": 8.279604
+            },
+            {
+              "start": 9.048708,
+              "end": 9.714104
+            },
+            {
+              "start": 10.386646,
+              "end": 11.348917
+            },
+            {
+              "start": 13.671833,
+              "end": 14.08
+            }
+          ],
+          "seconds": 14.08
+        }
+      },
+      {
+        "start": 19.666666666666668,
+        "duration": 16.3,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.305292,
+              "end": 3.870187
+            },
+            {
+              "start": 8.075729,
+              "end": 8.571354
+            },
+            {
+              "start": 11.893167,
+              "end": 12.667021
+            },
+            {
+              "start": 13.160708,
+              "end": 13.620729
+            },
+            {
+              "start": 15.127167,
+              "end": 15.695354
+            }
+          ],
+          "seconds": 15.7
+        }
+      },
+      {
+        "start": 35.96666666666667,
+        "duration": 28.166666666666668,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.103938,
+              "end": 1.466187
+            },
+            {
+              "start": 3.312812,
+              "end": 3.777417
+            },
+            {
+              "start": 5.415312,
+              "end": 6.049146
+            },
+            {
+              "start": 10.438062,
+              "end": 11.797271
+            },
+            {
+              "start": 12.723771,
+              "end": 13.225167
+            },
+            {
+              "start": 15.554875,
+              "end": 16.40625
+            },
+            {
+              "start": 18.968146,
+              "end": 20.267542
+            },
+            {
+              "start": 21.413271,
+              "end": 21.890646
+            },
+            {
+              "start": 23.990042,
+              "end": 24.848187
+            },
+            {
+              "start": 27.206833,
+              "end": 27.56
+            }
+          ],
+          "seconds": 27.56
+        }
+      },
+      {
+        "start": 64.13333333333334,
+        "duration": 20.833333333333332,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.083792,
+              "end": 1.510396
+            },
+            {
+              "start": 3.908833,
+              "end": 4.414042
+            },
+            {
+              "start": 5.870938,
+              "end": 6.279687
+            },
+            {
+              "start": 9.569375,
+              "end": 10.025042
+            },
+            {
+              "start": 12.138896,
+              "end": 12.688833
+            },
+            {
+              "start": 13.13375,
+              "end": 13.970167
+            },
+            {
+              "start": 15.532771,
+              "end": 16.134167
+            },
+            {
+              "start": 19.840792,
+              "end": 20.229333
+            }
+          ],
+          "seconds": 20.23
+        }
+      },
+      {
+        "start": 84.96666666666667,
+        "duration": 15.433333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.546229,
+              "end": 3.388917
+            },
+            {
+              "start": 6.697312,
+              "end": 7.354771
+            },
+            {
+              "start": 8.914375,
+              "end": 9.633792
+            },
+            {
+              "start": 12.21625,
+              "end": 12.908083
+            },
+            {
+              "start": 14.413354,
+              "end": 14.822521
+            }
+          ],
+          "seconds": 14.82
+        }
+      },
+      {
+        "start": 100.4,
+        "duration": 21.766666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.334396,
+              "end": 2.771583
+            },
+            {
+              "start": 8.734333,
+              "end": 9.400833
+            },
+            {
+              "start": 13.238375,
+              "end": 14.05525
+            },
+            {
+              "start": 17.564062,
+              "end": 18.235062
+            }
+          ],
+          "seconds": 21.17
+        }
+      },
+      {
+        "start": 122.16666666666667,
+        "duration": 36.4,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.03425,
+              "end": 2.606021
+            },
+            {
+              "start": 4.69525,
+              "end": 5.479375
+            },
+            {
+              "start": 8.860771,
+              "end": 10.087583
+            },
+            {
+              "start": 11.113104,
+              "end": 11.627729
+            },
+            {
+              "start": 13.466208,
+              "end": 14.962583
+            },
+            {
+              "start": 16.796042,
+              "end": 17.265667
+            },
+            {
+              "start": 19.622792,
+              "end": 21.066646
+            },
+            {
+              "start": 22.392625,
+              "end": 23.084687
+            },
+            {
+              "start": 24.855542,
+              "end": 25.959937
+            },
+            {
+              "start": 26.341687,
+              "end": 27.449063
+            },
+            {
+              "start": 28.873667,
+              "end": 29.835938
+            },
+            {
+              "start": 31.580292,
+              "end": 32.246979
+            },
+            {
+              "start": 35.324167,
+              "end": 35.8
+            }
+          ],
+          "seconds": 35.8
+        }
+      },
+      {
+        "start": 158.56666666666666,
+        "duration": 26.166666666666668,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.183854,
+              "end": 3.697229
+            },
+            {
+              "start": 4.724292,
+              "end": 5.117208
+            },
+            {
+              "start": 9.156896,
+              "end": 9.704708
+            },
+            {
+              "start": 12.364187,
+              "end": 12.881729
+            },
+            {
+              "start": 14.6725,
+              "end": 15.068229
+            },
+            {
+              "start": 17.123896,
+              "end": 17.569063
+            },
+            {
+              "start": 20.397042,
+              "end": 20.953458
+            },
+            {
+              "start": 22.905333,
+              "end": 23.337708
+            }
+          ],
+          "seconds": 25.57
+        }
+      },
+      {
+        "start": 184.73333333333332,
+        "duration": 20.566666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.571438,
+              "end": 3.0915
+            },
+            {
+              "start": 6.046333,
+              "end": 6.651687
+            },
+            {
+              "start": 9.983646,
+              "end": 10.864333
+            },
+            {
+              "start": 13.748146,
+              "end": 14.527083
+            },
+            {
+              "start": 16.115125,
+              "end": 16.607812
+            },
+            {
+              "start": 19.595437,
+              "end": 19.982792
+            }
+          ],
+          "seconds": 19.98
+        }
+      },
+      {
+        "start": 205.3,
+        "duration": 17.066666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.267375,
+              "end": 2.226333
+            },
+            {
+              "start": 3.562396,
+              "end": 4.128458
+            },
+            {
+              "start": 7.840896,
+              "end": 8.886083
+            },
+            {
+              "start": 10.810667,
+              "end": 11.989562
+            },
+            {
+              "start": 13.015417,
+              "end": 13.457
+            }
+          ],
+          "seconds": 13.46
+        }
+      },
+      {
+        "start": 222.36666666666667,
+        "duration": 24.433333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.170854,
+              "end": 1.836396
+            },
+            {
+              "start": 4.342021,
+              "end": 5.108417
+            },
+            {
+              "start": 6.754896,
+              "end": 7.273833
+            },
+            {
+              "start": 8.858896,
+              "end": 9.43825
+            },
+            {
+              "start": 10.915396,
+              "end": 11.531125
+            },
+            {
+              "start": 13.806208,
+              "end": 14.805438
+            },
+            {
+              "start": 17.213833,
+              "end": 18.359396
+            },
+            {
+              "start": 21.059021,
+              "end": 21.493792
+            }
+          ],
+          "seconds": 23.84
+        }
+      },
+      {
+        "start": 246.8,
+        "duration": 5.433333333333334,
+        "speechAlignment": {
+          "pauses": [],
+          "seconds": 4.81
+        }
+      },
+      {
+        "start": 252.23333333333332,
+        "duration": 22.466666666666665,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.398438,
+              "end": 1.916708
+            },
+            {
+              "start": 4.199792,
+              "end": 4.646937
+            },
+            {
+              "start": 7.263917,
+              "end": 8.111688
+            },
+            {
+              "start": 10.649062,
+              "end": 11.070792
+            },
+            {
+              "start": 13.209937,
+              "end": 14.081167
+            },
+            {
+              "start": 14.926167,
+              "end": 15.335479
+            },
+            {
+              "start": 18.663896,
+              "end": 19.389979
+            }
+          ],
+          "seconds": 21.88
+        }
+      },
+      {
+        "start": 274.7,
+        "duration": 33.06666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.920104,
+              "end": 2.704687
+            },
+            {
+              "start": 5.270208,
+              "end": 6.036396
+            },
+            {
+              "start": 8.226875,
+              "end": 8.829937
+            },
+            {
+              "start": 11.26175,
+              "end": 12.236833
+            },
+            {
+              "start": 15.663208,
+              "end": 16.690854
+            },
+            {
+              "start": 18.811312,
+              "end": 19.299271
+            },
+            {
+              "start": 20.287854,
+              "end": 21.482312
+            },
+            {
+              "start": 22.456812,
+              "end": 22.892542
+            },
+            {
+              "start": 24.100021,
+              "end": 24.81775
+            },
+            {
+              "start": 25.778729,
+              "end": 26.735208
+            },
+            {
+              "start": 27.129583,
+              "end": 27.85175
+            },
+            {
+              "start": 29.867854,
+              "end": 30.469917
+            },
+            {
+              "start": 32.0925,
+              "end": 32.467
+            }
+          ],
+          "seconds": 32.47
+        }
+      },
+      {
+        "start": 307.76666666666665,
+        "duration": 4.766666666666667,
+        "speechAlignment": {
+          "pauses": [],
+          "seconds": 4.15
+        }
+      },
+      {
+        "start": 312.53333333333336,
+        "duration": 35.63333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.515083,
+              "end": 1.983875
+            },
+            {
+              "start": 3.250708,
+              "end": 3.654937
+            },
+            {
+              "start": 8.321,
+              "end": 9.248021
+            },
+            {
+              "start": 12.625458,
+              "end": 13.217
+            },
+            {
+              "start": 14.181,
+              "end": 14.699187
+            },
+            {
+              "start": 17.361792,
+              "end": 18.144292
+            },
+            {
+              "start": 21.343917,
+              "end": 22.247667
+            },
+            {
+              "start": 26.242375,
+              "end": 26.903583
+            },
+            {
+              "start": 27.057646,
+              "end": 27.556396
+            },
+            {
+              "start": 30.743021,
+              "end": 31.603354
+            },
+            {
+              "start": 33.681396,
+              "end": 34.04
+            }
+          ],
+          "seconds": 34.04
+        }
+      }
+    ],
+    "time": "2026-12-03T11:07:24.104Z"
+  },
+  "selectedSchedule": "2026-12-06T09:00:00.000Z",
+  "youtube": {
+    "videoId": "azdPBVu9NcA",
+    "url": "https://www.youtube.com/watch?v=azdPBVu9NcA",
+    "publishTime": "2026-12-06T09:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak",
+      "id": "PLUgYsxxA9xw8"
+    }
+  },
+  "facebook": {
+    "videoId": "1709602044113433",
+    "url": "https://www.facebook.com/1383005048238430/videos/1709602044113433",
+    "kind": "video",
+    "publishTime": "2026-12-06T09:00:00.000Z",
+    "pageId": "1383005048238430"
+  }
 }

@@ -1,0 +1,16 @@
+{
+  "name": "shaking-piggy-bank",
+  "description": "Mamas duduk di karpet memegang celengan kecil dengan kedua tangan, mengocoknya pelan naik-turun di dekat telinga, lalu membukanya dan lima koin jatuh ke telapak tangannya.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "mamas-mau-beri-hadiah-untuk-ibu-tapi-uan-a6e6",
+      "scene": 1
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-01T06:27:24.395Z",
+  "updated": "2026-12-01T06:27:24.395Z"
+}

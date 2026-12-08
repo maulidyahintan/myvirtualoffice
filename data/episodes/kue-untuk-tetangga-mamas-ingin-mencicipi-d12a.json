@@ -1,0 +1,1552 @@
+{
+  "id": "kue-untuk-tetangga-mamas-ingin-mencicipi-d12a",
+  "created": "2026-11-30T08:28:35.354Z",
+  "modified": "2026-12-07T06:22:38.546Z",
+  "status": "needs_video_approval",
+  "idea": {
+    "title": "Kue untuk Tetangga, Mamas Ingin Mencicipi! Belajar Menjaga Amanah dari Ibu",
+    "series": "kisah-sebelum-tidur",
+    "age": "4-6",
+    "moralMessage": "Barang yang dititipkan adalah amanah. Kita tidak mengambil yang bukan hak kita, walaupun tidak ada yang melihat, karena Allah Maha Melihat. Dalil: QS. An-Nisa: 58 (perintah menunaikan amanah) dan HR. Muslim no. 2625 (Rasulullah ﷺ menyuruh berbagi masakan dengan tetangga). Akhir cerita: Mamas mengantar kue dengan utuh ke rumah Ali, lalu Ibu memberinya bagian sendiri di rumah.",
+    "format": "standard",
+    "reason": "Video Kabi 'Anggur Sedekah Kok Dimakan? Jangan Ambil yang Bukan Hakmu' mendapat 15.564 views/hari, dan 'Kabi Menemukan Uang di Jalan' 13.895 views/hari. Tema amanah sedang banyak dicari. Video Kabi berdurasi 12–14 menit dan sebagian tidak ditandai made for kids, jadi versi 5–7 menit dengan latar dapur ke depan rumah lebih pas untuk usia 4–6. Topiknya berbeda dari ide 'Dompet Jatuh' karena konfliknya adalah godaan di rumah sendiri, bukan barang temuan.",
+    "references": [
+      "https://www.youtube.com/watch?v=x_UU_GYK1A8",
+      "https://www.youtube.com/watch?v=AHW0WVa5sP4",
+      "QS. An-Nisa: 58",
+      "HR. Muslim no. 2625"
+    ]
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-11-30T08:28:35.354Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-03T11:15:53.732Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-03T11:15:54.752Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-03T11:16:41.236Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-03T11:17:10.431Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-03T11:17:10.871Z",
+      "by": "penulis",
+      "message": "Naskah 310 kata, kurang dari 350 kata — dikembangkan"
+    },
+    {
+      "time": "2026-12-03T11:17:10.871Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-03T11:17:54.845Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-03T11:17:55.459Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-03T11:18:32.353Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-03T11:18:32.830Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-04T13:25:42.468Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 10 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-04T13:26:01.131Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-04T13:26:01.946Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-04T13:26:19.938Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-04T13:26:48.937Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-04T13:26:49.394Z",
+      "by": "sutradara",
+      "message": "Adegan 4 butuh aksi baru \"peeking-into-box-sneakily\" (Mamas pelan-pelan membuka tutup kotak kue sambil melirik ke kanan dan ke kiri dengan hati-hati, seolah takut ketahuan.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-04T13:26:49.395Z",
+      "by": "sutradara",
+      "message": "Adegan 5 butuh aksi baru \"catching-falling-cake\" (Sepotong kue terlempar keluar dari kotak yang terbuka, Mamas cepat menjulurkan kedua tangan dan menangkapnya sebelum jatuh, lalu menghela napas lega.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-04T13:26:49.396Z",
+      "by": "sutradara",
+      "message": "Adegan 14 butuh aksi baru \"chasing-butterfly-and-tumbling\" (Mochi melihat kupu-kupu kecil terbang pelan, melompat-lompat mengejarnya dengan kaki depan terangkat, lalu terguling lucu di rumput dan bangun lagi sambil menggeleng-gelengkan kepala.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-04T13:26:49.398Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-04T13:27:32.414Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-04T13:27:33.402Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 15 adegan dengan suara AI gratis (adegan 12 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-04T13:27:43.206Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/15)"
+    },
+    {
+      "time": "2026-12-04T13:27:53.681Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/15)"
+    },
+    {
+      "time": "2026-12-04T13:28:07.325Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/15)"
+    },
+    {
+      "time": "2026-12-04T13:28:15.572Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (4/15)"
+    },
+    {
+      "time": "2026-12-04T13:28:32.276Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 5 diisi suara AI (5/15)"
+    },
+    {
+      "time": "2026-12-04T13:28:43.225Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 6 diisi suara AI (6/15)"
+    },
+    {
+      "time": "2026-12-04T13:28:48.043Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 7 diisi suara AI (7/15)"
+    },
+    {
+      "time": "2026-12-04T13:29:00.108Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 8 diisi suara AI (8/15)"
+    },
+    {
+      "time": "2026-12-04T13:29:17.073Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 9 diisi suara AI (9/15)"
+    },
+    {
+      "time": "2026-12-04T13:29:23.918Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 10 diisi suara AI (10/15)"
+    },
+    {
+      "time": "2026-12-04T13:29:23.992Z",
+      "by": "pengisi-suara",
+      "message": "10 adegan diisi suara AI · berhenti: Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±18 jam 31 menit lagi) · rekam sendiri adegan 11, 12, 13, 14, 15, 16"
+    },
+    {
+      "time": "2026-12-06T08:25:27.453Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-06T08:25:28.211Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 5 adegan dengan suara AI gratis (adegan 12 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-06T08:25:53.933Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 11 diisi suara AI (1/5)"
+    },
+    {
+      "time": "2026-12-06T08:26:37.666Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 13 diisi suara AI (2/5)"
+    },
+    {
+      "time": "2026-12-06T08:27:17.502Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 14 diisi suara AI (3/5)"
+    },
+    {
+      "time": "2026-12-06T08:27:59.854Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 15 diisi suara AI (4/5)"
+    },
+    {
+      "time": "2026-12-06T08:28:36.519Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 16 diisi suara AI (5/5)"
+    },
+    {
+      "time": "2026-12-06T08:28:36.520Z",
+      "by": "pengisi-suara",
+      "message": "5 adegan diisi suara AI · rekam sendiri adegan 12"
+    },
+    {
+      "time": "2026-12-07T06:18:10.334Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 12 diupload"
+    },
+    {
+      "time": "2026-12-07T06:18:12.800Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-07T06:18:13.716Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-07T06:22:38.546Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    }
+  ],
+  "statusNote": "Video siap ditonton & disetujui",
+  "script": {
+    "title": "Kue untuk Tetangga, Mamas Ingin Mencicipi! Belajar Menjaga Amanah dari Ibu",
+    "summary": "Ibu menitipkan sekotak kue pisang kepada Mamas untuk diantar ke rumah Ali. Di teras, wangi kue membuat Mamas tergoda. Ia mengira tidak ada yang melihat, karena di situ hanya ada Mochi. Mamas bahkan berencana menutup kotaknya lagi supaya tidak ketahuan. Saat Mamas hendak mengambil sedikit, Ibu datang. Mamas mengaku dengan jujur, tetapi masih mencari alasan. Ibu menjelaskan dengan lembut lewat contoh mainan titipan bahwa titipan adalah amanah dan Allah Maha Melihat. Lalu Ibu mengajak Mamas membaca QS. An-Nisa: 58 dan memberi contoh amanah sehari-hari. Mamas mengantar kue itu dengan utuh ke rumah Ali, walaupun Mochi sempat mengejar kupu-kupu di jalan. Sesampainya di rumah, Ibu memberinya bagian sendiri.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Assalamu'alaikum, adik-adik! Sore ini dapur rumah Mamas wangi sekali, karena Ibu baru selesai membuat kue pisang.",
+        "visualDirection": "Dapur hangat di sore hari, Ibu menata kue pisang ke dalam kotak, Mamas mengintip dari samping meja, Mochi duduk di lantai."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Mas, tolong antar kue ini ke rumah Ali, ya. Rasulullah menyuruh kita berbagi makanan dengan tetangga. Ingat, ini amanah. Kuenya harus sampai utuh.",
+        "visualDirection": "Dapur, Ibu menyerahkan kotak kue yang tertutup kepada Mamas dengan lembut."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas berangkat dengan semangat, Mochi ikut di belakangnya. Di teras, Mamas berhenti untuk memakai sandal. Hmm, wangi kuenya tercium lagi. Perut Mamas berbunyi, kruuuk! Mamas menelan ludah, lalu melirik kotak itu lagi.",
+        "visualDirection": "Teras depan rumah, Mamas meletakkan kotak kue di bangku sambil memakai sandal, kepalanya menoleh ke arah kotak, Mochi di dekatnya."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Satu kue saja, ah. Tidak ada yang lihat, kok. Sedikit pinggirnya juga tidak akan ketahuan.",
+        "visualDirection": "Teras depan rumah, Mamas pelan-pelan membuka tutup kotak kue sambil melirik ke kanan dan ke kiri."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Tiba-tiba, hup! Mochi melompat ke bangku dan mengendus kotak itu. Mamas kaget, tutupnya terbuka lebar. Satu kue hampir jatuh, untung Mamas cepat menangkapnya. Mochi menjilat kumisnya, ikut menatap kue itu.",
+        "visualDirection": "Teras depan rumah, Mochi melompat ke bangku, Mamas terkejut dan menangkap kue yang hampir jatuh, Mochi menjilat kumis, suasana lucu dan tenang."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Mochi, kamu lihat ya? Tapi Mochi kan tidak bisa bilang ke Ibu. Jadi aman. Nanti kotaknya Mamas tutup lagi, pasti tidak ada yang tahu.",
+        "visualDirection": "Teras depan rumah, Mamas memegang kue sambil berbisik kepada Mochi yang memiringkan kepala."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Mas? Kok kuenya dibuka? Ada apa, Nak?",
+        "visualDirection": "Teras depan rumah, Ibu muncul di pintu dan melihat kotak kue yang terbuka, sikapnya tenang dan lembut."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Maaf, Bu. Mamas mau ambil sedikit. Habisnya wangi sekali. Lagi pula tadi tidak ada yang lihat. Cuma satu kok, Bu. Kuenya kan banyak. Ali juga tidak akan menghitung.",
+        "visualDirection": "Teras depan rumah, Mamas menunduk malu sambil memegang kue, Ibu berjongkok di depannya."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Terima kasih sudah jujur, Mas. Tapi kue ini sudah jadi milik keluarga Ali. Kalau kita ambil, berarti kita mengambil yang bukan hak kita. Dan sebenarnya ada yang melihat. Allah Maha Melihat, walaupun di tempat sepi. Coba bayangkan, Mas. Kalau Mamas titip mobil-mobilan ke Ali, lalu dimainkan diam-diam sampai rodanya lepas. Mamas sedih, kan?",
+        "visualDirection": "Teras depan rumah, Ibu mengusap pundak Mamas dengan sabar, Mamas mengangguk pelan, Mochi duduk diam di samping mereka."
+      },
+      {
+        "type": "question",
+        "speaker": "narrator",
+        "narration": "Nah, adik-adik, menurut kalian, apa yang harus Mamas lakukan dengan kue itu sekarang?",
+        "visualDirection": "Teras depan rumah, Mamas memandangi kue di tangannya dan kotak yang terbuka, suasana hening sejenak."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Allah berfirman dalam Surat An-Nisa ayat lima puluh delapan. Yuk, Mamas baca bersama Ibu.",
+        "visualDirection": "Teras depan rumah, Ibu dan Mamas duduk berdampingan di bangku, cahaya sore lembut."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Innallāha ya'murukum an tu'addul amānāti ilā ahlihā.",
+        "visualDirection": "Teras depan rumah, Mamas membaca dengan suara pelan dan sungguh-sungguh, Ibu mendengarkan."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, Allah menyuruh kita menyampaikan amanah kepada yang berhak. Titipan harus sampai utuh, Mas, walaupun tidak ada orang yang melihat. Sama seperti pensil teman yang kita pinjam, dikembalikan dengan baik. Atau uang kembalian belanja, diserahkan lagi ke Ibu.",
+        "visualDirection": "Teras depan rumah, Ibu duduk tenang di samping Mamas, Mamas mengangguk paham."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas mengembalikan kue itu ke dalam kotak, lalu menutupnya rapat-rapat. Ia berjalan ke rumah Ali sambil memeluk kotaknya hati-hati. Mochi mengikuti dari belakang, ekornya bergoyang-goyang. Di jalan, Mochi melihat kupu-kupu dan melompat mengejarnya, lalu terguling di rumput. Mamas tertawa, tapi kotak kuenya tetap dipegang erat.",
+        "visualDirection": "Halaman rumah, Mamas berjalan pelan membawa kotak kue yang tertutup rapat, Mochi terguling lucu di rumput setelah mengejar kupu-kupu."
+      },
+      {
+        "type": "story",
+        "speaker": "friend",
+        "narration": "Wah, kue pisang! Terima kasih, Mamas! Sampaikan terima kasih juga ke Ibu, ya. Kuenya masih rapi sekali!",
+        "visualDirection": "Depan rumah Ali, Ali menerima kotak kue dengan gembira, Mamas berdiri lega di depannya."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Sesampainya di rumah, Ibu sudah menyiapkan sepiring kue untuk Mamas. Itu bagian Mamas sendiri, halal karena memang untuknya. Mamas makan pelan-pelan sambil tersenyum. Hatinya tenang, karena amanahnya sudah sampai. Adik-adik, barang titipan itu amanah. Kita jaga sampai ke yang berhak, karena Allah selalu melihat kita. Selamat tidur, wassalamu'alaikum!",
+        "visualDirection": "Dapur hangat menjelang malam, Ibu menyodorkan piring berisi kue pisang kepada Mamas, Mochi menatap piring dengan penasaran."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "إِنَّ اللَّهَ يَأْمُرُكُمْ أَن تُؤَدُّوا الْأَمَانَاتِ إِلَىٰ أَهْلِهَا",
+        "latin": "Innallāha ya'murukum an tu'addul amānāti ilā ahlihā.",
+        "translation": "Sesungguhnya Allah menyuruh kamu menyampaikan amanah kepada yang berhak menerimanya.",
+        "source": "QS. An-Nisa [4]: 58"
+      },
+      {
+        "type": "hadits",
+        "arabicText": "يَا أَبَا ذَرٍّ، إِذَا طَبَخْتَ مَرَقَةً فَأَكْثِرْ مَاءَهَا وَتَعَاهَدْ جِيرَانَكَ",
+        "latin": "Yā Abā Dzarr, idzā ṭabakhta maraqatan fa-akṡir mā'ahā wa ta'āhad jīrānak.",
+        "translation": "Wahai Abu Dzar, jika engkau memasak kuah, perbanyaklah airnya dan perhatikanlah tetanggamu. (Di narasi hanya disebut ringkas oleh Ibu: Rasulullah menyuruh kita berbagi makanan dengan tetangga.)",
+        "source": "HR. Muslim no. 2625"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Scene 2: ganti 'Rasulullah' dengan 'Rasulullah shallallahu 'alaihi wa sallam' sebagai adab yang baik untuk diajarkan ke anak.",
+      "Scene 9: dialog Ibu terlalu padat untuk usia 4–6 karena berisi tiga gagasan (hak orang lain, Allah Maha Melihat, contoh mainan). Pecah jadi dua scene. Kalimat mobil-mobilan juga lebih dari 12 kata, jadi pecah jadi dua kalimat, misalnya: 'Kalau Mamas titip mobil-mobilan ke Ali. Lalu Ali memainkannya diam-diam sampai rodanya lepas.'",
+      "Scene 15: 'Depan rumah Ali' tidak ada di daftar latar. Pakai `house-front` dan pastikan visualnya tidak terlihat seperti teras rumah Mamas.",
+      "Scene 16: 'Selamat tidur' kurang pas dengan latar sore menjelang malam. Ganti jadi 'Sampai jumpa, wassalamu'alaikum!' atau tambahkan satu kalimat transisi bahwa hari sudah malam.",
+      "Opsional: setelah scene 13, sebelum mengembalikan kue, tambahkan jawaban singkat Mamas, misalnya 'Mamas kembalikan kuenya, Bu. Mamas mau jaga amanah.' Dengan begitu penyelesaiannya datang dari Mamas sendiri dan jawaban pertanyaan interaktif di scene 10 terucap.",
+      "Hadits Abu Dzar hanya diringkas dalam bahasa Indonesia tanpa lafaz Arab di narasi, jadi tidak perlu scene bacaan khusus. Cantumkan sumbernya di deskripsi video.",
+      "Judul tidak clickbait dan sudah sesuai isi."
+    ],
+    "humanCheck": [
+      "QS. An-Nisa [4]: 58: teks Arab 'إِنَّ اللَّهَ يَأْمُرُكُمْ أَن تُؤَدُّوا الْأَمَانَاتِ إِلَىٰ أَهْلِهَا', latin 'Innallāha ya'murukum an tu'addul amānāti ilā ahlihā', terjemah 'Sesungguhnya Allah menyuruh kamu menyampaikan amanah kepada yang berhak menerimanya'. Cocokkan dengan mushaf dan terjemah Kemenag. Ini potongan awal ayat.",
+      "HR. Muslim no. 2625: 'يَا أَبَا ذَرٍّ، إِذَا طَبَخْتَ مَرَقَةً فَأَكْثِرْ مَاءَهَا وَتَعَاهَدْ جِيرَانَكَ' ('Wahai Abu Dzar, jika engkau memasak kuah, perbanyaklah airnya dan perhatikanlah tetanggamu'). Cek nomor hadits di edisi yang dipakai (Fuad Abdul Baqi: 2625, Kitab al-Birr wash-Shilah).",
+      "Pastikan ringkasan hadits di scene 2 ('Rasulullah menyuruh kita berbagi makanan dengan tetangga') tidak berlebihan dari makna hadits.",
+      "Dengarkan pelafalan latin ayat di scene 12 pada hasil suara AI, terutama 'tu'addul' dan 'amānāti', supaya ayat tidak salah ucap.",
+      "Visual scene 15 (rumah Ali): pastikan tidak ada tokoh tambahan, misalnya orang tua Ali, yang ikut tergambar."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Assalamu'alaikum, adik-adik! Sore ini dapur rumah Mamas wangi sekali, karena Ibu baru selesai membuat kue pisang.",
+      "background": "kitchen",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "props": [
+        "cake",
+        "fruit-plate"
+      ],
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding",
+          "heldItem": "cake"
+        },
+        {
+          "character": "mamas",
+          "action": "craving",
+          "heldItem": "cake",
+          "at": "wangi sekali"
+        },
+        {
+          "character": "mochi",
+          "action": "circling"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Mas, tolong antar kue ini ke rumah Ali, ya. Rasulullah menyuruh kita berbagi makanan dengan tetangga. Ingat, ini amanah. Kuenya harus sampai utuh.",
+      "background": "kitchen",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Titipan itu amanah",
+      "props": [
+        "fruit-plate"
+      ],
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding",
+          "heldItem": "cake"
+        },
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "cake",
+          "at": "Ingat, ini amanah"
+        },
+        {
+          "character": "mochi",
+          "action": "circling"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas berangkat dengan semangat, Mochi ikut di belakangnya. Di teras, Mamas berhenti untuk memakai sandal. Hmm, wangi kuenya tercium lagi. Perut Mamas berbunyi, kruuuk! Mamas menelan ludah, lalu melirik kotak itu lagi.",
+      "background": "house-front",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "cake"
+        },
+        {
+          "character": "mamas",
+          "action": "craving",
+          "heldItem": "cake",
+          "at": "Hmm"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Mamas menelan ludah"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Satu kue saja, ah. Tidak ada yang lihat, kok. Sedikit pinggirnya juga tidak akan ketahuan.",
+      "background": "house-front",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "craving",
+          "heldItem": "cake"
+        },
+        {
+          "character": "mochi",
+          "action": "grooming-tail"
+        }
+      ],
+      "requestedAction": {
+        "name": "peeking-into-box-sneakily",
+        "character": "mamas",
+        "description": "Mamas pelan-pelan membuka tutup kotak kue sambil melirik ke kanan dan ke kiri dengan hati-hati, seolah takut ketahuan."
+      },
+      "moods": [
+        {
+          "character": "mochi",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Tiba-tiba, hup! Mochi melompat ke bangku dan mengendus kotak itu. Mamas kaget, tutupnya terbuka lebar. Satu kue hampir jatuh, untung Mamas cepat menangkapnya. Mochi menjilat kumisnya, ikut menatap kue itu.",
+      "background": "house-front",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "surprised",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "hup"
+        },
+        {
+          "character": "mamas",
+          "action": "startled",
+          "at": "Mamas kaget"
+        },
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "cake",
+          "at": "untung"
+        }
+      ],
+      "requestedAction": {
+        "name": "catching-falling-cake",
+        "character": "mamas",
+        "description": "Sepotong kue terlempar keluar dari kotak yang terbuka, Mamas cepat menjulurkan kedua tangan dan menangkapnya sebelum jatuh, lalu menghela napas lega."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "untung"
+        },
+        {
+          "character": "mochi",
+          "expression": "happy",
+          "at": "Mochi menjilat"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Mochi, kamu lihat ya? Tapi Mochi kan tidak bisa bilang ke Ibu. Jadi aman. Nanti kotaknya Mamas tutup lagi, pasti tidak ada yang tahu.",
+      "background": "house-front",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "cake"
+        },
+        {
+          "character": "mochi",
+          "action": "grooming-tail"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mochi",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Mas? Kok kuenya dibuka? Ada apa, Nak?",
+      "background": "house-front",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "surprised",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "opening-door"
+        },
+        {
+          "character": "mamas",
+          "action": "startled",
+          "at": "Kok"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Maaf, Bu. Mamas mau ambil sedikit. Habisnya wangi sekali. Lagi pula tadi tidak ada yang lihat. Cuma satu kok, Bu. Kuenya kan banyak. Ali juga tidak akan menghitung.",
+      "background": "house-front",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "sad",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "cake"
+        },
+        {
+          "character": "mother",
+          "action": "approaching"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Cuma satu"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Terima kasih sudah jujur, Mas. Tapi kue ini sudah jadi milik keluarga Ali. Kalau kita ambil, berarti kita mengambil yang bukan hak kita. Dan sebenarnya ada yang melihat. Allah Maha Melihat, walaupun di tempat sepi. Coba bayangkan, Mas. Kalau Mamas titip mobil-mobilan ke Ali, lalu dimainkan diam-diam sampai rodanya lepas. Mamas sedih, kan?",
+      "background": "house-front",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Allah Maha Melihat",
+      "props": [
+        "toy-car"
+      ],
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mochi",
+          "action": "grooming-tail"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Allah Maha Melihat"
+        },
+        {
+          "character": "mamas",
+          "expression": "sad",
+          "at": "Mamas sedih"
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "speaker": "narrator",
+      "narration": "Nah, adik-adik, menurut kalian, apa yang harus Mamas lakukan dengan kue itu sekarang?",
+      "background": "house-front",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "thinking",
+      "screenText": "Apa yang harus dilakukan?",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "cake"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Allah berfirman dalam Surat An-Nisa ayat lima puluh delapan. Yuk, Mamas baca bersama Ibu.",
+      "background": "living-room",
+      "characters": [
+        "mother",
+        "mamas"
+      ],
+      "expression": "calm",
+      "props": [
+        "quran-stand",
+        "prayer-mat"
+      ],
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding",
+          "heldItem": "quran"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Innallāha ya'murukum an tu'addul amānāti ilā ahlihā.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "QS. An-Nisa: 58",
+      "prayer": {
+        "arabic": "إِنَّ اللَّهَ يَأْمُرُكُمْ أَن تُؤَدُّوا الْأَمَانَاتِ إِلَىٰ أَهْلِهَا",
+        "latin": "Innallāha ya'murukum an tu'addul amānāti ilā ahlihā.",
+        "meaning": "Sesungguhnya Allah menyuruh kamu menyampaikan amanah kepada yang berhak menerimanya. (QS. An-Nisa [4]: 58)"
+      },
+      "props": [
+        "quran-stand",
+        "prayer-mat"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "reading-quran"
+        },
+        {
+          "character": "mother",
+          "action": "reading-quran"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya, Allah menyuruh kita menyampaikan amanah kepada yang berhak. Titipan harus sampai utuh, Mas, walaupun tidak ada orang yang melihat. Sama seperti pensil teman yang kita pinjam, dikembalikan dengan baik. Atau uang kembalian belanja, diserahkan lagi ke Ibu.",
+      "background": "living-room",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Titipan harus utuh",
+      "props": [
+        "quran-stand",
+        "prayer-mat"
+      ],
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Sama seperti"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas mengembalikan kue itu ke dalam kotak, lalu menutupnya rapat-rapat. Ia berjalan ke rumah Ali sambil memeluk kotaknya hati-hati. Mochi mengikuti dari belakang, ekornya bergoyang-goyang. Di jalan, Mochi melihat kupu-kupu dan melompat mengejarnya, lalu terguling di rumput. Mamas tertawa, tapi kotak kuenya tetap dipegang erat.",
+      "background": "yard",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "cake"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Mochi mengikuti"
+        },
+        {
+          "character": "mochi",
+          "action": "chasing-leaf",
+          "at": "Di jalan"
+        }
+      ],
+      "requestedAction": {
+        "name": "chasing-butterfly-and-tumbling",
+        "character": "mochi",
+        "description": "Mochi melihat kupu-kupu kecil terbang pelan, melompat-lompat mengejarnya dengan kaki depan terangkat, lalu terguling lucu di rumput dan bangun lagi sambil menggeleng-gelengkan kepala."
+      }
+    },
+    {
+      "type": "story",
+      "speaker": "friend",
+      "narration": "Wah, kue pisang! Terima kasih, Mamas! Sampaikan terima kasih juga ke Ibu, ya. Kuenya masih rapi sekali!",
+      "background": "house-front",
+      "characters": [
+        "friend",
+        "mamas"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "friend",
+          "action": "holding",
+          "heldItem": "cake"
+        },
+        {
+          "character": "mamas",
+          "action": "shaking-hands",
+          "at": "Terima kasih, Mamas"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Sesampainya di rumah, Ibu sudah menyiapkan sepiring kue untuk Mamas. Itu bagian Mamas sendiri, halal karena memang untuknya. Mamas makan pelan-pelan sambil tersenyum. Hatinya tenang, karena amanahnya sudah sampai. Adik-adik, barang titipan itu amanah. Kita jaga sampai ke yang berhak, karena Allah selalu melihat kita. Selamat tidur, wassalamu'alaikum!",
+      "background": "kitchen",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Jaga amanah",
+      "props": [
+        "cake",
+        "milk-glass"
+      ],
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding",
+          "heldItem": "cake"
+        },
+        {
+          "character": "mamas",
+          "action": "eating",
+          "heldItem": "cake",
+          "at": "Mamas makan"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Itu bagian"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "calm",
+          "at": "Hatinya tenang"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Cerita Anak Menjaga Amanah | Mamas Mengantar Kue untuk Tetangga",
+    "description": "Cerita anak tentang menjaga amanah: Mamas dititipi kue pisang untuk tetangga, lalu tergoda mencicipinya. Kisah sebelum tidur islami untuk usia 4–6 tahun.\n\nSore itu Ibu menitipkan sekotak kue pisang kepada Mamas untuk diantar ke rumah Ali. Di teras, wangi kue membuat Mamas ingin mengambil satu. Ia mengira tidak ada yang melihat, karena di situ hanya ada Mochi. Lalu Ibu datang. Mamas mengaku dengan jujur. Ibu menjelaskan dengan lembut bahwa titipan adalah amanah dan Allah Maha Melihat. Akhirnya kue sampai dengan utuh di rumah Ali.\n\nPelajaran hari ini:\n• Barang titipan adalah amanah. Kita jaga sampai utuh ke yang berhak.\n• Allah Maha Melihat, walaupun di tempat sepi.\n• Berbagi makanan dengan tetangga adalah ajaran Rasulullah ﷺ.\n\nDalil:\n• QS. An-Nisa [4]: 58: \"Sesungguhnya Allah menyuruh kamu menyampaikan amanah kepada yang berhak menerimanya.\"\n• HR. Muslim no. 2625: anjuran memperbanyak kuah masakan dan memperhatikan tetangga.\n\nAyah dan Bunda, yuk temani si kecil menonton. Setelah itu, ajak ia bercerita: pernahkah ia dititipi sesuatu, dan bagaimana cara menjaganya? Tonton juga kisah sebelum tidur Mamas lainnya di Tasnie Office.\n\n#CeritaIslamiAnak #KisahSebelumTidur #AkhlakAnak",
+    "tags": [
+      "cerita islami anak",
+      "cerita anak menjaga amanah",
+      "amanah untuk anak",
+      "kisah sebelum tidur islami",
+      "dongeng sebelum tidur anak muslim",
+      "cerita anak berbagi dengan tetangga",
+      "akhlak anak muslim",
+      "belajar jujur untuk anak",
+      "allah maha melihat cerita anak",
+      "QS An-Nisa ayat 58 untuk anak",
+      "kartun islami anak",
+      "cerita anak 4-6 tahun",
+      "pendidikan islam anak usia dini",
+      "Mamas dan Ibu"
+    ],
+    "thumbnailText": "Titipan Itu Amanah"
+  },
+  "audioPerScene": [
+    "audio/kue-untuk-tetangga-mamas-ingin-mencicipi-d12a-adegan-1-ai-mx90ql45.wav",
+    "audio/kue-untuk-tetangga-mamas-ingin-mencicipi-d12a-adegan-2-ai-mx90qt74.wav",
+    "audio/kue-untuk-tetangga-mamas-ingin-mencicipi-d12a-adegan-3-ai-mx90r3q3.wav",
+    "audio/kue-untuk-tetangga-mamas-ingin-mencicipi-d12a-adegan-4-ai-mx90ra37.wav",
+    "audio/kue-untuk-tetangga-mamas-ingin-mencicipi-d12a-adegan-5-ai-mx90rmz6.wav",
+    "audio/kue-untuk-tetangga-mamas-ingin-mencicipi-d12a-adegan-6-ai-mx90rvfd.wav",
+    "audio/kue-untuk-tetangga-mamas-ingin-mencicipi-d12a-adegan-7-ai-mx90rz55.wav",
+    "audio/kue-untuk-tetangga-mamas-ingin-mencicipi-d12a-adegan-8-ai-mx90s8gb.wav",
+    "audio/kue-untuk-tetangga-mamas-ingin-mencicipi-d12a-adegan-9-ai-mx90sljk.wav",
+    "audio/kue-untuk-tetangga-mamas-ingin-mencicipi-d12a-adegan-10-ai-mx90sqtp.wav",
+    "audio/kue-untuk-tetangga-mamas-ingin-mencicipi-d12a-adegan-11-ai-mxbku58r.wav",
+    "audio/kue-untuk-tetangga-mamas-ingin-mencicipi-d12a-adegan-12-mxcvpqmz.mp3",
+    "audio/kue-untuk-tetangga-mamas-ingin-mencicipi-d12a-adegan-13-ai-mxbkv2zj.wav",
+    "audio/kue-untuk-tetangga-mamas-ingin-mencicipi-d12a-adegan-14-ai-mxbkvxq4.wav",
+    "audio/kue-untuk-tetangga-mamas-ingin-mencicipi-d12a-adegan-15-ai-mxbkwuel.wav",
+    "audio/kue-untuk-tetangga-mamas-ingin-mencicipi-d12a-adegan-16-ai-mxbkxmp1.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/kue-untuk-tetangga-mamas-ingin-mencicipi-d12a-adegan-1-ai-mx90ql45.wav": "gemini-2.5-flash-preview-tts",
+    "audio/kue-untuk-tetangga-mamas-ingin-mencicipi-d12a-adegan-2-ai-mx90qt74.wav": "gemini-2.5-flash-preview-tts",
+    "audio/kue-untuk-tetangga-mamas-ingin-mencicipi-d12a-adegan-3-ai-mx90r3q3.wav": "gemini-2.5-flash-preview-tts",
+    "audio/kue-untuk-tetangga-mamas-ingin-mencicipi-d12a-adegan-4-ai-mx90ra37.wav": "gemini-2.5-flash-preview-tts",
+    "audio/kue-untuk-tetangga-mamas-ingin-mencicipi-d12a-adegan-5-ai-mx90rmz6.wav": "gemini-2.5-flash-preview-tts",
+    "audio/kue-untuk-tetangga-mamas-ingin-mencicipi-d12a-adegan-6-ai-mx90rvfd.wav": "gemini-2.5-flash-preview-tts",
+    "audio/kue-untuk-tetangga-mamas-ingin-mencicipi-d12a-adegan-7-ai-mx90rz55.wav": "gemini-2.5-flash-preview-tts",
+    "audio/kue-untuk-tetangga-mamas-ingin-mencicipi-d12a-adegan-8-ai-mx90s8gb.wav": "gemini-2.5-flash-preview-tts",
+    "audio/kue-untuk-tetangga-mamas-ingin-mencicipi-d12a-adegan-9-ai-mx90sljk.wav": "gemini-2.5-flash-preview-tts",
+    "audio/kue-untuk-tetangga-mamas-ingin-mencicipi-d12a-adegan-10-ai-mx90sqtp.wav": "gemini-2.5-flash-preview-tts",
+    "audio/kue-untuk-tetangga-mamas-ingin-mencicipi-d12a-adegan-11-ai-mxbku58r.wav": "gemini-2.5-flash-preview-tts",
+    "audio/kue-untuk-tetangga-mamas-ingin-mencicipi-d12a-adegan-13-ai-mxbkv2zj.wav": "gemini-2.5-flash-preview-tts",
+    "audio/kue-untuk-tetangga-mamas-ingin-mencicipi-d12a-adegan-14-ai-mxbkvxq4.wav": "gemini-2.5-flash-preview-tts",
+    "audio/kue-untuk-tetangga-mamas-ingin-mencicipi-d12a-adegan-15-ai-mxbkwuel.wav": "gemini-2.5-flash-preview-tts",
+    "audio/kue-untuk-tetangga-mamas-ingin-mencicipi-d12a-adegan-16-ai-mxbkxmp1.wav": "gemini-2.5-flash-preview-tts"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/kue-untuk-tetangga-mamas-ingin-mencicipi-d12a-gabung.wav",
+  "render": {
+    "video": "kue-untuk-tetangga-mamas-ingin-mencicipi-d12a.mp4",
+    "thumbnail": "kue-untuk-tetangga-mamas-ingin-mencicipi-d12a.png",
+    "scenes": [
+      {
+        "start": 5,
+        "duration": 15.1,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.114583,
+              "end": 3.842667
+            },
+            {
+              "start": 5.078271,
+              "end": 5.516771
+            },
+            {
+              "start": 8.650042,
+              "end": 9.401792
+            },
+            {
+              "start": 11.014292,
+              "end": 11.447542
+            }
+          ],
+          "seconds": 14.49
+        }
+      },
+      {
+        "start": 20.1,
+        "duration": 17.2,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.028125,
+              "end": 1.390479
+            },
+            {
+              "start": 4.589,
+              "end": 5.406292
+            },
+            {
+              "start": 9.887187,
+              "end": 10.931021
+            },
+            {
+              "start": 11.716104,
+              "end": 12.127042
+            },
+            {
+              "start": 13.200229,
+              "end": 13.936771
+            }
+          ],
+          "seconds": 16.61
+        }
+      },
+      {
+        "start": 37.3,
+        "duration": 26.3,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.999812,
+              "end": 3.945271
+            },
+            {
+              "start": 4.580938,
+              "end": 4.989854
+            },
+            {
+              "start": 6.340937,
+              "end": 7.538208
+            },
+            {
+              "start": 8.459812,
+              "end": 8.973729
+            },
+            {
+              "start": 12.122604,
+              "end": 13.1575
+            },
+            {
+              "start": 13.937958,
+              "end": 14.406875
+            },
+            {
+              "start": 16.584083,
+              "end": 17.532
+            },
+            {
+              "start": 18.87225,
+              "end": 19.5545
+            },
+            {
+              "start": 20.368625,
+              "end": 21.680271
+            },
+            {
+              "start": 23.146521,
+              "end": 23.741833
+            }
+          ],
+          "seconds": 25.71
+        }
+      },
+      {
+        "start": 63.6,
+        "duration": 12.133333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.527667,
+              "end": 3.241458
+            },
+            {
+              "start": 5.565875,
+              "end": 6.647354
+            }
+          ],
+          "seconds": 11.51
+        }
+      },
+      {
+        "start": 75.73333333333333,
+        "duration": 26.566666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.735104,
+              "end": 2.3825
+            },
+            {
+              "start": 2.508375,
+              "end": 3.323396
+            },
+            {
+              "start": 8.139146,
+              "end": 9.209458
+            },
+            {
+              "start": 10.415542,
+              "end": 10.946479
+            },
+            {
+              "start": 13.368229,
+              "end": 14.188375
+            },
+            {
+              "start": 16.364083,
+              "end": 17.038104
+            },
+            {
+              "start": 19.860062,
+              "end": 20.919792
+            },
+            {
+              "start": 23.108625,
+              "end": 23.661417
+            }
+          ],
+          "seconds": 25.97
+        }
+      },
+      {
+        "start": 102.3,
+        "duration": 17.7,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0.967167,
+              "end": 1.533438
+            },
+            {
+              "start": 3.221042,
+              "end": 3.693646
+            },
+            {
+              "start": 4.270937,
+              "end": 4.714521
+            },
+            {
+              "start": 7.704083,
+              "end": 8.292438
+            },
+            {
+              "start": 10.1665,
+              "end": 10.956646
+            },
+            {
+              "start": 12.255896,
+              "end": 12.629979
+            },
+            {
+              "start": 14.241021,
+              "end": 14.826479
+            }
+          ],
+          "seconds": 17.12
+        }
+      },
+      {
+        "start": 120,
+        "duration": 5.933333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0.968437,
+              "end": 1.587104
+            },
+            {
+              "start": 3.436125,
+              "end": 4.219479
+            }
+          ],
+          "seconds": 5.33
+        }
+      },
+      {
+        "start": 125.93333333333334,
+        "duration": 20.833333333333332,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.499,
+              "end": 1.936083
+            },
+            {
+              "start": 4.777792,
+              "end": 5.416375
+            },
+            {
+              "start": 6.279375,
+              "end": 6.645646
+            },
+            {
+              "start": 8.103792,
+              "end": 8.837792
+            },
+            {
+              "start": 9.761417,
+              "end": 10.19625
+            },
+            {
+              "start": 12.183417,
+              "end": 13.109
+            },
+            {
+              "start": 14.729563,
+              "end": 15.379
+            },
+            {
+              "start": 16.833188,
+              "end": 17.464667
+            }
+          ],
+          "seconds": 20.23
+        }
+      },
+      {
+        "start": 146.76666666666668,
+        "duration": 38.3,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.245333,
+              "end": 4.003542
+            },
+            {
+              "start": 8.177958,
+              "end": 9.189
+            },
+            {
+              "start": 10.63975,
+              "end": 11.136437
+            },
+            {
+              "start": 14.292854,
+              "end": 15.590167
+            },
+            {
+              "start": 16.170771,
+              "end": 16.623021
+            },
+            {
+              "start": 18.785187,
+              "end": 19.882479
+            },
+            {
+              "start": 21.379896,
+              "end": 22.138333
+            },
+            {
+              "start": 24.063875,
+              "end": 25.836667
+            },
+            {
+              "start": 27.221896,
+              "end": 28.026667
+            },
+            {
+              "start": 31.02675,
+              "end": 31.733021
+            },
+            {
+              "start": 35.168229,
+              "end": 36.07275
+            }
+          ],
+          "seconds": 37.71
+        }
+      },
+      {
+        "start": 185.06666666666666,
+        "duration": 12.9,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.12725,
+              "end": 3.235437
+            },
+            {
+              "start": 4.499229,
+              "end": 5.204063
+            }
+          ],
+          "seconds": 9.27
+        }
+      },
+      {
+        "start": 197.96666666666667,
+        "duration": 10.566666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 6.373771,
+              "end": 6.732188
+            }
+          ],
+          "seconds": 9.99
+        }
+      },
+      {
+        "start": 208.53333333333333,
+        "duration": 10.866666666666667,
+        "speechAlignment": {
+          "pauses": [],
+          "seconds": 10.27
+        }
+      },
+      {
+        "start": 219.4,
+        "duration": 30.6,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.460812,
+              "end": 2.019042
+            },
+            {
+              "start": 3.937917,
+              "end": 4.387792
+            },
+            {
+              "start": 7.825021,
+              "end": 9.025062
+            },
+            {
+              "start": 9.956062,
+              "end": 10.409333
+            },
+            {
+              "start": 12.374167,
+              "end": 12.904667
+            },
+            {
+              "start": 13.884083,
+              "end": 14.239312
+            },
+            {
+              "start": 16.13075,
+              "end": 17.152979
+            },
+            {
+              "start": 20.881562,
+              "end": 21.427437
+            },
+            {
+              "start": 23.073646,
+              "end": 24.142187
+            },
+            {
+              "start": 24.863458,
+              "end": 25.303229
+            },
+            {
+              "start": 27.084854,
+              "end": 27.662312
+            },
+            {
+              "start": 29.571437,
+              "end": 29.994
+            }
+          ],
+          "seconds": 29.99
+        }
+      },
+      {
+        "start": 250,
+        "duration": 35.8,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 4.956688,
+              "end": 5.501771
+            },
+            {
+              "start": 6.178625,
+              "end": 6.545979
+            },
+            {
+              "start": 8.586854,
+              "end": 9.3055
+            },
+            {
+              "start": 14.783625,
+              "end": 15.907917
+            },
+            {
+              "start": 18.384646,
+              "end": 18.866625
+            },
+            {
+              "start": 20.834708,
+              "end": 21.609167
+            },
+            {
+              "start": 24.578917,
+              "end": 25.014229
+            },
+            {
+              "start": 26.829771,
+              "end": 27.329292
+            },
+            {
+              "start": 29.358,
+              "end": 29.738979
+            },
+            {
+              "start": 31.279229,
+              "end": 31.907646
+            }
+          ],
+          "seconds": 35.21
+        }
+      },
+      {
+        "start": 285.8,
+        "duration": 12.733333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.918562,
+              "end": 3.32075
+            },
+            {
+              "start": 5.158146,
+              "end": 5.551646
+            },
+            {
+              "start": 8.518042,
+              "end": 9.035875
+            }
+          ],
+          "seconds": 12.12
+        }
+      },
+      {
+        "start": 298.53333333333336,
+        "duration": 36.03333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.054354,
+              "end": 2.607646
+            },
+            {
+              "start": 6.345771,
+              "end": 7.079833
+            },
+            {
+              "start": 9.104292,
+              "end": 9.681167
+            },
+            {
+              "start": 12.009729,
+              "end": 13.150479
+            },
+            {
+              "start": 16.455917,
+              "end": 17.306854
+            },
+            {
+              "start": 18.381417,
+              "end": 18.899812
+            },
+            {
+              "start": 21.037187,
+              "end": 22.111687
+            },
+            {
+              "start": 22.964937,
+              "end": 23.528375
+            },
+            {
+              "start": 25.214708,
+              "end": 25.949521
+            },
+            {
+              "start": 27.922833,
+              "end": 28.628833
+            },
+            {
+              "start": 30.776208,
+              "end": 31.656792
+            },
+            {
+              "start": 32.664417,
+              "end": 33.023146
+            }
+          ],
+          "seconds": 34.41
+        }
+      }
+    ],
+    "time": "2026-12-07T06:22:38.546Z"
+  }
+}

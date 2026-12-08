@@ -1,0 +1,204 @@
+{
+  "id": "kebelet-pipis-tengah-malam-mamas-takut-g-dff5",
+  "created": "2026-12-02T04:25:15.847Z",
+  "modified": "2026-12-03T11:17:23.093Z",
+  "status": "needs_script_approval",
+  "idea": {
+    "title": "Kebelet Pipis Tengah Malam! Mamas Takut Gelap, Ibu Ajarkan Doa Masuk Kamar Mandi",
+    "series": "kisah-sebelum-tidur",
+    "age": "4-6",
+    "moralMessage": "Malam itu gelap, tapi Allah selalu menjaga kita. Sebelum masuk kamar mandi, kita berlindung kepada Allah dengan doa \"Allahumma inni a'udzu bika minal khubutsi wal khabaits\" (HR. al-Bukhari no. 142, Muslim no. 375). Saat keluar, kita mengucap \"Ghufranaka\" (HR. Abu Dawud no. 30, at-Tirmidzi no. 7). Konflik: Mamas mau membangunkan Ibu sambil menangis keras. Penyelesaian: Ibu menemani, Mamas belajar doa, lalu berani melangkah sendiri dengan lampu menyala. Latar: bedroom-night dan living-room dengan lampu redup. Kamar mandi tidak digambar, cukup pintunya disebut dalam narasi.",
+    "format": "standard",
+    "reason": "Video ini menggabungkan dua sinyal terkuat. Pertama, tema takut gelap: Shorts kita ditonton rata-rata 82% dan mendatangkan 30 subscriber dalam 28 hari. Kedua, doa masuk kamar mandi: Shorts sederhana pesaing mendapat ±55 ribu views/hari. Di daftar kita baru ada versi Shorts untuk usia 1–3, belum ada cerita panjang. Sebagai video panjang (5–6 menit), ia langsung menambah jam tonton YPP. Shorts \"Mau ke Kamar Mandi\" dan \"Ghufranaka\" yang sudah ada bisa diarahkan ke video ini.",
+    "references": [
+      "https://www.youtube.com/watch?v=vl728rg1NV0 (Doa masuk kamar mandi – 55.399 views/hari)",
+      "https://www.youtube.com/watch?v=43QIbkC4TFs (Takut Gelap? Ingat Allah Tidak Pernah Tidur – 82% ditonton)",
+      "https://www.youtube.com/watch?v=eTrw9c43wpg (Adik Takut Tidur Sendirian – 7.282 views/hari)",
+      "HR. al-Bukhari no. 142; HR. Muslim no. 375"
+    ]
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-12-02T04:25:15.847Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-03T11:15:17.825Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-03T11:15:18.540Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-03T11:16:45.492Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-03T11:16:46.053Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-03T11:17:22.361Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-03T11:17:23.093Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    }
+  ],
+  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "script": {
+    "title": "Kebelet Pipis Tengah Malam! Mamas Takut Gelap, Ibu Ajarkan Doa Masuk Kamar Mandi",
+    "summary": "Tengah malam, Mamas terbangun karena kebelet pipis. Ia takut gelap, lalu menangis keras memanggil Ibu sampai Mochi kaget dan jatuh ke keranjang mainan. Ibu datang dan menenangkan Mamas. Ibu mengajarkan bahwa boleh membangunkan Ibu, cukup dengan memanggil pelan. Ibu juga mengingatkan bahwa Allah tidak pernah tidur dan selalu menjaga kita. Setelah lampu dinyalakan, Mamas berani berjalan sendiri ke pintu kamar mandi. Ia membaca doa masuk kamar mandi dan mengucap \"Ghufranaka\" saat keluar. Mochi ikut membuat suasana lucu karena kaget melihat bayangan ekornya sendiri. Naskah ±400 kata (±5,5 menit).",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Assalamu'alaikum, adik-adik! Tengah malam itu, Mamas tiba-tiba terbangun karena kebelet pipis.",
+        "visualDirection": "bedroom-night: kamar Mamas remang-remang. Mamas duduk di kasur dan Mochi tidur meringkuk di ujung kasur."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Aduh, Mamas kebelet pipis! Mamas mengintip ke pintu kamar. Di luar gelap sekali, lampunya mati semua. Mamas takut...",
+        "visualDirection": "bedroom-night: Mamas memeluk selimut sambil memandang pintu kamar yang terbuka sedikit ke lorong gelap."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas tidak turun dari kasur. Ia malah menangis keras sekali. \"Ibuuu! Huaaa!\" Mochi yang tidur di ujung kasur langsung kaget. Ia melompat tinggi, lalu jatuh ke keranjang mainan. Bruk! Bulunya mengembang semua, seperti bola bulu oranye.",
+        "visualDirection": "bedroom-night: Mamas menangis di kasur. Mochi melompat kaget lalu tercebur ke keranjang mainan dengan bulu mengembang. Gerakannya lucu tapi tetap tenang."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Masyaallah, ada apa, Mas? Ibu di sini, sayang. Tarik napas pelan-pelan, ya. Lihat, Mochi sampai bersembunyi di keranjang mainan.",
+        "visualDirection": "bedroom-night: Ibu masuk dan duduk di tepi kasur, lalu mengusap punggung Mamas. Kepala Mochi menyembul dari keranjang mainan."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Mamas kebelet pipis, Bu. Tapi jalan ke kamar mandi gelap. Tadi Mamas lihat bayangan besar di dinding. Nanti kalau ada monster, bagaimana?",
+        "visualDirection": "bedroom-night: Mamas menunjuk bayangan lemari yang besar di dinding, dan Ibu mendengarkan dengan sabar."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Itu bayangan lemari, Mas, bukan monster. Membangunkan Ibu boleh, kok. Tapi cukup panggil pelan, tidak usah menjerit. Nanti Ayah ikut terbangun. Nah, Ibu mau tanya. Walau malam gelap, ada yang selalu menjaga kita. Siapa, ya?",
+        "visualDirection": "bedroom-night: Ibu menunjuk lemari, lalu bayangannya terlihat biasa saja. Ibu tersenyum lembut ke arah Mamas."
+      },
+      {
+        "type": "question",
+        "speaker": "narrator",
+        "narration": "Adik-adik, coba tebak. Siapa yang selalu menjaga kita, walau malam gelap gulita? Ayo, jawab dalam hati...",
+        "visualDirection": "bedroom-night: suasana hening dengan jendela yang menampakkan bulan dan bintang. Ada jeda berpikir yang tenang."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Betul, Allah! Allah tidak pernah mengantuk dan tidak pernah tidur. Allah menjaga Mamas siang dan malam. Yuk, Ibu temani sampai ruang tamu. Ibu nyalakan lampu, lalu Mas jalan sendiri ke pintu kamar mandi. Berani?",
+        "visualDirection": "bedroom-night: Ibu menggandeng tangan Mamas turun dari kasur, dan Mamas mengangguk pelan."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Klik! Lampu ruang tamu menyala. Mamas mengangguk, lalu melangkah sendiri. Satu, dua, tiga langkah. Mochi mengikuti di belakang sambil mengendap-endap. Eh, tiba-tiba Mochi melompat kaget. Ternyata ia takut pada bayangan ekornya sendiri! Mamas tertawa kecil. Gelap tadi ternyata tidak seseram itu.",
+        "visualDirection": "living-room: Ibu menyalakan lampu redup yang hangat. Mamas berjalan sendiri, lalu Mochi melompat kaget melihat bayangan ekornya di lantai."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Mas, sebelum masuk kamar mandi, kita berdoa dulu. Kita minta Allah melindungi kita dari setan. Ikuti Ibu pelan-pelan, ya.",
+        "visualDirection": "living-room: Mamas berdiri di ujung ruang tamu dekat pintu kamar mandi (pintunya tidak digambar), dan Ibu berbicara dari dekat sofa."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Allahumma inni a'udzu bika minal khubutsi wal khaba-its.",
+        "visualDirection": "living-room: Mamas menunduk khusyuk dengan lampu menyala hangat, dan Mochi duduk tenang di dekat kakinya."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Pintar! Artinya, ya Allah, aku berlindung kepada-Mu dari setan laki-laki dan setan perempuan. Doa ini diajarkan oleh Rasulullah shallallahu 'alaihi wasallam. Ingat, dibaca di luar, sebelum masuk, ya.",
+        "visualDirection": "living-room: Ibu mengacungkan jempol sambil tersenyum, dan Mamas tampak bangga."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas masuk dengan tenang. Ia pipis, lalu cebok dan mencuci tangan sampai bersih. Mochi menunggu di depan pintu, ekornya bergoyang-goyang seperti penjaga kecil. Saat Mamas keluar, Ibu berbisik, \"Sekarang baca doa keluar kamar mandi, Mas.\"",
+        "visualDirection": "living-room: Mochi duduk menunggu dengan ekor bergoyang, Ibu menunggu di sofa, lalu Mamas kembali ke ruang tamu dengan tangan bersih."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Ghufranaka.",
+        "visualDirection": "living-room: Mamas berdiri tenang di bawah cahaya lampu hangat sambil berdoa pelan."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, aku memohon ampunan-Mu, ya Allah. Masyaallah, Mamas tadi berani berjalan sendiri! Jadi kalau malam gelap, ingat Allah selalu menjaga kita. Nyalakan lampu, panggil Ibu pelan-pelan, lalu baca doanya. Mulai sekarang, Mamas bisa melakukannya sendiri.",
+        "visualDirection": "living-room: Ibu memeluk Mamas dengan hangat, dan Mochi menggosokkan kepalanya ke kaki Mamas."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas kembali tidur dengan tenang, dan Mochi meringkuk di sampingnya. Selamat tidur, adik-adik, jangan lupa doanya, ya. Wassalamu'alaikum!",
+        "visualDirection": "bedroom-night: Mamas tidur nyenyak berselimut, Mochi meringkuk di sampingnya, dan cahaya bulan lembut masuk lewat jendela."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "doa",
+        "arabicText": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ",
+        "latin": "Allāhumma innī a'ūdzu bika minal khubutsi wal khabā'its",
+        "translation": "Ya Allah, aku berlindung kepada-Mu dari setan laki-laki dan setan perempuan.",
+        "source": "HR. al-Bukhari no. 142 dan Muslim no. 375 (dari Anas bin Malik)"
+      },
+      {
+        "type": "doa",
+        "arabicText": "غُفْرَانَكَ",
+        "latin": "Ghufrānaka",
+        "translation": "Aku memohon ampunan-Mu (ya Allah).",
+        "source": "HR. Abu Dawud no. 30 dan at-Tirmidzi no. 7 (dari Aisyah)"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ",
+        "latin": "Lā ta'khudzuhū sinatuw wa lā naum",
+        "translation": "Dia (Allah) tidak mengantuk dan tidak tidur.",
+        "source": "QS. Al-Baqarah: 255"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Scene 8: Ibu memakai isi QS. Al-Baqarah: 255 ('Allah tidak mengantuk dan tidak tidur') tanpa menyebut sumbernya. Tambahkan satu kalimat pendek, misalnya: 'Ini ada di Ayat Kursi, Al-Qur'an surat Al-Baqarah.'",
+      "Scene 8–9: 'Mamas mengangguk' muncul dua kali. Di scene 9, ganti dengan 'Mamas menarik napas, lalu melangkah sendiri.'",
+      "Scene 16: 'Jangan lupa doanya, ya' kurang jelas maksudnya. Tulis lebih spesifik: 'Jangan lupa doa masuk dan keluar kamar mandi, ya.'",
+      "Ringkasan: tertulis '±400 kata (±5,5 menit)', padahal naskahnya 376 kata. Sesuaikan angkanya.",
+      "Scene 15: 'panggil Ibu pelan-pelan' lalu langsung 'Mamas bisa melakukannya sendiri' terasa sedikit bertentangan. Usul: 'Mulai sekarang, Mamas makin berani, ya.'",
+      "Hal yang sudah baik: tidak ada visualisasi Nabi/sahabat/malaikat; scene 11 dan 14 hanya berisi bacaan latin; perilaku negatif (menangis keras) diselesaikan Ibu; rasa takut monster diatasi dengan lembut; ada momen interaktif di scene 7; panjang 376 kata masuk batas 350–560."
+    ],
+    "humanCheck": [
+      "Doa masuk kamar mandi: 'Allāhumma innī a'ūdzu bika minal khubutsi wal khabā'its' (اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ). Sumber yang ditulis: HR. al-Bukhari no. 142 dan Muslim no. 375, dari Anas bin Malik. Cek teks Arab, latin, dan nomornya (nomor Muslim 375 mengikuti penomoran Fuad Abdul Baqi).",
+      "Arti doa masuk kamar mandi: 'dari setan laki-laki dan setan perempuan' adalah terjemahan yang lazim. Sebagian ulama mengartikannya 'dari keburukan dan hal-hal yang buruk'. Pastikan pilihan ini sesuai sikap channel.",
+      "Doa keluar kamar mandi: 'Ghufrānaka' (غُفْرَانَكَ), artinya 'Aku memohon ampunan-Mu'. Sumber yang ditulis: HR. Abu Dawud no. 30 dan at-Tirmidzi no. 7, dari Aisyah. Cek teks dan nomornya.",
+      "Ayat: QS. Al-Baqarah: 255, 'Lā ta'khudzuhū sinatuw wa lā naum' (لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ), artinya 'Dia tidak mengantuk dan tidak tidur'. Cek teks dan terjemahnya, dan putuskan apakah sumbernya perlu disebut di narasi atau cukup di layar.",
+      "Judul: pastikan 'Kebelet Pipis Tengah Malam! …' tidak terasa clickbait dan sesuai dengan thumbnail.",
+      "Visual scene 3: pastikan animasi Mochi jatuh ke keranjang mainan tetap lembut, tidak terlalu ramai, dan tanpa suara keras."
+    ]
+  }
+}
