@@ -129,6 +129,10 @@ oleh template animasi Remotion milik channel.
     berhenti, badannya gemetar pelan dengan tetes air menetes dari bulunya, lalu mengeong lirih "meong..."; cocok
     di night-storm / rainy-window / house-front / yard saat Mochi tersesat kehujanan dan mencari jalan pulang;
     sekali jalan, pakai `at` supaya eongannya pas dengan kalimatnya; pakai expression "sad"),
+    `pawing-at-tv-screen` (Mochi melompat ke depan televisi, berdiri dengan kaki belakang dan menepuk-nepuk gambar
+    bola di layar dengan kaki depan, lalu duduk lagi dan memiringkan kepala dengan bingung karena bolanya tidak bisa
+    ditangkap; televisi dan tanda tanya kecil ikut tergambar, cocok di living-room saat Mochi ikut menonton; sekali
+    jalan, pakai `at` supaya tepukannya pas dengan kalimatnya; pakai expression "calm"),
     `covering-head-with-paws` (meringkuk di ujung kasur dengan ekor melingkar, pelan-pelan menutup kepalanya dengan
     kedua kaki depan seperti latihan berlindung saat gempa, sesekali mengangkat satu kaki dan mengintip lucu dari
     selanya; cocok di bedroom-night / bedroom-storm saat belajar berlindung waktu gempa atau saat Mochi takut;
