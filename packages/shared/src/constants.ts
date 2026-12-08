@@ -197,6 +197,9 @@ export const SCENE_PROPS = [
  * with him).
  * Mamas only: catching-falling-cake (a slice of cake pops out of an open cake box on a stool at his right, he quickly
  * holds out both hands and catches it before it falls, then lets out a long sigh of relief; box and cake drawn with him).
+ * Mamas only: putting-toys-in-box (squats down, picks his toys up off the floor one by one, a toy car, a block and a
+ * wooden elephant, and sets each neatly into a toy box at his right, then closes its lid and stands up smiling,
+ * satisfied; the toys and box are drawn with him).
  */
 export const ACTIONS = [
   'holding',
@@ -268,6 +271,7 @@ export const ACTIONS = [
   'peeking-into-box-sneakily',
   'knocking-door',
   'catching-falling-cake',
+  'putting-toys-in-box',
   'writing-schedule',
 ] as const;
 
