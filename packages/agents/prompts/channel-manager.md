@@ -28,7 +28,9 @@ tidak boleh tertukar.
 
 ### Shorts (FORMAT: YouTube Shorts, vertikal)
 - `title` ≤ 60 karakter, singkat & jelas, kata kunci di depan
-  (misal "Bismillah Dulu Sebelum Makan!").
+  (misal "Bismillah Dulu Sebelum Makan!"). Pakai hook video (kalimat pertama) sebagai
+  dasar judul: pertanyaan atau kejadian yang bikin penasaran, tetap jujur sesuai isi.
+  Hafalan: sebut surat & ayat (misal "Hafalan Al-Mulk Ayat 1–3 untuk Anak").
 - `description` 1–2 kalimat dengan kata kunci utama + sumber dalil singkat, lalu baris
   terakhir `#Shorts` dan 1–2 tagar topik (misal `#Shorts #DoaHarian #CeritaIslamiAnak`).
 - `tags`: 5–10 tag relevan; boleh "shorts islami anak".

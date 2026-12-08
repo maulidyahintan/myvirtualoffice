@@ -1,0 +1,236 @@
+{
+  "id": "ali-menandai-semua-kursi-kenapa-ya-kita--bfd4",
+  "created": "2026-11-30T08:28:35.357Z",
+  "modified": "2026-12-03T11:19:21.222Z",
+  "status": "needs_script_approval",
+  "idea": {
+    "title": "Ali Menandai Semua Kursi! Kenapa Ya Kita Bergeser Memberi Tempat untuk Teman?",
+    "series": "kenapa-ya",
+    "age": "7-10",
+    "moralMessage": "Kalau ada teman yang belum dapat tempat, kita bergeser dan melapangkan tempat, maka Allah akan melapangkan untuk kita. Dalil: QS. Al-Mujadilah: 11. Kita juga tidak menyuruh orang berdiri dari tempatnya, sesuai HR. al-Bukhari no. 6270 dan Muslim no. 2177. Ali menyadari kesalahannya, meminta maaf, lalu ikut bergeser.",
+    "format": "standard",
+    "reason": "Video Kabi 'Hazeem Tandai Semua Tempat Duduk!' mendapat 9.040 views/hari. Belum ada versi pendek dan tenang dengan ayat yang disebut lengkap. Ceritanya memakai Ali sebagai tokoh yang berbeda pendapat dengan Mamas, sesuai karakter channel. Latarnya kantin atau halaman sekolah. Formatnya standard supaya menambah jam tonton YPP, yang menurut laporan menjadi hambatan utama.",
+    "references": [
+      "https://www.youtube.com/watch?v=55FHlO6i9Lw",
+      "QS. Al-Mujadilah: 11",
+      "HR. al-Bukhari no. 6270; HR. Muslim no. 2177"
+    ]
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-11-30T08:28:35.357Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-03T11:15:32.723Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-03T11:15:33.418Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-03T11:16:41.925Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-03T11:16:42.436Z",
+      "by": "penulis",
+      "message": "Naskah 321 kata, kurang dari 350 kata — dikembangkan"
+    },
+    {
+      "time": "2026-12-03T11:16:42.437Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-03T11:17:44.972Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-03T11:17:45.500Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-03T11:18:17.200Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-03T11:18:17.638Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-2"
+    },
+    {
+      "time": "2026-12-03T11:18:48.659Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-03T11:18:49.116Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-03T11:19:20.769Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-03T11:19:21.222Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    }
+  ],
+  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "script": {
+    "title": "Ali Menandai Semua Tempat Duduk! Kenapa Ya Kita Bergeser untuk Teman?",
+    "summary": "Sore ini Ibu mendongeng di halaman rumah. Ali datang paling awal. Ia menaruh topi, botol, dan sandal di bangku panjang untuk Raka dan Bima yang belum datang. Akibatnya Salma tidak kebagian tempat. Mamas kesal dan menyuruh Ali berdiri, jadi keduanya berselisih dan Salma makin sungkan. Lalu Mochi melompat ke bangku, memakai tiga tempat sekaligus, dan pura-pura tidur saat Ali mencoba mengangkatnya. Semua tertawa. Ibu menjelaskan bahwa niat Mamas baik, tetapi caranya keliru. Rasulullah ﷺ melarang menyuruh orang berdiri dari tempat duduknya. Ibu juga membacakan QS. Al-Mujadilah: 11 bersama Mamas: kalau kita melapangkan tempat, Allah akan melapangkan untuk kita. Ibu memberi contoh penerapannya di masjid, kendaraan umum, dan kantin. Ali dan Mamas saling meminta maaf, lalu semua bergeser. Ternyata semua anak kebagian tempat, termasuk Raka dan Bima yang datang belakangan.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Assalamu'alaikum, adik-adik! Sore ini Ibu mau mendongeng di halaman rumah, dan teman-teman Mamas mulai berdatangan.",
+        "visualDirection": "Halaman rumah sore yang cerah, ada dua bangku panjang dan tikar; Ibu menyiapkan buku cerita, Mamas menyambut di dekat pagar."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Ali datang paling cepat. Ia menaruh topi, botol minum, dan sandal di sepanjang bangku. Sekarang bangkunya hampir penuh, padahal belum ada yang duduk. Mochi mengendus sandal itu, lalu bersin kecil.",
+        "visualDirection": "Ali bergegas menaruh topi, botol, dan sandal berjajar di bangku panjang; Mochi mengendus sandal lalu bersin kecil, bangku terlihat penuh barang tanpa orang."
+      },
+      {
+        "type": "story",
+        "speaker": "friend",
+        "narration": "Ini tempat buat Raka dan Bima. Mereka masih di jalan. Aku sudah janji sama mereka. Jangan ada yang duduk di sini, ya!",
+        "visualDirection": "Ali berdiri di depan bangku sambil merentangkan tangan seperti menjaga tempat."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ali, lihat itu. Salma belum dapat tempat. Dari tadi dia berdiri terus di dekat pagar.",
+        "visualDirection": "Mamas menunjuk ke arah pagar; Ali menoleh dengan gerak tubuh enggan."
+      },
+      {
+        "type": "story",
+        "speaker": "friend",
+        "narration": "Biar saja. Aku kan datang duluan. Siapa cepat, dia dapat!",
+        "visualDirection": "Ali melipat tangan dan duduk di ujung bangku, di samping barang-barangnya."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas jadi kesal. Ia memindahkan topi Ali, lalu berkata, \"Ali, kamu berdiri saja! Biar Salma yang duduk di situ.\" Ali cemberut dan tidak mau bergerak. Salma jadi makin sungkan dan mundur pelan-pelan.",
+        "visualDirection": "Mamas memegang topi Ali dengan gerak tubuh kesal, Ali memeluk lututnya di bangku dan memalingkan badan; area pagar tampak sepi di tepi bingkai."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Tiba-tiba Mochi melompat ke bangku. Botol Ali menggelinding pelan. Mochi meringkuk santai, memakai tiga tempat sekaligus. Ali mencoba mengangkatnya, tapi Mochi malah menggeliat dan pura-pura tidur. Ekornya bergoyang menutupi sandal Ali. Semua anak tertawa. Ali juga tersenyum sedikit.",
+        "visualDirection": "Mochi si kucing oranye meringkuk memanjang di bangku dan menggeliat saat Ali mencoba mengangkatnya, ekornya menutupi sandal; Ali dan Mamas tertawa kecil melihat Mochi, botol menggelinding ke rumput."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Lihat Mochi. Dia sendirian, tapi memakai banyak tempat. Kalau semua begitu, enak tidak?",
+        "visualDirection": "Ibu mendekat dengan lembut lalu berjongkok di dekat bangku, menghadap Mamas dan Ali sambil menunjuk Mochi."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Tidak enak, Bu. Tapi Ali yang salah. Aku cuma menyuruh dia berdiri supaya Salma bisa duduk. Aku kan mau menolong, Bu.",
+        "visualDirection": "Mamas menunduk sambil memegang topi Ali, gerak tubuhnya membela diri."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Niat Mas menolong Salma itu baik. Tapi caranya juga harus baik. Rasulullah ﷺ melarang menyuruh orang berdiri dari tempatnya. Lalu tempat itu diduduki orang lain. Beliau bersabda, \"Tetapi bergeserlah dan berlapang-lapanglah.\"",
+        "visualDirection": "Ibu duduk di tikar di antara Mamas dan Ali, berbicara pelan; cahaya sore lembut."
+      },
+      {
+        "type": "question",
+        "speaker": "narrator",
+        "narration": "Nah, adik-adik, menurut kalian, apa yang sebaiknya dilakukan Ali dan Mamas sekarang? Coba pikirkan dulu, ya.",
+        "visualDirection": "Bangku panjang tampak dari depan, Ali dan Mamas saling menoleh, Mochi masih tidur; suasana hening sejenak."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Allah juga sudah memberi tahu kita di dalam Al-Qur'an. Yuk, Mas, bacakan ayatnya.",
+        "visualDirection": "Ibu mengangguk ke Mamas; Mamas duduk tegak, bersiap membaca."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Yā ayyuhallażīna āmanū iżā qīla lakum tafassaḥū fil-majālisi fafsaḥū yafsaḥillāhu lakum.",
+        "visualDirection": "Mamas membaca dengan tenang di halaman sore, Ali mendengarkan; latar lembut tanpa gerakan ramai."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, wahai orang beriman, kalau diminta berlapang-lapang di tempat duduk, lapangkanlah. Maka Allah akan memberi kelapangan untukmu. Jadi kalau kita mau bergeser untuk teman, Allah akan melapangkan untuk kita. Bisa di masjid, di kendaraan umum, atau di kantin sekolah. Geser sedikit saja, teman sudah senang.",
+        "visualDirection": "Ibu menjelaskan sambil merentangkan tangan pelan, seperti memberi ruang; Mamas dan Ali mengangguk."
+      },
+      {
+        "type": "story",
+        "speaker": "friend",
+        "narration": "Maaf, Mamas. Maaf, Salma. Aku geser, ya. Barang-barangku kutaruh di bawah saja. Nanti Raka dan Bima juga bisa duduk kalau kita rapat sedikit.",
+        "visualDirection": "Ali menunduk, lalu memindahkan sandal dan botol ke bawah bangku dan bergeser memberi tempat; Salma tidak digambar, hanya disebut, berada di luar bingkai."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas juga berkata, \"Maaf juga, Ali. Tadi aku memaksamu berdiri.\" Semua bergeser sedikit, dan ternyata semua anak kebagian tempat. Tak lama, Raka dan Bima datang. Mereka langsung dapat tempat di samping Ali. Hati Ali terasa lapang dan senang. Mochi pindah ke pangkuan Mamas. Ingat ya, adik-adik, kalau ada teman yang belum dapat tempat, ayo bergeser dan lapangkan tempat. Wassalamu'alaikum!",
+        "visualDirection": "Mamas dan Ali duduk berdampingan dengan rukun di bangku, Mochi di pangkuan Mamas, Ibu membuka buku cerita di bawah langit sore; teman lain cukup tersirat di luar bingkai."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا قِيلَ لَكُمْ تَفَسَّحُوا فِي الْمَجَالِسِ فَافْسَحُوا يَفْسَحِ اللَّهُ لَكُمْ",
+        "latin": "Yā ayyuhallażīna āmanū iżā qīla lakum tafassaḥū fil-majālisi fafsaḥū yafsaḥillāhu lakum",
+        "translation": "Wahai orang-orang yang beriman, apabila dikatakan kepadamu, 'Berilah kelapangan di dalam majelis-majelis,' maka lapangkanlah, niscaya Allah akan memberi kelapangan untukmu.",
+        "source": "QS. Al-Mujadilah: 11 (bagian awal ayat)"
+      },
+      {
+        "type": "hadits",
+        "arabicText": "نَهَى النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَنْ يُقَامَ الرَّجُلُ مِنْ مَجْلِسِهِ وَيَجْلِسَ فِيهِ آخَرُ، وَلَكِنْ تَفَسَّحُوا وَتَوَسَّعُوا",
+        "translation": "Nabi ﷺ melarang seseorang disuruh berdiri dari tempat duduknya lalu orang lain duduk di tempat itu. (Beliau bersabda:) 'Tetapi bergeserlah dan berlapang-lapanglah.'",
+        "source": "HR. al-Bukhari no. 6270, dari Ibnu Umar radhiyallahu 'anhuma"
+      },
+      {
+        "type": "hadits",
+        "arabicText": "لَا يُقِيمُ الرَّجُلُ الرَّجُلَ مِنْ مَقْعَدِهِ ثُمَّ يَجْلِسُ فِيهِ، وَلَكِنْ تَفَسَّحُوا وَتَوَسَّعُوا",
+        "translation": "Janganlah seseorang menyuruh orang lain berdiri dari tempat duduknya lalu ia duduk di situ. Tetapi bergeserlah dan berlapang-lapanglah.",
+        "source": "HR. Muslim no. 2177, dari Ibnu Umar radhiyallahu 'anhuma"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Syariat sudah aman. Nabi ﷺ, sahabat, dan malaikat tidak digambarkan. Dalil dipilih dengan tepat. Lafaz HR. al-Bukhari 6270 ('…wa yajlisa fīhi ākhar') pas dengan kasus Mamas, yang menyuruh Ali berdiri supaya ORANG LAIN (Salma) bisa duduk.",
+      "Scene 10 (opsional, demi ketepatan makna): kalimat 'Rasulullah ﷺ melarang menyuruh orang berdiri dari tempatnya. Lalu tempat itu diduduki orang lain.' terpotong. Kalimat kedua bisa terdengar seperti pernyataan terpisah. Usulan: 'Rasulullah ﷺ melarang kita menyuruh orang berdiri. Supaya orang lain duduk di tempatnya.' Atau: 'Kita tidak boleh menyuruh teman berdiri, supaya orang lain duduk di situ.'",
+      "Scene 11 (opsional): pertanyaan interaktif datang tepat setelah Ibu menyebut 'bergeserlah', jadi jawabannya sudah ketahuan. Untuk usia 7–10, pertanyaan 'kenapa' akan lebih kuat. Contoh: 'Menurut kalian, kenapa menyuruh teman berdiri itu tidak baik, padahal niatnya menolong?' Pertanyaan juga bisa dipindah ke sebelum scene 10.",
+      "Scene 14 (opsional): kalimat 'Jadi kalau kita mau bergeser untuk teman, Allah akan melapangkan untuk kita.' berisi 13 kata, sedikit di atas batas 12. Bisa dipecah jadi: 'Kalau kita bergeser untuk teman, Allah melapangkan untuk kita.'",
+      "Lainnya sudah sesuai. Ayat dibaca oleh Mamas (scene 13). Bacaan Arab ada di scene sendiri, dan artinya baru disampaikan di scene 14. Perilaku negatif kedua anak, yaitu egois menandai tempat dan memaksa berdiri, berakhir dengan saling minta maaf. Momen lucu Mochi meredakan konflik. Jumlah kata 394, masih dalam batas. Salma, Raka, dan Bima hanya disebut di narasi, tidak digambar, dan tidak punya dialog langsung.",
+      "Catatan kecil: usia target 7–10, tapi tokohnya berusia 4–5 tahun. Ini wajar karena tokoh tetap channel. Diskusinya sudah cukup 'kenapa' untuk usia target."
+    ],
+    "humanCheck": [
+      "Dalil 1 – QS. Al-Mujadilah: 11 (bagian awal). Arab: يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا قِيلَ لَكُمْ تَفَسَّحُوا فِي الْمَجَالِسِ فَافْسَحُوا يَفْسَحِ اللَّهُ لَكُمْ. Latin di scene 13: 'Yā ayyuhallażīna āmanū iżā qīla lakum tafassaḥū fil-majālisi fafsaḥū yafsaḥillāhu lakum'. Cocokkan dengan mushaf. Pastikan juga potongan ayat berhenti di 'lakum' dan terjemah di scene 14 tidak menambah makna.",
+      "Dalil 2 – HR. al-Bukhari no. 6270, dari Ibnu Umar: نَهَى النَّبِيُّ ﷺ أَنْ يُقَامَ الرَّجُلُ مِنْ مَجْلِسِهِ وَيَجْلِسَ فِيهِ آخَرُ، وَلَكِنْ تَفَسَّحُوا وَتَوَسَّعُوا. Cek nomor hadits (penomoran Fath al-Bari, Kitab al-Isti'dzan) dan lafaznya.",
+      "Dalil 3 – HR. Muslim no. 2177, dari Ibnu Umar: لَا يُقِيمُ الرَّجُلُ الرَّجُلَ مِنْ مَقْعَدِهِ ثُمَّ يَجْلِسُ فِيهِ، وَلَكِنْ تَفَسَّحُوا وَتَوَسَّعُوا. Cek nomor (penomoran Fuad Abdul Baqi, Kitab as-Salam) dan lafaznya, termasuk riwayat mana yang memuat tambahan 'walakin tafassaḥū wa tawassa'ū'.",
+      "Scene 14 menerapkan ayat di luar majelis (masjid, kendaraan umum, kantin) dan menyebut 'Allah akan melapangkan untuk kita'. Pastikan Anda nyaman dengan perluasan makna 'majelis' ini sebagai pelajaran akhlak umum. Menurut saya ini wajar, tapi tetap perlu Anda putuskan.",
+      "Pengucapan TTS untuk latin ayat di scene 13 (huruf ḥ, ż, ā) perlu didengar ulang. Pastikan tidak ada kesalahan bacaan yang mengubah makna.",
+      "Cek hasil visual: Salma, Raka, Bima, dan 'semua anak' (scene 7 dan 16) tidak boleh ikut tergambar oleh generator gambar. Hanya Mamas, Ibu, Ali, dan Mochi yang boleh muncul."
+    ]
+  }
+}

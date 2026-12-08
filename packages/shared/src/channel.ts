@@ -217,6 +217,8 @@ const ACTION_PERFORMERS: Partial<Record<Action, readonly Character[]>> = {
   'chasing-leaf-over-fence': ['mochi'],
   'sneezing-and-rolling': ['mochi'],
   'wandering-lost': ['mochi'],
+  'dashing-under-desk': ['mochi'],
+  'covering-head-with-paws': ['mochi'],
   playing: ['mamas', 'mother', 'mochi', 'friend'],
   'wearing-backpack': CHILDREN,
   'hugging-knees': CHILDREN,
@@ -248,6 +250,9 @@ const ACTION_PERFORMERS: Partial<Record<Action, readonly Character[]>> = {
   'shaking-hands': ['mamas'],
   'lifting-water-dipper': ['mamas'],
   'yawning-wide': ['mamas'],
+  'watching-tv-hugging-pillow': ['mamas'],
+  'knocking-door': ['mamas'],
+  'catching-falling-cake': ['mamas'],
   // Ali is drawn inside Mamas's picture, on the other rope
   'tugging-swing-rope': ['mamas'],
   'covering-mouth-with-hand': ['mother', 'mamas'],

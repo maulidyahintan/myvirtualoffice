@@ -1,0 +1,38 @@
+{
+  "id": "ayat-kursi-sebelum-tidur-dijaga-allah-sa-7435",
+  "created": "2026-12-07T05:55:53.289Z",
+  "modified": "2026-12-07T05:55:53.296Z",
+  "status": "idea",
+  "idea": {
+    "title": "Ayat Kursi Sebelum Tidur: Dijaga Allah Sampai Pagi | Hafalan Anak",
+    "series": "hafalan",
+    "age": "1-10",
+    "moralMessage": "Sebelum tidur, kita baca Ayat Kursi. Allah yang tidak pernah mengantuk dan tidak pernah tidur menjaga kita, jadi tidak perlu takut gelap.",
+    "format": "short",
+    "reason": "Lanjutan langsung dari Shorts terbaik kita, 'Takut Gelap? Allah Tidak Pernah Tidur' (92% ditonton, 22 subscriber). Ayat 255 memuat kalimat 'la ta'khudzuhu sinatun wa la naum'. Pencarian 'ayat kursi' ramai (versi anak dari deenly kids 6 rb/hari), tapi hasilnya didominasi konten lucu 'pengusir hantu' tanpa dalil. Versi anak berbahasa Indonesia dengan arti masih kosong. Hafalan Ayat Kursi standard baru berstatus ide, sedangkan Shorts-nya belum ada.",
+    "references": [
+      "HR. Bukhari no. 2311 (juga no. 3275, 5010): siapa membaca Ayat Kursi saat hendak tidur, ada penjaga dari Allah dan setan tidak mendekat sampai pagi",
+      "QS. Al-Baqarah: 255",
+      "https://www.youtube.com/watch?v=syMFZMvJc5w (Ayatul Kursi for Kids, 6 rb views/hari, bahasa Inggris)",
+      "https://www.youtube.com/watch?v=MCceekJ2-f8 (konten lucu 'ayat kursi solusinya', 65 rb/hari: bukti permintaan tinggi)"
+    ],
+    "type": "memorization",
+    "hook": "Baca ayat ini sebelum tidur, dijaga Allah sampai pagi!",
+    "memorization": {
+      "surah": 2,
+      "surahName": "Al-Baqarah",
+      "verseFrom": 255,
+      "verseTo": 255,
+      "repetitions": 1,
+      "basmalah": false
+    }
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-12-07T05:55:53.289Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    }
+  ]
+}

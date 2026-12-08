@@ -85,6 +85,10 @@ oleh template animasi Remotion milik channel.
     `hiding-under-sofa` (berlari kecil lalu menyelinap ke bawah sofa, hanya ekor oranyenya yang mencuat dan
     bergetar pelan; sofanya ikut tergambar, paling cocok di living-room; untuk Mochi yang takut, malu, atau
     bermain petak umpet)
+    `dashing-under-desk` (terlonjak kaget, lalu berlari cepat tapi lembut menyelinap ke kolong meja belajar kayu dan
+    meringkuk di bawahnya, sesekali mencondongkan badan mengintip keluar; meja belajarnya ikut tergambar, cocok di
+    living-room / bedroom-night / library saat Mochi kaget oleh suara keras atau takut; sekali jalan, pakai `at`
+    supaya kagetnya pas dengan kalimatnya),
     menggendong Mochi dan tertawa geli), `hiding-behind-sofa` (melompat pelan ke balik sofa lalu bersembunyi,
     hanya ekornya yang mengembang menyembul dari balik sandaran dan bergoyang pelan; sofanya ikut tergambar,
     cocok di living-room saat Mochi takut, malu, atau bermain petak umpet; pakai `at` supaya lompatannya pas),
@@ -124,7 +128,11 @@ oleh template animasi Remotion milik channel.
     `wandering-lost` (Mochi yang basah kuyup berjalan pelan dengan bingung sambil menoleh ke kiri lalu ke kanan,
     berhenti, badannya gemetar pelan dengan tetes air menetes dari bulunya, lalu mengeong lirih "meong..."; cocok
     di night-storm / rainy-window / house-front / yard saat Mochi tersesat kehujanan dan mencari jalan pulang;
-    sekali jalan, pakai `at` supaya eongannya pas dengan kalimatnya; pakai expression "sad")
+    sekali jalan, pakai `at` supaya eongannya pas dengan kalimatnya; pakai expression "sad"),
+    `covering-head-with-paws` (meringkuk di ujung kasur dengan ekor melingkar, pelan-pelan menutup kepalanya dengan
+    kedua kaki depan seperti latihan berlindung saat gempa, sesekali mengangkat satu kaki dan mengintip lucu dari
+    selanya; cocok di bedroom-night / bedroom-storm saat belajar berlindung waktu gempa atau saat Mochi takut;
+    pakai `at` supaya kakinya terangkat pas dengan kalimatnya; pakai expression "calm")
 - Mamas/Mother/friend: `shouting` (berteriak: satu tangan di mulut, kepalan teracung; misal mengusir petir).
   Semua tokoh termasuk Mochi: `startled` (kaget: melompat lalu gemetar; cocok tepat saat petir menyambar).
 - Mamas saja: `scratching-head` (bingung: kepala miring sambil satu tangan menggaruk peci, tanda tanya kecil
@@ -220,6 +228,19 @@ oleh template animasi Remotion milik channel.
   beberapa kali dengan ceria sambil sedikit berjinjit; tampilkan `friend` di adegan supaya Mamas menghadapnya; pakai
   `at` supaya lambaiannya pas, expression "happy"). Cocok di playground, school-gate, atau yard-evening saat pamit
   pulang setelah bermain, sambil mengucap salam.
+- Mamas saja: `watching-tv-hugging-pillow` (duduk di sofa memeluk bantal di dada, asyik menonton televisi yang menyala
+  di sebelah kanannya, badan condong ke arah TV dan sesekali bergoyang kecil karena senang; sofa dan TV-nya IKUT
+  TERGAMBAR, expression "happy"). Cocok di living-room untuk cerita Mamas keasyikan menonton sampai lupa waktu
+  (misal lupa shalat atau dipanggil Ibu), sebelum belajar membagi waktu.
+- Mamas saja: `knocking-door` (berdiri di depan pintu kamar yang tertutup di sebelah kanannya, mengangkat tangan
+  kanan dan mengetuk pelan tiga kali dengan buku jari, "tok, tok, tok", sambil sedikit menunduk sopan, lalu
+  menurunkan tangan ke samping badan dan menunggu; pintunya IKUT TERGAMBAR, pakai `at` supaya ketukannya pas,
+  expression "calm"). Cocok di living-room untuk cerita adab meminta izin (mengetuk pintu dan mengucap salam)
+  sebelum masuk kamar Ibu atau Ayah.
+- Mamas saja: `catching-falling-cake` (sepotong kue terlempar keluar dari kotak kue terbuka di atas bangku kecil di
+  sebelah kanannya, Mamas cepat menjulurkan kedua tangan dan menangkapnya sebelum jatuh, lalu menghela napas lega;
+  kotak dan kuenya IKUT TERGAMBAR, expression "happy" atau "surprised"). Cocok di kitchen atau living-room untuk
+  cerita menjaga makanan agar tidak terbuang (mubazir), lalu bersyukur "Alhamdulillah".
 - **Aksi belum ada?** Kalau narasi menceritakan gerakan yang tidak ada di daftar aksi (misal Mamas merobek
   kertas, melempar bola ke atas, mengayuh sepeda), JANGAN diam-diam memakai aksi yang tidak cocok. Isi
   `requestedAction` di adegan itu: `name` = id kebab-case bahasa Inggris (misal "tearing-paper"), `character`,
@@ -295,5 +316,9 @@ oleh template animasi Remotion milik channel.
 
 ## Format Shorts (jika diminta FORMAT: YouTube Shorts)
 - Layar vertikal sempit: maksimal 2 karakter manusia per adegan (Mochi boleh jadi yang ketiga).
-- `screenText` ≤ 3 kata, dipakai di adegan pertama (hook) dan adegan terakhir (pesan).
+- Video langsung dibuka dengan adegan 1 (tanpa kartu intro), jadi adegan 1 adalah hook:
+  `screenText` WAJIB diisi dengan inti hook (≤ 4 kata, misal "Gelas pecah!" atau "Kenapa ya?"),
+  karakter sudah di tengah aksi/ekspresi yang jelas sejak frame pertama (kaget, penasaran,
+  senang), bukan baru masuk atau berdiri diam.
+- `screenText` ≤ 3 kata di adegan lain; dipakai juga di adegan terakhir (pesan).
 - Maksimal 2 background untuk seluruh video, kecuali cerita benar-benar pindah tempat.

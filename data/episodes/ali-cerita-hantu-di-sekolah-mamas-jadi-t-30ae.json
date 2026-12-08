@@ -1,8 +1,8 @@
 {
   "id": "ali-cerita-hantu-di-sekolah-mamas-jadi-t-30ae",
   "created": "2026-11-27T01:15:29.887Z",
-  "modified": "2026-11-27T01:15:29.887Z",
-  "status": "idea",
+  "modified": "2026-12-03T11:19:02.475Z",
+  "status": "scheduled",
   "idea": {
     "title": "Ali Cerita Hantu di Sekolah, Mamas Jadi Takut Malam! Ibu Ajarkan \"A'udzu bi Kalimatillahit Tammati\"",
     "series": "kisah-sebelum-tidur",
@@ -22,6 +22,1541 @@
       "time": "2026-11-27T01:15:29.887Z",
       "by": "riset",
       "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-11-27T10:26:02.326Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-11-27T10:26:03.419Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-11-27T10:26:56.078Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-27T10:26:56.579Z",
+      "by": "penulis",
+      "message": "Naskah 302 kata, kurang dari 350 kata — dikembangkan"
+    },
+    {
+      "time": "2026-11-27T10:26:56.582Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-11-27T10:28:01.141Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-27T10:28:01.616Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-11-27T10:28:03.630Z",
+      "by": "tulis",
+      "message": "Agen reviewer tidak mengembalikan JSON: You've hit your session limit · resets 6pm (Asia/Jakarta)"
+    },
+    {
+      "time": "2026-11-28T23:33:52.170Z",
+      "by": "pemilik",
+      "message": "Dipulihkan"
+    },
+    {
+      "time": "2026-11-28T23:34:46.534Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-11-28T23:34:47.803Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-11-28T23:35:04.182Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-28T23:35:30.174Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-28T23:35:30.542Z",
+      "by": "sutradara",
+      "message": "Adegan 2 butuh aksi baru \"making-scary-claws\" (Ali mengangkat kedua tangan setinggi bahu dengan jari ditekuk seperti cakar, mencondongkan badan ke depan sambil bercanda menakut-nakuti, lalu menggoyangkan jarinya pelan.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-28T23:35:30.543Z",
+      "by": "sutradara",
+      "message": "Adegan 8 butuh aksi baru \"nose-on-window\" (Mochi berdiri di ambang jendela kamar, menempelkan hidungnya ke kaca dengan penasaran sambil ekornya bergoyang pelan, lalu menoleh ke Mamas.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-28T23:35:30.545Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-11-28T23:48:38.835Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-28T23:48:40.052Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 15 adegan dengan suara AI gratis (adegan 11 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-11-28T23:48:48.870Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/15)"
+    },
+    {
+      "time": "2026-11-28T23:48:57.728Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/15)"
+    },
+    {
+      "time": "2026-11-28T23:49:17.742Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/15)"
+    },
+    {
+      "time": "2026-11-28T23:49:22.827Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (4/15)"
+    },
+    {
+      "time": "2026-11-28T23:49:36.938Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 5 diisi suara AI (5/15)"
+    },
+    {
+      "time": "2026-11-28T23:49:46.973Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 6 diisi suara AI (6/15)"
+    },
+    {
+      "time": "2026-11-28T23:49:56.926Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 7 diisi suara AI (7/15)"
+    },
+    {
+      "time": "2026-11-28T23:50:11.547Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 8 diisi suara AI (8/15)"
+    },
+    {
+      "time": "2026-11-28T23:50:19.061Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 9 diisi suara AI (9/15)"
+    },
+    {
+      "time": "2026-11-28T23:50:33.840Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 10 diisi suara AI (10/15)"
+    },
+    {
+      "time": "2026-11-28T23:50:42.088Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 12 diisi suara AI (11/15)"
+    },
+    {
+      "time": "2026-11-28T23:50:42.263Z",
+      "by": "pengisi-suara",
+      "message": "11 adegan diisi suara AI · berhenti: Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi hari ini pukul 15.00 WIB (±8 jam 9 menit lagi) · rekam sendiri adegan 11, 13, 14, 15, 16"
+    },
+    {
+      "time": "2026-12-01T06:00:20.482Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-01T06:00:21.658Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 4 adegan dengan suara AI gratis (adegan 11 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-01T06:01:09.700Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 13 diisi suara AI (1/4)"
+    },
+    {
+      "time": "2026-12-01T06:01:41.752Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 14 diisi suara AI (2/4)"
+    },
+    {
+      "time": "2026-12-01T06:01:52.255Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 15 diisi suara AI (3/4)"
+    },
+    {
+      "time": "2026-12-01T06:03:56.349Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 16 diisi suara AI (4/4)"
+    },
+    {
+      "time": "2026-12-01T06:03:56.350Z",
+      "by": "pengisi-suara",
+      "message": "4 adegan diisi suara AI · rekam sendiri adegan 11"
+    },
+    {
+      "time": "2026-12-03T04:48:36.970Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 11 diupload"
+    },
+    {
+      "time": "2026-12-03T04:48:43.328Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-03T04:48:44.911Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-03T04:58:01.825Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-03T10:50:29.342Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-05 16:00"
+    },
+    {
+      "time": "2026-12-03T10:50:30.026Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-03T10:51:06.775Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak\""
+    },
+    {
+      "time": "2026-12-03T10:51:06.776Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-05T09:00:00.000Z"
+    },
+    {
+      "time": "2026-12-03T10:51:06.778Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-12-03T10:51:53.537Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-12-05T09:00:00.000Z: https://www.facebook.com/1383005048238430/videos/1720991126110362"
+    },
+    {
+      "time": "2026-12-03T10:52:55.526Z",
+      "by": "pemilik",
+      "message": "Minta Shorts dari adegan 7, 8"
+    },
+    {
+      "time": "2026-12-03T10:52:58.131Z",
+      "by": "sutradara",
+      "message": "Menyiapkan Shorts dari adegan pilihan pemilik: 7, 8"
+    },
+    {
+      "time": "2026-12-03T10:53:08.411Z",
+      "by": "sutradara",
+      "message": "1 Shorts dibuat: takut-cerita-hantu-allah-lebih-kuat-dari-4ff1"
+    },
+    {
+      "time": "2026-12-03T11:06:09.549Z",
+      "by": "pemilik",
+      "message": "Minta Shorts dari adegan 10, 11, 12: doa ketika takut"
+    },
+    {
+      "time": "2026-12-03T11:06:12.867Z",
+      "by": "sutradara",
+      "message": "Menyiapkan Shorts dari adegan pilihan pemilik: 10, 11, 12"
+    },
+    {
+      "time": "2026-12-03T11:06:25.253Z",
+      "by": "sutradara",
+      "message": "1 Shorts dibuat: doa-ketika-takut-untuk-anak-a-udzu-bi-ka-f8ed"
+    },
+    {
+      "time": "2026-12-03T11:18:52.561Z",
+      "by": "pemilik",
+      "message": "Minta Shorts dari adegan 2, 4, 16"
+    },
+    {
+      "time": "2026-12-03T11:18:53.469Z",
+      "by": "sutradara",
+      "message": "Menyiapkan Shorts dari adegan pilihan pemilik: 2, 4, 16"
+    },
+    {
+      "time": "2026-12-03T11:19:02.475Z",
+      "by": "sutradara",
+      "message": "1 Shorts dibuat: doa-saat-takut-untuk-anak-mamas-takut-ce-89fe"
     }
+  ],
+  "statusNote": "Terjadwal tayang 2026-12-05T09:00:00.000Z",
+  "script": {
+    "title": "Mamas Takut Cerita Hantu dari Ali, Ibu Mengajarkan Doa \"A'udzu bi Kalimatillahit Tammati\"",
+    "summary": "Di halaman sekolah, Ali bercerita ada hantu di pohon dekat rumah Mamas. Malamnya Mamas tidak bisa tidur. Ia sudah menghitung domba dan bersembunyi di dalam selimut, tapi tetap takut. Mamas menjerit saat ada bayangan melompat, padahal itu cuma Mochi. Ibu mengajak Mamas melihat jendela bersama. Ibu menjelaskan bahwa cerita seram dibuat untuk menakut-nakuti dan Allah lebih kuat dari apa pun. Lalu Ibu mengajarkan doa perlindungan dari HR. Muslim no. 2708. Besok paginya, Ali sadar ceritanya membuat teman takut. Ali meminta maaf dan berjanji bercerita yang lucu saja. Mamas memaafkannya.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Assalamu'alaikum, adik-adik! Siang itu, di halaman sekolah, Ali mendekati Mamas sambil berbisik dengan suara seram.",
+        "visualDirection": "school-yard siang yang cerah; Ali mencondongkan badan ke arah Mamas seperti mau berbisik."
+      },
+      {
+        "type": "story",
+        "speaker": "friend",
+        "narration": "Mas, tahu tidak? Katanya, di pohon dekat rumahmu ada hantu tinggi. Matanya merah. Kalau malam, dia mengintip lewat jendela. Hiii!",
+        "visualDirection": "school-yard; Ali mengangkat kedua tangan seperti cakar sambil bercanda, sedangkan Mamas mundur sedikit dengan bahu tegang."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Ali tertawa, tapi Mamas diam saja. Sepanjang jalan pulang, Mamas terus melirik pohon besar dekat rumah. Malamnya, lampu kamar sudah redup. Angin bertiup pelan. Daun pohon di luar berbunyi, sreek… sreek… Mamas jadi teringat cerita Ali. Mamas mencoba menghitung domba. Satu, dua, tiga, empat, lima… Tapi matanya tetap tidak mau terpejam.",
+        "visualDirection": "bedroom-night; Mamas berbaring di kasur sambil memeluk guling dan melirik ke jendela yang memperlihatkan bayangan daun bergoyang."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ibuuu! Ada hantu di jendela! Mamas takut!",
+        "visualDirection": "bedroom-night; Mamas menarik selimut sampai menutupi kepala, dan selimutnya sedikit gemetar."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Tiba-tiba ada bayangan melompat ke kasur. Hup! Mamas menjerit. Ternyata… itu Mochi! Mochi malah menguap lebar, lalu tidur di atas bantal Mamas. Ekornya mengibas-ngibas pipi Mamas. Geli!",
+        "visualDirection": "bedroom-night; Mochi mendarat di kasur, menguap, lalu meringkuk di bantal sambil ekornya menyapu pipi Mamas yang mengintip dari balik selimut."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Mas, itu cuma Mochi. Bunyi sreek tadi suara daun yang tertiup angin. Sini, peluk Ibu dulu. Kenapa Mamas takut sekali, Sayang? Biasanya Mamas berani.",
+        "visualDirection": "bedroom-night; Ibu masuk membawa lampu kecil yang hangat, lalu duduk di tepi kasur dan memeluk Mamas."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Kata Ali, ada hantu di pohon kita, Bu. Mamas sudah tutup mata kuat-kuat. Mamas juga sudah sembunyi di dalam selimut. Tapi malah makin kebayang terus. Mamas mau tidur pakai lampu terang saja, Bu.",
+        "visualDirection": "bedroom-night; Mamas duduk memeluk lutut di samping Ibu, dan Mochi mendengkur di bantal."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Cerita seperti itu dibuat untuk menakut-nakuti, Mas. Yuk, kita lihat jendela bersama. Tuh, pohonnya cuma berisi daun dan sarang burung. Lihat, Mochi saja berani menempelkan hidung ke kaca. Ibu melihat pohon itu setiap hari. Ingat, Allah yang menciptakan semuanya. Allah lebih kuat dari apa pun.",
+        "visualDirection": "bedroom-night; Ibu dan Mamas berdiri di dekat jendela, Mochi menempelkan hidung ke kaca, dan di luar terlihat pohon biasa di bawah sinar bulan."
+      },
+      {
+        "type": "question",
+        "speaker": "narrator",
+        "narration": "Adik-adik, kalau kita takut di malam hari, apa yang sebaiknya kita lakukan? Coba pikirkan dulu, ya…",
+        "visualDirection": "bedroom-night; gambar diam pada Mamas dan Ibu yang duduk berdua, dengan suasana tenang memberi jeda berpikir."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Kalau takut, kita minta perlindungan kepada Allah. Rasulullah ﷺ mengajarkan doa pendek. Siapa yang singgah di suatu tempat lalu membacanya, tidak ada yang membahayakannya sampai ia pergi dari tempat itu. Kita juga boleh membacanya kapan pun merasa takut. Yuk, ikuti Ibu pelan-pelan.",
+        "visualDirection": "bedroom-night; Ibu menggenggam tangan Mamas, dan Mamas mengangguk sambil menyimak."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "A'ūdzu bikalimātillāhit tāmmāti min syarri mā khalaq.",
+        "visualDirection": "bedroom-night; Mamas menengadahkan tangan dengan khusyuk, dan cahaya lampu kecil terasa hangat."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, aku berlindung dengan kalimat-kalimat Allah yang sempurna dari keburukan makhluk yang Dia ciptakan. Jadi, Mamas tidak sendirian. Allah selalu menjaga Mamas.",
+        "visualDirection": "bedroom-night; Ibu tersenyum lembut, dan bahu Mamas tampak lebih santai."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Hati Mamas jadi tenang. Mamas pun tertidur nyenyak di samping Mochi. Besok paginya, mata Mamas masih agak mengantuk. Di gerbang sekolah, Mamas bercerita kepada Ali. Semalam ia sangat ketakutan, sampai menjerit karena Mochi.",
+        "visualDirection": "Mamas tidur pulas bersama Mochi di bedroom-night, lalu berganti ke school-gate pagi saat Mamas berbicara dengan Ali."
+      },
+      {
+        "type": "story",
+        "speaker": "friend",
+        "narration": "Wah, maaf ya, Mas. Aku cuma bercanda. Ternyata cerita seram bisa membuat teman takut. Itu tidak baik. Aku tidak mau cerita begitu lagi. Besok aku cerita yang lucu saja, ya.",
+        "visualDirection": "school-gate pagi; Ali menunduk menyesal dan mengulurkan tangan kepada Mamas."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Iya, Ali, aku maafkan. Ceritakan tentang Mochi saja, lucu! Kalau kamu takut, baca doa dari Ibuku, ya. Nanti aku ajari pelan-pelan. Allah pasti menjaga kita.",
+        "visualDirection": "school-gate pagi; Mamas menyambut uluran tangan Ali, lalu keduanya berjalan masuk sekolah bersama."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Adik-adik, jangan sebarkan cerita seram, ya, karena bisa membuat teman takut. Lebih baik ceritakan hal yang lucu dan baik. Kalau ada teman bercerita seram, bilang baik-baik, \"Jangan, ya, aku jadi takut.\" Kalau takut, ingat Allah dan baca doanya. Wassalamu'alaikum!",
+        "visualDirection": "school-yard pagi yang cerah dan tenang; Mamas dan Ali melambaikan tangan berdua."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "hadits",
+        "arabicText": "مَنْ نَزَلَ مَنْزِلًا ثُمَّ قَالَ: أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ، لَمْ يَضُرَّهُ شَيْءٌ حَتَّى يَرْتَحِلَ مِنْ مَنْزِلِهِ ذَلِكَ",
+        "latin": "Man nazala manzilan tsumma qāla: a'ūdzu bikalimātillāhit tāmmāti min syarri mā khalaq, lam yadhurrahu syai'un hattā yartahila min manzilihi dzālik.",
+        "translation": "Barang siapa singgah di suatu tempat lalu mengucapkan, 'Aku berlindung dengan kalimat-kalimat Allah yang sempurna dari keburukan makhluk yang Dia ciptakan', tidak ada sesuatu pun yang membahayakannya sampai ia pergi dari tempat itu.",
+        "source": "HR. Muslim no. 2708, dari Khaulah binti Hakim radhiyallahu 'anha"
+      },
+      {
+        "type": "doa",
+        "arabicText": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
+        "latin": "A'ūdzu bikalimātillāhit tāmmāti min syarri mā khalaq.",
+        "translation": "Aku berlindung dengan kalimat-kalimat Allah yang sempurna dari keburukan makhluk yang Dia ciptakan.",
+        "source": "HR. Muslim no. 2708"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Assalamu'alaikum, adik-adik! Siang itu, di halaman sekolah, Ali mendekati Mamas sambil berbisik dengan suara seram.",
+      "background": "school-yard",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "happy",
+      "screenText": "Cerita Seram Ali",
+      "actions": [
+        {
+          "character": "friend",
+          "action": "approaching",
+          "at": "Ali mendekati"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "berbisik"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "friend",
+      "narration": "Mas, tahu tidak? Katanya, di pohon dekat rumahmu ada hantu tinggi. Matanya merah. Kalau malam, dia mengintip lewat jendela. Hiii!",
+      "background": "school-yard",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "thinking",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "startled",
+          "at": "Hiii"
+        }
+      ],
+      "requestedAction": {
+        "name": "making-scary-claws",
+        "character": "friend",
+        "description": "Ali mengangkat kedua tangan setinggi bahu dengan jari ditekuk seperti cakar, mencondongkan badan ke depan sambil bercanda menakut-nakuti, lalu menggoyangkan jarinya pelan."
+      },
+      "moods": [
+        {
+          "character": "friend",
+          "expression": "happy"
+        },
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Hiii"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Ali tertawa, tapi Mamas diam saja. Sepanjang jalan pulang, Mamas terus melirik pohon besar dekat rumah. Malamnya, lampu kamar sudah redup. Angin bertiup pelan. Daun pohon di luar berbunyi, sreek… sreek… Mamas jadi teringat cerita Ali. Mamas mencoba menghitung domba. Satu, dua, tiga, empat, lima… Tapi matanya tetap tidak mau terpejam.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mamas",
+          "action": "rolling-in-bed",
+          "at": "Mamas mencoba"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "yard",
+          "at": "Sepanjang jalan pulang",
+          "until": "Malamnya"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad",
+          "at": "teringat"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ibuuu! Ada hantu di jendela! Mamas takut!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "surprised",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "shouting"
+        },
+        {
+          "character": "mamas",
+          "action": "hiding-under-blanket",
+          "at": "Mamas takut"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Tiba-tiba ada bayangan melompat ke kasur. Hup! Mamas menjerit. Ternyata… itu Mochi! Mochi malah menguap lebar, lalu tidur di atas bantal Mamas. Ekornya mengibas-ngibas pipi Mamas. Geli!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "surprised",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hiding-under-blanket"
+        },
+        {
+          "character": "mamas",
+          "action": "startled",
+          "at": "Mamas menjerit"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Tiba-tiba"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping",
+          "at": "Mochi malah"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Geli"
+        },
+        {
+          "character": "mochi",
+          "expression": "calm",
+          "at": "Mochi malah"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Mas, itu cuma Mochi. Bunyi sreek tadi suara daun yang tertiup angin. Sini, peluk Ibu dulu. Kenapa Mamas takut sekali, Sayang? Biasanya Mamas berani.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "approaching"
+        },
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Sini, peluk"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Kata Ali, ada hantu di pohon kita, Bu. Mamas sudah tutup mata kuat-kuat. Mamas juga sudah sembunyi di dalam selimut. Tapi malah makin kebayang terus. Mamas mau tidur pakai lampu terang saja, Bu.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "sad",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Cerita seperti itu dibuat untuk menakut-nakuti, Mas. Yuk, kita lihat jendela bersama. Tuh, pohonnya cuma berisi daun dan sarang burung. Lihat, Mochi saja berani menempelkan hidung ke kaca. Ibu melihat pohon itu setiap hari. Ingat, Allah yang menciptakan semuanya. Allah lebih kuat dari apa pun.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Allah Maha Kuat",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Lihat, Mochi"
+        },
+        {
+          "character": "mother",
+          "action": "holding-shoulders",
+          "at": "Ingat, Allah"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "yard-evening",
+          "at": "Tuh, pohonnya",
+          "until": "Lihat, Mochi"
+        }
+      ],
+      "requestedAction": {
+        "name": "nose-on-window",
+        "character": "mochi",
+        "description": "Mochi berdiri di ambang jendela kamar, menempelkan hidungnya ke kaca dengan penasaran sambil ekornya bergoyang pelan, lalu menoleh ke Mamas."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Allah lebih kuat"
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "speaker": "narrator",
+      "narration": "Adik-adik, kalau kita takut di malam hari, apa yang sebaiknya kita lakukan? Coba pikirkan dulu, ya…",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "thinking",
+      "screenText": "Takut di malam hari?",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Kalau takut, kita minta perlindungan kepada Allah. Rasulullah ﷺ mengajarkan doa pendek. Siapa yang singgah di suatu tempat lalu membacanya, tidak ada yang membahayakannya sampai ia pergi dari tempat itu. Kita juga boleh membacanya kapan pun merasa takut. Yuk, ikuti Ibu pelan-pelan.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "Minta perlindungan Allah",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "A'ūdzu bikalimātillāhit tāmmāti min syarri mā khalaq.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
+        "latin": "A'ūdzu bikalimātillāhit tāmmāti min syarri mā khalaq.",
+        "meaning": "Aku berlindung dengan kalimat-kalimat Allah yang sempurna dari keburukan makhluk yang Dia ciptakan. (HR. Muslim no. 2708)"
+      },
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya, aku berlindung dengan kalimat-kalimat Allah yang sempurna dari keburukan makhluk yang Dia ciptakan. Jadi, Mamas tidak sendirian. Allah selalu menjaga Mamas.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Allah selalu menjaga",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Jadi, Mamas"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Allah selalu"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "tidak sendirian"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Hati Mamas jadi tenang. Mamas pun tertidur nyenyak di samping Mochi. Besok paginya, mata Mamas masih agak mengantuk. Di gerbang sekolah, Mamas bercerita kepada Ali. Semalam ia sangat ketakutan, sampai menjerit karena Mochi.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "falling-asleep"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "dawn",
+          "at": "Besok paginya",
+          "until": "Di gerbang sekolah"
+        },
+        {
+          "background": "school-gate",
+          "at": "Di gerbang sekolah"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "friend",
+      "narration": "Wah, maaf ya, Mas. Aku cuma bercanda. Ternyata cerita seram bisa membuat teman takut. Itu tidak baik. Aku tidak mau cerita begitu lagi. Besok aku cerita yang lucu saja, ya.",
+      "background": "school-gate",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "calm",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "wearing-backpack"
+        },
+        {
+          "character": "friend",
+          "action": "wearing-backpack"
+        }
+      ],
+      "moods": [
+        {
+          "character": "friend",
+          "expression": "sad"
+        },
+        {
+          "character": "friend",
+          "expression": "happy",
+          "at": "Besok aku"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Iya, Ali, aku maafkan. Ceritakan tentang Mochi saja, lucu! Kalau kamu takut, baca doa dari Ibuku, ya. Nanti aku ajari pelan-pelan. Allah pasti menjaga kita.",
+      "background": "school-gate",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "happy",
+      "screenText": "Saling memaafkan",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "shaking-hands",
+          "at": "aku maafkan"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Adik-adik, jangan sebarkan cerita seram, ya, karena bisa membuat teman takut. Lebih baik ceritakan hal yang lucu dan baik. Kalau ada teman bercerita seram, bilang baik-baik, \"Jangan, ya, aku jadi takut.\" Kalau takut, ingat Allah dan baca doanya. Wassalamu'alaikum!",
+      "background": "school-yard",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "happy",
+      "screenText": "Takut? Ingat Allah",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "waving-goodbye",
+          "at": "Wassalamu'alaikum"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Doa Saat Takut Malam Hari | Mamas Takut Cerita Hantu dari Ali",
+    "description": "Doa saat takut di malam hari untuk anak: Mamas tidak bisa tidur karena cerita hantu dari Ali, lalu Ibu mengajarkan doa perlindungan dari HR. Muslim.\n\nDi halaman sekolah, Ali bercerita ada hantu di pohon dekat rumah Mamas. Malamnya Mamas tidak bisa tidur. Ia bahkan menjerit karena ada bayangan melompat, padahal itu cuma Mochi. Ibu mengajak Mamas melihat jendela bersama dan mengingatkan bahwa Allah lebih kuat dari apa pun. Besok paginya, Ali meminta maaf dan Mamas memaafkannya.\n\nPelajaran hari ini:\n• Kalau takut, mintalah perlindungan kepada Allah dan baca doanya.\n• Jangan menyebarkan cerita seram yang membuat teman takut.\n• Berani meminta maaf dan mau memaafkan teman.\n\nDoa yang diajarkan:\nأَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ\nA'ūdzu bikalimātillāhit tāmmāti min syarri mā khalaq.\n\"Aku berlindung dengan kalimat-kalimat Allah yang sempurna dari keburukan makhluk yang Dia ciptakan.\"\n(HR. Muslim no. 2708, dari Khaulah binti Hakim radhiyallahu 'anha)\n\nAyah dan Bunda, yuk temani si kecil menonton dan menghafal doa ini bersama sebelum tidur. Tonton juga kisah sebelum tidur Mamas lainnya di Tasnie Office.\n\n#KisahSebelumTidur #DoaHarian #CeritaIslamiAnak",
+    "tags": [
+      "doa saat takut",
+      "doa saat takut untuk anak",
+      "doa perlindungan anak",
+      "a'udzu bikalimatillahit tammati",
+      "kisah sebelum tidur",
+      "cerita sebelum tidur anak muslim",
+      "cerita islami anak",
+      "doa harian anak",
+      "anak takut tidur malam",
+      "jangan cerita seram",
+      "belajar memaafkan teman",
+      "cerita anak islami bahasa indonesia",
+      "Mamas dan Ibu",
+      "Tasnie Office"
+    ],
+    "thumbnailText": "Takut? Baca Doa Ini"
+  },
+  "audioPerScene": [
+    "audio/ali-cerita-hantu-di-sekolah-mamas-jadi-t-30ae-adegan-1-ai-mx12a7hg.wav",
+    "audio/ali-cerita-hantu-di-sekolah-mamas-jadi-t-30ae-adegan-2-ai-mx12aebj.wav",
+    "audio/ali-cerita-hantu-di-sekolah-mamas-jadi-t-30ae-adegan-3-ai-mx12atrd.wav",
+    "audio/ali-cerita-hantu-di-sekolah-mamas-jadi-t-30ae-adegan-4-ai-mx12axoq.wav",
+    "audio/ali-cerita-hantu-di-sekolah-mamas-jadi-t-30ae-adegan-5-ai-mx12b8ko.wav",
+    "audio/ali-cerita-hantu-di-sekolah-mamas-jadi-t-30ae-adegan-6-ai-mx12bgbd.wav",
+    "audio/ali-cerita-hantu-di-sekolah-mamas-jadi-t-30ae-adegan-7-ai-mx12bnzx.wav",
+    "audio/ali-cerita-hantu-di-sekolah-mamas-jadi-t-30ae-adegan-8-ai-mx12bz9y.wav",
+    "audio/ali-cerita-hantu-di-sekolah-mamas-jadi-t-30ae-adegan-9-ai-mx12c52s.wav",
+    "audio/ali-cerita-hantu-di-sekolah-mamas-jadi-t-30ae-adegan-10-ai-mx12cgha.wav",
+    "audio/ali-cerita-hantu-di-sekolah-mamas-jadi-t-30ae-adegan-11-mx72r5up.mp3",
+    "audio/ali-cerita-hantu-di-sekolah-mamas-jadi-t-30ae-adegan-12-ai-mx12cmud.wav",
+    "audio/ali-cerita-hantu-di-sekolah-mamas-jadi-t-30ae-adegan-13-ai-mx4agr41.wav",
+    "audio/ali-cerita-hantu-di-sekolah-mamas-jadi-t-30ae-adegan-14-ai-mx4ahfuc.wav",
+    "audio/ali-cerita-hantu-di-sekolah-mamas-jadi-t-30ae-adegan-15-ai-mx4ahny5.wav",
+    "audio/ali-cerita-hantu-di-sekolah-mamas-jadi-t-30ae-adegan-16-ai-mx4akbp6.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/ali-cerita-hantu-di-sekolah-mamas-jadi-t-30ae-adegan-1-ai-mx12a7hg.wav": "gemini-2.5-flash-preview-tts",
+    "audio/ali-cerita-hantu-di-sekolah-mamas-jadi-t-30ae-adegan-2-ai-mx12aebj.wav": "gemini-2.5-flash-preview-tts",
+    "audio/ali-cerita-hantu-di-sekolah-mamas-jadi-t-30ae-adegan-3-ai-mx12atrd.wav": "gemini-2.5-flash-preview-tts",
+    "audio/ali-cerita-hantu-di-sekolah-mamas-jadi-t-30ae-adegan-4-ai-mx12axoq.wav": "gemini-2.5-flash-preview-tts",
+    "audio/ali-cerita-hantu-di-sekolah-mamas-jadi-t-30ae-adegan-5-ai-mx12b8ko.wav": "gemini-2.5-flash-preview-tts",
+    "audio/ali-cerita-hantu-di-sekolah-mamas-jadi-t-30ae-adegan-6-ai-mx12bgbd.wav": "gemini-2.5-flash-preview-tts",
+    "audio/ali-cerita-hantu-di-sekolah-mamas-jadi-t-30ae-adegan-7-ai-mx12bnzx.wav": "gemini-2.5-flash-preview-tts",
+    "audio/ali-cerita-hantu-di-sekolah-mamas-jadi-t-30ae-adegan-8-ai-mx12bz9y.wav": "gemini-2.5-flash-preview-tts",
+    "audio/ali-cerita-hantu-di-sekolah-mamas-jadi-t-30ae-adegan-9-ai-mx12c52s.wav": "gemini-2.5-flash-preview-tts",
+    "audio/ali-cerita-hantu-di-sekolah-mamas-jadi-t-30ae-adegan-10-ai-mx12cgha.wav": "gemini-2.5-flash-preview-tts",
+    "audio/ali-cerita-hantu-di-sekolah-mamas-jadi-t-30ae-adegan-12-ai-mx12cmud.wav": "gemini-2.5-flash-preview-tts",
+    "audio/ali-cerita-hantu-di-sekolah-mamas-jadi-t-30ae-adegan-13-ai-mx4agr41.wav": "gemini-2.5-flash-preview-tts",
+    "audio/ali-cerita-hantu-di-sekolah-mamas-jadi-t-30ae-adegan-14-ai-mx4ahfuc.wav": "gemini-2.5-flash-preview-tts",
+    "audio/ali-cerita-hantu-di-sekolah-mamas-jadi-t-30ae-adegan-15-ai-mx4ahny5.wav": "gemini-2.5-flash-preview-tts",
+    "audio/ali-cerita-hantu-di-sekolah-mamas-jadi-t-30ae-adegan-16-ai-mx4akbp6.wav": "gemini-2.5-flash-preview-tts"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/ali-cerita-hantu-di-sekolah-mamas-jadi-t-30ae-gabung.wav",
+  "render": {
+    "video": "ali-cerita-hantu-di-sekolah-mamas-jadi-t-30ae.mp4",
+    "thumbnail": "ali-cerita-hantu-di-sekolah-mamas-jadi-t-30ae.png",
+    "scenes": [
+      {
+        "start": 5,
+        "duration": 15.033333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.253771,
+              "end": 4.044042
+            },
+            {
+              "start": 5.47175,
+              "end": 5.993042
+            },
+            {
+              "start": 7.890792,
+              "end": 8.557646
+            },
+            {
+              "start": 10.7,
+              "end": 11.261042
+            }
+          ],
+          "seconds": 14.45
+        }
+      },
+      {
+        "start": 20.033333333333335,
+        "duration": 14.9,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0.643958,
+              "end": 1.074958
+            },
+            {
+              "start": 1.804604,
+              "end": 2.409833
+            },
+            {
+              "start": 3.164167,
+              "end": 3.542437
+            },
+            {
+              "start": 6.777042,
+              "end": 7.414542
+            },
+            {
+              "start": 8.798896,
+              "end": 9.47075
+            },
+            {
+              "start": 12.844979,
+              "end": 13.269833
+            }
+          ],
+          "seconds": 14.29
+        }
+      },
+      {
+        "start": 34.93333333333333,
+        "duration": 51.766666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.668708,
+              "end": 2.356625
+            },
+            {
+              "start": 3.991687,
+              "end": 5.894979
+            },
+            {
+              "start": 7.421521,
+              "end": 8.072021
+            },
+            {
+              "start": 10.887271,
+              "end": 13.517812
+            },
+            {
+              "start": 14.326771,
+              "end": 14.946
+            },
+            {
+              "start": 16.437938,
+              "end": 17.909583
+            },
+            {
+              "start": 19.507625,
+              "end": 20.840479
+            },
+            {
+              "start": 22.739667,
+              "end": 23.596896
+            },
+            {
+              "start": 24.06925,
+              "end": 25.475625
+            },
+            {
+              "start": 26.00175,
+              "end": 27.677917
+            },
+            {
+              "start": 29.794583,
+              "end": 32.115187
+            },
+            {
+              "start": 34.027437,
+              "end": 35.8705
+            },
+            {
+              "start": 36.567917,
+              "end": 38.838979
+            },
+            {
+              "start": 39.398042,
+              "end": 41.210708
+            },
+            {
+              "start": 41.793208,
+              "end": 43.588167
+            },
+            {
+              "start": 44.068125,
+              "end": 45.911021
+            },
+            {
+              "start": 46.405062,
+              "end": 48.209771
+            },
+            {
+              "start": 50.745875,
+              "end": 51.162
+            }
+          ],
+          "seconds": 51.16
+        }
+      },
+      {
+        "start": 86.7,
+        "duration": 6.733333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.994396,
+              "end": 4.416396
+            }
+          ],
+          "seconds": 6.15
+        }
+      },
+      {
+        "start": 93.43333333333334,
+        "duration": 29.5,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.359021,
+              "end": 1.815125
+            },
+            {
+              "start": 5.341792,
+              "end": 6.069521
+            },
+            {
+              "start": 6.214688,
+              "end": 7.557542
+            },
+            {
+              "start": 8.860604,
+              "end": 10.705937
+            },
+            {
+              "start": 11.663417,
+              "end": 12.149667
+            },
+            {
+              "start": 13.373271,
+              "end": 14.828479
+            },
+            {
+              "start": 17.3715,
+              "end": 18.41425
+            },
+            {
+              "start": 21.713437,
+              "end": 23.0915
+            },
+            {
+              "start": 26.551771,
+              "end": 27.675187
+            },
+            {
+              "start": 28.426813,
+              "end": 28.881
+            }
+          ],
+          "seconds": 28.88
+        }
+      },
+      {
+        "start": 122.93333333333334,
+        "duration": 18.166666666666668,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0.987375,
+              "end": 1.3465
+            },
+            {
+              "start": 3.007958,
+              "end": 3.842667
+            },
+            {
+              "start": 8.046104,
+              "end": 8.878708
+            },
+            {
+              "start": 11.128083,
+              "end": 12.068354
+            },
+            {
+              "start": 14.490521,
+              "end": 15.213896
+            }
+          ],
+          "seconds": 17.57
+        }
+      },
+      {
+        "start": 141.1,
+        "duration": 24.133333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 5.255542,
+              "end": 5.866646
+            },
+            {
+              "start": 9.558438,
+              "end": 10.351146
+            },
+            {
+              "start": 14.300667,
+              "end": 15.033354
+            },
+            {
+              "start": 18.958813,
+              "end": 19.610583
+            }
+          ],
+          "seconds": 23.55
+        }
+      },
+      {
+        "start": 165.23333333333332,
+        "duration": 34,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 4.891417,
+              "end": 5.758188
+            },
+            {
+              "start": 6.148917,
+              "end": 6.640896
+            },
+            {
+              "start": 8.401354,
+              "end": 9.930458
+            },
+            {
+              "start": 10.552125,
+              "end": 11.087771
+            },
+            {
+              "start": 14.335396,
+              "end": 15.519604
+            },
+            {
+              "start": 16.683875,
+              "end": 17.197375
+            },
+            {
+              "start": 20.416083,
+              "end": 21.928333
+            },
+            {
+              "start": 24.414062,
+              "end": 25.782104
+            },
+            {
+              "start": 26.623896,
+              "end": 27.179729
+            },
+            {
+              "start": 29.582062,
+              "end": 30.930187
+            }
+          ],
+          "seconds": 33.38
+        }
+      },
+      {
+        "start": 199.23333333333332,
+        "duration": 15,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.068771,
+              "end": 1.875854
+            },
+            {
+              "start": 4.605917,
+              "end": 5.323396
+            },
+            {
+              "start": 8.175604,
+              "end": 9.419208
+            }
+          ],
+          "seconds": 11.41
+        }
+      },
+      {
+        "start": 214.23333333333332,
+        "duration": 30.6,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.701062,
+              "end": 2.126583
+            },
+            {
+              "start": 5.342729,
+              "end": 6.350354
+            },
+            {
+              "start": 11.682333,
+              "end": 12.889792
+            },
+            {
+              "start": 17.16675,
+              "end": 17.575
+            },
+            {
+              "start": 19.542521,
+              "end": 19.935375
+            },
+            {
+              "start": 22.256625,
+              "end": 23.379812
+            },
+            {
+              "start": 27.012833,
+              "end": 27.918062
+            }
+          ],
+          "seconds": 29.99
+        }
+      },
+      {
+        "start": 244.83333333333334,
+        "duration": 5.633333333333334,
+        "speechAlignment": {
+          "pauses": [],
+          "seconds": 5.04
+        }
+      },
+      {
+        "start": 250.46666666666667,
+        "duration": 17.666666666666668,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.267646,
+              "end": 1.738625
+            },
+            {
+              "start": 14.079875,
+              "end": 14.586917
+            }
+          ],
+          "seconds": 17.05
+        }
+      },
+      {
+        "start": 268.1333333333333,
+        "duration": 25.833333333333332,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.904604,
+              "end": 3.678937
+            },
+            {
+              "start": 7.281208,
+              "end": 8.531854
+            },
+            {
+              "start": 9.688208,
+              "end": 10.390458
+            },
+            {
+              "start": 12.823396,
+              "end": 13.907125
+            },
+            {
+              "start": 15.149979,
+              "end": 15.790708
+            },
+            {
+              "start": 17.963333,
+              "end": 19.02775
+            },
+            {
+              "start": 21.728979,
+              "end": 22.405083
+            }
+          ],
+          "seconds": 25.25
+        }
+      },
+      {
+        "start": 293.96666666666664,
+        "duration": 22,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.655813,
+              "end": 3.100104
+            },
+            {
+              "start": 5.082375,
+              "end": 5.700333
+            },
+            {
+              "start": 7.820479,
+              "end": 8.222563
+            },
+            {
+              "start": 10.612979,
+              "end": 11.318958
+            },
+            {
+              "start": 13.1605,
+              "end": 13.737708
+            },
+            {
+              "start": 16.918229,
+              "end": 17.674417
+            }
+          ],
+          "seconds": 21.4
+        }
+      },
+      {
+        "start": 315.96666666666664,
+        "duration": 18.433333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.473333,
+              "end": 4.010208
+            },
+            {
+              "start": 9.615708,
+              "end": 10.097958
+            },
+            {
+              "start": 12.286646,
+              "end": 12.771104
+            },
+            {
+              "start": 15.078646,
+              "end": 15.699438
+            }
+          ],
+          "seconds": 17.84
+        }
+      },
+      {
+        "start": 334.4,
+        "duration": 30.766666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.146708,
+              "end": 1.686021
+            },
+            {
+              "start": 4.235042,
+              "end": 4.890979
+            },
+            {
+              "start": 7.508167,
+              "end": 8.728104
+            },
+            {
+              "start": 12.637812,
+              "end": 14.148438
+            },
+            {
+              "start": 16.133792,
+              "end": 16.732792
+            },
+            {
+              "start": 17.706104,
+              "end": 18.768625
+            },
+            {
+              "start": 19.725354,
+              "end": 20.297771
+            },
+            {
+              "start": 21.310479,
+              "end": 22.668187
+            },
+            {
+              "start": 23.719667,
+              "end": 24.253604
+            },
+            {
+              "start": 25.20975,
+              "end": 25.591562
+            },
+            {
+              "start": 26.605417,
+              "end": 27.79075
+            }
+          ],
+          "seconds": 29.13
+        }
+      }
+    ],
+    "time": "2026-12-03T04:58:01.823Z"
+  },
+  "selectedSchedule": "2026-12-05T09:00:00.000Z",
+  "youtube": {
+    "videoId": "0BKmzFvwtDw",
+    "url": "https://www.youtube.com/watch?v=0BKmzFvwtDw",
+    "publishTime": "2026-12-05T09:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak",
+      "id": "PLUgYsxxA9xw8"
+    }
+  },
+  "facebook": {
+    "videoId": "1720991126110362",
+    "url": "https://www.facebook.com/1383005048238430/videos/1720991126110362",
+    "kind": "video",
+    "publishTime": "2026-12-05T09:00:00.000Z",
+    "pageId": "1383005048238430"
+  },
+  "derivatives": [
+    "takut-cerita-hantu-allah-lebih-kuat-dari-4ff1",
+    "doa-ketika-takut-untuk-anak-a-udzu-bi-ka-f8ed",
+    "doa-saat-takut-untuk-anak-mamas-takut-ce-89fe"
   ]
 }

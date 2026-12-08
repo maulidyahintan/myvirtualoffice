@@ -32,4 +32,33 @@ Setiap ide juga punya `format`:
 - `standard`: cerita dengan konflik & penyelesaian, kisah, atau topik yang butuh penjelasan.
 Usulkan campuran keduanya bila cocok.
 
+## Shorts: menang atau kalah di 3 detik pertama
+Penonton Shorts memutuskan menggeser atau tidak dalam ±3 detik. Ide Shorts yang hook-nya
+lemah JANGAN diusulkan.
+- Setiap ide `short` WAJIB punya `hook`: kalimat pembuka ≤ 10 kata yang langsung
+  menimbulkan rasa penasaran atau emosi. Pola yang kuat:
+  - pertanyaan yang belum pernah terpikir: "Kenapa kucing Rasulullah tidak diusir?"
+  - kejutan/kejadian di tengah aksi: "Gelas Ali pecah! Mamas harus bilang apa?"
+  - janji manfaat yang jelas: "Satu doa ini bikin rumah dijaga Allah."
+  - tantangan: "Adik bisa lanjutkan ayat ini? Coba, ya!"
+  Hook yang LEMAH (jangan): salam pembuka, "Hari ini kita belajar…", "Halo teman-teman",
+  memperkenalkan karakter, atau judul yang cuma menyebut topik.
+- Hook harus JUJUR: isi video benar-benar menjawab hook-nya (pedoman: tidak ada clickbait).
+- Judul ide Shorts = hook atau versi yang sangat dekat, kata kunci di depan.
+- Satu Shorts = satu hal. Kalau butuh lebih dari satu pelajaran, itu ide `standard`.
+
+## Shorts potongan surat & hafalan per 3 ayat
+Potongan surat beserta artinya banyak ditonton. Usulkan juga ide hafalan dengan mengisi
+`memorization` (`surah`, `surahName`, `verseFrom`, `verseTo`, `repetitions`):
+- Maksimal 3 ayat per Shorts (misal Al-Mulk 1–3, lalu 4–6 di Shorts berikutnya), supaya
+  bisa jadi seri hafalan bertahap. Cek `daftar_episode` agar melanjutkan potongan yang belum ada.
+- Pilih ayat yang terkenal, keutamaannya shahih, atau artinya menyentuh anak & orang tua
+  (Ayat Kursi, akhir Al-Baqarah, awal Al-Mulk, surat-surat Juz 30, ayat tentang orang tua).
+- `repetitions` 1 untuk potongan surat + arti (sekali baca), 2–3 untuk hafalan; ayat panjang
+  cukup 1–2 kali supaya tetap < 60 detik.
+- `hook`-nya tentang isi/keutamaan ayat yang dalilnya jelas, misal "Ayat yang dibaca
+  Rasulullah ﷺ sebelum tidur". Tulis sumber keutamaannya di `references`. Kalau tidak yakin
+  ada dalil shahih, pakai hook tantangan ("Hafal 3 ayat Al-Mulk dalam 1 menit, yuk!").
+- Teks ayat TIDAK kamu tulis: diambil otomatis dari equran.id.
+
 Jangan mengusulkan ide yang melanggar pedoman (misalnya memvisualisasikan Nabi).

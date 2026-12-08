@@ -111,6 +111,11 @@ export function introOutroFrames(format: Format = 'standard', introSeconds?: num
   };
 }
 
+/** Intro/outro length of a video; a new action's sample clip has neither, so it shows only the action. */
+export function openingAndClosingFrames(format: Format = 'standard', introSeconds?: number, outroSeconds?: number, isActionPreview = false) {
+  return isActionPreview ? { intro: 0, outro: 0 } : introOutroFrames(format, introSeconds, outroSeconds);
+}
+
 export function totalFrames(sceneFrames: number[], format: Format = 'standard', intro?: number, outro?: number): number {
   const def = introOutroFrames(format);
   return (intro ?? def.intro) + sceneFrames.reduce((s, f) => s + f, 0) + (outro ?? def.outro);

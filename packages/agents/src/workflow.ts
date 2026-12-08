@@ -55,6 +55,7 @@ import {
 } from '@kantor/shared';
 import { fetchSurah, BASMALAH } from './quran.ts';
 import { runAgent } from './run-agent.ts';
+import { ideaFromResearch } from './researchIdeas.ts';
 import { ownerRequestLines } from './researchRequest.ts';
 import { AiVoiceUnavailable, speak, wavSeconds, type SpokenVoice } from './tts.ts';
 import { IllustrationUnavailable, drawPicture, illustrationReady } from './illustrate.ts';
@@ -93,7 +94,12 @@ const log = (id: string | undefined, by: string) => (message: string) => {
 function formatInfo(ep: Episode): string {
   const { min, max } = SCRIPT_WORD_LIMIT[ep.idea.format ?? 'standard'];
   return (ep.idea.format ?? 'standard') === 'short'
-    ? `FORMAT: YouTube Shorts (video vertikal 9:16, total < 60 detik, naskah ${min}–${max} kata). Ikuti aturan bagian "Format Shorts" di peranmu.`
+    ? [
+        `FORMAT: YouTube Shorts (video vertikal 9:16, total < 60 detik, naskah ${min}–${max} kata). Ikuti aturan bagian "Format Shorts" di peranmu.`,
+        ep.idea.hook ? `HOOK dari riset (pakai atau pertajam untuk kalimat pertama, 3 detik pertama): "${ep.idea.hook}"` : '',
+      ]
+        .filter(Boolean)
+        .join('\n')
     : `FORMAT: Video biasa (16:9, 5–8 menit, naskah ${min}–${max} kata). Cerita utuh dan hidup, tapi tidak bertele-tele.`;
 }
 
@@ -125,7 +131,7 @@ export async function research(guidance?: string, minIdeas = 3) {
       .join('\n\n'),
   });
   const file = writeDated(paths.riset(), 'riset', result.report);
-  const episodes = result.ideas.map((idea) => createEpisodeFromIdea(idea));
+  const episodes = result.ideas.map((idea) => createEpisodeFromIdea(ideaFromResearch(idea)));
   console.log(`✅ Laporan riset: ${file}\n✅ ${episodes.length} ide baru dibuat`);
   return { file, episodes };
 }
