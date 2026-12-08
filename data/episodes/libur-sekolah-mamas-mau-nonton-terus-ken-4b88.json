@@ -1,7 +1,7 @@
 {
   "id": "libur-sekolah-mamas-mau-nonton-terus-ken-4b88",
   "created": "2026-12-03T00:26:29.276Z",
-  "modified": "2026-12-07T10:21:00.798Z",
+  "modified": "2026-12-08T08:12:22.252Z",
   "status": "needs_audio",
   "idea": {
     "title": "Libur Sekolah, Mamas Mau Nonton Terus! Kenapa Ya Waktu Luang Itu Nikmat dari Allah?",
@@ -177,6 +177,81 @@
       "time": "2026-12-07T10:21:00.798Z",
       "by": "pengisi-suara",
       "message": "5 adegan diisi suara AI · berhenti: Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 39 menit lagi) · rekam sendiri adegan 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16"
+    },
+    {
+      "time": "2026-12-07T13:33:25.381Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"watching-tv-hugging-pillow\" sudah tersedia untuk adegan 1; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-08T07:58:28.273Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"writing-schedule\" sudah tersedia untuk adegan 12; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-08T08:01:59.525Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"pawing-at-tv-screen\" sudah tersedia untuk adegan 4; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-08T08:09:06.987Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-08T08:09:07.691Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 9 adegan dengan suara AI gratis (adegan 8, 15 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-08T08:09:20.813Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 6 diisi suara AI (1/9)"
+    },
+    {
+      "time": "2026-12-08T08:09:30.982Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 7 diisi suara AI (2/9)"
+    },
+    {
+      "time": "2026-12-08T08:10:12.634Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 9 diisi suara AI (3/9)"
+    },
+    {
+      "time": "2026-12-08T08:10:23.686Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 10 diisi suara AI (4/9)"
+    },
+    {
+      "time": "2026-12-08T08:10:30.528Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 11 diisi suara AI (5/9)"
+    },
+    {
+      "time": "2026-12-08T08:10:41.670Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 12 diisi suara AI (6/9)"
+    },
+    {
+      "time": "2026-12-08T08:10:59.013Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 13 diisi suara AI (7/9)"
+    },
+    {
+      "time": "2026-12-08T08:12:10.442Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 14 diisi suara AI (8/9)"
+    },
+    {
+      "time": "2026-12-08T08:12:22.250Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 16 diisi suara AI (9/9)"
+    },
+    {
+      "time": "2026-12-08T08:12:22.252Z",
+      "by": "pengisi-suara",
+      "message": "9 adegan diisi suara AI · rekam sendiri adegan 8, 15"
     }
   ],
   "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
@@ -882,17 +957,17 @@
     "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-3-ai-mxd4cq7z.wav",
     "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-4-ai-mxd4d0xm.wav",
     "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-5-ai-mxd4d9zj.wav",
+    "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-6-ai-mxef4ka4.wav",
+    "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-7-ai-mxef4s4i.wav",
     null,
+    "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-9-ai-mxef5o9k.wav",
+    "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-10-ai-mxef5wsl.wav",
+    "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-11-ai-mxef622n.wav",
+    "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-12-ai-mxef6ao4.wav",
+    "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-13-ai-mxef6o1q.wav",
+    "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-14-ai-mxef875z.wav",
     null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
+    "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-16-ai-mxef8ga0.wav"
   ],
   "sceneOffsets": [
     null,
@@ -918,24 +993,33 @@
     true,
     true,
     true,
+    true,
+    true,
     false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
     false,
-    false,
-    false,
-    false,
-    false,
-    false,
-    false,
-    false,
-    false,
-    false
+    true
   ],
   "aiVoiceModels": {
     "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-1-ai-mxd4cehm.wav": "gemini-3.1-flash-tts-preview",
     "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-2-ai-mxd4ckbp.wav": "gemini-3.1-flash-tts-preview",
     "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-3-ai-mxd4cq7z.wav": "gemini-3.1-flash-tts-preview",
     "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-4-ai-mxd4d0xm.wav": "gemini-3.1-flash-tts-preview",
-    "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-5-ai-mxd4d9zj.wav": "gemini-3.1-flash-tts-preview"
+    "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-5-ai-mxd4d9zj.wav": "gemini-3.1-flash-tts-preview",
+    "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-6-ai-mxef4ka4.wav": "gemini-3.1-flash-tts-preview",
+    "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-7-ai-mxef4s4i.wav": "gemini-3.1-flash-tts-preview",
+    "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-9-ai-mxef5o9k.wav": "gemini-3.1-flash-tts-preview",
+    "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-10-ai-mxef5wsl.wav": "gemini-3.1-flash-tts-preview",
+    "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-11-ai-mxef622n.wav": "gemini-3.1-flash-tts-preview",
+    "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-12-ai-mxef6ao4.wav": "gemini-3.1-flash-tts-preview",
+    "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-13-ai-mxef6o1q.wav": "gemini-3.1-flash-tts-preview",
+    "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-14-ai-mxef875z.wav": "gemini-3.1-flash-tts-preview",
+    "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-16-ai-mxef8ga0.wav": "gemini-3.1-flash-tts-preview"
   },
   "recordingMode": "per-scene"
 }

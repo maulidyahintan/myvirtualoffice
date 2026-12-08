@@ -1,8 +1,8 @@
 {
   "id": "mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282",
   "created": "2026-11-27T01:15:29.886Z",
-  "modified": "2026-12-04T12:37:12.527Z",
-  "status": "needs_video_approval",
+  "modified": "2026-12-08T08:14:57.333Z",
+  "status": "scheduled",
   "idea": {
     "title": "Mimpi Buruk Tengah Malam! Kenapa Ya Mamas Tidak Perlu Menceritakannya?",
     "series": "kenapa-ya",
@@ -288,9 +288,69 @@
       "time": "2026-12-04T12:37:12.527Z",
       "by": "video-creator",
       "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-08T08:08:41.784Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-08 16:00"
+    },
+    {
+      "time": "2026-12-08T08:08:42.758Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-08T08:09:11.223Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak\""
+    },
+    {
+      "time": "2026-12-08T08:09:11.225Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-08T09:00:00.000Z"
+    },
+    {
+      "time": "2026-12-08T08:09:11.227Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-12-08T08:09:51.732Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-12-08T09:00:00.000Z: https://www.facebook.com/1383005048238430/videos/1188622807438174"
+    },
+    {
+      "time": "2026-12-08T08:10:15.535Z",
+      "by": "pemilik",
+      "message": "Minta Shorts dari adegan 10, 11, 12"
+    },
+    {
+      "time": "2026-12-08T08:10:16.272Z",
+      "by": "sutradara",
+      "message": "Menyiapkan Shorts dari adegan pilihan pemilik: 10, 11, 12"
+    },
+    {
+      "time": "2026-12-08T08:10:25.943Z",
+      "by": "sutradara",
+      "message": "1 Shorts dibuat: mimpi-buruk-4-adab-sunnah-saat-terbangun-73aa"
+    },
+    {
+      "time": "2026-12-08T08:14:45.432Z",
+      "by": "pemilik",
+      "message": "Minta Shorts dari adegan 12, 14, 15"
+    },
+    {
+      "time": "2026-12-08T08:14:46.726Z",
+      "by": "sutradara",
+      "message": "Menyiapkan Shorts dari adegan pilihan pemilik: 12, 14, 15"
+    },
+    {
+      "time": "2026-12-08T08:14:57.333Z",
+      "by": "sutradara",
+      "message": "1 Shorts dibuat: mimpi-buruk-4-adab-sunnah-untuk-anak-mus-0310"
     }
   ],
-  "statusNote": "Video siap ditonton & disetujui",
+  "statusNote": "Terjadwal tayang 2026-12-08T09:00:00.000Z",
   "script": {
     "title": "Mimpi Buruk Tengah Malam! Kenapa Ya Mamas Tidak Perlu Menceritakannya?",
     "summary": "Tengah malam, Mamas terbangun karena mimpi dikejar monster. Ia ingin menceritakan semuanya, juga kepada Ali besok, dan tidak mau tidur lagi. Ibu menjelaskan dengan lembut. Mimpi buruk datang dari setan dan tidak bisa mencelakakan kita. Rasulullah ﷺ mengajarkan empat langkah: meniup ringan ke kiri tiga kali, berlindung kepada Allah, tidak menceritakannya, lalu pindah posisi tidur. Mamas mempraktikkannya dan bisa tidur lagi dengan tenang karena Allah yang menjaga.",
@@ -1563,5 +1623,26 @@
       }
     ],
     "time": "2026-12-04T12:37:12.526Z"
-  }
+  },
+  "selectedSchedule": "2026-12-08T09:00:00.000Z",
+  "youtube": {
+    "videoId": "nmcCsasxcSE",
+    "url": "https://www.youtube.com/watch?v=nmcCsasxcSE",
+    "publishTime": "2026-12-08T09:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak",
+      "id": "PLUgYsxxA9xw8"
+    }
+  },
+  "facebook": {
+    "videoId": "1188622807438174",
+    "url": "https://www.facebook.com/1383005048238430/videos/1188622807438174",
+    "kind": "video",
+    "publishTime": "2026-12-08T09:00:00.000Z",
+    "pageId": "1383005048238430"
+  },
+  "derivatives": [
+    "mimpi-buruk-4-adab-sunnah-saat-terbangun-73aa",
+    "mimpi-buruk-4-adab-sunnah-untuk-anak-mus-0310"
+  ]
 }

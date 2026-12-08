@@ -1,8 +1,8 @@
 {
   "id": "selesai-dari-kamar-mandi-mamas-bilang-gh-58db",
   "created": "2026-11-27T01:15:29.888Z",
-  "modified": "2026-12-07T06:01:05.328Z",
-  "status": "needs_video_approval",
+  "modified": "2026-12-08T08:15:14.734Z",
+  "status": "scheduled",
   "idea": {
     "title": "Selesai dari Kamar Mandi, Mamas Bilang \"Ghufranaka\"",
     "series": "doa-harian",
@@ -147,9 +147,59 @@
       "time": "2026-12-07T06:01:05.328Z",
       "by": "video-creator",
       "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-08T08:12:29.621Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 3 diupload"
+    },
+    {
+      "time": "2026-12-08T08:12:34.442Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-08T08:12:35.619Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-08T08:13:26.035Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-08T08:14:52.260Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-09 12:00"
+    },
+    {
+      "time": "2026-12-08T08:14:53.026Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-08T08:14:57.059Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-12-08T08:14:57.060Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-09T05:00:00.000Z"
+    },
+    {
+      "time": "2026-12-08T08:14:57.061Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-12-08T08:15:14.734Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-12-09T05:00:00.000Z: https://www.facebook.com/reel/1469369491929040"
     }
   ],
-  "statusNote": "Video siap ditonton & disetujui",
+  "statusNote": "Terjadwal tayang 2026-12-09T05:00:00.000Z",
   "script": {
     "title": "Selesai dari Kamar Mandi, Mamas Bilang \"Ghufranaka\"",
     "summary": "Mamas keluar dari kamar mandi tapi lupa berdoa. Ibu mengajaknya mengucap \"Ghufranaka\", doa pendek yang diajarkan Rasulullah ﷺ. Mochi ikut mengeong seolah ikut berdoa. Pesan untuk diingat: keluar kamar mandi, ucapkan Ghufranaka dulu.",
@@ -355,7 +405,7 @@
   "audioPerScene": [
     "audio/selesai-dari-kamar-mandi-mamas-bilang-gh-58db-adegan-1-ai-mx7gpkc3.wav",
     "audio/selesai-dari-kamar-mandi-mamas-bilang-gh-58db-adegan-2-ai-mx7gpp87.wav",
-    "audio/selesai-dari-kamar-mandi-mamas-bilang-gh-58db-adegan-3-mxcv2rdc.mp3",
+    "audio/selesai-dari-kamar-mandi-mamas-bilang-gh-58db-adegan-3-mxef8lyq.mp3",
     "audio/selesai-dari-kamar-mandi-mamas-bilang-gh-58db-adegan-4-ai-mx7gpw73.wav"
   ],
   "sceneOffsets": [
@@ -416,14 +466,14 @@
       },
       {
         "start": 20.566666666666666,
-        "duration": 3.066666666666667,
+        "duration": 2.3,
         "speechAlignment": {
           "pauses": [],
-          "seconds": 2.45
+          "seconds": 1.69
         }
       },
       {
-        "start": 23.633333333333333,
+        "start": 22.866666666666667,
         "duration": 17.166666666666668,
         "speechAlignment": {
           "pauses": [
@@ -452,6 +502,23 @@
         }
       }
     ],
-    "time": "2026-12-07T06:01:05.328Z"
+    "time": "2026-12-08T08:13:26.035Z"
+  },
+  "selectedSchedule": "2026-12-09T05:00:00.000Z",
+  "youtube": {
+    "videoId": "ng87Vg0IhLU",
+    "url": "https://www.youtube.com/watch?v=ng87Vg0IhLU",
+    "publishTime": "2026-12-09T05:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
+  },
+  "facebook": {
+    "videoId": "1469369491929040",
+    "url": "https://www.facebook.com/reel/1469369491929040",
+    "kind": "reel",
+    "publishTime": "2026-12-09T05:00:00.000Z",
+    "pageId": "1383005048238430"
   }
 }

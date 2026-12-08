@@ -1,7 +1,7 @@
 {
   "id": "lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55",
   "created": "2026-11-29T05:41:30.714Z",
-  "modified": "2026-12-07T10:21:12.278Z",
+  "modified": "2026-12-08T08:12:23.451Z",
   "status": "needs_audio",
   "idea": {
     "title": "Lantai Bergoyang! Mamas Takut Gempa, Ibu Ajak Merunduk dan Mengingat Allah",
@@ -148,6 +148,51 @@
       "time": "2026-12-07T10:21:12.278Z",
       "by": "pengisi-suara",
       "message": "5 adegan diisi suara AI · berhenti: Episode ini sudah memakai suara model utama, dan jatahnya habis hari ini; supaya suaranya tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 39 menit lagi) · rekam sendiri adegan 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16"
+    },
+    {
+      "time": "2026-12-07T13:34:19.384Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"covering-head-with-paws\" sudah tersedia untuk adegan 16; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-07T13:36:54.352Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"dashing-under-desk\" sudah tersedia untuk adegan 2; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-08T08:09:12.196Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-08T08:09:12.909Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 9 adegan dengan suara AI gratis (adegan 13, 15 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-08T08:09:21.961Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 6 diisi suara AI (1/9)"
+    },
+    {
+      "time": "2026-12-08T08:09:30.551Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 7 diisi suara AI (2/9)"
+    },
+    {
+      "time": "2026-12-08T08:12:14.077Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 8 diisi suara AI (3/9)"
+    },
+    {
+      "time": "2026-12-08T08:12:23.382Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 9 diisi suara AI (4/9)"
+    },
+    {
+      "time": "2026-12-08T08:12:23.451Z",
+      "by": "pengisi-suara",
+      "message": "4 adegan diisi suara AI · berhenti: Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±23 jam 48 menit lagi) · rekam sendiri adegan 10, 11, 12, 13, 14, 15, 16"
     }
   ],
   "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
@@ -802,10 +847,10 @@
     "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-3-ai-mxd4cvvx.wav",
     "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-4-ai-mxd4d4o5.wav",
     "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-5-ai-mxd4ea4z.wav",
-    null,
-    null,
-    null,
-    null,
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-6-ai-mxef4l5y.wav",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-7-ai-mxef4rsm.wav",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-8-ai-mxef89yx.wav",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-9-ai-mxef8h5h.wav",
     null,
     null,
     null,
@@ -838,10 +883,10 @@
     true,
     true,
     true,
-    false,
-    false,
-    false,
-    false,
+    true,
+    true,
+    true,
+    true,
     false,
     false,
     false,
@@ -855,7 +900,11 @@
     "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-2-ai-mxd4cr5z.wav": "gemini-3.1-flash-tts-preview",
     "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-3-ai-mxd4cvvx.wav": "gemini-3.1-flash-tts-preview",
     "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-4-ai-mxd4d4o5.wav": "gemini-3.1-flash-tts-preview",
-    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-5-ai-mxd4ea4z.wav": "gemini-3.1-flash-tts-preview"
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-5-ai-mxd4ea4z.wav": "gemini-3.1-flash-tts-preview",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-6-ai-mxef4l5y.wav": "gemini-3.1-flash-tts-preview",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-7-ai-mxef4rsm.wav": "gemini-3.1-flash-tts-preview",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-8-ai-mxef89yx.wav": "gemini-3.1-flash-tts-preview",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-9-ai-mxef8h5h.wav": "gemini-3.1-flash-tts-preview"
   },
   "recordingMode": "per-scene"
 }

@@ -1,0 +1,38 @@
+{
+  "id": "ada-kesulitan-allah-janjikan-kemudahan-d-f24b",
+  "created": "2026-12-08T08:16:52.275Z",
+  "modified": "2026-12-08T08:16:52.278Z",
+  "status": "idea",
+  "idea": {
+    "title": "Ada Kesulitan? Allah Janjikan Kemudahan Dua Kali! Hafalan Al-Insyirah 5–6",
+    "series": "hafalan",
+    "age": "1-10",
+    "moralMessage": "Saat sedang susah (belajar membaca, menunggu, sakit), jangan putus asa. Allah sudah berjanji: bersama kesulitan ada kemudahan.",
+    "format": "short",
+    "reason": "Video hafalan surat pendek mengisi 6 dari 10 video teratas kita 28 hari terakhir (Al-Lahab 3.809, Al-Ma'un 3.231). Format sambung ayat sedang meledak (RSIA Channel Al-Falaq ±124 rb views/hari), tapi belum ada versi animasi yang tenang dan menyertakan arti. Hook-nya jujur karena ayat 5 dan 6 memang mengulang janji yang sama dua kali. Shorts ini juga bisa menjadi pintu masuk ke ide standard Al-Insyirah yang sudah ada di pipeline.",
+    "references": [
+      "QS Al-Insyirah (94): 5–6",
+      "https://www.youtube.com/watch?v=5Ke2qy7GYvc (Sambung Surat Al-Falaq, RSIA Channel)",
+      "https://www.youtube.com/watch?v=PahyFfCfn1A (Challenge Sambung Ayat Al-Kautsar)",
+      "Statistik channel: Hafalan Al-Lahab 3.809 views, Al-Ma'un 3.231 views (28 hari)"
+    ],
+    "type": "memorization",
+    "hook": "Ada kesulitan? Allah janjikan kemudahan dua kali!",
+    "memorization": {
+      "surah": 94,
+      "surahName": "Al-Insyirah",
+      "verseFrom": 5,
+      "verseTo": 6,
+      "repetitions": 3,
+      "basmalah": false
+    }
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-12-08T08:16:52.275Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    }
+  ]
+}

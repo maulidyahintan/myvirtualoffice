@@ -1,0 +1,28 @@
+{
+  "id": "sup-mamas-panas-sekali-kenapa-ya-makanan-25ea",
+  "created": "2026-12-08T08:16:52.279Z",
+  "modified": "2026-12-08T08:16:52.279Z",
+  "status": "idea",
+  "idea": {
+    "title": "Sup Mamas Panas Sekali! Kenapa Ya Makanan Tidak Boleh Ditiup?",
+    "series": "kenapa-ya",
+    "age": "7-10",
+    "moralMessage": "Rasulullah ﷺ melarang meniup makanan dan minuman. Kita tunggu sebentar sampai hangat, atau aduk pelan-pelan. Sabar sedikit itu adab yang bersih dan sehat.",
+    "format": "short",
+    "reason": "Adab makan dicari orang tua. Episode 'Bismillah, Tangan Kanan' di pipeline belum membahas adab meniup makanan, jadi topiknya tidak tumpang tindih. Satu konsep dengan dalil jelas cocok untuk Shorts. Hook berupa pertanyaan yang jarang terpikir oleh anak. Shorts seri kenapa-ya dengan dalil (Ketuk Pintu An-Nur 58, Wudhu Hemat Air) sudah terbukti mudah dipahami. Latar: kitchen.",
+    "references": [
+      "HR. at-Tirmidzi no. 1888 (Ibnu Abbas: Nabi ﷺ melarang bernafas atau meniup ke dalam bejana), dishahihkan",
+      "HR. Abu Dawud no. 3728",
+      "HR. al-Bukhari no. 5630 (larangan bernafas di dalam bejana ketika minum)"
+    ],
+    "hook": "Sup panas! Boleh ditiup atau tidak, ya?"
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-12-08T08:16:52.279Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    }
+  ]
+}
