@@ -1,5 +1,32 @@
 [
   {
+    "id": "164478dc-c2e9-4506-b456-282088862c49",
+    "time": "2026-12-08T14:13:37.452Z",
+    "kind": "error",
+    "title": "Gagal membuat aksi baru \"knocking-over-milk-box\"",
+    "message": "Hasil pembuat aksi tidak sesuai format: [\n  {\n    \"expected\": \"object\",\n    \"code\": \"invalid_type\",\n    \"path\": [],\n    \"message\": \"Invalid input: expected object, received undefined\"\n  }\n]",
+    "link": "/action-requests",
+    "read": true
+  },
+  {
+    "id": "9d6681d7-7cb8-4f23-a3e0-a4663ba11d2c",
+    "time": "2026-12-08T14:13:34.542Z",
+    "kind": "error",
+    "title": "Gagal membuat aksi baru \"curling-on-belly\"",
+    "message": "Hasil pembuat aksi tidak sesuai format: [\n  {\n    \"expected\": \"object\",\n    \"code\": \"invalid_type\",\n    \"path\": [],\n    \"message\": \"Invalid input: expected object, received undefined\"\n  }\n]",
+    "link": "/action-requests",
+    "read": true
+  },
+  {
+    "id": "bacd3f42-3f58-4f29-a93b-1b0422c61e35",
+    "time": "2026-12-08T14:13:04.146Z",
+    "kind": "error",
+    "title": "Aksi \"brushing-teeth\" belum bisa digabung",
+    "message": "Belum bisa digabung: Hasil pembuat aksi tidak sesuai format: [\n  {\n    \"expected\": \"object\",\n    \"code\": \"invalid_type\",\n    \"path\": [],\n    \"message\": \"Invalid input: expected object, received undefined\"\n  }\n]",
+    "link": "/action-requests",
+    "read": true
+  },
+  {
     "id": "d18e2818-1809-4eee-8dc2-e7700f80f364",
     "time": "2026-12-08T08:23:17.923Z",
     "kind": "error",
