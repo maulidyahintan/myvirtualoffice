@@ -1,8 +1,8 @@
 {
   "id": "kenapa-ya-bulan-rajab-disebut-bulan-hara-60b7",
   "created": "2026-12-07T05:55:53.302Z",
-  "modified": "2026-12-07T05:55:53.302Z",
-  "status": "idea",
+  "modified": "2026-12-08T14:10:46.528Z",
+  "status": "scheduled",
   "idea": {
     "title": "Kenapa Ya Bulan Rajab Disebut Bulan Haram? (QS At-Taubah: 36)",
     "series": "kenapa-ya",
@@ -24,6 +24,535 @@
       "time": "2026-12-07T05:55:53.302Z",
       "by": "riset",
       "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-08T08:21:08.151Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-08T08:21:24.494Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-08T08:21:59.047Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-08T08:21:59.601Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-08T08:22:29.334Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-08T08:22:29.961Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-08T08:22:50.300Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-08T08:22:50.836Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-08T08:22:53.797Z",
+      "by": "tulis",
+      "message": "Agen reviewer tidak mengembalikan JSON: You've hit your session limit · resets 7:10pm (Asia/Jakarta)"
+    },
+    {
+      "time": "2026-12-08T08:23:33.746Z",
+      "by": "pemilik",
+      "message": "Dipulihkan"
+    },
+    {
+      "time": "2026-12-08T13:28:24.377Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-08T13:28:25.526Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-08T13:28:32.664Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-08T13:28:40.490Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-08T13:28:41.040Z",
+      "by": "sutradara",
+      "message": "Adegan 3 butuh aksi baru \"stopping-pillow-scratch\" (Mochi mengangkat kaki depan hendak mencakar bantal, lalu berhenti, menurunkan kakinya pelan, dan duduk manis dengan ekor melingkar di samping bantal.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-08T13:28:41.041Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-08T13:30:34.579Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-08T13:30:35.717Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 4 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-08T13:31:12.562Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/4)"
+    },
+    {
+      "time": "2026-12-08T13:32:06.299Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/4)"
+    },
+    {
+      "time": "2026-12-08T13:33:09.429Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/4)"
+    },
+    {
+      "time": "2026-12-08T13:33:55.699Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (4/4)"
+    },
+    {
+      "time": "2026-12-08T13:33:55.699Z",
+      "by": "pengisi-suara",
+      "message": "4 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-12-08T13:54:52.982Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-08T13:54:53.687Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-08T13:56:01.028Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-08T14:10:21.018Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-08 22:00"
+    },
+    {
+      "time": "2026-12-08T14:10:21.721Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-08T14:10:32.012Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-12-08T14:10:32.013Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-08T15:00:00.000Z"
+    },
+    {
+      "time": "2026-12-08T14:10:32.014Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-12-08T14:10:46.528Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-12-08T15:00:00.000Z: https://www.facebook.com/reel/1161734009781817"
     }
-  ]
+  ],
+  "statusNote": "Terjadwal tayang 2026-12-08T15:00:00.000Z",
+  "script": {
+    "title": "Kenapa Ya Bulan Rajab Disebut Bulan Haram? (QS At-Taubah: 36)",
+    "summary": "Shorts (53 kata, 4 scene). Mamas bertanya kenapa harus lebih hati-hati saat Rajab datang. Ibu menjelaskan bahwa Rajab termasuk empat bulan haram yang Allah muliakan, bersama Dzulqa'dah, Dzulhijjah, dan Muharram. Allah melarang kita menganiaya diri di bulan-bulan itu (QS At-Taubah: 36). Kapan pun kita tidak boleh bertengkar, apalagi di bulan haram, dan kita perlu memperbanyak kebaikan. Naskah tidak memakai doa atau keutamaan Rajab yang dha'if. Revisi: arahan visual tidak lagi menyebut ekspresi wajah, ada penegasan 'apalagi' supaya larangan berlaku sepanjang tahun, dan frasa 'di bulan-bulan itu' sekarang sesuai makna ayat. Narasi scene 1 dan 2 tidak diubah.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Rajab datang! Allah minta kita lebih hati-hati. Kenapa?",
+        "visualDirection": "Living-room sore: Mamas menunjuk kalender dinding bertuliskan 'Rajab' sambil memiringkan kepala, satu tangan di dagu, dan Mochi ikut mendongak ke kalender."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Rajab salah satu dari empat bulan haram. Artinya, bulan yang Allah muliakan. Tiga lainnya Dzulqa'dah, Dzulhijjah, dan Muharram.",
+        "visualDirection": "Living-room: Ibu duduk di samping Mamas, menunjuk empat nama bulan di kalender satu per satu, dan suasananya tenang."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Allah berfirman: jangan menganiaya dirimu di bulan-bulan itu. Kapan pun jangan bertengkar, apalagi di bulan haram. Perbanyak kebaikan!",
+        "visualDirection": "Living-room: Ibu membuka mushaf dengan lembut. Mochi yang tadinya mau mencakar bantal berhenti lalu duduk manis, jadi momen lucu."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Siap, Bu! Mamas mau rukun, apalagi di bulan Rajab!",
+        "visualDirection": "Living-room: Mamas mengacungkan jempol dengan ceria sambil memeluk Mochi, dan Ibu mengusap kepala Mamas dengan lembut."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "إِنَّ عِدَّةَ الشُّهُورِ عِنْدَ اللَّهِ اثْنَا عَشَرَ شَهْرًا فِي كِتَابِ اللَّهِ يَوْمَ خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ مِنْهَا أَرْبَعَةٌ حُرُمٌ ۚ ذَٰلِكَ الدِّينُ الْقَيِّمُ ۚ فَلَا تَظْلِمُوا فِيهِنَّ أَنْفُسَكُمْ",
+        "latin": "Inna 'iddatasy-syuhūri 'indallāhi itsnā 'asyara syahran fī kitābillāhi yauma khalaqas-samāwāti wal-arḍa minhā arba'atun ḥurum, dzālikad-dīnul-qayyim, fa lā taẓlimū fīhinna anfusakum",
+        "translation": "Sesungguhnya jumlah bulan menurut Allah ialah dua belas bulan, (sebagaimana) dalam ketetapan Allah pada waktu Dia menciptakan langit dan bumi, di antaranya ada empat bulan haram. Itulah (ketetapan) agama yang lurus, maka janganlah kamu menganiaya dirimu dalam (bulan yang empat) itu.",
+        "source": "QS. At-Taubah: 36"
+      },
+      {
+        "type": "hadits",
+        "arabicText": "السَّنَةُ اثْنَا عَشَرَ شَهْرًا، مِنْهَا أَرْبَعَةٌ حُرُمٌ، ثَلَاثَةٌ مُتَوَالِيَاتٌ: ذُو الْقَعْدَةِ، وَذُو الْحِجَّةِ، وَالْمُحَرَّمُ، وَرَجَبُ مُضَرَ الَّذِي بَيْنَ جُمَادَى وَشَعْبَانَ",
+        "translation": "Setahun ada dua belas bulan, di antaranya empat bulan haram: tiga bulan berurutan, yaitu Dzulqa'dah, Dzulhijjah, dan Muharram, serta Rajab Mudhar yang terletak di antara Jumada dan Sya'ban.",
+        "source": "HR. Bukhari no. 4662 dan Muslim no. 1679, dari Abu Bakrah radhiyallahu 'anhu"
+      }
+    ]
+  },
+  "review": {
+    "decision": "needs_revision",
+    "score": 8,
+    "notes": [
+      "Secara umum naskah ini bagus. Panjangnya 51 kata (batas 45–65) dan hanya membahas satu konsep. Hook scene 1 terdiri dari 8 kata, langsung memancing rasa penasaran, dan langsung dijawab di scene 2–3, jadi tidak clickbait. Naskah juga tidak memakai keutamaan atau doa Rajab yang dha'if. Tidak ada bacaan Arab yang tercampur dengan teks Indonesia, sehingga aturan pemisahan bacaan Arab dan aturan `pembicara: mamas` tidak berlaku di sini.",
+      "WAJIB (aturan tokoh tanpa wajah): visualDirection scene 1 menulis 'dengan wajah penasaran' dan scene 4 menulis 'Ibu tersenyum'. Deskripsi ekspresi wajah bisa membuat generator gambar menggambar wajah. Ganti dengan bahasa tubuh. Scene 1: 'Mamas menunjuk kalender sambil memiringkan kepala, satu tangan di dagu.' Scene 4: 'Ibu mengusap kepala Mamas dengan lembut.'",
+      "Scene 3 dan 4 bisa membuat anak menyimpulkan bahwa larangan bertengkar hanya berlaku di bulan Rajab. Tambahkan kata 'apalagi' supaya jelas: larangan berbuat zalim berlaku setiap waktu, tapi di bulan haram lebih ditekankan. Usulan scene 3: 'Allah berfirman: jangan menganiaya dirimu di bulan-bulan itu. Kapan pun jangan bertengkar, apalagi di bulan haram. Perbanyak kebaikan!' Jumlah kata masih aman, sekitar 55 kata.",
+      "Scene 3 menulis 'di bulan itu', padahal maksud ayatnya keempat bulan haram (fīhinna). Ganti menjadi 'di bulan-bulan itu' supaya sesuai dengan maknanya.",
+      "Opsional: scene 4 bisa diubah menjadi 'Siap, Bu! Mamas mau rukun, apalagi di bulan Rajab!' supaya pesannya tetap berlaku sepanjang tahun."
+    ],
+    "humanCheck": [
+      "Dalil 1 – QS. At-Taubah: 36. Cocokkan teks Arab potongan 'إِنَّ عِدَّةَ الشُّهُورِ ... فَلَا تَظْلِمُوا فِيهِنَّ أَنْفُسَكُمْ' dengan mushaf. Cek juga transliterasi latin dan terjemahan Kemenag ('maka janganlah kamu menganiaya dirimu dalam (bulan yang empat) itu').",
+      "Dalil 2 – HR. Bukhari no. 4662 dan Muslim no. 1679 dari Abu Bakrah ra. Pastikan nomornya sesuai dengan edisi/penomoran yang dipakai: 4662 ada di Kitab Tafsir dalam penomoran Fathul Bari, dan 1679 di Kitab al-Qasamah dalam penomoran Muslim. Teks yang dikutip hanya potongan. Cek apakah lafaznya 'ثَلَاثَةٌ مُتَوَالِيَاتٌ' atau 'ثَلَاثٌ مُتَوَالِيَاتٌ' di riwayat yang dirujuk.",
+      "Klaim di scene 1, 'Allah minta kita lebih hati-hati' di bulan haram. Pastikan pemilik channel setuju bahwa klaim ini cukup didukung QS At-Taubah: 36 dan penjelasan para mufassir (misalnya Qatadah, yang dinukil Ibnu Katsir) bahwa kezaliman di bulan haram lebih besar dosanya.",
+      "Penjelasan 'jangan menganiaya diri = jangan bertengkar dan berbuat salah' di scene 3 adalah penyederhanaan tafsir untuk anak. Cek apakah sudah pas menurut pemilik channel atau ustadz rujukan.",
+      "Pastikan hasil gambar semua scene tetap menampilkan tokoh tanpa wajah, terutama scene 1 dan 4, setelah deskripsi ekspresi wajahnya diganti."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Rajab datang! Allah minta kita lebih hati-hati. Kenapa?",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "surprised",
+      "screenText": "Kenapa Rajab?",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head"
+        },
+        {
+          "character": "mochi",
+          "action": "circling"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Kenapa"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Rajab salah satu dari empat bulan haram. Artinya, bulan yang Allah muliakan. Tiga lainnya Dzulqa'dah, Dzulhijjah, dan Muharram.",
+      "background": "living-room",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "4 bulan haram",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Allah berfirman: jangan menganiaya dirimu di bulan-bulan itu. Kapan pun jangan bertengkar, apalagi di bulan haram. Perbanyak kebaikan!",
+      "background": "living-room",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Jangan bertengkar",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mother",
+          "action": "reading-quran",
+          "heldItem": "quran"
+        },
+        {
+          "character": "mochi",
+          "action": "grooming-tail",
+          "at": "Kapan pun"
+        }
+      ],
+      "requestedAction": {
+        "name": "stopping-pillow-scratch",
+        "character": "mochi",
+        "description": "Mochi mengangkat kaki depan hendak mencakar bantal, lalu berhenti, menurunkan kakinya pelan, dan duduk manis dengan ekor melingkar di samping bantal."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Kapan pun"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Perbanyak kebaikan"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Siap, Bu! Mamas mau rukun, apalagi di bulan Rajab!",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Rukun selalu",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "licking"
+        },
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "apalagi"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Bulan Rajab Datang! Kenapa Harus Lebih Hati-hati?",
+    "description": "Kenapa bulan Rajab disebut bulan haram? Mamas belajar dari Ibu tentang empat bulan haram yang Allah muliakan dan kenapa kita harus rukun serta memperbanyak kebaikan (QS. At-Taubah: 36; HR. Bukhari no. 4662 dan Muslim no. 1679).\n#Shorts #BulanRajab #CeritaIslamiAnak",
+    "tags": [
+      "bulan rajab",
+      "bulan haram",
+      "empat bulan haram",
+      "kenapa rajab bulan haram",
+      "at-taubah ayat 36",
+      "cerita islami anak",
+      "belajar islam untuk anak",
+      "kenapa ya",
+      "shorts islami anak",
+      "Mamas dan Ibu"
+    ],
+    "thumbnailText": "Kenapa Rajab Istimewa?"
+  },
+  "audioPerScene": [
+    "audio/kenapa-ya-bulan-rajab-disebut-bulan-hara-60b7-adegan-1-ai-mxeqmhbl.wav",
+    "audio/kenapa-ya-bulan-rajab-disebut-bulan-hara-60b7-adegan-2-ai-mxeqnms8.wav",
+    "audio/kenapa-ya-bulan-rajab-disebut-bulan-hara-60b7-adegan-3-ai-mxeqozhw.wav",
+    "audio/kenapa-ya-bulan-rajab-disebut-bulan-hara-60b7-adegan-4-ai-mxeqpz76.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/kenapa-ya-bulan-rajab-disebut-bulan-hara-60b7-adegan-1-ai-mxeqmhbl.wav": "gemini-2.5-flash-preview-tts",
+    "audio/kenapa-ya-bulan-rajab-disebut-bulan-hara-60b7-adegan-2-ai-mxeqnms8.wav": "gemini-2.5-flash-preview-tts",
+    "audio/kenapa-ya-bulan-rajab-disebut-bulan-hara-60b7-adegan-3-ai-mxeqozhw.wav": "gemini-2.5-flash-preview-tts",
+    "audio/kenapa-ya-bulan-rajab-disebut-bulan-hara-60b7-adegan-4-ai-mxeqpz76.wav": "gemini-2.5-flash-preview-tts"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/kenapa-ya-bulan-rajab-disebut-bulan-hara-60b7-gabung.wav",
+  "render": {
+    "video": "kenapa-ya-bulan-rajab-disebut-bulan-hara-60b7.mp4",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 8.433333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.028083,
+              "end": 2.563937
+            },
+            {
+              "start": 5.878354,
+              "end": 6.425271
+            }
+          ],
+          "seconds": 7.83
+        }
+      },
+      {
+        "start": 8.433333333333334,
+        "duration": 15.033333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 4.317042,
+              "end": 5.018458
+            },
+            {
+              "start": 8.049875,
+              "end": 9.002542
+            },
+            {
+              "start": 10.080792,
+              "end": 10.442396
+            },
+            {
+              "start": 11.514188,
+              "end": 11.965833
+            },
+            {
+              "start": 13.026396,
+              "end": 13.382854
+            }
+          ],
+          "seconds": 14.45
+        }
+      },
+      {
+        "start": 23.466666666666665,
+        "duration": 16.8,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.781312,
+              "end": 2.630042
+            },
+            {
+              "start": 6.300562,
+              "end": 7.655687
+            },
+            {
+              "start": 8.640125,
+              "end": 9.121208
+            },
+            {
+              "start": 10.445729,
+              "end": 11.343271
+            },
+            {
+              "start": 13.135687,
+              "end": 14.423604
+            },
+            {
+              "start": 15.814125,
+              "end": 16.170958
+            }
+          ],
+          "seconds": 16.17
+        }
+      },
+      {
+        "start": 40.266666666666666,
+        "duration": 9.2,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0.839271,
+              "end": 1.270333
+            },
+            {
+              "start": 1.510792,
+              "end": 2.403167
+            },
+            {
+              "start": 4.375292,
+              "end": 4.977042
+            },
+            {
+              "start": 5.788146,
+              "end": 6.201812
+            }
+          ],
+          "seconds": 7.6
+        }
+      }
+    ],
+    "time": "2026-12-08T13:56:01.027Z"
+  },
+  "selectedSchedule": "2026-12-08T15:00:00.000Z",
+  "youtube": {
+    "videoId": "Dgkqxojvl-s",
+    "url": "https://www.youtube.com/watch?v=Dgkqxojvl-s",
+    "publishTime": "2026-12-08T15:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
+  },
+  "facebook": {
+    "videoId": "1161734009781817",
+    "url": "https://www.facebook.com/reel/1161734009781817",
+    "kind": "reel",
+    "publishTime": "2026-12-08T15:00:00.000Z",
+    "pageId": "1383005048238430"
+  }
 }

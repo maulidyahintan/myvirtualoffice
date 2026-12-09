@@ -78,6 +78,11 @@ import { CakeBox, CaughtCake, ReliefPuff } from './CakeCatch';
 
 /** Without a known start the cake has already been caught and the sigh of relief is over. */
 const CAKE_CAUGHT = Number.POSITIVE_INFINITY;
+import { crouchPx, tidyLook, tidyingArms } from './puttingToysAway';
+import { FloorToys, TidyingLegs, ToyBoxBack, ToyBoxFront, heldToyArt } from './ToyTidying';
+
+/** Without a known start the toys are already in the closed box and he stands satisfied. */
+const TOYS_PUT_AWAY = Number.POSITIVE_INFINITY;
 
 /** Without a known start the hands are already clasped after the shake. */
 const HANDS_CLASPED = Number.POSITIVE_INFINITY;
@@ -381,6 +386,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return peekArms(r.actionFrames ?? f);
     case 'catching-falling-cake':
       return catchArms(r.actionFrames ?? CAKE_CAUGHT);
+    case 'putting-toys-in-box':
+      return tidyingArms(r.actionFrames ?? TOYS_PUT_AWAY);
     case 'hugging-knees':
     case 'hiding-under-blanket': {
       // both forearms wrapped around the knees in front of the chest
@@ -605,6 +612,16 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     gazeX = relief.gazeX;
     gazeDown = relief.gazeY;
   }
+  // putting the toys away: squatting low, the eyes on the busy hand, then standing up with a satisfied nod
+  const tidyFrames = r.action === 'putting-toys-in-box' ? (r.actionFrames ?? TOYS_PUT_AWAY) : null;
+  const tidy = tidyFrames === null ? null : tidyLook(tidyFrames);
+  if (tidyFrames !== null && tidy) {
+    bodyTransform = `translate(0 ${crouchPx(tidyFrames)})`;
+    miring += tidy.headTiltDeg;
+    turun += tidy.headDropPx;
+    gazeX = tidy.gazeX;
+    gazeDown = tidy.gazeY;
+  }
   const stampPx = sulk ? stampLiftPx(sulkFrames) : 0;
   const puff = sulk ? stampPuff(sulkFrames) : null;
   const shoulderDrop = (sulk?.shoulderDropPx ?? 0) - (dipperFrames === null ? 0 : shoulderRaisePx(dipperFrames)) - (yawnFrames === null ? 0 : yawnShoulderLiftPx(yawnFrames)) + (relief?.shoulderDropPx ?? 0);
@@ -630,6 +647,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   if (relief) eyesShut = Math.max(eyesShut, relief.eyelid);
   let faceExpression = licked ? 'happy' : expression;
   if (fallingAsleep) faceExpression = FALLING_ASLEEP_FACE;
+  if (tidy?.satisfied) faceExpression = 'happy';
   const alisNaik = bicara ? Math.max(0, noiseS(f / 10, r.seed + 7)) : 0;
   const rambutAyun = Math.sin(f / 14) * 1.5;
   const langkah = r.jalan !== null ? Math.sin(r.jalan) * 20 : 0;
@@ -703,7 +721,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
 
       {/* kaki & sandal */}
       {wudhu ? <BareLegs k={k} id={id} footLiftPx={wudhu.footLiftPx} /> : null}
-      {sitting || wudhu || swingFrames !== null ? null : [0, 1].map((i) => (
+      {sitting || wudhu || swingFrames !== null || tidyFrames !== null ? null : [0, 1].map((i) => (
         <g key={i} transform={`translate(0 ${-i * stampPx}) rotate(${(i ? -1 : 1) * langkah + i * kickLegDeg + legTilt} ${103 + i * 34} 316)`}>
           <rect x={90 + i * 34} y={312} width={26} height={60} rx={11} fill={`url(#celana-${id})`} />
           {/* sepatu putih */}
@@ -803,8 +821,12 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {dipperFrames === null ? null : <WaterDipper elapsed={dipperFrames} f={f} />}
       {tvFrames === null ? null : <HuggedPillow squash={pillowSquash(tvFrames)} />}
       {peekFrames === null ? null : <PeekedCakeBox elapsed={peekFrames} />}
+      {tidyFrames === null ? null : <TidyingLegs k={k} elapsed={tidyFrames} />}
+      {tidyFrames === null ? null : <FloorToys elapsed={tidyFrames} />}
+      {tidyFrames === null ? null : <ToyBoxBack elapsed={tidyFrames} />}
       {backArmInFront ? tangan(false) : null}
       {tangan(true)}
+      {tidyFrames === null ? null : <ToyBoxFront elapsed={tidyFrames} />}
       {catchFrames === null ? null : <CaughtCake elapsed={catchFrames} />}
       {catchFrames === null ? null : <ReliefPuff elapsed={catchFrames} />}
       {pointingBee ? <BeePointingFinger pose={pose.kanan} skin={k.kulit} outline={k.garis} /> : null}
@@ -861,6 +883,7 @@ export function heldItemArt(r: RigProps): React.ReactNode {
   if (r.action === 'playing' && r.heldItem && r.heldItem !== 'ball') return <ItemArt id={r.heldItem} skala={1.35} />;
   if (r.action === 'stacking-blocks') return heldBlock(r.actionFrames ?? TOWER_BUILT);
   if (r.action === 'drawing-with-crayon') return <Crayon />;
+  if (r.action === 'putting-toys-in-box') return heldToyArt(r.actionFrames ?? TOYS_PUT_AWAY);
   if (r.action === 'writing-schedule') return <Crayon color={crayonColor(r.actionFrames ?? r.f)} />;
   return null;
 }

@@ -1,12 +1,84 @@
 [
   {
+    "id": "164478dc-c2e9-4506-b456-282088862c49",
+    "time": "2026-12-08T14:13:37.452Z",
+    "kind": "error",
+    "title": "Gagal membuat aksi baru \"knocking-over-milk-box\"",
+    "message": "Hasil pembuat aksi tidak sesuai format: [\n  {\n    \"expected\": \"object\",\n    \"code\": \"invalid_type\",\n    \"path\": [],\n    \"message\": \"Invalid input: expected object, received undefined\"\n  }\n]",
+    "link": "/action-requests",
+    "read": true
+  },
+  {
+    "id": "9d6681d7-7cb8-4f23-a3e0-a4663ba11d2c",
+    "time": "2026-12-08T14:13:34.542Z",
+    "kind": "error",
+    "title": "Gagal membuat aksi baru \"curling-on-belly\"",
+    "message": "Hasil pembuat aksi tidak sesuai format: [\n  {\n    \"expected\": \"object\",\n    \"code\": \"invalid_type\",\n    \"path\": [],\n    \"message\": \"Invalid input: expected object, received undefined\"\n  }\n]",
+    "link": "/action-requests",
+    "read": true
+  },
+  {
+    "id": "bacd3f42-3f58-4f29-a93b-1b0422c61e35",
+    "time": "2026-12-08T14:13:04.146Z",
+    "kind": "error",
+    "title": "Aksi \"brushing-teeth\" belum bisa digabung",
+    "message": "Belum bisa digabung: Hasil pembuat aksi tidak sesuai format: [\n  {\n    \"expected\": \"object\",\n    \"code\": \"invalid_type\",\n    \"path\": [],\n    \"message\": \"Invalid input: expected object, received undefined\"\n  }\n]",
+    "link": "/action-requests",
+    "read": true
+  },
+  {
+    "id": "d18e2818-1809-4eee-8dc2-e7700f80f364",
+    "time": "2026-12-08T08:23:17.923Z",
+    "kind": "error",
+    "title": "Gagal: Ali Merobohkan Istana Pasir, Mamas Ingin Membalas! Kenapa Ya Rasulullah ﷺ Berulang Kali Bilang \"Jangan Marah\"?",
+    "message": "Agen penulis tidak mengembalikan JSON: You've hit your session limit · resets 7:10pm (Asia/Jakarta)",
+    "link": "/episode/ali-merobohkan-istana-pasir-mamas-ingin--6953",
+    "read": true
+  },
+  {
+    "id": "7bb07e39-10be-4538-9ac2-3a2a00e372b8",
+    "time": "2026-12-08T08:23:15.524Z",
+    "kind": "error",
+    "title": "Gagal: Mamas Belajar Menyayangi Teman Yatim | Kabar Gembira dari Rasulullah ﷺ",
+    "message": "Agen reviewer tidak mengembalikan JSON: You've hit your session limit · resets 7:10pm (Asia/Jakarta)",
+    "link": "/episode/teman-baru-mamas-tidak-punya-ayah-ibu-ce-dbdb",
+    "read": true
+  },
+  {
+    "id": "ec67d930-bb67-473a-ab25-7b4ace3bf304",
+    "time": "2026-12-08T08:22:58.687Z",
+    "kind": "error",
+    "title": "Gagal: Mamas Lupa Tiga Kata Ajaib! Belajar Bilang Tolong, Maaf, dan Terima Kasih kepada Ali",
+    "message": "Agen penulis tidak mengembalikan JSON: You've hit your session limit · resets 7:10pm (Asia/Jakarta)",
+    "link": "/episode/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb",
+    "read": true
+  },
+  {
+    "id": "8ae8399d-2282-4449-9238-557583b067e7",
+    "time": "2026-12-08T08:22:55.145Z",
+    "kind": "error",
+    "title": "Gagal: Besok Masuk Sekolah Lagi! Mamas Deg-degan, Ibu Ajarkan Doa \"Bismillahi Tawakkaltu 'alallah\"",
+    "message": "Agen penulis tidak mengembalikan JSON: You've hit your session limit · resets 7:10pm (Asia/Jakarta)",
+    "link": "/episode/besok-masuk-sekolah-lagi-mamas-deg-degan-e150",
+    "read": true
+  },
+  {
+    "id": "4919b870-579b-4603-9181-4edb0d0f3ac1",
+    "time": "2026-12-08T08:22:53.799Z",
+    "kind": "error",
+    "title": "Gagal: Kenapa Ya Bulan Rajab Disebut Bulan Haram? (QS At-Taubah: 36)",
+    "message": "Agen reviewer tidak mengembalikan JSON: You've hit your session limit · resets 7:10pm (Asia/Jakarta)",
+    "link": "/episode/kenapa-ya-bulan-rajab-disebut-bulan-hara-60b7",
+    "read": true
+  },
+  {
     "id": "da30496f-9aa0-45e5-a3cb-e7caaff6e469",
     "time": "2026-12-08T08:00:39.854Z",
     "kind": "error",
     "title": "Aksi \"ducking-under-desk\" belum bisa digabung",
     "message": "Belum bisa digabung: Auto-merging packages/agents/prompts/sutradara.md\nAuto-merging packages/shared/src/channel.test.ts\nCONFLICT (content): Merge conflict in packages/shared/src/channel.test.ts\nAuto-merging packages/shared/src/channel.ts\nAuto-merging packages/shared/src/constants.ts\nCONFLICT (conten",
     "link": "/action-requests",
-    "read": false
+    "read": true
   },
   {
     "id": "9c6484ad-a46e-42af-a384-19bdb5dea124",
@@ -15,7 +87,7 @@
     "title": "Gagal membuat aksi baru \"brushing-teeth\"",
     "message": "Hasil pembuat aksi tidak sesuai format: [\n  {\n    \"expected\": \"object\",\n    \"code\": \"invalid_type\",\n    \"path\": [],\n    \"message\": \"Invalid input: expected object, received undefined\"\n  }\n]",
     "link": "/action-requests",
-    "read": false
+    "read": true
   },
   {
     "id": "b2878300-3297-4830-96ae-d512cdeab7c1",

@@ -1,0 +1,16 @@
+{
+  "name": "stopping-pillow-scratch",
+  "description": "Mochi mengangkat kaki depan hendak mencakar bantal, lalu berhenti, menurunkan kakinya pelan, dan duduk manis dengan ekor melingkar di samping bantal.",
+  "characters": [
+    "mochi"
+  ],
+  "scenes": [
+    {
+      "episodeId": "kenapa-ya-bulan-rajab-disebut-bulan-hara-60b7",
+      "scene": 3
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-08T13:28:41.039Z",
+  "updated": "2026-12-08T13:28:41.039Z"
+}

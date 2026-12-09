@@ -1,8 +1,8 @@
 {
   "id": "lupa-bilang-terima-kasih-ke-teman-ternya-50d5",
   "created": "2026-12-07T05:58:23.529Z",
-  "modified": "2026-12-07T05:58:23.529Z",
-  "status": "idea",
+  "modified": "2026-12-08T08:22:49.053Z",
+  "status": "needs_script_approval",
   "idea": {
     "title": "Lupa Bilang Terima Kasih ke Teman? Ternyata Itu Belum Bersyukur kepada Allah",
     "series": "kenapa-ya",
@@ -17,12 +17,122 @@
     ],
     "hook": "Lupa bilang terima kasih? Ternyata itu belum bersyukur kepada Allah!"
   },
-  "revisionCount": 0,
+  "revisionCount": 1,
   "log": [
     {
       "time": "2026-12-07T05:58:23.529Z",
       "by": "riset",
       "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-08T08:20:30.121Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-08T08:20:39.903Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-08T08:21:07.526Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-08T08:21:08.892Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-08T08:21:54.842Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-08T08:21:55.965Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-08T08:22:14.312Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-08T08:22:14.815Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-08T08:22:48.462Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-08T08:22:49.053Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
     }
-  ]
+  ],
+  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "script": {
+    "title": "Terima Kasih ke Teman = Bersyukur kepada Allah?",
+    "summary": "Ali meminjamkan pensil, tetapi Mamas lupa berterima kasih. Saat pulang, Ibu mengingatkan sabda Rasulullah shallallahu 'alaihi wasallam: orang yang tidak berterima kasih kepada manusia tidak bersyukur kepada Allah (HR. Abu Dawud no. 4811). Sore harinya Mamas mengembalikan pensil ke rumah Ali, berterima kasih, lalu mengajak teman-teman membiasakannya hari ini.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Kenapa terima kasih ke teman ada hubungannya dengan Allah?",
+        "visualDirection": "Close-up di kelas (latar school): tangan Ali menyodorkan pensil, Mamas langsung mengambilnya, lalu muncul tanda tanya besar yang lembut di atas kepala Mamas (tanpa ekspresi wajah)."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Ali meminjamkan pensilnya. Mamas langsung menulis, lupa berterima kasih. Ali menunggu, heran.",
+        "visualDirection": "Latar school: Mamas membungkuk sibuk menulis, sementara Ali berdiri di sampingnya dengan kepala sedikit miring dan tangan terbuka, gestur heran tanpa ekspresi wajah."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Mas, Rasulullah shallallahu 'alaihi wasallam bersabda. Siapa tidak berterima kasih kepada manusia, ia tidak bersyukur kepada Allah.",
+        "visualDirection": "Latar school-gate saat pulang: Ibu berjongkok di samping Mamas, Mamas menunduk dengan tangan di dagu seperti berpikir, dan di layar muncul teks kecil 'HR. Abu Dawud no. 4811'."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Terima kasih, Ali! Berterima kasih itu tanda syukur kepada Allah. Yuk, teman-teman, coba hari ini!",
+        "visualDirection": "Latar yard sore hari: Mamas mengembalikan pensil kepada Ali, lalu keduanya tos dan melompat kecil dengan riang, sementara Mochi ikut melompat senang di dekat mereka."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "hadits",
+        "arabicText": "لَا يَشْكُرُ اللَّهَ مَنْ لَا يَشْكُرُ النَّاسَ",
+        "latin": "Lā yasykurullāha man lā yasykurun-nās.",
+        "translation": "Tidak bersyukur kepada Allah, orang yang tidak berterima kasih kepada manusia.",
+        "source": "HR. Abu Dawud no. 4811 (shahih). Makna yang sama diriwayatkan oleh at-Tirmidzi no. 1954 dengan lafaz: \"Man lam yasykurin-nāsa lam yasykurillāh\"."
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "LOLOS. Panjangnya 53 kata (scene 1–4: 9 + 12 + 17 + 15), sesuai batas Shorts 45–65 kata. Kalau dibaca maksimal 1,4 kata/detik, durasinya sekitar 38 detik, jadi aman di bawah 60 detik. Videonya hanya membahas satu konsep.",
+      "Hook (scene 1) sudah sesuai: 9 kata, berupa pertanyaan 'kenapa' yang cocok untuk usia 7–10 tahun, dan langsung dijawab di scene 3, tidak ditunda sampai akhir. Hook ini lebih tepat daripada hook dari riset. Hook riset ('lupa bilang terima kasih = belum bersyukur') terlalu memvonis kalau berdiri sendiri. Pertahankan versi sekarang.",
+      "Syariat: tidak ada visualisasi Nabi, sahabat, atau malaikat. Sabda Nabi disampaikan lewat dialog Ibu, dengan teks sumber muncul di layar. Terjemahannya sesuai makna hadits. Tidak ada klaim keutamaan amalan yang ditambah-tambahkan.",
+      "Pemisahan bacaan Arab: tidak ada lafaz Arab atau latin yang dibacakan di narasi. Scene 3 hanya berisi terjemahan bahasa Indonesia, jadi aturan ini tidak dilanggar. Kalau nanti lafaz latin hadits mau dibacakan, buat scene tersendiri yang isinya hanya 'Lā yasykurullāha man lā yasykurun-nās.'",
+      "Perilaku negatif (lupa berterima kasih) diselesaikan dengan jelas: Mamas mengembalikan pensil dan mengucapkan terima kasih. Pesan moralnya jelas dan tidak menakut-nakuti.",
+      "Opsional, visual scene 1 dan 2: adegan 'Mamas langsung mengambil pensil' muncul dua kali. Sebaiknya scene 1 cukup memperlihatkan tangan Ali menyodorkan pensil dan tanda tanya. Biarkan aksi Mamas mengambil dan langsung menulis baru terlihat di scene 2, supaya tidak berulang.",
+      "Opsional, alur scene 2 ke 3: tidak dijelaskan bagaimana Ibu tahu kejadiannya. Ubah visual scene 3 menjadi 'Mamas bercerita kepada Ibu sambil menunjuk ke arah kelas', lalu Ibu berjongkok. Jumlah kata tidak bertambah.",
+      "Opsional, scene 4: ajakan 'coba hari ini!' agak kabur. Saran: 'Yuk, teman-teman, ucapkan terima kasih hari ini!' (+2 kata, total 55). Ajakannya jadi konkret dan tidak komersial."
+    ],
+    "humanCheck": [
+      "DALIL 1: HR. Abu Dawud no. 4811, dari Abu Hurairah. Teks: لَا يَشْكُرُ اللَّهَ مَنْ لَا يَشْكُرُ النَّاسَ. Latin: 'Lā yasykurullāha man lā yasykurun-nās.' Terjemah: 'Tidak bersyukur kepada Allah, orang yang tidak berterima kasih kepada manusia.' Cek nomor hadits ini di edisi kitab yang dipakai, karena penomoran bisa beda antar-cetakan. Cek juga status shahihnya (misalnya Shahih Abi Dawud karya al-Albani).",
+      "DALIL 1 (riwayat pendukung): HR. at-Tirmidzi no. 1954 dengan lafaz مَنْ لَمْ يَشْكُرِ النَّاسَ لَمْ يَشْكُرِ اللَّهَ ('Man lam yasykurin-nāsa lam yasykurillāh'). Cek nomor hadits ini dan penilaian at-Tirmidzi sendiri (setahu saya 'hasan shahih').",
+      "Pastikan terjemah yang diucapkan Ibu di scene 3 ('Siapa tidak berterima kasih kepada manusia, ia tidak bersyukur kepada Allah') boleh dipakai sebagai parafrase makna hadits. Pastikan juga teks sumber di layar ('HR. Abu Dawud no. 4811') benar-benar muncul di video akhir.",
+      "Pastikan gambar akhir semua tokoh (Mamas, Ali, Ibu, Mochi) tetap tanpa wajah, termasuk di close-up scene 1."
+    ]
+  }
 }

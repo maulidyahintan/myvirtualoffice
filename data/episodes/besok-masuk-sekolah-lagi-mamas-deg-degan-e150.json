@@ -1,8 +1,8 @@
 {
   "id": "besok-masuk-sekolah-lagi-mamas-deg-degan-e150",
   "created": "2026-12-07T05:55:53.302Z",
-  "modified": "2026-12-07T05:55:53.302Z",
-  "status": "idea",
+  "modified": "2026-12-08T08:23:58.860Z",
+  "status": "needs_script_approval",
   "idea": {
     "title": "Besok Masuk Sekolah Lagi! Mamas Deg-degan, Ibu Ajarkan Doa \"Bismillahi Tawakkaltu 'alallah\"",
     "series": "kisah-sebelum-tidur",
@@ -22,6 +22,178 @@
       "time": "2026-12-07T05:55:53.302Z",
       "by": "riset",
       "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-08T08:20:49.549Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-08T08:21:02.672Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-08T08:22:10.901Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-08T08:22:11.362Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-08T08:22:51.668Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-08T08:22:52.195Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-08T08:22:55.144Z",
+      "by": "tulis",
+      "message": "Agen penulis tidak mengembalikan JSON: You've hit your session limit · resets 7:10pm (Asia/Jakarta)"
+    },
+    {
+      "time": "2026-12-08T08:23:58.860Z",
+      "by": "pemilik",
+      "message": "Dipulihkan"
     }
-  ]
+  ],
+  "statusNote": "Dipulihkan",
+  "script": {
+    "title": "Besok Masuk Sekolah Lagi! Mamas Deg-degan, Ibu Ajarkan Doa \"Bismillahi Tawakkaltu 'alallah\"",
+    "summary": "Malam sebelum masuk sekolah, Mamas takut duduk sendirian tanpa teman sebangku. Idenya membawa Mochi ke sekolah gagal karena Mochi malah masuk ke tas. Ibu menenangkan Mamas dan mengajarkan doa keluar rumah: Bismillahi tawakkaltu 'alallah, la haula wa la quwwata illa billah. Paginya Mamas membaca doa di depan pintu dan berangkat dengan berani. Di gerbang sekolah, Ali mengajaknya duduk sebangku. Pesannya: kalau deg-degan menghadapi hal baru, serahkan urusan kepada Allah dengan doa, lalu berangkat dengan berani.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Assalamu'alaikum, adik-adik! Malam ini libur sekolah sudah selesai, tapi Mamas malah cemberut di balik selimut.",
+        "visualDirection": "Kamar malam yang temaram dan hangat, Mamas meringkuk di balik selimut dengan Mochi tidur di ujung kasur."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ibu, Mamas tidak mau sekolah besok! Kelasnya baru, Bu. Nanti kalau Mamas duduk sendirian, bagaimana? Kalau tidak ada yang mau jadi teman sebangku Mamas?",
+        "visualDirection": "Kamar malam, Mamas duduk di kasur sambil memeluk bantal, Ibu baru masuk dan duduk di sisi kasur."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Oh, jadi dada Mas deg-degan, ya? Sini, peluk Ibu dulu. Deg-degan itu wajar, Nak. Ibu juga pernah merasakannya waktu kecil.",
+        "visualDirection": "Kamar malam, Ibu memeluk Mamas dengan lembut di bawah cahaya lampu tidur."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Mamas punya ide! Mamas bawa Mochi saja ke sekolah. Mochi bisa duduk di sebelah Mamas. Jadi Mamas tidak sendirian!",
+        "visualDirection": "Kamar malam, Mamas tiba-tiba bersemangat dan menunjuk Mochi, tas sekolahnya terbuka di lantai."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mochi mendengar namanya disebut. Hup! Ia melompat masuk ke tas sekolah Mamas. Tas itu bergoyang-goyang. Hanya ekor oranyenya yang menyembul keluar. Meong!",
+        "visualDirection": "Kamar malam, Mochi melompat masuk ke tas sekolah, tas bergoyang pelan dengan ekor oranye mencuat keluar."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Hihi, Mochi lucu sekali. Tapi Mochi kan kucing, Mas. Kucing tidak belajar di sekolah. Nanti Mochi malah tidur di atas buku Bu Guru.",
+        "visualDirection": "Kamar malam, Ibu tertawa kecil sambil mengangkat Mochi keluar dari tas, Mamas ikut tersenyum."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Yaah, Mochi tidak boleh ikut, ya. Terus Mamas harus bagaimana, Bu? Dada Mamas masih dag-dig-dug, seperti bunyi bedug.",
+        "visualDirection": "Kamar malam, Mamas kembali lesu sambil memegang dadanya, Mochi menggosokkan kepala ke tangan Mamas."
+      },
+      {
+        "type": "question",
+        "speaker": "narrator",
+        "narration": "Adik-adik, kalau kalian jadi Mamas, apa yang bisa dilakukan supaya berani? Coba pikirkan dulu, ya. Hmm... Sudah ketemu jawabannya?",
+        "visualDirection": "Kamar malam yang tenang, Mamas dan Ibu terdiam berpikir, cahaya bulan masuk dari jendela."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Mas, kalau kita takut menghadapi hal baru, kita serahkan urusan kita kepada Allah. Allah Maha Kuat, Allah yang menolong kita. Rasulullah shallallahu 'alaihi wa sallam mengajarkan doa saat keluar rumah. Yuk, ikuti Ibu pelan-pelan.",
+        "visualDirection": "Kamar malam, Ibu menggenggam tangan Mamas dan berbicara lembut, Mamas menyimak dengan serius."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mother",
+        "narration": "Bismillāhi tawakkaltu 'alallāh, lā ḥaula wa lā quwwata illā billāh.",
+        "visualDirection": "Kamar malam yang teduh, Ibu dan Mamas menengadahkan tangan bersama, cahaya lembut lampu tidur."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, dengan nama Allah, aku berserah diri kepada Allah. Tidak ada daya dan kekuatan kecuali dengan pertolongan Allah. Kata Rasulullah, orang yang membaca doa ini akan dicukupkan dan dijaga. Jadi besok, Mamas tidak berangkat sendirian. Allah selalu menjaga Mamas.",
+        "visualDirection": "Kamar malam, Ibu menyelimuti Mamas yang mulai tersenyum tenang, Mochi meringkuk di sebelahnya."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Semalaman, Mamas mengulang doa itu sampai tertidur. Pagi harinya, Mamas berdiri di depan pintu dengan baju rapi. Tangannya memegang tali tas erat-erat. Mochi menempelkan hidung di kaca jendela, seperti ikut menyemangati. Ibu mengangguk, lalu Mamas membaca doanya.",
+        "visualDirection": "Teras depan rumah di pagi cerah, Mamas memakai tas di depan pintu, Ibu di sampingnya, Mochi mengintip dari jendela."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Bismillāhi tawakkaltu 'alallāh, lā ḥaula wa lā quwwata illā billāh.",
+        "visualDirection": "Teras depan rumah pagi hari, Mamas menengadahkan tangan dengan sungguh-sungguh sebelum melangkah keluar."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Sampai di gerbang sekolah, banyak anak yang belum Mamas kenal. Dada Mamas dag-dig-dug lagi. Tapi Mamas ingat, Allah sudah menjaganya. Mamas menarik napas, lalu melangkah dengan berani. Tiba-tiba, ada suara memanggil namanya.",
+        "visualDirection": "Gerbang sekolah yang ramai dan cerah, Mamas berdiri sambil memegang tali tas, lalu menoleh ke arah suara."
+      },
+      {
+        "type": "story",
+        "speaker": "friend",
+        "narration": "Mamas! Kita sekelas, lho! Duduk sebangku sama Ali, yuk! Tadi Ali juga deg-degan, tahu!",
+        "visualDirection": "Gerbang sekolah, Ali berlari kecil sambil melambaikan tangan ke arah Mamas dengan riang."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas tersenyum lebar. Alhamdulillah! Mamas dan Ali masuk kelas bersama, lalu duduk sebangku. Adik-adik, kalau deg-degan menghadapi hal baru, baca doa keluar rumah, lalu berangkat dengan berani, karena Allah yang menolong kita. Wassalamu'alaikum!",
+        "visualDirection": "Ruang kelas sekolah yang hangat, Mamas dan Ali duduk sebangku sambil tersenyum dengan tas di meja."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "doa",
+        "arabicText": "بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ، لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+        "latin": "Bismillāhi tawakkaltu 'alallāh, lā ḥaula wa lā quwwata illā billāh.",
+        "translation": "Dengan nama Allah, aku berserah diri kepada Allah. Tidak ada daya dan kekuatan kecuali dengan pertolongan Allah. (Dalam hadits disebutkan, orang yang membacanya ketika keluar rumah akan diberi petunjuk, dicukupkan, dan dijaga.)",
+        "source": "HR. Abu Dawud no. 5095 dan at-Tirmidzi no. 3426, dishahihkan al-Albani"
+      }
+    ]
+  },
+  "review": {
+    "decision": "needs_revision",
+    "score": 8,
+    "notes": [
+      "Tokoh tanpa wajah: arahan visual menyebut ekspresi wajah, padahal tokohnya faceless. Scene 6 ('Mamas ikut tersenyum'), scene 11 ('mulai tersenyum tenang'), dan scene 16 ('sambil tersenyum') perlu diganti dengan bahasa tubuh, misalnya 'bahu Mamas rileks, tangan bertepuk kecil' atau 'Mamas dan Ali bersandar santai, saling melambai'.",
+      "Scene 12: 'Mochi menempelkan hidung di kaca jendela' bertentangan dengan aturan tokoh tanpa wajah. Ganti jadi 'Mochi menempelkan kaki depannya di kaca jendela'.",
+      "Scene 10 dan 13: visual 'menengadahkan tangan' tidak sesuai tuntunan. Doa keluar rumah tidak ada tuntunan mengangkat tangan, doa ini dibaca sambil melangkah keluar. Scene 13: 'Mamas berdiri di ambang pintu, lalu melangkah keluar sambil membaca doa'. Scene 10: 'Ibu dan Mamas duduk berdampingan, Mamas menirukan Ibu pelan-pelan'.",
+      "Scene 12: kata 'Semalaman' terlalu berlebihan. Ganti jadi 'Mamas mengulang doa itu sampai tertidur.'",
+      "Scene 16: kalimat pesan moral sekitar 20 kata, melebihi batas 12 kata. Pecah: 'Adik-adik, kalau deg-degan, baca doa keluar rumah. Lalu berangkat dengan berani. Allah yang menolong kita.'",
+      "Opsional, scene 1: 'Malam ini libur sekolah sudah selesai' agak janggal. Usulan: 'Besok libur sekolah sudah selesai. Tapi malam ini, Mamas malah cemberut di balik selimut.'",
+      "Yang sudah baik: dalil sesuai dan keutamaannya tidak dilebih-lebihkan, bacaan Arab sudah di scene sendiri (10 dan 13), ada momen bertanya, perilaku negatif ada penyelesaiannya, dan panjang 369 kata masih dalam batas."
+    ],
+    "humanCheck": [
+      "Dalil: doa keluar rumah. Arab: بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ، لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ. Latin: 'Bismillāhi tawakkaltu 'alallāh, lā ḥaula wa lā quwwata illā billāh.' Sumber: HR. Abu Dawud no. 5095 dan at-Tirmidzi no. 3426, dishahihkan al-Albani. Cocokkan nomor haditsnya dengan cetakan yang dipakai.",
+      "Keutamaan: 'diberi petunjuk, dicukupkan, dan dijaga'. 'Diberi petunjuk' (hudita) ada di riwayat Abu Dawud, riwayat at-Tirmidzi menyebut 'dicukupkan dan dijaga'. Ucapan Ibu di scene 11 hanya menyebut 'dicukupkan dan dijaga', jadi masih aman.",
+      "Scene 16 memakai 'Ruang kelas sekolah'. Pastikan dipetakan ke latar `school` dan latar itu memang menampilkan ruang kelas.",
+      "Setelah gambar dibuat, pastikan tidak ada wajah, mata, hidung, atau mulut yang muncul pada tokoh.",
+      "Judul sudah cukup jujur dan tidak clickbait, tapi cukup panjang. Pertimbangkan versi yang lebih pendek supaya tidak terpotong di tampilan YouTube."
+    ]
+  }
 }

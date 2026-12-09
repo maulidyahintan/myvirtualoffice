@@ -253,6 +253,10 @@ oleh template animasi Remotion milik channel.
   sebelah kanannya, Mamas cepat menjulurkan kedua tangan dan menangkapnya sebelum jatuh, lalu menghela napas lega;
   kotak dan kuenya IKUT TERGAMBAR, expression "happy" atau "surprised"). Cocok di kitchen atau living-room untuk
   cerita menjaga makanan agar tidak terbuang (mubazir), lalu bersyukur "Alhamdulillah".
+- Mamas saja: `putting-toys-in-box` (berjongkok memungut mainan dari lantai satu per satu, mobil-mobilan, balok, lalu
+  gajah kayu, dan memasukkannya dengan rapi ke kotak mainan di sebelah kanannya, lalu menutup kotaknya dan berdiri
+  tersenyum puas; mainan dan kotaknya IKUT TERGAMBAR, expression "happy"). Cocok di living-room untuk cerita Mamas
+  belajar merapikan mainannya sendiri sesudah bermain (bertanggung jawab dan menjaga kebersihan).
 - **Aksi belum ada?** Kalau narasi menceritakan gerakan yang tidak ada di daftar aksi (misal Mamas merobek
   kertas, melempar bola ke atas, mengayuh sepeda), JANGAN diam-diam memakai aksi yang tidak cocok. Isi
   `requestedAction` di adegan itu: `name` = id kebab-case bahasa Inggris (misal "tearing-paper"), `character`,

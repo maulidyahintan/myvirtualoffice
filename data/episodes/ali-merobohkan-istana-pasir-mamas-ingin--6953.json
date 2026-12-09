@@ -1,8 +1,8 @@
 {
   "id": "ali-merobohkan-istana-pasir-mamas-ingin--6953",
   "created": "2026-12-06T02:05:31.819Z",
-  "modified": "2026-12-06T02:05:31.819Z",
-  "status": "idea",
+  "modified": "2026-12-08T08:23:40.794Z",
+  "status": "needs_script_approval",
   "idea": {
     "title": "Ali Merobohkan Istana Pasir, Mamas Ingin Membalas! Kenapa Ya Rasulullah ﷺ Bilang \"Jangan Marah\" Tiga Kali?",
     "series": "kenapa-ya",
@@ -22,6 +22,174 @@
       "time": "2026-12-06T02:05:31.819Z",
       "by": "riset",
       "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-08T08:21:20.647Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-08T08:21:33.718Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-08T08:23:11.121Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-08T08:23:11.730Z",
+      "by": "penulis",
+      "message": "Naskah 343 kata, kurang dari 350 kata — dikembangkan"
+    },
+    {
+      "time": "2026-12-08T08:23:11.735Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-08T08:23:17.922Z",
+      "by": "tulis",
+      "message": "Agen penulis tidak mengembalikan JSON: You've hit your session limit · resets 7:10pm (Asia/Jakarta)"
+    },
+    {
+      "time": "2026-12-08T08:23:40.794Z",
+      "by": "pemilik",
+      "message": "Dipulihkan"
     }
-  ]
+  ],
+  "statusNote": "Dipulihkan",
+  "script": {
+    "title": "Ali Merobohkan Istana Pasir, Mamas Ingin Membalas! Kenapa Ya Rasulullah ﷺ Berulang Kali Bilang \"Jangan Marah\"?",
+    "summary": "Seri Kenapa Ya? (usia 7–10). Bola Ali tidak sengaja merobohkan istana pasir Mamas. Mamas marah, lalu merebut bola Ali dan ingin menendangnya ke semak-semak. Ibu menceritakan hadits tentang seorang laki-laki yang meminta nasihat. Rasulullah ﷺ terus menjawab \"Lā taghḍab, jangan marah\" walaupun orang itu bertanya berulang kali (HR. al-Bukhari no. 6116). Ibu juga mengajarkan dua cara meredakan marah: membaca ta'awwudz (HR. al-Bukhari no. 3282 & 6115; Muslim no. 2610) dan duduk kalau sedang berdiri (HR. Abu Dawud no. 4782). Mamas jadi tenang. Ali meminta maaf, Mamas memaafkan dan ikut minta maaf karena sudah merebut bola. Lalu mereka membangun istana pasir baru bersama. Catatan: judul ide memakai kata \"tiga kali\". Lafaz hadits sebenarnya \"fa raddada mirāran\" (diulang berkali-kali), jadi judul dan naskah memakai \"berulang kali\" supaya akurat.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Assalamu'alaikum, adik-adik! Sore itu Mamas sedang membangun istana pasir di taman bermain. Ibu duduk di bangku bersama Mochi, dan Ali bermain bola tidak jauh dari situ.",
+        "visualDirection": "Taman bermain sore yang cerah. Mamas berjongkok di bak pasir, Ibu duduk di bangku dengan Mochi, dan Ali menggiring bola di kejauhan."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Lihat, Ali! Istanaku punya tiga menara. Tinggi sekali, kan? Sebentar lagi aku pasang bendera dari daun!",
+        "visualDirection": "Playground: Mamas bangga menunjuk istana pasir bermenara tiga sambil memegang sehelai daun."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Ali berlari mengejar bolanya. Duk! Bola itu menabrak istana Mamas. Tiga menaranya roboh semua. Mochi melompat kaget, kumisnya penuh pasir.",
+        "visualDirection": "Playground: bola menggelinding menabrak istana pasir sampai runtuh, Mochi terlompat dengan kumis berpasir, dan Ali berhenti terkejut."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Aliii! Istanaku hancur! Sini bolamu! Biar aku tendang jauh-jauh ke semak-semak!",
+        "visualDirection": "Playground: Mamas berdiri dan merebut bola dari tangan Ali dengan tangan mengepal, sementara Ali mundur dengan bingung."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Mas, tunggu sebentar. Ibu lihat Mamas merebut bola Ali, dan tangan Mamas mengepal. Mamas sedang marah sekali, ya?",
+        "visualDirection": "Playground: Ibu menghampiri dengan tenang dan menyentuh bahu Mamas yang masih memeluk bola."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Iya, Bu! Dadaku panas. Tapi Ali yang salah! Dia merusak istanaku. Kenapa aku tidak boleh membalas?",
+        "visualDirection": "Playground: Mamas menunjuk istana yang runtuh sambil menatap Ibu, dan Ali berdiri diam di belakang."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Ibu ceritakan dulu, ya. Dulu ada seorang laki-laki datang kepada Rasulullah shallallahu 'alaihi wa sallam. Ia berkata, 'Berilah aku nasihat.' Rasulullah menjawab singkat sekali.",
+        "visualDirection": "Latar gurun yang tenang dengan cahaya lembut, tanpa sosok manusia, sebagai simbol kisah zaman Rasulullah ﷺ."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Lā taghḍab.",
+        "visualDirection": "Gurun yang tenang dengan cahaya keemasan, teks latin 'Lā taghḍab' muncul perlahan."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, jangan marah. Laki-laki itu meminta nasihat lagi, berulang kali. Tapi jawabannya tetap sama: jangan marah. Itu tanda nasihatnya sangat penting. Saat marah, kita mudah berbuat hal yang nanti kita sesali. Seperti Mamas tadi, hampir menendang bola Ali ke semak-semak.",
+        "visualDirection": "Kembali ke playground: Ibu berjongkok sejajar Mamas, sedangkan Mamas menunduk melihat bola di pelukannya."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Hmm, iya juga. Nanti bola Ali hilang, Ali jadi sedih. Tadi aku sudah coba menghentakkan kaki, tapi dadaku masih panas, Bu. Aku harus bagaimana?",
+        "visualDirection": "Playground: Mamas menghentakkan kaki ke pasir sekali, lalu menatap Ibu dengan bingung."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Rasulullah juga mengajarkan caranya. Pernah ada dua orang yang saling marah. Rasulullah bersabda, ada satu kalimat yang bisa menghilangkan marahnya. Yuk, Mas, kita baca pelan-pelan.",
+        "visualDirection": "Playground: Ibu memegang kedua tangan Mamas dengan lembut, dan suasana sore menjadi tenang."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "A'ūdzu billāhi minasy syaiṭhānir rajīm.",
+        "visualDirection": "Playground: Mamas memejamkan diri sejenak dengan tangan di dada, cahaya sore lembut di sekitarnya."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, aku berlindung kepada Allah dari setan yang terkutuk. Ada cara kedua: kalau marah sambil berdiri, duduklah. Nah, Mamas sudah duduk. Tarik napas pelan-pelan. Lihat, Mochi juga ikut duduk di pangkuan Mamas.",
+        "visualDirection": "Playground: Mamas duduk di tepi bak pasir sambil menarik napas, dan Mochi naik ke pangkuannya lalu meringkuk santai."
+      },
+      {
+        "type": "question",
+        "speaker": "narrator",
+        "narration": "Adik-adik, sekarang Mamas sudah tenang. Menurut adik, apa yang sebaiknya Mamas lakukan dengan bola Ali? Coba pikirkan dulu, ya.",
+        "visualDirection": "Playground: Mamas duduk memegang bola, menoleh ke arah Ali yang menunggu, adegan berhenti sejenak untuk jeda berpikir."
+      },
+      {
+        "type": "story",
+        "speaker": "friend",
+        "narration": "Mamas, maafkan aku, ya. Aku tadi tidak hati-hati menendang bola. Boleh aku bantu membangun istananya lagi?",
+        "visualDirection": "Playground: Ali mendekat pelan dan berjongkok di samping Mamas di bak pasir."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas mengembalikan bola Ali. 'Aku maafkan. Maaf juga, tadi aku merebut bolamu,' kata Mamas. Mereka membangun istana baru bersama, lebih besar dari sebelumnya. Mochi ikut menggali kolam kecil, lalu bersin kena pasir. Hachim! Jadi, adik-adik, kalau marah, ingat nasihat Rasulullah: jangan marah. Baca ta'awwudz, duduk, lalu bicara baik-baik. Wassalamu'alaikum!",
+        "visualDirection": "Playground saat senja: Mamas dan Ali membangun istana pasir besar bersama, Mochi bersin di dekat kolam kecil, dan Ibu tersenyum dari bangku."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "hadits",
+        "arabicText": "أَنَّ رَجُلًا قَالَ لِلنَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: أَوْصِنِي، قَالَ: لَا تَغْضَبْ، فَرَدَّدَ مِرَارًا، قَالَ: لَا تَغْضَبْ",
+        "latin": "Anna rajulan qāla lin-Nabiyyi ṣallallāhu 'alaihi wa sallam: auṣinī. Qāla: lā taghḍab. Fa raddada mirāran, qāla: lā taghḍab.",
+        "translation": "Seorang laki-laki berkata kepada Nabi ﷺ, \"Berilah aku nasihat.\" Beliau bersabda, \"Jangan marah.\" Orang itu mengulang permintaannya berkali-kali, dan beliau tetap bersabda, \"Jangan marah.\"",
+        "source": "HR. al-Bukhari no. 6116, dari Abu Hurairah radhiyallahu 'anhu"
+      },
+      {
+        "type": "hadits",
+        "arabicText": "إِنِّي لَأَعْلَمُ كَلِمَةً لَوْ قَالَهَا لَذَهَبَ عَنْهُ مَا يَجِدُ، لَوْ قَالَ: أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+        "latin": "Innī la'a'lamu kalimatan law qālahā ladzahaba 'anhu mā yajid, law qāla: a'ūdzu billāhi minasy syaiṭhānir rajīm.",
+        "translation": "Sungguh aku mengetahui satu kalimat yang jika ia ucapkan, akan hilang apa yang ia rasakan (marahnya), yaitu jika ia mengucapkan: Aku berlindung kepada Allah dari setan yang terkutuk.",
+        "source": "HR. al-Bukhari no. 3282 dan 6115; Muslim no. 2610, dari Sulaiman bin Shurad radhiyallahu 'anhu (lafaz Muslim)"
+      },
+      {
+        "type": "doa",
+        "arabicText": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+        "latin": "A'ūdzu billāhi minasy syaiṭhānir rajīm.",
+        "translation": "Aku berlindung kepada Allah dari setan yang terkutuk.",
+        "source": "Diajarkan dalam HR. al-Bukhari no. 6115 dan Muslim no. 2610 sebagai bacaan saat marah"
+      },
+      {
+        "type": "hadits",
+        "arabicText": "إِذَا غَضِبَ أَحَدُكُمْ وَهُوَ قَائِمٌ فَلْيَجْلِسْ، فَإِنْ ذَهَبَ عَنْهُ الْغَضَبُ وَإِلَّا فَلْيَضْطَجِعْ",
+        "latin": "Idzā ghaḍiba aḥadukum wa huwa qā'imun falyajlis, fa in dzahaba 'anhul ghaḍabu wa illā falyaḍṭaji'.",
+        "translation": "Jika salah seorang dari kalian marah dalam keadaan berdiri, hendaklah ia duduk. Jika marahnya hilang (maka cukup), jika tidak, hendaklah ia berbaring.",
+        "source": "HR. Abu Dawud no. 4782, dari Abu Dzar radhiyallahu 'anhu (dishahihkan al-Albani)"
+      }
+    ]
+  }
 }
