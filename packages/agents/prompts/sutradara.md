@@ -253,6 +253,10 @@ oleh template animasi Remotion milik channel.
   bawah, depan, lalu belakang, busa putih muncul di mulut, sesekali berkumur dari gelas kecil; wastafelnya IKUT
   TERGAMBAR, expression "happy" atau "calm"). Cocok di kitchen atau bedroom-night untuk cerita menjaga kebersihan
   (sikat gigi sebelum tidur, "kebersihan sebagian dari iman").
+- Mamas saja: `putting-toys-in-box` (berjongkok memungut mainan dari lantai satu per satu, mobil-mobilan, balok, lalu
+  gajah kayu, dan memasukkannya dengan rapi ke kotak mainan di sebelah kanannya, lalu menutup kotaknya dan berdiri
+  tersenyum puas; mainan dan kotaknya IKUT TERGAMBAR, expression "happy"). Cocok di living-room untuk cerita Mamas
+  belajar merapikan mainannya sendiri sesudah bermain (bertanggung jawab dan menjaga kebersihan).
 - **Aksi belum ada?** Kalau narasi menceritakan gerakan yang tidak ada di daftar aksi (misal Mamas merobek
   kertas, melempar bola ke atas, mengayuh sepeda), JANGAN diam-diam memakai aksi yang tidak cocok. Isi
   `requestedAction` di adegan itu: `name` = id kebab-case bahasa Inggris (misal "tearing-paper"), `character`,
