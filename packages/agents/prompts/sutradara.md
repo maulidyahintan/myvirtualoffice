@@ -249,6 +249,10 @@ oleh template animasi Remotion milik channel.
   sebelah kanannya, Mamas cepat menjulurkan kedua tangan dan menangkapnya sebelum jatuh, lalu menghela napas lega;
   kotak dan kuenya IKUT TERGAMBAR, expression "happy" atau "surprised"). Cocok di kitchen atau living-room untuk
   cerita menjaga makanan agar tidak terbuang (mubazir), lalu bersyukur "Alhamdulillah".
+- Mamas saja: `brushing-teeth` (berdiri di depan wastafel kecil memegang sikat gigi, menyikat gigi pelan-pelan: atas,
+  bawah, depan, lalu belakang, busa putih muncul di mulut, sesekali berkumur dari gelas kecil; wastafelnya IKUT
+  TERGAMBAR, expression "happy" atau "calm"). Cocok di kitchen atau bedroom-night untuk cerita menjaga kebersihan
+  (sikat gigi sebelum tidur, "kebersihan sebagian dari iman").
 - Mamas saja: `putting-toys-in-box` (berjongkok memungut mainan dari lantai satu per satu, mobil-mobilan, balok, lalu
   gajah kayu, dan memasukkannya dengan rapi ke kotak mainan di sebelah kanannya, lalu menutup kotaknya dan berdiri
   tersenyum puas; mainan dan kotaknya IKUT TERGAMBAR, expression "happy"). Cocok di living-room untuk cerita Mamas
