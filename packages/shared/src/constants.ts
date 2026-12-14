@@ -197,6 +197,8 @@ export const SCENE_PROPS = [
  * with him).
  * Mamas only: catching-falling-cake (a slice of cake pops out of an open cake box on a stool at his right, he quickly
  * holds out both hands and catches it before it falls, then lets out a long sigh of relief; box and cake drawn with him).
+ * Mamas only: brushing-teeth (stands at a small sink holding a little toothbrush and slowly brushes the upper, lower,
+ * front and back teeth while white foam builds at the mouth, now and then gargling from a small cup; sink drawn with him).
  * Mamas only: putting-toys-in-box (squats down, picks his toys up off the floor one by one, a toy car, a block and a
  * wooden elephant, and sets each neatly into a toy box at his right, then closes its lid and stands up smiling,
  * satisfied; the toys and box are drawn with him).
@@ -277,6 +279,7 @@ export const ACTIONS = [
   'putting-toys-in-box',
   'writing-schedule',
   'ducking-under-desk',
+  'brushing-teeth',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;

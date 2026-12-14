@@ -75,6 +75,8 @@ import { peekArms, peekLook } from './sneakyPeek';
 import { CakeBox as PeekedCakeBox } from './CakeBox';
 import { catchArms, catchLook } from './catchingCake';
 import { CakeBox, CaughtCake, ReliefPuff } from './CakeCatch';
+import { brushingMotion } from './brushingTeeth';
+import { BrushingSink, MouthFoam, RinseCup, Toothbrush } from './BrushingSink';
 
 /** Without a known start the cake has already been caught and the sigh of relief is over. */
 const CAKE_CAUGHT = Number.POSITIVE_INFINITY;
@@ -386,6 +388,10 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return peekArms(r.actionFrames ?? f);
     case 'catching-falling-cake':
       return catchArms(r.actionFrames ?? CAKE_CAUGHT);
+    case 'brushing-teeth': {
+      const { kiri, kanan } = brushingMotion(r.actionFrames ?? f);
+      return { kiri, kanan };
+    }
     case 'putting-toys-in-box':
       return tidyingArms(r.actionFrames ?? TOYS_PUT_AWAY);
     case 'hugging-knees':
@@ -612,6 +618,13 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     gazeX = relief.gazeX;
     gazeDown = relief.gazeY;
   }
+  // brushing the teeth: the head leans away from the brush at the back teeth and tips up to gargle
+  const brushFrames = r.action === 'brushing-teeth' ? (r.actionFrames ?? f) : null;
+  const brushing = brushFrames === null ? null : brushingMotion(brushFrames);
+  if (brushing) {
+    miring += brushing.headTiltDeg;
+    turun -= brushing.headLiftPx;
+  }
   // putting the toys away: squatting low, the eyes on the busy hand, then standing up with a satisfied nod
   const tidyFrames = r.action === 'putting-toys-in-box' ? (r.actionFrames ?? TOYS_PUT_AWAY) : null;
   const tidy = tidyFrames === null ? null : tidyLook(tidyFrames);
@@ -632,7 +645,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   const shakingPillow = r.action === 'shaking-pillow';
   // on the swing the child sits on the seat holding the ropes, the legs swinging with it
   const swingFrames = r.action === 'swinging' ? (r.actionFrames ?? f) : null;
-  const backArmInFront = Boolean(r.carriedCat || wudhu || shakingBlanket || shakingPillow || cross || peek);
+  const backArmInFront = Boolean(r.carriedCat || wudhu || shakingBlanket || shakingPillow || cross || peek || brushing);
   const backArmBehindBody = expression === 'thinking' && !backArmInFront;
   const asleepFrames = r.actionFrames ?? ASLEEP;
   let eyesShut = licked || sleeping ? 1 : r.tutup;
@@ -654,6 +667,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   const frontHandArt = sky ? (
     <PointingFinger armAngleDeg={pose.kanan.bahu + pose.kanan.siku} mirrored skin={k.kulit} outline={k.garis} />
   ) : heldItemArt(r);
+  const backHandArt = brushing ? <RinseCup /> : undefined;
 
   const tangan = (kanan: boolean) => (
     <Arm
@@ -669,7 +683,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       warnaTangan={k.kulit}
       garis={k.garis}
       lenganBaju={{ panjang: 36, warna: k.lengan, garis: k.bajuGaris }}
-      pegang={kanan ? frontHandArt : undefined}
+      pegang={kanan ? frontHandArt : backHandArt}
     />
   );
 
@@ -718,6 +732,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {swingFrames === null ? null : <SwingRopes />}
       {sulk ? <SulkingGoal /> : null}
       {drawing ? <GrassPatch /> : null}
+      {brushing ? <BrushingSink /> : null}
 
       {/* kaki & sandal */}
       {wudhu ? <BareLegs k={k} id={id} footLiftPx={wudhu.footLiftPx} /> : null}
@@ -806,6 +821,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
             pout={cross !== null}
           />
         </g>
+        {brushFrames === null ? null : <MouthFoam elapsed={brushFrames} />}
         {rolling ? <BackOfHead k={k} id={id} headwear={headwear} opacity={backView(rollDeg)} /> : null}
       </g>
 
@@ -885,5 +901,6 @@ export function heldItemArt(r: RigProps): React.ReactNode {
   if (r.action === 'drawing-with-crayon') return <Crayon />;
   if (r.action === 'putting-toys-in-box') return heldToyArt(r.actionFrames ?? TOYS_PUT_AWAY);
   if (r.action === 'writing-schedule') return <Crayon color={crayonColor(r.actionFrames ?? r.f)} />;
+  if (r.action === 'brushing-teeth') return <Toothbrush elapsed={r.actionFrames ?? r.f} />;
   return null;
 }
