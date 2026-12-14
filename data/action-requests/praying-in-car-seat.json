@@ -1,0 +1,16 @@
+{
+  "name": "praying-in-car-seat",
+  "description": "Mamas duduk di kursi mobil dengan pintu mobil terbuka di depan rumah, sabuk pengaman terpasang, menengadahkan tangan berdoa dengan khusyuk, lalu minum air dari botol kecil dan pelan-pelan tertidur bersandar di kursi; Mochi meringkuk di keranjang hewan di sampingnya.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce",
+      "scene": 13
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-10T10:09:03.720Z",
+  "updated": "2026-12-10T10:09:03.720Z"
+}

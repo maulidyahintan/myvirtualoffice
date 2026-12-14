@@ -1,0 +1,16 @@
+{
+  "name": "pointing-at-sand-castle",
+  "description": "Mamas berjongkok bangga di samping istana pasir bermenara tiga, menunjuk menaranya sambil memegang sehelai daun hijau kecil sebagai bendera.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "ali-merobohkan-istana-pasir-mamas-ingin--6953",
+      "scene": 2
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-10T10:15:04.600Z",
+  "updated": "2026-12-10T10:15:04.600Z"
+}

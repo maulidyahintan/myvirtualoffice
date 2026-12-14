@@ -1,0 +1,16 @@
+{
+  "name": "reaching-door-handle",
+  "description": "Mamas bersepatu berdiri di depan pintu rumah yang tertutup, mengulurkan tangan hampir menyentuh gagang pintu, lalu berhenti sebentar seperti teringat sesuatu.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "mau-keluar-rumah-mamas-bilang-bismillahi-101e",
+      "scene": 1
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-10T10:23:01.067Z",
+  "updated": "2026-12-10T10:23:01.067Z"
+}
