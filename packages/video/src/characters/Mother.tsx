@@ -14,6 +14,7 @@ import { MOTHER_BLANKET_RIG, shakingBlanketArms } from './shakingBlanket';
 import { MOTHER_COVER_RIG, coverMouthArms, nodDropPx, yawnEyelid } from './coveringMouth';
 import { ANTS_HEAD_TILT_DEG, GAZE_AHEAD, GAZE_DOWN, antsGaze, crouchDropPx, plateArms } from './plateLifting';
 import { AntRow, BiscuitPlate, CrouchingAbaya, PicnicMat } from './BiscuitPlate';
+import { FULLY_DUCKED, motherDuckArms, motherDuckPx } from './duckingUnderDesk';
 import { Face } from './Face';
 import { shade, useLook } from './looks';
 
@@ -107,6 +108,8 @@ function poseIbu(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return coverMouthArms(r.actionFrames ?? f, MOTHER_COVER_RIG);
     case 'lifting-plate-carefully':
       return plateArms(r.actionFrames ?? f);
+    case 'ducking-under-desk':
+      return motherDuckArms(r.actionFrames ?? FULLY_DUCKED);
   }
   if (expression === 'surprised') {
     // kedua tangan terangkat ke dada
@@ -153,7 +156,10 @@ export const Mother: React.FC<RigProps> = (r) => {
   // drying the child's face she kneels too, leaning her head towards the child
   // covering her mouth she sits (the abaya spread as when kneeling), then nods softly towards Mamas
   const coveringMouth = r.action === 'covering-mouth-with-hand';
-  const kneeling = hugging || coveringMouth || r.action === 'drying-face-with-towel' || r.action === 'holding-shoulders';
+  // ducking beside the desk Mamas hides under, she kneels with her head sunk under her hands
+  const ducking = r.action === 'ducking-under-desk';
+  if (ducking) turun += motherDuckPx(r.actionFrames ?? FULLY_DUCKED);
+  const kneeling = hugging || coveringMouth || ducking || r.action === 'drying-face-with-towel' || r.action === 'holding-shoulders';
   const coverFrames = r.actionFrames ?? f;
   if (coveringMouth) turun += nodDropPx(coverFrames, MOTHER_COVER_RIG);
   if (r.action === 'drying-face-with-towel') miring += MOTHER_TOWEL_LEAN_DEG;

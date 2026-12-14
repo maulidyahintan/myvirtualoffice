@@ -235,6 +235,10 @@ oleh template animasi Remotion milik channel.
   beberapa kali dengan ceria sambil sedikit berjinjit; tampilkan `friend` di adegan supaya Mamas menghadapnya; pakai
   `at` supaya lambaiannya pas, expression "happy"). Cocok di playground, school-gate, atau yard-evening saat pamit
   pulang setelah bermain, sambil mengucap salam.
+- Mamas saja: `ducking-under-desk` (berjongkok merunduk di bawah meja belajar kayu yang kokoh, satu tangan menutupi
+  kepala dan tangan lain memegang kaki meja erat-erat; meja dan Ibu yang berlutut merunduk di sampingnya IKUT
+  TERGAMBAR, jadi jangan tambahkan "mother" di adegan itu). Cocok di living-room, school, atau library saat cerita
+  gempa bumi atau latihan siaga bencana, ketika Ibu mengajari berlindung dengan tenang sambil berdoa.
 - Mamas saja: `watching-tv-hugging-pillow` (duduk di sofa memeluk bantal di dada, asyik menonton televisi yang menyala
   di sebelah kanannya, badan condong ke arah TV dan sesekali bergoyang kecil karena senang; sofa dan TV-nya IKUT
   TERGAMBAR, expression "happy"). Cocok di living-room untuk cerita Mamas keasyikan menonton sampai lupa waktu

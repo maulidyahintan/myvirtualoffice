@@ -14,6 +14,7 @@ import { shoutMouth, startleJump } from './reactions';
 import { sobBounce } from './emotion';
 import { Sofa } from './Sofa';
 import { SideSwingPicture } from './SideSwing';
+import { MotherBesideDesk, StudyDesk } from './DuckingDesk';
 
 /** Cara karakter muncul di adegan. */
 export type Entrance = 'kiri' | 'kanan' | 'muncul' | 'ada';
@@ -77,6 +78,8 @@ export const CharacterFigure: React.FC<Props> = ({
   const seed = SEED[id] ?? 0;
   // pushing or tugging the swing, Mamas, Ali and the swing are one side-view picture
   const swingPicture = id === 'mamas' && (action === 'tugging-swing-rope' || action === 'pushing-swing') ? action : undefined;
+  // ducking under the desk, the desk and Mother kneeling beside it are drawn with Mamas
+  const underDesk = id === 'mamas' && action === 'ducking-under-desk';
   const cara: Entrance = diam ? 'ada' : masuk;
 
   // --- masuk: berjalan dari sisi layar atau pop dengan pegas
@@ -184,6 +187,7 @@ export const CharacterFigure: React.FC<Props> = ({
       ) : (
         <ellipse cx={120} cy={392} rx={(78 + napas * 2) * (1 - naik / 120)} ry={10} fill="rgba(0,0,0,0.15)" />
       )}
+      {underDesk && <StudyDesk />}
       <g transform={`translate(${goyang} ${-naik}) rotate(${lean} 120 392) translate(120 392) scale(${sx} ${sy}) translate(-120 -392)`}>
         {id === 'mamas' && !swingPicture && <Mamas {...rig} />}
         {id === 'mother' && <Mother {...rig} />}
@@ -192,6 +196,7 @@ export const CharacterFigure: React.FC<Props> = ({
       </g>
       {/* outside the body's sway, so the sofa stays still in front of the hiding cat */}
       {action === 'hiding-behind-sofa' && <Sofa />}
+      {underDesk && <MotherBesideDesk rig={rig} />}
     </svg>
   );
 };

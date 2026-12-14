@@ -202,6 +202,9 @@ export const SCENE_PROPS = [
  * Mamas only: putting-toys-in-box (squats down, picks his toys up off the floor one by one, a toy car, a block and a
  * wooden elephant, and sets each neatly into a toy box at his right, then closes its lid and stands up smiling,
  * satisfied; the toys and box are drawn with him).
+ * Mamas only: ducking-under-desk (crouches under a sturdy wooden study desk with his head ducked, one hand covering
+ * his head and the other gripping a desk leg tightly; the desk and Mother kneeling and ducking beside it are drawn
+ * with him).
  */
 export const ACTIONS = [
   'holding',
@@ -275,6 +278,7 @@ export const ACTIONS = [
   'catching-falling-cake',
   'putting-toys-in-box',
   'writing-schedule',
+  'ducking-under-desk',
   'brushing-teeth',
 ] as const;
 

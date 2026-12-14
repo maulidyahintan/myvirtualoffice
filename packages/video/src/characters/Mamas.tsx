@@ -70,6 +70,7 @@ import { knockLook, knockingArms } from './knockingDoor';
 import { KnockedDoor } from './KnockedDoor';
 import { TV_GAZE, pillowHugArms, pillowSquash, tvBodyTransform, tvHeadDuckPx } from './watchingTv';
 import { HuggedPillow, SofaLegs, SofaSeat, Television } from './TvSofa';
+import { FULLY_DUCKED, childDuck, duckingChildArms } from './duckingUnderDesk';
 import { peekArms, peekLook } from './sneakyPeek';
 import { CakeBox as PeekedCakeBox } from './CakeBox';
 import { catchArms, catchLook } from './catchingCake';
@@ -381,6 +382,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return yawnArms(r.actionFrames ?? f, f);
     case 'watching-tv-hugging-pillow':
       return pillowHugArms(r.actionFrames ?? f, f);
+    case 'ducking-under-desk':
+      return duckingChildArms(r.actionFrames ?? FULLY_DUCKED);
     case 'peeking-into-box-sneakily':
       return peekArms(r.actionFrames ?? f);
     case 'catching-falling-cake':
@@ -489,7 +492,9 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   const yawn = yawnFrames === null ? null : yawnHead(yawnFrames, f);
   // watching TV he sits on a sofa hugging a pillow, leaning in towards the screen at his right
   const tvFrames = r.action === 'watching-tv-hugging-pillow' ? (r.actionFrames ?? f) : null;
-  const sitting = huggingKnees || underBlanket || stacking || drawing !== null || schedule !== null || yawn !== null || tvFrames !== null;
+  // crouched under the desk, knees up like sitting, the head ducked towards the hand covering it
+  const duck = r.action === 'ducking-under-desk' ? childDuck(r.actionFrames ?? FULLY_DUCKED) : null;
+  const sitting = huggingKnees || underBlanket || stacking || drawing !== null || schedule !== null || yawn !== null || tvFrames !== null || duck !== null;
   const craving = r.action === 'craving';
   const blocksCollapsing = r.action === 'blocks-collapsing';
   // looking down: sad, reading, hugging the knees; a little down at the treat or the blocks
@@ -601,6 +606,10 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     miring += yawn.tiltDeg;
     turun += yawn.dropPx;
   }
+  if (duck) {
+    miring += duck.tiltDeg;
+    turun += duck.dropPx;
+  }
   // catching the cake: the eyes follow it, then the shoulders and head sink with a sigh of relief
   const catchFrames = r.action === 'catching-falling-cake' ? (r.actionFrames ?? CAKE_CAUGHT) : null;
   const relief = catchFrames === null ? null : catchLook(catchFrames);
@@ -629,7 +638,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   const stampPx = sulk ? stampLiftPx(sulkFrames) : 0;
   const puff = sulk ? stampPuff(sulkFrames) : null;
   const shoulderDrop = (sulk?.shoulderDropPx ?? 0) - (dipperFrames === null ? 0 : shoulderRaisePx(dipperFrames)) - (yawnFrames === null ? 0 : yawnShoulderLiftPx(yawnFrames)) + (relief?.shoulderDropPx ?? 0);
-  const frontShoulderLift =(scratching ? SCRATCH_SHOULDER_LIFT_PX : 0) - (wudhu?.shoulderDropPx ?? 0) + (sky?.shoulderLiftPx ?? 0) + (wave?.shoulderLiftPx ?? 0);
+  const frontShoulderLift =(scratching ? SCRATCH_SHOULDER_LIFT_PX : 0) - (wudhu?.shoulderDropPx ?? 0) + (sky?.shoulderLiftPx ?? 0) + (wave?.shoulderLiftPx ?? 0) + (duck?.shoulderLiftPx ?? 0);
   // washing the face and mouth, the back hand comes in front of the head
   // shaking out a blanket or a pillow, both hands hold its edge in front of the body
   const shakingBlanket = r.action === 'shaking-blanket';
@@ -754,7 +763,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {outfit === 'koko' ? <KokoDetails k={k} id={id} /> : <TShirtDetails k={k} />}
 
       {r.action === 'wearing-backpack' ? <BackpackStraps /> : null}
-      {huggingKnees || underBlanket || yawn ? <SittingLegs k={k} id={id} /> : null}
+      {huggingKnees || underBlanket || yawn || duck ? <SittingLegs k={k} id={id} /> : null}
       {swingFrames === null ? null : <SwingSeat />}
       {swingFrames === null ? null : <SwingLegs k={k} id={id} shinDeg={shinAngle(swingFrames)} />}
       {craving ? <CravingTreat item={r.heldItem ?? 'chocolate-cake'} f={f} /> : null}
