@@ -23,6 +23,7 @@ import {
 } from '@kantor/shared';
 import { toolDecision } from './actionGuard.ts';
 import { gitFailure, isStaleMergeLock, mergeTreeConflicts } from './actionMerge.ts';
+import { agentResultProblem } from './agentResult.ts';
 
 const run = promisify(execFile);
 const MAX_OUTPUT_BYTES = 20 * 1024 * 1024;
@@ -118,6 +119,8 @@ async function runWorktreeAgent<T extends z.ZodType>(prompt: string, output: T, 
   for await (const message of conversation) {
     if (message.type !== 'result') continue;
     if (message.subtype !== 'success') throw new Error(`Pembuat aksi berhenti: ${message.subtype}`);
+    const problem = agentResultProblem(message);
+    if (problem) throw new Error(`Pembuat aksi berhenti: ${problem}`);
     const parsed = output.safeParse(message.structured_output);
     if (!parsed.success) throw new Error(`Hasil pembuat aksi tidak sesuai format: ${parsed.error.message}`);
     return parsed.data;
