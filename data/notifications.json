@@ -1,5 +1,104 @@
 [
   {
+    "id": "db3567ac-508d-4cb5-b482-64d03082f315",
+    "time": "2026-12-14T13:55:17.619Z",
+    "kind": "error",
+    "title": "Aksi \"ducking-under-desk\" belum bisa digabung",
+    "message": "Belum bisa digabung: error: Your local changes to the following files would be overwritten by merge:\n\tpackages/agents/prompts/sutradara.md\n\tpackages/shared/src/constants.ts\nPlease commit your changes or stash them before you merge.\nAborting\nMerge with strategy ort failed.",
+    "link": "/action-requests",
+    "read": true
+  },
+  {
+    "id": "a1ac6cfe-8b4e-4a23-9ba1-e6d0eb798d28",
+    "time": "2026-12-12T01:37:56.624Z",
+    "kind": "error",
+    "title": "Gagal: Kenapa Terima Kasih ke Teman Tanda Syukur kepada Allah?",
+    "message": "The user has exceeded the number of videos they may upload.",
+    "link": "/episode/lupa-bilang-terima-kasih-ke-teman-ternya-50d5",
+    "read": true
+  },
+  {
+    "id": "8e9a68db-66d3-4034-935a-75d3d5dfcffe",
+    "time": "2026-12-12T01:32:09.061Z",
+    "kind": "error",
+    "title": "Gagal: Baca Ayat Kursi Sebelum Tidur! Hafalan Al-Baqarah 255",
+    "message": "The user has exceeded the number of videos they may upload.",
+    "link": "/episode/ayat-kursi-sebelum-tidur-dijaga-allah-sa-7435",
+    "read": true
+  },
+  {
+    "id": "dfcd6384-be8f-433c-80ad-155ba698f4ea",
+    "time": "2026-12-09T02:12:32.575Z",
+    "kind": "error",
+    "title": "Aksi \"ducking-under-desk\" belum bisa digabung",
+    "message": "Belum bisa digabung: Auto-merging packages/agents/prompts/sutradara.md\nAuto-merging packages/shared/src/channel.test.ts\nCONFLICT (content): Merge conflict in packages/shared/src/channel.test.ts\nAuto-merging packages/shared/src/channel.ts\nAuto-merging packages/shared/src/constants.ts\nCONFLICT (conten",
+    "link": "/action-requests",
+    "read": true
+  },
+  {
+    "id": "338f4c14-cace-47a1-959f-2a5ccee68c4c",
+    "time": "2026-12-08T14:18:39.349Z",
+    "kind": "error",
+    "title": "Gagal membuat aksi baru \"curling-on-belly\"",
+    "message": "Hasil pembuat aksi tidak sesuai format: [\n  {\n    \"expected\": \"object\",\n    \"code\": \"invalid_type\",\n    \"path\": [],\n    \"message\": \"Invalid input: expected object, received undefined\"\n  }\n]",
+    "link": "/action-requests",
+    "read": true
+  },
+  {
+    "id": "09fb9978-717b-48f3-852e-4fa2d62b4333",
+    "time": "2026-12-08T14:17:41.759Z",
+    "kind": "error",
+    "title": "Gagal membuat aksi baru \"snatching-crayon\"",
+    "message": "Hasil pembuat aksi tidak sesuai format: [\n  {\n    \"expected\": \"object\",\n    \"code\": \"invalid_type\",\n    \"path\": [],\n    \"message\": \"Invalid input: expected object, received undefined\"\n  }\n]",
+    "link": "/action-requests",
+    "read": true
+  },
+  {
+    "id": "06778ace-e032-4ff2-bf01-d02383796c86",
+    "time": "2026-12-08T14:16:40.879Z",
+    "kind": "error",
+    "title": "Gagal membuat aksi baru \"holding-hands-walking\"",
+    "message": "Hasil pembuat aksi tidak sesuai format: [\n  {\n    \"expected\": \"object\",\n    \"code\": \"invalid_type\",\n    \"path\": [],\n    \"message\": \"Invalid input: expected object, received undefined\"\n  }\n]",
+    "link": "/action-requests",
+    "read": true
+  },
+  {
+    "id": "ae293bba-1834-4a60-8e07-c4decb6e6768",
+    "time": "2026-12-08T14:16:23.875Z",
+    "kind": "error",
+    "title": "Aksi \"ducking-under-desk\" belum bisa digabung",
+    "message": "Belum bisa digabung: Hasil pembuat aksi tidak sesuai format: [\n  {\n    \"expected\": \"object\",\n    \"code\": \"invalid_type\",\n    \"path\": [],\n    \"message\": \"Invalid input: expected object, received undefined\"\n  }\n]",
+    "link": "/action-requests",
+    "read": true
+  },
+  {
+    "id": "167d8238-6b82-4cd6-a993-4b90dfac90dc",
+    "time": "2026-12-08T14:16:19.768Z",
+    "kind": "error",
+    "title": "Aksi \"brushing-teeth\" belum bisa digabung",
+    "message": "Belum bisa digabung: Hasil pembuat aksi tidak sesuai format: [\n  {\n    \"expected\": \"object\",\n    \"code\": \"invalid_type\",\n    \"path\": [],\n    \"message\": \"Invalid input: expected object, received undefined\"\n  }\n]",
+    "link": "/action-requests",
+    "read": true
+  },
+  {
+    "id": "d67bfd4f-04f2-4428-835a-30c9b1c29054",
+    "time": "2026-12-08T14:16:19.520Z",
+    "kind": "error",
+    "title": "Gagal membuat aksi baru \"knocking-over-milk-box\"",
+    "message": "Hasil pembuat aksi tidak sesuai format: [\n  {\n    \"expected\": \"object\",\n    \"code\": \"invalid_type\",\n    \"path\": [],\n    \"message\": \"Invalid input: expected object, received undefined\"\n  }\n]",
+    "link": "/action-requests",
+    "read": true
+  },
+  {
+    "id": "c935ca20-88cb-4622-bfeb-e0e89ad1f961",
+    "time": "2026-12-08T14:16:18.535Z",
+    "kind": "error",
+    "title": "Gagal membuat aksi baru \"chasing-ball-and-rolling\"",
+    "message": "Hasil pembuat aksi tidak sesuai format: [\n  {\n    \"expected\": \"object\",\n    \"code\": \"invalid_type\",\n    \"path\": [],\n    \"message\": \"Invalid input: expected object, received undefined\"\n  }\n]",
+    "link": "/action-requests",
+    "read": true
+  },
+  {
     "id": "164478dc-c2e9-4506-b456-282088862c49",
     "time": "2026-12-08T14:13:37.452Z",
     "kind": "error",
