@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { AI_VOICE_MODELS, aiVoiceBlock, aiVoiceUsageSummary, aiVoiceFor, aiVoiceModelLabel, aiVoiceModelOrder, episodeVoiceModel, lastAiVoiceProblem } from './aiVoiceModels.ts';
+import { MAX_VOICE_TONE_CHARS } from './constants.ts';
+import { AI_VOICE_MODELS, aiVoiceBlock, chosenVoiceTone, cleanVoiceTone, aiVoicePrompt, aiVoiceUsageSummary, aiVoiceFor, aiVoiceModelLabel, aiVoiceModelOrder, episodeVoiceModel, lastAiVoiceProblem } from './aiVoiceModels.ts';
 
 const [MAIN, OLDER] = AI_VOICE_MODELS;
 
@@ -110,5 +111,50 @@ describe('aiVoiceUsageSummary', () => {
 
   it('starts at zero on a new day', () => {
     expect(aiVoiceUsageSummary({})).toContain('model utama 0 · model cadangan 0');
+  });
+});
+
+describe('aiVoicePrompt', () => {
+  const STYLE = 'Bacakan dengan hangat dan pelan';
+
+  it('uses only the speaker style when the scene has no tone', () => {
+    expect(aiVoicePrompt(STYLE, 'Halo Mamas.')).toBe('Bacakan dengan hangat dan pelan: Halo Mamas.');
+    expect(aiVoicePrompt(STYLE, 'Halo Mamas.', '   ')).toBe('Bacakan dengan hangat dan pelan: Halo Mamas.');
+  });
+
+  it('adds the scene tone while keeping the slow pace', () => {
+    const prompt = aiVoicePrompt(STYLE, 'Ada monster!', '  bercerita   seram ');
+    expect(prompt).toContain('nada bercerita seram');
+    expect(prompt).toContain('tetap pelan dan jelas');
+    expect(prompt.startsWith(STYLE)).toBe(true);
+    expect(prompt.endsWith(': Ada monster!')).toBe(true);
+  });
+
+  it('cuts a very long tone short', () => {
+    const prompt = aiVoicePrompt(STYLE, 'Ada monster!', 'x'.repeat(MAX_VOICE_TONE_CHARS + 20));
+    expect(prompt).toContain(`nada ${'x'.repeat(MAX_VOICE_TONE_CHARS)},`);
+  });
+});
+
+describe('cleanVoiceTone', () => {
+  it('puts a typed tone on one short line', () => {
+    expect(cleanVoiceTone('  bercerita\n seram ')).toBe('bercerita seram');
+    expect(cleanVoiceTone('x'.repeat(MAX_VOICE_TONE_CHARS + 5))).toHaveLength(MAX_VOICE_TONE_CHARS);
+  });
+
+  it('turns an empty tone into none', () => {
+    expect(cleanVoiceTone('   ')).toBeUndefined();
+    expect(cleanVoiceTone(undefined)).toBeUndefined();
+  });
+});
+
+describe('chosenVoiceTone', () => {
+  it('prefers a typed tone over the picked one', () => {
+    expect(chosenVoiceTone('kaget', '  berbisik ketakutan ')).toBe('berbisik ketakutan');
+  });
+
+  it('uses the picked tone when nothing is typed, and none when neither is given', () => {
+    expect(chosenVoiceTone('kaget', '  ')).toBe('kaget');
+    expect(chosenVoiceTone('', undefined)).toBe('');
   });
 });

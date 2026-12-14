@@ -1,5 +1,6 @@
 // The owner editing a script before approving it: one scene's narration (what is read aloud) and its short
 // visual direction for the Director. Pure, unit-tested.
+import { cleanVoiceTone } from './aiVoiceModels.ts';
 import type { Script } from './types.ts';
 
 /** Longest narration one scene may hold (characters): a scene is a few sentences, not a chapter. */
@@ -11,15 +12,17 @@ export function cleanNarration(text: string): string {
 }
 
 /**
- * The script with scene `index` (0-based) given a new narration and, when given, a new visual direction; or
- * undefined when nothing changes or the edit is not allowed (empty, too long, no such scene).
+ * The script with scene `index` (0-based) given a new narration and, when given, a new visual direction and
+ * AI voice tone (an empty tone clears it); or undefined when nothing changes or the edit is not allowed
+ * (empty, too long, no such scene).
  */
-export function withEditedScene(script: Script, index: number, narration: string, visualDirection?: string): Script | undefined {
+export function withEditedScene(script: Script, index: number, narration: string, visualDirection?: string, voiceTone?: string): Script | undefined {
   const scene = script.scenes[index];
   const text = cleanNarration(narration);
   if (!scene || !text || text.length > MAX_SCENE_NARRATION_CHARS) return undefined;
   const direction = visualDirection === undefined ? scene.visualDirection : cleanNarration(visualDirection) || scene.visualDirection;
-  if (text === scene.narration && direction === scene.visualDirection) return undefined;
-  const scenes = script.scenes.map((s, i) => (i === index ? { ...s, narration: text, visualDirection: direction } : s));
+  const tone = voiceTone === undefined ? scene.voiceTone : cleanVoiceTone(voiceTone);
+  if (text === scene.narration && direction === scene.visualDirection && tone === scene.voiceTone) return undefined;
+  const scenes = script.scenes.map((s, i) => (i === index ? { ...s, narration: text, visualDirection: direction, voiceTone: tone } : s));
   return { ...script, scenes };
 }

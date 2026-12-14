@@ -31,6 +31,14 @@ describe('withEditedScene', () => {
     expect(withEditedScene(script, 0, 'Sore itu Mamas dan Ali ke taman.', '  ')?.scenes[0].visualDirection).toBe('taman bermain');
   });
 
+  it('sets, keeps or clears the AI voice tone', () => {
+    const toned = withEditedScene(script, 1, 'Aku duluan!', undefined, '  ketakutan   dan gemetar ');
+    expect(toned?.scenes[1].voiceTone).toBe('ketakutan dan gemetar');
+    expect(withEditedScene(toned!, 1, 'Aku duluan, Ali!')?.scenes[1].voiceTone).toBe('ketakutan dan gemetar');
+    expect(withEditedScene(toned!, 1, 'Aku duluan!', undefined, '')?.scenes[1].voiceTone).toBeUndefined();
+    expect(withEditedScene(toned!, 1, 'Aku duluan!', undefined, 'ketakutan dan gemetar')).toBeUndefined();
+  });
+
   it('refuses an empty or overly long narration, a missing scene, or no change at all', () => {
     expect(withEditedScene(script, 0, '   ')).toBeUndefined();
     expect(withEditedScene(script, 0, 'x'.repeat(MAX_SCENE_NARRATION_CHARS + 1))).toBeUndefined();

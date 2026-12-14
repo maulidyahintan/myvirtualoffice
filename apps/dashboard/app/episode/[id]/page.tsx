@@ -98,6 +98,7 @@ import { ShortsScenePicker, type PickableScene } from '@/components/ShortsSceneP
 import { Badge } from '@/components/Badge';
 import { AskAgentButton } from '@/components/AskAgentButton';
 import { SubmitButton } from '@/components/SubmitButton';
+import { VoiceToneField } from '@/components/VoiceToneField';
 import { CopyButton } from '@/components/CopyButton';
 
 /** Which model spoke an AI voice, when it is known: " · model utama" or " · model cadangan". */
@@ -326,7 +327,8 @@ function UbahNaskahAdegan({ ep, index }: { ep: Episode; index: number }) {
           Arahan gambar untuk Sutradara (opsional)
           <input type="text" name="arahan" defaultValue={scene.visualDirection} />
         </label>
-        <span className="muted">Perubahan langsung masuk ke naskah; setelah itu setujui naskahnya seperti biasa.</span>
+        <VoiceToneField value={scene.voiceTone} />
+        <span className="muted">Perubahan langsung masuk ke naskah; setelah itu setujui naskahnya seperti biasa. Nada suara pilihanmu dipakai Sutradara apa adanya.</span>
         <SubmitButton type="submit" className="sekunder" teksProses="Menyimpan…">
           💾 Simpan adegan {index + 1}
         </SubmitButton>
@@ -352,6 +354,7 @@ function UbahNarasi({ ep, index }: { ep: Episode; index: number }) {
           Teks layar (opsional, singkat)
           <input type="text" name="teksLayar" defaultValue={scene.screenText ?? ''} maxLength={40} />
         </label>
+        <VoiceToneField value={scene.voiceTone} />
         {scene.prayer ? (
           <label style={{ display: 'flex', gap: 6, alignItems: 'center' }}>
             <input type="checkbox" name="kartuDoa" defaultChecked /> Tampilkan kartu doa (teks Arab di layar)
@@ -359,6 +362,7 @@ function UbahNarasi({ ep, index }: { ep: Episode; index: number }) {
         ) : null}
         <span className="muted">
           {scene.prayer ? 'Matikan kartu doa kalau adegan ini cukup artinya saja (jadi adegan cerita biasa, bisa diisi suara AI). ' : ''}
+          {ep.aiVoiceScenes?.[index] && ep.audioPerScene?.[index] ? 'Kalau nada suara diubah, suara AI adegan ini dilepas lalu bisa dibuat ulang dengan nada baru. ' : ''}
           {adaRekaman
             ? effectiveRecordingMode(ep) === 'per-scene'
               ? 'Kalau narasi diubah, rekaman adegan ini dilepas dan perlu direkam ulang (adegan lain tetap).'
@@ -366,7 +370,7 @@ function UbahNarasi({ ep, index }: { ep: Episode; index: number }) {
             : ''}
         </span>
         <SubmitButton type="submit" className="sekunder" teksProses="Menyimpan…">
-          💾 Simpan narasi adegan {index + 1}
+          💾 Simpan adegan {index + 1}
         </SubmitButton>
       </form>
     </details>
@@ -1576,6 +1580,7 @@ export default async function HalamanEpisode({
                         : ''}
                     </div>
                     <div className="narasi-baca">{a.narration}</div>
+                    {a.voiceTone ? <div className="kecil muted">🎙️ Nada suara: {a.voiceTone}</div> : null}
                     {'visualDirection' in a ? <div className="kecil muted">🎬 {a.visualDirection}</div> : null}
                     {ep.scenes ? <PerbaikiAdegan ep={ep} index={i} /> : <UbahNaskahAdegan ep={ep} index={i} />}
                     <HapusAdegan ep={ep} index={i} />

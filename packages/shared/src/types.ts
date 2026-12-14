@@ -105,6 +105,8 @@ export interface ScriptScene {
   narration: string;
   /** Brief visual direction for Director. */
   visualDirection: string;
+  /** AI voice tone the owner chose for this scene; it wins over the Director's (see Scene.voiceTone). */
+  voiceTone?: string;
 }
 
 export interface Script {
@@ -137,6 +139,11 @@ export interface Scene {
   prayer?: { arabic: string; latin: string; meaning: string; arabicOnly?: boolean };
   /** Supporting props around characters (max 3). */
   props?: SceneProp[];
+  /**
+   * How the AI voice should sound in this scene (e.g. "bercerita seram", "ketakutan"), on top of the speaker's
+   * usual voice; without it the speaker's usual style is used.
+   */
+  voiceTone?: string;
   /** What specific characters are doing (holding items, reading Quran, sleeping, ...). */
   actions?: CharacterAction[];
   /** Words of the narration at which lightning flashes (storm backgrounds only; at most one per second). */

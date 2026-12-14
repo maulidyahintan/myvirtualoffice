@@ -32,6 +32,9 @@ oleh template animasi Remotion milik channel.
 - `moods` (opsional): ekspresi tokoh yang BERBEDA dari `expression` adegan, misal Mamas `crying` sementara
   Mother `calm`. Boleh diberi `at` (frasa persis dari narasi) supaya ekspresinya berubah di tengah adegan,
   misal Mamas `happy` lalu `surprised` at "duar". Kamera otomatis berpindah ke tokoh itu saat ekspresinya berubah.
+- `voiceTone` (opsional): nada suara AI adegan ini dalam bahasa Indonesia yang singkat, misal "bercerita seram dan
+  misterius", "ketakutan dan sedikit gemetar", "berbisik", "sedih". Isi untuk adegan yang perasaannya kuat supaya
+  suaranya tidak datar; kosongkan untuk adegan biasa (suara tokoh yang biasa sudah cukup). Tempo tetap pelan.
 - **Buat adegan hidup, jangan datar.** Adegan yang panjang sebaiknya punya 2–4 kejadian: gabungkan aksi
   berurutan (`at`), perubahan ekspresi (`moods` + `at`), dan kilat (`lightningAt`). Kamera otomatis memotong
   di setiap kejadian (zoom cepat saat kaget, shot lebar saat tokoh berpindah, close-up pada yang beraksi).

@@ -1,6 +1,6 @@
 // Which Gemini voice model speaks an episode, and how each character sounds on it. One episode keeps one model,
 // so a character never changes voice halfway through a video. Pure functions, unit-tested.
-import { AI_VOICES, type AiVoiceSound } from './constants.ts';
+import { AI_VOICES, MAX_VOICE_TONE_CHARS, type AiVoiceSound } from './constants.ts';
 import type { Episode, Speaker } from './types.ts';
 
 /** The free Gemini voice models, best first: the newest, then the older one with its own daily quota. */
@@ -12,6 +12,26 @@ export function aiVoiceFor(speaker: Speaker, model: string): Required<AiVoiceSou
   const { voice, pitch = 0, style, fallback } = AI_VOICES[speaker];
   if (model !== MAIN_AI_VOICE_MODEL && fallback) return { voice: fallback.voice, pitch: fallback.pitch ?? 0, style };
   return { voice, pitch, style };
+}
+
+/** A typed voice tone on one short line, or undefined when empty. */
+export function cleanVoiceTone(tone: string | undefined): string | undefined {
+  return tone?.replace(/\s+/g, ' ').trim().slice(0, MAX_VOICE_TONE_CHARS) || undefined;
+}
+
+/** The tone from a form with a list of ready-made tones and a box to type one: a typed tone wins. */
+export function chosenVoiceTone(picked: string | undefined, typed: string | undefined): string {
+  return cleanVoiceTone(typed) ?? cleanVoiceTone(picked) ?? '';
+}
+
+/**
+ * The instruction plus text sent to the TTS model. A scene's tone overrides the mood of the speaker's usual
+ * style but keeps the slow child pace, so a frightened line is not rushed.
+ */
+export function aiVoicePrompt(style: string, text: string, tone?: string): string {
+  const mood = cleanVoiceTone(tone);
+  if (!mood) return `${style}: ${text}`;
+  return `${style}. Tapi kalimat ini diucapkan dengan nada ${mood}, dengan ekspresi yang jelas terdengar, tetap pelan dan jelas: ${text}`;
 }
 
 /** The model that made the episode's AI voices still in use, if it is known (older episodes did not record it). */

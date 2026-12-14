@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {
   addLog,
+  cleanVoiceTone,
   createEpisodeFromIdea,
   getEpisode,
   isoToLocal,
@@ -522,8 +523,11 @@ function recordActionRequests(episodeId: string, scenes: { scene: Scene; index: 
   }
 }
 
-/** One Director scene made safe: narration, speaker & type copied verbatim, sensible actions, allowed background. */
-function normalizeScene(n: Pick<Scene, 'type' | 'speaker' | 'narration'>, s: Scene, pick: (bg: Background) => Background): Scene {
+/**
+ * One Director scene made safe: narration, speaker & type copied verbatim, sensible actions, allowed background.
+ * A voice tone the owner chose (kept on the script scene) wins over the Director's.
+ */
+function normalizeScene(n: Pick<Scene, 'type' | 'speaker' | 'narration' | 'voiceTone'>, s: Scene, pick: (bg: Background) => Background): Scene {
   const characters = s.characters.slice();
   if (n.speaker !== 'narrator' && !characters.includes(n.speaker)) characters.push(n.speaker);
   // actions only for characters present, and only ones that character can do
@@ -536,6 +540,7 @@ function normalizeScene(n: Pick<Scene, 'type' | 'speaker' | 'narration'>, s: Sce
     narration: n.narration,
     characters,
     actions: actions?.length ? actions : undefined,
+    voiceTone: cleanVoiceTone(n.voiceTone) ?? cleanVoiceTone(s.voiceTone),
   };
 }
 
@@ -627,7 +632,7 @@ async function fillAiVoicesNow(id: string, sceneNo?: number) {
     let model: string;
     try {
       // one episode keeps one voice model, so a character never changes voice within a video
-      const spokenVoice = await speak(scenes[i].narration, scenes[i].speaker, episodeVoiceModel(getEpisode(id)));
+      const spokenVoice = await speak(scenes[i].narration, scenes[i].speaker, episodeVoiceModel(getEpisode(id)), scenes[i].voiceTone);
       model = spokenVoice.model;
       audio = await withAiVoiceEffects(spokenVoice, scenes[i].narration, scenes[i].speaker, dir);
     } catch (e) {

@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { ACTIONS, HELD_ITEMS, EXPRESSIONS, FORMATS, SCENE_TYPES, CHARACTERS, BACKGROUNDS, SCENE_PROPS, MOODS, AGE_GROUPS } from '@kantor/shared/constants';
+import { ACTIONS, HELD_ITEMS, EXPRESSIONS, FORMATS, SCENE_TYPES, CHARACTERS, BACKGROUNDS, SCENE_PROPS, MOODS, AGE_GROUPS, MAX_VOICE_TONE_CHARS } from '@kantor/shared/constants';
 
 const speaker = z.enum([...CHARACTERS, 'narrator']);
 
@@ -79,6 +79,7 @@ export const SceneSchema = z.object({
     .optional()
     .describe('arabicOnly: card shows only the Arabic, for a long recitation (e.g. Ayat Kursi)'),
   props: z.array(z.enum(SCENE_PROPS)).max(3).optional().describe('supporting props around characters'),
+  voiceTone: z.string().max(MAX_VOICE_TONE_CHARS).optional().describe('mood of the AI voice for this scene in Indonesian, e.g. "ketakutan"'),
   actions: z
     .array(
       z.object({

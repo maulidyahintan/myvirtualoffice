@@ -506,6 +506,26 @@ export const EDITABLE_PROMPTS = {
  * child is a cheerful male voice with `pitch` (semitones) raised; the shift is baked into the generated file.
  */
 /** Pace every AI voice keeps: the audience are young children who must follow every word. */
+/** Longest scene voice tone (a short mood, not a second script). */
+export const MAX_VOICE_TONE_CHARS = 80;
+
+/** Ready-made AI voice tones the owner can pick for a scene (any other short mood can be typed too). */
+export const VOICE_TONE_OPTIONS = [
+  'bercerita seram dan misterius',
+  'ketakutan dan sedikit gemetar',
+  'kaget',
+  'sedih dan pelan',
+  'menangis tersedu',
+  'gembira dan bersemangat',
+  'penasaran',
+  'lega',
+  'menyesal',
+  'berbisik pelan',
+  'tegas tapi tetap lembut',
+  'menenangkan dan penuh kasih',
+  'lucu dan jenaka',
+] as const;
+
 const CHILD_PACE = 'dengan tempo pelan dan jelas yang mudah dipahami anak kecil, tidak terburu-buru, dan beri jeda di setiap koma dan titik';
 
 /** How a voice sounds on one model: the Gemini voice and the pitch shift (semitones) applied after it. */

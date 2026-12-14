@@ -7,6 +7,7 @@ import { redirect } from 'next/navigation';
 import {
   addLog,
   FACE_STYLES,
+  chosenVoiceTone,
   type FaceStyle,
   markNotificationsRead,
   parseSceneSelection,
@@ -818,12 +819,12 @@ export async function editScriptScene(form: FormData) {
   const index = Number(teks(form, 'adegan')) - 1;
   const ep = getEpisode(id);
   if (ep.status !== 'needs_script_approval' || !ep.script) return;
-  const script = withEditedScene(ep.script, index, String(form.get('narasi') ?? ''), String(form.get('arahan') ?? ''));
+  const script = withEditedScene(ep.script, index, String(form.get('narasi') ?? ''), String(form.get('arahan') ?? ''), chosenVoiceTone(teks(form, 'nadaPilih'), teks(form, 'nadaKetik')));
   if (!script) return;
   updateEpisode(id, (e) => {
     e.script = script;
   });
-  addLog(id, 'pemilik', `Narasi adegan ${index + 1} diubah sebelum naskah disetujui`);
+  addLog(id, 'pemilik', `Adegan ${index + 1} diubah sebelum naskah disetujui`);
   segarkan(id);
 }
 
@@ -837,8 +838,12 @@ export async function editSceneText(form: FormData) {
   if (!scene || !ep.script?.scenes[i]) return;
   const tanpaKartu = Boolean(scene.prayer) && form.get('kartuDoa') !== 'on';
   const teksLayar = teks(form, 'teksLayar');
+  const nadaSuara = chosenVoiceTone(teks(form, 'nadaPilih'), teks(form, 'nadaKetik'));
   const narasiBerubah = narasi !== scene.narration;
-  if (!narasiBerubah && !tanpaKartu && teksLayar === (scene.screenText ?? '')) return;
+  const nadaBerubah = nadaSuara !== (scene.voiceTone ?? '');
+  // a new tone only matters for an AI voice: the owner's own recording is kept
+  const suaraAiUlang = nadaBerubah && !narasiBerubah && ep.recordingMode === 'per-scene' && Boolean(ep.aiVoiceScenes?.[i] && ep.audioPerScene?.[i]);
+  if (!narasiBerubah && !nadaBerubah && !tanpaKartu && teksLayar === (scene.screenText ?? '')) return;
 
   let lepasRekaman = false;
   updateEpisode(id, (e) => {
@@ -846,6 +851,15 @@ export async function editSceneText(form: FormData) {
     s.narration = narasi;
     e.script!.scenes[i].narration = narasi;
     s.screenText = teksLayar || undefined;
+    s.voiceTone = nadaSuara || undefined;
+    // kept on the script too, so a later re-direction by the Director keeps the owner's tone
+    e.script!.scenes[i].voiceTone = nadaSuara || undefined;
+    if (suaraAiUlang) {
+      e.audioPerScene![i] = null;
+      if (e.sceneOffsets) e.sceneOffsets[i] = null;
+      e.aiVoiceScenes![i] = false;
+      lepasRekaman = true;
+    }
     if (tanpaKartu) {
       // prayer card off → an ordinary story scene (no Arabic on screen)
       s.prayer = undefined;
@@ -870,10 +884,17 @@ export async function editSceneText(form: FormData) {
   addLog(
     id,
     'pemilik',
-    `Narasi adegan ${i + 1} diubah${tanpaKartu ? ' (kartu doa dimatikan)' : ''}${lepasRekaman ? '; rekamannya perlu direkam ulang' : ''}`,
+    suaraAiUlang
+      ? `Nada suara AI adegan ${i + 1} diubah ke "${nadaSuara || 'biasa'}"; suara AI-nya perlu dibuat ulang`
+      : `Narasi adegan ${i + 1} diubah${tanpaKartu ? ' (kartu doa dimatikan)' : ''}${lepasRekaman ? '; rekamannya perlu direkam ulang' : ''}`,
   );
   if (lepasRekaman && ['needs_video_approval', 'error'].includes(ep.status)) {
-    setStatus(id, 'needs_audio', 'pemilik', `Adegan ${i + 1} perlu direkam ulang setelah narasinya diubah`);
+    setStatus(
+      id,
+      'needs_audio',
+      'pemilik',
+      suaraAiUlang ? `Suara AI adegan ${i + 1} perlu dibuat ulang dengan nada baru` : `Adegan ${i + 1} perlu direkam ulang setelah narasinya diubah`,
+    );
   }
   segarkan(id);
 }

@@ -1,7 +1,7 @@
 // Suara AI gratis: Gemini TTS lewat API key Google AI Studio. Dipakai dengan proyek TANPA akun penagihan,
 // jadi tidak pernah ada biaya — kalau jatah gratis habis, Google menolak (429) dan adegan sisanya
 // direkam sendiri oleh pemilik channel.
-import { AI_VOICE_MODELS, aiVoiceFor, aiVoiceModelLabel, aiVoiceModelOrder, aiVoiceUsage, loadConfig, quotaResetText, saveAiVoiceUsage, type Speaker } from '@kantor/shared';
+import { AI_VOICE_MODELS, aiVoiceFor, aiVoicePrompt, aiVoiceModelLabel, aiVoiceModelOrder, aiVoiceUsage, loadConfig, quotaResetText, saveAiVoiceUsage, type Speaker } from '@kantor/shared';
 
 const MODELS = AI_VOICE_MODELS;
 const SAMPLE_RATE = 24_000;
@@ -54,8 +54,9 @@ export interface SpokenVoice {
 /**
  * Speak one scene's narration in the speaker's voice as a WAV file. `episodeModel` keeps an episode on the
  * model its other AI voices came from: when that model is used up, it waits instead of switching voice.
+ * `tone` is the scene's mood (e.g. "ketakutan") on top of the speaker's usual style.
  */
-export async function speak(text: string, speaker: Speaker, episodeModel?: string): Promise<SpokenVoice> {
+export async function speak(text: string, speaker: Speaker, episodeModel?: string, tone?: string): Promise<SpokenVoice> {
   const key = process.env.GEMINI_API_KEY?.trim();
   if (!key) throw new AiVoiceUnavailable('GEMINI_API_KEY belum diisi di .env');
   const usage = aiVoiceUsage();
@@ -71,7 +72,7 @@ export async function speak(text: string, speaker: Speaker, episodeModel?: strin
   const bodyFor = (model: string) => {
     const { voice, style } = aiVoiceFor(speaker, model);
     return JSON.stringify({
-      contents: [{ parts: [{ text: `${style}: ${spoken(text)}` }] }],
+      contents: [{ parts: [{ text: aiVoicePrompt(style, spoken(text), tone) }] }],
       generationConfig: { responseModalities: ['AUDIO'], speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: voice } } } },
     });
   };
