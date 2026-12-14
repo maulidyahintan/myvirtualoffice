@@ -519,7 +519,12 @@ export interface AiVoiceSound {
  * (Mamas's raised man's voice breaks up on the older model, so it uses a young voice instead).
  */
 export const AI_VOICES: Record<(typeof SPEAKERS)[number], AiVoiceSound & { style: string; fallback?: AiVoiceSound }> = {
-  narrator: { voice: 'Vindemiatrix', style: `Bacakan dengan hangat, tenang, dan pelan seperti mendongeng sebelum tidur untuk anak-anak, ${CHILD_PACE}` },
+  narrator: {
+    voice: 'Vindemiatrix',
+    style: `Bacakan dengan hangat, tenang, dan pelan seperti mendongeng sebelum tidur untuk anak-anak, ${CHILD_PACE}`,
+    // Vindemiatrix sounds unnatural on the older model, so the narrator there gets a softer, more human voice
+    fallback: { voice: 'Achernar' },
+  },
   mother: { voice: 'Sulafat', style: `Ucapkan dengan lembut, sabar, dan penuh kasih seperti seorang ibu berbicara kepada anaknya, ${CHILD_PACE}` },
   mamas: {
     voice: 'Achird',

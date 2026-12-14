@@ -9,6 +9,15 @@ describe('aiVoiceFor', () => {
     expect(aiVoiceFor('mamas', OLDER)).toMatchObject({ voice: 'Leda', pitch: 1.5 });
   });
 
+  it('keeps the narrator on Vindemiatrix on the newest model and gives a more natural voice on the older one', () => {
+    expect(aiVoiceFor('narrator', MAIN)).toMatchObject({ voice: 'Vindemiatrix', pitch: 0 });
+    expect(aiVoiceFor('narrator', OLDER)).toMatchObject({ voice: 'Achernar', pitch: 0 });
+  });
+
+  it('keeps Mother on the same voice on both models', () => {
+    expect(aiVoiceFor('mother', MAIN).voice).toBe(aiVoiceFor('mother', OLDER).voice);
+  });
+
   it('gives Ali the lively voice a little higher on both models', () => {
     expect(aiVoiceFor('friend', MAIN)).toMatchObject({ voice: 'Sadachbia', pitch: 2 });
     expect(aiVoiceFor('friend', OLDER)).toMatchObject({ voice: 'Sadachbia', pitch: 2 });
