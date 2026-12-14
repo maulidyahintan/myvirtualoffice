@@ -1,0 +1,117 @@
+{
+  "id": "hadiah-untuk-ibu-yang-tak-bisa-dibeli-do-239c",
+  "created": "2026-12-11T01:44:14.032Z",
+  "modified": "2026-12-11T03:32:52.429Z",
+  "status": "needs_script_approval",
+  "idea": {
+    "title": "Hadiah untuk Ibu yang Tak Bisa Dibeli! Doa \"Rabbanaghfirli wa Liwalidayya\"",
+    "series": "doa-harian",
+    "age": "1-3",
+    "moralMessage": "Hadiah terbaik untuk Ibu dan Ayah adalah doa kita. Setiap hari, Mamas mendoakan ampunan untuk orang tuanya.",
+    "format": "short",
+    "reason": "Momen Hari Ibu (22 Des). Hasil pencarian 'doa untuk ibu' hampir semuanya lagu atau sholawat bermusik dan tidak ada versi animasi anak tanpa musik. Ini celah yang jelas. Shorts doa pendek terbukti laku (doa masuk rumah 34 ribu views/hari, doa hujan 28 ribu views/hari). Video 'Doa Melihat Hilal' kita sendiri ditonton rata-rata 68%. Doa dari QS Ibrahim 41 belum ada di daftar episode.",
+    "references": [
+      "QS Ibrahim: 41 (doa Nabi Ibrahim untuk diri, orang tua, dan kaum mukminin)",
+      "Pembanding: Kumpulan Lagu Anak Spesial Hari Ibu – https://www.youtube.com/watch?v=onhSW7iRyH4",
+      "Pembanding: DOA MASUK RUMAH (Alesha Pris) – https://www.youtube.com/watch?v=O5wdLPwR-nM"
+    ],
+    "hook": "Hadiah untuk Ibu yang tidak bisa dibeli. Apa, ya?"
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-12-11T01:44:14.032Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-11T03:32:11.070Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-11T03:32:11.766Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-11T03:32:30.148Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-11T03:32:30.598Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-11T03:32:52.049Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-11T03:32:52.429Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    }
+  ],
+  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "script": {
+    "title": "Hadiah untuk Ibu yang Tak Bisa Dibeli! Doa \"Rabbanaghfirli wa Liwalidayya\"",
+    "summary": "Mamas ingin memberi hadiah untuk Ibu, tetapi tidak punya uang. Ternyata ada hadiah yang tidak bisa dibeli, yaitu doa. Mamas membaca doa dari QS Ibrahim ayat 41 untuk memohon ampunan bagi dirinya dan kedua orang tuanya. Pesannya: hadiah terbaik untuk Ibu dan Ayah adalah doa kita setiap hari.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Hadiah untuk Ibu yang tidak bisa dibeli. Apa, ya?",
+        "visualDirection": "Ruang tamu, Mamas memegang celengan kosong sambil berpikir, Ibu melipat baju di belakangnya, Mochi mengintip dari balik bantal."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas tidak punya uang. Tapi Mamas punya doa! Doa untuk Ayah dan Ibu. Yuk, ikut berdoa!",
+        "visualDirection": "Ruang tamu, Mamas tersenyum lalu duduk di samping Ibu dan mengangkat kedua tangannya, Mochi ikut duduk manis di dekatnya."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Rabbanaghfir lī wa liwālidayya wa lil mu'minīna yauma yaqūmul ḥisāb.",
+        "visualDirection": "Ruang tamu bercahaya lembut, Mamas menengadahkan tangan berdoa, Ibu memeluknya dari samping."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya: Ya Allah, ampuni aku. Ampuni Ayah dan Ibuku. Juga semua orang beriman. Hadiah terbaik? Doa untuk Ibu, setiap hari!",
+        "visualDirection": "Ruang tamu, Ibu memeluk Mamas dengan hangat, Mochi menggosokkan kepalanya ke kaki Mamas."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "رَبَّنَا اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ الْحِسَابُ",
+        "latin": "Rabbanaghfir lī wa liwālidayya wa lil mu'minīna yauma yaqūmul ḥisāb.",
+        "translation": "Ya Tuhan kami, ampunilah aku, kedua orang tuaku, dan orang-orang mukmin pada hari diadakan perhitungan (hari kiamat).",
+        "source": "QS. Ibrahim: 41"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 9,
+    "notes": [
+      "Lolos. Hook di scene 1 cuma 9 kata dan bikin penasaran. Jawabannya, yaitu doa, sudah muncul di scene 2 dan tidak disimpan sampai akhir. Jadi tidak ada clickbait.",
+      "Total 55 kata, sesuai batas 45–65. Isinya satu konsep: mendoakan orang tua. Cocok untuk usia 1–3 tahun. Dengan tempo maksimal 1,4 kata per detik, durasinya sekitar 40 detik.",
+      "Bacaan ayat di scene 3 berdiri sendiri, hanya berisi tulisan latin, tanpa pengantar atau arti. Pembicaranya juga sudah mamas, sesuai aturan. Artinya baru muncul di scene 4.",
+      "Tidak ada visualisasi Nabi atau malaikat. Ayah hanya disebut dalam narasi dan tidak digambar. Latar ruang tamu memang termasuk latar yang diizinkan.",
+      "Opsional: di scene 4, 'Ya Allah' adalah penyederhanaan dari 'Rabbana' (Ya Tuhan kami). Ini masih wajar untuk balita. Kalau mau lebih tepat, ganti dengan 'Ya Allah, Tuhan kami' (tambah 1 kata, tetap di bawah 65).",
+      "Opsional: arti di scene 4 tidak menyebut bagian 'pada hari perhitungan'. Penyederhanaan ini masih bisa diterima untuk usia 1–3. Terjemah lengkapnya sudah ada di bagian evidences dan deskripsi.",
+      "Opsional: 'Hadiah terbaik' adalah ungkapan nasihat, bukan klaim keutamaan dari dalil, jadi aman. Kalau mau lebih hati-hati, bisa diganti 'Hadiah indah untuk Ibu: doa kita, setiap hari!'"
+    ],
+    "humanCheck": [
+      "Dalil 1 — QS. Ibrahim: 41. Arab: رَبَّنَا اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ الْحِسَابُ. Latin: 'Rabbanaghfir lī wa liwālidayya wa lil mu'minīna yauma yaqūmul ḥisāb.' Terjemah: 'Ya Tuhan kami, ampunilah aku, kedua orang tuaku, dan orang-orang mukmin pada hari diadakan perhitungan (hari kiamat).' Cocokkan teks dan nomor ayat dengan mushaf.",
+      "Cek apakah arti yang sudah disederhanakan di scene 4 ('Ya Allah, ampuni aku. Ampuni Ayah dan Ibuku. Juga semua orang beriman.') bisa diterima. Bagian 'hari perhitungan' tidak disebut.",
+      "Cek tulisan Arab di deskripsi atau overlay, terutama harakat pada 'وَلِوَالِدَيَّ' (tasydid pada ya).",
+      "Pastikan pengisi suara AI melafalkan latin di scene 3 dengan benar, terutama 'liwālidayya' dan 'ḥisāb'. Tempo jangan dipercepat."
+    ]
+  }
+}

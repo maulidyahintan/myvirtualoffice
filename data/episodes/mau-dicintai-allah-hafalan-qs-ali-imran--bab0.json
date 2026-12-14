@@ -1,8 +1,8 @@
 {
   "id": "mau-dicintai-allah-hafalan-qs-ali-imran--bab0",
   "created": "2026-12-07T05:58:23.530Z",
-  "modified": "2026-12-08T08:20:51.822Z",
-  "status": "needs_script_approval",
+  "modified": "2026-12-11T03:31:50.153Z",
+  "status": "scheduled",
   "idea": {
     "title": "Mau Dicintai Allah? Hafalan QS Ali 'Imran 133–134 untuk Anak",
     "series": "hafalan",
@@ -47,9 +47,109 @@
       "time": "2026-12-08T08:20:51.822Z",
       "by": "orchestrator",
       "message": "Teks surat siap dicek pemilik channel"
+    },
+    {
+      "time": "2026-12-09T02:12:45.673Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-09T02:12:46.621Z",
+      "by": "sutradara",
+      "message": "Memilih latar sesuai arti ayat & menyusun metadata"
+    },
+    {
+      "time": "2026-12-09T02:12:48.630Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-09T02:12:55.816Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-09T02:12:56.350Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: baca surat ayat demi ayat, jeda ±1 detik antar bacaan"
+    },
+    {
+      "time": "2026-12-11T03:15:17.233Z",
+      "by": "pemilik",
+      "message": "Bagian 1 rekaman diupload (1.2 MB), total 1 bagian"
+    },
+    {
+      "time": "2026-12-11T03:15:17.980Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-11T03:15:44.150Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-11T03:16:45.038Z",
+      "by": "pemilik",
+      "message": "Waktu bacaan dikoreksi manual"
+    },
+    {
+      "time": "2026-12-11T03:16:45.734Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-11T03:17:10.388Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-11T03:19:20.476Z",
+      "by": "pemilik",
+      "message": "Waktu bacaan dikoreksi manual"
+    },
+    {
+      "time": "2026-12-11T03:19:21.174Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-11T03:19:46.058Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-11T03:31:27.948Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-13 18:30"
+    },
+    {
+      "time": "2026-12-11T03:31:28.628Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-11T03:31:35.415Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Hafalan Shorts\""
+    },
+    {
+      "time": "2026-12-11T03:31:35.416Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-13T11:30:00.000Z"
+    },
+    {
+      "time": "2026-12-11T03:31:35.417Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-12-11T03:31:50.153Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-12-13T11:30:00.000Z: https://www.facebook.com/reel/1693164519118492"
     }
   ],
-  "statusNote": "Teks surat siap dicek pemilik channel",
+  "statusNote": "Terjadwal tayang 2026-12-13T11:30:00.000Z",
   "memorization": {
     "surahName": "Ali 'Imran",
     "surahMeaning": "Keluarga Imran",
@@ -59,17 +159,27 @@
         "arabic": "۞ وَسَارِعُوْٓا اِلٰى مَغْفِرَةٍ مِّنْ رَّبِّكُمْ وَجَنَّةٍ عَرْضُهَا السَّمٰوٰتُ وَالْاَرْضُۙ  اُعِدَّتْ لِلْمُتَّقِيْنَۙ",
         "latin": "Wa sāri‘ū ilā magfiratim mir rabbikum wa jannatin ‘arḍuhas-samāwātu wal-arḍ(u), u‘iddat lil-muttaqīn(a).",
         "meaning": "Bersegeralah menuju ampunan dari Tuhanmu dan surga (yang) luasnya (seperti) langit dan bumi yang disediakan bagi orang-orang yang bertakwa,",
-        "background": "night-sky",
-        "moods": []
+        "background": "garden",
+        "moods": [
+          "light",
+          "butterflies"
+        ]
       },
       {
         "number": 134,
         "arabic": "الَّذِيْنَ يُنْفِقُوْنَ فِى السَّرَّۤاءِ وَالضَّرَّۤاءِ وَالْكٰظِمِيْنَ الْغَيْظَ وَالْعَافِيْنَ عَنِ النَّاسِۗ وَاللّٰهُ يُحِبُّ الْمُحْسِنِيْنَۚ ",
         "latin": "Al-lażīna yunfiqūna fis-sarrā'i waḍ-ḍarrā'i wal-kāẓimīnal gaiẓa wal-‘āfīna ‘anin-nās(i), wallāhu yuḥibbul-muḥsinīn(a).",
         "meaning": "(yaitu) orang-orang yang selalu berinfak, baik di waktu lapang maupun sempit, orang-orang yang mengendalikan kemurkaannya, dan orang-orang yang memaafkan (kesalahan) orang lain. Allah mencintai orang-orang yang berbuat kebaikan.",
-        "background": "night-sky",
-        "moods": []
+        "background": "living-room",
+        "moods": [
+          "light"
+        ]
       }
+    ],
+    "segmentEffect": "aresample=48000,asetrate=57082,aresample=48000,atempo=0.71476",
+    "segmentStarts": [
+      0,
+      29
     ]
   },
   "script": {
@@ -116,5 +226,84 @@
       "Cocokkan teks Arab & harakat dengan mushaf kamu.",
       "Pastikan rentang ayat sesuai yang ingin dihafalkan."
     ]
+  },
+  "scenes": [
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Wa sāri‘ū ilā magfiratim mir rabbikum wa jannatin ‘arḍuhas-samāwātu wal-arḍ(u), u‘iddat lil-muttaqīn(a).",
+      "background": "garden",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "۞ وَسَارِعُوْٓا اِلٰى مَغْفِرَةٍ مِّنْ رَّبِّكُمْ وَجَنَّةٍ عَرْضُهَا السَّمٰوٰتُ وَالْاَرْضُۙ  اُعِدَّتْ لِلْمُتَّقِيْنَۙ",
+        "latin": "Wa sāri‘ū ilā magfiratim mir rabbikum wa jannatin ‘arḍuhas-samāwātu wal-arḍ(u), u‘iddat lil-muttaqīn(a).",
+        "meaning": "Bersegeralah menuju ampunan dari Tuhanmu dan surga (yang) luasnya (seperti) langit dan bumi yang disediakan bagi orang-orang yang bertakwa,"
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Al-lażīna yunfiqūna fis-sarrā'i waḍ-ḍarrā'i wal-kāẓimīnal gaiẓa wal-‘āfīna ‘anin-nās(i), wallāhu yuḥibbul-muḥsinīn(a).",
+      "background": "living-room",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "الَّذِيْنَ يُنْفِقُوْنَ فِى السَّرَّۤاءِ وَالضَّرَّۤاءِ وَالْكٰظِمِيْنَ الْغَيْظَ وَالْعَافِيْنَ عَنِ النَّاسِۗ وَاللّٰهُ يُحِبُّ الْمُحْسِنِيْنَۚ ",
+        "latin": "Al-lażīna yunfiqūna fis-sarrā'i waḍ-ḍarrā'i wal-kāẓimīnal gaiẓa wal-‘āfīna ‘anin-nās(i), wallāhu yuḥibbul-muḥsinīn(a).",
+        "meaning": "(yaitu) orang-orang yang selalu berinfak, baik di waktu lapang maupun sempit, orang-orang yang mengendalikan kemurkaannya, dan orang-orang yang memaafkan (kesalahan) orang lain. Allah mencintai orang-orang yang berbuat kebaikan."
+      }
+    }
+  ],
+  "metadata": {
+    "title": "Mau Dicintai Allah? Hafalan Ali 'Imran Ayat 31–32",
+    "description": "Yuk hafalan Surat Ali 'Imran ayat 31–32! Ayat ini mengajarkan cara supaya dicintai Allah: mengikuti Rasulullah ﷺ dan menaati Allah dan Rasul-Nya. Sumber teks dan terjemah: Kemenag RI (via equran.id), QS. Ali 'Imran: 31–32.\n#Shorts #HafalanQuran #CeritaIslamiAnak",
+    "tags": [
+      "hafalan ali imran ayat 31-32",
+      "surat ali imran untuk anak",
+      "hafalan quran anak",
+      "cara dicintai allah",
+      "ikuti rasulullah",
+      "murojaah anak",
+      "belajar quran anak",
+      "shorts islami anak"
+    ],
+    "thumbnailText": "Ali 'Imran 31–32"
+  },
+  "recordingMode": "sequential",
+  "audioParts": [
+    "audio/mau-dicintai-allah-hafalan-qs-ali-imran--bab0-mxiexyen-1.mp3"
+  ],
+  "audioFile": "audio/mau-dicintai-allah-hafalan-qs-ali-imran--bab0-mxiexyen-1.mp3",
+  "render": {
+    "video": "mau-dicintai-allah-hafalan-qs-ali-imran--bab0.mp4",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 29
+      },
+      {
+        "start": 29,
+        "duration": 29.733333333333334
+      }
+    ],
+    "time": "2026-12-11T03:19:46.058Z"
+  },
+  "selectedSchedule": "2026-12-13T11:30:00.000Z",
+  "youtube": {
+    "videoId": "5mZ-Ulwq310",
+    "url": "https://www.youtube.com/watch?v=5mZ-Ulwq310",
+    "publishTime": "2026-12-13T11:30:00.000Z",
+    "playlist": {
+      "name": "Hafalan Shorts",
+      "id": "PLCRBfD4cosHY"
+    }
+  },
+  "facebook": {
+    "videoId": "1693164519118492",
+    "url": "https://www.facebook.com/reel/1693164519118492",
+    "kind": "reel",
+    "publishTime": "2026-12-13T11:30:00.000Z",
+    "pageId": "1383005048238430"
   }
 }

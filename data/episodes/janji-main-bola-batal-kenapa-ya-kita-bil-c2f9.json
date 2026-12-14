@@ -1,8 +1,8 @@
 {
   "id": "janji-main-bola-batal-kenapa-ya-kita-bil-c2f9",
   "created": "2026-11-21T00:33:27.912Z",
-  "modified": "2026-12-08T14:13:00.004Z",
-  "status": "needs_video_approval",
+  "modified": "2026-12-11T02:58:40.316Z",
+  "status": "scheduled",
   "idea": {
     "title": "Janji Main Bola Batal! Kenapa Ya Kita Bilang \"Insya Allah\"?",
     "series": "kenapa-ya",
@@ -329,9 +329,39 @@
       "time": "2026-12-08T14:13:00.004Z",
       "by": "pembuat-aksi",
       "message": "Aksi baru \"putting-toys-in-box\" sudah tersedia untuk adegan 16; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-11T02:57:14.383Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-11 16:00"
+    },
+    {
+      "time": "2026-12-11T02:57:19.954Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-11T02:57:52.336Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak\""
+    },
+    {
+      "time": "2026-12-11T02:57:52.337Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-11T09:00:00.000Z"
+    },
+    {
+      "time": "2026-12-11T02:57:52.340Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-12-11T02:58:40.316Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-12-11T09:00:00.000Z: https://www.facebook.com/1383005048238430/videos/1931559578008527"
     }
   ],
-  "statusNote": "Video siap ditonton & disetujui",
+  "statusNote": "Terjadwal tayang 2026-12-11T09:00:00.000Z",
   "script": {
     "title": "Janji Main Bola Batal! Kenapa Ya Kita Bilang \"Insya Allah\"?",
     "summary": "Ali berjanji datang main bola sambil berkata \"Insya Allah\", tapi ia tidak datang dan tidak memberi kabar. Mamas kecewa. Ia lalu mengira \"Insya Allah\" berarti boleh tidak datang. Ibu meluruskan dengan QS Al-Kahfi ayat 23–24: \"Insya Allah\" artinya kita sungguh-sungguh berniat dan menyerahkan hasilnya kepada Allah. Ibu juga menyampaikan hadits bahwa ingkar janji adalah tanda munafik. Ali kemudian datang meminta maaf karena adiknya demam. Mamas memaafkan, dan Ali berjanji akan memberi kabar kalau ada halangan. Cerita ditutup dengan doa memohon akhlak yang baik dan contoh Mamas menepati janji.",
@@ -1565,5 +1595,22 @@
       }
     ],
     "time": "2026-12-08T14:07:55.297Z"
+  },
+  "selectedSchedule": "2026-12-11T09:00:00.000Z",
+  "youtube": {
+    "videoId": "fhIBT-oSjTA",
+    "url": "https://www.youtube.com/watch?v=fhIBT-oSjTA",
+    "publishTime": "2026-12-11T09:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak",
+      "id": "PLUgYsxxA9xw8"
+    }
+  },
+  "facebook": {
+    "videoId": "1931559578008527",
+    "url": "https://www.facebook.com/1383005048238430/videos/1931559578008527",
+    "kind": "video",
+    "publishTime": "2026-12-11T09:00:00.000Z",
+    "pageId": "1383005048238430"
   }
 }

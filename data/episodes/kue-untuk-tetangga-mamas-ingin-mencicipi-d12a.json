@@ -1,8 +1,8 @@
 {
   "id": "kue-untuk-tetangga-mamas-ingin-mencicipi-d12a",
   "created": "2026-11-30T08:28:35.354Z",
-  "modified": "2026-12-08T13:52:24.933Z",
-  "status": "needs_video_approval",
+  "modified": "2026-12-11T03:10:41.553Z",
+  "status": "scheduled",
   "idea": {
     "title": "Kue untuk Tetangga, Mamas Ingin Mencicipi! Belajar Menjaga Amanah dari Ibu",
     "series": "kisah-sebelum-tidur",
@@ -283,9 +283,54 @@
       "time": "2026-12-08T13:52:24.933Z",
       "by": "video-creator",
       "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-11T02:57:41.770Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-11T02:57:47.030Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-11T03:03:17.566Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-11T03:09:07.555Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-13 16:00"
+    },
+    {
+      "time": "2026-12-11T03:09:08.262Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-11T03:09:38.925Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak\""
+    },
+    {
+      "time": "2026-12-11T03:09:38.927Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-13T09:00:00.000Z"
+    },
+    {
+      "time": "2026-12-11T03:09:38.929Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-12-11T03:10:41.553Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-12-13T09:00:00.000Z: https://www.facebook.com/1383005048238430/videos/1204540098566063"
     }
   ],
-  "statusNote": "Video siap ditonton & disetujui",
+  "statusNote": "Terjadwal tayang 2026-12-13T09:00:00.000Z",
   "script": {
     "title": "Kue untuk Tetangga, Mamas Ingin Mencicipi! Belajar Menjaga Amanah dari Ibu",
     "summary": "Ibu menitipkan sekotak kue pisang kepada Mamas untuk diantar ke rumah Ali. Di teras, wangi kue membuat Mamas tergoda. Ia mengira tidak ada yang melihat, karena di situ hanya ada Mochi. Mamas bahkan berencana menutup kotaknya lagi supaya tidak ketahuan. Saat Mamas hendak mengambil sedikit, Ibu datang. Mamas mengaku dengan jujur, tetapi masih mencari alasan. Ibu menjelaskan dengan lembut lewat contoh mainan titipan bahwa titipan adalah amanah dan Allah Maha Melihat. Lalu Ibu mengajak Mamas membaca QS. An-Nisa: 58 dan memberi contoh amanah sehari-hari. Mamas mengantar kue itu dengan utuh ke rumah Ali, walaupun Mochi sempat mengejar kupu-kupu di jalan. Sesampainya di rumah, Ibu memberinya bagian sendiri.",
@@ -1587,6 +1632,23 @@
         }
       }
     ],
-    "time": "2026-12-08T13:52:24.930Z"
+    "time": "2026-12-11T03:03:17.565Z"
+  },
+  "selectedSchedule": "2026-12-13T09:00:00.000Z",
+  "youtube": {
+    "videoId": "9l_d5szRlxA",
+    "url": "https://www.youtube.com/watch?v=9l_d5szRlxA",
+    "publishTime": "2026-12-13T09:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak",
+      "id": "PLUgYsxxA9xw8"
+    }
+  },
+  "facebook": {
+    "videoId": "1204540098566063",
+    "url": "https://www.facebook.com/1383005048238430/videos/1204540098566063",
+    "kind": "video",
+    "publishTime": "2026-12-13T09:00:00.000Z",
+    "pageId": "1383005048238430"
   }
 }

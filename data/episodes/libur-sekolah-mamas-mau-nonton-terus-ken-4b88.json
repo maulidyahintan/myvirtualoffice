@@ -1,8 +1,8 @@
 {
   "id": "libur-sekolah-mamas-mau-nonton-terus-ken-4b88",
   "created": "2026-12-03T00:26:29.276Z",
-  "modified": "2026-12-08T08:12:22.252Z",
-  "status": "needs_audio",
+  "modified": "2026-12-14T13:56:33.114Z",
+  "status": "rendering",
   "idea": {
     "title": "Libur Sekolah, Mamas Mau Nonton Terus! Kenapa Ya Waktu Luang Itu Nikmat dari Allah?",
     "series": "kenapa-ya",
@@ -252,9 +252,54 @@
       "time": "2026-12-08T08:12:22.252Z",
       "by": "pengisi-suara",
       "message": "9 adegan diisi suara AI · rekam sendiri adegan 8, 15"
+    },
+    {
+      "time": "2026-12-11T03:36:26.296Z",
+      "by": "pemilik",
+      "message": "Adegan 8 dihapus: \"Ni'matāni maghbūnun fīhimā katsīrun minan nās: ash-shiḥḥatu wal-farāgh.\""
+    },
+    {
+      "time": "2026-12-11T03:36:57.957Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 8 diubah; rekamannya perlu direkam ulang"
+    },
+    {
+      "time": "2026-12-11T03:39:01.728Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 14 diupload"
+    },
+    {
+      "time": "2026-12-14T13:54:55.066Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-14T13:54:55.777Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 1 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-14T13:55:12.315Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 8 diisi suara AI (1/1)"
+    },
+    {
+      "time": "2026-12-14T13:55:12.316Z",
+      "by": "pengisi-suara",
+      "message": "1 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-12-14T13:56:11.176Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-14T13:56:11.864Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
     }
   ],
-  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
+  "statusNote": "Render dengan rekaman suara",
   "script": {
     "title": "Libur Sekolah, Mamas Mau Nonton Terus! Kenapa Ya Waktu Luang Itu Nikmat dari Allah?",
     "summary": "Di hari pertama libur, Mamas menonton kartun sejak pagi. Ia menolak ajakan Ali bermain bola dan mengabaikan pengingat Ibu. Mochi lucu menepuk bola di layar televisi. Mamas baru sadar hari sudah sore. Lapangan sudah sepi, mata Mamas pegal, dan liburnya terasa rugi. Ibu menjelaskan hadits bahwa kesehatan dan waktu luang adalah dua nikmat yang sering membuat manusia tertipu (HR. Bukhari no. 6412). Mamas lalu membuat jadwal libur: menonton secukupnya, bermain di luar, membantu Ibu, dan mengaji. Keesokan harinya Mamas hampir menekan tombol 'lanjut', tetapi Mochi duduk di atas remot. Mamas pun mematikan televisi sendiri. Episode ditutup dengan doa agar Allah menolong kita berdzikir, bersyukur, dan beribadah dengan baik.",
@@ -303,14 +348,8 @@
       },
       {
         "type": "story",
-        "speaker": "mamas",
-        "narration": "Ni'matāni maghbūnun fīhimā katsīrun minan nās: ash-shiḥḥatu wal-farāgh.",
-        "visualDirection": "Ruang tamu, Mamas duduk tegak membaca dengan sungguh-sungguh, Ibu di sampingnya mendengarkan."
-      },
-      {
-        "type": "story",
         "speaker": "mother",
-        "narration": "Artinya, ada dua nikmat yang banyak manusia tertipu padanya: kesehatan dan waktu luang. Diriwayatkan oleh Imam Bukhari. Tertipu artinya rugi tanpa sadar. Bayangkan Mas punya sekantong kue, lalu ditukar dengan satu permen kecil. Rugi, kan? Waktu yang sudah lewat juga tidak bisa diulang.",
+        "narration": "Hadist Riwayat Bukhori nomor 6412, ada dua nikmat yang banyak manusia tertipu padanya: kesehatan dan waktu luang. Diriwayatkan oleh Imam Bukhari. Tertipu artinya rugi tanpa sadar. Bayangkan Mas punya sekantong kue, lalu ditukar dengan satu permen kecil. Rugi, kan? Waktu yang sudah lewat juga tidak bisa diulang.",
         "visualDirection": "Ruang tamu, Ibu menggerakkan tangan seolah memegang kantong besar lalu permen kecil, Mamas memperhatikan."
       },
       {
@@ -621,26 +660,9 @@
       ]
     },
     {
-      "type": "prayer",
-      "speaker": "mamas",
-      "narration": "Ni'matāni maghbūnun fīhimā katsīrun minan nās: ash-shiḥḥatu wal-farāgh.",
-      "background": "living-room",
-      "characters": [
-        "mamas",
-        "mother"
-      ],
-      "expression": "calm",
-      "screenText": "HR. Bukhari no. 6412",
-      "prayer": {
-        "arabic": "نِعْمَتَانِ مَغْبُونٌ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ: الصِّحَّةُ وَالْفَرَاغُ",
-        "latin": "Ni'matāni maghbūnun fīhimā katsīrun minan nās: ash-shiḥḥatu wal-farāgh.",
-        "meaning": "Dua nikmat yang banyak manusia tertipu padanya: kesehatan dan waktu luang. (HR. Bukhari no. 6412)"
-      }
-    },
-    {
       "type": "story",
       "speaker": "mother",
-      "narration": "Artinya, ada dua nikmat yang banyak manusia tertipu padanya: kesehatan dan waktu luang. Diriwayatkan oleh Imam Bukhari. Tertipu artinya rugi tanpa sadar. Bayangkan Mas punya sekantong kue, lalu ditukar dengan satu permen kecil. Rugi, kan? Waktu yang sudah lewat juga tidak bisa diulang.",
+      "narration": "Hadist Riwayat Bukhori nomor 6412, ada dua nikmat yang banyak manusia tertipu padanya: kesehatan dan waktu luang. Diriwayatkan oleh Imam Bukhari. Tertipu artinya rugi tanpa sadar. Bayangkan Mas punya sekantong kue, lalu ditukar dengan satu permen kecil. Rugi, kan? Waktu yang sudah lewat juga tidak bisa diulang.",
       "background": "living-room",
       "characters": [
         "mamas",
@@ -959,18 +981,16 @@
     "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-5-ai-mxd4d9zj.wav",
     "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-6-ai-mxef4ka4.wav",
     "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-7-ai-mxef4s4i.wav",
-    null,
-    "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-9-ai-mxef5o9k.wav",
+    "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-8-ai-mxnc4g8q.wav",
     "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-10-ai-mxef5wsl.wav",
     "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-11-ai-mxef622n.wav",
     "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-12-ai-mxef6ao4.wav",
     "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-13-ai-mxef6o1q.wav",
     "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-14-ai-mxef875z.wav",
-    null,
+    "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-14-mxifshjy.mp3",
     "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-16-ai-mxef8ga0.wav"
   ],
   "sceneOffsets": [
-    null,
     null,
     null,
     null,
@@ -995,7 +1015,6 @@
     true,
     true,
     true,
-    false,
     true,
     true,
     true,
@@ -1019,7 +1038,9 @@
     "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-12-ai-mxef6ao4.wav": "gemini-3.1-flash-tts-preview",
     "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-13-ai-mxef6o1q.wav": "gemini-3.1-flash-tts-preview",
     "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-14-ai-mxef875z.wav": "gemini-3.1-flash-tts-preview",
-    "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-16-ai-mxef8ga0.wav": "gemini-3.1-flash-tts-preview"
+    "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-16-ai-mxef8ga0.wav": "gemini-3.1-flash-tts-preview",
+    "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-adegan-8-ai-mxnc4g8q.wav": "gemini-3.1-flash-tts-preview"
   },
-  "recordingMode": "per-scene"
+  "recordingMode": "per-scene",
+  "audioFile": "audio/libur-sekolah-mamas-mau-nonton-terus-ken-4b88-gabung.wav"
 }

@@ -1,0 +1,37 @@
+{
+  "id": "nasihat-luqman-untuk-anaknya-allah-abadi-bb59",
+  "created": "2026-12-14T03:49:36.221Z",
+  "modified": "2026-12-14T03:49:36.222Z",
+  "status": "idea",
+  "idea": {
+    "title": "Nasihat Luqman untuk Anaknya, Allah Abadikan di Al-Qur'an | Hafalan QS Luqman 13–14",
+    "series": "hafalan",
+    "age": "1-10",
+    "moralMessage": "Hanya Allah yang kita sembah. Ibu sudah mengandung kita dalam keadaan lemah, jadi kita bersyukur kepada Allah dan berterima kasih kepada ibu dan ayah.",
+    "format": "short",
+    "reason": "Hari Ibu (22 Des) memicu permintaan 'doa untuk ibu': video teratas 3,1–5,6 rb views/hari, tetapi tidak ada versi anak berbahasa Indonesia. Potongan 1–3 ayat beserta arti adalah format terkuat kita (Al-Ma'un 4.262 views, Quraisy 75% retensi). Luqman 13–14 belum ada di daftar episode dan tidak tumpang tindih dengan ide Al-Isra 23–24.",
+    "references": [
+      "QS Luqman: 13–14",
+      "Pembanding: 'Surga di Bawah Telapak Kaki Ibu | Hadist Anak Islami' https://www.youtube.com/watch?v=TZaStEZ0KRM (529 views/hari)",
+      "Statistik kita: 'Hafalan Surat Al-Ma'un untuk Anak' 4.262 views/28 hari"
+    ],
+    "type": "memorization",
+    "hook": "Nasihat seorang ayah untuk anaknya, Allah abadikan di Al-Qur'an!",
+    "memorization": {
+      "surah": 31,
+      "surahName": "Luqman",
+      "verseFrom": 13,
+      "verseTo": 14,
+      "repetitions": 1,
+      "basmalah": false
+    }
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-12-14T03:49:36.221Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    }
+  ]
+}

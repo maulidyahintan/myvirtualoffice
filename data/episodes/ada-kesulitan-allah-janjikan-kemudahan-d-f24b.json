@@ -1,8 +1,8 @@
 {
   "id": "ada-kesulitan-allah-janjikan-kemudahan-d-f24b",
   "created": "2026-12-08T08:16:52.275Z",
-  "modified": "2026-12-08T08:16:52.278Z",
-  "status": "idea",
+  "modified": "2026-12-11T03:30:41.302Z",
+  "status": "scheduled",
   "idea": {
     "title": "Ada Kesulitan? Allah Janjikan Kemudahan Dua Kali! Hafalan Al-Insyirah 5–6",
     "series": "hafalan",
@@ -33,6 +33,245 @@
       "time": "2026-12-08T08:16:52.275Z",
       "by": "riset",
       "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-09T02:13:01.904Z",
+      "by": "dashboard",
+      "message": "Mengambil teks surat"
+    },
+    {
+      "time": "2026-12-09T02:13:02.600Z",
+      "by": "orchestrator",
+      "message": "Mengambil teks Surat Al-Insyirah dari equran.id"
+    },
+    {
+      "time": "2026-12-09T02:13:02.782Z",
+      "by": "orchestrator",
+      "message": "Teks surat siap dicek pemilik channel"
+    },
+    {
+      "time": "2026-12-10T10:03:50.127Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-10T10:03:50.817Z",
+      "by": "sutradara",
+      "message": "Memilih latar sesuai arti ayat & menyusun metadata"
+    },
+    {
+      "time": "2026-12-10T10:03:52.595Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-10T10:04:00.513Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-10T10:04:01.067Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: baca surat dengan tiap ayat diulang 3x, jeda ±1 detik antar bacaan"
+    },
+    {
+      "time": "2026-12-11T03:20:51.398Z",
+      "by": "pemilik",
+      "message": "Bagian 1 rekaman diupload (0.2 MB), total 1 bagian"
+    },
+    {
+      "time": "2026-12-11T03:20:52.175Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-11T03:21:01.393Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-11T03:30:20.926Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-13 12:00"
+    },
+    {
+      "time": "2026-12-11T03:30:21.614Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-11T03:30:26.656Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Hafalan Shorts\""
+    },
+    {
+      "time": "2026-12-11T03:30:26.657Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-13T05:00:00.000Z"
+    },
+    {
+      "time": "2026-12-11T03:30:26.658Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-12-11T03:30:41.302Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-12-13T05:00:00.000Z: https://www.facebook.com/reel/1497791528945884"
     }
-  ]
+  ],
+  "statusNote": "Terjadwal tayang 2026-12-13T05:00:00.000Z",
+  "memorization": {
+    "surahName": "Al-Insyirah",
+    "surahMeaning": "Lapang",
+    "verses": [
+      {
+        "number": 5,
+        "arabic": "فَاِنَّ مَعَ الْعُسْرِ يُسْرًاۙ",
+        "latin": "Fa'inna ma‘al-‘usri yusrā(n).",
+        "meaning": "Maka, sesungguhnya beserta kesulitan ada kemudahan.",
+        "background": "dawn",
+        "moods": [
+          "light"
+        ]
+      },
+      {
+        "number": 6,
+        "arabic": "اِنَّ مَعَ الْعُسْرِ يُسْرًاۗ",
+        "latin": "Inna ma‘al-‘usri yusrā(n).",
+        "meaning": "Sesungguhnya beserta kesulitan ada kemudahan.",
+        "background": "dawn",
+        "moods": [
+          "light",
+          "birds"
+        ]
+      }
+    ],
+    "segmentEffect": "aresample=48000,asetrate=57082,aresample=48000,atempo=0.71476"
+  },
+  "script": {
+    "title": "Hafalan Surat Al-Insyirah (ayat 5–6)",
+    "summary": "Surat ke-94 (Lapang), 8 ayat. Tiap ayat dibaca 3x.",
+    "scenes": [
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Fa'inna ma‘al-‘usri yusrā(n).",
+        "visualDirection": "Maka, sesungguhnya beserta kesulitan ada kemudahan."
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Inna ma‘al-‘usri yusrā(n).",
+        "visualDirection": "Sesungguhnya beserta kesulitan ada kemudahan."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "فَاِنَّ مَعَ الْعُسْرِ يُسْرًاۙ",
+        "latin": "Fa'inna ma‘al-‘usri yusrā(n).",
+        "translation": "Maka, sesungguhnya beserta kesulitan ada kemudahan.",
+        "source": "QS. Al-Insyirah: 5"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "اِنَّ مَعَ الْعُسْرِ يُسْرًاۗ",
+        "latin": "Inna ma‘al-‘usri yusrā(n).",
+        "translation": "Sesungguhnya beserta kesulitan ada kemudahan.",
+        "source": "QS. Al-Insyirah: 6"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 10,
+    "notes": [
+      "Teks diambil otomatis dari equran.id (Kemenag RI), tidak ditulis AI."
+    ],
+    "humanCheck": [
+      "Cocokkan teks Arab & harakat dengan mushaf kamu.",
+      "Pastikan rentang ayat sesuai yang ingin dihafalkan."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Fa'inna ma‘al-‘usri yusrā(n).",
+      "background": "dawn",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "فَاِنَّ مَعَ الْعُسْرِ يُسْرًاۙ",
+        "latin": "Fa'inna ma‘al-‘usri yusrā(n).",
+        "meaning": "Maka, sesungguhnya beserta kesulitan ada kemudahan."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Inna ma‘al-‘usri yusrā(n).",
+      "background": "dawn",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "اِنَّ مَعَ الْعُسْرِ يُسْرًاۗ",
+        "latin": "Inna ma‘al-‘usri yusrā(n).",
+        "meaning": "Sesungguhnya beserta kesulitan ada kemudahan."
+      }
+    }
+  ],
+  "metadata": {
+    "title": "Ada Kesulitan? Hafalan Al-Insyirah Ayat 5–6 untuk Anak",
+    "description": "Yuk hafalan Surat Al-Insyirah ayat 5–6 bersama: \"Bersama kesulitan ada kemudahan\", janji Allah yang disebut dua kali. Tiap ayat diulang 3x. Teks & terjemah: Kemenag RI via equran.id (QS. Al-Insyirah: 5–6).\n#Shorts #HafalanSurat #CeritaIslamiAnak",
+    "tags": [
+      "hafalan surat al insyirah",
+      "al insyirah ayat 5-6",
+      "hafalan surat pendek anak",
+      "fa inna maal usri yusra",
+      "bersama kesulitan ada kemudahan",
+      "murojaah juz amma anak",
+      "belajar mengaji anak",
+      "shorts islami anak",
+      "tasnie office"
+    ],
+    "thumbnailText": "Al-Insyirah"
+  },
+  "recordingMode": "sequential",
+  "audioParts": [
+    "audio/ada-kesulitan-allah-janjikan-kemudahan-d-f24b-mxif5490-1.mp3"
+  ],
+  "audioFile": "audio/ada-kesulitan-allah-janjikan-kemudahan-d-f24b-mxif5490-1.mp3",
+  "render": {
+    "video": "ada-kesulitan-allah-janjikan-kemudahan-d-f24b.mp4",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 6.3
+      },
+      {
+        "start": 6.3,
+        "duration": 6
+      }
+    ],
+    "time": "2026-12-11T03:21:01.392Z"
+  },
+  "selectedSchedule": "2026-12-13T05:00:00.000Z",
+  "youtube": {
+    "videoId": "u5q9JXJwqx8",
+    "url": "https://www.youtube.com/watch?v=u5q9JXJwqx8",
+    "publishTime": "2026-12-13T05:00:00.000Z",
+    "playlist": {
+      "name": "Hafalan Shorts",
+      "id": "PLCRBfD4cosHY"
+    }
+  },
+  "facebook": {
+    "videoId": "1497791528945884",
+    "url": "https://www.facebook.com/reel/1497791528945884",
+    "kind": "reel",
+    "publishTime": "2026-12-13T05:00:00.000Z",
+    "pageId": "1383005048238430"
+  }
 }

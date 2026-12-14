@@ -1,8 +1,8 @@
 {
   "id": "hafalan-surat-al-qari-ah-untuk-anak-11-a-c625",
   "created": "2026-12-06T02:05:31.819Z",
-  "modified": "2026-12-06T02:05:31.819Z",
-  "status": "idea",
+  "modified": "2026-12-09T02:16:58.810Z",
+  "status": "needs_script_approval",
   "idea": {
     "title": "Hafalan Surat Al-Qari'ah untuk Anak | 11 Ayat, Tiap Ayat Diulang 3x + Artinya",
     "series": "hafalan",
@@ -16,12 +16,196 @@
       "Video kita: Hafalan Al-Lahab (3.864 views, 12 subs baru)"
     ]
   },
-  "revisionCount": 0,
+  "revisionCount": 1,
   "log": [
     {
       "time": "2026-12-06T02:05:31.819Z",
       "by": "riset",
       "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-09T02:13:27.490Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-09T02:13:28.173Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-09T02:14:43.664Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-09T02:14:44.122Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-09T02:15:20.636Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-09T02:15:21.105Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-09T02:16:29.879Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-09T02:16:30.332Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-09T02:16:58.395Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-09T02:16:58.810Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
     }
-  ]
+  ],
+  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "script": {
+    "title": "Hafalan Surat Al-Qari'ah untuk Anak | 11 Ayat, Tiap Ayat Diulang 3x + Artinya",
+    "summary": "Mochi melompat ke timbangan tepung Ibu, lalu Mamas bertanya, \"Timbangan itu untuk apa?\" Ibu mengajak Mamas menghafal Surat Al-Qari'ah, surat yang bercerita tentang timbangan amal. Ayat-ayatnya dibaca per kelompok, tiap ayat diulang tiga kali, lalu Ibu menjelaskan artinya dengan bahasa sederhana. Sebelum membaca ayat delapan, Mamas mengira kata di ayat itu juga \"tsaqulat\". Ibu meluruskan bahwa kata yang benar adalah \"khaffat\", artinya ringan, lalu membantu Mamas mengingatnya dengan contoh Mochi yang berat dan tepung yang ringan. Di akhir cerita, Mamas membersihkan tepung dari bulu Mochi sebagai kebaikan kecil. Pesannya: perbanyak kebaikan kecil setiap hari supaya timbangan kebaikan kita berat (QS. Al-Qari'ah: 6–7).",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Assalamu'alaikum, adik-adik! Pagi ini Ibu sedang menimbang tepung di dapur. Eh, tiba-tiba Mochi melompat ke atas timbangan! Tepung beterbangan, wusss!",
+        "visualDirection": "Dapur pagi yang cerah, Ibu berdiri di dekat timbangan kue, Mochi melompat ke atasnya dan tepung putih beterbangan pelan."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Hihi, Mochi jadi kucing tepung! Ibu, kenapa angkanya jadi besar sekali? Timbangan itu untuk apa, sih?",
+        "visualDirection": "Dapur, Mamas menunjuk Mochi yang bulunya putih kena tepung dan duduk santai di atas timbangan."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Timbangan itu untuk tahu berat atau ringan, Mas. Mochi lebih berat dari tepung, jadi angkanya besar. Nah, nanti Allah juga menimbang amal kita. Ceritanya ada di Surat Al-Qari'ah. Yuk, kita hafalkan! Tiap ayat kita ulang tiga kali. Adik-adik di rumah, ikuti Mamas, ya!",
+        "visualDirection": "Dapur, Ibu berjongkok di samping Mamas sambil mengangkat Mochi turun dari timbangan dengan lembut."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Al-qāri'ah. Al-qāri'ah. Al-qāri'ah. Mal-qāri'ah. Mal-qāri'ah. Mal-qāri'ah. Wa mā adrāka mal-qāri'ah. Wa mā adrāka mal-qāri'ah. Wa mā adrāka mal-qāri'ah. Yauma yakūnun-nāsu kal-farāsyil-mabṡūṡ. Yauma yakūnun-nāsu kal-farāsyil-mabṡūṡ. Yauma yakūnun-nāsu kal-farāsyil-mabṡūṡ. Wa takūnul-jibālu kal-'ihnil-manfūsy. Wa takūnul-jibālu kal-'ihnil-manfūsy. Wa takūnul-jibālu kal-'ihnil-manfūsy.",
+        "visualDirection": "Ruang tamu yang tenang, Mamas duduk bersila di karpet dan menunduk sambil menempelkan jari ke dahi, Ibu menyimak di sebelahnya."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Pintar! Artinya: Hari Kiamat. Apakah hari Kiamat itu? Dan tahukah kamu apakah hari Kiamat itu? Al-Qari'ah itu nama lain hari Kiamat, Mas. Pada hari itu manusia seperti laron yang beterbangan. Dan gunung-gunung seperti bulu yang dihambur-hamburkan. Ingat tepung tadi, Mas? Ringan dan beterbangan. Gunung yang besar pun nanti bisa beterbangan seperti itu.",
+        "visualDirection": "Ruang tamu, Ibu mengacungkan jempol lalu meniup sedikit sisa tepung di telapak tangannya sehingga terbang pelan, Mochi menjilati sisa tepung di kakinya."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Fa ammā man ṡaqulat mawāzīnuh. Fa ammā man ṡaqulat mawāzīnuh. Fa ammā man ṡaqulat mawāzīnuh. Fa huwa fī 'īsyatir-rāḍiyah. Fa huwa fī 'īsyatir-rāḍiyah. Fa huwa fī 'īsyatir-rāḍiyah.",
+        "visualDirection": "Ruang tamu, Mamas membaca dengan semangat sambil duduk tegak di karpet."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya: Adapun orang yang berat timbangan kebaikannya, maka dia berada dalam kehidupan yang menyenangkan. Tsaqulat artinya berat, Mas. Sekarang ayat delapan. Hati-hati, ada kata yang mirip!",
+        "visualDirection": "Ruang tamu, Ibu mengangkat satu tangan tinggi seolah memegang sesuatu yang berat, Mamas menirukan gayanya."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Bu, ayat delapan pakai tsaqulat juga, ya?",
+        "visualDirection": "Ruang tamu, Mamas memiringkan kepala sambil menggaruk peci rajutnya, tampak ragu."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Hampir, Mas! Yang ini khaffat, artinya ringan.",
+        "visualDirection": "Ruang tamu, Ibu menggeleng pelan lalu mengangkat telapak tangannya ringan ke atas seperti meniup bulu."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Wa ammā man khaffat mawāzīnuh. Wa ammā man khaffat mawāzīnuh. Wa ammā man khaffat mawāzīnuh. Fa ummuhū hāwiyah. Fa ummuhū hāwiyah. Fa ummuhū hāwiyah. Wa mā adrāka mā hiyah. Wa mā adrāka mā hiyah. Wa mā adrāka mā hiyah. Nārun ḥāmiyah. Nārun ḥāmiyah. Nārun ḥāmiyah.",
+        "visualDirection": "Ruang tamu, Mamas duduk tegak dengan tangan di pangkuan, tampak berkonsentrasi, Mochi duduk manis di dekatnya."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Pintar, Mas! Ingat begini: Mochi itu berat, tsaqulat. Tepung itu ringan, khaffat. Artinya: Adapun orang yang ringan timbangan kebaikannya, maka tempat kembalinya adalah neraka Hawiyah. Dan tahukah kamu apakah neraka Hawiyah itu? Yaitu api yang sangat panas. MasyaAllah, Mamas sudah hafal sebelas ayat! Allah Maha Penyayang. Dia ingin kita semua punya timbangan kebaikan yang berat.",
+        "visualDirection": "Ruang tamu, Ibu menunjuk Mochi lalu wadah tepung kecil, kemudian memeluk Mamas yang mengangkat kedua tangan dengan gembira."
+      },
+      {
+        "type": "question",
+        "speaker": "narrator",
+        "narration": "Adik-adik, menurut adik, kebaikan kecil apa yang bisa membuat timbangan kebaikan kita berat? Yuk, pikirkan dulu sebentar.",
+        "visualDirection": "Ruang tamu yang tenang, Mamas menopang dagu sambil berpikir, Mochi ikut memiringkan kepala."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Banyak sekali, Mas! Tersenyum pada teman, membantu Ibu, berbagi mainan, dan membaca bismillah.",
+        "visualDirection": "Ruang tamu, Ibu menghitung dengan jari satu per satu, Mamas menyimak sambil mengangguk."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas lalu mengambil kain. Dia membersihkan tepung dari bulu Mochi.",
+        "visualDirection": "Ruang tamu, Mamas mengusap bulu Mochi dengan kain lembut, Mochi mendengkur senang, Ibu mengelus kepala Mamas."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ini kebaikan juga, kan, Bu?",
+        "visualDirection": "Ruang tamu, Mamas mengangkat kain berisi tepung ke arah Ibu, Mochi yang sudah bersih menggosokkan badannya ke kaki Mamas."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Betul sekali, Mas! Yuk, perbanyak kebaikan kecil setiap hari, supaya timbangan kebaikan kita berat. Wassalamu'alaikum, adik-adik!",
+        "visualDirection": "Halaman rumah saat senja, Mamas dan Ibu melambaikan tangan, Mochi yang sudah bersih duduk di dekat kaki Mamas."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "الْقَارِعَةُ ۝ مَا الْقَارِعَةُ ۝ وَمَا أَدْرَاكَ مَا الْقَارِعَةُ ۝ يَوْمَ يَكُونُ النَّاسُ كَالْفَرَاشِ الْمَبْثُوثِ ۝ وَتَكُونُ الْجِبَالُ كَالْعِهْنِ الْمَنْفُوشِ ۝ فَأَمَّا مَنْ ثَقُلَتْ مَوَازِينُهُ ۝ فَهُوَ فِي عِيشَةٍ رَاضِيَةٍ ۝ وَأَمَّا مَنْ خَفَّتْ مَوَازِينُهُ ۝ فَأُمُّهُ هَاوِيَةٌ ۝ وَمَا أَدْرَاكَ مَا هِيَهْ ۝ نَارٌ حَامِيَةٌ",
+        "latin": "Al-qāri'ah. Mal-qāri'ah. Wa mā adrāka mal-qāri'ah. Yauma yakūnun-nāsu kal-farāsyil-mabṡūṡ. Wa takūnul-jibālu kal-'ihnil-manfūsy. Fa ammā man ṡaqulat mawāzīnuh. Fa huwa fī 'īsyatir-rāḍiyah. Wa ammā man khaffat mawāzīnuh. Fa ummuhū hāwiyah. Wa mā adrāka mā hiyah. Nārun ḥāmiyah.",
+        "translation": "Hari Kiamat. Apakah hari Kiamat itu? Dan tahukah kamu apakah hari Kiamat itu? Pada hari itu manusia seperti laron yang beterbangan, dan gunung-gunung seperti bulu yang dihambur-hamburkan. Adapun orang yang berat timbangan (kebaikan)nya, maka dia berada dalam kehidupan yang memuaskan (senang). Dan adapun orang yang ringan timbangan (kebaikan)nya, maka tempat kembalinya adalah neraka Hawiyah. Dan tahukah kamu apakah neraka Hawiyah itu? (Yaitu) api yang sangat panas.",
+        "source": "QS. Al-Qari'ah (101): 1–11"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Syariat: Tidak ada penggambaran Nabi, sahabat, malaikat, atau Allah. Satu-satunya dalil (QS. Al-Qari'ah 1–11) punya sumber yang spesifik. Teks Arab, latin, dan terjemahnya sesuai dengan terjemahan Kemenag yang saya ketahui. Tidak ada keutamaan amalan yang dikarang.",
+      "Pemisahan bacaan Arab: Scene 4, 6, dan 10 hanya berisi bacaan latin dan semuanya memakai `speaker: mamas`. Arti ada di scene Ibu yang terpisah (5, 7, 11). Ini sudah benar.",
+      "Panjang 395 kata, masih dalam batas. Alurnya mengalir: kejadian Mochi di timbangan, hafalan per kelompok ayat, salah sangka tsaqulat/khaffat, pertanyaan interaktif, lalu aksi kebaikan nyata. Konfliknya kecil dan penyelesaiannya jelas. Ceritanya orisinal dan tidak terasa seperti template.",
+      "Ayat tentang neraka (9–11) sudah diimbangi dengan 'Allah Maha Penyayang…' tanpa ancaman tambahan. Ini aman untuk balita. Pertahankan, jangan ditambah penjelasan tentang neraka.",
+      "(Opsional) Scene 3: ganti 'Ceritanya ada di Surat Al-Qari'ah' menjadi 'Penjelasannya ada di Surat Al-Qari'ah'. Isi surat ini bukan cerita/kisah, jadi kata 'cerita' kurang pas untuk ayat Al-Qur'an.",
+      "(Opsional) Scene 7 ('Hati-hati, ada kata yang mirip!') dan scene 8 agak tumpang-tindih. Boleh hapus kalimat 'Hati-hati…' supaya salah sangka Mamas terasa lebih alami. Jangan dibuang dua-duanya.",
+      "(Opsional, kontinuitas) Cerita dimulai pagi di dapur, tapi scene terakhir memakai latar halaman rumah senja (yard-evening). Ganti ke living-room atau yard, atau tambahkan narasi transisi waktu. Pindah dari dapur ke ruang tamu di scene 4 juga sebaiknya diberi transisi singkat di visualDirection.",
+      "(Opsional, visual) Scene 5: Mochi menjilati tepung kurang ideal sebagai contoh. Ganti menjadi Mochi mengibaskan badan atau duduk manis."
+    ],
+    "humanCheck": [
+      "Dalil: QS. Al-Qari'ah (101): 1–11. Cocokkan teks Arab di evidences huruf per huruf dengan mushaf standar Kemenag. Perhatikan harakat 'مَا هِيَهْ' (ayat 10) dan 'كَالْعِهْنِ الْمَنْفُوشِ' (ayat 5).",
+      "Dalil: transliterasi latin ayat 1–11 di scene 4, 6, dan 10 (diulang 3x). Pastikan cocok dengan pedoman transliterasi yang biasa dipakai channel, terutama ṡ/sy/ḍ/ḥ dan panjang-pendek vokal.",
+      "Dalil: terjemahan ayat 1–11 di scene 5, 7, dan 11 serta di evidences. Cocokkan dengan Terjemah Kemenag. Ayat 7 di naskah memakai 'menyenangkan', sedangkan di evidences 'memuaskan (senang)'. Pastikan perbedaan kecil ini bisa diterima.",
+      "Penjelasan Ibu bahwa 'Al-Qari'ah itu nama lain hari Kiamat' sudah sesuai dengan tafsir umum. Tetap konfirmasi singkat ke ustadz bila perlu.",
+      "Rekaman suara bacaan (TTS/pengisi suara Mamas) untuk scene 4, 6, dan 10: dengarkan langsung untuk memastikan makhraj, panjang mad, dan waqaf benar. Bacaan ayat tidak boleh salah ucap.",
+      "Pastikan tidak ada musik instrumen di audio final, hanya suara dan efek suara ringan."
+    ]
+  }
 }

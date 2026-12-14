@@ -1,0 +1,37 @@
+{
+  "id": "ayat-terakhir-al-baqarah-allah-tahu-bata-004a",
+  "created": "2026-12-12T01:51:19.642Z",
+  "modified": "2026-12-12T01:51:19.642Z",
+  "status": "idea",
+  "idea": {
+    "title": "Ayat Terakhir Al-Baqarah: Allah Tahu Batas Kemampuanmu",
+    "series": "hafalan",
+    "age": "7-10",
+    "moralMessage": "Kalau tugas terasa berat, ingat Allah tidak pernah membebani di luar kemampuan kita. Lalu berdoalah seperti doa di akhir ayat ini.",
+    "format": "short",
+    "reason": "Ayat ini menenangkan dan cocok untuk anak maupun orang tua, sejalan dengan tema 'menenangkan' yang paling berhasil di channel. Keutamaannya shahih. Ide ini juga bisa jadi pintu masuk ke video panjang 'PR Liburan Mamas Terasa Berat!' (asbabun-nuzul, status ide). Cukup satu ayat yang dibaca sekali supaya tetap di bawah 60 detik.",
+    "references": [
+      "QS Al-Baqarah: 286",
+      "HR. Bukhari no. 5009 & Muslim no. 807: dua ayat terakhir Al-Baqarah, siapa yang membacanya di malam hari, keduanya mencukupinya",
+      "HR. Muslim no. 125–126: kisah turunnya akhir Al-Baqarah"
+    ],
+    "type": "memorization",
+    "hook": "Ayat ini bilang: Allah tidak membebanimu melebihi kemampuanmu.",
+    "memorization": {
+      "surah": 2,
+      "surahName": "Al-Baqarah",
+      "verseFrom": 286,
+      "verseTo": 286,
+      "repetitions": 1,
+      "basmalah": false
+    }
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-12-12T01:51:19.642Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    }
+  ]
+}

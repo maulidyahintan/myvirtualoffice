@@ -1,0 +1,125 @@
+{
+  "id": "kenapa-rasulullah-minum-dengan-tiga-kali-48bc",
+  "created": "2026-12-11T01:44:14.034Z",
+  "modified": "2026-12-11T03:33:01.942Z",
+  "status": "needs_script_approval",
+  "idea": {
+    "title": "Kenapa Rasulullah ﷺ Minum dengan Tiga Kali Napas?",
+    "series": "kenapa-ya",
+    "age": "7-10",
+    "moralMessage": "Minum pelan-pelan dengan tiga kali napas, dan napasnya di luar gelas. Ini sunnah yang membuat minum lebih nikmat dan menyehatkan.",
+    "format": "short",
+    "reason": "Satu adab yang bisa selesai di bawah 60 detik dan menjawab pertanyaan 'kenapa', sesuai seri Kenapa Ya. Adab makan dan minum belum banyak kita bahas. Ide 'makanan tidak boleh ditiup' masih berstatus idea, jadi dua episode ini bisa jadi pasangan. Shorts adab dengan hook pertanyaan sedang ramai: 'Anak Kecil Boleh Jadi Imam?' 89 ribu views/hari.",
+    "references": [
+      "HR. Muslim no. 2028 – Anas: Rasulullah ﷺ bernapas tiga kali saat minum, beliau bersabda itu lebih menghilangkan dahaga, lebih sehat, dan lebih nikmat",
+      "HR. al-Bukhari no. 153 & Muslim no. 267 – larangan bernapas di dalam bejana",
+      "Pembanding: Anak Kecil Boleh Jadi Imam? – https://www.youtube.com/watch?v=WPclPStvJOI"
+    ],
+    "hook": "Kenapa Rasulullah ﷺ minum pakai tiga kali napas?"
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-12-11T01:44:14.034Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-11T03:32:00.859Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-11T03:32:01.542Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-11T03:32:24.719Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-11T03:32:25.219Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-11T03:33:01.522Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-11T03:33:01.942Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    }
+  ],
+  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "script": {
+    "title": "Kenapa Rasulullah ﷺ Minum dengan Tiga Kali Napas?",
+    "summary": "Mamas penasaran kenapa Nabi minum dengan tiga kali napas. Ibu menjelaskan sabda Rasulullah ﷺ bahwa cara ini lebih menghilangkan haus, lebih sehat, dan lebih nikmat. Ibu juga mengajarkan caranya: napasnya di luar gelas, bukan di dalam gelas. Mamas langsung mencobanya, sementara Mochi menirunya dengan lucu.",
+    "scenes": [
+      {
+        "type": "question",
+        "speaker": "mamas",
+        "narration": "Kenapa Nabi kita minum pakai tiga kali napas?",
+        "visualDirection": "Dapur siang hari, Mamas memegang gelas air dengan wajah penasaran, Mochi duduk di kursi sebelahnya."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Kata Rasulullah shallallahu 'alaihi wa sallam, cara ini lebih menghilangkan haus. Lebih sehat. Lebih nikmat juga.",
+        "visualDirection": "Dapur, Ibu berjongkok di samping Mamas sambil tersenyum lembut, cahaya siang yang hangat masuk dari jendela."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Caranya, minum seteguk, lalu jauhkan gelas. Tarik napas di luar gelas. Ulangi tiga kali. Jangan bernapas di dalam gelas, ya.",
+        "visualDirection": "Dapur, Ibu memperagakan minum seteguk lalu menjauhkan gelas dari mulut, sementara Mamas memperhatikan dengan saksama."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Glek... hah. Glek... hah. Glek... alhamdulillah! Pelan-pelan, tiga napas, ya!",
+        "visualDirection": "Dapur, Mamas minum dengan tiga kali tegukan sambil menjauhkan gelas tiap kali bernapas, Mochi ikut menjilat air di mangkuknya pelan-pelan lalu berhenti seperti sedang menirunya."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "hadits",
+        "arabicText": "كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَتَنَفَّسُ فِي الشَّرَابِ ثَلاَثًا وَيَقُولُ: إِنَّهُ أَرْوَى وَأَبْرَأُ وَأَمْرَأُ",
+        "latin": "Kāna Rasūlullāhi ṣallallāhu 'alaihi wa sallam yatanaffasu fisy-syarābi ṡalāṡan, wa yaqūlu: innahu arwā wa abra'u wa amra'u.",
+        "translation": "Rasulullah ﷺ biasa bernapas tiga kali ketika minum (di luar bejana), dan beliau bersabda: 'Sesungguhnya cara ini lebih menghilangkan dahaga, lebih menyehatkan, dan lebih nikmat.'",
+        "source": "HR. Muslim no. 2028, dari Anas bin Malik radhiyallahu 'anhu (lihat juga HR. al-Bukhari no. 5631)"
+      },
+      {
+        "type": "hadits",
+        "arabicText": "إِذَا شَرِبَ أَحَدُكُمْ فَلاَ يَتَنَفَّسْ فِي الإِنَاءِ",
+        "latin": "Iżā syariba aḥadukum falā yatanaffas fil-inā'.",
+        "translation": "Apabila salah seorang dari kalian minum, janganlah ia bernapas di dalam bejana (gelas).",
+        "source": "HR. al-Bukhari no. 153 dan Muslim no. 267, dari Abu Qatadah radhiyallahu 'anhu"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Scene 1 & 2 (visualDirection): hapus 'wajah penasaran' dan 'tersenyum lembut' karena tokoh tidak berwajah. Ganti dengan gestur tubuh, misalnya scene 1: 'kepala sedikit dimiringkan, tangan menggaruk peci'; scene 2: 'sikap tubuh lembut, tangan di bahu Mamas'.",
+      "Scene 1, 3, 4 (visualDirection): tulis bahwa Mamas dan Ibu minum sambil duduk dan memakai tangan kanan, supaya visualnya tidak bertentangan dengan adab minum lain.",
+      "Opsional scene 4: tambahkan 'Bismillah' sebelum tegukan pertama (1 kata, total tetap ≤ 65 kata).",
+      "Scene 4: cek hasil suara AI untuk 'Glek... hah'. Kalau janggal, ganti dengan efek suara tegukan dan napas yang lembut.",
+      "Hook sudah baik: 8 kata, pertanyaan 'kenapa', dan langsung dijawab di scene 2. Tidak perlu diubah.",
+      "Tidak ada lafaz Arab yang dibacakan, jadi aturan pemisahan bacaan Arab terpenuhi. Tidak ada ayat Al-Qur'an, jadi aturan pembicara mamas tidak berlaku."
+    ],
+    "humanCheck": [
+      "Hadits 1: HR. Muslim no. 2028 dari Anas bin Malik. Teks: 'كان رسول الله ﷺ يتنفس في الشراب ثلاثا ويقول: إنه أروى وأبرأ وأمرأ'. Cocokkan teks Arab, latin, terjemah, dan nomornya.",
+      "Rujukan 'lihat juga HR. al-Bukhari no. 5631': versi Bukhari menyebut 'dua atau tiga kali' tanpa lafaz 'arwā wa abra'u wa amra'u'. Pastikan hanya ditulis sebagai rujukan tambahan, bukan sumber teks yang dikutip.",
+      "Hadits 2: HR. al-Bukhari no. 153 dan Muslim no. 267 dari Abu Qatadah. Teks: 'إذا شرب أحدكم فلا يتنفس في الإناء' (potongan awal hadits yang lebih panjang). Verifikasi nomor dan lafaznya.",
+      "Terjemah 'abra'' sebagai 'lebih menyehatkan' (lebih tepatnya 'lebih menyelamatkan dari penyakit'). Pastikan judul atau deskripsi tidak menjadikannya klaim medis.",
+      "Pastikan sumber hadits ditampilkan sebagai teks di layar atau deskripsi, karena narasi hanya menyebut 'Kata Rasulullah ﷺ'.",
+      "Pastikan arahan visual 'wajah penasaran' dan 'tersenyum' sudah diganti dengan gestur tubuh, sesuai aturan tokoh tanpa wajah."
+    ]
+  }
+}

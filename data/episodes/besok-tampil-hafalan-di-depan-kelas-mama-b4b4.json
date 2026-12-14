@@ -1,7 +1,7 @@
 {
   "id": "besok-tampil-hafalan-di-depan-kelas-mama-b4b4",
   "created": "2026-12-03T00:26:29.274Z",
-  "modified": "2026-12-08T14:10:33.746Z",
+  "modified": "2026-12-09T03:33:54.008Z",
   "status": "scheduled",
   "idea": {
     "title": "Besok Tampil Hafalan di Depan Kelas! Mamas Gugup, Ibu Ajarkan Doa \"Rabbisyrah Li Shadri\"",
@@ -318,6 +318,21 @@
       "time": "2026-12-08T14:10:33.746Z",
       "by": "channel-manager",
       "message": "Terjadwal di Facebook 2026-12-09T09:00:00.000Z: https://www.facebook.com/1383005048238430/videos/1152009124382118"
+    },
+    {
+      "time": "2026-12-09T03:33:43.828Z",
+      "by": "pemilik",
+      "message": "Minta Shorts dari adegan 10, 11"
+    },
+    {
+      "time": "2026-12-09T03:33:45.266Z",
+      "by": "sutradara",
+      "message": "Menyiapkan Shorts dari adegan pilihan pemilik: 10, 11"
+    },
+    {
+      "time": "2026-12-09T03:33:54.008Z",
+      "by": "sutradara",
+      "message": "1 Shorts dibuat: doa-saat-gugup-untuk-anak-doa-nabi-musa--5168"
     }
   ],
   "statusNote": "Terjadwal tayang 2026-12-09T09:00:00.000Z",
@@ -1720,5 +1735,8 @@
     "kind": "video",
     "publishTime": "2026-12-09T09:00:00.000Z",
     "pageId": "1383005048238430"
-  }
+  },
+  "derivatives": [
+    "doa-saat-gugup-untuk-anak-doa-nabi-musa--5168"
+  ]
 }

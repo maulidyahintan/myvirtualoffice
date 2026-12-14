@@ -1,8 +1,8 @@
 {
   "id": "besok-ke-dokter-gigi-mamas-takut-ibu-aja-02b7",
   "created": "2026-11-22T00:55:23.185Z",
-  "modified": "2026-12-08T13:50:10.120Z",
-  "status": "needs_video_approval",
+  "modified": "2026-12-11T03:10:06.165Z",
+  "status": "scheduled",
   "idea": {
     "title": "Besok ke Dokter Gigi! Mamas Takut, Ibu Ajak Bilang \"Hasbunallah wa Ni'mal Wakil\"",
     "series": "kisah-sebelum-tidur",
@@ -258,9 +258,89 @@
       "time": "2026-12-08T13:50:10.120Z",
       "by": "video-creator",
       "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-09T02:11:31.082Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"brushing-teeth\" sudah tersedia untuk adegan 12; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-09T03:19:56.548Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-09T03:19:59.173Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-09T03:23:28.200Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-11T02:56:01.641Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-11T02:56:02.907Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-11T03:00:29.891Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-11T03:03:01.664Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-12 16:00"
+    },
+    {
+      "time": "2026-12-11T03:03:04.479Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-11T03:03:31.912Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak\""
+    },
+    {
+      "time": "2026-12-11T03:03:31.912Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-12T09:00:00.000Z"
+    },
+    {
+      "time": "2026-12-11T03:03:31.914Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-12-11T03:04:09.055Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-12-12T09:00:00.000Z: https://www.facebook.com/1383005048238430/videos/1479750400396016"
+    },
+    {
+      "time": "2026-12-11T03:09:57.495Z",
+      "by": "pemilik",
+      "message": "Minta Shorts dari adegan 10, 11"
+    },
+    {
+      "time": "2026-12-11T03:09:58.226Z",
+      "by": "sutradara",
+      "message": "Menyiapkan Shorts dari adegan pilihan pemilik: 10, 11"
+    },
+    {
+      "time": "2026-12-11T03:10:06.165Z",
+      "by": "sutradara",
+      "message": "1 Shorts dibuat: doa-saat-takut-hasbunallah-wa-ni-mal-wak-1c60"
     }
   ],
-  "statusNote": "Video siap ditonton & disetujui",
+  "statusNote": "Terjadwal tayang 2026-12-12T09:00:00.000Z",
   "script": {
     "title": "Besok ke Dokter Gigi! Mamas Takut, Ibu Ajak Bilang \"Hasbunallah wa Ni'mal Wakil\"",
     "summary": "Malam sebelum ke dokter gigi, Mamas takut sampai mau bersembunyi di bawah selimut. Mochi ikut bersembunyi, tapi ekornya kelihatan. Ibu menjelaskan bahwa gigi adalah nikmat Allah yang harus dirawat. Ibu juga bilang takut itu boleh, lalu mengajak Mamas berserah kepada Allah dengan membaca \"Hasbunallah wa ni'mal wakil\" (QS. Ali 'Imran: 173). Paginya Mamas masih sedikit takut, tetapi tetap berangkat sambil berdoa, dan giginya berhasil dirawat. Pesannya: berani bukan berarti tidak takut, tetapi tetap melangkah sambil berdoa.",
@@ -1404,6 +1484,26 @@
         }
       }
     ],
-    "time": "2026-12-08T13:50:10.116Z"
-  }
+    "time": "2026-12-11T03:00:29.883Z"
+  },
+  "selectedSchedule": "2026-12-12T09:00:00.000Z",
+  "youtube": {
+    "videoId": "2ZYIq9BaiN4",
+    "url": "https://www.youtube.com/watch?v=2ZYIq9BaiN4",
+    "publishTime": "2026-12-12T09:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak",
+      "id": "PLUgYsxxA9xw8"
+    }
+  },
+  "facebook": {
+    "videoId": "1479750400396016",
+    "url": "https://www.facebook.com/1383005048238430/videos/1479750400396016",
+    "kind": "video",
+    "publishTime": "2026-12-12T09:00:00.000Z",
+    "pageId": "1383005048238430"
+  },
+  "derivatives": [
+    "doa-saat-takut-hasbunallah-wa-ni-mal-wak-1c60"
+  ]
 }

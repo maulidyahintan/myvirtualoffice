@@ -1,8 +1,8 @@
 {
   "id": "ali-merobohkan-istana-pasir-mamas-ingin--6953",
   "created": "2026-12-06T02:05:31.819Z",
-  "modified": "2026-12-08T08:23:40.794Z",
-  "status": "needs_script_approval",
+  "modified": "2026-12-14T13:57:34.829Z",
+  "status": "needs_audio",
   "idea": {
     "title": "Ali Merobohkan Istana Pasir, Mamas Ingin Membalas! Kenapa Ya Rasulullah ﷺ Bilang \"Jangan Marah\" Tiga Kali?",
     "series": "kenapa-ya",
@@ -57,9 +57,164 @@
       "time": "2026-12-08T08:23:40.794Z",
       "by": "pemilik",
       "message": "Dipulihkan"
+    },
+    {
+      "time": "2026-12-10T10:09:04.315Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 3 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-10T10:10:02.099Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 6 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-10T10:11:08.797Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 10 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-10T10:11:29.745Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 11 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-10T10:12:39.372Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 13 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-10T10:12:57.066Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 14 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-10T10:13:12.437Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 13 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-10T10:13:43.602Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 14 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-10T10:14:17.056Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-10T10:14:18.089Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-10T10:14:31.507Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-10T10:15:04.016Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-10T10:15:04.601Z",
+      "by": "sutradara",
+      "message": "Adegan 1 butuh aksi baru \"building-sand-castle\" (Mamas berjongkok di bak pasir, menepuk-nepuk dan menumpuk pasir basah dengan kedua tangan menjadi istana pasir bermenara tiga yang makin tinggi; bak pasir dan istananya ikut tergambar.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-10T10:15:04.602Z",
+      "by": "sutradara",
+      "message": "Adegan 2 butuh aksi baru \"pointing-at-sand-castle\" (Mamas berjongkok bangga di samping istana pasir bermenara tiga, menunjuk menaranya sambil memegang sehelai daun hijau kecil sebagai bendera.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-10T10:15:04.602Z",
+      "by": "sutradara",
+      "message": "Adegan 3 butuh aksi baru \"sand-castle-collapsing\" (Bola menggelinding menabrak istana pasir bermenara tiga di samping Mamas; menara-menaranya runtuh pelan menjadi gundukan pasir, Mamas menoleh melihatnya dengan kaget.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-10T10:15:04.602Z",
+      "by": "sutradara",
+      "message": "Adegan 4 butuh aksi baru \"snatching-ball\" (Mamas melangkah cepat ke arah Ali, merebut bola dari tangan Ali dengan kedua tangan lalu memeluknya erat sambil satu tangan mengepal; Ali mundur selangkah dengan bingung.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-10T10:15:04.603Z",
+      "by": "sutradara",
+      "message": "Adegan 16 butuh aksi baru \"building-sand-castle-together\" (Mamas dan Ali berjongkok berhadapan di bak pasir, bergantian menumpuk dan menepuk pasir basah menjadi istana pasir besar bermenara; Ali ikut tergambar membantu.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-10T10:15:04.604Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-14T13:55:10.975Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-14T13:55:11.729Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 14 adegan dengan suara AI gratis (adegan 8, 12 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-14T13:55:21.249Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/14)"
+    },
+    {
+      "time": "2026-12-14T13:55:30.151Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/14)"
+    },
+    {
+      "time": "2026-12-14T13:56:08.656Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/14)"
+    },
+    {
+      "time": "2026-12-14T13:56:16.412Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (4/14)"
+    },
+    {
+      "time": "2026-12-14T13:56:24.984Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 5 diisi suara AI (5/14)"
+    },
+    {
+      "time": "2026-12-14T13:56:34.684Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 6 diisi suara AI (6/14)"
+    },
+    {
+      "time": "2026-12-14T13:56:45.521Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 7 diisi suara AI (7/14)"
+    },
+    {
+      "time": "2026-12-14T13:57:12.959Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 9 diisi suara AI (8/14)"
+    },
+    {
+      "time": "2026-12-14T13:57:25.215Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 10 diisi suara AI (9/14)"
+    },
+    {
+      "time": "2026-12-14T13:57:34.602Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 11 diisi suara AI (10/14)"
+    },
+    {
+      "time": "2026-12-14T13:57:34.829Z",
+      "by": "pengisi-suara",
+      "message": "10 adegan diisi suara AI · berhenti: Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±18 jam 2 menit lagi) · rekam sendiri adegan 8, 12, 13, 14, 15, 16"
     }
   ],
-  "statusNote": "Dipulihkan",
+  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
   "script": {
     "title": "Ali Merobohkan Istana Pasir, Mamas Ingin Membalas! Kenapa Ya Rasulullah ﷺ Berulang Kali Bilang \"Jangan Marah\"?",
     "summary": "Seri Kenapa Ya? (usia 7–10). Bola Ali tidak sengaja merobohkan istana pasir Mamas. Mamas marah, lalu merebut bola Ali dan ingin menendangnya ke semak-semak. Ibu menceritakan hadits tentang seorang laki-laki yang meminta nasihat. Rasulullah ﷺ terus menjawab \"Lā taghḍab, jangan marah\" walaupun orang itu bertanya berulang kali (HR. al-Bukhari no. 6116). Ibu juga mengajarkan dua cara meredakan marah: membaca ta'awwudz (HR. al-Bukhari no. 3282 & 6115; Muslim no. 2610) dan duduk kalau sedang berdiri (HR. Abu Dawud no. 4782). Mamas jadi tenang. Ali meminta maaf, Mamas memaafkan dan ikut minta maaf karena sudah merebut bola. Lalu mereka membangun istana pasir baru bersama. Catatan: judul ide memakai kata \"tiga kali\". Lafaz hadits sebenarnya \"fa raddada mirāran\" (diulang berkali-kali), jadi judul dan naskah memakai \"berulang kali\" supaya akurat.",
@@ -79,7 +234,7 @@
       {
         "type": "story",
         "speaker": "narrator",
-        "narration": "Ali berlari mengejar bolanya. Duk! Bola itu menabrak istana Mamas. Tiga menaranya roboh semua. Mochi melompat kaget, kumisnya penuh pasir.",
+        "narration": "Ali berlari mengejar bolanya. Duk! Bola itu menabrak istana Mamas. Tiga menaranya roboh semua.",
         "visualDirection": "Playground: bola menggelinding menabrak istana pasir sampai runtuh, Mochi terlompat dengan kumis berpasir, dan Ali berhenti terkejut."
       },
       {
@@ -97,7 +252,7 @@
       {
         "type": "story",
         "speaker": "mamas",
-        "narration": "Iya, Bu! Dadaku panas. Tapi Ali yang salah! Dia merusak istanaku. Kenapa aku tidak boleh membalas?",
+        "narration": "Iya, Bu! Dadaku panas. Tapi Ali yang salah! Dia merusak istanaku. Aku mau membalas Ali, akan kubuang bolanya!",
         "visualDirection": "Playground: Mamas menunjuk istana yang runtuh sambil menatap Ibu, dan Ali berdiri diam di belakang."
       },
       {
@@ -121,13 +276,13 @@
       {
         "type": "story",
         "speaker": "mamas",
-        "narration": "Hmm, iya juga. Nanti bola Ali hilang, Ali jadi sedih. Tadi aku sudah coba menghentakkan kaki, tapi dadaku masih panas, Bu. Aku harus bagaimana?",
+        "narration": "Hmm, iya juga. Tapi aku mau Ali tahu kalau aku marah Bu !. Tadi aku sudah coba menghentakkan kaki, tapi dadaku masih panas, Bu. Aku harus bagaimana?",
         "visualDirection": "Playground: Mamas menghentakkan kaki ke pasir sekali, lalu menatap Ibu dengan bingung."
       },
       {
         "type": "story",
         "speaker": "mother",
-        "narration": "Rasulullah juga mengajarkan caranya. Pernah ada dua orang yang saling marah. Rasulullah bersabda, ada satu kalimat yang bisa menghilangkan marahnya. Yuk, Mas, kita baca pelan-pelan.",
+        "narration": "Rasulullah juga mengajarkan caranya. Pernah ada dua orang yang saling marah. Rasulullah bersabda, ada satu kalimat yang bisa menghilangkan marahnya.",
         "visualDirection": "Playground: Ibu memegang kedua tangan Mamas dengan lembut, dan suasana sore menjadi tenang."
       },
       {
@@ -139,13 +294,13 @@
       {
         "type": "story",
         "speaker": "mother",
-        "narration": "Artinya, aku berlindung kepada Allah dari setan yang terkutuk. Ada cara kedua: kalau marah sambil berdiri, duduklah. Nah, Mamas sudah duduk. Tarik napas pelan-pelan. Lihat, Mochi juga ikut duduk di pangkuan Mamas.",
+        "narration": "Artinya, aku berlindung kepada Allah dari setan yang terkutuk. Ada cara kedua: kalau marah sambil berdiri, maka duduklah.",
         "visualDirection": "Playground: Mamas duduk di tepi bak pasir sambil menarik napas, dan Mochi naik ke pangkuannya lalu meringkuk santai."
       },
       {
         "type": "question",
         "speaker": "narrator",
-        "narration": "Adik-adik, sekarang Mamas sudah tenang. Menurut adik, apa yang sebaiknya Mamas lakukan dengan bola Ali? Coba pikirkan dulu, ya.",
+        "narration": "Nah, Mamas perlahan duduk. Lalu menarik napas pelan-pelan. Sekarang Mamas sudah tenang.",
         "visualDirection": "Playground: Mamas duduk memegang bola, menoleh ke arah Ali yang menunggu, adegan berhenti sejenak untuk jeda berpikir."
       },
       {
@@ -191,5 +346,617 @@
         "source": "HR. Abu Dawud no. 4782, dari Abu Dzar radhiyallahu 'anhu (dishahihkan al-Albani)"
       }
     ]
-  }
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Assalamu'alaikum, adik-adik! Sore itu Mamas sedang membangun istana pasir di taman bermain. Ibu duduk di bangku bersama Mochi, dan Ali bermain bola tidak jauh dari situ.",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Istana pasir Mamas",
+      "actions": [
+        {
+          "character": "friend",
+          "action": "playing",
+          "heldItem": "ball",
+          "at": "Ali bermain bola"
+        },
+        {
+          "character": "mochi",
+          "action": "sitting-on-swing",
+          "at": "Ibu duduk di bangku"
+        }
+      ],
+      "requestedAction": {
+        "name": "building-sand-castle",
+        "character": "mamas",
+        "description": "Mamas berjongkok di bak pasir, menepuk-nepuk dan menumpuk pasir basah dengan kedua tangan menjadi istana pasir bermenara tiga yang makin tinggi; bak pasir dan istananya ikut tergambar."
+      }
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Lihat, Ali! Istanaku punya tiga menara. Tinggi sekali, kan? Sebentar lagi aku pasang bendera dari daun!",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "stacking-blocks"
+        },
+        {
+          "character": "friend",
+          "action": "playing",
+          "heldItem": "ball"
+        },
+        {
+          "character": "mochi",
+          "action": "sitting-on-swing"
+        }
+      ],
+      "requestedAction": {
+        "name": "pointing-at-sand-castle",
+        "character": "mamas",
+        "description": "Mamas berjongkok bangga di samping istana pasir bermenara tiga, menunjuk menaranya sambil memegang sehelai daun hijau kecil sebagai bendera."
+      }
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Ali berlari mengejar bolanya. Duk! Bola itu menabrak istana Mamas. Tiga menaranya roboh semua.",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "surprised",
+      "actions": [
+        {
+          "character": "friend",
+          "action": "approaching",
+          "at": "Ali berlari"
+        },
+        {
+          "character": "friend",
+          "action": "startled",
+          "at": "Tiga menaranya"
+        },
+        {
+          "character": "mamas",
+          "action": "blocks-collapsing",
+          "at": "Duk"
+        },
+        {
+          "character": "mochi",
+          "action": "startled",
+          "at": "Duk"
+        }
+      ],
+      "requestedAction": {
+        "name": "sand-castle-collapsing",
+        "character": "mamas",
+        "description": "Bola menggelinding menabrak istana pasir bermenara tiga di samping Mamas; menara-menaranya runtuh pelan menjadi gundukan pasir, Mamas menoleh melihatnya dengan kaget."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad",
+          "at": "roboh semua"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Aliii! Istanaku hancur! Sini bolamu! Biar aku tendang jauh-jauh ke semak-semak!",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "sad",
+      "screenText": "Mamas marah!",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "shouting"
+        },
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "ball",
+          "at": "Sini bolamu"
+        },
+        {
+          "character": "friend",
+          "action": "startled",
+          "at": "Sini bolamu"
+        },
+        {
+          "character": "mochi",
+          "action": "hiding-behind-sofa",
+          "at": "Biar aku tendang"
+        }
+      ],
+      "requestedAction": {
+        "name": "snatching-ball",
+        "character": "mamas",
+        "description": "Mamas melangkah cepat ke arah Ali, merebut bola dari tangan Ali dengan kedua tangan lalu memeluknya erat sambil satu tangan mengepal; Ali mundur selangkah dengan bingung."
+      },
+      "moods": [
+        {
+          "character": "friend",
+          "expression": "surprised"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Mas, tunggu sebentar. Ibu lihat Mamas merebut bola Ali, dan tangan Mamas mengepal. Mamas sedang marah sekali, ya?",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "mother",
+        "friend"
+      ],
+      "expression": "calm",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "approaching"
+        },
+        {
+          "character": "mother",
+          "action": "holding-shoulders",
+          "at": "Ibu lihat"
+        },
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "ball"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "friend",
+          "expression": "sad"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Iya, Bu! Dadaku panas. Tapi Ali yang salah! Dia merusak istanaku. Aku mau membalas Ali, akan kubuang bolanya!",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "mother",
+        "friend"
+      ],
+      "expression": "sad",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "ball"
+        },
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Ibu ceritakan dulu, ya. Dulu ada seorang laki-laki datang kepada Rasulullah shallallahu 'alaihi wa sallam. Ia berkata, 'Berilah aku nasihat.' Rasulullah menjawab singkat sekali.",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "ball"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "desert",
+          "at": "Dulu ada seorang",
+          "until": "singkat sekali"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Lā taghḍab.",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "Lā taghḍab",
+      "cutaways": [
+        {
+          "background": "desert",
+          "at": "Lā taghḍab"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya, jangan marah. Laki-laki itu meminta nasihat lagi, berulang kali. Tapi jawabannya tetap sama: jangan marah. Itu tanda nasihatnya sangat penting. Saat marah, kita mudah berbuat hal yang nanti kita sesali. Seperti Mamas tadi, hampir menendang bola Ali ke semak-semak.",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "Jangan marah",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "ball"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "desert",
+          "at": "Laki-laki itu",
+          "until": "tetap sama: jangan marah"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Seperti Mamas tadi"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Hmm, iya juga. Tapi aku mau Ali tahu kalau aku marah Bu !. Tadi aku sudah coba menghentakkan kaki, tapi dadaku masih panas, Bu. Aku harus bagaimana?",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "sad",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "stomping-arms-crossed",
+          "at": "Tadi aku sudah"
+        },
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Aku harus bagaimana"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Aku harus bagaimana"
+        },
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Rasulullah juga mengajarkan caranya. Pernah ada dua orang yang saling marah. Rasulullah bersabda, ada satu kalimat yang bisa menghilangkan marahnya.",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "desert",
+          "at": "Pernah ada dua orang",
+          "until": "saling marah"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "A'ūdzu billāhi minasy syaiṭhānir rajīm.",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+        "latin": "A'ūdzu billāhi minasy syaiṭhānir rajīm.",
+        "meaning": "Aku berlindung kepada Allah dari setan yang terkutuk. (HR. al-Bukhari no. 6115; Muslim no. 2610)"
+      },
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya, aku berlindung kepada Allah dari setan yang terkutuk. Ada cara kedua: kalau marah sambil berdiri, maka duduklah.",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Marah? Duduklah",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees",
+          "at": "maka duduklah"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Ada cara kedua"
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "speaker": "narrator",
+      "narration": "Nah, Mamas perlahan duduk. Lalu menarik napas pelan-pelan. Sekarang Mamas sudah tenang.",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "screenText": "Bagaimana agar tenang?",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "calm",
+          "at": "Sekarang Mamas"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "friend",
+      "narration": "Mamas, maafkan aku, ya. Aku tadi tidak hati-hati menendang bola. Boleh aku bantu membangun istananya lagi?",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Saling memaafkan",
+      "actions": [
+        {
+          "character": "friend",
+          "action": "approaching"
+        },
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mochi",
+          "action": "grooming-tail"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Boleh aku bantu"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas mengembalikan bola Ali. 'Aku maafkan. Maaf juga, tadi aku merebut bolamu,' kata Mamas. Mereka membangun istana baru bersama, lebih besar dari sebelumnya. Mochi ikut menggali kolam kecil, lalu bersin kena pasir. Hachim! Jadi, adik-adik, kalau marah, ingat nasihat Rasulullah: jangan marah. Baca ta'awwudz, duduk, lalu bicara baik-baik. Wassalamu'alaikum!",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Jangan marah",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "shaking-hands",
+          "at": "Aku maafkan"
+        },
+        {
+          "character": "mamas",
+          "action": "stacking-blocks",
+          "at": "Mereka membangun"
+        },
+        {
+          "character": "mochi",
+          "action": "sneezing-and-rolling",
+          "at": "Hachim"
+        }
+      ],
+      "requestedAction": {
+        "name": "building-sand-castle-together",
+        "character": "mamas",
+        "description": "Mamas dan Ali berjongkok berhadapan di bak pasir, bergantian menumpuk dan menepuk pasir basah menjadi istana pasir besar bermenara; Ali ikut tergambar membantu."
+      }
+    }
+  ],
+  "metadata": {
+    "title": "Kenapa Rasulullah ﷺ Bilang Jangan Marah? | Kenapa Ya? Mamas & Ali",
+    "description": "Kenapa Rasulullah ﷺ berulang kali menasihati \"jangan marah\"? Cerita islami anak tentang cara meredakan marah: membaca ta'awwudz dan duduk.\n\nSore itu Mamas membangun istana pasir bermenara tiga di taman bermain. Tiba-tiba bola Ali tidak sengaja menabraknya sampai roboh. Mamas marah, lalu merebut bola Ali dan ingin menendangnya ke semak-semak. Ibu menenangkan Mamas dengan kisah seorang laki-laki yang meminta nasihat kepada Rasulullah ﷺ. Lalu Ali meminta maaf, Mamas memaafkan dan ikut minta maaf, dan mereka membangun istana baru bersama.\n\nPelajaran hari ini:\n• Saat marah, kita mudah berbuat hal yang nanti kita sesali.\n• Cara meredakan marah: baca ta'awwudz, lalu duduk kalau sedang berdiri.\n• Saling memaafkan, lalu bicara baik-baik.\n\nDalil:\n• \"Lā taghḍab\" (Jangan marah), diulang berkali-kali. HR. al-Bukhari no. 6116.\n• Bacaan saat marah: A'ūdzu billāhi minasy syaiṭhānir rajīm. HR. al-Bukhari no. 3282 & 6115; Muslim no. 2610.\n• Jika marah saat berdiri, hendaklah duduk. HR. Abu Dawud no. 4782.\n\nAyah dan Bunda, yuk dampingi si kecil menonton. Ajak ia bercerita kapan terakhir kali merasa marah, lalu latih bersama membaca ta'awwudz dan duduk dengan tenang. Tonton juga episode lain di seri Kenapa Ya?\n\n#CeritaIslamiAnak #AdabIslami #JanganMarah",
+    "tags": [
+      "cerita islami anak",
+      "jangan marah",
+      "hadits jangan marah untuk anak",
+      "cara meredakan marah anak",
+      "doa ketika marah",
+      "ta'awwudz saat marah",
+      "adab islami anak",
+      "akhlak anak muslim",
+      "belajar memaafkan",
+      "kenapa ya",
+      "kartun islami anak",
+      "kisah teladan Rasulullah untuk anak",
+      "mengelola emosi anak islami",
+      "Mamas dan Ali"
+    ],
+    "thumbnailText": "Kenapa Jangan Marah?"
+  },
+  "audioPerScene": [
+    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-1-ai-mxnc4n4x.wav",
+    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-2-ai-mxnc4u06.wav",
+    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-3-ai-mxnc5npq.wav",
+    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-4-ai-mxnc5tp7.wav",
+    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-5-ai-mxnc60b8.wav",
+    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-6-ai-mxnc67sr.wav",
+    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-7-ai-mxnc6g5s.wav",
+    null,
+    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-9-ai-mxnc71by.wav",
+    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-10-ai-mxnc7asd.wav",
+    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-11-ai-mxnc7i12.wav",
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "aiVoiceModels": {
+    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-1-ai-mxnc4n4x.wav": "gemini-3.1-flash-tts-preview",
+    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-2-ai-mxnc4u06.wav": "gemini-3.1-flash-tts-preview",
+    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-3-ai-mxnc5npq.wav": "gemini-3.1-flash-tts-preview",
+    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-4-ai-mxnc5tp7.wav": "gemini-3.1-flash-tts-preview",
+    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-5-ai-mxnc60b8.wav": "gemini-3.1-flash-tts-preview",
+    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-6-ai-mxnc67sr.wav": "gemini-3.1-flash-tts-preview",
+    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-7-ai-mxnc6g5s.wav": "gemini-3.1-flash-tts-preview",
+    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-9-ai-mxnc71by.wav": "gemini-3.1-flash-tts-preview",
+    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-10-ai-mxnc7asd.wav": "gemini-3.1-flash-tts-preview",
+    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-11-ai-mxnc7i12.wav": "gemini-3.1-flash-tts-preview"
+  },
+  "recordingMode": "per-scene"
 }

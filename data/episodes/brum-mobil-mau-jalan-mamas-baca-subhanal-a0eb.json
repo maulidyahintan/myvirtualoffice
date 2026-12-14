@@ -1,0 +1,29 @@
+{
+  "id": "brum-mobil-mau-jalan-mamas-baca-subhanal-a0eb",
+  "created": "2026-12-09T03:19:10.753Z",
+  "modified": "2026-12-09T03:19:10.754Z",
+  "status": "idea",
+  "idea": {
+    "title": "Brum! Mobil Mau Jalan, Mamas Baca \"Subhanalladzi Sakhkhara Lana\"",
+    "series": "doa-harian",
+    "age": "1-3",
+    "moralMessage": "Kendaraan adalah nikmat dari Allah. Sebelum berangkat, kita bersyukur dan berdoa supaya selamat sampai tujuan.",
+    "format": "short",
+    "reason": "Libur semester dan mudik akhir tahun dimulai minggu ini. Video \"Doa naik kendaraan\" mendapat 2.411–43.967 views/hari, tetapi kebanyakan hanya bacaan tanpa cerita. Video doa yang terikat momen terbukti berhasil di channel kita (\"Doa Melihat Hilal\" ditonton 69,5%). Shorts ini juga jadi pintu masuk ke episode panjang \"Besok Perjalanan Jauh ke Rumah Nenek!\" yang sedang menunggu persetujuan naskah.",
+    "references": [
+      "QS Az-Zukhruf: 13–14",
+      "HR. Muslim no. 1342 (doa safar lengkap, untuk episode panjang)",
+      "https://www.youtube.com/watch?v=oKsYPVKXics (Doa Naik Kenderaan, 43.967 views/hari)",
+      "https://www.youtube.com/watch?v=VzaOZIqSIV4 (Dunia Kecil Nara, 4.244 views/hari)"
+    ],
+    "hook": "Brum brum! Sebelum mobil jalan, Mamas bilang apa?"
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-12-09T03:19:10.753Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    }
+  ]
+}

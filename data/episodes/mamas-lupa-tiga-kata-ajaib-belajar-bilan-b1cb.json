@@ -1,8 +1,8 @@
 {
   "id": "mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb",
   "created": "2026-12-07T05:58:23.528Z",
-  "modified": "2026-12-08T14:13:44.407Z",
-  "status": "needs_audio",
+  "modified": "2026-12-14T13:56:53.539Z",
+  "status": "rendering",
   "idea": {
     "title": "Mamas Lupa Tiga Kata Ajaib! Belajar Bilang Tolong, Maaf, dan Terima Kasih kepada Ali",
     "series": "kisah-sebelum-tidur",
@@ -150,9 +150,134 @@
       "time": "2026-12-08T14:13:44.407Z",
       "by": "pengisi-suara",
       "message": "Adegan 4 diisi suara AI (4/14)"
+    },
+    {
+      "time": "2026-12-08T14:14:54.273Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 5 diisi suara AI (5/14)"
+    },
+    {
+      "time": "2026-12-08T14:16:06.932Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 6 diisi suara AI (6/14)"
+    },
+    {
+      "time": "2026-12-08T14:17:16.608Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 7 diisi suara AI (7/14)"
+    },
+    {
+      "time": "2026-12-08T14:17:57.822Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 8 diisi suara AI (8/14)"
+    },
+    {
+      "time": "2026-12-08T14:17:58.048Z",
+      "by": "pengisi-suara",
+      "message": "8 adegan diisi suara AI · berhenti: Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±17 jam 42 menit lagi) · rekam sendiri adegan 9, 10, 11, 12, 13, 14, 15, 16"
+    },
+    {
+      "time": "2026-12-10T04:27:57.018Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-10T04:27:57.719Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 6 adegan dengan suara AI gratis (adegan 10, 15 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-10T04:28:18.985Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 9 diisi suara AI (1/6)"
+    },
+    {
+      "time": "2026-12-10T04:29:14.476Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 11 diisi suara AI (2/6)"
+    },
+    {
+      "time": "2026-12-10T04:29:33.654Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 12 diisi suara AI (3/6)"
+    },
+    {
+      "time": "2026-12-10T04:29:50.310Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 13 diisi suara AI (4/6)"
+    },
+    {
+      "time": "2026-12-10T04:30:09.026Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 14 diisi suara AI (5/6)"
+    },
+    {
+      "time": "2026-12-10T04:30:25.632Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 16 diisi suara AI (6/6)"
+    },
+    {
+      "time": "2026-12-10T04:30:25.634Z",
+      "by": "pengisi-suara",
+      "message": "6 adegan diisi suara AI · rekam sendiri adegan 10, 15"
+    },
+    {
+      "time": "2026-12-11T03:46:00.692Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 9 diubah; rekamannya perlu direkam ulang"
+    },
+    {
+      "time": "2026-12-11T03:46:43.344Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 11 diubah; rekamannya perlu direkam ulang"
+    },
+    {
+      "time": "2026-12-11T03:46:51.196Z",
+      "by": "pemilik",
+      "message": "Adegan 10 dihapus: \"Lā yasykurullāha man lā yasykurun-nās.\""
+    },
+    {
+      "time": "2026-12-11T03:47:57.235Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 14 diupload"
+    },
+    {
+      "time": "2026-12-14T13:54:49.684Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-14T13:54:50.656Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 2 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-14T13:55:18.208Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 9 diisi suara AI (1/2)"
+    },
+    {
+      "time": "2026-12-14T13:56:00.355Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 10 diisi suara AI (2/2)"
+    },
+    {
+      "time": "2026-12-14T13:56:00.355Z",
+      "by": "pengisi-suara",
+      "message": "2 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-12-14T13:56:22.853Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-14T13:56:23.566Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
     }
   ],
-  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
+  "statusNote": "Render dengan rekaman suara",
   "script": {
     "title": "Mamas Lupa Tiga Kata Ajaib! Belajar Bilang Tolong, Maaf, dan Terima Kasih kepada Ali",
     "summary": "Di kantin sekolah, Mamas merebut krayon Ali tanpa bilang \"tolong\". Lalu ia menumpahkan susu Ali dan diam saja tanpa bilang \"maaf\". Sepulang sekolah, Ali tidak mau membalas lambaian Mamas. Malamnya Mamas gelisah. Ibu mengajarkan tiga kata ajaib: tolong, maaf, dan terima kasih. Ibu memberi contoh dari Mochi dan dari kebiasaan di rumah, lalu menyampaikan hadits bahwa orang yang tidak berterima kasih kepada manusia belum bersyukur kepada Allah. Esok harinya Mamas meminta maaf dan membawa susu pengganti. Ali memaafkan, lalu Mamas berterima kasih dan mendoakan Ali dengan \"Jazākallāhu khairan\".",
@@ -208,19 +333,13 @@
       {
         "type": "story",
         "speaker": "mother",
-        "narration": "Kata terima kasih juga sangat penting, Mas. Rasulullah ﷺ bersabda:",
+        "narration": "Kata terima kasih juga sangat penting, Mas. Rasulullah ﷺ bersabda di Hadist Riwayat Abu Dawud nomor 4811",
         "visualDirection": "Kamar malam, Ibu membelai kepala Mamas dengan lembut."
       },
       {
         "type": "story",
         "speaker": "mother",
-        "narration": "Lā yasykurullāha man lā yasykurun-nās.",
-        "visualDirection": "Kamar malam dengan cahaya lampu tidur yang lembut, Ibu dan Mamas duduk tenang."
-      },
-      {
-        "type": "story",
-        "speaker": "mother",
-        "narration": "Artinya, tidak bersyukur kepada Allah orang yang tidak berterima kasih kepada manusia. Jadi, saat Mamas bilang terima kasih kepada teman, Mamas juga sedang bersyukur kepada Allah. Di rumah juga begitu. Kalau Ibu mengambilkan minum atau Ayah membetulkan mainan, jangan lupa bilang terima kasih, ya.",
+        "narration": "Yang berisi, tidak bersyukur kepada Allah orang yang tidak berterima kasih kepada manusia. Jadi, saat Mamas bilang terima kasih kepada teman, Mamas juga sedang bersyukur kepada Allah. Di rumah juga begitu. Kalau Ibu mengambilkan minum atau Ayah membetulkan mainan, jangan lupa bilang terima kasih, ya.",
         "visualDirection": "Kamar malam, Mamas mengangguk pelan, lalu berbaring dan menarik selimut."
       },
       {
@@ -582,7 +701,7 @@
     {
       "type": "story",
       "speaker": "mother",
-      "narration": "Kata terima kasih juga sangat penting, Mas. Rasulullah ﷺ bersabda:",
+      "narration": "Kata terima kasih juga sangat penting, Mas. Rasulullah ﷺ bersabda di Hadist Riwayat Abu Dawud nomor 4811",
       "background": "bedroom-night",
       "characters": [
         "mamas",
@@ -610,30 +729,7 @@
     {
       "type": "story",
       "speaker": "mother",
-      "narration": "Lā yasykurullāha man lā yasykurun-nās.",
-      "background": "bedroom-night",
-      "characters": [
-        "mamas",
-        "mother",
-        "mochi"
-      ],
-      "expression": "calm",
-      "prayer": {
-        "arabic": "لَا يَشْكُرُ اللهَ مَنْ لَا يَشْكُرُ النَّاسَ",
-        "latin": "Lā yasykurullāha man lā yasykurun-nās.",
-        "meaning": "Tidak bersyukur kepada Allah orang yang tidak berterima kasih kepada manusia. (HR. Abu Dawud no. 4811, at-Tirmidzi no. 1954)"
-      },
-      "actions": [
-        {
-          "character": "mochi",
-          "action": "sleeping"
-        }
-      ]
-    },
-    {
-      "type": "story",
-      "speaker": "mother",
-      "narration": "Artinya, tidak bersyukur kepada Allah orang yang tidak berterima kasih kepada manusia. Jadi, saat Mamas bilang terima kasih kepada teman, Mamas juga sedang bersyukur kepada Allah. Di rumah juga begitu. Kalau Ibu mengambilkan minum atau Ayah membetulkan mainan, jangan lupa bilang terima kasih, ya.",
+      "narration": "Yang berisi, tidak bersyukur kepada Allah orang yang tidak berterima kasih kepada manusia. Jadi, saat Mamas bilang terima kasih kepada teman, Mamas juga sedang bersyukur kepada Allah. Di rumah juga begitu. Kalau Ibu mengambilkan minum atau Ayah membetulkan mainan, jangan lupa bilang terima kasih, ya.",
       "background": "bedroom-night",
       "characters": [
         "mamas",
@@ -835,21 +931,19 @@
     "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-2-ai-mxes3e75.wav",
     "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-3-ai-mxes3y0s.wav",
     "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-4-ai-mxes56c6.wav",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-5-ai-mxes6o8x.wav",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-6-ai-mxes88b7.wav",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-7-ai-mxes9q2n.wav",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-8-ai-mxesalvf.wav",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-9-ai-mxnc4kse.wav",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-10-ai-mxnc5hb6.wav",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-12-ai-mxh25mc6.wav",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-13-ai-mxh25z6t.wav",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-14-ai-mxh26dmp.wav",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-14-mxig3yr5.mp3",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-16-ai-mxh26qfz.wav"
   ],
   "sceneOffsets": [
-    null,
     null,
     null,
     null,
@@ -871,24 +965,36 @@
     true,
     true,
     true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
     false,
-    false,
-    false,
-    false,
-    false,
-    false,
-    false,
-    false,
-    false,
-    false,
-    false,
-    false
+    true
   ],
   "aiVoiceModels": {
     "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-1-ai-mxes2ijf.wav": "gemini-2.5-flash-preview-tts",
     "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-2-ai-mxes3e75.wav": "gemini-2.5-flash-preview-tts",
     "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-3-ai-mxes3y0s.wav": "gemini-2.5-flash-preview-tts",
-    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-4-ai-mxes56c6.wav": "gemini-2.5-flash-preview-tts"
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-4-ai-mxes56c6.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-5-ai-mxes6o8x.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-6-ai-mxes88b7.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-7-ai-mxes9q2n.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-8-ai-mxesalvf.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-9-ai-mxh240q0.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-11-ai-mxh257jf.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-12-ai-mxh25mc6.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-13-ai-mxh25z6t.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-14-ai-mxh26dmp.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-16-ai-mxh26qfz.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-9-ai-mxnc4kse.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-10-ai-mxnc5hb6.wav": "gemini-2.5-flash-preview-tts"
   },
-  "recordingMode": "per-scene"
+  "recordingMode": "per-scene",
+  "audioFile": "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-gabung.wav"
 }

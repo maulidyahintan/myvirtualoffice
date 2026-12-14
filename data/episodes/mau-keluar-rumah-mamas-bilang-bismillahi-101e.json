@@ -1,8 +1,8 @@
 {
   "id": "mau-keluar-rumah-mamas-bilang-bismillahi-101e",
   "created": "2026-12-07T05:55:53.303Z",
-  "modified": "2026-12-08T08:22:17.299Z",
-  "status": "needs_script_approval",
+  "modified": "2026-12-11T02:41:50.648Z",
+  "status": "scheduled",
   "idea": {
     "title": "Mau Keluar Rumah? Mamas Bilang \"Bismillahi Tawakkaltu 'alallah\"",
     "series": "doa-harian",
@@ -53,9 +53,134 @@
       "time": "2026-12-08T08:22:17.299Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-10T10:19:37.116Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 1 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-10T10:20:58.232Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 2 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-10T10:22:32.107Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 4 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-10T10:22:44.537Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-10T10:22:45.533Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-10T10:22:54.345Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-10T10:23:00.509Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-10T10:23:01.068Z",
+      "by": "sutradara",
+      "message": "Adegan 1 butuh aksi baru \"reaching-door-handle\" (Mamas bersepatu berdiri di depan pintu rumah yang tertutup, mengulurkan tangan hampir menyentuh gagang pintu, lalu berhenti sebentar seperti teringat sesuatu.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-10T10:23:01.069Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-10T10:23:22.084Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-10T10:23:22.930Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 3 adegan dengan suara AI gratis (adegan 3 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-10T10:24:49.739Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/3)"
+    },
+    {
+      "time": "2026-12-10T10:26:13.489Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/3)"
+    },
+    {
+      "time": "2026-12-10T10:26:55.222Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (3/3)"
+    },
+    {
+      "time": "2026-12-10T10:26:55.222Z",
+      "by": "pengisi-suara",
+      "message": "3 adegan diisi suara AI · rekam sendiri adegan 3"
+    },
+    {
+      "time": "2026-12-11T02:38:28.002Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 3 diupload"
+    },
+    {
+      "time": "2026-12-11T02:38:35.796Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-11T02:38:36.704Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-11T02:39:08.197Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-11T02:41:28.038Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-11 12:00"
+    },
+    {
+      "time": "2026-12-11T02:41:28.737Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-11T02:41:33.553Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-12-11T02:41:33.554Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-11T05:00:00.000Z"
+    },
+    {
+      "time": "2026-12-11T02:41:33.556Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-12-11T02:41:50.648Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-12-11T05:00:00.000Z: https://www.facebook.com/reel/1507093728058321"
     }
   ],
-  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "statusNote": "Terjadwal tayang 2026-12-11T05:00:00.000Z",
   "script": {
     "title": "Mau Keluar Rumah? Mamas Bilang \"Bismillahi Tawakkaltu 'alallah\"",
     "summary": "Shorts doa harian untuk usia 1–3 tahun. Mamas sudah memakai sepatu di depan pintu. Mochi ikut menunggu. Ibu mengajak Mamas membaca doa keluar rumah sebelum pintu dibuka. Arti doanya dijelaskan singkat: Allah menjaga kita. Video ditutup dengan pesan yang mudah diingat, \"Bismillah dulu, ya!\". Satu konsep, latar house-front, ±55 kata, kurang dari 60 detik.",
@@ -63,13 +188,13 @@
       {
         "type": "story",
         "speaker": "narrator",
-        "narration": "Sebelum pintu dibuka, Mamas bilang apa, ya?",
+        "narration": "Siapa yang kalau keluar rumah langsung pergi saja tanpa berdoa apapun hayo ?",
         "visualDirection": "house-front: Mamas bersepatu berdiri di depan pintu rumah yang tertutup, tangannya hampir menyentuh gagang pintu, Mochi duduk di sampingnya menatap pintu, suasana pagi cerah dan tenang."
       },
       {
         "type": "story",
         "speaker": "mother",
-        "narration": "Mau keluar rumah, Mas? Baca doa dulu, yuk. Ikuti Ibu pelan-pelan.",
+        "narration": "Itu tidak boleh ya. Kalau mau keluar rumah, kemanapun itu, baca doa dulu ya.",
         "visualDirection": "house-front: Ibu berjongkok di samping Mamas dan menunjuk lembut ke pintu, Mamas menarik tangannya dari gagang pintu dan mengangguk, Mochi ikut duduk tegak seolah siap mendengar."
       },
       {
@@ -81,7 +206,7 @@
       {
         "type": "story",
         "speaker": "mother",
-        "narration": "Artinya, dengan nama Allah. Aku berserah diri kepada Allah. Tiada daya dan kekuatan kecuali dengan Allah. Allah menjaga kita di jalan. Mau keluar rumah? Bismillah dulu, ya!",
+        "narration": "Artinya, dengan nama Allah. Aku berserah diri kepada Allah. Tiada daya dan kekuatan kecuali dengan Allah. Allah akan menjaga kita dimanapun. Jangan lupa baca doa ya!",
         "visualDirection": "house-front: pintu terbuka dan cahaya pagi masuk, Mamas menggandeng tangan Ibu melangkah keluar dengan ceria, Mochi melompat kecil mengikuti lalu berhenti di ambang pintu dan melambaikan ekor."
       }
     ],
@@ -119,5 +244,287 @@
       "Pastikan tulisan latin di layar (scene 3) sama persis dengan audio, termasuk tanda panjang/diakritik, dan mudah dibaca.",
       "Pastikan suara AI melafalkan doa dengan makhraj yang benar, terutama 'ḥaula', 'quwwata', dan 'tawakkaltu', dengan tempo lambat."
     ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Siapa yang kalau keluar rumah langsung pergi saja tanpa berdoa apapun hayo ?",
+      "background": "house-front",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Langsung keluar rumah?",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "wearing-backpack"
+        },
+        {
+          "character": "mochi",
+          "action": "circling"
+        },
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "tanpa berdoa"
+        }
+      ],
+      "requestedAction": {
+        "name": "reaching-door-handle",
+        "character": "mamas",
+        "description": "Mamas bersepatu berdiri di depan pintu rumah yang tertutup, mengulurkan tangan hampir menyentuh gagang pintu, lalu berhenti sebentar seperti teringat sesuatu."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "tanpa berdoa"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Itu tidak boleh ya. Kalau mau keluar rumah, kemanapun itu, baca doa dulu ya.",
+      "background": "house-front",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Baca doa dulu",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "approaching"
+        },
+        {
+          "character": "mother",
+          "action": "holding-shoulders",
+          "at": "Kalau mau keluar"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "baca doa"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "baca doa"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Bismillāhi tawakkaltu 'alallāh, wa lā ḥaula wa lā quwwata illā billāh.",
+      "background": "house-front",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+        "latin": "Bismillāhi tawakkaltu 'alallāh, wa lā ḥaula wa lā quwwata illā billāh.",
+        "meaning": "Dengan nama Allah, aku bertawakal (berserah diri) kepada Allah. Tiada daya dan tiada kekuatan kecuali dengan (pertolongan) Allah. (HR. Abu Dawud no. 5095, at-Tirmidzi no. 3426)"
+      },
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        },
+        {
+          "character": "mother",
+          "action": "praying"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya, dengan nama Allah. Aku berserah diri kepada Allah. Tiada daya dan kekuatan kecuali dengan Allah. Allah akan menjaga kita dimanapun. Jangan lupa baca doa ya!",
+      "background": "house-front",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Bismillah dulu!",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Allah akan menjaga"
+        },
+        {
+          "character": "mamas",
+          "action": "opening-door",
+          "at": "Jangan lupa"
+        },
+        {
+          "character": "mochi",
+          "action": "circling",
+          "at": "Jangan lupa"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Doa Keluar Rumah: Sebelum Pintu Dibuka, Mamas Bilang Apa?",
+    "description": "Doa keluar rumah untuk anak: sebelum pintu dibuka, Mamas dan Ibu membaca \"Bismillāhi tawakkaltu 'alallāh, wa lā ḥaula wa lā quwwata illā billāh\". Artinya, kita berserah diri dan memohon penjagaan kepada Allah (HR. Abu Dawud no. 5095, at-Tirmidzi no. 3426).\n#Shorts #DoaHarian #CeritaIslamiAnak",
+    "tags": [
+      "doa keluar rumah",
+      "doa keluar rumah untuk anak",
+      "bismillahi tawakkaltu alallah",
+      "doa harian anak",
+      "cerita islami anak",
+      "belajar doa untuk balita",
+      "doa anak muslim",
+      "shorts islami anak",
+      "adab keluar rumah anak"
+    ],
+    "thumbnailText": "Doa Keluar Rumah"
+  },
+  "audioPerScene": [
+    "audio/mau-keluar-rumah-mamas-bilang-bismillahi-101e-adegan-1-ai-mxheuhxn.wav",
+    "audio/mau-keluar-rumah-mamas-bilang-bismillahi-101e-adegan-2-ai-mxhewak0.wav",
+    "audio/mau-keluar-rumah-mamas-bilang-bismillahi-101e-adegan-3-mxidmlr4.mp3",
+    "audio/mau-keluar-rumah-mamas-bilang-bismillahi-101e-adegan-4-ai-mxhex6r9.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    false,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/mau-keluar-rumah-mamas-bilang-bismillahi-101e-adegan-1-ai-mxheuhxn.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mau-keluar-rumah-mamas-bilang-bismillahi-101e-adegan-2-ai-mxhewak0.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mau-keluar-rumah-mamas-bilang-bismillahi-101e-adegan-4-ai-mxhex6r9.wav": "gemini-2.5-flash-preview-tts"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/mau-keluar-rumah-mamas-bilang-bismillahi-101e-gabung.wav",
+  "render": {
+    "video": "mau-keluar-rumah-mamas-bilang-bismillahi-101e.mp4",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 9.866666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.417917,
+              "end": 4.125938
+            },
+            {
+              "start": 6.117188,
+              "end": 6.7285
+            }
+          ],
+          "seconds": 9.27
+        }
+      },
+      {
+        "start": 9.866666666666667,
+        "duration": 10.6,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.684417,
+              "end": 3.461458
+            },
+            {
+              "start": 5.340312,
+              "end": 5.979125
+            },
+            {
+              "start": 7.496833,
+              "end": 8.187188
+            }
+          ],
+          "seconds": 9.98
+        }
+      },
+      {
+        "start": 20.466666666666665,
+        "duration": 5.2,
+        "speechAlignment": {
+          "pauses": [],
+          "seconds": 4.6
+        }
+      },
+      {
+        "start": 25.666666666666668,
+        "duration": 20.133333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.344708,
+              "end": 1.727625
+            },
+            {
+              "start": 3.554562,
+              "end": 4.126688
+            },
+            {
+              "start": 11.641292,
+              "end": 12.164458
+            },
+            {
+              "start": 12.181021,
+              "end": 12.541417
+            },
+            {
+              "start": 15.440687,
+              "end": 15.810375
+            }
+          ],
+          "seconds": 18.56
+        }
+      }
+    ],
+    "time": "2026-12-11T02:39:08.197Z"
+  },
+  "selectedSchedule": "2026-12-11T05:00:00.000Z",
+  "youtube": {
+    "videoId": "kBLzAjOYN4E",
+    "url": "https://www.youtube.com/watch?v=kBLzAjOYN4E",
+    "publishTime": "2026-12-11T05:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
+  },
+  "facebook": {
+    "videoId": "1507093728058321",
+    "url": "https://www.facebook.com/reel/1507093728058321",
+    "kind": "reel",
+    "publishTime": "2026-12-11T05:00:00.000Z",
+    "pageId": "1383005048238430"
   }
 }

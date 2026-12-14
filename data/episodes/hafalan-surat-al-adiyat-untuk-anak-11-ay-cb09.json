@@ -1,8 +1,8 @@
 {
   "id": "hafalan-surat-al-adiyat-untuk-anak-11-ay-cb09",
   "created": "2026-12-05T02:06:08.908Z",
-  "modified": "2026-12-05T02:06:08.908Z",
-  "status": "idea",
+  "modified": "2026-12-09T02:16:43.278Z",
+  "status": "needs_script_approval",
   "idea": {
     "title": "Hafalan Surat Al-'Adiyat untuk Anak | 11 Ayat, Tiap Ayat Diulang 3x: Kuda yang Berlari Kencang",
     "series": "hafalan",
@@ -17,12 +17,181 @@
       "QS Al-'Adiyat: 1–11"
     ]
   },
-  "revisionCount": 0,
+  "revisionCount": 1,
   "log": [
     {
       "time": "2026-12-05T02:06:08.908Z",
       "by": "riset",
       "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-09T02:14:34.931Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-09T02:14:35.626Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-09T02:16:14.158Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-09T02:16:14.733Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-09T02:16:42.819Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-09T02:16:43.278Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
     }
-  ]
+  ],
+  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "script": {
+    "title": "Hafalan Surat Al-'Adiyat untuk Anak | 11 Ayat, Tiap Ayat Diulang 3x: Kuda yang Berlari Kencang",
+    "summary": "Selesai shalat Subuh, Mamas ingin langsung menghafal seluruh Surat Al-'Adiyat dengan cepat, tapi malah lupa. Mochi berlari keliling sajadah seperti kuda kecil, dan Ibu mengajak Mamas menghafal sedikit-sedikit. Setiap ayat dibaca tiga kali, lalu dijelaskan artinya dengan sederhana. Dari kuda yang patuh berlari untuk tuannya, Mamas belajar dari ayat keenam agar tidak menjadi orang yang lupa bersyukur kepada Allah. Episode ditutup dengan murajaah satu surat penuh. Panjang naskah sekitar 470 kata dalam 16 scene.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Assalamu'alaikum, adik-adik! Selesai shalat Subuh, Mamas ingin menghafal surat baru, Surat Al-'Adiyat.",
+        "visualDirection": "Living-room saat subuh, cahaya fajar lembut dari jendela; Ibu dan Mamas duduk di atas sajadah, Mochi tidur meringkuk di dekatnya."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ibu, Mamas mau langsung hafal semuanya sekarang! Mamas baca cepat-cepat, ya... Eh, ayat keduanya apa? Aduh, Mamas lupa lagi!",
+        "visualDirection": "Living-room; Mamas berdiri bersemangat lalu menggaruk peci birunya dengan bingung, Mochi terbangun kaget mendengar suara Mamas."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Hihi, lihat, Mas! Mochi berlari keliling sajadah, seperti kuda kecil. Mas, menghafal itu tidak perlu buru-buru. Sedikit-sedikit saja. Tiap ayat kita ulang tiga kali, lalu kita pahami artinya. Surat ini memang dimulai dengan kuda yang berlari kencang. Yuk, adik-adik, ikuti bacaan Mamas, ya!",
+        "visualDirection": "Living-room; Mochi berlari kecil mengitari sajadah dengan ekor tegak, Mamas tertawa, Ibu tersenyum sambil mengelus kepala Mamas."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Wal-'ādiyāti ḍabḥā. Wal-'ādiyāti ḍabḥā. Wal-'ādiyāti ḍabḥā. Fal-mūriyāti qadḥā. Fal-mūriyāti qadḥā. Fal-mūriyāti qadḥā. Fal-mughīrāti ṣubḥā. Fal-mughīrāti ṣubḥā. Fal-mughīrāti ṣubḥā.",
+        "visualDirection": "Latar desert saat fajar, pasir keemasan dan angin tipis, tanpa hewan; teks latin ayat 1–3 muncul pelan satu per satu."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya: Demi kuda yang berlari kencang sampai terengah-engah. Kuda yang kakinya memercikkan api saat menghentak batu. Dan kuda yang menyerbu di waktu pagi. Masyaa Allah, kencang sekali, ya! Lanjut, Mas!",
+        "visualDirection": "Latar dawn, langit jingga lembut di atas bukit pasir, percikan cahaya kecil di atas bebatuan, tanpa hewan."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Fa atsarna bihī naq'ā. Fa atsarna bihī naq'ā. Fa atsarna bihī naq'ā. Fa wasaṭna bihī jam'ā. Fa wasaṭna bihī jam'ā. Fa wasaṭna bihī jam'ā.",
+        "visualDirection": "Latar desert, debu pasir tipis beterbangan pelan di cakrawala, tanpa hewan; teks latin ayat 4–5 muncul perlahan."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya: Sampai debu-debu beterbangan. Lalu kuda itu menerobos ke tengah-tengah musuh. Kuda itu tidak takut, Mas. Ia patuh berlari ke mana pun tuannya mengarahkan. Sekarang ayat yang sangat penting. Dengarkan baik-baik, ya.",
+        "visualDirection": "Living-room; Ibu berbicara lembut, Mamas mendengarkan sambil memeluk lutut, Mochi duduk tenang di pangkuan Mamas."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Innal-insāna li rabbihī lakanūd. Innal-insāna li rabbihī lakanūd. Innal-insāna li rabbihī lakanūd. Wa innahū 'alā dzālika lasyahīd. Wa innahū 'alā dzālika lasyahīd. Wa innahū 'alā dzālika lasyahīd. Wa innahū li ḥubbil-khairi lasyadīd. Wa innahū li ḥubbil-khairi lasyadīd. Wa innahū li ḥubbil-khairi lasyadīd.",
+        "visualDirection": "Latar dawn, matahari mulai terbit perlahan di atas gurun, tanpa makhluk; teks latin ayat 6–8 muncul satu per satu."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya: Sungguh, manusia itu sangat tidak bersyukur kepada Tuhannya. Dan manusia sendiri sebenarnya tahu hal itu. Dan cintanya kepada harta sangat besar. Hampir selesai, Mas. Tinggal tiga ayat terakhir!",
+        "visualDirection": "Living-room; Ibu menunjuk ke jendela yang terang oleh fajar, Mamas mengangguk serius."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Afalā ya'lamu idzā bu'tsira mā fil-qubūr. Afalā ya'lamu idzā bu'tsira mā fil-qubūr. Afalā ya'lamu idzā bu'tsira mā fil-qubūr. Wa ḥuṣṣila mā fiṣ-ṣudūr. Wa ḥuṣṣila mā fiṣ-ṣudūr. Wa ḥuṣṣila mā fiṣ-ṣudūr. Inna rabbahum bihim yauma'idzil lakhabīr. Inna rabbahum bihim yauma'idzil lakhabīr. Inna rabbahum bihim yauma'idzil lakhabīr.",
+        "visualDirection": "Latar night-sky yang perlahan berganti menjadi langit fajar, tenang dan lembut; teks latin ayat 9–11 muncul pelan."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya: Tidakkah manusia tahu, nanti semua yang ada di dalam kubur akan dibangkitkan? Dan semua isi hati akan dibuka? Sungguh, pada hari itu Allah Maha Mengetahui keadaan mereka. Jadi, Allah tahu semua isi hati kita, Mas.",
+        "visualDirection": "Living-room; Ibu memegang dada sendiri dengan lembut, Mamas meniru gerakan Ibu."
+      },
+      {
+        "type": "question",
+        "speaker": "mother",
+        "narration": "Nah, adik-adik, coba pikirkan. Menurut adik, nikmat apa saja dari Allah yang adik dapat pagi ini? Ayo, sebutkan satu!",
+        "visualDirection": "Living-room; Ibu menoleh ke arah penonton, Mamas berpikir dengan jari di dagu, jeda tenang beberapa detik."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Mamas tahu! Mata untuk melihat. Napas. Sarapan nasi telur. Ada Ibu, dan ada Mochi juga! Ibu, Mamas tidak mau jadi orang yang lupa bersyukur.",
+        "visualDirection": "Living-room; Mamas menghitung dengan jari sambil tersenyum, lalu memeluk Mochi yang mengeong pelan dan menggeliat lucu."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Pintar, Mas. Ingat ayat keenam: manusia sering lupa bersyukur. Kuda saja patuh berlari untuk tuannya. Masa kita lupa berterima kasih kepada Allah, yang memberi semua nikmat? Caranya: ucapkan alhamdulillah, rajin shalat, dan pakai nikmat untuk kebaikan. Yuk, kita ulang sekali lagi dari awal, tanpa berhenti.",
+        "visualDirection": "Living-room yang kini terang oleh matahari pagi; Ibu dan Mamas duduk berhadapan di sajadah, siap murajaah."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Wal-'ādiyāti ḍabḥā. Fal-mūriyāti qadḥā. Fal-mughīrāti ṣubḥā. Fa atsarna bihī naq'ā. Fa wasaṭna bihī jam'ā. Innal-insāna li rabbihī lakanūd. Wa innahū 'alā dzālika lasyahīd. Wa innahū li ḥubbil-khairi lasyadīd. Afalā ya'lamu idzā bu'tsira mā fil-qubūr. Wa ḥuṣṣila mā fiṣ-ṣudūr. Inna rabbahum bihim yauma'idzil lakhabīr.",
+        "visualDirection": "Latar dawn yang tenang di atas gurun, langit jingga ke biru, tanpa makhluk; teks latin seluruh surat bergulir perlahan."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Masyaa Allah, Mamas sudah hafal Surat Al-'Adiyat! Jangan lupa ucapkan alhamdulillah setiap hari, ya, adik-adik. Wassalamu'alaikum!",
+        "visualDirection": "Living-room pagi yang cerah; Ibu memeluk Mamas, Mochi melompat ke pangkuan mereka dengan riang."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "وَالْعَادِيَاتِ ضَبْحًا ﴿١﴾ فَالْمُورِيَاتِ قَدْحًا ﴿٢﴾ فَالْمُغِيرَاتِ صُبْحًا ﴿٣﴾ فَأَثَرْنَ بِهِ نَقْعًا ﴿٤﴾ فَوَسَطْنَ بِهِ جَمْعًا ﴿٥﴾ إِنَّ الْإِنسَانَ لِرَبِّهِ لَكَنُودٌ ﴿٦﴾ وَإِنَّهُ عَلَىٰ ذَٰلِكَ لَشَهِيدٌ ﴿٧﴾ وَإِنَّهُ لِحُبِّ الْخَيْرِ لَشَدِيدٌ ﴿٨﴾ أَفَلَا يَعْلَمُ إِذَا بُعْثِرَ مَا فِي الْقُبُورِ ﴿٩﴾ وَحُصِّلَ مَا فِي الصُّدُورِ ﴿١٠﴾ إِنَّ رَبَّهُم بِهِمْ يَوْمَئِذٍ لَّخَبِيرٌ ﴿١١﴾",
+        "latin": "Wal-'ādiyāti ḍabḥā. Fal-mūriyāti qadḥā. Fal-mughīrāti ṣubḥā. Fa atsarna bihī naq'ā. Fa wasaṭna bihī jam'ā. Innal-insāna li rabbihī lakanūd. Wa innahū 'alā dzālika lasyahīd. Wa innahū li ḥubbil-khairi lasyadīd. Afalā ya'lamu idzā bu'tsira mā fil-qubūr. Wa ḥuṣṣila mā fiṣ-ṣudūr. Inna rabbahum bihim yauma'idzil lakhabīr.",
+        "translation": "Demi kuda perang yang berlari kencang terengah-engah, dan kuda yang memercikkan api (dengan pukulan kuku kakinya), dan kuda yang menyerang (dengan tiba-tiba) pada waktu pagi, sehingga menerbangkan debu, lalu menyerbu ke tengah-tengah kumpulan musuh. Sungguh, manusia itu sangat ingkar (tidak bersyukur) kepada Tuhannya, dan sesungguhnya dia (manusia) menyaksikan (mengakui) keingkarannya, dan sesungguhnya cintanya kepada harta benar-benar berlebihan. Maka tidakkah dia mengetahui apabila apa yang di dalam kubur dikeluarkan, dan apa yang tersimpan di dalam dada dilahirkan? Sungguh, Tuhan mereka pada hari itu Mahateliti terhadap keadaan mereka.",
+        "source": "QS. Al-'Adiyat [100]: 1–11 (terjemah Kemenag RI)"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "إِنَّ الْإِنسَانَ لِرَبِّهِ لَكَنُودٌ",
+        "latin": "Innal-insāna li rabbihī lakanūd.",
+        "translation": "Sungguh, manusia itu sangat ingkar (tidak bersyukur) kepada Tuhannya.",
+        "source": "QS. Al-'Adiyat [100]: 6"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Secara umum lolos. Tidak ada visualisasi Nabi, sahabat, atau malaikat. Semua scene bacaan Al-Qur'an (4, 6, 8, 10, 15) memakai `speaker: mamas` dan hanya berisi latin, tanpa pengantar atau arti. Ada momen interaktif (scene 12). Perilaku terburu-buru di scene 2 diselesaikan dengan jelas. Panjang 477 kata sudah sesuai.",
+      "Usulan (opsional), scene 16: Pesan cerita 'menghafal sedikit-sedikit, tidak perlu buru-buru' agak bertentangan dengan penutup 'Mamas sudah hafal Surat Al-'Adiyat!' setelah satu sesi. Anak 4 tahun hafal 11 ayat sekaligus juga kurang realistis. Saran ganti: 'Masyaa Allah, Mamas sudah bisa membaca satu surat bersama Ibu! Besok kita ulang lagi, sedikit-sedikit, sampai hafal.'",
+      "Usulan (opsional), scene 1: Ibu menceritakan Mamas sebagai orang ketiga ('Mamas ingin menghafal…') padahal Mamas ada di sampingnya. Pertimbangkan `speaker: narrator` untuk kalimat ini, atau ubah menjadi ucapan Ibu langsung: 'Assalamu'alaikum, adik-adik! Pagi ini Mamas mau menghafal Surat Al-'Adiyat.'",
+      "Usulan (opsional), scene 7: Kalimat 'Kuda itu tidak takut… patuh berlari ke mana pun tuannya mengarahkan' adalah pelajaran dari tafsir, bukan bunyi ayat. Pembedanya sudah cukup jelas, tapi bisa dibuat lebih tegas, misalnya: 'Kata para ulama, kuda itu patuh kepada tuannya.'",
+      "Scene 3 cukup panjang (7 kalimat). Kalau tempo terasa lambat, kalimat 'Surat ini memang dimulai dengan kuda yang berlari kencang' boleh dibuang karena scene 5 sudah menjelaskannya."
+    ],
+    "humanCheck": [
+      "Dalil 1: QS. Al-'Adiyat [100]: 1–11. Cocokkan teks Arab lengkap dengan mushaf, juga latinnya (terutama: 'Fa atsarna bihī naq'ā', 'Fa wasaṭna bihī jam'ā', 'bu'tsira mā fil-qubūr', 'yauma'idzil lakhabīr').",
+      "Dalil 1, terjemahan: Cocokkan dengan terjemah Kemenag RI edisi terbaru (mis. ayat 7: 'dia (manusia) menyaksikan (mengakui) keingkarannya'; ayat 11: 'Mahateliti terhadap keadaan mereka').",
+      "Dalil 2: QS. Al-'Adiyat [100]: 6, 'Innal-insāna li rabbihī lakanūd', terjemah 'Sungguh, manusia itu sangat ingkar (tidak bersyukur) kepada Tuhannya'. Pastikan teks Arab dan terjemahnya sesuai.",
+      "Arti ringkas versi anak di scene 5, 7, 9, 11. Pastikan tidak menyimpang dari makna, terutama ayat 8 'al-khair' diartikan 'harta' (sesuai tafsir umum) dan ayat 9 'bu'tsira' diartikan 'dibangkitkan/dikeluarkan'.",
+      "Pelajaran 'kuda patuh kepada tuannya, manusia lupa bersyukur kepada Tuhannya' di scene 7 dan 14 adalah kesimpulan tafsir, bukan teks ayat. Pastikan pemilik channel nyaman dengan penyampaiannya.",
+      "Penyebutan kubur dan hari kebangkitan (scene 11) untuk penonton usia 1–3. Nadanya sudah lembut dan tidak menakutkan, tapi mohon dinilai sendiri.",
+      "Audio: pastikan TTS membaca latin Arab dengan benar (huruf ḍ, ṣ, ḥ, 'ain) dan tempo pengulangan 3x tetap pelan."
+    ]
+  }
 }

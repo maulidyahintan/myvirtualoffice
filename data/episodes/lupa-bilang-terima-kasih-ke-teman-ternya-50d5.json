@@ -1,8 +1,8 @@
 {
   "id": "lupa-bilang-terima-kasih-ke-teman-ternya-50d5",
   "created": "2026-12-07T05:58:23.529Z",
-  "modified": "2026-12-08T08:22:49.053Z",
-  "status": "needs_script_approval",
+  "modified": "2026-12-14T13:52:42.045Z",
+  "status": "scheduled",
   "idea": {
     "title": "Lupa Bilang Terima Kasih ke Teman? Ternyata Itu Belum Bersyukur kepada Allah",
     "series": "kenapa-ya",
@@ -73,9 +73,199 @@
       "time": "2026-12-08T08:22:49.053Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-10T10:15:29.538Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 3 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-10T10:15:59.623Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 4 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-10T10:16:05.104Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-10T10:16:06.008Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-10T10:16:15.078Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-10T10:16:21.751Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-10T10:16:22.294Z",
+      "by": "sutradara",
+      "message": "Adegan 2 butuh aksi baru \"writing-with-borrowed-pencil\" (Mamas menerima pensil dari tangan Ali, lalu langsung membungkuk di meja dan menulis di buku dengan sibuk tanpa menoleh ke Ali; Ali berdiri di sampingnya dengan kepala sedikit miring dan tangan terbuka, heran menunggu.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-10T10:16:22.295Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-10T10:23:06.949Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-10T10:23:07.642Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 4 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-10T10:23:20.040Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/4)"
+    },
+    {
+      "time": "2026-12-10T10:23:34.811Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/4)"
+    },
+    {
+      "time": "2026-12-10T10:25:55.007Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/4)"
+    },
+    {
+      "time": "2026-12-10T10:26:22.356Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (4/4)"
+    },
+    {
+      "time": "2026-12-10T10:26:22.357Z",
+      "by": "pengisi-suara",
+      "message": "4 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-12-11T02:33:06.593Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-11T02:33:07.604Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-11T02:33:41.350Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-11T02:52:12.554Z",
+      "by": "pemilik",
+      "message": "Suara narator AI adegan 1 dan 2 dibuat ulang dengan suara narator yang lebih natural"
+    },
+    {
+      "time": "2026-12-11T02:52:12.554Z",
+      "by": "pemilik",
+      "message": "Suara narator adegan 1 dan 2 perlu dibuat ulang (suara narator baru)"
+    },
+    {
+      "time": "2026-12-12T01:32:18.563Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-12T01:32:19.556Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 2 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-12T01:32:24.316Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/2)"
+    },
+    {
+      "time": "2026-12-12T01:32:31.492Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/2)"
+    },
+    {
+      "time": "2026-12-12T01:32:31.492Z",
+      "by": "pengisi-suara",
+      "message": "2 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-12-12T01:32:54.579Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-12T01:32:55.487Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-12T01:33:28.288Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-12T01:37:48.553Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-14 12:00"
+    },
+    {
+      "time": "2026-12-12T01:37:52.626Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-12T01:37:56.624Z",
+      "by": "upload",
+      "message": "The user has exceeded the number of videos they may upload."
+    },
+    {
+      "time": "2026-12-12T01:38:17.720Z",
+      "by": "pemilik",
+      "message": "Dipulihkan"
+    },
+    {
+      "time": "2026-12-14T13:52:13.041Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-14 23:00"
+    },
+    {
+      "time": "2026-12-14T13:52:14.003Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-14T13:52:26.794Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-12-14T13:52:26.795Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-14T16:00:00.000Z"
+    },
+    {
+      "time": "2026-12-14T13:52:26.796Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-12-14T13:52:42.045Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-12-14T16:00:00.000Z: https://www.facebook.com/reel/1426935019272446"
     }
   ],
-  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "statusNote": "Terjadwal tayang 2026-12-14T16:00:00.000Z",
   "script": {
     "title": "Terima Kasih ke Teman = Bersyukur kepada Allah?",
     "summary": "Ali meminjamkan pensil, tetapi Mamas lupa berterima kasih. Saat pulang, Ibu mengingatkan sabda Rasulullah shallallahu 'alaihi wasallam: orang yang tidak berterima kasih kepada manusia tidak bersyukur kepada Allah (HR. Abu Dawud no. 4811). Sore harinya Mamas mengembalikan pensil ke rumah Ali, berterima kasih, lalu mengajak teman-teman membiasakannya hari ini.",
@@ -95,13 +285,13 @@
       {
         "type": "story",
         "speaker": "mother",
-        "narration": "Mas, Rasulullah shallallahu 'alaihi wasallam bersabda. Siapa tidak berterima kasih kepada manusia, ia tidak bersyukur kepada Allah.",
+        "narration": "Mas, Rasulullah shallallahu 'alaihi wasallam bersabda. Siapa yang tidak berterima kasih kepada manusia, ia tidak bersyukur kepada Allah.",
         "visualDirection": "Latar school-gate saat pulang: Ibu berjongkok di samping Mamas, Mamas menunduk dengan tangan di dagu seperti berpikir, dan di layar muncul teks kecil 'HR. Abu Dawud no. 4811'."
       },
       {
         "type": "story",
         "speaker": "mamas",
-        "narration": "Terima kasih, Ali! Berterima kasih itu tanda syukur kepada Allah. Yuk, teman-teman, coba hari ini!",
+        "narration": "Oh iya lupa. Terima kasih, Ali! Berterima kasih itu tanda syukur kepada Allah. Yuk, teman-teman, coba hari ini!",
         "visualDirection": "Latar yard sore hari: Mamas mengembalikan pensil kepada Ali, lalu keduanya tos dan melompat kecil dengan riang, sementara Mochi ikut melompat senang di dekat mereka."
       }
     ],
@@ -134,5 +324,311 @@
       "Pastikan terjemah yang diucapkan Ibu di scene 3 ('Siapa tidak berterima kasih kepada manusia, ia tidak bersyukur kepada Allah') boleh dipakai sebagai parafrase makna hadits. Pastikan juga teks sumber di layar ('HR. Abu Dawud no. 4811') benar-benar muncul di video akhir.",
       "Pastikan gambar akhir semua tokoh (Mamas, Ali, Ibu, Mochi) tetap tanpa wajah, termasuk di close-up scene 1."
     ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Kenapa terima kasih ke teman ada hubungannya dengan Allah?",
+      "background": "school",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "thinking",
+      "screenText": "Lupa terima kasih?",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head"
+        },
+        {
+          "character": "friend",
+          "action": "holding",
+          "heldItem": "book"
+        }
+      ],
+      "moods": [
+        {
+          "character": "friend",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Ali meminjamkan pensilnya. Mamas langsung menulis, lupa berterima kasih. Ali menunggu, heran.",
+      "background": "school",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "happy",
+      "screenText": "Lupa bilang...",
+      "actions": [
+        {
+          "character": "friend",
+          "action": "approaching"
+        },
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "book",
+          "at": "Mamas langsung menulis"
+        }
+      ],
+      "requestedAction": {
+        "name": "writing-with-borrowed-pencil",
+        "character": "mamas",
+        "description": "Mamas menerima pensil dari tangan Ali, lalu langsung membungkuk di meja dan menulis di buku dengan sibuk tanpa menoleh ke Ali; Ali berdiri di sampingnya dengan kepala sedikit miring dan tangan terbuka, heran menunggu."
+      },
+      "moods": [
+        {
+          "character": "friend",
+          "expression": "thinking",
+          "at": "Ali menunggu"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Mas, Rasulullah shallallahu 'alaihi wasallam bersabda. Siapa yang tidak berterima kasih kepada manusia, ia tidak bersyukur kepada Allah.",
+      "background": "school-gate",
+      "characters": [
+        "mother",
+        "mamas"
+      ],
+      "expression": "calm",
+      "screenText": "HR. Abu Dawud 4811",
+      "prayer": {
+        "arabic": "لَا يَشْكُرُ اللَّهَ مَنْ لَا يَشْكُرُ النَّاسَ",
+        "latin": "Lā yasykurullāha man lā yasykurun-nās.",
+        "meaning": "Tidak bersyukur kepada Allah, orang yang tidak berterima kasih kepada manusia. (HR. Abu Dawud no. 4811)"
+      },
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "wearing-backpack"
+        },
+        {
+          "character": "mother",
+          "action": "holding-shoulders",
+          "at": "Siapa yang tidak"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Siapa yang tidak"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Oh iya lupa. Terima kasih, Ali! Berterima kasih itu tanda syukur kepada Allah. Yuk, teman-teman, coba hari ini!",
+      "background": "yard",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Ucapkan terima kasih!",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "shaking-hands",
+          "at": "Terima kasih, Ali"
+        },
+        {
+          "character": "mochi",
+          "action": "chasing-leaf",
+          "at": "Berterima kasih"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Terima kasih, Ali"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Kenapa Terima Kasih ke Teman Tanda Syukur kepada Allah?",
+    "description": "Mamas lupa berterima kasih setelah Ali meminjamkan pensil. Ibu lalu mengingatkan bahwa berterima kasih kepada sesama adalah tanda syukur kepada Allah (HR. Abu Dawud no. 4811; at-Tirmidzi no. 1954). Yuk, temani anak membiasakan bilang terima kasih hari ini!\n#Shorts #AdabIslami #CeritaIslamiAnak",
+    "tags": [
+      "shorts islami anak",
+      "terima kasih kepada teman",
+      "bersyukur kepada Allah",
+      "adab berterima kasih untuk anak",
+      "cerita islami anak",
+      "hadits terima kasih",
+      "akhlak anak muslim",
+      "kenapa ya",
+      "belajar bersyukur anak",
+      "Mamas dan Ali"
+    ],
+    "thumbnailText": "Lupa Terima Kasih?"
+  },
+  "audioPerScene": [
+    "audio/lupa-bilang-terima-kasih-ke-teman-ternya-50d5-adegan-1-ai-mxjqpi0r.wav",
+    "audio/lupa-bilang-terima-kasih-ke-teman-ternya-50d5-adegan-2-ai-mxjqpnk2.wav",
+    "audio/lupa-bilang-terima-kasih-ke-teman-ternya-50d5-adegan-3-ai-mxhevwak.wav",
+    "audio/lupa-bilang-terima-kasih-ke-teman-ternya-50d5-adegan-4-ai-mxhewheb.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/lupa-bilang-terima-kasih-ke-teman-ternya-50d5-adegan-1-ai-mxheskpy.wav": "gemini-2.5-flash-preview-tts",
+    "audio/lupa-bilang-terima-kasih-ke-teman-ternya-50d5-adegan-2-ai-mxhesw49.wav": "gemini-2.5-flash-preview-tts",
+    "audio/lupa-bilang-terima-kasih-ke-teman-ternya-50d5-adegan-3-ai-mxhevwak.wav": "gemini-2.5-flash-preview-tts",
+    "audio/lupa-bilang-terima-kasih-ke-teman-ternya-50d5-adegan-4-ai-mxhewheb.wav": "gemini-2.5-flash-preview-tts",
+    "audio/lupa-bilang-terima-kasih-ke-teman-ternya-50d5-adegan-1-ai-mxjqpi0r.wav": "gemini-2.5-flash-preview-tts",
+    "audio/lupa-bilang-terima-kasih-ke-teman-ternya-50d5-adegan-2-ai-mxjqpnk2.wav": "gemini-2.5-flash-preview-tts"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/lupa-bilang-terima-kasih-ke-teman-ternya-50d5-gabung.wav",
+  "render": {
+    "video": "lupa-bilang-terima-kasih-ke-teman-ternya-50d5.mp4",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 7.133333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.146917,
+              "end": 1.581104
+            },
+            {
+              "start": 3.558979,
+              "end": 4.090187
+            }
+          ],
+          "seconds": 6.54
+        }
+      },
+      {
+        "start": 7.133333333333334,
+        "duration": 12.333333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.317667,
+              "end": 4.289729
+            },
+            {
+              "start": 6.235833,
+              "end": 6.7945
+            },
+            {
+              "start": 8.400437,
+              "end": 9.303313
+            },
+            {
+              "start": 10.489792,
+              "end": 11.011938
+            }
+          ],
+          "seconds": 11.73
+        }
+      },
+      {
+        "start": 19.466666666666665,
+        "duration": 15.1,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.063979,
+              "end": 1.564
+            },
+            {
+              "start": 6.033604,
+              "end": 6.952479
+            },
+            {
+              "start": 11.112104,
+              "end": 11.726521
+            }
+          ],
+          "seconds": 14.49
+        }
+      },
+      {
+        "start": 34.56666666666667,
+        "duration": 16.966666666666665,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0.707875,
+              "end": 1.097083
+            },
+            {
+              "start": 2.055333,
+              "end": 2.41025
+            },
+            {
+              "start": 3.500125,
+              "end": 4.126625
+            },
+            {
+              "start": 6.014062,
+              "end": 6.569896
+            },
+            {
+              "start": 8.564833,
+              "end": 8.9665
+            },
+            {
+              "start": 11.517708,
+              "end": 12.323937
+            },
+            {
+              "start": 13.469458,
+              "end": 13.820729
+            }
+          ],
+          "seconds": 15.36
+        }
+      }
+    ],
+    "time": "2026-12-12T01:33:28.288Z"
+  },
+  "selectedSchedule": "2026-12-14T16:00:00.000Z",
+  "youtube": {
+    "videoId": "OItTA9Gh64U",
+    "url": "https://www.youtube.com/watch?v=OItTA9Gh64U",
+    "publishTime": "2026-12-14T16:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
+  },
+  "facebook": {
+    "videoId": "1426935019272446",
+    "url": "https://www.facebook.com/reel/1426935019272446",
+    "kind": "reel",
+    "publishTime": "2026-12-14T16:00:00.000Z",
+    "pageId": "1383005048238430"
   }
 }

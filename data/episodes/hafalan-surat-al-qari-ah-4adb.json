@@ -1,0 +1,689 @@
+{
+  "id": "hafalan-surat-al-qari-ah-4adb",
+  "created": "2026-12-11T03:32:41.015Z",
+  "modified": "2026-12-11T03:55:28.174Z",
+  "status": "scheduled",
+  "idea": {
+    "title": "Hafalan Surat Al-Qari'ah",
+    "series": "memorization",
+    "age": "1-10",
+    "moralMessage": "Menghafal Surat Al-Qari'ah (Hari Kiamat)",
+    "type": "memorization",
+    "memorization": {
+      "surah": 101,
+      "surahName": "Al-Qari'ah",
+      "verseFrom": 1,
+      "verseTo": 11,
+      "repetitions": 1,
+      "basmalah": true
+    },
+    "reason": "Ide hafalan dari pemilik channel",
+    "references": [],
+    "format": "standard"
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-12-11T03:32:41.015Z",
+      "by": "pemilik",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-11T03:32:41.017Z",
+      "by": "pemilik",
+      "message": "Mengambil teks surat"
+    },
+    {
+      "time": "2026-12-11T03:32:41.715Z",
+      "by": "orchestrator",
+      "message": "Mengambil teks Surat Al-Qari'ah dari equran.id"
+    },
+    {
+      "time": "2026-12-11T03:32:41.839Z",
+      "by": "orchestrator",
+      "message": "Teks surat siap dicek pemilik channel"
+    },
+    {
+      "time": "2026-12-11T03:32:47.541Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-11T03:32:48.227Z",
+      "by": "sutradara",
+      "message": "Memilih latar sesuai arti ayat & menyusun metadata"
+    },
+    {
+      "time": "2026-12-11T03:32:51.409Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-11T03:33:09.336Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-11T03:33:09.827Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: baca surat ayat demi ayat, jeda ±1 detik antar bacaan"
+    },
+    {
+      "time": "2026-12-11T03:33:36.327Z",
+      "by": "pemilik",
+      "message": "Bagian 1 rekaman diupload (1.2 MB), total 1 bagian"
+    },
+    {
+      "time": "2026-12-11T03:33:37.074Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-11T03:34:20.406Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-11T03:43:08.748Z",
+      "by": "pemilik",
+      "message": "Waktu bacaan dikoreksi manual"
+    },
+    {
+      "time": "2026-12-11T03:43:09.631Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-11T03:43:51.183Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-11T03:54:55.944Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-14 16:00"
+    },
+    {
+      "time": "2026-12-11T03:54:59.901Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-11T03:55:11.779Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Hafalan\""
+    },
+    {
+      "time": "2026-12-11T03:55:11.779Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-14T09:00:00.000Z"
+    },
+    {
+      "time": "2026-12-11T03:55:11.781Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-12-11T03:55:28.174Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-12-14T09:00:00.000Z: https://www.facebook.com/1383005048238430/videos/1135643345963656"
+    }
+  ],
+  "statusNote": "Terjadwal tayang 2026-12-14T09:00:00.000Z",
+  "memorization": {
+    "surahName": "Al-Qari'ah",
+    "surahMeaning": "Hari Kiamat",
+    "verses": [
+      {
+        "number": 0,
+        "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "meaning": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang.",
+        "background": "dawn",
+        "moods": [
+          "light"
+        ]
+      },
+      {
+        "number": 1,
+        "arabic": "اَلْقَارِعَةُۙ",
+        "latin": "Al-qāri‘ah(tu).",
+        "meaning": "Al-Qāri‘ah (hari Kiamat yang menggetarkan).",
+        "background": "night-sky",
+        "moods": []
+      },
+      {
+        "number": 2,
+        "arabic": "مَا الْقَارِعَةُ ۚ",
+        "latin": "Mal-qāri‘ah(tu).",
+        "meaning": "Apakah al-Qāri‘ah itu?",
+        "background": "night-sky",
+        "moods": []
+      },
+      {
+        "number": 3,
+        "arabic": "وَمَآ اَدْرٰىكَ مَا الْقَارِعَةُ ۗ",
+        "latin": "Wa mā adrāka mal-qāri‘ah(tu).",
+        "meaning": "Tahukah kamu apakah al-Qāri‘ah itu?",
+        "background": "night-sky",
+        "moods": []
+      },
+      {
+        "number": 4,
+        "arabic": "يَوْمَ يَكُوْنُ النَّاسُ كَالْفَرَاشِ الْمَبْثُوْثِۙ",
+        "latin": "Yauma yakūnun-nāsu kal-farāsyil-mabṡūṡ(i).",
+        "meaning": "Pada hari itu manusia seperti laron yang beterbangan",
+        "background": "night-sky",
+        "moods": [
+          "stars"
+        ]
+      },
+      {
+        "number": 5,
+        "arabic": "وَتَكُوْنُ الْجِبَالُ كَالْعِهْنِ الْمَنْفُوْشِۗ",
+        "latin": "Wa takūnul-jibālu kal-‘ihnil-manfūsy(i).",
+        "meaning": "dan gunung-gunung seperti bulu yang berhamburan.",
+        "background": "mountain",
+        "moods": []
+      },
+      {
+        "number": 6,
+        "arabic": "فَاَمَّا مَنْ ثَقُلَتْ مَوَازِيْنُهٗۙ ",
+        "latin": "Fa ammā man ṡaqulat mawāzīnuh(ū).",
+        "meaning": "Siapa yang berat timbangan (kebaikan)-nya,",
+        "background": "garden",
+        "moods": [
+          "light"
+        ]
+      },
+      {
+        "number": 7,
+        "arabic": "فَهُوَ فِيْ عِيْشَةٍ رَّاضِيَةٍۗ",
+        "latin": "Fa huwa fī ‘īsyatir rāḍiyah(tin).",
+        "meaning": "dia berada dalam kehidupan yang menyenangkan.",
+        "background": "garden",
+        "moods": [
+          "butterflies",
+          "birds"
+        ]
+      },
+      {
+        "number": 8,
+        "arabic": "وَاَمَّا مَنْ خَفَّتْ مَوَازِيْنُهٗۙ",
+        "latin": "Wa ammā man khaffat mawāzīnuh(ū).",
+        "meaning": "Adapun orang yang ringan timbangan (kebaikan)-nya,",
+        "background": "night-sky",
+        "moods": []
+      },
+      {
+        "number": 9,
+        "arabic": "فَاُمُّهٗ هَاوِيَةٌ  ۗ",
+        "latin": "Fa ummuhū hāwiyah(tun).",
+        "meaning": "tempat kembalinya adalah (neraka) Hawiyah.",
+        "background": "night-sky",
+        "moods": []
+      },
+      {
+        "number": 10,
+        "arabic": "وَمَآ اَدْرٰىكَ مَا هِيَهْۗ",
+        "latin": "Wa mā adrāka mā hiyah.",
+        "meaning": "Tahukah kamu apakah (neraka Hawiyah) itu?",
+        "background": "night-sky",
+        "moods": []
+      },
+      {
+        "number": 11,
+        "arabic": "نَارٌ حَامِيَةٌ ࣖ",
+        "latin": "Nārun ḥāmiyah(tun).",
+        "meaning": "(Ia adalah) api yang sangat panas.",
+        "background": "night-sky",
+        "moods": []
+      }
+    ],
+    "segmentEffect": "aresample=48000,asetrate=57082,aresample=48000,atempo=0.71476",
+    "segmentStarts": [
+      0,
+      8,
+      10,
+      13,
+      19,
+      29,
+      38,
+      46,
+      51,
+      59,
+      63,
+      69
+    ]
+  },
+  "script": {
+    "title": "Hafalan Surat Al-Qari'ah",
+    "summary": "Surat ke-101 (Hari Kiamat), 11 ayat. Tiap ayat dibaca 1x.",
+    "scenes": [
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "visualDirection": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang."
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Al-qāri‘ah(tu).",
+        "visualDirection": "Al-Qāri‘ah (hari Kiamat yang menggetarkan)."
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Mal-qāri‘ah(tu).",
+        "visualDirection": "Apakah al-Qāri‘ah itu?"
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Wa mā adrāka mal-qāri‘ah(tu).",
+        "visualDirection": "Tahukah kamu apakah al-Qāri‘ah itu?"
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Yauma yakūnun-nāsu kal-farāsyil-mabṡūṡ(i).",
+        "visualDirection": "Pada hari itu manusia seperti laron yang beterbangan"
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Wa takūnul-jibālu kal-‘ihnil-manfūsy(i).",
+        "visualDirection": "dan gunung-gunung seperti bulu yang berhamburan."
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Fa ammā man ṡaqulat mawāzīnuh(ū).",
+        "visualDirection": "Siapa yang berat timbangan (kebaikan)-nya,"
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Fa huwa fī ‘īsyatir rāḍiyah(tin).",
+        "visualDirection": "dia berada dalam kehidupan yang menyenangkan."
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Wa ammā man khaffat mawāzīnuh(ū).",
+        "visualDirection": "Adapun orang yang ringan timbangan (kebaikan)-nya,"
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Fa ummuhū hāwiyah(tun).",
+        "visualDirection": "tempat kembalinya adalah (neraka) Hawiyah."
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Wa mā adrāka mā hiyah.",
+        "visualDirection": "Tahukah kamu apakah (neraka Hawiyah) itu?"
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Nārun ḥāmiyah(tun).",
+        "visualDirection": "(Ia adalah) api yang sangat panas."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "translation": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang.",
+        "source": "Basmalah"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "اَلْقَارِعَةُۙ",
+        "latin": "Al-qāri‘ah(tu).",
+        "translation": "Al-Qāri‘ah (hari Kiamat yang menggetarkan).",
+        "source": "QS. Al-Qari'ah: 1"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "مَا الْقَارِعَةُ ۚ",
+        "latin": "Mal-qāri‘ah(tu).",
+        "translation": "Apakah al-Qāri‘ah itu?",
+        "source": "QS. Al-Qari'ah: 2"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "وَمَآ اَدْرٰىكَ مَا الْقَارِعَةُ ۗ",
+        "latin": "Wa mā adrāka mal-qāri‘ah(tu).",
+        "translation": "Tahukah kamu apakah al-Qāri‘ah itu?",
+        "source": "QS. Al-Qari'ah: 3"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "يَوْمَ يَكُوْنُ النَّاسُ كَالْفَرَاشِ الْمَبْثُوْثِۙ",
+        "latin": "Yauma yakūnun-nāsu kal-farāsyil-mabṡūṡ(i).",
+        "translation": "Pada hari itu manusia seperti laron yang beterbangan",
+        "source": "QS. Al-Qari'ah: 4"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "وَتَكُوْنُ الْجِبَالُ كَالْعِهْنِ الْمَنْفُوْشِۗ",
+        "latin": "Wa takūnul-jibālu kal-‘ihnil-manfūsy(i).",
+        "translation": "dan gunung-gunung seperti bulu yang berhamburan.",
+        "source": "QS. Al-Qari'ah: 5"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "فَاَمَّا مَنْ ثَقُلَتْ مَوَازِيْنُهٗۙ ",
+        "latin": "Fa ammā man ṡaqulat mawāzīnuh(ū).",
+        "translation": "Siapa yang berat timbangan (kebaikan)-nya,",
+        "source": "QS. Al-Qari'ah: 6"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "فَهُوَ فِيْ عِيْشَةٍ رَّاضِيَةٍۗ",
+        "latin": "Fa huwa fī ‘īsyatir rāḍiyah(tin).",
+        "translation": "dia berada dalam kehidupan yang menyenangkan.",
+        "source": "QS. Al-Qari'ah: 7"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "وَاَمَّا مَنْ خَفَّتْ مَوَازِيْنُهٗۙ",
+        "latin": "Wa ammā man khaffat mawāzīnuh(ū).",
+        "translation": "Adapun orang yang ringan timbangan (kebaikan)-nya,",
+        "source": "QS. Al-Qari'ah: 8"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "فَاُمُّهٗ هَاوِيَةٌ  ۗ",
+        "latin": "Fa ummuhū hāwiyah(tun).",
+        "translation": "tempat kembalinya adalah (neraka) Hawiyah.",
+        "source": "QS. Al-Qari'ah: 9"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "وَمَآ اَدْرٰىكَ مَا هِيَهْۗ",
+        "latin": "Wa mā adrāka mā hiyah.",
+        "translation": "Tahukah kamu apakah (neraka Hawiyah) itu?",
+        "source": "QS. Al-Qari'ah: 10"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "نَارٌ حَامِيَةٌ ࣖ",
+        "latin": "Nārun ḥāmiyah(tun).",
+        "translation": "(Ia adalah) api yang sangat panas.",
+        "source": "QS. Al-Qari'ah: 11"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 10,
+    "notes": [
+      "Teks diambil otomatis dari equran.id (Kemenag RI), tidak ditulis AI."
+    ],
+    "humanCheck": [
+      "Cocokkan teks Arab & harakat dengan mushaf kamu.",
+      "Pastikan rentang ayat sesuai yang ingin dihafalkan."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Bismillāhir-raḥmānir-raḥīm(i).",
+      "background": "dawn",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "meaning": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Al-qāri‘ah(tu).",
+      "background": "night-sky",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "اَلْقَارِعَةُۙ",
+        "latin": "Al-qāri‘ah(tu).",
+        "meaning": "Al-Qāri‘ah (hari Kiamat yang menggetarkan)."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Mal-qāri‘ah(tu).",
+      "background": "night-sky",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "مَا الْقَارِعَةُ ۚ",
+        "latin": "Mal-qāri‘ah(tu).",
+        "meaning": "Apakah al-Qāri‘ah itu?"
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Wa mā adrāka mal-qāri‘ah(tu).",
+      "background": "night-sky",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "وَمَآ اَدْرٰىكَ مَا الْقَارِعَةُ ۗ",
+        "latin": "Wa mā adrāka mal-qāri‘ah(tu).",
+        "meaning": "Tahukah kamu apakah al-Qāri‘ah itu?"
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Yauma yakūnun-nāsu kal-farāsyil-mabṡūṡ(i).",
+      "background": "night-sky",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "يَوْمَ يَكُوْنُ النَّاسُ كَالْفَرَاشِ الْمَبْثُوْثِۙ",
+        "latin": "Yauma yakūnun-nāsu kal-farāsyil-mabṡūṡ(i).",
+        "meaning": "Pada hari itu manusia seperti laron yang beterbangan"
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Wa takūnul-jibālu kal-‘ihnil-manfūsy(i).",
+      "background": "mountain",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "وَتَكُوْنُ الْجِبَالُ كَالْعِهْنِ الْمَنْفُوْشِۗ",
+        "latin": "Wa takūnul-jibālu kal-‘ihnil-manfūsy(i).",
+        "meaning": "dan gunung-gunung seperti bulu yang berhamburan."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Fa ammā man ṡaqulat mawāzīnuh(ū).",
+      "background": "garden",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "فَاَمَّا مَنْ ثَقُلَتْ مَوَازِيْنُهٗۙ ",
+        "latin": "Fa ammā man ṡaqulat mawāzīnuh(ū).",
+        "meaning": "Siapa yang berat timbangan (kebaikan)-nya,"
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Fa huwa fī ‘īsyatir rāḍiyah(tin).",
+      "background": "garden",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "فَهُوَ فِيْ عِيْشَةٍ رَّاضِيَةٍۗ",
+        "latin": "Fa huwa fī ‘īsyatir rāḍiyah(tin).",
+        "meaning": "dia berada dalam kehidupan yang menyenangkan."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Wa ammā man khaffat mawāzīnuh(ū).",
+      "background": "night-sky",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "وَاَمَّا مَنْ خَفَّتْ مَوَازِيْنُهٗۙ",
+        "latin": "Wa ammā man khaffat mawāzīnuh(ū).",
+        "meaning": "Adapun orang yang ringan timbangan (kebaikan)-nya,"
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Fa ummuhū hāwiyah(tun).",
+      "background": "night-sky",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "فَاُمُّهٗ هَاوِيَةٌ  ۗ",
+        "latin": "Fa ummuhū hāwiyah(tun).",
+        "meaning": "tempat kembalinya adalah (neraka) Hawiyah."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Wa mā adrāka mā hiyah.",
+      "background": "night-sky",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "وَمَآ اَدْرٰىكَ مَا هِيَهْۗ",
+        "latin": "Wa mā adrāka mā hiyah.",
+        "meaning": "Tahukah kamu apakah (neraka Hawiyah) itu?"
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Nārun ḥāmiyah(tun).",
+      "background": "night-sky",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "نَارٌ حَامِيَةٌ ࣖ",
+        "latin": "Nārun ḥāmiyah(tun).",
+        "meaning": "(Ia adalah) api yang sangat panas."
+      }
+    }
+  ],
+  "metadata": {
+    "title": "Hafalan Surat Al-Qari'ah untuk Anak | Juz 30, Ayat demi Ayat",
+    "description": "Hafalan Surat Al-Qari'ah untuk anak, dibaca ayat demi ayat dengan pelan dan jelas. Yuk, adik-adik, kita menghafal surat ke-101 dalam Juz 30 bersama-sama!\n\nSurat Al-Qari'ah terdiri dari 11 ayat. Artinya \"Hari Kiamat\". Surat ini mengingatkan kita bahwa nanti semua amal akan ditimbang. Orang yang banyak berbuat baik, timbangan kebaikannya berat, dan ia akan hidup senang. Setiap ayat dibacakan perlahan lalu diulang, supaya adik-adik mudah mengikutinya.\n\nPelajaran hari ini:\n• Setiap kebaikan kecil ada nilainya di sisi Allah.\n• Yuk, perbanyak amal baik: jujur, menolong, dan berbagi.\n• Menghafal Al-Qur'an sedikit demi sedikit, tapi rutin setiap hari.\n\n\"Maka adapun orang yang berat timbangan (kebaikan)nya, maka dia berada dalam kehidupan yang memuaskan (senang).\" (QS. Al-Qari'ah: 6–7)\n\"Sebaik-baik kalian adalah orang yang belajar Al-Qur'an dan mengajarkannya.\" (HR. al-Bukhari no. 5027)\n\nTeks Arab & terjemah: Kemenag RI (via equran.id).\n\nAyah dan Bunda, yuk temani si kecil mengulang hafalan ini, misalnya selepas Maghrib atau sebelum tidur. Ulangi dua sampai tiga ayat dulu, lalu tambah sedikit demi sedikit. Tonton juga hafalan surat pendek lainnya di Tasnie Office.\n\n#HafalanSuratAnak #JuzAmma #CeritaIslamiAnak",
+    "tags": [
+      "hafalan surat al qariah",
+      "surat al qariah untuk anak",
+      "hafalan juz amma anak",
+      "hafalan surat pendek anak",
+      "murottal anak juz 30",
+      "belajar mengaji anak",
+      "surat al qariah dan artinya",
+      "al qariah 11 ayat",
+      "hafalan quran anak muslim",
+      "juz amma untuk balita",
+      "cerita islami anak",
+      "video islami anak",
+      "belajar al quran anak usia dini"
+    ],
+    "thumbnailText": "Al-Qari'ah"
+  },
+  "recordingMode": "sequential",
+  "audioParts": [
+    "audio/hafalan-surat-al-qari-ah-4adb-mxiflih0-1.mp3"
+  ],
+  "audioFile": "audio/hafalan-surat-al-qari-ah-4adb-mxiflih0-1.mp3",
+  "render": {
+    "video": "hafalan-surat-al-qari-ah-4adb.mp4",
+    "thumbnail": "hafalan-surat-al-qari-ah-4adb.png",
+    "scenes": [
+      {
+        "start": 5,
+        "duration": 8
+      },
+      {
+        "start": 13,
+        "duration": 2
+      },
+      {
+        "start": 15,
+        "duration": 3
+      },
+      {
+        "start": 18,
+        "duration": 6
+      },
+      {
+        "start": 24,
+        "duration": 10
+      },
+      {
+        "start": 34,
+        "duration": 9
+      },
+      {
+        "start": 43,
+        "duration": 8
+      },
+      {
+        "start": 51,
+        "duration": 5
+      },
+      {
+        "start": 56,
+        "duration": 8
+      },
+      {
+        "start": 64,
+        "duration": 4
+      },
+      {
+        "start": 68,
+        "duration": 6
+      },
+      {
+        "start": 74,
+        "duration": 12.466666666666667
+      }
+    ],
+    "time": "2026-12-11T03:43:51.183Z"
+  },
+  "selectedSchedule": "2026-12-14T09:00:00.000Z",
+  "youtube": {
+    "videoId": "NMpemo-VN2Q",
+    "url": "https://www.youtube.com/watch?v=NMpemo-VN2Q",
+    "publishTime": "2026-12-14T09:00:00.000Z",
+    "playlist": {
+      "name": "Hafalan",
+      "id": "PLQpeKIzmWSxQ"
+    }
+  },
+  "facebook": {
+    "videoId": "1135643345963656",
+    "url": "https://www.facebook.com/1383005048238430/videos/1135643345963656",
+    "kind": "video",
+    "publishTime": "2026-12-14T09:00:00.000Z",
+    "pageId": "1383005048238430"
+  }
+}
