@@ -100,6 +100,7 @@ import { AskAgentButton } from '@/components/AskAgentButton';
 import { SubmitButton } from '@/components/SubmitButton';
 import { VoiceToneField } from '@/components/VoiceToneField';
 import { CopyButton } from '@/components/CopyButton';
+import { sceneRowKey } from '@/lib/sceneListKey';
 
 /** Which model spoke an AI voice, when it is known: " · model utama" or " · model cadangan". */
 function aiVoiceModelNote(model: string | undefined): string {
@@ -1569,8 +1570,8 @@ export default async function HalamanEpisode({
               <h2>Naskah</h2>
               <PanjangNaskah ep={ep} />
               <p className="muted">{ep.script.summary}</p>
-              {(ep.scenes ?? ep.script.scenes).map((a, i) => (
-                <div key={i} className="adegan">
+              {(ep.scenes ?? ep.script.scenes).map((a, i, scenes) => (
+                <div key={sceneRowKey(scenes.length, i)} className="adegan">
                   <div className="nomor">{i + 1}</div>
                   <div>
                     <div className="kecil">
