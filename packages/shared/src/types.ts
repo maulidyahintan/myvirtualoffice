@@ -1,3 +1,4 @@
+import type { EpisodeRetention } from './sceneRetention.ts';
 import type {
   EXPRESSIONS,
   FACE_STYLES,
@@ -306,6 +307,8 @@ export interface Episode {
   /** false = no voice effects (story: character effects per scene, memorization: children's voice). Default: use effects. */
   characterEffects?: boolean;
   youtube?: { videoId: string; url: string; publishTime?: string; playlist?: { name: string; id: string } };
+  /** Where viewers left the aired video, scene by scene (from YouTube Analytics, refreshed every few days). */
+  retention?: EpisodeRetention;
   /** Same video on the connected Facebook Page: standard video as a Page video, Shorts as a Reel. */
   facebook?: { videoId: string; url: string; kind: 'video' | 'reel'; publishTime?: string; pageId: string };
   /** Posted again to the Facebook Page by the owner after it aired (newest last); the first post stays. */

@@ -51,6 +51,7 @@ import {
 import { approveActionRequest, buildActionRequest, rejectActionRequest } from './actionBuilder.ts';
 
 import { collectMetrics, collectMetricsIfDue } from './metrics.ts';
+import { updateSceneRetention } from './youtube/retention.ts';
 
 const [cmd, arg1, arg2, arg3] = process.argv.slice(2);
 
@@ -91,6 +92,9 @@ async function main() {
       if (arg1 && !type) throw new Error(`Jenis produk "${arg1}" tidak dikenal: ${PRODUCT_TYPES.join(', ')}`);
       return void (await makeProduct({ type, episodeId: arg2 || undefined }));
     }
+    case 'retention':
+    case 'retensi':
+      return void (await updateSceneRetention());
     case 'metrics':
     case 'metrik':
       markBusy('metrik');
@@ -233,7 +237,7 @@ async function main() {
       }
       return;
     default:
-      console.log('Commands: research|riset | daily|harian | daily-install|harian-pasang | daily-uninstall|harian-lepas | chat <agent> | write|tulis <id> | memorization|hafalan <id> | direct|sutradara <id> | render <id> | upload <id> [schedule] | shorts <id> [count] | metadata <id> [render] | plan|rencana [guidance] | playlist [id] | facebook [id] | metrics|metrik | withdraw|tarik <id> | report|laporan | status');
+      console.log('Commands: research|riset | daily|harian | daily-install|harian-pasang | daily-uninstall|harian-lepas | chat <agent> | write|tulis <id> | memorization|hafalan <id> | direct|sutradara <id> | render <id> | upload <id> [schedule] | shorts <id> [count] | metadata <id> [render] | plan|rencana [guidance] | playlist [id] | facebook [id] | metrics|metrik | retention|retensi | withdraw|tarik <id> | report|laporan | status');
   }
 }
 

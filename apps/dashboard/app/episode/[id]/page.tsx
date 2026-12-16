@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import {
   effectiveRecordingMode,
+  percentText,
   mixesArabicAndIndonesian,
   aiVoiceInProgress,
   sceneRevisionInProgress,
@@ -101,6 +102,7 @@ import { SubmitButton } from '@/components/SubmitButton';
 import { VoiceToneField } from '@/components/VoiceToneField';
 import { CopyButton } from '@/components/CopyButton';
 import { sceneRowKey } from '@/lib/sceneListKey';
+import { clockText, flaggedScenes, retentionSceneLabel } from '@/lib/retentionView';
 
 /** Which model spoke an AI voice, when it is known: " · model utama" or " · model cadangan". */
 function aiVoiceModelNote(model: string | undefined): string {
@@ -272,6 +274,50 @@ function TombolSuaraAi({ ep, index }: { ep: Episode; index: number }) {
 }
 
 /** Edit narasi & teks layar satu adegan secara langsung; adegan doa bisa dijadikan cerita biasa tanpa teks Arab. */
+/** Di adegan mana anak-anak berhenti menonton (YouTube Analytics, diukur ulang tiap beberapa hari). */
+function RetensiAdegan({ ep }: { ep: Episode }) {
+  const retensi = ep.retention;
+  if (!retensi?.scenes.length) return null;
+  const ditandai = flaggedScenes(retensi.scenes);
+  return (
+    <div className="panel">
+      <h2>👀 Penonton per adegan</h2>
+      <p className="muted kecil" style={{ marginTop: 0 }}>
+        Berapa penonton yang masih menonton di akhir tiap adegan. Adegan bertanda ⚠️ paling banyak ditinggalkan: perbaiki pola ini di episode
+        berikutnya. Diukur {new Date(retensi.measuredAt).toLocaleDateString('id-ID')} · angka di atas 100% berarti bagian itu ditonton ulang.
+      </p>
+      <div className="stack" style={{ gap: 6 }}>
+        {retensi.scenes.map((s) => (
+          <div key={s.scene} className="kecil" style={{ display: 'grid', gridTemplateColumns: '64px 1fr 220px', gap: 10, alignItems: 'center' }}>
+            <span className="muted">
+              {s.scene}. {clockText(s.start)}
+            </span>
+            <span>
+              {ditandai.has(s.scene) ? '⚠️ ' : ''}
+              {retentionSceneLabel(ep, s.scene - 1)}
+            </span>
+            <span style={{ display: 'flex', gap: 8, alignItems: 'center' }}>
+              <span style={{ flex: 1, height: 10, borderRadius: 99, background: 'var(--hijau-muda)', overflow: 'hidden' }}>
+                <span
+                  style={{
+                    display: 'block',
+                    height: '100%',
+                    width: `${Math.min(1, s.audienceEnd) * 100}%`,
+                    background: ditandai.has(s.scene) ? 'var(--merah)' : 'var(--hijau)',
+                  }}
+                />
+              </span>
+              <span style={{ minWidth: 92, textAlign: 'right' }}>
+                {percentText(s.audienceEnd)} <span className="muted">(−{percentText(s.leftShare)})</span>
+              </span>
+            </span>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 /** Hapus satu adegan sendiri (tanpa revisi Penulis), dengan centang konfirmasi tanpa dialog browser. */
 function HapusAdegan({ ep, index }: { ep: Episode; index: number }) {
   const tahap = ['needs_script_approval', 'needs_audio', 'needs_video_approval', 'error'];
@@ -1564,6 +1610,8 @@ export default async function HalamanEpisode({
               ) : null}
             </div>
           ) : null}
+
+          <RetensiAdegan ep={ep} />
 
           {ep.script ? (
             <div className="panel">
