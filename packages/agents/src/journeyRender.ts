@@ -1,0 +1,134 @@
+// tasnie.journey rendering: the 9:16 reel (Remotion, silent) with every beat's voice laid at its start and
+// loudness-normalized for social apps, the 4:5 carousel slides, and a ZIP of the slides to post by hand.
+import fs from 'node:fs';
+import path from 'node:path';
+import { execFile } from 'node:child_process';
+import { promisify } from 'node:util';
+import { bundle } from '@remotion/bundler';
+import { renderMedia, renderStill, selectComposition } from '@remotion/renderer';
+import { FPS, JOURNEY_HANDLE, getJourneyPost, journeyFilesDir, paths, reelTimeline, setJourneyStatus, updateJourneyPost, type JourneyPost } from '@kantor/shared';
+import { ffmpeg } from './render.ts';
+
+const run = promisify(execFile);
+
+/** Loudness social apps play at, so the calm voice is not quieter than the next post. */
+const LOUDNESS_FILTER = 'loudnorm=I=-16:TP=-1.5:LRA=11';
+const AUDIO_BITRATE = '192k';
+/** loudnorm works at 192 kHz; social apps expect 48 kHz. */
+const AUDIO_SAMPLE_RATE = '48000';
+const MS_PER_SECOND = 1000;
+const SLIDE_JPEG_QUALITY = 92;
+
+export const REEL_FILE = 'reel.mp4';
+export const CAROUSEL_ZIP = 'carousel.zip';
+const SILENT_REEL = 'reel-tanpa-suara.mp4';
+
+let serveUrl: Promise<string> | undefined;
+/** The video package bundled once per process. */
+const videoBundle = () =>
+  (serveUrl ??= bundle({ entryPoint: path.join(paths.videoPkg(), 'src', 'index.ts'), publicDir: path.join(paths.videoPkg(), 'public') }));
+
+/** A beat's voice file and when it starts in the reel (milliseconds). */
+export interface PlacedVoice {
+  file: string;
+  startMs: number;
+}
+
+/**
+ * ffmpeg arguments that lay every voice at its start over the silent reel, normalize the loudness and keep the
+ * video stream as it is.
+ */
+export function voiceMixArgs(silentVideo: string, voices: readonly PlacedVoice[], output: string): string[] {
+  const inputs = voices.flatMap((v) => ['-i', v.file]);
+  const delayed = voices.map((v, i) => `[${i + 1}:a]adelay=${v.startMs}|${v.startMs}[v${i}]`);
+  const mixed = `${voices.map((_, i) => `[v${i}]`).join('')}amix=inputs=${voices.length}:normalize=0,${LOUDNESS_FILTER}[voice]`;
+  return [
+    '-hide_banner',
+    '-y',
+    '-i',
+    silentVideo,
+    ...inputs,
+    '-filter_complex',
+    [...delayed, mixed].join(';'),
+    '-map',
+    '0:v',
+    '-map',
+    '[voice]',
+    '-c:v',
+    'copy',
+    '-c:a',
+    'aac',
+    '-b:a',
+    AUDIO_BITRATE,
+    '-ar',
+    AUDIO_SAMPLE_RATE,
+    output,
+  ];
+}
+
+/** Each voiced beat with the moment it starts, from the reel's timeline. */
+export function placedVoices(post: JourneyPost, dir: string): PlacedVoice[] {
+  const beats = post.script?.beats ?? [];
+  const { spans } = reelTimeline(beats, post.audioSeconds ?? [], FPS);
+  return spans.flatMap((span, i) => {
+    const file = post.audio?.[i];
+    return file ? [{ file: path.join(dir, file), startMs: Math.round((span.from / FPS) * MS_PER_SECOND) }] : [];
+  });
+}
+
+/** File name of one carousel slide (1-based). */
+export const slideFile = (position: number) => `slide-${String(position).padStart(2, '0')}.jpg`;
+
+async function renderReel(post: JourneyPost, dir: string): Promise<void> {
+  const url = await videoBundle();
+  const inputProps = { beats: post.script!.beats, seconds: post.audioSeconds ?? [], handle: JOURNEY_HANDLE };
+  const composition = await selectComposition({ serveUrl: url, id: 'JourneyReel', inputProps });
+  const silent = path.join(dir, SILENT_REEL);
+  await renderMedia({ composition, serveUrl: url, codec: 'h264', outputLocation: silent, inputProps, muted: true, overwrite: true });
+
+  const voices = placedVoices(post, dir);
+  if (!voices.length) throw new Error('Belum ada suara untuk direkatkan ke reel');
+  const output = path.join(dir, REEL_FILE);
+  fs.rmSync(output, { force: true });
+  const log = await ffmpeg(voiceMixArgs(silent, voices, output));
+  // Remotion's ffmpeg wrapper does not fail on errors, so the output file is the proof
+  if (!fs.existsSync(output)) throw new Error(`Suara gagal digabung ke reel: ${log.slice(-300)}`);
+  fs.rmSync(silent, { force: true });
+}
+
+async function renderSlides(post: JourneyPost, dir: string): Promise<string[]> {
+  const url = await videoBundle();
+  const slides = post.script!.slides;
+  const files: string[] = [];
+  for (const [i, slide] of slides.entries()) {
+    const inputProps = { slide, position: i + 1, total: slides.length, handle: JOURNEY_HANDLE };
+    const composition = await selectComposition({ serveUrl: url, id: 'JourneySlide', inputProps });
+    const file = slideFile(i + 1);
+    await renderStill({ composition, serveUrl: url, output: path.join(dir, file), inputProps, imageFormat: 'jpeg', jpegQuality: SLIDE_JPEG_QUALITY, overwrite: true });
+    files.push(file);
+  }
+  return files;
+}
+
+/** Render the reel and carousel of a voiced post; ends waiting for the owner to watch and approve it. */
+export async function renderJourney(id: string): Promise<JourneyPost> {
+  const post = getJourneyPost(id);
+  if (!post?.script) throw new Error(`Postingan journey ${id} belum punya naskah`);
+  if (!post.audio?.length || post.audio.some((file) => !file)) throw new Error(`Postingan journey ${id} belum bersuara lengkap`);
+  const dir = journeyFilesDir(id);
+  setJourneyStatus(id, 'rendering', 'video-creator', 'Merender reel & carousel');
+  try {
+    await renderReel(post, dir);
+    const slides = await renderSlides(post, dir);
+    fs.rmSync(path.join(dir, CAROUSEL_ZIP), { force: true });
+    await run('zip', ['-j', '-q', path.join(dir, CAROUSEL_ZIP), ...slides.map((f) => path.join(dir, f))]);
+    updateJourneyPost(id, (p) => {
+      p.files = { reel: REEL_FILE, slides, carouselZip: CAROUSEL_ZIP };
+    });
+  } catch (error) {
+    const message = error instanceof Error ? error.message : String(error);
+    setJourneyStatus(id, 'failed', 'video-creator', `Render gagal: ${message.slice(0, 300)}`);
+    throw error;
+  }
+  return setJourneyStatus(id, 'needs_review', 'video-creator', 'Reel & carousel siap ditonton');
+}

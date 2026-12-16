@@ -23,6 +23,10 @@ const {
   normalizeHashtag,
   platformCaption,
   revealedWords,
+  reelTimeline,
+  voiceShare,
+  JOURNEY_BREATH_SECONDS,
+  JOURNEY_END_HOLD_SECONDS,
   statusAfterPosting,
 } = journey;
 type JourneyScript = import('./journey.ts').JourneyScript;
@@ -201,6 +205,35 @@ describe('beatSpans', () => {
 
   it('estimates a beat that has no voice yet', () => {
     expect(beatSpans([{ narration: words(4) }], [null], 30, 0)).toEqual([{ from: 0, frames: 60 }]);
+  });
+});
+
+describe('reelTimeline', () => {
+  it('adds the breath after every beat and holds the end', () => {
+    const fps = 30;
+    const { spans, totalFrames } = reelTimeline([{ narration: 'a' }, { narration: 'b' }], [2, 3], fps);
+    const breath = Math.round(JOURNEY_BREATH_SECONDS * fps);
+    expect(spans[1].from).toBe(2 * fps + breath);
+    expect(totalFrames).toBe(5 * fps + 2 * breath + Math.round(JOURNEY_END_HOLD_SECONDS * fps));
+  });
+
+  it('is only the end hold for an empty reel', () => {
+    expect(reelTimeline([], [], 30).totalFrames).toBe(Math.round(JOURNEY_END_HOLD_SECONDS * 30));
+  });
+});
+
+describe('voiceShare', () => {
+  const span = { from: 100, frames: 80 };
+
+  it('runs from 0 at the start of the beat to 1 when its voice ends', () => {
+    expect(voiceShare(100, span, 60)).toBe(0);
+    expect(voiceShare(130, span, 60)).toBe(0.5);
+    expect(voiceShare(175, span, 60)).toBe(1);
+    expect(voiceShare(90, span, 60)).toBe(0);
+  });
+
+  it('shows everything at once for a beat without voice length', () => {
+    expect(voiceShare(100, span, 0)).toBe(1);
   });
 });
 

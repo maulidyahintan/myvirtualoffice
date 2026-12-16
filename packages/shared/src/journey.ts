@@ -290,6 +290,30 @@ export function beatSpans(beats: readonly Pick<JourneyBeat, 'narration'>[], seco
   });
 }
 
+/** Pause after each beat's voice, so one thought settles before the next appears. */
+export const JOURNEY_BREATH_SECONDS = 0.6;
+/** The last frame (handle and call to action) stays on screen a little after the voice ends. */
+export const JOURNEY_END_HOLD_SECONDS = 1.5;
+
+export interface ReelTimeline {
+  spans: BeatSpan[];
+  totalFrames: number;
+}
+
+/** Where every beat of a reel starts and how long the whole reel runs, at `fps`. */
+export function reelTimeline(beats: readonly Pick<JourneyBeat, 'narration'>[], seconds: readonly (number | null | undefined)[], fps: number): ReelTimeline {
+  const spans = beatSpans(beats, seconds, fps, JOURNEY_BREATH_SECONDS);
+  const last = spans.at(-1);
+  const end = last ? last.from + last.frames : 0;
+  return { spans, totalFrames: end + Math.round(JOURNEY_END_HOLD_SECONDS * fps) };
+}
+
+/** How far (0..1) the voice of a beat is at `frame`, from the beat's start and its voice length in frames. */
+export function voiceShare(frame: number, span: BeatSpan, voiceFrames: number): number {
+  if (voiceFrames <= 0) return 1;
+  return Math.min(1, Math.max(0, (frame - span.from) / voiceFrames));
+}
+
 /** Words of the on-screen text shown at `share` (0..1) of the beat's voice: they appear as the voice goes. */
 export function revealedWords(text: string, share: number): number {
   const total = wordCount(text);

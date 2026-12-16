@@ -23,6 +23,9 @@ const SAMPLE_PRODUCT_PAGE: ProductPageProps = {
 };
 const SAMPLE_PRODUCT_COVER: ProductCoverProps = { title: 'Contoh produk', typeLabel: 'Worksheet', points: ['Siap cetak A4'] };
 import { sampleEpisode, sampleMemorization, sampleShort, sampleThumbnail } from './samples';
+import { JourneyReel, calculateJourneyReelMetadata } from './journey/JourneyReel';
+import { JOURNEY_SLIDE_SIZE, JourneySlide } from './journey/JourneySlide';
+import { sampleJourneyReel, sampleJourneySlide } from './journey/journeySamples';
 
 // characters use the colors from the props' characterLooks (Settings → Karakter)
 const EpisodeDenganWarna = withLooks(Episode);
@@ -91,6 +94,18 @@ export const Root: React.FC = () => (
       defaultProps={SAMPLE_ILLUSTRATION}
     />
     <Still id="StoryBookPage" component={StoryBookPageWithLooks} width={A4_LANDSCAPE.width} height={A4_LANDSCAPE.height} defaultProps={SAMPLE_STORY_PAGE} />
+    {/* tasnie.journey: 9:16 reel (voice mixed in afterwards) and 4:5 carousel slides */}
+    <Composition
+      id="JourneyReel"
+      component={JourneyReel}
+      width={1080}
+      height={1920}
+      fps={FPS}
+      durationInFrames={300}
+      defaultProps={sampleJourneyReel}
+      calculateMetadata={calculateJourneyReelMetadata}
+    />
+    <Still id="JourneySlide" component={JourneySlide} width={JOURNEY_SLIDE_SIZE.width} height={JOURNEY_SLIDE_SIZE.height} defaultProps={sampleJourneySlide} />
     {/* branding channel */}
     <Composition id="LogoAnimasi" component={LogoAnimasi} width={1920} height={1080} fps={FPS} durationInFrames={FPS * 3} />
     <Still id="Logo" component={LogoStill} width={1600} height={600} />
