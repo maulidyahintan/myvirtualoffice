@@ -5,6 +5,7 @@ import { JOURNEY_BREATH_SECONDS, phraseAt, reelTimeline, subtitlePhrases, type J
 import { arabicFont } from '../theme';
 import { JourneySky } from './JourneySky';
 import { journeyColors, journeySans, journeySerif, journeyTextShadow } from './journeyTheme';
+import { JourneySocials } from './JourneySocials';
 
 export interface JourneyReelProps {
   beats: JourneyBeat[];
@@ -23,8 +24,8 @@ const PHRASE_FADE_FRAMES = 5;
 const RISE_PX = 18;
 const SIDE_MARGIN_PX = 80;
 const PROGRESS_BAR_PX = 6;
-const SUBTITLE_SIZE_PX = 64;
-const HOOK_SUBTITLE_SIZE_PX = 76;
+const SUBTITLE_SIZE_PX = 48;
+const HOOK_SUBTITLE_SIZE_PX = 58;
 /** Words not yet spoken stay readable but dim, so the eye follows the voice. */
 const UNSPOKEN_OPACITY = 0.38;
 /** The illustration drifts and grows this much over its beat (Ken Burns), never still. */
@@ -66,11 +67,11 @@ const MovingIllustration: React.FC<{ src: string; progress: number; index: numbe
 const VerseHeader: React.FC<{ beat: JourneyBeat }> = ({ beat }) => (
   <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 18, marginBottom: 44 }}>
     {beat.arabic ? (
-      <div dir="rtl" style={{ fontFamily: arabicFont, fontSize: 60, lineHeight: 1.8, color: journeyColors.cream }}>
+      <div dir="rtl" style={{ fontFamily: arabicFont, fontSize: 46, lineHeight: 1.8, color: journeyColors.cream }}>
         {beat.arabic}
       </div>
     ) : null}
-    {beat.source ? <div style={{ fontFamily: journeySans, fontWeight: 700, fontSize: 32, color: journeyColors.gold, letterSpacing: 1 }}>{beat.source}</div> : null}
+    {beat.source ? <div style={{ fontFamily: journeySans, fontWeight: 700, fontSize: 26, color: journeyColors.gold, letterSpacing: 1 }}>{beat.source}</div> : null}
   </div>
 );
 
@@ -133,13 +134,16 @@ export const JourneyReel: React.FC<JourneyReelProps> = ({ beats, seconds, phrase
         >
           <SpokenLine text={line.text} share={lineShare} />
         </div>
-        {beat.kind === 'cta' ? (
-          <div style={{ marginTop: 48, fontFamily: journeySans, fontWeight: 700, fontSize: 34, color: journeyColors.gold, letterSpacing: 2 }}>SIMPAN · KIRIM · AAMIIN</div>
-        ) : null}
       </AbsoluteFill>
-      <div style={{ position: 'absolute', bottom: 150, width: '100%', textAlign: 'center', fontFamily: journeySans, fontWeight: 500, fontSize: 32, color: journeyColors.muted, letterSpacing: 1 }}>
-        {handle}
-      </div>
+      {beat.kind === 'cta' ? (
+        <div style={{ position: 'absolute', bottom: 130, width: '100%', opacity: interpolate(local, [FADE_FRAMES, FADE_FRAMES * 3], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }) }}>
+          <JourneySocials />
+        </div>
+      ) : (
+        <div style={{ position: 'absolute', bottom: 150, width: '100%', textAlign: 'center', fontFamily: journeySans, fontWeight: 500, fontSize: 26, color: journeyColors.muted, letterSpacing: 1 }}>
+          {handle}
+        </div>
+      )}
     </AbsoluteFill>
   );
 };

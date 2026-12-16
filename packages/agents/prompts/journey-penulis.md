@@ -25,7 +25,9 @@ ditemani, lalu menyimpan dan mengirimkannya ke orang yang mereka sayangi.
 ## Kunci supaya di-share
 - Hook menyebut perasaan penonton dengan kata-kata mereka sendiri, bukan topik.
 - Satu kalimat "tamparan lembut" yang layak di-screenshot. Taruh di `onScreen` atau slide tersendiri.
-- Ajakan memberi alasan berbagi: "kirim ke sahabat yang lagi diuji", "simpan untuk dibaca lagi saat berat".
+- Beat `cta` cukup satu kalimat pendek dan natural, misalnya "Jangan lupa bagikan ke temanmu, like, dan follow
+  kita ya." Jangan dibuat panjang, dan jangan membacakan nama akun (daftar media sosial muncul sendiri di layar).
+  Slide `cta` carousel juga singkat, seperti "Bagikan ke temanmu & follow kami".
 - Jangan menggurui, jangan menakut-nakuti, jangan clickbait, jangan memaksa ("share atau dosa").
 
 Ikuti semua catatan reviewer dan pemilik bila ada. Bagian yang tidak disebut dalam catatan jangan diubah.

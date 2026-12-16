@@ -16,14 +16,16 @@ menggambar **objek metafora** tiap beat.
   ini diberikan di data beat.
 - Tidak ada teks Arab buatanmu. Untuk beat `verse`, panggil `verse(g, beat, alpha, y)`: fungsi ini menulis ayat
   Arab dan sumbernya dari data. Teks Latin hanya untuk satu kata kunci pendek (misalnya "Hasbiyallah" dengan
-  sumbernya, atau "SIMPAN · KIRIM · AAMIIN" di beat cta), dan hanya bila memang ada di naskah.
+  sumbernya), dan hanya bila memang ada di naskah. Di beat `cta` jangan menulis teks ajakan: daftar media sosial
+  tasnie.journey sudah digambar sendiri di bawah oleh `lib.js`.
 - Tanpa suara atau musik. Suara AI ditempel sesudahnya.
 
 ## Tata letak kanvas 1080×1920
 - y 0–200: kosong (area antarmuka aplikasi).
 - Beat `verse`: ayat dan sumber di y ±220–520. Gambar di bawahnya (y 560–1260). Untuk beat lain, gambar boleh di
   y 300–1260.
-- y 1330–1700: **subtitle, jangan digambari**. y 1760–1800: handle.
+- y 1330–1700: **subtitle, jangan digambari**. y 1760–1800: handle. Di beat `cta`, y 1560–1800 berisi daftar
+  media sosial, jadi gambarnya cukup sampai y 1260.
 - Tanah, kalau ada, di sekitar y 1210.
 
 ## API `lib.js` (import hanya dari './lib.js')

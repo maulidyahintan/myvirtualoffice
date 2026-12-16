@@ -6,6 +6,25 @@ import { alignChunks, type SpeechPause } from './speechAlignment.ts';
 
 export const JOURNEY_HANDLE = '@tasnie.journey';
 
+/** Where tasnie.journey can be followed, shown at the end of every reel and on the last carousel slide. */
+export const JOURNEY_SOCIALS: readonly { platform: string; name: string }[] = [
+  { platform: 'Instagram', name: JOURNEY_HANDLE },
+  { platform: 'TikTok', name: JOURNEY_HANDLE },
+  { platform: 'Facebook', name: 'Tasnie Journey' },
+  { platform: 'YouTube', name: 'Tasnie Journey' },
+];
+
+/** The follow list as screen lines: platforms with the same account name share a line ("Instagram · TikTok"). */
+export function journeySocialLines(socials: readonly { platform: string; name: string }[] = JOURNEY_SOCIALS): { platforms: string; name: string }[] {
+  const lines: { platforms: string[]; name: string }[] = [];
+  for (const social of socials) {
+    const line = lines.find((l) => l.name === social.name);
+    if (line) line.platforms.push(social.platform);
+    else lines.push({ platforms: [social.platform], name: social.name });
+  }
+  return lines.map((l) => ({ platforms: l.platforms.join(' · '), name: l.name }));
+}
+
 /** Gemini voice of tasnie.journey, chosen by the owner from samples (gentle; it exists on both free models). */
 export const JOURNEY_VOICE_NAME = 'Vindemiatrix';
 
@@ -278,7 +297,7 @@ export function journeyScriptProblems(script: JourneyScript): string[] {
   const problems: string[] = [];
   const beats = script.beats;
   if (beats[0]?.kind !== 'hook') problems.push('Beat pertama harus hook');
-  if (beats.at(-1)?.kind !== 'cta') problems.push('Beat terakhir harus ajakan (simpan / kirim ke orang yang butuh)');
+  if (beats.at(-1)?.kind !== 'cta') problems.push('Beat terakhir harus ajakan singkat (bagikan ke teman, like, follow)');
   const seconds = estimatedReelSeconds(beats);
   if (seconds < JOURNEY_REEL_SECONDS.min || seconds > JOURNEY_REEL_SECONDS.max) {
     problems.push(`Narasi ±${seconds} detik; harus ${JOURNEY_REEL_SECONDS.min}–${JOURNEY_REEL_SECONDS.max} detik (±${JOURNEY_WORDS_PER_SECOND} kata per detik)`);

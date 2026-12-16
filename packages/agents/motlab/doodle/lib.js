@@ -2,7 +2,11 @@
 // second, like animation drawn on paper), a sky that moves from night to dawn over the whole video, and subtitles
 // that light up word by word with the voice. Every scene page calls run(index, draw). Kept in the repo and copied into
 // every post's Motlab project; the animator agent writes only scenes.js against it.
-import { BEATS } from '../beats.js';
+import * as beatsData from '../beats.js';
+
+const { BEATS } = beatsData;
+/** Follow list lines; older projects without one show the handle only. */
+const SOCIALS = beatsData.SOCIALS ?? [];
 
 export const W = 1080, H = 1920;
 export const C = {
@@ -111,7 +115,7 @@ function subtitle(g, t, beat) {
   const words = p.text.split(/\s+/);
   const lit = Math.max(1, Math.ceil(words.length * clamp((t - p.start) / (p.end - p.start))));
   const enter = i === 0 ? 1 : outCubic(prog(t, p.start, p.start + 0.2));
-  const size = beat.kind === 'hook' ? 74 : 62;
+  const size = beat.kind === 'hook' ? 58 : 48;
   g.save();
   g.font = `${beat.kind === 'hook' ? 700 : 500} ${size}px Lora`;
   g.textBaseline = 'middle';
@@ -139,11 +143,11 @@ export function verse(g, beat, alpha, y = 250) {
   g.save();
   g.globalAlpha = alpha; g.textAlign = 'center'; g.direction = 'rtl'; g.fillStyle = C.cream;
   g.shadowColor = 'rgba(16,18,38,0.6)'; g.shadowBlur = 14;
-  g.font = '500 50px Naskh';
-  const lines = wrap(g, beat.arabic.split(/\s+/), W - 180);
-  lines.forEach((ln, row) => g.fillText(ln.join(' '), W / 2, y + row * 88));
-  g.direction = 'ltr'; g.font = '700 32px Jakarta'; g.fillStyle = C.gold;
-  if (beat.source) g.fillText(beat.source, W / 2, y + lines.length * 88 + 10);
+  g.font = '500 44px Naskh';
+  const lines = wrap(g, beat.arabic.split(/\s+/), W - 200);
+  lines.forEach((ln, row) => g.fillText(ln.join(' '), W / 2, y + row * 78));
+  g.direction = 'ltr'; g.font = '700 26px Jakarta'; g.fillStyle = C.gold;
+  if (beat.source) g.fillText(beat.source, W / 2, y + lines.length * 78 + 8);
   g.restore();
 }
 
@@ -154,6 +158,30 @@ const fonts = [
   ['Jakarta', 'plus-jakarta-sans-latin-700-normal', '700', 'normal'], ['Jakarta', 'plus-jakarta-sans-latin-500-normal', '500', 'normal'],
   ['Naskh', 'noto-naskh-arabic-arabic-500-normal', '500', 'normal'],
 ];
+
+/** Spacing of the follow list (px at scale 1). */
+const SOCIAL_ROW_PX = 92, SOCIAL_NAME_OFFSET_PX = 36, SOCIAL_CARD_PAD_PX = 34, SOCIAL_CARD_WIDTH_PX = 520;
+
+/** The follow list on a soft dark card: per line the platforms (small gold capitals) over the account name. */
+function socials(g, alpha, top, scale = 1) {
+  if (!SOCIALS.length || alpha <= 0) return;
+  const height = (SOCIAL_CARD_PAD_PX * 2 + SOCIAL_ROW_PX * SOCIALS.length - (SOCIAL_ROW_PX - SOCIAL_NAME_OFFSET_PX - 24)) * scale;
+  const width = SOCIAL_CARD_WIDTH_PX * scale;
+  g.save();
+  g.globalAlpha *= alpha;
+  g.fillStyle = 'rgba(16,18,38,0.32)';
+  g.beginPath(); g.roundRect(W / 2 - width / 2, top, width, height, 28 * scale); g.fill();
+  g.textAlign = 'center'; g.textBaseline = 'middle'; g.direction = 'ltr';
+  g.shadowColor = 'rgba(16,18,38,0.5)'; g.shadowBlur = 8;
+  SOCIALS.forEach((s, i) => {
+    const y = top + (SOCIAL_CARD_PAD_PX + 12 + i * SOCIAL_ROW_PX) * scale;
+    g.letterSpacing = `${3 * scale}px`;
+    g.font = `700 ${Math.round(20 * scale)}px Jakarta`; g.fillStyle = C.gold; g.fillText(s.platforms.toUpperCase(), W / 2, y);
+    g.letterSpacing = '0px';
+    g.font = `500 ${Math.round(34 * scale)}px Lora`; g.fillStyle = C.cream; g.fillText(s.name, W / 2, y + SOCIAL_NAME_OFFSET_PX * scale);
+  });
+  g.restore();
+}
 
 /** Wire scene `index` to the page contract; `draw(g, t, beat)` paints its picture over the sky. */
 export function run(index, draw) {
@@ -174,7 +202,10 @@ export function run(index, draw) {
     g.save(); g.globalAlpha = fadeIn * fadeOut; draw(g, t, beat); g.restore();
     g.save(); g.globalAlpha = fadeOut; subtitle(g, t, beat); g.restore();
     g.fillStyle = C.gold; g.globalAlpha = 0.85; g.fillRect(0, 0, (W * global) / VIDEO_TOTAL, 6); g.globalAlpha = 1;
-    g.font = '500 30px Jakarta'; g.textAlign = 'center'; g.fillStyle = 'rgba(247,241,230,0.7)'; g.fillText('@tasnie.journey', W / 2, 1780);
+    if (beat.kind === 'cta') socials(g, outCubic(prog(t, 0.4, 1.2)), 1580);
+    else {
+      g.font = '500 26px Jakarta'; g.textAlign = 'center'; g.fillStyle = 'rgba(247,241,230,0.7)'; g.fillText('@tasnie.journey', W / 2, 1780);
+    }
     g.textAlign = 'start';
   };
   window.TOTAL = beat.total;
@@ -192,6 +223,8 @@ export const SLIDE_W = 1080, SLIDE_H = 1350;
 /** The beat's drawing is shrunk into the top of the slide. */
 const SLIDE_ART = { scale: 0.6, top: 40, sceneTop: 230, bottom: 700 };
 const SLIDE_TEXT = { top: 740, bottom: 1215, width: 900 };
+/** Height of the follow list on the last slide. */
+const SLIDE_SOCIALS_PX = 200;
 /** A slide's moment of its scene: near the end, when everything has been drawn. */
 const SLIDE_SCENE_SHARE = 0.9;
 
@@ -202,15 +235,15 @@ function textLines(g, text, size, weight = 500, family = 'Lora') {
 }
 
 /** The words of a slide, shrunk until they fit between the drawing and the handle; returns the blocks to draw. */
-function slideBlocks(g, slide) {
+function slideBlocks(g, slide, bottom = SLIDE_TEXT.bottom) {
   for (let scale = 1; scale > 0.5; scale -= 0.05) {
     const blocks = [];
-    if (slide.title) blocks.push({ lines: textLines(g, slide.title, Math.round((slide.kind === 'cover' ? 66 : 52) * scale), 700), size: Math.round((slide.kind === 'cover' ? 66 : 52) * scale), weight: 700, family: 'Lora', color: C.cream, gap: 18 });
-    if (slide.arabic) blocks.push({ lines: textLines(g, slide.arabic, Math.round(44 * scale), 500, 'Naskh'), size: Math.round(44 * scale), weight: 500, family: 'Naskh', color: C.cream, gap: 14, rtl: true });
-    if (slide.body) blocks.push({ lines: textLines(g, slide.body, Math.round(38 * scale)), size: Math.round(38 * scale), weight: 500, family: 'Lora', color: C.cream, gap: 14 });
-    if (slide.source) blocks.push({ lines: [slide.source], size: Math.round(28 * scale), weight: 700, family: 'Jakarta', color: C.gold, gap: 0 });
+    if (slide.title) blocks.push({ lines: textLines(g, slide.title, Math.round((slide.kind === 'cover' ? 56 : 44) * scale), 700), size: Math.round((slide.kind === 'cover' ? 56 : 44) * scale), weight: 700, family: 'Lora', color: C.cream, gap: 18 });
+    if (slide.arabic) blocks.push({ lines: textLines(g, slide.arabic, Math.round(38 * scale), 500, 'Naskh'), size: Math.round(38 * scale), weight: 500, family: 'Naskh', color: C.cream, gap: 14, rtl: true });
+    if (slide.body) blocks.push({ lines: textLines(g, slide.body, Math.round(32 * scale)), size: Math.round(32 * scale), weight: 500, family: 'Lora', color: C.cream, gap: 14 });
+    if (slide.source) blocks.push({ lines: [slide.source], size: Math.round(24 * scale), weight: 700, family: 'Jakarta', color: C.gold, gap: 0 });
     const height = blocks.reduce((sum, b) => sum + b.lines.length * b.size * 1.35 + b.gap, 0);
-    if (height <= SLIDE_TEXT.bottom - SLIDE_TEXT.top || scale <= 0.55) return { blocks, height };
+    if (height <= bottom - SLIDE_TEXT.top || scale <= 0.55) return { blocks, height };
   }
   return { blocks: [], height: 0 };
 }
@@ -233,8 +266,10 @@ export function runSlide(slide, draw) {
     g.scale(SLIDE_ART.scale, SLIDE_ART.scale);
     if (draw && beat) draw(g, beat.total * SLIDE_SCENE_SHARE, beat);
     g.restore();
-    const { blocks, height } = slideBlocks(g, slide);
-    let y = SLIDE_TEXT.top + (SLIDE_TEXT.bottom - SLIDE_TEXT.top - height) / 2;
+    // the last slide keeps room under its words for the follow list
+    const bottom = slide.kind === 'cta' ? SLIDE_TEXT.bottom - SLIDE_SOCIALS_PX : SLIDE_TEXT.bottom;
+    const { blocks, height } = slideBlocks(g, slide, bottom);
+    let y = SLIDE_TEXT.top + (bottom - SLIDE_TEXT.top - height) / 2;
     g.save(); g.textAlign = 'center'; g.textBaseline = 'top'; g.shadowColor = 'rgba(16,18,38,0.6)'; g.shadowBlur = 14;
     for (const b of blocks) {
       g.font = `${b.weight} ${b.size}px ${b.family}`; g.fillStyle = b.color; g.direction = b.rtl ? 'rtl' : 'ltr';
@@ -242,8 +277,9 @@ export function runSlide(slide, draw) {
       y += b.gap;
     }
     g.restore();
-    g.font = '500 28px Jakarta'; g.textAlign = 'center'; g.fillStyle = 'rgba(247,241,230,0.7)'; g.direction = 'ltr';
-    g.fillText(slide.handle, SLIDE_W / 2, 1290);
+    if (slide.kind === 'cta') socials(g, 1, y + 24, 0.8);
+    g.font = '500 24px Jakarta'; g.textAlign = 'center'; g.fillStyle = 'rgba(247,241,230,0.7)'; g.direction = 'ltr';
+    if (slide.kind !== 'cta') g.fillText(slide.handle, SLIDE_W / 2, 1290);
     g.textAlign = 'right'; g.fillText(`${slide.position}/${slide.total}`, SLIDE_W - 48, 84);
     g.textAlign = 'start';
   };

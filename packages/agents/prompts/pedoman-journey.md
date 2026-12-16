@@ -25,9 +25,10 @@ dan terdorong melakukan satu langkah kecil hari ini.
 2. **Validasi:** perasaan itu manusiawi. Orang shalih pun pernah merasakannya.
 3. **Satu kisah atau ayat saja**, dengan sumber spesifik. Ceritakan dengan hidup tapi tetap setia pada dalilnya.
 4. **Langkah kecil:** satu hal konkret yang bisa dilakukan hari ini (doa pendek, dzikir, satu kebiasaan).
-5. **Ajakan (CTA) yang memberi alasan untuk berbagi:** "Simpan untuk hari-hari beratmu", "Kirim ke sahabat
-   yang sedang diuji". Boleh mengajak berkomentar "aamiin" atau menuliskan doa, tapi jangan memaksa
-   ("share atau dosa", "ketik amin kalau iman") karena itu dilarang.
+5. **Ajakan (CTA) penutup: pendek dan natural**, satu kalimat seperti teman yang mengingatkan, misalnya
+   "Jangan lupa bagikan ke temanmu, like, dan follow kita ya." Jangan memaksa ("share atau dosa", "ketik amin
+   kalau iman") karena itu dilarang. Daftar akun media sosial tasnie.journey (Instagram & TikTok
+   @tasnie.journey, Facebook & YouTube Tasnie Journey) muncul sendiri di layar, jadi tidak perlu dibacakan.
 
 ## Aturan syariat (WAJIB, tidak boleh dilanggar)
 1. **Tidak menggambarkan** Nabi, Rasul, sahabat, istri Nabi, Maryam, malaikat, atau Allah dalam bentuk visual

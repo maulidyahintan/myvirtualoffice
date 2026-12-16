@@ -156,7 +156,7 @@ describe('journeyScriptProblems', () => {
     script.beats = [...script.beats].reverse();
     const problems = journeyScriptProblems(script);
     expect(problems).toContain('Beat pertama harus hook');
-    expect(problems).toContain('Beat terakhir harus ajakan (simpan / kirim ke orang yang butuh)');
+    expect(problems).toContain('Beat terakhir harus ajakan singkat (bagikan ke teman, like, follow)');
   });
 
   it('flags narration too short or too long for the reel', () => {
@@ -351,5 +351,18 @@ describe('journey store', () => {
 
   it('refuses to update a post that does not exist', () => {
     expect(() => store.updateJourneyPost('journey-none', () => undefined)).toThrow('tidak ditemukan');
+  });
+});
+
+describe('journeySocialLines', () => {
+  it('puts platforms with the same account name on one line, in order', () => {
+    expect(journey.journeySocialLines()).toEqual([
+      { platforms: 'Instagram · TikTok', name: '@tasnie.journey' },
+      { platforms: 'Facebook · YouTube', name: 'Tasnie Journey' },
+    ]);
+  });
+
+  it('keeps a platform with its own name on its own line', () => {
+    expect(journey.journeySocialLines([{ platform: 'Instagram', name: '@a' }, { platform: 'TikTok', name: '@b' }])).toHaveLength(2);
   });
 });

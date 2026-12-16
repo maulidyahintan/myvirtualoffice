@@ -25,6 +25,7 @@ import {
   paths,
   slideBeats,
   subtitlePhrases,
+  journeySocialLines,
   updateJourneyPost,
   type JourneyPost,
   type SubtitlePhrase,
@@ -191,7 +192,10 @@ export function prepareProject(beats: readonly AnimatedBeat[], projectDir: strin
   fs.mkdirSync(path.join(projectDir, 'fonts'), { recursive: true });
   fs.copyFileSync(path.join(paths.doodle(), 'lib.js'), path.join(projectDir, 'scenes', 'lib.js'));
   for (const font of FONT_FILES) fs.copyFileSync(path.join(paths.videoPkg(), 'public', 'fonts', font), path.join(projectDir, 'fonts', font));
-  fs.writeFileSync(path.join(projectDir, 'beats.js'), `export const BEATS = ${JSON.stringify(beats, null, 2)};\n`);
+  fs.writeFileSync(
+    path.join(projectDir, 'beats.js'),
+    `export const BEATS = ${JSON.stringify(beats, null, 2)};\nexport const SOCIALS = ${JSON.stringify(journeySocialLines())};\n`,
+  );
   beats.forEach((_, i) => fs.writeFileSync(path.join(projectDir, animationScenePage(i)), scenePage(i)));
   fs.writeFileSync(path.join(projectDir, 'project.json'), `${JSON.stringify(motlabProject(beats.length, FPS), null, 2)}\n`);
 }
