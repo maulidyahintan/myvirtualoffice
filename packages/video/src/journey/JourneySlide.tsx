@@ -32,7 +32,7 @@ export const JourneySlide: React.FC<JourneySlideProps> = ({ slide, position, tot
     <AbsoluteFill style={{ justifyContent: 'center', alignItems: 'center', padding: `0 ${SIDE_MARGIN_PX}px`, textAlign: 'center', color: journeyColors.cream, textShadow: journeyTextShadow, gap: 40 }}>
       {slide.title ? <div style={{ fontFamily: journeySans, fontWeight: 700, fontSize: 28, letterSpacing: 3, color: journeyColors.gold, textTransform: 'uppercase' }}>{slide.title}</div> : null}
       {slide.arabic ? (
-        <div dir="rtl" style={{ fontFamily: arabicFont, fontSize: 46, lineHeight: 1.9 }}>
+        <div dir="rtl" style={{ fontFamily: arabicFont, fontSize: 58, lineHeight: 1.9 }}>
           {slide.arabic}
         </div>
       ) : null}
@@ -48,7 +48,7 @@ export const JourneySlide: React.FC<JourneySlideProps> = ({ slide, position, tot
       >
         {slide.body}
       </div>
-      {slide.source ? <div style={{ fontFamily: journeySans, fontWeight: 700, fontSize: 26, color: journeyColors.gold }}>{slide.source}</div> : null}
+      {slide.source ? <div style={{ fontFamily: journeySans, fontWeight: 700, fontSize: 30, color: journeyColors.gold }}>{slide.source}</div> : null}
       {slide.kind === 'cta' ? <JourneySocials scale={SLIDE_SOCIALS_SCALE} /> : null}
     </AbsoluteFill>
     <div style={{ position: 'absolute', bottom: 64, left: SIDE_MARGIN_PX, right: SIDE_MARGIN_PX, display: 'flex', justifyContent: 'space-between', fontFamily: journeySans, fontWeight: 500, fontSize: 24, color: journeyColors.muted }}>

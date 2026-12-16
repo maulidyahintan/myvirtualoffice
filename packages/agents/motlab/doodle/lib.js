@@ -143,11 +143,11 @@ export function verse(g, beat, alpha, y = 250) {
   g.save();
   g.globalAlpha = alpha; g.textAlign = 'center'; g.direction = 'rtl'; g.fillStyle = C.cream;
   g.shadowColor = 'rgba(16,18,38,0.6)'; g.shadowBlur = 14;
-  g.font = '500 44px Naskh';
-  const lines = wrap(g, beat.arabic.split(/\s+/), W - 200);
-  lines.forEach((ln, row) => g.fillText(ln.join(' '), W / 2, y + row * 78));
-  g.direction = 'ltr'; g.font = '700 26px Jakarta'; g.fillStyle = C.gold;
-  if (beat.source) g.fillText(beat.source, W / 2, y + lines.length * 78 + 8);
+  g.font = '500 50px Naskh';
+  const lines = wrap(g, beat.arabic.split(/\s+/), W - 180);
+  lines.forEach((ln, row) => g.fillText(ln.join(' '), W / 2, y + row * 88));
+  g.direction = 'ltr'; g.font = '700 32px Jakarta'; g.fillStyle = C.gold;
+  if (beat.source) g.fillText(beat.source, W / 2, y + lines.length * 88 + 10);
   g.restore();
 }
 
@@ -239,9 +239,9 @@ function slideBlocks(g, slide, bottom = SLIDE_TEXT.bottom) {
   for (let scale = 1; scale > 0.5; scale -= 0.05) {
     const blocks = [];
     if (slide.title) blocks.push({ lines: textLines(g, slide.title, Math.round((slide.kind === 'cover' ? 56 : 44) * scale), 700), size: Math.round((slide.kind === 'cover' ? 56 : 44) * scale), weight: 700, family: 'Lora', color: C.cream, gap: 18 });
-    if (slide.arabic) blocks.push({ lines: textLines(g, slide.arabic, Math.round(38 * scale), 500, 'Naskh'), size: Math.round(38 * scale), weight: 500, family: 'Naskh', color: C.cream, gap: 14, rtl: true });
+    if (slide.arabic) blocks.push({ lines: textLines(g, slide.arabic, Math.round(44 * scale), 500, 'Naskh'), size: Math.round(44 * scale), weight: 500, family: 'Naskh', color: C.cream, gap: 14, rtl: true });
     if (slide.body) blocks.push({ lines: textLines(g, slide.body, Math.round(32 * scale)), size: Math.round(32 * scale), weight: 500, family: 'Lora', color: C.cream, gap: 14 });
-    if (slide.source) blocks.push({ lines: [slide.source], size: Math.round(24 * scale), weight: 700, family: 'Jakarta', color: C.gold, gap: 0 });
+    if (slide.source) blocks.push({ lines: [slide.source], size: Math.round(28 * scale), weight: 700, family: 'Jakarta', color: C.gold, gap: 0 });
     const height = blocks.reduce((sum, b) => sum + b.lines.length * b.size * 1.35 + b.gap, 0);
     if (height <= bottom - SLIDE_TEXT.top || scale <= 0.55) return { blocks, height };
   }

@@ -67,11 +67,11 @@ const MovingIllustration: React.FC<{ src: string; progress: number; index: numbe
 const VerseHeader: React.FC<{ beat: JourneyBeat }> = ({ beat }) => (
   <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 18, marginBottom: 44 }}>
     {beat.arabic ? (
-      <div dir="rtl" style={{ fontFamily: arabicFont, fontSize: 46, lineHeight: 1.8, color: journeyColors.cream }}>
+      <div dir="rtl" style={{ fontFamily: arabicFont, fontSize: 60, lineHeight: 1.8, color: journeyColors.cream }}>
         {beat.arabic}
       </div>
     ) : null}
-    {beat.source ? <div style={{ fontFamily: journeySans, fontWeight: 700, fontSize: 26, color: journeyColors.gold, letterSpacing: 1 }}>{beat.source}</div> : null}
+    {beat.source ? <div style={{ fontFamily: journeySans, fontWeight: 700, fontSize: 32, color: journeyColors.gold, letterSpacing: 1 }}>{beat.source}</div> : null}
   </div>
 );
 
