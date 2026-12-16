@@ -1,0 +1,16 @@
+{
+  "name": "hesitating-foot-raised",
+  "description": "Mamas berdiri di depan pintu masjid, mengangkat satu kaki ragu-ragu, menoleh ke kaki kanan lalu ke kaki kiri, lalu menurunkannya lagi sambil berpikir.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "kaki-kanan-atau-kiri-dulu-mamas-masuk-ma-b015",
+      "scene": 1
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-14T14:13:42.961Z",
+  "updated": "2026-12-14T14:13:42.961Z"
+}

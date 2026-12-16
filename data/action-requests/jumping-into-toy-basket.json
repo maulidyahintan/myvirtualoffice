@@ -1,0 +1,16 @@
+{
+  "name": "jumping-into-toy-basket",
+  "description": "Mochi terlonjak kaget dari ujung kasur, melompat tinggi lalu jatuh pelan ke dalam keranjang mainan di lantai dengan bunyi 'bruk'; bulunya mengembang semua seperti bola bulu oranye, hanya kepala dan telinganya yang menyembul dari keranjang.",
+  "characters": [
+    "mochi"
+  ],
+  "scenes": [
+    {
+      "episodeId": "kebelet-pipis-tengah-malam-mamas-takut-g-dff5",
+      "scene": 3
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-16T04:20:11.294Z",
+  "updated": "2026-12-16T04:20:11.294Z"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "sipping-with-three-breaths",
+  "description": "Ibu memegang gelas air, minum seteguk pelan, lalu menjauhkan gelas dari mulut dan menarik napas di luar gelas; diulang tiga kali dengan tenang.",
+  "characters": [
+    "mother",
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "kenapa-rasulullah-minum-dengan-tiga-kali-48bc",
+      "scene": 3
+    },
+    {
+      "episodeId": "kenapa-rasulullah-minum-dengan-tiga-kali-48bc",
+      "scene": 4
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-14T14:12:46.168Z",
+  "updated": "2026-12-14T14:12:46.168Z"
+}

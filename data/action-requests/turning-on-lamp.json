@@ -1,0 +1,16 @@
+{
+  "name": "turning-on-lamp",
+  "description": "Ibu berdiri di dekat dinding ruang tamu, menekan sakelar lampu 'klik', lalu lampu ruang tamu menyala pelan dengan cahaya kuning hangat dan ruangan yang tadinya remang menjadi terang lembut.",
+  "characters": [
+    "mother"
+  ],
+  "scenes": [
+    {
+      "episodeId": "kebelet-pipis-tengah-malam-mamas-takut-g-dff5",
+      "scene": 9
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-16T04:20:11.294Z",
+  "updated": "2026-12-16T04:20:11.294Z"
+}

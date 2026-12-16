@@ -1,0 +1,16 @@
+{
+  "name": "picking-up-twig",
+  "description": "Mamas mundur selangkah dengan kaget, lalu membungkuk memungut ranting kecil dari tanah dan mengacungkannya pelan ke arah bunga.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "bzzz-ada-lebah-di-taman-mamas-takut-ibu--f8bb",
+      "scene": 2
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-16T04:21:29.920Z",
+  "updated": "2026-12-16T04:21:29.920Z"
+}
