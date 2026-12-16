@@ -156,6 +156,8 @@ export interface JourneyPost {
   visuals?: string[];
   /** Picture file per beat in the post's folder, null while not drawn. */
   illustrations?: (string | null)[];
+  /** What the doodle scenes were written for (see animationKey); other than now = write them again. */
+  animationKey?: string;
   /** Files in data/journey/<id>/. */
   files?: { reel?: string; slides?: string[]; carouselZip?: string };
   posted?: Partial<Record<JourneyPlatform, { at: string; url?: string }>>;

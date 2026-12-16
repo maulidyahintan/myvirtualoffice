@@ -37,6 +37,8 @@ export const paths = {
   audio: () => path.join(rootDir(), 'packages', 'video', 'public', 'audio'),
   musik: () => path.join(rootDir(), 'packages', 'video', 'public', 'musik'),
   prompts: () => path.join(rootDir(), 'packages', 'agents', 'prompts'),
+  /** The doodle library and example scenes of tasnie.journey's Motlab animations. */
+  doodle: () => path.join(rootDir(), 'packages', 'agents', 'motlab', 'doodle'),
 };
 
 function ensure(dir: string) {

@@ -29,3 +29,4 @@ export * from './retentionReport.ts';
 export * from './compilationBridge.ts';
 export * from './journey.ts';
 export * from './journeyStore.ts';
+export * from './journeyAnimation.ts';
