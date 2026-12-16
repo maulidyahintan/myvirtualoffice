@@ -1,0 +1,16 @@
+{
+  "name": "digging-pot-with-spoon",
+  "description": "Mamas berjongkok di depan pot kecil, mengangkat sendok kecil dan mengarahkannya ke tanah pot seolah siap menggali, ujung sendok baru menyentuh permukaan tanah.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "biji-kacang-mamas-tidak-tumbuh-tumbuh-si-d85b",
+      "scene": 3
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-16T09:14:58.073Z",
+  "updated": "2026-12-16T09:14:58.073Z"
+}

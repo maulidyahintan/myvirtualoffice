@@ -1,0 +1,16 @@
+{
+  "name": "climbing-off-bed-carefully",
+  "description": "Mamas turun pelan-pelan dari kasur sambil memegang ujung selimut, badan sedikit membungkuk hati-hati, menoleh ke kiri dan kanan.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa",
+      "scene": 3
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-16T09:14:58.104Z",
+  "updated": "2026-12-16T09:14:58.104Z"
+}

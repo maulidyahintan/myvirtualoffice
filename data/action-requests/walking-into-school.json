@@ -1,0 +1,16 @@
+{
+  "name": "walking-into-school",
+  "description": "Mamas memakai tas sekolah, menoleh sebentar ke Ibu sambil tersenyum, lalu berbalik dan berjalan masuk melewati gerbang sekolah dengan langkah mantap dan dada tegak.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59",
+      "scene": 4
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-16T09:14:58.085Z",
+  "updated": "2026-12-16T09:14:58.085Z"
+}
