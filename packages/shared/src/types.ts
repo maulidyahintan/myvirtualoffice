@@ -469,6 +469,8 @@ export interface AppConfig {
   dailyResearch?: DailyResearch;
   /** One digital product a day (Produk page); default on at 09:00. */
   dailyProduct?: { active: boolean; time: string };
+  /** tasnie.journey posts researched and written each day (Journey page); off until the owner turns it on. */
+  dailyJourney?: { active: boolean; time: string; perDay: number };
   /** Publish schedule plan from Channel Manager (owner can edit); basis for default schedule when approving video. */
   publishPlan?: PublishPlan;
   /** Voice effect per speaker (overrides DEFAULT_CHARACTER_VOICE). */

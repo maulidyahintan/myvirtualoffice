@@ -1,0 +1,93 @@
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import { afterAll, beforeEach, describe, expect, it, vi } from 'vitest';
+
+const root = fs.mkdtempSync(path.join(os.tmpdir(), 'kantor-journey-daily-'));
+process.env.KANTOR_ROOT = root;
+const config = (dailyJourney?: object) => fs.writeFileSync(path.join(root, 'kantor.config.json'), JSON.stringify({ timeZone: 'Asia/Jakarta', dailyJourney }));
+config();
+
+const makeJourneyPosts = vi.fn();
+const voiceJourney = vi.fn();
+const renderJourney = vi.fn();
+vi.mock('./journey.ts', () => ({ makeJourneyPosts: (n: number) => makeJourneyPosts(n) }));
+vi.mock('./journeyVoice.ts', () => ({ voiceJourney: (id: string) => voiceJourney(id) }));
+vi.mock('./journeyRender.ts', () => ({ renderJourney: (id: string) => renderJourney(id) }));
+
+const { postsPerDay, produceJourney, readDailyJourneyState, runDailyJourneyIfDue } = await import('./journeyDaily.ts');
+
+afterAll(() => {
+  vi.useRealTimers();
+  fs.rmSync(root, { recursive: true, force: true });
+});
+
+beforeEach(() => {
+  vi.clearAllMocks();
+  vi.spyOn(console, 'log').mockImplementation(() => undefined);
+  fs.rmSync(path.join(root, 'data'), { recursive: true, force: true });
+  fs.mkdirSync(path.join(root, 'data'));
+  // 10:00 in Jakarta
+  vi.useFakeTimers({ now: new Date('2026-12-16T03:00:00Z') });
+});
+
+describe('postsPerDay', () => {
+  it('keeps the count between one and the daily maximum', () => {
+    expect(postsPerDay(undefined)).toBe(1);
+    expect(postsPerDay(0)).toBe(1);
+    expect(postsPerDay(2)).toBe(2);
+    expect(postsPerDay(9)).toBe(3);
+    expect(postsPerDay(Number.NaN)).toBe(1);
+  });
+});
+
+describe('runDailyJourneyIfDue', () => {
+  it('does nothing while the daily job is off', async () => {
+    config();
+    await runDailyJourneyIfDue();
+    expect(makeJourneyPosts).not.toHaveBeenCalled();
+  });
+
+  it("writes the day's posts once after the set time", async () => {
+    config({ active: true, time: '08:00', perDay: 2 });
+    makeJourneyPosts.mockResolvedValue([{ id: 'journey-a' }, { id: 'journey-b' }]);
+
+    await runDailyJourneyIfDue();
+    await runDailyJourneyIfDue();
+
+    expect(makeJourneyPosts).toHaveBeenCalledTimes(1);
+    expect(makeJourneyPosts).toHaveBeenCalledWith(2);
+    expect(readDailyJourneyState()).toEqual({ date: '2026-12-16', result: 'ok', postIds: ['journey-a', 'journey-b'] });
+  });
+
+  it('waits before the set time', async () => {
+    config({ active: true, time: '11:00', perDay: 1 });
+    await runDailyJourneyIfDue();
+    expect(makeJourneyPosts).not.toHaveBeenCalled();
+  });
+
+  it('records a failure and does not retry it the same day', async () => {
+    config({ active: true, time: '08:00', perDay: 1 });
+    makeJourneyPosts.mockRejectedValue(new Error('agen gagal'));
+
+    await expect(runDailyJourneyIfDue()).rejects.toThrow('agen gagal');
+    await runDailyJourneyIfDue();
+
+    expect(makeJourneyPosts).toHaveBeenCalledTimes(1);
+    expect(readDailyJourneyState()).toEqual({ date: '2026-12-16', result: 'failed', message: 'agen gagal' });
+  });
+});
+
+describe('produceJourney', () => {
+  it('renders once every beat is voiced', async () => {
+    voiceJourney.mockResolvedValue({ status: 'rendering' });
+    await produceJourney('journey-a');
+    expect(renderJourney).toHaveBeenCalledWith('journey-a');
+  });
+
+  it('does not render while voices are missing', async () => {
+    voiceJourney.mockResolvedValue({ status: 'failed', note: 'Jatah habis' });
+    await produceJourney('journey-a');
+    expect(renderJourney).not.toHaveBeenCalled();
+  });
+});

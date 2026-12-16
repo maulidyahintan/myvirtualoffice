@@ -20,14 +20,21 @@
 //   npm run kantor -- harian           (riset & produk harian kalau sudah waktunya; dipanggil penjadwal)
 //   npm run kantor -- produk [jenis] [episode]  (buat satu produk digital: worksheet|poster|flashcards|storybook|bundle)
 //   npm run kantor -- harian-pasang    (pasang penjadwal macOS) | harian-lepas
+//   npm run kantor -- journey [jumlah]          (tasnie.journey: riset + tulis naskah renungan sekarang)
+//   npm run kantor -- journey-tulis <id>        (tulis ulang naskah journey, mengikuti catatan pemilik)
+//   npm run kantor -- journey-produksi <id>     (isi suara AI journey lalu render reel & carousel)
+//   npm run kantor -- journey-render <id>       (render ulang reel & carousel yang sudah bersuara)
 //   npm run kantor -- laporan
 //   npm run kantor -- status
 //   npm run kantor -- aksi-baru <nama> | aksi-setujui <nama> | aksi-tolak <nama>  (Pembuat Aksi: aksi baru yang diminta Sutradara)
 import './env.ts';
-import { CHAT_AGENTS, contentDuration, getEpisode, autoShortsCount, listEpisodes, setStatus, STATUS_LABEL, markDone, markBusy, addChatMessage, type ChatAgent, aiJobMarker, isBusy, shortsSplitMarker, parseSceneSelection, PRODUCT_TYPES } from '@kantor/shared';
+import { CHAT_AGENTS, contentDuration, getEpisode, autoShortsCount, listEpisodes, setStatus, STATUS_LABEL, markDone, markBusy, addChatMessage, type ChatAgent, aiJobMarker, isBusy, shortsSplitMarker, parseSceneSelection, PRODUCT_TYPES, getJourneyPost, setJourneyStatus } from '@kantor/shared';
 import { replyToChat } from './chat.ts';
 import { uninstallScheduler, installScheduler, runDailyResearchIfDue } from './automation.ts';
 import { makeProduct, redrawProduct, runDailyProductIfDue } from './productMaker.ts';
+import { makeJourneyPosts, writeJourney } from './journey.ts';
+import { postsPerDay, produceJourney, runDailyJourneyIfDue } from './journeyDaily.ts';
+import { renderJourney } from './journeyRender.ts';
 import { shortFromScenes, splitIntoShorts } from './shorts.ts';
 import {
   regenerateMetadata,
@@ -81,7 +88,18 @@ async function main() {
     case 'harian':
       await collectMetricsIfDue();
       await runDailyResearchIfDue();
-      return runDailyProductIfDue();
+      await runDailyProductIfDue();
+      return runDailyJourneyIfDue();
+    case 'journey':
+      return runMarked('journey', () => makeJourneyPosts(postsPerDay(Number(arg1) || undefined)));
+    case 'journey-tulis':
+    case 'journey-write':
+      return runMarked(`journey-${need(arg1)}`, () => writeJourney(arg1!));
+    case 'journey-produksi':
+    case 'journey-produce':
+      return runMarked(`journey-${need(arg1)}`, () => produceJourney(arg1!));
+    case 'journey-render':
+      return runMarked(`journey-${need(arg1)}`, () => renderJourney(arg1!));
     case 'produk-gambar-ulang':
     case 'product-redraw':
       return void (await redrawProduct(need(arg1)));
@@ -285,5 +303,7 @@ main().catch((e: unknown) => {
       /* episode mungkin tidak ada */
     }
   }
+  // a journey post stuck mid-step would look busy forever on the dashboard: show it failed, with the reason
+  if (cmd?.startsWith('journey-') && arg1 && getJourneyPost(arg1)) setJourneyStatus(arg1, 'failed', cmd, pesan.slice(0, 300));
   process.exit(1);
 });
