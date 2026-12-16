@@ -18,6 +18,23 @@ export interface AgentSpec<S extends z.ZodType> {
   mcpTools?: string[];
   maxTurns?: number;
   onProgress?: (pesan: string) => void;
+  /** Which guidelines the agent works under: the children's channel (default) or tasnie.journey. */
+  guide?: AgentGuide;
+}
+
+/** The content line an agent works for; each has its own guidelines file in packages/agents/prompts. */
+export type AgentGuide = 'channel' | 'journey';
+
+const GUIDE_FILE: Record<AgentGuide, string> = { channel: 'pedoman-channel', journey: 'pedoman-journey' };
+
+/**
+ * The system prompt of one agent: its role, then the guidelines of its content line. Only the children's channel
+ * has drawn characters, so only it gets the character guide.
+ */
+export function systemPromptFor(peran: string, guide: AgentGuide, readPrompt: (name: string) => string, characters: () => string): string {
+  const parts = [readPrompt(peran), '---', readPrompt(GUIDE_FILE[guide])];
+  if (guide === 'channel') parts.push(characters());
+  return parts.join('\n\n');
 }
 
 function bacaPrompt(nama: string) {
@@ -25,7 +42,7 @@ function bacaPrompt(nama: string) {
 }
 
 export async function runAgent<S extends z.ZodType>(spec: AgentSpec<S>): Promise<z.infer<S>> {
-  const systemPrompt = [bacaPrompt(spec.peran), '---', bacaPrompt('pedoman-channel'), characterGuide(loadConfig())].join('\n\n');
+  const systemPrompt = systemPromptFor(spec.peran, spec.guide ?? 'channel', bacaPrompt, () => characterGuide(loadConfig()));
   const tools = spec.tools ?? [];
   const allowed = [...tools, ...(spec.mcpTools ?? [])];
 

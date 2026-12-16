@@ -1,0 +1,158 @@
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import { afterAll, beforeEach, describe, expect, it, vi } from 'vitest';
+
+const root = fs.mkdtempSync(path.join(os.tmpdir(), 'kantor-journey-agents-'));
+process.env.KANTOR_ROOT = root;
+fs.writeFileSync(path.join(root, 'kantor.config.json'), JSON.stringify({ maxAutoRevisions: 2 }));
+
+const runAgent = vi.fn();
+vi.mock('./run-agent.ts', () => ({ runAgent: (spec: unknown) => runAgent(spec) }));
+
+const { createJourneyPost, makeJourneyPosts, writeJourney } = await import('./journey.ts');
+const { getJourneyPost, listJourneyPosts, JOURNEY_THEMES } = await import('@kantor/shared');
+const { JourneyScriptSchema } = await import('./schemas.ts');
+
+afterAll(() => fs.rmSync(root, { recursive: true, force: true }));
+
+const words = (n: number) => Array.from({ length: n }, (_, i) => `kata${i}`).join(' ');
+
+/** A script that follows the format (about a minute of narration). */
+const goodScript = () => ({
+  title: 'Saat kamu lelah',
+  beats: [
+    { kind: 'hook', narration: words(25), onScreen: 'Kalau hari ini kamu capek…' },
+    { kind: 'verse', narration: words(40), onScreen: 'Maryam pun pernah begitu', arabic: 'يَا لَيْتَنِي', source: 'QS. Maryam: 23' },
+    { kind: 'step', narration: words(30), onScreen: 'Satu langkah kecil' },
+    { kind: 'cta', narration: words(25), onScreen: 'Kirim ke sahabatmu' },
+  ],
+  evidences: [{ text: 'Kisah Maryam', source: 'QS. Maryam: 23–26' }],
+  slides: [
+    { kind: 'cover', body: 'Kalau kamu lelah…' },
+    { kind: 'body', body: 'Menangis bukan berarti lemah iman' },
+    { kind: 'verse', body: 'Maryam pun pernah begitu', source: 'QS. Maryam: 23' },
+    { kind: 'cta', body: 'Simpan & kirim' },
+  ],
+  caption: 'Untuk kamu yang sedang lelah.',
+  hashtags: ['renungan', 'pengingatdiri', 'kisahmaryam', 'ujianhidup', 'muslimah'],
+  shortTitle: 'Saat kamu lelah pura-pura kuat',
+});
+
+const approved = { decision: 'approved', shariaScore: 9, shareScore: 8, notes: [] };
+const revise = { decision: 'revise', shariaScore: 9, shareScore: 5, notes: ['Hook kurang menyentuh'] };
+
+/** Answers each agent call by its role, in turn. */
+function agentAnswers(byRole: Record<string, unknown[]>) {
+  runAgent.mockImplementation(async (spec: { peran: string }) => {
+    const next = byRole[spec.peran]?.shift();
+    if (next === undefined) throw new Error(`no answer left for ${spec.peran}`);
+    return next;
+  });
+}
+
+const idea = { theme: JOURNEY_THEMES[0], feeling: 'capek pura-pura kuat', angle: 'Maryam', evidence: 'QS. Maryam: 23–26' };
+
+beforeEach(() => {
+  runAgent.mockReset();
+  for (const post of listJourneyPosts()) fs.rmSync(path.join(root, 'data', 'journey', `${post.id}.json`));
+});
+
+describe('JourneyScriptSchema', () => {
+  it('accepts a script in the expected shape', () => {
+    expect(JourneyScriptSchema.safeParse(goodScript()).success).toBe(true);
+  });
+
+  it('rejects a script without evidence', () => {
+    expect(JourneyScriptSchema.safeParse({ ...goodScript(), evidences: [] }).success).toBe(false);
+  });
+});
+
+describe('writeJourney', () => {
+  it('writes under the journey guidelines and waits for the owner once the reviewer approves', async () => {
+    const post = createJourneyPost(idea);
+    agentAnswers({ 'journey-penulis': [goodScript()], 'journey-reviewer': [approved] });
+
+    const done = await writeJourney(post.id);
+
+    expect(done.status).toBe('needs_script_approval');
+    expect(done.script?.title).toBe('Saat kamu lelah');
+    expect(runAgent.mock.calls.every(([spec]) => spec.guide === 'journey')).toBe(true);
+  });
+
+  it('sends a script that breaks the format back to the writer before any review', async () => {
+    const post = createJourneyPost(idea);
+    const tooShort = { ...goodScript(), beats: goodScript().beats.map((b) => ({ ...b, narration: 'pendek' })) };
+    agentAnswers({ 'journey-penulis': [tooShort, goodScript()], 'journey-reviewer': [approved] });
+
+    await writeJourney(post.id);
+
+    const roles = runAgent.mock.calls.map(([spec]) => spec.peran);
+    expect(roles).toEqual(['journey-penulis', 'journey-penulis', 'journey-reviewer']);
+    expect(runAgent.mock.calls[1][0].prompt).toContain('Naskah belum sesuai format');
+  });
+
+  it("passes the reviewer's notes to the next round", async () => {
+    const post = createJourneyPost(idea);
+    agentAnswers({ 'journey-penulis': [goodScript(), goodScript()], 'journey-reviewer': [revise, approved] });
+
+    await writeJourney(post.id);
+
+    expect(runAgent.mock.calls[2][0].prompt).toContain('Hook kurang menyentuh');
+  });
+
+  it('hands over to the owner with the notes when revisions run out', async () => {
+    const post = createJourneyPost(idea);
+    agentAnswers({ 'journey-penulis': [goodScript(), goodScript(), goodScript()], 'journey-reviewer': [revise, revise, revise] });
+
+    const done = await writeJourney(post.id);
+
+    expect(done.status).toBe('needs_script_approval');
+    expect(done.note).toContain('Batas revisi otomatis');
+  });
+
+  it("follows the owner's feedback first and clears it afterwards", async () => {
+    const post = createJourneyPost(idea);
+    fs.writeFileSync(path.join(root, 'data', 'journey', `${post.id}.json`), JSON.stringify({ ...post, feedback: 'Pakai kisah Nabi Yunus' }));
+    agentAnswers({ 'journey-penulis': [goodScript()], 'journey-reviewer': [approved] });
+
+    await writeJourney(post.id);
+
+    expect(runAgent.mock.calls[0][0].prompt).toContain('Pakai kisah Nabi Yunus');
+    expect(getJourneyPost(post.id)?.feedback).toBeUndefined();
+  });
+
+  it('refuses a post that does not exist', async () => {
+    await expect(writeJourney('journey-none')).rejects.toThrow('tidak ditemukan');
+  });
+});
+
+describe('makeJourneyPosts', () => {
+  it('researches the next theme and writes each idea', async () => {
+    agentAnswers({
+      'journey-riset': [{ ideas: [{ feeling: 'lelah', angle: 'Maryam', evidence: 'QS. Maryam: 23' }] }],
+      'journey-penulis': [goodScript()],
+      'journey-reviewer': [approved],
+    });
+
+    const posts = await makeJourneyPosts(1);
+
+    expect(posts).toHaveLength(1);
+    expect(posts[0].idea.theme).toBe(JOURNEY_THEMES[0]);
+    expect(runAgent.mock.calls[0][0].prompt).toContain(`Tema: ${JOURNEY_THEMES[0]}`);
+  });
+
+  it('marks a post failed and keeps going when its writing fails', async () => {
+    agentAnswers({
+      'journey-riset': [{ ideas: [{ feeling: 'a', angle: 'b', evidence: 'c' }, { feeling: 'd', angle: 'e', evidence: 'f' }] }],
+      'journey-penulis': [goodScript()],
+      'journey-reviewer': [approved],
+    });
+    vi.spyOn(console, 'error').mockImplementation(() => undefined);
+
+    const posts = await makeJourneyPosts(2);
+
+    expect(posts).toHaveLength(1);
+    expect(listJourneyPosts().map((p) => p.status).sort()).toEqual(['failed', 'needs_script_approval']);
+  });
+});

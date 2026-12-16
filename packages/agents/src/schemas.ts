@@ -1,5 +1,9 @@
 import { z } from 'zod';
 import { ACTIONS, HELD_ITEMS, EXPRESSIONS, FORMATS, SCENE_TYPES, CHARACTERS, BACKGROUNDS, SCENE_PROPS, MOODS, AGE_GROUPS, MAX_VOICE_TONE_CHARS } from '@kantor/shared/constants';
+import { JOURNEY_BEAT_KINDS, JOURNEY_SLIDES, MAX_JOURNEY_PER_DAY } from '@kantor/shared/journey';
+
+/** Ideas asked of the journey research at once: enough for the busiest day setting. */
+const MAX_JOURNEY_IDEAS = MAX_JOURNEY_PER_DAY;
 
 const speaker = z.enum([...CHARACTERS, 'narrator']);
 
@@ -174,4 +178,49 @@ export const SingleSceneSchema = z.object({ scene: SceneSchema });
 /** Scene illustrator rewriting one picture description from the owner's note. */
 export const IllustrationPromptSchema = z.object({
   prompt: z.string().describe('English picture description, no people or faces'),
+});
+
+// ---------------------------------------------------------------- tasnie.journey
+
+export const JourneyIdeaSchema = z.object({
+  feeling: z.string().describe("the viewer's feeling or situation in their own words, e.g. 'capek jadi tempat curhat semua orang'"),
+  angle: z.string().describe('the calming, non-cliché angle of the reflection'),
+  evidence: z.string().describe('the one verse, authentic hadith or Quranic story it rests on, with its exact source'),
+});
+
+export const JourneyResearchSchema = z.object({
+  ideas: z.array(JourneyIdeaSchema).min(1).max(MAX_JOURNEY_IDEAS),
+});
+
+const JourneyBeatSchema = z.object({
+  kind: z.enum(JOURNEY_BEAT_KINDS),
+  narration: z.string().describe('spoken by the AI voice; for a verse only its meaning in Indonesian, never Arabic letters'),
+  onScreen: z.string().describe('big on-screen text, at most 14 words'),
+  arabic: z.string().optional().describe('Arabic text of the verse/hadith/prayer with harakat (shown, not spoken)'),
+  source: z.string().optional().describe('exact source, e.g. "QS. Maryam: 23"'),
+});
+
+const JourneySlideSchema = z.object({
+  kind: z.enum(['cover', 'body', 'verse', 'cta']),
+  title: z.string().optional(),
+  body: z.string(),
+  arabic: z.string().optional(),
+  source: z.string().optional(),
+});
+
+export const JourneyScriptSchema = z.object({
+  title: z.string(),
+  beats: z.array(JourneyBeatSchema).min(3).max(10),
+  evidences: z.array(z.object({ text: z.string(), source: z.string() })).min(1),
+  slides: z.array(JourneySlideSchema).min(JOURNEY_SLIDES.min).max(JOURNEY_SLIDES.max),
+  caption: z.string().describe('caption body without hashtags, ending with the call to save and share'),
+  hashtags: z.array(z.string()).min(5).max(20).describe('without the # sign'),
+  shortTitle: z.string().max(90).describe('YouTube Shorts title, at most 80 characters'),
+});
+
+export const JourneyReviewSchema = z.object({
+  decision: z.enum(['approved', 'revise']),
+  shariaScore: z.number().int().min(1).max(10),
+  shareScore: z.number().int().min(1).max(10),
+  notes: z.array(z.string()),
 });

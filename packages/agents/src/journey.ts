@@ -1,0 +1,149 @@
+// tasnie.journey: research and writing of reflections for adults. Each post is researched from a rotating theme,
+// written by the journey writer, checked against the format and reviewed (sharia + share potential) with automatic
+// revisions, then waits for the owner to check its sources before it is voiced and rendered.
+import {
+  getJourneyPost,
+  journeyId,
+  journeyScriptProblems,
+  listJourneyPosts,
+  loadConfig,
+  nextJourneyTheme,
+  saveJourneyPost,
+  setJourneyStatus,
+  updateJourneyPost,
+  type JourneyIdea,
+  type JourneyPost,
+} from '@kantor/shared';
+import { runAgent } from './run-agent.ts';
+import { JourneyResearchSchema, JourneyReviewSchema, JourneyScriptSchema } from './schemas.ts';
+
+const RESEARCH_MAX_TURNS = 20;
+const WRITE_MAX_TURNS = 4;
+/** Recent posts shown to the research so it doesn't repeat an angle or evidence. */
+const RECENT_POSTS_FOR_RESEARCH = 20;
+
+const progress = (id: string | undefined, role: string) => (message: string) => console.log(`[${role}${id ? ` ${id}` : ''}] ${message}`);
+
+/** A new post waiting to be written. */
+export function createJourneyPost(idea: JourneyIdea, now = Date.now()): JourneyPost {
+  const time = new Date(now).toISOString();
+  return saveJourneyPost({
+    id: journeyId(idea.theme, now),
+    status: 'idea',
+    created: time,
+    updated: time,
+    idea,
+    log: [{ time, by: 'riset', message: `Ide: ${idea.feeling}` }],
+  });
+}
+
+/** Research `count` ideas for the next theme in the rotation and save them as posts. */
+export async function researchJourney(count: number): Promise<JourneyPost[]> {
+  const posts = listJourneyPosts();
+  const theme = nextJourneyTheme(posts.map((p) => p.idea.theme));
+  const recent = posts
+    .slice(0, RECENT_POSTS_FOR_RESEARCH)
+    .map((p) => `- [${p.idea.theme}] ${p.idea.feeling} — ${p.idea.evidence}`)
+    .join('\n');
+  const result = await runAgent({
+    peran: 'journey-riset',
+    guide: 'journey',
+    schema: JourneyResearchSchema,
+    tools: ['WebSearch', 'WebFetch'],
+    maxTurns: RESEARCH_MAX_TURNS,
+    onProgress: progress(undefined, 'journey-riset'),
+    prompt: [
+      `Tanggal hari ini: ${new Date().toISOString().slice(0, 10)}.`,
+      `Tema: ${theme}`,
+      recent ? `Postingan yang sudah pernah dibuat (jangan diulang):\n${recent}` : '',
+      `Usulkan ${count} ide renungan untuk tema ini, masing-masing dengan dalil yang berbeda.`,
+    ]
+      .filter(Boolean)
+      .join('\n\n'),
+  });
+  return result.ideas.slice(0, count).map((idea, i) => createJourneyPost({ theme, ...idea }, Date.now() + i));
+}
+
+/** The writer's prompt for one round: the idea, the last script and the notes to follow. */
+function writerPrompt(post: JourneyPost, feedback: string): string {
+  return [
+    `Ide renungan:\n${JSON.stringify(post.idea, null, 2)}`,
+    post.script ? `Naskah sebelumnya:\n${JSON.stringify(post.script, null, 2)}` : '',
+    feedback,
+    'Tulis naskah lengkapnya.',
+  ]
+    .filter(Boolean)
+    .join('\n\n');
+}
+
+/**
+ * Write a post: writer → format check → reviewer, revised automatically up to the configured number of rounds.
+ * The owner's feedback, when given, comes first. Ends waiting for the owner's check of the script.
+ */
+export async function writeJourney(id: string): Promise<JourneyPost> {
+  const maxRounds = loadConfig().maxAutoRevisions;
+  let post = getJourneyPost(id);
+  if (!post) throw new Error(`Postingan journey ${id} tidak ditemukan`);
+  let feedback = post.feedback ? `Catatan dari pemilik (WAJIB diikuti):\n${post.feedback}` : '';
+
+  for (let round = 0; round <= maxRounds; round++) {
+    setJourneyStatus(id, 'writing', 'penulis', round === 0 ? 'Mulai menulis naskah' : `Revisi otomatis ke-${round}`);
+    const script = await runAgent({
+      peran: 'journey-penulis',
+      guide: 'journey',
+      schema: JourneyScriptSchema,
+      maxTurns: WRITE_MAX_TURNS,
+      onProgress: progress(id, 'journey-penulis'),
+      prompt: writerPrompt(post, feedback),
+    });
+    post = updateJourneyPost(id, (p) => {
+      p.script = script;
+    });
+
+    // a script that breaks the format goes back to the writer before spending a review on it
+    const problems = journeyScriptProblems(script);
+    if (problems.length && round < maxRounds) {
+      feedback = `Naskah belum sesuai format (perbaiki semua):\n- ${problems.join('\n- ')}`;
+      continue;
+    }
+
+    const review = await runAgent({
+      peran: 'journey-reviewer',
+      guide: 'journey',
+      schema: JourneyReviewSchema,
+      maxTurns: WRITE_MAX_TURNS,
+      onProgress: progress(id, 'journey-reviewer'),
+      prompt: [`Ide:\n${JSON.stringify(post.idea, null, 2)}`, `Naskah:\n${JSON.stringify(script, null, 2)}`, problems.length ? `Masalah format yang masih ada:\n- ${problems.join('\n- ')}` : '', 'Periksa naskah ini.']
+        .filter(Boolean)
+        .join('\n\n'),
+    });
+    post = updateJourneyPost(id, (p) => {
+      p.review = review;
+    });
+    if (review.decision === 'approved') break;
+    feedback = `Catatan reviewer (perbaiki semua):\n- ${review.notes.join('\n- ')}`;
+  }
+
+  updateJourneyPost(id, (p) => {
+    p.feedback = undefined;
+  });
+  const approved = post.review?.decision === 'approved';
+  return setJourneyStatus(id, 'needs_script_approval', 'orchestrator', approved ? 'Naskah siap diperiksa' : 'Batas revisi otomatis tercapai — periksa catatan reviewer');
+}
+
+/** Research and write `count` posts now (the daily job and the dashboard's "make now" button). */
+export async function makeJourneyPosts(count: number): Promise<JourneyPost[]> {
+  const posts = await researchJourney(count);
+  const written: JourneyPost[] = [];
+  for (const post of posts) {
+    try {
+      written.push(await writeJourney(post.id));
+    } catch (error) {
+      // one failed post must not stop the others; the reason stays on the post for the owner
+      const message = error instanceof Error ? error.message : String(error);
+      setJourneyStatus(post.id, 'failed', 'penulis', `Gagal menulis: ${message.slice(0, 300)}`);
+      console.error(`Journey ${post.id} gagal ditulis: ${message}`);
+    }
+  }
+  return written;
+}
