@@ -21,6 +21,7 @@
 //   npm run kantor -- produk [jenis] [episode]  (buat satu produk digital: worksheet|poster|flashcards|storybook|bundle)
 //   npm run kantor -- harian-pasang    (pasang penjadwal macOS) | harian-lepas
 //   npm run kantor -- journey [jumlah]          (tasnie.journey: riset + tulis naskah renungan sekarang)
+//   npm run kantor -- journey-ide [n]          (usulkan n ide journey; menunggu dipilih di kolom Ide)
 //   npm run kantor -- journey-tulis <id>        (tulis ulang naskah journey, mengikuti catatan pemilik)
 //   npm run kantor -- journey-produksi <id>     (isi suara AI journey lalu render reel & carousel)
 //   npm run kantor -- journey-render <id>       (render ulang reel & carousel yang sudah bersuara)
@@ -34,7 +35,7 @@ import { CHAT_AGENTS, contentDuration, getEpisode, autoShortsCount, listEpisodes
 import { replyToChat } from './chat.ts';
 import { uninstallScheduler, installScheduler, runDailyResearchIfDue } from './automation.ts';
 import { makeProduct, redrawProduct, runDailyProductIfDue } from './productMaker.ts';
-import { makeJourneyPosts, writeJourney } from './journey.ts';
+import { makeJourneyPosts, researchJourney, writeJourney } from './journey.ts';
 import { postsPerDay, produceJourney, runDailyJourneyIfDue } from './journeyDaily.ts';
 import { renderJourney } from './journeyRender.ts';
 import { illustrateJourney } from './journeyIllustrate.ts';
@@ -96,6 +97,9 @@ async function main() {
       return runDailyJourneyIfDue();
     case 'journey':
       return runMarked('journey', () => makeJourneyPosts(postsPerDay(Number(arg1) || undefined)));
+    case 'journey-ide':
+    case 'journey-ideas':
+      return runMarked('journey', () => researchJourney(postsPerDay(Number(arg1) || undefined)));
     case 'journey-tulis':
     case 'journey-write':
       return runMarked(`journey-${need(arg1)}`, () => writeJourney(arg1!));

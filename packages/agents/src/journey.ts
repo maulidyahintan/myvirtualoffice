@@ -2,13 +2,12 @@
 // written by the journey writer, checked against the format and reviewed (sharia + share potential) with automatic
 // revisions, then waits for the owner to check its sources before it is voiced and rendered.
 import {
+  createJourneyIdeaPost,
   getJourneyPost,
-  journeyId,
   journeyScriptProblems,
   listJourneyPosts,
   loadConfig,
   nextJourneyTheme,
-  saveJourneyPost,
   setJourneyStatus,
   updateJourneyPost,
   type JourneyIdea,
@@ -26,15 +25,7 @@ const progress = (id: string | undefined, role: string) => (message: string) => 
 
 /** A new post waiting to be written. */
 export function createJourneyPost(idea: JourneyIdea, now = Date.now()): JourneyPost {
-  const time = new Date(now).toISOString();
-  return saveJourneyPost({
-    id: journeyId(idea.theme, now),
-    status: 'idea',
-    created: time,
-    updated: time,
-    idea,
-    log: [{ time, by: 'riset', message: `Ide: ${idea.feeling}` }],
-  });
+  return createJourneyIdeaPost(idea, 'riset', now);
 }
 
 /** Research `count` ideas for the next theme in the rotation and save them as posts. */

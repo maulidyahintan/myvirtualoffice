@@ -388,14 +388,14 @@ export interface DailyJourneySettings {
   active: boolean;
   /** "HH:MM" local time after which the day's posts are written. */
   time: string;
-  /** Posts written per day. */
+  /** Ideas proposed per day (they wait in the Ide column for the owner to pick). */
   perDay: number;
 }
 
-export const DEFAULT_DAILY_JOURNEY: DailyJourneySettings = { active: false, time: '08:00', perDay: 1 };
+export const DEFAULT_DAILY_JOURNEY: DailyJourneySettings = { active: false, time: '08:00', perDay: 2 };
 export const MAX_JOURNEY_PER_DAY = 3;
 
-/** Whether today's posts should be written now (local date and time as "YYYY-MM-DD" and "HH:MM"). */
+/** Whether today's ideas should be proposed now (local date and time as "YYYY-MM-DD" and "HH:MM"). */
 export function isDailyJourneyDue(settings: DailyJourneySettings, localDate: string, localTime: string, lastMadeDate: string | undefined): boolean {
   return settings.active && localTime >= settings.time && lastMadeDate !== localDate;
 }

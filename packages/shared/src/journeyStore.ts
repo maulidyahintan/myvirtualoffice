@@ -3,7 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { paths, writeJsonAtomic } from './store.ts';
-import type { JourneyPost, JourneyStatus } from './journey.ts';
+import { journeyId, type JourneyIdea, type JourneyPost, type JourneyStatus } from './journey.ts';
 
 
 const journeyDir = () => {
@@ -59,4 +59,10 @@ export function setJourneyStatus(id: string, status: JourneyStatus, by: string, 
 export function deleteJourneyPost(id: string): void {
   fs.rmSync(path.join(journeyDir(), path.basename(id)), { recursive: true, force: true });
   fs.rmSync(path.join(journeyDir(), `${path.basename(id)}.json`), { force: true });
+}
+
+/** Save a new idea as a post waiting in the Ide column; `by` is who proposed it (research or the owner). */
+export function createJourneyIdeaPost(idea: JourneyIdea, by: string, now = Date.now()): JourneyPost {
+  const time = new Date(now).toISOString();
+  return saveJourneyPost({ id: journeyId(idea.theme, now), status: 'idea', created: time, updated: time, idea, log: [{ time, by, message: `Ide: ${idea.feeling}` }] });
 }
