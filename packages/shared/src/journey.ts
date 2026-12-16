@@ -1,0 +1,335 @@
+// tasnie.journey: a second content line of short reflections (renungan) for adults, separate from the children's
+// channel. Each post is one script made into a 9:16 reel with a calm AI voice and a 4:5 carousel, posted by hand
+// on Instagram, TikTok, YouTube Shorts and Facebook from a ready-to-post package. The pure helpers are
+// unit-tested and free of Node APIs so the video package can use them; the store is in journeyStore.ts.
+export const JOURNEY_HANDLE = '@tasnie.journey';
+
+export const JOURNEY_STATUSES = [
+  'idea',
+  'writing',
+  'needs_script_approval',
+  'voicing',
+  'rendering',
+  'needs_review',
+  'ready',
+  'posted',
+  'rejected',
+  'failed',
+] as const;
+export type JourneyStatus = (typeof JOURNEY_STATUSES)[number];
+
+export const JOURNEY_STATUS_LABEL: Record<JourneyStatus, string> = {
+  idea: 'Ide',
+  writing: 'Sedang ditulis…',
+  needs_script_approval: 'Periksa naskah',
+  voicing: 'Mengisi suara…',
+  rendering: 'Merender…',
+  needs_review: 'Tonton & setujui',
+  ready: 'Siap diposting',
+  posted: 'Sudah diposting',
+  rejected: 'Ditolak',
+  failed: 'Gagal',
+};
+
+/** Statuses an agent is working in: the post can't be changed meanwhile. */
+export const JOURNEY_BUSY_STATUSES: readonly JourneyStatus[] = ['writing', 'voicing', 'rendering'];
+
+export const JOURNEY_PLATFORMS = ['instagram', 'tiktok', 'youtube', 'facebook'] as const;
+export type JourneyPlatform = (typeof JOURNEY_PLATFORMS)[number];
+
+export const JOURNEY_PLATFORM_LABEL: Record<JourneyPlatform, string> = {
+  instagram: 'Instagram Reels',
+  tiktok: 'TikTok',
+  youtube: 'YouTube Shorts',
+  facebook: 'Facebook Reels',
+};
+
+/** Where the owner posts by hand on each platform. */
+export const JOURNEY_UPLOAD_URL: Record<JourneyPlatform, string> = {
+  instagram: 'https://www.instagram.com/',
+  tiktok: 'https://www.tiktok.com/upload',
+  youtube: 'https://studio.youtube.com/',
+  facebook: 'https://www.facebook.com/',
+};
+
+/** Parts of a reflection, in the order they usually come. */
+export const JOURNEY_BEAT_KINDS = ['hook', 'feeling', 'story', 'verse', 'step', 'cta'] as const;
+export type JourneyBeatKind = (typeof JOURNEY_BEAT_KINDS)[number];
+
+/** One spoken part of the reel: what the voice says and the shorter text shown on screen. */
+export interface JourneyBeat {
+  kind: JourneyBeatKind;
+  /** Spoken by the AI voice (for a verse: its meaning, never the Arabic). */
+  narration: string;
+  /** Shown big on screen; shorter than the narration. */
+  onScreen: string;
+  /** Arabic text of a verse or prayer, shown (not spoken). */
+  arabic?: string;
+  /** Source of the verse or hadith, e.g. "QS. Maryam: 23–26". */
+  source?: string;
+}
+
+export interface JourneyEvidence {
+  text: string;
+  source: string;
+}
+
+/** One carousel slide (4:5). */
+export interface JourneySlide {
+  kind: 'cover' | 'body' | 'verse' | 'cta';
+  title?: string;
+  body: string;
+  arabic?: string;
+  source?: string;
+}
+
+export interface JourneyScript {
+  title: string;
+  beats: JourneyBeat[];
+  evidences: JourneyEvidence[];
+  slides: JourneySlide[];
+  /** Caption body shared by every platform (the CTA to save & share included). */
+  caption: string;
+  hashtags: string[];
+  /** Short title for YouTube Shorts. */
+  shortTitle: string;
+}
+
+export interface JourneyReview {
+  decision: 'approved' | 'revise';
+  /** 1–10: sound and sourced. */
+  shariaScore: number;
+  /** 1–10: would an adult stop scrolling, save and send it on. */
+  shareScore: number;
+  notes: string[];
+}
+
+export interface JourneyIdea {
+  theme: string;
+  /** The feeling of the viewer the post speaks to, e.g. "lelah pura-pura kuat". */
+  feeling: string;
+  angle: string;
+  /** The verse, hadith or story it rests on, with its source. */
+  evidence: string;
+}
+
+export interface JourneyPost {
+  id: string;
+  status: JourneyStatus;
+  created: string;
+  updated: string;
+  idea: JourneyIdea;
+  script?: JourneyScript;
+  review?: JourneyReview;
+  /** The owner's notes for the next rewrite. */
+  feedback?: string;
+  note?: string;
+  /** Voice file per beat (relative to the post's folder), null while not made yet. */
+  audio?: (string | null)[];
+  /** Length of each beat's voice in seconds. */
+  audioSeconds?: (number | null)[];
+  /** Files in data/journey/<id>/. */
+  files?: { reel?: string; slides?: string[]; carouselZip?: string };
+  posted?: Partial<Record<JourneyPlatform, { at: string; url?: string }>>;
+  log: { time: string; by: string; message: string }[];
+}
+
+// ---------------------------------------------------------------- themes
+
+/** Themes the research rotates through, so a week of posts doesn't keep circling one feeling. */
+export const JOURNEY_THEMES = [
+  'lelah & ingin menyerah',
+  'overthinking & cemas masa depan',
+  'merasa jauh dari Allah',
+  'doa yang belum dikabulkan',
+  'kehilangan orang tersayang',
+  'rezeki & pekerjaan',
+  'pernikahan & keluarga',
+  'menjadi ibu',
+  'memaafkan & luka lama',
+  'istiqamah & futur',
+  'syukur di hari biasa',
+  'sabar dengan omongan orang',
+] as const;
+
+/** The theme to write next: the one used least recently, in the listed order on a tie. */
+export function nextJourneyTheme(recentFirst: readonly string[]): string {
+  const lastIndex = (theme: string) => {
+    const index = recentFirst.indexOf(theme);
+    return index === -1 ? Number.POSITIVE_INFINITY : index;
+  };
+  return [...JOURNEY_THEMES].sort((a, b) => lastIndex(b) - lastIndex(a))[0];
+}
+
+// ---------------------------------------------------------------- captions
+
+/** What each platform accepts (characters / hashtags). */
+export const JOURNEY_CAPTION_LIMITS: Record<JourneyPlatform, { maxChars: number; maxHashtags: number; maxTitleChars?: number }> = {
+  instagram: { maxChars: 2200, maxHashtags: 30 },
+  tiktok: { maxChars: 2200, maxHashtags: 10 },
+  youtube: { maxChars: 5000, maxHashtags: 15, maxTitleChars: 100 },
+  facebook: { maxChars: 5000, maxHashtags: 10 },
+};
+
+/** Hashtags each platform shows best with: fewer on TikTok and Facebook, where long lists look like spam. */
+const HASHTAGS_USED: Record<JourneyPlatform, number> = { instagram: 12, tiktok: 5, youtube: 5, facebook: 5 };
+
+/** "#Renungan" from "renungan", "#Renungan", or "# renungan islam". */
+export function normalizeHashtag(tag: string): string {
+  const words = tag.replace(/#/g, ' ').trim().split(/\s+/).filter(Boolean);
+  const joined = words.map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join('');
+  const clean = joined.replace(/[^\p{L}\p{N}_]/gu, '');
+  return clean ? `#${clean}` : '';
+}
+
+export interface PlatformCaption {
+  /** YouTube only. */
+  title?: string;
+  text: string;
+}
+
+/** The ready-to-paste caption for one platform: the shared caption, then that platform's share of hashtags. */
+export function platformCaption(platform: JourneyPlatform, script: Pick<JourneyScript, 'caption' | 'hashtags' | 'shortTitle'>): PlatformCaption {
+  const tags = [...new Set(script.hashtags.map(normalizeHashtag).filter(Boolean))].slice(0, HASHTAGS_USED[platform]);
+  const text = [script.caption.trim(), tags.join(' ')].filter(Boolean).join('\n\n');
+  if (platform !== 'youtube') return { text };
+  const title = script.shortTitle.includes('#Shorts') ? script.shortTitle : `${script.shortTitle.trim()} #Shorts`;
+  return { title, text };
+}
+
+/** What is wrong with a platform's caption (empty when it can be posted). */
+export function captionProblems(platform: JourneyPlatform, caption: PlatformCaption): string[] {
+  const limits = JOURNEY_CAPTION_LIMITS[platform];
+  const label = JOURNEY_PLATFORM_LABEL[platform];
+  const problems: string[] = [];
+  if (!caption.text.trim()) problems.push(`Caption ${label} kosong`);
+  if (caption.text.length > limits.maxChars) problems.push(`Caption ${label} paling banyak ${limits.maxChars} karakter (sekarang ${caption.text.length})`);
+  const hashtags = caption.text.match(/#[\p{L}\p{N}_]+/gu)?.length ?? 0;
+  if (hashtags > limits.maxHashtags) problems.push(`${label} paling banyak ${limits.maxHashtags} hashtag (sekarang ${hashtags})`);
+  if (limits.maxTitleChars !== undefined) {
+    const title = caption.title?.trim() ?? '';
+    if (!title) problems.push(`Judul ${label} kosong`);
+    else if (title.length > limits.maxTitleChars) problems.push(`Judul ${label} paling banyak ${limits.maxTitleChars} karakter (sekarang ${title.length})`);
+  }
+  return problems;
+}
+
+// ---------------------------------------------------------------- script checks
+
+/** Reel length the format aims for: long enough for one story, short enough to watch to the end. */
+export const JOURNEY_REEL_SECONDS = { min: 30, max: 90 } as const;
+/** A calm adult voice speaks about two words a second; used to estimate the reel length before voicing. */
+export const JOURNEY_WORDS_PER_SECOND = 2;
+export const JOURNEY_SLIDES = { min: 4, max: 10 } as const;
+const MAX_ON_SCREEN_WORDS = 14;
+
+const wordCount = (text: string) => text.split(/\s+/).filter(Boolean).length;
+
+/** Seconds the narration is expected to take before it is voiced. */
+export function estimatedReelSeconds(beats: readonly Pick<JourneyBeat, 'narration'>[]): number {
+  const words = beats.reduce((sum, beat) => sum + wordCount(beat.narration), 0);
+  return Math.round(words / JOURNEY_WORDS_PER_SECOND);
+}
+
+/** What breaks the format (empty when the script follows it); sent back to the writer as notes. */
+export function journeyScriptProblems(script: JourneyScript): string[] {
+  const problems: string[] = [];
+  const beats = script.beats;
+  if (beats[0]?.kind !== 'hook') problems.push('Beat pertama harus hook');
+  if (beats.at(-1)?.kind !== 'cta') problems.push('Beat terakhir harus ajakan (simpan / kirim ke orang yang butuh)');
+  const seconds = estimatedReelSeconds(beats);
+  if (seconds < JOURNEY_REEL_SECONDS.min || seconds > JOURNEY_REEL_SECONDS.max) {
+    problems.push(`Narasi ±${seconds} detik; harus ${JOURNEY_REEL_SECONDS.min}–${JOURNEY_REEL_SECONDS.max} detik (±${JOURNEY_WORDS_PER_SECOND} kata per detik)`);
+  }
+  beats.forEach((beat, i) => {
+    if (wordCount(beat.onScreen) > MAX_ON_SCREEN_WORDS) problems.push(`Teks layar beat ${i + 1} terlalu panjang (maks ${MAX_ON_SCREEN_WORDS} kata)`);
+    if ((beat.kind === 'verse' || beat.arabic) && !beat.source?.trim()) problems.push(`Beat ${i + 1} berisi ayat/hadits tanpa sumber`);
+    if (beat.arabic && /[؀-ۿ]/.test(beat.narration)) problems.push(`Narasi beat ${i + 1} tidak boleh berisi huruf Arab (suara AI hanya membaca maknanya)`);
+  });
+  if (!script.evidences.length) problems.push('Wajib ada minimal satu dalil dengan sumber');
+  if (script.slides.length < JOURNEY_SLIDES.min || script.slides.length > JOURNEY_SLIDES.max) {
+    problems.push(`Carousel harus ${JOURNEY_SLIDES.min}–${JOURNEY_SLIDES.max} slide (sekarang ${script.slides.length})`);
+  }
+  if (script.slides[0]?.kind !== 'cover') problems.push('Slide pertama carousel harus cover');
+  if (script.slides.at(-1)?.kind !== 'cta') problems.push('Slide terakhir carousel harus ajakan');
+  return problems;
+}
+
+// ---------------------------------------------------------------- reel timing
+
+export interface BeatSpan {
+  from: number;
+  frames: number;
+}
+
+/**
+ * Frames of each beat in the reel: its voice plus a short breath after it, so a thought settles before the
+ * next appears. A beat without voice yet is timed from its estimated length.
+ */
+export function beatSpans(beats: readonly Pick<JourneyBeat, 'narration'>[], seconds: readonly (number | null | undefined)[], fps: number, breathSeconds: number): BeatSpan[] {
+  let from = 0;
+  return beats.map((beat, i) => {
+    const spoken = seconds[i] ?? wordCount(beat.narration) / JOURNEY_WORDS_PER_SECOND;
+    const frames = Math.max(1, Math.round((spoken + breathSeconds) * fps));
+    const span = { from, frames };
+    from += frames;
+    return span;
+  });
+}
+
+/** Words of the on-screen text shown at `share` (0..1) of the beat's voice: they appear as the voice goes. */
+export function revealedWords(text: string, share: number): number {
+  const total = wordCount(text);
+  if (share <= 0) return Math.min(1, total);
+  return Math.min(total, Math.max(1, Math.ceil(total * share)));
+}
+
+// ---------------------------------------------------------------- daily & board
+
+export interface DailyJourneySettings {
+  active: boolean;
+  /** "HH:MM" local time after which the day's posts are written. */
+  time: string;
+  /** Posts written per day. */
+  perDay: number;
+}
+
+export const DEFAULT_DAILY_JOURNEY: DailyJourneySettings = { active: false, time: '08:00', perDay: 1 };
+export const MAX_JOURNEY_PER_DAY = 3;
+
+/** Whether today's posts should be written now (local date and time as "YYYY-MM-DD" and "HH:MM"). */
+export function isDailyJourneyDue(settings: DailyJourneySettings, localDate: string, localTime: string, lastMadeDate: string | undefined): boolean {
+  return settings.active && localTime >= settings.time && lastMadeDate !== localDate;
+}
+
+/** How the journey board groups posts, in this order. */
+export const JOURNEY_SECTIONS: readonly { key: string; title: string; statuses: readonly JourneyStatus[] }[] = [
+  { key: 'naskah', title: '📝 Periksa naskah', statuses: ['needs_script_approval'] },
+  { key: 'proses', title: '⚙️ Dikerjakan', statuses: ['idea', 'writing', 'voicing', 'rendering', 'failed'] },
+  { key: 'tonton', title: '🎬 Tonton & setujui', statuses: ['needs_review'] },
+  { key: 'siap', title: '📤 Siap diposting', statuses: ['ready'] },
+  { key: 'tayang', title: '✅ Sudah diposting', statuses: ['posted'] },
+  { key: 'tolak', title: '🗑️ Ditolak', statuses: ['rejected'] },
+];
+
+/** Posts waiting for the owner: a script to check, a reel to watch, or a post to make by hand. */
+export function journeyWaitingForOwner(posts: readonly Pick<JourneyPost, 'status'>[]): number {
+  return posts.filter((p) => p.status === 'needs_script_approval' || p.status === 'needs_review' || p.status === 'ready').length;
+}
+
+/** After the owner marks one platform posted: posted once every platform has it. */
+export function statusAfterPosting(posted: JourneyPost['posted']): JourneyStatus {
+  return JOURNEY_PLATFORMS.every((platform) => posted?.[platform]) ? 'posted' : 'ready';
+}
+
+/** A post id from its theme and the time, e.g. "journey-lelah-ingin-menyerah-mwq1". */
+export function journeyId(theme: string, now: number): string {
+  const slug = theme
+    .toLowerCase()
+    .normalize('NFKD')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '')
+    .slice(0, 40)
+    .replace(/-$/, '');
+  return `journey-${slug || 'renungan'}-${now.toString(36).slice(-4)}`;
+}

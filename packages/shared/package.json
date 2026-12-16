@@ -15,7 +15,8 @@
     "./notifications": "./src/notifications.ts",
     "./productContent": "./src/productContent.ts",
     "./speechAlignment": "./src/speechAlignment.ts",
-    "./compilationBridge": "./src/compilationBridge.ts"
+    "./compilationBridge": "./src/compilationBridge.ts",
+    "./journey": "./src/journey.ts"
   },
   "scripts": {
     "typecheck": "tsc --noEmit -p ."

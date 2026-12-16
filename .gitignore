@@ -24,3 +24,8 @@ data/ilustrasi-ai.json
 # product files (PDF, covers, previews); the product JSON is kept
 data/products/*/
 data/produk-harian.json
+
+# tasnie.journey voices, reels and slides; the post JSON is kept
+data/journey/*/
+data/suara-ai-journey.json
+data/journey-harian.json
