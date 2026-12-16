@@ -192,9 +192,14 @@ export const Mother: React.FC<RigProps> = (r) => {
     />
   );
 
+  const abayaOutline = `M80 186 Q64 290 ${44 + kibarBawah} 386 Q120 400 ${196 + kibarBawah} 386 Q176 290 160 186 Z`;
+  const hijabOutline = `M120 30 C62 30 52 84 56 124 C58 156 ${46 + kibar} 186 ${38 + kibar} 214 Q120 ${244 + kibar} ${202 + kibar} 214 C${194 + kibar} 186 182 156 184 124 C188 84 178 30 120 30 Z`;
   return (
     <g>
       <defs>
+        <filter id={`lembut-${id}`} x="-20%" y="-20%" width="140%" height="140%">
+          <feGaussianBlur stdDeviation={PAINT_SOFTNESS} />
+        </filter>
         <radialGradient id={`kulit-${id}`} cx="0.42" cy="0.38" r="0.7">
           <stop offset="0" stopColor={w.kulitTerang} />
           <stop offset="0.65" stopColor={w.kulit} />
@@ -225,13 +230,8 @@ export const Mother: React.FC<RigProps> = (r) => {
       {kneeling || liftingPlate ? null : (
       <>
       {/* abaya navy, ujung bawah bergoyang pelan */}
-      <path
-        d={`M80 186 Q64 290 ${44 + kibarBawah} 386 Q120 400 ${196 + kibarBawah} 386 Q176 290 160 186 Z`}
-        fill={`url(#abaya-${id})`}
-        stroke={w.abayaBayang}
-        strokeWidth={3}
-        strokeLinejoin="round"
-      />
+      <path d={abayaOutline} fill={`url(#abaya-${id})`} stroke={w.abayaBayang} strokeWidth={3} strokeLinejoin="round" />
+      <AbayaFolds id={id} outline={abayaOutline} sway={kibarBawah} light={w.abayaTerang} dark={w.abayaGelap} />
       <path d={`M104 230 Q98 310 ${90 + kibarBawah * 0.6} 392`} stroke={w.abayaBayang} strokeWidth={4} fill="none" strokeLinecap="round" />
       <path d={`M136 230 Q142 310 ${150 + kibarBawah * 0.6} 392`} stroke={w.abayaBayang} strokeWidth={4} fill="none" strokeLinecap="round" />
       <path d={`M120 214 L${120 + kibarBawah * 0.5} 392`} stroke={w.abayaAksen} strokeWidth={5} strokeLinecap="round" />
@@ -248,18 +248,14 @@ export const Mother: React.FC<RigProps> = (r) => {
       {/* kepala + kerudung */}
       <g transform={`translate(0 ${turun}) rotate(${miring} 120 180) translate(120 180) scale(1.12) translate(-120 -180)`}>
         {/* kerudung panjang menjuntai menutup dada */}
-        <path
-          d={`M120 30 C62 30 52 84 56 124 C58 156 ${46 + kibar} 186 ${38 + kibar} 214 Q120 ${244 + kibar} ${202 + kibar} 214 C${194 + kibar} 186 182 156 184 124 C188 84 178 30 120 30 Z`}
-          fill={`url(#kerudung-${id})`}
-          stroke={w.kerudungBayang}
-          strokeWidth={3}
-          strokeLinejoin="round"
-        />
+        <path d={hijabOutline} fill={`url(#kerudung-${id})`} stroke={w.kerudungBayang} strokeWidth={3} strokeLinejoin="round" />
+        <HijabDrape id={id} outline={hijabOutline} sway={kibar} light={w.kerudungTerang} dark={w.kerudungGelap} />
         <path d={`M70 176 Q92 ${206 + kibar} 112 ${232 + kibar}`} stroke={w.kerudungBayang} strokeWidth={4} fill="none" strokeLinecap="round" />
         <path d={`M170 176 Q150 ${208 + kibar} 136 ${232 + kibar}`} stroke={w.kerudungBayang} strokeWidth={4} fill="none" strokeLinecap="round" />
         <path d="M84 50 Q120 38 156 50" stroke={w.kerudungTerang} strokeWidth={6} fill="none" strokeLinecap="round" opacity={0.8} />
         {/* wajah oval dibingkai kerudung */}
         <ellipse cx={120} cy={106} rx={50} ry={54} fill={`url(#kulit-${id})`} stroke={w.kerudungBayang} strokeWidth={4} />
+        <FaceFrameShadow id={id} shadow={w.kulitGelap} />
         <ellipse cx={104} cy={92} rx={14} ry={7} fill="#FFFFFF" opacity={0.18} transform="rotate(-15 104 92)" />
         {/* ciput di dahi */}
         <path d="M76 98 Q78 52 120 50 Q162 52 164 98 Q150 72 120 70 Q90 72 76 98 Z" fill={w.kerudungAtas} />
@@ -329,4 +325,74 @@ const KneelingAbaya: React.FC<{ w: ReturnType<typeof paletIbu>; id: string }> = 
     <path d="M120 214 L120 300" stroke={w.abayaAksen} strokeWidth={5} strokeLinecap="round" />
     <path d="M90 262 Q84 290 70 316 M150 262 Q156 290 170 316" stroke={w.abayaBayang} strokeWidth={4} fill="none" strokeLinecap="round" />
   </>
+);
+
+/** Blur of the painted folds and shadows (rig units), so they read as soft light on cloth, not as lines. */
+const PAINT_SOFTNESS = 4;
+
+/**
+ * The long hijab painted as cloth: the shadow the chin casts on it, folds falling from under the face to the hem
+ * (each a darker valley beside a lit ridge) and a sheen along the hem, all kept inside the hijab.
+ */
+const HijabDrape: React.FC<{ id: string; outline: string; sway: number; light: string; dark: string }> = ({ id, outline, sway, light, dark }) => (
+  <g clipPath={`url(#kerudung-kain-${id})`}>
+    <defs>
+      <clipPath id={`kerudung-kain-${id}`}>
+        <path d={outline} />
+      </clipPath>
+    </defs>
+    <g filter={`url(#lembut-${id})`}>
+      <ellipse cx={120} cy={172} rx={54} ry={20} fill={dark} opacity={0.55} />
+      {[-1, 1].map((side) => (
+        <React.Fragment key={side}>
+          <path d={`M${120 + side * 34} 168 Q${120 + side * 46} ${196 + sway * 0.5} ${120 + side * 58 + sway} 226`} stroke={dark} strokeWidth={9} fill="none" opacity={0.5} />
+          <path d={`M${120 + side * 46} 162 Q${120 + side * 60} ${190 + sway * 0.5} ${120 + side * 74 + sway} 214`} stroke={light} strokeWidth={6} fill="none" opacity={0.55} />
+          <path d={`M${120 + side * 16} 176 Q${120 + side * 20} ${204 + sway * 0.5} ${120 + side * 26 + sway} 236`} stroke={dark} strokeWidth={6} fill="none" opacity={0.35} />
+        </React.Fragment>
+      ))}
+      <path d={`M${44 + sway} 206 Q120 ${236 + sway} ${196 + sway} 206`} stroke={dark} strokeWidth={8} fill="none" opacity={0.4} />
+      <path d="M66 70 Q60 110 66 140" stroke={light} strokeWidth={8} fill="none" opacity={0.5} />
+      <path d="M176 76 Q182 112 176 146" stroke={dark} strokeWidth={10} fill="none" opacity={0.35} />
+    </g>
+  </g>
+);
+
+/** The face sits a little inside the hijab: a soft shadow along the top and the sides of the opening. */
+const FaceFrameShadow: React.FC<{ id: string; shadow: string }> = ({ id, shadow }) => (
+  <g clipPath={`url(#wajah-${id})`}>
+    <defs>
+      <clipPath id={`wajah-${id}`}>
+        <ellipse cx={120} cy={106} rx={48} ry={52} />
+      </clipPath>
+    </defs>
+    <ellipse cx={120} cy={106} rx={50} ry={54} fill="none" stroke={shadow} strokeWidth={10} opacity={0.35} filter={`url(#lembut-${id})`} />
+  </g>
+);
+
+/**
+ * The abaya painted as heavy cloth: the hijab's shadow across the chest, long folds down to the hem that swing with
+ * it (a dark valley and a lit ridge each), and a darker hem where the cloth gathers.
+ */
+const AbayaFolds: React.FC<{ id: string; outline: string; sway: number; light: string; dark: string }> = ({ id, outline, sway, light, dark }) => (
+  <g clipPath={`url(#abaya-kain-${id})`}>
+    <defs>
+      <clipPath id={`abaya-kain-${id}`}>
+        <path d={outline} />
+      </clipPath>
+    </defs>
+    <g filter={`url(#lembut-${id})`}>
+      <path d="M60 236 Q120 262 180 236" stroke={dark} strokeWidth={22} fill="none" opacity={0.55} />
+      {[
+        { x: 92, to: 70, stroke: light, width: 7, opacity: 0.45 },
+        { x: 100, to: 84, stroke: dark, width: 10, opacity: 0.5 },
+        { x: 112, to: 106, stroke: light, width: 5, opacity: 0.35 },
+        { x: 130, to: 138, stroke: dark, width: 9, opacity: 0.45 },
+        { x: 144, to: 162, stroke: light, width: 6, opacity: 0.3 },
+        { x: 152, to: 178, stroke: dark, width: 10, opacity: 0.45 },
+      ].map((fold) => (
+        <path key={fold.x} d={`M${fold.x} 240 Q${(fold.x + fold.to) / 2} 320 ${fold.to + sway * 0.8} 392`} stroke={fold.stroke} strokeWidth={fold.width} fill="none" opacity={fold.opacity} />
+      ))}
+      <path d={`M${40 + sway} 384 Q120 402 ${200 + sway} 384`} stroke={dark} strokeWidth={16} fill="none" opacity={0.5} />
+    </g>
+  </g>
 );

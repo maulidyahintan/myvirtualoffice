@@ -15,7 +15,7 @@ const LIGHT_ELEVATION_DEG = 50;
 const LIGHT_AZIMUTH: Record<string, number> = { '-1': -130, '0': -90, '1': -50 };
 /** How far the outline shifts to leave a shaded band and a lit rim. */
 const SHADE_SHIFT = 14;
-const RIM_SHIFT = 3;
+const RIM_SHIFT = 1.6;
 
 export const PaintedShading: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const light = useContext(CharacterLightContext);
@@ -39,13 +39,13 @@ export const PaintedShading: React.FC<{ children: React.ReactNode }> = ({ childr
           {/* the far side takes the room's shade colour */}
           <feOffset in="soft" dx={light.side * SHADE_SHIFT} dy={-SHADE_SHIFT * 0.5} result="towardLight" />
           <feComposite in="SourceAlpha" in2="towardLight" operator="out" result="farSide" />
-          <feFlood floodColor={light.shade} floodOpacity={0.3 * light.strength} />
+          <feFlood floodColor={light.shade} floodOpacity={0.2 * light.strength} />
           <feComposite in2="farSide" operator="in" result="shadeBand" />
           {/* a thin warm rim where the light touches the edge */}
-          <feGaussianBlur in="SourceAlpha" stdDeviation={1.2} result="crisp" />
+          <feGaussianBlur in="SourceAlpha" stdDeviation={0.8} result="crisp" />
           <feOffset in="crisp" dx={rimDx} dy={RIM_SHIFT * 0.6} result="awayFromLight" />
           <feComposite in="SourceAlpha" in2="awayFromLight" operator="out" result="litEdge" />
-          <feFlood floodColor={light.highlight} floodOpacity={0.35 + 0.3 * light.strength} />
+          <feFlood floodColor={light.highlight} floodOpacity={0.16 + 0.2 * light.strength} />
           <feComposite in2="litEdge" operator="in" result="rim" />
           <feMerge>
             <feMergeNode in="volume" />
