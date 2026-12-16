@@ -1,0 +1,229 @@
+{
+  "id": "journey-asbabun-nuzul-surat-al-fajr-eq8g",
+  "status": "rendering",
+  "created": "2026-12-16T13:38:32.656Z",
+  "updated": "2026-12-16T13:48:33.881Z",
+  "idea": {
+    "theme": "asbabun nuzul surat al fajr",
+    "feeling": "dunia ini hanya tempat sementara, nanti kita akan kembali kepadaNya. tambahin perasaan capeknya dunia, masalah masalah yang ada di dunia, tapi ketika kita bener benar melakukan kebaikan dan ibadah sesuai pedoman al Quran, maka kita akan kembali dengan bahagia. Kalau kita lali ? capek dunia siksaan akhirat.",
+    "angle": "bayangin kamu dipanggil dengan lembut oleh Allah, wahai jiwa yang tenang, kembalilah kepada Tuhanmu dengan rida dan diridhai, lalu masuklah ke dalam golongan hambaku, dan masukkan ke dalam surga-Ku",
+    "evidence": "AL fajr 27 - 30"
+  },
+  "log": [
+    {
+      "time": "2026-12-16T13:38:32.656Z",
+      "by": "pemilik",
+      "message": "Ide: dunia ini hanya tempat sementara, nanti kita akan kembali kepadaNya. tambahin perasaan capeknya dunia, masalah masalah yang ada di dunia, tapi ketika kita bener benar melakukan kebaikan dan ibadah sesuai pedoman al Quran, maka kita akan kembali dengan bahagia. Kalau kita lali ? capek dunia siksaan akhirat."
+    },
+    {
+      "time": "2026-12-16T13:38:32.657Z",
+      "by": "pemilik",
+      "message": "Ide dari pemilik; langsung ditulis"
+    },
+    {
+      "time": "2026-12-16T13:38:33.702Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-16T13:39:51.160Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-16T13:41:35.875Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui; mengisi suara AI"
+    },
+    {
+      "time": "2026-12-16T13:41:36.868Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-16T13:42:08.593Z",
+      "by": "pengisi-suara",
+      "message": "Suara berhenti di beat 5: Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±18 jam 18 menit lagi)"
+    },
+    {
+      "time": "2026-12-16T13:48:09.613Z",
+      "by": "pemilik",
+      "message": "Dilanjutkan dari langkah terakhir"
+    },
+    {
+      "time": "2026-12-16T13:48:10.666Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-16T13:48:33.880Z",
+      "by": "pengisi-suara",
+      "message": "7 beat sudah bersuara"
+    },
+    {
+      "time": "2026-12-16T13:48:33.881Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    }
+  ],
+  "note": "Merender reel & carousel",
+  "script": {
+    "title": "Al-Fajr 27–30: Panggilan Lembut untuk Jiwa yang Lelah",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Kalau hari ini kamu capek sama dunia, masalah datang terus, dan rasanya nggak ada habisnya, dengar ini sebentar, ya.",
+        "onScreen": "Kalau kamu lagi capek banget sama dunia…"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Capek itu wajar. Dunia memang bukan tempat istirahat yang sebenarnya. Kita cuma singgah, lalu pulang.",
+        "onScreen": "Dunia cuma tempat singgah. Kita semua akan pulang."
+      },
+      {
+        "kind": "story",
+        "narration": "Di surat Al-Fajr, Allah menceritakan orang yang menyesal di hari kiamat. Dia berkata, aduhai, andai dulu aku menyiapkan kebaikan, untuk hidupku ini.",
+        "onScreen": "\"Andai dulu aku menyiapkan kebaikan untuk hidupku ini.\"",
+        "arabic": "يَقُولُ يَا لَيْتَنِي قَدَّمْتُ لِحَيَاتِي",
+        "source": "QS. Al-Fajr: 24"
+      },
+      {
+        "kind": "verse",
+        "narration": "Tapi setelah itu, ada panggilan yang sangat lembut. Wahai jiwa yang tenang, kembalilah kepada Tuhanmu, dengan hati yang rida, dan diridai-Nya. Masuklah ke dalam golongan hamba-hamba-Ku, dan masuklah ke dalam surga-Ku.",
+        "onScreen": "Wahai jiwa yang tenang, kembalilah kepada Tuhanmu…",
+        "arabic": "يَا أَيَّتُهَا النَّفْسُ الْمُطْمَئِنَّةُ ۝ ارْجِعِي إِلَىٰ رَبِّكِ رَاضِيَةً مَرْضِيَّةً ۝ فَادْخُلِي فِي عِبَادِي ۝ وَادْخُلِي جَنَّتِي",
+        "source": "QS. Al-Fajr: 27–30"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Ibnu Katsir menjelaskan, panggilan ini disampaikan kepada orang beriman saat wafatnya, dan pada hari kiamat. Bayangkan, setelah semua lelah ini, kamu dipanggil pulang, selembut itu.",
+        "onScreen": "Capeknya sementara. Yang abadi: cara kita pulang."
+      },
+      {
+        "kind": "step",
+        "narration": "Malam ini, baca empat ayat itu pelan-pelan. Lalu tanya dirimu, satu kebaikan apa hari ini, yang sudah kukirim untuk pulangku nanti?",
+        "onScreen": "Malam ini: baca Al-Fajr 27–30, kirim satu kebaikan untuk pulangmu."
+      },
+      {
+        "kind": "cta",
+        "narration": "Simpan untuk hari-hari beratmu. Dan kirim ke sahabat yang lagi capek, biar dia ingat, ada panggilan lembut yang sedang menunggunya.",
+        "onScreen": "Kirim ke sahabat yang lagi capek sama dunia 🤍"
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Wahai jiwa yang tenang, kembalilah kepada Tuhanmu dengan hati yang rida dan diridai-Nya. Maka masuklah ke dalam golongan hamba-hamba-Ku, dan masuklah ke dalam surga-Ku.",
+        "source": "QS. Al-Fajr: 27–30"
+      },
+      {
+        "text": "Dia berkata, \"Alangkah baiknya sekiranya dahulu aku mengerjakan (kebajikan) untuk hidupku ini.\"",
+        "source": "QS. Al-Fajr: 24"
+      },
+      {
+        "text": "Panggilan 'wahai jiwa yang tenang' diucapkan kepada jiwa orang beriman ketika wafat (sakaratul maut) dan juga pada hari kiamat.",
+        "source": "Tafsir Ibnu Katsir, tafsir QS. Al-Fajr: 27–30"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Kalau kamu lagi capek banget sama dunia…",
+        "body": "Baca ini pelan-pelan. Ada panggilan lembut yang menunggumu."
+      },
+      {
+        "kind": "body",
+        "title": "Capek itu wajar",
+        "body": "Masalah datang terus. Hati lelah. Itu manusiawi. Dunia memang bukan tempat istirahat yang sebenarnya. Kita cuma singgah, lalu pulang."
+      },
+      {
+        "kind": "verse",
+        "title": "Penyesalan yang Allah ceritakan",
+        "body": "\"Alangkah baiknya sekiranya dahulu aku mengerjakan kebajikan untuk hidupku ini.\" Ternyata, hidup yang sebenarnya adalah yang di sana.",
+        "arabic": "يَقُولُ يَا لَيْتَنِي قَدَّمْتُ لِحَيَاتِي",
+        "source": "QS. Al-Fajr: 24"
+      },
+      {
+        "kind": "verse",
+        "title": "Lalu, panggilan yang paling lembut",
+        "body": "\"Wahai jiwa yang tenang, kembalilah kepada Tuhanmu dengan hati yang rida dan diridai-Nya. Masuklah ke dalam golongan hamba-hamba-Ku, dan masuklah ke dalam surga-Ku.\"",
+        "arabic": "يَا أَيَّتُهَا النَّفْسُ الْمُطْمَئِنَّةُ ۝ ارْجِعِي إِلَىٰ رَبِّكِ رَاضِيَةً مَرْضِيَّةً ۝ فَادْخُلِي فِي عِبَادِي ۝ وَادْخُلِي جَنَّتِي",
+        "source": "QS. Al-Fajr: 27–30"
+      },
+      {
+        "kind": "body",
+        "title": "Kapan panggilan itu datang?",
+        "body": "Ibnu Katsir menjelaskan: panggilan ini disampaikan kepada orang beriman saat wafatnya, dan juga pada hari kiamat. Setelah semua lelah ini, kita dipanggil pulang, selembut itu.",
+        "source": "Tafsir Ibnu Katsir"
+      },
+      {
+        "kind": "body",
+        "title": "",
+        "body": "Capek di dunia itu sementara. Yang abadi adalah cara kita pulang."
+      },
+      {
+        "kind": "body",
+        "title": "Satu langkah kecil malam ini",
+        "body": "Baca QS. Al-Fajr 27–30 pelan-pelan. Lalu tanya dirimu: satu kebaikan apa hari ini yang sudah kukirim untuk pulangku nanti?"
+      },
+      {
+        "kind": "cta",
+        "title": "Simpan untuk hari-hari beratmu",
+        "body": "Kirim ke sahabat yang lagi capek sama dunia, biar dia ingat ada panggilan lembut yang sedang menunggunya. 🤍"
+      }
+    ],
+    "caption": "Ada hari-hari ketika dunia terasa berat sekali. Masalah satu belum selesai, datang lagi yang lain. Kalau kamu sedang di hari seperti itu, pelan-pelan saja. Capekmu itu manusiawi.\n\nDi surat Al-Fajr, Allah menceritakan orang yang menyesal, \"Andai dulu aku menyiapkan kebaikan untuk hidupku ini\" (QS. Al-Fajr: 24). Lalu surat itu ditutup dengan panggilan yang sangat lembut: \"Wahai jiwa yang tenang, kembalilah kepada Tuhanmu dengan hati yang rida dan diridai-Nya. Masuklah ke dalam golongan hamba-hamba-Ku, dan masuklah ke dalam surga-Ku\" (QS. Al-Fajr: 27–30).\n\nMenurut Ibnu Katsir dalam tafsirnya, panggilan ini disampaikan kepada orang beriman saat wafatnya dan pada hari kiamat. Capek di dunia itu sementara. Yang abadi adalah cara kita pulang.\n\nMalam ini, coba baca empat ayat itu pelan-pelan, lalu kirim satu kebaikan kecil untuk pulangmu nanti.\n\nSimpan untuk dibaca lagi saat hari terasa berat, dan kirim ke sahabat yang sedang lelah dengan dunia. Tulis \"aamiin\" kalau kamu ingin jadi salah satu jiwa yang dipanggil selembut itu. 🤍",
+    "hashtags": [
+      "renunganislami",
+      "pengingatdiri",
+      "alfajr",
+      "suratalfajr",
+      "jiwayangtenang",
+      "nafsulmuthmainnah",
+      "tafsiralquran",
+      "capekdunia",
+      "duniasementara",
+      "nasihatislam",
+      "muslimahindonesia",
+      "hijrah",
+      "kajianislam",
+      "quotesislami",
+      "selfreminder"
+    ],
+    "shortTitle": "Capek Sama Dunia? Dengar Panggilan Lembut Ini | Tafsir QS. Al-Fajr 27-30"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "SYARIAT OK: Teks Arab QS. Al-Fajr: 24 dan 27–30 sudah benar dan maknanya sesuai terjemahan yang masyhur. Penjelasan Ibnu Katsir bahwa panggilan ini disampaikan saat wafat dan juga pada hari kiamat sesuai dengan isi tafsirnya. Narasi tidak memuat huruf Arab atau transliterasi. Tidak ada tokoh yang digambarkan, khilafiyah, atau isu politik.",
+      "Keputusan yang tepat: tema di ide adalah 'asbabun nuzul', tapi naskah tidak mengklaim sebab turunnya ayat. Ini sudah benar. Riwayat yang dikaitkan dengan ayat ini (tentang Utsman, Hamzah, atau Abu Bakr yang mendengar ayatnya dibacakan) memang disebut Ibnu Katsir, tetapi sanadnya diperselisihkan atau lemah. JANGAN ditambahkan di revisi mana pun. Sebaiknya pemilik diberi tahu bahwa tema 'asbabun nuzul' sengaja diganti menjadi tafsir makna.",
+      "Ide tentang 'kalau lalai, siksaan akhirat' sudah dilunakkan lewat ayat 24 (penyesalan), tanpa menakut-nakuti. Ini sesuai pedoman. Pertahankan.",
+      "Opsional, beat 'feeling' ke-2 / slide 5: penonton yang sedang lelah bisa merasa 'aku nggak tenang, berarti bukan aku'. Tambahkan satu kalimat dari Ibnu Katsir: jiwa yang tenang adalah jiwa yang teguh dan selalu bersama kebenaran (as-sakinah ats-tsabitah ad-da'irah ma'al haqq). Misalnya: 'Tenang di sini bukan berarti nggak pernah capek. Tapi hati yang tetap teguh di jalan Allah.' Kalimat ini memperkuat validasi dan sekaligus layak di-screenshot.",
+      "Opsional, beat 'feeling' pertama: pedoman meminta validasi bahwa orang shalih pun pernah merasakannya. Bagian ini belum ada. Kalau ingin ditambah, gunakan kalimat umum tanpa kisah baru, supaya tetap hanya satu dalil inti.",
+      "Perbaikan kata, onScreen beat 'feeling' ke-2 dan slide 6: 'Yang abadi: cara kita pulang' kurang tepat secara makna, karena yang abadi adalah tempat kembalinya, bukan caranya. Saran: 'Capeknya sementara. Pulangnya selamanya.' atau 'Capeknya sementara. Yang menentukan: cara kita pulang.'",
+      "Teks layar beat 'step' agak panjang untuk dibaca sekilas. Saran: 'Malam ini: baca Al-Fajr 27–30 🤍'.",
+      "Naskah memakai dua ayat (24 dan 27–30). Keduanya dari surat yang sama dan membentuk kontras yang utuh, jadi masih dianggap satu kisah inti. Jangan tambah dalil lain.",
+      "Durasi: narasi sekitar 170 kata, kira-kira 70–80 detik dengan tempo dewasa. Masih di bawah batas 90 detik. Batas 1,4 kata/detik hanya berlaku untuk channel anak, jangan diterapkan di sini, karena durasinya bisa melewati 90 detik."
+    ]
+  },
+  "audio": [
+    "suara-1-mxq6itl9.wav",
+    "suara-2-mxq6iynw.wav",
+    "suara-3-mxq6j4cw.wav",
+    "suara-4-mxq6jcr9.wav",
+    "suara-5-mxq6rbpb.wav",
+    "suara-6-mxq6rh01.wav",
+    "suara-7-mxq6rm53.wav"
+  ],
+  "audioSeconds": [
+    9.96,
+    10.68,
+    13.6,
+    21.76,
+    16.28,
+    11.68,
+    10.6
+  ],
+  "voiceModel": "gemini-3.1-flash-tts-preview"
+}

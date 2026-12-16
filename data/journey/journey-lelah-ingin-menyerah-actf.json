@@ -1,0 +1,372 @@
+{
+  "id": "journey-lelah-ingin-menyerah-actf",
+  "status": "needs_review",
+  "created": "2026-12-16T10:19:11.331Z",
+  "updated": "2026-12-16T13:32:00.120Z",
+  "idea": {
+    "theme": "lelah & ingin menyerah",
+    "feeling": "capek banget, rasanya pengen berhenti aja dari semuanya. Bahkan sempat kepikiran 'andai aku nggak pernah ada'",
+    "angle": "Maryam, perempuan yang paling dimuliakan di Al-Qur'an, juga pernah sampai di titik itu. Dalam sakit melahirkan, sendirian, dan takut pada omongan orang, ia berkata 'Aduhai, alangkah baiknya aku mati sebelum ini.' Allah tidak menegurnya karena 'kurang iman'. Allah langsung menjawabnya dengan lembut: 'Jangan bersedih.' Lalu Allah memberinya air, kurma, dan satu tugas kecil: goyangkan pangkal pohon kurma. Padahal batang kurma tidak mungkin terguncang oleh tangan perempuan yang sedang lemah, dan Allah sebenarnya mampu menjatuhkan kurmanya tanpa itu. Pesannya: saat kamu lelah, Allah tidak memintamu kuat. Allah hanya memintamu bergerak sedikit, dan sisanya Dia yang mengurus. Perlu dijaga: ini bukan ajakan mengharapkan mati. Ini cerita bahwa perasaan seberat itu pun didengar dan dijawab Allah. Langkah kecil: pilih satu 'goyangan kecil' hari ini (minum air, makan, wudhu, atau shalat dua rakaat), lalu bisikkan 'Hasbiyallah' (QS. At-Taubah: 129). CTA: 'Kirim ke sahabat yang lagi bilang dia capek banget.'",
+    "evidence": "Kisah Maryam saat melahirkan, QS. Maryam ayat 23–26. Ayat 23: 'Yaa laitanii mittu qabla haadzaa wa kuntu nasyan mansiyyaa' (Aduhai, alangkah baiknya aku mati sebelum ini dan menjadi sesuatu yang dilupakan). Ayat 24: 'Allaa tahzanii' (Janganlah kamu bersedih). Ayat 25: 'Wa huzzii ilaiki bijidz'in nakhlah…' (Goyangkanlah pangkal pohon kurma itu ke arahmu…). Ayat 26: 'Makan, minum, dan bersenang hatilah.' Ibnu Katsir dalam Tafsir Al-Qur'an Al-'Azhim menjelaskan bahwa ucapan Maryam itu lahir dari beratnya ujian dan rasa takut akan tuduhan kaumnya. Catatan untuk penulis naskah: jangan dibingkai sebagai bolehnya berharap mati, karena ada larangan mengharapkan kematian akibat musibah (HR. Bukhari no. 5671, Muslim no. 2680). Fokuskan pada lembutnya jawaban Allah. Visual hanya pohon kurma, air, dan cahaya. Maryam tidak boleh digambarkan."
+  },
+  "log": [
+    {
+      "time": "2026-12-16T10:19:11.331Z",
+      "by": "riset",
+      "message": "Ide: capek banget, rasanya pengen berhenti aja dari semuanya. Bahkan sempat kepikiran 'andai aku nggak pernah ada'"
+    },
+    {
+      "time": "2026-12-16T10:19:11.332Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-16T10:20:45.553Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-16T10:22:33.570Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-16T10:23:24.516Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui; mengisi suara AI"
+    },
+    {
+      "time": "2026-12-16T10:23:25.507Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-16T10:25:27.029Z",
+      "by": "pengisi-suara",
+      "message": "8 beat sudah bersuara"
+    },
+    {
+      "time": "2026-12-16T10:25:27.030Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-16T10:26:18.645Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-16T10:45:24.861Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-16T10:47:13.321Z",
+      "by": "pengisi-suara",
+      "message": "8 beat sudah bersuara"
+    },
+    {
+      "time": "2026-12-16T10:47:13.322Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-16T10:47:55.524Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-16T10:49:27.871Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-16T10:50:12.730Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-16T10:52:40.310Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-16T10:53:41.474Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-16T11:19:26.537Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-16T11:20:05.098Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-16T13:30:24.918Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-16T13:30:51.469Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-16T13:31:34.844Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-16T13:32:00.120Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
+    }
+  ],
+  "note": "Reel & carousel siap ditonton",
+  "script": {
+    "title": "Maryam di Pangkal Pohon Kurma: Saat Capek Banget dan Ingin Berhenti (QS. Maryam: 23–26) — revisi 2",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Kalau kamu capek banget, sampai kepikiran, andai aku nggak pernah ada, dengar ini.",
+        "onScreen": "Capek banget, sampai kepikiran \"andai aku nggak pernah ada\"?"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Itu bukan tanda lemah iman. Maryam, perempuan pilihan Allah di atas perempuan semesta alam, pernah di sana.",
+        "onScreen": "Perempuan pilihan Allah pun pernah di titik ini",
+        "source": "QS. Ali 'Imran: 42"
+      },
+      {
+        "kind": "verse",
+        "narration": "Sendirian, menahan sakit, takut omongan orang, ia berkata, andai aku mati sebelum ini.",
+        "onScreen": "\"Andai aku mati sebelum ini, dan dilupakan…\" (Ucapan Maryam saat melahirkan, QS. Maryam: 23)",
+        "arabic": "قَالَتْ يَا لَيْتَنِي مِتُّ قَبْلَ هَٰذَا وَكُنتُ نَسْيًا مَّنسِيًّا",
+        "source": "QS. Maryam: 23"
+      },
+      {
+        "kind": "verse",
+        "narration": "Jawabannya bukan teguran, tapi, jangan bersedih. Lalu air, kurma, dan satu tugas kecil, goyangkan pangkal pohon kurma.",
+        "onScreen": "Bukan teguran. Jawabannya: \"Jangan bersedih.\"",
+        "arabic": "أَلَّا تَحْزَنِي قَدْ جَعَلَ رَبُّكِ تَحْتَكِ سَرِيًّا ۝ وَهُزِّي إِلَيْكِ بِجِذْعِ النَّخْلَةِ تُسَاقِطْ عَلَيْكِ رُطَبًا جَنِيًّا",
+        "source": "QS. Maryam: 24–25"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Padahal Allah mampu menjatuhkan kurmanya tanpa itu. Allah tidak memintamu kuat. Cukup bergerak sedikit.",
+        "onScreen": "Allah tidak memintamu kuat. Cukup bergerak sedikit.",
+        "source": "Tafsir Al-Qurthubi, QS. Maryam: 25"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Ini bukan izin berharap mati, Nabi melarangnya. Ini bukti, perasaan seberat itu pun didengar.",
+        "onScreen": "Bukan izin berharap mati. Tapi bukti: perasaanmu didengar Allah. (HR. Bukhari 5671, Muslim 2680)",
+        "source": "HR. Bukhari no. 5671, Muslim no. 2680"
+      },
+      {
+        "kind": "step",
+        "narration": "Pilih satu langkah kecil. Minum, makan, wudhu, atau shalat dua rakaat. Lalu bisikkan, cukuplah Allah bagiku.",
+        "onScreen": "Satu langkah kecil hari ini, lalu bisikkan: Hasbiyallah",
+        "arabic": "حَسْبِيَ اللَّهُ",
+        "source": "QS. At-Taubah: 129"
+      },
+      {
+        "kind": "cta",
+        "narration": "Kalau pikiran itu terus datang, cerita ke orang yang kamu percaya. Itu juga goyangan kecil. Kirim ini ke sahabat yang lagi capek.",
+        "onScreen": "Cerita ke orang yang kamu percaya. Kirim ke sahabat yang lagi capek 🤍"
+      }
+    ],
+    "evidences": [
+      {
+        "text": "إِذْ قَالَتِ الْمَلَائِكَةُ يَا مَرْيَمُ إِنَّ اللَّهَ اصْطَفَاكِ وَطَهَّرَكِ وَاصْطَفَاكِ عَلَىٰ نِسَاءِ الْعَالَمِينَ — Dan (ingatlah) ketika para malaikat berkata, \"Wahai Maryam, sesungguhnya Allah telah memilihmu, menyucikanmu, dan memilihmu di atas segala perempuan di seluruh alam.\"",
+        "source": "QS. Ali 'Imran: 42"
+      },
+      {
+        "text": "فَحَمَلَتْهُ فَانتَبَذَتْ بِهِ مَكَانًا قَصِيًّا — Maka ia mengandungnya, lalu ia mengasingkan diri bersama kandungannya ke tempat yang jauh.",
+        "source": "QS. Maryam: 22"
+      },
+      {
+        "text": "فَأَجَاءَهَا الْمَخَاضُ إِلَىٰ جِذْعِ النَّخْلَةِ قَالَتْ يَا لَيْتَنِي مِتُّ قَبْلَ هَٰذَا وَكُنتُ نَسْيًا مَّنسِيًّا — Maka rasa sakit akan melahirkan memaksanya (bersandar) pada pangkal pohon kurma. Ia berkata, \"Aduhai, alangkah baiknya aku mati sebelum ini dan menjadi sesuatu yang tidak berarti lagi dilupakan.\"",
+        "source": "QS. Maryam: 23"
+      },
+      {
+        "text": "فَنَادَاهَا مِن تَحْتِهَا أَلَّا تَحْزَنِي قَدْ جَعَلَ رَبُّكِ تَحْتَكِ سَرِيًّا — Maka ia diseru dari tempat yang rendah, \"Janganlah kamu bersedih, sesungguhnya Tuhanmu telah menjadikan anak sungai di bawahmu.\"",
+        "source": "QS. Maryam: 24"
+      },
+      {
+        "text": "وَهُزِّي إِلَيْكِ بِجِذْعِ النَّخْلَةِ تُسَاقِطْ عَلَيْكِ رُطَبًا جَنِيًّا — Dan goyangkanlah pangkal pohon kurma itu ke arahmu, niscaya pohon itu akan menggugurkan buah kurma yang masak kepadamu.",
+        "source": "QS. Maryam: 25"
+      },
+      {
+        "text": "فَكُلِي وَاشْرَبِي وَقَرِّي عَيْنًا — Maka makan, minum, dan bersenang hatilah engkau.",
+        "source": "QS. Maryam: 26"
+      },
+      {
+        "text": "Ucapan Maryam lahir dari beratnya ujian yang ia hadapi dan rasa takut akan tuduhan kaumnya. (Catatan agar tidak memotong kutipan: di tempat yang sama Ibnu Katsir menyebut ayat ini sebagai dalil bolehnya mengharapkan mati khusus ketika ada fitnah terhadap agama. Naskah ini tidak memakainya sebagai pembenaran berharap mati karena musibah dunia, yang dilarang dalam HR. Bukhari 5671 dan Muslim 2680.)",
+        "source": "Ibnu Katsir, Tafsir Al-Qur'an Al-'Azhim, tafsir QS. Maryam: 23"
+      },
+      {
+        "text": "Perintah kepada Maryam untuk menggoyangkan pangkal pohon kurma dijadikan dalil disyariatkannya mengambil sebab. Allah mampu menjatuhkan kurma itu tanpa goyangan, tetapi segala sesuatu ada sebabnya (disertai bait syair: \"walau syā'a an tajnīhi min ghairi hazzihi…\").",
+        "source": "Al-Qurthubi, Al-Jami' li Ahkam Al-Qur'an, tafsir QS. Maryam: 25"
+      },
+      {
+        "text": "فَإِن تَوَلَّوْا فَقُلْ حَسْبِيَ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ ۖ عَلَيْهِ تَوَكَّلْتُ ۖ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ — Cukuplah Allah bagiku, tidak ada tuhan selain Dia. Hanya kepada-Nya aku bertawakal, dan Dia adalah Tuhan yang memiliki 'Arsy yang agung.",
+        "source": "QS. At-Taubah: 129"
+      },
+      {
+        "text": "لَا يَتَمَنَّيَنَّ أَحَدُكُمُ الْمَوْتَ مِنْ ضُرٍّ أَصَابَهُ، فَإِنْ كَانَ لَا بُدَّ فَاعِلًا فَلْيَقُلْ: اللَّهُمَّ أَحْيِنِي مَا كَانَتِ الْحَيَاةُ خَيْرًا لِي، وَتَوَفَّنِي إِذَا كَانَتِ الْوَفَاةُ خَيْرًا لِي — Janganlah salah seorang dari kalian mengharapkan kematian karena musibah yang menimpanya. Jika terpaksa, ucapkanlah: Ya Allah, hidupkan aku selama hidup itu baik bagiku, dan wafatkan aku jika wafat itu baik bagiku.",
+        "source": "HR. Bukhari no. 5671, Muslim no. 2680"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Capek banget sampai ingin berhenti?",
+        "body": "Sampai sempat kepikiran \"andai aku nggak pernah ada\"… Geser pelan-pelan. Ada kisah untukmu."
+      },
+      {
+        "kind": "body",
+        "title": "Kamu tidak sendirian",
+        "body": "Perasaan seberat itu bukan tanda kamu kurang iman. Maryam, perempuan yang Allah pilih di atas perempuan semesta alam (QS. Ali 'Imran: 42), pernah sampai di titik itu."
+      },
+      {
+        "kind": "verse",
+        "title": "Di pangkal pohon kurma",
+        "body": "\"Aduhai, alangkah baiknya aku mati sebelum ini dan menjadi sesuatu yang dilupakan.\" Sendirian, menahan sakit melahirkan, dan takut tuduhan kaumnya (QS. Maryam: 22; Tafsir Ibnu Katsir).",
+        "arabic": "قَالَتْ يَا لَيْتَنِي مِتُّ قَبْلَ هَٰذَا وَكُنتُ نَسْيًا مَّنسِيًّا",
+        "source": "QS. Maryam: 23"
+      },
+      {
+        "kind": "verse",
+        "title": "Jawabannya bukan teguran",
+        "body": "\"Janganlah kamu bersedih, sesungguhnya Tuhanmu telah menjadikan anak sungai di bawahmu.\"",
+        "arabic": "أَلَّا تَحْزَنِي قَدْ جَعَلَ رَبُّكِ تَحْتَكِ سَرِيًّا",
+        "source": "QS. Maryam: 24"
+      },
+      {
+        "kind": "verse",
+        "title": "Lalu satu tugas kecil",
+        "body": "\"Goyangkanlah pangkal pohon kurma itu ke arahmu, niscaya ia menggugurkan kurma yang masak.\" Lalu: makan, minum, dan tenangkan hatimu (ayat 26).",
+        "arabic": "وَهُزِّي إِلَيْكِ بِجِذْعِ النَّخْلَةِ تُسَاقِطْ عَلَيْكِ رُطَبًا جَنِيًّا",
+        "source": "QS. Maryam: 25–26"
+      },
+      {
+        "kind": "body",
+        "title": "Pelan-pelan, baca ini",
+        "body": "Allah mampu menjatuhkan kurma itu tanpa goyangan apa pun. Tapi Dia memintanya (Tafsir Al-Qurthubi, QS. Maryam: 25). Saat kamu lelah, Allah tidak memintamu kuat. Allah hanya memintamu bergerak sedikit."
+      },
+      {
+        "kind": "body",
+        "title": "Satu hal yang perlu dijaga",
+        "body": "Kisah ini bukan ajakan mengharapkan mati. Rasulullah ﷺ melarang berharap mati karena musibah (HR. Bukhari 5671, Muslim 2680). Kisah ini tentang perasaan seberat itu pun didengar, lalu dijawab dengan lembut."
+      },
+      {
+        "kind": "body",
+        "title": "Goyangan kecilmu hari ini",
+        "body": "Pilih satu saja: minum air, makan, berwudhu, atau shalat dua rakaat. Lalu bisikkan: حَسْبِيَ اللَّهُ, \"Cukuplah Allah bagiku\" (QS. At-Taubah: 129)."
+      },
+      {
+        "kind": "cta",
+        "title": "Doa untuk yang lagi capek banget",
+        "body": "\"Ya Allah, hidupkan aku selama hidup itu baik bagiku, dan wafatkan aku jika wafat itu baik bagiku.\" Tulis \"aamiin\" 🤍 Simpan untuk hari berat, kirim ke sahabat yang lagi bilang dia capek banget.",
+        "arabic": "اللَّهُمَّ أَحْيِنِي مَا كَانَتِ الْحَيَاةُ خَيْرًا لِي، وَتَوَفَّنِي إِذَا كَانَتِ الْوَفَاةُ خَيْرًا لِي",
+        "source": "HR. Bukhari no. 5671, Muslim no. 2680"
+      }
+    ],
+    "caption": "Kalau hari ini kamu capek banget, sampai sempat kepikiran \"andai aku nggak pernah ada\", perasaan itu tidak membuatmu jauh dari Allah.\n\nMaryam, perempuan yang Allah pilih di atas perempuan semesta alam (QS. Ali 'Imran: 42), pernah berkata, \"Aduhai, alangkah baiknya aku mati sebelum ini\" (QS. Maryam: 23). Ia sendirian, menahan sakit, dan takut pada tuduhan kaumnya (Tafsir Ibnu Katsir). Jawaban yang datang bukan teguran, tapi \"Jangan bersedih\", lalu air, kurma, dan satu tugas kecil: goyangkan pangkal pohon kurma itu (QS. Maryam: 24–26).\n\nIni bukan ajakan untuk berharap mati, karena Rasulullah ﷺ melarangnya (HR. Bukhari no. 5671, Muslim no. 2680). Ini pengingat bahwa Allah tidak memintamu kuat. Cukup bergerak sedikit. Minum, makan, berwudhu, atau shalat dua rakaat, lalu bisikkan \"Hasbiyallah\" (QS. At-Taubah: 129).\n\nKalau pikiran \"ingin tidak ada\" terus datang, tolong jangan dipendam sendiri. Ceritakan ke orang yang kamu percaya atau ke tenaga profesional. Di Indonesia, kamu bisa menelepon 119 ekstensi 8 (layanan kesehatan jiwa Kemenkes), atau datang ke IGD atau puskesmas terdekat. Mencari pertolongan juga termasuk \"goyangan kecil\" itu. 🤍\n\nSimpan postingan ini untuk dibaca lagi di hari-hari beratmu, dan kirim ke sahabat yang lagi bilang dia capek banget.",
+    "hashtags": [
+      "renunganislami",
+      "pengingatdiri",
+      "muslimah",
+      "lelah",
+      "capek",
+      "kisahmaryam",
+      "surahmaryam",
+      "jangansedih",
+      "hasbiyallah",
+      "healingislami",
+      "quotesislami",
+      "nasihatislami",
+      "kesehatanmental",
+      "tasniejourney"
+    ],
+    "shortTitle": "Capek Banget, Ingin Menyerah? Kisah Maryam & Pohon Kurma (QS. Maryam 23-26)"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "Dalil sudah diperiksa dan benar. Teks Arab dan arti QS. Ali 'Imran: 42 dan QS. Maryam: 22–26 sesuai. QS. At-Taubah: 129 untuk 'Hasbiyallah' juga tepat. Larangan berharap mati serta doa 'Allahumma ahyini…' memang ada di HR. Bukhari no. 5671 dan Muslim no. 2680, dan redaksinya cocok.",
+      "Kutipan tafsir sudah jujur. Catatan Ibnu Katsir tentang 'bolehnya berharap mati saat ada fitnah terhadap agama' tidak dipotong. Pelajaran 'mengambil sebab' beserta bait syairnya memang ada di Al-Qurthubi pada tafsir ayat 25. Klaim lama 'batang kurma tidak mungkin terguncang oleh tangan perempuan' sudah dibuang, dan itu tepat karena klaim itu tidak berdasar.",
+      "Bagian yang rawan khilafiyah sudah aman. Naskah tidak menyebut siapa yang menyeru Maryam ('fanadaha min tahtiha', ada perbedaan pendapat antara Jibril dan Nabi Isa). Narasi cukup bilang 'Jawabannya…', jadi biarkan seperti itu. Pastikan juga visualnya hanya pohon kurma, air, dan cahaya. Jangan ada siluet perempuan, sosok, atau bayi.",
+      "Narasi bersih dari huruf Arab dan transliterasi. 'Hasbiyallah' hanya muncul di onScreen, sedangkan narasinya membaca 'cukuplah Allah bagiku'. Ini sudah benar.",
+      "Bagian keamanan sudah bagus. Ada beat 6 yang menegaskan ini bukan izin berharap mati. CTA di narasi mengajak cerita ke orang yang dipercaya. Caption mencantumkan layanan 119 ekstensi 8, IGD, dan puskesmas. Untuk topik pikiran 'ingin tidak ada', semua ini perlu dipertahankan di setiap versi.",
+      "Perbaikan kecil (opsional), slide 3: sumber 'menahan sakit melahirkan' adalah QS. Maryam: 23 (al-makhadh), bukan ayat 22. Ayat 22 hanya untuk 'sendirian/mengasingkan diri'. Usulan: '(QS. Maryam: 22–23; Tafsir Ibnu Katsir)'.",
+      "Perbaikan kecil (opsional), beat 2: 'pernah di sana' agak menyamakan ucapan Maryam dengan pikiran 'andai aku nggak pernah ada'. Usulan yang lebih pas: 'pernah sampai di titik seberat itu'. Ini juga sudah sama dengan onScreen-nya.",
+      "Perbaikan kecil (opsional) agar mudah dibaca sekilas. onScreen beat 3 dan beat 6 terlalu panjang. Pindahkan rujukan '(HR. Bukhari 5671, Muslim 2680)' ke label sumber kecil. Untuk beat 3, cukup tulis '\"Andai aku mati sebelum ini…\" — QS. Maryam: 23'.",
+      "Daya sebar sudah kuat. Hook langsung menyebut perasaan penonton, dan ada validasi sebelum nasihat. Kisah intinya cuma satu, dan langkah kecilnya konkret. Kalimat 'Allah tidak memintamu kuat. Cukup bergerak sedikit.' layak di-screenshot. CTA kirim ke sahabat dan ajakan menulis 'aamiin' tidak memaksa."
+    ]
+  },
+  "files": {
+    "reel": "reel.mp4",
+    "slides": [
+      "slide-01.jpg",
+      "slide-02.jpg",
+      "slide-03.jpg",
+      "slide-04.jpg",
+      "slide-05.jpg",
+      "slide-06.jpg",
+      "slide-07.jpg",
+      "slide-08.jpg",
+      "slide-09.jpg"
+    ],
+    "carouselZip": "carousel.zip"
+  },
+  "audio": [
+    "suara-1-mxq089sw.wav",
+    "suara-2-mxq08iny.wav",
+    "suara-3-mxq08q2c.wav",
+    "suara-4-mxq08znz.wav",
+    "suara-5-mxq09d7x.wav",
+    "suara-6-mxq09o6m.wav",
+    "suara-7-mxq0a348.wav",
+    "suara-8-mxq0aenc.wav"
+  ],
+  "audioSeconds": [
+    6.930958333333334,
+    8.970958333333334,
+    8.370958333333334,
+    12.330958333333333,
+    9.570958333333333,
+    8.450958333333332,
+    12.290958333333334,
+    11.730958333333334
+  ],
+  "voiceModel": "gemini-2.5-flash-preview-tts",
+  "visuals": [
+    "Dim bedroom at dusk seen from the doorway, rumpled blanket on an unmade bed, a phone glowing softly on the pillow, navy and muted purple tones, calm dark wooden floor across the lower third.",
+    "A single date palm standing alone in a vast desert at dusk, wide low-angle view, navy and greyish-purple sky with a thin peach glow, smooth empty sand dunes filling the lower third.",
+    "Lone date palm trunk beneath a heavy twilight sky, wind-blown sand drifting over empty dunes, faint distant village lights on the horizon, muted navy and lavender, calm smooth sand foreground below.",
+    "Small clear spring trickling between smooth rocks at the base of a date palm, ripe golden dates resting on dry fronds nearby, close low angle, soft peach pre-dawn light, calm sand below.",
+    "Heavy clusters of ripe golden dates hanging from palm fronds, eye-level view, warm first sunrise light glowing behind them, peach and gold sky softening into a plain calm lavender expanse below.",
+    "Open window at early dawn, sheer curtain lifting gently in the breeze, first light spilling into a quiet room, peach and gold glow over fading navy, smooth plain floor across the lower third.",
+    "Glass of water, small bowl of dates, ceramic water jug, and a prayer mat unrolled on a wooden floor beside a window, gentle golden morning light, eye-level view, warm calm floor below.",
+    "Two warm cups of tea side by side on a sunlit table beside an open window, bright golden morning sky outside, soft beam of light across the table, clean plain wall in the lower third."
+  ],
+  "illustrations": [
+    "ilustrasi-01.jpg",
+    "ilustrasi-02.jpg",
+    "ilustrasi-03.jpg",
+    "ilustrasi-04.jpg",
+    "ilustrasi-05.jpg",
+    "ilustrasi-06.jpg",
+    "ilustrasi-07.jpg",
+    "ilustrasi-08.jpg"
+  ],
+  "animationKey": "fdb281ca"
+}

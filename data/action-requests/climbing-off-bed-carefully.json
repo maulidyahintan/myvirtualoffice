@@ -10,7 +10,10 @@
       "scene": 3
     }
   ],
-  "status": "requested",
+  "status": "ready",
   "created": "2026-12-16T09:14:58.104Z",
-  "updated": "2026-12-16T09:14:58.104Z"
+  "updated": "2026-12-16T13:43:03.974Z",
+  "note": "Aksi baru `climbing-off-bed-carefully` sudah jadi, khusus untuk Mamas. Ujung kasur rendah ikut tergambar di sebelah kanannya. Dalam 3 detik Mamas pelan-pelan bergeser dari tepi kasur lalu turun ke lantai dengan badan sedikit membungkuk. Tangan kanannya terus memegang ujung selimut pink yang menjuntai dari kasur, dan tangan satunya sedikit terentang untuk menjaga keseimbangan. Sepanjang aksi ia menoleh pelan ke kiri, lalu ke kanan, lalu melihat lantai lagi, dan begitu terus. Typecheck dan semua test sudah lolos, tetapi klip contohnya belum saya lihat.",
+  "branch": "action/climbing-off-bed-carefully",
+  "sample": "aksi-climbing-off-bed-carefully.mp4"
 }
