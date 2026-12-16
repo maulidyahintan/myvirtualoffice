@@ -8,6 +8,12 @@ export const JOURNEY_HANDLE = '@tasnie.journey';
 export const JOURNEY_VOICE_NAME = 'Vindemiatrix';
 
 /**
+ * The free Gemini models for journey voices, preferred first: the owner chose the voice as the older model speaks
+ * it, so that one comes first and the newest is the fallback (a post always keeps one model).
+ */
+export const JOURNEY_AI_VOICE_MODELS = ['gemini-2.5-flash-preview-tts', 'gemini-3.1-flash-tts-preview'] as const;
+
+/**
  * The calm adult woman's voice of every journey post: natural storytelling pace (about two words a second), not
  * the slow pace of the children's channel, so a reflection fits in about a minute without sounding rushed.
  */

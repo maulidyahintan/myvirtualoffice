@@ -5,6 +5,7 @@ import {
   AI_VOICE_KEY_ENV,
   AI_VOICE_MODELS,
   JOURNEY_AI_VOICE,
+  JOURNEY_AI_VOICE_MODELS,
   aiVoiceFor,
   aiVoicePrompt,
   aiVoiceModelLabel,
@@ -78,6 +79,8 @@ interface SpeakOptions {
   tone?: string;
   /** Which Google AI Studio key (and its own daily quota) speaks. */
   account?: AiVoiceAccount;
+  /** The free models to try, preferred first (default: the newest first). */
+  models?: readonly string[];
 }
 
 /**
@@ -92,11 +95,11 @@ export async function speak(text: string, speaker: Speaker, episodeModel?: strin
 
 /** One tasnie.journey beat in its calm adult voice, on the journey's own key and quota. */
 export async function speakJourney(text: string, postModel?: string): Promise<SpokenVoice> {
-  return speakAs(text, JOURNEY_AI_VOICE, { episodeModel: postModel, account: 'journey' });
+  return speakAs(text, JOURNEY_AI_VOICE, { episodeModel: postModel, account: 'journey', models: JOURNEY_AI_VOICE_MODELS });
 }
 
 /** Speak `text` with `voice` on the account's key, trying the free models best first. */
-export async function speakAs(text: string, voice: VoiceSpec, { episodeModel, tone, account = 'channel' }: SpeakOptions = {}): Promise<SpokenVoice> {
+export async function speakAs(text: string, voice: VoiceSpec, { episodeModel, tone, account = 'channel', models: modelOrder = MODELS }: SpeakOptions = {}): Promise<SpokenVoice> {
   const keyEnv = AI_VOICE_KEY_ENV[account];
   const key = process.env[keyEnv]?.trim();
   if (!key) throw new AiVoiceUnavailable(`${keyEnv} belum diisi di .env`);
@@ -104,7 +107,7 @@ export async function speakAs(text: string, voice: VoiceSpec, { episodeModel, to
   if (usage.exhaustedAt) throw new AiVoiceUnavailable(`Jatah suara AI gratis hari ini sudah habis; terisi lagi ${quotaResetText(new Date(), loadConfig().timeZone)}`);
 
   const forced = process.env.GEMINI_TTS_MODEL?.trim();
-  const models = aiVoiceModelOrder(MODELS, { exhausted: usage.exhaustedModels, forced, episodeModel });
+  const models = aiVoiceModelOrder(modelOrder, { exhausted: usage.exhaustedModels, forced, episodeModel });
   if (!models.length && episodeModel) {
     throw new AiVoiceUnavailable(
       `Episode ini sudah memakai suara ${aiVoiceModelLabel(episodeModel)}, dan jatahnya habis hari ini; supaya suaranya tidak tercampur, lanjutkan setelah terisi lagi ${quotaResetText(new Date(), loadConfig().timeZone)}`,
@@ -167,7 +170,7 @@ export async function speakAs(text: string, voice: VoiceSpec, { episodeModel, to
     throw new AiVoiceUnavailable(`Jatah suara ${aiVoiceModelLabel(episodeModel)} habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi ${quotaResetText(new Date(), loadConfig().timeZone)}`);
   }
   // only when every model is used up is the whole day done (one used-up model still leaves the other)
-  if (MODELS.every((model) => exhausted.includes(model))) {
+  if (modelOrder.every((model) => exhausted.includes(model))) {
     saveUsage({ ...usageNow(), exhaustedAt: new Date().toISOString() });
     throw new AiVoiceUnavailable(`Jatah suara AI gratis hari ini sudah habis (±10 adegan per model per hari); terisi lagi ${quotaResetText(new Date(), loadConfig().timeZone)}`);
   }

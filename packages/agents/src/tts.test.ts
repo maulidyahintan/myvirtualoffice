@@ -44,6 +44,12 @@ describe('speakJourney', () => {
     expect(fs.existsSync(path.join(root, 'data', 'suara-ai.json'))).toBe(false);
   });
 
+  it('tries the model the owner chose the voice on first', async () => {
+    const spoken = await speakJourney('teks');
+    expect(fetchMock.mock.calls[0][0]).toContain('gemini-2.5-flash-preview-tts');
+    expect(spoken.model).toBe('gemini-2.5-flash-preview-tts');
+  });
+
   it('asks for the journey key when it is not set', async () => {
     vi.stubEnv('GEMINI_API_KEY_JOURNEY', '');
     await expect(speakJourney('teks')).rejects.toThrow(new AiVoiceUnavailable('GEMINI_API_KEY_JOURNEY belum diisi di .env'));
