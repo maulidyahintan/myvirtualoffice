@@ -264,6 +264,10 @@ oleh template animasi Remotion milik channel.
   gajah kayu, dan memasukkannya dengan rapi ke kotak mainan di sebelah kanannya, lalu menutup kotaknya dan berdiri
   tersenyum puas; mainan dan kotaknya IKUT TERGAMBAR, expression "happy"). Cocok di living-room untuk cerita Mamas
   belajar merapikan mainannya sendiri sesudah bermain (bertanggung jawab dan menjaga kebersihan).
+- Mamas saja: `climbing-off-bed-carefully` (turun pelan-pelan dari tepi kasur rendah di sebelah kanannya ke lantai,
+  badan sedikit membungkuk hati-hati sambil memegang ujung selimut, menoleh ke kiri dan ke kanan; kasurnya IKUT
+  TERGAMBAR, expression "thinking" atau "calm"). Cocok di bedroom-night atau bedroom-storm untuk cerita Mamas bangun
+  diam-diam di malam hari (misalnya hendak menemui Ibu atau mengambil wudhu tanpa membangunkan yang lain).
 - **Aksi belum ada?** Kalau narasi menceritakan gerakan yang tidak ada di daftar aksi (misal Mamas merobek
   kertas, melempar bola ke atas, mengayuh sepeda), JANGAN diam-diam memakai aksi yang tidak cocok. Isi
   `requestedAction` di adegan itu: `name` = id kebab-case bahasa Inggris (misal "tearing-paper"), `character`,

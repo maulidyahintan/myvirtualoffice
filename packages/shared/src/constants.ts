@@ -205,6 +205,8 @@ export const SCENE_PROPS = [
  * Mamas only: ducking-under-desk (crouches under a sturdy wooden study desk with his head ducked, one hand covering
  * his head and the other gripping a desk leg tightly; the desk and Mother kneeling and ducking beside it are drawn
  * with him).
+ * Mamas only: climbing-off-bed-carefully (slides slowly down off the edge of a low bed at his right onto the floor,
+ * stooping a little and holding the corner of the blanket, glancing carefully left and right; the bed is drawn with him).
  */
 export const ACTIONS = [
   'holding',
@@ -280,6 +282,7 @@ export const ACTIONS = [
   'writing-schedule',
   'ducking-under-desk',
   'brushing-teeth',
+  'climbing-off-bed-carefully',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;

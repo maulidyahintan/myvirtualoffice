@@ -83,6 +83,9 @@ const CAKE_CAUGHT = Number.POSITIVE_INFINITY;
 import { crouchPx, tidyLook, tidyingArms } from './puttingToysAway';
 import { FloorToys, TidyingLegs, ToyBoxBack, ToyBoxFront, heldToyArt } from './ToyTidying';
 
+import { climbLook, climbTransform, climbingArms } from './climbingOffBed';
+import { BedEdge, TrailingBlanket } from './BedEdge';
+
 /** Without a known start the toys are already in the closed box and he stands satisfied. */
 const TOYS_PUT_AWAY = Number.POSITIVE_INFINITY;
 
@@ -394,6 +397,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
     }
     case 'putting-toys-in-box':
       return tidyingArms(r.actionFrames ?? TOYS_PUT_AWAY);
+    case 'climbing-off-bed-carefully':
+      return climbingArms(r.actionFrames ?? f);
     case 'hugging-knees':
     case 'hiding-under-blanket': {
       // both forearms wrapped around the knees in front of the chest
@@ -634,6 +639,16 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     turun += tidy.headDropPx;
     gazeX = tidy.gazeX;
     gazeDown = tidy.gazeY;
+  }
+  // climbing off the bed: sliding down from the mattress, stooped, glancing left and right
+  const climbFrames = r.action === 'climbing-off-bed-carefully' ? (r.actionFrames ?? f) : null;
+  if (climbFrames !== null) {
+    const look = climbLook(climbFrames);
+    bodyTransform = climbTransform(climbFrames);
+    miring += look.headTiltDeg;
+    turun += look.headDuckPx;
+    gazeX = look.gazeX;
+    gazeDown = look.gazeY;
   }
   const stampPx = sulk ? stampLiftPx(sulkFrames) : 0;
   const puff = sulk ? stampPuff(sulkFrames) : null;
@@ -879,6 +894,15 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
         {body}
         <SofaLegs k={k} id={id} />
         <Television f={f} />
+      </g>
+    );
+  }
+  if (climbFrames !== null) {
+    return (
+      <g>
+        <BedEdge />
+        <TrailingBlanket elapsed={climbFrames} />
+        {body}
       </g>
     );
   }
