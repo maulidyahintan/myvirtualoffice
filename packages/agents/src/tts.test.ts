@@ -16,6 +16,8 @@ const PCM_BYTES = 480;
 const audioAnswer = () => new Response(JSON.stringify({ candidates: [{ content: { parts: [{ inlineData: { data: Buffer.alloc(PCM_BYTES).toString('base64') } }] } }] }));
 const usage = (file: string) => JSON.parse(fs.readFileSync(path.join(root, 'data', file), 'utf8'));
 const fetchMock = vi.fn();
+const { aiVoiceUsage } = await import('@kantor/shared');
+const usage0 = () => aiVoiceUsage(new Date(), 'journey');
 
 beforeEach(() => {
   vi.stubGlobal('fetch', fetchMock);
@@ -53,6 +55,43 @@ describe('speakJourney', () => {
   it('asks for the journey key when it is not set', async () => {
     vi.stubEnv('GEMINI_API_KEY_JOURNEY', '');
     await expect(speakJourney('teks')).rejects.toThrow(new AiVoiceUnavailable('GEMINI_API_KEY_JOURNEY belum diisi di .env'));
+  });
+});
+
+describe('backup journey keys', () => {
+  const dailyLimit = () => new Response(JSON.stringify({ error: { message: 'Quota exceeded for quota metric GenerateRequestsPerDayPerProjectPerModel-FreeTier' } }), { status: 429 });
+  const keyOf = (call: unknown[]) => (call[1] as { headers: Record<string, string> }).headers['x-goog-api-key'];
+
+  beforeEach(() => vi.stubEnv('GEMINI_API_KEY_JOURNEY_2', 'backup-key'));
+
+  it('speaks with the backup key when the main key runs out today, counting on the backup quota', async () => {
+    fetchMock.mockImplementation(async (_url: string, init: { headers: Record<string, string> }) => (init.headers['x-goog-api-key'] === 'journey-key' ? dailyLimit() : audioAnswer()));
+
+    const spoken = await speakJourney('teks');
+
+    expect(spoken.audio.length).toBe(44 + PCM_BYTES);
+    expect(keyOf(fetchMock.mock.calls.at(-1)!)).toBe('backup-key');
+    expect(usage('suara-ai-journey.json').exhaustedAt).toBeTruthy();
+    expect(usage('suara-ai-journey-2.json').requests).toBe(1);
+  });
+
+  it('goes straight to the backup key once the main key is known to be used up', async () => {
+    fs.writeFileSync(path.join(root, 'data', 'suara-ai-journey.json'), JSON.stringify({ ...usage0(), exhaustedAt: new Date().toISOString() }));
+
+    await speakJourney('teks');
+
+    expect(fetchMock.mock.calls.map(keyOf)).toEqual(['backup-key']);
+  });
+
+  it('says every key is used up when the backups run out too', async () => {
+    fetchMock.mockImplementation(async () => dailyLimit());
+    await expect(speakJourney('teks')).rejects.toThrow(/Semua 2 kunci Gemini sudah habis jatahnya/);
+  });
+
+  it('does not switch keys for a refusal that is not about quota', async () => {
+    fetchMock.mockImplementation(async () => new Response(JSON.stringify({ error: { message: 'bad text' } }), { status: 400 }));
+    await expect(speakJourney('teks')).rejects.toThrow('Suara AI ditolak Google: bad text');
+    expect(fetchMock.mock.calls.map(keyOf)).toEqual(['journey-key']);
   });
 });
 

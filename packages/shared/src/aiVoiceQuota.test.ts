@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { dateInZone, formatWait, midnightInZone, nextQuotaReset, quotaDay, quotaResetText } from './aiVoiceQuota.ts';
+import { aiVoiceKeys, aiVoiceUsageFile, dateInZone, formatWait, midnightInZone, nextQuotaReset, quotaDay, quotaResetText } from './aiVoiceQuota.ts';
 
 describe('quotaDay', () => {
   it('counts the day in Pacific time, not in UTC or Jakarta', () => {
@@ -69,3 +69,27 @@ describe('quotaResetText', () => {
   });
 });
 
+
+describe('aiVoiceKeys', () => {
+  it('lists the filled-in keys, main key first, then the backups in order', () => {
+    const env = { GEMINI_API_KEY_JOURNEY: 'utama', GEMINI_API_KEY_JOURNEY_3: ' tiga ', GEMINI_API_KEY_JOURNEY_2: 'dua', GEMINI_API_KEY: 'anak' };
+    expect(aiVoiceKeys('journey', env)).toEqual([
+      { slot: 1, env: 'GEMINI_API_KEY_JOURNEY', key: 'utama' },
+      { slot: 2, env: 'GEMINI_API_KEY_JOURNEY_2', key: 'dua' },
+      { slot: 3, env: 'GEMINI_API_KEY_JOURNEY_3', key: 'tiga' },
+    ]);
+  });
+
+  it('skips empty keys and keeps the accounts apart', () => {
+    expect(aiVoiceKeys('journey', { GEMINI_API_KEY_JOURNEY: '', GEMINI_API_KEY_JOURNEY_2: 'dua' }).map((k) => k.slot)).toEqual([2]);
+    expect(aiVoiceKeys('channel', { GEMINI_API_KEY_JOURNEY: 'journey' })).toEqual([]);
+  });
+});
+
+describe('aiVoiceUsageFile', () => {
+  it('keeps a separate usage file for every key', () => {
+    expect(aiVoiceUsageFile('journey')).toBe('suara-ai-journey.json');
+    expect(aiVoiceUsageFile('journey', 2)).toBe('suara-ai-journey-2.json');
+    expect(aiVoiceUsageFile('channel')).toBe('suara-ai.json');
+  });
+});
