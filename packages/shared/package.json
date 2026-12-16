@@ -14,7 +14,8 @@
     "./shortsHook": "./src/shortsHook.ts",
     "./notifications": "./src/notifications.ts",
     "./productContent": "./src/productContent.ts",
-    "./speechAlignment": "./src/speechAlignment.ts"
+    "./speechAlignment": "./src/speechAlignment.ts",
+    "./compilationBridge": "./src/compilationBridge.ts"
   },
   "scripts": {
     "typecheck": "tsc --noEmit -p ."

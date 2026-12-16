@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { spawn } from 'node:child_process';
 import { memorizationShortHook } from '@kantor/shared/shortsHook';
+import { chapterStartsWithBridges, compilationBridges, COMPILATION_BRIDGE_SECONDS } from '@kantor/shared/compilationBridge';
 import { SILENCE_FILTER, parseSilences } from './speechPauses.ts';
 import {
   ensureDir,
@@ -439,6 +440,24 @@ export async function renderScenePreview(ep: Episode, index: number, onLine?: (s
   return file;
 }
 
+/** Render the "Setelah ini" cards of a compilation (silent audio track, so every part joins the same way). */
+async function renderCompilationBridges(episodeId: string, titles: string[], onLine?: (s: string) => void): Promise<string[]> {
+  const dir = ensureDir(paths.renders());
+  const files: string[] = [];
+  for (const [i, bridge] of compilationBridges(titles).entries()) {
+    const propsFile = path.join(dir, `${episodeId}.jembatan-${i + 1}.json`);
+    const file = path.join(dir, `${episodeId}.jembatan-${i + 1}.mp4`);
+    fs.writeFileSync(propsFile, JSON.stringify(bridge));
+    try {
+      await jalankan(['render', 'src/index.ts', 'Jembatan', file, `--props=${propsFile}`, '--enforce-audio-track'], onLine);
+    } finally {
+      fs.rmSync(propsFile, { force: true });
+    }
+    files.push(file);
+  }
+  return files;
+}
+
 /**
  * Compilation: join the finished videos of other episodes, in order, into one long video. The sources are
  * re-encoded together (robust against small differences between renders); nothing is re-rendered. Returns
@@ -460,16 +479,17 @@ export async function renderCompilationVideo(ep: Episode, onLine?: (s: string) =
     return file;
   });
 
-  // where each video starts in the compilation
-  const placed: CompilationItem[] = [];
-  let t = 0;
-  for (const [i, f] of files.entries()) {
-    placed.push({ ...items[i], start: Math.round(t * 10) / 10 });
-    t += await durasiAudio(f);
-  }
+  // where each video starts in the compilation: every video after the first opens with its "Setelah ini" card
+  const durations: number[] = [];
+  for (const f of files) durations.push(await durasiAudio(f));
+  const starts = chapterStartsWithBridges(durations);
+  const placed: CompilationItem[] = items.map((item, i) => ({ ...item, start: starts[i] }));
+  const t = durations.reduce((a, b) => a + b, 0) + (files.length - 1) * COMPILATION_BRIDGE_SECONDS;
 
+  const bridges = await renderCompilationBridges(ep.id, items.map((x) => x.title), onLine);
+  const parts = files.flatMap((f, i) => (i === 0 ? [f] : [bridges[i - 1], f]));
   const list = path.join(dir, `${ep.id}.concat.txt`);
-  fs.writeFileSync(list, files.map((f) => `file '${f.replace(/'/g, "'\\''")}'`).join('\n'));
+  fs.writeFileSync(list, parts.map((f) => `file '${f.replace(/'/g, "'\\''")}'`).join('\n'));
   const video = `${ep.id}.mp4`;
   const out = path.join(dir, video);
   fs.rmSync(out, { force: true });
@@ -486,6 +506,7 @@ export async function renderCompilationVideo(ep: Episode, onLine?: (s: string) =
     out,
   ]);
   fs.rmSync(list, { force: true });
+  for (const b of bridges) fs.rmSync(b, { force: true });
   if (!fs.existsSync(out)) throw new Error(`Gagal menggabungkan video: ${log.trim().split("\n").slice(-4).join(" | ")}`);
   return { video, items: placed };
 }

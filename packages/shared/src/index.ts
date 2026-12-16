@@ -26,3 +26,4 @@ export * from './shortsHook.ts';
 export * from './notifications.ts';
 export * from './sceneRetention.ts';
 export * from './retentionReport.ts';
+export * from './compilationBridge.ts';

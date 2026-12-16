@@ -1,6 +1,8 @@
 import React from 'react';
 import { Composition, Still } from 'remotion';
 import { FPS } from '@kantor/shared/constants';
+import { COMPILATION_BRIDGE_SECONDS } from '@kantor/shared/compilationBridge';
+import { CompilationBridge } from './CompilationBridge';
 import { Episode, calculateEpisodeMetadata } from './Episode';
 import { Thumbnail } from './Thumbnail';
 import { PROTOTYPE_3D_DURATION, Prototype3D } from './Prototype3D';
@@ -62,6 +64,16 @@ export const Root: React.FC = () => (
       durationInFrames={300}
       defaultProps={sampleMemorization}
       calculateMetadata={calculateEpisodeMetadata}
+    />
+    {/* kartu "Setelah ini" di antara video kompilasi */}
+    <Composition
+      id="Jembatan"
+      component={CompilationBridge}
+      width={1920}
+      height={1080}
+      fps={FPS}
+      durationInFrames={COMPILATION_BRIDGE_SECONDS * FPS}
+      defaultProps={{ nextTitle: 'Takut Gelap? Ingat Allah Tidak Pernah Tidur', position: 3, total: 6 }}
     />
     {/* prototipe tokoh 3D */}
     <Composition id="Prototipe3D" component={Prototype3D} width={1920} height={1080} fps={FPS} durationInFrames={PROTOTYPE_3D_DURATION} />
