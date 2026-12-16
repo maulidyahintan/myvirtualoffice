@@ -6,6 +6,46 @@ import { stageStyle, transitionStyle, clampCamera } from './SceneView';
 import { CharacterFigure } from './characters/CharacterFigure';
 import { arabicFont, titleFont, textFont, warna } from './theme';
 import { arabicFontSize } from './arabicText';
+import { verseProgressLabel, verseStars, type VerseStarState } from './memorizationProgress';
+
+/** Frames one breath of the current verse's star takes (it gently grows and shrinks). */
+const STAR_PULSE_FRAMES = 24;
+const STAR_PATH = 'M50 5 L61 37 L95 38 L68 59 L78 92 L50 72 L22 92 L32 59 L5 38 L39 37 Z';
+
+/** The current star breathes; the star finished last pops in; the others stay still. */
+function starScale(state: VerseStarState, next: VerseStarState | undefined, pulse: number, pop: number): number {
+  if (state === 'current') return pulse;
+  if (state === 'done' && next === 'current') return 0.6 + pop * 0.4;
+  return 1;
+}
+
+/** One star per verse: gold once read, glowing while it is being read, outlined until then. */
+const VerseStars: React.FC<{ states: VerseStarState[]; size: number; filledAt: number }> = ({ states, size, filledAt }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const pulse = 1 + 0.12 * Math.sin((frame / STAR_PULSE_FRAMES) * Math.PI * 2);
+  // the star of the verse just finished pops in when the next verse starts
+  const pop = spring({ frame: frame - filledAt, fps, config: { damping: 9, stiffness: 170 } });
+  return (
+    <div style={{ display: 'flex', gap: size * 0.18 }}>
+      {states.map((state, i) => {
+        const scale = starScale(state, states[i + 1], pulse, pop);
+        return (
+          <svg key={i} width={size} height={size} viewBox="0 0 100 100" style={{ transform: `scale(${scale})` }}>
+            <path
+              d={STAR_PATH}
+              fill={state === 'todo' ? 'rgba(255,255,255,0.5)' : warna.emas}
+              stroke={state === 'current' ? '#FFFBF0' : '#C98F2A'}
+              strokeWidth={state === 'current' ? 8 : 5}
+              strokeLinejoin="round"
+              style={state === 'current' ? { filter: 'drop-shadow(0 0 8px rgba(232,176,74,0.95))' } : undefined}
+            />
+          </svg>
+        );
+      })}
+    </div>
+  );
+};
 
 // Satu ayat dalam video hafalan. Ayat bisa dibaca berulang (ulang),
 // latar tetap sama selama pengulangan, hanya penanda bacaan yang berganti.
@@ -102,8 +142,15 @@ export const VerseView: React.FC<{
         }}
       >
         <div style={pil}>📖 Surat {surahName}</div>
-        <div style={pil}>{basmalah ? 'Basmalah' : `Ayat ${keAyat} / ${totalAyat}`}</div>
+        <div style={pil}>{verseProgressLabel(totalAyat, basmalah ? 0 : keAyat)}</div>
       </div>
+
+      {/* bintang kemajuan: satu per ayat, terisi setelah ayatnya selesai dibaca */}
+      {basmalah ? null : (
+        <div style={{ position: 'absolute', top: vertikal ? 280 : 120, left: 0, right: 0, display: 'flex', justifyContent: 'center', opacity: masuk }}>
+          <VerseStars states={verseStars(totalAyat, keAyat)} size={vertikal ? 56 : 44} filledAt={transisi} />
+        </div>
+      )}
 
       {/* kartu ayat */}
       <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'center', paddingBottom: vertikal ? 120 : 30 }}>

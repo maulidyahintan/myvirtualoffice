@@ -17,6 +17,7 @@ import { HOOK_SECONDS } from '@kantor/shared/shortsHook';
 import { audibleSeconds, introMusicPlaybackRate, introOutroFrames, openingAndClosingFrames, sceneFrames, memorizationFrames, memorizationSegments, totalFrames } from '@kantor/shared/timing';
 import { SceneView, stageStyle, clampCamera } from './SceneView';
 import { VerseView } from './Memorization';
+import { memorizationCheer } from './memorizationProgress';
 import { Backdrop } from './backgrounds/Backdrop';
 import { CharacterFigure } from './characters/CharacterFigure';
 import { ExpressionEffect } from './Effects';
@@ -152,7 +153,37 @@ const HookBanner: React.FC<{ text: string; durasi: number }> = ({ text, durasi }
   );
 };
 
-const Outro: React.FC = () => {
+/** Stars raining down behind the cheer at the end of a memorization video. */
+const CHEER_STAR_COUNT = 18;
+const CHEER_STAR_FALL_FRAMES = 70;
+const CHEER_STAR_MARGIN_PX = 80;
+
+const CheerStars: React.FC = () => {
+  const frame = useCurrentFrame();
+  const { width, height } = useVideoConfig();
+  return (
+    <AbsoluteFill style={{ pointerEvents: 'none' }}>
+      {Array.from({ length: CHEER_STAR_COUNT }, (_, i) => {
+        // spread evenly across the width, each star with its own delay and size (deterministic, so renders match)
+        const x = ((i + 0.5) / CHEER_STAR_COUNT) * width + Math.sin(i * 7.3) * 30;
+        const delay = (i * 5) % 30;
+        // falls through the whole picture and starts again from the top, so the rain never piles up
+        const fall = (((frame - delay) / CHEER_STAR_FALL_FRAMES) % 1) * (height + CHEER_STAR_MARGIN_PX * 2) - CHEER_STAR_MARGIN_PX;
+        const size = 34 + ((i * 13) % 4) * 10;
+        return (
+          <div
+            key={i}
+            style={{ position: 'absolute', left: x, top: fall, fontSize: size, transform: `rotate(${(frame + i * 20) * 3}deg)`, opacity: frame > delay ? 1 : 0 }}
+          >
+            ⭐
+          </div>
+        );
+      })}
+    </AbsoluteFill>
+  );
+};
+
+const Outro: React.FC<{ cheer?: { title: string; subtitle: string } }> = ({ cheer }) => {
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
   const vertikal = height > width;
@@ -174,10 +205,16 @@ const Outro: React.FC = () => {
         </div>
         <ExpressionEffect expression="happy" x={vertikal ? 1000 : 1080} y={520} />
       </Panggung>
+      {cheer ? <CheerStars /> : null}
       <AbsoluteFill style={{ alignItems: 'center', paddingTop: vertikal ? 260 : 130 }}>
         <div style={{ fontFamily: titleFont, fontWeight: 700, fontSize: 96, color: '#FFF3C4', transform: `scale(${s}) rotate(${Math.sin(frame / 14) * 2}deg)` }}>
-          Sampai jumpa!
+          {cheer ? cheer.title : 'Sampai jumpa!'}
         </div>
+        {cheer ? (
+          <div style={{ fontFamily: textFont, fontWeight: 800, fontSize: vertikal ? 46 : 44, color: '#FFFFFF', marginTop: 16, opacity: s, textAlign: 'center', padding: '0 60px' }}>
+            {cheer.subtitle}
+          </div>
+        ) : null}
         {vertikal ? (
           <div style={{ marginTop: 40, opacity: s }}>
             <Logo tinggi={60} />
@@ -326,7 +363,9 @@ export const Episode: React.FC<EpisodeVideoProps> = ({
 
       {hasClosing ? (
         <Sequence from={mulai - TRANSISI} durationInFrames={outro} name="Outro">
-          <Outro />
+          <Outro
+            cheer={memorization ? memorizationCheer(memorization.surahName, memorization.verses.filter((v) => v.number > 0).length) : undefined}
+          />
         </Sequence>
       ) : null}
 
