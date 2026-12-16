@@ -16,7 +16,7 @@ import {
 import { AutoRefresh } from '@/components/AutoRefresh';
 import { JourneyPlatformIcons } from '@/components/JourneyPlatformIcons';
 import { SubmitButton } from '@/components/SubmitButton';
-import { shortWhen } from '@/lib/journeyView';
+import { FOLDED_JOURNEY_SECTIONS, openSections, shortWhen, toggleSectionHref } from '@/lib/journeyView';
 import { proposeJourneyIdeas } from './actions';
 
 export const dynamic = 'force-dynamic';
@@ -68,7 +68,10 @@ function Stat({ value, label, href }: { value: number; label: string; href?: str
   );
 }
 
-export default function JourneyDashboardPage() {
+export default async function JourneyDashboardPage({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
+  const { buka } = await searchParams;
+  const open = openSections(buka);
+  const folded = (key: string) => FOLDED_JOURNEY_SECTIONS.includes(key) && !open.has(key);
   const posts = listJourneyPosts();
   const cfg = loadConfig();
   const researching = isBusy('journey');
@@ -134,13 +137,27 @@ export default function JourneyDashboardPage() {
       </div>
 
       <h2 style={{ margin: '8px 0 0' }}>🗂️ Papan Kerja</h2>
-      <div className="board" style={{ gridTemplateColumns: `repeat(${JOURNEY_SECTIONS.length}, minmax(170px, 1fr))` }}>
+      {/* finished and rejected posts fold into thin strips so the work columns get the room, like Kids' Draft */}
+      <div className="board" style={{ gridTemplateColumns: JOURNEY_SECTIONS.map((s) => (folded(s.key) ? '46px' : 'minmax(170px, 1fr)')).join(' ') }}>
         {JOURNEY_SECTIONS.map((section) => {
           const shown = posts.filter((p) => section.statuses.includes(p.status));
+          if (folded(section.key)) {
+            return (
+              <Link key={section.key} href={toggleSectionHref(open, section.key)} className="kolom-lipat" title={`Tampilkan ${section.title}`}>
+                <span className="kolom-lipat-jumlah">{shown.length}</span>
+                <span className="kolom-lipat-judul">{section.title}</span>
+              </Link>
+            );
+          }
           return (
             <section key={section.key} className="kolom">
               <h3>
                 {section.title} <span>{shown.length}</span>
+                {FOLDED_JOURNEY_SECTIONS.includes(section.key) ? (
+                  <Link href={toggleSectionHref(open, section.key)} className="kolom-tutup" title={`Sembunyikan ${section.title}`}>
+                    ✕
+                  </Link>
+                ) : null}
               </h3>
               <div className="kolom-isi">
                 {shown.map((post) => (

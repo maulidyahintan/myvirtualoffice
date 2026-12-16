@@ -15,3 +15,19 @@ export function monthTitle(month: string): string {
 export function journeyFileUrl(post: { id: string; updated: string }, file: string, download = false): string {
   return `/api/journey/${post.id}/${file}?v=${encodeURIComponent(post.updated)}${download ? '&unduh' : ''}`;
 }
+
+/** Board columns folded into a thin strip unless opened: finished and rejected posts. */
+export const FOLDED_JOURNEY_SECTIONS: readonly string[] = ['tayang', 'tolak'];
+
+/** The open folded columns from the page address (`?buka=tayang,tolak`). */
+export function openSections(value: string | string[] | undefined): Set<string> {
+  return new Set(String(value ?? '').split(',').filter((key) => FOLDED_JOURNEY_SECTIONS.includes(key)));
+}
+
+/** Address of the board with one folded column opened or folded again. */
+export function toggleSectionHref(open: ReadonlySet<string>, key: string): string {
+  const next = new Set(open);
+  if (next.has(key)) next.delete(key);
+  else next.add(key);
+  return next.size ? `/journey?buka=${[...next].join(',')}` : '/journey';
+}

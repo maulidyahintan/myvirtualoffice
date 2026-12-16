@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { journeyFileUrl, monthTitle, shortWhen } from './journeyView';
+import { journeyFileUrl, monthTitle, openSections, shortWhen, toggleSectionHref } from './journeyView';
 
 describe('shortWhen', () => {
   it('shows the day, date and time in Indonesian', () => {
@@ -18,5 +18,18 @@ describe('journeyFileUrl', () => {
     const post = { id: 'journey-a', updated: '2026-12-16T01:00:00Z' };
     expect(journeyFileUrl(post, 'reel.mp4')).toBe('/api/journey/journey-a/reel.mp4?v=2026-12-16T01%3A00%3A00Z');
     expect(journeyFileUrl(post, 'carousel.zip', true)).toMatch(/&unduh$/);
+  });
+});
+
+describe('folded board columns', () => {
+  it('reads only the foldable columns from the address', () => {
+    expect([...openSections('tayang,naskah,tolak')]).toEqual(['tayang', 'tolak']);
+    expect(openSections(undefined).size).toBe(0);
+  });
+
+  it('opens a folded column and folds it again', () => {
+    expect(toggleSectionHref(new Set(), 'tayang')).toBe('/journey?buka=tayang');
+    expect(toggleSectionHref(new Set(['tayang', 'tolak']), 'tayang')).toBe('/journey?buka=tolak');
+    expect(toggleSectionHref(new Set(['tolak']), 'tolak')).toBe('/journey');
   });
 });
