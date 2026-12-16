@@ -1,8 +1,8 @@
 {
   "id": "lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa",
   "created": "2026-12-16T04:52:29.398Z",
-  "modified": "2026-12-16T04:52:29.398Z",
-  "status": "idea",
+  "modified": "2026-12-16T09:14:58.106Z",
+  "status": "needs_audio",
   "idea": {
     "title": "Lampu Dapur Menyala Jam 3 Pagi! Siapa yang Makan di Malam Gelap?",
     "series": "kisah-sebelum-tidur",
@@ -18,12 +18,862 @@
       "Perkiraan 1 Ramadhan 1448 H = 8 Feb 2027: https://www.gebrak.id/?p=55486"
     ]
   },
-  "revisionCount": 0,
+  "revisionCount": 1,
   "log": [
     {
       "time": "2026-12-16T04:52:29.398Z",
       "by": "riset",
       "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-16T09:14:58.105Z",
+      "by": "sutradara",
+      "message": "Adegan 3 butuh aksi baru \"climbing-off-bed-carefully\" (Mamas turun pelan-pelan dari kasur sambil memegang ujung selimut, badan sedikit membungkuk hati-hati, menoleh ke kiri dan kanan.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-16T09:14:58.105Z",
+      "by": "sutradara",
+      "message": "Adegan 4 butuh aksi baru \"stretching-and-rolling\" (Mochi keluar dari balik gorden dengan bulu ekor mengembang, meregangkan badan panjang sekali dengan kaki depan terjulur, lalu terguling pelan ke samping di karpet karena masih mengantuk.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-16T09:14:58.106Z",
+      "by": "sutradara",
+      "message": "Adegan 6 butuh aksi baru \"holding-tummy-shyly\" (Mamas memegang perutnya dengan kedua tangan sambil sedikit menunduk malu dan tersipu, saat perutnya berbunyi kruuuk.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-16T09:14:58.106Z",
+      "by": "pemulihan",
+      "message": "Naskah, adegan & 3 rekaman dipulihkan dari pekerjaan 16 Des pagi; belum ada suara: adegan 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16"
     }
-  ]
+  ],
+  "script": {
+    "title": "Siapa yang Makan di Dapur Jam 3 Pagi? Belajar Sahur Bersama Mamas",
+    "summary": "Jam tiga pagi, Mamas terbangun karena bunyi sendok dari dapur dan melihat lampu dapur menyala. Kasur Mochi juga kosong, dan Mamas sempat menuduh Mochi makan ikan Ibu diam-diam. Mamas ingin tidur lagi, tapi bunyinya tidak berhenti. Ternyata Mochi bersembunyi di balik gorden, jadi Mamas minta maaf karena sudah salah sangka. Lalu ia memberanikan diri mengintip bersama Mochi dan mengumpulkan petunjuk: jam dinding, bau nasi hangat, bayangan di dinding, dan perutnya yang tiba-tiba berbunyi. Ternyata Ibu sedang sahur untuk puasa Senin. Mamas minta kue cokelat yang banyak, lalu Ibu menjelaskan bahwa sahur cukup dengan nasi, lauk, dan air putih secukupnya. Ibu juga mengajarkan sabda Rasulullah ﷺ bahwa sahur itu berkah. Mamas belajar sahur dengan membaca Bismillah sebagai persiapan Ramadhan, sementara Mochi menemani dan makan sedikit saja. Rasa takut Mamas berubah menjadi tenang dan senang.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Ting… ting… Mamas terbangun. Ada bunyi sendok dari dapur! Padahal malam masih gelap sekali.",
+        "visualDirection": "Kamar malam yang remang, Mamas duduk di kasur sambil memeluk bantal, ada cahaya tipis dari celah pintu."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas melihat jam dinding. Jarum pendeknya di angka tiga. Lampu dapur menyala terang. Dan kasur kecil Mochi… kosong! Siapa yang makan malam-malam begini, ya?",
+        "visualDirection": "Bedroom-night, kamera menyorot jam dinding lalu keranjang tidur Mochi yang kosong."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Mochi? Mochi di mana? Jangan-jangan Mochi makan ikan Ibu diam-diam!",
+        "visualDirection": "Bedroom-night, Mamas turun pelan dari kasur sambil memegang ujung selimut, badannya sedikit membungkuk hati-hati."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas ingin kembali ke kasur dan menutup kepala dengan selimut. Tapi ting… ting… bunyinya terus terdengar. Mamas jadi makin penasaran. Mamas berjalan pelan-pelan. Tiba-tiba, ada yang bergerak di balik gorden! Ekornya mengembang besar. Ternyata Mochi! Dia keluar sambil meregangkan badan panjaaang sekali, lalu terguling karena masih mengantuk.",
+        "visualDirection": "Bedroom-night, Mamas ragu di tepi kasur, lalu Mochi muncul dari balik gorden dengan bulu mengembang, meregangkan badan panjang, dan jatuh terguling lucu di karpet."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Mochi! Bikin kaget saja. Maaf ya, Mochi, Mamas sudah salah sangka. Kalau bukan kamu yang makan, lalu siapa di dapur? Ayo, Mochi, temani Mamas, ya.",
+        "visualDirection": "Mamas mengelus dada lega, mengusap kepala Mochi sebagai tanda minta maaf, lalu menggendongnya dan menatap ke arah lorong yang terang."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas dan Mochi mengintip bersama. Hmm, ada bau nasi hangat dan telur dadar. Mochi mengendus-endus, kepalanya maju-mundur lucu. Lalu… kruuuk! Mochi menoleh kaget. Hihi, ternyata itu bunyi perut Mamas! Ada bayangan panjang di dinding dapur. Hati Mamas berdebar-debar.",
+        "visualDirection": "Dari ambang pintu dapur, Mamas memegang perutnya malu dan Mochi menoleh dengan telinga tegak; bayangan lembut terlihat di dinding, suasana tenang tidak menyeramkan."
+      },
+      {
+        "type": "question",
+        "speaker": "narrator",
+        "narration": "Hayo, adik-adik. Menurut adik, siapa yang makan di dapur jam tiga pagi? Coba tebak dulu, ya!",
+        "visualDirection": "Gambar diam pada bayangan di dinding dapur, dengan tanda tanya kecil berkilau lembut."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mochi berlari duluan. Dia menggosok-gosokkan kepalanya ke kaki seseorang. Ada kerudung pink di sana. Ternyata itu Ibu!",
+        "visualDirection": "Dapur hangat, Ibu duduk di meja makan dengan piring nasi, Mochi bermanja di kakinya."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Eh, Mas sudah bangun? Sini, Nak. Ini Ibu, jangan takut.",
+        "visualDirection": "Ibu membuka tangan dengan hangat, Mamas berlari kecil dan memeluk Ibu."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ibu! Mamas kira ada siapa. Kenapa Ibu makan waktu masih gelap begini? Mamas juga lapar! Boleh Mamas makan kue cokelat yang banyak?",
+        "visualDirection": "Mamas duduk di kursi sebelah Ibu, menunjuk toples kue cokelat di atas lemari dapur dengan semangat."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Ibu sedang sahur, Mas. Hari ini hari Senin. Ibu mau puasa karena Allah. Rasulullah ﷺ juga suka berpuasa di hari Senin. Kue cokelatnya nanti saja, ya. Kalau sahur, kita makan nasi, lauk, dan minum air putih secukupnya. Supaya badan kuat dan perut tidak sakit.",
+        "visualDirection": "Ibu menunjuk kalender kecil di dinding dapur yang menandai hari Senin, lalu menggeser segelas air putih ke dekat Mamas."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Sahur itu makan sebelum waktu Subuh, supaya kuat berpuasa seharian. Rasulullah ﷺ punya pesan tentang sahur. Coba Mas ikuti, ya.",
+        "visualDirection": "Ibu duduk menghadap Mamas dengan lembut, Mochi duduk manis di lantai mendengarkan."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Tasaḥḥarū, fa inna fis-saḥūri barakah.",
+        "visualDirection": "Dapur dengan cahaya hangat lampu, Mamas duduk tegak dengan kedua tangan di pangkuan."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, bersahurlah, karena dalam sahur ada berkah. Berkah itu kebaikan dari Allah yang terus bertambah. Sebentar lagi Ramadhan. Mas mau belajar sahur bareng Ibu? Sebelum makan, kita baca apa? Yuk, adik-adik, ikut Mamas!",
+        "visualDirection": "Ibu menyendokkan sedikit nasi dan telur ke piring kecil Mamas, Mamas mengangguk semangat."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Bismillāh.",
+        "visualDirection": "Mamas mengangkat sendok dengan tangan kanan, Ibu mengelus kepala Mamas di sampingnya."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas makan pelan-pelan dengan tangan kanan, lalu minum air putih. Mochi menemani, makan biskuit kucingnya sedikit saja, lalu meringkuk puas. Langit masih gelap. Adzan Subuh terdengar. Ternyata yang makan jam tiga pagi itu Ibu, sedang sahur yang penuh berkah. Mamas tidak takut lagi. Nanti di bulan Ramadhan, Mamas mau bangun sahur lagi bersama Ibu. Sampai jumpa, adik-adik!",
+        "visualDirection": "Kitchen, jendela dapur masih gelap kebiruan, Mamas bersandar pada Ibu di meja makan, Mochi meringkuk tidur di kursi."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "hadits",
+        "arabicText": "تَسَحَّرُوا فَإِنَّ فِي السَّحُورِ بَرَكَةً",
+        "latin": "Tasaḥḥarū, fa inna fis-saḥūri barakah.",
+        "translation": "Bersahurlah kalian, karena dalam sahur ada keberkahan.",
+        "source": "HR. al-Bukhari no. 1923 dan Muslim no. 1095, dari Anas bin Malik radhiyallahu 'anhu"
+      },
+      {
+        "type": "hadits",
+        "translation": "Rasulullah ﷺ ditanya tentang puasa hari Senin, lalu beliau menjawab: \"Itu adalah hari aku dilahirkan dan hari aku diutus (atau diturunkan wahyu kepadaku).\"",
+        "source": "HR. Muslim no. 1162, dari Abu Qatadah al-Anshari radhiyallahu 'anhu"
+      },
+      {
+        "type": "doa",
+        "arabicText": "بِسْمِ اللَّهِ",
+        "latin": "Bismillāh.",
+        "translation": "Dengan nama Allah. (Nabi ﷺ bersabda kepada seorang anak: \"Wahai anak, sebutlah nama Allah, makanlah dengan tangan kananmu, dan makanlah yang dekat denganmu.\")",
+        "source": "HR. al-Bukhari no. 5376 dan Muslim no. 2022, dari Umar bin Abi Salamah radhiyallahu 'anhu"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Syariat: tidak ada visualisasi Nabi, sahabat, atau malaikat. Rasulullah ﷺ hanya disebut lewat dialog Ibu. Ketiga dalil punya sumber spesifik dan masyhur. Tidak ada keutamaan amalan yang dikarang.",
+      "Ibu berkata 'Rasulullah ﷺ juga suka berpuasa di hari Senin'. Kalimat ini sesuai dengan HR. Muslim 1162. Kata 'suka' juga didukung hadits Aisyah (HR. at-Tirmidzi no. 745, an-Nasa'i). Aman dipakai.",
+      "Pemisahan bacaan Arab sudah benar. Scene 13 (Tasaḥḥarū...) dan scene 15 (Bismillāh) hanya berisi bacaan latin. Arti hadits ada di scene 14 yang terpisah.",
+      "Struktur cerita sudah kuat. Cerita langsung dibuka dengan kejadian (bunyi sendok). Pertanyaan 'siapa yang makan?' baru dijawab di akhir. Perasaan Mamas berubah dari takut menjadi tenang dan senang. Doa dibungkus masalah kecil (lapar, minta kue cokelat). Ada momen tebak-tebakan, ajakan 'Yuk, adik-adik, ikut Mamas!', dan beberapa momen lucu Mochi (terguling, kaget bunyi perut).",
+      "Perilaku negatif sudah ada penyelesaiannya. Mamas sempat menuduh Mochi, lalu minta maaf. Mamas minta kue cokelat yang banyak, lalu Ibu meluruskan dengan lembut.",
+      "Perbaikan kecil (opsional): salam 'Assalamu'alaikum, adik-adik!' di akhir scene 1 terasa janggal setelah suasana tegang. Pertimbangkan memindahkannya ke kalimat sapaan narator di scene 2. Bisa juga ditulis 'Assalamu'alaikum, adik-adik. Mamas kenapa, ya?' supaya rasa penasaran tetap terjaga.",
+      "Perbaikan kecil (opsional): scene 16, 'Ternyata yang makan jam tiga pagi itu Ibu, sedang sahur yang penuh berkah.' Kalimat ini 13 kata. Pecah jadi dua, misalnya: 'Ternyata yang makan jam tiga pagi itu Ibu. Ibu sedang sahur yang penuh berkah.'",
+      "Catatan logika waktu (opsional): dari jam 3 langsung terdengar adzan Subuh terasa cepat. Bisa ditambah 'Tidak lama kemudian, adzan Subuh terdengar.' Bisa juga cukup 'Sebentar lagi waktu Subuh.'",
+      "Tempo: 385 kata. Dengan tempo bicara anak ±1,4 kata/detik, durasinya sekitar 4,6 menit, sedikit di bawah 5 menit. Masih di dalam batas kata. Kalau ingin pas 5 menit, kembangkan sedikit adegan makan bersama (dialog singkat Mamas–Ibu), jangan mengulang pesan."
+    ],
+    "humanCheck": [
+      "Dalil 1: hadits 'تَسَحَّرُوا فَإِنَّ فِي السَّحُورِ بَرَكَةً' (Tasaḥḥarū, fa inna fis-saḥūri barakah), artinya 'Bersahurlah kalian, karena dalam sahur ada keberkahan'. Sumber: HR. al-Bukhari no. 1923 dan Muslim no. 1095, dari Anas bin Malik. Cek nomor hadits dan harakat السَّحُورِ (ada riwayat yang membaca سُحُور/السُّحُورِ). Pastikan latin yang dibacakan sama dengan teks Arab yang ditampilkan.",
+      "Dalil 2: hadits puasa Senin, 'Itu adalah hari aku dilahirkan dan hari aku diutus (atau diturunkan wahyu kepadaku)'. Sumber: HR. Muslim no. 1162, dari Abu Qatadah al-Anshari. Cek nomor hadits dan terjemahnya.",
+      "Dalil 3: doa 'بِسْمِ اللَّهِ' (Bismillāh), dengan hadits 'Wahai anak, sebutlah nama Allah, makanlah dengan tangan kananmu, dan makanlah yang dekat denganmu'. Sumber: HR. al-Bukhari no. 5376 dan Muslim no. 2022, dari Umar bin Abi Salamah. Cek nomor hadits dan terjemahnya.",
+      "Klaim lisan Ibu: 'Rasulullah ﷺ juga suka berpuasa di hari Senin'. Pastikan Anda setuju kalimat ini cukup didukung HR. Muslim 1162 (dan hadits Aisyah di at-Tirmidzi/an-Nasa'i), tanpa perlu dicantumkan di evidences.",
+      "Definisi berkah: 'kebaikan dari Allah yang terus bertambah'. Cek apakah penyederhanaan ini bisa diterima untuk anak 4–6 tahun.",
+      "Pastikan bayangan di dinding dapur dan suasana malam gelap tidak dibuat menyeramkan saat produksi visual dan efek suara. Tidak boleh ada kejutan suara keras."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Ting… ting… Mamas terbangun. Ada bunyi sendok dari dapur! Padahal malam masih gelap sekali.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas"
+      ],
+      "expression": "surprised",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "startled",
+          "at": "Ting"
+        },
+        {
+          "character": "mamas",
+          "action": "hugging-knees",
+          "at": "Padahal"
+        }
+      ],
+      "props": [
+        "pillow"
+      ],
+      "voiceTone": "berbisik penasaran, sedikit tegang",
+      "screenText": "Ting… ting…"
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas melihat jam dinding. Jarum pendeknya di angka tiga. Lampu dapur menyala terang. Dan kasur kecil Mochi… kosong! Siapa yang makan malam-malam begini, ya?",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas"
+      ],
+      "expression": "thinking",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Siapa yang makan"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "kosong"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Siapa yang makan"
+        }
+      ],
+      "props": [
+        "pillow"
+      ],
+      "screenText": "Jam 3 pagi",
+      "voiceTone": "misterius tapi lembut"
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Mochi? Mochi di mana? Jangan-jangan Mochi makan ikan Ibu diam-diam!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas"
+      ],
+      "expression": "thinking",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Jangan-jangan"
+        }
+      ],
+      "requestedAction": {
+        "name": "climbing-off-bed-carefully",
+        "character": "mamas",
+        "description": "Mamas turun pelan-pelan dari kasur sambil memegang ujung selimut, badan sedikit membungkuk hati-hati, menoleh ke kiri dan kanan."
+      },
+      "voiceTone": "berbisik curiga"
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas ingin kembali ke kasur dan menutup kepala dengan selimut. Tapi ting… ting… bunyinya terus terdengar. Mamas jadi makin penasaran. Mamas berjalan pelan-pelan. Tiba-tiba, ada yang bergerak di balik gorden! Ekornya mengembang besar. Ternyata Mochi! Dia keluar sambil meregangkan badan panjaaang sekali, lalu terguling karena masih mengantuk.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mamas",
+          "action": "startled",
+          "at": "Tiba-tiba"
+        },
+        {
+          "character": "mochi",
+          "action": "hiding-behind-pillow",
+          "at": "Tiba-tiba"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Dia keluar"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Tiba-tiba"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Ternyata Mochi"
+        },
+        {
+          "character": "mochi",
+          "expression": "calm"
+        }
+      ],
+      "requestedAction": {
+        "name": "stretching-and-rolling",
+        "character": "mochi",
+        "description": "Mochi keluar dari balik gorden dengan bulu ekor mengembang, meregangkan badan panjang sekali dengan kaki depan terjulur, lalu terguling pelan ke samping di karpet karena masih mengantuk."
+      },
+      "voiceTone": "tegang pelan lalu lucu"
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Mochi! Bikin kaget saja. Maaf ya, Mochi, Mamas sudah salah sangka. Kalau bukan kamu yang makan, lalu siapa di dapur? Ayo, Mochi, temani Mamas, ya.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "approaching"
+        },
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Kalau bukan"
+        },
+        {
+          "character": "mamas",
+          "action": "carrying-cat",
+          "at": "Ayo, Mochi"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Maaf ya"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Kalau bukan"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Ayo, Mochi"
+        }
+      ],
+      "voiceTone": "lega lalu penasaran"
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas dan Mochi mengintip bersama. Hmm, ada bau nasi hangat dan telur dadar. Mochi mengendus-endus, kepalanya maju-mundur lucu. Lalu… kruuuk! Mochi menoleh kaget. Hihi, ternyata itu bunyi perut Mamas! Ada bayangan panjang di dinding dapur. Hati Mamas berdebar-debar.",
+      "background": "kitchen",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "approaching"
+        },
+        {
+          "character": "mochi",
+          "action": "startled",
+          "at": "Mochi menoleh kaget"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mochi",
+          "expression": "surprised",
+          "at": "Mochi menoleh kaget"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Hihi"
+        },
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Hati Mamas"
+        }
+      ],
+      "requestedAction": {
+        "name": "holding-tummy-shyly",
+        "character": "mamas",
+        "description": "Mamas memegang perutnya dengan kedua tangan sambil sedikit menunduk malu dan tersipu, saat perutnya berbunyi kruuuk."
+      },
+      "voiceTone": "berbisik, lucu lalu berdebar"
+    },
+    {
+      "type": "question",
+      "speaker": "narrator",
+      "narration": "Hayo, adik-adik. Menurut adik, siapa yang makan di dapur jam tiga pagi? Coba tebak dulu, ya!",
+      "background": "kitchen",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head"
+        }
+      ],
+      "screenText": "Siapa di dapur?"
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mochi berlari duluan. Dia menggosok-gosokkan kepalanya ke kaki seseorang. Ada kerudung pink di sana. Ternyata itu Ibu!",
+      "background": "kitchen",
+      "characters": [
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "approaching"
+        },
+        {
+          "character": "mochi",
+          "action": "circling",
+          "at": "Dia menggosok-gosokkan"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ],
+      "props": [
+        "rice-plate"
+      ],
+      "screenText": "Ternyata Ibu!"
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Eh, Mas sudah bangun? Sini, Nak. Ini Ibu, jangan takut.",
+      "background": "kitchen",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "approaching",
+          "at": "Sini"
+        },
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Ini Ibu"
+        },
+        {
+          "character": "mochi",
+          "action": "circling"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "jangan takut"
+        }
+      ],
+      "props": [
+        "rice-plate"
+      ],
+      "voiceTone": "lembut menenangkan"
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ibu! Mamas kira ada siapa. Kenapa Ibu makan waktu masih gelap begini? Mamas juga lapar! Boleh Mamas makan kue cokelat yang banyak?",
+      "background": "kitchen",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Kenapa Ibu"
+        },
+        {
+          "character": "mamas",
+          "action": "craving",
+          "heldItem": "chocolate-cake",
+          "at": "Mamas juga lapar"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Kenapa Ibu"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Mamas juga lapar"
+        },
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ],
+      "props": [
+        "rice-plate"
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Ibu sedang sahur, Mas. Hari ini hari Senin. Ibu mau puasa karena Allah. Rasulullah ﷺ juga suka berpuasa di hari Senin. Kue cokelatnya nanti saja, ya. Kalau sahur, kita makan nasi, lauk, dan minum air putih secukupnya. Supaya badan kuat dan perut tidak sakit.",
+      "background": "kitchen",
+      "characters": [
+        "mother",
+        "mamas"
+      ],
+      "expression": "calm",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders",
+          "at": "Kue cokelatnya"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        },
+        {
+          "character": "mamas",
+          "expression": "sad",
+          "at": "Kue cokelatnya"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Supaya badan"
+        }
+      ],
+      "props": [
+        "rice-plate",
+        "milk-glass"
+      ],
+      "screenText": "Puasa hari Senin"
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Sahur itu makan sebelum waktu Subuh, supaya kuat berpuasa seharian. Rasulullah ﷺ punya pesan tentang sahur. Coba Mas ikuti, ya.",
+      "background": "kitchen",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Coba Mas"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        }
+      ],
+      "props": [
+        "rice-plate",
+        "milk-glass"
+      ],
+      "screenText": "Makan sebelum Subuh"
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Tasaḥḥarū, fa inna fis-saḥūri barakah.",
+      "background": "kitchen",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "props": [
+        "rice-plate",
+        "milk-glass"
+      ],
+      "prayer": {
+        "arabic": "تَسَحَّرُوا فَإِنَّ فِي السَّحُورِ بَرَكَةً",
+        "latin": "Tasaḥḥarū, fa inna fis-saḥūri barakah.",
+        "meaning": "Bersahurlah kalian, karena dalam sahur ada keberkahan. (HR. al-Bukhari no. 1923 dan Muslim no. 1095)"
+      }
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya, bersahurlah, karena dalam sahur ada berkah. Berkah itu kebaikan dari Allah yang terus bertambah. Sebentar lagi Ramadhan. Mas mau belajar sahur bareng Ibu? Sebelum makan, kita baca apa? Yuk, adik-adik, ikut Mamas!",
+      "background": "kitchen",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "circling"
+        },
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Sebelum makan"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Sebelum makan"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Yuk"
+        }
+      ],
+      "props": [
+        "rice-plate",
+        "milk-glass"
+      ],
+      "screenText": "Sahur itu berkah"
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Bismillāh.",
+      "background": "kitchen",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        }
+      ],
+      "props": [
+        "rice-plate",
+        "milk-glass"
+      ],
+      "prayer": {
+        "arabic": "بِسْمِ اللَّهِ",
+        "latin": "Bismillāh.",
+        "meaning": "Dengan nama Allah. (HR. al-Bukhari no. 5376 dan Muslim no. 2022)"
+      },
+      "screenText": "Bismillah"
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas makan pelan-pelan dengan tangan kanan, lalu minum air putih. Mochi menemani, makan biskuit kucingnya sedikit saja, lalu meringkuk puas. Langit masih gelap. Adzan Subuh terdengar. Ternyata yang makan jam tiga pagi itu Ibu, sedang sahur yang penuh berkah. Mamas tidak takut lagi. Nanti di bulan Ramadhan, Mamas mau bangun sahur lagi bersama Ibu. Sampai jumpa, adik-adik!",
+      "background": "kitchen",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "eating",
+          "heldItem": "milk-glass",
+          "at": "lalu minum"
+        },
+        {
+          "character": "mochi",
+          "action": "drinking-from-bowl",
+          "at": "Mochi menemani"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping",
+          "at": "lalu meringkuk"
+        },
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Mamas tidak takut"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "calm"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Mamas tidak takut"
+        },
+        {
+          "character": "mochi",
+          "expression": "calm"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "night-sky",
+          "at": "Langit masih gelap.",
+          "until": "Ternyata yang makan"
+        }
+      ],
+      "props": [
+        "rice-plate"
+      ],
+      "screenText": "Sahur penuh berkah",
+      "voiceTone": "hangat, tenang, dan bahagia"
+    }
+  ],
+  "metadata": {
+    "title": "Belajar Sahur untuk Anak | Siapa di Dapur Jam 3 Pagi? Kisah Mamas",
+    "description": "Belajar sahur untuk anak bersama Mamas. Jam tiga pagi terdengar bunyi sendok dari dapur. Siapa yang sedang makan? Ternyata Ibu sedang sahur puasa Senin.\n\nMamas terbangun dan melihat lampu dapur menyala. Kasur Mochi juga kosong. Mamas sempat menyangka Mochi makan ikan Ibu, lalu meminta maaf karena salah sangka. Bersama Mochi, Mamas mengumpulkan petunjuk: jam dinding, bau nasi hangat, dan bayangan di dinding. Di dapur, Ibu menjelaskan apa itu sahur dan kenapa sahur itu berkah. Mamas pun belajar sahur sebagai persiapan Ramadhan.\n\nPelajaran hari ini:\n• Sahur adalah makan sebelum Subuh supaya kuat berpuasa.\n• Sahur cukup dengan nasi, lauk, dan air putih, tidak berlebihan.\n• Jangan cepat menuduh. Kalau salah sangka, minta maaf.\n\nDalil:\n• \"Bersahurlah kalian, karena dalam sahur ada keberkahan.\" (HR. al-Bukhari no. 1923 dan Muslim no. 1095)\n• Puasa hari Senin: HR. Muslim no. 1162\n• Membaca Bismillah dan makan dengan tangan kanan: HR. al-Bukhari no. 5376 dan Muslim no. 2022\n\nAyah dan Bunda, yuk temani si kecil menonton sambil bercerita tentang sahur dan puasa. Ajak juga anak menonton kisah sebelum tidur Mamas lainnya.\n\n#CeritaIslamiAnak #BelajarPuasa #KisahSebelumTidur",
+    "tags": [
+      "cerita islami anak",
+      "belajar sahur untuk anak",
+      "sahur itu berkah",
+      "puasa senin untuk anak",
+      "belajar puasa anak",
+      "persiapan ramadhan anak",
+      "kisah sebelum tidur islami",
+      "dongeng anak muslim",
+      "hadits sahur untuk anak",
+      "adab makan anak muslim",
+      "doa sebelum makan bismillah",
+      "cerita anak tidak boleh menuduh",
+      "kartun islami anak",
+      "mamas dan ibu"
+    ],
+    "thumbnailText": "Siapa di Dapur?"
+  },
+  "recordingMode": "per-scene",
+  "audioPerScene": [
+    "audio/lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa-adegan-1-ai-mxpqrsot.wav",
+    "audio/lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa-adegan-2-ai-mxpqs5ik.wav",
+    "audio/lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa-adegan-3-ai-mxpqsayg.wav",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "aiVoiceModels": {
+    "audio/lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa-adegan-1-ai-mxpqrsot.wav": "gemini-2.5-flash-preview-tts",
+    "audio/lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa-adegan-2-ai-mxpqs5ik.wav": "gemini-2.5-flash-preview-tts",
+    "audio/lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa-adegan-3-ai-mxpqsayg.wav": "gemini-2.5-flash-preview-tts"
+  },
+  "statusNote": "Dipulihkan setelah perubahan tidak sengaja dibuang"
 }

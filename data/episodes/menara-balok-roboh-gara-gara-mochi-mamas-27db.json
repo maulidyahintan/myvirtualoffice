@@ -1,8 +1,8 @@
 {
   "id": "menara-balok-roboh-gara-gara-mochi-mamas-27db",
   "created": "2026-12-16T04:52:29.397Z",
-  "modified": "2026-12-16T04:52:29.397Z",
-  "status": "idea",
+  "modified": "2026-12-16T09:14:58.117Z",
+  "status": "needs_audio",
   "idea": {
     "title": "Menara Balok Roboh Gara-Gara Mochi! Mamas Bilang \"Qaddarallah\"",
     "series": "kisah-sebelum-tidur",
@@ -16,12 +16,342 @@
     ],
     "hook": "Menara balok roboh! Mamas mau marah ke Mochi!"
   },
-  "revisionCount": 0,
+  "revisionCount": 1,
   "log": [
     {
       "time": "2026-12-16T04:52:29.397Z",
       "by": "riset",
       "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-16T09:14:58.116Z",
+      "by": "sutradara",
+      "message": "Adegan 2 butuh aksi baru \"stomping-pointing-at-cat\" (Mamas berdiri dengan bahu terangkat kesal, menghentakkan satu kaki pelan dua kali sambil menunjuk ke arah Mochi, tanpa berteriak keras; balok berserakan di karpet.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-16T09:14:58.117Z",
+      "by": "pemulihan",
+      "message": "Naskah, adegan & 2 rekaman dipulihkan dari pekerjaan 16 Des pagi; belum ada suara: adegan 2, 3, 5, 6"
     }
-  ]
+  ],
+  "script": {
+    "title": "Menara Balok Roboh Gara-Gara Mochi! Mamas Bilang \"Qaddarallah\"",
+    "summary": "Menara balok Mamas roboh tersenggol Mochi. Mamas kesal dan berkata, \"Coba kalau Mochi tidak lewat!\" Ibu mengajarinya untuk tidak berkata \"coba kalau…\", tetapi mengucapkan \"Qaddarallahu wa ma sya'a fa'al\" (HR. Muslim no. 2664). Mamas memaafkan Mochi, lalu membangun lagi menara yang lebih tinggi dengan sabar. Kalimat penutup menyambung lagi ke hook, jadi enak ditonton berulang. Total narasi 64 kata.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Menara balok roboh! Mamas mau marah ke Mochi!",
+        "visualDirection": "Kamar malam: balok warna-warni berjatuhan, Mamas berdiri kaget dengan tangan mengepal, dan Mochi mengintip dari balik balok dengan satu balok mendarat di kepalanya."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Coba kalau Mochi tidak lewat!",
+        "visualDirection": "Kamar malam: Mamas menghentakkan kaki sambil menunjuk Mochi, bahunya naik karena kesal, dan Mochi mundur pelan dengan telinga merunduk."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Sst, Mas. Jangan bilang 'coba kalau'. Bilang yang diajarkan Rasulullah shallallahu 'alaihi wa sallam.",
+        "visualDirection": "Kamar malam yang hangat: Ibu berlutut dan memegang bahu Mamas dengan lembut, sementara Mochi menunduk di samping tumpukan balok."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Qaddarallahu wa ma sya'a fa'al.",
+        "visualDirection": "Close-up tangan Mamas yang tadinya mengepal kini terbuka dan bahunya turun dengan rileks, diterangi lampu tidur kuning lembut, sementara Mochi duduk diam di dekatnya."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Artinya, Allah sudah menakdirkan. Apa yang Allah mau, Allah lakukan.",
+        "visualDirection": "Kamar malam yang tenang: Ibu mengusap kepala Mamas, dan Mamas mengangguk pelan dengan bahu yang rileks."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas memaafkan Mochi, lalu membangun lagi. Lebih tinggi! Mochi duduk manis menjaga. Kalau menara roboh lagi? Mamas tidak marah!",
+        "visualDirection": "Kamar malam: Mamas mengelus punggung Mochi lalu menyusun menara balok yang lebih tinggi, Ibu bertepuk tangan pelan di sebelahnya, dan Mochi duduk tegak seperti penjaga dengan ekor bergoyang pelan."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "hadits",
+        "arabicText": "وَإِنْ أَصَابَكَ شَيْءٌ فَلَا تَقُلْ: لَوْ أَنِّي فَعَلْتُ كَانَ كَذَا وَكَذَا، وَلَكِنْ قُلْ: قَدَّرَ اللهُ وَمَا شَاءَ فَعَلَ، فَإِنَّ لَوْ تَفْتَحُ عَمَلَ الشَّيْطَانِ",
+        "latin": "Wa in ashābaka syai'un fa lā taqul: law annī fa'altu kāna kadzā wa kadzā, wa lākin qul: qaddarallāhu wa mā syā'a fa'al, fa inna law taftaḥu 'amalasy-syaiṭān.",
+        "translation": "Jika sesuatu menimpamu, jangan katakan: 'Seandainya aku berbuat begini, tentu akan begini dan begitu.' Tetapi katakanlah: 'Allah telah menakdirkan, dan apa yang Dia kehendaki, Dia lakukan.' Sebab kata 'seandainya' membuka pintu perbuatan setan.",
+        "source": "HR. Muslim no. 2664, dari Abu Hurairah radhiyallahu 'anhu"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Hook sudah baik: scene 1 hanya 7 kata. Isinya langsung kejadian (menara roboh) dan emosi (mau marah). Hook itu terjawab di tengah video (scene 4–5) dan ditutup lagi di scene 6, jadi bukan clickbait. Tidak perlu diubah.",
+      "Pemisahan bacaan Arab sudah benar: scene 4 hanya berisi lafaz latin dzikir. Pengantarnya ada di scene 3 dan artinya di scene 5.",
+      "Tidak ada visualisasi Nabi, sahabat, atau malaikat. Rasulullah hanya disebut lewat dialog Ibu, lengkap dengan shalawat.",
+      "Perilaku negatif ada penyelesaiannya: Mamas kesal dan menunjuk Mochi, lalu mengucapkan dzikir, memaafkan Mochi, dan membangun lagi dengan sabar. Pesan moralnya jelas.",
+      "Saran kecil (opsional) untuk scene 3: larangan di hadits ini menurut ulama berlaku untuk 'seandainya' yang berisi sesal atau protes atas takdir. Kata 'coba kalau' tidak terlarang dalam semua pemakaian. Agar tidak terlalu umum, ganti 'Jangan bilang coba kalau' menjadi 'Kalau kesal, jangan bilang coba kalau'. Jumlah kata tetap di batas 65 kalau 'Sst' dihapus.",
+      "Saran kecil (opsional): kata 'Sst' bisa terdengar seperti menegur dengan ketus. Ganti dengan 'Mas…' atau 'Pelan-pelan, Mas' supaya Ibu tetap terdengar lembut.",
+      "Ada momen interaktif ('Yuk, adik ikut!') dan momen lucu Mochi (balok mendarat di kepalanya, lalu duduk tegak seperti penjaga). Keduanya sudah memenuhi syarat.",
+      "Latar 'kamar malam' (bedroom-night) ada di daftar latar yang boleh dipakai. Visualnya tenang dan tidak berlebihan."
+    ],
+    "humanCheck": [
+      "DALIL 1. Sumber: HR. Muslim no. 2664, dari Abu Hurairah radhiyallahu 'anhu (bagian akhir hadits 'al-mu'minul qawiyyu khairun…'). Pastikan nomor haditsnya sesuai dengan edisi Shahih Muslim yang dipakai, karena penomoran Fuad Abdul Baqi bisa berbeda dengan edisi lain.",
+      "DALIL 1, teks Arab: 'وَإِنْ أَصَابَكَ شَيْءٌ فَلَا تَقُلْ: لَوْ أَنِّي فَعَلْتُ كَانَ كَذَا وَكَذَا، وَلَكِنْ قُلْ: قَدَّرَ اللهُ وَمَا شَاءَ فَعَلَ، فَإِنَّ لَوْ تَفْتَحُ عَمَلَ الشَّيْطَانِ'. Cek harakatnya: banyak cetakan Shahih Muslim menulis 'قَدَرُ اللهِ' (qadarullah, 'ini takdir Allah'). Riwayat lain menulis 'قَدَّرَ اللهُ' (qaddarallah, 'Allah telah menakdirkan'). Dua bacaan ini dikenal, tapi samakan teks Arab, latin di scene 4, dan arti di scene 5 dengan bacaan yang dipilih.",
+      "DALIL 1, latin dan terjemah: 'Qaddarallāhu wa mā syā'a fa'al' artinya 'Allah telah menakdirkan, dan apa yang Dia kehendaki, Dia lakukan.' Pastikan scene 5 ('Allah sudah menakdirkan. Apa yang Allah mau, Allah lakukan.') bisa diterima sebagai terjemah ringkas untuk anak.",
+      "Penerapan hadits: di hadits, 'law' dipakai untuk menyesali perbuatan sendiri ('law annī fa'altu'). Di naskah, Mamas menyalahkan pihak lain ('coba kalau Mochi tidak lewat'). Menurut saya, penerapan ke situasi ini masih sesuai penjelasan ulama, karena intinya tidak memprotes takdir. Tetap mohon dipastikan pemilik channel atau ustadz setuju.",
+      "Jumlah kata dan durasi: menurut hitungan saya ±63–64 kata (batas 65). Dengan kecepatan suara maksimal 1,4 kata/detik, video sekitar 46 detik, masih di bawah 60 detik. Cek ulang setelah render audio, terutama scene 3 yang paling panjang."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Menara balok roboh! Mamas mau marah ke Mochi!",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "surprised",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "blocks-collapsing"
+        },
+        {
+          "character": "mochi",
+          "action": "startled"
+        },
+        {
+          "character": "mochi",
+          "action": "hiding-behind-sofa",
+          "at": "Mamas mau marah"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad",
+          "at": "Mamas mau marah"
+        }
+      ],
+      "screenText": "Menara roboh!",
+      "voiceTone": "kaget dan seru, tetap pelan"
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Coba kalau Mochi tidak lewat!",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "sad",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "shouting"
+        },
+        {
+          "character": "mochi",
+          "action": "hiding-behind-sofa"
+        }
+      ],
+      "props": [
+        "building-blocks"
+      ],
+      "requestedAction": {
+        "name": "stomping-pointing-at-cat",
+        "character": "mamas",
+        "description": "Mamas berdiri dengan bahu terangkat kesal, menghentakkan satu kaki pelan dua kali sambil menunjuk ke arah Mochi, tanpa berteriak keras; balok berserakan di karpet."
+      },
+      "screenText": "Coba kalau...",
+      "voiceTone": "kesal dan merajuk"
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Sst, Mas. Jangan bilang 'coba kalau'. Bilang yang diajarkan Rasulullah shallallahu 'alaihi wa sallam.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Bilang yang diajarkan"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Bilang yang diajarkan"
+        }
+      ],
+      "props": [
+        "building-blocks"
+      ],
+      "screenText": "Jangan 'coba kalau'",
+      "voiceTone": "lembut dan menenangkan"
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Qaddarallahu wa ma sya'a fa'al.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "قَدَّرَ اللهُ وَمَا شَاءَ فَعَلَ",
+        "latin": "Qaddarallāhu wa mā syā'a fa'al",
+        "meaning": "Allah telah menakdirkan, dan apa yang Dia kehendaki, Dia lakukan. (HR. Muslim no. 2664)"
+      },
+      "props": [
+        "building-blocks"
+      ],
+      "voiceTone": "tenang dan lega"
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Artinya, Allah sudah menakdirkan. Apa yang Allah mau, Allah lakukan.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Apa yang Allah mau"
+        },
+        {
+          "character": "mochi",
+          "action": "grooming-tail"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Apa yang Allah mau"
+        }
+      ],
+      "props": [
+        "building-blocks"
+      ],
+      "screenText": "Takdir Allah"
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas memaafkan Mochi, lalu membangun lagi. Lebih tinggi! Mochi duduk manis menjaga. Kalau menara roboh lagi? Mamas tidak marah!",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "licking"
+        },
+        {
+          "character": "mamas",
+          "action": "stacking-blocks",
+          "at": "lalu membangun lagi"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Mochi duduk manis"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Kalau menara roboh lagi"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Mamas tidak marah"
+        }
+      ],
+      "screenText": "Sabar, tidak marah",
+      "voiceTone": "ceria dan hangat"
+    }
+  ],
+  "metadata": {
+    "title": "Menara Balok Roboh! Mamas Belajar Bilang Qaddarallah",
+    "description": "Menara balok Mamas roboh karena tersenggol Mochi. Ibu lalu mengajarkan Mamas untuk tidak berkata \"coba kalau…\" dan menggantinya dengan \"Qaddarallahu wa ma sya'a fa'al\" (HR. Muslim no. 2664). Kisah sebelum tidur tentang sabar dan memaafkan untuk anak usia 4–6 tahun.\n#Shorts #AdabAnakMuslim #CeritaIslamiAnak",
+    "tags": [
+      "qaddarallah wa ma syaa faal",
+      "cerita islami anak",
+      "shorts islami anak",
+      "belajar sabar untuk anak",
+      "kisah sebelum tidur islami",
+      "adab anak muslim",
+      "jangan berkata seandainya",
+      "mengajarkan anak memaafkan",
+      "Mamas dan Mochi"
+    ],
+    "thumbnailText": "Menara Roboh!"
+  },
+  "recordingMode": "per-scene",
+  "audioPerScene": [
+    "audio/menara-balok-roboh-gara-gara-mochi-mamas-27db-adegan-1-ai-mxpqs8sf.wav",
+    null,
+    null,
+    "audio/menara-balok-roboh-gara-gara-mochi-mamas-27db-adegan-4-mxpvi14c.mp3",
+    null,
+    null
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "aiVoiceModels": {
+    "audio/menara-balok-roboh-gara-gara-mochi-mamas-27db-adegan-1-ai-mxpqs8sf.wav": "gemini-2.5-flash-preview-tts"
+  },
+  "statusNote": "Dipulihkan setelah perubahan tidak sengaja dibuang"
 }

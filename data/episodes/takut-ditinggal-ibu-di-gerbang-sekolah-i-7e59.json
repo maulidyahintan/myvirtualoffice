@@ -1,8 +1,8 @@
 {
   "id": "takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59",
   "created": "2026-12-16T04:52:29.397Z",
-  "modified": "2026-12-16T04:52:29.397Z",
-  "status": "idea",
+  "modified": "2026-12-16T09:14:58.086Z",
+  "status": "needs_audio",
   "idea": {
     "title": "Takut Ditinggal Ibu di Gerbang Sekolah! Ibu Titipkan Mamas kepada Allah",
     "series": "kisah-sebelum-tidur",
@@ -17,12 +17,287 @@
     ],
     "hook": "Ibu jangan pergi! Mamas takut ditinggal di sekolah!"
   },
-  "revisionCount": 0,
+  "revisionCount": 1,
   "log": [
     {
       "time": "2026-12-16T04:52:29.397Z",
       "by": "riset",
       "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-16T09:14:58.085Z",
+      "by": "sutradara",
+      "message": "Adegan 1 butuh aksi baru \"clinging-to-mother\" (Mamas memeluk erat abaya Ibu dari samping dengan kedua tangan sambil menangis, tas sekolahnya miring di punggung, badannya sesenggukan pelan.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-16T09:14:58.086Z",
+      "by": "sutradara",
+      "message": "Adegan 4 butuh aksi baru \"walking-into-school\" (Mamas memakai tas sekolah, menoleh sebentar ke Ibu sambil tersenyum, lalu berbalik dan berjalan masuk melewati gerbang sekolah dengan langkah mantap dan dada tegak.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-16T09:14:58.086Z",
+      "by": "pemulihan",
+      "message": "Naskah, adegan & 2 rekaman dipulihkan dari pekerjaan 16 Des pagi; belum ada suara: adegan 2, 3"
     }
-  ]
+  ],
+  "script": {
+    "title": "Takut Ditinggal Ibu di Gerbang Sekolah! Ibu Titipkan Mamas kepada Allah",
+    "summary": "Di gerbang sekolah, Mamas menangis dan tidak mau ditinggal Ibu. Ibu memeluknya dan berdoa menitipkan Mamas kepada Allah: Astaudi'ukallāh. Mamas jadi tenang karena titipan Allah tidak pernah hilang. Lalu ia sendiri yang berkata, \"Ibu boleh pergi sekarang!\" Ucapan ini menjawab tangisnya di awal, sehingga Shorts terasa nyambung saat diputar ulang.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ibu jangan pergi! Mamas takut ditinggal di sekolah!",
+        "visualDirection": "Di school-gate pagi hari, Mamas memeluk erat abaya Ibu sambil menangis, tasnya miring di punggung."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Sayang, Ibu tidak bisa ikut masuk. Tapi Ibu titipkan Mamas kepada Allah. Yuk, ikut doanya!",
+        "visualDirection": "Di school-gate, Ibu berjongkok sejajar Mamas, mengusap punggungnya dengan lembut. Suasananya tenang."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mother",
+        "narration": "Astaudi'ukallāhal-ladzī lā tadhī'u wadā'i'uh.",
+        "visualDirection": "Di school-gate, Ibu memeluk Mamas dan keduanya menengadahkan tangan. Cahaya pagi lembut menyinari mereka."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Kata Ibu, titipan Allah tidak pernah hilang. Jadi, Allah menjaga Mamas di sekolah! Ibu boleh pergi sekarang. Nanti jemput, ya! Mamas berani!",
+        "visualDirection": "Di school-gate, Mamas mengusap air mata, tersenyum lebar sambil melambaikan tangan, lalu berjalan masuk dengan langkah mantap."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "doa",
+        "arabicText": "أَسْتَوْدِعُكَ اللَّهَ الَّذِي لَا تَضِيعُ وَدَائِعُهُ",
+        "latin": "Astaudi'ukallāhal-ladzī lā tadhī'u wadā'i'uh",
+        "translation": "Aku titipkan engkau kepada Allah, yang titipan-titipan-Nya tidak akan hilang.",
+        "source": "HR. Ibnu Majah no. 2825 dan Ahmad, dari Abu Hurairah radhiyallahu 'anhu. Dishahihkan oleh al-Albani dalam Silsilah al-Ahadits ash-Shahihah no. 16."
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8,
+    "notes": [
+      "Hook sudah bagus. Scene 1 hanya 8 kata dan langsung masuk ke kejadian yang emosional, yaitu Mamas takut ditinggal. Tidak ada salam, jadi hook tidak perlu diganti.",
+      "Panjang sesuai: 49 kata (batas 45–65), dengan satu konsep, yaitu doa menitipkan kepada Allah. Tidak ada kalimat yang bertele-tele.",
+      "Bacaan Arab sudah terpisah dengan benar. Scene 3 hanya berisi lafaz latin doa, tanpa pengantar atau arti.",
+      "Syariat aman. Tidak ada visualisasi Nabi, sahabat, atau malaikat. Tidak ada klaim keutamaan yang dikarang. Naskah juga tidak menyebut doa ini 'sunnah khusus saat mengantar sekolah'. Pertahankan ini.",
+      "Perbaikan kecil yang disarankan: di scene 4 Mamas berkata 'Kata Ibu, titipan Allah tidak pernah hilang', padahal Ibu belum pernah mengucapkan arti itu di naskah. Usul: tambahkan kalimat pendek di scene 2, misalnya 'Titipan Allah tidak pernah hilang.' Kalau tidak, ubah scene 4 menjadi 'Artinya, titipan Allah tidak pernah hilang!' Dengan begitu anak tetap memahami arti doanya (tambah ±5 kata, masih di bawah 65).",
+      "Catatan opsional: Mochi tidak muncul. Untuk Shorts ini tidak masalah, tapi Mochi bisa muncul sekilas di visual scene 4 (misalnya ikut melambai dari dalam tas atau dari pelukan Ibu) tanpa menambah kata.",
+      "Kalimat 'Yuk, ikut doanya!' sudah cukup menjadi ajakan bagi penonton. Pertimbangkan juga visual scene 3 yang memperlihatkan Mamas ikut mengucapkan doa, supaya anak penonton meniru."
+    ],
+    "humanCheck": [
+      "Dalil doa, teks Arab: أَسْتَوْدِعُكَ اللَّهَ الَّذِي لَا تَضِيعُ وَدَائِعُهُ. Latin: \"Astaudi'ukallāhal-ladzī lā tadhī'u wadā'i'uh\". Arti: \"Aku titipkan engkau kepada Allah, yang titipan-titipan-Nya tidak akan hilang.\" Cocokkan harakat dan transliterasinya dengan kitab aslinya.",
+      "Sumber: HR. Ibnu Majah no. 2825 dan Ahmad, dari Abu Hurairah radhiyallahu 'anhu, dishahihkan al-Albani dalam Silsilah ash-Shahihah no. 16. Pastikan nomor hadits Ibnu Majah (2825) dan nomor Ash-Shahihah (16) sesuai dengan edisi yang dipakai. Saya cukup yakin, tapi tidak 100%.",
+      "Konteks hadits: doa ini aslinya diucapkan orang yang berpisah atau bepergian kepada orang yang ditinggalkan (ucapan perpisahan, terutama saat safar). Naskah memakainya untuk situasi Ibu berpisah dengan anak di sekolah, yang masih sejalan dengan semangat 'orang yang pergi menitipkan orang yang ditinggal'. Mohon konfirmasi bahwa penerapan umum ini bisa diterima. Naskah juga tidak boleh mengklaim doa ini khusus untuk mengantar sekolah.",
+      "Penulisan 'Astaudi'ukallāh' di judul dan ringkasan: pastikan ejaannya konsisten dengan scene 3 dan pengucapan TTS benar (as-tau-di-'u-kal-lāh)."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ibu jangan pergi! Mamas takut ditinggal di sekolah!",
+      "background": "school-gate",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "crying",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "wearing-backpack"
+        },
+        {
+          "character": "mother",
+          "action": "approaching",
+          "at": "Mamas takut"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "sad"
+        }
+      ],
+      "screenText": "Ibu jangan pergi!",
+      "voiceTone": "menangis, memohon dan ketakutan",
+      "requestedAction": {
+        "name": "clinging-to-mother",
+        "character": "mamas",
+        "description": "Mamas memeluk erat abaya Ibu dari samping dengan kedua tangan sambil menangis, tas sekolahnya miring di punggung, badannya sesenggukan pelan."
+      }
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Sayang, Ibu tidak bisa ikut masuk. Tapi Ibu titipkan Mamas kepada Allah. Yuk, ikut doanya!",
+      "background": "school-gate",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "wearing-backpack"
+        },
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "crying"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Tapi Ibu titipkan"
+        },
+        {
+          "character": "mamas",
+          "expression": "calm",
+          "at": "Yuk"
+        }
+      ],
+      "screenText": "Titip kepada Allah",
+      "voiceTone": "lembut dan menenangkan"
+    },
+    {
+      "type": "prayer",
+      "speaker": "mother",
+      "narration": "Astaudi'ukallāhal-ladzī lā tadhī'u wadā'i'uh.",
+      "background": "school-gate",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "praying"
+        },
+        {
+          "character": "mamas",
+          "action": "praying",
+          "at": "lā tadhī'u"
+        }
+      ],
+      "prayer": {
+        "arabic": "أَسْتَوْدِعُكَ اللَّهَ الَّذِي لَا تَضِيعُ وَدَائِعُهُ",
+        "latin": "Astaudi'ukallāhal-ladzī lā tadhī'u wadā'i'uh",
+        "meaning": "Aku titipkan engkau kepada Allah, yang titipan-titipan-Nya tidak akan hilang. (HR. Ibnu Majah no. 2825)"
+      },
+      "voiceTone": "khusyuk dan pelan"
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Kata Ibu, titipan Allah tidak pernah hilang. Jadi, Allah menjaga Mamas di sekolah! Ibu boleh pergi sekarang. Nanti jemput, ya! Mamas berani!",
+      "background": "school-gate",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "drying-face-with-towel"
+        },
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Jadi, Allah menjaga"
+        },
+        {
+          "character": "mamas",
+          "action": "wearing-backpack"
+        },
+        {
+          "character": "mamas",
+          "action": "waving-goodbye",
+          "at": "Ibu boleh pergi"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "calm"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Jadi, Allah menjaga"
+        },
+        {
+          "character": "mother",
+          "expression": "calm"
+        },
+        {
+          "character": "mother",
+          "expression": "happy",
+          "at": "Mamas berani"
+        }
+      ],
+      "screenText": "Mamas berani!",
+      "voiceTone": "lega, ceria dan percaya diri",
+      "requestedAction": {
+        "name": "walking-into-school",
+        "character": "mamas",
+        "description": "Mamas memakai tas sekolah, menoleh sebentar ke Ibu sambil tersenyum, lalu berbalik dan berjalan masuk melewati gerbang sekolah dengan langkah mantap dan dada tegak."
+      }
+    }
+  ],
+  "metadata": {
+    "title": "Takut Ditinggal di Sekolah? Doa Menitipkan Anak ke Allah",
+    "description": "Mamas menangis takut ditinggal Ibu di gerbang sekolah. Ibu lalu membaca doa menitipkan anak kepada Allah: \"Astaudi'ukallāhal-ladzī lā tadhī'u wadā'i'uh\" (HR. Ibnu Majah no. 2825, dishahihkan al-Albani dalam ash-Shahihah no. 16).\n#Shorts #DoaHarian #CeritaIslamiAnak",
+    "tags": [
+      "doa menitipkan anak",
+      "takut ditinggal di sekolah",
+      "astaudiukallah",
+      "doa harian anak",
+      "cerita islami anak",
+      "anak pertama masuk sekolah",
+      "kisah sebelum tidur",
+      "shorts islami anak",
+      "doa melepas anak sekolah"
+    ],
+    "thumbnailText": "Mamas Berani Sekolah!"
+  },
+  "recordingMode": "per-scene",
+  "audioPerScene": [
+    "audio/takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59-adegan-1-ai-mxpqlje1.wav",
+    null,
+    null,
+    "audio/takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59-adegan-4-ai-mxpqm5z1.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    false,
+    false,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59-adegan-1-ai-mxpqlje1.wav": "gemini-2.5-flash-preview-tts",
+    "audio/takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59-adegan-4-ai-mxpqm5z1.wav": "gemini-2.5-flash-preview-tts"
+  },
+  "statusNote": "Dipulihkan setelah perubahan tidak sengaja dibuang"
 }
