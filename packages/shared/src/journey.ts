@@ -231,8 +231,8 @@ export function captionProblems(platform: JourneyPlatform, caption: PlatformCapt
 
 /** Reel length the format aims for: long enough for one story, short enough to watch to the end. */
 export const JOURNEY_REEL_SECONDS = { min: 30, max: 90 } as const;
-/** A calm adult voice speaks about two words a second; used to estimate the reel length before voicing. */
-export const JOURNEY_WORDS_PER_SECOND = 2;
+/** The calm journey voice speaks about 1.5 words a second (measured); used to estimate the reel length before voicing. */
+export const JOURNEY_WORDS_PER_SECOND = 1.5;
 export const JOURNEY_SLIDES = { min: 4, max: 10 } as const;
 const MAX_ON_SCREEN_WORDS = 14;
 

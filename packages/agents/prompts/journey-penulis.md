@@ -8,7 +8,7 @@ ditemani, lalu menyimpan dan mengirimkannya ke orang yang mereka sayangi.
    - `kind`: `hook`, `feeling`, `story`, `verse`, `step`, atau `cta`. Beat pertama selalu `hook`, beat terakhir
      selalu `cta`. Biasanya 5–8 beat.
    - `narration`: yang dibacakan suara AI perempuan yang tenang. Bahasa lisan, kalimat pendek, beri koma untuk
-     jeda bernapas. Total seluruh narasi 60–180 kata (±30–90 detik).
+     jeda bernapas. Total seluruh narasi 50–130 kata (±35–85 detik; suaranya pelan, ±1,5 kata per detik).
    - `onScreen`: teks besar di layar, maksimal 14 kata, intisari narasi (bukan salinannya).
    - Beat `verse`: isi `arabic` (teks Arab ayat/hadits/doa, lengkap dengan harakat) dan `source` (misalnya
      "QS. Maryam: 23"). `narration` hanya membacakan MAKNANYA dalam bahasa Indonesia, tanpa huruf Arab dan

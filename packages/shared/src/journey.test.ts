@@ -141,8 +141,8 @@ describe('captionProblems', () => {
 });
 
 describe('estimatedReelSeconds', () => {
-  it('counts about two words a second', () => {
-    expect(estimatedReelSeconds([{ narration: words(60) }, { narration: words(40) }])).toBe(50);
+  it('counts the calm pace of about one and a half words a second', () => {
+    expect(estimatedReelSeconds([{ narration: words(60) }, { narration: words(30) }])).toBe(60);
   });
 });
 
@@ -162,10 +162,10 @@ describe('journeyScriptProblems', () => {
   it('flags narration too short or too long for the reel', () => {
     const short = goodScript();
     short.beats = short.beats.map((b) => ({ ...b, narration: words(2) }));
-    expect(journeyScriptProblems(short).some((p) => p.startsWith('Narasi ±5 detik'))).toBe(true);
+    expect(journeyScriptProblems(short).some((p) => p.startsWith('Narasi ±7 detik'))).toBe(true);
     const long = goodScript();
     long.beats = long.beats.map((b) => ({ ...b, narration: words(60) }));
-    expect(journeyScriptProblems(long).some((p) => p.startsWith('Narasi ±150 detik'))).toBe(true);
+    expect(journeyScriptProblems(long).some((p) => p.startsWith('Narasi ±200 detik'))).toBe(true);
   });
 
   it('needs a source for every verse', () => {
@@ -205,7 +205,7 @@ describe('beatSpans', () => {
   });
 
   it('estimates a beat that has no voice yet', () => {
-    expect(beatSpans([{ narration: words(4) }], [null], 30, 0)).toEqual([{ from: 0, frames: 60 }]);
+    expect(beatSpans([{ narration: words(6) }], [null], 30, 0)).toEqual([{ from: 0, frames: 120 }]);
   });
 });
 
