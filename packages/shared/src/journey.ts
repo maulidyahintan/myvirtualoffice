@@ -402,17 +402,21 @@ export function isDailyJourneyDue(settings: DailyJourneySettings, localDate: str
 
 /** How the journey board groups posts, in this order. */
 export const JOURNEY_SECTIONS: readonly { key: string; title: string; statuses: readonly JourneyStatus[] }[] = [
+  { key: 'ide', title: '💡 Ide', statuses: ['idea'] },
   { key: 'naskah', title: '📝 Periksa naskah', statuses: ['needs_script_approval'] },
-  { key: 'proses', title: '⚙️ Dikerjakan', statuses: ['idea', 'writing', 'voicing', 'rendering', 'failed'] },
+  { key: 'proses', title: '⚙️ Dikerjakan', statuses: ['writing', 'voicing', 'rendering', 'failed'] },
   { key: 'tonton', title: '🎬 Tonton & setujui', statuses: ['needs_review'] },
   { key: 'siap', title: '📤 Siap diposting', statuses: ['ready'] },
   { key: 'tayang', title: '✅ Sudah diposting', statuses: ['posted'] },
   { key: 'tolak', title: '🗑️ Ditolak', statuses: ['rejected'] },
 ];
 
-/** Posts waiting for the owner: a script to check, a reel to watch, or a post to make by hand. */
+/** Statuses waiting for the owner: an idea to pick, a script to check, a reel to watch, or a post to make by hand. */
+export const JOURNEY_OWNER_STATUSES: readonly JourneyStatus[] = ['idea', 'needs_script_approval', 'needs_review', 'ready'];
+
+/** Posts waiting for the owner (see JOURNEY_OWNER_STATUSES). */
 export function journeyWaitingForOwner(posts: readonly Pick<JourneyPost, 'status'>[]): number {
-  return posts.filter((p) => p.status === 'needs_script_approval' || p.status === 'needs_review' || p.status === 'ready').length;
+  return posts.filter((p) => JOURNEY_OWNER_STATUSES.includes(p.status)).length;
 }
 
 /** After the owner marks one platform posted: posted once every platform has it. */

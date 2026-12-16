@@ -291,9 +291,9 @@ describe('board helpers', () => {
     expect([...placed].sort()).toEqual([...JOURNEY_STATUSES].sort());
   });
 
-  it('counts posts waiting for the owner', () => {
-    const posts = ['needs_script_approval', 'writing', 'needs_review', 'ready', 'posted'].map((status) => ({ status })) as Pick<JourneyPost, 'status'>[];
-    expect(journeyWaitingForOwner(posts)).toBe(3);
+  it('counts posts waiting for the owner, ideas to pick included', () => {
+    const posts = ['idea', 'needs_script_approval', 'writing', 'needs_review', 'ready', 'posted'].map((status) => ({ status })) as Pick<JourneyPost, 'status'>[];
+    expect(journeyWaitingForOwner(posts)).toBe(4);
   });
 
   it('is posted only once every platform has it', () => {
