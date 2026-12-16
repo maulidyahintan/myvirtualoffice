@@ -82,9 +82,13 @@ import { BrushingSink, MouthFoam, RinseCup, Toothbrush } from './BrushingSink';
 const CAKE_CAUGHT = Number.POSITIVE_INFINITY;
 import { crouchPx, tidyLook, tidyingArms } from './puttingToysAway';
 import { FloorToys, TidyingLegs, ToyBoxBack, ToyBoxFront, heldToyArt } from './ToyTidying';
+import { digCrouchPx, digLook, diggingArms, squatFrames } from './diggingPotWithSpoon';
+import { SoilPot, Spoon } from './SpoonAndPot';
 
 /** Without a known start the toys are already in the closed box and he stands satisfied. */
 const TOYS_PUT_AWAY = Number.POSITIVE_INFINITY;
+/** Without a known start the spoon tip already rests on the soil of the pot. */
+const SPOON_ON_SOIL = Number.POSITIVE_INFINITY;
 
 /** Without a known start the hands are already clasped after the shake. */
 const HANDS_CLASPED = Number.POSITIVE_INFINITY;
@@ -394,6 +398,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
     }
     case 'putting-toys-in-box':
       return tidyingArms(r.actionFrames ?? TOYS_PUT_AWAY);
+    case 'digging-pot-with-spoon':
+      return diggingArms(r.actionFrames ?? SPOON_ON_SOIL);
     case 'hugging-knees':
     case 'hiding-under-blanket': {
       // both forearms wrapped around the knees in front of the chest
@@ -635,6 +641,16 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     gazeX = tidy.gazeX;
     gazeDown = tidy.gazeY;
   }
+  // about to dig in the pot: squatting low, the head bowed towards the pot, the eyes on the spoon tip
+  const digFrames = r.action === 'digging-pot-with-spoon' ? (r.actionFrames ?? SPOON_ON_SOIL) : null;
+  if (digFrames !== null) {
+    const dig = digLook(digFrames);
+    bodyTransform = `translate(0 ${digCrouchPx(digFrames)})`;
+    miring += dig.headTiltDeg;
+    turun += dig.headDropPx;
+    gazeX = dig.gazeX;
+    gazeDown = dig.gazeY;
+  }
   const stampPx = sulk ? stampLiftPx(sulkFrames) : 0;
   const puff = sulk ? stampPuff(sulkFrames) : null;
   const shoulderDrop = (sulk?.shoulderDropPx ?? 0) - (dipperFrames === null ? 0 : shoulderRaisePx(dipperFrames)) - (yawnFrames === null ? 0 : yawnShoulderLiftPx(yawnFrames)) + (relief?.shoulderDropPx ?? 0);
@@ -736,7 +752,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
 
       {/* kaki & sandal */}
       {wudhu ? <BareLegs k={k} id={id} footLiftPx={wudhu.footLiftPx} /> : null}
-      {sitting || wudhu || swingFrames !== null || tidyFrames !== null ? null : [0, 1].map((i) => (
+      {sitting || wudhu || swingFrames !== null || tidyFrames !== null || digFrames !== null ? null :[0, 1].map((i) => (
         <g key={i} transform={`translate(0 ${-i * stampPx}) rotate(${(i ? -1 : 1) * langkah + i * kickLegDeg + legTilt} ${103 + i * 34} 316)`}>
           <rect x={90 + i * 34} y={312} width={26} height={60} rx={11} fill={`url(#celana-${id})`} />
           {/* sepatu putih */}
@@ -840,6 +856,8 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {tidyFrames === null ? null : <TidyingLegs k={k} elapsed={tidyFrames} />}
       {tidyFrames === null ? null : <FloorToys elapsed={tidyFrames} />}
       {tidyFrames === null ? null : <ToyBoxBack elapsed={tidyFrames} />}
+      {digFrames === null ? null : <TidyingLegs k={k} elapsed={squatFrames(digFrames)} />}
+      {digFrames === null ? null : <SoilPot f={f} elapsed={digFrames} />}
       {backArmInFront ? tangan(false) : null}
       {tangan(true)}
       {tidyFrames === null ? null : <ToyBoxFront elapsed={tidyFrames} />}
@@ -900,6 +918,7 @@ export function heldItemArt(r: RigProps): React.ReactNode {
   if (r.action === 'stacking-blocks') return heldBlock(r.actionFrames ?? TOWER_BUILT);
   if (r.action === 'drawing-with-crayon') return <Crayon />;
   if (r.action === 'putting-toys-in-box') return heldToyArt(r.actionFrames ?? TOYS_PUT_AWAY);
+  if (r.action === 'digging-pot-with-spoon') return <Spoon />;
   if (r.action === 'writing-schedule') return <Crayon color={crayonColor(r.actionFrames ?? r.f)} />;
   if (r.action === 'brushing-teeth') return <Toothbrush elapsed={r.actionFrames ?? r.f} />;
   return null;
