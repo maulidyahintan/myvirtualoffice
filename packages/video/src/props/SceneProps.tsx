@@ -2,6 +2,7 @@ import React from 'react';
 import { useCurrentFrame } from 'remotion';
 import type { CharacterAction, Character, SceneProp as PropertiId } from '@kantor/shared/types';
 import { isTableFood, FoodTable, FloorProp } from './ItemArt';
+import { PaintedShading } from '../characters/PaintedShading';
 
 // Menata properti adegan di lantai panggung (koordinat 1920x1080): makanan dikumpulkan di satu
 // meja kecil, sajadah di bawah tokoh, sisanya mengisi ruang kosong di samping tokoh.
@@ -41,7 +42,9 @@ export const ScenePropsLayer: React.FC<{
       const x = iTokoh >= 0 ? xs[iTokoh] : xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 960;
       isi.push(
         <g key="prayer-mat" transform={`translate(${x} ${lantai + 24 * skala}) scale(${skala})`}>
-          <FloorProp id="prayer-mat" frame={frame} />
+          <PaintedShading>
+            <FloorProp id="prayer-mat" frame={frame} />
+          </PaintedShading>
         </g>,
       );
     }
@@ -50,7 +53,9 @@ export const ScenePropsLayer: React.FC<{
     if (iMochi >= 0 && actions.some((a) => a.character === 'mochi' && a.action === 'sleeping')) {
       isi.push(
         <g key="pillow" transform={`translate(${xs[iMochi]} ${lantai + 10}) scale(${skala * 0.9})`}>
-          <FloorProp id="pillow" frame={frame} />
+          <PaintedShading>
+            <FloorProp id="pillow" frame={frame} />
+          </PaintedShading>
         </g>,
       );
     }
@@ -66,7 +71,9 @@ export const ScenePropsLayer: React.FC<{
           lebar,
           isi: (
             <g key="meja" transform={`translate(${x} ${lantai}) scale(${skala})`}>
-              <FoodTable isi={makanan} />
+              <PaintedShading>
+                <FoodTable isi={makanan} />
+              </PaintedShading>
             </g>
           ),
         });
@@ -81,7 +88,9 @@ export const ScenePropsLayer: React.FC<{
         lebar,
         isi: (
           <g key={p} transform={`translate(${x} ${lantai}) scale(${skala})`}>
-            <FloorProp id={p} frame={frame} />
+            <PaintedShading>
+              <FloorProp id={p} frame={frame} />
+            </PaintedShading>
           </g>
         ),
       });

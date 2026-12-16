@@ -184,11 +184,17 @@ export const CharacterFigure: React.FC<Props> = ({
       }}
     >
       {swingPicture ? (
-        <SideSwingPicture action={swingPicture} elapsed={frame - actionStart} id={`ayunan-${id}`} />
+        <PaintedShading>
+          <SideSwingPicture action={swingPicture} elapsed={frame - actionStart} id={`ayunan-${id}`} />
+        </PaintedShading>
       ) : (
         <ContactShadow rx={(78 + napas * 2) * (1 - naik / 120)} lifted={Math.min(1, naik / 120)} />
       )}
-      {underDesk && <StudyDesk />}
+      {underDesk && (
+        <PaintedShading>
+          <StudyDesk />
+        </PaintedShading>
+      )}
       <g transform={`translate(${goyang} ${-naik}) rotate(${lean} 120 392) translate(120 392) scale(${sx} ${sy}) translate(-120 -392)`}>
         <PaintedShading>
           {id === 'mamas' && !swingPicture && <Mamas {...rig} />}
@@ -198,8 +204,16 @@ export const CharacterFigure: React.FC<Props> = ({
         </PaintedShading>
       </g>
       {/* outside the body's sway, so the sofa stays still in front of the hiding cat */}
-      {action === 'hiding-behind-sofa' && <Sofa />}
-      {underDesk && <MotherBesideDesk rig={rig} />}
+      {action === 'hiding-behind-sofa' && (
+        <PaintedShading>
+          <Sofa />
+        </PaintedShading>
+      )}
+      {underDesk && (
+        <PaintedShading>
+          <MotherBesideDesk rig={rig} />
+        </PaintedShading>
+      )}
     </svg>
   );
 };
