@@ -4,15 +4,18 @@
 // unit-tested and free of Node APIs so the video package can use them; the store is in journeyStore.ts.
 export const JOURNEY_HANDLE = '@tasnie.journey';
 
-/** Gemini voice of tasnie.journey: soft, it exists on both free models so a post never changes voice. */
-export const JOURNEY_VOICE_NAME = 'Achernar';
+/** Gemini voice of tasnie.journey, chosen by the owner from samples (gentle; it exists on both free models). */
+export const JOURNEY_VOICE_NAME = 'Vindemiatrix';
 
-/** The calm adult woman's voice of every journey post. Never rushed: the reflection needs room to land. */
+/**
+ * The calm adult woman's voice of every journey post: natural storytelling pace (about two words a second), not
+ * the slow pace of the children's channel, so a reflection fits in about a minute without sounding rushed.
+ */
 export const JOURNEY_AI_VOICE = {
   voiceFor: (): string => JOURNEY_VOICE_NAME,
   style:
-    'Bacakan seperti seorang perempuan dewasa yang lembut, tenang, dan hangat, seperti sahabat yang sedang menguatkan ' +
-    'temannya yang lelah. Tempo pelan, tidak terburu-buru, beri jeda di setiap koma dan titik, tanpa nada menggurui',
+    'Bacakan seperti seorang perempuan dewasa yang tenang dan hangat, seperti sahabat yang sedang menguatkan temannya. ' +
+    'Tempo natural seperti orang bercerita, tidak terburu-buru tapi juga tidak lambat, jeda singkat di koma dan titik, tanpa nada menggurui',
 };
 
 export const JOURNEY_STATUSES = [
@@ -231,8 +234,8 @@ export function captionProblems(platform: JourneyPlatform, caption: PlatformCapt
 
 /** Reel length the format aims for: long enough for one story, short enough to watch to the end. */
 export const JOURNEY_REEL_SECONDS = { min: 30, max: 90 } as const;
-/** The calm journey voice speaks about 1.5 words a second (measured); used to estimate the reel length before voicing. */
-export const JOURNEY_WORDS_PER_SECOND = 1.5;
+/** The journey voice speaks about two words a second (measured on the chosen voice); used to estimate the reel length before voicing. */
+export const JOURNEY_WORDS_PER_SECOND = 2;
 export const JOURNEY_SLIDES = { min: 4, max: 10 } as const;
 const MAX_ON_SCREEN_WORDS = 14;
 
