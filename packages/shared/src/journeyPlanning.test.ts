@@ -68,6 +68,11 @@ describe('postedChecklist', () => {
     expect(postedChecklist({ facebook: { at: 'x' } }, ['myspace'], 'now').posted).toEqual({});
   });
 
+  it('takes a typed web link and ignores anything else', () => {
+    const { posted } = postedChecklist({ youtube: { at: 'x', url: 'https://youtu.be/lama' } }, ['youtube', 'tiktok'], 'now', { youtube: 'bukan link', tiktok: ' https://tiktok.com/@t/1 ' });
+    expect(posted).toEqual({ youtube: { at: 'x', url: 'https://youtu.be/lama' }, tiktok: { at: 'now', url: 'https://tiktok.com/@t/1' } });
+  });
+
   it('is posted once every platform is ticked', () => {
     expect(postedChecklist(undefined, ['instagram', 'tiktok', 'youtube', 'facebook'], 'now').status).toBe('posted');
   });

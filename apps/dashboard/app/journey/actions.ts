@@ -9,15 +9,22 @@ import {
   JOURNEY_BUSY_STATUSES,
   JOURNEY_PLATFORMS,
   MAX_JOURNEY_PER_DAY,
+  createJourneyIdeaPost,
   deleteJourneyPost,
   getJourneyPost,
   isBusy,
+  isLocalTime,
+  isoToLocal,
+  journeyPostTimes,
   journeyRetryCommand,
+  listJourneyPosts,
   loadConfig,
+  manualJourneyIdea,
   markStarting,
+  nextJourneySlot,
+  postedChecklist,
   saveConfig,
   setJourneyStatus,
-  statusAfterPosting,
   updateJourneyPost,
 } from '@kantor/shared';
 import { runOfficeCommand } from '@/lib/runner';
@@ -26,8 +33,9 @@ const text = (form: FormData, key: string) => String(form.get(key) ?? '').trim()
 const TIME_PATTERN = /^([01]\d|2[0-3]):[0-5]\d$/;
 const MAX_FEEDBACK_CHARS = 2000;
 
+/** Every journey page shows posts (board, schedule, gallery, report), so all of them are refreshed. */
 function refresh(id?: string) {
-  revalidatePath('/journey');
+  revalidatePath('/journey', 'layout');
   if (id) revalidatePath(`/journey/${id}`);
 }
 
@@ -46,13 +54,35 @@ function idlePost(form: FormData) {
   return post && !JOURNEY_BUSY_STATUSES.includes(post.status) ? post : undefined;
 }
 
-/** Research and write new posts now. */
-export async function makeJourneyNow(form: FormData) {
+/** Have the research propose new ideas now; they wait in the Ide column. */
+export async function proposeJourneyIdeas(form: FormData) {
   if (isBusy('journey')) return;
-  const count = Math.min(MAX_JOURNEY_PER_DAY, Math.max(1, Number(text(form, 'jumlah')) || 1));
+  const count = Math.min(MAX_JOURNEY_PER_DAY, Math.max(1, Number(text(form, 'jumlah')) || DEFAULT_DAILY_JOURNEY.perDay));
   markStarting('journey');
-  runOfficeCommand(['journey', String(count)], 'journey');
+  runOfficeCommand(['journey-ide', String(count)], 'journey');
   refresh();
+}
+
+/** Save an idea the owner typed in; written right away when asked. */
+export async function createJourneyIdea(form: FormData) {
+  const { idea, problems } = manualJourneyIdea({ theme: text(form, 'tema'), feeling: text(form, 'perasaan'), angle: text(form, 'sudut'), evidence: text(form, 'dalil') });
+  if (!idea) redirect(`/journey/ide?galat=${encodeURIComponent(problems.join('; '))}`);
+  const post = createJourneyIdeaPost(idea, 'pemilik');
+  if (form.get('tulis') === 'on') {
+    setJourneyStatus(post.id, 'writing', 'pemilik', 'Ide dari pemilik; langsung ditulis');
+    startForPost(post.id, 'journey-tulis');
+  }
+  refresh(post.id);
+  redirect(`/journey/${post.id}`);
+}
+
+/** The owner picked an idea: have the writer and reviewer make its script. */
+export async function writeJourneyIdea(form: FormData) {
+  const post = idlePost(form);
+  if (post?.status !== 'idea') return;
+  setJourneyStatus(post.id, 'writing', 'pemilik', 'Ide dipilih; mulai ditulis');
+  startForPost(post.id, 'journey-tulis');
+  refresh(post.id);
 }
 
 /** The owner checked the script and its sources: voice and render it. */
@@ -114,7 +144,13 @@ export async function reanimateJourney(form: FormData) {
 export async function approveJourneyReel(form: FormData) {
   const post = idlePost(form);
   if (post?.status !== 'needs_review') return;
-  setJourneyStatus(post.id, 'ready', 'pemilik', 'Disetujui; posting manual ke tiap platform lalu tandai sudah diposting');
+  const cfg = loadConfig();
+  const now = isoToLocal(new Date().toISOString(), cfg.timeZone).slice(0, 16);
+  const slot = post.scheduledFor ?? nextJourneySlot(listJourneyPosts(), journeyPostTimes(cfg.journeySchedule?.times), now, post.id);
+  updateJourneyPost(post.id, (p) => {
+    p.scheduledFor = slot;
+  });
+  setJourneyStatus(post.id, 'ready', 'pemilik', `Disetujui${slot ? `; dijadwalkan ${slot.replace('T', ' ')}` : ''}. Posting manual ke tiap platform lalu centang yang sudah diupload`);
   refresh(post.id);
 }
 
@@ -134,21 +170,41 @@ export async function deleteJourney(form: FormData) {
   redirect('/journey');
 }
 
-/** Mark the post as posted on one platform, with the link to it when given. */
-export async function markJourneyPosted(form: FormData) {
+/** The owner ticked the platforms the post is uploaded on (with links when typed). */
+export async function saveJourneyPosted(form: FormData) {
   const post = getJourneyPost(text(form, 'id'));
-  const platform = JOURNEY_PLATFORMS.find((p) => p === text(form, 'platform'));
-  if (!post || !platform || (post.status !== 'ready' && post.status !== 'posted')) return;
-  const url = text(form, 'url');
-  const posted = { ...post.posted, [platform]: { at: new Date().toISOString(), ...(/^https?:\/\//.test(url) ? { url } : {}) } };
+  if (!post || (post.status !== 'ready' && post.status !== 'posted')) return;
+  const ticked = form.getAll('platform').map(String);
+  const links = Object.fromEntries(JOURNEY_PLATFORMS.map((p) => [p, text(form, `url-${p}`)]));
+  const { posted, status } = postedChecklist(post.posted, ticked, new Date().toISOString(), links);
   updateJourneyPost(post.id, (p) => {
     p.posted = posted;
-    p.status = statusAfterPosting(posted);
+    p.status = status;
+    p.log.push({ time: new Date().toISOString(), by: 'pemilik', message: `Sudah diupload: ${Object.keys(posted).join(', ') || 'belum ada'}` });
   });
   refresh(post.id);
 }
 
-/** Daily journey setting; the scheduler stays installed while any daily job is on. */
+/** Set or clear when the owner plans to post it. */
+export async function scheduleJourney(form: FormData) {
+  const post = getJourneyPost(text(form, 'id'));
+  const when = text(form, 'jadwal');
+  if (!post || (when && !isLocalTime(when))) return;
+  updateJourneyPost(post.id, (p) => {
+    p.scheduledFor = when || undefined;
+  });
+  refresh(post.id);
+}
+
+/** The posting times approved posts are scheduled into. */
+export async function saveJourneyPostTimes(form: FormData) {
+  const cfg = loadConfig();
+  cfg.journeySchedule = { times: journeyPostTimes(form.getAll('jam').map(String)) };
+  saveConfig(cfg);
+  refresh();
+}
+
+/** Daily ideas setting; the scheduler stays installed while any daily job is on. */
 export async function saveDailyJourney(form: FormData) {
   const cfg = loadConfig();
   const active = form.get('aktif') === 'on';

@@ -52,14 +52,25 @@ export function nextJourneySlot(posts: readonly Pick<JourneyPost, 'id' | 'schedu
   return undefined;
 }
 
+const WEB_LINK = /^https?:\/\/\S+$/;
+
 /**
- * The posted record after the owner ticked the platforms it is uploaded on: ticked ones keep their first time and
- * link (new ones get `nowIso`), unticked ones are removed. Also returns the status it leads to.
+ * The posted record after the owner ticked the platforms it is uploaded on: ticked ones keep their first time (new
+ * ones get `nowIso`) and take the link typed for them, else keep the old one; unticked ones are removed. Also
+ * returns the status it leads to.
  */
-export function postedChecklist(previous: JourneyPost['posted'], ticked: readonly string[], nowIso: string): { posted: NonNullable<JourneyPost['posted']>; status: JourneyStatus } {
+export function postedChecklist(
+  previous: JourneyPost['posted'],
+  ticked: readonly string[],
+  nowIso: string,
+  links: Partial<Record<string, string>> = {},
+): { posted: NonNullable<JourneyPost['posted']>; status: JourneyStatus } {
   const posted: NonNullable<JourneyPost['posted']> = {};
   for (const platform of JOURNEY_PLATFORMS) {
-    if (ticked.includes(platform)) posted[platform] = previous?.[platform] ?? { at: nowIso };
+    if (!ticked.includes(platform)) continue;
+    const link = links[platform]?.trim();
+    const url = link && WEB_LINK.test(link) ? link : previous?.[platform]?.url;
+    posted[platform] = { at: previous?.[platform]?.at ?? nowIso, ...(url ? { url } : {}) };
   }
   return { posted, status: statusAfterPosting(posted) };
 }

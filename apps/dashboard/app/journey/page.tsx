@@ -3,35 +3,38 @@ import {
   DEFAULT_DAILY_JOURNEY,
   JOURNEY_BUSY_STATUSES,
   JOURNEY_HANDLE,
-  JOURNEY_PLATFORMS,
   JOURNEY_SECTIONS,
   JOURNEY_STATUS_LABEL,
-  MAX_JOURNEY_PER_DAY,
   isBusy,
+  isoToLocal,
+  journeyReport,
   listJourneyPosts,
   loadConfig,
   type JourneyPost,
   type JourneyStatus,
 } from '@kantor/shared';
 import { AutoRefresh } from '@/components/AutoRefresh';
+import { JourneyPlatformIcons } from '@/components/JourneyPlatformIcons';
 import { SubmitButton } from '@/components/SubmitButton';
-import { makeJourneyNow, saveDailyJourney } from './actions';
+import { shortWhen } from '@/lib/journeyView';
+import { proposeJourneyIdeas } from './actions';
 
 export const dynamic = 'force-dynamic';
 
 const AUTO_REFRESH_SECONDS = 8;
+const UPCOMING_POSTS = 4;
 
 /** Badge color by what the status asks of the owner. */
 function badgeClass(status: JourneyStatus): string {
   if (status === 'failed') return 'badge error';
   if (JOURNEY_BUSY_STATUSES.includes(status)) return 'badge sibuk';
   if (status === 'posted') return 'badge selesai';
-  if (status === 'needs_script_approval' || status === 'needs_review' || status === 'ready') return 'badge tunggu';
+  if (status === 'idea' || status === 'needs_script_approval' || status === 'needs_review' || status === 'ready') return 'badge tunggu';
   return 'badge';
 }
 
 function PostCard({ post }: { post: JourneyPost }) {
-  const postedOn = JOURNEY_PLATFORMS.filter((p) => post.posted?.[p]).length;
+  const showPlatforms = post.status === 'ready' || post.status === 'posted';
   return (
     <Link href={`/journey/${post.id}`} className="kartu">
       <div className="judul">{post.script?.title ?? post.idea.feeling}</div>
@@ -40,67 +43,97 @@ function PostCard({ post }: { post: JourneyPost }) {
       </div>
       <div className="row" style={{ gap: 6 }}>
         <span className={badgeClass(post.status)}>{JOURNEY_STATUS_LABEL[post.status]}</span>
-        {post.status === 'ready' && postedOn ? <span className="kecil muted">{postedOn}/{JOURNEY_PLATFORMS.length} platform</span> : null}
+        {showPlatforms ? <JourneyPlatformIcons post={post} /> : null}
       </div>
+      {post.scheduledFor && post.status === 'ready' ? <div className="kecil muted" style={{ marginTop: 6 }}>📅 {shortWhen(post.scheduledFor)}</div> : null}
     </Link>
   );
 }
 
-export default function JourneyBoardPage() {
+function Stat({ value, label, href }: { value: number; label: string; href?: string }) {
+  const body = (
+    <>
+      <b style={{ fontSize: 28, lineHeight: 1 }}>{value}</b>
+      <span className="kecil muted">{label}</span>
+    </>
+  );
+  return href ? (
+    <Link href={href} className="panel stack" style={{ gap: 4, flex: 1, minWidth: 130, textDecoration: 'none', color: 'inherit' }}>
+      {body}
+    </Link>
+  ) : (
+    <div className="panel stack" style={{ gap: 4, flex: 1, minWidth: 130 }}>
+      {body}
+    </div>
+  );
+}
+
+export default function JourneyDashboardPage() {
   const posts = listJourneyPosts();
-  const making = isBusy('journey');
-  const working = making || posts.some((p) => JOURNEY_BUSY_STATUSES.includes(p.status));
-  const daily = loadConfig().dailyJourney ?? DEFAULT_DAILY_JOURNEY;
+  const cfg = loadConfig();
+  const researching = isBusy('journey');
+  const working = researching || posts.some((p) => JOURNEY_BUSY_STATUSES.includes(p.status));
+  const daily = cfg.dailyJourney ?? DEFAULT_DAILY_JOURNEY;
+  const report = journeyReport(posts, new Date().toISOString());
+  const count = (status: JourneyStatus) => posts.filter((p) => p.status === status).length;
+  const now = isoToLocal(new Date().toISOString(), cfg.timeZone).slice(0, 16);
+  const upcoming = posts
+    .filter((p) => p.status === 'ready' && p.scheduledFor && p.scheduledFor >= now.slice(0, 10))
+    .sort((a, b) => a.scheduledFor!.localeCompare(b.scheduledFor!))
+    .slice(0, UPCOMING_POSTS);
+
   return (
     <div className="stack">
       <AutoRefresh aktif={working} detik={AUTO_REFRESH_SECONDS} />
-      <h1 style={{ margin: 0 }}>🌙 {JOURNEY_HANDLE}</h1>
-      <p className="muted" style={{ margin: 0 }}>
-        Renungan pendek untuk orang dewasa: setiap naskah dijadikan Reel 9:16 bersuara AI dan carousel 4:5. Periksa naskah & dalilnya, tonton hasilnya, lalu
-        posting manual ke Instagram, TikTok, YouTube Shorts, dan Facebook dengan caption yang sudah disiapkan.
-      </p>
-
-      <div className="row" style={{ gap: 12, alignItems: 'stretch' }}>
-        <form action={makeJourneyNow} className="panel stack" style={{ gap: 8, flex: 2, minWidth: 260 }}>
-          <b>Buat naskah sekarang</b>
-          <span className="kecil muted">Agen riset memilih tema berikutnya secara bergiliran, lalu penulis dan reviewer menyusun naskahnya.</span>
-          <label className="kecil">
-            Jumlah naskah
-            <select name="jumlah" defaultValue="1">
-              {Array.from({ length: MAX_JOURNEY_PER_DAY }, (_, i) => (
-                <option key={i + 1} value={i + 1}>
-                  {i + 1}
-                </option>
-              ))}
-            </select>
-          </label>
-          <div>
-            <SubmitButton type="submit" disabled={making} teksProses="Memulai…">
-              {making ? 'Sedang meriset & menulis…' : '✍️ Buat naskah'}
-            </SubmitButton>
-          </div>
-        </form>
-        <form action={saveDailyJourney} className="panel stack" style={{ gap: 8, flex: 1, minWidth: 220 }}>
-          <b>Naskah harian</b>
-          <label className="row kecil" style={{ gap: 6 }}>
-            <input type="checkbox" name="aktif" defaultChecked={daily.active} /> Tulis otomatis setiap hari
-          </label>
-          <label className="kecil">
-            Mulai jam
-            <input type="time" name="jam" defaultValue={daily.time} />
-          </label>
-          <label className="kecil">
-            Naskah per hari
-            <input type="number" name="jumlah" min={1} max={MAX_JOURNEY_PER_DAY} defaultValue={daily.perDay} />
-          </label>
-          <div>
-            <SubmitButton className="sekunder" type="submit" teksProses="Menyimpan…">
-              Simpan
-            </SubmitButton>
-          </div>
+      <div className="row" style={{ justifyContent: 'space-between', gap: 12 }}>
+        <div>
+          <h1 style={{ margin: 0 }}>🌙 Dashboard {JOURNEY_HANDLE}</h1>
+          <p className="muted kecil" style={{ margin: 0 }}>
+            Renungan pendek untuk orang dewasa: pilih ide, periksa naskah & dalil, tonton reel doodle-nya, lalu posting manual ke Instagram, TikTok, YouTube
+            Shorts, dan Facebook.
+          </p>
+        </div>
+        <form action={proposeJourneyIdeas} className="row" style={{ gap: 6 }}>
+          <input type="hidden" name="jumlah" value={daily.perDay} />
+          <SubmitButton type="submit" disabled={researching} teksProses="Memulai…">
+            {researching ? '🔎 Sedang mencari ide…' : `🔎 Cari ${daily.perDay} ide sekarang`}
+          </SubmitButton>
         </form>
       </div>
 
+      <div className="row" style={{ gap: 12, alignItems: 'stretch' }}>
+        <Stat value={count('idea')} label="ide menunggu dipilih" href="/journey/riset" />
+        <Stat value={count('needs_script_approval')} label="naskah perlu dicek" />
+        <Stat value={count('needs_review')} label="reel perlu ditonton" />
+        <Stat value={report.readyToPost} label="siap diposting" href="/journey/jadwal" />
+        <Stat value={report.postedLast7Days} label="diposting 7 hari terakhir" href="/journey/laporan" />
+      </div>
+
+      <div className="panel stack" style={{ gap: 8 }}>
+        <div className="row" style={{ justifyContent: 'space-between' }}>
+          <b>📅 Jadwal tayang terdekat</b>
+          <Link href="/journey/jadwal" className="kecil">
+            Kalender →
+          </Link>
+        </div>
+        {upcoming.length ? (
+          upcoming.map((post) => (
+            <Link key={post.id} href={`/journey/${post.id}`} className="row kecil" style={{ gap: 10, textDecoration: 'none', color: 'inherit' }}>
+              <b style={{ minWidth: 130 }}>{shortWhen(post.scheduledFor!)}</b>
+              <span style={{ flex: 1 }}>{post.script?.title ?? post.idea.feeling}</span>
+              <JourneyPlatformIcons post={post} />
+            </Link>
+          ))
+        ) : (
+          <span className="kecil muted">Belum ada postingan terjadwal. Reel yang kamu setujui otomatis mendapat slot jadwal.</span>
+        )}
+        <span className="kecil muted">
+          Ide harian: {daily.active ? `aktif, ${daily.perDay} ide setiap hari mulai ${daily.time}` : 'nonaktif'} ·{' '}
+          <Link href="/journey/riset">atur di Riset Ide</Link>
+        </span>
+      </div>
+
+      <h2 style={{ margin: '8px 0 0' }}>🗂️ Papan Kerja</h2>
       <div className="board" style={{ gridTemplateColumns: `repeat(${JOURNEY_SECTIONS.length}, minmax(170px, 1fr))` }}>
         {JOURNEY_SECTIONS.map((section) => {
           const shown = posts.filter((p) => section.statuses.includes(p.status));

@@ -19,16 +19,20 @@ import {
 import { AutoRefresh } from '@/components/AutoRefresh';
 import { CopyButton } from '@/components/CopyButton';
 import { SubmitButton } from '@/components/SubmitButton';
+import { JourneyPlatformIcons } from '@/components/JourneyPlatformIcons';
+import { journeyFileUrl } from '@/lib/journeyView';
 import {
   approveJourneyReel,
   approveJourneyScript,
   deleteJourney,
-  markJourneyPosted,
+  reanimateJourney,
   rejectJourney,
   rerenderJourney,
-  reanimateJourney,
   retryJourney,
   reviseJourneyScript,
+  saveJourneyPosted,
+  scheduleJourney,
+  writeJourneyIdea,
 } from '../actions';
 
 export const dynamic = 'force-dynamic';
@@ -46,7 +50,7 @@ const BEAT_LABEL: Record<JourneyBeatKind, string> = {
   cta: '📤 Ajakan',
 };
 
-const fileUrl = (post: JourneyPost, file: string, download = false) => `/api/journey/${post.id}/${file}?v=${encodeURIComponent(post.updated)}${download ? '&unduh' : ''}`;
+const fileUrl = journeyFileUrl;
 
 const IdField = ({ id }: { id: string }) => <input type="hidden" name="id" value={id} />;
 
@@ -171,7 +175,6 @@ function PlatformPanel({ post, platform }: { post: JourneyPost; platform: Journe
   const caption = platformCaption(platform, post.script);
   const problems = captionProblems(platform, caption);
   const posted = post.posted?.[platform];
-  const canMark = post.status === 'ready' && !posted;
   return (
     <div className="panel stack" style={{ gap: 6 }}>
       <div className="row" style={{ justifyContent: 'space-between', gap: 8 }}>
@@ -205,17 +208,48 @@ function PlatformPanel({ post, platform }: { post: JourneyPost; platform: Journe
           Lihat postingannya ↗
         </a>
       ) : null}
-      {canMark ? (
-        <form action={markJourneyPosted} className="row" style={{ gap: 6 }}>
-          <IdField id={post.id} />
-          <input type="hidden" name="platform" value={platform} />
-          <input type="url" name="url" placeholder="Tautan postingan (opsional)" style={{ flex: 1, minWidth: 180 }} />
-          <SubmitButton className="sekunder" teksProses="Menyimpan…">
-            ✓ Sudah diposting
-          </SubmitButton>
-        </form>
-      ) : null}
     </div>
+  );
+}
+
+/** Tick boxes for the platforms the post is uploaded on, with an optional link to each post. */
+function UploadChecklist({ post }: { post: JourneyPost }) {
+  return (
+    <form action={saveJourneyPosted} className="panel stack" style={{ gap: 8 }}>
+      <IdField id={post.id} />
+      <div className="row" style={{ justifyContent: 'space-between', gap: 8 }}>
+        <b>Sudah diupload di</b>
+        <JourneyPlatformIcons post={post} />
+      </div>
+      {JOURNEY_PLATFORMS.map((platform) => (
+        <div key={platform} className="row" style={{ gap: 8 }}>
+          <label className="row" style={{ gap: 6, minWidth: 170 }}>
+            <input type="checkbox" name="platform" value={platform} defaultChecked={Boolean(post.posted?.[platform])} /> {JOURNEY_PLATFORM_LABEL[platform]}
+          </label>
+          <input type="url" name={`url-${platform}`} defaultValue={post.posted?.[platform]?.url ?? ''} placeholder="Tautan postingan (opsional)" style={{ flex: 1, minWidth: 180 }} />
+        </div>
+      ))}
+      <div>
+        <SubmitButton teksProses="Menyimpan…">💾 Simpan centang upload</SubmitButton>
+      </div>
+    </form>
+  );
+}
+
+/** When the owner plans to post it (filled with the next free slot on approval), changeable. */
+function ScheduleForm({ post }: { post: JourneyPost }) {
+  return (
+    <form action={scheduleJourney} className="panel row" style={{ gap: 8, alignItems: 'center' }}>
+      <IdField id={post.id} />
+      <b>📅 Jadwal tayang</b>
+      <input type="datetime-local" name="jadwal" defaultValue={post.scheduledFor ?? ''} />
+      <SubmitButton className="sekunder" teksProses="Menyimpan…">
+        Simpan jadwal
+      </SubmitButton>
+      <Link href="/journey/jadwal" className="kecil">
+        Lihat kalender →
+      </Link>
+    </form>
   );
 }
 
@@ -230,6 +264,16 @@ function OwnerActions({ post, busy }: { post: JourneyPost; busy: boolean }) {
     </form>
   );
   switch (post.status) {
+    case 'idea':
+      return (
+        <div className="row" style={{ gap: 8 }}>
+          <form action={writeJourneyIdea}>
+            <IdField id={post.id} />
+            <SubmitButton teksProses="Memulai…">✍️ Tulis naskah dari ide ini</SubmitButton>
+          </form>
+          {reject}
+        </div>
+      );
     case 'needs_script_approval':
       return (
         <div className="row" style={{ gap: 8 }}>
@@ -296,22 +340,31 @@ export default async function JourneyPostPage({ params }: { params: Promise<{ id
   const busy = JOURNEY_BUSY_STATUSES.includes(post.status) || isBusy(`journey-${post.id}`);
   const canRevise = !busy && ['needs_script_approval', 'needs_review', 'failed'].includes(post.status);
   const showPlatforms = post.status === 'ready' || post.status === 'posted';
+  const showSchedule = showPlatforms || post.status === 'needs_review';
   return (
     <div className="stack">
       <AutoRefresh aktif={busy} detik={AUTO_REFRESH_SECONDS} />
       <Link href="/journey" className="kecil">
-        ← Papan journey
+        ← Dashboard journey
       </Link>
       <div className="row" style={{ justifyContent: 'space-between', gap: 8 }}>
         <h1 style={{ margin: 0 }}>{post.script?.title ?? post.idea.feeling}</h1>
         <span className="badge">{JOURNEY_STATUS_LABEL[post.status]}</span>
       </div>
       <div className="kecil muted">
-        Tema: {post.idea.theme} · Perasaan: {post.idea.feeling} · Dalil: {post.idea.evidence}
+        Tema: {post.idea.theme} · Perasaan: {post.idea.feeling}
       </div>
       {post.note ? <p className={`kecil ${post.status === 'failed' ? 'peringatan' : 'muted'}`}>{post.note}</p> : null}
+      {post.idea.angle || post.idea.evidence ? (
+        <div className="panel kecil stack" style={{ gap: 4 }}>
+          {post.idea.angle ? <span>🧭 Sudut pandang: {post.idea.angle}</span> : null}
+          {post.idea.evidence ? <span>📜 Dalil: {post.idea.evidence}</span> : null}
+        </div>
+      ) : null}
       <OwnerActions post={post} busy={busy} />
+      {showSchedule ? <ScheduleForm post={post} /> : null}
       <MediaView post={post} />
+      {showPlatforms ? <UploadChecklist post={post} /> : null}
       {showPlatforms ? (
         <div className="stack" style={{ gap: 8 }}>
           {JOURNEY_PLATFORMS.map((platform) => (

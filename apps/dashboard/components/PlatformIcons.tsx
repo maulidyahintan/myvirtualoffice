@@ -1,8 +1,8 @@
 import { facebookState, publishedPlatforms, type Episode } from '@kantor/shared';
 
-const ICON_SIZE = 16;
+export const ICON_SIZE = 16;
 
-const YouTubeIcon = () => (
+export const YouTubeIcon = () => (
   <svg width={ICON_SIZE} height={ICON_SIZE} viewBox="0 0 24 24" aria-hidden>
     <rect x={1} y={4} width={22} height={16} rx={5} fill="#FF0000" />
     <path d="M10 8.5 L16 12 L10 15.5 Z" fill="#FFFFFF" />
@@ -13,7 +13,7 @@ const YouTubeIcon = () => (
 const FACEBOOK_BLUE = '#1877F2';
 const REPOSTED_PURPLE = '#8B3FD9';
 
-const FacebookIcon = ({ color }: { color: string }) => (
+export const FacebookIcon = ({ color = FACEBOOK_BLUE }: { color?: string }) => (
   <svg width={ICON_SIZE} height={ICON_SIZE} viewBox="0 0 24 24" aria-hidden>
     <circle cx={12} cy={12} r={11} fill={color} />
     <path d="M13.2 19v-6h2l.3-2.4h-2.3V9.2c0-.7.2-1.2 1.2-1.2h1.2V5.9c-.2 0-.9-.1-1.8-.1-1.8 0-3 1.1-3 3.1v1.7h-2V13h2v6Z" fill="#FFFFFF" />
