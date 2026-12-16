@@ -15,6 +15,7 @@ import { sobBounce } from './emotion';
 import { Sofa } from './Sofa';
 import { SideSwingPicture } from './SideSwing';
 import { MotherBesideDesk, StudyDesk } from './DuckingDesk';
+import { ContactShadow, PaintedShading } from './PaintedShading';
 
 /** Cara karakter muncul di adegan. */
 export type Entrance = 'kiri' | 'kanan' | 'muncul' | 'ada';
@@ -185,14 +186,16 @@ export const CharacterFigure: React.FC<Props> = ({
       {swingPicture ? (
         <SideSwingPicture action={swingPicture} elapsed={frame - actionStart} id={`ayunan-${id}`} />
       ) : (
-        <ellipse cx={120} cy={392} rx={(78 + napas * 2) * (1 - naik / 120)} ry={10} fill="rgba(0,0,0,0.15)" />
+        <ContactShadow rx={(78 + napas * 2) * (1 - naik / 120)} lifted={Math.min(1, naik / 120)} />
       )}
       {underDesk && <StudyDesk />}
       <g transform={`translate(${goyang} ${-naik}) rotate(${lean} 120 392) translate(120 392) scale(${sx} ${sy}) translate(-120 -392)`}>
-        {id === 'mamas' && !swingPicture && <Mamas {...rig} />}
-        {id === 'mother' && <Mother {...rig} />}
-        {id === 'mochi' && <Mochi {...rig} />}
-        {id === 'friend' && <Friend {...rig} />}
+        <PaintedShading>
+          {id === 'mamas' && !swingPicture && <Mamas {...rig} />}
+          {id === 'mother' && <Mother {...rig} />}
+          {id === 'mochi' && <Mochi {...rig} />}
+          {id === 'friend' && <Friend {...rig} />}
+        </PaintedShading>
       </g>
       {/* outside the body's sway, so the sofa stays still in front of the hiding cat */}
       {action === 'hiding-behind-sofa' && <Sofa />}

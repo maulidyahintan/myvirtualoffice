@@ -30,6 +30,8 @@ import { DOOR_STANCE_X, doorOpen, doorReach, placeAroundDoor } from './backgroun
 import { Foreground } from './backgrounds/Foreground';
 import { ScenePropsLayer } from './props/SceneProps';
 import { CharacterFigure, CHARACTER_SCALE, type Entrance } from './characters/CharacterFigure';
+import { CharacterLightContext } from './characters/PaintedShading';
+import { characterLight } from './characters/characterLight';
 import { noiseS } from './characters/motion';
 import { ExpressionEffect } from './Effects';
 import { arabicFont, titleFont, textFont, warna } from './theme';
@@ -947,6 +949,7 @@ export const SceneView: React.FC<{
 
   return (
     <LightningCuesProvider cues={lightningCues}>
+    <CharacterLightContext.Provider value={characterLight(data.background)}>
     <AbsoluteFill style={{ backgroundColor: '#000', overflow: 'hidden', ...transitionStyle(indeks, pTransisi) }}>
       <AbsoluteFill style={{ transform: `scale(${hentak * (lensa.putarZ ? 1.08 : 1)}) rotate(${lensa.putarZ ?? 0}deg)` }}>
         {/* background: bidang belakang yang ikut berputar sedikit & kabur saat close-up (2.5D) */}
@@ -1171,6 +1174,7 @@ export const SceneView: React.FC<{
 
       {denganSubtitle && !isDoa ? <Subtitle text={data.narration} durasi={durasiIsi} speaker={data.speaker} mulai={transisi} shifts={data.subtitleShifts} alignment={data.speechAlignment} /> : null}
     </AbsoluteFill>
+    </CharacterLightContext.Provider>
     </LightningCuesProvider>
   );
 };
