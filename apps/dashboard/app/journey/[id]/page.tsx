@@ -10,7 +10,9 @@ import {
   estimatedReelSeconds,
   getJourneyPost,
   isBusy,
+  journeyDriveMarker,
   journeyScriptProblems,
+  lastDriveProblem,
   platformCaption,
   type JourneyBeatKind,
   type JourneyPlatform,
@@ -25,6 +27,7 @@ import {
   approveJourneyReel,
   approveJourneyScript,
   deleteJourney,
+  isDriveConnected,
   reanimateJourney,
   rejectJourney,
   rerenderJourney,
@@ -32,6 +35,7 @@ import {
   reviseJourneyScript,
   saveJourneyPosted,
   scheduleJourney,
+  uploadJourneyDrive,
   writeJourneyIdea,
 } from '../actions';
 
@@ -237,6 +241,47 @@ function UploadChecklist({ post }: { post: JourneyPost }) {
 }
 
 /** When the owner plans to post it (filled with the next free slot on approval), changeable. */
+/** Where the approved files are in Google Drive, or how to connect it. */
+function DrivePanel({ post, connected, uploading }: { post: JourneyPost; connected: boolean; uploading: boolean }) {
+  if (!connected) {
+    return (
+      <div className="panel kecil">
+        ☁️ <b>Google Drive belum terhubung.</b> Jalankan sekali <code>npm run auth:drive</code> di terminal proyek, lalu login dengan akun Google
+        tempat file mau disimpan. Setelah itu reel yang kamu setujui otomatis diunggah ke folder <b>Tasnie Journey</b>.
+      </div>
+    );
+  }
+  const problem = lastDriveProblem(post);
+  return (
+    <div className="panel row kecil" style={{ justifyContent: 'space-between', gap: 8 }}>
+      <div className="stack" style={{ gap: 4 }}>
+        <span>
+          ☁️ <b>Google Drive</b>{' '}
+          {uploading ? 'sedang mengunggah…' : null}
+          {!uploading && post.drive ? (
+            <>
+              · diunggah {new Date(post.drive.uploadedAt).toLocaleString('id-ID', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Asia/Jakarta' })} ·{' '}
+              <a href={post.drive.url} target="_blank" rel="noreferrer">
+                Buka folder →
+              </a>
+            </>
+          ) : null}
+          {!uploading && !post.drive && !problem ? 'belum diunggah' : null}
+        </span>
+        {problem && !uploading ? <span className="peringatan">{problem}</span> : null}
+      </div>
+      {uploading ? null : (
+        <form action={uploadJourneyDrive}>
+          <input type="hidden" name="id" value={post.id} />
+          <SubmitButton type="submit" className="sekunder">
+            {post.drive ? '☁️ Unggah ulang' : '☁️ Unggah ke Drive'}
+          </SubmitButton>
+        </form>
+      )}
+    </div>
+  );
+}
+
 function ScheduleForm({ post }: { post: JourneyPost }) {
   return (
     <form action={scheduleJourney} className="panel row" style={{ gap: 8, alignItems: 'center' }}>
@@ -337,13 +382,15 @@ export default async function JourneyPostPage({ params }: { params: Promise<{ id
   const { id } = await params;
   const post = getJourneyPost(id);
   if (!post) notFound();
+  const uploading = isBusy(journeyDriveMarker(post.id));
   const busy = JOURNEY_BUSY_STATUSES.includes(post.status) || isBusy(`journey-${post.id}`);
+  const driveConnected = await isDriveConnected();
   const canRevise = !busy && ['needs_script_approval', 'needs_review', 'failed'].includes(post.status);
   const showPlatforms = post.status === 'ready' || post.status === 'posted';
   const showSchedule = showPlatforms || post.status === 'needs_review';
   return (
     <div className="stack">
-      <AutoRefresh aktif={busy} detik={AUTO_REFRESH_SECONDS} />
+      <AutoRefresh aktif={busy || uploading} detik={AUTO_REFRESH_SECONDS} />
       <Link href="/journey" className="kecil">
         ← Dashboard journey
       </Link>
@@ -363,6 +410,7 @@ export default async function JourneyPostPage({ params }: { params: Promise<{ id
       ) : null}
       <OwnerActions post={post} busy={busy} />
       {showSchedule ? <ScheduleForm post={post} /> : null}
+      {showPlatforms ? <DrivePanel post={post} connected={driveConnected} uploading={uploading} /> : null}
       <MediaView post={post} />
       {showPlatforms ? <UploadChecklist post={post} /> : null}
       {showPlatforms ? (

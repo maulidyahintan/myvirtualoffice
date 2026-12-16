@@ -2,10 +2,13 @@
 
 // Server actions of the tasnie.journey pages. Agent work runs in the background through the office CLI under a
 // busy marker ("journey" for new posts, "journey-<id>" for one post), so the page can show it as running.
+import fs from 'node:fs';
+import path from 'node:path';
 import { revalidatePath } from 'next/cache';
 import { redirect } from 'next/navigation';
 import {
   DEFAULT_DAILY_JOURNEY,
+  DRIVE_TOKEN_FILE,
   JOURNEY_BUSY_STATUSES,
   JOURNEY_PLATFORMS,
   MAX_JOURNEY_PER_DAY,
@@ -15,6 +18,7 @@ import {
   isBusy,
   isLocalTime,
   isoToLocal,
+  journeyDriveMarker,
   journeyPostTimes,
   journeyRetryCommand,
   listJourneyPosts,
@@ -22,6 +26,7 @@ import {
   manualJourneyIdea,
   markStarting,
   nextJourneySlot,
+  paths,
   postedChecklist,
   saveConfig,
   setJourneyStatus,
@@ -45,6 +50,20 @@ function startForPost(id: string, command: string): boolean {
   if (isBusy(marker)) return false;
   markStarting(marker);
   runOfficeCommand([command, id], marker);
+  return true;
+}
+
+/** Whether the owner connected Google Drive (npm run auth:drive). */
+export async function isDriveConnected(): Promise<boolean> {
+  return fs.existsSync(path.join(paths.secrets(), DRIVE_TOKEN_FILE));
+}
+
+/** Upload a post's ready files to Drive in the background, under its own marker. */
+function startDriveUpload(id: string): boolean {
+  const marker = journeyDriveMarker(id);
+  if (isBusy(marker)) return false;
+  markStarting(marker);
+  runOfficeCommand(['journey-drive', id], marker);
   return true;
 }
 
@@ -151,6 +170,16 @@ export async function approveJourneyReel(form: FormData) {
     p.scheduledFor = slot;
   });
   setJourneyStatus(post.id, 'ready', 'pemilik', `Disetujui${slot ? `; dijadwalkan ${slot.replace('T', ' ')}` : ''}. Posting manual ke tiap platform lalu centang yang sudah diupload`);
+  // the approved files go to the owner's Google Drive by themselves once it is connected
+  if (await isDriveConnected()) startDriveUpload(post.id);
+  refresh(post.id);
+}
+
+/** Upload (again) to Google Drive, e.g. after a failed upload or a re-render. */
+export async function uploadJourneyDrive(form: FormData) {
+  const post = getJourneyPost(text(form, 'id'));
+  if (!post?.files?.reel || !['ready', 'posted'].includes(post.status) || !(await isDriveConnected())) return;
+  startDriveUpload(post.id);
   refresh(post.id);
 }
 
