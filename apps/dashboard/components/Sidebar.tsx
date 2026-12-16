@@ -2,8 +2,10 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { useEffect, useState, type ReactNode } from 'react';
+import { useEffect, useRef, useState } from 'react';
+import { TasnieLogo } from '@/components/TasnieLogo';
 import { COLLAPSED_GROUPS_KEY, groupBadgeTotal, parseCollapsedGroups, toggleGroup } from '@/lib/sidebarState';
+import { WORKSPACES, workspaceInfo, workspaceOf, type Workspace } from '@/lib/workspace';
 
 export interface MenuItem {
   href: string;
@@ -16,6 +18,12 @@ export interface MenuItem {
 export interface MenuGroup {
   title: string;
   item: MenuItem[];
+}
+
+/** One workspace's menu and its "needs you" card. */
+export interface WorkspaceMenu {
+  grup: MenuGroup[];
+  waiting: { count: number; href: string; text: string };
 }
 
 /** Remembered folded groups; storage can be unavailable (private mode), then nothing is remembered. */
@@ -69,42 +77,83 @@ function MenuGroupSection({ group, collapsed, onToggle, isActive }: { group: Men
   );
 }
 
+/** The logo as a button that opens the list of workspaces (Tasnie Kids, Tasnie Journey). */
+function WorkspaceSwitcher({ current, fontJudul }: { current: Workspace; fontJudul: string }) {
+  const [open, setOpen] = useState(false);
+  const box = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!open) return;
+    const close = (event: MouseEvent | KeyboardEvent) => {
+      if (event instanceof KeyboardEvent ? event.key === 'Escape' : !box.current?.contains(event.target as Node)) setOpen(false);
+    };
+    document.addEventListener('mousedown', close);
+    document.addEventListener('keydown', close);
+    return () => {
+      document.removeEventListener('mousedown', close);
+      document.removeEventListener('keydown', close);
+    };
+  }, [open]);
+  return (
+    <div className="pilih-ruang" ref={box}>
+      <button type="button" className="sidebar-logo" onClick={() => setOpen((o) => !o)} aria-haspopup="menu" aria-expanded={open}>
+        <TasnieLogo keterangan={workspaceInfo(current).name} fontJudul={fontJudul} />
+        <span className="pilih-ruang-panah" aria-hidden>
+          {open ? '▴' : '▾'}
+        </span>
+      </button>
+      {open ? (
+        <div className="pilih-ruang-menu" role="menu">
+          {WORKSPACES.map((w) => (
+            <Link key={w.key} href={w.home} role="menuitem" className={w.key === current ? 'aktif' : ''} onClick={() => setOpen(false)}>
+              <b>Tasnie {w.name}</b>
+              <span>{w.description}</span>
+              {w.key === current ? <i aria-hidden>✓</i> : null}
+            </Link>
+          ))}
+        </div>
+      ) : null}
+    </div>
+  );
+}
+
 /**
- * Navigasi utama: menu dikelompokkan per fungsi, kartu "Butuh kamu" di atas sebagai fungsi
- * paling utama. Di layar kecil menjadi laci yang dibuka lewat tombol ☰.
+ * Navigasi utama: menu dikelompokkan per fungsi, kartu "Butuh kamu" di atas sebagai fungsi paling utama. Logo
+ * membuka pilihan ruang kerja (Kids / Journey); menu mengikuti ruang kerja dari alamat halaman. Di layar kecil
+ * menjadi laci yang dibuka lewat tombol ☰.
  */
-export function Sidebar({ logo, grup, butuhKamu }: { logo: ReactNode; grup: MenuGroup[]; butuhKamu: number }) {
+export function Sidebar({ menus, fontJudul }: { menus: Record<Workspace, WorkspaceMenu>; fontJudul: string }) {
   const path = usePathname();
   const [buka, setBuka] = useState(false);
   // tutup laci setiap pindah halaman
   useEffect(() => setBuka(false), [path]);
-  const aktif = (href: string) => (href === '/' ? path === '/' : path === href || path.startsWith(`${href}/`));
+  const workspace = workspaceOf(path);
+  const { grup, waiting } = menus[workspace];
+  const home = workspaceInfo(workspace).home;
+  const aktif = (href: string) => (href === home ? path === home : path === href || path.startsWith(`${href}/`));
   const [collapsed, toggle] = useCollapsedGroups();
 
   return (
     <>
       <div className="bilah-hp">
-        <Link href="/" className="bilah-hp-logo">
-          {logo}
+        <Link href={home} className="bilah-hp-logo">
+          <TasnieLogo keterangan={workspaceInfo(workspace).name} fontJudul={fontJudul} />
         </Link>
         <button type="button" className="tombol-laci" onClick={() => setBuka((b) => !b)} aria-expanded={buka} aria-label="Buka menu">
           {buka ? '✕' : '☰'}
-          {!buka && butuhKamu ? <span className="titik-merah" /> : null}
+          {!buka && waiting.count ? <span className="titik-merah" /> : null}
         </button>
       </div>
 
       <aside className={`sidebar ${buka ? 'buka' : ''}`}>
         {/* logo & "Butuh kamu" stay in place; only the menu below scrolls */}
         <div className="sidebar-atas">
-          <Link href="/" className="sidebar-logo">
-            {logo}
-          </Link>
+          <WorkspaceSwitcher current={workspace} fontJudul={fontJudul} />
 
-          <Link href="/board" className={`kartu-butuh ${butuhKamu ? 'ada' : ''}`}>
-            <span className="kartu-butuh-angka">{butuhKamu}</span>
+          <Link href={waiting.href} className={`kartu-butuh ${waiting.count ? 'ada' : ''}`}>
+            <span className="kartu-butuh-angka">{waiting.count}</span>
             <span>
-              <b>{butuhKamu ? 'Butuh kamu' : 'Semua beres'}</b>
-              <span className="kartu-butuh-ket">{butuhKamu ? 'naskah, rekaman & video menunggu' : 'tidak ada yang menunggu'}</span>
+              <b>{waiting.count ? 'Butuh kamu' : 'Semua beres'}</b>
+              <span className="kartu-butuh-ket">{waiting.count ? waiting.text : 'tidak ada yang menunggu'}</span>
             </span>
           </Link>
         </div>

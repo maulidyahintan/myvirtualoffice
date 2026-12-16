@@ -58,6 +58,20 @@ main { padding: 32px 36px 96px; max-width: 1480px; width: 100%; margin: 0 auto; 
 .sidebar-logo:hover { background: rgba(255, 255, 255, 0.13); }
 .sidebar-logo .logo, .bilah-hp-logo .logo { color: #fff; }
 
+/* Logo = pilihan ruang kerja (Tasnie Kids / Tasnie Journey) */
+.pilih-ruang { position: relative; }
+.pilih-ruang .sidebar-logo { width: 100%; align-items: center; gap: 8px; cursor: pointer; font: inherit; }
+.pilih-ruang-panah { color: rgba(255, 255, 255, 0.75); font-size: 13px; }
+.pilih-ruang-menu {
+  position: absolute; z-index: 30; top: calc(100% + 6px); left: 0; right: 0; display: grid; gap: 4px; padding: 6px;
+  background: #fff; border-radius: 14px; box-shadow: var(--bayang-angkat); border: 1px solid var(--line);
+}
+.pilih-ruang-menu a { position: relative; display: grid; gap: 2px; padding: 9px 30px 9px 12px; border-radius: 10px; text-decoration: none; color: var(--ink); }
+.pilih-ruang-menu a:hover { background: #f6f1e7; }
+.pilih-ruang-menu a.aktif { background: var(--hijau-muda); }
+.pilih-ruang-menu a span { font-size: 12px; color: var(--muted); }
+.pilih-ruang-menu a i { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); font-style: normal; color: var(--hijau); font-weight: 800; }
+
 .kartu-butuh {
   display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-radius: 16px; text-decoration: none;
   color: #dcefe7; background: rgba(255, 255, 255, 0.07); border: 1px solid rgba(255, 255, 255, 0.1);
@@ -562,3 +576,12 @@ main:has(.halaman-papan) { padding-bottom: 20px; }
 .platform-icons { display: inline-flex; gap: 4px; align-items: center; vertical-align: middle; margin-left: 4px; }
 .platform-icons > span { display: inline-flex; }
 .platform-icons .belum { opacity: 0.22; filter: grayscale(1); }
+
+/* Galeri tasnie.journey: kotak-kotak konten yang bisa diunduh */
+.galeri { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 16px; }
+.galeri-kotak { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; box-shadow: var(--bayang); display: flex; flex-direction: column; }
+.galeri-sampul { position: relative; display: block; aspect-ratio: 4 / 5; background: #1b2140; }
+.galeri-sampul img, .galeri-sampul video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.galeri-sampul:hover { filter: brightness(1.06); }
+.galeri-tanda { position: absolute; left: 8px; bottom: 8px; background: rgba(0, 0, 0, 0.6); color: #fff; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 99px; }
+.galeri-judul { font-weight: 700; line-height: 1.3; text-decoration: none; color: var(--ink); }
