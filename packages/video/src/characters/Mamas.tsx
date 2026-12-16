@@ -25,6 +25,7 @@ import { curiousHead, leanAngle, leanTransform, pointingArms as beePointingArms 
 /** Without a known start the child is already leaning in and the bee already circles the flower. */
 const BEE_CIRCLING = Number.POSITIVE_INFINITY;
 import { Face } from './Face';
+import { Fold, PaintedLayer } from './PaintedLayer';
 import { CHILD_COVER_RIG, coverMouthArms, nodDropPx, yawnEyelid } from './coveringMouth';
 import { SleepingInBed } from './SleepingInBed';
 import { childSleepArms } from './sleepMotion';
@@ -761,6 +762,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
         strokeLinejoin="round"
       />
       {outfit === 'koko' ? <KokoDetails k={k} id={id} /> : <TShirtDetails k={k} />}
+      <ShirtShading light={k.bajuTerang} dark={k.bajuGelap} />
 
       {r.action === 'wearing-backpack' ? <BackpackStraps /> : null}
       {huggingKnees || underBlanket || yawn || duck ? <SittingLegs k={k} id={id} /> : null}
@@ -789,6 +791,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
           d="M120 62 C170 62 194 98 193 138 C192 178 162 198 120 198 C78 198 48 178 47 138 C46 98 70 62 120 62 Z"
           fill={`url(#kulit-${id})`}
         />
+        <HeadShading shadow={k.kulitGelap} underCap={headwear === 'knit-cap'} />
         {/* kilau dahi & pipi */}
         <ellipse cx={100} cy={112} rx={24} ry={10} fill="#FFFFFF" opacity={0.18} transform="rotate(-12 100 112)" />
         {/* cambang */}
@@ -802,7 +805,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
           />
           <path d="M92 95 Q112 90 136 94" stroke="#6A564C" strokeWidth={3} fill="none" strokeLinecap="round" opacity={0.7} />
         </g>
-        {headwear === 'knit-cap' ? <KnitCap k={k} id={id} /> : <ShortHair k={k} />}
+        {headwear === 'knit-cap' ? <><KnitCap k={k} id={id} /><CapShading dark={k.peciGelap} /></> : <ShortHair k={k} />}
         <g transform="translate(120 132)">
           <Face
             frame={f}
@@ -904,3 +907,43 @@ export function heldItemArt(r: RigProps): React.ReactNode {
   if (r.action === 'brushing-teeth') return <Toothbrush elapsed={r.actionFrames ?? r.f} />;
   return null;
 }
+
+const SHIRT_OUTLINE = 'M66 214 Q68 205 92 200 L148 200 Q172 205 174 214 L178 322 Q120 330 62 322 Z';
+
+/**
+ * The shirt painted as cloth: shade under the chin and along the sides where the arms hang, a soft crease across
+ * the tummy and light on the chest.
+ */
+const ShirtShading: React.FC<{ light: string; dark: string }> = ({ light, dark }) => (
+  <PaintedLayer clip={<path d={SHIRT_OUTLINE} />}>
+    <ellipse cx={120} cy={206} rx={50} ry={12} fill={dark} opacity={0.5} />
+    <Fold d="M70 216 Q66 270 68 322" color={dark} width={14} opacity={0.4} />
+    <Fold d="M170 216 Q174 270 172 322" color={dark} width={14} opacity={0.45} />
+    <Fold d="M86 236 Q100 226 112 236" color={light} width={10} opacity={0.6} />
+    <Fold d="M80 298 Q104 306 118 300" color={dark} width={5} opacity={0.35} />
+    <Fold d="M126 304 Q146 300 162 308" color={dark} width={5} opacity={0.3} />
+    <Fold d="M64 320 Q120 330 176 320" color={dark} width={10} opacity={0.35} />
+  </PaintedLayer>
+);
+
+const FACE_OUTLINE = 'M120 62 C170 62 194 98 193 138 C192 178 162 198 120 198 C78 198 48 178 47 138 C46 98 70 62 120 62 Z';
+
+/** Round cheeks: shade under the jaw and along the far cheek, and the cap's shadow on the forehead. */
+const HeadShading: React.FC<{ shadow: string; underCap: boolean }> = ({ shadow, underCap }) => (
+  <PaintedLayer clip={<path d={FACE_OUTLINE} />} softness={5}>
+    <Fold d="M64 172 Q120 206 176 172" color={shadow} width={16} opacity={0.4} />
+    <Fold d="M186 112 Q194 140 184 170" color={shadow} width={12} opacity={0.3} />
+    {underCap ? <Fold d="M54 100 Q120 90 186 100" color={shadow} width={14} opacity={0.45} /> : null}
+  </PaintedLayer>
+);
+
+const CAP_OUTLINE = 'M58 96 Q56 52 92 40 Q120 32 148 40 Q184 52 182 96 Q120 84 58 96 Z';
+
+/** The knitted cap as a rounded dome: darker towards the sides and the brim. */
+const CapShading: React.FC<{ dark: string }> = ({ dark }) => (
+  <PaintedLayer clip={<path d={CAP_OUTLINE} />}>
+    <Fold d="M62 92 Q60 60 84 46" color={dark} width={12} opacity={0.35} />
+    <Fold d="M178 92 Q180 60 156 46" color={dark} width={14} opacity={0.45} />
+    <Fold d="M60 92 Q120 80 180 92" color={dark} width={10} opacity={0.4} />
+  </PaintedLayer>
+);
