@@ -101,6 +101,15 @@ export async function rerenderJourney(form: FormData) {
   refresh(post.id);
 }
 
+/** The owner wants new doodle scenes: the animator writes them again, then the reel is rendered. */
+export async function reanimateJourney(form: FormData) {
+  const post = idlePost(form);
+  if (!post?.audio?.every(Boolean)) return;
+  setJourneyStatus(post.id, 'rendering', 'pemilik', 'Animasi doodle dibuat ulang');
+  startForPost(post.id, 'journey-animasi');
+  refresh(post.id);
+}
+
 /** The owner watched the reel and checked the slides: ready to post by hand. */
 export async function approveJourneyReel(form: FormData) {
   const post = idlePost(form);

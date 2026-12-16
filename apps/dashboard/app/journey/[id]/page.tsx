@@ -26,6 +26,7 @@ import {
   markJourneyPosted,
   rejectJourney,
   rerenderJourney,
+  reanimateJourney,
   retryJourney,
   reviseJourneyScript,
 } from '../actions';
@@ -250,6 +251,12 @@ function OwnerActions({ post, busy }: { post: JourneyPost; busy: boolean }) {
             <IdField id={post.id} />
             <SubmitButton className="sekunder" teksProses="Memulai…">
               🎬 Render ulang
+            </SubmitButton>
+          </form>
+          <form action={reanimateJourney}>
+            <IdField id={post.id} />
+            <SubmitButton className="sekunder" teksProses="Memulai…">
+              ✏️ Buat ulang animasi
             </SubmitButton>
           </form>
           {reject}
