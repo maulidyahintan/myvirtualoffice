@@ -6,12 +6,17 @@ import { revalidatePath } from 'next/cache';
 import { redirect } from 'next/navigation';
 import {
   addLog,
+  FACE_STYLES,
+  chosenVoiceTone,
+  type FaceStyle,
   markNotificationsRead,
   parseSceneSelection,
   selectionProblem,
   getActionRequest,
   updateActionRequest,
   moveSubtitleLine,
+  withEditedScene,
+  alignedLineStarts,
   subtitleLines,
   subtitleStarts,
   SPEECH_BREATH_SECONDS,
@@ -70,6 +75,13 @@ import {
   EDITABLE_PROMPTS,
   type Background,
   type CharacterLooks,
+  PRODUCT_TYPES,
+  MARKETPLACES,
+  DEFAULT_DAILY_PRODUCT,
+  getProduct,
+  updateProduct,
+  statusAfterListing,
+  isLiveOnFacebook,
 } from '@kantor/shared';
 import { runOfficeCommand, localToIso } from '@/lib/runner';
 
@@ -590,6 +602,19 @@ export async function sendToFacebook(form: FormData) {
   if (id) segarkan(id);
 }
 
+/** Post an episode that already aired on Facebook to the Page again, right away. */
+export async function repostToFacebookNow(form: FormData) {
+  const id = teks(form, 'id');
+  const marker = `facebook-ulang-${id}`;
+  const ep = getEpisode(id);
+  if (!isLiveOnFacebook(ep) || isBusy(marker)) return;
+  markStarting(marker);
+  addLog(id, 'pemilik', 'Minta unggah ulang ke Facebook sekarang');
+  runOfficeCommand(['facebook-ulang', id], id);
+  revalidatePath('/published');
+  segarkan(id);
+}
+
 export async function addAllToPlaylists() {
   runOfficeCommand(['playlist']);
   revalidatePath('/published');
@@ -623,7 +648,7 @@ export async function saveDailyResearch(form: FormData) {
   cfg.dailyResearch = { active: aktif, time: jam, ideaCount: jumlahIde };
   saveConfig(cfg);
   // penjadwal ikut dipasang/dilepas, supaya cukup satu tombol
-  runOfficeCommand([aktif ? 'harian-pasang' : 'harian-lepas']);
+  runOfficeCommand([aktif || cfg.dailyProduct?.active !== false ? 'harian-pasang' : 'harian-lepas']);
   revalidatePath('/settings');
 }
 
@@ -788,6 +813,21 @@ export async function deleteArchivedEpisode(form: FormData) {
  * adegan jadi cerita biasa tanpa teks Arab. Rekaman lama adegan itu tidak cocok lagi, jadi dilepas
  * (file tidak dihapus) dan episode kembali ke tahap rekam bila perlu.
  */
+/** The owner edits one scene of the script (narration, visual direction) before approving it. */
+export async function editScriptScene(form: FormData) {
+  const id = teks(form, 'id');
+  const index = Number(teks(form, 'adegan')) - 1;
+  const ep = getEpisode(id);
+  if (ep.status !== 'needs_script_approval' || !ep.script) return;
+  const script = withEditedScene(ep.script, index, String(form.get('narasi') ?? ''), String(form.get('arahan') ?? ''), chosenVoiceTone(teks(form, 'nadaPilih'), teks(form, 'nadaKetik')));
+  if (!script) return;
+  updateEpisode(id, (e) => {
+    e.script = script;
+  });
+  addLog(id, 'pemilik', `Adegan ${index + 1} diubah sebelum naskah disetujui`);
+  segarkan(id);
+}
+
 export async function editSceneText(form: FormData) {
   const id = teks(form, 'id');
   const i = Number(teks(form, 'adegan')) - 1;
@@ -798,8 +838,12 @@ export async function editSceneText(form: FormData) {
   if (!scene || !ep.script?.scenes[i]) return;
   const tanpaKartu = Boolean(scene.prayer) && form.get('kartuDoa') !== 'on';
   const teksLayar = teks(form, 'teksLayar');
+  const nadaSuara = chosenVoiceTone(teks(form, 'nadaPilih'), teks(form, 'nadaKetik'));
   const narasiBerubah = narasi !== scene.narration;
-  if (!narasiBerubah && !tanpaKartu && teksLayar === (scene.screenText ?? '')) return;
+  const nadaBerubah = nadaSuara !== (scene.voiceTone ?? '');
+  // a new tone only matters for an AI voice: the owner's own recording is kept
+  const suaraAiUlang = nadaBerubah && !narasiBerubah && ep.recordingMode === 'per-scene' && Boolean(ep.aiVoiceScenes?.[i] && ep.audioPerScene?.[i]);
+  if (!narasiBerubah && !nadaBerubah && !tanpaKartu && teksLayar === (scene.screenText ?? '')) return;
 
   let lepasRekaman = false;
   updateEpisode(id, (e) => {
@@ -807,6 +851,15 @@ export async function editSceneText(form: FormData) {
     s.narration = narasi;
     e.script!.scenes[i].narration = narasi;
     s.screenText = teksLayar || undefined;
+    s.voiceTone = nadaSuara || undefined;
+    // kept on the script too, so a later re-direction by the Director keeps the owner's tone
+    e.script!.scenes[i].voiceTone = nadaSuara || undefined;
+    if (suaraAiUlang) {
+      e.audioPerScene![i] = null;
+      if (e.sceneOffsets) e.sceneOffsets[i] = null;
+      e.aiVoiceScenes![i] = false;
+      lepasRekaman = true;
+    }
     if (tanpaKartu) {
       // prayer card off → an ordinary story scene (no Arabic on screen)
       s.prayer = undefined;
@@ -831,10 +884,17 @@ export async function editSceneText(form: FormData) {
   addLog(
     id,
     'pemilik',
-    `Narasi adegan ${i + 1} diubah${tanpaKartu ? ' (kartu doa dimatikan)' : ''}${lepasRekaman ? '; rekamannya perlu direkam ulang' : ''}`,
+    suaraAiUlang
+      ? `Nada suara AI adegan ${i + 1} diubah ke "${nadaSuara || 'biasa'}"; suara AI-nya perlu dibuat ulang`
+      : `Narasi adegan ${i + 1} diubah${tanpaKartu ? ' (kartu doa dimatikan)' : ''}${lepasRekaman ? '; rekamannya perlu direkam ulang' : ''}`,
   );
   if (lepasRekaman && ['needs_video_approval', 'error'].includes(ep.status)) {
-    setStatus(id, 'needs_audio', 'pemilik', `Adegan ${i + 1} perlu direkam ulang setelah narasinya diubah`);
+    setStatus(
+      id,
+      'needs_audio',
+      'pemilik',
+      suaraAiUlang ? `Suara AI adegan ${i + 1} perlu dibuat ulang dengan nada baru` : `Adegan ${i + 1} perlu direkam ulang setelah narasinya diubah`,
+    );
   }
   segarkan(id);
 }
@@ -996,11 +1056,13 @@ export async function moveSubtitle(form: FormData) {
   if (line >= lines.length) return;
   const speech = Math.max(1, rendered.duration - SPEECH_BREATH_SECONDS);
   const shifts = scene.subtitleShifts ?? [];
-  const current = subtitleStarts(lines, speech, shifts)[line];
+  // the video starts each line where the recording says it, when its pauses were measured at render
+  const aligned = rendered.speechAlignment ? alignedLineStarts(scene.narration, lines, rendered.speechAlignment) : undefined;
+  const current = subtitleStarts(lines, speech, shifts, aligned)[line];
   const wanted = teks(form, 'waktu') && Number.isFinite(markedAt) ? markedAt - rendered.start : current + (Number.isFinite(nudge) ? nudge : 0);
   updateEpisode(id, (e) => {
     const s = e.scenes?.[sceneIndex];
-    if (s) s.subtitleShifts = moveSubtitleLine(lines, speech, shifts, line, wanted);
+    if (s) s.subtitleShifts = moveSubtitleLine(lines, speech, shifts, line, wanted, aligned);
   });
   segarkan(id);
 }
@@ -1012,7 +1074,7 @@ export async function buildAction(form: FormData) {
 
 /** Merge a built action into the project after the owner watched its sample. */
 export async function approveAction(form: FormData) {
-  await startActionJob(form, 'aksi-setujui', { note: 'Menggabungkan aksi ke proyek…' });
+  await startActionJob(form, 'aksi-setujui', { note: 'Menggabungkan aksi ke proyek…', problem: undefined });
 }
 
 /** Drop a built action (or a request the owner does not want). */
@@ -1027,7 +1089,8 @@ async function startActionJob(form: FormData, command: string, change: Parameter
   markStarting(marker);
   updateActionRequest(name, change);
   runOfficeCommand([command, name], marker);
-  revalidatePath('/action-requests');
+  // No revalidatePath here: a revalidating action re-renders the page as a navigation that scrolls to the top.
+  // The page's StayInPlaceForm refreshes it with router.refresh(), which keeps the owner's scroll position.
 }
 
 /** Let the Director redo a scene with an action that was just built for it. */
@@ -1056,4 +1119,72 @@ export async function markNotificationRead(id: string) {
 export async function markAllNotificationsRead() {
   markNotificationsRead();
   revalidatePath('/', 'layout');
+}
+
+/** How every character's face is drawn in videos rendered from now on (faceless or with faces). */
+export async function saveFaceStyle(form: FormData) {
+  const chosen = teks(form, 'gayaWajah');
+  if (!(FACE_STYLES as readonly string[]).includes(chosen)) return;
+  const cfg = loadConfig();
+  cfg.faceStyle = chosen as FaceStyle;
+  saveConfig(cfg);
+  revalidatePath('/settings');
+}
+
+// ---------------------------------------------------------------- products
+
+/** Make one product now (type and episode chosen automatically when left empty). */
+export async function makeProductNow(form: FormData) {
+  if (isBusy('produk')) return;
+  const type = PRODUCT_TYPES.find((t) => t === teks(form, 'jenis'));
+  const episode = teks(form, 'episode');
+  // an empty type lets the maker choose; the episode is optional
+  const args = ['produk', type ?? ''];
+  if (episode) args.push(episode);
+  markStarting('produk');
+  runOfficeCommand(args, 'produk');
+  revalidatePath('/products');
+}
+
+/** Draw a product's pages again from its saved content (after the page drawings changed). */
+export async function redrawProductNow(form: FormData) {
+  const id = teks(form, 'id');
+  if (!getProduct(id) || isBusy(`produk-${id}`)) return;
+  markStarting(`produk-${id}`);
+  updateProduct(id, { status: 'making', note: 'Menggambar ulang halaman…' });
+  runOfficeCommand(['produk-gambar-ulang', id], `produk-${id}`);
+  revalidatePath('/products');
+}
+
+/** The owner checked the content and its sources: ready to upload by hand. */
+export async function approveProduct(form: FormData) {
+  updateProduct(teks(form, 'id'), { status: 'ready', note: 'Disetujui: unggah ke lynk.id dan Shopee, lalu tandai sudah diunggah.' });
+  revalidatePath('/products');
+}
+
+export async function rejectProduct(form: FormData) {
+  updateProduct(teks(form, 'id'), { status: 'rejected', note: 'Ditolak pemilik channel.' });
+  revalidatePath('/products');
+}
+
+/** Mark a product uploaded on one marketplace, with the link to its listing when given. */
+export async function markProductListed(form: FormData) {
+  const product = getProduct(teks(form, 'id'));
+  const market = MARKETPLACES.find((m) => m === teks(form, 'pasar'));
+  if (!product || !market) return;
+  const url = teks(form, 'url');
+  const listed = { ...product.listed, [market]: { at: new Date().toISOString(), ...(/^https?:\/\//.test(url) ? { url } : {}) } };
+  updateProduct(product.id, { listed, status: statusAfterListing(listed) });
+  revalidatePath('/products');
+}
+
+/** Daily product setting; the scheduler stays installed while daily research or daily products are on. */
+export async function saveDailyProduct(form: FormData) {
+  const cfg = loadConfig();
+  const active = form.get('aktif') === 'on';
+  const time = /^([01]\d|2[0-3]):[0-5]\d$/.test(teks(form, 'jam')) ? teks(form, 'jam') : DEFAULT_DAILY_PRODUCT.time;
+  cfg.dailyProduct = { active, time };
+  saveConfig(cfg);
+  runOfficeCommand([active || cfg.dailyResearch?.active ? 'harian-pasang' : 'harian-lepas']);
+  revalidatePath('/products');
 }

@@ -1,0 +1,1914 @@
+{
+  "id": "semut-kecil-berteriak-ayo-masuk-sarang-k-12dd",
+  "created": "2026-11-19T05:11:18.638Z",
+  "modified": "2026-12-16T04:47:00.739Z",
+  "status": "scheduled",
+  "idea": {
+    "title": "Semut Kecil Berteriak, \"Ayo Masuk Sarang!\" Kisah Lembah Semut di Surat An-Naml",
+    "series": "kisah-sebelum-tidur",
+    "age": "4-6",
+    "moralMessage": "Semut kecil saja peduli dan mengingatkan teman-temannya agar selamat. Kita juga saling menjaga dan tidak menyakiti hewan kecil. Ditutup dengan doa syukur dari QS An-Naml ayat 19 (\"Rabbi auzi'ni an asykura ni'matak...\").",
+    "format": "standard",
+    "reason": "Pencarian \"hewan dalam Al-Qur'an\" hampir tidak punya pesaing berbahasa Indonesia yang bagus (Diyaz Kids ±5 views/hari, video buku cerita 11–32/hari). Versi rapi hanya ada dalam bahasa Inggris (ZaytoonClub ±188/hari). Tokoh utamanya semut, jadi sesuai arahan tanpa gambar manusia. Nabi Sulaiman dan pasukannya tidak digambar. Cukup tampilkan sudut pandang semut: tanah bergetar dan debu di kejauhan (latar desert/garden). Sebagai video standard, ini bisa menambah jam tonton YPP.",
+    "references": [
+      "QS An-Naml (27): 18–19",
+      "https://www.youtube.com/watch?v=F6E36520VsE (ZaytoonClub, Quran Animal Stories, bahasa Inggris)",
+      "https://www.youtube.com/watch?v=-XvFZmSUugM (Diyaz Kids, 5 Hewan dalam Al-Qur'an, ±5 views/hari)",
+      "https://www.youtube.com/watch?v=s9WSuERTu8k (buku anak hewan dalam Al-Qur'an, 32 views/hari)"
+    ]
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-11-19T05:11:18.638Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-11-19T09:45:48.692Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-11-19T09:45:56.608Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-11-19T09:47:22.077Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T09:48:03.292Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T09:48:03.791Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-11-19T09:48:41.694Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T09:48:42.085Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-11-22T00:41:49.361Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-11-22T00:41:53.809Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-11-22T00:42:12.391Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-22T00:42:50.674Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-22T00:42:51.199Z",
+      "by": "sutradara",
+      "message": "Adegan 2 butuh aksi baru \"lifting-water-dipper\" (Mamas berdiri dengan bahu tegang dan cemberut, lalu mengangkat gayung berisi air dengan kedua tangan dan mengarahkannya ke barisan semut di tanah, seolah siap menyiram (air belum tumpah).); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-22T00:42:51.200Z",
+      "by": "sutradara",
+      "message": "Adegan 3 butuh aksi baru \"sneezing-and-rolling\" (Mochi menerkam ke tanah sampai hidungnya menyentuh tanah, kepalanya tersentak ke belakang saat bersin lucu 'hacih', lalu badannya terguling pelan ke samping di rumput dan bangun lagi sambil menggeleng-gelengkan kepala.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-22T00:42:51.201Z",
+      "by": "sutradara",
+      "message": "Adegan 6 butuh aksi baru \"lifting-plate-carefully\" (Ibu berjongkok, mengangkat piring biskuit dari tikar dengan kedua tangan pelan-pelan dan hati-hati, lalu berdiri sambil memperlihatkan barisan semut yang tetap berbaris aman di tanah.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-22T00:42:51.203Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-11-22T00:49:00.291Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-22T00:49:01.385Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 15 adegan dengan suara AI gratis (adegan 15 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-11-22T00:49:09.118Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/15)"
+    },
+    {
+      "time": "2026-11-22T00:49:17.654Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/15)"
+    },
+    {
+      "time": "2026-11-22T00:49:27.401Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/15)"
+    },
+    {
+      "time": "2026-11-22T00:49:35.622Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (4/15)"
+    },
+    {
+      "time": "2026-11-22T00:50:01.213Z",
+      "by": "pengisi-suara",
+      "message": "4 adegan diisi suara AI · berhenti: Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi hari ini pukul 15.00 WIB (±7 jam 10 menit lagi) · rekam sendiri adegan 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16"
+    },
+    {
+      "time": "2026-11-23T10:21:20.718Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-23T10:21:21.936Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 11 adegan dengan suara AI gratis (adegan 15 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-11-23T10:21:28.777Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 5 diisi suara AI (1/11)"
+    },
+    {
+      "time": "2026-11-23T10:21:40.448Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 6 diisi suara AI (2/11)"
+    },
+    {
+      "time": "2026-11-23T10:21:56.277Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 7 diisi suara AI (3/11)"
+    },
+    {
+      "time": "2026-11-23T10:22:07.358Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 8 diisi suara AI (4/11)"
+    },
+    {
+      "time": "2026-11-23T10:22:27.891Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 9 diisi suara AI (5/11)"
+    },
+    {
+      "time": "2026-11-23T10:22:37.992Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 10 diisi suara AI (6/11)"
+    },
+    {
+      "time": "2026-11-23T10:22:47.477Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 11 diisi suara AI (7/11)"
+    },
+    {
+      "time": "2026-11-23T10:23:01.711Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 12 diisi suara AI (8/11)"
+    },
+    {
+      "time": "2026-11-23T10:23:09.173Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 13 diisi suara AI (9/11)"
+    },
+    {
+      "time": "2026-11-23T10:23:19.373Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 14 diisi suara AI (10/11)"
+    },
+    {
+      "time": "2026-11-23T10:24:00.953Z",
+      "by": "pengisi-suara",
+      "message": "10 adegan diisi suara AI · berhenti: Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 36 menit lagi) · rekam sendiri adegan 15, 16"
+    },
+    {
+      "time": "2026-11-24T13:23:10.591Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-24T13:23:11.787Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 1 adegan dengan suara AI gratis (adegan 15 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-11-24T13:23:25.624Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 16 diisi suara AI (1/1)"
+    },
+    {
+      "time": "2026-11-24T13:23:25.625Z",
+      "by": "pengisi-suara",
+      "message": "1 adegan diisi suara AI · rekam sendiri adegan 15"
+    },
+    {
+      "time": "2026-11-26T06:33:45.722Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 15 diupload"
+    },
+    {
+      "time": "2026-11-26T06:33:49.279Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-11-26T06:33:50.780Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-26T06:39:38.376Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-26T10:52:17.614Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"lifting-plate-carefully\" sudah tersedia untuk adegan 6; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-26T10:53:40.235Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"lifting-water-dipper\" sudah tersedia untuk adegan 2; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-27T07:47:41.871Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"sneezing-and-rolling\" sudah tersedia untuk adegan 3; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-27T07:50:49.730Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 6: Pakai aksi baru \"lifting-plate-carefully\" di adegan ini: Ibu berjongkok, mengang"
+    },
+    {
+      "time": "2026-11-27T07:50:56.257Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-27T07:50:56.823Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 6"
+    },
+    {
+      "time": "2026-11-27T07:51:08.510Z",
+      "by": "video-creator",
+      "message": "Pratinjau adegan 6 siap. Kalau sudah cocok, render ulang video lengkap."
+    },
+    {
+      "time": "2026-11-27T07:51:09.582Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 2: Pakai aksi baru \"lifting-water-dipper\" di adegan ini: Mamas berdiri dengan bahu "
+    },
+    {
+      "time": "2026-11-27T07:51:16.825Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-27T07:51:17.379Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 2"
+    },
+    {
+      "time": "2026-11-27T07:51:27.272Z",
+      "by": "video-creator",
+      "message": "Pratinjau adegan 2 siap. Kalau sudah cocok, render ulang video lengkap."
+    },
+    {
+      "time": "2026-11-27T07:51:28.341Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 3: Pakai aksi baru \"sneezing-and-rolling\" di adegan ini: Mochi menerkam ke tanah sa"
+    },
+    {
+      "time": "2026-11-27T07:51:36.812Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-27T07:51:37.358Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 3"
+    },
+    {
+      "time": "2026-11-27T07:51:49.589Z",
+      "by": "video-creator",
+      "message": "Pratinjau adegan 3 siap. Kalau sudah cocok, render ulang video lengkap."
+    },
+    {
+      "time": "2026-11-27T07:59:17.512Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-27T08:03:40.858Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-27T08:12:00.903Z",
+      "by": "pemilik",
+      "message": "Dipindah ke Draft (tidak ditayangkan dulu)"
+    },
+    {
+      "time": "2026-11-27T08:24:28.637Z",
+      "by": "pemilik",
+      "message": "Dikeluarkan dari Draft"
+    },
+    {
+      "time": "2026-11-27T08:24:36.573Z",
+      "by": "pemilik",
+      "message": "Minta ilustrasi AI untuk adegan penting"
+    },
+    {
+      "time": "2026-11-27T08:24:37.756Z",
+      "by": "ilustrator",
+      "message": "Memilih adegan yang perlu digambar"
+    },
+    {
+      "time": "2026-11-27T08:24:46.756Z",
+      "by": "ilustrator",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-27T08:24:47.314Z",
+      "by": "ilustrator",
+      "message": "Adegan yang digambar: 1, 7, 8, 9"
+    },
+    {
+      "time": "2026-11-27T08:24:54.181Z",
+      "by": "ilustrator",
+      "message": "Ilustrasi adegan 1 selesai (1/4)"
+    },
+    {
+      "time": "2026-11-27T08:25:00.640Z",
+      "by": "ilustrator",
+      "message": "Ilustrasi adegan 7 selesai (2/4)"
+    },
+    {
+      "time": "2026-11-27T08:25:09.035Z",
+      "by": "ilustrator",
+      "message": "Ilustrasi adegan 8 selesai (3/4)"
+    },
+    {
+      "time": "2026-11-27T08:25:15.424Z",
+      "by": "ilustrator",
+      "message": "Ilustrasi adegan 9 selesai (4/4)"
+    },
+    {
+      "time": "2026-11-27T08:25:15.426Z",
+      "by": "ilustrator",
+      "message": "4 ilustrasi siap. Cek di halaman episode, lalu render ulang supaya masuk ke video."
+    },
+    {
+      "time": "2026-11-27T08:27:57.260Z",
+      "by": "pemilik",
+      "message": "Minta adegan dibuat lebih hidup dan sesuai cerita"
+    },
+    {
+      "time": "2026-11-27T08:27:58.465Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan: Buat lebih hidup dan sesuai cerita: setiap adegan latar, tokoh, ekspresi, benda "
+    },
+    {
+      "time": "2026-11-27T08:28:48.791Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-27T08:28:49.334Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-27T08:34:40.463Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-27T08:39:42.940Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-11-27 16:00"
+    },
+    {
+      "time": "2026-11-27T08:39:44.099Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-11-27T08:40:13.785Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak\""
+    },
+    {
+      "time": "2026-11-27T08:40:13.787Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-11-27T09:00:00.000Z"
+    },
+    {
+      "time": "2026-11-27T08:40:13.789Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-11-27T08:40:57.113Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-27T09:00:00.000Z: https://www.facebook.com/1383005048238430/videos/1456942569902216"
+    },
+    {
+      "time": "2026-11-27T08:41:01.994Z",
+      "by": "channel-manager",
+      "message": "Postingan Facebook versi lama (belum tayang) dihapus"
+    },
+    {
+      "time": "2026-11-27T08:41:01.996Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-11-27T08:41:42.378Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-27T09:00:00.000Z: https://www.facebook.com/1383005048238430/videos/1648333397089667"
+    },
+    {
+      "time": "2026-11-27T09:10:23.356Z",
+      "by": "pemilik",
+      "message": "Minta Shorts dari adegan 15, 16: Surat An - Naml (27) :19 - Tentang Nabi Sulaiman as"
+    },
+    {
+      "time": "2026-11-27T09:10:24.484Z",
+      "by": "sutradara",
+      "message": "Menyiapkan Shorts dari adegan pilihan pemilik: 15, 16"
+    },
+    {
+      "time": "2026-11-27T09:10:36.153Z",
+      "by": "sutradara",
+      "message": "1 Shorts dibuat: doa-nabi-sulaiman-doa-syukur-qs-an-naml--94a6"
+    },
+    {
+      "time": "2026-11-27T09:20:28.586Z",
+      "by": "pemilik",
+      "message": "Minta Shorts dari adegan 7, 8, 9: cerita nabi sulaiman as dan semut"
+    },
+    {
+      "time": "2026-11-27T09:20:29.715Z",
+      "by": "sutradara",
+      "message": "Menyiapkan Shorts dari adegan pilihan pemilik: 7, 8, 9"
+    },
+    {
+      "time": "2026-11-27T09:20:39.045Z",
+      "by": "sutradara",
+      "message": "1 Shorts dibuat: kisah-nabi-sulaiman-dan-semut-cerita-ana-5c19"
+    }
+  ],
+  "statusNote": "Terjadwal tayang 2026-11-27T09:00:00.000Z",
+  "script": {
+    "title": "Semut Kecil Berteriak, \"Ayo Masuk Sarang!\" Kisah Lembah Semut di Surat An-Naml",
+    "summary": "Sore hari di taman, biskuit Mamas dikerubungi semut. Mamas mau menyiram semut-semut itu dengan air, sedangkan Mochi mencoba menangkapnya lalu bersin karena hidungnya kena tanah. Ibu menahan Mamas dan berjanji akan bercerita sebelum tidur. Malamnya, narator menceritakan kisah dari QS An-Naml ayat 18–19. Ada seekor semut kecil yang melihat tanah bergetar dan debu di kejauhan. Ia berseru agar teman-temannya masuk ke sarang supaya tidak terinjak tanpa sengaja oleh pasukan Nabi Sulaiman 'alaihissalam. Nabi Sulaiman tersenyum lalu bersyukur kepada Allah. Mamas menyesal, lalu berjanji menjaga hewan kecil dan mengingatkan Ali. Cerita ditutup dengan doa syukur dari QS An-Naml ayat 19. Nabi Sulaiman dan pasukannya tidak digambar. Kisahnya hanya diperlihatkan dari sudut pandang semut.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Assalamu'alaikum, adik-adik! Sore ini, biskuit Mamas di taman tiba-tiba dikerubungi semut.",
+        "visualDirection": "Taman sore yang tenang, Mamas duduk di tikar dan menatap kaget barisan semut di piring biskuitnya, Mochi di sampingnya."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ih, semutnya banyak sekali! Biskuit Mamas jadi kotor. Mamas siram saja pakai air, biar pergi semua!",
+        "visualDirection": "Di taman, Mamas cemberut, berdiri, lalu mengangkat gayung berisi air ke arah barisan semut."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mochi ikut melompat mau menangkap semut. Eh, hidungnya malah kena tanah. Hacih! Mochi bersin sampai terguling.",
+        "visualDirection": "Di taman, Mochi menerkam ke tanah, bersin dengan lucu, lalu terguling pelan di rumput, sementara Mamas menoleh heran."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Eh, tunggu dulu, Mas. Kalau disiram, semutnya bisa hanyut dan tenggelam. Kasihan, lho. Semut juga makhluk Allah.",
+        "visualDirection": "Ibu datang ke taman dengan langkah tenang, lalu memegang lembut tangan Mamas yang masih memegang gayung."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Tapi Bu, semut kan kecil sekali. Memangnya semut tahu kalau ada bahaya?",
+        "visualDirection": "Di taman, Mamas menurunkan gayung dan menatap Ibu dengan wajah penasaran."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Tahu, dong. Allah menceritakannya di Al-Qur'an. Nanti malam sebelum tidur, Ibu ceritakan, ya. Sekarang, biskuitnya kita angkat pelan-pelan saja.",
+        "visualDirection": "Di taman, Ibu tersenyum sambil mengangkat piring biskuit dengan hati-hati, dan semut-semut tetap berbaris aman di tanah."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Malam pun tiba. Mamas berbaring memeluk guling. Mochi meringkuk di ujung kasur. Ibu mulai bercerita. Dahulu kala, ada seorang nabi bernama Nabi Sulaiman 'alaihissalam. Allah memberinya kerajaan dan pasukan yang sangat besar. Suatu hari, pasukan Nabi Sulaiman berjalan dan sampai di sebuah lembah. Lembah itu adalah rumah bagi banyak sekali semut.",
+        "visualDirection": "Kamar malam dengan lampu redup yang hangat, Mamas memeluk guling, Mochi meringkuk, Ibu duduk di tepi kasur; lalu transisi lembut ke lembah gurun dilihat dari dekat tanah, penuh lubang sarang dan semut yang sibuk, tanpa sosok manusia."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Tanah mulai bergetar. Debu terlihat di kejauhan. Seekor semut kecil melihatnya. Ia tidak lari sendirian. Ia memikirkan teman-temannya.",
+        "visualDirection": "Di gurun, butiran pasir bergetar pelan dan kepulan debu tampak samar di cakrawala, sementara seekor semut kecil menoleh dari atas batu."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Semut itu berseru kepada semua semut. Allah menceritakan seruannya dalam Surat An-Naml ayat delapan belas. Artinya, 'Wahai semut-semut, masuklah ke sarang kalian, agar kalian tidak terinjak oleh Sulaiman dan pasukannya, sedangkan mereka tidak menyadari.' Semut-semut pun bergegas masuk ke sarang. Mereka semua selamat. Nabi Sulaiman mendengar perkataan semut itu, lalu beliau tersenyum. Beliau bersyukur kepada Allah dan berdoa.",
+        "visualDirection": "Di gurun, semut kecil berdiri di atas batu dan mengangkat antenanya, lalu barisan semut masuk ke sarang dengan rapi sampai lembah tenang dan tersiram cahaya matahari yang lembut sebagai simbol rasa syukur."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Wah, semutnya baik sekali, Bu! Dia ingat teman-temannya. Tapi tadi sore Mamas hampir menyiram semut. Mamas jadi sedih.",
+        "visualDirection": "Kembali ke kamar malam, Mamas duduk di kasur dengan mata berbinar, lalu menunduk menyesal sambil memeluk guling."
+      },
+      {
+        "type": "question",
+        "speaker": "narrator",
+        "narration": "Adik-adik, menurut kalian, apa yang sebaiknya Mamas lakukan kalau bertemu semut lagi? Coba pikirkan sebentar, ya.",
+        "visualDirection": "Kamar malam yang hening, Mamas memandang ke arah penonton dengan wajah berpikir, Mochi memiringkan kepala, lalu ada jeda tenang."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Tidak apa-apa, Mas. Untung Mamas mau berhenti. Semut kecil saja peduli dan menjaga temannya. Kita juga harus saling menjaga, dan tidak menyakiti hewan kecil. Kalau ada semut di makanan, pindahkan makanannya pelan-pelan. Jangan disiram atau diinjak.",
+        "visualDirection": "Di kamar malam, Ibu mengusap kepala Mamas dengan lembut, wajahnya teduh, dan Mamas mendengarkan sambil mengangguk."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Besok Mamas taruh remah biskuit jauh dari piring, buat semut. Mamas juga mau ingatkan Ali supaya hati-hati, tidak menginjak semut!",
+        "visualDirection": "Di kamar malam, Mamas tersenyum semangat dan mengacungkan jari, lalu Mochi menguap lebar dan mengibaskan ekornya."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Pintar, anak Ibu. Nabi Sulaiman bersyukur atas nikmat Allah. Yuk, kita baca doa syukur yang sama, dari Surat An-Naml ayat sembilan belas.",
+        "visualDirection": "Di kamar malam, Ibu dan Mamas duduk berdampingan sambil mengangkat kedua tangan bersiap berdoa."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Rabbi auzi'nī an asykura ni'matakallatī an'amta 'alayya wa 'alā wālidayya wa an a'mala ṣāliḥan tarḍāhu wa adkhilnī biraḥmatika fī 'ibādikaṣ-ṣāliḥīn.",
+        "visualDirection": "Di kamar malam yang tenang, Mamas berdoa dengan khusyuk sambil menengadahkan tangan, Ibu mendampingi, dan cahaya lampu terasa hangat."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, ya Allah, jadikan aku pandai bersyukur atas nikmat-Mu kepadaku dan kepada orang tuaku. Bantu aku berbuat baik yang Engkau ridai. Masukkan aku ke dalam golongan hamba-Mu yang saleh. Selamat tidur, adik-adik, sayangi hewan kecil, ya. Wassalamu'alaikum!",
+        "visualDirection": "Di kamar malam, Ibu menyelimuti Mamas yang mulai terpejam, Mochi tidur meringkuk, lalu lampu meredup perlahan."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "حَتَّىٰٓ إِذَآ أَتَوْا۟ عَلَىٰ وَادِ ٱلنَّمْلِ قَالَتْ نَمْلَةٌ يَٰٓأَيُّهَا ٱلنَّمْلُ ٱدْخُلُوا۟ مَسَٰكِنَكُمْ لَا يَحْطِمَنَّكُمْ سُلَيْمَٰنُ وَجُنُودُهُۥ وَهُمْ لَا يَشْعُرُونَ",
+        "latin": "Ḥattā iżā ataw 'alā wādin-namli qālat namlatuy yā ayyuhan-namludkhulū masākinakum lā yaḥṭimannakum sulaimānu wa junūduhū wa hum lā yasy'urūn.",
+        "translation": "Hingga ketika mereka sampai di lembah semut, berkatalah seekor semut, \"Wahai semut-semut, masuklah ke dalam sarang-sarangmu, agar kamu tidak diinjak oleh Sulaiman dan bala tentaranya, sedangkan mereka tidak menyadari.\"",
+        "source": "QS An-Naml (27): 18"
+      },
+      {
+        "type": "doa",
+        "arabicText": "فَتَبَسَّمَ ضَاحِكًا مِّن قَوْلِهَا وَقَالَ رَبِّ أَوْزِعْنِىٓ أَنْ أَشْكُرَ نِعْمَتَكَ ٱلَّتِىٓ أَنْعَمْتَ عَلَىَّ وَعَلَىٰ وَٰلِدَىَّ وَأَنْ أَعْمَلَ صَٰلِحًا تَرْضَىٰهُ وَأَدْخِلْنِى بِرَحْمَتِكَ فِى عِبَادِكَ ٱلصَّٰلِحِينَ",
+        "latin": "Rabbi auzi'nī an asykura ni'matakallatī an'amta 'alayya wa 'alā wālidayya wa an a'mala ṣāliḥan tarḍāhu wa adkhilnī biraḥmatika fī 'ibādikaṣ-ṣāliḥīn.",
+        "translation": "Maka dia (Sulaiman) tersenyum, tertawa karena (mendengar) perkataan semut itu, dan dia berdoa, \"Ya Tuhanku, anugerahkanlah aku ilham untuk tetap mensyukuri nikmat-Mu yang telah Engkau anugerahkan kepadaku dan kepada kedua orang tuaku, dan untuk mengerjakan kebajikan yang Engkau ridai; dan masukkanlah aku dengan rahmat-Mu ke dalam golongan hamba-hamba-Mu yang saleh.\"",
+        "source": "QS An-Naml (27): 19 (yang dibaca sebagai doa hanya bagian setelah \"Rabbi\")"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Lolos. Tidak ada visualisasi Nabi Sulaiman atau pasukannya. Kisah hanya terlihat dari sudut pandang semut, dan visualnya tertulis 'tanpa sosok manusia'. Teks Arab QS 27:18 dan 27:19 sesuai mushaf. Doa di scene 15 dibacakan oleh mamas dan berdiri sendiri. Pengantarnya di scene 14 dan artinya di scene 16 sudah dipisah.",
+      "Panjang naskah 387 kata, masih dalam batas. Alurnya runtut: konflik di taman, kisah sebelum tidur, lalu Mamas menyesal, ada pertanyaan, solusi praktis, dan doa. Perilaku negatif (mau menyiram semut) dihentikan dan diselesaikan dengan baik.",
+      "Kolom sumber bukti kedua: tulisan 'yang dibaca sebagai doa hanya bagian setelah \"Rabbi\"' kurang tepat, karena kata 'Rabbi' ikut dibaca. Ganti menjadi: 'QS An-Naml (27): 19 — yang dibaca sebagai doa mulai dari \"Rabbi auzi'nī...\" sampai akhir ayat'.",
+      "Scene 8 (opsional, untuk kehati-hatian): kalimat 'Tanah mulai bergetar. Debu terlihat di kejauhan.' tidak ada di ayat. Ini dramatisasi, jadi sebaiknya dibuat lebih umum agar tidak terkesan menambah kisah. Contoh: 'Seekor semut kecil melihat pasukan besar itu datang.' Visual debu samar di cakrawala tetap boleh.",
+      "Scene 9 (opsional): 'Mereka semua selamat.' tidak disebut tegas dalam ayat, walaupun tersirat. Sebaiknya diganti dengan kalimat yang aman, misalnya 'Semut-semut pun bergegas masuk ke sarang.' saja, atau 'Semut-semut pun aman di sarangnya.'",
+      "Scene 16 (opsional): terjemahan ringkasnya menghilangkan kata 'dengan rahmat-Mu'. Saran: 'Masukkan aku, dengan rahmat-Mu, ke dalam golongan hamba-Mu yang saleh.'",
+      "Scene 7 (opsional): narator berkata 'Ibu mulai bercerita', tapi yang bercerita tetap suara narator. Supaya tidak membingungkan, cukup tulis 'Ibu pun bercerita.' lalu lanjutkan. Alternatifnya, tambahkan satu kalimat pendek dari Ibu sebagai pembuka kisah.",
+      "Scene 2 (visual, minor): gayung tiba-tiba ada di taman. Tambahkan detail ember atau gayung di dekat tanaman, supaya masuk akal."
+    ],
+    "humanCheck": [
+      "Dalil 1: QS An-Naml (27): 18. Cocokkan teks Arab 'حَتَّىٰٓ إِذَآ أَتَوْا۟ عَلَىٰ وَادِ ٱلنَّمْلِ ... وَهُمْ لَا يَشْعُرُونَ', latinnya, dan terjemahan Kemenag 'Hingga ketika mereka sampai di lembah semut...' dengan mushaf atau Qur'an Kemenag.",
+      "Dalil 2: QS An-Naml (27): 19. Cocokkan teks Arab 'فَتَبَسَّمَ ضَاحِكًا مِّن قَوْلِهَا وَقَالَ رَبِّ أَوْزِعْنِىٓ ... فِى عِبَادِكَ ٱلصَّٰلِحِينَ' dan terjemahan Kemenag. Pastikan juga transliterasi doa di scene 15 ('Rabbi auzi'nī an asykura ni'matakallatī ... fī 'ibādikaṣ-ṣāliḥīn') dibaca dengan benar oleh pengisi suara.",
+      "Klaim scene 7 bahwa Allah memberi Nabi Sulaiman kerajaan dan pasukan besar. Rujukannya QS An-Naml 16–17 dan QS Shad 35. Pastikan Anda nyaman dengan ringkasan ini.",
+      "Detail dramatisasi yang tidak ada di ayat: 'tanah bergetar', 'debu di kejauhan' (scene 8), dan 'mereka semua selamat' (scene 9). Putuskan apakah dipertahankan atau dihaluskan.",
+      "Terjemahan ringkas doa di scene 16 dan terjemahan ringkas ayat 18 di scene 9 adalah parafrase. Pastikan maknanya tidak bergeser.",
+      "Pesan praktis 'taruh remah biskuit untuk semut' (scene 13). Pastikan Anda setuju dengan saran ini untuk orang tua penonton."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Assalamu'alaikum, adik-adik! Sore ini, biskuit Mamas di taman tiba-tiba dikerubungi semut.",
+      "background": "garden",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Biskuit dikerubungi semut",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "eating",
+          "heldItem": "cake"
+        },
+        {
+          "character": "mamas",
+          "action": "startled",
+          "at": "tiba-tiba"
+        },
+        {
+          "character": "mochi",
+          "action": "chasing-leaf"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "tiba-tiba"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ih, semutnya banyak sekali! Biskuit Mamas jadi kotor. Mamas siram saja pakai air, biar pergi semua!",
+      "background": "garden",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "sad",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "cake"
+        },
+        {
+          "character": "mamas",
+          "action": "lifting-water-dipper",
+          "at": "Mamas siram saja"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Biskuit Mamas"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised"
+        },
+        {
+          "character": "mamas",
+          "expression": "sad",
+          "at": "Biskuit Mamas"
+        },
+        {
+          "character": "mochi",
+          "expression": "surprised",
+          "at": "Mamas siram saja"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mochi ikut melompat mau menangkap semut. Eh, hidungnya malah kena tanah. Hacih! Mochi bersin sampai terguling.",
+      "background": "garden",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "lifting-water-dipper"
+        },
+        {
+          "character": "mochi",
+          "action": "sneezing-and-rolling",
+          "at": "melompat"
+        },
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "terguling"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Hacih"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "terguling"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Eh, tunggu dulu, Mas. Kalau disiram, semutnya bisa hanyut dan tenggelam. Kasihan, lho. Semut juga makhluk Allah.",
+      "background": "garden",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Semut juga makhluk Allah",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "lifting-water-dipper"
+        },
+        {
+          "character": "mother",
+          "action": "approaching"
+        },
+        {
+          "character": "mother",
+          "action": "holding-shoulders",
+          "at": "Kasihan"
+        },
+        {
+          "character": "mochi",
+          "action": "grooming-tail",
+          "at": "Kalau disiram"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Semut juga"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Tapi Bu, semut kan kecil sekali. Memangnya semut tahu kalau ada bahaya?",
+      "background": "garden",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Memangnya"
+        },
+        {
+          "character": "mochi",
+          "action": "grooming-tail"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        },
+        {
+          "character": "mochi",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Tahu, dong. Allah menceritakannya di Al-Qur'an. Nanti malam sebelum tidur, Ibu ceritakan, ya. Sekarang, biskuitnya kita angkat pelan-pelan saja.",
+      "background": "garden",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "circling",
+          "at": "Nanti malam"
+        },
+        {
+          "character": "mother",
+          "action": "lifting-plate-carefully",
+          "at": "Sekarang, biskuitnya"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking"
+        },
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Allah menceritakannya"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Nanti malam"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Malam pun tiba. Mamas berbaring memeluk guling. Mochi meringkuk di ujung kasur. Ibu mulai bercerita. Dahulu kala, ada seorang nabi bernama Nabi Sulaiman 'alaihissalam. Allah memberinya kerajaan dan pasukan yang sangat besar. Suatu hari, pasukan Nabi Sulaiman berjalan dan sampai di sebuah lembah. Lembah itu adalah rumah bagi banyak sekali semut.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "lying-on-right-side",
+          "at": "Mamas berbaring"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping",
+          "at": "Mochi meringkuk"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "mountain",
+          "at": "Dahulu kala",
+          "until": "Suatu hari"
+        },
+        {
+          "background": "desert",
+          "at": "Suatu hari"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Ibu mulai bercerita"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Tanah mulai bergetar. Debu terlihat di kejauhan. Seekor semut kecil melihatnya. Ia tidak lari sendirian. Ia memikirkan teman-temannya.",
+      "background": "desert",
+      "characters": [],
+      "expression": "surprised"
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Semut itu berseru kepada semua semut. Allah menceritakan seruannya dalam Surat An-Naml ayat delapan belas. Artinya, 'Wahai semut-semut, masuklah ke sarang kalian, agar kalian tidak terinjak oleh Sulaiman dan pasukannya, sedangkan mereka tidak menyadari.' Semut-semut pun bergegas masuk ke sarang. Mereka semua selamat. Nabi Sulaiman mendengar perkataan semut itu, lalu beliau tersenyum. Beliau bersyukur kepada Allah dan berdoa.",
+      "background": "desert",
+      "characters": [],
+      "expression": "calm",
+      "screenText": "Masuklah ke sarang kalian",
+      "cutaways": [
+        {
+          "background": "dawn",
+          "at": "Nabi Sulaiman mendengar"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Wah, semutnya baik sekali, Bu! Dia ingat teman-temannya. Tapi tadi sore Mamas hampir menyiram semut. Mamas jadi sedih.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees",
+          "at": "Tapi tadi sore"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Mamas jadi sedih"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad",
+          "at": "Tapi tadi sore"
+        },
+        {
+          "character": "mother",
+          "expression": "calm",
+          "at": "Tapi tadi sore"
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "speaker": "narrator",
+      "narration": "Adik-adik, menurut kalian, apa yang sebaiknya Mamas lakukan kalau bertemu semut lagi? Coba pikirkan sebentar, ya.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "screenText": "Kalau bertemu semut?",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "apa yang sebaiknya"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mochi",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Tidak apa-apa, Mas. Untung Mamas mau berhenti. Semut kecil saja peduli dan menjaga temannya. Kita juga harus saling menjaga, dan tidak menyakiti hewan kecil. Kalau ada semut di makanan, pindahkan makanannya pelan-pelan. Jangan disiram atau diinjak.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Jangan sakiti hewan kecil",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "hugging"
+        },
+        {
+          "character": "mother",
+          "action": "holding-shoulders",
+          "at": "Kalau ada semut"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Untung"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Kalau ada semut"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Besok Mamas taruh remah biskuit jauh dari piring, buat semut. Mamas juga mau ingatkan Ali supaya hati-hati, tidak menginjak semut!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "grooming-tail",
+          "at": "Mamas juga"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mochi",
+          "expression": "calm"
+        },
+        {
+          "character": "mother",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Pintar, anak Ibu. Nabi Sulaiman bersyukur atas nikmat Allah. Yuk, kita baca doa syukur yang sama, dari Surat An-Naml ayat sembilan belas.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying",
+          "at": "Yuk"
+        },
+        {
+          "character": "mother",
+          "action": "praying",
+          "at": "Yuk"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "calm",
+          "at": "Yuk"
+        },
+        {
+          "character": "mother",
+          "expression": "calm",
+          "at": "Yuk"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Rabbi auzi'nī an asykura ni'matakallatī an'amta 'alayya wa 'alā wālidayya wa an a'mala ṣāliḥan tarḍāhu wa adkhilnī biraḥmatika fī 'ibādikaṣ-ṣāliḥīn.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "رَبِّ أَوْزِعْنِىٓ أَنْ أَشْكُرَ نِعْمَتَكَ ٱلَّتِىٓ أَنْعَمْتَ عَلَىَّ وَعَلَىٰ وَٰلِدَىَّ وَأَنْ أَعْمَلَ صَٰلِحًا تَرْضَىٰهُ وَأَدْخِلْنِى بِرَحْمَتِكَ فِى عِبَادِكَ ٱلصَّٰلِحِينَ",
+        "latin": "Rabbi auzi'nī an asykura ni'matakallatī an'amta 'alayya wa 'alā wālidayya wa an a'mala ṣāliḥan tarḍāhu wa adkhilnī biraḥmatika fī 'ibādikaṣ-ṣāliḥīn.",
+        "meaning": "Ya Tuhanku, anugerahkanlah aku ilham untuk tetap mensyukuri nikmat-Mu yang telah Engkau anugerahkan kepadaku dan kepada kedua orang tuaku, dan untuk mengerjakan kebajikan yang Engkau ridai; dan masukkanlah aku dengan rahmat-Mu ke dalam golongan hamba-hamba-Mu yang saleh. (QS An-Naml: 19)",
+        "arabicOnly": true
+      },
+      "props": [
+        "prayer-mat"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        },
+        {
+          "character": "mother",
+          "action": "praying"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya, ya Allah, jadikan aku pandai bersyukur atas nikmat-Mu kepadaku dan kepada orang tuaku. Bantu aku berbuat baik yang Engkau ridai. Masukkan aku ke dalam golongan hamba-Mu yang saleh. Selamat tidur, adik-adik, sayangi hewan kecil, ya. Wassalamu'alaikum!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Sayangi hewan kecil",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "lying-on-right-side"
+        },
+        {
+          "character": "mamas",
+          "action": "falling-asleep",
+          "at": "Selamat tidur"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "happy",
+          "at": "Selamat tidur"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Kisah Semut dan Nabi Sulaiman | Mamas Belajar Sayang Hewan Kecil",
+    "description": "Kisah semut dan Nabi Sulaiman dari Surat An-Naml untuk anak. Ini cerita sebelum tidur tentang semut kecil yang menjaga teman-temannya, dan tentang menyayangi hewan kecil.\n\nSore itu biskuit Mamas dikerubungi semut. Mamas mau menyiram semut-semut itu dengan air. Ibu menahannya dengan lembut, lalu berjanji akan bercerita nanti malam. Sebelum tidur, Ibu menceritakan kisah dari Al-Qur'an. Ada seekor semut kecil yang berseru agar teman-temannya masuk ke sarang, supaya tidak terinjak pasukan Nabi Sulaiman 'alaihissalam. Mendengarnya, Nabi Sulaiman tersenyum lalu bersyukur kepada Allah.\n\nPelajaran hari ini:\n• Semut juga makhluk Allah, jadi jangan disiram atau diinjak.\n• Peduli dan saling menjaga teman, seperti semut kecil itu.\n• Bersyukur atas nikmat Allah dengan doa Nabi Sulaiman.\n\nDalil:\n• Kisah semut: QS An-Naml (27): 18\n• Doa syukur \"Rabbi auzi'nī an asykura ni'matak...\": QS An-Naml (27): 19\nTerjemah mengikuti Kemenag RI.\n\nNabi Sulaiman dan pasukannya tidak digambarkan. Kisahnya diperlihatkan dari sudut pandang semut. Ayah dan Bunda, yuk temani si kecil menonton. Ajak ia membaca doa syukur bersama, lalu cari semut di sekitar rumah dan amati tanpa mengganggunya. Tonton juga kisah sebelum tidur Mamas lainnya.\n\n#CeritaIslamiAnak #KisahSebelumTidur #KisahAlQuran",
+    "tags": [
+      "cerita islami anak",
+      "kisah sebelum tidur anak",
+      "kisah semut nabi sulaiman",
+      "kisah nabi sulaiman untuk anak",
+      "surat an naml ayat 18",
+      "surat an naml ayat 19",
+      "doa rabbi auzi'ni",
+      "doa syukur untuk anak",
+      "kisah al quran untuk anak",
+      "menyayangi hewan untuk anak",
+      "cerita anak muslim",
+      "dongeng islami sebelum tidur",
+      "kartun islami anak",
+      "akhlak anak muslim",
+      "Mamas dan Ibu"
+    ],
+    "thumbnailText": "Ayo Masuk Sarang!"
+  },
+  "audioPerScene": [
+    "audio/semut-kecil-berteriak-ayo-masuk-sarang-k-12dd-adegan-1-ai-mwr4cu7w.wav",
+    "audio/semut-kecil-berteriak-ayo-masuk-sarang-k-12dd-adegan-2-ai-mwr4d0t1.wav",
+    "audio/semut-kecil-berteriak-ayo-masuk-sarang-k-12dd-adegan-3-ai-mwr4d8bq.wav",
+    "audio/semut-kecil-berteriak-ayo-masuk-sarang-k-12dd-adegan-4-ai-mwr4deo4.wav",
+    "audio/semut-kecil-berteriak-ayo-masuk-sarang-k-12dd-adegan-5-ai-mwt48pjd.wav",
+    "audio/semut-kecil-berteriak-ayo-masuk-sarang-k-12dd-adegan-6-ai-mwt48yji.wav",
+    "audio/semut-kecil-berteriak-ayo-masuk-sarang-k-12dd-adegan-7-ai-mwt49ar7.wav",
+    "audio/semut-kecil-berteriak-ayo-masuk-sarang-k-12dd-adegan-8-ai-mwt49jb1.wav",
+    "audio/semut-kecil-berteriak-ayo-masuk-sarang-k-12dd-adegan-9-ai-mwt49z5d.wav",
+    "audio/semut-kecil-berteriak-ayo-masuk-sarang-k-12dd-adegan-10-ai-mwt4a6xz.wav",
+    "audio/semut-kecil-berteriak-ayo-masuk-sarang-k-12dd-adegan-11-ai-mwt4ae9f.wav",
+    "audio/semut-kecil-berteriak-ayo-masuk-sarang-k-12dd-adegan-12-ai-mwt4ap8u.wav",
+    "audio/semut-kecil-berteriak-ayo-masuk-sarang-k-12dd-adegan-13-ai-mwt4av04.wav",
+    "audio/semut-kecil-berteriak-ayo-masuk-sarang-k-12dd-adegan-14-ai-mwt4b2vf.wav",
+    "audio/semut-kecil-berteriak-ayo-masuk-sarang-k-12dd-adegan-15-mwx6ff1y.mp3",
+    "audio/semut-kecil-berteriak-ayo-masuk-sarang-k-12dd-adegan-16-ai-mwuq6jp3.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/semut-kecil-berteriak-ayo-masuk-sarang-k-12dd-adegan-1-ai-mwr4cu7w.wav": "gemini-2.5-flash-preview-tts",
+    "audio/semut-kecil-berteriak-ayo-masuk-sarang-k-12dd-adegan-2-ai-mwr4d0t1.wav": "gemini-2.5-flash-preview-tts",
+    "audio/semut-kecil-berteriak-ayo-masuk-sarang-k-12dd-adegan-3-ai-mwr4d8bq.wav": "gemini-2.5-flash-preview-tts",
+    "audio/semut-kecil-berteriak-ayo-masuk-sarang-k-12dd-adegan-4-ai-mwr4deo4.wav": "gemini-2.5-flash-preview-tts",
+    "audio/semut-kecil-berteriak-ayo-masuk-sarang-k-12dd-adegan-5-ai-mwt48pjd.wav": "gemini-2.5-flash-preview-tts",
+    "audio/semut-kecil-berteriak-ayo-masuk-sarang-k-12dd-adegan-6-ai-mwt48yji.wav": "gemini-2.5-flash-preview-tts",
+    "audio/semut-kecil-berteriak-ayo-masuk-sarang-k-12dd-adegan-7-ai-mwt49ar7.wav": "gemini-2.5-flash-preview-tts",
+    "audio/semut-kecil-berteriak-ayo-masuk-sarang-k-12dd-adegan-8-ai-mwt49jb1.wav": "gemini-2.5-flash-preview-tts",
+    "audio/semut-kecil-berteriak-ayo-masuk-sarang-k-12dd-adegan-9-ai-mwt49z5d.wav": "gemini-2.5-flash-preview-tts",
+    "audio/semut-kecil-berteriak-ayo-masuk-sarang-k-12dd-adegan-10-ai-mwt4a6xz.wav": "gemini-2.5-flash-preview-tts",
+    "audio/semut-kecil-berteriak-ayo-masuk-sarang-k-12dd-adegan-11-ai-mwt4ae9f.wav": "gemini-2.5-flash-preview-tts",
+    "audio/semut-kecil-berteriak-ayo-masuk-sarang-k-12dd-adegan-12-ai-mwt4ap8u.wav": "gemini-2.5-flash-preview-tts",
+    "audio/semut-kecil-berteriak-ayo-masuk-sarang-k-12dd-adegan-13-ai-mwt4av04.wav": "gemini-2.5-flash-preview-tts",
+    "audio/semut-kecil-berteriak-ayo-masuk-sarang-k-12dd-adegan-14-ai-mwt4b2vf.wav": "gemini-2.5-flash-preview-tts",
+    "audio/semut-kecil-berteriak-ayo-masuk-sarang-k-12dd-adegan-16-ai-mwuq6jp3.wav": "gemini-2.5-flash-preview-tts"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/semut-kecil-berteriak-ayo-masuk-sarang-k-12dd-gabung.wav",
+  "render": {
+    "video": "semut-kecil-berteriak-ayo-masuk-sarang-k-12dd.mp4",
+    "thumbnail": "semut-kecil-berteriak-ayo-masuk-sarang-k-12dd.png",
+    "scenes": [
+      {
+        "start": 5,
+        "duration": 12.566666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0,
+              "end": 0.372521
+            },
+            {
+              "start": 3.983708,
+              "end": 4.579687
+            },
+            {
+              "start": 5.941354,
+              "end": 6.439771
+            },
+            {
+              "start": 8.995875,
+              "end": 9.509208
+            }
+          ],
+          "seconds": 11.97
+        }
+      },
+      {
+        "start": 17.566666666666666,
+        "duration": 14,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0.616729,
+              "end": 1.007187
+            },
+            {
+              "start": 3.732063,
+              "end": 4.515062
+            },
+            {
+              "start": 5.669521,
+              "end": 6.030062
+            },
+            {
+              "start": 7.338938,
+              "end": 8.171583
+            },
+            {
+              "start": 10.960125,
+              "end": 11.652188
+            }
+          ],
+          "seconds": 13.4
+        }
+      },
+      {
+        "start": 31.566666666666666,
+        "duration": 18.666666666666668,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.595667,
+              "end": 4.077312
+            },
+            {
+              "start": 6.457917,
+              "end": 7.938396
+            },
+            {
+              "start": 8.594771,
+              "end": 9.01575
+            },
+            {
+              "start": 11.985875,
+              "end": 13.088563
+            },
+            {
+              "start": 13.597833,
+              "end": 14.594146
+            }
+          ],
+          "seconds": 18.05
+        }
+      },
+      {
+        "start": 50.233333333333334,
+        "duration": 13.733333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.045125,
+              "end": 3.516958
+            },
+            {
+              "start": 4.732354,
+              "end": 5.156542
+            },
+            {
+              "start": 8.095187,
+              "end": 8.710208
+            },
+            {
+              "start": 9.8485,
+              "end": 10.352875
+            }
+          ],
+          "seconds": 13.13
+        }
+      },
+      {
+        "start": 63.96666666666667,
+        "duration": 9.133333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.204354,
+              "end": 1.586229
+            },
+            {
+              "start": 4.16725,
+              "end": 4.647
+            }
+          ],
+          "seconds": 8.55
+        }
+      },
+      {
+        "start": 73.1,
+        "duration": 16.666666666666668,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.756125,
+              "end": 2.207875
+            },
+            {
+              "start": 5.462479,
+              "end": 6.314062
+            },
+            {
+              "start": 8.514479,
+              "end": 9.011312
+            },
+            {
+              "start": 10.517958,
+              "end": 11.44575
+            },
+            {
+              "start": 12.405479,
+              "end": 12.886188
+            }
+          ],
+          "seconds": 16.05
+        }
+      },
+      {
+        "start": 89.76666666666667,
+        "duration": 39.8,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.351,
+              "end": 3.170083
+            },
+            {
+              "start": 6.394417,
+              "end": 7.050104
+            },
+            {
+              "start": 10.170271,
+              "end": 11.133375
+            },
+            {
+              "start": 13.255312,
+              "end": 14.405104
+            },
+            {
+              "start": 15.685542,
+              "end": 16.074375
+            },
+            {
+              "start": 21.087375,
+              "end": 22.075208
+            },
+            {
+              "start": 26.810417,
+              "end": 27.914042
+            },
+            {
+              "start": 29.0505,
+              "end": 29.416354
+            },
+            {
+              "start": 34.074979,
+              "end": 35.130271
+            }
+          ],
+          "seconds": 39.21
+        }
+      },
+      {
+        "start": 129.56666666666666,
+        "duration": 17.466666666666665,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.825562,
+              "end": 3.615854
+            },
+            {
+              "start": 6.575354,
+              "end": 7.353833
+            },
+            {
+              "start": 10.21925,
+              "end": 11.354312
+            },
+            {
+              "start": 13.344396,
+              "end": 14.215187
+            }
+          ],
+          "seconds": 16.89
+        }
+      },
+      {
+        "start": 147.03333333333333,
+        "duration": 45.833333333333336,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.778771,
+              "end": 5.279562
+            },
+            {
+              "start": 11.489812,
+              "end": 12.547062
+            },
+            {
+              "start": 13.363375,
+              "end": 14.586396
+            },
+            {
+              "start": 15.916062,
+              "end": 16.830021
+            },
+            {
+              "start": 18.815833,
+              "end": 19.468333
+            },
+            {
+              "start": 23.588896,
+              "end": 24.459792
+            },
+            {
+              "start": 26.605292,
+              "end": 28.101062
+            },
+            {
+              "start": 30.962979,
+              "end": 31.953854
+            },
+            {
+              "start": 33.545604,
+              "end": 34.888167
+            },
+            {
+              "start": 38.098583,
+              "end": 39.003292
+            },
+            {
+              "start": 40.737896,
+              "end": 41.953812
+            }
+          ],
+          "seconds": 45.21
+        }
+      },
+      {
+        "start": 192.86666666666667,
+        "duration": 15.7,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.500854,
+              "end": 4.050583
+            },
+            {
+              "start": 4.772167,
+              "end": 5.129229
+            },
+            {
+              "start": 6.840167,
+              "end": 7.733417
+            },
+            {
+              "start": 9.982896,
+              "end": 10.334542
+            },
+            {
+              "start": 12.77875,
+              "end": 13.346
+            }
+          ],
+          "seconds": 15.12
+        }
+      },
+      {
+        "start": 208.56666666666666,
+        "duration": 17.4,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.375125,
+              "end": 1.989771
+            },
+            {
+              "start": 3.626,
+              "end": 4.289167
+            },
+            {
+              "start": 7.012187,
+              "end": 7.552375
+            },
+            {
+              "start": 9.469271,
+              "end": 10.513604
+            },
+            {
+              "start": 11.215708,
+              "end": 11.759021
+            }
+          ],
+          "seconds": 13.77
+        }
+      },
+      {
+        "start": 225.96666666666667,
+        "duration": 26.266666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.249583,
+              "end": 2.839875
+            },
+            {
+              "start": 5.312271,
+              "end": 5.939188
+            },
+            {
+              "start": 10.042625,
+              "end": 10.947833
+            },
+            {
+              "start": 13.45375,
+              "end": 13.881146
+            },
+            {
+              "start": 16.621708,
+              "end": 17.638271
+            },
+            {
+              "start": 19.662542,
+              "end": 20.219146
+            },
+            {
+              "start": 22.420167,
+              "end": 23.131583
+            }
+          ],
+          "seconds": 25.7
+        }
+      },
+      {
+        "start": 252.23333333333332,
+        "duration": 14.9,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.226083,
+              "end": 1.590396
+            },
+            {
+              "start": 5.445,
+              "end": 5.869625
+            },
+            {
+              "start": 6.796625,
+              "end": 7.767667
+            },
+            {
+              "start": 10.177833,
+              "end": 10.545333
+            },
+            {
+              "start": 12.109021,
+              "end": 12.655312
+            }
+          ],
+          "seconds": 14.27
+        }
+      },
+      {
+        "start": 267.1333333333333,
+        "duration": 17.633333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.071542,
+              "end": 3.838896
+            },
+            {
+              "start": 7.901104,
+              "end": 8.918021
+            },
+            {
+              "start": 9.370042,
+              "end": 9.816625
+            },
+            {
+              "start": 12.036771,
+              "end": 12.743437
+            },
+            {
+              "start": 14.722958,
+              "end": 15.079729
+            }
+          ],
+          "seconds": 17.05
+        }
+      },
+      {
+        "start": 284.76666666666665,
+        "duration": 18.633333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 8.507604,
+              "end": 8.890042
+            }
+          ],
+          "seconds": 18.04
+        }
+      },
+      {
+        "start": 303.4,
+        "duration": 30.566666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.341021,
+              "end": 1.912354
+            },
+            {
+              "start": 3.088812,
+              "end": 3.765083
+            },
+            {
+              "start": 8.843667,
+              "end": 9.399812
+            },
+            {
+              "start": 11.553687,
+              "end": 12.427292
+            },
+            {
+              "start": 16.310042,
+              "end": 17.110229
+            },
+            {
+              "start": 21.028813,
+              "end": 21.999604
+            },
+            {
+              "start": 23.854896,
+              "end": 24.377042
+            },
+            {
+              "start": 26.425396,
+              "end": 27.114833
+            }
+          ],
+          "seconds": 28.93
+        }
+      }
+    ],
+    "time": "2026-11-27T08:34:40.462Z"
+  },
+  "visualStyle": "ai-illustration",
+  "selectedSchedule": "2026-11-27T09:00:00.000Z",
+  "youtube": {
+    "videoId": "cRpQnzGkYXE",
+    "url": "https://www.youtube.com/watch?v=cRpQnzGkYXE",
+    "publishTime": "2026-11-27T09:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak",
+      "id": "PLUgYsxxA9xw8"
+    }
+  },
+  "facebook": {
+    "videoId": "1648333397089667",
+    "url": "https://www.facebook.com/1383005048238430/videos/1648333397089667",
+    "kind": "video",
+    "publishTime": "2026-11-27T09:00:00.000Z",
+    "pageId": "1383005048238430"
+  },
+  "derivatives": [
+    "doa-nabi-sulaiman-doa-syukur-qs-an-naml--94a6",
+    "kisah-nabi-sulaiman-dan-semut-cerita-ana-5c19"
+  ],
+  "retention": {
+    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "videoId": "cRpQnzGkYXE",
+    "videoSeconds": 342,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 5,
+        "end": 17.566666666666666,
+        "audienceStart": 0.8296204678362573,
+        "audienceEnd": 0.4686865497076023,
+        "leftShare": 0.4350590807746233
+      },
+      {
+        "scene": 2,
+        "start": 17.566666666666666,
+        "end": 31.566666666666666,
+        "audienceStart": 0.4686865497076023,
+        "audienceEnd": 0.34052768031189085,
+        "leftShare": 0.2734426014052792
+      },
+      {
+        "scene": 3,
+        "start": 31.566666666666666,
+        "end": 50.233333333333334,
+        "audienceStart": 0.34052768031189085,
+        "audienceEnd": 0.3002150097465887,
+        "leftShare": 0.11838294768983115
+      },
+      {
+        "scene": 4,
+        "start": 50.233333333333334,
+        "end": 63.96666666666667,
+        "audienceStart": 0.3002150097465887,
+        "audienceEnd": 0.2787,
+        "leftShare": 0.07166533666904096
+      },
+      {
+        "scene": 5,
+        "start": 63.96666666666667,
+        "end": 73.1,
+        "audienceStart": 0.2787,
+        "audienceEnd": 0.2787,
+        "leftShare": 0
+      },
+      {
+        "scene": 6,
+        "start": 73.1,
+        "end": 89.76666666666667,
+        "audienceStart": 0.2787,
+        "audienceEnd": 0.1967,
+        "leftShare": 0.2942231790455687
+      },
+      {
+        "scene": 7,
+        "start": 89.76666666666667,
+        "end": 129.56666666666666,
+        "audienceStart": 0.1967,
+        "audienceEnd": 0.18218615984405462,
+        "leftShare": 0.07378668101649921
+      },
+      {
+        "scene": 8,
+        "start": 129.56666666666666,
+        "end": 147.03333333333333,
+        "audienceStart": 0.18218615984405462,
+        "audienceEnd": 0.14762787524366475,
+        "leftShare": 0.18968666242249488
+      },
+      {
+        "scene": 9,
+        "start": 147.03333333333333,
+        "end": 192.86666666666667,
+        "audienceStart": 0.14762787524366475,
+        "audienceEnd": 0.1311,
+        "leftShare": 0.11195633085137169
+      },
+      {
+        "scene": 10,
+        "start": 192.86666666666667,
+        "end": 208.56666666666666,
+        "audienceStart": 0.1311,
+        "audienceEnd": 0.1148,
+        "leftShare": 0.12433257055682678
+      },
+      {
+        "scene": 11,
+        "start": 208.56666666666666,
+        "end": 225.96666666666667,
+        "audienceStart": 0.1148,
+        "audienceEnd": 0.1475,
+        "leftShare": 0
+      },
+      {
+        "scene": 12,
+        "start": 225.96666666666667,
+        "end": 252.23333333333335,
+        "audienceStart": 0.1475,
+        "audienceEnd": 0.1311,
+        "leftShare": 0.11118644067796613
+      },
+      {
+        "scene": 13,
+        "start": 252.23333333333332,
+        "end": 267.1333333333333,
+        "audienceStart": 0.1311,
+        "audienceEnd": 0.1311,
+        "leftShare": 0
+      },
+      {
+        "scene": 14,
+        "start": 267.1333333333333,
+        "end": 284.76666666666665,
+        "audienceStart": 0.1311,
+        "audienceEnd": 0.1148,
+        "leftShare": 0.12433257055682678
+      },
+      {
+        "scene": 15,
+        "start": 284.76666666666665,
+        "end": 303.4,
+        "audienceStart": 0.1148,
+        "audienceEnd": 0.11010058479532153,
+        "leftShare": 0.040935672514620824
+      },
+      {
+        "scene": 16,
+        "start": 303.4,
+        "end": 333.96666666666664,
+        "audienceStart": 0.11010058479532153,
+        "audienceEnd": 0.07132241715399609,
+        "leftShare": 0.3522067363530773
+      }
+    ]
+  }
+}

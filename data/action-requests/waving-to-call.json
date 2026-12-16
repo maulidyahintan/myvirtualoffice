@@ -1,0 +1,16 @@
+{
+  "name": "waving-to-call",
+  "description": "Ibu berdiri di depan pintu, satu tangan memegang telepon di dada, tangan lain melambai pelan ke arah halaman sambil memanggil anak.",
+  "characters": [
+    "mother"
+  ],
+  "scenes": [
+    {
+      "episodeId": "ibu-memanggil-mamas-pura-pura-tidak-deng-35b0",
+      "scene": 2
+    }
+  ],
+  "status": "requested",
+  "created": "2026-11-27T06:38:37.647Z",
+  "updated": "2026-11-27T06:38:37.647Z"
+}

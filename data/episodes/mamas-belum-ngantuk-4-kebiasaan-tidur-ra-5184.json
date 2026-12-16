@@ -1,8 +1,8 @@
 {
   "id": "mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184",
   "created": "2026-11-16T10:18:01.203Z",
-  "modified": "2026-11-16T14:00:44.975Z",
-  "status": "needs_script_approval",
+  "modified": "2026-12-16T04:47:12.249Z",
+  "status": "scheduled",
   "idea": {
     "title": "Mamas Belum Ngantuk: 4 Kebiasaan Tidur Rasulullah ﷺ bersama Ibu",
     "series": "kisah-sebelum-tidur",
@@ -53,9 +53,514 @@
       "time": "2026-11-16T14:00:44.975Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-11-17T09:47:33.066Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-11-17T09:47:33.985Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-11-17T09:47:54.340Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-17T09:48:31.007Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-17T09:48:31.385Z",
+      "by": "sutradara",
+      "message": "Adegan 2 butuh aksi baru \"rolling-in-bed\" (Mamas berbaring di kasur lalu berguling pelan ke kiri, ke kanan, lalu tengkurap dengan gelisah; gerakan lembut, tidak heboh.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-17T09:48:31.386Z",
+      "by": "sutradara",
+      "message": "Adegan 3 butuh aksi baru \"hiding-behind-pillow\" (Mochi yang kaget menyelinap pelan ke balik bantal di kasur, hanya ekornya yang menyembul dan bergoyang pelan.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-17T09:48:31.387Z",
+      "by": "sutradara",
+      "message": "Adegan 5 butuh aksi baru \"doing-wudhu\" (Mamas berwudhu di keran: membasuh tangan, berkumur, membasuh wajah dengan kedua telapak tangan, lalu membasuh kaki; gerakan pelan dan tertib.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-17T09:48:31.388Z",
+      "by": "sutradara",
+      "message": "Adegan 7 butuh aksi baru \"drying-face-with-towel\" (Ibu berlutut setinggi Mamas dan mengeringkan wajah Mamas dengan handuk kecil, menepuk-nepuk lembut.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-17T09:48:31.389Z",
+      "by": "sutradara",
+      "message": "Adegan 8 butuh aksi baru \"shaking-blanket\" (Mamas berdiri di samping kasur memegang ujung selimut dengan kedua tangan lalu mengibaskannya naik-turun; kalau kuat, selimut melayang pelan lalu jatuh.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-17T09:48:31.389Z",
+      "by": "sutradara",
+      "message": "Adegan 9 butuh aksi baru \"shaking-blanket\" (Ibu memegang ujung seprai/selimut dengan kedua tangan lalu mengibaskannya pelan dan lembut di atas kasur sebagai contoh.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-17T09:48:31.390Z",
+      "by": "sutradara",
+      "message": "Adegan 10 butuh aksi baru \"shaking-pillow\" (Mamas memegang bantal dengan kedua tangan dan mengibaskannya pelan-pelan sekali di atas kasur.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-17T09:48:31.391Z",
+      "by": "sutradara",
+      "message": "Adegan 11 butuh aksi baru \"lying-on-right-side\" (Mamas berbaring di kasur miring ke sisi kanan tubuh, tangan kanan di bawah pipi, kepala di bantal, kaki sedikit ditekuk; bisa diawali tengkurap lalu berputar pelan ke kanan.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-17T09:48:31.392Z",
+      "by": "sutradara",
+      "message": "Adegan 13 butuh aksi baru \"lying-on-right-side\" (Mamas berbaring di kasur miring ke sisi kanan tubuh, tangan kanan di bawah pipi, kepala di bantal, kaki sedikit ditekuk.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-17T09:48:31.393Z",
+      "by": "sutradara",
+      "message": "Adegan 16 butuh aksi baru \"falling-asleep\" (Mamas berbaring miring ke kanan, mata pelan-pelan terpejam, napas naik-turun pelan, tertidur pulas dengan senyum kecil.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-17T09:48:31.395Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-11-17T16:58:17.958Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"doing-wudhu\" sudah tersedia untuk adegan 5; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-17T18:16:17.648Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"drying-face-with-towel\" sudah tersedia untuk adegan 7; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-17T21:54:41.787Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"falling-asleep\" sudah tersedia untuk adegan 16; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-18T01:44:57.247Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"hiding-behind-pillow\" sudah tersedia untuk adegan 3; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-18T01:45:46.955Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"lying-on-right-side\" sudah tersedia untuk adegan 11; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-18T01:45:46.955Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"lying-on-right-side\" sudah tersedia untuk adegan 13; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-18T01:47:35.141Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"rolling-in-bed\" sudah tersedia untuk adegan 2; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-18T01:47:43.705Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"shaking-blanket\" sudah tersedia untuk adegan 8; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-18T01:47:43.705Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"shaking-blanket\" sudah tersedia untuk adegan 9; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-18T01:48:20.453Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"shaking-pillow\" sudah tersedia untuk adegan 10; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-18T01:48:37.602Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 5: Pakai aksi baru \"doing-wudhu\" di adegan ini: Mamas berwudhu di keran: membasuh t"
+    },
+    {
+      "time": "2026-11-18T01:48:43.204Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-18T01:48:43.812Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 5"
+    },
+    {
+      "time": "2026-11-18T01:48:43.813Z",
+      "by": "video-creator",
+      "message": "Adegan 5 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-18T01:48:44.578Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 7: Pakai aksi baru \"drying-face-with-towel\" di adegan ini: Ibu berlutut setinggi Ma"
+    },
+    {
+      "time": "2026-11-18T01:48:49.168Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-18T01:48:50.207Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 7"
+    },
+    {
+      "time": "2026-11-18T01:48:50.208Z",
+      "by": "video-creator",
+      "message": "Adegan 7 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-18T01:48:50.905Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 16: Pakai aksi baru \"falling-asleep\" di adegan ini: Mamas berbaring miring ke kanan,"
+    },
+    {
+      "time": "2026-11-18T01:48:57.479Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-18T01:48:58.037Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 16"
+    },
+    {
+      "time": "2026-11-18T01:48:58.038Z",
+      "by": "video-creator",
+      "message": "Adegan 16 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-18T01:48:58.722Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 3: Pakai aksi baru \"hiding-behind-pillow\" di adegan ini: Mochi yang kaget menyelina"
+    },
+    {
+      "time": "2026-11-18T01:49:05.851Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-18T01:49:06.403Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 3"
+    },
+    {
+      "time": "2026-11-18T01:49:06.405Z",
+      "by": "video-creator",
+      "message": "Adegan 3 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-18T01:49:18.774Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 11: Pakai aksi baru \"lying-on-right-side\" di adegan ini: Mamas berbaring di kasur mi"
+    },
+    {
+      "time": "2026-11-18T01:49:27.923Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-18T01:49:28.476Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 11"
+    },
+    {
+      "time": "2026-11-18T01:49:28.477Z",
+      "by": "video-creator",
+      "message": "Adegan 11 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-18T01:49:29.161Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 13: Pakai aksi baru \"lying-on-right-side\" di adegan ini: Mamas berbaring di kasur mi"
+    },
+    {
+      "time": "2026-11-18T01:49:33.752Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-18T01:49:34.667Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 13"
+    },
+    {
+      "time": "2026-11-18T01:49:34.668Z",
+      "by": "video-creator",
+      "message": "Adegan 13 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-18T01:49:43.710Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 2: Pakai aksi baru \"rolling-in-bed\" di adegan ini: Mamas berbaring di kasur lalu be"
+    },
+    {
+      "time": "2026-11-18T01:49:50.109Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-18T01:49:50.668Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 2"
+    },
+    {
+      "time": "2026-11-18T01:49:50.669Z",
+      "by": "video-creator",
+      "message": "Adegan 2 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-18T01:49:51.343Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 8: Pakai aksi baru \"shaking-blanket\" di adegan ini: Mamas berdiri di samping kasur "
+    },
+    {
+      "time": "2026-11-18T01:49:58.400Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-18T01:49:58.957Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 8"
+    },
+    {
+      "time": "2026-11-18T01:49:58.958Z",
+      "by": "video-creator",
+      "message": "Adegan 8 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-18T01:49:59.634Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 9: Pakai aksi baru \"shaking-blanket\" di adegan ini: Mamas berdiri di samping kasur "
+    },
+    {
+      "time": "2026-11-18T01:50:06.594Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-18T01:50:07.152Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 9"
+    },
+    {
+      "time": "2026-11-18T01:50:07.153Z",
+      "by": "video-creator",
+      "message": "Adegan 9 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-18T01:50:07.840Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 10: Pakai aksi baru \"shaking-pillow\" di adegan ini: Mamas memegang bantal dengan ked"
+    },
+    {
+      "time": "2026-11-18T01:50:14.105Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-18T01:50:14.657Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 10"
+    },
+    {
+      "time": "2026-11-18T01:50:14.658Z",
+      "by": "video-creator",
+      "message": "Adegan 10 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-20T05:15:11.033Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-20T05:15:14.303Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 15 adegan dengan suara AI gratis (adegan 14 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-11-20T05:15:14.315Z",
+      "by": "pengisi-suara",
+      "message": "0 adegan diisi suara AI · berhenti: Jatah suara AI gratis hari ini sudah habis (±10 adegan per model per hari); terisi lagi hari ini pukul 15.00 WIB (±2 jam 45 menit lagi) · rekam sendiri adegan 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16"
+    },
+    {
+      "time": "2026-11-20T05:16:11.615Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 14 diupload"
+    },
+    {
+      "time": "2026-11-20T05:17:00.987Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 14 diubah; rekamannya perlu direkam ulang"
+    },
+    {
+      "time": "2026-11-20T05:17:22.097Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 14 diupload"
+    },
+    {
+      "time": "2026-11-20T10:38:07.046Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-20T10:38:08.191Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 15 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-11-20T10:38:15.626Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/15)"
+    },
+    {
+      "time": "2026-11-20T10:38:28.590Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/15)"
+    },
+    {
+      "time": "2026-11-20T10:38:42.416Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/15)"
+    },
+    {
+      "time": "2026-11-20T10:38:57.096Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (4/15)"
+    },
+    {
+      "time": "2026-11-20T10:39:09.787Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 5 diisi suara AI (5/15)"
+    },
+    {
+      "time": "2026-11-20T10:39:18.413Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 6 diisi suara AI (6/15)"
+    },
+    {
+      "time": "2026-11-20T10:39:28.171Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 7 diisi suara AI (7/15)"
+    },
+    {
+      "time": "2026-11-20T10:39:43.472Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 8 diisi suara AI (8/15)"
+    },
+    {
+      "time": "2026-11-20T10:39:57.457Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 9 diisi suara AI (9/15)"
+    },
+    {
+      "time": "2026-11-20T10:40:00.871Z",
+      "by": "pengisi-suara",
+      "message": "9 adegan diisi suara AI · berhenti: Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 20 menit lagi) · rekam sendiri adegan 10, 11, 12, 13, 15, 16"
+    },
+    {
+      "time": "2026-11-22T00:38:38.987Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-22T00:38:39.740Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 6 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-11-22T00:38:54.779Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 10 diisi suara AI (1/6)"
+    },
+    {
+      "time": "2026-11-22T00:39:10.088Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 11 diisi suara AI (2/6)"
+    },
+    {
+      "time": "2026-11-22T00:39:22.965Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 12 diisi suara AI (3/6)"
+    },
+    {
+      "time": "2026-11-22T00:39:34.143Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 13 diisi suara AI (4/6)"
+    },
+    {
+      "time": "2026-11-22T00:40:14.183Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 15 diisi suara AI (5/6)"
+    },
+    {
+      "time": "2026-11-22T00:40:31.211Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 16 diisi suara AI (6/6)"
+    },
+    {
+      "time": "2026-11-22T00:40:31.212Z",
+      "by": "pengisi-suara",
+      "message": "6 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-11-22T00:41:14.530Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-11-22T00:41:15.560Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-22T00:48:42.068Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-23T10:41:05.556Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-11-24 16:00"
+    },
+    {
+      "time": "2026-11-23T10:41:06.736Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-11-23T10:41:36.598Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak\""
+    },
+    {
+      "time": "2026-11-23T10:41:36.600Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-11-24T09:00:00.000Z"
+    },
+    {
+      "time": "2026-11-23T10:41:36.601Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-11-23T10:42:31.259Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-24T09:00:00.000Z: https://www.facebook.com/1383005048238430/videos/1154142890432258"
     }
   ],
-  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "statusNote": "Terjadwal tayang 2026-11-24T09:00:00.000Z",
   "script": {
     "title": "Mamas Belum Ngantuk: 4 Kebiasaan Tidur Rasulullah ﷺ bersama Ibu",
     "summary": "Sudah malam, tapi Mamas belum ngantuk. Ia mencoba menghitung kambing, tapi malah menirukan suara kambing sampai Mochi kaget. Ibu lalu mengajaknya melakukan empat kebiasaan tidur yang diajarkan Rasulullah ﷺ. Setiap kebiasaan menjadi satu bab: berwudhu, mengibaskan kasur (selimut Mamas sempat terbang menutupi Mochi), berbaring miring ke kanan, lalu membaca doa \"Bismikallāhumma amūtu wa aḥyā\". Hati Mamas jadi tenang dan ia pun tertidur. Di akhir cerita, adik-adik diajak melakukannya malam ini. Panjang naskah ±423 kata, sekitar 6 menit.",
@@ -141,7 +646,7 @@
       {
         "type": "prayer",
         "speaker": "mamas",
-        "narration": "Bismikallāhumma amūtu wa aḥyā.",
+        "narration": "Allahumma bismika amūtu wa aḥyā",
         "visualDirection": "bedroom-night: close-up Mamas berbaring miring ke kanan membaca doa dengan mata setengah terpejam, cahaya lampu tidur lembut."
       },
       {
@@ -200,6 +705,972 @@
       "Dalil 3: doa 'Bismikallāhumma amūtu wa aḥyā' (بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا). Sumber: HR. Bukhari no. 6324, dari Hudzaifah bin Al-Yaman. Doanya shahih dan masyhur. Tapi hadits Hudzaifah dengan doa ini muncul di beberapa nomor Bukhari (sekitar 6312, 6314, 6324). Mohon pastikan nomor 6324 memang sesuai. Ada juga riwayat dari Al-Bara' di Muslim no. 2711.",
       "Cek ejaan transliterasi latin di layar dan pelafalan suara AI untuk doa di scene 14. Pastikan 'Bismika' tidak terbaca 'Bismilla'.",
       "Cek visual scene 12: ikon 'Mamas miring ke kanan' harus benar-benar menghadap atau berbaring di sisi kanan tubuh, jangan terbalik. Cek juga gerakan selimut di scene 8 tetap lembut dan tidak terlalu ramai."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Assalamu'alaikum, adik-adik! Malam sudah gelap, tapi mata Mamas masih terbuka lebar.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Mamas Belum Ngantuk",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "mata Mamas"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ibu, Mamas belum ngantuk! Mamas sudah guling ke kiri. Guling ke kanan. Tengkurap juga. Mamas masih ingat main bola sama Ali tadi sore. Mata Mamas tetap melek, Bu!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "rolling-in-bed",
+          "at": "guling ke kiri"
+        },
+        {
+          "character": "mother",
+          "action": "approaching",
+          "at": "Mamas masih ingat"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "happy"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "main bola"
+        },
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Mata Mamas tetap melek"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas lalu mencoba menghitung kambing. Satu, dua, tiga... Sampai sepuluh, Mamas malah duduk dan menirukan suara kambing. Mbeeek! Mochi kaget, lalu bersembunyi di balik bantal.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mamas",
+          "action": "shouting",
+          "at": "Mbeeek"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        },
+        {
+          "character": "mochi",
+          "action": "startled",
+          "at": "Mochi kaget"
+        },
+        {
+          "character": "mochi",
+          "action": "hiding-behind-pillow",
+          "at": "bersembunyi di balik bantal"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Sampai sepuluh"
+        },
+        {
+          "character": "mochi",
+          "expression": "surprised",
+          "at": "Mochi kaget"
+        },
+        {
+          "character": "mother",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Hihi, kambingnya malah bikin ramai, ya. Mas, Ibu punya ide. Rasulullah shallallahu 'alaihi wa sallam mengajarkan kebiasaan sebelum tidur. Kita lakukan satu per satu, seperti membaca buku. Setiap kebiasaan satu bab. Siap?",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "4 Kebiasaan Tidur",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Ibu punya ide"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Siap"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Bab satu: berwudhu dulu. Ibu menggandeng Mamas ke tempat wudhu. Mamas membasuh tangan, berkumur, membasuh wajah, sampai kaki. Persis seperti wudhu mau shalat.",
+      "background": "ablution",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "Bab 1: Berwudhu",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "approaching",
+          "at": "Ibu menggandeng"
+        },
+        {
+          "character": "mamas",
+          "action": "doing-wudhu",
+          "at": "Mamas membasuh"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Ibu menggandeng"
+        },
+        {
+          "character": "mamas",
+          "expression": "calm",
+          "at": "Mamas membasuh"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Brrr, airnya dingin, Bu! Tapi wajah Mamas jadi segar. Kenapa sih kita wudhu sebelum tidur?",
+      "background": "ablution",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "happy",
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Brrr"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "segar"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Kenapa"
+        },
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Karena Rasulullah mengajarkannya, Mas. Kalau mau tidur, berwudhulah seperti wudhu untuk shalat. Jadi kita tidur dalam keadaan bersih dan suci. Hati pun lebih tenang.",
+      "background": "ablution",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "Tidur dalam keadaan suci",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "drying-face-with-towel"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Bab dua: mengibaskan kasur. Mamas semangat sekali. Ia mengibas selimut kuat-kuat. Wusss! Selimutnya terbang, lalu jatuh menutupi Mochi. Selimut itu bergerak-gerak sendiri. Meong! Mochi keluar dengan bulu berantakan.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Bab 2: Kibaskan Kasur",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "shaking-blanket",
+          "at": "Ia mengibas"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        },
+        {
+          "character": "mochi",
+          "action": "falling",
+          "at": "jatuh menutupi Mochi"
+        },
+        {
+          "character": "mochi",
+          "action": "startled",
+          "at": "Meong"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Wusss"
+        },
+        {
+          "character": "mother",
+          "expression": "surprised",
+          "at": "jatuh menutupi Mochi"
+        },
+        {
+          "character": "mochi",
+          "expression": "surprised",
+          "at": "Meong"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Aduh, kasihan Mochi. Pelan-pelan saja, Mas. Pegang ujungnya, lalu kibaskan dengan lembut, begini. Rasulullah mengajarkan kita mengibaskan kasur sebelum berbaring. Sebab kita tidak tahu apa yang ada di atasnya.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "shaking-blanket",
+          "at": "Pegang ujungnya"
+        },
+        {
+          "character": "mochi",
+          "action": "circling"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "kibaskan dengan lembut"
+        },
+        {
+          "character": "mochi",
+          "expression": "sad"
+        },
+        {
+          "character": "mochi",
+          "expression": "calm",
+          "at": "Rasulullah mengajarkan"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Wah, lihat, Bu! Ada remah biskuit. Ada bola kecil punya Mochi juga! Untung dikibas dulu. Kalau tidak, punggung Mamas bisa gatal. Mamas lalu mengibas bantalnya juga, pelan-pelan sekali.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "playing",
+          "heldItem": "ball",
+          "at": "bola kecil"
+        },
+        {
+          "character": "mamas",
+          "action": "shaking-pillow",
+          "at": "Mamas lalu mengibas bantalnya"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Wah"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Untung"
+        },
+        {
+          "character": "mamas",
+          "expression": "calm",
+          "at": "pelan-pelan sekali"
+        },
+        {
+          "character": "mother",
+          "expression": "happy",
+          "at": "Untung"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Bab tiga: berbaring miring ke kanan. Mamas langsung melompat dan tengkurap lagi. Ibu tersenyum, lalu membantu Mamas berbaring miring ke kanan. Begitulah cara berbaring yang diajarkan Rasulullah. Mochi pun ikut meringkuk di dekat kaki Mamas.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Bab 3: Miring ke Kanan",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "lying-on-right-side",
+          "at": "tengkurap lagi"
+        },
+        {
+          "character": "mother",
+          "action": "approaching",
+          "at": "Ibu tersenyum"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping",
+          "at": "meringkuk"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "melompat"
+        },
+        {
+          "character": "mamas",
+          "expression": "calm",
+          "at": "Begitulah"
+        },
+        {
+          "character": "mother",
+          "expression": "happy",
+          "at": "Ibu tersenyum"
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "speaker": "narrator",
+      "narration": "Adik-adik, sudah tiga bab. Berwudhu, mengibaskan kasur, berbaring miring ke kanan. Menurut adik, apa yang Mamas lakukan di bab terakhir? ... Ya, betul! Berdoa sebelum tidur.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "screenText": "Bab terakhir apa?",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Ya, betul"
+        },
+        {
+          "character": "mother",
+          "expression": "happy",
+          "at": "Ya, betul"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Bab empat: berdoa. Rasulullah membaca doa pendek ini saat mau tidur. Doanya pendek, jadi mudah dihafal. Yuk, Mas, kita baca bersama, pelan-pelan.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Bab 4: Berdoa",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "lying-on-right-side"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Allahumma bismika amūtu wa aḥyā",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas"
+      ],
+      "expression": "calm",
+      "screenText": "Doa Sebelum Tidur",
+      "prayer": {
+        "arabic": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+        "latin": "Bismikallāhumma amūtu wa aḥyā.",
+        "meaning": "Dengan nama-Mu ya Allah, aku mati dan aku hidup. (HR. Bukhari no. 6324)"
+      },
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya, dengan nama-Mu ya Allah, aku mati dan aku hidup. Maksudnya, tidur itu seperti istirahat yang sangat dalam. Allah menjaga kita sepanjang malam. Besok pagi, Allah membangunkan kita lagi. Jadi Mamas tidak perlu khawatir, ya.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Allah menjaga kita",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Allah menjaga kita"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "night-sky",
+          "at": "Allah menjaga kita sepanjang malam",
+          "until": "Besok pagi"
+        },
+        {
+          "background": "dawn",
+          "at": "Besok pagi",
+          "until": "Jadi Mamas"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "tidak perlu khawatir"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Hati Mamas jadi tenang. Matanya pelan-pelan terpejam. Mamas tertidur dengan senyum kecil, Mochi mendengkur di dekat kakinya. Adik-adik, kalau belum ngantuk, jangan gelisah. Ikuti kebiasaan Rasulullah, yuk. Malam ini kita coba juga: berwudhu, kibaskan kasur, miring ke kanan, lalu berdoa. Selamat tidur. Wassalamu'alaikum.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Selamat tidur",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "falling-asleep"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "night-sky",
+          "at": "Selamat tidur",
+          "until": "Wassalamu'alaikum"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "senyum kecil"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Doa Sebelum Tidur & Adab Tidur Rasulullah ﷺ | Mamas Belum Ngantuk",
+    "description": "Doa sebelum tidur dan 4 adab tidur Rasulullah ﷺ untuk anak, lewat kisah sebelum tidur Mamas yang belum ngantuk bersama Ibu dan kucing Mochi.\n\nMalam sudah gelap, tapi Mamas masih melek. Menghitung kambing malah bikin ramai! Ibu lalu mengajak Mamas melakukan kebiasaan tidur Rasulullah ﷺ satu per satu. Hati Mamas jadi tenang, dan ia pun tertidur.\n\nPelajaran hari ini:\n• Berwudhu sebelum tidur, seperti wudhu untuk shalat\n• Mengibaskan kasur dengan lembut, lalu berbaring miring ke kanan\n• Membaca doa \"Bismikallāhumma amūtu wa aḥyā\" (Dengan nama-Mu ya Allah, aku mati dan aku hidup)\n\nSumber dalil:\n• Wudhu & miring ke kanan: HR. Bukhari no. 247 dan Muslim no. 2710, dari Al-Bara' bin 'Azib ra.\n• Mengibaskan kasur: HR. Bukhari no. 6320, dari Abu Hurairah ra.\n• Doa sebelum tidur: HR. Bukhari no. 6324, dari Hudzaifah bin Al-Yaman ra.\n\nAyah dan Bunda, yuk dampingi si kecil mencoba empat kebiasaan ini malam ini, lalu baca doanya bersama pelan-pelan. Tonton juga kisah sebelum tidur Mamas lainnya.\n\n#CeritaIslamiAnak #DoaSebelumTidur #KisahSebelumTidur",
+    "tags": [
+      "doa sebelum tidur",
+      "doa sebelum tidur untuk anak",
+      "adab tidur rasulullah",
+      "adab sebelum tidur anak",
+      "cerita islami anak",
+      "kisah sebelum tidur",
+      "dongeng sebelum tidur islami",
+      "wudhu sebelum tidur",
+      "tidur miring ke kanan sunnah",
+      "bismikallahumma amutu wa ahya",
+      "sunnah sebelum tidur",
+      "cerita anak muslim",
+      "belajar doa harian anak",
+      "mamas dan ibu",
+      "kartun islami anak"
+    ],
+    "thumbnailText": "Belum Ngantuk?"
+  },
+  "audioPerScene": [
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-1-ai-mwouiqfd.wav",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-2-ai-mwouj0fh.wav",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-3-ai-mwoujb3i.wav",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-4-ai-mwoujmf9.wav",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-5-ai-mwoujw7s.wav",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-6-ai-mwouk2vg.wav",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-7-ai-mwoukaeg.wav",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-8-ai-mwoukm7h.wav",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-9-ai-mwoukwzz.wav",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-10-ai-mwr3zo6y.wav",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-11-ai-mwr40007.wav",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-12-ai-mwr409xv.wav",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-13-ai-mwr40ike.wav",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-14-mwoj22b0.mp3",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-15-ai-mwr41dgj.wav",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-16-ai-mwr41qlm.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "recordingMode": "per-scene",
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-1-ai-mwouiqfd.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-2-ai-mwouj0fh.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-3-ai-mwoujb3i.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-4-ai-mwoujmf9.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-5-ai-mwoujw7s.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-6-ai-mwouk2vg.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-7-ai-mwoukaeg.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-8-ai-mwoukm7h.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-9-ai-mwoukwzz.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-10-ai-mwr3zo6y.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-11-ai-mwr40007.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-12-ai-mwr409xv.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-13-ai-mwr40ike.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-15-ai-mwr41dgj.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-adegan-16-ai-mwr41qlm.wav": "gemini-2.5-flash-preview-tts"
+  },
+  "audioFile": "audio/mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184-gabung.wav",
+  "render": {
+    "video": "mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184.mp4",
+    "thumbnail": "mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184.png",
+    "scenes": [
+      {
+        "start": 5,
+        "duration": 10.933333333333334
+      },
+      {
+        "start": 15.933333333333334,
+        "duration": 20.566666666666666
+      },
+      {
+        "start": 36.5,
+        "duration": 26.433333333333334
+      },
+      {
+        "start": 62.93333333333333,
+        "duration": 24.033333333333335
+      },
+      {
+        "start": 86.96666666666667,
+        "duration": 20.266666666666666
+      },
+      {
+        "start": 107.23333333333333,
+        "duration": 11.266666666666667
+      },
+      {
+        "start": 118.5,
+        "duration": 19.366666666666667
+      },
+      {
+        "start": 137.86666666666667,
+        "duration": 29.233333333333334
+      },
+      {
+        "start": 167.1,
+        "duration": 23.466666666666665
+      },
+      {
+        "start": 190.56666666666666,
+        "duration": 22.533333333333335
+      },
+      {
+        "start": 213.1,
+        "duration": 25.966666666666665
+      },
+      {
+        "start": 239.06666666666666,
+        "duration": 26.066666666666666
+      },
+      {
+        "start": 265.1333333333333,
+        "duration": 19.033333333333335
+      },
+      {
+        "start": 284.1666666666667,
+        "duration": 7.666666666666667
+      },
+      {
+        "start": 291.8333333333333,
+        "duration": 27.466666666666665
+      },
+      {
+        "start": 319.3,
+        "duration": 39.9
+      }
+    ],
+    "time": "2026-11-22T00:48:42.067Z"
+  },
+  "selectedSchedule": "2026-11-24T09:00:00.000Z",
+  "youtube": {
+    "videoId": "UbvSl20g8ko",
+    "url": "https://www.youtube.com/watch?v=UbvSl20g8ko",
+    "publishTime": "2026-11-24T09:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak",
+      "id": "PLUgYsxxA9xw8"
+    }
+  },
+  "facebook": {
+    "videoId": "1154142890432258",
+    "url": "https://www.facebook.com/1383005048238430/videos/1154142890432258",
+    "kind": "video",
+    "publishTime": "2026-11-24T09:00:00.000Z",
+    "pageId": "1383005048238430"
+  },
+  "retention": {
+    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "videoId": "UbvSl20g8ko",
+    "videoSeconds": 368,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 5,
+        "end": 15.933333333333334,
+        "audienceStart": 0.8975206521739131,
+        "audienceEnd": 0.6033057971014493,
+        "leftShare": 0.32780845138196735
+      },
+      {
+        "scene": 2,
+        "start": 15.933333333333334,
+        "end": 36.5,
+        "audienceStart": 0.6033057971014493,
+        "audienceEnd": 0.4800804347826087,
+        "leftShare": 0.20425025403513486
+      },
+      {
+        "scene": 3,
+        "start": 36.5,
+        "end": 62.93333333333334,
+        "audienceStart": 0.4800804347826087,
+        "audienceEnd": 0.47619999999999996,
+        "leftShare": 0.008082884661537837
+      },
+      {
+        "scene": 4,
+        "start": 62.93333333333333,
+        "end": 86.96666666666667,
+        "audienceStart": 0.47619999999999996,
+        "audienceEnd": 0.381,
+        "leftShare": 0.19991600167996637
+      },
+      {
+        "scene": 5,
+        "start": 86.96666666666667,
+        "end": 107.23333333333333,
+        "audienceStart": 0.381,
+        "audienceEnd": 0.4286,
+        "leftShare": 0
+      },
+      {
+        "scene": 6,
+        "start": 107.23333333333333,
+        "end": 118.5,
+        "audienceStart": 0.4286,
+        "audienceEnd": 0.4286,
+        "leftShare": 0
+      },
+      {
+        "scene": 7,
+        "start": 118.5,
+        "end": 137.86666666666667,
+        "audienceStart": 0.4286,
+        "audienceEnd": 0.381,
+        "leftShare": 0.1110592627158189
+      },
+      {
+        "scene": 8,
+        "start": 137.86666666666667,
+        "end": 167.10000000000002,
+        "audienceStart": 0.381,
+        "audienceEnd": 0.381,
+        "leftShare": 0
+      },
+      {
+        "scene": 9,
+        "start": 167.1,
+        "end": 190.56666666666666,
+        "audienceStart": 0.381,
+        "audienceEnd": 0.381,
+        "leftShare": 0
+      },
+      {
+        "scene": 10,
+        "start": 190.56666666666666,
+        "end": 213.1,
+        "audienceStart": 0.381,
+        "audienceEnd": 0.3333,
+        "leftShare": 0.12519685039370088
+      },
+      {
+        "scene": 11,
+        "start": 213.1,
+        "end": 239.06666666666666,
+        "audienceStart": 0.3333,
+        "audienceEnd": 0.2398246376811593,
+        "leftShare": 0.280454132369759
+      },
+      {
+        "scene": 12,
+        "start": 239.06666666666666,
+        "end": 265.1333333333333,
+        "audienceStart": 0.2398246376811593,
+        "audienceEnd": 0.23809999999999998,
+        "leftShare": 0.007191244810519359
+      },
+      {
+        "scene": 13,
+        "start": 265.1333333333333,
+        "end": 284.1666666666667,
+        "audienceStart": 0.23809999999999998,
+        "audienceEnd": 0.1905,
+        "leftShare": 0.19991600167996637
+      },
+      {
+        "scene": 14,
+        "start": 284.1666666666667,
+        "end": 291.83333333333337,
+        "audienceStart": 0.1905,
+        "audienceEnd": 0.1905,
+        "leftShare": 0
+      },
+      {
+        "scene": 15,
+        "start": 291.8333333333333,
+        "end": 319.29999999999995,
+        "audienceStart": 0.1905,
+        "audienceEnd": 0.1905,
+        "leftShare": 0
+      },
+      {
+        "scene": 16,
+        "start": 319.3,
+        "end": 359.2,
+        "audienceStart": 0.1905,
+        "audienceEnd": 0.1429,
+        "leftShare": 0.24986876640419953
+      }
     ]
   }
 }

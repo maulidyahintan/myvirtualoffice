@@ -1,0 +1,1014 @@
+{
+  "id": "besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce",
+  "created": "2026-12-05T02:06:08.906Z",
+  "modified": "2026-12-14T13:55:27.155Z",
+  "status": "needs_audio",
+  "idea": {
+    "title": "Besok Perjalanan Jauh ke Rumah Nenek! Mamas Belajar Doa Safar \"Subhanalladzi Sakhkhara Lana\"",
+    "series": "kisah-sebelum-tidur",
+    "age": "4-6",
+    "moralMessage": "Sebelum bepergian, kita titipkan diri kepada Allah dengan doa safar. Allah yang menundukkan kendaraan untuk kita, jadi kita bersyukur dan sabar selama perjalanan. Doa: QS Az-Zukhruf 13–14 dan HR. Muslim no. 1342 (Ibnu Umar). Latar: bedroom-night (malam sebelum berangkat, Mamas tidak sabar dan takut mabuk), house-front (pagi berangkat), yard-evening (tiba di rumah Nenek). Kendaraan tidak perlu digambar.",
+    "format": "standard",
+    "reason": "'Doa naik kendaraan' punya permintaan sangat tinggi. Video teratas mendapat 41.061 views/hari, tapi berbahasa Melayu. Video lain 22.371 views/hari, tapi isinya klip 30 detik tanpa cerita. Libur semester mulai 19–21 Desember, jadi keluarga akan banyak bepergian jauh. Ide yang sudah ada ('Naik Motor ke Rumah Nenek') hanya Shorts doa naik kendaraan pendek. Episode ini membahas doa safar yang lengkap dalam format panjang, sehingga menambah jam tonton YPP. Rekomendasi tayang 16–18 Desember.",
+    "references": [
+      "https://www.youtube.com/watch?v=oKsYPVKXics (Doa Naik Kenderaan – TV PASTI, 41.061 views/hari, bahasa Melayu)",
+      "https://www.youtube.com/watch?v=MD0O6MuWrRc (kisahhalal story, 22.371 views/hari, Shorts 30 detik)",
+      "https://www.youtube.com/watch?v=VzaOZIqSIV4 (Dunia Kecil Nara, 4.390 views/hari, 12 detik)",
+      "https://katadata.co.id/lifestyle/varia/6b0d192bd4570/jadwal-libur-sekolah-desember-2026-sd-smp-sma-semua-provinsi",
+      "QS Az-Zukhruf 13–14; HR. Muslim no. 1342"
+    ]
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-12-05T02:06:08.906Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-09T02:14:52.792Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-09T02:14:53.478Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-09T02:15:56.858Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-09T02:15:57.285Z",
+      "by": "penulis",
+      "message": "Naskah 334 kata, kurang dari 350 kata — dikembangkan"
+    },
+    {
+      "time": "2026-12-09T02:15:57.286Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-09T02:16:45.195Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-09T02:16:45.738Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-09T02:17:16.338Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-09T02:17:16.764Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-2"
+    },
+    {
+      "time": "2026-12-09T02:18:05.645Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-09T02:18:06.081Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-09T02:18:39.754Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-09T02:18:40.222Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-10T10:04:31.266Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 1 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-10T10:04:47.088Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 2 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-10T10:05:10.053Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 4 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-10T10:05:57.012Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 5 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-10T10:07:04.772Z",
+      "by": "pemilik",
+      "message": "Adegan 12 dihapus: \"Menurut adik-adik, besok pagi apa yang harus Mamas baca sebelum perjalanan dimul…\""
+    },
+    {
+      "time": "2026-12-10T10:07:27.496Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 12 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-10T10:07:45.071Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 12 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-10T10:08:17.998Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-10T10:08:18.677Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-10T10:08:36.539Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-10T10:09:03.314Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-10T10:09:03.721Z",
+      "by": "sutradara",
+      "message": "Adegan 1 butuh aksi baru \"popping-out-of-bag\" (Tas sekolah Mamas di atas kasur bergoyang-goyang pelan, lalu kepala Mochi menyembul keluar dari mulut tas dengan lucu, telinganya bergerak-gerak, sehingga Mamas terlonjak kaget lalu tertawa.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-10T10:09:03.722Z",
+      "by": "sutradara",
+      "message": "Adegan 13 butuh aksi baru \"praying-in-car-seat\" (Mamas duduk di kursi mobil dengan pintu mobil terbuka di depan rumah, sabuk pengaman terpasang, menengadahkan tangan berdoa dengan khusyuk, lalu minum air dari botol kecil dan pelan-pelan tertidur bersandar di kursi; Mochi meringkuk di keranjang hewan di sampingnya.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-10T10:09:03.723Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-10T10:14:24.251Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-10T10:14:25.252Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 13 adegan dengan suara AI gratis (adegan 6, 10 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-10T10:14:32.917Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/13)"
+    },
+    {
+      "time": "2026-12-10T10:14:38.014Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/13)"
+    },
+    {
+      "time": "2026-12-10T10:14:48.096Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/13)"
+    },
+    {
+      "time": "2026-12-10T10:14:55.340Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (4/13)"
+    },
+    {
+      "time": "2026-12-10T10:15:12.851Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 5 diisi suara AI (5/13)"
+    },
+    {
+      "time": "2026-12-10T10:15:22.117Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 7 diisi suara AI (6/13)"
+    },
+    {
+      "time": "2026-12-10T10:16:09.558Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 8 diisi suara AI (7/13)"
+    },
+    {
+      "time": "2026-12-10T10:16:20.373Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 9 diisi suara AI (8/13)"
+    },
+    {
+      "time": "2026-12-10T10:16:30.131Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 11 diisi suara AI (9/13)"
+    },
+    {
+      "time": "2026-12-10T10:16:37.942Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 12 diisi suara AI (10/13)"
+    },
+    {
+      "time": "2026-12-10T10:16:49.459Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 13 diisi suara AI (11/13)"
+    },
+    {
+      "time": "2026-12-10T10:16:49.547Z",
+      "by": "pengisi-suara",
+      "message": "11 adegan diisi suara AI · berhenti: Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 43 menit lagi) · rekam sendiri adegan 6, 10, 14, 15"
+    },
+    {
+      "time": "2026-12-14T13:55:05.535Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-14T13:55:06.271Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 2 adegan dengan suara AI gratis (adegan 6, 10 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-14T13:55:18.813Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 14 diisi suara AI (1/2)"
+    },
+    {
+      "time": "2026-12-14T13:55:27.155Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 15 diisi suara AI (2/2)"
+    },
+    {
+      "time": "2026-12-14T13:55:27.155Z",
+      "by": "pengisi-suara",
+      "message": "2 adegan diisi suara AI · rekam sendiri adegan 6, 10"
+    }
+  ],
+  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
+  "script": {
+    "title": "Besok Perjalanan Jauh ke Rumah Nenek! Mamas Belajar Doa Safar \"Subhanalladzi Sakhkhara Lana\"",
+    "summary": "Malam sebelum pergi jauh ke rumah Nenek, Mamas tidak sabar, tetapi juga takut mual di jalan. Awalnya ia ingin membawa permen sekantong dan banyak mainan supaya tidak takut. Ibu lalu mengajarkan bekal yang paling penting, yaitu doa safar yang dibaca setelah duduk di kendaraan. Isinya takbir tiga kali, \"Subhanalladzi sakhkhara lana\" (QS Az-Zukhruf 13–14), dan \"Allahumma hawwin 'alaina safarana hadza\" (HR. Muslim no. 1342). Paginya Mamas hampir lupa karena sibuk mencari mainan yang ditiduri Mochi. Untungnya ia ingat, lalu membaca doa sendiri setelah duduk di mobil. Di jalan ia sabar walau sempat pusing, dan akhirnya tiba dengan selamat. Pesannya: titipkan diri kepada Allah sebelum bepergian, bersyukur atas kendaraan, dan sabar selama perjalanan.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Assalamu'alaikum, adik-adik! Malam ini Mamas belum bisa tidur. Besok pagi, Mamas akan pergi jauh ke rumah Nenek! Mamas sudah menyiapkan tasnya.",
+        "visualDirection": "bedroom-night: kamar hangat diterangi lampu tidur, Mamas duduk tegak di kasur memeluk tasnya dengan semangat, lalu tas bergoyang dan Mochi menyembul keluar sehingga Mamas terlonjak kaget."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Mas, kita berangkat setelah Subuh ya. Sekarang waktunya tidur.",
+        "visualDirection": "bedroom-night: Ibu duduk di tepi kasur sambil mengangkat Mochi keluar dari tas dengan lembut."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Tapi Bu, perjalanannya lama sekali. Dulu Mamas pusing dan mual di jalan. Mamas takut. Hmm, Mamas bawa permen sekantong dan mainan yang banyak saja, ya? Biar tidak takut!",
+        "visualDirection": "bedroom-night: Mamas memeluk bantal dengan cemas, lalu bersemangat menunjuk tumpukan mainan dan kantong permen."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Permen sekantong itu terlalu banyak, Mas. Nanti gigi Mamas sakit. Dua atau tiga saja cukup.",
+        "visualDirection": "bedroom-night: Ibu mengangguk lembut sambil mengambil dua-tiga permen dari kantong, sementara Mochi menggulung diri di atas tumpukan mainan."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Bekal itu boleh, Mas. Tapi ada bekal yang paling penting. Bekal ini tidak bisa dimasukkan ke dalam tas. Namanya doa safar, doa saat bepergian. Dengan doa ini, kita titipkan diri kita kepada Allah. Kalau Rasulullah ﷺ sudah duduk di atas kendaraan untuk bepergian, beliau bertakbir tiga kali, lalu membaca doa.",
+        "visualDirection": "bedroom-night: Ibu memiringkan kepala dengan hangat dan menaruh tangannya di dada Mamas, lalu mereka duduk berhadapan dan Mamas menengadahkan tangan bersiap berdoa."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Allāhu akbar, Allāhu akbar, Allāhu akbar. Subḥānalladzī sakhkhara lanā hādzā, wa mā kunnā lahū muqrinīn, wa innā ilā rabbinā lamunqalibūn.",
+        "visualDirection": "bedroom-night: Mamas menengadahkan tangan sambil menunduk khusyuk, cahaya lampu tidur lembut menyinari kamar."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, Mahasuci Allah yang menundukkan kendaraan ini untuk kita. Padahal kita sebelumnya tidak mampu menguasainya. Dan sungguh, kita akan kembali kepada Tuhan kita.",
+        "visualDirection": "bedroom-night: Ibu menjelaskan dengan lembut sambil memegang tangan Mamas."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ditundukkan itu apa, Bu? Kenapa kendaraannya harus ditundukkan? Seperti Mochi kalau mau dimandikan, ya? Mochi kan tidak mau diam!",
+        "visualDirection": "bedroom-night: Mamas memiringkan kepala penasaran, Mochi ikut memiringkan kepala lalu buru-buru bersembunyi di balik bantal."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Kendaraan itu besar dan berat, Mas. Kita kecil. Allah yang membuatnya mau kita naiki dan bisa membawa kita jauh. Jadi kita bersyukur kepada Allah. Ada satu doa lagi, supaya perjalanan terasa ringan.",
+        "visualDirection": "bedroom-night: Ibu merentangkan tangan lebar menggambarkan sesuatu yang besar, lalu menunjuk Mamas yang kecil sambil mengangguk lembut."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Allāhumma hawwin 'alainā safaranā hādzā, waṭwi 'annā bu'dah.",
+        "visualDirection": "bedroom-night: Mamas menengadahkan tangan lagi sambil menunduk khusyuk, suasana tenang."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, ya Allah, mudahkanlah perjalanan kami ini, dan dekatkanlah jauhnya. Nah, sekarang Mamas tidak perlu takut. Kita sudah minta tolong kepada Allah. Besok, setelah duduk di mobil, Mamas coba baca sendiri, ya.",
+        "visualDirection": "bedroom-night: Ibu menyelimuti Mamas yang mulai mengantuk, dan Mochi tidur meringkuk di ujung kasur."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Pagi harinya, Mamas sibuk mencari mobil-mobilannya. Ternyata Mochi tidur di atasnya! Mamas hampir saja lupa berdoa.",
+        "visualDirection": "house-front: pagi cerah di teras, Mamas mengangkat Mochi dari atas mobil-mobilannya, Ibu berdiri di dekat pintu membawa tas."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Setelah duduk di mobil, Mamas bertakbir tiga kali dan membaca doa safar sendiri. Di jalan, Mamas sempat sedikit pusing. Tapi Mamas sabar. Mamas minum air, berzikir pelan, lalu tertidur. Mochi pun ikut tidur di keranjangnya.",
+        "visualDirection": "house-front: Mamas sudah duduk di kursi mobil dengan pintu terbuka, menengadahkan tangan berdoa, Mochi di keranjang hewan di sampingnya."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Alhamdulillah, kita sudah sampai di rumah Nenek! Allah yang menjaga kita di perjalanan, Mas. Tadi Mamas hebat, berdoa sendiri dan tidak merengek walau pusing. Nanti waktu pulang, kita baca doa safar lagi, ya. Jadi sebelum bepergian, jangan lupa berdoa, bersyukur, dan sabar, ya.",
+        "visualDirection": "yard-evening: halaman rumah Nenek saat senja, Mamas melompat gembira, Ibu mengangguk lembut dengan lega, Mochi meregangkan badan."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Adik-adik, kalau mau pergi jauh, baca doa safar seperti Mamas, ya. Semoga perjalanan kita selalu dijaga Allah. Wassalamu'alaikum!",
+        "visualDirection": "yard-evening: langit senja jingga lembut di atas rumah Nenek, Mamas melambaikan tangan dengan Mochi di sampingnya."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَٰذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ ۝ وَإِنَّا إِلَىٰ رَبِّنَا لَمُنقَلِبُونَ",
+        "latin": "Subḥānalladzī sakhkhara lanā hādzā, wa mā kunnā lahū muqrinīn, wa innā ilā rabbinā lamunqalibūn.",
+        "translation": "Mahasuci (Allah) yang telah menundukkan (kendaraan) ini untuk kami, padahal kami sebelumnya tidak mampu menguasainya. Dan sesungguhnya kami akan kembali kepada Tuhan kami.",
+        "source": "QS. Az-Zukhruf [43]: 13–14"
+      },
+      {
+        "type": "doa",
+        "arabicText": "اللهُ أَكْبَرُ، اللهُ أَكْبَرُ، اللهُ أَكْبَرُ، سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ",
+        "latin": "Allāhu akbar, Allāhu akbar, Allāhu akbar. Subḥānalladzī sakhkhara lanā hādzā, wa mā kunnā lahū muqrinīn, wa innā ilā rabbinā lamunqalibūn.",
+        "translation": "Allah Mahabesar (3x). Mahasuci Allah yang menundukkan kendaraan ini untuk kami, padahal kami sebelumnya tidak mampu menguasainya, dan sesungguhnya kami akan kembali kepada Tuhan kami. (Diriwayatkan dari Ibnu Umar: jika Rasulullah ﷺ telah duduk di atas untanya untuk bepergian, beliau bertakbir tiga kali lalu membaca doa ini.)",
+        "source": "HR. Muslim no. 1342, dari Abdullah bin Umar radhiyallahu 'anhuma"
+      },
+      {
+        "type": "doa",
+        "arabicText": "اللَّهُمَّ هَوِّنْ عَلَيْنَا سَفَرَنَا هَذَا وَاطْوِ عَنَّا بُعْدَهُ",
+        "latin": "Allāhumma hawwin 'alainā safaranā hādzā, waṭwi 'annā bu'dah.",
+        "translation": "Ya Allah, mudahkanlah bagi kami perjalanan kami ini, dan dekatkanlah jaraknya yang jauh.",
+        "source": "HR. Muslim no. 1342, dari Abdullah bin Umar radhiyallahu 'anhuma (lanjutan doa safar)"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Scene 13: setelah 'Benar!' sebutkan jawabannya untuk penguatan, misalnya 'Benar, doa safar! Pagi harinya…'",
+      "Scene 5: paling padat dan kalimatnya panjang (lebih dari 12 kata). Pecah menjadi: 'Kalau mau bepergian, Rasulullah ﷺ duduk dulu di kendaraan. Lalu beliau bertakbir tiga kali.' Kalimat 'Bekal itu boleh, Mas.' boleh dibuang karena scene 4 sudah membahas bekal.",
+      "Scene 14: narasinya tentang perjalanan di jalan, tetapi visualnya masih house-front. Tambahkan petunjuk 'mobil di depan rumah saat berangkat'; perjalanan cukup lewat narasi atau transisi lembut karena latar jalan tidak tersedia.",
+      "Scene 8 dan 9: Mamas membandingkan dengan Mochi yang dimandikan, tetapi Ibu tidak menanggapi. Tambahkan satu kalimat pendek, misalnya 'Mirip, Mas! Mochi saja susah diatur, apalagi mobil yang besar.'",
+      "Scene 11: perhalus 'Sekarang Mamas tidak perlu takut' menjadi 'Mamas jadi lebih tenang, ya.' supaya tidak terkesan doa pasti menghilangkan pusing, karena di scene 14 Mamas tetap pusing.",
+      "Syariat aman: tidak ada visualisasi Nabi, bacaan Arab sudah di scene sendiri (scene 6 dan 10) dengan speaker mamas, tidak ada keutamaan yang dikarang."
+    ],
+    "humanCheck": [
+      "QS. Az-Zukhruf [43]: 13–14: cocokkan teks Arab, latin 'Subḥānalladzī sakhkhara lanā hādzā, wa mā kunnā lahū muqrinīn, wa innā ilā rabbinā lamunqalibūn', dan terjemahannya dengan mushaf atau terjemahan Kemenag.",
+      "HR. Muslim no. 1342 dari Ibnu Umar (takbir 3x lalu Subhanalladzi…): pastikan nomor hadits sesuai penomoran Fuad Abdul Baqi, dan redaksinya bahwa Rasulullah ﷺ bertakbir tiga kali setelah duduk di atas untanya ketika keluar untuk safar.",
+      "HR. Muslim no. 1342 ('Allāhumma hawwin 'alainā safaranā hādzā, waṭwi 'annā bu'dah'): pastikan teks Arab dan latin cocok. Di hadits aslinya ada bacaan 'Allāhumma innā nas'aluka fī safarinā hādzal birra wat-taqwā…' di antaranya. Tentukan apakah ringkasan ini bisa diterima, dan apakah Ibu perlu menyebut 'ini sebagian dari doanya'.",
+      "Ucapan Ibu di scene 5: Ibu menyebut 'kendaraan', padahal di hadits yang dinaiki Rasulullah ﷺ adalah unta. Pastikan penyederhanaan ini bisa diterima.",
+      "Pelafalan latin 'waṭwi 'annā bu'dah' dan 'muqrinīn': pastikan dibaca dengan benar oleh suara Mamas."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Assalamu'alaikum, adik-adik! Malam ini Mamas belum bisa tidur. Besok pagi, Mamas akan pergi jauh ke rumah Nenek! Mamas sudah menyiapkan tasnya.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Besok ke rumah Nenek!",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "wearing-backpack"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Mamas sudah menyiapkan"
+        },
+        {
+          "character": "mamas",
+          "action": "startled",
+          "at": "tasnya"
+        }
+      ],
+      "requestedAction": {
+        "name": "popping-out-of-bag",
+        "character": "mochi",
+        "description": "Tas sekolah Mamas di atas kasur bergoyang-goyang pelan, lalu kepala Mochi menyembul keluar dari mulut tas dengan lucu, telinganya bergerak-gerak, sehingga Mamas terlonjak kaget lalu tertawa."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "tasnya"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Mas, kita berangkat setelah Subuh ya. Sekarang waktunya tidur.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "approaching"
+        },
+        {
+          "character": "mamas",
+          "action": "wearing-backpack"
+        },
+        {
+          "character": "mochi",
+          "action": "circling",
+          "at": "Sekarang"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Tapi Bu, perjalanannya lama sekali. Dulu Mamas pusing dan mual di jalan. Mamas takut. Hmm, Mamas bawa permen sekantong dan mainan yang banyak saja, ya? Biar tidak takut!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "sad",
+      "screenText": "Takut mual di jalan",
+      "props": [
+        "toy-box",
+        "toy-car"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Hmm"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Mamas takut"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Hmm"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Biar tidak takut"
+        },
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Permen sekantong itu terlalu banyak, Mas. Nanti gigi Mamas sakit. Dua atau tiga saja cukup.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Secukupnya saja",
+      "props": [
+        "toy-box",
+        "toy-car"
+      ],
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Bekal itu boleh, Mas. Tapi ada bekal yang paling penting. Bekal ini tidak bisa dimasukkan ke dalam tas. Namanya doa safar, doa saat bepergian. Dengan doa ini, kita titipkan diri kita kepada Allah. Kalau Rasulullah ﷺ sudah duduk di atas kendaraan untuk bepergian, beliau bertakbir tiga kali, lalu membaca doa.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Doa Safar",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "desert",
+          "at": "Kalau Rasulullah",
+          "until": "lalu membaca doa"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "tidak bisa dimasukkan"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Namanya doa safar"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Allāhu akbar, Allāhu akbar, Allāhu akbar. Subḥānalladzī sakhkhara lanā hādzā, wa mā kunnā lahū muqrinīn, wa innā ilā rabbinā lamunqalibūn.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "اللهُ أَكْبَرُ، اللهُ أَكْبَرُ، اللهُ أَكْبَرُ، سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ",
+        "latin": "Allāhu akbar, Allāhu akbar, Allāhu akbar. Subḥānalladzī sakhkhara lanā hādzā, wa mā kunnā lahū muqrinīn, wa innā ilā rabbinā lamunqalibūn.",
+        "meaning": "Allah Mahabesar (3x). Mahasuci Allah yang menundukkan kendaraan ini untuk kami, padahal kami sebelumnya tidak mampu menguasainya, dan sesungguhnya kami akan kembali kepada Tuhan kami. (HR. Muslim no. 1342; QS. Az-Zukhruf: 13–14)"
+      },
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya, Mahasuci Allah yang menundukkan kendaraan ini untuk kita. Padahal kita sebelumnya tidak mampu menguasainya. Dan sungguh, kita akan kembali kepada Tuhan kita.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "QS. Az-Zukhruf: 13–14",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ditundukkan itu apa, Bu? Kenapa kendaraannya harus ditundukkan? Seperti Mochi kalau mau dimandikan, ya? Mochi kan tidak mau diam!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "screenText": "Ditundukkan itu apa?",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head"
+        },
+        {
+          "character": "mochi",
+          "action": "hiding-behind-pillow",
+          "at": "Mochi kan"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "happy",
+          "at": "dimandikan"
+        },
+        {
+          "character": "mochi",
+          "expression": "surprised",
+          "at": "dimandikan"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Kendaraan itu besar dan berat, Mas. Kita kecil. Allah yang membuatnya mau kita naiki dan bisa membawa kita jauh. Jadi kita bersyukur kepada Allah. Ada satu doa lagi, supaya perjalanan terasa ringan.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Bersyukur kepada Allah",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders",
+          "at": "Kita kecil"
+        },
+        {
+          "character": "mochi",
+          "action": "grooming-tail"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Jadi kita bersyukur"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Allāhumma hawwin 'alainā safaranā hādzā, waṭwi 'annā bu'dah.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "اللَّهُمَّ هَوِّنْ عَلَيْنَا سَفَرَنَا هَذَا وَاطْوِ عَنَّا بُعْدَهُ",
+        "latin": "Allāhumma hawwin 'alainā safaranā hādzā, waṭwi 'annā bu'dah.",
+        "meaning": "Ya Allah, mudahkanlah bagi kami perjalanan kami ini, dan dekatkanlah jaraknya yang jauh. (HR. Muslim no. 1342)"
+      },
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya, ya Allah, mudahkanlah perjalanan kami ini, dan dekatkanlah jauhnya. Nah, sekarang Mamas tidak perlu takut. Kita sudah minta tolong kepada Allah. Besok, setelah duduk di mobil, Mamas coba baca sendiri, ya.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Tidak perlu takut",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "falling-asleep",
+          "at": "Besok"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        },
+        {
+          "character": "mamas",
+          "expression": "calm",
+          "at": "Besok"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Pagi harinya, Mamas sibuk mencari mobil-mobilannya. Ternyata Mochi tidur di atasnya! Mamas hampir saja lupa berdoa.",
+      "background": "house-front",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "screenText": "Hampir lupa!",
+      "props": [
+        "toy-car"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        },
+        {
+          "character": "mamas",
+          "action": "carrying-cat",
+          "at": "Mamas hampir"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Ternyata"
+        },
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Setelah duduk di mobil, Mamas bertakbir tiga kali dan membaca doa safar sendiri. Di jalan, Mamas sempat sedikit pusing. Tapi Mamas sabar. Mamas minum air, berzikir pelan, lalu tertidur. Mochi pun ikut tidur di keranjangnya.",
+      "background": "house-front",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Berdoa dan sabar",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        },
+        {
+          "character": "mamas",
+          "action": "hugging-knees",
+          "at": "Di jalan"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping",
+          "at": "Mochi pun"
+        }
+      ],
+      "requestedAction": {
+        "name": "praying-in-car-seat",
+        "character": "mamas",
+        "description": "Mamas duduk di kursi mobil dengan pintu mobil terbuka di depan rumah, sabuk pengaman terpasang, menengadahkan tangan berdoa dengan khusyuk, lalu minum air dari botol kecil dan pelan-pelan tertidur bersandar di kursi; Mochi meringkuk di keranjang hewan di sampingnya."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad",
+          "at": "sedikit pusing"
+        },
+        {
+          "character": "mamas",
+          "expression": "calm",
+          "at": "Tapi Mamas sabar"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Alhamdulillah, kita sudah sampai di rumah Nenek! Allah yang menjaga kita di perjalanan, Mas. Tadi Mamas hebat, berdoa sendiri dan tidak merengek walau pusing. Nanti waktu pulang, kita baca doa safar lagi, ya. Jadi sebelum bepergian, jangan lupa berdoa, bersyukur, dan sabar, ya.",
+      "background": "yard-evening",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Doa, syukur, sabar",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "chasing-leaf"
+        },
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Tadi Mamas hebat"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm",
+          "at": "Jadi sebelum bepergian"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Adik-adik, kalau mau pergi jauh, baca doa safar seperti Mamas, ya. Semoga perjalanan kita selalu dijaga Allah. Wassalamu'alaikum!",
+      "background": "yard-evening",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Jangan lupa doa safar",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "circling"
+        },
+        {
+          "character": "mamas",
+          "action": "pointing-at-sky",
+          "at": "Semoga"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Doa Safar untuk Anak | Mamas Belajar Doa Naik Kendaraan",
+    "description": "Doa safar (doa naik kendaraan) untuk anak lewat kisah sebelum tidur. Mamas belajar bekal terpenting sebelum perjalanan jauh ke rumah Nenek.\n\nMalam sebelum berangkat, Mamas tidak sabar, tetapi juga takut mual di jalan. Ia ingin membawa permen sekantong dan banyak mainan supaya tidak takut. Ibu lalu mengajarkan bekal yang tidak bisa dimasukkan ke dalam tas, yaitu doa safar. Paginya Mamas hampir lupa karena sibuk mencari mainan yang ditiduri Mochi. Untungnya ia ingat dan membaca doa sendiri setelah duduk di mobil.\n\nPelajaran hari ini:\n• Titipkan diri kepada Allah dengan doa safar sebelum bepergian\n• Bersyukur kepada Allah atas kendaraan yang kita naiki\n• Sabar selama perjalanan, walau terasa lama atau pusing\n\nDalil:\n• \"Subhanalladzi sakhkhara lana hadza, wa ma kunna lahu muqrinin, wa inna ila rabbina lamunqalibun\" (QS. Az-Zukhruf [43]: 13–14)\n• Takbir tiga kali, lalu doa safar, termasuk \"Allahumma hawwin 'alaina safarana hadza, wathwi 'anna bu'dah\" (HR. Muslim no. 1342, dari Abdullah bin Umar radhiyallahu 'anhuma)\n\nAyah dan Bunda, yuk dampingi si kecil menonton. Latih doa ini bersama sebelum perjalanan keluarga berikutnya. Tonton juga kisah sebelum tidur Mamas lainnya di Tasnie Office.\n\n#CeritaIslamiAnak #DoaHarian #DoaSafar",
+    "tags": [
+      "doa safar",
+      "doa safar untuk anak",
+      "doa naik kendaraan",
+      "doa naik kendaraan untuk anak",
+      "doa bepergian untuk anak",
+      "subhanalladzi sakhkhara lana",
+      "allahumma hawwin alaina safarana hadza",
+      "cerita islami anak",
+      "kisah sebelum tidur anak muslim",
+      "doa harian anak muslim",
+      "belajar doa untuk anak",
+      "adab bepergian anak",
+      "cerita anak mudik ke rumah nenek",
+      "dongeng islami anak",
+      "Mamas Tasnie Office"
+    ],
+    "thumbnailText": "Doa Naik Kendaraan"
+  },
+  "audioPerScene": [
+    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-1-ai-mxheh9zn.wav",
+    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-2-ai-mxhehdxa.wav",
+    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-3-ai-mxhehlpc.wav",
+    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-4-ai-mxhehrai.wav",
+    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-5-ai-mxhei4sy.wav",
+    null,
+    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-7-ai-mxheibya.wav",
+    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-8-ai-mxhejck5.wav",
+    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-9-ai-mxhejkwj.wav",
+    null,
+    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-11-ai-mxhejsfl.wav",
+    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-12-ai-mxhejygk.wav",
+    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-13-ai-mxhek7ci.wav",
+    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-14-ai-mxnc4l98.wav",
+    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-15-ai-mxnc4roy.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-1-ai-mxheh9zn.wav": "gemini-3.1-flash-tts-preview",
+    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-2-ai-mxhehdxa.wav": "gemini-3.1-flash-tts-preview",
+    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-3-ai-mxhehlpc.wav": "gemini-3.1-flash-tts-preview",
+    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-4-ai-mxhehrai.wav": "gemini-3.1-flash-tts-preview",
+    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-5-ai-mxhei4sy.wav": "gemini-3.1-flash-tts-preview",
+    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-7-ai-mxheibya.wav": "gemini-3.1-flash-tts-preview",
+    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-8-ai-mxhejck5.wav": "gemini-3.1-flash-tts-preview",
+    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-9-ai-mxhejkwj.wav": "gemini-3.1-flash-tts-preview",
+    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-11-ai-mxhejsfl.wav": "gemini-3.1-flash-tts-preview",
+    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-12-ai-mxhejygk.wav": "gemini-3.1-flash-tts-preview",
+    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-13-ai-mxhek7ci.wav": "gemini-3.1-flash-tts-preview",
+    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-14-ai-mxnc4l98.wav": "gemini-3.1-flash-tts-preview",
+    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-15-ai-mxnc4roy.wav": "gemini-3.1-flash-tts-preview"
+  },
+  "recordingMode": "per-scene"
+}

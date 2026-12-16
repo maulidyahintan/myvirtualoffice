@@ -1,0 +1,16 @@
+{
+  "name": "counting-on-fingers",
+  "description": "Ibu duduk di tepi kasur, mengangkat satu tangan dan menghitung dengan jari satu per satu dari satu sampai empat, sambil mengangguk pelan ke arah Mamas setiap menambah jari.",
+  "characters": [
+    "mother"
+  ],
+  "scenes": [
+    {
+      "episodeId": "mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282",
+      "scene": 12
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-01T06:26:01.780Z",
+  "updated": "2026-12-01T06:26:01.780Z"
+}

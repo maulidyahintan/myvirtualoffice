@@ -1,0 +1,16 @@
+{
+  "name": "walking-backward-holding-hands",
+  "description": "Mamas menurunkan kedua tangan, menggandeng tangan Ibu, lalu keduanya berjalan mundur pelan-pelan menjauhi bunga sambil tetap menghadap ke depan dengan tenang.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "bzzz-ada-lebah-di-taman-mamas-takut-ibu--f8bb",
+      "scene": 6
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-16T04:21:29.920Z",
+  "updated": "2026-12-16T04:21:29.920Z"
+}

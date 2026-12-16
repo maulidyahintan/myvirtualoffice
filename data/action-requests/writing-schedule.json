@@ -1,0 +1,18 @@
+{
+  "name": "writing-schedule",
+  "description": "Mamas duduk bersila di karpet di samping Ibu, menulis dan menggambar jadwal di kertas besar dengan krayon: gambar televisi, bola, sapu, dan Al-Qur'an, sesekali menoleh ke Ibu sambil mengangguk.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "libur-sekolah-mamas-mau-nonton-terus-ken-4b88",
+      "scene": 12
+    }
+  ],
+  "status": "approved",
+  "created": "2026-12-07T06:28:04.666Z",
+  "updated": "2026-12-08T07:58:28.273Z",
+  "note": "Sudah digabung ke proyek dan siap dipakai Sutradara.",
+  "sample": "aksi-writing-schedule.mp4"
+}

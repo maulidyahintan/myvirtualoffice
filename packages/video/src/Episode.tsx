@@ -13,9 +13,11 @@ import {
 import { getAudioData, getAudioDurationInSeconds } from '@remotion/media-utils';
 import type { EpisodeVideoProps, MemorizationVideo } from '@kantor/shared/types';
 import { FPS, FORMAT_SPEC, INTRO_MUSIC_GAIN } from '@kantor/shared/constants';
-import { audibleSeconds, introMusicPlaybackRate, introOutroFrames, sceneFrames, memorizationFrames, memorizationSegments, totalFrames } from '@kantor/shared/timing';
+import { HOOK_SECONDS } from '@kantor/shared/shortsHook';
+import { audibleSeconds, introMusicPlaybackRate, introOutroFrames, openingAndClosingFrames, sceneFrames, memorizationFrames, memorizationSegments, totalFrames } from '@kantor/shared/timing';
 import { SceneView, stageStyle, clampCamera } from './SceneView';
 import { VerseView } from './Memorization';
+import { memorizationCheer } from './memorizationProgress';
 import { Backdrop } from './backgrounds/Backdrop';
 import { CharacterFigure } from './characters/CharacterFigure';
 import { ExpressionEffect } from './Effects';
@@ -56,6 +58,8 @@ const Panggung: React.FC<{ children: React.ReactNode; zoom?: number }> = ({ chil
 /** Posisi karakter di intro/outro: [kiri, tinggi] per karakter, beda untuk 16:9 dan 9:16. */
 const SUSUNAN = {
   standard: { mother: [560, 640], mamas: [980, 440], mochi: [1280, 260] },
+  // closing of a standard video: the family moves left, the right side is kept for the YouTube end screen
+  standardEndScreen: { mother: [90, 600], mamas: [430, 420], mochi: [690, 250] },
   short: { mother: [690, 520], mamas: [960, 360], mochi: [1120, 200] },
 } as const;
 
@@ -119,13 +123,125 @@ const Intro: React.FC<{ seriesName: string; title: string; durasi: number }> = (
   );
 };
 
-const Outro: React.FC = () => {
+const HOOK_POP_FRAMES = 8;
+const HOOK_FADE_FRAMES = 10;
+
+/** Teks hook besar di awal Shorts hafalan: Shorts tanpa kartu intro, jadi inilah yang menahan penonton. */
+const HookBanner: React.FC<{ text: string; durasi: number }> = ({ text, durasi }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const pop = spring({ frame, fps, config: { damping: 11, stiffness: 180 }, durationInFrames: HOOK_POP_FRAMES * 2 });
+  const hilang = interpolate(frame, [durasi - HOOK_FADE_FRAMES, durasi], [1, 0], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
+  return (
+    <AbsoluteFill style={{ alignItems: 'center', paddingTop: 300, paddingLeft: 50, paddingRight: 50, opacity: hilang }}>
+      <div
+        style={{
+          fontFamily: titleFont,
+          fontWeight: 700,
+          fontSize: 76,
+          lineHeight: 1.12,
+          textAlign: 'center',
+          color: '#fff',
+          background: warna.mochiBelang,
+          padding: '18px 36px',
+          borderRadius: 36,
+          boxShadow: '0 10px 0 rgba(0,0,0,0.18)',
+          transform: `scale(${0.6 + pop * 0.4}) rotate(${(1 - pop) * -4}deg)`,
+        }}
+      >
+        {text}
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+/** Stars raining down behind the cheer at the end of a memorization video. */
+const CHEER_STAR_COUNT = 18;
+const CHEER_STAR_FALL_FRAMES = 70;
+const CHEER_STAR_MARGIN_PX = 80;
+
+const CheerStars: React.FC = () => {
+  const frame = useCurrentFrame();
+  const { width, height } = useVideoConfig();
+  return (
+    <AbsoluteFill style={{ pointerEvents: 'none' }}>
+      {Array.from({ length: CHEER_STAR_COUNT }, (_, i) => {
+        // spread evenly across the width, each star with its own delay and size (deterministic, so renders match)
+        const x = ((i + 0.5) / CHEER_STAR_COUNT) * width + Math.sin(i * 7.3) * 30;
+        const delay = (i * 5) % 30;
+        // falls through the whole picture and starts again from the top, so the rain never piles up
+        const fall = (((frame - delay) / CHEER_STAR_FALL_FRAMES) % 1) * (height + CHEER_STAR_MARGIN_PX * 2) - CHEER_STAR_MARGIN_PX;
+        const size = 34 + ((i * 13) % 4) * 10;
+        return (
+          <div
+            key={i}
+            style={{ position: 'absolute', left: x, top: fall, fontSize: size, transform: `rotate(${(frame + i * 20) * 3}deg)`, opacity: frame > delay ? 1 : 0 }}
+          >
+            ⭐
+          </div>
+        );
+      })}
+    </AbsoluteFill>
+  );
+};
+
+/** Where the owner places the YouTube end screen: two videos and the subscribe button (1920×1080). */
+const END_SCREEN_VIDEO_SLOTS = [
+  { left: 1060, top: 300 },
+  { left: 1060, top: 640 },
+] as const;
+const END_SCREEN_VIDEO_SIZE = { width: 620, height: 300 };
+
+/** Frames for the end screen: they look like part of the picture even before the owner fills them in. */
+const EndScreenFrames: React.FC<{ appear: number }> = ({ appear }) => (
+  <AbsoluteFill style={{ opacity: appear }}>
+    {/* a calm panel behind the end screen, so the sky (moon, stars) does not run through it */}
+    <div style={{ position: 'absolute', left: 1020, top: 170, width: 880, height: 820, borderRadius: 44, background: 'rgba(16,20,52,0.82)' }} />
+    <div style={{ position: 'absolute', left: 1060, top: 200, width: 620, textAlign: 'center', fontFamily: textFont, fontWeight: 800, fontSize: 48, color: '#FFF3C4' }}>
+      Tonton juga 👇
+    </div>
+    {END_SCREEN_VIDEO_SLOTS.map((slot, i) => (
+      <div
+        key={i}
+        style={{
+          position: 'absolute',
+          ...slot,
+          ...END_SCREEN_VIDEO_SIZE,
+          borderRadius: 28,
+          border: `5px solid ${warna.emas}`,
+          background: 'rgba(255,255,255,0.08)',
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'center',
+          fontSize: 90,
+          color: 'rgba(255,243,196,0.5)',
+        }}
+      >
+        ▶
+      </div>
+    ))}
+    <div
+      style={{
+        position: 'absolute',
+        left: 1720,
+        top: 470,
+        width: 150,
+        height: 150,
+        borderRadius: 999,
+        border: `5px solid ${warna.emas}`,
+        background: 'rgba(255,255,255,0.08)',
+      }}
+    />
+  </AbsoluteFill>
+);
+
+const Outro: React.FC<{ cheer?: { title: string; subtitle: string } }> = ({ cheer }) => {
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
   const vertikal = height > width;
   const a = interpolate(frame, [0, 15], [0, 1], { extrapolateRight: 'clamp' });
   const s = spring({ frame: frame - 8, fps, config: { damping: 8, stiffness: 120 } });
-  const susun = SUSUNAN[vertikal ? 'short' : 'standard'];
+  const susun = SUSUNAN[vertikal ? 'short' : 'standardEndScreen'];
   return (
     <AbsoluteFill style={{ opacity: a }}>
       <Panggung>
@@ -139,12 +255,20 @@ const Outro: React.FC = () => {
         <div style={{ position: 'absolute', left: susun.mochi[0], top: 980 - susun.mochi[1] }}>
           <CharacterFigure id="mochi" expression="happy" bicara={false} tinggi={susun.mochi[1]} offset={40} masuk="ada" />
         </div>
-        <ExpressionEffect expression="happy" x={vertikal ? 1000 : 1080} y={520} />
+        <ExpressionEffect expression="happy" x={vertikal ? 1000 : 560} y={520} />
       </Panggung>
-      <AbsoluteFill style={{ alignItems: 'center', paddingTop: vertikal ? 260 : 130 }}>
+      {cheer ? <CheerStars /> : null}
+      {vertikal ? null : <EndScreenFrames appear={Math.min(1, s)} />}
+      {/* in a standard video the text stays on the left half, clear of the end screen */}
+      <AbsoluteFill style={{ alignItems: 'center', paddingTop: vertikal ? 260 : 110, paddingRight: vertikal ? 0 : 880 }}>
         <div style={{ fontFamily: titleFont, fontWeight: 700, fontSize: 96, color: '#FFF3C4', transform: `scale(${s}) rotate(${Math.sin(frame / 14) * 2}deg)` }}>
-          Sampai jumpa!
+          {cheer ? cheer.title : 'Sampai jumpa!'}
         </div>
+        {cheer ? (
+          <div style={{ fontFamily: textFont, fontWeight: 800, fontSize: vertikal ? 46 : 44, color: '#FFFFFF', marginTop: 16, opacity: s, textAlign: 'center', padding: '0 60px' }}>
+            {cheer.subtitle}
+          </div>
+        ) : null}
         {vertikal ? (
           <div style={{ marginTop: 40, opacity: s }}>
             <Logo tinggi={60} />
@@ -215,10 +339,13 @@ export const Episode: React.FC<EpisodeVideoProps> = ({
   introFrame,
   outroFrame,
   introMusicRate = 1,
+  hook,
 }) => {
   const frames = sceneFrameCounts ?? (memorization ? memorizationFrames(memorization.verses, memorization.repetitions) : sceneFrames(scenes));
   const bawaan = introOutroFrames(format);
   const intro = introFrame ?? bawaan.intro;
+  // an action sample clip has no closing (0 frames): nothing is drawn or played after the last scene
+  const hasClosing = (outroFrame ?? bawaan.outro) > 0;
   const outro = (outroFrame ?? bawaan.outro) + TRANSISI;
   let mulai = intro;
 
@@ -273,22 +400,35 @@ export const Episode: React.FC<EpisodeVideoProps> = ({
 
   return (
     <AbsoluteFill style={{ backgroundColor: '#000' }}>
-      <Sequence durationInFrames={intro} name="Intro">
-        <Intro seriesName={seriesName} title={title} durasi={intro} />
-      </Sequence>
+      {/* Shorts have no intro (0 frames): a zero-length Sequence is invalid in Remotion */}
+      {intro > 0 ? (
+        <Sequence durationInFrames={intro} name="Intro">
+          <Intro seriesName={seriesName} title={title} durasi={intro} />
+        </Sequence>
+      ) : null}
 
       {isi}
 
-      <Sequence from={mulai - TRANSISI} durationInFrames={outro} name="Outro">
-        <Outro />
-      </Sequence>
+      {hook ? (
+        <Sequence from={intro} durationInFrames={HOOK_SECONDS * FPS} name="Hook">
+          <HookBanner text={hook} durasi={HOOK_SECONDS * FPS} />
+        </Sequence>
+      ) : null}
 
-      {music?.intro ? (
+      {hasClosing ? (
+        <Sequence from={mulai - TRANSISI} durationInFrames={outro} name="Outro">
+          <Outro
+            cheer={memorization ? memorizationCheer(memorization.surahName, memorization.verses.filter((v) => v.number > 0).length) : undefined}
+          />
+        </Sequence>
+      ) : null}
+
+      {music?.intro && intro > 0 ? (
         <Sequence durationInFrames={intro} name="Musik pembuka">
           <Musik src={music.intro} volume={music.volume * INTRO_MUSIC_GAIN} durasi={intro} playbackRate={introMusicRate} />
         </Sequence>
       ) : null}
-      {music?.outro ? (
+      {music?.outro && hasClosing ? (
         <Sequence from={mulai - TRANSISI} durationInFrames={outro} name="Musik penutup">
           <Musik src={music.outro} volume={music.volume} durasi={outro} />
         </Sequence>
@@ -311,9 +451,14 @@ export const calculateEpisodeMetadata: CalculateMetadataFunction<EpisodeVideoPro
   const format = props.format ?? 'standard';
   const detik = async (m?: string) => (m ? getAudioDurationInSeconds(staticFile(m)) : undefined);
   // trailing silence in the music file is not music: only the audible part is fitted into the opening
-  const introMusic = props.music?.intro ? await getAudioData(staticFile(props.music.intro)) : undefined;
+  const introMusic = props.music?.intro && !props.isActionPreview ? await getAudioData(staticFile(props.music.intro)) : undefined;
   const introMusicSeconds = introMusic ? audibleSeconds(introMusic.channelWaveforms, introMusic.sampleRate) : undefined;
-  const { intro: introFrame, outro: outroFrame } = introOutroFrames(format, introMusicSeconds, await detik(props.music?.outro));
+  const { intro: introFrame, outro: outroFrame } = openingAndClosingFrames(
+    format,
+    introMusicSeconds,
+    props.isActionPreview ? undefined : await detik(props.music?.outro),
+    props.isActionPreview,
+  );
   // the whole opening tune plays, sped up to fit, instead of being cut off at the end of the opening
   const introMusicRate = introMusicPlaybackRate(introMusicSeconds, introFrame);
   return {

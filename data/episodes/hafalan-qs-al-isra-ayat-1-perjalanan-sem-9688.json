@@ -1,0 +1,195 @@
+{
+  "id": "hafalan-qs-al-isra-ayat-1-perjalanan-sem-9688",
+  "created": "2026-12-10T04:55:52.466Z",
+  "modified": "2026-12-12T01:39:14.250Z",
+  "status": "needs_audio",
+  "idea": {
+    "title": "Hafalan QS Al-Isra Ayat 1: Perjalanan Semalam Rasulullah ﷺ | Menyambut Isra Mi'raj",
+    "series": "hafalan",
+    "age": "1-10",
+    "moralMessage": "Maha Suci Allah yang memperjalankan Rasulullah ﷺ dari Masjidil Haram ke Masjidil Aqsa dalam satu malam. Bagi Allah tidak ada yang mustahil. Mari kita cintai shalat, hadiah dari malam itu.",
+    "format": "short",
+    "reason": "Isra Mi'raj jatuh pada Selasa, 5 Januari 2027 dan menjadi libur nasional, jadi Shorts ini ditayangkan sekitar 1 Januari. Konten Isra Mi'raj untuk anak yang ada didominasi lagu bermusik ('Di Suatu Malam di Bulan Rajab', 4,7 rb views/hari) atau video 9–126 menit. Belum ada potongan ayat + arti yang pendek. Hafalan adalah format Shorts terkuat kita. Shorts ini juga bisa ditautkan ke video panjang 'Kenapa Shalat Lima Waktu? Hadiah dari Malam Isra Mi'raj' yang sudah tayang. Visual cukup langit malam, gurun, dan cahaya. Nabi tidak digambarkan.",
+    "references": [
+      "QS Al-Isra 17:1",
+      "https://www.viva.co.id/religi/1928796-ada-2-kali-libur-isra-miraj-di-2027-kok-bisa (Isra Mi'raj 1448 H = 5 Jan 2027)",
+      "https://www.youtube.com/watch?v=cA52zRaADTo (Lagu Isra Mi'raj, 4.724 views/hari, bermusik)",
+      "https://www.youtube.com/watch?v=rl0bD8hcUkI (Kabi Isra Miraj, 9,4 menit, 1.278 views/hari)"
+    ],
+    "type": "memorization",
+    "hook": "Ayat ini menceritakan perjalanan Rasulullah ﷺ dalam satu malam.",
+    "memorization": {
+      "surah": 17,
+      "surahName": "Al-Isra",
+      "verseFrom": 1,
+      "verseTo": 1,
+      "repetitions": 2,
+      "basmalah": true
+    }
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-12-10T04:55:52.466Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-11T03:32:05.155Z",
+      "by": "dashboard",
+      "message": "Mengambil teks surat"
+    },
+    {
+      "time": "2026-12-11T03:32:05.852Z",
+      "by": "orchestrator",
+      "message": "Mengambil teks Surat Al-Isra dari equran.id"
+    },
+    {
+      "time": "2026-12-11T03:32:05.965Z",
+      "by": "orchestrator",
+      "message": "Teks surat siap dicek pemilik channel"
+    },
+    {
+      "time": "2026-12-12T01:39:05.872Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-12T01:39:06.568Z",
+      "by": "sutradara",
+      "message": "Memilih latar sesuai arti ayat & menyusun metadata"
+    },
+    {
+      "time": "2026-12-12T01:39:08.435Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-12T01:39:13.700Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-12T01:39:14.250Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: baca surat dengan tiap ayat diulang 2x, jeda ±1 detik antar bacaan"
+    }
+  ],
+  "statusNote": "Siap direkam: baca surat dengan tiap ayat diulang 2x, jeda ±1 detik antar bacaan",
+  "memorization": {
+    "surahName": "Al-Isra'",
+    "surahMeaning": "Memperjalankan Malam Hari",
+    "verses": [
+      {
+        "number": 0,
+        "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "meaning": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang.",
+        "background": "night-sky",
+        "moods": [
+          "stars"
+        ]
+      },
+      {
+        "number": 1,
+        "arabic": "سُبْحٰنَ الَّذِيْٓ اَسْرٰى بِعَبْدِهٖ لَيْلًا مِّنَ الْمَسْجِدِ الْحَرَامِ اِلَى الْمَسْجِدِ الْاَقْصَا الَّذِيْ بٰرَكْنَا حَوْلَهٗ لِنُرِيَهٗ مِنْ اٰيٰتِنَاۗ اِنَّهٗ هُوَ السَّمِيْعُ الْبَصِيْرُ",
+        "latin": "Subḥānal-lażī asrā bi‘abdihī lailam minal-masjidil ḥarāmi ilal-masjidil-aqṣal-lażī bāraknā ḥaulahū linuriyahū min āyātinā, innahū huwas-samī‘ul-baṣīr(u).",
+        "meaning": "Maha Suci (Allah) yang telah memperjalankan hamba-Nya (Nabi Muhammad) pada malam hari dari Masjidilharam ke Masjidilaqsa yang telah Kami berkahi sekelilingnya agar Kami perlihatkan kepadanya sebagian tanda-tanda (kebesaran) Kami. Sesungguhnya Dia Maha Mendengar lagi Maha Melihat.",
+        "background": "night-sky",
+        "moods": [
+          "stars",
+          "light"
+        ]
+      }
+    ]
+  },
+  "script": {
+    "title": "Hafalan Surat Al-Isra' (ayat 1–1)",
+    "summary": "Surat ke-17 (Memperjalankan Malam Hari), 111 ayat. Tiap ayat dibaca 2x.",
+    "scenes": [
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "visualDirection": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang."
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Subḥānal-lażī asrā bi‘abdihī lailam minal-masjidil ḥarāmi ilal-masjidil-aqṣal-lażī bāraknā ḥaulahū linuriyahū min āyātinā, innahū huwas-samī‘ul-baṣīr(u).",
+        "visualDirection": "Maha Suci (Allah) yang telah memperjalankan hamba-Nya (Nabi Muhammad) pada malam hari dari Masjidilharam ke Masjidilaqsa yang telah Kami berkahi sekelilingnya agar Kami perlihatkan kepadanya sebagian tanda-tanda (kebesaran) Kami. Sesungguhnya Dia Maha Mendengar lagi Maha Melihat."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "translation": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang.",
+        "source": "Basmalah"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "سُبْحٰنَ الَّذِيْٓ اَسْرٰى بِعَبْدِهٖ لَيْلًا مِّنَ الْمَسْجِدِ الْحَرَامِ اِلَى الْمَسْجِدِ الْاَقْصَا الَّذِيْ بٰرَكْنَا حَوْلَهٗ لِنُرِيَهٗ مِنْ اٰيٰتِنَاۗ اِنَّهٗ هُوَ السَّمِيْعُ الْبَصِيْرُ",
+        "latin": "Subḥānal-lażī asrā bi‘abdihī lailam minal-masjidil ḥarāmi ilal-masjidil-aqṣal-lażī bāraknā ḥaulahū linuriyahū min āyātinā, innahū huwas-samī‘ul-baṣīr(u).",
+        "translation": "Maha Suci (Allah) yang telah memperjalankan hamba-Nya (Nabi Muhammad) pada malam hari dari Masjidilharam ke Masjidilaqsa yang telah Kami berkahi sekelilingnya agar Kami perlihatkan kepadanya sebagian tanda-tanda (kebesaran) Kami. Sesungguhnya Dia Maha Mendengar lagi Maha Melihat.",
+        "source": "QS. Al-Isra': 1"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 10,
+    "notes": [
+      "Teks diambil otomatis dari equran.id (Kemenag RI), tidak ditulis AI."
+    ],
+    "humanCheck": [
+      "Cocokkan teks Arab & harakat dengan mushaf kamu.",
+      "Pastikan rentang ayat sesuai yang ingin dihafalkan."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Bismillāhir-raḥmānir-raḥīm(i).",
+      "background": "night-sky",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "meaning": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Subḥānal-lażī asrā bi‘abdihī lailam minal-masjidil ḥarāmi ilal-masjidil-aqṣal-lażī bāraknā ḥaulahū linuriyahū min āyātinā, innahū huwas-samī‘ul-baṣīr(u).",
+      "background": "night-sky",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "سُبْحٰنَ الَّذِيْٓ اَسْرٰى بِعَبْدِهٖ لَيْلًا مِّنَ الْمَسْجِدِ الْحَرَامِ اِلَى الْمَسْجِدِ الْاَقْصَا الَّذِيْ بٰرَكْنَا حَوْلَهٗ لِنُرِيَهٗ مِنْ اٰيٰتِنَاۗ اِنَّهٗ هُوَ السَّمِيْعُ الْبَصِيْرُ",
+        "latin": "Subḥānal-lażī asrā bi‘abdihī lailam minal-masjidil ḥarāmi ilal-masjidil-aqṣal-lażī bāraknā ḥaulahū linuriyahū min āyātinā, innahū huwas-samī‘ul-baṣīr(u).",
+        "meaning": "Maha Suci (Allah) yang telah memperjalankan hamba-Nya (Nabi Muhammad) pada malam hari dari Masjidilharam ke Masjidilaqsa yang telah Kami berkahi sekelilingnya agar Kami perlihatkan kepadanya sebagian tanda-tanda (kebesaran) Kami. Sesungguhnya Dia Maha Mendengar lagi Maha Melihat."
+      }
+    }
+  ],
+  "metadata": {
+    "title": "Hafalan Al-Isra' Ayat 1 untuk Anak | Perjalanan Satu Malam",
+    "description": "Yuk hafalan Surat Al-Isra' ayat 1 bersama, diulang 2x! Ayat ini menceritakan Allah memperjalankan Rasulullah ﷺ pada malam hari dari Masjidil Haram ke Masjidil Aqsa (QS. Al-Isra' [17]: 1; teks & terjemah Kemenag RI via equran.id).\n#Shorts #HafalanSurat #CeritaIslamiAnak",
+    "tags": [
+      "hafalan al isra ayat 1",
+      "surat al isra ayat 1 untuk anak",
+      "hafalan surat anak",
+      "isra miraj untuk anak",
+      "murojaah anak muslim",
+      "belajar quran anak",
+      "hafalan quran anak",
+      "shorts islami anak",
+      "cerita islami anak"
+    ],
+    "thumbnailText": "Al-Isra' Ayat 1"
+  }
+}

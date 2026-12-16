@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { FPS, FORMAT_SPEC } from './constants.ts';
-import { audibleSeconds, introMusicPlaybackRate, introOutroFrames } from './timing.ts';
+import { audibleSeconds, introMusicPlaybackRate, introOutroFrames, openingAndClosingFrames } from './timing.ts';
 
 describe('introOutroFrames', () => {
   it('caps the opening of a regular video at its maximum length when the music is longer', () => {
@@ -9,6 +9,16 @@ describe('introOutroFrames', () => {
 
   it('uses the default opening length when there is no music', () => {
     expect(introOutroFrames('standard').intro).toBe(FORMAT_SPEC.standard.introSeconds * FPS);
+  });
+});
+
+describe('openingAndClosingFrames', () => {
+  it('has no opening or closing for a new action sample clip, even with music', () => {
+    expect(openingAndClosingFrames('standard', 4, 8, true)).toEqual({ intro: 0, outro: 0 });
+  });
+
+  it('keeps the usual opening and closing for an episode', () => {
+    expect(openingAndClosingFrames('standard', 4, 8)).toEqual(introOutroFrames('standard', 4, 8));
   });
 });
 
@@ -44,5 +54,12 @@ describe('audibleSeconds', () => {
 
   it('returns 0 for a silent track', () => {
     expect(audibleSeconds([[0, 0.0001, 0]], SAMPLE_RATE)).toBe(0);
+  });
+});
+
+describe('closing of a standard video', () => {
+  it('lasts long enough for a YouTube end screen (at least 5 seconds)', () => {
+    const YOUTUBE_END_SCREEN_MIN_SECONDS = 5;
+    expect(introOutroFrames('standard').outro).toBeGreaterThanOrEqual(YOUTUBE_END_SCREEN_MIN_SECONDS * FPS);
   });
 });

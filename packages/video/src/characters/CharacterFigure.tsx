@@ -7,8 +7,14 @@ import { Mamas } from './Mamas';
 import { Mochi } from './Mochi';
 import { Friend } from './Friend';
 import { cravingHop } from './craving';
-import { shoutMouth, startleJump, startleTremble } from './reactions';
+import { tiptoeLift } from './pointingAtSky';
+import { waveTiptoeLift } from './wavingGoodbye';
+import { handshakeLean } from './shakingHands';
+import { shoutMouth, startleJump } from './reactions';
 import { sobBounce } from './emotion';
+import { Sofa } from './Sofa';
+import { SideSwingPicture } from './SideSwing';
+import { MotherBesideDesk, StudyDesk } from './DuckingDesk';
 
 /** Cara karakter muncul di adegan. */
 export type Entrance = 'kiri' | 'kanan' | 'muncul' | 'ada';
@@ -40,6 +46,8 @@ interface Props {
   actionStart?: number;
   /** someone else is talking: a happy child listens keenly instead of hopping */
   listening?: boolean;
+  /** shaking hands: the side the other child stands on (-1 screen left, 1 screen right) */
+  handshakeSide?: -1 | 1;
 }
 
 const SEED: Record<KarakterId, number> = { mamas: 1, mother: 2, mochi: 3, friend: 4 };
@@ -62,11 +70,16 @@ export const CharacterFigure: React.FC<Props> = ({
   reach,
   actionStart = 0,
   listening = false,
+  handshakeSide = 1,
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const f = frame + offset;
   const seed = SEED[id] ?? 0;
+  // pushing or tugging the swing, Mamas, Ali and the swing are one side-view picture
+  const swingPicture = id === 'mamas' && (action === 'tugging-swing-rope' || action === 'pushing-swing') ? action : undefined;
+  // ducking under the desk, the desk and Mother kneeling beside it are drawn with Mamas
+  const underDesk = id === 'mamas' && action === 'ducking-under-desk';
   const cara: Entrance = diam ? 'ada' : masuk;
 
   // --- masuk: berjalan dari sisi layar atau pop dengan pegas
@@ -112,12 +125,16 @@ export const CharacterFigure: React.FC<Props> = ({
     }
     // can't wait to eat: quick little hops
     if (action === 'craving') naik += cravingHop(f);
+    // pointing at the sky: up on tiptoe, bobbing softly with joy
+    if (action === 'pointing-at-sky') naik += tiptoeLift(frame - actionStart, f);
+    // waving goodbye: up on tiptoe, bobbing cheerfully with the wave
+    if (action === 'waving-goodbye') naik += waveTiptoeLift(frame - actionStart);
     // crying: the shoulders jerk with every sob
     naik += sobBounce(expression, f);
     // fright: a jump the moment it happens, then trembling
     if (action === 'startled') {
+      // a quick jump, then still: no shivering
       naik += startleJump(frame - actionStart);
-      geserMasuk += startleTremble(frame - actionStart);
     }
     if ((id === 'mamas' || id === 'friend') && expression === 'happy' && !bicara && !action && !listening) {
       const p = (f % 50) / 50;
@@ -130,6 +147,8 @@ export const CharacterFigure: React.FC<Props> = ({
       }
     }
   }
+  // shaking hands: the whole body leans a little towards the friend, pivoting on the feet
+  const lean = action === 'shaking-hands' ? handshakeLean(frame - actionStart, handshakeSide) : 0;
   const sy = (1 + napas * 0.01 + tekanBicara + regang) * skalaMuncul;
   const sx = (1 - napas * 0.006 + tekanBicara * 0.5 - regang * 0.6) * skalaMuncul;
 
@@ -149,6 +168,7 @@ export const CharacterFigure: React.FC<Props> = ({
     reach,
     actionFrames: frame - actionStart,
     listening,
+    handshakeSide,
   };
 
   return (
@@ -162,13 +182,21 @@ export const CharacterFigure: React.FC<Props> = ({
         transform: `translateX(${geserMasuk}px)`,
       }}
     >
-      <ellipse cx={120} cy={392} rx={(78 + napas * 2) * (1 - naik / 120)} ry={10} fill="rgba(0,0,0,0.15)" />
-      <g transform={`translate(${goyang} ${-naik}) translate(120 392) scale(${sx} ${sy}) translate(-120 -392)`}>
-        {id === 'mamas' && <Mamas {...rig} />}
+      {swingPicture ? (
+        <SideSwingPicture action={swingPicture} elapsed={frame - actionStart} id={`ayunan-${id}`} />
+      ) : (
+        <ellipse cx={120} cy={392} rx={(78 + napas * 2) * (1 - naik / 120)} ry={10} fill="rgba(0,0,0,0.15)" />
+      )}
+      {underDesk && <StudyDesk />}
+      <g transform={`translate(${goyang} ${-naik}) rotate(${lean} 120 392) translate(120 392) scale(${sx} ${sy}) translate(-120 -392)`}>
+        {id === 'mamas' && !swingPicture && <Mamas {...rig} />}
         {id === 'mother' && <Mother {...rig} />}
         {id === 'mochi' && <Mochi {...rig} />}
         {id === 'friend' && <Friend {...rig} />}
       </g>
+      {/* outside the body's sway, so the sofa stays still in front of the hiding cat */}
+      {action === 'hiding-behind-sofa' && <Sofa />}
+      {underDesk && <MotherBesideDesk rig={rig} />}
     </svg>
   );
 };

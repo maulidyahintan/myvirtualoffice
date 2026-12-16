@@ -2,8 +2,11 @@ import React, { useId } from 'react';
 import type { Expression } from '@kantor/shared/types';
 import type { Mouth } from './motion';
 import { faceMood, isKeenListener, lipQuiver, tearDrop } from './emotion';
+import { useFaceless } from './looks';
 
 const TEAR_COLOR = '#8EC5F0';
+/** Sulking: the inner ends of the brows come down this far (face units). */
+const POUT_BROW_DROP_PX = 5;
 
 /**
  * Face gaya chibi lembut untuk Mamas & Mother: mata besar dengan iris gelap
@@ -34,8 +37,11 @@ export const Face: React.FC<{
   frame?: number;
   /** someone else is talking: a happy face listens keenly */
   listening?: boolean;
-}> = ({ expression, gaya, kulit, tutup, mulut, bicara, lihatX, lihatY, alisNaik, starEyes = false, lickLips = 0, frame = 0, listening = false }) => {
+  /** sulking: brows drawn down at the middle and a small, firm frown */
+  pout?: boolean;
+}> = ({ expression, gaya, kulit, tutup, mulut, bicara, lihatX, lihatY, alisNaik, starEyes = false, lickLips = 0, frame = 0, listening = false, pout = false }) => {
   const uid = useId().replace(/:/g, '');
+  const faceless = useFaceless();
   const anak = gaya === 'anak';
   const mataX = anak ? 31 : 22;
   const mataY = anak ? 12 : 4;
@@ -163,7 +169,7 @@ export const Face: React.FC<{
     const y = mataY - ry - (anak ? 17 : 14) - naik;
     const w = 9;
     // sedih: ujung dalam terangkat (wajah memelas, bukan marah)
-    const dalamNaik = mood.browInnerLift;
+    const dalamNaik = pout ? -POUT_BROW_DROP_PX : mood.browInnerLift;
     const dx = kiri ? 1 : -1; // arah ke tengah wajah
     const xDalam = x + dx * w;
     const xLuar = x - dx * w;
@@ -203,6 +209,11 @@ export const Face: React.FC<{
   } else if (mulut.buka > 0.06) {
     const w = (mulut.bulat ? 6.5 : 10.5) * (anak ? 1 : 0.85);
     isiMulut = mulutTerbuka(w, 4 + mulut.buka * (anak ? 13 : 10));
+  } else if (pout) {
+    // sulking: a small firm frown, the lips pressed together
+    isiMulut = (
+      <path d={`M-7 ${mulutY + 4} Q0 ${mulutY - 3} 7 ${mulutY + 4}`} stroke="#B05050" strokeWidth={3.4} fill="none" strokeLinecap="round" />
+    );
   } else if (keen) {
     // listening keenly: a small, open smile
     isiMulut = mulutTerbuka(anak ? 8 : 7, anak ? 7 : 6);
@@ -236,6 +247,37 @@ export const Face: React.FC<{
     isiMulut = <path d={`M-8 ${mulutY} Q0 ${mulutY + 7} 8 ${mulutY}`} stroke="#B05050" strokeWidth={3.2} fill="none" strokeLinecap="round" />;
   }
 
+  const cheeks = (
+    <>
+      <ellipse cx={-mataX - (anak ? 8 : 6)} cy={mataY + (anak ? 30 : 24)} rx={anak ? 24 : 17} ry={anak ? 16 : 11} fill={`url(#pipi-${uid})`} />
+      <ellipse cx={mataX + (anak ? 8 : 6)} cy={mataY + (anak ? 30 : 24)} rx={anak ? 24 : 17} ry={anak ? 16 : 11} fill={`url(#pipi-${uid})`} />
+    </>
+  );
+  const cheekGradient = (
+    <radialGradient id={`pipi-${uid}`}>
+      <stop offset="0" stopColor="#FF7F86" stopOpacity="0.55" />
+      <stop offset="1" stopColor="#FF7F86" stopOpacity="0" />
+    </radialGradient>
+  );
+  // faceless (the channel's default): no eyes, nose or mouth, only rosy cheeks
+  if (faceless) {
+    return (
+      <g transform={`translate(${lihatX * 5} ${lihatY * 2})`}>
+        <defs>{cheekGradient}</defs>
+        {cheeks}
+        {/* crying stays readable without eyes: tears dropping down both cheeks */}
+        {mood.tearStreams
+          ? [-1, 1].flatMap((side) =>
+              [0, 1].map((i) => {
+                const drop = tearDrop(frame, i + (side > 0 ? 1 : 0));
+                return <ellipse key={`${side}-${i}`} cx={side * (mataX + rx * 0.4)} cy={mataY + drop.y} rx={4.5} ry={6} fill={TEAR_COLOR} opacity={drop.opacity} />;
+              }),
+            )
+          : null}
+      </g>
+    );
+  }
+
   return (
     <g transform={`translate(${lihatX * 5} ${lihatY * 2})`}>
       <defs>
@@ -244,14 +286,10 @@ export const Face: React.FC<{
           <stop offset="0.5" stopColor={anak ? '#3E2216' : '#48281A'} />
           <stop offset="1" stopColor="#140A06" />
         </radialGradient>
-        <radialGradient id={`pipi-${uid}`}>
-          <stop offset="0" stopColor="#FF7F86" stopOpacity="0.55" />
-          <stop offset="1" stopColor="#FF7F86" stopOpacity="0" />
-        </radialGradient>
+        {cheekGradient}
       </defs>
       {/* pipi merona lebar */}
-      <ellipse cx={-mataX - (anak ? 8 : 6)} cy={mataY + (anak ? 30 : 24)} rx={anak ? 24 : 17} ry={anak ? 16 : 11} fill={`url(#pipi-${uid})`} />
-      <ellipse cx={mataX + (anak ? 8 : 6)} cy={mataY + (anak ? 30 : 24)} rx={anak ? 24 : 17} ry={anak ? 16 : 11} fill={`url(#pipi-${uid})`} />
+      {cheeks}
       {mata(-mataX, true)}
       {mata(mataX, false)}
       {alis(-mataX, true)}

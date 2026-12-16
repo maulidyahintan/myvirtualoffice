@@ -1,0 +1,551 @@
+{
+  "id": "kenapa-rasulullah-minum-dengan-tiga-kali-48bc",
+  "created": "2026-12-11T01:44:14.034Z",
+  "modified": "2026-12-16T04:22:14.523Z",
+  "status": "scheduled",
+  "idea": {
+    "title": "Kenapa Rasulullah ﷺ Minum dengan Tiga Kali Napas?",
+    "series": "kenapa-ya",
+    "age": "7-10",
+    "moralMessage": "Minum pelan-pelan dengan tiga kali napas, dan napasnya di luar gelas. Ini sunnah yang membuat minum lebih nikmat dan menyehatkan.",
+    "format": "short",
+    "reason": "Satu adab yang bisa selesai di bawah 60 detik dan menjawab pertanyaan 'kenapa', sesuai seri Kenapa Ya. Adab makan dan minum belum banyak kita bahas. Ide 'makanan tidak boleh ditiup' masih berstatus idea, jadi dua episode ini bisa jadi pasangan. Shorts adab dengan hook pertanyaan sedang ramai: 'Anak Kecil Boleh Jadi Imam?' 89 ribu views/hari.",
+    "references": [
+      "HR. Muslim no. 2028 – Anas: Rasulullah ﷺ bernapas tiga kali saat minum, beliau bersabda itu lebih menghilangkan dahaga, lebih sehat, dan lebih nikmat",
+      "HR. al-Bukhari no. 153 & Muslim no. 267 – larangan bernapas di dalam bejana",
+      "Pembanding: Anak Kecil Boleh Jadi Imam? – https://www.youtube.com/watch?v=WPclPStvJOI"
+    ],
+    "hook": "Kenapa Rasulullah ﷺ minum pakai tiga kali napas?"
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-12-11T01:44:14.034Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-11T03:32:00.859Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-11T03:32:01.542Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-11T03:32:24.719Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-11T03:32:25.219Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-11T03:33:01.522Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-11T03:33:01.942Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-14T14:12:31.353Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-14T14:12:33.190Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-14T14:12:40.585Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-14T14:12:45.609Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-14T14:12:46.168Z",
+      "by": "sutradara",
+      "message": "Adegan 3 butuh aksi baru \"sipping-with-three-breaths\" (Ibu memegang gelas air, minum seteguk pelan, lalu menjauhkan gelas dari mulut dan menarik napas di luar gelas; diulang tiga kali dengan tenang.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-14T14:12:46.169Z",
+      "by": "sutradara",
+      "message": "Adegan 4 butuh aksi baru \"sipping-with-three-breaths\" (Mamas memegang gelas air dengan dua tangan, minum seteguk, lalu menjauhkan gelas dari mulut dan menghela napas 'hah' di luar gelas; diulang tiga kali, lalu tersenyum lega.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-14T14:12:46.170Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-14T14:12:56.164Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-14T14:12:57.994Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 4 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-14T14:13:26.327Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/4)"
+    },
+    {
+      "time": "2026-12-14T14:13:58.878Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/4)"
+    },
+    {
+      "time": "2026-12-14T14:14:33.558Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/4)"
+    },
+    {
+      "time": "2026-12-14T14:14:52.526Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (4/4)"
+    },
+    {
+      "time": "2026-12-14T14:14:52.526Z",
+      "by": "pengisi-suara",
+      "message": "4 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-12-15T10:01:46.297Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-15T10:01:46.976Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-15T10:02:18.108Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-16T04:21:54.075Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-16 18:30"
+    },
+    {
+      "time": "2026-12-16T04:21:55.011Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-16T04:22:00.630Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-12-16T04:22:00.630Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-16T11:30:00.000Z"
+    },
+    {
+      "time": "2026-12-16T04:22:00.632Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-12-16T04:22:14.523Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-12-16T11:30:00.000Z: https://www.facebook.com/reel/1190487036729557"
+    }
+  ],
+  "statusNote": "Terjadwal tayang 2026-12-16T11:30:00.000Z",
+  "script": {
+    "title": "Kenapa Rasulullah ﷺ Minum dengan Tiga Kali Napas?",
+    "summary": "Mamas penasaran kenapa Nabi minum dengan tiga kali napas. Ibu menjelaskan sabda Rasulullah ﷺ bahwa cara ini lebih menghilangkan haus, lebih sehat, dan lebih nikmat. Ibu juga mengajarkan caranya: napasnya di luar gelas, bukan di dalam gelas. Mamas langsung mencobanya, sementara Mochi menirunya dengan lucu.",
+    "scenes": [
+      {
+        "type": "question",
+        "speaker": "mamas",
+        "narration": "Kenapa Nabi kita minum pakai tiga kali napas?",
+        "visualDirection": "Dapur siang hari, Mamas memegang gelas air dengan wajah penasaran, Mochi duduk di kursi sebelahnya."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Kata Rasulullah shallallahu 'alaihi wa sallam, cara ini lebih menghilangkan haus. Lebih sehat. Lebih nikmat juga.",
+        "visualDirection": "Dapur, Ibu berjongkok di samping Mamas sambil tersenyum lembut, cahaya siang yang hangat masuk dari jendela."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Caranya, minum seteguk, lalu jauhkan gelas. Tarik napas di luar gelas. Ulangi tiga kali. Jangan bernapas di dalam gelas, ya.",
+        "visualDirection": "Dapur, Ibu memperagakan minum seteguk lalu menjauhkan gelas dari mulut, sementara Mamas memperhatikan dengan saksama."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Glek... hah. Glek... hah. Glek... alhamdulillah! Pelan-pelan, tiga napas, ya!",
+        "visualDirection": "Dapur, Mamas minum dengan tiga kali tegukan sambil menjauhkan gelas tiap kali bernapas, Mochi ikut menjilat air di mangkuknya pelan-pelan lalu berhenti seperti sedang menirunya."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "hadits",
+        "arabicText": "كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَتَنَفَّسُ فِي الشَّرَابِ ثَلاَثًا وَيَقُولُ: إِنَّهُ أَرْوَى وَأَبْرَأُ وَأَمْرَأُ",
+        "latin": "Kāna Rasūlullāhi ṣallallāhu 'alaihi wa sallam yatanaffasu fisy-syarābi ṡalāṡan, wa yaqūlu: innahu arwā wa abra'u wa amra'u.",
+        "translation": "Rasulullah ﷺ biasa bernapas tiga kali ketika minum (di luar bejana), dan beliau bersabda: 'Sesungguhnya cara ini lebih menghilangkan dahaga, lebih menyehatkan, dan lebih nikmat.'",
+        "source": "HR. Muslim no. 2028, dari Anas bin Malik radhiyallahu 'anhu (lihat juga HR. al-Bukhari no. 5631)"
+      },
+      {
+        "type": "hadits",
+        "arabicText": "إِذَا شَرِبَ أَحَدُكُمْ فَلاَ يَتَنَفَّسْ فِي الإِنَاءِ",
+        "latin": "Iżā syariba aḥadukum falā yatanaffas fil-inā'.",
+        "translation": "Apabila salah seorang dari kalian minum, janganlah ia bernapas di dalam bejana (gelas).",
+        "source": "HR. al-Bukhari no. 153 dan Muslim no. 267, dari Abu Qatadah radhiyallahu 'anhu"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Scene 1 & 2 (visualDirection): hapus 'wajah penasaran' dan 'tersenyum lembut' karena tokoh tidak berwajah. Ganti dengan gestur tubuh, misalnya scene 1: 'kepala sedikit dimiringkan, tangan menggaruk peci'; scene 2: 'sikap tubuh lembut, tangan di bahu Mamas'.",
+      "Scene 1, 3, 4 (visualDirection): tulis bahwa Mamas dan Ibu minum sambil duduk dan memakai tangan kanan, supaya visualnya tidak bertentangan dengan adab minum lain.",
+      "Opsional scene 4: tambahkan 'Bismillah' sebelum tegukan pertama (1 kata, total tetap ≤ 65 kata).",
+      "Scene 4: cek hasil suara AI untuk 'Glek... hah'. Kalau janggal, ganti dengan efek suara tegukan dan napas yang lembut.",
+      "Hook sudah baik: 8 kata, pertanyaan 'kenapa', dan langsung dijawab di scene 2. Tidak perlu diubah.",
+      "Tidak ada lafaz Arab yang dibacakan, jadi aturan pemisahan bacaan Arab terpenuhi. Tidak ada ayat Al-Qur'an, jadi aturan pembicara mamas tidak berlaku."
+    ],
+    "humanCheck": [
+      "Hadits 1: HR. Muslim no. 2028 dari Anas bin Malik. Teks: 'كان رسول الله ﷺ يتنفس في الشراب ثلاثا ويقول: إنه أروى وأبرأ وأمرأ'. Cocokkan teks Arab, latin, terjemah, dan nomornya.",
+      "Rujukan 'lihat juga HR. al-Bukhari no. 5631': versi Bukhari menyebut 'dua atau tiga kali' tanpa lafaz 'arwā wa abra'u wa amra'u'. Pastikan hanya ditulis sebagai rujukan tambahan, bukan sumber teks yang dikutip.",
+      "Hadits 2: HR. al-Bukhari no. 153 dan Muslim no. 267 dari Abu Qatadah. Teks: 'إذا شرب أحدكم فلا يتنفس في الإناء' (potongan awal hadits yang lebih panjang). Verifikasi nomor dan lafaznya.",
+      "Terjemah 'abra'' sebagai 'lebih menyehatkan' (lebih tepatnya 'lebih menyelamatkan dari penyakit'). Pastikan judul atau deskripsi tidak menjadikannya klaim medis.",
+      "Pastikan sumber hadits ditampilkan sebagai teks di layar atau deskripsi, karena narasi hanya menyebut 'Kata Rasulullah ﷺ'.",
+      "Pastikan arahan visual 'wajah penasaran' dan 'tersenyum' sudah diganti dengan gestur tubuh, sesuai aturan tokoh tanpa wajah."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "question",
+      "speaker": "mamas",
+      "narration": "Kenapa Nabi kita minum pakai tiga kali napas?",
+      "background": "kitchen",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "screenText": "Minum tiga napas?",
+      "voiceTone": "penasaran dan polos",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "milk-glass"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mochi",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Kata Rasulullah shallallahu 'alaihi wa sallam, cara ini lebih menghilangkan haus. Lebih sehat. Lebih nikmat juga.",
+      "background": "kitchen",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Sehat dan nikmat",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders",
+          "at": "Kata Rasulullah"
+        },
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "milk-glass"
+        },
+        {
+          "character": "mochi",
+          "action": "grooming-tail"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        },
+        {
+          "character": "mochi",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Caranya, minum seteguk, lalu jauhkan gelas. Tarik napas di luar gelas. Ulangi tiga kali. Jangan bernapas di dalam gelas, ya.",
+      "background": "kitchen",
+      "characters": [
+        "mother",
+        "mamas"
+      ],
+      "expression": "happy",
+      "screenText": "Napas di luar",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding",
+          "heldItem": "milk-glass"
+        },
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "milk-glass"
+        }
+      ],
+      "requestedAction": {
+        "name": "sipping-with-three-breaths",
+        "character": "mother",
+        "description": "Ibu memegang gelas air, minum seteguk pelan, lalu menjauhkan gelas dari mulut dan menarik napas di luar gelas; diulang tiga kali dengan tenang."
+      },
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Jangan bernapas"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Glek... hah. Glek... hah. Glek... alhamdulillah! Pelan-pelan, tiga napas, ya!",
+      "background": "kitchen",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Tiga napas!",
+      "voiceTone": "riang dan lega",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "milk-glass"
+        },
+        {
+          "character": "mochi",
+          "action": "drinking-from-bowl"
+        }
+      ],
+      "requestedAction": {
+        "name": "sipping-with-three-breaths",
+        "character": "mamas",
+        "description": "Mamas memegang gelas air dengan dua tangan, minum seteguk, lalu menjauhkan gelas dari mulut dan menghela napas 'hah' di luar gelas; diulang tiga kali, lalu tersenyum lega."
+      },
+      "moods": [
+        {
+          "character": "mochi",
+          "expression": "calm"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Kenapa Rasulullah ﷺ Minum dengan Tiga Kali Napas?",
+    "description": "Kenapa Rasulullah ﷺ minum dengan tiga kali napas? Ibu menjelaskan bahwa cara ini lebih menghilangkan haus, lebih sehat, dan lebih nikmat, asal napasnya di luar gelas (HR. Muslim no. 2028; HR. al-Bukhari no. 153).\n#Shorts #AdabMinum #CeritaIslamiAnak",
+    "tags": [
+      "adab minum dalam islam",
+      "minum tiga kali napas",
+      "sunnah minum untuk anak",
+      "cara minum Rasulullah",
+      "jangan bernapas di dalam gelas",
+      "cerita islami anak",
+      "kenapa ya",
+      "shorts islami anak",
+      "belajar adab anak muslim"
+    ],
+    "thumbnailText": "Minum Tiga Napas?"
+  },
+  "audioPerScene": [
+    "audio/kenapa-rasulullah-minum-dengan-tiga-kali-48bc-adegan-1-ai-mxncrwdy.wav",
+    "audio/kenapa-rasulullah-minum-dengan-tiga-kali-48bc-adegan-2-ai-mxncsli5.wav",
+    "audio/kenapa-rasulullah-minum-dengan-tiga-kali-48bc-adegan-3-ai-mxnctc9h.wav",
+    "audio/kenapa-rasulullah-minum-dengan-tiga-kali-48bc-adegan-4-ai-mxnctqwd.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/kenapa-rasulullah-minum-dengan-tiga-kali-48bc-adegan-1-ai-mxncrwdy.wav": "gemini-2.5-flash-preview-tts",
+    "audio/kenapa-rasulullah-minum-dengan-tiga-kali-48bc-adegan-2-ai-mxncsli5.wav": "gemini-2.5-flash-preview-tts",
+    "audio/kenapa-rasulullah-minum-dengan-tiga-kali-48bc-adegan-3-ai-mxnctc9h.wav": "gemini-2.5-flash-preview-tts",
+    "audio/kenapa-rasulullah-minum-dengan-tiga-kali-48bc-adegan-4-ai-mxnctqwd.wav": "gemini-2.5-flash-preview-tts"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/kenapa-rasulullah-minum-dengan-tiga-kali-48bc-gabung.wav",
+  "render": {
+    "video": "kenapa-rasulullah-minum-dengan-tiga-kali-48bc.mp4",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 9.3,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.363625,
+              "end": 2.779521
+            }
+          ],
+          "seconds": 5.7
+        }
+      },
+      {
+        "start": 9.3,
+        "duration": 13.1,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 4.048021,
+              "end": 4.775625
+            },
+            {
+              "start": 5.839167,
+              "end": 6.3725
+            },
+            {
+              "start": 8.388146,
+              "end": 9.136771
+            },
+            {
+              "start": 10.358521,
+              "end": 10.891958
+            }
+          ],
+          "seconds": 12.49
+        }
+      },
+      {
+        "start": 22.4,
+        "duration": 15.8,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.300396,
+              "end": 1.754771
+            },
+            {
+              "start": 5.848667,
+              "end": 6.729604
+            },
+            {
+              "start": 9.156208,
+              "end": 9.628937
+            },
+            {
+              "start": 11.444062,
+              "end": 12.404958
+            }
+          ],
+          "seconds": 15.21
+        }
+      },
+      {
+        "start": 38.2,
+        "duration": 14.2,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0.957667,
+              "end": 1.631479
+            },
+            {
+              "start": 2.251167,
+              "end": 3.102562
+            },
+            {
+              "start": 3.858646,
+              "end": 4.563042
+            },
+            {
+              "start": 5.167417,
+              "end": 5.928562
+            },
+            {
+              "start": 6.505458,
+              "end": 7.259896
+            },
+            {
+              "start": 8.766042,
+              "end": 9.599687
+            },
+            {
+              "start": 12.171042,
+              "end": 12.599604
+            }
+          ],
+          "seconds": 12.6
+        }
+      }
+    ],
+    "time": "2026-12-15T10:02:18.107Z"
+  },
+  "selectedSchedule": "2026-12-16T11:30:00.000Z",
+  "youtube": {
+    "videoId": "ZQ7ElIdeIOo",
+    "url": "https://www.youtube.com/watch?v=ZQ7ElIdeIOo",
+    "publishTime": "2026-12-16T11:30:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
+  },
+  "facebook": {
+    "videoId": "1190487036729557",
+    "url": "https://www.facebook.com/reel/1190487036729557",
+    "kind": "reel",
+    "publishTime": "2026-12-16T11:30:00.000Z",
+    "pageId": "1383005048238430"
+  }
+}

@@ -1,0 +1,1743 @@
+{
+  "id": "janji-main-bola-batal-kenapa-ya-kita-bil-c2f9",
+  "created": "2026-11-21T00:33:27.912Z",
+  "modified": "2026-12-16T04:46:21.546Z",
+  "status": "scheduled",
+  "idea": {
+    "title": "Janji Main Bola Batal! Kenapa Ya Kita Bilang \"Insya Allah\"?",
+    "series": "kenapa-ya",
+    "age": "7-10",
+    "moralMessage": "Mengucap \"Insya Allah\" artinya kita sungguh-sungguh berniat menepati janji dan menyerahkan hasilnya kepada Allah. Kata ini bukan alasan untuk ingkar janji. Dalil: QS Al-Kahfi ayat 23–24 (jangan berkata 'aku akan melakukannya besok' kecuali dengan 'Insya Allah'), dan hadits tanda munafik 'jika berjanji ia mengingkari' (HR. al-Bukhari no. 33, Muslim no. 59). Konflik: Ali janji datang main bola, lalu tidak datang tanpa kabar. Mamas kecewa. Ibu menjelaskan, lalu Ali datang meminta maaf. Penutup: ajakan menepati janji dan doa.",
+    "format": "standard",
+    "reason": "Video Kabi 'Kenapa Insya Allah Terus? Bica Kecewa Karena Janji Batal' mendapat 10.097 views/hari (430 ribu dalam 6 minggu). Video lain berbahasa Indonesia untuk topik ini hanya 2–177 views/hari, jadi celahnya jelas. Tema ini belum ada di daftar episode kita. Konflik Mamas lawan Ali sesuai profil Ali ('kadang berbeda pendapat'). Latar: yard, playground, living-room.",
+    "references": [
+      "https://www.youtube.com/watch?v=iZ5OogE2_zA",
+      "https://www.youtube.com/watch?v=h1ANLg7oZ_I",
+      "https://www.youtube.com/watch?v=iGxlNgPg51k",
+      "QS Al-Kahfi 18:23-24",
+      "HR. al-Bukhari no. 33; Muslim no. 59"
+    ]
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-11-21T00:33:27.912Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-11-27T10:27:19.518Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-11-27T10:27:21.299Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-11-27T10:27:23.367Z",
+      "by": "tulis",
+      "message": "Agen penulis tidak mengembalikan JSON: You've hit your session limit · resets 6pm (Asia/Jakarta)"
+    },
+    {
+      "time": "2026-11-28T23:34:08.406Z",
+      "by": "pemilik",
+      "message": "Dipulihkan"
+    },
+    {
+      "time": "2026-11-28T23:34:12.205Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-11-28T23:34:13.316Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-11-28T23:35:37.895Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-28T23:35:38.435Z",
+      "by": "penulis",
+      "message": "Bacaan Arab masih bercampur kalimat Indonesia di scene 9 — dipisahkan"
+    },
+    {
+      "time": "2026-11-28T23:35:38.436Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-11-28T23:36:17.976Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-28T23:36:18.359Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-11-28T23:36:53.310Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-28T23:36:53.827Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-02T12:19:58.447Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 3 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-02T12:20:30.985Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 10 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-02T12:20:56.051Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-02T12:20:57.369Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-02T12:21:13.777Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-02T12:21:51.875Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-02T12:21:52.300Z",
+      "by": "sutradara",
+      "message": "Adegan 3 butuh aksi baru \"chasing-ball-and-rolling\" (Mochi berlari mengejar bola yang menggelinding pelan, lalu kakinya tergelincir di rumput sehingga ia berguling lucu satu kali, kemudian duduk tegak lagi sambil menggeleng-gelengkan kepala.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-02T12:21:52.301Z",
+      "by": "sutradara",
+      "message": "Adegan 13 butuh aksi baru \"pouncing-on-ball\" (Mochi tiba-tiba melompat ringan ke atas bola di dekat pintu, berusaha berdiri di atasnya, bola bergulir pelan sehingga Mochi oleng lucu lalu turun dan duduk di sampingnya sambil mengibaskan ekor.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-02T12:21:52.301Z",
+      "by": "sutradara",
+      "message": "Adegan 16 butuh aksi baru \"putting-toys-in-box\" (Mamas berjongkok memungut mainan (mobil, balok, gajah kayu) dari lantai satu per satu lalu memasukkannya dengan rapi ke kotak mainan, kemudian menutup kotaknya dan berdiri tersenyum puas.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-02T12:21:52.303Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-02T23:54:06.104Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-02T23:54:10.514Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 14 adegan dengan suara AI gratis (adegan 7, 15 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-02T23:54:10.548Z",
+      "by": "pengisi-suara",
+      "message": "0 adegan diisi suara AI · berhenti: Jatah suara AI gratis hari ini sudah habis (±10 adegan per model per hari); terisi lagi hari ini pukul 15.00 WIB (±8 jam 6 menit lagi) · rekam sendiri adegan 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16"
+    },
+    {
+      "time": "2026-12-03T11:11:33.671Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-03T11:11:34.387Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 14 adegan dengan suara AI gratis (adegan 7, 15 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-03T11:11:41.867Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/14)"
+    },
+    {
+      "time": "2026-12-03T11:11:53.636Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/14)"
+    },
+    {
+      "time": "2026-12-03T11:12:03.868Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/14)"
+    },
+    {
+      "time": "2026-12-03T11:12:13.790Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (4/14)"
+    },
+    {
+      "time": "2026-12-03T11:12:24.063Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 5 diisi suara AI (5/14)"
+    },
+    {
+      "time": "2026-12-03T11:12:31.002Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 6 diisi suara AI (6/14)"
+    },
+    {
+      "time": "2026-12-03T11:12:31.072Z",
+      "by": "pengisi-suara",
+      "message": "6 adegan diisi suara AI · berhenti: Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±20 jam 47 menit lagi) · rekam sendiri adegan 7, 8, 9, 10, 11, 12, 13, 14, 15, 16"
+    },
+    {
+      "time": "2026-12-04T12:24:02.614Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-04T12:24:03.621Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 8 adegan dengan suara AI gratis (adegan 7, 15 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-04T12:24:14.400Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 8 diisi suara AI (1/8)"
+    },
+    {
+      "time": "2026-12-04T12:24:26.128Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 9 diisi suara AI (2/8)"
+    },
+    {
+      "time": "2026-12-04T12:24:33.052Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 10 diisi suara AI (3/8)"
+    },
+    {
+      "time": "2026-12-04T12:24:42.697Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 11 diisi suara AI (4/8)"
+    },
+    {
+      "time": "2026-12-04T12:24:52.116Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 12 diisi suara AI (5/8)"
+    },
+    {
+      "time": "2026-12-04T12:25:02.197Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 13 diisi suara AI (6/8)"
+    },
+    {
+      "time": "2026-12-04T12:26:10.672Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 14 diisi suara AI (7/8)"
+    },
+    {
+      "time": "2026-12-04T12:26:25.122Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 16 diisi suara AI (8/8)"
+    },
+    {
+      "time": "2026-12-04T12:26:25.123Z",
+      "by": "pengisi-suara",
+      "message": "8 adegan diisi suara AI · rekam sendiri adegan 7, 15"
+    },
+    {
+      "time": "2026-12-07T06:08:14.273Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 7 diupload"
+    },
+    {
+      "time": "2026-12-07T06:14:31.156Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 16 diubah; rekamannya perlu direkam ulang"
+    },
+    {
+      "time": "2026-12-07T06:14:39.365Z",
+      "by": "pemilik",
+      "message": "Adegan 15 dihapus: \"Allāhummahdinī li-aḥsanil akhlāq, lā yahdī li-aḥsanihā illā anta. Waṣrif 'annī s…\""
+    },
+    {
+      "time": "2026-12-07T10:16:55.639Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-07T10:16:56.641Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 1 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-07T10:17:13.440Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 15 diisi suara AI (1/1)"
+    },
+    {
+      "time": "2026-12-07T10:17:13.442Z",
+      "by": "pengisi-suara",
+      "message": "1 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-12-08T13:36:09.847Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-08T13:36:11.296Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-08T13:52:36.496Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-08T14:01:55.587Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 7 diupload"
+    },
+    {
+      "time": "2026-12-08T14:02:28.566Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-08T14:02:29.309Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-08T14:07:55.297Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-08T14:13:00.004Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"putting-toys-in-box\" sudah tersedia untuk adegan 16; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-11T02:57:14.383Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-11 16:00"
+    },
+    {
+      "time": "2026-12-11T02:57:19.954Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-11T02:57:52.336Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak\""
+    },
+    {
+      "time": "2026-12-11T02:57:52.337Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-11T09:00:00.000Z"
+    },
+    {
+      "time": "2026-12-11T02:57:52.340Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-12-11T02:58:40.316Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-12-11T09:00:00.000Z: https://www.facebook.com/1383005048238430/videos/1931559578008527"
+    }
+  ],
+  "statusNote": "Terjadwal tayang 2026-12-11T09:00:00.000Z",
+  "script": {
+    "title": "Janji Main Bola Batal! Kenapa Ya Kita Bilang \"Insya Allah\"?",
+    "summary": "Ali berjanji datang main bola sambil berkata \"Insya Allah\", tapi ia tidak datang dan tidak memberi kabar. Mamas kecewa. Ia lalu mengira \"Insya Allah\" berarti boleh tidak datang. Ibu meluruskan dengan QS Al-Kahfi ayat 23–24: \"Insya Allah\" artinya kita sungguh-sungguh berniat dan menyerahkan hasilnya kepada Allah. Ibu juga menyampaikan hadits bahwa ingkar janji adalah tanda munafik. Ali kemudian datang meminta maaf karena adiknya demam. Mamas memaafkan, dan Ali berjanji akan memberi kabar kalau ada halangan. Cerita ditutup dengan doa memohon akhlak yang baik dan contoh Mamas menepati janji.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Assalamu'alaikum, adik-adik! Sore ini Mamas berdiri di halaman sambil memeluk bola. Ia sedang menunggu Ali.",
+        "visualDirection": "Halaman rumah (yard) sore yang cerah, Mamas berdiri memeluk bola sambil menoleh ke arah pagar."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Kemarin Ali janji, \"Besok sore, Insya Allah, aku datang main bola.\" Sekarang sudah sore. Kok Ali belum datang, ya?",
+        "visualDirection": "Yard, Mamas berjinjit melihat ke luar pagar dengan wajah bingung, Mochi duduk di dekat kakinya."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas menendang bola pelan-pelan. Mochi mengejarnya, lalu tergelincir dan berguling. Matahari makin turun, tapi Ali tetap tidak datang.",
+        "visualDirection": "Yard berganti menjadi yard-evening; Mochi berguling lucu lalu duduk tegak, langit berubah jingga, Mamas menunduk sedih."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ibu, Ali ingkar janji! Padahal dia bilang Insya Allah. Eh, tapi Insya Allah itu artinya boleh tidak datang, kan, Bu? Kalau begitu, Mamas juga mau bilang Insya Allah terus, biar bebas!",
+        "visualDirection": "Ruang tamu (living-room), Mamas masuk sambil cemberut dan memeluk bola, Ibu duduk di sofa menyambutnya."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Wah, bukan begitu, Mas. Insya Allah artinya \"jika Allah menghendaki\". Kita berniat sungguh-sungguh dan berusaha menepati janji. Tapi kita sadar, hasilnya Allah yang menentukan. Kita kan tidak tahu apa yang terjadi besok.",
+        "visualDirection": "Living-room, Ibu mengusap kepala Mamas dengan lembut, Mamas duduk di sampingnya mendengarkan."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Ini bukan kata Ibu saja, Mas. Allah sendiri yang mengajarkannya di surat Al-Kahfi. Yuk, Mamas baca ayatnya.",
+        "visualDirection": "Living-room, Ibu membuka mushaf di pangkuannya, Mamas mendekat dengan penasaran."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Wa lā taqūlanna lisyai'in innī fā'ilun dzālika ghadā. Illā ay yasyā'allāh.",
+        "visualDirection": "Living-room yang tenang, Mamas duduk rapi membaca dari mushaf, cahaya sore lembut masuk dari jendela."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, jangan sekali-kali kamu berkata tentang sesuatu, \"Aku pasti melakukannya besok,\" kecuali dengan menyebut \"Insya Allah\". Jadi Insya Allah itu tanda kita rendah hati, bukan alasan untuk malas.",
+        "visualDirection": "Living-room, Ibu menutup mushaf perlahan sambil tersenyum, Mamas mengangguk pelan."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Rasulullah, semoga shalawat dan salam tercurah kepada beliau, juga bersabda, salah satu tanda orang munafik adalah jika berjanji, ia mengingkari. Jadi Insya Allah tidak boleh dipakai untuk sengaja ingkar janji. Kalau ada halangan, kita kabari dan minta maaf.",
+        "visualDirection": "Living-room, Ibu berbicara lembut sambil memegang tangan Mamas, Mochi melompat ke sofa dan meringkuk."
+      },
+      {
+        "type": "question",
+        "speaker": "narrator",
+        "narration": "Nah, adik-adik, kalau Ali memang ada halangan, apa yang seharusnya Ali lakukan?",
+        "visualDirection": "Living-room, Mamas menopang dagu seperti sedang berpikir, suasana hening sejenak memberi jeda."
+      },
+      {
+        "type": "story",
+        "speaker": "friend",
+        "narration": "Assalamu'alaikum, Mamas! Maaf, ya. Tadi adikku tiba-tiba demam, jadi aku ikut Ayah ke klinik. Aku buru-buru sampai lupa mengabari. Kamu pasti lama menunggu, ya?",
+        "visualDirection": "Teras depan rumah (house-front) saat senja, Ali berdiri di depan pintu sambil menunduk menyesal, Mamas membuka pintu."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Wa'alaikumussalam. Iya, tadi Mamas kecewa. Tapi sekarang Mamas mengerti. Mamas maafkan, kok. Semoga adikmu cepat sembuh, ya.",
+        "visualDirection": "House-front, Mamas tersenyum dan mengulurkan tangan bersalaman dengan Ali."
+      },
+      {
+        "type": "story",
+        "speaker": "friend",
+        "narration": "Terima kasih, Mamas. Lain kali kalau ada halangan, aku kabari dulu lewat ibuku. Besok sore, Insya Allah, aku datang. Aku akan sungguh-sungguh berusaha!",
+        "visualDirection": "House-front, Ali mengangkat jempol dengan semangat, Mochi tiba-tiba melompat ke atas bola di dekat pintu dan keduanya tertawa."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Masyaallah, kalian hebat. Insya Allah itu niat yang sungguh-sungguh, lalu hasilnya kita serahkan kepada Allah. Yuk, kita berdoa agar akhlak kita baik, termasuk pandai menepati janji.",
+        "visualDirection": "House-front, Ibu berdiri di ambang pintu merangkul Mamas, Ali di sebelahnya, cahaya senja hangat."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Ya Allah, tunjukilah aku akhlak terbaik, hanya Engkau yang bisa menunjukkannya. Jauhkan aku dari akhlak buruk, hanya Engkau yang bisa menjauhkannya. Malamnya, Mamas berjanji merapikan mainan. \"Insya Allah, Bu!\" katanya, lalu langsung merapikannya. Yuk, adik-adik, kita tepati janji seperti Mamas dan Ali. Wassalamu'alaikum!",
+        "visualDirection": "Kamar malam (bedroom-night), Mamas memasukkan mainan ke kotak dengan rapi, Mochi menguap di atas kasur."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "وَلَا تَقُولَنَّ لِشَيْءٍ إِنِّي فَاعِلٌ ذَٰلِكَ غَدًا ۝ إِلَّا أَن يَشَاءَ اللَّهُ",
+        "latin": "Wa lā taqūlanna lisyai'in innī fā'ilun dzālika ghadā. Illā ay yasyā'allāh.",
+        "translation": "Dan jangan sekali-kali engkau mengatakan terhadap sesuatu, \"Aku pasti melakukan itu besok,\" kecuali (dengan mengatakan), \"Insya Allah.\"",
+        "source": "QS. Al-Kahfi [18]: 23–24"
+      },
+      {
+        "type": "hadits",
+        "arabicText": "آيَةُ الْمُنَافِقِ ثَلَاثٌ: إِذَا حَدَّثَ كَذَبَ، وَإِذَا وَعَدَ أَخْلَفَ، وَإِذَا اؤْتُمِنَ خَانَ",
+        "latin": "Āyatul munāfiqi tsalāts: idzā ḥaddatsa kadzab, wa idzā wa'ada akhlaf, wa idzā'tumina khān.",
+        "translation": "Tanda orang munafik ada tiga: jika berbicara ia berdusta, jika berjanji ia mengingkari, dan jika dipercaya ia berkhianat.",
+        "source": "HR. al-Bukhari no. 33 dan Muslim no. 59, dari Abu Hurairah radhiyallāhu 'anhu"
+      },
+      {
+        "type": "doa",
+        "arabicText": "اللَّهُمَّ اهْدِنِي لِأَحْسَنِ الْأَخْلَاقِ لَا يَهْدِي لِأَحْسَنِهَا إِلَّا أَنْتَ، وَاصْرِفْ عَنِّي سَيِّئَهَا لَا يَصْرِفُ عَنِّي سَيِّئَهَا إِلَّا أَنْتَ",
+        "latin": "Allāhummahdinī li-aḥsanil akhlāq, lā yahdī li-aḥsanihā illā anta. Waṣrif 'annī sayyi'ahā, lā yaṣrifu 'annī sayyi'ahā illā anta.",
+        "translation": "Ya Allah, tunjukilah aku kepada akhlak yang terbaik, tidak ada yang dapat menunjukkan kepadanya kecuali Engkau. Palingkanlah dariku akhlak yang buruk, tidak ada yang dapat memalingkannya dariku kecuali Engkau.",
+        "source": "HR. Muslim no. 771, dari Ali bin Abi Thalib radhiyallāhu 'anhu (potongan doa iftitah Nabi ﷺ; lafaz asli diawali \"wahdinī\", di sini diawali \"Allāhumma\" agar bisa dibaca sebagai doa tersendiri)"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Secara umum naskah ini aman dan bernilai. Dalil benar, tidak ada visualisasi Nabi/malaikat, dan pemisahan bacaan Arab sudah benar: scene 7 (ayat) dan scene 15 (doa) hanya berisi bacaan, artinya di scene 8 dan 16. Ayat dibaca oleh `mamas`. Panjang 384 kata pas, alurnya mengalir, ada konflik, konsekuensi (Mamas kecewa), penyelesaian (Ali minta maaf dan berjanji memberi kabar), dan momen interaktif (scene 10). Perbaikan di bawah ini kecil dan bisa dikerjakan tanpa mengubah alur.",
+      "Faceless (scene 2, 8, 12, 13): arahan visual menyebut ekspresi wajah ('wajah bingung', 'tersenyum', 'tertawa'). Ini bisa membuat generator gambar menggambar mata atau mulut. Ganti dengan bahasa tubuh. Contoh: scene 2 'Mamas berjinjit, kepala dimiringkan, tangan menggaruk peci'. Scene 8 'Ibu menutup mushaf perlahan dengan tenang'. Scene 12 'Mamas mengulurkan tangan dengan hangat'. Scene 13 'keduanya melompat kecil kegirangan'.",
+      "Scene 9: hadits tanda munafik datang sebelum alasan Ali diketahui. Anak bisa menyimpulkan 'Ali munafik'. Tambahkan satu kalimat pendek dari Ibu, misalnya: 'Tapi jangan buru-buru menuduh Ali, ya. Mungkin Ali ada halangan.' Kalimat ini juga menyambung ke pertanyaan di scene 10.",
+      "Scene 9: kalimat 'Rasulullah, semoga shalawat dan salam tercurah kepada beliau, juga bersabda, salah satu tanda orang munafik...' terlalu panjang (lebih dari 12 kata). Pecah, misalnya: 'Rasulullah ﷺ juga bersabda. Salah satu tanda orang munafik adalah ingkar janji.'",
+      "Scene 3: satu scene memakai dua latar (yard lalu yard-evening). Kalau pipeline hanya mendukung satu latar per scene, pilih yard-evening saja. Atau pecah jadi dua scene: bagian Mochi berguling di yard, lalu 'Matahari makin turun...' di yard-evening.",
+      "Opsional: Ibu bisa menyebut sumber hadits secara singkat di narasi (misalnya 'HR. Bukhari dan Muslim') supaya anak 7–10 tahun terbiasa mendengar sumber dalil."
+    ],
+    "humanCheck": [
+      "Dalil 1 (ayat): QS. Al-Kahfi [18]: 23–24, 'وَلَا تَقُولَنَّ لِشَيْءٍ إِنِّي فَاعِلٌ ذَٰلِكَ غَدًا ۝ إِلَّا أَن يَشَاءَ اللَّهُ'. Cek teks Arab dengan mushaf. Cek juga transliterasi 'Wa lā taqūlanna lisyai'in innī fā'ilun dzālika ghadā. Illā ay yasyā'allāh' dan terjemahnya (bandingkan dengan terjemah Kemenag).",
+      "Dalil 2 (hadits): 'آيَةُ الْمُنَافِقِ ثَلَاثٌ: إِذَا حَدَّثَ كَذَبَ، وَإِذَا وَعَدَ أَخْلَفَ، وَإِذَا اؤْتُمِنَ خَانَ', HR. al-Bukhari no. 33 dan Muslim no. 59, dari Abu Hurairah. Cek lafaz dan nomor haditsnya. Nomor Muslim bisa berbeda tergantung edisi penomoran.",
+      "Dalil 3 (doa): 'اهْدِنِي لِأَحْسَنِ الْأَخْلَاقِ لَا يَهْدِي لِأَحْسَنِهَا إِلَّا أَنْتَ، وَاصْرِفْ عَنِّي سَيِّئَهَا لَا يَصْرِفُ عَنِّي سَيِّئَهَا إِلَّا أَنْتَ', HR. Muslim no. 771, dari Ali bin Abi Thalib, potongan doa iftitah. Putuskan apakah tambahan 'Allāhumma' di awal bisa diterima. Atau baca sesuai lafaz asli 'Wahdinī...' dengan pengantar 'Ya Allah' dalam bahasa Indonesia di scene sebelumnya.",
+      "Cek transliterasi doa di scene 15 dan terjemahnya di scene 16 supaya sesuai dengan teks Arab.",
+      "Pastikan gambar yang dihasilkan untuk scene 2, 8, 12, dan 13 tetap tanpa wajah (tanpa mata, hidung, dan mulut).",
+      "Pastikan penyampaian hadits munafik tidak membuat anak memberi label 'munafik' kepada teman. Nilai apakah kalimat penyeimbang dari Ibu sudah cukup."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Assalamu'alaikum, adik-adik! Sore ini Mamas berdiri di halaman sambil memeluk bola. Ia sedang menunggu Ali.",
+      "background": "yard",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Menunggu Ali",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "ball"
+        },
+        {
+          "character": "mochi",
+          "action": "circling",
+          "at": "Ia sedang menunggu"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Kemarin Ali janji, \"Besok sore, Insya Allah, aku datang main bola.\" Sekarang sudah sore. Kok Ali belum datang, ya?",
+      "background": "yard",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "ball"
+        },
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Kok Ali"
+        },
+        {
+          "character": "mochi",
+          "action": "grooming-tail"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Sekarang sudah sore"
+        },
+        {
+          "character": "mochi",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas menendang bola pelan-pelan. Mochi mengejarnya, lalu tergelincir dan berguling. Matahari makin turun, tapi Ali tetap tidak datang.",
+      "background": "yard",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "kicking-ball",
+          "at": "menendang"
+        },
+        {
+          "character": "mamas",
+          "action": "hugging-knees",
+          "at": "tetap tidak datang"
+        },
+        {
+          "character": "mochi",
+          "action": "chasing-leaf",
+          "at": "Mochi mengejarnya"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "yard-evening",
+          "at": "Matahari makin turun",
+          "until": "tetap tidak datang"
+        }
+      ],
+      "requestedAction": {
+        "name": "chasing-ball-and-rolling",
+        "character": "mochi",
+        "description": "Mochi berlari mengejar bola yang menggelinding pelan, lalu kakinya tergelincir di rumput sehingga ia berguling lucu satu kali, kemudian duduk tegak lagi sambil menggeleng-gelengkan kepala."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad",
+          "at": "tetap tidak datang"
+        },
+        {
+          "character": "mochi",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ibu, Ali ingkar janji! Padahal dia bilang Insya Allah. Eh, tapi Insya Allah itu artinya boleh tidak datang, kan, Bu? Kalau begitu, Mamas juga mau bilang Insya Allah terus, biar bebas!",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "sad",
+      "props": [
+        "ball"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "approaching"
+        },
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Eh, tapi"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Eh, tapi"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Kalau begitu"
+        },
+        {
+          "character": "mother",
+          "expression": "surprised",
+          "at": "biar bebas"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Wah, bukan begitu, Mas. Insya Allah artinya \"jika Allah menghendaki\". Kita berniat sungguh-sungguh dan berusaha menepati janji. Tapi kita sadar, hasilnya Allah yang menentukan. Kita kan tidak tahu apa yang terjadi besok.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Jika Allah menghendaki",
+      "props": [
+        "ball"
+      ],
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Kita berniat"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Ini bukan kata Ibu saja, Mas. Allah sendiri yang mengajarkannya di surat Al-Kahfi. Yuk, Mamas baca ayatnya.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "props": [
+        "quran-stand"
+      ],
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding",
+          "heldItem": "quran"
+        },
+        {
+          "character": "mamas",
+          "action": "approaching",
+          "at": "Yuk"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Allah sendiri"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Wa lā taqūlanna lisyai'in innī fā'ilun dzālika ghadā. Illā ay yasyā'allāh.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "وَلَا تَقُولَنَّ لِشَيْءٍ إِنِّي فَاعِلٌ ذَٰلِكَ غَدًا ۝ إِلَّا أَن يَشَاءَ اللَّهُ",
+        "latin": "Wa lā taqūlanna lisyai'in innī fā'ilun dzālika ghadā. Illā ay yasyā'allāh.",
+        "meaning": "Dan jangan sekali-kali engkau mengatakan terhadap sesuatu, \"Aku pasti melakukan itu besok,\" kecuali (dengan mengatakan), \"Insya Allah.\" (QS. Al-Kahfi [18]: 23–24)"
+      },
+      "props": [
+        "quran-stand"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "reading-quran"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya, jangan sekali-kali kamu berkata tentang sesuatu, \"Aku pasti melakukannya besok,\" kecuali dengan menyebut \"Insya Allah\". Jadi Insya Allah itu tanda kita rendah hati, bukan alasan untuk malas.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "Tanda rendah hati",
+      "props": [
+        "quran-stand"
+      ],
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding",
+          "heldItem": "quran"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "bukan alasan"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Rasulullah, semoga shalawat dan salam tercurah kepada beliau, juga bersabda, salah satu tanda orang munafik adalah jika berjanji, ia mengingkari. Jadi Insya Allah tidak boleh dipakai untuk sengaja ingkar janji. Kalau ada halangan, kita kabari dan minta maaf.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Kabari dan minta maaf",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Jadi Insya Allah"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping",
+          "at": "Kalau ada halangan"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Kalau ada halangan"
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "speaker": "narrator",
+      "narration": "Nah, adik-adik, kalau Ali memang ada halangan, apa yang seharusnya Ali lakukan?",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "screenText": "Apa yang harus Ali lakukan?",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "friend",
+      "narration": "Assalamu'alaikum, Mamas! Maaf, ya. Tadi adikku tiba-tiba demam, jadi aku ikut Ayah ke klinik. Aku buru-buru sampai lupa mengabari. Kamu pasti lama menunggu, ya?",
+      "background": "house-front",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "sad",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "opening-door"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "adikku tiba-tiba demam"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Wa'alaikumussalam. Iya, tadi Mamas kecewa. Tapi sekarang Mamas mengerti. Mamas maafkan, kok. Semoga adikmu cepat sembuh, ya.",
+      "background": "house-front",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "happy",
+      "screenText": "Saling memaafkan",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "shaking-hands",
+          "at": "Mamas maafkan"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad",
+          "at": "Iya, tadi"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Tapi sekarang"
+        },
+        {
+          "character": "friend",
+          "expression": "sad"
+        },
+        {
+          "character": "friend",
+          "expression": "happy",
+          "at": "Mamas maafkan"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "friend",
+      "narration": "Terima kasih, Mamas. Lain kali kalau ada halangan, aku kabari dulu lewat ibuku. Besok sore, Insya Allah, aku datang. Aku akan sungguh-sungguh berusaha!",
+      "background": "house-front",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "playing",
+          "heldItem": "ball",
+          "at": "Aku akan"
+        }
+      ],
+      "requestedAction": {
+        "name": "pouncing-on-ball",
+        "character": "mochi",
+        "description": "Mochi tiba-tiba melompat ringan ke atas bola di dekat pintu, berusaha berdiri di atasnya, bola bergulir pelan sehingga Mochi oleng lucu lalu turun dan duduk di sampingnya sambil mengibaskan ekor."
+      }
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Masyaallah, kalian hebat. Insya Allah itu niat yang sungguh-sungguh, lalu hasilnya kita serahkan kepada Allah. Yuk, kita berdoa agar akhlak kita baik, termasuk pandai menepati janji.",
+      "background": "house-front",
+      "characters": [
+        "mother",
+        "mamas",
+        "friend"
+      ],
+      "expression": "happy",
+      "screenText": "Niat sungguh-sungguh",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Masyaallah"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm",
+          "at": "Insya Allah itu"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Ya Allah, tunjukilah aku akhlak terbaik, hanya Engkau yang bisa menunjukkannya. Jauhkan aku dari akhlak buruk, hanya Engkau yang bisa menjauhkannya. Malamnya, Mamas berjanji merapikan mainan. \"Insya Allah, Bu!\" katanya, lalu langsung merapikannya. Yuk, adik-adik, kita tepati janji seperti Mamas dan Ali. Wassalamu'alaikum!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Tepati janjimu",
+      "props": [
+        "toy-box",
+        "building-blocks"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "toy-car",
+          "at": "lalu langsung merapikannya"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "requestedAction": {
+        "name": "putting-toys-in-box",
+        "character": "mamas",
+        "description": "Mamas berjongkok memungut mainan (mobil, balok, gajah kayu) dari lantai satu per satu lalu memasukkannya dengan rapi ke kotak mainan, kemudian menutup kotaknya dan berdiri tersenyum puas."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "calm"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Malamnya"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Arti Insya Allah untuk Anak | Kenapa Ya Kita Menepati Janji?",
+    "description": "Apa arti Insya Allah? Cerita islami anak tentang Mamas yang kecewa karena Ali tidak datang, lalu belajar makna Insya Allah dan pentingnya menepati janji.\n\nSore itu Mamas menunggu Ali di halaman sambil memeluk bola. Kemarin Ali berjanji, \"Insya Allah aku datang,\" tapi ia tidak datang dan tidak memberi kabar. Mamas sempat mengira Insya Allah berarti boleh tidak datang. Ibu lalu meluruskannya dengan lembut. Ternyata Ali punya halangan, adiknya demam. Ali datang meminta maaf, dan Mamas memaafkannya.\n\nPelajaran hari ini:\n• Insya Allah artinya kita berniat sungguh-sungguh, lalu menyerahkan hasilnya kepada Allah.\n• Insya Allah bukan alasan untuk sengaja ingkar janji.\n• Kalau ada halangan, beri kabar dan minta maaf.\n\nDalil dalam video:\n• QS. Al-Kahfi [18]: 23–24\n• Hadits tanda orang munafik: HR. al-Bukhari no. 33 dan Muslim no. 59, dari Abu Hurairah\n• Doa memohon akhlak terbaik: HR. Muslim no. 771, dari Ali bin Abi Thalib\n\nAyah dan Bunda, yuk dampingi adik-adik menonton. Setelah itu, ajak mereka berdiskusi: \"Kalau ada halangan, apa yang sebaiknya kita lakukan?\" Tonton juga episode lain dari seri Kenapa Ya bersama keluarga.\n\n#CeritaIslamiAnak #AkhlakAnak #MenepatiJanji",
+    "tags": [
+      "cerita islami anak",
+      "arti insya allah",
+      "arti insya allah untuk anak",
+      "menepati janji",
+      "cerita anak menepati janji",
+      "ingkar janji tanda munafik",
+      "surat al kahfi ayat 23 24",
+      "akhlak anak muslim",
+      "doa akhlak yang baik",
+      "kartun islami anak",
+      "kenapa ya",
+      "belajar islam untuk anak",
+      "cerita islami anak 7-10 tahun",
+      "pendidikan akhlak anak"
+    ],
+    "thumbnailText": "Kenapa Bilang Insya Allah?"
+  },
+  "audioPerScene": [
+    "audio/janji-main-bola-batal-kenapa-ya-kita-bil-c2f9-adegan-1-ai-mx7gft4a.wav",
+    "audio/janji-main-bola-batal-kenapa-ya-kita-bil-c2f9-adegan-2-ai-mx7gg277.wav",
+    "audio/janji-main-bola-batal-kenapa-ya-kita-bil-c2f9-adegan-3-ai-mx7gga3f.wav",
+    "audio/janji-main-bola-batal-kenapa-ya-kita-bil-c2f9-adegan-4-ai-mx7gghr1.wav",
+    "audio/janji-main-bola-batal-kenapa-ya-kita-bil-c2f9-adegan-5-ai-mx7ggpod.wav",
+    "audio/janji-main-bola-batal-kenapa-ya-kita-bil-c2f9-adegan-6-ai-mx7ggv15.wav",
+    "audio/janji-main-bola-batal-kenapa-ya-kita-bil-c2f9-adegan-7-mxerpzep.mp3",
+    "audio/janji-main-bola-batal-kenapa-ya-kita-bil-c2f9-adegan-8-ai-mx8ygy7x.wav",
+    "audio/janji-main-bola-batal-kenapa-ya-kita-bil-c2f9-adegan-9-ai-mx8yh79q.wav",
+    "audio/janji-main-bola-batal-kenapa-ya-kita-bil-c2f9-adegan-10-ai-mx8yhcm3.wav",
+    "audio/janji-main-bola-batal-kenapa-ya-kita-bil-c2f9-adegan-11-ai-mx8yhk20.wav",
+    "audio/janji-main-bola-batal-kenapa-ya-kita-bil-c2f9-adegan-12-ai-mx8yhrbn.wav",
+    "audio/janji-main-bola-batal-kenapa-ya-kita-bil-c2f9-adegan-13-ai-mx8yhz3p.wav",
+    "audio/janji-main-bola-batal-kenapa-ya-kita-bil-c2f9-adegan-14-ai-mx8yjfxr.wav",
+    "audio/janji-main-bola-batal-kenapa-ya-kita-bil-c2f9-adegan-15-ai-mxd495ul.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/janji-main-bola-batal-kenapa-ya-kita-bil-c2f9-adegan-1-ai-mx7gft4a.wav": "gemini-3.1-flash-tts-preview",
+    "audio/janji-main-bola-batal-kenapa-ya-kita-bil-c2f9-adegan-2-ai-mx7gg277.wav": "gemini-3.1-flash-tts-preview",
+    "audio/janji-main-bola-batal-kenapa-ya-kita-bil-c2f9-adegan-3-ai-mx7gga3f.wav": "gemini-3.1-flash-tts-preview",
+    "audio/janji-main-bola-batal-kenapa-ya-kita-bil-c2f9-adegan-4-ai-mx7gghr1.wav": "gemini-3.1-flash-tts-preview",
+    "audio/janji-main-bola-batal-kenapa-ya-kita-bil-c2f9-adegan-5-ai-mx7ggpod.wav": "gemini-3.1-flash-tts-preview",
+    "audio/janji-main-bola-batal-kenapa-ya-kita-bil-c2f9-adegan-6-ai-mx7ggv15.wav": "gemini-3.1-flash-tts-preview",
+    "audio/janji-main-bola-batal-kenapa-ya-kita-bil-c2f9-adegan-8-ai-mx8ygy7x.wav": "gemini-3.1-flash-tts-preview",
+    "audio/janji-main-bola-batal-kenapa-ya-kita-bil-c2f9-adegan-9-ai-mx8yh79q.wav": "gemini-3.1-flash-tts-preview",
+    "audio/janji-main-bola-batal-kenapa-ya-kita-bil-c2f9-adegan-10-ai-mx8yhcm3.wav": "gemini-3.1-flash-tts-preview",
+    "audio/janji-main-bola-batal-kenapa-ya-kita-bil-c2f9-adegan-11-ai-mx8yhk20.wav": "gemini-3.1-flash-tts-preview",
+    "audio/janji-main-bola-batal-kenapa-ya-kita-bil-c2f9-adegan-12-ai-mx8yhrbn.wav": "gemini-3.1-flash-tts-preview",
+    "audio/janji-main-bola-batal-kenapa-ya-kita-bil-c2f9-adegan-13-ai-mx8yhz3p.wav": "gemini-3.1-flash-tts-preview",
+    "audio/janji-main-bola-batal-kenapa-ya-kita-bil-c2f9-adegan-14-ai-mx8yjfxr.wav": "gemini-3.1-flash-tts-preview",
+    "audio/janji-main-bola-batal-kenapa-ya-kita-bil-c2f9-adegan-16-ai-mx8yjr33.wav": "gemini-3.1-flash-tts-preview",
+    "audio/janji-main-bola-batal-kenapa-ya-kita-bil-c2f9-adegan-15-ai-mxd495ul.wav": "gemini-3.1-flash-tts-preview"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/janji-main-bola-batal-kenapa-ya-kita-bil-c2f9-gabung.wav",
+  "render": {
+    "video": "janji-main-bola-batal-kenapa-ya-kita-bil-c2f9.mp4",
+    "thumbnail": "janji-main-bola-batal-kenapa-ya-kita-bil-c2f9.png",
+    "scenes": [
+      {
+        "start": 5,
+        "duration": 14.6,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.047021,
+              "end": 3.779646
+            },
+            {
+              "start": 5.050562,
+              "end": 5.630063
+            },
+            {
+              "start": 8.014188,
+              "end": 8.457958
+            },
+            {
+              "start": 10.268875,
+              "end": 11.269875
+            },
+            {
+              "start": 13.579708,
+              "end": 13.986
+            }
+          ],
+          "seconds": 13.99
+        }
+      },
+      {
+        "start": 19.6,
+        "duration": 19.066666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 6.260146,
+              "end": 6.629979
+            },
+            {
+              "start": 8.412771,
+              "end": 8.806521
+            },
+            {
+              "start": 11.488812,
+              "end": 12.162396
+            },
+            {
+              "start": 14.963708,
+              "end": 15.675021
+            },
+            {
+              "start": 18.089292,
+              "end": 18.461562
+            }
+          ],
+          "seconds": 18.46
+        }
+      },
+      {
+        "start": 38.666666666666664,
+        "duration": 22.633333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.538292,
+              "end": 1.910146
+            },
+            {
+              "start": 4.575146,
+              "end": 5.468896
+            },
+            {
+              "start": 8.17125,
+              "end": 8.683875
+            },
+            {
+              "start": 10.377917,
+              "end": 10.806354
+            },
+            {
+              "start": 12.695833,
+              "end": 13.784333
+            },
+            {
+              "start": 15.187958,
+              "end": 15.542396
+            },
+            {
+              "start": 17.2835,
+              "end": 17.898
+            },
+            {
+              "start": 18.5635,
+              "end": 19.000021
+            },
+            {
+              "start": 21.660354,
+              "end": 22.04
+            }
+          ],
+          "seconds": 22.04
+        }
+      },
+      {
+        "start": 61.3,
+        "duration": 24.466666666666665,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.427083,
+              "end": 1.911042
+            },
+            {
+              "start": 4.536604,
+              "end": 5.199792
+            },
+            {
+              "start": 8.988417,
+              "end": 9.897646
+            },
+            {
+              "start": 10.354812,
+              "end": 10.724125
+            },
+            {
+              "start": 15.817646,
+              "end": 16.625687
+            },
+            {
+              "start": 23.490687,
+              "end": 23.888854
+            }
+          ],
+          "seconds": 23.89
+        }
+      },
+      {
+        "start": 85.76666666666667,
+        "duration": 23.533333333333335,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.190146,
+              "end": 3.761708
+            },
+            {
+              "start": 5.864479,
+              "end": 6.250458
+            },
+            {
+              "start": 8.238792,
+              "end": 9.05275
+            },
+            {
+              "start": 13.560146,
+              "end": 14.002667
+            },
+            {
+              "start": 18.996875,
+              "end": 19.414625
+            },
+            {
+              "start": 19.423729,
+              "end": 19.79925
+            }
+          ],
+          "seconds": 22.92
+        }
+      },
+      {
+        "start": 109.3,
+        "duration": 12.733333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0,
+              "end": 0.368167
+            },
+            {
+              "start": 4.052833,
+              "end": 4.754042
+            },
+            {
+              "start": 9.079792,
+              "end": 9.740229
+            },
+            {
+              "start": 9.887042,
+              "end": 10.461979
+            },
+            {
+              "start": 11.76875,
+              "end": 12.119729
+            }
+          ],
+          "seconds": 12.12
+        }
+      },
+      {
+        "start": 122.03333333333333,
+        "duration": 24.766666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0,
+              "end": 2.073646
+            },
+            {
+              "start": 13.674229,
+              "end": 15.829187
+            }
+          ],
+          "seconds": 24.17
+        }
+      },
+      {
+        "start": 146.8,
+        "duration": 21.7,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 8.821292,
+              "end": 9.216125
+            },
+            {
+              "start": 12.929896,
+              "end": 13.480854
+            },
+            {
+              "start": 20.694729,
+              "end": 21.12
+            }
+          ],
+          "seconds": 21.12
+        }
+      },
+      {
+        "start": 168.5,
+        "duration": 29.2,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.803083,
+              "end": 2.228292
+            },
+            {
+              "start": 6.813708,
+              "end": 7.334021
+            },
+            {
+              "start": 8.609312,
+              "end": 9.103125
+            },
+            {
+              "start": 14.886708,
+              "end": 15.318125
+            },
+            {
+              "start": 16.704542,
+              "end": 17.55775
+            },
+            {
+              "start": 18.502437,
+              "end": 18.887896
+            },
+            {
+              "start": 22.942958,
+              "end": 23.702521
+            },
+            {
+              "start": 25.194979,
+              "end": 25.610583
+            },
+            {
+              "start": 28.187562,
+              "end": 28.6
+            }
+          ],
+          "seconds": 28.6
+        }
+      },
+      {
+        "start": 197.7,
+        "duration": 12.133333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.197167,
+              "end": 2.790875
+            },
+            {
+              "start": 5.218417,
+              "end": 5.773146
+            },
+            {
+              "start": 8.152854,
+              "end": 8.541625
+            }
+          ],
+          "seconds": 8.54
+        }
+      },
+      {
+        "start": 209.83333333333334,
+        "duration": 21.2,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 12.452375,
+              "end": 13.094583
+            },
+            {
+              "start": 16.777812,
+              "end": 17.3725
+            }
+          ],
+          "seconds": 20.58
+        }
+      },
+      {
+        "start": 231.03333333333333,
+        "duration": 21.5,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.65525,
+              "end": 3.561771
+            },
+            {
+              "start": 4.408562,
+              "end": 5.007208
+            },
+            {
+              "start": 5.677583,
+              "end": 6.056292
+            },
+            {
+              "start": 8.065854,
+              "end": 9.094854
+            },
+            {
+              "start": 12.84425,
+              "end": 13.866
+            },
+            {
+              "start": 15.807313,
+              "end": 16.834792
+            },
+            {
+              "start": 17.822917,
+              "end": 18.229187
+            }
+          ],
+          "seconds": 20.9
+        }
+      },
+      {
+        "start": 252.53333333333333,
+        "duration": 20.133333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 10.213771,
+              "end": 10.8915
+            },
+            {
+              "start": 15.213833,
+              "end": 15.7
+            },
+            {
+              "start": 19.173063,
+              "end": 19.536896
+            }
+          ],
+          "seconds": 19.54
+        }
+      },
+      {
+        "start": 272.6666666666667,
+        "duration": 23.533333333333335,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 4.371042,
+              "end": 4.954396
+            },
+            {
+              "start": 9.007458,
+              "end": 9.611625
+            },
+            {
+              "start": 13.536271,
+              "end": 14.5195
+            },
+            {
+              "start": 15.154375,
+              "end": 15.507437
+            },
+            {
+              "start": 16.515667,
+              "end": 17.08375
+            },
+            {
+              "start": 22.549917,
+              "end": 22.92
+            }
+          ],
+          "seconds": 22.92
+        }
+      },
+      {
+        "start": 296.2,
+        "duration": 39.93333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.540667,
+              "end": 2.204708
+            },
+            {
+              "start": 5.439437,
+              "end": 6.267375
+            },
+            {
+              "start": 8.933979,
+              "end": 10.110437
+            },
+            {
+              "start": 12.670937,
+              "end": 13.522083
+            },
+            {
+              "start": 16.099833,
+              "end": 17.793479
+            },
+            {
+              "start": 18.894792,
+              "end": 19.48975
+            },
+            {
+              "start": 22.402812,
+              "end": 23.679521
+            },
+            {
+              "start": 24.950125,
+              "end": 25.588
+            },
+            {
+              "start": 26.163417,
+              "end": 26.857604
+            },
+            {
+              "start": 28.933125,
+              "end": 30.251542
+            },
+            {
+              "start": 31.307333,
+              "end": 31.911292
+            },
+            {
+              "start": 35.255063,
+              "end": 36.309875
+            },
+            {
+              "start": 37.979229,
+              "end": 38.36
+            }
+          ],
+          "seconds": 38.36
+        }
+      }
+    ],
+    "time": "2026-12-08T14:07:55.297Z"
+  },
+  "selectedSchedule": "2026-12-11T09:00:00.000Z",
+  "youtube": {
+    "videoId": "fhIBT-oSjTA",
+    "url": "https://www.youtube.com/watch?v=fhIBT-oSjTA",
+    "publishTime": "2026-12-11T09:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak",
+      "id": "PLUgYsxxA9xw8"
+    }
+  },
+  "facebook": {
+    "videoId": "1931559578008527",
+    "url": "https://www.facebook.com/1383005048238430/videos/1931559578008527",
+    "kind": "video",
+    "publishTime": "2026-12-11T09:00:00.000Z",
+    "pageId": "1383005048238430"
+  },
+  "retention": {
+    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "videoId": "fhIBT-oSjTA",
+    "videoSeconds": 345,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 5,
+        "end": 19.6,
+        "audienceStart": 1.1299710144927535,
+        "audienceEnd": 0.4255347826086956,
+        "leftShare": 0.6234108865175456
+      },
+      {
+        "scene": 2,
+        "start": 19.6,
+        "end": 38.66666666666667,
+        "audienceStart": 0.4255347826086956,
+        "audienceEnd": 0.1863260869565217,
+        "leftShare": 0.562136646470426
+      },
+      {
+        "scene": 3,
+        "start": 38.666666666666664,
+        "end": 61.3,
+        "audienceStart": 0.18632608695652175,
+        "audienceEnd": 0.13742028985507249,
+        "leftShare": 0.26247423482285215
+      },
+      {
+        "scene": 4,
+        "start": 61.3,
+        "end": 85.76666666666667,
+        "audienceStart": 0.13742028985507249,
+        "audienceEnd": 0.12516908212560385,
+        "leftShare": 0.08915137453420541
+      },
+      {
+        "scene": 5,
+        "start": 85.76666666666667,
+        "end": 109.3,
+        "audienceStart": 0.12516908212560385,
+        "audienceEnd": 0.10470289855072462,
+        "leftShare": 0.16350829795445776
+      },
+      {
+        "scene": 6,
+        "start": 109.3,
+        "end": 122.03333333333333,
+        "audienceStart": 0.10470289855072462,
+        "audienceEnd": 0.09693381642512076,
+        "leftShare": 0.0742012134634461
+      },
+      {
+        "scene": 7,
+        "start": 122.03333333333333,
+        "end": 146.8,
+        "audienceStart": 0.09693381642512076,
+        "audienceEnd": 0.1124,
+        "leftShare": 0
+      },
+      {
+        "scene": 8,
+        "start": 146.8,
+        "end": 168.5,
+        "audienceStart": 0.1124,
+        "audienceEnd": 0.08990000000000001,
+        "leftShare": 0.20017793594306044
+      },
+      {
+        "scene": 9,
+        "start": 168.5,
+        "end": 197.7,
+        "audienceStart": 0.08990000000000001,
+        "audienceEnd": 0.0787,
+        "leftShare": 0.1245828698553949
+      },
+      {
+        "scene": 10,
+        "start": 197.7,
+        "end": 209.83333333333331,
+        "audienceStart": 0.0787,
+        "audienceEnd": 0.0787,
+        "leftShare": 0
+      },
+      {
+        "scene": 11,
+        "start": 209.83333333333334,
+        "end": 231.03333333333333,
+        "audienceStart": 0.0787,
+        "audienceEnd": 0.07945748792270549,
+        "leftShare": 0
+      },
+      {
+        "scene": 12,
+        "start": 231.03333333333333,
+        "end": 252.53333333333333,
+        "audienceStart": 0.07945748792270549,
+        "audienceEnd": 0.0562,
+        "leftShare": 0.29270353909665336
+      },
+      {
+        "scene": 13,
+        "start": 252.53333333333333,
+        "end": 272.6666666666667,
+        "audienceStart": 0.0562,
+        "audienceEnd": 0.0562,
+        "leftShare": 0
+      },
+      {
+        "scene": 14,
+        "start": 272.6666666666667,
+        "end": 296.20000000000005,
+        "audienceStart": 0.0562,
+        "audienceEnd": 0.04653768115942007,
+        "leftShare": 0.17192738150498088
+      },
+      {
+        "scene": 15,
+        "start": 296.2,
+        "end": 336.1333333333333,
+        "audienceStart": 0.04653768115942032,
+        "audienceEnd": 0.0337,
+        "leftShare": 0.2758556257980136
+      }
+    ]
+  }
+}

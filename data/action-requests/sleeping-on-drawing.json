@@ -1,0 +1,16 @@
+{
+  "name": "sleeping-on-drawing",
+  "description": "Mochi berjalan pelan ke kertas gambar Mamas di karpet, berputar sekali lalu tidur meringkuk melingkar tepat di atas gambar matahari kuning, ekornya menutupi sebagian kertas, napas naik-turun pelan.",
+  "characters": [
+    "mochi"
+  ],
+  "scenes": [
+    {
+      "episodeId": "kenapa-ya-mamas-diajak-menggambar-gunung-351a",
+      "scene": 13
+    }
+  ],
+  "status": "requested",
+  "created": "2026-11-27T06:44:03.148Z",
+  "updated": "2026-11-27T06:44:03.148Z"
+}

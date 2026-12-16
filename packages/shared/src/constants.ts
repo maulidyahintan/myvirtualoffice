@@ -8,7 +8,10 @@ export const BACKGROUNDS = [
   'house-front',
   'night-storm',
   'living-room',
+  'rainy-window',
   'garden',
+  'bee-garden',
+  'honeycomb',
   'mosque',
   'kitchen',
   'night-sky',
@@ -21,6 +24,7 @@ export const BACKGROUNDS = [
   'school-yard',
   'school-canteen',
   'yard',
+  'yard-evening',
   'library',
   'ablution',
   'inside-mosque',
@@ -40,10 +44,21 @@ export const CONTENT_TYPES = ['story', 'memorization', 'compilation'] as const;
 
 export const CHARACTERS = ['mamas', 'mother', 'mochi', 'friend'] as const;
 
+/**
+ * How characters' faces are drawn: 'faceless' (no eyes, nose or mouth, only rosy cheeks; feelings show through
+ * the body and the effects above the head) or 'faces'. Faceless is the channel default.
+ */
+export const FACE_STYLES = ['faceless', 'faces'] as const;
+export const DEFAULT_FACE_STYLE: (typeof FACE_STYLES)[number] = 'faceless';
+export const FACE_STYLE_LABEL: Record<(typeof FACE_STYLES)[number], string> = {
+  faceless: 'Tanpa wajah (faceless): tanpa mata, hidung & mulut',
+  faces: 'Berwajah: mata, alis, hidung & mulut',
+};
+
 export const EXPRESSIONS = ['happy', 'sad', 'thinking', 'surprised', 'calm', 'crying'] as const;
 
 /** Small items that characters can hold (can also be placed in scene). */
-export const HELD_ITEMS = ['quran', 'apple', 'banana', 'date', 'cake', 'chocolate-cake', 'milk-glass', 'ball', 'toy-car', 'toy-elephant', 'doll', 'book', 'flower'] as const;
+export const HELD_ITEMS = ['quran', 'apple', 'banana', 'date', 'cake', 'chocolate-cake', 'milk-glass', 'ball', 'toy-car', 'toy-elephant', 'doll', 'book', 'flower', 'honey-jar'] as const;
 
 /** Supporting props in scene (placed on floor/small table around characters). */
 export const SCENE_PROPS = [
@@ -73,8 +88,123 @@ export const SCENE_PROPS = [
  * eager to eat it: star eyes, hands under the chin, little hops, licking the lips.
  * Children only: hiding-under-blanket (sits wrapped in a blanket from head to toe, only the eyes peeking out;
  * on the bed in the bedrooms).
+ * Children only: blocks-collapsing (a block tower beside the child wobbles, then slowly topples, the blocks
+ * landing scattered on the carpet; the child watches it).
  * Anyone but Mochi: shouting (hands cupped around the wide-open mouth, calling out towards the window).
  * Everyone: startled (jumps with fright, then trembles), e.g. at a thunderclap.
+ * Mamas only: scratching-head (puzzled: tilts the head and scratches the side of his cap with one hand).
+ * Mamas only: sleeping-in-bed (asleep on his right side, eyes closed, tucked in up to the chest, breathing slowly;
+ * on the bed in the bedrooms).
+ * Mamas only: falling-asleep (lies on his right side in bed, the eyes slowly drooping shut, breathing slowly, then
+ * sound asleep with a small smile while little "z"s float up; on the bed in the bedrooms).
+ * Mamas only: rolling-in-bed (lies awake in bed and restlessly rolls slowly to the left, to the right, then onto
+ * his tummy; on the bed in the bedrooms).
+ * Mamas only: stacking-blocks (sits cross-legged on a play carpet, picking up toy blocks one by one and slowly
+ * stacking them into a tall tower).
+ * Mother only: turning-on-flashlight (raises a small flashlight, presses its button, and a warm yellow beam fades
+ * in, pointed gently at Mamas).
+ * Mother only: drying-face-with-towel (kneels at Mamas's height, Mamas at her right, and softly pats his face dry
+ * with a small towel).
+ * Mochi only: hiding-under-sofa (trots to a sofa and slips under it; only its orange tail sticks out, trembling gently).
+ * Mochi only: hiding-behind-sofa (hops slowly behind a sofa and hides; only its fluffy tail pokes up over the
+ * backrest, swaying gently).
+ * Mamas only: doing-wudhu (does wudhu at a small tap, slowly and in order: washes the hands, rinses the mouth,
+ * washes the face with both palms, then lifts and washes the feet; the tap and its water are drawn with him).
+ * Mochi only: hiding-behind-pillow (startled, creeps slowly and low behind a big pillow on the bed; only its tail
+ * pokes up over the pillow, swaying gently).
+ * Mamas only: kicking-ball (winds up and kicks a ball hard with one foot; it flies up and off to the side and he
+ * watches it go, pointing after it).
+ * Mamas only: lying-on-right-side (lies awake on his right side in bed, the right hand under the cheek, the head on
+ * the pillow and the legs slightly bent; he first lies flat on his tummy, then slowly rolls onto his right side).
+ * Children: performing-salah (performs the prayer calmly, seen from the side on a prayer mat: standing with folded
+ * hands, rukuk, i'tidal, sujud, sitting, sujud again, holding each posture).
+ * Mamas only: praying-hastily (prays in a hurry, seen from the side: the same postures follow each other very quickly,
+ * and now and then the head turns outside as if he remembers the playground).
+ * Mamas and Mother: shaking-blanket (stands holding the top edge of a blanket with both hands and flaps it up and
+ * down; after a strong flap the blanket floats softly up, then slowly falls; e.g. beside the bed).
+ * Mamas only: shaking-pillow (holds a pillow by its top corners with both hands, lifts it slowly and gives it one
+ * soft flap over the bed, a few fluffs floating off, then holds it still).
+ * Mochi only: jumping-over-puddle (trots up to a small puddle on the ground, hops lightly over it, lands softly on
+ * the far side, then looks back at the puddle while its tail wags gently; the puddle is drawn with it).
+ * Mochi only: grooming-tail (sits, pulls its orange tail round to the front with a front paw and slowly licks it,
+ * nonchalant, now and then glancing at Mamas as if nothing happened; e.g. pretending to be busy after a fright).
+ * Mamas only: pointing-at-bee (leans forward a little, curious, and points at a small bee resting on a flower in front
+ * of him; the bee takes off and slowly circles the flower while his finger follows it; the flower and bee are drawn with him).
+ * Mamas only: pointing-at-sky (looks up happily, raises one hand high and points at the sky towards the crescent
+ * moon, bobbing softly on tiptoe).
+ * Friend only: swinging (sits on a swing seat holding both ropes and swings slowly back and forth, the legs
+ * stretched out on the way forward and tucked under the seat on the way back; the swing is drawn with him).
+ * Mamas only: stomping-arms-crossed (sulks with his back to a football goal: shoulders drooping, both arms folded
+ * across the chest, he gently stamps one foot twice in annoyance, without shouting).
+ * Mamas only: shaking-hands (holds out his hand to the friend, who takes it; both lean in a little, cheerfully,
+ * and the clasped hands bob gently up and down twice).
+ * Mamas only: pushing-swing (seen from the side: stands behind a swing Ali rides, holding the rope, and each time it
+ * swings back pushes Ali's back with both hands, leaning in; Ali and the swing are drawn with him).
+ * Mamas only: drawing-with-crayon (sits cross-legged on the grass with a sheet of paper in front of him, slowly
+ * scribbling with a crayon, now and then lifting his head to look at what he is drawing, then drawing on).
+ * Mamas only: gripping-swing-rope (stands beside a swing, holding its rope tightly with both hands and leaning in
+ * towards it, stubborn, giving it slow soft tugs; the swing is drawn with him).
+ * Mother only: holding-shoulders (kneels at Mamas's height, Mamas close at her right, and gently rests both hands
+ * on his shoulders while speaking softly to him).
+ * Mochi only: pushing-toy-car (pats a little blue toy car with a front paw until it rolls slowly under a sofa, then
+ * creeps closer and peeks under the sofa, curious; the sofa and car are drawn with it).
+ * Mochi only: sitting-on-swing (hops lightly onto the seat of a wooden swing and sits there relaxed, its tail
+ * dangling and wagging, while the swing sways slowly; the swing is drawn with it).
+ * Mamas only: tugging-swing-rope (the swing seen from the front: Mamas and Ali, drawn with him, each grip the rope on
+ * their side with both hands and pull it towards themselves, leaning back; the seat is dragged and tips to and fro).
+ * Mother and Mamas: covering-mouth-with-hand (shows how to yawn politely: slowly raises the right palm and rests it in
+ * front of the mouth, the eyes half closing, lowers it again and nods gently; Mother does it seated).
+ * Mochi only: chasing-leaf (makes small soft hops after a dry leaf drifting slowly in front of it, reaching up with a
+ * front paw to try to pat it; the leaf is drawn with it).
+ * Mochi only: drinking-from-bowl (walks slowly up to a small water bowl on the floor, bows its head down and laps the
+ * water slowly, eyes shut in relief, its tail wagging gently; the bowl is drawn with it).
+ * Mochi only: falling-into-puddle (a little frog hops up in front of Mochi; Mochi startles, leaps back in a funny arc
+ * and lands softly in a shallow puddle with a small splash, then shakes its body dry while the frog hops away; the
+ * frog and puddle are drawn with it).
+ * Mamas only: lifting-water-dipper (stands cross, frowning with tense raised shoulders, then slowly lifts a dipper of
+ * water with both hands and aims it at a row of ants on the ground, as if about to pour; the water never spills).
+ * Mother only: lifting-plate-carefully (crouches behind a small mat, slowly lifts a plate of biscuits off it with both
+ * hands, then stands up holding it and looks down at the row of ants still marching safely across the mat; the mat,
+ * plate and ants are drawn with her).
+ * Mochi only: chasing-leaf-over-fence (a dry leaf blows past and floats over a low wooden fence; Mochi runs after it,
+ * hops lightly through an open gap in the fence and keeps running after the leaf until it is far away; the fence and
+ * leaf are drawn with it).
+ * Mochi only: sneezing-and-rolling (pounces down until its nose touches the ground, its head jerks back in a funny
+ * "Hacih!" sneeze, then it rolls slowly over onto its side in the grass and gets back up, shaking its head).
+ * Mamas only: yawning-wide (sits on the bed, slowly stretches both arms up and yawns wide with the mouth uncovered,
+ * the head tipped back a little and the shoulders lifting, then lowers his hands onto his knees, drowsy; on the bed
+ * in the bedrooms).
+ * Mochi only: wandering-lost (soaking wet and lost, walks slowly and uncertainly while turning its head to the left
+ * and then to the right, stops, trembles softly with drops dripping off its fur, then gives a small sad meow).
+ * Mamas only: waving-goodbye (faces Ali, raises one hand high and waves it slowly left and right a few times,
+ * cheerfully bobbing a little on tiptoe, saying goodbye before going home).
+ * Mochi only: pawing-at-tv-screen (hops in front of a television, stands on its hind legs and pats the ball on the
+ * screen with its front paw a few times, then sits back down and tilts its head, puzzled, because the ball can't be
+ * caught; the TV and a "?" are drawn with it).
+ * Mamas only: writing-schedule (sits cross-legged on the carpet beside Mother, drawing his daily schedule on a big
+ * sheet of paper with crayons: a television, a ball, a broom and the Qur'an, each with a little scribbled word; after
+ * each picture he turns to Mother and nods softly; the carpet, paper and crayon are drawn with him).
+ * Mochi only: dashing-under-desk (jumps with fright, then dashes quickly but smoothly under a wooden study desk and
+ * lies curled up beneath it, now and then leaning out to peek; the desk is drawn with it).
+ * Mamas only: watching-tv-hugging-pillow (sits on a sofa hugging a pillow at his chest, absorbed in a switched-on TV
+ * at his right, leaning in towards it and now and then wiggling a little with joy; the sofa and TV are drawn with him).
+ * Mochi only: covering-head-with-paws (curled up at the foot of the bed with its tail wrapped round, slowly covers its
+ * head with both front paws like an earthquake drill, now and then lifting one paw to peek out cutely; bedrooms).
+ * Mamas only: peeking-into-box-sneakily (stands at a cake box on a little stool, glances carefully right and left as
+ * if afraid of being caught, then slowly lifts its lid step by step and peeks in; the box and stool are drawn with him).
+ * Mamas only: knocking-door (stands before a closed bedroom door at his right, raises his right hand and softly knocks
+ * three times with the knuckles while bowing a little, then lowers the hand to his side and waits; the door is drawn
+ * with him).
+ * Mamas only: catching-falling-cake (a slice of cake pops out of an open cake box on a stool at his right, he quickly
+ * holds out both hands and catches it before it falls, then lets out a long sigh of relief; box and cake drawn with him).
+ * Mamas only: brushing-teeth (stands at a small sink holding a little toothbrush and slowly brushes the upper, lower,
+ * front and back teeth while white foam builds at the mouth, now and then gargling from a small cup; sink drawn with him).
+ * Mamas only: putting-toys-in-box (squats down, picks his toys up off the floor one by one, a toy car, a block and a
+ * wooden elephant, and sets each neatly into a toy box at his right, then closes its lid and stands up smiling,
+ * satisfied; the toys and box are drawn with him).
+ * Mamas only: ducking-under-desk (crouches under a sturdy wooden study desk with his head ducked, one hand covering
+ * his head and the other gripping a desk leg tightly; the desk and Mother kneeling and ducking beside it are drawn
+ * with him).
  */
 export const ACTIONS = [
   'holding',
@@ -94,8 +224,62 @@ export const ACTIONS = [
   'opening-door',
   'craving',
   'hiding-under-blanket',
+  'blocks-collapsing',
   'shouting',
   'startled',
+  'scratching-head',
+  'sleeping-in-bed',
+  'falling-asleep',
+  'rolling-in-bed',
+  'stacking-blocks',
+  'turning-on-flashlight',
+  'hiding-under-sofa',
+  'hiding-behind-sofa',
+  'doing-wudhu',
+  'drying-face-with-towel',
+  'hiding-behind-pillow',
+  'kicking-ball',
+  'lying-on-right-side',
+  'praying-hastily',
+  'performing-salah',
+  'shaking-blanket',
+  'shaking-pillow',
+  'jumping-over-puddle',
+  'grooming-tail',
+  'pointing-at-sky',
+  'swinging',
+  'pointing-at-bee',
+  'drawing-with-crayon',
+  'gripping-swing-rope',
+  'holding-shoulders',
+  'pushing-swing',
+  'pushing-toy-car',
+  'shaking-hands',
+  'sitting-on-swing',
+  'stomping-arms-crossed',
+  'tugging-swing-rope',
+  'covering-mouth-with-hand',
+  'chasing-leaf',
+  'drinking-from-bowl',
+  'falling-into-puddle',
+  'lifting-water-dipper',
+  'lifting-plate-carefully',
+  'chasing-leaf-over-fence',
+  'sneezing-and-rolling',
+  'yawning-wide',
+  'wandering-lost',
+  'waving-goodbye',
+  'pawing-at-tv-screen',
+  'dashing-under-desk',
+  'watching-tv-hugging-pillow',
+  'covering-head-with-paws',
+  'peeking-into-box-sneakily',
+  'knocking-door',
+  'catching-falling-cake',
+  'putting-toys-in-box',
+  'writing-schedule',
+  'ducking-under-desk',
+  'brushing-teeth',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;
@@ -123,8 +307,10 @@ export const INTRO_MUSIC_GAIN = 1.625;
 
 export const FORMAT_SPEC = {
   // the opening stays short (at most 5 s, longer intro music fades out) so children reach the story quickly
-  standard: { width: 1920, height: 1080, introSeconds: 3, outroSeconds: 4, maxIntroSeconds: 5, maxOutroSeconds: 12 },
-  short: { width: 1080, height: 1920, introSeconds: 1.5, outroSeconds: 2, maxIntroSeconds: 3, maxOutroSeconds: 4 },
+  // the closing is long enough for a YouTube end screen (5–20 s), so the owner can point to the next video
+  standard: { width: 1920, height: 1080, introSeconds: 3, outroSeconds: 8, maxIntroSeconds: 5, maxOutroSeconds: 12 },
+  // a Short has no opening card: viewers decide in the first 3 s whether to swipe, so it opens on the hook itself
+  short: { width: 1080, height: 1920, introSeconds: 0, outroSeconds: 2, maxIntroSeconds: 0, maxOutroSeconds: 4 },
 } as const;
 
 /** Voice pitch shift limit (semitones). Beyond this voice starts sounding unnatural. */
@@ -238,6 +424,8 @@ export const BACKGROUND_LABEL: Record<(typeof BACKGROUNDS)[number], string> = {
   'night-storm': 'malam hujan petir (luar rumah)',
   'living-room': 'ruang tamu',
   garden: 'taman',
+  'bee-garden': 'taman dengan pohon sarang lebah',
+  honeycomb: 'sarang lebah & madu (dekat)',
   mosque: 'masjid',
   kitchen: 'dapur',
   'night-sky': 'langit malam',
@@ -248,8 +436,10 @@ export const BACKGROUND_LABEL: Record<(typeof BACKGROUNDS)[number], string> = {
   school: 'sekolah',
   'school-gate': 'gerbang sekolah',
   'school-yard': 'halaman sekolah',
+  'rainy-window': 'dekat jendela saat hujan deras',
   'school-canteen': 'kantin sekolah',
   yard: 'halaman rumah',
+  'yard-evening': 'halaman rumah senja',
   library: 'perpustakaan',
   ablution: 'tempat wudhu',
   'inside-mosque': 'dalam masjid',
@@ -321,12 +511,52 @@ export const EDITABLE_PROMPTS = {
  * child is a cheerful male voice with `pitch` (semitones) raised; the shift is baked into the generated file.
  */
 /** Pace every AI voice keeps: the audience are young children who must follow every word. */
+/** Longest scene voice tone (a short mood, not a second script). */
+export const MAX_VOICE_TONE_CHARS = 80;
+
+/** Ready-made AI voice tones the owner can pick for a scene (any other short mood can be typed too). */
+export const VOICE_TONE_OPTIONS = [
+  'bercerita seram dan misterius',
+  'ketakutan dan sedikit gemetar',
+  'kaget',
+  'sedih dan pelan',
+  'menangis tersedu',
+  'gembira dan bersemangat',
+  'penasaran',
+  'lega',
+  'menyesal',
+  'berbisik pelan',
+  'tegas tapi tetap lembut',
+  'menenangkan dan penuh kasih',
+  'lucu dan jenaka',
+] as const;
+
 const CHILD_PACE = 'dengan tempo pelan dan jelas yang mudah dipahami anak kecil, tidak terburu-buru, dan beri jeda di setiap koma dan titik';
 
-export const AI_VOICES: Record<(typeof SPEAKERS)[number], { voice: string; style: string; pitch?: number }> = {
-  narrator: { voice: 'Vindemiatrix', style: `Bacakan dengan hangat, tenang, dan pelan seperti mendongeng sebelum tidur untuk anak-anak, ${CHILD_PACE}` },
+/** How a voice sounds on one model: the Gemini voice and the pitch shift (semitones) applied after it. */
+export interface AiVoiceSound {
+  voice: string;
+  pitch?: number;
+}
+
+/**
+ * AI voice per speaker. `fallback` is the sound on the older model, when the newest one does not suit it there
+ * (Mamas's raised man's voice breaks up on the older model, so it uses a young voice instead).
+ */
+export const AI_VOICES: Record<(typeof SPEAKERS)[number], AiVoiceSound & { style: string; fallback?: AiVoiceSound }> = {
+  narrator: {
+    voice: 'Vindemiatrix',
+    style: `Bacakan dengan hangat, tenang, dan pelan seperti mendongeng sebelum tidur untuk anak-anak, ${CHILD_PACE}`,
+    // Vindemiatrix sounds unnatural on the older model, so the narrator there gets a softer, more human voice
+    fallback: { voice: 'Achernar' },
+  },
   mother: { voice: 'Sulafat', style: `Ucapkan dengan lembut, sabar, dan penuh kasih seperti seorang ibu berbicara kepada anaknya, ${CHILD_PACE}` },
-  mamas: { voice: 'Achird', style: `Ucapkan dengan ceria dan polos seperti anak laki-laki berumur empat tahun, ${CHILD_PACE}`, pitch: 4 },
+  mamas: {
+    voice: 'Achird',
+    style: `Ucapkan dengan ceria dan polos seperti anak laki-laki berumur empat tahun, ${CHILD_PACE}`,
+    pitch: 4,
+    fallback: { voice: 'Leda', pitch: 1.5 },
+  },
   mochi: { voice: 'Puck', style: `Ucapkan dengan lucu dan riang, ${CHILD_PACE}` },
-  friend: { voice: 'Fenrir', style: `Ucapkan dengan riang seperti anak laki-laki berumur lima tahun, ${CHILD_PACE}`, pitch: 4 },
+  friend: { voice: 'Sadachbia', style: `Ucapkan dengan riang seperti anak laki-laki berumur lima tahun, ${CHILD_PACE}`, pitch: 2 },
 };

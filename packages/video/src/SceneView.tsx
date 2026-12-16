@@ -3,7 +3,8 @@ import { AbsoluteFill, Easing, interpolate, spring, useCurrentFrame, useVideoCon
 import type { Action, Scene as AdeganData, Character as KarakterId } from '@kantor/shared/types';
 import { Backdrop, DARK_BACKGROUNDS, STORM_BACKGROUNDS } from './backgrounds/Backdrop';
 import { LightningCuesProvider, lightningAt } from './backgrounds/LightningCues';
-import { activeActions, didEarlier, expressionAt, hasTimedActions, phraseFrame, timeActions } from '@kantor/shared/sceneTimeline';
+import { activeActions, didEarlier, expressionAt, hasTimedActions, timeActions } from '@kantor/shared/sceneTimeline';
+import { alignedLineStarts, phraseLocator, type SpeechAlignment } from '@kantor/shared/speechAlignment';
 import { SPEECH_BREATH_SECONDS as BREATH_SECONDS, SUBTITLE_MAX_WORDS, subtitleLines, subtitleStarts } from '@kantor/shared/subtitleTiming';
 import { MochiFall } from './characters/MochiFall';
 import { HugArms } from './characters/HugArm';
@@ -11,9 +12,17 @@ import { isSadLike } from './characters/emotion';
 import { actionBeat, beatShots, moodBeat } from './camera/beatShots';
 import { IllustrationLayer } from './illustration/IllustrationLayer';
 import { CutawayLayer } from './camera/CutawayLayer';
+import { arabicFontSize } from './arabicText';
+import { BlackoutLayer } from './camera/BlackoutLayer';
+import { framePairs, pairShiftToFit } from './camera/pairFraming';
+import { BeesAboveCharacters } from './backgrounds/Bees';
+import { blackoutDarkness, lightPool } from './camera/blackout';
 import { cutawayWindows } from './camera/cutaways';
 import { MOTHER_KNEEL_DROP } from './characters/Mother';
+import { MOTHER_RIG_HEIGHT, TOWEL_CHILD_OFFSET_RIG } from './characters/towelMotion';
+import { SHOULDERS_CHILD_OFFSET_RIG } from './characters/holdingShoulders';
 import { approach, bedClimbY, childApproachGoal, hugArmAims } from './characters/interactions';
+import { handshakePair } from './characters/shakingHands';
 import { drawOrder, mochiLeavesRow, rowAtStart, stageInteractions } from './characters/staging';
 import { FRONT_DOOR, FrontDoor } from './backgrounds/HouseFront';
 import { DOOR_STANCE_X, doorOpen, doorReach, placeAroundDoor } from './backgrounds/door';
@@ -40,10 +49,18 @@ const APPROACH_GAP_X = 170;
 const BLANKET_APPROACH_GAP_X = 300;
 /** Frames into the scene before Mochi starts walking. */
 const APPROACH_DELAY_FRAMES = 12;
+/** Where a flashlight shines from in a power cut: in Mother's hand, else on the table of the room. */
+const FLASHLIGHT_FROM_MOTHER = { x: 70, y: 150 };
+const FLASHLIGHT_SPOT: Partial<Record<AdeganData['background'], { x: number; y: number }>> = {
+  'bedroom-night': { x: 1050, y: 660 },
+  'bedroom-storm': { x: 1050, y: 660 },
+  'living-room': { x: 1450, y: 620 },
+};
+const DEFAULT_FLASHLIGHT_SPOT = { x: 1400, y: 620 };
 /** A cutaway without an end shows its place this long (seconds). */
 const DEFAULT_CUTAWAY_SECONDS = 4;
-/** Actions done sitting down: such a character does not walk into the scene. */
-const SITTING_ACTIONS: readonly Action[] = ['hugging-knees', 'hiding-under-blanket'];
+/** Actions done sitting or lying down: such a character does not walk into the scene. */
+const SITTING_ACTIONS: readonly Action[] = ['hugging-knees', 'hiding-under-blanket', 'sleeping-in-bed', 'falling-asleep', 'lying-on-right-side', 'rolling-in-bed', 'stacking-blocks', 'grooming-tail', 'drawing-with-crayon', 'sitting-on-swing', 'yawning-wide', 'watching-tv-hugging-pillow', 'writing-schedule', 'ducking-under-desk'];
 /** A child diving from the floor onto the bed: frames in the air and height of the leap. */
 const DIVE_FRAMES = 14;
 const DIVE_ARC_HEIGHT = 150;
@@ -287,12 +304,13 @@ const WARNA_PEMBICARA: Record<string, { nama: string; warna: string }> = {
 };
 
 /** Subtitle ala karaoke: kata muncul satu per satu sesuai perkiraan waktu bicara. */
-const Subtitle: React.FC<{ text: string; durasi: number; speaker: string; mulai: number; shifts?: (number | null)[] }> = ({
+const Subtitle: React.FC<{ text: string; durasi: number; speaker: string; mulai: number; shifts?: (number | null)[]; alignment?: SpeechAlignment }> = ({
   text,
   durasi,
   speaker,
   mulai,
   shifts,
+  alignment,
 }) => {
   const { fps, width, height } = useVideoConfig();
   const vertikal = height > width;
@@ -302,7 +320,9 @@ const Subtitle: React.FC<{ text: string; durasi: number; speaker: string; mulai:
   // ends a breath before the scene does; the owner's corrections move single lines
   const potongan = subtitleLines(text, SUBTITLE_MAX_WORDS[vertikal ? 'short' : 'standard']);
   const speechSeconds = Math.max(1, durasi / fps - BREATH_SECONDS);
-  const awal = subtitleStarts(potongan, speechSeconds, shifts).map((s) => Math.round(s * fps));
+  // a line starts where the recording says its first word, when the recording's pauses were measured
+  const base = alignment ? alignedLineStarts(text, potongan, alignment) : undefined;
+  const awal = subtitleStarts(potongan, speechSeconds, shifts, base).map((s) => Math.round(s * fps));
   const aktif = Math.max(0, awal.findLastIndex((start) => frame >= start));
   const awalPotongan = awal[aktif];
   const lokal = frame - awalPotongan;
@@ -417,12 +437,19 @@ const TeksLayar: React.FC<{ text: string; gelap: boolean; besar?: boolean }> = (
   );
 };
 
+/** Arabic size on a prayer card that also shows latin and meaning (px). */
+const PRAYER_ARABIC_PX = 76;
+const PRAYER_ARABIC_VERTICAL_PX = 64;
+
 const KartuDoa: React.FC<{ prayer: NonNullable<AdeganData['prayer']>; title?: string }> = ({ prayer, title }) => {
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
   const vertikal = height > width;
   const masuk = spring({ frame, fps, config: { damping: 14, stiffness: 90 } });
   const melayang = Math.sin(frame / 30) * 6;
+  // alone on the card the Arabic sizes itself to its length; with latin and meaning it keeps the fixed size
+  const fixedArabicSize = vertikal ? PRAYER_ARABIC_VERTICAL_PX : PRAYER_ARABIC_PX;
+  const arabicSize = prayer.arabicOnly ? arabicFontSize(prayer.arabic, vertikal) : fixedArabicSize;
   return (
     <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'center' }}>
       {/* kilau lembut di sekitar kartu */}
@@ -458,11 +485,15 @@ const KartuDoa: React.FC<{ prayer: NonNullable<AdeganData['prayer']>; title?: st
         {title ? (
           <div style={{ fontFamily: titleFont, fontSize: 52, fontWeight: 700, color: '#2F6F5E', marginBottom: 20 }}>{title}</div>
         ) : null}
-        <div dir="rtl" style={{ fontFamily: arabicFont, fontSize: vertikal ? 64 : 76, lineHeight: 1.7, color: warna.teksGelap, fontWeight: 700 }}>
+        <div dir="rtl" style={{ fontFamily: arabicFont, fontSize: arabicSize, lineHeight: 1.7, color: warna.teksGelap, fontWeight: 700 }}>
           {prayer.arabic}
         </div>
-        <div style={{ fontFamily: textFont, fontStyle: 'italic', fontSize: 40, color: '#5A5470', marginTop: 18 }}>{prayer.latin}</div>
-        <div style={{ fontFamily: textFont, fontWeight: 700, fontSize: 40, color: '#2F6F5E', marginTop: 18 }}>“{prayer.meaning}”</div>
+        {prayer.arabicOnly ? null : (
+          <>
+            <div style={{ fontFamily: textFont, fontStyle: 'italic', fontSize: 40, color: '#5A5470', marginTop: 18 }}>{prayer.latin}</div>
+            <div style={{ fontFamily: textFont, fontWeight: 700, fontSize: 40, color: '#2F6F5E', marginTop: 18 }}>“{prayer.meaning}”</div>
+          </>
+        )}
       </div>
     </AbsoluteFill>
   );
@@ -639,7 +670,9 @@ export const SceneView: React.FC<{
   transisi?: number;
   /** tempat berbeda dari adegan sebelumnya → dibuka dengan shot lebar */
   latarBaru?: boolean;
-}> = ({ data, durasi, denganSubtitle, indeks = 0, sebelumnya = [], transisi = 0, latarBaru = true }) => {
+  /** one calm wide shot for the whole scene (a book illustration: everyone in view, no camera beats) */
+  wideShot?: boolean;
+}> = ({ data, durasi, denganSubtitle, indeks = 0, sebelumnya = [], transisi = 0, latarBaru = true, wideShot = false }) => {
   const frame = useCurrentFrame();
   const { fps, width: fw, height: fh } = useVideoConfig();
   const vertikal = fh > fw;
@@ -650,22 +683,24 @@ export const SceneView: React.FC<{
   const durasiIsi = durasi - transisi;
   // actions that change during the scene start at their words in the narration (`at`)
   const speechFrames = Math.max(1, durasiIsi - fps * BREATH_SECONDS);
-  const timed = timeActions(data.actions ?? [], data.narration, transisi, speechFrames);
+  // when each phrase is spoken: from the recording's pauses when measured at render, else spread by word weight
+  const cueFrame = phraseLocator(data.narration, transisi, speechFrames, fps, data.speechAlignment);
+  const timed = timeActions(data.actions ?? [], data.narration, transisi, speechFrames, cueFrame);
   const sequenced = hasTimedActions(data.actions);
   const nowActions = sequenced ? activeActions(timed, frame) : timed;
   const aktif: AdeganData = sequenced ? { ...data, actions: nowActions } : data;
   const startOf = (id: KarakterId) => nowActions.find((a) => a.character === id)?.startFrame ?? 0;
   // each character's own expression (moods), changing at its words; else the scene's expression
   const ekspresi = (id: KarakterId) =>
-    expressionAt(data.moods, id, frame, { narration: data.narration, expression: data.expression, speechStart: transisi, speechFrames });
+    expressionAt(data.moods, id, frame, { narration: data.narration, expression: data.expression, speechStart: transisi, speechFrames, locate: cueFrame });
   const cutaways = cutawayWindows(
     data.cutaways ?? [],
-    (words) => phraseFrame(data.narration, words, transisi, speechFrames),
+    cueFrame,
     durasi,
     Math.round(fps * DEFAULT_CUTAWAY_SECONDS),
   );
   const lightningCues = (data.lightningAt ?? [])
-    .map((words) => phraseFrame(data.narration, words, transisi, speechFrames))
+    .map((words) => cueFrame(words))
     .filter((cue): cue is number => cue !== undefined);
 
 
@@ -686,11 +721,13 @@ export const SceneView: React.FC<{
       ? { start: sequenced ? startOf('mochi') : transisi + Math.round(fps * FALL_DELAY_SECONDS), landing: { x: kasur.x - 110, y: 885 } }
       : undefined;
   const mochiStartledOnBed = aksiMochi === 'startled' && mochiOnBed ? mochiOnBed : undefined;
+  // Mochi curled up at the foot of the bed, covering its head with its paws
+  const mochiCoveringOnBed = aksiMochi === 'covering-head-with-paws' ? (mochiOnBed ?? bedFoot) : undefined;
   const dikelilingi = aksiMochi === 'circling' ? (['mamas', 'mother'] as const).find((id) => data.characters.includes(id)) : undefined;
   // touching characters: a child on the bed, Mochi carried or walking up to someone, Mother hugging a child
   const staging = isDoa ? {} : stageInteractions(aktif, { hasBed: Boolean(bedFoot) });
   const bedSeat = staging.sitterOnBed && bedFoot ? { x: bedFoot.x + BED_SEAT_OFFSET.x, y: bedFoot.y + BED_SEAT_OFFSET.y } : undefined;
-  const mochiLepas = Boolean(kasur || dikelilingi || mochiStartledOnBed || mochiLeavesRow(staging));
+  const mochiLepas = Boolean(kasur || dikelilingi || mochiStartledOnBed || mochiCoveringOnBed || mochiLeavesRow(staging));
   // abaikan id karakter lama yang sudah tidak ada (misal dari episode sebelum konsep berubah)
   const urut = isDoa
     ? []
@@ -716,6 +753,25 @@ export const SceneView: React.FC<{
   const iDipeluk = staging.hugged ? urut.indexOf(staging.hugged) : -1;
   // hugged: the child stands in front of Mother, at her right side
   if (iIbu >= 0 && iDipeluk >= 0) xs[iDipeluk] = xs[iIbu] + HUG_OFFSET_X;
+  // face dried with a towel: the child stands at Mother's right, within reach of her kneeling arm
+  const iDikeringkan = staging.dried ? urut.indexOf(staging.dried) : -1;
+  if (iIbu >= 0 && iDikeringkan >= 0) xs[iDikeringkan] = xs[iIbu] + (TOWEL_CHILD_OFFSET_RIG * tinggiDari('mother')) / MOTHER_RIG_HEIGHT;
+  // shoulders held: the child stands close at Mother's right, within reach of both her kneeling arms
+  const iDipegangBahu = staging.heldByShoulders ? urut.indexOf(staging.heldByShoulders) : -1;
+  if (iIbu >= 0 && iDipegangBahu >= 0) xs[iDipegangBahu] = xs[iIbu] + (SHOULDERS_CHILD_OFFSET_RIG * tinggiDari('mother')) / MOTHER_RIG_HEIGHT;
+  // the child Mother touches with her own arms (towel, hands on the shoulders) is drawn behind her
+  const iDisentuh = iDikeringkan >= 0 ? iDikeringkan : iDipegangBahu;
+  // on the narrow Shorts stage the child at her right could stand past its edge: move them both left
+  if (iIbu >= 0 && iDisentuh >= 0) {
+    const shift = pairShiftToFit(xs[iDisentuh], (tinggiDari(urut[iDisentuh]) * 240) / 400 / 2, fw);
+    xs[iIbu] -= shift;
+    xs[iDisentuh] -= shift;
+  }
+  // shaking hands: the two children stand close enough for their reaching hands to meet
+  const iSalam = staging.handshakeGiver ? urut.indexOf(staging.handshakeGiver) : -1;
+  const iDisalami = staging.handshakePartner ? urut.indexOf(staging.handshakePartner) : -1;
+  const salaman = iSalam >= 0 && iDisalami >= 0 ? handshakePair(xs[iSalam], xs[iDisalami], { giver: tinggiDari(urut[iSalam]), partner: tinggiDari(urut[iDisalami]) }) : undefined;
+  if (salaman) [xs[iSalam], xs[iDisalami]] = [salaman.giverX, salaman.partnerX];
   // a child walking up to someone (action 'approaching'): from its spot to beside them, legs stepping
   const jalanAnak = new Map<number, { step: number | null; facing: -1 | 1 }>();
   urut.forEach((id, i) => {
@@ -741,26 +797,33 @@ export const SceneView: React.FC<{
   const sejakPintu = frame - transisi - DOOR_DELAY_FRAMES;
   const bukaPintu = iPembuka >= 0 ? doorOpen(sejakPintu) : 0;
   // Mother is drawn before the child she hugs, so her arm can lie over the child
-  const urutanGambar = drawOrder(urut.length, iIbu, iDipeluk);
+  // ...and drawn after the child whose face she dries, so the towel lies on the child's face
+  // ...and after the child whose shoulders she holds, so her hands lie on the child's shoulders
+  const urutanGambar = iDisentuh >= 0 && iIbu >= 0 ? drawOrder(urut.length, iDisentuh, iIbu) : drawOrder(urut.length, iIbu, iDipeluk);
   const iPembicara = urut.findIndex((id) => id === data.speaker);
 
   // titik wajah tiap karakter & tengah rombongan, untuk membidik kamera
   const wajah = urut.map((id, i) => ({ x: xs[i], y: lantai - tinggiDari(id) * 0.62 }));
+  // Mother and the child she touches or hugs share one picture: every shot of either aims between them
+  const wajahKamera = framePairs(wajah, [
+    [iIbu, iDisentuh],
+    [iIbu, iDipeluk],
+  ]);
   const tinggiMaks = urut.length ? Math.max(...urut.map(tinggiDari)) : 0;
   const tengah = urut.length ? { x: xs.reduce((a, b) => a + b, 0) / xs.length, y: lantai - tinggiMaks * 0.55 } : { x: 960, y: 560 };
   /** Where a character's face is now: in the row, on the bed, or Mochi on the bed. */
   const titikFokus = (id: KarakterId): { x: number; y: number } => {
     const i = urut.indexOf(id);
-    if (i >= 0) return wajah[i];
+    if (i >= 0) return wajahKamera[i];
     if (id === staging.sitterOnBed && bedSeat) return { x: bedSeat.x, y: bedSeat.y - tinggiDari(id) * 0.55 };
-    const mochiSpot = id === 'mochi' ? (mochiOnBed ?? kasur) : undefined;
+    const mochiSpot = id === 'mochi' ? (mochiOnBed ?? kasur ?? mochiCoveringOnBed) : undefined;
     if (mochiSpot) return { x: mochiSpot.x, y: mochiSpot.y - tinggiDari('mochi') * 0.45 };
     return tengah;
   };
   // a character whose expression changes at its words is a beat too
   const moodBeats = (data.moods ?? [])
     .filter((m) => m.at && data.characters.includes(m.character))
-    .map((m) => ({ mood: m, frame: phraseFrame(data.narration, m.at ?? '', transisi, speechFrames) }))
+    .map((m) => ({ mood: m, frame: cueFrame(m.at ?? '') }))
     .filter((m): m is { mood: typeof m.mood; frame: number } => m.frame !== undefined && m.frame > 0)
     .map((m) => moodBeat(m.mood.expression, m.frame, m.mood.character));
   // pendengar: tokoh manusia selain speaker (Mochi kalau hanya dia)
@@ -785,16 +848,29 @@ export const SceneView: React.FC<{
     // the whole fall must stay in view: one wide shot for the scene
     rencana.splice(0, rencana.length, { shot: 'lebar', mulai: 0, durasi });
   }
+  if (wideShot) rencana.splice(0, rencana.length, { shot: 'lebar', mulai: 0, durasi });
   // karakter yang baru berjalan masuk harus terlihat: jangan buka dengan close-up
   if (adaYangBaru && ['dekat', 'reaksi', 'bahu'].includes(rencana[0].shot)) rencana[0].shot = 'sedang';
   const iShot = Math.max(0, rencana.findLastIndex((r) => frame >= r.mulai));
   const sekarang = rencana[iShot];
   const t = interpolate(frame - sekarang.mulai, [0, sekarang.durasi], [0, 1], { extrapolateRight: 'clamp', easing: Easing.inOut(Easing.sin) });
-  const lensa = hitungLensa(sekarang.shot, t, { wajah, tengah, iPembicara, iPendengar }, frame, fw, fh, {
+  const lensa = hitungLensa(sekarang.shot, t, { wajah: wajahKamera, tengah, iPembicara, iPendengar }, frame, fw, fh, {
     lokal: frame - sekarang.mulai,
     fokus: sekarang.focus ? titikFokus(sekarang.focus) : undefined,
   });
   const kam = lensa.kam;
+  // a power cut: the room goes dark at its words, and a flashlight lights a warm pool near Mother (or the table)
+  const blackoutStart = data.blackout ? (data.blackout.at ? (cueFrame(data.blackout.at) ?? 0) : 0) : undefined;
+  const darkness = blackoutStart === undefined || isDoa ? 0 : blackoutDarkness(frame, blackoutStart);
+  const lightStart = data.blackout?.flashlightAt
+    ? cueFrame(data.blackout.flashlightAt)
+    : data.blackout?.flashlight
+      ? 0
+      : undefined;
+  const iSenter = urut.indexOf('mother');
+  const lightStage =
+    iSenter >= 0 ? { x: wajah[iSenter].x + FLASHLIGHT_FROM_MOTHER.x, y: wajah[iSenter].y + FLASHLIGHT_FROM_MOTHER.y } : (FLASHLIGHT_SPOT[data.background] ?? DEFAULT_FLASHLIGHT_SPOT);
+  const lightScreen = { x: fw / 2 + (lightStage.x - kam.x) * kam.z, y: fh / 2 + (lightStage.y - kam.y) * kam.z };
   // hentakan kecil saat pindah shot (cut), supaya potongan terasa hidup tapi tidak mengagetkan
   const hentak = iShot > 0 ? 1 + 0.025 * Math.max(0, 1 - (frame - sekarang.mulai) / 8) : 1;
 
@@ -893,6 +969,11 @@ export const SceneView: React.FC<{
                 <CharacterFigure id="mochi" expression="surprised" bicara={false} tinggi={tinggiDari('mochi')} offset={37} lihatX={1} masuk="ada" action="startled" actionStart={startOf('mochi')} />
               </div>
             ) : null}
+            {mochiCoveringOnBed ? (
+              <div style={{ position: 'absolute', left: mochiCoveringOnBed.x - (tinggiDari('mochi') * 240) / 400 / 2, top: mochiCoveringOnBed.y - tinggiDari('mochi') }}>
+                <CharacterFigure id="mochi" expression="calm" bicara={false} tinggi={tinggiDari('mochi')} offset={37} masuk="ada" action="covering-head-with-paws" actionStart={startOf('mochi')} />
+              </div>
+            ) : null}
             {bedSeat && staging.sitterOnBed && sedangLoncat && loncatDari !== undefined ? (
               <DivingChild
                 id={staging.sitterOnBed}
@@ -945,16 +1026,24 @@ export const SceneView: React.FC<{
             let lihatX = iPembicara >= 0 && iPembicara !== i ? Math.sign(xs[iPembicara] - xs[i]) : 0;
             // di Shorts karakter langsung muncul (berjalan masuk terlalu lama untuk video < 60 detik)
             const dalamPelukan = Boolean(staging.hugged) && (id === 'mother' || id === staging.hugged);
+            // Mother and the child whose face she dries are already together and keep still too
+            // ...and so do Mother and the child whose shoulders she holds
+            const disentuh =
+              (Boolean(staging.dried) && (id === 'mother' || id === staging.dried)) ||
+              (Boolean(staging.heldByShoulders) && (id === 'mother' || id === staging.heldByShoulders));
             // someone sitting (hugging the knees, under a blanket) is already there instead of walking in
             const duduk = SITTING_ACTIONS.includes(aktif.actions?.find((a) => a.character === id)?.action ?? 'holding');
-            const masuk: Entrance = sebelumnya.includes(id) || dalamPelukan || i === iPembuka || duduk ? 'ada' : vertikal || xs[i] === 960 ? 'muncul' : xs[i] < 960 ? 'kiri' : 'kanan';
+            // the two children shaking hands already stand together and move as one pair
+            const bersalaman = Boolean(salaman) && (i === iSalam || i === iDisalami);
+            const sisiSalam = i === iDisalami ? salaman?.partnerSide : salaman?.side;
+            const masuk: Entrance = sebelumnya.includes(id) || dalamPelukan || disentuh || bersalaman || i === iPembuka || duduk ? 'ada' : vertikal || xs[i] === 960 ? 'muncul' : xs[i] < 960 ? 'kiri' : 'kanan';
             const aksiIni = aktif.actions?.find((a) => a.character === id);
             const gaya = gerakHidup(id, i, frame, {
               bicara: data.speaker === id,
               mendengar: i !== iPembicara && iPembicara >= 0,
               lihatX,
               // the hug pair stays still, so Mother's arm stays on the child's shoulders
-              beraksi: (!!aksiIni && aksiIni.action !== 'circling') || dalamPelukan,
+              beraksi: (!!aksiIni && aksiIni.action !== 'circling') || dalamPelukan || disentuh || bersalaman,
               aksi: aksiIni?.action,
             });
             if (gaya.lihatX !== undefined) lihatX = gaya.lihatX;
@@ -963,6 +1052,19 @@ export const SceneView: React.FC<{
             if (i === iPembuka) lihatX = -1;
             if (jalanAnak.has(i)) lihatX = jalanAnak.get(i)!.facing;
             if (aksiIni?.action === 'shouting') lihatX = 1;
+            // Mother points her flashlight at Mamas, so she turns towards him
+            const iMamas = urut.indexOf('mamas');
+            if (aksiIni?.action === 'turning-on-flashlight' && iMamas >= 0 && iMamas !== i) lihatX = Math.sign(xs[iMamas] - xs[i]);
+            // Mochi grooming its tail glances sideways at Mamas
+            if (aksiIni?.action === 'grooming-tail' && iMamas >= 0 && iMamas !== i) lihatX = Math.sign(xs[iMamas] - xs[i]);
+            // Mamas waving goodbye faces Ali
+            const iAli = urut.indexOf('friend');
+            if (aksiIni?.action === 'waving-goodbye' && iAli >= 0 && iAli !== i) lihatX = Math.sign(xs[iAli] - xs[i]);
+            // Mamas drawing his schedule turns to Mother beside him now and then
+            if (aksiIni?.action === 'writing-schedule' && iIbu >= 0 && iIbu !== i) lihatX = Math.sign(xs[iIbu] - xs[i]);
+            // Mother and the child whose face she dries (or whose shoulders she holds) look at each other (the child
+            // stands at her right)
+            if (disentuh) lihatX = id === 'mother' ? 1 : -1;
             return (
               <React.Fragment key={id}>
               {keliling && !keliling.depan ? keliling.el : null}
@@ -987,11 +1089,13 @@ export const SceneView: React.FC<{
                   offset={i * 37}
                   lihatX={lihatX}
                   masuk={masuk}
-                  action={aksiIni?.action}
+                  action={bersalaman ? 'shaking-hands' : aksiIni?.action}
                   heldItem={aksiIni?.heldItem}
                   carriedCat={staging.carrier === id ? staging.carriedCat : undefined}
                   reach={i === iPembuka ? doorReach(sejakPintu) : undefined}
-                  actionStart={startOf(id)}
+                  // the friend takes the hand in step with Mamas, so both hands shake together
+                  actionStart={bersalaman ? startOf(urut[iSalam]) : startOf(id)}
+                  handshakeSide={bersalaman ? sisiSalam : undefined}
                   listening={iPembicara >= 0 && i !== iPembicara}
                   langkah={jalanAnak.get(i)?.step ?? undefined}
                 />
@@ -1010,6 +1114,8 @@ export const SceneView: React.FC<{
               mulai={transisi + 6}
             />
           ) : null}
+          {/* small creatures of the place that fly in front of the characters, so they stay visible */}
+          {data.background === 'bee-garden' ? <BeesAboveCharacters /> : null}
         </div>
 
         {/* lapisan depan: perabot/tanaman kabur yang menyapu cepat saat kamera bergerak */}
@@ -1031,6 +1137,9 @@ export const SceneView: React.FC<{
           style={{ backgroundColor: '#DDE5FF', opacity: lightningAt(frame, lightningCues.length ? lightningCues : undefined).strength * LIGHTNING_OVERLAY_OPACITY, pointerEvents: 'none' }}
         />
       ) : null}
+
+      {/* a power cut darkens the room; a flashlight lights a warm pool */}
+      {darkness > 0 ? <BlackoutLayer darkness={darkness} pool={lightPool(frame, lightStart)} light={lightScreen} zoom={kam.z} /> : null}
 
       {/* another place shown for a while (night sky, desert, dawn), without the characters */}
       {cutaways.length && !isDoa ? <CutawayLayer windows={cutaways} /> : null}
@@ -1057,7 +1166,7 @@ export const SceneView: React.FC<{
 
       {data.type === 'question' ? <TitikBerpikir mulai={durasi - fps * 3} gelap={gelap} /> : null}
 
-      {denganSubtitle && !isDoa ? <Subtitle text={data.narration} durasi={durasiIsi} speaker={data.speaker} mulai={transisi} shifts={data.subtitleShifts} /> : null}
+      {denganSubtitle && !isDoa ? <Subtitle text={data.narration} durasi={durasiIsi} speaker={data.speaker} mulai={transisi} shifts={data.subtitleShifts} alignment={data.speechAlignment} /> : null}
     </AbsoluteFill>
     </LightningCuesProvider>
   );

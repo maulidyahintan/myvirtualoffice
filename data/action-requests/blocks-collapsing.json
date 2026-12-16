@@ -1,0 +1,18 @@
+{
+  "name": "blocks-collapsing",
+  "description": "Menara balok di samping Mamas goyang lalu runtuh pelan, balok-balok berjatuhan berserakan di karpet.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "mati-lampu-malam-malam-mamas-takut-ibu-a-893c",
+      "scene": 3
+    }
+  ],
+  "status": "approved",
+  "created": "2026-11-17T09:59:52.471Z",
+  "updated": "2026-11-17T10:31:59.211Z",
+  "note": "Sudah digabung ke proyek dan siap dipakai Sutradara.",
+  "sample": "aksi-blocks-collapsing.mp4"
+}

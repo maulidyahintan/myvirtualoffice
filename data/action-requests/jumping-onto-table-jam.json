@@ -1,0 +1,16 @@
+{
+  "name": "jumping-onto-table-jam",
+  "description": "Mochi melompat ke atas meja dapur, menyenggol roti hingga jatuh, kakinya menginjak selai stroberi lalu turun meninggalkan jejak kaki kecil merah di lantai.",
+  "characters": [
+    "mochi"
+  ],
+  "scenes": [
+    {
+      "episodeId": "mamas-mau-beri-hadiah-untuk-ibu-tapi-uan-a6e6",
+      "scene": 7
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-01T06:27:24.395Z",
+  "updated": "2026-12-01T06:27:24.395Z"
+}

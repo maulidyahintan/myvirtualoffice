@@ -30,10 +30,40 @@ export const IkonStill: React.FC = () => (
 );
 
 /**
- * Foto profil YouTube 800x800. YouTube memotongnya jadi lingkaran,
- * jadi isi penting ada di tengah.
+ * Channel profile picture 800x800 (YouTube and Facebook crop it to a circle, so everything that matters is in
+ * the middle): the Tasnie logo across the top, faceless Mother and Mamas standing side by side below it.
  */
 export const Avatar: React.FC = () => (
+  <AbsoluteFill style={{ background: `radial-gradient(circle at 50% 45%, #FFF6E4 0%, #FFE0EA 55%, #F7B9CD 100%)` }}>
+    <svg viewBox="0 0 800 800" style={{ position: 'absolute', inset: 0 }}>
+      <circle cx={400} cy={430} r={300} fill="#FFFFFF" opacity={0.35} />
+      <Kilau x={140} y={380} r={18} warnaIsi={WARNA_BRAND.emas} />
+      <Kilau x={665} y={420} r={14} />
+      <Kilau x={640} y={600} r={16} warnaIsi={WARNA_BRAND.pink} />
+    </svg>
+    {/* the logo across the top, inside the circle */}
+    <AbsoluteFill style={{ alignItems: 'center', top: AVATAR_LOGO_TOP }}>
+      <Logo tinggi={AVATAR_LOGO_HEIGHT} />
+    </AbsoluteFill>
+    {/* Mother and Mamas side by side */}
+    <div style={{ position: 'absolute', left: 400 - AVATAR_MOTHER_HEIGHT * 0.6 + 40, top: AVATAR_FLOOR - AVATAR_MOTHER_HEIGHT }}>
+      <CharacterFigure id="mother" expression="happy" bicara={false} tinggi={AVATAR_MOTHER_HEIGHT} lihatX={1} diam />
+    </div>
+    <div style={{ position: 'absolute', left: 400 - 20, top: AVATAR_FLOOR - AVATAR_MAMAS_HEIGHT }}>
+      <CharacterFigure id="mamas" expression="happy" bicara={false} tinggi={AVATAR_MAMAS_HEIGHT} lambai diam />
+    </div>
+  </AbsoluteFill>
+);
+
+const AVATAR_LOGO_TOP = 130;
+const AVATAR_LOGO_HEIGHT = 120;
+/** Feet of Mother and Mamas, a little above the bottom of the circle. */
+const AVATAR_FLOOR = 760;
+const AVATAR_MOTHER_HEIGHT = 470;
+const AVATAR_MAMAS_HEIGHT = 340;
+
+/** The former profile picture: the crescent moon icon only. */
+export const AvatarMoon: React.FC = () => (
   <AbsoluteFill style={{ background: `radial-gradient(circle at 50% 40%, #FFF6E4 0%, #FFE0EA 55%, #F7B9CD 100%)` }}>
     <svg viewBox="0 0 800 800" style={{ position: 'absolute', inset: 0 }}>
       <Kilau x={170} y={210} r={26} warnaIsi={WARNA_BRAND.emas} />
@@ -137,3 +167,29 @@ export const Banner: React.FC = () => (
     </div>
   </AbsoluteFill>
 );
+
+/** Part of the YouTube banner (2560x1440) used for the Facebook cover: around the safe area, with logo and cast. */
+const COVER_CROP = { x: 400, y: 380, width: 1760 } as const;
+
+/**
+ * Facebook Page cover 1640x624: the middle of the YouTube banner (logo, slogan, faceless Mother, Mamas and
+ * Mochi), so both channels look the same.
+ */
+export const FacebookCover: React.FC = () => {
+  const scale = 1640 / COVER_CROP.width;
+  return (
+    <AbsoluteFill style={{ overflow: 'hidden' }}>
+      <div
+        style={{
+          position: 'absolute',
+          width: 2560,
+          height: 1440,
+          transformOrigin: '0 0',
+          transform: `scale(${scale}) translate(${-COVER_CROP.x}px, ${-COVER_CROP.y}px)`,
+        }}
+      >
+        <Banner />
+      </div>
+    </AbsoluteFill>
+  );
+};

@@ -1,8 +1,8 @@
 {
   "id": "hadits-ikut-senang-untuk-teman-obat-iri--4ebd",
   "created": "2026-11-13T19:14:26.058Z",
-  "modified": "2026-11-16T13:56:30.948Z",
-  "status": "needs_video_approval",
+  "modified": "2026-11-20T11:10:33.992Z",
+  "status": "scheduled",
   "idea": {
     "title": "Hadits Ikut Senang untuk Teman | Obat Iri Anak",
     "series": "kenapa-ya",
@@ -48,6 +48,71 @@
       "time": "2026-11-16T13:56:30.948Z",
       "by": "pemilik",
       "message": "Dipindah ke Draft (tidak ditayangkan dulu)"
+    },
+    {
+      "time": "2026-11-20T11:07:03.461Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-11-20T11:07:04.417Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-20T11:08:03.460Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-20T11:10:02.982Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-11-22 18:30"
+    },
+    {
+      "time": "2026-11-20T11:10:03.815Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-11-20T11:10:09.069Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-11-20T11:10:09.070Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-11-22T11:30:00.000Z"
+    },
+    {
+      "time": "2026-11-20T11:10:09.072Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-11-20T11:10:13.163Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-11-20T11:10:16.835Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-11-20T11:10:25.443Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-22T11:30:00.000Z: https://www.facebook.com/reel/1811804656769471"
+    },
+    {
+      "time": "2026-11-20T11:10:29.635Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-22T11:30:00.000Z: https://www.facebook.com/reel/2630047820842748"
+    },
+    {
+      "time": "2026-11-20T11:10:33.992Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-22T11:30:00.000Z: https://www.facebook.com/reel/1029715336814180"
     }
   ],
   "source": {
@@ -217,7 +282,7 @@
     2.133,
     null
   ],
-  "statusNote": "Video siap ditonton & disetujui",
+  "statusNote": "Terjadwal tayang 2026-11-22T11:30:00.000Z",
   "audioFile": "audio/hadits-ikut-senang-untuk-teman-obat-iri--4ebd-gabung.wav",
   "render": {
     "video": "hadits-ikut-senang-untuk-teman-obat-iri--4ebd.mp4",
@@ -235,7 +300,23 @@
         "duration": 21.033333333333335
       }
     ],
-    "time": "2026-11-13T19:17:33.348Z"
+    "time": "2026-11-20T11:08:03.460Z"
   },
-  "draftedAt": "2026-11-16T13:56:30.947Z"
+  "selectedSchedule": "2026-11-22T11:30:00.000Z",
+  "youtube": {
+    "videoId": "JBdtPsPKObs",
+    "url": "https://www.youtube.com/watch?v=JBdtPsPKObs",
+    "publishTime": "2026-11-22T11:30:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
+  },
+  "facebook": {
+    "videoId": "1029715336814180",
+    "url": "https://www.facebook.com/reel/1029715336814180",
+    "kind": "reel",
+    "publishTime": "2026-11-22T11:30:00.000Z",
+    "pageId": "1383005048238430"
+  }
 }

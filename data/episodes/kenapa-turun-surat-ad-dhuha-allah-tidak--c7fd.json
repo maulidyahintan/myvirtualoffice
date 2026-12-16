@@ -1,7 +1,7 @@
 {
   "id": "kenapa-turun-surat-ad-dhuha-allah-tidak--c7fd",
   "created": "2026-11-13T00:52:53.162Z",
-  "modified": "2026-11-16T13:57:07.237Z",
+  "modified": "2026-12-16T04:47:34.167Z",
   "status": "scheduled",
   "idea": {
     "title": "Kenapa Turun Surat Ad-Dhuha? Allah Tidak Pernah Meninggalkan Kita",
@@ -1025,5 +1025,140 @@
   "derivatives": [
     "surat-ad-dhuha-ayat-3-allah-tidak-mening-190e",
     "diejek-teman-cara-islami-anak-tidak-memb-b00e"
-  ]
+  ],
+  "retention": {
+    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "videoId": "HQ2_otXltD8",
+    "videoSeconds": 316,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 5,
+        "end": 19.866666666666667,
+        "audienceStart": 0.8002468354430379,
+        "audienceEnd": 0.5298341772151899,
+        "leftShare": 0.3379115620971377
+      },
+      {
+        "scene": 2,
+        "start": 19.866666666666667,
+        "end": 32.56666666666666,
+        "audienceStart": 0.5298341772151899,
+        "audienceEnd": 0.41263248945147685,
+        "leftShare": 0.2212044688768956
+      },
+      {
+        "scene": 3,
+        "start": 32.56666666666667,
+        "end": 52.5,
+        "audienceStart": 0.4126324894514768,
+        "audienceEnd": 0.30495316455696203,
+        "leftShare": 0.2609569717538619
+      },
+      {
+        "scene": 4,
+        "start": 52.5,
+        "end": 80.93333333333334,
+        "audienceStart": 0.30495316455696203,
+        "audienceEnd": 0.24747383966244726,
+        "leftShare": 0.18848574658348305
+      },
+      {
+        "scene": 5,
+        "start": 80.93333333333334,
+        "end": 85.93333333333334,
+        "audienceStart": 0.24747383966244726,
+        "audienceEnd": 0.2615649789029535,
+        "leftShare": 0
+      },
+      {
+        "scene": 6,
+        "start": 85.93333333333334,
+        "end": 99.73333333333333,
+        "audienceStart": 0.2615649789029535,
+        "audienceEnd": 0.3011135021097046,
+        "leftShare": 0
+      },
+      {
+        "scene": 7,
+        "start": 99.73333333333333,
+        "end": 106.76666666666667,
+        "audienceStart": 0.3011135021097046,
+        "audienceEnd": 0.2727,
+        "leftShare": 0.09436143484310688
+      },
+      {
+        "scene": 8,
+        "start": 106.76666666666667,
+        "end": 126.2,
+        "audienceStart": 0.2727,
+        "audienceEnd": 0.2533544303797468,
+        "leftShare": 0.07094084935919764
+      },
+      {
+        "scene": 9,
+        "start": 126.2,
+        "end": 137.9,
+        "audienceStart": 0.2533544303797468,
+        "audienceEnd": 0.21313164556962028,
+        "leftShare": 0.15876092930302255
+      },
+      {
+        "scene": 10,
+        "start": 137.9,
+        "end": 161.33333333333334,
+        "audienceStart": 0.21313164556962028,
+        "audienceEnd": 0.19900168776371313,
+        "leftShare": 0.06629685501720362
+      },
+      {
+        "scene": 11,
+        "start": 161.33333333333334,
+        "end": 191.60000000000002,
+        "audienceStart": 0.19900168776371313,
+        "audienceEnd": 0.2,
+        "leftShare": 0
+      },
+      {
+        "scene": 12,
+        "start": 191.6,
+        "end": 208.43333333333334,
+        "audienceStart": 0.2,
+        "audienceEnd": 0.1818,
+        "leftShare": 0.09100000000000008
+      },
+      {
+        "scene": 13,
+        "start": 208.43333333333334,
+        "end": 227.63333333333333,
+        "audienceStart": 0.1818,
+        "audienceEnd": 0.1636,
+        "leftShare": 0.10011001100110006
+      },
+      {
+        "scene": 14,
+        "start": 227.63333333333333,
+        "end": 242.93333333333334,
+        "audienceStart": 0.1636,
+        "audienceEnd": 0.14550000000000002,
+        "leftShare": 0.11063569682151575
+      },
+      {
+        "scene": 15,
+        "start": 242.93333333333334,
+        "end": 270.73333333333335,
+        "audienceStart": 0.14550000000000002,
+        "audienceEnd": 0.0909,
+        "leftShare": 0.375257731958763
+      },
+      {
+        "scene": 16,
+        "start": 270.73333333333335,
+        "end": 307.1666666666667,
+        "audienceStart": 0.0909,
+        "audienceEnd": 0.17807552742616023,
+        "leftShare": 0
+      }
+    ]
+  }
 }

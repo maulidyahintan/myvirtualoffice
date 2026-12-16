@@ -1,0 +1,16 @@
+{
+  "name": "chasing-butterfly-and-tumbling",
+  "description": "Mochi melihat kupu-kupu kecil terbang pelan, melompat-lompat mengejarnya dengan kaki depan terangkat, lalu terguling lucu di rumput dan bangun lagi sambil menggeleng-gelengkan kepala.",
+  "characters": [
+    "mochi"
+  ],
+  "scenes": [
+    {
+      "episodeId": "kue-untuk-tetangga-mamas-ingin-mencicipi-d12a",
+      "scene": 14
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-04T13:26:49.393Z",
+  "updated": "2026-12-04T13:26:49.393Z"
+}

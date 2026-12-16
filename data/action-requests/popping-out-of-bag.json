@@ -1,0 +1,16 @@
+{
+  "name": "popping-out-of-bag",
+  "description": "Tas sekolah Mamas di atas kasur bergoyang-goyang pelan, lalu kepala Mochi menyembul keluar dari mulut tas dengan lucu, telinganya bergerak-gerak, sehingga Mamas terlonjak kaget lalu tertawa.",
+  "characters": [
+    "mochi"
+  ],
+  "scenes": [
+    {
+      "episodeId": "besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce",
+      "scene": 1
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-10T10:09:03.720Z",
+  "updated": "2026-12-10T10:09:03.720Z"
+}

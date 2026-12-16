@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {
   addLog,
+  cleanVoiceTone,
   createEpisodeFromIdea,
   getEpisode,
   isoToLocal,
@@ -15,7 +16,8 @@ import {
   DAY_NAMES,
   compilationChapters,
   withChapters,
-  AI_VOICES,
+  aiVoiceFor,
+  episodeVoiceModel,
   childFriendlyTempo,
   voiceFilter,
   needsPlaylist,
@@ -50,10 +52,13 @@ import {
   SCRIPT_WORD_LIMIT,
   scriptWordCount,
   type Speaker,
+  isLiveOnFacebook,
 } from '@kantor/shared';
 import { fetchSurah, BASMALAH } from './quran.ts';
 import { runAgent } from './run-agent.ts';
-import { AiVoiceUnavailable, speak, wavSeconds } from './tts.ts';
+import { ideaFromResearch } from './researchIdeas.ts';
+import { ownerRequestLines } from './researchRequest.ts';
+import { AiVoiceUnavailable, speak, wavSeconds, type SpokenVoice } from './tts.ts';
 import { IllustrationUnavailable, drawPicture, illustrationReady } from './illustrate.ts';
 import {
   IllustratorSchema,
@@ -90,7 +95,12 @@ const log = (id: string | undefined, by: string) => (message: string) => {
 function formatInfo(ep: Episode): string {
   const { min, max } = SCRIPT_WORD_LIMIT[ep.idea.format ?? 'standard'];
   return (ep.idea.format ?? 'standard') === 'short'
-    ? `FORMAT: YouTube Shorts (video vertikal 9:16, total < 60 detik, naskah ${min}–${max} kata). Ikuti aturan bagian "Format Shorts" di peranmu.`
+    ? [
+        `FORMAT: YouTube Shorts (video vertikal 9:16, total < 60 detik, naskah ${min}–${max} kata). Ikuti aturan bagian "Format Shorts" di peranmu.`,
+        ep.idea.hook ? `HOOK dari riset (pakai atau pertajam untuk kalimat pertama, 3 detik pertama): "${ep.idea.hook}"` : '',
+      ]
+        .filter(Boolean)
+        .join('\n')
     : `FORMAT: Video biasa (16:9, 5–8 menit, naskah ${min}–${max} kata). Cerita utuh dan hidup, tapi tidak bertele-tele.`;
 }
 
@@ -115,14 +125,14 @@ export async function research(guidance?: string, minIdeas = 3) {
       `Tanggal hari ini: ${new Date().toISOString().slice(0, 10)}.`,
       `Seri yang tersedia:\n${seriesList()}`,
       oldReport ? `Laporan performa terakhir dari Channel Manager:\n${oldReport}` : '',
-      guidance ? `Arahan khusus dari pemilik channel: ${guidance}` : '',
+      ...ownerRequestLines(guidance),
       `Lakukan riset dan usulkan minimal ${minIdeas} ide episode.`,
     ]
       .filter(Boolean)
       .join('\n\n'),
   });
   const file = writeDated(paths.riset(), 'riset', result.report);
-  const episodes = result.ideas.map((idea) => createEpisodeFromIdea(idea));
+  const episodes = result.ideas.map((idea) => createEpisodeFromIdea(ideaFromResearch(idea)));
   console.log(`✅ Laporan riset: ${file}\n✅ ${episodes.length} ide baru dibuat`);
   return { file, episodes };
 }
@@ -513,8 +523,11 @@ function recordActionRequests(episodeId: string, scenes: { scene: Scene; index: 
   }
 }
 
-/** One Director scene made safe: narration, speaker & type copied verbatim, sensible actions, allowed background. */
-function normalizeScene(n: Pick<Scene, 'type' | 'speaker' | 'narration'>, s: Scene, pick: (bg: Background) => Background): Scene {
+/**
+ * One Director scene made safe: narration, speaker & type copied verbatim, sensible actions, allowed background.
+ * A voice tone the owner chose (kept on the script scene) wins over the Director's.
+ */
+function normalizeScene(n: Pick<Scene, 'type' | 'speaker' | 'narration' | 'voiceTone'>, s: Scene, pick: (bg: Background) => Background): Scene {
   const characters = s.characters.slice();
   if (n.speaker !== 'narrator' && !characters.includes(n.speaker)) characters.push(n.speaker);
   // actions only for characters present, and only ones that character can do
@@ -527,6 +540,7 @@ function normalizeScene(n: Pick<Scene, 'type' | 'speaker' | 'narration'>, s: Sce
     narration: n.narration,
     characters,
     actions: actions?.length ? actions : undefined,
+    voiceTone: cleanVoiceTone(n.voiceTone) ?? cleanVoiceTone(s.voiceTone),
   };
 }
 
@@ -563,8 +577,8 @@ export async function fillAiVoices(id: string, sceneNo?: number) {
  * when the speaker asks for it (a child from a male voice), and slow it down when it speaks faster than
  * young children can follow.
  */
-async function withAiVoiceEffects(audio: Buffer, text: string, speaker: Speaker, dir: string): Promise<Buffer> {
-  const filter = voiceFilter({ pitch: AI_VOICES[speaker].pitch ?? 0, tempo: childFriendlyTempo(text, wavSeconds(audio)) });
+async function withAiVoiceEffects({ audio, model }: SpokenVoice, text: string, speaker: Speaker, dir: string): Promise<Buffer> {
+  const filter = voiceFilter({ pitch: aiVoiceFor(speaker, model).pitch, tempo: childFriendlyTempo(text, wavSeconds(audio)) });
   if (!filter) return audio;
   const tag = `ai-pitch-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 6)}`;
   const input = path.join(dir, `${tag}-in.wav`);
@@ -615,11 +629,15 @@ async function fillAiVoicesNow(id: string, sceneNo?: number) {
   for (const i of targets) {
     setAiVoiceProgress(id, i);
     let audio: Buffer;
+    let model: string;
     try {
-      audio = await withAiVoiceEffects(await speak(scenes[i].narration, scenes[i].speaker), scenes[i].narration, scenes[i].speaker, dir);
+      // one episode keeps one voice model, so a character never changes voice within a video
+      const spokenVoice = await speak(scenes[i].narration, scenes[i].speaker, episodeVoiceModel(getEpisode(id)), scenes[i].voiceTone);
+      model = spokenVoice.model;
+      audio = await withAiVoiceEffects(spokenVoice, scenes[i].narration, scenes[i].speaker, dir);
     } catch (e) {
-      if (!(e instanceof AiVoiceUnavailable)) throw e;
-      stopped = e.message;
+      // any failure is told on the episode page, not only in the command's own log
+      stopped = e instanceof AiVoiceUnavailable ? e.message : `adegan ${i + 1} gagal: ${e instanceof Error ? e.message : String(e)}`;
       break;
     }
     const name = `${id}-adegan-${i + 1}-ai-${Date.now().toString(36)}.wav`;
@@ -633,6 +651,7 @@ async function fillAiVoicesNow(id: string, sceneNo?: number) {
       e.sceneOffsets = Array.from({ length: n }, (_, k) => e.sceneOffsets?.[k] ?? null);
       e.aiVoiceScenes = Array.from({ length: n }, (_, k) => e.aiVoiceScenes?.[k] ?? false);
       e.aiVoiceScenes[i] = true;
+      e.aiVoiceModels = { ...e.aiVoiceModels, [`audio/${name}`]: model };
       e.recordingMode = 'per-scene';
     });
     done.push(i);
@@ -950,6 +969,28 @@ export async function sendToFacebook(id?: string) {
     }
   }
   console.log(`✅ Facebook: ${daftar.length} video diproses`);
+}
+
+/**
+ * Post an episode that already aired on Facebook to the Page again, right away, as a new post (the first post
+ * stays). Each repost is recorded, so the dashboard shows it (purple Facebook icon).
+ */
+export async function repostToFacebook(id: string) {
+  const ep = getEpisode(id);
+  const catat = log(ep.id, 'channel-manager');
+  if (!isLiveOnFacebook(ep)) throw new Error('Episode ini belum tayang di Facebook, jadi belum bisa diunggah ulang');
+  try {
+    catat('Mengunggah ulang ke Page Facebook sekarang (postingan baru, yang lama tetap)');
+    const post = await postToFacebook(ep);
+    updateEpisode(ep.id, (e) => {
+      e.facebookReposts = [...(e.facebookReposts ?? []), { videoId: post.videoId, url: post.url, kind: post.kind, at: new Date().toISOString() }];
+    });
+    catat(`Diunggah ulang di Facebook: ${post.url}`);
+  } catch (e) {
+    catat(`Gagal mengunggah ulang ke Facebook: ${(e as Error).message}`);
+    notify({ title: `Gagal mengunggah ulang ke Facebook: ${episodeTitle(ep)}`, message: (e as Error).message, link: `/episode/${ep.id}` });
+    throw e;
+  }
 }
 
 /**

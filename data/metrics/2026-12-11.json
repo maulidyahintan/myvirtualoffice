@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-11",
+  "takenAt": "2026-12-11T14:43:08.632Z",
+  "youtube": {
+    "subscribers": 236,
+    "watchHours365": 270.2,
+    "shortsViews90": 26526,
+    "recent": {
+      "subscribersNet": 127,
+      "watchHours": 246.6,
+      "shortsViews": 16046
+    },
+    "splitByContentType": true
+  },
+  "facebook": {
+    "followers": 3,
+    "videoViews": 451,
+    "activeVideos": 62,
+    "minutesViewed60": null
+  }
+}

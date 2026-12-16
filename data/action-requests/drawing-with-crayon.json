@@ -1,0 +1,18 @@
+{
+  "name": "drawing-with-crayon",
+  "description": "Mamas duduk bersila di rumput dengan kertas di depannya, memegang krayon dan menggoreskannya pelan di kertas, sesekali mengangkat kepala melihat objek yang digambar lalu menggambar lagi.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "boleh-menggambar-apa-saja-nasihat-ibnu-a-e75f",
+      "scene": 1
+    }
+  ],
+  "status": "approved",
+  "created": "2026-11-19T10:26:37.404Z",
+  "updated": "2026-11-20T10:23:27.305Z",
+  "note": "Sudah digabung ke proyek dan siap dipakai Sutradara.",
+  "sample": "aksi-drawing-with-crayon.mp4"
+}

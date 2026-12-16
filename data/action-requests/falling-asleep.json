@@ -1,0 +1,18 @@
+{
+  "name": "falling-asleep",
+  "description": "Mamas berbaring miring ke kanan, mata pelan-pelan terpejam, napas naik-turun pelan, tertidur pulas dengan senyum kecil.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184",
+      "scene": 16
+    }
+  ],
+  "status": "approved",
+  "created": "2026-11-17T09:48:31.384Z",
+  "updated": "2026-11-17T21:54:41.786Z",
+  "note": "Sudah digabung ke proyek dan siap dipakai Sutradara.",
+  "sample": "aksi-falling-asleep.mp4"
+}

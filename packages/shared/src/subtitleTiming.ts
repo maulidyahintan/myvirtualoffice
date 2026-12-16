@@ -28,14 +28,15 @@ export function subtitleLines(text: string, maxWords: number): string[] {
  * Start (seconds into the scene's speech) of every line: proportional to the spoken weight of the lines
  * before it, plus the owner's `shifts` (seconds per line), kept in order and inside the speech.
  */
-export function subtitleStarts(lines: readonly string[], speechSeconds: number, shifts: readonly (number | null)[] = []): number[] {
+export function subtitleStarts(lines: readonly string[], speechSeconds: number, shifts: readonly (number | null)[] = [], base?: readonly number[]): number[] {
   const weights = lines.map((line) => line.split(/\s+/).filter(Boolean).reduce((sum, word) => sum + wordWeight(word), 0));
   const total = weights.reduce((a, b) => a + b, 0) || 1;
   let before = 0;
   const latest = Math.max(0, speechSeconds - MIN_SUBTITLE_SECONDS);
   let previous = -MIN_SUBTITLE_SECONDS;
   return weights.map((weight, i) => {
-    const estimate = (before / total) * speechSeconds;
+    // where the recording says the line starts, when known; else spread by spoken weight
+    const estimate = base?.[i] ?? (before / total) * speechSeconds;
     before += weight;
     const wanted = estimate + (shifts[i] ?? 0);
     const start = Math.min(latest, Math.max(i === 0 ? 0 : previous + MIN_SUBTITLE_SECONDS, wanted));
@@ -51,8 +52,9 @@ export function moveSubtitleLine(
   shifts: readonly (number | null)[],
   index: number,
   wantedStart: number,
+  aligned?: readonly number[],
 ): number[] {
-  const base = subtitleStarts(lines, speechSeconds, []);
+  const base = subtitleStarts(lines, speechSeconds, [], aligned);
   const next = lines.map((_, i) => shifts[i] ?? 0);
   next[index] = Math.round((wantedStart - base[index]) * 10) / 10;
   return next;
@@ -70,11 +72,11 @@ export interface TimedSubtitleLine {
 /** A rendered scene's subtitle lines with the moment each appears in the video. */
 export function sceneSubtitleTimeline(
   narration: string,
-  scene: { start: number; duration: number },
+  scene: { start: number; duration: number; lineStarts?: (lines: string[]) => number[] },
   maxWords: number,
   shifts: readonly (number | null)[] = [],
 ): TimedSubtitleLine[] {
   const lines = subtitleLines(narration, maxWords);
   const speech = Math.max(1, scene.duration - SPEECH_BREATH_SECONDS);
-  return subtitleStarts(lines, speech, shifts).map((start, i) => ({ text: lines[i], start: scene.start + start }));
+  return subtitleStarts(lines, speech, shifts, scene.lineStarts?.(lines)).map((start, i) => ({ text: lines[i], start: scene.start + start }));
 }

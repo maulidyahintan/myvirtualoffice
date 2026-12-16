@@ -2,8 +2,8 @@
 import type { Action, Character, CharacterAction, Scene } from '@kantor/shared/types';
 
 const CHILDREN: readonly Character[] = ['mamas', 'friend'];
-/** Actions a child does sitting on the bed when the room has one. */
-const BED_ACTIONS: readonly Action[] = ['hugging-knees', 'hiding-under-blanket'];
+/** Actions a child does sitting (or lying) on the bed when the room has one. */
+const BED_ACTIONS: readonly Action[] = ['hugging-knees', 'hiding-under-blanket', 'sleeping-in-bed', 'falling-asleep', 'lying-on-right-side', 'rolling-in-bed', 'yawning-wide'];
 
 export interface Staging {
   /** Child sitting on the bed hugging its knees or hiding under the blanket (bedrooms in standard videos). */
@@ -15,6 +15,13 @@ export interface Staging {
   approachTarget?: Character;
   /** Child Mother hugs at her side. */
   hugged?: Character;
+  /** Child whose face Mother dries with a towel, standing at her right. */
+  dried?: Character;
+  /** Child whose shoulders Mother holds, standing close at her right. */
+  heldByShoulders?: Character;
+  /** Child holding out a hand to shake, and the other child who takes it. */
+  handshakeGiver?: Character;
+  handshakePartner?: Character;
 }
 
 export function stageInteractions(scene: Pick<Scene, 'characters' | 'actions'>, options: { hasBed: boolean }): Staging {
@@ -32,13 +39,24 @@ export function stageInteractions(scene: Pick<Scene, 'characters' | 'actions'>, 
   const carrier = children.find((id) => actionOf(id) === 'carrying-cat') ?? (mochiAction === 'licking' ? children[0] : undefined);
   const approachTarget = mochiAction === 'approaching' ? (sitterOnBed ?? children[0] ?? (present('mother') ? 'mother' : undefined)) : undefined;
   const hugged = actionOf('mother') === 'hugging' ? children.find((id) => id !== sitterOnBed && id !== carrier) ?? children.find((id) => id !== sitterOnBed) : undefined;
+  // drying a face: Mamas when he is free (not on the bed, not carrying Mochi), else the other child
+  const free = children.filter((id) => id !== sitterOnBed && id !== carrier);
+  const dried = actionOf('mother') === 'drying-face-with-towel' ? free.find((id) => id === 'mamas') ?? free[0] : undefined;
+  const heldByShoulders = actionOf('mother') === 'holding-shoulders' ? free.find((id) => id === 'mamas') ?? free[0] : undefined;
+  // shaking hands: the other free child, not busy with an action of its own, takes the offered hand
+  const handshakeGiver = free.find((id) => actionOf(id) === 'shaking-hands');
+  const handshakePartner = handshakeGiver ? free.find((id) => id !== handshakeGiver && id !== dried && id !== heldByShoulders && actionOf(id) === undefined) : undefined;
 
   return {
     sitterOnBed,
+    dried,
+    heldByShoulders,
     carrier,
     carriedCat: carrier ? (mochiAction === 'licking' ? 'licking' : 'calm') : undefined,
     approachTarget,
     hugged,
+    handshakeGiver,
+    handshakePartner,
   };
 }
 

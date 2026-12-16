@@ -1,7 +1,7 @@
 {
   "id": "hafalan-surat-an-nas-2f04",
   "created": "2026-10-30T08:38:36.341Z",
-  "modified": "2026-10-30T12:33:56.983Z",
+  "modified": "2026-12-16T04:48:09.759Z",
   "status": "scheduled",
   "statusNote": "Terjadwal tayang 2026-11-01T09:30:00.000Z",
   "idea": {
@@ -521,5 +521,68 @@
       "by": "channel-manager",
       "message": "Dimasukkan ke playlist \"Hafalan\""
     }
-  ]
+  ],
+  "retention": {
+    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "videoId": "O-1K2YAEzHw",
+    "videoSeconds": 72,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 10,
+        "end": 15,
+        "audienceStart": 0.6212000000000001,
+        "audienceEnd": 0.5514666666666667,
+        "leftShare": 0.11225584889461271
+      },
+      {
+        "scene": 2,
+        "start": 15,
+        "end": 23,
+        "audienceStart": 0.5514666666666667,
+        "audienceEnd": 0.3828555555555556,
+        "leftShare": 0.30575032237266264
+      },
+      {
+        "scene": 3,
+        "start": 23,
+        "end": 27,
+        "audienceStart": 0.3828555555555556,
+        "audienceEnd": 0.3035,
+        "leftShare": 0.2072728328061063
+      },
+      {
+        "scene": 4,
+        "start": 27,
+        "end": 31,
+        "audienceStart": 0.3035,
+        "audienceEnd": 0.2788,
+        "leftShare": 0.08138385502471168
+      },
+      {
+        "scene": 5,
+        "start": 31,
+        "end": 39,
+        "audienceStart": 0.2788,
+        "audienceEnd": 0.22760000000000002,
+        "leftShare": 0.18364418938307014
+      },
+      {
+        "scene": 6,
+        "start": 39,
+        "end": 47,
+        "audienceStart": 0.22760000000000002,
+        "audienceEnd": 0.21215,
+        "leftShare": 0.06788224956063271
+      },
+      {
+        "scene": 7,
+        "start": 47,
+        "end": 63.33333333333333,
+        "audienceStart": 0.21215,
+        "audienceEnd": 0.16260000000000002,
+        "leftShare": 0.23356115955691714
+      }
+    ]
+  }
 }

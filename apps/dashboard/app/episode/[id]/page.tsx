@@ -4,10 +4,12 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import {
   effectiveRecordingMode,
+  percentText,
   mixesArabicAndIndonesian,
   aiVoiceInProgress,
   sceneRevisionInProgress,
   sceneSubtitleTimeline,
+  alignedLineStarts,
   SUBTITLE_MAX_WORDS,
   SUBTITLE_NUDGE_SECONDS,
   shortsSplitMarker,
@@ -49,6 +51,15 @@ import {
   FORMAT_CHOICES,
   FORMAT_CHOICE_LABEL,
   type Episode,
+  aiVoiceBlock,
+  aiVoiceUsageSummary,
+  aiVoiceModelLabel,
+  episodeVoiceModel,
+  lastAiVoiceProblem,
+  MAX_SCENE_NARRATION_CHARS,
+  evidenceText,
+  explainAgentError,
+  isLiveOnFacebook,
 } from '@kantor/shared';
 import {
   regenerateMetadata,
@@ -65,6 +76,8 @@ import {
   generateIllustrations,
   reviseOneScene,
   editSceneText,
+  editScriptScene,
+  repostToFacebookNow,
   deleteScriptScene,
   setSceneAiVoiceAllowed,
   deleteArchivedEpisode,
@@ -86,6 +99,15 @@ import { ShortsScenePicker, type PickableScene } from '@/components/ShortsSceneP
 import { Badge } from '@/components/Badge';
 import { AskAgentButton } from '@/components/AskAgentButton';
 import { SubmitButton } from '@/components/SubmitButton';
+import { VoiceToneField } from '@/components/VoiceToneField';
+import { CopyButton } from '@/components/CopyButton';
+import { sceneRowKey } from '@/lib/sceneListKey';
+import { clockText, flaggedScenes, retentionSceneLabel } from '@/lib/retentionView';
+
+/** Which model spoke an AI voice, when it is known: " · model utama" or " · model cadangan". */
+function aiVoiceModelNote(model: string | undefined): string {
+  return model ? ` · ${aiVoiceModelLabel(model)}` : '';
+}
 
 export const dynamic = 'force-dynamic';
 
@@ -140,10 +162,20 @@ function envAda(...nama: string[]): boolean {
 
 const suaraAiSiap = () => envAda('GEMINI_API_KEY');
 
-/** Free AI voice use in the current quota day, and when the quota refills (in the channel's time zone). */
-function pemakaianSuaraAi(): { requests: number; exhausted: boolean; reset: string } {
+/**
+ * Free AI voice use in the current quota day for this episode: `blocked` says why it cannot be filled now (every
+ * model used up, or the model this episode already speaks with), with when the quota refills.
+ */
+function pemakaianSuaraAi(ep: Episode): { summary: string; exhausted: boolean; blocked?: string; reset: string } {
   const usage = aiVoiceUsage();
-  return { requests: usage.requests, exhausted: Boolean(usage.exhaustedAt), reset: quotaResetText(new Date(), loadConfig().timeZone) };
+  const reset = quotaResetText(new Date(), loadConfig().timeZone);
+  const block = aiVoiceBlock(usage, episodeVoiceModel(ep));
+  let blocked: string | undefined;
+  if (block?.kind === 'all') blocked = `Jatah suara AI gratis sudah habis; terisi lagi ${reset}.`;
+  if (block?.kind === 'episode-model') {
+    blocked = `Episode ini memakai suara ${aiVoiceModelLabel(block.model)}, dan jatahnya habis hari ini. Supaya suara tokohnya tidak tercampur, adegan lain diisi setelah terisi lagi ${reset}.`;
+  }
+  return { summary: aiVoiceUsageSummary(usage), exhausted: Boolean(block), blocked, reset };
 }
 
 /** Status suara AI gratis di atas daftar rekaman: cara pakai, jatah hari ini, atau cara menyiapkannya. */
@@ -164,7 +196,7 @@ function IsiSuaraAi({ ep }: { ep: Episode }) {
       </details>
     );
   }
-  const pakai = pemakaianSuaraAi();
+  const pakai = pemakaianSuaraAi(ep);
   if (effectiveRecordingMode(ep) !== 'per-scene') {
     // AI voice fills scenes one by one, so it needs the per-scene mode: offer the switch as a clear button
     const adaRekaman = Boolean(ep.audioFile || ep.audioParts?.length);
@@ -184,6 +216,7 @@ function IsiSuaraAi({ ep }: { ep: Episode }) {
   }
   const dikerjakan = aiVoiceInProgress(ep.id);
   const sibuk = dikerjakan !== undefined || isBusy(aiJobMarker(ep.id));
+  const masalahTerakhir = lastAiVoiceProblem(ep.log);
   return (
     <form action={fillAiVoices} className="stack" style={{ gap: 4 }}>
       <Id id={ep.id} />
@@ -196,19 +229,21 @@ function IsiSuaraAi({ ep }: { ep: Episode }) {
           `🤖 Isi semua adegan dengan suara AI (${bisaAi} adegan)`
         )}
       </SubmitButton>
+      {masalahTerakhir && !sibuk && !pakai.blocked ? <span className="kecil peringatan">⚠️ Terakhir: {masalahTerakhir}</span> : null}
+      {pakai.blocked ? <span className="kecil peringatan">⏸️ {pakai.blocked} Rekam sendiri atau tunggu jatahnya terisi.</span> : null}
       <span className="kecil muted">
-        {pakai.exhausted
-          ? `Jatah suara AI gratis sudah habis; terisi lagi ${pakai.reset}. Rekam sendiri atau tunggu jatahnya terisi.`
-          : `Diisi satu per satu, berurutan; adegan yang sedang dikerjakan ditandai ⏳. Bisa juga per adegan lewat tombol 🤖 di adegannya. Bacaan Arab tetap rekam sendiri. Jatah Google ±20 adegan per hari; hari ini terpakai ${pakai.requests}, jatah baru ${pakai.reset}.`}
+        {pakai.blocked
+          ? `Hari ini: ${pakai.summary}.`
+          : `Diisi satu per satu, berurutan; adegan yang sedang dikerjakan ditandai ⏳. Bisa juga per adegan lewat tombol 🤖 di adegannya. Bacaan Arab tetap rekam sendiri. Hari ini: ${pakai.summary}; jatah baru ${pakai.reset}. Isi satu episode sampai selesai dulu, supaya jatah satu model cukup untuk episode itu.`}
       </span>
     </form>
   );
 }
 
 /** Tooltip for a disabled AI voice button: another scene is busy (index, -1 = unknown) or the quota ran out. */
-function alasanTombolSuaraAi(sedangDikerjakan: number | undefined, pakai: { exhausted: boolean; reset: string }): string | undefined {
+function alasanTombolSuaraAi(sedangDikerjakan: number | undefined, pakai: { blocked?: string }): string | undefined {
   if (sedangDikerjakan !== undefined) return `Tunggu adegan ${sedangDikerjakan >= 0 ? sedangDikerjakan + 1 : 'lain'} selesai dulu`;
-  if (pakai.exhausted) return `Jatah suara AI gratis habis; terisi lagi ${pakai.reset}`;
+  if (pakai.blocked) return pakai.blocked;
   return undefined;
 }
 
@@ -225,7 +260,7 @@ function TombolSuaraAi({ ep, index }: { ep: Episode; index: number }) {
     );
   }
   const sibuk = dikerjakan !== undefined || isBusy(aiJobMarker(ep.id));
-  const pakai = pemakaianSuaraAi();
+  const pakai = pemakaianSuaraAi(ep);
   const alasan = alasanTombolSuaraAi(sibuk ? dikerjakan ?? -1 : undefined, pakai);
   return (
     <form action={fillAiVoices}>
@@ -239,6 +274,50 @@ function TombolSuaraAi({ ep, index }: { ep: Episode; index: number }) {
 }
 
 /** Edit narasi & teks layar satu adegan secara langsung; adegan doa bisa dijadikan cerita biasa tanpa teks Arab. */
+/** Di adegan mana anak-anak berhenti menonton (YouTube Analytics, diukur ulang tiap beberapa hari). */
+function RetensiAdegan({ ep }: { ep: Episode }) {
+  const retensi = ep.retention;
+  if (!retensi?.scenes.length) return null;
+  const ditandai = flaggedScenes(retensi.scenes);
+  return (
+    <div className="panel">
+      <h2>👀 Penonton per adegan</h2>
+      <p className="muted kecil" style={{ marginTop: 0 }}>
+        Berapa penonton yang masih menonton di akhir tiap adegan. Adegan bertanda ⚠️ paling banyak ditinggalkan: perbaiki pola ini di episode
+        berikutnya. Diukur {new Date(retensi.measuredAt).toLocaleDateString('id-ID')} · angka di atas 100% berarti bagian itu ditonton ulang.
+      </p>
+      <div className="stack" style={{ gap: 6 }}>
+        {retensi.scenes.map((s) => (
+          <div key={s.scene} className="kecil" style={{ display: 'grid', gridTemplateColumns: '64px 1fr 220px', gap: 10, alignItems: 'center' }}>
+            <span className="muted">
+              {s.scene}. {clockText(s.start)}
+            </span>
+            <span>
+              {ditandai.has(s.scene) ? '⚠️ ' : ''}
+              {retentionSceneLabel(ep, s.scene - 1)}
+            </span>
+            <span style={{ display: 'flex', gap: 8, alignItems: 'center' }}>
+              <span style={{ flex: 1, height: 10, borderRadius: 99, background: 'var(--hijau-muda)', overflow: 'hidden' }}>
+                <span
+                  style={{
+                    display: 'block',
+                    height: '100%',
+                    width: `${Math.min(1, s.audienceEnd) * 100}%`,
+                    background: ditandai.has(s.scene) ? 'var(--merah)' : 'var(--hijau)',
+                  }}
+                />
+              </span>
+              <span style={{ minWidth: 92, textAlign: 'right' }}>
+                {percentText(s.audienceEnd)} <span className="muted">(−{percentText(s.leftShare)})</span>
+              </span>
+            </span>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 /** Hapus satu adegan sendiri (tanpa revisi Penulis), dengan centang konfirmasi tanpa dialog browser. */
 function HapusAdegan({ ep, index }: { ep: Episode; index: number }) {
   const tahap = ['needs_script_approval', 'needs_audio', 'needs_video_approval', 'error'];
@@ -277,6 +356,34 @@ function HapusAdegan({ ep, index }: { ep: Episode; index: number }) {
   );
 }
 
+/** At the script stage: edit one scene's narration (and visual direction) before approving the script. */
+function UbahNaskahAdegan({ ep, index }: { ep: Episode; index: number }) {
+  const scene = ep.script?.scenes[index];
+  if (!scene || ep.status !== 'needs_script_approval' || ep.scenes) return null;
+  return (
+    <details className="kecil">
+      <summary>✏️ Ubah narasi</summary>
+      <form action={editScriptScene} className="stack" style={{ marginTop: 8, gap: 6 }}>
+        <Id id={ep.id} />
+        <input type="hidden" name="adegan" value={index + 1} />
+        <label>
+          Narasi (yang dibacakan)
+          <textarea name="narasi" rows={3} required maxLength={MAX_SCENE_NARRATION_CHARS} defaultValue={scene.narration} />
+        </label>
+        <label>
+          Arahan gambar untuk Sutradara (opsional)
+          <input type="text" name="arahan" defaultValue={scene.visualDirection} />
+        </label>
+        <VoiceToneField value={scene.voiceTone} />
+        <span className="muted">Perubahan langsung masuk ke naskah; setelah itu setujui naskahnya seperti biasa. Nada suara pilihanmu dipakai Sutradara apa adanya.</span>
+        <SubmitButton type="submit" className="sekunder" teksProses="Menyimpan…">
+          💾 Simpan adegan {index + 1}
+        </SubmitButton>
+      </form>
+    </details>
+  );
+}
+
 function UbahNarasi({ ep, index }: { ep: Episode; index: number }) {
   const scene = ep.scenes![index];
   const adaRekaman = effectiveRecordingMode(ep) === 'per-scene' ? Boolean(ep.audioPerScene?.[index]) : Boolean(ep.audioFile || ep.audioParts?.length);
@@ -294,6 +401,7 @@ function UbahNarasi({ ep, index }: { ep: Episode; index: number }) {
           Teks layar (opsional, singkat)
           <input type="text" name="teksLayar" defaultValue={scene.screenText ?? ''} maxLength={40} />
         </label>
+        <VoiceToneField value={scene.voiceTone} />
         {scene.prayer ? (
           <label style={{ display: 'flex', gap: 6, alignItems: 'center' }}>
             <input type="checkbox" name="kartuDoa" defaultChecked /> Tampilkan kartu doa (teks Arab di layar)
@@ -301,6 +409,7 @@ function UbahNarasi({ ep, index }: { ep: Episode; index: number }) {
         ) : null}
         <span className="muted">
           {scene.prayer ? 'Matikan kartu doa kalau adegan ini cukup artinya saja (jadi adegan cerita biasa, bisa diisi suara AI). ' : ''}
+          {ep.aiVoiceScenes?.[index] && ep.audioPerScene?.[index] ? 'Kalau nada suara diubah, suara AI adegan ini dilepas lalu bisa dibuat ulang dengan nada baru. ' : ''}
           {adaRekaman
             ? effectiveRecordingMode(ep) === 'per-scene'
               ? 'Kalau narasi diubah, rekaman adegan ini dilepas dan perlu direkam ulang (adegan lain tetap).'
@@ -308,7 +417,7 @@ function UbahNarasi({ ep, index }: { ep: Episode; index: number }) {
             : ''}
         </span>
         <SubmitButton type="submit" className="sekunder" teksProses="Menyimpan…">
-          💾 Simpan narasi adegan {index + 1}
+          💾 Simpan adegan {index + 1}
         </SubmitButton>
       </form>
     </details>
@@ -359,6 +468,11 @@ function AudioBacaanArab({ ep, index }: { ep: Episode; index: number }) {
  * Subtitle lines of a rendered story with their moment in the video, for the timing editor; undefined when
  * the video has no per-scene timing (memorization videos, renders from before the timing was stored).
  */
+/** Subtitle line starts from a scene's measured recording pauses, when they were measured at render. */
+function lineStartsFor(narration: string, alignment: NonNullable<NonNullable<Episode['render']>['scenes']>[number]['speechAlignment']) {
+  return alignment ? (lines: string[]) => alignedLineStarts(narration, lines, alignment) : undefined;
+}
+
 function subtitleRows(ep: Episode): SubtitleSceneRow[] | undefined {
   const rendered = ep.render?.scenes;
   if (ep.idea.type === 'memorization' || !ep.scenes?.length || !rendered || rendered.length !== ep.scenes.length) return undefined;
@@ -366,7 +480,22 @@ function subtitleRows(ep: Episode): SubtitleSceneRow[] | undefined {
   return ep.scenes.flatMap((scene, i) =>
     scene.type === 'prayer' && scene.prayer
       ? []
-      : [{ scene: i + 1, speaker: scene.speaker, lines: sceneSubtitleTimeline(scene.narration, rendered[i], maxWords, scene.subtitleShifts) }],
+      : [
+          {
+            scene: i + 1,
+            speaker: scene.speaker,
+            lines: sceneSubtitleTimeline(
+              scene.narration,
+              {
+                ...rendered[i],
+                // the same line starts as the video: from the recording's pauses when they were measured
+                lineStarts: lineStartsFor(scene.narration, rendered[i].speechAlignment),
+              },
+              maxWords,
+              scene.subtitleShifts,
+            ),
+          },
+        ],
   );
 }
 
@@ -592,7 +721,9 @@ function RekamanPerAdegan({ ep }: { ep: Episode }) {
             <b>
               {per[i] ? '✅' : '⬜'} {d.title}
             </b>
-            {per[i] && ep.aiVoiceScenes?.[i] ? <span className="label-suara ai">🤖 suara AI</span> : null}
+            {per[i] && ep.aiVoiceScenes?.[i] ? (
+              <span className="label-suara ai">🤖 suara AI{aiVoiceModelNote(ep.aiVoiceModels?.[per[i]])}</span>
+            ) : null}
             {!per[i] && !hafalan && ep.scenes?.[i] && needsHumanVoice(ep.scenes[i]) ? (
               <span className="label-suara arab">✋ bacaan Arab, rekam sendiri</span>
             ) : null}
@@ -1008,6 +1139,7 @@ function PanelAksi({ ep, jadwalTerlaluDekat = false }: { ep: Episode; jadwalTerl
         <div className="panel aksi stack">
           <h2>{ep.status === 'error' ? '⚠️ Ada masalah' : 'Ditolak'}</h2>
           {ep.statusNote ? <p className="peringatan">{ep.statusNote}</p> : null}
+          {explainAgentError(ep.statusNote) ? <p className="kecil">💡 {explainAgentError(ep.statusNote)}</p> : null}
           <form action={recover}>
             <Id id={ep.id} />
             <SubmitButton type="submit">↩️ Kembalikan ke langkah terakhir yang berhasil</SubmitButton>
@@ -1479,13 +1611,15 @@ export default async function HalamanEpisode({
             </div>
           ) : null}
 
+          <RetensiAdegan ep={ep} />
+
           {ep.script ? (
             <div className="panel">
               <h2>Naskah</h2>
               <PanjangNaskah ep={ep} />
               <p className="muted">{ep.script.summary}</p>
-              {(ep.scenes ?? ep.script.scenes).map((a, i) => (
-                <div key={i} className="adegan">
+              {(ep.scenes ?? ep.script.scenes).map((a, i, scenes) => (
+                <div key={sceneRowKey(scenes.length, i)} className="adegan">
                   <div className="nomor">{i + 1}</div>
                   <div>
                     <div className="kecil">
@@ -1495,8 +1629,9 @@ export default async function HalamanEpisode({
                         : ''}
                     </div>
                     <div className="narasi-baca">{a.narration}</div>
+                    {a.voiceTone ? <div className="kecil muted">🎙️ Nada suara: {a.voiceTone}</div> : null}
                     {'visualDirection' in a ? <div className="kecil muted">🎬 {a.visualDirection}</div> : null}
-                    {ep.scenes ? <PerbaikiAdegan ep={ep} index={i} /> : null}
+                    {ep.scenes ? <PerbaikiAdegan ep={ep} index={i} /> : <UbahNaskahAdegan ep={ep} index={i} />}
                     <HapusAdegan ep={ep} index={i} />
                   </div>
                 </div>
@@ -1510,11 +1645,16 @@ export default async function HalamanEpisode({
 
           {ep.script?.evidences.length ? (
             <div className="panel">
-              <h2>Dalil yang dipakai (wajib dicek)</h2>
               {ep.script.evidences.map((d, i) => (
                 <div key={i} className="dalil">
-                  <div className="kecil">
-                    <b>{d.type}</b> · {d.source}
+                  <div className="row kecil" style={{ justifyContent: 'space-between', gap: 8 }}>
+                    <span>
+                      <b>{d.type}</b> · {d.source}
+                    </span>
+                    <span className="row" style={{ gap: 6 }}>
+                      {d.arabicText ? <CopyButton text={d.arabicText} label="Salin Arab" /> : null}
+                      <CopyButton text={evidenceText(d)} label="Salin" />
+                    </span>
                   </div>
                   {d.arabicText ? <div className="arab">{d.arabicText}</div> : null}
                   {d.latin ? (
@@ -1548,6 +1688,11 @@ export default async function HalamanEpisode({
 
           <div className="panel">
             <h2>Ide</h2>
+            {ep.idea.hook ? (
+              <p>
+                <b>Hook 3 detik pertama:</b> {ep.idea.hook}
+              </p>
+            ) : null}
             <p>
               <b>Pesan moral:</b> {ep.idea.moralMessage}
             </p>
@@ -1625,10 +1770,26 @@ export default async function HalamanEpisode({
 /** Status di Page Facebook: link postingannya, atau tombol kirim kalau Page terhubung dan video sudah dijadwalkan. */
 function KeFacebook({ ep }: { ep: Episode }) {
   if (ep.facebook) {
+    const reposting = isBusy(`facebook-ulang-${ep.id}`);
     return (
-      <a href={ep.facebook.url} target="_blank" rel="noreferrer">
-        Buka di Facebook ({ep.facebook.kind === 'reel' ? 'Reels' : 'video'}) ↗
-      </a>
+      <div className="stack" style={{ gap: 6 }}>
+        <a href={ep.facebook.url} target="_blank" rel="noreferrer">
+          Buka di Facebook ({ep.facebook.kind === 'reel' ? 'Reels' : 'video'}) ↗
+        </a>
+        {ep.facebookReposts?.map((repost, i) => (
+          <a key={repost.videoId} className="kecil" href={repost.url} target="_blank" rel="noreferrer">
+            🔁 Unggahan ulang {i + 1} ({new Date(repost.at).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' })}) ↗
+          </a>
+        ))}
+        {isLiveOnFacebook(ep) && facebookConnection() ? (
+          <form action={repostToFacebookNow}>
+            <Id id={ep.id} />
+            <SubmitButton className="sekunder" disabled={reposting} teksProses="Memulai…">
+              {reposting ? '⏳ Mengunggah ulang ke Facebook…' : '🔁 Upload ulang di Facebook sekarang'}
+            </SubmitButton>
+          </form>
+        ) : null}
+      </div>
     );
   }
   if (!facebookConnection()) return null;

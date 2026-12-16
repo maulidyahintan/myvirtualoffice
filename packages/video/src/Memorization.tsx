@@ -5,17 +5,78 @@ import { Backdrop, DARK_BACKGROUNDS, AmbienceLayer } from './backgrounds/Backdro
 import { stageStyle, transitionStyle, clampCamera } from './SceneView';
 import { CharacterFigure } from './characters/CharacterFigure';
 import { arabicFont, titleFont, textFont, warna } from './theme';
+import { arabicFontSize } from './arabicText';
+import { verseProgressLabel, verseStars, type VerseStarState } from './memorizationProgress';
+import { currentWordIndex, verseWords } from './wordHighlight';
+
+/** A verse line whose word being read lights up (gold glow), so the child's eyes follow the reciter. */
+const HighlightedWords: React.FC<{ text: string; share: number; glow: string; gap: string }> = ({ text, share, glow, gap }) => {
+  const words = verseWords(text);
+  const current = currentWordIndex(words, share);
+  return (
+    <>
+      {words.map((word, i) => (
+        <span
+          key={i}
+          style={{
+            display: 'inline-block',
+            margin: `0 ${gap}`,
+            padding: '0 0.12em',
+            borderRadius: '0.3em',
+            background: i === current ? glow : 'transparent',
+            transform: i === current ? 'scale(1.06)' : undefined,
+          }}
+        >
+          {word}
+        </span>
+      ))}
+    </>
+  );
+};
+
+/** Frames one breath of the current verse's star takes (it gently grows and shrinks). */
+const STAR_PULSE_FRAMES = 24;
+const STAR_PATH = 'M50 5 L61 37 L95 38 L68 59 L78 92 L50 72 L22 92 L32 59 L5 38 L39 37 Z';
+
+/** The current star breathes; the star finished last pops in; the others stay still. */
+function starScale(state: VerseStarState, next: VerseStarState | undefined, pulse: number, pop: number): number {
+  if (state === 'current') return pulse;
+  if (state === 'done' && next === 'current') return 0.6 + pop * 0.4;
+  return 1;
+}
+
+/** One star per verse: gold once read, glowing while it is being read, outlined until then. */
+const VerseStars: React.FC<{ states: VerseStarState[]; size: number; filledAt: number }> = ({ states, size, filledAt }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const pulse = 1 + 0.12 * Math.sin((frame / STAR_PULSE_FRAMES) * Math.PI * 2);
+  // the star of the verse just finished pops in when the next verse starts
+  const pop = spring({ frame: frame - filledAt, fps, config: { damping: 9, stiffness: 170 } });
+  return (
+    <div style={{ display: 'flex', gap: size * 0.18 }}>
+      {states.map((state, i) => {
+        const scale = starScale(state, states[i + 1], pulse, pop);
+        return (
+          <svg key={i} width={size} height={size} viewBox="0 0 100 100" style={{ transform: `scale(${scale})` }}>
+            <path
+              d={STAR_PATH}
+              fill={state === 'todo' ? 'rgba(255,255,255,0.5)' : warna.emas}
+              stroke={state === 'current' ? '#FFFBF0' : '#C98F2A'}
+              strokeWidth={state === 'current' ? 8 : 5}
+              strokeLinejoin="round"
+              style={state === 'current' ? { filter: 'drop-shadow(0 0 8px rgba(232,176,74,0.95))' } : undefined}
+            />
+          </svg>
+        );
+      })}
+    </div>
+  );
+};
 
 // Satu ayat dalam video hafalan. Ayat bisa dibaca berulang (ulang),
 // latar tetap sama selama pengulangan, hanya penanda bacaan yang berganti.
 
 /** Ukuran huruf Arab menyesuaikan panjang ayat supaya selalu muat. */
-function ukuranArab(text: string, vertikal: boolean): number {
-  const n = text.length;
-  const dasar = n < 40 ? 104 : n < 80 ? 88 : n < 140 ? 72 : n < 220 ? 60 : 50;
-  return vertikal ? Math.round(dasar * 0.82) : dasar;
-}
-
 /** Medali number ayat (gaya hiasan akhir ayat di mushaf). */
 const NomorAyat: React.FC<{ number: number; ukuran: number }> = ({ number, ukuran }) => (
   <svg width={ukuran} height={ukuran} viewBox="0 0 100 100">
@@ -57,6 +118,10 @@ export const VerseView: React.FC<{
     if (isi >= m) bacaan = i;
   });
   const sejakBacaan = isi - (mulaiBacaan[bacaan] ?? 0);
+  // how far the current reading is (0..1), for the word that lights up
+  const akhirBacaan = mulaiBacaan[bacaan + 1] ?? durasi - transisi;
+  const panjangBacaan = Math.max(1, akhirBacaan - (mulaiBacaan[bacaan] ?? 0));
+  const bagianBacaan = isi < 0 ? -1 : sejakBacaan / panjangBacaan;
   const denyut = bacaan > 0 ? spring({ frame: sejakBacaan, fps, config: { damping: 10, stiffness: 160 } }) : 1;
   const masuk = spring({ frame: frame - transisi * 0.5, fps, config: { damping: 14, stiffness: 100 } });
 
@@ -107,8 +172,15 @@ export const VerseView: React.FC<{
         }}
       >
         <div style={pil}>📖 Surat {surahName}</div>
-        <div style={pil}>{basmalah ? 'Basmalah' : `Ayat ${keAyat} / ${totalAyat}`}</div>
+        <div style={pil}>{verseProgressLabel(totalAyat, basmalah ? 0 : keAyat)}</div>
       </div>
+
+      {/* bintang kemajuan: satu per ayat, terisi setelah ayatnya selesai dibaca */}
+      {basmalah ? null : (
+        <div style={{ position: 'absolute', top: vertikal ? 280 : 120, left: 0, right: 0, display: 'flex', justifyContent: 'center', opacity: masuk }}>
+          <VerseStars states={verseStars(totalAyat, keAyat)} size={vertikal ? 56 : 44} filledAt={transisi} />
+        </div>
+      )}
 
       {/* kartu ayat */}
       <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'center', paddingBottom: vertikal ? 120 : 30 }}>
@@ -135,16 +207,16 @@ export const VerseView: React.FC<{
             style={{
               fontFamily: arabicFont,
               fontWeight: 700,
-              fontSize: ukuranArab(verse.arabic, vertikal),
+              fontSize: arabicFontSize(verse.arabic, vertikal),
               lineHeight: 1.75,
               color: warna.teksGelap,
               textShadow: `0 0 ${18 * (1 - denyut)}px rgba(232,176,74,0.9)`,
             }}
           >
-            {verse.arabic}
+            <HighlightedWords text={verse.arabic} share={bagianBacaan} glow="rgba(232,176,74,0.35)" gap="0.08em" />
           </div>
           <div style={{ fontFamily: textFont, fontStyle: 'italic', fontWeight: 700, fontSize: vertikal ? 38 : 36, color: '#5A5470', marginTop: 12 }}>
-            {verse.latin}
+            <HighlightedWords text={verse.latin} share={bagianBacaan} glow="rgba(232,176,74,0.3)" gap="0.1em" />
           </div>
           <div style={{ fontFamily: textFont, fontWeight: 700, fontSize: vertikal ? 36 : 32, color: '#2F6F5E', marginTop: 12, lineHeight: 1.35 }}>
             “{verse.meaning}”

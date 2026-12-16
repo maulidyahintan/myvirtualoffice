@@ -1,0 +1,720 @@
+{
+  "id": "fairytales-buku-dongeng-full-colour-79ad",
+  "type": "fairytales",
+  "title": "Seri Dongeng Tasnie Jilid 3: Aku Cinta Allah",
+  "status": "needs_review",
+  "created": "2026-12-09T03:19:10.789Z",
+  "updated": "2026-12-09T03:23:56.852Z",
+  "note": "Siap ditinjau: periksa isi dan dalilnya, lalu setujui.",
+  "content": {
+    "kind": "fairytales",
+    "series": "Seri Dongeng Tasnie",
+    "volume": 3,
+    "theme": "Aku Cinta Allah (Ibadah & Alam Ciptaan-Nya)",
+    "stories": [
+      {
+        "title": "Selamat Pagi, Mamas!",
+        "pages": [
+          {
+            "text": "Langit mulai terang. Mamas masih tidur nyenyak.",
+            "scene": {
+              "background": "bedroom-night",
+              "characters": [
+                "mamas",
+                "mochi"
+              ],
+              "expression": "calm",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "sleeping-in-bed"
+                },
+                {
+                  "character": "mochi",
+                  "action": "sleeping"
+                }
+              ],
+              "props": [
+                "pillow"
+              ]
+            }
+          },
+          {
+            "text": "Ibu mengusap kepala Mamas pelan. \"Bangun, Mas. Sudah pagi.\"",
+            "scene": {
+              "background": "bedroom-night",
+              "characters": [
+                "mamas",
+                "mother",
+                "mochi"
+              ],
+              "expression": "calm",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "rolling-in-bed"
+                }
+              ],
+              "props": [
+                "pillow"
+              ]
+            }
+          },
+          {
+            "text": "Ibu mengajak berdoa bangun tidur. \"Alhamdulillahilladzii ahyaanaa...\"",
+            "scene": {
+              "background": "bedroom-night",
+              "characters": [
+                "mamas",
+                "mother"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mother",
+                  "action": "hugging"
+                }
+              ]
+            }
+          },
+          {
+            "text": "Mamas melihat ke luar. Matahari terbit, indah sekali!",
+            "scene": {
+              "background": "dawn",
+              "characters": [
+                "mamas",
+                "mochi"
+              ],
+              "expression": "surprised",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "pointing-at-sky"
+                }
+              ]
+            }
+          },
+          {
+            "text": "\"Terima kasih, Allah, untuk pagi yang baru!\" kata Mamas.",
+            "scene": {
+              "background": "dawn",
+              "characters": [
+                "mamas",
+                "mother",
+                "mochi"
+              ],
+              "expression": "happy"
+            }
+          }
+        ],
+        "lesson": {
+          "arabic": "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ",
+          "latin": "Alhamdulillāhil-ladzī aḥyānā ba'da mā amātanā wa ilaihin-nusyūr",
+          "meaning": "Segala puji bagi Allah yang menghidupkan kami setelah menidurkan kami, dan kepada-Nya kami kembali.",
+          "source": "HR. Bukhari no. 6312"
+        },
+        "moral": "Yuk, bangun tidur langsung ucapkan Alhamdulillah!"
+      },
+      {
+        "title": "Wudhu Mamas",
+        "pages": [
+          {
+            "text": "Mamas bermain bola di halaman. Tangannya kotor kena tanah.",
+            "scene": {
+              "background": "yard",
+              "characters": [
+                "mamas",
+                "mochi"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "kicking-ball"
+                },
+                {
+                  "character": "mochi",
+                  "action": "chasing-leaf"
+                }
+              ],
+              "props": [
+                "ball"
+              ]
+            }
+          },
+          {
+            "text": "Terdengar suara adzan dari masjid. Mamas berhenti bermain.",
+            "scene": {
+              "background": "yard-evening",
+              "characters": [
+                "mamas",
+                "mother"
+              ],
+              "expression": "calm",
+              "props": [
+                "ball"
+              ]
+            }
+          },
+          {
+            "text": "Ibu mengajak Mamas berwudhu. Basuh tangan, wajah, dan kaki.",
+            "scene": {
+              "background": "ablution",
+              "characters": [
+                "mamas",
+                "mother"
+              ],
+              "expression": "calm",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "doing-wudhu"
+                }
+              ]
+            }
+          },
+          {
+            "text": "Segar sekali! Badan Mamas jadi bersih.",
+            "scene": {
+              "background": "ablution",
+              "characters": [
+                "mamas"
+              ],
+              "expression": "happy"
+            }
+          },
+          {
+            "text": "Mamas siap shalat dengan tubuh yang bersih.",
+            "scene": {
+              "background": "inside-mosque",
+              "characters": [
+                "mamas"
+              ],
+              "expression": "calm",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "performing-salah"
+                }
+              ],
+              "props": [
+                "prayer-mat"
+              ]
+            }
+          }
+        ],
+        "lesson": {
+          "arabic": "الطُّهُورُ شَطْرُ الْإِيمَانِ",
+          "latin": "Aṭ-ṭuhūru syaṭrul-īmān",
+          "meaning": "Bersuci adalah sebagian dari iman.",
+          "source": "HR. Muslim no. 223"
+        },
+        "moral": "Yuk, jaga tubuh tetap bersih dan rajin berwudhu!"
+      },
+      {
+        "title": "Mamas Belajar Mengaji",
+        "pages": [
+          {
+            "text": "Setiap sore, Ibu membaca Al-Qur'an di ruang tamu.",
+            "scene": {
+              "background": "living-room",
+              "characters": [
+                "mother",
+                "mamas"
+              ],
+              "expression": "calm",
+              "actions": [
+                {
+                  "character": "mother",
+                  "action": "reading-quran"
+                }
+              ],
+              "props": [
+                "quran-stand"
+              ]
+            }
+          },
+          {
+            "text": "Mamas duduk di samping Ibu. \"Ibu, Mamas mau belajar juga!\"",
+            "scene": {
+              "background": "living-room",
+              "characters": [
+                "mamas",
+                "mother"
+              ],
+              "expression": "happy",
+              "props": [
+                "quran-stand"
+              ]
+            }
+          },
+          {
+            "text": "Ibu mengajari huruf demi huruf. Alif, ba, ta...",
+            "scene": {
+              "background": "living-room",
+              "characters": [
+                "mamas",
+                "mother"
+              ],
+              "expression": "thinking",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "reading-quran"
+                }
+              ],
+              "props": [
+                "quran-stand"
+              ]
+            }
+          },
+          {
+            "text": "Mamas lupa satu huruf. Ibu berkata lembut, \"Tidak apa-apa, ulangi pelan-pelan.\"",
+            "scene": {
+              "background": "living-room",
+              "characters": [
+                "mamas",
+                "mother"
+              ],
+              "expression": "sad",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "scratching-head"
+                }
+              ]
+            }
+          },
+          {
+            "text": "Mamas mencoba lagi. Berhasil! Mochi ikut duduk mendengarkan.",
+            "scene": {
+              "background": "living-room",
+              "characters": [
+                "mamas",
+                "mother",
+                "mochi"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "reading-quran"
+                },
+                {
+                  "character": "mochi",
+                  "action": "approaching"
+                }
+              ],
+              "props": [
+                "quran-stand"
+              ]
+            }
+          },
+          {
+            "text": "Besoknya, Mamas mengajari Ali huruf alif. Ali senang sekali.",
+            "scene": {
+              "background": "living-room",
+              "characters": [
+                "mamas",
+                "friend"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "holding",
+                  "heldItem": "book"
+                }
+              ]
+            }
+          }
+        ],
+        "lesson": {
+          "arabic": "خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ",
+          "latin": "Khairukum man ta'allamal-qur'āna wa 'allamahu",
+          "meaning": "Orang terbaik di antara kalian adalah yang belajar Al-Qur'an dan mengajarkannya.",
+          "source": "HR. Bukhari no. 5027"
+        },
+        "moral": "Yuk, belajar Al-Qur'an sedikit-sedikit setiap hari!"
+      },
+      {
+        "title": "Hujan, Alhamdulillah",
+        "pages": [
+          {
+            "text": "Mamas bermain mobil-mobilan di halaman. Langit mulai mendung.",
+            "scene": {
+              "background": "yard",
+              "characters": [
+                "mamas",
+                "mochi"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mochi",
+                  "action": "grooming-tail"
+                }
+              ],
+              "props": [
+                "toy-car"
+              ]
+            }
+          },
+          {
+            "text": "Tik, tik, tik! Hujan turun. Mamas cepat masuk rumah.",
+            "scene": {
+              "background": "rainy-window",
+              "characters": [
+                "mamas",
+                "mochi"
+              ],
+              "expression": "surprised"
+            }
+          },
+          {
+            "text": "\"Yah, Mamas tidak bisa main,\" kata Mamas cemberut.",
+            "scene": {
+              "background": "rainy-window",
+              "characters": [
+                "mamas"
+              ],
+              "expression": "sad",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "stomping-arms-crossed"
+                }
+              ]
+            }
+          },
+          {
+            "text": "Ibu memeluk Mamas. \"Hujan itu rezeki dari Allah, Mas.\"",
+            "scene": {
+              "background": "rainy-window",
+              "characters": [
+                "mamas",
+                "mother"
+              ],
+              "expression": "thinking",
+              "actions": [
+                {
+                  "character": "mother",
+                  "action": "hugging"
+                }
+              ]
+            }
+          },
+          {
+            "text": "\"Lihat, hujan menyiram bunga dan pohon. Semua jadi segar.\"",
+            "scene": {
+              "background": "rainy-window",
+              "characters": [
+                "mamas",
+                "mother"
+              ],
+              "expression": "surprised",
+              "props": [
+                "flower",
+                "potted-tree"
+              ]
+            }
+          },
+          {
+            "text": "Mamas berdoa, \"Allahumma shayyiban naafi'aa.\"",
+            "scene": {
+              "background": "rainy-window",
+              "characters": [
+                "mamas",
+                "mother"
+              ],
+              "expression": "calm",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "praying"
+                }
+              ]
+            }
+          },
+          {
+            "text": "Hujan reda. Mamas melompati genangan air. Hore!",
+            "scene": {
+              "background": "yard",
+              "characters": [
+                "mamas",
+                "mochi"
+              ],
+              "expression": "happy"
+            }
+          }
+        ],
+        "lesson": {
+          "arabic": "اللَّهُمَّ صَيِّبًا نَافِعًا",
+          "latin": "Allāhumma ṣayyiban nāfi'ā",
+          "meaning": "Ya Allah, jadikanlah hujan ini hujan yang bermanfaat.",
+          "source": "HR. Bukhari no. 1032"
+        },
+        "moral": "Yuk, berdoa dan bersyukur saat hujan turun!"
+      },
+      {
+        "title": "Madu dari Lebah",
+        "pages": [
+          {
+            "text": "Pagi ini Mamas sarapan roti dengan madu. Manis sekali!",
+            "scene": {
+              "background": "kitchen",
+              "characters": [
+                "mamas",
+                "mother"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "eating"
+                }
+              ],
+              "props": [
+                "honey-jar"
+              ]
+            }
+          },
+          {
+            "text": "\"Ibu, madu itu dari mana?\" tanya Mamas.",
+            "scene": {
+              "background": "kitchen",
+              "characters": [
+                "mamas",
+                "mother"
+              ],
+              "expression": "thinking",
+              "props": [
+                "honey-jar"
+              ]
+            }
+          },
+          {
+            "text": "Ibu mengajak Mamas ke taman. \"Lihat, itu lebah, Mas.\"",
+            "scene": {
+              "background": "bee-garden",
+              "characters": [
+                "mamas",
+                "mother"
+              ],
+              "expression": "surprised",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "pointing-at-bee"
+                }
+              ]
+            }
+          },
+          {
+            "text": "Lebah membuat madu di sarangnya. Wah, banyak sekali!",
+            "scene": {
+              "background": "honeycomb",
+              "characters": [
+                "mamas"
+              ],
+              "expression": "surprised"
+            }
+          },
+          {
+            "text": "\"Kita lihat dari jauh saja, ya. Jangan diganggu,\" kata Ibu.",
+            "scene": {
+              "background": "bee-garden",
+              "characters": [
+                "mamas",
+                "mother"
+              ],
+              "expression": "calm"
+            }
+          },
+          {
+            "text": "\"Terima kasih, Allah, untuk lebah dan madunya!\" kata Mamas.",
+            "scene": {
+              "background": "kitchen",
+              "characters": [
+                "mamas",
+                "mochi"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "holding",
+                  "heldItem": "honey-jar"
+                }
+              ]
+            }
+          }
+        ],
+        "lesson": {
+          "arabic": "يَخْرُجُ مِنْ بُطُونِهَا شَرَابٌ مُخْتَلِفٌ أَلْوَانُهُ فِيهِ شِفَاءٌ لِلنَّاسِ",
+          "latin": "Yakhruju mim buṭūnihā syarābum mukhtalifun alwānuhū fīhi syifā'ul lin-nās",
+          "meaning": "Dari perut lebah keluar minuman (madu) yang bermacam-macam warnanya. Di dalamnya ada obat bagi manusia.",
+          "source": "QS. An-Nahl: 69"
+        },
+        "moral": "Yuk, bersyukur kepada Allah atas makanan yang lezat!"
+      },
+      {
+        "title": "Bintang-Bintang di Langit",
+        "pages": [
+          {
+            "text": "Matahari terbenam. Langit jadi jingga, lalu gelap.",
+            "scene": {
+              "background": "yard-evening",
+              "characters": [
+                "mamas",
+                "mother",
+                "mochi"
+              ],
+              "expression": "calm"
+            }
+          },
+          {
+            "text": "\"Ibu, lihat! Ada banyak bintang!\" seru Mamas.",
+            "scene": {
+              "background": "night-sky",
+              "characters": [
+                "mamas",
+                "mother"
+              ],
+              "expression": "surprised",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "pointing-at-sky"
+                }
+              ]
+            }
+          },
+          {
+            "text": "\"Siapa yang membuat bintang, Bu?\" tanya Mamas.",
+            "scene": {
+              "background": "night-sky",
+              "characters": [
+                "mamas",
+                "mother"
+              ],
+              "expression": "thinking",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "scratching-head"
+                }
+              ]
+            }
+          },
+          {
+            "text": "\"Allah yang menciptakan langit dan bintang,\" jawab Ibu lembut.",
+            "scene": {
+              "background": "night-sky",
+              "characters": [
+                "mamas",
+                "mother"
+              ],
+              "expression": "calm",
+              "actions": [
+                {
+                  "character": "mother",
+                  "action": "hugging"
+                }
+              ]
+            }
+          },
+          {
+            "text": "Mamas berbisik, \"Masya Allah, Allah Maha Hebat!\"",
+            "scene": {
+              "background": "night-sky",
+              "characters": [
+                "mamas"
+              ],
+              "expression": "happy"
+            }
+          },
+          {
+            "text": "Mamas tidur dengan hati senang. Mochi tidur di dekatnya.",
+            "scene": {
+              "background": "bedroom-night",
+              "characters": [
+                "mamas",
+                "mochi"
+              ],
+              "expression": "calm",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "lying-on-right-side"
+                },
+                {
+                  "character": "mochi",
+                  "action": "sleeping"
+                }
+              ],
+              "props": [
+                "pillow"
+              ]
+            }
+          }
+        ],
+        "lesson": {
+          "arabic": "إِنَّ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ وَاخْتِلَافِ اللَّيْلِ وَالنَّهَارِ لَآيَاتٍ لِأُولِي الْأَلْبَابِ",
+          "latin": "Inna fī khalqis-samāwāti wal-arḍi wakhtilāfil-laili wan-nahāri la-āyātil li-ulil-albāb",
+          "meaning": "Sesungguhnya pada penciptaan langit dan bumi, serta pergantian malam dan siang, ada tanda-tanda kebesaran Allah bagi orang yang berpikir.",
+          "source": "QS. Ali 'Imran: 190"
+        },
+        "moral": "Yuk, lihat langit dan ingat kebesaran Allah!"
+      }
+    ]
+  },
+  "listings": {
+    "lynk": {
+      "title": "Buku Dongeng Anak Muslim Jilid 3: Aku Cinta Allah – PDF Full Colour",
+      "description": "Seri Dongeng Tasnie Jilid 3 \"Aku Cinta Allah\" berisi 6 dongeng bergambar full colour (35 halaman cerita) ukuran A4. Ceritanya tentang satu hari Mamas mengenal Allah: doa bangun tidur, wudhu, belajar mengaji, doa saat hujan, madu dari lebah, dan bintang di langit malam. Kalimatnya pendek dan mudah dibacakan, cocok untuk anak 2–6 tahun. Setiap dongeng ditutup dengan satu dalil dari Al-Qur'an atau hadits shahih lengkap dengan teks Arab berharakat, latin, arti, dan sumbernya. Cara pakai: unduh file PDF, lalu baca di layar atau cetak sendiri. Untuk pemakaian pribadi, tidak untuk dijual ulang.",
+      "priceIdr": 35000,
+      "tags": [
+        "dongeng anak muslim",
+        "buku cerita islami",
+        "cerita sebelum tidur",
+        "mengenal Allah",
+        "doa anak",
+        "PDF siap cetak",
+        "buku anak 2-6 tahun",
+        "Tasnie"
+      ]
+    },
+    "shopee": {
+      "title": "Buku Dongeng Anak Muslim Aku Cinta Allah Jilid 3 Full Colour PDF Siap Cetak A4 Usia 2-6 Tahun",
+      "description": "Seri Dongeng Tasnie Jilid 3 \"Aku Cinta Allah\" berisi 6 dongeng bergambar full colour (35 halaman cerita) ukuran A4.\n\nJudul dongeng: Selamat Pagi, Mamas!; Wudhu Mamas; Mamas Belajar Mengaji; Hujan, Alhamdulillah; Madu dari Lebah; Bintang-Bintang di Langit.\n\nCocok untuk anak usia 2–6 tahun. Kalimatnya pendek dan hangat, enak dibacakan sebelum tidur. Setiap dongeng ditutup dengan satu dalil dari Al-Qur'an atau hadits shahih, lengkap dengan teks Arab berharakat, latin, arti, dan sumbernya. Manfaatnya: mengenalkan anak pada Allah lewat ibadah sehari-hari dan alam ciptaan-Nya.\n\nCara pakai: unduh file PDF, lalu baca di layar atau cetak sendiri.\n\nPENTING: Ini PRODUK DIGITAL. File PDF dikirim lewat chat/tautan setelah pembayaran. Tidak ada barang fisik yang dikirim.\n\nUntuk pemakaian pribadi, tidak untuk dijual ulang.",
+      "priceIdr": 35000,
+      "tags": [
+        "dongeng anak muslim",
+        "buku cerita islami",
+        "ebook anak",
+        "cerita sebelum tidur",
+        "mengenal Allah",
+        "doa harian anak",
+        "PDF siap cetak",
+        "produk digital",
+        "buku anak full colour"
+      ]
+    }
+  },
+  "coverPoints": [
+    "6 dongeng full colour",
+    "Dengan dalil Al-Qur'an & hadits shahih",
+    "Kalimat pendek untuk anak 2–6 tahun",
+    "Siap cetak A4"
+  ],
+  "files": {
+    "pdf": "fairytales-buku-dongeng-full-colour-79ad.pdf",
+    "cover": "sampul.jpg",
+    "previews": [
+      "pratinjau-1.jpg",
+      "pratinjau-2.jpg",
+      "pratinjau-3.jpg"
+    ]
+  }
+}

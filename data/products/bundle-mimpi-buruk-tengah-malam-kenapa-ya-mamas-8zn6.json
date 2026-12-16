@@ -1,0 +1,251 @@
+{
+  "id": "bundle-mimpi-buruk-tengah-malam-kenapa-ya-mamas-8zn6",
+  "type": "bundle",
+  "title": "Bundle Adab Mimpi Buruk Anak Muslim: Tenang, Allah Menjaga Kita",
+  "episodeId": "mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282",
+  "status": "failed",
+  "created": "2026-12-06T02:05:31.890Z",
+  "updated": "2026-12-06T02:23:56.563Z",
+  "note": "Timed out after 30000ms while setting up the headless browser.\nThis could be because the you specified takes a long time to load (or network resources that it includes like fonts) or because the browser is not responding.",
+  "content": {
+    "kind": "bundle",
+    "worksheet": {
+      "kind": "worksheet",
+      "pages": [
+        {
+          "type": "tracing",
+          "title": "Menebalkan Huruf Ta'awudz",
+          "letters": [
+            "أ",
+            "ع",
+            "و",
+            "ذ",
+            "ش",
+            "ر"
+          ],
+          "instruction": "Tebalkan huruf-huruf dari kalimat a'ūdzu billāhi minasy-syaithānir-rajīm. Ucapkan namanya pelan-pelan, ya!"
+        },
+        {
+          "type": "tracing",
+          "title": "Menebalkan Kata Allah",
+          "letters": [
+            "الله",
+            "الله",
+            "الله"
+          ],
+          "instruction": "Tebalkan kata Allah. Ingat, Allah selalu menjaga kita, siang dan malam."
+        },
+        {
+          "type": "matching",
+          "title": "Pasangkan Langkahnya",
+          "pairs": [
+            {
+              "left": "Langkah 1",
+              "right": "Tiup ringan ke kiri 3 kali"
+            },
+            {
+              "left": "Langkah 2",
+              "right": "Berlindung kepada Allah 3 kali"
+            },
+            {
+              "left": "Langkah 3",
+              "right": "Tidak menceritakan mimpinya"
+            },
+            {
+              "left": "Langkah 4",
+              "right": "Pindah posisi tidur"
+            }
+          ],
+          "instruction": "Tarik garis dari nomor langkah ke kegiatan yang benar. Minta Ayah atau Ibu membacakannya."
+        },
+        {
+          "type": "coloring",
+          "title": "Mewarnai Bulan Sabit",
+          "item": "crescent-moon",
+          "caption": "Ayo warnai bulan di langit malam! Tidur tenang, karena Allah tidak pernah tidur."
+        },
+        {
+          "type": "quiz",
+          "title": "Ayo Jawab!",
+          "questions": [
+            {
+              "question": "Mimpi yang baik datangnya dari siapa?",
+              "options": [
+                "Dari Allah",
+                "Dari setan",
+                "Dari monster"
+              ],
+              "answerIndex": 0
+            },
+            {
+              "question": "Kalau mimpi buruk, kita meniup ringan ke arah mana?",
+              "options": [
+                "Ke kanan",
+                "Ke kiri",
+                "Ke atas"
+              ],
+              "answerIndex": 1
+            },
+            {
+              "question": "Bolehkah mimpi buruk diceritakan ke teman?",
+              "options": [
+                "Boleh, biar teman takut",
+                "Boleh, ke semua orang",
+                "Tidak, kita lupakan saja"
+              ],
+              "answerIndex": 2
+            },
+            {
+              "question": "Siapa yang selalu menjaga kita saat tidur?",
+              "options": [
+                "Mochi si kucing",
+                "Allah",
+                "Lampu kamar"
+              ],
+              "answerIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    "poster": {
+      "kind": "poster",
+      "heading": "Kalau Mimpi Buruk, Ingat 4 Langkah Ini",
+      "arabic": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+      "latin": "A'ūdzu billāhi minasy-syaithānir-rajīm",
+      "meaning": "Aku berlindung kepada Allah dari setan yang terkutuk.",
+      "source": "Perintah berlindung 3 kali: HR. Muslim no. 2262 (dari Jabir). Lafaz ta'awudz: QS. An-Nahl: 98. Mimpi buruk tidak mencelakakan: HR. al-Bukhari no. 6995, Muslim no. 2261 (dari Abu Qatadah).",
+      "points": [
+        "Tiup ringan ke kiri 3 kali (HR. Muslim no. 2262)",
+        "Berlindung kepada Allah dari setan 3 kali (HR. Muslim no. 2262)",
+        "Jangan ceritakan mimpinya kepada siapa pun (HR. Muslim no. 2261)",
+        "Pindah posisi tidur ke sisi lain (HR. Muslim no. 2262)"
+      ],
+      "background": "bedroom-night"
+    },
+    "flashcards": {
+      "kind": "flashcards",
+      "cards": [
+        {
+          "front": "Mimpi Baik",
+          "arabic": "الرُّؤْيَا الصَّالِحَةُ مِنَ اللَّهِ",
+          "back": "Mimpi yang baik datangnya dari Allah. (HR. al-Bukhari no. 6995, Muslim no. 2261)"
+        },
+        {
+          "front": "Mimpi Buruk",
+          "arabic": "وَالْحُلْمُ مِنَ الشَّيْطَانِ",
+          "back": "Mimpi buruk datangnya dari setan. (HR. al-Bukhari no. 6995, Muslim no. 2261)"
+        },
+        {
+          "front": "Tidak Mencelakakan",
+          "arabic": "فَإِنَّهَا لَنْ تَضُرَّهُ",
+          "back": "Mimpi buruk itu tidak akan mencelakakannya. Jangan takut! (HR. Muslim no. 2261)"
+        },
+        {
+          "front": "Langkah 1: Tiup ke Kiri",
+          "arabic": "فَلْيَبْصُقْ عَنْ يَسَارِهِ ثَلَاثًا",
+          "back": "Tiup ringan ke kiri tiga kali. (HR. Muslim no. 2262, dari Jabir)"
+        },
+        {
+          "front": "Langkah 2: Berlindung",
+          "arabic": "وَلْيَسْتَعِذْ بِاللَّهِ مِنَ الشَّيْطَانِ ثَلَاثًا",
+          "back": "Berlindung kepada Allah dari setan tiga kali. (HR. Muslim no. 2262)"
+        },
+        {
+          "front": "Langkah 3: Jangan Cerita",
+          "arabic": "وَلَا يُحَدِّثْ بِهَا أَحَدًا",
+          "back": "Jangan ceritakan mimpi buruk kepada siapa pun. (HR. Muslim no. 2261)"
+        },
+        {
+          "front": "Langkah 4: Pindah Posisi",
+          "arabic": "وَلْيَتَحَوَّلْ عَنْ جَنْبِهِ الَّذِي كَانَ عَلَيْهِ",
+          "back": "Pindah dari sisi tidur yang tadi ke sisi lain. (HR. Muslim no. 2262)"
+        },
+        {
+          "front": "Doa Berlindung",
+          "arabic": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+          "back": "Aku berlindung kepada Allah dari setan yang terkutuk. (QS. An-Nahl: 98)"
+        },
+        {
+          "front": "Allah Tidak Pernah Tidur",
+          "arabic": "لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ",
+          "back": "Allah tidak mengantuk dan tidak tidur. Allah selalu menjaga kita. (QS. Al-Baqarah: 255)"
+        },
+        {
+          "front": "Mimpi Baik Boleh Diceritakan",
+          "back": "Mimpi baik boleh diceritakan kepada orang yang kita sayangi. (HR. Muslim no. 2261)"
+        },
+        {
+          "front": "Kata: Aku Berlindung",
+          "arabic": "أَعُوذُ",
+          "back": "A'ūdzu = aku berlindung. (dari lafaz ta'awudz, QS. An-Nahl: 98)"
+        },
+        {
+          "front": "Kata: Setan",
+          "arabic": "الشَّيْطَانُ",
+          "back": "Asy-syaithān = setan. Setan ingin kita takut, tapi Allah menjaga kita. (QS. An-Nahl: 98)"
+        },
+        {
+          "front": "Kata: Kiri",
+          "arabic": "يَسَارٌ",
+          "back": "Yasār = kiri. Tiup ringan ke kiri saat mimpi buruk. (HR. Muslim no. 2262)"
+        },
+        {
+          "front": "Kata: Tiga Kali",
+          "arabic": "ثَلَاثًا",
+          "back": "Tsalātsan = tiga kali. Tiup tiga kali, berlindung tiga kali. (HR. Muslim no. 2262)"
+        },
+        {
+          "front": "Kata: Mimpi",
+          "arabic": "الرُّؤْيَا",
+          "back": "Ar-ru'yā = mimpi. (HR. al-Bukhari no. 6995)"
+        },
+        {
+          "front": "Kata: Tidur",
+          "arabic": "نَوْمٌ",
+          "back": "Naum = tidur. Allah tidak pernah tidur. (QS. Al-Baqarah: 255)"
+        }
+      ]
+    }
+  },
+  "listings": {
+    "lynk": {
+      "title": "Bundle Adab Mimpi Buruk Anak Muslim PDF Siap Cetak A4",
+      "description": "Bundle pendamping episode Tasnie Channel \"Mimpi Buruk Tengah Malam! Kenapa Ya Mamas Tidak Perlu Menceritakannya?\". Isi paket: worksheet 5 halaman (menebalkan huruf ta'awudz dan kata Allah, mencocokkan 4 langkah, mewarnai bulan sabit, kuis), 1 poster adab mimpi buruk, dan 16 flashcard dengan teks Arab berharakat. Semua dalil disertai sumber jelas (HR. al-Bukhari no. 6995, Muslim no. 2261 dan 2262, QS. An-Nahl: 98, QS. Al-Baqarah: 255). Cocok untuk anak usia 4–8 tahun. Manfaatnya: anak belajar menghadapi mimpi buruk dengan tenang sesuai sunnah, tidak takut, dan ingat Allah selalu menjaga. Format PDF ukuran A4, tinggal unduh lalu cetak di rumah atau di tempat fotokopi. Untuk pemakaian pribadi, tidak untuk dijual ulang.",
+      "priceIdr": 39000,
+      "tags": [
+        "worksheet anak muslim",
+        "adab tidur",
+        "mimpi buruk",
+        "flashcard islami",
+        "poster doa",
+        "printable anak",
+        "edukasi islam",
+        "ta'awudz",
+        "pdf siap cetak"
+      ]
+    },
+    "shopee": {
+      "title": "Bundle Worksheet Poster Flashcard Adab Mimpi Buruk Anak Muslim PDF Siap Cetak A4",
+      "description": "PRODUK DIGITAL. Bundle pendamping episode Tasnie Channel tentang adab ketika mimpi buruk. Isi paket: worksheet 5 halaman (menebalkan huruf dan kata Allah, mencocokkan 4 langkah adab, mewarnai bulan sabit, kuis pilihan ganda), 1 poster adab mimpi buruk, dan 16 flashcard dengan teks Arab berharakat, latin, dan arti. Setiap dalil disertai sumber (HR. al-Bukhari no. 6995, Muslim no. 2261 dan 2262, QS. An-Nahl: 98, QS. Al-Baqarah: 255). Cocok untuk anak usia 4–8 tahun, membantu anak tetap tenang setelah mimpi buruk sesuai tuntunan Rasulullah ﷺ. Format PDF ukuran A4. Cara pakai: unduh file lalu cetak sendiri. Ini produk digital: file PDF dikirim lewat chat/tautan setelah pembayaran, tidak ada barang fisik yang dikirim. Untuk pemakaian pribadi, tidak untuk dijual ulang.",
+      "priceIdr": 39000,
+      "tags": [
+        "worksheet anak",
+        "printable islami",
+        "adab tidur anak",
+        "mimpi buruk",
+        "flashcard anak muslim",
+        "poster doa anak",
+        "produk digital",
+        "pdf a4",
+        "edukasi islam"
+      ]
+    }
+  },
+  "coverPoints": [
+    "Siap cetak A4",
+    "4 langkah adab mimpi buruk sesuai sunnah",
+    "Dengan sumber hadits shahih",
+    "Worksheet + poster + 16 flashcard"
+  ]
+}

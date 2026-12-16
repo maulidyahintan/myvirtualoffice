@@ -1,7 +1,7 @@
 {
   "id": "hujan-turun-mamas-berdoa-allahumma-shayy-d482",
   "created": "2026-10-30T11:52:32.593Z",
-  "modified": "2026-11-05T10:52:23.318Z",
+  "modified": "2026-12-16T04:48:01.891Z",
   "status": "scheduled",
   "statusNote": "Terjadwal tayang 2026-11-07T09:00:00.000Z",
   "idea": {
@@ -765,5 +765,108 @@
       "name": "Obrolan Islami Anak",
       "id": "PLUgYsxxA9xw8"
     }
+  },
+  "retention": {
+    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "videoId": "9hp0py0HFo8",
+    "videoSeconds": 179,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 10,
+        "end": 24.03333333333333,
+        "audienceStart": 0.6238240223463687,
+        "audienceEnd": 0.4019271880819367,
+        "leftShare": 0.3557042151564134
+      },
+      {
+        "scene": 2,
+        "start": 24.033333333333335,
+        "end": 28.533333333333335,
+        "audienceStart": 0.4019271880819367,
+        "audienceEnd": 0.37123500931098696,
+        "leftShare": 0.07636253451133257
+      },
+      {
+        "scene": 3,
+        "start": 28.533333333333335,
+        "end": 42.266666666666666,
+        "audienceStart": 0.37123500931098696,
+        "audienceEnd": 0.27582756052141527,
+        "leftShare": 0.25700013844773995
+      },
+      {
+        "scene": 4,
+        "start": 42.266666666666666,
+        "end": 51.83333333333333,
+        "audienceStart": 0.27582756052141527,
+        "audienceEnd": 0.21051266294227186,
+        "leftShare": 0.23679612528811222
+      },
+      {
+        "scene": 5,
+        "start": 51.833333333333336,
+        "end": 56.56666666666667,
+        "audienceStart": 0.21051266294227186,
+        "audienceEnd": 0.19941135940409682,
+        "leftShare": 0.05273461169991145
+      },
+      {
+        "scene": 6,
+        "start": 56.56666666666667,
+        "end": 75.23333333333333,
+        "audienceStart": 0.19941135940409682,
+        "audienceEnd": 0.13988249534450647,
+        "leftShare": 0.29852293388642004
+      },
+      {
+        "scene": 7,
+        "start": 75.23333333333333,
+        "end": 89.1,
+        "audienceStart": 0.13988249534450647,
+        "audienceEnd": 0.11079608938547487,
+        "leftShare": 0.2079345659898102
+      },
+      {
+        "scene": 8,
+        "start": 89.1,
+        "end": 115,
+        "audienceStart": 0.11079608938547487,
+        "audienceEnd": 0.09234413407821229,
+        "leftShare": 0.1665397705785958
+      },
+      {
+        "scene": 9,
+        "start": 115,
+        "end": 124.36666666666667,
+        "audienceStart": 0.09234413407821229,
+        "audienceEnd": 0.09062420856610794,
+        "leftShare": 0.018625173426258357
+      },
+      {
+        "scene": 10,
+        "start": 124.36666666666666,
+        "end": 140.96666666666667,
+        "audienceStart": 0.090624208566108,
+        "audienceEnd": 0.07848975791433892,
+        "leftShare": 0.1338985558468886
+      },
+      {
+        "scene": 11,
+        "start": 140.96666666666667,
+        "end": 147.13333333333333,
+        "audienceStart": 0.07848975791433892,
+        "audienceEnd": 0.07909608938547485,
+        "leftShare": 0
+      },
+      {
+        "scene": 12,
+        "start": 147.13333333333333,
+        "end": 170.13333333333333,
+        "audienceStart": 0.07909608938547485,
+        "audienceEnd": 0.06399981378026068,
+        "leftShare": 0.19085994924025218
+      }
+    ]
   }
 }

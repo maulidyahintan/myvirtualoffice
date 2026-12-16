@@ -1,0 +1,18 @@
+{
+  "name": "watching-tv-hugging-pillow",
+  "description": "Mamas duduk di sofa menghadap televisi yang menyala, memeluk bantal di dada, badan condong ke depan dengan asyik, sesekali bergoyang kecil karena senang.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "libur-sekolah-mamas-mau-nonton-terus-ken-4b88",
+      "scene": 1
+    }
+  ],
+  "status": "approved",
+  "created": "2026-12-07T06:28:04.666Z",
+  "updated": "2026-12-07T13:33:25.381Z",
+  "note": "Sudah digabung ke proyek dan siap dipakai Sutradara.",
+  "sample": "aksi-watching-tv-hugging-pillow.mp4"
+}

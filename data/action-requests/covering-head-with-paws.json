@@ -1,0 +1,18 @@
+{
+  "name": "covering-head-with-paws",
+  "description": "Mochi meringkuk di ujung kasur dengan ekor melingkar, lalu menutup kepalanya dengan kedua kaki depan seperti sedang latihan berlindung saat gempa, sesekali mengintip lucu dari sela kakinya.",
+  "characters": [
+    "mochi"
+  ],
+  "scenes": [
+    {
+      "episodeId": "lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55",
+      "scene": 16
+    }
+  ],
+  "status": "approved",
+  "created": "2026-12-07T06:30:43.655Z",
+  "updated": "2026-12-07T13:34:19.383Z",
+  "note": "Sudah digabung ke proyek dan siap dipakai Sutradara.",
+  "sample": "aksi-covering-head-with-paws.mp4"
+}

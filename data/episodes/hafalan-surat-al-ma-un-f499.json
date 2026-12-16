@@ -1,0 +1,546 @@
+{
+  "id": "hafalan-surat-al-ma-un-f499",
+  "created": "2026-11-20T11:05:54.758Z",
+  "modified": "2026-11-20T11:19:41.190Z",
+  "status": "scheduled",
+  "idea": {
+    "title": "Hafalan Surat Al-Ma'un",
+    "series": "memorization",
+    "age": "1-10",
+    "moralMessage": "Menghafal Surat Al-Ma'un (Barang Yang Berguna)",
+    "type": "memorization",
+    "memorization": {
+      "surah": 107,
+      "surahName": "Al-Ma'un",
+      "verseFrom": 1,
+      "verseTo": 7,
+      "repetitions": 1,
+      "basmalah": true
+    },
+    "reason": "Ide hafalan dari pemilik channel",
+    "references": [],
+    "format": "short"
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-11-20T11:05:54.758Z",
+      "by": "pemilik",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-11-20T11:05:54.758Z",
+      "by": "pemilik",
+      "message": "Kembaran Shorts dari episode hafalan-surat-al-ma-un-4e84"
+    },
+    {
+      "time": "2026-11-20T11:05:54.769Z",
+      "by": "pemilik",
+      "message": "Mengambil teks surat"
+    },
+    {
+      "time": "2026-11-20T11:05:55.840Z",
+      "by": "orchestrator",
+      "message": "Mengambil teks Surat Al-Ma'un dari equran.id"
+    },
+    {
+      "time": "2026-11-20T11:05:55.997Z",
+      "by": "orchestrator",
+      "message": "Teks surat siap dicek pemilik channel"
+    },
+    {
+      "time": "2026-11-20T11:10:46.301Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-11-20T11:10:46.950Z",
+      "by": "sutradara",
+      "message": "Memilih latar sesuai arti ayat & menyusun metadata"
+    },
+    {
+      "time": "2026-11-20T11:10:51.015Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-20T11:10:55.152Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-20T11:10:55.696Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: baca surat ayat demi ayat, jeda ±1 detik antar bacaan"
+    },
+    {
+      "time": "2026-11-20T11:11:40.568Z",
+      "by": "pemilik",
+      "message": "Bagian 1 rekaman diupload (1.0 MB), total 1 bagian"
+    },
+    {
+      "time": "2026-11-20T11:11:43.175Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-20T11:12:23.654Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-20T11:16:25.183Z",
+      "by": "pemilik",
+      "message": "Waktu bacaan dikoreksi manual"
+    },
+    {
+      "time": "2026-11-20T11:16:26.158Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-20T11:16:55.560Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-20T11:19:11.449Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-11-23 12:00"
+    },
+    {
+      "time": "2026-11-20T11:19:12.332Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-11-20T11:19:17.049Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Hafalan Shorts\""
+    },
+    {
+      "time": "2026-11-20T11:19:17.050Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-11-23T05:00:00.000Z"
+    },
+    {
+      "time": "2026-11-20T11:19:17.052Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-11-20T11:19:21.510Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-11-20T11:19:25.693Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-11-20T11:19:33.079Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-23T05:00:00.000Z: https://www.facebook.com/reel/1835452197658108"
+    },
+    {
+      "time": "2026-11-20T11:19:40.083Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-23T05:00:00.000Z: https://www.facebook.com/reel/1115056207818249"
+    },
+    {
+      "time": "2026-11-20T11:19:41.190Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-23T05:00:00.000Z: https://www.facebook.com/reel/1468965071288338"
+    }
+  ],
+  "twin": "hafalan-surat-al-ma-un-4e84",
+  "statusNote": "Terjadwal tayang 2026-11-23T05:00:00.000Z",
+  "memorization": {
+    "surahName": "Al-Ma'un",
+    "surahMeaning": "Barang Yang Berguna",
+    "verses": [
+      {
+        "number": 0,
+        "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "meaning": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang.",
+        "background": "dawn",
+        "moods": [
+          "light"
+        ]
+      },
+      {
+        "number": 1,
+        "arabic": "اَرَءَيْتَ الَّذِيْ يُكَذِّبُ بِالدِّيْنِۗ",
+        "latin": "Ara'aital-lażī yukażżibu bid-dīn(i).",
+        "meaning": "Tahukah kamu (orang) yang mendustakan agama?",
+        "background": "desert",
+        "moods": []
+      },
+      {
+        "number": 2,
+        "arabic": "فَذٰلِكَ الَّذِيْ يَدُعُّ الْيَتِيْمَۙ",
+        "latin": "Fa żālikal-lażī yadu‘‘ul-yatīm(a).",
+        "meaning": "Itulah orang yang menghardik anak yatim",
+        "background": "desert",
+        "moods": []
+      },
+      {
+        "number": 3,
+        "arabic": "وَلَا يَحُضُّ عَلٰى طَعَامِ الْمِسْكِيْنِۗ",
+        "latin": "Wa lā yaḥuḍḍu ‘alā ṭa‘āmil-miskīn(i).",
+        "meaning": "dan tidak menganjurkan untuk memberi makan orang miskin.",
+        "background": "kitchen",
+        "moods": []
+      },
+      {
+        "number": 4,
+        "arabic": "فَوَيْلٌ لِّلْمُصَلِّيْنَۙ",
+        "latin": "Fawailul lil-muṣallīn(a).",
+        "meaning": "Celakalah orang-orang yang melaksanakan salat,",
+        "background": "mosque",
+        "moods": []
+      },
+      {
+        "number": 5,
+        "arabic": "الَّذِيْنَ هُمْ عَنْ صَلَاتِهِمْ سَاهُوْنَۙ",
+        "latin": "Allażīna hum ‘an ṣalātihim sāhūn(a).",
+        "meaning": "(yaitu) yang lalai terhadap salatnya,",
+        "background": "mosque",
+        "moods": []
+      },
+      {
+        "number": 6,
+        "arabic": "الَّذِيْنَ هُمْ يُرَاۤءُوْنَۙ",
+        "latin": "Allażīna hum yurā'ūn(a).",
+        "meaning": "yang berbuat riya,",
+        "background": "inside-mosque",
+        "moods": []
+      },
+      {
+        "number": 7,
+        "arabic": "وَيَمْنَعُوْنَ الْمَاعُوْنَ ࣖ",
+        "latin": "Wa yamna‘ūnal-mā‘ūn(a).",
+        "meaning": "dan enggan (memberi) bantuan.",
+        "background": "market",
+        "moods": []
+      }
+    ],
+    "segmentEffect": "aresample=48000,asetrate=57082,aresample=48000,atempo=0.71476",
+    "segmentStarts": [
+      0,
+      10,
+      17,
+      24,
+      32,
+      37,
+      47,
+      54
+    ]
+  },
+  "script": {
+    "title": "Hafalan Surat Al-Ma'un",
+    "summary": "Surat ke-107 (Barang Yang Berguna), 7 ayat. Tiap ayat dibaca 1x.",
+    "scenes": [
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "visualDirection": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang."
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Ara'aital-lażī yukażżibu bid-dīn(i).",
+        "visualDirection": "Tahukah kamu (orang) yang mendustakan agama?"
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Fa żālikal-lażī yadu‘‘ul-yatīm(a).",
+        "visualDirection": "Itulah orang yang menghardik anak yatim"
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Wa lā yaḥuḍḍu ‘alā ṭa‘āmil-miskīn(i).",
+        "visualDirection": "dan tidak menganjurkan untuk memberi makan orang miskin."
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Fawailul lil-muṣallīn(a).",
+        "visualDirection": "Celakalah orang-orang yang melaksanakan salat,"
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Allażīna hum ‘an ṣalātihim sāhūn(a).",
+        "visualDirection": "(yaitu) yang lalai terhadap salatnya,"
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Allażīna hum yurā'ūn(a).",
+        "visualDirection": "yang berbuat riya,"
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Wa yamna‘ūnal-mā‘ūn(a).",
+        "visualDirection": "dan enggan (memberi) bantuan."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "translation": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang.",
+        "source": "Basmalah"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "اَرَءَيْتَ الَّذِيْ يُكَذِّبُ بِالدِّيْنِۗ",
+        "latin": "Ara'aital-lażī yukażżibu bid-dīn(i).",
+        "translation": "Tahukah kamu (orang) yang mendustakan agama?",
+        "source": "QS. Al-Ma'un: 1"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "فَذٰلِكَ الَّذِيْ يَدُعُّ الْيَتِيْمَۙ",
+        "latin": "Fa żālikal-lażī yadu‘‘ul-yatīm(a).",
+        "translation": "Itulah orang yang menghardik anak yatim",
+        "source": "QS. Al-Ma'un: 2"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "وَلَا يَحُضُّ عَلٰى طَعَامِ الْمِسْكِيْنِۗ",
+        "latin": "Wa lā yaḥuḍḍu ‘alā ṭa‘āmil-miskīn(i).",
+        "translation": "dan tidak menganjurkan untuk memberi makan orang miskin.",
+        "source": "QS. Al-Ma'un: 3"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "فَوَيْلٌ لِّلْمُصَلِّيْنَۙ",
+        "latin": "Fawailul lil-muṣallīn(a).",
+        "translation": "Celakalah orang-orang yang melaksanakan salat,",
+        "source": "QS. Al-Ma'un: 4"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "الَّذِيْنَ هُمْ عَنْ صَلَاتِهِمْ سَاهُوْنَۙ",
+        "latin": "Allażīna hum ‘an ṣalātihim sāhūn(a).",
+        "translation": "(yaitu) yang lalai terhadap salatnya,",
+        "source": "QS. Al-Ma'un: 5"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "الَّذِيْنَ هُمْ يُرَاۤءُوْنَۙ",
+        "latin": "Allażīna hum yurā'ūn(a).",
+        "translation": "yang berbuat riya,",
+        "source": "QS. Al-Ma'un: 6"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "وَيَمْنَعُوْنَ الْمَاعُوْنَ ࣖ",
+        "latin": "Wa yamna‘ūnal-mā‘ūn(a).",
+        "translation": "dan enggan (memberi) bantuan.",
+        "source": "QS. Al-Ma'un: 7"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 10,
+    "notes": [
+      "Teks diambil otomatis dari equran.id (Kemenag RI), tidak ditulis AI."
+    ],
+    "humanCheck": [
+      "Cocokkan teks Arab & harakat dengan mushaf kamu.",
+      "Pastikan rentang ayat sesuai yang ingin dihafalkan."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Bismillāhir-raḥmānir-raḥīm(i).",
+      "background": "dawn",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "meaning": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Ara'aital-lażī yukażżibu bid-dīn(i).",
+      "background": "desert",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "اَرَءَيْتَ الَّذِيْ يُكَذِّبُ بِالدِّيْنِۗ",
+        "latin": "Ara'aital-lażī yukażżibu bid-dīn(i).",
+        "meaning": "Tahukah kamu (orang) yang mendustakan agama?"
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Fa żālikal-lażī yadu‘‘ul-yatīm(a).",
+      "background": "desert",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "فَذٰلِكَ الَّذِيْ يَدُعُّ الْيَتِيْمَۙ",
+        "latin": "Fa żālikal-lażī yadu‘‘ul-yatīm(a).",
+        "meaning": "Itulah orang yang menghardik anak yatim"
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Wa lā yaḥuḍḍu ‘alā ṭa‘āmil-miskīn(i).",
+      "background": "kitchen",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "وَلَا يَحُضُّ عَلٰى طَعَامِ الْمِسْكِيْنِۗ",
+        "latin": "Wa lā yaḥuḍḍu ‘alā ṭa‘āmil-miskīn(i).",
+        "meaning": "dan tidak menganjurkan untuk memberi makan orang miskin."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Fawailul lil-muṣallīn(a).",
+      "background": "mosque",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "فَوَيْلٌ لِّلْمُصَلِّيْنَۙ",
+        "latin": "Fawailul lil-muṣallīn(a).",
+        "meaning": "Celakalah orang-orang yang melaksanakan salat,"
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Allażīna hum ‘an ṣalātihim sāhūn(a).",
+      "background": "mosque",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "الَّذِيْنَ هُمْ عَنْ صَلَاتِهِمْ سَاهُوْنَۙ",
+        "latin": "Allażīna hum ‘an ṣalātihim sāhūn(a).",
+        "meaning": "(yaitu) yang lalai terhadap salatnya,"
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Allażīna hum yurā'ūn(a).",
+      "background": "inside-mosque",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "الَّذِيْنَ هُمْ يُرَاۤءُوْنَۙ",
+        "latin": "Allażīna hum yurā'ūn(a).",
+        "meaning": "yang berbuat riya,"
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Wa yamna‘ūnal-mā‘ūn(a).",
+      "background": "market",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "وَيَمْنَعُوْنَ الْمَاعُوْنَ ࣖ",
+        "latin": "Wa yamna‘ūnal-mā‘ūn(a).",
+        "meaning": "dan enggan (memberi) bantuan."
+      }
+    }
+  ],
+  "metadata": {
+    "title": "Hafalan Surat Al-Ma'un untuk Anak | 7 Ayat",
+    "description": "Yuk, hafalan Surat Al-Ma'un (QS. 107, 7 ayat) bersama! Surat ini mengajak kita menyayangi anak yatim, memberi makan orang miskin, menjaga shalat, dan suka menolong. Teks & terjemah: Kemenag RI via equran.id.\n#Shorts #HafalanSurat #JuzAmma",
+    "tags": [
+      "hafalan surat al maun",
+      "surat al maun untuk anak",
+      "hafalan juz amma anak",
+      "surat pendek untuk anak",
+      "belajar mengaji anak",
+      "murottal anak",
+      "hafalan surat pendek",
+      "shorts islami anak"
+    ],
+    "thumbnailText": "Al-Ma'un"
+  },
+  "recordingMode": "sequential",
+  "audioParts": [
+    "audio/hafalan-surat-al-ma-un-f499-mwovppg5-1.mp3"
+  ],
+  "audioFile": "audio/hafalan-surat-al-ma-un-f499-mwovppg5-1.mp3",
+  "render": {
+    "video": "hafalan-surat-al-ma-un-f499.mp4",
+    "scenes": [
+      {
+        "start": 1.5,
+        "duration": 10
+      },
+      {
+        "start": 11.5,
+        "duration": 7
+      },
+      {
+        "start": 18.5,
+        "duration": 7
+      },
+      {
+        "start": 25.5,
+        "duration": 8
+      },
+      {
+        "start": 33.5,
+        "duration": 5
+      },
+      {
+        "start": 38.5,
+        "duration": 10
+      },
+      {
+        "start": 48.5,
+        "duration": 7
+      },
+      {
+        "start": 55.5,
+        "duration": 10.633333333333333
+      }
+    ],
+    "time": "2026-11-20T11:16:55.559Z"
+  },
+  "selectedSchedule": "2026-11-23T05:00:00.000Z",
+  "youtube": {
+    "videoId": "u2ONyQtQB9g",
+    "url": "https://www.youtube.com/watch?v=u2ONyQtQB9g",
+    "publishTime": "2026-11-23T05:00:00.000Z",
+    "playlist": {
+      "name": "Hafalan Shorts",
+      "id": "PLCRBfD4cosHY"
+    }
+  },
+  "facebook": {
+    "videoId": "1468965071288338",
+    "url": "https://www.facebook.com/reel/1468965071288338",
+    "kind": "reel",
+    "publishTime": "2026-11-23T05:00:00.000Z",
+    "pageId": "1383005048238430"
+  }
+}

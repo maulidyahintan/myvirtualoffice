@@ -1,0 +1,18 @@
+{
+  "name": "turning-on-flashlight",
+  "description": "Ibu memegang senter kecil, menekan tombolnya, lalu cahaya kuning hangat menyala dan diarahkan lembut ke Mamas.",
+  "characters": [
+    "mother"
+  ],
+  "scenes": [
+    {
+      "episodeId": "mati-lampu-malam-malam-mamas-takut-ibu-a-893c",
+      "scene": 4
+    }
+  ],
+  "status": "approved",
+  "created": "2026-11-17T09:59:52.471Z",
+  "updated": "2026-11-17T10:33:36.185Z",
+  "note": "Sudah digabung ke proyek dan siap dipakai Sutradara.",
+  "sample": "aksi-turning-on-flashlight.mp4"
+}

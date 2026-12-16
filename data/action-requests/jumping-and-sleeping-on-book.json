@@ -1,0 +1,16 @@
+{
+  "name": "jumping-and-sleeping-on-book",
+  "description": "Mochi melompat ke atas kasur, menyenggol buku hafalan kecil sampai buku jatuh pelan ke lantai, lalu Mochi ikut turun dan berbaring santai meringkuk tidur di atas buku itu sambil mengeong pelan.",
+  "characters": [
+    "mochi"
+  ],
+  "scenes": [
+    {
+      "episodeId": "besok-tampil-hafalan-di-depan-kelas-mama-b4b4",
+      "scene": 4
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-04T13:25:33.338Z",
+  "updated": "2026-12-04T13:25:33.338Z"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "hiding-under-sofa",
+  "description": "Mochi berlari kecil lalu menyelinap ke bawah sofa, hanya ekor oranyenya yang mencuat keluar dan bergetar pelan.",
+  "characters": [
+    "mochi"
+  ],
+  "scenes": [
+    {
+      "episodeId": "mati-lampu-malam-malam-mamas-takut-ibu-a-893c",
+      "scene": 6
+    }
+  ],
+  "status": "approved",
+  "created": "2026-11-17T09:59:52.471Z",
+  "updated": "2026-11-17T10:33:44.560Z",
+  "note": "Sudah digabung ke proyek dan siap dipakai Sutradara.",
+  "sample": "aksi-hiding-under-sofa.mp4"
+}

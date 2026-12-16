@@ -1,0 +1,27 @@
+{
+  "id": "biji-kacang-mamas-tidak-tumbuh-tumbuh-si-d85b",
+  "created": "2026-12-16T04:52:29.398Z",
+  "modified": "2026-12-16T04:52:29.398Z",
+  "status": "idea",
+  "idea": {
+    "title": "Biji Kacang Mamas Tidak Tumbuh-Tumbuh! Siapa yang Membelahnya Diam-Diam?",
+    "series": "kenapa-ya",
+    "age": "4-6",
+    "moralMessage": "Kita yang menanam dan menyiram, tapi Allah yang membelah biji dan menumbuhkannya. Kalau sudah berusaha, kita bersabar dan bertawakal.",
+    "format": "standard",
+    "reason": "Pola retensi yang dipakai: misteri kecil + emosi kesal/tidak sabar yang berubah jadi kagum. Pembukanya di tengah kejadian: 'Sudah tiga hari, kok belum tumbuh?!' Lalu tiap pagi ada petunjuk baru (tanah retak, kulit biji terbelah, tunas kecil), dan pertanyaan 'siapa yang membelahnya waktu Mamas tidur?' baru dijawab di akhir dengan QS Al-An'am 95. Bentuknya cerita yang ditonton, bukan kisah panjang yang dinarasikan, karena video biasa adalah format terlemah kita (14% tersisa di akhir). Pertanyaan 'kenapa' cocok dengan seri Kenapa Ya. Usianya diturunkan ke 4–6 supaya sesuai Mamas. Latar: garden, yard, dawn, bedroom-night.",
+    "references": [
+      "QS Al-An'am 6:95: 'Sesungguhnya Allah yang menumbuhkan (membelah) butir tumbuh-tumbuhan dan biji buah-buahan'",
+      "QS Al-Waqi'ah 56:63–64: 'Kamukah yang menumbuhkannya atau Kamikah yang menumbuhkan?'",
+      "Data internal retensi_per_adegan: standard/cerita rata-rata 39% pergi di adegan 1, 14% tersisa di akhir"
+    ]
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-12-16T04:52:29.398Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    }
+  ]
+}

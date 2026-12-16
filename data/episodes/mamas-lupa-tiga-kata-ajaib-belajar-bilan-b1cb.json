@@ -1,0 +1,1611 @@
+{
+  "id": "mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb",
+  "created": "2026-12-07T05:58:23.528Z",
+  "modified": "2026-12-14T14:15:37.803Z",
+  "status": "scheduled",
+  "idea": {
+    "title": "Mamas Lupa Tiga Kata Ajaib! Belajar Bilang Tolong, Maaf, dan Terima Kasih kepada Ali",
+    "series": "kisah-sebelum-tidur",
+    "age": "4-6",
+    "moralMessage": "Tiga kata kecil membuat teman senang dan hati tenang. Minta dengan 'tolong', akui salah dengan 'maaf', dan balas kebaikan dengan 'terima kasih'. Orang yang berterima kasih kepada manusia berarti sedang bersyukur kepada Allah (HR. Abu Dawud no. 4811; at-Tirmidzi no. 1954). Allah menyuruh kita tolong-menolong dalam kebaikan (QS. Al-Ma'idah: 2) dan mencintai orang yang memaafkan (QS. Ali 'Imran: 134). Penutup: doa 'Jazakallahu khairan' (HR. at-Tirmidzi no. 2035) dan ajakan memakai tiga kata ini besok di sekolah.",
+    "format": "standard",
+    "reason": "Topik 'kata ajaib' sedang ramai: Shorts teratas 1.700–4.500 views/hari. Tapi isinya lagu bermusik tanpa dalil, dan versi cerita panjangnya cuma satu (Arthur si Beruang, 215 views/hari). Channel butuh jam tonton video panjang untuk YPP, dan cerita Mamas–Ali dengan konflik sehari-hari (seperti 'Sabar Menunggu Giliran') adalah video panjang dengan views tertinggi di Facebook. Alur: di kantin sekolah Mamas merebut krayon tanpa 'tolong' dan menumpahkan susu Ali tanpa 'maaf'. Ali dibantu bu guru (cukup di narasi), lalu malamnya Ibu menjelaskan tiga kata itu beserta dalilnya. Besoknya Mamas memperbaiki semuanya dan Ali memaafkan.",
+    "references": [
+      "https://www.youtube.com/watch?v=yFJlC9OupaI (4 Kata Ajaib, YuTo Aktif, 4.513 views/hari)",
+      "https://www.youtube.com/watch?v=wk7zct9lC2Y (4 Kata Ajaib, tamtammusik, 121 ribu views)",
+      "https://www.youtube.com/watch?v=VZlJS4_CIPE (Arthur si Beruang, satu-satunya versi cerita panjang)",
+      "HR. Abu Dawud no. 4811; at-Tirmidzi no. 1954: 'Tidak bersyukur kepada Allah orang yang tidak berterima kasih kepada manusia'",
+      "QS. Al-Ma'idah: 2; QS. Ali 'Imran: 134",
+      "HR. at-Tirmidzi no. 2035 (Jazakallahu khairan)"
+    ]
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-12-07T05:58:23.528Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-08T08:20:21.933Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-08T08:20:32.499Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-08T08:21:31.586Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-08T08:21:32.506Z",
+      "by": "penulis",
+      "message": "Naskah 310 kata, kurang dari 350 kata — dikembangkan"
+    },
+    {
+      "time": "2026-12-08T08:21:32.506Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-08T08:22:19.088Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-08T08:22:19.633Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-08T08:22:55.153Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-08T08:22:55.697Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-2"
+    },
+    {
+      "time": "2026-12-08T08:22:58.687Z",
+      "by": "tulis",
+      "message": "Agen penulis tidak mengembalikan JSON: You've hit your session limit · resets 7:10pm (Asia/Jakarta)"
+    },
+    {
+      "time": "2026-12-08T08:23:52.608Z",
+      "by": "pemilik",
+      "message": "Dipulihkan"
+    },
+    {
+      "time": "2026-12-08T13:54:38.652Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-08T13:54:39.631Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-08T13:54:51.291Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-08T13:55:22.564Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-08T13:55:23.099Z",
+      "by": "sutradara",
+      "message": "Adegan 2 butuh aksi baru \"snatching-crayon\" (Mamas duduk di meja, menjulurkan tangan lalu menarik krayon merah dari tangan Ali dengan cepat tanpa bicara; Ali tersentak lalu menunduk sedih.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-08T13:55:23.099Z",
+      "by": "sutradara",
+      "message": "Adegan 4 butuh aksi baru \"knocking-over-milk-box\" (Mamas mewarnai terburu-buru, sikunya menyenggol kotak susu Ali sampai terguling dan susunya tumpah membasahi meja; Mamas kaget lalu memalingkan badan pura-pura tidak melihat.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-08T13:55:23.100Z",
+      "by": "sutradara",
+      "message": "Adegan 5 butuh aksi baru \"curling-on-belly\" (Mochi melompat ke kasur lalu bergulung meringkuk tepat di atas perut Mamas yang berselimut, sehingga Mamas tidak bisa bergerak; Ibu lalu mengangkat Mochi pelan-pelan dengan kedua tangan.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-08T13:55:23.101Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-08T14:10:46.393Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-08T14:10:47.111Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 14 adegan dengan suara AI gratis (adegan 10, 15 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-08T14:11:40.254Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/14)"
+    },
+    {
+      "time": "2026-12-08T14:12:21.283Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/14)"
+    },
+    {
+      "time": "2026-12-08T14:12:46.973Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/14)"
+    },
+    {
+      "time": "2026-12-08T14:13:44.407Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (4/14)"
+    },
+    {
+      "time": "2026-12-08T14:14:54.273Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 5 diisi suara AI (5/14)"
+    },
+    {
+      "time": "2026-12-08T14:16:06.932Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 6 diisi suara AI (6/14)"
+    },
+    {
+      "time": "2026-12-08T14:17:16.608Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 7 diisi suara AI (7/14)"
+    },
+    {
+      "time": "2026-12-08T14:17:57.822Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 8 diisi suara AI (8/14)"
+    },
+    {
+      "time": "2026-12-08T14:17:58.048Z",
+      "by": "pengisi-suara",
+      "message": "8 adegan diisi suara AI · berhenti: Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±17 jam 42 menit lagi) · rekam sendiri adegan 9, 10, 11, 12, 13, 14, 15, 16"
+    },
+    {
+      "time": "2026-12-10T04:27:57.018Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-10T04:27:57.719Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 6 adegan dengan suara AI gratis (adegan 10, 15 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-10T04:28:18.985Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 9 diisi suara AI (1/6)"
+    },
+    {
+      "time": "2026-12-10T04:29:14.476Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 11 diisi suara AI (2/6)"
+    },
+    {
+      "time": "2026-12-10T04:29:33.654Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 12 diisi suara AI (3/6)"
+    },
+    {
+      "time": "2026-12-10T04:29:50.310Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 13 diisi suara AI (4/6)"
+    },
+    {
+      "time": "2026-12-10T04:30:09.026Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 14 diisi suara AI (5/6)"
+    },
+    {
+      "time": "2026-12-10T04:30:25.632Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 16 diisi suara AI (6/6)"
+    },
+    {
+      "time": "2026-12-10T04:30:25.634Z",
+      "by": "pengisi-suara",
+      "message": "6 adegan diisi suara AI · rekam sendiri adegan 10, 15"
+    },
+    {
+      "time": "2026-12-11T03:46:00.692Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 9 diubah; rekamannya perlu direkam ulang"
+    },
+    {
+      "time": "2026-12-11T03:46:43.344Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 11 diubah; rekamannya perlu direkam ulang"
+    },
+    {
+      "time": "2026-12-11T03:46:51.196Z",
+      "by": "pemilik",
+      "message": "Adegan 10 dihapus: \"Lā yasykurullāha man lā yasykurun-nās.\""
+    },
+    {
+      "time": "2026-12-11T03:47:57.235Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 14 diupload"
+    },
+    {
+      "time": "2026-12-14T13:54:49.684Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-14T13:54:50.656Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 2 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-14T13:55:18.208Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 9 diisi suara AI (1/2)"
+    },
+    {
+      "time": "2026-12-14T13:56:00.355Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 10 diisi suara AI (2/2)"
+    },
+    {
+      "time": "2026-12-14T13:56:00.355Z",
+      "by": "pengisi-suara",
+      "message": "2 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-12-14T13:56:22.853Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-14T13:56:23.566Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-14T14:02:13.374Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-14T14:10:23.164Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-15 16:00"
+    },
+    {
+      "time": "2026-12-14T14:10:24.086Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-14T14:11:19.425Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak\""
+    },
+    {
+      "time": "2026-12-14T14:11:19.426Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-15T09:00:00.000Z"
+    },
+    {
+      "time": "2026-12-14T14:11:19.427Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-12-14T14:11:50.928Z",
+      "by": "pemilik",
+      "message": "Minta Shorts dari adegan 6, 7"
+    },
+    {
+      "time": "2026-12-14T14:11:51.646Z",
+      "by": "sutradara",
+      "message": "Menyiapkan Shorts dari adegan pilihan pemilik: 6, 7"
+    },
+    {
+      "time": "2026-12-14T14:11:54.938Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-12-15T09:00:00.000Z: https://www.facebook.com/1383005048238430/videos/1686112679673444"
+    },
+    {
+      "time": "2026-12-14T14:12:03.275Z",
+      "by": "sutradara",
+      "message": "1 Shorts dibuat: tiga-kata-ajaib-tolong-maaf-terima-kasih-5854"
+    },
+    {
+      "time": "2026-12-14T14:15:29.770Z",
+      "by": "pemilik",
+      "message": "Minta Shorts dari adegan 9, 10"
+    },
+    {
+      "time": "2026-12-14T14:15:30.485Z",
+      "by": "sutradara",
+      "message": "Menyiapkan Shorts dari adegan pilihan pemilik: 9, 10"
+    },
+    {
+      "time": "2026-12-14T14:15:37.803Z",
+      "by": "sutradara",
+      "message": "1 Shorts dibuat: ucapkan-terima-kasih-tanda-syukur-kepada-ccfe"
+    }
+  ],
+  "statusNote": "Terjadwal tayang 2026-12-15T09:00:00.000Z",
+  "script": {
+    "title": "Mamas Lupa Tiga Kata Ajaib! Belajar Bilang Tolong, Maaf, dan Terima Kasih kepada Ali",
+    "summary": "Di kantin sekolah, Mamas merebut krayon Ali tanpa bilang \"tolong\". Lalu ia menumpahkan susu Ali dan diam saja tanpa bilang \"maaf\". Sepulang sekolah, Ali tidak mau membalas lambaian Mamas. Malamnya Mamas gelisah. Ibu mengajarkan tiga kata ajaib: tolong, maaf, dan terima kasih. Ibu memberi contoh dari Mochi dan dari kebiasaan di rumah, lalu menyampaikan hadits bahwa orang yang tidak berterima kasih kepada manusia belum bersyukur kepada Allah. Esok harinya Mamas meminta maaf dan membawa susu pengganti. Ali memaafkan, lalu Mamas berterima kasih dan mendoakan Ali dengan \"Jazākallāhu khairan\".",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Assalamu'alaikum, adik-adik! Siang itu di kantin sekolah, Mamas dan Ali sedang asyik menggambar bersama.",
+        "visualDirection": "Kantin sekolah yang cerah, Mamas dan Ali duduk berdampingan di meja dengan kertas gambar, krayon, dan kotak susu."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas ingin mewarnai apel. Tapi krayon merah sedang dipakai Ali. Tanpa bilang apa-apa, Mamas langsung menarik krayon itu dari tangan Ali. Ali terdiam dan menunduk.",
+        "visualDirection": "Kantin sekolah, Mamas menarik krayon merah dari tangan Ali, Ali menunduk sedih."
+      },
+      {
+        "type": "story",
+        "speaker": "friend",
+        "narration": "Mamas, kok langsung diambil? Aku kan belum selesai mewarnai bunga.",
+        "visualDirection": "Kantin sekolah, Ali menunjuk gambar bunganya yang baru setengah berwarna."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas buru-buru mewarnai. Sikunya menyenggol kotak susu Ali. Byur! Susu tumpah membasahi meja dan baju Ali. Mamas kaget, tapi malah pura-pura tidak melihat. Bu guru datang membantu Ali mengelap bajunya. Sepanjang siang, Ali tidak mau bermain dengan Mamas. Waktu pulang, Mamas melambai kepada Ali. Tapi Ali langsung berbalik dan pergi.",
+        "visualDirection": "Kantin sekolah, susu tumpah di meja, Ali memegang bajunya yang basah, Mamas memalingkan badan; lalu di gerbang sekolah Ali berbalik saat Mamas melambai."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Malamnya, Mamas tidak bisa tidur. Mochi melompat ke kasur, lalu bergulung tepat di atas perut Mamas. Mamas jadi tidak bisa bergerak sama sekali! Ibu tertawa kecil dan mengangkat Mochi pelan-pelan. Mochi malah menjilat hidung Mamas, lalu bersin sendiri. Hatsyi! Mamas tertawa sebentar, lalu cemberut lagi.",
+        "visualDirection": "Kamar malam yang hangat, Mochi bergulung di atas selimut Mamas, Ibu duduk di tepi kasur sambil mengangkat Mochi yang bersin lucu."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ibu, hatiku tidak enak. Tadi aku ambil krayon Ali, terus susunya tumpah gara-gara aku. Aku diam saja. Aku pikir, kalau diam, nanti Ali lupa sendiri. Tapi tadi Ali malah tidak mau melambai kepadaku, Bu.",
+        "visualDirection": "Kamar malam, Mamas duduk memeluk bantal, Ibu mendengarkan dengan sabar."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Mas, diam saja tidak membuat hati Ali sembuh. Ada tiga kata ajaib yang tadi Mamas lupa. Kalau mau pinjam, bilang 'tolong'. Kalau berbuat salah, bilang 'maaf'. Kalau dibantu, bilang 'terima kasih'. Lihat Mochi, Mas. Kalau mau masuk kamar, ia mengeong dulu di depan pintu. Mochi saja minta izin, masa Mamas langsung rebut?",
+        "visualDirection": "Kamar malam, Ibu mengangkat tiga jari sambil menjelaskan, Mochi duduk manis di dekat pintu kamar seolah menunggu izin."
+      },
+      {
+        "type": "question",
+        "speaker": "narrator",
+        "narration": "Adik-adik, menurut kalian, kata ajaib apa yang harus Mamas ucapkan kepada Ali besok? ... Coba pikirkan, ya.",
+        "visualDirection": "Kamar malam yang tenang, Mamas tampak berpikir sambil memandang langit-langit."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Kata terima kasih juga sangat penting, Mas. Rasulullah ﷺ bersabda di Hadist Riwayat Abu Dawud nomor 4811",
+        "visualDirection": "Kamar malam, Ibu membelai kepala Mamas dengan lembut."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Yang berisi, tidak bersyukur kepada Allah orang yang tidak berterima kasih kepada manusia. Jadi, saat Mamas bilang terima kasih kepada teman, Mamas juga sedang bersyukur kepada Allah. Di rumah juga begitu. Kalau Ibu mengambilkan minum atau Ayah membetulkan mainan, jangan lupa bilang terima kasih, ya.",
+        "visualDirection": "Kamar malam, Mamas mengangguk pelan, lalu berbaring dan menarik selimut."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ali, maaf ya. Kemarin aku merebut krayonmu dan menumpahkan susumu. Aku tidak akan mengulanginya lagi. Ini aku bawakan susu kotak dari rumah, untuk mengganti susumu.",
+        "visualDirection": "Kantin sekolah keesokan paginya, Mamas berdiri di depan Ali sambil menyodorkan sekotak susu dengan malu."
+      },
+      {
+        "type": "story",
+        "speaker": "friend",
+        "narration": "Iya, Mamas, aku maafkan. Kemarin aku sedih. Tapi sekarang hatiku senang lagi. Ayo menggambar lagi! Kamu mau pakai krayon merah?",
+        "visualDirection": "Kantin sekolah, Ali menerima susu dengan gestur ramah lalu mengulurkan kotak krayon."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Tolong pinjami aku krayon merahnya, ya. Terima kasih, Ali! Kata Ibu, kita juga boleh mendoakan teman yang berbuat baik.",
+        "visualDirection": "Kantin sekolah, Mamas menerima krayon dengan kedua tangan, keduanya duduk berdampingan lagi."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Jazākallāhu khairan.",
+        "visualDirection": "Kantin sekolah yang tenang, Mamas dan Ali duduk bersama di depan gambar mereka."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Artinya, semoga Allah membalasmu dengan kebaikan. Tiga kata kecil membuat teman senang dan hati jadi tenang. Yuk, besok di sekolah pakai tiga kata ajaib: tolong, maaf, dan terima kasih! Wassalamu'alaikum, adik-adik. Di ujung kasur, Mochi tidur sambil memeluk krayon merah yang terjatuh.",
+        "visualDirection": "Kamar malam, Mamas tidur nyenyak memeluk gambar apel merah, Mochi meringkuk di ujung kasur memeluk sebatang krayon merah."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "hadits",
+        "arabicText": "لَا يَشْكُرُ اللهَ مَنْ لَا يَشْكُرُ النَّاسَ",
+        "latin": "Lā yasykurullāha man lā yasykurun-nās.",
+        "translation": "Tidak bersyukur kepada Allah orang yang tidak berterima kasih kepada manusia.",
+        "source": "HR. Abu Dawud no. 4811 dan at-Tirmidzi no. 1954, dari Abu Hurairah radhiyallahu 'anhu (shahih)"
+      },
+      {
+        "type": "doa",
+        "arabicText": "جَزَاكَ اللهُ خَيْرًا",
+        "latin": "Jazākallāhu khairan.",
+        "translation": "Semoga Allah membalasmu dengan kebaikan. (Nabi ﷺ bersabda: siapa yang diberi kebaikan lalu berkata kepada pelakunya 'Jazākallāhu khairan', sungguh ia telah sempurna dalam memuji.)",
+        "source": "HR. at-Tirmidzi no. 2035, dari Usamah bin Zaid radhiyallahu 'anhuma"
+      }
+    ]
+  },
+  "review": {
+    "decision": "needs_revision",
+    "score": 8,
+    "notes": [
+      "SYARIAT: Tidak ada visualisasi Nabi, sahabat, atau malaikat. Kedua dalil punya sumber yang spesifik dan sesuai dengan yang saya ketahui. Hadits Abu Dawud 4811 / at-Tirmidzi 1954 dari Abu Hurairah dinilai shahih. Hadits at-Tirmidzi 2035 dari Usamah bin Zaid juga masyhur. Tidak ada klaim keutamaan yang dikarang. Tidak ada ayat Al-Qur'an, jadi aturan `pembicara: mamas` tidak berlaku.",
+      "PEMISAHAN BACAAN ARAB: Sudah benar. Scene 10 hanya berisi lafaz hadits, dan scene 15 hanya berisi lafaz doa. Pengantar dan artinya ada di scene lain (9, 11, 16).",
+      "SCENE 4 (wajib diperbaiki): Satu scene memakai dua latar, yaitu kantin lalu gerbang sekolah. Narasinya juga terlalu padat untuk satu scene. Pecah jadi dua scene. (a) Latar `school-canteen`: susu tumpah, Mamas pura-pura tidak melihat, Bu guru membantu (cukup di narasi). (b) Latar `school-gate`: 'Waktu pulang, Mamas melambai kepada Ali. Tapi Ali langsung berbalik dan pergi.' Jumlah kata tidak perlu bertambah.",
+      "SCENE 16 (wajib diperbaiki): Alurnya melompat. Cerita terakhir ada di kantin pada pagi hari, tapi visualnya tiba-tiba kamar malam dengan Mamas tidur. Selain itu, krayon merahnya ada di sekolah, jadi tidak jelas kenapa Mochi bisa memeluknya di rumah. Kalimat lucu tentang Mochi juga muncul SETELAH 'Wassalamu'alaikum', sehingga penutupnya terasa janggal. Pilih salah satu: (a) Ubah latar jadi `school-canteen`, buang kalimat Mochi, dan akhiri dengan pesan moral lalu salam. (b) Tambahkan transisi 'Malam itu, Mamas tidur dengan hati tenang.', ganti krayon dengan gambar apel yang dibawa pulang, dan taruh salam di kalimat paling akhir.",
+      "SCENE 8 (saran): Pertanyaan interaktifnya tidak pernah dijawab dengan jelas. Tambahkan satu kalimat singkat Ibu atau narator setelah scene 8, misalnya 'Betul! Mamas harus bilang maaf.' Ini menegaskan jawaban untuk anak usia 4–6 tahun.",
+      "SCENE 7 (saran): 'Mochi saja minta izin, masa Mamas langsung rebut?' terdengar agak membanding-bandingkan dan menyindir. Lebih lembut kalau diganti 'Mochi saja minta izin dulu. Mamas juga bisa, ya?'",
+      "SCENE 11 (saran kecil): Kalimat 'Kalau Ibu mengambilkan minum atau Ayah membetulkan mainan, jangan lupa bilang terima kasih, ya.' berisi 14 kata, lebih dari batas 12 kata. Pecah jadi dua kalimat.",
+      "SCENE 5: Lelucon Mochi tidak memajukan cerita, tapi singkat dan memberi jeda yang menyenangkan. Masih boleh dipertahankan karena total 414 kata masih dalam batas.",
+      "KUALITAS: Pesan moralnya jelas. Perilaku negatif (merebut dan diam saja) ada akibatnya (Ali menjauh) dan ada penyelesaiannya (minta maaf dan mengganti susu). Tidak menakut-nakuti, tidak ada clickbait, dan tidak ada unsur komersial. Ceritanya orisinal dan mudah diikuti."
+    ],
+    "humanCheck": [
+      "DALIL 1 (hadits): لَا يَشْكُرُ اللهَ مَنْ لَا يَشْكُرُ النَّاسَ. Latin: 'Lā yasykurullāha man lā yasykurun-nās.' Arti: 'Tidak bersyukur kepada Allah orang yang tidak berterima kasih kepada manusia.' Sumber: HR. Abu Dawud no. 4811 dan at-Tirmidzi no. 1954, dari Abu Hurairah. Cek nomor hadits dan derajatnya (at-Tirmidzi: hasan shahih; dishahihkan al-Albani).",
+      "DALIL 2 (doa): جَزَاكَ اللهُ خَيْرًا. Latin: 'Jazākallāhu khairan.' Arti: 'Semoga Allah membalasmu dengan kebaikan.' Sumber: HR. at-Tirmidzi no. 2035, dari Usamah bin Zaid ('…faqad ablagha fits-tsanā''). Cek nomornya, karena penomoran bisa berbeda antar-cetakan.",
+      "Pastikan bentuk 'jazāka' (untuk satu laki-laki) memang sesuai karena diucapkan kepada Ali. Kalau nanti dipakai untuk perempuan, bentuknya 'jazākillāhu khairan'.",
+      "Pastikan setelah revisi, scene 4 dan scene 16 masing-masing hanya memakai satu latar dari daftar yang diizinkan.",
+      "Bu guru dan Ayah hanya disebut di narasi. Pastikan visualnya tidak menggambar mereka."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Assalamu'alaikum, adik-adik! Siang itu di kantin sekolah, Mamas dan Ali sedang asyik menggambar bersama.",
+      "background": "school-canteen",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "happy",
+      "screenText": "Tiga Kata Ajaib",
+      "props": [
+        "milk-glass",
+        "book"
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas ingin mewarnai apel. Tapi krayon merah sedang dipakai Ali. Tanpa bilang apa-apa, Mamas langsung menarik krayon itu dari tangan Ali. Ali terdiam dan menunduk.",
+      "background": "school-canteen",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "happy",
+      "props": [
+        "milk-glass",
+        "book"
+      ],
+      "requestedAction": {
+        "name": "snatching-crayon",
+        "character": "mamas",
+        "description": "Mamas duduk di meja, menjulurkan tangan lalu menarik krayon merah dari tangan Ali dengan cepat tanpa bicara; Ali tersentak lalu menunduk sedih."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Tapi krayon merah"
+        },
+        {
+          "character": "friend",
+          "expression": "surprised",
+          "at": "langsung menarik"
+        },
+        {
+          "character": "friend",
+          "expression": "sad",
+          "at": "Ali terdiam"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "friend",
+      "narration": "Mamas, kok langsung diambil? Aku kan belum selesai mewarnai bunga.",
+      "background": "school-canteen",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "sad",
+      "props": [
+        "milk-glass",
+        "book"
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas buru-buru mewarnai. Sikunya menyenggol kotak susu Ali. Byur! Susu tumpah membasahi meja dan baju Ali. Mamas kaget, tapi malah pura-pura tidak melihat. Bu guru datang membantu Ali mengelap bajunya. Sepanjang siang, Ali tidak mau bermain dengan Mamas. Waktu pulang, Mamas melambai kepada Ali. Tapi Ali langsung berbalik dan pergi.",
+      "background": "school-canteen",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "surprised",
+      "props": [
+        "book"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "startled",
+          "at": "Byur"
+        },
+        {
+          "character": "friend",
+          "action": "startled",
+          "at": "Byur"
+        },
+        {
+          "character": "mamas",
+          "action": "waving-goodbye",
+          "at": "Mamas melambai"
+        }
+      ],
+      "requestedAction": {
+        "name": "knocking-over-milk-box",
+        "character": "mamas",
+        "description": "Mamas mewarnai terburu-buru, sikunya menyenggol kotak susu Ali sampai terguling dan susunya tumpah membasahi meja; Mamas kaget lalu memalingkan badan pura-pura tidak melihat."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "pura-pura tidak melihat"
+        },
+        {
+          "character": "friend",
+          "expression": "sad",
+          "at": "Bu guru datang"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Mamas melambai"
+        },
+        {
+          "character": "mamas",
+          "expression": "sad",
+          "at": "Ali langsung berbalik"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Malamnya, Mamas tidak bisa tidur. Mochi melompat ke kasur, lalu bergulung tepat di atas perut Mamas. Mamas jadi tidak bisa bergerak sama sekali! Ibu tertawa kecil dan mengangkat Mochi pelan-pelan. Mochi malah menjilat hidung Mamas, lalu bersin sendiri. Hatsyi! Mamas tertawa sebentar, lalu cemberut lagi.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "sad",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "rolling-in-bed"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Mochi melompat"
+        },
+        {
+          "character": "mochi",
+          "action": "licking",
+          "at": "Mochi malah menjilat"
+        }
+      ],
+      "requestedAction": {
+        "name": "curling-on-belly",
+        "character": "mochi",
+        "description": "Mochi melompat ke kasur lalu bergulung meringkuk tepat di atas perut Mamas yang berselimut, sehingga Mamas tidak bisa bergerak; Ibu lalu mengangkat Mochi pelan-pelan dengan kedua tangan."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "tidak bisa bergerak"
+        },
+        {
+          "character": "mother",
+          "expression": "happy",
+          "at": "Ibu tertawa kecil"
+        },
+        {
+          "character": "mochi",
+          "expression": "happy",
+          "at": "Mochi malah menjilat"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Mamas tertawa sebentar"
+        },
+        {
+          "character": "mamas",
+          "expression": "sad",
+          "at": "lalu cemberut lagi"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ibu, hatiku tidak enak. Tadi aku ambil krayon Ali, terus susunya tumpah gara-gara aku. Aku diam saja. Aku pikir, kalau diam, nanti Ali lupa sendiri. Tapi tadi Ali malah tidak mau melambai kepadaku, Bu.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "sad",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Mas, diam saja tidak membuat hati Ali sembuh. Ada tiga kata ajaib yang tadi Mamas lupa. Kalau mau pinjam, bilang 'tolong'. Kalau berbuat salah, bilang 'maaf'. Kalau dibantu, bilang 'terima kasih'. Lihat Mochi, Mas. Kalau mau masuk kamar, ia mengeong dulu di depan pintu. Mochi saja minta izin, masa Mamas langsung rebut?",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Tolong, Maaf, Terima Kasih",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Lihat Mochi"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Lihat Mochi"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "masa Mamas langsung rebut"
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "speaker": "narrator",
+      "narration": "Adik-adik, menurut kalian, kata ajaib apa yang harus Mamas ucapkan kepada Ali besok? ... Coba pikirkan, ya.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "screenText": "Kata ajaib apa?",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Kata terima kasih juga sangat penting, Mas. Rasulullah ﷺ bersabda di Hadist Riwayat Abu Dawud nomor 4811",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "hugging"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Yang berisi, tidak bersyukur kepada Allah orang yang tidak berterima kasih kepada manusia. Jadi, saat Mamas bilang terima kasih kepada teman, Mamas juga sedang bersyukur kepada Allah. Di rumah juga begitu. Kalau Ibu mengambilkan minum atau Ayah membetulkan mainan, jangan lupa bilang terima kasih, ya.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Terima kasih = syukur",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "lying-on-right-side",
+          "at": "Di rumah juga begitu"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ali, maaf ya. Kemarin aku merebut krayonmu dan menumpahkan susumu. Aku tidak akan mengulanginya lagi. Ini aku bawakan susu kotak dari rumah, untuk mengganti susumu.",
+      "background": "school-canteen",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "calm",
+      "screenText": "Maaf ya, Ali",
+      "props": [
+        "book"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "milk-glass",
+          "at": "Ini aku bawakan"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "friend",
+          "expression": "surprised",
+          "at": "Ini aku bawakan"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "friend",
+      "narration": "Iya, Mamas, aku maafkan. Kemarin aku sedih. Tapi sekarang hatiku senang lagi. Ayo menggambar lagi! Kamu mau pakai krayon merah?",
+      "background": "school-canteen",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "happy",
+      "props": [
+        "book"
+      ],
+      "actions": [
+        {
+          "character": "friend",
+          "action": "holding",
+          "heldItem": "milk-glass"
+        }
+      ],
+      "moods": [
+        {
+          "character": "friend",
+          "expression": "sad",
+          "at": "Kemarin aku sedih"
+        },
+        {
+          "character": "friend",
+          "expression": "happy",
+          "at": "Tapi sekarang"
+        },
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Kamu mau pakai"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Tolong pinjami aku krayon merahnya, ya. Terima kasih, Ali! Kata Ibu, kita juga boleh mendoakan teman yang berbuat baik.",
+      "background": "school-canteen",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "happy",
+      "screenText": "Tolong & terima kasih",
+      "props": [
+        "book",
+        "milk-glass"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "shaking-hands",
+          "at": "Terima kasih, Ali"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Jazākallāhu khairan.",
+      "background": "school-canteen",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "جَزَاكَ اللهُ خَيْرًا",
+        "latin": "Jazākallāhu khairan.",
+        "meaning": "Semoga Allah membalasmu dengan kebaikan. (HR. at-Tirmidzi no. 2035)"
+      },
+      "props": [
+        "book"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        }
+      ],
+      "moods": [
+        {
+          "character": "friend",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Artinya, semoga Allah membalasmu dengan kebaikan. Tiga kata kecil membuat teman senang dan hati jadi tenang. Yuk, besok di sekolah pakai tiga kata ajaib: tolong, maaf, dan terima kasih! Wassalamu'alaikum, adik-adik. Di ujung kasur, Mochi tidur sambil memeluk krayon merah yang terjatuh.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Tolong, Maaf, Terima Kasih",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "sleeping-in-bed"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Tiga Kata Ajaib: Tolong, Maaf, Terima Kasih | Kisah Mamas dan Ali",
+    "description": "Cerita anak islami tentang tiga kata ajaib: tolong, maaf, dan terima kasih. Mamas belajar memperbaiki kesalahan kepada sahabatnya, Ali.\n\nDi kantin sekolah, Mamas mengambil krayon Ali tanpa bilang \"tolong\". Lalu susu Ali tumpah gara-gara Mamas, tapi Mamas diam saja. Ali jadi sedih dan tidak mau bermain. Malamnya Mamas gelisah. Ibu dengan lembut mengajarkan tiga kata ajaib, ditemani tingkah lucu Mochi si kucing. Esok harinya, Mamas berani meminta maaf kepada Ali dan membawakan susu pengganti.\n\nPelajaran hari ini:\n• Bilang \"tolong\" saat ingin meminjam.\n• Bilang \"maaf\" saat berbuat salah, jangan diam saja.\n• Bilang \"terima kasih\" dan doakan orang yang berbuat baik.\n\nDalil:\n\"Lā yasykurullāha man lā yasykurun-nās\" (Tidak bersyukur kepada Allah orang yang tidak berterima kasih kepada manusia). HR. Abu Dawud no. 4811 dan at-Tirmidzi no. 1954, dari Abu Hurairah.\nDoa \"Jazākallāhu khairan\" (Semoga Allah membalasmu dengan kebaikan). HR. at-Tirmidzi no. 2035, dari Usamah bin Zaid.\n\nAyah dan Bunda, yuk temani si kecil menonton. Ajak ia berlatih tiga kata ajaib di rumah. Tonton juga kisah sebelum tidur Mamas lainnya untuk belajar adab sehari-hari.\n\n#CeritaIslamiAnak #AdabAnakMuslim #KisahSebelumTidur",
+    "tags": [
+      "cerita islami anak",
+      "kisah sebelum tidur",
+      "tiga kata ajaib",
+      "tolong maaf terima kasih",
+      "belajar minta maaf untuk anak",
+      "adab anak muslim",
+      "cerita anak berani minta maaf",
+      "jazakallahu khairan artinya",
+      "hadits berterima kasih kepada manusia",
+      "akhlak anak islami",
+      "cerita anak sekolah islami",
+      "dongeng islami sebelum tidur",
+      "kartun islami anak",
+      "pendidikan karakter anak muslim"
+    ],
+    "thumbnailText": "Tiga Kata Ajaib"
+  },
+  "audioPerScene": [
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-1-ai-mxes2ijf.wav",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-2-ai-mxes3e75.wav",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-3-ai-mxes3y0s.wav",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-4-ai-mxes56c6.wav",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-5-ai-mxes6o8x.wav",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-6-ai-mxes88b7.wav",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-7-ai-mxes9q2n.wav",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-8-ai-mxesalvf.wav",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-9-ai-mxnc4kse.wav",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-10-ai-mxnc5hb6.wav",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-12-ai-mxh25mc6.wav",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-13-ai-mxh25z6t.wav",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-14-ai-mxh26dmp.wav",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-14-mxig3yr5.mp3",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-16-ai-mxh26qfz.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-1-ai-mxes2ijf.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-2-ai-mxes3e75.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-3-ai-mxes3y0s.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-4-ai-mxes56c6.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-5-ai-mxes6o8x.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-6-ai-mxes88b7.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-7-ai-mxes9q2n.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-8-ai-mxesalvf.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-9-ai-mxh240q0.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-11-ai-mxh257jf.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-12-ai-mxh25mc6.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-13-ai-mxh25z6t.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-14-ai-mxh26dmp.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-16-ai-mxh26qfz.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-9-ai-mxnc4kse.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-adegan-10-ai-mxnc5hb6.wav": "gemini-2.5-flash-preview-tts"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb-gabung.wav",
+  "render": {
+    "video": "mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb.mp4",
+    "thumbnail": "mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb.png",
+    "scenes": [
+      {
+        "start": 5,
+        "duration": 12.6,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.569917,
+              "end": 3.721062
+            },
+            {
+              "start": 6.916688,
+              "end": 7.511646
+            }
+          ],
+          "seconds": 12.01
+        }
+      },
+      {
+        "start": 17.6,
+        "duration": 20.366666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0,
+              "end": 0.376979
+            },
+            {
+              "start": 3.628792,
+              "end": 4.479646
+            },
+            {
+              "start": 8.403313,
+              "end": 9.522
+            },
+            {
+              "start": 11.478354,
+              "end": 11.940875
+            },
+            {
+              "start": 15.651021,
+              "end": 16.826937
+            },
+            {
+              "start": 19.310833,
+              "end": 19.770958
+            }
+          ],
+          "seconds": 19.77
+        }
+      },
+      {
+        "start": 37.96666666666667,
+        "duration": 7.766666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.070458,
+              "end": 1.533875
+            },
+            {
+              "start": 3.182125,
+              "end": 3.706604
+            }
+          ],
+          "seconds": 7.14
+        }
+      },
+      {
+        "start": 45.733333333333334,
+        "duration": 36.3,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.968479,
+              "end": 3.773958
+            },
+            {
+              "start": 6.561562,
+              "end": 7.701375
+            },
+            {
+              "start": 8.580979,
+              "end": 9.162396
+            },
+            {
+              "start": 12.48325,
+              "end": 13.764375
+            },
+            {
+              "start": 14.937,
+              "end": 15.523375
+            },
+            {
+              "start": 17.887146,
+              "end": 19.331646
+            },
+            {
+              "start": 22.497375,
+              "end": 23.897458
+            },
+            {
+              "start": 25.199437,
+              "end": 25.616125
+            },
+            {
+              "start": 27.843937,
+              "end": 29.051687
+            },
+            {
+              "start": 30.102062,
+              "end": 30.569146
+            },
+            {
+              "start": 32.179833,
+              "end": 33.033313
+            }
+          ],
+          "seconds": 35.7
+        }
+      },
+      {
+        "start": 82.03333333333333,
+        "duration": 32.733333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.470333,
+              "end": 2.124604
+            },
+            {
+              "start": 4.043729,
+              "end": 5.053854
+            },
+            {
+              "start": 7.442437,
+              "end": 8.188458
+            },
+            {
+              "start": 11.636042,
+              "end": 12.470708
+            },
+            {
+              "start": 15.548417,
+              "end": 16.519229
+            },
+            {
+              "start": 18.245167,
+              "end": 18.730667
+            },
+            {
+              "start": 20.661583,
+              "end": 21.568042
+            },
+            {
+              "start": 24.006062,
+              "end": 24.542667
+            },
+            {
+              "start": 25.972979,
+              "end": 26.7265
+            },
+            {
+              "start": 27.306958,
+              "end": 28.305979
+            },
+            {
+              "start": 30.002854,
+              "end": 30.459187
+            }
+          ],
+          "seconds": 32.13
+        }
+      },
+      {
+        "start": 114.76666666666667,
+        "duration": 30.1,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.32425,
+              "end": 1.688604
+            },
+            {
+              "start": 4.330292,
+              "end": 4.974042
+            },
+            {
+              "start": 8.598937,
+              "end": 9.201854
+            },
+            {
+              "start": 13.380125,
+              "end": 14.105083
+            },
+            {
+              "start": 16.052708,
+              "end": 16.714854
+            },
+            {
+              "start": 18.034312,
+              "end": 18.391667
+            },
+            {
+              "start": 22.502521,
+              "end": 23.17225
+            }
+          ],
+          "seconds": 29.52
+        }
+      },
+      {
+        "start": 144.86666666666667,
+        "duration": 37.733333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.111375,
+              "end": 2.009521
+            },
+            {
+              "start": 5.067667,
+              "end": 6.461417
+            },
+            {
+              "start": 9.619708,
+              "end": 11.089271
+            },
+            {
+              "start": 12.668687,
+              "end": 13.114167
+            },
+            {
+              "start": 14.182271,
+              "end": 15.531354
+            },
+            {
+              "start": 17.027021,
+              "end": 17.6615
+            },
+            {
+              "start": 18.731667,
+              "end": 20.091458
+            },
+            {
+              "start": 21.309458,
+              "end": 21.948354
+            },
+            {
+              "start": 23.371729,
+              "end": 24.721104
+            },
+            {
+              "start": 25.895479,
+              "end": 27.124021
+            },
+            {
+              "start": 28.742854,
+              "end": 29.390708
+            },
+            {
+              "start": 31.491729,
+              "end": 32.724688
+            },
+            {
+              "start": 34.386562,
+              "end": 35.145854
+            },
+            {
+              "start": 36.630292,
+              "end": 37.131333
+            }
+          ],
+          "seconds": 37.13
+        }
+      },
+      {
+        "start": 182.6,
+        "duration": 17.166666666666668,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.395312,
+              "end": 2.167146
+            },
+            {
+              "start": 3.698083,
+              "end": 4.296479
+            },
+            {
+              "start": 6.189771,
+              "end": 6.605854
+            },
+            {
+              "start": 10.30925,
+              "end": 11.7835
+            }
+          ],
+          "seconds": 13.57
+        }
+      },
+      {
+        "start": 199.76666666666668,
+        "duration": 17,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 4.660188,
+              "end": 5.396063
+            },
+            {
+              "start": 9.91575,
+              "end": 10.488854
+            }
+          ],
+          "seconds": 16.41
+        }
+      },
+      {
+        "start": 216.76666666666668,
+        "duration": 32.733333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.530125,
+              "end": 2.162792
+            },
+            {
+              "start": 4.572208,
+              "end": 4.968646
+            },
+            {
+              "start": 9.079125,
+              "end": 10.0745
+            },
+            {
+              "start": 14.933271,
+              "end": 15.68975
+            },
+            {
+              "start": 18.988729,
+              "end": 20.136229
+            },
+            {
+              "start": 22.390396,
+              "end": 23.133479
+            },
+            {
+              "start": 28.674354,
+              "end": 29.328937
+            }
+          ],
+          "seconds": 32.12
+        }
+      },
+      {
+        "start": 249.5,
+        "duration": 18.466666666666665,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0.756271,
+              "end": 1.126708
+            },
+            {
+              "start": 2.024375,
+              "end": 2.544604
+            },
+            {
+              "start": 5.548583,
+              "end": 5.980833
+            },
+            {
+              "start": 8.066208,
+              "end": 8.633979
+            },
+            {
+              "start": 11.333604,
+              "end": 11.915479
+            },
+            {
+              "start": 15.334771,
+              "end": 15.723458
+            }
+          ],
+          "seconds": 17.85
+        }
+      },
+      {
+        "start": 267.96666666666664,
+        "duration": 14.866666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.429958,
+              "end": 3.979771
+            },
+            {
+              "start": 6.054417,
+              "end": 6.58075
+            },
+            {
+              "start": 9.468354,
+              "end": 10.03575
+            },
+            {
+              "start": 11.588437,
+              "end": 12.222479
+            }
+          ],
+          "seconds": 14.27
+        }
+      },
+      {
+        "start": 282.8333333333333,
+        "duration": 15.3,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0.907062,
+              "end": 1.335417
+            },
+            {
+              "start": 2.71875,
+              "end": 3.145667
+            },
+            {
+              "start": 4.67775,
+              "end": 5.734583
+            },
+            {
+              "start": 7.187458,
+              "end": 8.204979
+            },
+            {
+              "start": 9.281708,
+              "end": 9.745833
+            },
+            {
+              "start": 11.155583,
+              "end": 11.528875
+            },
+            {
+              "start": 12.816146,
+              "end": 13.167854
+            },
+            {
+              "start": 14.3635,
+              "end": 14.714562
+            }
+          ],
+          "seconds": 14.71
+        }
+      },
+      {
+        "start": 298.1333333333333,
+        "duration": 3.7666666666666666,
+        "speechAlignment": {
+          "pauses": [],
+          "seconds": 3.17
+        }
+      },
+      {
+        "start": 301.9,
+        "duration": 39.333333333333336,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.650958,
+              "end": 2.227104
+            },
+            {
+              "start": 7.314583,
+              "end": 8.50575
+            },
+            {
+              "start": 10.31075,
+              "end": 10.818333
+            },
+            {
+              "start": 14.919062,
+              "end": 16.034375
+            },
+            {
+              "start": 16.521833,
+              "end": 16.968833
+            },
+            {
+              "start": 18.51575,
+              "end": 18.993604
+            },
+            {
+              "start": 20.954729,
+              "end": 21.711063
+            },
+            {
+              "start": 22.478104,
+              "end": 22.985417
+            },
+            {
+              "start": 23.852771,
+              "end": 24.39125
+            },
+            {
+              "start": 25.696896,
+              "end": 26.972083
+            },
+            {
+              "start": 29.044042,
+              "end": 30.661021
+            },
+            {
+              "start": 32.128667,
+              "end": 32.668792
+            }
+          ],
+          "seconds": 37.73
+        }
+      }
+    ],
+    "time": "2026-12-14T14:02:13.373Z"
+  },
+  "selectedSchedule": "2026-12-15T09:00:00.000Z",
+  "youtube": {
+    "videoId": "5Gxsn20UZVg",
+    "url": "https://www.youtube.com/watch?v=5Gxsn20UZVg",
+    "publishTime": "2026-12-15T09:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak",
+      "id": "PLUgYsxxA9xw8"
+    }
+  },
+  "facebook": {
+    "videoId": "1686112679673444",
+    "url": "https://www.facebook.com/1383005048238430/videos/1686112679673444",
+    "kind": "video",
+    "publishTime": "2026-12-15T09:00:00.000Z",
+    "pageId": "1383005048238430"
+  },
+  "derivatives": [
+    "tiga-kata-ajaib-tolong-maaf-terima-kasih-5854",
+    "ucapkan-terima-kasih-tanda-syukur-kepada-ccfe"
+  ]
+}

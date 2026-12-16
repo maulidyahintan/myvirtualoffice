@@ -1,0 +1,259 @@
+{
+  "id": "bundle-terima-kasih-ke-teman-bersyukur-kepada-a-uezk",
+  "type": "bundle",
+  "title": "Bundle Terima Kasih = Bersyukur kepada Allah",
+  "episodeId": "lupa-bilang-terima-kasih-ke-teman-ternya-50d5",
+  "status": "needs_review",
+  "created": "2026-12-12T10:00:06.752Z",
+  "updated": "2026-12-12T10:01:41.176Z",
+  "note": "Siap ditinjau: periksa isi dan dalilnya, lalu setujui.",
+  "content": {
+    "kind": "bundle",
+    "worksheet": {
+      "kind": "worksheet",
+      "pages": [
+        {
+          "type": "tracing",
+          "title": "Menebalkan Huruf Kata Syukur",
+          "letters": [
+            "ش",
+            "ك",
+            "ر",
+            "شُكْر"
+          ],
+          "instruction": "Tebalkan huruf syin, kaf, dan ra'. Gabungkan jadi kata شُكْر (syukur)."
+        },
+        {
+          "type": "tracing",
+          "title": "Menebalkan Kalimat Syukur",
+          "letters": [
+            "الله",
+            "الْحَمْدُ لِلَّهِ",
+            "جَزَاكَ اللَّهُ خَيْرًا"
+          ],
+          "instruction": "Tebalkan pelan-pelan sambil mengucapkannya bersama Ayah atau Ibu."
+        },
+        {
+          "type": "matching",
+          "title": "Apa yang Kita Ucapkan?",
+          "pairs": [
+            {
+              "left": "Teman meminjamkan pensil",
+              "right": "Terima kasih, Ali!"
+            },
+            {
+              "left": "Ibu memasakkan makanan",
+              "right": "Jazakillahu khairan, Ibu"
+            },
+            {
+              "left": "Bangun tidur di pagi hari",
+              "right": "Alhamdulillah"
+            },
+            {
+              "left": "Guru membantu menulis",
+              "right": "Terima kasih, Bu Guru"
+            },
+            {
+              "left": "Selesai makan",
+              "right": "Alhamdulillah"
+            }
+          ],
+          "instruction": "Tarik garis dari kejadian ke ucapan yang cocok."
+        },
+        {
+          "type": "quiz",
+          "title": "Ayo Menjawab!",
+          "questions": [
+            {
+              "question": "Ali meminjamkan pensil. Apa yang Mamas ucapkan?",
+              "options": [
+                "Diam saja",
+                "Terima kasih, Ali!",
+                "Pergi bermain"
+              ],
+              "answerIndex": 1
+            },
+            {
+              "question": "Berterima kasih kepada teman adalah tanda...",
+              "options": [
+                "Bersyukur kepada Allah",
+                "Malas belajar",
+                "Sombong"
+              ],
+              "answerIndex": 0
+            },
+            {
+              "question": "Arti \"Jazakallahu khairan\" adalah...",
+              "options": [
+                "Selamat pagi",
+                "Semoga Allah membalasmu dengan kebaikan",
+                "Ayo makan"
+              ],
+              "answerIndex": 1
+            },
+            {
+              "question": "Kepada siapa kita berterima kasih?",
+              "options": [
+                "Hanya kepada teman",
+                "Tidak kepada siapa-siapa",
+                "Kepada Ibu, guru, dan teman"
+              ],
+              "answerIndex": 2
+            }
+          ]
+        },
+        {
+          "type": "coloring",
+          "title": "Mewarnai Rumah Penuh Syukur",
+          "item": "house",
+          "caption": "Di rumah, kita bilang terima kasih kepada Ayah dan Ibu. Yuk, warnai rumahnya!"
+        },
+        {
+          "type": "coloring",
+          "title": "Mewarnai Bunga Terima Kasih",
+          "item": "flower",
+          "caption": "Bunga ini hadiah untuk teman yang baik. Warnai sambil bilang \"Alhamdulillah\"!"
+        }
+      ]
+    },
+    "poster": {
+      "kind": "poster",
+      "heading": "Terima Kasih = Bersyukur",
+      "arabic": "لَا يَشْكُرُ اللَّهَ مَنْ لَا يَشْكُرُ النَّاسَ",
+      "latin": "Lā yasykurullāha man lā yasykurun-nās.",
+      "meaning": "Tidak bersyukur kepada Allah, orang yang tidak berterima kasih kepada manusia.",
+      "source": "HR. Abu Dawud no. 4811; at-Tirmidzi no. 1954 (shahih)",
+      "points": [
+        "Bilang \"terima kasih\" saat dibantu teman",
+        "Ucapkan \"Jazakallahu khairan\" kepada Ibu, Ayah, dan guru",
+        "Tatap dan senyum saat berterima kasih",
+        "Ucapkan \"Alhamdulillah\" untuk setiap nikmat Allah"
+      ],
+      "background": "school"
+    },
+    "flashcards": {
+      "kind": "flashcards",
+      "cards": [
+        {
+          "front": "Syukur",
+          "arabic": "شُكْرٌ",
+          "back": "Berterima kasih atas nikmat. Kita bersyukur kepada Allah dan berterima kasih kepada orang yang baik."
+        },
+        {
+          "front": "Nikmat",
+          "arabic": "نِعْمَةٌ",
+          "back": "Hadiah dan kebaikan dari Allah: makanan, keluarga, teman, dan badan yang sehat."
+        },
+        {
+          "front": "Terima kasih ke manusia",
+          "arabic": "لَا يَشْكُرُ اللَّهَ مَنْ لَا يَشْكُرُ النَّاسَ",
+          "back": "Tidak bersyukur kepada Allah, orang yang tidak berterima kasih kepada manusia. (HR. Abu Dawud no. 4811)"
+        },
+        {
+          "front": "Jazakallahu khairan",
+          "arabic": "جَزَاكَ اللَّهُ خَيْرًا",
+          "back": "Semoga Allah membalasmu dengan kebaikan. Ucapan terima kasih yang paling baik. (HR. at-Tirmidzi no. 2035)"
+        },
+        {
+          "front": "Untuk Ibu / perempuan",
+          "arabic": "جَزَاكِ اللَّهُ خَيْرًا",
+          "back": "Jazakillahu khairan: semoga Allah membalasmu (perempuan) dengan kebaikan. Ucapkan kepada Ibu atau Bu Guru."
+        },
+        {
+          "front": "Untuk banyak orang",
+          "arabic": "جَزَاكُمُ اللَّهُ خَيْرًا",
+          "back": "Jazakumullahu khairan: semoga Allah membalas kalian dengan kebaikan. Ucapkan kepada teman-teman sekelas."
+        },
+        {
+          "front": "Alhamdulillah",
+          "arabic": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
+          "back": "Segala puji bagi Allah, Tuhan semesta alam. (QS. Al-Fatihah: 2)"
+        },
+        {
+          "front": "Syukur ditambah",
+          "arabic": "لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ",
+          "back": "Jika kamu bersyukur, pasti Aku tambah (nikmat) untukmu. (QS. Ibrahim: 7)"
+        },
+        {
+          "front": "Ingat dan syukur",
+          "arabic": "فَاذْكُرُونِي أَذْكُرْكُمْ وَاشْكُرُوا لِي وَلَا تَكْفُرُونِ",
+          "back": "Ingatlah Aku, niscaya Aku ingat kamu. Bersyukurlah kepada-Ku, jangan ingkar. (QS. Al-Baqarah: 152)"
+        },
+        {
+          "front": "Terima kasih ke orang tua",
+          "arabic": "أَنِ اشْكُرْ لِي وَلِوَالِدَيْكَ",
+          "back": "Bersyukurlah kepada-Ku dan kepada kedua orang tuamu. (QS. Luqman: 14)"
+        },
+        {
+          "front": "Nikmat tak terhitung",
+          "arabic": "وَإِن تَعُدُّوا نِعْمَةَ اللَّهِ لَا تُحْصُوهَا",
+          "back": "Jika kamu menghitung nikmat Allah, kamu tidak bisa menghitungnya. (QS. An-Nahl: 18)"
+        },
+        {
+          "front": "Doa bangun tidur",
+          "arabic": "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ",
+          "back": "Segala puji bagi Allah yang menghidupkan kami setelah menidurkan kami, dan kepada-Nya kami kembali. (HR. al-Bukhari no. 6312)"
+        },
+        {
+          "front": "Saat bersin",
+          "arabic": "الْحَمْدُ لِلَّهِ",
+          "back": "Jika bersin, ucapkan Alhamdulillah. Tanda syukur kepada Allah. (HR. al-Bukhari no. 6224)"
+        },
+        {
+          "front": "Indahnya orang beriman",
+          "arabic": "إِنْ أَصَابَتْهُ سَرَّاءُ شَكَرَ فَكَانَ خَيْرًا لَهُ",
+          "back": "Jika mendapat kesenangan, ia bersyukur, dan itu baik baginya. (HR. Muslim no. 2999)"
+        }
+      ]
+    }
+  },
+  "listings": {
+    "lynk": {
+      "title": "Bundle Adab Berterima Kasih Anak Muslim – Worksheet, Poster & Flashcard PDF",
+      "description": "Paket belajar adab berterima kasih untuk anak muslim usia 4–8 tahun, menemani episode Tasnie Channel \"Terima Kasih ke Teman = Bersyukur kepada Allah?\".\n\nIsi paket (PDF ukuran A4, siap cetak):\n• Worksheet 6 halaman: menebalkan huruf dan kalimat syukur, menjodohkan, kuis pilihan ganda, dan 2 halaman mewarnai (rumah & bunga).\n• 1 poster hadits \"Lā yasykurullāha man lā yasykurun-nās\" (HR. Abu Dawud no. 4811) lengkap dengan teks Arab berharakat, latin, arti, dan 4 adab praktis.\n• 14 flashcard ayat, hadits, dan ucapan syukur, masing-masing dengan sumber yang jelas.\n\nManfaat: anak belajar bahwa bilang \"terima kasih\" dan \"Jazakallahu khairan\" kepada Ibu, guru, dan teman termasuk syukur kepada Allah.\n\nCara pakai: unduh file, lalu cetak di rumah atau di tempat fotokopi. Cocok untuk belajar bersama di rumah, TK, atau TPA.\n\nUntuk pemakaian pribadi, tidak untuk dijual ulang.",
+      "priceIdr": 39000,
+      "tags": [
+        "worksheet anak muslim",
+        "adab terima kasih",
+        "bersyukur",
+        "flashcard islami",
+        "poster hadits",
+        "jazakallahu khairan",
+        "printable anak",
+        "TK TPA",
+        "PDF A4"
+      ]
+    },
+    "shopee": {
+      "title": "Bundle Worksheet Poster Flashcard Adab Terima Kasih & Syukur Anak Muslim PDF A4 Siap Cetak",
+      "description": "PRODUK DIGITAL – file PDF dikirim lewat chat/tautan setelah pembayaran. Tidak ada barang fisik yang dikirim.\n\nPaket belajar adab berterima kasih untuk anak muslim usia 4–8 tahun, menemani episode Tasnie Channel \"Terima Kasih ke Teman = Bersyukur kepada Allah?\".\n\nIsi paket (PDF ukuran A4):\n• Worksheet 6 halaman: tracing huruf & kalimat syukur, menjodohkan, kuis, dan mewarnai.\n• 1 poster hadits HR. Abu Dawud no. 4811 dengan teks Arab berharakat, latin, arti, dan 4 adab praktis.\n• 14 flashcard ayat, hadits, dan ucapan syukur lengkap dengan sumbernya.\n\nManfaat: anak terbiasa bilang \"terima kasih\" dan \"Jazakallahu khairan\" kepada Ibu, guru, dan teman sebagai tanda syukur kepada Allah.\n\nCara pakai: unduh file, lalu cetak sendiri di rumah atau tempat fotokopi. Cocok untuk rumah, TK, dan TPA.\n\nUntuk pemakaian pribadi, tidak untuk dijual ulang.",
+      "priceIdr": 39000,
+      "tags": [
+        "worksheet anak",
+        "adab islami",
+        "terima kasih",
+        "bersyukur",
+        "flashcard muslim",
+        "poster doa",
+        "produk digital",
+        "printable",
+        "PDF A4"
+      ]
+    }
+  },
+  "coverPoints": [
+    "Worksheet, poster & flashcard dalam 1 paket",
+    "Siap cetak A4",
+    "Dengan sumber ayat & hadits shahih",
+    "Untuk anak 4–8 tahun"
+  ],
+  "files": {
+    "pdf": "bundle-terima-kasih-ke-teman-bersyukur-kepada-a-uezk.pdf",
+    "cover": "sampul.jpg",
+    "previews": [
+      "pratinjau-1.jpg",
+      "pratinjau-2.jpg",
+      "pratinjau-3.jpg"
+    ]
+  }
+}

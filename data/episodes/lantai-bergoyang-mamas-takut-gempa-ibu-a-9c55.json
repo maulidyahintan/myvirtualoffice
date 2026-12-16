@@ -1,0 +1,1602 @@
+{
+  "id": "lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55",
+  "created": "2026-11-29T05:41:30.714Z",
+  "modified": "2026-12-16T04:21:39.228Z",
+  "status": "needs_video_approval",
+  "idea": {
+    "title": "Lantai Bergoyang! Mamas Takut Gempa, Ibu Ajak Merunduk dan Mengingat Allah",
+    "series": "kisah-sebelum-tidur",
+    "age": "4-6",
+    "moralMessage": "Saat gempa, kita tidak panik. Kita merunduk, melindungi kepala, dan berpegangan. Hati jadi tenang dengan mengingat Allah (QS. Ar-Ra'd: 28). Setelah itu kita bersyukur karena Allah menjaga kita.",
+    "format": "standard",
+    "reason": "Tema 'takut + menenangkan' adalah tema terkuat kita: video 'Takut Gelap' ditonton rata-rata 79%. Video simulasi gempa di TK mendapat sekitar 20.000 views per hari walaupun kualitasnya rendah, dan belum ada versi cerita islami. Gempa juga kejadian nyata yang sering dialami anak Indonesia. Dibuat sebagai video panjang supaya menambah jam tonton YPP, dengan pembuka langsung ke masalah.",
+    "references": [
+      "https://www.youtube.com/watch?v=quWAHHKz7n4",
+      "https://www.youtube.com/watch?v=0SaQ0g8s_Po",
+      "QS. Ar-Ra'd: 28",
+      "Panduan BMKG: merunduk, lindungi kepala, berpegangan"
+    ]
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-11-29T05:41:30.714Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-03T11:16:05.455Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-03T11:16:06.425Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-03T11:17:32.685Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-03T11:17:33.273Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-03T11:17:56.743Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-03T11:17:57.253Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-07T06:27:46.605Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 3 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-07T06:28:28.666Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 7 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-07T06:29:20.716Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 12 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-07T06:29:55.218Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-07T06:29:55.899Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-07T06:30:09.358Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-07T06:30:43.167Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-07T06:30:43.656Z",
+      "by": "sutradara",
+      "message": "Adegan 2 butuh aksi baru \"dashing-under-desk\" (Mochi terlonjak kaget lalu berlari cepat tapi lembut menyelinap ke kolong meja belajar kayu, meringkuk di bawahnya sambil mengintip keluar; meja belajarnya ikut tergambar.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-07T06:30:43.657Z",
+      "by": "sutradara",
+      "message": "Adegan 5 butuh aksi baru \"ducking-under-desk\" (Mamas berjongkok merunduk di bawah meja belajar kayu yang kokoh, satu tangan menutupi kepala dan tangan lain memegang kaki meja erat-erat; meja ikut tergambar, Ibu merunduk di sampingnya.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-07T06:30:43.658Z",
+      "by": "sutradara",
+      "message": "Adegan 16 butuh aksi baru \"covering-head-with-paws\" (Mochi meringkuk di ujung kasur dengan ekor melingkar, lalu menutup kepalanya dengan kedua kaki depan seperti sedang latihan berlindung saat gempa, sesekali mengintip lucu dari sela kakinya.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-07T06:30:43.659Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-07T10:19:42.193Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-07T10:19:43.116Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 14 adegan dengan suara AI gratis (adegan 13, 15 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-07T10:19:52.180Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/14)"
+    },
+    {
+      "time": "2026-12-07T10:20:01.034Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/14)"
+    },
+    {
+      "time": "2026-12-07T10:20:07.150Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/14)"
+    },
+    {
+      "time": "2026-12-07T10:20:18.536Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (4/14)"
+    },
+    {
+      "time": "2026-12-07T10:21:12.276Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 5 diisi suara AI (5/14)"
+    },
+    {
+      "time": "2026-12-07T10:21:12.278Z",
+      "by": "pengisi-suara",
+      "message": "5 adegan diisi suara AI · berhenti: Episode ini sudah memakai suara model utama, dan jatahnya habis hari ini; supaya suaranya tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 39 menit lagi) · rekam sendiri adegan 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16"
+    },
+    {
+      "time": "2026-12-07T13:34:19.384Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"covering-head-with-paws\" sudah tersedia untuk adegan 16; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-07T13:36:54.352Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"dashing-under-desk\" sudah tersedia untuk adegan 2; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-08T08:09:12.196Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-08T08:09:12.909Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 9 adegan dengan suara AI gratis (adegan 13, 15 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-08T08:09:21.961Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 6 diisi suara AI (1/9)"
+    },
+    {
+      "time": "2026-12-08T08:09:30.551Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 7 diisi suara AI (2/9)"
+    },
+    {
+      "time": "2026-12-08T08:12:14.077Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 8 diisi suara AI (3/9)"
+    },
+    {
+      "time": "2026-12-08T08:12:23.382Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 9 diisi suara AI (4/9)"
+    },
+    {
+      "time": "2026-12-08T08:12:23.451Z",
+      "by": "pengisi-suara",
+      "message": "4 adegan diisi suara AI · berhenti: Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±23 jam 48 menit lagi) · rekam sendiri adegan 10, 11, 12, 13, 14, 15, 16"
+    },
+    {
+      "time": "2026-12-10T04:28:00.925Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-10T04:28:01.636Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 5 adegan dengan suara AI gratis (adegan 13, 15 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-10T04:28:13.072Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 10 diisi suara AI (1/5)"
+    },
+    {
+      "time": "2026-12-10T04:28:19.306Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 11 diisi suara AI (2/5)"
+    },
+    {
+      "time": "2026-12-10T04:30:39.366Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 12 diisi suara AI (3/5)"
+    },
+    {
+      "time": "2026-12-10T04:30:53.830Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 14 diisi suara AI (4/5)"
+    },
+    {
+      "time": "2026-12-10T04:31:07.714Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 16 diisi suara AI (5/5)"
+    },
+    {
+      "time": "2026-12-10T04:31:07.715Z",
+      "by": "pengisi-suara",
+      "message": "5 adegan diisi suara AI · rekam sendiri adegan 13, 15"
+    },
+    {
+      "time": "2026-12-11T03:52:45.329Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 13 diupload"
+    },
+    {
+      "time": "2026-12-11T03:53:28.935Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 15 diupload"
+    },
+    {
+      "time": "2026-12-11T03:53:30.567Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-11T03:53:31.530Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-11T03:57:49.117Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-14T14:03:25.503Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"ducking-under-desk\" sudah tersedia untuk adegan 5; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-14T14:04:31.245Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 5: Pakai aksi baru \"ducking-under-desk\" di adegan ini: Mamas berjongkok merunduk di"
+    },
+    {
+      "time": "2026-12-14T14:04:43.405Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-14T14:04:44.063Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 5"
+    },
+    {
+      "time": "2026-12-14T14:05:12.893Z",
+      "by": "video-creator",
+      "message": "Pratinjau adegan 5 siap. Kalau sudah cocok, render ulang video lengkap."
+    },
+    {
+      "time": "2026-12-16T04:17:23.791Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-16T04:17:24.925Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-16T04:21:39.228Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    }
+  ],
+  "statusNote": "Video siap ditonton & disetujui",
+  "script": {
+    "title": "Lantai Bergoyang! Mamas Takut Gempa, Ibu Ajak Merunduk dan Mengingat Allah",
+    "summary": "Malam hari, lantai kamar Mamas tiba-tiba bergoyang karena gempa. Mamas panik dan mau lari keluar. Ibu menahannya dengan lembut lalu mengajak merunduk di bawah meja, melindungi kepala, dan berpegangan. Mochi ternyata sudah merunduk lebih dulu. Sambil menunggu, Ibu dan Mamas berdoa kepada Allah. Setelah guncangan berhenti, mereka keluar ke teras pelan-pelan, dan alhamdulillah semua selamat. Saat mau tidur, Mamas masih deg-degan. Ibu mengingatkan bahwa hati menjadi tenang dengan mengingat Allah (QS. Ar-Ra'd: 28). Mereka bersyukur, membaca doa tidur, lalu tidur dengan tenang.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Assalamu'alaikum, adik-adik! Malam itu, Mamas sedang menyusun balok di kamar. Tiba-tiba, lantai bergoyang!",
+        "visualDirection": "bedroom-night: Mamas duduk di lantai kamar dengan menara balok, Mochi tidur di dekatnya, lalu kamar mulai bergoyang pelan."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Lampu kamar berayun-ayun. Balok-balok Mamas runtuh. Buku-buku jatuh dari rak. Mochi mengeong kaget, lalu melesat masuk ke kolong meja belajar.",
+        "visualDirection": "bedroom-night: lampu gantung berayun pelan, balok berjatuhan, buku jatuh dari rak, Mochi berlari ke bawah meja belajar; guncangan digambarkan lembut, tanpa kedip cepat."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ibu! Ibu! Lantainya goyang! Mamas takut!",
+        "visualDirection": "bedroom-night: Mamas berdiri panik dan berlari ke arah pintu kamar, Ibu masuk dari pintu."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Mas, berhenti dulu! Jangan lari, ya. Lantainya sedang goyang. Kalau lari, Mamas bisa jatuh atau tertimpa barang. Ayo ikut Ibu. Kita merunduk di bawah meja yang kuat, lindungi kepala dengan tangan, dan pegangan kaki meja erat-erat.",
+        "visualDirection": "bedroom-night: Ibu memegang tangan Mamas dengan lembut dan menunjuk meja belajar yang kokoh."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas merunduk di samping Ibu. Tangan kecilnya menutup kepala. Eh, ternyata Mochi sudah di situ duluan! Ekornya melingkar, kepalanya ditutup dengan kedua kaki depan. Mochi pintar juga, ya! Lampu masih berayun, tapi meja melindungi mereka.",
+        "visualDirection": "bedroom-night: Ibu dan Mamas merunduk di bawah meja sambil melindungi kepala dan memegang kaki meja; Mochi di sebelah mereka menutup kepala dengan kaki depannya, lucu."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Sambil menunggu, kita ingat Allah, ya, Mas. Allah yang menjaga kita, di mana pun kita berada. Ayo bilang pelan-pelan: Ya Allah, lindungi kami.",
+        "visualDirection": "bedroom-night: di bawah meja, Ibu merangkul Mamas dengan satu tangan dan berbisik menenangkan."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ya Allah, lindungi kami. Ya Allah, lindungi kami. Bu, Mamas masih takut.",
+        "visualDirection": "bedroom-night: Mamas memegang kaki meja erat-erat sambil berdoa, tubuhnya merapat ke Ibu."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Pelan-pelan, goyangannya berhenti. Kamar jadi sunyi. Ibu menggandeng Mamas keluar ke teras dengan hati-hati. Mereka memakai sandal dan berjalan, tidak berlari. Para tetangga juga keluar dengan tenang. Ali melambai dari rumah sebelah. Alhamdulillah, semua selamat.",
+        "visualDirection": "house-front malam hari: Ibu menggandeng Mamas yang memakai sandal di teras, Mochi di gendongan Ibu, Ali melambai dari halaman rumah sebelah; suasana tenang."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Bu, Mamas masih deg-degan. Dada Mamas dug-dug-dug. Kalau nanti goyang lagi, gimana? Mamas jadi tidak bisa tidur.",
+        "visualDirection": "bedroom-night: kamar sudah rapi kembali, Mamas berbaring di kasur sambil memandang lampu, Ibu duduk di tepi kasur."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Tidak apa-apa merasa takut, Mas. Semua orang juga bisa takut. Tadi Mamas sudah hebat. Mamas tidak jadi lari. Mamas merunduk, melindungi kepala, dan berpegangan. Mamas juga ingat Allah. Nah, sekarang Ibu mau tanya.",
+        "visualDirection": "bedroom-night: Ibu mengusap kepala Mamas dengan lembut, Mochi naik ke ujung kasur."
+      },
+      {
+        "type": "question",
+        "speaker": "narrator",
+        "narration": "Adik-adik, menurut kalian, apa yang bisa membuat hati Mamas tenang lagi? Ayo, coba pikirkan dulu...",
+        "visualDirection": "bedroom-night: Mamas memiringkan kepala seperti berpikir, cahaya lampu tidur redup dan hangat."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Hati jadi tenang kalau kita mengingat Allah. Allah sendiri yang berfirman di dalam Al-Qur'an, surat Ar-Ra'd ayat dua puluh delapan.",
+        "visualDirection": "bedroom-night: Ibu tersenyum memberi semangat, Mamas duduk bersila di kasur siap membaca."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Alladzīna āmanū wa taṭma'innu qulūbuhum bidzikrillāh. Alā bidzikrillāhi taṭma'innul qulūb.",
+        "visualDirection": "bedroom-night: Mamas membaca ayat dengan tangan di pangkuan, suasana hening dan tenang."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, ingatlah, hanya dengan mengingat Allah hati menjadi tenang. Allah Maha Melihat, Mas. Allah tahu Mamas sedang takut. Jadi kalau ada gempa, kita tidak panik. Merunduk, lindungi kepala, berpegangan, lalu ingat Allah. Setelah aman, kita bersyukur, alhamdulillah. Yuk, sekarang kita baca doa tidur bersama.",
+        "visualDirection": "bedroom-night: Ibu memeluk Mamas, Mamas mulai tersenyum dan berbaring, Ibu menyelimutinya."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Bismikallāhumma amūtu wa aḥyā.",
+        "visualDirection": "bedroom-night: Mamas berbaring miring ke kanan dengan mata terpejam, Ibu duduk di sampingnya."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Artinya, dengan nama-Mu ya Allah, aku mati dan aku hidup. Mochi melompat ke kasur, lalu menutup kepalanya dengan kaki lagi, seperti latihan gempa. Mamas tertawa kecil. Tak lama, Mamas tertidur dengan tenang. Adik-adik, ingat ya, kalau ada gempa, jangan panik dan ingat Allah. Wassalamu'alaikum!",
+        "visualDirection": "bedroom-night: Mochi meringkuk di kaki Mamas sambil menutup kepala dengan kakinya, Mamas tertidur pulas, lampu tidur meredup perlahan."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "الَّذِينَ آمَنُوا وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ اللَّهِ ۗ أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ",
+        "latin": "Alladzīna āmanū wa taṭma'innu qulūbuhum bidzikrillāh. Alā bidzikrillāhi taṭma'innul qulūb.",
+        "translation": "(Yaitu) orang-orang yang beriman dan hati mereka menjadi tenang dengan mengingat Allah. Ingatlah, hanya dengan mengingat Allah hati menjadi tenang.",
+        "source": "QS. Ar-Ra'd [13]: 28"
+      },
+      {
+        "type": "doa",
+        "arabicText": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+        "latin": "Bismikallāhumma amūtu wa aḥyā.",
+        "translation": "Dengan nama-Mu ya Allah, aku mati dan aku hidup.",
+        "source": "HR. al-Bukhari no. 6324, dari Hudzaifah bin al-Yaman radhiyallahu 'anhu"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Syariat aman. Tidak ada gambar Nabi, sahabat, atau malaikat. Dua dalil sudah punya sumber yang spesifik dan setahu saya benar. Ayat dibaca oleh mamas (scene 13). Doa dan ayat berbahasa Arab sudah punya scene sendiri tanpa terjemah (scene 13 dan 15).",
+      "Arahan visual bertentangan dengan aturan tokoh tanpa wajah. Scene 12 'Ibu tersenyum', scene 14 'Mamas mulai tersenyum', dan scene 15 'mata terpejam' mengandaikan mulut dan mata. Ganti dengan bahasa tubuh, misalnya 'bahu Mamas mulai rileks', 'Ibu mengangguk memberi semangat', 'Mamas berbaring diam, siap tidur'.",
+      "Scene 4: kalimat 'Kita merunduk di bawah meja yang kuat, lindungi kepala dengan tangan, dan pegangan kaki meja erat-erat.' lebih dari 12 kata. Pecah jadi tiga kalimat: 'Kita merunduk di bawah meja. Lindungi kepala dengan tangan. Pegang kaki meja erat-erat.'",
+      "Scene 9 vs 14: Mamas bertanya 'Kalau nanti goyang lagi, gimana?' tapi tidak dijawab langsung. Di scene 14, tambahkan satu kalimat singkat, misalnya 'Kalau goyang lagi, kita lakukan hal yang sama, ya.' Pertanyaan anak jadi terjawab, dan jawabannya juga mengingatkan bahwa gempa susulan memang bisa terjadi.",
+      "Scene 14: 'Artinya, ingatlah, hanya dengan mengingat Allah hati menjadi tenang' hanya menerjemahkan bagian akhir ayat, padahal Mamas membaca ayat lengkap. Tulis 'Di akhir ayat itu, artinya: ...' supaya tidak dianggap terjemah lengkap.",
+      "Opsional: Mochi menutup kepala dengan kaki depan (scene 5 dan 16) itu lucu, tapi jelas khayalan. Masih bisa diterima sebagai humor, asal narator tidak menyampaikannya sebagai fakta tentang kucing."
+    ],
+    "humanCheck": [
+      "Dalil 1: QS. Ar-Ra'd [13]: 28. Cek teks Arab 'الَّذِينَ آمَنُوا وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ اللَّهِ ۗ أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ', latinnya, dan terjemahnya terhadap mushaf atau terjemah Kemenag.",
+      "Dalil 2: Doa sebelum tidur 'بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا' (Bismikallāhumma amūtu wa aḥyā), sumbernya HR. al-Bukhari no. 6324 dari Hudzaifah bin al-Yaman. Cek nomor hadits dan perawinya (lafaz serupa juga ada dari Abu Dzar di al-Bukhari no. 6325).",
+      "Panduan keselamatan gempa: merunduk di bawah meja kuat, lindungi kepala, berpegangan, keluar setelah guncangan berhenti, pakai alas kaki, dan jangan berlari. Pastikan sesuai anjuran BMKG/BNPB untuk anak.",
+      "Pastikan nada cerita tidak terlalu menakutkan untuk anak 4–6 tahun, terutama penonton yang pernah mengalami gempa. Cek juga bahwa animasi guncangan lembut, tanpa suara keras atau kedip cepat.",
+      "Pastikan semua visual yang dihasilkan tetap tanpa wajah (tanpa mata dan senyum) sesuai pedoman channel."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Assalamu'alaikum, adik-adik! Malam itu, Mamas sedang menyusun balok di kamar. Tiba-tiba, lantai bergoyang!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Lantai bergoyang!",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "stacking-blocks"
+        },
+        {
+          "character": "mamas",
+          "action": "startled",
+          "at": "Tiba-tiba"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Tiba-tiba"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Lampu kamar berayun-ayun. Balok-balok Mamas runtuh. Buku-buku jatuh dari rak. Mochi mengeong kaget, lalu melesat masuk ke kolong meja belajar.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "surprised",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "blocks-collapsing",
+          "at": "Balok-balok"
+        },
+        {
+          "character": "mochi",
+          "action": "startled",
+          "at": "Mochi mengeong"
+        }
+      ],
+      "requestedAction": {
+        "name": "dashing-under-desk",
+        "character": "mochi",
+        "description": "Mochi terlonjak kaget lalu berlari cepat tapi lembut menyelinap ke kolong meja belajar kayu, meringkuk di bawahnya sambil mengintip keluar; meja belajarnya ikut tergambar."
+      }
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ibu! Ibu! Lantainya goyang! Mamas takut!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "surprised",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "startled"
+        },
+        {
+          "character": "mother",
+          "action": "approaching",
+          "at": "Lantainya goyang"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "crying",
+          "at": "Mamas takut"
+        },
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Mas, berhenti dulu! Jangan lari, ya. Lantainya sedang goyang. Kalau lari, Mamas bisa jatuh atau tertimpa barang. Ayo ikut Ibu. Kita merunduk di bawah meja yang kuat, lindungi kepala dengan tangan, dan pegangan kaki meja erat-erat.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "Jangan lari!",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Ayo ikut Ibu"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas merunduk di samping Ibu. Tangan kecilnya menutup kepala. Eh, ternyata Mochi sudah di situ duluan! Ekornya melingkar, kepalanya ditutup dengan kedua kaki depan. Mochi pintar juga, ya! Lampu masih berayun, tapi meja melindungi mereka.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Merunduk, lindungi kepala",
+      "voiceTone": "tenang, sedikit berbisik, lalu hangat geli saat menyebut Mochi",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "ducking-under-desk"
+        },
+        {
+          "character": "mochi",
+          "action": "covering-head-with-paws",
+          "at": "Ekornya melingkar"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Eh, ternyata"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Mochi pintar"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Sambil menunggu, kita ingat Allah, ya, Mas. Allah yang menjaga kita, di mana pun kita berada. Ayo bilang pelan-pelan: Ya Allah, lindungi kami.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Ingat Allah",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "hugging"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ya Allah, lindungi kami. Ya Allah, lindungi kami. Bu, Mamas masih takut.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        },
+        {
+          "character": "mamas",
+          "action": "hugging-knees",
+          "at": "Bu, Mamas masih takut"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad",
+          "at": "Bu, Mamas masih takut"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Pelan-pelan, goyangannya berhenti. Kamar jadi sunyi. Ibu menggandeng Mamas keluar ke teras dengan hati-hati. Mereka memakai sandal dan berjalan, tidak berlari. Para tetangga juga keluar dengan tenang. Ali melambai dari rumah sebelah. Alhamdulillah, semua selamat.",
+      "background": "house-front",
+      "characters": [
+        "mamas",
+        "mother",
+        "friend"
+      ],
+      "expression": "calm",
+      "screenText": "Alhamdulillah, selamat",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "opening-door",
+          "at": "Ibu menggandeng"
+        },
+        {
+          "character": "friend",
+          "action": "approaching",
+          "at": "Para tetangga"
+        },
+        {
+          "character": "mamas",
+          "action": "waving-goodbye",
+          "at": "Ali melambai"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Ali melambai"
+        },
+        {
+          "character": "friend",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Bu, Mamas masih deg-degan. Dada Mamas dug-dug-dug. Kalau nanti goyang lagi, gimana? Mamas jadi tidak bisa tidur.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "sad",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "rolling-in-bed"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Kalau nanti"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Tidak apa-apa merasa takut, Mas. Semua orang juga bisa takut. Tadi Mamas sudah hebat. Mamas tidak jadi lari. Mamas merunduk, melindungi kepala, dan berpegangan. Mamas juga ingat Allah. Nah, sekarang Ibu mau tanya.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Mamas hebat!",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mochi",
+          "action": "circling"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Tadi Mamas sudah hebat"
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "speaker": "narrator",
+      "narration": "Adik-adik, menurut kalian, apa yang bisa membuat hati Mamas tenang lagi? Ayo, coba pikirkan dulu...",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "screenText": "Hati tenang karena?",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Hati jadi tenang kalau kita mengingat Allah. Allah sendiri yang berfirman di dalam Al-Qur'an, surat Ar-Ra'd ayat dua puluh delapan.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "QS. Ar-Ra'd: 28",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Alladzīna āmanū wa taṭma'innu qulūbuhum bidzikrillāh. Alā bidzikrillāhi taṭma'innul qulūb.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "الَّذِينَ آمَنُوا وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ اللَّهِ ۗ أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ",
+        "latin": "Alladzīna āmanū wa taṭma'innu qulūbuhum bidzikrillāh. Alā bidzikrillāhi taṭma'innul qulūb.",
+        "meaning": "(Yaitu) orang-orang yang beriman dan hati mereka menjadi tenang dengan mengingat Allah. Ingatlah, hanya dengan mengingat Allah hati menjadi tenang. (QS. Ar-Ra'd [13]: 28)"
+      }
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya, ingatlah, hanya dengan mengingat Allah hati menjadi tenang. Allah Maha Melihat, Mas. Allah tahu Mamas sedang takut. Jadi kalau ada gempa, kita tidak panik. Merunduk, lindungi kepala, berpegangan, lalu ingat Allah. Setelah aman, kita bersyukur, alhamdulillah. Yuk, sekarang kita baca doa tidur bersama.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Hati tenang, ingat Allah",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "hugging"
+        },
+        {
+          "character": "mamas",
+          "action": "lying-on-right-side",
+          "at": "Yuk, sekarang"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Setelah aman"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Bismikallāhumma amūtu wa aḥyā.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "Doa sebelum tidur",
+      "prayer": {
+        "arabic": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+        "latin": "Bismikallāhumma amūtu wa aḥyā.",
+        "meaning": "Dengan nama-Mu ya Allah, aku mati dan aku hidup. (HR. al-Bukhari no. 6324)"
+      },
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "lying-on-right-side"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Artinya, dengan nama-Mu ya Allah, aku mati dan aku hidup. Mochi melompat ke kasur, lalu menutup kepalanya dengan kaki lagi, seperti latihan gempa. Mamas tertawa kecil. Tak lama, Mamas tertidur dengan tenang. Adik-adik, ingat ya, kalau ada gempa, jangan panik dan ingat Allah. Wassalamu'alaikum!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Jangan panik, ingat Allah",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Mochi melompat"
+        },
+        {
+          "character": "mamas",
+          "action": "falling-asleep",
+          "at": "Tak lama"
+        }
+      ],
+      "requestedAction": {
+        "name": "covering-head-with-paws",
+        "character": "mochi",
+        "description": "Mochi meringkuk di ujung kasur dengan ekor melingkar, lalu menutup kepalanya dengan kedua kaki depan seperti sedang latihan berlindung saat gempa, sesekali mengintip lucu dari sela kakinya."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Mamas tertawa kecil"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Apa yang Dilakukan Saat Gempa? | Mamas Belajar Tenang & Ingat Allah",
+    "description": "Apa yang harus anak lakukan saat gempa? Dalam cerita islami anak ini, Mamas belajar merunduk, melindungi kepala, berpegangan, dan mengingat Allah.\n\nMalam itu, lantai kamar Mamas tiba-tiba bergoyang. Mamas panik dan mau lari keluar. Ibu menahannya dengan lembut lalu mengajaknya merunduk di bawah meja yang kuat. Ternyata Mochi sudah berlindung di sana lebih dulu! Setelah guncangan berhenti, mereka keluar ke teras pelan-pelan. Alhamdulillah, semua selamat. Saat mau tidur, Mamas masih deg-degan. Ibu mengajaknya mengingat Allah supaya hatinya tenang.\n\nPelajaran hari ini:\n• Saat gempa, jangan berlari. Merunduk, lindungi kepala, dan berpegangan.\n• Merasa takut itu wajar. Hati jadi tenang dengan mengingat Allah.\n• Setelah aman, kita bersyukur dan berdoa sebelum tidur.\n\nDalil:\n• \"Ingatlah, hanya dengan mengingat Allah hati menjadi tenang.\" (QS. Ar-Ra'd [13]: 28)\n• Doa sebelum tidur: Bismikallāhumma amūtu wa aḥyā (HR. al-Bukhari no. 6324, dari Hudzaifah bin al-Yaman)\n\nAyah dan Bunda, yuk temani si kecil menonton lalu berlatih bersama di rumah: tunjukkan meja yang kuat dan cara melindungi kepala. Simak juga episode Kisah Sebelum Tidur lainnya bersama Mamas dan Ibu.\n\n#CeritaIslamiAnak #KisahSebelumTidur #SiagaGempa",
+    "tags": [
+      "cerita islami anak",
+      "kisah sebelum tidur",
+      "cerita anak gempa",
+      "apa yang dilakukan saat gempa",
+      "edukasi gempa untuk anak",
+      "mitigasi gempa anak",
+      "cara menghadapi gempa untuk anak",
+      "doa sebelum tidur anak",
+      "dzikir menenangkan hati",
+      "surat ar-rad ayat 28",
+      "cerita anak muslim",
+      "kartun islami anak",
+      "mengatasi rasa takut anak",
+      "Mamas dan Ibu",
+      "cerita anak 4-6 tahun"
+    ],
+    "thumbnailText": "Gempa? Jangan Panik!"
+  },
+  "audioPerScene": [
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-1-ai-mxd4ckc3.wav",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-2-ai-mxd4cr5z.wav",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-3-ai-mxd4cvvx.wav",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-4-ai-mxd4d4o5.wav",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-5-ai-mxd4ea4z.wav",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-6-ai-mxef4l5y.wav",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-7-ai-mxef4rsm.wav",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-8-ai-mxef89yx.wav",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-9-ai-mxef8h5h.wav",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-10-ai-mxh23w5o.wav",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-11-ai-mxh240yw.wav",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-12-ai-mxh2711f.wav",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-13-mxiga51r.mp3",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-14-ai-mxh27c78.wav",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-15-mxigb2p1.mp3",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-16-ai-mxh27mwv.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-1-ai-mxd4ckc3.wav": "gemini-3.1-flash-tts-preview",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-2-ai-mxd4cr5z.wav": "gemini-3.1-flash-tts-preview",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-3-ai-mxd4cvvx.wav": "gemini-3.1-flash-tts-preview",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-4-ai-mxd4d4o5.wav": "gemini-3.1-flash-tts-preview",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-5-ai-mxd4ea4z.wav": "gemini-3.1-flash-tts-preview",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-6-ai-mxef4l5y.wav": "gemini-3.1-flash-tts-preview",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-7-ai-mxef4rsm.wav": "gemini-3.1-flash-tts-preview",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-8-ai-mxef89yx.wav": "gemini-3.1-flash-tts-preview",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-9-ai-mxef8h5h.wav": "gemini-3.1-flash-tts-preview",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-10-ai-mxh23w5o.wav": "gemini-3.1-flash-tts-preview",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-11-ai-mxh240yw.wav": "gemini-3.1-flash-tts-preview",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-12-ai-mxh2711f.wav": "gemini-3.1-flash-tts-preview",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-14-ai-mxh27c78.wav": "gemini-3.1-flash-tts-preview",
+    "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-adegan-16-ai-mxh27mwv.wav": "gemini-3.1-flash-tts-preview"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55-gabung.wav",
+  "render": {
+    "video": "lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55.mp4",
+    "thumbnail": "lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55.png",
+    "scenes": [
+      {
+        "start": 5,
+        "duration": 16.5,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.022438,
+              "end": 4.209792
+            },
+            {
+              "start": 5.802292,
+              "end": 6.588
+            },
+            {
+              "start": 10.309729,
+              "end": 11.662333
+            },
+            {
+              "start": 12.713417,
+              "end": 13.697667
+            },
+            {
+              "start": 15.430063,
+              "end": 15.89
+            }
+          ],
+          "seconds": 15.89
+        }
+      },
+      {
+        "start": 21.5,
+        "duration": 17.166666666666668,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.038958,
+              "end": 3.971437
+            },
+            {
+              "start": 6.396812,
+              "end": 7.333542
+            },
+            {
+              "start": 9.526708,
+              "end": 10.541583
+            },
+            {
+              "start": 12.382792,
+              "end": 13.033646
+            },
+            {
+              "start": 16.119667,
+              "end": 16.56
+            }
+          ],
+          "seconds": 16.56
+        }
+      },
+      {
+        "start": 38.666666666666664,
+        "duration": 8.633333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.342792,
+              "end": 1.785771
+            },
+            {
+              "start": 2.871375,
+              "end": 3.306375
+            },
+            {
+              "start": 5.1885,
+              "end": 5.65675
+            },
+            {
+              "start": 7.456125,
+              "end": 8.055833
+            }
+          ],
+          "seconds": 8.06
+        }
+      },
+      {
+        "start": 47.3,
+        "duration": 26.733333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.016062,
+              "end": 1.629854
+            },
+            {
+              "start": 3.043375,
+              "end": 3.570688
+            },
+            {
+              "start": 4.908771,
+              "end": 5.667833
+            },
+            {
+              "start": 7.790458,
+              "end": 8.645625
+            },
+            {
+              "start": 9.712813,
+              "end": 10.300833
+            },
+            {
+              "start": 11.737438,
+              "end": 12.248042
+            },
+            {
+              "start": 13.714,
+              "end": 14.864521
+            },
+            {
+              "start": 15.943937,
+              "end": 16.894312
+            },
+            {
+              "start": 20.068229,
+              "end": 20.84775
+            },
+            {
+              "start": 22.405958,
+              "end": 23.140187
+            },
+            {
+              "start": 25.522396,
+              "end": 26.12
+            }
+          ],
+          "seconds": 26.12
+        }
+      },
+      {
+        "start": 74.03333333333333,
+        "duration": 29.1,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.397771,
+              "end": 4.2885
+            },
+            {
+              "start": 5.660604,
+              "end": 6.056542
+            },
+            {
+              "start": 7.339208,
+              "end": 8.473812
+            },
+            {
+              "start": 9.024938,
+              "end": 9.457667
+            },
+            {
+              "start": 12.903625,
+              "end": 13.684437
+            },
+            {
+              "start": 15.394479,
+              "end": 15.892021
+            },
+            {
+              "start": 18.716375,
+              "end": 19.895271
+            },
+            {
+              "start": 21.732062,
+              "end": 23.188875
+            },
+            {
+              "start": 25.009042,
+              "end": 25.536042
+            },
+            {
+              "start": 28.127187,
+              "end": 28.52
+            }
+          ],
+          "seconds": 28.52
+        }
+      },
+      {
+        "start": 103.13333333333334,
+        "duration": 18.933333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.134688,
+              "end": 2.622708
+            },
+            {
+              "start": 4.6745,
+              "end": 5.403167
+            },
+            {
+              "start": 7.630208,
+              "end": 8.080208
+            },
+            {
+              "start": 10.053708,
+              "end": 10.814458
+            },
+            {
+              "start": 13.245812,
+              "end": 13.964104
+            },
+            {
+              "start": 15.466417,
+              "end": 16.229833
+            },
+            {
+              "start": 17.940208,
+              "end": 18.32
+            }
+          ],
+          "seconds": 18.32
+        }
+      },
+      {
+        "start": 122.06666666666666,
+        "duration": 14.233333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 4.502854,
+              "end": 5.032417
+            },
+            {
+              "start": 6.589437,
+              "end": 6.954
+            },
+            {
+              "start": 8.979938,
+              "end": 9.5105
+            },
+            {
+              "start": 13.213521,
+              "end": 13.623
+            }
+          ],
+          "seconds": 13.62
+        }
+      },
+      {
+        "start": 136.3,
+        "duration": 32.166666666666664,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.609375,
+              "end": 2.1905
+            },
+            {
+              "start": 4.180063,
+              "end": 5.129271
+            },
+            {
+              "start": 7.105333,
+              "end": 8.166875
+            },
+            {
+              "start": 13.454229,
+              "end": 14.407917
+            },
+            {
+              "start": 17.759646,
+              "end": 18.270583
+            },
+            {
+              "start": 19.424917,
+              "end": 20.451229
+            },
+            {
+              "start": 23.33375,
+              "end": 24.257479
+            },
+            {
+              "start": 26.605562,
+              "end": 27.173417
+            },
+            {
+              "start": 30.937833,
+              "end": 31.575
+            }
+          ],
+          "seconds": 31.58
+        }
+      },
+      {
+        "start": 168.46666666666667,
+        "duration": 16.366666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 4.894417,
+              "end": 5.505875
+            },
+            {
+              "start": 7.632292,
+              "end": 8.592854
+            },
+            {
+              "start": 12.1055,
+              "end": 12.588708
+            },
+            {
+              "start": 15.403896,
+              "end": 15.771583
+            }
+          ],
+          "seconds": 15.77
+        }
+      },
+      {
+        "start": 184.83333333333334,
+        "duration": 25.766666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.760083,
+              "end": 4.285708
+            },
+            {
+              "start": 6.90825,
+              "end": 7.851021
+            },
+            {
+              "start": 10.124083,
+              "end": 10.833542
+            },
+            {
+              "start": 12.404333,
+              "end": 13.097125
+            },
+            {
+              "start": 14.629104,
+              "end": 15.159375
+            },
+            {
+              "start": 18.318979,
+              "end": 19.263292
+            },
+            {
+              "start": 21.074,
+              "end": 21.957271
+            },
+            {
+              "start": 22.4065,
+              "end": 22.797042
+            },
+            {
+              "start": 24.732667,
+              "end": 25.149
+            }
+          ],
+          "seconds": 25.15
+        }
+      },
+      {
+        "start": 210.6,
+        "duration": 14.9,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.488875,
+              "end": 2.202125
+            },
+            {
+              "start": 3.633875,
+              "end": 4.273562
+            },
+            {
+              "start": 7.949021,
+              "end": 8.709917
+            },
+            {
+              "start": 9.515104,
+              "end": 10.004
+            },
+            {
+              "start": 10.903688,
+              "end": 11.32
+            }
+          ],
+          "seconds": 11.32
+        }
+      },
+      {
+        "start": 225.5,
+        "duration": 15.2,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.238604,
+              "end": 2.613375
+            },
+            {
+              "start": 5.2605,
+              "end": 5.809729
+            },
+            {
+              "start": 9.917312,
+              "end": 10.316062
+            }
+          ],
+          "seconds": 14.6
+        }
+      },
+      {
+        "start": 240.7,
+        "duration": 20.1,
+        "speechAlignment": {
+          "pauses": [],
+          "seconds": 19.5
+        }
+      },
+      {
+        "start": 260.8,
+        "duration": 34.8,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.358771,
+              "end": 1.823896
+            },
+            {
+              "start": 2.575333,
+              "end": 3.010854
+            },
+            {
+              "start": 5.027083,
+              "end": 5.387667
+            },
+            {
+              "start": 7.096708,
+              "end": 7.925125
+            },
+            {
+              "start": 9.923833,
+              "end": 10.586229
+            },
+            {
+              "start": 13.080417,
+              "end": 13.796188
+            },
+            {
+              "start": 17.683583,
+              "end": 18.260833
+            },
+            {
+              "start": 19.241271,
+              "end": 19.662042
+            },
+            {
+              "start": 21.066021,
+              "end": 21.553125
+            },
+            {
+              "start": 22.605167,
+              "end": 23.110187
+            },
+            {
+              "start": 24.389604,
+              "end": 25.382542
+            },
+            {
+              "start": 26.518354,
+              "end": 26.898833
+            },
+            {
+              "start": 27.906208,
+              "end": 28.455229
+            },
+            {
+              "start": 29.917917,
+              "end": 30.868437
+            },
+            {
+              "start": 31.030354,
+              "end": 31.454208
+            },
+            {
+              "start": 33.821583,
+              "end": 34.2
+            }
+          ],
+          "seconds": 34.2
+        }
+      },
+      {
+        "start": 295.6,
+        "duration": 5.666666666666667,
+        "speechAlignment": {
+          "pauses": [],
+          "seconds": 5.05
+        }
+      },
+      {
+        "start": 301.26666666666665,
+        "duration": 36.7,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.478292,
+              "end": 2.045417
+            },
+            {
+              "start": 4.521292,
+              "end": 5.133021
+            },
+            {
+              "start": 6.554479,
+              "end": 7.048229
+            },
+            {
+              "start": 8.543729,
+              "end": 9.760646
+            },
+            {
+              "start": 12.017,
+              "end": 12.576229
+            },
+            {
+              "start": 15.185167,
+              "end": 15.684917
+            },
+            {
+              "start": 17.128833,
+              "end": 17.974271
+            },
+            {
+              "start": 20.023042,
+              "end": 20.831458
+            },
+            {
+              "start": 21.745146,
+              "end": 22.2585
+            },
+            {
+              "start": 24.335229,
+              "end": 25.276
+            },
+            {
+              "start": 26.034437,
+              "end": 26.593396
+            },
+            {
+              "start": 27.381708,
+              "end": 27.948979
+            },
+            {
+              "start": 29.166854,
+              "end": 29.567729
+            },
+            {
+              "start": 30.492833,
+              "end": 31.018708
+            },
+            {
+              "start": 32.314729,
+              "end": 33.082583
+            },
+            {
+              "start": 34.751833,
+              "end": 35.12
+            }
+          ],
+          "seconds": 35.12
+        }
+      }
+    ],
+    "time": "2026-12-16T04:21:39.226Z"
+  }
+}

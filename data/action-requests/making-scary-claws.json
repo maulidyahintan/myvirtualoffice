@@ -1,0 +1,16 @@
+{
+  "name": "making-scary-claws",
+  "description": "Ali mengangkat kedua tangan setinggi bahu dengan jari ditekuk seperti cakar, mencondongkan badan ke depan sambil bercanda menakut-nakuti, lalu menggoyangkan jarinya pelan.",
+  "characters": [
+    "friend"
+  ],
+  "scenes": [
+    {
+      "episodeId": "ali-cerita-hantu-di-sekolah-mamas-jadi-t-30ae",
+      "scene": 2
+    }
+  ],
+  "status": "requested",
+  "created": "2026-11-28T23:35:30.541Z",
+  "updated": "2026-11-28T23:35:30.541Z"
+}

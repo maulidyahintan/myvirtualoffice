@@ -1,0 +1,367 @@
+{
+  "id": "kaki-kanan-atau-kiri-dulu-mamas-masuk-ma-b015",
+  "created": "2026-12-08T08:16:52.280Z",
+  "modified": "2026-12-15T10:02:37.791Z",
+  "status": "needs_audio",
+  "idea": {
+    "title": "Kaki Kanan atau Kiri Dulu? Mamas Masuk Masjid, Baca \"Allahummaftah Li Abwaba Rahmatik\"",
+    "series": "doa-harian",
+    "age": "1-3",
+    "moralMessage": "Masuk masjid dengan kaki kanan dan berdoa memohon dibukakan pintu rahmat Allah. Masjid adalah rumah Allah, jadi kita masuk dengan sopan.",
+    "format": "short",
+    "reason": "Seri doa harian 1–3 tahun (Hilal 2.921 views, 72% ditonton) menunjukkan doa singkat yang terikat satu momen nyata disukai penonton. Doa masuk masjid belum ada di daftar episode. Ini melengkapi Shorts 'Kenapa Ya Anak-Anak Diajak ke Masjid?' yang sedang menunggu audio. Latar: mosque lalu inside-mosque. Sederhana dan banyak pengulangan, cocok untuk balita.",
+    "references": [
+      "HR. Muslim no. 713 (doa masuk masjid: Allahummaftah li abwaba rahmatik)",
+      "HR. al-Bukhari no. 168 & Muslim no. 268 (Nabi ﷺ menyukai mendahulukan yang kanan)",
+      "Statistik kita: 'Doa Melihat Hilal untuk Anak' 2.921 views, 72% ditonton"
+    ],
+    "hook": "Kaki kanan atau kiri dulu? Mamas mau masuk masjid!"
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-12-08T08:16:52.280Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-08T08:19:53.451Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-08T08:19:59.133Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-08T08:20:23.673Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-08T08:20:24.532Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-08T08:20:55.184Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-08T08:20:56.049Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-14T14:13:28.906Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-14T14:13:29.597Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-14T14:13:35.785Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-14T14:13:42.401Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-14T14:13:42.962Z",
+      "by": "sutradara",
+      "message": "Adegan 1 butuh aksi baru \"hesitating-foot-raised\" (Mamas berdiri di depan pintu masjid, mengangkat satu kaki ragu-ragu, menoleh ke kaki kanan lalu ke kaki kiri, lalu menurunkannya lagi sambil berpikir.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-14T14:13:42.963Z",
+      "by": "sutradara",
+      "message": "Adegan 2 butuh aksi baru \"stepping-in-right-foot\" (Mamas melangkahkan kaki kanan lebih dulu melewati ambang pintu masjid dengan pelan dan sopan, lalu menyusulkan kaki kiri.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-14T14:13:42.964Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-14T14:14:20.356Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-14T14:14:21.064Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 3 adegan dengan suara AI gratis (adegan 3 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-14T14:15:13.295Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/3)"
+    },
+    {
+      "time": "2026-12-14T14:15:13.296Z",
+      "by": "pengisi-suara",
+      "message": "1 adegan diisi suara AI · berhenti: Episode ini sudah memakai suara model cadangan, dan jatahnya habis hari ini; supaya suaranya tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±17 jam 45 menit lagi) · rekam sendiri adegan 2, 3, 4"
+    },
+    {
+      "time": "2026-12-15T10:01:38.994Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-15T10:01:39.674Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 2 adegan dengan suara AI gratis (adegan 3 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-15T10:02:13.352Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (1/2)"
+    },
+    {
+      "time": "2026-12-15T10:02:37.790Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (2/2)"
+    },
+    {
+      "time": "2026-12-15T10:02:37.791Z",
+      "by": "pengisi-suara",
+      "message": "2 adegan diisi suara AI · rekam sendiri adegan 3"
+    }
+  ],
+  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
+  "script": {
+    "title": "Kaki Kanan atau Kiri Dulu? Doa Masuk Masjid untuk Anak",
+    "summary": "Mamas berdiri di depan pintu masjid dan bingung, kaki mana yang masuk dulu. Ibu mengajarkan: kaki kanan dulu, karena Rasulullah ﷺ suka mendahulukan yang kanan. Lalu Mamas membaca doa masuk masjid, \"Allahummaftah lii abwaaba rahmatik\". Masjid itu rumah Allah, jadi kita masuk dengan sopan.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Kaki kanan atau kiri dulu? Mamas mau masuk masjid!",
+        "visualDirection": "Di halaman masjid yang tenang, Mamas berdiri di depan pintu dengan satu kaki terangkat ragu-ragu, sementara Mochi memiringkan kepala di sampingnya."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Kanan dulu, Mas! Rasulullah shallallahu 'alaihi wa sallam suka mendahulukan yang kanan. Langkahkan kaki kanan, lalu berdoa.",
+        "visualDirection": "Ibu berjongkok di samping Mamas di depan pintu masjid dan menunjuk lembut ke kaki kanannya; Mochi ikut mengangkat kaki depannya dengan lucu."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Allahummaftah lii abwaaba rahmatik.",
+        "visualDirection": "Mamas melangkah masuk dengan kaki kanan ke dalam masjid yang terang dan sejuk, kedua tangan menengadah berdoa."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, ya Allah, bukakanlah pintu-pintu rahmat-Mu. Masjid itu rumah Allah. Kita masuk dengan sopan. Kaki kanan, lalu berdoa, ya!",
+        "visualDirection": "Di dalam masjid yang lapang dan hening, Ibu dan Mamas duduk tenang di atas karpet, cahaya lembut masuk dari jendela."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "doa",
+        "arabicText": "اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ",
+        "latin": "Allahummaftah lii abwaaba rahmatik",
+        "translation": "Ya Allah, bukakanlah untukku pintu-pintu rahmat-Mu.",
+        "source": "HR. Muslim no. 713, dari Abu Humaid atau Abu Usaid radhiyallahu 'anhu"
+      },
+      {
+        "type": "hadits",
+        "arabicText": "كَانَ النَّبِيُّ صلى الله عليه وسلم يُعْجِبُهُ التَّيَمُّنُ فِي تَنَعُّلِهِ وَتَرَجُّلِهِ وَطُهُورِهِ وَفِي شَأْنِهِ كُلِّهِ",
+        "translation": "Nabi ﷺ suka mendahulukan yang kanan saat memakai sandal, menyisir rambut, bersuci, dan dalam semua urusannya.",
+        "source": "HR. al-Bukhari no. 168 dan Muslim no. 268, dari Aisyah radhiyallahu 'anha"
+      },
+      {
+        "type": "hadits",
+        "arabicText": "وَمَا اجْتَمَعَ قَوْمٌ فِي بَيْتٍ مِنْ بُيُوتِ اللَّهِ يَتْلُونَ كِتَابَ اللَّهِ وَيَتَدَارَسُونَهُ بَيْنَهُمْ إِلَّا نَزَلَتْ عَلَيْهِمُ السَّكِينَةُ",
+        "translation": "Tidaklah suatu kaum berkumpul di salah satu rumah Allah (masjid), membaca Kitab Allah dan mempelajarinya bersama, kecuali turun kepada mereka ketenangan. (Dasar penyebutan masjid sebagai rumah Allah.)",
+        "source": "HR. Muslim no. 2699, dari Abu Hurairah radhiyallahu 'anhu"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 9,
+    "notes": [
+      "Lolos. Hook di scene 1 cuma 8 kata dan langsung memancing penasaran. Hook itu dijawab di scene 2, tidak ditahan sampai akhir, jadi tidak clickbait. Naskah ±50 kata, satu konsep, cocok untuk Shorts.",
+      "Pemisahan bacaan Arab sudah benar. Scene 3 hanya berisi lafaz doa latin dan dibacakan Mamas. Artinya baru muncul di scene 4.",
+      "Tidak ada visualisasi Nabi, sahabat, atau malaikat. Rasulullah ﷺ hanya disebut lewat dialog.",
+      "Disarankan (tidak wajib): ubah visual scene 3 'kedua tangan menengadah berdoa' menjadi 'Mamas melangkah masuk dengan kaki kanan sambil membaca doa pelan, tangan di samping badan'. Alasannya, doa masuk masjid tidak dibaca sambil mengangkat tangan. Visual sekarang bisa membuat anak dan orang tua mengira itu bagian dari sunnahnya.",
+      "Disarankan (tidak wajib) untuk usia 1–3: kata 'mendahulukan' di scene 2 bisa diganti yang lebih sederhana. Contohnya: 'Rasulullah shallallahu 'alaihi wa sallam suka yang kanan dulu.'",
+      "Opsional: hook di scene 1 diucapkan Mamas, tapi Mamas menyebut dirinya sendiri dengan kata ganti orang ketiga. Bisa dibuat lebih natural: 'Bu, kaki kanan atau kiri dulu, ya?' (7 kata). Naskah sekarang tetap boleh dipakai.",
+      "Opsional: tambahkan dalil yang khusus soal masuk masjid dengan kaki kanan. Dalil itu adalah atsar Anas: 'Termasuk sunnah, jika engkau masuk masjid, mulailah dengan kaki kanan…' (HR. al-Hakim 1/218 dan al-Baihaqi; dinilai hasan oleh al-Albani dalam ash-Shahihah no. 2478). Tanpa dalil ini, klaim di naskah tetap benar karena berdasar hadits umum at-tayammun."
+    ],
+    "humanCheck": [
+      "Dalil 1 (doa masuk masjid): cek HR. Muslim no. 713, dari Abu Humaid atau Abu Usaid. Teksnya: اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ, latinnya 'Allahummaftah lii abwaaba rahmatik', artinya 'Ya Allah, bukakanlah untukku pintu-pintu rahmat-Mu'. Pastikan nomor hadits sesuai dengan penomoran edisi yang dipakai channel (Fuad Abdul Baqi).",
+      "Dalil 2 (mendahulukan yang kanan): cek HR. al-Bukhari no. 168 dan Muslim no. 268, dari Aisyah. Teksnya: كَانَ النَّبِيُّ صلى الله عليه وسلم يُعْجِبُهُ التَّيَمُّنُ فِي تَنَعُّلِهِ وَتَرَجُّلِهِ وَطُهُورِهِ وَفِي شَأْنِهِ كُلِّهِ. Redaksi di Muslim sedikit berbeda, jadi pastikan teks yang ditampilkan mengikuti redaksi al-Bukhari.",
+      "Dalil 3 (masjid = rumah Allah): cek HR. Muslim no. 2699, dari Abu Hurairah. Potongan teksnya: وَمَا اجْتَمَعَ قَوْمٌ فِي بَيْتٍ مِنْ بُيُوتِ اللَّهِ يَتْلُونَ كِتَابَ اللَّهِ وَيَتَدَارَسُونَهُ بَيْنَهُمْ إِلَّا نَزَلَتْ عَلَيْهِمُ السَّكِينَةُ. Ini potongan dari hadits yang panjang, jadi pastikan pemotongannya tidak mengubah makna.",
+      "Pastikan penulisan latin doa ('Allahummaftah lii abwaaba rahmatik') diucapkan dengan benar oleh suara AI Mamas, termasuk panjang-pendek bacaan dan huruf 'h' pada 'iftah'.",
+      "Pertimbangkan apakah perlu menambahkan dalil yang khusus tentang kaki kanan saat masuk masjid (atsar Anas, HR. al-Hakim; hasan menurut al-Albani). Status atsar ini perlu diverifikasi kalau mau dipakai.",
+      "Cek visual scene 3: jangan sampai ada gerakan mengangkat tangan saat membaca doa masuk masjid.",
+      "Cek visual: Mochi (kucing) ikut sampai pintu masjid. Pastikan Mochi tidak digambarkan masuk ke area shalat dengan cara yang terkesan tidak sopan."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Kaki kanan atau kiri dulu? Mamas mau masuk masjid!",
+      "background": "mosque",
+      "characters": [
+        "mamas"
+      ],
+      "expression": "thinking",
+      "screenText": "Kanan atau kiri?",
+      "voiceTone": "bingung dan penasaran",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head"
+        }
+      ],
+      "requestedAction": {
+        "name": "hesitating-foot-raised",
+        "character": "mamas",
+        "description": "Mamas berdiri di depan pintu masjid, mengangkat satu kaki ragu-ragu, menoleh ke kaki kanan lalu ke kaki kiri, lalu menurunkannya lagi sambil berpikir."
+      }
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Kanan dulu, Mas! Rasulullah shallallahu 'alaihi wa sallam suka mendahulukan yang kanan. Langkahkan kaki kanan, lalu berdoa.",
+      "background": "mosque",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "Kanan dulu!",
+      "voiceTone": "lembut dan menyemangati",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        }
+      ],
+      "requestedAction": {
+        "name": "stepping-in-right-foot",
+        "character": "mamas",
+        "description": "Mamas melangkahkan kaki kanan lebih dulu melewati ambang pintu masjid dengan pelan dan sopan, lalu menyusulkan kaki kiri."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Langkahkan kaki kanan"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Allahummaftah lii abwaaba rahmatik.",
+      "background": "inside-mosque",
+      "characters": [
+        "mamas"
+      ],
+      "expression": "calm",
+      "screenText": "Doa masuk masjid",
+      "prayer": {
+        "arabic": "اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ",
+        "latin": "Allahummaftah lii abwaaba rahmatik",
+        "meaning": "Ya Allah, bukakanlah untukku pintu-pintu rahmat-Mu. (HR. Muslim no. 713)"
+      },
+      "props": [
+        "prayer-mat"
+      ],
+      "voiceTone": "khusyuk dan pelan",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya, ya Allah, bukakanlah pintu-pintu rahmat-Mu. Masjid itu rumah Allah. Kita masuk dengan sopan. Kaki kanan, lalu berdoa, ya!",
+      "background": "inside-mosque",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "happy",
+      "screenText": "Kanan, lalu berdoa",
+      "props": [
+        "prayer-mat"
+      ],
+      "voiceTone": "hangat dan menenangkan",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Kaki kanan, lalu berdoa"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Doa Masuk Masjid: Kaki Kanan atau Kiri Dulu?",
+    "description": "Mamas belajar doa masuk masjid, \"Allahummaftah lii abwaaba rahmatik\" (HR. Muslim no. 713), dan masuk dengan kaki kanan dulu. Nabi ﷺ suka mendahulukan yang kanan (HR. al-Bukhari no. 168, Muslim no. 268).\n#Shorts #DoaHarian #CeritaIslamiAnak",
+    "tags": [
+      "doa masuk masjid",
+      "doa masuk masjid untuk anak",
+      "adab masuk masjid",
+      "masuk masjid kaki kanan",
+      "doa harian anak",
+      "cerita islami anak",
+      "belajar doa anak muslim",
+      "shorts islami anak",
+      "allahummaftah lii abwaaba rahmatik"
+    ],
+    "thumbnailText": "Kaki Kanan Dulu!"
+  },
+  "audioPerScene": [
+    "audio/kaki-kanan-atau-kiri-dulu-mamas-masuk-ma-b015-adegan-1-ai-mxncu6xa.wav",
+    "audio/kaki-kanan-atau-kiri-dulu-mamas-masuk-ma-b015-adegan-2-ai-mxoj8oo7.wav",
+    null,
+    "audio/kaki-kanan-atau-kiri-dulu-mamas-masuk-ma-b015-adegan-4-ai-mxoj97j2.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    false,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/kaki-kanan-atau-kiri-dulu-mamas-masuk-ma-b015-adegan-1-ai-mxncu6xa.wav": "gemini-2.5-flash-preview-tts",
+    "audio/kaki-kanan-atau-kiri-dulu-mamas-masuk-ma-b015-adegan-2-ai-mxoj8oo7.wav": "gemini-2.5-flash-preview-tts",
+    "audio/kaki-kanan-atau-kiri-dulu-mamas-masuk-ma-b015-adegan-4-ai-mxoj97j2.wav": "gemini-2.5-flash-preview-tts"
+  },
+  "recordingMode": "per-scene"
+}

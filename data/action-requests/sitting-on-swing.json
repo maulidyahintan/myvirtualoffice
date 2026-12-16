@@ -1,0 +1,18 @@
+{
+  "name": "sitting-on-swing",
+  "description": "Mochi melompat ringan ke dudukan ayunan lalu duduk santai di atasnya sambil mengibaskan ekor, ayunan bergoyang pelan.",
+  "characters": [
+    "mochi"
+  ],
+  "scenes": [
+    {
+      "episodeId": "rebutan-ayunan-dengan-ali-mamas-belajar--4bca",
+      "scene": 5
+    }
+  ],
+  "status": "approved",
+  "created": "2026-11-19T05:11:19.952Z",
+  "updated": "2026-11-20T10:32:37.636Z",
+  "note": "Sudah digabung ke proyek dan siap dipakai Sutradara.",
+  "sample": "aksi-sitting-on-swing.mp4"
+}

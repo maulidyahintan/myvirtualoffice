@@ -1,6 +1,6 @@
 import React from 'react';
 import { warna as warnaTema } from '../theme';
-import { shade, useLook } from './looks';
+import { shade, useFaceless, useLook } from './looks';
 
 /** Theme colors with Mochi's fur/belly from Settings (original palette when unchanged). */
 function useWarnaMochi() {
@@ -12,6 +12,70 @@ function useWarnaMochi() {
   };
 }
 import { random, noiseS, type RigProps } from './motion';
+import { MochiUnderSofa } from './UnderSofa';
+import { MochiUnderDesk } from './StudyDesk';
+import { PokingTail } from './Sofa';
+import { sofaHop } from './sofaHide';
+import { MochiBehindPillow } from './Pillow';
+import { MochiOverPuddle } from './Puddle';
+import { MochiIntoPuddle } from './FrogPuddle';
+import { MochiOverFence } from './FenceGap';
+import { MochiWanderingLost } from './WetLostMochi';
+import { GroomedTail, GroomingTongue } from './GroomedTail';
+import { eyesOpen, groomingHead } from './groomingTail';
+import { MochiOnSwing, SwingTail } from './Swing';
+import { MochiPushingToyCar } from './ToyCarUnderSofa';
+import { patPaw, peekPose, type PawOffset } from './pushingToyCar';
+import { MochiChasingLeaf } from './FloatingLeaf';
+import { MochiSneezingAndRolling } from './SneezingCat';
+import { MochiPawingAtTv } from './TvScreen';
+import { MochiCoveringHead } from './MochiCoveringHead';
+import { leafHop, swipePaw } from './chasingLeaf';
+import { DrinkingTongue, MochiDrinkingFromBowl } from './WaterBowl';
+import { drinkingBow, drinkingTailWag, eyesShutWhileDrinking, walkStep } from './drinkingFromBowl';
+import type { Action } from '@kantor/shared/types';
+
+/** Front paw reaching out for actions that use it (patting the toy car, swiping at the leaf). */
+function actionPaw(action: Action | undefined, elapsed: number): PawOffset {
+  if (action === 'pushing-toy-car') return patPaw(elapsed);
+  if (action === 'chasing-leaf') return swipePaw(elapsed);
+  return { dx: 0, lift: 0 };
+}
+
+/** Bow and tilt of the head for actions that move it (grooming the tail, peeking under the sofa). */
+function actionHead(action: Action | undefined, elapsed: number): { bow: number; tilt: number } {
+  if (action === 'grooming-tail') return groomingHead(elapsed);
+  if (action === 'pushing-toy-car') {
+    const { bow, tilt } = peekPose(elapsed);
+    return { bow, tilt };
+  }
+  if (action === 'drinking-from-bowl') return { bow: drinkingBow(elapsed), tilt: 0 };
+  return { bow: 0, tilt: 0 };
+}
+
+/** Swing of the tail around its base (degrees): a relieved wag while drinking, else the given pose. */
+function actionTailWag(action: Action | undefined, elapsed: number, poseWagDeg: number | undefined): number {
+  if (action === 'drinking-from-bowl') return drinkingTailWag(elapsed);
+  return poseWagDeg ?? 0;
+}
+
+/** Where the tail joins the body (rig px), the pivot of a tail wag. */
+const TAIL_BASE_X = 184;
+const TAIL_BASE_Y = 352;
+/** While shaking dry, the tail swings this many times as far as the body leans. */
+const SHAKE_TAIL_FOLLOW = 2;
+
+/** Extra posing used by Mochi's own actions (e.g. looking back over the shoulder after jumping a puddle). */
+interface MochiPoseProps {
+  /** extra swing of the whole tail around its base (degrees) */
+  tailWagDeg?: number;
+  /** extra tilt of the head (degrees, negative = towards the left) */
+  headTiltDeg?: number;
+  /** extra bow of the head (rig px, positive = down) */
+  headBowPx?: number;
+  /** front paw raised by the caller (e.g. patting the TV screen), instead of the action's own paw */
+  frontPaw?: PawOffset;
+}
 
 /** Ekor dari beberapa ruas yang bergelombang seperti ekor kucing sungguhan. */
 function jalurEkor(f: number, tegak: boolean): string {
@@ -32,6 +96,7 @@ function jalurEkor(f: number, tegak: boolean): string {
 /** Mochi tidur meringkuk: badan bulat rendah, kepala di atas kaki depan, ekor melingkar, "Zzz". */
 const MochiTidur: React.FC<{ f: number }> = ({ f }) => {
   const warna = useWarnaMochi();
+  const faceless = useFaceless();
   const g = warna.garis;
   const napas = 1 + Math.sin(f / 30) * 0.035;
   return (
@@ -50,10 +115,10 @@ const MochiTidur: React.FC<{ f: number }> = ({ f }) => {
         <path d="M100 328 L98 282 L72 308 Z" fill={warna.mochi} stroke={warna.mochiBelang} strokeWidth={3} strokeLinejoin="round" />
         <ellipse cx={68} cy={340} rx={50} ry={40} fill={warna.mochi} stroke={warna.mochiBelang} strokeWidth={3} />
         <ellipse cx={68} cy={358} rx={22} ry={13} fill={warna.mochiPerut} />
-        <path d="M44 340 q9 5 18 0 M76 340 q9 5 18 0" stroke={g} strokeWidth={4} fill="none" strokeLinecap="round" />
+        {faceless ? null : <path d="M44 340 q9 5 18 0 M76 340 q9 5 18 0" stroke={g} strokeWidth={4} fill="none" strokeLinecap="round" />}
         <ellipse cx={36} cy={352} rx={7} ry={4} fill={warna.pipi} opacity={0.5} />
         <ellipse cx={100} cy={352} rx={7} ry={4} fill={warna.pipi} opacity={0.5} />
-        <path d="M63 352 L73 352 L68 358 Z" fill="#C0605A" />
+        {faceless ? null : <path d="M63 352 L73 352 L68 358 Z" fill="#C0605A" />}
       </g>
       {/* Zzz melayang naik */}
       {[0, 1, 2].map((i) => {
@@ -108,10 +173,139 @@ const LickingTongue: React.FC<{ f: number }> = ({ f }) => {
   return <ellipse cx={124} cy={264 + out * 6} rx={7} ry={3 + out * 7} fill="#F28C9A" stroke="#C0605A" strokeWidth={1.5} />;
 };
 
-export const Mochi: React.FC<RigProps> = (r) => {
+/** Mochi hopping behind the sofa (drawn in front by CharacterFigure); once there only its tail pokes up. */
+const MochiBehindSofa: React.FC<RigProps> = (r) => {
   const warna = useWarnaMochi();
+  const elapsed = r.actionFrames ?? 0;
+  const hop = sofaHop(elapsed);
+  if (hop.hidden) return <PokingTail f={r.f} elapsed={elapsed} colors={{ fur: warna.mochi, stripe: warna.mochiBelang, tip: warna.mochiPerut }} />;
+  return (
+    <g transform={`translate(${hop.x} ${-hop.lift})`}>
+      <Mochi {...r} action={undefined} />
+    </g>
+  );
+};
+
+export const Mochi: React.FC<RigProps & MochiPoseProps> = (r) => {
+  const warna = useWarnaMochi();
+  const faceless = useFaceless();
   const { f, expression, tutup } = r;
   if (r.action === 'sleeping') return <MochiTidur f={f} />;
+  if (r.action === 'hiding-under-sofa') {
+    return (
+      <MochiUnderSofa
+        f={f}
+        elapsed={r.actionFrames ?? 0}
+        fur={warna.mochi}
+        stripe={warna.mochiBelang}
+        renderMochi={(step) => <Mochi {...r} action={undefined} jalan={step} lihatX={-1} />}
+      />
+    );
+  }
+  if (r.action === 'hiding-behind-sofa') return <MochiBehindSofa {...r} />;
+  if (r.action === 'dashing-under-desk') {
+    return (
+      <MochiUnderDesk
+        elapsed={r.actionFrames ?? 0}
+        renderMochi={(pose) => (
+          <Mochi
+            {...r}
+            action={undefined}
+            jalan={pose.step}
+            lihatX={pose.lookX}
+            expression={pose.startled ? 'surprised' : expression}
+            headBowPx={pose.headBowPx}
+            headTiltDeg={pose.headTiltDeg}
+          />
+        )}
+      />
+    );
+  }
+  if (r.action === 'covering-head-with-paws') {
+    const colors = { fur: warna.mochi, stripe: warna.mochiBelang, belly: warna.mochiPerut, cheek: warna.pipi, line: warna.garis };
+    return <MochiCoveringHead f={f} elapsed={r.actionFrames ?? 0} colors={colors} faceless={faceless} />;
+  }
+  if (r.action === 'hiding-behind-pillow') {
+    return (
+      <MochiBehindPillow
+        f={f}
+        elapsed={r.actionFrames ?? 0}
+        colors={{ fur: warna.mochi, stripe: warna.mochiBelang, tip: warna.mochiPerut }}
+        renderMochi={(step) => <Mochi {...r} action={undefined} jalan={step} />}
+      />
+    );
+  }
+  if (r.action === 'jumping-over-puddle') {
+    return (
+      <MochiOverPuddle
+        f={f}
+        elapsed={r.actionFrames ?? 0}
+        renderMochi={(pose, tailWagDeg) => (
+          <Mochi {...r} action={undefined} jalan={pose.step} lihatX={pose.lookX} headTiltDeg={pose.headTiltDeg} tailWagDeg={tailWagDeg} />
+        )}
+      />
+    );
+  }
+  if (r.action === 'falling-into-puddle') {
+    return (
+      <MochiIntoPuddle
+        f={f}
+        elapsed={r.actionFrames ?? 0}
+        renderMochi={(pose) => (
+          <Mochi
+            {...r}
+            action={undefined}
+            jalan={null}
+            lihatX={pose.lookX}
+            expression={pose.startled ? 'surprised' : expression}
+            tailWagDeg={pose.tiltDeg * SHAKE_TAIL_FOLLOW}
+          />
+        )}
+      />
+    );
+  }
+  if (r.action === 'wandering-lost') {
+    return (
+      <MochiWanderingLost
+        elapsed={r.actionFrames ?? 0}
+        renderMochi={(pose) => (
+          <Mochi {...r} action={undefined} expression="sad" jalan={pose.step} lihatX={pose.lookX} headTiltDeg={pose.headTiltDeg} />
+        )}
+      />
+    );
+  }
+  if (r.action === 'chasing-leaf-over-fence') {
+    return <MochiOverFence elapsed={r.actionFrames ?? 0} renderMochi={(step) => <Mochi {...r} action={undefined} jalan={step} lihatX={1} />} />;
+  }
+  if (r.action === 'sneezing-and-rolling') {
+    return (
+      <MochiSneezingAndRolling
+        elapsed={r.actionFrames ?? 0}
+        renderMochi={(pose) => (
+          <Mochi
+            {...r}
+            action={undefined}
+            jalan={null}
+            tutup={pose.eyesShut ? 1 : tutup}
+            expression={pose.sneezing ? 'surprised' : expression}
+            headBowPx={pose.headBowPx}
+            headTiltDeg={pose.headTiltDeg}
+          />
+        )}
+      />
+    );
+  }
+  if (r.action === 'pawing-at-tv-screen') {
+    return (
+      <MochiPawingAtTv
+        f={f}
+        elapsed={r.actionFrames ?? 0}
+        renderMochi={(pose) => (
+          <Mochi {...r} action={undefined} jalan={null} lihatX={-1} frontPaw={pose.paw} headTiltDeg={pose.headTiltDeg} />
+        )}
+      />
+    );
+  }
   const main = r.action === 'playing';
   const g = warna.garis;
   const kaget = expression === 'surprised';
@@ -123,33 +317,56 @@ export const Mochi: React.FC<RigProps> = (r) => {
     const t = f % 90;
     return random(Math.floor(f / 90) + s) > 0.5 && t < 8 ? Math.sin((t / 8) * Math.PI) * 14 : 0;
   };
-  const miring = noiseS(f / 40, r.seed) * 6 + (expression === 'thinking' ? 12 : 0);
+  const miring = noiseS(f / 40, r.seed) * 6 + (expression === 'thinking' ? 12 : 0) + (r.headTiltDeg ?? 0);
   // sesekali melompat kecil kalau senang
-  const lompat = senang ? -Math.max(0, Math.sin(f / 12)) * 10 : 0;
-  const mataBuka = tutup < 0.9;
+  // (except on the swing, where it stays seated)
+  const onSwing = r.action === 'sitting-on-swing';
+  // drinking from the bowl: walks in, bows to the water and laps it, eyes shut (no happy hops meanwhile)
+  const drinking = r.action === 'drinking-from-bowl';
+  const happyHop = senang && !onSwing && !drinking ? -Math.max(0, Math.sin(f / 12)) * 10 : 0;
+  const grooming = r.action === 'grooming-tail';
+  const elapsed = r.actionFrames ?? 0;
+  // chasing the leaf: small soft hops, the front paw swiping up at the leaf on its left
+  const chasing = r.action === 'chasing-leaf';
+  const lompat = chasing ? -leafHop(elapsed) : happyHop;
+  // grooming: content half-shut eyes while licking, open while glancing at Mamas
+  const mataBuka = tutup < 0.9 && (!grooming || eyesOpen(elapsed)) && !(drinking && eyesShutWhileDrinking(elapsed));
+  const step = drinking ? walkStep(elapsed) : r.jalan;
+  const head = actionHead(r.action, elapsed);
+  const pushing = r.action === 'pushing-toy-car';
+  // pushing the toy car: the front paw pats the car, the eyes follow it to the sofa on the left
+  const paw = r.frontPaw ?? actionPaw(r.action, elapsed);
+  const lookX = pushing || chasing ? -1 : r.lihatX;
 
-  return (
+  const body = (
     <g transform={`translate(0 ${lompat})`}>
       {main ? r.heldItem === 'ball' ? <BolaMochi f={f} /> : <GulunganBenang f={f} /> : null}
-      <path d={jalurEkor(f, kaget || senang)} stroke={warna.mochiBelang} strokeWidth={kaget ? 30 : 24} fill="none" strokeLinecap="round" strokeLinejoin="round" />
-      <path d={jalurEkor(f, kaget || senang)} stroke={warna.mochi} strokeWidth={kaget ? 24 : 18} fill="none" strokeLinecap="round" strokeLinejoin="round" />
+      {onSwing ? <SwingTail f={f} colors={{ fur: warna.mochi, stripe: warna.mochiBelang }} /> : null}
+      {grooming || onSwing ? null : (
+        <g transform={`rotate(${actionTailWag(r.action, elapsed, r.tailWagDeg)} ${TAIL_BASE_X} ${TAIL_BASE_Y})`}>
+          <path d={jalurEkor(f, kaget || senang)} stroke={warna.mochiBelang} strokeWidth={kaget ? 30 : 24} fill="none" strokeLinecap="round" strokeLinejoin="round" />
+          <path d={jalurEkor(f, kaget || senang)} stroke={warna.mochi} strokeWidth={kaget ? 24 : 18} fill="none" strokeLinecap="round" strokeLinejoin="round" />
+        </g>
+      )}
       <g transform={`translate(120 380) scale(${mengembang} ${napas * mengembang}) translate(-120 -380)`}>
         <ellipse cx={120} cy={326} rx={72} ry={58} fill={warna.mochi} stroke={warna.mochiBelang} strokeWidth={3} />
         <ellipse cx={120} cy={342} rx={40} ry={36} fill={warna.mochiPerut} />
         <path d="M70 300 Q78 296 82 306 M66 322 Q74 318 78 328 M170 300 Q162 296 158 306" stroke={warna.mochiBelang} strokeWidth={5} fill="none" strokeLinecap="round" />
-        <ellipse
-          cx={88 - (main ? Math.max(0, Math.sin(f / 6)) * 22 : 0)}
-          cy={378 - (r.jalan !== null ? Math.max(0, Math.sin(r.jalan)) * 8 : 0) - (main ? Math.max(0, Math.sin(f / 6)) * 26 : 0)}
+        {grooming ? null : <ellipse
+          cx={88 - (main ? Math.max(0, Math.sin(f / 6)) * 22 : 0) + paw.dx}
+          cy={378 - (step !== null ? Math.max(0, Math.sin(step)) * 8 : 0) - (main ? Math.max(0, Math.sin(f / 6)) * 26 : 0) - paw.lift}
           rx={20}
           ry={11}
           fill={warna.mochi}
           stroke={warna.mochiBelang}
           strokeWidth={3}
-        />
-        <ellipse cx={152} cy={378 - (r.jalan !== null ? Math.max(0, -Math.sin(r.jalan)) * 8 : 0)} rx={20} ry={11} fill={warna.mochi} stroke={warna.mochiBelang} strokeWidth={3} />
+        />}
+        <ellipse cx={152} cy={378 - (step !== null ? Math.max(0, -Math.sin(step)) * 8 : 0)} rx={20} ry={11} fill={warna.mochi} stroke={warna.mochiBelang} strokeWidth={3} />
       </g>
+      {grooming ? <GroomedTail elapsed={elapsed} colors={{ fur: warna.mochi, stripe: warna.mochiBelang }} /> : null}
 
-      {/* kepala */}
+      {/* kepala (bowed and tilted to the tail while grooming) */}
+      <g transform={`translate(0 ${head.bow + (r.headBowPx ?? 0)}) rotate(${head.tilt} 120 300)`}>
       <g transform={`rotate(${miring} 120 270)`}>
         <g transform={`rotate(${-kedut(1)} 84 196)`}>
           <path d="M62 222 L70 158 L110 194 Z" fill={warna.mochi} stroke={warna.mochiBelang} strokeWidth={3} strokeLinejoin="round" />
@@ -162,6 +379,8 @@ export const Mochi: React.FC<RigProps> = (r) => {
         <ellipse cx={120} cy={232} rx={66} ry={55} fill={warna.mochi} stroke={warna.mochiBelang} strokeWidth={3} />
         <path d="M100 184 L106 204 M120 180 L120 202 M140 184 L134 204" stroke={warna.mochiBelang} strokeWidth={6} strokeLinecap="round" />
         <ellipse cx={120} cy={258} rx={30} ry={18} fill={warna.mochiPerut} />
+        {faceless ? null : (
+          <>
         {senang && mataBuka ? (
           <>
             <path d="M86 234 q12 -14 24 0" stroke={g} strokeWidth={5} fill="none" strokeLinecap="round" />
@@ -172,7 +391,7 @@ export const Mochi: React.FC<RigProps> = (r) => {
             {[98, 142].map((x) => (
               <g key={x}>
                 <ellipse cx={x} cy={230} rx={kaget ? 13 : 11} ry={kaget ? 15 : 13} fill="#2E2626" />
-                <ellipse cx={x + (main ? -4 : r.lihatX * 3)} cy={main ? 236 : 232} rx={kaget ? 4 : 7} ry={kaget ? 10 : 11} fill="#1A1414" />
+                <ellipse cx={x + (main ? -4 : lookX * 3)} cy={main ? 236 : 232} rx={kaget ? 4 : 7} ry={kaget ? 10 : 11} fill="#1A1414" />
                 <circle cx={x + 4} cy={224} r={4} fill="#fff" />
                 <circle cx={x - 4} cy={236} r={1.8} fill="#fff" />
               </g>
@@ -184,8 +403,13 @@ export const Mochi: React.FC<RigProps> = (r) => {
             <path d="M132 232 q10 5 20 0" stroke={g} strokeWidth={4} fill="none" strokeLinecap="round" />
           </>
         )}
+          </>
+        )}
         <ellipse cx={80} cy={252} rx={9} ry={5} fill={warna.pipi} opacity={0.5} />
         <ellipse cx={160} cy={252} rx={9} ry={5} fill={warna.pipi} opacity={0.5} />
+        {/* faceless: no nose, mouth or whiskers either */}
+        {faceless ? null : (
+          <>
         <path d="M114 250 L126 250 L120 257 Z" fill="#C0605A" />
         {kaget ? (
           <ellipse cx={120} cy={266} rx={5} ry={6} fill="#8A3434" />
@@ -194,7 +418,16 @@ export const Mochi: React.FC<RigProps> = (r) => {
         )}
         <path d="M70 252 L38 245 M70 261 L40 265 M170 252 L202 245 M170 261 L200 265" stroke={g} strokeWidth={2.5} strokeLinecap="round" />
         {r.action === 'licking' ? <LickingTongue f={f} /> : null}
+        {grooming ? <GroomingTongue elapsed={elapsed} /> : null}
+        {drinking ? <DrinkingTongue elapsed={elapsed} /> : null}
+          </>
+        )}
+      </g>
       </g>
     </g>
   );
+  if (chasing) return <MochiChasingLeaf elapsed={elapsed}>{body}</MochiChasingLeaf>;
+  if (drinking) return <MochiDrinkingFromBowl elapsed={elapsed}>{body}</MochiDrinkingFromBowl>;
+  if (onSwing) return <MochiOnSwing elapsed={elapsed}>{body}</MochiOnSwing>;
+  return pushing ? <MochiPushingToyCar elapsed={elapsed} renderMochi={() => body} /> : body;
 };

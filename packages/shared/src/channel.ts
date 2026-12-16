@@ -6,9 +6,10 @@ import {
   CHARACTERS,
   DEFAULT_CHARACTER_LOOKS,
   DEFAULT_CHARACTER_PROFILES,
+  DEFAULT_FACE_STYLE,
   SPEAKERS,
 } from './constants.ts';
-import type { Action, AppConfig, Background, Character, CharacterLooks, CharacterProfile, Episode, Evidence, RecordingMode, Scene, Speaker, VisualStyle } from './types.ts';
+import type { Action, AppConfig, Background, Character, CharacterLooks, CharacterProfile, Episode, FaceStyle, Evidence, RecordingMode, Scene, Speaker, VisualStyle } from './types.ts';
 
 export function characterProfile(cfg: AppConfig, id: Speaker): CharacterProfile {
   const own = cfg.characters?.[id];
@@ -22,6 +23,11 @@ export function speakerNames(cfg: AppConfig): Record<Speaker, string> {
 }
 
 /** Character colors with the owner's overrides applied on top of the defaults. */
+/** How the channel draws faces: the owner's choice, else faceless. */
+export function faceStyleOf(cfg: AppConfig): FaceStyle {
+  return cfg.faceStyle ?? DEFAULT_FACE_STYLE;
+}
+
 export function characterLooks(cfg: AppConfig): Required<{ [K in keyof CharacterLooks]-?: Required<NonNullable<CharacterLooks[K]>> }> {
   const own = cfg.characterLooks ?? {};
   return {
@@ -80,8 +86,39 @@ const ARABIC_WORDS =
 const INDONESIAN_WORDS =
   /\b(yuk|ayo|mari|artinya|supaya|agar|kita|kami|adik|berdoa|baca|bacalah|kata|yang|dan|untuk|aku|kamu|tunjukilah|lindungilah|ampunilah|berilah|jangan|dengan|tidak|ini|itu|sebelum|sesudah|setelah|mamas|ibu)\b/gi;
 
+/**
+ * Honorifics said after a name inside an Indonesian sentence ("Rasulullah shallallāhu 'alaihi wa sallam",
+ * "Allah subhānahu wa ta'ālā"). They are part of everyday speech, not a recitation to be recorded, so the
+ * AI voice may read them. Each phrase lists its words as spelling variants.
+ */
+const HONORIFIC_PHRASES: string[][][] = [
+  [['shallallahu', 'shalallahu', 'shollallahu', 'sallallahu', 'salallahu'], ['alaihi'], ['wa'], ['sallam', 'salam']],
+  [['subhanahu'], ['wa'], ['taala']],
+  [['radhiyallahu', 'radiyallahu'], ['anhuma', 'anhum', 'anhu', 'anha']],
+  [['alaihis', 'alaihi'], ['salam', 'sallam']],
+];
+
+/** Apostrophes and combining marks that may sit between the letters of a transliterated word. */
+const LETTER_GAP = String.raw`[\p{M}'‘’ʿʾ]*`;
+
+/** A word matched letter by letter, whatever marks or apostrophes the transliteration adds. */
+const looseWord = (word: string) => [...word].map((letter) => letter + LETTER_GAP).join('');
+
+const HONORIFICS = new RegExp(
+  HONORIFIC_PHRASES.map(
+    (phrase) => String.raw`(?<!\p{L})` + phrase.map((variants) => `(?:${variants.map(looseWord).join('|')})`).join(String.raw`[\s'‘’ʿʾ-]*`) + String.raw`(?![\p{L}\p{M}])`,
+  ).join('|'),
+  'giu',
+);
+
+/** The text without honorifics; decomposed first so marked letters (ā = a + mark) match the plain spelling. */
+function withoutHonorifics(text: string): string {
+  return text.normalize('NFD').replace(HONORIFICS, ' ').normalize('NFC');
+}
+
 function hasArabicRecitation(text: string): boolean {
-  return ARABIC_MARKS.test(text) || (text.match(ARABIC_WORDS)?.length ?? 0) >= 2;
+  const spoken = withoutHonorifics(text);
+  return ARABIC_MARKS.test(spoken) || (spoken.match(ARABIC_WORDS)?.length ?? 0) >= 2;
 }
 
 const indonesianWords = (text: string) => text.match(INDONESIAN_WORDS)?.length ?? 0;
@@ -169,14 +206,70 @@ const ACTION_PERFORMERS: Partial<Record<Action, readonly Character[]>> = {
   // Mochi walks up to a child; a child or Mother walks up to the first other person in the scene
   approaching: ['mochi', 'mamas', 'mother', 'friend'],
   licking: ['mochi'],
+  'hiding-behind-sofa': ['mochi'],
+  'hiding-behind-pillow': ['mochi'],
+  'grooming-tail': ['mochi'],
+  'pushing-toy-car': ['mochi'],
+  'sitting-on-swing': ['mochi'],
+  'chasing-leaf': ['mochi'],
+  'drinking-from-bowl': ['mochi'],
+  'falling-into-puddle': ['mochi'],
+  'chasing-leaf-over-fence': ['mochi'],
+  'sneezing-and-rolling': ['mochi'],
+  'wandering-lost': ['mochi'],
+  'pawing-at-tv-screen': ['mochi'],
+  'dashing-under-desk': ['mochi'],
+  'covering-head-with-paws': ['mochi'],
   playing: ['mamas', 'mother', 'mochi', 'friend'],
   'wearing-backpack': CHILDREN,
   'hugging-knees': CHILDREN,
   'carrying-cat': CHILDREN,
   craving: CHILDREN,
   'hiding-under-blanket': CHILDREN,
+  'blocks-collapsing': CHILDREN,
   startled: ['mamas', 'mother', 'mochi', 'friend'],
+  'scratching-head': ['mamas'],
+  'sleeping-in-bed': ['mamas'],
+  'falling-asleep': ['mamas'],
+  'rolling-in-bed': ['mamas'],
+  'stacking-blocks': ['mamas'],
+  'doing-wudhu': ['mamas'],
+  'kicking-ball': ['mamas'],
+  'pointing-at-bee': ['mamas'],
+  'lying-on-right-side': ['mamas'],
+  'praying-hastily': ['mamas'],
+  'performing-salah': CHILDREN,
+  'shaking-pillow': ['mamas'],
+  'pointing-at-sky': ['mamas'],
+  'waving-goodbye': ['mamas'],
+  // Mother is drawn inside Mamas's picture, kneeling beside the desk
+  'ducking-under-desk': ['mamas'],
+  swinging: ['friend'],
+  'stomping-arms-crossed': ['mamas'],
+  'pushing-swing': ['mamas'],
+  'drawing-with-crayon': ['mamas'],
+  'writing-schedule': ['mamas'],
+  'gripping-swing-rope': ['mamas'],
+  'shaking-hands': ['mamas'],
+  'lifting-water-dipper': ['mamas'],
+  'yawning-wide': ['mamas'],
+  'watching-tv-hugging-pillow': ['mamas'],
+  'peeking-into-box-sneakily': ['mamas'],
+  'knocking-door': ['mamas'],
+  'catching-falling-cake': ['mamas'],
+  'brushing-teeth': ['mamas'],
+  'putting-toys-in-box': ['mamas'],
+  // Ali is drawn inside Mamas's picture, on the other rope
+  'tugging-swing-rope': ['mamas'],
+  'covering-mouth-with-hand': ['mother', 'mamas'],
+  'hiding-under-sofa': ['mochi'],
+  'jumping-over-puddle': ['mochi'],
   hugging: ['mother'],
+  'turning-on-flashlight': ['mother'],
+  'drying-face-with-towel': ['mother'],
+  'holding-shoulders': ['mother'],
+  'lifting-plate-carefully': ['mother'],
+  'shaking-blanket': ['mamas', 'mother'],
 };
 
 /** Actions only the cat can do (curl up asleep, circle someone's legs, fall off the bed, come closer, lick). */

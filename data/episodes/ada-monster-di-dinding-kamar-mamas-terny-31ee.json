@@ -1,0 +1,654 @@
+{
+  "id": "ada-monster-di-dinding-kamar-mamas-terny-31ee",
+  "created": "2026-12-08T08:16:52.279Z",
+  "modified": "2026-12-14T13:53:05.806Z",
+  "status": "scheduled",
+  "idea": {
+    "title": "Ada Monster di Dinding Kamar Mamas! Ternyata Bayangan Ciptaan Allah",
+    "series": "kisah-sebelum-tidur",
+    "age": "4-6",
+    "moralMessage": "Bayangan bukan monster. Bayangan adalah ciptaan Allah yang diatur bersama cahaya, jadi kita tidak perlu takut. Ingat Allah dan tenangkan hati.",
+    "format": "short",
+    "reason": "Tema takut malam paling kuat di kedua platform. Shorts Takut Gelap ditonton rata-rata 94% (4.763 views, 22 sub), dan Reels 'Takut Sendirian' menjadi teratas di Facebook (72 views, 5× lipat Reels lain). Video kompetitor 'Adik Takut Tidur Sendirian' meraih ±6,6 rb views/hari. Sudut 'bayangan' belum ada di pipeline. Ceritanya: bayangan seram ternyata bayangan Mochi kena lampu tidur. Ibu lalu membacakan arti QS Al-Furqan 45 tentang Allah yang memanjangkan bayang-bayang. Latar: bedroom-night.",
+    "references": [
+      "QS Al-Furqan (25): 45–46",
+      "https://www.youtube.com/watch?v=eTrw9c43wpg (Adik Takut Tidur Sendirian, ±6,6 rb views/hari)",
+      "Statistik kita: 'Takut Gelap? Ingat Allah Tidak Pernah Tidur' 94% ditonton",
+      "Facebook: 'Takut Sendirian? Ingat La Tahzan' 72 views (Reels teratas)"
+    ],
+    "hook": "Ada monster besar di dinding kamar Mamas!"
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-12-08T08:16:52.279Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-08T08:20:07.667Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-08T08:20:14.868Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-08T08:20:47.216Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-08T08:20:47.968Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-08T08:21:28.276Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-08T08:21:29.253Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-08T08:21:53.415Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-08T08:21:54.265Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-08T08:22:20.544Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-08T08:22:21.069Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-10T10:18:37.145Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 4 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-10T10:18:40.840Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-10T10:18:41.734Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-10T10:18:53.939Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-10T10:18:58.630Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-10T10:18:59.060Z",
+      "by": "sutradara",
+      "message": "Adegan 1 butuh aksi baru \"casting-tail-shadow\" (Mochi duduk di depan lampu tidur sambil mengibaskan ekornya pelan; bayangan besar Mochi bertelinga runcing tampak di dinding kamar dan ekor bayangannya ikut bergoyang.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-10T10:18:59.061Z",
+      "by": "sutradara",
+      "message": "Adegan 3 butuh aksi baru \"casting-tail-shadow\" (Mochi duduk di depan lampu tidur sambil mengibaskan ekornya pelan; bayangan besar Mochi bertelinga runcing tampak di dinding kamar dan ekor bayangannya ikut bergoyang.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-10T10:18:59.061Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-10T10:22:59.258Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-10T10:23:00.217Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 4 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-10T10:23:11.599Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/4)"
+    },
+    {
+      "time": "2026-12-10T10:23:44.976Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/4)"
+    },
+    {
+      "time": "2026-12-10T10:24:16.910Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/4)"
+    },
+    {
+      "time": "2026-12-10T10:25:19.230Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (4/4)"
+    },
+    {
+      "time": "2026-12-10T10:25:19.231Z",
+      "by": "pengisi-suara",
+      "message": "4 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-12-11T02:38:41.812Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-11T02:38:42.601Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-11T02:39:34.515Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-11T02:47:05.208Z",
+      "by": "pemilik",
+      "message": "Nada suara AI adegan 1 (seram) dan 2 (ketakutan) diubah; suara AI-nya dibuat ulang"
+    },
+    {
+      "time": "2026-12-11T02:47:05.209Z",
+      "by": "pemilik",
+      "message": "Suara AI adegan 1 dan 2 dibuat ulang dengan nada baru"
+    },
+    {
+      "time": "2026-12-11T02:47:11.732Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 2 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-11T02:47:12.144Z",
+      "by": "pengisi-suara",
+      "message": "0 adegan diisi suara AI · berhenti: Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi hari ini pukul 15.00 WIB (±5 jam 13 menit lagi) · rekam sendiri adegan 1, 2"
+    },
+    {
+      "time": "2026-12-12T01:32:22.651Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-12T01:32:23.396Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 2 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-12T01:32:27.934Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/2)"
+    },
+    {
+      "time": "2026-12-12T01:32:33.073Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/2)"
+    },
+    {
+      "time": "2026-12-12T01:32:33.073Z",
+      "by": "pengisi-suara",
+      "message": "2 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-12-12T01:33:59.726Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 1 diupload"
+    },
+    {
+      "time": "2026-12-12T01:35:55.467Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 2 diupload"
+    },
+    {
+      "time": "2026-12-12T01:36:53.136Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 1 diupload"
+    },
+    {
+      "time": "2026-12-12T01:37:17.081Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-12T01:37:18.071Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-12T01:37:55.680Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-14T13:52:37.088Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-15 12:00"
+    },
+    {
+      "time": "2026-12-14T13:52:38.003Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-14T13:52:51.841Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-12-14T13:52:51.842Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-15T05:00:00.000Z"
+    },
+    {
+      "time": "2026-12-14T13:52:51.844Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-12-14T13:53:05.806Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-12-15T05:00:00.000Z: https://www.facebook.com/reel/1138204519027980"
+    }
+  ],
+  "statusNote": "Terjadwal tayang 2026-12-15T05:00:00.000Z",
+  "script": {
+    "title": "Ada Monster di Dinding Kamar Mamas! Ternyata Bayangan Ciptaan Allah",
+    "summary": "Shorts (58 kata, 4 scene, latar bedroom-night). Kalimat pertama langsung menjadi hook: ada \"monster\" di dinding kamar Mamas. Mamas ketakutan, lalu Ibu menunjukkan bahwa itu bayangan Mochi yang terkena lampu tidur. Mochi menggoyangkan ekor, dan \"monsternya\" ikut bergoyang. Itu momen lucunya, sekaligus menyambung dengan teriakan Mamas \"Ekornya bergoyang!\". Penutupnya: bayangan adalah ciptaan Allah yang diatur-Nya (QS Al-Furqan: 45), jadi tidak perlu takut. Ingat Allah agar hati tenang (QS Ar-Ra'd: 28). Kedua sumber disebut di narasi dan juga muncul sebagai teks layar. Naskah tidak berisi bacaan Arab. Semua arahan visual menjaga tokoh tetap tanpa wajah.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Ada monster besar di dinding kamar Mamas!",
+        "visualDirection": "Kamar malam (bedroom-night) yang temaram. Bayangan besar bertelinga runcing tampak di dinding, dan Mamas bersembunyi di balik selimut."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ibuuu! Monsternya bertelinga runcing! Ekornya bergoyang!",
+        "visualDirection": "Mamas menarik selimut sampai menutupi kepala, hanya tangannya yang menunjuk dinding. Ibu masuk kamar dengan tenang."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Lihat, Mas. Itu bayangan Mochi, kena lampu tidur. Mochi goyang ekor, monsternya ikut goyang!",
+        "visualDirection": "Ibu menunjuk Mochi yang duduk di depan lampu tidur sambil menggoyangkan ekor, dan bayangan ekor di dinding ikut bergoyang. Bahu Mamas turun karena lega, lalu ia membuka selimut dan bertepuk tangan kecil."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Bayangan itu ciptaan Allah, Mas. Allah yang mengatur bayang-bayang. Ada di surat Al-Furqan, ayat 45. Bayangan bukan monster, tidak perlu takut. Ingat Allah, hati jadi tenang. Segala sesuatu di bumi dan langit tidak akan berbahaya, apabila kita selalu berlindung dan berdoa ke Allah.",
+        "visualDirection": "Ibu mengusap kepala Mamas yang sudah berbaring tenang, Mochi meringkuk di kaki kasur, dan bayangan lembut di dinding terlihat ramah. Teks layar 'QS Al-Furqan: 45' muncul saat ayat itu disebut, lalu 'QS Ar-Ra'd: 28' muncul di akhir."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "أَلَمْ تَرَ إِلَىٰ رَبِّكَ كَيْفَ مَدَّ الظِّلَّ وَلَوْ شَاءَ لَجَعَلَهُ سَاكِنًا ثُمَّ جَعَلْنَا الشَّمْسَ عَلَيْهِ دَلِيلًا",
+        "latin": "Alam tara ilā rabbika kaifa maddaẓ-ẓilla, wa lau syā'a laja'alahū sākinā, ṡumma ja'alnasy-syamsa 'alaihi dalīlā",
+        "translation": "Tidakkah engkau memperhatikan (penciptaan) Tuhanmu, bagaimana Dia memanjangkan (dan memendekkan) bayang-bayang; dan sekiranya Dia menghendaki niscaya Dia menjadikannya (bayang-bayang itu) tetap, kemudian Kami jadikan matahari sebagai petunjuk atas bayang-bayang itu.",
+        "source": "QS Al-Furqan (25): 45"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "الَّذِينَ آمَنُوا وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ اللَّهِ ۗ أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ",
+        "latin": "Allażīna āmanū wa taṭma'innu qulūbuhum biżikrillāh, alā biżikrillāhi taṭma'innul-qulūb",
+        "translation": "(Yaitu) orang-orang yang beriman dan hati mereka menjadi tenteram dengan mengingat Allah. Ingatlah, hanya dengan mengingat Allah hati menjadi tenteram.",
+        "source": "QS Ar-Ra'd (13): 28"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Lolos. Saya menghitung naskahnya 58 kata (≤65), jadi angka 59 di brief tidak tepat. Isinya satu konsep: bayangan itu ciptaan Allah, jadi tidak perlu takut. Tidak ada bacaan Arab, jadi aturan pemisahan scene dan pembicara mamas tidak berlaku.",
+      "Hook di scene 1 cuma 7 kata dan langsung bikin penasaran. Jawabannya sudah muncul di scene 3, bukan disimpan sampai akhir. Jadi judul dan hook-nya bukan clickbait.",
+      "Syariat aman: tidak ada visualisasi Nabi, sahabat, atau malaikat. Kedua dalil punya sumber yang jelas, yaitu surat dan nomor ayat. Ucapan 'Allah yang mengatur bayang-bayang' adalah ringkasan wajar dari QS Al-Furqan: 45.",
+      "Saran opsional (tidak wajib): scene 4 lumayan padat untuk usia 4–6 (32 kata, dua dalil). Supaya 'ingat Allah' terasa nyata, ajarkan satu tindakan yang konkret. Contohnya ganti kalimat 'Ingat Allah, hati jadi tenang.' dengan 'Kalau takut, ucapkan: Allah. Hati jadi tenang.' Jumlah kata tetap sama.",
+      "Saran opsional: di scene 2 Mamas sudah menyebut 'Ekornya bergoyang!', padahal di scene 1 bayangan ekornya belum terlihat. Tambahkan arahan visual di scene 1: 'bayangan ekor panjang bergoyang pelan di dinding'. Dengan begitu dialognya cocok dengan gambar, dan payoff di scene 3 lebih terasa.",
+      "Visual: buat bayangan 'monster' di scene 1 yang samar dan lucu, jangan seram (tanpa taring, tanpa mata menyala, tanpa efek suara mengagetkan). Tujuannya supaya tidak menakut-nakuti balita."
+    ],
+    "humanCheck": [
+      "Dalil 1 — QS Al-Furqan (25): 45. Tolong cocokkan teks Arab 'أَلَمْ تَرَ إِلَىٰ رَبِّكَ كَيْفَ مَدَّ الظِّلَّ وَلَوْ شَاءَ لَجَعَلَهُ سَاكِنًا ثُمَّ جَعَلْنَا الشَّمْسَ عَلَيْهِ دَلِيلًا' dengan mushaf. Cek juga terjemahnya dengan Terjemah Kemenag. Ujung frasa 'sebagai petunjuk atas bayang-bayang itu' mungkin sedikit berbeda dari redaksi resmi.",
+      "Dalil 2 — QS Ar-Ra'd (13): 28. Tolong cocokkan teks Arab 'الَّذِينَ آمَنُوا وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ اللَّهِ ۗ أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ' dan terjemah Kemenag-nya.",
+      "Ayat Al-Furqan: 45 berbicara tentang bayangan yang terjadi karena matahari, sedangkan di cerita bayangannya muncul karena lampu tidur. Tolong pastikan Anda nyaman dengan perluasan makna ini: semua bayangan terjadi karena aturan (sunnatullah) Allah. Menurut saya ini wajar untuk anak, tapi tetap perlu persetujuan Anda.",
+      "Cek hasil visual akhir: semua tokoh tanpa wajah, dan bayangan di dinding tidak tampak menyeramkan bagi anak usia 4–6."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Ada monster besar di dinding kamar Mamas!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "surprised",
+      "screenText": "Monster di dinding!",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hiding-under-blanket"
+        },
+        {
+          "character": "mochi",
+          "action": "grooming-tail"
+        }
+      ],
+      "requestedAction": {
+        "name": "casting-tail-shadow",
+        "character": "mochi",
+        "description": "Mochi duduk di depan lampu tidur sambil mengibaskan ekornya pelan; bayangan besar Mochi bertelinga runcing tampak di dinding kamar dan ekor bayangannya ikut bergoyang."
+      },
+      "moods": [
+        {
+          "character": "mochi",
+          "expression": "calm"
+        }
+      ],
+      "voiceTone": "bercerita seram dan misterius, suara sedikit berbisik menegangkan"
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ibuuu! Monsternya bertelinga runcing! Ekornya bergoyang!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "surprised",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hiding-under-blanket"
+        },
+        {
+          "character": "mother",
+          "action": "approaching",
+          "at": "Monsternya"
+        },
+        {
+          "character": "mochi",
+          "action": "grooming-tail"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        },
+        {
+          "character": "mochi",
+          "expression": "calm"
+        }
+      ],
+      "voiceTone": "ketakutan, suara sedikit gemetar dan memanggil ibu dengan cemas"
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Lihat, Mas. Itu bayangan Mochi, kena lampu tidur. Mochi goyang ekor, monsternya ikut goyang!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Bayangan Mochi!",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hiding-under-blanket"
+        },
+        {
+          "character": "mamas",
+          "action": "hugging-knees",
+          "at": "monsternya ikut goyang"
+        },
+        {
+          "character": "mochi",
+          "action": "grooming-tail"
+        }
+      ],
+      "requestedAction": {
+        "name": "casting-tail-shadow",
+        "character": "mochi",
+        "description": "Mochi duduk di depan lampu tidur sambil mengibaskan ekornya pelan; bayangan besar Mochi bertelinga runcing tampak di dinding kamar dan ekor bayangannya ikut bergoyang."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "monsternya ikut goyang"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Bayangan itu ciptaan Allah, Mas. Allah yang mengatur bayang-bayang. Ada di surat Al-Furqan, ayat 45. Bayangan bukan monster, tidak perlu takut. Ingat Allah, hati jadi tenang. Segala sesuatu di bumi dan langit tidak akan berbahaya, apabila kita selalu berlindung dan berdoa ke Allah.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "QS Al-Furqan: 45",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "lying-on-right-side"
+        },
+        {
+          "character": "mamas",
+          "action": "falling-asleep",
+          "at": "Ingat Allah, hati jadi tenang"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        },
+        {
+          "character": "mamas",
+          "expression": "calm",
+          "at": "Ingat Allah, hati jadi tenang"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Ada Monster di Dinding Kamar Mamas? Ternyata Bayangan",
+    "description": "Mamas takut ada monster di dinding kamar, padahal itu cuma bayangan Mochi yang kena lampu tidur. Cerita islami anak sebelum tidur: bayangan itu ciptaan Allah (QS Al-Furqan: 45), dan mengingat Allah membuat hati tenang (QS Ar-Ra'd: 28).\n#Shorts #KisahSebelumTidur #CeritaIslamiAnak",
+    "tags": [
+      "cerita islami anak",
+      "kisah sebelum tidur",
+      "anak takut gelap",
+      "anak takut bayangan",
+      "bayangan ciptaan Allah",
+      "ingat Allah hati tenang",
+      "cerita anak muslim",
+      "dongeng islami anak",
+      "shorts islami anak"
+    ],
+    "thumbnailText": "Monster di Dinding?"
+  },
+  "audioPerScene": [
+    "audio/ada-monster-di-dinding-kamar-mamas-terny-31ee-adegan-1-mxjqv9fy.webm",
+    "audio/ada-monster-di-dinding-kamar-mamas-terny-31ee-adegan-2-mxjqu0y1.webm",
+    "audio/ada-monster-di-dinding-kamar-mamas-terny-31ee-adegan-3-ai-mxhetslo.wav",
+    "audio/ada-monster-di-dinding-kamar-mamas-terny-31ee-adegan-4-ai-mxhev4ot.wav"
+  ],
+  "sceneOffsets": [
+    2.132,
+    2.132,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    false,
+    false,
+    true,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/ada-monster-di-dinding-kamar-mamas-terny-31ee-adegan-1-ai-mxhese7i.wav": "gemini-2.5-flash-preview-tts",
+    "audio/ada-monster-di-dinding-kamar-mamas-terny-31ee-adegan-2-ai-mxhet3yn.wav": "gemini-2.5-flash-preview-tts",
+    "audio/ada-monster-di-dinding-kamar-mamas-terny-31ee-adegan-3-ai-mxhetslo.wav": "gemini-2.5-flash-preview-tts",
+    "audio/ada-monster-di-dinding-kamar-mamas-terny-31ee-adegan-4-ai-mxhev4ot.wav": "gemini-2.5-flash-preview-tts",
+    "audio/ada-monster-di-dinding-kamar-mamas-terny-31ee-adegan-1-ai-mxjqpkt8.wav": "gemini-2.5-flash-preview-tts",
+    "audio/ada-monster-di-dinding-kamar-mamas-terny-31ee-adegan-2-ai-mxjqpos0.wav": "gemini-2.5-flash-preview-tts"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/ada-monster-di-dinding-kamar-mamas-terny-31ee-gabung.wav",
+  "render": {
+    "video": "ada-monster-di-dinding-kamar-mamas-terny-31ee.mp4",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 5.566666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0,
+              "end": 0.829354
+            }
+          ],
+          "seconds": 4.95
+        }
+      },
+      {
+        "start": 5.566666666666666,
+        "duration": 6.233333333333333,
+        "speechAlignment": {
+          "pauses": [],
+          "seconds": 5.66
+        }
+      },
+      {
+        "start": 11.8,
+        "duration": 11.866666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.143667,
+              "end": 1.668958
+            },
+            {
+              "start": 3.372187,
+              "end": 3.953958
+            },
+            {
+              "start": 5.557604,
+              "end": 6.436771
+            },
+            {
+              "start": 8.252208,
+              "end": 9.070917
+            }
+          ],
+          "seconds": 11.25
+        }
+      },
+      {
+        "start": 23.666666666666668,
+        "duration": 32.06666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.993688,
+              "end": 4.743792
+            },
+            {
+              "start": 7.243708,
+              "end": 8.075312
+            },
+            {
+              "start": 11.857417,
+              "end": 12.820417
+            },
+            {
+              "start": 14.530729,
+              "end": 15.131583
+            },
+            {
+              "start": 16.282187,
+              "end": 17.322104
+            },
+            {
+              "start": 18.549833,
+              "end": 18.957333
+            },
+            {
+              "start": 20.362063,
+              "end": 21.257354
+            },
+            {
+              "start": 23.999104,
+              "end": 24.489271
+            },
+            {
+              "start": 25.826313,
+              "end": 26.360729
+            }
+          ],
+          "seconds": 30.48
+        }
+      }
+    ],
+    "time": "2026-12-12T01:37:55.679Z"
+  },
+  "selectedSchedule": "2026-12-15T05:00:00.000Z",
+  "youtube": {
+    "videoId": "YtL0TmLVduQ",
+    "url": "https://www.youtube.com/watch?v=YtL0TmLVduQ",
+    "publishTime": "2026-12-15T05:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
+  },
+  "facebook": {
+    "videoId": "1138204519027980",
+    "url": "https://www.facebook.com/reel/1138204519027980",
+    "kind": "reel",
+    "publishTime": "2026-12-15T05:00:00.000Z",
+    "pageId": "1383005048238430"
+  }
+}

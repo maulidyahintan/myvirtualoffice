@@ -1,0 +1,18 @@
+{
+  "name": "dashing-under-desk",
+  "description": "Mochi terlonjak kaget lalu berlari cepat tapi lembut menyelinap ke kolong meja belajar kayu, meringkuk di bawahnya sambil mengintip keluar; meja belajarnya ikut tergambar.",
+  "characters": [
+    "mochi"
+  ],
+  "scenes": [
+    {
+      "episodeId": "lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55",
+      "scene": 2
+    }
+  ],
+  "status": "approved",
+  "created": "2026-12-07T06:30:43.655Z",
+  "updated": "2026-12-07T13:36:54.352Z",
+  "note": "Sudah digabung ke proyek dan siap dipakai Sutradara.",
+  "sample": "aksi-dashing-under-desk.mp4"
+}

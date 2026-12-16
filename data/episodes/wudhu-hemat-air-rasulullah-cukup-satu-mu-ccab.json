@@ -1,7 +1,7 @@
 {
   "id": "wudhu-hemat-air-rasulullah-cukup-satu-mu-ccab",
   "created": "2026-11-10T00:30:50.098Z",
-  "modified": "2026-11-13T03:50:29.565Z",
+  "modified": "2026-12-16T04:47:42.431Z",
   "status": "scheduled",
   "idea": {
     "title": "Wudhu Hemat Air: Rasulullah ﷺ Cukup Satu Mud",
@@ -264,5 +264,36 @@
     "kind": "reel",
     "publishTime": "2026-11-13T05:00:00.000Z",
     "pageId": "1383005048238430"
+  },
+  "retention": {
+    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "videoId": "t9WCvIFUCUY",
+    "videoSeconds": 53,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 1.5,
+        "end": 8.733333333333334,
+        "audienceStart": 0.778588679245283,
+        "audienceEnd": 0.16811823899371062,
+        "leftShare": 0.7840731011441442
+      },
+      {
+        "scene": 2,
+        "start": 8.733333333333333,
+        "end": 31.6,
+        "audienceStart": 0.1681182389937108,
+        "audienceEnd": 0.1333,
+        "leftShare": 0.2071056608855708
+      },
+      {
+        "scene": 3,
+        "start": 31.6,
+        "end": 50.86666666666667,
+        "audienceStart": 0.1333,
+        "audienceEnd": 0.1333,
+        "leftShare": 0
+      }
+    ]
   }
 }

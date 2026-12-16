@@ -1,0 +1,670 @@
+{
+  "id": "hafalan-surat-at-takasur-4064",
+  "created": "2026-12-09T02:13:55.448Z",
+  "modified": "2026-12-16T04:46:27.996Z",
+  "status": "scheduled",
+  "idea": {
+    "title": "Hafalan Surat At-Takasur",
+    "series": "memorization",
+    "age": "1-10",
+    "moralMessage": "Menghafal Surat At-Takasur (Bermegah-Megahan)",
+    "type": "memorization",
+    "memorization": {
+      "surah": 102,
+      "surahName": "At-Takasur",
+      "verseFrom": 1,
+      "verseTo": 8,
+      "repetitions": 1,
+      "basmalah": true
+    },
+    "reason": "Ide hafalan dari pemilik channel",
+    "references": [],
+    "format": "standard"
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-12-09T02:13:55.448Z",
+      "by": "pemilik",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-09T02:13:55.449Z",
+      "by": "pemilik",
+      "message": "Mengambil teks surat"
+    },
+    {
+      "time": "2026-12-09T02:13:56.141Z",
+      "by": "orchestrator",
+      "message": "Mengambil teks Surat At-Takasur dari equran.id"
+    },
+    {
+      "time": "2026-12-09T02:13:56.243Z",
+      "by": "orchestrator",
+      "message": "Teks surat siap dicek pemilik channel"
+    },
+    {
+      "time": "2026-12-09T02:14:03.612Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-09T02:14:04.292Z",
+      "by": "sutradara",
+      "message": "Memilih latar sesuai arti ayat & menyusun metadata"
+    },
+    {
+      "time": "2026-12-09T02:14:06.988Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-09T02:14:24.179Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-09T02:14:24.620Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: baca surat ayat demi ayat, jeda ±1 detik antar bacaan"
+    },
+    {
+      "time": "2026-12-09T02:16:19.553Z",
+      "by": "pemilik",
+      "message": "Bagian 1 rekaman diupload (1.1 MB), total 1 bagian"
+    },
+    {
+      "time": "2026-12-09T02:16:20.557Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-09T02:17:01.531Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-09T03:19:31.774Z",
+      "by": "pemilik",
+      "message": "Waktu bacaan dikoreksi manual"
+    },
+    {
+      "time": "2026-12-09T03:19:32.704Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-09T03:20:14.339Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-09T03:23:47.395Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-10 16:00"
+    },
+    {
+      "time": "2026-12-09T03:23:48.462Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-09T03:23:59.619Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Hafalan\""
+    },
+    {
+      "time": "2026-12-09T03:23:59.619Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-10T09:00:00.000Z"
+    },
+    {
+      "time": "2026-12-09T03:23:59.620Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-12-09T03:24:13.677Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-12-10T09:00:00.000Z: https://www.facebook.com/1383005048238430/videos/1837554793959110"
+    },
+    {
+      "time": "2026-12-09T03:25:18.322Z",
+      "by": "channel-manager",
+      "message": "Postingan Facebook versi lama (belum tayang) dihapus"
+    },
+    {
+      "time": "2026-12-09T03:25:18.324Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-12-09T03:25:31.281Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-12-10T09:00:00.000Z: https://www.facebook.com/1383005048238430/videos/1004264855640900"
+    },
+    {
+      "time": "2026-12-09T03:25:55.828Z",
+      "by": "pemilik",
+      "message": "Dibuat versi YouTube Shorts: hafalan-surat-at-takasur-0315"
+    }
+  ],
+  "statusNote": "Terjadwal tayang 2026-12-10T09:00:00.000Z",
+  "memorization": {
+    "surahName": "At-Takasur",
+    "surahMeaning": "Bermegah-Megahan",
+    "verses": [
+      {
+        "number": 0,
+        "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "meaning": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang.",
+        "background": "dawn",
+        "moods": [
+          "light"
+        ]
+      },
+      {
+        "number": 1,
+        "arabic": "اَلْهٰىكُمُ التَّكَاثُرُۙ",
+        "latin": "Alhākumut-takāṡur(u). ",
+        "meaning": "Berbangga-bangga dalam memperbanyak (dunia) telah melalaikanmu",
+        "background": "market",
+        "moods": []
+      },
+      {
+        "number": 2,
+        "arabic": "حَتّٰى زُرْتُمُ الْمَقَابِرَۗ",
+        "latin": "Ḥattā zurtumul-maqābir(a).",
+        "meaning": "sampai kamu masuk ke dalam kubur.",
+        "background": "desert",
+        "moods": []
+      },
+      {
+        "number": 3,
+        "arabic": "كَلَّا سَوْفَ تَعْلَمُوْنَۙ",
+        "latin": "Kallā saufa ta‘lamūn(a).",
+        "meaning": "Sekali-kali tidak! Kelak kamu akan mengetahui (akibat perbuatanmu itu).",
+        "background": "night-sky",
+        "moods": []
+      },
+      {
+        "number": 4,
+        "arabic": "ثُمَّ كَلَّا سَوْفَ تَعْلَمُوْنَ ",
+        "latin": "Ṡumma kallā saufa ta‘lamūn(a).",
+        "meaning": "Sekali-kali tidak (jangan melakukan itu)! Kelak kamu akan mengetahui (akibatnya).",
+        "background": "night-sky",
+        "moods": []
+      },
+      {
+        "number": 5,
+        "arabic": "كَلَّا لَوْ تَعْلَمُوْنَ عِلْمَ الْيَقِيْنِۗ",
+        "latin": "Kallā lau ta‘lamūna ‘ilmal-yaqīn(i).",
+        "meaning": "Sekali-kali tidak (jangan melakukan itu)! Sekiranya kamu mengetahui dengan pasti, (niscaya kamu tidak akan melakukannya).",
+        "background": "night-sky",
+        "moods": [
+          "stars"
+        ]
+      },
+      {
+        "number": 6,
+        "arabic": "لَتَرَوُنَّ الْجَحِيْمَۙ",
+        "latin": "Latarawunnal-jaḥīm(a).",
+        "meaning": "Pasti kamu benar-benar akan melihat (neraka) Jahim.",
+        "background": "night-sky",
+        "moods": []
+      },
+      {
+        "number": 7,
+        "arabic": "ثُمَّ لَتَرَوُنَّهَا عَيْنَ الْيَقِيْنِۙ",
+        "latin": "Ṡumma latarawunnahā ‘ainal-yaqīn(i).",
+        "meaning": "Kemudian, kamu pasti benar-benar akan melihatnya dengan ainulyakin.",
+        "background": "night-sky",
+        "moods": []
+      },
+      {
+        "number": 8,
+        "arabic": "ثُمَّ لَتُسْـَٔلُنَّ يَوْمَىِٕذٍ عَنِ النَّعِيْمِ ࣖ",
+        "latin": "Ṡumma latus'alunna yauma'iżin ‘anin-na‘īm(i).",
+        "meaning": "Kemudian, kamu pasti benar-benar akan ditanya pada hari itu tentang kenikmatan (yang megah di dunia itu).",
+        "background": "garden",
+        "moods": [
+          "leaves"
+        ]
+      }
+    ],
+    "segmentEffect": "aresample=48000,asetrate=57082,aresample=48000,atempo=0.71476",
+    "segmentStarts": [
+      0,
+      8,
+      11,
+      16,
+      21,
+      29,
+      37,
+      44,
+      53
+    ]
+  },
+  "script": {
+    "title": "Hafalan Surat At-Takasur",
+    "summary": "Surat ke-102 (Bermegah-Megahan), 8 ayat. Tiap ayat dibaca 1x.",
+    "scenes": [
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "visualDirection": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang."
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Alhākumut-takāṡur(u). ",
+        "visualDirection": "Berbangga-bangga dalam memperbanyak (dunia) telah melalaikanmu"
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Ḥattā zurtumul-maqābir(a).",
+        "visualDirection": "sampai kamu masuk ke dalam kubur."
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Kallā saufa ta‘lamūn(a).",
+        "visualDirection": "Sekali-kali tidak! Kelak kamu akan mengetahui (akibat perbuatanmu itu)."
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Ṡumma kallā saufa ta‘lamūn(a).",
+        "visualDirection": "Sekali-kali tidak (jangan melakukan itu)! Kelak kamu akan mengetahui (akibatnya)."
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Kallā lau ta‘lamūna ‘ilmal-yaqīn(i).",
+        "visualDirection": "Sekali-kali tidak (jangan melakukan itu)! Sekiranya kamu mengetahui dengan pasti, (niscaya kamu tidak akan melakukannya)."
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Latarawunnal-jaḥīm(a).",
+        "visualDirection": "Pasti kamu benar-benar akan melihat (neraka) Jahim."
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Ṡumma latarawunnahā ‘ainal-yaqīn(i).",
+        "visualDirection": "Kemudian, kamu pasti benar-benar akan melihatnya dengan ainulyakin."
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Ṡumma latus'alunna yauma'iżin ‘anin-na‘īm(i).",
+        "visualDirection": "Kemudian, kamu pasti benar-benar akan ditanya pada hari itu tentang kenikmatan (yang megah di dunia itu)."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "translation": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang.",
+        "source": "Basmalah"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "اَلْهٰىكُمُ التَّكَاثُرُۙ",
+        "latin": "Alhākumut-takāṡur(u). ",
+        "translation": "Berbangga-bangga dalam memperbanyak (dunia) telah melalaikanmu",
+        "source": "QS. At-Takasur: 1"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "حَتّٰى زُرْتُمُ الْمَقَابِرَۗ",
+        "latin": "Ḥattā zurtumul-maqābir(a).",
+        "translation": "sampai kamu masuk ke dalam kubur.",
+        "source": "QS. At-Takasur: 2"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "كَلَّا سَوْفَ تَعْلَمُوْنَۙ",
+        "latin": "Kallā saufa ta‘lamūn(a).",
+        "translation": "Sekali-kali tidak! Kelak kamu akan mengetahui (akibat perbuatanmu itu).",
+        "source": "QS. At-Takasur: 3"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "ثُمَّ كَلَّا سَوْفَ تَعْلَمُوْنَ ",
+        "latin": "Ṡumma kallā saufa ta‘lamūn(a).",
+        "translation": "Sekali-kali tidak (jangan melakukan itu)! Kelak kamu akan mengetahui (akibatnya).",
+        "source": "QS. At-Takasur: 4"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "كَلَّا لَوْ تَعْلَمُوْنَ عِلْمَ الْيَقِيْنِۗ",
+        "latin": "Kallā lau ta‘lamūna ‘ilmal-yaqīn(i).",
+        "translation": "Sekali-kali tidak (jangan melakukan itu)! Sekiranya kamu mengetahui dengan pasti, (niscaya kamu tidak akan melakukannya).",
+        "source": "QS. At-Takasur: 5"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "لَتَرَوُنَّ الْجَحِيْمَۙ",
+        "latin": "Latarawunnal-jaḥīm(a).",
+        "translation": "Pasti kamu benar-benar akan melihat (neraka) Jahim.",
+        "source": "QS. At-Takasur: 6"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "ثُمَّ لَتَرَوُنَّهَا عَيْنَ الْيَقِيْنِۙ",
+        "latin": "Ṡumma latarawunnahā ‘ainal-yaqīn(i).",
+        "translation": "Kemudian, kamu pasti benar-benar akan melihatnya dengan ainulyakin.",
+        "source": "QS. At-Takasur: 7"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "ثُمَّ لَتُسْـَٔلُنَّ يَوْمَىِٕذٍ عَنِ النَّعِيْمِ ࣖ",
+        "latin": "Ṡumma latus'alunna yauma'iżin ‘anin-na‘īm(i).",
+        "translation": "Kemudian, kamu pasti benar-benar akan ditanya pada hari itu tentang kenikmatan (yang megah di dunia itu).",
+        "source": "QS. At-Takasur: 8"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 10,
+    "notes": [
+      "Teks diambil otomatis dari equran.id (Kemenag RI), tidak ditulis AI."
+    ],
+    "humanCheck": [
+      "Cocokkan teks Arab & harakat dengan mushaf kamu.",
+      "Pastikan rentang ayat sesuai yang ingin dihafalkan."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Bismillāhir-raḥmānir-raḥīm(i).",
+      "background": "dawn",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "meaning": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Alhākumut-takāṡur(u). ",
+      "background": "market",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "اَلْهٰىكُمُ التَّكَاثُرُۙ",
+        "latin": "Alhākumut-takāṡur(u). ",
+        "meaning": "Berbangga-bangga dalam memperbanyak (dunia) telah melalaikanmu"
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Ḥattā zurtumul-maqābir(a).",
+      "background": "desert",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "حَتّٰى زُرْتُمُ الْمَقَابِرَۗ",
+        "latin": "Ḥattā zurtumul-maqābir(a).",
+        "meaning": "sampai kamu masuk ke dalam kubur."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Kallā saufa ta‘lamūn(a).",
+      "background": "night-sky",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "كَلَّا سَوْفَ تَعْلَمُوْنَۙ",
+        "latin": "Kallā saufa ta‘lamūn(a).",
+        "meaning": "Sekali-kali tidak! Kelak kamu akan mengetahui (akibat perbuatanmu itu)."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Ṡumma kallā saufa ta‘lamūn(a).",
+      "background": "night-sky",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "ثُمَّ كَلَّا سَوْفَ تَعْلَمُوْنَ ",
+        "latin": "Ṡumma kallā saufa ta‘lamūn(a).",
+        "meaning": "Sekali-kali tidak (jangan melakukan itu)! Kelak kamu akan mengetahui (akibatnya)."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Kallā lau ta‘lamūna ‘ilmal-yaqīn(i).",
+      "background": "night-sky",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "كَلَّا لَوْ تَعْلَمُوْنَ عِلْمَ الْيَقِيْنِۗ",
+        "latin": "Kallā lau ta‘lamūna ‘ilmal-yaqīn(i).",
+        "meaning": "Sekali-kali tidak (jangan melakukan itu)! Sekiranya kamu mengetahui dengan pasti, (niscaya kamu tidak akan melakukannya)."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Latarawunnal-jaḥīm(a).",
+      "background": "night-sky",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "لَتَرَوُنَّ الْجَحِيْمَۙ",
+        "latin": "Latarawunnal-jaḥīm(a).",
+        "meaning": "Pasti kamu benar-benar akan melihat (neraka) Jahim."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Ṡumma latarawunnahā ‘ainal-yaqīn(i).",
+      "background": "night-sky",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "ثُمَّ لَتَرَوُنَّهَا عَيْنَ الْيَقِيْنِۙ",
+        "latin": "Ṡumma latarawunnahā ‘ainal-yaqīn(i).",
+        "meaning": "Kemudian, kamu pasti benar-benar akan melihatnya dengan ainulyakin."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Ṡumma latus'alunna yauma'iżin ‘anin-na‘īm(i).",
+      "background": "garden",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "ثُمَّ لَتُسْـَٔلُنَّ يَوْمَىِٕذٍ عَنِ النَّعِيْمِ ࣖ",
+        "latin": "Ṡumma latus'alunna yauma'iżin ‘anin-na‘īm(i).",
+        "meaning": "Kemudian, kamu pasti benar-benar akan ditanya pada hari itu tentang kenikmatan (yang megah di dunia itu)."
+      }
+    }
+  ],
+  "metadata": {
+    "title": "Hafalan Surat At-Takasur untuk Anak | Juz Amma 8 Ayat",
+    "description": "Hafalan Surat At-Takasur untuk anak: yuk, adik-adik, kita hafalkan 8 ayat surat ke-102 dalam Juz Amma. Setiap ayat dibaca jelas lalu diulang 1x.\n\nSurat At-Takasur (Bermegah-megahan) adalah surat Makkiyah yang terdiri dari 8 ayat. Isinya singkat: Allah mengingatkan bahwa sibuk berlomba-lomba memperbanyak harta dan bermegah-megahan bisa membuat manusia lalai, sampai ia masuk ke dalam kubur. Kelak, setiap nikmat yang Allah berikan akan ditanyakan.\n\nPelajaran hari ini:\n• Mainan dan barang bagus tidak untuk dipamerkan.\n• Semua nikmat datang dari Allah, jadi kita bersyukur.\n• Pakai nikmat Allah untuk berbuat baik dan berbagi.\n\nDalil: QS. At-Takasur [102]: 1–8.\nRasulullah ﷺ bersabda: \"Sebaik-baik kalian adalah orang yang belajar Al-Qur'an dan mengajarkannya.\" (HR. Bukhari no. 5027)\n\nSumber teks Arab & terjemah: Kemenag RI via equran.id.\n\nAyah dan Bunda, yuk dampingi si kecil menghafal. Ulangi ayat demi ayat bersama, sedikit demi sedikit setiap hari, lalu ceritakan artinya dengan bahasa sederhana. Jangan lupa tonton juga video hafalan surat Juz Amma lainnya di Tasnie Office.\n\n#HafalanSuratAnak #JuzAmma #CeritaIslamiAnak",
+    "tags": [
+      "hafalan surat at-takasur",
+      "surat at takasur untuk anak",
+      "hafalan juz amma anak",
+      "murojaah juz amma",
+      "surat at-takasur 8 ayat",
+      "arti surat at takasur",
+      "hafalan surat pendek anak",
+      "belajar mengaji anak",
+      "hafalan quran anak",
+      "juz 30 untuk anak",
+      "cerita islami anak",
+      "video islami anak",
+      "surat at-takatsur",
+      "tahfidz anak"
+    ],
+    "thumbnailText": "At-Takasur"
+  },
+  "recordingMode": "sequential",
+  "audioParts": [
+    "audio/hafalan-surat-at-takasur-4064-mxfhyfdr-1.mp3"
+  ],
+  "audioFile": "audio/hafalan-surat-at-takasur-4064-mxfhyfdr-1.mp3",
+  "render": {
+    "video": "hafalan-surat-at-takasur-4064.mp4",
+    "thumbnail": "hafalan-surat-at-takasur-4064.png",
+    "scenes": [
+      {
+        "start": 5,
+        "duration": 8
+      },
+      {
+        "start": 13,
+        "duration": 3
+      },
+      {
+        "start": 16,
+        "duration": 5
+      },
+      {
+        "start": 21,
+        "duration": 5
+      },
+      {
+        "start": 26,
+        "duration": 8
+      },
+      {
+        "start": 34,
+        "duration": 8
+      },
+      {
+        "start": 42,
+        "duration": 7
+      },
+      {
+        "start": 49,
+        "duration": 9
+      },
+      {
+        "start": 58,
+        "duration": 20.566666666666666
+      }
+    ],
+    "time": "2026-12-09T03:20:14.338Z"
+  },
+  "selectedSchedule": "2026-12-10T09:00:00.000Z",
+  "youtube": {
+    "videoId": "nUqR4-P9a2M",
+    "url": "https://www.youtube.com/watch?v=nUqR4-P9a2M",
+    "publishTime": "2026-12-10T09:00:00.000Z",
+    "playlist": {
+      "name": "Hafalan",
+      "id": "PLQpeKIzmWSxQ"
+    }
+  },
+  "facebook": {
+    "videoId": "1004264855640900",
+    "url": "https://www.facebook.com/1383005048238430/videos/1004264855640900",
+    "kind": "video",
+    "publishTime": "2026-12-10T09:00:00.000Z",
+    "pageId": "1383005048238430"
+  },
+  "twin": "hafalan-surat-at-takasur-0315",
+  "retention": {
+    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "videoId": "nUqR4-P9a2M",
+    "videoSeconds": 87,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 5,
+        "end": 13,
+        "audienceStart": 0.8490862068965518,
+        "audienceEnd": 0.6132333333333334,
+        "leftShare": 0.2777725885163901
+      },
+      {
+        "scene": 2,
+        "start": 13,
+        "end": 16,
+        "audienceStart": 0.6132333333333334,
+        "audienceEnd": 0.5734218390804597,
+        "leftShare": 0.0649206298628151
+      },
+      {
+        "scene": 3,
+        "start": 16,
+        "end": 21,
+        "audienceStart": 0.5734218390804597,
+        "audienceEnd": 0.48486206896551726,
+        "leftShare": 0.15444087420346087
+      },
+      {
+        "scene": 4,
+        "start": 21,
+        "end": 26,
+        "audienceStart": 0.48486206896551726,
+        "audienceEnd": 0.41838160919540224,
+        "leftShare": 0.13711210677287078
+      },
+      {
+        "scene": 5,
+        "start": 26,
+        "end": 34,
+        "audienceStart": 0.41838160919540224,
+        "audienceEnd": 0.3372206896551724,
+        "leftShare": 0.19398777995120764
+      },
+      {
+        "scene": 6,
+        "start": 34,
+        "end": 42,
+        "audienceStart": 0.3372206896551724,
+        "audienceEnd": 0.29186551724137927,
+        "leftShare": 0.13449700390617014
+      },
+      {
+        "scene": 7,
+        "start": 42,
+        "end": 49,
+        "audienceStart": 0.29186551724137927,
+        "audienceEnd": 0.2501241379310345,
+        "leftShare": 0.1430157961271722
+      },
+      {
+        "scene": 8,
+        "start": 49,
+        "end": 58,
+        "audienceStart": 0.2501241379310345,
+        "audienceEnd": 0.23043333333333335,
+        "leftShare": 0.0787241277894195
+      },
+      {
+        "scene": 9,
+        "start": 58,
+        "end": 78.56666666666666,
+        "audienceStart": 0.23043333333333335,
+        "audienceEnd": 0.16515632183908044,
+        "leftShare": 0.28327937868184394
+      }
+    ]
+  }
+}

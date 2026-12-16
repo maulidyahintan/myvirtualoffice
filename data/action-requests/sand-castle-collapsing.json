@@ -1,0 +1,16 @@
+{
+  "name": "sand-castle-collapsing",
+  "description": "Bola menggelinding menabrak istana pasir bermenara tiga di samping Mamas; menara-menaranya runtuh pelan menjadi gundukan pasir, Mamas menoleh melihatnya dengan kaget.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "ali-merobohkan-istana-pasir-mamas-ingin--6953",
+      "scene": 3
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-10T10:15:04.600Z",
+  "updated": "2026-12-10T10:15:04.600Z"
+}

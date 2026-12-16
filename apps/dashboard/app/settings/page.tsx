@@ -27,6 +27,9 @@ import {
   allowedBackgrounds,
   backgroundLabel,
   characterLooks,
+  faceStyleOf,
+  FACE_STYLES,
+  FACE_STYLE_LABEL,
   characterProfile,
   paths,
   facebookConnection,
@@ -48,6 +51,7 @@ import {
   connectFacebookPage,
   disconnectFacebookPage,
   sendToFacebook,
+  saveFaceStyle,
 } from '../actions';
 import path from 'node:path';
 import { Collapsible } from '@/components/Collapsible';
@@ -102,9 +106,13 @@ function PengaturanMusik({ jenis }: { jenis: (typeof MUSIC_TYPES)[number] }) {
     <Collapsible id={`musik-${jenis}`} judul={INFO[jenis].title} ringkasan={file ? '✅ terpasang' : 'belum ada'}>
       <p className="muted kecil" style={{ margin: 0 }}>
         Diputar di {INFO[jenis].part} semua video baru (termasuk hafalan). {INFO[jenis].part === 'intro' ? 'Intro' : 'Outro'} otomatis
-        memanjang mengikuti musik, maksimal {jenis === 'intro' ? biasa.maxIntroSeconds : biasa.maxOutroSeconds} detik untuk video biasa dan{' '}
-        {jenis === 'intro' ? short.maxIntroSeconds : short.maxOutroSeconds} detik untuk Shorts; musik yang lebih panjang dipudarkan. Pakai musik
-        buatan sendiri atau yang lisensinya jelas. Video yang sudah dirender tidak berubah.
+        memanjang mengikuti musik, maksimal {jenis === 'intro' ? biasa.maxIntroSeconds : biasa.maxOutroSeconds} detik untuk video biasa
+        {jenis === 'intro' ? (
+          ' (Shorts tanpa intro: langsung dibuka dengan hook supaya tidak digeser)'
+        ) : (
+          <> dan {short.maxOutroSeconds} detik untuk Shorts</>
+        )}
+        ; musik yang lebih panjang dipudarkan. Pakai musik buatan sendiri atau yang lisensinya jelas. Video yang sudah dirender tidak berubah.
       </p>
       {file ? (
         <>
@@ -454,6 +462,25 @@ function PengaturanKarakter() {
   const nama = SPEAKERS.map((id) => characterProfile(cfg, id).name).join(', ');
   return (
     <Collapsible id="karakter" judul="🧒 Karakter" ringkasan={diubah ? `${nama} · diatur sendiri` : `${nama} · bawaan`}>
+      <form action={saveFaceStyle} className="row" style={{ gap: 10, alignItems: 'end' }}>
+        <label className="kecil">
+          Wajah tokoh
+          <select name="gayaWajah" defaultValue={faceStyleOf(cfg)}>
+            {FACE_STYLES.map((style) => (
+              <option key={style} value={style}>
+                {FACE_STYLE_LABEL[style]}
+              </option>
+            ))}
+          </select>
+        </label>
+        <SubmitButton className="sekunder" teksProses="Menyimpan…">
+          Simpan
+        </SubmitButton>
+        <span className="kecil muted" style={{ flexBasis: '100%' }}>
+          Berlaku untuk semua tokoh (Mamas, Ibu, Ali, Mochi) di video & thumbnail yang dirender setelah ini. Tanpa wajah, perasaan tokoh
+          terbaca dari gerak tubuh dan efek di atas kepala.
+        </span>
+      </form>
       <form action={saveCharacters} className="stack">
         <p className="muted kecil" style={{ margin: 0 }}>
           <b>Nama & sifat</b> dibaca Penulis dan Sutradara untuk naskah berikutnya. <b>Warna</b> dipakai di video & thumbnail yang dirender

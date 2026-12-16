@@ -1,0 +1,370 @@
+{
+  "id": "kumpulan-cerita-islami-harian-anak-anak--dae5",
+  "created": "2026-11-27T08:44:14.702Z",
+  "modified": "2026-11-27T09:10:15.511Z",
+  "status": "scheduled",
+  "idea": {
+    "title": "Kumpulan Cerita Islami Harian Anak | Anak Islami Sholeh Sholehah",
+    "series": "kompilasi",
+    "age": "1-10",
+    "moralMessage": "Kumpulan 5 video",
+    "format": "standard",
+    "type": "compilation",
+    "reason": "Kompilasi dari pemilik channel",
+    "references": []
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-11-27T08:44:14.702Z",
+      "by": "pemilik",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-11-27T08:44:14.704Z",
+      "by": "pemilik",
+      "message": "Kompilasi 5 video dibuat; menggabungkan video"
+    },
+    {
+      "time": "2026-11-27T08:44:15.744Z",
+      "by": "video-creator",
+      "message": "Menggabungkan 5 video"
+    },
+    {
+      "time": "2026-11-27T08:44:18.190Z",
+      "by": "video-creator",
+      "message": "Menggabungkan 5 video (±30 menit)"
+    },
+    {
+      "time": "2026-11-27T08:47:28.712Z",
+      "by": "video-creator",
+      "message": "Video kompilasi jadi: 30 menit"
+    },
+    {
+      "time": "2026-11-27T08:47:44.483Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-27T08:47:45.767Z",
+      "by": "video-creator",
+      "message": "\u001b[33m-------------\u001b[39m"
+    },
+    {
+      "time": "2026-11-27T08:47:45.768Z",
+      "by": "video-creator",
+      "message": "\u001b[33mVersion mismatch:\u001b[39m"
+    },
+    {
+      "time": "2026-11-27T08:47:45.768Z",
+      "by": "video-creator",
+      "message": "\u001b[33mExtra packages with wrong versions:\u001b[39m"
+    },
+    {
+      "time": "2026-11-27T08:47:45.768Z",
+      "by": "video-creator",
+      "message": "\u001b[33m  - zod: installed 4.6.7, required 4.5.4\u001b[39m"
+    },
+    {
+      "time": "2026-11-27T08:47:45.769Z",
+      "by": "video-creator",
+      "message": "\u001b[33m    See: https://www.remotion.dev/docs/zod-types/\u001b[39m"
+    },
+    {
+      "time": "2026-11-27T08:47:45.769Z",
+      "by": "video-creator",
+      "message": "\u001b[33mYou may experience breakages such as:\u001b[39m"
+    },
+    {
+      "time": "2026-11-27T08:47:45.770Z",
+      "by": "video-creator",
+      "message": "\u001b[33m- React context and hooks not working\u001b[39m"
+    },
+    {
+      "time": "2026-11-27T08:47:45.771Z",
+      "by": "video-creator",
+      "message": "\u001b[33m- Type errors and feature incompatibilities\u001b[39m"
+    },
+    {
+      "time": "2026-11-27T08:47:45.771Z",
+      "by": "video-creator",
+      "message": "\u001b[33m- Failed renders and unclear errors\u001b[39m"
+    },
+    {
+      "time": "2026-11-27T08:47:45.771Z",
+      "by": "video-creator",
+      "message": "\u001b[33mTo resolve:\u001b[39m"
+    },
+    {
+      "time": "2026-11-27T08:47:45.772Z",
+      "by": "video-creator",
+      "message": "\u001b[33m- Make sure your package.json has all Remotion packages pointing to the same version.\u001b[39m"
+    },
+    {
+      "time": "2026-11-27T08:47:45.772Z",
+      "by": "video-creator",
+      "message": "\u001b[33m- Remove the `^` character in front of a version to pin a package.\u001b[39m"
+    },
+    {
+      "time": "2026-11-27T08:47:45.772Z",
+      "by": "video-creator",
+      "message": "\u001b[33m- For zod, install exact version 4.5.4 (run: npx remotion add zod).\u001b[39m"
+    },
+    {
+      "time": "2026-11-27T08:47:45.773Z",
+      "by": "video-creator",
+      "message": "\u001b[33m- Run `npx remotion versions --log=verbose` to see the path of the modules resolved.\u001b[39m"
+    },
+    {
+      "time": "2026-11-27T08:47:45.773Z",
+      "by": "video-creator",
+      "message": "\u001b[33m-------------\u001b[39m"
+    },
+    {
+      "time": "2026-11-27T08:47:45.980Z",
+      "by": "video-creator",
+      "message": "Bundling 6%"
+    },
+    {
+      "time": "2026-11-27T08:47:46.246Z",
+      "by": "video-creator",
+      "message": "Bundling 17%"
+    },
+    {
+      "time": "2026-11-27T08:47:46.278Z",
+      "by": "video-creator",
+      "message": "Bundling 29%"
+    },
+    {
+      "time": "2026-11-27T08:47:46.317Z",
+      "by": "video-creator",
+      "message": "Bundling 64%"
+    },
+    {
+      "time": "2026-11-27T08:47:46.323Z",
+      "by": "video-creator",
+      "message": "Bundling 69%"
+    },
+    {
+      "time": "2026-11-27T08:47:46.429Z",
+      "by": "video-creator",
+      "message": "Bundling 74%"
+    },
+    {
+      "time": "2026-11-27T08:47:46.475Z",
+      "by": "video-creator",
+      "message": "Bundling 80%"
+    },
+    {
+      "time": "2026-11-27T08:47:46.479Z",
+      "by": "video-creator",
+      "message": "Bundling 85%"
+    },
+    {
+      "time": "2026-11-27T08:47:46.526Z",
+      "by": "video-creator",
+      "message": "Bundling 90%"
+    },
+    {
+      "time": "2026-11-27T08:47:46.582Z",
+      "by": "video-creator",
+      "message": "Bundling 95%"
+    },
+    {
+      "time": "2026-11-27T08:47:46.603Z",
+      "by": "video-creator",
+      "message": "Bundling 100%"
+    },
+    {
+      "time": "2026-11-27T08:47:46.870Z",
+      "by": "video-creator",
+      "message": "Getting composition"
+    },
+    {
+      "time": "2026-11-27T08:47:47.286Z",
+      "by": "video-creator",
+      "message": "\u001b[90m\u001b]8;;https://remotion.dev/docs/terminology/composition\u0007Composition\u001b]8;;\u0007          Thumbnail\u001b[39m"
+    },
+    {
+      "time": "2026-11-27T08:47:47.287Z",
+      "by": "video-creator",
+      "message": "\u001b[90mFormat               png\u001b[39m"
+    },
+    {
+      "time": "2026-11-27T08:47:47.287Z",
+      "by": "video-creator",
+      "message": "\u001b[90mOutput               /Users/macbookprom5/Mama/youtubeshort/kantor-ai-islami/data/renders/kumpulan-cerita-islami-harian-anak-anak--dae5.png\u001b[39m"
+    },
+    {
+      "time": "2026-11-27T08:47:47.288Z",
+      "by": "video-creator",
+      "message": "Rendered 0/1"
+    },
+    {
+      "time": "2026-11-27T08:47:47.289Z",
+      "by": "video-creator",
+      "message": "Rendered 0/1"
+    },
+    {
+      "time": "2026-11-27T08:47:47.683Z",
+      "by": "video-creator",
+      "message": "Rendered 1/1"
+    },
+    {
+      "time": "2026-11-27T08:47:47.683Z",
+      "by": "video-creator",
+      "message": "\u001b[34m+                    \u001b]8;;file:///Users/macbookprom5/Mama/youtubeshort/kantor-ai-islami/data/renders/kumpulan-cerita-islami-harian-anak-anak--dae5.png\u0007/Users/macbookprom5/Mama/youtubeshort/kantor-ai-islami/data/renders/kumpulan-cerita-islami-harian-anak-anak--dae5.png\u001b]8;;\u0007\u001b[39m"
+    },
+    {
+      "time": "2026-11-27T08:47:47.716Z",
+      "by": "video-creator",
+      "message": "Kompilasi siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-27T08:55:40.063Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-11-28 16:00"
+    },
+    {
+      "time": "2026-11-27T08:55:43.019Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-11-27T08:57:12.236Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Kompilasi\" (playlist baru dibuat)"
+    },
+    {
+      "time": "2026-11-27T08:57:12.243Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-11-28T09:00:00.000Z"
+    },
+    {
+      "time": "2026-11-27T08:57:12.247Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-11-27T08:58:47.496Z",
+      "by": "channel-manager",
+      "message": "Gagal mengirim ke Facebook: Facebook: HTTP 503"
+    },
+    {
+      "time": "2026-11-27T09:07:59.883Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-11-27T09:08:05.083Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-11-27T09:10:12.055Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-28T09:00:00.000Z: https://www.facebook.com/1383005048238430/videos/1793671125190855"
+    },
+    {
+      "time": "2026-11-27T09:10:15.511Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-28T09:00:00.000Z: https://www.facebook.com/1383005048238430/videos/2044947676025420"
+    }
+  ],
+  "compilation": {
+    "items": [
+      {
+        "id": "mochi-hilang-saat-hujan-deras-allah-menj-0cbe",
+        "title": "Allah Menjaga Semua Makhluk | Mochi Tersesat Saat Hujan Deras",
+        "start": 0
+      },
+      {
+        "id": "rebutan-ayunan-dengan-ali-mamas-belajar--4bca",
+        "title": "Sabar Menunggu Giliran | Mamas dan Ali Belajar Antri Main Ayunan",
+        "start": 338.4
+      },
+      {
+        "id": "mati-lampu-malam-malam-mamas-takut-ibu-a-893c",
+        "title": "Ayat Kursi Sebelum Tidur | Mamas Takut Gelap Saat Mati Lampu",
+        "start": 706
+      },
+      {
+        "id": "mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184",
+        "title": "Doa Sebelum Tidur & Adab Tidur Rasulullah ﷺ | Mamas Belum Ngantuk",
+        "start": 1063.1
+      },
+      {
+        "id": "semut-kecil-berteriak-ayo-masuk-sarang-k-12dd",
+        "title": "Kisah Semut dan Nabi Sulaiman | Mamas Belajar Sayang Hewan Kecil",
+        "start": 1430.3
+      }
+    ]
+  },
+  "statusNote": "Terjadwal tayang 2026-11-28T09:00:00.000Z",
+  "metadata": {
+    "title": "Kumpulan Cerita Islami Harian Anak | Anak Islami Sholeh Sholehah",
+    "description": "Kumpulan cerita islami harian anak bersama Mamas, Ibu, Ali, dan Mochi. Lima kisah hangat tentang adab, doa, dan akhlak untuk menemani si kecil.\n\nDaftar isi:\n0:00 Allah Menjaga Semua Makhluk | Mochi Tersesat Saat Hujan Deras\n5:38 Sabar Menunggu Giliran | Mamas dan Ali Belajar Antri Main Ayunan\n11:46 Ayat Kursi Sebelum Tidur | Mamas Takut Gelap Saat Mati Lampu\n17:43 Doa Sebelum Tidur & Adab Tidur Rasulullah ﷺ | Mamas Belum Ngantuk\n23:50 Kisah Semut dan Nabi Sulaiman | Mamas Belajar Sayang Hewan Kecil\n\nDi video ini, adik-adik ikut Mamas mencari Mochi yang tersesat saat hujan deras, belajar antri main ayunan bersama Ali, membaca Ayat Kursi saat mati lampu, melakukan adab tidur Rasulullah ﷺ, dan mendengar kisah semut dan Nabi Sulaiman.\n\nPelajaran hari ini:\n• Allah menjaga dan memberi rezeki semua makhluk-Nya.\n• Sabar menunggu giliran dan sayang pada hewan kecil.\n• Membaca Ayat Kursi dan doa sebelum tidur.\n\nDalil:\n• QS. Hud: 6, Allah yang menjamin rezeki semua makhluk di bumi.\n• QS. Al-Baqarah: 153, Allah bersama orang-orang yang sabar.\n• Ayat Kursi, QS. Al-Baqarah: 255; keutamaannya sebelum tidur, HR. Bukhari no. 2311.\n• Doa sebelum tidur \"Bismikallahumma amuutu wa ahyaa\", HR. Bukhari no. 6324.\n• Kisah semut dan Nabi Sulaiman, QS. An-Naml: 18–19.\n\nAyah dan Bunda, yuk temani si kecil menonton dan ajak ia mengulang doanya bersama. Seri cerita Mamas lainnya juga ada di channel Tasnie Office.\n\n#CeritaIslamiAnak #KumpulanCeritaAnak #AdabIslami",
+    "tags": [
+      "kumpulan cerita islami anak",
+      "cerita islami anak",
+      "cerita anak sholeh sholehah",
+      "kartun islami anak indonesia",
+      "cerita anak muslim",
+      "ayat kursi sebelum tidur untuk anak",
+      "doa sebelum tidur untuk anak",
+      "adab tidur rasulullah untuk anak",
+      "kisah nabi sulaiman dan semut untuk anak",
+      "belajar sabar antri untuk anak",
+      "allah menjaga semua makhluk",
+      "cerita sebelum tidur islami",
+      "belajar adab islami anak",
+      "Mamas dan Ibu",
+      "Tasnie Office"
+    ],
+    "thumbnailText": "Kumpulan Cerita Islami"
+  },
+  "render": {
+    "video": "kumpulan-cerita-islami-harian-anak-anak--dae5.mp4",
+    "thumbnail": "kumpulan-cerita-islami-harian-anak-anak--dae5.png",
+    "time": "2026-11-27T08:47:47.715Z",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 338.4
+      },
+      {
+        "start": 338.4,
+        "duration": 367.6
+      },
+      {
+        "start": 706,
+        "duration": 357.0999999999999
+      },
+      {
+        "start": 1063.1,
+        "duration": 367.20000000000005
+      },
+      {
+        "start": 1430.3,
+        "duration": 341.97
+      }
+    ]
+  },
+  "selectedSchedule": "2026-11-28T09:00:00.000Z",
+  "youtube": {
+    "videoId": "3MWZstBT0rY",
+    "url": "https://www.youtube.com/watch?v=3MWZstBT0rY",
+    "publishTime": "2026-11-28T09:00:00.000Z",
+    "playlist": {
+      "name": "Kompilasi",
+      "id": "PLJok2eBHJ4jQ"
+    }
+  },
+  "facebook": {
+    "videoId": "2044947676025420",
+    "url": "https://www.facebook.com/1383005048238430/videos/2044947676025420",
+    "kind": "video",
+    "publishTime": "2026-11-28T09:00:00.000Z",
+    "pageId": "1383005048238430"
+  }
+}

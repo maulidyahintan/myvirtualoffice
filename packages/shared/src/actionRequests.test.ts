@@ -1,5 +1,12 @@
 import { describe, expect, it } from 'vitest';
-import { actionSlug, mergeActionRequest, type ActionRequest } from './actionRequests.ts';
+import {
+  actionRequestGroup,
+  actionSlug,
+  groupActionRequests,
+  mergeActionRequest,
+  sceneUsesAction,
+  type ActionRequest,
+} from './actionRequests.ts';
 
 const NOW = '2026-11-14T10:00:00.000Z';
 
@@ -39,5 +46,57 @@ describe('mergeActionRequest', () => {
     expect(mergeActionRequest(failed, incoming, { episodeId: 'ep-3', scene: 2 }, NOW).status).toBe('requested');
     const building: ActionRequest = { ...failed, status: 'building' };
     expect(mergeActionRequest(building, incoming, { episodeId: 'ep-3', scene: 2 }, NOW).status).toBe('building');
+  });
+});
+
+describe('sceneUsesAction', () => {
+  it('is true once the scene has the action', () => {
+    expect(sceneUsesAction({ actions: [{ character: 'mamas', action: 'swinging' as never }] }, 'swinging')).toBe(true);
+  });
+
+  it('is false for a scene without it, or no scene at all', () => {
+    expect(sceneUsesAction({ actions: [] }, 'swinging')).toBe(false);
+    expect(sceneUsesAction(undefined, 'swinging')).toBe(false);
+  });
+});
+
+describe('actionRequestGroup', () => {
+  const waiting = (id: string) => id === 'ep-waiting';
+  const at = (status: ActionRequest['status'], ...episodeIds: string[]) => ({
+    status,
+    scenes: episodeIds.map((episodeId) => ({ episodeId, scene: 1 })),
+  });
+
+  it('puts merged and rejected requests in "done"', () => {
+    expect(actionRequestGroup(at('approved', 'ep-waiting'), waiting)).toBe('done');
+    expect(actionRequestGroup(at('rejected', 'ep-waiting'), waiting)).toBe('done');
+  });
+
+  it('keeps a built action in "preview" even when its episodes aired, so the owner can still decide', () => {
+    expect(actionRequestGroup(at('ready', 'ep-waiting'), waiting)).toBe('preview');
+    expect(actionRequestGroup(at('ready', 'ep-aired'), waiting)).toBe('preview');
+  });
+
+  it('moves an unbuilt request from "todo" to "missed" once none of its episodes waits to air', () => {
+    for (const status of ['requested', 'building', 'failed'] as const) {
+      expect(actionRequestGroup(at(status, 'ep-aired', 'ep-waiting'), waiting)).toBe('todo');
+      expect(actionRequestGroup(at(status, 'ep-aired'), waiting)).toBe('missed');
+    }
+  });
+});
+
+describe('groupActionRequests', () => {
+  it('keeps the original order inside each column', () => {
+    const requests = [
+      { name: 'a', status: 'ready' as const, scenes: [] },
+      { name: 'b', status: 'approved' as const, scenes: [] },
+      { name: 'c', status: 'ready' as const, scenes: [] },
+      { name: 'd', status: 'rejected' as const, scenes: [] },
+    ];
+    const groups = groupActionRequests(requests, () => true);
+    expect(groups.preview.map((r) => r.name)).toEqual(['a', 'c']);
+    expect(groups.done.map((r) => r.name)).toEqual(['b', 'd']);
+    expect(groups.todo).toEqual([]);
+    expect(groups.missed).toEqual([]);
   });
 });

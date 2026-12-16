@@ -17,6 +17,31 @@ describe('stageInteractions', () => {
     expect(stageInteractions(s, { hasBed: false }).sitterOnBed).toBeUndefined();
   });
 
+  it('lays a sleeping Mamas on the bed in a bedroom', () => {
+    const s = scene(['mamas'], [{ character: 'mamas', action: 'sleeping-in-bed' }]);
+    expect(stageInteractions(s, { hasBed: true }).sitterOnBed).toBe('mamas');
+  });
+
+  it('lays Mamas falling asleep on the bed in a bedroom', () => {
+    const s = scene(['mamas'], [{ character: 'mamas', action: 'falling-asleep' }]);
+    expect(stageInteractions(s, { hasBed: true }).sitterOnBed).toBe('mamas');
+  });
+
+  it('lays Mamas lying on his right side on the bed in a bedroom', () => {
+    const s = scene(['mamas'], [{ character: 'mamas', action: 'lying-on-right-side' }]);
+  });
+
+  it('lays Mamas rolling restlessly on the bed in a bedroom', () => {
+    const s = scene(['mamas'], [{ character: 'mamas', action: 'rolling-in-bed' }]);
+    expect(stageInteractions(s, { hasBed: true }).sitterOnBed).toBe('mamas');
+  });
+
+  it('sits Mamas yawning wide on the bed in a bedroom', () => {
+    const s = scene(['mamas'], [{ character: 'mamas', action: 'yawning-wide' }]);
+    expect(stageInteractions(s, { hasBed: true }).sitterOnBed).toBe('mamas');
+    expect(stageInteractions(s, { hasBed: false }).sitterOnBed).toBeUndefined();
+  });
+
   it('lets Mochi walk up to the child on the bed first', () => {
     const s = scene(['mother', 'mamas', 'mochi'], [
       { character: 'mamas', action: 'hugging-knees' },
@@ -39,6 +64,31 @@ describe('stageInteractions', () => {
   it('lets Mother hug a child at her side', () => {
     expect(stageInteractions(scene(['mother', 'mamas'], [{ character: 'mother', action: 'hugging' }]), { hasBed: false }).hugged).toBe('mamas');
     expect(stageInteractions(scene(['mother'], [{ character: 'mother', action: 'hugging' }]), { hasBed: false }).hugged).toBeUndefined();
+  });
+
+  it('picks Mamas as the child whose face Mother dries, else the friend, and nobody without a child', () => {
+    const drying = [{ character: 'mother' as const, action: 'drying-face-with-towel' as const }];
+    expect(stageInteractions(scene(['friend', 'mother', 'mamas'], drying), { hasBed: false }).dried).toBe('mamas');
+    expect(stageInteractions(scene(['mother', 'friend'], drying), { hasBed: false }).dried).toBe('friend');
+    expect(stageInteractions(scene(['mother'], drying), { hasBed: false }).dried).toBeUndefined();
+    expect(stageInteractions(scene(['mother', 'mamas']), { hasBed: false }).dried).toBeUndefined();
+  });
+
+  it('lets the friend take the hand Mamas holds out to shake, but only when the friend is free', () => {
+    const shaking = [{ character: 'mamas' as const, action: 'shaking-hands' as const }];
+    expect(stageInteractions(scene(['mamas', 'friend'], shaking), { hasBed: false })).toMatchObject({ handshakeGiver: 'mamas', handshakePartner: 'friend' });
+    expect(stageInteractions(scene(['mamas'], shaking), { hasBed: false }).handshakePartner).toBeUndefined();
+    const busy = [...shaking, { character: 'friend' as const, action: 'carrying-cat' as const }];
+    expect(stageInteractions(scene(['mamas', 'friend'], busy), { hasBed: false }).handshakePartner).toBeUndefined();
+    expect(stageInteractions(scene(['mamas', 'friend']), { hasBed: false }).handshakeGiver).toBeUndefined();
+  });
+
+  it('picks Mamas as the child whose shoulders Mother holds, else the friend, and nobody without a child', () => {
+    const holding = [{ character: 'mother' as const, action: 'holding-shoulders' as const }];
+    expect(stageInteractions(scene(['friend', 'mother', 'mamas'], holding), { hasBed: false }).heldByShoulders).toBe('mamas');
+    expect(stageInteractions(scene(['mother', 'friend'], holding), { hasBed: false }).heldByShoulders).toBe('friend');
+    expect(stageInteractions(scene(['mother'], holding), { hasBed: false }).heldByShoulders).toBeUndefined();
+    expect(stageInteractions(scene(['mother', 'mamas']), { hasBed: false }).heldByShoulders).toBeUndefined();
   });
 
   it('ignores actions of characters that are not in the scene', () => {

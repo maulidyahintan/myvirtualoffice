@@ -1,0 +1,296 @@
+{
+  "id": "siapa-yang-paling-harus-kita-sayangi-ras-a025",
+  "created": "2026-12-10T04:55:52.464Z",
+  "modified": "2026-12-15T10:02:35.275Z",
+  "status": "needs_audio",
+  "idea": {
+    "title": "Siapa yang Paling Harus Kita Sayangi? Rasulullah ﷺ Jawab \"Ibumu\" Tiga Kali",
+    "series": "kenapa-ya",
+    "age": "7-10",
+    "moralMessage": "Ibu sudah mengandung, menyusui, dan merawat kita dengan susah payah. Karena itu ibu paling berhak kita perlakukan dengan baik, lalu ayah. Ajakannya: hari ini bantu Ibu satu hal tanpa disuruh.",
+    "format": "short",
+    "reason": "Tema ibu sedang naik menjelang 22 Desember. Shorts dengan pertanyaan 'kenapa' cocok dengan seri Kenapa Ya. Dalilnya sangat masyhur dan shahih (muttafaq 'alaih), jadi aman. Shorts ini juga menjadi pintu masuk ke ide panjang QS Luqman 14 yang sudah ada, sesuai rekomendasi Channel Manager untuk mengalirkan penonton Shorts ke video panjang. Latar: kitchen atau living-room. Mamas melihat Ibu lelah.",
+    "references": [
+      "HR. Bukhari no. 5971 dan Muslim no. 2548 (ibumu, ibumu, ibumu, kemudian ayahmu)",
+      "QS Luqman 31:14 (ibu mengandung dalam keadaan lemah)",
+      "https://www.youtube.com/watch?v=qYMsCO-b76o (Petualangan Akhlak Anak Muslim, 7.816 views/hari)"
+    ],
+    "hook": "Rasulullah ﷺ menyebut \"ibumu\" sampai tiga kali. Kenapa?"
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-12-10T04:55:52.464Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-14T14:14:12.176Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-14T14:14:12.873Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-14T14:14:40.675Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-14T14:14:41.112Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-14T14:15:12.501Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-14T14:15:13.036Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-14T14:15:34.460Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-14T14:15:34.908Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-14T14:16:00.632Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-14T14:16:01.107Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-15T10:02:20.417Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-15T10:02:21.117Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-15T10:02:30.389Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-15T10:02:34.703Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-15T10:02:35.273Z",
+      "by": "sutradara",
+      "message": "Adegan 3 butuh aksi baru \"sitting-tired\" (Ibu duduk di kursi dapur dekat tumpukan piring kotor, bahu turun, satu tangan memijat pelan pundaknya sendiri, lalu menghela napas lelah.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-15T10:02:35.274Z",
+      "by": "sutradara",
+      "message": "Adegan 4 butuh aksi baru \"washing-dishes\" (Mamas berdiri di bangku kecil yang kokoh di depan bak cuci, menyabuni piring dengan spons, membilasnya di bawah keran, lalu menaruhnya di rak sambil badannya bergoyang kecil karena senang.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-15T10:02:35.275Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    }
+  ],
+  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
+  "script": {
+    "title": "Kenapa Rasulullah ﷺ Menyebut \"Ibumu\" Tiga Kali?",
+    "summary": "Shorts seri Kenapa Ya. Seseorang bertanya kepada Rasulullah ﷺ siapa yang paling berhak diperlakukan baik. Beliau menjawab \"ibumu\" tiga kali, lalu \"ayahmu\". Alasannya dijelaskan lewat firman Allah di Surat Luqman ayat 14: ibu mengandung kita dalam keadaan lemah, lalu menyusui kita sampai dua tahun. Mamas melihat Ibu lelah di dapur dan langsung membantu mencuci piring, sementara Ibu menemaninya dari dekat. Penonton diajak membantu Ibu hari ini tanpa disuruh.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Rasulullah ﷺ menyebut \"ibumu\" sampai tiga kali. Kenapa?",
+        "visualDirection": "Langit gurun senja dengan cahaya lembut. Hanya latar, tidak ada tokoh. Tulisan \"ibumu ×3\" muncul pelan."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Seseorang bertanya, siapa paling berhak kita perlakukan baik? Beliau menjawab: ibumu, ibumu, ibumu. Lalu ayahmu.",
+        "visualDirection": "Latar gurun dengan cahaya hangat. Tidak ada sosok yang digambar. Teks \"ibumu, ibumu, ibumu… ayahmu\" muncul satu per satu dengan tenang."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Kenapa? Allah berfirman di Surat Luqman ayat 14. Ibu mengandung kita dalam keadaan lemah. Lalu menyusui kita sampai dua tahun.",
+        "visualDirection": "Di dapur, Ibu duduk lelah di dekat tumpukan piring, Mamas mengintip dari pintu, dan Mochi meringkuk santai di kursi sambil ekornya bergerak pelan."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ibu duduk dulu, ya. Mamas yang cuci piring! Teman-teman, yuk bantu Ibu hari ini, tanpa disuruh!",
+        "visualDirection": "Di dapur, Mamas berdiri di bangku kecil yang kokoh dan mencuci piring dengan semangat, badannya sedikit bergoyang senang, sementara Ibu duduk di dekatnya sambil memangku Mochi dan menemaninya; suasananya hangat dan tenang."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "hadits",
+        "arabicText": "جَاءَ رَجُلٌ إِلَى رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَقَالَ: يَا رَسُولَ اللَّهِ، مَنْ أَحَقُّ النَّاسِ بِحُسْنِ صَحَابَتِي؟ قَالَ: أُمُّكَ. قَالَ: ثُمَّ مَنْ؟ قَالَ: ثُمَّ أُمُّكَ. قَالَ: ثُمَّ مَنْ؟ قَالَ: ثُمَّ أُمُّكَ. قَالَ: ثُمَّ مَنْ؟ قَالَ: ثُمَّ أَبُوكَ",
+        "translation": "Seorang laki-laki datang kepada Rasulullah ﷺ dan bertanya, \"Wahai Rasulullah, siapakah orang yang paling berhak aku perlakukan dengan baik?\" Beliau menjawab, \"Ibumu.\" Ia bertanya, \"Kemudian siapa?\" Beliau menjawab, \"Kemudian ibumu.\" Ia bertanya lagi, \"Kemudian siapa?\" Beliau menjawab, \"Kemudian ibumu.\" Ia bertanya, \"Kemudian siapa?\" Beliau menjawab, \"Kemudian ayahmu.\"",
+        "source": "HR. Bukhari no. 5971 (lafaz Bukhari) dan Muslim no. 2548, dari Abu Hurairah radhiyallahu 'anhu"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "وَوَصَّيْنَا الْإِنسَانَ بِوَالِدَيْهِ حَمَلَتْهُ أُمُّهُ وَهْنًا عَلَىٰ وَهْنٍ وَفِصَالُهُ فِي عَامَيْنِ أَنِ اشْكُرْ لِي وَلِوَالِدَيْكَ إِلَيَّ الْمَصِيرُ",
+        "latin": "Wa waṣṣainal-insāna biwālidaih, ḥamalat-hu ummuhu wahnan 'alā wahn, wa fiṣāluhu fī 'āmaini anisykur lī wa liwālidaik, ilayyal-maṣīr",
+        "translation": "Dan Kami perintahkan kepada manusia (agar berbuat baik) kepada kedua orang tuanya. Ibunya telah mengandungnya dalam keadaan lemah yang bertambah-tambah, dan menyapihnya dalam dua tahun. Bersyukurlah kepada-Ku dan kepada kedua orang tuamu. Hanya kepada-Kulah kembalimu.",
+        "source": "QS. Luqman (31): 14"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Hook di scene 1 kuat. Isinya 7 kata dan berupa pertanyaan 'Kenapa?' yang bikin penasaran. Jawabannya sudah muncul di scene 2 dan 3, tidak ditahan sampai akhir. Hook juga sesuai isi video, jadi tidak clickbait.",
+      "Total 59 kata, hanya satu konsep (birrul walidain, ibu didahulukan), dan tidak ada kalimat yang bertele-tele. Format Shorts sudah terpenuhi.",
+      "Syariat aman. Rasulullah ﷺ dan penanya tidak digambarkan, scene 1 dan 2 hanya menampilkan latar gurun dan teks. Tidak ada bacaan Arab di dalam scene, jadi aturan pemisahan bacaan dan pembicara Mamas tidak berlaku di sini.",
+      "Saran kecil (opsional) untuk scene 3: ganti 'dalam keadaan lemah' menjadi 'dalam keadaan lemah bertambah lemah' supaya lebih dekat ke arti 'wahnan 'alā wahn'. Hitungan katanya masih di bawah 65.",
+      "Saran kecil (opsional) untuk scene 3: 'menyusui kita sampai dua tahun' sudah benar maknanya karena fiṣāl berarti menyapih atau berhenti menyusu. Kalau mau lebih tepat ke teks ayat, bisa diganti 'menyapih kita dalam dua tahun'. Tapi untuk anak, 'menyusui sampai dua tahun' lebih mudah dipahami, jadi boleh tetap dipakai.",
+      "Saran visual (opsional) untuk scene 3 dan 4: Mochi ada di kursi dan dipangku di dapur dekat piring. Agar tetap terlihat bersih, letakkan Mochi di lantai atau di kursi yang jauh dari bak cuci.",
+      "Pastikan TTS membaca 'ﷺ' sebagai 'shallallahu 'alaihi wa sallam' dan tidak melewatkannya. Durasi tetap harus di bawah 60 detik dengan tempo 1,4 kata per detik."
+    ],
+    "humanCheck": [
+      "Dalil 1: HR. Bukhari no. 5971 dan Muslim no. 2548, dari Abu Hurairah. Teks Arabnya 'جَاءَ رَجُلٌ إِلَى رَسُولِ اللَّهِ ... مَنْ أَحَقُّ النَّاسِ بِحُسْنِ صَحَابَتِي؟ قَالَ: أُمُّكَ ... ثُمَّ أُمُّكَ ... ثُمَّ أُمُّكَ ... ثُمَّ أَبُوكَ'. Sejauh yang saya tahu teks dan nomornya sesuai lafaz Bukhari, tapi tolong cek lagi nomornya di kitab atau di dorar.net/sunnah.com. Lafaz Muslim sedikit berbeda.",
+      "Dalil 2: QS. Luqman (31): 14, 'وَوَصَّيْنَا الْإِنسَانَ بِوَالِدَيْهِ حَمَلَتْهُ أُمُّهُ وَهْنًا عَلَىٰ وَهْنٍ وَفِصَالُهُ فِي عَامَيْنِ أَنِ اشْكُرْ لِي وَلِوَالِدَيْكَ إِلَيَّ الْمَصِيرُ'. Cocokkan teks, transliterasi latin, dan terjemahannya dengan mushaf atau terjemah Kemenag.",
+      "Scene 3 memakai QS. Luqman 14 sebagai alasan kenapa ibu disebut tiga kali. Kaitan ini memang sering dijelaskan ulama, misalnya Ibnu Baththal dan al-Qurthubi yang menyebut beratnya mengandung, melahirkan, dan menyusui. Tapi kaitan ini adalah penjelasan ulama, bukan bunyi hadits itu sendiri. Tolong pastikan Anda nyaman dengan cara penyampaian ini.",
+      "Scene 3 menyebut 'menyusui sampai dua tahun', padahal ayatnya memakai kata 'menyapih (fiṣāl) dalam dua tahun'. Putuskan apakah parafrase ini bisa diterima.",
+      "Scene 4 memperlihatkan Mamas (4 tahun) mencuci piring di atas bangku dengan Ibu duduk menemani di dekatnya. Tolong pastikan visualnya jelas menunjukkan Mamas diawasi dan tidak ada benda tajam atau pecah belah yang berbahaya."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Rasulullah ﷺ menyebut \"ibumu\" sampai tiga kali. Kenapa?",
+      "background": "desert",
+      "characters": [],
+      "expression": "thinking",
+      "screenText": "Ibumu, tiga kali?",
+      "voiceTone": "penasaran dan lembut"
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Seseorang bertanya, siapa paling berhak kita perlakukan baik? Beliau menjawab: ibumu, ibumu, ibumu. Lalu ayahmu.",
+      "background": "desert",
+      "characters": [],
+      "expression": "calm",
+      "screenText": "Ibumu ×3, ayahmu",
+      "voiceTone": "bercerita hangat dan pelan"
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Kenapa? Allah berfirman di Surat Luqman ayat 14. Ibu mengandung kita dalam keadaan lemah. Lalu menyusui kita sampai dua tahun.",
+      "background": "kitchen",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "QS. Luqman: 14",
+      "props": [
+        "rice-plate"
+      ],
+      "voiceTone": "lembut dan haru",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        },
+        {
+          "character": "mamas",
+          "action": "approaching",
+          "at": "Lalu menyusui"
+        }
+      ],
+      "requestedAction": {
+        "name": "sitting-tired",
+        "character": "mother",
+        "description": "Ibu duduk di kursi dapur dekat tumpukan piring kotor, bahu turun, satu tangan memijat pelan pundaknya sendiri, lalu menghela napas lelah."
+      },
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "sad",
+          "at": "Ibu mengandung"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Lalu menyusui"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ibu duduk dulu, ya. Mamas yang cuci piring! Teman-teman, yuk bantu Ibu hari ini, tanpa disuruh!",
+      "background": "kitchen",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Bantu Ibu, yuk!",
+      "props": [
+        "rice-plate"
+      ],
+      "voiceTone": "ceria dan bersemangat",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Teman-teman"
+        },
+        {
+          "character": "mochi",
+          "action": "circling"
+        }
+      ],
+      "requestedAction": {
+        "name": "washing-dishes",
+        "character": "mamas",
+        "description": "Mamas berdiri di bangku kecil yang kokoh di depan bak cuci, menyabuni piring dengan spons, membilasnya di bawah keran, lalu menaruhnya di rak sambil badannya bergoyang kecil karena senang."
+      }
+    }
+  ],
+  "metadata": {
+    "title": "Kenapa Rasulullah ﷺ Sebut \"Ibumu\" 3 Kali? Berbakti pada Ibu",
+    "description": "Kenapa Rasulullah ﷺ menyebut \"ibumu\" sampai tiga kali? Di seri Kenapa Ya, kita belajar berbakti pada ibu, lalu Mamas membantu Ibu mencuci piring tanpa disuruh. (HR. Bukhari no. 5971 & Muslim no. 2548; QS. Luqman: 14)\n#Shorts #BerbaktiKepadaOrangTua #CeritaIslamiAnak",
+    "tags": [
+      "berbakti kepada ibu",
+      "hadits ibumu tiga kali",
+      "cerita islami anak",
+      "shorts islami anak",
+      "surat luqman ayat 14",
+      "birrul walidain untuk anak",
+      "adab kepada orang tua",
+      "kenapa ya",
+      "membantu ibu",
+      "belajar islam anak"
+    ],
+    "thumbnailText": "Ibumu 3 Kali?"
+  }
+}

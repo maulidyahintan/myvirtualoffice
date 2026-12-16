@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { ACTIONS, DEFAULT_CHARACTER_LOOKS } from './constants.ts';
 import type { AppConfig } from './types.ts';
-import { CHILD_ONLY_ACTIONS, MOCHI_ONLY_ACTIONS, canPerform, characterLooks } from './channel.ts';
+import { CHILD_ONLY_ACTIONS, MOCHI_ONLY_ACTIONS, canPerform, characterLooks, faceStyleOf, mixesArabicAndIndonesian, needsHumanVoice } from './channel.ts';
 
 describe('canPerform', () => {
   it('lets Mochi do its own actions and play', () => {
@@ -19,7 +19,7 @@ describe('canPerform', () => {
   });
 
   it('lets Mamas and Mother do every action that is not cat-only', () => {
-    const humanActions = ACTIONS.filter((action) => !MOCHI_ONLY_ACTIONS.includes(action) && !CHILD_ONLY_ACTIONS.includes(action) && action !== 'hugging');
+    const humanActions = ACTIONS.filter((action) => !MOCHI_ONLY_ACTIONS.includes(action) && !CHILD_ONLY_ACTIONS.includes(action) && action !== 'hugging' && action !== 'scratching-head' && action !== 'sleeping-in-bed' && action !== 'stacking-blocks' && action !== 'turning-on-flashlight' && action !== 'doing-wudhu' && action !== 'drying-face-with-towel' && action !== 'falling-asleep' && action !== 'kicking-ball' && action !== 'lying-on-right-side' && action !== 'praying-hastily' && action !== 'rolling-in-bed' && action !== 'shaking-pillow' && action !== 'pointing-at-sky' && action !== 'swinging' && action !== 'pointing-at-bee' && action !== 'drawing-with-crayon' && action !== 'gripping-swing-rope' && action !== 'holding-shoulders' && action !== 'pushing-swing' && action !== 'shaking-hands' && action !== 'stomping-arms-crossed' && action !== 'tugging-swing-rope' && action !== 'lifting-water-dipper' && action !== 'lifting-plate-carefully' && action !== 'yawning-wide' && action !== 'waving-goodbye' && action !== 'watching-tv-hugging-pillow' && action !== 'knocking-door' && action !== 'catching-falling-cake' && action !== 'putting-toys-in-box' && action !== 'writing-schedule' && action !== 'peeking-into-box-sneakily' && action !== 'ducking-under-desk' && action !== 'brushing-teeth');
     for (const action of humanActions) {
       expect(canPerform('mamas', action)).toBe(true);
       expect(canPerform('mother', action)).toBe(true);
@@ -45,11 +45,295 @@ describe('canPerform', () => {
     expect(canPerform('mochi', 'craving')).toBe(false);
   });
 
+  it('lets only Mamas tug the swing rope (Ali is drawn with him)', () => {
+    expect(canPerform('mamas', 'tugging-swing-rope')).toBe(true);
+    expect(canPerform('friend', 'tugging-swing-rope')).toBe(false);
+    expect(canPerform('mother', 'tugging-swing-rope')).toBe(false);
+    expect(canPerform('mochi', 'tugging-swing-rope')).toBe(false);
+  });
+
   it('lets only the children hide under the blanket', () => {
     expect(canPerform('mamas', 'hiding-under-blanket')).toBe(true);
     expect(canPerform('friend', 'hiding-under-blanket')).toBe(true);
     expect(canPerform('mother', 'hiding-under-blanket')).toBe(false);
     expect(canPerform('mochi', 'hiding-under-blanket')).toBe(false);
+  });
+
+  it("lets only Mother dry a child's face with a towel", () => {
+    expect(canPerform('mother', 'drying-face-with-towel')).toBe(true);
+    for (const character of ['mamas', 'friend', 'mochi'] as const) expect(canPerform(character, 'drying-face-with-towel')).toBe(false);
+  });
+
+  it("lets only Mother hold a child's shoulders", () => {
+    expect(canPerform('mother', 'holding-shoulders')).toBe(true);
+    for (const character of ['mamas', 'friend', 'mochi'] as const) expect(canPerform(character, 'holding-shoulders')).toBe(false);
+  });
+
+  it('lets only Mother lift the plate of biscuits carefully off the mat', () => {
+    expect(canPerform('mother', 'lifting-plate-carefully')).toBe(true);
+    for (const character of ['mamas', 'friend', 'mochi'] as const) expect(canPerform(character, 'lifting-plate-carefully')).toBe(false);
+  });
+
+  it('lets only Mother and Mamas cover the mouth with a hand while yawning', () => {
+    expect(canPerform('mother', 'covering-mouth-with-hand')).toBe(true);
+    expect(canPerform('mamas', 'covering-mouth-with-hand')).toBe(true);
+    for (const character of ['friend', 'mochi'] as const) expect(canPerform(character, 'covering-mouth-with-hand')).toBe(false);
+  });
+
+  it('lets only Mamas and Mother shake out a blanket', () => {
+    expect(canPerform('mamas', 'shaking-blanket')).toBe(true);
+    expect(canPerform('mother', 'shaking-blanket')).toBe(true);
+    for (const character of ['friend', 'mochi'] as const) expect(canPerform(character, 'shaking-blanket')).toBe(false);
+  });
+
+  it('lets only Mochi hide under the sofa', () => {
+    expect(canPerform('mochi', 'hiding-under-sofa')).toBe(true);
+    for (const character of ['mamas', 'mother', 'friend'] as const) expect(canPerform(character, 'hiding-under-sofa')).toBe(false);
+  });
+
+  it('lets only Mamas shake a pillow', () => {
+    expect(canPerform('mamas', 'shaking-pillow')).toBe(true);
+    for (const character of ['friend', 'mother', 'mochi'] as const) expect(canPerform(character, 'shaking-pillow')).toBe(false);
+  });
+
+  it('lets only Mamas scratch his cap', () => {
+    expect(canPerform('mamas', 'scratching-head')).toBe(true);
+    expect(canPerform('friend', 'scratching-head')).toBe(false);
+    expect(canPerform('mother', 'scratching-head')).toBe(false);
+    expect(canPerform('mochi', 'scratching-head')).toBe(false);
+  });
+
+  it('lets only Mamas sleep tucked in bed', () => {
+    expect(canPerform('mamas', 'sleeping-in-bed')).toBe(true);
+    expect(canPerform('friend', 'sleeping-in-bed')).toBe(false);
+    expect(canPerform('mother', 'sleeping-in-bed')).toBe(false);
+    expect(canPerform('mochi', 'sleeping-in-bed')).toBe(false);
+  });
+
+  it('lets only Mamas fall asleep in bed', () => {
+    expect(canPerform('mamas', 'falling-asleep')).toBe(true);
+    expect(canPerform('friend', 'falling-asleep')).toBe(false);
+    expect(canPerform('mother', 'falling-asleep')).toBe(false);
+    expect(canPerform('mochi', 'falling-asleep')).toBe(false);
+  });
+
+  it('lets only Mamas lie on his right side in bed', () => {
+    expect(canPerform('mamas', 'lying-on-right-side')).toBe(true);
+    for (const character of ['friend', 'mother', 'mochi'] as const) expect(canPerform(character, 'lying-on-right-side')).toBe(false);
+  });
+
+  it('lets only Mamas roll restlessly in bed', () => {
+    expect(canPerform('mamas', 'rolling-in-bed')).toBe(true);
+    for (const character of ['friend', 'mother', 'mochi'] as const) expect(canPerform(character, 'rolling-in-bed')).toBe(false);
+  });
+
+  it('gives the collapsing block tower to the children only', () => {
+    expect(canPerform('mamas', 'blocks-collapsing')).toBe(true);
+    expect(canPerform('friend', 'blocks-collapsing')).toBe(true);
+    expect(canPerform('mother', 'blocks-collapsing')).toBe(false);
+    expect(canPerform('mochi', 'blocks-collapsing')).toBe(false);
+  });
+
+  it('lets only Mamas stack blocks', () => {
+    expect(canPerform('mamas', 'stacking-blocks')).toBe(true);
+    expect(canPerform('friend', 'stacking-blocks')).toBe(false);
+    expect(canPerform('mother', 'stacking-blocks')).toBe(false);
+    expect(canPerform('mochi', 'stacking-blocks')).toBe(false);
+  });
+
+  it('lets only Mamas pray in a hurry', () => {
+    expect(canPerform('mamas', 'praying-hastily')).toBe(true);
+    for (const character of ['friend', 'mother', 'mochi'] as const) expect(canPerform(character, 'praying-hastily')).toBe(false);
+  });
+
+  it('lets both children perform the prayer, but not Mother or Mochi', () => {
+    for (const character of ['mamas', 'friend'] as const) expect(canPerform(character, 'performing-salah')).toBe(true);
+    for (const character of ['mother', 'mochi'] as const) expect(canPerform(character, 'performing-salah')).toBe(false);
+  });
+
+  it('lets only Mamas brush his teeth at the sink', () => {
+    expect(canPerform('mamas', 'brushing-teeth')).toBe(true);
+    for (const character of ['friend', 'mother', 'mochi'] as const) expect(canPerform(character, 'brushing-teeth')).toBe(false);
+  });
+
+  it('lets only Mamas do wudhu at the tap', () => {
+    expect(canPerform('mamas', 'doing-wudhu')).toBe(true);
+    for (const character of ['friend', 'mother', 'mochi'] as const) expect(canPerform(character, 'doing-wudhu')).toBe(false);
+  });
+
+  it('lets only Mamas draw with a crayon', () => {
+    expect(canPerform('mamas', 'drawing-with-crayon')).toBe(true);
+    for (const character of ['friend', 'mother', 'mochi'] as const) expect(canPerform(character, 'drawing-with-crayon')).toBe(false);
+  });
+
+  it('lets only Mamas draw his schedule with crayons', () => {
+    expect(canPerform('mamas', 'writing-schedule')).toBe(true);
+    for (const character of ['friend', 'mother', 'mochi'] as const) expect(canPerform(character, 'writing-schedule')).toBe(false);
+  });
+
+  it('lets only Mamas kick the ball', () => {
+    expect(canPerform('mamas', 'kicking-ball')).toBe(true);
+    for (const character of ['friend', 'mother', 'mochi'] as const) expect(canPerform(character, 'kicking-ball')).toBe(false);
+  });
+
+  it('lets only Mamas point at the bee', () => {
+    expect(canPerform('mamas', 'pointing-at-bee')).toBe(true);
+    for (const character of ['friend', 'mother', 'mochi'] as const) expect(canPerform(character, 'pointing-at-bee')).toBe(false);
+  });
+
+  it('lets only Mamas point at the sky', () => {
+    expect(canPerform('mamas', 'pointing-at-sky')).toBe(true);
+    for (const character of ['friend', 'mother', 'mochi'] as const) expect(canPerform(character, 'pointing-at-sky')).toBe(false);
+  });
+
+  it('lets only Mamas wave goodbye', () => {
+    expect(canPerform('mamas', 'waving-goodbye')).toBe(true);
+    for (const character of ['friend', 'mother', 'mochi'] as const) expect(canPerform(character, 'waving-goodbye')).toBe(false);
+  });
+
+  it('lets only Mamas knock on the door', () => {
+    expect(canPerform('mamas', 'knocking-door')).toBe(true);
+    for (const character of ['friend', 'mother', 'mochi'] as const) expect(canPerform(character, 'knocking-door')).toBe(false);
+  });
+
+  it('lets only Mamas catch the falling cake', () => {
+    expect(canPerform('mamas', 'catching-falling-cake')).toBe(true);
+    for (const character of ['friend', 'mother', 'mochi'] as const) expect(canPerform(character, 'catching-falling-cake')).toBe(false);
+  });
+
+  it('lets only Mamas put his toys away in the toy box', () => {
+    expect(canPerform('mamas', 'putting-toys-in-box')).toBe(true);
+    for (const character of ['friend', 'mother', 'mochi'] as const) expect(canPerform(character, 'putting-toys-in-box')).toBe(false);
+  });
+
+  it('lets only Mamas duck under the desk, with Mother drawn beside him', () => {
+    expect(canPerform('mamas', 'ducking-under-desk')).toBe(true);
+    for (const character of ['friend', 'mother', 'mochi'] as const) expect(canPerform(character, 'ducking-under-desk')).toBe(false);
+  });
+
+  it('lets only the friend swing on the swing', () => {
+    expect(canPerform('friend', 'swinging')).toBe(true);
+    for (const character of ['mamas', 'mother', 'mochi'] as const) expect(canPerform(character, 'swinging')).toBe(false);
+  });
+
+  it('lets only Mamas stomp with his arms crossed', () => {
+    expect(canPerform('mamas', 'stomping-arms-crossed')).toBe(true);
+    for (const character of ['friend', 'mother', 'mochi'] as const) expect(canPerform(character, 'stomping-arms-crossed')).toBe(false);
+  });
+
+  it('lets only Mamas lift a water dipper at the ants', () => {
+    expect(canPerform('mamas', 'lifting-water-dipper')).toBe(true);
+    for (const character of ['friend', 'mother', 'mochi'] as const) expect(canPerform(character, 'lifting-water-dipper')).toBe(false);
+  });
+
+  it('lets only Mamas hold out his hand to shake hands', () => {
+    expect(canPerform('mamas', 'shaking-hands')).toBe(true);
+    for (const character of ['friend', 'mother', 'mochi'] as const) expect(canPerform(character, 'shaking-hands')).toBe(false);
+  });
+
+  it('lets only Mamas push the swing', () => {
+    expect(canPerform('mamas', 'pushing-swing')).toBe(true);
+    for (const character of ['friend', 'mother', 'mochi'] as const) expect(canPerform(character, 'pushing-swing')).toBe(false);
+  });
+
+  it('lets only Mamas grip the swing rope', () => {
+    expect(canPerform('mamas', 'gripping-swing-rope')).toBe(true);
+    for (const character of ['friend', 'mother', 'mochi'] as const) expect(canPerform(character, 'gripping-swing-rope')).toBe(false);
+  });
+
+  it('lets only Mother turn on the flashlight', () => {
+    expect(canPerform('mother', 'turning-on-flashlight')).toBe(true);
+    for (const character of ['mamas', 'friend', 'mochi'] as const) expect(canPerform(character, 'turning-on-flashlight')).toBe(false);
+  });
+
+  it('lets only Mochi hide behind the sofa', () => {
+    expect(canPerform('mochi', 'hiding-behind-sofa')).toBe(true);
+    for (const character of ['mamas', 'mother', 'friend'] as const) expect(canPerform(character, 'hiding-behind-sofa')).toBe(false);
+  });
+
+  it('lets only Mochi hide behind the pillow', () => {
+    expect(canPerform('mochi', 'hiding-behind-pillow')).toBe(true);
+    for (const character of ['mamas', 'mother', 'friend'] as const) expect(canPerform(character, 'hiding-behind-pillow')).toBe(false);
+  });
+
+  it('lets only Mochi jump over the puddle', () => {
+    expect(canPerform('mochi', 'jumping-over-puddle')).toBe(true);
+    for (const character of ['mamas', 'mother', 'friend'] as const) expect(canPerform(character, 'jumping-over-puddle')).toBe(false);
+  });
+
+  it('lets only Mochi groom its tail', () => {
+    expect(canPerform('mochi', 'grooming-tail')).toBe(true);
+    for (const character of ['mamas', 'mother', 'friend'] as const) expect(canPerform(character, 'grooming-tail')).toBe(false);
+  });
+
+  it('lets only Mochi push the toy car under the sofa', () => {
+    expect(canPerform('mochi', 'pushing-toy-car')).toBe(true);
+    for (const character of ['mamas', 'mother', 'friend'] as const) expect(canPerform(character, 'pushing-toy-car')).toBe(false);
+  });
+
+  it('lets only Mochi sit on the swing', () => {
+    expect(canPerform('mochi', 'sitting-on-swing')).toBe(true);
+    for (const character of ['mamas', 'mother', 'friend'] as const) expect(canPerform(character, 'sitting-on-swing')).toBe(false);
+  });
+
+  it('lets only Mochi chase the drifting leaf', () => {
+    expect(canPerform('mochi', 'chasing-leaf')).toBe(true);
+    for (const character of ['mamas', 'mother', 'friend'] as const) expect(canPerform(character, 'chasing-leaf')).toBe(false);
+  });
+
+  it('lets only Mochi drink from the water bowl', () => {
+    expect(canPerform('mochi', 'drinking-from-bowl')).toBe(true);
+    for (const character of ['mamas', 'mother', 'friend'] as const) expect(canPerform(character, 'drinking-from-bowl')).toBe(false);
+  });
+
+  it('lets only Mochi fall into the puddle', () => {
+    expect(canPerform('mochi', 'falling-into-puddle')).toBe(true);
+    for (const character of ['mamas', 'mother', 'friend'] as const) expect(canPerform(character, 'falling-into-puddle')).toBe(false);
+  });
+
+  it('lets only Mochi wander about lost', () => {
+    expect(canPerform('mochi', 'wandering-lost')).toBe(true);
+    for (const character of ['mamas', 'mother', 'friend'] as const) expect(canPerform(character, 'wandering-lost')).toBe(false);
+  });
+
+  it('lets only Mochi chase the leaf over the fence', () => {
+    expect(canPerform('mochi', 'chasing-leaf-over-fence')).toBe(true);
+    for (const character of ['mamas', 'mother', 'friend'] as const) expect(canPerform(character, 'chasing-leaf-over-fence')).toBe(false);
+  });
+
+  it('lets only Mochi sneeze and roll over in the grass', () => {
+    expect(canPerform('mochi', 'sneezing-and-rolling')).toBe(true);
+    for (const character of ['mamas', 'mother', 'friend'] as const) expect(canPerform(character, 'sneezing-and-rolling')).toBe(false);
+  });
+
+  it('lets only Mochi paw at the ball on the TV screen', () => {
+    expect(canPerform('mochi', 'pawing-at-tv-screen')).toBe(true);
+    for (const character of ['mamas', 'mother', 'friend'] as const) expect(canPerform(character, 'pawing-at-tv-screen')).toBe(false);
+  });
+
+  it('lets only Mochi dash under the study desk', () => {
+    expect(canPerform('mochi', 'dashing-under-desk')).toBe(true);
+    for (const character of ['mamas', 'mother', 'friend'] as const) expect(canPerform(character, 'dashing-under-desk')).toBe(false);
+  });
+
+  it('lets only Mochi cover its head with its paws', () => {
+    expect(canPerform('mochi', 'covering-head-with-paws')).toBe(true);
+    for (const character of ['mamas', 'mother', 'friend'] as const) expect(canPerform(character, 'covering-head-with-paws')).toBe(false);
+  });
+
+  it('lets only Mamas stretch and yawn wide on the bed', () => {
+    expect(canPerform('mamas', 'yawning-wide')).toBe(true);
+    for (const character of ['mother', 'mochi', 'friend'] as const) expect(canPerform(character, 'yawning-wide')).toBe(false);
+  });
+
+  it('lets only Mamas watch TV on the sofa hugging a pillow', () => {
+    expect(canPerform('mamas', 'watching-tv-hugging-pillow')).toBe(true);
+    for (const character of ['mother', 'mochi', 'friend'] as const) expect(canPerform(character, 'watching-tv-hugging-pillow')).toBe(false);
+  });
+
+  it('lets only Mamas sneakily peek into the cake box', () => {
+    expect(canPerform('mamas', 'peeking-into-box-sneakily')).toBe(true);
+    for (const character of ['mother', 'mochi', 'friend'] as const) expect(canPerform(character, 'peeking-into-box-sneakily')).toBe(false);
   });
 
   it('lets everyone but the cat open the front door', () => {
@@ -70,5 +354,36 @@ describe('characterLooks', () => {
     const looks = characterLooks({ characterLooks: { friend: { shirt: '#123456' } } } as AppConfig);
     expect(looks.friend.shirt).toBe('#123456');
     expect(looks.friend.hair).toBe(DEFAULT_CHARACTER_LOOKS.friend.hair);
+  });
+});
+
+describe('faceStyleOf', () => {
+  it('draws characters faceless unless the owner chose faces', () => {
+    expect(faceStyleOf({} as AppConfig)).toBe('faceless');
+    expect(faceStyleOf({ faceStyle: 'faces' } as AppConfig)).toBe('faces');
+  });
+});
+
+describe('needsHumanVoice with honorifics', () => {
+  const story = (narration: string) => ({ type: 'story' as const, narration });
+
+  it('lets the AI voice read a sentence whose only Arabic is the salawat after Rasulullah', () => {
+    const scene = story("Ibu jelaskan pelan-pelan, ya. Rasulullah shallallāhu 'alaihi wa sallam bersabda, mimpi yang baik datangnya dari Allah.");
+    expect(needsHumanVoice(scene)).toBe(false);
+    expect(mixesArabicAndIndonesian(scene)).toBe(false);
+  });
+
+  it.each([
+    'Nabi Muhammad sallallahu alaihi wasallam sangat sayang anak-anak.',
+    'Allah subhānahu wa ta‘ālā Maha Melihat.',
+    "Abu Bakar radhiyallāhu 'anhu adalah sahabat Nabi.",
+    "Nabi Musa 'alaihis-salām berdoa kepada Allah.",
+  ])('does not count the honorific in "%s" as a recitation', (narration) => {
+    expect(needsHumanVoice(story(narration))).toBe(false);
+  });
+
+  it('still asks for a human voice when a real recitation follows the honorific', () => {
+    const scene = story("Rasulullah shallallāhu 'alaihi wa sallam mengajarkan: A'ūdzu billāhi minasy-syaithānir-rajīm.");
+    expect(needsHumanVoice(scene)).toBe(true);
   });
 });

@@ -1,7 +1,7 @@
 {
   "id": "hafalan-surat-al-lahab-67db",
   "created": "2026-11-05T10:58:31.050Z",
-  "modified": "2026-11-05T14:28:40.991Z",
+  "modified": "2026-12-16T04:47:57.631Z",
   "status": "scheduled",
   "idea": {
     "title": "Hafalan Surat Al-Lahab",
@@ -428,5 +428,60 @@
       "name": "Hafalan",
       "id": "PLQpeKIzmWSxQ"
     }
+  },
+  "retention": {
+    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "videoId": "vN4qslSf8UQ",
+    "videoSeconds": 56,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 1.5,
+        "end": 11.5,
+        "audienceStart": 1.3505249999999998,
+        "audienceEnd": 0.8872,
+        "leftShare": 0.3430702874807944
+      },
+      {
+        "scene": 2,
+        "start": 11.5,
+        "end": 20.5,
+        "audienceStart": 0.8872,
+        "audienceEnd": 0.6623892857142857,
+        "leftShare": 0.2533935012237537
+      },
+      {
+        "scene": 3,
+        "start": 20.5,
+        "end": 29.5,
+        "audienceStart": 0.6623892857142857,
+        "audienceEnd": 0.5895,
+        "leftShare": 0.11003995276838707
+      },
+      {
+        "scene": 4,
+        "start": 29.5,
+        "end": 35.5,
+        "audienceStart": 0.5895,
+        "audienceEnd": 0.5474,
+        "leftShare": 0.07141645462256152
+      },
+      {
+        "scene": 5,
+        "start": 35.5,
+        "end": 42.5,
+        "audienceStart": 0.5474,
+        "audienceEnd": 0.5297999999999999,
+        "leftShare": 0.03215199123127521
+      },
+      {
+        "scene": 6,
+        "start": 42.5,
+        "end": 53.96666666666667,
+        "audienceStart": 0.5297999999999999,
+        "audienceEnd": 0.4092083333333333,
+        "leftShare": 0.22761733987668298
+      }
+    ]
   }
 }

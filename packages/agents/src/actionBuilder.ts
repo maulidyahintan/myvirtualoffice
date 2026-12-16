@@ -11,6 +11,7 @@ import {
   BACKGROUNDS,
   EXPRESSIONS,
   addLog,
+  faceStyleOf,
   getActionRequest,
   loadConfig,
   notify,
@@ -21,6 +22,8 @@ import {
   type Scene,
 } from '@kantor/shared';
 import { toolDecision } from './actionGuard.ts';
+import { gitFailure, isStaleMergeLock, mergeTreeConflicts } from './actionMerge.ts';
+import { agentResultProblem } from './agentResult.ts';
 
 const run = promisify(execFile);
 const MAX_OUTPUT_BYTES = 20 * 1024 * 1024;
@@ -95,11 +98,12 @@ function buildPrompt(request: ActionRequest, feedback?: string): string {
     .join('\n\n');
 }
 
-async function runBuilderAgent(request: ActionRequest, worktree: string, feedback?: string): Promise<BuilderResult> {
+/** Run the builder agent in the action's worktree (guarded by actionGuard) and return its structured answer. */
+async function runWorktreeAgent<T extends z.ZodType>(prompt: string, output: T, worktree: string): Promise<z.infer<T>> {
   const systemPrompt = fs.readFileSync(path.join(paths.prompts(), 'pembuat-aksi.md'), 'utf8');
-  const { $schema: _, ...schema } = z.toJSONSchema(BuilderOutput, { target: 'draft-7' }) as Record<string, unknown>;
+  const { $schema: _, ...schema } = z.toJSONSchema(output, { target: 'draft-7' }) as Record<string, unknown>;
   const conversation = query({
-    prompt: buildPrompt(request, feedback),
+    prompt,
     options: {
       cwd: worktree,
       systemPrompt,
@@ -115,12 +119,19 @@ async function runBuilderAgent(request: ActionRequest, worktree: string, feedbac
   for await (const message of conversation) {
     if (message.type !== 'result') continue;
     if (message.subtype !== 'success') throw new Error(`Pembuat aksi berhenti: ${message.subtype}`);
-    const parsed = BuilderOutput.safeParse(message.structured_output);
+    const problem = agentResultProblem(message);
+    if (problem) throw new Error(`Pembuat aksi berhenti: ${problem}`);
+    const parsed = output.safeParse(message.structured_output);
     if (!parsed.success) throw new Error(`Hasil pembuat aksi tidak sesuai format: ${parsed.error.message}`);
     return parsed.data;
   }
   throw new Error('Pembuat aksi berhenti tanpa hasil');
 }
+
+const runBuilderAgent = (request: ActionRequest, worktree: string, feedback?: string): Promise<BuilderResult> =>
+  runWorktreeAgent(buildPrompt(request, feedback), BuilderOutput, worktree);
+
+const SyncOutput = z.object({ summary: z.string() });
 
 /** Typecheck every package and run the tests in the worktree; the errors when something fails. */
 async function verify(worktree: string): Promise<string | undefined> {
@@ -148,7 +159,8 @@ async function renderSample(request: ActionRequest, sample: BuilderResult['sampl
     expression: sample.expression,
     actions: [{ character: actor, action: request.name }],
   } as unknown as Scene;
-  const props = { channelName: cfg.channelName, seriesName: 'Contoh aksi baru', title: request.name, scenes: [scene], characterLooks: cfg.characterLooks };
+  // the owner only judges the movement: no opening or closing around it
+  const props = { channelName: cfg.channelName, seriesName: 'Contoh aksi baru', title: request.name, scenes: [scene], isActionPreview: true, characterLooks: cfg.characterLooks, faceStyle: faceStyleOf(cfg) };
   const propsFile = path.join(worktree, 'contoh-aksi.props.json');
   fs.writeFileSync(propsFile, JSON.stringify(props));
   const output = path.join(paths.renders(), sampleFile(request.name));
@@ -188,21 +200,126 @@ export async function buildActionRequest(name: string) {
   }
 }
 
-/** Merge an approved action into the project and tell the episodes that asked for it. */
+/** The action's worktree, recreated from its branch when it was cleaned away meanwhile. */
+async function worktreeFor(name: string, branch: string): Promise<string> {
+  const worktree = worktreeOf(name);
+  if (fs.existsSync(worktree)) return worktree;
+  await git(['worktree', 'prune']);
+  fs.mkdirSync(path.dirname(worktree), { recursive: true });
+  await git(['worktree', 'add', worktree, branch]);
+  linkInstalledPackages(worktree);
+  return worktree;
+}
+
+/** Prompt for the builder when its branch clashes with what was added to the project since it was built. */
+function syncPrompt(request: ActionRequest, files: string[], feedback?: string): string {
+  return [
+    `Aksi \`${request.name}\` dibuat dari versi proyek yang lebih lama. Versi proyek terbaru sudah digabung ke cabang ini, dan bentrok di:`,
+    files.map((file) => `- ${file}`).join('\n'),
+    'Selesaikan setiap bentrokan (tanda <<<<<<<, =======, >>>>>>>): pertahankan KEDUA perubahan (aksi ini dan perubahan terbaru proyek),',
+    'misalnya gabungkan daftar aksi, case, import, dan test dari kedua sisi; jangan buang perilaku aksi lain. Hapus semua tanda konflik.',
+    feedback ? `Pemeriksaan sebelumnya belum lolos. Perbaiki error ini:\n${feedback}` : '',
+    'Lalu jalankan typecheck dan test seperti biasa. Kembalikan `summary` singkat (bahasa Indonesia).',
+  ]
+    .filter(Boolean)
+    .join('\n\n');
+}
+
+/**
+ * Bring an action branch up to date with the project before merging it: the project's latest commit is merged
+ * into the branch in its own worktree; clashes (several new actions edit the same lists) are resolved by the
+ * builder keeping both sides, and the typecheck and tests must pass again.
+ */
+async function syncWithProject(request: ActionRequest, branch: string) {
+  const worktree = await worktreeFor(request.name, branch);
+  const head = (await git(['rev-parse', 'HEAD'])).stdout.trim();
+  const message = `chore: bring the '${request.name}' action up to date with the project`;
+  const clean = await git(['merge', '--no-edit', '-m', message, head], worktree).then(
+    () => true,
+    () => false,
+  );
+  const conflicts = clean ? [] : (await git(['diff', '--name-only', '--diff-filter=U'], worktree)).stdout.split('\n').filter(Boolean);
+  let feedback: string | undefined = clean ? await verify(worktree) : undefined;
+  for (let attempt = 1; (conflicts.length && attempt === 1) || (feedback && attempt <= MAX_ATTEMPTS); attempt++) {
+    await runWorktreeAgent(syncPrompt(request, conflicts.length ? conflicts : ['(tidak ada bentrokan teks; perbaiki error-nya)'], feedback), SyncOutput, worktree);
+    feedback = await verify(worktree);
+  }
+  if (feedback) {
+    await git(['merge', '--abort'], worktree).catch(() => undefined); // nothing to abort when the merge was already committed
+    throw new Error(`Aksi belum bisa disesuaikan dengan versi proyek terbaru:\n${feedback}`);
+  }
+  await git(['add', '-A'], worktree);
+  const pending = await git(['diff', '--cached', '--quiet'], worktree).then(
+    () => false,
+    () => true,
+  );
+  if (pending) await git(['commit', '-q', '--no-edit', '-m', message, '-m', CO_AUTHOR], worktree);
+}
+
+const MERGE_LOCK_POLL_MS = 3000;
+const mergeLockDir = () => path.join(paths.data(), '.action-merge.lock');
+
+/**
+ * Approvals merge one at a time: several approved together each checked the project before the others had
+ * merged, then clashed. The lock is a directory (created atomically); one left by a crash goes stale.
+ */
+async function withMergeLock<T>(work: () => Promise<T>): Promise<T> {
+  const lock = mergeLockDir();
+  for (;;) {
+    try {
+      fs.mkdirSync(lock);
+      break;
+    } catch {
+      // another approval is merging: wait for it, unless its lock was left behind by a crash
+      const takenAt = fs.statSync(lock, { throwIfNoEntry: false })?.mtimeMs;
+      if (takenAt !== undefined && isStaleMergeLock(takenAt, Date.now())) fs.rmSync(lock, { recursive: true, force: true });
+      else await new Promise((resolve) => setTimeout(resolve, MERGE_LOCK_POLL_MS));
+    }
+  }
+  try {
+    return await work();
+  } finally {
+    fs.rmSync(lock, { recursive: true, force: true });
+  }
+}
+
+/** Merge an approved action into the project (one approval at a time) and tell the episodes that asked for it. */
 export async function approveActionRequest(name: string) {
   const request = getActionRequest(name);
   if (!request?.branch || request.status !== 'ready') throw new Error(`Aksi ${name} belum siap digabung`);
+  updateActionRequest(name, { note: 'Menunggu giliran digabung (aksi lain sedang digabung)…' });
+  await withMergeLock(() => mergeApprovedAction(name));
+}
+
+async function mergeApprovedAction(name: string) {
+  const request = getActionRequest(name);
+  if (!request?.branch || request.status !== 'ready') throw new Error(`Aksi ${name} belum siap digabung`);
+  // a branch merged by hand (e.g. after resolving a conflict with another new action) only needs tidying up
+  const alreadyMerged = await git(['merge-base', '--is-ancestor', request.branch, 'HEAD']).then(
+    () => true,
+    () => false,
+  );
   try {
-    await git(['merge', '--no-ff', request.branch, '-m', `feat(video): merge the '${name}' action approved by the owner`, '-m', CO_AUTHOR]);
+    if (!alreadyMerged) {
+      // built from an older version of the project: bring it up to date first, so the merge itself is clean
+      updateActionRequest(name, { note: 'Menggabungkan aksi ke proyek…' });
+      const preview = await git(['merge-tree', '--write-tree', '--name-only', 'HEAD', request.branch]).catch((error: { stdout?: string }) => ({ stdout: error.stdout ?? '' }));
+      if (mergeTreeConflicts(preview.stdout).length) {
+        updateActionRequest(name, { note: 'Menyesuaikan aksi dengan versi proyek terbaru (ada bentrokan dengan aksi atau fitur lain)…' });
+        await syncWithProject(request, request.branch);
+      }
+      await git(['merge', '--no-ff', request.branch, '-m', `feat(video): merge the '${name}' action approved by the owner`, '-m', CO_AUTHOR]);
+    }
   } catch (error) {
     await git(['merge', '--abort']).catch(() => undefined); // nothing to abort when the merge did not start
-    const reason = error instanceof Error ? error.message : String(error);
-    updateActionRequest(name, { note: `Belum bisa digabung (simpan atau commit dulu perubahan yang terbuka): ${reason.slice(0, 500)}` });
+    const problem = `Belum bisa digabung: ${gitFailure(error).slice(0, ERROR_EXCERPT_CHARS)}`;
+    updateActionRequest(name, { note: problem, problem });
+    notify({ title: `Aksi "${name}" belum bisa digabung`, message: problem.slice(0, 300), link: '/action-requests' });
     throw error;
   }
   await removeWorktree(name);
   await git(['branch', '-d', request.branch]).catch(() => undefined); // already merged, deleting is tidy-up only
-  updateActionRequest(name, { status: 'approved', branch: undefined, note: 'Sudah digabung ke proyek dan siap dipakai Sutradara.' });
+  updateActionRequest(name, { status: 'approved', branch: undefined, problem: undefined, note: 'Sudah digabung ke proyek dan siap dipakai Sutradara.' });
   for (const ref of request.scenes) {
     addLog(ref.episodeId, 'pembuat-aksi', `Aksi baru "${name}" sudah tersedia untuk adegan ${ref.scene}; klik "Pakai di adegan" di halaman Aksi Baru`);
   }

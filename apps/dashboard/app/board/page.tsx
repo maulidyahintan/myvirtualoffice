@@ -97,8 +97,8 @@ export default async function PapanKerja({ searchParams }: { searchParams: Promi
       <form action={startResearch} className="panel row">
         <div style={{ flex: 1, minWidth: 260 }}>
           <label>
-            Arahan untuk Content Research (opsional)
-            <input type="text" name="arahan" placeholder="contoh: fokus persiapan Ramadhan untuk usia 4-6" />
+            Topik yang mau diriset (opsional)
+            <input type="text" name="arahan" placeholder="contoh: kenapa kita tidak boleh menggambar makhluk hidup" />
           </label>
         </div>
         <SubmitButton type="submit" disabled={risetJalan}>

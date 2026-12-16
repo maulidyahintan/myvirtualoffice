@@ -1,0 +1,18 @@
+{
+  "name": "drying-face-with-towel",
+  "description": "Ibu berlutut setinggi Mamas dan mengeringkan wajah Mamas dengan handuk kecil, menepuk-nepuk lembut.",
+  "characters": [
+    "mother"
+  ],
+  "scenes": [
+    {
+      "episodeId": "mamas-belum-ngantuk-4-kebiasaan-tidur-ra-5184",
+      "scene": 7
+    }
+  ],
+  "status": "approved",
+  "created": "2026-11-17T09:48:31.384Z",
+  "updated": "2026-11-17T18:16:17.647Z",
+  "note": "Sudah digabung ke proyek dan siap dipakai Sutradara.",
+  "sample": "aksi-drying-face-with-towel.mp4"
+}

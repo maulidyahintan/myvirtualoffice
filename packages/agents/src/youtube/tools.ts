@@ -1,7 +1,7 @@
 // Tool khusus yang bisa dipakai agen (in-process MCP server).
 import { createSdkMcpServer, tool } from '@anthropic-ai/claude-agent-sdk';
 import { z } from 'zod';
-import { listEpisodes, loadConfig, metricsHistory, monetizationOverview } from '@kantor/shared';
+import { listEpisodes, loadConfig, metricsHistory, monetizationOverview, retentionReport } from '@kantor/shared';
 import { facebookPageReport } from '../facebookStats.ts';
 import { cariVideo, statistikChannel } from './data.ts';
 
@@ -44,6 +44,12 @@ export const kantorTools = createSdkMcpServer({
       },
     ),
     tool(
+      'retensi_per_adegan',
+      'Di adegan mana anak-anak berhenti menonton video kita yang sudah tayang: rata-rata per jenis video (Shorts/biasa, cerita/hafalan) dan adegan yang paling ditinggalkan di video terbaik & terlemah, beserta isi adegannya.',
+      {},
+      async () => json(retentionReport(listEpisodes())),
+    ),
+    tool(
       'statistik_facebook_page',
       'Statistik Page Facebook kita: pengikut, video & Reels yang sudah tayang beserta views-nya, dan menit tonton 60 hari (bila izin insights ada).',
       {},
@@ -80,11 +86,13 @@ export const TOOL_RISET = [
   'mcp__kantor__cari_video_youtube',
   'mcp__kantor__statistik_channel_kita',
   'mcp__kantor__statistik_facebook_page',
+  'mcp__kantor__retensi_per_adegan',
   'mcp__kantor__daftar_episode',
 ];
 export const TOOL_LAPORAN = [
   'mcp__kantor__statistik_channel_kita',
   'mcp__kantor__statistik_facebook_page',
   'mcp__kantor__progres_monetisasi',
+  'mcp__kantor__retensi_per_adegan',
   'mcp__kantor__daftar_episode',
 ];

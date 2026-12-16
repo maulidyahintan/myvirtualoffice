@@ -1,0 +1,762 @@
+{
+  "id": "fairytales-buku-dongeng-full-colour-n7i0",
+  "type": "fairytales",
+  "title": "Seri Dongeng Tasnie Jilid 2: Teman yang Baik",
+  "status": "needs_review",
+  "created": "2026-11-27T02:15:33.048Z",
+  "updated": "2026-11-27T02:18:43.725Z",
+  "note": "Siap ditinjau: periksa isi dan dalilnya, lalu setujui.",
+  "content": {
+    "kind": "fairytales",
+    "series": "Seri Dongeng Tasnie",
+    "volume": 2,
+    "theme": "Teman yang Baik (Akhlak kepada Sesama)",
+    "stories": [
+      {
+        "title": "Assalamu'alaikum, Ali!",
+        "pages": [
+          {
+            "text": "Pagi ini cerah. Mamas membuka pintu rumah.",
+            "scene": {
+              "background": "house-front",
+              "characters": [
+                "mamas"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "opening-door"
+                }
+              ]
+            }
+          },
+          {
+            "text": "Ali datang. Ali mau mengajak Mamas bermain.",
+            "scene": {
+              "background": "house-front",
+              "characters": [
+                "mamas",
+                "friend"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "friend",
+                  "action": "approaching"
+                }
+              ]
+            }
+          },
+          {
+            "text": "Mamas berkata, \"Assalamu'alaikum, Ali!\" Mereka bersalaman.",
+            "scene": {
+              "background": "house-front",
+              "characters": [
+                "mamas",
+                "friend"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "shaking-hands"
+                }
+              ]
+            }
+          },
+          {
+            "text": "Ali menjawab, \"Wa'alaikumussalam, Mamas!\" Hati mereka jadi senang.",
+            "scene": {
+              "background": "house-front",
+              "characters": [
+                "mamas",
+                "friend"
+              ],
+              "expression": "happy"
+            }
+          },
+          {
+            "text": "Lalu mereka bermain bola bersama di halaman.",
+            "scene": {
+              "background": "yard",
+              "characters": [
+                "mamas",
+                "friend"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "kicking-ball"
+                },
+                {
+                  "character": "friend",
+                  "action": "playing"
+                }
+              ],
+              "props": [
+                "ball"
+              ]
+            }
+          },
+          {
+            "text": "Ibu berkata, \"Salam membuat kita saling sayang, Mas.\"",
+            "scene": {
+              "background": "living-room",
+              "characters": [
+                "mamas",
+                "mother"
+              ],
+              "expression": "calm",
+              "actions": [
+                {
+                  "character": "mother",
+                  "action": "hugging"
+                }
+              ]
+            }
+          }
+        ],
+        "lesson": {
+          "arabic": "أَوَلَا أَدُلُّكُمْ عَلَى شَيْءٍ إِذَا فَعَلْتُمُوهُ تَحَابَبْتُمْ؟ أَفْشُوا السَّلَامَ بَيْنَكُمْ",
+          "latin": "Awa laa adullukum 'alaa syai-in idzaa fa'altumuuhu tahaababtum? Afsyus salaama bainakum.",
+          "meaning": "Maukah kutunjukkan sesuatu yang membuat kalian saling sayang? Sebarkanlah salam di antara kalian.",
+          "source": "HR. Muslim no. 54"
+        },
+        "moral": "Yuk, ucapkan salam setiap bertemu teman!"
+      },
+      {
+        "title": "Kue untuk Ali",
+        "pages": [
+          {
+            "text": "Ibu membuat kue cokelat. Wanginya harum sekali!",
+            "scene": {
+              "background": "kitchen",
+              "characters": [
+                "mamas",
+                "mother"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mother",
+                  "action": "holding",
+                  "heldItem": "chocolate-cake"
+                }
+              ]
+            }
+          },
+          {
+            "text": "Ali datang bermain. Mamas sedang memegang kuenya.",
+            "scene": {
+              "background": "living-room",
+              "characters": [
+                "mamas",
+                "friend"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "holding",
+                  "heldItem": "chocolate-cake"
+                }
+              ]
+            }
+          },
+          {
+            "text": "Mamas berpikir, \"Ali pasti suka kue juga.\"",
+            "scene": {
+              "background": "living-room",
+              "characters": [
+                "mamas",
+                "friend"
+              ],
+              "expression": "thinking",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "holding",
+                  "heldItem": "chocolate-cake"
+                }
+              ]
+            }
+          },
+          {
+            "text": "Mamas membagi kuenya. \"Ini untukmu, Ali!\"",
+            "scene": {
+              "background": "living-room",
+              "characters": [
+                "mamas",
+                "friend"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "friend",
+                  "action": "holding",
+                  "heldItem": "chocolate-cake"
+                }
+              ]
+            }
+          },
+          {
+            "text": "Mereka makan bersama. Rasanya jadi lebih nikmat!",
+            "scene": {
+              "background": "living-room",
+              "characters": [
+                "mamas",
+                "friend"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "eating"
+                },
+                {
+                  "character": "friend",
+                  "action": "eating"
+                }
+              ]
+            }
+          }
+        ],
+        "lesson": {
+          "arabic": "لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ",
+          "latin": "Laa yu'minu ahadukum hattaa yuhibba li-akhiihi maa yuhibbu linafsihi.",
+          "meaning": "Belum sempurna iman kalian sampai kalian ingin saudara mendapat kebaikan seperti yang kalian sukai.",
+          "source": "HR. Bukhari no. 13 dan Muslim no. 45"
+        },
+        "moral": "Yuk, berbagi kebaikan dengan teman!"
+      },
+      {
+        "title": "Menara yang Roboh",
+        "pages": [
+          {
+            "text": "Mamas menyusun balok. Menaranya tinggi sekali!",
+            "scene": {
+              "background": "living-room",
+              "characters": [
+                "mamas"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "stacking-blocks"
+                }
+              ],
+              "props": [
+                "building-blocks"
+              ]
+            }
+          },
+          {
+            "text": "Bola Ali menggelinding. Brak! Menaranya roboh.",
+            "scene": {
+              "background": "living-room",
+              "characters": [
+                "mamas",
+                "friend"
+              ],
+              "expression": "surprised",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "blocks-collapsing"
+                },
+                {
+                  "character": "friend",
+                  "action": "startled"
+                }
+              ],
+              "props": [
+                "ball",
+                "building-blocks"
+              ]
+            }
+          },
+          {
+            "text": "Mamas kesal. Ia melipat tangannya.",
+            "scene": {
+              "background": "living-room",
+              "characters": [
+                "mamas",
+                "friend"
+              ],
+              "expression": "sad",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "stomping-arms-crossed"
+                }
+              ],
+              "props": [
+                "building-blocks"
+              ]
+            }
+          },
+          {
+            "text": "Ali mendekat. \"Maaf ya, Mamas. Aku tidak sengaja.\"",
+            "scene": {
+              "background": "living-room",
+              "characters": [
+                "mamas",
+                "friend"
+              ],
+              "expression": "sad",
+              "actions": [
+                {
+                  "character": "friend",
+                  "action": "approaching"
+                }
+              ]
+            }
+          },
+          {
+            "text": "Mamas menarik napas panjang. \"Iya, aku maafkan, Ali.\"",
+            "scene": {
+              "background": "living-room",
+              "characters": [
+                "mamas",
+                "friend"
+              ],
+              "expression": "calm",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "shaking-hands"
+                }
+              ]
+            }
+          },
+          {
+            "text": "Mereka menyusun menara baru bersama. Lebih tinggi lagi!",
+            "scene": {
+              "background": "living-room",
+              "characters": [
+                "mamas",
+                "friend"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "stacking-blocks"
+                }
+              ],
+              "props": [
+                "building-blocks"
+              ]
+            }
+          }
+        ],
+        "lesson": {
+          "arabic": "وَالْكَاظِمِينَ الْغَيْظَ وَالْعَافِينَ عَنِ النَّاسِ ۗ وَاللَّهُ يُحِبُّ الْمُحْسِنِينَ",
+          "latin": "Wal kaazhimiinal ghaizha wal 'aafiina 'anin naas, wallaahu yuhibbul muhsiniin.",
+          "meaning": "Orang yang menahan marah dan memaafkan orang lain. Allah menyayangi orang yang berbuat baik.",
+          "source": "QS. Ali 'Imran: 134"
+        },
+        "moral": "Yuk, tahan marah dan maafkan teman!"
+      },
+      {
+        "title": "Mamas Berkata Jujur",
+        "pages": [
+          {
+            "text": "Mamas bermain bola di dalam rumah.",
+            "scene": {
+              "background": "living-room",
+              "characters": [
+                "mamas"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "kicking-ball"
+                }
+              ],
+              "props": [
+                "potted-tree"
+              ]
+            }
+          },
+          {
+            "text": "Duk! Bolanya mengenai pot. Tanahnya tumpah.",
+            "scene": {
+              "background": "living-room",
+              "characters": [
+                "mamas",
+                "mochi"
+              ],
+              "expression": "surprised",
+              "actions": [
+                {
+                  "character": "mochi",
+                  "action": "startled"
+                }
+              ],
+              "props": [
+                "potted-tree",
+                "ball"
+              ]
+            }
+          },
+          {
+            "text": "Mamas cemas. Ia bersembunyi di balik sofa.",
+            "scene": {
+              "background": "living-room",
+              "characters": [
+                "mamas"
+              ],
+              "expression": "sad"
+            }
+          },
+          {
+            "text": "Mamas ingat pesan Ibu. Kita harus selalu jujur.",
+            "scene": {
+              "background": "living-room",
+              "characters": [
+                "mamas"
+              ],
+              "expression": "thinking",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "scratching-head"
+                }
+              ]
+            }
+          },
+          {
+            "text": "\"Ibu, maaf. Aku yang menjatuhkan potnya,\" kata Mamas.",
+            "scene": {
+              "background": "living-room",
+              "characters": [
+                "mamas",
+                "mother"
+              ],
+              "expression": "calm",
+              "props": [
+                "potted-tree"
+              ]
+            }
+          },
+          {
+            "text": "Ibu memeluk Mamas. \"Terima kasih sudah jujur, Mas.\"",
+            "scene": {
+              "background": "living-room",
+              "characters": [
+                "mamas",
+                "mother"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mother",
+                  "action": "hugging"
+                }
+              ]
+            }
+          },
+          {
+            "text": "Mamas dan Ibu membersihkan tanahnya bersama.",
+            "scene": {
+              "background": "living-room",
+              "characters": [
+                "mamas",
+                "mother"
+              ],
+              "expression": "calm",
+              "props": [
+                "potted-tree"
+              ]
+            }
+          },
+          {
+            "text": "Sekarang Mamas main bola di halaman saja.",
+            "scene": {
+              "background": "yard",
+              "characters": [
+                "mamas",
+                "mochi"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "kicking-ball"
+                }
+              ],
+              "props": [
+                "ball"
+              ]
+            }
+          }
+        ],
+        "lesson": {
+          "arabic": "عَلَيْكُمْ بِالصِّدْقِ، فَإِنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ، وَإِنَّ الْبِرَّ يَهْدِي إِلَى الْجَنَّةِ",
+          "latin": "'Alaikum bish shidqi, fa innash shidqa yahdii ilal birri, wa innal birra yahdii ilal jannah.",
+          "meaning": "Selalulah jujur. Jujur membawa kepada kebaikan, dan kebaikan membawa ke surga.",
+          "source": "HR. Muslim no. 2607"
+        },
+        "moral": "Yuk, selalu berkata jujur walau sedang takut!"
+      },
+      {
+        "title": "Bergantian Main Ayunan",
+        "pages": [
+          {
+            "text": "Mamas dan Ali pergi ke taman bermain.",
+            "scene": {
+              "background": "playground",
+              "characters": [
+                "mamas",
+                "friend"
+              ],
+              "expression": "happy"
+            }
+          },
+          {
+            "text": "Ali naik ayunan duluan. Mamas ingin naik juga.",
+            "scene": {
+              "background": "playground",
+              "characters": [
+                "mamas",
+                "friend"
+              ],
+              "expression": "thinking",
+              "actions": [
+                {
+                  "character": "friend",
+                  "action": "swinging"
+                }
+              ]
+            }
+          },
+          {
+            "text": "Mamas ingat kata Ibu. \"Ayo sabar, tunggu giliran.\"",
+            "scene": {
+              "background": "playground",
+              "characters": [
+                "mamas",
+                "friend"
+              ],
+              "expression": "calm"
+            }
+          },
+          {
+            "text": "Sambil menunggu, Mamas mendorong ayunan Ali pelan-pelan.",
+            "scene": {
+              "background": "playground",
+              "characters": [
+                "mamas",
+                "friend"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "pushing-swing"
+                },
+                {
+                  "character": "friend",
+                  "action": "swinging"
+                }
+              ]
+            }
+          },
+          {
+            "text": "\"Sekarang giliranmu, Mamas!\" kata Ali.",
+            "scene": {
+              "background": "playground",
+              "characters": [
+                "mamas",
+                "friend"
+              ],
+              "expression": "happy"
+            }
+          },
+          {
+            "text": "Ali mendorong pelan. Mamas berayun dengan gembira!",
+            "scene": {
+              "background": "playground",
+              "characters": [
+                "mamas",
+                "friend"
+              ],
+              "expression": "happy"
+            }
+          }
+        ],
+        "lesson": {
+          "arabic": "إِنَّ اللَّهَ مَعَ الصَّابِرِينَ",
+          "latin": "Innallaaha ma'ash shaabiriin.",
+          "meaning": "Sesungguhnya Allah bersama orang-orang yang sabar.",
+          "source": "QS. Al-Baqarah: 153"
+        },
+        "moral": "Yuk, sabar menunggu giliran saat bermain!"
+      },
+      {
+        "title": "Terima Kasih, Ibu!",
+        "pages": [
+          {
+            "text": "Ibu membawakan segelas susu hangat untuk Mamas.",
+            "scene": {
+              "background": "kitchen",
+              "characters": [
+                "mamas",
+                "mother"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mother",
+                  "action": "holding",
+                  "heldItem": "milk-glass"
+                }
+              ]
+            }
+          },
+          {
+            "text": "Mamas berkata, \"Terima kasih, Ibu!\" Ibu senang sekali.",
+            "scene": {
+              "background": "kitchen",
+              "characters": [
+                "mamas",
+                "mother"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "holding",
+                  "heldItem": "milk-glass"
+                }
+              ]
+            }
+          },
+          {
+            "text": "Sore hari, Ali meminjamkan mobil-mobilannya.",
+            "scene": {
+              "background": "yard",
+              "characters": [
+                "mamas",
+                "friend"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "friend",
+                  "action": "holding",
+                  "heldItem": "toy-car"
+                }
+              ]
+            }
+          },
+          {
+            "text": "\"Terima kasih, Ali!\" Mamas bermain dengan hati-hati.",
+            "scene": {
+              "background": "yard",
+              "characters": [
+                "mamas",
+                "friend"
+              ],
+              "expression": "happy"
+            }
+          },
+          {
+            "text": "Selesai bermain, Mamas mengembalikan mobilnya. \"Terima kasih, ya!\"",
+            "scene": {
+              "background": "yard-evening",
+              "characters": [
+                "mamas",
+                "friend"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "holding",
+                  "heldItem": "toy-car"
+                }
+              ]
+            }
+          },
+          {
+            "text": "Malamnya Mamas berdoa, \"Alhamdulillah, terima kasih ya Allah.\"",
+            "scene": {
+              "background": "bedroom-night",
+              "characters": [
+                "mamas",
+                "mother"
+              ],
+              "expression": "calm",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "praying"
+                }
+              ]
+            }
+          }
+        ],
+        "lesson": {
+          "arabic": "لَا يَشْكُرُ اللَّهَ مَنْ لَا يَشْكُرُ النَّاسَ",
+          "latin": "Laa yasykurullaaha man laa yasykurun naas.",
+          "meaning": "Orang yang tidak berterima kasih kepada manusia, belum bersyukur kepada Allah.",
+          "source": "HR. Abu Dawud no. 4811"
+        },
+        "moral": "Yuk, biasakan bilang terima kasih setiap hari!"
+      }
+    ]
+  },
+  "listings": {
+    "lynk": {
+      "title": "Buku Dongeng Anak Muslim Jilid 2: Teman yang Baik (PDF Full Colour)",
+      "description": "Seri Dongeng Tasnie Jilid 2 berisi 6 dongeng pendek bergambar full colour tentang akhlak kepada sesama: mengucap salam, berbagi, memaafkan, jujur, sabar menunggu giliran, dan berterima kasih. Setiap dongeng dilengkapi satu dalil (ayat Al-Qur'an atau hadits shahih) dengan teks Arab berharakat, latin, arti, dan sumber yang jelas. File PDF ukuran A4, kalimat pendek dan mudah dibacakan untuk anak usia 2–6 tahun. Tokohnya digambar tanpa wajah. Cara pakai: unduh file, lalu baca di layar atau cetak sendiri. Cocok untuk dongeng sebelum tidur dan belajar adab di rumah. Untuk pemakaian pribadi, tidak untuk dijual ulang.",
+      "priceIdr": 35000,
+      "tags": [
+        "dongeng anak muslim",
+        "buku cerita islami",
+        "akhlak anak",
+        "adab islami",
+        "pdf siap cetak",
+        "cerita sebelum tidur",
+        "tasnie",
+        "full colour"
+      ]
+    },
+    "shopee": {
+      "title": "Buku Dongeng Anak Muslim PDF Full Colour Jilid 2 Teman yang Baik - Cerita Akhlak Islami Siap Cetak A4",
+      "description": "PRODUK DIGITAL. File PDF dikirim lewat chat/tautan setelah pembayaran, tidak ada barang fisik yang dikirim.\n\nSeri Dongeng Tasnie Jilid 2 \"Teman yang Baik\" berisi 6 dongeng bergambar full colour:\n1. Assalamu'alaikum, Ali! (mengucap salam)\n2. Kue untuk Ali (berbagi)\n3. Menara yang Roboh (memaafkan)\n4. Mamas Berkata Jujur (jujur)\n5. Bergantian Main Ayunan (sabar)\n6. Terima Kasih, Ibu! (berterima kasih)\n\nSetiap dongeng ditutup dengan satu dalil (ayat Al-Qur'an atau hadits shahih) lengkap dengan teks Arab berharakat, latin, arti, dan sumbernya. Ukuran A4, kalimat pendek dan mudah dibacakan, cocok untuk anak usia 2–6 tahun. Tokoh digambar tanpa wajah.\n\nCara pakai: unduh file, lalu baca di layar atau cetak di rumah/percetakan.\n\nUntuk pemakaian pribadi, tidak untuk dijual ulang.",
+      "priceIdr": 35000,
+      "tags": [
+        "buku dongeng anak",
+        "cerita islami anak",
+        "pdf anak muslim",
+        "akhlak anak",
+        "buku cerita bergambar",
+        "produk digital",
+        "siap cetak a4",
+        "dongeng sebelum tidur"
+      ]
+    }
+  },
+  "coverPoints": [
+    "6 dongeng akhlak kepada sesama",
+    "Full colour, siap cetak A4",
+    "Setiap dongeng dengan dalil dan sumbernya",
+    "Kalimat pendek untuk dibacakan"
+  ],
+  "files": {
+    "pdf": "fairytales-buku-dongeng-full-colour-n7i0.pdf",
+    "cover": "sampul.jpg",
+    "previews": [
+      "pratinjau-1.jpg",
+      "pratinjau-2.jpg",
+      "pratinjau-3.jpg"
+    ]
+  }
+}

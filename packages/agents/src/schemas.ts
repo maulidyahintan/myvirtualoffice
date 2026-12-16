@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { ACTIONS, HELD_ITEMS, EXPRESSIONS, FORMATS, SCENE_TYPES, CHARACTERS, BACKGROUNDS, SCENE_PROPS, MOODS, AGE_GROUPS } from '@kantor/shared/constants';
+import { ACTIONS, HELD_ITEMS, EXPRESSIONS, FORMATS, SCENE_TYPES, CHARACTERS, BACKGROUNDS, SCENE_PROPS, MOODS, AGE_GROUPS, MAX_VOICE_TONE_CHARS } from '@kantor/shared/constants';
 
 const speaker = z.enum([...CHARACTERS, 'narrator']);
 
@@ -9,6 +9,20 @@ export const IdeaSchema = z.object({
   age: z.enum(AGE_GROUPS),
   moralMessage: z.string(),
   format: z.enum(FORMATS).describe("'standard' = 16:9 video 5–8 minutes, 'short' = vertical YouTube Shorts < 60 seconds"),
+  hook: z
+    .string()
+    .optional()
+    .describe('Shorts only: the opening line (max 10 words) that stops viewers from swiping in the first 3 seconds'),
+  memorization: z
+    .object({
+      surah: z.number().int().min(1).max(114),
+      surahName: z.string(),
+      verseFrom: z.number().int().min(1),
+      verseTo: z.number().int().min(1).describe('at most 3 verses after verseFrom - 1'),
+      repetitions: z.number().int().min(1).max(3).describe('how many times each verse is recited'),
+    })
+    .optional()
+    .describe('Only for a memorization Short (a surah portion of 1–3 verses with its meaning); the verse text is fetched from equran.id'),
   reason: z.string().describe('reason based on research data'),
   references: z.array(z.string()),
 });
@@ -60,8 +74,12 @@ export const SceneSchema = z.object({
   characters: z.array(z.enum(CHARACTERS)).max(3),
   expression: z.enum(EXPRESSIONS),
   screenText: z.string().optional(),
-  prayer: z.object({ arabic: z.string(), latin: z.string(), meaning: z.string() }).optional(),
+  prayer: z
+    .object({ arabic: z.string(), latin: z.string(), meaning: z.string(), arabicOnly: z.boolean().optional() })
+    .optional()
+    .describe('arabicOnly: card shows only the Arabic, for a long recitation (e.g. Ayat Kursi)'),
   props: z.array(z.enum(SCENE_PROPS)).max(3).optional().describe('supporting props around characters'),
+  voiceTone: z.string().max(MAX_VOICE_TONE_CHARS).optional().describe('mood of the AI voice for this scene in Indonesian, e.g. "ketakutan"'),
   actions: z
     .array(
       z.object({
@@ -75,6 +93,10 @@ export const SceneSchema = z.object({
     .optional()
     .describe('what characters are doing in this scene; several per character when things happen in order'),
   lightningAt: z.array(z.string()).max(4).optional().describe('words of the narration where lightning flashes (storm backgrounds)'),
+  blackout: z
+    .object({ at: z.string().optional(), flashlight: z.boolean().optional(), flashlightAt: z.string().optional() })
+    .optional()
+    .describe('power cut: dark from words `at` (whole scene without it); a flashlight lights a warm pool from `flashlightAt` or from the start'),
   cutaways: z
     .array(z.object({ background: z.enum(BACKGROUNDS), at: z.string(), until: z.string().optional() }))
     .max(4)

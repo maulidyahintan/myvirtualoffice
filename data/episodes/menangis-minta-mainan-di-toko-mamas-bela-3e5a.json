@@ -1,8 +1,8 @@
 {
   "id": "menangis-minta-mainan-di-toko-mamas-bela-3e5a",
   "created": "2026-11-16T09:46:16.333Z",
-  "modified": "2026-11-16T09:46:16.333Z",
-  "status": "idea",
+  "modified": "2026-11-20T11:00:56.525Z",
+  "status": "scheduled",
   "idea": {
     "title": "Menangis Minta Mainan di Toko? Mamas Belajar Sabar & Bersyukur",
     "series": "kisah-sebelum-tidur",
@@ -16,12 +16,507 @@
       "https://www.youtube.com/watch?v=eQkVqwBMiw0"
     ]
   },
-  "revisionCount": 0,
+  "revisionCount": 1,
   "log": [
     {
       "time": "2026-11-16T09:46:16.333Z",
       "by": "riset",
       "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-11-19T10:27:15.859Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-11-19T10:27:16.839Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-11-19T10:27:54.538Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T10:27:54.979Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-11-19T10:28:25.937Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T10:28:26.339Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-11-19T10:28:39.758Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T10:28:40.313Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-11-19T10:29:03.116Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T10:29:03.556Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-11-20T05:18:34.467Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-11-20T05:18:35.421Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-11-20T05:18:43.485Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-20T05:18:56.279Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-20T05:18:56.705Z",
+      "by": "sutradara",
+      "message": "Adegan 4 butuh aksi baru \"pushing-toy-car\" (Mochi menepuk-nepuk mobil mainan biru dengan kaki depannya sampai mobil itu meluncur pelan ke bawah sofa, lalu Mochi mengintip ke kolong sofa dengan penasaran.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-20T05:18:56.707Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-11-20T10:28:52.628Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"pushing-toy-car\" sudah tersedia untuk adegan 4; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-20T10:34:50.356Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-20T10:34:51.097Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 3 adegan dengan suara AI gratis (adegan 4 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-11-20T10:34:59.008Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/3)"
+    },
+    {
+      "time": "2026-11-20T10:35:09.943Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/3)"
+    },
+    {
+      "time": "2026-11-20T10:35:16.490Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/3)"
+    },
+    {
+      "time": "2026-11-20T10:35:16.491Z",
+      "by": "pengisi-suara",
+      "message": "3 adegan diisi suara AI · rekam sendiri adegan 4"
+    },
+    {
+      "time": "2026-11-20T10:36:07.306Z",
+      "by": "pemilik",
+      "message": "Adegan 4 (lafaz Alhamdulillah) boleh memakai suara AI"
+    },
+    {
+      "time": "2026-11-20T10:36:08.244Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 1 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-11-20T10:36:13.270Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (1/1)"
+    },
+    {
+      "time": "2026-11-20T10:36:13.271Z",
+      "by": "pengisi-suara",
+      "message": "1 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-11-20T10:40:20.423Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 4: Pakai aksi baru \"pushing-toy-car\" di adegan ini: Mochi menepuk-nepuk mobil maina"
+    },
+    {
+      "time": "2026-11-20T10:40:28.832Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-20T10:40:29.387Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 4"
+    },
+    {
+      "time": "2026-11-20T10:40:29.388Z",
+      "by": "video-creator",
+      "message": "Adegan 4 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-20T10:53:19.687Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-11-20T10:53:20.638Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-20T10:53:54.151Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-20T11:00:23.625Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-11-21 18:30"
+    },
+    {
+      "time": "2026-11-20T11:00:24.605Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-11-20T11:00:30.318Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-11-20T11:00:30.319Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-11-21T11:30:00.000Z"
+    },
+    {
+      "time": "2026-11-20T11:00:30.320Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-11-20T11:00:34.030Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-11-20T11:00:39.915Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-11-20T11:00:47.229Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-21T11:30:00.000Z: https://www.facebook.com/reel/1018937997144111"
+    },
+    {
+      "time": "2026-11-20T11:00:52.007Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-21T11:30:00.000Z: https://www.facebook.com/reel/1407636421186143"
+    },
+    {
+      "time": "2026-11-20T11:00:56.525Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-21T11:30:00.000Z: https://www.facebook.com/reel/2249546718996051"
     }
-  ]
+  ],
+  "statusNote": "Terjadwal tayang 2026-11-21T11:30:00.000Z",
+  "script": {
+    "title": "Menangis Minta Mainan di Toko? Mamas Belajar Bilang \"Nanti Saja\"",
+    "summary": "Di toko, Mamas merengek minta mobil mainan. Ibu tetap tenang dan menjelaskan bahwa menangis tidak membuat Ibu membelikannya. Ibu lalu mengingatkan sabda Rasulullah ﷺ bahwa kaya itu hati yang merasa cukup. Mamas berhenti merengek dan bilang \"nanti saja, Bu\". Ia teringat mobil birunya di rumah, lalu bersyukur dengan mengucap Alhamdulillah. Di rumah, Mochi ikut asyik mendorong mobil biru itu.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ibu, Mamas mau mobil itu! Huaaa! Belikan sekarang, Bu!",
+        "visualDirection": "Di store, Mamas menutup muka dengan kedua tangan dan bahunya terguncang di depan rak mobil mainan polos tanpa merek, sementara Ibu berjongkok tenang di sampingnya."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Mas, menangis tidak membuat Ibu membelikannya. Mobil biru di rumah masih bagus, kan? Kata Rasulullah ﷺ, kaya itu hati yang merasa cukup. Yuk, bilang nanti saja.",
+        "visualDirection": "Di store, Ibu memegang tangan Mamas dengan lembut, lorong toko sepi dan cahayanya hangat."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Hiks... nanti saja, Bu. Mobil biru di rumah juga seru! Mamas mau bersyukur.",
+        "visualDirection": "Di store, Mamas mengusap pipi dengan punggung tangan lalu menggandeng Ibu keluar; Ibu tampak lega, bahunya rileks, mengelus kepala Mamas."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Alhamdulillāh.",
+        "visualDirection": "Di living-room, Mamas memeluk mobil birunya dan Mochi lucu mendorong mobil itu dengan kakinya sampai meluncur ke bawah sofa."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "hadits",
+        "arabicText": "لَيْسَ الْغِنَى عَنْ كَثْرَةِ الْعَرَضِ، وَلَكِنَّ الْغِنَى غِنَى النَّفْسِ",
+        "latin": "Laisal ghinā 'an katsratil 'araḍ, wa lākinnal ghinā ghinan nafs.",
+        "translation": "Kaya itu bukan karena banyaknya harta, tetapi kaya itu adalah kayanya hati (merasa cukup).",
+        "source": "HR. al-Bukhari no. 6446 dan Muslim no. 1051, dari Abu Hurairah radhiyallahu 'anhu"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
+        "latin": "Al-ḥamdu lillāhi rabbil 'ālamīn.",
+        "translation": "Segala puji bagi Allah, Tuhan seluruh alam.",
+        "source": "QS. Al-Fatihah: 2"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Naskah lolos. Tidak ada Nabi, sahabat, atau malaikat yang digambar. Rasulullah ﷺ hanya disebut lewat dialog Ibu, dan latarnya toko serta ruang tamu.",
+      "Hadits 'laisal ghina 'an katsratil 'aradh' sudah benar, sumbernya ada di HR. al-Bukhari no. 6446 dan Muslim no. 1051 dari Abu Hurairah. Hadits ini masyhur dan muttafaq 'alaih. Parafrase Ibu 'kaya itu hati yang merasa cukup' setia pada maknanya dan pas untuk usia 4–6.",
+      "Pemisahan bacaan Arab sudah benar. Scene 4 hanya berisi 'Alhamdulillāh' tanpa pengantar dan tanpa arti. Scene 2 tidak memuat lafaz Arab, hanya parafrase berbahasa Indonesia.",
+      "Perilaku negatif (merengek) ada penyelesaiannya. Ibu tegas tapi lembut: menangis tidak membuat Ibu membelikannya. Mamas lalu berubah sikap ('nanti saja, Bu') dan bersyukur. Pesan moralnya jelas.",
+      "Panjang 49 kata, sesuai format Shorts. Tanpa salam dan tanpa adegan pertanyaan juga wajar untuk Shorts.",
+      "Saran kecil (tidak wajib): dalil kedua mencantumkan ayat lengkap QS. Al-Fatihah: 2, padahal yang dibaca hanya kalimat dzikir 'Alhamdulillāh'. Ada dua pilihan. Pertama, ubah tipe dalil menjadi dzikir dengan teks 'الْحَمْدُ لِلّٰهِ' saja, lalu sebut QS. Al-Fatihah: 2 sebagai rujukan lafaznya. Kedua, biarkan Mamas membaca ayat lengkap 'Al-ḥamdu lillāhi rabbil 'ālamīn' (speaker mamas sudah sesuai). Pilihan ini supaya bacaan di layar sama dengan dalil yang ditampilkan.",
+      "Saran audio: tangisan 'Huaaa!' di scene 1 dibuat pelan dan singkat, jangan menjerit keras. Ini supaya tidak overstimulating bagi anak.",
+      "Saran visual: di scene 4, sebaiknya mobil cukup meluncur pelan di lantai, tidak sampai ke bawah sofa. Dengan begitu penutup tidak terasa 'mainannya hilang' dan tetap hangat penuh syukur."
+    ],
+    "humanCheck": [
+      "Dalil 1 (hadits): lafaz 'لَيْسَ الْغِنَى عَنْ كَثْرَةِ الْعَرَضِ، وَلَكِنَّ الْغِنَى غِنَى النَّفْسِ'. Sumbernya HR. al-Bukhari no. 6446 dan Muslim no. 1051 dari Abu Hurairah radhiyallahu 'anhu. Cocokkan nomor hadits dengan edisi yang dipakai, karena penomoran Muslim bisa berbeda antar-edisi. Cek juga terjemah 'kaya itu adalah kayanya hati (merasa cukup)'.",
+      "Dalil 2 (ayat): 'الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ', yaitu QS. Al-Fatihah: 2, dengan terjemah 'Segala puji bagi Allah, Tuhan seluruh alam'. Putuskan apakah dalil ini tetap ditampilkan sebagai ayat lengkap, padahal di scene 4 Mamas hanya mengucap 'Alhamdulillāh'.",
+      "Cek transliterasi latin hadits ('Laisal ghinā 'an katsratil 'araḍ, wa lākinnal ghinā ghinan nafs') sesuai standar transliterasi channel.",
+      "Pastikan rak mainan di toko benar-benar polos tanpa logo atau merek, dan tidak menyerupai produk atau karakter tertentu.",
+      "Dengarkan hasil suara tangisan di scene 1, pastikan tidak keras dan tidak mengagetkan."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ibu, Mamas mau mobil itu! Huaaa! Belikan sekarang, Bu!",
+      "background": "store",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "sad",
+      "screenText": "Huaaa, mainan!",
+      "props": [
+        "toy-car"
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "crying",
+          "at": "Huaaa"
+        },
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Mas, menangis tidak membuat Ibu membelikannya. Mobil biru di rumah masih bagus, kan? Kata Rasulullah ﷺ, kaya itu hati yang merasa cukup. Yuk, bilang nanti saja.",
+      "background": "store",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "props": [
+        "toy-car"
+      ],
+      "actions": [
+        {
+          "character": "mother",
+          "action": "approaching"
+        },
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Yuk, bilang nanti saja"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Mobil biru di rumah"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Hiks... nanti saja, Bu. Mobil biru di rumah juga seru! Mamas mau bersyukur.",
+      "background": "store",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "happy",
+      "props": [
+        "toy-car"
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Mobil biru di rumah"
+        },
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Alhamdulillāh.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Hati merasa cukup",
+      "prayer": {
+        "arabic": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
+        "latin": "Al-ḥamdu lillāhi rabbil 'ālamīn.",
+        "meaning": "Segala puji bagi Allah, Tuhan seluruh alam. (QS. Al-Fatihah: 2)"
+      },
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        },
+        {
+          "character": "mochi",
+          "action": "pushing-toy-car"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mochi",
+          "expression": "happy"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Menangis Minta Mainan? Mamas Belajar Bilang \"Nanti Saja\"",
+    "description": "Mamas menangis minta mainan di toko. Ibu dengan lembut mengajarkan cara bilang \"nanti saja\" dan bersyukur dengan hati yang merasa cukup. Dalil: HR. al-Bukhari no. 6446 & Muslim no. 1051; QS. Al-Fatihah: 2.\n#Shorts #CeritaIslamiAnak #AdabAnak",
+    "tags": [
+      "anak menangis minta mainan",
+      "cerita islami anak",
+      "belajar bersyukur untuk anak",
+      "merasa cukup qanaah anak",
+      "adab anak muslim",
+      "kisah sebelum tidur anak",
+      "hadits kaya itu kaya hati",
+      "shorts islami anak",
+      "Mamas dan Ibu"
+    ],
+    "thumbnailText": "Nanti Saja, Bu"
+  },
+  "audioPerScene": [
+    "audio/menangis-minta-mainan-di-toko-mamas-bela-3e5a-adegan-1-ai-mwoueipr.wav",
+    "audio/menangis-minta-mainan-di-toko-mamas-bela-3e5a-adegan-2-ai-mwouer5i.wav",
+    "audio/menangis-minta-mainan-di-toko-mamas-bela-3e5a-adegan-3-ai-mwouew7e.wav",
+    "audio/menangis-minta-mainan-di-toko-mamas-bela-3e5a-adegan-4-ai-mwoug40l.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/menangis-minta-mainan-di-toko-mamas-bela-3e5a-adegan-1-ai-mwoueipr.wav": "gemini-3.1-flash-tts-preview",
+    "audio/menangis-minta-mainan-di-toko-mamas-bela-3e5a-adegan-2-ai-mwouer5i.wav": "gemini-3.1-flash-tts-preview",
+    "audio/menangis-minta-mainan-di-toko-mamas-bela-3e5a-adegan-3-ai-mwouew7e.wav": "gemini-3.1-flash-tts-preview",
+    "audio/menangis-minta-mainan-di-toko-mamas-bela-3e5a-adegan-4-ai-mwoug40l.wav": "gemini-3.1-flash-tts-preview"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/menangis-minta-mainan-di-toko-mamas-bela-3e5a-gabung.wav",
+  "render": {
+    "video": "menangis-minta-mainan-di-toko-mamas-bela-3e5a.mp4",
+    "scenes": [
+      {
+        "start": 1.5,
+        "duration": 11.1
+      },
+      {
+        "start": 12.6,
+        "duration": 20.166666666666668
+      },
+      {
+        "start": 32.766666666666666,
+        "duration": 11.833333333333334
+      },
+      {
+        "start": 44.6,
+        "duration": 6.1
+      }
+    ],
+    "time": "2026-11-20T10:53:54.149Z"
+  },
+  "selectedSchedule": "2026-11-21T11:30:00.000Z",
+  "youtube": {
+    "videoId": "jB9Xajpprdg",
+    "url": "https://www.youtube.com/watch?v=jB9Xajpprdg",
+    "publishTime": "2026-11-21T11:30:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
+  },
+  "facebook": {
+    "videoId": "2249546718996051",
+    "url": "https://www.facebook.com/reel/2249546718996051",
+    "kind": "reel",
+    "publishTime": "2026-11-21T11:30:00.000Z",
+    "pageId": "1383005048238430"
+  }
 }

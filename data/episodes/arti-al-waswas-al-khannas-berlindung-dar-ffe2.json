@@ -1,7 +1,7 @@
 {
   "id": "arti-al-waswas-al-khannas-berlindung-dar-ffe2",
   "created": "2026-10-30T12:12:08.847Z",
-  "modified": "2026-11-09T11:55:21.642Z",
+  "modified": "2026-12-16T04:47:53.905Z",
   "status": "scheduled",
   "statusNote": "Terjadwal tayang 2026-11-11T05:00:00.000Z",
   "idea": {
@@ -226,5 +226,28 @@
       "name": "Asbabun Nuzul",
       "id": "PLD-usmJsNuYc"
     }
+  },
+  "retention": {
+    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "videoId": "EMYHzzgXBu8",
+    "videoSeconds": 54,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 1.5,
+        "end": 7.5,
+        "audienceStart": 1.0419,
+        "audienceEnd": 0.662488888888889,
+        "leftShare": 0.364153096373079
+      },
+      {
+        "scene": 2,
+        "start": 7.5,
+        "end": 51.733333333333334,
+        "audienceStart": 0.662488888888889,
+        "audienceEnd": 0.08294691358024672,
+        "leftShare": 0.8747950117029686
+      }
+    ]
   }
 }

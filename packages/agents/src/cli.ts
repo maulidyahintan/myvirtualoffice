@@ -17,15 +17,17 @@
 //   npm run kantor -- metrik           (catat angka YouTube & Facebook hari ini untuk menu Monetisasi)
 //   npm run kantor -- tarik <id>        (jadikan private upload lama episode yang diedit ulang)
 //   npm run kantor -- chat <agen>       (agen membalas pesan terakhir di kolom chat)
-//   npm run kantor -- harian           (riset harian kalau sudah waktunya; dipanggil penjadwal)
+//   npm run kantor -- harian           (riset & produk harian kalau sudah waktunya; dipanggil penjadwal)
+//   npm run kantor -- produk [jenis] [episode]  (buat satu produk digital: worksheet|poster|flashcards|storybook|bundle)
 //   npm run kantor -- harian-pasang    (pasang penjadwal macOS) | harian-lepas
 //   npm run kantor -- laporan
 //   npm run kantor -- status
 //   npm run kantor -- aksi-baru <nama> | aksi-setujui <nama> | aksi-tolak <nama>  (Pembuat Aksi: aksi baru yang diminta Sutradara)
 import './env.ts';
-import { CHAT_AGENTS, contentDuration, getEpisode, autoShortsCount, listEpisodes, setStatus, STATUS_LABEL, markDone, markBusy, addChatMessage, type ChatAgent, aiJobMarker, isBusy, shortsSplitMarker, parseSceneSelection } from '@kantor/shared';
+import { CHAT_AGENTS, contentDuration, getEpisode, autoShortsCount, listEpisodes, setStatus, STATUS_LABEL, markDone, markBusy, addChatMessage, type ChatAgent, aiJobMarker, isBusy, shortsSplitMarker, parseSceneSelection, PRODUCT_TYPES } from '@kantor/shared';
 import { replyToChat } from './chat.ts';
 import { uninstallScheduler, installScheduler, runDailyResearchIfDue } from './automation.ts';
+import { makeProduct, redrawProduct, runDailyProductIfDue } from './productMaker.ts';
 import { shortFromScenes, splitIntoShorts } from './shorts.ts';
 import {
   regenerateMetadata,
@@ -44,10 +46,12 @@ import {
   writeScript,
   upload,
   sendToFacebook,
+  repostToFacebook,
 } from './workflow.ts';
 import { approveActionRequest, buildActionRequest, rejectActionRequest } from './actionBuilder.ts';
 
 import { collectMetrics, collectMetricsIfDue } from './metrics.ts';
+import { updateSceneRetention } from './youtube/retention.ts';
 
 const [cmd, arg1, arg2, arg3] = process.argv.slice(2);
 
@@ -76,7 +80,21 @@ async function main() {
     case 'daily':
     case 'harian':
       await collectMetricsIfDue();
-      return runDailyResearchIfDue();
+      await runDailyResearchIfDue();
+      return runDailyProductIfDue();
+    case 'produk-gambar-ulang':
+    case 'product-redraw':
+      return void (await redrawProduct(need(arg1)));
+    case 'produk':
+    case 'product':
+    {
+      const type = PRODUCT_TYPES.find((t) => t === arg1);
+      if (arg1 && !type) throw new Error(`Jenis produk "${arg1}" tidak dikenal: ${PRODUCT_TYPES.join(', ')}`);
+      return void (await makeProduct({ type, episodeId: arg2 || undefined }));
+    }
+    case 'retention':
+    case 'retensi':
+      return void (await updateSceneRetention());
     case 'metrics':
     case 'metrik':
       markBusy('metrik');
@@ -172,6 +190,14 @@ async function main() {
       } finally {
         markDone('playlist');
       }
+    case 'facebook-ulang':
+    case 'facebook-repost':
+      markBusy(`facebook-ulang-${need(arg1)}`);
+      try {
+        return await repostToFacebook(arg1);
+      } finally {
+        markDone(`facebook-ulang-${arg1}`);
+      }
     case 'facebook':
       markBusy('facebook');
       try {
@@ -211,7 +237,7 @@ async function main() {
       }
       return;
     default:
-      console.log('Commands: research|riset | daily|harian | daily-install|harian-pasang | daily-uninstall|harian-lepas | chat <agent> | write|tulis <id> | memorization|hafalan <id> | direct|sutradara <id> | render <id> | upload <id> [schedule] | shorts <id> [count] | metadata <id> [render] | plan|rencana [guidance] | playlist [id] | facebook [id] | metrics|metrik | withdraw|tarik <id> | report|laporan | status');
+      console.log('Commands: research|riset | daily|harian | daily-install|harian-pasang | daily-uninstall|harian-lepas | chat <agent> | write|tulis <id> | memorization|hafalan <id> | direct|sutradara <id> | render <id> | upload <id> [schedule] | shorts <id> [count] | metadata <id> [render] | plan|rencana [guidance] | playlist [id] | facebook [id] | metrics|metrik | retention|retensi | withdraw|tarik <id> | report|laporan | status');
   }
 }
 

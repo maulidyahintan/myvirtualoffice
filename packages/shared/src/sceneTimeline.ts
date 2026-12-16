@@ -44,6 +44,9 @@ export function phraseFrame(narration: string, phrase: string, speechStart: numb
   return fraction === undefined ? undefined : Math.round(speechStart + fraction * speechFrames);
 }
 
+/** Finds the frame a phrase of the narration is spoken (undefined when it is not in the narration). */
+export type PhraseLocator = (phrase: string) => number | undefined;
+
 export interface TimedAction extends CharacterAction {
   /** Scene frame the action starts; actions without a cue start with the scene (frame 0). */
   startFrame: number;
@@ -55,10 +58,11 @@ export function timeActions(
   narration: string,
   speechStart: number,
   speechFrames: number,
+  locate: PhraseLocator = (phrase) => phraseFrame(narration, phrase, speechStart, speechFrames),
 ): TimedAction[] {
   return actions.map((action) => ({
     ...action,
-    startFrame: action.at ? (phraseFrame(narration, action.at, speechStart, speechFrames) ?? 0) : 0,
+    startFrame: action.at ? (locate(action.at) ?? 0) : 0,
   }));
 }
 
@@ -85,12 +89,13 @@ export function expressionAt(
   moods: readonly CharacterMood[] | undefined,
   character: Character,
   frame: number,
-  scene: { narration: string; expression: Expression; speechStart: number; speechFrames: number },
+  scene: { narration: string; expression: Expression; speechStart: number; speechFrames: number; locate?: PhraseLocator },
 ): Expression {
+  const locate = scene.locate ?? ((phrase: string) => phraseFrame(scene.narration, phrase, scene.speechStart, scene.speechFrames));
   let current: { expression: Expression; startFrame: number } | undefined;
   for (const mood of moods ?? []) {
     if (mood.character !== character) continue;
-    const startFrame = mood.at ? (phraseFrame(scene.narration, mood.at, scene.speechStart, scene.speechFrames) ?? 0) : 0;
+    const startFrame = mood.at ? (locate(mood.at) ?? 0) : 0;
     if (startFrame <= frame && (!current || startFrame >= current.startFrame)) current = { expression: mood.expression, startFrame };
   }
   return current?.expression ?? scene.expression;

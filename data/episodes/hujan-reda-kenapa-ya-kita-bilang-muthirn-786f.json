@@ -1,0 +1,485 @@
+{
+  "id": "hujan-reda-kenapa-ya-kita-bilang-muthirn-786f",
+  "created": "2026-11-19T04:51:38.171Z",
+  "modified": "2026-11-20T10:39:41.882Z",
+  "status": "scheduled",
+  "idea": {
+    "title": "Hujan Reda! Kenapa Ya Kita Bilang \"Muthirna bi Fadhlillahi wa Rahmatih\"?",
+    "series": "kenapa-ya",
+    "age": "7-10",
+    "moralMessage": "Hujan turun karena karunia dan rahmat Allah, bukan karena bintang atau kebetulan. Setelah hujan kita bersyukur dengan mengucapkan \"Muthirna bi fadhlillahi wa rahmatih\" (HR. Bukhari no. 846, Muslim no. 71, dari Zaid bin Khalid). Ada fakta sederhana: hujan menyirami tanah, mengisi sungai, dan menumbuhkan tanaman. Visual berupa langit cerah, genangan, dan pelangi.",
+    "format": "short",
+    "reason": "Seri 'Kenapa Ya' paling cocok untuk pertanyaan sebab-akibat bagi usia 7–10. Hasil pencarian 'doa setelah hujan anak' hampir tidak memunculkan video anak tentang doa ini. Yang muncul hanya doa saat hujan dan lagu bermusik (Alula Aisy, Omar & Hana), yang bertentangan dengan aturan tanpa musik kita. Short ini memasangkan Short hawalaina dalam satu playlist musim hujan, tanpa mengulang isi.",
+    "references": [
+      "https://www.youtube.com/watch?v=Om_t_zqP31I",
+      "https://www.youtube.com/watch?v=NeK_DMeZZTc",
+      "https://www.youtube.com/watch?v=8QcOO47bo9w",
+      "HR. Bukhari no. 846; HR. Muslim no. 71"
+    ]
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-11-19T04:51:38.171Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-11-19T04:53:55.040Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-11-19T04:53:57.888Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-11-19T04:54:15.826Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T04:54:16.207Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-11-19T04:54:34.740Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T04:54:35.139Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-11-19T05:02:37.322Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-11-19T05:02:41.511Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-11-19T05:02:50.781Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T05:02:57.683Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T05:02:58.606Z",
+      "by": "sutradara",
+      "message": "Adegan 1 butuh aksi baru \"shaking-wet-paw\" (Mochi berdiri di teras yang basah, mengangkat satu kaki depan lalu mengibaskannya cepat beberapa kali seperti membuang air, bergantian kaki kiri dan kanan, lalu menjilat kakinya sebentar dengan lucu.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-19T05:02:58.607Z",
+      "by": "sutradara",
+      "message": "Adegan 4 butuh aksi baru \"jumping-over-puddle\" (Mochi berlari kecil lalu melompat ringan melewati genangan air kecil di halaman, mendarat dengan lembut di seberangnya, lalu menoleh ke belakang melihat genangan sambil ekornya bergoyang.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-19T05:02:58.624Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-11-19T05:05:58.129Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 3 diupload"
+    },
+    {
+      "time": "2026-11-19T05:06:02.486Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-19T05:06:03.654Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 3 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-11-19T05:06:10.183Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/3)"
+    },
+    {
+      "time": "2026-11-19T05:06:23.112Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/3)"
+    },
+    {
+      "time": "2026-11-19T05:06:32.106Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (3/3)"
+    },
+    {
+      "time": "2026-11-19T05:06:32.107Z",
+      "by": "pengisi-suara",
+      "message": "3 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-11-19T05:06:36.901Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-11-19T05:06:37.960Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-19T05:07:25.832Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-19T05:20:23.646Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-11-20 12:00"
+    },
+    {
+      "time": "2026-11-19T05:20:24.574Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-11-19T05:20:29.699Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-11-19T05:20:29.699Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-11-20T05:00:00.000Z"
+    },
+    {
+      "time": "2026-11-19T05:20:29.701Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-11-19T05:20:33.995Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-11-19T05:20:42.183Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-20T05:00:00.000Z: https://www.facebook.com/reel/1655227442797635"
+    },
+    {
+      "time": "2026-11-19T05:20:45.514Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-20T05:00:00.000Z: https://www.facebook.com/reel/2527325437678691"
+    },
+    {
+      "time": "2026-11-20T05:25:11.102Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"jumping-over-puddle\" sudah tersedia untuk adegan 4; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-20T10:39:22.744Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 4: Pakai aksi baru \"jumping-over-puddle\" di adegan ini: Mochi berlari kecil lalu me"
+    },
+    {
+      "time": "2026-11-20T10:39:27.963Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-20T10:39:28.689Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 4"
+    },
+    {
+      "time": "2026-11-20T10:39:41.882Z",
+      "by": "video-creator",
+      "message": "Pratinjau adegan 4 siap. Kalau sudah cocok, render ulang video lengkap."
+    }
+  ],
+  "statusNote": "Terjadwal tayang 2026-11-20T05:00:00.000Z",
+  "script": {
+    "title": "Hujan Reda! Kenapa Kita Bilang \"Muthirna bi Fadhlillahi wa Rahmatih\"?",
+    "summary": "Hujan baru reda dan Mamas bertanya kenapa kita mengucapkan \"muthirna\". Ibu menjelaskan bahwa hujan datang dari Allah, bukan dari bintang atau kebetulan. Hujan menyirami tanah, mengisi sungai, dan membuat tanaman tumbuh. Lalu mereka mengucapkan dzikir setelah hujan bersama-sama (HR. Bukhari no. 846, Muslim no. 71).",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ibu, hujannya sudah reda! Kenapa kita ucapkan muthirna?",
+        "visualDirection": "Teras depan rumah (house-front) setelah hujan, langit mulai cerah, Mamas menunjuk genangan sementara Mochi mengibaskan kaki basahnya dengan lucu."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Karena hujan datang dari Allah, Mas. Bukan dari bintang atau kebetulan. Hujan menyirami tanah dan sungai. Tanaman pun tumbuh subur. Yuk, ucapkan bersama!",
+        "visualDirection": "Halaman rumah (yard) yang basah dan segar, Ibu berjongkok di samping Mamas menunjuk tanaman yang berembun, pelangi lembut muncul di langit."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Muthirna bi fadhlillahi wa rahmatih.",
+        "visualDirection": "Halaman rumah dengan pelangi tenang di langit, Mamas dan Ibu menengadahkan wajah dengan senyum syukur, teks latin muncul pelan di layar."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya: kami diberi hujan. Karena karunia dan rahmat Allah. Hujan reda? Ucapkan, ya!",
+        "visualDirection": "Halaman rumah cerah dengan genangan memantulkan pelangi, Mamas tersenyum lebar sementara Mochi melompati genangan kecil."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "hadits",
+        "arabicText": "مُطِرْنَا بِفَضْلِ اللَّهِ وَرَحْمَتِهِ",
+        "latin": "Muthirna bi fadhlillahi wa rahmatih",
+        "translation": "Kami diberi hujan karena karunia dan rahmat Allah. (Bagian dari hadits qudsi: orang yang mengucapkannya beriman kepada Allah dan tidak percaya pada bintang. Orang yang berkata hujan turun karena bintang ini dan itu berarti kufur kepada Allah dan percaya pada bintang.)",
+        "source": "HR. Bukhari no. 846 dan Muslim no. 71, dari Zaid bin Khalid al-Juhani radhiyallahu 'anhu"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 9,
+    "notes": [
+      "Lolos. Naskahnya 49 kata, membahas satu konsep (dzikir setelah hujan), dan dalilnya lengkap dengan sumber yang jelas.",
+      "Pemisahan bacaan Arab sudah benar. Scene 3 hanya berisi bacaan latin dan dibacakan oleh Mamas. Arti doanya ditaruh di scene 4 secara terpisah.",
+      "Syariat aman. Tidak ada visualisasi Nabi, sahabat, atau malaikat. Pesan 'hujan dari Allah, bukan dari bintang' sesuai dengan isi hadits Zaid bin Khalid.",
+      "Opsional: kata 'kebetulan' di scene 2 tidak disebut dalam hadits. Maknanya tetap benar secara akidah, jadi boleh dipertahankan. Kalau ingin lebih dekat dengan dalil, cukup tulis 'Bukan karena bintang.'",
+      "Opsional: scene 1 berlatar house-front lalu scene 2 pindah ke yard. Pastikan perpindahannya terasa wajar, misalnya Mamas dan Ibu keluar dari teras ke halaman.",
+      "Opsional: judulnya cukup panjang untuk Shorts. Bisa dipersingkat, misalnya 'Hujan Reda, Ucapkan Doa Ini!' Judulnya tetap jujur dan tidak clickbait."
+    ],
+    "humanCheck": [
+      "Dalil 1 — HR. Bukhari no. 846 dan Muslim no. 71, dari Zaid bin Khalid al-Juhani ra. Cek nomor hadits di kedua kitab. Cek juga teks Arabnya: مُطِرْنَا بِفَضْلِ اللَّهِ وَرَحْمَتِهِ.",
+      "Latin 'Muthirna bi fadhlillahi wa rahmatih' dan artinya 'Kami diberi hujan karena karunia dan rahmat Allah'. Pastikan teks yang muncul di layar dan pelafalan suara Mamas tepat.",
+      "Ringkasan hadits qudsi di kolom terjemah: orang yang mengucapkannya disebut beriman, sedangkan orang yang menisbatkan hujan pada bintang disebut kufur. Pastikan isinya sesuai dengan redaksi aslinya.",
+      "Konteks waktu: dalam hadits, kalimat ini diucapkan setelah hujan turun, sedangkan naskah memakai momen 'hujan reda'. Ini masih sesuai dengan anjuran membacanya setelah hujan, tapi silakan pastikan Anda setuju dengan pembingkaian ini."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ibu, hujannya sudah reda! Kenapa kita ucapkan muthirna?",
+      "background": "house-front",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Hujan sudah reda!",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Kenapa"
+        },
+        {
+          "character": "mochi",
+          "action": "circling"
+        }
+      ],
+      "requestedAction": {
+        "name": "shaking-wet-paw",
+        "character": "mochi",
+        "description": "Mochi berdiri di teras yang basah, mengangkat satu kaki depan lalu mengibaskannya cepat beberapa kali seperti membuang air, bergantian kaki kiri dan kanan, lalu menjilat kakinya sebentar dengan lucu."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Kenapa"
+        },
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Karena hujan datang dari Allah, Mas. Bukan dari bintang atau kebetulan. Hujan menyirami tanah dan sungai. Tanaman pun tumbuh subur. Yuk, ucapkan bersama!",
+      "background": "yard",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "props": [
+        "potted-tree",
+        "flower"
+      ],
+      "actions": [
+        {
+          "character": "mother",
+          "action": "approaching",
+          "at": "Hujan menyirami"
+        },
+        {
+          "character": "mochi",
+          "action": "playing",
+          "heldItem": "ball"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Muthirna bi fadhlillahi wa rahmatih.",
+      "background": "yard",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "مُطِرْنَا بِفَضْلِ اللَّهِ وَرَحْمَتِهِ",
+        "latin": "Muthirna bi fadhlillahi wa rahmatih",
+        "meaning": "Kami diberi hujan karena karunia dan rahmat Allah. (HR. Bukhari no. 846 dan Muslim no. 71)"
+      },
+      "props": [
+        "potted-tree",
+        "flower"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        },
+        {
+          "character": "mother",
+          "action": "praying"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya: kami diberi hujan. Karena karunia dan rahmat Allah. Hujan reda? Ucapkan, ya!",
+      "background": "yard",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Ucapkan muthirna!",
+      "props": [
+        "potted-tree",
+        "flower"
+      ],
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "jumping-over-puddle",
+          "at": "Karena karunia"
+        },
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Hujan reda?"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Doa Setelah Hujan Reda | Kenapa Bilang Muthirna?",
+    "description": "Doa setelah hujan untuk anak: Mamas belajar dari Ibu kenapa kita mengucapkan \"Muthirna bi fadhlillahi wa rahmatih\". Ucapan ini artinya hujan datang karena karunia dan rahmat Allah, bukan karena bintang atau kebetulan. Sumber: HR. Bukhari no. 846 dan Muslim no. 71.\n#Shorts #DoaHarian #CeritaIslamiAnak",
+    "tags": [
+      "doa setelah hujan",
+      "muthirna bi fadhlillahi wa rahmatih",
+      "doa hujan untuk anak",
+      "dzikir setelah hujan",
+      "doa harian anak",
+      "cerita islami anak",
+      "kenapa ya islami",
+      "belajar doa anak muslim",
+      "shorts islami anak"
+    ],
+    "thumbnailText": "Hujan dari Allah"
+  },
+  "audioPerScene": [
+    "audio/hujan-reda-kenapa-ya-kita-bilang-muthirn-786f-adegan-1-ai-mwn37t6v.wav",
+    "audio/hujan-reda-kenapa-ya-kita-bilang-muthirn-786f-adegan-2-ai-mwn38360.wav",
+    "audio/hujan-reda-kenapa-ya-kita-bilang-muthirn-786f-adegan-3-mwn37jw0.mp3",
+    "audio/hujan-reda-kenapa-ya-kita-bilang-muthirn-786f-adegan-4-ai-mwn38a3u.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "recordingMode": "per-scene",
+  "aiVoiceScenes": [
+    true,
+    true,
+    false,
+    true
+  ],
+  "audioFile": "audio/hujan-reda-kenapa-ya-kita-bilang-muthirn-786f-gabung.wav",
+  "render": {
+    "video": "hujan-reda-kenapa-ya-kita-bilang-muthirn-786f.mp4",
+    "scenes": [
+      {
+        "start": 1.5,
+        "duration": 7.466666666666667
+      },
+      {
+        "start": 8.966666666666667,
+        "duration": 18.8
+      },
+      {
+        "start": 27.766666666666666,
+        "duration": 7.4
+      },
+      {
+        "start": 35.166666666666664,
+        "duration": 14.333333333333334
+      }
+    ],
+    "time": "2026-11-19T05:07:25.832Z"
+  },
+  "selectedSchedule": "2026-11-20T05:00:00.000Z",
+  "youtube": {
+    "videoId": "EElLq3e-WOE",
+    "url": "https://www.youtube.com/watch?v=EElLq3e-WOE",
+    "publishTime": "2026-11-20T05:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
+  },
+  "facebook": {
+    "videoId": "2527325437678691",
+    "url": "https://www.facebook.com/reel/2527325437678691",
+    "kind": "reel",
+    "publishTime": "2026-11-20T05:00:00.000Z",
+    "pageId": "1383005048238430"
+  },
+  "scenePreviews": {
+    "3": "hujan-reda-kenapa-ya-kita-bilang-muthirn-786f-adegan-4.mp4"
+  }
+}

@@ -1,0 +1,684 @@
+{
+  "id": "fairytales-salam-masuk-rumah-mamas-lupa-apa-adab-an-pboy",
+  "type": "fairytales",
+  "title": "Seri Dongeng Tasnie Jilid 1: Adab Sehari-hari Mamas",
+  "status": "needs_review",
+  "created": "2026-11-21T02:07:10.450Z",
+  "updated": "2026-11-21T02:12:29.730Z",
+  "note": "Digambar ulang: periksa lagi lalu setujui.",
+  "content": {
+    "kind": "fairytales",
+    "series": "Seri Dongeng Tasnie",
+    "volume": 1,
+    "theme": "Adab Sehari-hari",
+    "stories": [
+      {
+        "title": "Bismillah, Ayo Makan!",
+        "pages": [
+          {
+            "text": "Ibu menyiapkan nasi hangat. Mamas sudah lapar sekali.",
+            "scene": {
+              "background": "kitchen",
+              "characters": [
+                "mamas",
+                "mother"
+              ],
+              "expression": "happy",
+              "props": [
+                "rice-plate"
+              ]
+            }
+          },
+          {
+            "text": "Mamas mau langsung makan. Ibu memanggil dengan lembut.",
+            "scene": {
+              "background": "kitchen",
+              "characters": [
+                "mamas",
+                "mother"
+              ],
+              "expression": "surprised",
+              "props": [
+                "rice-plate"
+              ]
+            }
+          },
+          {
+            "text": "\"Mas, baca bismillah dulu, ya. Makan pakai tangan kanan.\"",
+            "scene": {
+              "background": "kitchen",
+              "characters": [
+                "mamas",
+                "mother"
+              ],
+              "expression": "thinking",
+              "props": [
+                "rice-plate"
+              ]
+            }
+          },
+          {
+            "text": "\"Bismillah,\" kata Mamas pelan. Mamas makan dengan tangan kanan.",
+            "scene": {
+              "background": "kitchen",
+              "characters": [
+                "mamas",
+                "mother"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "eating"
+                }
+              ],
+              "props": [
+                "rice-plate"
+              ]
+            }
+          },
+          {
+            "text": "Mochi datang mendekat. Meong! Mochi ikut menemani.",
+            "scene": {
+              "background": "kitchen",
+              "characters": [
+                "mamas",
+                "mochi",
+                "mother"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "eating"
+                },
+                {
+                  "character": "mochi",
+                  "action": "approaching"
+                }
+              ],
+              "props": [
+                "rice-plate"
+              ]
+            }
+          },
+          {
+            "text": "\"Alhamdulillah, kenyang!\" Nasi Mamas habis tak bersisa.",
+            "scene": {
+              "background": "kitchen",
+              "characters": [
+                "mamas",
+                "mother",
+                "mochi"
+              ],
+              "expression": "happy",
+              "props": [
+                "rice-plate"
+              ]
+            }
+          }
+        ],
+        "lesson": {
+          "arabic": "يَا غُلَامُ، سَمِّ اللَّهَ، وَكُلْ بِيَمِينِكَ، وَكُلْ مِمَّا يَلِيكَ",
+          "latin": "Yā ghulām, sammillāh, wa kul biyamīnik, wa kul mimmā yalīk.",
+          "meaning": "Wahai anak, sebutlah nama Allah, makanlah dengan tangan kananmu, dan makanlah yang ada di dekatmu.",
+          "source": "HR. Bukhari no. 5376 dan Muslim no. 2022"
+        },
+        "moral": "Yuk, baca bismillah dan makan dengan tangan kanan!"
+      },
+      {
+        "title": "Mochi Kehausan",
+        "pages": [
+          {
+            "text": "Mamas dan Mochi bermain di halaman. Matahari bersinar terang.",
+            "scene": {
+              "background": "yard",
+              "characters": [
+                "mamas",
+                "mochi"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "playing"
+                },
+                {
+                  "character": "mochi",
+                  "action": "playing"
+                }
+              ]
+            }
+          },
+          {
+            "text": "Lama-lama Mochi diam saja. Mochi lelah dan kepanasan.",
+            "scene": {
+              "background": "yard",
+              "characters": [
+                "mamas",
+                "mochi"
+              ],
+              "expression": "thinking",
+              "actions": [
+                {
+                  "character": "mochi",
+                  "action": "grooming-tail"
+                }
+              ]
+            }
+          },
+          {
+            "text": "Mamas berlari ke dapur. \"Ibu, Mochi haus!\"",
+            "scene": {
+              "background": "kitchen",
+              "characters": [
+                "mamas",
+                "mother"
+              ],
+              "expression": "surprised"
+            }
+          },
+          {
+            "text": "Ibu memberi semangkuk air. \"Pintar, Mas. Kita sayangi Mochi.\"",
+            "scene": {
+              "background": "kitchen",
+              "characters": [
+                "mamas",
+                "mother"
+              ],
+              "expression": "happy"
+            }
+          },
+          {
+            "text": "Mochi minum dengan lahap. Slurp, slurp, segar!",
+            "scene": {
+              "background": "yard",
+              "characters": [
+                "mamas",
+                "mochi"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mochi",
+                  "action": "licking"
+                }
+              ]
+            }
+          },
+          {
+            "text": "Mochi berputar di kaki Mamas. Mochi senang sekali!",
+            "scene": {
+              "background": "yard",
+              "characters": [
+                "mamas",
+                "mochi"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mochi",
+                  "action": "circling"
+                }
+              ]
+            }
+          },
+          {
+            "text": "Mamas menggendong Mochi. Ibu tersenyum bangga.",
+            "scene": {
+              "background": "yard",
+              "characters": [
+                "mamas",
+                "mochi",
+                "mother"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "carrying-cat"
+                }
+              ]
+            }
+          }
+        ],
+        "lesson": {
+          "arabic": "مَنْ لَا يَرْحَمُ لَا يُرْحَمُ",
+          "latin": "Man lā yarḥam lā yurḥam.",
+          "meaning": "Siapa yang tidak menyayangi, tidak akan disayangi.",
+          "source": "HR. Bukhari no. 5997 dan Muslim no. 2318"
+        },
+        "moral": "Yuk, sayangi hewan di sekitar kita!"
+      },
+      {
+        "title": "Bola untuk Berdua",
+        "pages": [
+          {
+            "text": "Mamas membawa bola baru ke taman. Bolanya bulat dan cantik.",
+            "scene": {
+              "background": "playground",
+              "characters": [
+                "mamas"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "holding",
+                  "heldItem": "ball"
+                }
+              ]
+            }
+          },
+          {
+            "text": "Ali datang sendirian. Ali tidak membawa bola.",
+            "scene": {
+              "background": "playground",
+              "characters": [
+                "mamas",
+                "friend"
+              ],
+              "expression": "sad",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "holding",
+                  "heldItem": "ball"
+                },
+                {
+                  "character": "friend",
+                  "action": "approaching"
+                }
+              ]
+            }
+          },
+          {
+            "text": "Mamas ingin main sendiri. Tapi Ali terlihat sedih.",
+            "scene": {
+              "background": "playground",
+              "characters": [
+                "mamas",
+                "friend"
+              ],
+              "expression": "thinking",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "scratching-head"
+                }
+              ]
+            }
+          },
+          {
+            "text": "\"Ali, ayo main bersama!\" ajak Mamas.",
+            "scene": {
+              "background": "playground",
+              "characters": [
+                "mamas",
+                "friend"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "holding",
+                  "heldItem": "ball"
+                }
+              ]
+            }
+          },
+          {
+            "text": "Ali menendang bola. Mamas berlari mengejarnya.",
+            "scene": {
+              "background": "playground",
+              "characters": [
+                "mamas",
+                "friend"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "playing"
+                }
+              ]
+            }
+          },
+          {
+            "text": "Main berdua lebih seru! Mereka bersalaman dan tertawa.",
+            "scene": {
+              "background": "playground",
+              "characters": [
+                "mamas",
+                "friend"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "shaking-hands"
+                }
+              ],
+              "props": [
+                "ball"
+              ]
+            }
+          }
+        ],
+        "lesson": {
+          "arabic": "لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ",
+          "latin": "Lā yu'minu aḥadukum ḥattā yuḥibba li akhīhi mā yuḥibbu linafsih.",
+          "meaning": "Tidak sempurna iman seseorang di antara kalian sampai ia mencintai untuk saudaranya apa yang ia cintai untuk dirinya sendiri.",
+          "source": "HR. Bukhari no. 13 dan Muslim no. 45"
+        },
+        "moral": "Yuk, berbagi mainan dengan teman!"
+      },
+      {
+        "title": "Mamas Membantu Ibu",
+        "pages": [
+          {
+            "text": "Mamas menyusun balok di ruang tamu. Wah, tinggi sekali!",
+            "scene": {
+              "background": "living-room",
+              "characters": [
+                "mamas"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "stacking-blocks"
+                }
+              ],
+              "props": [
+                "building-blocks"
+              ]
+            }
+          },
+          {
+            "text": "Brukk! Baloknya jatuh. Mainan berserakan di lantai.",
+            "scene": {
+              "background": "living-room",
+              "characters": [
+                "mamas"
+              ],
+              "expression": "surprised",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "blocks-collapsing"
+                }
+              ],
+              "props": [
+                "building-blocks"
+              ]
+            }
+          },
+          {
+            "text": "Ibu datang membawa kotak mainan. Ibu terlihat lelah.",
+            "scene": {
+              "background": "living-room",
+              "characters": [
+                "mamas",
+                "mother"
+              ],
+              "expression": "thinking",
+              "actions": [
+                {
+                  "character": "mother",
+                  "action": "approaching"
+                }
+              ],
+              "props": [
+                "toy-box",
+                "building-blocks"
+              ]
+            }
+          },
+          {
+            "text": "\"Ibu istirahat saja. Biar Mamas yang membereskan!\"",
+            "scene": {
+              "background": "living-room",
+              "characters": [
+                "mamas",
+                "mother"
+              ],
+              "expression": "happy",
+              "props": [
+                "toy-box",
+                "building-blocks"
+              ]
+            }
+          },
+          {
+            "text": "Satu, dua, tiga... Semua balok masuk kotak.",
+            "scene": {
+              "background": "living-room",
+              "characters": [
+                "mamas"
+              ],
+              "expression": "happy",
+              "props": [
+                "toy-box"
+              ]
+            }
+          },
+          {
+            "text": "Ibu memeluk Mamas. \"Terima kasih, Mas sayang.\"",
+            "scene": {
+              "background": "living-room",
+              "characters": [
+                "mamas",
+                "mother"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mother",
+                  "action": "hugging"
+                }
+              ],
+              "props": [
+                "toy-box"
+              ]
+            }
+          }
+        ],
+        "lesson": {
+          "arabic": "وَقَضَىٰ رَبُّكَ أَلَّا تَعْبُدُوا إِلَّا إِيَّاهُ وَبِالْوَالِدَيْنِ إِحْسَانًا",
+          "latin": "Wa qaḍā rabbuka allā ta'budū illā iyyāhu wa bil-wālidaini iḥsānā.",
+          "meaning": "Dan Tuhanmu memerintahkan agar kamu tidak menyembah selain Dia, dan berbuat baiklah kepada ibu bapak.",
+          "source": "QS. Al-Isra: 23"
+        },
+        "moral": "Yuk, bantu Ibu dan Ayah dengan senang hati!"
+      },
+      {
+        "title": "Tidur Miring ke Kanan",
+        "pages": [
+          {
+            "text": "Malam sudah tiba. Mamas berguling-guling di kasur.",
+            "scene": {
+              "background": "bedroom-night",
+              "characters": [
+                "mamas"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "rolling-in-bed"
+                }
+              ],
+              "props": [
+                "pillow"
+              ]
+            }
+          },
+          {
+            "text": "\"Mas, wudhu dulu, yuk,\" ajak Ibu.",
+            "scene": {
+              "background": "bedroom-night",
+              "characters": [
+                "mamas",
+                "mother"
+              ],
+              "expression": "calm"
+            }
+          },
+          {
+            "text": "Mamas berwudhu pelan-pelan. Airnya sejuk dan segar.",
+            "scene": {
+              "background": "ablution",
+              "characters": [
+                "mamas"
+              ],
+              "expression": "calm",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "doing-wudhu"
+                }
+              ]
+            }
+          },
+          {
+            "text": "Mamas berdoa bersama Ibu sebelum tidur.",
+            "scene": {
+              "background": "bedroom-night",
+              "characters": [
+                "mamas",
+                "mother"
+              ],
+              "expression": "calm",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "praying"
+                },
+                {
+                  "character": "mother",
+                  "action": "praying"
+                }
+              ]
+            }
+          },
+          {
+            "text": "Lalu Mamas berbaring miring ke kanan. Seperti yang Ibu ajarkan.",
+            "scene": {
+              "background": "bedroom-night",
+              "characters": [
+                "mamas",
+                "mother"
+              ],
+              "expression": "calm",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "lying-on-right-side"
+                }
+              ],
+              "props": [
+                "pillow"
+              ]
+            }
+          },
+          {
+            "text": "Mochi meringkuk di dekat kaki Mamas. Mata Mamas mulai berat.",
+            "scene": {
+              "background": "bedroom-night",
+              "characters": [
+                "mamas",
+                "mochi"
+              ],
+              "expression": "calm",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "falling-asleep"
+                },
+                {
+                  "character": "mochi",
+                  "action": "sleeping"
+                }
+              ]
+            }
+          },
+          {
+            "text": "Selamat tidur, Mamas. Selamat tidur, Mochi.",
+            "scene": {
+              "background": "bedroom-night",
+              "characters": [
+                "mamas",
+                "mochi"
+              ],
+              "expression": "calm",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "sleeping-in-bed"
+                },
+                {
+                  "character": "mochi",
+                  "action": "sleeping"
+                }
+              ]
+            }
+          }
+        ],
+        "lesson": {
+          "arabic": "إِذَا أَتَيْتَ مَضْجَعَكَ فَتَوَضَّأْ وُضُوءَكَ لِلصَّلَاةِ، ثُمَّ اضْطَجِعْ عَلَى شِقِّكَ الْأَيْمَنِ",
+          "latin": "Idzā atayta maḍja'aka fatawaḍḍa' wuḍū'aka liṣ-ṣalāh, tsummaḍṭaji' 'alā syiqqikal-aiman.",
+          "meaning": "Jika kamu hendak tidur, berwudhulah seperti wudhu untuk shalat, lalu berbaringlah miring ke kanan.",
+          "source": "HR. Bukhari no. 247 dan Muslim no. 2710"
+        },
+        "moral": "Yuk, wudhu, berdoa, lalu tidur miring ke kanan!"
+      }
+    ]
+  },
+  "listings": {
+    "lynk": {
+      "title": "Buku Dongeng Anak Muslim Adab Sehari-hari Full Colour PDF – Seri Dongeng Tasnie Jilid 1",
+      "description": "Seri Dongeng Tasnie Jilid 1 berisi 5 dongeng pendek bergambar full colour tentang adab sehari-hari. Ada adab makan dengan bismillah, menyayangi hewan, berbagi mainan, membantu ibu, dan adab sebelum tidur. Setiap dongeng punya 6–7 halaman cerita dengan kalimat pendek yang mudah dibacakan. Di akhir tiap dongeng ada satu dalil (ayat Al-Qur'an atau hadits shahih) lengkap dengan teks Arab berharakat, latin, arti, dan sumbernya, plus pesan moral singkat. Cocok untuk anak usia 2–6 tahun sebagai dongeng sebelum tidur atau bahan belajar di rumah dan TK. Format PDF ukuran A4, siap cetak. Cara pakai: unduh file, lalu baca di gawai atau cetak di rumah atau tempat fotokopi. Untuk pemakaian pribadi, tidak untuk dijual ulang.",
+      "priceIdr": 35000,
+      "tags": [
+        "dongeng anak muslim",
+        "buku cerita islami",
+        "adab anak",
+        "dongeng sebelum tidur",
+        "PDF siap cetak",
+        "cerita bergambar",
+        "Tasnie",
+        "parenting islami"
+      ]
+    },
+    "shopee": {
+      "title": "Buku Dongeng Islami Anak Adab Sehari-hari Full Colour PDF A4 Siap Cetak – Seri Dongeng Tasnie Jilid 1",
+      "description": "PRODUK DIGITAL: file PDF dikirim lewat chat atau tautan setelah pembayaran. Tidak ada barang fisik yang dikirim.\n\nSeri Dongeng Tasnie Jilid 1 berisi 5 dongeng bergambar full colour tentang adab sehari-hari:\n1. Bismillah, Ayo Makan! (adab makan)\n2. Mochi Kehausan (menyayangi hewan)\n3. Bola untuk Berdua (berbagi dengan teman)\n4. Mamas Membantu Ibu (berbakti kepada orang tua)\n5. Tidur Miring ke Kanan (adab sebelum tidur)\n\nSetiap dongeng punya 6–7 halaman cerita dengan kalimat pendek yang mudah dibacakan. Di akhir dongeng ada dalil (ayat Al-Qur'an atau hadits shahih) dengan teks Arab berharakat, latin, arti, dan sumber, juga pesan moral singkat.\n\nUsia: 2–6 tahun. Ukuran: A4, PDF siap cetak.\nCara pakai: unduh file, lalu baca di gawai atau cetak sendiri.\n\nUntuk pemakaian pribadi, tidak untuk dijual ulang.",
+      "priceIdr": 35000,
+      "tags": [
+        "buku dongeng anak",
+        "cerita islami anak",
+        "adab anak muslim",
+        "dongeng sebelum tidur",
+        "PDF printable",
+        "buku anak digital",
+        "Tasnie",
+        "full colour"
+      ]
+    }
+  },
+  "files": {
+    "pdf": "fairytales-salam-masuk-rumah-mamas-lupa-apa-adab-an-pboy.pdf",
+    "cover": "sampul.jpg",
+    "previews": [
+      "pratinjau-1.jpg",
+      "pratinjau-2.jpg",
+      "pratinjau-3.jpg"
+    ]
+  },
+  "coverPoints": [
+    "5 dongeng adab sehari-hari",
+    "Full colour, siap cetak A4",
+    "Tiap dongeng ada dalil & sumbernya"
+  ]
+}

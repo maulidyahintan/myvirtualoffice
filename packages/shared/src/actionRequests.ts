@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { ACTIONS } from './constants.ts';
 import { paths } from './store.ts';
-import type { Character } from './types.ts';
+import type { Character, Scene } from './types.ts';
 
 export const ACTION_REQUEST_STATUSES = ['requested', 'building', 'ready', 'approved', 'rejected', 'failed'] as const;
 export type ActionRequestStatus = (typeof ACTION_REQUEST_STATUSES)[number];
@@ -41,6 +41,8 @@ export interface ActionRequest {
   branch?: string;
   /** Sample clip in data/renders. */
   sample?: string;
+  /** Why the last approval could not merge it (shown as a warning until it merges). */
+  problem?: string;
 }
 
 const NAME_PATTERN = /^[a-z][a-z0-9]*(-[a-z0-9]+){0,4}$/;
@@ -84,6 +86,41 @@ export function mergeActionRequest(
   };
 }
 
+/** The columns of the new-actions board, in order; "done" is folded away like the work board's drafts. */
+export const ACTION_REQUEST_GROUPS = ['todo', 'preview', 'missed', 'done'] as const;
+export type ActionRequestGroup = (typeof ACTION_REQUEST_GROUPS)[number];
+
+export const ACTION_REQUEST_GROUP_LABEL: Record<ActionRequestGroup, string> = {
+  todo: '📋 TODO',
+  preview: '🎞️ PREVIEW',
+  missed: '⏭️ Terlewatkan',
+  done: '✅ DONE',
+};
+
+/**
+ * Which column a request belongs to. Merged and rejected requests are done; a built one waits in "preview"
+ * for the owner's decision. One not built yet is "missed" once none of its episodes still waits to air,
+ * since building it can no longer help a video on its way out.
+ */
+export function actionRequestGroup(
+  request: Pick<ActionRequest, 'status' | 'scenes'>,
+  isEpisodeWaiting: (episodeId: string) => boolean,
+): ActionRequestGroup {
+  if (request.status === 'approved' || request.status === 'rejected') return 'done';
+  if (request.status === 'ready') return 'preview';
+  return request.scenes.some((ref) => isEpisodeWaiting(ref.episodeId)) ? 'todo' : 'missed';
+}
+
+/** Requests split into board columns, keeping their order inside each column. */
+export function groupActionRequests<T extends Pick<ActionRequest, 'status' | 'scenes'>>(
+  requests: T[],
+  isEpisodeWaiting: (episodeId: string) => boolean,
+): Record<ActionRequestGroup, T[]> {
+  const groups: Record<ActionRequestGroup, T[]> = { todo: [], preview: [], missed: [], done: [] };
+  for (const request of requests) groups[actionRequestGroup(request, isEpisodeWaiting)].push(request);
+  return groups;
+}
+
 // ---- store: data/action-requests/<name>.json
 
 const dir = () => {
@@ -91,6 +128,11 @@ const dir = () => {
   fs.mkdirSync(d, { recursive: true });
   return d;
 };
+
+/** Whether a scene already uses the action (the Director put it in after "Pakai di adegan"). */
+export function sceneUsesAction(scene: Pick<Scene, 'actions'> | undefined, action: string): boolean {
+  return Boolean(scene?.actions?.some((step) => step.action === action));
+}
 
 export function listActionRequests(): ActionRequest[] {
   return fs

@@ -1,8 +1,8 @@
 {
   "id": "rebutan-ayunan-dengan-ali-mamas-belajar--4bca",
   "created": "2026-11-17T05:12:26.751Z",
-  "modified": "2026-11-17T05:12:26.751Z",
-  "status": "idea",
+  "modified": "2026-12-16T04:47:03.616Z",
+  "status": "scheduled",
   "idea": {
     "title": "Rebutan Ayunan dengan Ali! Mamas Belajar Antri dan Sabar",
     "series": "kisah-sebelum-tidur",
@@ -16,12 +16,2078 @@
       "QS Al-Baqarah: 153"
     ]
   },
-  "revisionCount": 0,
+  "revisionCount": 1,
   "log": [
     {
       "time": "2026-11-17T05:12:26.751Z",
       "by": "riset",
       "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-11-17T09:54:18.028Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-11-17T09:54:18.883Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-11-17T09:55:08.064Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-17T09:55:33.672Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-17T09:55:34.080Z",
+      "by": "penulis",
+      "message": "Naskah 286 kata, kurang dari 350 kata — dikembangkan"
+    },
+    {
+      "time": "2026-11-17T09:55:34.080Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-11-17T09:56:22.953Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-17T09:56:23.418Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-11-17T09:56:44.260Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-17T09:56:44.734Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-11-19T05:10:30.502Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-11-19T05:10:31.803Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-11-19T05:10:43.786Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T05:11:19.587Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T05:11:19.953Z",
+      "by": "sutradara",
+      "message": "Adegan 2 butuh aksi baru \"gripping-swing-rope\" (Mamas berdiri di samping ayunan dan memegang tali ayunan erat-erat dengan kedua tangan, badan condong ke depan dengan sikap ngotot.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-19T05:11:19.953Z",
+      "by": "sutradara",
+      "message": "Adegan 4 butuh aksi baru \"tugging-swing-rope\" (Mamas dan Ali masing-masing memegang satu tali ayunan dari sisi berlawanan lalu menariknya kuat-kuat ke arah sendiri; dudukan ayunan jadi miring dan diam di tengah, keduanya bertahan sambil cemberut.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-19T05:11:19.954Z",
+      "by": "sutradara",
+      "message": "Adegan 5 butuh aksi baru \"sitting-on-swing\" (Mochi melompat ringan ke dudukan ayunan lalu duduk santai di atasnya sambil mengibaskan ekor, ayunan bergoyang pelan.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-19T05:11:19.954Z",
+      "by": "sutradara",
+      "message": "Adegan 8 butuh aksi baru \"swinging\" (Ali duduk di dudukan ayunan, kedua tangan memegang tali, lalu berayun maju-mundur pelan dengan kaki terjulur saat maju dan ditekuk saat mundur.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-19T05:11:19.955Z",
+      "by": "sutradara",
+      "message": "Adegan 10 butuh aksi baru \"pushing-swing\" (Mamas berdiri di belakang ayunan yang dinaiki Ali, kedua telapak tangan mendorong punggung/dudukan ayunan pelan-pelan setiap kali ayunan kembali, sambil menganggukkan kepala seperti berhitung.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-19T05:11:19.956Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-11-19T10:21:19.334Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-19T10:21:20.249Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 15 adegan dengan suara AI gratis (adegan 14 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-11-19T10:21:30.419Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/15)"
+    },
+    {
+      "time": "2026-11-19T10:25:09.673Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 14 diupload"
+    },
+    {
+      "time": "2026-11-19T10:25:18.026Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-19T10:25:19.042Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 14 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-11-19T10:25:25.247Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (1/14)"
+    },
+    {
+      "time": "2026-11-19T10:25:31.873Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (2/14)"
+    },
+    {
+      "time": "2026-11-19T10:25:41.739Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (3/14)"
+    },
+    {
+      "time": "2026-11-19T10:25:42.036Z",
+      "by": "pengisi-suara",
+      "message": "3 adegan diisi suara AI · berhenti: Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 34 menit lagi) · rekam sendiri adegan 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16"
+    },
+    {
+      "time": "2026-11-19T10:28:04.989Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-19T10:28:05.849Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 11 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-11-19T10:28:05.857Z",
+      "by": "pengisi-suara",
+      "message": "0 adegan diisi suara AI · berhenti: Episode ini sudah memakai suara model utama, dan jatahnya habis hari ini; supaya suaranya tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 32 menit lagi) · rekam sendiri adegan 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16"
+    },
+    {
+      "time": "2026-11-19T10:28:41.923Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-19T10:28:42.890Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 11 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-11-19T10:28:42.899Z",
+      "by": "pengisi-suara",
+      "message": "0 adegan diisi suara AI · berhenti: Episode ini sudah memakai suara model utama, dan jatahnya habis hari ini; supaya suaranya tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 31 menit lagi) · rekam sendiri adegan 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16"
+    },
+    {
+      "time": "2026-11-19T10:29:01.349Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-19T10:29:02.262Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 11 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-11-19T10:29:02.271Z",
+      "by": "pengisi-suara",
+      "message": "0 adegan diisi suara AI · berhenti: Episode ini sudah memakai suara model utama, dan jatahnya habis hari ini; supaya suaranya tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 31 menit lagi) · rekam sendiri adegan 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16"
+    },
+    {
+      "time": "2026-11-19T10:29:10.560Z",
+      "by": "pemilik",
+      "message": "Minta adegan 5 diisi suara AI"
+    },
+    {
+      "time": "2026-11-19T10:29:11.368Z",
+      "by": "pengisi-suara",
+      "message": "Membuat suara AI untuk adegan 5"
+    },
+    {
+      "time": "2026-11-19T10:29:11.377Z",
+      "by": "pengisi-suara",
+      "message": "0 adegan diisi suara AI · berhenti: Episode ini sudah memakai suara model utama, dan jatahnya habis hari ini; supaya suaranya tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 31 menit lagi) · rekam sendiri adegan 5"
+    },
+    {
+      "time": "2026-11-20T10:24:59.053Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"gripping-swing-rope\" sudah tersedia untuk adegan 2; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-20T10:28:02.063Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"pushing-swing\" sudah tersedia untuk adegan 10; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-20T10:32:37.637Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"sitting-on-swing\" sudah tersedia untuk adegan 5; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-20T10:36:19.748Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-20T10:36:20.601Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 11 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-11-20T10:36:30.862Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 5 diisi suara AI (1/11)"
+    },
+    {
+      "time": "2026-11-20T10:36:36.494Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"swinging\" sudah tersedia untuk adegan 8; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-20T10:36:40.243Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 6 diisi suara AI (2/11)"
+    },
+    {
+      "time": "2026-11-20T10:36:51.651Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 7 diisi suara AI (3/11)"
+    },
+    {
+      "time": "2026-11-20T10:37:04.396Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 8 diisi suara AI (4/11)"
+    },
+    {
+      "time": "2026-11-20T10:37:15.644Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 9 diisi suara AI (5/11)"
+    },
+    {
+      "time": "2026-11-20T10:37:15.892Z",
+      "by": "pengisi-suara",
+      "message": "5 adegan diisi suara AI · berhenti: Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 23 menit lagi) · rekam sendiri adegan 10, 11, 12, 13, 15, 16"
+    },
+    {
+      "time": "2026-11-20T10:38:25.487Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"tugging-swing-rope\" sudah tersedia untuk adegan 4; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-11-20T10:39:07.793Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 2: Pakai aksi baru \"gripping-swing-rope\" di adegan ini: Mamas berdiri di samping ay"
+    },
+    {
+      "time": "2026-11-20T10:39:14.649Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-20T10:39:15.212Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 2"
+    },
+    {
+      "time": "2026-11-20T10:39:15.214Z",
+      "by": "video-creator",
+      "message": "Adegan 2 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-20T10:40:10.776Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 10: Pakai aksi baru \"pushing-swing\" di adegan ini: Mamas berdiri di belakang ayunan "
+    },
+    {
+      "time": "2026-11-20T10:40:19.182Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-20T10:40:19.738Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 10"
+    },
+    {
+      "time": "2026-11-20T10:40:19.740Z",
+      "by": "video-creator",
+      "message": "Adegan 10 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-20T10:40:37.023Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 5: Pakai aksi baru \"sitting-on-swing\" di adegan ini: Mochi melompat ringan ke duduk"
+    },
+    {
+      "time": "2026-11-20T10:40:41.777Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-20T10:40:42.608Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 5"
+    },
+    {
+      "time": "2026-11-20T10:40:42.608Z",
+      "by": "video-creator",
+      "message": "Adegan 5 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-20T10:40:49.939Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 8: Pakai aksi baru \"swinging\" di adegan ini: Ali duduk di dudukan ayunan, kedua tan"
+    },
+    {
+      "time": "2026-11-20T10:40:59.003Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-20T10:40:59.549Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 8"
+    },
+    {
+      "time": "2026-11-20T10:40:59.550Z",
+      "by": "video-creator",
+      "message": "Adegan 8 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-20T10:41:00.218Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 4: Pakai aksi baru \"tugging-swing-rope\" di adegan ini: Mamas dan Ali masing-masing "
+    },
+    {
+      "time": "2026-11-20T10:41:06.018Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-20T10:41:06.567Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 4"
+    },
+    {
+      "time": "2026-11-20T10:41:06.568Z",
+      "by": "video-creator",
+      "message": "Adegan 4 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-11-22T00:38:34.160Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-22T00:38:35.232Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 6 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-11-22T00:38:51.919Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 10 diisi suara AI (1/6)"
+    },
+    {
+      "time": "2026-11-22T00:40:09.743Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 11 diisi suara AI (2/6)"
+    },
+    {
+      "time": "2026-11-22T00:40:17.308Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 12 diisi suara AI (3/6)"
+    },
+    {
+      "time": "2026-11-22T00:40:26.337Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 13 diisi suara AI (4/6)"
+    },
+    {
+      "time": "2026-11-22T00:40:43.040Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 15 diisi suara AI (5/6)"
+    },
+    {
+      "time": "2026-11-22T00:40:53.316Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 16 diisi suara AI (6/6)"
+    },
+    {
+      "time": "2026-11-22T00:40:53.317Z",
+      "by": "pengisi-suara",
+      "message": "6 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-11-22T00:41:05.852Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-11-22T00:41:06.937Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-22T00:48:36.501Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-23T10:51:43.380Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-23T10:59:15.848Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-23T13:31:57.253Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-11-23T13:31:58.523Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-23T13:39:34.882Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-23T13:47:49.008Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-11-25 16:00"
+    },
+    {
+      "time": "2026-11-23T13:47:50.296Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-11-23T13:48:30.686Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak\""
+    },
+    {
+      "time": "2026-11-23T13:48:30.688Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-11-25T09:00:00.000Z"
+    },
+    {
+      "time": "2026-11-23T13:48:30.692Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-11-23T13:48:52.213Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-11-23T13:48:56.221Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-11-23T13:49:57.090Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-25T09:00:00.000Z: https://www.facebook.com/1383005048238430/videos/1180264934516195"
+    },
+    {
+      "time": "2026-11-23T13:50:16.738Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-25T09:00:00.000Z: https://www.facebook.com/1383005048238430/videos/1946805719627052"
+    },
+    {
+      "time": "2026-11-23T13:50:21.516Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-25T09:00:00.000Z: https://www.facebook.com/1383005048238430/videos/1685918639729526"
+    },
+    {
+      "time": "2026-11-23T13:50:40.342Z",
+      "by": "pemilik",
+      "message": "Minta Shorts dari adegan 2, 3, 4, 7"
+    },
+    {
+      "time": "2026-11-23T13:50:41.497Z",
+      "by": "sutradara",
+      "message": "Menyiapkan Shorts dari adegan pilihan pemilik: 2, 3, 4, 7"
+    },
+    {
+      "time": "2026-11-26T10:58:35.843Z",
+      "by": "pemilik",
+      "message": "Minta unggah ulang ke Facebook sekarang"
+    },
+    {
+      "time": "2026-11-26T10:58:37.073Z",
+      "by": "channel-manager",
+      "message": "Mengunggah ulang ke Page Facebook sekarang (postingan baru, yang lama tetap)"
+    },
+    {
+      "time": "2026-11-26T10:59:34.046Z",
+      "by": "channel-manager",
+      "message": "Diunggah ulang di Facebook: https://www.facebook.com/1383005048238430/videos/1494458085919691"
+    },
+    {
+      "time": "2026-11-27T09:11:53.737Z",
+      "by": "pemilik",
+      "message": "Minta Shorts dari adegan 12, 13, 14, 15"
+    },
+    {
+      "time": "2026-11-27T09:11:54.947Z",
+      "by": "sutradara",
+      "message": "Menyiapkan Shorts dari adegan pilihan pemilik: 12, 13, 14, 15"
+    },
+    {
+      "time": "2026-11-27T09:12:03.774Z",
+      "by": "sutradara",
+      "message": "1 Shorts dibuat: sabar-menunggu-giliran-main-ayunan-doa-a-78d2"
     }
-  ]
+  ],
+  "statusNote": "Terjadwal tayang 2026-11-25T09:00:00.000Z",
+  "script": {
+    "title": "Rebutan Ayunan dengan Ali! Mamas Belajar Antri dan Sabar",
+    "summary": "Di taman bermain hanya ada satu ayunan. Mamas dan Ali berebut sampai ayunannya miring dan berhenti. Ali jadi sedih, dan malah Mochi yang duduk di ayunan. Ibu mengajak mereka bergantian sambil berhitung sampai dua puluh. Usaha pertama Mamas gagal karena ia tidak sabar dan menarik tali ayunan, sampai Ali hampir jatuh. Mamas minta maaf. Lalu Ibu mengajarinya cara menunggu, yaitu membantu mendorong Ali sambil berhitung bersama. Di tengah hitungan, Mochi terguling lucu di rumput. Ali juga minta maaf, dan mereka bergantian dengan gembira. Ibu menjelaskan bahwa Allah bersama orang-orang yang sabar (QS Al-Baqarah: 153), lalu memberi contoh sabar menunggu giliran di masjid, di kantin, dan saat bermain.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Assalamu'alaikum, adik-adik! Sore itu, Mamas dan Ali pergi ke taman bermain bersama Ibu. Di sana hanya ada satu ayunan. Mereka langsung berlari, dan sampai di ayunan bersamaan!",
+        "visualDirection": "Playground sore yang hangat, Mamas dan Ali berlari menuju satu ayunan, Ibu berjalan di belakang, Mochi berlari kecil mengejar."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Aku duluan! Aku yang pegang talinya duluan!",
+        "visualDirection": "Mamas memegang tali ayunan erat-erat dengan wajah ngotot."
+      },
+      {
+        "type": "story",
+        "speaker": "friend",
+        "narration": "Tidak, Mamas! Aku yang sampai duluan. Aku juga mau main!",
+        "visualDirection": "Ali memegang tali ayunan di sisi lain dengan wajah cemberut."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas menarik tali kuat-kuat. Ali juga menarik dari sisi lain. Ayunan jadi miring dan berhenti. Tidak ada yang bisa naik. Dua-duanya cemberut, tangannya sampai merah.",
+        "visualDirection": "Ayunan miring diam di tengah, Mamas dan Ali sama-sama menarik talinya, suasana tegang tapi tenang."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Akhirnya Ali melepaskan tali. Wajahnya sedih. Ia duduk di bangku sambil menunduk. Tiba-tiba, hup! Mochi melompat ke ayunan dan duduk santai di sana. Meong!",
+        "visualDirection": "Ali duduk sedih di bangku, sementara Mochi duduk santai di atas ayunan sambil mengibaskan ekornya."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Lho, Mochi! Itu bukan giliranmu! Ibu, aku mau main ayunan sekarang. Tapi Ali juga mau. Bagaimana, dong?",
+        "visualDirection": "Mamas menunjuk Mochi dengan mata melotot lucu, lalu menoleh ke Ibu dengan bingung, Mochi menguap santai."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Lihat, Mas. Karena berebut, tidak ada yang bisa main. Malah Mochi yang dapat ayunan. Ali juga jadi sedih. Bagaimana kalau bergantian? Ali naik dulu, karena tadi Ali sedih. Kita hitung sampai dua puluh, lalu giliran Mamas.",
+        "visualDirection": "Ibu berjongkok di samping Mamas, lalu mengangkat Mochi dari ayunan dengan lembut, Ali mulai tersenyum."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Ali mulai berayun. Satu, dua, tiga, empat, lima... Mamas tidak tahan lagi. Ia memegang tali ayunan. \"Sudah, sudah! Sekarang giliranku!\" Ayunan jadi oleng. Ali hampir terjatuh. \"Aduh, Mamas! Aku kaget!\"",
+        "visualDirection": "Ali berayun pelan, Mamas meraih tali ayunan dengan wajah tidak sabar, ayunan oleng dan Ali berpegangan erat dengan wajah terkejut."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Belum, Mas. Baru hitungan kelima. Kalau ayunan ditarik tiba-tiba, Ali bisa jatuh dan sakit. Menunggu memang tidak mudah. Itu namanya sabar. Sambil menunggu, Mamas bisa bantu dorong Ali pelan-pelan. Kita berhitung bersama, ya.",
+        "visualDirection": "Ibu memegang bahu Mamas dengan lembut, Mamas melepaskan tali sambil cemberut kecil."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas menunduk. \"Maaf ya, Ali,\" katanya pelan. Ali mengangguk. Lalu Mamas mendorong Ali pelan-pelan. Mereka berhitung bersama. Setiap hitungan, ekor Mochi ikut bergoyang. Pada hitungan sepuluh, Mochi mencoba menangkap sandal Ali. Hap! Meleset! Mochi terguling di rumput. Mamas dan Ali tertawa. Delapan belas, sembilan belas, dua puluh!",
+        "visualDirection": "Mamas mendorong ayunan Ali dengan pelan sambil berhitung, Mochi melompat ke arah sandal Ali lalu terguling lucu di rumput, keduanya tertawa."
+      },
+      {
+        "type": "story",
+        "speaker": "friend",
+        "narration": "Sekarang giliran Mamas! Ayo, aku dorong kamu! Maaf ya, tadi aku juga berebut. Ternyata bergantian lebih seru!",
+        "visualDirection": "Ali turun dari ayunan dan mempersilakan Mamas duduk, lalu mendorongnya pelan, keduanya tertawa gembira."
+      },
+      {
+        "type": "question",
+        "speaker": "narrator",
+        "narration": "Adik-adik, kalau adik mau main ayunan, tapi teman sedang memakainya, apa yang sebaiknya adik lakukan? Yuk, pikirkan sebentar...",
+        "visualDirection": "Playground tenang, ayunan bergoyang pelan, Mochi duduk menatap ke arah penonton."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Pintar! Kita menunggu giliran dengan sabar. Bergantian itu adil, dan teman jadi senang. Ada ayat Al-Qur'an tentang orang yang sabar. Coba Mamas baca, ya.",
+        "visualDirection": "Ibu duduk di bangku taman bersama Mamas dan Ali, semuanya tersenyum, langit sore mulai jingga."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Innallāha ma'aṣ-ṣābirīn.",
+        "visualDirection": "Mamas membaca dengan suara pelan dan jelas, latar langit sore yang tenang di taman bermain."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, sesungguhnya Allah bersama orang-orang yang sabar. Ayat ini ada di surat Al-Baqarah ayat seratus lima puluh tiga. Jadi kalau Mamas sabar menunggu giliran, Allah bersama Mamas. Sabar menunggu giliran bisa di mana saja, Mas. Saat antri wudhu di masjid. Saat antri jajan di kantin sekolah. Juga saat bergantian main bola dengan Ali.",
+        "visualDirection": "Ibu mengusap kepala Mamas dengan lembut, Ali dan Mochi duduk di sebelahnya."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Malam itu, sebelum tidur, Mamas tersenyum. Ternyata menunggu giliran tidak terasa lama, kalau sambil membantu teman. Besok, kalau main bersama teman, kita bergantian dan sabar menunggu, ya. Antri itu keren! Wassalamu'alaikum, adik-adik.",
+        "visualDirection": "Kamar malam yang tenang, Mamas berbaring tersenyum di tempat tidur, Mochi meringkuk di dekat kakinya."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "يَا أَيُّهَا الَّذِينَ آمَنُوا اسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ ۚ إِنَّ اللَّهَ مَعَ الصَّابِرِينَ",
+        "latin": "Yā ayyuhalladzīna āmanusta'īnū biṣ-ṣabri waṣ-ṣalāh, innallāha ma'aṣ-ṣābirīn.",
+        "translation": "Wahai orang-orang yang beriman, mohonlah pertolongan (kepada Allah) dengan sabar dan shalat. Sesungguhnya Allah bersama orang-orang yang sabar. (Yang dibaca dalam naskah adalah potongan akhir ayat: \"Innallāha ma'aṣ-ṣābirīn\".)",
+        "source": "QS Al-Baqarah [2]: 153"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Aturan syariat aman. Tidak ada visualisasi Nabi, sahabat, malaikat, atau Allah. Dalil QS Al-Baqarah: 153 sudah benar sumbernya, potongan ayatnya, dan terjemahnya. Tidak ada klaim keutamaan amalan yang dikarang.",
+      "Bacaan Arab sudah terpisah dengan benar. Scene 14 hanya berisi lafaz latin dan dibacakan oleh `mamas`. Pengantarnya ada di scene 13 dan artinya di scene 15, jadi tidak tercampur.",
+      "Kualitas konten anak bagus. Konfliknya jelas: berebut sampai tidak ada yang bisa main. Kesalahan kedua ada akibatnya, yaitu Ali hampir jatuh, lalu diselesaikan dengan minta maaf dari kedua anak. Solusinya konkret: membantu mendorong sambil berhitung. Mochi jadi humor ringan yang pas, dan ada momen interaktif di scene 12.",
+      "Panjang naskah 402 kata, masih dalam batas. Temponya mengalir dan tidak bertele-tele.",
+      "Saran kecil (opsional) untuk scene 8 dan 10: narator membacakan kalimat langsung Mamas dan Ali (\"Sudah, sudah! Sekarang giliranku!\", \"Aduh, Mamas! Aku kaget!\", \"Maaf ya, Ali\"). Kalau pakai suara AI, ini bisa terdengar janggal karena suara narator yang mengucapkan dialog anak. Pertimbangkan memecahnya menjadi scene pendek dengan `speaker: mamas` atau `speaker: friend`.",
+      "Saran kecil (opsional) untuk scene 7 dan 15: ada kalimat Ibu yang lebih dari 12 kata, misalnya \"Ayat ini ada di surat Al-Baqarah ayat seratus lima puluh tiga.\" Kalimat itu bisa dipecah: \"Ayat ini ada di surat Al-Baqarah. Ayat ke-153.\"",
+      "Saran kecil (opsional) untuk scene 15: kalimat \"Allah bersama Mamas\" bisa dilengkapi supaya maknanya jelas untuk anak, misalnya \"Allah menolong dan sayang pada Mamas.\" Ini sesuai tafsir umum bahwa 'bersama' di ayat ini berarti pertolongan dan dukungan Allah."
+    ],
+    "humanCheck": [
+      "Dalil 1, sumber: QS Al-Baqarah [2]: 153. Cek nomor ayatnya di mushaf.",
+      "Dalil 1, teks Arab: يَا أَيُّهَا الَّذِينَ آمَنُوا اسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ ۚ إِنَّ اللَّهَ مَعَ الصَّابِرِينَ. Cocokkan harakatnya dengan mushaf.",
+      "Dalil 1, latin yang dibaca Mamas di scene 14: \"Innallāha ma'aṣ-ṣābirīn\". Pastikan pelafalan suara (TTS atau rekaman) benar dan tidak salah makhraj.",
+      "Dalil 1, terjemah: \"Sesungguhnya Allah bersama orang-orang yang sabar.\" Cocokkan dengan terjemah Kemenag.",
+      "Penjelasan di scene 15, \"kalau Mamas sabar menunggu giliran, Allah bersama Mamas\". Pastikan Anda nyaman dengan penerapan ayat ini ke kesabaran sehari-hari anak. Menurut saya ini wajar, tapi tetap putuskan sendiri.",
+      "Judul \"Rebutan Ayunan dengan Ali! Mamas Belajar Antri dan Sabar\". Pastikan thumbnail sesuai isi video dan tidak berlebihan."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Assalamu'alaikum, adik-adik! Sore itu, Mamas dan Ali pergi ke taman bermain bersama Ibu. Di sana hanya ada satu ayunan. Mereka langsung berlari, dan sampai di ayunan bersamaan!",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "friend",
+        "mother"
+      ],
+      "expression": "happy",
+      "screenText": "Satu ayunan, dua anak",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "approaching",
+          "at": "Mereka langsung berlari"
+        },
+        {
+          "character": "friend",
+          "action": "approaching",
+          "at": "Mereka langsung berlari"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "bersamaan"
+        },
+        {
+          "character": "friend",
+          "expression": "surprised",
+          "at": "bersamaan"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Aku duluan! Aku yang pegang talinya duluan!",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "sad",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "gripping-swing-rope",
+          "at": "Aku yang pegang talinya"
+        }
+      ],
+      "moods": [
+        {
+          "character": "friend",
+          "expression": "surprised",
+          "at": "Aku yang pegang talinya"
+        },
+        {
+          "character": "mochi",
+          "expression": "surprised",
+          "at": "Aku yang pegang talinya"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "friend",
+      "narration": "Tidak, Mamas! Aku yang sampai duluan. Aku juga mau main!",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "sad",
+      "actions": [
+        {
+          "character": "friend",
+          "action": "shouting"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas menarik tali kuat-kuat. Ali juga menarik dari sisi lain. Ayunan jadi miring dan berhenti. Tidak ada yang bisa naik. Dua-duanya cemberut, tangannya sampai merah.",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "sad",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "tugging-swing-rope"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mochi",
+          "expression": "surprised",
+          "at": "Ayunan jadi miring"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Akhirnya Ali melepaskan tali. Wajahnya sedih. Ia duduk di bangku sambil menunduk. Tiba-tiba, hup! Mochi melompat ke ayunan dan duduk santai di sana. Meong!",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "sad",
+      "actions": [
+        {
+          "character": "friend",
+          "action": "hugging-knees",
+          "at": "Ia duduk di bangku"
+        },
+        {
+          "character": "mochi",
+          "action": "sitting-on-swing",
+          "at": "hup"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "hup"
+        },
+        {
+          "character": "mochi",
+          "expression": "calm",
+          "at": "hup"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Lho, Mochi! Itu bukan giliranmu! Ibu, aku mau main ayunan sekarang. Tapi Ali juga mau. Bagaimana, dong?",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Ibu, aku mau"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Ibu, aku mau"
+        },
+        {
+          "character": "mochi",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Lihat, Mas. Karena berebut, tidak ada yang bisa main. Malah Mochi yang dapat ayunan. Ali juga jadi sedih. Bagaimana kalau bergantian? Ali naik dulu, karena tadi Ali sedih. Kita hitung sampai dua puluh, lalu giliran Mamas.",
+      "background": "playground",
+      "characters": [
+        "mother",
+        "mamas",
+        "friend"
+      ],
+      "expression": "calm",
+      "screenText": "Yuk, bergantian",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "approaching"
+        }
+      ],
+      "moods": [
+        {
+          "character": "friend",
+          "expression": "sad"
+        },
+        {
+          "character": "friend",
+          "expression": "happy",
+          "at": "Ali naik dulu"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Ali mulai berayun. Satu, dua, tiga, empat, lima... Mamas tidak tahan lagi. Ia memegang tali ayunan. \"Sudah, sudah! Sekarang giliranku!\" Ayunan jadi oleng. Ali hampir terjatuh. \"Aduh, Mamas! Aku kaget!\"",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "friend",
+          "action": "swinging",
+          "at": "Ali mulai berayun"
+        },
+        {
+          "character": "mamas",
+          "action": "approaching",
+          "at": "Mamas tidak tahan"
+        },
+        {
+          "character": "mamas",
+          "action": "gripping-swing-rope",
+          "at": "Ia memegang tali"
+        },
+        {
+          "character": "friend",
+          "action": "startled",
+          "at": "Ali hampir terjatuh"
+        },
+        {
+          "character": "mochi",
+          "action": "startled",
+          "at": "Aduh, Mamas"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Mamas tidak tahan"
+        },
+        {
+          "character": "mamas",
+          "expression": "sad",
+          "at": "Sudah, sudah"
+        },
+        {
+          "character": "friend",
+          "expression": "surprised",
+          "at": "Ayunan jadi oleng"
+        },
+        {
+          "character": "mochi",
+          "expression": "surprised",
+          "at": "Aduh, Mamas"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Belum, Mas. Baru hitungan kelima. Kalau ayunan ditarik tiba-tiba, Ali bisa jatuh dan sakit. Menunggu memang tidak mudah. Itu namanya sabar. Sambil menunggu, Mamas bisa bantu dorong Ali pelan-pelan. Kita berhitung bersama, ya.",
+      "background": "playground",
+      "characters": [
+        "mother",
+        "mamas",
+        "friend"
+      ],
+      "expression": "calm",
+      "screenText": "Menunggu itu sabar",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "approaching"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Sambil menunggu"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas menunduk. \"Maaf ya, Ali,\" katanya pelan. Ali mengangguk. Lalu Mamas mendorong Ali pelan-pelan. Mereka berhitung bersama. Setiap hitungan, ekor Mochi ikut bergoyang. Pada hitungan sepuluh, Mochi mencoba menangkap sandal Ali. Hap! Meleset! Mochi terguling di rumput. Mamas dan Ali tertawa. Delapan belas, sembilan belas, dua puluh!",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "pushing-swing",
+          "at": "Lalu Mamas mendorong"
+        },
+        {
+          "character": "mochi",
+          "action": "playing",
+          "at": "Setiap hitungan"
+        },
+        {
+          "character": "mochi",
+          "action": "startled",
+          "at": "Hap"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Lalu Mamas mendorong"
+        },
+        {
+          "character": "mochi",
+          "expression": "surprised",
+          "at": "Hap"
+        },
+        {
+          "character": "mochi",
+          "expression": "happy",
+          "at": "Mamas dan Ali tertawa"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "friend",
+      "narration": "Sekarang giliran Mamas! Ayo, aku dorong kamu! Maaf ya, tadi aku juga berebut. Ternyata bergantian lebih seru!",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Bergantian lebih seru!",
+      "actions": [
+        {
+          "character": "friend",
+          "action": "approaching"
+        },
+        {
+          "character": "mochi",
+          "action": "circling"
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "speaker": "narrator",
+      "narration": "Adik-adik, kalau adik mau main ayunan, tapi teman sedang memakainya, apa yang sebaiknya adik lakukan? Yuk, pikirkan sebentar...",
+      "background": "playground",
+      "characters": [
+        "mochi"
+      ],
+      "expression": "thinking",
+      "screenText": "Apa yang adik lakukan?"
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Pintar! Kita menunggu giliran dengan sabar. Bergantian itu adil, dan teman jadi senang. Ada ayat Al-Qur'an tentang orang yang sabar. Coba Mamas baca, ya.",
+      "background": "playground",
+      "characters": [
+        "mother",
+        "mamas",
+        "friend"
+      ],
+      "expression": "happy",
+      "screenText": "Sabar menunggu giliran"
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Innallāha ma'aṣ-ṣābirīn.",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "mother",
+        "friend"
+      ],
+      "expression": "calm",
+      "screenText": "QS Al-Baqarah: 153",
+      "prayer": {
+        "arabic": "إِنَّ اللَّهَ مَعَ الصَّابِرِينَ",
+        "latin": "Innallāha ma'aṣ-ṣābirīn.",
+        "meaning": "Sesungguhnya Allah bersama orang-orang yang sabar. (QS Al-Baqarah [2]: 153)"
+      },
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya, sesungguhnya Allah bersama orang-orang yang sabar. Ayat ini ada di surat Al-Baqarah ayat seratus lima puluh tiga. Jadi kalau Mamas sabar menunggu giliran, Allah bersama Mamas. Sabar menunggu giliran bisa di mana saja, Mas. Saat antri wudhu di masjid. Saat antri jajan di kantin sekolah. Juga saat bergantian main bola dengan Ali.",
+      "background": "playground",
+      "characters": [
+        "mother",
+        "mamas",
+        "friend"
+      ],
+      "expression": "calm",
+      "screenText": "Allah bersama orang sabar",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Jadi kalau Mamas"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "ablution",
+          "at": "Saat antri wudhu di masjid",
+          "until": "Saat antri jajan"
+        },
+        {
+          "background": "school-canteen",
+          "at": "Saat antri jajan di kantin sekolah",
+          "until": "Juga saat bergantian"
+        },
+        {
+          "background": "yard",
+          "at": "Juga saat bergantian main bola",
+          "until": "dengan Ali"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Jadi kalau Mamas"
+        },
+        {
+          "character": "friend",
+          "expression": "happy"
+        }
+      ],
+      "subtitleShifts": [
+        0,
+        0,
+        2,
+        4.5,
+        4.8,
+        5.8,
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Malam itu, sebelum tidur, Mamas tersenyum. Ternyata menunggu giliran tidak terasa lama, kalau sambil membantu teman. Besok, kalau main bersama teman, kita bergantian dan sabar menunggu, ya. Antri itu keren! Wassalamu'alaikum, adik-adik.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Antri itu keren!",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "falling-asleep"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "subtitleShifts": [
+        0,
+        0,
+        3,
+        3.7,
+        1.5,
+        0,
+        0
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Sabar Menunggu Giliran | Mamas dan Ali Belajar Antri Main Ayunan",
+    "description": "Cerita anak islami tentang sabar menunggu giliran dan antri. Mamas dan Ali berebut satu ayunan di taman bermain, lalu belajar bergantian dengan adil.\n\nSore itu Mamas dan Ali sampai di ayunan bersamaan. Mereka saling tarik tali, ayunan jadi miring, dan tidak ada yang bisa main. Malah Mochi yang naik ayunan! Ibu lalu mengajak mereka bergantian sambil berhitung sampai dua puluh. Mamas sempat tidak sabar dan menarik tali sampai Ali hampir jatuh. Mamas pun minta maaf, lalu belajar cara menunggu yang menyenangkan: membantu mendorong teman sambil berhitung bersama.\n\nPelajaran hari ini:\n• Berebut membuat semua tidak bisa bermain, sedangkan bergantian itu adil dan seru.\n• Menunggu giliran dengan sabar, tidak menarik atau mendorong teman.\n• Minta maaf kalau salah, dan bantu teman sambil menunggu.\n\nDalil: \"Innallāha ma'aṣ-ṣābirīn\", artinya: Sesungguhnya Allah bersama orang-orang yang sabar. (QS Al-Baqarah [2]: 153)\n\nAyah dan Bunda, yuk temani si kecil menonton. Setelah itu ajak ia berlatih antri, misalnya saat wudhu di masjid, jajan di kantin, atau bermain bersama teman. Tonton juga cerita sebelum tidur Mamas lainnya di seri Kisah Sebelum Tidur.\n\n#CeritaIslamiAnak #KisahSebelumTidur #AkhlakAnak",
+    "tags": [
+      "cerita islami anak",
+      "cerita anak sabar",
+      "belajar antri untuk anak",
+      "sabar menunggu giliran",
+      "cerita anak bergantian",
+      "kisah sebelum tidur",
+      "dongeng islami anak",
+      "akhlak anak muslim",
+      "Al-Baqarah 153 untuk anak",
+      "Allah bersama orang yang sabar",
+      "cerita anak minta maaf",
+      "kartun islami anak",
+      "pendidikan karakter anak",
+      "Mamas dan Ibu",
+      "cerita anak 4-6 tahun"
+    ],
+    "thumbnailText": "Ayo Gantian, Ya!"
+  },
+  "audioPerScene": [
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-1-ai-mwnehc4y.wav",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-2-ai-mwnemdby.wav",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-3-ai-mwnemig0.wav",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-4-ai-mwnemq22.wav",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-5-ai-mwoughl9.wav",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-6-ai-mwougotu.wav",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-7-ai-mwougxmq.wav",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-8-ai-mwouh7gp.wav",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-9-ai-mwouhg56.wav",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-10-ai-mwr3zlzi.wav",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-11-ai-mwr41a1a.wav",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-12-ai-mwr41fvf.wav",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-13-ai-mwr41mu8.wav",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-14-mwnem1bb.mp3",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-15-ai-mwr41zq7.wav",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-16-ai-mwr427nm.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-1-ai-mwnehc4y.wav": "gemini-3.1-flash-tts-preview",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-2-ai-mwnemdby.wav": "gemini-3.1-flash-tts-preview",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-3-ai-mwnemig0.wav": "gemini-3.1-flash-tts-preview",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-4-ai-mwnemq22.wav": "gemini-3.1-flash-tts-preview",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-5-ai-mwoughl9.wav": "gemini-3.1-flash-tts-preview",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-6-ai-mwougotu.wav": "gemini-3.1-flash-tts-preview",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-7-ai-mwougxmq.wav": "gemini-3.1-flash-tts-preview",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-8-ai-mwouh7gp.wav": "gemini-3.1-flash-tts-preview",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-9-ai-mwouhg56.wav": "gemini-3.1-flash-tts-preview",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-10-ai-mwr3zlzi.wav": "gemini-3.1-flash-tts-preview",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-11-ai-mwr41a1a.wav": "gemini-3.1-flash-tts-preview",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-12-ai-mwr41fvf.wav": "gemini-3.1-flash-tts-preview",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-13-ai-mwr41mu8.wav": "gemini-3.1-flash-tts-preview",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-15-ai-mwr41zq7.wav": "gemini-3.1-flash-tts-preview",
+    "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-adegan-16-ai-mwr427nm.wav": "gemini-3.1-flash-tts-preview"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/rebutan-ayunan-dengan-ali-mamas-belajar--4bca-gabung.wav",
+  "render": {
+    "video": "rebutan-ayunan-dengan-ali-mamas-belajar--4bca.mp4",
+    "thumbnail": "rebutan-ayunan-dengan-ali-mamas-belajar--4bca.png",
+    "scenes": [
+      {
+        "start": 5,
+        "duration": 24.066666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.766167,
+              "end": 3.875292
+            },
+            {
+              "start": 5.155937,
+              "end": 5.892896
+            },
+            {
+              "start": 7.533979,
+              "end": 8.045604
+            },
+            {
+              "start": 9.661,
+              "end": 10.044479
+            },
+            {
+              "start": 10.967646,
+              "end": 12.645229
+            },
+            {
+              "start": 13.408146,
+              "end": 13.818875
+            },
+            {
+              "start": 15.795854,
+              "end": 17.688271
+            },
+            {
+              "start": 19.557854,
+              "end": 20.345
+            }
+          ],
+          "seconds": 23.48
+        }
+      },
+      {
+        "start": 29.066666666666666,
+        "duration": 6.7,
+        "speechAlignment": {
+          "pauses": [],
+          "seconds": 6.09
+        }
+      },
+      {
+        "start": 35.766666666666666,
+        "duration": 9.733333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.467042,
+              "end": 2.919938
+            },
+            {
+              "start": 8.758042,
+              "end": 9.135479
+            }
+          ],
+          "seconds": 9.14
+        }
+      },
+      {
+        "start": 45.5,
+        "duration": 18.8,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.463917,
+              "end": 4.3135
+            },
+            {
+              "start": 7.201104,
+              "end": 7.818062
+            },
+            {
+              "start": 10.725833,
+              "end": 11.1905
+            },
+            {
+              "start": 12.996417,
+              "end": 13.696438
+            },
+            {
+              "start": 15.130792,
+              "end": 15.625083
+            }
+          ],
+          "seconds": 18.18
+        }
+      },
+      {
+        "start": 64.3,
+        "duration": 23.533333333333335,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0,
+              "end": 0.350438
+            },
+            {
+              "start": 4.356813,
+              "end": 5.226771
+            },
+            {
+              "start": 6.938729,
+              "end": 7.636208
+            },
+            {
+              "start": 11.311625,
+              "end": 12.558875
+            },
+            {
+              "start": 13.752979,
+              "end": 14.374792
+            },
+            {
+              "start": 14.514417,
+              "end": 15.12975
+            },
+            {
+              "start": 17.795354,
+              "end": 18.21725
+            },
+            {
+              "start": 20.389667,
+              "end": 21.309354
+            },
+            {
+              "start": 22.481917,
+              "end": 22.932
+            }
+          ],
+          "seconds": 22.93
+        }
+      },
+      {
+        "start": 87.83333333333333,
+        "duration": 16.2,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.147438,
+              "end": 2.538229
+            },
+            {
+              "start": 4.759271,
+              "end": 5.416688
+            },
+            {
+              "start": 6.267562,
+              "end": 6.70625
+            },
+            {
+              "start": 9.596833,
+              "end": 10.322792
+            },
+            {
+              "start": 12.91525,
+              "end": 13.417396
+            },
+            {
+              "start": 15.238958,
+              "end": 15.625167
+            }
+          ],
+          "seconds": 15.63
+        }
+      },
+      {
+        "start": 104.03333333333333,
+        "duration": 26.6,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.983771,
+              "end": 2.526208
+            },
+            {
+              "start": 3.793979,
+              "end": 4.261208
+            },
+            {
+              "start": 6.015792,
+              "end": 6.72875
+            },
+            {
+              "start": 9.179646,
+              "end": 10.036104
+            },
+            {
+              "start": 11.856271,
+              "end": 12.843937
+            },
+            {
+              "start": 14.917729,
+              "end": 16.043542
+            },
+            {
+              "start": 17.453333,
+              "end": 17.957667
+            },
+            {
+              "start": 19.626917,
+              "end": 20.519979
+            },
+            {
+              "start": 22.982688,
+              "end": 23.653937
+            }
+          ],
+          "seconds": 26
+        }
+      },
+      {
+        "start": 130.63333333333333,
+        "duration": 32.8,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.524292,
+              "end": 3.202417
+            },
+            {
+              "start": 4.468354,
+              "end": 5.085333
+            },
+            {
+              "start": 6.366729,
+              "end": 7.056687
+            },
+            {
+              "start": 8.325917,
+              "end": 9.021396
+            },
+            {
+              "start": 10.147063,
+              "end": 10.823396
+            },
+            {
+              "start": 11.951062,
+              "end": 12.467104
+            },
+            {
+              "start": 14.886708,
+              "end": 15.479542
+            },
+            {
+              "start": 17.535458,
+              "end": 18.217083
+            },
+            {
+              "start": 19.940917,
+              "end": 20.414208
+            },
+            {
+              "start": 22.018479,
+              "end": 23.079083
+            },
+            {
+              "start": 25.046125,
+              "end": 25.490583
+            },
+            {
+              "start": 27.474271,
+              "end": 27.97575
+            },
+            {
+              "start": 28.049563,
+              "end": 28.401937
+            },
+            {
+              "start": 31.576625,
+              "end": 32.169
+            }
+          ],
+          "seconds": 32.17
+        }
+      },
+      {
+        "start": 163.43333333333334,
+        "duration": 24.7,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.796062,
+              "end": 2.360083
+            },
+            {
+              "start": 4.273937,
+              "end": 5.043542
+            },
+            {
+              "start": 7.644563,
+              "end": 8.262146
+            },
+            {
+              "start": 10.596417,
+              "end": 11.455021
+            },
+            {
+              "start": 13.480125,
+              "end": 14.161187
+            },
+            {
+              "start": 16.051167,
+              "end": 16.951396
+            },
+            {
+              "start": 18.192792,
+              "end": 18.746458
+            },
+            {
+              "start": 21.495062,
+              "end": 22.050896
+            }
+          ],
+          "seconds": 24.12
+        }
+      },
+      {
+        "start": 188.13333333333333,
+        "duration": 44,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.25775,
+              "end": 2.9585
+            },
+            {
+              "start": 4.978687,
+              "end": 5.537167
+            },
+            {
+              "start": 6.785875,
+              "end": 7.762104
+            },
+            {
+              "start": 9.215896,
+              "end": 10.025354
+            },
+            {
+              "start": 10.717187,
+              "end": 11.117
+            },
+            {
+              "start": 13.712708,
+              "end": 14.674146
+            },
+            {
+              "start": 16.584854,
+              "end": 17.546458
+            },
+            {
+              "start": 19.089021,
+              "end": 19.483167
+            },
+            {
+              "start": 21.596917,
+              "end": 22.765042
+            },
+            {
+              "start": 24.386292,
+              "end": 24.928917
+            },
+            {
+              "start": 27.434396,
+              "end": 28.286958
+            },
+            {
+              "start": 28.406479,
+              "end": 29.578062
+            },
+            {
+              "start": 30.7575,
+              "end": 31.411542
+            },
+            {
+              "start": 33.601729,
+              "end": 34.371146
+            },
+            {
+              "start": 36.460729,
+              "end": 37.579958
+            },
+            {
+              "start": 39.09825,
+              "end": 39.552854
+            },
+            {
+              "start": 40.933625,
+              "end": 41.551667
+            }
+          ],
+          "seconds": 43.4
+        }
+      },
+      {
+        "start": 232.13333333333333,
+        "duration": 16.9,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.644625,
+              "end": 4.135208
+            },
+            {
+              "start": 6.912792,
+              "end": 7.708042
+            },
+            {
+              "start": 11.238167,
+              "end": 11.878687
+            },
+            {
+              "start": 15.941854,
+              "end": 16.303
+            }
+          ],
+          "seconds": 16.3
+        }
+      },
+      {
+        "start": 249.03333333333333,
+        "duration": 16.466666666666665,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.455417,
+              "end": 2.194896
+            },
+            {
+              "start": 4.481125,
+              "end": 5.072042
+            },
+            {
+              "start": 6.918625,
+              "end": 7.695333
+            },
+            {
+              "start": 9.610583,
+              "end": 10.753292
+            },
+            {
+              "start": 11.077312,
+              "end": 11.522812
+            },
+            {
+              "start": 12.489437,
+              "end": 12.846396
+            }
+          ],
+          "seconds": 12.85
+        }
+      },
+      {
+        "start": 265.5,
+        "duration": 17.566666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.479146,
+              "end": 2.103208
+            },
+            {
+              "start": 5.247792,
+              "end": 5.963146
+            },
+            {
+              "start": 8.050583,
+              "end": 8.602854
+            },
+            {
+              "start": 10.5935,
+              "end": 11.572812
+            },
+            {
+              "start": 14.379625,
+              "end": 15.095146
+            }
+          ],
+          "seconds": 16.96
+        }
+      },
+      {
+        "start": 283.06666666666666,
+        "duration": 10.533333333333333,
+        "speechAlignment": {
+          "pauses": [],
+          "seconds": 9.95
+        }
+      },
+      {
+        "start": 293.6,
+        "duration": 38.3,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.544458,
+              "end": 2.087396
+            },
+            {
+              "start": 7.50825,
+              "end": 8.666333
+            },
+            {
+              "start": 11.73425,
+              "end": 12.222125
+            },
+            {
+              "start": 14.870354,
+              "end": 15.843646
+            },
+            {
+              "start": 16.814042,
+              "end": 17.184313
+            },
+            {
+              "start": 20.071708,
+              "end": 20.637729
+            },
+            {
+              "start": 22.466917,
+              "end": 23.429521
+            },
+            {
+              "start": 26.970646,
+              "end": 27.538
+            },
+            {
+              "start": 30.023583,
+              "end": 30.557937
+            },
+            {
+              "start": 33.128104,
+              "end": 33.913812
+            }
+          ],
+          "seconds": 37.71
+        }
+      },
+      {
+        "start": 331.9,
+        "duration": 27.7,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.823583,
+              "end": 2.2195
+            },
+            {
+              "start": 3.675,
+              "end": 4.218
+            },
+            {
+              "start": 5.793479,
+              "end": 6.732521
+            },
+            {
+              "start": 7.786854,
+              "end": 8.167375
+            },
+            {
+              "start": 10.834958,
+              "end": 11.305979
+            },
+            {
+              "start": 13.132562,
+              "end": 14.136833
+            },
+            {
+              "start": 15.063812,
+              "end": 15.466958
+            },
+            {
+              "start": 17.195917,
+              "end": 17.746
+            },
+            {
+              "start": 20.138,
+              "end": 21.042125
+            },
+            {
+              "start": 22.758937,
+              "end": 23.731479
+            },
+            {
+              "start": 25.679708,
+              "end": 26.102
+            }
+          ],
+          "seconds": 26.1
+        }
+      }
+    ],
+    "time": "2026-11-23T13:39:34.881Z"
+  },
+  "selectedSchedule": "2026-11-25T09:00:00.000Z",
+  "youtube": {
+    "videoId": "g0pZQAwik_E",
+    "url": "https://www.youtube.com/watch?v=g0pZQAwik_E",
+    "publishTime": "2026-11-25T09:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak",
+      "id": "PLUgYsxxA9xw8"
+    }
+  },
+  "facebook": {
+    "videoId": "1685918639729526",
+    "url": "https://www.facebook.com/1383005048238430/videos/1685918639729526",
+    "kind": "video",
+    "publishTime": "2026-11-25T09:00:00.000Z",
+    "pageId": "1383005048238430"
+  },
+  "facebookReposts": [
+    {
+      "videoId": "1494458085919691",
+      "url": "https://www.facebook.com/1383005048238430/videos/1494458085919691",
+      "kind": "video",
+      "at": "2026-11-26T10:59:34.043Z"
+    }
+  ],
+  "derivatives": [
+    "sabar-menunggu-giliran-main-ayunan-doa-a-78d2"
+  ],
+  "retention": {
+    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "videoId": "g0pZQAwik_E",
+    "videoSeconds": 368,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 5,
+        "end": 29.066666666666666,
+        "audienceStart": 0.8706163043478261,
+        "audienceEnd": 0.5976144927536232,
+        "leftShare": 0.3135730519068409
+      },
+      {
+        "scene": 2,
+        "start": 29.066666666666666,
+        "end": 35.766666666666666,
+        "audienceStart": 0.5976144927536232,
+        "audienceEnd": 0.5438489130434784,
+        "leftShare": 0.08996699437861633
+      },
+      {
+        "scene": 3,
+        "start": 35.766666666666666,
+        "end": 45.5,
+        "audienceStart": 0.5438489130434784,
+        "audienceEnd": 0.5238,
+        "leftShare": 0.03686485816673046
+      },
+      {
+        "scene": 4,
+        "start": 45.5,
+        "end": 64.3,
+        "audienceStart": 0.5238,
+        "audienceEnd": 0.4636532608695652,
+        "leftShare": 0.1148276806613876
+      },
+      {
+        "scene": 5,
+        "start": 64.3,
+        "end": 87.83333333333333,
+        "audienceStart": 0.4636532608695652,
+        "audienceEnd": 0.384147463768116,
+        "leftShare": 0.17147684231172866
+      },
+      {
+        "scene": 6,
+        "start": 87.83333333333333,
+        "end": 104.03333333333333,
+        "audienceStart": 0.384147463768116,
+        "audienceEnd": 0.3223485507246375,
+        "leftShare": 0.1608728909395647
+      },
+      {
+        "scene": 7,
+        "start": 104.03333333333333,
+        "end": 130.63333333333333,
+        "audienceStart": 0.3223485507246375,
+        "audienceEnd": 0.27384311594202904,
+        "leftShare": 0.15047511357990762
+      },
+      {
+        "scene": 8,
+        "start": 130.63333333333333,
+        "end": 163.43333333333334,
+        "audienceStart": 0.27384311594202904,
+        "audienceEnd": 0.23809999999999998,
+        "leftShare": 0.1305240623598355
+      },
+      {
+        "scene": 9,
+        "start": 163.43333333333334,
+        "end": 188.13333333333333,
+        "audienceStart": 0.23809999999999998,
+        "audienceEnd": 0.23809999999999998,
+        "leftShare": 0
+      },
+      {
+        "scene": 10,
+        "start": 188.13333333333333,
+        "end": 232.13333333333333,
+        "audienceStart": 0.23809999999999998,
+        "audienceEnd": 0.2143,
+        "leftShare": 0.09995800083998319
+      },
+      {
+        "scene": 11,
+        "start": 232.13333333333333,
+        "end": 249.03333333333333,
+        "audienceStart": 0.2143,
+        "audienceEnd": 0.1905,
+        "leftShare": 0.1110592627158189
+      },
+      {
+        "scene": 12,
+        "start": 249.03333333333333,
+        "end": 265.5,
+        "audienceStart": 0.1905,
+        "audienceEnd": 0.1905,
+        "leftShare": 0
+      },
+      {
+        "scene": 13,
+        "start": 265.5,
+        "end": 283.06666666666666,
+        "audienceStart": 0.1905,
+        "audienceEnd": 0.16670000000000001,
+        "leftShare": 0.12493438320209971
+      },
+      {
+        "scene": 14,
+        "start": 283.06666666666666,
+        "end": 293.6,
+        "audienceStart": 0.16670000000000001,
+        "audienceEnd": 0.16670000000000001,
+        "leftShare": 0
+      },
+      {
+        "scene": 15,
+        "start": 293.6,
+        "end": 331.90000000000003,
+        "audienceStart": 0.16670000000000001,
+        "audienceEnd": 0.14742717391304375,
+        "leftShare": 0.11561383375498657
+      },
+      {
+        "scene": 16,
+        "start": 331.9,
+        "end": 359.59999999999997,
+        "audienceStart": 0.14742717391304322,
+        "audienceEnd": 0.16670000000000001,
+        "leftShare": 0
+      }
+    ]
+  }
 }

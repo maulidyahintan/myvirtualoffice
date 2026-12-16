@@ -35,6 +35,17 @@ export const Quran: React.FC<{ buka?: boolean; lebar?: number }> = ({ buka, leba
 export const ItemArt: React.FC<{ id: BendaId; skala?: number }> = ({ id, skala = 1 }) => (
   <g transform={`scale(${skala})`}>
     {id === 'quran' && <Quran />}
+    {id === 'honey-jar' && (
+      <g>
+        {/* a glass jar of golden honey with a cloth lid and a wooden dipper */}
+        <rect x={-20} y={-18} width={40} height={42} rx={10} fill="#F2A81D" stroke="#C9800E" strokeWidth={2.5} />
+        <rect x={-14} y={-12} width={9} height={26} rx={4} fill="#FFD261" opacity={0.7} />
+        <rect x={-23} y={-28} width={46} height={12} rx={5} fill="#E8D8B8" stroke="#BFA77E" strokeWidth={2} />
+        <path d="M-12 4 L12 4 L8 14 L-8 14 Z" fill="#FFF3D6" opacity={0.85} />
+        <line x1={14} y1={-34} x2={6} y2={-8} stroke="#9A6B47" strokeWidth={4} strokeLinecap="round" />
+        <ellipse cx={15} cy={-36} rx={6} ry={4} fill="#B98A5E" />
+      </g>
+    )}
     {id === 'apple' && (
       <g>
         <circle cx={-7} cy={2} r={15} fill="#E0504A" />

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { lastFacebookFailure, publishedPlatforms } from './facebook.ts';
+import { facebookState, isLiveOnFacebook, lastFacebookFailure, publishedPlatforms } from './facebook.ts';
 
 const entry = (message: string) => ({ time: '2026-11-14T03:00:00.000Z', by: 'channel-manager', message });
 
@@ -28,5 +28,29 @@ describe('publishedPlatforms', () => {
     expect(publishedPlatforms({ youtube, facebook })).toEqual({ youtube: true, facebook: true });
     expect(publishedPlatforms({ youtube })).toEqual({ youtube: true, facebook: false });
     expect(publishedPlatforms({})).toEqual({ youtube: false, facebook: false });
+  });
+});
+
+const post = { videoId: '1', url: 'https://www.facebook.com/p/videos/1', kind: 'video' as const, pageId: 'p' };
+
+describe('facebookState', () => {
+  it('is none, posted, then reposted once the owner posts it again', () => {
+    expect(facebookState({})).toBe('none');
+    expect(facebookState({ facebook: post })).toBe('posted');
+    expect(facebookState({ facebook: post, facebookReposts: [{ videoId: '2', url: 'u', kind: 'video', at: '2026-11-26T10:00:00Z' }] })).toBe('reposted');
+  });
+});
+
+describe('isLiveOnFacebook', () => {
+  const now = new Date('2026-11-26T10:00:00Z');
+
+  it('is live once posted right away or once its scheduled time has passed', () => {
+    expect(isLiveOnFacebook({ facebook: post }, now)).toBe(true);
+    expect(isLiveOnFacebook({ facebook: { ...post, publishTime: '2026-11-25T09:00:00Z' } }, now)).toBe(true);
+  });
+
+  it('is not live while still scheduled, or never posted', () => {
+    expect(isLiveOnFacebook({ facebook: { ...post, publishTime: '2026-11-27T09:00:00Z' } }, now)).toBe(false);
+    expect(isLiveOnFacebook({}, now)).toBe(false);
   });
 });

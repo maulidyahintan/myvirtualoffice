@@ -1,7 +1,8 @@
 import Link from 'next/link';
-import { FORMAT_LABEL, listEpisodes, loadConfig, playlistName, needsPlaylist, isBusy, shortsCoverage, type Episode } from '@kantor/shared';
+import { FORMAT_LABEL, facebookConnection, isLiveOnFacebook, listEpisodes, loadConfig, playlistName, needsPlaylist, isBusy, shortsCoverage, type Episode } from '@kantor/shared';
+import { PlatformIcons } from '@/components/PlatformIcons';
 import { ShortsCoverageBadge } from '@/components/ShortsCoverageBadge';
-import { addAllToPlaylists } from '../actions';
+import { addAllToPlaylists, repostToFacebookNow } from '../actions';
 import { AutoRefresh } from '@/components/AutoRefresh';
 import { SubmitButton } from '@/components/SubmitButton';
 
@@ -215,7 +216,16 @@ export default async function HalamanTayang({ searchParams }: { searchParams: Pr
                         📘 Facebook ↗
                       </a>
                     ) : null}
+                    <PlatformIcons ep={e} />
                   </div>
+                  {isLiveOnFacebook(e) && facebookConnection() ? (
+                    <form action={repostToFacebookNow}>
+                      <input type="hidden" name="id" value={e.id} />
+                      <SubmitButton className="sekunder kecil" disabled={isBusy(`facebook-ulang-${e.id}`)} teksProses="Memulai…">
+                        {isBusy(`facebook-ulang-${e.id}`) ? '⏳ Mengunggah ulang…' : '🔁 Upload ulang di Facebook sekarang'}
+                      </SubmitButton>
+                    </form>
+                  ) : null}
                   <div className="kecil">
                     {e.youtube?.playlist ? (
                       <>

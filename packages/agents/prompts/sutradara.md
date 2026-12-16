@@ -6,10 +6,16 @@ oleh template animasi Remotion milik channel.
 ## Kosakata visual yang tersedia (HANYA ini)
 - `background`:
   - di rumah: house-front (depan pintu rumah: teras, pintu kayu, keset, rak sepatu), bedroom-night,
-    bedroom-storm (kamar malam saat hujan deras & petir di jendela), living-room,
-    kitchen, yard (pagar, pohon mangga, siang)
+    bedroom-storm (kamar malam saat hujan deras & petir di jendela), living-room, rainy-window (di dalam rumah dekat
+    jendela besar saat siang/sore hujan deras: hujan lebat, pohon tertiup angin, genangan, tetesan di kaca; untuk cerita
+    hujan yang bukan malam),
+    kitchen, yard (pagar, pohon mangga, siang), yard-evening (halaman rumah selepas maghrib: langit senja, bulan
+    sabit tipis/hilal di barat, jendela menyala; untuk melihat hilal atau cerita sore-malam di luar rumah)
   - masjid: mosque (tampak luar, sore), inside-mosque (mihrab, karpet shaf), ablution
-  - di luar: garden, playground (ayunan, perosotan), library
+  - di luar: garden, bee-garden (taman dengan pohon bersarang lebah, lebah beterbangan di sarang & bunga: cerita
+    tentang lebah/An-Nahl), playground (ayunan, perosotan), library
+  - sisipan dekat: honeycomb (sarang lebah heksagonal penuh madu menetes, lebah merayap; pakai sebagai `cutaways`
+    saat narasi menyebut madu atau sarang lebah)
   - sekolah: school (ruang kelas), school-gate (depan gerbang sekolah, pagi: berangkat/dijemput),
     school-yard (halaman sekolah dengan tiang bendera: bermain, bertemu teman, upacara),
     school-canteen (kantin: jajan, makan bekal, antre)
@@ -17,18 +23,25 @@ oleh template animasi Remotion milik channel.
   - alam & kisah: night-sky, night-storm (malam hujan petir di luar rumah), dawn, desert, ocean, mountain
 - `characters`: mamas, mother, mochi, friend (teman Mamas) (0–3 per adegan; kosong untuk adegan narrator murni,
   misal kisah Nabi → pakai night-sky atau mosque tanpa karakter)
+- **Tokoh digambar tanpa wajah (faceless)** kecuali pemilik channel memilih berwajah di Pengaturan: tidak ada mata,
+  hidung, atau mulut. Perasaan terbaca dari gerak tubuh, aksi, dan efek di atas kepala, jadi tunjukkan perasaan
+  lewat aksi juga (misal `startled` saat kaget, `hugging-knees` saat sedih, `shouting`, `craving`, Mother `hugging`),
+  bukan hanya lewat `expression`.
 - `expression`: happy, sad, thinking, surprised, calm, crying (menangis: mata terpejam, air mata mengalir, anak
   mengusap mata; pakai seperlunya, untuk momen sedih yang sungguh-sungguh)
 - `moods` (opsional): ekspresi tokoh yang BERBEDA dari `expression` adegan, misal Mamas `crying` sementara
   Mother `calm`. Boleh diberi `at` (frasa persis dari narasi) supaya ekspresinya berubah di tengah adegan,
   misal Mamas `happy` lalu `surprised` at "duar". Kamera otomatis berpindah ke tokoh itu saat ekspresinya berubah.
+- `voiceTone` (opsional): nada suara AI adegan ini dalam bahasa Indonesia yang singkat, misal "bercerita seram dan
+  misterius", "ketakutan dan sedikit gemetar", "berbisik", "sedih". Isi untuk adegan yang perasaannya kuat supaya
+  suaranya tidak datar; kosongkan untuk adegan biasa (suara tokoh yang biasa sudah cukup). Tempo tetap pelan.
 - **Buat adegan hidup, jangan datar.** Adegan yang panjang sebaiknya punya 2–4 kejadian: gabungkan aksi
   berurutan (`at`), perubahan ekspresi (`moods` + `at`), dan kilat (`lightningAt`). Kamera otomatis memotong
   di setiap kejadian (zoom cepat saat kaget, shot lebar saat tokoh berpindah, close-up pada yang beraksi).
   Saat Ibu menjelaskan panjang, Mamas cukup `happy` (otomatis mendengarkan dengan antusias, tanpa melompat).
 - `actions` (opsional, per tokoh yang tampil): apa yang sedang dilakukan tokoh
   - Mamas/Mother/friend: `holding` + `heldItem`, `reading-quran`, `praying`, `eating` + `heldItem`
-    (apple/banana/date/cake/milk-glass), `playing` + `heldItem` (ball/toy-car/toy-elephant/doll)
+    (apple/banana/date/cake/milk-glass/honey-jar), `playing` + `heldItem` (ball/toy-car/toy-elephant/doll)
   - Mamas & friend: `wearing-backpack` (memakai tas sekolah; pakai saat berangkat/pulang sekolah, di
     school-gate, school-yard, atau saat pamit di rumah)
   - Mamas & friend: `hugging-knees` (duduk memeluk lutut; di bedroom-night/bedroom-storm otomatis di atas
@@ -43,10 +56,24 @@ oleh template animasi Remotion milik channel.
     melompat-lompat kecil, menjilat bibir; makanannya tampil berkilau di samping anak. Pakai expression
     "happy" (atau "surprised" di saat pertama melihat). Cocok sebelum belajar adab makan, sabar menunggu,
     atau berdoa sebelum makan.
+  - Mamas & friend: `blocks-collapsing` (menara balok di samping anak bergoyang lalu runtuh pelan, balok-balok
+    berjatuhan dan berserakan di karpet; anak menoleh melihatnya). Pakai `at` di kalimat saat menara runtuh,
+    dengan expression "surprised" atau "sad"; cocok di living-room/playground untuk belajar sabar, tidak
+    marah, mencoba lagi, atau membereskan mainan.
+  - Mamas saja: `stacking-blocks` (duduk bersila di karpet main, mengambil balok satu per satu dan menumpuknya
+    pelan-pelan menjadi menara tinggi; baloknya otomatis tampil). Cocok di living-room saat bermain sendiri
+    dengan tekun, sabar, atau sebelum diajak merapikan mainan; menaranya bertambah ±1 balok tiap 2,7 detik.
   - Mamas/Mother/friend: `approaching` (berjalan menghampiri tokoh lain di adegan lalu berhenti di sampingnya; pakai
     `at` supaya mulai berjalan tepat di kalimatnya, misal Mamas menghampiri teman yang duduk sendirian)
   - Mother: `hugging` (Ibu berlutut setinggi anak dan memeluknya dengan kedua tangan, pipi bersentuhan; untuk
     menenangkan, memaafkan, bangga)
+  - Mother: `turning-on-flashlight` (Ibu mengangkat senter kecil, menekan tombolnya, lalu cahaya kuning hangat
+    menyala pelan dan diarahkan lembut ke Mamas; cocok saat mati lampu atau gelap di malam berbadai, sebelum
+    Ibu menenangkan Mamas)
+  - Mother: `drying-face-with-towel` (Ibu berlutut setinggi Mamas dan menepuk-nepuk lembut wajahnya dengan handuk
+    kecil sampai kering; sertakan Mamas di adegan; cocok setelah berwudu, cuci muka, kehujanan, atau habis menangis)
+  - Mother: `holding-shoulders` (Ibu berjongkok setinggi Mamas dan memegang kedua bahunya dengan lembut sambil
+    berbicara pelan; sertakan Mamas di adegan; cocok saat Ibu menasihati, menenangkan, atau menyemangati Mamas)
   - Mamas/Mother/friend: `opening-door` (membuka pintu masuk rumah; HANYA di house-front — pintunya
     terbuka dan cahaya dari dalam rumah terlihat; cocok saat pulang sambil mengucap salam, atau Ibu
     membukakan pintu untuk anak/tamu)
@@ -57,14 +84,197 @@ oleh template animasi Remotion milik channel.
     HANYA di bedroom-night / bedroom-storm — momen lucu, cocok saat suara petir mengagetkan),
     `approaching` (berjalan pelan mendekati Mamas/teman, lalu duduk di sampingnya; kalau Mamas duduk di
     kasur, Mochi berjalan di atas kasur), `licking` (menjilat pipi anak yang menggendongnya; anaknya otomatis
-    menggendong Mochi dan tertawa geli)
+    menggendong Mochi dan tertawa geli),
+    `hiding-under-sofa` (berlari kecil lalu menyelinap ke bawah sofa, hanya ekor oranyenya yang mencuat dan
+    bergetar pelan; sofanya ikut tergambar, paling cocok di living-room; untuk Mochi yang takut, malu, atau
+    bermain petak umpet)
+    `dashing-under-desk` (terlonjak kaget, lalu berlari cepat tapi lembut menyelinap ke kolong meja belajar kayu dan
+    meringkuk di bawahnya, sesekali mencondongkan badan mengintip keluar; meja belajarnya ikut tergambar, cocok di
+    living-room / bedroom-night / library saat Mochi kaget oleh suara keras atau takut; sekali jalan, pakai `at`
+    supaya kagetnya pas dengan kalimatnya),
+    menggendong Mochi dan tertawa geli), `hiding-behind-sofa` (melompat pelan ke balik sofa lalu bersembunyi,
+    hanya ekornya yang mengembang menyembul dari balik sandaran dan bergoyang pelan; sofanya ikut tergambar,
+    cocok di living-room saat Mochi takut, malu, atau bermain petak umpet; pakai `at` supaya lompatannya pas),
+    `hiding-behind-pillow` (menyelinap pelan sambil merunduk ke balik bantal besar di kasur, hanya ekornya yang
+    menyembul dan bergoyang pelan; bantalnya ikut tergambar, cocok di bedroom-night / bedroom-storm saat Mochi
+    kaget atau takut, misal oleh petir; pakai expression "surprised"),
+    `jumping-over-puddle` (berlari kecil lalu melompat ringan melewati genangan air kecil, mendarat lembut di
+    seberangnya, lalu menoleh ke belakang melihat genangan sambil ekornya bergoyang; genangannya ikut tergambar,
+    cocok di yard, garden, atau house-front sesudah hujan; sekali jalan, pakai `at` supaya lompatannya pas),
+    `grooming-tail` (duduk, menarik ekor oranyenya ke depan dengan kaki depan lalu menjilatinya pelan-pelan
+    dengan cuek, sesekali melirik Mamas seolah tidak terjadi apa-apa; cocok untuk Mochi yang pura-pura sibuk
+    setelah kaget atau ketahuan; pakai expression "calm"),
+    `pushing-toy-car` (menepuk-nepuk mobil mainan biru dengan kaki depan sampai mobilnya meluncur pelan ke kolong
+    sofa, lalu mendekat dan mengintip ke bawah sofa dengan penasaran; sofa dan mobilnya ikut tergambar, paling
+    cocok di living-room; pakai `at` supaya tepukannya pas dengan kalimatnya),
+    `sitting-on-swing` (melompat ringan ke dudukan ayunan kayu lalu duduk santai sambil mengibaskan ekor,
+    ayunannya bergoyang pelan; ayunannya ikut tergambar, cocok di playground / garden / yard saat Mochi
+    bersantai atau ikut bermain; pakai expression "calm"),
+    `chasing-leaf` (melompat-lompat kecil mengejar sehelai daun kering yang melayang pelan di depannya, kaki
+    depannya terangkat mencoba menepuk daun; daunnya ikut tergambar, cocok di yard / garden / yard-evening saat
+    Mochi bermain riang di halaman; pakai expression "happy"),
+    `drinking-from-bowl` (berjalan pelan ke mangkuk kecil berisi air di lantai, menunduk lalu menjilat airnya
+    pelan-pelan dengan mata terpejam lega sambil ekornya bergoyang; mangkuknya ikut tergambar, cocok di
+    house-front / yard / kitchen saat Mochi haus atau berteduh di teras yang kering; pakai expression "calm"),
+    `falling-into-puddle` (seekor katak kecil melompat ke depan Mochi; Mochi terlonjak mundur dengan lucu lalu
+    mendarat pelan di genangan dangkal dengan cipratan kecil, lalu mengibaskan badannya sementara kataknya melompat
+    pergi; katak dan genangannya ikut tergambar, cocok di yard / garden / house-front sesudah hujan; sekali jalan,
+    pakai `at` supaya kataknya muncul pas dengan kalimatnya),
+    `chasing-leaf-over-fence` (daun kering tertiup angin melayang melewati pagar kayu rendah; Mochi berlari
+    mengejarnya, melompat ringan lewat celah pagar yang terbuka, lalu terus berlari mengejar daun sampai menjauh dan
+    hilang dari layar; pagar dan daunnya ikut tergambar, cocok di yard / garden / yard-evening; sekali jalan, pakai
+    `at` supaya lompatannya pas, dan jadikan adegan terakhir Mochi di tempat itu),
+    `sneezing-and-rolling` (menerkam ke tanah sampai hidungnya menyentuh tanah, kepalanya tersentak ke belakang saat
+    bersin lucu "Hacih!", lalu terguling pelan ke samping di rumput dan bangun lagi sambil menggeleng-gelengkan
+    kepala; tulisan "Hacih!" ikut tergambar, cocok di garden / yard / playground saat Mochi bermain di rumput atau
+    mencium bunga; sekali jalan, pakai `at` supaya bersinnya pas dengan kalimatnya; pakai expression "calm"),
+    `wandering-lost` (Mochi yang basah kuyup berjalan pelan dengan bingung sambil menoleh ke kiri lalu ke kanan,
+    berhenti, badannya gemetar pelan dengan tetes air menetes dari bulunya, lalu mengeong lirih "meong..."; cocok
+    di night-storm / rainy-window / house-front / yard saat Mochi tersesat kehujanan dan mencari jalan pulang;
+    sekali jalan, pakai `at` supaya eongannya pas dengan kalimatnya; pakai expression "sad"),
+    `pawing-at-tv-screen` (Mochi melompat ke depan televisi, berdiri dengan kaki belakang dan menepuk-nepuk gambar
+    bola di layar dengan kaki depan, lalu duduk lagi dan memiringkan kepala dengan bingung karena bolanya tidak bisa
+    ditangkap; televisi dan tanda tanya kecil ikut tergambar, cocok di living-room saat Mochi ikut menonton; sekali
+    jalan, pakai `at` supaya tepukannya pas dengan kalimatnya; pakai expression "calm"),
+    `covering-head-with-paws` (meringkuk di ujung kasur dengan ekor melingkar, pelan-pelan menutup kepalanya dengan
+    kedua kaki depan seperti latihan berlindung saat gempa, sesekali mengangkat satu kaki dan mengintip lucu dari
+    selanya; cocok di bedroom-night / bedroom-storm saat belajar berlindung waktu gempa atau saat Mochi takut;
+    pakai `at` supaya kakinya terangkat pas dengan kalimatnya; pakai expression "calm")
 - Mamas/Mother/friend: `shouting` (berteriak: satu tangan di mulut, kepalan teracung; misal mengusir petir).
   Semua tokoh termasuk Mochi: `startled` (kaget: melompat lalu gemetar; cocok tepat saat petir menyambar).
+- Mamas saja: `scratching-head` (bingung: kepala miring sambil satu tangan menggaruk peci, tanda tanya kecil
+  melayang; pakai expression "thinking"; cocok saat Mamas belum paham, lupa, atau menebak jawaban).
+- Mamas saja: `sleeping-in-bed` (tidur berbaring miring ke kanan di kasur, berselimut sampai dada, mata terpejam,
+  napas naik-turun pelan; di bedroom-night/bedroom-storm otomatis di atas kasur; pakai expression "calm"; cocok
+  saat Mamas sudah tidur setelah berdoa, atau Ibu menemani Mamas yang terlelap).
+- Mamas saja: `rolling-in-bed` (berbaring di kasur berselimut lalu berguling pelan ke kiri, ke kanan, lalu
+  tengkurap dengan gelisah; di bedroom-night/bedroom-storm otomatis di atas kasur; cocok saat Mamas belum bisa
+  tidur, misal gelisah karena petir atau memikirkan sesuatu).
+- Mamas saja: `doing-wudhu` (berwudhu di keran kecil yang ikut tergambar, pelan dan tertib: membasuh tangan,
+  berkumur, membasuh wajah dengan kedua telapak, lalu mengangkat dan membasuh kaki; tiap tahap ±3 detik, lalu
+  berulang). Paling cocok di ablution (atau mosque), pakai expression "calm"/"happy"; untuk belajar wudhu atau
+  bersiap shalat.
+- Mamas saja: `falling-asleep` (berbaring miring ke kanan di kasur, mata pelan-pelan terpejam, napas naik-turun
+  pelan, lalu tertidur pulas dengan senyum kecil dan huruf "z" kecil melayang; di bedroom-night/bedroom-storm
+  otomatis di atas kasur; cocok saat Mamas mulai mengantuk lalu terlelap, misal sesudah berdoa sebelum tidur).
+- Mamas saja: `kicking-ball` (ancang-ancang lalu menendang bola keras dengan satu kaki; bola melambung meleset ke
+  samping dan Mamas menatap serta menunjuk ke arah bola; sekali jalan, pakai `at` supaya tendangannya pas). Cocok
+  di yard, garden, playground, atau school-yard saat bermain bola.
+- Mamas saja: `lying-on-right-side` (berbaring di kasur, mula-mula tengkurap lalu pelan-pelan berputar miring ke
+  kanan: tangan kanan di bawah pipi, kepala di bantal, kaki sedikit ditekuk, mata masih terbuka; di
+  bedroom-night/bedroom-storm otomatis di atas kasur; pakai expression "calm"/"happy"; cocok saat Ibu mengajarkan
+  adab tidur sesuai sunnah, miring ke kanan, sebelum berdoa tidur).
+- Anak (Mamas/friend): `performing-salah` (shalat dengan tenang, digambar dari samping di atas sajadah menghadap
+  kiblat: berdiri bersedekap, rukuk, i'tidal, sujud, duduk di antara dua sujud, sujud lagi, tiap gerakan tuma'ninah).
+  Pakai untuk adegan SHALAT (gerakan shalat). `praying` hanya untuk BERDOA (menengadahkan tangan), bukan shalat.
+- Mamas saja: `praying-hastily` (shalat terburu-buru dari samping: gerakan yang sama bergantian cepat sekali,
+  kepala sesekali menoleh ke belakang seperti teringat lapangan). Untuk cerita teguran "shalat jangan buru-buru" di
+  mosque/inside-mosque/living-room; sesudahnya tunjukkan shalat yang tenang dengan `performing-salah`.
+- Mamas/Mother: `shaking-blanket` (berdiri memegang ujung atas selimut dengan kedua tangan lalu mengibaskannya
+  naik-turun beberapa kali; kibasan kuat membuat selimut melayang pelan lalu jatuh perlahan, berulang; selimutnya
+  ikut tergambar; cocok di bedroom-night saat merapikan kasur, bangun tidur, atau membersihkan debu dari selimut).
+- Mamas saja: `shaking-pillow` (memegang bantal dengan kedua tangan, mengangkatnya pelan lalu mengibaskannya sekali
+  di atas kasur, beberapa bulu halus melayang, lalu bantal dipegang tenang; bantalnya ikut tergambar; paling cocok
+  di bedroom-night, pakai `at` supaya kibasannya pas; cocok saat merapikan tempat tidur sebelum tidur, mengikuti
+  sunnah mengibaskan kasur sebelum berbaring).
+- Mamas saja: `drawing-with-crayon` (duduk bersila di rumput dengan kertas di depannya, menggoreskan krayon pelan
+  sampai gambar bunga muncul sedikit demi sedikit, sesekali mengangkat kepala melihat objek yang digambar lalu
+  menggambar lagi; kertas dan krayonnya ikut tergambar). Paling cocok di garden/yard; pakai expression
+  "happy"/"calm"; cocok saat menggambar ciptaan Allah, bermain tenang, atau tekun berkarya.
+- Mamas saja: `writing-schedule` (duduk bersila di karpet di samping Ibu, menggambar jadwal di kertas besar dengan
+  krayon warna-warni: televisi, bola, sapu, lalu Al-Qur'an, tiap gambar diberi coretan tulisan kecil; sesudah tiap
+  gambar menoleh ke Ibu sambil mengangguk pelan; karpet, kertas, dan krayonnya ikut tergambar). Paling cocok di
+  living-room bersama Ibu; pakai expression "happy"/"calm"; cocok saat belajar membagi waktu antara menonton,
+  bermain, membantu beres-beres, dan mengaji.
+- Mamas saja: `pointing-at-bee` (sedikit membungkuk penasaran sambil menunjuk lebah kecil yang hinggap di bunga di
+  depannya; lebah lalu terbang pelan memutari bunga dan jari Mamas mengikutinya; bunga dan lebahnya ikut tergambar).
+  Cocok di garden, yard, atau playground saat Mamas menemukan dan mengagumi ciptaan Allah; pakai expression
+  "surprised"/"happy".
+- Mamas saja: `pointing-at-sky` (mendongak dengan senang, satu tangan terangkat tinggi dan jarinya menunjuk ke langit
+  arah bulan sabit, badan sedikit berjinjit naik-turun pelan; pakai `at` supaya tangannya terangkat pas). Cocok di
+  night-sky, yard-evening, atau house-front saat melihat hilal/bulan sabit, bintang, atau mengagumi ciptaan Allah.
+- Teman (Ali) saja: `swinging` (duduk di dudukan ayunan, kedua tangan memegang tali, berayun maju-mundur pelan;
+  kaki terjulur saat maju dan ditekuk saat mundur; ayunannya ikut tergambar; pakai `at` supaya mulai dari diam).
+  Cocok di playground, yard, atau school-yard saat bermain dengan gembira atau bergantian main ayunan.
+- Mamas saja: `stomping-arms-crossed` (berdiri membelakangi gawang bola dengan bahu turun dan kedua tangan terlipat
+  di dada, lalu menghentakkan satu kaki pelan dua kali tanda kesal, tanpa berteriak; gawangnya ikut tergambar; pakai
+  `at` supaya hentakannya pas, expression "sad"). Cocok di playground, yard, atau school-yard saat Mamas kesal
+  karena kalah main bola atau tidak diajak bermain, sebelum belajar bersabar.
+- Mamas saja: `lifting-water-dipper` (berdiri cemberut dengan bahu tegang, lalu pelan-pelan mengangkat gayung berisi
+  air dengan kedua tangan dan mengarahkannya ke barisan semut di tanah, seolah siap menyiram; air belum tumpah, gayung
+  dan semutnya ikut tergambar; pakai `at` supaya angkatannya pas, expression "sad"). Cocok di garden atau yard saat
+  Mamas kesal pada semut, sebelum diingatkan untuk menyayangi makhluk kecil ciptaan Allah.
+- Mamas saja: `shaking-hands` (mengulurkan tangan dan bersalaman dengan Ali; Ali ikut menyambut tangannya, keduanya
+  sedikit condong ke depan dengan ceria dan tangan digoyang pelan dua kali; tampilkan `friend` di adegan tanpa aksi
+  sendiri; pakai `at` supaya salamannya pas). Cocok di school-gate, school-yard, playground, atau mosque saat bertemu
+  teman, mengucap salam, berkenalan, atau berbaikan setelah bertengkar.
+- Mamas saja: `pushing-swing` (berdiri di belakang ayunan yang dinaiki Ali di sebelah kanannya; tiap ayunan kembali,
+  kedua telapak tangannya mendorong punggung Ali pelan-pelan sambil mengangguk seperti berhitung; ayunan dan Ali ikut
+  tergambar, jadi jangan tambahkan `friend` di adegan itu). Cocok di playground, yard, atau garden saat bermain
+  bergantian, berbagi mainan, atau menolong teman.
+- Mamas saja: `gripping-swing-rope` (berdiri di samping ayunan, memegang tali ayunan erat-erat dengan kedua tangan,
+  badan condong ke arah tali dengan sikap ngotot sambil menariknya pelan; ayunannya ikut tergambar; pakai `at` supaya
+  tangannya meraih tali pas). Cocok di playground saat Mamas tidak mau bergantian main ayunan atau belum mau pulang.
+- Mamas saja: `tugging-swing-rope` (Mamas dan Ali berebut ayunan: masing-masing memegang satu tali dari sisi
+  berlawanan dan menariknya kuat-kuat ke arah sendiri sambil condong ke belakang dan cemberut; dudukan ayunan miring
+  diam di tengah; ayunan dan Ali IKUT TERGAMBAR, jadi jangan tambahkan "friend" di adegan itu). Cocok di playground,
+  yard, atau garden untuk cerita bertengkar berebut mainan sebelum belajar bergantian dan berbagi.
+- Mother/Mamas: `covering-mouth-with-hand` (mengangkat telapak tangan kanan pelan-pelan dan menempelkannya di depan
+  mulut seperti sedang menguap, mata setengah terpejam, lalu menurunkannya dan mengangguk lembut; Ibu melakukannya
+  sambil duduk). Cocok di bedroom-night atau living-room saat Ibu mengajari adab menguap (menutup mulut dengan
+  tangan) dan Mamas menirukannya.
+- Mamas saja: `yawning-wide` (duduk di kasur, merentangkan kedua tangan ke atas pelan-pelan sambil menguap lebar
+  TANPA menutup mulut, kepala sedikit mendongak dan bahu terangkat, lalu tangan turun ke lutut dan bahu melorot,
+  mata setengah terpejam mengantuk; di bedroom-night/bedroom-storm otomatis di atas kasur). Cocok di awal cerita
+  adab menguap, sebelum Ibu mengajarinya `covering-mouth-with-hand`.
+- Mother saja: `lifting-plate-carefully` (Ibu berjongkok di balik tikar kecil, mengangkat piring biskuit dari tikar
+  dengan kedua tangan pelan-pelan dan hati-hati, lalu berdiri sambil memegang piringnya dan menunduk melihat barisan
+  semut yang tetap berbaris aman di tikar; tikar, piring, dan semutnya ikut tergambar). Cocok di garden atau yard
+  untuk cerita piknik saat Ibu mengajari menyayangi makhluk kecil dan tidak mengganggu semut.
+- Mamas saja: `waving-goodbye` (menghadap Ali, mengangkat satu tangan tinggi lalu melambai ke kiri-kanan pelan
+  beberapa kali dengan ceria sambil sedikit berjinjit; tampilkan `friend` di adegan supaya Mamas menghadapnya; pakai
+  `at` supaya lambaiannya pas, expression "happy"). Cocok di playground, school-gate, atau yard-evening saat pamit
+  pulang setelah bermain, sambil mengucap salam.
+- Mamas saja: `ducking-under-desk` (berjongkok merunduk di bawah meja belajar kayu yang kokoh, satu tangan menutupi
+  kepala dan tangan lain memegang kaki meja erat-erat; meja dan Ibu yang berlutut merunduk di sampingnya IKUT
+  TERGAMBAR, jadi jangan tambahkan "mother" di adegan itu). Cocok di living-room, school, atau library saat cerita
+  gempa bumi atau latihan siaga bencana, ketika Ibu mengajari berlindung dengan tenang sambil berdoa.
+- Mamas saja: `watching-tv-hugging-pillow` (duduk di sofa memeluk bantal di dada, asyik menonton televisi yang menyala
+  di sebelah kanannya, badan condong ke arah TV dan sesekali bergoyang kecil karena senang; sofa dan TV-nya IKUT
+  TERGAMBAR, expression "happy"). Cocok di living-room untuk cerita Mamas keasyikan menonton sampai lupa waktu
+  (misal lupa shalat atau dipanggil Ibu), sebelum belajar membagi waktu.
+- Mamas saja: `peeking-into-box-sneakily` (berdiri di depan kotak kue di atas bangku kecil, melirik ke kanan dan ke
+  kiri dengan hati-hati seolah takut ketahuan, lalu pelan-pelan membuka tutupnya sedikit demi sedikit dan mengintip ke
+  dalam; kotak kue dan bangkunya IKUT TERGAMBAR, expression "thinking" atau "surprised"). Cocok di kitchen atau
+  living-room untuk cerita Mamas tergoda mengambil kue tanpa izin, sebelum belajar meminta izin dan jujur.
+- Mamas saja: `knocking-door` (berdiri di depan pintu kamar yang tertutup di sebelah kanannya, mengangkat tangan
+  kanan dan mengetuk pelan tiga kali dengan buku jari, "tok, tok, tok", sambil sedikit menunduk sopan, lalu
+  menurunkan tangan ke samping badan dan menunggu; pintunya IKUT TERGAMBAR, pakai `at` supaya ketukannya pas,
+  expression "calm"). Cocok di living-room untuk cerita adab meminta izin (mengetuk pintu dan mengucap salam)
+  sebelum masuk kamar Ibu atau Ayah.
+- Mamas saja: `catching-falling-cake` (sepotong kue terlempar keluar dari kotak kue terbuka di atas bangku kecil di
+  sebelah kanannya, Mamas cepat menjulurkan kedua tangan dan menangkapnya sebelum jatuh, lalu menghela napas lega;
+  kotak dan kuenya IKUT TERGAMBAR, expression "happy" atau "surprised"). Cocok di kitchen atau living-room untuk
+  cerita menjaga makanan agar tidak terbuang (mubazir), lalu bersyukur "Alhamdulillah".
+- Mamas saja: `brushing-teeth` (berdiri di depan wastafel kecil memegang sikat gigi, menyikat gigi pelan-pelan: atas,
+  bawah, depan, lalu belakang, busa putih muncul di mulut, sesekali berkumur dari gelas kecil; wastafelnya IKUT
+  TERGAMBAR, expression "happy" atau "calm"). Cocok di kitchen atau bedroom-night untuk cerita menjaga kebersihan
+  (sikat gigi sebelum tidur, "kebersihan sebagian dari iman").
+- Mamas saja: `putting-toys-in-box` (berjongkok memungut mainan dari lantai satu per satu, mobil-mobilan, balok, lalu
+  gajah kayu, dan memasukkannya dengan rapi ke kotak mainan di sebelah kanannya, lalu menutup kotaknya dan berdiri
+  tersenyum puas; mainan dan kotaknya IKUT TERGAMBAR, expression "happy"). Cocok di living-room untuk cerita Mamas
+  belajar merapikan mainannya sendiri sesudah bermain (bertanggung jawab dan menjaga kebersihan).
 - **Aksi belum ada?** Kalau narasi menceritakan gerakan yang tidak ada di daftar aksi (misal Mamas merobek
   kertas, melempar bola ke atas, mengayuh sepeda), JANGAN diam-diam memakai aksi yang tidak cocok. Isi
   `requestedAction` di adegan itu: `name` = id kebab-case bahasa Inggris (misal "tearing-paper"), `character`,
   dan `description` = gerakannya dalam bahasa Indonesia sejelas mungkin. Sementara itu pakai aksi terdekat yang
   ada (atau tanpa aksi). Pemilik channel lalu bisa menyuruh Pembuat Aksi membuatnya.
+- **Bacaan panjang di kartu doa** (misal Ayat Kursi): isi `prayer.arabicOnly: true` supaya kartu hanya
+  menampilkan tulisan Arab (latin dan artinya tidak muat dan membuat tulisannya terpotong).
+- **Lampu padam (`blackout`)**: ruangan menjadi gelap (tokoh tetap terlihat samar) dari frasa `at` (tanpa `at` =
+  gelap sepanjang adegan). Senter menyalakan lingkaran cahaya hangat dari frasa `flashlightAt`, atau sejak awal
+  dengan `flashlight: true`. Pakai di SEMUA adegan selama listrik padam supaya konsisten, bukan hanya di adegan
+  saat lampu padam.
 - **Sisipan latar (`cutaways`)**: tampilkan tempat lain sebentar, penuh layar tanpa tokoh, dari frasa `at`
   sampai frasa `until` (keduanya persis dari narasi), lalu kembali ke tokoh. Pakai untuk kisah Nabi/sahabat:
   adegan utamanya Ibu bercerita kepada Mamas (tokoh tampil mendengarkan), diselingi tempat & simbol yang
@@ -129,5 +339,14 @@ oleh template animasi Remotion milik channel.
 
 ## Format Shorts (jika diminta FORMAT: YouTube Shorts)
 - Layar vertikal sempit: maksimal 2 karakter manusia per adegan (Mochi boleh jadi yang ketiga).
-- `screenText` ≤ 3 kata, dipakai di adegan pertama (hook) dan adegan terakhir (pesan).
+- Video langsung dibuka dengan adegan 1 (tanpa kartu intro), jadi adegan 1 adalah hook:
+  `screenText` WAJIB diisi dengan inti hook (≤ 4 kata, misal "Gelas pecah!" atau "Kenapa ya?"),
+  karakter sudah di tengah aksi/ekspresi yang jelas sejak frame pertama (kaget, penasaran,
+  senang), bukan baru masuk atau berdiri diam.
+- `screenText` ≤ 3 kata di adegan lain; dipakai juga di adegan terakhir (pesan).
 - Maksimal 2 background untuk seluruh video, kecuali cerita benar-benar pindah tempat.
+- **Selalu ada yang berubah setiap ±4–6 detik** (perubahan ekspresi lewat `moods` + `at`, aksi berurutan
+  lewat `at`, atau tokoh lain yang bereaksi), supaya mata anak tidak lepas dari layar. Tetap tenang: satu
+  perubahan kecil yang jelas, bukan banyak hal sekaligus.
+- Adegan yang menjawab hook atau berisi perasaan kuat: beri perubahan ekspresi yang terlihat (misal Mamas
+  `scared` lalu `happy` at kalimat yang menenangkan), supaya perubahan perasaannya terlihat, bukan cuma terdengar.

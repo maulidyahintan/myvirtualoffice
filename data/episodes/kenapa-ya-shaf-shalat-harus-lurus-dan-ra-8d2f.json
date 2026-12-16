@@ -1,0 +1,572 @@
+{
+  "id": "kenapa-ya-shaf-shalat-harus-lurus-dan-ra-8d2f",
+  "created": "2026-11-19T04:16:48.224Z",
+  "modified": "2026-12-16T04:47:05.174Z",
+  "status": "scheduled",
+  "idea": {
+    "title": "Kenapa Ya Shaf Shalat Harus Lurus dan Rapat?",
+    "series": "kenapa-ya",
+    "age": "7-10",
+    "moralMessage": "Shaf yang lurus dan rapat adalah bagian dari kesempurnaan shalat. Saat di masjid, kita mengisi celah dengan sopan, tanpa mendorong teman.",
+    "format": "short",
+    "reason": "Pertanyaan anak tentang shalat berjamaah sedang ramai. 'Anak Kecil Boleh Jadi Imam?' mendapat ±261.130 views/hari, tapi topiknya khilafiyah sehingga kita hindari. Topik shaf disepakati ulama dan dalilnya shahih. Latarnya `inside-mosque`: Mamas dan Ali berdiri berjauhan, lalu Ibu (lewat narasi saat pulang) menjelaskan dan mereka belajar merapatkan barisan. Ide 'Kenapa Anak Diajak ke Masjid' membahas adab masuk, bukan shaf, jadi tidak tumpang tindih.",
+    "references": [
+      "https://www.youtube.com/watch?v=WPclPStvJOI (Anak Kecil Boleh Jadi Imam? – 261.130 views/hari)",
+      "HR. Bukhari no. 723 & Muslim no. 433: \"Luruskan shaf kalian, karena lurusnya shaf termasuk kesempurnaan shalat\""
+    ]
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-11-19T04:16:48.224Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-11-19T10:26:56.740Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-11-19T10:26:57.607Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-11-19T10:27:22.559Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T10:27:23.041Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-11-19T10:27:55.308Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-19T10:27:55.749Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-11-23T10:45:19.735Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-11-23T10:45:20.863Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-11-23T10:45:31.039Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-23T10:45:34.873Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-11-23T10:45:35.429Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-11-23T10:49:58.185Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-23T10:49:59.189Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 4 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-11-23T10:49:59.209Z",
+      "by": "pengisi-suara",
+      "message": "0 adegan diisi suara AI · berhenti: Jatah suara AI gratis hari ini sudah habis (±10 adegan per model per hari); terisi lagi besok pukul 15.00 WIB (±21 jam 10 menit lagi) · rekam sendiri adegan 1, 2, 3, 4"
+    },
+    {
+      "time": "2026-11-24T13:24:03.362Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-11-24T13:24:04.521Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 4 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-11-24T13:24:12.024Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/4)"
+    },
+    {
+      "time": "2026-11-24T13:24:19.199Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/4)"
+    },
+    {
+      "time": "2026-11-24T13:25:12.437Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/4)"
+    },
+    {
+      "time": "2026-11-24T13:25:18.675Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (4/4)"
+    },
+    {
+      "time": "2026-11-24T13:25:18.676Z",
+      "by": "pengisi-suara",
+      "message": "4 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-11-26T06:43:35.913Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-11-26T06:43:36.912Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-26T06:44:27.503Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-26T07:23:15.133Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-26T07:24:05.570Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-26T07:25:12.831Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-11-26T07:26:00.471Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-11-27T08:16:29.600Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-11-28 18:30"
+    },
+    {
+      "time": "2026-11-27T08:16:30.691Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-11-27T08:16:39.710Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-11-27T08:16:39.711Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-11-28T11:30:00.000Z"
+    },
+    {
+      "time": "2026-11-27T08:16:39.713Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-11-27T08:16:56.164Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-11-28T11:30:00.000Z: https://www.facebook.com/reel/1695474165556305"
+    }
+  ],
+  "statusNote": "Terjadwal tayang 2026-11-28T11:30:00.000Z",
+  "script": {
+    "title": "Kenapa Ya Shaf Shalat Harus Lurus dan Rapat? #Shorts",
+    "summary": "Mamas dan Ali shalat berjamaah tapi berdiri berjauhan, jadi ada celah besar di shaf. Ibu menyampaikan sabda Nabi ﷺ bahwa lurusnya shaf termasuk kesempurnaan shalat. Di shalat berikutnya, Mamas mengajak Ali merapatkan barisan pelan-pelan tanpa mendorong. Pesan: shaf lurus dan rapat menyempurnakan shalat.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Kenapa ya, shaf shalat harus lurus dan rapat? Lihat! Mamas dan Ali berdiri berjauhan. Ada celah besar di tengah.",
+        "visualDirection": "Di dalam masjid, Mamas dan Ali berdiri di shaf dengan celah lebar di antara mereka, Mochi mengintip penasaran dari balik pintu."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Mas, Nabi shallallahu 'alaihi wa sallam bersabda. Luruskan shaf kalian. Lurusnya shaf termasuk kesempurnaan shalat.",
+        "visualDirection": "Di ruang tamu sepulang dari masjid, Ibu duduk lembut menjelaskan kepada Mamas dan Ali yang mendengarkan."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ayo, Ali, kita rapat! Bahu dekat bahu, kaki dekat kaki. Pelan-pelan, tidak mendorong.",
+        "visualDirection": "Di dalam masjid pada shalat berikutnya, Mamas bergeser pelan mendekati Ali hingga shaf lurus dan rapat, suasana tenang."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Shaf lurus, shalat makin sempurna. Rapatkan shaf, ya!",
+        "visualDirection": "Di dalam masjid, barisan Mamas dan Ali terlihat rapi dan rapat dengan cahaya lembut dari jendela."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "hadits",
+        "arabicText": "سَوُّوا صُفُوفَكُمْ، فَإِنَّ تَسْوِيَةَ الصَّفِّ مِنْ تَمَامِ الصَّلَاةِ",
+        "latin": "Sawwū ṣufūfakum, fa inna taswiyataṣ-ṣaffi min tamāmiṣ-ṣalāh.",
+        "translation": "Luruskanlah shaf-shaf kalian, karena lurusnya shaf termasuk kesempurnaan shalat.",
+        "source": "HR. Muslim no. 433 (dari Anas bin Malik); semakna dengan HR. Bukhari no. 723 dengan lafaz \"min iqāmatiṣ-ṣalāh\" (termasuk menegakkan shalat)"
+      },
+      {
+        "type": "atsar",
+        "translation": "Anas bin Malik berkata: Setiap orang dari kami menempelkan bahunya dengan bahu temannya dan kakinya dengan kaki temannya (dalam shaf).",
+        "source": "HR. Bukhari no. 725"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 9,
+    "notes": [
+      "Opsional: di scene 2, ganti panggilan 'Mas,' menjadi 'Mas, Ali,' karena Ali juga ikut mendengarkan nasihat Ibu. Total kata tetap di bawah 65.",
+      "Opsional: di scene 1, pastikan Mochi terlihat di luar area shalat (di ambang pintu atau teras masjid), jangan berkeliaran di dalam masjid.",
+      "Opsional: supaya lebih ringkas, latar scene 2 bisa dipindah dari ruang tamu ke 'mosque' (halaman masjid) seusai shalat, jadi tidak bolak-balik latar dalam Shorts 55 kata.",
+      "Total 55 kata (19+15+13+8), sesuai batas Shorts. Satu konsep, alur hook-masalah-dalil-perbaikan jelas, adab 'tidak mendorong' bagus.",
+      "Tidak ada bacaan Arab di scene mana pun, jadi tidak ada masalah pemisahan bacaan. Tidak ada visualisasi Nabi atau sahabat."
+    ],
+    "humanCheck": [
+      "HR. Muslim no. 433 (dari Anas bin Malik): 'سَوُّوا صُفُوفَكُمْ، فَإِنَّ تَسْوِيَةَ الصَّفِّ مِنْ تَمَامِ الصَّلَاةِ'. Latin: 'Sawwū ṣufūfakum, fa inna taswiyataṣ-ṣaffi min tamāmiṣ-ṣalāh'. Arti: 'Luruskanlah shaf-shaf kalian, karena lurusnya shaf termasuk kesempurnaan shalat.' Cek nomor, teks, dan terjemahannya.",
+      "HR. Bukhari no. 723: lafaz 'فَإِنَّ تَسْوِيَةَ الصُّفُوفِ مِنْ إِقَامَةِ الصَّلَاةِ' (termasuk menegakkan shalat). Cek nomornya sesuai edisi yang dipakai.",
+      "HR. Bukhari no. 725 (atsar Anas): 'وَكَانَ أَحَدُنَا يُلْزِقُ مَنْكِبَهُ بِمَنْكِبِ صَاحِبِهِ وَقَدَمَهُ بِقَدَمِهِ'. Cek nomornya (penomoran Fath al-Bari) dan terjemahan 'menempelkan bahu dengan bahu, kaki dengan kaki'.",
+      "Pastikan ringkasan sabda Nabi di narasi scene 2 ('Luruskan shaf kalian. Lurusnya shaf termasuk kesempurnaan shalat.') tidak mengubah makna hadits.",
+      "Pastikan visual di masjid hanya menampilkan Mamas dan Ali tanpa wajah, tanpa sosok imam atau orang dewasa lain yang digambar, dan Mochi tidak berada di area shalat."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Kenapa ya, shaf shalat harus lurus dan rapat? Lihat! Mamas dan Ali berdiri berjauhan. Ada celah besar di tengah.",
+      "background": "inside-mosque",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "thinking",
+      "screenText": "Shaf harus rapat?",
+      "props": [
+        "prayer-mat"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Ada celah besar"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Ada celah besar"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Mas, Nabi shallallahu 'alaihi wa sallam bersabda. Luruskan shaf kalian. Lurusnya shaf termasuk kesempurnaan shalat.",
+      "background": "living-room",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mochi",
+          "action": "circling"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ayo, Ali, kita rapat! Bahu dekat bahu, kaki dekat kaki. Pelan-pelan, tidak mendorong.",
+      "background": "inside-mosque",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "happy",
+      "props": [
+        "prayer-mat"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "approaching",
+          "at": "Ayo, Ali"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Shaf lurus, shalat makin sempurna. Rapatkan shaf, ya!",
+      "background": "inside-mosque",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "calm",
+      "screenText": "Rapatkan shaf!",
+      "props": [
+        "prayer-mat"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "performing-salah"
+        },
+        {
+          "character": "friend",
+          "action": "performing-salah"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Kenapa Ya Shaf Shalat Harus Lurus dan Rapat?",
+    "description": "Kenapa ya shaf shalat harus lurus dan rapat? Mamas dan Ali belajar merapatkan shaf berjamaah dengan pelan-pelan, bahu dekat bahu, kaki dekat kaki, tanpa saling mendorong. Dalil: HR. Muslim no. 433 dan HR. Bukhari no. 723 & 725.\n#Shorts #AdabShalat #CeritaIslamiAnak",
+    "tags": [
+      "shaf shalat lurus dan rapat",
+      "merapatkan shaf untuk anak",
+      "adab shalat berjamaah",
+      "belajar shalat anak",
+      "kenapa ya",
+      "cerita islami anak",
+      "hadits luruskan shaf",
+      "edukasi islami anak",
+      "shorts islami anak"
+    ],
+    "thumbnailText": "Rapatkan Shaf!"
+  },
+  "audioPerScene": [
+    "audio/kenapa-ya-shaf-shalat-harus-lurus-dan-ra-8d2f-adegan-1-ai-mwuq7jhx.wav",
+    "audio/kenapa-ya-shaf-shalat-harus-lurus-dan-ra-8d2f-adegan-2-ai-mwuq7p18.wav",
+    "audio/kenapa-ya-shaf-shalat-harus-lurus-dan-ra-8d2f-adegan-3-ai-mwuq8u43.wav",
+    "audio/kenapa-ya-shaf-shalat-harus-lurus-dan-ra-8d2f-adegan-4-ai-mwuq8yxe.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/kenapa-ya-shaf-shalat-harus-lurus-dan-ra-8d2f-adegan-1-ai-mwuq7jhx.wav": "gemini-3.1-flash-tts-preview",
+    "audio/kenapa-ya-shaf-shalat-harus-lurus-dan-ra-8d2f-adegan-2-ai-mwuq7p18.wav": "gemini-3.1-flash-tts-preview",
+    "audio/kenapa-ya-shaf-shalat-harus-lurus-dan-ra-8d2f-adegan-3-ai-mwuq8u43.wav": "gemini-3.1-flash-tts-preview",
+    "audio/kenapa-ya-shaf-shalat-harus-lurus-dan-ra-8d2f-adegan-4-ai-mwuq8yxe.wav": "gemini-3.1-flash-tts-preview"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/kenapa-ya-shaf-shalat-harus-lurus-dan-ra-8d2f-gabung.wav",
+  "render": {
+    "video": "kenapa-ya-shaf-shalat-harus-lurus-dan-ra-8d2f.mp4",
+    "scenes": [
+      {
+        "start": 1.5,
+        "duration": 14.266666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 4.699167,
+              "end": 5.751458
+            },
+            {
+              "start": 6.784354,
+              "end": 7.18775
+            },
+            {
+              "start": 10.268333,
+              "end": 10.7515
+            },
+            {
+              "start": 13.218271,
+              "end": 13.662
+            }
+          ],
+          "seconds": 13.66
+        }
+      },
+      {
+        "start": 15.766666666666667,
+        "duration": 13.3,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.160646,
+              "end": 1.853583
+            },
+            {
+              "start": 5.121187,
+              "end": 5.931312
+            },
+            {
+              "start": 8.067729,
+              "end": 8.633083
+            },
+            {
+              "start": 10.004708,
+              "end": 10.433833
+            }
+          ],
+          "seconds": 12.72
+        }
+      },
+      {
+        "start": 29.066666666666666,
+        "duration": 19.833333333333332,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.756062,
+              "end": 2.131792
+            },
+            {
+              "start": 3.181458,
+              "end": 3.643479
+            },
+            {
+              "start": 5.080604,
+              "end": 5.507208
+            },
+            {
+              "start": 6.380167,
+              "end": 6.815187
+            },
+            {
+              "start": 9.825271,
+              "end": 10.457208
+            },
+            {
+              "start": 11.344396,
+              "end": 11.761833
+            },
+            {
+              "start": 13.671771,
+              "end": 14.285042
+            }
+          ],
+          "seconds": 19.22
+        }
+      },
+      {
+        "start": 48.9,
+        "duration": 9.666666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.752833,
+              "end": 2.236229
+            },
+            {
+              "start": 4.709458,
+              "end": 5.829063
+            }
+          ],
+          "seconds": 8.08
+        }
+      }
+    ],
+    "time": "2026-11-26T07:26:00.471Z"
+  },
+  "selectedSchedule": "2026-11-28T11:30:00.000Z",
+  "youtube": {
+    "videoId": "3JcuXfZPUpg",
+    "url": "https://www.youtube.com/watch?v=3JcuXfZPUpg",
+    "publishTime": "2026-11-28T11:30:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
+  },
+  "facebook": {
+    "videoId": "1695474165556305",
+    "url": "https://www.facebook.com/reel/1695474165556305",
+    "kind": "reel",
+    "publishTime": "2026-11-28T11:30:00.000Z",
+    "pageId": "1383005048238430"
+  },
+  "retention": {
+    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "videoId": "3JcuXfZPUpg",
+    "videoSeconds": 61,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 1.5,
+        "end": 15.766666666666667,
+        "audienceStart": 1,
+        "audienceEnd": 0.1,
+        "leftShare": 0.9
+      },
+      {
+        "scene": 2,
+        "start": 15.766666666666667,
+        "end": 29.06666666666667,
+        "audienceStart": 0.1,
+        "audienceEnd": 0.1,
+        "leftShare": 0
+      },
+      {
+        "scene": 3,
+        "start": 29.066666666666666,
+        "end": 48.9,
+        "audienceStart": 0.1,
+        "audienceEnd": 0.1,
+        "leftShare": 0
+      },
+      {
+        "scene": 4,
+        "start": 48.9,
+        "end": 58.56666666666666,
+        "audienceStart": 0.1,
+        "audienceEnd": 0.1,
+        "leftShare": 0
+      }
+    ]
+  }
+}

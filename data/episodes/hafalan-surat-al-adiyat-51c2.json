@@ -1,0 +1,686 @@
+{
+  "id": "hafalan-surat-al-adiyat-51c2",
+  "created": "2026-12-16T04:28:28.545Z",
+  "modified": "2026-12-16T04:42:43.238Z",
+  "status": "scheduled",
+  "idea": {
+    "title": "Hafalan Surat Al-'Adiyat",
+    "series": "memorization",
+    "age": "1-10",
+    "moralMessage": "Menghafal Surat Al-'Adiyat (Kuda Yang Berlari Kencang)",
+    "type": "memorization",
+    "memorization": {
+      "surah": 100,
+      "surahName": "Al-'Adiyat",
+      "verseFrom": 1,
+      "verseTo": 11,
+      "repetitions": 1,
+      "basmalah": true
+    },
+    "reason": "Ide hafalan dari pemilik channel",
+    "references": [],
+    "format": "standard"
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-12-16T04:28:28.545Z",
+      "by": "pemilik",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-16T04:28:28.547Z",
+      "by": "pemilik",
+      "message": "Mengambil teks surat"
+    },
+    {
+      "time": "2026-12-16T04:28:29.225Z",
+      "by": "orchestrator",
+      "message": "Mengambil teks Surat Al-'Adiyat dari equran.id"
+    },
+    {
+      "time": "2026-12-16T04:28:29.323Z",
+      "by": "orchestrator",
+      "message": "Teks surat siap dicek pemilik channel"
+    },
+    {
+      "time": "2026-12-16T04:28:34.071Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-16T04:28:34.747Z",
+      "by": "sutradara",
+      "message": "Memilih latar sesuai arti ayat & menyusun metadata"
+    },
+    {
+      "time": "2026-12-16T04:28:39.063Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-16T04:28:52.109Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-16T04:28:52.582Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: baca surat ayat demi ayat, jeda ±1 detik antar bacaan"
+    },
+    {
+      "time": "2026-12-16T04:29:46.587Z",
+      "by": "pemilik",
+      "message": "Bagian 1 rekaman diupload (1.3 MB), total 1 bagian"
+    },
+    {
+      "time": "2026-12-16T04:29:47.286Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-16T04:30:32.622Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-16T04:35:30.124Z",
+      "by": "pemilik",
+      "message": "Waktu bacaan dikoreksi manual"
+    },
+    {
+      "time": "2026-12-16T04:35:31.109Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-16T04:36:17.337Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-16T04:42:14.020Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-17 16:00"
+    },
+    {
+      "time": "2026-12-16T04:42:15.024Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-16T04:42:25.800Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Hafalan\""
+    },
+    {
+      "time": "2026-12-16T04:42:25.800Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-17T09:00:00.000Z"
+    },
+    {
+      "time": "2026-12-16T04:42:25.802Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-12-16T04:42:43.238Z",
+      "by": "channel-manager",
+      "message": "Terjadwal di Facebook 2026-12-17T09:00:00.000Z: https://www.facebook.com/1383005048238430/videos/1151861564494764"
+    }
+  ],
+  "statusNote": "Terjadwal tayang 2026-12-17T09:00:00.000Z",
+  "memorization": {
+    "surahName": "Al-'Adiyat",
+    "surahMeaning": "Kuda Yang Berlari Kencang",
+    "verses": [
+      {
+        "number": 0,
+        "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "meaning": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang.",
+        "background": "dawn",
+        "moods": [
+          "light"
+        ]
+      },
+      {
+        "number": 1,
+        "arabic": "وَالْعٰدِيٰتِ ضَبْحًاۙ ",
+        "latin": "Wal-‘ādiyāti ḍabḥā(n). ",
+        "meaning": "Demi kuda-kuda perang yang berlari kencang terengah-engah,",
+        "background": "desert",
+        "moods": []
+      },
+      {
+        "number": 2,
+        "arabic": "فَالْمُوْرِيٰتِ قَدْحًاۙ",
+        "latin": "Fal-mūriyāti qadḥā(n).",
+        "meaning": "yang memercikkan bunga api (dengan entakan kakinya),",
+        "background": "desert",
+        "moods": [
+          "light"
+        ]
+      },
+      {
+        "number": 3,
+        "arabic": "فَالْمُغِيْرٰتِ صُبْحًاۙ",
+        "latin": "Fal-mugīrāti ṣubḥā(n).",
+        "meaning": "yang menyerang (dengan tiba-tiba) pada waktu pagi",
+        "background": "dawn",
+        "moods": []
+      },
+      {
+        "number": 4,
+        "arabic": "فَاَثَرْنَ بِهٖ نَقْعًاۙ",
+        "latin": "Fa'aṡarna bihī naq‘ā(n).",
+        "meaning": "sehingga menerbangkan debu,",
+        "background": "desert",
+        "moods": []
+      },
+      {
+        "number": 5,
+        "arabic": "فَوَسَطْنَ بِهٖ جَمْعًاۙ",
+        "latin": "Fawasaṭna bihī jam‘ā(n).",
+        "meaning": "lalu menyerbu ke tengah-tengah kumpulan musuh,",
+        "background": "desert",
+        "moods": []
+      },
+      {
+        "number": 6,
+        "arabic": "اِنَّ الْاِنْسَانَ لِرَبِّهٖ لَكَنُوْدٌ ۚ",
+        "latin": "Innal-insāna lirabbihī lakanūd(un).",
+        "meaning": "sesungguhnya manusia itu sangatlah ingkar kepada Tuhannya.",
+        "background": "night-sky",
+        "moods": []
+      },
+      {
+        "number": 7,
+        "arabic": "وَاِنَّهٗ عَلٰى ذٰلِكَ لَشَهِيْدٌۚ",
+        "latin": "Wa innahū ‘alā żālika lasyahīd(un).",
+        "meaning": "Sesungguhnya dia benar-benar menjadi saksi atas hal itu (keingkarannya).",
+        "background": "night-sky",
+        "moods": []
+      },
+      {
+        "number": 8,
+        "arabic": "وَاِنَّهٗ لِحُبِّ الْخَيْرِ لَشَدِيْدٌ ۗ",
+        "latin": "Wa innahū liḥubbil-khairi lasyadīd(un).",
+        "meaning": "Sesungguhnya cintanya pada harta benar-benar berlebihan.",
+        "background": "market",
+        "moods": []
+      },
+      {
+        "number": 9,
+        "arabic": "۞ اَفَلَا يَعْلَمُ اِذَا بُعْثِرَ مَا فِى الْقُبُوْرِۙ",
+        "latin": "Afalā ya‘lamu iżā bu‘ṡira mā fil-qubūr(i).",
+        "meaning": "Maka, tidakkah dia mengetahui (apa yang akan dialaminya) apabila dikeluarkan apa yang ada di dalam kubur",
+        "background": "night-sky",
+        "moods": []
+      },
+      {
+        "number": 10,
+        "arabic": "وَحُصِّلَ مَا فِى الصُّدُوْرِۙ",
+        "latin": "Wa ḥuṣṣila mā fiṣ-ṣudūr(i).",
+        "meaning": "dan ditampakkan apa yang tersimpan di dalam dada?",
+        "background": "night-sky",
+        "moods": []
+      },
+      {
+        "number": 11,
+        "arabic": "اِنَّ رَبَّهُمْ بِهِمْ يَوْمَىِٕذٍ لَّخَبِيْرٌ ࣖ",
+        "latin": "Inna rabbahum bihim yauma'iżil lakhabīr(un).",
+        "meaning": "Sesungguhnya Tuhan mereka pada hari itu benar-benar Maha Teliti terhadap (keadaan) mereka.",
+        "background": "night-sky",
+        "moods": [
+          "stars"
+        ]
+      }
+    ],
+    "segmentEffect": "aresample=48000,asetrate=57082,aresample=48000,atempo=0.71476",
+    "segmentStarts": [
+      0,
+      6,
+      9,
+      13,
+      17,
+      21,
+      25,
+      35,
+      43,
+      52,
+      61,
+      67
+    ]
+  },
+  "script": {
+    "title": "Hafalan Surat Al-'Adiyat",
+    "summary": "Surat ke-100 (Kuda Yang Berlari Kencang), 11 ayat. Tiap ayat dibaca 1x.",
+    "scenes": [
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "visualDirection": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang."
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Wal-‘ādiyāti ḍabḥā(n). ",
+        "visualDirection": "Demi kuda-kuda perang yang berlari kencang terengah-engah,"
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Fal-mūriyāti qadḥā(n).",
+        "visualDirection": "yang memercikkan bunga api (dengan entakan kakinya),"
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Fal-mugīrāti ṣubḥā(n).",
+        "visualDirection": "yang menyerang (dengan tiba-tiba) pada waktu pagi"
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Fa'aṡarna bihī naq‘ā(n).",
+        "visualDirection": "sehingga menerbangkan debu,"
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Fawasaṭna bihī jam‘ā(n).",
+        "visualDirection": "lalu menyerbu ke tengah-tengah kumpulan musuh,"
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Innal-insāna lirabbihī lakanūd(un).",
+        "visualDirection": "sesungguhnya manusia itu sangatlah ingkar kepada Tuhannya."
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Wa innahū ‘alā żālika lasyahīd(un).",
+        "visualDirection": "Sesungguhnya dia benar-benar menjadi saksi atas hal itu (keingkarannya)."
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Wa innahū liḥubbil-khairi lasyadīd(un).",
+        "visualDirection": "Sesungguhnya cintanya pada harta benar-benar berlebihan."
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Afalā ya‘lamu iżā bu‘ṡira mā fil-qubūr(i).",
+        "visualDirection": "Maka, tidakkah dia mengetahui (apa yang akan dialaminya) apabila dikeluarkan apa yang ada di dalam kubur"
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Wa ḥuṣṣila mā fiṣ-ṣudūr(i).",
+        "visualDirection": "dan ditampakkan apa yang tersimpan di dalam dada?"
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Inna rabbahum bihim yauma'iżil lakhabīr(un).",
+        "visualDirection": "Sesungguhnya Tuhan mereka pada hari itu benar-benar Maha Teliti terhadap (keadaan) mereka."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "translation": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang.",
+        "source": "Basmalah"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "وَالْعٰدِيٰتِ ضَبْحًاۙ ",
+        "latin": "Wal-‘ādiyāti ḍabḥā(n). ",
+        "translation": "Demi kuda-kuda perang yang berlari kencang terengah-engah,",
+        "source": "QS. Al-'Adiyat: 1"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "فَالْمُوْرِيٰتِ قَدْحًاۙ",
+        "latin": "Fal-mūriyāti qadḥā(n).",
+        "translation": "yang memercikkan bunga api (dengan entakan kakinya),",
+        "source": "QS. Al-'Adiyat: 2"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "فَالْمُغِيْرٰتِ صُبْحًاۙ",
+        "latin": "Fal-mugīrāti ṣubḥā(n).",
+        "translation": "yang menyerang (dengan tiba-tiba) pada waktu pagi",
+        "source": "QS. Al-'Adiyat: 3"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "فَاَثَرْنَ بِهٖ نَقْعًاۙ",
+        "latin": "Fa'aṡarna bihī naq‘ā(n).",
+        "translation": "sehingga menerbangkan debu,",
+        "source": "QS. Al-'Adiyat: 4"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "فَوَسَطْنَ بِهٖ جَمْعًاۙ",
+        "latin": "Fawasaṭna bihī jam‘ā(n).",
+        "translation": "lalu menyerbu ke tengah-tengah kumpulan musuh,",
+        "source": "QS. Al-'Adiyat: 5"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "اِنَّ الْاِنْسَانَ لِرَبِّهٖ لَكَنُوْدٌ ۚ",
+        "latin": "Innal-insāna lirabbihī lakanūd(un).",
+        "translation": "sesungguhnya manusia itu sangatlah ingkar kepada Tuhannya.",
+        "source": "QS. Al-'Adiyat: 6"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "وَاِنَّهٗ عَلٰى ذٰلِكَ لَشَهِيْدٌۚ",
+        "latin": "Wa innahū ‘alā żālika lasyahīd(un).",
+        "translation": "Sesungguhnya dia benar-benar menjadi saksi atas hal itu (keingkarannya).",
+        "source": "QS. Al-'Adiyat: 7"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "وَاِنَّهٗ لِحُبِّ الْخَيْرِ لَشَدِيْدٌ ۗ",
+        "latin": "Wa innahū liḥubbil-khairi lasyadīd(un).",
+        "translation": "Sesungguhnya cintanya pada harta benar-benar berlebihan.",
+        "source": "QS. Al-'Adiyat: 8"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "۞ اَفَلَا يَعْلَمُ اِذَا بُعْثِرَ مَا فِى الْقُبُوْرِۙ",
+        "latin": "Afalā ya‘lamu iżā bu‘ṡira mā fil-qubūr(i).",
+        "translation": "Maka, tidakkah dia mengetahui (apa yang akan dialaminya) apabila dikeluarkan apa yang ada di dalam kubur",
+        "source": "QS. Al-'Adiyat: 9"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "وَحُصِّلَ مَا فِى الصُّدُوْرِۙ",
+        "latin": "Wa ḥuṣṣila mā fiṣ-ṣudūr(i).",
+        "translation": "dan ditampakkan apa yang tersimpan di dalam dada?",
+        "source": "QS. Al-'Adiyat: 10"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "اِنَّ رَبَّهُمْ بِهِمْ يَوْمَىِٕذٍ لَّخَبِيْرٌ ࣖ",
+        "latin": "Inna rabbahum bihim yauma'iżil lakhabīr(un).",
+        "translation": "Sesungguhnya Tuhan mereka pada hari itu benar-benar Maha Teliti terhadap (keadaan) mereka.",
+        "source": "QS. Al-'Adiyat: 11"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 10,
+    "notes": [
+      "Teks diambil otomatis dari equran.id (Kemenag RI), tidak ditulis AI."
+    ],
+    "humanCheck": [
+      "Cocokkan teks Arab & harakat dengan mushaf kamu.",
+      "Pastikan rentang ayat sesuai yang ingin dihafalkan."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Bismillāhir-raḥmānir-raḥīm(i).",
+      "background": "dawn",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "meaning": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Wal-‘ādiyāti ḍabḥā(n). ",
+      "background": "desert",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "وَالْعٰدِيٰتِ ضَبْحًاۙ ",
+        "latin": "Wal-‘ādiyāti ḍabḥā(n). ",
+        "meaning": "Demi kuda-kuda perang yang berlari kencang terengah-engah,"
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Fal-mūriyāti qadḥā(n).",
+      "background": "desert",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "فَالْمُوْرِيٰتِ قَدْحًاۙ",
+        "latin": "Fal-mūriyāti qadḥā(n).",
+        "meaning": "yang memercikkan bunga api (dengan entakan kakinya),"
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Fal-mugīrāti ṣubḥā(n).",
+      "background": "dawn",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "فَالْمُغِيْرٰتِ صُبْحًاۙ",
+        "latin": "Fal-mugīrāti ṣubḥā(n).",
+        "meaning": "yang menyerang (dengan tiba-tiba) pada waktu pagi"
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Fa'aṡarna bihī naq‘ā(n).",
+      "background": "desert",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "فَاَثَرْنَ بِهٖ نَقْعًاۙ",
+        "latin": "Fa'aṡarna bihī naq‘ā(n).",
+        "meaning": "sehingga menerbangkan debu,"
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Fawasaṭna bihī jam‘ā(n).",
+      "background": "desert",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "فَوَسَطْنَ بِهٖ جَمْعًاۙ",
+        "latin": "Fawasaṭna bihī jam‘ā(n).",
+        "meaning": "lalu menyerbu ke tengah-tengah kumpulan musuh,"
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Innal-insāna lirabbihī lakanūd(un).",
+      "background": "night-sky",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "اِنَّ الْاِنْسَانَ لِرَبِّهٖ لَكَنُوْدٌ ۚ",
+        "latin": "Innal-insāna lirabbihī lakanūd(un).",
+        "meaning": "sesungguhnya manusia itu sangatlah ingkar kepada Tuhannya."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Wa innahū ‘alā żālika lasyahīd(un).",
+      "background": "night-sky",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "وَاِنَّهٗ عَلٰى ذٰلِكَ لَشَهِيْدٌۚ",
+        "latin": "Wa innahū ‘alā żālika lasyahīd(un).",
+        "meaning": "Sesungguhnya dia benar-benar menjadi saksi atas hal itu (keingkarannya)."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Wa innahū liḥubbil-khairi lasyadīd(un).",
+      "background": "market",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "وَاِنَّهٗ لِحُبِّ الْخَيْرِ لَشَدِيْدٌ ۗ",
+        "latin": "Wa innahū liḥubbil-khairi lasyadīd(un).",
+        "meaning": "Sesungguhnya cintanya pada harta benar-benar berlebihan."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Afalā ya‘lamu iżā bu‘ṡira mā fil-qubūr(i).",
+      "background": "night-sky",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "۞ اَفَلَا يَعْلَمُ اِذَا بُعْثِرَ مَا فِى الْقُبُوْرِۙ",
+        "latin": "Afalā ya‘lamu iżā bu‘ṡira mā fil-qubūr(i).",
+        "meaning": "Maka, tidakkah dia mengetahui (apa yang akan dialaminya) apabila dikeluarkan apa yang ada di dalam kubur"
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Wa ḥuṣṣila mā fiṣ-ṣudūr(i).",
+      "background": "night-sky",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "وَحُصِّلَ مَا فِى الصُّدُوْرِۙ",
+        "latin": "Wa ḥuṣṣila mā fiṣ-ṣudūr(i).",
+        "meaning": "dan ditampakkan apa yang tersimpan di dalam dada?"
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Inna rabbahum bihim yauma'iżil lakhabīr(un).",
+      "background": "night-sky",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "اِنَّ رَبَّهُمْ بِهِمْ يَوْمَىِٕذٍ لَّخَبِيْرٌ ࣖ",
+        "latin": "Inna rabbahum bihim yauma'iżil lakhabīr(un).",
+        "meaning": "Sesungguhnya Tuhan mereka pada hari itu benar-benar Maha Teliti terhadap (keadaan) mereka."
+      }
+    }
+  ],
+  "metadata": {
+    "title": "Hafalan Surat Al-'Adiyat untuk Anak | Kuda yang Berlari Kencang",
+    "description": "Hafalan Surat Al-'Adiyat untuk anak, 11 ayat, dibacakan pelan ayat demi ayat. Yuk, adik-adik menghafal juz 30 bersama Mamas dan Ibu!\n\nAl-'Adiyat artinya \"Kuda yang Berlari Kencang\". Surat ke-100 ini termasuk surat Makkiyah. Di awal surat, Allah bersumpah dengan kuda yang berlari kencang sampai terengah-engah dan menerbangkan debu. Setelah itu, Allah mengingatkan manusia supaya pandai bersyukur dan tidak terlalu cinta harta. Allah Maha Mengetahui semua isi hati kita.\n\nPelajaran hari ini:\n• Bersyukur kepada Allah atas semua nikmat-Nya.\n• Tidak berlebihan mencintai harta dan mainan.\n• Allah Maha Teliti, jadi kita berbuat baik walau tidak ada yang melihat.\n\nDalil:\n\"Sungguh, manusia itu sangat ingkar, (tidak bersyukur) kepada Tuhannya.\" (QS. Al-'Adiyat: 6)\n\"Dan sesungguhnya cintanya kepada harta benar-benar berlebihan.\" (QS. Al-'Adiyat: 8)\nRasulullah ﷺ bersabda: \"Sebaik-baik kalian adalah yang belajar Al-Qur'an dan mengajarkannya.\" (HR. al-Bukhari no. 5027)\n\nTeks Arab dan terjemah: Kemenag RI (via equran.id).\n\nAyah dan Bunda, temani si kecil menirukan tiap ayat. Ulangi sedikit demi sedikit setiap hari, misalnya 2–3 ayat sebelum tidur. Hafalan surat pendek lainnya juga ada di channel Tasnie Office.\n\n#HafalanSuratPendek #CeritaIslamiAnak #Juz30",
+    "tags": [
+      "hafalan surat al adiyat",
+      "surat al adiyat untuk anak",
+      "hafalan surat al adiyat anak",
+      "al adiyat 11 ayat",
+      "surat al adiyat dan artinya",
+      "hafalan juz 30 anak",
+      "hafalan surat pendek anak",
+      "murojaah juz amma anak",
+      "belajar mengaji anak",
+      "cerita islami anak",
+      "video islami anak",
+      "belajar al quran untuk anak",
+      "tasnie office"
+    ],
+    "thumbnailText": "Al-'Adiyat"
+  },
+  "recordingMode": "sequential",
+  "audioParts": [
+    "audio/hafalan-surat-al-adiyat-51c2-mxpmt0be-1.mp3"
+  ],
+  "audioFile": "audio/hafalan-surat-al-adiyat-51c2-mxpmt0be-1.mp3",
+  "render": {
+    "video": "hafalan-surat-al-adiyat-51c2.mp4",
+    "thumbnail": "hafalan-surat-al-adiyat-51c2.png",
+    "scenes": [
+      {
+        "start": 5,
+        "duration": 6
+      },
+      {
+        "start": 11,
+        "duration": 3
+      },
+      {
+        "start": 14,
+        "duration": 4
+      },
+      {
+        "start": 18,
+        "duration": 4
+      },
+      {
+        "start": 22,
+        "duration": 4
+      },
+      {
+        "start": 26,
+        "duration": 4
+      },
+      {
+        "start": 30,
+        "duration": 10
+      },
+      {
+        "start": 40,
+        "duration": 8
+      },
+      {
+        "start": 48,
+        "duration": 9
+      },
+      {
+        "start": 57,
+        "duration": 9
+      },
+      {
+        "start": 66,
+        "duration": 6
+      },
+      {
+        "start": 72,
+        "duration": 18.166666666666668
+      }
+    ],
+    "time": "2026-12-16T04:36:17.336Z"
+  },
+  "selectedSchedule": "2026-12-17T09:00:00.000Z",
+  "youtube": {
+    "videoId": "UUsND2yTIOo",
+    "url": "https://www.youtube.com/watch?v=UUsND2yTIOo",
+    "publishTime": "2026-12-17T09:00:00.000Z",
+    "playlist": {
+      "name": "Hafalan",
+      "id": "PLQpeKIzmWSxQ"
+    }
+  },
+  "facebook": {
+    "videoId": "1151861564494764",
+    "url": "https://www.facebook.com/1383005048238430/videos/1151861564494764",
+    "kind": "video",
+    "publishTime": "2026-12-17T09:00:00.000Z",
+    "pageId": "1383005048238430"
+  }
+}
