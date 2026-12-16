@@ -56,3 +56,10 @@ describe('audibleSeconds', () => {
     expect(audibleSeconds([[0, 0.0001, 0]], SAMPLE_RATE)).toBe(0);
   });
 });
+
+describe('closing of a standard video', () => {
+  it('lasts long enough for a YouTube end screen (at least 5 seconds)', () => {
+    const YOUTUBE_END_SCREEN_MIN_SECONDS = 5;
+    expect(introOutroFrames('standard').outro).toBeGreaterThanOrEqual(YOUTUBE_END_SCREEN_MIN_SECONDS * FPS);
+  });
+});

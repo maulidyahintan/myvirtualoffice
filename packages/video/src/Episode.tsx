@@ -58,6 +58,8 @@ const Panggung: React.FC<{ children: React.ReactNode; zoom?: number }> = ({ chil
 /** Posisi karakter di intro/outro: [kiri, tinggi] per karakter, beda untuk 16:9 dan 9:16. */
 const SUSUNAN = {
   standard: { mother: [560, 640], mamas: [980, 440], mochi: [1280, 260] },
+  // closing of a standard video: the family moves left, the right side is kept for the YouTube end screen
+  standardEndScreen: { mother: [90, 600], mamas: [430, 420], mochi: [690, 250] },
   short: { mother: [690, 520], mamas: [960, 360], mochi: [1120, 200] },
 } as const;
 
@@ -183,13 +185,63 @@ const CheerStars: React.FC = () => {
   );
 };
 
+/** Where the owner places the YouTube end screen: two videos and the subscribe button (1920×1080). */
+const END_SCREEN_VIDEO_SLOTS = [
+  { left: 1060, top: 300 },
+  { left: 1060, top: 640 },
+] as const;
+const END_SCREEN_VIDEO_SIZE = { width: 620, height: 300 };
+
+/** Frames for the end screen: they look like part of the picture even before the owner fills them in. */
+const EndScreenFrames: React.FC<{ appear: number }> = ({ appear }) => (
+  <AbsoluteFill style={{ opacity: appear }}>
+    {/* a calm panel behind the end screen, so the sky (moon, stars) does not run through it */}
+    <div style={{ position: 'absolute', left: 1020, top: 170, width: 880, height: 820, borderRadius: 44, background: 'rgba(16,20,52,0.82)' }} />
+    <div style={{ position: 'absolute', left: 1060, top: 200, width: 620, textAlign: 'center', fontFamily: textFont, fontWeight: 800, fontSize: 48, color: '#FFF3C4' }}>
+      Tonton juga 👇
+    </div>
+    {END_SCREEN_VIDEO_SLOTS.map((slot, i) => (
+      <div
+        key={i}
+        style={{
+          position: 'absolute',
+          ...slot,
+          ...END_SCREEN_VIDEO_SIZE,
+          borderRadius: 28,
+          border: `5px solid ${warna.emas}`,
+          background: 'rgba(255,255,255,0.08)',
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'center',
+          fontSize: 90,
+          color: 'rgba(255,243,196,0.5)',
+        }}
+      >
+        ▶
+      </div>
+    ))}
+    <div
+      style={{
+        position: 'absolute',
+        left: 1720,
+        top: 470,
+        width: 150,
+        height: 150,
+        borderRadius: 999,
+        border: `5px solid ${warna.emas}`,
+        background: 'rgba(255,255,255,0.08)',
+      }}
+    />
+  </AbsoluteFill>
+);
+
 const Outro: React.FC<{ cheer?: { title: string; subtitle: string } }> = ({ cheer }) => {
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
   const vertikal = height > width;
   const a = interpolate(frame, [0, 15], [0, 1], { extrapolateRight: 'clamp' });
   const s = spring({ frame: frame - 8, fps, config: { damping: 8, stiffness: 120 } });
-  const susun = SUSUNAN[vertikal ? 'short' : 'standard'];
+  const susun = SUSUNAN[vertikal ? 'short' : 'standardEndScreen'];
   return (
     <AbsoluteFill style={{ opacity: a }}>
       <Panggung>
@@ -203,10 +255,12 @@ const Outro: React.FC<{ cheer?: { title: string; subtitle: string } }> = ({ chee
         <div style={{ position: 'absolute', left: susun.mochi[0], top: 980 - susun.mochi[1] }}>
           <CharacterFigure id="mochi" expression="happy" bicara={false} tinggi={susun.mochi[1]} offset={40} masuk="ada" />
         </div>
-        <ExpressionEffect expression="happy" x={vertikal ? 1000 : 1080} y={520} />
+        <ExpressionEffect expression="happy" x={vertikal ? 1000 : 560} y={520} />
       </Panggung>
       {cheer ? <CheerStars /> : null}
-      <AbsoluteFill style={{ alignItems: 'center', paddingTop: vertikal ? 260 : 130 }}>
+      {vertikal ? null : <EndScreenFrames appear={Math.min(1, s)} />}
+      {/* in a standard video the text stays on the left half, clear of the end screen */}
+      <AbsoluteFill style={{ alignItems: 'center', paddingTop: vertikal ? 260 : 110, paddingRight: vertikal ? 0 : 880 }}>
         <div style={{ fontFamily: titleFont, fontWeight: 700, fontSize: 96, color: '#FFF3C4', transform: `scale(${s}) rotate(${Math.sin(frame / 14) * 2}deg)` }}>
           {cheer ? cheer.title : 'Sampai jumpa!'}
         </div>

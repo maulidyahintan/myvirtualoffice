@@ -307,7 +307,8 @@ export const INTRO_MUSIC_GAIN = 1.625;
 
 export const FORMAT_SPEC = {
   // the opening stays short (at most 5 s, longer intro music fades out) so children reach the story quickly
-  standard: { width: 1920, height: 1080, introSeconds: 3, outroSeconds: 4, maxIntroSeconds: 5, maxOutroSeconds: 12 },
+  // the closing is long enough for a YouTube end screen (5–20 s), so the owner can point to the next video
+  standard: { width: 1920, height: 1080, introSeconds: 3, outroSeconds: 8, maxIntroSeconds: 5, maxOutroSeconds: 12 },
   // a Short has no opening card: viewers decide in the first 3 s whether to swipe, so it opens on the hook itself
   short: { width: 1080, height: 1920, introSeconds: 0, outroSeconds: 2, maxIntroSeconds: 0, maxOutroSeconds: 4 },
 } as const;
