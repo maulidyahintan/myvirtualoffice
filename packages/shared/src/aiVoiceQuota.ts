@@ -83,13 +83,24 @@ export function quotaResetText(now: Date, timeZone: string): string {
   return `${sameDay ? 'hari ini' : 'besok'} pukul ${time} (${formatWait(now, reset)} lagi)`;
 }
 
-const usageFile = () => path.join(paths.data(), 'suara-ai.json');
+/**
+ * A Google AI Studio key with its own free quota: the children's channel and tasnie.journey use different
+ * projects, so one running out never stops the other.
+ */
+export type AiVoiceAccount = 'channel' | 'journey';
+
+/** The environment variable holding each account's API key. */
+export const AI_VOICE_KEY_ENV: Record<AiVoiceAccount, string> = { channel: 'GEMINI_API_KEY', journey: 'GEMINI_API_KEY_JOURNEY' };
+
+const USAGE_FILE: Record<AiVoiceAccount, string> = { channel: 'suara-ai.json', journey: 'suara-ai-journey.json' };
+
+const usageFile = (account: AiVoiceAccount) => path.join(paths.data(), USAGE_FILE[account]);
 
 /** Today's AI voice usage; a file from an earlier quota day counts as a fresh day (the model is kept). */
-export function aiVoiceUsage(now = new Date()): AiVoiceUsage {
+export function aiVoiceUsage(now = new Date(), account: AiVoiceAccount = 'channel'): AiVoiceUsage {
   const today = quotaDay(now);
   try {
-    const usage = JSON.parse(fs.readFileSync(usageFile(), 'utf8')) as AiVoiceUsage;
+    const usage = JSON.parse(fs.readFileSync(usageFile(account), 'utf8')) as AiVoiceUsage;
     // a new quota day starts fresh: every model has its quota again, so none is remembered as the one in use
     return usage.date === today ? usage : { date: today, requests: 0, characters: 0 };
   } catch {
@@ -98,6 +109,6 @@ export function aiVoiceUsage(now = new Date()): AiVoiceUsage {
   }
 }
 
-export function saveAiVoiceUsage(usage: AiVoiceUsage): void {
-  writeJsonAtomic(usageFile(), usage);
+export function saveAiVoiceUsage(usage: AiVoiceUsage, account: AiVoiceAccount = 'channel'): void {
+  writeJsonAtomic(usageFile(account), usage);
 }

@@ -4,6 +4,17 @@
 // unit-tested and free of Node APIs so the video package can use them; the store is in journeyStore.ts.
 export const JOURNEY_HANDLE = '@tasnie.journey';
 
+/** Gemini voice of tasnie.journey: soft, it exists on both free models so a post never changes voice. */
+export const JOURNEY_VOICE_NAME = 'Achernar';
+
+/** The calm adult woman's voice of every journey post. Never rushed: the reflection needs room to land. */
+export const JOURNEY_AI_VOICE = {
+  voiceFor: (): string => JOURNEY_VOICE_NAME,
+  style:
+    'Bacakan seperti seorang perempuan dewasa yang lembut, tenang, dan hangat, seperti sahabat yang sedang menguatkan ' +
+    'temannya yang lelah. Tempo pelan, tidak terburu-buru, beri jeda di setiap koma dan titik, tanpa nada menggurui',
+};
+
 export const JOURNEY_STATUSES = [
   'idea',
   'writing',
@@ -128,6 +139,8 @@ export interface JourneyPost {
   audio?: (string | null)[];
   /** Length of each beat's voice in seconds. */
   audioSeconds?: (number | null)[];
+  /** The Gemini model that spoke the post, so later beats keep the same voice. */
+  voiceModel?: string;
   /** Files in data/journey/<id>/. */
   files?: { reel?: string; slides?: string[]; carouselZip?: string };
   posted?: Partial<Record<JourneyPlatform, { at: string; url?: string }>>;

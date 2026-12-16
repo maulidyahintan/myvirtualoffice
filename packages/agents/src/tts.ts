@@ -1,7 +1,21 @@
 // Suara AI gratis: Gemini TTS lewat API key Google AI Studio. Dipakai dengan proyek TANPA akun penagihan,
 // jadi tidak pernah ada biaya — kalau jatah gratis habis, Google menolak (429) dan adegan sisanya
 // direkam sendiri oleh pemilik channel.
-import { AI_VOICE_MODELS, aiVoiceFor, aiVoicePrompt, aiVoiceModelLabel, aiVoiceModelOrder, aiVoiceUsage, loadConfig, quotaResetText, saveAiVoiceUsage, type Speaker } from '@kantor/shared';
+import {
+  AI_VOICE_KEY_ENV,
+  AI_VOICE_MODELS,
+  JOURNEY_AI_VOICE,
+  aiVoiceFor,
+  aiVoicePrompt,
+  aiVoiceModelLabel,
+  aiVoiceModelOrder,
+  aiVoiceUsage,
+  loadConfig,
+  quotaResetText,
+  saveAiVoiceUsage,
+  type AiVoiceAccount,
+  type Speaker,
+} from '@kantor/shared';
 
 const MODELS = AI_VOICE_MODELS;
 const SAMPLE_RATE = 24_000;
@@ -51,15 +65,42 @@ export interface SpokenVoice {
   model: string;
 }
 
+/** Who speaks: the Gemini voice on each model and the way of speaking. */
+export interface VoiceSpec {
+  voiceFor: (model: string) => string;
+  style: string;
+}
+
+interface SpeakOptions {
+  /** Keeps a video on the model its other AI voices came from (see `speak`). */
+  episodeModel?: string;
+  /** A mood on top of the usual style. */
+  tone?: string;
+  /** Which Google AI Studio key (and its own daily quota) speaks. */
+  account?: AiVoiceAccount;
+}
+
 /**
  * Speak one scene's narration in the speaker's voice as a WAV file. `episodeModel` keeps an episode on the
  * model its other AI voices came from: when that model is used up, it waits instead of switching voice.
  * `tone` is the scene's mood (e.g. "ketakutan") on top of the speaker's usual style.
  */
 export async function speak(text: string, speaker: Speaker, episodeModel?: string, tone?: string): Promise<SpokenVoice> {
-  const key = process.env.GEMINI_API_KEY?.trim();
-  if (!key) throw new AiVoiceUnavailable('GEMINI_API_KEY belum diisi di .env');
-  const usage = aiVoiceUsage();
+  const voice: VoiceSpec = { voiceFor: (model) => aiVoiceFor(speaker, model).voice, style: aiVoiceFor(speaker, AI_VOICE_MODELS[0]).style };
+  return speakAs(text, voice, { episodeModel, tone, account: 'channel' });
+}
+
+/** One tasnie.journey beat in its calm adult voice, on the journey's own key and quota. */
+export async function speakJourney(text: string, postModel?: string): Promise<SpokenVoice> {
+  return speakAs(text, JOURNEY_AI_VOICE, { episodeModel: postModel, account: 'journey' });
+}
+
+/** Speak `text` with `voice` on the account's key, trying the free models best first. */
+export async function speakAs(text: string, voice: VoiceSpec, { episodeModel, tone, account = 'channel' }: SpeakOptions = {}): Promise<SpokenVoice> {
+  const keyEnv = AI_VOICE_KEY_ENV[account];
+  const key = process.env[keyEnv]?.trim();
+  if (!key) throw new AiVoiceUnavailable(`${keyEnv} belum diisi di .env`);
+  const usage = aiVoiceUsage(new Date(), account);
   if (usage.exhaustedAt) throw new AiVoiceUnavailable(`Jatah suara AI gratis hari ini sudah habis; terisi lagi ${quotaResetText(new Date(), loadConfig().timeZone)}`);
 
   const forced = process.env.GEMINI_TTS_MODEL?.trim();
@@ -69,13 +110,13 @@ export async function speak(text: string, speaker: Speaker, episodeModel?: strin
       `Episode ini sudah memakai suara ${aiVoiceModelLabel(episodeModel)}, dan jatahnya habis hari ini; supaya suaranya tidak tercampur, lanjutkan setelah terisi lagi ${quotaResetText(new Date(), loadConfig().timeZone)}`,
     );
   }
-  const bodyFor = (model: string) => {
-    const { voice, style } = aiVoiceFor(speaker, model);
-    return JSON.stringify({
-      contents: [{ parts: [{ text: aiVoicePrompt(style, spoken(text), tone) }] }],
-      generationConfig: { responseModalities: ['AUDIO'], speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: voice } } } },
+  const bodyFor = (model: string) =>
+    JSON.stringify({
+      contents: [{ parts: [{ text: aiVoicePrompt(voice.style, spoken(text), tone) }] }],
+      generationConfig: { responseModalities: ['AUDIO'], speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: voice.voiceFor(model) } } } },
     });
-  };
+  const usageNow = () => aiVoiceUsage(new Date(), account);
+  const saveUsage = (next: Parameters<typeof saveAiVoiceUsage>[0]) => saveAiVoiceUsage(next, account);
 
   for (const model of models) {
     // per-minute limits are short waits; the daily limit means stop for today
@@ -93,9 +134,9 @@ export async function speak(text: string, speaker: Speaker, episodeModel?: strin
           if (attempt < NO_AUDIO_RETRIES) continue;
           throw new AiVoiceUnavailable(`Google tidak mengirim suara (sudah dicoba ${NO_AUDIO_RETRIES + 1} kali); coba lagi sebentar lagi, atau ubah sedikit kalimat adegannya`);
         }
-        const now = aiVoiceUsage();
+        const now = usageNow();
         const modelRequests = { ...now.modelRequests, [model]: (now.modelRequests?.[model] ?? 0) + 1 };
-        saveAiVoiceUsage({ ...now, model, modelRequests, requests: now.requests + 1, characters: now.characters + text.length });
+        saveUsage({ ...now, model, modelRequests, requests: now.requests + 1, characters: now.characters + text.length });
         return { audio: wav(Buffer.from(b64, 'base64')), model };
       }
       if (res.status === 404) break; // model not available for this key → try the next one
@@ -108,8 +149,8 @@ export async function speak(text: string, speaker: Speaker, episodeModel?: strin
         }
         if (perDay) {
           // this model is done for today; the next (older) model has its own free quota
-          const now = aiVoiceUsage();
-          saveAiVoiceUsage({ ...now, exhaustedModels: [...(now.exhaustedModels ?? []), model] });
+          const now = usageNow();
+          saveUsage({ ...now, exhaustedModels: [...(now.exhaustedModels ?? []), model] });
           break;
         }
         throw new AiVoiceUnavailable('Suara AI sedang dibatasi Google (terlalu banyak permintaan per menit); coba lagi sebentar lagi');
@@ -121,13 +162,13 @@ export async function speak(text: string, speaker: Speaker, episodeModel?: strin
       throw new Error(`Suara AI gagal (${res.status}): ${raw.slice(0, 200)}`);
     }
   }
-  const exhausted = aiVoiceUsage().exhaustedModels ?? [];
+  const exhausted = usageNow().exhaustedModels ?? [];
   if (episodeModel && exhausted.includes(episodeModel)) {
     throw new AiVoiceUnavailable(`Jatah suara ${aiVoiceModelLabel(episodeModel)} habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi ${quotaResetText(new Date(), loadConfig().timeZone)}`);
   }
   // only when every model is used up is the whole day done (one used-up model still leaves the other)
   if (MODELS.every((model) => exhausted.includes(model))) {
-    saveAiVoiceUsage({ ...aiVoiceUsage(), exhaustedAt: new Date().toISOString() });
+    saveUsage({ ...usageNow(), exhaustedAt: new Date().toISOString() });
     throw new AiVoiceUnavailable(`Jatah suara AI gratis hari ini sudah habis (±10 adegan per model per hari); terisi lagi ${quotaResetText(new Date(), loadConfig().timeZone)}`);
   }
   throw new AiVoiceUnavailable('Model suara AI tidak tersedia untuk API key ini');

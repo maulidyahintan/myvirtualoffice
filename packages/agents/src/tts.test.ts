@@ -1,0 +1,61 @@
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import { afterAll, afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+
+const root = fs.mkdtempSync(path.join(os.tmpdir(), 'kantor-tts-'));
+process.env.KANTOR_ROOT = root;
+fs.writeFileSync(path.join(root, 'kantor.config.json'), JSON.stringify({ timeZone: 'Asia/Jakarta' }));
+
+const { speak, speakJourney, AiVoiceUnavailable } = await import('./tts.ts');
+const { JOURNEY_VOICE_NAME } = await import('@kantor/shared');
+
+afterAll(() => fs.rmSync(root, { recursive: true, force: true }));
+
+const PCM_BYTES = 480;
+const audioAnswer = () => new Response(JSON.stringify({ candidates: [{ content: { parts: [{ inlineData: { data: Buffer.alloc(PCM_BYTES).toString('base64') } }] } }] }));
+const usage = (file: string) => JSON.parse(fs.readFileSync(path.join(root, 'data', file), 'utf8'));
+const fetchMock = vi.fn();
+
+beforeEach(() => {
+  vi.stubGlobal('fetch', fetchMock);
+  fetchMock.mockReset().mockImplementation(async () => audioAnswer());
+  vi.stubEnv('GEMINI_API_KEY', 'channel-key');
+  vi.stubEnv('GEMINI_API_KEY_JOURNEY', 'journey-key');
+  vi.stubEnv('GEMINI_TTS_MODEL', '');
+  fs.rmSync(path.join(root, 'data'), { recursive: true, force: true });
+  fs.mkdirSync(path.join(root, 'data'));
+});
+
+afterEach(() => {
+  vi.unstubAllGlobals();
+  vi.unstubAllEnvs();
+});
+
+describe('speakJourney', () => {
+  it("speaks with the journey's own key and voice, and counts on the journey's own quota", async () => {
+    const spoken = await speakJourney('Kalau hari ini kamu lelah');
+
+    const [, init] = fetchMock.mock.calls[0];
+    expect(init.headers['x-goog-api-key']).toBe('journey-key');
+    expect(JSON.parse(init.body).generationConfig.speechConfig.voiceConfig.prebuiltVoiceConfig.voiceName).toBe(JOURNEY_VOICE_NAME);
+    expect(spoken.audio.length).toBe(44 + PCM_BYTES);
+    expect(usage('suara-ai-journey.json').requests).toBe(1);
+    expect(fs.existsSync(path.join(root, 'data', 'suara-ai.json'))).toBe(false);
+  });
+
+  it('asks for the journey key when it is not set', async () => {
+    vi.stubEnv('GEMINI_API_KEY_JOURNEY', '');
+    await expect(speakJourney('teks')).rejects.toThrow(new AiVoiceUnavailable('GEMINI_API_KEY_JOURNEY belum diisi di .env'));
+  });
+});
+
+describe('speak', () => {
+  it("keeps the children's channel on its own key and quota", async () => {
+    await speak('Halo adik-adik', 'narrator');
+
+    expect(fetchMock.mock.calls[0][1].headers['x-goog-api-key']).toBe('channel-key');
+    expect(usage('suara-ai.json').requests).toBe(1);
+    expect(fs.existsSync(path.join(root, 'data', 'suara-ai-journey.json'))).toBe(false);
+  });
+});
