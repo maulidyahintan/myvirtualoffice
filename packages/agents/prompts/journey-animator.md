@@ -24,7 +24,8 @@ menggambar **objek metafora** tiap beat.
 - y 0–200: kosong (area antarmuka aplikasi).
 - Beat `verse`: ayat dan sumber di y ±220–520. Gambar di bawahnya (y 560–1260). Untuk beat lain, gambar boleh di
   y 300–1260.
-- y 1330–1700: **subtitle, jangan digambari**. y 1760–1800: handle. Di beat `cta`, y 1560–1800 berisi daftar
+- y 1270–1315: watermark @tasnie.journey (digambar sendiri oleh `lib.js`), **jangan digambari**.
+- y 1330–1700: **subtitle, jangan digambari**. Di beat `cta`, y 1560–1800 berisi daftar
   media sosial, jadi gambarnya cukup sampai y 1260.
 - Tanah, kalau ada, di sekitar y 1210.
 

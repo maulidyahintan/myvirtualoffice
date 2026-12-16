@@ -159,6 +159,22 @@ const fonts = [
   ['Naskh', 'noto-naskh-arabic-arabic-500-normal', '500', 'normal'],
 ];
 
+/**
+ * The handle as a quiet watermark in the empty band between the drawing and the subtitles: cutting it off would cut
+ * the words or the picture too, and app buttons and captions never cover it. Each beat it sits a little elsewhere
+ * and drifts slowly, so watermark removers that expect a fixed spot cannot erase it.
+ */
+const WATERMARK = { y: 1292, alpha: 0.42, size: 24, drift: 26, spots: [0, -150, 120, -70, 160, -130, 60] };
+function watermark(g, index, t) {
+  const x = W / 2 + WATERMARK.spots[index % WATERMARK.spots.length] + Math.sin(t * 0.35 + index) * WATERMARK.drift;
+  g.save();
+  g.globalAlpha = WATERMARK.alpha; g.textAlign = 'center'; g.textBaseline = 'middle'; g.direction = 'ltr';
+  g.letterSpacing = '1px'; g.font = `500 ${WATERMARK.size}px Jakarta`; g.fillStyle = C.cream;
+  g.shadowColor = 'rgba(16,18,38,0.5)'; g.shadowBlur = 6;
+  g.fillText('@tasnie.journey', x, WATERMARK.y);
+  g.restore();
+}
+
 /** Spacing of the follow list (px at scale 1). */
 const SOCIAL_ROW_PX = 92, SOCIAL_NAME_OFFSET_PX = 36, SOCIAL_CARD_PAD_PX = 34, SOCIAL_CARD_WIDTH_PX = 520;
 
@@ -203,9 +219,7 @@ export function run(index, draw) {
     g.save(); g.globalAlpha = fadeOut; subtitle(g, t, beat); g.restore();
     g.fillStyle = C.gold; g.globalAlpha = 0.85; g.fillRect(0, 0, (W * global) / VIDEO_TOTAL, 6); g.globalAlpha = 1;
     if (beat.kind === 'cta') socials(g, outCubic(prog(t, 0.4, 1.2)), 1580);
-    else {
-      g.font = '500 26px Jakarta'; g.textAlign = 'center'; g.fillStyle = 'rgba(247,241,230,0.7)'; g.fillText('@tasnie.journey', W / 2, 1780);
-    }
+    else watermark(g, index, t);
     g.textAlign = 'start';
   };
   window.TOTAL = beat.total;
@@ -279,7 +293,8 @@ export function runSlide(slide, draw) {
     g.restore();
     if (slide.kind === 'cta') socials(g, 1, y + 24, 0.8);
     g.font = '500 24px Jakarta'; g.textAlign = 'center'; g.fillStyle = 'rgba(247,241,230,0.7)'; g.direction = 'ltr';
-    if (slide.kind !== 'cta') g.fillText(slide.handle, SLIDE_W / 2, 1290);
+    // the watermark sits between the drawing and the words, where cropping it would cut the slide's content
+    if (slide.kind !== 'cta') { g.globalAlpha = 0.42; g.textBaseline = 'middle'; g.fillText(slide.handle, SLIDE_W / 2, (SLIDE_ART.bottom + SLIDE_TEXT.top) / 2); g.globalAlpha = 1; g.textBaseline = 'alphabetic'; }
     g.textAlign = 'right'; g.fillText(`${slide.position}/${slide.total}`, SLIDE_W - 48, 84);
     g.textAlign = 'start';
   };

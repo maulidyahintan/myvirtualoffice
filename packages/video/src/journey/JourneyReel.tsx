@@ -24,6 +24,8 @@ const PHRASE_FADE_FRAMES = 5;
 const RISE_PX = 18;
 const SIDE_MARGIN_PX = 80;
 const PROGRESS_BAR_PX = 6;
+const WATERMARK_TOP_PX = 1276;
+const WATERMARK_OPACITY = 0.42;
 const SUBTITLE_SIZE_PX = 48;
 const HOOK_SUBTITLE_SIZE_PX = 58;
 /** Words not yet spoken stay readable but dim, so the eye follows the voice. */
@@ -140,7 +142,8 @@ export const JourneyReel: React.FC<JourneyReelProps> = ({ beats, seconds, phrase
           <JourneySocials />
         </div>
       ) : (
-        <div style={{ position: 'absolute', bottom: 150, width: '100%', textAlign: 'center', fontFamily: journeySans, fontWeight: 500, fontSize: 26, color: journeyColors.muted, letterSpacing: 1 }}>
+        // quiet watermark in the middle band, where cropping it would cut the words too (as in the Motlab reels)
+        <div style={{ position: 'absolute', top: WATERMARK_TOP_PX, width: '100%', textAlign: 'center', fontFamily: journeySans, fontWeight: 500, fontSize: 24, color: journeyColors.cream, opacity: WATERMARK_OPACITY, letterSpacing: 1 }}>
           {handle}
         </div>
       )}
