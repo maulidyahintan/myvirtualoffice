@@ -6,8 +6,21 @@ import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import { bundle } from '@remotion/bundler';
 import { renderMedia, renderStill, selectComposition } from '@remotion/renderer';
-import { FPS, JOURNEY_HANDLE, getJourneyPost, journeyFilesDir, paths, reelTimeline, setJourneyStatus, updateJourneyPost, type JourneyPost } from '@kantor/shared';
+import {
+  FPS,
+  JOURNEY_HANDLE,
+  getJourneyPost,
+  journeyFilesDir,
+  paths,
+  reelTimeline,
+  setJourneyStatus,
+  subtitlePhrases,
+  updateJourneyPost,
+  type JourneyPost,
+  type SubtitlePhrase,
+} from '@kantor/shared';
 import { ffmpeg } from './render.ts';
+import { SILENCE_FILTER, parseSilences } from './speechPauses.ts';
 
 const run = promisify(execFile);
 
@@ -79,9 +92,26 @@ export function placedVoices(post: JourneyPost, dir: string): PlacedVoice[] {
 /** File name of one carousel slide (1-based). */
 export const slideFile = (position: number) => `slide-${String(position).padStart(2, '0')}.jpg`;
 
+/** Subtitle lines of every beat, timed to the pauses found in its voice. */
+async function beatPhrases(post: JourneyPost, dir: string): Promise<SubtitlePhrase[][]> {
+  const beats = post.script!.beats;
+  const phrases: SubtitlePhrase[][] = [];
+  for (const [i, beat] of beats.entries()) {
+    const file = post.audio?.[i];
+    const seconds = post.audioSeconds?.[i];
+    if (!file || !seconds) {
+      phrases.push([]);
+      continue;
+    }
+    const log = await ffmpeg(['-hide_banner', '-i', path.join(dir, file), '-af', SILENCE_FILTER, '-f', 'null', '-']);
+    phrases.push(subtitlePhrases(beat.narration, parseSilences(log), seconds));
+  }
+  return phrases;
+}
+
 async function renderReel(post: JourneyPost, dir: string): Promise<void> {
   const url = await videoBundle();
-  const inputProps = { beats: post.script!.beats, seconds: post.audioSeconds ?? [], handle: JOURNEY_HANDLE };
+  const inputProps = { beats: post.script!.beats, seconds: post.audioSeconds ?? [], phrases: await beatPhrases(post, dir), handle: JOURNEY_HANDLE };
   const composition = await selectComposition({ serveUrl: url, id: 'JourneyReel', inputProps });
   const silent = path.join(dir, SILENT_REEL);
   await renderMedia({ composition, serveUrl: url, codec: 'h264', outputLocation: silent, inputProps, muted: true, overwrite: true });

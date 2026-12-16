@@ -2,6 +2,8 @@
 // channel. Each post is one script made into a 9:16 reel with a calm AI voice and a 4:5 carousel, posted by hand
 // on Instagram, TikTok, YouTube Shorts and Facebook from a ready-to-post package. The pure helpers are
 // unit-tested and free of Node APIs so the video package can use them; the store is in journeyStore.ts.
+import { alignChunks, type SpeechPause } from './speechAlignment.ts';
+
 export const JOURNEY_HANDLE = '@tasnie.journey';
 
 /** Gemini voice of tasnie.journey, chosen by the owner from samples (gentle; it exists on both free models). */
@@ -317,17 +319,59 @@ export function reelTimeline(beats: readonly Pick<JourneyBeat, 'narration'>[], s
   return { spans, totalFrames: end + Math.round(JOURNEY_END_HOLD_SECONDS * fps) };
 }
 
-/** How far (0..1) the voice of a beat is at `frame`, from the beat's start and its voice length in frames. */
-export function voiceShare(frame: number, span: BeatSpan, voiceFrames: number): number {
-  if (voiceFrames <= 0) return 1;
-  return Math.min(1, Math.max(0, (frame - span.from) / voiceFrames));
+/** One subtitle line of a beat: the words actually spoken, and when (seconds from the start of its voice). */
+export interface SubtitlePhrase {
+  text: string;
+  start: number;
+  end: number;
 }
 
-/** Words of the on-screen text shown at `share` (0..1) of the beat's voice: they appear as the voice goes. */
-export function revealedWords(text: string, share: number): number {
-  const total = wordCount(text);
-  if (share <= 0) return Math.min(1, total);
-  return Math.min(total, Math.max(1, Math.ceil(total * share)));
+/** A subtitle line shorter than this joins the next one, so the screen doesn't flicker word by word. */
+export const MIN_SUBTITLE_WORDS = 3;
+/** A longer line is cut in two, so it stays readable at a glance on a phone. */
+export const MAX_SUBTITLE_WORDS = 10;
+
+const splitWords = (text: string) => text.split(/\s+/).filter(Boolean);
+
+/** A line too long to read at a glance, cut into near-equal parts with the time shared by word count. */
+function splitLongPhrase(phrase: SubtitlePhrase): SubtitlePhrase[] {
+  const words = splitWords(phrase.text);
+  if (words.length <= MAX_SUBTITLE_WORDS) return [phrase];
+  const parts = Math.ceil(words.length / MAX_SUBTITLE_WORDS);
+  const size = Math.ceil(words.length / parts);
+  const secondsPerWord = (phrase.end - phrase.start) / words.length;
+  const result: SubtitlePhrase[] = [];
+  for (let i = 0; i < words.length; i += size) {
+    const chunk = words.slice(i, i + size);
+    result.push({ text: chunk.join(' '), start: phrase.start + i * secondsPerWord, end: phrase.start + (i + chunk.length) * secondsPerWord });
+  }
+  return result;
+}
+
+/**
+ * The subtitle lines of one beat, timed to its voice: the narration is cut at its punctuation and every cut is
+ * matched to a pause found in the recording (see alignChunks), very short lines join the next and long ones are
+ * split. Without pauses the lines are spread over the voice by word weight.
+ */
+export function subtitlePhrases(narration: string, pauses: readonly SpeechPause[], duration: number): SubtitlePhrase[] {
+  const aligned = alignChunks(narration, pauses, duration).map(({ chunk, start, end }) => ({ text: narration.slice(chunk.from, chunk.to), start, end }));
+  const joined: SubtitlePhrase[] = [];
+  let pending: SubtitlePhrase | undefined;
+  for (const phrase of aligned) {
+    const current: SubtitlePhrase = pending ? { text: `${pending.text} ${phrase.text}`, start: pending.start, end: phrase.end } : phrase;
+    pending = splitWords(current.text).length < MIN_SUBTITLE_WORDS ? current : undefined;
+    if (!pending) joined.push(current);
+  }
+  if (pending) {
+    const last = joined.pop();
+    joined.push(last ? { text: `${last.text} ${pending.text}`, start: last.start, end: pending.end } : pending);
+  }
+  return joined.flatMap(splitLongPhrase);
+}
+
+/** The subtitle line being spoken `seconds` into a beat's voice: the last one started (the first before any). */
+export function phraseAt(phrases: readonly SubtitlePhrase[], seconds: number): number {
+  return Math.max(0, phrases.findLastIndex((phrase) => phrase.start <= seconds));
 }
 
 // ---------------------------------------------------------------- daily & board

@@ -22,13 +22,13 @@ const {
   nextJourneyTheme,
   normalizeHashtag,
   platformCaption,
-  revealedWords,
   reelTimeline,
-  voiceShare,
   JOURNEY_BREATH_SECONDS,
   JOURNEY_END_HOLD_SECONDS,
   statusAfterPosting,
   journeyRetryCommand,
+  subtitlePhrases,
+  phraseAt,
 } = journey;
 type JourneyScript = import('./journey.ts').JourneyScript;
 type JourneyPost = import('./journey.ts').JourneyPost;
@@ -223,33 +223,51 @@ describe('reelTimeline', () => {
   });
 });
 
-describe('voiceShare', () => {
-  const span = { from: 100, frames: 80 };
-
-  it('runs from 0 at the start of the beat to 1 when its voice ends', () => {
-    expect(voiceShare(100, span, 60)).toBe(0);
-    expect(voiceShare(130, span, 60)).toBe(0.5);
-    expect(voiceShare(175, span, 60)).toBe(1);
-    expect(voiceShare(90, span, 60)).toBe(0);
+describe('subtitlePhrases', () => {
+  it('cuts the narration at its punctuation and times each line to the pauses in the voice', () => {
+    const narration = 'Kalau kamu capek banget, sampai kepikiran andai aku nggak ada, dengar ini baik-baik.';
+    const phrases = subtitlePhrases(narration, [{ start: 1.6, end: 1.9 }, { start: 4.2, end: 4.5 }], 6);
+    expect(phrases.map((p) => p.text)).toEqual(['Kalau kamu capek banget,', 'sampai kepikiran andai aku nggak ada,', 'dengar ini baik-baik.']);
+    expect(phrases[1].start).toBeCloseTo(1.9);
+    expect(phrases[2].start).toBeCloseTo(4.5);
+    expect(phrases[2].end).toBeCloseTo(6);
   });
 
-  it('shows everything at once for a beat without voice length', () => {
-    expect(voiceShare(100, span, 0)).toBe(1);
+  it('joins a line of one or two words to the next', () => {
+    const phrases = subtitlePhrases('Padahal, Allah mampu menjatuhkan kurmanya.', [{ start: 0.6, end: 0.9 }], 3);
+    expect(phrases.map((p) => p.text)).toEqual(['Padahal, Allah mampu menjatuhkan kurmanya.']);
+    expect(phrases[0].start).toBe(0);
+  });
+
+  it('joins a short last line to the line before it', () => {
+    const phrases = subtitlePhrases('Pilih satu langkah kecil hari ini, cukup.', [], 4);
+    expect(phrases.map((p) => p.text)).toEqual(['Pilih satu langkah kecil hari ini, cukup.']);
+  });
+
+  it('splits a long line into readable parts sharing its time', () => {
+    const narration = `${words(15)}.`;
+    const phrases = subtitlePhrases(narration, [], 7.5);
+    expect(phrases.map((p) => p.text.split(' ').length)).toEqual([8, 7]);
+    expect(phrases[1].start).toBeCloseTo(4);
+    expect(phrases[1].end).toBeCloseTo(7.5);
   });
 });
 
-describe('revealedWords', () => {
-  it('shows the first word as soon as the beat starts', () => {
-    expect(revealedWords('satu dua tiga empat', 0)).toBe(1);
+describe('phraseAt', () => {
+  const phrases = [
+    { text: 'a', start: 0, end: 1 },
+    { text: 'b', start: 1.4, end: 3 },
+  ];
+
+  it('is the last line that has started', () => {
+    expect(phraseAt(phrases, 0.5)).toBe(0);
+    expect(phraseAt(phrases, 1.2)).toBe(0);
+    expect(phraseAt(phrases, 2)).toBe(1);
+    expect(phraseAt(phrases, 9)).toBe(1);
   });
 
-  it('reveals words as the voice goes and never more than there are', () => {
-    expect(revealedWords('satu dua tiga empat', 0.5)).toBe(2);
-    expect(revealedWords('satu dua tiga empat', 2)).toBe(4);
-  });
-
-  it('shows nothing for empty text', () => {
-    expect(revealedWords('', 0.5)).toBe(0);
+  it('is the first line before anything is spoken', () => {
+    expect(phraseAt([{ text: 'a', start: 0.3, end: 1 }], 0)).toBe(0);
   });
 });
 
