@@ -1,0 +1,185 @@
+// Shared look of the tasnie.journey doodle cut: hand-drawn cream lines that "boil" a little (a new pose six times a
+// second, like animation drawn on paper), a sky that moves from night to dawn over the whole video, and subtitles
+// that light up word by word with the voice. Every scene page calls run(index, draw). Kept in the repo and copied into
+// every post's Motlab project; the animator agent writes only scenes.js against it.
+import { BEATS } from '../beats.js';
+
+export const W = 1080, H = 1920;
+export const C = {
+  night: '#1B2140', dusk: '#46385E', dawn: '#B97E7A', glow: '#F1CFA0', cream: '#F7F1E6', gold: '#D9B26F', dim: 'rgba(247,241,230,0.36)', rose: '#E09A8C',
+};
+export const clamp = (v, lo = 0, hi = 1) => Math.min(hi, Math.max(lo, v));
+export const lerp = (a, b, k) => a + (b - a) * k;
+export const prog = (t, a, b) => clamp((t - a) / (b - a));
+export const outCubic = (k) => 1 - (1 - clamp(k)) ** 3;
+export const inOutCubic = (k) => ((k = clamp(k)), k < 0.5 ? 4 * k ** 3 : 1 - (2 - 2 * k) ** 3 / 2);
+export const outBack = (k) => ((k = clamp(k) - 1), 1 + 2.70158 * k ** 3 + 1.70158 * k ** 2);
+export const inOutSine = (k) => -(Math.cos(Math.PI * clamp(k)) - 1) / 2;
+const hash = (n) => { const s = Math.sin(n * 91.345) * 24634.6345; return s - Math.floor(s); };
+
+const POSES_PER_SECOND = 6;
+const WOBBLE_PX = 2.2;
+let pose = 0;
+/** A point nudged by the current pose, so lines tremble like a drawing redrawn each pose. */
+export const wob = (x, y, seed) => [x + (hash(seed * 13.1 + pose * 7.7) - 0.5) * 2 * WOBBLE_PX, y + (hash(seed * 5.3 + pose * 3.1) - 0.5) * 2 * WOBBLE_PX];
+
+/** Points along a cubic Bézier. */
+export function bezier(p0, p1, p2, p3, n = 24) {
+  const pts = [];
+  for (let i = 0; i <= n; i++) {
+    const k = i / n, a = (1 - k) ** 3, b = 3 * (1 - k) ** 2 * k, c = 3 * (1 - k) * k ** 2, d = k ** 3;
+    pts.push([a * p0[0] + b * p1[0] + c * p2[0] + d * p3[0], a * p0[1] + b * p1[1] + c * p2[1] + d * p3[1]]);
+  }
+  return pts;
+}
+/** Points around an ellipse (from angle a0 to a1). */
+export function ellipse(cx, cy, rx, ry, a0 = 0, a1 = Math.PI * 2, n = 40) {
+  return Array.from({ length: n + 1 }, (_, i) => { const a = lerp(a0, a1, i / n); return [cx + Math.cos(a) * rx, cy + Math.sin(a) * ry]; });
+}
+export const rect = (x, y, w, h) => [[x, y], [x + w, y], [x + w, y + h], [x, y + h], [x, y]];
+
+/** Draw the first `k` (0..1, by length) of a hand-drawn line through `pts`. */
+export function line(g, pts, k = 1, { color = C.cream, width = 6, seed = 1, fill = null, alpha = 1 } = {}) {
+  if (k <= 0 || pts.length < 2) return;
+  const lens = [0];
+  for (let i = 1; i < pts.length; i++) lens.push(lens[i - 1] + Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]));
+  const stop = lens.at(-1) * clamp(k);
+  g.save();
+  g.globalAlpha *= alpha;
+  g.beginPath();
+  g.moveTo(...wob(pts[0][0], pts[0][1], seed));
+  for (let i = 1; i < pts.length; i++) {
+    if (lens[i] <= stop) { g.lineTo(...wob(pts[i][0], pts[i][1], seed + i)); continue; }
+    const f = (stop - lens[i - 1]) / (lens[i] - lens[i - 1] || 1);
+    g.lineTo(...wob(lerp(pts[i - 1][0], pts[i][0], f), lerp(pts[i - 1][1], pts[i][1], f), seed + i));
+    break;
+  }
+  if (fill && k >= 1) { g.fillStyle = fill; g.fill(); }
+  g.strokeStyle = color; g.lineWidth = width; g.lineCap = 'round'; g.lineJoin = 'round';
+  g.stroke();
+  g.restore();
+}
+
+/** A soft round glow. */
+export function glow(g, x, y, r, color = C.glow, alpha = 0.5) {
+  const grad = g.createRadialGradient(x, y, 0, x, y, r);
+  grad.addColorStop(0, color); grad.addColorStop(1, 'rgba(0,0,0,0)');
+  g.save(); g.globalAlpha *= alpha; g.fillStyle = grad; g.fillRect(x - r, y - r, r * 2, r * 2); g.restore();
+}
+
+const mix = (a, b, k) => { const p = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16)); const x = p(a), y = p(b); return `rgb(${x.map((v, i) => Math.round(lerp(v, y[i], k))).join(',')})`; };
+
+/** Night sky that warms toward dawn over the whole video (`k` 0..1), with stars that fade as it lightens. */
+function sky(g, k, t) {
+  const top = k < 0.6 ? mix(C.night, C.dusk, k / 0.6) : mix(C.dusk, '#7A5C7E', (k - 0.6) / 0.4);
+  const bottom = k < 0.5 ? mix(C.dusk, C.dawn, k / 0.5) : mix(C.dawn, '#E8B48E', (k - 0.5) / 0.5);
+  const grad = g.createLinearGradient(0, 0, 0, H);
+  grad.addColorStop(0, top); grad.addColorStop(1, bottom);
+  g.fillStyle = grad; g.fillRect(0, 0, W, H);
+  glow(g, W / 2, H * 1.05, 900, C.glow, 0.25 + 0.35 * k);
+  for (let i = 0; i < 46; i++) {
+    const twinkle = 0.5 + 0.5 * Math.sin(t * 1.3 + i * 2.1);
+    g.fillStyle = `rgba(247,241,230,${(0.55 - 0.5 * k) * twinkle})`;
+    g.beginPath(); g.arc(hash(i) * W, hash(i + 99) * H * 0.55, 1.5 + hash(i + 7) * 2.2, 0, Math.PI * 2); g.fill();
+  }
+}
+
+/** When word `w` of subtitle line `p` of a beat is spoken (seconds into the scene). */
+export function wordTime(beat, p, w) {
+  const ph = beat.phrases[p];
+  const n = ph.text.split(/\s+/).length;
+  return ph.start + ((ph.end - ph.start) * w) / n;
+}
+
+function wrap(g, words, maxWidth) {
+  const lines = [[]];
+  for (const word of words) {
+    const test = [...lines.at(-1), word].join(' ');
+    if (g.measureText(test).width > maxWidth && lines.at(-1).length) lines.push([word]);
+    else lines.at(-1).push(word);
+  }
+  return lines;
+}
+
+const SUBTITLE_Y = 1430;
+/** The line being spoken, each word lit as it is said and the rest dim, rising in when it starts. */
+function subtitle(g, t, beat) {
+  const phrases = beat.phrases;
+  const i = Math.max(0, phrases.findLastIndex((p) => p.start <= t));
+  const p = phrases[i];
+  const words = p.text.split(/\s+/);
+  const lit = Math.max(1, Math.ceil(words.length * clamp((t - p.start) / (p.end - p.start))));
+  const enter = i === 0 ? 1 : outCubic(prog(t, p.start, p.start + 0.2));
+  const size = beat.kind === 'hook' ? 74 : 62;
+  g.save();
+  g.font = `${beat.kind === 'hook' ? 700 : 500} ${size}px Lora`;
+  g.textBaseline = 'middle';
+  g.shadowColor = 'rgba(16,18,38,0.65)'; g.shadowBlur = 18;
+  const lines = wrap(g, words, W - 160);
+  const space = g.measureText(' ').width;
+  let index = 0;
+  lines.forEach((ln, row) => {
+    const width = g.measureText(ln.join(' ')).width;
+    let x = (W - width) / 2;
+    const y = SUBTITLE_Y + row * size * 1.32 + (1 - enter) * 18;
+    for (const word of ln) {
+      g.globalAlpha = enter * (index < lit ? 1 : 0.38);
+      g.fillStyle = C.cream; g.fillText(word, x, y);
+      x += g.measureText(word).width + space; index++;
+    }
+  });
+  g.restore();
+}
+
+/** Arabic verse and its source above the picture, for verse beats. */
+export function verse(g, beat, alpha, y = 250) {
+  if (!beat.arabic) return;
+  g.save();
+  g.globalAlpha = alpha; g.textAlign = 'center'; g.direction = 'rtl'; g.fillStyle = C.cream;
+  g.shadowColor = 'rgba(16,18,38,0.6)'; g.shadowBlur = 14;
+  g.font = '500 50px Naskh';
+  const lines = wrap(g, beat.arabic.split(/\s+/), W - 180);
+  lines.forEach((ln, row) => g.fillText(ln.join(' '), W / 2, y + row * 88));
+  g.direction = 'ltr'; g.font = '700 32px Jakarta'; g.fillStyle = C.gold;
+  if (beat.source) g.fillText(beat.source, W / 2, y + lines.length * 88 + 10);
+  g.restore();
+}
+
+const offsets = BEATS.map((_, i) => BEATS.slice(0, i).reduce((s, b) => s + b.total, 0));
+const VIDEO_TOTAL = BEATS.reduce((s, b) => s + b.total, 0);
+const fonts = [
+  ['Lora', 'lora-latin-500-normal', '500', 'normal'], ['Lora', 'lora-latin-700-normal', '700', 'normal'],
+  ['Jakarta', 'plus-jakarta-sans-latin-700-normal', '700', 'normal'], ['Jakarta', 'plus-jakarta-sans-latin-500-normal', '500', 'normal'],
+  ['Naskh', 'noto-naskh-arabic-arabic-500-normal', '500', 'normal'],
+];
+
+/** Wire scene `index` to the page contract; `draw(g, t, beat)` paints its picture over the sky. */
+export function run(index, draw) {
+  const beat = BEATS[index];
+  if (!beat) throw new Error(`Beat ${index + 1} tidak ada di beats.js`);
+  if (typeof draw !== 'function') throw new Error(`SCENES[${index}] belum ada: tulis satu fungsi gambar untuk setiap beat`);
+  const params = new URLSearchParams(location.search), SCALE = parseFloat(params.get('scale') || '1');
+  const cv = document.querySelector('#c'), ctx = cv.getContext('2d');
+  cv.width = Math.round(W * SCALE); cv.height = Math.round(H * SCALE);
+  const render = (t) => {
+    pose = Math.floor(t * POSES_PER_SECOND + 1e-6) + index * 100;
+    const g = ctx;
+    g.setTransform(SCALE, 0, 0, SCALE, 0, 0);
+    const global = offsets[index] + t;
+    sky(g, global / VIDEO_TOTAL, global);
+    const fadeIn = outCubic(prog(t, 0, 0.35));
+    const fadeOut = index === BEATS.length - 1 ? 1 : 1 - prog(t, beat.total - 0.3, beat.total);
+    g.save(); g.globalAlpha = fadeIn * fadeOut; draw(g, t, beat); g.restore();
+    g.save(); g.globalAlpha = fadeOut; subtitle(g, t, beat); g.restore();
+    g.fillStyle = C.gold; g.globalAlpha = 0.85; g.fillRect(0, 0, (W * global) / VIDEO_TOTAL, 6); g.globalAlpha = 1;
+    g.font = '500 30px Jakarta'; g.textAlign = 'center'; g.fillStyle = 'rgba(247,241,230,0.7)'; g.fillText('@tasnie.journey', W / 2, 1780);
+    g.textAlign = 'start';
+  };
+  window.TOTAL = beat.total;
+  window.renderAt = render;
+  window.ready = Promise.all(fonts.map(([family, file, weight, style]) => new FontFace(family, `url(${new URL(`../fonts/${file}.woff2`, import.meta.url)})`, { weight, style }).load().then((f) => document.fonts.add(f)))).then(() => {
+    if (params.has('t') || window.top !== window) render(parseFloat(params.get('t') || '0'));
+    else requestAnimationFrame(function loop(ms) { render((ms / 1000) % beat.total); requestAnimationFrame(loop); });
+    return true;
+  });
+}

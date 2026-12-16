@@ -1,4 +1,5 @@
-// tasnie.journey rendering: the 9:16 reel (Remotion, silent) with every beat's voice laid at its start and
+// tasnie.journey rendering: the 9:16 reel (Motlab doodle animation, or the plain Remotion reel when the animation
+// cannot be made), silent, with every beat's voice laid at its start and
 // loudness-normalized for social apps, the 4:5 carousel slides, and a ZIP of the slides to post by hand.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -14,13 +15,11 @@ import {
   paths,
   reelTimeline,
   setJourneyStatus,
-  subtitlePhrases,
   updateJourneyPost,
   type JourneyPost,
-  type SubtitlePhrase,
 } from '@kantor/shared';
 import { ffmpeg } from './render.ts';
-import { SILENCE_FILTER, parseSilences } from './speechPauses.ts';
+import { animateJourney, beatPhrases, renderAnimation } from './journeyAnimate.ts';
 
 const run = promisify(execFile);
 
@@ -92,23 +91,6 @@ export function placedVoices(post: JourneyPost, dir: string): PlacedVoice[] {
 /** File name of one carousel slide (1-based). */
 export const slideFile = (position: number) => `slide-${String(position).padStart(2, '0')}.jpg`;
 
-/** Subtitle lines of every beat, timed to the pauses found in its voice. */
-async function beatPhrases(post: JourneyPost, dir: string): Promise<SubtitlePhrase[][]> {
-  const beats = post.script!.beats;
-  const phrases: SubtitlePhrase[][] = [];
-  for (const [i, beat] of beats.entries()) {
-    const file = post.audio?.[i];
-    const seconds = post.audioSeconds?.[i];
-    if (!file || !seconds) {
-      phrases.push([]);
-      continue;
-    }
-    const log = await ffmpeg(['-hide_banner', '-i', path.join(dir, file), '-af', SILENCE_FILTER, '-f', 'null', '-']);
-    phrases.push(subtitlePhrases(beat.narration, parseSilences(log), seconds));
-  }
-  return phrases;
-}
-
 /** Each beat's picture as a data URL for the reel (the renderer can't read the post's folder), null when none. */
 export function illustrationUrls(post: JourneyPost, dir: string): (string | null)[] {
   return (post.illustrations ?? []).map((file) => {
@@ -117,7 +99,8 @@ export function illustrationUrls(post: JourneyPost, dir: string): (string | null
   });
 }
 
-async function renderReel(post: JourneyPost, dir: string): Promise<void> {
+/** The plain reel: sky, illustrations and subtitles drawn by Remotion. */
+async function renderPlainReel(post: JourneyPost, dir: string): Promise<string> {
   const url = await videoBundle();
   const inputProps = {
     beats: post.script!.beats,
@@ -129,7 +112,24 @@ async function renderReel(post: JourneyPost, dir: string): Promise<void> {
   const composition = await selectComposition({ serveUrl: url, id: 'JourneyReel', inputProps });
   const silent = path.join(dir, SILENT_REEL);
   await renderMedia({ composition, serveUrl: url, codec: 'h264', outputLocation: silent, inputProps, muted: true, overwrite: true });
+  return silent;
+}
 
+/** The doodle reel; when it cannot be made the plain one, and the reason goes in the post's log. */
+async function renderSilentReel(post: JourneyPost, dir: string): Promise<string> {
+  try {
+    return await renderAnimation(await animateJourney(post.id));
+  } catch (error) {
+    const message = error instanceof Error ? error.message : String(error);
+    updateJourneyPost(post.id, (p) => {
+      p.log.push({ time: new Date().toISOString(), by: 'animator', message: `Animasi doodle gagal, memakai reel sederhana: ${message.slice(0, 300)}` });
+    });
+    return renderPlainReel(post, dir);
+  }
+}
+
+async function renderReel(post: JourneyPost, dir: string): Promise<void> {
+  const silent = await renderSilentReel(post, dir);
   const voices = placedVoices(post, dir);
   if (!voices.length) throw new Error('Belum ada suara untuk direkatkan ke reel');
   const output = path.join(dir, REEL_FILE);

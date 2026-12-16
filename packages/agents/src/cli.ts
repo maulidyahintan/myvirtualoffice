@@ -25,6 +25,7 @@
 //   npm run kantor -- journey-produksi <id>     (isi suara AI journey lalu render reel & carousel)
 //   npm run kantor -- journey-render <id>       (render ulang reel & carousel yang sudah bersuara)
 //   npm run kantor -- journey-ilustrasi <id>    (gambar ilustrasi AI per beat untuk latar reel)
+//   npm run kantor -- journey-animasi <id>      (tulis ulang animasi doodle Motlab lalu render ulang)
 //   npm run kantor -- laporan
 //   npm run kantor -- status
 //   npm run kantor -- aksi-baru <nama> | aksi-setujui <nama> | aksi-tolak <nama>  (Pembuat Aksi: aksi baru yang diminta Sutradara)
@@ -37,6 +38,7 @@ import { makeJourneyPosts, writeJourney } from './journey.ts';
 import { postsPerDay, produceJourney, runDailyJourneyIfDue } from './journeyDaily.ts';
 import { renderJourney } from './journeyRender.ts';
 import { illustrateJourney } from './journeyIllustrate.ts';
+import { animateJourney } from './journeyAnimate.ts';
 import { shortFromScenes, splitIntoShorts } from './shorts.ts';
 import {
   regenerateMetadata,
@@ -103,6 +105,12 @@ async function main() {
     case 'journey-ilustrasi':
     case 'journey-illustrate':
       return runMarked(`journey-${need(arg1)}`, async () => console.log(`${await illustrateJourney(arg1!)} beat bergambar`));
+    case 'journey-animasi':
+    case 'journey-animate':
+      return runMarked(`journey-${need(arg1)}`, async () => {
+        await animateJourney(arg1!, { fresh: true });
+        await renderJourney(arg1!);
+      });
     case 'journey-render':
       return runMarked(`journey-${need(arg1)}`, () => renderJourney(arg1!));
     case 'produk-gambar-ulang':

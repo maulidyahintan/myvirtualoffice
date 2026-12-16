@@ -1,0 +1,128 @@
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import { afterAll, beforeEach, describe, expect, it, vi } from 'vitest';
+
+const repo = path.resolve(import.meta.dirname, '..', '..', '..');
+const root = fs.mkdtempSync(path.join(os.tmpdir(), 'kantor-journey-animate-'));
+process.env.KANTOR_ROOT = root;
+// the project reads the doodle library and fonts from the repo
+fs.cpSync(path.join(repo, 'packages', 'agents', 'motlab'), path.join(root, 'packages', 'agents', 'motlab'), { recursive: true });
+fs.cpSync(path.join(repo, 'packages', 'video', 'public', 'fonts'), path.join(root, 'packages', 'video', 'public', 'fonts'), { recursive: true });
+
+const runAgent = vi.fn();
+vi.mock('./run-agent.ts', () => ({ runAgent: (...args: unknown[]) => runAgent(...args) }));
+
+const { SceneError, animatedBeats, prepareProject, scenePage, writeScenes, MAX_ANIMATION_ATTEMPTS } = await import('./journeyAnimate.ts');
+const { animationCodeProblems, FPS, JOURNEY_BREATH_SECONDS } = await import('@kantor/shared');
+type JourneyPost = import('@kantor/shared').JourneyPost;
+
+afterAll(() => fs.rmSync(root, { recursive: true, force: true }));
+beforeEach(() => runAgent.mockReset());
+
+const post: JourneyPost = {
+  id: 'journey-a1',
+  status: 'rendering',
+  created: '',
+  updated: '',
+  idea: { theme: 'lelah', feeling: 'capek', angle: 'Maryam', evidence: 'QS. Maryam: 23' },
+  script: {
+    title: 'Lelah',
+    beats: [
+      { kind: 'hook', narration: 'Kalau kamu capek, dengar ini.', onScreen: '' },
+      { kind: 'verse', narration: 'Ia berkata, andai aku mati.', onScreen: '', arabic: 'يَا لَيْتَنِي', source: 'QS. Maryam: 23' },
+    ],
+    evidences: [],
+    slides: [],
+    caption: '',
+    hashtags: [],
+    shortTitle: '',
+  },
+  audio: ['a.wav', 'b.wav'],
+  audioSeconds: [2, 3],
+  log: [],
+};
+const phrases = [[{ text: 'Kalau kamu capek, dengar ini.', start: 0, end: 2 }], [{ text: 'Ia berkata, andai aku mati.', start: 0, end: 3 }]];
+const good = "import { line } from './lib.js';\nconst a = (g, t) => line(g, [[0, 0], [t, t]]);\nexport const SCENES = [a, a];";
+
+describe('animatedBeats', () => {
+  it('gives each scene its words, verse, voice, length and subtitle lines', () => {
+    const [hook, verse] = animatedBeats(post, phrases);
+    expect(hook).toMatchObject({ kind: 'hook', arabic: null, voice: 2, phrases: phrases[0] });
+    expect(hook.total).toBeCloseTo(2 + JOURNEY_BREATH_SECONDS);
+    expect(verse).toMatchObject({ kind: 'verse', arabic: 'يَا لَيْتَنِي', source: 'QS. Maryam: 23' });
+  });
+});
+
+describe('scenePage', () => {
+  it('wires one scene of scenes.js to the library', () => {
+    const page = scenePage(2);
+    expect(page).toContain("import { SCENES } from './scenes.js';");
+    expect(page).toContain('run(2, SCENES[2]);');
+  });
+});
+
+describe('prepareProject', () => {
+  it('writes the library, fonts, beats, one page per beat and a silent project file', () => {
+    const dir = path.join(root, 'proyek');
+    prepareProject(animatedBeats(post, phrases), dir);
+    expect(fs.existsSync(path.join(dir, 'scenes', 'lib.js'))).toBe(true);
+    expect(fs.existsSync(path.join(dir, 'fonts', 'lora-latin-500-normal.woff2'))).toBe(true);
+    expect(fs.readFileSync(path.join(dir, 'beats.js'), 'utf8')).toMatch(/^export const BEATS = /);
+    expect(fs.existsSync(path.join(dir, 'scenes', '02.html'))).toBe(true);
+    expect(JSON.parse(fs.readFileSync(path.join(dir, 'project.json'), 'utf8'))).toEqual({ fps: FPS, scenes: ['scenes/01.html', 'scenes/02.html'], audio: [] });
+  });
+});
+
+describe('writeScenes', () => {
+  const dir = path.join(root, 'tulis');
+  const beats = animatedBeats(post, phrases);
+  prepareProject(beats, dir);
+  const scenes = path.join(dir, 'scenes', 'scenes.js');
+
+  it('keeps the first scenes that draw without errors', async () => {
+    runAgent.mockResolvedValue({ code: good });
+    const check = vi.fn().mockResolvedValue(undefined);
+    await writeScenes(post, beats, dir, check);
+    expect(fs.readFileSync(scenes, 'utf8')).toBe(good);
+    expect(runAgent.mock.calls[0][0]).toMatchObject({ peran: 'journey-animator', guide: 'journey' });
+  });
+
+  it('sends Motlab’s error and the code back to the animator to fix', async () => {
+    runAgent.mockResolvedValueOnce({ code: `${good}\n// salah` }).mockResolvedValueOnce({ code: good });
+    const check = vi.fn().mockRejectedValueOnce(new SceneError('FAILED: ReferenceError: x is not defined')).mockResolvedValue(undefined);
+    expect(await writeScenes(post, beats, dir, check)).toBe(2);
+    const retry = runAgent.mock.calls[1][0].prompt as string;
+    expect(retry).toContain('FAILED: ReferenceError: x is not defined');
+    expect(retry).toContain('// salah');
+    expect(fs.readFileSync(scenes, 'utf8')).toBe(good);
+  });
+
+  it('never draws code that fails the checks', async () => {
+    runAgent.mockResolvedValueOnce({ code: "fetch('/x');" }).mockResolvedValue({ code: good });
+    const check = vi.fn().mockResolvedValue(undefined);
+    await writeScenes(post, beats, dir, check);
+    expect(check).toHaveBeenCalledTimes(1);
+    expect(runAgent.mock.calls[1][0].prompt).toContain('Tidak boleh memakai akses jaringan');
+  });
+
+  it('gives up after the last try and leaves no broken scenes behind', async () => {
+    runAgent.mockResolvedValue({ code: good });
+    const check = vi.fn().mockRejectedValue(new SceneError('FAILED: boom'));
+    await expect(writeScenes(post, beats, dir, check)).rejects.toThrow(`Animasi gagal setelah ${MAX_ANIMATION_ATTEMPTS} percobaan`);
+    expect(fs.existsSync(scenes)).toBe(false);
+  });
+
+  it('does not retry on errors that are not about the scenes', async () => {
+    runAgent.mockResolvedValue({ code: good });
+    const check = vi.fn().mockRejectedValue(new Error('Chrome tidak ada'));
+    await expect(writeScenes(post, beats, dir, check)).rejects.toThrow('Chrome tidak ada');
+    expect(runAgent).toHaveBeenCalledTimes(1);
+  });
+});
+
+describe('the example scenes the animator learns from', () => {
+  it('pass the same checks as the animator’s own code', () => {
+    expect(animationCodeProblems(fs.readFileSync(path.join(repo, 'packages', 'agents', 'motlab', 'doodle', 'example-scenes.js'), 'utf8'))).toEqual([]);
+  });
+});
