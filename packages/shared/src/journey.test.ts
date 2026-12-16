@@ -28,6 +28,7 @@ const {
   JOURNEY_BREATH_SECONDS,
   JOURNEY_END_HOLD_SECONDS,
   statusAfterPosting,
+  journeyRetryCommand,
 } = journey;
 type JourneyScript = import('./journey.ts').JourneyScript;
 type JourneyPost = import('./journey.ts').JourneyPost;
@@ -286,6 +287,23 @@ describe('board helpers', () => {
   it('makes an id from the theme and the time', () => {
     expect(journeyId('Lelah & ingin menyerah', 1_700_000_000_000)).toMatch(/^journey-lelah-ingin-menyerah-[a-z0-9]{4}$/);
     expect(journeyId('!!!', 1_700_000_000_000)).toMatch(/^journey-renungan-/);
+  });
+});
+
+describe('journeyRetryCommand', () => {
+  const script = goodScript();
+
+  it('writes again when there is no script', () => {
+    expect(journeyRetryCommand({})).toBe('journey-tulis');
+  });
+
+  it('goes on voicing when some beats have no voice', () => {
+    expect(journeyRetryCommand({ script, audio: ['a.wav', null] })).toBe('journey-produksi');
+    expect(journeyRetryCommand({ script })).toBe('journey-produksi');
+  });
+
+  it('only renders again when every beat is voiced', () => {
+    expect(journeyRetryCommand({ script, audio: script.beats.map((_, i) => `${i}.wav`) })).toBe('journey-render');
   });
 });
 

@@ -359,6 +359,14 @@ export function statusAfterPosting(posted: JourneyPost['posted']): JourneyStatus
   return JOURNEY_PLATFORMS.every((platform) => posted?.[platform]) ? 'posted' : 'ready';
 }
 
+/** The command that picks a failed or stopped post up again from its last good step. */
+export function journeyRetryCommand(post: Pick<JourneyPost, 'script' | 'audio'>): 'journey-tulis' | 'journey-produksi' | 'journey-render' {
+  if (!post.script) return 'journey-tulis';
+  const beats = post.script.beats.length;
+  const voiced = post.audio?.filter(Boolean).length ?? 0;
+  return voiced === beats ? 'journey-render' : 'journey-produksi';
+}
+
 /** A post id from its theme and the time, e.g. "journey-lelah-ingin-menyerah-mwq1". */
 export function journeyId(theme: string, now: number): string {
   const slug = theme

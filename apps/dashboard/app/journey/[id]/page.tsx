@@ -1,0 +1,330 @@
+import Link from 'next/link';
+import { notFound } from 'next/navigation';
+import {
+  JOURNEY_BUSY_STATUSES,
+  JOURNEY_PLATFORMS,
+  JOURNEY_PLATFORM_LABEL,
+  JOURNEY_STATUS_LABEL,
+  JOURNEY_UPLOAD_URL,
+  captionProblems,
+  estimatedReelSeconds,
+  getJourneyPost,
+  isBusy,
+  journeyScriptProblems,
+  platformCaption,
+  type JourneyBeatKind,
+  type JourneyPlatform,
+  type JourneyPost,
+} from '@kantor/shared';
+import { AutoRefresh } from '@/components/AutoRefresh';
+import { CopyButton } from '@/components/CopyButton';
+import { SubmitButton } from '@/components/SubmitButton';
+import {
+  approveJourneyReel,
+  approveJourneyScript,
+  deleteJourney,
+  markJourneyPosted,
+  rejectJourney,
+  rerenderJourney,
+  retryJourney,
+  reviseJourneyScript,
+} from '../actions';
+
+export const dynamic = 'force-dynamic';
+
+const AUTO_REFRESH_SECONDS = 6;
+const REEL_PREVIEW_WIDTH_PX = 300;
+const SLIDE_PREVIEW_WIDTH_PX = 150;
+
+const BEAT_LABEL: Record<JourneyBeatKind, string> = {
+  hook: '🎣 Hook',
+  feeling: '💭 Validasi',
+  story: '📖 Kisah',
+  verse: '📜 Ayat / hadits',
+  step: '👣 Langkah kecil',
+  cta: '📤 Ajakan',
+};
+
+const fileUrl = (post: JourneyPost, file: string, download = false) => `/api/journey/${post.id}/${file}?v=${encodeURIComponent(post.updated)}${download ? '&unduh' : ''}`;
+
+const IdField = ({ id }: { id: string }) => <input type="hidden" name="id" value={id} />;
+
+function ScriptView({ post }: { post: JourneyPost }) {
+  const script = post.script;
+  if (!script) return <p className="muted">Naskah sedang ditulis…</p>;
+  const problems = journeyScriptProblems(script);
+  return (
+    <div className="panel stack" style={{ gap: 12 }}>
+      <div className="row" style={{ justifyContent: 'space-between' }}>
+        <b>Naskah Reel</b>
+        <span className="kecil muted">±{estimatedReelSeconds(script.beats)} detik</span>
+      </div>
+      {problems.length ? <p className="kecil peringatan" style={{ margin: 0 }}>⚠️ {problems.join('; ')}</p> : null}
+      {script.beats.map((beat, i) => (
+        <div key={i} className="stack" style={{ gap: 4, borderLeft: '3px solid var(--line)', paddingLeft: 12 }}>
+          <span className="kecil muted">
+            {i + 1}. {BEAT_LABEL[beat.kind]}
+          </span>
+          <b>{beat.onScreen}</b>
+          {beat.arabic ? (
+            <div dir="rtl" style={{ fontSize: 22 }}>
+              {beat.arabic}
+            </div>
+          ) : null}
+          <span className="kecil">🎙️ {beat.narration}</span>
+          {beat.source ? <span className="kecil muted">Sumber: {beat.source}</span> : null}
+          {post.audio?.[i] ? <audio controls preload="none" src={fileUrl(post, post.audio[i]!)} style={{ maxWidth: 360 }} /> : null}
+        </div>
+      ))}
+      <div className="stack" style={{ gap: 4 }}>
+        <b className="kecil">Dalil</b>
+        {script.evidences.map((evidence, i) => (
+          <span key={i} className="kecil">
+            • {evidence.text} — <i>{evidence.source}</i>
+          </span>
+        ))}
+      </div>
+      <details className="kecil">
+        <summary>Carousel ({script.slides.length} slide)</summary>
+        <ol>
+          {script.slides.map((slide, i) => (
+            <li key={i} style={{ whiteSpace: 'pre-line' }}>
+              {slide.title ? <b>{slide.title}: </b> : null}
+              {slide.body}
+              {slide.source ? <i> ({slide.source})</i> : null}
+            </li>
+          ))}
+        </ol>
+      </details>
+    </div>
+  );
+}
+
+function ReviewView({ post }: { post: JourneyPost }) {
+  if (!post.review) return null;
+  const { decision, shariaScore, shareScore, notes } = post.review;
+  return (
+    <div className="panel stack" style={{ gap: 6 }}>
+      <b>Reviewer: {decision === 'approved' ? '✅ disetujui' : '✏️ perlu revisi'}</b>
+      <span className="kecil">
+        Syariat {shariaScore}/10 · Daya sebar {shareScore}/10
+      </span>
+      {notes.length ? (
+        <ul className="kecil" style={{ margin: 0 }}>
+          {notes.map((note, i) => (
+            <li key={i}>{note}</li>
+          ))}
+        </ul>
+      ) : null}
+    </div>
+  );
+}
+
+function ReviseForm({ post }: { post: JourneyPost }) {
+  return (
+    <form action={reviseJourneyScript} className="panel stack" style={{ gap: 8 }}>
+      <IdField id={post.id} />
+      <b>Minta tulis ulang</b>
+      <textarea name="catatan" rows={3} required placeholder="contoh: hook-nya lebih personal, pakai kisah Nabi Yunus, langkah kecilnya doa pendek" />
+      <div>
+        <SubmitButton className="sekunder" teksProses="Memulai…">
+          ✍️ Tulis ulang dengan catatan ini
+        </SubmitButton>
+      </div>
+    </form>
+  );
+}
+
+function MediaView({ post }: { post: JourneyPost }) {
+  const files = post.files;
+  if (!files?.reel) return null;
+  return (
+    <div className="panel stack" style={{ gap: 10 }}>
+      <b>Hasil</b>
+      <div className="row" style={{ gap: 16, alignItems: 'flex-start' }}>
+        <video controls preload="metadata" src={fileUrl(post, files.reel)} style={{ width: REEL_PREVIEW_WIDTH_PX, borderRadius: 12, background: '#000' }} />
+        <div className="row" style={{ gap: 8, flex: 1 }}>
+          {files.slides?.map((slide) => (
+            // eslint-disable-next-line @next/next/no-img-element -- local file served by our own route
+            <img key={slide} src={fileUrl(post, slide)} alt="Slide carousel" style={{ width: SLIDE_PREVIEW_WIDTH_PX, borderRadius: 8 }} />
+          ))}
+        </div>
+      </div>
+      <div className="row" style={{ gap: 8 }}>
+        <a className="tombol sekunder kecil" href={fileUrl(post, files.reel, true)}>
+          ⬇️ Unduh Reel (MP4)
+        </a>
+        {files.carouselZip ? (
+          <a className="tombol sekunder kecil" href={fileUrl(post, files.carouselZip, true)}>
+            ⬇️ Unduh carousel (ZIP)
+          </a>
+        ) : null}
+      </div>
+    </div>
+  );
+}
+
+/** One platform's ready-to-paste caption, with copy buttons, the upload link and the "posted" mark. */
+function PlatformPanel({ post, platform }: { post: JourneyPost; platform: JourneyPlatform }) {
+  if (!post.script) return null;
+  const caption = platformCaption(platform, post.script);
+  const problems = captionProblems(platform, caption);
+  const posted = post.posted?.[platform];
+  const canMark = post.status === 'ready' && !posted;
+  return (
+    <div className="panel stack" style={{ gap: 6 }}>
+      <div className="row" style={{ justifyContent: 'space-between', gap: 8 }}>
+        <b>{JOURNEY_PLATFORM_LABEL[platform]}</b>
+        {posted ? (
+          <span className="badge selesai">✓ sudah diposting</span>
+        ) : (
+          <a className="tombol sekunder kecil" href={JOURNEY_UPLOAD_URL[platform]} target="_blank" rel="noreferrer">
+            Buka {JOURNEY_PLATFORM_LABEL[platform]} ↗
+          </a>
+        )}
+      </div>
+      {problems.length ? <p className="kecil peringatan" style={{ margin: 0 }}>⚠️ {problems.join('; ')}</p> : null}
+      {caption.title ? (
+        <div className="row kecil" style={{ gap: 8, alignItems: 'baseline' }}>
+          <span style={{ flex: 1 }}>
+            <b>Judul:</b> {caption.title}
+          </span>
+          <CopyButton text={caption.title} />
+        </div>
+      ) : null}
+      <details className="kecil">
+        <summary>Caption + hashtag</summary>
+        <p style={{ whiteSpace: 'pre-wrap' }}>{caption.text}</p>
+      </details>
+      <div>
+        <CopyButton text={caption.text} label="Salin caption" />
+      </div>
+      {posted?.url ? (
+        <a className="kecil" href={posted.url} target="_blank" rel="noreferrer">
+          Lihat postingannya ↗
+        </a>
+      ) : null}
+      {canMark ? (
+        <form action={markJourneyPosted} className="row" style={{ gap: 6 }}>
+          <IdField id={post.id} />
+          <input type="hidden" name="platform" value={platform} />
+          <input type="url" name="url" placeholder="Tautan postingan (opsional)" style={{ flex: 1, minWidth: 180 }} />
+          <SubmitButton className="sekunder" teksProses="Menyimpan…">
+            ✓ Sudah diposting
+          </SubmitButton>
+        </form>
+      ) : null}
+    </div>
+  );
+}
+
+function OwnerActions({ post, busy }: { post: JourneyPost; busy: boolean }) {
+  if (busy) return <p className="muted">⏳ {JOURNEY_STATUS_LABEL[post.status]} Halaman ini menyegarkan sendiri.</p>;
+  const reject = (
+    <form action={rejectJourney}>
+      <IdField id={post.id} />
+      <SubmitButton className="sekunder" teksProses="…">
+        ❌ Tolak
+      </SubmitButton>
+    </form>
+  );
+  switch (post.status) {
+    case 'needs_script_approval':
+      return (
+        <div className="row" style={{ gap: 8 }}>
+          <form action={approveJourneyScript}>
+            <IdField id={post.id} />
+            <SubmitButton teksProses="Memulai…">✅ Dalil sudah saya cek, buat suara & video</SubmitButton>
+          </form>
+          {reject}
+        </div>
+      );
+    case 'needs_review':
+      return (
+        <div className="row" style={{ gap: 8 }}>
+          <form action={approveJourneyReel}>
+            <IdField id={post.id} />
+            <SubmitButton teksProses="Menyimpan…">✅ Sudah ditonton, siap diposting</SubmitButton>
+          </form>
+          <form action={rerenderJourney}>
+            <IdField id={post.id} />
+            <SubmitButton className="sekunder" teksProses="Memulai…">
+              🎬 Render ulang
+            </SubmitButton>
+          </form>
+          {reject}
+        </div>
+      );
+    case 'failed':
+      return (
+        <div className="row" style={{ gap: 8 }}>
+          <form action={retryJourney}>
+            <IdField id={post.id} />
+            <SubmitButton teksProses="Memulai…">🔁 Lanjutkan dari langkah terakhir</SubmitButton>
+          </form>
+          {reject}
+        </div>
+      );
+    case 'rejected':
+      return (
+        <form action={deleteJourney} className="row" style={{ gap: 8 }}>
+          <IdField id={post.id} />
+          <label className="row kecil" style={{ gap: 6 }}>
+            <input type="checkbox" name="yakin" required /> Hapus permanen beserta file-nya
+          </label>
+          <SubmitButton className="sekunder" teksProses="Menghapus…">
+            🗑️ Hapus
+          </SubmitButton>
+        </form>
+      );
+    default:
+      return null;
+  }
+}
+
+export default async function JourneyPostPage({ params }: { params: Promise<{ id: string }> }) {
+  const { id } = await params;
+  const post = getJourneyPost(id);
+  if (!post) notFound();
+  const busy = JOURNEY_BUSY_STATUSES.includes(post.status) || isBusy(`journey-${post.id}`);
+  const canRevise = !busy && ['needs_script_approval', 'needs_review', 'failed'].includes(post.status);
+  const showPlatforms = post.status === 'ready' || post.status === 'posted';
+  return (
+    <div className="stack">
+      <AutoRefresh aktif={busy} detik={AUTO_REFRESH_SECONDS} />
+      <Link href="/journey" className="kecil">
+        ← Papan journey
+      </Link>
+      <div className="row" style={{ justifyContent: 'space-between', gap: 8 }}>
+        <h1 style={{ margin: 0 }}>{post.script?.title ?? post.idea.feeling}</h1>
+        <span className="badge">{JOURNEY_STATUS_LABEL[post.status]}</span>
+      </div>
+      <div className="kecil muted">
+        Tema: {post.idea.theme} · Perasaan: {post.idea.feeling} · Dalil: {post.idea.evidence}
+      </div>
+      {post.note ? <p className={`kecil ${post.status === 'failed' ? 'peringatan' : 'muted'}`}>{post.note}</p> : null}
+      <OwnerActions post={post} busy={busy} />
+      <MediaView post={post} />
+      {showPlatforms ? (
+        <div className="stack" style={{ gap: 8 }}>
+          {JOURNEY_PLATFORMS.map((platform) => (
+            <PlatformPanel key={platform} post={post} platform={platform} />
+          ))}
+        </div>
+      ) : null}
+      <ReviewView post={post} />
+      <ScriptView post={post} />
+      {canRevise ? <ReviseForm post={post} /> : null}
+      <details className="kecil">
+        <summary>Riwayat ({post.log.length})</summary>
+        <ul>
+          {post.log.map((entry, i) => (
+            <li key={i}>
+              {new Date(entry.time).toLocaleString('id-ID')} · {entry.by}: {entry.message}
+            </li>
+          ))}
+        </ul>
+      </details>
+    </div>
+  );
+}

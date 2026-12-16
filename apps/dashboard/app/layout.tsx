@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { Fredoka, Plus_Jakarta_Sans } from 'next/font/google';
 import { listEpisodes, loadConfig, WAITING_STATUSES, listActionRequests, groupActionRequests,
   listProducts,
-  productsWaitingForOwner, listNotifications } from '@kantor/shared';
+  productsWaitingForOwner, listNotifications, listJourneyPosts, journeyWaitingForOwner } from '@kantor/shared';
 import { NotificationBell } from '@/components/NotificationBell';
 import { FloatingChat } from '@/components/FloatingChat';
 import { TasnieLogo } from '@/components/TasnieLogo';
@@ -36,6 +36,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   const aksiMenunggu = actionGroups.todo.filter((r) => r.status === 'requested').length + actionGroups.preview.length;
   // digital products to review, or ready to upload by hand
   const produkMenunggu = productsWaitingForOwner(listProducts());
+  // tasnie.journey posts waiting for a script check, a reel to watch, or a post by hand
+  const journeyMenunggu = journeyWaitingForOwner(listJourneyPosts());
 
   const grup: MenuGroup[] = [
     { title: 'Beranda', item: [{ href: '/', ikon: '🏢', label: 'Kantor' }] },
@@ -56,6 +58,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         { href: '/published', ikon: '🎬', label: 'Video Tayang' },
         { href: '/products', ikon: '🛍️', label: 'Produk', badge: produkMenunggu },
       ],
+    },
+    {
+      title: 'tasnie.journey',
+      item: [{ href: '/journey', ikon: '🌙', label: 'Renungan Dewasa', badge: journeyMenunggu }],
     },
     {
       title: 'Analisis',
