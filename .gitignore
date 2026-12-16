@@ -28,4 +28,5 @@ data/produk-harian.json
 # tasnie.journey voices, reels and slides; the post JSON is kept
 data/journey/*/
 data/suara-ai-journey.json
+data/suara-ai-*.json
 data/journey-harian.json
