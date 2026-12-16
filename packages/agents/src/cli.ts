@@ -31,12 +31,13 @@
 //   npm run kantor -- status
 //   npm run kantor -- aksi-baru <nama> | aksi-setujui <nama> | aksi-tolak <nama>  (Pembuat Aksi: aksi baru yang diminta Sutradara)
 import './env.ts';
-import { CHAT_AGENTS, contentDuration, getEpisode, autoShortsCount, listEpisodes, setStatus, STATUS_LABEL, markDone, markBusy, addChatMessage, type ChatAgent, aiJobMarker, isBusy, shortsSplitMarker, parseSceneSelection, PRODUCT_TYPES, getJourneyPost, setJourneyStatus } from '@kantor/shared';
+import { CHAT_AGENTS, contentDuration, getEpisode, autoShortsCount, listEpisodes, setStatus, STATUS_LABEL, markDone, markBusy, addChatMessage, type ChatAgent, aiJobMarker, isBusy, shortsSplitMarker, parseSceneSelection, PRODUCT_TYPES, getJourneyPost, setJourneyStatus, journeyDriveMarker } from '@kantor/shared';
 import { replyToChat } from './chat.ts';
 import { uninstallScheduler, installScheduler, runDailyResearchIfDue } from './automation.ts';
 import { makeProduct, redrawProduct, runDailyProductIfDue } from './productMaker.ts';
 import { makeJourneyPosts, researchJourney, writeJourney } from './journey.ts';
 import { postsPerDay, produceJourney, runDailyJourneyIfDue } from './journeyDaily.ts';
+import { uploadJourneyToDriveLogged } from './drive/journeyDrive.ts';
 import { renderJourney } from './journeyRender.ts';
 import { illustrateJourney } from './journeyIllustrate.ts';
 import { animateJourney } from './journeyAnimate.ts';
@@ -115,6 +116,8 @@ async function main() {
         await animateJourney(arg1!, { fresh: true });
         await renderJourney(arg1!);
       });
+    case 'journey-drive':
+      return runMarked(journeyDriveMarker(need(arg1)), () => uploadJourneyToDriveLogged(arg1!));
     case 'journey-render':
       return runMarked(`journey-${need(arg1)}`, () => renderJourney(arg1!));
     case 'produk-gambar-ulang':

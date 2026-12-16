@@ -31,3 +31,4 @@ export * from './journey.ts';
 export * from './journeyStore.ts';
 export * from './journeyAnimation.ts';
 export * from './journeyPlanning.ts';
+export * from './journeyDrive.ts';

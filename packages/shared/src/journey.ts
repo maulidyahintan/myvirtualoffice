@@ -135,6 +135,14 @@ export interface JourneyIdea {
   evidence: string;
 }
 
+/** A post's folder in Google Drive and the Drive id of every file in it, so a new upload replaces them. */
+export interface JourneyDriveCopy {
+  folderId: string;
+  url: string;
+  uploadedAt: string;
+  files: Record<string, string>;
+}
+
 export interface JourneyPost {
   id: string;
   status: JourneyStatus;
@@ -163,6 +171,8 @@ export interface JourneyPost {
   /** Files in data/journey/<id>/. */
   files?: { reel?: string; slides?: string[]; carouselZip?: string };
   posted?: Partial<Record<JourneyPlatform, { at: string; url?: string }>>;
+  /** Where the approved files went in the owner's Google Drive (see journeyDrive.ts). */
+  drive?: JourneyDriveCopy;
   log: { time: string; by: string; message: string }[];
 }
 
