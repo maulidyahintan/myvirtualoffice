@@ -30,3 +30,4 @@ export * from './compilationBridge.ts';
 export * from './journey.ts';
 export * from './journeyStore.ts';
 export * from './journeyAnimation.ts';
+export * from './journeyPlanning.ts';

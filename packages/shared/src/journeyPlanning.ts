@@ -1,0 +1,161 @@
+// tasnie.journey planning: posting slots and schedule, the per-platform "uploaded" checklist, the month calendar,
+// the production report and the gallery. Pure, no Node APIs; local times are "YYYY-MM-DDTHH:MM" strings in the
+// office's time zone, so they compare as text.
+import {
+  JOURNEY_PLATFORMS,
+  JOURNEY_STATUS_LABEL,
+  statusAfterPosting,
+  type JourneyIdea,
+  type JourneyPlatform,
+  type JourneyPost,
+  type JourneyStatus,
+} from './journey.ts';
+
+/** When journey posts go out by default: the evening, when adults scroll after work and maghrib. */
+export const DEFAULT_JOURNEY_POST_TIMES: readonly string[] = ['19:30'];
+/** At most this many posting times a day can be set. */
+export const MAX_JOURNEY_POST_TIMES = 4;
+/** How far ahead a free slot is looked for (days). */
+const SLOT_SEARCH_DAYS = 120;
+const TIME_PATTERN = /^([01]\d|2[0-3]):[0-5]\d$/;
+const LOCAL_PATTERN = /^\d{4}-\d{2}-\d{2}T([01]\d|2[0-3]):[0-5]\d$/;
+const MS_PER_DAY = 86_400_000;
+
+/** A posting-times list the owner typed, kept valid, sorted and without repeats (the default when empty). */
+export function journeyPostTimes(times: readonly string[] | undefined): string[] {
+  const valid = [...new Set((times ?? []).map((t) => t.trim()).filter((t) => TIME_PATTERN.test(t)))].sort((a, b) => a.localeCompare(b));
+  return valid.length ? valid.slice(0, MAX_JOURNEY_POST_TIMES) : [...DEFAULT_JOURNEY_POST_TIMES];
+}
+
+/** Whether a "YYYY-MM-DDTHH:MM" local time is well formed. */
+export const isLocalTime = (value: string) => LOCAL_PATTERN.test(value);
+
+/** The date `days` after a "YYYY-MM-DD" date. */
+export function addLocalDays(date: string, days: number): string {
+  return new Date(Date.parse(`${date}T00:00:00Z`) + days * MS_PER_DAY).toISOString().slice(0, 10);
+}
+
+/**
+ * The first posting slot after `nowLocal` that no other post holds: today's later times first, then the next days.
+ * Undefined when nothing is free within the search window.
+ */
+export function nextJourneySlot(posts: readonly Pick<JourneyPost, 'id' | 'scheduledFor' | 'status'>[], times: readonly string[], nowLocal: string, exceptId?: string): string | undefined {
+  const taken = new Set(posts.filter((p) => p.id !== exceptId && p.scheduledFor && p.status !== 'rejected').map((p) => p.scheduledFor));
+  const today = nowLocal.slice(0, 10);
+  for (let day = 0; day < SLOT_SEARCH_DAYS; day++) {
+    const date = addLocalDays(today, day);
+    for (const time of journeyPostTimes(times)) {
+      const slot = `${date}T${time}`;
+      if (slot > nowLocal && !taken.has(slot)) return slot;
+    }
+  }
+  return undefined;
+}
+
+/**
+ * The posted record after the owner ticked the platforms it is uploaded on: ticked ones keep their first time and
+ * link (new ones get `nowIso`), unticked ones are removed. Also returns the status it leads to.
+ */
+export function postedChecklist(previous: JourneyPost['posted'], ticked: readonly string[], nowIso: string): { posted: NonNullable<JourneyPost['posted']>; status: JourneyStatus } {
+  const posted: NonNullable<JourneyPost['posted']> = {};
+  for (const platform of JOURNEY_PLATFORMS) {
+    if (ticked.includes(platform)) posted[platform] = previous?.[platform] ?? { at: nowIso };
+  }
+  return { posted, status: statusAfterPosting(posted) };
+}
+
+/** Which platforms a post is on, in the fixed platform order. */
+export function postedOn(post: Pick<JourneyPost, 'posted'>): Record<JourneyPlatform, boolean> {
+  return Object.fromEntries(JOURNEY_PLATFORMS.map((p) => [p, Boolean(post.posted?.[p])])) as Record<JourneyPlatform, boolean>;
+}
+
+/** The weeks of a "YYYY-MM" month, Monday first, each day as "YYYY-MM-DD" (days of the months around included). */
+export function monthWeeks(month: string): string[][] {
+  const first = `${month}-01`;
+  const weekday = new Date(`${first}T00:00:00Z`).getUTCDay();
+  let day = addLocalDays(first, -((weekday + 6) % 7));
+  const weeks: string[][] = [];
+  do {
+    const week: string[] = [];
+    for (let i = 0; i < 7; i++, day = addLocalDays(day, 1)) week.push(day);
+    weeks.push(week);
+  } while (day.slice(0, 7) === month);
+  return weeks;
+}
+
+/** The "YYYY-MM" month `offset` months away. */
+export function shiftMonth(month: string, offset: number): string {
+  const [year, monthNumber] = month.split('-').map(Number);
+  const date = new Date(Date.UTC(year, monthNumber - 1 + offset, 1));
+  return date.toISOString().slice(0, 7);
+}
+
+/** Scheduled posts per local date, earliest first. */
+export function postsByDate<P extends Pick<JourneyPost, 'scheduledFor'>>(posts: readonly P[]): Map<string, P[]> {
+  const byDate = new Map<string, P[]>();
+  for (const post of [...posts].filter((p) => p.scheduledFor).sort((a, b) => a.scheduledFor!.localeCompare(b.scheduledFor!))) {
+    const date = post.scheduledFor!.slice(0, 10);
+    byDate.set(date, [...(byDate.get(date) ?? []), post]);
+  }
+  return byDate;
+}
+
+/** Posts that have something to download (reel or slides), newest first. */
+export function journeyGallery<P extends Pick<JourneyPost, 'files' | 'status' | 'updated'>>(posts: readonly P[]): P[] {
+  return posts.filter((p) => p.status !== 'rejected' && (p.files?.reel || p.files?.slides?.length)).sort((a, b) => b.updated.localeCompare(a.updated));
+}
+
+/** The production report of tasnie.journey. */
+export interface JourneyReport {
+  total: number;
+  byStatus: { status: JourneyStatus; label: string; count: number }[];
+  postedPerPlatform: Record<JourneyPlatform, number>;
+  /** Posts on every platform. */
+  postedEverywhere: number;
+  /** Posts approved and waiting to be uploaded somewhere. */
+  readyToPost: number;
+  /** Posts put on a platform for the first time in the last 7 days. */
+  postedLast7Days: number;
+  themes: { theme: string; count: number }[];
+  /** Ideas that became an approved reel, of all ideas not rejected (0..1). */
+  ideaToReel: number;
+}
+
+const firstPostedAt = (post: Pick<JourneyPost, 'posted'>) =>
+  Object.values(post.posted ?? {})
+    .map((entry) => entry?.at ?? '')
+    .filter(Boolean)
+    .sort((a, b) => a.localeCompare(b))[0];
+
+/** Count what tasnie.journey made and posted, as of `nowIso`. */
+export function journeyReport(posts: readonly JourneyPost[], nowIso: string): JourneyReport {
+  const statuses = Object.keys(JOURNEY_STATUS_LABEL) as JourneyStatus[];
+  const weekAgo = new Date(Date.parse(nowIso) - 7 * MS_PER_DAY).toISOString();
+  const themes = new Map<string, number>();
+  for (const post of posts) themes.set(post.idea.theme, (themes.get(post.idea.theme) ?? 0) + 1);
+  const living = posts.filter((p) => p.status !== 'rejected');
+  const reels = living.filter((p) => p.status === 'ready' || p.status === 'posted').length;
+  return {
+    total: posts.length,
+    byStatus: statuses.map((status) => ({ status, label: JOURNEY_STATUS_LABEL[status], count: posts.filter((p) => p.status === status).length })).filter((s) => s.count),
+    postedPerPlatform: Object.fromEntries(JOURNEY_PLATFORMS.map((platform) => [platform, posts.filter((p) => p.posted?.[platform]).length])) as Record<JourneyPlatform, number>,
+    postedEverywhere: posts.filter((p) => p.status === 'posted').length,
+    readyToPost: posts.filter((p) => p.status === 'ready').length,
+    postedLast7Days: posts.filter((p) => (firstPostedAt(p) ?? '') >= weekAgo).length,
+    themes: [...themes].map(([theme, count]) => ({ theme, count })).sort((a, b) => b.count - a.count || a.theme.localeCompare(b.theme)),
+    ideaToReel: living.length ? reels / living.length : 0,
+  };
+}
+
+/** Limits of an idea the owner types in. */
+export const MANUAL_IDEA_MAX_CHARS = 400;
+
+/** An idea typed by the owner, trimmed; problems (in Indonesian) when a field is missing or too long. */
+export function manualJourneyIdea(fields: Partial<Record<keyof JourneyIdea, string>>): { idea?: JourneyIdea; problems: string[] } {
+  const labels: Record<keyof JourneyIdea, string> = { theme: 'Tema', feeling: 'Perasaan penonton', angle: 'Sudut pandang', evidence: 'Dalil' };
+  const idea = Object.fromEntries((Object.keys(labels) as (keyof JourneyIdea)[]).map((key) => [key, (fields[key] ?? '').trim()])) as unknown as JourneyIdea;
+  const problems: string[] = [];
+  for (const key of ['theme', 'feeling'] as const) if (!idea[key]) problems.push(`${labels[key]} wajib diisi`);
+  for (const key of Object.keys(labels) as (keyof JourneyIdea)[]) if (idea[key].length > MANUAL_IDEA_MAX_CHARS) problems.push(`${labels[key]} terlalu panjang (maks ${MANUAL_IDEA_MAX_CHARS} huruf)`);
+  return problems.length ? { problems } : { idea, problems };
+}

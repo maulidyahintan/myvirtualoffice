@@ -158,6 +158,8 @@ export interface JourneyPost {
   illustrations?: (string | null)[];
   /** What the doodle scenes were written for (see animationKey); other than now = write them again. */
   animationKey?: string;
+  /** When the owner plans to post it, local "YYYY-MM-DDTHH:MM" (filled with the next free slot on approval). */
+  scheduledFor?: string;
   /** Files in data/journey/<id>/. */
   files?: { reel?: string; slides?: string[]; carouselZip?: string };
   posted?: Partial<Record<JourneyPlatform, { at: string; url?: string }>>;

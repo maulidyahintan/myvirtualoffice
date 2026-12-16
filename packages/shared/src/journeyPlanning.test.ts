@@ -1,0 +1,157 @@
+import { describe, expect, it } from 'vitest';
+import type { JourneyPost } from './journey.ts';
+import {
+  DEFAULT_JOURNEY_POST_TIMES,
+  addLocalDays,
+  isLocalTime,
+  journeyGallery,
+  journeyPostTimes,
+  journeyReport,
+  manualJourneyIdea,
+  monthWeeks,
+  nextJourneySlot,
+  postedChecklist,
+  postedOn,
+  postsByDate,
+  shiftMonth,
+} from './journeyPlanning.ts';
+
+function post(id: string, extra: Partial<JourneyPost> = {}): JourneyPost {
+  return {
+    id,
+    status: 'ready',
+    created: '2026-12-10T01:00:00Z',
+    updated: '2026-12-10T01:00:00Z',
+    idea: { theme: 'lelah', feeling: 'capek', angle: 'a', evidence: 'e' },
+    log: [],
+    ...extra,
+  };
+}
+
+describe('journeyPostTimes', () => {
+  it('keeps valid times, sorted and without repeats', () => {
+    expect(journeyPostTimes(['21:00', ' 07:15', 'besok', '21:00', '25:00'])).toEqual(['07:15', '21:00']);
+  });
+
+  it('falls back to the evening default when none is valid', () => {
+    expect(journeyPostTimes([])).toEqual([...DEFAULT_JOURNEY_POST_TIMES]);
+    expect(journeyPostTimes(undefined)).toEqual([...DEFAULT_JOURNEY_POST_TIMES]);
+  });
+});
+
+describe('nextJourneySlot', () => {
+  const times = ['07:00', '19:30'];
+
+  it('takes the next time today when it is still ahead', () => {
+    expect(nextJourneySlot([], times, '2026-12-16T12:00')).toBe('2026-12-16T19:30');
+  });
+
+  it('moves to tomorrow once today’s times have passed', () => {
+    expect(nextJourneySlot([], times, '2026-12-16T20:00')).toBe('2026-12-17T07:00');
+  });
+
+  it('skips slots other posts hold, but not rejected posts or the post itself', () => {
+    const posts = [post('a', { scheduledFor: '2026-12-16T19:30' }), post('b', { scheduledFor: '2026-12-17T07:00', status: 'rejected' }), post('c', { scheduledFor: '2026-12-17T07:00' })];
+    expect(nextJourneySlot(posts, times, '2026-12-16T12:00')).toBe('2026-12-17T19:30');
+    expect(nextJourneySlot(posts, times, '2026-12-16T12:00', 'a')).toBe('2026-12-16T19:30');
+  });
+});
+
+describe('postedChecklist', () => {
+  it('records newly ticked platforms and keeps the first time of those already posted', () => {
+    const { posted, status } = postedChecklist({ instagram: { at: 'pertama', url: 'https://ig/p/1' } }, ['instagram', 'tiktok'], 'sekarang');
+    expect(posted).toEqual({ instagram: { at: 'pertama', url: 'https://ig/p/1' }, tiktok: { at: 'sekarang' } });
+    expect(status).toBe('ready');
+  });
+
+  it('removes unticked platforms and ignores unknown ones', () => {
+    expect(postedChecklist({ facebook: { at: 'x' } }, ['myspace'], 'now').posted).toEqual({});
+  });
+
+  it('is posted once every platform is ticked', () => {
+    expect(postedChecklist(undefined, ['instagram', 'tiktok', 'youtube', 'facebook'], 'now').status).toBe('posted');
+  });
+});
+
+describe('postedOn', () => {
+  it('tells each platform', () => {
+    expect(postedOn({ posted: { youtube: { at: 'x' } } })).toEqual({ instagram: false, tiktok: false, youtube: true, facebook: false });
+  });
+});
+
+describe('calendar helpers', () => {
+  it('lists whole weeks from Monday covering the month', () => {
+    const weeks = monthWeeks('2026-12');
+    expect(weeks[0][0]).toBe('2026-11-30');
+    expect(weeks.at(-1)!.at(-1)).toBe('2027-01-03');
+    expect(weeks.every((w) => w.length === 7)).toBe(true);
+  });
+
+  it('moves between months and days across the year', () => {
+    expect(shiftMonth('2026-12', 1)).toBe('2027-01');
+    expect(shiftMonth('2026-01', -1)).toBe('2025-12');
+    expect(addLocalDays('2026-12-31', 1)).toBe('2027-01-01');
+  });
+
+  it('groups scheduled posts by date, earliest first', () => {
+    const byDate = postsByDate([post('b', { scheduledFor: '2026-12-16T19:30' }), post('a', { scheduledFor: '2026-12-16T07:00' }), post('c')]);
+    expect([...byDate.keys()]).toEqual(['2026-12-16']);
+    expect(byDate.get('2026-12-16')!.map((p) => p.id)).toEqual(['a', 'b']);
+  });
+
+  it('checks local times', () => {
+    expect(isLocalTime('2026-12-16T19:30')).toBe(true);
+    expect(isLocalTime('2026-12-16 19:30')).toBe(false);
+  });
+});
+
+describe('journeyGallery', () => {
+  it('shows posts with files, newest first, without rejected ones', () => {
+    const gallery = journeyGallery([
+      post('old', { files: { reel: 'reel.mp4' }, updated: '2026-12-01' }),
+      post('none'),
+      post('new', { files: { slides: ['slide-01.jpg'] }, updated: '2026-12-15' }),
+      post('gone', { files: { reel: 'reel.mp4' }, status: 'rejected' }),
+    ]);
+    expect(gallery.map((p) => p.id)).toEqual(['new', 'old']);
+  });
+});
+
+describe('journeyReport', () => {
+  it('counts statuses, platforms, the last week and themes', () => {
+    const report = journeyReport(
+      [
+        post('a', { status: 'posted', posted: { instagram: { at: '2026-12-15T10:00:00Z' }, tiktok: { at: '2026-12-15T10:00:00Z' }, youtube: { at: '2026-12-15T10:00:00Z' }, facebook: { at: '2026-12-15T10:00:00Z' } } }),
+        post('b', { status: 'ready', posted: { instagram: { at: '2026-11-01T10:00:00Z' } } }),
+        post('c', { status: 'idea', idea: { theme: 'cemas', feeling: 'f', angle: '', evidence: '' } }),
+        post('d', { status: 'rejected' }),
+      ],
+      '2026-12-16T00:00:00Z',
+    );
+    expect(report.total).toBe(4);
+    expect(report.byStatus).toEqual(expect.arrayContaining([{ status: 'ready', label: expect.any(String), count: 1 }]));
+    expect(report.postedPerPlatform).toEqual({ instagram: 2, tiktok: 1, youtube: 1, facebook: 1 });
+    expect(report.postedEverywhere).toBe(1);
+    expect(report.readyToPost).toBe(1);
+    expect(report.postedLast7Days).toBe(1);
+    expect(report.themes[0]).toEqual({ theme: 'lelah', count: 3 });
+    expect(report.ideaToReel).toBeCloseTo(2 / 3);
+  });
+
+  it('is empty without posts', () => {
+    expect(journeyReport([], '2026-12-16T00:00:00Z')).toMatchObject({ total: 0, ideaToReel: 0, themes: [] });
+  });
+});
+
+describe('manualJourneyIdea', () => {
+  it('trims the owner’s idea', () => {
+    expect(manualJourneyIdea({ theme: ' cemas ', feeling: ' overthinking ', angle: '', evidence: 'QS. Ath-Thalaq: 3' })).toEqual({
+      idea: { theme: 'cemas', feeling: 'overthinking', angle: '', evidence: 'QS. Ath-Thalaq: 3' },
+      problems: [],
+    });
+  });
+
+  it('needs a theme and a feeling, and refuses very long fields', () => {
+    expect(manualJourneyIdea({ angle: 'x'.repeat(401) }).problems).toEqual(['Tema wajib diisi', 'Perasaan penonton wajib diisi', 'Sudut pandang terlalu panjang (maks 400 huruf)']);
+  });
+});
