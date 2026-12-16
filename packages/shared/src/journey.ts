@@ -152,6 +152,10 @@ export interface JourneyPost {
   audioSeconds?: (number | null)[];
   /** The Gemini model that spoke the post, so later beats keep the same voice. */
   voiceModel?: string;
+  /** English picture description per beat (objects, places, light; never living beings). */
+  visuals?: string[];
+  /** Picture file per beat in the post's folder, null while not drawn. */
+  illustrations?: (string | null)[];
   /** Files in data/journey/<id>/. */
   files?: { reel?: string; slides?: string[]; carouselZip?: string };
   posted?: Partial<Record<JourneyPlatform, { at: string; url?: string }>>;

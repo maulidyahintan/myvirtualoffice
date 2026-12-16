@@ -109,9 +109,23 @@ async function beatPhrases(post: JourneyPost, dir: string): Promise<SubtitlePhra
   return phrases;
 }
 
+/** Each beat's picture as a data URL for the reel (the renderer can't read the post's folder), null when none. */
+export function illustrationUrls(post: JourneyPost, dir: string): (string | null)[] {
+  return (post.illustrations ?? []).map((file) => {
+    const location = file ? path.join(dir, file) : undefined;
+    return location && fs.existsSync(location) ? `data:image/jpeg;base64,${fs.readFileSync(location).toString('base64')}` : null;
+  });
+}
+
 async function renderReel(post: JourneyPost, dir: string): Promise<void> {
   const url = await videoBundle();
-  const inputProps = { beats: post.script!.beats, seconds: post.audioSeconds ?? [], phrases: await beatPhrases(post, dir), handle: JOURNEY_HANDLE };
+  const inputProps = {
+    beats: post.script!.beats,
+    seconds: post.audioSeconds ?? [],
+    phrases: await beatPhrases(post, dir),
+    illustrations: illustrationUrls(post, dir),
+    handle: JOURNEY_HANDLE,
+  };
   const composition = await selectComposition({ serveUrl: url, id: 'JourneyReel', inputProps });
   const silent = path.join(dir, SILENT_REEL);
   await renderMedia({ composition, serveUrl: url, codec: 'h264', outputLocation: silent, inputProps, muted: true, overwrite: true });

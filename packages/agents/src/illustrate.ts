@@ -42,8 +42,17 @@ export function illustrationReady(): boolean {
   return Boolean(process.env.CLOUDFLARE_ACCOUNT_ID?.trim() && process.env.CLOUDFLARE_API_TOKEN?.trim());
 }
 
+/** The look and size of a picture; the children's channel's wide picture-book style by default. */
+export interface PictureStyle {
+  style: string;
+  width: number;
+  height: number;
+}
+
+const CHANNEL_PICTURE: PictureStyle = { style: STYLE, width: WIDTH, height: HEIGHT };
+
 /** Generate one picture; returns JPEG bytes. */
-export async function drawPicture(prompt: string): Promise<Buffer> {
+export async function drawPicture(prompt: string, look: PictureStyle = CHANNEL_PICTURE): Promise<Buffer> {
   const account = process.env.CLOUDFLARE_ACCOUNT_ID?.trim();
   const token = process.env.CLOUDFLARE_API_TOKEN?.trim();
   if (!account || !token) throw new IllustrationUnavailable('CLOUDFLARE_ACCOUNT_ID / CLOUDFLARE_API_TOKEN belum diisi di .env');
@@ -51,15 +60,15 @@ export async function drawPicture(prompt: string): Promise<Buffer> {
   if (usage.exhaustedAt) throw new IllustrationUnavailable('Jatah ilustrasi AI gratis hari ini sudah habis');
 
   const model = process.env.CLOUDFLARE_IMAGE_MODEL?.trim() || MODEL;
-  const text = `${prompt.trim()} ${STYLE}`;
+  const text = `${prompt.trim()} ${look.style}`;
   // FLUX.2 takes multipart form fields (with an exact size); FLUX.1 schnell takes JSON (always square)
   let body: FormData | string;
   const headers: Record<string, string> = { authorization: `Bearer ${token}` };
   if (model.includes('flux-2')) {
     body = new FormData();
     body.set('prompt', text);
-    body.set('width', String(WIDTH));
-    body.set('height', String(HEIGHT));
+    body.set('width', String(look.width));
+    body.set('height', String(look.height));
   } else {
     body = JSON.stringify({ prompt: text, steps: 8 });
     headers['content-type'] = 'application/json';

@@ -24,6 +24,7 @@
 //   npm run kantor -- journey-tulis <id>        (tulis ulang naskah journey, mengikuti catatan pemilik)
 //   npm run kantor -- journey-produksi <id>     (isi suara AI journey lalu render reel & carousel)
 //   npm run kantor -- journey-render <id>       (render ulang reel & carousel yang sudah bersuara)
+//   npm run kantor -- journey-ilustrasi <id>    (gambar ilustrasi AI per beat untuk latar reel)
 //   npm run kantor -- laporan
 //   npm run kantor -- status
 //   npm run kantor -- aksi-baru <nama> | aksi-setujui <nama> | aksi-tolak <nama>  (Pembuat Aksi: aksi baru yang diminta Sutradara)
@@ -35,6 +36,7 @@ import { makeProduct, redrawProduct, runDailyProductIfDue } from './productMaker
 import { makeJourneyPosts, writeJourney } from './journey.ts';
 import { postsPerDay, produceJourney, runDailyJourneyIfDue } from './journeyDaily.ts';
 import { renderJourney } from './journeyRender.ts';
+import { illustrateJourney } from './journeyIllustrate.ts';
 import { shortFromScenes, splitIntoShorts } from './shorts.ts';
 import {
   regenerateMetadata,
@@ -98,6 +100,9 @@ async function main() {
     case 'journey-produksi':
     case 'journey-produce':
       return runMarked(`journey-${need(arg1)}`, () => produceJourney(arg1!));
+    case 'journey-ilustrasi':
+    case 'journey-illustrate':
+      return runMarked(`journey-${need(arg1)}`, async () => console.log(`${await illustrateJourney(arg1!)} beat bergambar`));
     case 'journey-render':
       return runMarked(`journey-${need(arg1)}`, () => renderJourney(arg1!));
     case 'produk-gambar-ulang':

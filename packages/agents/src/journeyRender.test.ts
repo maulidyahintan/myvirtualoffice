@@ -1,6 +1,9 @@
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { FPS, JOURNEY_BREATH_SECONDS, type JourneyPost } from '@kantor/shared';
-import { placedVoices, slideFile, voiceMixArgs } from './journeyRender.ts';
+import { illustrationUrls, placedVoices, slideFile, voiceMixArgs } from './journeyRender.ts';
 
 const post = (audio: (string | null)[], seconds: (number | null)[]): JourneyPost => ({
   id: 'journey-r',
@@ -52,5 +55,19 @@ describe('slideFile', () => {
   it('numbers slides so they sort in order', () => {
     expect(slideFile(3)).toBe('slide-03.jpg');
     expect(slideFile(10)).toBe('slide-10.jpg');
+  });
+});
+
+describe('illustrationUrls', () => {
+  it('embeds each drawn picture and leaves beats without one empty', () => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'kantor-journey-pictures-'));
+    fs.writeFileSync(path.join(dir, 'a.jpg'), 'jpg');
+    const urls = illustrationUrls({ ...post(['x', 'y', 'z'], [1, 1, 1]), illustrations: ['a.jpg', null, 'missing.jpg'] }, dir);
+    expect(urls).toEqual([`data:image/jpeg;base64,${Buffer.from('jpg').toString('base64')}`, null, null]);
+    fs.rmSync(dir, { recursive: true, force: true });
+  });
+
+  it('is empty for a post without pictures', () => {
+    expect(illustrationUrls(post(['x'], [1]), '/nowhere')).toEqual([]);
   });
 });
