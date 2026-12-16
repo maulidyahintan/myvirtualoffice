@@ -1,6 +1,7 @@
 import React from 'react';
 import { AbsoluteFill, Easing, interpolate, spring, useCurrentFrame, useVideoConfig } from 'remotion';
-import type { Action, Scene as AdeganData, Character as KarakterId } from '@kantor/shared/types';
+import type { Action, BackgroundVideo, Scene as AdeganData, Character as KarakterId } from '@kantor/shared/types';
+import { VideoBackdrop } from './backgrounds/VideoBackdrop';
 import { Backdrop, DARK_BACKGROUNDS, STORM_BACKGROUNDS } from './backgrounds/Backdrop';
 import { LightningCuesProvider, lightningAt } from './backgrounds/LightningCues';
 import { activeActions, didEarlier, expressionAt, hasTimedActions, timeActions } from '@kantor/shared/sceneTimeline';
@@ -672,7 +673,9 @@ export const SceneView: React.FC<{
   latarBaru?: boolean;
   /** one calm wide shot for the whole scene (a book illustration: everyone in view, no camera beats) */
   wideShot?: boolean;
-}> = ({ data, durasi, denganSubtitle, indeks = 0, sebelumnya = [], transisi = 0, latarBaru = true, wideShot = false }) => {
+  /** a painted Motlab background replacing the drawn one (and its drawn foreground, which would clash) */
+  backgroundVideo?: BackgroundVideo;
+}> = ({ data, durasi, denganSubtitle, indeks = 0, sebelumnya = [], transisi = 0, latarBaru = true, wideShot = false, backgroundVideo }) => {
   const frame = useCurrentFrame();
   const { fps, width: fw, height: fh } = useVideoConfig();
   const vertikal = fh > fw;
@@ -954,7 +957,7 @@ export const SceneView: React.FC<{
           }}
         >
           <div style={stageStyle(kamLatar, fw, fh)}>
-            <Backdrop id={data.background} />
+            {backgroundVideo ? <VideoBackdrop video={backgroundVideo} /> : <Backdrop id={data.background} />}
             {adaPintu ? <FrontDoor open={bukaPintu} /> : null}
             {/* Mochi di kasur ikut bidang latar, supaya tidak bergeser dari kasurnya saat kamera bergerak */}
             {fall && kasur ? (
@@ -1119,7 +1122,7 @@ export const SceneView: React.FC<{
         </div>
 
         {/* lapisan depan: perabot/tanaman kabur yang menyapu cepat saat kamera bergerak */}
-        {lensa.depan > 0.05 && !isDoa ? (
+        {lensa.depan > 0.05 && !isDoa && !backgroundVideo ? (
           <div style={{ ...stageStyle(clampCamera(kamDepan, fw, fh), fw, fh), opacity: lensa.depan, filter: 'blur(5px)' }}>
             <Foreground id={data.background} />
           </div>

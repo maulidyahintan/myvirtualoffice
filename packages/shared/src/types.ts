@@ -359,6 +359,15 @@ export interface EpisodeVideoProps {
   outroFrame?: number;
   /** Speed of the opening music so the whole track fits the opening (1 = normal). */
   introMusicRate?: number;
+  /** Painted Motlab backgrounds that replace the drawn ones (the characters stay as they are). */
+  backgroundVideos?: Partial<Record<Background, BackgroundVideo>>;
+}
+
+/** A looping background clip in the video package's public folder, painted at the stage size (1920×1080 or larger). */
+export interface BackgroundVideo {
+  src: string;
+  /** Length of one loop in frames: the clip repeats seamlessly. */
+  frames: number;
 }
 
 export type RecordingMode = 'sequential' | 'per-scene';
@@ -485,6 +494,8 @@ export interface AppConfig {
   faceStyle?: FaceStyle;
   /** Default visual style for new renders (episodes can override). */
   visualStyle?: VisualStyle;
+  /** Paint the backgrounds with Motlab (light, depth, soft motion) instead of the drawn ones; on unless false. */
+  paintedBackgrounds?: boolean;
   /** Backgrounds the Director must not use. */
   disabledBackgrounds?: Background[];
   /** Display names of backgrounds (overrides BACKGROUND_LABEL). */
