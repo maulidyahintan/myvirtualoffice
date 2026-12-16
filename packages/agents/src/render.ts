@@ -5,6 +5,7 @@ import { spawn } from 'node:child_process';
 import { memorizationShortHook } from '@kantor/shared/shortsHook';
 import { chapterStartsWithBridges, compilationBridges, COMPILATION_BRIDGE_SECONDS } from '@kantor/shared/compilationBridge';
 import { SILENCE_FILTER, parseSilences } from './speechPauses.ts';
+import { preparePaintedBackgrounds } from './paintBackgrounds.ts';
 import {
   ensureDir,
   memorizationFilter,
@@ -29,6 +30,7 @@ import {
   type AppConfig,
   type VideoMusic,
   faceStyleOf,
+  isPaintedBackgroundsOn,
   type ThumbnailProps,
   type SpeechAlignment,
 } from '@kantor/shared';
@@ -365,6 +367,9 @@ export async function renderEpisode(ep: Episode, onLine?: (s: string) => void): 
   // efek karakter / efek hafalan sudah mengatur nada → nada episode tidak ditumpuk lagi
   const pakaiEfek = ep.characterEffects !== false && (ep.idea.type === 'memorization' || ep.recordingMode === 'per-scene');
   const nada = pakaiEfek ? 0 : (ep.voicePitch ?? 0);
+  // painted Motlab backgrounds behind the same characters (story videos; a failed painting keeps the drawn one)
+  const backgroundVideos =
+    ep.idea.type !== 'memorization' && isPaintedBackgroundsOn(cfg) ? await preparePaintedBackgrounds(ep.scenes.map((scene) => scene.background), onLine) : undefined;
   const props: KnownKeys<EpisodeVideoProps> = {
     channelName: cfg.channelName,
     title: ep.script?.title ?? ep.idea.title,
@@ -381,6 +386,7 @@ export async function renderEpisode(ep: Episode, onLine?: (s: string) => void): 
     music: musikVideo(cfg, ep.idea.format ?? 'standard'),
     characterLooks: cfg.characterLooks,
     faceStyle: faceStyleOf(cfg),
+    backgroundVideos,
   };
   const propsFile = path.join(dir, `${ep.id}.props.json`);
   fs.writeFileSync(propsFile, JSON.stringify(props));

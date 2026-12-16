@@ -32,3 +32,4 @@ export * from './journeyStore.ts';
 export * from './journeyAnimation.ts';
 export * from './journeyPlanning.ts';
 export * from './journeyDrive.ts';
+export * from './paintedBackgrounds.ts';

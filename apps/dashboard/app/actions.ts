@@ -953,6 +953,8 @@ export async function setEpisodeVisualStyle(form: FormData) {
 export async function saveVisualStyle(form: FormData) {
   const cfg = loadConfig();
   cfg.visualStyle = teks(form, 'gaya') === 'ai-illustration' ? 'ai-illustration' : undefined;
+  // painted backgrounds are on unless switched off, so only "off" is written
+  cfg.paintedBackgrounds = form.get('lukisan') === 'on' ? undefined : false;
   saveConfig(cfg);
   revalidatePath('/settings');
 }

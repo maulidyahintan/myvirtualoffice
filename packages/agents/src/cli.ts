@@ -31,13 +31,14 @@
 //   npm run kantor -- status
 //   npm run kantor -- aksi-baru <nama> | aksi-setujui <nama> | aksi-tolak <nama>  (Pembuat Aksi: aksi baru yang diminta Sutradara)
 import './env.ts';
-import { CHAT_AGENTS, contentDuration, getEpisode, autoShortsCount, listEpisodes, setStatus, STATUS_LABEL, markDone, markBusy, addChatMessage, type ChatAgent, aiJobMarker, isBusy, shortsSplitMarker, parseSceneSelection, PRODUCT_TYPES, getJourneyPost, setJourneyStatus, journeyDriveMarker } from '@kantor/shared';
+import { CHAT_AGENTS, contentDuration, getEpisode, autoShortsCount, listEpisodes, setStatus, STATUS_LABEL, markDone, markBusy, addChatMessage, type ChatAgent, aiJobMarker, isBusy, shortsSplitMarker, parseSceneSelection, PRODUCT_TYPES, getJourneyPost, setJourneyStatus, journeyDriveMarker, type Background } from '@kantor/shared';
 import { replyToChat } from './chat.ts';
 import { uninstallScheduler, installScheduler, runDailyResearchIfDue } from './automation.ts';
 import { makeProduct, redrawProduct, runDailyProductIfDue } from './productMaker.ts';
 import { makeJourneyPosts, researchJourney, writeJourney } from './journey.ts';
 import { postsPerDay, produceJourney, runDailyJourneyIfDue } from './journeyDaily.ts';
 import { uploadJourneyToDriveLogged } from './drive/journeyDrive.ts';
+import { currentKeys, paintBackground, readManifest, readPaintingSources } from './paintBackgrounds.ts';
 import { renderJourney } from './journeyRender.ts';
 import { illustrateJourney } from './journeyIllustrate.ts';
 import { animateJourney } from './journeyAnimate.ts';
@@ -116,6 +117,9 @@ async function main() {
         await animateJourney(arg1!, { fresh: true });
         await renderJourney(arg1!);
       });
+    case 'latar-motlab':
+    case 'paint-backgrounds':
+      return paintBackgroundsCommand(process.argv.slice(3));
     case 'journey-drive':
       return runMarked(journeyDriveMarker(need(arg1)), () => uploadJourneyToDriveLogged(arg1!));
     case 'journey-render':
@@ -283,6 +287,25 @@ async function main() {
  * AI helper jobs on one episode never run side by side (repeated clicks would spend the small free
  * quota twice and write over each other): a second one while the first is running is skipped.
  */
+/**
+ * Paint Motlab backgrounds: the given ones, or every one that is missing or out of date ("semua" repaints all).
+ */
+async function paintBackgroundsCommand(ids: string[]) {
+  const sources = readPaintingSources();
+  const keys = currentKeys(sources);
+  const manifest = readManifest();
+  const all = Object.keys(keys) as Background[];
+  const unknown = ids.filter((id) => id !== 'semua' && !all.includes(id as Background));
+  if (unknown.length) throw new Error(`Latar tidak dikenal: ${unknown.join(', ')}. Pilihan: ${all.join(', ')}`);
+  const chosen = ids.includes('semua') ? all : ids.length ? (ids as Background[]) : all.filter((id) => manifest[id]?.key !== keys[id]);
+  if (!chosen.length) return console.log('Semua latar Motlab sudah terlukis dan terbaru.');
+  for (const [i, id] of chosen.entries()) {
+    console.log(`(${i + 1}/${chosen.length}) Melukis ${id}…`);
+    await paintBackground(id, sources);
+  }
+  console.log(`${chosen.length} latar selesai dilukis.`);
+}
+
 async function oneAtATime(id: string, work: () => Promise<void>) {
   const marker = aiJobMarker(id);
   if (isBusy(marker)) {
