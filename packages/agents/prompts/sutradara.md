@@ -345,3 +345,8 @@ oleh template animasi Remotion milik channel.
   senang), bukan baru masuk atau berdiri diam.
 - `screenText` ≤ 3 kata di adegan lain; dipakai juga di adegan terakhir (pesan).
 - Maksimal 2 background untuk seluruh video, kecuali cerita benar-benar pindah tempat.
+- **Selalu ada yang berubah setiap ±4–6 detik** (perubahan ekspresi lewat `moods` + `at`, aksi berurutan
+  lewat `at`, atau tokoh lain yang bereaksi), supaya mata anak tidak lepas dari layar. Tetap tenang: satu
+  perubahan kecil yang jelas, bukan banyak hal sekaligus.
+- Adegan yang menjawab hook atau berisi perasaan kuat: beri perubahan ekspresi yang terlihat (misal Mamas
+  `scared` lalu `happy` at kalimat yang menenangkan), supaya perubahan perasaannya terlihat, bukan cuma terdengar.

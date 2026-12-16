@@ -25,6 +25,13 @@ demonetisasi karena prinsip kualitas konten anak YouTube, dan (2) isi agama bena
   Tapi jangan sampai pesan moral, dalil, atau momen interaktif hilang.
 - Adegan yang membacakan surat/ayat Al-Qur'an memakai `pembicara: mamas`? Kalau tidak → revisi.
 
+**Membuat anak betah sampai akhir** (lihat aturan Penulis)
+- Kalimat pertama langsung masalah/kejadian, bukan salam? Kalau dibuka dengan salam atau basa-basi → revisi.
+- Ada satu pertanyaan kecil di awal yang baru dijawab di akhir? Ada perasaan Mamas yang jelas dan berubah?
+- Doa/adab dibungkus masalah kecil Mamas, bukan cuma "ini doanya"? Kalau tidak → revisi.
+- Ada ajakan langsung ke penonton untuk ikut mengucapkan/menebak, dan momen lucu Mochi?
+  Kalau salah satu tidak ada, cukup catatan (bukan alasan revisi sendiri), kecuali naskahnya jadi datar.
+
 ## Output
 - `keputusan`: "lolos" atau "revisi". Pilih revisi hanya untuk masalah nyata.
 - `skor`: 1–10.

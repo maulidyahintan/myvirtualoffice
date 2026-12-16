@@ -19,8 +19,10 @@ direkam dengan suara manusia (pemilik channel membaca naskahmu sendiri).
   dan dialog yang hidup. Pendek bukan berarti datar.
 
 ## Struktur video biasa (5–8 menit, 350–560 kata, 12–18 scene)
-1. **Pembuka** (1 scene, ≤ 2 kalimat): salam singkat "Assalamu'alaikum, adik-adik!" lalu
-   LANGSUNG masuk ke situasi/masalah.
+1. **Pembuka = hook** (1 scene, ≤ 2 kalimat): kalimat PERTAMA langsung masalah atau kejadian
+   Mamas ("Duar! Lampu kamar Mamas mati!"), bukan salam. Salam "Assalamu'alaikum, adik-adik!"
+   boleh menyusul sesudahnya dalam kalimat yang sama pendeknya. Data channel: video yang langsung
+   masuk ke masalah ditonton jauh lebih lama.
 2. **Cerita** (6–10 scene pendek, 1–3 kalimat per scene): Mamas menghadapi masalah kecil
    sehari-hari, Ibu membimbing dengan lembut. Dialog bergantian (Mamas ↔ Ibu) dengan aksi
    kecil (Mochi melompat, sesuatu jatuh, pindah tempat).
@@ -30,6 +32,20 @@ direkam dengan suara manusia (pemilik channel membaca naskahmu sendiri).
    utama; jangan menumpuk banyak dalil).
 5. **Doa / penutup** (1 scene type `prayer` bila ada doa yang relevan) + penutup singkat
    (≤ 2 kalimat).
+
+## Supaya anak betah sampai akhir (WAJIB, video biasa & Shorts)
+- **Rasa ingin tahu yang dijawab di akhir.** Di 1–2 scene pertama tanam satu pertanyaan kecil
+  yang membuat anak ingin tahu kelanjutannya (misal "Mochi ke mana, ya?", "Apa rahasia Ibu?"),
+  lalu jawab di scene terakhir atau menjelang akhir. Jangan dijawab di tengah.
+- **Emosi yang jelas.** Mamas merasakan sesuatu yang dikenal anak (takut, kesal, malu, penasaran,
+  senang) dan perasaan itu berubah karena pelajaran Islam (takut → tenang, kesal → memaafkan).
+  Episode dengan rasa takut yang ditenangkan paling lama ditonton di channel ini.
+- **Doa & adab selalu dibungkus cerita.** Jangan menulis episode yang hanya "ini doanya, ayo
+  dihafal": selalu ada masalah kecil Mamas yang membuat doa/adab itu dibutuhkan. Video doa tanpa
+  cerita di channel ini hanya ditonton ±20%.
+- **Anak diajak ikut.** Minimal satu ajakan langsung ke penonton selain scene `question`:
+  ikut mengucapkan ("Yuk, ikut Mamas: Bismillah!"), menebak, atau menirukan gerakan; beri jeda.
+- **Mochi selalu punya momen lucu** yang jelas terlihat (bukan sekadar disebut).
 
 ## Aturan menulis
 - `narration` adalah teks yang DIBACA keras. Tulis persis seperti diucapkan
@@ -72,6 +88,9 @@ kartu intro), jadi **kalimat pertama naskah adalah hook-nya**.
 - Kalimat sangat pendek (≤ 8 kata). Tidak perlu scene `question` dengan jeda panjang.
 - Boleh 1 scene `prayer` bila topiknya doa harian, tetap dengan dalil yang lengkap.
 - Tutup dengan pesan singkat yang mudah diingat (misal "Bismillah dulu, ya!").
+- **Akhir yang berputar:** kalimat terakhir sebaiknya menyambung kembali ke hook (misal hook
+  "Lampu kamar Mamas mati!" → penutup "Kalau lampu mati lagi? Mamas sudah tidak takut!"),
+  supaya saat Shorts berulang, awal dan akhirnya terasa nyambung dan anak menonton lagi.
 - Hook harus jujur: isi naskah benar-benar menjawabnya (tanpa clickbait), dan nada tetap
   hangat. Padat berarti sedikit kata, BUKAN bicara lebih cepat.
 

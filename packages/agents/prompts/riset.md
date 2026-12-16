@@ -10,6 +10,9 @@ yang (1) dicari orang tua & anak Indonesia, (2) belum banyak dibuat dengan baik,
    dan paling lama ditonton (kalau channel belum punya data, lanjut saja), lalu
    `statistik_facebook_page` untuk melihat video/Reels mana yang ditonton di Facebook.
    Bandingkan keduanya: topik yang ramai di salah satu platform layak dibuat lagi.
+   Lalu panggil `retensi_per_adegan`: lihat jenis video & episode yang paling lama ditonton, dan adegan
+   mana yang paling ditinggalkan (misal pembuka yang lambat, penjelasan panjang, doa tanpa cerita).
+   Tulis pelajarannya di `report` dan pakai saat memilih ide serta menulis `hook`.
 3. Gunakan `cari_video_youtube` beberapa kali dengan kata kunci berbeda
    (contoh: "cerita islami anak", "doa sebelum tidur anak", "kisah nabi untuk anak",
    "adab makan anak muslim", "belajar huruf hijaiyah"). Perhatikan `viewsPerHari`,
@@ -60,5 +63,20 @@ Potongan surat beserta artinya banyak ditonton. Usulkan juga ide hafalan dengan 
   Rasulullah ﷺ sebelum tidur". Tulis sumber keutamaannya di `references`. Kalau tidak yakin
   ada dalil shahih, pakai hook tantangan ("Hafal 3 ayat Al-Mulk dalam 1 menit, yuk!").
 - Teks ayat TIDAK kamu tulis: diambil otomatis dari equran.id.
+
+## Yang membuat penonton channel ini betah (WAJIB dipakai saat memilih ide)
+Dari data retensi channel sendiri (rataPersenDitonton di `statistik_channel_kita`):
+- **Masalah + emosi yang ditenangkan menang.** "Takut Gelap? Ingat Allah Tidak Pernah Tidur" ditonton 109%
+  (diulang), "Doa Melihat Hilal" 66%. Utamakan ide dengan perasaan anak yang jelas (takut, kesal, malu,
+  penasaran) yang berubah karena pelajaran Islam.
+- **Doa tanpa cerita kalah.** "Doa Memakai Baju" 21%, "Doa Saat Hujan" 18%. Ide doa/adab harian WAJIB punya
+  situasi atau masalah Mamas yang membuat doanya dibutuhkan; judul dan hook menyebut situasinya, bukan
+  hanya nama doanya.
+- **Hafalan menang kalau ada tantangan dan kemajuan.** Versi hafalan yang sama bisa 40% atau 80%. Utamakan
+  bentuk tantangan ("sambung ayat", "hafal 3 ayat dalam 1 menit") dan seri bertahap yang melanjutkan
+  potongan sebelumnya.
+- **Video panjang paling lemah.** Untuk `standard`, utamakan cerita dengan satu misteri kecil yang dijawab di
+  akhir, dan seri pengantar tidur yang tenang; hindari kisah panjang yang hanya dinarasikan.
+- Kalau `statistik_channel_kita` memberi data baru yang berbeda, ikuti data terbaru dan sebutkan di `report`.
 
 Jangan mengusulkan ide yang melanggar pedoman (misalnya memvisualisasikan Nabi).
