@@ -1,0 +1,642 @@
+{
+  "id": "fairytales-buku-dongeng-full-colour-0bvn",
+  "type": "fairytales",
+  "title": "Seri Dongeng Tasnie Jilid 4: Bersih, Rapi, dan Amanah",
+  "status": "needs_review",
+  "created": "2026-12-15T07:07:45.827Z",
+  "updated": "2026-12-15T07:43:44.281Z",
+  "note": "Siap ditinjau: periksa isi dan dalilnya, lalu setujui.",
+  "content": {
+    "kind": "fairytales",
+    "series": "Seri Dongeng Tasnie",
+    "volume": 4,
+    "theme": "Bersih, Rapi, dan Amanah",
+    "stories": [
+      {
+        "title": "Mainan Kembali ke Kotak",
+        "pages": [
+          {
+            "text": "Mamas bermain balok dan mobil-mobilan. Seru sekali!",
+            "scene": {
+              "background": "living-room",
+              "characters": [
+                "mamas"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "stacking-blocks"
+                }
+              ],
+              "props": [
+                "building-blocks",
+                "toy-car"
+              ]
+            }
+          },
+          {
+            "text": "Mochi lewat. Aduh, Mochi tersandung mainan!",
+            "scene": {
+              "background": "living-room",
+              "characters": [
+                "mamas",
+                "mochi"
+              ],
+              "expression": "surprised",
+              "actions": [
+                {
+                  "character": "mochi",
+                  "action": "startled"
+                }
+              ],
+              "props": [
+                "building-blocks",
+                "toy-car"
+              ]
+            }
+          },
+          {
+            "text": "Ibu tersenyum. \"Mas, ayo kembalikan mainan ke kotaknya.\"",
+            "scene": {
+              "background": "living-room",
+              "characters": [
+                "mother",
+                "mamas"
+              ],
+              "expression": "thinking",
+              "props": [
+                "toy-box",
+                "building-blocks"
+              ]
+            }
+          },
+          {
+            "text": "Satu, dua, tiga! Mamas memasukkan mainan ke kotak.",
+            "scene": {
+              "background": "living-room",
+              "characters": [
+                "mamas"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "putting-toys-in-box"
+                }
+              ],
+              "props": [
+                "toy-box"
+              ]
+            }
+          },
+          {
+            "text": "Ruangan jadi rapi. Mochi tidur dengan nyaman.",
+            "scene": {
+              "background": "living-room",
+              "characters": [
+                "mamas",
+                "mochi"
+              ],
+              "expression": "calm",
+              "actions": [
+                {
+                  "character": "mochi",
+                  "action": "sleeping"
+                }
+              ],
+              "props": [
+                "toy-box"
+              ]
+            }
+          },
+          {
+            "text": "Ibu memeluk Mamas. \"Rapi itu indah, Mas!\"",
+            "scene": {
+              "background": "living-room",
+              "characters": [
+                "mother",
+                "mamas"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mother",
+                  "action": "hugging"
+                }
+              ],
+              "props": [
+                "toy-box"
+              ]
+            }
+          }
+        ],
+        "lesson": {
+          "arabic": "إِنَّ اللَّهَ جَمِيلٌ يُحِبُّ الْجَمَالَ",
+          "latin": "Innallaaha jamiilun yuhibbul jamaal",
+          "meaning": "Sesungguhnya Allah itu indah dan menyukai keindahan.",
+          "source": "HR. Muslim no. 91"
+        },
+        "moral": "Yuk, rapikan mainan setelah bermain, supaya rumah indah!"
+      },
+      {
+        "title": "Gosok Gigi Sebelum Tidur",
+        "pages": [
+          {
+            "text": "Mamas makan kue cokelat. Hmm, enak sekali!",
+            "scene": {
+              "background": "kitchen",
+              "characters": [
+                "mamas"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "eating",
+                  "heldItem": "chocolate-cake"
+                }
+              ]
+            }
+          },
+          {
+            "text": "Malam tiba. Mamas menguap, ingin langsung tidur.",
+            "scene": {
+              "background": "bedroom-night",
+              "characters": [
+                "mamas",
+                "mother"
+              ],
+              "expression": "calm",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "yawning-wide"
+                }
+              ]
+            }
+          },
+          {
+            "text": "\"Mas, gigimu belum disikat,\" kata Ibu lembut.",
+            "scene": {
+              "background": "bedroom-night",
+              "characters": [
+                "mother",
+                "mamas"
+              ],
+              "expression": "thinking"
+            }
+          },
+          {
+            "text": "Mamas menyikat gigi. Sikat, sikat, sikat!",
+            "scene": {
+              "background": "ablution",
+              "characters": [
+                "mamas"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "brushing-teeth"
+                }
+              ]
+            }
+          },
+          {
+            "text": "Gigi Mamas bersih dan wangi. Senyumnya cerah!",
+            "scene": {
+              "background": "bedroom-night",
+              "characters": [
+                "mamas",
+                "mother"
+              ],
+              "expression": "happy"
+            }
+          },
+          {
+            "text": "Mamas tidur nyenyak dengan gigi yang bersih.",
+            "scene": {
+              "background": "bedroom-night",
+              "characters": [
+                "mamas"
+              ],
+              "expression": "calm",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "sleeping-in-bed"
+                }
+              ],
+              "props": [
+                "pillow"
+              ]
+            }
+          }
+        ],
+        "lesson": {
+          "arabic": "الطُّهُورُ شَطْرُ الْإِيمَانِ",
+          "latin": "Ath-thuhuuru syathrul iimaan",
+          "meaning": "Bersuci (kebersihan) adalah sebagian dari iman.",
+          "source": "HR. Muslim no. 223"
+        },
+        "moral": "Yuk, sikat gigi sebelum tidur setiap malam!"
+      },
+      {
+        "title": "Mamas dan Genangan Air",
+        "pages": [
+          {
+            "text": "Habis hujan, Mamas dan Ali bermain di halaman.",
+            "scene": {
+              "background": "yard",
+              "characters": [
+                "mamas",
+                "friend"
+              ],
+              "expression": "happy",
+              "props": [
+                "ball"
+              ]
+            }
+          },
+          {
+            "text": "Ada genangan air! Mamas melompat. Hop!",
+            "scene": {
+              "background": "yard",
+              "characters": [
+                "mamas",
+                "friend"
+              ],
+              "expression": "happy"
+            }
+          },
+          {
+            "text": "Byur! Mamas jatuh ke genangan. Bajunya kotor.",
+            "scene": {
+              "background": "yard",
+              "characters": [
+                "mamas",
+                "friend"
+              ],
+              "expression": "surprised",
+              "actions": [
+                {
+                  "character": "friend",
+                  "action": "startled"
+                }
+              ]
+            }
+          },
+          {
+            "text": "Ali memegang pundak Mamas. \"Kamu tidak apa-apa?\"",
+            "scene": {
+              "background": "yard",
+              "characters": [
+                "friend",
+                "mamas"
+              ],
+              "expression": "calm"
+            }
+          },
+          {
+            "text": "Ibu tersenyum di teras. \"Ayo dibersihkan, Mas.\"",
+            "scene": {
+              "background": "house-front",
+              "characters": [
+                "mother",
+                "mamas"
+              ],
+              "expression": "calm"
+            }
+          },
+          {
+            "text": "Mamas mencuci tangan dan kaki sampai bersih.",
+            "scene": {
+              "background": "ablution",
+              "characters": [
+                "mamas"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "lifting-water-dipper"
+                }
+              ]
+            }
+          },
+          {
+            "text": "Segar sekali! Allah menyukai orang yang bersih.",
+            "scene": {
+              "background": "living-room",
+              "characters": [
+                "mamas",
+                "mother"
+              ],
+              "expression": "happy"
+            }
+          }
+        ],
+        "lesson": {
+          "arabic": "إِنَّ اللَّهَ يُحِبُّ التَّوَّابِينَ وَيُحِبُّ الْمُتَطَهِّرِينَ",
+          "latin": "Innallaaha yuhibbut tawwaabiina wa yuhibbul mutathahhiriin",
+          "meaning": "Sesungguhnya Allah menyukai orang yang bertobat dan menyukai orang yang menyucikan diri.",
+          "source": "QS. Al-Baqarah: 222"
+        },
+        "moral": "Kalau badan kotor, yuk segera dibersihkan!"
+      },
+      {
+        "title": "Buku Pinjaman Ali",
+        "pages": [
+          {
+            "text": "Ali meminjamkan buku cerita kepada Mamas.",
+            "scene": {
+              "background": "school-yard",
+              "characters": [
+                "friend",
+                "mamas"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "friend",
+                  "action": "holding",
+                  "heldItem": "book"
+                }
+              ]
+            }
+          },
+          {
+            "text": "Mamas berjanji menjaga buku itu baik-baik.",
+            "scene": {
+              "background": "school-yard",
+              "characters": [
+                "mamas",
+                "friend"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "holding",
+                  "heldItem": "book"
+                }
+              ]
+            }
+          },
+          {
+            "text": "Di rumah, Mochi mendekat. Mamas menaruh bukunya dengan hati-hati.",
+            "scene": {
+              "background": "living-room",
+              "characters": [
+                "mamas",
+                "mochi"
+              ],
+              "expression": "surprised",
+              "actions": [
+                {
+                  "character": "mochi",
+                  "action": "approaching"
+                },
+                {
+                  "character": "mamas",
+                  "action": "holding",
+                  "heldItem": "book"
+                }
+              ]
+            }
+          },
+          {
+            "text": "Ibu berkata, \"Barang pinjaman itu amanah, Mas.\"",
+            "scene": {
+              "background": "living-room",
+              "characters": [
+                "mother",
+                "mamas"
+              ],
+              "expression": "thinking",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "holding",
+                  "heldItem": "book"
+                }
+              ]
+            }
+          },
+          {
+            "text": "Esoknya, Mamas mengembalikan buku. Masih bersih dan rapi!",
+            "scene": {
+              "background": "school-yard",
+              "characters": [
+                "mamas",
+                "friend"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "friend",
+                  "action": "holding",
+                  "heldItem": "book"
+                }
+              ]
+            }
+          },
+          {
+            "text": "\"Terima kasih, Mamas!\" Ali senang sekali.",
+            "scene": {
+              "background": "school-yard",
+              "characters": [
+                "friend",
+                "mamas"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "shaking-hands"
+                }
+              ]
+            }
+          }
+        ],
+        "lesson": {
+          "arabic": "إِنَّ اللَّهَ يَأْمُرُكُمْ أَنْ تُؤَدُّوا الْأَمَانَاتِ إِلَىٰ أَهْلِهَا",
+          "latin": "Innallaaha ya'murukum an tu-addul amaanaati ilaa ahlihaa",
+          "meaning": "Sesungguhnya Allah menyuruh kamu menyampaikan amanah kepada pemiliknya.",
+          "source": "QS. An-Nisa: 58"
+        },
+        "moral": "Yuk, jaga barang pinjaman dan kembalikan dengan baik!"
+      },
+      {
+        "title": "Kibaskan Kasurnya Dulu",
+        "pages": [
+          {
+            "text": "Waktunya tidur. Mamas mau naik ke kasur.",
+            "scene": {
+              "background": "bedroom-night",
+              "characters": [
+                "mamas",
+                "mother"
+              ],
+              "expression": "calm",
+              "props": [
+                "pillow"
+              ]
+            }
+          },
+          {
+            "text": "\"Kibaskan dulu kasurnya, Mas,\" kata Ibu.",
+            "scene": {
+              "background": "bedroom-night",
+              "characters": [
+                "mother",
+                "mamas"
+              ],
+              "expression": "thinking",
+              "props": [
+                "pillow"
+              ]
+            }
+          },
+          {
+            "text": "Mamas mengibas selimut. Eh, Mochi meloncat keluar!",
+            "scene": {
+              "background": "bedroom-night",
+              "characters": [
+                "mamas",
+                "mochi"
+              ],
+              "expression": "surprised",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "shaking-blanket"
+                },
+                {
+                  "character": "mochi",
+                  "action": "startled"
+                }
+              ]
+            }
+          },
+          {
+            "text": "Mamas mengibas bantal juga. Kasur jadi bersih.",
+            "scene": {
+              "background": "bedroom-night",
+              "characters": [
+                "mamas",
+                "mochi"
+              ],
+              "expression": "happy",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "shaking-pillow"
+                }
+              ]
+            }
+          },
+          {
+            "text": "Mamas berbaring miring ke kanan. Ibu menemani.",
+            "scene": {
+              "background": "bedroom-night",
+              "characters": [
+                "mamas",
+                "mother"
+              ],
+              "expression": "calm",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "lying-on-right-side"
+                }
+              ],
+              "props": [
+                "pillow"
+              ]
+            }
+          },
+          {
+            "text": "Mamas dan Mochi tidur nyenyak. Selamat malam!",
+            "scene": {
+              "background": "bedroom-night",
+              "characters": [
+                "mamas",
+                "mochi"
+              ],
+              "expression": "calm",
+              "actions": [
+                {
+                  "character": "mamas",
+                  "action": "sleeping-in-bed"
+                },
+                {
+                  "character": "mochi",
+                  "action": "sleeping"
+                }
+              ],
+              "props": [
+                "pillow"
+              ]
+            }
+          }
+        ],
+        "lesson": {
+          "arabic": "إِذَا أَوَى أَحَدُكُمْ إِلَى فِرَاشِهِ فَلْيَنْفُضْ فِرَاشَهُ",
+          "latin": "Idzaa awaa ahadukum ilaa firaasyihi falyanfudh firaasyah",
+          "meaning": "Jika salah seorang dari kalian hendak tidur, hendaklah ia mengibaskan kasurnya.",
+          "source": "HR. Bukhari no. 6320 dan Muslim no. 2714"
+        },
+        "moral": "Yuk, kibaskan kasur dulu sebelum tidur!"
+      }
+    ]
+  },
+  "listings": {
+    "lynk": {
+      "title": "Buku Dongeng Anak Muslim Jilid 4: Bersih, Rapi & Amanah (PDF Full Colour)",
+      "description": "Seri Dongeng Tasnie Jilid 4 berisi 5 dongeng pendek full colour tentang kebersihan, kerapian, dan amanah: merapikan mainan, gosok gigi sebelum tidur, membersihkan badan, menjaga barang pinjaman, dan mengibaskan kasur sebelum tidur. File PDF ukuran A4, sekitar 31 halaman cerita. Cocok untuk anak usia 2–6 tahun dan dibacakan orang tua. Kalimatnya pendek dan hangat. Setiap dongeng ditutup dengan satu ayat atau hadits shahih lengkap dengan teks Arab berharakat, latin, arti, dan sumbernya. Cara pakai: unduh file, lalu baca di gawai atau cetak di rumah. Untuk pemakaian pribadi, tidak untuk dijual ulang.",
+      "priceIdr": 35000,
+      "tags": [
+        "dongeng anak muslim",
+        "buku cerita islami",
+        "adab anak",
+        "kebersihan",
+        "amanah",
+        "PDF siap cetak",
+        "cerita sebelum tidur",
+        "Tasnie"
+      ]
+    },
+    "shopee": {
+      "title": "Buku Dongeng Islami Anak Jilid 4 Bersih Rapi Amanah PDF Full Colour A4 Siap Cetak",
+      "description": "PRODUK DIGITAL. Ini Seri Dongeng Tasnie Jilid 4 dengan 5 dongeng full colour tentang kebersihan, kerapian, dan amanah. Ceritanya: Mainan Kembali ke Kotak, Gosok Gigi Sebelum Tidur, Mamas dan Genangan Air, Buku Pinjaman Ali, dan Kibaskan Kasurnya Dulu. Format PDF ukuran A4, sekitar 31 halaman cerita. Cocok untuk anak usia 2–6 tahun dan dibacakan orang tua. Setiap dongeng ditutup dengan satu ayat atau hadits shahih lengkap dengan teks Arab berharakat, latin, arti, dan sumbernya. File PDF dikirim lewat chat/tautan setelah pembayaran. Tidak ada barang fisik yang dikirim. Cara pakai: unduh file, lalu baca di gawai atau cetak sendiri. Untuk pemakaian pribadi, tidak untuk dijual ulang.",
+      "priceIdr": 35000,
+      "tags": [
+        "buku dongeng anak",
+        "cerita islami",
+        "PDF anak muslim",
+        "adab bersih",
+        "amanah",
+        "printable A4",
+        "buku cerita bergambar",
+        "produk digital"
+      ]
+    }
+  },
+  "coverPoints": [
+    "5 dongeng full colour",
+    "Setiap dongeng ada dalil dan sumbernya",
+    "Kalimat pendek untuk usia 2–6 tahun",
+    "Siap cetak A4"
+  ],
+  "files": {
+    "pdf": "fairytales-buku-dongeng-full-colour-0bvn.pdf",
+    "cover": "sampul.jpg",
+    "previews": [
+      "pratinjau-1.jpg",
+      "pratinjau-2.jpg",
+      "pratinjau-3.jpg"
+    ]
+  }
+}
