@@ -2,7 +2,7 @@
 // pictures). These are the pure parts: the scene lengths (the same timeline the voices are laid on), the Motlab
 // project file, a key telling whether the written scenes still fit the script and voice, and the checks on the
 // scene code an agent writes. Pure, no Node APIs.
-import { reelTimeline, type JourneyBeat, type JourneyPost } from './journey.ts';
+import { reelTimeline, type JourneyBeat, type JourneyPost, type JourneySlide } from './journey.ts';
 
 /** The Motlab project of a post, inside the post's folder. */
 export const JOURNEY_ANIMATION_DIR = 'animasi';
@@ -74,4 +74,23 @@ export function animationCodeProblems(code: string): string[] {
   for (const [, source] of code.matchAll(IMPORT_FROM)) if (source !== './lib.js') problems.push(`Hanya boleh import dari './lib.js', bukan '${source}'`);
   for (const [pattern, what] of FORBIDDEN) if (pattern.test(code)) problems.push(`Tidak boleh memakai ${what}`);
   return problems;
+}
+
+/** Page of carousel slide `index` (0-based) inside the project. */
+export const animationSlidePage = (index: number) => `scenes/slide-${String(index + 1).padStart(2, '0')}.html`;
+
+/**
+ * The beat whose drawing each carousel slide shows: the cover the hook, the call to action the last beat, verse
+ * slides the verse beats in order, and the other slides the beat at the same place in the story.
+ */
+export function slideBeats(slides: readonly Pick<JourneySlide, 'kind'>[], beats: readonly Pick<JourneyBeat, 'kind'>[]): number[] {
+  const last = Math.max(0, beats.length - 1);
+  const verses = beats.flatMap((beat, i) => (beat.kind === 'verse' ? [i] : []));
+  let verseSlide = 0;
+  return slides.map((slide, i) => {
+    if (slide.kind === 'cover') return 0;
+    if (slide.kind === 'cta') return last;
+    if (slide.kind === 'verse' && verses.length) return verses[Math.min(verseSlide++, verses.length - 1)];
+    return slides.length > 1 ? Math.round((i * last) / (slides.length - 1)) : 0;
+  });
 }

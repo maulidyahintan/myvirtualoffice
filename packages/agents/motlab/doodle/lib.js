@@ -20,6 +20,7 @@ const hash = (n) => { const s = Math.sin(n * 91.345) * 24634.6345; return s - Ma
 const POSES_PER_SECOND = 6;
 const WOBBLE_PX = 2.2;
 let pose = 0;
+let slideMode = false;
 /** A point nudged by the current pose, so lines tremble like a drawing redrawn each pose. */
 export const wob = (x, y, seed) => [x + (hash(seed * 13.1 + pose * 7.7) - 0.5) * 2 * WOBBLE_PX, y + (hash(seed * 5.3 + pose * 3.1) - 0.5) * 2 * WOBBLE_PX];
 
@@ -133,7 +134,8 @@ function subtitle(g, t, beat) {
 
 /** Arabic verse and its source above the picture, for verse beats. */
 export function verse(g, beat, alpha, y = 250) {
-  if (!beat.arabic) return;
+  // on a carousel slide the slide writes its own verse below the drawing
+  if (!beat.arabic || slideMode) return;
   g.save();
   g.globalAlpha = alpha; g.textAlign = 'center'; g.direction = 'rtl'; g.fillStyle = C.cream;
   g.shadowColor = 'rgba(16,18,38,0.6)'; g.shadowBlur = 14;
@@ -180,6 +182,75 @@ export function run(index, draw) {
   window.ready = Promise.all(fonts.map(([family, file, weight, style]) => new FontFace(family, `url(${new URL(`../fonts/${file}.woff2`, import.meta.url)})`, { weight, style }).load().then((f) => document.fonts.add(f)))).then(() => {
     if (params.has('t') || window.top !== window) render(parseFloat(params.get('t') || '0'));
     else requestAnimationFrame(function loop(ms) { render((ms / 1000) % beat.total); requestAnimationFrame(loop); });
+    return true;
+  });
+}
+
+// ---- carousel slides (4:5): the scene's drawing above, the slide's words below, on the same sky ----
+
+export const SLIDE_W = 1080, SLIDE_H = 1350;
+/** The beat's drawing is shrunk into the top of the slide. */
+const SLIDE_ART = { scale: 0.6, top: 40, sceneTop: 230, bottom: 700 };
+const SLIDE_TEXT = { top: 740, bottom: 1215, width: 900 };
+/** A slide's moment of its scene: near the end, when everything has been drawn. */
+const SLIDE_SCENE_SHARE = 0.9;
+
+/** Lines of `text` at `size`, wrapped to the text width. */
+function textLines(g, text, size, weight = 500, family = 'Lora') {
+  g.font = `${weight} ${size}px ${family}`;
+  return text.split('\n').flatMap((para) => wrap(g, para.split(/\s+/).filter(Boolean), SLIDE_TEXT.width).map((ln) => ln.join(' ')));
+}
+
+/** The words of a slide, shrunk until they fit between the drawing and the handle; returns the blocks to draw. */
+function slideBlocks(g, slide) {
+  for (let scale = 1; scale > 0.5; scale -= 0.05) {
+    const blocks = [];
+    if (slide.title) blocks.push({ lines: textLines(g, slide.title, Math.round((slide.kind === 'cover' ? 66 : 52) * scale), 700), size: Math.round((slide.kind === 'cover' ? 66 : 52) * scale), weight: 700, family: 'Lora', color: C.cream, gap: 18 });
+    if (slide.arabic) blocks.push({ lines: textLines(g, slide.arabic, Math.round(44 * scale), 500, 'Naskh'), size: Math.round(44 * scale), weight: 500, family: 'Naskh', color: C.cream, gap: 14, rtl: true });
+    if (slide.body) blocks.push({ lines: textLines(g, slide.body, Math.round(38 * scale)), size: Math.round(38 * scale), weight: 500, family: 'Lora', color: C.cream, gap: 14 });
+    if (slide.source) blocks.push({ lines: [slide.source], size: Math.round(28 * scale), weight: 700, family: 'Jakarta', color: C.gold, gap: 0 });
+    const height = blocks.reduce((sum, b) => sum + b.lines.length * b.size * 1.35 + b.gap, 0);
+    if (height <= SLIDE_TEXT.bottom - SLIDE_TEXT.top || scale <= 0.55) return { blocks, height };
+  }
+  return { blocks: [], height: 0 };
+}
+
+/** Wire one carousel slide to the page contract: `draw` is the scene of the beat it belongs to. */
+export function runSlide(slide, draw) {
+  slideMode = true;
+  const beat = BEATS[slide.beat];
+  const cv = document.querySelector('#c'), g = cv.getContext('2d');
+  const SCALE = parseFloat(new URLSearchParams(location.search).get('scale') || '1');
+  cv.width = Math.round(SLIDE_W * SCALE); cv.height = Math.round(SLIDE_H * SCALE);
+  const render = () => {
+    pose = slide.position * 7;
+    g.setTransform(SCALE, 0, 0, SCALE, 0, 0);
+    const k = slide.total > 1 ? (slide.position - 1) / (slide.total - 1) : 0;
+    g.save(); g.scale(1, SLIDE_H / H); sky(g, k * 0.9, slide.position * 3.1); g.restore();
+    g.save();
+    g.beginPath(); g.rect(0, SLIDE_ART.top, SLIDE_W, SLIDE_ART.bottom - SLIDE_ART.top); g.clip();
+    g.translate((SLIDE_W - W * SLIDE_ART.scale) / 2, SLIDE_ART.top - SLIDE_ART.sceneTop * SLIDE_ART.scale);
+    g.scale(SLIDE_ART.scale, SLIDE_ART.scale);
+    if (draw && beat) draw(g, beat.total * SLIDE_SCENE_SHARE, beat);
+    g.restore();
+    const { blocks, height } = slideBlocks(g, slide);
+    let y = SLIDE_TEXT.top + (SLIDE_TEXT.bottom - SLIDE_TEXT.top - height) / 2;
+    g.save(); g.textAlign = 'center'; g.textBaseline = 'top'; g.shadowColor = 'rgba(16,18,38,0.6)'; g.shadowBlur = 14;
+    for (const b of blocks) {
+      g.font = `${b.weight} ${b.size}px ${b.family}`; g.fillStyle = b.color; g.direction = b.rtl ? 'rtl' : 'ltr';
+      for (const ln of b.lines) { g.fillText(ln, SLIDE_W / 2, y); y += b.size * 1.35; }
+      y += b.gap;
+    }
+    g.restore();
+    g.font = '500 28px Jakarta'; g.textAlign = 'center'; g.fillStyle = 'rgba(247,241,230,0.7)'; g.direction = 'ltr';
+    g.fillText(slide.handle, SLIDE_W / 2, 1290);
+    g.textAlign = 'right'; g.fillText(`${slide.position}/${slide.total}`, SLIDE_W - 48, 84);
+    g.textAlign = 'start';
+  };
+  window.TOTAL = 1;
+  window.renderAt = render;
+  window.ready = Promise.all(fonts.map(([family, file, weight, style]) => new FontFace(family, `url(${new URL(`../fonts/${file}.woff2`, import.meta.url)})`, { weight, style }).load().then((f) => document.fonts.add(f)))).then(() => {
+    render();
     return true;
   });
 }

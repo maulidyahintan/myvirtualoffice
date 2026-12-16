@@ -9,6 +9,7 @@ import { bundle } from '@remotion/bundler';
 import { renderMedia, renderStill, selectComposition } from '@remotion/renderer';
 import {
   FPS,
+  JOURNEY_ANIMATION_DIR,
   JOURNEY_HANDLE,
   getJourneyPost,
   journeyFilesDir,
@@ -19,7 +20,7 @@ import {
   type JourneyPost,
 } from '@kantor/shared';
 import { ffmpeg } from './render.ts';
-import { animateJourney, beatPhrases, renderAnimation } from './journeyAnimate.ts';
+import { animateJourney, beatPhrases, hasScenes, renderAnimation, renderDoodleSlides } from './journeyAnimate.ts';
 
 const run = promisify(execFile);
 
@@ -140,7 +141,23 @@ async function renderReel(post: JourneyPost, dir: string): Promise<void> {
   fs.rmSync(silent, { force: true });
 }
 
+/** The carousel in the reel's doodle look when its scenes exist, else the plain Remotion slides. */
 async function renderSlides(post: JourneyPost, dir: string): Promise<string[]> {
+  const projectDir = path.join(dir, JOURNEY_ANIMATION_DIR);
+  if (hasScenes(projectDir)) {
+    try {
+      return await renderDoodleSlides(post, projectDir, dir, slideFile);
+    } catch (error) {
+      const message = error instanceof Error ? error.message : String(error);
+      updateJourneyPost(post.id, (p) => {
+        p.log.push({ time: new Date().toISOString(), by: 'animator', message: `Carousel doodle gagal, memakai slide sederhana: ${message.slice(0, 300)}` });
+      });
+    }
+  }
+  return renderPlainSlides(post, dir);
+}
+
+async function renderPlainSlides(post: JourneyPost, dir: string): Promise<string[]> {
   const url = await videoBundle();
   const slides = post.script!.slides;
   const files: string[] = [];

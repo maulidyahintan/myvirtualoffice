@@ -17,10 +17,13 @@ import {
   animationKey,
   animationScenePage,
   animationSceneSeconds,
+  animationSlidePage,
+  JOURNEY_HANDLE,
   getJourneyPost,
   journeyFilesDir,
   motlabProject,
   paths,
+  slideBeats,
   subtitlePhrases,
   updateJourneyPost,
   type JourneyPost,
@@ -129,6 +132,57 @@ export function scenePage(index: number): string {
     '</script></body></html>',
     '',
   ].join('\n');
+}
+
+/** The page of carousel slide `index`: it draws the slide with the scene of its beat. */
+export function slidePage(index: number): string {
+  return [
+    '<!doctype html>',
+    `<html lang="id"><head><meta charset="utf-8"><title>Slide ${index + 1}</title>`,
+    '<style>html, body { margin: 0; height: 100%; background: #000; display: grid; place-items: center; } canvas { display: block; height: min(100vh, 100vw * 5 / 4); aspect-ratio: 4 / 5; }</style>',
+    '</head><body><canvas id="c"></canvas>',
+    '<script type="module">',
+    "import { runSlide } from './lib.js';",
+    `import { SCENES } from './${ANIMATION_SCENES_FILE}';`,
+    "import { SLIDES } from '../slides.js';",
+    `runSlide(SLIDES[${index}], SCENES[SLIDES[${index}].beat]);`,
+    '</script></body></html>',
+    '',
+  ].join('\n');
+}
+
+/** Whether a post's Motlab project has its doodle scenes written. */
+export const hasScenes = (projectDir: string) => fs.existsSync(path.join(projectDir, 'scenes', ANIMATION_SCENES_FILE));
+
+const SLIDE_JPEG_QSCALE = '2';
+
+/**
+ * Draw the carousel in the doodle look: every slide shows the drawing of its beat above its words, on the same sky
+ * as the reel. Writes `fileName(position)` JPEGs into `outputDir` and returns their names.
+ */
+export async function renderDoodleSlides(post: JourneyPost, projectDir: string, outputDir: string, fileName: (position: number) => string): Promise<string[]> {
+  const slides = post.script!.slides;
+  const beatOf = slideBeats(slides, post.script!.beats);
+  const data = slides.map((slide, i) => ({ ...slide, beat: beatOf[i], position: i + 1, total: slides.length, handle: JOURNEY_HANDLE }));
+  fs.writeFileSync(path.join(projectDir, 'slides.js'), `export const SLIDES = ${JSON.stringify(data, null, 2)};\n`);
+  const ffmpegBinary: string = require('ffmpeg-static');
+  const files: string[] = [];
+  for (const [i] of slides.entries()) {
+    fs.writeFileSync(path.join(projectDir, animationSlidePage(i)), slidePage(i));
+    const stills = path.join(projectDir, 'cek-slide');
+    fs.rmSync(stills, { recursive: true, force: true });
+    try {
+      await motlab(['stills', path.join(projectDir, animationSlidePage(i)), stills, '0']);
+      const png = fs.readdirSync(stills).find((f) => f.endsWith('.png'));
+      if (!png) throw new Error(`Slide ${i + 1} tidak tergambar`);
+      const file = fileName(i + 1);
+      await run(ffmpegBinary, ['-hide_banner', '-loglevel', 'error', '-y', '-i', path.join(stills, png), '-q:v', SLIDE_JPEG_QSCALE, path.join(outputDir, file)]);
+      files.push(file);
+    } finally {
+      fs.rmSync(stills, { recursive: true, force: true });
+    }
+  }
+  return files;
 }
 
 /** Write the Motlab project of a post (library, fonts, beats, pages); the scenes file is left as it is. */

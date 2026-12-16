@@ -13,7 +13,7 @@ fs.cpSync(path.join(repo, 'packages', 'video', 'public', 'fonts'), path.join(roo
 const runAgent = vi.fn();
 vi.mock('./run-agent.ts', () => ({ runAgent: (...args: unknown[]) => runAgent(...args) }));
 
-const { SceneError, animatedBeats, prepareProject, scenePage, writeScenes, MAX_ANIMATION_ATTEMPTS } = await import('./journeyAnimate.ts');
+const { SceneError, animatedBeats, hasScenes, prepareProject, scenePage, slidePage, writeScenes, MAX_ANIMATION_ATTEMPTS } = await import('./journeyAnimate.ts');
 const { animationCodeProblems, FPS, JOURNEY_BREATH_SECONDS } = await import('@kantor/shared');
 type JourneyPost = import('@kantor/shared').JourneyPost;
 
@@ -62,6 +62,14 @@ describe('scenePage', () => {
   });
 });
 
+describe('slidePage', () => {
+  it('draws one carousel slide with the scene of its beat', () => {
+    const page = slidePage(1);
+    expect(page).toContain("import { SLIDES } from '../slides.js';");
+    expect(page).toContain('runSlide(SLIDES[1], SCENES[SLIDES[1].beat]);');
+  });
+});
+
 describe('prepareProject', () => {
   it('writes the library, fonts, beats, one page per beat and a silent project file', () => {
     const dir = path.join(root, 'proyek');
@@ -85,6 +93,7 @@ describe('writeScenes', () => {
     const check = vi.fn().mockResolvedValue(undefined);
     await writeScenes(post, beats, dir, check);
     expect(fs.readFileSync(scenes, 'utf8')).toBe(good);
+    expect(hasScenes(dir)).toBe(true);
     expect(runAgent.mock.calls[0][0]).toMatchObject({ peran: 'journey-animator', guide: 'journey' });
   });
 

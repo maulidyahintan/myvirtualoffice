@@ -8,6 +8,8 @@ import {
   animationScenePage,
   animationSceneSeconds,
   motlabProject,
+  animationSlidePage,
+  slideBeats,
 } from './journeyAnimation.ts';
 
 const FPS = 30;
@@ -87,5 +89,22 @@ describe('animationCodeProblems', () => {
   it('refuses empty and oversized code', () => {
     expect(animationCodeProblems('  ')).toEqual(['Kode adegan kosong']);
     expect(animationCodeProblems(good + ' '.repeat(MAX_ANIMATION_CODE_CHARS))[0]).toMatch(/terlalu panjang/);
+  });
+});
+
+describe('slideBeats', () => {
+  const beats = (['hook', 'feeling', 'verse', 'verse', 'feeling', 'step', 'cta'] as const).map((kind) => ({ kind }));
+
+  it('draws the hook on the cover, the last beat on the call to action and verse beats on verse slides', () => {
+    const slides = (['cover', 'body', 'verse', 'verse', 'verse', 'body', 'cta'] as const).map((kind) => ({ kind }));
+    expect(slideBeats(slides, beats)).toEqual([0, 1, 2, 3, 3, 5, 6]);
+  });
+
+  it('uses the beat at the same place when there is no verse beat', () => {
+    expect(slideBeats([{ kind: 'cover' }, { kind: 'verse' }, { kind: 'cta' }], [{ kind: 'hook' }, { kind: 'step' }, { kind: 'cta' }])).toEqual([0, 1, 2]);
+  });
+
+  it('names slide pages so they sort in order', () => {
+    expect(animationSlidePage(0)).toBe('scenes/slide-01.html');
   });
 });
