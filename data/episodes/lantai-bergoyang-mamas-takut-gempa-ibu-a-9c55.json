@@ -1,7 +1,7 @@
 {
   "id": "lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55",
   "created": "2026-11-29T05:41:30.714Z",
-  "modified": "2026-12-11T03:57:49.117Z",
+  "modified": "2026-12-16T04:21:39.228Z",
   "status": "needs_video_approval",
   "idea": {
     "title": "Lantai Bergoyang! Mamas Takut Gempa, Ibu Ajak Merunduk dan Mengingat Allah",
@@ -256,6 +256,46 @@
     },
     {
       "time": "2026-12-11T03:57:49.117Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-14T14:03:25.503Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"ducking-under-desk\" sudah tersedia untuk adegan 5; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-14T14:04:31.245Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 5: Pakai aksi baru \"ducking-under-desk\" di adegan ini: Mamas berjongkok merunduk di"
+    },
+    {
+      "time": "2026-12-14T14:04:43.405Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-14T14:04:44.063Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 5"
+    },
+    {
+      "time": "2026-12-14T14:05:12.893Z",
+      "by": "video-creator",
+      "message": "Pratinjau adegan 5 siap. Kalau sudah cocok, render ulang video lengkap."
+    },
+    {
+      "time": "2026-12-16T04:17:23.791Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-16T04:17:24.925Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-16T04:21:39.228Z",
       "by": "video-creator",
       "message": "Video siap ditonton & disetujui"
     }
@@ -530,22 +570,22 @@
       "background": "bedroom-night",
       "characters": [
         "mamas",
-        "mother",
         "mochi"
       ],
       "expression": "calm",
       "screenText": "Merunduk, lindungi kepala",
+      "voiceTone": "tenang, sedikit berbisik, lalu hangat geli saat menyebut Mochi",
       "actions": [
         {
           "character": "mamas",
-          "action": "hugging-knees"
+          "action": "ducking-under-desk"
+        },
+        {
+          "character": "mochi",
+          "action": "covering-head-with-paws",
+          "at": "Ekornya melingkar"
         }
       ],
-      "requestedAction": {
-        "name": "ducking-under-desk",
-        "character": "mamas",
-        "description": "Mamas berjongkok merunduk di bawah meja belajar kayu yang kokoh, satu tangan menutupi kepala dan tangan lain memegang kaki meja erat-erat; meja ikut tergambar, Ibu merunduk di sampingnya."
-      },
       "moods": [
         {
           "character": "mamas",
@@ -1557,6 +1597,6 @@
         }
       }
     ],
-    "time": "2026-12-11T03:57:49.117Z"
+    "time": "2026-12-16T04:21:39.226Z"
   }
 }

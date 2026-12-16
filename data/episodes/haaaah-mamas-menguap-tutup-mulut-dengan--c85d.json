@@ -1,7 +1,7 @@
 {
   "id": "haaaah-mamas-menguap-tutup-mulut-dengan--c85d",
   "created": "2026-11-23T06:56:05.223Z",
-  "modified": "2026-11-27T08:14:21.027Z",
+  "modified": "2026-12-16T04:47:06.723Z",
   "status": "scheduled",
   "idea": {
     "title": "Haaaah… Mamas Menguap! Tutup Mulut dengan Tangan, Ya",
@@ -686,5 +686,44 @@
     "kind": "reel",
     "publishTime": "2026-11-27T11:30:00.000Z",
     "pageId": "1383005048238430"
+  },
+  "retention": {
+    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "videoId": "mfnfHw9a2Sg",
+    "videoSeconds": 55,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 1.5,
+        "end": 10.666666666666666,
+        "audienceStart": 1.0530454545454546,
+        "audienceEnd": 0.26642727272727273,
+        "leftShare": 0.7469935684378641
+      },
+      {
+        "scene": 2,
+        "start": 10.666666666666666,
+        "end": 21.633333333333333,
+        "audienceStart": 0.26642727272727273,
+        "audienceEnd": 0.16670000000000001,
+        "leftShare": 0.37431330398880813
+      },
+      {
+        "scene": 3,
+        "start": 21.633333333333333,
+        "end": 28.3,
+        "audienceStart": 0.16670000000000001,
+        "audienceEnd": 0.125,
+        "leftShare": 0.2501499700059988
+      },
+      {
+        "scene": 4,
+        "start": 28.3,
+        "end": 52.400000000000006,
+        "audienceStart": 0.125,
+        "audienceEnd": 0.0833,
+        "leftShare": 0.3336
+      }
+    ]
   }
 }

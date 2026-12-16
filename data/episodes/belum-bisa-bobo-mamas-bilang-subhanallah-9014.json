@@ -1,7 +1,7 @@
 {
   "id": "belum-bisa-bobo-mamas-bilang-subhanallah-9014",
   "created": "2026-11-22T00:55:23.187Z",
-  "modified": "2026-12-01T06:14:09.858Z",
+  "modified": "2026-12-16T04:46:57.573Z",
   "status": "scheduled",
   "idea": {
     "title": "Belum Bisa Bobo? Mamas Bilang \"Subhanallah, Alhamdulillah, Allahu Akbar\"",
@@ -511,5 +511,44 @@
     "kind": "reel",
     "publishTime": "2026-12-01T11:30:00.000Z",
     "pageId": "1383005048238430"
+  },
+  "retention": {
+    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "videoId": "27L2QZbvZVI",
+    "videoSeconds": 66,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 1.5,
+        "end": 12.166666666666666,
+        "audienceStart": 1,
+        "audienceEnd": 0.25,
+        "leftShare": 0.75
+      },
+      {
+        "scene": 2,
+        "start": 12.166666666666666,
+        "end": 26.766666666666666,
+        "audienceStart": 0.25,
+        "audienceEnd": 0.16670000000000001,
+        "leftShare": 0.33319999999999994
+      },
+      {
+        "scene": 3,
+        "start": 26.766666666666666,
+        "end": 39.166666666666664,
+        "audienceStart": 0.16670000000000001,
+        "audienceEnd": 0.0833,
+        "leftShare": 0.5002999400119976
+      },
+      {
+        "scene": 4,
+        "start": 39.166666666666664,
+        "end": 63.86666666666666,
+        "audienceStart": 0.0833,
+        "audienceEnd": 0.0833,
+        "leftShare": 0
+      }
+    ]
   }
 }

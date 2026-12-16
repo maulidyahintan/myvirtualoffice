@@ -1,7 +1,7 @@
 {
   "id": "hujan-deras-sekali-mamas-baca-allahumma--ab56",
   "created": "2026-11-19T04:51:38.170Z",
-  "modified": "2026-11-19T09:47:59.078Z",
+  "modified": "2026-12-16T04:47:25.064Z",
   "status": "scheduled",
   "idea": {
     "title": "Hujan Deras Sekali! Mamas Baca \"Allahumma Hawalaina wa Laa 'Alaina\"",
@@ -439,5 +439,44 @@
     "kind": "reel",
     "publishTime": "2026-11-20T11:30:00.000Z",
     "pageId": "1383005048238430"
+  },
+  "retention": {
+    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "videoId": "4AEWzl54d2o",
+    "videoSeconds": 56,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 1.5,
+        "end": 9.766666666666667,
+        "audienceStart": 10.947817857142857,
+        "audienceEnd": 10.3846,
+        "leftShare": 0.0514456729635292
+      },
+      {
+        "scene": 2,
+        "start": 9.766666666666667,
+        "end": 23.366666666666667,
+        "audienceStart": 10.3846,
+        "audienceEnd": 10.2308,
+        "leftShare": 0.014810392311692344
+      },
+      {
+        "scene": 3,
+        "start": 23.366666666666667,
+        "end": 35.733333333333334,
+        "audienceStart": 10.2308,
+        "audienceEnd": 10.2308,
+        "leftShare": 0
+      },
+      {
+        "scene": 4,
+        "start": 35.733333333333334,
+        "end": 53.400000000000006,
+        "audienceStart": 10.2308,
+        "audienceEnd": 10.0769,
+        "leftShare": 0.015042811901317621
+      }
+    ]
   }
 }

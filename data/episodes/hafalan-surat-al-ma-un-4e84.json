@@ -1,7 +1,7 @@
 {
   "id": "hafalan-surat-al-ma-un-4e84",
   "created": "2026-11-20T11:05:54.755Z",
-  "modified": "2026-11-20T11:18:16.084Z",
+  "modified": "2026-12-16T04:47:16.756Z",
   "status": "scheduled",
   "idea": {
     "title": "Hafalan Surat Al-Ma'un",
@@ -550,5 +550,76 @@
     "kind": "video",
     "publishTime": "2026-11-23T09:00:00.000Z",
     "pageId": "1383005048238430"
+  },
+  "retention": {
+    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "videoId": "ldNtnAbkTg0",
+    "videoSeconds": 78,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 5,
+        "end": 14,
+        "audienceStart": 0.8561358974358975,
+        "audienceEnd": 0.6881025641025641,
+        "leftShare": 0.19626946357066488
+      },
+      {
+        "scene": 2,
+        "start": 14,
+        "end": 23,
+        "audienceStart": 0.6881025641025641,
+        "audienceEnd": 0.5217307692307692,
+        "leftShare": 0.24178342524966467
+      },
+      {
+        "scene": 3,
+        "start": 23,
+        "end": 28,
+        "audienceStart": 0.5217307692307692,
+        "audienceEnd": 0.4521333333333333,
+        "leftShare": 0.13339722324609915
+      },
+      {
+        "scene": 4,
+        "start": 28,
+        "end": 35,
+        "audienceStart": 0.4521333333333333,
+        "audienceEnd": 0.3858307692307692,
+        "leftShare": 0.14664383095524347
+      },
+      {
+        "scene": 5,
+        "start": 35,
+        "end": 41,
+        "audienceStart": 0.3858307692307692,
+        "audienceEnd": 0.34514871794871793,
+        "leftShare": 0.10544014248308675
+      },
+      {
+        "scene": 6,
+        "start": 41,
+        "end": 49,
+        "audienceStart": 0.34514871794871793,
+        "audienceEnd": 0.299374358974359,
+        "leftShare": 0.1326221324141209
+      },
+      {
+        "scene": 7,
+        "start": 49,
+        "end": 57,
+        "audienceStart": 0.299374358974359,
+        "audienceEnd": 0.2728692307692308,
+        "leftShare": 0.08853506457912219
+      },
+      {
+        "scene": 8,
+        "start": 57,
+        "end": 69.63333333333333,
+        "audienceStart": 0.2728692307692308,
+        "audienceEnd": 0.22125128205128208,
+        "leftShare": 0.18916734793598888
+      }
+    ]
   }
 }

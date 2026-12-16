@@ -1,7 +1,7 @@
 {
   "id": "boleh-menggambar-apa-saja-nasihat-ibnu-a-e75f",
   "created": "2026-11-19T10:15:23.815Z",
-  "modified": "2026-11-23T10:42:53.505Z",
+  "modified": "2026-12-16T04:47:11.199Z",
   "status": "scheduled",
   "idea": {
     "title": "Boleh Menggambar Apa Saja? Nasihat Ibnu Abbas: Gambarlah Pohon!",
@@ -520,5 +520,44 @@
     "kind": "reel",
     "publishTime": "2026-11-24T11:30:00.000Z",
     "pageId": "1383005048238430"
+  },
+  "retention": {
+    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "videoId": "f_9sDFje-Vw",
+    "videoSeconds": 51,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 1.5,
+        "end": 9.633333333333333,
+        "audienceStart": 1.0714,
+        "audienceEnd": 0.5793444444444446,
+        "leftShare": 0.45926409889448894
+      },
+      {
+        "scene": 2,
+        "start": 9.633333333333333,
+        "end": 32.66666666666667,
+        "audienceStart": 0.5793444444444446,
+        "audienceEnd": 0.07139999999999999,
+        "leftShare": 0.8767572543679638
+      },
+      {
+        "scene": 3,
+        "start": 32.666666666666664,
+        "end": 35.166666666666664,
+        "audienceStart": 0.07139999999999999,
+        "audienceEnd": 0.07139999999999999,
+        "leftShare": 0
+      },
+      {
+        "scene": 4,
+        "start": 35.166666666666664,
+        "end": 48.5,
+        "audienceStart": 0.07139999999999999,
+        "audienceEnd": 0.07139999999999999,
+        "leftShare": 0
+      }
+    ]
   }
 }

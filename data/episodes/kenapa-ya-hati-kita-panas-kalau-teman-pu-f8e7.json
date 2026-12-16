@@ -1,7 +1,7 @@
 {
   "id": "kenapa-ya-hati-kita-panas-kalau-teman-pu-f8e7",
   "created": "2026-11-02T10:11:06.546Z",
-  "modified": "2026-11-13T19:14:26.073Z",
+  "modified": "2026-12-16T04:47:41.542Z",
   "status": "scheduled",
   "idea": {
     "title": "Kenapa Ya Hati Kita Panas Kalau Teman Punya Mainan Baru?",
@@ -749,5 +749,108 @@
   "derivatives": [
     "obat-iri-pada-anak-lihat-yang-di-bawah-k-5dcc",
     "hadits-ikut-senang-untuk-teman-obat-iri--4ebd"
-  ]
+  ],
+  "retention": {
+    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "videoId": "-LvDasVA_eY",
+    "videoSeconds": 195,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 10,
+        "end": 21.5,
+        "audienceStart": 0.8187538461538462,
+        "audienceEnd": 0.5861999999999999,
+        "leftShare": 0.28403389766812615
+      },
+      {
+        "scene": 2,
+        "start": 21.5,
+        "end": 34.666666666666664,
+        "audienceStart": 0.5861999999999999,
+        "audienceEnd": 0.4483,
+        "leftShare": 0.23524394404640048
+      },
+      {
+        "scene": 3,
+        "start": 34.666666666666664,
+        "end": 48.699999999999996,
+        "audienceStart": 0.4483,
+        "audienceEnd": 0.3448,
+        "leftShare": 0.23087218380548735
+      },
+      {
+        "scene": 4,
+        "start": 48.7,
+        "end": 68.66666666666667,
+        "audienceStart": 0.3448,
+        "audienceEnd": 0.33007777777777747,
+        "leftShare": 0.04269786027326716
+      },
+      {
+        "scene": 5,
+        "start": 68.66666666666667,
+        "end": 84.2,
+        "audienceStart": 0.33007777777777747,
+        "audienceEnd": 0.2414,
+        "leftShare": 0.2686572188373104
+      },
+      {
+        "scene": 6,
+        "start": 84.2,
+        "end": 106.26666666666667,
+        "audienceStart": 0.2414,
+        "audienceEnd": 0.24169487179487226,
+        "leftShare": 0
+      },
+      {
+        "scene": 7,
+        "start": 106.26666666666667,
+        "end": 115.76666666666667,
+        "audienceStart": 0.24169487179487226,
+        "audienceEnd": 0.2069,
+        "leftShare": 0.14396197791239385
+      },
+      {
+        "scene": 8,
+        "start": 115.76666666666667,
+        "end": 128.3,
+        "audienceStart": 0.2069,
+        "audienceEnd": 0.2069,
+        "leftShare": 0
+      },
+      {
+        "scene": 9,
+        "start": 128.3,
+        "end": 139.53333333333333,
+        "audienceStart": 0.2069,
+        "audienceEnd": 0.22223333333333342,
+        "leftShare": 0
+      },
+      {
+        "scene": 10,
+        "start": 139.53333333333333,
+        "end": 158.63333333333333,
+        "audienceStart": 0.22223333333333342,
+        "audienceEnd": 0.1379,
+        "leftShare": 0.3794810259487028
+      },
+      {
+        "scene": 11,
+        "start": 158.63333333333333,
+        "end": 167.13333333333333,
+        "audienceStart": 0.1379,
+        "audienceEnd": 0.1379,
+        "leftShare": 0
+      },
+      {
+        "scene": 12,
+        "start": 167.13333333333333,
+        "end": 186.1,
+        "audienceStart": 0.1379,
+        "audienceEnd": 0.1379,
+        "leftShare": 0
+      }
+    ]
+  }
 }

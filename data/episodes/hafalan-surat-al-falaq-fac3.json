@@ -1,7 +1,7 @@
 {
   "id": "hafalan-surat-al-falaq-fac3",
   "created": "2026-10-30T11:53:38.371Z",
-  "modified": "2026-10-30T12:08:04.882Z",
+  "modified": "2026-12-16T04:48:11.240Z",
   "status": "scheduled",
   "statusNote": "Terjadwal tayang 2026-11-02T11:30:00.000Z",
   "idea": {
@@ -443,5 +443,60 @@
       "by": "channel-manager",
       "message": "Terjadwal tayang 2026-11-02T11:30:00.000Z"
     }
-  ]
+  ],
+  "retention": {
+    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "videoId": "cWUJnY57WPw",
+    "videoSeconds": 59,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 10,
+        "end": 18,
+        "audienceStart": 0.7168152542372882,
+        "audienceEnd": 0.6135949152542373,
+        "leftShare": 0.1439985245471378
+      },
+      {
+        "scene": 2,
+        "start": 18,
+        "end": 22,
+        "audienceStart": 0.6135949152542373,
+        "audienceEnd": 0.5242118644067796,
+        "leftShare": 0.1456711074771906
+      },
+      {
+        "scene": 3,
+        "start": 22,
+        "end": 27,
+        "audienceStart": 0.5242118644067796,
+        "audienceEnd": 0.3945728813559322,
+        "leftShare": 0.24730264965969884
+      },
+      {
+        "scene": 4,
+        "start": 27,
+        "end": 34,
+        "audienceStart": 0.3945728813559322,
+        "audienceEnd": 0.2901050847457627,
+        "leftShare": 0.2647617247570856
+      },
+      {
+        "scene": 5,
+        "start": 34,
+        "end": 43,
+        "audienceStart": 0.2901050847457627,
+        "audienceEnd": 0.225035593220339,
+        "leftShare": 0.22429628071651408
+      },
+      {
+        "scene": 6,
+        "start": 43,
+        "end": 50.86666666666667,
+        "audienceStart": 0.225035593220339,
+        "audienceEnd": 0.20980338983050845,
+        "leftShare": 0.06768797403047377
+      }
+    ]
+  }
 }

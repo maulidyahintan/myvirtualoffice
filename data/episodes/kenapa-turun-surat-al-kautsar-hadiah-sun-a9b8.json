@@ -1,7 +1,7 @@
 {
   "id": "kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8",
   "created": "2026-11-23T06:56:05.223Z",
-  "modified": "2026-12-03T10:52:05.283Z",
+  "modified": "2026-12-16T04:46:47.170Z",
   "status": "scheduled",
   "idea": {
     "title": "Kenapa Turun Surat Al-Kautsar? Hadiah Sungai Indah dari Allah untuk Rasulullah ﷺ",
@@ -1670,5 +1670,140 @@
     "surat-al-kautsar-untuk-anak-hadiah-sunga-c217",
     "surat-al-kautsar-artinya-untuk-anak-hafa-ac87",
     "diejek-teman-belajar-dari-surat-al-kauts-f082"
-  ]
+  ],
+  "retention": {
+    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "videoId": "aH23Zzf_JVw",
+    "videoSeconds": 393,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 5,
+        "end": 18.7,
+        "audienceStart": 0.8719631043256998,
+        "audienceEnd": 0.31747328244274814,
+        "leftShare": 0.6359097295885537
+      },
+      {
+        "scene": 2,
+        "start": 18.7,
+        "end": 40.3,
+        "audienceStart": 0.31747328244274814,
+        "audienceEnd": 0.18757608142493634,
+        "leftShare": 0.4091594732581534
+      },
+      {
+        "scene": 3,
+        "start": 40.3,
+        "end": 50.86666666666666,
+        "audienceStart": 0.18757608142493634,
+        "audienceEnd": 0.1818,
+        "leftShare": 0.030793272687316575
+      },
+      {
+        "scene": 4,
+        "start": 50.86666666666667,
+        "end": 66.93333333333334,
+        "audienceStart": 0.1818,
+        "audienceEnd": 0.1591,
+        "leftShare": 0.12486248624862484
+      },
+      {
+        "scene": 5,
+        "start": 66.93333333333334,
+        "end": 92.10000000000001,
+        "audienceStart": 0.1591,
+        "audienceEnd": 0.1591,
+        "leftShare": 0
+      },
+      {
+        "scene": 6,
+        "start": 92.1,
+        "end": 114.69999999999999,
+        "audienceStart": 0.1591,
+        "audienceEnd": 0.11359999999999999,
+        "leftShare": 0.28598365807668136
+      },
+      {
+        "scene": 7,
+        "start": 114.7,
+        "end": 138.16666666666666,
+        "audienceStart": 0.11359999999999999,
+        "audienceEnd": 0.11003808312128929,
+        "leftShare": 0.03135490210132663
+      },
+      {
+        "scene": 8,
+        "start": 138.16666666666666,
+        "end": 162.1,
+        "audienceStart": 0.11003808312128929,
+        "audienceEnd": 0.0682,
+        "leftShare": 0.3802145760315848
+      },
+      {
+        "scene": 9,
+        "start": 162.1,
+        "end": 193.79999999999998,
+        "audienceStart": 0.0682,
+        "audienceEnd": 0.1064954198473283,
+        "leftShare": 0
+      },
+      {
+        "scene": 10,
+        "start": 193.8,
+        "end": 217.70000000000002,
+        "audienceStart": 0.10649541984732817,
+        "audienceEnd": 0.0682,
+        "leftShare": 0.3595968718864012
+      },
+      {
+        "scene": 11,
+        "start": 217.7,
+        "end": 231.39999999999998,
+        "audienceStart": 0.0682,
+        "audienceEnd": 0.0682,
+        "leftShare": 0
+      },
+      {
+        "scene": 12,
+        "start": 231.4,
+        "end": 257,
+        "audienceStart": 0.0682,
+        "audienceEnd": 0.0682,
+        "leftShare": 0
+      },
+      {
+        "scene": 13,
+        "start": 257,
+        "end": 303.3,
+        "audienceStart": 0.0682,
+        "audienceEnd": 0.08691450381679397,
+        "leftShare": 0
+      },
+      {
+        "scene": 14,
+        "start": 303.3,
+        "end": 317.4666666666667,
+        "audienceStart": 0.08691450381679397,
+        "audienceEnd": 0.0682,
+        "leftShare": 0.21532083823710313
+      },
+      {
+        "scene": 15,
+        "start": 317.46666666666664,
+        "end": 346,
+        "audienceStart": 0.0682,
+        "audienceEnd": 0.0682,
+        "leftShare": 0
+      },
+      {
+        "scene": 16,
+        "start": 346,
+        "end": 384.8666666666667,
+        "audienceStart": 0.0682,
+        "audienceEnd": 0.06977879558948248,
+        "leftShare": 0
+      }
+    ]
+  }
 }

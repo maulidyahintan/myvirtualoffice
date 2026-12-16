@@ -1,7 +1,7 @@
 {
   "id": "hafalan-surat-al-kafirun-0a3a",
   "created": "2026-11-19T04:52:05.817Z",
-  "modified": "2026-11-19T04:56:35.573Z",
+  "modified": "2026-12-16T04:47:27.083Z",
   "status": "scheduled",
   "idea": {
     "title": "Hafalan Surat Al-Kafirun",
@@ -471,5 +471,68 @@
     "kind": "video",
     "publishTime": "2026-11-19T09:00:00.000Z",
     "pageId": "1383005048238430"
+  },
+  "retention": {
+    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "videoId": "CnQSB57d-zs",
+    "videoSeconds": 82,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 5,
+        "end": 16.333333333333336,
+        "audienceStart": 0.806760975609756,
+        "audienceEnd": 0.5466308943089431,
+        "leftShare": 0.3224376105998492
+      },
+      {
+        "scene": 2,
+        "start": 16.333333333333332,
+        "end": 24.7,
+        "audienceStart": 0.5466308943089432,
+        "audienceEnd": 0.4264268292682927,
+        "leftShare": 0.21989987447126236
+      },
+      {
+        "scene": 3,
+        "start": 24.7,
+        "end": 33.06666666666666,
+        "audienceStart": 0.4264268292682927,
+        "audienceEnd": 0.35598943089430896,
+        "leftShare": 0.16518050352236868
+      },
+      {
+        "scene": 4,
+        "start": 33.06666666666667,
+        "end": 43.800000000000004,
+        "audienceStart": 0.3559894308943089,
+        "audienceEnd": 0.30253902439024394,
+        "leftShare": 0.1501460489143962
+      },
+      {
+        "scene": 5,
+        "start": 43.8,
+        "end": 53.93333333333333,
+        "audienceStart": 0.30253902439024394,
+        "audienceEnd": 0.2567235772357724,
+        "leftShare": 0.151436487397984
+      },
+      {
+        "scene": 6,
+        "start": 53.93333333333333,
+        "end": 64.66666666666666,
+        "audienceStart": 0.2567235772357724,
+        "audienceEnd": 0.23176991869918703,
+        "leftShare": 0.09720049403046516
+      },
+      {
+        "scene": 7,
+        "start": 64.66666666666667,
+        "end": 73.60000000000001,
+        "audienceStart": 0.23176991869918695,
+        "audienceEnd": 0.19721463414634144,
+        "leftShare": 0.14909305205260326
+      }
+    ]
   }
 }

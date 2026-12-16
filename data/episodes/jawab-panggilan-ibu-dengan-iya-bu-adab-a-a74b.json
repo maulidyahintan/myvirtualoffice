@@ -1,7 +1,7 @@
 {
   "id": "jawab-panggilan-ibu-dengan-iya-bu-adab-a-a74b",
   "created": "2026-12-02T12:24:12.251Z",
-  "modified": "2026-12-02T23:38:15.807Z",
+  "modified": "2026-12-16T04:46:51.860Z",
   "status": "scheduled",
   "idea": {
     "title": "Jawab Panggilan Ibu dengan \"Iya, Bu\" – Adab Anak Muslim",
@@ -338,5 +338,28 @@
     "kind": "reel",
     "publishTime": "2026-12-03T05:00:00.000Z",
     "pageId": "1383005048238430"
+  },
+  "retention": {
+    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "videoId": "yAPYdEI7nWg",
+    "videoSeconds": 57,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 1.5,
+        "end": 7.9,
+        "audienceStart": 1,
+        "audienceEnd": 0.8760473684210527,
+        "leftShare": 0.12395263157894731
+      },
+      {
+        "scene": 2,
+        "start": 7.9,
+        "end": 54.33333333333333,
+        "audienceStart": 0.8760473684210527,
+        "audienceEnd": 0.0667,
+        "leftShare": 0.9238625645092491
+      }
+    ]
   }
 }

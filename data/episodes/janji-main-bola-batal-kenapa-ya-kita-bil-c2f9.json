@@ -1,7 +1,7 @@
 {
   "id": "janji-main-bola-batal-kenapa-ya-kita-bil-c2f9",
   "created": "2026-11-21T00:33:27.912Z",
-  "modified": "2026-12-11T02:58:40.316Z",
+  "modified": "2026-12-16T04:46:21.546Z",
   "status": "scheduled",
   "idea": {
     "title": "Janji Main Bola Batal! Kenapa Ya Kita Bilang \"Insya Allah\"?",
@@ -1612,5 +1612,132 @@
     "kind": "video",
     "publishTime": "2026-12-11T09:00:00.000Z",
     "pageId": "1383005048238430"
+  },
+  "retention": {
+    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "videoId": "fhIBT-oSjTA",
+    "videoSeconds": 345,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 5,
+        "end": 19.6,
+        "audienceStart": 1.1299710144927535,
+        "audienceEnd": 0.4255347826086956,
+        "leftShare": 0.6234108865175456
+      },
+      {
+        "scene": 2,
+        "start": 19.6,
+        "end": 38.66666666666667,
+        "audienceStart": 0.4255347826086956,
+        "audienceEnd": 0.1863260869565217,
+        "leftShare": 0.562136646470426
+      },
+      {
+        "scene": 3,
+        "start": 38.666666666666664,
+        "end": 61.3,
+        "audienceStart": 0.18632608695652175,
+        "audienceEnd": 0.13742028985507249,
+        "leftShare": 0.26247423482285215
+      },
+      {
+        "scene": 4,
+        "start": 61.3,
+        "end": 85.76666666666667,
+        "audienceStart": 0.13742028985507249,
+        "audienceEnd": 0.12516908212560385,
+        "leftShare": 0.08915137453420541
+      },
+      {
+        "scene": 5,
+        "start": 85.76666666666667,
+        "end": 109.3,
+        "audienceStart": 0.12516908212560385,
+        "audienceEnd": 0.10470289855072462,
+        "leftShare": 0.16350829795445776
+      },
+      {
+        "scene": 6,
+        "start": 109.3,
+        "end": 122.03333333333333,
+        "audienceStart": 0.10470289855072462,
+        "audienceEnd": 0.09693381642512076,
+        "leftShare": 0.0742012134634461
+      },
+      {
+        "scene": 7,
+        "start": 122.03333333333333,
+        "end": 146.8,
+        "audienceStart": 0.09693381642512076,
+        "audienceEnd": 0.1124,
+        "leftShare": 0
+      },
+      {
+        "scene": 8,
+        "start": 146.8,
+        "end": 168.5,
+        "audienceStart": 0.1124,
+        "audienceEnd": 0.08990000000000001,
+        "leftShare": 0.20017793594306044
+      },
+      {
+        "scene": 9,
+        "start": 168.5,
+        "end": 197.7,
+        "audienceStart": 0.08990000000000001,
+        "audienceEnd": 0.0787,
+        "leftShare": 0.1245828698553949
+      },
+      {
+        "scene": 10,
+        "start": 197.7,
+        "end": 209.83333333333331,
+        "audienceStart": 0.0787,
+        "audienceEnd": 0.0787,
+        "leftShare": 0
+      },
+      {
+        "scene": 11,
+        "start": 209.83333333333334,
+        "end": 231.03333333333333,
+        "audienceStart": 0.0787,
+        "audienceEnd": 0.07945748792270549,
+        "leftShare": 0
+      },
+      {
+        "scene": 12,
+        "start": 231.03333333333333,
+        "end": 252.53333333333333,
+        "audienceStart": 0.07945748792270549,
+        "audienceEnd": 0.0562,
+        "leftShare": 0.29270353909665336
+      },
+      {
+        "scene": 13,
+        "start": 252.53333333333333,
+        "end": 272.6666666666667,
+        "audienceStart": 0.0562,
+        "audienceEnd": 0.0562,
+        "leftShare": 0
+      },
+      {
+        "scene": 14,
+        "start": 272.6666666666667,
+        "end": 296.20000000000005,
+        "audienceStart": 0.0562,
+        "audienceEnd": 0.04653768115942007,
+        "leftShare": 0.17192738150498088
+      },
+      {
+        "scene": 15,
+        "start": 296.2,
+        "end": 336.1333333333333,
+        "audienceStart": 0.04653768115942032,
+        "audienceEnd": 0.0337,
+        "leftShare": 0.2758556257980136
+      }
+    ]
   }
 }

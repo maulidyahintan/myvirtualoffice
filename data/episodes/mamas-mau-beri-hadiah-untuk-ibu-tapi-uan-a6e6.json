@@ -1,7 +1,7 @@
 {
   "id": "mamas-mau-beri-hadiah-untuk-ibu-tapi-uan-a6e6",
   "created": "2026-11-23T06:56:05.222Z",
-  "modified": "2026-12-03T11:18:29.433Z",
+  "modified": "2026-12-16T04:46:43.236Z",
   "status": "scheduled",
   "idea": {
     "title": "Mamas Mau Beri Hadiah untuk Ibu, Tapi Uang Celengannya Sedikit!",
@@ -1620,5 +1620,140 @@
     "kind": "video",
     "publishTime": "2026-12-06T09:00:00.000Z",
     "pageId": "1383005048238430"
+  },
+  "retention": {
+    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "videoId": "azdPBVu9NcA",
+    "videoSeconds": 357,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 5,
+        "end": 19.666666666666664,
+        "audienceStart": 0.8451638655462185,
+        "audienceEnd": 0.5795048552754436,
+        "leftShare": 0.31432840553243824
+      },
+      {
+        "scene": 2,
+        "start": 19.666666666666668,
+        "end": 35.96666666666667,
+        "audienceStart": 0.5795048552754435,
+        "audienceEnd": 0.2903,
+        "leftShare": 0.4990551030637733
+      },
+      {
+        "scene": 3,
+        "start": 35.96666666666667,
+        "end": 64.13333333333334,
+        "audienceStart": 0.2903,
+        "audienceEnd": 0.2581,
+        "leftShare": 0.11091973820186019
+      },
+      {
+        "scene": 4,
+        "start": 64.13333333333334,
+        "end": 84.96666666666667,
+        "audienceStart": 0.2581,
+        "audienceEnd": 0.1999539682539682,
+        "leftShare": 0.22528489634262616
+      },
+      {
+        "scene": 5,
+        "start": 84.96666666666667,
+        "end": 100.4,
+        "audienceStart": 0.1999539682539682,
+        "audienceEnd": 0.1935,
+        "leftShare": 0.0322772701653552
+      },
+      {
+        "scene": 6,
+        "start": 100.4,
+        "end": 122.16666666666667,
+        "audienceStart": 0.1935,
+        "audienceEnd": 0.1935,
+        "leftShare": 0
+      },
+      {
+        "scene": 7,
+        "start": 122.16666666666667,
+        "end": 158.56666666666666,
+        "audienceStart": 0.1935,
+        "audienceEnd": 0.1935,
+        "leftShare": 0
+      },
+      {
+        "scene": 8,
+        "start": 158.56666666666666,
+        "end": 184.73333333333332,
+        "audienceStart": 0.1935,
+        "audienceEnd": 0.1613,
+        "leftShare": 0.16640826873385017
+      },
+      {
+        "scene": 9,
+        "start": 184.73333333333332,
+        "end": 205.29999999999998,
+        "audienceStart": 0.1613,
+        "audienceEnd": 0.1935,
+        "leftShare": 0
+      },
+      {
+        "scene": 10,
+        "start": 205.3,
+        "end": 222.36666666666667,
+        "audienceStart": 0.1935,
+        "audienceEnd": 0.1613,
+        "leftShare": 0.16640826873385017
+      },
+      {
+        "scene": 11,
+        "start": 222.36666666666667,
+        "end": 246.8,
+        "audienceStart": 0.1613,
+        "audienceEnd": 0.1935,
+        "leftShare": 0
+      },
+      {
+        "scene": 12,
+        "start": 246.8,
+        "end": 252.23333333333335,
+        "audienceStart": 0.1935,
+        "audienceEnd": 0.21461111111111136,
+        "leftShare": 0
+      },
+      {
+        "scene": 13,
+        "start": 252.23333333333332,
+        "end": 274.7,
+        "audienceStart": 0.214611111111111,
+        "audienceEnd": 0.129,
+        "leftShare": 0.398912762101993
+      },
+      {
+        "scene": 14,
+        "start": 274.7,
+        "end": 307.76666666666665,
+        "audienceStart": 0.129,
+        "audienceEnd": 0.129,
+        "leftShare": 0
+      },
+      {
+        "scene": 15,
+        "start": 307.76666666666665,
+        "end": 312.5333333333333,
+        "audienceStart": 0.129,
+        "audienceEnd": 0.129,
+        "leftShare": 0
+      },
+      {
+        "scene": 16,
+        "start": 312.53333333333336,
+        "end": 348.1666666666667,
+        "audienceStart": 0.129,
+        "audienceEnd": 0.11207320261437873,
+        "leftShare": 0.13121548360946722
+      }
+    ]
   }
 }

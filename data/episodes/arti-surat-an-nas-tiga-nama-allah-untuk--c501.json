@@ -1,7 +1,7 @@
 {
   "id": "arti-surat-an-nas-tiga-nama-allah-untuk--c501",
   "created": "2026-10-30T12:11:59.290Z",
-  "modified": "2026-11-09T11:58:08.880Z",
+  "modified": "2026-12-16T04:47:51.294Z",
   "status": "scheduled",
   "statusNote": "Terjadwal tayang 2026-11-12T05:00:00.000Z",
   "idea": {
@@ -200,5 +200,20 @@
       "name": "Asbabun Nuzul",
       "id": "PLD-usmJsNuYc"
     }
+  },
+  "retention": {
+    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "videoId": "5yqOZx32yFY",
+    "videoSeconds": 46,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 1.5,
+        "end": 43.3,
+        "audienceStart": 1.2836391304347825,
+        "audienceEnd": 0.4185391304347827,
+        "leftShare": 0.6739433065638791
+      }
+    ]
   }
 }

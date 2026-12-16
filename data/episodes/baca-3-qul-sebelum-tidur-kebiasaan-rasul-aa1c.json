@@ -1,7 +1,7 @@
 {
   "id": "baca-3-qul-sebelum-tidur-kebiasaan-rasul-aa1c",
   "created": "2026-10-30T12:11:05.809Z",
-  "modified": "2026-11-09T11:56:48.097Z",
+  "modified": "2026-12-16T04:47:53.121Z",
   "status": "scheduled",
   "statusNote": "Terjadwal tayang 2026-11-11T11:30:00.000Z",
   "idea": {
@@ -218,5 +218,28 @@
       "name": "Obrolan Islami Anak",
       "id": "PLUgYsxxA9xw8"
     }
+  },
+  "retention": {
+    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "videoId": "tpHB7z_bW5I",
+    "videoSeconds": 57,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 1.5,
+        "end": 47.36666666666667,
+        "audienceStart": 1.1703052631578947,
+        "audienceEnd": 0.33640000000000003,
+        "leftShare": 0.7125536297322336
+      },
+      {
+        "scene": 2,
+        "start": 47.36666666666667,
+        "end": 54.766666666666666,
+        "audienceStart": 0.33640000000000003,
+        "audienceEnd": 0.2455,
+        "leftShare": 0.27021403091557683
+      }
+    ]
   }
 }

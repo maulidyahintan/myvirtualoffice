@@ -1,7 +1,7 @@
 {
   "id": "jawab-iya-bu-saat-dipanggil-ibu-adab-ana-6c62",
   "created": "2026-12-01T06:17:22.714Z",
-  "modified": "2026-12-01T06:27:40.762Z",
+  "modified": "2026-12-16T04:46:56.213Z",
   "status": "scheduled",
   "idea": {
     "title": "Jawab \"Iya, Bu\" Saat Dipanggil Ibu | Adab Anak Muslim",
@@ -339,5 +339,28 @@
     "kind": "reel",
     "publishTime": "2026-12-02T05:00:00.000Z",
     "pageId": "1383005048238430"
+  },
+  "retention": {
+    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "videoId": "6nR31hlkEvg",
+    "videoSeconds": 57,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 1.5,
+        "end": 7.9,
+        "audienceStart": 1.0625,
+        "audienceEnd": 1,
+        "leftShare": 0.05882352941176472
+      },
+      {
+        "scene": 2,
+        "start": 7.9,
+        "end": 54.33333333333333,
+        "audienceStart": 1,
+        "audienceEnd": 0.0625,
+        "leftShare": 0.9375
+      }
+    ]
   }
 }

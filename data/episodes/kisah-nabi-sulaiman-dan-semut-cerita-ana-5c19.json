@@ -1,7 +1,7 @@
 {
   "id": "kisah-nabi-sulaiman-dan-semut-cerita-ana-5c19",
   "created": "2026-11-27T09:20:39.031Z",
-  "modified": "2026-11-30T11:08:45.518Z",
+  "modified": "2026-12-16T04:46:58.590Z",
   "status": "scheduled",
   "idea": {
     "title": "Kisah Nabi Sulaiman dan Semut | Cerita Anak Muslim An-Naml",
@@ -419,5 +419,36 @@
     "kind": "video",
     "publishTime": "2026-11-30T12:00:00.000Z",
     "pageId": "1383005048238430"
+  },
+  "retention": {
+    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "videoId": "w6vN271MAjU",
+    "videoSeconds": 108,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 1.5,
+        "end": 41.3,
+        "audienceStart": 1,
+        "audienceEnd": 0.1,
+        "leftShare": 0.9
+      },
+      {
+        "scene": 2,
+        "start": 41.3,
+        "end": 58.8,
+        "audienceStart": 0.1,
+        "audienceEnd": 0.1,
+        "leftShare": 0
+      },
+      {
+        "scene": 3,
+        "start": 58.8,
+        "end": 105.6,
+        "audienceStart": 0.1,
+        "audienceEnd": 0.1,
+        "leftShare": 0
+      }
+    ]
   }
 }

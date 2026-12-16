@@ -1,7 +1,7 @@
 {
   "id": "asbabun-nuzul-surat-an-nas-surat-perlind-a203",
   "created": "2026-10-28T10:20:42.355Z",
-  "modified": "2026-11-09T11:58:45.978Z",
+  "modified": "2026-12-16T04:47:50.685Z",
   "status": "scheduled",
   "statusNote": "Terjadwal tayang 2026-10-31T09:30:00.000Z",
   "idea": {
@@ -806,5 +806,140 @@
       "by": "channel-manager",
       "message": "Dimasukkan ke playlist \"Asbabun Nuzul\""
     }
-  ]
+  ],
+  "retention": {
+    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "videoId": "vwc_5hP5TIk",
+    "videoSeconds": 511,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 10,
+        "end": 30.6,
+        "audienceStart": 0.7053219178082192,
+        "audienceEnd": 0.490518590998043,
+        "leftShare": 0.30454650761126967
+      },
+      {
+        "scene": 2,
+        "start": 30.6,
+        "end": 42.93333333333334,
+        "audienceStart": 0.490518590998043,
+        "audienceEnd": 0.4326054794520548,
+        "leftShare": 0.11806506951786311
+      },
+      {
+        "scene": 3,
+        "start": 42.93333333333333,
+        "end": 63.166666666666664,
+        "audienceStart": 0.43260547945205485,
+        "audienceEnd": 0.35341389432485326,
+        "leftShare": 0.18305728634668927
+      },
+      {
+        "scene": 4,
+        "start": 63.166666666666664,
+        "end": 73.56666666666666,
+        "audienceStart": 0.35341389432485326,
+        "audienceEnd": 0.33265459882583176,
+        "leftShare": 0.05873933037827839
+      },
+      {
+        "scene": 5,
+        "start": 73.56666666666666,
+        "end": 91.23333333333333,
+        "audienceStart": 0.33265459882583176,
+        "audienceEnd": 0.30460958904109586,
+        "leftShare": 0.08430669494342224
+      },
+      {
+        "scene": 6,
+        "start": 91.23333333333333,
+        "end": 122.66666666666667,
+        "audienceStart": 0.30460958904109586,
+        "audienceEnd": 0.2755,
+        "leftShare": 0.09556360038675138
+      },
+      {
+        "scene": 7,
+        "start": 122.66666666666667,
+        "end": 172.06666666666666,
+        "audienceStart": 0.2755,
+        "audienceEnd": 0.2278401174168298,
+        "leftShare": 0.17299412915851253
+      },
+      {
+        "scene": 8,
+        "start": 172.06666666666666,
+        "end": 212.86666666666667,
+        "audienceStart": 0.2278401174168298,
+        "audienceEnd": 0.2143,
+        "leftShare": 0.05942815326090434
+      },
+      {
+        "scene": 9,
+        "start": 212.86666666666667,
+        "end": 218.86666666666667,
+        "audienceStart": 0.2143,
+        "audienceEnd": 0.2143,
+        "leftShare": 0
+      },
+      {
+        "scene": 10,
+        "start": 218.86666666666667,
+        "end": 262.1,
+        "audienceStart": 0.2143,
+        "audienceEnd": 0.2347,
+        "leftShare": 0
+      },
+      {
+        "scene": 11,
+        "start": 262.1,
+        "end": 282.83333333333337,
+        "audienceStart": 0.2347,
+        "audienceEnd": 0.2143,
+        "leftShare": 0.0869194716659566
+      },
+      {
+        "scene": 12,
+        "start": 282.8333333333333,
+        "end": 310.06666666666666,
+        "audienceStart": 0.2143,
+        "audienceEnd": 0.2143,
+        "leftShare": 0
+      },
+      {
+        "scene": 13,
+        "start": 310.06666666666666,
+        "end": 352.1333333333333,
+        "audienceStart": 0.2143,
+        "audienceEnd": 0.22358845401174168,
+        "leftShare": 0
+      },
+      {
+        "scene": 14,
+        "start": 352.1333333333333,
+        "end": 385.8333333333333,
+        "audienceStart": 0.22358845401174168,
+        "audienceEnd": 0.2245,
+        "leftShare": 0
+      },
+      {
+        "scene": 15,
+        "start": 385.8333333333333,
+        "end": 466.66666666666663,
+        "audienceStart": 0.2245,
+        "audienceEnd": 0.18700684931506842,
+        "leftShare": 0.16700735271684453
+      },
+      {
+        "scene": 16,
+        "start": 466.6666666666667,
+        "end": 502.7666666666667,
+        "audienceStart": 0.18700684931506853,
+        "audienceEnd": 0.07139999999999999,
+        "leftShare": 0.6181958026590486
+      }
+    ]
+  }
 }

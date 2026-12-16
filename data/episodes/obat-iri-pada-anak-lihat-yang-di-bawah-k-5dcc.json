@@ -1,7 +1,7 @@
 {
   "id": "obat-iri-pada-anak-lihat-yang-di-bawah-k-5dcc",
   "created": "2026-11-13T19:14:26.030Z",
-  "modified": "2026-11-14T03:36:51.965Z",
+  "modified": "2026-12-16T04:47:38.266Z",
   "status": "scheduled",
   "idea": {
     "title": "Obat Iri pada Anak: Lihat yang di Bawah Kita",
@@ -273,5 +273,36 @@
     "kind": "reel",
     "publishTime": "2026-11-15T11:30:00.000Z",
     "pageId": "1383005048238430"
+  },
+  "retention": {
+    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "videoId": "RrBBJRsKXhw",
+    "videoSeconds": 51,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 1.5,
+        "end": 14.666666666666666,
+        "audienceStart": 0.9372235294117647,
+        "audienceEnd": 0.3333,
+        "leftShare": 0.6443751255272143
+      },
+      {
+        "scene": 2,
+        "start": 14.666666666666666,
+        "end": 37.86666666666667,
+        "audienceStart": 0.3333,
+        "audienceEnd": 0.1333,
+        "leftShare": 0.6000600060006
+      },
+      {
+        "scene": 3,
+        "start": 37.86666666666667,
+        "end": 48.333333333333336,
+        "audienceStart": 0.1333,
+        "audienceEnd": 0.1333,
+        "leftShare": 0
+      }
+    ]
   }
 }

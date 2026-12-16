@@ -1,8 +1,8 @@
 {
   "id": "masjidil-aqsa-pernah-jadi-kiblat-pertama-50ee",
   "created": "2026-12-12T01:51:19.639Z",
-  "modified": "2026-12-12T01:51:19.640Z",
-  "status": "idea",
+  "modified": "2026-12-16T04:18:09.844Z",
+  "status": "needs_audio",
   "idea": {
     "title": "Masjidil Aqsa Pernah Jadi Kiblat Pertama! Kenapa Ya Masjid Ini Istimewa?",
     "series": "kenapa-ya",
@@ -19,12 +19,306 @@
     ],
     "hook": "Dulu umat Islam shalat menghadap masjid ini, lho!"
   },
-  "revisionCount": 0,
+  "revisionCount": 1,
   "log": [
     {
       "time": "2026-12-12T01:51:19.639Z",
       "by": "riset",
       "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-14T14:14:02.798Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-14T14:14:03.498Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-14T14:14:33.801Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-14T14:14:34.361Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-14T14:15:02.968Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-14T14:15:03.429Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-15T10:02:32.321Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-15T10:02:33.020Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-15T10:02:43.309Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-15T10:02:46.791Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-15T10:02:47.355Z",
+      "by": "sutradara",
+      "message": "Adegan 1 butuh aksi baru \"pointing-at-building\" (Mamas berdiri menoleh ke belakang, satu tangan terangkat menunjuk bangunan masjid berkubah besar di belakangnya, badan sedikit berjinjit dengan antusias.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-15T10:02:47.357Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-16T04:17:36.831Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-16T04:17:37.552Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 4 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-16T04:17:45.389Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/4)"
+    },
+    {
+      "time": "2026-12-16T04:17:54.511Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/4)"
+    },
+    {
+      "time": "2026-12-16T04:18:01.480Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/4)"
+    },
+    {
+      "time": "2026-12-16T04:18:09.843Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (4/4)"
+    },
+    {
+      "time": "2026-12-16T04:18:09.844Z",
+      "by": "pengisi-suara",
+      "message": "4 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
     }
-  ]
+  ],
+  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
+  "script": {
+    "title": "Dulu Kiblat Kita Masjid Ini! Kenapa Ya Masjidil Aqsa Istimewa?",
+    "summary": "Shorts seri Kenapa Ya. Dulu Nabi ﷺ dan para sahabat di Madinah shalat menghadap Masjidil Aqsa selama 16 atau 17 bulan. Setelah itu Allah memindahkan kiblat ke Ka'bah. Masjid ini disebut Allah dalam QS Al-Isra ayat 1, yaitu tujuan perjalanan Isra. Pesannya: cintai dan doakan Masjidil Aqsa, lalu syukuri kiblat kita sekarang, yaitu Ka'bah. Naskah ±61 kata.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Dulu umat Islam shalat menghadap masjid ini, lho!",
+        "visualDirection": "Latar mosque: Mamas berdiri sambil menunjuk siluet Masjidil Aqsa berkubah yang besar di belakangnya. Suasananya cerah dan tenang."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Namanya Masjidil Aqsa. Letaknya di Palestina. Di Madinah, Nabi shallallahu 'alaihi wasallam shalat menghadapnya. Enam belas atau tujuh belas bulan! Lalu Allah memindahkan kiblat ke Ka'bah.",
+        "visualDirection": "Latar desert: siluet Masjidil Aqsa di kejauhan, lalu panah cahaya lembut berpindah arah ke siluet Ka'bah. Tidak ada tokoh manusia."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Allah menyebut masjid ini dalam Al-Qur'an. Surat Al-Isra ayat satu. Ke sanalah Nabi diperjalankan di malam Isra.",
+        "visualDirection": "Latar night-sky: langit malam penuh bintang, seberkas cahaya lembut bergerak menuju siluet Masjidil Aqsa. Tidak ada sosok yang digambarkan."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Yuk, cintai dan doakan Masjidil Aqsa. Syukuri kiblat kita, Ka'bah!",
+        "visualDirection": "Latar inside-mosque: Mamas menengadahkan tangan berdoa di atas sajadah. Mochi duduk manis di sampingnya dan ikut menunduk lucu."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "سُبْحَانَ الَّذِي أَسْرَىٰ بِعَبْدِهِ لَيْلًا مِّنَ الْمَسْجِدِ الْحَرَامِ إِلَى الْمَسْجِدِ الْأَقْصَى الَّذِي بَارَكْنَا حَوْلَهُ لِنُرِيَهُ مِنْ آيَاتِنَا ۚ إِنَّهُ هُوَ السَّمِيعُ الْبَصِيرُ",
+        "latin": "Subḥānal-lażī asrā bi'abdihī lailam minal-masjidil-ḥarāmi ilal-masjidil-aqṣal-lażī bāraknā ḥaulahū linuriyahū min āyātinā, innahū huwas-samī'ul-baṣīr.",
+        "translation": "Mahasuci (Allah) yang telah memperjalankan hamba-Nya (Muhammad) pada malam hari dari Masjidilharam ke Masjidilaqsa yang telah Kami berkahi sekelilingnya agar Kami perlihatkan kepadanya sebagian tanda-tanda (kebesaran) Kami. Sesungguhnya Dia Maha Mendengar, Maha Melihat.",
+        "source": "QS Al-Isra (17): 1"
+      },
+      {
+        "type": "hadits",
+        "arabicText": "أَنَّ النَّبِيَّ صلى الله عليه وسلم ... صَلَّى قِبَلَ بَيْتِ الْمَقْدِسِ سِتَّةَ عَشَرَ شَهْرًا أَوْ سَبْعَةَ عَشَرَ شَهْرًا",
+        "translation": "Dari al-Bara' bin 'Azib radhiyallahu 'anhu: ketika pertama kali tiba di Madinah, Nabi ﷺ shalat menghadap Baitul Maqdis selama enam belas atau tujuh belas bulan. Beliau senang jika kiblatnya menghadap Ka'bah, dan kemudian kiblat dipindahkan ke Ka'bah.",
+        "source": "HR. Bukhari no. 40; Muslim no. 525"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Naskah lolos. Jumlahnya 61 kata (batas ≤65) dan membahas satu konsep: kenapa Masjidil Aqsa istimewa. Isinya sesuai usia 7–10 tahun dan pesan moralnya jelas: cintai dan doakan Masjidil Aqsa, lalu syukuri kiblat Ka'bah.",
+      "Hook scene 1 (8 kata) sudah sesuai: memancing rasa penasaran dan langsung dijawab di scene 2, jadi tidak ada clickbait. Judul juga sesuai dengan isi video.",
+      "Aturan visual syariat aman. Di scene 2–3 tidak ada sosok Nabi atau malaikat. Perjalanan Isra hanya digambarkan sebagai cahaya lembut menuju siluet masjid, dan ini boleh.",
+      "Tidak ada bacaan Arab yang dibacakan di dalam scene. QS Al-Isra:1 hanya disebut sumbernya, jadi aturan bacaan Arab dalam scene terpisah dan pembicara mamas tidak berlaku di sini.",
+      "PERBAIKAN VISUAL (disarankan, bukan wajib) di scene 1, 2, dan 3: jangan sampai 'siluet Masjidil Aqsa berkubah' dibuat seperti kubah emas. Kubah emas itu Qubbat ash-Shakhrah (Dome of the Rock), bukan bangunan Masjid al-Qibli. Supaya tidak jadi 'edukasi palsu', tulis di visualDirection: 'Masjid al-Qibli dengan kubah abu-abu/kehijauan gelap, bukan kubah emas'.",
+      "Opsional, supaya alurnya lebih enak di scene 2: kata 'Enam belas atau tujuh belas bulan!' masih berdiri sendiri. Contoh perbaikan: 'Di Madinah, Nabi ﷺ shalat menghadapnya. Lamanya enam belas atau tujuh belas bulan!' Jumlah kata tetap ≤65.",
+      "Opsional di scene 4: pastikan arah sajadah Mamas digambarkan menghadap Ka'bah (misalnya ada mihrab di depannya), supaya pesan 'kiblat kita Ka'bah' juga terlihat di gambar."
+    ],
+    "humanCheck": [
+      "DALIL 1 – QS Al-Isra (17): 1. Cek teks Arab 'سُبْحَانَ الَّذِي أَسْرَىٰ بِعَبْدِهِ لَيْلًا مِّنَ الْمَسْجِدِ الْحَرَامِ إِلَى الْمَسْجِدِ الْأَقْصَى ...' dan terjemahnya dengan mushaf atau Qur'an Kemenag. Menurut saya teks dan terjemahnya sudah sesuai.",
+      "DALIL 2 – Hadits al-Bara' bin 'Azib tentang shalat menghadap Baitul Maqdis selama 16 atau 17 bulan, dengan sumber 'HR. Bukhari no. 40; Muslim no. 525'. Cek nomor hadits di kitab Bukhari dan Muslim. Riwayat yang sama juga ada di Bukhari no. 399 dan 4486. Penggalan Arab di naskah memakai '...', dan di teks asli bunyinya 'وَأَنَّهُ صَلَّى قِبَلَ بَيْتِ الْمَقْدِسِ'. Pastikan penggalan ini cukup untuk ditampilkan.",
+      "Istilah: hadits menyebut 'Baitul Maqdis', sedangkan naskah memakai 'Masjidil Aqsa'. Ini penyederhanaan yang umum dipakai, tapi mohon pastikan Anda nyaman dengan pilihan kata ini.",
+      "Visual: cek gambar hasil generate. Siluet Masjidil Aqsa jangan sampai berupa kubah emas (Dome of the Rock), karena itu bisa dianggap informasi keliru.",
+      "Scene 4 menampilkan Mochi (kucing) di dalam masjid. Pastikan Anda nyaman dengan adegan ini. Kalau tidak, Mochi bisa dihapus atau latarnya diganti ke living-room."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Dulu umat Islam shalat menghadap masjid ini, lho!",
+      "background": "mosque",
+      "characters": [
+        "mamas"
+      ],
+      "expression": "surprised",
+      "screenText": "Kiblat pertama kita!",
+      "voiceTone": "takjub dan bersemangat",
+      "requestedAction": {
+        "name": "pointing-at-building",
+        "character": "mamas",
+        "description": "Mamas berdiri menoleh ke belakang, satu tangan terangkat menunjuk bangunan masjid berkubah besar di belakangnya, badan sedikit berjinjit dengan antusias."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "masjid ini"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Namanya Masjidil Aqsa. Letaknya di Palestina. Di Madinah, Nabi shallallahu 'alaihi wasallam shalat menghadapnya. Enam belas atau tujuh belas bulan! Lalu Allah memindahkan kiblat ke Ka'bah.",
+      "background": "mosque",
+      "characters": [
+        "mamas"
+      ],
+      "expression": "happy",
+      "screenText": "Masjidil Aqsa",
+      "voiceTone": "bercerita hangat",
+      "cutaways": [
+        {
+          "background": "desert",
+          "at": "Di Madinah",
+          "until": "Lalu Allah"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Lalu Allah"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Allah menyebut masjid ini dalam Al-Qur'an. Surat Al-Isra ayat satu. Ke sanalah Nabi diperjalankan di malam Isra.",
+      "background": "mosque",
+      "characters": [
+        "mamas"
+      ],
+      "expression": "thinking",
+      "screenText": "QS Al-Isra: 1",
+      "voiceTone": "bercerita tenang dan khidmat",
+      "cutaways": [
+        {
+          "background": "night-sky",
+          "at": "Ke sanalah"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Yuk, cintai dan doakan Masjidil Aqsa. Syukuri kiblat kita, Ka'bah!",
+      "background": "inside-mosque",
+      "characters": [
+        "mamas"
+      ],
+      "expression": "calm",
+      "screenText": "Doakan Masjidil Aqsa",
+      "props": [
+        "prayer-mat"
+      ],
+      "voiceTone": "lembut dan penuh syukur",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Kiblat Pertama Umat Islam? Kenapa Ya Masjidil Aqsa Istimewa",
+    "description": "Dulu Nabi ﷺ di Madinah shalat menghadap Masjidil Aqsa selama 16–17 bulan, lalu Allah memindahkan kiblat ke Ka'bah. Yuk kenalkan anak pada Masjidil Aqsa yang disebut dalam QS Al-Isra ayat 1 (dalil: HR. Bukhari no. 40, Muslim no. 525).\n#Shorts #MasjidilAqsa #CeritaIslamiAnak",
+    "tags": [
+      "masjidil aqsa untuk anak",
+      "kiblat pertama umat islam",
+      "sejarah kiblat untuk anak",
+      "cerita islami anak",
+      "isra miraj anak",
+      "surat al isra ayat 1",
+      "kenapa ya",
+      "palestina untuk anak",
+      "edukasi islami anak",
+      "shorts islami anak"
+    ],
+    "thumbnailText": "Kiblat Pertama?"
+  },
+  "audioPerScene": [
+    "audio/masjidil-aqsa-pernah-jadi-kiblat-pertama-50ee-adegan-1-ai-mxpmdju4.wav",
+    "audio/masjidil-aqsa-pernah-jadi-kiblat-pertama-50ee-adegan-2-ai-mxpmdqvj.wav",
+    "audio/masjidil-aqsa-pernah-jadi-kiblat-pertama-50ee-adegan-3-ai-mxpmdw93.wav",
+    "audio/masjidil-aqsa-pernah-jadi-kiblat-pertama-50ee-adegan-4-ai-mxpme2pc.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/masjidil-aqsa-pernah-jadi-kiblat-pertama-50ee-adegan-1-ai-mxpmdju4.wav": "gemini-3.1-flash-tts-preview",
+    "audio/masjidil-aqsa-pernah-jadi-kiblat-pertama-50ee-adegan-2-ai-mxpmdqvj.wav": "gemini-3.1-flash-tts-preview",
+    "audio/masjidil-aqsa-pernah-jadi-kiblat-pertama-50ee-adegan-3-ai-mxpmdw93.wav": "gemini-3.1-flash-tts-preview",
+    "audio/masjidil-aqsa-pernah-jadi-kiblat-pertama-50ee-adegan-4-ai-mxpme2pc.wav": "gemini-3.1-flash-tts-preview"
+  },
+  "recordingMode": "per-scene"
 }

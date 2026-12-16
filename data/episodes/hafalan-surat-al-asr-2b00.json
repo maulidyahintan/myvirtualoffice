@@ -1,7 +1,7 @@
 {
   "id": "hafalan-surat-al-asr-2b00",
   "created": "2026-12-04T12:24:35.528Z",
-  "modified": "2026-12-04T13:29:36.453Z",
+  "modified": "2026-12-16T04:46:39.377Z",
   "status": "scheduled",
   "idea": {
     "title": "Hafalan Surat Al-'Asr",
@@ -351,5 +351,44 @@
     "kind": "video",
     "publishTime": "2026-12-07T09:00:00.000Z",
     "pageId": "1383005048238430"
+  },
+  "retention": {
+    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "videoId": "FAtB9OG39xI",
+    "videoSeconds": 52,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 5,
+        "end": 12.8,
+        "audienceStart": 0.8373384615384616,
+        "audienceEnd": 0.5596538461538462,
+        "leftShare": 0.33162768478879967
+      },
+      {
+        "scene": 2,
+        "start": 12.8,
+        "end": 16.1,
+        "audienceStart": 0.5596538461538462,
+        "audienceEnd": 0.4891576923076923,
+        "leftShare": 0.12596385128169885
+      },
+      {
+        "scene": 3,
+        "start": 16.1,
+        "end": 22.26666666666667,
+        "audienceStart": 0.4891576923076923,
+        "audienceEnd": 0.36372820512820514,
+        "leftShare": 0.256419328882983
+      },
+      {
+        "scene": 4,
+        "start": 22.266666666666666,
+        "end": 43.63333333333333,
+        "audienceStart": 0.36372820512820514,
+        "audienceEnd": 0.19792179487179484,
+        "leftShare": 0.45585249622851676
+      }
+    ]
   }
 }

@@ -1,7 +1,7 @@
 {
   "id": "takut-gelap-saat-mati-lampu-berteriak-bu-07d4",
   "created": "2026-11-18T07:08:42.547Z",
-  "modified": "2026-11-20T11:09:06.299Z",
+  "modified": "2026-12-16T04:47:19.082Z",
   "status": "scheduled",
   "idea": {
     "title": "Takut Gelap Saat Mati Lampu? Berteriak Bukan Solusinya",
@@ -361,5 +361,36 @@
     "kind": "reel",
     "publishTime": "2026-11-22T05:00:00.000Z",
     "pageId": "1383005048238430"
+  },
+  "retention": {
+    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "videoId": "d7v_L33l0M0",
+    "videoSeconds": 50,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 1.5,
+        "end": 15.633333333333333,
+        "audienceStart": 1.6363999999999999,
+        "audienceEnd": 0.7273000000000001,
+        "leftShare": 0.5555487655829869
+      },
+      {
+        "scene": 2,
+        "start": 15.633333333333333,
+        "end": 31.933333333333334,
+        "audienceStart": 0.7273000000000001,
+        "audienceEnd": 0.6485199999999997,
+        "leftShare": 0.10831843805857333
+      },
+      {
+        "scene": 3,
+        "start": 31.933333333333334,
+        "end": 47.833333333333336,
+        "audienceStart": 0.6485199999999997,
+        "audienceEnd": 0.6364,
+        "leftShare": 0.01868870659347388
+      }
+    ]
   }
 }

@@ -1,7 +1,7 @@
 {
   "id": "mimpi-buruk-tengah-malam-kenapa-ya-mamas-4282",
   "created": "2026-11-27T01:15:29.886Z",
-  "modified": "2026-12-08T08:14:57.333Z",
+  "modified": "2026-12-16T04:46:33.094Z",
   "status": "scheduled",
   "idea": {
     "title": "Mimpi Buruk Tengah Malam! Kenapa Ya Mamas Tidak Perlu Menceritakannya?",
@@ -1644,5 +1644,140 @@
   "derivatives": [
     "mimpi-buruk-4-adab-sunnah-saat-terbangun-73aa",
     "mimpi-buruk-4-adab-sunnah-untuk-anak-mus-0310"
-  ]
+  ],
+  "retention": {
+    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "videoId": "nmcCsasxcSE",
+    "videoSeconds": 321,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 5,
+        "end": 17.6,
+        "audienceStart": 0.8461710280373832,
+        "audienceEnd": 0.3940750778816199,
+        "leftShare": 0.5342843647156754
+      },
+      {
+        "scene": 2,
+        "start": 17.6,
+        "end": 36.766666666666666,
+        "audienceStart": 0.3940750778816199,
+        "audienceEnd": 0.2143,
+        "leftShare": 0.45619499423311494
+      },
+      {
+        "scene": 3,
+        "start": 36.766666666666666,
+        "end": 49.33333333333333,
+        "audienceStart": 0.2143,
+        "audienceEnd": 0.1905,
+        "leftShare": 0.1110592627158189
+      },
+      {
+        "scene": 4,
+        "start": 49.333333333333336,
+        "end": 68.1,
+        "audienceStart": 0.1905,
+        "audienceEnd": 0.16670000000000001,
+        "leftShare": 0.12493438320209971
+      },
+      {
+        "scene": 5,
+        "start": 68.1,
+        "end": 81.53333333333333,
+        "audienceStart": 0.16670000000000001,
+        "audienceEnd": 0.1809849428868121,
+        "leftShare": 0
+      },
+      {
+        "scene": 6,
+        "start": 81.53333333333333,
+        "end": 106.7,
+        "audienceStart": 0.1809849428868121,
+        "audienceEnd": 0.11900000000000001,
+        "leftShare": 0.34248673894146786
+      },
+      {
+        "scene": 7,
+        "start": 106.7,
+        "end": 116.53333333333333,
+        "audienceStart": 0.11900000000000001,
+        "audienceEnd": 0.09519999999999999,
+        "leftShare": 0.20000000000000007
+      },
+      {
+        "scene": 8,
+        "start": 116.53333333333333,
+        "end": 142.33333333333334,
+        "audienceStart": 0.09519999999999999,
+        "audienceEnd": 0.12665327102803733,
+        "leftShare": 0
+      },
+      {
+        "scene": 9,
+        "start": 142.33333333333334,
+        "end": 155.13333333333335,
+        "audienceStart": 0.12665327102803733,
+        "audienceEnd": 0.10300976116303243,
+        "leftShare": 0.18667903065662572
+      },
+      {
+        "scene": 10,
+        "start": 155.13333333333333,
+        "end": 179.26666666666665,
+        "audienceStart": 0.10300976116303216,
+        "audienceEnd": 0.07139999999999999,
+        "leftShare": 0.30686180422264864
+      },
+      {
+        "scene": 11,
+        "start": 179.26666666666668,
+        "end": 192.3,
+        "audienceStart": 0.07139999999999999,
+        "audienceEnd": 0.09519999999999999,
+        "leftShare": 0
+      },
+      {
+        "scene": 12,
+        "start": 192.3,
+        "end": 219.3,
+        "audienceStart": 0.09519999999999999,
+        "audienceEnd": 0.07139999999999999,
+        "leftShare": 0.25
+      },
+      {
+        "scene": 13,
+        "start": 219.3,
+        "end": 241.60000000000002,
+        "audienceStart": 0.07139999999999999,
+        "audienceEnd": 0.07139999999999999,
+        "leftShare": 0
+      },
+      {
+        "scene": 14,
+        "start": 241.6,
+        "end": 248.96666666666667,
+        "audienceStart": 0.07139999999999999,
+        "audienceEnd": 0.07139999999999999,
+        "leftShare": 0
+      },
+      {
+        "scene": 15,
+        "start": 248.96666666666667,
+        "end": 274.53333333333336,
+        "audienceStart": 0.07139999999999999,
+        "audienceEnd": 0.07139999999999999,
+        "leftShare": 0
+      },
+      {
+        "scene": 16,
+        "start": 274.53333333333336,
+        "end": 312.93333333333334,
+        "audienceStart": 0.07139999999999999,
+        "audienceEnd": 0.07139999999999999,
+        "leftShare": 0
+      }
+    ]
+  }
 }

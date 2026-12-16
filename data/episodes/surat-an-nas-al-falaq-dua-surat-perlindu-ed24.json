@@ -1,7 +1,7 @@
 {
   "id": "surat-an-nas-al-falaq-dua-surat-perlindu-ed24",
   "created": "2026-10-30T12:12:06.791Z",
-  "modified": "2026-11-05T10:52:38.374Z",
+  "modified": "2026-12-16T04:48:01.194Z",
   "status": "scheduled",
   "statusNote": "Terjadwal tayang 2026-11-08T05:00:00.000Z",
   "idea": {
@@ -217,5 +217,20 @@
       "name": "Asbabun Nuzul",
       "id": "PLD-usmJsNuYc"
     }
+  },
+  "retention": {
+    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "videoId": "MPpwnErA3oQ",
+    "videoSeconds": 54,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 1.5,
+        "end": 51.9,
+        "audienceStart": 1.1814333333333333,
+        "audienceEnd": 0.3265,
+        "leftShare": 0.7236407753294021
+      }
+    ]
   }
 }

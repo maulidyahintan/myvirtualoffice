@@ -1,8 +1,8 @@
 {
   "id": "bzzz-ada-lebah-di-taman-mamas-takut-ibu--f8bb",
   "created": "2026-12-01T05:11:29.428Z",
-  "modified": "2026-12-03T11:17:40.574Z",
-  "status": "needs_script_approval",
+  "modified": "2026-12-16T04:21:29.923Z",
+  "status": "needs_audio",
   "idea": {
     "title": "Bzzz! Ada Lebah di Taman, Mamas Takut! Ibu Bilang Lebah pun Diberi Petunjuk oleh Allah",
     "series": "kisah-sebelum-tidur",
@@ -54,9 +54,59 @@
       "time": "2026-12-03T11:17:40.574Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-16T04:19:52.133Z",
+      "by": "pemilik",
+      "message": "Adegan 4 dihapus: \"Mochi ikut melompat, mau menangkap lebah. Hap! Tapi Mochi meleset dan jatuh ke s…\""
+    },
+    {
+      "time": "2026-12-16T04:20:12.675Z",
+      "by": "pemilik",
+      "message": "Adegan 4 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-16T04:20:38.382Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-16T04:20:40.880Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-16T04:20:57.795Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-16T04:21:29.439Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-16T04:21:29.920Z",
+      "by": "sutradara",
+      "message": "Adegan 2 butuh aksi baru \"picking-up-twig\" (Mamas mundur selangkah dengan kaget, lalu membungkuk memungut ranting kecil dari tanah dan mengacungkannya pelan ke arah bunga.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-16T04:21:29.921Z",
+      "by": "sutradara",
+      "message": "Adegan 3 butuh aksi baru \"swatting-at-bee\" (Mamas berdiri dan mengibas-ngibaskan kedua tangan di depan wajah dan atas peci dengan panik sambil memegang ranting kecil, sementara seekor lebah kecil terbang berputar pelan di sekitar kepalanya.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-16T04:21:29.921Z",
+      "by": "sutradara",
+      "message": "Adegan 6 butuh aksi baru \"walking-backward-holding-hands\" (Mamas menurunkan kedua tangan, menggandeng tangan Ibu, lalu keduanya berjalan mundur pelan-pelan menjauhi bunga sambil tetap menghadap ke depan dengan tenang.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-16T04:21:29.923Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
     }
   ],
-  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
   "script": {
     "title": "Bzzz! Ada Lebah di Taman, Mamas Takut! Ibu Bilang Lebah pun Diberi Petunjuk oleh Allah",
     "summary": "Di taman bunga, Mamas takut melihat lebah. Ia mengibas-ngibaskan tangan dan mau memukulnya dengan ranting, tapi lebah itu malah terbang berputar-putar di dekatnya. Mochi ikut melompat menangkap lebah, lalu jatuh ke semak dengan kepala penuh kelopak bunga. Ibu mengajak Mamas tenang, menurunkan tangan, dan menjauh pelan-pelan. Lalu Ibu menunjuk sarang lebah dan menjelaskan bahwa Allah memberi petunjuk kepada lebah untuk membuat sarang dan madu (QS. An-Nahl: 68–69). Rasulullah ﷺ juga melarang membunuh lebah (HR. Abu Dawud no. 5267). Cerita ditutup dengan doa perlindungan dan ajakan menyayangi hewan. Panjang naskah ±450 kata, sekitar 6 menit.",
@@ -80,15 +130,9 @@
         "visualDirection": "bee-garden; Mamas mengayunkan tangan dan ranting dengan panik, lebah berputar di sekitar pecinya, gerakan tetap lembut dan tidak menegangkan."
       },
       {
-        "type": "story",
-        "speaker": "narrator",
-        "narration": "Mochi ikut melompat, mau menangkap lebah. Hap! Tapi Mochi meleset dan jatuh ke semak bunga. Waktu keluar, kepalanya penuh kelopak kuning, seperti memakai topi bunga!",
-        "visualDirection": "bee-garden; Mochi melompat tinggi, meleset, lalu jatuh ke semak dan muncul dengan kelopak kuning menumpuk di kepalanya, lucu."
-      },
-      {
         "type": "question",
         "speaker": "narrator",
-        "narration": "Adik-adik, menurut kalian, apa yang harus Mamas lakukan? Memukul lebahnya, atau ada cara yang lebih baik? Coba pikirkan dulu, ya...",
+        "narration": "Adik-adik, menurut kalian, apa yang harus Mamas lakukan? Memukul lebahnya, atau ada cara yang lebih baik?",
         "visualDirection": "bee-garden; gambar berhenti sejenak dengan Mamas memegang ranting dan lebah melayang di dekat bunga, suasana tenang untuk jeda berpikir."
       },
       {
@@ -210,5 +254,511 @@
       "Penjelasan perilaku lebah (\"menyengat kalau merasa diganggu\", \"kibasan tangan membuat lebah kaget\") adalah fakta sains umum, bukan dalil. Pastikan tidak ada kesan bahwa ini bagian dari ayat atau hadits.",
       "Visual: pastikan semua tokoh tetap tanpa wajah. Di scene 13 tertulis \"tersenyum lewat gestur\", jadi pastikan tidak tergambar mulut. Pastikan juga gerakan lebah di scene 3 tidak terlalu menegangkan atau cepat untuk balita."
     ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Assalamu'alaikum, adik-adik! Sore itu Mamas dan Ibu sedang jalan-jalan di taman bunga, lalu terdengar suara... bzzz, bzzz!",
+      "background": "bee-garden",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Bzzz! Ada lebah!",
+      "voiceTone": "ceria lalu penasaran",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "chasing-leaf"
+        },
+        {
+          "character": "mamas",
+          "action": "pointing-at-bee",
+          "at": "bzzz, bzzz"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "bzzz, bzzz"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ibu! Ada lebah di bunga kuning itu! Mamas takut! Mamas pukul pakai ranting saja, ya? Biar lebahnya pergi!",
+      "background": "bee-garden",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "surprised",
+      "voiceTone": "ketakutan dan panik kecil",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "startled"
+        },
+        {
+          "character": "mochi",
+          "action": "startled",
+          "at": "Mamas takut"
+        }
+      ],
+      "requestedAction": {
+        "name": "picking-up-twig",
+        "character": "mamas",
+        "description": "Mamas mundur selangkah dengan kaget, lalu membungkuk memungut ranting kecil dari tanah dan mengacungkannya pelan ke arah bunga."
+      },
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Sebelum Ibu menjawab, Mamas mengibas-ngibaskan tangannya kuat-kuat. Hus! Hus! Eh, lebah itu malah terbang berputar-putar di dekat kepala Mamas. Bzzz! Bzzz! Mamas makin takut dan hampir menangis.",
+      "background": "bee-garden",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "surprised",
+      "voiceTone": "bercerita tegang tapi lembut",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "shouting",
+          "at": "Hus! Hus!"
+        },
+        {
+          "character": "mamas",
+          "action": "startled",
+          "at": "berputar-putar"
+        },
+        {
+          "character": "mamas",
+          "action": "hugging-knees",
+          "at": "hampir menangis"
+        },
+        {
+          "character": "mochi",
+          "action": "chasing-leaf",
+          "at": "berputar-putar"
+        },
+        {
+          "character": "mochi",
+          "action": "sneezing-and-rolling",
+          "at": "Bzzz! Bzzz!"
+        }
+      ],
+      "requestedAction": {
+        "name": "swatting-at-bee",
+        "character": "mamas",
+        "description": "Mamas berdiri dan mengibas-ngibaskan kedua tangan di depan wajah dan atas peci dengan panik sambil memegang ranting kecil, sementara seekor lebah kecil terbang berputar pelan di sekitar kepalanya."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "crying",
+          "at": "hampir menangis"
+        },
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "speaker": "narrator",
+      "narration": "Adik-adik, menurut kalian, apa yang harus Mamas lakukan? Memukul lebahnya, atau ada cara yang lebih baik?",
+      "background": "bee-garden",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "thinking",
+      "screenText": "Pukul atau tenang?",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Mas, tangannya diam dulu, ya. Kalau dikibas-kibas, lebah jadi kaget. Lebah mengira kita mau menyerangnya. Ranting juga diletakkan. Yuk, kita tenang, lalu mundur pelan-pelan sambil ingat Allah.",
+      "background": "bee-garden",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Tenang, jangan dikibas",
+      "voiceTone": "lembut menenangkan",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mochi",
+          "action": "grooming-tail"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mamas",
+          "expression": "calm",
+          "at": "Yuk, kita tenang"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas menarik napas panjang. Ia menurunkan tangan, lalu mundur pelan-pelan sambil menggandeng Ibu. Mochi ikut di belakang, menggoyang-goyangkan kepala membuang kelopak. Lebah itu kembali hinggap di bunga. Bzzz... suaranya makin pelan. Lebah itu tidak mengejar sama sekali.",
+      "background": "bee-garden",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "voiceTone": "tenang dan pelan",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "approaching",
+          "at": "mundur pelan-pelan"
+        },
+        {
+          "character": "mochi",
+          "action": "sneezing-and-rolling",
+          "at": "Mochi ikut di belakang"
+        },
+        {
+          "character": "mamas",
+          "action": "pointing-at-bee",
+          "at": "Lebah itu kembali hinggap"
+        }
+      ],
+      "requestedAction": {
+        "name": "walking-backward-holding-hands",
+        "character": "mamas",
+        "description": "Mamas menurunkan kedua tangan, menggandeng tangan Ibu, lalu keduanya berjalan mundur pelan-pelan menjauhi bunga sambil tetap menghadap ke depan dengan tenang."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "tidak mengejar"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Wah, lebahnya tidak marah lagi! Tapi, Bu, kenapa tadi Mamas tidak boleh memukulnya? Kan lebah bisa menyengat?",
+      "background": "bee-garden",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "voiceTone": "lega lalu penasaran",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "kenapa tadi"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Tapi, Bu"
+        },
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Lebah menyengat kalau merasa diganggu, Mas. Coba lihat sarang di pohon itu. Lebah-lebah sedang bekerja membuat madu. Allah sendiri yang memberi petunjuk kepada mereka. Ini ada di Al-Qur'an, surat An-Nahl ayat enam puluh delapan. Mamas ikuti Ibu, ya.",
+      "background": "bee-garden",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "QS. An-Nahl: 68",
+      "cutaways": [
+        {
+          "background": "honeycomb",
+          "at": "Coba lihat sarang",
+          "until": "Allah sendiri"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Wa auḥā rabbuka ilan-naḥli anittakhiżī minal-jibāli buyūtaw wa minasy-syajari wa mimmā ya‘risyūn.",
+      "background": "bee-garden",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "وَأَوْحَىٰ رَبُّكَ إِلَى ٱلنَّحْلِ أَنِ ٱتَّخِذِى مِنَ ٱلْجِبَالِ بُيُوتًا وَمِنَ ٱلشَّجَرِ وَمِمَّا يَعْرِشُونَ",
+        "latin": "Wa auḥā rabbuka ilan-naḥli anittakhiżī minal-jibāli buyūtaw wa minasy-syajari wa mimmā ya‘risyūn.",
+        "meaning": "Dan Tuhanmu mengilhamkan kepada lebah: \"Buatlah sarang-sarang di gunung-gunung, di pohon-pohon, dan di tempat-tempat yang dibuat manusia.\" (QS. An-Nahl [16]: 68)"
+      },
+      "voiceTone": "tenang dan khusyuk",
+      "cutaways": [
+        {
+          "background": "honeycomb",
+          "at": "wa minasy-syajari",
+          "until": "ya‘risyūn"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya, Tuhanmu mengilhamkan kepada lebah: buatlah sarang di gunung-gunung, di pohon-pohon, dan di tempat yang dibuat manusia. Di ayat berikutnya, Allah menyebut dari perut lebah keluar minuman yang warnanya bermacam-macam. Itulah madu. Di dalamnya ada obat bagi manusia.",
+      "background": "bee-garden",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "Madu itu obat",
+      "cutaways": [
+        {
+          "background": "honeycomb",
+          "at": "dari perut lebah",
+          "until": "Itulah madu"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        },
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Itulah madu"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Lebah itu makhluk Allah yang punya tugas penting, Mas. Rasulullah shallallahu 'alaihi wa sallam juga melarang kita membunuh lebah. Ini ada dalam hadits riwayat Abu Dawud. Jadi, kalau bertemu lebah, jangan dipukul. Tenang, menjauh pelan-pelan, dan ingat Allah.",
+      "background": "bee-garden",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Jangan sakiti lebah",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders",
+          "at": "Jadi, kalau bertemu lebah"
+        },
+        {
+          "character": "mochi",
+          "action": "circling"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Oh, jadi madu di roti Mamas tiap pagi itu buatan lebah? Hebat sekali! Mamas tidak mau memukul lebah lagi. Mamas sayang lebah... tapi dari jauh saja, ya, Bu!",
+      "background": "bee-garden",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Sayang lebah",
+      "voiceTone": "kagum dan ceria",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "pointing-at-bee",
+          "at": "Hebat sekali"
+        },
+        {
+          "character": "mochi",
+          "action": "sneezing-and-rolling",
+          "at": "dari jauh saja"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Hebat sekali"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Pintar! Kalau nanti Mamas takut lagi, kita minta perlindungan kepada Allah. Rasulullah mengajarkan doa ini. Yuk, kita baca bersama.",
+      "background": "yard-evening",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "chasing-leaf"
+        },
+        {
+          "character": "mother",
+          "action": "approaching"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "A‘ūżu bikalimātillāhit-tāmmāti min syarri mā khalaq.",
+      "background": "yard-evening",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "أَعُوذُ بِكَلِمَاتِ اللهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
+        "latin": "A‘ūżu bikalimātillāhit-tāmmāti min syarri mā khalaq.",
+        "meaning": "Aku berlindung dengan kalimat-kalimat Allah yang sempurna dari kejahatan makhluk yang Dia ciptakan. (HR. Muslim no. 2708)"
+      },
+      "voiceTone": "tenang dan khusyuk",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        },
+        {
+          "character": "mother",
+          "action": "praying"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Artinya, aku berlindung dengan kalimat-kalimat Allah yang sempurna dari kejahatan makhluk yang Dia ciptakan. Adik-adik, lebah itu makhluk Allah, jadi kita sayangi dan tidak kita sakiti, ya. Selamat tidur, wassalamu'alaikum!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Sayangi makhluk Allah",
+      "voiceTone": "hangat dan pelan menjelang tidur",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "lying-on-right-side"
+        },
+        {
+          "character": "mamas",
+          "action": "falling-asleep",
+          "at": "Selamat tidur"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Kisah Lebah dalam Al-Qur'an untuk Anak | Mamas Takut Lebah",
+    "description": "Cerita anak islami tentang lebah dalam Al-Qur'an. Mamas takut lebah di taman, lalu Ibu mengajarinya tenang dan menyayangi makhluk Allah.\n\nSore itu Mamas dan Ibu jalan-jalan di taman bunga. Tiba-tiba ada lebah! Mamas panik, mengibaskan tangan, dan ingin memukulnya dengan ranting. Lebahnya malah berputar-putar di dekatnya. Ibu lalu mengajak Mamas menurunkan tangan dan mundur pelan-pelan. Di bangku taman, Ibu menunjukkan sarang lebah. Ibu bercerita bahwa Allah sendiri memberi petunjuk kepada lebah untuk membuat sarang dan madu.\n\nPelajaran hari ini:\n• Kalau bertemu lebah, jangan dipukul. Tenang dan menjauh pelan-pelan.\n• Lebah adalah makhluk Allah yang membuat madu, minuman yang menjadi obat bagi manusia.\n• Saat takut, kita minta perlindungan kepada Allah.\n\nDalil dalam cerita:\n• QS. An-Nahl [16]: 68–69 (teks & terjemah Kemenag RI)\n• Larangan membunuh lebah: HR. Abu Dawud no. 5267, Ibnu Majah no. 3224\n• Doa perlindungan \"A'udzu bikalimatillahit-tammati min syarri ma khalaq\": HR. Muslim no. 2708\n\nAyah dan Bunda, yuk temani si kecil menonton dan ajak ia mengulang doa perlindungannya. Tonton juga cerita lain dari seri Kisah Sebelum Tidur bersama Mamas dan Ibu.\n\n#CeritaIslamiAnak #KisahSebelumTidur #DoaHarian",
+    "tags": [
+      "cerita islami anak",
+      "kisah sebelum tidur",
+      "cerita lebah untuk anak",
+      "lebah dalam Al-Qur'an",
+      "surat An-Nahl ayat 68",
+      "kisah lebah dan madu",
+      "doa perlindungan anak",
+      "a'udzu bikalimatillahit tammati",
+      "larangan membunuh lebah",
+      "menyayangi hewan islami",
+      "cerita anak takut lebah",
+      "dongeng islami anak",
+      "kartun islami tanpa wajah",
+      "Mamas dan Ibu",
+      "belajar akhlak anak muslim"
+    ],
+    "thumbnailText": "Takut Lebah?"
   }
 }

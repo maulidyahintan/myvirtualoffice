@@ -1,8 +1,8 @@
 {
   "id": "hadiah-untuk-ibu-yang-tak-bisa-dibeli-do-239c",
   "created": "2026-12-11T01:44:14.032Z",
-  "modified": "2026-12-11T03:32:52.429Z",
-  "status": "needs_script_approval",
+  "modified": "2026-12-15T10:02:58.230Z",
+  "status": "needs_audio",
   "idea": {
     "title": "Hadiah untuk Ibu yang Tak Bisa Dibeli! Doa \"Rabbanaghfirli wa Liwalidayya\"",
     "series": "doa-harian",
@@ -53,9 +53,79 @@
       "time": "2026-12-11T03:32:52.429Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-14T14:12:40.016Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-14T14:12:41.780Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-14T14:12:47.999Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-14T14:12:57.460Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-14T14:12:58.023Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-14T14:13:09.384Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-14T14:13:11.202Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 3 adegan dengan suara AI gratis (adegan 3 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-14T14:13:37.737Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/3)"
+    },
+    {
+      "time": "2026-12-14T14:14:48.970Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/3)"
+    },
+    {
+      "time": "2026-12-14T14:14:49.158Z",
+      "by": "pengisi-suara",
+      "message": "2 adegan diisi suara AI · berhenti: Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±17 jam 45 menit lagi) · rekam sendiri adegan 3, 4"
+    },
+    {
+      "time": "2026-12-15T10:01:50.753Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-15T10:01:51.482Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 1 adegan dengan suara AI gratis (adegan 3 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-15T10:02:58.230Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (1/1)"
+    },
+    {
+      "time": "2026-12-15T10:02:58.230Z",
+      "by": "pengisi-suara",
+      "message": "1 adegan diisi suara AI · rekam sendiri adegan 3"
     }
   ],
-  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
   "script": {
     "title": "Hadiah untuk Ibu yang Tak Bisa Dibeli! Doa \"Rabbanaghfirli wa Liwalidayya\"",
     "summary": "Mamas ingin memberi hadiah untuk Ibu, tetapi tidak punya uang. Ternyata ada hadiah yang tidak bisa dibeli, yaitu doa. Mamas membaca doa dari QS Ibrahim ayat 41 untuk memohon ampunan bagi dirinya dan kedua orang tuanya. Pesannya: hadiah terbaik untuk Ibu dan Ayah adalah doa kita setiap hari.",
@@ -113,5 +183,191 @@
       "Cek tulisan Arab di deskripsi atau overlay, terutama harakat pada 'وَلِوَالِدَيَّ' (tasydid pada ya).",
       "Pastikan pengisi suara AI melafalkan latin di scene 3 dengan benar, terutama 'liwālidayya' dan 'ḥisāb'. Tempo jangan dipercepat."
     ]
-  }
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Hadiah untuk Ibu yang tidak bisa dibeli. Apa, ya?",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "screenText": "Hadiah tak terbeli?",
+      "voiceTone": "penasaran dan berpikir",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head"
+        },
+        {
+          "character": "mochi",
+          "action": "hiding-behind-sofa"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        },
+        {
+          "character": "mochi",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas tidak punya uang. Tapi Mamas punya doa! Doa untuk Ayah dan Ibu. Yuk, ikut berdoa!",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Hadiahnya doa!",
+      "voiceTone": "hangat lalu gembira",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "approaching",
+          "at": "Tapi"
+        },
+        {
+          "character": "mamas",
+          "action": "praying",
+          "at": "Yuk"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Doa untuk"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Tapi"
+        },
+        {
+          "character": "mamas",
+          "expression": "calm",
+          "at": "Yuk"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Rabbanaghfir lī wa liwālidayya wa lil mu'minīna yauma yaqūmul ḥisāb.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "QS. Ibrahim: 41",
+      "prayer": {
+        "arabic": "رَبَّنَا اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ الْحِسَابُ",
+        "latin": "Rabbanaghfir lī wa liwālidayya wa lil mu'minīna yauma yaqūmul ḥisāb.",
+        "meaning": "Ya Tuhan kami, ampunilah aku, kedua orang tuaku, dan orang-orang mukmin pada hari diadakan perhitungan (hari kiamat). (QS. Ibrahim: 41)"
+      },
+      "props": [
+        "prayer-mat"
+      ],
+      "voiceTone": "khusyuk dan lembut",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya: Ya Allah, ampuni aku. Ampuni Ayah dan Ibuku. Juga semua orang beriman. Hadiah terbaik? Doa untuk Ibu, setiap hari!",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Doakan Ayah Ibu",
+      "voiceTone": "lembut, hangat, dan bangga",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Hadiah terbaik"
+        },
+        {
+          "character": "mochi",
+          "action": "circling"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        },
+        {
+          "character": "mother",
+          "expression": "happy",
+          "at": "Hadiah terbaik"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Hadiah untuk Ibu yang Tak Bisa Dibeli? Doa untuk Orang Tua",
+    "description": "Mamas belajar doa untuk orang tua, \"Rabbanaghfir lī wa liwālidayya\", sebagai hadiah untuk Ayah dan Ibu yang tidak bisa dibeli. Dalil: QS. Ibrahim: 41.\n#Shorts #DoaHarian #CeritaIslamiAnak",
+    "tags": [
+      "doa untuk orang tua",
+      "rabbanaghfirli waliwalidayya",
+      "doa untuk ibu dan ayah",
+      "doa harian anak",
+      "QS Ibrahim ayat 41",
+      "cerita islami anak",
+      "belajar doa untuk balita",
+      "shorts islami anak",
+      "Mamas dan Ibu"
+    ],
+    "thumbnailText": "Hadiah untuk Ibu"
+  },
+  "audioPerScene": [
+    "audio/hadiah-untuk-ibu-yang-tak-bisa-dibeli-do-239c-adegan-1-ai-mxncs56x.wav",
+    "audio/hadiah-untuk-ibu-yang-tak-bisa-dibeli-do-239c-adegan-2-ai-mxncto5k.wav",
+    null,
+    "audio/hadiah-untuk-ibu-yang-tak-bisa-dibeli-do-239c-adegan-4-ai-mxoj9nas.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    false,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/hadiah-untuk-ibu-yang-tak-bisa-dibeli-do-239c-adegan-1-ai-mxncs56x.wav": "gemini-2.5-flash-preview-tts",
+    "audio/hadiah-untuk-ibu-yang-tak-bisa-dibeli-do-239c-adegan-2-ai-mxncto5k.wav": "gemini-2.5-flash-preview-tts",
+    "audio/hadiah-untuk-ibu-yang-tak-bisa-dibeli-do-239c-adegan-4-ai-mxoj9nas.wav": "gemini-2.5-flash-preview-tts"
+  },
+  "recordingMode": "per-scene"
 }

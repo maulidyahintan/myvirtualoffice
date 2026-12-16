@@ -1,8 +1,8 @@
 {
   "id": "kebelet-pipis-tengah-malam-mamas-takut-g-dff5",
   "created": "2026-12-02T04:25:15.847Z",
-  "modified": "2026-12-03T11:17:23.093Z",
-  "status": "needs_script_approval",
+  "modified": "2026-12-16T04:21:25.914Z",
+  "status": "needs_audio",
   "idea": {
     "title": "Kebelet Pipis Tengah Malam! Mamas Takut Gelap, Ibu Ajarkan Doa Masuk Kamar Mandi",
     "series": "kisah-sebelum-tidur",
@@ -53,9 +53,84 @@
       "time": "2026-12-03T11:17:23.093Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-16T04:18:57.831Z",
+      "by": "pemilik",
+      "message": "Adegan 7 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-16T04:19:17.780Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-16T04:19:21.823Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-16T04:19:35.815Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-16T04:20:10.863Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-16T04:20:11.297Z",
+      "by": "sutradara",
+      "message": "Adegan 3 butuh aksi baru \"jumping-into-toy-basket\" (Mochi terlonjak kaget dari ujung kasur, melompat tinggi lalu jatuh pelan ke dalam keranjang mainan di lantai dengan bunyi 'bruk'; bulunya mengembang semua seperti bola bulu oranye, hanya kepala dan telinganya yang menyembul dari keranjang.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-16T04:20:11.299Z",
+      "by": "sutradara",
+      "message": "Adegan 9 butuh aksi baru \"turning-on-lamp\" (Ibu berdiri di dekat dinding ruang tamu, menekan sakelar lampu 'klik', lalu lampu ruang tamu menyala pelan dengan cahaya kuning hangat dan ruangan yang tadinya remang menjadi terang lembut.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-16T04:20:11.305Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-16T04:20:43.069Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-16T04:20:45.122Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 14 adegan dengan suara AI gratis (adegan 11, 14 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-16T04:20:52.054Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/14)"
+    },
+    {
+      "time": "2026-12-16T04:21:05.231Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/14)"
+    },
+    {
+      "time": "2026-12-16T04:21:17.172Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/14)"
+    },
+    {
+      "time": "2026-12-16T04:21:25.822Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (4/14)"
+    },
+    {
+      "time": "2026-12-16T04:21:25.914Z",
+      "by": "pengisi-suara",
+      "message": "4 adegan diisi suara AI · berhenti: Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi hari ini pukul 15.00 WIB (±3 jam 39 menit lagi) · rekam sendiri adegan 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16"
     }
   ],
-  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
   "script": {
     "title": "Kebelet Pipis Tengah Malam! Mamas Takut Gelap, Ibu Ajarkan Doa Masuk Kamar Mandi",
     "summary": "Tengah malam, Mamas terbangun karena kebelet pipis. Ia takut gelap, lalu menangis keras memanggil Ibu sampai Mochi kaget dan jatuh ke keranjang mainan. Ibu datang dan menenangkan Mamas. Ibu mengajarkan bahwa boleh membangunkan Ibu, cukup dengan memanggil pelan. Ibu juga mengingatkan bahwa Allah tidak pernah tidur dan selalu menjaga kita. Setelah lampu dinyalakan, Mamas berani berjalan sendiri ke pintu kamar mandi. Ia membaca doa masuk kamar mandi dan mengucap \"Ghufranaka\" saat keluar. Mochi ikut membuat suasana lucu karena kaget melihat bayangan ekornya sendiri. Naskah ±400 kata (±5,5 menit).",
@@ -99,7 +174,7 @@
       {
         "type": "question",
         "speaker": "narrator",
-        "narration": "Adik-adik, coba tebak. Siapa yang selalu menjaga kita, walau malam gelap gulita? Ayo, jawab dalam hati...",
+        "narration": "Adik-adik, coba tebak. Siapa yang selalu menjaga kita, walau malam gelap gulita?",
         "visualDirection": "bedroom-night: suasana hening dengan jendela yang menampakkan bulan dan bintang. Ada jeda berpikir yang tenang."
       },
       {
@@ -200,5 +275,604 @@
       "Judul: pastikan 'Kebelet Pipis Tengah Malam! …' tidak terasa clickbait dan sesuai dengan thumbnail.",
       "Visual scene 3: pastikan animasi Mochi jatuh ke keranjang mainan tetap lembut, tidak terlalu ramai, dan tanpa suara keras."
     ]
-  }
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Assalamu'alaikum, adik-adik! Tengah malam itu, Mamas tiba-tiba terbangun karena kebelet pipis.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Kebelet pipis!",
+      "voiceTone": "bercerita pelan seperti dongeng malam",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "sleeping-in-bed"
+        },
+        {
+          "character": "mamas",
+          "action": "hugging-knees",
+          "at": "tiba-tiba terbangun"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "tiba-tiba terbangun"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Aduh, Mamas kebelet pipis! Mamas mengintip ke pintu kamar. Di luar gelap sekali, lampunya mati semua. Mamas takut...",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "sad",
+      "voiceTone": "ketakutan dan sedikit gemetar",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mamas",
+          "action": "hiding-under-blanket",
+          "at": "Di luar gelap sekali"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mochi",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas tidak turun dari kasur. Ia malah menangis keras sekali. \"Ibuuu! Huaaa!\" Mochi yang tidur di ujung kasur langsung kaget. Ia melompat tinggi, lalu jatuh ke keranjang mainan. Bruk! Bulunya mengembang semua, seperti bola bulu oranye.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "crying",
+      "props": [
+        "toy-box"
+      ],
+      "voiceTone": "bercerita lucu tapi tetap lembut",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        },
+        {
+          "character": "mochi",
+          "action": "startled",
+          "at": "langsung kaget"
+        }
+      ],
+      "requestedAction": {
+        "name": "jumping-into-toy-basket",
+        "character": "mochi",
+        "description": "Mochi terlonjak kaget dari ujung kasur, melompat tinggi lalu jatuh pelan ke dalam keranjang mainan di lantai dengan bunyi 'bruk'; bulunya mengembang semua seperti bola bulu oranye, hanya kepala dan telinganya yang menyembul dari keranjang."
+      },
+      "moods": [
+        {
+          "character": "mochi",
+          "expression": "calm"
+        },
+        {
+          "character": "mochi",
+          "expression": "surprised",
+          "at": "langsung kaget"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Masyaallah, ada apa, Mas? Ibu di sini, sayang. Tarik napas pelan-pelan, ya. Lihat, Mochi sampai bersembunyi di keranjang mainan.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "props": [
+        "toy-box"
+      ],
+      "voiceTone": "lembut menenangkan",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "approaching"
+        },
+        {
+          "character": "mother",
+          "action": "holding-shoulders",
+          "at": "Tarik napas"
+        },
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mochi",
+          "action": "hiding-behind-pillow",
+          "at": "Lihat, Mochi"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "crying"
+        },
+        {
+          "character": "mamas",
+          "expression": "sad",
+          "at": "Tarik napas"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Mamas kebelet pipis, Bu. Tapi jalan ke kamar mandi gelap. Tadi Mamas lihat bayangan besar di dinding. Nanti kalau ada monster, bagaimana?",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "sad",
+      "props": [
+        "toy-box"
+      ],
+      "voiceTone": "takut dan merengek pelan",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mochi",
+          "action": "hiding-behind-pillow"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Itu bayangan lemari, Mas, bukan monster. Membangunkan Ibu boleh, kok. Tapi cukup panggil pelan, tidak usah menjerit. Nanti Ayah ikut terbangun. Nah, Ibu mau tanya. Walau malam gelap, ada yang selalu menjaga kita. Siapa, ya?",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Panggil Ibu pelan",
+      "props": [
+        "toy-box"
+      ],
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Siapa, ya"
+        },
+        {
+          "character": "mochi",
+          "action": "grooming-tail"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Ibu mau tanya"
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "speaker": "narrator",
+      "narration": "Adik-adik, coba tebak. Siapa yang selalu menjaga kita, walau malam gelap gulita?",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "screenText": "Siapa yang menjaga kita?",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head"
+        },
+        {
+          "character": "mochi",
+          "action": "grooming-tail"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mochi",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Betul, Allah! Allah tidak pernah mengantuk dan tidak pernah tidur. Allah menjaga Mamas siang dan malam. Yuk, Ibu temani sampai ruang tamu. Ibu nyalakan lampu, lalu Mas jalan sendiri ke pintu kamar mandi. Berani?",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Allah tidak pernah tidur",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Yuk, Ibu temani"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Klik! Lampu ruang tamu menyala. Mamas mengangguk, lalu melangkah sendiri. Satu, dua, tiga langkah. Mochi mengikuti di belakang sambil mengendap-endap. Eh, tiba-tiba Mochi melompat kaget. Ternyata ia takut pada bayangan ekornya sendiri! Mamas tertawa kecil. Gelap tadi ternyata tidak seseram itu.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "voiceTone": "bercerita riang dan lucu",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "approaching",
+          "at": "melangkah sendiri"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Mochi mengikuti"
+        },
+        {
+          "character": "mochi",
+          "action": "startled",
+          "at": "melompat kaget"
+        }
+      ],
+      "requestedAction": {
+        "name": "turning-on-lamp",
+        "character": "mother",
+        "description": "Ibu berdiri di dekat dinding ruang tamu, menekan sakelar lampu 'klik', lalu lampu ruang tamu menyala pelan dengan cahaya kuning hangat dan ruangan yang tadinya remang menjadi terang lembut."
+      },
+      "moods": [
+        {
+          "character": "mochi",
+          "expression": "surprised",
+          "at": "melompat kaget"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Mamas tertawa kecil"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Mas, sebelum masuk kamar mandi, kita berdoa dulu. Kita minta Allah melindungi kita dari setan. Ikuti Ibu pelan-pelan, ya.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mochi",
+          "action": "grooming-tail"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Allahumma inni a'udzu bika minal khubutsi wal khaba-its.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "Doa masuk kamar mandi",
+      "prayer": {
+        "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ",
+        "latin": "Allāhumma innī a'ūdzu bika minal khubutsi wal khabā'its",
+        "meaning": "Ya Allah, aku berlindung kepada-Mu dari setan laki-laki dan setan perempuan. (HR. al-Bukhari no. 142 dan Muslim no. 375)"
+      },
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Pintar! Artinya, ya Allah, aku berlindung kepada-Mu dari setan laki-laki dan setan perempuan. Doa ini diajarkan oleh Rasulullah shallallahu 'alaihi wasallam. Ingat, dibaca di luar, sebelum masuk, ya.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Dibaca sebelum masuk",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders",
+          "at": "Ingat, dibaca"
+        },
+        {
+          "character": "mochi",
+          "action": "circling"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas masuk dengan tenang. Ia pipis, lalu cebok dan mencuci tangan sampai bersih. Mochi menunggu di depan pintu, ekornya bergoyang-goyang seperti penjaga kecil. Saat Mamas keluar, Ibu berbisik, \"Sekarang baca doa keluar kamar mandi, Mas.\"",
+      "background": "living-room",
+      "characters": [
+        "mother",
+        "mochi",
+        "mamas"
+      ],
+      "expression": "calm",
+      "voiceTone": "bercerita tenang, berbisik di akhir",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "grooming-tail"
+        },
+        {
+          "character": "mamas",
+          "action": "approaching",
+          "at": "Saat Mamas keluar"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Ghufranaka.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "Doa keluar kamar mandi",
+      "prayer": {
+        "arabic": "غُفْرَانَكَ",
+        "latin": "Ghufrānaka",
+        "meaning": "Aku memohon ampunan-Mu (ya Allah). (HR. Abu Dawud no. 30 dan at-Tirmidzi no. 7)"
+      },
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya, aku memohon ampunan-Mu, ya Allah. Masyaallah, Mamas tadi berani berjalan sendiri! Jadi kalau malam gelap, ingat Allah selalu menjaga kita. Nyalakan lampu, panggil Ibu pelan-pelan, lalu baca doanya. Mulai sekarang, Mamas bisa melakukannya sendiri.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Allah selalu menjaga",
+      "voiceTone": "bangga dan hangat",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Masyaallah, Mamas"
+        },
+        {
+          "character": "mochi",
+          "action": "circling"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas kembali tidur dengan tenang, dan Mochi meringkuk di sampingnya. Selamat tidur, adik-adik, jangan lupa doanya, ya. Wassalamu'alaikum!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Selamat tidur",
+      "voiceTone": "lembut seperti pengantar tidur",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "falling-asleep"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Doa Masuk Kamar Mandi untuk Anak | Mamas Kebelet Pipis Malam-Malam",
+    "description": "Cerita anak islami tentang doa masuk kamar mandi dan doa keluar kamar mandi. Mamas terbangun tengah malam karena kebelet pipis, tapi ia takut gelap.\n\nMamas menangis keras memanggil Ibu sampai Mochi kaget dan jatuh ke keranjang mainan. Ibu datang menenangkan. Ibu menunjukkan bahwa \"monster\" itu ternyata cuma bayangan lemari. Ibu mengingatkan bahwa Allah tidak pernah tidur dan selalu menjaga kita. Setelah lampu dinyalakan, Mamas berani berjalan sendiri. Ia membaca doa sebelum masuk dan mengucap \"Ghufranaka\" saat keluar.\n\nPelajaran hari ini:\n• Kalau takut gelap, ingat Allah selalu menjaga kita, siang dan malam.\n• Boleh membangunkan Ibu, cukup panggil pelan-pelan, tidak usah menjerit.\n• Baca doa sebelum masuk kamar mandi, dan \"Ghufranaka\" setelah keluar.\n\nDalil:\n• Doa masuk kamar mandi: \"Allahumma inni a'udzu bika minal khubutsi wal khaba'its\" (HR. al-Bukhari no. 142 dan Muslim no. 375, dari Anas bin Malik).\n• Doa keluar kamar mandi: \"Ghufranaka\" (HR. Abu Dawud no. 30 dan at-Tirmidzi no. 7, dari Aisyah).\n• \"Dia (Allah) tidak mengantuk dan tidak tidur.\" (QS. Al-Baqarah: 255)\n\nAyah dan Bunda, yuk temani si kecil menonton, lalu latih doanya bersama sebelum tidur. Simak juga cerita lain di seri Kisah Sebelum Tidur bersama Mamas.\n\n#CeritaIslamiAnak #DoaHarian #KisahSebelumTidur",
+    "tags": [
+      "cerita islami anak",
+      "doa masuk kamar mandi",
+      "doa keluar kamar mandi",
+      "doa masuk kamar mandi untuk anak",
+      "ghufranaka",
+      "doa harian anak",
+      "kisah sebelum tidur",
+      "cerita sebelum tidur anak muslim",
+      "anak takut gelap",
+      "adab ke kamar mandi untuk anak",
+      "allah tidak pernah tidur",
+      "kartun islami anak",
+      "cerita anak berani",
+      "belajar doa untuk balita",
+      "mamas dan ibu"
+    ],
+    "thumbnailText": "Takut Gelap Malam?"
+  },
+  "audioPerScene": [
+    "audio/kebelet-pipis-tengah-malam-mamas-takut-g-dff5-adegan-1-ai-mxpmhjv8.wav",
+    "audio/kebelet-pipis-tengah-malam-mamas-takut-g-dff5-adegan-2-ai-mxpmhu19.wav",
+    "audio/kebelet-pipis-tengah-malam-mamas-takut-g-dff5-adegan-3-ai-mxpmi38y.wav",
+    "audio/kebelet-pipis-tengah-malam-mamas-takut-g-dff5-adegan-4-ai-mxpmi9x7.wav",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "aiVoiceModels": {
+    "audio/kebelet-pipis-tengah-malam-mamas-takut-g-dff5-adegan-1-ai-mxpmhjv8.wav": "gemini-3.1-flash-tts-preview",
+    "audio/kebelet-pipis-tengah-malam-mamas-takut-g-dff5-adegan-2-ai-mxpmhu19.wav": "gemini-3.1-flash-tts-preview",
+    "audio/kebelet-pipis-tengah-malam-mamas-takut-g-dff5-adegan-3-ai-mxpmi38y.wav": "gemini-3.1-flash-tts-preview",
+    "audio/kebelet-pipis-tengah-malam-mamas-takut-g-dff5-adegan-4-ai-mxpmi9x7.wav": "gemini-3.1-flash-tts-preview"
+  },
+  "recordingMode": "per-scene"
 }

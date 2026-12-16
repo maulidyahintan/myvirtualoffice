@@ -1,7 +1,7 @@
 {
   "id": "ali-bantu-ambilkan-bola-mamas-bilang-jaz-5670",
   "created": "2026-11-21T00:33:27.914Z",
-  "modified": "2026-12-06T08:33:56.296Z",
+  "modified": "2026-12-16T04:46:38.192Z",
   "status": "scheduled",
   "idea": {
     "title": "Ali Bantu Ambilkan Bola! Mamas Bilang \"Jazakallahu Khairan\"",
@@ -557,5 +557,44 @@
     "kind": "reel",
     "publishTime": "2026-12-08T05:00:00.000Z",
     "pageId": "1383005048238430"
+  },
+  "retention": {
+    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "videoId": "Rj3_dGpJFwI",
+    "videoSeconds": 46,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 1.5,
+        "end": 16.46666666666667,
+        "audienceStart": 1.3846,
+        "audienceEnd": 0.6154,
+        "leftShare": 0.5555395059945112
+      },
+      {
+        "scene": 2,
+        "start": 16.466666666666665,
+        "end": 20.23333333333333,
+        "audienceStart": 0.6154,
+        "audienceEnd": 0.6154,
+        "leftShare": 0
+      },
+      {
+        "scene": 3,
+        "start": 20.233333333333334,
+        "end": 22.033333333333335,
+        "audienceStart": 0.6154,
+        "audienceEnd": 0.6154,
+        "leftShare": 0
+      },
+      {
+        "scene": 4,
+        "start": 22.033333333333335,
+        "end": 43.6,
+        "audienceStart": 0.6154,
+        "audienceEnd": 0.5385,
+        "leftShare": 0.12495937601559959
+      }
+    ]
   }
 }

@@ -1,7 +1,7 @@
 {
   "id": "surat-al-kautsar-artinya-untuk-anak-hafa-ac87",
   "created": "2026-12-03T10:43:48.394Z",
-  "modified": "2026-12-03T10:51:08.787Z",
+  "modified": "2026-12-16T04:46:47.800Z",
   "status": "scheduled",
   "idea": {
     "title": "Surat Al-Kautsar & Artinya untuk Anak | Hafalan Mamas",
@@ -275,5 +275,28 @@
     "kind": "reel",
     "publishTime": "2026-12-04T11:30:00.000Z",
     "pageId": "1383005048238430"
+  },
+  "retention": {
+    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "videoId": "SpFgIm4Wvfk",
+    "videoSeconds": 62,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 1.5,
+        "end": 33.2,
+        "audienceStart": 1.1154806451612904,
+        "audienceEnd": 0.2614,
+        "leftShare": 0.7656615548338774
+      },
+      {
+        "scene": 2,
+        "start": 33.2,
+        "end": 59.366666666666674,
+        "audienceStart": 0.2614,
+        "audienceEnd": 0.125,
+        "leftShare": 0.5218056618209641
+      }
+    ]
   }
 }

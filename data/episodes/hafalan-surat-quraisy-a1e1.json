@@ -1,7 +1,7 @@
 {
   "id": "hafalan-surat-quraisy-a1e1",
   "created": "2026-11-26T07:23:08.647Z",
-  "modified": "2026-11-26T07:30:12.424Z",
+  "modified": "2026-12-16T04:47:09.627Z",
   "status": "scheduled",
   "idea": {
     "title": "Hafalan Surat Quraisy",
@@ -428,5 +428,52 @@
     "kind": "video",
     "publishTime": "2026-11-26T09:00:00.000Z",
     "pageId": "1383005048238430"
+  },
+  "retention": {
+    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "videoId": "s0j_NiVixMw",
+    "videoSeconds": 65,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 5,
+        "end": 13,
+        "audienceStart": 0.8483615384615385,
+        "audienceEnd": 0.6391,
+        "leftShare": 0.24666551814810456
+      },
+      {
+        "scene": 2,
+        "start": 13,
+        "end": 18,
+        "audienceStart": 0.6391,
+        "audienceEnd": 0.5267461538461539,
+        "leftShare": 0.17580010351094688
+      },
+      {
+        "scene": 3,
+        "start": 18,
+        "end": 28,
+        "audienceStart": 0.5267461538461539,
+        "audienceEnd": 0.4070615384615385,
+        "leftShare": 0.22721497729164541
+      },
+      {
+        "scene": 4,
+        "start": 28,
+        "end": 36,
+        "audienceStart": 0.4070615384615385,
+        "audienceEnd": 0.36309230769230766,
+        "leftShare": 0.10801617597036939
+      },
+      {
+        "scene": 5,
+        "start": 36,
+        "end": 56.33333333333333,
+        "audienceStart": 0.36309230769230766,
+        "audienceEnd": 0.23563333333333336,
+        "leftShare": 0.3510373854215215
+      }
+    ]
   }
 }

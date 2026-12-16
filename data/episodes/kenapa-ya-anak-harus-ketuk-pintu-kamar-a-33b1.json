@@ -1,7 +1,7 @@
 {
   "id": "kenapa-ya-anak-harus-ketuk-pintu-kamar-a-33b1",
   "created": "2026-11-27T01:15:29.887Z",
-  "modified": "2026-12-08T07:57:13.039Z",
+  "modified": "2026-12-16T04:46:34.679Z",
   "status": "scheduled",
   "idea": {
     "title": "Kenapa Ya Anak Harus Ketuk Pintu Kamar Ayah-Ibu di Tiga Waktu? (QS An-Nur 58)",
@@ -561,5 +561,44 @@
     "kind": "reel",
     "publishTime": "2026-12-07T11:30:00.000Z",
     "pageId": "1383005048238430"
+  },
+  "retention": {
+    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "videoId": "FVIBIvQ6mEk",
+    "videoSeconds": 56,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 1.5,
+        "end": 15.1,
+        "audienceStart": 1.2,
+        "audienceEnd": 0.1,
+        "leftShare": 0.9166666666666666
+      },
+      {
+        "scene": 2,
+        "start": 15.1,
+        "end": 20.966666666666665,
+        "audienceStart": 0.1,
+        "audienceEnd": 0.1,
+        "leftShare": 0
+      },
+      {
+        "scene": 3,
+        "start": 20.966666666666665,
+        "end": 46.4,
+        "audienceStart": 0.1,
+        "audienceEnd": 0.1,
+        "leftShare": 0
+      },
+      {
+        "scene": 4,
+        "start": 46.4,
+        "end": 53.233333333333334,
+        "audienceStart": 0.1,
+        "audienceEnd": 0.1,
+        "leftShare": 0
+      }
+    ]
   }
 }

@@ -1,7 +1,7 @@
 {
   "id": "hujan-turun-mamas-berdoa-allahumma-shayy-59fa",
   "created": "2026-10-30T12:42:32.414Z",
-  "modified": "2026-11-05T10:52:06.924Z",
+  "modified": "2026-12-16T04:48:02.546Z",
   "status": "scheduled",
   "statusNote": "Terjadwal tayang 2026-11-06T05:00:00.000Z",
   "idea": {
@@ -439,5 +439,52 @@
       "name": "Obrolan Islami Anak",
       "id": "PLUgYsxxA9xw8"
     }
+  },
+  "retention": {
+    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "videoId": "6nANRvTS_2I",
+    "videoSeconds": 58,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 1.5,
+        "end": 8.433333333333334,
+        "audienceStart": 1.1148,
+        "audienceEnd": 0.7212999999999999,
+        "leftShare": 0.35297811266594914
+      },
+      {
+        "scene": 2,
+        "start": 8.433333333333334,
+        "end": 19.9,
+        "audienceStart": 0.7212999999999999,
+        "audienceEnd": 0.3443,
+        "leftShare": 0.5226674060723693
+      },
+      {
+        "scene": 3,
+        "start": 19.9,
+        "end": 33.266666666666666,
+        "audienceStart": 0.3443,
+        "audienceEnd": 0.2623,
+        "leftShare": 0.23816439151902413
+      },
+      {
+        "scene": 4,
+        "start": 33.266666666666666,
+        "end": 41.36666666666667,
+        "audienceStart": 0.2623,
+        "audienceEnd": 0.19142183908045973,
+        "leftShare": 0.27021792191971117
+      },
+      {
+        "scene": 5,
+        "start": 41.36666666666667,
+        "end": 55.266666666666666,
+        "audienceStart": 0.19142183908045973,
+        "audienceEnd": 0.16390000000000002,
+        "leftShare": 0.1437758576172259
+      }
+    ]
   }
 }
