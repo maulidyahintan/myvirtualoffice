@@ -264,6 +264,11 @@ oleh template animasi Remotion milik channel.
   gajah kayu, dan memasukkannya dengan rapi ke kotak mainan di sebelah kanannya, lalu menutup kotaknya dan berdiri
   tersenyum puas; mainan dan kotaknya IKUT TERGAMBAR, expression "happy"). Cocok di living-room untuk cerita Mamas
   belajar merapikan mainannya sendiri sesudah bermain (bertanggung jawab dan menjaga kebersihan).
+- Mamas saja: `stomping-pointing-at-cat` (berdiri kesal di atas karpet main dengan balok-balok berserakan di
+  sekitarnya, bahu terangkat dan satu kepalan di pinggang, menunjuk ke arah Mochi di sebelah kanannya sambil
+  menghentakkan satu kaki pelan dua kali, tanpa berteriak; karpet dan baloknya IKUT TERGAMBAR, tampilkan `mochi` sesudah
+  `mamas` di adegan supaya tunjukannya pas; pakai `at` supaya hentakannya pas, expression "sad"). Cocok di
+  living-room saat Mochi merobohkan menara balok Mamas, sebelum Mamas belajar memaafkan dan bersabar.
 - **Aksi belum ada?** Kalau narasi menceritakan gerakan yang tidak ada di daftar aksi (misal Mamas merobek
   kertas, melempar bola ke atas, mengayuh sepeda), JANGAN diam-diam memakai aksi yang tidak cocok. Isi
   `requestedAction` di adegan itu: `name` = id kebab-case bahasa Inggris (misal "tearing-paper"), `character`,

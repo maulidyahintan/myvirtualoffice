@@ -246,6 +246,7 @@ const ACTION_PERFORMERS: Partial<Record<Action, readonly Character[]>> = {
   'ducking-under-desk': ['mamas'],
   swinging: ['friend'],
   'stomping-arms-crossed': ['mamas'],
+  'stomping-pointing-at-cat': ['mamas'],
   'pushing-swing': ['mamas'],
   'drawing-with-crayon': ['mamas'],
   'writing-schedule': ['mamas'],

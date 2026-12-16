@@ -205,6 +205,9 @@ export const SCENE_PROPS = [
  * Mamas only: ducking-under-desk (crouches under a sturdy wooden study desk with his head ducked, one hand covering
  * his head and the other gripping a desk leg tightly; the desk and Mother kneeling and ducking beside it are drawn
  * with him).
+ * Mamas only: stomping-pointing-at-cat (stands annoyed on a play carpet with toy blocks scattered around, shoulders
+ * raised and one fist on the hip, pointing down at Mochi at his right while gently stamping one foot twice, without
+ * shouting; the carpet and blocks are drawn with him).
  */
 export const ACTIONS = [
   'holding',
@@ -280,6 +283,7 @@ export const ACTIONS = [
   'writing-schedule',
   'ducking-under-desk',
   'brushing-teeth',
+  'stomping-pointing-at-cat',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;
