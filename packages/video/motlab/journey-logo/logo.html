@@ -11,11 +11,13 @@ const params = new URLSearchParams(location.search);
 const SCALE = parseFloat(params.get('scale') || '1');
 const BG = params.get('bg') || 'night';
 const LAYOUT = params.get('layout') || 'mark';
-const SIZE = LAYOUT === 'wide' ? { w: 1600, h: 800 } : { w: 1080, h: 1080 };
+/** Canvas per layout: the logo itself, and the profile banners (FB Page cover, YouTube channel art, TikTok pinned cover). */
+const SIZES = { mark: { w: 1080, h: 1080 }, wide: { w: 1600, h: 800 }, fb: { w: 1640, h: 624 }, yt: { w: 2560, h: 1440 }, tiktok: { w: 1080, h: 1920 } };
+const SIZE = SIZES[LAYOUT] ?? SIZES.mark;
 const C = { night: '#1B2140', dusk: '#46385E', dawn: '#B97E7A', glow: '#F1CFA0', cream: '#F7F1E6', gold: '#D9B26F', deepGold: '#B8893F', ink: '#2A2540' };
 const cv = document.querySelector('#c');
 cv.width = SIZE.w * SCALE; cv.height = SIZE.h * SCALE;
-cv.style.width = LAYOUT === 'wide' ? '100vw' : '100vmin'; cv.style.height = LAYOUT === 'wide' ? '50vw' : '100vmin';
+cv.style.width = '100vw'; cv.style.height = `${(100 * SIZE.h) / SIZE.w}vw`;
 let g = cv.getContext('2d');
 
 const fonts = [
@@ -248,10 +250,56 @@ let STREAM = true;
 /** A plain colour for the word instead of the gold gradient (the cream word in the arch's doorway). */
 let WORD_COLOR;
 
+/** Tiny stars in the upper sky, scattered deterministically. */
+function stars(count, bottom) {
+  let seed = 7;
+  const rand = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+  g.save();
+  for (let i = 0; i < count; i++) {
+    const x = rand() * SIZE.w, y = rand() * bottom, r = 0.8 + rand() * 1.8;
+    g.globalAlpha = 0.25 + rand() * 0.55; g.fillStyle = C.cream;
+    g.beginPath(); g.arc(x, y, r, 0, Math.PI * 2); g.fill();
+  }
+  g.restore();
+}
+
+const TAGLINE = 'Renungan singkat untuk hati yang sedang lelah';
+const PILLARS = 'KISAH  ·  AYAT  ·  LANGKAH KECIL';
+
+/** Name, tagline and pillars, left-aligned at (x, y) or centred when `align` is 'center'. */
+function bannerText(x, y, scale, align = 'left') {
+  g.save();
+  g.textAlign = align; g.direction = 'ltr'; g.textBaseline = 'alphabetic';
+  g.shadowColor = 'rgba(16,18,38,0.45)'; g.shadowBlur = 16 * scale;
+  g.font = `500 ${Math.round(92 * scale)}px Lora`; g.fillStyle = C.cream; g.fillText('tasnie.journey', x, y);
+  g.font = `500 ${Math.round(38 * scale)}px Lora`; g.fillStyle = 'rgba(247,241,230,0.85)'; g.fillText(TAGLINE, x, y + 64 * scale);
+  g.letterSpacing = `${5 * scale}px`;
+  g.font = `500 ${Math.round(24 * scale)}px Jakarta`; g.fillStyle = C.gold; g.fillText(PILLARS, x, y + 122 * scale);
+  g.restore();
+}
+
+/** A banner: night-to-dawn sky with stars, the mihrab logo beside (or above) the words. */
+function banner() {
+  stars(LAYOUT === 'tiktok' ? 90 : 140, SIZE.h * 0.55);
+  if (LAYOUT === 'fb') {
+    // phones show only the middle 16:9 of the cover (x 265..1375), so logo and words stay inside it
+    archMark(SIZE.w * 0.31, SIZE.h * 0.4, 145);
+    bannerText(SIZE.w * 0.405, SIZE.h * 0.47, 0.72);
+  } else if (LAYOUT === 'yt') {
+    // everything inside the 1546 x 423 area that every device shows
+    archMark(SIZE.w * 0.36, SIZE.h * 0.455, 165);
+    bannerText(SIZE.w * 0.44, SIZE.h * 0.5, 1);
+  } else {
+    archMark(SIZE.w / 2, SIZE.h * 0.36, 300);
+    bannerText(SIZE.w / 2, SIZE.h * 0.68, 0.95, 'center');
+  }
+}
+
 function render() {
   g.setTransform(SCALE, 0, 0, SCALE, 0, 0);
   g.clearRect(0, 0, SIZE.w, SIZE.h);
   background();
+  if (['fb', 'yt', 'tiktok'].includes(LAYOUT)) { banner(); return; }
   const named = params.get('name') !== 'off';
   const name = (y, size = 44) => {
     if (!named) return;
