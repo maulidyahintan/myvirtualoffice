@@ -1,7 +1,7 @@
 {
   "id": "besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce",
   "created": "2026-12-05T02:06:08.906Z",
-  "modified": "2026-12-14T13:55:27.155Z",
+  "modified": "2026-12-17T04:53:38.533Z",
   "status": "needs_audio",
   "idea": {
     "title": "Besok Perjalanan Jauh ke Rumah Nenek! Mamas Belajar Doa Safar \"Subhanalladzi Sakhkhara Lana\"",
@@ -254,6 +254,11 @@
       "time": "2026-12-14T13:55:27.155Z",
       "by": "pengisi-suara",
       "message": "2 adegan diisi suara AI · rekam sendiri adegan 6, 10"
+    },
+    {
+      "time": "2026-12-17T04:53:38.533Z",
+      "by": "render",
+      "message": "Suara adegan 1, 2, 3, 4, 5, 7, 8, 9, 11, 12, 13, 14, 15 hilang dari folder audio. Isi ulang suaranya (rekam atau suara AI), lalu render lagi."
     }
   ],
   "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
@@ -945,21 +950,21 @@
     "thumbnailText": "Doa Naik Kendaraan"
   },
   "audioPerScene": [
-    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-1-ai-mxheh9zn.wav",
-    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-2-ai-mxhehdxa.wav",
-    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-3-ai-mxhehlpc.wav",
-    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-4-ai-mxhehrai.wav",
-    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-5-ai-mxhei4sy.wav",
     null,
-    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-7-ai-mxheibya.wav",
-    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-8-ai-mxhejck5.wav",
-    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-9-ai-mxhejkwj.wav",
     null,
-    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-11-ai-mxhejsfl.wav",
-    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-12-ai-mxhejygk.wav",
-    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-13-ai-mxhek7ci.wav",
-    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-14-ai-mxnc4l98.wav",
-    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-15-ai-mxnc4roy.wav"
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
   ],
   "sceneOffsets": [
     null,
@@ -979,36 +984,22 @@
     null
   ],
   "aiVoiceScenes": [
-    true,
-    true,
-    true,
-    true,
-    true,
     false,
-    true,
-    true,
-    true,
     false,
-    true,
-    true,
-    true,
-    true,
-    true
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
   ],
-  "aiVoiceModels": {
-    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-1-ai-mxheh9zn.wav": "gemini-3.1-flash-tts-preview",
-    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-2-ai-mxhehdxa.wav": "gemini-3.1-flash-tts-preview",
-    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-3-ai-mxhehlpc.wav": "gemini-3.1-flash-tts-preview",
-    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-4-ai-mxhehrai.wav": "gemini-3.1-flash-tts-preview",
-    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-5-ai-mxhei4sy.wav": "gemini-3.1-flash-tts-preview",
-    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-7-ai-mxheibya.wav": "gemini-3.1-flash-tts-preview",
-    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-8-ai-mxhejck5.wav": "gemini-3.1-flash-tts-preview",
-    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-9-ai-mxhejkwj.wav": "gemini-3.1-flash-tts-preview",
-    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-11-ai-mxhejsfl.wav": "gemini-3.1-flash-tts-preview",
-    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-12-ai-mxhejygk.wav": "gemini-3.1-flash-tts-preview",
-    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-13-ai-mxhek7ci.wav": "gemini-3.1-flash-tts-preview",
-    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-14-ai-mxnc4l98.wav": "gemini-3.1-flash-tts-preview",
-    "audio/besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce-adegan-15-ai-mxnc4roy.wav": "gemini-3.1-flash-tts-preview"
-  },
+  "aiVoiceModels": {},
   "recordingMode": "per-scene"
 }

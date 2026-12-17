@@ -1,7 +1,7 @@
 {
   "id": "kaki-kanan-atau-kiri-dulu-mamas-masuk-ma-b015",
   "created": "2026-12-08T08:16:52.280Z",
-  "modified": "2026-12-15T10:02:37.791Z",
+  "modified": "2026-12-17T04:53:38.532Z",
   "status": "needs_audio",
   "idea": {
     "title": "Kaki Kanan atau Kiri Dulu? Mamas Masuk Masjid, Baca \"Allahummaftah Li Abwaba Rahmatik\"",
@@ -133,6 +133,11 @@
       "time": "2026-12-15T10:02:37.791Z",
       "by": "pengisi-suara",
       "message": "2 adegan diisi suara AI · rekam sendiri adegan 3"
+    },
+    {
+      "time": "2026-12-17T04:53:38.532Z",
+      "by": "render",
+      "message": "Suara adegan 1, 2, 4 hilang dari folder audio. Isi ulang suaranya (rekam atau suara AI), lalu render lagi."
     }
   ],
   "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
@@ -341,10 +346,10 @@
     "thumbnailText": "Kaki Kanan Dulu!"
   },
   "audioPerScene": [
-    "audio/kaki-kanan-atau-kiri-dulu-mamas-masuk-ma-b015-adegan-1-ai-mxncu6xa.wav",
-    "audio/kaki-kanan-atau-kiri-dulu-mamas-masuk-ma-b015-adegan-2-ai-mxoj8oo7.wav",
     null,
-    "audio/kaki-kanan-atau-kiri-dulu-mamas-masuk-ma-b015-adegan-4-ai-mxoj97j2.wav"
+    null,
+    null,
+    null
   ],
   "sceneOffsets": [
     null,
@@ -353,15 +358,11 @@
     null
   ],
   "aiVoiceScenes": [
-    true,
-    true,
     false,
-    true
+    false,
+    false,
+    false
   ],
-  "aiVoiceModels": {
-    "audio/kaki-kanan-atau-kiri-dulu-mamas-masuk-ma-b015-adegan-1-ai-mxncu6xa.wav": "gemini-2.5-flash-preview-tts",
-    "audio/kaki-kanan-atau-kiri-dulu-mamas-masuk-ma-b015-adegan-2-ai-mxoj8oo7.wav": "gemini-2.5-flash-preview-tts",
-    "audio/kaki-kanan-atau-kiri-dulu-mamas-masuk-ma-b015-adegan-4-ai-mxoj97j2.wav": "gemini-2.5-flash-preview-tts"
-  },
+  "aiVoiceModels": {},
   "recordingMode": "per-scene"
 }

@@ -1,7 +1,7 @@
 {
   "id": "kebelet-pipis-tengah-malam-mamas-takut-g-dff5",
   "created": "2026-12-02T04:25:15.847Z",
-  "modified": "2026-12-16T04:21:25.914Z",
+  "modified": "2026-12-17T04:53:38.529Z",
   "status": "needs_audio",
   "idea": {
     "title": "Kebelet Pipis Tengah Malam! Mamas Takut Gelap, Ibu Ajarkan Doa Masuk Kamar Mandi",
@@ -128,6 +128,11 @@
       "time": "2026-12-16T04:21:25.914Z",
       "by": "pengisi-suara",
       "message": "4 adegan diisi suara AI · berhenti: Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi hari ini pukul 15.00 WIB (±3 jam 39 menit lagi) · rekam sendiri adegan 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16"
+    },
+    {
+      "time": "2026-12-17T04:53:38.529Z",
+      "by": "render",
+      "message": "Suara adegan 1, 2, 3, 4 hilang dari folder audio. Isi ulang suaranya (rekam atau suara AI), lalu render lagi."
     }
   ],
   "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
@@ -815,10 +820,10 @@
     "thumbnailText": "Takut Gelap Malam?"
   },
   "audioPerScene": [
-    "audio/kebelet-pipis-tengah-malam-mamas-takut-g-dff5-adegan-1-ai-mxpmhjv8.wav",
-    "audio/kebelet-pipis-tengah-malam-mamas-takut-g-dff5-adegan-2-ai-mxpmhu19.wav",
-    "audio/kebelet-pipis-tengah-malam-mamas-takut-g-dff5-adegan-3-ai-mxpmi38y.wav",
-    "audio/kebelet-pipis-tengah-malam-mamas-takut-g-dff5-adegan-4-ai-mxpmi9x7.wav",
+    null,
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -851,10 +856,10 @@
     null
   ],
   "aiVoiceScenes": [
-    true,
-    true,
-    true,
-    true,
+    false,
+    false,
+    false,
+    false,
     false,
     false,
     false,
@@ -868,11 +873,6 @@
     false,
     false
   ],
-  "aiVoiceModels": {
-    "audio/kebelet-pipis-tengah-malam-mamas-takut-g-dff5-adegan-1-ai-mxpmhjv8.wav": "gemini-3.1-flash-tts-preview",
-    "audio/kebelet-pipis-tengah-malam-mamas-takut-g-dff5-adegan-2-ai-mxpmhu19.wav": "gemini-3.1-flash-tts-preview",
-    "audio/kebelet-pipis-tengah-malam-mamas-takut-g-dff5-adegan-3-ai-mxpmi38y.wav": "gemini-3.1-flash-tts-preview",
-    "audio/kebelet-pipis-tengah-malam-mamas-takut-g-dff5-adegan-4-ai-mxpmi9x7.wav": "gemini-3.1-flash-tts-preview"
-  },
+  "aiVoiceModels": {},
   "recordingMode": "per-scene"
 }

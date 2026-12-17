@@ -1,7 +1,7 @@
 {
   "id": "ali-merobohkan-istana-pasir-mamas-ingin--6953",
   "created": "2026-12-06T02:05:31.819Z",
-  "modified": "2026-12-15T10:02:38.016Z",
+  "modified": "2026-12-17T04:53:38.531Z",
   "status": "needs_audio",
   "idea": {
     "title": "Ali Merobohkan Istana Pasir, Mamas Ingin Membalas! Kenapa Ya Rasulullah ﷺ Bilang \"Jangan Marah\" Tiga Kali?",
@@ -247,6 +247,11 @@
       "time": "2026-12-15T10:02:38.016Z",
       "by": "pengisi-suara",
       "message": "4 adegan diisi suara AI · rekam sendiri adegan 8, 12"
+    },
+    {
+      "time": "2026-12-17T04:53:38.531Z",
+      "by": "render",
+      "message": "Suara adegan 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 13, 14, 15, 16 hilang dari folder audio. Isi ulang suaranya (rekam atau suara AI), lalu render lagi."
     }
   ],
   "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
@@ -928,22 +933,22 @@
     "thumbnailText": "Kenapa Jangan Marah?"
   },
   "audioPerScene": [
-    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-1-ai-mxnc4n4x.wav",
-    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-2-ai-mxnc4u06.wav",
-    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-3-ai-mxnc5npq.wav",
-    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-4-ai-mxnc5tp7.wav",
-    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-5-ai-mxnc60b8.wav",
-    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-6-ai-mxnc67sr.wav",
-    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-7-ai-mxnc6g5s.wav",
     null,
-    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-9-ai-mxnc71by.wav",
-    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-10-ai-mxnc7asd.wav",
-    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-11-ai-mxnc7i12.wav",
     null,
-    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-13-ai-mxoj8hut.wav",
-    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-14-ai-mxoj8oz2.wav",
-    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-15-ai-mxoj8v4z.wav",
-    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-16-ai-mxoj97pa.wav"
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
   ],
   "sceneOffsets": [
     null,
@@ -964,38 +969,23 @@
     null
   ],
   "aiVoiceScenes": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
     false,
-    true,
-    true,
-    true,
     false,
-    true,
-    true,
-    true,
-    true
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
   ],
-  "aiVoiceModels": {
-    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-1-ai-mxnc4n4x.wav": "gemini-3.1-flash-tts-preview",
-    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-2-ai-mxnc4u06.wav": "gemini-3.1-flash-tts-preview",
-    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-3-ai-mxnc5npq.wav": "gemini-3.1-flash-tts-preview",
-    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-4-ai-mxnc5tp7.wav": "gemini-3.1-flash-tts-preview",
-    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-5-ai-mxnc60b8.wav": "gemini-3.1-flash-tts-preview",
-    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-6-ai-mxnc67sr.wav": "gemini-3.1-flash-tts-preview",
-    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-7-ai-mxnc6g5s.wav": "gemini-3.1-flash-tts-preview",
-    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-9-ai-mxnc71by.wav": "gemini-3.1-flash-tts-preview",
-    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-10-ai-mxnc7asd.wav": "gemini-3.1-flash-tts-preview",
-    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-11-ai-mxnc7i12.wav": "gemini-3.1-flash-tts-preview",
-    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-13-ai-mxoj8hut.wav": "gemini-3.1-flash-tts-preview",
-    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-14-ai-mxoj8oz2.wav": "gemini-3.1-flash-tts-preview",
-    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-15-ai-mxoj8v4z.wav": "gemini-3.1-flash-tts-preview",
-    "audio/ali-merobohkan-istana-pasir-mamas-ingin--6953-adegan-16-ai-mxoj97pa.wav": "gemini-3.1-flash-tts-preview"
-  },
+  "aiVoiceModels": {},
   "recordingMode": "per-scene"
 }

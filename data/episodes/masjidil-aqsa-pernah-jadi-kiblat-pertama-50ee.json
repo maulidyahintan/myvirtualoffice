@@ -1,7 +1,7 @@
 {
   "id": "masjidil-aqsa-pernah-jadi-kiblat-pertama-50ee",
   "created": "2026-12-12T01:51:19.639Z",
-  "modified": "2026-12-16T04:18:09.844Z",
+  "modified": "2026-12-17T04:53:38.528Z",
   "status": "needs_audio",
   "idea": {
     "title": "Masjidil Aqsa Pernah Jadi Kiblat Pertama! Kenapa Ya Masjid Ini Istimewa?",
@@ -120,9 +120,74 @@
       "time": "2026-12-16T04:18:09.844Z",
       "by": "pengisi-suara",
       "message": "4 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-12-17T04:38:02.850Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-17T04:38:06.912Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-17T04:38:06.917Z",
+      "by": "render",
+      "message": "Rekaman audio/masjidil-aqsa-pernah-jadi-kiblat-pertama-50ee-adegan-1-ai-mxpmdju4.wav tidak ditemukan"
+    },
+    {
+      "time": "2026-12-17T04:38:25.042Z",
+      "by": "pemilik",
+      "message": "Dipulihkan"
+    },
+    {
+      "time": "2026-12-17T04:38:29.799Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-17T04:38:33.353Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-17T04:38:33.357Z",
+      "by": "render",
+      "message": "Rekaman audio/masjidil-aqsa-pernah-jadi-kiblat-pertama-50ee-adegan-1-ai-mxpmdju4.wav tidak ditemukan"
+    },
+    {
+      "time": "2026-12-17T04:40:39.882Z",
+      "by": "pemilik",
+      "message": "Dipulihkan"
+    },
+    {
+      "time": "2026-12-17T04:51:18.091Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-17T04:51:18.810Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-17T04:51:18.811Z",
+      "by": "render",
+      "message": "Rekaman audio/masjidil-aqsa-pernah-jadi-kiblat-pertama-50ee-adegan-1-ai-mxpmdju4.wav tidak ditemukan"
+    },
+    {
+      "time": "2026-12-17T04:51:26.261Z",
+      "by": "pemilik",
+      "message": "Dipulihkan"
+    },
+    {
+      "time": "2026-12-17T04:53:38.528Z",
+      "by": "render",
+      "message": "Suara adegan 1, 2, 3, 4 hilang dari folder audio. Isi ulang suaranya (rekam atau suara AI), lalu render lagi."
     }
   ],
-  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
+  "statusNote": "Dipulihkan",
   "script": {
     "title": "Dulu Kiblat Kita Masjid Ini! Kenapa Ya Masjidil Aqsa Istimewa?",
     "summary": "Shorts seri Kenapa Ya. Dulu Nabi ﷺ dan para sahabat di Madinah shalat menghadap Masjidil Aqsa selama 16 atau 17 bulan. Setelah itu Allah memindahkan kiblat ke Ka'bah. Masjid ini disebut Allah dalam QS Al-Isra ayat 1, yaitu tujuan perjalanan Isra. Pesannya: cintai dan doakan Masjidil Aqsa, lalu syukuri kiblat kita sekarang, yaitu Ka'bah. Naskah ±61 kata.",
@@ -297,10 +362,10 @@
     "thumbnailText": "Kiblat Pertama?"
   },
   "audioPerScene": [
-    "audio/masjidil-aqsa-pernah-jadi-kiblat-pertama-50ee-adegan-1-ai-mxpmdju4.wav",
-    "audio/masjidil-aqsa-pernah-jadi-kiblat-pertama-50ee-adegan-2-ai-mxpmdqvj.wav",
-    "audio/masjidil-aqsa-pernah-jadi-kiblat-pertama-50ee-adegan-3-ai-mxpmdw93.wav",
-    "audio/masjidil-aqsa-pernah-jadi-kiblat-pertama-50ee-adegan-4-ai-mxpme2pc.wav"
+    null,
+    null,
+    null,
+    null
   ],
   "sceneOffsets": [
     null,
@@ -309,16 +374,11 @@
     null
   ],
   "aiVoiceScenes": [
-    true,
-    true,
-    true,
-    true
+    false,
+    false,
+    false,
+    false
   ],
-  "aiVoiceModels": {
-    "audio/masjidil-aqsa-pernah-jadi-kiblat-pertama-50ee-adegan-1-ai-mxpmdju4.wav": "gemini-3.1-flash-tts-preview",
-    "audio/masjidil-aqsa-pernah-jadi-kiblat-pertama-50ee-adegan-2-ai-mxpmdqvj.wav": "gemini-3.1-flash-tts-preview",
-    "audio/masjidil-aqsa-pernah-jadi-kiblat-pertama-50ee-adegan-3-ai-mxpmdw93.wav": "gemini-3.1-flash-tts-preview",
-    "audio/masjidil-aqsa-pernah-jadi-kiblat-pertama-50ee-adegan-4-ai-mxpme2pc.wav": "gemini-3.1-flash-tts-preview"
-  },
+  "aiVoiceModels": {},
   "recordingMode": "per-scene"
 }

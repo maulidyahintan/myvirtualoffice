@@ -1,7 +1,7 @@
 {
   "id": "hadiah-untuk-ibu-yang-tak-bisa-dibeli-do-239c",
   "created": "2026-12-11T01:44:14.032Z",
-  "modified": "2026-12-15T10:02:58.230Z",
+  "modified": "2026-12-17T04:54:42.822Z",
   "status": "needs_audio",
   "idea": {
     "title": "Hadiah untuk Ibu yang Tak Bisa Dibeli! Doa \"Rabbanaghfirli wa Liwalidayya\"",
@@ -123,6 +123,31 @@
       "time": "2026-12-15T10:02:58.230Z",
       "by": "pengisi-suara",
       "message": "1 adegan diisi suara AI · rekam sendiri adegan 3"
+    },
+    {
+      "time": "2026-12-17T04:53:38.530Z",
+      "by": "render",
+      "message": "Suara adegan 1, 2, 4 hilang dari folder audio. Isi ulang suaranya (rekam atau suara AI), lalu render lagi."
+    },
+    {
+      "time": "2026-12-17T04:54:36.829Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 3 diupload"
+    },
+    {
+      "time": "2026-12-17T04:54:41.760Z",
+      "by": "pemilik",
+      "message": "Minta adegan 1 diisi suara AI"
+    },
+    {
+      "time": "2026-12-17T04:54:42.494Z",
+      "by": "pengisi-suara",
+      "message": "Membuat suara AI untuk adegan 1"
+    },
+    {
+      "time": "2026-12-17T04:54:42.822Z",
+      "by": "pengisi-suara",
+      "message": "0 adegan diisi suara AI · berhenti: Jatah suara AI gratis hari ini sudah habis (±10 adegan per model per hari); terisi lagi hari ini pukul 15.00 WIB (±3 jam 5 menit lagi) · rekam sendiri adegan 1"
     }
   ],
   "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
@@ -347,10 +372,10 @@
     "thumbnailText": "Hadiah untuk Ibu"
   },
   "audioPerScene": [
-    "audio/hadiah-untuk-ibu-yang-tak-bisa-dibeli-do-239c-adegan-1-ai-mxncs56x.wav",
-    "audio/hadiah-untuk-ibu-yang-tak-bisa-dibeli-do-239c-adegan-2-ai-mxncto5k.wav",
     null,
-    "audio/hadiah-untuk-ibu-yang-tak-bisa-dibeli-do-239c-adegan-4-ai-mxoj9nas.wav"
+    null,
+    "audio/hadiah-untuk-ibu-yang-tak-bisa-dibeli-do-239c-adegan-3-mxr34sv1.mp3",
+    null
   ],
   "sceneOffsets": [
     null,
@@ -359,15 +384,11 @@
     null
   ],
   "aiVoiceScenes": [
-    true,
-    true,
     false,
-    true
+    false,
+    false,
+    false
   ],
-  "aiVoiceModels": {
-    "audio/hadiah-untuk-ibu-yang-tak-bisa-dibeli-do-239c-adegan-1-ai-mxncs56x.wav": "gemini-2.5-flash-preview-tts",
-    "audio/hadiah-untuk-ibu-yang-tak-bisa-dibeli-do-239c-adegan-2-ai-mxncto5k.wav": "gemini-2.5-flash-preview-tts",
-    "audio/hadiah-untuk-ibu-yang-tak-bisa-dibeli-do-239c-adegan-4-ai-mxoj9nas.wav": "gemini-2.5-flash-preview-tts"
-  },
+  "aiVoiceModels": {},
   "recordingMode": "per-scene"
 }
