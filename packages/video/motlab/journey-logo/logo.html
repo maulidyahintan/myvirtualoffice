@@ -16,7 +16,7 @@ const C = { night: '#1B2140', dusk: '#46385E', dawn: '#B97E7A', glow: '#F1CFA0',
 const cv = document.querySelector('#c');
 cv.width = SIZE.w * SCALE; cv.height = SIZE.h * SCALE;
 cv.style.width = LAYOUT === 'wide' ? '100vw' : '100vmin'; cv.style.height = LAYOUT === 'wide' ? '50vw' : '100vmin';
-const g = cv.getContext('2d');
+let g = cv.getContext('2d');
 
 const fonts = [
   new FontFace('Naskh', 'url(../fonts/noto-naskh-arabic-arabic-700-normal.woff2)', { weight: '700' }),
@@ -208,11 +208,19 @@ function archMark(cx, cy, size) {
   // the small Tasnim calligraphy in the doorway, above the rising sun (its dots are drops, without the stream)
   // the spring's drop, high in the doorway
   drop(cx, cy - size * 0.6, size * 0.06, fill);
+  // drawn whole on its own layer, then laid in see-through: overlapping joins would otherwise show as seams
+  const main = g, layer = document.createElement('canvas');
+  layer.width = cv.width; layer.height = cv.height;
+  g = layer.getContext('2d'); g.setTransform(SCALE, 0, 0, SCALE, 0, 0);
   calligraphy(cx, cy - size * 0.26, size * ARCH_WORD_SHARE, { stream: false, color: C.cream, weight: 500 });
+  g = main;
+  g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = ARCH_WORD_OPACITY; g.drawImage(layer, 0, 0); g.restore();
 }
 
 /** Height of the calligraphy in the doorway, as a share of the arch's size. */
 const ARCH_WORD_SHARE = 0.25;
+/** The doorway word is a little see-through, so it rests in the dawn rather than on it. */
+const ARCH_WORD_OPACITY = 0.8;
 
 /** Concept "latin": "tasnie" in the serif with a drop for the dot of the i, ripples beneath. */
 function latinMark(cx, cy, size) {
