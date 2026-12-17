@@ -2,7 +2,7 @@
   "id": "journey-lelah-ingin-menyerah-actf",
   "status": "needs_review",
   "created": "2026-12-16T10:19:11.331Z",
-  "updated": "2026-12-17T10:40:54.804456Z",
+  "updated": "2026-12-17T10:43:39.223Z",
   "idea": {
     "theme": "lelah & ingin menyerah",
     "feeling": "capek banget, rasanya pengen berhenti aja dari semuanya. Bahkan sempat kepikiran 'andai aku nggak pernah ada'",
@@ -169,6 +169,21 @@
       "time": "2026-12-17T10:40:54.804456Z",
       "by": "pemilik",
       "message": "Dikembalikan persis ke versi 16 Des (naskah, suara, reel & carousel) atas permintaan pemilik"
+    },
+    {
+      "time": "2026-12-17T10:43:06.972260Z",
+      "by": "pemilik",
+      "message": "Slide 2: \"Dia\" diganti \"Allah\"; render ulang dengan penutup daftar media sosial, suara tetap versi 16 Des"
+    },
+    {
+      "time": "2026-12-17T10:43:12.846Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-17T10:43:39.223Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
     }
   ],
   "script": {
@@ -301,7 +316,7 @@
       {
         "kind": "body",
         "title": "Pelan-pelan, baca ini",
-        "body": "Allah mampu menjatuhkan kurma itu tanpa goyangan apa pun. Tapi Dia memintanya (Tafsir Al-Qurthubi, QS. Maryam: 25). Saat kamu lelah, Allah tidak memintamu kuat. Allah hanya memintamu bergerak sedikit."
+        "body": "Allah mampu menjatuhkan kurma itu tanpa goyangan apa pun. Tapi Allah memintanya (Tafsir Al-Qurthubi, QS. Maryam: 25). Saat kamu lelah, Allah tidak memintamu kuat. Allah hanya memintamu bergerak sedikit."
       },
       {
         "kind": "body",
@@ -456,5 +471,6 @@
         "renunganislam"
       ]
     }
-  }
+  },
+  "note": "Reel & carousel siap ditonton"
 }
