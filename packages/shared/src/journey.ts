@@ -109,7 +109,8 @@ export const JOURNEY_UPLOAD_URL: Record<JourneyPlatform, string> = {
   instagram: 'https://www.instagram.com/',
   tiktok: 'https://www.tiktok.com/upload',
   youtube: 'https://studio.youtube.com/',
-  facebook: 'https://www.facebook.com/',
+  // the tasnie.journey Page, where its Reels are posted
+  facebook: 'https://www.facebook.com/profile.php?id=61597327065928',
   threads: 'https://www.threads.net/',
 };
 
