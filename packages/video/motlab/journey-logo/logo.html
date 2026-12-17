@@ -20,6 +20,7 @@ const g = cv.getContext('2d');
 
 const fonts = [
   new FontFace('Naskh', 'url(../fonts/noto-naskh-arabic-arabic-700-normal.woff2)', { weight: '700' }),
+  new FontFace('Naskh', 'url(../fonts/noto-naskh-arabic-arabic-500-normal.woff2)', { weight: '500' }),
   new FontFace('Lora', 'url(../fonts/lora-latin-500-normal.woff2)', { weight: '500' }),
   new FontFace('Jakarta', 'url(../fonts/plus-jakarta-sans-latin-500-normal.woff2)', { weight: '500' }),
 ];
@@ -102,7 +103,7 @@ function mark(cx, cy, size) {
   g.save();
   g.translate(cx, cy);
   g.rotate((TILT_DEG * Math.PI) / 180);
-  g.font = `700 ${size}px Naskh`; g.direction = 'rtl'; g.textAlign = 'right'; g.textBaseline = 'alphabetic';
+  g.font = `${WORD_WEIGHT} ${size}px Naskh`; g.direction = 'rtl'; g.textAlign = 'right'; g.textBaseline = 'alphabetic';
   const word = LETTERS.map((l) => l.text).join('');
   const width = g.measureText(word).width;
   const right = width / 2, left = -width / 2, base = size * 0.2;
@@ -205,11 +206,13 @@ function archMark(cx, cy, size) {
   g.save(); g.lineWidth = size * 0.012; g.strokeStyle = fill; g.globalAlpha = 0.7; g.lineCap = 'round';
   g.beginPath(); g.moveTo(cx - w * 1.5, base); g.lineTo(cx - w * 1.08, base); g.moveTo(cx + w * 1.08, base); g.lineTo(cx + w * 1.5, base); g.stroke(); g.restore();
   // the small Tasnim calligraphy in the doorway, above the rising sun (its dots are drops, without the stream)
-  calligraphy(cx, cy - size * 0.34, size * ARCH_WORD_SHARE, { stream: false, color: C.cream });
+  // the spring's drop, high in the doorway
+  drop(cx, cy - size * 0.6, size * 0.06, fill);
+  calligraphy(cx, cy - size * 0.26, size * ARCH_WORD_SHARE, { stream: false, color: C.cream, weight: 500 });
 }
 
 /** Height of the calligraphy in the doorway, as a share of the arch's size. */
-const ARCH_WORD_SHARE = 0.34;
+const ARCH_WORD_SHARE = 0.25;
 
 /** Concept "latin": "tasnie" in the serif with a drop for the dot of the i, ripples beneath. */
 function latinMark(cx, cy, size) {
@@ -225,11 +228,13 @@ function latinMark(cx, cy, size) {
   ripples(cx, cy + size * 0.28, size * 1.3, fill, 2);
 }
 
-function calligraphy(cx, cy, size, { stream = true, color } = {}) {
-  STREAM = stream; WORD_COLOR = color;
+function calligraphy(cx, cy, size, { stream = true, color, weight = 700 } = {}) {
+  STREAM = stream; WORD_COLOR = color; WORD_WEIGHT = weight;
   mark(cx, cy, size);
-  STREAM = true; WORD_COLOR = undefined;
+  STREAM = true; WORD_COLOR = undefined; WORD_WEIGHT = 700;
 }
+/** Stroke weight of the word: 700 for the calligraphy logo, a finer 500 in the arch's doorway. */
+let WORD_WEIGHT = 700;
 let STREAM = true;
 /** A plain colour for the word instead of the gold gradient (the cream word in the arch's doorway). */
 let WORD_COLOR;
@@ -246,12 +251,12 @@ function render() {
   };
   if (CONCEPT === 'tetes') { dropMark(SIZE.w / 2, SIZE.h * 0.56, 215); name(SIZE.h * 0.91, 40); return; }
   if (CONCEPT === 'mihrab' && LAYOUT === 'wide') {
-    archMark(SIZE.w / 2, SIZE.h * 0.4, 250);
-    g.textAlign = 'center'; g.direction = 'ltr'; g.font = '500 80px Lora'; g.fillStyle = ink();
-    g.fillText('tasnie.journey', SIZE.w / 2, SIZE.h * 0.93);
+    archMark(SIZE.w / 2, SIZE.h * 0.38, 250);
+    name(SIZE.h * 0.85, 40);
     return;
   }
-  if (CONCEPT === 'mihrab') { archMark(SIZE.w / 2, named ? SIZE.h * 0.44 : SIZE.h * 0.47, 340); name(SIZE.h * 0.93, 40); return; }
+  // the name sits close under the stream, so mark and name read as one
+  if (CONCEPT === 'mihrab') { archMark(SIZE.w / 2, named ? SIZE.h * 0.42 : SIZE.h * 0.45, named ? 320 : 340); name(SIZE.h * 0.83, 40); return; }
   if (CONCEPT === 'latin') { latinMark(SIZE.w / 2, SIZE.h * 0.55, 230); name(SIZE.h * 0.8); return; }
   if (LAYOUT === 'wide') {
     mark(SIZE.w / 2, SIZE.h * 0.34, 230);
