@@ -68,39 +68,81 @@ function drop(x, y, r, fill) {
   g.fillStyle = fill; g.fill();
 }
 
-/** The mark centred at (cx, cy) with the word `size` px tall. */
+/**
+ * Letters of تسنيم without their dots (dotless beh stands for ta, nun and ya in the middle of the word), the sin
+ * stretched with a kashida. Each entry: the letter as written and where its dots go (count, above or below).
+ */
+const LETTERS = [
+  { text: '\u066E', dots: 2, above: true },   // ta
+  { text: '\u0633\u0640', dots: 0 },          // sin, stretched
+  { text: '\u066E', dots: 1, above: true },   // nun
+  { text: '\u066E', dots: 2, above: false },  // ya
+  { text: '\u0645', dots: 0 },                // mim
+];
+const ZWJ = '\u200D';
+/** Tilt of the whole word, so it reads as written by hand rather than typeset. */
+const TILT_DEG = -6;
+
+/** Right-to-left: where each letter starts and ends, measured on the joined word (ZWJ keeps the joining form). */
+function letterSpans(word) {
+  const spans = [];
+  let text = '';
+  for (const [i, letter] of LETTERS.entries()) {
+    const before = g.measureText(text + (i ? ZWJ : '')).width;
+    text += letter.text;
+    const after = g.measureText(text + (i < LETTERS.length - 1 ? ZWJ : '')).width;
+    spans.push({ from: before, to: after });
+  }
+  return spans;
+}
+
+/** The mark centred at (cx, cy) with the word `size` px tall; the dots are drops of the spring. */
 function mark(cx, cy, size) {
   g.save();
-  g.font = `700 ${size}px Naskh`; g.direction = 'rtl'; g.textAlign = 'center'; g.textBaseline = 'alphabetic';
-  const word = 'تسنيم';
-  const m = g.measureText(word);
-  const left = cx - m.actualBoundingBoxLeft + 0, right = cx + m.actualBoundingBoxRight;
-  const base = cy + size * 0.18;
-  const fill = goldFill(base - size * 0.8, base + size * 0.45);
-  if (BG !== 'cream') { g.shadowColor = 'rgba(241,207,160,0.35)'; g.shadowBlur = size * 0.12; }
-  g.fillStyle = fill; g.fillText(word, cx, base);
+  g.translate(cx, cy);
+  g.rotate((TILT_DEG * Math.PI) / 180);
+  g.font = `700 ${size}px Naskh`; g.direction = 'rtl'; g.textAlign = 'right'; g.textBaseline = 'alphabetic';
+  const word = LETTERS.map((l) => l.text).join('');
+  const width = g.measureText(word).width;
+  const right = width / 2, left = -width / 2, base = size * 0.2;
+  const fill = goldFill(base - size * 0.9, base + size * 0.5);
+  if (BG !== 'cream') { g.shadowColor = 'rgba(241,207,160,0.35)'; g.shadowBlur = size * 0.1; }
+  g.fillStyle = fill; g.fillText(word, right, base);
   g.shadowBlur = 0;
+  // drops in place of the dots
+  const r = size * 0.052;
+  letterSpans(word).forEach((span, i) => {
+    const letter = LETTERS[i];
+    if (!letter.dots) return;
+    const x = right - (span.from + span.to) / 2 + (DOT_NUDGE[i] ?? 0) * size;
+    const y = letter.above ? base - size * 0.62 : base + size * 0.3;
+    const gap = r * 2.5;
+    for (let d = 0; d < letter.dots; d++) {
+      const dx = letter.dots === 1 ? 0 : (d - 0.5) * gap;
+      drop(x + dx, y + (letter.dots === 2 && d === 0 ? -r * 0.35 : 0), r, fill);
+    }
+  });
   // the stream: out of the mim's tail on the left, under the word, rising gently to the right
   const w = right - left;
-  ribbon([left + w * 0.04, base + size * 0.2], [left + w * 0.25, base + size * 0.52], [left + w * 0.7, base + size * 0.5], [right + w * 0.06, base + size * 0.18], size * 0.075, size * 0.012, fill);
-  ribbon([left + w * 0.2, base + size * 0.4], [left + w * 0.42, base + size * 0.6], [left + w * 0.74, base + size * 0.58], [right - w * 0.04, base + size * 0.38], size * 0.035, size * 0.006, fill);
-  // the spring's drop above the word
-  drop(cx + w * 0.02, base - size * 0.86, size * 0.07, fill);
+  ribbon([left + w * 0.03, base + size * 0.26], [left + w * 0.22, base + size * 0.78], [left + w * 0.72, base + size * 0.66], [right + w * 0.1, base + size * 0.2], size * 0.075, size * 0.01, fill);
+  ribbon([left + w * 0.24, base + size * 0.7], [left + w * 0.46, base + size * 0.86], [left + w * 0.78, base + size * 0.76], [right + w * 0.02, base + size * 0.46], size * 0.034, size * 0.006, fill);
   g.restore();
-  return { left, right, base, size };
 }
+
+/** Small corrections of the drop positions per letter (in word heights), measured by eye on the rendered word. */
+const DOT_NUDGE = { 0: 0.09, 2: 0.05 };
 
 function render() {
   g.setTransform(SCALE, 0, 0, SCALE, 0, 0);
   g.clearRect(0, 0, SIZE.w, SIZE.h);
   background();
   if (LAYOUT === 'wide') {
-    mark(SIZE.w / 2, SIZE.h * 0.4, 240);
+    mark(SIZE.w / 2, SIZE.h * 0.34, 230);
     g.textAlign = 'center'; g.direction = 'ltr';
     g.font = '500 92px Lora'; g.fillStyle = BG === 'cream' ? C.ink : C.cream;
-    g.fillText('tasnie.journey', SIZE.w / 2, SIZE.h * 0.84);
+    g.fillText('tasnie.journey', SIZE.w / 2, SIZE.h * 0.9);
   } else {
-    mark(SIZE.w / 2, SIZE.h * 0.47, 300);
+    mark(SIZE.w / 2, SIZE.h * 0.44, 300);
     if (params.get('name') !== 'off') {
       g.textAlign = 'center'; g.direction = 'ltr';
       g.letterSpacing = '6px';
