@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><title>Logo tasnie.journey</title>
+<style>html,body{margin:0;background:transparent}canvas{display:block;width:100vmin;height:100vmin}</style>
+</head><body><canvas id="c"></canvas>
+<script type="module">
+// tasnie.journey logo: the word تسنيم (Tasnim, the spring of Paradise, QS. Al-Mutaffifin 83:27-28) in gold Naskh,
+// a single drop above it as the source, and a stream flowing out of the final mim's tail beneath the word.
+// ?bg=night (profile picture) | clear (transparent) | cream (light paper); ?layout=mark | wide; ?scale=N.
+const params = new URLSearchParams(location.search);
+const SCALE = parseFloat(params.get('scale') || '1');
+const BG = params.get('bg') || 'night';
+const LAYOUT = params.get('layout') || 'mark';
+const SIZE = LAYOUT === 'wide' ? { w: 1600, h: 800 } : { w: 1080, h: 1080 };
+const C = { night: '#1B2140', dusk: '#46385E', dawn: '#B97E7A', glow: '#F1CFA0', cream: '#F7F1E6', gold: '#D9B26F', deepGold: '#B8893F', ink: '#2A2540' };
+const cv = document.querySelector('#c');
+cv.width = SIZE.w * SCALE; cv.height = SIZE.h * SCALE;
+cv.style.width = LAYOUT === 'wide' ? '100vw' : '100vmin'; cv.style.height = LAYOUT === 'wide' ? '50vw' : '100vmin';
+const g = cv.getContext('2d');
+
+const fonts = [
+  new FontFace('Naskh', 'url(../fonts/noto-naskh-arabic-arabic-700-normal.woff2)', { weight: '700' }),
+  new FontFace('Lora', 'url(../fonts/lora-latin-500-normal.woff2)', { weight: '500' }),
+  new FontFace('Jakarta', 'url(../fonts/plus-jakarta-sans-latin-500-normal.woff2)', { weight: '500' }),
+];
+
+function background() {
+  if (BG === 'clear') return;
+  if (BG === 'cream') { g.fillStyle = C.cream; g.fillRect(0, 0, SIZE.w, SIZE.h); return; }
+  const sky = g.createLinearGradient(0, 0, 0, SIZE.h);
+  sky.addColorStop(0, C.night); sky.addColorStop(0.62, C.dusk); sky.addColorStop(1, C.dawn);
+  g.fillStyle = sky; g.fillRect(0, 0, SIZE.w, SIZE.h);
+  const glow = g.createRadialGradient(SIZE.w * 0.5, SIZE.h * 1.05, 10, SIZE.w * 0.5, SIZE.h * 1.05, SIZE.h * 0.75);
+  glow.addColorStop(0, 'rgba(241,207,160,0.55)'); glow.addColorStop(1, 'rgba(241,207,160,0)');
+  g.fillStyle = glow; g.fillRect(0, 0, SIZE.w, SIZE.h);
+}
+
+const goldFill = (y0, y1) => {
+  const grad = g.createLinearGradient(0, y0, 0, y1);
+  const light = BG === 'cream' ? C.deepGold : C.glow;
+  grad.addColorStop(0, light); grad.addColorStop(1, BG === 'cream' ? '#9C7232' : C.gold);
+  return grad;
+};
+
+/** A tapering ribbon along a cubic curve: thick at the start, thin at the end, like water leaving its spring. */
+function ribbon(p0, p1, p2, p3, w0, w1, fill) {
+  const n = 80, left = [], right = [];
+  for (let i = 0; i <= n; i++) {
+    const t = i / n, u = 1 - t;
+    const x = u*u*u*p0[0] + 3*u*u*t*p1[0] + 3*u*t*t*p2[0] + t*t*t*p3[0];
+    const y = u*u*u*p0[1] + 3*u*u*t*p1[1] + 3*u*t*t*p2[1] + t*t*t*p3[1];
+    const dx = 3*u*u*(p1[0]-p0[0]) + 6*u*t*(p2[0]-p1[0]) + 3*t*t*(p3[0]-p2[0]);
+    const dy = 3*u*u*(p1[1]-p0[1]) + 6*u*t*(p2[1]-p1[1]) + 3*t*t*(p3[1]-p2[1]);
+    const len = Math.hypot(dx, dy) || 1, w = (w0 + (w1 - w0) * t) / 2;
+    left.push([x - (dy / len) * w, y + (dx / len) * w]); right.push([x + (dy / len) * w, y - (dx / len) * w]);
+  }
+  g.beginPath(); g.moveTo(...left[0]);
+  for (const p of left) g.lineTo(...p);
+  for (const p of right.reverse()) g.lineTo(...p);
+  g.closePath(); g.fillStyle = fill; g.fill();
+}
+
+function drop(x, y, r, fill) {
+  g.beginPath();
+  g.moveTo(x, y - r * 1.9);
+  g.bezierCurveTo(x + r * 0.35, y - r * 1.2, x + r, y - r * 0.55, x + r, y);
+  g.arc(x, y, r, 0, Math.PI, false);
+  g.bezierCurveTo(x - r, y - r * 0.55, x - r * 0.35, y - r * 1.2, x, y - r * 1.9);
+  g.fillStyle = fill; g.fill();
+}
+
+/** The mark centred at (cx, cy) with the word `size` px tall. */
+function mark(cx, cy, size) {
+  g.save();
+  g.font = `700 ${size}px Naskh`; g.direction = 'rtl'; g.textAlign = 'center'; g.textBaseline = 'alphabetic';
+  const word = 'تسنيم';
+  const m = g.measureText(word);
+  const left = cx - m.actualBoundingBoxLeft + 0, right = cx + m.actualBoundingBoxRight;
+  const base = cy + size * 0.18;
+  const fill = goldFill(base - size * 0.8, base + size * 0.45);
+  if (BG !== 'cream') { g.shadowColor = 'rgba(241,207,160,0.35)'; g.shadowBlur = size * 0.12; }
+  g.fillStyle = fill; g.fillText(word, cx, base);
+  g.shadowBlur = 0;
+  // the stream: out of the mim's tail on the left, under the word, rising gently to the right
+  const w = right - left;
+  ribbon([left + w * 0.04, base + size * 0.2], [left + w * 0.25, base + size * 0.52], [left + w * 0.7, base + size * 0.5], [right + w * 0.06, base + size * 0.18], size * 0.075, size * 0.012, fill);
+  ribbon([left + w * 0.2, base + size * 0.4], [left + w * 0.42, base + size * 0.6], [left + w * 0.74, base + size * 0.58], [right - w * 0.04, base + size * 0.38], size * 0.035, size * 0.006, fill);
+  // the spring's drop above the word
+  drop(cx + w * 0.02, base - size * 0.86, size * 0.07, fill);
+  g.restore();
+  return { left, right, base, size };
+}
+
+function render() {
+  g.setTransform(SCALE, 0, 0, SCALE, 0, 0);
+  g.clearRect(0, 0, SIZE.w, SIZE.h);
+  background();
+  if (LAYOUT === 'wide') {
+    mark(SIZE.w / 2, SIZE.h * 0.4, 240);
+    g.textAlign = 'center'; g.direction = 'ltr';
+    g.font = '500 92px Lora'; g.fillStyle = BG === 'cream' ? C.ink : C.cream;
+    g.fillText('tasnie.journey', SIZE.w / 2, SIZE.h * 0.84);
+  } else {
+    mark(SIZE.w / 2, SIZE.h * 0.47, 300);
+    if (params.get('name') !== 'off') {
+      g.textAlign = 'center'; g.direction = 'ltr';
+      g.letterSpacing = '6px';
+      g.font = '500 44px Jakarta'; g.fillStyle = BG === 'cream' ? C.ink : C.cream;
+      g.fillText('TASNIE JOURNEY', SIZE.w / 2, SIZE.h * 0.86);
+    }
+  }
+}
+
+window.TOTAL = 1;
+window.renderAt = () => render();
+window.ready = Promise.all(fonts.map((f) => f.load().then((x) => document.fonts.add(x)))).then(() => { render(); return true; });
+</script></body></html>
