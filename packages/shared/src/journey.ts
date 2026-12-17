@@ -129,7 +129,7 @@ export interface JourneyScript {
   beats: JourneyBeat[];
   evidences: JourneyEvidence[];
   slides: JourneySlide[];
-  /** Caption body shared by every platform (the CTA to save & share included). */
+  /** Caption body shared by every platform (ending with the invitation to trust in Allah). */
   caption: string;
   hashtags: string[];
   /** Short title for YouTube Shorts. */
@@ -297,7 +297,7 @@ export function journeyScriptProblems(script: JourneyScript): string[] {
   const problems: string[] = [];
   const beats = script.beats;
   if (beats[0]?.kind !== 'hook') problems.push('Beat pertama harus hook');
-  if (beats.at(-1)?.kind !== 'cta') problems.push('Beat terakhir harus ajakan singkat (bagikan ke teman, like, follow)');
+  if (beats.at(-1)?.kind !== 'cta') problems.push('Beat terakhir harus ajakan singkat untuk bertawakal / berserah kepada Allah');
   const seconds = estimatedReelSeconds(beats);
   if (seconds < JOURNEY_REEL_SECONDS.min || seconds > JOURNEY_REEL_SECONDS.max) {
     problems.push(`Narasi ±${seconds} detik; harus ${JOURNEY_REEL_SECONDS.min}–${JOURNEY_REEL_SECONDS.max} detik (±${JOURNEY_WORDS_PER_SECOND} kata per detik)`);

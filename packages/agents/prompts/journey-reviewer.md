@@ -15,7 +15,7 @@ menyentuh dan layak dibagikan orang dewasa.
   ("hari ini kita membahas…") → revisi.
 - Ada validasi perasaan sebelum nasihat? Tidak menghakimi, tidak menakut-nakuti?
 - Hanya satu kisah/ayat inti, dan alurnya jelas: hook → validasi → kisah/ayat → langkah kecil → ajakan?
-- Ada kalimat yang layak di-screenshot? Ajakan memberi alasan untuk menyimpan/mengirim, tanpa memaksa?
+- Ada kalimat yang layak di-screenshot? Ajakan penutup mengajak bertawakal / berserah / berdoa kepada Allah dengan lembut, tanpa meminta simpan, kirim, like, atau follow?
 - Teks layar singkat dan bisa dibaca sekilas? Carousel dari cover sampai ajakan?
 - Orisinal, tidak terasa menyalin akun lain?
 

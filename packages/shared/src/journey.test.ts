@@ -46,14 +46,14 @@ function goodScript(): JourneyScript {
       { kind: 'feeling', narration: words(25), onScreen: 'Menangis bukan berarti imanmu hilang' },
       { kind: 'verse', narration: words(30), onScreen: 'Maryam pun pernah berkata begitu', arabic: 'يَا لَيْتَنِي مِتُّ قَبْلَ هَٰذَا', source: 'QS. Maryam: 23' },
       { kind: 'step', narration: words(25), onScreen: 'Satu langkah kecil hari ini' },
-      { kind: 'cta', narration: words(20), onScreen: 'Kirim ke sahabat yang sedang diuji' },
+      { kind: 'cta', narration: words(20), onScreen: 'Serahkan semuanya kepada Allah' },
     ],
     evidences: [{ text: 'Kisah Maryam saat melahirkan', source: 'QS. Maryam: 23–26' }],
     slides: [
       { kind: 'cover', body: 'Kalau kamu lelah…' },
       { kind: 'body', body: 'Menangis bukan berarti lemah iman' },
       { kind: 'verse', body: 'Maryam pun pernah berkata begitu', arabic: 'يَا لَيْتَنِي', source: 'QS. Maryam: 23' },
-      { kind: 'cta', body: 'Simpan & kirim' },
+      { kind: 'cta', body: 'Mari bertawakal' },
     ],
     caption: 'Untuk kamu yang sedang lelah. Simpan, lalu kirim ke yang butuh.',
     hashtags: ['renungan islam', '#PengingatDiri', 'kisahmaryam'],
@@ -156,7 +156,7 @@ describe('journeyScriptProblems', () => {
     script.beats = [...script.beats].reverse();
     const problems = journeyScriptProblems(script);
     expect(problems).toContain('Beat pertama harus hook');
-    expect(problems).toContain('Beat terakhir harus ajakan singkat (bagikan ke teman, like, follow)');
+    expect(problems).toContain('Beat terakhir harus ajakan singkat untuk bertawakal / berserah kepada Allah');
   });
 
   it('flags narration too short or too long for the reel', () => {
