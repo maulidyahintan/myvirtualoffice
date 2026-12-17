@@ -5,7 +5,8 @@
 <script type="module">
 // tasnie.journey logo: the word تسنيم (Tasnim, the spring of Paradise, QS. Al-Mutaffifin 83:27-28) in gold Naskh,
 // a single drop above it as the source, and a stream flowing out of the final mim's tail beneath the word.
-// ?bg=night (profile picture) | clear (transparent) | cream (light paper); ?layout=mark | wide; ?scale=N.
+// ?bg=night (profile picture) | clear (transparent) | cream (light paper); ?layout=mark | wide; ?scale=N;
+// ?concept=tasnim (default) | tetes (inside a drop) | mihrab (arch and stream) | latin ("tasnie", drop as the i's dot).
 const params = new URLSearchParams(location.search);
 const SCALE = parseFloat(params.get('scale') || '1');
 const BG = params.get('bg') || 'night';
@@ -124,6 +125,7 @@ function mark(cx, cy, size) {
   });
   // the stream: out of the mim's tail on the left, under the word, rising gently to the right
   const w = right - left;
+  if (!STREAM) { g.restore(); return; }
   ribbon([left + w * 0.03, base + size * 0.26], [left + w * 0.22, base + size * 0.78], [left + w * 0.72, base + size * 0.66], [right + w * 0.1, base + size * 0.2], size * 0.075, size * 0.01, fill);
   ribbon([left + w * 0.24, base + size * 0.7], [left + w * 0.46, base + size * 0.86], [left + w * 0.78, base + size * 0.76], [right + w * 0.02, base + size * 0.46], size * 0.034, size * 0.006, fill);
   g.restore();
@@ -132,23 +134,121 @@ function mark(cx, cy, size) {
 /** Small corrections of the drop positions per letter (in word heights), measured by eye on the rendered word. */
 const DOT_NUDGE = { 0: 0.09, 2: 0.05 };
 
+const CONCEPT = params.get('concept') || 'tasnim';
+const ink = () => (BG === 'cream' ? C.ink : C.cream);
+
+/** Rings spreading on still water around (x, y), as when a drop lands. */
+function ripples(x, y, rx, fill, rings = 3) {
+  g.save(); g.strokeStyle = fill; g.lineCap = 'round';
+  for (let i = 0; i < rings; i++) {
+    g.globalAlpha = 1 - i * 0.3; g.lineWidth = rx * (0.022 - i * 0.005);
+    g.beginPath(); g.ellipse(x, y, rx * (0.45 + i * 0.32), rx * (0.08 + i * 0.055), 0, 0, Math.PI * 2); g.stroke();
+  }
+  g.restore();
+}
+
+/** Concept "tetes": the calligraphy inside one large drop outline, ripples under it. */
+function dropMark(cx, cy, size) {
+  const fill = goldFill(cy - size * 1.4, cy + size);
+  g.save();
+  g.lineWidth = size * 0.035; g.strokeStyle = fill; g.lineJoin = 'round';
+  const r = size * 0.95;
+  g.beginPath();
+  g.moveTo(cx, cy - r * 1.95);
+  g.bezierCurveTo(cx + r * 0.38, cy - r * 1.2, cx + r, cy - r * 0.6, cx + r, cy);
+  g.arc(cx, cy, r, 0, Math.PI, false);
+  g.bezierCurveTo(cx - r, cy - r * 0.6, cx - r * 0.38, cy - r * 1.2, cx, cy - r * 1.95);
+  g.stroke();
+  g.restore();
+  ripples(cx, cy + r * 1.12, r * 1.05, fill);
+  calligraphy(cx, cy - size * 0.12, size * 0.62, { stream: false });
+}
+
+/** Concept "mihrab": a pointed arch with dawn inside, the stream flowing out of it along the ground. */
+function archMark(cx, cy, size) {
+  const fill = goldFill(cy - size, cy + size);
+  const w = size * 0.62, top = cy - size * 0.95, base = cy + size * 0.55;
+  const arch = () => {
+    g.beginPath();
+    g.moveTo(cx - w, base); g.lineTo(cx - w, cy - size * 0.1);
+    g.quadraticCurveTo(cx - w, top + size * 0.25, cx, top);
+    g.quadraticCurveTo(cx + w, top + size * 0.25, cx + w, cy - size * 0.1);
+    g.lineTo(cx + w, base);
+  };
+  g.save();
+  arch(); g.closePath();
+  const dawn = g.createLinearGradient(0, top, 0, base);
+  dawn.addColorStop(0, 'rgba(70,56,94,0.9)'); dawn.addColorStop(0.7, 'rgba(185,126,122,0.9)'); dawn.addColorStop(1, 'rgba(241,207,160,0.95)');
+  g.fillStyle = dawn; g.fill();
+  g.beginPath(); g.arc(cx, base, w * 0.42, Math.PI, 0); g.fillStyle = 'rgba(255,236,200,0.85)'; g.fill();
+  arch(); g.lineWidth = size * 0.04; g.strokeStyle = fill; g.stroke();
+  g.restore();
+  // the stream leaves the arch and winds towards the viewer
+  // a stream leaving the arch and widening towards the viewer in perspective, gently bending: the journey
+  const bottom = base + size * 0.56;
+  g.save();
+  g.beginPath();
+  g.moveTo(cx - w * 0.16, base);
+  g.bezierCurveTo(cx - w * 0.2, base + size * 0.2, cx + w * 0.1, base + size * 0.32, cx - w * 0.75, bottom);
+  g.lineTo(cx + w * 0.85, bottom);
+  g.bezierCurveTo(cx + w * 0.5, base + size * 0.3, cx + w * 0.12, base + size * 0.2, cx + w * 0.16, base);
+  g.closePath();
+  const water = g.createLinearGradient(0, base, 0, bottom);
+  water.addColorStop(0, 'rgba(255,236,200,0.95)'); water.addColorStop(1, 'rgba(217,178,111,0.35)');
+  g.fillStyle = water; g.fill();
+  g.strokeStyle = 'rgba(247,241,230,0.55)'; g.lineWidth = size * 0.008; g.lineCap = 'round';
+  for (const [k, half] of [[0.35, 0.18], [0.6, 0.3], [0.85, 0.42]]) {
+    const y = base + (bottom - base) * k, mid = cx + w * 0.05 * k;
+    g.beginPath(); g.moveTo(mid - w * half, y); g.quadraticCurveTo(mid, y - size * 0.015, mid + w * half, y); g.stroke();
+  }
+  g.restore();
+  g.save(); g.lineWidth = size * 0.012; g.strokeStyle = fill; g.globalAlpha = 0.7; g.lineCap = 'round';
+  g.beginPath(); g.moveTo(cx - w * 1.5, base); g.lineTo(cx - w * 1.08, base); g.moveTo(cx + w * 1.08, base); g.lineTo(cx + w * 1.5, base); g.stroke(); g.restore();
+  drop(cx, cy - size * 0.48, size * 0.07, fill);
+}
+
+/** Concept "latin": "tasnie" in the serif with a drop for the dot of the i, ripples beneath. */
+function latinMark(cx, cy, size) {
+  const fill = goldFill(cy - size, cy + size * 0.3);
+  g.save();
+  g.font = `500 ${size}px Lora`; g.textAlign = 'left'; g.textBaseline = 'alphabetic'; g.direction = 'ltr';
+  const word = 'tasnie', width = g.measureText(word).width, x0 = cx - width / 2;
+  // write it with a dotless i (U+0131) and put the drop where the dot was
+  g.fillStyle = fill; g.fillText('tasn\u0131e', x0, cy);
+  const before = g.measureText('tasn').width, iWidth = g.measureText('\u0131').width;
+  drop(x0 + before + iWidth / 2, cy - size * 0.62, size * 0.075, fill);
+  g.restore();
+  ripples(cx, cy + size * 0.28, size * 1.3, fill, 2);
+}
+
+function calligraphy(cx, cy, size, { stream = true } = {}) {
+  STREAM = stream;
+  mark(cx, cy, size);
+  STREAM = true;
+}
+let STREAM = true;
+
 function render() {
   g.setTransform(SCALE, 0, 0, SCALE, 0, 0);
   g.clearRect(0, 0, SIZE.w, SIZE.h);
   background();
+  const named = params.get('name') !== 'off';
+  const name = (y, size = 44) => {
+    if (!named) return;
+    g.save(); g.textAlign = 'center'; g.direction = 'ltr'; g.letterSpacing = '6px';
+    g.font = `500 ${size}px Jakarta`; g.fillStyle = ink(); g.fillText(CONCEPT === 'latin' ? 'JOURNEY' : 'TASNIE JOURNEY', SIZE.w / 2, y); g.restore();
+  };
+  if (CONCEPT === 'tetes') { dropMark(SIZE.w / 2, SIZE.h * 0.56, 215); name(SIZE.h * 0.91, 40); return; }
+  if (CONCEPT === 'mihrab') { archMark(SIZE.w / 2, SIZE.h * 0.44, 340); name(SIZE.h * 0.93, 40); return; }
+  if (CONCEPT === 'latin') { latinMark(SIZE.w / 2, SIZE.h * 0.55, 230); name(SIZE.h * 0.8); return; }
   if (LAYOUT === 'wide') {
     mark(SIZE.w / 2, SIZE.h * 0.34, 230);
     g.textAlign = 'center'; g.direction = 'ltr';
-    g.font = '500 92px Lora'; g.fillStyle = BG === 'cream' ? C.ink : C.cream;
+    g.font = '500 92px Lora'; g.fillStyle = ink();
     g.fillText('tasnie.journey', SIZE.w / 2, SIZE.h * 0.9);
   } else {
     mark(SIZE.w / 2, SIZE.h * 0.44, 300);
-    if (params.get('name') !== 'off') {
-      g.textAlign = 'center'; g.direction = 'ltr';
-      g.letterSpacing = '6px';
-      g.font = '500 44px Jakarta'; g.fillStyle = BG === 'cream' ? C.ink : C.cream;
-      g.fillText('TASNIE JOURNEY', SIZE.w / 2, SIZE.h * 0.86);
-    }
+    name(SIZE.h * 0.86);
   }
 }
 
