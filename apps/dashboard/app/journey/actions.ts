@@ -15,12 +15,10 @@ import {
   createJourneyIdeaPost,
   isJourneyAutoPlatform,
   isYoutubeConnected,
-  journeyPlatformTimes,
   journeyUploadMarker,
   deleteJourneyPost,
   getJourneyPost,
   isBusy,
-  isLocalTime,
   isoToLocal,
   journeyDriveMarker,
   journeyPostTimes,
@@ -29,7 +27,7 @@ import {
   loadConfig,
   manualJourneyIdea,
   markStarting,
-  nextJourneySlot,
+  approvalSlot,
   paths,
   postedChecklist,
   saveConfig,
@@ -169,11 +167,11 @@ export async function approveJourneyReel(form: FormData) {
   if (post?.status !== 'needs_review') return;
   const cfg = loadConfig();
   const now = isoToLocal(new Date().toISOString(), cfg.timeZone).slice(0, 16);
-  const slot = post.scheduledFor ?? nextJourneySlot(listJourneyPosts(), journeyPostTimes(cfg.journeySchedule?.times), now, post.id);
+  const slot = approvalSlot(post, listJourneyPosts(), journeyPostTimes(cfg.journeySchedule?.times), now);
   updateJourneyPost(post.id, (p) => {
     p.scheduledFor = slot;
   });
-  setJourneyStatus(post.id, 'ready', 'pemilik', `Disetujui${slot ? `; dijadwalkan ${slot.replace('T', ' ')}` : ''}. YouTube diupload otomatis; platform lain diposting manual lalu dicentang`);
+  setJourneyStatus(post.id, 'ready', 'pemilik', `Disetujui${slot ? `; tayang di YouTube ${slot.replace('T', ' ')}` : ''}. Platform lain diposting manual kapan saja lalu dicentang`);
   // the approved files go to the owner's Google Drive, and the Short to YouTube, by themselves once connected
   if (await isDriveConnected()) startDriveUpload(post.id);
   if (isYoutubeConnected('journey')) startYoutubeUpload(post.id);
@@ -219,18 +217,7 @@ export async function saveJourneyPosted(form: FormData) {
   refresh(post.id);
 }
 
-/** Set or clear when the owner plans to post it. */
-export async function scheduleJourney(form: FormData) {
-  const post = getJourneyPost(text(form, 'id'));
-  const when = text(form, 'jadwal');
-  if (!post || (when && !isLocalTime(when))) return;
-  updateJourneyPost(post.id, (p) => {
-    p.scheduledFor = when || undefined;
-  });
-  refresh(post.id);
-}
-
-/** The posting times approved posts are scheduled into. */
+/** The daily YouTube slots approved reels are scheduled into. */
 export async function saveJourneyPostTimes(form: FormData) {
   const cfg = loadConfig();
   cfg.journeySchedule = { ...cfg.journeySchedule, times: journeyPostTimes(form.getAll('jam').map(String)) };
@@ -275,13 +262,4 @@ export async function rewriteJourneyCaptions(form: FormData) {
   if (!post?.script) return;
   startForPost(post.id, 'journey-caption');
   refresh(post.id);
-}
-
-/** Each platform's posting time(s), first for the day's first post. */
-export async function saveJourneyPlatformTimes(form: FormData) {
-  const cfg = loadConfig();
-  const platformTimes = Object.fromEntries(JOURNEY_PLATFORMS.map((platform) => [platform, form.getAll(`jam-${platform}`).map(String).filter(Boolean)]));
-  cfg.journeySchedule = { times: journeyPostTimes(cfg.journeySchedule?.times), platformTimes: journeyPlatformTimes(platformTimes) };
-  saveConfig(cfg);
-  refresh();
 }

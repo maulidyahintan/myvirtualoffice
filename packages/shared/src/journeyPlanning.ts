@@ -12,7 +12,7 @@ import {
 } from './journey.ts';
 
 /** When journey posts go out by default: the evening, when adults scroll after work and maghrib. */
-export const DEFAULT_JOURNEY_POST_TIMES: readonly string[] = ['19:30'];
+export const DEFAULT_JOURNEY_POST_TIMES: readonly string[] = ['11:00', '16:00'];
 /** At most this many posting times a day can be set. */
 export const MAX_JOURNEY_POST_TIMES = 4;
 /** How far ahead a free slot is looked for (days). */
@@ -50,6 +50,22 @@ export function nextJourneySlot(posts: readonly Pick<JourneyPost, 'id' | 'schedu
     }
   }
   return undefined;
+}
+
+/**
+ * The YouTube slot a post gets when the owner approves it: the time it already holds when that is still ahead and
+ * nobody else holds it, else the nearest free slot.
+ */
+export function approvalSlot(
+  post: Pick<JourneyPost, 'id' | 'scheduledFor'>,
+  posts: readonly Pick<JourneyPost, 'id' | 'scheduledFor' | 'status'>[],
+  times: readonly string[],
+  nowLocal: string,
+): string | undefined {
+  const held = post.scheduledFor;
+  const takenByOther = posts.some((p) => p.id !== post.id && p.status !== 'rejected' && p.scheduledFor === held);
+  if (held && held > nowLocal && !takenByOther) return held;
+  return nextJourneySlot(posts, times, nowLocal, post.id);
 }
 
 const WEB_LINK = /^https?:\/\/\S+$/;

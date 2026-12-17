@@ -1,10 +1,6 @@
 import Link from 'next/link';
 import {
-  JOURNEY_PLATFORMS,
-  JOURNEY_PLATFORM_LABEL,
-  JOURNEY_PLATFORM_TIME_REASON,
   MAX_JOURNEY_POST_TIMES,
-  journeyPlatformTimes,
   isoToLocal,
   journeyPostTimes,
   listJourneyPosts,
@@ -17,7 +13,7 @@ import {
 import { JourneyPlatformIcons } from '@/components/JourneyPlatformIcons';
 import { SubmitButton } from '@/components/SubmitButton';
 import { monthTitle, shortWhen } from '@/lib/journeyView';
-import { saveJourneyPlatformTimes, saveJourneyPostTimes } from '../actions';
+import { saveJourneyPostTimes } from '../actions';
 
 export const dynamic = 'force-dynamic';
 
@@ -41,14 +37,13 @@ export default async function JourneySchedulePage({ searchParams }: { searchPara
   const unscheduled = posts.filter((p) => p.status === 'ready' && !p.scheduledFor);
   const late = posts.filter((p) => p.status === 'ready' && p.scheduledFor && p.scheduledFor < now);
   const times = journeyPostTimes(cfg.journeySchedule?.times);
-  const platformTimes = journeyPlatformTimes(cfg.journeySchedule?.platformTimes);
 
   return (
     <div className="stack">
       <div>
         <h1 style={{ margin: 0 }}>📅 Jadwal Tayang Journey</h1>
         <div className="muted kecil">
-          Reel yang kamu setujui otomatis mendapat slot kosong terdekat. Ikon platform menyala setelah kamu mencentang “sudah diupload” di halaman kontennya.
+          Reel yang kamu setujui otomatis mendapat slot YouTube kosong terdekat dan tayang di YouTube pada jam itu. Ikon platform lain menyala setelah kamu mencentang “sudah diupload” di halaman kontennya.
         </div>
       </div>
 
@@ -121,57 +116,19 @@ export default async function JourneySchedulePage({ searchParams }: { searchPara
         </div>
       </div>
 
-      <form action={saveJourneyPlatformTimes} className="panel stack" style={{ gap: 8 }}>
-        <b>🕒 Jam posting per platform (WIB)</b>
-        <span className="kecil muted">
-          Satu reel tidak diposting ke semua platform sekaligus: tiap platform di jam ramainya sendiri, pada hari jadwal reel itu. YouTube tayang
-          otomatis di jamnya; yang lain kamu posting manual di jam ini lalu centang. Kolom kedua dipakai kalau sehari ada dua reel.
-        </span>
-        <table className="kecil">
-          <thead>
-            <tr>
-              <th style={{ textAlign: 'left' }}>Platform</th>
-              <th>Reel ke-1</th>
-              <th>Reel ke-2</th>
-              <th style={{ textAlign: 'left' }}>Kenapa jam ini</th>
-            </tr>
-          </thead>
-          <tbody>
-            {JOURNEY_PLATFORMS.map((platform) => (
-              <tr key={platform}>
-                <td>
-                  <b>{JOURNEY_PLATFORM_LABEL[platform]}</b>
-                </td>
-                {[0, 1].map((slot) => (
-                  <td key={slot}>
-                    <input type="time" name={`jam-${platform}`} defaultValue={platformTimes[platform][slot] ?? ''} aria-label={`${JOURNEY_PLATFORM_LABEL[platform]} reel ke-${slot + 1}`} />
-                  </td>
-                ))}
-                <td className="muted">{JOURNEY_PLATFORM_TIME_REASON[platform]}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-        <span className="kecil muted">
-          Tips: hari Jumat (sejak Kamis malam) biasanya paling ramai untuk konten islami; utamakan reel terbaikmu di hari itu.
-        </span>
-        <div>
-          <SubmitButton className="sekunder" teksProses="Menyimpan…">
-            Simpan jam per platform
-          </SubmitButton>
-        </div>
-      </form>
-
       <div className="grid-rencana">
         <form action={saveJourneyPostTimes} className="panel stack" style={{ gap: 8 }}>
-          <b>⏰ Slot reel harian</b>
-          <span className="kecil muted">Reel yang disetujui mengisi slot ini, satu reel per slot, mulai hari ini. Jam posting tiap platform diatur di atas.</span>
+          <b>⏰ Jam tayang YouTube harian</b>
+          <span className="kecil muted">
+            Reel yang disetujui otomatis mengisi slot kosong terdekat (reel pertama jam pertama, berikutnya jam kedua, lalu hari berikutnya) dan
+            tayang di YouTube pada jam itu. Facebook, Instagram, TikTok, dan Threads bebas kamu posting kapan saja lalu centang.
+          </span>
           {Array.from({ length: MAX_JOURNEY_POST_TIMES }, (_, i) => (
             <input key={i} type="time" name="jam" defaultValue={times[i] ?? ''} aria-label={`Jam tayang ${i + 1}`} />
           ))}
           <div>
             <SubmitButton className="sekunder" teksProses="Menyimpan…">
-              Simpan jam tayang
+              Simpan jam tayang YouTube
             </SubmitButton>
           </div>
         </form>

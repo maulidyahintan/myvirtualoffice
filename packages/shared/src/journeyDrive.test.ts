@@ -54,9 +54,9 @@ describe('journeyDriveFiles', () => {
 
 describe('journeyCaptionSheet', () => {
   it('holds the schedule and the caption of every platform, with the YouTube title', () => {
-    const sheet = journeyCaptionSheet({ script: script(), scheduledFor: '2026-12-18T19:30' }, { threads: '2026-12-18T21:30' });
-    expect(sheet).toContain('Jadwal tayang: 2026-12-18 19:30');
-    expect(sheet).toContain('=== Threads ===\nPosting: 2026-12-18 21:30');
+    const sheet = journeyCaptionSheet({ script: script(), scheduledFor: '2026-12-18T11:00' });
+    expect(sheet).toContain('Tayang di YouTube: 2026-12-18 11:00');
+    expect(sheet).toContain('=== Threads ===\nRenungan teks');
     expect(sheet).toContain('Judul: Saat capek banget #Shorts');
     expect(sheet.match(/=== /g)).toHaveLength(5);
     expect(sheet).toContain('#Renungan');

@@ -10,6 +10,7 @@ import {
   ideaHeadline,
   manualJourneyIdea,
   monthWeeks,
+  approvalSlot,
   nextJourneySlot,
   postedChecklist,
   postedOn,
@@ -37,6 +38,22 @@ describe('journeyPostTimes', () => {
   it('falls back to the evening default when none is valid', () => {
     expect(journeyPostTimes([])).toEqual([...DEFAULT_JOURNEY_POST_TIMES]);
     expect(journeyPostTimes(undefined)).toEqual([...DEFAULT_JOURNEY_POST_TIMES]);
+  });
+});
+
+describe('approvalSlot', () => {
+  const times = ['11:00', '16:00'];
+
+  it('gives the first approved reel the 11:00 slot and the second the 16:00 slot', () => {
+    const first = approvalSlot(post('a'), [], times, '2026-12-17T20:00');
+    expect(first).toBe('2026-12-18T11:00');
+    expect(approvalSlot(post('b'), [post('a', { scheduledFor: first })], times, '2026-12-17T20:00')).toBe('2026-12-18T16:00');
+  });
+
+  it('keeps a slot the post still holds, and moves one that passed or another post took', () => {
+    expect(approvalSlot(post('a', { scheduledFor: '2026-12-18T16:00' }), [], times, '2026-12-17T20:00')).toBe('2026-12-18T16:00');
+    expect(approvalSlot(post('a', { scheduledFor: '2026-12-17T11:00' }), [], times, '2026-12-17T20:00')).toBe('2026-12-18T11:00');
+    expect(approvalSlot(post('a', { scheduledFor: '2026-12-18T11:00' }), [post('b', { scheduledFor: '2026-12-18T11:00' })], times, '2026-12-17T20:00')).toBe('2026-12-18T16:00');
   });
 });
 

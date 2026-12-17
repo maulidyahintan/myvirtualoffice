@@ -1,5 +1,5 @@
-// Upload an approved tasnie.journey reel by itself to the brand's own YouTube channel as a Short, at YouTube's
-// posting time of the post's day. The channel is connected separately from the children's channel; the other
+// Upload an approved tasnie.journey reel by itself to the brand's own YouTube channel as a Short, going live at the
+// post's YouTube slot. The channel is connected separately from the children's channel; the other
 // platforms are posted by hand.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -10,7 +10,6 @@ import {
   journeyPublishAt,
   journeyYoutubeSnippet,
   loadConfig,
-  platformPostTimes,
   updateJourneyPost,
   withPlatformPosted,
   JOURNEY_PLATFORM_LABEL,
@@ -52,13 +51,13 @@ function readyReel(id: string): { post: JourneyPost & { script: NonNullable<Jour
   return { post: post as JourneyPost & { script: NonNullable<JourneyPost['script']> }, file };
 }
 
-/** Upload the reel as a Short to the tasnie.journey channel, scheduled at YouTube's time of the post's day when still ahead. */
+/** Upload the reel as a Short to the tasnie.journey channel, scheduled at the post's slot when still ahead. */
 export async function uploadJourneyToYoutube(id: string, deps: JourneyPublishDeps = defaultDeps): Promise<JourneyUpload> {
   const { post, file } = readyReel(id);
   const youtube = deps.youtube();
   const channel = (await youtube.channels.list({ part: ['snippet'], mine: true })).data.items?.[0]?.snippet?.title ?? 'channel tidak dikenal';
   const cfg = loadConfig();
-  const publishAt = journeyPublishAt(platformPostTimes(post.scheduledFor, cfg.journeySchedule).youtube, cfg.timeZone, deps.now().toISOString());
+  const publishAt = journeyPublishAt(post.scheduledFor, cfg.timeZone, deps.now().toISOString());
   const snippet = journeyYoutubeSnippet(post.script, post.captions?.youtube);
   const res = await youtube.videos.insert({
     part: ['snippet', 'status'],

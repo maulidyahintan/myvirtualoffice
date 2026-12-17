@@ -46,8 +46,8 @@ function fakes() {
 beforeEach(() => savePost());
 
 describe('publishJourney to YouTube', () => {
-  it("schedules a Short on the journey channel at YouTube's time of the post's day, not for kids, with the AI voice disclosed", async () => {
-    savePost({ scheduledFor: '2026-12-18T19:30' });
+  it("schedules a Short on the journey channel at the post's slot, not for kids, with the AI voice disclosed", async () => {
+    savePost({ scheduledFor: '2026-12-18T16:00' });
     const { deps, insert } = fakes();
 
     const upload = await publishJourney(ID, 'youtube', deps);

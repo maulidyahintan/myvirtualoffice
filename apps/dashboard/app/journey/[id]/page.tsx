@@ -19,8 +19,11 @@ import {
   journeyScriptProblems,
   lastDriveProblem,
   postCaption,
-  platformPostTimes,
-  JOURNEY_PLATFORM_TIME_REASON,
+  JOURNEY_POSTING_HINT,
+  approvalSlot,
+  journeyPostTimes,
+  isoToLocal,
+  listJourneyPosts,
   type JourneyBeatKind,
   type JourneyPlatform,
   type JourneyPost,
@@ -41,7 +44,6 @@ import {
   retryJourney,
   reviseJourneyScript,
   saveJourneyPosted,
-  scheduleJourney,
   uploadJourneyDrive,
   writeJourneyIdea,
   uploadJourneyTo,
@@ -183,7 +185,7 @@ function MediaView({ post }: { post: JourneyPost }) {
 }
 
 /** One platform's ready-to-paste caption, with its posting time, copy buttons, the upload link and the "posted" mark. */
-function PlatformPanel({ post, platform, postAt }: { post: JourneyPost; platform: JourneyPlatform; postAt?: string }) {
+function PlatformPanel({ post, platform }: { post: JourneyPost; platform: JourneyPlatform }) {
   const caption = postCaption(post, platform);
   if (!caption) return null;
   const problems = captionProblems(platform, caption);
@@ -203,11 +205,7 @@ function PlatformPanel({ post, platform, postAt }: { post: JourneyPost; platform
           </a>
         )}
       </div>
-      {postAt && !posted ? (
-        <span className="kecil">
-          🕒 {auto ? 'Tayang' : 'Posting'}: <b>{shortWhen(postAt)}</b> <span className="muted">· {JOURNEY_PLATFORM_TIME_REASON[platform]}</span>
-        </span>
-      ) : null}
+      {posted ? null : <span className="kecil muted">🕒 {JOURNEY_POSTING_HINT[platform]}</span>}
       {post.captions?.[platform] ? null : <span className="kecil muted">Caption umum (belum ditulis khusus untuk {JOURNEY_PLATFORM_LABEL[platform]}).</span>}
       {problems.length ? <p className="kecil peringatan" style={{ margin: 0 }}>⚠️ {problems.join('; ')}</p> : null}
       {caption.title ? (
@@ -334,19 +332,18 @@ function DrivePanel({ post, connected, uploading }: { post: JourneyPost; connect
   );
 }
 
-function ScheduleForm({ post }: { post: JourneyPost }) {
+/** The YouTube slot the reel goes live at: held once approved, else the nearest free one it would get now. */
+function YoutubeSlot({ post, slot }: { post: JourneyPost; slot?: string }) {
+  if (!slot) return null;
+  const held = post.status === 'ready' || post.status === 'posted';
   return (
-    <form action={scheduleJourney} className="panel row" style={{ gap: 8, alignItems: 'center' }}>
-      <IdField id={post.id} />
-      <b>📅 Jadwal tayang</b>
-      <input type="datetime-local" name="jadwal" defaultValue={post.scheduledFor ?? ''} />
-      <SubmitButton className="sekunder" teksProses="Menyimpan…">
-        Simpan jadwal
-      </SubmitButton>
-      <Link href="/journey/jadwal" className="kecil">
-        Lihat kalender →
-      </Link>
-    </form>
+    <div className="panel row kecil" style={{ gap: 8, alignItems: 'center' }}>
+      <span>
+        📅 {held ? 'Tayang di YouTube' : 'Kalau disetujui sekarang, tayang di YouTube'}: <b>{shortWhen(slot)}</b>
+        {held ? null : <span className="muted"> (slot kosong terdekat)</span>}
+      </span>
+      <Link href="/journey/jadwal">Lihat kalender →</Link>
+    </div>
   );
 }
 
@@ -430,6 +427,14 @@ function OwnerActions({ post, busy }: { post: JourneyPost; busy: boolean }) {
   }
 }
 
+/** The post's YouTube slot: the one it holds once approved, else the one approving it now would give. */
+function youtubeSlot(post: JourneyPost): string | undefined {
+  if (post.status === 'ready' || post.status === 'posted') return post.scheduledFor;
+  const cfg = loadConfig();
+  const now = isoToLocal(new Date().toISOString(), cfg.timeZone).slice(0, 16);
+  return approvalSlot(post, listJourneyPosts(), journeyPostTimes(cfg.journeySchedule?.times), now);
+}
+
 export default async function JourneyPostPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
   const post = getJourneyPost(id);
@@ -441,7 +446,7 @@ export default async function JourneyPostPage({ params }: { params: Promise<{ id
   const canRevise = !busy && ['needs_script_approval', 'needs_review', 'failed'].includes(post.status);
   const showPlatforms = post.status === 'ready' || post.status === 'posted';
   const showSchedule = showPlatforms || post.status === 'needs_review';
-  const postTimes = platformPostTimes(post.scheduledFor, loadConfig().journeySchedule);
+  const slot = youtubeSlot(post);
   return (
     <div className="stack">
       <AutoRefresh aktif={busy || uploading || publishing} detik={AUTO_REFRESH_SECONDS} />
@@ -465,7 +470,7 @@ export default async function JourneyPostPage({ params }: { params: Promise<{ id
         </div>
       ) : null}
       <OwnerActions post={post} busy={busy} />
-      {showSchedule ? <ScheduleForm post={post} /> : null}
+      {showSchedule ? <YoutubeSlot post={post} slot={slot} /> : null}
       {showPlatforms ? <DrivePanel post={post} connected={driveConnected} uploading={uploading} /> : null}
       <MediaView post={post} />
       {showPlatforms ? <UploadChecklist post={post} /> : null}
@@ -473,7 +478,7 @@ export default async function JourneyPostPage({ params }: { params: Promise<{ id
         <div className="stack" style={{ gap: 8 }}>
           <CaptionRewrite post={post} busy={busy} />
           {JOURNEY_PLATFORMS.map((platform) => (
-            <PlatformPanel key={platform} post={post} platform={platform} postAt={postTimes[platform]} />
+            <PlatformPanel key={platform} post={post} platform={platform} />
           ))}
         </div>
       ) : null}

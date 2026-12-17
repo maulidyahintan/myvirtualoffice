@@ -104,6 +104,18 @@ export const JOURNEY_PLATFORM_LABEL: Record<JourneyPlatform, string> = {
   threads: 'Threads',
 };
 
+/**
+ * When each platform's audience scrolls most (WIB), shown as a suggestion: YouTube goes live by itself at the post's
+ * slot; the others are posted whenever the owner likes and ticked.
+ */
+export const JOURNEY_POSTING_HINT: Record<JourneyPlatform, string> = {
+  youtube: 'Tayang otomatis di slot YouTube-nya.',
+  facebook: 'Ramai sekitar 12.00–13.00 dan selepas Isya; penontonnya lebih dewasa.',
+  instagram: 'Puncak Reels sekitar 19.00–21.00, selepas Maghrib–Isya.',
+  tiktok: 'Jam tersibuk sekitar 19.00–22.00.',
+  threads: 'Renungan teks paling banyak dibalas sekitar 21.00–22.00 dan setelah Subuh.',
+};
+
 /** Where the owner posts by hand on each platform. */
 export const JOURNEY_UPLOAD_URL: Record<JourneyPlatform, string> = {
   instagram: 'https://www.instagram.com/',
