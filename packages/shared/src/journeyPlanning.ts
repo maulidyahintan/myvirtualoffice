@@ -9,6 +9,7 @@ import {
   type JourneyPlatform,
   type JourneyPost,
   type JourneyStatus,
+  type JourneyUpload,
 } from './journey.ts';
 
 /** When journey posts go out by default: the evening, when adults scroll after work and maghrib. */
@@ -71,23 +72,34 @@ export function approvalSlot(
 const WEB_LINK = /^https?:\/\/\S+$/;
 
 /**
- * The posted record after the owner ticked the platforms it is uploaded on: ticked ones keep their first time (new
- * ones get `nowIso`) and take the link typed for them, else keep the old one; unticked ones are removed. Also
- * returns the status it leads to.
+ * Uploads after the owner ticked where something is posted: ticked platforms keep their first time (new ones get
+ * `nowIso`) and take the link typed for them, else keep the old one; unticked ones are removed.
  */
+export function tickedUploads<P extends string>(
+  platforms: readonly P[],
+  previous: Partial<Record<P, JourneyUpload>> | undefined,
+  ticked: readonly string[],
+  nowIso: string,
+  links: Partial<Record<string, string>> = {},
+): Partial<Record<P, JourneyUpload>> {
+  const uploads: Partial<Record<P, JourneyUpload>> = {};
+  for (const platform of platforms) {
+    if (!ticked.includes(platform)) continue;
+    const link = links[platform]?.trim();
+    const url = link && WEB_LINK.test(link) ? link : previous?.[platform]?.url;
+    uploads[platform] = { at: previous?.[platform]?.at ?? nowIso, ...(url ? { url } : {}) };
+  }
+  return uploads;
+}
+
+/** The reel's posted record after the owner ticked its platforms (see tickedUploads), and the status it leads to. */
 export function postedChecklist(
   previous: JourneyPost['posted'],
   ticked: readonly string[],
   nowIso: string,
   links: Partial<Record<string, string>> = {},
 ): { posted: NonNullable<JourneyPost['posted']>; status: JourneyStatus } {
-  const posted: NonNullable<JourneyPost['posted']> = {};
-  for (const platform of JOURNEY_PLATFORMS) {
-    if (!ticked.includes(platform)) continue;
-    const link = links[platform]?.trim();
-    const url = link && WEB_LINK.test(link) ? link : previous?.[platform]?.url;
-    posted[platform] = { at: previous?.[platform]?.at ?? nowIso, ...(url ? { url } : {}) };
-  }
+  const posted = tickedUploads(JOURNEY_PLATFORMS, previous, ticked, nowIso, links);
   return { posted, status: statusAfterPosting(posted) };
 }
 

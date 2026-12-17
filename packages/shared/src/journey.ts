@@ -98,6 +98,16 @@ export const JOURNEY_BUSY_STATUSES: readonly JourneyStatus[] = ['writing', 'voic
 export const JOURNEY_PLATFORMS = ['instagram', 'tiktok', 'youtube', 'facebook', 'threads'] as const;
 export type JourneyPlatform = (typeof JOURNEY_PLATFORMS)[number];
 
+/** Platforms the carousel is posted on as well, by hand next to the reel. */
+export const JOURNEY_CAROUSEL_PLATFORMS = ['instagram', 'facebook'] as const satisfies readonly JourneyPlatform[];
+export type JourneyCarouselPlatform = (typeof JOURNEY_CAROUSEL_PLATFORMS)[number];
+
+/** A post's upload on one platform: when it was ticked or uploaded, and the link when known. */
+export interface JourneyUpload {
+  at: string;
+  url?: string;
+}
+
 export const JOURNEY_PLATFORM_LABEL: Record<JourneyPlatform, string> = {
   instagram: 'Instagram Reels',
   tiktok: 'TikTok',
@@ -235,7 +245,9 @@ export interface JourneyPost {
   scheduledFor?: string;
   /** Files in data/journey/<id>/. */
   files?: { reel?: string; slides?: string[]; carouselZip?: string };
-  posted?: Partial<Record<JourneyPlatform, { at: string; url?: string }>>;
+  posted?: Partial<Record<JourneyPlatform, JourneyUpload>>;
+  /** Where the carousel is posted too; it does not change the status, which follows the reel. */
+  carouselPosted?: Partial<Record<JourneyCarouselPlatform, JourneyUpload>>;
   /** Caption written for each platform's own audience and search (see journey-caption); else derived from the script. */
   captions?: Partial<Record<JourneyPlatform, JourneyPlatformCaption>>;
   /** Where the approved files went in the owner's Google Drive (see journeyDrive.ts). */

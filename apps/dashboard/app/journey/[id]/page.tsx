@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import {
   JOURNEY_BUSY_STATUSES,
   JOURNEY_PLATFORMS,
+  JOURNEY_CAROUSEL_PLATFORMS,
   JOURNEY_PLATFORM_LABEL,
   JOURNEY_STATUS_LABEL,
   JOURNEY_UPLOAD_URL,
@@ -272,7 +273,7 @@ function UploadChecklist({ post }: { post: JourneyPost }) {
     <form action={saveJourneyPosted} className="panel stack" style={{ gap: 8 }}>
       <IdField id={post.id} />
       <div className="row" style={{ justifyContent: 'space-between', gap: 8 }}>
-        <b>Sudah diupload di</b>
+        <b>Reel sudah diupload di</b>
         <JourneyPlatformIcons post={post} />
       </div>
       {JOURNEY_PLATFORMS.map((platform) => (
@@ -281,6 +282,22 @@ function UploadChecklist({ post }: { post: JourneyPost }) {
             <input type="checkbox" name="platform" value={platform} defaultChecked={Boolean(post.posted?.[platform])} /> {JOURNEY_PLATFORM_LABEL[platform]}
           </label>
           <input type="url" name={`url-${platform}`} defaultValue={post.posted?.[platform]?.url ?? ''} placeholder="Tautan postingan (opsional)" style={{ flex: 1, minWidth: 180 }} />
+        </div>
+      ))}
+      <b style={{ marginTop: 6 }}>Carousel sudah diupload di</b>
+      {JOURNEY_CAROUSEL_PLATFORMS.map((platform) => (
+        <div key={platform} className="row" style={{ gap: 8 }}>
+          <label className="row" style={{ gap: 6, minWidth: 170 }}>
+            <input type="checkbox" name="carousel" value={platform} defaultChecked={Boolean(post.carouselPosted?.[platform])} /> 🖼️{' '}
+            {JOURNEY_PLATFORM_LABEL[platform]}
+          </label>
+          <input
+            type="url"
+            name={`carousel-url-${platform}`}
+            defaultValue={post.carouselPosted?.[platform]?.url ?? ''}
+            placeholder="Tautan carousel (opsional)"
+            style={{ flex: 1, minWidth: 180 }}
+          />
         </div>
       ))}
       <div>

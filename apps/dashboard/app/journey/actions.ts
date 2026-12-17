@@ -30,6 +30,8 @@ import {
   approvalSlot,
   paths,
   postedChecklist,
+  tickedUploads,
+  JOURNEY_CAROUSEL_PLATFORMS,
   saveConfig,
   setJourneyStatus,
   updateJourneyPost,
@@ -208,11 +210,16 @@ export async function saveJourneyPosted(form: FormData) {
   if (!post || (post.status !== 'ready' && post.status !== 'posted')) return;
   const ticked = form.getAll('platform').map(String);
   const links = Object.fromEntries(JOURNEY_PLATFORMS.map((p) => [p, text(form, `url-${p}`)]));
-  const { posted, status } = postedChecklist(post.posted, ticked, new Date().toISOString(), links);
+  const now = new Date().toISOString();
+  const { posted, status } = postedChecklist(post.posted, ticked, now, links);
+  const carouselLinks = Object.fromEntries(JOURNEY_CAROUSEL_PLATFORMS.map((p) => [p, text(form, `carousel-url-${p}`)]));
+  const carouselPosted = tickedUploads(JOURNEY_CAROUSEL_PLATFORMS, post.carouselPosted, form.getAll('carousel').map(String), now, carouselLinks);
   updateJourneyPost(post.id, (p) => {
     p.posted = posted;
+    p.carouselPosted = carouselPosted;
     p.status = status;
-    p.log.push({ time: new Date().toISOString(), by: 'pemilik', message: `Sudah diupload: ${Object.keys(posted).join(', ') || 'belum ada'}` });
+    const carousels = Object.keys(carouselPosted).join(', ') || 'belum ada';
+    p.log.push({ time: now, by: 'pemilik', message: `Sudah diupload: reel ${Object.keys(posted).join(', ') || 'belum ada'}; carousel ${carousels}` });
   });
   refresh(post.id);
 }

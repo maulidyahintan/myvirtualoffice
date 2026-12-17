@@ -13,6 +13,7 @@ import {
   approvalSlot,
   nextJourneySlot,
   postedChecklist,
+  tickedUploads,
   postedOn,
   postsByDate,
   shiftMonth,
@@ -72,6 +73,20 @@ describe('nextJourneySlot', () => {
     const posts = [post('a', { scheduledFor: '2026-12-16T19:30' }), post('b', { scheduledFor: '2026-12-17T07:00', status: 'rejected' }), post('c', { scheduledFor: '2026-12-17T07:00' })];
     expect(nextJourneySlot(posts, times, '2026-12-16T12:00')).toBe('2026-12-17T19:30');
     expect(nextJourneySlot(posts, times, '2026-12-16T12:00', 'a')).toBe('2026-12-16T19:30');
+  });
+});
+
+describe('tickedUploads', () => {
+  it('records the carousel on the ticked platforms only, keeping the first time and an earlier link', () => {
+    const previous = { instagram: { at: 'pertama', url: 'https://ig/p/1' } };
+    expect(tickedUploads(['instagram', 'facebook'], previous, ['instagram', 'facebook', 'tiktok'], 'sekarang', { facebook: 'https://fb.com/p/2' })).toEqual({
+      instagram: { at: 'pertama', url: 'https://ig/p/1' },
+      facebook: { at: 'sekarang', url: 'https://fb.com/p/2' },
+    });
+  });
+
+  it('drops a platform that is no longer ticked', () => {
+    expect(tickedUploads(['instagram', 'facebook'], { facebook: { at: 'x' } }, [], 'now')).toEqual({});
   });
 });
 
