@@ -1,8 +1,8 @@
 {
   "id": "journey-kenapa-harus-pusing-memeikirkan-harus-be-864b",
-  "status": "needs_review",
+  "status": "ready",
   "created": "2026-12-17T00:45:17.435Z",
-  "updated": "2026-12-17T10:20:06.372Z",
+  "updated": "2026-12-17T10:31:17.441Z",
   "idea": {
     "theme": "kenapa harus pusing memeikirkan harus berbuat apa? bagaimana besok ?",
     "feeling": "kita manusia bingung banget harus bagaimana agar bagaimana, besok gimana nanti bagaimana, semuanya pusing difikirin",
@@ -104,9 +104,28 @@
       "time": "2026-12-17T10:20:06.372Z",
       "by": "video-creator",
       "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-17T10:24:46.507Z",
+      "by": "pemilik",
+      "message": "Disetujui; dijadwalkan 2026-12-18 11:00. YouTube diupload otomatis; platform lain diposting manual lalu dicentang"
+    },
+    {
+      "time": "2026-12-17T10:25:14.523Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-18T09:00:00.000Z: https://www.youtube.com/shorts/4R9zQTJmcw4"
+    },
+    {
+      "time": "2026-12-17T10:25:21.265Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (9 file)"
+    },
+    {
+      "time": "2026-12-17T10:31:17.440Z",
+      "by": "youtube",
+      "message": "Jadwal tayang YouTube dipindah ke slotnya: 2026-12-18 11:00 WIB"
     }
   ],
-  "note": "Reel & carousel siap ditonton",
   "script": {
     "title": "Pusing Mikirin Besok? Belajar Tenang dari Lebah (QS. An-Nahl: 68–69)",
     "beats": [
@@ -301,5 +320,28 @@
       "slide-07.jpg"
     ],
     "carouselZip": "carousel.zip"
+  },
+  "scheduledFor": "2026-12-18T11:00",
+  "posted": {
+    "youtube": {
+      "at": "2026-12-17T10:25:14.523Z",
+      "url": "https://www.youtube.com/shorts/4R9zQTJmcw4"
+    }
+  },
+  "drive": {
+    "folderId": "1qn5pt2-hSPqpPDvNsHGpD9GeVEnVl0qT",
+    "url": "https://drive.google.com/drive/folders/1qn5pt2-hSPqpPDvNsHGpD9GeVEnVl0qT",
+    "uploadedAt": "2026-12-17T10:25:21.264Z",
+    "files": {
+      "reel.mp4": "1X_mZOnEdbjEOTUcsV2EKUYp_hr__zv3v",
+      "slide-01.jpg": "1f0CQJsIegwR7kIX6sqXtNK7f4f8B47dC",
+      "slide-02.jpg": "11370I5h7Mtc2ub9sYPF8Fj1gmWhfmbOq",
+      "slide-03.jpg": "1IIbObuR_DjUODYzA_5mPBnvgSnlNvDqV",
+      "slide-04.jpg": "1QvMastShOQoE3t3SulJu4I8mejeicsm3",
+      "slide-05.jpg": "1fgiIiuaw9X2TdVWXVXSRCHI6OPTo_Yps",
+      "slide-06.jpg": "1R6Lq0wXIZIMEFxvjrrxmxgi9rtzYBymt",
+      "slide-07.jpg": "1_A6Yi-suempBLR2BLn442yA_d2XUQcQs",
+      "caption.txt": "1qXzMNPDt3cul6NEzQpV68C79gCP5X40W"
+    }
   }
 }

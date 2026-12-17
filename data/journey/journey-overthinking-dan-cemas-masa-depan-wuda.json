@@ -2,7 +2,7 @@
   "id": "journey-overthinking-dan-cemas-masa-depan-wuda",
   "status": "ready",
   "created": "2026-12-16T13:52:37.822Z",
-  "updated": "2026-12-17T10:17:33.972Z",
+  "updated": "2026-12-17T10:31:17.441Z",
   "idea": {
     "theme": "overthinking dan cemas masa depan",
     "feeling": "tiap malam berfikir bagaimana cara mendapatkan uang, bagaimana masa depan keluarga, bagaimana caranya mendapatkan ini itu banyak sekali pikiran dunia",
@@ -149,6 +149,11 @@
       "time": "2026-12-17T10:17:33.972Z",
       "by": "drive",
       "message": "Diunggah ke Google Drive (9 file)"
+    },
+    {
+      "time": "2026-12-17T10:31:17.440Z",
+      "by": "youtube",
+      "message": "Sudah tayang di YouTube sejak 2026-12-17 17:17 WIB (jadwal 18:15 dicatat ulang ke jam tayang sebenarnya)"
     }
   ],
   "script": {
@@ -313,7 +318,7 @@
     ],
     "carouselZip": "carousel.zip"
   },
-  "scheduledFor": "2026-12-17T18:15",
+  "scheduledFor": "2026-12-17T17:17",
   "posted": {
     "youtube": {
       "at": "2026-12-17T10:17:08.459Z",
