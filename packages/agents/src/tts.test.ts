@@ -8,7 +8,7 @@ process.env.KANTOR_ROOT = root;
 fs.writeFileSync(path.join(root, 'kantor.config.json'), JSON.stringify({ timeZone: 'Asia/Jakarta' }));
 
 const { speak, speakJourney, AiVoiceUnavailable } = await import('./tts.ts');
-const { JOURNEY_VOICE_NAME } = await import('@kantor/shared');
+const { JOURNEY_VOICES } = await import('@kantor/shared');
 
 afterAll(() => fs.rmSync(root, { recursive: true, force: true }));
 
@@ -40,10 +40,16 @@ describe('speakJourney', () => {
 
     const [, init] = fetchMock.mock.calls[0];
     expect(init.headers['x-goog-api-key']).toBe('journey-key');
-    expect(JSON.parse(init.body).generationConfig.speechConfig.voiceConfig.prebuiltVoiceConfig.voiceName).toBe(JOURNEY_VOICE_NAME);
+    expect(JSON.parse(init.body).generationConfig.speechConfig.voiceConfig.prebuiltVoiceConfig.voiceName).toBe(JOURNEY_VOICES.female.name);
     expect(spoken.audio.length).toBe(44 + PCM_BYTES);
     expect(usage('suara-ai-journey.json').requests).toBe(1);
     expect(fs.existsSync(path.join(root, 'data', 'suara-ai.json'))).toBe(false);
+  });
+
+  it("speaks in the man's voice when the post asks for it", async () => {
+    await speakJourney('teks', undefined, 'male');
+    const body = JSON.parse(fetchMock.mock.calls[0][1].body);
+    expect(body.generationConfig.speechConfig.voiceConfig.prebuiltVoiceConfig.voiceName).toBe(JOURNEY_VOICES.male.name);
   });
 
   it('tries the model the owner chose the voice on first', async () => {

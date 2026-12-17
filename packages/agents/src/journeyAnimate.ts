@@ -50,6 +50,7 @@ const FONT_FILES = [
   'plus-jakarta-sans-latin-500-normal.woff2',
   'plus-jakarta-sans-latin-700-normal.woff2',
   'noto-naskh-arabic-arabic-500-normal.woff2',
+  'cormorant-garamond-latin-600-normal.woff2',
   'LICENSE-OFL-1.1.txt',
 ];
 
@@ -97,6 +98,8 @@ export async function beatPhrases(post: JourneyPost, dir: string): Promise<Subti
 export interface AnimatedBeat {
   kind: string;
   narration: string;
+  /** Big on-screen words; the hook's is drawn as the title from the first frame. */
+  onScreen: string;
   arabic: string | null;
   source: string | null;
   voice: number;
@@ -111,6 +114,7 @@ export function animatedBeats(post: JourneyPost, phrases: readonly SubtitlePhras
   return beats.map((beat, i) => ({
     kind: beat.kind,
     narration: beat.narration,
+    onScreen: beat.onScreen,
     arabic: beat.arabic ?? null,
     source: beat.source ?? null,
     voice: post.audioSeconds?.[i] ?? 0,

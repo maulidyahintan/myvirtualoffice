@@ -22,8 +22,11 @@ menggambar **objek metafora** tiap beat.
 
 ## Tata letak kanvas 1080×1920
 - y 0–200: kosong (area antarmuka aplikasi).
-- Beat `verse`: ayat dan sumber di y ±220–520. Gambar di bawahnya (y 560–1260). Untuk beat lain, gambar boleh di
-  y 300–1260.
+- Beat `verse`: ayat dan sumber di y ±220–520. Gambar di bawahnya (y 560–1260).
+- Beat `hook` (beat pertama): y 220–520 berisi **judul hook besar** yang digambar sendiri oleh `lib.js` sejak
+  frame pertama, jadi gambarnya di y 560–1260. Gambar ini sudah setengah jadi di frame pertama (adegannya
+  dimulai ±0,8 detik lebih awal), jadi buat bentuk utamanya muncul dalam 1 detik pertama, bukan di akhir.
+- Untuk beat lain, gambar boleh di y 300–1260.
 - y 1270–1315: watermark @tasnie.journey (digambar sendiri oleh `lib.js`), **jangan digambari**.
 - y 1330–1700: **subtitle, jangan digambari**. Di beat `cta`, y 1560–1800 berisi daftar
   media sosial, jadi gambarnya cukup sampai y 1260.

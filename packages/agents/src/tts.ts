@@ -5,7 +5,8 @@ import {
   AI_VOICE_KEY_ENV,
   AI_VOICE_MODELS,
   aiVoiceKeys,
-  JOURNEY_AI_VOICE,
+  DEFAULT_JOURNEY_VOICE,
+  JOURNEY_VOICES,
   JOURNEY_AI_VOICE_MODELS,
   aiVoiceFor,
   aiVoicePrompt,
@@ -17,6 +18,7 @@ import {
   saveAiVoiceUsage,
   type AiVoiceAccount,
   type AiVoiceKey,
+  type JourneyVoiceGender,
   type Speaker,
 } from '@kantor/shared';
 
@@ -98,9 +100,10 @@ export async function speak(text: string, speaker: Speaker, episodeModel?: strin
   return speakAs(text, voice, { episodeModel, tone, account: 'channel' });
 }
 
-/** One tasnie.journey beat in its calm adult voice, on the journey's own key and quota. */
-export async function speakJourney(text: string, postModel?: string): Promise<SpokenVoice> {
-  return speakAs(text, JOURNEY_AI_VOICE, { episodeModel: postModel, account: 'journey', models: JOURNEY_AI_VOICE_MODELS });
+/** One tasnie.journey beat in the post's calm adult voice (a woman's or a man's), on the journey's own key and quota. */
+export async function speakJourney(text: string, postModel?: string, gender: JourneyVoiceGender = DEFAULT_JOURNEY_VOICE): Promise<SpokenVoice> {
+  const { name, style } = JOURNEY_VOICES[gender];
+  return speakAs(text, { voiceFor: () => name, style }, { episodeModel: postModel, account: 'journey', models: JOURNEY_AI_VOICE_MODELS });
 }
 
 /**

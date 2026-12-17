@@ -9,11 +9,14 @@ const font = (family: string, file: string, weight: string, style = 'normal') =>
 font('Lora', 'lora-latin-500-normal.woff2', '500');
 font('Lora', 'lora-latin-500-italic.woff2', '500', 'italic');
 font('Lora', 'lora-latin-700-normal.woff2', '700');
+font('Cormorant Garamond', 'cormorant-garamond-latin-600-normal.woff2', '600');
 font('Plus Jakarta Sans', 'plus-jakarta-sans-latin-500-normal.woff2', '500');
 font('Plus Jakarta Sans', 'plus-jakarta-sans-latin-700-normal.woff2', '700');
 
 export const journeySerif = 'Lora, serif';
 export const journeySans = '"Plus Jakarta Sans", sans-serif';
+/** The display serif of the brand (logo, banners, the hook title). */
+export const journeyDisplay = '"Cormorant Garamond", serif';
 
 export const journeyColors = {
   night: '#1B2140',

@@ -22,10 +22,10 @@ const words = (n: number) => Array.from({ length: n }, (_, i) => `kata${i}`).joi
 const goodScript = () => ({
   title: 'Saat kamu lelah',
   beats: [
-    { kind: 'hook', narration: words(25), onScreen: 'Kalau hari ini kamu capek…' },
-    { kind: 'verse', narration: words(40), onScreen: 'Maryam pun pernah begitu', arabic: 'يَا لَيْتَنِي', source: 'QS. Maryam: 23' },
+    { kind: 'hook', narration: 'Kalau kamu capek sama dunia, ini untukmu. Dengar sebentar, ya.', onScreen: 'Kalau hari ini kamu capek…' },
+    { kind: 'verse', narration: words(50), onScreen: 'Maryam pun pernah begitu', arabic: 'يَا لَيْتَنِي', source: 'QS. Maryam: 23' },
     { kind: 'step', narration: words(30), onScreen: 'Satu langkah kecil' },
-    { kind: 'cta', narration: words(25), onScreen: 'Kirim ke sahabatmu' },
+    { kind: 'cta', narration: words(25), onScreen: 'Serahkan semuanya kepada Allah' },
   ],
   evidences: [{ text: 'Kisah Maryam', source: 'QS. Maryam: 23–26' }],
   slides: [
@@ -37,6 +37,7 @@ const goodScript = () => ({
   caption: 'Untuk kamu yang sedang lelah.',
   hashtags: ['renungan', 'pengingatdiri', 'kisahmaryam', 'ujianhidup', 'muslimah'],
   shortTitle: 'Saat kamu lelah pura-pura kuat',
+  voice: 'female' as const,
 });
 
 const approved = { decision: 'approved', shariaScore: 9, shareScore: 8, notes: [] };

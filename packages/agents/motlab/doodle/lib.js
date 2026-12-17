@@ -157,6 +157,7 @@ const fonts = [
   ['Lora', 'lora-latin-500-normal', '500', 'normal'], ['Lora', 'lora-latin-700-normal', '700', 'normal'],
   ['Jakarta', 'plus-jakarta-sans-latin-700-normal', '700', 'normal'], ['Jakarta', 'plus-jakarta-sans-latin-500-normal', '500', 'normal'],
   ['Naskh', 'noto-naskh-arabic-arabic-500-normal', '500', 'normal'],
+  ['Cormorant', 'cormorant-garamond-latin-600-normal', '600', 'normal'],
 ];
 
 /**
@@ -199,6 +200,35 @@ function socials(g, alpha, top, scale = 1) {
   g.restore();
 }
 
+/**
+ * The hook's words as a big title from the very first frame, so someone scrolling past with the sound off still
+ * reads why to stay; it fades out as the hook ends.
+ */
+const HOOK_TITLE = { top: 250, bottom: 520, size: 92, minSize: 64, lineHeight: 1.12, width: 920, fadeSeconds: 0.4 };
+function hookTitle(g, t, beat) {
+  const words = (beat.onScreen || '').split(/\s+/).filter(Boolean);
+  if (!words.length) return;
+  let size = HOOK_TITLE.size, lines;
+  // shrink until the title fits its band
+  for (;;) {
+    g.font = `600 ${size}px Cormorant`;
+    lines = wrap(g, words, HOOK_TITLE.width);
+    if (lines.length * size * HOOK_TITLE.lineHeight <= HOOK_TITLE.bottom - HOOK_TITLE.top || size <= HOOK_TITLE.minSize) break;
+    size -= 4;
+  }
+  const step = size * HOOK_TITLE.lineHeight;
+  const top = (HOOK_TITLE.top + HOOK_TITLE.bottom) / 2 - (lines.length * step) / 2 + size * 0.8;
+  g.save();
+  g.globalAlpha = 1 - prog(t, beat.total - HOOK_TITLE.fadeSeconds, beat.total);
+  g.textAlign = 'center'; g.fillStyle = C.cream;
+  g.shadowColor = 'rgba(16,18,38,0.55)'; g.shadowBlur = 18;
+  lines.forEach((l, i) => g.fillText(l.join(' '), W / 2, top + i * step));
+  g.restore();
+}
+
+/** The hook's picture starts this far in, so the first frame already shows it half drawn instead of an empty sky. */
+const HOOK_HEAD_START_SECONDS = 0.8;
+
 /** Wire scene `index` to the page contract; `draw(g, t, beat)` paints its picture over the sky. */
 export function run(index, draw) {
   const beat = BEATS[index];
@@ -213,9 +243,11 @@ export function run(index, draw) {
     g.setTransform(SCALE, 0, 0, SCALE, 0, 0);
     const global = offsets[index] + t;
     sky(g, global / VIDEO_TOTAL, global);
-    const fadeIn = outCubic(prog(t, 0, 0.35));
+    const isHook = index === 0 && beat.kind === 'hook';
+    const fadeIn = isHook ? 1 : outCubic(prog(t, 0, 0.35));
     const fadeOut = index === BEATS.length - 1 ? 1 : 1 - prog(t, beat.total - 0.3, beat.total);
-    g.save(); g.globalAlpha = fadeIn * fadeOut; draw(g, t, beat); g.restore();
+    g.save(); g.globalAlpha = fadeIn * fadeOut; draw(g, isHook ? t + HOOK_HEAD_START_SECONDS : t, beat); g.restore();
+    if (isHook) hookTitle(g, t, beat);
     g.save(); g.globalAlpha = fadeOut; subtitle(g, t, beat); g.restore();
     g.fillStyle = C.gold; g.globalAlpha = 0.85; g.fillRect(0, 0, (W * global) / VIDEO_TOTAL, 6); g.globalAlpha = 1;
     if (beat.kind === 'cta') socials(g, outCubic(prog(t, 0.4, 1.2)), 1580);

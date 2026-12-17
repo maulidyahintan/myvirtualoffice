@@ -25,8 +25,14 @@ export function journeySocialLines(socials: readonly { platform: string; name: s
   return lines.map((l) => ({ platforms: l.platforms.join(' · '), name: l.name }));
 }
 
-/** Gemini voice of tasnie.journey, chosen by the owner from samples (gentle; it exists on both free models). */
-export const JOURNEY_VOICE_NAME = 'Vindemiatrix';
+/** Who narrates a post: chosen per post by the writer to fit the material. */
+export const JOURNEY_VOICE_GENDERS = ['female', 'male'] as const;
+export type JourneyVoiceGender = (typeof JOURNEY_VOICE_GENDERS)[number];
+
+export const JOURNEY_VOICE_LABEL: Record<JourneyVoiceGender, string> = { female: 'Perempuan', male: 'Laki-laki' };
+
+/** A post written before voices could differ keeps the woman's voice it was made with. */
+export const DEFAULT_JOURNEY_VOICE: JourneyVoiceGender = 'female';
 
 /**
  * The free Gemini models for journey voices, preferred first: the owner chose the voice as the older model speaks
@@ -34,16 +40,28 @@ export const JOURNEY_VOICE_NAME = 'Vindemiatrix';
  */
 export const JOURNEY_AI_VOICE_MODELS = ['gemini-2.5-flash-preview-tts', 'gemini-3.1-flash-tts-preview'] as const;
 
+const JOURNEY_PACE =
+  'Tempo natural seperti orang bercerita, tidak terburu-buru tapi juga tidak lambat, jeda singkat di koma dan titik, tanpa nada menggurui';
+
 /**
- * The calm adult woman's voice of every journey post: natural storytelling pace (about two words a second), not
- * the slow pace of the children's channel, so a reflection fits in about a minute without sounding rushed.
+ * The calm adult voices of tasnie.journey (Gemini voices that exist on both free models), at a natural
+ * storytelling pace (about two words a second), not the slow pace of the children's channel.
  */
-export const JOURNEY_AI_VOICE = {
-  voiceFor: (): string => JOURNEY_VOICE_NAME,
-  style:
-    'Bacakan seperti seorang perempuan dewasa yang tenang dan hangat, seperti sahabat yang sedang menguatkan temannya. ' +
-    'Tempo natural seperti orang bercerita, tidak terburu-buru tapi juga tidak lambat, jeda singkat di koma dan titik, tanpa nada menggurui',
+export const JOURNEY_VOICES: Record<JourneyVoiceGender, { name: string; style: string }> = {
+  female: {
+    name: 'Vindemiatrix',
+    style: `Bacakan seperti seorang perempuan dewasa yang tenang dan hangat, seperti sahabat yang sedang menguatkan temannya. ${JOURNEY_PACE}`,
+  },
+  male: {
+    name: 'Iapetus',
+    style: `Bacakan seperti seorang laki-laki dewasa yang tenang, hangat, dan teduh, seperti kakak yang sedang menguatkan adiknya. ${JOURNEY_PACE}`,
+  },
 };
+
+/** The voice of a post: its own choice, or the woman's voice for a post from before the choice existed. */
+export function journeyVoiceGender(script: Pick<JourneyScript, 'voice'> | undefined): JourneyVoiceGender {
+  return script?.voice ?? DEFAULT_JOURNEY_VOICE;
+}
 
 export const JOURNEY_STATUSES = [
   'idea',
@@ -134,6 +152,8 @@ export interface JourneyScript {
   hashtags: string[];
   /** Short title for YouTube Shorts. */
   shortTitle: string;
+  /** Who narrates it; absent on posts written before voices could differ (then the woman's voice). */
+  voice?: JourneyVoiceGender;
 }
 
 export interface JourneyReview {
@@ -277,12 +297,16 @@ export function captionProblems(platform: JourneyPlatform, caption: PlatformCapt
 
 // ---------------------------------------------------------------- script checks
 
-/** Reel length the format aims for: long enough for one story, short enough to watch to the end. */
-export const JOURNEY_REEL_SECONDS = { min: 30, max: 90 } as const;
+/** Reel length the format allows: long enough for one story, short enough to watch to the end (aim for 40–65 s). */
+export const JOURNEY_REEL_SECONDS = { min: 30, max: 75 } as const;
 /** The journey voice speaks about two words a second (measured on the chosen voice); used to estimate the reel length before voicing. */
 export const JOURNEY_WORDS_PER_SECOND = 2;
 export const JOURNEY_SLIDES = { min: 4, max: 10 } as const;
 const MAX_ON_SCREEN_WORDS = 14;
+/** The hook is heard in the first seconds: at most about eight seconds of voice. */
+export const JOURNEY_HOOK_MAX_WORDS = 16;
+/** Its first sentence lands in about three seconds: the feeling, and why to keep watching. */
+export const JOURNEY_HOOK_FIRST_SENTENCE_MAX_WORDS = 10;
 
 const wordCount = (text: string) => text.split(/\s+/).filter(Boolean).length;
 
@@ -292,11 +316,29 @@ export function estimatedReelSeconds(beats: readonly Pick<JourneyBeat, 'narratio
   return Math.round(words / JOURNEY_WORDS_PER_SECOND);
 }
 
+/** The first sentence of a narration: up to the first full stop, question or exclamation mark, or ellipsis. */
+export function firstSentence(text: string): string {
+  return text.trim().split(/(?<=[.?!…])\s+/)[0] ?? '';
+}
+
+/** What makes the hook too slow to hold someone who is scrolling (empty when it is quick enough). */
+export function hookProblems(hook: Pick<JourneyBeat, 'narration' | 'onScreen'> | undefined): string[] {
+  if (!hook) return [];
+  const problems: string[] = [];
+  if (wordCount(hook.narration) > JOURNEY_HOOK_MAX_WORDS) problems.push(`Hook terlalu panjang (maks ${JOURNEY_HOOK_MAX_WORDS} kata, ±8 detik)`);
+  if (wordCount(firstSentence(hook.narration)) > JOURNEY_HOOK_FIRST_SENTENCE_MAX_WORDS) {
+    problems.push(`Kalimat pertama hook maks ${JOURNEY_HOOK_FIRST_SENTENCE_MAX_WORDS} kata: sebut perasaannya dan alasan untuk terus menonton`);
+  }
+  if (!hook.onScreen.trim()) problems.push('Hook wajib punya teks layar (judul besar di detik pertama)');
+  return problems;
+}
+
 /** What breaks the format (empty when the script follows it); sent back to the writer as notes. */
 export function journeyScriptProblems(script: JourneyScript): string[] {
   const problems: string[] = [];
   const beats = script.beats;
-  if (beats[0]?.kind !== 'hook') problems.push('Beat pertama harus hook');
+  if (beats[0]?.kind === 'hook') problems.push(...hookProblems(beats[0]));
+  else problems.push('Beat pertama harus hook');
   if (beats.at(-1)?.kind !== 'cta') problems.push('Beat terakhir harus ajakan singkat untuk bertawakal / berserah kepada Allah');
   const seconds = estimatedReelSeconds(beats);
   if (seconds < JOURNEY_REEL_SECONDS.min || seconds > JOURNEY_REEL_SECONDS.max) {

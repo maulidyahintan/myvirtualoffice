@@ -20,8 +20,10 @@ dan terdorong melakukan satu langkah kecil hari ini.
 - Hangat dan penuh harap. Tidak menakut-nakuti, tidak mendramatisasi, tidak melebih-lebihkan.
 
 ## Pola setiap konten (WAJIB)
-1. **Hook (1–2 detik pertama):** sebut perasaan atau keadaan penonton, bukan topiknya.
-   Contoh: "Kalau hari ini kamu capek pura-pura kuat…". Bukan: "Hari ini kita akan membahas sabar".
+1. **Hook (3 detik pertama):** sebut perasaan atau keadaan penonton, bukan topiknya, lalu beri alasan untuk
+   terus menonton. Kalimat pertama maks 10 kata, seluruh hook maks 16 kata, dan teks hook tampil sebagai judul
+   besar sejak frame pertama. Contoh: "Kalau kamu capek pura-pura kuat, ini untukmu." Bukan: "Hari ini kita akan
+   membahas sabar".
 2. **Validasi:** perasaan itu manusiawi. Orang shalih pun pernah merasakannya.
 3. **Satu kisah atau ayat saja**, dengan sumber spesifik. Ceritakan dengan hidup tapi tetap setia pada dalilnya.
 4. **Langkah kecil:** satu hal konkret yang bisa dilakukan hari ini (doa pendek, dzikir, satu kebiasaan).

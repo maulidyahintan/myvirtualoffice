@@ -1,9 +1,9 @@
-// tasnie.journey voices: every beat is spoken by the calm AI voice on the journey's own Gemini key, one WAV per
+// tasnie.journey voices: every beat is spoken by the post's calm AI voice (a woman's or a man's) on the journey's own Gemini key, one WAV per
 // beat in the post's folder. Beats already voiced are kept, so a run stopped by the daily quota simply continues
 // the next day.
 import fs from 'node:fs';
 import path from 'node:path';
-import { getJourneyPost, journeyFilesDir, setJourneyStatus, updateJourneyPost, type JourneyPost } from '@kantor/shared';
+import { getJourneyPost, journeyFilesDir, journeyVoiceGender, setJourneyStatus, updateJourneyPost, type JourneyPost } from '@kantor/shared';
 import { AiVoiceUnavailable, speakJourney, wavSeconds } from './tts.ts';
 
 /** The voice file of one beat (0-based), relative to the post's folder. */
@@ -25,7 +25,7 @@ export async function voiceJourney(id: string): Promise<JourneyPost> {
     if (current.audio?.[i]) continue;
     let spoken;
     try {
-      spoken = await speakJourney(beat.narration, current.voiceModel);
+      spoken = await speakJourney(beat.narration, current.voiceModel, journeyVoiceGender(post.script));
     } catch (error) {
       const reason = error instanceof AiVoiceUnavailable ? error.message : `beat ${i + 1} gagal: ${error instanceof Error ? error.message : String(error)}`;
       return setJourneyStatus(id, 'failed', 'pengisi-suara', `Suara berhenti di beat ${i + 1}: ${reason}`);

@@ -12,7 +12,11 @@ const {
   JOURNEY_SECTIONS,
   JOURNEY_STATUSES,
   JOURNEY_THEMES,
+  JOURNEY_VOICES,
   beatSpans,
+  firstSentence,
+  hookProblems,
+  journeyVoiceGender,
   captionProblems,
   estimatedReelSeconds,
   isDailyJourneyDue,
@@ -42,7 +46,7 @@ function goodScript(): JourneyScript {
   return {
     title: 'Saat kamu lelah pura-pura kuat',
     beats: [
-      { kind: 'hook', narration: words(20), onScreen: 'Kalau hari ini kamu capek pura-pura kuat…' },
+      { kind: 'hook', narration: 'Kalau kamu capek pura-pura kuat, ini untukmu. Dengar sebentar, ya.', onScreen: 'Kalau hari ini kamu capek pura-pura kuat…' },
       { kind: 'feeling', narration: words(25), onScreen: 'Menangis bukan berarti imanmu hilang' },
       { kind: 'verse', narration: words(30), onScreen: 'Maryam pun pernah berkata begitu', arabic: 'يَا لَيْتَنِي مِتُّ قَبْلَ هَٰذَا', source: 'QS. Maryam: 23' },
       { kind: 'step', narration: words(25), onScreen: 'Satu langkah kecil hari ini' },
@@ -55,7 +59,7 @@ function goodScript(): JourneyScript {
       { kind: 'verse', body: 'Maryam pun pernah berkata begitu', arabic: 'يَا لَيْتَنِي', source: 'QS. Maryam: 23' },
       { kind: 'cta', body: 'Mari bertawakal' },
     ],
-    caption: 'Untuk kamu yang sedang lelah. Simpan, lalu kirim ke yang butuh.',
+    caption: 'Untuk kamu yang sedang lelah. Mari serahkan semuanya kepada Allah.',
     hashtags: ['renungan islam', '#PengingatDiri', 'kisahmaryam'],
     shortTitle: 'Saat kamu lelah pura-pura kuat',
   };
@@ -94,7 +98,7 @@ describe('normalizeHashtag', () => {
 describe('platformCaption', () => {
   it('adds the hashtags after the caption', () => {
     const caption = platformCaption('instagram', goodScript());
-    expect(caption.text).toBe('Untuk kamu yang sedang lelah. Simpan, lalu kirim ke yang butuh.\n\n#RenunganIslam #PengingatDiri #Kisahmaryam');
+    expect(caption.text).toBe('Untuk kamu yang sedang lelah. Mari serahkan semuanya kepada Allah.\n\n#RenunganIslam #PengingatDiri #Kisahmaryam');
     expect(caption.title).toBeUndefined();
   });
 
@@ -143,6 +147,48 @@ describe('captionProblems', () => {
 describe('estimatedReelSeconds', () => {
   it('counts about two words a second', () => {
     expect(estimatedReelSeconds([{ narration: words(60) }, { narration: words(40) }])).toBe(50);
+  });
+});
+
+describe('hookProblems', () => {
+  const hook = (narration: string, onScreen = 'Capek banget?') => ({ narration, onScreen });
+
+  it('accepts a quick hook whose first sentence gives the feeling and a reason to stay', () => {
+    expect(hookProblems(hook('Kalau kamu capek sama dunia, ayat ini untukmu. Dengar sebentar, ya.'))).toEqual([]);
+  });
+
+  it('flags a first sentence too long to land in three seconds', () => {
+    expect(hookProblems(hook('Kalau hari ini kamu capek sama dunia, masalah datang terus, dan rasanya nggak ada habisnya.'))).toEqual([
+      'Kalimat pertama hook maks 10 kata: sebut perasaannya dan alasan untuk terus menonton',
+    ]);
+  });
+
+  it('flags a hook longer than about eight seconds', () => {
+    expect(hookProblems(hook(`Capek? ${words(16)}.`))).toContain('Hook terlalu panjang (maks 16 kata, ±8 detik)');
+  });
+
+  it('asks for the big title text on screen', () => {
+    expect(hookProblems(hook('Capek banget? Ini untukmu.', ' '))).toEqual(['Hook wajib punya teks layar (judul besar di detik pertama)']);
+  });
+});
+
+describe('firstSentence', () => {
+  it('ends at a full stop, question mark or ellipsis', () => {
+    expect(firstSentence('Capek banget? Ada kisah untukmu.')).toBe('Capek banget?');
+    expect(firstSentence('Kalau kepalamu penuh… dengar ini.')).toBe('Kalau kepalamu penuh…');
+    expect(firstSentence('Tanpa titik')).toBe('Tanpa titik');
+  });
+});
+
+describe('journeyVoiceGender', () => {
+  it("keeps the woman's voice for a post written before voices could differ", () => {
+    expect(journeyVoiceGender(undefined)).toBe('female');
+    expect(journeyVoiceGender({})).toBe('female');
+  });
+
+  it('uses the voice the post chose', () => {
+    expect(journeyVoiceGender({ voice: 'male' })).toBe('male');
+    expect(JOURNEY_VOICES.male.name).not.toBe(JOURNEY_VOICES.female.name);
   });
 });
 

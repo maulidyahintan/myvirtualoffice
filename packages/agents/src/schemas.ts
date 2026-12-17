@@ -1,6 +1,6 @@
 import { z } from 'zod';
 import { ACTIONS, HELD_ITEMS, EXPRESSIONS, FORMATS, SCENE_TYPES, CHARACTERS, BACKGROUNDS, SCENE_PROPS, MOODS, AGE_GROUPS, MAX_VOICE_TONE_CHARS } from '@kantor/shared/constants';
-import { JOURNEY_BEAT_KINDS, JOURNEY_SLIDES, MAX_JOURNEY_PER_DAY } from '@kantor/shared/journey';
+import { JOURNEY_BEAT_KINDS, JOURNEY_SLIDES, JOURNEY_VOICE_GENDERS, MAX_JOURNEY_PER_DAY } from '@kantor/shared/journey';
 
 /** Ideas asked of the journey research at once: enough for the busiest day setting. */
 const MAX_JOURNEY_IDEAS = MAX_JOURNEY_PER_DAY;
@@ -213,9 +213,10 @@ export const JourneyScriptSchema = z.object({
   beats: z.array(JourneyBeatSchema).min(3).max(10),
   evidences: z.array(z.object({ text: z.string(), source: z.string() })).min(1),
   slides: z.array(JourneySlideSchema).min(JOURNEY_SLIDES.min).max(JOURNEY_SLIDES.max),
-  caption: z.string().describe('caption body without hashtags, ending with the call to save and share'),
+  caption: z.string().describe('caption body without hashtags, ending with a gentle invitation to trust in Allah'),
   hashtags: z.array(z.string()).min(5).max(20).describe('without the # sign'),
   shortTitle: z.string().max(90).describe('YouTube Shorts title, at most 80 characters'),
+  voice: z.enum(JOURNEY_VOICE_GENDERS).describe("narrator: 'female' or 'male', whichever fits the material"),
 });
 
 export const JourneyReviewSchema = z.object({

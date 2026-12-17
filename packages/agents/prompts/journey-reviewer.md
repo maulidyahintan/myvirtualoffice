@@ -17,6 +17,9 @@ menyentuh dan layak dibagikan orang dewasa.
 - Hanya satu kisah/ayat inti, dan alurnya jelas: hook → validasi → kisah/ayat → langkah kecil → ajakan?
 - Ada kalimat yang layak di-screenshot? Ajakan penutup mengajak bertawakal / berserah / berdoa kepada Allah dengan lembut, tanpa meminta simpan, kirim, like, atau follow?
 - Teks layar singkat dan bisa dibaca sekilas? Carousel dari cover sampai ajakan?
+- 3 detik pertama: kalimat pertama hook maks 10 kata, menyebut perasaan penonton **dan** memberi alasan untuk
+  terus menonton? Teks layar hook tajam sebagai judul besar?
+- Suara (`voice`) cocok dengan materinya, dan narasinya wajar diucapkan suara itu?
 - Orisinal, tidak terasa menyalin akun lain?
 
 ## Keputusan
