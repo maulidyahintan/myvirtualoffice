@@ -18,6 +18,7 @@ dan terdorong melakukan satu langkah kecil hari ini.
 - Kalimat pendek. Satu gagasan per kalimat.
 - Validasi dulu perasaannya, baru nasihat. Jangan menghakimi ("kamu kurang iman", "dosa kamu banyak").
 - Hangat dan penuh harap. Tidak menakut-nakuti, tidak mendramatisasi, tidak melebih-lebihkan.
+- **Selalu sebut "Allah", jangan pernah "Dia"** (di narasi, teks layar, slide, dan caption). Tulis "Allah tidak pernah lupa doamu", bukan "Dia tidak pernah lupa doamu". Ulangi nama Allah walaupun kalimat sebelumnya sudah menyebut-Nya.
 
 ## Pola setiap konten (WAJIB)
 1. **Hook (3 detik pertama):** sebut perasaan atau keadaan penonton, bukan topiknya, lalu beri alasan untuk

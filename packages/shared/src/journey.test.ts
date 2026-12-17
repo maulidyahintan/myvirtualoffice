@@ -25,6 +25,7 @@ const {
   journeyWaitingForOwner,
   nextJourneyTheme,
   normalizeHashtag,
+  allahPronounPlaces,
   platformCaption,
   postCaption,
   threadsText,
@@ -437,5 +438,25 @@ describe('journeySocialLines', () => {
 
   it('keeps a platform with its own name on its own line', () => {
     expect(journey.journeySocialLines([{ platform: 'Instagram', name: '@a' }, { platform: 'TikTok', name: '@b' }])).toHaveLength(2);
+  });
+});
+
+describe('allahPronounPlaces', () => {
+  const script = (narration: string, caption = 'Untuk kamu.') => ({
+    beats: [{ kind: 'hook' as const, narration, onScreen: 'Tenang' }],
+    slides: [{ kind: 'cover' as const, body: 'Kalau kamu lelah' }],
+    caption,
+  });
+
+  it('finds where Allah is called "Dia"', () => {
+    expect(allahPronounPlaces(script('Dia tidak pernah lupa doamu.', 'Karena Dia yang paling tahu.'))).toEqual(['narasi beat 1', 'caption']);
+  });
+
+  it('accepts Allah by name, the lowercase "dia" for people and words containing "dia"', () => {
+    expect(allahPronounPlaces(script('Allah tidak pernah lupa doamu. Temanmu, dia juga lelah. Dunia ini sementara, ada di Media.'))).toEqual([]);
+  });
+
+  it('is reported as a script problem', () => {
+    expect(journeyScriptProblems({ ...goodScript(), caption: 'Dia mendengar.' })).toContain('Sebut "Allah", jangan "Dia", di caption');
   });
 });

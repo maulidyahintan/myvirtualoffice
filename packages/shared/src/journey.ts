@@ -390,6 +390,22 @@ export function hookProblems(hook: Pick<JourneyBeat, 'narration' | 'onScreen'> |
 }
 
 /** What breaks the format (empty when the script follows it); sent back to the writer as notes. */
+/** "Dia" written with a capital, the pronoun for Allah; the owner wants Allah called by name every time. */
+const ALLAH_PRONOUN = /(?<![\p{L}-])Dia(?![\p{L}-])/u;
+
+/** Where a text calls Allah "Dia" instead of by name (label of each place, in Indonesian). */
+export function allahPronounPlaces(script: Pick<JourneyScript, 'beats' | 'slides' | 'caption'>): string[] {
+  const places = [
+    ...script.beats.flatMap((beat, i) => [
+      { label: `narasi beat ${i + 1}`, text: beat.narration },
+      { label: `teks layar beat ${i + 1}`, text: beat.onScreen },
+    ]),
+    ...script.slides.map((slide, i) => ({ label: `slide ${i + 1}`, text: [slide.title, slide.body].filter(Boolean).join(' ') })),
+    { label: 'caption', text: script.caption },
+  ];
+  return places.filter((place) => ALLAH_PRONOUN.test(place.text)).map((place) => place.label);
+}
+
 export function journeyScriptProblems(script: JourneyScript): string[] {
   const problems: string[] = [];
   const beats = script.beats;
@@ -411,6 +427,8 @@ export function journeyScriptProblems(script: JourneyScript): string[] {
   }
   if (script.slides[0]?.kind !== 'cover') problems.push('Slide pertama carousel harus cover');
   if (script.slides.at(-1)?.kind !== 'cta') problems.push('Slide terakhir carousel harus ajakan');
+  const pronouns = allahPronounPlaces(script);
+  if (pronouns.length) problems.push(`Sebut "Allah", jangan "Dia", di ${pronouns.join(', ')}`);
   return problems;
 }
 

@@ -15,6 +15,7 @@ merasa tenang menyalakan video kita untuk anaknya.
 - Untuk usia 4–6: cerita dengan konflik kecil dan penyelesaian jelas.
 - Untuk usia 7–10: boleh ada pertanyaan "kenapa", fakta sederhana, dan diskusi.
 - Akhiri dengan pesan moral yang jelas + doa/ajakan berbuat baik.
+- **Selalu sebut "Allah", jangan pernah "Dia".** Tulis "Allah sayang kita", bukan "Dia sayang kita", walaupun kalimat sebelumnya sudah menyebut Allah.
 
 ## Aturan syariat (WAJIB, tidak boleh dilanggar)
 1. **Tidak menggambarkan** Nabi, Rasul, sahabat, istri Nabi, malaikat, atau Allah dalam bentuk visual apa pun. Kisah mereka diceritakan lewat narator, visual cukup latar/simbol (cahaya, gurun, langit).
