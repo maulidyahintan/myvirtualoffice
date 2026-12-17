@@ -1,24 +1,22 @@
-// Upload an approved tasnie.journey reel by itself to the brand's own YouTube channel (a Short) and Facebook Page
-// (a Reel). Both accounts are connected separately from the children's channel.
+// Upload an approved tasnie.journey reel by itself to the brand's own YouTube channel as a Short, at YouTube's
+// posting time of the post's day. The channel is connected separately from the children's channel; the other
+// platforms are posted by hand.
 import fs from 'node:fs';
 import path from 'node:path';
 import type { youtube_v3 } from 'googleapis';
 import {
-  facebookConnection,
   getJourneyPost,
   journeyFilesDir,
   journeyPublishAt,
   journeyYoutubeSnippet,
   loadConfig,
-  platformCaption,
+  platformPostTimes,
   updateJourneyPost,
   withPlatformPosted,
   JOURNEY_PLATFORM_LABEL,
-  type FacebookConnection,
   type JourneyAutoPlatform,
   type JourneyPost,
 } from '@kantor/shared';
-import { facebookPublishTime, uploadReel } from './facebook.ts';
 import { youtubeWrite } from './youtube/client.ts';
 
 /** YouTube category "People & Blogs": reflections for adults, not children's education. */
@@ -28,22 +26,18 @@ export interface JourneyUpload {
   url: string;
   /** ISO time it goes live; undefined = live right away. */
   publishAt?: string;
-  /** Where it went (channel or Page name), so the owner can see it is the journey account. */
+  /** The channel it went to, so the owner can see it is the journey channel. */
   account: string;
 }
 
 /** What the uploads need from outside, so tests can hand in fakes. */
 export interface JourneyPublishDeps {
   youtube: () => Pick<youtube_v3.Youtube, 'videos' | 'channels'>;
-  facebook: () => FacebookConnection | undefined;
-  reel: typeof uploadReel;
   now: () => Date;
 }
 
 const defaultDeps: JourneyPublishDeps = {
   youtube: () => youtubeWrite('journey'),
-  facebook: () => facebookConnection('journey'),
-  reel: uploadReel,
   now: () => new Date(),
 };
 
@@ -58,13 +52,14 @@ function readyReel(id: string): { post: JourneyPost & { script: NonNullable<Jour
   return { post: post as JourneyPost & { script: NonNullable<JourneyPost['script']> }, file };
 }
 
-/** Upload the reel as a Short to the tasnie.journey channel, scheduled at the post's planned time when still ahead. */
+/** Upload the reel as a Short to the tasnie.journey channel, scheduled at YouTube's time of the post's day when still ahead. */
 export async function uploadJourneyToYoutube(id: string, deps: JourneyPublishDeps = defaultDeps): Promise<JourneyUpload> {
   const { post, file } = readyReel(id);
   const youtube = deps.youtube();
   const channel = (await youtube.channels.list({ part: ['snippet'], mine: true })).data.items?.[0]?.snippet?.title ?? 'channel tidak dikenal';
-  const publishAt = journeyPublishAt(post.scheduledFor, loadConfig().timeZone, deps.now().toISOString());
-  const snippet = journeyYoutubeSnippet(post.script);
+  const cfg = loadConfig();
+  const publishAt = journeyPublishAt(platformPostTimes(post.scheduledFor, cfg.journeySchedule).youtube, cfg.timeZone, deps.now().toISOString());
+  const snippet = journeyYoutubeSnippet(post.script, post.captions?.youtube);
   const res = await youtube.videos.insert({
     part: ['snippet', 'status'],
     notifySubscribers: true,
@@ -87,21 +82,8 @@ export async function uploadJourneyToYoutube(id: string, deps: JourneyPublishDep
   return { url: `https://www.youtube.com/shorts/${videoId}`, publishAt, account: channel };
 }
 
-/** Post the reel as a Reel on the tasnie.journey Page, scheduled at the post's planned time when far enough ahead. */
-export async function postJourneyToFacebook(id: string, deps: JourneyPublishDeps = defaultDeps): Promise<JourneyUpload> {
-  const { post, file } = readyReel(id);
-  const conn = deps.facebook();
-  if (!conn) throw new Error('Page Facebook tasnie.journey belum dihubungkan (Journey → Koneksi Akun)');
-  const now = deps.now();
-  const publishAt = facebookPublishTime(journeyPublishAt(post.scheduledFor, loadConfig().timeZone, now.toISOString()), now.getTime());
-  const unix = publishAt ? String(Math.floor(Date.parse(publishAt) / 1000)) : undefined;
-  const videoId = await deps.reel(conn, file, { title: post.script.shortTitle, description: platformCaption('facebook', post.script).text, unix });
-  return { url: `https://www.facebook.com/reel/${videoId}`, publishAt, account: conn.pageName };
-}
-
 const UPLOADERS: Record<JourneyAutoPlatform, (id: string, deps?: JourneyPublishDeps) => Promise<JourneyUpload>> = {
   youtube: uploadJourneyToYoutube,
-  facebook: postJourneyToFacebook,
 };
 
 /** Upload to one platform and record it on the post: posted with its link, or a note saying why it failed. */

@@ -26,7 +26,8 @@
 //   npm run kantor -- journey-produksi <id>     (isi suara AI journey lalu render reel & carousel)
 //   npm run kantor -- journey-render <id>       (render ulang reel & carousel yang sudah bersuara)
 //   npm run kantor -- journey-ilustrasi <id>    (gambar ilustrasi AI per beat untuk latar reel)
-//   npm run kantor -- journey-upload <id> <youtube|facebook>  (upload reel journey ke channel/Page tasnie.journey)
+//   npm run kantor -- journey-upload <id> youtube  (upload reel journey ke channel YouTube tasnie.journey)
+//   npm run kantor -- journey-caption <id>      (tulis ulang caption khusus tiap platform)
 //   npm run kantor -- journey-animasi <id>      (tulis ulang animasi doodle Motlab lalu render ulang)
 //   npm run kantor -- laporan
 //   npm run kantor -- status
@@ -42,6 +43,7 @@ import { uploadJourneyToDriveLogged } from './drive/journeyDrive.ts';
 import { currentKeys, paintBackground, readManifest, readPaintingSources } from './paintBackgrounds.ts';
 import { renderJourney } from './journeyRender.ts';
 import { publishJourney } from './journeyPublish.ts';
+import { writeJourneyCaptions } from './journeyCaptions.ts';
 import { illustrateJourney } from './journeyIllustrate.ts';
 import { animateJourney } from './journeyAnimate.ts';
 import { shortFromScenes, splitIntoShorts } from './shorts.ts';
@@ -124,6 +126,8 @@ async function main() {
       return paintBackgroundsCommand(process.argv.slice(3));
     case 'journey-drive':
       return runMarked(journeyDriveMarker(need(arg1)), () => uploadJourneyToDriveLogged(arg1!));
+    case 'journey-caption':
+      return runMarked(`journey-${need(arg1)}`, () => writeJourneyCaptions(arg1!));
     case 'journey-upload': {
       const platform = arg2 ?? '';
       if (!isJourneyAutoPlatform(platform)) throw new Error(`Platform "${platform}" tidak bisa diupload otomatis: ${JOURNEY_AUTO_PLATFORMS.join(', ')}`);

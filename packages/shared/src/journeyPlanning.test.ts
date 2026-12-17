@@ -75,13 +75,13 @@ describe('postedChecklist', () => {
   });
 
   it('is posted once every platform is ticked', () => {
-    expect(postedChecklist(undefined, ['instagram', 'tiktok', 'youtube', 'facebook'], 'now').status).toBe('posted');
+    expect(postedChecklist(undefined, ['instagram', 'tiktok', 'youtube', 'facebook', 'threads'], 'now').status).toBe('posted');
   });
 });
 
 describe('postedOn', () => {
   it('tells each platform', () => {
-    expect(postedOn({ posted: { youtube: { at: 'x' } } })).toEqual({ instagram: false, tiktok: false, youtube: true, facebook: false });
+    expect(postedOn({ posted: { youtube: { at: 'x' } } })).toEqual({ instagram: false, tiktok: false, youtube: true, facebook: false, threads: false });
   });
 });
 
@@ -127,7 +127,7 @@ describe('journeyReport', () => {
   it('counts statuses, platforms, the last week and themes', () => {
     const report = journeyReport(
       [
-        post('a', { status: 'posted', posted: { instagram: { at: '2026-12-15T10:00:00Z' }, tiktok: { at: '2026-12-15T10:00:00Z' }, youtube: { at: '2026-12-15T10:00:00Z' }, facebook: { at: '2026-12-15T10:00:00Z' } } }),
+        post('a', { status: 'posted', posted: { instagram: { at: '2026-12-15T10:00:00Z' }, tiktok: { at: '2026-12-15T10:00:00Z' }, youtube: { at: '2026-12-15T10:00:00Z' }, facebook: { at: '2026-12-15T10:00:00Z' }, threads: { at: '2026-12-15T10:00:00Z' } } }),
         post('b', { status: 'ready', posted: { instagram: { at: '2026-11-01T10:00:00Z' } } }),
         post('c', { status: 'idea', idea: { theme: 'cemas', feeling: 'f', angle: '', evidence: '' } }),
         post('d', { status: 'rejected' }),
@@ -136,7 +136,7 @@ describe('journeyReport', () => {
     );
     expect(report.total).toBe(4);
     expect(report.byStatus).toEqual(expect.arrayContaining([{ status: 'ready', label: expect.any(String), count: 1 }]));
-    expect(report.postedPerPlatform).toEqual({ instagram: 2, tiktok: 1, youtube: 1, facebook: 1 });
+    expect(report.postedPerPlatform).toEqual({ instagram: 2, tiktok: 1, youtube: 1, facebook: 1, threads: 1 });
     expect(report.postedEverywhere).toBe(1);
     expect(report.readyToPost).toBe(1);
     expect(report.postedLast7Days).toBe(1);

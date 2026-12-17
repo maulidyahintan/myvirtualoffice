@@ -481,7 +481,8 @@ export interface AppConfig {
   /** tasnie.journey posts researched and written each day (Journey page); off until the owner turns it on. */
   dailyJourney?: { active: boolean; time: string; perDay: number };
   /** tasnie.journey posting times ("HH:MM" local), filled into approved posts one slot each. */
-  journeySchedule?: { times: string[] };
+  /** tasnie.journey posting: daily slots, and per platform the time(s) to post (index = slot of the day). */
+  journeySchedule?: { times: string[]; platformTimes?: Partial<Record<string, string[]>> };
   /** Publish schedule plan from Channel Manager (owner can edit); basis for default schedule when approving video. */
   publishPlan?: PublishPlan;
   /** Voice effect per speaker (overrides DEFAULT_CHARACTER_VOICE). */

@@ -93,7 +93,7 @@ export const JOURNEY_STATUS_LABEL: Record<JourneyStatus, string> = {
 /** Statuses an agent is working in: the post can't be changed meanwhile. */
 export const JOURNEY_BUSY_STATUSES: readonly JourneyStatus[] = ['writing', 'voicing', 'rendering'];
 
-export const JOURNEY_PLATFORMS = ['instagram', 'tiktok', 'youtube', 'facebook'] as const;
+export const JOURNEY_PLATFORMS = ['instagram', 'tiktok', 'youtube', 'facebook', 'threads'] as const;
 export type JourneyPlatform = (typeof JOURNEY_PLATFORMS)[number];
 
 export const JOURNEY_PLATFORM_LABEL: Record<JourneyPlatform, string> = {
@@ -101,6 +101,7 @@ export const JOURNEY_PLATFORM_LABEL: Record<JourneyPlatform, string> = {
   tiktok: 'TikTok',
   youtube: 'YouTube Shorts',
   facebook: 'Facebook Reels',
+  threads: 'Threads',
 };
 
 /** Where the owner posts by hand on each platform. */
@@ -109,6 +110,7 @@ export const JOURNEY_UPLOAD_URL: Record<JourneyPlatform, string> = {
   tiktok: 'https://www.tiktok.com/upload',
   youtube: 'https://studio.youtube.com/',
   facebook: 'https://www.facebook.com/',
+  threads: 'https://www.threads.net/',
 };
 
 /** Parts of a reflection, in the order they usually come. */
@@ -154,6 +156,13 @@ export interface JourneyScript {
   shortTitle: string;
   /** Who narrates it; absent on posts written before voices could differ (then the woman's voice). */
   voice?: JourneyVoiceGender;
+}
+
+/** A caption written for one platform: its text, its hashtags (without #) and, on YouTube, its title. */
+export interface JourneyPlatformCaption {
+  caption: string;
+  hashtags: string[];
+  title?: string;
 }
 
 export interface JourneyReview {
@@ -212,6 +221,8 @@ export interface JourneyPost {
   /** Files in data/journey/<id>/. */
   files?: { reel?: string; slides?: string[]; carouselZip?: string };
   posted?: Partial<Record<JourneyPlatform, { at: string; url?: string }>>;
+  /** Caption written for each platform's own audience and search (see journey-caption); else derived from the script. */
+  captions?: Partial<Record<JourneyPlatform, JourneyPlatformCaption>>;
   /** Where the approved files went in the owner's Google Drive (see journeyDrive.ts). */
   drive?: JourneyDriveCopy;
   log: { time: string; by: string; message: string }[];
@@ -248,14 +259,20 @@ export function nextJourneyTheme(recentFirst: readonly string[]): string {
 
 /** What each platform accepts (characters / hashtags). */
 export const JOURNEY_CAPTION_LIMITS: Record<JourneyPlatform, { maxChars: number; maxHashtags: number; maxTitleChars?: number }> = {
-  instagram: { maxChars: 2200, maxHashtags: 30 },
+  // Instagram allows at most 5 hashtags per post since late 2025
+  instagram: { maxChars: 2200, maxHashtags: 5 },
   tiktok: { maxChars: 2200, maxHashtags: 10 },
   youtube: { maxChars: 5000, maxHashtags: 15, maxTitleChars: 100 },
   facebook: { maxChars: 5000, maxHashtags: 10 },
+  // Threads takes one topic tag per post and 500 characters
+  threads: { maxChars: 500, maxHashtags: 1 },
 };
 
-/** Hashtags each platform shows best with: fewer on TikTok and Facebook, where long lists look like spam. */
-const HASHTAGS_USED: Record<JourneyPlatform, number> = { instagram: 12, tiktok: 5, youtube: 5, facebook: 5 };
+/**
+ * Hashtags each platform shows best with when no caption was written for it: a few targeted ones (Instagram and
+ * TikTok now favour 3–5 over long lists, YouTube shows the first three above the title, Threads takes one topic).
+ */
+const HASHTAGS_USED: Record<JourneyPlatform, number> = { instagram: 5, tiktok: 4, youtube: 3, facebook: 3, threads: 1 };
 
 /** "#Renungan" from "renungan", "#Renungan", or "# renungan islam". */
 export function normalizeHashtag(tag: string): string {
@@ -271,13 +288,49 @@ export interface PlatformCaption {
   text: string;
 }
 
-/** The ready-to-paste caption for one platform: the shared caption, then that platform's share of hashtags. */
-export function platformCaption(platform: JourneyPlatform, script: Pick<JourneyScript, 'caption' | 'hashtags' | 'shortTitle'>): PlatformCaption {
-  const tags = [...new Set(script.hashtags.map(normalizeHashtag).filter(Boolean))].slice(0, HASHTAGS_USED[platform]);
-  const text = [script.caption.trim(), tags.join(' ')].filter(Boolean).join('\n\n');
+/** The first paragraph(s) of a caption that fit Threads, cut at a sentence when even the first is too long. */
+export function threadsText(caption: string, maxChars: number): string {
+  let text = '';
+  for (const paragraph of caption.trim().split(/\n\s*\n/)) {
+    const next = text ? `${text}\n\n${paragraph.trim()}` : paragraph.trim();
+    if (next.length > maxChars) break;
+    text = next;
+  }
+  if (text) return text;
+  const sentences = caption.trim().match(/[^.!?]+[.!?]*/g) ?? [];
+  for (const sentence of sentences) {
+    const next = `${text}${sentence}`;
+    if (next.trim().length > maxChars) break;
+    text = next;
+  }
+  return text.trim() || caption.trim().slice(0, maxChars);
+}
+
+/** YouTube's title with #Shorts once. */
+const shortsTitle = (title: string) => (title.includes('#Shorts') ? title.trim() : `${title.trim()} #Shorts`);
+
+/** Room the hashtag line takes after the caption (two line breaks and the tags). */
+const tagRoom = (tags: readonly string[]) => (tags.length ? tags.join(' ').length + 2 : 0);
+
+/**
+ * The ready-to-paste caption for one platform: the caption written for that platform when there is one, else the
+ * shared caption with that platform's share of the script's hashtags.
+ */
+export function platformCaption(
+  platform: JourneyPlatform,
+  script: Pick<JourneyScript, 'caption' | 'hashtags' | 'shortTitle'>,
+  written?: JourneyPlatformCaption,
+): PlatformCaption {
+  const tags = [...new Set((written?.hashtags ?? script.hashtags).map(normalizeHashtag).filter(Boolean))].slice(0, written ? JOURNEY_CAPTION_LIMITS[platform].maxHashtags : HASHTAGS_USED[platform]);
+  const body = written?.caption.trim() || (platform === 'threads' ? threadsText(script.caption, JOURNEY_CAPTION_LIMITS.threads.maxChars - tagRoom(tags)) : script.caption.trim());
+  const text = [body, tags.join(' ')].filter(Boolean).join('\n\n');
   if (platform !== 'youtube') return { text };
-  const title = script.shortTitle.includes('#Shorts') ? script.shortTitle : `${script.shortTitle.trim()} #Shorts`;
-  return { title, text };
+  return { title: shortsTitle(written?.title?.trim() || script.shortTitle), text };
+}
+
+/** A post's caption for one platform, preferring the one written for that platform. */
+export function postCaption(post: Pick<JourneyPost, 'script' | 'captions'>, platform: JourneyPlatform): PlatformCaption | undefined {
+  return post.script ? platformCaption(platform, post.script, post.captions?.[platform]) : undefined;
 }
 
 /** What is wrong with a platform's caption (empty when it can be posted). */

@@ -2,8 +2,9 @@
 // column; the owner picks which ones to have written, and checks every source before anything is voiced.
 import fs from 'node:fs';
 import path from 'node:path';
-import { DEFAULT_DAILY_JOURNEY, MAX_JOURNEY_PER_DAY, isDailyJourneyDue, isoToLocal, loadConfig, paths, writeJsonAtomic } from '@kantor/shared';
+import { DEFAULT_DAILY_JOURNEY, MAX_JOURNEY_PER_DAY, getJourneyPost, isDailyJourneyDue, isoToLocal, loadConfig, paths, writeJsonAtomic } from '@kantor/shared';
 import { researchJourney } from './journey.ts';
+import { writeJourneyCaptions } from './journeyCaptions.ts';
 import { renderJourney } from './journeyRender.ts';
 import { voiceJourney } from './journeyVoice.ts';
 
@@ -48,8 +49,14 @@ export async function runDailyJourneyIfDue(): Promise<void> {
   }
 }
 
-/** After the owner approves the script: voice every beat, then render once all are voiced. */
+/**
+ * After the owner approves the script: the platform captions (once), every beat voiced, then the render once all
+ * are voiced. Captions that fail to come leave the shared caption in place; they never hold the reel back.
+ */
 export async function produceJourney(id: string): Promise<void> {
+  if (!getJourneyPost(id)?.captions) {
+    await writeJourneyCaptions(id).catch((error: unknown) => console.warn(`Caption per platform untuk ${id} gagal, memakai caption umum:`, error instanceof Error ? error.message : error));
+  }
   const voiced = await voiceJourney(id);
   if (voiced.status !== 'rendering') return console.log(`Journey ${id}: ${voiced.note}`);
   await renderJourney(id);

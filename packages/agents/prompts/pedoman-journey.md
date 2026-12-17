@@ -53,4 +53,4 @@ dan terdorong melakukan satu langkah kecil hari ini.
 
 ## Platform
 - Reel 9:16 (Instagram, TikTok, YouTube Shorts, Facebook) 30–90 detik, plus carousel 4:5 dari naskah yang sama.
-- Diposting manual oleh pemilik. Caption ditulis sekali, lalu hashtag dibagi per platform oleh sistem.
+- YouTube Shorts diupload otomatis saat reel disetujui; Instagram, TikTok, Facebook, dan Threads diposting manual oleh pemilik. Caption ditulis khusus per platform oleh spesialis caption.

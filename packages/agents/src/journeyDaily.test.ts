@@ -14,6 +14,8 @@ const renderJourney = vi.fn();
 vi.mock('./journey.ts', () => ({ researchJourney: (n: number) => researchJourney(n) }));
 vi.mock('./journeyVoice.ts', () => ({ voiceJourney: (id: string) => voiceJourney(id) }));
 vi.mock('./journeyRender.ts', () => ({ renderJourney: (id: string) => renderJourney(id) }));
+const writeJourneyCaptions = vi.fn().mockResolvedValue(undefined);
+vi.mock('./journeyCaptions.ts', () => ({ writeJourneyCaptions: (id: string) => writeJourneyCaptions(id) }));
 
 const { postsPerDay, produceJourney, readDailyJourneyState, runDailyJourneyIfDue } = await import('./journeyDaily.ts');
 
@@ -82,6 +84,17 @@ describe('produceJourney', () => {
   it('renders once every beat is voiced', async () => {
     voiceJourney.mockResolvedValue({ status: 'rendering' });
     await produceJourney('journey-a');
+    expect(renderJourney).toHaveBeenCalledWith('journey-a');
+  });
+
+  it('writes the platform captions first, and still voices the reel when they fail', async () => {
+    vi.spyOn(console, 'warn').mockImplementation(() => undefined);
+    writeJourneyCaptions.mockRejectedValue(new Error('agen sibuk'));
+    voiceJourney.mockResolvedValue({ status: 'rendering' });
+
+    await produceJourney('journey-a');
+
+    expect(writeJourneyCaptions).toHaveBeenCalledWith('journey-a');
     expect(renderJourney).toHaveBeenCalledWith('journey-a');
   });
 

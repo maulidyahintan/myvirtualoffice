@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { isJourneyAutoPlatform, journeyPublishAt, journeyUploadMarker, journeyYoutubeSnippet, withPlatformPosted } from './journeyPublish.ts';
+import { DEFAULT_JOURNEY_PLATFORM_TIMES, isJourneyAutoPlatform, journeyPlatformTimes, platformPostTime, platformPostTimes, journeyPublishAt, journeyUploadMarker, journeyYoutubeSnippet, withPlatformPosted } from './journeyPublish.ts';
 
 const script = {
   caption: 'Untuk kamu yang sedang lelah.',
@@ -37,7 +37,7 @@ describe('withPlatformPosted', () => {
   });
 
   it('is posted once every platform has it', () => {
-    const previous = { instagram: { at: 'a' }, tiktok: { at: 'a' }, youtube: { at: 'a' } };
+    const previous = { instagram: { at: 'a' }, tiktok: { at: 'a' }, youtube: { at: 'a' }, threads: { at: 'a' } };
     expect(withPlatformPosted(previous, 'facebook', 'b', 'https://fb.com/r').status).toBe('posted');
   });
 });
@@ -45,10 +45,51 @@ describe('withPlatformPosted', () => {
 describe('platform helpers', () => {
   it('knows which platforms upload by themselves', () => {
     expect(isJourneyAutoPlatform('youtube')).toBe(true);
-    expect(isJourneyAutoPlatform('tiktok')).toBe(false);
+    for (const manual of ['facebook', 'instagram', 'tiktok', 'threads']) expect(isJourneyAutoPlatform(manual)).toBe(false);
   });
 
   it('gives each upload its own busy marker', () => {
-    expect(journeyUploadMarker('p1', 'facebook')).toBe('journey-upload-facebook-p1');
+    expect(journeyUploadMarker('p1', 'youtube')).toBe('journey-upload-youtube-p1');
+  });
+});
+
+describe('journeyPlatformTimes', () => {
+  it('keeps the saved valid times in their order and fills the rest with defaults', () => {
+    const times = journeyPlatformTimes({ tiktok: ['21:00', '7:5', ' 18:30 '], youtube: [] });
+    expect(times.tiktok).toEqual(['21:00', '18:30']);
+    expect(times.youtube).toEqual([...DEFAULT_JOURNEY_PLATFORM_TIMES.youtube]);
+    expect(Object.keys(times)).toEqual(['instagram', 'tiktok', 'youtube', 'facebook', 'threads']);
+  });
+});
+
+describe('platformPostTime', () => {
+  const times = journeyPlatformTimes(undefined);
+
+  it('posts on the post\'s day at the platform\'s own time', () => {
+    expect(platformPostTime('2026-12-18T19:30', ['19:30'], times, 'tiktok')).toBe('2026-12-18T20:30');
+    expect(platformPostTime('2026-12-18T19:30', ['19:30'], times, 'youtube')).toBe('2026-12-18T16:00');
+  });
+
+  it('uses the platform\'s time for the post\'s slot of the day', () => {
+    expect(platformPostTime('2026-12-18T12:00', ['12:00', '19:30'], times, 'threads')).toBe('2026-12-18T21:30');
+    expect(platformPostTime('2026-12-18T19:30', ['12:00', '19:30'], times, 'threads')).toBe('2026-12-18T06:30');
+  });
+
+  it('falls back to the last time when there are more slots than times, and to nothing without a day', () => {
+    expect(platformPostTime('2026-12-18T21:00', ['08:00', '12:00', '21:00'], { ...times, instagram: ['19:30'] }, 'instagram')).toBe('2026-12-18T19:30');
+    expect(platformPostTime(undefined, ['19:30'], times, 'instagram')).toBeUndefined();
+  });
+});
+
+describe('platformPostTimes', () => {
+  it('gives every platform its time on the post\'s day', () => {
+    expect(platformPostTimes('2026-12-18T19:30', { times: ['19:30'] })).toEqual({
+      instagram: '2026-12-18T19:30',
+      tiktok: '2026-12-18T20:30',
+      youtube: '2026-12-18T16:00',
+      facebook: '2026-12-18T12:15',
+      threads: '2026-12-18T21:30',
+    });
+    expect(platformPostTimes(undefined, undefined)).toEqual({});
   });
 });

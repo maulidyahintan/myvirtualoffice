@@ -12,10 +12,10 @@ import {
   JOURNEY_BUSY_STATUSES,
   JOURNEY_PLATFORMS,
   MAX_JOURNEY_PER_DAY,
-  connectFacebook,
   createJourneyIdeaPost,
-  disconnectFacebook,
   isJourneyAutoPlatform,
+  isYoutubeConnected,
+  journeyPlatformTimes,
   journeyUploadMarker,
   deleteJourneyPost,
   getJourneyPost,
@@ -173,9 +173,10 @@ export async function approveJourneyReel(form: FormData) {
   updateJourneyPost(post.id, (p) => {
     p.scheduledFor = slot;
   });
-  setJourneyStatus(post.id, 'ready', 'pemilik', `Disetujui${slot ? `; dijadwalkan ${slot.replace('T', ' ')}` : ''}. Posting manual ke tiap platform lalu centang yang sudah diupload`);
-  // the approved files go to the owner's Google Drive by themselves once it is connected
+  setJourneyStatus(post.id, 'ready', 'pemilik', `Disetujui${slot ? `; dijadwalkan ${slot.replace('T', ' ')}` : ''}. YouTube diupload otomatis; platform lain diposting manual lalu dicentang`);
+  // the approved files go to the owner's Google Drive, and the Short to YouTube, by themselves once connected
   if (await isDriveConnected()) startDriveUpload(post.id);
+  if (isYoutubeConnected('journey')) startYoutubeUpload(post.id);
   refresh(post.id);
 }
 
@@ -232,7 +233,7 @@ export async function scheduleJourney(form: FormData) {
 /** The posting times approved posts are scheduled into. */
 export async function saveJourneyPostTimes(form: FormData) {
   const cfg = loadConfig();
-  cfg.journeySchedule = { times: journeyPostTimes(form.getAll('jam').map(String)) };
+  cfg.journeySchedule = { ...cfg.journeySchedule, times: journeyPostTimes(form.getAll('jam').map(String)) };
   saveConfig(cfg);
   refresh();
 }
@@ -250,32 +251,37 @@ export async function saveDailyJourney(form: FormData) {
   refresh();
 }
 
-/** Upload an approved reel to the tasnie.journey YouTube channel or Facebook Page, in the background. */
+/** Upload a post's reel to the tasnie.journey YouTube channel in the background, unless it runs already. */
+function startYoutubeUpload(id: string): boolean {
+  const marker = journeyUploadMarker(id, 'youtube');
+  if (isBusy(marker)) return false;
+  markStarting(marker);
+  runOfficeCommand(['journey-upload', id, 'youtube'], marker);
+  return true;
+}
+
+/** Upload (again) to an automatic platform, e.g. after a failed upload or once the channel is connected. */
 export async function uploadJourneyTo(form: FormData) {
   const post = getJourneyPost(text(form, 'id'));
   const platform = text(form, 'platform');
   if (!post || !isJourneyAutoPlatform(platform) || post.posted?.[platform] || !['ready', 'posted'].includes(post.status)) return;
-  const marker = journeyUploadMarker(post.id, platform);
-  if (isBusy(marker)) return;
-  markStarting(marker);
-  runOfficeCommand(['journey-upload', post.id, platform], marker);
+  startYoutubeUpload(post.id);
   refresh(post.id);
 }
 
-/** Connect the tasnie.journey Facebook Page (its own Page, apart from the children's channel). */
-export async function connectJourneyFacebook(form: FormData) {
-  let result: string;
-  try {
-    const conn = await connectFacebook({ appId: text(form, 'appId'), appSecret: text(form, 'appSecret'), userToken: text(form, 'token'), page: text(form, 'page'), account: 'journey' });
-    result = `ok:Terhubung ke Page "${conn.pageName}"`;
-  } catch (error) {
-    result = `gagal:${error instanceof Error ? error.message : String(error)}`;
-  }
-  revalidatePath('/journey/koneksi');
-  redirect(`/journey/koneksi?facebook=${encodeURIComponent(result)}`);
+/** Have the caption specialist write each platform's caption again. */
+export async function rewriteJourneyCaptions(form: FormData) {
+  const post = getJourneyPost(text(form, 'id'));
+  if (!post?.script) return;
+  startForPost(post.id, 'journey-caption');
+  refresh(post.id);
 }
 
-export async function disconnectJourneyFacebook() {
-  disconnectFacebook('journey');
-  revalidatePath('/journey/koneksi');
+/** Each platform's posting time(s), first for the day's first post. */
+export async function saveJourneyPlatformTimes(form: FormData) {
+  const cfg = loadConfig();
+  const platformTimes = Object.fromEntries(JOURNEY_PLATFORMS.map((platform) => [platform, form.getAll(`jam-${platform}`).map(String).filter(Boolean)]));
+  cfg.journeySchedule = { times: journeyPostTimes(cfg.journeySchedule?.times), platformTimes: journeyPlatformTimes(platformTimes) };
+  saveConfig(cfg);
+  refresh();
 }

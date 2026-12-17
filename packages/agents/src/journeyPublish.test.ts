@@ -36,30 +36,38 @@ function fakes() {
     await text(media.body);
     return { data: { id: 'yt1' } };
   });
-  const reel = vi.fn(async () => 'fb1');
   const deps: Deps = {
     youtube: () => ({ videos: { insert }, channels: { list: async () => ({ data: { items: [{ snippet: { title: 'Tasnie Journey' } }] } }) } }) as never,
-    facebook: () => ({ pageId: 'p', pageName: 'Tasnie Journey', pageToken: 't', connectedAt: '' }),
-    reel: reel as never,
     now: () => NOW,
   };
-  return { deps, insert, reel };
+  return { deps, insert };
 }
 
 beforeEach(() => savePost());
 
 describe('publishJourney to YouTube', () => {
-  it('schedules a Short on the journey channel at the planned time, not for kids, with the AI voice disclosed', async () => {
-    savePost({ scheduledFor: '2026-12-18T19:00' });
+  it("schedules a Short on the journey channel at YouTube's time of the post's day, not for kids, with the AI voice disclosed", async () => {
+    savePost({ scheduledFor: '2026-12-18T19:30' });
     const { deps, insert } = fakes();
 
     const upload = await publishJourney(ID, 'youtube', deps);
 
     const body = insert.mock.calls[0][0] as unknown as { requestBody: { snippet: { title: string }; status: Record<string, unknown> } };
     expect(body.requestBody.snippet.title).toBe('Saat kamu lelah #Shorts');
-    expect(body.requestBody.status).toMatchObject({ privacyStatus: 'private', publishAt: '2026-12-18T12:00:00.000Z', selfDeclaredMadeForKids: false, containsSyntheticMedia: true });
+    expect(shared.getJourneyPost(ID)?.status).toBe('ready');
+    expect(body.requestBody.status).toMatchObject({ privacyStatus: 'private', publishAt: '2026-12-18T09:00:00.000Z', selfDeclaredMadeForKids: false, containsSyntheticMedia: true });
     expect(upload).toMatchObject({ url: 'https://www.youtube.com/shorts/yt1', account: 'Tasnie Journey' });
     expect(shared.getJourneyPost(ID)?.posted?.youtube?.url).toBe('https://www.youtube.com/shorts/yt1');
+  });
+
+  it('uses the title and caption written for YouTube', async () => {
+    savePost({ captions: { youtube: { caption: 'Khusus YouTube', hashtags: ['tawakal'], title: 'Judul YouTube' } } });
+    const { deps, insert } = fakes();
+
+    await publishJourney(ID, 'youtube', deps);
+
+    const snippet = (insert.mock.calls[0][0] as unknown as { requestBody: { snippet: { title: string; description: string } } }).requestBody.snippet;
+    expect(snippet).toMatchObject({ title: 'Judul YouTube #Shorts', description: 'Khusus YouTube\n\n#Tawakal' });
   });
 
   it('goes public right away when the planned time has passed', async () => {
@@ -72,32 +80,19 @@ describe('publishJourney to YouTube', () => {
   });
 });
 
-describe('publishJourney to Facebook', () => {
-  it('posts a Reel on the journey Page with the Facebook caption', async () => {
-    const { deps, reel } = fakes();
-
-    await publishJourney(ID, 'facebook', deps);
-
-    expect(reel).toHaveBeenCalledWith(expect.objectContaining({ pageName: 'Tasnie Journey' }), expect.stringContaining('reel.mp4'), {
-      title: 'Saat kamu lelah',
-      description: 'Untuk kamu.\n\n#Renungan',
-      unix: undefined,
-    });
-    expect(shared.getJourneyPost(ID)?.posted?.facebook?.url).toBe('https://www.facebook.com/reel/fb1');
-  });
-
-  it('notes on the post why it failed when the Page is not connected', async () => {
+describe('publishJourney failures', () => {
+  it('notes on the post why it failed and leaves it unposted', async () => {
     const { deps } = fakes();
 
-    await expect(publishJourney(ID, 'facebook', { ...deps, facebook: () => undefined })).rejects.toThrow('belum dihubungkan');
-    expect(shared.getJourneyPost(ID)?.note).toContain('Upload otomatis ke Facebook Reels gagal');
-    expect(shared.getJourneyPost(ID)?.posted?.facebook).toBeUndefined();
+    await expect(publishJourney(ID, 'youtube', { ...deps, youtube: () => { throw new Error('Channel belum terhubung'); } })).rejects.toThrow('belum terhubung');
+    expect(shared.getJourneyPost(ID)?.note).toContain('Upload otomatis ke YouTube Shorts gagal');
+    expect(shared.getJourneyPost(ID)?.posted?.youtube).toBeUndefined();
   });
 
   it('refuses a reel the owner has not approved', async () => {
     savePost({ status: 'needs_review' });
     const { deps } = fakes();
 
-    await expect(publishJourney(ID, 'facebook', deps)).rejects.toThrow('belum disetujui');
+    await expect(publishJourney(ID, 'youtube', deps)).rejects.toThrow('belum disetujui');
   });
 });

@@ -26,6 +26,8 @@ const {
   nextJourneyTheme,
   normalizeHashtag,
   platformCaption,
+  postCaption,
+  threadsText,
   reelTimeline,
   JOURNEY_BREATH_SECONDS,
   JOURNEY_END_HOLD_SECONDS,
@@ -118,6 +120,30 @@ describe('platformCaption', () => {
     expect(platformCaption('youtube', goodScript()).title).toBe('Saat kamu lelah pura-pura kuat #Shorts');
     expect(platformCaption('youtube', { ...goodScript(), shortTitle: 'Lelah #Shorts' }).title).toBe('Lelah #Shorts');
   });
+  it('uses the caption, hashtags and title written for the platform', () => {
+    const written = { caption: 'Pernah merasa sendirian?', hashtags: ['tawakal', 'doa', 'sabar', 'ikhlas'], title: 'Lelah tapi tetap kuat' };
+    expect(platformCaption('youtube', goodScript(), written)).toEqual({ title: 'Lelah tapi tetap kuat #Shorts', text: 'Pernah merasa sendirian?\n\n#Tawakal #Doa #Sabar #Ikhlas' });
+  });
+
+  it('keeps Threads to one topic tag and the opening that fits 500 characters', () => {
+    const script = { ...goodScript(), caption: `${'a'.repeat(300)}\n\n${'b'.repeat(300)}` };
+    const caption = platformCaption('threads', script);
+    expect(caption.text).toBe(`${'a'.repeat(300)}\n\n#RenunganIslam`);
+    expect(captionProblems('threads', caption)).toEqual([]);
+  });
+
+  it('cuts Threads at a sentence when the first paragraph is already too long', () => {
+    expect(threadsText(`${'Kalimat panjang sekali. '.repeat(30)}`, 100)).toBe('Kalimat panjang sekali. Kalimat panjang sekali. Kalimat panjang sekali. Kalimat panjang sekali.');
+  });
+});
+
+describe('postCaption', () => {
+  it('prefers the caption written for the platform and falls back to the script', () => {
+    const post = { script: goodScript(), captions: { tiktok: { caption: 'Khusus TikTok', hashtags: ['renungan'] } } };
+    expect(postCaption(post, 'tiktok')?.text).toBe('Khusus TikTok\n\n#Renungan');
+    expect(postCaption(post, 'instagram')?.text).toContain('Untuk kamu yang sedang lelah.');
+    expect(postCaption({}, 'instagram')).toBeUndefined();
+  });
 });
 
 describe('captionProblems', () => {
@@ -134,8 +160,8 @@ describe('captionProblems', () => {
   });
 
   it('flags too many hashtags', () => {
-    const text = Array.from({ length: 31 }, (_, i) => `#t${i}`).join(' ');
-    expect(captionProblems('instagram', { text })).toEqual(['Instagram Reels paling banyak 30 hashtag (sekarang 31)']);
+    const text = Array.from({ length: 6 }, (_, i) => `#t${i}`).join(' ');
+    expect(captionProblems('instagram', { text })).toEqual(['Instagram Reels paling banyak 5 hashtag (sekarang 6)']);
   });
 
   it('needs a YouTube title of at most 100 characters', () => {
@@ -345,7 +371,8 @@ describe('board helpers', () => {
   it('is posted only once every platform has it', () => {
     const at = { at: '2026-12-16T10:00:00Z' };
     expect(statusAfterPosting({ instagram: at })).toBe('ready');
-    expect(statusAfterPosting({ instagram: at, tiktok: at, youtube: at, facebook: at })).toBe('posted');
+    expect(statusAfterPosting({ instagram: at, tiktok: at, youtube: at, facebook: at })).toBe('ready');
+    expect(statusAfterPosting({ instagram: at, tiktok: at, youtube: at, facebook: at, threads: at })).toBe('posted');
   });
 
   it('makes an id from the theme and the time', () => {

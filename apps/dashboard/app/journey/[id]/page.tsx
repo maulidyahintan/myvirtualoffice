@@ -9,17 +9,18 @@ import {
   captionProblems,
   estimatedReelSeconds,
   getJourneyPost,
-  facebookConnection,
   isBusy,
+  loadConfig,
   isJourneyAutoPlatform,
   JOURNEY_AUTO_PLATFORMS,
   isYoutubeConnected,
   journeyUploadMarker,
-  type JourneyAutoPlatform,
   journeyDriveMarker,
   journeyScriptProblems,
   lastDriveProblem,
-  platformCaption,
+  postCaption,
+  platformPostTimes,
+  JOURNEY_PLATFORM_TIME_REASON,
   type JourneyBeatKind,
   type JourneyPlatform,
   type JourneyPost,
@@ -28,7 +29,7 @@ import { AutoRefresh } from '@/components/AutoRefresh';
 import { CopyButton } from '@/components/CopyButton';
 import { SubmitButton } from '@/components/SubmitButton';
 import { JourneyPlatformIcons } from '@/components/JourneyPlatformIcons';
-import { journeyFileUrl } from '@/lib/journeyView';
+import { journeyFileUrl, shortWhen } from '@/lib/journeyView';
 import {
   approveJourneyReel,
   approveJourneyScript,
@@ -44,6 +45,7 @@ import {
   uploadJourneyDrive,
   writeJourneyIdea,
   uploadJourneyTo,
+  rewriteJourneyCaptions,
 } from '../actions';
 
 export const dynamic = 'force-dynamic';
@@ -180,17 +182,19 @@ function MediaView({ post }: { post: JourneyPost }) {
   );
 }
 
-/** One platform's ready-to-paste caption, with copy buttons, the upload link and the "posted" mark. */
-function PlatformPanel({ post, platform }: { post: JourneyPost; platform: JourneyPlatform }) {
-  if (!post.script) return null;
-  const auto = isJourneyAutoPlatform(platform) ? platform : undefined;
-  const caption = platformCaption(platform, post.script);
+/** One platform's ready-to-paste caption, with its posting time, copy buttons, the upload link and the "posted" mark. */
+function PlatformPanel({ post, platform, postAt }: { post: JourneyPost; platform: JourneyPlatform; postAt?: string }) {
+  const caption = postCaption(post, platform);
+  if (!caption) return null;
   const problems = captionProblems(platform, caption);
   const posted = post.posted?.[platform];
+  const auto = isJourneyAutoPlatform(platform);
   return (
     <div className="panel stack" style={{ gap: 6 }}>
       <div className="row" style={{ justifyContent: 'space-between', gap: 8 }}>
-        <b>{JOURNEY_PLATFORM_LABEL[platform]}</b>
+        <b>
+          {JOURNEY_PLATFORM_LABEL[platform]} <span className="kecil muted">{auto ? '· otomatis' : '· manual'}</span>
+        </b>
         {posted ? (
           <span className="badge selesai">✓ sudah diposting</span>
         ) : (
@@ -199,6 +203,12 @@ function PlatformPanel({ post, platform }: { post: JourneyPost; platform: Journe
           </a>
         )}
       </div>
+      {postAt && !posted ? (
+        <span className="kecil">
+          🕒 {auto ? 'Tayang' : 'Posting'}: <b>{shortWhen(postAt)}</b> <span className="muted">· {JOURNEY_PLATFORM_TIME_REASON[platform]}</span>
+        </span>
+      ) : null}
+      {post.captions?.[platform] ? null : <span className="kecil muted">Caption umum (belum ditulis khusus untuk {JOURNEY_PLATFORM_LABEL[platform]}).</span>}
       {problems.length ? <p className="kecil peringatan" style={{ margin: 0 }}>⚠️ {problems.join('; ')}</p> : null}
       {caption.title ? (
         <div className="row kecil" style={{ gap: 8, alignItems: 'baseline' }}>
@@ -215,7 +225,7 @@ function PlatformPanel({ post, platform }: { post: JourneyPost; platform: Journe
       <div>
         <CopyButton text={caption.text} label="Salin caption" />
       </div>
-      {auto && !posted ? <AutoUpload post={post} platform={auto} /> : null}
+      {auto && !posted ? <YoutubeUpload post={post} /> : null}
       {posted?.url ? (
         <a className="kecil" href={posted.url} target="_blank" rel="noreferrer">
           Lihat postingannya ↗
@@ -225,24 +235,35 @@ function PlatformPanel({ post, platform }: { post: JourneyPost; platform: Journe
   );
 }
 
-/** Upload to the tasnie.journey channel or Page by itself, or how to connect it first. */
-function AutoUpload({ post, platform }: { post: JourneyPost; platform: JourneyAutoPlatform }) {
-  const connected = platform === 'youtube' ? isYoutubeConnected('journey') : Boolean(facebookConnection('journey'));
-  if (!connected) {
+/** The Short's automatic upload: running, how to connect the channel, or a button to try (again). */
+function YoutubeUpload({ post }: { post: JourneyPost }) {
+  if (!isYoutubeConnected('journey')) {
     return (
       <p className="kecil muted" style={{ margin: 0 }}>
-        Upload otomatis: hubungkan dulu akun {JOURNEY_PLATFORM_LABEL[platform]} tasnie.journey di <Link href="/journey/koneksi">Koneksi Akun</Link>.
+        Upload otomatis: hubungkan dulu channel YouTube tasnie.journey di <Link href="/journey/koneksi">Koneksi Akun</Link>.
       </p>
     );
   }
-  if (isBusy(journeyUploadMarker(post.id, platform))) return <p className="kecil" style={{ margin: 0 }}>⏳ Mengupload ke {JOURNEY_PLATFORM_LABEL[platform]}…</p>;
-  const when = post.scheduledFor ? `terjadwal ${post.scheduledFor.replace('T', ' ')} (langsung tayang kalau jamnya sudah lewat)` : 'langsung tayang';
+  if (isBusy(journeyUploadMarker(post.id, 'youtube'))) return <p className="kecil" style={{ margin: 0 }}>⏳ Mengupload ke YouTube…</p>;
   return (
     <form action={uploadJourneyTo} className="row" style={{ gap: 8 }}>
       <input type="hidden" name="id" value={post.id} />
-      <input type="hidden" name="platform" value={platform} />
-      <SubmitButton teksProses="Memulai upload…">🚀 Upload otomatis</SubmitButton>
-      <span className="kecil muted">{when}</span>
+      <input type="hidden" name="platform" value="youtube" />
+      <SubmitButton teksProses="Memulai upload…">🚀 Upload ke YouTube sekarang</SubmitButton>
+      <span className="kecil muted">Biasanya otomatis saat reel disetujui; pakai ini kalau tadi gagal.</span>
+    </form>
+  );
+}
+
+/** Ask the caption specialist to write every platform's caption again. */
+function CaptionRewrite({ post, busy }: { post: JourneyPost; busy: boolean }) {
+  return (
+    <form action={rewriteJourneyCaptions} className="row" style={{ gap: 8 }}>
+      <input type="hidden" name="id" value={post.id} />
+      <SubmitButton className="sekunder kecil" teksProses="Menulis…" disabled={busy}>
+        ✍️ {post.captions ? 'Tulis ulang caption per platform' : 'Tulis caption khusus per platform'}
+      </SubmitButton>
+      <span className="kecil muted">Pembuka, kata kunci pencarian, dan hashtag disesuaikan dengan tiap platform.</span>
     </form>
   );
 }
@@ -420,6 +441,7 @@ export default async function JourneyPostPage({ params }: { params: Promise<{ id
   const canRevise = !busy && ['needs_script_approval', 'needs_review', 'failed'].includes(post.status);
   const showPlatforms = post.status === 'ready' || post.status === 'posted';
   const showSchedule = showPlatforms || post.status === 'needs_review';
+  const postTimes = platformPostTimes(post.scheduledFor, loadConfig().journeySchedule);
   return (
     <div className="stack">
       <AutoRefresh aktif={busy || uploading || publishing} detik={AUTO_REFRESH_SECONDS} />
@@ -449,8 +471,9 @@ export default async function JourneyPostPage({ params }: { params: Promise<{ id
       {showPlatforms ? <UploadChecklist post={post} /> : null}
       {showPlatforms ? (
         <div className="stack" style={{ gap: 8 }}>
+          <CaptionRewrite post={post} busy={busy} />
           {JOURNEY_PLATFORMS.map((platform) => (
-            <PlatformPanel key={platform} post={post} platform={platform} />
+            <PlatformPanel key={platform} post={post} platform={platform} postAt={postTimes[platform]} />
           ))}
         </div>
       ) : null}
