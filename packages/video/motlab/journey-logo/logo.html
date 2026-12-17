@@ -6,7 +6,7 @@
 // tasnie.journey logo: the word تسنيم (Tasnim, the spring of Paradise, QS. Al-Mutaffifin 83:27-28) in gold Naskh,
 // a single drop above it as the source, and a stream flowing out of the final mim's tail beneath the word.
 // ?bg=night (profile picture) | clear (transparent) | cream (light paper); ?layout=mark | wide; ?scale=N;
-// ?concept=tasnim (default) | tetes (inside a drop) | mihrab (arch and stream) | latin ("tasnie", drop as the i's dot).
+// ?concept=tasnim (default) | tetes (inside a drop) | mihrab (arch with the calligraphy, and stream) | latin ("tasnie", drop as the i's dot).
 const params = new URLSearchParams(location.search);
 const SCALE = parseFloat(params.get('scale') || '1');
 const BG = params.get('bg') || 'night';
@@ -106,8 +106,8 @@ function mark(cx, cy, size) {
   const word = LETTERS.map((l) => l.text).join('');
   const width = g.measureText(word).width;
   const right = width / 2, left = -width / 2, base = size * 0.2;
-  const fill = goldFill(base - size * 0.9, base + size * 0.5);
-  if (BG !== 'cream') { g.shadowColor = 'rgba(241,207,160,0.35)'; g.shadowBlur = size * 0.1; }
+  const fill = WORD_COLOR ?? goldFill(base - size * 0.9, base + size * 0.5);
+  if (BG !== 'cream' || WORD_COLOR) { g.shadowColor = 'rgba(241,207,160,0.45)'; g.shadowBlur = size * 0.12; }
   g.fillStyle = fill; g.fillText(word, right, base);
   g.shadowBlur = 0;
   // drops in place of the dots
@@ -204,8 +204,12 @@ function archMark(cx, cy, size) {
   g.restore();
   g.save(); g.lineWidth = size * 0.012; g.strokeStyle = fill; g.globalAlpha = 0.7; g.lineCap = 'round';
   g.beginPath(); g.moveTo(cx - w * 1.5, base); g.lineTo(cx - w * 1.08, base); g.moveTo(cx + w * 1.08, base); g.lineTo(cx + w * 1.5, base); g.stroke(); g.restore();
-  drop(cx, cy - size * 0.48, size * 0.07, fill);
+  // the small Tasnim calligraphy in the doorway, above the rising sun (its dots are drops, without the stream)
+  calligraphy(cx, cy - size * 0.34, size * ARCH_WORD_SHARE, { stream: false, color: C.cream });
 }
+
+/** Height of the calligraphy in the doorway, as a share of the arch's size. */
+const ARCH_WORD_SHARE = 0.34;
 
 /** Concept "latin": "tasnie" in the serif with a drop for the dot of the i, ripples beneath. */
 function latinMark(cx, cy, size) {
@@ -221,12 +225,14 @@ function latinMark(cx, cy, size) {
   ripples(cx, cy + size * 0.28, size * 1.3, fill, 2);
 }
 
-function calligraphy(cx, cy, size, { stream = true } = {}) {
-  STREAM = stream;
+function calligraphy(cx, cy, size, { stream = true, color } = {}) {
+  STREAM = stream; WORD_COLOR = color;
   mark(cx, cy, size);
-  STREAM = true;
+  STREAM = true; WORD_COLOR = undefined;
 }
 let STREAM = true;
+/** A plain colour for the word instead of the gold gradient (the cream word in the arch's doorway). */
+let WORD_COLOR;
 
 function render() {
   g.setTransform(SCALE, 0, 0, SCALE, 0, 0);
@@ -239,7 +245,13 @@ function render() {
     g.font = `500 ${size}px Jakarta`; g.fillStyle = ink(); g.fillText(CONCEPT === 'latin' ? 'JOURNEY' : 'TASNIE JOURNEY', SIZE.w / 2, y); g.restore();
   };
   if (CONCEPT === 'tetes') { dropMark(SIZE.w / 2, SIZE.h * 0.56, 215); name(SIZE.h * 0.91, 40); return; }
-  if (CONCEPT === 'mihrab') { archMark(SIZE.w / 2, SIZE.h * 0.44, 340); name(SIZE.h * 0.93, 40); return; }
+  if (CONCEPT === 'mihrab' && LAYOUT === 'wide') {
+    archMark(SIZE.w / 2, SIZE.h * 0.4, 250);
+    g.textAlign = 'center'; g.direction = 'ltr'; g.font = '500 80px Lora'; g.fillStyle = ink();
+    g.fillText('tasnie.journey', SIZE.w / 2, SIZE.h * 0.93);
+    return;
+  }
+  if (CONCEPT === 'mihrab') { archMark(SIZE.w / 2, named ? SIZE.h * 0.44 : SIZE.h * 0.47, 340); name(SIZE.h * 0.93, 40); return; }
   if (CONCEPT === 'latin') { latinMark(SIZE.w / 2, SIZE.h * 0.55, 230); name(SIZE.h * 0.8); return; }
   if (LAYOUT === 'wide') {
     mark(SIZE.w / 2, SIZE.h * 0.34, 230);
