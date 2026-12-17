@@ -434,3 +434,15 @@ describe('hadithRecitedFeedback', () => {
     expect(feedback).toContain('artinya');
   });
 });
+
+describe('speaking a hadith by its meaning', () => {
+  it('lets the AI voice read the meaning of a hadith shown on a card without Latin', () => {
+    const scene = { type: 'prayer' as const, narration: "Beliau bersabda, artinya: 'Jangan marah.'", prayer: { arabic: 'لَا تَغْضَبْ', latin: '' } };
+    expect(needsHumanVoice(scene)).toBe(false);
+  });
+
+  it('still asks for a recording when that card scene reads Arabic aloud', () => {
+    const scene = { type: 'prayer' as const, narration: 'Lā taghḍab.', prayer: { arabic: 'لَا تَغْضَبْ', latin: '' } };
+    expect(needsHumanVoice(scene)).toBe(true);
+  });
+});

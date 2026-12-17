@@ -134,6 +134,8 @@ export function speaksArabic(scene: SpokenScene): boolean {
   // the prayer card's Latin wording read aloud, even without recognisable words or marks
   const latin = lettersOnly(scene.prayer?.latin ?? '');
   if (latin.length >= 12 && lettersOnly(scene.narration).includes(latin.slice(0, 12))) return true;
+  // a card without Latin shows a hadith whose meaning is spoken: nothing Arabic was found in the narration
+  if (scene.prayer && !scene.prayer.latin?.trim()) return false;
   // a prayer scene whose narration is not clearly Indonesian is treated as a recitation, to be safe
   if (scene.type === 'prayer' || scene.prayer) return indonesianWords(scene.narration) < 3 || (scene.narration.match(ARABIC_WORDS)?.length ?? 0) > 0;
   return false;
