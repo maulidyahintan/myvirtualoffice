@@ -1,8 +1,8 @@
 {
   "id": "journey-overthinking-dan-cemas-masa-depan-wuda",
-  "status": "needs_review",
+  "status": "ready",
   "created": "2026-12-16T13:52:37.822Z",
-  "updated": "2026-12-17T10:03:57.155Z",
+  "updated": "2026-12-17T10:17:33.972Z",
   "idea": {
     "theme": "overthinking dan cemas masa depan",
     "feeling": "tiap malam berfikir bagaimana cara mendapatkan uang, bagaimana masa depan keluarga, bagaimana caranya mendapatkan ini itu banyak sekali pikiran dunia",
@@ -134,9 +134,23 @@
       "time": "2026-12-17T10:03:57.155Z",
       "by": "video-creator",
       "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-17T10:16:55.387Z",
+      "by": "pemilik",
+      "message": "Disetujui; dijadwalkan 2026-12-17 18:15. YouTube diupload otomatis; platform lain diposting manual lalu dicentang"
+    },
+    {
+      "time": "2026-12-17T10:17:08.459Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), langsung tayang: https://www.youtube.com/shorts/bE_oT327kvg"
+    },
+    {
+      "time": "2026-12-17T10:17:33.972Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (9 file)"
     }
   ],
-  "note": "Reel & carousel siap ditonton",
   "script": {
     "title": "Overthinking Tiap Malam: Tawakal Itu Melangkah, Lalu Menitipkan Hasilnya (QS. Ath-Thalaq: 2–3)",
     "beats": [
@@ -298,5 +312,28 @@
       "slide-07.jpg"
     ],
     "carouselZip": "carousel.zip"
+  },
+  "scheduledFor": "2026-12-17T18:15",
+  "posted": {
+    "youtube": {
+      "at": "2026-12-17T10:17:08.459Z",
+      "url": "https://www.youtube.com/shorts/bE_oT327kvg"
+    }
+  },
+  "drive": {
+    "folderId": "17q6YpPA5AdWt0nWkeP8c3Lmx8H1M5LNo",
+    "url": "https://drive.google.com/drive/folders/17q6YpPA5AdWt0nWkeP8c3Lmx8H1M5LNo",
+    "uploadedAt": "2026-12-17T10:17:33.971Z",
+    "files": {
+      "reel.mp4": "1PaKhMGpWuWMCejLcQMPhjSQCCOgA8BGE",
+      "slide-01.jpg": "1fbBu8BMHd48L1ANTM95kdbL6ywVkLkpU",
+      "slide-02.jpg": "1ThCTiXNNjuq1SZK_eX418ddcW_Ynix87",
+      "slide-03.jpg": "1FqflXR6wIp7K_5wymCcJSYhrUtnrG6Cs",
+      "slide-04.jpg": "1WNFaEA3g4g4W7O029pryLfvmQtSmv3Ag",
+      "slide-05.jpg": "1ypW9wEZPN7OdXh467uy6JZI7265cTgwV",
+      "slide-06.jpg": "1IIvkw1ZE0orOaRrT3_6UavWWngXNnYdv",
+      "slide-07.jpg": "1VuzOjYrhY3CrDhciJEX-Tk9m9lda18os",
+      "caption.txt": "164egpMRZc-y01HmFV1rU9VnHz_fePQ7V"
+    }
   }
 }

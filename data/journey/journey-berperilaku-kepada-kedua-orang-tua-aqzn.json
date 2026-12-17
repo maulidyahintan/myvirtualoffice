@@ -1,0 +1,161 @@
+{
+  "id": "journey-berperilaku-kepada-kedua-orang-tua-aqzn",
+  "status": "needs_script_approval",
+  "created": "2026-12-17T10:07:10.115Z",
+  "updated": "2026-12-17T10:08:09.112Z",
+  "idea": {
+    "theme": "berperilaku kepada kedua orang tua",
+    "feeling": "mungkin memang ketika kita semakin dewasa, pasti ada hal yang membuat kta tidak…",
+    "angle": "",
+    "evidence": "an nisa",
+    "ownerNotes": "mungkin memang ketika kita semakin dewasa, pasti ada hal yang membuat kta tidak setuju dengan orang tua kita, bersinggungan atau bertentangan bahkan berantem dengan kedua orang tua kita. mungkin kita emosi, pengen marah, pengen bentak, pengen pergi aja udah. tapi tau ga ? di al quran surat an nisa disampaikan, kita tidak boleh bahkan hanya dengan berkata \"ah\" kepada orang tua kita."
+  },
+  "log": [
+    {
+      "time": "2026-12-17T10:07:10.115Z",
+      "by": "pemilik",
+      "message": "Ide: mungkin memang ketika kita semakin dewasa, pasti ada hal yang membuat kta tidak…"
+    },
+    {
+      "time": "2026-12-17T10:07:10.116Z",
+      "by": "pemilik",
+      "message": "Ide dari pemilik; langsung ditulis"
+    },
+    {
+      "time": "2026-12-17T10:07:10.811Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-17T10:08:09.112Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    }
+  ],
+  "note": "Naskah siap diperiksa",
+  "script": {
+    "title": "Kesal dengan Orang Tua? Bahkan \"Ah\" pun Jangan (QS. Al-Isra: 23)",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Lagi kesal sama orang tua? Sebelum kata-katamu keluar, dengarkan ini dulu.",
+        "onScreen": "Lagi kesal sama orang tua? Dengarkan ini dulu."
+      },
+      {
+        "kind": "feeling",
+        "narration": "Makin dewasa, kita makin sering beda pendapat dengan mereka. Rasanya ingin membentak, ingin pergi saja. Itu manusiawi, kamu tidak sendirian.",
+        "onScreen": "Makin dewasa, makin sering beda pendapat. Itu manusiawi."
+      },
+      {
+        "kind": "verse",
+        "narration": "Allah berfirman, jika salah satu atau keduanya sudah lanjut usia di sisimu, jangan katakan ah kepada mereka, jangan membentak mereka, dan ucapkanlah perkataan yang mulia.",
+        "onScreen": "Jangan katakan \"ah\", jangan membentak, ucapkan kata yang mulia.",
+        "arabic": "إِمَّا يَبْلُغَنَّ عِندَكَ ٱلْكِبَرَ أَحَدُهُمَآ أَوْ كِلَاهُمَا فَلَا تَقُل لَّهُمَآ أُفٍّ وَلَا تَنْهَرْهُمَا وَقُل لَّهُمَا قَوْلًا كَرِيمًا",
+        "source": "QS. Al-Isra: 23"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Bahkan kata ah saja tidak boleh. Kata sekecil itu, Allah perhatikan. Kita boleh tidak setuju, tapi suara kita tidak perlu meninggi.",
+        "onScreen": "Kamu boleh tidak setuju. Tapi jangan lupa cara menghormati."
+      },
+      {
+        "kind": "step",
+        "narration": "Kalau emosi mulai naik, diam dulu sebentar. Tarik napas, lalu bisikkan doa ini. Ya Allah, sayangilah mereka, sebagaimana mereka mengasuhku waktu kecil.",
+        "onScreen": "Diam sejenak, lalu doakan mereka.",
+        "arabic": "رَّبِّ ٱرْحَمْهُمَا كَمَا رَبَّيَانِى صَغِيرًا",
+        "source": "QS. Al-Isra: 24"
+      },
+      {
+        "kind": "cta",
+        "narration": "Mari kita lembutkan hati, dan serahkan hubungan kita dengan mereka kepada Allah.",
+        "onScreen": "Lembutkan hati, serahkan semuanya kepada Allah."
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Dan Tuhanmu telah memerintahkan agar kamu jangan menyembah selain Allah dan hendaklah berbuat baik kepada ibu bapak. Jika salah seorang di antara keduanya atau kedua-duanya sampai berusia lanjut dalam pemeliharaanmu, maka sekali-kali janganlah engkau mengatakan kepada keduanya perkataan \"ah\" dan janganlah engkau membentak keduanya, dan ucapkanlah kepada keduanya perkataan yang mulia.",
+        "source": "QS. Al-Isra: 23"
+      },
+      {
+        "text": "Dan rendahkanlah dirimu terhadap keduanya dengan penuh kasih sayang, dan ucapkanlah, \"Wahai Tuhanku, sayangilah keduanya sebagaimana mereka berdua telah mendidik aku pada waktu kecil.\"",
+        "source": "QS. Al-Isra: 24"
+      },
+      {
+        "text": "Dan sembahlah Allah dan janganlah kamu mempersekutukan-Nya dengan sesuatu apa pun. Dan berbuat baiklah kepada kedua orang tua.",
+        "source": "QS. An-Nisa: 36"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Lagi kesal sama orang tua?",
+        "body": "Sebelum kata-katamu keluar, baca ini dulu."
+      },
+      {
+        "kind": "body",
+        "title": "Itu manusiawi",
+        "body": "Makin dewasa, kita makin sering beda pendapat dengan orang tua. Kadang sampai ingin membentak, ingin pergi saja. Kamu tidak sendirian merasakannya."
+      },
+      {
+        "kind": "verse",
+        "title": "Allah berfirman",
+        "body": "\"Janganlah engkau mengatakan kepada keduanya perkataan 'ah', janganlah engkau membentak keduanya, dan ucapkanlah kepada keduanya perkataan yang mulia.\"",
+        "arabic": "فَلَا تَقُل لَّهُمَآ أُفٍّ وَلَا تَنْهَرْهُمَا وَقُل لَّهُمَا قَوْلًا كَرِيمًا",
+        "source": "QS. Al-Isra: 23"
+      },
+      {
+        "kind": "body",
+        "title": "Bahkan \"ah\" saja",
+        "body": "Kata sekecil itu pun Allah perhatikan. Kamu boleh tidak setuju. Tapi jangan lupa cara menghormati."
+      },
+      {
+        "kind": "verse",
+        "title": "Langkah kecil hari ini",
+        "body": "Saat emosi naik, diam sejenak. Tarik napas, lalu bisikkan: \"Ya Allah, sayangilah keduanya sebagaimana mereka mengasuhku waktu kecil.\"",
+        "arabic": "رَّبِّ ٱرْحَمْهُمَا كَمَا رَبَّيَانِى صَغِيرًا",
+        "source": "QS. Al-Isra: 24"
+      },
+      {
+        "kind": "cta",
+        "body": "Mari kita lembutkan hati, dan serahkan hubungan kita dengan orang tua kepada Allah."
+      }
+    ],
+    "caption": "Makin dewasa, makin banyak hal yang membuat kita tidak sejalan dengan orang tua. Kadang sampai bersitegang, emosi, ingin membentak, atau ingin pergi saja. Perasaan itu manusiawi.\n\nTapi Allah mengingatkan kita dalam QS. Al-Isra: 23, jangan katakan \"ah\" kepada mereka, jangan membentak, dan ucapkanlah perkataan yang mulia. Bahkan kata sekecil \"ah\" pun Allah perhatikan. Dalam QS. An-Nisa: 36, Allah juga menyandingkan perintah berbuat baik kepada orang tua dengan perintah menyembah Allah.\n\nKita boleh berbeda pendapat. Yang kita jaga adalah caranya. Saat emosi naik, diam sejenak, lalu doakan mereka dengan doa dari QS. Al-Isra: 24: \"Ya Allah, sayangilah keduanya sebagaimana mereka mengasuhku waktu kecil.\"\n\nSemoga Allah melembutkan hati kita dan hati mereka. Mari kita serahkan hubungan kita dengan orang tua kepada Allah, dan terus mendoakan mereka.",
+    "hashtags": [
+      "birrulwalidain",
+      "berbaktikepadaorangtua",
+      "orangtua",
+      "renunganislami",
+      "nasihatislami",
+      "pengingatdiri",
+      "alquran",
+      "alisra23",
+      "doauntukorangtua",
+      "muslimah",
+      "hijrah",
+      "islamitu_indah",
+      "tasniejourney",
+      "reelsislami",
+      "quotesislami"
+    ],
+    "shortTitle": "Kesal sama Orang Tua? Bahkan Kata \"Ah\" pun Dilarang | QS. Al-Isra 23",
+    "voice": "female"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "Catatan untuk pemilik: larangan berkata \"ah\" (uff) ada di QS. Al-Isra: 23, bukan di An-Nisa. Naskah sudah benar memakai Al-Isra: 23. An-Nisa: 36 hanya dipakai di caption sebagai dalil pendukung, dan isinya juga tepat.",
+      "Syariat: teks Arab QS. Al-Isra: 23 (potongan) dan QS. Al-Isra: 24 (doa rabbirhamhuma) sesuai mushaf. Terjemahannya juga sesuai dengan terjemahan Kemenag.",
+      "Narasi tidak memuat huruf Arab atau transliterasi. Kata \"ah\" adalah terjemahan dari 'uff', jadi aman dibacakan.",
+      "Beat feeling kedua ('Kata sekecil itu, Allah perhatikan') sesuai dengan penjelasan Ibnu Katsir: 'uff' adalah tingkat ucapan buruk yang paling rendah, dan itu pun dilarang. Tidak ada tafsir karangan.",
+      "Tidak ada visualisasi tokoh, tidak ada khilafiyah, dan nama Allah tidak diganti dengan 'Dia'.",
+      "Daya sebar: hook beat 1 cuma 5 kata ('Lagi kesal sama orang tua?') dan menyebut perasaan penonton. Seluruh hook 12 kata dan memberi alasan untuk terus menonton. Validasi datang sebelum nasihat, dan alurnya hook → validasi → ayat → langkah kecil → ajakan sudah lengkap.",
+      "Kalimat 'Kamu boleh tidak setuju. Tapi jangan lupa cara menghormati.' layak di-screenshot.",
+      "Ajakan penutup lembut dan mengajak berserah kepada Allah, tanpa meminta simpan, kirim, like, atau follow.",
+      "Saran kecil (opsional, tidak wajib): kind slide 5 sebaiknya 'step' saja, bukan 'verse', karena judulnya 'Langkah kecil hari ini'. Hashtag 'hijrah' kurang relevan dengan topik birrul walidain, jadi bisa diganti 'baktiorangtua'.",
+      "Suara female cocok dengan penonton utama (muslimah 18–40) dan dengan nada narasi yang lembut. Panjang narasinya kira-kira 95–100 kata, jadi pas untuk reel sekitar 70 detik."
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "id": "journey-ain-itu-nyata-sihir-juga-nyata-mima",
-  "status": "voicing",
+  "status": "needs_review",
   "created": "2026-12-17T09:20:19.906Z",
-  "updated": "2026-12-17T10:03:51.156Z",
+  "updated": "2026-12-17T10:08:44.865Z",
   "idea": {
     "theme": "ain itu nyata, sihir juga nyata",
     "feeling": "tau ga ? tidak semua orang berbahagia dengan kebahagiaan kita, begitu juga…",
@@ -70,9 +70,39 @@
       "time": "2026-12-17T10:03:51.156Z",
       "by": "pemilik",
       "message": "Naskah disetujui; mengisi suara AI"
+    },
+    {
+      "time": "2026-12-17T10:04:12.907Z",
+      "by": "journey-caption",
+      "message": "Caption ditulis untuk 5 platform"
+    },
+    {
+      "time": "2026-12-17T10:04:12.910Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-17T10:06:04.446Z",
+      "by": "pengisi-suara",
+      "message": "5 beat sudah bersuara"
+    },
+    {
+      "time": "2026-12-17T10:06:04.447Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-17T10:08:30.717Z",
+      "by": "animator",
+      "message": "Animasi doodle 5 adegan ditulis (percobaan ke-1)"
+    },
+    {
+      "time": "2026-12-17T10:08:44.865Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
     }
   ],
-  "note": "Naskah disetujui; mengisi suara AI",
+  "note": "Reel & carousel siap ditonton",
   "script": {
     "title": "Ain itu nyata: menjaga hati dari hasad dan bisikan setan, hati kita dan hati orang lain (QS. An-Nas: 4–5)",
     "beats": [
@@ -205,5 +235,77 @@
       "Fokus dalil di reel: ada hadits ain, An-Nas: 4–5, dan Ibnu Majah 3509 sekaligus. Jadikan An-Nas sebagai ayat inti. Hadits ain cukup satu kalimat pengantar (dengan sumber di layar), dan Ibnu Majah 3509 hanya sebagai langkah kecil. Ini sudah hampir begitu, tinggal dirapikan sesuai catatan di atas.",
       "Sudah baik: dalil dan nomornya benar (Bukhari 5740/Muslim 2187, Abu Dawud 5082/Tirmidzi 3575, Ibnu Majah 3509, Al-Falaq: 5, Yusuf: 64), tema sihir tidak dikembangkan secara spekulatif, narasi tanpa huruf Arab, tidak ada 'Dia', CTA lembut tanpa meminta simpan/bagikan, hook 15 kata dan bebas menghakimi ('Kita pun kadang begitu'), dan suara female cocok dengan materinya. Carousel lengkap dari cover sampai CTA."
     ]
+  },
+  "captions": {
+    "instagram": {
+      "caption": "Pernah ikut senang untuk orang lain, tapi diam-diam ada rasa sesak juga di dada? 🤍\n\nKamu tidak sendirian. Rasa itu datang tanpa diundang, dan hati siapa pun bisa merasakannya. Rasulullah ﷺ bersabda, \"Ain itu benar adanya\" (HR. Bukhari no. 5740 dan Muslim no. 2187). Karena itu, menjaga hati dari iri dan hasad bukan cuma soal orang lain. Ini juga soal hati kita sendiri.\n\nAllah mengajarkan kita berlindung dari kejahatan bisikan setan yang bersembunyi, yang membisikkan ke dalam dada manusia (QS. An-Nas: 4–5). Ibnu Abbas menjelaskan, bisikan itu mundur saat kita mengingat Allah (Tafsir Ibnu Katsir, QS. An-Nas: 4).\n\nLangkah kecil hari ini: setiap kali melihat nikmat orang lain, doakan keberkahan untuknya (HR. Ibnu Majah no. 3509). Doa itu menjaga hatimu, dan hati mereka juga. 🌿\n\nTulis aamiin kalau kamu juga sedang belajar menjaga hati.",
+      "hashtags": [
+        "renunganislam",
+        "pengingatdiri",
+        "ainitunyata",
+        "menjagahati",
+        "penyakithati"
+      ]
+    },
+    "tiktok": {
+      "caption": "Ain itu nyata. Ini cara menjaga hati dari iri dan hasad menurut Al-Qur'an dan hadits: ingat Allah, lalu doakan keberkahan untuk nikmat orang lain. Kamu lebih sering takut kena ain, atau takut hatimu sendiri yang iri?",
+      "hashtags": [
+        "dakwahislam",
+        "renunganislam",
+        "ainitunyata",
+        "menjagahati"
+      ]
+    },
+    "youtube": {
+      "caption": "Ain itu nyata, dan rasa iri bisa muncul di hati siapa pun, termasuk hati kita sendiri. Renungan islam ini mengajak kamu berlindung kepada Allah dari bisikan setan di dalam dada, sesuai penjelasan Ibnu Abbas bahwa bisikan itu mundur saat kita mengingat Allah. Langkah kecilnya: doakan keberkahan setiap kali melihat nikmat orang lain.\n\nSumber: HR. Bukhari no. 5740 & Muslim no. 2187; QS. An-Nas: 4–5; Tafsir Ibnu Katsir QS. An-Nas: 4; HR. Ibnu Majah no. 3509.",
+      "hashtags": [
+        "ainitunyata",
+        "renunganislam",
+        "menjagahati"
+      ],
+      "title": "Ain itu nyata: cara menjaga hati dari iri dan hasad"
+    },
+    "facebook": {
+      "caption": "Ada saat ketika kita melihat teman menikah, saudara dapat rezeki, atau tetangga diberi nikmat yang lama kita harapkan. Kita ikut tersenyum, tapi di dalam ada rasa sesak yang tidak pernah kita undang. Itu manusiawi. Tapi kalau dibiarkan, rasa itu bisa berubah jadi prasangka, kebencian, dan batin yang lelah sendiri.\n\nRasulullah ﷺ bersabda, \"Ain itu benar adanya\" (HR. Bukhari no. 5740 dan Muslim no. 2187). Allah pun mengajarkan kita berlindung dari bisikan setan yang bersembunyi di dalam dada manusia (QS. An-Nas: 4–5). Ibnu Abbas menjelaskan, bisikan itu mundur saat kita mengingat Allah (Tafsir Ibnu Katsir).\n\nMulai hari ini, saat melihat nikmat orang lain, doakan keberkahan untuknya (HR. Ibnu Majah no. 3509). Semoga Allah menjaga hati kita, hati keluarga kita, dan hati orang-orang di sekitar kita. Aamiin 🤲",
+      "hashtags": [
+        "renunganislam",
+        "ainitunyata",
+        "menjagahati"
+      ]
+    },
+    "threads": {
+      "caption": "Kadang yang paling susah dijaga dari iri bukan hati orang lain, tapi hati kita sendiri. Aku sedang belajar satu hal kecil: setiap melihat nikmat orang lain, langsung doakan keberkahan untuknya. Kamu biasanya melakukan apa kalau rasa sesak itu datang?",
+      "hashtags": [
+        "renunganislam"
+      ]
+    }
+  },
+  "audio": [
+    "suara-1-mxre88tq.wav",
+    "suara-2-mxre8lte.wav",
+    "suara-3-mxre8ssu.wav",
+    "suara-4-mxre97ks.wav",
+    "suara-5-mxre9cbf.wav"
+  ],
+  "audioSeconds": [
+    10.010958333333333,
+    18.250958333333333,
+    11.930958333333333,
+    10.010958333333333,
+    8.330958333333333
+  ],
+  "voiceModel": "gemini-2.5-flash-preview-tts",
+  "animationKey": "e97a1619",
+  "files": {
+    "reel": "reel.mp4",
+    "slides": [
+      "slide-01.jpg",
+      "slide-02.jpg",
+      "slide-03.jpg",
+      "slide-04.jpg",
+      "slide-05.jpg",
+      "slide-06.jpg"
+    ],
+    "carouselZip": "carousel.zip"
   }
 }

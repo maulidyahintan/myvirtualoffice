@@ -1,8 +1,8 @@
 {
   "id": "journey-kenapa-harus-pusing-memeikirkan-harus-be-864b",
-  "status": "needs_script_approval",
+  "status": "needs_review",
   "created": "2026-12-17T00:45:17.435Z",
-  "updated": "2026-12-17T04:51:54.352Z",
+  "updated": "2026-12-17T10:20:06.372Z",
   "idea": {
     "theme": "kenapa harus pusing memeikirkan harus berbuat apa? bagaimana besok ?",
     "feeling": "kita manusia bingung banget harus bagaimana agar bagaimana, besok gimana nanti bagaimana, semuanya pusing difikirin",
@@ -59,9 +59,54 @@
       "time": "2026-12-17T10:03:08.835Z",
       "by": "pemilik",
       "message": "\"Dia\" diganti \"Allah\" di naskah (4×); suara lama tetap dipakai"
+    },
+    {
+      "time": "2026-12-17T10:10:12.044Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui; mengisi suara AI"
+    },
+    {
+      "time": "2026-12-17T10:10:34.861Z",
+      "by": "journey-caption",
+      "message": "Caption ditulis untuk 5 platform"
+    },
+    {
+      "time": "2026-12-17T10:10:34.864Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-17T10:12:08.950Z",
+      "by": "pengisi-suara",
+      "message": "Suara berhenti di beat 6: Google tidak mengirim suara (sudah dicoba 2 kali); coba lagi sebentar lagi, atau ubah sedikit kalimat adegannya"
+    },
+    {
+      "time": "2026-12-17T10:14:42.588Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-17T10:14:58.849Z",
+      "by": "pengisi-suara",
+      "message": "7 beat sudah bersuara"
+    },
+    {
+      "time": "2026-12-17T10:14:58.849Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-17T10:19:41.923Z",
+      "by": "animator",
+      "message": "Animasi doodle 7 adegan ditulis (percobaan ke-1)"
+    },
+    {
+      "time": "2026-12-17T10:20:06.372Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
     }
   ],
-  "note": "Suara berhenti di beat 3: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi hari ini pukul 15.00 WIB (±7 jam 2 menit lagi)",
+  "note": "Reel & carousel siap ditonton",
   "script": {
     "title": "Pusing Mikirin Besok? Belajar Tenang dari Lebah (QS. An-Nahl: 68–69)",
     "beats": [
@@ -179,5 +224,82 @@
     ],
     "shortTitle": "Pusing Mikirin Masa Depan? Belajar Tawakal dari Lebah | QS An-Nahl 68-69",
     "voice": "male"
+  },
+  "captions": {
+    "instagram": {
+      "caption": "Belum juga tidur, kepalamu sudah sibuk menyusun skenario besok. Kalau ini gagal, terus gimana? 🌙\n\nItu wajar, kok. Kamu manusia. Kamu punya rencana, dan wajar juga punya rasa takut. Tapi kalau kamu sedang mencari cara tenang saat overthinking, coba tarik napas sebentar, lalu lihat seekor makhluk kecil yang Allah abadikan dalam Al-Qur'an.\n\nAllah mengilhamkan kepada lebah di mana ia membangun sarang dan ke mana ia terbang mencari makan. Allah juga memudahkan jalannya (QS. An-Nahl: 68–69). Menurut Tafsir Ibnu Katsir, karena jalan itu dimudahkan, lebah bisa pulang ke sarangnya tanpa tersesat. Kalau lebah kecil saja Allah bimbing, apalagi kamu.\n\nTugasmu berusaha. Mengatur hasilnya, itu urusan Allah. Hari ini, kerjakan saja satu hal yang ada di depanmu, lalu bisikkan: \"Cukuplah Allah bagiku, tiada Tuhan selain Allah, kepada-Nya aku bertawakal\" (QS. At-Taubah: 129).\n\nSatu hal kecil apa yang mau kamu kerjakan hari ini? 🤍",
+      "hashtags": [
+        "renunganislam",
+        "pengingatdiri",
+        "tawakal",
+        "overthinking",
+        "suratannahl"
+      ]
+    },
+    "tiktok": {
+      "caption": "Cara tenang saat overthinking mikirin masa depan, belajar dari lebah di QS. An-Nahl: 68–69. Kalau lebah kecil saja Allah bimbing sampai pulang tanpa tersesat, apalagi kamu. Hal apa yang paling sering bikin kamu kepikiran soal besok?",
+      "hashtags": [
+        "dakwahislam",
+        "renunganislam",
+        "overthinking",
+        "tawakal"
+      ]
+    },
+    "youtube": {
+      "caption": "Kepala penuh mikirin besok harus gimana? Renungan Islam ini mengajak kamu belajar tawakal kepada Allah dari lebah, makhluk kecil yang Allah ilhamkan ke mana harus terbang dan Allah mudahkan jalan pulangnya. Tugasmu berusaha, hasilnya serahkan kepada Allah, lalu amalkan doa tawakal dari QS. At-Taubah: 129.\n\nSumber: QS. An-Nahl: 68–69 (Tafsir Ibnu Katsir); QS. At-Taubah: 129.",
+      "hashtags": [
+        "renunganislam",
+        "overthinking",
+        "tawakal"
+      ],
+      "title": "Overthinking soal besok? Belajar tenang dari lebah"
+    },
+    "facebook": {
+      "caption": "Ada malam-malam ketika badan sudah berbaring, tapi pikiran masih bekerja. Besok harus bagaimana? Kalau rencana ini tidak berjalan, lalu apa? Kalau kamu sedang di malam seperti itu, pelan-pelan dulu, ya. Kamu tidak harus memikirkan semuanya sekaligus.\n\nDalam QS. An-Nahl: 68–69, Allah bercerita tentang lebah. Lebah tidak pernah belajar di mana harus membangun sarang atau ke mana harus terbang mencari makan. Allah yang mengilhamkan semuanya. Menurut Tafsir Ibnu Katsir, Allah memudahkan jalannya, sehingga lebah selalu bisa pulang ke sarangnya tanpa tersesat. Kalau makhluk sekecil itu saja Allah bimbing, apalagi kamu.\n\nTugas kita berusaha, sedangkan hasilnya urusan Allah. Semoga Allah menenangkan hati kita yang lelah memikirkan hari esok, dan menjadikan kita hamba yang bertawakal: \"Cukuplah Allah bagiku, tiada Tuhan selain Allah, kepada-Nya aku bertawakal\" (QS. At-Taubah: 129). Tulis aamiin kalau kamu juga sedang belajar berserah. 🤲",
+      "hashtags": [
+        "renunganislam",
+        "tawakalkepadaAllah",
+        "pengingatdiri"
+      ]
+    },
+    "threads": {
+      "caption": "Aku sering capek sendiri mikirin besok. Lalu aku ingat lebah: Allah mengilhamkan ke mana ia harus terbang, dan Allah memudahkan jalannya sampai ia pulang tanpa tersesat (QS. An-Nahl: 68–69). Kalau lebah saja Allah bimbing, kenapa aku merasa harus mengatur semuanya sendiri? Kamu biasanya overthinking soal apa?",
+      "hashtags": [
+        "renunganislam"
+      ]
+    }
+  },
+  "audio": [
+    "suara-1-mxref9a8.wav",
+    "suara-2-mxreffks.wav",
+    "suara-3-mxrefmdy.wav",
+    "suara-4-mxrefsv5.wav",
+    "suara-5-mxrefxfh.wav",
+    "suara-6-mxreknpj.wav",
+    "suara-7-mxrekso0.wav"
+  ],
+  "audioSeconds": [
+    5.6,
+    15.64,
+    17.68,
+    17.24,
+    9.8,
+    16.56,
+    9.6
+  ],
+  "voiceModel": "gemini-3.1-flash-tts-preview",
+  "animationKey": "85e3a0e4",
+  "files": {
+    "reel": "reel.mp4",
+    "slides": [
+      "slide-01.jpg",
+      "slide-02.jpg",
+      "slide-03.jpg",
+      "slide-04.jpg",
+      "slide-05.jpg",
+      "slide-06.jpg",
+      "slide-07.jpg"
+    ],
+    "carouselZip": "carousel.zip"
   }
 }
