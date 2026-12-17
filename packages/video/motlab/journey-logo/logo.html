@@ -25,6 +25,9 @@ const fonts = [
   new FontFace('Naskh', 'url(../fonts/noto-naskh-arabic-arabic-500-normal.woff2)', { weight: '500' }),
   new FontFace('Lora', 'url(../fonts/lora-latin-500-normal.woff2)', { weight: '500' }),
   new FontFace('Jakarta', 'url(../fonts/plus-jakarta-sans-latin-500-normal.woff2)', { weight: '500' }),
+  new FontFace('Cormorant', 'url(../fonts/cormorant-garamond-latin-500-normal.woff2)', { weight: '500' }),
+  new FontFace('Cormorant', 'url(../fonts/cormorant-garamond-latin-500-italic.woff2)', { weight: '500', style: 'italic' }),
+  new FontFace('Cormorant', 'url(../fonts/cormorant-garamond-latin-600-normal.woff2)', { weight: '600' }),
 ];
 
 function background() {
@@ -266,15 +269,37 @@ function stars(count, bottom) {
 const TAGLINE = 'Renungan singkat untuk hati yang sedang lelah';
 const PILLARS = 'KISAH  ·  AYAT  ·  LANGKAH KECIL';
 
-/** Name, tagline and pillars, left-aligned at (x, y) or centred when `align` is 'center'. */
-function bannerText(x, y, scale, align = 'left') {
+/** A thin gold rule with the spring's drop in its middle. */
+function dropDivider(x, y, half, scale) {
+  const fill = goldFill(y - 16 * scale, y + 8 * scale, true);
   g.save();
-  g.textAlign = align; g.direction = 'ltr'; g.textBaseline = 'alphabetic';
-  g.shadowColor = 'rgba(16,18,38,0.45)'; g.shadowBlur = 16 * scale;
-  g.font = `500 ${Math.round(92 * scale)}px Lora`; g.fillStyle = C.cream; g.fillText('tasnie.journey', x, y);
-  g.font = `500 ${Math.round(38 * scale)}px Lora`; g.fillStyle = 'rgba(247,241,230,0.85)'; g.fillText(TAGLINE, x, y + 64 * scale);
-  g.letterSpacing = `${5 * scale}px`;
-  g.font = `500 ${Math.round(24 * scale)}px Jakarta`; g.fillStyle = C.gold; g.fillText(PILLARS, x, y + 122 * scale);
+  const rule = (from, to) => {
+    const grad = g.createLinearGradient(from, 0, to, 0);
+    grad.addColorStop(0, 'rgba(217,178,111,0)'); grad.addColorStop(1, 'rgba(217,178,111,0.9)');
+    g.strokeStyle = grad; g.lineWidth = 1.6 * scale;
+    g.beginPath(); g.moveTo(from, y); g.lineTo(to, y); g.stroke();
+  };
+  rule(x - half, x - 22 * scale);
+  rule(x + half, x + 22 * scale);
+  drop(x, y + 4 * scale, 7 * scale, fill);
+  g.restore();
+}
+
+/** Name in spaced Cormorant capitals, a drop divider, the tagline in italic and the pillars, centred on x. */
+function bannerText(x, y, scale) {
+  g.save();
+  g.textAlign = 'center'; g.direction = 'ltr'; g.textBaseline = 'alphabetic';
+  g.shadowColor = 'rgba(16,18,38,0.4)'; g.shadowBlur = 14 * scale;
+  g.letterSpacing = `${14 * scale}px`;
+  g.font = `500 ${Math.round(88 * scale)}px Cormorant`; g.fillStyle = C.cream;
+  g.fillText('TASNIE JOURNEY', x + 7 * scale, y);
+  g.letterSpacing = '0px';
+  dropDivider(x, y + 46 * scale, 230 * scale, scale);
+  g.font = `italic 500 ${Math.round(44 * scale)}px Cormorant`; g.fillStyle = 'rgba(247,241,230,0.9)';
+  g.fillText(TAGLINE, x, y + 112 * scale);
+  g.letterSpacing = `${6 * scale}px`;
+  g.font = `500 ${Math.round(19 * scale)}px Jakarta`; g.fillStyle = C.gold;
+  g.fillText(PILLARS, x + 3 * scale, y + 162 * scale);
   g.restore();
 }
 
@@ -283,15 +308,15 @@ function banner() {
   stars(LAYOUT === 'tiktok' ? 90 : 140, SIZE.h * 0.55);
   if (LAYOUT === 'fb') {
     // phones show only the middle 16:9 of the cover (x 265..1375), so logo and words stay inside it
-    archMark(SIZE.w * 0.31, SIZE.h * 0.4, 145);
-    bannerText(SIZE.w * 0.405, SIZE.h * 0.47, 0.72);
+    archMark(SIZE.w * 0.29, SIZE.h * 0.42, 140);
+    bannerText(SIZE.w * 0.6, SIZE.h * 0.42, 0.68);
   } else if (LAYOUT === 'yt') {
     // everything inside the 1546 x 423 area that every device shows
-    archMark(SIZE.w * 0.36, SIZE.h * 0.455, 165);
-    bannerText(SIZE.w * 0.44, SIZE.h * 0.5, 1);
+    archMark(SIZE.w * 0.33, SIZE.h * 0.455, 165);
+    bannerText(SIZE.w * 0.585, SIZE.h * 0.47, 0.95);
   } else {
     archMark(SIZE.w / 2, SIZE.h * 0.36, 300);
-    bannerText(SIZE.w / 2, SIZE.h * 0.68, 0.95, 'center');
+    bannerText(SIZE.w / 2, SIZE.h * 0.68, 0.92);
   }
 }
 
