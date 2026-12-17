@@ -174,6 +174,44 @@ export function recitedEvidence(narration: string, evidences: Evidence[]): Evide
   });
 }
 
+/** How much of a hadith's opening identifies it in a narration. */
+const HADITH_OPENING_CHARS = 12;
+
+/** Arabic letters only (no harakat, spaces or punctuation), to find a hadith's wording in a narration. */
+const arabicLettersOnly = (text: string) => text.replace(/[^\u0621-\u064A]/g, '');
+
+/** Whether the narration reads this hadith's wording aloud, in Arabic letters or in Latin transliteration. */
+function readsHadith(narration: string, hadith: Evidence): boolean {
+  const latin = lettersOnly(hadith.latin ?? '');
+  if (latin.length >= HADITH_OPENING_CHARS && lettersOnly(narration).includes(latin.slice(0, HADITH_OPENING_CHARS))) return true;
+  const arabic = arabicLettersOnly(hadith.arabicText ?? '');
+  return arabic.length >= HADITH_OPENING_CHARS && arabicLettersOnly(narration).includes(arabic.slice(0, HADITH_OPENING_CHARS));
+}
+
+/** Openings of prayers and dzikir (plain letters); many come from a hadith but are still recited. */
+const PRAYER_OPENINGS = ['allahumma', 'audzu', 'auudzu', 'bismillah', 'subhana', 'astaghfir', 'alhamdulillah', 'hasbun', 'rabbana', 'rabbi', 'lahaula', 'muthirna'];
+
+/** Whether a hadith's wording is itself a prayer or dzikir (e.g. the prayer for rain, from HR. Bukhari). */
+function isPrayerWording(hadith: Evidence): boolean {
+  const opening = hadith.latin?.normalize('NFD').toLowerCase().replace(/[^a-z]/g, '') ?? '';
+  return PRAYER_OPENINGS.some((word) => opening.startsWith(word));
+}
+
+/**
+ * Scenes (numbered from 1) that read a hadith's Arabic wording aloud. A hadith is only cited with its source
+ * and its meaning in Indonesian; only Quran verses, prayers and dzikir are recited, also when a hadith
+ * teaches them. Its Arabic may still be shown.
+ */
+export function scenesReadingHadith(scenes: readonly Pick<Scene, 'type' | 'narration'>[], evidences: readonly Evidence[]): number[] {
+  const sayings = evidences.filter((e) => e.type === 'hadits' && !isPrayerWording(e));
+  return scenes.map((s, i) => (s.type !== 'prayer' && sayings.some((h) => readsHadith(s.narration, h)) ? i + 1 : 0)).filter(Boolean);
+}
+
+/** What the writer is told (in Indonesian) when these scenes still read a hadith's Arabic wording aloud. */
+export function hadithRecitedFeedback(scenes: readonly number[]): string {
+  return `Scene ${scenes.join(', ')} membacakan lafaz hadits dalam bahasa Arab. Hadits TIDAK dibacakan lafaznya: sebutkan sumbernya lalu artinya saja dalam bahasa Indonesia (misal "Rasulullah bersabda, artinya: … (HR. Bukhari)"). Tulisan Arabnya cukup ditampilkan di layar. Yang dibacakan dalam bahasa Arab hanya ayat Al-Qur'an dan doa. Bagian lain naskah jangan diubah.`;
+}
+
 /**
  * Give every scene that recites one of the script's evidences aloud a prayer card with its Arabic text,
  * when the Director left it out. The Arabic comes from the reviewed evidence, never written anew by AI.

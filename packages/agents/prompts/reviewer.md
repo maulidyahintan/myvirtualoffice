@@ -51,6 +51,10 @@ demonetisasi karena prinsip kualitas konten anak YouTube, dan (2) isi agama bena
 - Tandai kalimat yang bertele-tele atau mengulang supaya dibuang.
 
 ## Pemisahan bacaan Arab (WAJIB dicek)
-Setiap doa, dzikir, ayat/surat, atau lafaz hadits berbahasa Arab harus berada di scene sendiri
+Lafaz hadits TIDAK boleh dibacakan (Arab maupun latinnya): hadits cukup disebut sumber dan artinya
+dalam bahasa Indonesia. Kalau ada scene yang membacakan lafaz hadits, beri catatan revisi dengan nomor
+scene-nya.
+
+Setiap doa, dzikir, atau ayat/surat berbahasa Arab harus berada di scene sendiri
 yang hanya berisi bacaan itu (latin), tanpa pengantar atau arti berbahasa Indonesia di scene
 yang sama. Kalau ada yang tercampur, beri catatan revisi yang menyebut nomor scene-nya.

@@ -493,7 +493,7 @@ const KartuDoa: React.FC<{ prayer: NonNullable<AdeganData['prayer']>; title?: st
         </div>
         {prayer.arabicOnly ? null : (
           <>
-            <div style={{ fontFamily: textFont, fontStyle: 'italic', fontSize: 40, color: '#5A5470', marginTop: 18 }}>{prayer.latin}</div>
+            {prayer.latin ? <div style={{ fontFamily: textFont, fontStyle: 'italic', fontSize: 40, color: '#5A5470', marginTop: 18 }}>{prayer.latin}</div> : null}
             <div style={{ fontFamily: textFont, fontWeight: 700, fontSize: 40, color: '#2F6F5E', marginTop: 18 }}>“{prayer.meaning}”</div>
           </>
         )}

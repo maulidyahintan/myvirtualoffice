@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { ACTIONS, DEFAULT_CHARACTER_LOOKS } from './constants.ts';
 import type { AppConfig } from './types.ts';
-import { CHILD_ONLY_ACTIONS, MOCHI_ONLY_ACTIONS, canPerform, characterLooks, faceStyleOf, mixesArabicAndIndonesian, needsHumanVoice } from './channel.ts';
+import { CHILD_ONLY_ACTIONS, MOCHI_ONLY_ACTIONS, canPerform, characterLooks, faceStyleOf, mixesArabicAndIndonesian, hadithRecitedFeedback, needsHumanVoice, scenesReadingHadith } from './channel.ts';
+import type { Evidence } from './types.ts';
 
 describe('canPerform', () => {
   it('lets Mochi do its own actions and play', () => {
@@ -385,5 +386,51 @@ describe('needsHumanVoice with honorifics', () => {
   it('still asks for a human voice when a real recitation follows the honorific', () => {
     const scene = story("Rasulullah shallallāhu 'alaihi wa sallam mengajarkan: A'ūdzu billāhi minasy-syaithānir-rajīm.");
     expect(needsHumanVoice(scene)).toBe(true);
+  });
+});
+
+describe('scenesReadingHadith', () => {
+  const hadith: Evidence = {
+    type: 'hadits',
+    arabicText: 'لَا تَغْضَبْ وَلَكَ الْجَنَّةُ',
+    latin: "Laa taghdhab wa lakal jannah",
+    translation: 'Jangan marah, bagimu surga',
+    source: 'HR. Thabrani',
+  };
+  const prayer: Evidence = { type: 'doa', arabicText: 'بِسْمِ اللَّهِ', latin: 'Bismillaahirrahmaanirrahiim', translation: 'Dengan nama Allah', source: 'QS. Al-Fatihah: 1' };
+
+  const story = (narration: string) => ({ type: 'story' as const, narration });
+
+  it('finds a scene that reads the hadith in Latin letters', () => {
+    expect(scenesReadingHadith([story('Ayo dengar.'), story('Laa taghdhab, wa lakal jannah!')], [hadith])).toEqual([2]);
+  });
+
+  it('finds a scene that reads the hadith in Arabic letters', () => {
+    expect(scenesReadingHadith([story('لا تغضب ولك الجنة')], [hadith])).toEqual([1]);
+  });
+
+  it('lets a scene give only the source and the meaning', () => {
+    expect(scenesReadingHadith([story('Rasulullah bersabda, artinya: jangan marah, bagimu surga. Hadits riwayat Thabrani.')], [hadith])).toEqual([]);
+  });
+
+  it('leaves the recitation of prayers and verses alone', () => {
+    expect(scenesReadingHadith([story('Bismillaahirrahmaanirrahiim')], [prayer])).toEqual([]);
+  });
+
+  it('still lets a prayer taught by a hadith be recited', () => {
+    const rainPrayer: Evidence = { type: 'hadits', latin: "Allāhumma shayyiban nāfi'ā", translation: 'Ya Allah, turunkan hujan yang bermanfaat', source: 'HR. Bukhari no. 1032' };
+    expect(scenesReadingHadith([story("Allahumma shayyiban naafi'aa!")], [rainPrayer])).toEqual([]);
+  });
+
+  it('leaves prayer scenes alone', () => {
+    expect(scenesReadingHadith([{ type: 'prayer', narration: 'Laa taghdhab wa lakal jannah' }], [hadith])).toEqual([]);
+  });
+});
+
+describe('hadithRecitedFeedback', () => {
+  it('names the scenes and asks for the source and meaning only', () => {
+    const feedback = hadithRecitedFeedback([2, 5]);
+    expect(feedback).toContain('Scene 2, 5');
+    expect(feedback).toContain('artinya');
   });
 });

@@ -54,8 +54,15 @@ direkam dengan suara manusia (pemilik channel membaca naskahmu sendiri).
   teman Mamas (lihat bagian karakter); pakai hanya di cerita yang memang melibatkan teman, misalnya di
   sekolah, bermain bersama, berbagi, atau berselisih lalu berbaikan.
   Mochi tidak bicara.
+- **Hadits TIDAK dibacakan lafaz Arabnya** (WAJIB). Sebutkan langsung sumber dan artinya dalam
+  bahasa Indonesia, misalnya "Rasulullah bersabda, artinya: 'Senyummu untuk saudaramu adalah
+  sedekah.' (HR. Tirmidzi)". Scene hadits memakai `speaker: narrator` atau `mother`, tanpa tulisan
+  latin hadits di `narration`. Tulisan Arabnya tetap dicatat di `evidences` (untuk ditampilkan di
+  layar), dan `latin`-nya dikosongkan. Yang dibacakan dalam bahasa Arab hanya ayat/surat Al-Qur'an,
+  doa, dan dzikir. Doa dan dzikir yang diajarkan lewat hadits (misal doa hujan, HR.
+  Bukhari) tetap dibacakan seperti doa lainnya: catat di `evidences` dengan `type: doa`.
 - **Setiap bacaan berbahasa Arab = SATU scene sendiri** (WAJIB): doa, dzikir (misal
-  Ḥasbunallāh), ayat/surat Al-Qur'an, atau lafaz hadits. Scene itu HANYA berisi bacaannya
+  Ḥasbunallāh), atau ayat/surat Al-Qur'an. Scene itu HANYA berisi bacaannya
   dalam tulisan latin, tanpa kalimat pengantar, arti, atau penjelasan berbahasa Indonesia.
   - Pengantar ("Yuk, kita berdoa…", "Mamas baca, ya") → scene SEBELUMNYA.
   - Arti / penjelasan ("Artinya, …") → scene SESUDAHNYA.

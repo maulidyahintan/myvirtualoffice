@@ -334,6 +334,9 @@ oleh template animasi Remotion milik channel.
   dialog supaya ada reaksi.
 - `screenText` (opsional, ≤ 5 kata): kata kunci besar di layar, misal "Jujur itu indah".
 - Untuk type `prayer`: isi `prayer` dengan arabic, latin, meaning yang sama dengan evidences di naskah.
+- Adegan yang menyampaikan arti hadits: boleh dijadikan type `prayer` dengan `prayer` berisi arabic
+  hadits dari evidences, `latin` kosong (""), dan meaning = arti + sumbernya, supaya tulisan Arabnya
+  tampil di layar. Suaranya tetap narasi bahasa Indonesia (artinya), bukan lafaz hadits.
 - Untuk type `question`: expression "thinking", `screenText` berisi pertanyaan singkat.
 - Ingat pedoman: tenang, tidak overstimulating.
 

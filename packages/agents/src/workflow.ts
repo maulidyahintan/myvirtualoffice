@@ -38,6 +38,8 @@ import {
   visualStyle,
   needsHumanVoice,
   mixesArabicAndIndonesian,
+  hadithRecitedFeedback,
+  scenesReadingHadith,
   fillPrayerCards,
   setAiVoiceProgress,
   setSceneRevisionProgress,
@@ -193,6 +195,14 @@ export async function writeScript(id: string) {
       continue;
     }
     if (mixed.length) log(id, 'penulis')(`Scene ${mixed.join(', ')} masih mencampur bacaan Arab & bahasa Indonesia — mohon dicek pemilik channel`);
+    // a hadith is cited by its meaning; only Quran verses and prayers are recited in Arabic
+    const hadithRead = scenesReadingHadith(script.scenes, script.evidences);
+    if (hadithRead.length && round < cfg.maxAutoRevisions) {
+      log(id, 'penulis')(`Lafaz hadits masih dibacakan di scene ${hadithRead.join(', ')} — diganti artinya`);
+      feedback = hadithRecitedFeedback(hadithRead);
+      continue;
+    }
+    if (hadithRead.length) log(id, 'penulis')(`Scene ${hadithRead.join(', ')} masih membacakan lafaz hadits — mohon dicek pemilik channel`);
 
     setStatus(id, 'reviewing', 'reviewer', 'Memeriksa naskah');
     const review = await runAgent({

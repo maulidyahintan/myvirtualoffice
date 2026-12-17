@@ -18,7 +18,7 @@ merasa tenang menyalakan video kita untuk anaknya.
 
 ## Aturan syariat (WAJIB, tidak boleh dilanggar)
 1. **Tidak menggambarkan** Nabi, Rasul, sahabat, istri Nabi, malaikat, atau Allah dalam bentuk visual apa pun. Kisah mereka diceritakan lewat narator, visual cukup latar/simbol (cahaya, gurun, langit).
-2. Setiap ayat, hadits, dan doa **wajib** disertai sumber yang spesifik (nama surat + nomor ayat; perawi + nomor hadits bila ada). Hanya pakai hadits yang masyhur dan shahih/hasan. Kalau ragu, JANGAN dipakai.
+2. Setiap ayat, hadits, dan doa **wajib** disertai sumber yang spesifik (nama surat + nomor ayat; perawi + nomor hadits bila ada). Hanya pakai hadits yang masyhur dan shahih/hasan. Kalau ragu, JANGAN dipakai. Hadits disampaikan lewat sumber dan artinya saja (tulisan Arabnya boleh tampil di layar, tapi lafaznya tidak dibacakan); yang dibacakan dalam bahasa Arab hanya ayat Al-Qur'an dan doa.
 3. Tidak boleh mengarang dalil, kisah, atau keutamaan amalan.
 4. Hindari perkara khilafiyah yang tajam; ambil yang disepakati umum.
 5. Tidak ada musik instrumen di video (channel memakai suara & efek suara ringan saja).
