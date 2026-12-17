@@ -12,7 +12,7 @@ const SCALE = parseFloat(params.get('scale') || '1');
 const BG = params.get('bg') || 'night';
 const LAYOUT = params.get('layout') || 'mark';
 /** Canvas per layout: the logo itself, and the profile banners (FB Page cover, YouTube channel art, TikTok pinned cover). */
-const SIZES = { mark: { w: 1080, h: 1080 }, wide: { w: 1600, h: 800 }, fb: { w: 1640, h: 624 }, yt: { w: 2560, h: 1440 }, tiktok: { w: 1080, h: 1920 } };
+const SIZES = { mark: { w: 1080, h: 1080 }, wide: { w: 1600, h: 800 }, fb: { w: 1640, h: 624 }, yt: { w: 2560, h: 1440 }, tiktok: { w: 1080, h: 1920 }, story: { w: 1080, h: 1920 } };
 const SIZE = SIZES[LAYOUT] ?? SIZES.mark;
 const C = { night: '#1B2140', dusk: '#46385E', dawn: '#B97E7A', glow: '#F1CFA0', cream: '#F7F1E6', gold: '#D9B26F', deepGold: '#B8893F', ink: '#2A2540' };
 const cv = document.querySelector('#c');
@@ -305,9 +305,44 @@ function bannerText(x, y, scale) {
   g.restore();
 }
 
+/** The WhatsApp story announcing the channel: kept between y 260 and 1640, clear of the app's top bar and reply field. */
+const STORY = {
+  kicker: 'CHANNEL BARU',
+  lines: ['Setelah Tasnie Kids menemani si kecil,', 'kini kami merambah ke Tasnie Journey:', 'renungan islami untuk hati', 'yang sedang lelah dan butuh pengingat.'],
+  cadence: 'INSYAALLAH 2 KONTEN SETIAP HARI',
+  prayer: ['Semoga membawa kesejukan', 'di hati setiap yang menonton. Aamiin.'],
+};
+const STORY_LINE_PX = 58;
+
+/** One follow line: platforms in small gold capitals over the account name. */
+function followLine(x, y, platforms, name) {
+  g.letterSpacing = '5px'; g.font = '500 22px Jakarta'; g.fillStyle = C.gold; g.fillText(platforms, x + 2.5, y);
+  g.letterSpacing = '0px'; g.font = '500 40px Cormorant'; g.fillStyle = C.cream; g.fillText(name, x, y + 46);
+}
+
+function storyText(x, y) {
+  g.save();
+  g.textAlign = 'center'; g.direction = 'ltr'; g.textBaseline = 'alphabetic';
+  g.shadowColor = 'rgba(16,18,38,0.45)'; g.shadowBlur = 14;
+  g.letterSpacing = '8px'; g.font = '500 24px Jakarta'; g.fillStyle = C.gold; g.fillText(STORY.kicker, x + 4, y);
+  g.letterSpacing = '13px'; g.font = '500 82px Cormorant'; g.fillStyle = C.cream; g.fillText('TASNIE JOURNEY', x + 6.5, y + 92);
+  g.letterSpacing = '0px';
+  dropDivider(x, y + 140, 220, 1);
+  g.font = 'italic 500 44px Cormorant'; g.fillStyle = 'rgba(247,241,230,0.92)';
+  STORY.lines.forEach((line, i) => g.fillText(line, x, y + 222 + i * STORY_LINE_PX));
+  const cadenceY = y + 222 + STORY.lines.length * STORY_LINE_PX + 40;
+  g.letterSpacing = '6px'; g.font = '500 26px Jakarta'; g.fillStyle = C.gold; g.fillText(STORY.cadence, x + 3, cadenceY);
+  g.letterSpacing = '0px'; g.font = 'italic 500 44px Cormorant'; g.fillStyle = 'rgba(247,241,230,0.92)';
+  STORY.prayer.forEach((line, i) => g.fillText(line, x, cadenceY + 76 + i * STORY_LINE_PX));
+  const followY = cadenceY + 76 + STORY.prayer.length * STORY_LINE_PX + 60;
+  followLine(x, followY, 'YOUTUBE · FACEBOOK', 'Tasnie Journey');
+  followLine(x, followY + 110, 'INSTAGRAM · TIKTOK · THREADS', '@tasnie.journey');
+  g.restore();
+}
+
 /** A banner: night-to-dawn sky with stars, the mihrab logo beside (or above) the words. */
 function banner() {
-  stars(LAYOUT === 'tiktok' ? 90 : 140, SIZE.h * 0.55);
+  stars(['tiktok', 'story'].includes(LAYOUT) ? 90 : 140, SIZE.h * 0.55);
   if (LAYOUT === 'fb') {
     // phones show only the middle 16:9 of the cover (x 265..1375), so logo and words stay inside it
     archMark(SIZE.w * 0.29, SIZE.h * 0.42, 140);
@@ -316,6 +351,9 @@ function banner() {
     // everything inside the 1546 x 423 area that every device shows
     archMark(SIZE.w * 0.33, SIZE.h * 0.455, 165);
     bannerText(SIZE.w * 0.585, SIZE.h * 0.445, 0.95);
+  } else if (LAYOUT === 'story') {
+    archMark(SIZE.w / 2, 470, 210);
+    storyText(SIZE.w / 2, 790);
   } else {
     archMark(SIZE.w / 2, SIZE.h * 0.36, 300);
     bannerText(SIZE.w / 2, SIZE.h * 0.66, 0.92);
@@ -326,7 +364,7 @@ function render() {
   g.setTransform(SCALE, 0, 0, SCALE, 0, 0);
   g.clearRect(0, 0, SIZE.w, SIZE.h);
   background();
-  if (['fb', 'yt', 'tiktok'].includes(LAYOUT)) { banner(); return; }
+  if (['fb', 'yt', 'tiktok', 'story'].includes(LAYOUT)) { banner(); return; }
   const named = params.get('name') !== 'off';
   const name = (y, size = 44) => {
     if (!named) return;
