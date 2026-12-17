@@ -1,8 +1,8 @@
 {
   "id": "journey-overthinking-dan-cemas-masa-depan-wuda",
-  "status": "failed",
+  "status": "needs_review",
   "created": "2026-12-16T13:52:37.822Z",
-  "updated": "2026-12-17T04:53:47.095Z",
+  "updated": "2026-12-17T10:03:57.155Z",
   "idea": {
     "theme": "overthinking dan cemas masa depan",
     "feeling": "tiap malam berfikir bagaimana cara mendapatkan uang, bagaimana masa depan keluarga, bagaimana caranya mendapatkan ini itu banyak sekali pikiran dunia",
@@ -74,9 +74,69 @@
       "time": "2026-12-17T04:51:54.352Z",
       "by": "pemilik",
       "message": "Hook dipersingkat untuk 3 detik pertama; suara perempuan (beat 2–5 sudah bersuara perempuan)"
+    },
+    {
+      "time": "2026-12-17T08:49:00.151Z",
+      "by": "pemilik",
+      "message": "Dilanjutkan dari langkah terakhir"
+    },
+    {
+      "time": "2026-12-17T08:49:01.191Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-17T08:49:21.385Z",
+      "by": "pengisi-suara",
+      "message": "7 beat sudah bersuara"
+    },
+    {
+      "time": "2026-12-17T08:49:21.386Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-17T08:52:27.491Z",
+      "by": "animator",
+      "message": "Animasi doodle 7 adegan ditulis (percobaan ke-1)"
+    },
+    {
+      "time": "2026-12-17T08:52:50.803Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-17T10:01:26.904Z",
+      "by": "pemilik",
+      "message": "Render ulang"
+    },
+    {
+      "time": "2026-12-17T10:01:27.864Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-17T10:01:36.441Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-17T10:03:08.835Z",
+      "by": "pemilik",
+      "message": "\"Dia\" diganti \"Allah\" di naskah (8×); suara lama tetap dipakai"
+    },
+    {
+      "time": "2026-12-17T10:03:36.018Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-17T10:03:57.155Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
     }
   ],
-  "note": "Suara berhenti di beat 6: Semua 3 kunci Gemini sudah habis jatahnya. Episode ini sudah memakai suara model utama, dan jatahnya habis hari ini; supaya suaranya tidak tercampur, lanjutkan setelah terisi lagi hari ini pukul 15.00 WIB (±3 jam 14 menit lagi)",
+  "note": "Reel & carousel siap ditonton",
   "script": {
     "title": "Overthinking Tiap Malam: Tawakal Itu Melangkah, Lalu Menitipkan Hasilnya (QS. Ath-Thalaq: 2–3)",
     "beats": [
@@ -92,7 +152,7 @@
       },
       {
         "kind": "verse",
-        "narration": "Allah berfirman, tentang orang yang bertakwa kepada-Nya. Dia memberinya rezeki, dari arah yang tidak disangka-sangka. Barang siapa bertawakal kepada Allah, niscaya Allah mencukupkan keperluannya. Allah pasti melaksanakan urusan-Nya, dan Dia telah menetapkan ukuran, bagi segala sesuatu.",
+        "narration": "Allah berfirman, tentang orang yang bertakwa kepada-Nya. Allah memberinya rezeki, dari arah yang tidak disangka-sangka. Barang siapa bertawakal kepada Allah, niscaya Allah mencukupkan keperluannya. Allah pasti melaksanakan urusan-Nya, dan Allah telah menetapkan ukuran, bagi segala sesuatu.",
         "onScreen": "Siapa bertawakal kepada Allah, Allah yang mencukupinya",
         "arabic": "وَيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُ ۚ وَمَن يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ ۚ إِنَّ اللَّهَ بَالِغُ أَمْرِهِ ۚ قَدْ جَعَلَ اللَّهُ لِكُلِّ شَيْءٍ قَدْرًا",
         "source": "QS. Ath-Thalaq: 3 (lanjutan ayat 2, tentang orang yang bertakwa)"
@@ -122,11 +182,11 @@
     ],
     "evidences": [
       {
-        "text": "Konteks ayat 2: \"…Barang siapa bertakwa kepada Allah, niscaya Dia akan membukakan jalan keluar baginya.\" Lanjutan ayat 3: \"Dan Dia memberinya rezeki dari arah yang tidak disangka-sangkanya. Dan barang siapa bertawakal kepada Allah, niscaya Allah akan mencukupkan (keperluan)nya. Sesungguhnya Allah melaksanakan urusan-Nya. Sungguh, Allah telah mengadakan ketentuan bagi setiap sesuatu.\" Dalam Tafsir Ibnu Katsir, \"fahuwa hasbuh\" dimaknai: Allah yang mencukupi orang yang bersandar kepada-Nya.",
+        "text": "Konteks ayat 2: \"…Barang siapa bertakwa kepada Allah, niscaya Allah akan membukakan jalan keluar baginya.\" Lanjutan ayat 3: \"Dan Allah memberinya rezeki dari arah yang tidak disangka-sangkanya. Dan barang siapa bertawakal kepada Allah, niscaya Allah akan mencukupkan (keperluan)nya. Sesungguhnya Allah melaksanakan urusan-Nya. Sungguh, Allah telah mengadakan ketentuan bagi setiap sesuatu.\" Dalam Tafsir Ibnu Katsir, \"fahuwa hasbuh\" dimaknai: Allah yang mencukupi orang yang bersandar kepada-Nya.",
         "source": "QS. Ath-Thalaq: 2–3"
       },
       {
-        "text": "\"Cukuplah Allah bagiku; tidak ada tuhan selain Dia. Hanya kepada-Nya aku bertawakal, dan Dia adalah Tuhan yang memiliki 'Arsy yang agung.\" (حَسْبِيَ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ ۖ عَلَيْهِ تَوَكَّلْتُ ۖ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ)",
+        "text": "\"Cukuplah Allah bagiku; tidak ada tuhan selain Allah. Hanya kepada-Nya aku bertawakal, dan Allah adalah Tuhan yang memiliki 'Arsy yang agung.\" (حَسْبِيَ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ ۖ عَلَيْهِ تَوَكَّلْتُ ۖ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ)",
         "source": "QS. At-Taubah: 129"
       },
       {
@@ -148,7 +208,7 @@
       {
         "kind": "verse",
         "title": "Allah berfirman tentang orang yang bertakwa",
-        "body": "\"…Dan Dia memberinya rezeki dari arah yang tidak disangka-sangka. Barang siapa bertawakal kepada Allah, niscaya Allah mencukupkan keperluannya. Allah melaksanakan urusan-Nya, dan telah menetapkan ukuran bagi segala sesuatu.\"",
+        "body": "\"…Dan Allah memberinya rezeki dari arah yang tidak disangka-sangka. Barang siapa bertawakal kepada Allah, niscaya Allah mencukupkan keperluannya. Allah melaksanakan urusan-Nya, dan telah menetapkan ukuran bagi segala sesuatu.\"",
         "arabic": "وَيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُ ۚ وَمَن يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ ۚ إِنَّ اللَّهَ بَالِغُ أَمْرِهِ ۚ قَدْ جَعَلَ اللَّهُ لِكُلِّ شَيْءٍ قَدْرًا",
         "source": "QS. Ath-Thalaq: 3 (lanjutan ayat 2)"
       },
@@ -173,7 +233,7 @@
         "body": "Mari lebih bertawakal: melangkah hari ini, lalu serahkan hasilnya kepada Allah, agar hati lebih tenang. 🤍"
       }
     ],
-    "caption": "Untuk kamu yang tiap malam kepalanya ramai. Mikirin uang, mikirin masa depan keluarga, mikirin cara dapetin ini dan itu, sampai susah tidur.\n\nCemas itu manusiawi. Tapi tentang orang yang bertakwa, Allah sudah menitipkan kalimat yang menenangkan: \"Dan Dia memberinya rezeki dari arah yang tidak disangka-sangka. Barang siapa bertawakal kepada Allah, niscaya Allah mencukupkan keperluannya.\" (QS. Ath-Thalaq: 2–3)\n\nTawakal bukan berhenti melangkah. Nabi ﷺ berpesan, \"Ikatlah untamu, lalu bertawakallah.\" (HR. At-Tirmidzi no. 2517, hasan). Tetap berikhtiar, lalu titipkan hasilnya kepada Allah. Kamu nggak diminta memikul hari esok, cukup melangkah hari ini. Lalu bisikkan, \"Cukuplah Allah bagiku.\" (QS. At-Taubah: 129)\n\nMari kita lebih bertawakal: melangkah hari ini, lalu titipkan hari esok kepada Allah, agar hati lebih tenang malam ini. 🤍",
+    "caption": "Untuk kamu yang tiap malam kepalanya ramai. Mikirin uang, mikirin masa depan keluarga, mikirin cara dapetin ini dan itu, sampai susah tidur.\n\nCemas itu manusiawi. Tapi tentang orang yang bertakwa, Allah sudah menitipkan kalimat yang menenangkan: \"Dan Allah memberinya rezeki dari arah yang tidak disangka-sangka. Barang siapa bertawakal kepada Allah, niscaya Allah mencukupkan keperluannya.\" (QS. Ath-Thalaq: 2–3)\n\nTawakal bukan berhenti melangkah. Nabi ﷺ berpesan, \"Ikatlah untamu, lalu bertawakallah.\" (HR. At-Tirmidzi no. 2517, hasan). Tetap berikhtiar, lalu titipkan hasilnya kepada Allah. Kamu nggak diminta memikul hari esok, cukup melangkah hari ini. Lalu bisikkan, \"Cukuplah Allah bagiku.\" (QS. At-Taubah: 129)\n\nMari kita lebih bertawakal: melangkah hari ini, lalu titipkan hari esok kepada Allah, agar hati lebih tenang malam ini. 🤍",
     "hashtags": [
       "tawakal",
       "overthinking",
@@ -207,22 +267,36 @@
     ]
   },
   "audio": [
-    null,
+    "suara-1-mxrbiclk.wav",
     "suara-2-mxr2qayp.wav",
     "suara-3-mxr2qjeq.wav",
     "suara-4-mxr2qqg3.wav",
     "suara-5-mxr2quqr.wav",
-    null,
-    null
+    "suara-6-mxrbijk5.wav",
+    "suara-7-mxrbiokm.wav"
   ],
   "audioSeconds": [
-    null,
+    5.84,
     10.76,
     25.12,
     15.4,
     8.36,
-    null,
-    null
+    13.76,
+    9.44
   ],
-  "voiceModel": "gemini-3.1-flash-tts-preview"
+  "voiceModel": "gemini-3.1-flash-tts-preview",
+  "animationKey": "6cb49ed7",
+  "files": {
+    "reel": "reel.mp4",
+    "slides": [
+      "slide-01.jpg",
+      "slide-02.jpg",
+      "slide-03.jpg",
+      "slide-04.jpg",
+      "slide-05.jpg",
+      "slide-06.jpg",
+      "slide-07.jpg"
+    ],
+    "carouselZip": "carousel.zip"
+  }
 }

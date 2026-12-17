@@ -1,0 +1,209 @@
+{
+  "id": "journey-ain-itu-nyata-sihir-juga-nyata-mima",
+  "status": "voicing",
+  "created": "2026-12-17T09:20:19.906Z",
+  "updated": "2026-12-17T10:03:51.156Z",
+  "idea": {
+    "theme": "ain itu nyata, sihir juga nyata",
+    "feeling": "tau ga ? tidak semua orang berbahagia dengan kebahagiaan kita, begitu juga…",
+    "angle": "",
+    "evidence": "an nas dan al falaq",
+    "ownerNotes": "tau ga ? tidak semua orang berbahagia dengan kebahagiaan kita, begitu juga kita. rasa iri, dengki dan hasad sangat mudah muncul. setan punya caranya dengan membisikkan segala hal kedalam dada kita, membuat kita membenci orang lain, bermain dengan prasangka yg belum tentu benar, menyiksa batin sendiri. yuk mulai menjaga hati sendori dan hati orang lain. agar ain ini tidak terjadi"
+  },
+  "log": [
+    {
+      "time": "2026-12-17T09:20:19.906Z",
+      "by": "pemilik",
+      "message": "Ide: tau ga ? tidak semua orang berbahagia dengan kebahagiaan kita, begitu juga…"
+    },
+    {
+      "time": "2026-12-17T09:20:19.907Z",
+      "by": "pemilik",
+      "message": "Ide dari pemilik; langsung ditulis"
+    },
+    {
+      "time": "2026-12-17T09:20:20.598Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-17T09:21:34.263Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-17T09:22:42.640Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-2"
+    },
+    {
+      "time": "2026-12-17T09:23:56.132Z",
+      "by": "orchestrator",
+      "message": "Batas revisi otomatis tercapai — periksa catatan reviewer"
+    },
+    {
+      "time": "2026-12-17T09:57:55.118Z",
+      "by": "pemilik",
+      "message": "Minta revisi: ganti bagian ini \"Lihat teman menikah, naik jabatan, atau dikaruniai anak.\" dengan \"Lihat orang lain bahagia, sukses, pu"
+    },
+    {
+      "time": "2026-12-17T09:57:57.707Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-17T09:59:03.314Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-17T10:00:16.746Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-2"
+    },
+    {
+      "time": "2026-12-17T10:01:19.996Z",
+      "by": "orchestrator",
+      "message": "Batas revisi otomatis tercapai — periksa catatan reviewer"
+    },
+    {
+      "time": "2026-12-17T10:03:51.156Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui; mengisi suara AI"
+    }
+  ],
+  "note": "Naskah disetujui; mengisi suara AI",
+  "script": {
+    "title": "Ain itu nyata: menjaga hati dari hasad dan bisikan setan, hati kita dan hati orang lain (QS. An-Nas: 4–5)",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Tidak semua orang ikut senang, saat kamu bahagia. Kita pun kadang begitu. Ini cara menjaga hatimu.",
+        "onScreen": "Tak semua ikut senang saat kamu bahagia."
+      },
+      {
+        "kind": "feeling",
+        "narration": "Lihat orang lain bahagia. Lalu ada rasa sesak, yang tak pernah kita undang. Itu manusiawi. Tapi kalau dibiarkan, kita mulai berprasangka, membenci, dan menyiksa batin sendiri. Rasulullah bersabda, ain itu nyata.",
+        "onScreen": "Yang pertama tersiksa oleh hasad adalah hati pemiliknya sendiri."
+      },
+      {
+        "kind": "verse",
+        "narration": "Allah mengajarkan kita berlindung, dari bisikan setan yang bersembunyi di dalam dada. Kata Ibnu Abbas, bisikan itu mundur, saat kita mengingat Allah.",
+        "onScreen": "Bisikan setan mundur saat kita mengingat Allah. QS. An-Nas: 4–5 · Tafsir Ibnu Katsir",
+        "arabic": "مِن شَرِّ ٱلْوَسْوَاسِ ٱلْخَنَّاسِ ۝ ٱلَّذِى يُوَسْوِسُ فِى صُدُورِ ٱلنَّاسِ",
+        "source": "QS. An-Nas: 4–5"
+      },
+      {
+        "kind": "step",
+        "narration": "Mulai hari ini, saat melihat nikmat orang lain, doakan keberkahan untuknya. Itu menjaga hatimu, dan hati mereka.",
+        "onScreen": "Lihat nikmat orang lain? Doakan keberkahan untuknya. (HR. Ibnu Majah 3509)"
+      },
+      {
+        "kind": "cta",
+        "narration": "Mari jaga hati kita, dan hati orang lain. Serahkan perlindungan hanya kepada Allah.",
+        "onScreen": "Jaga hatimu, jaga hati mereka. Berlindunglah kepada Allah."
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Ain itu benar adanya (al-'ainu haqq).",
+        "source": "HR. Bukhari no. 5740 dan Muslim no. 2187"
+      },
+      {
+        "text": "Dari kejahatan bisikan setan yang bersembunyi, yang membisikkan (kejahatan) ke dalam dada manusia.",
+        "source": "QS. An-Nas: 4–5"
+      },
+      {
+        "text": "Ibnu Abbas menjelaskan: setan bercokol di hati anak Adam; ketika ia lalai, setan berbisik, dan ketika ia mengingat Allah, setan mundur bersembunyi.",
+        "source": "Tafsir Ibnu Katsir, QS. An-Nas: 4"
+      },
+      {
+        "text": "Dan dari kejahatan perempuan-perempuan penyihir yang meniup pada buhul-buhul, dan dari kejahatan orang yang dengki apabila ia dengki.",
+        "source": "QS. Al-Falaq: 4–5"
+      },
+      {
+        "text": "Bacalah Qul huwallahu ahad dan Al-Mu'awwidzatain (Al-Falaq dan An-Nas) ketika petang dan pagi tiga kali, niscaya itu mencukupimu dari segala sesuatu.",
+        "source": "HR. Abu Dawud no. 5082 dan At-Tirmidzi no. 3575 (hasan shahih)"
+      },
+      {
+        "text": "Mengapa salah seorang dari kalian hendak membunuh saudaranya? Mengapa ketika engkau melihat sesuatu yang menakjubkan, engkau tidak mendoakan keberkahan untuknya?",
+        "source": "HR. Ibnu Majah no. 3509 (dishahihkan Al-Albani)"
+      },
+      {
+        "text": "Maka Allah adalah sebaik-baik Penjaga, dan Allah Maha Penyayang di antara para penyayang.",
+        "source": "QS. Yusuf: 64"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Tak semua ikut senang saat kamu bahagia.",
+        "body": "Kita pun kadang begitu. Ini cara menjaga hati."
+      },
+      {
+        "kind": "body",
+        "title": "Rasa sesak yang tak diundang",
+        "body": "Lihat orang lain bahagia, sukses, punya kelebihan, dan hal baik lainnya. Lalu ada rasa sesak di dada. Itu manusiawi. Hati siapa pun bisa tergelincir ke sana. Tapi jangan dibiarkan tumbuh menjadi hasad."
+      },
+      {
+        "kind": "body",
+        "title": "Ain itu nyata",
+        "body": "\"Ain itu benar adanya.\" Pandangan takjub atau iri, tanpa mendoakan keberkahan, bisa membawa keburukan dengan izin Allah.",
+        "arabic": "الْعَيْنُ حَقٌّ",
+        "source": "HR. Bukhari no. 5740 & Muslim no. 2187"
+      },
+      {
+        "kind": "body",
+        "title": "Pelan-pelan, batin tersiksa",
+        "body": "Allah mengingatkan ada bisikan setan yang masuk ke dalam dada (QS. An-Nas: 4–5). Bisikan itu bisa berupa prasangka yang belum tentu benar, atau benci pada orang yang tak bersalah. Yang pertama tersiksa oleh hasad adalah hati pemiliknya sendiri.",
+        "arabic": "مِن شَرِّ ٱلْوَسْوَاسِ ٱلْخَنَّاسِ ۝ ٱلَّذِى يُوَسْوِسُ فِى صُدُورِ ٱلنَّاسِ",
+        "source": "QS. An-Nas: 4–5"
+      },
+      {
+        "kind": "body",
+        "title": "Langkah kecil hari ini",
+        "body": "1. Baca Al-Ikhlas, Al-Falaq, dan An-Nas pagi dan petang, masing-masing tiga kali (HR. Abu Dawud 5082, At-Tirmidzi 3575). Di Al-Falaq, Allah sendiri mengajarkan kita berlindung dari kejahatan orang yang dengki.\n2. Saat melihat nikmat orang lain, doakan keberkahan untuknya (HR. Ibnu Majah 3509).",
+        "arabic": "وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ",
+        "source": "QS. Al-Falaq: 5"
+      },
+      {
+        "kind": "cta",
+        "title": "Jaga hatimu, jaga hati mereka",
+        "body": "Mari bersihkan hati dari iri, dan serahkan perlindungan hanya kepada Allah."
+      }
+    ],
+    "caption": "Tidak semua orang ikut senang saat kita bahagia. Dan kalau mau jujur, kadang kita pun begitu. Ada rasa sesak yang tiba-tiba muncul saat melihat nikmat orang lain. Hati siapa pun bisa tergelincir ke sana.\n\nRasulullah ﷺ bersabda, \"Ain itu benar adanya\" (HR. Bukhari no. 5740 dan Muslim no. 2187). Allah juga mengajarkan kita berlindung dari kejahatan bisikan setan yang membisikkan ke dalam dada manusia (QS. An-Nas: 4–5), dan dari kejahatan orang yang dengki apabila ia dengki (QS. Al-Falaq: 5).\n\nKalau rasa iri dibiarkan, bisikan itu membuat kita berprasangka, membenci, lalu menyiksa batin sendiri. Maka yuk mulai dari hal kecil: membaca Al-Ikhlas, Al-Falaq, dan An-Nas tiga kali pagi dan petang (HR. Abu Dawud no. 5082, At-Tirmidzi no. 3575), dan mendoakan keberkahan setiap kali melihat nikmat orang lain (HR. Ibnu Majah no. 3509).\n\nMari jaga hati kita dan hati orang lain, lalu serahkan perlindungan sepenuhnya kepada Allah. Allah-lah sebaik-baik Penjaga (QS. Yusuf: 64).",
+    "hashtags": [
+      "ainitunyata",
+      "penyakitain",
+      "hasad",
+      "iridengki",
+      "suratalfalaq",
+      "suratannas",
+      "suratalikhlas",
+      "almuawwidzat",
+      "dzikirpagipetang",
+      "menjagahati",
+      "penyakithati",
+      "renunganislami",
+      "nasihatislam",
+      "muslimah",
+      "pengingatdiri"
+    ],
+    "shortTitle": "Ain Itu Nyata: Jaga Hati dari Iri, Hasad & Bisikan Setan dengan An-Nas",
+    "voice": "female"
+  },
+  "review": {
+    "decision": "revise",
+    "shariaScore": 7,
+    "shareScore": 7,
+    "notes": [
+      "Beat 'feeling': hadits 'ain itu nyata' dibacakan tanpa sumber, dan onScreen beat ini juga tidak mencantumkan sumbernya. Ini melanggar aturan syariat no. 2. Perbaikan: tampilkan sumber di layar, misalnya onScreen 'Ain itu nyata. (HR. Bukhari 5740 & Muslim 2187)'. Kalimat 'Yang pertama tersiksa oleh hasad…' bisa dipindah ke beat lain atau dihapus.",
+      "Beat 'feeling': alurnya melompat. Dari 'kita mulai berprasangka, membenci, menyiksa batin sendiri' langsung ke 'Rasulullah bersabda, ain itu nyata', sehingga terkesan ain adalah akibat prasangka kita sendiri. Perbaiki logikanya, misalnya: 'Kalau dibiarkan, rasa itu bisa jadi hasad. Dan Rasulullah bersabda, ain itu nyata. Pandangan iri bisa membawa keburukan, dengan izin Allah.' Setelah itu baru masuk ke bisikan setan yang membuat kita berprasangka dan menyiksa batin.",
+      "Beat 'verse': frasa 'bisikan setan yang bersembunyi di dalam dada' kurang setia pada makna ayat. Ayatnya menyebut setan yang membisikkan ke dalam dada manusia lalu bersembunyi (mundur) saat Allah diingat. Usulan: 'Allah mengajarkan kita berlindung dari setan yang membisikkan ke dalam dada manusia. Kata Ibnu Abbas, setan itu mundur saat kita mengingat Allah.' Rujukan ke Tafsir Ibnu Katsir dari Ibnu Abbas sudah tepat.",
+      "Beat 'feeling' (validasi): tambahkan satu kalimat bahwa hati siapa pun, termasuk orang shalih, bisa merasakannya. Ini sudah ada di slide 2 ('Hati siapa pun bisa tergelincir ke sana'), jadi pakai juga di reel agar validasinya lebih kuat sebelum masuk nasihat.",
+      "Fokus dalil di reel: ada hadits ain, An-Nas: 4–5, dan Ibnu Majah 3509 sekaligus. Jadikan An-Nas sebagai ayat inti. Hadits ain cukup satu kalimat pengantar (dengan sumber di layar), dan Ibnu Majah 3509 hanya sebagai langkah kecil. Ini sudah hampir begitu, tinggal dirapikan sesuai catatan di atas.",
+      "Sudah baik: dalil dan nomornya benar (Bukhari 5740/Muslim 2187, Abu Dawud 5082/Tirmidzi 3575, Ibnu Majah 3509, Al-Falaq: 5, Yusuf: 64), tema sihir tidak dikembangkan secara spekulatif, narasi tanpa huruf Arab, tidak ada 'Dia', CTA lembut tanpa meminta simpan/bagikan, hook 15 kata dan bebas menghakimi ('Kita pun kadang begitu'), dan suara female cocok dengan materinya. Carousel lengkap dari cover sampai CTA."
+    ]
+  }
+}

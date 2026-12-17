@@ -6,7 +6,7 @@
   "idea": {
     "theme": "lelah & ingin menyerah",
     "feeling": "capek banget, rasanya pengen berhenti aja dari semuanya. Bahkan sempat kepikiran 'andai aku nggak pernah ada'",
-    "angle": "Maryam, perempuan yang paling dimuliakan di Al-Qur'an, juga pernah sampai di titik itu. Dalam sakit melahirkan, sendirian, dan takut pada omongan orang, ia berkata 'Aduhai, alangkah baiknya aku mati sebelum ini.' Allah tidak menegurnya karena 'kurang iman'. Allah langsung menjawabnya dengan lembut: 'Jangan bersedih.' Lalu Allah memberinya air, kurma, dan satu tugas kecil: goyangkan pangkal pohon kurma. Padahal batang kurma tidak mungkin terguncang oleh tangan perempuan yang sedang lemah, dan Allah sebenarnya mampu menjatuhkan kurmanya tanpa itu. Pesannya: saat kamu lelah, Allah tidak memintamu kuat. Allah hanya memintamu bergerak sedikit, dan sisanya Dia yang mengurus. Perlu dijaga: ini bukan ajakan mengharapkan mati. Ini cerita bahwa perasaan seberat itu pun didengar dan dijawab Allah. Langkah kecil: pilih satu 'goyangan kecil' hari ini (minum air, makan, wudhu, atau shalat dua rakaat), lalu bisikkan 'Hasbiyallah' (QS. At-Taubah: 129). CTA: 'Kirim ke sahabat yang lagi bilang dia capek banget.'",
+    "angle": "Maryam, perempuan yang paling dimuliakan di Al-Qur'an, juga pernah sampai di titik itu. Dalam sakit melahirkan, sendirian, dan takut pada omongan orang, ia berkata 'Aduhai, alangkah baiknya aku mati sebelum ini.' Allah tidak menegurnya karena 'kurang iman'. Allah langsung menjawabnya dengan lembut: 'Jangan bersedih.' Lalu Allah memberinya air, kurma, dan satu tugas kecil: goyangkan pangkal pohon kurma. Padahal batang kurma tidak mungkin terguncang oleh tangan perempuan yang sedang lemah, dan Allah sebenarnya mampu menjatuhkan kurmanya tanpa itu. Pesannya: saat kamu lelah, Allah tidak memintamu kuat. Allah hanya memintamu bergerak sedikit, dan sisanya Allah yang mengurus. Perlu dijaga: ini bukan ajakan mengharapkan mati. Ini cerita bahwa perasaan seberat itu pun didengar dan dijawab Allah. Langkah kecil: pilih satu 'goyangan kecil' hari ini (minum air, makan, wudhu, atau shalat dua rakaat), lalu bisikkan 'Hasbiyallah' (QS. At-Taubah: 129). CTA: 'Kirim ke sahabat yang lagi bilang dia capek banget.'",
     "evidence": "Kisah Maryam saat melahirkan, QS. Maryam ayat 23–26. Ayat 23: 'Yaa laitanii mittu qabla haadzaa wa kuntu nasyan mansiyyaa' (Aduhai, alangkah baiknya aku mati sebelum ini dan menjadi sesuatu yang dilupakan). Ayat 24: 'Allaa tahzanii' (Janganlah kamu bersedih). Ayat 25: 'Wa huzzii ilaiki bijidz'in nakhlah…' (Goyangkanlah pangkal pohon kurma itu ke arahmu…). Ayat 26: 'Makan, minum, dan bersenang hatilah.' Ibnu Katsir dalam Tafsir Al-Qur'an Al-'Azhim menjelaskan bahwa ucapan Maryam itu lahir dari beratnya ujian dan rasa takut akan tuduhan kaumnya. Catatan untuk penulis naskah: jangan dibingkai sebagai bolehnya berharap mati, karena ada larangan mengharapkan kematian akibat musibah (HR. Bukhari no. 5671, Muslim no. 2680). Fokuskan pada lembutnya jawaban Allah. Visual hanya pohon kurma, air, dan cahaya. Maryam tidak boleh digambarkan."
   },
   "log": [
@@ -134,6 +134,11 @@
       "time": "2026-12-17T04:51:54.352Z",
       "by": "pemilik",
       "message": "Hook dipersingkat untuk 3 detik pertama; suara perempuan"
+    },
+    {
+      "time": "2026-12-17T10:03:08.836Z",
+      "by": "pemilik",
+      "message": "\"Dia\" diganti \"Allah\" di naskah (4×); suara lama tetap dipakai"
     }
   ],
   "note": "Reel & carousel siap ditonton",
@@ -224,7 +229,7 @@
         "source": "Al-Qurthubi, Al-Jami' li Ahkam Al-Qur'an, tafsir QS. Maryam: 25"
       },
       {
-        "text": "فَإِن تَوَلَّوْا فَقُلْ حَسْبِيَ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ ۖ عَلَيْهِ تَوَكَّلْتُ ۖ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ — Cukuplah Allah bagiku, tidak ada tuhan selain Dia. Hanya kepada-Nya aku bertawakal, dan Dia adalah Tuhan yang memiliki 'Arsy yang agung.",
+        "text": "فَإِن تَوَلَّوْا فَقُلْ حَسْبِيَ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ ۖ عَلَيْهِ تَوَكَّلْتُ ۖ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ — Cukuplah Allah bagiku, tidak ada tuhan selain Allah. Hanya kepada-Nya aku bertawakal, dan Allah adalah Tuhan yang memiliki 'Arsy yang agung.",
         "source": "QS. At-Taubah: 129"
       },
       {
@@ -267,7 +272,7 @@
       {
         "kind": "body",
         "title": "Pelan-pelan, baca ini",
-        "body": "Allah mampu menjatuhkan kurma itu tanpa goyangan apa pun. Tapi Dia memintanya (Tafsir Al-Qurthubi, QS. Maryam: 25). Saat kamu lelah, Allah tidak memintamu kuat. Allah hanya memintamu bergerak sedikit."
+        "body": "Allah mampu menjatuhkan kurma itu tanpa goyangan apa pun. Tapi Allah memintanya (Tafsir Al-Qurthubi, QS. Maryam: 25). Saat kamu lelah, Allah tidak memintamu kuat. Allah hanya memintamu bergerak sedikit."
       },
       {
         "kind": "body",

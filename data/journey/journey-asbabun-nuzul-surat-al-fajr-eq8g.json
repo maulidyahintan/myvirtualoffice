@@ -1,8 +1,8 @@
 {
   "id": "journey-asbabun-nuzul-surat-al-fajr-eq8g",
-  "status": "needs_script_approval",
+  "status": "needs_review",
   "created": "2026-12-16T13:38:32.656Z",
-  "updated": "2026-12-17T04:51:54.352Z",
+  "updated": "2026-12-17T10:03:35.285Z",
   "idea": {
     "theme": "asbabun nuzul surat al fajr",
     "feeling": "dunia ini hanya tempat sementara, nanti kita akan kembali kepadaNya. tambahin perasaan capeknya dunia, masalah masalah yang ada di dunia, tapi ketika kita bener benar melakukan kebaikan dan ibadah sesuai pedoman al Quran, maka kita akan kembali dengan bahagia. Kalau kita lali ? capek dunia siksaan akhirat.",
@@ -84,6 +84,56 @@
       "time": "2026-12-17T04:51:54.352Z",
       "by": "pemilik",
       "message": "Hook dipersingkat untuk 3 detik pertama; suara perempuan"
+    },
+    {
+      "time": "2026-12-17T09:14:23.643Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui; mengisi suara AI"
+    },
+    {
+      "time": "2026-12-17T09:14:50.869Z",
+      "by": "journey-caption",
+      "message": "Caption ditulis untuk 5 platform"
+    },
+    {
+      "time": "2026-12-17T09:14:50.873Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-17T09:16:40.439Z",
+      "by": "pengisi-suara",
+      "message": "7 beat sudah bersuara"
+    },
+    {
+      "time": "2026-12-17T09:16:40.440Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-17T09:22:20.307Z",
+      "by": "animator",
+      "message": "Animasi doodle 7 adegan ditulis (percobaan ke-1)"
+    },
+    {
+      "time": "2026-12-17T09:22:39.792Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-17T10:03:08.833Z",
+      "by": "pemilik",
+      "message": "\"Dia\" diganti \"Allah\" di naskah (2×); suara lama tetap dipakai"
+    },
+    {
+      "time": "2026-12-17T10:03:14.097Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-17T10:03:35.285Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
     }
   ],
   "note": "Reel & carousel siap ditonton",
@@ -102,7 +152,7 @@
       },
       {
         "kind": "story",
-        "narration": "Di surat Al-Fajr, Allah menceritakan orang yang menyesal di hari kiamat. Dia berkata, aduhai, andai dulu aku menyiapkan kebaikan, untuk hidupku ini.",
+        "narration": "Di surat Al-Fajr, Allah menceritakan orang yang menyesal di hari kiamat. Allah berkata, aduhai, andai dulu aku menyiapkan kebaikan, untuk hidupku ini.",
         "onScreen": "\"Andai dulu aku menyiapkan kebaikan untuk hidupku ini.\"",
         "arabic": "يَقُولُ يَا لَيْتَنِي قَدَّمْتُ لِحَيَاتِي",
         "source": "QS. Al-Fajr: 24"
@@ -136,7 +186,7 @@
         "source": "QS. Al-Fajr: 27–30"
       },
       {
-        "text": "Dia berkata, \"Alangkah baiknya sekiranya dahulu aku mengerjakan (kebajikan) untuk hidupku ini.\"",
+        "text": "Allah berkata, \"Alangkah baiknya sekiranya dahulu aku mengerjakan (kebajikan) untuk hidupku ini.\"",
         "source": "QS. Al-Fajr: 24"
       },
       {
@@ -228,5 +278,82 @@
       "Durasi: narasi sekitar 170 kata, kira-kira 70–80 detik dengan tempo dewasa. Masih di bawah batas 90 detik. Batas 1,4 kata/detik hanya berlaku untuk channel anak, jangan diterapkan di sini, karena durasinya bisa melewati 90 detik."
     ]
   },
-  "animationKey": "d16c71b8"
+  "animationKey": "da0ebf58",
+  "captions": {
+    "instagram": {
+      "caption": "Ada hari ketika kamu cuma ingin pulang. Bukan ke rumah, tapi ke tempat yang benar-benar bikin hati tenang. 🌙\n\nKalau kamu sedang capek sama dunia, itu manusiawi. Dunia memang bukan tempat istirahat yang sebenarnya. Kita cuma singgah, lalu pulang.\n\nDi akhir surat Al-Fajr, ada orang yang menyesal, \"Andai dulu aku menyiapkan kebaikan untuk hidupku ini\" (QS. Al-Fajr: 24). Lalu datang panggilan yang sangat lembut: \"Wahai jiwa yang tenang, kembalilah kepada Tuhanmu dengan hati yang rida dan diridai-Nya. Masuklah ke dalam golongan hamba-hamba-Ku, dan masuklah ke dalam surga-Ku\" (QS. Al-Fajr: 27–30). Dalam Tafsir Ibnu Katsir, panggilan ini disampaikan kepada orang beriman saat wafatnya dan pada hari kiamat.\n\nMalam ini, baca empat ayat itu pelan-pelan. Lalu tanya dirimu: satu kebaikan apa hari ini yang sudah kusiapkan untuk pulangku nanti?\n\nKalau boleh tahu, kebaikan kecil apa yang kamu siapkan hari ini? 🤍",
+      "hashtags": [
+        "renunganislam",
+        "pengingatdiri",
+        "suratalfajr",
+        "jiwayangtenang",
+        "tafsiralquran"
+      ]
+    },
+    "tiktok": {
+      "caption": "Arti Surat Al-Fajr ayat 27–30, panggilan untuk jiwa yang tenang saat kamu capek sama dunia. Menurut Tafsir Ibnu Katsir, panggilan ini untuk orang beriman saat wafat dan di hari kiamat. Hari ini, kebaikan apa yang sudah kamu siapkan untuk pulang? 🌿",
+      "hashtags": [
+        "renunganislam",
+        "suratalfajr",
+        "jiwayangtenang",
+        "tafsiralquran"
+      ]
+    },
+    "youtube": {
+      "caption": "Renungan islam tentang arti Surat Al-Fajr ayat 27–30, panggilan \"wahai jiwa yang tenang\" untuk kamu yang lelah dengan dunia. Setelah kisah orang yang menyesal di hari kiamat, Allah menutup surat ini dengan panggilan yang sangat lembut. Menurut Tafsir Ibnu Katsir, panggilan itu disampaikan kepada orang beriman saat wafatnya dan pada hari kiamat.\n\nSumber: QS. Al-Fajr: 24 dan 27–30; Tafsir Ibnu Katsir, tafsir QS. Al-Fajr: 27–30.",
+      "hashtags": [
+        "suratalfajr",
+        "renunganislam",
+        "tafsiralquran"
+      ],
+      "title": "Capek sama dunia? Ini panggilan lembut di Al-Fajr 27–30"
+    },
+    "facebook": {
+      "caption": "Masalah satu belum selesai, datang lagi yang lain. Kadang kita sampai lupa kapan terakhir kali hati benar-benar tenang. Kalau kamu sedang di hari seperti itu, pelan-pelan saja. Capekmu itu wajar. Dunia memang hanya tempat singgah.\n\nDi Surat Al-Fajr, Allah menceritakan orang yang menyesal di hari kiamat, \"Alangkah baiknya sekiranya dahulu aku mengerjakan kebajikan untuk hidupku ini\" (QS. Al-Fajr: 24). Lalu surat itu ditutup dengan panggilan yang begitu lembut: \"Wahai jiwa yang tenang, kembalilah kepada Tuhanmu dengan hati yang rida dan diridai-Nya. Masuklah ke dalam golongan hamba-hamba-Ku, dan masuklah ke dalam surga-Ku\" (QS. Al-Fajr: 27–30). Ibnu Katsir menjelaskan dalam tafsirnya, panggilan ini disampaikan kepada orang beriman saat wafatnya dan pada hari kiamat.\n\nBayangkan, setelah semua lelah ini, kita dipanggil pulang selembut itu. Semoga Allah menjadikan kita termasuk jiwa-jiwa yang tenang itu. Tulis aamiin kalau kamu juga sedang belajar menyiapkan bekal untuk pulang. 🤲",
+      "hashtags": [
+        "renunganislam",
+        "suratalfajr",
+        "jiwayangtenang"
+      ]
+    },
+    "threads": {
+      "caption": "Capek sama dunia itu wajar. Kita memang cuma singgah. Tapi di Al-Fajr 27–30 ada panggilan yang bikin hati luluh: \"Wahai jiwa yang tenang, kembalilah kepada Tuhanmu dengan hati yang rida dan diridai-Nya.\" Kalau hari ini kamu dipanggil pulang, bekal apa yang paling ingin kamu siapkan dulu?",
+      "hashtags": [
+        "renunganislam"
+      ]
+    }
+  },
+  "audio": [
+    "suara-1-mxrcfob4.wav",
+    "suara-2-mxrcfxcp.wav",
+    "suara-3-mxrcg9n3.wav",
+    "suara-4-mxrcgnei.wav",
+    "suara-5-mxrcgxuk.wav",
+    "suara-6-mxrchls9.wav",
+    "suara-7-mxrcht9z.wav"
+  ],
+  "audioSeconds": [
+    6.690958333333334,
+    8.450958333333332,
+    12.890958333333334,
+    18.970958333333332,
+    14.850958333333333,
+    10.930958333333333,
+    10.530958333333333
+  ],
+  "voiceModel": "gemini-2.5-flash-preview-tts",
+  "files": {
+    "reel": "reel.mp4",
+    "slides": [
+      "slide-01.jpg",
+      "slide-02.jpg",
+      "slide-03.jpg",
+      "slide-04.jpg",
+      "slide-05.jpg",
+      "slide-06.jpg",
+      "slide-07.jpg",
+      "slide-08.jpg"
+    ],
+    "carouselZip": "carousel.zip"
+  }
 }

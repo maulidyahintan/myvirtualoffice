@@ -54,6 +54,11 @@
       "time": "2026-12-17T04:51:54.352Z",
       "by": "pemilik",
       "message": "Hook dipersingkat untuk 3 detik pertama; suara laki-laki"
+    },
+    {
+      "time": "2026-12-17T10:03:08.835Z",
+      "by": "pemilik",
+      "message": "\"Dia\" diganti \"Allah\" di naskah (4×); suara lama tetap dipakai"
     }
   ],
   "note": "Suara berhenti di beat 3: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi hari ini pukul 15.00 WIB (±7 jam 2 menit lagi)",
@@ -89,7 +94,7 @@
       },
       {
         "kind": "step",
-        "narration": "Hari ini, kerjakan saja satu hal yang ada di depanmu. Lalu bisikkan, cukuplah Allah bagiku, tiada Tuhan selain Dia, kepada-Nya aku bertawakal.",
+        "narration": "Hari ini, kerjakan saja satu hal yang ada di depanmu. Lalu bisikkan, cukuplah Allah bagiku, tiada Tuhan selain Allah, kepada-Nya aku bertawakal.",
         "onScreen": "Kerjakan satu hal hari ini. Sisanya, serahkan pada Allah.",
         "arabic": "حَسْبِيَ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ ۖ عَلَيْهِ تَوَكَّلْتُ ۖ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ",
         "source": "QS. At-Taubah: 129"
@@ -110,7 +115,7 @@
         "source": "Tafsir Ibnu Katsir, QS. An-Nahl: 68–69"
       },
       {
-        "text": "Cukuplah Allah bagiku; tidak ada Tuhan selain Dia. Hanya kepada-Nya aku bertawakal, dan Dia adalah Tuhan yang memiliki 'Arsy yang agung.",
+        "text": "Cukuplah Allah bagiku; tidak ada Tuhan selain Allah. Hanya kepada-Nya aku bertawakal, dan Allah adalah Tuhan yang memiliki 'Arsy yang agung.",
         "source": "QS. At-Taubah: 129"
       }
     ],
@@ -145,7 +150,7 @@
       {
         "kind": "verse",
         "title": "Langkah kecil hari ini",
-        "body": "Kerjakan satu hal yang ada di depanmu. Lalu bisikkan: \"Cukuplah Allah bagiku, tiada Tuhan selain Dia, kepada-Nya aku bertawakal.\"",
+        "body": "Kerjakan satu hal yang ada di depanmu. Lalu bisikkan: \"Cukuplah Allah bagiku, tiada Tuhan selain Allah, kepada-Nya aku bertawakal.\"",
         "arabic": "حَسْبِيَ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ ۖ عَلَيْهِ تَوَكَّلْتُ ۖ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ",
         "source": "QS. At-Taubah: 129"
       },
