@@ -1,7 +1,7 @@
 {
   "id": "ali-merobohkan-istana-pasir-mamas-ingin--6953",
   "created": "2026-12-06T02:05:31.819Z",
-  "modified": "2026-12-17T04:53:38.531Z",
+  "modified": "2026-12-17T07:22:59.528488Z",
   "status": "needs_audio",
   "idea": {
     "title": "Ali Merobohkan Istana Pasir, Mamas Ingin Membalas! Kenapa Ya Rasulullah ﷺ Bilang \"Jangan Marah\" Tiga Kali?",
@@ -252,6 +252,11 @@
       "time": "2026-12-17T04:53:38.531Z",
       "by": "render",
       "message": "Suara adegan 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 13, 14, 15, 16 hilang dari folder audio. Isi ulang suaranya (rekam atau suara AI), lalu render lagi."
+    },
+    {
+      "at": "2026-12-17T07:22:59.528488Z",
+      "by": "pemilik",
+      "message": "Hadits \"Lā taghḍab\" kini disampaikan lewat artinya (aturan: lafaz hadits tidak dibacakan)"
     }
   ],
   "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
@@ -304,13 +309,13 @@
       {
         "type": "story",
         "speaker": "mother",
-        "narration": "Lā taghḍab.",
+        "narration": "Beliau bersabda, artinya: 'Jangan marah.' Hadits riwayat Bukhari.",
         "visualDirection": "Gurun yang tenang dengan cahaya keemasan, teks latin 'Lā taghḍab' muncul perlahan."
       },
       {
         "type": "story",
         "speaker": "mother",
-        "narration": "Artinya, jangan marah. Laki-laki itu meminta nasihat lagi, berulang kali. Tapi jawabannya tetap sama: jangan marah. Itu tanda nasihatnya sangat penting. Saat marah, kita mudah berbuat hal yang nanti kita sesali. Seperti Mamas tadi, hampir menendang bola Ali ke semak-semak.",
+        "narration": "Laki-laki itu meminta nasihat lagi, berulang kali. Tapi jawabannya tetap sama: jangan marah. Itu tanda nasihatnya sangat penting. Saat marah, kita mudah berbuat hal yang nanti kita sesali. Seperti Mamas tadi, hampir menendang bola Ali ke semak-semak.",
         "visualDirection": "Kembali ke playground: Ibu berjongkok sejajar Mamas, sedangkan Mamas menunduk melihat bola di pelukannya."
       },
       {
@@ -360,7 +365,6 @@
       {
         "type": "hadits",
         "arabicText": "أَنَّ رَجُلًا قَالَ لِلنَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: أَوْصِنِي، قَالَ: لَا تَغْضَبْ، فَرَدَّدَ مِرَارًا، قَالَ: لَا تَغْضَبْ",
-        "latin": "Anna rajulan qāla lin-Nabiyyi ṣallallāhu 'alaihi wa sallam: auṣinī. Qāla: lā taghḍab. Fa raddada mirāran, qāla: lā taghḍab.",
         "translation": "Seorang laki-laki berkata kepada Nabi ﷺ, \"Berilah aku nasihat.\" Beliau bersabda, \"Jangan marah.\" Orang itu mengulang permintaannya berkali-kali, dan beliau tetap bersabda, \"Jangan marah.\"",
         "source": "HR. al-Bukhari no. 6116, dari Abu Hurairah radhiyallahu 'anhu"
       },
@@ -646,27 +650,31 @@
       ]
     },
     {
-      "type": "story",
+      "type": "prayer",
       "speaker": "mother",
-      "narration": "Lā taghḍab.",
+      "narration": "Beliau bersabda, artinya: 'Jangan marah.' Hadits riwayat Bukhari.",
       "background": "playground",
       "characters": [
         "mamas",
         "mother"
       ],
       "expression": "calm",
-      "screenText": "Lā taghḍab",
       "cutaways": [
         {
           "background": "desert",
           "at": "Lā taghḍab"
         }
-      ]
+      ],
+      "prayer": {
+        "arabic": "لَا تَغْضَبْ",
+        "latin": "",
+        "meaning": "Jangan marah. (HR. al-Bukhari no. 6116)"
+      }
     },
     {
       "type": "story",
       "speaker": "mother",
-      "narration": "Artinya, jangan marah. Laki-laki itu meminta nasihat lagi, berulang kali. Tapi jawabannya tetap sama: jangan marah. Itu tanda nasihatnya sangat penting. Saat marah, kita mudah berbuat hal yang nanti kita sesali. Seperti Mamas tadi, hampir menendang bola Ali ke semak-semak.",
+      "narration": "Laki-laki itu meminta nasihat lagi, berulang kali. Tapi jawabannya tetap sama: jangan marah. Itu tanda nasihatnya sangat penting. Saat marah, kita mudah berbuat hal yang nanti kita sesali. Seperti Mamas tadi, hampir menendang bola Ali ke semak-semak.",
       "background": "playground",
       "characters": [
         "mamas",

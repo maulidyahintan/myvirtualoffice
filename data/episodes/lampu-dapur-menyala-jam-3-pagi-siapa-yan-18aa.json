@@ -1,7 +1,7 @@
 {
   "id": "lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa",
   "created": "2026-12-16T04:52:29.398Z",
-  "modified": "2026-12-16T09:14:58.106Z",
+  "modified": "2026-12-17T07:23:13.718160Z",
   "status": "needs_audio",
   "idea": {
     "title": "Lampu Dapur Menyala Jam 3 Pagi! Siapa yang Makan di Malam Gelap?",
@@ -44,6 +44,11 @@
       "time": "2026-12-16T09:14:58.106Z",
       "by": "pemulihan",
       "message": "Naskah, adegan & 3 rekaman dipulihkan dari pekerjaan 16 Des pagi; belum ada suara: adegan 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16"
+    },
+    {
+      "at": "2026-12-17T07:23:13.718160Z",
+      "by": "pemilik",
+      "message": "Hadits sahur kini disampaikan lewat artinya (aturan: lafaz hadits tidak dibacakan)"
     }
   ],
   "script": {
@@ -119,19 +124,19 @@
       {
         "type": "story",
         "speaker": "mother",
-        "narration": "Sahur itu makan sebelum waktu Subuh, supaya kuat berpuasa seharian. Rasulullah ﷺ punya pesan tentang sahur. Coba Mas ikuti, ya.",
+        "narration": "Sahur itu makan sebelum waktu Subuh, supaya kuat berpuasa seharian. Rasulullah ﷺ punya pesan tentang sahur.",
         "visualDirection": "Ibu duduk menghadap Mamas dengan lembut, Mochi duduk manis di lantai mendengarkan."
       },
       {
         "type": "story",
-        "speaker": "mamas",
-        "narration": "Tasaḥḥarū, fa inna fis-saḥūri barakah.",
+        "speaker": "mother",
+        "narration": "Rasulullah bersabda, artinya: 'Bersahurlah kalian, karena dalam sahur ada berkah.' Hadits riwayat Bukhari dan Muslim.",
         "visualDirection": "Dapur dengan cahaya hangat lampu, Mamas duduk tegak dengan kedua tangan di pangkuan."
       },
       {
         "type": "story",
         "speaker": "mother",
-        "narration": "Artinya, bersahurlah, karena dalam sahur ada berkah. Berkah itu kebaikan dari Allah yang terus bertambah. Sebentar lagi Ramadhan. Mas mau belajar sahur bareng Ibu? Sebelum makan, kita baca apa? Yuk, adik-adik, ikut Mamas!",
+        "narration": "Berkah itu kebaikan dari Allah yang terus bertambah. Sebentar lagi Ramadhan. Mas mau belajar sahur bareng Ibu? Sebelum makan, kita baca apa? Yuk, adik-adik, ikut Mamas!",
         "visualDirection": "Ibu menyendokkan sedikit nasi dan telur ke piring kecil Mamas, Mamas mengangguk semangat."
       },
       {
@@ -151,7 +156,6 @@
       {
         "type": "hadits",
         "arabicText": "تَسَحَّرُوا فَإِنَّ فِي السَّحُورِ بَرَكَةً",
-        "latin": "Tasaḥḥarū, fa inna fis-saḥūri barakah.",
         "translation": "Bersahurlah kalian, karena dalam sahur ada keberkahan.",
         "source": "HR. al-Bukhari no. 1923 dan Muslim no. 1095, dari Anas bin Malik radhiyallahu 'anhu"
       },
@@ -613,7 +617,7 @@
     {
       "type": "story",
       "speaker": "mother",
-      "narration": "Sahur itu makan sebelum waktu Subuh, supaya kuat berpuasa seharian. Rasulullah ﷺ punya pesan tentang sahur. Coba Mas ikuti, ya.",
+      "narration": "Sahur itu makan sebelum waktu Subuh, supaya kuat berpuasa seharian. Rasulullah ﷺ punya pesan tentang sahur.",
       "background": "kitchen",
       "characters": [
         "mother",
@@ -641,9 +645,9 @@
       "screenText": "Makan sebelum Subuh"
     },
     {
-      "type": "story",
-      "speaker": "mamas",
-      "narration": "Tasaḥḥarū, fa inna fis-saḥūri barakah.",
+      "type": "prayer",
+      "speaker": "mother",
+      "narration": "Rasulullah bersabda, artinya: 'Bersahurlah kalian, karena dalam sahur ada berkah.' Hadits riwayat Bukhari dan Muslim.",
       "background": "kitchen",
       "characters": [
         "mamas",
@@ -656,14 +660,14 @@
       ],
       "prayer": {
         "arabic": "تَسَحَّرُوا فَإِنَّ فِي السَّحُورِ بَرَكَةً",
-        "latin": "Tasaḥḥarū, fa inna fis-saḥūri barakah.",
+        "latin": "",
         "meaning": "Bersahurlah kalian, karena dalam sahur ada keberkahan. (HR. al-Bukhari no. 1923 dan Muslim no. 1095)"
       }
     },
     {
       "type": "story",
       "speaker": "mother",
-      "narration": "Artinya, bersahurlah, karena dalam sahur ada berkah. Berkah itu kebaikan dari Allah yang terus bertambah. Sebentar lagi Ramadhan. Mas mau belajar sahur bareng Ibu? Sebelum makan, kita baca apa? Yuk, adik-adik, ikut Mamas!",
+      "narration": "Berkah itu kebaikan dari Allah yang terus bertambah. Sebentar lagi Ramadhan. Mas mau belajar sahur bareng Ibu? Sebelum makan, kita baca apa? Yuk, adik-adik, ikut Mamas!",
       "background": "kitchen",
       "characters": [
         "mother",
