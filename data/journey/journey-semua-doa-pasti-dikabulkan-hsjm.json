@@ -1,0 +1,152 @@
+{
+  "id": "journey-semua-doa-pasti-dikabulkan-hsjm",
+  "status": "needs_script_approval",
+  "created": "2026-12-17T09:16:39.490Z",
+  "updated": "2026-12-17T09:17:34.697Z",
+  "idea": {
+    "theme": "semua doa pasti dikabulkan",
+    "feeling": "sebenarnya semua doa baik pasti dikabulkan, hanya menunngu waktu yang tepat…",
+    "angle": "",
+    "evidence": "",
+    "ownerNotes": "sebenarnya semua doa baik pasti dikabulkan, hanya menunngu waktu yang tepat. alloh tau yg terbaik bagi umatnya. kita hanya perlu menunggu da memantaskan diri. mungkin ketika itu belum terwujud, mungkin waktunya belum pas, atau kita yg belum pantas, atau bisa jadi itu bukan yg terbaik untuk kita. berprasangka baik yuk ke allah"
+  },
+  "log": [
+    {
+      "time": "2026-12-17T09:16:39.490Z",
+      "by": "pemilik",
+      "message": "Ide: sebenarnya semua doa baik pasti dikabulkan, hanya menunngu waktu yang tepat…"
+    },
+    {
+      "time": "2026-12-17T09:16:39.491Z",
+      "by": "pemilik",
+      "message": "Ide dari pemilik; langsung ditulis"
+    },
+    {
+      "time": "2026-12-17T09:16:40.455Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-17T09:17:34.697Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    }
+  ],
+  "note": "Naskah siap diperiksa",
+  "script": {
+    "title": "Doa Belum Terkabul? Allah Menjawab dengan 3 Cara (HR. Ahmad 11133)",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Doamu belum juga terkabul? Dengarkan ini dulu, sebelum kamu menyerah.",
+        "onScreen": "Doamu belum terkabul? Jangan menyerah dulu"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Capek ya, berdoa lama sekali, tapi rasanya belum ada yang berubah. Itu manusiawi. Hati memang ingin cepat melihat jawabannya.",
+        "onScreen": "Lelah menunggu jawaban itu manusiawi"
+      },
+      {
+        "kind": "verse",
+        "narration": "Rasulullah bersabda, tidaklah seorang muslim berdoa, selama doanya tidak berisi dosa dan tidak memutus silaturahim, kecuali Allah memberinya satu dari tiga hal. Doanya disegerakan, disimpan untuk akhiratnya, atau ia dihindarkan dari keburukan yang setara.",
+        "onScreen": "Disegerakan, disimpan untuk akhirat, atau dijauhkan dari keburukan",
+        "arabic": "مَا مِنْ مُسْلِمٍ يَدْعُو بِدَعْوَةٍ لَيْسَ فِيهَا إِثْمٌ وَلَا قَطِيعَةُ رَحِمٍ، إِلَّا أَعْطَاهُ اللَّهُ بِهَا إِحْدَى ثَلَاثٍ: إِمَّا أَنْ تُعَجَّلَ لَهُ دَعْوَتُهُ، وَإِمَّا أَنْ يَدَّخِرَهَا لَهُ فِي الْآخِرَةِ، وَإِمَّا أَنْ يَصْرِفَ عَنْهُ مِنَ السُّوءِ مِثْلَهَا",
+        "source": "HR. Ahmad no. 11133, dari Abu Sa'id al-Khudri (dinilai shahih oleh al-Albani)"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Jadi, tidak ada doa baik yang sia-sia. Mungkin waktunya belum tepat. Mungkin kamu sedang dipantaskan. Atau Allah tahu, itu bukan yang terbaik untukmu.",
+        "onScreen": "Doa yang belum terjawab bukan doa yang ditolak"
+      },
+      {
+        "kind": "step",
+        "narration": "Hari ini, ulangi satu doamu dengan tenang. Lalu bisikkan dalam hati, ya Allah, aku percaya pada pilihan-Mu.",
+        "onScreen": "Ulangi satu doamu, lalu bisikkan: aku percaya pilihan-Mu"
+      },
+      {
+        "kind": "cta",
+        "narration": "Yuk, berprasangka baik kepada Allah. Allah tidak pernah lupa doamu.",
+        "onScreen": "Berprasangka baiklah kepada Allah. Allah tak pernah lupa doamu"
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Tidaklah seorang muslim berdoa dengan doa yang tidak mengandung dosa dan tidak memutus silaturahim, kecuali Allah memberinya salah satu dari tiga hal: doanya segera dikabulkan, disimpan untuknya di akhirat, atau ia dihindarkan dari keburukan yang semisal.",
+        "source": "HR. Ahmad no. 11133, dari Abu Sa'id al-Khudri; dinilai shahih oleh al-Albani (Shahih at-Targhib wat-Tarhib)"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Doamu belum terkabul?",
+        "body": "Sebelum kamu berhenti berdoa, baca ini dulu."
+      },
+      {
+        "kind": "body",
+        "title": "Lelah menunggu itu wajar",
+        "body": "Berdoa lama, tapi rasanya belum ada yang berubah. Kamu tidak sendirian. Hati memang ingin cepat melihat jawaban."
+      },
+      {
+        "kind": "verse",
+        "title": "Allah menjawab dengan 3 cara",
+        "body": "Doa yang tidak berisi dosa dan tidak memutus silaturahim pasti dijawab: disegerakan, disimpan untuk akhirat, atau kamu dijauhkan dari keburukan yang setara.",
+        "arabic": "مَا مِنْ مُسْلِمٍ يَدْعُو بِدَعْوَةٍ لَيْسَ فِيهَا إِثْمٌ وَلَا قَطِيعَةُ رَحِمٍ، إِلَّا أَعْطَاهُ اللَّهُ بِهَا إِحْدَى ثَلَاثٍ: إِمَّا أَنْ تُعَجَّلَ لَهُ دَعْوَتُهُ، وَإِمَّا أَنْ يَدَّخِرَهَا لَهُ فِي الْآخِرَةِ، وَإِمَّا أَنْ يَصْرِفَ عَنْهُ مِنَ السُّوءِ مِثْلَهَا",
+        "source": "HR. Ahmad no. 11133 (shahih menurut al-Albani)"
+      },
+      {
+        "kind": "body",
+        "title": "Mungkin…",
+        "body": "Waktunya belum tepat. Kamu sedang dipantaskan. Atau Allah tahu itu bukan yang terbaik untukmu. Apa pun jawabannya, tidak ada doa baik yang sia-sia."
+      },
+      {
+        "kind": "body",
+        "title": "Pegang kalimat ini",
+        "body": "Doa yang belum terjawab bukan doa yang ditolak."
+      },
+      {
+        "kind": "body",
+        "title": "Langkah kecil hari ini",
+        "body": "Ulangi satu doamu dengan tenang. Lalu bisikkan dalam hati: \"Ya Allah, aku percaya pada pilihan-Mu.\""
+      },
+      {
+        "kind": "cta",
+        "body": "Yuk, berprasangka baik kepada Allah. Allah tidak pernah lupa doamu."
+      }
+    ],
+    "caption": "Ada doa yang sudah lama kamu ulang-ulang, sampai rasanya hampir lelah memintanya. Kalau hari ini kamu bertanya-tanya, \"Apa Allah mendengarku?\", tenang dulu. Allah mendengar.\n\nRasulullah ﷺ mengabarkan, doa seorang muslim yang tidak berisi dosa dan tidak memutus silaturahim pasti Allah balas dengan salah satu dari tiga: disegerakan, disimpan untuk akhiratnya, atau ia dijauhkan dari keburukan yang setara (HR. Ahmad no. 11133, dinilai shahih oleh al-Albani).\n\nJadi doa yang belum terwujud belum tentu ditolak. Mungkin waktunya belum tepat, mungkin kamu sedang dipantaskan, atau bisa jadi Allah sedang menjagamu dari sesuatu yang tidak kamu lihat.\n\nTeruslah berdoa dengan tenang. Serahkan waktunya dan caranya kepada Allah, karena Allah yang paling tahu apa yang terbaik untukmu.",
+    "hashtags": [
+      "doa",
+      "doaterkabul",
+      "doabelumterkabul",
+      "husnudzon",
+      "prasangkabaik",
+      "renunganislami",
+      "pengingatdiri",
+      "muslimah",
+      "hijrah",
+      "tawakal",
+      "sabar",
+      "nasihatislami",
+      "quotesislami",
+      "dakwahislam",
+      "tasniejourney"
+    ],
+    "shortTitle": "Doa Belum Terkabul? Ini 3 Cara Allah Menjawab Doamu",
+    "voice": "female"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "Syariat, beat verse dan slide 3: Hadits Abu Sa'id al-Khudri tentang tiga cara doa dijawab memang ada di Musnad Ahmad no. 11133 (penomoran ar-Risalah). Al-Albani menilainya shahih di Shahih at-Targhib wat-Tarhib no. 1633. Teks Arab dan terjemahannya cocok. Saran kecil: tambahkan '(ed. ar-Risalah)' di kolom source, karena nomor hadits di Musnad Ahmad berbeda-beda antar-edisi.",
+      "Syariat: Tidak ada huruf Arab atau transliterasi di narasi. Tidak ada visualisasi tokoh yang tersirat. Tidak ada khilafiyah. Kalimat 'mungkin sedang dipantaskan' dan 'mungkin waktunya belum tepat' ditulis sebagai renungan dengan kata 'mungkin', jadi tidak dianggap dalil. Ini aman. Isinya juga tetap sesuai hadits: 'bukan yang terbaik untukmu' sejalan dengan 'dijauhkan dari keburukan yang setara'.",
+      "Syariat: Narasi menulis 'dijawab', bukan 'pasti dikabulkan persis seperti yang diminta' seperti di ide awal. Ini sudah tepat dan sesuai hadits, jadi pertahankan.",
+      "Hook: Kalimat pertama hanya 4 kata dan seluruh hook 11 kata. Hook langsung menyebut keadaan penonton dan memberi alasan untuk terus menonton ('sebelum kamu menyerah'). Sudah sesuai pedoman.",
+      "Alur: hook → validasi → satu hadits → refleksi → langkah kecil → ajakan bertawakal. Alurnya jelas. CTA lembut dan tidak meminta simpan, kirim, atau follow.",
+      "Kalimat 'Doa yang belum terjawab bukan doa yang ditolak' sangat layak di-screenshot. Bagus diberi slide sendiri.",
+      "Perbaikan opsional (tidak wajib), beat step: teks layar 'Ulangi satu doamu, lalu bisikkan: aku percaya pilihan-Mu' agak panjang untuk dibaca sekilas. Bisa dipersingkat menjadi 'Ya Allah, aku percaya pilihan-Mu'.",
+      "Suara female cocok untuk penonton muslimah dan narasi yang lembut."
+    ]
+  }
+}
