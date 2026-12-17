@@ -1,5 +1,59 @@
 [
   {
+    "id": "647094a9-85f5-4552-9ffa-48d868332aa4",
+    "time": "2026-12-17T04:58:42.560Z",
+    "kind": "error",
+    "title": "Gagal mengirim ke Facebook: Kenapa Rasulullah ﷺ Sebut \"Ibumu\" 3 Kali? Berbakti pada Ibu",
+    "message": "Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+    "link": "/episode/siapa-yang-paling-harus-kita-sayangi-ras-a025",
+    "read": true
+  },
+  {
+    "id": "16506843-47d9-4cc8-82b3-698ac1db8f31",
+    "time": "2026-12-17T04:51:18.811Z",
+    "kind": "error",
+    "title": "Gagal: Kiblat Pertama Umat Islam? Kenapa Ya Masjidil Aqsa Istimewa",
+    "message": "Rekaman audio/masjidil-aqsa-pernah-jadi-kiblat-pertama-50ee-adegan-1-ai-mxpmdju4.wav tidak ditemukan",
+    "link": "/episode/masjidil-aqsa-pernah-jadi-kiblat-pertama-50ee",
+    "read": true
+  },
+  {
+    "id": "88a73130-f3f4-42dc-93f2-8ac93aa58764",
+    "time": "2026-12-17T04:51:13.921Z",
+    "kind": "error",
+    "title": "Gagal mengirim ke Facebook: Kenapa Rasulullah ﷺ Sebut \"Ibumu\" 3 Kali? Berbakti pada Ibu",
+    "message": "Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+    "link": "/episode/siapa-yang-paling-harus-kita-sayangi-ras-a025",
+    "read": true
+  },
+  {
+    "id": "e9e3d682-5d99-4d0d-9bd5-a7a448d3bfd2",
+    "time": "2026-12-17T04:38:33.358Z",
+    "kind": "error",
+    "title": "Gagal: Kiblat Pertama Umat Islam? Kenapa Ya Masjidil Aqsa Istimewa",
+    "message": "Rekaman audio/masjidil-aqsa-pernah-jadi-kiblat-pertama-50ee-adegan-1-ai-mxpmdju4.wav tidak ditemukan",
+    "link": "/episode/masjidil-aqsa-pernah-jadi-kiblat-pertama-50ee",
+    "read": true
+  },
+  {
+    "id": "e1bd500b-130e-436b-840b-14e27281604a",
+    "time": "2026-12-16T13:56:39.123Z",
+    "kind": "error",
+    "title": "Gagal membuat aksi baru \"stretching-and-rolling\"",
+    "message": "Pembuat aksi berhenti: Claude menolak permintaan: You've hit your session limit · resets 12:50am (Asia/Jakarta)",
+    "link": "/action-requests",
+    "read": true
+  },
+  {
+    "id": "9db56736-7325-4080-932d-95cb0952a744",
+    "time": "2026-12-16T13:56:38.492Z",
+    "kind": "error",
+    "title": "Gagal membuat aksi baru \"watering-plant\"",
+    "message": "Pembuat aksi berhenti: Claude menolak permintaan: You've hit your session limit · resets 12:50am (Asia/Jakarta)",
+    "link": "/action-requests",
+    "read": true
+  },
+  {
     "id": "db3567ac-508d-4cb5-b482-64d03082f315",
     "time": "2026-12-14T13:55:17.619Z",
     "kind": "error",
