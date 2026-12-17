@@ -431,7 +431,7 @@ describe('journey store', () => {
 describe('journeySocialLines', () => {
   it('puts platforms with the same account name on one line, in order', () => {
     expect(journey.journeySocialLines()).toEqual([
-      { platforms: 'Instagram · TikTok', name: '@tasnie.journey' },
+      { platforms: 'Instagram · TikTok · Threads', name: '@tasnie.journey' },
       { platforms: 'Facebook · YouTube', name: 'Tasnie Journey' },
     ]);
   });

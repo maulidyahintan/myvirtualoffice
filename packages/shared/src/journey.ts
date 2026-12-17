@@ -10,6 +10,8 @@ export const JOURNEY_HANDLE = '@tasnie.journey';
 export const JOURNEY_SOCIALS: readonly { platform: string; name: string }[] = [
   { platform: 'Instagram', name: JOURNEY_HANDLE },
   { platform: 'TikTok', name: JOURNEY_HANDLE },
+  // Threads always carries the Instagram handle
+  { platform: 'Threads', name: JOURNEY_HANDLE },
   { platform: 'Facebook', name: 'Tasnie Journey' },
   { platform: 'YouTube', name: 'Tasnie Journey' },
 ];
