@@ -1,8 +1,8 @@
 {
   "id": "journey-asbabun-nuzul-surat-al-fajr-eq8g",
-  "status": "rendering",
+  "status": "needs_script_approval",
   "created": "2026-12-16T13:38:32.656Z",
-  "updated": "2026-12-16T13:48:33.881Z",
+  "updated": "2026-12-17T04:51:54.352Z",
   "idea": {
     "theme": "asbabun nuzul surat al fajr",
     "feeling": "dunia ini hanya tempat sementara, nanti kita akan kembali kepadaNya. tambahin perasaan capeknya dunia, masalah masalah yang ada di dunia, tapi ketika kita bener benar melakukan kebaikan dan ibadah sesuai pedoman al Quran, maka kita akan kembali dengan bahagia. Kalau kita lali ? capek dunia siksaan akhirat.",
@@ -64,16 +64,36 @@
       "time": "2026-12-16T13:48:33.881Z",
       "by": "video-creator",
       "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-16T13:54:05.961Z",
+      "by": "animator",
+      "message": "Animasi doodle 7 adegan ditulis (percobaan ke-1)"
+    },
+    {
+      "time": "2026-12-16T13:54:30.458Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-17T04:02:12.566Z",
+      "by": "pemilik",
+      "message": "Penutup diganti dengan ajakan tawakal; setujui naskah untuk mengisi suara & render ulang"
+    },
+    {
+      "time": "2026-12-17T04:51:54.352Z",
+      "by": "pemilik",
+      "message": "Hook dipersingkat untuk 3 detik pertama; suara perempuan"
     }
   ],
-  "note": "Merender reel & carousel",
+  "note": "Reel & carousel siap ditonton",
   "script": {
     "title": "Al-Fajr 27–30: Panggilan Lembut untuk Jiwa yang Lelah",
     "beats": [
       {
         "kind": "hook",
-        "narration": "Kalau hari ini kamu capek sama dunia, masalah datang terus, dan rasanya nggak ada habisnya, dengar ini sebentar, ya.",
-        "onScreen": "Kalau kamu lagi capek banget sama dunia…"
+        "narration": "Kalau kamu capek sama dunia, ada panggilan lembut untukmu. Dengar ini, ya.",
+        "onScreen": "Capek sama dunia? Ada panggilan lembut untukmu"
       },
       {
         "kind": "feeling",
@@ -106,8 +126,8 @@
       },
       {
         "kind": "cta",
-        "narration": "Simpan untuk hari-hari beratmu. Dan kirim ke sahabat yang lagi capek, biar dia ingat, ada panggilan lembut yang sedang menunggunya.",
-        "onScreen": "Kirim ke sahabat yang lagi capek sama dunia 🤍"
+        "narration": "Mari kita serahkan semua lelah ini kepada Allah, dan terus menyiapkan bekal untuk pulang. Semoga kelak, kitalah yang dipanggil selembut itu.",
+        "onScreen": "Serahkan lelahmu kepada Allah 🤍"
       }
     ],
     "evidences": [
@@ -167,11 +187,11 @@
       },
       {
         "kind": "cta",
-        "title": "Simpan untuk hari-hari beratmu",
-        "body": "Kirim ke sahabat yang lagi capek sama dunia, biar dia ingat ada panggilan lembut yang sedang menunggunya. 🤍"
+        "title": "Serahkan lelahmu kepada Allah",
+        "body": "Mari terus menyiapkan bekal untuk pulang. Semoga kelak kita termasuk jiwa yang dipanggil selembut itu. 🤍"
       }
     ],
-    "caption": "Ada hari-hari ketika dunia terasa berat sekali. Masalah satu belum selesai, datang lagi yang lain. Kalau kamu sedang di hari seperti itu, pelan-pelan saja. Capekmu itu manusiawi.\n\nDi surat Al-Fajr, Allah menceritakan orang yang menyesal, \"Andai dulu aku menyiapkan kebaikan untuk hidupku ini\" (QS. Al-Fajr: 24). Lalu surat itu ditutup dengan panggilan yang sangat lembut: \"Wahai jiwa yang tenang, kembalilah kepada Tuhanmu dengan hati yang rida dan diridai-Nya. Masuklah ke dalam golongan hamba-hamba-Ku, dan masuklah ke dalam surga-Ku\" (QS. Al-Fajr: 27–30).\n\nMenurut Ibnu Katsir dalam tafsirnya, panggilan ini disampaikan kepada orang beriman saat wafatnya dan pada hari kiamat. Capek di dunia itu sementara. Yang abadi adalah cara kita pulang.\n\nMalam ini, coba baca empat ayat itu pelan-pelan, lalu kirim satu kebaikan kecil untuk pulangmu nanti.\n\nSimpan untuk dibaca lagi saat hari terasa berat, dan kirim ke sahabat yang sedang lelah dengan dunia. Tulis \"aamiin\" kalau kamu ingin jadi salah satu jiwa yang dipanggil selembut itu. 🤍",
+    "caption": "Ada hari-hari ketika dunia terasa berat sekali. Masalah satu belum selesai, datang lagi yang lain. Kalau kamu sedang di hari seperti itu, pelan-pelan saja. Capekmu itu manusiawi.\n\nDi surat Al-Fajr, Allah menceritakan orang yang menyesal, \"Andai dulu aku menyiapkan kebaikan untuk hidupku ini\" (QS. Al-Fajr: 24). Lalu surat itu ditutup dengan panggilan yang sangat lembut: \"Wahai jiwa yang tenang, kembalilah kepada Tuhanmu dengan hati yang rida dan diridai-Nya. Masuklah ke dalam golongan hamba-hamba-Ku, dan masuklah ke dalam surga-Ku\" (QS. Al-Fajr: 27–30).\n\nMenurut Ibnu Katsir dalam tafsirnya, panggilan ini disampaikan kepada orang beriman saat wafatnya dan pada hari kiamat. Capek di dunia itu sementara. Yang abadi adalah cara kita pulang.\n\nMalam ini, coba baca empat ayat itu pelan-pelan, lalu kirim satu kebaikan kecil untuk pulangmu nanti.\n\nMari kita serahkan semua lelah ini kepada Allah, dan terus menyiapkan bekal untuk pulang. Semoga kelak kita termasuk jiwa yang dipanggil selembut itu. 🤍",
     "hashtags": [
       "renunganislami",
       "pengingatdiri",
@@ -189,7 +209,8 @@
       "quotesislami",
       "selfreminder"
     ],
-    "shortTitle": "Capek Sama Dunia? Dengar Panggilan Lembut Ini | Tafsir QS. Al-Fajr 27-30"
+    "shortTitle": "Capek Sama Dunia? Dengar Panggilan Lembut Ini | Tafsir QS. Al-Fajr 27-30",
+    "voice": "female"
   },
   "review": {
     "decision": "approved",
@@ -207,23 +228,5 @@
       "Durasi: narasi sekitar 170 kata, kira-kira 70–80 detik dengan tempo dewasa. Masih di bawah batas 90 detik. Batas 1,4 kata/detik hanya berlaku untuk channel anak, jangan diterapkan di sini, karena durasinya bisa melewati 90 detik."
     ]
   },
-  "audio": [
-    "suara-1-mxq6itl9.wav",
-    "suara-2-mxq6iynw.wav",
-    "suara-3-mxq6j4cw.wav",
-    "suara-4-mxq6jcr9.wav",
-    "suara-5-mxq6rbpb.wav",
-    "suara-6-mxq6rh01.wav",
-    "suara-7-mxq6rm53.wav"
-  ],
-  "audioSeconds": [
-    9.96,
-    10.68,
-    13.6,
-    21.76,
-    16.28,
-    11.68,
-    10.6
-  ],
-  "voiceModel": "gemini-3.1-flash-tts-preview"
+  "animationKey": "d16c71b8"
 }

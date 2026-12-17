@@ -1,8 +1,8 @@
 {
   "id": "journey-lelah-ingin-menyerah-actf",
-  "status": "needs_review",
+  "status": "needs_script_approval",
   "created": "2026-12-16T10:19:11.331Z",
-  "updated": "2026-12-16T13:32:00.120Z",
+  "updated": "2026-12-17T04:51:54.352Z",
   "idea": {
     "theme": "lelah & ingin menyerah",
     "feeling": "capek banget, rasanya pengen berhenti aja dari semuanya. Bahkan sempat kepikiran 'andai aku nggak pernah ada'",
@@ -124,6 +124,16 @@
       "time": "2026-12-16T13:32:00.120Z",
       "by": "video-creator",
       "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-17T04:02:12.566Z",
+      "by": "pemilik",
+      "message": "Penutup diganti dengan ajakan tawakal; setujui naskah untuk mengisi suara & render ulang"
+    },
+    {
+      "time": "2026-12-17T04:51:54.352Z",
+      "by": "pemilik",
+      "message": "Hook dipersingkat untuk 3 detik pertama; suara perempuan"
     }
   ],
   "note": "Reel & carousel siap ditonton",
@@ -132,7 +142,7 @@
     "beats": [
       {
         "kind": "hook",
-        "narration": "Kalau kamu capek banget, sampai kepikiran, andai aku nggak pernah ada, dengar ini.",
+        "narration": "Capek banget, sampai kepikiran andai aku nggak pernah ada? Ada kisah untukmu.",
         "onScreen": "Capek banget, sampai kepikiran \"andai aku nggak pernah ada\"?"
       },
       {
@@ -176,8 +186,8 @@
       },
       {
         "kind": "cta",
-        "narration": "Kalau pikiran itu terus datang, cerita ke orang yang kamu percaya. Itu juga goyangan kecil. Kirim ini ke sahabat yang lagi capek.",
-        "onScreen": "Cerita ke orang yang kamu percaya. Kirim ke sahabat yang lagi capek 🤍"
+        "narration": "Kalau pikiran itu terus datang, cerita ke orang yang kamu percaya. Lalu mari serahkan semuanya kepada Allah, pelan-pelan hati akan lebih tenang.",
+        "onScreen": "Cerita ke orang yang kamu percaya, serahkan semuanya kepada Allah 🤍"
       }
     ],
     "evidences": [
@@ -272,12 +282,12 @@
       {
         "kind": "cta",
         "title": "Doa untuk yang lagi capek banget",
-        "body": "\"Ya Allah, hidupkan aku selama hidup itu baik bagiku, dan wafatkan aku jika wafat itu baik bagiku.\" Tulis \"aamiin\" 🤍 Simpan untuk hari berat, kirim ke sahabat yang lagi bilang dia capek banget.",
+        "body": "\"Ya Allah, hidupkan aku selama hidup itu baik bagiku, dan wafatkan aku jika wafat itu baik bagiku.\" Mari serahkan semuanya kepada Allah, dan cerita ke orang yang kamu percaya. 🤍",
         "arabic": "اللَّهُمَّ أَحْيِنِي مَا كَانَتِ الْحَيَاةُ خَيْرًا لِي، وَتَوَفَّنِي إِذَا كَانَتِ الْوَفَاةُ خَيْرًا لِي",
         "source": "HR. Bukhari no. 5671, Muslim no. 2680"
       }
     ],
-    "caption": "Kalau hari ini kamu capek banget, sampai sempat kepikiran \"andai aku nggak pernah ada\", perasaan itu tidak membuatmu jauh dari Allah.\n\nMaryam, perempuan yang Allah pilih di atas perempuan semesta alam (QS. Ali 'Imran: 42), pernah berkata, \"Aduhai, alangkah baiknya aku mati sebelum ini\" (QS. Maryam: 23). Ia sendirian, menahan sakit, dan takut pada tuduhan kaumnya (Tafsir Ibnu Katsir). Jawaban yang datang bukan teguran, tapi \"Jangan bersedih\", lalu air, kurma, dan satu tugas kecil: goyangkan pangkal pohon kurma itu (QS. Maryam: 24–26).\n\nIni bukan ajakan untuk berharap mati, karena Rasulullah ﷺ melarangnya (HR. Bukhari no. 5671, Muslim no. 2680). Ini pengingat bahwa Allah tidak memintamu kuat. Cukup bergerak sedikit. Minum, makan, berwudhu, atau shalat dua rakaat, lalu bisikkan \"Hasbiyallah\" (QS. At-Taubah: 129).\n\nKalau pikiran \"ingin tidak ada\" terus datang, tolong jangan dipendam sendiri. Ceritakan ke orang yang kamu percaya atau ke tenaga profesional. Di Indonesia, kamu bisa menelepon 119 ekstensi 8 (layanan kesehatan jiwa Kemenkes), atau datang ke IGD atau puskesmas terdekat. Mencari pertolongan juga termasuk \"goyangan kecil\" itu. 🤍\n\nSimpan postingan ini untuk dibaca lagi di hari-hari beratmu, dan kirim ke sahabat yang lagi bilang dia capek banget.",
+    "caption": "Kalau hari ini kamu capek banget, sampai sempat kepikiran \"andai aku nggak pernah ada\", perasaan itu tidak membuatmu jauh dari Allah.\n\nMaryam, perempuan yang Allah pilih di atas perempuan semesta alam (QS. Ali 'Imran: 42), pernah berkata, \"Aduhai, alangkah baiknya aku mati sebelum ini\" (QS. Maryam: 23). Ia sendirian, menahan sakit, dan takut pada tuduhan kaumnya (Tafsir Ibnu Katsir). Jawaban yang datang bukan teguran, tapi \"Jangan bersedih\", lalu air, kurma, dan satu tugas kecil: goyangkan pangkal pohon kurma itu (QS. Maryam: 24–26).\n\nIni bukan ajakan untuk berharap mati, karena Rasulullah ﷺ melarangnya (HR. Bukhari no. 5671, Muslim no. 2680). Ini pengingat bahwa Allah tidak memintamu kuat. Cukup bergerak sedikit. Minum, makan, berwudhu, atau shalat dua rakaat, lalu bisikkan \"Hasbiyallah\" (QS. At-Taubah: 129).\n\nKalau pikiran \"ingin tidak ada\" terus datang, tolong jangan dipendam sendiri. Ceritakan ke orang yang kamu percaya atau ke tenaga profesional. Di Indonesia, kamu bisa menelepon 119 ekstensi 8 (layanan kesehatan jiwa Kemenkes), atau datang ke IGD atau puskesmas terdekat. Mencari pertolongan juga termasuk \"goyangan kecil\" itu. 🤍\n\nKalau beratnya terus datang, cerita ke orang yang kamu percaya. Lalu mari kita serahkan semuanya kepada Allah, pelan-pelan hati akan lebih tenang. 🤍",
     "hashtags": [
       "renunganislami",
       "pengingatdiri",
@@ -294,7 +304,8 @@
       "kesehatanmental",
       "tasniejourney"
     ],
-    "shortTitle": "Capek Banget, Ingin Menyerah? Kisah Maryam & Pohon Kurma (QS. Maryam 23-26)"
+    "shortTitle": "Capek Banget, Ingin Menyerah? Kisah Maryam & Pohon Kurma (QS. Maryam 23-26)",
+    "voice": "female"
   },
   "review": {
     "decision": "approved",
@@ -312,42 +323,6 @@
       "Daya sebar sudah kuat. Hook langsung menyebut perasaan penonton, dan ada validasi sebelum nasihat. Kisah intinya cuma satu, dan langkah kecilnya konkret. Kalimat 'Allah tidak memintamu kuat. Cukup bergerak sedikit.' layak di-screenshot. CTA kirim ke sahabat dan ajakan menulis 'aamiin' tidak memaksa."
     ]
   },
-  "files": {
-    "reel": "reel.mp4",
-    "slides": [
-      "slide-01.jpg",
-      "slide-02.jpg",
-      "slide-03.jpg",
-      "slide-04.jpg",
-      "slide-05.jpg",
-      "slide-06.jpg",
-      "slide-07.jpg",
-      "slide-08.jpg",
-      "slide-09.jpg"
-    ],
-    "carouselZip": "carousel.zip"
-  },
-  "audio": [
-    "suara-1-mxq089sw.wav",
-    "suara-2-mxq08iny.wav",
-    "suara-3-mxq08q2c.wav",
-    "suara-4-mxq08znz.wav",
-    "suara-5-mxq09d7x.wav",
-    "suara-6-mxq09o6m.wav",
-    "suara-7-mxq0a348.wav",
-    "suara-8-mxq0aenc.wav"
-  ],
-  "audioSeconds": [
-    6.930958333333334,
-    8.970958333333334,
-    8.370958333333334,
-    12.330958333333333,
-    9.570958333333333,
-    8.450958333333332,
-    12.290958333333334,
-    11.730958333333334
-  ],
-  "voiceModel": "gemini-2.5-flash-preview-tts",
   "visuals": [
     "Dim bedroom at dusk seen from the doorway, rumpled blanket on an unmade bed, a phone glowing softly on the pillow, navy and muted purple tones, calm dark wooden floor across the lower third.",
     "A single date palm standing alone in a vast desert at dusk, wide low-angle view, navy and greyish-purple sky with a thin peach glow, smooth empty sand dunes filling the lower third.",
