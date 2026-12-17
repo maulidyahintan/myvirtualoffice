@@ -30,6 +30,15 @@ const BYTES_PER_SAMPLE = 2;
 /** Free quota used up (for today) or the key is not allowed to use TTS: stop and record by hand. */
 export class AiVoiceUnavailable extends Error {}
 
+/**
+ * Why a reply came without sound, for the owner: not the daily quota (that has its own message with the refill
+ * time), but Google's model answering empty; usually fine on a later try or with slightly changed words.
+ */
+export function noAudioMessage(finishReason?: string): string {
+  const reason = finishReason && finishReason !== 'STOP' ? ` (alasan dari Google: ${finishReason})` : '';
+  return `Google membalas tanpa suara, sudah dicoba ${NO_AUDIO_RETRIES + 1} kali${reason}. Ini bukan karena jatah habis; biasanya berhasil kalau dicoba lagi beberapa menit kemudian, atau ubah sedikit kalimat adegannya`;
+}
+
 /** This key's free quota is used up for today: a backup key, if any, takes over. */
 class AiVoiceKeyUsedUp extends AiVoiceUnavailable {}
 
@@ -157,11 +166,11 @@ async function speakWithKey(text: string, voice: VoiceSpec, { key, slot }: AiVoi
       });
       const raw = await res.text();
       if (res.ok) {
-        const data = JSON.parse(raw) as { candidates?: { content?: { parts?: { inlineData?: { data?: string } }[] } }[] };
+        const data = JSON.parse(raw) as { candidates?: { finishReason?: string; content?: { parts?: { inlineData?: { data?: string } }[] } }[] };
         const b64 = data.candidates?.[0]?.content?.parts?.find((p) => p.inlineData?.data)?.inlineData?.data;
         if (!b64) {
           if (attempt < NO_AUDIO_RETRIES) continue;
-          throw new AiVoiceUnavailable(`Google tidak mengirim suara (sudah dicoba ${NO_AUDIO_RETRIES + 1} kali); coba lagi sebentar lagi, atau ubah sedikit kalimat adegannya`);
+          throw new AiVoiceUnavailable(noAudioMessage(data.candidates?.[0]?.finishReason));
         }
         const now = usageNow();
         const modelRequests = { ...now.modelRequests, [model]: (now.modelRequests?.[model] ?? 0) + 1 };

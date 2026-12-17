@@ -94,6 +94,14 @@ describe('backup journey keys', () => {
     await expect(speakJourney('teks')).rejects.toThrow(/Semua 2 kunci Gemini sudah habis jatahnya/);
   });
 
+  it('says an empty reply is not the quota, with Google\'s reason, after trying again', async () => {
+    fetchMock.mockImplementation(async () => new Response(JSON.stringify({ candidates: [{ finishReason: 'OTHER', content: { parts: [] } }] })));
+
+    await expect(speakJourney('Cukuplah Allah bagiku')).rejects.toThrow('bukan karena jatah habis');
+    await expect(speakJourney('Cukuplah Allah bagiku')).rejects.toThrow('alasan dari Google: OTHER');
+    expect(usage0().requests).toBe(0);
+  });
+
   it('does not switch keys for a refusal that is not about quota', async () => {
     fetchMock.mockImplementation(async () => new Response(JSON.stringify({ error: { message: 'bad text' } }), { status: 400 }));
     await expect(speakJourney('teks')).rejects.toThrow('Suara AI ditolak Google: bad text');
