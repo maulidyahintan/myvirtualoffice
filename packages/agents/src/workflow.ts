@@ -6,10 +6,13 @@ import {
   addLog,
   cleanVoiceTone,
   createEpisodeFromIdea,
+  forgetSceneAudio,
   getEpisode,
   isoToLocal,
   latestFile,
   listEpisodes,
+  missingAudioNote,
+  missingSceneAudio,
   weekPlan,
   DAY_CONTENT_LABEL,
   publishPlan,
@@ -842,6 +845,12 @@ export async function illustrateEpisode(id: string, sceneNo?: number) {
 export async function render(id: string) {
   const ep = getEpisode(id);
   if (ep.idea.type === 'compilation') return renderCompilation(id);
+  const missing = missingSceneAudio(ep, (f) => fs.existsSync(path.join(paths.videoPkg(), 'public', f)));
+  if (missing.length) {
+    updateEpisode(id, (e) => forgetSceneAudio(e, missing));
+    setStatus(id, 'needs_audio', 'render', missingAudioNote(missing));
+    return;
+  }
   // per-scene recordings are merged during the render, so they count as audio too
   const hasAudio = Boolean(ep.audioFile) || Boolean(ep.audioParts?.length) || Boolean(ep.audioPerScene?.some(Boolean));
   setStatus(id, 'rendering', 'video-creator', hasAudio ? 'Render dengan rekaman suara' : 'Render pratinjau tanpa suara');
