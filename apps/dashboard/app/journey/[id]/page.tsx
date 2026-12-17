@@ -399,11 +399,13 @@ export default async function JourneyPostPage({ params }: { params: Promise<{ id
         <span className="badge">{JOURNEY_STATUS_LABEL[post.status]}</span>
       </div>
       <div className="kecil muted">
-        Tema: {post.idea.theme} · Perasaan: {post.idea.feeling}
+        Tema: {post.idea.theme}
+        {post.idea.ownerNotes ? null : ` · Perasaan: ${post.idea.feeling}`}
       </div>
       {post.note ? <p className={`kecil ${post.status === 'failed' ? 'peringatan' : 'muted'}`}>{post.note}</p> : null}
-      {post.idea.angle || post.idea.evidence ? (
+      {post.idea.angle || post.idea.evidence || post.idea.ownerNotes ? (
         <div className="panel kecil stack" style={{ gap: 4 }}>
+          {post.idea.ownerNotes ? <span style={{ whiteSpace: 'pre-wrap' }}>📝 Isi dari kamu: {post.idea.ownerNotes}</span> : null}
           {post.idea.angle ? <span>🧭 Sudut pandang: {post.idea.angle}</span> : null}
           {post.idea.evidence ? <span>📜 Dalil: {post.idea.evidence}</span> : null}
         </div>

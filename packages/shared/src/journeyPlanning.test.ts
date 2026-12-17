@@ -7,6 +7,7 @@ import {
   journeyGallery,
   journeyPostTimes,
   journeyReport,
+  ideaHeadline,
   manualJourneyIdea,
   monthWeeks,
   nextJourneySlot,
@@ -149,14 +150,29 @@ describe('journeyReport', () => {
 });
 
 describe('manualJourneyIdea', () => {
-  it('trims the owner’s idea', () => {
-    expect(manualJourneyIdea({ theme: ' cemas ', feeling: ' overthinking ', angle: '', evidence: 'QS. Ath-Thalaq: 3' })).toEqual({
-      idea: { theme: 'cemas', feeling: 'overthinking', angle: '', evidence: 'QS. Ath-Thalaq: 3' },
+  it('keeps the owner’s own words and labels the idea with them', () => {
+    expect(manualJourneyIdea({ theme: ' cemas ', notes: ' sering kepikiran rezeki\nsolusinya tawakal ', evidence: 'QS. Ath-Thalaq: 3' })).toEqual({
+      idea: { theme: 'cemas', feeling: 'sering kepikiran rezeki', angle: '', evidence: 'QS. Ath-Thalaq: 3', ownerNotes: 'sering kepikiran rezeki\nsolusinya tawakal' },
       problems: [],
     });
   });
 
-  it('needs a theme and a feeling, and refuses very long fields', () => {
-    expect(manualJourneyIdea({ angle: 'x'.repeat(401) }).problems).toEqual(['Tema wajib diisi', 'Perasaan penonton wajib diisi', 'Sudut pandang terlalu panjang (maks 400 huruf)']);
+  it('needs a theme and the owner’s words, and refuses very long fields', () => {
+    expect(manualJourneyIdea({ evidence: 'x'.repeat(401) }).problems).toEqual(['Tema wajib diisi', 'Isi wajib diisi', 'Dalil / sumber terlalu panjang (maks 400 huruf)']);
+    expect(manualJourneyIdea({ theme: 't', notes: 'x'.repeat(3001) }).problems).toEqual(['Isi terlalu panjang (maks 3000 huruf)']);
+  });
+});
+
+describe('ideaHeadline', () => {
+  it('uses a short first line as it is', () => {
+    expect(ideaHeadline('  takut masa depan \n detail lain')).toBe('takut masa depan');
+  });
+
+  it('cuts a long line at a word and marks the cut', () => {
+    expect(ideaHeadline('aku sering cemas soal uang, anak, dan masa depan', 20)).toBe('aku sering cemas…');
+  });
+
+  it('cuts a single long word at the limit', () => {
+    expect(ideaHeadline('x'.repeat(30), 10)).toBe(`${'x'.repeat(10)}…`);
   });
 });

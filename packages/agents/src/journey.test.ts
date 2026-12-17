@@ -10,7 +10,7 @@ fs.writeFileSync(path.join(root, 'kantor.config.json'), JSON.stringify({ maxAuto
 const runAgent = vi.fn();
 vi.mock('./run-agent.ts', () => ({ runAgent: (spec: unknown) => runAgent(spec) }));
 
-const { createJourneyPost, makeJourneyPosts, writeJourney } = await import('./journey.ts');
+const { createJourneyPost, makeJourneyPosts, OWNER_NOTES_GUIDE, writeJourney } = await import('./journey.ts');
 const { getJourneyPost, listJourneyPosts, JOURNEY_THEMES } = await import('@kantor/shared');
 const { JourneyScriptSchema } = await import('./schemas.ts');
 
@@ -121,6 +121,25 @@ describe('writeJourney', () => {
 
     expect(runAgent.mock.calls[0][0].prompt).toContain('Pakai kisah Nabi Yunus');
     expect(getJourneyPost(post.id)?.feedback).toBeUndefined();
+  });
+
+  it("tells the writer to turn the owner's own words into the viewer's voice", async () => {
+    const post = createJourneyPost({ ...idea, angle: '', ownerNotes: 'sering cemas soal rezeki, solusinya tawakal' });
+    agentAnswers({ 'journey-penulis': [goodScript()], 'journey-reviewer': [approved] });
+
+    await writeJourney(post.id);
+
+    expect(runAgent.mock.calls[0][0].prompt).toContain(OWNER_NOTES_GUIDE);
+    expect(runAgent.mock.calls[0][0].prompt).toContain('sering cemas soal rezeki');
+  });
+
+  it('leaves the owner-notes guide out of researched ideas', async () => {
+    const post = createJourneyPost(idea);
+    agentAnswers({ 'journey-penulis': [goodScript()], 'journey-reviewer': [approved] });
+
+    await writeJourney(post.id);
+
+    expect(runAgent.mock.calls[0][0].prompt).not.toContain(OWNER_NOTES_GUIDE);
   });
 
   it('refuses a post that does not exist', async () => {

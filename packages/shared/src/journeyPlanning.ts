@@ -160,13 +160,38 @@ export function journeyReport(posts: readonly JourneyPost[], nowIso: string): Jo
 
 /** Limits of an idea the owner types in. */
 export const MANUAL_IDEA_MAX_CHARS = 400;
+/** The owner's own words may be a whole outline. */
+export const MANUAL_IDEA_NOTES_MAX_CHARS = 3000;
+/** How much of the owner's words labels the idea until the script has a title. */
+export const IDEA_HEADLINE_MAX_CHARS = 80;
+
+/** What the owner fills in: a theme, their own words and an optional source. */
+export interface ManualIdeaFields {
+  theme?: string;
+  notes?: string;
+  evidence?: string;
+}
+
+/** A short label from the owner's words: the first line, cut at a word within the limit. */
+export function ideaHeadline(notes: string, maxChars = IDEA_HEADLINE_MAX_CHARS): string {
+  const firstLine = notes.trim().split(/\r?\n/)[0].trim();
+  if (firstLine.length <= maxChars) return firstLine;
+  const cut = firstLine.slice(0, maxChars);
+  const lastSpace = cut.lastIndexOf(' ');
+  return `${(lastSpace > 0 ? cut.slice(0, lastSpace) : cut).replace(/[\s,.;:!?-]+$/, '')}…`;
+}
 
 /** An idea typed by the owner, trimmed; problems (in Indonesian) when a field is missing or too long. */
-export function manualJourneyIdea(fields: Partial<Record<keyof JourneyIdea, string>>): { idea?: JourneyIdea; problems: string[] } {
-  const labels: Record<keyof JourneyIdea, string> = { theme: 'Tema', feeling: 'Perasaan penonton', angle: 'Sudut pandang', evidence: 'Dalil' };
-  const idea = Object.fromEntries((Object.keys(labels) as (keyof JourneyIdea)[]).map((key) => [key, (fields[key] ?? '').trim()])) as unknown as JourneyIdea;
+export function manualJourneyIdea(fields: ManualIdeaFields): { idea?: JourneyIdea; problems: string[] } {
+  const theme = (fields.theme ?? '').trim();
+  const notes = (fields.notes ?? '').trim();
+  const evidence = (fields.evidence ?? '').trim();
   const problems: string[] = [];
-  for (const key of ['theme', 'feeling'] as const) if (!idea[key]) problems.push(`${labels[key]} wajib diisi`);
-  for (const key of Object.keys(labels) as (keyof JourneyIdea)[]) if (idea[key].length > MANUAL_IDEA_MAX_CHARS) problems.push(`${labels[key]} terlalu panjang (maks ${MANUAL_IDEA_MAX_CHARS} huruf)`);
-  return problems.length ? { problems } : { idea, problems };
+  if (!theme) problems.push('Tema wajib diisi');
+  if (!notes) problems.push('Isi wajib diisi');
+  if (theme.length > MANUAL_IDEA_MAX_CHARS) problems.push(`Tema terlalu panjang (maks ${MANUAL_IDEA_MAX_CHARS} huruf)`);
+  if (notes.length > MANUAL_IDEA_NOTES_MAX_CHARS) problems.push(`Isi terlalu panjang (maks ${MANUAL_IDEA_NOTES_MAX_CHARS} huruf)`);
+  if (evidence.length > MANUAL_IDEA_MAX_CHARS) problems.push(`Dalil / sumber terlalu panjang (maks ${MANUAL_IDEA_MAX_CHARS} huruf)`);
+  if (problems.length) return { problems };
+  return { idea: { theme, feeling: ideaHeadline(notes), angle: '', evidence, ownerNotes: notes }, problems };
 }

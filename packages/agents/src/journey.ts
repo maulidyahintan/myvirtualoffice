@@ -55,10 +55,15 @@ export async function researchJourney(count: number): Promise<JourneyPost[]> {
   return result.ideas.slice(0, count).map((idea, i) => createJourneyPost({ theme, ...idea }, Date.now() + i));
 }
 
+/** How the writer reads an idea the owner wrote in their own words. */
+export const OWNER_NOTES_GUIDE =
+  'Ide ini ditulis pemilik dengan kata-katanya sendiri di "ownerNotes" (masalah atau garis besar). Pakai isinya sebagai bahan utama, tapi tentukan sendiri perasaan penonton dan sudut pandangnya, lalu tulis dari sudut pandang penonton. Kalau dalilnya kosong, pilih dalil yang sahih dengan sumber yang jelas.';
+
 /** The writer's prompt for one round: the idea, the last script and the notes to follow. */
 function writerPrompt(post: JourneyPost, feedback: string): string {
   return [
     `Ide renungan:\n${JSON.stringify(post.idea, null, 2)}`,
+    post.idea.ownerNotes ? OWNER_NOTES_GUIDE : '',
     post.script ? `Naskah sebelumnya:\n${JSON.stringify(post.script, null, 2)}` : '',
     feedback,
     'Tulis naskah lengkapnya.',

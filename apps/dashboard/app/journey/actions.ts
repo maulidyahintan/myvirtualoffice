@@ -84,7 +84,7 @@ export async function proposeJourneyIdeas(form: FormData) {
 
 /** Save an idea the owner typed in; written right away when asked. */
 export async function createJourneyIdea(form: FormData) {
-  const { idea, problems } = manualJourneyIdea({ theme: text(form, 'tema'), feeling: text(form, 'perasaan'), angle: text(form, 'sudut'), evidence: text(form, 'dalil') });
+  const { idea, problems } = manualJourneyIdea({ theme: text(form, 'tema'), notes: text(form, 'isi'), evidence: text(form, 'dalil') });
   if (!idea) redirect(`/journey/ide?galat=${encodeURIComponent(problems.join('; '))}`);
   const post = createJourneyIdeaPost(idea, 'pemilik');
   if (form.get('tulis') === 'on') {

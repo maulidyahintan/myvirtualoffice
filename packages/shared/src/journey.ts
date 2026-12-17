@@ -172,6 +172,8 @@ export interface JourneyIdea {
   angle: string;
   /** The verse, hadith or story it rests on, with its source. */
   evidence: string;
+  /** What the owner wrote in their own words (problem or outline); the writer turns it into the viewer's voice. */
+  ownerNotes?: string;
 }
 
 /** A post's folder in Google Drive and the Drive id of every file in it, so a new upload replaces them. */
