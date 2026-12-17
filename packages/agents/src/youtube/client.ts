@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { google } from 'googleapis';
-import { paths } from '@kantor/shared';
+import { paths, youtubeTokenFileName, type SocialAccount } from '@kantor/shared';
 
 export const SCOPES = [
   'https://www.googleapis.com/auth/youtube.upload',
@@ -12,7 +12,7 @@ export const SCOPES = [
 export const REDIRECT_PORT = 5555;
 export const REDIRECT_URI = `http://localhost:${REDIRECT_PORT}/oauth2callback`;
 
-export const tokenFile = () => path.join(paths.secrets(), 'youtube-token.json');
+export const tokenFile = (account: SocialAccount = 'kids') => path.join(paths.secrets(), youtubeTokenFileName(account));
 
 export function oauthClient() {
   const { GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET } = process.env;
@@ -22,15 +22,16 @@ export function oauthClient() {
   return new google.auth.OAuth2(GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET, REDIRECT_URI);
 }
 
-/** Client yang sudah login ke channel kamu, atau undefined kalau belum `npm run auth:youtube`. */
-export function authedClient() {
-  if (!fs.existsSync(tokenFile())) return undefined;
+/** Client yang sudah login ke channel kamu, atau undefined kalau belum `npm run auth:youtube` (journey: `auth:youtube-journey`). */
+export function authedClient(account: SocialAccount = 'kids') {
+  const file = tokenFile(account);
+  if (!fs.existsSync(file)) return undefined;
   const client = oauthClient();
-  client.setCredentials(JSON.parse(fs.readFileSync(tokenFile(), 'utf8')));
+  client.setCredentials(JSON.parse(fs.readFileSync(file, 'utf8')));
   client.on('tokens', (t) => {
     // simpan refresh token baru bila Google mengirimkannya
-    const lama = JSON.parse(fs.readFileSync(tokenFile(), 'utf8'));
-    fs.writeFileSync(tokenFile(), JSON.stringify({ ...lama, ...t }, null, 2));
+    const lama = JSON.parse(fs.readFileSync(file, 'utf8'));
+    fs.writeFileSync(file, JSON.stringify({ ...lama, ...t }, null, 2));
   });
   return client;
 }
@@ -44,9 +45,9 @@ export function youtubeRead() {
   return google.youtube({ version: 'v3', auth: key });
 }
 
-export function youtubeWrite() {
-  const auth = authedClient();
-  if (!auth) throw new Error('Channel belum terhubung. Jalankan: npm run auth:youtube');
+export function youtubeWrite(account: SocialAccount = 'kids') {
+  const auth = authedClient(account);
+  if (!auth) throw new Error(`Channel belum terhubung. Jalankan: npm run ${account === 'journey' ? 'auth:youtube-journey' : 'auth:youtube'}`);
   return google.youtube({ version: 'v3', auth });
 }
 

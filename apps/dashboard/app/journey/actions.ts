@@ -12,7 +12,11 @@ import {
   JOURNEY_BUSY_STATUSES,
   JOURNEY_PLATFORMS,
   MAX_JOURNEY_PER_DAY,
+  connectFacebook,
   createJourneyIdeaPost,
+  disconnectFacebook,
+  isJourneyAutoPlatform,
+  journeyUploadMarker,
   deleteJourneyPost,
   getJourneyPost,
   isBusy,
@@ -244,4 +248,34 @@ export async function saveDailyJourney(form: FormData) {
   const anyDailyJob = active || cfg.dailyResearch?.active || cfg.dailyProduct?.active !== false;
   runOfficeCommand([anyDailyJob ? 'harian-pasang' : 'harian-lepas']);
   refresh();
+}
+
+/** Upload an approved reel to the tasnie.journey YouTube channel or Facebook Page, in the background. */
+export async function uploadJourneyTo(form: FormData) {
+  const post = getJourneyPost(text(form, 'id'));
+  const platform = text(form, 'platform');
+  if (!post || !isJourneyAutoPlatform(platform) || post.posted?.[platform] || !['ready', 'posted'].includes(post.status)) return;
+  const marker = journeyUploadMarker(post.id, platform);
+  if (isBusy(marker)) return;
+  markStarting(marker);
+  runOfficeCommand(['journey-upload', post.id, platform], marker);
+  refresh(post.id);
+}
+
+/** Connect the tasnie.journey Facebook Page (its own Page, apart from the children's channel). */
+export async function connectJourneyFacebook(form: FormData) {
+  let result: string;
+  try {
+    const conn = await connectFacebook({ appId: text(form, 'appId'), appSecret: text(form, 'appSecret'), userToken: text(form, 'token'), page: text(form, 'page'), account: 'journey' });
+    result = `ok:Terhubung ke Page "${conn.pageName}"`;
+  } catch (error) {
+    result = `gagal:${error instanceof Error ? error.message : String(error)}`;
+  }
+  revalidatePath('/journey/koneksi');
+  redirect(`/journey/koneksi?facebook=${encodeURIComponent(result)}`);
+}
+
+export async function disconnectJourneyFacebook() {
+  disconnectFacebook('journey');
+  revalidatePath('/journey/koneksi');
 }

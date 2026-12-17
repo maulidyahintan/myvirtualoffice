@@ -9,7 +9,13 @@ import {
   captionProblems,
   estimatedReelSeconds,
   getJourneyPost,
+  facebookConnection,
   isBusy,
+  isJourneyAutoPlatform,
+  JOURNEY_AUTO_PLATFORMS,
+  isYoutubeConnected,
+  journeyUploadMarker,
+  type JourneyAutoPlatform,
   journeyDriveMarker,
   journeyScriptProblems,
   lastDriveProblem,
@@ -37,6 +43,7 @@ import {
   scheduleJourney,
   uploadJourneyDrive,
   writeJourneyIdea,
+  uploadJourneyTo,
 } from '../actions';
 
 export const dynamic = 'force-dynamic';
@@ -176,6 +183,7 @@ function MediaView({ post }: { post: JourneyPost }) {
 /** One platform's ready-to-paste caption, with copy buttons, the upload link and the "posted" mark. */
 function PlatformPanel({ post, platform }: { post: JourneyPost; platform: JourneyPlatform }) {
   if (!post.script) return null;
+  const auto = isJourneyAutoPlatform(platform) ? platform : undefined;
   const caption = platformCaption(platform, post.script);
   const problems = captionProblems(platform, caption);
   const posted = post.posted?.[platform];
@@ -207,12 +215,35 @@ function PlatformPanel({ post, platform }: { post: JourneyPost; platform: Journe
       <div>
         <CopyButton text={caption.text} label="Salin caption" />
       </div>
+      {auto && !posted ? <AutoUpload post={post} platform={auto} /> : null}
       {posted?.url ? (
         <a className="kecil" href={posted.url} target="_blank" rel="noreferrer">
           Lihat postingannya ↗
         </a>
       ) : null}
     </div>
+  );
+}
+
+/** Upload to the tasnie.journey channel or Page by itself, or how to connect it first. */
+function AutoUpload({ post, platform }: { post: JourneyPost; platform: JourneyAutoPlatform }) {
+  const connected = platform === 'youtube' ? isYoutubeConnected('journey') : Boolean(facebookConnection('journey'));
+  if (!connected) {
+    return (
+      <p className="kecil muted" style={{ margin: 0 }}>
+        Upload otomatis: hubungkan dulu akun {JOURNEY_PLATFORM_LABEL[platform]} tasnie.journey di <Link href="/journey/koneksi">Koneksi Akun</Link>.
+      </p>
+    );
+  }
+  if (isBusy(journeyUploadMarker(post.id, platform))) return <p className="kecil" style={{ margin: 0 }}>⏳ Mengupload ke {JOURNEY_PLATFORM_LABEL[platform]}…</p>;
+  const when = post.scheduledFor ? `terjadwal ${post.scheduledFor.replace('T', ' ')} (langsung tayang kalau jamnya sudah lewat)` : 'langsung tayang';
+  return (
+    <form action={uploadJourneyTo} className="row" style={{ gap: 8 }}>
+      <input type="hidden" name="id" value={post.id} />
+      <input type="hidden" name="platform" value={platform} />
+      <SubmitButton teksProses="Memulai upload…">🚀 Upload otomatis</SubmitButton>
+      <span className="kecil muted">{when}</span>
+    </form>
   );
 }
 
@@ -383,6 +414,7 @@ export default async function JourneyPostPage({ params }: { params: Promise<{ id
   const post = getJourneyPost(id);
   if (!post) notFound();
   const uploading = isBusy(journeyDriveMarker(post.id));
+  const publishing = JOURNEY_AUTO_PLATFORMS.some((platform) => isBusy(journeyUploadMarker(post.id, platform)));
   const busy = JOURNEY_BUSY_STATUSES.includes(post.status) || isBusy(`journey-${post.id}`);
   const driveConnected = await isDriveConnected();
   const canRevise = !busy && ['needs_script_approval', 'needs_review', 'failed'].includes(post.status);
@@ -390,7 +422,7 @@ export default async function JourneyPostPage({ params }: { params: Promise<{ id
   const showSchedule = showPlatforms || post.status === 'needs_review';
   return (
     <div className="stack">
-      <AutoRefresh aktif={busy || uploading} detik={AUTO_REFRESH_SECONDS} />
+      <AutoRefresh aktif={busy || uploading || publishing} detik={AUTO_REFRESH_SECONDS} />
       <Link href="/journey" className="kecil">
         ← Dashboard journey
       </Link>

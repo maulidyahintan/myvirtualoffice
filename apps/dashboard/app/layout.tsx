@@ -90,6 +90,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       item: [
         { href: '/journey/jadwal', ikon: '📅', label: 'Jadwal Tayang', badge: journeyTerjadwal },
         { href: '/journey/galeri', ikon: '🖼️', label: 'Galeri' },
+        { href: '/journey/koneksi', ikon: '🔗', label: 'Koneksi Akun' },
       ],
     },
     { title: 'Analisis', item: [{ href: '/journey/laporan', ikon: '📊', label: 'Laporan' }] },
