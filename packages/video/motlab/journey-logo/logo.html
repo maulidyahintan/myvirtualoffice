@@ -36,10 +36,11 @@ function background() {
   g.fillStyle = glow; g.fillRect(0, 0, SIZE.w, SIZE.h);
 }
 
-const goldFill = (y0, y1) => {
+/** The gold of the mark: deeper on light paper, unless `glowing` (the night gold, used on every background). */
+const goldFill = (y0, y1, glowing = false) => {
   const grad = g.createLinearGradient(0, y0, 0, y1);
-  const light = BG === 'cream' ? C.deepGold : C.glow;
-  grad.addColorStop(0, light); grad.addColorStop(1, BG === 'cream' ? '#9C7232' : C.gold);
+  const deep = BG === 'cream' && !glowing;
+  grad.addColorStop(0, deep ? C.deepGold : C.glow); grad.addColorStop(1, deep ? '#9C7232' : C.gold);
   return grad;
 };
 
@@ -207,7 +208,7 @@ function archMark(cx, cy, size) {
   g.beginPath(); g.moveTo(cx - w * 1.5, base); g.lineTo(cx - w * 1.08, base); g.moveTo(cx + w * 1.08, base); g.lineTo(cx + w * 1.5, base); g.stroke(); g.restore();
   // the small Tasnim calligraphy in the doorway, above the rising sun (its dots are drops, without the stream)
   // the spring's drop, high in the doorway
-  drop(cx, cy - size * 0.6, size * 0.06, fill);
+  drop(cx, cy - size * 0.6, size * 0.06, goldFill(cy - size * 0.72, cy - size * 0.54, true));
   // drawn whole on its own layer, then laid in see-through: overlapping joins would otherwise show as seams
   const main = g, layer = document.createElement('canvas');
   layer.width = cv.width; layer.height = cv.height;
