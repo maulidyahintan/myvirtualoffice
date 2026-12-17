@@ -1,12 +1,12 @@
 {
   "id": "journey-lelah-ingin-menyerah-actf",
-  "status": "failed",
+  "status": "needs_review",
   "created": "2026-12-16T10:19:11.331Z",
-  "updated": "2026-12-17T10:39:38.231Z",
+  "updated": "2026-12-17T10:40:54.804456Z",
   "idea": {
     "theme": "lelah & ingin menyerah",
     "feeling": "capek banget, rasanya pengen berhenti aja dari semuanya. Bahkan sempat kepikiran 'andai aku nggak pernah ada'",
-    "angle": "Maryam, perempuan yang paling dimuliakan di Al-Qur'an, juga pernah sampai di titik itu. Dalam sakit melahirkan, sendirian, dan takut pada omongan orang, ia berkata 'Aduhai, alangkah baiknya aku mati sebelum ini.' Allah tidak menegurnya karena 'kurang iman'. Allah langsung menjawabnya dengan lembut: 'Jangan bersedih.' Lalu Allah memberinya air, kurma, dan satu tugas kecil: goyangkan pangkal pohon kurma. Padahal batang kurma tidak mungkin terguncang oleh tangan perempuan yang sedang lemah, dan Allah sebenarnya mampu menjatuhkan kurmanya tanpa itu. Pesannya: saat kamu lelah, Allah tidak memintamu kuat. Allah hanya memintamu bergerak sedikit, dan sisanya Allah yang mengurus. Perlu dijaga: ini bukan ajakan mengharapkan mati. Ini cerita bahwa perasaan seberat itu pun didengar dan dijawab Allah. Langkah kecil: pilih satu 'goyangan kecil' hari ini (minum air, makan, wudhu, atau shalat dua rakaat), lalu bisikkan 'Hasbiyallah' (QS. At-Taubah: 129). CTA: 'Kirim ke sahabat yang lagi bilang dia capek banget.'",
+    "angle": "Maryam, perempuan yang paling dimuliakan di Al-Qur'an, juga pernah sampai di titik itu. Dalam sakit melahirkan, sendirian, dan takut pada omongan orang, ia berkata 'Aduhai, alangkah baiknya aku mati sebelum ini.' Allah tidak menegurnya karena 'kurang iman'. Allah langsung menjawabnya dengan lembut: 'Jangan bersedih.' Lalu Allah memberinya air, kurma, dan satu tugas kecil: goyangkan pangkal pohon kurma. Padahal batang kurma tidak mungkin terguncang oleh tangan perempuan yang sedang lemah, dan Allah sebenarnya mampu menjatuhkan kurmanya tanpa itu. Pesannya: saat kamu lelah, Allah tidak memintamu kuat. Allah hanya memintamu bergerak sedikit, dan sisanya Dia yang mengurus. Perlu dijaga: ini bukan ajakan mengharapkan mati. Ini cerita bahwa perasaan seberat itu pun didengar dan dijawab Allah. Langkah kecil: pilih satu 'goyangan kecil' hari ini (minum air, makan, wudhu, atau shalat dua rakaat), lalu bisikkan 'Hasbiyallah' (QS. At-Taubah: 129). CTA: 'Kirim ke sahabat yang lagi bilang dia capek banget.'",
     "evidence": "Kisah Maryam saat melahirkan, QS. Maryam ayat 23–26. Ayat 23: 'Yaa laitanii mittu qabla haadzaa wa kuntu nasyan mansiyyaa' (Aduhai, alangkah baiknya aku mati sebelum ini dan menjadi sesuatu yang dilupakan). Ayat 24: 'Allaa tahzanii' (Janganlah kamu bersedih). Ayat 25: 'Wa huzzii ilaiki bijidz'in nakhlah…' (Goyangkanlah pangkal pohon kurma itu ke arahmu…). Ayat 26: 'Makan, minum, dan bersenang hatilah.' Ibnu Katsir dalam Tafsir Al-Qur'an Al-'Azhim menjelaskan bahwa ucapan Maryam itu lahir dari beratnya ujian dan rasa takut akan tuduhan kaumnya. Catatan untuk penulis naskah: jangan dibingkai sebagai bolehnya berharap mati, karena ada larangan mengharapkan kematian akibat musibah (HR. Bukhari no. 5671, Muslim no. 2680). Fokuskan pada lembutnya jawaban Allah. Visual hanya pohon kurma, air, dan cahaya. Maryam tidak boleh digambarkan."
   },
   "log": [
@@ -164,15 +164,19 @@
       "time": "2026-12-17T10:39:38.231Z",
       "by": "pemilik",
       "message": "Suara beat 2–7 dari rekaman kemarin dipakai lagi (naskahnya tidak berubah); tinggal hook & penutup"
+    },
+    {
+      "time": "2026-12-17T10:40:54.804456Z",
+      "by": "pemilik",
+      "message": "Dikembalikan persis ke versi 16 Des (naskah, suara, reel & carousel) atas permintaan pemilik"
     }
   ],
-  "note": "Suara beat 2–7 memakai rekaman kemarin; tinggal beat 1 (hook) dan beat 8 (penutup). Jatah suara AI hari ini habis, terisi lagi besok pukul 15.00 WIB (±21 jam 20 menit lagi). Setelah itu klik \"Lanjutkan dari langkah terakhir\"",
   "script": {
     "title": "Maryam di Pangkal Pohon Kurma: Saat Capek Banget dan Ingin Berhenti (QS. Maryam: 23–26) — revisi 2",
     "beats": [
       {
         "kind": "hook",
-        "narration": "Capek banget, sampai kepikiran andai aku nggak pernah ada? Ada kisah untukmu.",
+        "narration": "Kalau kamu capek banget, sampai kepikiran, andai aku nggak pernah ada, dengar ini.",
         "onScreen": "Capek banget, sampai kepikiran \"andai aku nggak pernah ada\"?"
       },
       {
@@ -216,8 +220,8 @@
       },
       {
         "kind": "cta",
-        "narration": "Kalau pikiran itu terus datang, cerita ke orang yang kamu percaya. Lalu mari serahkan semuanya kepada Allah, pelan-pelan hati akan lebih tenang.",
-        "onScreen": "Cerita ke orang yang kamu percaya, serahkan semuanya kepada Allah 🤍"
+        "narration": "Kalau pikiran itu terus datang, cerita ke orang yang kamu percaya. Itu juga goyangan kecil. Kirim ini ke sahabat yang lagi capek.",
+        "onScreen": "Cerita ke orang yang kamu percaya. Kirim ke sahabat yang lagi capek 🤍"
       }
     ],
     "evidences": [
@@ -254,7 +258,7 @@
         "source": "Al-Qurthubi, Al-Jami' li Ahkam Al-Qur'an, tafsir QS. Maryam: 25"
       },
       {
-        "text": "فَإِن تَوَلَّوْا فَقُلْ حَسْبِيَ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ ۖ عَلَيْهِ تَوَكَّلْتُ ۖ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ — Cukuplah Allah bagiku, tidak ada tuhan selain Allah. Hanya kepada-Nya aku bertawakal, dan Allah adalah Tuhan yang memiliki 'Arsy yang agung.",
+        "text": "فَإِن تَوَلَّوْا فَقُلْ حَسْبِيَ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ ۖ عَلَيْهِ تَوَكَّلْتُ ۖ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ — Cukuplah Allah bagiku, tidak ada tuhan selain Dia. Hanya kepada-Nya aku bertawakal, dan Dia adalah Tuhan yang memiliki 'Arsy yang agung.",
         "source": "QS. At-Taubah: 129"
       },
       {
@@ -297,7 +301,7 @@
       {
         "kind": "body",
         "title": "Pelan-pelan, baca ini",
-        "body": "Allah mampu menjatuhkan kurma itu tanpa goyangan apa pun. Tapi Allah memintanya (Tafsir Al-Qurthubi, QS. Maryam: 25). Saat kamu lelah, Allah tidak memintamu kuat. Allah hanya memintamu bergerak sedikit."
+        "body": "Allah mampu menjatuhkan kurma itu tanpa goyangan apa pun. Tapi Dia memintanya (Tafsir Al-Qurthubi, QS. Maryam: 25). Saat kamu lelah, Allah tidak memintamu kuat. Allah hanya memintamu bergerak sedikit."
       },
       {
         "kind": "body",
@@ -312,12 +316,12 @@
       {
         "kind": "cta",
         "title": "Doa untuk yang lagi capek banget",
-        "body": "\"Ya Allah, hidupkan aku selama hidup itu baik bagiku, dan wafatkan aku jika wafat itu baik bagiku.\" Mari serahkan semuanya kepada Allah, dan cerita ke orang yang kamu percaya. 🤍",
+        "body": "\"Ya Allah, hidupkan aku selama hidup itu baik bagiku, dan wafatkan aku jika wafat itu baik bagiku.\" Tulis \"aamiin\" 🤍 Simpan untuk hari berat, kirim ke sahabat yang lagi bilang dia capek banget.",
         "arabic": "اللَّهُمَّ أَحْيِنِي مَا كَانَتِ الْحَيَاةُ خَيْرًا لِي، وَتَوَفَّنِي إِذَا كَانَتِ الْوَفَاةُ خَيْرًا لِي",
         "source": "HR. Bukhari no. 5671, Muslim no. 2680"
       }
     ],
-    "caption": "Kalau hari ini kamu capek banget, sampai sempat kepikiran \"andai aku nggak pernah ada\", perasaan itu tidak membuatmu jauh dari Allah.\n\nMaryam, perempuan yang Allah pilih di atas perempuan semesta alam (QS. Ali 'Imran: 42), pernah berkata, \"Aduhai, alangkah baiknya aku mati sebelum ini\" (QS. Maryam: 23). Ia sendirian, menahan sakit, dan takut pada tuduhan kaumnya (Tafsir Ibnu Katsir). Jawaban yang datang bukan teguran, tapi \"Jangan bersedih\", lalu air, kurma, dan satu tugas kecil: goyangkan pangkal pohon kurma itu (QS. Maryam: 24–26).\n\nIni bukan ajakan untuk berharap mati, karena Rasulullah ﷺ melarangnya (HR. Bukhari no. 5671, Muslim no. 2680). Ini pengingat bahwa Allah tidak memintamu kuat. Cukup bergerak sedikit. Minum, makan, berwudhu, atau shalat dua rakaat, lalu bisikkan \"Hasbiyallah\" (QS. At-Taubah: 129).\n\nKalau pikiran \"ingin tidak ada\" terus datang, tolong jangan dipendam sendiri. Ceritakan ke orang yang kamu percaya atau ke tenaga profesional. Di Indonesia, kamu bisa menelepon 119 ekstensi 8 (layanan kesehatan jiwa Kemenkes), atau datang ke IGD atau puskesmas terdekat. Mencari pertolongan juga termasuk \"goyangan kecil\" itu. 🤍\n\nKalau beratnya terus datang, cerita ke orang yang kamu percaya. Lalu mari kita serahkan semuanya kepada Allah, pelan-pelan hati akan lebih tenang. 🤍",
+    "caption": "Kalau hari ini kamu capek banget, sampai sempat kepikiran \"andai aku nggak pernah ada\", perasaan itu tidak membuatmu jauh dari Allah.\n\nMaryam, perempuan yang Allah pilih di atas perempuan semesta alam (QS. Ali 'Imran: 42), pernah berkata, \"Aduhai, alangkah baiknya aku mati sebelum ini\" (QS. Maryam: 23). Ia sendirian, menahan sakit, dan takut pada tuduhan kaumnya (Tafsir Ibnu Katsir). Jawaban yang datang bukan teguran, tapi \"Jangan bersedih\", lalu air, kurma, dan satu tugas kecil: goyangkan pangkal pohon kurma itu (QS. Maryam: 24–26).\n\nIni bukan ajakan untuk berharap mati, karena Rasulullah ﷺ melarangnya (HR. Bukhari no. 5671, Muslim no. 2680). Ini pengingat bahwa Allah tidak memintamu kuat. Cukup bergerak sedikit. Minum, makan, berwudhu, atau shalat dua rakaat, lalu bisikkan \"Hasbiyallah\" (QS. At-Taubah: 129).\n\nKalau pikiran \"ingin tidak ada\" terus datang, tolong jangan dipendam sendiri. Ceritakan ke orang yang kamu percaya atau ke tenaga profesional. Di Indonesia, kamu bisa menelepon 119 ekstensi 8 (layanan kesehatan jiwa Kemenkes), atau datang ke IGD atau puskesmas terdekat. Mencari pertolongan juga termasuk \"goyangan kecil\" itu. 🤍\n\nSimpan postingan ini untuk dibaca lagi di hari-hari beratmu, dan kirim ke sahabat yang lagi bilang dia capek banget.",
     "hashtags": [
       "renunganislami",
       "pengingatdiri",
@@ -334,8 +338,7 @@
       "kesehatanmental",
       "tasniejourney"
     ],
-    "shortTitle": "Capek Banget, Ingin Menyerah? Kisah Maryam & Pohon Kurma (QS. Maryam 23-26)",
-    "voice": "female"
+    "shortTitle": "Capek Banget, Ingin Menyerah? Kisah Maryam & Pohon Kurma (QS. Maryam 23-26)"
   },
   "review": {
     "decision": "approved",
@@ -353,6 +356,42 @@
       "Daya sebar sudah kuat. Hook langsung menyebut perasaan penonton, dan ada validasi sebelum nasihat. Kisah intinya cuma satu, dan langkah kecilnya konkret. Kalimat 'Allah tidak memintamu kuat. Cukup bergerak sedikit.' layak di-screenshot. CTA kirim ke sahabat dan ajakan menulis 'aamiin' tidak memaksa."
     ]
   },
+  "files": {
+    "reel": "reel.mp4",
+    "slides": [
+      "slide-01.jpg",
+      "slide-02.jpg",
+      "slide-03.jpg",
+      "slide-04.jpg",
+      "slide-05.jpg",
+      "slide-06.jpg",
+      "slide-07.jpg",
+      "slide-08.jpg",
+      "slide-09.jpg"
+    ],
+    "carouselZip": "carousel.zip"
+  },
+  "audio": [
+    "suara-1-mxq089sw.wav",
+    "suara-2-mxq08iny.wav",
+    "suara-3-mxq08q2c.wav",
+    "suara-4-mxq08znz.wav",
+    "suara-5-mxq09d7x.wav",
+    "suara-6-mxq09o6m.wav",
+    "suara-7-mxq0a348.wav",
+    "suara-8-mxq0aenc.wav"
+  ],
+  "audioSeconds": [
+    6.930958333333334,
+    8.970958333333334,
+    8.370958333333334,
+    12.330958333333333,
+    9.570958333333333,
+    8.450958333333332,
+    12.290958333333334,
+    11.730958333333334
+  ],
+  "voiceModel": "gemini-2.5-flash-preview-tts",
   "visuals": [
     "Dim bedroom at dusk seen from the doorway, rumpled blanket on an unmade bed, a phone glowing softly on the pillow, navy and muted purple tones, calm dark wooden floor across the lower third.",
     "A single date palm standing alone in a vast desert at dusk, wide low-angle view, navy and greyish-purple sky with a thin peach glow, smooth empty sand dunes filling the lower third.",
@@ -417,26 +456,5 @@
         "renunganislam"
       ]
     }
-  },
-  "audio": [
-    null,
-    "suara-2-mxq08iny.wav",
-    "suara-3-mxq08q2c.wav",
-    "suara-4-mxq08znz.wav",
-    "suara-5-mxq09d7x.wav",
-    "suara-6-mxq09o6m.wav",
-    "suara-7-mxq0a348.wav",
-    null
-  ],
-  "audioSeconds": [
-    null,
-    8.970958333333334,
-    8.370958333333334,
-    12.330958333333333,
-    9.570958333333333,
-    8.450958333333332,
-    12.290958333333334,
-    null
-  ],
-  "voiceModel": "gemini-2.5-flash-preview-tts"
+  }
 }
