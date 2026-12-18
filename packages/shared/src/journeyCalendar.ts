@@ -68,12 +68,29 @@ function addMinutes(local: string, minutes: number): string {
   return `${date}T${String(Math.floor(inDay / 60)).padStart(2, '0')}:${String(inDay % 60).padStart(2, '0')}`;
 }
 
-/** The plan for a post's YouTube slot: by the slot's place among the day's times (an off-slot time: the slot before it). */
+/** An extra post outside the daily slots: its reels this long after it goes live on YouTube. */
+const EXTRA_REEL_DELAY_MINUTES = 30;
+/** …and its carousel the next morning, after the regular morning carousel. */
+const EXTRA_CAROUSEL_TIME = '09:30';
+
+/** The plan of an extra post at `time`: reels half an hour after YouTube, the carousel the next morning. */
+function extraPlan(time: string): readonly JourneyPostingTask[] {
+  const reelAt = addMinutes(`2000-01-01T${time}`, EXTRA_REEL_DELAY_MINUTES);
+  return [
+    { key: 'reel', kind: 'reel', platforms: MANUAL_REEL_PLATFORMS, time: reelAt.slice(11), dayOffset: reelAt.startsWith('2000-01-02') ? 1 : 0 },
+    { key: 'carousel', kind: 'carousel', platforms: JOURNEY_CAROUSEL_PLATFORMS, time: EXTRA_CAROUSEL_TIME, dayOffset: 1 },
+  ];
+}
+
+/**
+ * The plan for a post's YouTube slot: by the slot's place among the day's times; a later slot follows the last
+ * plan, and an extra time outside the slots gets its own (see extraPlan).
+ */
 export function dayPlanFor(slot: string, times: readonly string[] | undefined): readonly JourneyPostingTask[] {
   const sorted = journeyPostTimes(times);
   const time = slot.slice(11, 16);
-  const exact = sorted.indexOf(time);
-  const order = exact >= 0 ? exact : Math.max(0, sorted.filter((t) => t <= time).length - 1);
+  const order = sorted.indexOf(time);
+  if (order < 0) return extraPlan(time);
   return JOURNEY_DAY_PLAN[Math.min(order, JOURNEY_DAY_PLAN.length - 1)];
 }
 
