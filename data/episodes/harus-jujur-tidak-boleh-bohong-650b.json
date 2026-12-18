@@ -1,0 +1,200 @@
+{
+  "id": "harus-jujur-tidak-boleh-bohong-650b",
+  "created": "2026-12-18T06:58:21.355Z",
+  "modified": "2026-12-18T07:00:22.492Z",
+  "status": "needs_script_approval",
+  "idea": {
+    "title": "harus jujur tidak boleh bohong",
+    "series": "kenapa-ya",
+    "age": "4-6",
+    "moralMessage": "materi harus jujur kepada semua orang terutama kedua orang tua, misal buat contoh masalah kecil yg sering terjadi. misal bohong belum cuci tangan bilangnya sudah",
+    "reason": "Ide dari pemilik channel",
+    "references": [],
+    "format": "standard"
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-12-18T06:58:21.355Z",
+      "by": "pemilik",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-18T06:58:21.358Z",
+      "by": "pemilik",
+      "message": "Dibuat juga versi Shorts: harus-jujur-tidak-boleh-bohong-4601"
+    },
+    {
+      "time": "2026-12-18T06:58:32.687Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-18T06:58:38.238Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-18T06:59:52.673Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T06:59:53.138Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-18T07:00:21.940Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T07:00:22.492Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    }
+  ],
+  "twin": "harus-jujur-tidak-boleh-bohong-4601",
+  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "script": {
+    "title": "Kenapa Ya Harus Jujur? Mamas Bilang Sudah Cuci Tangan",
+    "summary": "Setelah bermain tanah bersama Mochi, Mamas lapar dan bilang kepada Ibu bahwa ia sudah cuci tangan, padahal belum. Dadanya jadi berdebar. Mamas mencoba menyembunyikan tangannya, tapi Mochi malah bersin di dekat tangan Mamas. Ibu bertanya sekali lagi dengan lembut, lalu Mamas mengaku. Ibu menjelaskan kenapa kita harus jujur walaupun soal kecil, terutama kepada orang tua. Alasannya: Allah Maha Melihat, kuman bisa membuat sakit, dan kejujuran membawa ke surga (HR. Bukhari dan Muslim). Mamas lalu mencuci tangan bersama penonton dan membaca Bismillah. Di akhir terungkap bahwa Ibu sudah tahu dari awal dan sengaja menunggu Mamas jujur sendiri.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "\"Sudah, Bu!\" kata Mamas. Padahal tangannya masih penuh tanah! Assalamu'alaikum, adik-adik!",
+        "visualDirection": "Ruang makan rumah (kitchen), Mamas berdiri di dekat meja makan sambil tersenyum kaku, tangannya cokelat oleh tanah."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Siang tadi, Mamas dan Mochi menanam biji cabai di halaman. Mereka menggali tanah bersama. Mochi ikut menggali, sampai hidungnya cokelat semua! Nanti, Mamas akan berbohong kecil. Kira-kira, Ibu tahu tidak, ya? Jawabannya ada di akhir cerita.",
+        "visualDirection": "Halaman rumah (yard) siang cerah, Mamas berjongkok menggali tanah dengan sekop kecil, Mochi menggali di sebelahnya dengan hidung belepotan tanah."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Mas, makan siang sudah siap! Ada ayam goreng kesukaan Mas. Cuci tangan pakai sabun dulu, ya!",
+        "visualDirection": "Ibu di dapur (kitchen) meletakkan piring ayam goreng di meja, memanggil ke arah pintu dengan lembut."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Wah, ayam goreng! Perut Mamas langsung berbunyi. Kruuuk! Tapi wastafel rasanya jauh sekali. Mamas hanya mengelap tangannya ke celana. Lalu ia berlari ke meja makan.",
+        "visualDirection": "Mamas di teras mengusap tangannya ke celana, meninggalkan noda tanah, lalu berlari masuk ke arah dapur."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Wah, cepat sekali, Mas. Sudah cuci tangan pakai sabun?",
+        "visualDirection": "Dapur (kitchen), Ibu menoleh ke arah Mamas yang baru duduk di kursi makan."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Su... sudah, Bu!",
+        "visualDirection": "Mamas duduk di kursi makan, tubuhnya sedikit kaku, kedua tangan disembunyikan di balik badan."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Dada Mamas berdebar. Deg, deg, deg. Rasanya tidak enak sekali. Diam-diam, Mamas mengelap tangannya pakai serbet. Tapi tanahnya tidak mau hilang! Tiba-tiba, hup! Mochi melompat ke kursi sebelah. Mochi mengendus tangan Mamas... lalu bersin. Hachiii! Butiran tanah jatuh dari jari Mamas.",
+        "visualDirection": "Dapur, Mamas menggosok tangan dengan serbet di bawah meja, Mochi melompat ke kursi sebelah, mengendus, lalu bersin lucu dengan ekor tegak."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Ibu tidak marah, Mas. Ibu hanya mau tanya sekali lagi. Tangan Mas sudah dicuci, belum?",
+        "visualDirection": "Ibu duduk di samping Mamas di meja makan, tangannya terulur lembut ke bahu Mamas."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Belum, Bu. Maaf, Mamas bohong. Mamas malu... Tapi kenapa sih, Bu, kita harus jujur? Kan cuma soal cuci tangan.",
+        "visualDirection": "Mamas menunduk lalu memperlihatkan kedua tangannya yang kotor tanah kepada Ibu, Mochi memiringkan kepala di kursi sebelah."
+      },
+      {
+        "type": "question",
+        "speaker": "narrator",
+        "narration": "Hmm, menurut adik-adik, kenapa ya kita harus jujur, walaupun soal kecil? Coba pikirkan dulu... Sudah punya jawaban? Yuk, kita dengar kata Ibu.",
+        "visualDirection": "Dapur yang tenang, Mamas dan Ibu duduk berhadapan, Mochi menguap pelan di kursi."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Terima kasih sudah jujur, Mas. Begini. Kalau Mas bilang sudah, padahal belum, kumannya ikut masuk ke perut. Mas bisa sakit perut. Lalu, walaupun Ibu tidak melihat, Allah selalu melihat. Allah Maha Melihat semua yang kita lakukan.",
+        "visualDirection": "Ibu menjelaskan dengan lembut sambil menunjuk tangan Mamas yang kotor, suasana dapur hangat."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Rasulullah bersabda, artinya: 'Sesungguhnya kejujuran membawa kepada kebaikan, dan kebaikan membawa ke surga.' Hadits riwayat Bukhari dan Muslim. Jadi, jujurlah kepada semua orang, ya, Mas. Terutama kepada Ayah dan Ibu. Supaya Ayah dan Ibu selalu bisa percaya sama Mas.",
+        "visualDirection": "Ibu memeluk Mamas di meja makan, tulisan Arab hadits tampil lembut di layar."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas tersenyum lega. Dadanya tidak berdebar lagi. Mamas berlari ke wastafel. Yuk, adik-adik, ikut Mamas cuci tangan! Gosok telapak tangan... gosok punggung tangan... sela-sela jari... lalu bilas dengan air. Nah, bersih! Mochi juga mau ikut... eh, Mochi kabur kena cipratan air! Sekarang Mamas siap makan. Yuk, ikut Mamas berdoa!",
+        "visualDirection": "Wastafel dapur, Mamas menggosok tangan dengan busa sabun, Mochi melompat mundur kaget terkena cipratan air kecil."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Bismillāh.",
+        "visualDirection": "Mamas duduk di meja makan dengan tangan bersih, menengadahkan tangan sebelum makan, Ibu tersenyum di sampingnya."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Mas, Ibu mau cerita rahasia. Sebenarnya, Ibu sudah tahu dari awal. Sabun di wastafel masih kering. Lalu ada bekas tangan cokelat di celana Mas. Ibu sengaja menunggu Mas jujur sendiri. Dan Mas berhasil!",
+        "visualDirection": "Ibu menunjuk sabun kering di wastafel lalu noda tanah di celana Mamas, Mamas tertawa malu sambil memeluk Ibu."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Jadi, Ibu sudah tahu, adik-adik! Dan Allah selalu tahu. Yuk, selalu jujur, walaupun soal kecil. Jujur itu membuat hati tenang. Wassalamu'alaikum, adik-adik!",
+        "visualDirection": "Mamas makan ayam goreng dengan lahap bersama Ibu, Mochi tidur melingkar di kursi, suasana siang yang hangat."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "hadits",
+        "arabicText": "إِنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ، وَإِنَّ الْبِرَّ يَهْدِي إِلَى الْجَنَّةِ",
+        "latin": "",
+        "translation": "Sesungguhnya kejujuran membawa kepada kebaikan, dan kebaikan membawa ke surga.",
+        "source": "HR. Bukhari no. 6094 dan Muslim no. 2607"
+      },
+      {
+        "type": "doa",
+        "arabicText": "بِسْمِ اللَّهِ",
+        "latin": "Bismillāh",
+        "translation": "Dengan nama Allah.",
+        "source": "HR. Bukhari no. 5376 dan Muslim no. 2022 (\"Wahai anak, sebutlah nama Allah, makanlah dengan tangan kananmu\")"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Lolos. Pembukaannya kuat: kalimat pertama langsung kejadian bohongnya, dan salam baru muncul sesudahnya. Pertanyaan di awal ('Ibu tahu tidak, ya?') dijawab di akhir dengan logis lewat sabun kering dan noda tanah di celana. Perasaan Mamas berubah dengan jelas, dari berdebar ('deg, deg, deg') menjadi lega.",
+      "Syariat aman. Tidak ada visualisasi Nabi, sahabat, atau malaikat. Scene 12 hanya menyebut sumber dan arti hadits, tanpa membacakan lafaznya. Tulisan Arab hanya tampil di layar. Doa 'Bismillāh' ada di scene sendiri (scene 14) dan dibacakan Mamas.",
+      "Kualitas anak baik. Perilaku negatif ada konsekuensinya: hati Mamas tidak tenang, ia mengaku, minta maaf, lalu tetap harus cuci tangan. Ibu tidak marah dan tidak ada ancaman yang menakutkan. Momen interaktif ada di scene 10 dan ajakan cuci tangan di scene 13. Mochi lucu di scene 7 (bersin) dan scene 13 (kabur kena cipratan).",
+      "Perbaikan kecil di scene 2 (opsional): frasa 'Mamas akan berbohong kecil' bisa memberi kesan ada bohong yang 'kecil' dan tidak apa-apa. Ganti misalnya: 'Nanti, Mamas akan bilang sesuatu yang tidak benar. Kira-kira, Ibu tahu tidak, ya?'",
+      "Perbaikan kecil di scene 12 (opsional): tambahkan shalawat sesudah nama Nabi demi adab. Contoh: 'Rasulullah shallallahu 'alaihi wa sallam bersabda, artinya: ...'",
+      "Perbaikan kecil di scene 13 (opsional): urutan cuci tangan belum menyebut sabun, padahal pesan Ibu di scene 3 'pakai sabun'. Contoh: 'Pakai sabun dulu... gosok telapak tangan...'.",
+      "Visual scene 14 (opsional): 'menengadahkan tangan' biasanya dipakai untuk doa umum. Untuk Bismillah sebelum makan, cukup Mamas duduk siap makan dengan tangan bersih di atas meja. Ini supaya tidak terkesan mengajarkan cara khusus yang tidak ada dasarnya.",
+      "Latar: 'Ruang makan' di scene 1 dan 'teras' di scene 4 harus dipetakan ke latar resmi, yaitu `kitchen` dan `house-front` (atau `yard`). Pastikan tim visual memakai id latar yang terdaftar.",
+      "Panjang naskah 377 kata, sudah sesuai untuk 5–8 menit. Temponya mengalir dan tidak ada scene yang bertele-tele."
+    ],
+    "humanCheck": [
+      "Dalil 1 (hadits): HR. Bukhari no. 6094 dan Muslim no. 2607. Teks: إِنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ، وَإِنَّ الْبِرَّ يَهْدِي إِلَى الْجَنَّةِ. Arti: 'Sesungguhnya kejujuran membawa kepada kebaikan, dan kebaikan membawa ke surga.' Cek nomor hadits dan harakat teks Arab yang tampil di layar. Yang dikutip hanya potongan awal hadits.",
+      "Dalil 2 (doa): Bismillāh (بِسْمِ اللَّهِ), 'Dengan nama Allah'. Sumber: HR. Bukhari no. 5376 dan Muslim no. 2022 (hadits Umar bin Abi Salamah: 'Wahai anak, sebutlah nama Allah, makanlah dengan tangan kananmu'). Cek nomor hadits dan cek bahwa lafaz yang diajarkan cukup 'Bismillāh'.",
+      "Scene 12 tidak membacakan lafaz hadits. Pastikan ini juga berlaku di voice-over final, dan teks Arab hanya tampil di layar.",
+      "Klaim kesehatan di scene 11 ('kumannya ikut masuk ke perut, Mas bisa sakit perut') sudah memakai kata 'bisa' dan menurut saya wajar. Mohon cek apakah sudah pas menurut Anda.",
+      "Scene 13: pastikan efek cipratan air dan Mochi yang kabur tetap tenang, tanpa suara keras atau gerakan cepat yang berlebihan."
+    ]
+  }
+}

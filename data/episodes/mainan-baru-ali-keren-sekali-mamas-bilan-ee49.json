@@ -1,0 +1,144 @@
+{
+  "id": "mainan-baru-ali-keren-sekali-mamas-bilan-ee49",
+  "created": "2026-12-18T06:14:07.730Z",
+  "modified": "2026-12-18T06:57:31.375Z",
+  "status": "needs_script_approval",
+  "idea": {
+    "title": "Mainan Baru Ali Keren Sekali! Mamas Bilang \"Masya Allah, La Quwwata Illa Billah\"",
+    "series": "doa-harian",
+    "age": "1-3",
+    "moralMessage": "Saat melihat sesuatu yang bagus milik teman, ucapkan 'Masya Allah, la quwwata illa billah' (QS Al-Kahfi 39). Semua itu karena kehendak Allah, jadi hati kita senang, bukan iri.",
+    "format": "short",
+    "reason": "Mengikuti aturan bahwa doa tanpa cerita kalah (Doa Memakai Baju 21%) dan bahwa situasi yang konkret menang. Shorts ini dibuka dengan emosi kagum yang bercampur sedikit iri, melanjutkan topik Obat Iri yang sudah ada. Dari retensi, adegan arti yang panjang ditinggalkan 80–94% penonton, jadi artinya cukup 1 kalimat yang diucapkan sambil Mamas tersenyum ke Ali. Dalilnya ayat Al-Qur'an yang jelas.",
+    "references": [
+      "QS Al-Kahfi 18:39",
+      "Episode kantor: Obat Iri pada Anak; Kenapa Ya Hati Kita Panas Kalau Teman Punya Mainan Baru?",
+      "Retensi: Jawab 'Iya, Bu' (94% pergi di adegan arti)"
+    ],
+    "hook": "Mainan Ali keren! Mamas harus bilang apa?"
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-12-18T06:14:07.730Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-18T06:55:43.518Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-18T06:55:47.945Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-18T06:56:13.969Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T06:56:14.551Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-18T06:56:43.606Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T06:56:44.833Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-18T06:57:01.648Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T06:57:02.289Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-18T06:57:30.673Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T06:57:31.375Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    }
+  ],
+  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "script": {
+    "title": "Mainan Ali Keren! Mamas Bilang \"Masya Allah, La Quwwata Illa Billah\"",
+    "summary": "Ali memamerkan mobil mainan barunya yang mengkilap. Hati Mamas terasa sedikit panas karena iri, terlihat dari Mamas yang menunduk dan cemberut. Ibu mengajak Mamas ingat Allah dengan mengucapkan kalimat dari QS Al-Kahfi ayat 39, \"Masya Allah, la quwwata illa billah\". Sesudah mengucapkannya, Mamas tersenyum dan ikut senang. Mochi mengejar mobil Ali sampai terguling. Penutupnya kembali ke hook: \"Mainan teman keren? Bilang Masya Allah, ya!\"",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mainan Ali keren! Mamas harus bilang apa?",
+        "visualDirection": "Halaman rumah (yard) siang cerah: Ali mengangkat mobil mainan merah yang mengkilap, Mamas menunduk dengan tangan bersedekap dan bahu turun sambil melirik mobil Ali, Mochi mengintip di dekat kaki Mamas."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Hati Mamas terasa panas, ya? Itu namanya iri, Mas. Kalau lihat yang bagus, ingat Allah. Yuk, ucapkan bersama. Adik-adik, ikut juga!",
+        "visualDirection": "Halaman rumah (yard): Ibu berjongkok di samping Mamas dan mengusap bahunya dengan lembut, Mamas memeluk lututnya sambil melirik mobil Ali."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Masya Allah, la quwwata illa billah.",
+        "visualDirection": "Halaman rumah (yard): Mamas berdiri menghadap Ali dan mengucapkan kalimat itu, tulisan Arab QS Al-Kahfi 39 muncul pelan di layar."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Artinya, ini kehendak Allah. Kekuatan hanya dari Allah. Mamas tersenyum, hatinya jadi senang.",
+        "visualDirection": "Halaman rumah (yard): bahu Mamas kembali tegak, tangannya terbuka, lalu ia melangkah riang mendekati Ali, sementara Ibu tersenyum di belakang."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mochi mengejar mobil Ali, lalu terguling. Mainan teman keren? Bilang Masya Allah, ya!",
+        "visualDirection": "Halaman rumah (yard): Mamas dan Ali tertawa bersama mendorong mobil mainan, Mochi mengejarnya lalu terguling lucu di rumput, Ibu tersenyum di belakang mereka."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "مَا شَاءَ اللَّهُ لَا قُوَّةَ إِلَّا بِاللَّهِ",
+        "latin": "Mā syā'allāh, lā quwwata illā billāh",
+        "translation": "(Inilah) yang dikehendaki Allah, tidak ada kekuatan kecuali dengan (pertolongan) Allah.",
+        "source": "QS Al-Kahfi 18:39"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Naskah lolos. Panjangnya sekitar 59 kata (batas 45–65 kata), hanya ada satu konsep, dan cocok untuk usia 1–3 tahun.",
+      "Hook scene 1 sudah kuat: 7 kata, berupa pertanyaan, dan menyentuh emosi anak. Jawabannya muncul di scene 3, tidak ditahan sampai akhir, jadi tidak clickbait.",
+      "Pemisahan bacaan Arab sudah benar. Scene 3 hanya berisi bacaan latin, dengan `speaker: mamas`. Artinya baru disampaikan di scene 4. Tidak ada lafaz hadits yang dibacakan.",
+      "Bagian lain juga sudah sesuai pedoman: ada ajakan langsung ke penonton (scene 2), Mochi melucu (scene 5), perasaan Mamas berubah dari iri jadi senang, dan penutupnya kembali ke hook.",
+      "Perbaikan kecil (opsional) pada visualDirection, karena semua tokoh tidak punya wajah: di scene 5, ganti 'Mamas dan Ali tertawa bersama' dan 'Ibu tersenyum' dengan bahasa tubuh. Contohnya: 'Mamas dan Ali melompat kecil sambil bertepuk tangan' dan 'Ibu bertepuk tangan pelan'. Di scene 4, ganti juga 'Ibu tersenyum di belakang' dengan 'Ibu mengangguk dan merentangkan tangan'. Di ringkasan, kata 'cemberut' sebaiknya ditulis sebagai bahasa tubuh (menunduk, bahu turun).",
+      "Perbaikan kecil (opsional): pose Mamas belum sambung. Di scene 1 ia berdiri bersedekap, tapi di scene 2 tiba-tiba memeluk lutut. Tambahkan di scene 2 'Mamas duduk di rumput sambil memeluk lutut' supaya transisinya masuk akal.",
+      "Saran (opsional): untuk usia 1–3 tahun, 'Kekuatan hanya dari Allah' (scene 4) agak abstrak. Bisa disederhanakan jadi 'Semua karena Allah.' Tapi arti aslinya juga tetap boleh dipakai, karena itu memang terjemah ayatnya."
+    ],
+    "humanCheck": [
+      "Dalil 1: QS Al-Kahfi 18:39. Pastikan lafaz 'مَا شَاءَ اللَّهُ لَا قُوَّةَ إِلَّا بِاللَّهِ' persis sama dengan bagian ayat 39 di mushaf. Ayat lengkapnya diawali 'وَلَوْلَا إِذْ دَخَلْتَ جَنَّتَكَ قُلْتَ...', jadi yang dikutip hanya potongannya.",
+      "Terjemah QS Al-Kahfi 39: bandingkan dengan terjemah Kemenag, yang kira-kira berbunyi '(Sungguh, atas kehendak Allah, semua ini terwujud), tidak ada kekuatan kecuali dengan (pertolongan) Allah'. Naskah memakai '(Inilah) yang dikehendaki Allah...' dan narasi 'ini kehendak Allah'. Pastikan Anda nyaman dengan versi ini.",
+      "Konteks pemakaian: dalam ayat itu, kalimat ini diucapkan saat melihat kebun milik sendiri. Mengucapkannya saat melihat nikmat orang lain (supaya tidak iri atau 'ain) memang lazim diajarkan, tapi itu penerapan, bukan bunyi ayat secara harfiah. Naskah tidak mengklaim keutamaan tambahan, jadi aman. Tetap mohon dicek apakah penerapan ini sesuai pegangan channel.",
+      "Latin di scene 3, 'Masya Allah, la quwwata illa billah', perlu dicek pelafalannya di TTS/rekaman suara Mamas: panjang-pendek 'Mā syā'allāh' dan 'quwwata' harus tetap jelas.",
+      "Pastikan tulisan Arab yang tampil di layar pada scene 3 memakai harakat lengkap dan tidak ada salah ketik."
+    ]
+  }
+}

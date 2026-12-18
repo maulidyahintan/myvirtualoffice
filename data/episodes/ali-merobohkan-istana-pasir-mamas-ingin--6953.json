@@ -1,7 +1,7 @@
 {
   "id": "ali-merobohkan-istana-pasir-mamas-ingin--6953",
   "created": "2026-12-06T02:05:31.819Z",
-  "modified": "2026-12-17T07:22:59.528488Z",
+  "modified": "2026-12-17T09:54:46.444Z",
   "status": "needs_audio",
   "idea": {
     "title": "Ali Merobohkan Istana Pasir, Mamas Ingin Membalas! Kenapa Ya Rasulullah ﷺ Bilang \"Jangan Marah\" Tiga Kali?",
@@ -257,6 +257,11 @@
       "by": "pemilik",
       "message": "Hadits \"Lā taghḍab\" kini disampaikan lewat artinya (aturan: lafaz hadits tidak dibacakan)",
       "time": "2026-12-17T07:22:59.528488Z"
+    },
+    {
+      "time": "2026-12-17T09:54:46.444Z",
+      "by": "pemilik",
+      "message": "Dipindah ke Draft (tidak ditayangkan dulu)"
     }
   ],
   "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
@@ -995,5 +1000,6 @@
     false
   ],
   "aiVoiceModels": {},
-  "recordingMode": "per-scene"
+  "recordingMode": "per-scene",
+  "draftedAt": "2026-12-17T09:54:46.440Z"
 }

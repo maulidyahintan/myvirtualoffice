@@ -1,7 +1,7 @@
 {
   "id": "kebelet-pipis-tengah-malam-mamas-takut-g-dff5",
   "created": "2026-12-02T04:25:15.847Z",
-  "modified": "2026-12-17T04:53:38.529Z",
+  "modified": "2026-12-17T09:54:58.467Z",
   "status": "needs_audio",
   "idea": {
     "title": "Kebelet Pipis Tengah Malam! Mamas Takut Gelap, Ibu Ajarkan Doa Masuk Kamar Mandi",
@@ -133,6 +133,11 @@
       "time": "2026-12-17T04:53:38.529Z",
       "by": "render",
       "message": "Suara adegan 1, 2, 3, 4 hilang dari folder audio. Isi ulang suaranya (rekam atau suara AI), lalu render lagi."
+    },
+    {
+      "time": "2026-12-17T09:54:58.467Z",
+      "by": "pemilik",
+      "message": "Dipindah ke Draft (tidak ditayangkan dulu)"
     }
   ],
   "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
@@ -874,5 +879,6 @@
     false
   ],
   "aiVoiceModels": {},
-  "recordingMode": "per-scene"
+  "recordingMode": "per-scene",
+  "draftedAt": "2026-12-17T09:54:58.463Z"
 }

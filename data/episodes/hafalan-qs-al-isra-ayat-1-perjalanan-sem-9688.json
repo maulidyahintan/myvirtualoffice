@@ -1,8 +1,8 @@
 {
   "id": "hafalan-qs-al-isra-ayat-1-perjalanan-sem-9688",
   "created": "2026-12-10T04:55:52.466Z",
-  "modified": "2026-12-18T07:19:13.695Z",
-  "status": "needs_video_approval",
+  "modified": "2026-12-18T07:25:03.707Z",
+  "status": "scheduled",
   "idea": {
     "title": "Hafalan QS Al-Isra Ayat 1: Perjalanan Semalam Rasulullah ﷺ | Menyambut Isra Mi'raj",
     "series": "hafalan",
@@ -123,9 +123,39 @@
       "time": "2026-12-18T07:19:13.695Z",
       "by": "video-creator",
       "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-18T07:24:56.988Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-19 18:30"
+    },
+    {
+      "time": "2026-12-18T07:24:57.681Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-18T07:25:02.972Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Hafalan Shorts\""
+    },
+    {
+      "time": "2026-12-18T07:25:02.973Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-19T11:30:00.000Z"
+    },
+    {
+      "time": "2026-12-18T07:25:02.974Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-12-18T07:25:03.707Z",
+      "by": "channel-manager",
+      "message": "Gagal mengirim ke Facebook: Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
     }
   ],
-  "statusNote": "Video siap ditonton & disetujui",
+  "statusNote": "Terjadwal tayang 2026-12-19T11:30:00.000Z",
   "memorization": {
     "surahName": "Al-Isra'",
     "surahMeaning": "Memperjalankan Malam Hari",
@@ -225,5 +255,15 @@
       }
     ],
     "time": "2026-12-18T07:19:13.695Z"
+  },
+  "selectedSchedule": "2026-12-19T11:30:00.000Z",
+  "youtube": {
+    "videoId": "Y7iY8K-6Kd4",
+    "url": "https://www.youtube.com/watch?v=Y7iY8K-6Kd4",
+    "publishTime": "2026-12-19T11:30:00.000Z",
+    "playlist": {
+      "name": "Hafalan Shorts",
+      "id": "PLCRBfD4cosHY"
+    }
   }
 }

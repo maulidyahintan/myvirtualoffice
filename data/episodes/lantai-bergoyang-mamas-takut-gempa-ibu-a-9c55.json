@@ -1,7 +1,7 @@
 {
   "id": "lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55",
   "created": "2026-11-29T05:41:30.714Z",
-  "modified": "2026-12-16T04:21:39.228Z",
+  "modified": "2026-12-18T06:47:00.461Z",
   "status": "needs_video_approval",
   "idea": {
     "title": "Lantai Bergoyang! Mamas Takut Gempa, Ibu Ajak Merunduk dan Mengingat Allah",
@@ -296,6 +296,21 @@
     },
     {
       "time": "2026-12-16T04:21:39.228Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-18T06:19:03.194Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-18T06:19:04.225Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-18T06:47:00.460Z",
       "by": "video-creator",
       "message": "Video siap ditonton & disetujui"
     }
@@ -1597,6 +1612,6 @@
         }
       }
     ],
-    "time": "2026-12-16T04:21:39.226Z"
+    "time": "2026-12-18T06:47:00.448Z"
   }
 }

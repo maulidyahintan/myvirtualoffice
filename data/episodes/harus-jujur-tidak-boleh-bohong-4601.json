@@ -1,0 +1,117 @@
+{
+  "id": "harus-jujur-tidak-boleh-bohong-4601",
+  "created": "2026-12-18T06:58:21.357Z",
+  "modified": "2026-12-18T06:59:29.757Z",
+  "status": "needs_script_approval",
+  "idea": {
+    "title": "harus jujur tidak boleh bohong",
+    "series": "kenapa-ya",
+    "age": "4-6",
+    "moralMessage": "materi harus jujur kepada semua orang terutama kedua orang tua, misal buat contoh masalah kecil yg sering terjadi. misal bohong belum cuci tangan bilangnya sudah",
+    "reason": "Ide dari pemilik channel",
+    "references": [],
+    "format": "short"
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-12-18T06:58:21.357Z",
+      "by": "pemilik",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-18T06:58:21.357Z",
+      "by": "pemilik",
+      "message": "Kembaran Shorts dari episode harus-jujur-tidak-boleh-bohong-650b"
+    },
+    {
+      "time": "2026-12-18T06:58:36.811Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-18T06:58:40.186Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-18T06:59:05.069Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T06:59:05.500Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-18T06:59:29.240Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T06:59:29.757Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    }
+  ],
+  "twin": "harus-jujur-tidak-boleh-bohong-650b",
+  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "script": {
+    "title": "Mamas Bilang Sudah Cuci Tangan, Padahal Belum!",
+    "summary": "Mamas bilang ke Ibu sudah cuci tangan, padahal belum. Ketahuan dari sisa cokelat di jarinya, apalagi Mochi ikut menjilatinya. Mamas malu, lalu berani jujur dan minta maaf. Ibu berterima kasih karena Mamas jujur dan menyampaikan hadits bahwa kejujuran menuntun kepada kebaikan. Di akhir, Mamas benar-benar mencuci tangan, jadi kata \"sudah\"-nya kali ini benar. Penutup ini menyambung kembali ke hook.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas bilang sudah cuci tangan. Padahal belum!",
+        "visualDirection": "Dapur siang hari: Mamas berdiri di dekat meja makan sambil menyembunyikan kedua tangan di belakang punggung, Ibu menoleh dari dekat wastafel."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Ibu memegang tangan Mamas. Masih ada cokelatnya! Mochi ikut menjilat jari Mamas. Hihi!",
+        "visualDirection": "Dapur: Ibu memegang tangan Mamas yang belepotan cokelat, Mochi melompat ke kursi lalu menjilati jari Mamas, dan Mamas tersentak geli."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Maaf, Bu. Mamas tadi bohong. Mamas belum cuci tangan.",
+        "visualDirection": "Dapur: Mamas menunduk malu di depan Ibu yang berjongkok sejajar dengannya, Mochi duduk diam memperhatikan."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Ibu tersenyum. \"Terima kasih sudah jujur, Mas.\" Rasulullah bersabda, artinya: \"Kejujuran menuntun kepada kebaikan.\" (HR. Bukhari dan Muslim). Sekarang Mamas bilang sudah cuci tangan. Dan benar sudah!",
+        "visualDirection": "Wastafel dapur: Mamas mencuci tangan berbusa dengan gembira ditemani Ibu, tulisan Arab hadits tampil lembut di layar, lalu Mamas menunjukkan tangannya yang bersih sementara Mochi mengibaskan ekor."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "hadits",
+        "arabicText": "إِنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ، وَإِنَّ الْبِرَّ يَهْدِي إِلَى الْجَنَّةِ",
+        "latin": "",
+        "translation": "Sesungguhnya kejujuran menuntun kepada kebaikan, dan kebaikan menuntun ke surga.",
+        "source": "HR. Bukhari no. 6094 dan Muslim no. 2607"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8,
+    "notes": [
+      "Secara umum lolos: hook scene 1 cuma 7 kata dan langsung ke kejadian. Satu konsep (jujur), total sekitar 56 kata, bohongnya ketahuan lalu Mamas mengaku dan minta maaf, dan penutupnya menyambung ke hook (\"Dan benar sudah!\"). Tidak ada visualisasi Nabi/sahabat, dan lafaz hadits tidak dibacakan.",
+      "SARAN KUAT (scene 2): Mochi menjilat cokelat sebaiknya diganti. Cokelat beracun untuk kucing, dan ini contoh yang kurang baik untuk anak dan orang tua yang punya hewan. Ganti cokelatnya dengan selai/remah biskuit, atau Mochi cukup mengendus jari Mamas lalu bersin lucu. Contoh: \"Ibu memegang tangan Mamas. Masih ada selainya! Mochi mengendus, lalu bersin. Hihi!\" Kalau diganti, sesuaikan juga summary dan visualDirection.",
+      "Scene 4 terlalu padat: ucapan Ibu, hadits, lalu adegan cuci tangan ada di satu scene. Usulan: pecah jadi (a) speaker mother: \"Terima kasih sudah jujur, Mas.\" (b) narrator: \"Rasulullah ﷺ bersabda, artinya: Kejujuran menuntun kepada kebaikan. (HR. Bukhari dan Muslim)\" (c) narrator: \"Sekarang Mamas bilang sudah cuci tangan. Dan benar sudah!\" Jumlah kata tidak bertambah, dan visual tiap scene jadi lebih fokus.",
+      "Tambahkan ﷺ setelah \"Rasulullah\" di teks narasi atau teks layar.",
+      "Karena tokohnya tanpa wajah, \"Ibu tersenyum\" sebaiknya diganti gestur yang bisa terlihat, misalnya \"Ibu mengusap kepala Mamas.\"",
+      "Catatan kecil: Mamas masih bisa langsung mengajak penonton, misalnya \"Kamu sudah cuci tangan belum?\", asalkan tetap ≤ 65 kata. Tidak wajib."
+    ],
+    "humanCheck": [
+      "Dalil hadits: HR. Bukhari no. 6094 dan Muslim no. 2607. Teks Arab di layar: إِنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ، وَإِنَّ الْبِرَّ يَهْدِي إِلَى الْجَنَّةِ. Narasi hanya membacakan potongan artinya, \"Kejujuran menuntun kepada kebaikan.\" Cek apakah nomor dan teksnya sesuai kitab, dan apakah potongan arti ini boleh dipakai.",
+      "Pastikan lafaz hadits hanya tampil sebagai tulisan di layar dan tidak ikut dibacakan TTS.",
+      "Putuskan apakah adegan Mochi menjilat cokelat diganti, karena cokelat berbahaya untuk kucing.",
+      "Cek visual: semua tokoh tetap tanpa wajah dan tidak ada musik instrumen."
+    ]
+  }
+}

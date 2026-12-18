@@ -1,7 +1,7 @@
 {
   "id": "takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59",
   "created": "2026-12-16T04:52:29.397Z",
-  "modified": "2026-12-16T09:14:58.086Z",
+  "modified": "2026-12-18T06:38:05.535Z",
   "status": "needs_audio",
   "idea": {
     "title": "Takut Ditinggal Ibu di Gerbang Sekolah! Ibu Titipkan Mamas kepada Allah",
@@ -38,6 +38,26 @@
       "time": "2026-12-16T09:14:58.086Z",
       "by": "pemulihan",
       "message": "Naskah, adegan & 2 rekaman dipulihkan dari pekerjaan 16 Des pagi; belum ada suara: adegan 2, 3"
+    },
+    {
+      "time": "2026-12-18T06:33:30.414Z",
+      "by": "pemilik",
+      "message": "Adegan 3 dihapus: \"Astaudi'ukallāhal-ladzī lā tadhī'u wadā'i'uh.\""
+    },
+    {
+      "time": "2026-12-18T06:34:35.332Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 1 diubah; rekamannya perlu direkam ulang"
+    },
+    {
+      "time": "2026-12-18T06:37:06.018Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 2 diubah"
+    },
+    {
+      "time": "2026-12-18T06:38:05.535Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 3 diubah; rekamannya perlu direkam ulang"
     }
   ],
   "script": {
@@ -47,26 +67,23 @@
       {
         "type": "story",
         "speaker": "mamas",
-        "narration": "Ibu jangan pergi! Mamas takut ditinggal di sekolah!",
-        "visualDirection": "Di school-gate pagi hari, Mamas memeluk erat abaya Ibu sambil menangis, tasnya miring di punggung."
+        "narration": "Ibu jangan pergi! Mamas takut ditinggal di sekolah sendiri! Mamas mau sama ibu aja!",
+        "visualDirection": "Di school-gate pagi hari, Mamas memeluk erat abaya Ibu sambil menangis, tasnya miring di punggung.",
+        "voiceTone": "menangis, memohon dan ketakutan"
       },
       {
         "type": "story",
         "speaker": "mother",
-        "narration": "Sayang, Ibu tidak bisa ikut masuk. Tapi Ibu titipkan Mamas kepada Allah. Yuk, ikut doanya!",
-        "visualDirection": "Di school-gate, Ibu berjongkok sejajar Mamas, mengusap punggungnya dengan lembut. Suasananya tenang."
-      },
-      {
-        "type": "prayer",
-        "speaker": "mother",
-        "narration": "Astaudi'ukallāhal-ladzī lā tadhī'u wadā'i'uh.",
-        "visualDirection": "Di school-gate, Ibu memeluk Mamas dan keduanya menengadahkan tangan. Cahaya pagi lembut menyinari mereka."
+        "narration": "Sayang, Ibu tidak boleh ikut masuk. Kan ada banyak teman dan ibu guru juga. Ibu titipkan Mamas kepada Ibu guru dan Allah ya. Mamas ingat kan Hadist Riwayat Ibnu Majah nomor 2825 dan Ahmad ? tentang titipan Allah ? apa hayo ?",
+        "visualDirection": "Di school-gate, Ibu berjongkok sejajar Mamas, mengusap punggungnya dengan lembut. Suasananya tenang.",
+        "voiceTone": "lembut dan menenangkan"
       },
       {
         "type": "story",
         "speaker": "mamas",
-        "narration": "Kata Ibu, titipan Allah tidak pernah hilang. Jadi, Allah menjaga Mamas di sekolah! Ibu boleh pergi sekarang. Nanti jemput, ya! Mamas berani!",
-        "visualDirection": "Di school-gate, Mamas mengusap air mata, tersenyum lebar sambil melambaikan tangan, lalu berjalan masuk dengan langkah mantap."
+        "narration": "Hmmm... Titipan Allah tidak pernah hilang ya bu. Jadi, Allah yang menjaga Mamas di sekolah! Ibu boleh pergi deh. Nanti jemput, ya! Mamas berani! Allah selalu bersama Mamas.",
+        "visualDirection": "Di school-gate, Mamas mengusap air mata, tersenyum lebar sambil melambaikan tangan, lalu berjalan masuk dengan langkah mantap.",
+        "voiceTone": "lega, ceria dan percaya diri"
       }
     ],
     "evidences": [
@@ -102,7 +119,7 @@
     {
       "type": "story",
       "speaker": "mamas",
-      "narration": "Ibu jangan pergi! Mamas takut ditinggal di sekolah!",
+      "narration": "Ibu jangan pergi! Mamas takut ditinggal di sekolah sendiri! Mamas mau sama ibu aja!",
       "background": "school-gate",
       "characters": [
         "mamas",
@@ -137,7 +154,7 @@
     {
       "type": "story",
       "speaker": "mother",
-      "narration": "Sayang, Ibu tidak bisa ikut masuk. Tapi Ibu titipkan Mamas kepada Allah. Yuk, ikut doanya!",
+      "narration": "Sayang, Ibu tidak boleh ikut masuk. Kan ada banyak teman dan ibu guru juga. Ibu titipkan Mamas kepada Ibu guru dan Allah ya. Mamas ingat kan Hadist Riwayat Ibnu Majah nomor 2825 dan Ahmad ? tentang titipan Allah ? apa hayo ?",
       "background": "school-gate",
       "characters": [
         "mamas",
@@ -174,37 +191,9 @@
       "voiceTone": "lembut dan menenangkan"
     },
     {
-      "type": "prayer",
-      "speaker": "mother",
-      "narration": "Astaudi'ukallāhal-ladzī lā tadhī'u wadā'i'uh.",
-      "background": "school-gate",
-      "characters": [
-        "mamas",
-        "mother"
-      ],
-      "expression": "calm",
-      "actions": [
-        {
-          "character": "mother",
-          "action": "praying"
-        },
-        {
-          "character": "mamas",
-          "action": "praying",
-          "at": "lā tadhī'u"
-        }
-      ],
-      "prayer": {
-        "arabic": "أَسْتَوْدِعُكَ اللَّهَ الَّذِي لَا تَضِيعُ وَدَائِعُهُ",
-        "latin": "Astaudi'ukallāhal-ladzī lā tadhī'u wadā'i'uh",
-        "meaning": "Aku titipkan engkau kepada Allah, yang titipan-titipan-Nya tidak akan hilang. (HR. Ibnu Majah no. 2825)"
-      },
-      "voiceTone": "khusyuk dan pelan"
-    },
-    {
       "type": "story",
       "speaker": "mamas",
-      "narration": "Kata Ibu, titipan Allah tidak pernah hilang. Jadi, Allah menjaga Mamas di sekolah! Ibu boleh pergi sekarang. Nanti jemput, ya! Mamas berani!",
+      "narration": "Hmmm... Titipan Allah tidak pernah hilang ya bu. Jadi, Allah yang menjaga Mamas di sekolah! Ibu boleh pergi deh. Nanti jemput, ya! Mamas berani! Allah selalu bersama Mamas.",
       "background": "school-gate",
       "characters": [
         "mamas",
@@ -278,22 +267,19 @@
   },
   "recordingMode": "per-scene",
   "audioPerScene": [
-    "audio/takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59-adegan-1-ai-mxpqlje1.wav",
     null,
     null,
-    "audio/takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59-adegan-4-ai-mxpqm5z1.wav"
+    null
   ],
   "sceneOffsets": [
-    null,
     null,
     null,
     null
   ],
   "aiVoiceScenes": [
-    true,
     false,
     false,
-    true
+    false
   ],
   "aiVoiceModels": {
     "audio/takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59-adegan-1-ai-mxpqlje1.wav": "gemini-2.5-flash-preview-tts",

@@ -1,7 +1,7 @@
 {
   "id": "besok-perjalanan-jauh-ke-rumah-nenek-mam-3fce",
   "created": "2026-12-05T02:06:08.906Z",
-  "modified": "2026-12-17T04:53:38.533Z",
+  "modified": "2026-12-17T09:54:52.643Z",
   "status": "needs_audio",
   "idea": {
     "title": "Besok Perjalanan Jauh ke Rumah Nenek! Mamas Belajar Doa Safar \"Subhanalladzi Sakhkhara Lana\"",
@@ -259,6 +259,11 @@
       "time": "2026-12-17T04:53:38.533Z",
       "by": "render",
       "message": "Suara adegan 1, 2, 3, 4, 5, 7, 8, 9, 11, 12, 13, 14, 15 hilang dari folder audio. Isi ulang suaranya (rekam atau suara AI), lalu render lagi."
+    },
+    {
+      "time": "2026-12-17T09:54:52.643Z",
+      "by": "pemilik",
+      "message": "Dipindah ke Draft (tidak ditayangkan dulu)"
     }
   ],
   "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
@@ -1001,5 +1006,6 @@
     false
   ],
   "aiVoiceModels": {},
-  "recordingMode": "per-scene"
+  "recordingMode": "per-scene",
+  "draftedAt": "2026-12-17T09:54:52.618Z"
 }

@@ -1,8 +1,8 @@
 {
   "id": "hafal-surat-al-mulk-ayat-4-6-lanjutan-su-6d2b",
   "created": "2026-12-11T01:44:14.033Z",
-  "modified": "2026-12-12T01:39:02.952Z",
-  "status": "needs_audio",
+  "modified": "2026-12-18T07:16:20.245Z",
+  "status": "scheduled",
   "idea": {
     "title": "Hafal Surat Al-Mulk Ayat 4–6: Lanjutan Surat Penjaga, Yuk!",
     "series": "hafalan",
@@ -72,9 +72,69 @@
       "time": "2026-12-12T01:39:02.952Z",
       "by": "orchestrator",
       "message": "Siap direkam: baca surat ayat demi ayat, jeda ±1 detik antar bacaan"
+    },
+    {
+      "time": "2026-12-18T06:47:00.312Z",
+      "by": "pemilik",
+      "message": "Bagian 1 rekaman diupload (0.7 MB), total 1 bagian"
+    },
+    {
+      "time": "2026-12-18T06:47:04.751Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-18T06:47:51.761Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-18T06:48:08.836Z",
+      "by": "pemilik",
+      "message": "Bagian 1 rekaman diupload (0.7 MB), total 1 bagian"
+    },
+    {
+      "time": "2026-12-18T06:48:12.891Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-18T06:48:58.903Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-18T07:16:13.745Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-19 12:00"
+    },
+    {
+      "time": "2026-12-18T07:16:14.688Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-18T07:16:19.346Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Hafalan Shorts\""
+    },
+    {
+      "time": "2026-12-18T07:16:19.347Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-19T05:00:00.000Z"
+    },
+    {
+      "time": "2026-12-18T07:16:19.349Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-12-18T07:16:20.245Z",
+      "by": "channel-manager",
+      "message": "Gagal mengirim ke Facebook: Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
     }
   ],
-  "statusNote": "Siap direkam: baca surat ayat demi ayat, jeda ±1 detik antar bacaan",
+  "statusNote": "Terjadwal tayang 2026-12-19T05:00:00.000Z",
   "memorization": {
     "surahName": "Al-Mulk",
     "surahMeaning": "Kerajaan",
@@ -107,7 +167,8 @@
         "background": "night-sky",
         "moods": []
       }
-    ]
+    ],
+    "segmentEffect": "aresample=48000,asetrate=57082,aresample=48000,atempo=0.71476"
   },
   "script": {
     "title": "Hafalan Surat Al-Mulk (ayat 4–6)",
@@ -224,5 +285,38 @@
       "hafalan quran anak"
     ],
     "thumbnailText": "Al-Mulk 4–6"
+  },
+  "recordingMode": "sequential",
+  "audioParts": [
+    "audio/hafal-surat-al-mulk-ayat-4-6-lanjutan-su-6d2b-mxsmmnpd-1.mp3"
+  ],
+  "audioFile": "audio/hafal-surat-al-mulk-ayat-4-6-lanjutan-su-6d2b-mxsmmnpd-1.mp3",
+  "render": {
+    "video": "hafal-surat-al-mulk-ayat-4-6-lanjutan-su-6d2b.mp4",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 16.7
+      },
+      {
+        "start": 16.7,
+        "duration": 26.233333333333334
+      },
+      {
+        "start": 42.93333333333333,
+        "duration": 13.533333333333333
+      }
+    ],
+    "time": "2026-12-18T06:48:58.901Z"
+  },
+  "selectedSchedule": "2026-12-19T05:00:00.000Z",
+  "youtube": {
+    "videoId": "2X73aOg6Ls8",
+    "url": "https://www.youtube.com/watch?v=2X73aOg6Ls8",
+    "publishTime": "2026-12-19T05:00:00.000Z",
+    "playlist": {
+      "name": "Hafalan Shorts",
+      "id": "PLCRBfD4cosHY"
+    }
   }
 }

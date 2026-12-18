@@ -1,8 +1,8 @@
 {
   "id": "kaki-kanan-atau-kiri-dulu-mamas-masuk-ma-b015",
   "created": "2026-12-08T08:16:52.280Z",
-  "modified": "2026-12-17T04:53:38.532Z",
-  "status": "needs_audio",
+  "modified": "2026-12-17T09:37:35.536Z",
+  "status": "scheduled",
   "idea": {
     "title": "Kaki Kanan atau Kiri Dulu? Mamas Masuk Masjid, Baca \"Allahummaftah Li Abwaba Rahmatik\"",
     "series": "doa-harian",
@@ -138,9 +138,89 @@
       "time": "2026-12-17T04:53:38.532Z",
       "by": "render",
       "message": "Suara adegan 1, 2, 4 hilang dari folder audio. Isi ulang suaranya (rekam atau suara AI), lalu render lagi."
+    },
+    {
+      "time": "2026-12-17T09:09:28.936Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-17T09:09:29.964Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 3 adegan dengan suara AI gratis (adegan 3 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-17T09:09:35.311Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 3 diupload"
+    },
+    {
+      "time": "2026-12-17T09:09:36.325Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/3)"
+    },
+    {
+      "time": "2026-12-17T09:09:43.528Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/3)"
+    },
+    {
+      "time": "2026-12-17T09:09:53.930Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (3/3)"
+    },
+    {
+      "time": "2026-12-17T09:09:53.930Z",
+      "by": "pengisi-suara",
+      "message": "3 adegan diisi suara AI · rekam sendiri adegan 3"
+    },
+    {
+      "time": "2026-12-17T09:09:58.261Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-17T09:09:59.173Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-17T09:13:18.036Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-17T09:37:20.083Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-17 18:30"
+    },
+    {
+      "time": "2026-12-17T09:37:24.106Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-17T09:37:31.205Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-12-17T09:37:31.206Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-17T11:30:00.000Z"
+    },
+    {
+      "time": "2026-12-17T09:37:31.216Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-12-17T09:37:35.536Z",
+      "by": "channel-manager",
+      "message": "Gagal mengirim ke Facebook: Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
     }
   ],
-  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
+  "statusNote": "Terjadwal tayang 2026-12-17T11:30:00.000Z",
   "script": {
     "title": "Kaki Kanan atau Kiri Dulu? Doa Masuk Masjid untuk Anak",
     "summary": "Mamas berdiri di depan pintu masjid dan bingung, kaki mana yang masuk dulu. Ibu mengajarkan: kaki kanan dulu, karena Rasulullah ﷺ suka mendahulukan yang kanan. Lalu Mamas membaca doa masuk masjid, \"Allahummaftah lii abwaaba rahmatik\". Masjid itu rumah Allah, jadi kita masuk dengan sopan.",
@@ -346,10 +426,10 @@
     "thumbnailText": "Kaki Kanan Dulu!"
   },
   "audioPerScene": [
-    null,
-    null,
-    null,
-    null
+    "audio/kaki-kanan-atau-kiri-dulu-mamas-masuk-ma-b015-adegan-1-ai-mxrc8q11.wav",
+    "audio/kaki-kanan-atau-kiri-dulu-mamas-masuk-ma-b015-adegan-2-ai-mxrc8vl2.wav",
+    "audio/kaki-kanan-atau-kiri-dulu-mamas-masuk-ma-b015-adegan-3-mxrc8p8u.mp3",
+    "audio/kaki-kanan-atau-kiri-dulu-mamas-masuk-ma-b015-adegan-4-ai-mxrc93m0.wav"
   ],
   "sceneOffsets": [
     null,
@@ -358,11 +438,131 @@
     null
   ],
   "aiVoiceScenes": [
+    true,
+    true,
     false,
-    false,
-    false,
-    false
+    true
   ],
-  "aiVoiceModels": {},
-  "recordingMode": "per-scene"
+  "aiVoiceModels": {
+    "audio/kaki-kanan-atau-kiri-dulu-mamas-masuk-ma-b015-adegan-1-ai-mxrc8q11.wav": "gemini-3.1-flash-tts-preview",
+    "audio/kaki-kanan-atau-kiri-dulu-mamas-masuk-ma-b015-adegan-2-ai-mxrc8vl2.wav": "gemini-3.1-flash-tts-preview",
+    "audio/kaki-kanan-atau-kiri-dulu-mamas-masuk-ma-b015-adegan-4-ai-mxrc93m0.wav": "gemini-3.1-flash-tts-preview"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/kaki-kanan-atau-kiri-dulu-mamas-masuk-ma-b015-gabung.wav",
+  "render": {
+    "video": "kaki-kanan-atau-kiri-dulu-mamas-masuk-ma-b015.mp4",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 9,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.708063,
+              "end": 2.232458
+            },
+            {
+              "start": 4.33475,
+              "end": 5.025979
+            },
+            {
+              "start": 7.751042,
+              "end": 8.391896
+            }
+          ],
+          "seconds": 8.39
+        }
+      },
+      {
+        "start": 9,
+        "duration": 14.033333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.212125,
+              "end": 2.759937
+            },
+            {
+              "start": 5.680625,
+              "end": 6.157125
+            },
+            {
+              "start": 8.403229,
+              "end": 9.352021
+            },
+            {
+              "start": 11.2785,
+              "end": 11.884583
+            },
+            {
+              "start": 13.04725,
+              "end": 13.44
+            }
+          ],
+          "seconds": 13.44
+        }
+      },
+      {
+        "start": 23.033333333333335,
+        "duration": 7.866666666666666,
+        "speechAlignment": {
+          "pauses": [],
+          "seconds": 7.28
+        }
+      },
+      {
+        "start": 30.9,
+        "duration": 20.933333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.601979,
+              "end": 2.206771
+            },
+            {
+              "start": 3.422312,
+              "end": 4.068187
+            },
+            {
+              "start": 7.220333,
+              "end": 8.456708
+            },
+            {
+              "start": 11.120479,
+              "end": 12.039813
+            },
+            {
+              "start": 14.389646,
+              "end": 15.207229
+            },
+            {
+              "start": 16.491812,
+              "end": 17.095083
+            },
+            {
+              "start": 18.283812,
+              "end": 18.714625
+            },
+            {
+              "start": 18.925979,
+              "end": 19.32
+            }
+          ],
+          "seconds": 19.32
+        }
+      }
+    ],
+    "time": "2026-12-17T09:13:18.030Z"
+  },
+  "selectedSchedule": "2026-12-17T11:30:00.000Z",
+  "youtube": {
+    "videoId": "jzabUpc2BeU",
+    "url": "https://www.youtube.com/watch?v=jzabUpc2BeU",
+    "publishTime": "2026-12-17T11:30:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
+  }
 }

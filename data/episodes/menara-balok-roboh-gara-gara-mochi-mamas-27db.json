@@ -1,7 +1,7 @@
 {
   "id": "menara-balok-roboh-gara-gara-mochi-mamas-27db",
   "created": "2026-12-16T04:52:29.397Z",
-  "modified": "2026-12-16T09:14:58.117Z",
+  "modified": "2026-12-17T09:42:44.653Z",
   "status": "needs_audio",
   "idea": {
     "title": "Menara Balok Roboh Gara-Gara Mochi! Mamas Bilang \"Qaddarallah\"",
@@ -32,6 +32,21 @@
       "time": "2026-12-16T09:14:58.117Z",
       "by": "pemulihan",
       "message": "Naskah, adegan & 2 rekaman dipulihkan dari pekerjaan 16 Des pagi; belum ada suara: adegan 2, 3, 5, 6"
+    },
+    {
+      "time": "2026-12-17T09:42:40.701Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-17T09:42:44.455Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 4 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-17T09:42:44.653Z",
+      "by": "pengisi-suara",
+      "message": "0 adegan diisi suara AI · berhenti: Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±22 jam 17 menit lagi) · rekam sendiri adegan 2, 3, 5, 6"
     }
   ],
   "script": {
