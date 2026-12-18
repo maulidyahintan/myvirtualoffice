@@ -1,7 +1,7 @@
 {
   "id": "hafalan-qs-al-isra-ayat-1-perjalanan-sem-9688",
   "created": "2026-12-10T04:55:52.466Z",
-  "modified": "2026-12-12T01:39:14.250Z",
+  "modified": "2026-12-18T06:42:21.375630Z",
   "status": "needs_audio",
   "idea": {
     "title": "Hafalan QS Al-Isra Ayat 1: Perjalanan Semalam Rasulullah ﷺ | Menyambut Isra Mi'raj",
@@ -73,6 +73,11 @@
       "time": "2026-12-12T01:39:14.250Z",
       "by": "orchestrator",
       "message": "Siap direkam: baca surat dengan tiap ayat diulang 2x, jeda ±1 detik antar bacaan"
+    },
+    {
+      "time": "2026-12-18T06:42:21.375630Z",
+      "by": "pemilik",
+      "message": "Adegan 1 (Basmalah) dihapus; video langsung mulai dari ayat 1"
     }
   ],
   "statusNote": "Siap direkam: baca surat dengan tiap ayat diulang 2x, jeda ±1 detik antar bacaan",
@@ -80,16 +85,6 @@
     "surahName": "Al-Isra'",
     "surahMeaning": "Memperjalankan Malam Hari",
     "verses": [
-      {
-        "number": 0,
-        "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
-        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
-        "meaning": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang.",
-        "background": "night-sky",
-        "moods": [
-          "stars"
-        ]
-      },
       {
         "number": 1,
         "arabic": "سُبْحٰنَ الَّذِيْٓ اَسْرٰى بِعَبْدِهٖ لَيْلًا مِّنَ الْمَسْجِدِ الْحَرَامِ اِلَى الْمَسْجِدِ الْاَقْصَا الَّذِيْ بٰرَكْنَا حَوْلَهٗ لِنُرِيَهٗ مِنْ اٰيٰتِنَاۗ اِنَّهٗ هُوَ السَّمِيْعُ الْبَصِيْرُ",
@@ -107,12 +102,6 @@
     "title": "Hafalan Surat Al-Isra' (ayat 1–1)",
     "summary": "Surat ke-17 (Memperjalankan Malam Hari), 111 ayat. Tiap ayat dibaca 2x.",
     "scenes": [
-      {
-        "type": "prayer",
-        "speaker": "narrator",
-        "narration": "Bismillāhir-raḥmānir-raḥīm(i).",
-        "visualDirection": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang."
-      },
       {
         "type": "prayer",
         "speaker": "narrator",
@@ -149,19 +138,6 @@
     ]
   },
   "scenes": [
-    {
-      "type": "prayer",
-      "speaker": "narrator",
-      "narration": "Bismillāhir-raḥmānir-raḥīm(i).",
-      "background": "night-sky",
-      "characters": [],
-      "expression": "calm",
-      "prayer": {
-        "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
-        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
-        "meaning": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang."
-      }
-    },
     {
       "type": "prayer",
       "speaker": "narrator",
