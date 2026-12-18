@@ -1,0 +1,167 @@
+{
+  "id": "journey-waktu-itu-sangat-berharga-pc6u",
+  "status": "needs_script_approval",
+  "created": "2026-12-18T08:14:12.726Z",
+  "updated": "2026-12-18T08:24:12.345Z",
+  "idea": {
+    "theme": "waktu itu sangat berharga",
+    "feeling": "nikmat yang paling banyak tidak disadari dan buang bunag adalah nikmat waktu…",
+    "angle": "",
+    "evidence": "",
+    "ownerNotes": "nikmat yang paling banyak tidak disadari dan buang bunag adalah nikmat waktu luang dan sehat. suka ga sadar scrolling hp berjam jam, nonton drama, bermain main. tiba tiba tanpa sadar sudah bertahun tahun, ga sadar sudah dekat dengan ajal. lalu coba pikir deh, dalam 24 jam, berapa jam kamu menyiapkan untuk bekal akhirat ? berapa jam untuk bersenang senang dan terlena, berapa jam untuk dunia. berapa jam untuk orang tersayang. hayo ?"
+  },
+  "log": [
+    {
+      "time": "2026-12-18T08:14:12.726Z",
+      "by": "pemilik",
+      "message": "Ide: nikmat yang paling banyak tidak disadari dan buang bunag adalah nikmat waktu…"
+    },
+    {
+      "time": "2026-12-18T08:14:12.727Z",
+      "by": "pemilik",
+      "message": "Ide dari pemilik; langsung ditulis"
+    },
+    {
+      "time": "2026-12-18T08:14:13.725Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-18T08:15:03.292Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-18T08:23:23.559Z",
+      "by": "pemilik",
+      "message": "Minta revisi: coba ganti hook lain yg lebih ngena atau bikin orang pengen berhenti dan lihat, atau masalah yg lebih umum"
+    },
+    {
+      "time": "2026-12-18T08:23:24.689Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-18T08:24:12.345Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    }
+  ],
+  "note": "Naskah siap diperiksa",
+  "script": {
+    "title": "Nikmat Waktu Luang dan Sehat yang Sering Terlupa (HR. Bukhari 6412)",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Merasa waktu cepat sekali berlalu, tapi hidup begitu-begitu saja? Ternyata ada yang diam-diam hilang.",
+        "onScreen": "Waktu cepat berlalu, tapi hidup begitu-begitu saja?"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Tidak apa-apa, kita semua pernah begitu. Niatnya cuma sebentar, ternyata sudah tengah malam. Tanpa sadar, hari jadi bulan, bulan jadi tahun.",
+        "onScreen": "Niatnya sebentar, tahu-tahu sudah bertahun-tahun."
+      },
+      {
+        "kind": "verse",
+        "narration": "Rasulullah bersabda, ada dua nikmat yang membuat banyak orang merugi, yaitu sehat, dan waktu luang.",
+        "onScreen": "Dua nikmat yang sering terlupa: sehat dan waktu luang.",
+        "arabic": "نِعْمَتَانِ مَغْبُونٌ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ: الصِّحَّةُ وَالْفَرَاغُ",
+        "source": "HR. Bukhari no. 6412"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Coba hitung pelan-pelan. Dari dua puluh empat jam, berapa jam untuk dunia? Berapa jam untuk orang tersayang? Dan berapa jam, untuk bekal pulang kepada Allah?",
+        "onScreen": "Dari 24 jam, berapa jam untuk bekal pulang kepada Allah?"
+      },
+      {
+        "kind": "step",
+        "narration": "Mulai dari yang kecil. Hari ini, sebelum membuka ponsel, sisihkan lima menit. Baca satu halaman Al-Qur'an, atau berdzikir dengan tenang.",
+        "onScreen": "Sebelum buka ponsel, sisihkan 5 menit untuk Allah."
+      },
+      {
+        "kind": "cta",
+        "narration": "Mari kita jaga waktu yang tersisa, dan serahkan semuanya kepada Allah.",
+        "onScreen": "Jaga waktu yang tersisa, serahkan semuanya kepada Allah."
+      }
+    ],
+    "evidences": [
+      {
+        "text": "نِعْمَتَانِ مَغْبُونٌ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ: الصِّحَّةُ وَالْفَرَاغُ — Ada dua nikmat yang membuat banyak manusia merugi karenanya: kesehatan dan waktu luang.",
+        "source": "HR. Bukhari no. 6412, dari Ibnu Abbas radhiyallahu 'anhuma"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Waktu cepat berlalu, tapi hidup begitu-begitu saja?",
+        "body": "Mungkin ada yang diam-diam hilang."
+      },
+      {
+        "kind": "body",
+        "title": "Kita semua pernah begitu",
+        "body": "Niatnya cuma sebentar. Ternyata sudah tengah malam. Tanpa sadar, hari jadi bulan, bulan jadi tahun."
+      },
+      {
+        "kind": "verse",
+        "title": "Dua nikmat yang sering terlupa",
+        "body": "\"Ada dua nikmat yang membuat banyak manusia merugi karenanya: kesehatan dan waktu luang.\"",
+        "arabic": "نِعْمَتَانِ مَغْبُونٌ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ: الصِّحَّةُ وَالْفَرَاغُ",
+        "source": "HR. Bukhari no. 6412"
+      },
+      {
+        "kind": "body",
+        "title": "Coba hitung pelan-pelan",
+        "body": "Dari 24 jam: berapa jam untuk dunia? Berapa jam untuk orang tersayang? Berapa jam untuk bersenang-senang?"
+      },
+      {
+        "kind": "body",
+        "title": "Lalu satu pertanyaan lagi",
+        "body": "Berapa jam untuk bekal pulang kepada Allah?"
+      },
+      {
+        "kind": "body",
+        "title": "Mulai dari yang kecil",
+        "body": "Hari ini, sebelum membuka ponsel, sisihkan 5 menit. Baca satu halaman Al-Qur'an, atau berdzikir dengan tenang."
+      },
+      {
+        "kind": "cta",
+        "title": "Selagi masih sehat dan lapang",
+        "body": "Mari kita jaga waktu yang tersisa, dan serahkan semuanya kepada Allah."
+      }
+    ],
+    "caption": "Niatnya cuma buka ponsel sebentar. Tahu-tahu sudah tengah malam. Kalau kamu pernah merasakannya, kamu tidak sendirian. Kita semua pernah.\n\nRasulullah ﷺ bersabda, \"Ada dua nikmat yang membuat banyak manusia merugi karenanya: kesehatan dan waktu luang.\" (HR. Bukhari no. 6412)\n\nCoba hitung pelan-pelan, tanpa menyalahkan diri. Dari 24 jam yang Allah titipkan, berapa jam untuk dunia, untuk orang tersayang, dan berapa jam untuk bekal pulang kepada Allah? Mulai dari lima menit saja hari ini.\n\nSemoga Allah memberkahi sisa waktu kita. Mari kita serahkan semuanya kepada Allah, dan memohon agar Allah menolong kita menjaga waktu.",
+    "hashtags": [
+      "renunganislam",
+      "nasihatislam",
+      "pengingatdiri",
+      "hijrah",
+      "muslimah",
+      "waktuluang",
+      "manajemenwaktu",
+      "haditsshahih",
+      "haditsbukhari",
+      "nikmatallah",
+      "bekalakhirat",
+      "selfreminder",
+      "kajianislam",
+      "dakwahislam"
+    ],
+    "shortTitle": "Waktu Cepat Berlalu? Dua Nikmat yang Sering Terlupa (HR. Bukhari)",
+    "voice": "male"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "Syariat: HR. Bukhari no. 6412 dari Ibnu Abbas shahih dan masyhur; teks Arab dan terjemahannya sesuai. Tidak ada huruf Arab atau transliterasi di narasi, tidak ada visualisasi, tidak ada tafsir karangan sendiri, dan tidak ada kata 'Dia'.",
+      "Catatan pemilik tentang 'dekat dengan ajal' sudah dilunakkan dengan baik menjadi 'bekal pulang kepada Allah', jadi tidak menakut-nakuti.",
+      "Hook: kalimat pertama 9 kata, seluruh hook 14 kata. Hook menyebut perasaan penonton dan memberi alasan untuk terus menonton ('ada yang diam-diam hilang').",
+      "Alur lengkap, validasinya hangat, dan ajakan penutupnya lembut tanpa meminta simpan, kirim, like, atau follow. Caption juga bersih. Perkiraan durasi sekitar 79 detik (110 kata).",
+      "Opsional (hook): frasa 'hidup begitu-begitu saja' sedikit lain dari tema waktu terbuang. Bisa diganti 'Merasa waktu habis, tapi tak tahu ke mana perginya?'",
+      "Opsional (beat ayat): teks layar 'sering terlupa' bisa diganti 'sering membuat merugi' supaya lebih dekat ke makna maghbun.",
+      "Opsional (beat ayat, narasi): tambahkan 'shallallahu alaihi wa sallam' setelah 'Rasulullah' sebagai adab.",
+      "Suara pria sudah cocok untuk nada renungan ini. Suara wanita juga bisa dicoba untuk konten berikutnya karena penontonnya kebanyakan muslimah."
+    ]
+  }
+}

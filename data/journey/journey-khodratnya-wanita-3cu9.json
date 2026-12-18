@@ -1,0 +1,175 @@
+{
+  "id": "journey-khodratnya-wanita-3cu9",
+  "status": "needs_script_approval",
+  "created": "2026-12-18T12:09:03.681Z",
+  "updated": "2026-12-18T12:23:33.146879Z",
+  "idea": {
+    "theme": "khodratnya wanita",
+    "feeling": "seharusnya wanita itu menutup aurat, menjaga pakaian dan tingkah lakunya. bukan…",
+    "angle": "",
+    "evidence": "",
+    "ownerNotes": "seharusnya wanita itu menutup aurat, menjaga pakaian dan tingkah lakunya. bukan malah berjoget joget dan berbusana terbuka mengundang perhatian"
+  },
+  "log": [
+    {
+      "time": "2026-12-18T12:09:03.681Z",
+      "by": "pemilik",
+      "message": "Ide: seharusnya wanita itu menutup aurat, menjaga pakaian dan tingkah lakunya. bukan…"
+    },
+    {
+      "time": "2026-12-18T12:09:03.682Z",
+      "by": "pemilik",
+      "message": "Ide dari pemilik; langsung ditulis"
+    },
+    {
+      "time": "2026-12-18T12:09:04.788Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-18T12:10:17.909Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-18T12:23:33.146879Z",
+      "by": "pemilik",
+      "message": "Nama kitab/perawi tidak lagi dibacakan; sumber tampil di layar"
+    }
+  ],
+  "note": "Naskah siap diperiksa",
+  "script": {
+    "title": "Kodrat Wanita: Terlalu Berharga untuk Jadi Tontonan (QS. Al-Ahzab: 59)",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Capek ingin dilihat, tapi hati makin kosong? Ini untukmu.",
+        "onScreen": "Capek cari perhatian, tapi hati makin kosong?"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Wajar kok, ingin dianggap cantik, ingin diperhatikan. Apalagi saat yang berjoget dan tampil terbuka, justru ramai dipuji. Tapi setelah layar mati, kenapa hati terasa sepi?",
+        "onScreen": "Ramai dipuji, tapi sepi setelah layar mati"
+      },
+      {
+        "kind": "story",
+        "narration": "Padahal, kamu terlalu berharga untuk dijadikan tontonan.",
+        "onScreen": "Kamu terlalu berharga untuk dijadikan tontonan."
+      },
+      {
+        "kind": "verse",
+        "narration": "Allah memerintahkan perempuan beriman mengulurkan jilbabnya, agar mudah dikenali, dan tidak diganggu. Dan Allah Maha Pengampun, Maha Penyayang.",
+        "onScreen": "Agar mudah dikenali, dan tidak diganggu",
+        "arabic": "يَا أَيُّهَا النَّبِيُّ قُلْ لِأَزْوَاجِكَ وَبَنَاتِكَ وَنِسَاءِ الْمُؤْمِنِينَ يُدْنِينَ عَلَيْهِنَّ مِنْ جَلَابِيبِهِنَّ ۚ ذَٰلِكَ أَدْنَىٰ أَنْ يُعْرَفْنَ فَلَا يُؤْذَيْنَ ۗ وَكَانَ اللَّهُ غَفُورًا رَحِيمًا",
+        "source": "QS. Al-Ahzab: 59"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Jilbab itu tanda kehormatan. Dari jauh orang sudah tahu, ini perempuan beriman, jangan diganggu. Jadi menutup aurat bukan mengekang, tapi cara Allah menjagamu.",
+        "onScreen": "Menutup aurat bukan mengekang, tapi cara Allah menjagamu",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Ahzab: 59"
+      },
+      {
+        "kind": "step",
+        "narration": "Satu langkah hari ini. Sebelum memposting, tanyakan, ini untuk siapa? Lalu berdoa, ya Allah, aku memohon petunjuk, takwa, penjagaan diri, dan kecukupan.",
+        "onScreen": "Sebelum posting, tanya hatimu: ini untuk siapa?",
+        "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى",
+        "source": "HR. Muslim no. 2721"
+      },
+      {
+        "kind": "cta",
+        "narration": "Mari kembali kepada Allah, pelan-pelan saja. Allah paling tahu cara memuliakanmu.",
+        "onScreen": "Pelan-pelan kembali. Allah paling tahu cara memuliakanmu."
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Wahai Nabi, katakanlah kepada istri-istrimu, anak-anak perempuanmu, dan istri-istri orang mukmin, hendaklah mereka mengulurkan jilbabnya ke seluruh tubuh mereka. Yang demikian itu agar mereka lebih mudah dikenali, sehingga mereka tidak diganggu. Dan Allah Maha Pengampun, Maha Penyayang.",
+        "source": "QS. Al-Ahzab: 59 (penjelasan: Tafsir Ibnu Katsir)"
+      },
+      {
+        "text": "Allahumma innī as'alukal hudā wat-tuqā wal-'afāfa wal-ghinā — Ya Allah, aku memohon kepada-Mu petunjuk, ketakwaan, penjagaan diri, dan kecukupan.",
+        "source": "HR. Muslim no. 2721"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Capek cari perhatian, tapi hati makin kosong?",
+        "body": "Renungan untuk muslimah yang lelah ingin dilihat."
+      },
+      {
+        "kind": "body",
+        "title": "Itu manusiawi",
+        "body": "Ingin dianggap cantik dan diperhatikan itu wajar. Apalagi saat yang berjoget dan tampil terbuka justru ramai dipuji. Tapi setelah layar mati, kenapa hati terasa sepi?"
+      },
+      {
+        "kind": "body",
+        "title": "Pelan-pelan, ingat ini",
+        "body": "Kamu terlalu berharga untuk dijadikan tontonan."
+      },
+      {
+        "kind": "verse",
+        "title": "Allah menjagamu",
+        "body": "\"…hendaklah mereka mengulurkan jilbabnya. Yang demikian itu agar mereka lebih mudah dikenali, sehingga tidak diganggu. Dan Allah Maha Pengampun, Maha Penyayang.\"",
+        "arabic": "ذَٰلِكَ أَدْنَىٰ أَنْ يُعْرَفْنَ فَلَا يُؤْذَيْنَ ۗ وَكَانَ اللَّهُ غَفُورًا رَحِيمًا",
+        "source": "QS. Al-Ahzab: 59"
+      },
+      {
+        "kind": "body",
+        "title": "Bukan mengekang",
+        "body": "Ibnu Katsir menjelaskan, jilbab menjadi tanda kehormatan perempuan beriman. Menutup aurat dan menjaga sikap bukan untuk membatasimu, tapi cara Allah menjaga dan memuliakanmu."
+      },
+      {
+        "kind": "body",
+        "title": "Tidak ada kata terlambat",
+        "body": "Ayat ini ditutup dengan \"Allah Maha Pengampun, Maha Penyayang\". Siapa pun kamu kemarin, pintu Allah tetap terbuka hari ini."
+      },
+      {
+        "kind": "body",
+        "title": "Satu langkah hari ini",
+        "body": "Sebelum memposting, tanya hatimu: ini untuk siapa? Lalu berdoa: \"Ya Allah, aku memohon petunjuk, ketakwaan, penjagaan diri, dan kecukupan.\"",
+        "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى",
+        "source": "HR. Muslim no. 2721"
+      },
+      {
+        "kind": "cta",
+        "title": "Pelan-pelan kembali",
+        "body": "Mari kembali kepada Allah, pelan-pelan saja. Allah paling tahu cara memuliakanmu."
+      }
+    ],
+    "caption": "Ingin dilihat, ingin dipuji, ingin dianggap cantik. Itu manusiawi, kok. Tapi kadang, setelah semua tepuk tangan itu, hati justru terasa makin kosong.\n\nAllah berfirman dalam QS. Al-Ahzab: 59 agar perempuan beriman mengulurkan jilbabnya, \"agar mereka lebih mudah dikenali, sehingga tidak diganggu.\" Ibnu Katsir menjelaskan, itu tanda kehormatan. Menutup aurat dan menjaga sikap bukan untuk mengekangmu, tapi cara Allah menjagamu. Kamu terlalu berharga untuk dijadikan tontonan.\n\nAyat itu ditutup dengan \"Allah Maha Pengampun, Maha Penyayang\". Tidak ada kata terlambat. Mulai dari satu langkah kecil, lalu berdoa seperti yang diajarkan Rasulullah ﷺ (HR. Muslim no. 2721): \"Ya Allah, aku memohon petunjuk, ketakwaan, penjagaan diri, dan kecukupan.\"\n\nMari kembali kepada Allah, pelan-pelan saja, dan serahkan hatimu kepada Allah yang paling tahu cara memuliakanmu.",
+    "hashtags": [
+      "muslimah",
+      "hijrah",
+      "renunganislam",
+      "menutupaurat",
+      "hijab",
+      "jilbab",
+      "muslimahindonesia",
+      "pengingatdiri",
+      "hijrahmuslimah",
+      "nasihatislami",
+      "quranquotes",
+      "alahzab59",
+      "selflovemuslimah",
+      "tasniejourney"
+    ],
+    "shortTitle": "Capek Cari Perhatian? Kamu Terlalu Berharga untuk Jadi Tontonan #muslimah",
+    "voice": "female"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 7,
+    "notes": [
+      "Hook (teks layar) & slide cover: frasa 'cari perhatian' terdengar seperti cap negatif ('caper'), jadi penonton bisa merasa dituduh. Samakan dengan narasinya: 'Capek ingin dilihat, tapi hati makin kosong?'",
+      "Hook (narasi): 'Ini untukmu' kurang memberi alasan untuk terus menonton. Saran: 'Capek ingin dilihat, tapi hati makin kosong? Ada yang Allah ingin kamu tahu.' (tetap ≤16 kata).",
+      "Beat 5 (tafsir): pisahkan dengan jelas mana penjelasan Ibnu Katsir dan mana renungan kita. Saran: 'Ibnu Katsir menjelaskan, jilbab membuat perempuan beriman dikenali sebagai perempuan terhormat. Jadi menutup aurat bukan mengekang. Itu cara Allah menjagamu.' Lakukan hal yang sama di slide 5 dan caption.",
+      "Beat 2 (feeling): kalimat 'yang berjoget dan tampil terbuka' sebaiknya tetap tanpa nada mengejek. Boleh ditambah validasi 'perasaan ini manusiawi, siapa pun bisa merasakannya' supaya penonton tidak merasa jadi sasaran.",
+      "Beat 3 berlabel 'story' tapi hanya satu kalimat penegasan. Tidak masalah, tapi beri jeda visual yang cukup supaya kalimat utama ini terasa.",
+      "Visual: pakai alam, cahaya, kain/kerudung tanpa sosok, dan teks saja. Hindari menampilkan tubuh perempuan atau orang berjoget, walaupun sebagai contoh yang tidak baik.",
+      "Suara female cocok dengan materi dan penonton muslimah."
+    ]
+  }
+}

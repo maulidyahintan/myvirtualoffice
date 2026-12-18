@@ -1,0 +1,189 @@
+{
+  "id": "journey-saudara-saja-bisa-iri-dan-dengki-sama-ki-14zb",
+  "status": "needs_script_approval",
+  "created": "2026-12-18T12:07:20.183Z",
+  "updated": "2026-12-18T12:09:37.839Z",
+  "idea": {
+    "theme": "saudara saja bisa iri dan dengki sama kita",
+    "feeling": "teladani dari kusah nabi yusuf yang dimasukkan sumur oleh saudaranya karena iri…",
+    "angle": "",
+    "evidence": "",
+    "ownerNotes": "teladani dari kusah nabi yusuf yang dimasukkan sumur oleh saudaranya karena iri dan dengki"
+  },
+  "log": [
+    {
+      "time": "2026-12-18T12:07:20.183Z",
+      "by": "pemilik",
+      "message": "Ide: teladani dari kusah nabi yusuf yang dimasukkan sumur oleh saudaranya karena iri…"
+    },
+    {
+      "time": "2026-12-18T12:07:20.185Z",
+      "by": "pemilik",
+      "message": "Ide dari pemilik; langsung ditulis"
+    },
+    {
+      "time": "2026-12-18T12:07:21.315Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-18T12:08:34.749Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-18T12:09:37.839Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    }
+  ],
+  "note": "Naskah siap diperiksa",
+  "script": {
+    "title": "Disakiti Saudara Karena Iri: Belajar dari Kisah Nabi Yusuf di Dasar Sumur",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Disakiti saudara sendiri karena iri? Kisah ini untukmu.",
+        "onScreen": "Disakiti saudara sendiri karena iri? Kisah ini untukmu"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Sakitnya beda, ya. Bukan orang asing, tapi keluarga sendiri. Kamu tidak berlebihan, Nabi Yusuf pun pernah merasakannya.",
+        "onScreen": "Luka dari keluarga sendiri memang paling dalam"
+      },
+      {
+        "kind": "story",
+        "narration": "Saudara-saudaranya iri, karena merasa ayah mereka lebih menyayangi Yusuf. Lalu mereka membawanya pergi, dan memasukkannya ke dalam sumur.",
+        "onScreen": "Karena iri, saudara Yusuf memasukkannya ke dalam sumur",
+        "source": "QS. Yusuf: 8–15"
+      },
+      {
+        "kind": "verse",
+        "narration": "Tapi di dasar sumur yang gelap itu, Allah mewahyukan kepadanya, kelak kamu akan menceritakan perbuatan mereka ini, sedang mereka tidak menyadarinya.",
+        "onScreen": "Di dasar sumur pun, Allah bersama Yusuf",
+        "arabic": "فَلَمَّا ذَهَبُوا بِهِ وَأَجْمَعُوا أَنْ يَجْعَلُوهُ فِي غَيَابَتِ الْجُبِّ ۚ وَأَوْحَيْنَا إِلَيْهِ لَتُنَبِّئَنَّهُمْ بِأَمْرِهِمْ هَٰذَا وَهُمْ لَا يَشْعُرُونَ",
+        "source": "QS. Yusuf: 15"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Sumur itu bukan akhir kisahnya. Allah menjadikannya jalan menuju kemuliaan. Bertahun-tahun kemudian, Yusuf justru memaafkan mereka. Dan ingat, iri mereka tidak bisa mengubah apa yang Allah tetapkan untukmu.",
+        "onScreen": "Iri mereka tak bisa mengubah apa yang Allah tetapkan untukmu",
+        "source": "QS. Yusuf: 92; HR. Tirmidzi no. 2516"
+      },
+      {
+        "kind": "step",
+        "narration": "Hari ini, jangan balas dengki dengan dengki. Ucapkan seperti Nabi Ya'qub, Allah sajalah tempat memohon pertolongan, atas apa yang kalian ceritakan.",
+        "onScreen": "Jangan balas dengki. Allah sajalah tempat memohon pertolongan.",
+        "arabic": "وَاللَّهُ الْمُسْتَعَانُ عَلَىٰ مَا تَصِفُونَ",
+        "source": "QS. Yusuf: 18"
+      },
+      {
+        "kind": "cta",
+        "narration": "Mari serahkan luka ini kepada Allah. Allah melihat semuanya, dan Allah sebaik-baik penolong.",
+        "onScreen": "Serahkan lukamu kepada Allah, sebaik-baik penolong"
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Ketika mereka berkata, 'Sesungguhnya Yusuf dan saudaranya lebih dicintai ayah kita daripada kita, padahal kita ini satu golongan yang kuat.'",
+        "source": "QS. Yusuf: 8"
+      },
+      {
+        "text": "Maka ketika mereka membawanya dan sepakat memasukkannya ke dasar sumur, Kami wahyukan kepadanya, 'Engkau kelak pasti akan menceritakan perbuatan mereka ini kepada mereka, sedang mereka tidak menyadari.' (Menurut Ibnu Katsir, wahyu ini Allah turunkan untuk menghibur dan menguatkan hati Yusuf saat berada di dalam sumur.)",
+        "source": "QS. Yusuf: 15; Tafsir Ibnu Katsir"
+      },
+      {
+        "text": "Ya'qub berkata, '...Maka kesabaran yang baik itulah (kesabaranku). Dan Allah sajalah tempat memohon pertolongan terhadap apa yang kamu ceritakan.'",
+        "source": "QS. Yusuf: 18"
+      },
+      {
+        "text": "Yusuf berkata, 'Pada hari ini tidak ada cercaan terhadap kamu, mudah-mudahan Allah mengampuni kamu.'",
+        "source": "QS. Yusuf: 92"
+      },
+      {
+        "text": "Dari Ibnu Abbas, Rasulullah ﷺ bersabda: '...Ketahuilah, seandainya seluruh umat berkumpul untuk memberi manfaat kepadamu, mereka tidak akan bisa memberi manfaat kecuali dengan sesuatu yang telah Allah tetapkan untukmu. Dan seandainya mereka berkumpul untuk mencelakakanmu, mereka tidak akan bisa mencelakakanmu kecuali dengan sesuatu yang telah Allah tetapkan atasmu...' (Tirmidzi: hasan shahih)",
+        "source": "HR. Tirmidzi no. 2516"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Disakiti saudara sendiri karena iri?",
+        "body": "Kamu tidak sendirian. Nabi Yusuf pun pernah merasakannya."
+      },
+      {
+        "kind": "body",
+        "title": "Lukanya memang beda",
+        "body": "Bukan orang asing yang menyakiti, tapi keluarga sendiri. Wajar kalau rasanya lebih dalam. Kamu tidak berlebihan."
+      },
+      {
+        "kind": "body",
+        "title": "Kisah Nabi Yusuf",
+        "body": "Saudara-saudaranya iri karena merasa ayah mereka lebih menyayangi Yusuf. Mereka membawanya pergi, lalu memasukkannya ke dalam sumur.",
+        "source": "QS. Yusuf: 8–15"
+      },
+      {
+        "kind": "verse",
+        "title": "Di dasar sumur pun, Allah bersamanya",
+        "body": "\"...Kami wahyukan kepadanya, 'Engkau kelak pasti akan menceritakan perbuatan mereka ini kepada mereka, sedang mereka tidak menyadari.'\"",
+        "arabic": "فَلَمَّا ذَهَبُوا بِهِ وَأَجْمَعُوا أَنْ يَجْعَلُوهُ فِي غَيَابَتِ الْجُبِّ ۚ وَأَوْحَيْنَا إِلَيْهِ لَتُنَبِّئَنَّهُمْ بِأَمْرِهِمْ هَٰذَا وَهُمْ لَا يَشْعُرُونَ",
+        "source": "QS. Yusuf: 15"
+      },
+      {
+        "kind": "body",
+        "title": "Sumur itu bukan akhir",
+        "body": "Allah menjadikan sumur itu jalan menuju kemuliaan. Bertahun-tahun kemudian, Yusuf justru memaafkan saudara-saudaranya.",
+        "source": "QS. Yusuf: 92"
+      },
+      {
+        "kind": "body",
+        "body": "Iri mereka tidak bisa mengubah apa yang Allah tetapkan untukmu.",
+        "source": "HR. Tirmidzi no. 2516"
+      },
+      {
+        "kind": "verse",
+        "title": "Langkah kecil hari ini",
+        "body": "Jangan balas dengki dengan dengki. Ucapkan seperti Nabi Ya'qub: \"Dan Allah sajalah tempat memohon pertolongan atas apa yang kamu ceritakan.\"",
+        "arabic": "وَاللَّهُ الْمُسْتَعَانُ عَلَىٰ مَا تَصِفُونَ",
+        "source": "QS. Yusuf: 18"
+      },
+      {
+        "kind": "cta",
+        "body": "Mari serahkan luka ini kepada Allah. Allah melihat semuanya, dan Allah sebaik-baik penolong."
+      }
+    ],
+    "caption": "Ada luka yang lebih sakit dari luka biasa, yaitu disakiti saudara sendiri karena iri. Kalau kamu sedang merasakannya, kamu tidak berlebihan.\n\nNabi Yusuf pun pernah merasakannya. Saudara-saudaranya iri karena merasa ayah mereka lebih menyayangi Yusuf (QS. Yusuf: 8), lalu mereka memasukkannya ke dalam sumur. Tapi di dasar sumur itu, Allah meneguhkan hatinya: kelak ia akan menceritakan perbuatan mereka, sedang mereka tidak menyadarinya (QS. Yusuf: 15).\n\nSumur itu bukan akhir kisahnya. Allah mengangkat derajat Yusuf, dan bertahun-tahun kemudian Yusuf justru memaafkan mereka (QS. Yusuf: 92). Iri orang lain tidak bisa mengubah apa yang Allah tetapkan untukmu (HR. Tirmidzi no. 2516).\n\nHari ini, jangan balas dengki dengan dengki. Ucapkan seperti Nabi Ya'qub, \"Wallahul musta'an\", hanya Allah tempat memohon pertolongan (QS. Yusuf: 18). Mari serahkan luka ini kepada Allah, dan biarkan Allah yang menolong hatimu.",
+    "hashtags": [
+      "kisahnabiyusuf",
+      "nabiyusuf",
+      "iridengki",
+      "dengki",
+      "hasad",
+      "saudara",
+      "keluarga",
+      "renunganislami",
+      "pengingatdiri",
+      "muslimah",
+      "sabar",
+      "tawakal",
+      "kisahnabi",
+      "quotesislami",
+      "kisahquran"
+    ],
+    "shortTitle": "Disakiti Saudara Karena Iri? Belajar dari Kisah Nabi Yusuf di Sumur",
+    "voice": "female"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "Syariat: QS. Yusuf: 8, 15, 18, dan 92 sesuai teks dan maknanya. Teks Arab QS. Yusuf: 15 dan potongan ayat 18 benar. Hadits HR. Tirmidzi no. 2516 (hadits Ibnu Abbas, dinilai hasan shahih oleh Tirmidzi) masyhur dan sesuai. Narasi bebas huruf Arab dan transliterasi. Tidak ada visualisasi Nabi.",
+      "Beat feeling ke-2 dan slide 5: kalimat 'Allah menjadikannya jalan menuju kemuliaan' sebaiknya diberi sumber QS. Yusuf: 21 (Allah memberi Yusuf kedudukan di negeri itu). Sekarang sumbernya hanya QS. Yusuf: 92, padahal ayat itu tentang memaafkan.",
+      "Beat step (opsional): frasa 'atas apa yang kalian ceritakan' terasa janggal kalau langsung ditujukan ke penonton. Saran: 'Ucapkan seperti Nabi Ya'qub ketika hatinya terluka: Allah sajalah tempat memohon pertolongan.' Sumbernya tetap QS. Yusuf: 18.",
+      "Slide 6 belum punya judul. Tambahkan judul singkat, misalnya 'Yang Allah tetapkan tetap milikmu', supaya kalimat yang layak di-screenshot itu tampil sebagai kartu kutipan yang utuh.",
+      "Hook sudah kuat: 8 kata, menyebut keadaan penonton, dan langsung memberi alasan untuk terus menonton. Validasi 'Kamu tidak berlebihan' tepat. Ajakan penutup lembut dan tidak meminta share atau like. Suara perempuan cocok dengan materinya.",
+      "Durasi: narasi sekitar 140 kata. Kalau AI membacanya pelan, durasinya bisa mendekati atau melewati 90 detik. Kalau perlu, persingkat beat feeling ke-2, misalnya hapus 'Dan ingat,'."
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "id": "journey-asbabun-nuzul-surat-al-fajr-eq8g",
-  "status": "needs_review",
+  "status": "ready",
   "created": "2026-12-16T13:38:32.656Z",
-  "updated": "2026-12-17T10:03:35.285Z",
+  "updated": "2026-12-17T10:36:39.565Z",
   "idea": {
     "theme": "asbabun nuzul surat al fajr",
     "feeling": "dunia ini hanya tempat sementara, nanti kita akan kembali kepadaNya. tambahin perasaan capeknya dunia, masalah masalah yang ada di dunia, tapi ketika kita bener benar melakukan kebaikan dan ibadah sesuai pedoman al Quran, maka kita akan kembali dengan bahagia. Kalau kita lali ? capek dunia siksaan akhirat.",
@@ -134,9 +134,23 @@
       "time": "2026-12-17T10:03:35.285Z",
       "by": "video-creator",
       "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-17T10:35:37.094Z",
+      "by": "pemilik",
+      "message": "Disetujui; tayang di YouTube 2026-12-18 16:00. Platform lain diposting manual kapan saja lalu dicentang"
+    },
+    {
+      "time": "2026-12-17T10:36:14.470Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-18T09:00:00.000Z: https://www.youtube.com/shorts/rWczzD-uCiI"
+    },
+    {
+      "time": "2026-12-17T10:36:39.565Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
     }
   ],
-  "note": "Reel & carousel siap ditonton",
   "script": {
     "title": "Al-Fajr 27–30: Panggilan Lembut untuk Jiwa yang Lelah",
     "beats": [
@@ -355,5 +369,29 @@
       "slide-08.jpg"
     ],
     "carouselZip": "carousel.zip"
+  },
+  "scheduledFor": "2026-12-18T16:00",
+  "posted": {
+    "youtube": {
+      "at": "2026-12-17T10:36:14.470Z",
+      "url": "https://www.youtube.com/shorts/rWczzD-uCiI"
+    }
+  },
+  "drive": {
+    "folderId": "1GAOisBo-kzk_ZKL0SKwFKmVWoue_HSBt",
+    "url": "https://drive.google.com/drive/folders/1GAOisBo-kzk_ZKL0SKwFKmVWoue_HSBt",
+    "uploadedAt": "2026-12-17T10:36:39.564Z",
+    "files": {
+      "reel.mp4": "1_Hh9-W3m892kmr3yDfkSIFQ3KeAvnYtR",
+      "slide-01.jpg": "1JatHe1nfh7qjTiEGKY2MtuvyNdOw32Kg",
+      "slide-02.jpg": "1QYS-rJ3WdbquWeJTHV9IEAVUr4Dwmge2",
+      "slide-03.jpg": "1IExDTWGivi7RaM8LoaLeksm1itF392g4",
+      "slide-04.jpg": "1td8yAgRYWpqVvCqoUzCkLcu4ij-dvkhh",
+      "slide-05.jpg": "1ZNzV14RQ-JEvVmpfjPEEws6d3Tf3_aYF",
+      "slide-06.jpg": "1V9Nrd8g4ByyeceBCyVKO8V3fIUwyAxC1",
+      "slide-07.jpg": "13exwv8-tnfmWs3XJMltKbFVKOhDAG527",
+      "slide-08.jpg": "1DBxCO8kq47t41Dt1nys6cUXpCCqdrEnB",
+      "caption.txt": "1CDKOSRkihp5lOd7tbVU3uWk61Ee16jB2"
+    }
   }
 }

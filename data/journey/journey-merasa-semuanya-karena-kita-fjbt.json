@@ -1,0 +1,207 @@
+{
+  "id": "journey-merasa-semuanya-karena-kita-fjbt",
+  "status": "failed",
+  "created": "2026-12-18T08:34:35.033Z",
+  "updated": "2026-12-18T08:45:38.902Z",
+  "idea": {
+    "theme": "merasa semuanya karena kita",
+    "feeling": "kadang kita suka ngerasa, semua yg terjadi karena usaha kita. kalau kita ga ada…",
+    "angle": "",
+    "evidence": "",
+    "ownerNotes": "kadang kita suka ngerasa, semua yg terjadi karena usaha kita. kalau kita ga ada coba gimana ? padahal itu semua karena allah. mau kita jungkir balik klo allah ga ridha, ya kita ga bisa apa apa. inget semua titipan"
+  },
+  "log": [
+    {
+      "time": "2026-12-18T08:34:35.033Z",
+      "by": "pemilik",
+      "message": "Ide: kadang kita suka ngerasa, semua yg terjadi karena usaha kita. kalau kita ga ada…"
+    },
+    {
+      "time": "2026-12-18T08:34:35.033Z",
+      "by": "pemilik",
+      "message": "Ide dari pemilik; langsung ditulis"
+    },
+    {
+      "time": "2026-12-18T08:34:35.895Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-18T08:35:52.826Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-18T08:36:39.807Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-18T08:44:58.236Z",
+      "by": "pemilik",
+      "message": "Minta revisi: gimna klo ditambahin, gimana kalau kamu sombong dan ngerasa semua karenamu, allah murka dan cabut semuanya ? apa setelah"
+    },
+    {
+      "time": "2026-12-18T08:44:58.923Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-18T08:45:38.902Z",
+      "by": "journey-tulis",
+      "message": "Agen journey-reviewer tidak mengembalikan JSON: You've hit your session limit · resets 6:10pm (Asia/Jakarta)"
+    }
+  ],
+  "note": "Agen journey-reviewer tidak mengembalikan JSON: You've hit your session limit · resets 6:10pm (Asia/Jakarta)",
+  "script": {
+    "title": "Merasa Semuanya Karena Kita: Pengingat dari Pemilik Dua Kebun (QS. Al-Kahfi: 39 & 42)",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Pernah merasa, kalau bukan kamu, semuanya berantakan? Ada ayat yang meringankan bahumu.",
+        "onScreen": "Merasa semuanya berantakan kalau bukan kamu?"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Wajar kok. Kamu sudah berusaha keras. Tapi diam-diam, hati mulai berbisik, semua ini karena aku.",
+        "onScreen": "Diam-diam hati berbisik: \"semua ini karena aku.\""
+      },
+      {
+        "kind": "story",
+        "narration": "Di surat Al-Kahfi, ada pemilik dua kebun, yang yakin kebunnya tak akan binasa. Sahabatnya mengingatkan:",
+        "onScreen": "Pemilik dua kebun yang yakin kebunnya tak akan binasa"
+      },
+      {
+        "kind": "verse",
+        "narration": "Mengapa saat memasuki kebunmu, kamu tidak berkata, inilah yang Allah kehendaki, tidak ada kekuatan kecuali dengan pertolongan Allah.",
+        "onScreen": "Tidak ada kekuatan kecuali dengan pertolongan Allah",
+        "arabic": "وَلَوْلَآ إِذْ دَخَلْتَ جَنَّتَكَ قُلْتَ مَا شَآءَ ٱللَّهُ لَا قُوَّةَ إِلَّا بِٱللَّهِ",
+        "source": "QS. Al-Kahfi: 39"
+      },
+      {
+        "kind": "story",
+        "narration": "Lalu kebun itu dibinasakan. Ia hanya bisa membolak-balikkan tangannya, menyesali semuanya.",
+        "onScreen": "Kebunnya hancur. Ia hanya bisa menyesal.",
+        "source": "QS. Al-Kahfi: 42"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Kalau Allah mencabut semuanya, karena hati kita mulai sombong, masih bisakah kita bilang, semua ini karena aku?",
+        "onScreen": "Kalau Allah mencabut semuanya, masih bisa bilang \"semua karena aku\"?"
+      },
+      {
+        "kind": "step",
+        "narration": "Hari ini, setiap melihat hasil kerjamu, ucapkan pelan kalimat dari ayat tadi.",
+        "onScreen": "Hari ini ucapkan: Masya Allah, la quwwata illa billah"
+      },
+      {
+        "kind": "cta",
+        "narration": "Mari kita titipkan semuanya kembali kepada Allah, agar hati lebih tenang.",
+        "onScreen": "Titipkan semuanya kembali kepada Allah"
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Dan mengapa ketika engkau memasuki kebunmu tidak mengucapkan, \"Masya Allah, la quwwata illa billah\" (Sungguh, atas kehendak Allah, tidak ada kekuatan kecuali dengan pertolongan Allah).",
+        "source": "QS. Al-Kahfi: 39"
+      },
+      {
+        "text": "Dan harta kekayaannya dibinasakan, lalu dia membolak-balikkan kedua telapak tangannya (tanda menyesal) terhadap apa yang telah dia belanjakan untuk itu, sedang pohon anggur roboh bersama penyangganya, lalu dia berkata, \"Betapa sekiranya dahulu aku tidak mempersekutukan Tuhanku dengan sesuatu pun.\"",
+        "source": "QS. Al-Kahfi: 42"
+      },
+      {
+        "text": "Dan segala nikmat yang ada padamu, maka dari Allah-lah datangnya.",
+        "source": "QS. An-Nahl: 53"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Merasa semuanya berantakan kalau bukan kamu?",
+        "body": "Ada ayat yang meringankan bahumu."
+      },
+      {
+        "kind": "body",
+        "title": "Wajar, kok",
+        "body": "Kamu sudah berusaha keras, menjaga banyak hal sekaligus. Tapi pelan-pelan hati berbisik, \"Semua ini karena aku. Kalau aku nggak ada, gimana coba?\""
+      },
+      {
+        "kind": "body",
+        "title": "Kisah pemilik dua kebun",
+        "body": "Di surat Al-Kahfi, ada lelaki dengan dua kebun yang subur. Ia yakin kebunnya tidak akan pernah binasa. Sahabatnya lalu mengingatkannya dengan sebuah kalimat."
+      },
+      {
+        "kind": "verse",
+        "title": "QS. Al-Kahfi: 39",
+        "body": "\"Mengapa ketika memasuki kebunmu, kamu tidak berkata: inilah yang Allah kehendaki, tidak ada kekuatan kecuali dengan pertolongan Allah.\"",
+        "arabic": "وَلَوْلَآ إِذْ دَخَلْتَ جَنَّتَكَ قُلْتَ مَا شَآءَ ٱللَّهُ لَا قُوَّةَ إِلَّا بِٱللَّهِ",
+        "source": "QS. Al-Kahfi: 39"
+      },
+      {
+        "kind": "body",
+        "title": "Lalu kebunnya hancur",
+        "body": "Kebun yang ia banggakan dibinasakan. Ia hanya bisa membolak-balikkan telapak tangannya, menyesali semua yang telah ia keluarkan untuk kebun itu.",
+        "source": "QS. Al-Kahfi: 42"
+      },
+      {
+        "kind": "body",
+        "title": "Coba tanya hatimu",
+        "body": "Kalau Allah mencabut semuanya, karena hati kita mulai sombong, setelah semuanya berantakan, masih bisakah kita bilang \"semua ini karena aku\"?"
+      },
+      {
+        "kind": "body",
+        "title": "Usahamu nyata",
+        "body": "Tapi yang membuatnya berhasil, itu Allah. Kalau Allah tidak menghendaki, sekeras apa pun kita berusaha, kita tidak bisa apa-apa."
+      },
+      {
+        "kind": "body",
+        "title": "Semuanya titipan",
+        "body": "Allah juga mengingatkan, \"Dan segala nikmat yang ada padamu, maka dari Allah-lah datangnya.\" Rumah, pekerjaan, keluarga, kemampuanmu, semuanya titipan Allah.",
+        "source": "QS. An-Nahl: 53"
+      },
+      {
+        "kind": "body",
+        "title": "Langkah kecil hari ini",
+        "body": "Setiap melihat hasil kerjamu, ucapkan pelan: \"Masya Allah, la quwwata illa billah.\" Semoga hatimu terasa lebih ringan, karena Allah yang menjaga semuanya."
+      },
+      {
+        "kind": "cta",
+        "body": "Mari kita titipkan semuanya kembali kepada Allah, agar hati lebih tenang."
+      }
+    ],
+    "caption": "Kadang tanpa sadar kita merasa, semua berjalan karena kita. Kalau kita nggak ada, rumah gimana, kerjaan gimana, semuanya gimana?\n\nUsahamu memang nyata, dan itu berharga. Tapi di surat Al-Kahfi ayat 39, ada pengingat lembut untuk pemilik dua kebun yang subur: ucapkan \"Masya Allah, la quwwata illa billah\", karena semua terjadi atas kehendak Allah, dan tidak ada kekuatan kecuali dengan pertolongan Allah.\n\nLalu di ayat 42, kebun yang ia banggakan itu dibinasakan, dan ia hanya bisa menyesal. Coba tanya hati kita pelan-pelan: kalau Allah mencabut semuanya, masih bisakah kita bilang \"semua ini karena aku\"?\n\nAllah berfirman, \"Dan segala nikmat yang ada padamu, maka dari Allah-lah datangnya\" (QS. An-Nahl: 53). Semua yang kita punya hanya titipan. Dan justru di situ letak ringannya: bukan kita yang memikul segalanya, tapi Allah yang menjaga.\n\nMari kita titipkan semuanya kembali kepada Allah, terus berusaha, lalu berserah dengan tenang.",
+    "hashtags": [
+      "renunganislami",
+      "pengingatdiri",
+      "tawakal",
+      "masyaallah",
+      "masyaallahlaquwwataillabillah",
+      "semuatitipanAllah",
+      "alkahfi",
+      "nasihatislami",
+      "muslimah",
+      "hijrah",
+      "quotesislami",
+      "ketenanganhati",
+      "dakwahislam",
+      "islamindonesia"
+    ],
+    "shortTitle": "Merasa Semua Karena Usahamu? Ingat Ayat Ini (QS. Al-Kahfi: 39)",
+    "voice": "female"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "Syariat: Teks Arab dan makna QS. Al-Kahfi: 39 sudah benar dan sesuai dengan terjemahan yang umum dipakai. Alur kisahnya juga setia pada ayat 32–39: ada dua kebun, pemiliknya yakin kebunnya tak akan binasa (ayat 35), lalu sahabatnya menegur (ayat 37–39). Kutipan QS. An-Nahl: 53 sudah tepat. Tidak ada visualisasi tokoh, tidak ada khilafiyah, dan narasi bebas dari huruf Arab maupun transliterasi. Kalimat 'Masya Allah, la quwwata illa billah' hanya muncul di teks layar dan slide, jadi aman.",
+      "Hook: kalimat pertama 7 kata dan seluruh hook 12 kata. Hook langsung menyebut perasaan penonton dan memberi alasan untuk terus menonton ('ayat yang meringankan bahumu'). Sudut pandangnya kuat: rasa 'semua karena aku' dibingkai sebagai beban yang bisa dilepas, bukan sebagai dosa yang dihakimi.",
+      "Kalimat yang layak di-screenshot: 'Usahamu nyata. Tapi yang membuatnya berhasil, itu Allah.' Kuat, pertahankan.",
+      "Saran kecil di beat 2 (feeling): 'Wajar kok' bisa terbaca seperti membenarkan rasa 'semua karena aku'. Sebaiknya validasinya diarahkan ke lelahnya, misalnya: 'Wajar kok capek. Kamu sudah berusaha keras, menjaga banyak hal sekaligus. Tapi diam-diam, hati mulai berbisik: semua ini karena aku.'",
+      "Saran kecil: catatan pemilik soal 'inget semua titipan' baru muncul di carousel (slide 'Semuanya titipan'). Di reel, 'titipan' hanya tersirat lewat kata 'titipkan' di CTA. Kalau mau, tambahkan satu kalimat pendek di beat 5, misalnya 'Semua yang kamu jaga itu titipan Allah.' Hitung ulang durasinya karena sekarang sudah sekitar 123 kata, kira-kira 88 detik pada kecepatan 1,4 kata/detik, mepet batas 90 detik. Bisa diimbangi dengan memangkas kata di beat lain.",
+      "Beat 5 berlabel kind 'feeling', padahal isinya penjelasan makna ayat. Ini hanya soal label, tidak memengaruhi persetujuan.",
+      "Suara female cocok dengan materinya. CTA sudah lembut, mengajak berserah kepada Allah, tanpa meminta simpan, kirim, like, atau follow. Tidak ada penggunaan 'Dia' untuk Allah di narasi, slide, maupun caption."
+    ]
+  },
+  "feedback": "gimna klo ditambahin, gimana kalau kamu sombong dan ngerasa semua karenamu, allah murka dan cabut semuanya ? apa setelah semuanya berantakan kamu masih bisa bilang semua karnamu ?"
+}

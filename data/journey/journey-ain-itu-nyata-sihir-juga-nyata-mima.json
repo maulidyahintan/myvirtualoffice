@@ -1,8 +1,8 @@
 {
   "id": "journey-ain-itu-nyata-sihir-juga-nyata-mima",
-  "status": "needs_review",
+  "status": "ready",
   "created": "2026-12-17T09:20:19.906Z",
-  "updated": "2026-12-17T10:08:44.865Z",
+  "updated": "2026-12-17T10:36:31.921Z",
   "idea": {
     "theme": "ain itu nyata, sihir juga nyata",
     "feeling": "tau ga ? tidak semua orang berbahagia dengan kebahagiaan kita, begitu juga…",
@@ -100,9 +100,23 @@
       "time": "2026-12-17T10:08:44.865Z",
       "by": "video-creator",
       "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-17T10:35:48.232Z",
+      "by": "pemilik",
+      "message": "Disetujui; tayang di YouTube 2026-12-19 11:00. Platform lain diposting manual kapan saja lalu dicentang"
+    },
+    {
+      "time": "2026-12-17T10:36:08.439Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-19T04:00:00.000Z: https://www.youtube.com/shorts/FHF87dBEUWQ"
+    },
+    {
+      "time": "2026-12-17T10:36:31.921Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (8 file)"
     }
   ],
-  "note": "Reel & carousel siap ditonton",
   "script": {
     "title": "Ain itu nyata: menjaga hati dari hasad dan bisikan setan, hati kita dan hati orang lain (QS. An-Nas: 4–5)",
     "beats": [
@@ -307,5 +321,27 @@
       "slide-06.jpg"
     ],
     "carouselZip": "carousel.zip"
+  },
+  "scheduledFor": "2026-12-19T11:00",
+  "posted": {
+    "youtube": {
+      "at": "2026-12-17T10:36:08.439Z",
+      "url": "https://www.youtube.com/shorts/FHF87dBEUWQ"
+    }
+  },
+  "drive": {
+    "folderId": "1ohrMHyXm4GZPW1Hgw6W7Nt7GCeFZwbDA",
+    "url": "https://drive.google.com/drive/folders/1ohrMHyXm4GZPW1Hgw6W7Nt7GCeFZwbDA",
+    "uploadedAt": "2026-12-17T10:36:31.917Z",
+    "files": {
+      "reel.mp4": "1LSiyOfJgfu92YzjWQkxlcNdkNnK90yEn",
+      "slide-01.jpg": "1_tV_XZPbMY5bgkwz_0STWdiHzQIGhi1o",
+      "slide-02.jpg": "1Jw3mYOfRNjlERNfD5NMK-ul9xrcGKgpS",
+      "slide-03.jpg": "1hDrdqMJUjIIydGFkfgqpQbihWpc-hylv",
+      "slide-04.jpg": "1aCaKgKDFNSg6zT0maFsMzBHpguAkgGDB",
+      "slide-05.jpg": "1cQ5efci9jPLoXnGLH693Wv_OGyRVeAVy",
+      "slide-06.jpg": "1GEeISde5vR2p6Gje1Y8w6pHw3XVXjX2z",
+      "caption.txt": "1OeS7_bOYmEgwcJUluAnuxbuEK8sSf4sa"
+    }
   }
 }

@@ -1,0 +1,186 @@
+{
+  "id": "journey-kalau-tidak-punya-hafalan-apa-yang-kita-49li",
+  "status": "needs_script_approval",
+  "created": "2026-12-18T08:25:49.206Z",
+  "updated": "2026-12-18T12:23:33.146879Z",
+  "idea": {
+    "theme": "kalau tidak punya hafalan, apa yang kita pegang ?",
+    "feeling": "pernah bayangin ga ? kamu tiba-tiba sakit, tidak bisa bergerak, atau tiba tiba…",
+    "angle": "",
+    "evidence": "",
+    "ownerNotes": "pernah bayangin ga ? kamu tiba-tiba sakit, tidak bisa bergerak, atau tiba tiba tidak bisa melihat, atau disuatu tempat misal jatuh ditebing ketika mendaki sendiri. tak ada orang lain, tidak bisa buka gadget, tidak bawa al quran atau gepa gulita. lalu apa yang kita lafalkan ? kalau kita tidak punya hafalan. bagaimana kita merayu allah meminta pertolongan atau menenteramkan hati ini ? kalau pedoman hidup yang hanya satu buku saja kita tak paham isinya."
+  },
+  "log": [
+    {
+      "time": "2026-12-18T08:25:49.206Z",
+      "by": "pemilik",
+      "message": "Ide: pernah bayangin ga ? kamu tiba-tiba sakit, tidak bisa bergerak, atau tiba tiba…"
+    },
+    {
+      "time": "2026-12-18T08:25:49.207Z",
+      "by": "pemilik",
+      "message": "Ide dari pemilik; langsung ditulis"
+    },
+    {
+      "time": "2026-12-18T08:25:49.911Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-18T08:27:07.701Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-18T08:28:12.547Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-18T12:23:33.146879Z",
+      "by": "pemilik",
+      "message": "Nama kitab/perawi tidak lagi dibacakan; sumber tampil di layar"
+    }
+  ],
+  "note": "Naskah siap diperiksa",
+  "script": {
+    "title": "Sendirian dalam Gelap Tanpa Hafalan: Doa Nabi Yunus (QS. Al-Anbiya: 87–88)",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Sendirian dalam gelap, tanpa hafalan, apa yang kamu baca? Ada satu doa untuk saat itu.",
+        "onScreen": "Sendirian dalam gelap, tanpa hafalan. Apa yang kamu baca?"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Bayangkan, kamu sakit, dan tak bisa bergerak. Atau jatuh di tebing, sendirian. Tak ada HP, tak ada mushaf. Yang tersisa, hanya isi hatimu. Kalau kamu merasa hafalanmu sedikit, kamu tidak sendirian. Banyak dari kita juga begitu, dan itu bukan akhir.",
+        "onScreen": "Hafalanmu sedikit? Kamu tidak sendirian. Dan itu bukan akhir."
+      },
+      {
+        "kind": "story",
+        "narration": "Nabi Yunus pernah sendirian, di perut ikan, dalam gelap yang berlapis. Tak ada yang bisa menolong, selain Allah.",
+        "onScreen": "Nabi Yunus, sendirian dalam gelap berlapis di perut ikan."
+      },
+      {
+        "kind": "verse",
+        "narration": "Beliau berseru, tiada Tuhan selain Engkau, Mahasuci Engkau, sungguh aku termasuk orang yang zalim. Lalu Allah menyelamatkannya, dari kedukaan.",
+        "onScreen": "Satu kalimat pendek, dan Allah menyelamatkannya dari kedukaan.",
+        "arabic": "فَنَادَىٰ فِي الظُّلُمَاتِ أَنْ لَّا إِلَٰهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ ۝ فَاسْتَجَبْنَا لَهُ وَنَجَّيْنَاهُ مِنَ الْغَمِّ ۚ وَكَذَٰلِكَ نُنْجِي الْمُؤْمِنِينَ",
+        "source": "QS. Al-Anbiya: 87–88"
+      },
+      {
+        "kind": "verse",
+        "narration": "Rasulullah bersabda, tidaklah seorang muslim berdoa dengannya, dalam urusan apa pun, kecuali Allah kabulkan.",
+        "onScreen": "Doa apa pun dengan kalimat ini, Allah kabulkan.",
+        "arabic": "دَعْوَةُ ذِي النُّونِ إِذْ دَعَا وَهُوَ فِي بَطْنِ الْحُوتِ: لَا إِلَٰهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ، فَإِنَّهُ لَمْ يَدْعُ بِهَا رَجُلٌ مُسْلِمٌ فِي شَيْءٍ قَطُّ إِلَّا اسْتَجَابَ اللَّهُ لَهُ",
+        "source": "HR. Tirmidzi no. 3505"
+      },
+      {
+        "kind": "step",
+        "narration": "Hari ini, hafalkan doa ini, beserta maknanya. Ulangi saat lapang, supaya ia hadir saat sempit.",
+        "onScreen": "Yang kamu pahami hari ini, itulah yang menemanimu saat gelap.",
+        "arabic": "لَا إِلَٰهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ",
+        "source": "QS. Al-Anbiya: 87; HR. Tirmidzi no. 3505"
+      },
+      {
+        "kind": "cta",
+        "narration": "Mari mulai mengenal Al-Qur'an, satu ayat demi satu ayat, agar hati lebih tenang bersama Allah.",
+        "onScreen": "Kenali Al-Qur'an satu ayat demi satu ayat, agar hati tenang."
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Maka dia (Yunus) berseru dalam keadaan yang sangat gelap: \"Tidak ada Tuhan selain Engkau, Mahasuci Engkau, sungguh aku termasuk orang-orang yang zalim.\" Maka Kami kabulkan doanya dan Kami selamatkan dia dari kedukaan. Dan demikianlah Kami menyelamatkan orang-orang yang beriman.",
+        "source": "QS. Al-Anbiya: 87–88"
+      },
+      {
+        "text": "Ibnu Katsir dalam tafsirnya menukil dari Ibnu Mas'ud dan Ibnu Abbas bahwa 'kegelapan' itu adalah gelapnya perut ikan, gelapnya lautan, dan gelapnya malam.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Anbiya: 87"
+      },
+      {
+        "text": "Doa Dzun Nun (Nabi Yunus) ketika berdoa di perut ikan: 'Laa ilaaha illaa anta subhaanaka innii kuntu minazh zhaalimiin.' Sungguh, tidaklah seorang muslim berdoa dengannya dalam suatu urusan apa pun, kecuali Allah mengabulkan doanya.",
+        "source": "HR. Tirmidzi no. 3505, dishahihkan Al-Albani"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Sendirian dalam gelap. Tanpa HP, tanpa mushaf.",
+        "body": "Kalau hari itu datang, apa yang akan kamu baca?"
+      },
+      {
+        "kind": "body",
+        "title": "Pernah membayangkannya?",
+        "body": "Tiba-tiba sakit, tak bisa bergerak. Atau jatuh di tebing saat mendaki sendirian. Tak ada orang, tak ada sinyal, tak ada mushaf. Yang tersisa hanya apa yang tersimpan di hatimu."
+      },
+      {
+        "kind": "body",
+        "title": "Nabi Yunus pernah di sana",
+        "body": "Sendirian di perut ikan. Ibnu Katsir menukil: gelapnya berlapis tiga, yaitu gelap perut ikan, gelap lautan, dan gelap malam. Tak ada yang bisa menolong, selain Allah."
+      },
+      {
+        "kind": "verse",
+        "title": "Seruan di dalam gelap",
+        "body": "\"Tidak ada Tuhan selain Engkau, Mahasuci Engkau, sungguh aku termasuk orang yang zalim.\" Maka Allah mengabulkannya dan menyelamatkannya dari kedukaan. Begitulah Allah menyelamatkan orang-orang beriman.",
+        "arabic": "فَنَادَىٰ فِي الظُّلُمَاتِ أَنْ لَّا إِلَٰهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ ۝ فَاسْتَجَبْنَا لَهُ وَنَجَّيْنَاهُ مِنَ الْغَمِّ ۚ وَكَذَٰلِكَ نُنْجِي الْمُؤْمِنِينَ",
+        "source": "QS. Al-Anbiya: 87–88"
+      },
+      {
+        "kind": "body",
+        "title": "Janji Rasulullah ﷺ",
+        "body": "Tidaklah seorang muslim berdoa dengan doa Nabi Yunus ini dalam urusan apa pun, kecuali Allah mengabulkannya.",
+        "source": "HR. Tirmidzi no. 3505"
+      },
+      {
+        "kind": "body",
+        "title": "Bekal untuk hari gelap",
+        "body": "Yang kamu pahami hari ini, itulah yang menemanimu saat gelap."
+      },
+      {
+        "kind": "body",
+        "title": "Langkah kecil hari ini",
+        "body": "Hafalkan satu doa ini, lalu pahami maknanya:\n\"Tidak ada Tuhan selain Engkau, Mahasuci Engkau, sungguh aku termasuk orang yang zalim.\"\nUlangi saat lapang, supaya ia hadir saat sempit.",
+        "arabic": "لَا إِلَٰهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ",
+        "source": "QS. Al-Anbiya: 87; HR. Tirmidzi no. 3505"
+      },
+      {
+        "kind": "cta",
+        "body": "Mari mulai mengenal Al-Qur'an, satu ayat demi satu ayat, agar hati lebih tenang bersama Allah."
+      }
+    ],
+    "caption": "Pernah membayangkan? Kamu tiba-tiba sakit dan tak bisa bergerak. Atau tersesat sendirian dalam gelap. Tak ada HP, tak ada mushaf, tak ada siapa-siapa. Saat itu, yang tersisa hanya apa yang tersimpan di hati.\n\nNabi Yunus pernah sendirian di perut ikan, dalam gelap yang berlapis. Beliau berseru dengan satu kalimat pendek, dan Allah menyelamatkannya dari kedukaan (QS. Al-Anbiya: 87–88). Rasulullah ﷺ bersabda, tidaklah seorang muslim berdoa dengan doa ini dalam urusan apa pun, kecuali Allah mengabulkannya (HR. Tirmidzi no. 3505).\n\nTidak perlu menunggu hafalan banyak. Mulai dari satu doa ini, beserta maknanya. Yang kita pahami hari ini, itulah yang menemani kita saat gelap.\n\nLaa ilaaha illaa anta subhaanaka innii kuntu minazh zhaalimiin. Semoga Allah menjadikan kalimat ini dekat di hati kita, dan semoga kita selalu bersandar hanya kepada Allah, di saat lapang maupun sempit.",
+    "hashtags": [
+      "renunganislami",
+      "doanabiyunus",
+      "laailaahaillaaanta",
+      "doamustajab",
+      "pengingatdiri",
+      "muhasabahdiri",
+      "quranindonesia",
+      "tadabburquran",
+      "hijrahyuk",
+      "muslimahindonesia",
+      "nasihatislam",
+      "dzikir",
+      "tawakal",
+      "kajianislam"
+    ],
+    "shortTitle": "Sendirian dalam Gelap Tanpa Hafalan? Doa Nabi Yunus Ini Pegangannya",
+    "voice": "female"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "Syariat aman. Kutipan QS. Al-Anbiya: 87–88 (dimulai dari 'فَنَادَىٰ فِي الظُّلُمَاتِ') sesuai mushaf. Maknanya juga sesuai. Kutipan sebagian ayat 87 ini wajar.",
+      "Hadits HR. Tirmidzi no. 3505 ('دعوة ذي النون...') benar, masyhur, dan dishahihkan Al-Albani. Juga diriwayatkan Ahmad dan Al-Hakim. Sumbernya tepat.",
+      "Nukilan Ibnu Katsir tentang tiga kegelapan (perut ikan, lautan, malam) dari Ibnu Mas'ud dan Ibnu Abbas benar. Tidak ada visualisasi Nabi Yunus, tidak ada huruf Arab atau transliterasi di narasi, dan tidak ada kata 'Dia' untuk Allah. Transliterasi hanya ada di caption, jadi tidak masalah.",
+      "Hook lolos. Kalimat pertama 8 kata, seluruh hook 14 kata. Hook menyebut keadaan penonton dan memberi alasan untuk terus menonton ('Ada satu doa untuk saat itu'). Teks layar hook cocok jadi judul besar.",
+      "Perbaikan opsional, beat verse (ayat): tambahkan penggalan akhir ayat 88 ke narasi, misalnya 'Dan begitulah Allah menyelamatkan orang-orang yang beriman.' Penggalan ini menghubungkan kisah Nabi Yunus dengan penonton dan sangat layak di-screenshot.",
+      "Perbaikan opsional, onScreen beat hadits: 'Doa apa pun dengan kalimat ini, Allah kabulkan' agak melebar dari lafaz hadits. Lebih setia pada teks: 'Dalam urusan apa pun, Allah kabulkan doa ini.' Di narasi, pertimbangkan 'Rasulullah ﷺ bersabda tentang doa Nabi Yunus ini…' supaya 'dengannya' jelas merujuk ke doa yang mana.",
+      "Perbaikan opsional, beat CTA: ajakannya sudah lembut dan mengarah kepada Allah. Agar lebih nyambung dengan inti konten (doa dan bersandar), bisa ditambah sentuhan tawakal, misalnya 'Mari bersandar hanya kepada Allah, di saat lapang maupun sempit, dan mulai mengenal Al-Qur'an satu ayat demi satu ayat.'",
+      "Kalimat yang layak di-screenshot sudah kuat: 'Yang kamu pahami hari ini, itulah yang menemanimu saat gelap' dan 'Ulangi saat lapang, supaya ia hadir saat sempit.' Suara female cocok untuk penonton muslimah. Carousel lengkap dari cover sampai ajakan."
+    ]
+  }
+}

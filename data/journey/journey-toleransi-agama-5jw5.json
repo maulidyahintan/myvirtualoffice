@@ -1,0 +1,181 @@
+{
+  "id": "journey-toleransi-agama-5jw5",
+  "status": "needs_script_approval",
+  "created": "2026-12-18T12:10:46.133Z",
+  "updated": "2026-12-18T12:23:33.146879Z",
+  "idea": {
+    "theme": "toleransi agama",
+    "feeling": "ambil pelajaran dari surat al kafirun dalam menyikapi toleransi agama, tdak apa…",
+    "angle": "",
+    "evidence": "al kafiruun",
+    "ownerNotes": "ambil pelajaran dari surat al kafirun dalam menyikapi toleransi agama, tdak apa apa kita punya banyak teman dari agama yang berbeda, karena tugas kita adalah melakukan kebaikan ke semua makhluk hidup. asal kita tidak mengikuti ibadah mereka, kita tetap bertaqwa kepada allah"
+  },
+  "log": [
+    {
+      "time": "2026-12-18T12:10:46.133Z",
+      "by": "pemilik",
+      "message": "Ide: ambil pelajaran dari surat al kafirun dalam menyikapi toleransi agama, tdak apa…"
+    },
+    {
+      "time": "2026-12-18T12:10:46.134Z",
+      "by": "pemilik",
+      "message": "Ide dari pemilik; langsung ditulis"
+    },
+    {
+      "time": "2026-12-18T12:10:47.103Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-18T12:11:57.342Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-18T12:23:33.146879Z",
+      "by": "pemilik",
+      "message": "Nama kitab/perawi tidak lagi dibacakan; sumber tampil di layar"
+    }
+  ],
+  "note": "Naskah siap diperiksa",
+  "script": {
+    "title": "Toleransi ala Al-Kafirun: Bersahabat Baik, Teguh dalam Ibadah",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Punya sahabat beda agama, tapi takut salah langkah? Dengarkan ini.",
+        "onScreen": "Punya sahabat beda agama, tapi takut salah langkah?"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Wajar kalau kamu bingung. Kamu sayang temanmu, tapi kamu juga ingin menjaga imanmu.",
+        "onScreen": "Sayang sahabat, tapi ingin menjaga iman"
+      },
+      {
+        "kind": "story",
+        "narration": "Dulu, para pemimpin Quraisy pernah menawar ke Nabi: Bagaimana kalau gantian? Setahun kalian ikut menyembah tuhan kami, setahun kami ikut menyembah Allah. Allah sendiri yang menjawab, lewat surat Al-Kafirun.",
+        "onScreen": "Ada tawaran bergantian menyembah. Allah menjawabnya dengan satu surat.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Kafirun"
+      },
+      {
+        "kind": "verse",
+        "narration": "Untukmu agamamu, dan untukku agamaku.",
+        "onScreen": "Untukmu agamamu, dan untukku agamaku.",
+        "arabic": "لَكُمْ دِينُكُمْ وَلِيَ دِينِ",
+        "source": "QS. Al-Kafirun: 6"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Tapi batas ini bukan tembok untuk bermusuhan. Dalam surat Al-Mumtahanah ayat delapan, Allah tidak melarang kita berbuat baik dan adil, kepada mereka yang tidak memerangi kita.",
+        "onScreen": "Batas dalam ibadah, bukan tembok untuk bermusuhan"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Jadi, bersahabatlah dengan baik. Tolong mereka, jujur pada mereka. Asal kita tidak ikut dalam ibadah mereka.",
+        "onScreen": "Baik kepada semua orang, teguh beribadah hanya kepada Allah."
+      },
+      {
+        "kind": "step",
+        "narration": "Hari ini, baca surat Al-Kafirun pelan-pelan, sambil meresapi maknanya.",
+        "onScreen": "Hari ini: baca Al-Kafirun pelan-pelan, resapi maknanya"
+      },
+      {
+        "kind": "cta",
+        "narration": "Mari jaga hati tetap lembut, dan iman tetap teguh kepada Allah.",
+        "onScreen": "Hati tetap lembut, iman tetap teguh kepada Allah"
+      }
+    ],
+    "evidences": [
+      {
+        "text": "لَكُمْ دِينُكُمْ وَلِيَ دِينِ — Untukmu agamamu, dan untukku agamaku.",
+        "source": "QS. Al-Kafirun: 6"
+      },
+      {
+        "text": "لَا يَنْهَاكُمُ اللَّهُ عَنِ الَّذِينَ لَمْ يُقَاتِلُوكُمْ فِي الدِّينِ وَلَمْ يُخْرِجُوكُم مِّن دِيَارِكُمْ أَن تَبَرُّوهُمْ وَتُقْسِطُوا إِلَيْهِمْ ۚ إِنَّ اللَّهَ يُحِبُّ الْمُقْسِطِينَ — Allah tidak melarang kamu berbuat baik dan berlaku adil terhadap orang-orang yang tidak memerangimu karena agama dan tidak mengusirmu dari kampung halamanmu. Sesungguhnya Allah mencintai orang-orang yang berlaku adil.",
+        "source": "QS. Al-Mumtahanah: 8"
+      },
+      {
+        "text": "Sebab turunnya surat Al-Kafirun: pemuka Quraisy menawarkan kepada Rasulullah ﷺ agar setahun menyembah tuhan mereka dan setahun mereka menyembah Allah, lalu Allah menurunkan surat ini sebagai penegasan berlepas diri dari ibadah mereka.",
+        "source": "Tafsir Ibnu Katsir, tafsir QS. Al-Kafirun (riwayat Ibnu Abbas melalui Ath-Thabari)"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Punya sahabat beda agama?",
+        "body": "Kamu sayang mereka, tapi takut salah langkah dalam menjaga iman. Al-Qur'an sudah memberi jawabannya."
+      },
+      {
+        "kind": "body",
+        "title": "Wajar kalau kamu bingung",
+        "body": "Ingin tetap hangat kepada teman, tapi juga ingin tetap teguh kepada Allah. Kebingungan ini tanda kamu peduli pada imanmu."
+      },
+      {
+        "kind": "body",
+        "title": "Kisah turunnya Al-Kafirun",
+        "body": "Dalam Tafsir Ibnu Katsir disebutkan, pemuka Quraisy menawarkan: setahun menyembah tuhan mereka, setahun menyembah Allah. Allah menjawabnya dengan surat Al-Kafirun."
+      },
+      {
+        "kind": "verse",
+        "title": "Batasnya jelas",
+        "body": "Untukmu agamamu, dan untukku agamaku.",
+        "arabic": "لَكُمْ دِينُكُمْ وَلِيَ دِينِ",
+        "source": "QS. Al-Kafirun: 6"
+      },
+      {
+        "kind": "verse",
+        "title": "Tapi bukan tembok permusuhan",
+        "body": "Allah tidak melarang kita berbuat baik dan adil kepada mereka yang tidak memerangi kita karena agama.",
+        "arabic": "لَا يَنْهَاكُمُ اللَّهُ عَنِ الَّذِينَ لَمْ يُقَاتِلُوكُمْ فِي الدِّينِ وَلَمْ يُخْرِجُوكُم مِّن دِيَارِكُمْ أَن تَبَرُّوهُمْ وَتُقْسِطُوا إِلَيْهِمْ",
+        "source": "QS. Al-Mumtahanah: 8"
+      },
+      {
+        "kind": "body",
+        "title": "Baik kepada semua, teguh kepada Allah",
+        "body": "Tolong mereka, jujur pada mereka, jadilah tetangga dan rekan yang baik. Asal kita tidak ikut dalam ibadah mereka."
+      },
+      {
+        "kind": "body",
+        "title": "Langkah kecil hari ini",
+        "body": "Baca surat Al-Kafirun pelan-pelan, sambil meresapi maknanya. Biarkan ayat-ayatnya meneguhkan hatimu."
+      },
+      {
+        "kind": "cta",
+        "body": "Mari jaga hati tetap lembut, dan iman tetap teguh kepada Allah."
+      }
+    ],
+    "caption": "Punya sahabat, rekan kerja, atau tetangga yang berbeda agama, lalu kadang bertanya dalam hati: sampai mana batasnya? Pertanyaan itu wajar, dan itu tanda kamu peduli pada imanmu.\n\nSurat Al-Kafirun turun ketika pemuka Quraisy menawarkan untuk bergantian menyembah (Tafsir Ibnu Katsir). Jawaban Allah tegas: \"Untukmu agamamu, dan untukku agamaku\" (QS. Al-Kafirun: 6). Batasnya ada pada ibadah dan keyakinan.\n\nTapi batas itu bukan tembok permusuhan. Allah tidak melarang kita berbuat baik dan berlaku adil kepada mereka yang tidak memerangi kita karena agama (QS. Al-Mumtahanah: 8). Jadi tetaplah jujur, menolong, dan bersikap baik kepada siapa saja, tanpa ikut dalam ibadah mereka.\n\nSemoga Allah menjaga hati kita tetap lembut kepada sesama, dan iman kita tetap teguh hanya kepada Allah. Mari serahkan semuanya kepada Allah, dan mohon agar Allah meneguhkan kita di atas agama-Nya.",
+    "hashtags": [
+      "toleransi",
+      "toleransiberagama",
+      "alkafirun",
+      "suratalkafirun",
+      "lakumdinukumwaliyadin",
+      "renunganislami",
+      "pengingatdiri",
+      "muslimah",
+      "hijrah",
+      "tafsiralquran",
+      "islamrahmatanlilalamin",
+      "nasihatislam",
+      "kajianislam",
+      "tasniejourney"
+    ],
+    "shortTitle": "Toleransi dalam Islam: Pelajaran Surat Al-Kafirun untuk Sahabat Beda Agama",
+    "voice": "male"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "Syariat aman: teks Arab dan makna QS. Al-Kafirun: 6 dan QS. Al-Mumtahanah: 8 sesuai. Kisah turunnya Al-Kafirun memang disebutkan dalam Tafsir Ibnu Katsir, dan kalimat 'disebutkan dalam tafsir Ibnu Katsir' sudah tepat. Tidak masuk ke khilafiyah tajam (misalnya ucapan hari raya); batas 'tidak ikut ibadah mereka' disepakati ulama.",
+      "Beat 1 (hook): 'Dengarkan ini' kurang memberi alasan untuk terus menonton. Ganti dengan 'Al-Qur'an sudah menjawabnya.' Kata dan durasinya tetap pas.",
+      "Beat 5: narasi QS. Al-Mumtahanah: 8 memotong syarat dalam ayat. Ubah menjadi '...kepada mereka yang tidak memerangi kita karena agama dan tidak mengusir kita', supaya sama dengan teks ayat dan slide 5.",
+      "Caption paragraf terakhir: ganti 'agama-Nya' menjadi 'agama Allah' sesuai pedoman menyebut nama Allah.",
+      "Beat 5 dan 6 berlabel 'feeling' padahal isinya penjelasan dalil dan sikap, bukan validasi perasaan. Ganti labelnya, misalnya 'verse'/'story' untuk beat 5 dan 'step'/'body' untuk beat 6, supaya tampilannya tepat.",
+      "Durasi: narasi sekitar 117 kata, kira-kira 84 detik pada 1,4 kata per detik. Masih di bawah batas 90 detik tapi mepet; jangan menambah kalimat.",
+      "Suara pria masih cocok untuk materi ini. Pertimbangkan suara perempuan, karena penontonnya kebanyakan muslimah dan hook-nya bernada curhat."
+    ]
+  }
+}

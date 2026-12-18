@@ -1,8 +1,8 @@
 {
   "id": "journey-berperilaku-kepada-kedua-orang-tua-aqzn",
-  "status": "needs_script_approval",
+  "status": "failed",
   "created": "2026-12-17T10:07:10.115Z",
-  "updated": "2026-12-17T10:08:09.112Z",
+  "updated": "2026-12-17T10:37:21.981Z",
   "idea": {
     "theme": "berperilaku kepada kedua orang tua",
     "feeling": "mungkin memang ketika kita semakin dewasa, pasti ada hal yang membuat kta tidak…",
@@ -30,9 +30,29 @@
       "time": "2026-12-17T10:08:09.112Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-17T10:36:51.714Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui; mengisi suara AI"
+    },
+    {
+      "time": "2026-12-17T10:37:15.132Z",
+      "by": "journey-caption",
+      "message": "Caption ditulis untuk 5 platform"
+    },
+    {
+      "time": "2026-12-17T10:37:15.135Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-17T10:37:21.981Z",
+      "by": "pengisi-suara",
+      "message": "Suara berhenti di beat 2: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 23 menit lagi)"
     }
   ],
-  "note": "Naskah siap diperiksa",
+  "note": "Suara berhenti di beat 2: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 23 menit lagi)",
   "script": {
     "title": "Kesal dengan Orang Tua? Bahkan \"Ah\" pun Jangan (QS. Al-Isra: 23)",
     "beats": [
@@ -157,5 +177,66 @@
       "Saran kecil (opsional, tidak wajib): kind slide 5 sebaiknya 'step' saja, bukan 'verse', karena judulnya 'Langkah kecil hari ini'. Hashtag 'hijrah' kurang relevan dengan topik birrul walidain, jadi bisa diganti 'baktiorangtua'.",
       "Suara female cocok dengan penonton utama (muslimah 18–40) dan dengan nada narasi yang lembut. Panjang narasinya kira-kira 95–100 kata, jadi pas untuk reel sekitar 70 detik."
     ]
-  }
+  },
+  "captions": {
+    "instagram": {
+      "caption": "Pernah menyesal setelah nada suaramu meninggi ke Ibu atau Ayah? 🤍\n\nMakin dewasa, makin sering kita beda pendapat dengan orang tua. Ada hari-hari ketika rasanya ingin membentak, atau pergi saja dari rumah. Itu manusiawi. Kamu tidak sendirian.\n\nTapi Allah mengingatkan dalam QS. Al-Isra: 23, jangan katakan \"ah\" kepada mereka, jangan membentak mereka, dan ucapkanlah perkataan yang mulia. Kata sekecil \"ah\" pun Allah perhatikan. Inilah inti cara berbakti kepada orang tua: kita boleh tidak setuju, tapi suara kita tidak perlu meninggi.\n\nLangkah kecil hari ini: saat emosi mulai naik, diam dulu sebentar. Tarik napas, lalu bisikkan doa dari QS. Al-Isra: 24, \"Ya Allah, sayangilah mereka, sebagaimana mereka mengasuhku waktu kecil.\" 🤲\n\nKalau boleh tahu, apa yang paling sering membuatmu kesal dengan orang tua?",
+      "hashtags": [
+        "renunganislam",
+        "pengingatdiri",
+        "birrulwalidain",
+        "berbaktikepadaorangtua",
+        "doauntukorangtua"
+      ]
+    },
+    "tiktok": {
+      "caption": "Cara menahan emosi saat kesal sama orang tua menurut Al-Qur'an. Di QS. Al-Isra: 23, bahkan kata \"ah\" saja Allah larang. Diam dulu, tarik napas, lalu doakan mereka 🤍 Kamu biasanya melakukan apa kalau mulai emosi ke orang tua?",
+      "hashtags": [
+        "dakwahislam",
+        "birrulwalidain",
+        "berbaktikepadaorangtua",
+        "doauntukorangtua"
+      ]
+    },
+    "youtube": {
+      "caption": "Lagi kesal sama orang tua dan ingin membentak? Renungan islam singkat ini membahas cara berbakti kepada orang tua saat beda pendapat: Allah melarang kita berkata \"ah\" dan membentak mereka. Saat emosi naik, diam sejenak lalu bacakan doa untuk orang tua dari Al-Qur'an.\n\nSumber: QS. Al-Isra: 23–24",
+      "hashtags": [
+        "birrulwalidain",
+        "renunganislam",
+        "doauntukorangtua"
+      ],
+      "title": "Kesal sama orang tua? Ini pesan Al-Qur'an (Al-Isra 23)"
+    },
+    "facebook": {
+      "caption": "Dulu, waktu kita kecil, merekalah yang sabar menghadapi tangis dan rewel kita. Sekarang kita sudah dewasa, dan kadang justru kita yang mudah kesal saat pendapat kita tidak sejalan dengan mereka. Ingin membentak, ingin pergi saja. Perasaan itu manusiawi, tapi Allah mengajarkan cara yang lebih indah.\n\nDalam QS. Al-Isra: 23, Allah berfirman agar kita jangan berkata \"ah\" kepada orang tua, jangan membentak mereka, dan ucapkanlah perkataan yang mulia. Kata sekecil itu pun Allah perhatikan. Kita boleh berbeda pendapat, tapi kita jaga caranya.\n\nKalau emosi mulai naik, diam dulu sebentar. Tarik napas, lalu bisikkan doa dari QS. Al-Isra: 24: \"Ya Allah, sayangilah mereka, sebagaimana mereka mengasuhku waktu kecil.\" Semoga Allah melembutkan hati kita dan menjaga Ibu dan Ayah kita. Tulis aamiin kalau kamu juga sedang belajar lebih lembut kepada orang tua 🤲",
+      "hashtags": [
+        "birrulwalidain",
+        "doauntukorangtua",
+        "renunganislam"
+      ]
+    },
+    "threads": {
+      "caption": "Kadang yang paling susah bukan beda pendapat dengan orang tua, tapi menjaga nada suara saat itu terjadi. Allah bahkan melarang kita berkata \"ah\" kepada mereka (QS. Al-Isra: 23). Sekarang aku belajar diam dulu, lalu mendoakan mereka dalam hati. Kamu sendiri, apa yang membantumu tetap lembut saat sedang kesal dengan orang tua?",
+      "hashtags": [
+        "renunganislam"
+      ]
+    }
+  },
+  "audio": [
+    "suara-1-mxrfdky9.wav",
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "audioSeconds": [
+    6.76,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "voiceModel": "gemini-3.1-flash-tts-preview"
 }
