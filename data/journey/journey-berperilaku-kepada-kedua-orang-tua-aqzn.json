@@ -2,7 +2,7 @@
   "id": "journey-berperilaku-kepada-kedua-orang-tua-aqzn",
   "status": "failed",
   "created": "2026-12-17T10:07:10.115Z",
-  "updated": "2026-12-17T10:37:21.981Z",
+  "updated": "2026-12-18T14:28:15.700Z",
   "idea": {
     "theme": "berperilaku kepada kedua orang tua",
     "feeling": "mungkin memang ketika kita semakin dewasa, pasti ada hal yang membuat kta tidak…",
@@ -50,6 +50,11 @@
       "time": "2026-12-17T10:37:21.981Z",
       "by": "pengisi-suara",
       "message": "Suara berhenti di beat 2: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 23 menit lagi)"
+    },
+    {
+      "time": "2026-12-18T14:28:15.699Z",
+      "by": "journey-caption",
+      "message": "Caption ditulis: 9 dari 9 (kata kunci: cara menahan emosi ke orang tua)"
     }
   ],
   "note": "Suara berhenti di beat 2: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 23 menit lagi)",
@@ -180,45 +185,39 @@
   },
   "captions": {
     "instagram": {
-      "caption": "Pernah menyesal setelah nada suaramu meninggi ke Ibu atau Ayah? 🤍\n\nMakin dewasa, makin sering kita beda pendapat dengan orang tua. Ada hari-hari ketika rasanya ingin membentak, atau pergi saja dari rumah. Itu manusiawi. Kamu tidak sendirian.\n\nTapi Allah mengingatkan dalam QS. Al-Isra: 23, jangan katakan \"ah\" kepada mereka, jangan membentak mereka, dan ucapkanlah perkataan yang mulia. Kata sekecil \"ah\" pun Allah perhatikan. Inilah inti cara berbakti kepada orang tua: kita boleh tidak setuju, tapi suara kita tidak perlu meninggi.\n\nLangkah kecil hari ini: saat emosi mulai naik, diam dulu sebentar. Tarik napas, lalu bisikkan doa dari QS. Al-Isra: 24, \"Ya Allah, sayangilah mereka, sebagaimana mereka mengasuhku waktu kecil.\" 🤲\n\nKalau boleh tahu, apa yang paling sering membuatmu kesal dengan orang tua?",
+      "caption": "Pernah nggak, kata-kata sudah di ujung lidah, dan kamu tahu kalau keluar bakal menyakiti orang tuamu? 🤍\n\nKalau kamu sedang cari cara menahan emosi ke orang tua, kamu tidak sendirian. Makin dewasa, makin sering kita beda pendapat dengan mereka. Rasa kesal itu manusiawi.\n\nTapi Allah mengingatkan dalam QS. Al-Isra: 23: jangan katakan \"ah\" kepada mereka, jangan membentak, dan ucapkan perkataan yang mulia. Kata sekecil \"ah\" pun Allah perhatikan. Kita boleh tidak setuju, tapi suara kita tidak perlu meninggi.\n\nLangkah kecil hari ini: saat emosi naik, diam sebentar. Tarik napas, lalu bisikkan doa dari QS. Al-Isra: 24, \"Ya Allah, sayangilah keduanya sebagaimana mereka mengasuhku waktu kecil.\"\n\nKamu biasanya tipe yang langsung menjawab, atau yang diam dulu baru bicara?",
       "hashtags": [
-        "renunganislam",
         "pengingatdiri",
+        "muslimah",
         "birrulwalidain",
         "berbaktikepadaorangtua",
         "doauntukorangtua"
       ]
     },
     "tiktok": {
-      "caption": "Cara menahan emosi saat kesal sama orang tua menurut Al-Qur'an. Di QS. Al-Isra: 23, bahkan kata \"ah\" saja Allah larang. Diam dulu, tarik napas, lalu doakan mereka 🤍 Kamu biasanya melakukan apa kalau mulai emosi ke orang tua?",
+      "caption": "Cara menahan emosi ke orang tua, kata Al-Qur'an: bahkan \"ah\" pun jangan (QS. Al-Isra: 23). Diam sebentar, lalu doakan mereka 🤍 Kamu paling sering kesal sama orang tua soal apa?",
       "hashtags": [
-        "dakwahislam",
+        "pengingatdiri",
+        "kesalsamaorangtua",
         "birrulwalidain",
-        "berbaktikepadaorangtua",
         "doauntukorangtua"
       ]
     },
     "youtube": {
-      "caption": "Lagi kesal sama orang tua dan ingin membentak? Renungan islam singkat ini membahas cara berbakti kepada orang tua saat beda pendapat: Allah melarang kita berkata \"ah\" dan membentak mereka. Saat emosi naik, diam sejenak lalu bacakan doa untuk orang tua dari Al-Qur'an.\n\nSumber: QS. Al-Isra: 23–24",
+      "caption": "Cara menahan emosi ke orang tua saat kita kesal atau beda pendapat dengan mereka. Allah melarang kita berkata \"ah\" dan membentak, lalu mengajarkan satu doa pendek untuk orang tua yang bisa dibisikkan saat emosi naik.\nSumber: QS. Al-Isra: 23 dan QS. Al-Isra: 24",
       "hashtags": [
         "birrulwalidain",
-        "renunganislam",
+        "berbaktikepadaorangtua",
         "doauntukorangtua"
       ],
-      "title": "Kesal sama orang tua? Ini pesan Al-Qur'an (Al-Isra 23)"
+      "title": "Kesal sama orang tua? Bahkan \"ah\" pun jangan"
     },
     "facebook": {
-      "caption": "Dulu, waktu kita kecil, merekalah yang sabar menghadapi tangis dan rewel kita. Sekarang kita sudah dewasa, dan kadang justru kita yang mudah kesal saat pendapat kita tidak sejalan dengan mereka. Ingin membentak, ingin pergi saja. Perasaan itu manusiawi, tapi Allah mengajarkan cara yang lebih indah.\n\nDalam QS. Al-Isra: 23, Allah berfirman agar kita jangan berkata \"ah\" kepada orang tua, jangan membentak mereka, dan ucapkanlah perkataan yang mulia. Kata sekecil itu pun Allah perhatikan. Kita boleh berbeda pendapat, tapi kita jaga caranya.\n\nKalau emosi mulai naik, diam dulu sebentar. Tarik napas, lalu bisikkan doa dari QS. Al-Isra: 24: \"Ya Allah, sayangilah mereka, sebagaimana mereka mengasuhku waktu kecil.\" Semoga Allah melembutkan hati kita dan menjaga Ibu dan Ayah kita. Tulis aamiin kalau kamu juga sedang belajar lebih lembut kepada orang tua 🤲",
+      "caption": "Ada masa ketika kita sudah dewasa, punya pendapat sendiri, lalu sering tidak sejalan dengan Bapak dan Ibu. Kadang obrolan kecil berubah jadi tegang. Ingin membentak, ingin pergi saja. Kalau kamu sedang mencari cara menahan emosi ke orang tua, perasaan kesal itu manusiawi.\n\nAllah mengingatkan kita dalam QS. Al-Isra: 23: jangan katakan \"ah\" kepada mereka, jangan membentak, dan ucapkanlah perkataan yang mulia. Bahkan kata sekecil \"ah\" pun Allah perhatikan. Kita boleh berbeda pendapat, yang kita jaga adalah caranya.\n\nSaat emosi mulai naik, diam sejenak, lalu doakan mereka dengan doa dari QS. Al-Isra: 24: \"Ya Allah, sayangilah keduanya sebagaimana mereka mengasuhku waktu kecil.\" Semoga Allah melembutkan hati kita dan hati orang tua kita. Aamiin. 🤲",
       "hashtags": [
         "birrulwalidain",
-        "doauntukorangtua",
-        "renunganislam"
-      ]
-    },
-    "threads": {
-      "caption": "Kadang yang paling susah bukan beda pendapat dengan orang tua, tapi menjaga nada suara saat itu terjadi. Allah bahkan melarang kita berkata \"ah\" kepada mereka (QS. Al-Isra: 23). Sekarang aku belajar diam dulu, lalu mendoakan mereka dalam hati. Kamu sendiri, apa yang membantumu tetap lembut saat sedang kesal dengan orang tua?",
-      "hashtags": [
-        "renunganislam"
+        "berbaktikepadaorangtua",
+        "doauntukorangtua"
       ]
     }
   },
@@ -238,5 +237,49 @@
     null,
     null
   ],
-  "voiceModel": "gemini-3.1-flash-tts-preview"
+  "voiceModel": "gemini-3.1-flash-tts-preview",
+  "carouselCaptions": {
+    "instagram": {
+      "caption": "Satu kata kecil yang Allah larang, dan satu doa pendek untuk menahan emosi ke orang tua 🌿\n\nSlide ini untuk kamu yang sering kesal sama orang tua, lalu menyesal setelahnya. Bacanya pelan-pelan. Ada ayat yang membuat kita sadar, ternyata Allah memperhatikan bahkan nada suara kita kepada mereka.\n\nGeser sampai slide kelima. Ada doa dari QS. Al-Isra: 24 yang bisa kamu bisikkan saat dada mulai panas.\n\nMenurutmu, bagian paling susah itu menahan kata-katanya, atau menahan nada suaranya?",
+      "hashtags": [
+        "muhasabahdiri",
+        "muslimah",
+        "birrulwalidain",
+        "berbaktikepadaorangtua",
+        "doauntukorangtua"
+      ]
+    },
+    "facebook": {
+      "caption": "Catatan kecil hari ini, tentang cara menahan emosi ke orang tua.\n\nMakin dewasa, makin sering kita beda pendapat dengan mereka. Wajar. Tapi saat membaca lagi QS. Al-Isra: 23, ada yang menampar pelan: Allah melarang kita berkata \"ah\" kepada mereka. Kata sependek itu. Allah juga menyandingkan perintah berbuat baik kepada orang tua dengan perintah menyembah Allah dalam QS. An-Nisa: 36. Sebegitu tinggi kedudukan mereka.\n\nJadi kalau hari ini kamu sedang kesal, diam dulu sebentar. Lalu bisikkan doa dari QS. Al-Isra: 24: \"Ya Allah, sayangilah keduanya sebagaimana mereka mengasuhku waktu kecil.\" Semoga Allah menjaga lisan kita dan melembutkan hati kita kepada mereka. Aamiin 🤍",
+      "hashtags": [
+        "birrulwalidain",
+        "berbaktikepadaorangtua",
+        "doauntukorangtua"
+      ]
+    },
+    "tiktok": {
+      "caption": "Geser pelan-pelan, di slide kelima ada doa pendek untuk orang tua 🌿 Kamu biasanya diam dulu atau langsung menjawab saat kesal sama orang tua?",
+      "hashtags": [
+        "muhasabahdiri",
+        "kesalsamaorangtua",
+        "birrulwalidain",
+        "doauntukorangtua"
+      ],
+      "title": "Cara menahan emosi ke orang tua menurut Al-Qur'an"
+    },
+    "threads": {
+      "caption": "Jujur, makin dewasa makin sering beda pendapat sama orang tua. Lalu baca QS. Al-Isra: 23 lagi, ternyata bilang \"ah\" saja Allah larang. Kamu sendiri, gimana cara menahan emosi ke orang tua saat lagi kesal?",
+      "hashtags": [
+        "birrulwalidain"
+      ]
+    },
+    "youtube": {
+      "caption": "Assalamu'alaikum, teman-teman 🤍 Slide kali ini tentang cara menahan emosi ke orang tua: Allah melarang kita berkata \"ah\" dan membentak mereka (QS. Al-Isra: 23), lalu mengajarkan doa pendek \"Ya Allah, sayangilah keduanya sebagaimana mereka mengasuhku waktu kecil\" (QS. Al-Isra: 24). Siapa nama orang tua yang ingin kamu doakan hari ini? Ceritakan di kolom komentar, ya.",
+      "hashtags": [
+        "birrulwalidain",
+        "berbaktikepadaorangtua",
+        "doauntukorangtua"
+      ]
+    }
+  }
 }

@@ -1,8 +1,8 @@
 {
   "id": "journey-bermuka-masam-ousc",
-  "status": "voicing",
+  "status": "failed",
   "created": "2026-12-18T13:21:45.948Z",
-  "updated": "2026-12-18T13:57:26.358Z",
+  "updated": "2026-12-18T14:27:46.040Z",
   "idea": {
     "theme": "bermuka masam",
     "feeling": "terkadang kita suka bilang, ohh maaf saya ga bisa muka dua. padahal dalam…",
@@ -50,9 +50,19 @@
       "time": "2026-12-18T13:55:56.100Z",
       "by": "pengisi-suara",
       "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-18T13:57:51.549Z",
+      "by": "pengisi-suara",
+      "message": "Suara berhenti di beat 6: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±18 jam 2 menit lagi)"
+    },
+    {
+      "time": "2026-12-18T14:27:46.039Z",
+      "by": "journey-caption",
+      "message": "Caption ditulis: 9 dari 9 (kata kunci: cara bersikap baik pada orang yang tidak disukai)"
     }
   ],
-  "note": "Mengisi suara AI",
+  "note": "Suara berhenti di beat 6: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±18 jam 2 menit lagi)",
   "script": {
     "title": "Bermuka Masam: Tetap Baik pada Orang yang Tak Disukai Bukan Muka Dua (QS. Fushshilat: 34)",
     "beats": [
@@ -214,45 +224,39 @@
   },
   "captions": {
     "instagram": {
-      "caption": "Pernah bilang \"aku nggak bisa muka dua\", padahal sebenarnya cuma belum siap ramah sama orang yang bikin kesal? 🤍\n\nWajar kok kalau hati nggak cocok dengan seseorang. Tapi menurut renungan islam kali ini, muka dua itu lain. Nabi ﷺ menyebutnya orang yang datang ke satu pihak dengan satu wajah, lalu ke pihak lain dengan wajah yang berbeda (HR. Bukhari no. 6058 & Muslim no. 2526). Tetap sopan walau hati belum lapang, itu bukan pura-pura. Itu akhlak.\n\nAllah berfirman, kebaikan dan keburukan itu tidak sama. Balaslah dengan cara yang lebih baik, maka yang dulu bermusuhan denganmu bisa menjadi seperti sahabat dekat (QS. Fushshilat: 34). Berat? Allah tahu. Karena itu Allah bilang, sikap ini hanya diberikan kepada orang-orang yang sabar (QS. Fushshilat: 35).\n\nHari ini, coba satu salam, satu senyum tipis, lalu doakan dia diam-diam. Bukan karena kamu kalah, tapi karena kamu memilih Allah. 🌿\n\nSiapa satu orang yang paling berat untuk kamu senyumi sekarang? Cukup jawab dalam hati, lalu titipkan namanya kepada Allah.",
+      "caption": "Pernah bilang \"maaf, aku nggak bisa muka dua\" padahal sebenarnya kamu cuma lagi kesal sama dia?\n\nKalau kamu sedang mencari cara bersikap baik pada orang yang tidak disukai tanpa merasa munafik, kamu nggak sendirian. Hati memang bisa nggak cocok sama seseorang. Itu manusiawi.\n\nTapi muka dua yang dicela Nabi ﷺ adalah orang yang datang ke satu pihak dengan satu wajah, lalu ke pihak lain dengan wajah berbeda (HR. Bukhari no. 6058 & Muslim no. 2526). Tetap sopan walau hati belum cocok, itu bukan muka dua. Itu akhlak. Allah meminta kita membalas keburukan dengan cara yang lebih baik (QS. Fushshilat: 34), dan Allah tahu ini berat, karena sikap ini hanya diberikan kepada orang-orang yang sabar (QS. Fushshilat: 35).\n\nHari ini, coba satu salam, satu senyum tipis, lalu doakan dia diam-diam. Bukan karena kamu kalah, tapi karena kamu memilih Allah 🤍\n\nDari tiga itu, mana yang paling berat buat kamu: salam, senyum, atau doa?",
       "hashtags": [
-        "renunganislam",
-        "pengingatdiri",
-        "akhlakmuslim",
         "mukadua",
-        "qsfushshilat"
+        "akhlakislam",
+        "sabar",
+        "pengingatdiri",
+        "muslimah"
       ]
     },
     "tiktok": {
-      "caption": "Cara bersikap ke orang yang nggak kamu suka menurut Al-Qur'an: tetap sopan itu bukan muka dua, itu akhlak (QS. Fushshilat: 34). Muka dua itu beda wajah di depan orang yang berbeda (HR. Bukhari & Muslim). Siapa yang paling susah kamu senyumi akhir-akhir ini?",
+      "caption": "Cara bersikap baik pada orang yang tidak disukai, tanpa merasa muka dua. Tetap sopan walau hati nggak cocok itu akhlak, bukan pura-pura (QS. Fushshilat: 34). Kamu paling susah ramah ke siapa: rekan kerja, tetangga, atau keluarga sendiri?",
       "hashtags": [
-        "dakwahislam",
-        "renunganislam",
+        "mukadua",
         "akhlakislam",
-        "mukadua"
+        "sabar",
+        "pengingatdiri"
       ]
     },
     "youtube": {
-      "caption": "Tetap baik pada orang yang tidak kita sukai sering dianggap muka dua. Padahal muka dua yang dicela Nabi ﷺ adalah orang yang datang ke satu pihak dengan satu wajah dan ke pihak lain dengan wajah berbeda. Renungan islam singkat tentang akhlak menghadapi orang yang bikin kesal: balas dengan cara yang lebih baik, lalu titipkan hati kepada Allah.\n\nSumber: QS. Fushshilat: 34–35; HR. Bukhari no. 6058 & Muslim no. 2526.",
+      "caption": "Cara bersikap baik pada orang yang tidak disukai tanpa merasa muka dua: bedakan dulu antara bermain di dua sisi dan tetap menjaga akhlak. Allah mengajarkan kita membalas keburukan dengan cara yang lebih baik, bahkan kepada orang yang menyebalkan, dan sikap ini hanya diberikan kepada orang-orang yang sabar.\n\nSumber: HR. Bukhari no. 6058 & Muslim no. 2526; QS. Fushshilat: 34–35",
       "hashtags": [
-        "renunganislam",
-        "akhlakislami",
-        "fushshilat34"
+        "mukadua",
+        "akhlakislam",
+        "sabar"
       ],
-      "title": "Ramah ke orang yang bikin kesal, muka dua? Kata Al-Qur'an"
+      "title": "Bersikap baik pada orang yang tidak disukai, muka dua?"
     },
     "facebook": {
-      "caption": "Ada orang yang setiap kali kita lihat, rasanya hati langsung menutup. Lalu kita berkata pada diri sendiri, \"Sudahlah, aku memang nggak bisa muka dua.\" Kedengarannya jujur. Tapi kadang, itu cara kita membenarkan wajah masam.\n\nPadahal muka dua yang dicela Nabi ﷺ adalah orang yang datang ke satu pihak dengan satu wajah, lalu ke pihak lain dengan wajah yang berbeda (HR. Bukhari no. 6058 & Muslim no. 2526). Tetap sopan walau hati belum cocok, itu bukan kepura-puraan. Itu akhlak. Allah berfirman, balaslah keburukan dengan cara yang lebih baik, maka yang dulu bermusuhan denganmu bisa menjadi seperti sahabat dekat (QS. Fushshilat: 34). Dan Allah tahu ini berat, karena sikap ini hanya diberikan kepada orang-orang yang sabar (QS. Fushshilat: 35).\n\nHari ini, mari mulai dari satu salam, satu senyum, dan satu doa diam-diam untuknya. Ya Allah, lapangkan hati kami menghadapi siapa pun, dan jadikan kami termasuk orang-orang yang sabar. Aamiin. 🤲",
+      "caption": "Ada orang yang setiap kali bertemu, rasanya wajah ini ingin masam saja. Lalu kita membela diri, \"Aku memang nggak bisa muka dua.\" Kalau kamu sedang belajar cara bersikap baik pada orang yang tidak disukai, renungan ini untukmu.\n\nNabi ﷺ menjelaskan, muka dua adalah orang yang datang ke satu pihak dengan satu wajah, lalu ke pihak lain dengan wajah berbeda (HR. Bukhari no. 6058 & Muslim no. 2526). Tetap sopan walau hati belum cocok bukanlah kepura-puraan. Allah berfirman, balaslah dengan cara yang lebih baik, maka yang dulu bermusuhan bisa menjadi seperti sahabat dekat (QS. Fushshilat: 34). Allah juga tahu ini berat, karena sikap ini hanya diberikan kepada orang-orang yang sabar (QS. Fushshilat: 35).\n\nSemoga Allah melapangkan hati kita, agar mampu memberi satu salam, satu senyum, dan satu doa diam-diam untuk orang yang paling sulit kita hadapi. Aamiin ya Rabbal 'alamin 🤲",
       "hashtags": [
-        "renunganislam",
-        "akhlakmuslim",
-        "nasihatislami"
-      ]
-    },
-    "threads": {
-      "caption": "Ternyata tetap sopan ke orang yang bikin kesal itu bukan muka dua. Muka dua itu beda wajah di depan orang yang berbeda. Sedangkan membalas keburukan dengan kebaikan, Allah sebut hanya diberikan kepada orang-orang yang sabar (QS. Fushshilat: 34–35). Kamu lebih sering menahan senyum, atau menahan kesal?",
-      "hashtags": [
-        "renunganislam"
+        "mukadua",
+        "akhlakislam",
+        "sabar"
       ]
     }
   },
@@ -261,7 +265,7 @@
     "suara-2-mxt1xouy.wav",
     "suara-3-mxt1y5wg.wav",
     "suara-4-mxt1yqc5.wav",
-    null,
+    "suara-5-mxt1z9nh.wav",
     null,
     null
   ],
@@ -270,9 +274,53 @@
     8.530958333333333,
     15.690958333333333,
     12.450958333333332,
-    null,
+    6.5709583333333335,
     null,
     null
   ],
-  "voiceModel": "gemini-2.5-flash-preview-tts"
+  "voiceModel": "gemini-2.5-flash-preview-tts",
+  "carouselCaptions": {
+    "instagram": {
+      "caption": "Beda muka dua dan akhlak: cara bersikap baik pada orang yang tidak disukai, dalam 9 slide pelan-pelan.\n\nBanyak dari kita menyangka tetap ramah pada orang yang bikin kesal itu sama dengan pura-pura. Padahal yang Allah minta kita jaga adalah sikap, bukan memaksa hati langsung suka. Bahkan wajah pun ikut dijaga, karena senyum di hadapan saudara bernilai sedekah (HR. Tirmidzi no. 1956).\n\nGeser sampai slide terakhir, ada langkah kecil yang bisa kamu mulai hari ini 🌿\n\nKamu tim yang langsung pasang wajah datar, atau yang tetap senyum walau dalam hati masih dongkol?",
+      "hashtags": [
+        "mukadua",
+        "senyumsedekah",
+        "akhlakislam",
+        "muhasabahdiri",
+        "muslimah"
+      ]
+    },
+    "facebook": {
+      "caption": "Catatan kecil hari ini tentang wajah masam yang sering kita benarkan dengan kalimat \"aku nggak bisa muka dua\". Ternyata, cara bersikap baik pada orang yang tidak disukai bukanlah kemunafikan. Muka dua yang dicela Nabi ﷺ adalah bermain di dua sisi, bukan tetap sopan (HR. Bukhari no. 6058 & Muslim no. 2526).\n\nAllah mengajarkan kita menolak keburukan dengan cara yang lebih baik (QS. Fushshilat: 34), dan melarang memalingkan wajah dari manusia karena sombong (QS. Luqman: 18). Kalau terasa berat, itu wajar. Allah menyebut sikap ini hanya diberikan kepada orang yang sabar dan punya keberuntungan besar (QS. Fushshilat: 35).\n\nYa Allah, lapangkan hati kami, jaga lisan dan wajah kami, dan jadikan kami termasuk orang-orang yang sabar. Aamiin 🤲",
+      "hashtags": [
+        "mukadua",
+        "akhlakislam",
+        "senyumsedekah"
+      ]
+    },
+    "tiktok": {
+      "caption": "Tetap ramah itu bukan muka dua. Geser pelan-pelan sampai slide terakhir 🌿 Menurutmu, yang paling susah itu senyum duluan atau salam duluan?",
+      "hashtags": [
+        "mukadua",
+        "senyumsedekah",
+        "akhlakislam",
+        "muhasabahdiri"
+      ],
+      "title": "Cara bersikap baik pada orang yang tidak disukai"
+    },
+    "threads": {
+      "caption": "Dulu aku pikir tetap senyum ke orang yang bikin kesal itu munafik. Ternyata muka dua yang dicela Nabi ﷺ itu orang yang bermain di dua sisi, bukan yang tetap sopan walau hatinya belum cocok. Kamu pernah merasa begitu juga? Siapa orang yang paling bikin kamu susah ramah?",
+      "hashtags": [
+        "mukadua"
+      ]
+    },
+    "youtube": {
+      "caption": "Assalamu'alaikum, teman-teman 🤍 Kali ini kita belajar cara bersikap baik pada orang yang tidak disukai tanpa merasa muka dua: dari hadits tentang orang bermuka dua, perintah membalas keburukan dengan yang lebih baik (QS. Fushshilat: 34–35), sampai senyum yang bernilai sedekah (HR. Tirmidzi no. 1956). Tulis aamiin di kolom komentar kalau kamu juga sedang belajar melapangkan hati untuk seseorang.",
+      "hashtags": [
+        "mukadua",
+        "akhlakislam",
+        "senyumsedekah"
+      ]
+    }
+  }
 }

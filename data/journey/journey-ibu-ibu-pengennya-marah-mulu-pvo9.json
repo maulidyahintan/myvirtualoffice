@@ -1,8 +1,8 @@
 {
   "id": "journey-ibu-ibu-pengennya-marah-mulu-pvo9",
-  "status": "needs_script_approval",
+  "status": "failed",
   "created": "2026-12-18T12:26:34.521Z",
-  "updated": "2026-12-18T13:09:12.934Z",
+  "updated": "2026-12-18T14:28:40.007Z",
   "idea": {
     "theme": "ibu ibu pengennya marah mulu",
     "feeling": "sebagai seorang ibu ibu sepertinya kesabaran itu setipis tisu banget, pengen…",
@@ -45,9 +45,29 @@
       "time": "2026-12-18T13:09:12.934Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-18T14:28:00.839Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui; mengisi suara AI"
+    },
+    {
+      "time": "2026-12-18T14:28:31.253Z",
+      "by": "journey-caption",
+      "message": "Caption ditulis: 9 dari 9 (kata kunci: cara menahan emosi ke anak)"
+    },
+    {
+      "time": "2026-12-18T14:28:31.256Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-18T14:28:40.007Z",
+      "by": "pengisi-suara",
+      "message": "Suara berhenti di beat 2: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±17 jam 31 menit lagi)"
     }
   ],
-  "note": "Naskah siap diperiksa",
+  "note": "Suara berhenti di beat 2: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±17 jam 31 menit lagi)",
   "script": {
     "title": "Ibu yang Sabarnya Setipis Tisu: Menahan Amarah (QS. Ali 'Imran: 134)",
     "beats": [
@@ -181,5 +201,106 @@
       "Alur sudah jelas: hook, validasi, satu ayat inti, penjelasan tafsir, langkah kecil, penguatan, lalu ajakan berdoa. Ajakan penutup lembut dan tidak meminta simpan/kirim/like/follow. Selalu tertulis 'Allah', tidak ada 'Dia'. Suara female cocok untuk sapaan 'Bun'.",
       "Opsional: tambahkan satu kalimat di beat 'feeling' pertama bahwa di zaman Nabi pun ada orang yang marah sampai wajahnya memerah (dari hadits yang sudah dipakai), supaya validasi 'orang shalih pun pernah merasakannya' makin terasa. Slide 5 agak mengulang slide 4, jadi bisa digabung kalau ingin carousel lebih padat."
     ]
-  }
+  },
+  "captions": {
+    "instagram": {
+      "caption": "Anak cuma bertanya, tapi dadamu sudah panas duluan. Lalu malamnya kamu menyesal sendiri.\n\nKalau kamu sedang mencari cara menahan emosi ke anak, tenang dulu, Bun. Kamu bukan ibu yang jahat. Kamu sedang lelah, dan lelah itu manusiawi.\n\nAllah memuji orang-orang yang menahan amarahnya dan memaafkan orang lain (QS. Ali 'Imran: 134). Perhatikan, kata yang Allah pakai adalah menahan, bukan tidak pernah marah. Rasa marah boleh datang. Yang Allah puji adalah usahamu tidak menurutinya (Tafsir Ibnu Katsir).\n\nLangkah kecil hari ini: saat dada mulai panas, berhenti sejenak dan ucapkan ta'awudz, seperti yang Nabi ﷺ ajarkan kepada orang yang sedang marah (HR. Bukhari no. 3282, Muslim no. 2610). Diam dulu, tarik napas, baru bicara 🤍\n\nBiasanya emosimu paling gampang naik jam berapa, Bun? Pagi yang buru-buru, atau sore yang capek?",
+      "hashtags": [
+        "ibumuslimah",
+        "renunganislam",
+        "menahanamarah",
+        "sabarmenghadapianak",
+        "parentingislami"
+      ]
+    },
+    "tiktok": {
+      "caption": "Cara menahan emosi ke anak waktu sabar tinggal setipis tisu, ada ayatnya, Bun. Allah memuji yang menahan amarah, bukan yang tidak pernah marah (QS. Ali 'Imran: 134). Kamu paling sering kepancing marah karena apa?",
+      "hashtags": [
+        "pengingatdiri",
+        "menahanamarah",
+        "sabarmenghadapianak",
+        "parentingislami"
+      ]
+    },
+    "youtube": {
+      "caption": "Ibu gampang marah bukan berarti ibu yang jahat, sering kali kamu hanya sedang lelah. Video ini membahas cara menahan emosi ke anak lewat QS. Ali 'Imran: 134: Allah memuji yang menahan amarah, bukan yang tidak pernah marah. Ada juga doa saat marah yang Nabi ﷺ ajarkan, sebagai langkah kecil untuk mengendalikan amarah.\n\nSumber: QS. Ali 'Imran: 134; Tafsir Ibnu Katsir QS. Ali 'Imran: 134; HR. Bukhari no. 3282, Muslim no. 2610.",
+      "hashtags": [
+        "menahanamarah",
+        "sabarmenghadapianak",
+        "parentingislami"
+      ],
+      "title": "Cara menahan emosi ke anak? Ini pesan QS. Ali 'Imran"
+    },
+    "facebook": {
+      "caption": "Suami baru pulang kerja, anak minta ditemani, padahal mereka tidak salah apa-apa. Tapi rasanya ingin meledak. Banyak ibu diam-diam bertanya bagaimana cara menahan emosi ke anak, lalu malamnya menangis karena merasa gagal.\n\nBun, Allah tidak memintamu tidak pernah marah. Allah memuji orang-orang yang menahan amarahnya dan memaafkan orang lain, dan Allah mencintai orang-orang yang berbuat baik (QS. Ali 'Imran: 134). Saat dada mulai panas, berhentilah sejenak, ucapkan \"A'udzu billahi minasy syaithanir rajim\", diam dulu, tarik napas, baru bicara (HR. Bukhari no. 3282, Muslim no. 2610).\n\nSetiap marah yang kamu tahan di depan anakmu, Allah melihatnya. Itu bukan kalah, itu ibadah. Semoga Allah melapangkan hati kita semua sebagai ibu. Aamiin 🤲",
+      "hashtags": [
+        "ibumuslimah",
+        "menahanamarah",
+        "renunganislam"
+      ]
+    }
+  },
+  "carouselCaptions": {
+    "instagram": {
+      "caption": "Cara menahan emosi ke anak, dari satu ayat yang Allah turunkan untuk hati yang mudah panas: QS. Ali 'Imran: 134.\n\nSlide-slide ini bukan untuk membuatmu merasa bersalah. Isinya pengingat bahwa rasa marah itu wajar, dan yang Allah nilai adalah usahamu menahannya. Di slide keenam ada satu langkah kecil yang bisa langsung kamu coba hari ini.\n\nGeser pelan-pelan, slide terakhir untukmu, Bun 🌿\n\nSlide mana yang paling \"ini aku banget\" buat kamu?",
+      "hashtags": [
+        "ibumuslimah",
+        "pengingatdiri",
+        "menahanamarah",
+        "sabarmenghadapianak",
+        "parentingislami"
+      ]
+    },
+    "facebook": {
+      "caption": "Catatan kecil untuk para ibu yang sabarnya sedang setipis tisu.\n\nKurang tidur, pekerjaan rumah tidak ada habisnya, lalu hal kecil saja bisa membuat emosi naik. Kalau kamu sedang mencari cara menahan emosi ke anak, mulailah dari sini: Allah memuji orang-orang yang menahan amarahnya dan memaafkan orang lain (QS. Ali 'Imran: 134). Menahan, bukan tidak pernah marah. Saat dada mulai panas, ucapkan ta'awudz, diam dulu, tarik napas, baru bicara (HR. Bukhari no. 3282, Muslim no. 2610).\n\nYa Allah, lapangkan hati para ibu, kuatkan kami menahan amarah, dan jadikan setiap sabar kami bernilai ibadah di sisi-Mu. Aamiin 🤍",
+      "hashtags": [
+        "ibumuslimah",
+        "menahanamarah",
+        "renunganislam"
+      ]
+    },
+    "tiktok": {
+      "caption": "Geser sampai slide terakhir, ada langkah kecil untuk saat dada mulai panas 🌙 Kamu tim yang langsung meledak, atau yang dipendam lalu menangis diam-diam?",
+      "hashtags": [
+        "pengingatdiri",
+        "menahanamarah",
+        "sabarmenghadapianak",
+        "ibugampangmarah"
+      ],
+      "title": "Cara menahan emosi ke anak menurut Al-Qur'an"
+    },
+    "threads": {
+      "caption": "Jujur, aku pernah marah ke anak cuma karena dia bertanya hal yang sama tiga kali. Lalu aku menemukan QS. Ali 'Imran: 134: Allah memuji yang menahan amarah, bukan yang tidak pernah marah. Rasanya lega sekali. Para ibu, cara menahan emosi ke anak versi kalian apa? Diam dulu, masuk kamar, atau cari jalan lain?",
+      "hashtags": [
+        "menahanamarah"
+      ]
+    },
+    "youtube": {
+      "caption": "Assalamu'alaikum, Bun 🤍 Postingan kali ini untuk kamu yang sedang mencari cara menahan emosi ke anak: Allah memuji orang-orang yang menahan amarahnya (QS. Ali 'Imran: 134), dan Nabi ﷺ mengajarkan ta'awudz saat marah datang (HR. Bukhari no. 3282, Muslim no. 2610). Ceritakan di kolom komentar, hal kecil apa yang paling sering membuat sabarmu habis?",
+      "hashtags": [
+        "menahanamarah",
+        "sabarmenghadapianak",
+        "ibumuslimah"
+      ]
+    }
+  },
+  "audio": [
+    "suara-1-mxt32vv7.wav",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "audioSeconds": [
+    6.36,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "voiceModel": "gemini-3.1-flash-tts-preview"
 }

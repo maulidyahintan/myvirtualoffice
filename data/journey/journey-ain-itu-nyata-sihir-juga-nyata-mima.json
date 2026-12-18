@@ -2,7 +2,7 @@
   "id": "journey-ain-itu-nyata-sihir-juga-nyata-mima",
   "status": "ready",
   "created": "2026-12-17T09:20:19.906Z",
-  "updated": "2026-12-17T10:36:31.921Z",
+  "updated": "2026-12-18T14:30:19.089Z",
   "idea": {
     "theme": "ain itu nyata, sihir juga nyata",
     "feeling": "tau ga ? tidak semua orang berbahagia dengan kebahagiaan kita, begitu juga…",
@@ -115,6 +115,21 @@
       "time": "2026-12-17T10:36:31.921Z",
       "by": "drive",
       "message": "Diunggah ke Google Drive (8 file)"
+    },
+    {
+      "time": "2026-12-18T14:23:58.923Z",
+      "by": "journey-caption",
+      "message": "Caption ditulis: 9 dari 9 (kata kunci: cara menghindari penyakit ain)"
+    },
+    {
+      "time": "2026-12-18T14:30:18.675Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (8 file)"
+    },
+    {
+      "time": "2026-12-18T14:30:19.089Z",
+      "by": "kalender",
+      "message": "Gagal membuat jadwal di Google Kalender: Google Calendar API has not been used in project 546423402128 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/calendar-json.googleapis.com/overview?project=546423402128 then retry. If you enabled this API recently, wait a few minutes for the action to p"
     }
   ],
   "script": {
@@ -252,44 +267,38 @@
   },
   "captions": {
     "instagram": {
-      "caption": "Pernah ikut senang untuk orang lain, tapi diam-diam ada rasa sesak juga di dada? 🤍\n\nKamu tidak sendirian. Rasa itu datang tanpa diundang, dan hati siapa pun bisa merasakannya. Rasulullah ﷺ bersabda, \"Ain itu benar adanya\" (HR. Bukhari no. 5740 dan Muslim no. 2187). Karena itu, menjaga hati dari iri dan hasad bukan cuma soal orang lain. Ini juga soal hati kita sendiri.\n\nAllah mengajarkan kita berlindung dari kejahatan bisikan setan yang bersembunyi, yang membisikkan ke dalam dada manusia (QS. An-Nas: 4–5). Ibnu Abbas menjelaskan, bisikan itu mundur saat kita mengingat Allah (Tafsir Ibnu Katsir, QS. An-Nas: 4).\n\nLangkah kecil hari ini: setiap kali melihat nikmat orang lain, doakan keberkahan untuknya (HR. Ibnu Majah no. 3509). Doa itu menjaga hatimu, dan hati mereka juga. 🌿\n\nTulis aamiin kalau kamu juga sedang belajar menjaga hati.",
+      "caption": "Ada rasa sesak saat lihat orang lain bahagia? Kamu tidak sendirian, dan rasa itu bisa dijaga. 🤍\n\nAin itu nyata. Dan ternyata, cara menghindari penyakit ain dimulai dari hati kita sendiri, bukan hanya dari hati orang lain. Rasa sesak itu manusiawi, tapi kalau dibiarkan, ia tumbuh jadi prasangka dan benci.\n\nRasulullah ﷺ bersabda, \"Ain itu benar adanya\" (HR. Bukhari no. 5740 & Muslim no. 2187). Allah mengajarkan kita berlindung dari bisikan setan yang bersembunyi di dalam dada (QS. An-Nas: 4–5). Ibnu Abbas menjelaskan, bisikan itu mundur saat kita mengingat Allah (Tafsir Ibnu Katsir).\n\nLangkah kecil hari ini: setiap melihat nikmat orang lain, doakan keberkahan untuknya (HR. Ibnu Majah no. 3509). Itu menjaga hatimu, dan hati mereka.\n\nKamu lebih sering merasa jadi yang diiri, atau yang diam-diam merasa iri? Kita sama-sama belajar ya. 🌿",
       "hashtags": [
-        "renunganislam",
         "pengingatdiri",
-        "ainitunyata",
-        "menjagahati",
-        "penyakithati"
+        "muslimah",
+        "penyakitain",
+        "irihati",
+        "hasad"
       ]
     },
     "tiktok": {
-      "caption": "Ain itu nyata. Ini cara menjaga hati dari iri dan hasad menurut Al-Qur'an dan hadits: ingat Allah, lalu doakan keberkahan untuk nikmat orang lain. Kamu lebih sering takut kena ain, atau takut hatimu sendiri yang iri?",
+      "caption": "Cara menghindari penyakit ain ternyata dimulai dari hati kita sendiri. Saat lihat nikmat orang lain, doakan keberkahan untuknya. Pernah nggak, kamu merasa sesak lihat kebahagiaan orang lain?",
       "hashtags": [
-        "dakwahislam",
-        "renunganislam",
-        "ainitunyata",
-        "menjagahati"
+        "pengingatdiri",
+        "penyakitain",
+        "irihati",
+        "hasad"
       ]
     },
     "youtube": {
-      "caption": "Ain itu nyata, dan rasa iri bisa muncul di hati siapa pun, termasuk hati kita sendiri. Renungan islam ini mengajak kamu berlindung kepada Allah dari bisikan setan di dalam dada, sesuai penjelasan Ibnu Abbas bahwa bisikan itu mundur saat kita mengingat Allah. Langkah kecilnya: doakan keberkahan setiap kali melihat nikmat orang lain.\n\nSumber: HR. Bukhari no. 5740 & Muslim no. 2187; QS. An-Nas: 4–5; Tafsir Ibnu Katsir QS. An-Nas: 4; HR. Ibnu Majah no. 3509.",
+      "caption": "Ain itu nyata, dan cara menghindari penyakit ain dimulai dari menjaga hati kita sendiri dari rasa iri dan hasad. Allah mengajarkan kita berlindung dari bisikan setan dalam hati, yang mundur saat kita mengingat Allah. Langkah kecilnya: doakan keberkahan setiap kali melihat nikmat orang lain.\n\nSumber: HR. Bukhari no. 5740 & Muslim no. 2187 · QS. An-Nas: 4–5 · Tafsir Ibnu Katsir, QS. An-Nas: 4 · HR. Ibnu Majah no. 3509",
       "hashtags": [
-        "ainitunyata",
-        "renunganislam",
-        "menjagahati"
+        "penyakitain",
+        "irihati",
+        "hasad"
       ],
-      "title": "Ain itu nyata: cara menjaga hati dari iri dan hasad"
+      "title": "Cara menghindari penyakit ain, mulai dari hati sendiri"
     },
     "facebook": {
-      "caption": "Ada saat ketika kita melihat teman menikah, saudara dapat rezeki, atau tetangga diberi nikmat yang lama kita harapkan. Kita ikut tersenyum, tapi di dalam ada rasa sesak yang tidak pernah kita undang. Itu manusiawi. Tapi kalau dibiarkan, rasa itu bisa berubah jadi prasangka, kebencian, dan batin yang lelah sendiri.\n\nRasulullah ﷺ bersabda, \"Ain itu benar adanya\" (HR. Bukhari no. 5740 dan Muslim no. 2187). Allah pun mengajarkan kita berlindung dari bisikan setan yang bersembunyi di dalam dada manusia (QS. An-Nas: 4–5). Ibnu Abbas menjelaskan, bisikan itu mundur saat kita mengingat Allah (Tafsir Ibnu Katsir).\n\nMulai hari ini, saat melihat nikmat orang lain, doakan keberkahan untuknya (HR. Ibnu Majah no. 3509). Semoga Allah menjaga hati kita, hati keluarga kita, dan hati orang-orang di sekitar kita. Aamiin 🤲",
+      "caption": "Pernahkah kamu ikut tersenyum melihat kabar bahagia seseorang, tapi diam-diam ada rasa sesak di dada? Rasa itu datang tanpa diundang. Kita manusia, hati siapa pun bisa tergelincir ke sana. Ain itu nyata, dan cara menghindari penyakit ain justru dimulai dari menjaga hati kita sendiri.\n\nRasulullah ﷺ bersabda, \"Ain itu benar adanya\" (HR. Bukhari no. 5740 & Muslim no. 2187). Allah mengajarkan kita berlindung dari bisikan setan yang bersembunyi di dalam dada (QS. An-Nas: 4–5). Ibnu Abbas menjelaskan, bisikan itu mundur ketika kita mengingat Allah (Tafsir Ibnu Katsir).\n\nMulai hari ini, setiap melihat nikmat orang lain, doakan keberkahan untuknya (HR. Ibnu Majah no. 3509). Semoga Allah membersihkan hati kita dari iri, dan menjaga kita serta keluarga kita dari segala keburukan. Aamiin 🤲",
       "hashtags": [
-        "renunganislam",
-        "ainitunyata",
-        "menjagahati"
-      ]
-    },
-    "threads": {
-      "caption": "Kadang yang paling susah dijaga dari iri bukan hati orang lain, tapi hati kita sendiri. Aku sedang belajar satu hal kecil: setiap melihat nikmat orang lain, langsung doakan keberkahan untuknya. Kamu biasanya melakukan apa kalau rasa sesak itu datang?",
-      "hashtags": [
+        "penyakitain",
+        "irihati",
         "renunganislam"
       ]
     }
@@ -332,7 +341,7 @@
   "drive": {
     "folderId": "1ohrMHyXm4GZPW1Hgw6W7Nt7GCeFZwbDA",
     "url": "https://drive.google.com/drive/folders/1ohrMHyXm4GZPW1Hgw6W7Nt7GCeFZwbDA",
-    "uploadedAt": "2026-12-17T10:36:31.917Z",
+    "uploadedAt": "2026-12-18T14:30:18.675Z",
     "files": {
       "reel.mp4": "1LSiyOfJgfu92YzjWQkxlcNdkNnK90yEn",
       "slide-01.jpg": "1_tV_XZPbMY5bgkwz_0STWdiHzQIGhi1o",
@@ -342,6 +351,50 @@
       "slide-05.jpg": "1cQ5efci9jPLoXnGLH693Wv_OGyRVeAVy",
       "slide-06.jpg": "1GEeISde5vR2p6Gje1Y8w6pHw3XVXjX2z",
       "caption.txt": "1OeS7_bOYmEgwcJUluAnuxbuEK8sSf4sa"
+    }
+  },
+  "carouselCaptions": {
+    "instagram": {
+      "caption": "2 langkah kecil, cara menghindari penyakit ain dan hasad yang bisa kamu mulai hari ini 🌿\n\nSlide-slide ini bukan hanya soal menjaga diri dari pandangan orang lain. Ada bagian yang lebih jujur: menjaga hati kita sendiri, karena yang pertama tersiksa oleh hasad adalah hati pemiliknya. Di Al-Falaq, Allah sendiri mengajarkan kita berlindung dari kejahatan orang yang dengki (QS. Al-Falaq: 5).\n\nBaca pelan-pelan sampai slide terakhir, lalu kembali lagi saat hatimu mulai sesak.\n\nDari dua langkah di slide 5, mana yang paling ingin kamu mulai duluan?",
+      "hashtags": [
+        "pengingatdiri",
+        "muslimah",
+        "penyakitain",
+        "hasad",
+        "irihati"
+      ]
+    },
+    "facebook": {
+      "caption": "Catatan kecil untuk hati kita hari ini. Tidak semua orang ikut senang saat kita bahagia. Dan kalau mau jujur, kadang kita pun begitu. Ain itu nyata, dan cara menghindari penyakit ain ternyata bukan hanya soal orang lain, tapi juga soal hati kita sendiri.\n\nRasulullah ﷺ bersabda, \"Ain itu benar adanya\" (HR. Bukhari no. 5740 & Muslim no. 2187). Bisikan setan bisa masuk ke dalam dada, membuat kita berprasangka dan membenci orang yang tak bersalah (QS. An-Nas: 4–5). Maka ada dua langkah kecil: membaca Al-Ikhlas, Al-Falaq, dan An-Nas tiga kali pagi dan petang (HR. Abu Dawud no. 5082, At-Tirmidzi no. 3575), dan mendoakan keberkahan setiap kali melihat nikmat orang lain (HR. Ibnu Majah no. 3509).\n\nSemoga Allah membersihkan hati kita dari iri, dan menjaga kita dari kejahatan orang yang dengki. Allah-lah sebaik-baik Penjaga (QS. Yusuf: 64). Aamiin 🤲",
+      "hashtags": [
+        "penyakitain",
+        "hasad",
+        "renunganislam"
+      ]
+    },
+    "tiktok": {
+      "caption": "Geser pelan-pelan, langkah kecilnya ada di slide 5. Kamu sudah rutin baca Al-Ikhlas, Al-Falaq, dan An-Nas pagi dan petang, atau baru mau mulai?",
+      "hashtags": [
+        "pengingatdiri",
+        "penyakitain",
+        "hasad",
+        "irihati"
+      ],
+      "title": "Cara menghindari penyakit ain dan hasad menurut Islam"
+    },
+    "threads": {
+      "caption": "Jujur, pernah nggak ikut bilang \"selamat ya\", tapi hati justru sesak lihat orang lain bahagia? Ternyata cara menghindari penyakit ain dimulai dari hati sendiri: doakan keberkahan untuknya, dan baca Al-Ikhlas, Al-Falaq, An-Nas pagi dan petang. Menurutmu, lebih berat menjaga hati sendiri, atau menghadapi orang yang iri sama kita?",
+      "hashtags": [
+        "penyakitain"
+      ]
+    },
+    "youtube": {
+      "caption": "Assalamu'alaikum, teman-teman Tasnie Journey 🤍 Kali ini kita belajar cara menghindari penyakit ain dan hasad: mengenali rasa sesak yang tak diundang, memahami bahwa ain itu nyata (HR. Bukhari no. 5740 & Muslim no. 2187), lalu dua langkah kecil, yaitu membaca tiga surat perlindungan pagi dan petang dan mendoakan keberkahan untuk nikmat orang lain. Tulis aamiin di kolom komentar kalau kamu juga sedang belajar membersihkan hati dari iri.",
+      "hashtags": [
+        "penyakitain",
+        "hasad",
+        "irihati"
+      ]
     }
   }
 }

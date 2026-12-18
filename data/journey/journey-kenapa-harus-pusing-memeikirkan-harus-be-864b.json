@@ -2,7 +2,7 @@
   "id": "journey-kenapa-harus-pusing-memeikirkan-harus-be-864b",
   "status": "ready",
   "created": "2026-12-17T00:45:17.435Z",
-  "updated": "2026-12-17T10:31:17.441Z",
+  "updated": "2026-12-18T14:29:05.287Z",
   "idea": {
     "theme": "kenapa harus pusing memeikirkan harus berbuat apa? bagaimana besok ?",
     "feeling": "kita manusia bingung banget harus bagaimana agar bagaimana, besok gimana nanti bagaimana, semuanya pusing difikirin",
@@ -124,6 +124,21 @@
       "time": "2026-12-17T10:31:17.440Z",
       "by": "youtube",
       "message": "Jadwal tayang YouTube dipindah ke slotnya: 2026-12-18 11:00 WIB"
+    },
+    {
+      "time": "2026-12-18T14:22:49.102Z",
+      "by": "journey-caption",
+      "message": "Caption ditulis: 9 dari 9 (kata kunci: cara tenang saat overthinking masa depan)"
+    },
+    {
+      "time": "2026-12-18T14:29:04.984Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (9 file)"
+    },
+    {
+      "time": "2026-12-18T14:29:05.287Z",
+      "by": "kalender",
+      "message": "Gagal membuat jadwal di Google Kalender: Google Calendar API has not been used in project 546423402128 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/calendar-json.googleapis.com/overview?project=546423402128 then retry. If you enabled this API recently, wait a few minutes for the action to p"
     }
   ],
   "script": {
@@ -246,44 +261,38 @@
   },
   "captions": {
     "instagram": {
-      "caption": "Belum juga tidur, kepalamu sudah sibuk menyusun skenario besok. Kalau ini gagal, terus gimana? 🌙\n\nItu wajar, kok. Kamu manusia. Kamu punya rencana, dan wajar juga punya rasa takut. Tapi kalau kamu sedang mencari cara tenang saat overthinking, coba tarik napas sebentar, lalu lihat seekor makhluk kecil yang Allah abadikan dalam Al-Qur'an.\n\nAllah mengilhamkan kepada lebah di mana ia membangun sarang dan ke mana ia terbang mencari makan. Allah juga memudahkan jalannya (QS. An-Nahl: 68–69). Menurut Tafsir Ibnu Katsir, karena jalan itu dimudahkan, lebah bisa pulang ke sarangnya tanpa tersesat. Kalau lebah kecil saja Allah bimbing, apalagi kamu.\n\nTugasmu berusaha. Mengatur hasilnya, itu urusan Allah. Hari ini, kerjakan saja satu hal yang ada di depanmu, lalu bisikkan: \"Cukuplah Allah bagiku, tiada Tuhan selain Allah, kepada-Nya aku bertawakal\" (QS. At-Taubah: 129).\n\nSatu hal kecil apa yang mau kamu kerjakan hari ini? 🤍",
+      "caption": "Malam-malam kepikiran \"besok gimana, nanti gimana\" sampai susah tidur? 🌙\n\nKalau kamu lagi cari cara tenang saat overthinking masa depan, kamu nggak sendirian. Punya rencana dan punya rasa takut itu manusiawi. Kamu bukan lemah.\n\nAllah mengilhamkan kepada lebah di mana membangun sarang dan ke mana terbang mencari makan. Jalannya dimudahkan, sampai lebah pulang tanpa tersesat (QS. An-Nahl: 68–69, Tafsir Ibnu Katsir). Lebah kecil saja Allah bimbing, apalagi kamu.\n\nHari ini, kerjakan satu hal saja yang ada di depanmu. Lalu bisikkan: \"Cukuplah Allah bagiku, tiada Tuhan selain Allah, kepada-Nya aku bertawakal\" (QS. At-Taubah: 129).\n\nSatu hal kecil apa yang mau kamu kerjakan hari ini?",
       "hashtags": [
-        "renunganislam",
-        "pengingatdiri",
-        "tawakal",
         "overthinking",
-        "suratannahl"
+        "tawakal",
+        "suratannahl",
+        "pengingatdiri",
+        "muslimah"
       ]
     },
     "tiktok": {
-      "caption": "Cara tenang saat overthinking mikirin masa depan, belajar dari lebah di QS. An-Nahl: 68–69. Kalau lebah kecil saja Allah bimbing sampai pulang tanpa tersesat, apalagi kamu. Hal apa yang paling sering bikin kamu kepikiran soal besok?",
+      "caption": "Cara tenang saat overthinking masa depan: belajar dari lebah yang Allah bimbing pulang tanpa tersesat (QS. An-Nahl: 68–69). Tugasmu berusaha, hasilnya urusan Allah. Hal apa yang paling bikin kamu kepikiran soal besok?",
       "hashtags": [
-        "dakwahislam",
         "renunganislam",
         "overthinking",
-        "tawakal"
+        "tawakal",
+        "masadepan"
       ]
     },
     "youtube": {
-      "caption": "Kepala penuh mikirin besok harus gimana? Renungan Islam ini mengajak kamu belajar tawakal kepada Allah dari lebah, makhluk kecil yang Allah ilhamkan ke mana harus terbang dan Allah mudahkan jalan pulangnya. Tugasmu berusaha, hasilnya serahkan kepada Allah, lalu amalkan doa tawakal dari QS. At-Taubah: 129.\n\nSumber: QS. An-Nahl: 68–69 (Tafsir Ibnu Katsir); QS. At-Taubah: 129.",
+      "caption": "Cara tenang saat overthinking masa depan, lewat lebah yang Allah ilhamkan jalan hidupnya dalam Al-Qur'an. Kalau kamu sedang cemas memikirkan hari esok atau takut masa depan, renungan ini mengajakmu mengerjakan satu hal hari ini, lalu bertawakal kepada Allah dengan doa dari QS. At-Taubah: 129.\n\nSumber: QS. An-Nahl: 68–69 (Tafsir Ibnu Katsir), QS. At-Taubah: 129.",
       "hashtags": [
-        "renunganislam",
         "overthinking",
-        "tawakal"
+        "tawakal",
+        "suratannahl"
       ],
-      "title": "Overthinking soal besok? Belajar tenang dari lebah"
+      "title": "Overthinking masa depan? Belajar tenang dari lebah"
     },
     "facebook": {
-      "caption": "Ada malam-malam ketika badan sudah berbaring, tapi pikiran masih bekerja. Besok harus bagaimana? Kalau rencana ini tidak berjalan, lalu apa? Kalau kamu sedang di malam seperti itu, pelan-pelan dulu, ya. Kamu tidak harus memikirkan semuanya sekaligus.\n\nDalam QS. An-Nahl: 68–69, Allah bercerita tentang lebah. Lebah tidak pernah belajar di mana harus membangun sarang atau ke mana harus terbang mencari makan. Allah yang mengilhamkan semuanya. Menurut Tafsir Ibnu Katsir, Allah memudahkan jalannya, sehingga lebah selalu bisa pulang ke sarangnya tanpa tersesat. Kalau makhluk sekecil itu saja Allah bimbing, apalagi kamu.\n\nTugas kita berusaha, sedangkan hasilnya urusan Allah. Semoga Allah menenangkan hati kita yang lelah memikirkan hari esok, dan menjadikan kita hamba yang bertawakal: \"Cukuplah Allah bagiku, tiada Tuhan selain Allah, kepada-Nya aku bertawakal\" (QS. At-Taubah: 129). Tulis aamiin kalau kamu juga sedang belajar berserah. 🤲",
+      "caption": "Pernah nggak, badan sudah rebahan tapi kepala masih sibuk memikirkan besok? Cemas memikirkan hari esok itu wajar. Kita manusia, punya rencana, punya rasa takut. Ini sedikit cara tenang saat overthinking masa depan.\n\nAllah mengabadikan seekor makhluk kecil dalam Al-Qur'an, yaitu lebah. Lebah tidak pernah ikut kursus. Allah yang mengilhamkan di mana ia membangun rumah dan ke mana ia terbang mencari makan. Jalannya dimudahkan, sampai ia pulang ke sarang tanpa tersesat (QS. An-Nahl: 68–69, Tafsir Ibnu Katsir). Kalau lebah kecil saja Allah bimbing, apalagi kita.\n\nSemoga Allah menenangkan hati kita dan memudahkan setiap langkah kita esok hari. Aamiin 🤲",
       "hashtags": [
-        "renunganislam",
-        "tawakalkepadaAllah",
-        "pengingatdiri"
-      ]
-    },
-    "threads": {
-      "caption": "Aku sering capek sendiri mikirin besok. Lalu aku ingat lebah: Allah mengilhamkan ke mana ia harus terbang, dan Allah memudahkan jalannya sampai ia pulang tanpa tersesat (QS. An-Nahl: 68–69). Kalau lebah saja Allah bimbing, kenapa aku merasa harus mengatur semuanya sendiri? Kamu biasanya overthinking soal apa?",
-      "hashtags": [
+        "tawakal",
+        "overthinking",
         "renunganislam"
       ]
     }
@@ -331,7 +340,7 @@
   "drive": {
     "folderId": "1qn5pt2-hSPqpPDvNsHGpD9GeVEnVl0qT",
     "url": "https://drive.google.com/drive/folders/1qn5pt2-hSPqpPDvNsHGpD9GeVEnVl0qT",
-    "uploadedAt": "2026-12-17T10:25:21.264Z",
+    "uploadedAt": "2026-12-18T14:29:04.984Z",
     "files": {
       "reel.mp4": "1X_mZOnEdbjEOTUcsV2EKUYp_hr__zv3v",
       "slide-01.jpg": "1f0CQJsIegwR7kIX6sqXtNK7f4f8B47dC",
@@ -342,6 +351,50 @@
       "slide-06.jpg": "1R6Lq0wXIZIMEFxvjrrxmxgi9rtzYBymt",
       "slide-07.jpg": "1_A6Yi-suempBLR2BLn442yA_d2XUQcQs",
       "caption.txt": "1qXzMNPDt3cul6NEzQpV68C79gCP5X40W"
+    }
+  },
+  "carouselCaptions": {
+    "instagram": {
+      "caption": "Cara tenang saat overthinking masa depan, lewat 1 makhluk kecil yang Allah abadikan dalam Al-Qur'an 🌿\n\nLebah tidak tahu peta, tapi selalu pulang ke sarangnya. Bukan karena ia pintar merencanakan, tapi karena Allah yang membimbing dan memudahkan jalannya (QS. An-Nahl: 68–69, Tafsir Ibnu Katsir).\n\nGeser pelan-pelan. Di slide 6 ada satu langkah kecil dan doa pendek yang bisa kamu bisikkan hari ini.\n\nKamu paling sering overthinking soal apa: kerjaan, jodoh, keluarga, atau rezeki?",
+      "hashtags": [
+        "overthinking",
+        "tawakal",
+        "suratannahl",
+        "muhasabahdiri",
+        "muslimah"
+      ]
+    },
+    "facebook": {
+      "caption": "Beberapa hari ini saya belajar satu hal tentang cara tenang saat overthinking masa depan. Pelajarannya datang dari lebah.\n\nDalam QS. An-Nahl: 68–69, Allah menceritakan bagaimana lebah diilhamkan untuk membangun sarang, mencari makan dari segala buah, lalu menempuh jalan yang sudah dimudahkan. Ibnu Katsir menjelaskan, karena itulah lebah bisa pulang ke sarangnya tanpa tersesat. Kalau lebah kecil saja Allah bimbing, apalagi kita yang selalu berdoa kepada Allah.\n\nTugas kita berusaha, hasilnya urusan Allah. Semoga kita dimampukan mengerjakan bagian kita hari ini dan menyerahkan sisanya kepada Allah. Aamiin 🤍",
+      "hashtags": [
+        "tawakal",
+        "overthinking",
+        "renunganislam"
+      ]
+    },
+    "tiktok": {
+      "caption": "Geser sampai slide terakhir, ada doa pendek dari QS. At-Taubah: 129 untukmu. Kamu tim yang mikirin semua rencana sampai detail, atau yang jalanin dulu baru mikir?",
+      "hashtags": [
+        "renunganislam",
+        "overthinking",
+        "tawakal",
+        "masadepan"
+      ],
+      "title": "Cara tenang saat overthinking masa depan"
+    },
+    "threads": {
+      "caption": "Overthinking masa depan itu capek ya. Kadang aku ingat lebah: nggak pernah ikut kursus, tapi Allah bimbing jalannya sampai pulang tanpa tersesat (QS. An-Nahl: 68–69). Kalau lebah saja Allah tuntun, apalagi kita. Kamu sekarang lagi kepikiran soal apa?",
+      "hashtags": [
+        "overthinking"
+      ]
+    },
+    "youtube": {
+      "caption": "Assalamu'alaikum, teman-teman 🤍 Kalau kamu lagi cemas memikirkan hari esok, slide ini mengajak belajar cara tenang saat overthinking masa depan dari lebah, yang jalannya Allah mudahkan sampai pulang tanpa tersesat (QS. An-Nahl: 68–69). Di akhir ada satu langkah kecil dan doa tawakal dari QS. At-Taubah: 129. Hari ini, satu hal apa yang mau kamu kerjakan dulu? Tulis di kolom komentar, ya.",
+      "hashtags": [
+        "overthinking",
+        "tawakal",
+        "suratannahl"
+      ]
     }
   }
 }

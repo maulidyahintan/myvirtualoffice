@@ -2,7 +2,7 @@
   "id": "journey-lelah-ingin-menyerah-actf",
   "status": "needs_review",
   "created": "2026-12-16T10:19:11.331Z",
-  "updated": "2026-12-17T10:43:39.223Z",
+  "updated": "2026-12-18T14:25:43.139Z",
   "idea": {
     "theme": "lelah & ingin menyerah",
     "feeling": "capek banget, rasanya pengen berhenti aja dari semuanya. Bahkan sempat kepikiran 'andai aku nggak pernah ada'",
@@ -184,6 +184,11 @@
       "time": "2026-12-17T10:43:39.223Z",
       "by": "video-creator",
       "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-18T14:25:43.138Z",
+      "by": "journey-caption",
+      "message": "Caption ditulis: 9 dari 9 (kata kunci: capek banget ingin menyerah)"
     }
   ],
   "script": {
@@ -430,47 +435,85 @@
   "animationKey": "fdb281ca",
   "captions": {
     "instagram": {
-      "caption": "Ada hari-hari ketika bangun pagi saja terasa berat, dan kamu diam-diam berharap semuanya berhenti. 🤍\n\nKalau kamu sedang mencari renungan islam saat lelah dan ingin menyerah, perasaan itu tidak membuatmu jauh dari Allah. Maryam, perempuan yang Allah pilih di atas perempuan semesta alam (QS. Ali 'Imran: 42), pernah sampai berkata, \"Aduhai, alangkah baiknya aku mati sebelum ini\" (QS. Maryam: 23). Ia sendirian, menahan sakit, dan takut pada tuduhan kaumnya (Tafsir Ibnu Katsir).\n\nJawaban yang datang bukan teguran, tapi \"Jangan bersedih\". Lalu air, kurma, dan satu tugas kecil: goyangkan pangkal pohon kurma itu (QS. Maryam: 24–26). Padahal Allah mampu menjatuhkan kurmanya tanpa itu (Tafsir Al-Qurthubi). Allah tidak memintamu kuat. Cukup bergerak sedikit.\n\nIni bukan izin untuk berharap mati, karena Rasulullah ﷺ melarangnya (HR. Bukhari no. 5671, Muslim no. 2680). Hari ini, pilih satu langkah kecil: minum, makan, berwudhu, atau shalat dua rakaat. Lalu bisikkan \"Hasbiyallah\", cukuplah Allah bagiku (QS. At-Taubah: 129).\n\nKalau pikiran \"ingin tidak ada\" terus datang, tolong jangan dipendam sendiri. Ceritakan ke orang yang kamu percaya atau tenaga profesional, telepon 119 ekstensi 8 (layanan kesehatan jiwa Kemenkes), atau datangi IGD/puskesmas terdekat. Mencari pertolongan juga termasuk \"goyangan kecil\" itu.\n\nLangkah kecil mana yang paling sanggup kamu lakukan hari ini?",
+      "caption": "Ada hari-hari ketika bangun pagi saja rasanya berat sekali.\n\nKalau kamu sedang capek banget ingin menyerah, sampai sempat kepikiran \"andai aku nggak pernah ada\", perasaan itu bukan tanda imanmu lemah. Maryam, perempuan yang Allah pilih di atas perempuan semesta alam (QS. Ali 'Imran: 42), pernah sampai di titik itu (QS. Maryam: 23).\n\nJawaban Allah untuknya bukan teguran, tapi \"jangan bersedih\". Lalu air, kurma, dan satu tugas kecil: menggoyangkan pangkal pohon kurma (QS. Maryam: 24–25). Allah tidak memintamu kuat. Cukup bergerak sedikit.\n\nHari ini, pilih satu saja: minum, makan, wudhu, atau shalat dua rakaat. Lalu bisikkan \"Hasbiyallah, cukuplah Allah bagiku\" (QS. At-Taubah: 129). Kalau pikiran ingin tidak ada terus datang, ceritakan ke orang yang kamu percaya, atau hubungi 119 ekstensi 8 (layanan kesehatan jiwa Kemenkes). 🤍\n\nGoyangan kecil mana yang mau kamu coba hari ini?",
       "hashtags": [
-        "renunganislam",
-        "pengingatdiri",
         "kisahmaryam",
-        "inginmenyerah",
-        "tawakalkepadaallah"
+        "janganmenyerah",
+        "lelahhati",
+        "renunganislam",
+        "muslimah"
       ]
     },
     "tiktok": {
-      "caption": "Capek banget dan ingin menyerah? Ini jawaban Al-Qur'an lewat kisah Maryam di pangkal pohon kurma (QS. Maryam: 23–26). Kalau pikiran \"ingin tidak ada\" terus datang, cerita ke orang terpercaya atau telepon 119 ext 8. Hari ini kamu sanggup melangkah kecil yang mana?",
-      "hashtags": [
-        "dakwahislam",
-        "renunganislam",
-        "kisahmaryam",
-        "inginmenyerah"
-      ]
-    },
-    "youtube": {
-      "caption": "Renungan islam untuk kamu yang lelah dan ingin menyerah. Maryam pernah berada di titik paling berat, lalu Allah menjawab dengan \"jangan bersedih\", air, kurma, dan satu tugas kecil: menggoyangkan pangkal pohon kurma. Allah tidak memintamu kuat, cukup bergerak sedikit. Kalau pikiran \"ingin tidak ada\" terus datang, cerita ke orang yang kamu percaya atau hubungi 119 ekstensi 8 (layanan kesehatan jiwa Kemenkes).\n\nSumber: QS. Ali 'Imran: 42; QS. Maryam: 23–26; QS. At-Taubah: 129; HR. Bukhari no. 5671, Muslim no. 2680; Tafsir Ibnu Katsir & Al-Qurthubi.",
-      "hashtags": [
-        "kisahmaryam",
-        "renunganislam",
-        "inginmenyerah"
-      ],
-      "title": "Capek dan Ingin Menyerah? Kisah Maryam di Pohon Kurma"
-    },
-    "facebook": {
-      "caption": "Di sebuah tempat yang jauh, seorang perempuan bersandar pada pangkal pohon kurma. Ia sendirian, menahan sakit akan melahirkan, dan takut pada omongan kaumnya. Dialah Maryam, perempuan yang Allah pilih di atas perempuan semesta alam (QS. Ali 'Imran: 42). Di titik itu ia berkata, \"Aduhai, alangkah baiknya aku mati sebelum ini\" (QS. Maryam: 23).\n\nJawaban yang datang bukan teguran, tapi \"Jangan bersedih\". Lalu air, kurma, dan satu tugas kecil: goyangkan pangkal pohon kurma itu (QS. Maryam: 24–26). Allah mampu menjatuhkan kurmanya tanpa goyangan itu, tapi Allah mengajarkan untuk bergerak sedikit (Tafsir Al-Qurthubi). Ini bukan izin berharap mati, karena Rasulullah ﷺ melarangnya (HR. Bukhari no. 5671, Muslim no. 2680). Ini bukti bahwa perasaan seberat itu pun didengar Allah.\n\nKalau hari ini kamu sedang lelah dan ingin menyerah, pilih satu langkah kecil: minum, makan, berwudhu, atau shalat dua rakaat, lalu ucapkan \"Hasbiyallah\" (QS. At-Taubah: 129). Kalau pikiran \"ingin tidak ada\" terus datang, ceritakan ke orang yang kamu percaya, telepon 119 ekstensi 8 (layanan kesehatan jiwa Kemenkes), atau datangi IGD/puskesmas terdekat. Semoga Allah meringankan setiap beban yang sedang kita pikul. Aamiin. 🤲",
+      "caption": "Capek banget ingin menyerah? Maryam pun pernah berkata \"andai aku mati sebelum ini\", dan Allah menjawabnya dengan lembut (QS. Maryam: 23–25). Langkah kecil apa yang sanggup kamu lakukan hari ini: minum, wudhu, atau cerita ke seseorang?",
       "hashtags": [
         "renunganislam",
         "kisahmaryam",
+        "janganmenyerah",
         "lelahhati"
       ]
     },
-    "threads": {
-      "caption": "Maryam pernah secapek itu sampai berkata \"andai aku mati sebelum ini\" (QS. Maryam: 23). Allah tidak menegurnya. Allah memberinya air, kurma, dan satu tugas kecil: goyangkan pohon kurma itu. Kalau pikiran \"ingin tidak ada\" terus datang, tolong cerita ke orang yang kamu percaya atau telepon 119 ext 8. 🤍 Hari ini, langkah kecil apa yang masih sanggup kamu ambil?",
+    "youtube": {
+      "caption": "Capek banget ingin menyerah, sampai merasa lelah dengan hidup? Maryam pun pernah sampai di titik itu, dan Allah menjawabnya dengan \"jangan bersedih\" serta satu tugas kecil: menggoyangkan pangkal pohon kurma. Allah tidak memintamu kuat, cukup bergerak sedikit, lalu bisikkan \"Hasbiyallah\". Kalau butuh teman bicara, hubungi 119 ekstensi 8 (layanan kesehatan jiwa Kemenkes).\n\nSumber: QS. Ali 'Imran: 42; QS. Maryam: 23–25; Tafsir Al-Qurthubi, QS. Maryam: 25; HR. Bukhari no. 5671, Muslim no. 2680; QS. At-Taubah: 129.",
       "hashtags": [
+        "kisahmaryam",
+        "janganmenyerah",
+        "lelahhati"
+      ],
+      "title": "Capek banget ingin menyerah? Ini kisah Maryam"
+    },
+    "facebook": {
+      "caption": "Pernahkah kamu merasa begitu lelah sampai ingin berhenti dari semuanya? Kalau hari ini kamu capek banget ingin menyerah, kamu tidak sendirian. Maryam, perempuan mulia pilihan Allah, pernah bersandar di pangkal pohon kurma. Ia sendirian, menahan sakit melahirkan, dan takut pada omongan kaumnya. Ia berkata, \"Aduhai, alangkah baiknya aku mati sebelum ini\" (QS. Maryam: 23).\n\nAllah tidak menegurnya. Allah menghiburnya, \"Janganlah kamu bersedih\", lalu memberinya air, kurma, dan satu tugas kecil: menggoyangkan pangkal pohon kurma (QS. Maryam: 24–25). Padahal Allah mampu menjatuhkan kurma itu tanpa goyangan apa pun (Tafsir Al-Qurthubi, QS. Maryam: 25). Begitu juga kita. Allah tidak meminta kita kuat, cukup bergerak sedikit: minum, makan, berwudhu, atau shalat dua rakaat, lalu berbisik \"Hasbiyallah\" (QS. At-Taubah: 129).\n\nKalau pikiran ingin tidak ada terus datang, jangan dipendam sendiri. Ceritakan ke orang terdekat, atau hubungi 119 ekstensi 8 (layanan kesehatan jiwa Kemenkes). Semoga Allah meringankan setiap hati yang sedang lelah. Aamiin 🤲",
+      "hashtags": [
+        "kisahmaryam",
+        "janganmenyerah",
         "renunganislam"
       ]
     }
   },
-  "note": "Reel & carousel siap ditonton"
+  "note": "Reel & carousel siap ditonton",
+  "carouselCaptions": {
+    "instagram": {
+      "caption": "Capek banget ingin menyerah? Di slide-slide ini ada kisah Maryam di pangkal pohon kurma, dan satu tugas kecil dari Allah untuk hari yang paling berat.\n\nBanyak dari kita mengira harus kuat dulu baru boleh dekat dengan Allah. Kisah ini menunjukkan sebaliknya. Saat Maryam berada di titik paling lelah, Allah tidak menunggunya kuat. Allah hanya memintanya bergerak sedikit (QS. Maryam: 25). Baca juga slide 7 pelan-pelan, karena di sana ada batas penting yang Rasulullah ﷺ ajarkan (HR. Bukhari no. 5671, Muslim no. 2680).\n\nKalau pikiran \"andai aku nggak pernah ada\" terus datang, tolong jangan dipendam sendiri. Ceritakan ke orang yang kamu percaya, atau hubungi 119 ekstensi 8 (layanan kesehatan jiwa Kemenkes). 🌿\n\nDari slide 8, goyangan kecil mana yang paling mungkin kamu lakukan hari ini?",
+      "hashtags": [
+        "kisahmaryam",
+        "janganmenyerah",
+        "hasbiyallah",
+        "pengingatdiri",
+        "muslimah"
+      ]
+    },
+    "facebook": {
+      "caption": "Hari ini saya ingin membagikan satu catatan renungan, khusus untuk kamu yang sedang capek banget ingin menyerah.\n\nMaryam, perempuan yang Allah pilih di atas perempuan semesta alam (QS. Ali 'Imran: 42), pernah sampai di titik itu. Sendirian di pangkal pohon kurma, ia berkata, \"Aduhai, alangkah baiknya aku mati sebelum ini\" (QS. Maryam: 23). Yang membuat hati tersentuh, Allah tidak menegurnya. Allah menghiburnya dengan \"jangan bersedih\", lalu memberinya air, kurma, dan satu tugas kecil: menggoyangkan pangkal pohon kurma (QS. Maryam: 24–26).\n\nKisah ini bukan ajakan berharap mati, Rasulullah ﷺ melarangnya (HR. Bukhari no. 5671, Muslim no. 2680). Kisah ini mengingatkan bahwa perasaan seberat apa pun didengar oleh Allah, dan langkah sekecil apa pun berarti. Kalau beban itu terlalu berat, ceritakan ke orang terdekat atau hubungi 119 ekstensi 8. Semoga Allah menguatkan kita semua di hari-hari yang berat. Aamiin 🤍",
+      "hashtags": [
+        "kisahmaryam",
+        "lelahhati",
+        "pengingatdiri"
+      ]
+    },
+    "tiktok": {
+      "caption": "Geser pelan-pelan sampai slide terakhir, ada doa dari Rasulullah ﷺ untuk hari yang paling berat. Goyangan kecil mana yang kamu pilih hari ini?",
+      "hashtags": [
+        "muhasabahdiri",
+        "kisahmaryam",
+        "janganmenyerah",
+        "lelahhati"
+      ],
+      "title": "Capek banget ingin menyerah? Baca kisah Maryam ini"
+    },
+    "threads": {
+      "caption": "Pernah capek banget ingin menyerah, sampai mikir \"andai aku nggak pernah ada\"? Maryam pernah di titik itu, dan jawaban Allah bukan teguran, tapi \"jangan bersedih\" plus satu tugas kecil (QS. Maryam: 23–25). Kalau pikiran itu terus datang, 119 ekstensi 8 bisa jadi teman bicara. Kalau hari ini kamu cuma sanggup melakukan satu hal kecil, apa itu?",
+      "hashtags": [
+        "kisahmaryam"
+      ]
+    },
+    "youtube": {
+      "caption": "Assalamu'alaikum, teman-teman. Postingan kali ini untuk kamu yang sedang capek banget ingin menyerah. Lewat slide-slide ini, kita belajar dari Maryam di pangkal pohon kurma: Allah menjawab lelahnya dengan \"jangan bersedih\" dan satu tugas kecil (QS. Maryam: 23–26), karena Allah tidak memintamu kuat, cukup bergerak sedikit. Ceritakan di kolom komentar, langkah kecil apa yang mau kamu lakukan hari ini? 🌙",
+      "hashtags": [
+        "kisahmaryam",
+        "janganmenyerah",
+        "hasbiyallah"
+      ]
+    }
+  }
 }

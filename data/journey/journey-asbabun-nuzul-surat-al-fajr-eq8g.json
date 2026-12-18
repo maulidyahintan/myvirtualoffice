@@ -2,7 +2,7 @@
   "id": "journey-asbabun-nuzul-surat-al-fajr-eq8g",
   "status": "ready",
   "created": "2026-12-16T13:38:32.656Z",
-  "updated": "2026-12-17T10:36:39.565Z",
+  "updated": "2026-12-18T14:29:47.742Z",
   "idea": {
     "theme": "asbabun nuzul surat al fajr",
     "feeling": "dunia ini hanya tempat sementara, nanti kita akan kembali kepadaNya. tambahin perasaan capeknya dunia, masalah masalah yang ada di dunia, tapi ketika kita bener benar melakukan kebaikan dan ibadah sesuai pedoman al Quran, maka kita akan kembali dengan bahagia. Kalau kita lali ? capek dunia siksaan akhirat.",
@@ -149,6 +149,21 @@
       "time": "2026-12-17T10:36:39.565Z",
       "by": "drive",
       "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-18T14:23:17.046Z",
+      "by": "journey-caption",
+      "message": "Caption ditulis: 9 dari 9 (kata kunci: arti surat al fajr ayat 27-30)"
+    },
+    {
+      "time": "2026-12-18T14:29:47.410Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-18T14:29:47.742Z",
+      "by": "kalender",
+      "message": "Gagal membuat jadwal di Google Kalender: Google Calendar API has not been used in project 546423402128 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/calendar-json.googleapis.com/overview?project=546423402128 then retry. If you enabled this API recently, wait a few minutes for the action to p"
     }
   ],
   "script": {
@@ -295,44 +310,38 @@
   "animationKey": "da0ebf58",
   "captions": {
     "instagram": {
-      "caption": "Ada hari ketika kamu cuma ingin pulang. Bukan ke rumah, tapi ke tempat yang benar-benar bikin hati tenang. 🌙\n\nKalau kamu sedang capek sama dunia, itu manusiawi. Dunia memang bukan tempat istirahat yang sebenarnya. Kita cuma singgah, lalu pulang.\n\nDi akhir surat Al-Fajr, ada orang yang menyesal, \"Andai dulu aku menyiapkan kebaikan untuk hidupku ini\" (QS. Al-Fajr: 24). Lalu datang panggilan yang sangat lembut: \"Wahai jiwa yang tenang, kembalilah kepada Tuhanmu dengan hati yang rida dan diridai-Nya. Masuklah ke dalam golongan hamba-hamba-Ku, dan masuklah ke dalam surga-Ku\" (QS. Al-Fajr: 27–30). Dalam Tafsir Ibnu Katsir, panggilan ini disampaikan kepada orang beriman saat wafatnya dan pada hari kiamat.\n\nMalam ini, baca empat ayat itu pelan-pelan. Lalu tanya dirimu: satu kebaikan apa hari ini yang sudah kusiapkan untuk pulangku nanti?\n\nKalau boleh tahu, kebaikan kecil apa yang kamu siapkan hari ini? 🤍",
+      "caption": "Capek sama dunia sampai rasanya pengin pulang saja? Pelan-pelan, ada yang ingin Allah sampaikan untukmu.\n\nVideo ini membahas arti surat Al-Fajr ayat 27–30. Capekmu itu wajar. Dunia memang bukan tempat istirahat yang sebenarnya. Kita cuma singgah.\n\nSetelah menceritakan penyesalan manusia (QS. Al-Fajr: 24), Allah memanggil, \"Wahai jiwa yang tenang, kembalilah kepada Tuhanmu dengan hati yang rida dan diridai-Nya\" (QS. Al-Fajr: 27–30). Menurut Ibnu Katsir, panggilan ini untuk orang beriman saat wafat dan pada hari kiamat.\n\nMalam ini, baca empat ayat itu pelan-pelan. Lalu tanya dirimu: satu kebaikan apa hari ini yang sudah kukirim untuk pulangku nanti?\n\nTulis aamiin kalau kamu juga ingin jadi jiwa yang dipanggil selembut itu 🤲",
       "hashtags": [
         "renunganislam",
-        "pengingatdiri",
+        "muslimah",
         "suratalfajr",
-        "jiwayangtenang",
-        "tafsiralquran"
-      ]
-    },
-    "tiktok": {
-      "caption": "Arti Surat Al-Fajr ayat 27–30, panggilan untuk jiwa yang tenang saat kamu capek sama dunia. Menurut Tafsir Ibnu Katsir, panggilan ini untuk orang beriman saat wafat dan di hari kiamat. Hari ini, kebaikan apa yang sudah kamu siapkan untuk pulang? 🌿",
-      "hashtags": [
-        "renunganislam",
-        "suratalfajr",
-        "jiwayangtenang",
-        "tafsiralquran"
-      ]
-    },
-    "youtube": {
-      "caption": "Renungan islam tentang arti Surat Al-Fajr ayat 27–30, panggilan \"wahai jiwa yang tenang\" untuk kamu yang lelah dengan dunia. Setelah kisah orang yang menyesal di hari kiamat, Allah menutup surat ini dengan panggilan yang sangat lembut. Menurut Tafsir Ibnu Katsir, panggilan itu disampaikan kepada orang beriman saat wafatnya dan pada hari kiamat.\n\nSumber: QS. Al-Fajr: 24 dan 27–30; Tafsir Ibnu Katsir, tafsir QS. Al-Fajr: 27–30.",
-      "hashtags": [
-        "suratalfajr",
-        "renunganislam",
-        "tafsiralquran"
-      ],
-      "title": "Capek sama dunia? Ini panggilan lembut di Al-Fajr 27–30"
-    },
-    "facebook": {
-      "caption": "Masalah satu belum selesai, datang lagi yang lain. Kadang kita sampai lupa kapan terakhir kali hati benar-benar tenang. Kalau kamu sedang di hari seperti itu, pelan-pelan saja. Capekmu itu wajar. Dunia memang hanya tempat singgah.\n\nDi Surat Al-Fajr, Allah menceritakan orang yang menyesal di hari kiamat, \"Alangkah baiknya sekiranya dahulu aku mengerjakan kebajikan untuk hidupku ini\" (QS. Al-Fajr: 24). Lalu surat itu ditutup dengan panggilan yang begitu lembut: \"Wahai jiwa yang tenang, kembalilah kepada Tuhanmu dengan hati yang rida dan diridai-Nya. Masuklah ke dalam golongan hamba-hamba-Ku, dan masuklah ke dalam surga-Ku\" (QS. Al-Fajr: 27–30). Ibnu Katsir menjelaskan dalam tafsirnya, panggilan ini disampaikan kepada orang beriman saat wafatnya dan pada hari kiamat.\n\nBayangkan, setelah semua lelah ini, kita dipanggil pulang selembut itu. Semoga Allah menjadikan kita termasuk jiwa-jiwa yang tenang itu. Tulis aamiin kalau kamu juga sedang belajar menyiapkan bekal untuk pulang. 🤲",
-      "hashtags": [
-        "renunganislam",
-        "suratalfajr",
+        "nafsulmuthmainnah",
         "jiwayangtenang"
       ]
     },
-    "threads": {
-      "caption": "Capek sama dunia itu wajar. Kita memang cuma singgah. Tapi di Al-Fajr 27–30 ada panggilan yang bikin hati luluh: \"Wahai jiwa yang tenang, kembalilah kepada Tuhanmu dengan hati yang rida dan diridai-Nya.\" Kalau hari ini kamu dipanggil pulang, bekal apa yang paling ingin kamu siapkan dulu?",
+    "tiktok": {
+      "caption": "Arti surat Al-Fajr ayat 27-30, untuk kamu yang lagi capek sama dunia. Wahai jiwa yang tenang, kembalilah kepada Tuhanmu 🤍 Satu kebaikan apa yang sudah kamu kirim hari ini?",
       "hashtags": [
+        "suratalfajr",
+        "nafsulmuthmainnah",
+        "jiwayangtenang",
+        "pengingatdiri"
+      ]
+    },
+    "youtube": {
+      "caption": "Arti surat Al-Fajr ayat 27–30, \"wahai jiwa yang tenang\" (ya ayyatuhan nafsul muthmainnah), untuk kamu yang sedang capek sama dunia. Menurut tafsir Ibnu Katsir, panggilan ini disampaikan kepada orang beriman saat wafatnya dan pada hari kiamat. Di akhir video ada satu langkah kecil untuk malam ini.\n\nSumber: QS. Al-Fajr: 24; QS. Al-Fajr: 27–30; Tafsir Ibnu Katsir.",
+      "hashtags": [
+        "suratalfajr",
+        "nafsulmuthmainnah",
+        "jiwayangtenang"
+      ],
+      "title": "Arti Al-Fajr 27-30: Panggilan untuk Jiwa yang Lelah"
+    },
+    "facebook": {
+      "caption": "Ada masa ketika hidup terasa berat sekali, dan kita cuma ingin istirahat. Kalau kamu sedang di masa itu, video tentang arti surat Al-Fajr ayat 27–30 ini untukmu.\n\nDi surat Al-Fajr, Allah menceritakan orang yang menyesal karena dulu tidak menyiapkan kebaikan untuk hidupnya (QS. Al-Fajr: 24). Lalu datang panggilan paling lembut: \"Wahai jiwa yang tenang, kembalilah kepada Tuhanmu dengan hati yang rida dan diridai-Nya. Masuklah ke dalam golongan hamba-hamba-Ku, dan masuklah ke dalam surga-Ku\" (QS. Al-Fajr: 27–30). Ibnu Katsir menjelaskan, panggilan ini untuk orang beriman saat wafatnya dan pada hari kiamat.\n\nSemoga Allah menguatkan kita menyiapkan bekal, dan kelak memanggil kita selembut itu. Aamiin 🤲",
+      "hashtags": [
+        "suratalfajr",
+        "jiwayangtenang",
         "renunganislam"
       ]
     }
@@ -380,7 +389,7 @@
   "drive": {
     "folderId": "1GAOisBo-kzk_ZKL0SKwFKmVWoue_HSBt",
     "url": "https://drive.google.com/drive/folders/1GAOisBo-kzk_ZKL0SKwFKmVWoue_HSBt",
-    "uploadedAt": "2026-12-17T10:36:39.564Z",
+    "uploadedAt": "2026-12-18T14:29:47.410Z",
     "files": {
       "reel.mp4": "1_Hh9-W3m892kmr3yDfkSIFQ3KeAvnYtR",
       "slide-01.jpg": "1JatHe1nfh7qjTiEGKY2MtuvyNdOw32Kg",
@@ -392,6 +401,50 @@
       "slide-07.jpg": "13exwv8-tnfmWs3XJMltKbFVKOhDAG527",
       "slide-08.jpg": "1DBxCO8kq47t41Dt1nys6cUXpCCqdrEnB",
       "caption.txt": "1CDKOSRkihp5lOd7tbVU3uWk61Ee16jB2"
+    }
+  },
+  "carouselCaptions": {
+    "instagram": {
+      "caption": "Arti surat Al-Fajr ayat 27–30, dan kapan panggilan \"wahai jiwa yang tenang\" itu datang menurut Ibnu Katsir.\n\nSebelum panggilan selembut itu, Allah lebih dulu menceritakan orang yang menyesal (QS. Al-Fajr: 24). Urutannya bikin kita berhenti sejenak dan berpikir: bekal apa yang sedang kita siapkan?\n\nGeser pelan-pelan sampai slide terakhir. Ada satu langkah kecil untuk malam ini. 🌙\n\nDari keempat ayat itu, kalimat mana yang paling menyentuh hatimu?",
+      "hashtags": [
+        "suratalfajr",
+        "nafsulmuthmainnah",
+        "jiwayangtenang",
+        "renunganislam",
+        "muslimah"
+      ]
+    },
+    "facebook": {
+      "caption": "Catatan kecil malam ini tentang arti surat Al-Fajr ayat 27–30.\n\nAda hari-hari ketika masalah datang terus, satu belum selesai, datang lagi yang lain. Capek seperti itu manusiawi. Dunia memang bukan tempat istirahat yang sebenarnya. Kita cuma singgah, lalu pulang.\n\nDi surat Al-Fajr, Allah menceritakan orang yang menyesal, \"Alangkah baiknya sekiranya dahulu aku mengerjakan kebajikan untuk hidupku ini\" (QS. Al-Fajr: 24). Lalu datang panggilan yang paling lembut: \"Wahai jiwa yang tenang, kembalilah kepada Tuhanmu dengan hati yang rida dan diridai-Nya...\" (QS. Al-Fajr: 27–30). Menurut Tafsir Ibnu Katsir, panggilan ini disampaikan kepada orang beriman saat wafatnya dan pada hari kiamat.\n\nYa Allah, jadikan kami termasuk jiwa yang Engkau panggil selembut itu. Aamiin 🤲",
+      "hashtags": [
+        "suratalfajr",
+        "jiwayangtenang",
+        "renunganislam"
+      ]
+    },
+    "tiktok": {
+      "caption": "Geser pelan-pelan, slide terakhir ada langkah kecil untuk malam ini 🤍 Kamu lagi capek karena apa akhir-akhir ini?",
+      "hashtags": [
+        "suratalfajr",
+        "nafsulmuthmainnah",
+        "jiwayangtenang",
+        "pengingatdiri"
+      ],
+      "title": "Arti surat Al-Fajr ayat 27-30: wahai jiwa yang tenang"
+    },
+    "threads": {
+      "caption": "Baru meresapi lagi arti surat Al-Fajr ayat 27–30. Setelah semua lelah di dunia, orang beriman dipanggil pulang dengan kalimat \"wahai jiwa yang tenang\". Selembut itu. Kalau kamu yang dipanggil begitu, lelah apa yang ingin kamu lepas duluan?",
+      "hashtags": [
+        "suratalfajr"
+      ]
+    },
+    "youtube": {
+      "caption": "Assalamu'alaikum, teman-teman 🤍 Slide kali ini tentang arti surat Al-Fajr ayat 27–30, panggilan \"wahai jiwa yang tenang\", dan penjelasan Ibnu Katsir tentang kapan panggilan itu datang. Ada juga satu langkah kecil untuk malam ini. Kamu biasanya membaca ayat apa saat sedang lelah? Cerita di kolom komentar, ya.",
+      "hashtags": [
+        "suratalfajr",
+        "nafsulmuthmainnah",
+        "tafsiralquran"
+      ]
     }
   }
 }
