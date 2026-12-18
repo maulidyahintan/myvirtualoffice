@@ -2,7 +2,7 @@
   "id": "journey-jangan-suka-jadi-kompor-m7w4",
   "status": "ready",
   "created": "2026-12-18T08:11:47.188Z",
-  "updated": "2026-12-18T14:31:29.398Z",
+  "updated": "2026-12-18T14:34:17.291Z",
   "idea": {
     "theme": "jangan suka jadi kompor",
     "feeling": "kadang kita suka kebawa suasana, ketika ada orang punya masalah, kita ikut…",
@@ -95,6 +95,11 @@
       "time": "2026-12-18T14:31:29.398Z",
       "by": "kalender",
       "message": "Gagal membuat jadwal di Google Kalender: Google Calendar API has not been used in project 546423402128 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/calendar-json.googleapis.com/overview?project=546423402128 then retry. If you enabled this API recently, wait a few minutes for the action to p"
+    },
+    {
+      "time": "2026-12-18T14:34:17.291Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
     }
   ],
   "script": {
@@ -379,5 +384,12 @@
         "pengingatdiri"
       ]
     }
+  },
+  "calendar": {
+    "events": {
+      "reel": "5o0mh7bpbr1kq2asj3bt8dcssk",
+      "carousel": "462anlkndb2k454rhjek4jbadk"
+    },
+    "syncedAt": "2026-12-18T14:34:17.291Z"
   }
 }

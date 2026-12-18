@@ -2,7 +2,7 @@
   "id": "journey-ain-itu-nyata-sihir-juga-nyata-mima",
   "status": "ready",
   "created": "2026-12-17T09:20:19.906Z",
-  "updated": "2026-12-18T14:30:19.089Z",
+  "updated": "2026-12-18T14:34:12.014Z",
   "idea": {
     "theme": "ain itu nyata, sihir juga nyata",
     "feeling": "tau ga ? tidak semua orang berbahagia dengan kebahagiaan kita, begitu juga…",
@@ -130,6 +130,11 @@
       "time": "2026-12-18T14:30:19.089Z",
       "by": "kalender",
       "message": "Gagal membuat jadwal di Google Kalender: Google Calendar API has not been used in project 546423402128 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/calendar-json.googleapis.com/overview?project=546423402128 then retry. If you enabled this API recently, wait a few minutes for the action to p"
+    },
+    {
+      "time": "2026-12-18T14:34:12.014Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
     }
   ],
   "script": {
@@ -396,5 +401,12 @@
         "irihati"
       ]
     }
+  },
+  "calendar": {
+    "events": {
+      "reel": "qepfo2nn70a5nhl2strkrn57cg",
+      "carousel": "lqnu9d5r22mmo47emdvifcv66s"
+    },
+    "syncedAt": "2026-12-18T14:34:12.014Z"
   }
 }

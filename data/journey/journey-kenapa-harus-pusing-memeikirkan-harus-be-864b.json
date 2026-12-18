@@ -2,7 +2,7 @@
   "id": "journey-kenapa-harus-pusing-memeikirkan-harus-be-864b",
   "status": "ready",
   "created": "2026-12-17T00:45:17.435Z",
-  "updated": "2026-12-18T14:29:05.287Z",
+  "updated": "2026-12-18T14:34:19.360Z",
   "idea": {
     "theme": "kenapa harus pusing memeikirkan harus berbuat apa? bagaimana besok ?",
     "feeling": "kita manusia bingung banget harus bagaimana agar bagaimana, besok gimana nanti bagaimana, semuanya pusing difikirin",
@@ -139,6 +139,11 @@
       "time": "2026-12-18T14:29:05.287Z",
       "by": "kalender",
       "message": "Gagal membuat jadwal di Google Kalender: Google Calendar API has not been used in project 546423402128 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/calendar-json.googleapis.com/overview?project=546423402128 then retry. If you enabled this API recently, wait a few minutes for the action to p"
+    },
+    {
+      "time": "2026-12-18T14:34:19.360Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
     }
   ],
   "script": {
@@ -396,5 +401,12 @@
         "suratannahl"
       ]
     }
+  },
+  "calendar": {
+    "events": {
+      "reel": "au06j1a55hhf7brifujmk2us3g",
+      "carousel": "7o4j5i4ul5br20cn7bct68sko8"
+    },
+    "syncedAt": "2026-12-18T14:34:19.360Z"
   }
 }

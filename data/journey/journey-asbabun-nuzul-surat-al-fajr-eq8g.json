@@ -2,7 +2,7 @@
   "id": "journey-asbabun-nuzul-surat-al-fajr-eq8g",
   "status": "ready",
   "created": "2026-12-16T13:38:32.656Z",
-  "updated": "2026-12-18T14:29:47.742Z",
+  "updated": "2026-12-18T14:34:14.658Z",
   "idea": {
     "theme": "asbabun nuzul surat al fajr",
     "feeling": "dunia ini hanya tempat sementara, nanti kita akan kembali kepadaNya. tambahin perasaan capeknya dunia, masalah masalah yang ada di dunia, tapi ketika kita bener benar melakukan kebaikan dan ibadah sesuai pedoman al Quran, maka kita akan kembali dengan bahagia. Kalau kita lali ? capek dunia siksaan akhirat.",
@@ -164,6 +164,11 @@
       "time": "2026-12-18T14:29:47.742Z",
       "by": "kalender",
       "message": "Gagal membuat jadwal di Google Kalender: Google Calendar API has not been used in project 546423402128 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/calendar-json.googleapis.com/overview?project=546423402128 then retry. If you enabled this API recently, wait a few minutes for the action to p"
+    },
+    {
+      "time": "2026-12-18T14:34:14.658Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
     }
   ],
   "script": {
@@ -446,5 +451,12 @@
         "tafsiralquran"
       ]
     }
+  },
+  "calendar": {
+    "events": {
+      "reel": "7muea6vkuivinqrjfofm6nodio",
+      "carousel": "b9ba7k4ijrkco2ob0vavsmgmdo"
+    },
+    "syncedAt": "2026-12-18T14:34:14.658Z"
   }
 }
