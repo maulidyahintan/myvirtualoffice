@@ -96,4 +96,13 @@ describe('syncJourneyCalendarLogged', () => {
     error.mockRestore();
     expect(shared.getJourneyPost(ID)!.log.at(-1)!.message).toContain('npm run auth:drive');
   });
+
+  it('links the switch to turn the Calendar API on when it is off', async () => {
+    const { calendar, api } = fakeCalendar();
+    api.insert.mockRejectedValueOnce(new Error('Google Calendar API has not been used in project 123 before or it is disabled.'));
+    const error = vi.spyOn(console, 'error').mockImplementation(() => undefined);
+    await syncJourneyCalendarLogged(ID, calendar);
+    error.mockRestore();
+    expect(shared.getJourneyPost(ID)!.log.at(-1)!.message).toContain('calendar-json.googleapis.com/overview?project=123');
+  });
 });

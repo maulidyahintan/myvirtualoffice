@@ -78,14 +78,27 @@ function needsNewLogin(error: unknown): boolean {
   return /insufficient|scope|403/i.test(message);
 }
 
+/** Google refused because the Calendar API is off in the Google Cloud project of the app's login. */
+function apiDisabledLink(error: unknown): string | undefined {
+  const message = error instanceof Error ? error.message : String(error);
+  const project = /has not been used in project (\d+)|is disabled/.test(message) ? /project (\d+)/.exec(message)?.[1] : undefined;
+  return project ? `https://console.developers.google.com/apis/api/calendar-json.googleapis.com/overview?project=${project}` : undefined;
+}
+
+/** What the owner reads when the sync failed. */
+function calendarFailure(error: unknown): string {
+  const enableAt = apiDisabledLink(error);
+  if (enableAt) return `Google Calendar API belum diaktifkan. Buka ${enableAt}, klik "Aktifkan" (Enable), tunggu ±1 menit, lalu klik "Kirim ke Google Kalender"`;
+  if (needsNewLogin(error)) return 'Izin Google Kalender belum ada. Jalankan ulang sekali: npm run auth:drive, lalu klik "Kirim ke Google Kalender"';
+  return `Gagal membuat jadwal di Google Kalender: ${(error instanceof Error ? error.message : String(error)).slice(0, 300)}`;
+}
+
 /** Sync, and note a failure on the post instead of failing the Drive upload that started it. */
 export async function syncJourneyCalendarLogged(id: string, api: CalendarApi | undefined = calendarClient()): Promise<void> {
   try {
     console.log(`Google Kalender: ${await syncJourneyCalendar(id, api)} acara`);
   } catch (error) {
-    const message = needsNewLogin(error)
-      ? 'Izin Google Kalender belum ada. Jalankan ulang sekali: npm run auth:drive, lalu klik "Kirim ke Google Kalender"'
-      : `Gagal membuat jadwal di Google Kalender: ${(error instanceof Error ? error.message : String(error)).slice(0, 300)}`;
+    const message = calendarFailure(error);
     console.error(message);
     updateJourneyPost(id, (p) => {
       p.log.push({ time: new Date().toISOString(), by: 'kalender', message });
