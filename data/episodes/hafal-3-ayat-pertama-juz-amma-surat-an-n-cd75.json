@@ -1,7 +1,7 @@
 {
   "id": "hafal-3-ayat-pertama-juz-amma-surat-an-n-cd75",
   "created": "2026-12-11T01:44:14.034Z",
-  "modified": "2026-12-12T01:39:09.108Z",
+  "modified": "2026-12-18T06:45:22.255337Z",
   "status": "needs_audio",
   "idea": {
     "title": "Hafal 3 Ayat Pertama Juz Amma! Surat An-Naba Ayat 1–3",
@@ -72,6 +72,11 @@
       "time": "2026-12-12T01:39:09.108Z",
       "by": "orchestrator",
       "message": "Siap direkam: baca surat dengan tiap ayat diulang 3x, jeda ±1 detik antar bacaan"
+    },
+    {
+      "time": "2026-12-18T06:45:22.255337Z",
+      "by": "pemilik",
+      "message": "Adegan 1 (Basmalah) dihapus; video langsung mulai dari ayat 1"
     }
   ],
   "statusNote": "Siap direkam: baca surat dengan tiap ayat diulang 3x, jeda ±1 detik antar bacaan",
@@ -79,16 +84,6 @@
     "surahName": "An-Naba'",
     "surahMeaning": "Berita Besar",
     "verses": [
-      {
-        "number": 0,
-        "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
-        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
-        "meaning": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang.",
-        "background": "dawn",
-        "moods": [
-          "light"
-        ]
-      },
       {
         "number": 1,
         "arabic": "عَمَّ يَتَسَاۤءَلُوْنَۚ ",
@@ -121,12 +116,6 @@
     "title": "Hafalan Surat An-Naba' (ayat 1–3)",
     "summary": "Surat ke-78 (Berita Besar), 40 ayat. Tiap ayat dibaca 3x.",
     "scenes": [
-      {
-        "type": "prayer",
-        "speaker": "narrator",
-        "narration": "Bismillāhir-raḥmānir-raḥīm(i).",
-        "visualDirection": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang."
-      },
       {
         "type": "prayer",
         "speaker": "narrator",
@@ -189,19 +178,6 @@
     ]
   },
   "scenes": [
-    {
-      "type": "prayer",
-      "speaker": "narrator",
-      "narration": "Bismillāhir-raḥmānir-raḥīm(i).",
-      "background": "dawn",
-      "characters": [],
-      "expression": "calm",
-      "prayer": {
-        "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
-        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
-        "meaning": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang."
-      }
-    },
     {
       "type": "prayer",
       "speaker": "narrator",
