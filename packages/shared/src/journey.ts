@@ -432,6 +432,18 @@ export function allahPronounPlaces(script: Pick<JourneyScript, 'beats' | 'slides
   return places.filter((place) => ALLAH_PRONOUN.test(place.text)).map((place) => place.label);
 }
 
+/**
+ * A narration that reads out a reference (a tafsir book, its author, "HR."/"QS." or a hadith number). The voice
+ * tells the story plainly; the reference goes in the beat's `source`, shown on screen.
+ */
+const SPOKEN_REFERENCE =
+  /\b(tafsir|ibnu? ka[ts]{1,2}ir|al-qurthubi|ath-thabari|as-sa'?di|diriwayatkan|riwayat (imam )?(bukhari|muslim|tirmidzi|abu daud|ahmad|nasa'?i|ibnu majah)|hr\.|qs\.|no\.\s*\d)/i;
+
+/** Beats (1-based) whose narration reads a reference out loud. */
+export function spokenReferenceBeats(beats: readonly Pick<JourneyBeat, 'narration'>[]): number[] {
+  return beats.flatMap((beat, i) => (SPOKEN_REFERENCE.test(beat.narration) ? [i + 1] : []));
+}
+
 export function journeyScriptProblems(script: JourneyScript): string[] {
   const problems: string[] = [];
   const beats = script.beats;
@@ -453,6 +465,10 @@ export function journeyScriptProblems(script: JourneyScript): string[] {
   }
   if (script.slides[0]?.kind !== 'cover') problems.push('Slide pertama carousel harus cover');
   if (script.slides.at(-1)?.kind !== 'cta') problems.push('Slide terakhir carousel harus ajakan');
+  const spoken = spokenReferenceBeats(beats);
+  if (spoken.length) {
+    problems.push(`Jangan bacakan nama kitab/perawi di narasi beat ${spoken.join(', ')}; ceritakan langsung, lalu tulis sumbernya di "source" beat itu (tampil di layar)`);
+  }
   const pronouns = allahPronounPlaces(script);
   if (pronouns.length) problems.push(`Sebut "Allah", jangan "Dia", di ${pronouns.join(', ')}`);
   return problems;

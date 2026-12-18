@@ -151,6 +151,18 @@ export function verse(g, beat, alpha, y = 250) {
   g.restore();
 }
 
+/** The source of a beat without Arabic (a story or a scholar's words), at the top where verse sources sit. */
+const SOURCE_LABEL = { y: 250, size: 30, maxWidth: W - 160 };
+function sourceLabel(g, beat, alpha) {
+  if (beat.arabic || !beat.source || slideMode) return;
+  g.save();
+  g.globalAlpha = alpha; g.textAlign = 'center'; g.direction = 'ltr'; g.fillStyle = C.gold;
+  g.shadowColor = 'rgba(16,18,38,0.6)'; g.shadowBlur = 10;
+  g.font = `700 ${SOURCE_LABEL.size}px Jakarta`;
+  g.fillText(beat.source, W / 2, SOURCE_LABEL.y, SOURCE_LABEL.maxWidth);
+  g.restore();
+}
+
 const offsets = BEATS.map((_, i) => BEATS.slice(0, i).reduce((s, b) => s + b.total, 0));
 const VIDEO_TOTAL = BEATS.reduce((s, b) => s + b.total, 0);
 const fonts = [
@@ -248,6 +260,7 @@ export function run(index, draw) {
     const fadeOut = index === BEATS.length - 1 ? 1 : 1 - prog(t, beat.total - 0.3, beat.total);
     g.save(); g.globalAlpha = fadeIn * fadeOut; draw(g, isHook ? t + HOOK_HEAD_START_SECONDS : t, beat); g.restore();
     if (isHook) hookTitle(g, t, beat);
+    else sourceLabel(g, beat, fadeIn * fadeOut);
     g.save(); g.globalAlpha = fadeOut; subtitle(g, t, beat); g.restore();
     g.fillStyle = C.gold; g.globalAlpha = 0.85; g.fillRect(0, 0, (W * global) / VIDEO_TOTAL, 6); g.globalAlpha = 1;
     if (beat.kind === 'cta') socials(g, outCubic(prog(t, 0.4, 1.2)), 1580);

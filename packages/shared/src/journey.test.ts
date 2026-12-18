@@ -460,3 +460,19 @@ describe('allahPronounPlaces', () => {
     expect(journeyScriptProblems({ ...goodScript(), caption: 'Dia mendengar.' })).toContain('Sebut "Allah", jangan "Dia", di caption');
   });
 });
+
+describe('spokenReferenceBeats', () => {
+  it('finds beats that read a tafsir, narrator or reference number aloud', () => {
+    const beats = [
+      { narration: 'Dalam tafsir Ibnu Katsir disebutkan, pemuka Quraisy menawarkan gantian menyembah.' },
+      { narration: 'Para pemimpin Quraisy pernah menawar ke Nabi: bagaimana kalau gantian?' },
+      { narration: 'Allah kabulkan. Diriwayatkan oleh Imam Tirmidzi.' },
+      { narration: 'Seperti dalam QS. Al-Kafirun ayat 6.' },
+    ];
+    expect(journey.spokenReferenceBeats(beats)).toEqual([1, 3, 4]);
+  });
+
+  it('lets the story be told when the reference stays on screen', () => {
+    expect(journey.spokenReferenceBeats([{ narration: 'Rasulullah bersabda, tidak ada doa yang sia-sia.' }])).toEqual([]);
+  });
+});

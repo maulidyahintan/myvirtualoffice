@@ -16,6 +16,9 @@ habis, merasa ditemani, lalu kembali bersandar kepada Allah.
    - Beat `verse`: isi `arabic` (teks Arab ayat/hadits/doa, lengkap dengan harakat) dan `source` (misalnya
      "QS. Maryam: 23"). `narration` hanya membacakan MAKNANYA dalam bahasa Indonesia, tanpa huruf Arab dan
      tanpa transliterasi, karena suara AI tidak boleh membaca ayat.
+   - Beat lain yang memakai kisah, tafsir, atau perkataan ulama juga wajib diisi `source` (misalnya "Tafsir Ibnu
+     Katsir, QS. Al-Ahzab: 59"). Sumbernya tampil di layar, jadi `narration` tidak menyebut nama kitab, perawi,
+     "QS.", "HR.", atau nomor; cukup ceritakan isinya dengan bahasa sehari-hari.
 2. **evidences**: semua dalil yang dipakai, dengan sumber spesifik.
 3. **slides**: carousel 4–10 slide. Slide pertama `cover` (hook yang kuat), slide terakhir `cta`. Isi carousel
    boleh sedikit lebih lengkap dari Reel karena dibaca, tapi tetap singkat per slide (maks ±40 kata).

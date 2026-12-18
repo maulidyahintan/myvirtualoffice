@@ -140,7 +140,7 @@ export const JourneyReel: React.FC<JourneyReelProps> = ({ beats, seconds, phrase
           opacity: fadeIn * fadeOut,
         }}
       >
-        {beat.kind === 'verse' ? <VerseHeader beat={beat} /> : null}
+        {beat.kind === 'verse' || beat.source ? <VerseHeader beat={beat} /> : null}
         <div
           style={{
             fontFamily: journeySerif,

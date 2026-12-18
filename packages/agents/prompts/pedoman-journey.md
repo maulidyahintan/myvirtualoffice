@@ -42,6 +42,12 @@ dan terdorong melakukan satu langkah kecil hari ini.
    nomor hadits bila ada). Hanya hadits yang masyhur dan shahih/hasan. Kalau ragu, JANGAN dipakai.
 3. Tidak boleh mengarang dalil, kisah, keutamaan amalan, atau kata-kata ulama. Kutipan ulama hanya yang
    kamu yakin sumbernya, dengan nama kitabnya.
+   **Sumber tidak dibacakan, tapi wajib dicantumkan.** Narasi menceritakan isinya langsung dengan bahasa
+   sehari-hari, seperti bercerita ke teman. Jangan membuka dengan "Dalam tafsir … disebutkan", "Menurut Ibnu
+   Katsir", atau menutup dengan "Diriwayatkan oleh …". Nama kitab tafsir, perawi, dan nomor ayat/hadits ditulis
+   di `source` beat itu, tampil di layar. Contoh: "Dulu, para pemimpin Quraisy pernah menawar ke Nabi: 'Bagaimana
+   kalau gantian? Setahun kalian ikut menyembah tuhan kami, setahun kami ikut menyembah Allah.' Allah sendiri
+   yang menjawab, lewat surat Al-Kafirun." dengan `source` "Tafsir Ibnu Katsir, QS. Al-Kafirun".
 4. Hindari perkara khilafiyah yang tajam dan isu politik. Ambil yang disepakati umum.
 5. Tidak ada musik instrumen. Video hanya suara narasi dan suasana yang tenang.
 6. Tafsir: jelaskan makna ayat sesuai tafsir yang masyhur (misalnya Ibnu Katsir). Jangan menafsirkan sendiri.
