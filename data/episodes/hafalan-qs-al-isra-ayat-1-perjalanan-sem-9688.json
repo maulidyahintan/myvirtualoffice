@@ -1,7 +1,7 @@
 {
   "id": "hafalan-qs-al-isra-ayat-1-perjalanan-sem-9688",
   "created": "2026-12-10T04:55:52.466Z",
-  "modified": "2026-12-18T07:15:42.588Z",
+  "modified": "2026-12-18T07:19:13.695Z",
   "status": "needs_video_approval",
   "idea": {
     "title": "Hafalan QS Al-Isra Ayat 1: Perjalanan Semalam Rasulullah ﷺ | Menyambut Isra Mi'raj",
@@ -24,7 +24,8 @@
       "verseTo": 1,
       "repetitions": 2,
       "basmalah": false
-    }
+    },
+    "hook": "Ayat ini menceritakan perjalanan Rasulullah ﷺ dalam satu malam."
   },
   "revisionCount": 0,
   "log": [
@@ -105,6 +106,21 @@
     },
     {
       "time": "2026-12-18T07:15:42.588Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-18T07:18:42.240587Z",
+      "by": "pemilik",
+      "message": "Teks hook dikembalikan; sorotan kata berjalan dimatikan karena tidak pas dengan suara"
+    },
+    {
+      "time": "2026-12-18T07:18:56.765Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-18T07:19:13.695Z",
       "by": "video-creator",
       "message": "Video siap ditonton & disetujui"
     }
@@ -208,6 +224,6 @@
         "duration": 37.166666666666664
       }
     ],
-    "time": "2026-12-18T07:15:42.588Z"
+    "time": "2026-12-18T07:19:13.695Z"
   }
 }
