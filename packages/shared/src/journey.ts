@@ -3,6 +3,7 @@
 // on Instagram, TikTok, YouTube Shorts and Facebook from a ready-to-post package. The pure helpers are
 // unit-tested and free of Node APIs so the video package can use them; the store is in journeyStore.ts.
 import { alignChunks, type SpeechPause } from './speechAlignment.ts';
+import { wordWeight } from './sceneTimeline.ts';
 
 export const JOURNEY_HANDLE = '@tasnie.journey';
 
@@ -572,6 +573,23 @@ export interface SubtitlePhrase {
   text: string;
   start: number;
   end: number;
+  /** When each word starts (seconds), following the pauses inside the line, so the lit word keeps up with the voice. */
+  words?: number[];
+}
+
+/** A silence this close to the start of the recording is the breath before the first word. */
+const LEADING_SILENCE_MAX_START_S = 0.05;
+
+/** Start of each word of `text` spoken from `start` to `end`, placed by word weight. */
+function wordStarts(text: string, start: number, end: number): number[] {
+  const weights = splitWords(text).map(wordWeight);
+  const total = weights.reduce((a, b) => a + b, 0) || 1;
+  let t = start;
+  return weights.map((weight) => {
+    const at = t;
+    t += ((end - start) * weight) / total;
+    return at;
+  });
 }
 
 /** A subtitle line shorter than this joins the next one, so the screen doesn't flicker word by word. */
@@ -587,11 +605,12 @@ function splitLongPhrase(phrase: SubtitlePhrase): SubtitlePhrase[] {
   if (words.length <= MAX_SUBTITLE_WORDS) return [phrase];
   const parts = Math.ceil(words.length / MAX_SUBTITLE_WORDS);
   const size = Math.ceil(words.length / parts);
-  const secondsPerWord = (phrase.end - phrase.start) / words.length;
+  const starts = phrase.words ?? wordStarts(phrase.text, phrase.start, phrase.end);
   const result: SubtitlePhrase[] = [];
   for (let i = 0; i < words.length; i += size) {
     const chunk = words.slice(i, i + size);
-    result.push({ text: chunk.join(' '), start: phrase.start + i * secondsPerWord, end: phrase.start + (i + chunk.length) * secondsPerWord });
+    const end = starts[i + size] ?? phrase.end;
+    result.push({ text: chunk.join(' '), start: i === 0 ? phrase.start : starts[i], end, words: starts.slice(i, i + size) });
   }
   return result;
 }
@@ -602,17 +621,25 @@ function splitLongPhrase(phrase: SubtitlePhrase): SubtitlePhrase[] {
  * split. Without pauses the lines are spread over the voice by word weight.
  */
 export function subtitlePhrases(narration: string, pauses: readonly SpeechPause[], duration: number): SubtitlePhrase[] {
-  const aligned = alignChunks(narration, pauses, duration).map(({ chunk, start, end }) => ({ text: narration.slice(chunk.from, chunk.to), start, end }));
+  // the first word comes after the breath at the start of the recording
+  const breath = pauses.find((p) => p.start <= LEADING_SILENCE_MAX_START_S)?.end ?? 0;
+  const aligned = alignChunks(narration, pauses, duration).map(({ chunk, start, end }) => {
+    const text = narration.slice(chunk.from, chunk.to);
+    const spokenFrom = start < breath && breath < end ? breath : start;
+    return { text, start, end, words: wordStarts(text, spokenFrom, end) };
+  });
   const joined: SubtitlePhrase[] = [];
   let pending: SubtitlePhrase | undefined;
   for (const phrase of aligned) {
-    const current: SubtitlePhrase = pending ? { text: `${pending.text} ${phrase.text}`, start: pending.start, end: phrase.end } : phrase;
+    const current: SubtitlePhrase = pending
+      ? { text: `${pending.text} ${phrase.text}`, start: pending.start, end: phrase.end, words: [...(pending.words ?? []), ...(phrase.words ?? [])] }
+      : phrase;
     pending = splitWords(current.text).length < MIN_SUBTITLE_WORDS ? current : undefined;
     if (!pending) joined.push(current);
   }
   if (pending) {
     const last = joined.pop();
-    joined.push(last ? { text: `${last.text} ${pending.text}`, start: last.start, end: pending.end } : pending);
+    joined.push(last ? { text: `${last.text} ${pending.text}`, start: last.start, end: pending.end, words: [...(last.words ?? []), ...(pending.words ?? [])] } : pending);
   }
   return joined.flatMap(splitLongPhrase);
 }

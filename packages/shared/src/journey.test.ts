@@ -312,6 +312,15 @@ describe('subtitlePhrases', () => {
     expect(phrases[0].start).toBe(0);
   });
 
+  it('times each word to the pause inside a joined line and to the breath before the voice', () => {
+    // "Sakitnya beda," then a pause, then "ya."; the voice starts after 0.3 s of breath
+    const [line] = subtitlePhrases('Sakitnya beda, ya.', [{ start: 0, end: 0.3 }, { start: 1.6, end: 2.3 }], 3.4);
+    expect(line.text).toBe('Sakitnya beda, ya.');
+    expect(line.start).toBe(0);
+    expect(line.words?.[0]).toBeCloseTo(0.3);
+    expect(line.words?.[2]).toBeCloseTo(2.3);
+  });
+
   it('joins a short last line to the line before it', () => {
     const phrases = subtitlePhrases('Pilih satu langkah kecil hari ini, cukup.', [], 4);
     expect(phrases.map((p) => p.text)).toEqual(['Pilih satu langkah kecil hari ini, cukup.']);
@@ -321,7 +330,11 @@ describe('subtitlePhrases', () => {
     const narration = `${words(15)}.`;
     const phrases = subtitlePhrases(narration, [], 7.5);
     expect(phrases.map((p) => p.text.split(' ').length)).toEqual([8, 7]);
-    expect(phrases[1].start).toBeCloseTo(4);
+    // the second part starts with its first word; the full stop after the last word takes time too, so before 4 s
+    expect(phrases[1].start).toBe(phrases[1].words?.[0]);
+    expect(phrases[1].start).toBeCloseTo(phrases[0].end);
+    expect(phrases[1].start).toBeGreaterThan(3);
+    expect(phrases[1].start).toBeLessThan(4);
     expect(phrases[1].end).toBeCloseTo(7.5);
   });
 });

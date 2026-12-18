@@ -92,6 +92,7 @@ function sky(g, k, t) {
 /** When word `w` of subtitle line `p` of a beat is spoken (seconds into the scene). */
 export function wordTime(beat, p, w) {
   const ph = beat.phrases[p];
+  if (ph.words?.[w] !== undefined) return ph.words[w];
   const n = ph.text.split(/\s+/).length;
   return ph.start + ((ph.end - ph.start) * w) / n;
 }
@@ -113,7 +114,10 @@ function subtitle(g, t, beat) {
   const i = Math.max(0, phrases.findLastIndex((p) => p.start <= t));
   const p = phrases[i];
   const words = p.text.split(/\s+/);
-  const lit = Math.max(1, Math.ceil(words.length * clamp((t - p.start) / (p.end - p.start))));
+  // words light up when they are spoken (their own start times), else spread evenly over the line
+  const lit = p.words
+    ? Math.max(1, p.words.filter((start) => start <= t).length)
+    : Math.max(1, Math.ceil(words.length * clamp((t - p.start) / (p.end - p.start))));
   const enter = i === 0 ? 1 : outCubic(prog(t, p.start, p.start + 0.2));
   const size = beat.kind === 'hook' ? 58 : 48;
   g.save();
