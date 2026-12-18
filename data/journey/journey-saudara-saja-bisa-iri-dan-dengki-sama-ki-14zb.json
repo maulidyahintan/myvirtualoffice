@@ -1,8 +1,8 @@
 {
   "id": "journey-saudara-saja-bisa-iri-dan-dengki-sama-ki-14zb",
-  "status": "needs_script_approval",
+  "status": "needs_review",
   "created": "2026-12-18T12:07:20.183Z",
-  "updated": "2026-12-18T12:09:37.839Z",
+  "updated": "2026-12-18T13:08:24.703Z",
   "idea": {
     "theme": "saudara saja bisa iri dan dengki sama kita",
     "feeling": "teladani dari kusah nabi yusuf yang dimasukkan sumur oleh saudaranya karena iri…",
@@ -35,9 +35,44 @@
       "time": "2026-12-18T12:09:37.839Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-18T13:01:54.237Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui; mengisi suara AI"
+    },
+    {
+      "time": "2026-12-18T13:02:14.883Z",
+      "by": "journey-caption",
+      "message": "Caption ditulis untuk 5 platform"
+    },
+    {
+      "time": "2026-12-18T13:02:14.886Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-18T13:04:16.327Z",
+      "by": "pengisi-suara",
+      "message": "7 beat sudah bersuara"
+    },
+    {
+      "time": "2026-12-18T13:04:16.327Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-18T13:08:01.333Z",
+      "by": "animator",
+      "message": "Animasi doodle 7 adegan ditulis (percobaan ke-1)"
+    },
+    {
+      "time": "2026-12-18T13:08:24.703Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
     }
   ],
-  "note": "Naskah siap diperiksa",
+  "note": "Reel & carousel siap ditonton",
   "script": {
     "title": "Disakiti Saudara Karena Iri: Belajar dari Kisah Nabi Yusuf di Dasar Sumur",
     "beats": [
@@ -185,5 +220,83 @@
       "Hook sudah kuat: 8 kata, menyebut keadaan penonton, dan langsung memberi alasan untuk terus menonton. Validasi 'Kamu tidak berlebihan' tepat. Ajakan penutup lembut dan tidak meminta share atau like. Suara perempuan cocok dengan materinya.",
       "Durasi: narasi sekitar 140 kata. Kalau AI membacanya pelan, durasinya bisa mendekati atau melewati 90 detik. Kalau perlu, persingkat beat feeling ke-2, misalnya hapus 'Dan ingat,'."
     ]
+  },
+  "captions": {
+    "instagram": {
+      "caption": "Yang menyakiti bukan orang asing, tapi saudara sendiri. Sakitnya memang beda, ya. 🤍\n\nKalau kamu sedang disakiti keluarga karena iri, kamu tidak berlebihan. Renungan islam hari ini datang dari kisah Nabi Yusuf. Saudara-saudaranya iri karena merasa ayah mereka lebih menyayangi Yusuf (QS. Yusuf: 8), lalu mereka memasukkannya ke dalam sumur.\n\nTapi di dasar sumur yang gelap itu, Allah menguatkan hatinya: kelak Yusuf akan menceritakan perbuatan mereka, sedang mereka tidak menyadarinya (QS. Yusuf: 15; Tafsir Ibnu Katsir). Sumur itu bukan akhir kisahnya. Bertahun-tahun kemudian, Yusuf justru memaafkan mereka (QS. Yusuf: 92). Iri orang lain juga tidak bisa mengubah apa yang Allah tetapkan untukmu (HR. Tirmidzi no. 2516).\n\nLangkah kecil hari ini: jangan balas dengki dengan dengki. Ucapkan seperti Nabi Ya'qub, \"Wallahul musta'an\", hanya Allah tempat memohon pertolongan (QS. Yusuf: 18). 🤲\n\nTulis aamiin kalau kamu juga sedang belajar menyerahkan luka ini kepada Allah.",
+      "hashtags": [
+        "renunganislam",
+        "pengingatdiri",
+        "kisahnabiyusuf",
+        "iridengki",
+        "disakitikeluarga"
+      ]
+    },
+    "tiktok": {
+      "caption": "Disakiti saudara sendiri karena iri? Ini pelajaran dari kisah Nabi Yusuf di dasar sumur. Allah menguatkan hatinya, dan iri mereka tidak bisa mengubah apa yang Allah tetapkan. Pernah merasa paling terluka justru oleh keluarga sendiri?",
+      "hashtags": [
+        "dakwahislam",
+        "kisahnabiyusuf",
+        "iridengki",
+        "masalahkeluarga"
+      ]
+    },
+    "youtube": {
+      "caption": "Disakiti saudara sendiri karena iri dan dengki memang sakitnya beda. Lewat kisah Nabi Yusuf yang dimasukkan ke sumur oleh saudaranya, kita belajar bahwa Allah menguatkan hati yang terluka dan iri orang lain tidak bisa mengubah apa yang Allah tetapkan. Satu langkah kecil hari ini: jangan balas dengki dengan dengki, ucapkan \"Wallahul musta'an\".\n\nSumber: QS. Yusuf: 8, 15, 18, 92; Tafsir Ibnu Katsir; HR. Tirmidzi no. 2516.",
+      "hashtags": [
+        "kisahnabiyusuf",
+        "renunganislam",
+        "iridengki"
+      ],
+      "title": "Disakiti saudara karena iri? Ini kisah Nabi Yusuf"
+    },
+    "facebook": {
+      "caption": "Ada luka yang tidak datang dari orang asing, tapi dari rumah sendiri. Dari saudara yang dulu tumbuh bersama kita. Kalau kamu sedang merasakannya, kamu tidak berlebihan. Nabi Yusuf pun pernah mengalaminya.\n\nSaudara-saudaranya iri karena merasa ayah mereka lebih menyayangi Yusuf (QS. Yusuf: 8). Mereka membawanya pergi dan memasukkannya ke dalam sumur. Tapi di dasar sumur yang gelap itu, Allah menghibur dan meneguhkan hatinya (QS. Yusuf: 15; Tafsir Ibnu Katsir). Sumur itu ternyata jalan menuju kemuliaan, dan bertahun-tahun kemudian Yusuf justru memaafkan mereka (QS. Yusuf: 92).\n\nIri mereka tidak bisa mengubah apa yang Allah tetapkan untukmu (HR. Tirmidzi no. 2516). Hari ini, jangan balas dengki dengan dengki. Cukup ucapkan seperti Nabi Ya'qub, \"Wallahul musta'an\", hanya Allah tempat memohon pertolongan (QS. Yusuf: 18). 🤲\n\nSemoga Allah menyembuhkan hati kita yang terluka oleh keluarga sendiri. Aamiin.",
+      "hashtags": [
+        "kisahnabiyusuf",
+        "renunganislam",
+        "iridengki"
+      ]
+    },
+    "threads": {
+      "caption": "Disakiti orang asing masih bisa dilupakan. Disakiti saudara sendiri karena iri, itu yang lama sembuhnya. Nabi Yusuf pernah dibuang ke sumur oleh saudaranya, dan Allah tetap mengangkat derajatnya. Kamu pernah merasakan luka dari keluarga sendiri?",
+      "hashtags": [
+        "renunganislam"
+      ]
+    }
+  },
+  "audio": [
+    "suara-1-mxszzv2k.wav",
+    "suara-2-mxt0010q.wav",
+    "suara-3-mxt006jp.wav",
+    "suara-4-mxt00ceh.wav",
+    "suara-5-mxt00x9d.wav",
+    "suara-6-mxt0279r.wav",
+    "suara-7-mxt02cw3.wav"
+  ],
+  "audioSeconds": [
+    5.2,
+    10.8,
+    11.28,
+    11.2,
+    17.24,
+    13.8,
+    9.48
+  ],
+  "voiceModel": "gemini-3.1-flash-tts-preview",
+  "animationKey": "b5ae47a3",
+  "files": {
+    "reel": "reel.mp4",
+    "slides": [
+      "slide-01.jpg",
+      "slide-02.jpg",
+      "slide-03.jpg",
+      "slide-04.jpg",
+      "slide-05.jpg",
+      "slide-06.jpg",
+      "slide-07.jpg",
+      "slide-08.jpg"
+    ],
+    "carouselZip": "carousel.zip"
   }
 }

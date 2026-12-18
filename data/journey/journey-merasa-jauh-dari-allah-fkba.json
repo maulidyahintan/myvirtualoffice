@@ -1,8 +1,8 @@
 {
   "id": "journey-merasa-jauh-dari-allah-fkba",
-  "status": "idea",
+  "status": "needs_script_approval",
   "created": "2026-12-18T06:14:38.230Z",
-  "updated": "2026-12-18T06:14:38.230Z",
+  "updated": "2026-12-18T13:03:36.886Z",
   "idea": {
     "theme": "merasa jauh dari Allah",
     "feeling": "aku yang menjauh duluan dari Allah. Sekarang hidupku rasanya gelap dan sesak, dan aku ngerasa nggak pantas minta tolong karena ini salahku sendiri",
@@ -14,6 +14,163 @@
       "time": "2026-12-18T06:14:38.230Z",
       "by": "riset",
       "message": "Ide: aku yang menjauh duluan dari Allah. Sekarang hidupku rasanya gelap dan sesak, dan aku ngerasa nggak pantas minta tolong karena ini salahku sendiri"
+    },
+    {
+      "time": "2026-12-18T13:02:21.782Z",
+      "by": "pemilik",
+      "message": "Ide dipilih; mulai ditulis"
+    },
+    {
+      "time": "2026-12-18T13:02:22.775Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-18T13:03:36.886Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
     }
-  ]
+  ],
+  "note": "Naskah siap diperiksa",
+  "script": {
+    "title": "Jauh dari Allah karena salah sendiri? Doa Nabi Yunus di tiga lapis gelap (QS. Al-Anbiya: 87–88)",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Kamu yang menjauh duluan dari Allah, dengarkan kisah ini.",
+        "onScreen": "Kamu yang menjauh duluan dari Allah, ini untukmu"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Hidup terasa gelap, dada sesak. Rasanya nggak pantas minta tolong, karena ini salah sendiri. Itu manusiawi. Seorang nabi pun pernah di titik gelap.",
+        "onScreen": "Merasa nggak pantas minta tolong, karena salah sendiri?"
+      },
+      {
+        "kind": "story",
+        "narration": "Nabi Yunus pernah pergi meninggalkan kaumnya dalam keadaan marah, sebelum Allah mengizinkannya. Beliau lalu terkurung dalam gelapnya perut ikan, gelapnya lautan, dan gelapnya malam.",
+        "onScreen": "Tiga lapis gelap: perut ikan, lautan, dan malam",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Anbiya: 87"
+      },
+      {
+        "kind": "verse",
+        "narration": "Di titik paling gelap itu, beliau tidak membela diri. Beliau berdoa, tidak ada tuhan selain Engkau, Mahasuci Engkau, sungguh aku termasuk orang yang zalim. Allah pun menyelamatkannya dari duka. Dan begitulah Allah menyelamatkan orang-orang beriman.",
+        "onScreen": "Begitulah Allah menyelamatkan orang-orang beriman",
+        "arabic": "وَذَا النُّونِ إِذ ذَّهَبَ مُغَاضِبًا فَظَنَّ أَن لَّن نَّقْدِرَ عَلَيْهِ فَنَادَىٰ فِي الظُّلُمَاتِ أَن لَّا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ ۝ فَاسْتَجَبْنَا لَهُ وَنَجَّيْنَاهُ مِنَ الْغَمِّ ۚ وَكَذَٰلِكَ نُنجِي الْمُؤْمِنِينَ",
+        "source": "QS. Al-Anbiya: 87–88"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Ternyata, rasa bersalah bukan alasan untuk menjauh. Justru pengakuan itu, jalan pulang kepada Allah.",
+        "onScreen": "Rasa bersalah bukan alasan menjauh. Justru itu jalan pulang."
+      },
+      {
+        "kind": "step",
+        "narration": "Hari ini, saat dada terasa sesak, baca doa itu pelan-pelan, beberapa kali.",
+        "onScreen": "Saat dada sesak, baca doa Nabi Yunus pelan-pelan",
+        "arabic": "لَا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ",
+        "source": "QS. Al-Anbiya: 87"
+      },
+      {
+        "kind": "cta",
+        "narration": "Mari akui semuanya kepada Allah dengan jujur. Allah selalu membuka pintu, untuk hamba yang kembali.",
+        "onScreen": "Allah selalu membuka pintu untuk hamba yang kembali"
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Dan (ingatlah kisah) Dzun Nun (Yunus) ketika ia pergi dalam keadaan marah, lalu ia menyangka bahwa Kami tidak akan mempersempitnya, maka ia menyeru dalam keadaan yang sangat gelap: 'Tidak ada tuhan selain Engkau, Mahasuci Engkau, sesungguhnya aku termasuk orang-orang yang zalim.' Maka Kami kabulkan doanya dan Kami selamatkan dia dari kedukaan. Dan demikianlah Kami menyelamatkan orang-orang yang beriman.",
+        "source": "QS. Al-Anbiya: 87–88"
+      },
+      {
+        "text": "Ibnu Katsir menukil dari Ibnu Mas'ud, Ibnu Abbas, dan lainnya bahwa 'azh-zhulumaat' (kegelapan-kegelapan) adalah gelapnya perut ikan, gelapnya lautan, dan gelapnya malam.",
+        "source": "Tafsir Ibnu Katsir (Tafsir Al-Qur'an Al-'Azhim), QS. Al-Anbiya: 87"
+      },
+      {
+        "text": "Doa Dzun Nun ketika berada di perut ikan: 'Laa ilaaha illaa anta, subhaanaka, innii kuntu minazh-zhaalimiin.' Tidaklah seorang muslim berdoa dengannya dalam suatu urusan, kecuali Allah mengabulkan doanya.",
+        "source": "HR. Tirmidzi no. 3505, dari Sa'd bin Abi Waqqash (dinilai shahih oleh Al-Albani)"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Kamu yang menjauh duluan dari Allah",
+        "body": "Hidup terasa gelap dan sesak. Rasanya nggak pantas minta tolong, karena ini salah sendiri. Geser dulu, ada kisah untukmu."
+      },
+      {
+        "kind": "body",
+        "title": "Perasaan itu manusiawi",
+        "body": "Merasa bersalah, merasa jauh, merasa malu untuk kembali. Kamu tidak sendirian. Seorang nabi pun pernah berada di titik paling gelap dalam hidupnya."
+      },
+      {
+        "kind": "body",
+        "title": "Tiga lapis gelap",
+        "body": "Nabi Yunus pernah pergi meninggalkan kaumnya dalam keadaan marah, sebelum Allah mengizinkannya. Beliau lalu terkurung dalam gelapnya perut ikan, gelapnya lautan, dan gelapnya malam.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Anbiya: 87"
+      },
+      {
+        "kind": "verse",
+        "title": "Beliau tidak membela diri",
+        "body": "\"Maka ia menyeru dalam keadaan yang sangat gelap: Tidak ada tuhan selain Engkau, Mahasuci Engkau, sesungguhnya aku termasuk orang-orang yang zalim.\"",
+        "arabic": "فَنَادَىٰ فِي الظُّلُمَاتِ أَن لَّا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ",
+        "source": "QS. Al-Anbiya: 87"
+      },
+      {
+        "kind": "verse",
+        "title": "Bukan hanya untuk Nabi Yunus",
+        "body": "\"Maka Kami kabulkan doanya dan Kami selamatkan dia dari kedukaan. Dan demikianlah Kami menyelamatkan orang-orang yang beriman.\"",
+        "arabic": "فَاسْتَجَبْنَا لَهُ وَنَجَّيْنَاهُ مِنَ الْغَمِّ ۚ وَكَذَٰلِكَ نُنجِي الْمُؤْمِنِينَ",
+        "source": "QS. Al-Anbiya: 88"
+      },
+      {
+        "kind": "body",
+        "title": "Rasa bersalah bukan alasan menjauh",
+        "body": "Justru pengakuan yang jujur itulah jalan pulang kepada Allah."
+      },
+      {
+        "kind": "body",
+        "title": "Langkah kecil hari ini",
+        "body": "Saat dada terasa sesak, baca pelan-pelan beberapa kali: Laa ilaaha illaa anta, subhaanaka, innii kuntu minazh-zhaalimiin.",
+        "source": "QS. Al-Anbiya: 87; HR. Tirmidzi no. 3505"
+      },
+      {
+        "kind": "cta",
+        "title": "Pulanglah kepada Allah",
+        "body": "Mari akui semuanya kepada Allah dengan jujur. Allah selalu membuka pintu untuk hamba yang kembali."
+      }
+    ],
+    "caption": "Untuk kamu yang merasa menjauh duluan dari Allah. Sekarang hidup terasa gelap dan sesak, dan rasanya nggak pantas minta tolong karena ini salah sendiri.\n\nNabi Yunus 'alaihissalam pun pernah pergi dalam keadaan marah, sebelum Allah mengizinkannya. Beliau lalu terkurung dalam tiga lapis gelap: perut ikan, lautan, dan malam (Tafsir Ibnu Katsir, QS. Al-Anbiya: 87). Di sana beliau tidak membela diri. Beliau mengakui kesalahannya kepada Allah, dan Allah menyelamatkannya. Ayatnya ditutup dengan janji: \"Dan demikianlah Kami menyelamatkan orang-orang yang beriman.\" (QS. Al-Anbiya: 87–88)\n\nRasulullah ﷺ juga mengabarkan bahwa tidaklah seorang muslim berdoa dengan doa Dzun Nun ini dalam suatu urusan, kecuali Allah mengabulkannya (HR. Tirmidzi no. 3505, dinilai shahih oleh Al-Albani).\n\nJadi rasa bersalah bukan alasan untuk menjauh. Saat dada terasa sesak, bacalah pelan-pelan: Laa ilaaha illaa anta, subhaanaka, innii kuntu minazh-zhaalimiin. Mari kita akui semuanya kepada Allah dengan jujur, karena Allah selalu membuka pintu untuk hamba yang kembali.",
+    "hashtags": [
+      "renunganislami",
+      "jauhdariallah",
+      "kembalikepadaallah",
+      "taubat",
+      "doanabiyunus",
+      "nabiyunus",
+      "laailahaillaanta",
+      "dzikir",
+      "hijrah",
+      "pengingatdiri",
+      "muslimahindonesia",
+      "quotesislami",
+      "kisahnabi",
+      "tawakal",
+      "tasniejourney"
+    ],
+    "shortTitle": "Merasa Jauh dari Allah karena Salah Sendiri? Doa Nabi Yunus untukmu",
+    "voice": "female"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "Syariat: teks Arab dan makna QS. Al-Anbiya 87–88 sesuai; penafsiran tiga lapis gelap sesuai nukilan Ibnu Katsir dari Ibnu Mas'ud & Ibnu Abbas; HR. Tirmidzi 3505 shahih dan hanya jadi penguat di caption/slide. Tidak ada transliterasi atau sumber yang dibacakan di narasi, tidak ada 'Dia', tidak ada visual Nabi Yunus/ikan.",
+      "Adab (opsional): pertahankan rumusan bahwa Nabi Yunus 'pergi meninggalkan kaumnya', jangan sampai terkesan beliau 'menjauh dari Allah' seperti penonton.",
+      "Hook (opsional): teks layar bisa dipertajam menjadi 'Menjauh duluan dari Allah? Ini untukmu' agar lebih kuat sebagai judul besar.",
+      "Beat feeling #1 (opsional): ubah 'Seorang nabi pun pernah di titik gelap' menjadi 'Seorang nabi pun pernah berada di titik paling gelap' supaya maknanya tentang keadaan, bukan jauh dari Allah.",
+      "Beat feeling #2 (opsional): hilangkan koma janggal untuk suara AI, ganti menjadi 'Justru pengakuan itulah jalan pulang kepada Allah.'",
+      "Slide 'Langkah kecil hari ini' (opsional): tambahkan terjemahan doa di samping transliterasi agar pembaca paham maknanya.",
+      "Kalimat 'Rasa bersalah bukan alasan menjauh. Justru itu jalan pulang.' sangat layak di-screenshot; CTA lembut tanpa meminta simpan/kirim/like/follow. Durasi sekitar 75–80 detik, aman."
+    ]
+  }
 }

@@ -1,0 +1,278 @@
+{
+  "id": "journey-bermuka-masam-ousc",
+  "status": "voicing",
+  "created": "2026-12-18T13:21:45.948Z",
+  "updated": "2026-12-18T13:57:26.358Z",
+  "idea": {
+    "theme": "bermuka masam",
+    "feeling": "terkadang kita suka bilang, ohh maaf saya ga bisa muka dua. padahal dalam…",
+    "angle": "",
+    "evidence": "",
+    "ownerNotes": "terkadang kita suka bilang, ohh maaf saya ga bisa muka dua. padahal dalam agama, kita tidak boleh menunjukkan rasa / perasaan tidak suka kita. kita tetap harus tersenyum atau berlaku baik. meskipun ke orang yang tidak kita suka. ada ayat ayat qurannya ga ?"
+  },
+  "log": [
+    {
+      "time": "2026-12-18T13:21:45.948Z",
+      "by": "pemilik",
+      "message": "Ide: terkadang kita suka bilang, ohh maaf saya ga bisa muka dua. padahal dalam…"
+    },
+    {
+      "time": "2026-12-18T13:21:45.948Z",
+      "by": "pemilik",
+      "message": "Ide dari pemilik; langsung ditulis"
+    },
+    {
+      "time": "2026-12-18T13:21:47.063Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-18T13:22:42.161Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-18T13:23:43.316Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-18T13:55:32.547Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui; mengisi suara AI"
+    },
+    {
+      "time": "2026-12-18T13:55:56.098Z",
+      "by": "journey-caption",
+      "message": "Caption ditulis untuk 5 platform"
+    },
+    {
+      "time": "2026-12-18T13:55:56.100Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    }
+  ],
+  "note": "Mengisi suara AI",
+  "script": {
+    "title": "Bermuka Masam: Tetap Baik pada Orang yang Tak Disukai Bukan Muka Dua (QS. Fushshilat: 34)",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Nggak bisa ramah sama orang yang bikin kesal? Dengarkan ini dulu.",
+        "onScreen": "Nggak bisa ramah sama orang yang kamu nggak suka?"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Kadang kita bilang, maaf, aku nggak bisa muka dua. Wajar kok, hati memang bisa nggak cocok sama seseorang.",
+        "onScreen": "\"Maaf, aku nggak bisa muka dua.\" Pernah bilang begini?"
+      },
+      {
+        "kind": "story",
+        "narration": "Tapi muka dua itu lain. Nabi menyebutnya orang yang datang ke satu pihak dengan satu wajah, lalu ke pihak lain dengan wajah berbeda. Tetap sopan walau hati nggak cocok, itu bukan muka dua. Itu akhlak.",
+        "onScreen": "Tetap baik pada yang tak kamu suka bukan muka dua. Itu akhlak.",
+        "source": "HR. Bukhari no. 6058 & Muslim no. 2526"
+      },
+      {
+        "kind": "verse",
+        "narration": "Allah berfirman, kebaikan dan keburukan itu tidak sama. Balaslah dengan cara yang lebih baik. Maka yang dulu bermusuhan denganmu, bisa menjadi seperti sahabat dekat.",
+        "onScreen": "Balas dengan yang lebih baik, musuh bisa jadi sahabat dekat.",
+        "arabic": "وَلَا تَسْتَوِي الْحَسَنَةُ وَلَا السَّيِّئَةُ ۚ ادْفَعْ بِالَّتِي هِيَ أَحْسَنُ فَإِذَا الَّذِي بَيْنَكَ وَبَيْنَهُ عَدَاوَةٌ كَأَنَّهُ وَلِيٌّ حَمِيمٌ",
+        "source": "QS. Fushshilat: 34"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Berat? Allah tahu. Sikap ini hanya diberikan kepada orang-orang yang sabar.",
+        "onScreen": "Berat? Wajar. Allah menyediakannya untuk orang yang sabar.",
+        "source": "QS. Fushshilat: 35"
+      },
+      {
+        "kind": "step",
+        "narration": "Hari ini, coba satu salam, satu senyum tipis, lalu doakan dia diam-diam. Bukan karena kamu kalah, tapi karena kamu memilih Allah.",
+        "onScreen": "Hari ini: satu salam, satu senyum, satu doa diam-diam."
+      },
+      {
+        "kind": "cta",
+        "narration": "Mari titipkan hati kita kepada Allah, agar lebih lapang menghadapi siapa pun.",
+        "onScreen": "Titipkan hatimu kepada Allah, biar lebih lapang."
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Dan tidaklah sama kebaikan dan kejahatan. Tolaklah (kejahatan itu) dengan cara yang lebih baik, maka tiba-tiba orang yang antaramu dan antara dia ada permusuhan seolah-olah telah menjadi teman yang sangat setia.",
+        "source": "QS. Fushshilat: 34"
+      },
+      {
+        "text": "Sifat-sifat yang baik itu tidak akan dianugerahkan melainkan kepada orang-orang yang sabar dan tidak dianugerahkan melainkan kepada orang-orang yang mempunyai keberuntungan yang besar.",
+        "source": "QS. Fushshilat: 35"
+      },
+      {
+        "text": "Ibnu Abbas menjelaskan ayat ini: Allah memerintahkan orang beriman untuk bersabar ketika marah, bersikap santun ketika diperlakukan bodoh, dan memaafkan ketika disakiti. Jika mereka melakukannya, Allah menjaga mereka dan musuh mereka pun tunduk seakan-akan menjadi kerabat dekat.",
+        "source": "Tafsir Ibnu Katsir, QS. Fushshilat: 34"
+      },
+      {
+        "text": "Dan janganlah kamu memalingkan wajahmu dari manusia (karena sombong) dan janganlah berjalan di bumi dengan angkuh. Sesungguhnya Allah tidak menyukai orang-orang yang sombong lagi membanggakan diri.",
+        "source": "QS. Luqman: 18"
+      },
+      {
+        "text": "Dan kamu akan mendapati seburuk-buruk manusia adalah orang yang bermuka dua, yang datang kepada satu kelompok dengan satu wajah dan kepada kelompok lain dengan wajah yang lain.",
+        "source": "HR. Bukhari no. 6058 dan Muslim no. 2526"
+      },
+      {
+        "text": "Janganlah engkau meremehkan kebaikan sedikit pun, walaupun hanya dengan menjumpai saudaramu dengan wajah yang berseri.",
+        "source": "HR. Muslim no. 2626"
+      },
+      {
+        "text": "Senyummu di hadapan saudaramu adalah sedekah bagimu.",
+        "source": "HR. Tirmidzi no. 1956 (hasan)"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "\"Maaf, aku nggak bisa muka dua.\"",
+        "body": "Nggak bisa ramah sama orang yang kamu nggak suka? Geser dulu, ada yang perlu kita luruskan pelan-pelan."
+      },
+      {
+        "kind": "body",
+        "title": "Perasaanmu wajar",
+        "body": "Hati memang bisa nggak cocok sama seseorang. Allah tidak menuntut kita memaksa suka. Yang dijaga adalah sikap, bukan perasaan yang muncul sendiri."
+      },
+      {
+        "kind": "body",
+        "title": "Muka dua itu yang mana?",
+        "body": "Nabi ﷺ menyebut orang bermuka dua sebagai orang yang datang ke satu pihak dengan satu wajah, lalu ke pihak lain dengan wajah berbeda. Bermain di dua sisi, bukan sekadar tetap sopan.",
+        "source": "HR. Bukhari no. 6058 & Muslim no. 2526"
+      },
+      {
+        "kind": "body",
+        "title": "Ingat ini",
+        "body": "Tetap baik pada yang tak kamu suka bukan muka dua. Itu akhlak."
+      },
+      {
+        "kind": "verse",
+        "title": "Balas dengan yang lebih baik",
+        "body": "Tolaklah keburukan dengan cara yang lebih baik, maka orang yang bermusuhan denganmu bisa menjadi seperti sahabat yang sangat dekat.",
+        "arabic": "ادْفَعْ بِالَّتِي هِيَ أَحْسَنُ فَإِذَا الَّذِي بَيْنَكَ وَبَيْنَهُ عَدَاوَةٌ كَأَنَّهُ وَلِيٌّ حَمِيمٌ",
+        "source": "QS. Fushshilat: 34"
+      },
+      {
+        "kind": "body",
+        "title": "Berat? Allah tahu",
+        "body": "Di ayat berikutnya Allah menyebut, sikap ini hanya diberikan kepada orang yang sabar dan punya keberuntungan besar. Jadi kalau terasa berat, kamu sedang berlatih menjadi salah satunya.",
+        "source": "QS. Fushshilat: 35"
+      },
+      {
+        "kind": "verse",
+        "title": "Wajah juga dijaga",
+        "body": "Janganlah kamu memalingkan wajahmu dari manusia karena sombong. Dan Nabi ﷺ bersabda, senyummu di hadapan saudaramu adalah sedekah.",
+        "arabic": "وَلَا تُصَعِّرْ خَدَّكَ لِلنَّاسِ",
+        "source": "QS. Luqman: 18; HR. Tirmidzi no. 1956"
+      },
+      {
+        "kind": "body",
+        "title": "Langkah kecil hari ini",
+        "body": "Satu salam. Satu senyum tipis. Satu doa diam-diam untuknya. Bukan karena kamu kalah, tapi karena kamu memilih Allah."
+      },
+      {
+        "kind": "cta",
+        "title": "Titipkan hatimu",
+        "body": "Mari titipkan hati kita kepada Allah, agar lebih lapang menghadapi siapa pun."
+      }
+    ],
+    "caption": "\"Maaf ya, aku orangnya nggak bisa muka dua.\" Kalimat ini sering terdengar jujur. Padahal kadang, itu cara kita membenarkan wajah masam di depan orang yang nggak kita suka.\n\nPerasaan nggak cocok itu manusiawi. Tapi muka dua yang dicela Nabi ﷺ adalah orang yang datang ke satu pihak dengan satu wajah dan ke pihak lain dengan wajah berbeda (HR. Bukhari no. 6058 & Muslim no. 2526). Tetap sopan walau hati belum lapang, itu bukan kepura-puraan. Itu akhlak.\n\nAllah berfirman, \"Tolaklah keburukan dengan cara yang lebih baik, maka orang yang bermusuhan denganmu bisa menjadi seperti sahabat yang sangat dekat\" (QS. Fushshilat: 34). Dan Allah mengingatkan, sikap ini hanya diberikan kepada orang-orang yang sabar (QS. Fushshilat: 35). Nabi ﷺ juga bersabda, senyummu di hadapan saudaramu adalah sedekah (HR. Tirmidzi no. 1956).\n\nHari ini, coba satu salam, satu senyum, dan satu doa diam-diam untuknya. Mari titipkan hati kita kepada Allah, semoga Allah melapangkannya untuk menghadapi siapa pun.",
+    "hashtags": [
+      "renunganislami",
+      "nasihatislami",
+      "akhlakmuslim",
+      "mukadua",
+      "senyumitusedekah",
+      "pengingatdiri",
+      "muslimahindonesia",
+      "hijrah",
+      "quranreminder",
+      "tafsiralquran",
+      "sabar",
+      "hatitenang",
+      "kajianislam",
+      "dakwahislam"
+    ],
+    "shortTitle": "Tetap Ramah ke Orang yang Nggak Disukai, Apakah Muka Dua? | QS. Fushshilat 34",
+    "voice": "female"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 7,
+    "notes": [
+      "Syariat aman. Hadits muka dua (Bukhari no. 6058, Muslim no. 2526), QS. Fushshilat: 34–35, QS. Luqman: 18, HR. Muslim no. 2626, dan HR. Tirmidzi no. 1956 sumbernya benar dan maknanya setia. Teks Arab Fushshilat 34 dan Luqman 18 benar. Narasi tanpa huruf Arab, tanpa visualisasi tokoh, dan tidak ada 'Dia' untuk Allah.",
+      "Beat hook (saran): 'Dengarkan ini dulu' belum memberi alasan kuat untuk terus menonton, dan kalimat 'Maaf, aku nggak bisa muka dua' yang paling 'ini aku banget' baru muncul di beat 2. Pertimbangkan: narasi 'Sering bilang aku nggak bisa muka dua? Ternyata itu beda.' dengan teks layar '\"Aku nggak bisa muka dua.\" Yakin?'. Pertahankan validasi 'Wajar kok, hati bisa nggak cocok' di beat feeling.",
+      "Beat verse, onScreen (saran): 'musuh bisa jadi sahabat dekat' sedikit lebih pasti daripada lafaz ayat (كَأَنَّهُ = seolah-olah). Lebih setia: 'Balas dengan yang lebih baik, musuh pun bisa seperti sahabat dekat.'",
+      "Beat feeling kedua (QS. Fushshilat: 35), onScreen (saran): 'Allah menyediakannya' kurang pas dengan makna 'tidak dianugerahkan kecuali'. Usulan: 'Berat? Wajar. Allah menganugerahkannya kepada orang yang sabar.'",
+      "Slide 7 'Wajah juga dijaga' (saran): menambah dua dalil baru (Luqman: 18 dan HR. Tirmidzi) sehingga ayat inti terasa tercecer. Boleh dipertahankan sebagai pendukung, tapi lebih fokus bila slide ini diganti satu hadits saja (senyum itu sedekah, HR. Tirmidzi no. 1956) atau digabung ke slide langkah kecil.",
+      "Kalimat 'Bukan karena kamu kalah, tapi karena kamu memilih Allah' sangat layak di-screenshot. Pertahankan dan pertimbangkan dijadikan teks layar besar di beat step. Suara female cocok dengan materi dan sapaan 'kamu'."
+    ]
+  },
+  "captions": {
+    "instagram": {
+      "caption": "Pernah bilang \"aku nggak bisa muka dua\", padahal sebenarnya cuma belum siap ramah sama orang yang bikin kesal? 🤍\n\nWajar kok kalau hati nggak cocok dengan seseorang. Tapi menurut renungan islam kali ini, muka dua itu lain. Nabi ﷺ menyebutnya orang yang datang ke satu pihak dengan satu wajah, lalu ke pihak lain dengan wajah yang berbeda (HR. Bukhari no. 6058 & Muslim no. 2526). Tetap sopan walau hati belum lapang, itu bukan pura-pura. Itu akhlak.\n\nAllah berfirman, kebaikan dan keburukan itu tidak sama. Balaslah dengan cara yang lebih baik, maka yang dulu bermusuhan denganmu bisa menjadi seperti sahabat dekat (QS. Fushshilat: 34). Berat? Allah tahu. Karena itu Allah bilang, sikap ini hanya diberikan kepada orang-orang yang sabar (QS. Fushshilat: 35).\n\nHari ini, coba satu salam, satu senyum tipis, lalu doakan dia diam-diam. Bukan karena kamu kalah, tapi karena kamu memilih Allah. 🌿\n\nSiapa satu orang yang paling berat untuk kamu senyumi sekarang? Cukup jawab dalam hati, lalu titipkan namanya kepada Allah.",
+      "hashtags": [
+        "renunganislam",
+        "pengingatdiri",
+        "akhlakmuslim",
+        "mukadua",
+        "qsfushshilat"
+      ]
+    },
+    "tiktok": {
+      "caption": "Cara bersikap ke orang yang nggak kamu suka menurut Al-Qur'an: tetap sopan itu bukan muka dua, itu akhlak (QS. Fushshilat: 34). Muka dua itu beda wajah di depan orang yang berbeda (HR. Bukhari & Muslim). Siapa yang paling susah kamu senyumi akhir-akhir ini?",
+      "hashtags": [
+        "dakwahislam",
+        "renunganislam",
+        "akhlakislam",
+        "mukadua"
+      ]
+    },
+    "youtube": {
+      "caption": "Tetap baik pada orang yang tidak kita sukai sering dianggap muka dua. Padahal muka dua yang dicela Nabi ﷺ adalah orang yang datang ke satu pihak dengan satu wajah dan ke pihak lain dengan wajah berbeda. Renungan islam singkat tentang akhlak menghadapi orang yang bikin kesal: balas dengan cara yang lebih baik, lalu titipkan hati kepada Allah.\n\nSumber: QS. Fushshilat: 34–35; HR. Bukhari no. 6058 & Muslim no. 2526.",
+      "hashtags": [
+        "renunganislam",
+        "akhlakislami",
+        "fushshilat34"
+      ],
+      "title": "Ramah ke orang yang bikin kesal, muka dua? Kata Al-Qur'an"
+    },
+    "facebook": {
+      "caption": "Ada orang yang setiap kali kita lihat, rasanya hati langsung menutup. Lalu kita berkata pada diri sendiri, \"Sudahlah, aku memang nggak bisa muka dua.\" Kedengarannya jujur. Tapi kadang, itu cara kita membenarkan wajah masam.\n\nPadahal muka dua yang dicela Nabi ﷺ adalah orang yang datang ke satu pihak dengan satu wajah, lalu ke pihak lain dengan wajah yang berbeda (HR. Bukhari no. 6058 & Muslim no. 2526). Tetap sopan walau hati belum cocok, itu bukan kepura-puraan. Itu akhlak. Allah berfirman, balaslah keburukan dengan cara yang lebih baik, maka yang dulu bermusuhan denganmu bisa menjadi seperti sahabat dekat (QS. Fushshilat: 34). Dan Allah tahu ini berat, karena sikap ini hanya diberikan kepada orang-orang yang sabar (QS. Fushshilat: 35).\n\nHari ini, mari mulai dari satu salam, satu senyum, dan satu doa diam-diam untuknya. Ya Allah, lapangkan hati kami menghadapi siapa pun, dan jadikan kami termasuk orang-orang yang sabar. Aamiin. 🤲",
+      "hashtags": [
+        "renunganislam",
+        "akhlakmuslim",
+        "nasihatislami"
+      ]
+    },
+    "threads": {
+      "caption": "Ternyata tetap sopan ke orang yang bikin kesal itu bukan muka dua. Muka dua itu beda wajah di depan orang yang berbeda. Sedangkan membalas keburukan dengan kebaikan, Allah sebut hanya diberikan kepada orang-orang yang sabar (QS. Fushshilat: 34–35). Kamu lebih sering menahan senyum, atau menahan kesal?",
+      "hashtags": [
+        "renunganislam"
+      ]
+    }
+  },
+  "audio": [
+    "suara-1-mxt1xen8.wav",
+    "suara-2-mxt1xouy.wav",
+    "suara-3-mxt1y5wg.wav",
+    "suara-4-mxt1yqc5.wav",
+    null,
+    null,
+    null
+  ],
+  "audioSeconds": [
+    4.850958333333334,
+    8.530958333333333,
+    15.690958333333333,
+    12.450958333333332,
+    null,
+    null,
+    null
+  ],
+  "voiceModel": "gemini-2.5-flash-preview-tts"
+}

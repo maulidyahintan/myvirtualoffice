@@ -1,0 +1,182 @@
+{
+  "id": "journey-tentang-negara-dan-pemerintah-dzolim-96mj",
+  "status": "writing",
+  "created": "2026-12-18T13:09:34.795Z",
+  "updated": "2026-12-18T13:57:33.866Z",
+  "idea": {
+    "theme": "tentang negara, dan pemerintah dzolim",
+    "feeling": "misal masalahnya orang orang indonesia dan pemerintahannya yg dzolim ini",
+    "angle": "",
+    "evidence": "al balad",
+    "ownerNotes": "misal masalahnya orang orang indonesia dan pemerintahannya yg dzolim ini"
+  },
+  "log": [
+    {
+      "time": "2026-12-18T13:09:34.795Z",
+      "by": "pemilik",
+      "message": "Ide: misal masalahnya orang orang indonesia dan pemerintahannya yg dzolim ini"
+    },
+    {
+      "time": "2026-12-18T13:09:34.796Z",
+      "by": "pemilik",
+      "message": "Ide dari pemilik; langsung ditulis"
+    },
+    {
+      "time": "2026-12-18T13:09:35.491Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-18T13:11:05.756Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-18T13:12:07.727Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-2"
+    },
+    {
+      "time": "2026-12-18T13:13:08.695Z",
+      "by": "orchestrator",
+      "message": "Batas revisi otomatis tercapai — periksa catatan reviewer"
+    },
+    {
+      "time": "2026-12-18T13:57:03.040Z",
+      "by": "pemilik",
+      "message": "Minta revisi: yg step keempat kurang bisa dimengerti deh, kalau sisanya sudah bagus. apalagi ajakannya bagus banget"
+    },
+    {
+      "time": "2026-12-18T13:57:03.999Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    }
+  ],
+  "note": "Mulai menulis naskah",
+  "script": {
+    "title": "Lelah Melihat Ketidakadilan di Negeri Sendiri (QS. Al-Balad: 5)",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Capek lihat yang zalim seolah tak tersentuh? Allah menjawabnya.",
+        "onScreen": "Capek lihat yang zalim seolah tak tersentuh?"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Lihat berita saja, dada sudah sesak. Rasanya, yang lemah selalu kalah. Kalau kamu sedih, dan marah, itu wajar. Orang-orang shalih sebelum kita pun merasakannya. Itu tanda hatimu masih peduli.",
+        "onScreen": "Sedih melihat ketidakadilan, tanda hatimu masih peduli"
+      },
+      {
+        "kind": "verse",
+        "narration": "Di surat Al-Balad, Allah bertanya: apakah manusia mengira, tidak ada seorang pun yang berkuasa atasnya? Sekuat apa pun seseorang merasa, Allah jauh lebih berkuasa atasnya.",
+        "onScreen": "Sekuat apa pun seseorang merasa, Allah jauh lebih berkuasa atasnya",
+        "arabic": "أَيَحْسَبُ أَن لَّن يَقْدِرَ عَلَيْهِ أَحَدٌ",
+        "source": "QS. Al-Balad: 5; Tafsir Ibnu Katsir"
+      },
+      {
+        "kind": "step",
+        "narration": "Kita memang tak bisa mengubah semuanya. Tapi Allah menunjukkan jalan yang mulia, yaitu menolong yang lapar, anak yatim, dan orang miskin. Jadi hari ini, bantu satu orang di dekatmu.",
+        "onScreen": "Tak bisa mengubah semuanya? Hari ini, bantu satu orang di dekatmu",
+        "source": "QS. Al-Balad: 11–16"
+      },
+      {
+        "kind": "cta",
+        "narration": "Mari kita serahkan negeri ini kepada Allah, Yang Maha Adil, sambil berdoa seperti Nabi Ibrahim: Ya Allah, jadikan negeri ini negeri yang aman. Dan berilah para pemimpin kami hidayah, dan keadilan.",
+        "onScreen": "Ya Allah, jadikan negeri ini aman. Doa pribadi: pemimpin kami hidayah, keadilan",
+        "arabic": "رَبِّ اجْعَلْ هَٰذَا الْبَلَدَ آمِنًا",
+        "source": "QS. Ibrahim: 35 (tambahan: doa pribadi)"
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Apakah manusia itu mengira bahwa tidak ada seorang pun yang berkuasa atasnya? (Menurut Tafsir Ibnu Katsir: manusia yang tertipu oleh kekuatannya sendiri dan mengira tak ada yang mampu menguasainya.)",
+        "source": "QS. Al-Balad: 5; Tafsir Ibnu Katsir"
+      },
+      {
+        "text": "Tetapi dia tidak menempuh jalan yang mendaki lagi sukar. Tahukah kamu apakah jalan yang mendaki lagi sukar itu? (Yaitu) melepaskan budak, atau memberi makan pada hari kelaparan, kepada anak yatim yang ada hubungan kerabat, atau orang miskin yang sangat fakir.",
+        "source": "QS. Al-Balad: 11–16"
+      },
+      {
+        "text": "Dan (ingatlah) ketika Ibrahim berkata, \"Ya Tuhanku, jadikanlah negeri ini (Makkah) negeri yang aman.\"",
+        "source": "QS. Ibrahim: 35"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Capek lihat yang zalim seolah tak tersentuh?",
+        "body": "Allah menjawabnya, di surat Al-Balad."
+      },
+      {
+        "kind": "body",
+        "title": "Perasaanmu wajar",
+        "body": "Lihat berita saja, dada sudah sesak. Rasanya yang lemah selalu kalah. Kalau kamu sedih dan marah, itu manusiawi. Orang-orang shalih sebelum kita pun merasakannya. Itu tanda hatimu masih peduli."
+      },
+      {
+        "kind": "verse",
+        "title": "Allah bertanya",
+        "body": "\"Apakah manusia itu mengira bahwa tidak ada seorang pun yang berkuasa atasnya?\"",
+        "arabic": "أَيَحْسَبُ أَن لَّن يَقْدِرَ عَلَيْهِ أَحَدٌ",
+        "source": "QS. Al-Balad: 5; Tafsir Ibnu Katsir"
+      },
+      {
+        "kind": "body",
+        "title": "Allah lebih berkuasa",
+        "body": "Sekuat apa pun seseorang merasa, Allah jauh lebih berkuasa atasnya."
+      },
+      {
+        "kind": "body",
+        "title": "Jalan yang mendaki",
+        "body": "Kita memang tak bisa mengubah semuanya. Tapi di surat yang sama, Allah menunjukkan jalan yang mulia: menolong yang lapar, anak yatim, dan orang miskin. Jadi hari ini, bantu satu orang di dekatmu.",
+        "source": "QS. Al-Balad: 11–16"
+      },
+      {
+        "kind": "verse",
+        "title": "Berdoa seperti Nabi Ibrahim",
+        "body": "\"Ya Tuhanku, jadikanlah negeri ini negeri yang aman.\"\n\nDoa pribadi: \"Ya Allah, berilah para pemimpin kami hidayah dan keadilan.\"",
+        "arabic": "رَبِّ اجْعَلْ هَٰذَا الْبَلَدَ آمِنًا",
+        "source": "QS. Ibrahim: 35"
+      },
+      {
+        "kind": "cta",
+        "body": "Mari kita serahkan negeri ini kepada Allah, Yang Maha Adil, sambil terus berdoa."
+      }
+    ],
+    "caption": "Ada hari-hari ketika membaca berita saja sudah bikin dada sesak. Rasanya yang lemah selalu kalah. Kalau kamu sedih dan marah, itu wajar. Orang-orang shalih sebelum kita pun merasakannya. Itu tanda hatimu masih peduli.\n\nDi surat Al-Balad, Allah bertanya, \"Apakah manusia itu mengira bahwa tidak ada seorang pun yang berkuasa atasnya?\" (QS. Al-Balad: 5). Sekuat apa pun seseorang merasa, Allah jauh lebih berkuasa atasnya.\n\nKita memang tak bisa mengubah semuanya. Tapi di surat yang sama, Allah menunjukkan jalan yang mulia: menolong yang lapar, anak yatim, dan orang miskin (QS. Al-Balad: 11–16). Jadi hari ini, bantu satu orang di dekatmu.\n\nMari kita serahkan negeri ini kepada Allah, Yang Maha Adil, sambil berdoa seperti Nabi Ibrahim, \"Ya Tuhanku, jadikanlah negeri ini negeri yang aman\" (QS. Ibrahim: 35), dan memohon agar Allah memberi para pemimpin kami hidayah dan keadilan.",
+    "hashtags": [
+      "renunganislami",
+      "suratalbalad",
+      "ketidakadilan",
+      "doauntuknegeri",
+      "doanabiibrahim",
+      "tawakal",
+      "sabar",
+      "pengingatdiri",
+      "muhasabah",
+      "kajianislam",
+      "quotesislami",
+      "muslimahindonesia",
+      "nasihatislami",
+      "tasniejourney"
+    ],
+    "shortTitle": "Capek Lihat yang Zalim Seolah Tak Tersentuh? Renungan Surat Al-Balad",
+    "voice": "male"
+  },
+  "review": {
+    "decision": "revise",
+    "shariaScore": 7,
+    "shareScore": 7,
+    "notes": [
+      "Beat step + slide 'Jalan yang mendaki': ringkasan QS. Al-Balad: 11–16 kurang setia pada teks ayat. Ayatnya berbunyi 'memberi makan pada hari kelaparan, kepada anak yatim yang ada hubungan kerabat, atau orang miskin yang sangat fakir'. Kata 'menyantuni' membuatnya seolah amalan terpisah. Perbaiki menjadi: 'memberi makan di hari kelaparan, kepada anak yatim dan orang miskin yang sangat membutuhkan.' Tambahkan 'Tafsir Ibnu Katsir' di source bila maknanya mengikuti tafsir itu.",
+      "Beat step: lompatan dari 'Allah lebih berkuasa atas orang zalim' ke 'beri makan orang miskin' terasa putus. Tambahkan satu kalimat jembatan yang tetap setia pada ayat, misalnya: 'Kita mungkin tak bisa mengubah semuanya. Tapi di surat yang sama, Allah menunjukkan jalan yang mendaki, yang bisa kita tempuh sendiri.' Kalimat ini juga layak di-screenshot.",
+      "Beat cta (narasi): doa Al-Qur'an dan doa pribadi tercampur dalam satu tarikan sehingga terdengar seolah keduanya doa Nabi Ibrahim. Pisahkan dengan jelas, misalnya: 'Seperti Nabi Ibrahim yang berdoa untuk negerinya: Ya Tuhanku, jadikanlah negeri ini negeri yang aman. Lalu kita tambahkan doa kita sendiri: Ya Allah, berilah para pemimpin kami hidayah dan keadilan.' Catatan: dalam QS. Ibrahim: 35, 'negeri ini' merujuk ke Makkah. Meminjam lafaznya untuk negeri sendiri boleh, tapi jangan dikesankan bahwa ayat itu tentang Indonesia.",
+      "Beat cta (onScreen): 'Ya Allah, jadikan negeri ini aman. Doa pribadi: pemimpin kami hidayah, keadilan' kalimatnya patah dan sulit dibaca sekilas. Ganti misalnya dengan 'Ya Allah, jadikan negeri kami aman, dan pemimpin kami adil.' Sumber 'QS. Ibrahim: 35' cukup untuk bagian pertamanya.",
+      "Beat cta: narasinya terlalu panjang (tiga gagasan). Sesuai pedoman, ajakan penutup cukup satu–dua kalimat. Pertimbangkan memindahkan doa ke beat tersendiri, lalu tutup singkat: 'Mari kita serahkan negeri ini kepada Allah, Yang Maha Adil.'",
+      "Beat hook: 'Allah menjawabnya' agak berlebihan, karena QS. Al-Balad: 5 berupa pertanyaan teguran tentang manusia yang tertipu oleh kekuatannya, bukan jawaban langsung tentang penguasa zalim. Ganti dengan alasan menonton yang lebih jujur, misalnya: 'Capek lihat yang zalim seolah tak tersentuh? Ada satu ayat untukmu.'",
+      "Beat verse: tambahkan satu frasa yang setia pada Tafsir Ibnu Katsir, misalnya 'manusia yang tertipu oleh kekuatan dan hartanya', supaya penerapan ke orang zalim tetap berpijak pada tafsir, bukan tafsiran sendiri.",
+      "Beat feeling: 'Orang-orang shalih sebelum kita pun merasakannya' masih bisa diterima sebagai pernyataan umum, tapi jangan dikembangkan menjadi kisah spesifik tanpa sumber.",
+      "Isu politik: pertahankan sikap netral seperti sekarang. Jangan menambahkan nama pemerintah, partai, tokoh, atau ajakan bersikap politik di caption dan hashtag. Hashtag 'ketidakadilan' masih aman."
+    ]
+  },
+  "feedback": "yg step keempat kurang bisa dimengerti deh, kalau sisanya sudah bagus. apalagi ajakannya bagus banget"
+}

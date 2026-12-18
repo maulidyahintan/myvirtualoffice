@@ -1,0 +1,189 @@
+{
+  "id": "journey-tentang-pemerintah-dan-negara-2nl2",
+  "status": "needs_script_approval",
+  "created": "2026-12-18T13:04:30.182Z",
+  "updated": "2026-12-18T13:08:08.525Z",
+  "idea": {
+    "theme": "tentang pemerintah dan negara",
+    "feeling": "bagaimana masyarakat gelisah akan pemerintah dzolim, apakah ada cerita dan…",
+    "angle": "",
+    "evidence": "",
+    "ownerNotes": "bagaimana masyarakat gelisah akan pemerintah dzolim, apakah ada cerita dan nasihat dari al quran"
+  },
+  "log": [
+    {
+      "time": "2026-12-18T13:04:30.182Z",
+      "by": "pemilik",
+      "message": "Ide: bagaimana masyarakat gelisah akan pemerintah dzolim, apakah ada cerita dan…"
+    },
+    {
+      "time": "2026-12-18T13:04:30.183Z",
+      "by": "pemilik",
+      "message": "Ide dari pemilik; langsung ditulis"
+    },
+    {
+      "time": "2026-12-18T13:04:31.239Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-18T13:05:56.694Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-18T13:07:03.730Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-2"
+    },
+    {
+      "time": "2026-12-18T13:08:08.525Z",
+      "by": "orchestrator",
+      "message": "Batas revisi otomatis tercapai — periksa catatan reviewer"
+    }
+  ],
+  "note": "Batas revisi otomatis tercapai — periksa catatan reviewer",
+  "script": {
+    "title": "Saat Ketidakadilan Membuat Dada Sesak: Nasihat Nabi Musa (QS. Al-A'raf: 127–128)",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Dadamu sesak lihat ketidakadilan? Kaum Nabi Musa juga pernah. Begini nasihatnya.",
+        "onScreen": "Dadamu sesak lihat ketidakadilan? Kaum Nabi Musa juga pernah."
+      },
+      {
+        "kind": "feeling",
+        "narration": "Wajar kalau kamu gelisah. Hati yang hidup, memang ikut sakit melihat ketidakadilan. Orang-orang shalih dulu, juga merasakannya.",
+        "onScreen": "Gelisahmu tanda hatimu masih hidup."
+      },
+      {
+        "kind": "story",
+        "narration": "Dulu, Firaun mengancam membunuh anak-anak laki-laki kaum Nabi Musa. Mereka ketakutan, dan merasa tak berdaya.",
+        "onScreen": "Firaun mengancam. Mereka ketakutan dan merasa tak berdaya.",
+        "source": "QS. Al-A'raf: 127; Tafsir Ibnu Katsir"
+      },
+      {
+        "kind": "verse",
+        "narration": "Nabi Musa menguatkan mereka. Mohonlah pertolongan kepada Allah, dan bersabarlah. Bumi ini milik Allah, diwariskan kepada siapa yang Allah kehendaki. Dan akhir yang baik, untuk orang yang bertakwa.",
+        "onScreen": "Bumi ini milik Allah. Akhir yang baik untuk orang bertakwa.",
+        "arabic": "قَالَ مُوسَىٰ لِقَوْمِهِ اسْتَعِينُوا بِاللَّهِ وَاصْبِرُوا ۖ إِنَّ الْأَرْضَ لِلَّهِ يُورِثُهَا مَن يَشَاءُ مِنْ عِبَادِهِ ۖ وَالْعَاقِبَةُ لِلْمُتَّقِينَ",
+        "source": "QS. Al-A'raf: 128"
+      },
+      {
+        "kind": "story",
+        "narration": "Firaun yang tampak tak terkalahkan, akhirnya tenggelam. Kezaliman tidak abadi. Allah tidak pernah lengah.",
+        "onScreen": "Kezaliman tidak abadi. Allah tidak pernah lengah.",
+        "source": "QS. Yunus: 90–92; QS. Ibrahim: 42"
+      },
+      {
+        "kind": "step",
+        "narration": "Hari ini, titipkan resahmu lewat doa ini. Ya Allah, jangan jadikan kami sasaran fitnah bagi orang-orang zalim, dan selamatkan kami dengan rahmat-Mu. Doakan juga kebaikan untuk negeri dan para pemimpinnya. Lalu tetap berbuat baik, di tempatmu.",
+        "onScreen": "Berdoa, doakan kebaikan untuk negeri, dan tetap berbuat baik.",
+        "arabic": "رَبَّنَا لَا تَجْعَلْنَا فِتْنَةً لِّلْقَوْمِ الظَّالِمِينَ ۝ وَنَجِّنَا بِرَحْمَتِكَ مِنَ الْقَوْمِ الْكَافِرِينَ",
+        "source": "QS. Yunus: 85–86"
+      },
+      {
+        "kind": "cta",
+        "narration": "Mari kita serahkan semuanya kepada Allah. Allah sebaik-baik penolong.",
+        "onScreen": "Serahkan semuanya kepada Allah, sebaik-baik penolong."
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Para pemuka kaum Firaun berkata, \"Apakah engkau akan membiarkan Musa dan kaumnya berbuat kerusakan di negeri ini dan meninggalkanmu serta tuhan-tuhanmu?\" Firaun menjawab, \"Akan kita bunuh anak-anak laki-laki mereka dan kita biarkan hidup anak-anak perempuan mereka. Sesungguhnya kita berkuasa penuh atas mereka.\"",
+        "source": "QS. Al-A'raf: 127; Tafsir Ibnu Katsir"
+      },
+      {
+        "text": "Musa berkata kepada kaumnya, \"Mohonlah pertolongan kepada Allah dan bersabarlah. Sesungguhnya bumi ini milik Allah; diwariskan-Nya kepada siapa yang Allah kehendaki di antara hamba-hamba-Nya. Dan kesudahan yang baik adalah bagi orang-orang yang bertakwa.\"",
+        "source": "QS. Al-A'raf: 128"
+      },
+      {
+        "text": "Lalu mereka berkata, \"Kepada Allah-lah kami bertawakal. Ya Tuhan kami, janganlah Engkau jadikan kami sasaran fitnah bagi kaum yang zalim, dan selamatkanlah kami dengan rahmat-Mu dari kaum yang kafir.\"",
+        "source": "QS. Yunus: 85–86"
+      },
+      {
+        "text": "Firaun ditenggelamkan, dan jasadnya diselamatkan sebagai pelajaran bagi orang-orang sesudahnya.",
+        "source": "QS. Yunus: 90–92"
+      },
+      {
+        "text": "Dan janganlah sekali-kali engkau mengira bahwa Allah lalai dari apa yang diperbuat oleh orang-orang zalim. Sesungguhnya Allah menangguhkan mereka sampai hari yang pada waktu itu mata (mereka) terbelalak.",
+        "source": "QS. Ibrahim: 42"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Dadamu sesak lihat ketidakadilan?",
+        "body": "Kaum Nabi Musa pernah merasakannya juga. Dan Al-Qur'an mencatat nasihat untuk mereka."
+      },
+      {
+        "kind": "body",
+        "title": "Gelisahmu itu wajar",
+        "body": "Hati yang hidup memang ikut sakit melihat ketidakadilan. Orang-orang shalih dulu juga merasakannya."
+      },
+      {
+        "kind": "body",
+        "title": "Ancaman Firaun",
+        "body": "Firaun mengancam membunuh anak-anak laki-laki kaum Nabi Musa. Mereka ketakutan dan merasa tak berdaya.",
+        "source": "QS. Al-A'raf: 127; Tafsir Ibnu Katsir"
+      },
+      {
+        "kind": "verse",
+        "title": "Nasihat Nabi Musa",
+        "body": "\"Mohonlah pertolongan kepada Allah dan bersabarlah. Bumi ini milik Allah, diwariskan kepada siapa yang Allah kehendaki. Dan akhir yang baik bagi orang yang bertakwa.\"",
+        "arabic": "اسْتَعِينُوا بِاللَّهِ وَاصْبِرُوا ۖ إِنَّ الْأَرْضَ لِلَّهِ يُورِثُهَا مَن يَشَاءُ مِنْ عِبَادِهِ ۖ وَالْعَاقِبَةُ لِلْمُتَّقِينَ",
+        "source": "QS. Al-A'raf: 128"
+      },
+      {
+        "kind": "body",
+        "title": "Kezaliman tidak abadi",
+        "body": "Firaun yang tampak tak terkalahkan akhirnya tenggelam. Kezaliman tidak abadi. Allah tidak pernah lengah terhadap apa yang diperbuat orang zalim.",
+        "source": "QS. Yunus: 90–92; QS. Ibrahim: 42"
+      },
+      {
+        "kind": "verse",
+        "title": "Doa untuk hari ini",
+        "body": "\"Ya Allah, jangan jadikan kami sasaran fitnah bagi orang-orang zalim, dan selamatkan kami dengan rahmat-Mu.\" Doakan juga kebaikan untuk negeri dan para pemimpinnya, lalu tetap berbuat baik di tempatmu.",
+        "arabic": "رَبَّنَا لَا تَجْعَلْنَا فِتْنَةً لِّلْقَوْمِ الظَّالِمِينَ ۝ وَنَجِّنَا بِرَحْمَتِكَ مِنَ الْقَوْمِ الْكَافِرِينَ",
+        "source": "QS. Yunus: 85–86"
+      },
+      {
+        "kind": "cta",
+        "body": "Mari kita serahkan semuanya kepada Allah. Allah sebaik-baik penolong."
+      }
+    ],
+    "caption": "Ada hari-hari ketika ketidakadilan yang kita lihat membuat dada sesak. Merasa tidak berdaya, lalu bertanya dalam hati: sampai kapan?\n\nKaum Nabi Musa pernah sampai di titik itu. Firaun mengancam membunuh anak-anak laki-laki mereka (QS. Al-A'raf: 127). Nabi Musa tidak menyuruh mereka putus asa. Beliau menguatkan mereka: mohonlah pertolongan kepada Allah dan bersabarlah, karena bumi ini milik Allah, dan akhir yang baik untuk orang yang bertakwa (QS. Al-A'raf: 128).\n\nFiraun yang tampak tak terkalahkan akhirnya tenggelam (QS. Yunus: 90–92). Kezaliman tidak abadi, dan Allah tidak pernah lalai dari apa yang diperbuat orang zalim (QS. Ibrahim: 42). Titipkan resahmu lewat doa kaum Nabi Musa: \"Rabbanaa laa taj'alnaa fitnatan lil qaumizh zhaalimiin, wa najjinaa birahmatika minal qaumil kaafiriin\" (QS. Yunus: 85–86). Doakan juga kebaikan untuk negeri dan para pemimpinnya.\n\nMari kita serahkan semuanya kepada Allah, tetap berbuat baik di tempat kita masing-masing, dan percaya bahwa Allah sebaik-baik penolong.",
+    "hashtags": [
+      "renunganislami",
+      "nasihatislami",
+      "kisahnabimusa",
+      "kisahalquran",
+      "tawakal",
+      "sabar",
+      "doamustajab",
+      "pengingatdiri",
+      "muslimahindonesia",
+      "hijrah",
+      "quotesislami",
+      "ayatalquran",
+      "ketenanganhati",
+      "tasniejourney"
+    ],
+    "shortTitle": "Dada Sesak Lihat Ketidakadilan? Nasihat Nabi Musa dalam Al-Qur'an",
+    "voice": "male"
+  },
+  "review": {
+    "decision": "revise",
+    "shariaScore": 7,
+    "shareScore": 8,
+    "notes": [
+      "SECARA UMUM: Dalilnya benar. Teks Arab QS. Al-A'raf: 128 dan QS. Yunus: 85–86 sesuai mushaf, maknanya juga benar. Tidak ada visualisasi Nabi, dan narasi bersih dari huruf Arab dan transliterasi. Tapi temanya 'pemerintah zalim' termasuk wilayah politik yang sensitif. Karena itu ada dua titik yang perlu diperbaiki sebelum disetujui.",
+      "SYARIAT – Beat 'step' + slide 'Doa untuk hari ini' + caption (QS. Yunus: 85–86): Lanjutan doa ini, '…wa najjinaa birahmatika minal qaumil kaafiriin', artinya memohon diselamatkan 'dari kaum yang kafir'. Doa ini muncul dalam konten tentang pemerintah zalim, padahal penontonnya di negeri muslim. Akibatnya konten bisa terbaca seolah menyebut penguasa muslim sebagai kafir. Ini menyentuh isu takfir dan politik yang tajam. Di narasi kata 'kafir' sudah dihapus, tapi teks Arab di layar dan transliterasi di caption masih memuatnya. Terjemahan di narasi pun jadi terpotong dan tidak utuh. Perbaikan: ganti doanya dengan 'Hasbunallah wa ni'mal wakil' (QS. Ali 'Imran: 173). Doa ini diucapkan orang beriman saat diancam kekuatan besar, sangat cocok dengan temanya, dan bebas dari masalah takfir. Narasi contoh: 'Hari ini, titipkan resahmu dengan kalimat ini: cukuplah Allah bagi kami, dan Allah sebaik-baik pelindung.' Sesuaikan juga field arabic, source, slide, dan caption.",
+      "SYARIAT/POLITIK – Analogi Firaun: Ada risiko penonton membaca 'pemerintah kita = Firaun'. Itu provokatif dan menyentuh isu politik yang harus dihindari. Kalimat 'Doakan juga kebaikan untuk negeri dan para pemimpinnya' sudah sangat baik, jadi pertahankan. Tambahkan juga satu kalimat lembut di beat 'feeling' atau 'step' yang menegaskan fokus konten: menjaga hati dan sikap kita sendiri, bukan menghakimi pihak tertentu. Contoh: 'Kita tidak diminta membenci. Kita diminta menjaga hati, tetap jujur, dan tetap berbuat baik.'",
+      "SYARIAT – Beat 'story' pertama: Frasa 'merasa tak berdaya' adalah gambaran perasaan yang tidak tertulis di ayat 127. Agar setia pada dalil, tambahkan QS. Al-A'raf: 129 di source. Di ayat itu kaum Nabi Musa berkata: 'Kami telah ditindas sebelum engkau datang dan sesudah engkau datang.' Ayat ini mendukung frasa tersebut, dan narasinya bisa memakai keluhan itu langsung, karena lebih hidup dan berdasar.",
+      "SYARIAT – Beat 'cta': 'Allah sebaik-baik penolong' berasal dari ungkapan Qur'ani 'ni'mal maula wa ni'mal nashir'. Kalau mau dipertahankan sebagai kutipan, cantumkan source QS. Al-Anfal: 40. Kalau doa diganti ke QS. Ali 'Imran: 173, CTA bisa diselaraskan: 'Mari kita serahkan semuanya kepada Allah. Cukuplah Allah bagi kita.'",
+      "DAYA SEBAR – Prinsip 'satu kisah/ayat inti' agak melebar. Saat ini ada 5 rujukan: Al-A'raf 127, Al-A'raf 128, Yunus 85–86, Yunus 90–92, dan Ibrahim 42. Kisah intinya (Nabi Musa–Firaun) sudah fokus. Pertimbangkan membuang QS. Ibrahim: 42 dari beat 'story' kedua, atau tampilkan cukup sebagai source tanpa slide tersendiri.",
+      "DAYA SEBAR – Yang sudah kuat dan perlu dipertahankan: (1) Hook 'Dadamu sesak lihat ketidakadilan?' hanya 4 kata, langsung menyebut perasaan, dan disambung alasan untuk lanjut menonton ('Begini nasihatnya'). Total hook 11 kata. (2) Validasi 'Gelisahmu tanda hatimu masih hidup' sangat layak di-screenshot. (3) 'Kezaliman tidak abadi. Allah tidak pernah lengah' adalah kalimat yang kuat. (4) CTA berupa ajakan tawakal tanpa meminta save/share. (5) Nama 'Allah' selalu disebut dan tidak ada 'Dia'. (6) Suara male cocok untuk materi kisah dan nasihat ini."
+    ]
+  }
+}
