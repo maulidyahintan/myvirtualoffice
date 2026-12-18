@@ -2,7 +2,7 @@
   "id": "journey-lelah-ingin-menyerah-actf",
   "status": "needs_review",
   "created": "2026-12-16T10:19:11.331Z",
-  "updated": "2026-12-18T14:25:43.139Z",
+  "updated": "2026-12-18T14:37:23.492Z",
   "idea": {
     "theme": "lelah & ingin menyerah",
     "feeling": "capek banget, rasanya pengen berhenti aja dari semuanya. Bahkan sempat kepikiran 'andai aku nggak pernah ada'",
@@ -189,6 +189,16 @@
       "time": "2026-12-18T14:25:43.138Z",
       "by": "journey-caption",
       "message": "Caption ditulis: 9 dari 9 (kata kunci: capek banget ingin menyerah)"
+    },
+    {
+      "time": "2026-12-18T14:36:58.792Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-18T14:37:23.492Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
     }
   ],
   "script": {
