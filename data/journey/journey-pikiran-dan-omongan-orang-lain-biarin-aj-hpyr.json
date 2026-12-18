@@ -2,7 +2,7 @@
   "id": "journey-pikiran-dan-omongan-orang-lain-biarin-aj-hpyr",
   "status": "needs_review",
   "created": "2026-12-18T08:36:16.947Z",
-  "updated": "2026-12-18T14:27:10.830Z",
+  "updated": "2026-12-18T14:46:38.868Z",
   "idea": {
     "theme": "pikiran dan omongan orang lain biarin aja",
     "feeling": "ga usah ngurusin omongan orang tentang kita, karena sebaik apapun kita pasti…",
@@ -70,6 +70,21 @@
       "time": "2026-12-18T14:27:10.829Z",
       "by": "journey-caption",
       "message": "Caption ditulis: 9 dari 9 (kata kunci: cara menghadapi omongan orang)"
+    },
+    {
+      "time": "2026-12-18T14:46:16.168Z",
+      "by": "animator",
+      "message": "Animasi doodle 7 adegan ditulis (percobaan ke-1)"
+    },
+    {
+      "time": "2026-12-18T14:46:16.169Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-18T14:46:38.868Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
     }
   ],
   "note": "Reel & carousel siap ditonton",
@@ -321,5 +336,6 @@
         "renunganislam"
       ]
     }
-  }
+  },
+  "animationKey": "cdcc333b"
 }
