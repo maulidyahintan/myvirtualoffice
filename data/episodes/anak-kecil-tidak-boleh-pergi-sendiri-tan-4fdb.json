@@ -1,8 +1,8 @@
 {
   "id": "anak-kecil-tidak-boleh-pergi-sendiri-tan-4fdb",
   "created": "2026-12-18T06:59:57.259Z",
-  "modified": "2026-12-18T07:06:03.884Z",
-  "status": "needs_audio",
+  "modified": "2026-12-18T14:19:16.837Z",
+  "status": "needs_video_approval",
   "idea": {
     "title": "Anak kecil tidak boleh pergi sendiri tanpa orang dewasa",
     "series": "asbabun-nuzul",
@@ -123,10 +123,75 @@
       "time": "2026-12-18T07:06:03.884Z",
       "by": "orchestrator",
       "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-18T14:05:36.293Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-18T14:05:37.432Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 4 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-18T14:05:44.453Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/4)"
+    },
+    {
+      "time": "2026-12-18T14:05:52.771Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/4)"
+    },
+    {
+      "time": "2026-12-18T14:06:01.987Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/4)"
+    },
+    {
+      "time": "2026-12-18T14:06:12.926Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (4/4)"
+    },
+    {
+      "time": "2026-12-18T14:06:12.926Z",
+      "by": "pengisi-suara",
+      "message": "4 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-12-18T14:07:18.706Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-18T14:07:19.402Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-18T14:10:17.062Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-18T14:16:25.785119Z",
+      "by": "pemilik",
+      "message": "Adegan 2: Ibu tidak lagi membuka pintu supaya Ibu, Mamas, dan Mochi masuk bingkai vertikal; render ulang"
+    },
+    {
+      "time": "2026-12-18T14:16:26.827Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-18T14:19:16.837Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
     }
   ],
   "twin": "anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67",
-  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
+  "statusNote": "Video siap ditonton & disetujui",
   "script": {
     "title": "Mau Pergi? Izin Ibu Dulu! #shorts",
     "summary": "Mamas mengajak Ali ke taman tanpa bilang Ibu. Ibu menahan dengan lembut, dan Mochi ikut menghadang di pintu. Anak kecil tidak boleh pergi sendiri atau hanya berdua teman. Izin Ibu dulu, karena kalau Ibu ridha, Allah juga ridha. Mamas pun minta izin, Ibu mengangguk, lalu ikut menemani ke taman.",
@@ -240,10 +305,6 @@
       "screenText": "Izin dulu!",
       "voiceTone": "lembut tapi tegas",
       "actions": [
-        {
-          "character": "mother",
-          "action": "opening-door"
-        },
         {
           "character": "mamas",
           "action": "holding",
@@ -379,5 +440,181 @@
       "Mamas dan Ali"
     ],
     "thumbnailText": "Izin Ibu Dulu!"
+  },
+  "audioPerScene": [
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-4fdb-adegan-1-ai-mxt29eo4.wav",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-4fdb-adegan-2-ai-mxt29l36.wav",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-4fdb-adegan-3-ai-mxt29s74.wav",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-4fdb-adegan-4-ai-mxt2a0n1.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-4fdb-adegan-1-ai-mxt29eo4.wav": "gemini-3.1-flash-tts-preview",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-4fdb-adegan-2-ai-mxt29l36.wav": "gemini-3.1-flash-tts-preview",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-4fdb-adegan-3-ai-mxt29s74.wav": "gemini-3.1-flash-tts-preview",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-4fdb-adegan-4-ai-mxt2a0n1.wav": "gemini-3.1-flash-tts-preview"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-4fdb-gabung.wav",
+  "render": {
+    "video": "anak-kecil-tidak-boleh-pergi-sendiri-tan-4fdb.mp4",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 10.933333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.153417,
+              "end": 1.658708
+            },
+            {
+              "start": 3.445125,
+              "end": 4.115979
+            },
+            {
+              "start": 4.983333,
+              "end": 5.346667
+            },
+            {
+              "start": 8.182792,
+              "end": 8.703042
+            },
+            {
+              "start": 9.977604,
+              "end": 10.331542
+            }
+          ],
+          "seconds": 10.33
+        }
+      },
+      {
+        "start": 10.933333333333334,
+        "duration": 15.766666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.520333,
+              "end": 3.096396
+            },
+            {
+              "start": 4.546542,
+              "end": 5.454042
+            },
+            {
+              "start": 6.820187,
+              "end": 7.212917
+            },
+            {
+              "start": 9.207604,
+              "end": 10.303333
+            },
+            {
+              "start": 12.349771,
+              "end": 13.301125
+            },
+            {
+              "start": 14.808021,
+              "end": 15.16
+            }
+          ],
+          "seconds": 15.16
+        }
+      },
+      {
+        "start": 26.7,
+        "duration": 18.366666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.922125,
+              "end": 2.826938
+            },
+            {
+              "start": 4.193375,
+              "end": 4.733187
+            },
+            {
+              "start": 6.345771,
+              "end": 7.336208
+            },
+            {
+              "start": 9.192354,
+              "end": 9.757917
+            },
+            {
+              "start": 10.627146,
+              "end": 11.40625
+            },
+            {
+              "start": 12.626875,
+              "end": 12.999542
+            },
+            {
+              "start": 14.926125,
+              "end": 15.730437
+            },
+            {
+              "start": 17.392563,
+              "end": 17.76
+            }
+          ],
+          "seconds": 17.76
+        }
+      },
+      {
+        "start": 45.06666666666667,
+        "duration": 21.433333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0,
+              "end": 0.652771
+            },
+            {
+              "start": 2.055,
+              "end": 2.705875
+            },
+            {
+              "start": 6.654854,
+              "end": 7.463979
+            },
+            {
+              "start": 9.812812,
+              "end": 10.325062
+            },
+            {
+              "start": 11.176521,
+              "end": 11.853708
+            },
+            {
+              "start": 13.118604,
+              "end": 13.586271
+            },
+            {
+              "start": 15.783208,
+              "end": 16.278917
+            },
+            {
+              "start": 19.434208,
+              "end": 19.8505
+            }
+          ],
+          "seconds": 19.85
+        }
+      }
+    ],
+    "time": "2026-12-18T14:19:16.836Z"
   }
 }
