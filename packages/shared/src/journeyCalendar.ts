@@ -2,12 +2,12 @@
 // the reel, the carousel or the Threads text, with the captions and the Drive links in the event. Pure, so the plan
 // is tested without Google.
 import { journeyPostTimes } from './journeyPlanning.ts';
-import { postCaption, type JourneyPlatform, type JourneyPost } from './journey.ts';
+import { JOURNEY_CAROUSEL_LABEL, JOURNEY_CAROUSEL_PLATFORMS, postCaption, postCarouselCaption, type JourneyCarouselPlatform, type JourneyPlatform, type JourneyPost } from './journey.ts';
 
 /** What is posted at one moment of the day. */
 export interface JourneyPostingTask {
   key: string;
-  kind: 'reel' | 'carousel' | 'threads';
+  kind: 'reel' | 'carousel';
   platforms: readonly JourneyPlatform[];
   /** Local "HH:MM". */
   time: string;
@@ -17,20 +17,18 @@ export interface JourneyPostingTask {
 
 /**
  * The day around each YouTube slot, by slot order (later slots follow the last plan). Reels reach new viewers
- * first, after a prayer when people pick their phones up again; the carousel comes back hours later for followers,
- * at least ±3 hours from the account's other posts. YouTube's own carousel (a community post) is once a day.
+ * first, after a prayer when people pick their phones up again; the carousel comes back hours later for followers
+ * and for saving, at least ±3 hours from the account's other posts. YouTube's reel goes live by itself.
  */
+const MANUAL_REEL_PLATFORMS: readonly JourneyPlatform[] = ['instagram', 'facebook', 'tiktok'];
 export const JOURNEY_DAY_PLAN: readonly (readonly JourneyPostingTask[])[] = [
   [
-    { key: 'reel', kind: 'reel', platforms: ['instagram', 'facebook', 'tiktok'], time: '12:30', dayOffset: 0 },
-    { key: 'threads', kind: 'threads', platforms: ['threads'], time: '13:00', dayOffset: 0 },
-    { key: 'carousel', kind: 'carousel', platforms: ['instagram', 'facebook'], time: '19:45', dayOffset: 0 },
-    { key: 'youtube-carousel', kind: 'carousel', platforms: ['youtube'], time: '20:00', dayOffset: 0 },
+    { key: 'reel', kind: 'reel', platforms: MANUAL_REEL_PLATFORMS, time: '12:30', dayOffset: 0 },
+    { key: 'carousel', kind: 'carousel', platforms: JOURNEY_CAROUSEL_PLATFORMS, time: '19:45', dayOffset: 0 },
   ],
   [
-    { key: 'reel', kind: 'reel', platforms: ['instagram', 'facebook', 'tiktok'], time: '16:45', dayOffset: 0 },
-    { key: 'threads', kind: 'threads', platforms: ['threads'], time: '20:30', dayOffset: 0 },
-    { key: 'carousel', kind: 'carousel', platforms: ['instagram', 'facebook'], time: '07:30', dayOffset: 1 },
+    { key: 'reel', kind: 'reel', platforms: MANUAL_REEL_PLATFORMS, time: '16:45', dayOffset: 0 },
+    { key: 'carousel', kind: 'carousel', platforms: JOURNEY_CAROUSEL_PLATFORMS, time: '07:30', dayOffset: 1 },
   ],
 ];
 
@@ -54,7 +52,7 @@ export interface JourneyCalendarEvent {
 /** Plain platform names: the same event can be a reel or a carousel. */
 const PLATFORM_NAME: Record<JourneyPlatform, string> = { instagram: 'Instagram', tiktok: 'TikTok', youtube: 'YouTube', facebook: 'Facebook', threads: 'Threads' };
 
-const KIND_LABEL: Record<JourneyPostingTask['kind'], string> = { reel: '🎬 Reel', carousel: '🖼️ Carousel', threads: '✍️ Threads' };
+const KIND_LABEL: Record<JourneyPostingTask['kind'], string> = { reel: '🎬 Reel', carousel: '🖼️ Carousel' };
 
 /** "YYYY-MM-DD" moved by whole days. */
 function shiftDate(date: string, days: number): string {
@@ -79,13 +77,25 @@ export function dayPlanFor(slot: string, times: readonly string[] | undefined): 
   return JOURNEY_DAY_PLAN[Math.min(order, JOURNEY_DAY_PLAN.length - 1)];
 }
 
+/**
+ * When the plan posts a post's reel or carousel on a platform, local "YYYY-MM-DDTHH:MM" (the YouTube reel goes live
+ * at its slot); undefined before the post has a slot.
+ */
+export function plannedPostingTime(
+  post: Pick<JourneyPost, 'scheduledFor'>,
+  times: readonly string[] | undefined,
+  kind: JourneyPostingTask['kind'],
+  platform: JourneyPlatform,
+): string | undefined {
+  if (!post.scheduledFor) return undefined;
+  if (kind === 'reel' && platform === 'youtube') return post.scheduledFor;
+  const task = dayPlanFor(post.scheduledFor, times).find((t) => t.kind === kind && t.platforms.includes(platform));
+  return task && `${shiftDate(post.scheduledFor.slice(0, 10), task.dayOffset)}T${task.time}`;
+}
+
 /** Platforms of a task the post is not on yet. */
 function platformsToDo(post: Pick<JourneyPost, 'posted' | 'carouselPosted'>, task: JourneyPostingTask): JourneyPlatform[] {
-  return task.platforms.filter((platform) => {
-    if (task.kind !== 'carousel') return !post.posted?.[platform];
-    if (platform === 'instagram' || platform === 'facebook') return !post.carouselPosted?.[platform];
-    return true;
-  });
+  return task.platforms.filter((platform) => (task.kind === 'reel' ? !post.posted?.[platform] : !post.carouselPosted?.[platform as JourneyCarouselPlatform]));
 }
 
 /** The links an event carries: the post's Drive folder, the reel file for reels, the dashboard page to tick. */
@@ -95,18 +105,25 @@ function linkLines(post: Pick<JourneyPost, 'id' | 'drive' | 'files'>, kind: Jour
     lines.push(`📁 Folder Google Drive: ${post.drive.url}`);
     const reelId = post.files?.reel ? post.drive.files[post.files.reel] : undefined;
     if (kind === 'reel' && reelId) lines.push(`🎬 Video reel: https://drive.google.com/file/d/${reelId}/view`);
-    if (kind === 'carousel') lines.push('🖼️ Slide carousel: slide-01.jpg dst. di folder Drive di atas');
+    if (kind === 'carousel') {
+      const slides = (post.files?.slides ?? []).flatMap((name, i) => {
+        const fileId = post.drive!.files[name];
+        return fileId ? [`   Slide ${i + 1}: https://drive.google.com/file/d/${fileId}/view`] : [];
+      });
+      lines.push('🖼️ Slide carousel (urut dari slide 1):', ...slides);
+    }
   }
   lines.push(`✅ Centang setelah diposting: ${JOURNEY_DASHBOARD_URL}/${post.id}`);
   return lines;
 }
 
-/** Ready-to-paste caption blocks, one per platform of the task. */
-function captionBlocks(post: Pick<JourneyPost, 'script' | 'captions'>, platforms: readonly JourneyPlatform[]): string[] {
+/** Ready-to-paste caption blocks, one per platform of the task, with the title where the platform asks for one. */
+function captionBlocks(post: Pick<JourneyPost, 'script' | 'captions' | 'carouselCaptions'>, kind: JourneyPostingTask['kind'], platforms: readonly JourneyPlatform[]): string[] {
   return platforms.map((platform) => {
-    const caption = postCaption(post, platform);
-    const title = platform === 'youtube' ? '' : caption?.title ? `Judul: ${caption.title}\n` : '';
-    return `=== ${PLATFORM_NAME[platform]} ===\n${title}${caption?.text ?? ''}`;
+    const caption = kind === 'reel' ? postCaption(post, platform) : postCarouselCaption(post, platform as JourneyCarouselPlatform);
+    const title = caption?.title ? `Judul: ${caption.title}\n` : '';
+    const name = kind === 'reel' ? PLATFORM_NAME[platform] : JOURNEY_CAROUSEL_LABEL[platform as JourneyCarouselPlatform];
+    return `=== ${name} ===\n${title}${caption?.text ?? ''}`;
   });
 }
 
@@ -115,7 +132,7 @@ function captionBlocks(post: Pick<JourneyPost, 'script' | 'captions'>, platforms
  * yet. Empty without a script or a YouTube slot.
  */
 export function journeyCalendarEvents(
-  post: Pick<JourneyPost, 'id' | 'script' | 'captions' | 'scheduledFor' | 'drive' | 'files' | 'posted' | 'carouselPosted'>,
+  post: Pick<JourneyPost, 'id' | 'script' | 'captions' | 'carouselCaptions' | 'scheduledFor' | 'drive' | 'files' | 'posted' | 'carouselPosted'>,
   times: readonly string[] | undefined,
 ): JourneyCalendarEvent[] {
   if (!post.script || !post.scheduledFor) return [];
@@ -126,7 +143,7 @@ export function journeyCalendarEvents(
     const start = `${shiftDate(day, task.dayOffset)}T${task.time}`;
     const names = platforms.map((p) => (task.kind === 'carousel' && p === 'youtube' ? 'YouTube (tab Postingan)' : PLATFORM_NAME[p]));
     const header = [`${KIND_LABEL[task.kind]} di ${names.join(', ')}`, `Tayang di YouTube Shorts: ${post.scheduledFor!.replace('T', ' ')}`];
-    const description = [header.join('\n'), linkLines(post, task.kind).join('\n'), ...captionBlocks(post, platforms)].join('\n\n');
+    const description = [header.join('\n'), linkLines(post, task.kind).join('\n'), ...captionBlocks(post, task.kind, platforms)].join('\n\n');
     return [
       {
         key: task.key,

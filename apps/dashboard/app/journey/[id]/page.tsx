@@ -21,7 +21,13 @@ import {
   lastDriveProblem,
   lastCalendarProblem,
   postCaption,
-  JOURNEY_POSTING_HINT,
+  JOURNEY_CAROUSEL_LABEL,
+  JOURNEY_REEL_PLATFORMS,
+  JOURNEY_YOUTUBE_POSTS_URL,
+  carouselCaptionProblems,
+  plannedPostingTime,
+  postCarouselCaption,
+  type JourneyCarouselPlatform,
   approvalSlot,
   journeyPostTimes,
   isoToLocal,
@@ -187,29 +193,41 @@ function MediaView({ post }: { post: JourneyPost }) {
   );
 }
 
-/** One platform's ready-to-paste caption, with its posting time, copy buttons, the upload link and the "posted" mark. */
-function PlatformPanel({ post, platform }: { post: JourneyPost; platform: JourneyPlatform }) {
-  const caption = postCaption(post, platform);
+/** Where the owner posts a carousel by hand: YouTube's is a post on the channel's own page. */
+const carouselUploadUrl = (platform: JourneyCarouselPlatform) => (platform === 'youtube' ? JOURNEY_YOUTUBE_POSTS_URL : JOURNEY_UPLOAD_URL[platform]);
+
+/** One platform's ready-to-paste reel or carousel caption, with its planned time, copy buttons, the upload link and the "posted" mark. */
+function PlatformPanel({ post, platform, kind, times }: { post: JourneyPost; platform: JourneyPlatform; kind: 'reel' | 'carousel'; times?: string[] }) {
+  const isReel = kind === 'reel';
+  const carouselPlatform = platform as JourneyCarouselPlatform;
+  const caption = isReel ? postCaption(post, platform) : postCarouselCaption(post, carouselPlatform);
   if (!caption) return null;
-  const problems = captionProblems(platform, caption);
-  const posted = post.posted?.[platform];
-  const auto = isJourneyAutoPlatform(platform);
+  const problems = isReel ? captionProblems(platform, caption) : carouselCaptionProblems(carouselPlatform, caption);
+  const posted = isReel ? post.posted?.[platform] : post.carouselPosted?.[carouselPlatform];
+  const auto = isReel && isJourneyAutoPlatform(platform);
+  const label = isReel ? JOURNEY_PLATFORM_LABEL[platform] : JOURNEY_CAROUSEL_LABEL[carouselPlatform];
+  const isWritten = Boolean(isReel ? post.captions?.[platform] : (post.carouselCaptions?.[carouselPlatform] ?? (platform === 'threads' ? post.captions?.threads : undefined)));
+  const when = plannedPostingTime(post, times, kind, platform);
   return (
     <div className="panel stack" style={{ gap: 6 }}>
       <div className="row" style={{ justifyContent: 'space-between', gap: 8 }}>
         <b>
-          {JOURNEY_PLATFORM_LABEL[platform]} <span className="kecil muted">{auto ? '· otomatis' : '· manual'}</span>
+          {isReel ? '🎬' : '🖼️'} {label} <span className="kecil muted">{auto ? '· otomatis' : '· manual'}</span>
         </b>
         {posted ? (
           <span className="badge selesai">✓ sudah diposting</span>
         ) : (
-          <a className="tombol sekunder kecil" href={JOURNEY_UPLOAD_URL[platform]} target="_blank" rel="noreferrer">
-            Buka {JOURNEY_PLATFORM_LABEL[platform]} ↗
+          <a className="tombol sekunder kecil" href={isReel ? JOURNEY_UPLOAD_URL[platform] : carouselUploadUrl(carouselPlatform)} target="_blank" rel="noreferrer">
+            Buka {label} ↗
           </a>
         )}
       </div>
-      {posted ? null : <span className="kecil muted">🕒 {JOURNEY_POSTING_HINT[platform]}</span>}
-      {post.captions?.[platform] ? null : <span className="kecil muted">Caption umum (belum ditulis khusus untuk {JOURNEY_PLATFORM_LABEL[platform]}).</span>}
+      {!posted && when ? (
+        <span className="kecil">
+          🕒 {auto ? 'Tayang otomatis' : 'Posting'}: <b>{shortWhen(when)}</b>
+        </span>
+      ) : null}
+      {isWritten ? null : <span className="kecil muted">Caption umum (belum ditulis khusus untuk {label}).</span>}
       {problems.length ? <p className="kecil peringatan" style={{ margin: 0 }}>⚠️ {problems.join('; ')}</p> : null}
       {caption.title ? (
         <div className="row kecil" style={{ gap: 8, alignItems: 'baseline' }}>
@@ -278,7 +296,7 @@ function UploadChecklist({ post }: { post: JourneyPost }) {
         <b>Reel sudah diupload di</b>
         <JourneyPlatformIcons post={post} />
       </div>
-      {JOURNEY_PLATFORMS.map((platform) => (
+      {JOURNEY_REEL_PLATFORMS.map((platform) => (
         <div key={platform} className="row" style={{ gap: 8 }}>
           <label className="row" style={{ gap: 6, minWidth: 170 }}>
             <input type="checkbox" name="platform" value={platform} defaultChecked={Boolean(post.posted?.[platform])} /> {JOURNEY_PLATFORM_LABEL[platform]}
@@ -291,7 +309,7 @@ function UploadChecklist({ post }: { post: JourneyPost }) {
         <div key={platform} className="row" style={{ gap: 8 }}>
           <label className="row" style={{ gap: 6, minWidth: 170 }}>
             <input type="checkbox" name="carousel" value={platform} defaultChecked={Boolean(post.carouselPosted?.[platform])} /> 🖼️{' '}
-            {JOURNEY_PLATFORM_LABEL[platform]}
+            {JOURNEY_CAROUSEL_LABEL[platform]}
           </label>
           <input
             type="url"
@@ -493,6 +511,7 @@ export default async function JourneyPostPage({ params }: { params: Promise<{ id
   const showPlatforms = post.status === 'ready' || post.status === 'posted';
   const showSchedule = showPlatforms || post.status === 'needs_review';
   const slot = youtubeSlot(post);
+  const postTimes = loadConfig().journeySchedule?.times;
   return (
     <div className="stack">
       <AutoRefresh aktif={busy || uploading || publishing} detik={AUTO_REFRESH_SECONDS} />
@@ -524,8 +543,13 @@ export default async function JourneyPostPage({ params }: { params: Promise<{ id
       {showPlatforms ? (
         <div className="stack" style={{ gap: 8 }}>
           <CaptionRewrite post={post} busy={busy} />
-          {JOURNEY_PLATFORMS.map((platform) => (
-            <PlatformPanel key={platform} post={post} platform={platform} />
+          <b>🎬 Reel (video)</b>
+          {JOURNEY_REEL_PLATFORMS.map((platform) => (
+            <PlatformPanel key={`reel-${platform}`} post={post} platform={platform} kind="reel" times={postTimes} />
+          ))}
+          <b>🖼️ Carousel (slide)</b>
+          {JOURNEY_CAROUSEL_PLATFORMS.map((platform) => (
+            <PlatformPanel key={`carousel-${platform}`} post={post} platform={platform} kind="carousel" times={postTimes} />
           ))}
         </div>
       ) : null}

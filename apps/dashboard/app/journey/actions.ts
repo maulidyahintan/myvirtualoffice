@@ -10,7 +10,7 @@ import {
   DEFAULT_DAILY_JOURNEY,
   DRIVE_TOKEN_FILE,
   JOURNEY_BUSY_STATUSES,
-  JOURNEY_PLATFORMS,
+  JOURNEY_REEL_PLATFORMS,
   MAX_JOURNEY_PER_DAY,
   createJourneyIdeaPost,
   isJourneyAutoPlatform,
@@ -220,11 +220,11 @@ export async function saveJourneyPosted(form: FormData) {
   const post = getJourneyPost(text(form, 'id'));
   if (!post || (post.status !== 'ready' && post.status !== 'posted')) return;
   const ticked = form.getAll('platform').map(String);
-  const links = Object.fromEntries(JOURNEY_PLATFORMS.map((p) => [p, text(form, `url-${p}`)]));
+  const links = Object.fromEntries(JOURNEY_REEL_PLATFORMS.map((p) => [p, text(form, `url-${p}`)]));
   const now = new Date().toISOString();
-  const { posted, status } = postedChecklist(post.posted, ticked, now, links);
   const carouselLinks = Object.fromEntries(JOURNEY_CAROUSEL_PLATFORMS.map((p) => [p, text(form, `carousel-url-${p}`)]));
   const carouselPosted = tickedUploads(JOURNEY_CAROUSEL_PLATFORMS, post.carouselPosted, form.getAll('carousel').map(String), now, carouselLinks);
+  const { posted, status } = postedChecklist(post.posted, ticked, now, links, carouselPosted);
   updateJourneyPost(post.id, (p) => {
     p.posted = posted;
     p.carouselPosted = carouselPosted;

@@ -97,8 +97,8 @@ describe('postedChecklist', () => {
     expect(status).toBe('ready');
   });
 
-  it('removes unticked platforms and ignores unknown ones', () => {
-    expect(postedChecklist({ facebook: { at: 'x' } }, ['myspace'], 'now').posted).toEqual({});
+  it('removes unticked platforms and ignores unknown ones, and Threads (it gets the carousel only)', () => {
+    expect(postedChecklist({ facebook: { at: 'x' } }, ['myspace', 'threads'], 'now').posted).toEqual({});
   });
 
   it('takes a typed web link and ignores anything else', () => {
@@ -106,14 +106,24 @@ describe('postedChecklist', () => {
     expect(posted).toEqual({ youtube: { at: 'x', url: 'https://youtu.be/lama' }, tiktok: { at: 'now', url: 'https://tiktok.com/@t/1' } });
   });
 
-  it('is posted once every platform is ticked', () => {
-    expect(postedChecklist(undefined, ['instagram', 'tiktok', 'youtube', 'facebook', 'threads'], 'now').status).toBe('posted');
+  it('is posted once every reel and carousel is ticked', () => {
+    const reels = ['instagram', 'tiktok', 'youtube', 'facebook'];
+    const carousels = { instagram: { at: 'x' }, facebook: { at: 'x' }, tiktok: { at: 'x' }, threads: { at: 'x' }, youtube: { at: 'x' } };
+    expect(postedChecklist(undefined, reels, 'now').status).toBe('ready');
+    expect(postedChecklist(undefined, reels, 'now', {}, carousels).status).toBe('posted');
   });
 });
 
 describe('postedOn', () => {
-  it('tells each platform', () => {
-    expect(postedOn({ posted: { youtube: { at: 'x' } } })).toEqual({ instagram: false, tiktok: false, youtube: true, facebook: false, threads: false });
+  it('lights a platform once its reel and its carousel are both on it', () => {
+    const x = { at: 'x' };
+    expect(postedOn({ posted: { youtube: x, instagram: x }, carouselPosted: { youtube: x, threads: x } })).toEqual({
+      instagram: false,
+      tiktok: false,
+      youtube: true,
+      facebook: false,
+      threads: true,
+    });
   });
 });
 
@@ -159,7 +169,7 @@ describe('journeyReport', () => {
   it('counts statuses, platforms, the last week and themes', () => {
     const report = journeyReport(
       [
-        post('a', { status: 'posted', posted: { instagram: { at: '2026-12-15T10:00:00Z' }, tiktok: { at: '2026-12-15T10:00:00Z' }, youtube: { at: '2026-12-15T10:00:00Z' }, facebook: { at: '2026-12-15T10:00:00Z' }, threads: { at: '2026-12-15T10:00:00Z' } } }),
+        post('a', { status: 'posted', posted: { instagram: { at: '2026-12-15T10:00:00Z' }, tiktok: { at: '2026-12-15T10:00:00Z' }, youtube: { at: '2026-12-15T10:00:00Z' }, facebook: { at: '2026-12-15T10:00:00Z' } }, carouselPosted: Object.fromEntries(['instagram', 'facebook', 'tiktok', 'threads', 'youtube'].map((p) => [p, { at: '2026-12-15T10:00:00Z' }])) }),
         post('b', { status: 'ready', posted: { instagram: { at: '2026-11-01T10:00:00Z' } } }),
         post('c', { status: 'idea', idea: { theme: 'cemas', feeling: 'f', angle: '', evidence: '' } }),
         post('d', { status: 'rejected' }),
@@ -168,7 +178,8 @@ describe('journeyReport', () => {
     );
     expect(report.total).toBe(4);
     expect(report.byStatus).toEqual(expect.arrayContaining([{ status: 'ready', label: expect.any(String), count: 1 }]));
-    expect(report.postedPerPlatform).toEqual({ instagram: 2, tiktok: 1, youtube: 1, facebook: 1, threads: 1 });
+    // b has only its Instagram reel, without the carousel: not fully on Instagram yet
+    expect(report.postedPerPlatform).toEqual({ instagram: 1, tiktok: 1, youtube: 1, facebook: 1, threads: 1 });
     expect(report.postedEverywhere).toBe(1);
     expect(report.readyToPost).toBe(1);
     expect(report.postedLast7Days).toBe(1);

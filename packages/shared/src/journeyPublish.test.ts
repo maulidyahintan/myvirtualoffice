@@ -36,9 +36,11 @@ describe('withPlatformPosted', () => {
     });
   });
 
-  it('is posted once every platform has it', () => {
-    const previous = { instagram: { at: 'a' }, tiktok: { at: 'a' }, youtube: { at: 'a' }, threads: { at: 'a' } };
-    expect(withPlatformPosted(previous, 'facebook', 'b', 'https://fb.com/r').status).toBe('posted');
+  it('is posted once the last reel is in and every carousel was ticked', () => {
+    const previous = { instagram: { at: 'a' }, tiktok: { at: 'a' }, facebook: { at: 'a' } };
+    const carousels = { instagram: { at: 'a' }, facebook: { at: 'a' }, tiktok: { at: 'a' }, threads: { at: 'a' }, youtube: { at: 'a' } };
+    expect(withPlatformPosted(previous, 'youtube', 'b', 'https://youtu.be/r').status).toBe('ready');
+    expect(withPlatformPosted(previous, 'youtube', 'b', 'https://youtu.be/r', carousels).status).toBe('posted');
   });
 });
 

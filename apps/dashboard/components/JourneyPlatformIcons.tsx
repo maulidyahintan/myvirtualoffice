@@ -48,7 +48,7 @@ const ICONS: Record<JourneyPlatform, () => React.ReactElement> = {
 };
 
 /** The platform icons of a journey post: in colour where it is uploaded, faded where not yet. */
-export function JourneyPlatformIcons({ post }: { post: Pick<JourneyPost, 'posted'> }) {
+export function JourneyPlatformIcons({ post }: { post: Pick<JourneyPost, 'posted' | 'carouselPosted'> }) {
   const on = postedOn(post);
   return (
     <span className="platform-icons">

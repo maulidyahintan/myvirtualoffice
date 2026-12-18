@@ -37,14 +37,14 @@ describe('dayPlanFor', () => {
 });
 
 describe('journeyCalendarEvents', () => {
-  it('plans the first reel of the day: reels at lunch, Threads, then the carousels after Isya', () => {
+  it('plans the first reel of the day: reels after Dzuhur, then the carousel everywhere after Isya', () => {
     const events = journeyCalendarEvents(post(), TIMES);
     expect(events.map((e) => [e.key, e.start, e.end])).toEqual([
       ['reel', '2026-12-19T12:30', '2026-12-19T12:45'],
-      ['threads', '2026-12-19T13:00', '2026-12-19T13:15'],
       ['carousel', '2026-12-19T19:45', '2026-12-19T20:00'],
-      ['youtube-carousel', '2026-12-19T20:00', '2026-12-19T20:15'],
     ]);
+    expect(events[1].title).toBe('🖼️ Carousel · Instagram, Facebook, TikTok, Threads, YouTube (tab Postingan) · Lelah Ingin Menyerah');
+    expect(events[1].description).toContain('=== TikTok Photo Mode ===\nJudul: Saat capek banget');
   });
 
   it("moves the second reel's carousel to the next morning, across the month's end", () => {
@@ -64,7 +64,10 @@ describe('journeyCalendarEvents', () => {
 
   it('leaves out platforms already ticked, and a task with none left', () => {
     const events = journeyCalendarEvents(
-      post({ posted: { instagram: { at: 'x' }, facebook: { at: 'x' } }, carouselPosted: { instagram: { at: 'x' }, facebook: { at: 'x' } } }),
+      post({
+        posted: { instagram: { at: 'x' }, facebook: { at: 'x' } },
+        carouselPosted: Object.fromEntries(['instagram', 'facebook', 'tiktok', 'threads', 'youtube'].map((p) => [p, { at: 'x' }])),
+      }),
       TIMES,
     );
     expect(events.find((e) => e.key === 'reel')?.title).toBe('🎬 Reel · TikTok · Lelah Ingin Menyerah');

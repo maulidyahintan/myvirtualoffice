@@ -34,7 +34,8 @@ export function withPlatformPosted(
   platform: JourneyPlatform,
   nowIso: string,
   url: string,
+  carouselPosted?: JourneyPost['carouselPosted'],
 ): { posted: NonNullable<JourneyPost['posted']>; status: JourneyStatus } {
   const posted = { ...previous, [platform]: { at: nowIso, url } };
-  return { posted, status: statusAfterPosting(posted) };
+  return { posted, status: statusAfterPosting(posted, carouselPosted) };
 }

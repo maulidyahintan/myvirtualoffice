@@ -93,7 +93,7 @@ export async function publishJourney(id: string, platform: JourneyAutoPlatform, 
     const time = deps.now().toISOString();
     const when = upload.publishAt ? `terjadwal ${upload.publishAt}` : 'langsung tayang';
     updateJourneyPost(id, (p) => {
-      const { posted, status } = withPlatformPosted(p.posted, platform, time, upload.url);
+      const { posted, status } = withPlatformPosted(p.posted, platform, time, upload.url, p.carouselPosted);
       p.posted = posted;
       p.status = status;
       p.note = undefined;

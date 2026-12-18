@@ -53,12 +53,14 @@ describe('journeyDriveFiles', () => {
 });
 
 describe('journeyCaptionSheet', () => {
-  it('holds the schedule and the caption of every platform, with the YouTube title', () => {
-    const sheet = journeyCaptionSheet({ script: script(), scheduledFor: '2026-12-18T11:00' });
+  it('holds the 4 reel and 5 carousel captions with their planned times and titles', () => {
+    const sheet = journeyCaptionSheet({ script: script(), scheduledFor: '2026-12-18T11:00' }, ['11:00', '16:00']);
     expect(sheet).toContain('Tayang di YouTube: 2026-12-18 11:00');
-    expect(sheet).toContain('=== Threads ===\nRenungan teks');
+    expect(sheet).toContain('=== Instagram Reels ===\nPosting: 2026-12-18 12:30 WIB');
+    expect(sheet).toContain('=== Threads Carousel ===\nPosting: 2026-12-18 19:45 WIB');
+    expect(sheet).toContain('=== TikTok Photo Mode ===\nPosting: 2026-12-18 19:45 WIB\nJudul: Saat capek banget');
     expect(sheet).toContain('Judul: Saat capek banget #Shorts');
-    expect(sheet.match(/=== /g)).toHaveLength(5);
+    expect(sheet.match(/=== /g)).toHaveLength(9);
     expect(sheet).toContain('#Renungan');
   });
 });

@@ -2,12 +2,16 @@
 // the production report and the gallery. Pure, no Node APIs; local times are "YYYY-MM-DDTHH:MM" strings in the
 // office's time zone, so they compare as text.
 import {
+  JOURNEY_CAROUSEL_PLATFORMS,
   JOURNEY_PLATFORMS,
+  JOURNEY_REEL_PLATFORMS,
   JOURNEY_STATUS_LABEL,
   statusAfterPosting,
+  type JourneyCarouselPlatform,
   type JourneyIdea,
   type JourneyPlatform,
   type JourneyPost,
+  type JourneyReelPlatform,
   type JourneyStatus,
   type JourneyUpload,
 } from './journey.ts';
@@ -92,21 +96,27 @@ export function tickedUploads<P extends string>(
   return uploads;
 }
 
-/** The reel's posted record after the owner ticked its platforms (see tickedUploads), and the status it leads to. */
+/** The reel's posted record after the owner ticked its platforms (see tickedUploads), and the status it leads to with the carousel's. */
 export function postedChecklist(
   previous: JourneyPost['posted'],
   ticked: readonly string[],
   nowIso: string,
   links: Partial<Record<string, string>> = {},
+  carouselPosted?: JourneyPost['carouselPosted'],
 ): { posted: NonNullable<JourneyPost['posted']>; status: JourneyStatus } {
-  const posted = tickedUploads(JOURNEY_PLATFORMS, previous, ticked, nowIso, links);
-  return { posted, status: statusAfterPosting(posted) };
+  const posted = tickedUploads(JOURNEY_REEL_PLATFORMS, previous, ticked, nowIso, links);
+  return { posted, status: statusAfterPosting(posted, carouselPosted) };
 }
 
-/** Which platforms a post is on, in the fixed platform order. */
-export function postedOn(post: Pick<JourneyPost, 'posted'>): Record<JourneyPlatform, boolean> {
-  return Object.fromEntries(JOURNEY_PLATFORMS.map((p) => [p, Boolean(post.posted?.[p])])) as Record<JourneyPlatform, boolean>;
+/** Which platforms a post is fully on (its reel and its carousel, where the platform gets them), in platform order. */
+export function postedOn(post: Pick<JourneyPost, 'posted' | 'carouselPosted'>): Record<JourneyPlatform, boolean> {
+  const isReelDone = (p: JourneyPlatform) => !isReelPlatform(p) || Boolean(post.posted?.[p]);
+  const isCarouselDone = (p: JourneyPlatform) => !isCarouselPlatform(p) || Boolean(post.carouselPosted?.[p]);
+  return Object.fromEntries(JOURNEY_PLATFORMS.map((p) => [p, isReelDone(p) && isCarouselDone(p)])) as Record<JourneyPlatform, boolean>;
 }
+
+const isReelPlatform = (p: JourneyPlatform): p is JourneyReelPlatform => (JOURNEY_REEL_PLATFORMS as readonly string[]).includes(p);
+const isCarouselPlatform = (p: JourneyPlatform): p is JourneyCarouselPlatform => (JOURNEY_CAROUSEL_PLATFORMS as readonly string[]).includes(p);
 
 /** The weeks of a "YYYY-MM" month, Monday first, each day as "YYYY-MM-DD" (days of the months around included). */
 export function monthWeeks(month: string): string[][] {
@@ -177,7 +187,7 @@ export function journeyReport(posts: readonly JourneyPost[], nowIso: string): Jo
   return {
     total: posts.length,
     byStatus: statuses.map((status) => ({ status, label: JOURNEY_STATUS_LABEL[status], count: posts.filter((p) => p.status === status).length })).filter((s) => s.count),
-    postedPerPlatform: Object.fromEntries(JOURNEY_PLATFORMS.map((platform) => [platform, posts.filter((p) => p.posted?.[platform]).length])) as Record<JourneyPlatform, number>,
+    postedPerPlatform: Object.fromEntries(JOURNEY_PLATFORMS.map((platform) => [platform, posts.filter((p) => postedOn(p)[platform]).length])) as Record<JourneyPlatform, number>,
     postedEverywhere: posts.filter((p) => p.status === 'posted').length,
     readyToPost: posts.filter((p) => p.status === 'ready').length,
     postedLast7Days: posts.filter((p) => (firstPostedAt(p) ?? '') >= weekAgo).length,

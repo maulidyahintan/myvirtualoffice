@@ -11,7 +11,7 @@ export default async function JourneyConnectionsPage() {
         <h1>🔗 Koneksi Akun Journey</h1>
         <div className="muted">
           Begitu reel disetujui, Short-nya otomatis diupload ke channel YouTube tasnie.journey dan tayang di jam YouTube pada hari jadwalnya. Channel
-          ini terpisah dari channel anak. Facebook, Instagram, TikTok, dan Threads diposting manual lalu dicentang.
+          ini terpisah dari channel anak. Reel di Facebook, Instagram, dan TikTok serta carousel di kelima platform (termasuk Threads) diposting manual lalu dicentang.
         </div>
       </div>
 

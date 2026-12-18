@@ -369,11 +369,14 @@ describe('board helpers', () => {
     expect(journeyWaitingForOwner(posts)).toBe(4);
   });
 
-  it('is posted only once every platform has it', () => {
+  it('is posted only once the reel is on its 4 platforms and the carousel on all 5', () => {
     const at = { at: '2026-12-16T10:00:00Z' };
-    expect(statusAfterPosting({ instagram: at })).toBe('ready');
-    expect(statusAfterPosting({ instagram: at, tiktok: at, youtube: at, facebook: at })).toBe('ready');
-    expect(statusAfterPosting({ instagram: at, tiktok: at, youtube: at, facebook: at, threads: at })).toBe('posted');
+    const reels = { instagram: at, tiktok: at, youtube: at, facebook: at };
+    const carousels = { instagram: at, facebook: at, tiktok: at, threads: at, youtube: at };
+    expect(statusAfterPosting({ instagram: at }, undefined)).toBe('ready');
+    expect(statusAfterPosting(reels, undefined)).toBe('ready');
+    expect(statusAfterPosting(reels, { ...carousels, threads: undefined })).toBe('ready');
+    expect(statusAfterPosting(reels, carousels)).toBe('posted');
   });
 
   it('makes an id from the theme and the time', () => {

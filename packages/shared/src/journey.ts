@@ -98,9 +98,22 @@ export const JOURNEY_BUSY_STATUSES: readonly JourneyStatus[] = ['writing', 'voic
 export const JOURNEY_PLATFORMS = ['instagram', 'tiktok', 'youtube', 'facebook', 'threads'] as const;
 export type JourneyPlatform = (typeof JOURNEY_PLATFORMS)[number];
 
-/** Platforms the carousel is posted on as well, by hand next to the reel. */
-export const JOURNEY_CAROUSEL_PLATFORMS = ['instagram', 'facebook'] as const satisfies readonly JourneyPlatform[];
+/** Platforms the reel (video) goes on. Threads is a text-and-picture place: it gets the carousel only. */
+export const JOURNEY_REEL_PLATFORMS = ['instagram', 'tiktok', 'youtube', 'facebook'] as const satisfies readonly JourneyPlatform[];
+export type JourneyReelPlatform = (typeof JOURNEY_REEL_PLATFORMS)[number];
+
+/** Platforms the carousel (the slides) goes on, every one of them, posted by hand. */
+export const JOURNEY_CAROUSEL_PLATFORMS = ['instagram', 'facebook', 'tiktok', 'threads', 'youtube'] as const satisfies readonly JourneyPlatform[];
 export type JourneyCarouselPlatform = (typeof JOURNEY_CAROUSEL_PLATFORMS)[number];
+
+/** How each platform calls a post of several pictures. */
+export const JOURNEY_CAROUSEL_LABEL: Record<JourneyCarouselPlatform, string> = {
+  instagram: 'Instagram Carousel',
+  facebook: 'Facebook Album Foto',
+  tiktok: 'TikTok Photo Mode',
+  threads: 'Threads Carousel',
+  youtube: 'YouTube Postingan (tab Komunitas)',
+};
 
 /** A post's upload on one platform: when it was ticked or uploaded, and the link when known. */
 export interface JourneyUpload {
@@ -116,17 +129,8 @@ export const JOURNEY_PLATFORM_LABEL: Record<JourneyPlatform, string> = {
   threads: 'Threads',
 };
 
-/**
- * When each platform's audience scrolls most (WIB), shown as a suggestion: YouTube goes live by itself at the post's
- * slot; the others are posted whenever the owner likes and ticked.
- */
-export const JOURNEY_POSTING_HINT: Record<JourneyPlatform, string> = {
-  youtube: 'Tayang otomatis di slot YouTube-nya.',
-  facebook: 'Ramai sekitar 12.00–13.00 dan selepas Isya; penontonnya lebih dewasa.',
-  instagram: 'Puncak Reels sekitar 19.00–21.00, selepas Maghrib–Isya.',
-  tiktok: 'Jam tersibuk sekitar 19.00–22.00.',
-  threads: 'Renungan teks paling banyak dibalas sekitar 21.00–22.00 dan setelah Subuh.',
-};
+/** The tasnie.journey channel's posts tab, where its carousel goes as a community post. */
+export const JOURNEY_YOUTUBE_POSTS_URL = 'https://www.youtube.com/@TasnieJourney/posts';
 
 /** Where the owner posts by hand on each platform. */
 export const JOURNEY_UPLOAD_URL: Record<JourneyPlatform, string> = {
@@ -248,8 +252,10 @@ export interface JourneyPost {
   posted?: Partial<Record<JourneyPlatform, JourneyUpload>>;
   /** Where the carousel is posted too; it does not change the status, which follows the reel. */
   carouselPosted?: Partial<Record<JourneyCarouselPlatform, JourneyUpload>>;
-  /** Caption written for each platform's own audience and search (see journey-caption); else derived from the script. */
+  /** Reel caption written for each platform's own audience and search (see journey-caption); else derived from the script. */
   captions?: Partial<Record<JourneyPlatform, JourneyPlatformCaption>>;
+  /** Carousel caption written for each platform (see journey-caption); else derived from the script. */
+  carouselCaptions?: Partial<Record<JourneyCarouselPlatform, JourneyPlatformCaption>>;
   /** Where the approved files went in the owner's Google Drive (see journeyDrive.ts). */
   drive?: JourneyDriveCopy;
   /** The posting events made in the owner's Google Calendar (see journeyCalendar.ts), by plan task key. */
@@ -287,7 +293,13 @@ export function nextJourneyTheme(recentFirst: readonly string[]): string {
 // ---------------------------------------------------------------- captions
 
 /** What each platform accepts (characters / hashtags). */
-export const JOURNEY_CAPTION_LIMITS: Record<JourneyPlatform, { maxChars: number; maxHashtags: number; maxTitleChars?: number }> = {
+export interface CaptionLimits {
+  maxChars: number;
+  maxHashtags: number;
+  maxTitleChars?: number;
+}
+
+export const JOURNEY_CAPTION_LIMITS: Record<JourneyPlatform, CaptionLimits> = {
   // Instagram allows at most 5 hashtags per post since late 2025
   instagram: { maxChars: 2200, maxHashtags: 5 },
   tiktok: { maxChars: 2200, maxHashtags: 10 },
@@ -362,10 +374,49 @@ export function postCaption(post: Pick<JourneyPost, 'script' | 'captions'>, plat
   return post.script ? platformCaption(platform, post.script, post.captions?.[platform]) : undefined;
 }
 
+/**
+ * Carousel caption limits: Instagram 5 hashtags; TikTok Photo Mode a 90-character title and 4000 characters;
+ * Threads 500 characters and one topic; a YouTube community post 5000 characters, the first 3 hashtags shown.
+ */
+export const JOURNEY_CAROUSEL_CAPTION_LIMITS: Record<JourneyCarouselPlatform, CaptionLimits> = {
+  instagram: { maxChars: 2200, maxHashtags: 5 },
+  facebook: { maxChars: 5000, maxHashtags: 10 },
+  tiktok: { maxChars: 4000, maxHashtags: 10, maxTitleChars: 90 },
+  threads: { maxChars: 500, maxHashtags: 1 },
+  youtube: { maxChars: 5000, maxHashtags: 3 },
+};
+const CAROUSEL_HASHTAGS_USED: Record<JourneyCarouselPlatform, number> = { instagram: 5, facebook: 3, tiktok: 4, threads: 1, youtube: 3 };
+
+/** The ready-to-paste carousel caption for one platform: the one written for it, else derived from the script. */
+export function carouselCaption(
+  platform: JourneyCarouselPlatform,
+  script: Pick<JourneyScript, 'caption' | 'hashtags' | 'shortTitle'>,
+  written?: JourneyPlatformCaption,
+): PlatformCaption {
+  const limits = JOURNEY_CAROUSEL_CAPTION_LIMITS[platform];
+  const tags = [...new Set((written?.hashtags ?? script.hashtags).map(normalizeHashtag).filter(Boolean))].slice(0, written ? limits.maxHashtags : CAROUSEL_HASHTAGS_USED[platform]);
+  const body = written?.caption.trim() || (platform === 'threads' ? threadsText(script.caption, limits.maxChars - tagRoom(tags)) : script.caption.trim());
+  const text = [body, tags.join(' ')].filter(Boolean).join('\n\n');
+  return limits.maxTitleChars === undefined ? { text } : { title: (written?.title?.trim() || script.shortTitle).trim(), text };
+}
+
+/** A post's carousel caption for one platform; Threads falls back to the text written before it had a carousel. */
+export function postCarouselCaption(post: Pick<JourneyPost, 'script' | 'captions' | 'carouselCaptions'>, platform: JourneyCarouselPlatform): PlatformCaption | undefined {
+  const written = post.carouselCaptions?.[platform] ?? (platform === 'threads' ? post.captions?.threads : undefined);
+  return post.script ? carouselCaption(platform, post.script, written) : undefined;
+}
+
+/** What is wrong with a carousel caption (empty when it can be posted). */
+export function carouselCaptionProblems(platform: JourneyCarouselPlatform, caption: PlatformCaption): string[] {
+  return limitProblems(JOURNEY_CAROUSEL_LABEL[platform], JOURNEY_CAROUSEL_CAPTION_LIMITS[platform], caption);
+}
+
 /** What is wrong with a platform's caption (empty when it can be posted). */
 export function captionProblems(platform: JourneyPlatform, caption: PlatformCaption): string[] {
-  const limits = JOURNEY_CAPTION_LIMITS[platform];
-  const label = JOURNEY_PLATFORM_LABEL[platform];
+  return limitProblems(JOURNEY_PLATFORM_LABEL[platform], JOURNEY_CAPTION_LIMITS[platform], caption);
+}
+
+function limitProblems(label: string, limits: CaptionLimits, caption: PlatformCaption): string[] {
   const problems: string[] = [];
   if (!caption.text.trim()) problems.push(`Caption ${label} kosong`);
   if (caption.text.length > limits.maxChars) problems.push(`Caption ${label} paling banyak ${limits.maxChars} karakter (sekarang ${caption.text.length})`);
@@ -608,9 +659,11 @@ export function journeyWaitingForOwner(posts: readonly Pick<JourneyPost, 'status
   return posts.filter((p) => JOURNEY_OWNER_STATUSES.includes(p.status)).length;
 }
 
-/** After the owner marks one platform posted: posted once every platform has it. */
-export function statusAfterPosting(posted: JourneyPost['posted']): JourneyStatus {
-  return JOURNEY_PLATFORMS.every((platform) => posted?.[platform]) ? 'posted' : 'ready';
+/** After the owner ticks what is posted: posted once the reel and the carousel are on every one of their platforms. */
+export function statusAfterPosting(posted: JourneyPost['posted'], carouselPosted: JourneyPost['carouselPosted']): JourneyStatus {
+  const reelsDone = JOURNEY_REEL_PLATFORMS.every((platform) => posted?.[platform]);
+  const carouselsDone = JOURNEY_CAROUSEL_PLATFORMS.every((platform) => carouselPosted?.[platform]);
+  return reelsDone && carouselsDone ? 'posted' : 'ready';
 }
 
 /** The command that picks a failed or stopped post up again from its last good step. */
