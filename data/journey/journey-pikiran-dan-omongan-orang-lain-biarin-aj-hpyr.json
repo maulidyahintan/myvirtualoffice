@@ -1,8 +1,8 @@
 {
   "id": "journey-pikiran-dan-omongan-orang-lain-biarin-aj-hpyr",
-  "status": "needs_review",
+  "status": "ready",
   "created": "2026-12-18T08:36:16.947Z",
-  "updated": "2026-12-18T14:46:38.868Z",
+  "updated": "2026-12-18T14:51:23.610Z",
   "idea": {
     "theme": "pikiran dan omongan orang lain biarin aja",
     "feeling": "ga usah ngurusin omongan orang tentang kita, karena sebaik apapun kita pasti…",
@@ -85,9 +85,28 @@
       "time": "2026-12-18T14:46:38.868Z",
       "by": "video-creator",
       "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-18T14:50:32.377Z",
+      "by": "pemilik",
+      "message": "Disetujui sebagai jadwal tambahan; tayang di YouTube 2026-12-19 20:00. Platform lain diposting manual sesuai Google Kalender lalu dicentang"
+    },
+    {
+      "time": "2026-12-18T14:50:48.592Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-19T13:00:00.000Z: https://www.youtube.com/shorts/TxBdMlqxCAM"
+    },
+    {
+      "time": "2026-12-18T14:51:22.470Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-18T14:51:23.610Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
     }
   ],
-  "note": "Reel & carousel siap ditonton",
   "script": {
     "title": "Omongan Orang, Biarkan Saja: Allah Tahu Hatimu Sesak (QS. Al-Hijr: 97–98)",
     "beats": [
@@ -337,5 +356,36 @@
       ]
     }
   },
-  "animationKey": "cdcc333b"
+  "animationKey": "cdcc333b",
+  "scheduledFor": "2026-12-19T20:00",
+  "posted": {
+    "youtube": {
+      "at": "2026-12-18T14:50:48.592Z",
+      "url": "https://www.youtube.com/shorts/TxBdMlqxCAM"
+    }
+  },
+  "drive": {
+    "folderId": "1Uf1T00g2e9DpNjA_k4aFJU4wOqlwlgzT",
+    "url": "https://drive.google.com/drive/folders/1Uf1T00g2e9DpNjA_k4aFJU4wOqlwlgzT",
+    "uploadedAt": "2026-12-18T14:51:22.470Z",
+    "files": {
+      "reel.mp4": "1fgLQDNQx-VcRQAWFJtoUvcZEwkGuR5dU",
+      "slide-01.jpg": "1Vez75wdxVGHFkaNIQbF1eQXP3ntQVfRn",
+      "slide-02.jpg": "1arKFwwZX_K4II9ve6Uvw7X8E1yl6p-mr",
+      "slide-03.jpg": "1NqL3SslUx8qew0jFchIQwUOalgKsk70M",
+      "slide-04.jpg": "1X1jxaeYEbr-i9OiC099AIDfnkzr8f3DF",
+      "slide-05.jpg": "1MqrQ9n7X5Nhz1ty9KDekBk2-2lDtx1X5",
+      "slide-06.jpg": "1H2XqQvyG5PdaP2mfe8SIz1wj2eQC-dYV",
+      "slide-07.jpg": "1tNS2ebJSw4MpfL8Nw1xYu-Wlu1aGoTAD",
+      "slide-08.jpg": "13-sWDLRWPViezL7TjTCUou9omhkxkfxs",
+      "caption.txt": "1j6s4oO3D4WO0ieCV7csZVD2yHrmDeyJK"
+    }
+  },
+  "calendar": {
+    "events": {
+      "reel": "g0ll88to8tmt32vqda6tife1ug",
+      "carousel": "3pskaj5v941tvcvkp45fercds4"
+    },
+    "syncedAt": "2026-12-18T14:51:23.610Z"
+  }
 }
