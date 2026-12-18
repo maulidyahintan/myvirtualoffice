@@ -492,3 +492,18 @@ describe('spokenReferenceBeats', () => {
     expect(journey.spokenReferenceBeats([{ narration: 'Rasulullah bersabda, tidak ada doa yang sia-sia.' }])).toEqual([]);
   });
 });
+
+describe('postsToRetryAfterLimit', () => {
+  const limit = "Render gagal: You've hit your session limit · resets 6:10pm (Asia/Jakarta)";
+  const post = (id: string, status: JourneyPost['status'], note: string, updated: string) => ({ id, status, note, updated });
+
+  it('picks failed posts stopped by the usage limit at least 30 minutes ago', () => {
+    const posts = [
+      post('a', 'failed', limit, '2026-12-18T08:00:00Z'),
+      post('b', 'failed', limit, '2026-12-18T08:50:00Z'),
+      post('c', 'failed', 'Render gagal: ffmpeg crashed', '2026-12-18T08:00:00Z'),
+      post('d', 'needs_review', limit, '2026-12-18T08:00:00Z'),
+    ];
+    expect(journey.postsToRetryAfterLimit(posts, '2026-12-18T09:00:00Z')).toEqual(['a']);
+  });
+});

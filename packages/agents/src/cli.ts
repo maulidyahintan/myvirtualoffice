@@ -38,7 +38,7 @@ import { replyToChat } from './chat.ts';
 import { uninstallScheduler, installScheduler, runDailyResearchIfDue } from './automation.ts';
 import { makeProduct, redrawProduct, runDailyProductIfDue } from './productMaker.ts';
 import { makeJourneyPosts, researchJourney, writeJourney } from './journey.ts';
-import { postsPerDay, produceJourney, runDailyJourneyIfDue } from './journeyDaily.ts';
+import { postsPerDay, produceJourney, retryJourneysAfterLimit, runDailyJourneyIfDue } from './journeyDaily.ts';
 import { uploadJourneyToDriveLogged } from './drive/journeyDrive.ts';
 import { syncJourneyCalendarLogged } from './calendar/journeyCalendar.ts';
 import { currentKeys, paintBackground, readManifest, readPaintingSources } from './paintBackgrounds.ts';
@@ -101,6 +101,7 @@ async function main() {
       await collectMetricsIfDue();
       await runDailyResearchIfDue();
       await runDailyProductIfDue();
+      await retryJourneysAfterLimit();
       return runDailyJourneyIfDue();
     case 'journey':
       return runMarked('journey', () => makeJourneyPosts(postsPerDay(Number(arg1) || undefined)));

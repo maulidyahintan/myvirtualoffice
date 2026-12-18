@@ -17,6 +17,7 @@ import {
   reelTimeline,
   setJourneyStatus,
   updateJourneyPost,
+  isUsageLimit,
   type JourneyPost,
 } from '@kantor/shared';
 import { ffmpeg } from './render.ts';
@@ -116,12 +117,16 @@ async function renderPlainReel(post: JourneyPost, dir: string): Promise<string> 
   return silent;
 }
 
-/** The doodle reel; when it cannot be made the plain one, and the reason goes in the post's log. */
+/**
+ * The doodle reel; when it cannot be made the plain one, and the reason goes in the post's log. A used-up Claude
+ * limit is no reason to settle for the plain reel: the render stops and is tried again once the limit refills.
+ */
 async function renderSilentReel(post: JourneyPost, dir: string): Promise<string> {
   try {
     return await renderAnimation(await animateJourney(post.id));
   } catch (error) {
     const message = error instanceof Error ? error.message : String(error);
+    if (isUsageLimit(message)) throw new Error(`Animasi tertunda, dicoba lagi otomatis setelah batas Claude terisi: ${message}`);
     updateJourneyPost(post.id, (p) => {
       p.log.push({ time: new Date().toISOString(), by: 'animator', message: `Animasi doodle gagal, memakai reel sederhana: ${message.slice(0, 300)}` });
     });

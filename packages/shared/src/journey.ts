@@ -4,6 +4,7 @@
 // unit-tested and free of Node APIs so the video package can use them; the store is in journeyStore.ts.
 import { alignChunks, type SpeechPause } from './speechAlignment.ts';
 import { wordWeight } from './sceneTimeline.ts';
+import { isUsageLimit } from './agentErrors.ts';
 
 export const JOURNEY_HANDLE = '@tasnie.journey';
 
@@ -691,6 +692,15 @@ export function statusAfterPosting(posted: JourneyPost['posted'], carouselPosted
   const reelsDone = JOURNEY_REEL_PLATFORMS.every((platform) => posted?.[platform]);
   const carouselsDone = JOURNEY_CAROUSEL_PLATFORMS.every((platform) => carouselPosted?.[platform]);
   return reelsDone && carouselsDone ? 'posted' : 'ready';
+}
+
+/** Wait at least this long after a failure from the usage limit before trying the post again by itself. */
+export const LIMIT_RETRY_GAP_MS = 30 * 60 * 1000;
+
+/** Failed posts that stopped only because the Claude usage limit ran out, failed long enough ago to try again. */
+export function postsToRetryAfterLimit(posts: readonly Pick<JourneyPost, 'id' | 'status' | 'note' | 'updated'>[], nowIso: string): string[] {
+  const now = Date.parse(nowIso);
+  return posts.filter((p) => p.status === 'failed' && isUsageLimit(p.note) && now - Date.parse(p.updated) >= LIMIT_RETRY_GAP_MS).map((p) => p.id);
 }
 
 /** The command that picks a failed or stopped post up again from its last good step. */
