@@ -1,8 +1,8 @@
 {
   "id": "hafalan-qs-al-isra-ayat-1-perjalanan-sem-9688",
   "created": "2026-12-10T04:55:52.466Z",
-  "modified": "2026-12-18T06:42:21.375630Z",
-  "status": "needs_audio",
+  "modified": "2026-12-18T07:15:42.588Z",
+  "status": "needs_video_approval",
   "idea": {
     "title": "Hafalan QS Al-Isra Ayat 1: Perjalanan Semalam Rasulullah ﷺ | Menyambut Isra Mi'raj",
     "series": "hafalan",
@@ -17,14 +17,13 @@
       "https://www.youtube.com/watch?v=rl0bD8hcUkI (Kabi Isra Miraj, 9,4 menit, 1.278 views/hari)"
     ],
     "type": "memorization",
-    "hook": "Ayat ini menceritakan perjalanan Rasulullah ﷺ dalam satu malam.",
     "memorization": {
       "surah": 17,
       "surahName": "Al-Isra",
       "verseFrom": 1,
       "verseTo": 1,
       "repetitions": 2,
-      "basmalah": true
+      "basmalah": false
     }
   },
   "revisionCount": 0,
@@ -78,9 +77,39 @@
       "time": "2026-12-18T06:42:21.375630Z",
       "by": "pemilik",
       "message": "Adegan 1 (Basmalah) dihapus; video langsung mulai dari ayat 1"
+    },
+    {
+      "time": "2026-12-18T06:43:08.298Z",
+      "by": "pemilik",
+      "message": "Bagian 1 rekaman diupload (0.2 MB), total 1 bagian"
+    },
+    {
+      "time": "2026-12-18T06:43:17.158Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-18T06:44:52.802Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-18T07:15:21.900966Z",
+      "by": "pemilik",
+      "message": "Teks hook besar di awal dihilangkan; tampilan seperti hafalan biasa"
+    },
+    {
+      "time": "2026-12-18T07:15:26.502Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-18T07:15:42.588Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
     }
   ],
-  "statusNote": "Siap direkam: baca surat dengan tiap ayat diulang 2x, jeda ±1 detik antar bacaan",
+  "statusNote": "Video siap ditonton & disetujui",
   "memorization": {
     "surahName": "Al-Isra'",
     "surahMeaning": "Memperjalankan Malam Hari",
@@ -96,7 +125,12 @@
           "light"
         ]
       }
-    ]
+    ],
+    "segmentStarts": [
+      0,
+      16.958979000000003
+    ],
+    "segmentEffect": "aresample=48000,asetrate=57082,aresample=48000,atempo=0.71476"
   },
   "script": {
     "title": "Hafalan Surat Al-Isra' (ayat 1–1)",
@@ -110,13 +144,6 @@
       }
     ],
     "evidences": [
-      {
-        "type": "ayat",
-        "arabicText": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
-        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
-        "translation": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang.",
-        "source": "Basmalah"
-      },
       {
         "type": "ayat",
         "arabicText": "سُبْحٰنَ الَّذِيْٓ اَسْرٰى بِعَبْدِهٖ لَيْلًا مِّنَ الْمَسْجِدِ الْحَرَامِ اِلَى الْمَسْجِدِ الْاَقْصَا الَّذِيْ بٰرَكْنَا حَوْلَهٗ لِنُرِيَهٗ مِنْ اٰيٰتِنَاۗ اِنَّهٗ هُوَ السَّمِيْعُ الْبَصِيْرُ",
@@ -167,5 +194,20 @@
       "cerita islami anak"
     ],
     "thumbnailText": "Al-Isra' Ayat 1"
+  },
+  "recordingMode": "sequential",
+  "audioParts": [
+    "audio/hafalan-qs-al-isra-ayat-1-perjalanan-sem-9688-mxsmg7s4-1.mp3"
+  ],
+  "audioFile": "audio/hafalan-qs-al-isra-ayat-1-perjalanan-sem-9688-mxsmg7s4-1.mp3",
+  "render": {
+    "video": "hafalan-qs-al-isra-ayat-1-perjalanan-sem-9688.mp4",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 37.166666666666664
+      }
+    ],
+    "time": "2026-12-18T07:15:42.588Z"
   }
 }
