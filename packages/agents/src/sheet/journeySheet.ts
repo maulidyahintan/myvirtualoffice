@@ -1,0 +1,183 @@
+// Keep the owner's Google Sheet checklist and the dashboard's posted ticks in step: every approved post gets a row,
+// a box ticked (or cleared) in the sheet since the last sync goes to the post, and the post's ticks go back to the
+// sheet. The sheet is made the first time, in the layout the owner asked for.
+import fs from 'node:fs';
+import path from 'node:path';
+import type { sheets_v4 } from 'googleapis';
+import {
+  JOURNEY_SHEET_PROBLEM_FILE,
+  JOURNEY_SHEET_STATE_FILE,
+  SHEET_HEADER_ROWS,
+  SHEET_ID_COLUMN,
+  SHEET_TICK_COLUMNS,
+  SHEET_TITLE,
+  cellTick,
+  listJourneyPosts,
+  mergeTicks,
+  paths,
+  postTicks,
+  postsFromTicks,
+  sameTicks,
+  sheetEpisodeLabel,
+  sheetHeader,
+  updateJourneyPost,
+  writeJsonAtomic,
+  type JourneyPost,
+} from '@kantor/shared';
+import { sheetsClient } from '../drive/client.ts';
+
+/** Sheets asked to do the work, so tests can hand in a fake one. */
+export type SheetsApi = Pick<sheets_v4.Sheets, 'spreadsheets'>;
+
+/** What the last sync left: the sheet, and per post its row and the ticks written there. */
+export interface JourneySheetState {
+  spreadsheetId: string;
+  sheetId: number;
+  url: string;
+  rows: Record<string, { row: number; ticks: boolean[] }>;
+}
+
+export const journeySheetStateFile = () => path.join(paths.data(), JOURNEY_SHEET_STATE_FILE);
+/** Why the last sync failed, for the dashboard; removed after a good sync. */
+export const journeySheetProblemFile = () => path.join(paths.data(), JOURNEY_SHEET_PROBLEM_FILE);
+
+export function readJourneySheetState(): JourneySheetState | undefined {
+  try {
+    return JSON.parse(fs.readFileSync(journeySheetStateFile(), 'utf8')) as JourneySheetState;
+  } catch {
+    // no sheet made yet
+    return undefined;
+  }
+}
+
+const LAST_COLUMN = String.fromCharCode('A'.charCodeAt(0) + SHEET_ID_COLUMN);
+const FIRST_TICK_COLUMN = 2;
+const COLUMN_WIDTHS_PX = { no: 50, episode: 420, tick: 80 };
+const HEADER_FILL = { red: 0.93, green: 0.9, blue: 0.97 };
+
+const range = (start: number, end: number, from: number, to: number, sheetId: number) => ({ sheetId, startRowIndex: start, endRowIndex: end, startColumnIndex: from, endColumnIndex: to });
+
+/** Merges, bold centred headers with borders, frozen header rows, column widths and the hidden id column. */
+function headerFormat(sheetId: number): sheets_v4.Schema$Request[] {
+  const reels = SHEET_TICK_COLUMNS.filter((c) => c.kind === 'reel').length;
+  const ticksEnd = FIRST_TICK_COLUMN + SHEET_TICK_COLUMNS.length;
+  const border = { style: 'SOLID' };
+  return [
+    { mergeCells: { range: range(0, 2, 0, 1, sheetId), mergeType: 'MERGE_ALL' } },
+    { mergeCells: { range: range(0, 2, 1, 2, sheetId), mergeType: 'MERGE_ALL' } },
+    { mergeCells: { range: range(0, 1, FIRST_TICK_COLUMN, FIRST_TICK_COLUMN + reels, sheetId), mergeType: 'MERGE_ALL' } },
+    { mergeCells: { range: range(0, 1, FIRST_TICK_COLUMN + reels, ticksEnd, sheetId), mergeType: 'MERGE_ALL' } },
+    {
+      repeatCell: {
+        range: range(0, SHEET_HEADER_ROWS, 0, ticksEnd, sheetId),
+        cell: { userEnteredFormat: { textFormat: { bold: true }, horizontalAlignment: 'CENTER', verticalAlignment: 'MIDDLE', backgroundColor: HEADER_FILL } },
+        fields: 'userEnteredFormat(textFormat,horizontalAlignment,verticalAlignment,backgroundColor)',
+      },
+    },
+    { updateBorders: { range: range(0, SHEET_HEADER_ROWS, 0, ticksEnd, sheetId), top: border, bottom: border, left: border, right: border, innerHorizontal: border, innerVertical: border } },
+    { updateSheetProperties: { properties: { sheetId, gridProperties: { frozenRowCount: SHEET_HEADER_ROWS } }, fields: 'gridProperties.frozenRowCount' } },
+    { updateDimensionProperties: { range: { sheetId, dimension: 'COLUMNS', startIndex: 0, endIndex: 1 }, properties: { pixelSize: COLUMN_WIDTHS_PX.no }, fields: 'pixelSize' } },
+    { updateDimensionProperties: { range: { sheetId, dimension: 'COLUMNS', startIndex: 1, endIndex: 2 }, properties: { pixelSize: COLUMN_WIDTHS_PX.episode }, fields: 'pixelSize' } },
+    { updateDimensionProperties: { range: { sheetId, dimension: 'COLUMNS', startIndex: FIRST_TICK_COLUMN, endIndex: ticksEnd }, properties: { pixelSize: COLUMN_WIDTHS_PX.tick }, fields: 'pixelSize' } },
+    { updateDimensionProperties: { range: { sheetId, dimension: 'COLUMNS', startIndex: SHEET_ID_COLUMN, endIndex: SHEET_ID_COLUMN + 1 }, properties: { hiddenByUser: true }, fields: 'hiddenByUser' } },
+  ];
+}
+
+/** Make the sheet with its header. */
+async function createSheet(api: SheetsApi): Promise<JourneySheetState> {
+  const made = await api.spreadsheets.create({ requestBody: { properties: { title: SHEET_TITLE } }, fields: 'spreadsheetId,spreadsheetUrl,sheets.properties.sheetId' });
+  const spreadsheetId = made.data.spreadsheetId!;
+  const sheetId = made.data.sheets?.[0]?.properties?.sheetId ?? 0;
+  await api.spreadsheets.values.update({ spreadsheetId, range: `A1:${LAST_COLUMN}2`, valueInputOption: 'RAW', requestBody: { values: sheetHeader() } });
+  await api.spreadsheets.batchUpdate({ spreadsheetId, requestBody: { requests: headerFormat(sheetId) } });
+  return { spreadsheetId, sheetId, url: made.data.spreadsheetUrl!, rows: {} };
+}
+
+/** The approved posts in the order they go live. */
+function approvedPosts(): JourneyPost[] {
+  return listJourneyPosts()
+    .filter((p) => (p.status === 'ready' || p.status === 'posted') && p.scheduledFor)
+    .sort((a, b) => a.scheduledFor!.localeCompare(b.scheduledFor!));
+}
+
+/** The ticks in the sheet per post id, read by the hidden id column. */
+async function sheetTicks(api: SheetsApi, state: JourneySheetState): Promise<Map<string, { row: number; ticks: boolean[] }>> {
+  const read = await api.spreadsheets.values.get({
+    spreadsheetId: state.spreadsheetId,
+    range: `A${SHEET_HEADER_ROWS + 1}:${LAST_COLUMN}`,
+    valueRenderOption: 'UNFORMATTED_VALUE',
+  });
+  const found = new Map<string, { row: number; ticks: boolean[] }>();
+  (read.data.values ?? []).forEach((cells, i) => {
+    const id = String(cells[SHEET_ID_COLUMN] ?? '');
+    if (id) found.set(id, { row: SHEET_HEADER_ROWS + 1 + i, ticks: SHEET_TICK_COLUMNS.map((_, k) => cellTick(cells[FIRST_TICK_COLUMN + k])) });
+  });
+  return found;
+}
+
+/** Take the merged ticks into the post when they differ from its own. */
+function takeTicks(post: JourneyPost, ticks: boolean[], nowIso: string): void {
+  if (sameTicks(ticks, postTicks(post))) return;
+  const next = postsFromTicks(post, ticks, nowIso);
+  updateJourneyPost(post.id, (p) => {
+    p.posted = next.posted;
+    p.carouselPosted = next.carouselPosted;
+    p.status = next.status;
+    p.log.push({ time: nowIso, by: 'spreadsheet', message: 'Centang diperbarui dari Google Spreadsheet' });
+  });
+}
+
+/**
+ * Sync the sheet and the dashboard: new approved posts get a row at the bottom (rows never move, so the owner's
+ * place stays), each post takes the boxes changed in the sheet, and the sheet takes every post's ticks.
+ */
+export async function syncJourneySheet(api: SheetsApi | undefined = sheetsClient(), nowIso = new Date().toISOString()): Promise<JourneySheetState> {
+  if (!api) throw new Error('Google belum terhubung. Jalankan sekali: npm run auth:drive');
+  const state = readJourneySheetState() ?? (await createSheet(api));
+  const inSheet = await sheetTicks(api, state);
+  let nextRow = Math.max(SHEET_HEADER_ROWS, ...[...inSheet.values()].map((r) => r.row)) + 1;
+  const rows: JourneySheetState['rows'] = {};
+  for (const post of approvedPosts()) {
+    const there = inSheet.get(post.id);
+    const ticks = mergeTicks(postTicks(post), there?.ticks, state.rows[post.id]?.ticks);
+    takeTicks(post, ticks, nowIso);
+    rows[post.id] = { row: there?.row ?? nextRow++, ticks };
+  }
+  const data = Object.entries(rows).map(([id, { row, ticks }]) => {
+    const post = listJourneyPosts().find((p) => p.id === id)!;
+    return { range: `A${row}:${LAST_COLUMN}${row}`, values: [[row - SHEET_HEADER_ROWS, sheetEpisodeLabel(post), ...ticks, id]] };
+  });
+  if (data.length) {
+    await api.spreadsheets.values.batchUpdate({ spreadsheetId: state.spreadsheetId, requestBody: { valueInputOption: 'RAW', data } });
+    const lastRow = Math.max(...Object.values(rows).map((r) => r.row));
+    await api.spreadsheets.batchUpdate({
+      spreadsheetId: state.spreadsheetId,
+      requestBody: {
+        requests: [
+          { setDataValidation: { range: range(SHEET_HEADER_ROWS, lastRow, FIRST_TICK_COLUMN, SHEET_ID_COLUMN, state.sheetId), rule: { condition: { type: 'BOOLEAN' } } } },
+          { repeatCell: { range: range(SHEET_HEADER_ROWS, lastRow, FIRST_TICK_COLUMN, SHEET_ID_COLUMN, state.sheetId), cell: { userEnteredFormat: { horizontalAlignment: 'CENTER' } }, fields: 'userEnteredFormat.horizontalAlignment' } },
+        ],
+      },
+    });
+  }
+  const saved = { ...state, rows: { ...state.rows, ...rows } };
+  writeJsonAtomic(journeySheetStateFile(), saved);
+  fs.rmSync(journeySheetProblemFile(), { force: true });
+  return saved;
+}
+
+/** Sync, and report a failure without failing the job that started it. */
+export async function syncJourneySheetLogged(api: SheetsApi | undefined = sheetsClient()): Promise<void> {
+  try {
+    const state = await syncJourneySheet(api);
+    console.log(`Google Spreadsheet: ${Object.keys(state.rows).length} baris · ${state.url}`);
+  } catch (error) {
+    const message = error instanceof Error ? error.message : String(error);
+    const project = /has not been used in project (\d+)|is disabled/.test(message) ? /project (\d+)/.exec(message)?.[1] : undefined;
+    const problem = project
+      ? `Google Sheets API belum diaktifkan. Buka https://console.developers.google.com/apis/api/sheets.googleapis.com/overview?project=${project}, klik "Aktifkan" (Enable), tunggu ±1 menit, lalu klik "Sinkronkan sekarang"`
+      : `Gagal menyinkronkan Google Spreadsheet: ${message.slice(0, 300)}`;
+    console.error(problem);
+    fs.writeFileSync(journeySheetProblemFile(), problem);
+  }
+}

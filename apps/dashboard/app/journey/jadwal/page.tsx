@@ -13,12 +13,41 @@ import {
 import { JourneyPlatformIcons } from '@/components/JourneyPlatformIcons';
 import { SubmitButton } from '@/components/SubmitButton';
 import { monthTitle, shortWhen } from '@/lib/journeyView';
-import { saveJourneyPostTimes } from '../actions';
+import { journeySheetInfo, saveJourneyPostTimes, syncJourneySheetNow } from '../actions';
 
 export const dynamic = 'force-dynamic';
 
 const WEEKDAYS = ['Sen', 'Sel', 'Rab', 'Kam', 'Jum', 'Sab', 'Min'];
 const MONTH_PATTERN = /^\d{4}-\d{2}$/;
+
+/** The posting checklist in Google Sheets: its link, the last problem, and a button to sync now. */
+async function SheetPanel() {
+  const { url, problem, busy } = await journeySheetInfo();
+  return (
+    <div className="panel row kecil" style={{ justifyContent: 'space-between', gap: 8 }}>
+      <div className="stack" style={{ gap: 4 }}>
+        <span>
+          📊 <b>Checklist di Google Spreadsheet</b>{' '}
+          {url ? (
+            <a href={url} target="_blank" rel="noreferrer">
+              Buka spreadsheet ↗
+            </a>
+          ) : (
+            'belum dibuat'
+          )}
+          {busy ? ' · sedang disinkronkan…' : null}
+        </span>
+        <span className="muted">Centang di spreadsheet dan di dashboard saling mengikuti; spreadsheet dibaca ulang tiap 30 menit atau saat kamu klik tombol ini.</span>
+        {problem && !busy ? <span className="peringatan">{problem}</span> : null}
+      </div>
+      {busy ? null : (
+        <form action={syncJourneySheetNow}>
+          <SubmitButton className="sekunder">{url ? '🔄 Sinkronkan sekarang' : '📊 Buat spreadsheet'}</SubmitButton>
+        </form>
+      )}
+    </div>
+  );
+}
 
 /** How a scheduled post looks: posted everywhere, waiting for its time, or its time has passed without all uploads. */
 function chipClass(post: JourneyPost, now: string): string {
@@ -46,6 +75,7 @@ export default async function JourneySchedulePage({ searchParams }: { searchPara
           Reel yang kamu setujui otomatis mendapat slot YouTube kosong terdekat dan tayang di YouTube pada jam itu. Ikon platform lain menyala setelah kamu mencentang “sudah diupload” di halaman kontennya.
         </div>
       </div>
+      <SheetPanel />
 
       {late.length ? (
         <p className="peringatan kecil" style={{ margin: 0 }}>

@@ -33,7 +33,7 @@
 //   npm run kantor -- status
 //   npm run kantor -- aksi-baru <nama> | aksi-setujui <nama> | aksi-tolak <nama>  (Pembuat Aksi: aksi baru yang diminta Sutradara)
 import './env.ts';
-import { CHAT_AGENTS, contentDuration, getEpisode, autoShortsCount, listEpisodes, setStatus, STATUS_LABEL, markDone, markBusy, addChatMessage, type ChatAgent, aiJobMarker, isBusy, shortsSplitMarker, parseSceneSelection, PRODUCT_TYPES, getJourneyPost, setJourneyStatus, journeyDriveMarker, type Background, isJourneyAutoPlatform, JOURNEY_AUTO_PLATFORMS, journeyUploadMarker } from '@kantor/shared';
+import { CHAT_AGENTS, contentDuration, getEpisode, autoShortsCount, listEpisodes, setStatus, STATUS_LABEL, markDone, markBusy, addChatMessage, type ChatAgent, aiJobMarker, isBusy, shortsSplitMarker, parseSceneSelection, PRODUCT_TYPES, getJourneyPost, setJourneyStatus, journeyDriveMarker, JOURNEY_SHEET_MARKER, type Background, isJourneyAutoPlatform, JOURNEY_AUTO_PLATFORMS, journeyUploadMarker } from '@kantor/shared';
 import { replyToChat } from './chat.ts';
 import { uninstallScheduler, installScheduler, runDailyResearchIfDue } from './automation.ts';
 import { makeProduct, redrawProduct, runDailyProductIfDue } from './productMaker.ts';
@@ -41,6 +41,7 @@ import { makeJourneyPosts, researchJourney, writeJourney } from './journey.ts';
 import { postsPerDay, produceJourney, retryJourneysAfterLimit, runDailyJourneyIfDue } from './journeyDaily.ts';
 import { uploadJourneyToDriveLogged } from './drive/journeyDrive.ts';
 import { syncJourneyCalendarLogged } from './calendar/journeyCalendar.ts';
+import { readJourneySheetState, syncJourneySheetLogged } from './sheet/journeySheet.ts';
 import { currentKeys, paintBackground, readManifest, readPaintingSources } from './paintBackgrounds.ts';
 import { renderJourney } from './journeyRender.ts';
 import { publishJourney } from './journeyPublish.ts';
@@ -102,6 +103,8 @@ async function main() {
       await runDailyResearchIfDue();
       await runDailyProductIfDue();
       await retryJourneysAfterLimit();
+      // ticks made in the sheet (from a phone, say) come to the dashboard every half hour
+      if (readJourneySheetState()) await runMarked(JOURNEY_SHEET_MARKER, () => syncJourneySheetLogged());
       return runDailyJourneyIfDue();
     case 'journey':
       return runMarked('journey', () => makeJourneyPosts(postsPerDay(Number(arg1) || undefined)));
@@ -131,7 +134,10 @@ async function main() {
       return runMarked(journeyDriveMarker(need(arg1)), async () => {
         await uploadJourneyToDriveLogged(arg1!);
         await syncJourneyCalendarLogged(arg1!);
+        await syncJourneySheetLogged();
       });
+    case 'journey-sheet':
+      return runMarked(JOURNEY_SHEET_MARKER, () => syncJourneySheetLogged());
     case 'journey-calendar':
       return runMarked(journeyDriveMarker(need(arg1)), () => syncJourneyCalendarLogged(arg1!));
     case 'journey-caption':

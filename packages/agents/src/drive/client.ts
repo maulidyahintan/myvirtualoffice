@@ -37,3 +37,9 @@ export function calendarClient() {
   const auth = googleAuth();
   return auth && google.calendar({ version: 'v3', auth });
 }
+
+/** Sheets API signed in as the owner, or undefined before `npm run auth:drive` (drive.file covers the sheets the app makes). */
+export function sheetsClient() {
+  const auth = googleAuth();
+  return auth && google.sheets({ version: 'v4', auth });
+}

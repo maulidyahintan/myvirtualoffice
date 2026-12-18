@@ -35,8 +35,36 @@ import {
   saveConfig,
   setJourneyStatus,
   updateJourneyPost,
+  JOURNEY_SHEET_MARKER,
+  JOURNEY_SHEET_PROBLEM_FILE,
+  JOURNEY_SHEET_STATE_FILE,
 } from '@kantor/shared';
 import { runOfficeCommand } from '@/lib/runner';
+
+/** The checklist sheet: its link once made, why the last sync failed, and whether a sync is running. */
+export async function journeySheetInfo(): Promise<{ url?: string; problem?: string; busy: boolean }> {
+  const read = (file: string) => {
+    const location = path.join(paths.data(), file);
+    return fs.existsSync(location) ? fs.readFileSync(location, 'utf8') : undefined;
+  };
+  const state = read(JOURNEY_SHEET_STATE_FILE);
+  const url = state ? (JSON.parse(state) as { url?: string }).url : undefined;
+  return { url, problem: read(JOURNEY_SHEET_PROBLEM_FILE)?.trim(), busy: isBusy(JOURNEY_SHEET_MARKER) };
+}
+
+/** Sync the checklist sheet in the background (makes it the first time). */
+function startSheetSync(): void {
+  if (isBusy(JOURNEY_SHEET_MARKER)) return;
+  markStarting(JOURNEY_SHEET_MARKER);
+  runOfficeCommand(['journey-sheet'], JOURNEY_SHEET_MARKER);
+}
+
+/** The owner asked to sync (or make) the checklist sheet now. */
+export async function syncJourneySheetNow() {
+  if (!(await isDriveConnected())) return;
+  startSheetSync();
+  revalidatePath('/journey/jadwal');
+}
 
 const text = (form: FormData, key: string) => String(form.get(key) ?? '').trim();
 const TIME_PATTERN = /^([01]\d|2[0-3]):[0-5]\d$/;
@@ -232,8 +260,9 @@ export async function saveJourneyPosted(form: FormData) {
     const carousels = Object.keys(carouselPosted).join(', ') || 'belum ada';
     p.log.push({ time: now, by: 'pemilik', message: `Sudah diupload: reel ${Object.keys(posted).join(', ') || 'belum ada'}; carousel ${carousels}` });
   });
-  // posted platforms drop out of the calendar
+  // posted platforms drop out of the calendar, and the ticks go to the checklist sheet
   if (post.calendar && (await isDriveConnected())) startGoogleJob('journey-calendar', post.id);
+  if (await isDriveConnected()) startSheetSync();
   refresh(post.id);
 }
 
