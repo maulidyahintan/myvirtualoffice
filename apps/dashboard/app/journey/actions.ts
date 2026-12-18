@@ -62,13 +62,24 @@ export async function isDriveConnected(): Promise<boolean> {
   return fs.existsSync(path.join(paths.secrets(), DRIVE_TOKEN_FILE));
 }
 
-/** Upload a post's ready files to Drive in the background, under its own marker. */
-function startDriveUpload(id: string): boolean {
+/** A Google job of a post (Drive upload, then its calendar events) in the background, under the post's Drive marker. */
+function startGoogleJob(command: 'journey-drive' | 'journey-calendar', id: string): boolean {
   const marker = journeyDriveMarker(id);
   if (isBusy(marker)) return false;
   markStarting(marker);
-  runOfficeCommand(['journey-drive', id], marker);
+  runOfficeCommand([command, id], marker);
   return true;
+}
+
+/** Upload a post's ready files to Drive; its calendar events follow. */
+const startDriveUpload = (id: string) => startGoogleJob('journey-drive', id);
+
+/** Make or update the post's posting events in Google Calendar. */
+export async function syncJourneyCalendarNow(form: FormData) {
+  const post = getJourneyPost(text(form, 'id'));
+  if (!post || !['ready', 'posted'].includes(post.status) || !(await isDriveConnected())) return;
+  startGoogleJob('journey-calendar', post.id);
+  refresh(post.id);
 }
 
 /** The post when it exists and no agent is working on it. */
@@ -221,6 +232,8 @@ export async function saveJourneyPosted(form: FormData) {
     const carousels = Object.keys(carouselPosted).join(', ') || 'belum ada';
     p.log.push({ time: now, by: 'pemilik', message: `Sudah diupload: reel ${Object.keys(posted).join(', ') || 'belum ada'}; carousel ${carousels}` });
   });
+  // posted platforms drop out of the calendar
+  if (post.calendar && (await isDriveConnected())) startGoogleJob('journey-calendar', post.id);
   refresh(post.id);
 }
 

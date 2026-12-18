@@ -252,6 +252,8 @@ export interface JourneyPost {
   captions?: Partial<Record<JourneyPlatform, JourneyPlatformCaption>>;
   /** Where the approved files went in the owner's Google Drive (see journeyDrive.ts). */
   drive?: JourneyDriveCopy;
+  /** The posting events made in the owner's Google Calendar (see journeyCalendar.ts), by plan task key. */
+  calendar?: { events: Record<string, string>; syncedAt: string };
   log: { time: string; by: string; message: string }[];
 }
 

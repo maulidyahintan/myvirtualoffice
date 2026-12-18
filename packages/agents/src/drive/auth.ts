@@ -1,14 +1,15 @@
-// Hubungkan Google Drive (cukup sekali): reel & carousel tasnie.journey yang disetujui diunggah ke sana.
+// Hubungkan Google Drive & Kalender (cukup sekali): reel & carousel tasnie.journey yang disetujui diunggah ke Drive,
+// dan jadwal postingnya dibuat di Google Kalender.
 // Jalankan: npm run auth:drive
 import fs from 'node:fs';
 import http from 'node:http';
 import '../env.ts';
 import { ensureDir, paths } from '@kantor/shared';
 import { oauthClient, REDIRECT_PORT } from '../youtube/client.ts';
-import { DRIVE_SCOPES, driveTokenFile } from './client.ts';
+import { GOOGLE_SCOPES, driveTokenFile } from './client.ts';
 
 const client = oauthClient();
-const url = client.generateAuthUrl({ access_type: 'offline', prompt: 'consent', scope: DRIVE_SCOPES });
+const url = client.generateAuthUrl({ access_type: 'offline', prompt: 'consent', scope: GOOGLE_SCOPES });
 
 const server = http.createServer(async (req, res) => {
   if (!req.url?.startsWith('/oauth2callback')) {
@@ -25,7 +26,7 @@ const server = http.createServer(async (req, res) => {
     ensureDir(paths.secrets());
     fs.writeFileSync(driveTokenFile(), JSON.stringify(tokens, null, 2));
     res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' });
-    res.end('<h2>Google Drive terhubung ✅</h2><p>Kamu boleh menutup tab ini.</p>');
+    res.end('<h2>Google Drive & Kalender terhubung ✅</h2><p>Kamu boleh menutup tab ini.</p>');
     console.log(`\n✅ Token Drive tersimpan di ${driveTokenFile()}`);
   } catch (error) {
     res.writeHead(500).end(String(error));

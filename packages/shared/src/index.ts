@@ -33,5 +33,6 @@ export * from './journeyAnimation.ts';
 export * from './journeyPlanning.ts';
 export * from './journeyPublish.ts';
 export * from './journeyDrive.ts';
+export * from './journeyCalendar.ts';
 export * from './paintedBackgrounds.ts';
 export * from './missingAudio.ts';

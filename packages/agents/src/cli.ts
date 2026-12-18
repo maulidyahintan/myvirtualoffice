@@ -40,6 +40,7 @@ import { makeProduct, redrawProduct, runDailyProductIfDue } from './productMaker
 import { makeJourneyPosts, researchJourney, writeJourney } from './journey.ts';
 import { postsPerDay, produceJourney, runDailyJourneyIfDue } from './journeyDaily.ts';
 import { uploadJourneyToDriveLogged } from './drive/journeyDrive.ts';
+import { syncJourneyCalendarLogged } from './calendar/journeyCalendar.ts';
 import { currentKeys, paintBackground, readManifest, readPaintingSources } from './paintBackgrounds.ts';
 import { renderJourney } from './journeyRender.ts';
 import { publishJourney } from './journeyPublish.ts';
@@ -125,7 +126,13 @@ async function main() {
     case 'paint-backgrounds':
       return paintBackgroundsCommand(process.argv.slice(3));
     case 'journey-drive':
-      return runMarked(journeyDriveMarker(need(arg1)), () => uploadJourneyToDriveLogged(arg1!));
+      // the calendar events carry the Drive links, so they follow the upload
+      return runMarked(journeyDriveMarker(need(arg1)), async () => {
+        await uploadJourneyToDriveLogged(arg1!);
+        await syncJourneyCalendarLogged(arg1!);
+      });
+    case 'journey-calendar':
+      return runMarked(journeyDriveMarker(need(arg1)), () => syncJourneyCalendarLogged(arg1!));
     case 'journey-caption':
       return runMarked(`journey-${need(arg1)}`, () => writeJourneyCaptions(arg1!));
     case 'journey-upload': {

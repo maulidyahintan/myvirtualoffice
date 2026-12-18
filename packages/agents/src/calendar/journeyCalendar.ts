@@ -1,0 +1,94 @@
+// Put an approved tasnie.journey post's posting plan in the owner's Google Calendar: one event per moment of the
+// day plan, with the captions and Drive links, and a reminder right at that time. A second sync updates the same
+// events, adds new ones and removes those no longer needed (a platform ticked as posted).
+import type { calendar_v3 } from 'googleapis';
+import { getJourneyPost, journeyCalendarEvents, loadConfig, updateJourneyPost, type JourneyCalendarEvent } from '@kantor/shared';
+import { calendarClient } from '../drive/client.ts';
+
+/** Calendar asked to do the work, so tests can hand in a fake one. */
+export type CalendarApi = Pick<calendar_v3.Calendar, 'events'>;
+
+const CALENDAR_ID = 'primary';
+/** The event's own popup at its start, so the phone rings when it is time to post. */
+const REMINDER_MINUTES = 0;
+
+function eventBody(event: JourneyCalendarEvent, timeZone: string): calendar_v3.Schema$Event {
+  return {
+    summary: event.title,
+    description: event.description,
+    start: { dateTime: `${event.start}:00`, timeZone },
+    end: { dateTime: `${event.end}:00`, timeZone },
+    reminders: { useDefault: false, overrides: [{ method: 'popup', minutes: REMINDER_MINUTES }] },
+  };
+}
+
+/** Whether Google answered that the event is not there anymore (deleted by hand). */
+function isGone(error: unknown): boolean {
+  const status = (error as { code?: number; status?: number })?.code ?? (error as { status?: number })?.status;
+  return status === 404 || status === 410;
+}
+
+/** Update the event made last time, or make it (again, when it was deleted by hand). */
+async function putEvent(api: CalendarApi, body: calendar_v3.Schema$Event, previousId?: string): Promise<string> {
+  if (previousId) {
+    try {
+      await api.events.update({ calendarId: CALENDAR_ID, eventId: previousId, requestBody: body });
+      return previousId;
+    } catch (error) {
+      if (!isGone(error)) throw error;
+      console.warn(`Acara kalender ${previousId} sudah dihapus; dibuat lagi`);
+    }
+  }
+  const made = await api.events.insert({ calendarId: CALENDAR_ID, requestBody: body });
+  return made.data.id!;
+}
+
+/** Remove an event no longer in the plan; one already deleted by hand is fine. */
+async function removeEvent(api: CalendarApi, eventId: string): Promise<void> {
+  try {
+    await api.events.delete({ calendarId: CALENDAR_ID, eventId });
+  } catch (error) {
+    if (!isGone(error)) throw error;
+  }
+}
+
+/** Make or update the post's posting events and remember them on the post. Returns how many there are. */
+export async function syncJourneyCalendar(id: string, api: CalendarApi | undefined = calendarClient()): Promise<number> {
+  if (!api) throw new Error('Google Kalender belum terhubung. Jalankan sekali: npm run auth:drive');
+  const post = getJourneyPost(id);
+  if (!post) throw new Error(`Postingan journey ${id} tidak ditemukan`);
+  const cfg = loadConfig();
+  const events = journeyCalendarEvents(post, cfg.journeySchedule?.times);
+  const before = post.calendar?.events ?? {};
+  const made: Record<string, string> = {};
+  for (const event of events) made[event.key] = await putEvent(api, eventBody(event, cfg.timeZone), before[event.key]);
+  for (const [key, eventId] of Object.entries(before)) {
+    if (!made[key]) await removeEvent(api, eventId);
+  }
+  updateJourneyPost(id, (p) => {
+    p.calendar = { events: made, syncedAt: new Date().toISOString() };
+    p.log.push({ time: new Date().toISOString(), by: 'kalender', message: `Jadwal posting di Google Kalender: ${events.length} acara` });
+  });
+  return events.length;
+}
+
+/** Google refused for lack of the calendar permission: the Drive login is older than the calendar feature. */
+function needsNewLogin(error: unknown): boolean {
+  const message = error instanceof Error ? error.message : String(error);
+  return /insufficient|scope|403/i.test(message);
+}
+
+/** Sync, and note a failure on the post instead of failing the Drive upload that started it. */
+export async function syncJourneyCalendarLogged(id: string, api: CalendarApi | undefined = calendarClient()): Promise<void> {
+  try {
+    console.log(`Google Kalender: ${await syncJourneyCalendar(id, api)} acara`);
+  } catch (error) {
+    const message = needsNewLogin(error)
+      ? 'Izin Google Kalender belum ada. Jalankan ulang sekali: npm run auth:drive, lalu klik "Kirim ke Google Kalender"'
+      : `Gagal membuat jadwal di Google Kalender: ${(error instanceof Error ? error.message : String(error)).slice(0, 300)}`;
+    console.error(message);
+    updateJourneyPost(id, (p) => {
+      p.log.push({ time: new Date().toISOString(), by: 'kalender', message });
+    });
+  }
+}

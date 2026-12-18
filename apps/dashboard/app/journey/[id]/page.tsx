@@ -19,6 +19,7 @@ import {
   journeyDriveMarker,
   journeyScriptProblems,
   lastDriveProblem,
+  lastCalendarProblem,
   postCaption,
   JOURNEY_POSTING_HINT,
   approvalSlot,
@@ -46,6 +47,7 @@ import {
   reviseJourneyScript,
   saveJourneyPosted,
   uploadJourneyDrive,
+  syncJourneyCalendarNow,
   writeJourneyIdea,
   uploadJourneyTo,
   rewriteJourneyCaptions,
@@ -349,6 +351,33 @@ function DrivePanel({ post, connected, uploading }: { post: JourneyPost; connect
   );
 }
 
+/** The post's posting events in Google Calendar, and a button to (re)make them. */
+function CalendarPanel({ post, connected, busy }: { post: JourneyPost; connected: boolean; busy: boolean }) {
+  if (!connected) return null;
+  const problem = lastCalendarProblem(post);
+  const count = Object.keys(post.calendar?.events ?? {}).length;
+  return (
+    <div className="panel row kecil" style={{ justifyContent: 'space-between', gap: 8 }}>
+      <div className="stack" style={{ gap: 4 }}>
+        <span>
+          📅 <b>Google Kalender</b> {busy ? 'sedang diperbarui…' : null}
+          {!busy && post.calendar ? `· ${count} jadwal posting (jam, caption & link Drive) sudah ada di kalendermu` : null}
+          {!busy && !post.calendar && !problem ? 'belum dijadwalkan' : null}
+        </span>
+        {problem && !busy ? <span className="peringatan">{problem}</span> : null}
+      </div>
+      {busy ? null : (
+        <form action={syncJourneyCalendarNow}>
+          <input type="hidden" name="id" value={post.id} />
+          <SubmitButton type="submit" className="sekunder">
+            {post.calendar ? '📅 Perbarui di Kalender' : '📅 Kirim ke Google Kalender'}
+          </SubmitButton>
+        </form>
+      )}
+    </div>
+  );
+}
+
 /** The YouTube slot the reel goes live at: held once approved, else the nearest free one it would get now. */
 function YoutubeSlot({ post, slot }: { post: JourneyPost; slot?: string }) {
   if (!slot) return null;
@@ -489,6 +518,7 @@ export default async function JourneyPostPage({ params }: { params: Promise<{ id
       <OwnerActions post={post} busy={busy} />
       {showSchedule ? <YoutubeSlot post={post} slot={slot} /> : null}
       {showPlatforms ? <DrivePanel post={post} connected={driveConnected} uploading={uploading} /> : null}
+      {showPlatforms ? <CalendarPanel post={post} connected={driveConnected} busy={uploading} /> : null}
       <MediaView post={post} />
       {showPlatforms ? <UploadChecklist post={post} /> : null}
       {showPlatforms ? (
