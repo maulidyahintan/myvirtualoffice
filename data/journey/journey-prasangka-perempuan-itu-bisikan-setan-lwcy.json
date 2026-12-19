@@ -1,0 +1,380 @@
+{
+  "id": "journey-prasangka-perempuan-itu-bisikan-setan-lwcy",
+  "status": "needs_review",
+  "created": "2026-12-19T02:23:17.266Z",
+  "updated": "2026-12-19T10:33:58.685Z",
+  "idea": {
+    "theme": "prasangka perempuan itu bisikan setan",
+    "feeling": "kadang sebagai perempuan kita cuma berprasangka, misal \"ehh ko si dia sinis ya…",
+    "angle": "",
+    "evidence": "an nas , al falaq",
+    "ownerNotes": "kadang sebagai perempuan kita cuma berprasangka, misal \"ehh ko si dia sinis ya ke aku. perasaan aku ga salah apa-apa\". dan prasangka itu diceritakan kebanyak orang. jadinya fitnah, padahal itu bisikan setan. itulah yang suka menyebabkan permasalahan, pertikaian. makanya yuk jaga perasaan dan lisan kita"
+  },
+  "log": [
+    {
+      "time": "2026-12-19T02:23:17.266Z",
+      "by": "pemilik",
+      "message": "Ide: kadang sebagai perempuan kita cuma berprasangka, misal \"ehh ko si dia sinis ya…"
+    },
+    {
+      "time": "2026-12-19T02:23:17.267Z",
+      "by": "pemilik",
+      "message": "Ide dari pemilik; langsung ditulis"
+    },
+    {
+      "time": "2026-12-19T02:23:18.380Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-19T02:24:34.832Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-19T09:37:27.532Z",
+      "by": "pemilik",
+      "message": "Minta revisi: ubah hooknya coba deh, yg lain uda oke banget. cuma ngerasa kurang di bagian hook dan kalau perlu tanyakan ke orangnya l"
+    },
+    {
+      "time": "2026-12-19T09:37:28.217Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-19T09:38:01.481Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-19T09:39:14.891Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-2"
+    },
+    {
+      "time": "2026-12-19T09:40:28.467Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-19T09:43:18.489Z",
+      "by": "pemilik",
+      "message": "Minta revisi: hooknya ganti lagi coba, gimana kalau \"ngerasa orang lain tidak suka sama kita ? eits jangan berprasangka, bisa saja han"
+    },
+    {
+      "time": "2026-12-19T09:43:19.167Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-19T09:44:17.828Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-19T09:56:44.311Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui; mengisi suara AI"
+    },
+    {
+      "time": "2026-12-19T09:57:14.775Z",
+      "by": "journey-caption",
+      "message": "Caption ditulis: 9 dari 9 (kata kunci: cara menghilangkan prasangka buruk)"
+    },
+    {
+      "time": "2026-12-19T09:57:14.778Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-19T09:59:06.844Z",
+      "by": "pengisi-suara",
+      "message": "6 beat sudah bersuara"
+    },
+    {
+      "time": "2026-12-19T09:59:06.845Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-19T10:02:46.530Z",
+      "by": "animator",
+      "message": "Animasi doodle 6 adegan ditulis (percobaan ke-1)"
+    },
+    {
+      "time": "2026-12-19T10:03:07.802Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-19T10:33:34.827Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-19T10:33:58.685Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
+    }
+  ],
+  "note": "Reel & carousel siap ditonton",
+  "script": {
+    "title": "Prasangka \"Kok dia sinis ya sama aku?\" Bisa Jadi Bisikan Setan (An-Nas 4–6)",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Ngerasa orang lain nggak suka sama kita? Eits, jangan berprasangka, bisa saja itu hanya bisikan setan.",
+        "onScreen": "Ngerasa orang lain nggak suka? Eits, bisa jadi bisikan setan."
+      },
+      {
+        "kind": "feeling",
+        "narration": "Wajar kok, hati memang gampang menebak. Apalagi kalau kita sedang capek atau sensitif. Chat dibalas singkat, tatapannya beda, langsung terasa nggak enak. Lalu kita cerita ke teman, teman cerita lagi, dan dugaan itu pelan-pelan jadi fitnah.",
+        "onScreen": "Dugaan yang diceritakan bisa berubah jadi fitnah."
+      },
+      {
+        "kind": "verse",
+        "narration": "Allah mengajarkan kita berlindung, dari kejahatan bisikan yang bersembunyi, yang berbisik ke dalam dada manusia, dari golongan jin dan manusia.",
+        "onScreen": "Berlindung dari bisikan yang berbisik di dalam dada",
+        "arabic": "مِن شَرِّ ٱلْوَسْوَاسِ ٱلْخَنَّاسِ ۝ ٱلَّذِى يُوَسْوِسُ فِى صُدُورِ ٱلنَّاسِ ۝ مِنَ ٱلْجِنَّةِ وَٱلنَّاسِ",
+        "source": "QS. An-Nas: 4–6"
+      },
+      {
+        "kind": "story",
+        "narration": "Bisikan itu menunggu di hati. Saat kita lalai, ia berbisik. Saat kita ingat Allah, ia mundur. Jadi, tak semua yang terlintas itu benar.",
+        "onScreen": "Tidak semua yang terlintas di hati itu kebenaran.",
+        "source": "Tafsir Ibnu Katsir, QS. An-Nas: 4"
+      },
+      {
+        "kind": "step",
+        "narration": "Kalau prasangka datang, jangan diceritakan dulu. Baca Al-Falaq dan An-Nas, minta Allah menjaga hatimu. Lalu cari alasan baik, mungkin dia sedang lelah.",
+        "onScreen": "Jangan diceritakan dulu. Baca Al-Falaq dan An-Nas.",
+        "source": "QS. Al-Falaq & QS. An-Nas; HR. Muslim no. 814"
+      },
+      {
+        "kind": "cta",
+        "narration": "Yuk, jaga perasaan dan lisan kita. Serahkan isi hati kepada Allah, biar hati lebih tenang.",
+        "onScreen": "Jaga perasaan, jaga lisan. Serahkan hati kepada Allah."
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Dari kejahatan (bisikan) setan yang bersembunyi, yang membisikkan (kejahatan) ke dalam dada manusia, dari (golongan) jin dan manusia.",
+        "source": "QS. An-Nas: 4–6"
+      },
+      {
+        "text": "Al-Waswas al-Khannas adalah setan yang bercokol di hati anak Adam; apabila ia lalai, setan membisikkan; apabila ia mengingat Allah, setan bersembunyi (mundur).",
+        "source": "Tafsir Ibnu Katsir, QS. An-Nas: 4 (riwayat dari Ibnu Abbas)"
+      },
+      {
+        "text": "Katakanlah: Aku berlindung kepada Rabb yang menguasai waktu subuh, dari kejahatan makhluk yang Allah ciptakan.",
+        "source": "QS. Al-Falaq: 1–2"
+      },
+      {
+        "text": "Tidakkah kamu lihat ayat-ayat yang diturunkan malam ini, belum pernah terlihat yang semisalnya: Qul a'udzu birabbil falaq dan Qul a'udzu birabbin nas.",
+        "source": "HR. Muslim no. 814"
+      },
+      {
+        "text": "Barang siapa beriman kepada Allah dan hari akhir, hendaklah ia berkata baik atau diam.",
+        "source": "HR. Bukhari no. 6018, Muslim no. 47"
+      },
+      {
+        "text": "Wahai orang-orang yang beriman, jauhilah kebanyakan prasangka, sesungguhnya sebagian prasangka itu dosa.",
+        "source": "QS. Al-Hujurat: 12"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "\"Kok dia sinis ya sama aku?\"",
+        "body": "Tahan dulu sebelum diceritakan. Bisa jadi, itu bukan kenyataan, tapi bisikan."
+      },
+      {
+        "kind": "body",
+        "title": "Hati memang gampang menebak",
+        "body": "Apalagi saat kita sedang capek atau sensitif. Chat dibalas singkat, tatapannya beda, langsung terasa nggak enak. Lalu kita cerita ke teman, teman cerita lagi. Tanpa sadar, dugaan berubah jadi fitnah."
+      },
+      {
+        "kind": "verse",
+        "title": "Allah sudah mengingatkan",
+        "body": "\"Dari kejahatan bisikan yang bersembunyi, yang berbisik ke dalam dada manusia, dari golongan jin dan manusia.\"",
+        "arabic": "مِن شَرِّ ٱلْوَسْوَاسِ ٱلْخَنَّاسِ ۝ ٱلَّذِى يُوَسْوِسُ فِى صُدُورِ ٱلنَّاسِ ۝ مِنَ ٱلْجِنَّةِ وَٱلنَّاسِ",
+        "source": "QS. An-Nas: 4–6"
+      },
+      {
+        "kind": "body",
+        "title": "Bisikan itu menunggu di hati",
+        "body": "Saat kita lalai, setan berbisik. Saat kita ingat Allah, setan mundur bersembunyi.",
+        "source": "Tafsir Ibnu Katsir, QS. An-Nas: 4"
+      },
+      {
+        "kind": "body",
+        "title": "Pelan-pelan, ya",
+        "body": "Tidak semua yang terlintas di hati itu kebenaran."
+      },
+      {
+        "kind": "body",
+        "title": "Berkata baik, atau diam",
+        "body": "Rasulullah ﷺ bersabda: \"Barang siapa beriman kepada Allah dan hari akhir, hendaklah ia berkata baik atau diam.\"",
+        "arabic": "مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ",
+        "source": "HR. Bukhari no. 6018, Muslim no. 47"
+      },
+      {
+        "kind": "body",
+        "title": "Langkah kecil hari ini",
+        "body": "1. Kalau prasangka datang, jangan diceritakan dulu.\n2. Baca Al-Falaq dan An-Nas, minta Allah menjaga hatimu.\n3. Cari alasan baik untuknya. Mungkin dia sedang lelah, atau sedang ada masalah.",
+        "source": "QS. Al-Falaq & QS. An-Nas; HR. Muslim no. 814"
+      },
+      {
+        "kind": "cta",
+        "title": "Jaga perasaan, jaga lisan",
+        "body": "Yuk, serahkan isi hati kepada Allah, biar hati lebih tenang."
+      }
+    ],
+    "caption": "\"Kok dia sinis ya sama aku? Perasaan aku nggak salah apa-apa.\"\n\nPernah ngerasa begitu? Wajar, hati memang gampang menebak-nebak, apalagi saat sedang capek atau sensitif. Tapi saat dugaan itu kita ceritakan ke banyak orang, pelan-pelan ia berubah jadi fitnah. Dari situ, banyak hubungan retak dan pertikaian dimulai.\n\nAllah sudah mengingatkan kita untuk berlindung dari bisikan yang berbisik di dalam dada manusia (QS. An-Nas: 4–6). Ibnu Katsir menjelaskan, bisikan itu menunggu di hati: saat kita lalai ia berbisik, saat kita ingat Allah ia mundur. Allah juga berpesan agar kita menjauhi kebanyakan prasangka (QS. Al-Hujurat: 12). Rasulullah ﷺ pun berpesan: berkata baik atau diam (HR. Bukhari no. 6018, Muslim no. 47).\n\nJadi, kalau prasangka datang, jangan buru-buru diceritakan. Baca Al-Falaq dan An-Nas (HR. Muslim no. 814), lalu carikan alasan baik untuknya, mungkin dia sedang lelah. Yuk, kita jaga perasaan dan lisan, lalu serahkan isi hati kepada Allah, agar hati lebih tenang.",
+    "hashtags": [
+      "renunganislam",
+      "prasangka",
+      "suudzon",
+      "bisikansetan",
+      "jagalisan",
+      "fitnah",
+      "suratannas",
+      "suratalfalaq",
+      "muslimah",
+      "nasihatislami",
+      "pengingatdiri",
+      "hijrah",
+      "ketenanganhati",
+      "islamindonesia",
+      "tasniejourney"
+    ],
+    "shortTitle": "Merasa Temanmu Sinis? Bisa Jadi Itu Bisikan Setan | Renungan An-Nas",
+    "voice": "male"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 7,
+    "notes": [
+      "Syariat aman: QS. An-Nas: 4–6 (teks Arab & makna sesuai), Tafsir Ibnu Katsir riwayat Ibnu Abbas tentang al-waswas al-khannas akurat, HR. Muslim no. 814 dan HR. Bukhari 6018/Muslim 47 shahih. Tidak ada visualisasi terlarang, narasi bebas huruf Arab, tidak ada 'Dia' untuk Allah, CTA mengajak kepada Allah tanpa minta simpan/kirim.",
+      "Saran beat hook: 'Eits, jangan berprasangka' terasa menegur sebelum validasi dan langsung membocorkan jawaban sehingga alasan untuk terus menonton lemah. Pertimbangkan: narasi 'Kok dia sinis ya sama aku? Tahan dulu, dengar ini.' dan onScreen 'Kok dia sinis ya sama aku?' sebagai judul besar.",
+      "Saran beat step: HR. Muslim no. 814 hanya berisi keutamaan Al-Falaq & An-Nas, bukan anjuran khusus saat prasangka. Narasi sudah tidak berlebihan, jadi aman. Untuk 'cari alasan baik', tambahkan QS. Al-Hujurat: 12 di source.",
+      "Saran voice: penonton utama muslimah dan ide owner tentang pengalaman perempuan. Suara female bisa lebih terasa 'ini aku banget'. Male tetap boleh.",
+      "Saran slide 5 'Pelan-pelan, ya': isinya tipis. Gabungkan ke slide 4, atau isi dengan QS. Al-Hujurat: 12 ('jauhilah kebanyakan prasangka') beserta sumbernya."
+    ]
+  },
+  "captions": {
+    "instagram": {
+      "caption": "Chat dibalas singkat, tatapannya beda, lalu hati langsung bilang: \"Dia pasti nggak suka sama aku.\"\n\nKalau kamu sedang mencari cara menghilangkan prasangka buruk, pelan-pelan dulu, ya. Wajar kok hati gampang menebak, apalagi saat kita capek atau sensitif. Yang berbahaya itu saat dugaan tadi kita ceritakan, lalu pelan-pelan berubah jadi fitnah.\n\nAllah mengajarkan kita berlindung dari bisikan yang bersembunyi dan berbisik ke dalam dada manusia (QS. An-Nas: 4–6). Bisikan itu menunggu di hati. Saat kita lalai, ia berbisik. Saat kita ingat Allah, ia mundur (Tafsir Ibnu Katsir, QS. An-Nas: 4). Jadi, tidak semua yang terlintas itu benar.\n\nLangkah kecil hari ini: tahan dulu, jangan diceritakan. Baca Al-Falaq dan An-Nas, minta Allah menjaga hatimu (HR. Muslim no. 814). Lalu carikan alasan baik untuknya, mungkin dia sedang lelah.\n\nKamu tim yang langsung cerita ke teman, atau yang dipendam dulu? 🤍",
+      "hashtags": [
+        "renunganislam",
+        "muslimah",
+        "suudzon",
+        "prasangkaburuk",
+        "bisikansetan"
+      ]
+    },
+    "tiktok": {
+      "caption": "Cara menghilangkan prasangka buruk saat merasa orang lain nggak suka sama kita: tahan dulu, jangan diceritakan. Bisa jadi itu cuma bisikan setan (QS. An-Nas: 4–6). Kamu pernah salah menebak perasaan orang?",
+      "hashtags": [
+        "pengingatdiri",
+        "suudzon",
+        "prasangkaburuk",
+        "overthinking"
+      ]
+    },
+    "youtube": {
+      "caption": "Cara menghilangkan prasangka buruk saat kamu merasa orang lain tidak suka sama kita. Suudzon sama teman sering berawal dari bisikan setan di hati, yang mundur saat kita ingat Allah. Langkah kecilnya: jangan diceritakan dulu, baca Al-Falaq dan An-Nas, lalu cari alasan baik untuknya.\n\nSumber: QS. An-Nas: 4–6; Tafsir Ibnu Katsir, QS. An-Nas: 4; HR. Muslim no. 814",
+      "hashtags": [
+        "suudzon",
+        "prasangkaburuk",
+        "suratannas"
+      ],
+      "title": "Merasa dia sinis? Bisa jadi itu bisikan setan"
+    },
+    "facebook": {
+      "caption": "Pernah merasa seseorang tiba-tiba berubah? Balasannya singkat, sapaannya dingin, lalu kita sibuk menebak salah kita di mana. Sebelum mencari cara menghilangkan prasangka buruk, kita perlu jujur dulu: hati memang gampang menebak, apalagi saat sedang capek. Dugaan itu kita ceritakan ke teman, teman cerita lagi, dan tanpa sadar jadi fitnah.\n\nAllah mengajarkan kita berlindung dari bisikan yang bersembunyi dan berbisik ke dalam dada manusia, dari golongan jin dan manusia (QS. An-Nas: 4–6). Bisikan itu berbisik saat kita lalai, dan mundur saat kita ingat Allah (Tafsir Ibnu Katsir, QS. An-Nas: 4).\n\nJadi kalau prasangka datang, tahan dulu lisan kita. Baca Al-Falaq dan An-Nas (HR. Muslim no. 814), lalu carikan alasan baik untuknya. Semoga Allah menjaga hati dan lisan kita dari prasangka yang menyakiti orang lain. Aamiin 🤲",
+      "hashtags": [
+        "suudzon",
+        "prasangkaburuk",
+        "nasihatislam"
+      ]
+    }
+  },
+  "carouselCaptions": {
+    "instagram": {
+      "caption": "Cara menghilangkan prasangka buruk dalam 3 langkah kecil, ada di slide 7.\n\n\"Kok dia sinis ya sama aku?\" Kalimat ini sering muncul diam-diam, lalu kita yakini begitu saja. Di slide ini ada pengingat dari QS. An-Nas: 4–6 dan pesan Rasulullah ﷺ untuk berkata baik atau diam (HR. Bukhari no. 6018, Muslim no. 47).\n\nGeser pelan-pelan. Kembali ke sini setiap kali hatimu mulai menebak-nebak lagi 🌿\n\nDari tiga langkah itu, mana yang paling susah buat kamu?",
+      "hashtags": [
+        "pengingatdiri",
+        "muslimah",
+        "suudzon",
+        "prasangkaburuk",
+        "husnudzon"
+      ]
+    },
+    "facebook": {
+      "caption": "Catatan kecil hari ini tentang cara menghilangkan prasangka buruk.\n\nKadang kita merasa seseorang sinis, padahal belum tentu begitu. Hati yang sedang lelah gampang menebak, dan tebakan itu cepat sekali berpindah dari mulut ke mulut. Allah sudah mengingatkan tentang bisikan yang berbisik ke dalam dada manusia (QS. An-Nas: 4–6). Rasulullah ﷺ juga berpesan: berkata baik, atau diam (HR. Bukhari no. 6018, Muslim no. 47).\n\nSemoga Allah melembutkan hati kita, menjaga lisan kita, dan memudahkan kita mencari alasan baik untuk saudara kita. Aamiin 🤍",
+      "hashtags": [
+        "suudzon",
+        "husnudzon",
+        "renunganislam"
+      ]
+    },
+    "tiktok": {
+      "caption": "Geser sampai slide terakhir, ada langkah kecil yang bisa kamu coba hari ini. Kamu biasanya langsung cerita, atau ditahan dulu?",
+      "hashtags": [
+        "selfreminder",
+        "suudzon",
+        "prasangkaburuk",
+        "husnudzon"
+      ],
+      "title": "Cara menghilangkan prasangka buruk ke orang lain"
+    },
+    "threads": {
+      "caption": "Aku pernah yakin banget seseorang nggak suka sama aku. Ternyata dia cuma lagi capek dan banyak masalah. Sejak itu aku belajar: nggak semua yang terlintas di hati itu kebenaran. Kamu pernah salah sangka juga ke orang lain?",
+      "hashtags": [
+        "prasangkaburuk"
+      ]
+    },
+    "youtube": {
+      "caption": "Assalamu'alaikum, teman-teman 🤍 Slide kali ini tentang cara menghilangkan prasangka buruk, saat kita merasa orang lain sinis atau tidak suka. Ada pengingat dari QS. An-Nas: 4–6, pesan untuk berkata baik atau diam (HR. Bukhari no. 6018, Muslim no. 47), dan tiga langkah kecil untuk hari ini. Langkah mana yang paling ingin kamu mulai? Ceritakan di kolom komentar, ya.",
+      "hashtags": [
+        "suudzon",
+        "prasangkaburuk",
+        "husnudzon"
+      ]
+    }
+  },
+  "audio": [
+    "suara-1-mxu8tumx.wav",
+    "suara-2-mxu8u39u.wav",
+    "suara-3-mxu8ubuk.wav",
+    "suara-4-mxu8uipt.wav",
+    "suara-5-mxu8upak.wav",
+    "suara-6-mxu8w3ff.wav"
+  ],
+  "audioSeconds": [
+    7.92,
+    19.24,
+    12.6,
+    12.64,
+    14.56,
+    9
+  ],
+  "voiceModel": "gemini-3.1-flash-tts-preview",
+  "animationKey": "5168f451",
+  "files": {
+    "reel": "reel.mp4",
+    "slides": [
+      "slide-01.jpg",
+      "slide-02.jpg",
+      "slide-03.jpg",
+      "slide-04.jpg",
+      "slide-05.jpg",
+      "slide-06.jpg",
+      "slide-07.jpg",
+      "slide-08.jpg"
+    ],
+    "carouselZip": "carousel.zip"
+  }
+}
