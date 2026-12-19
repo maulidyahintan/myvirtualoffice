@@ -56,6 +56,8 @@ import { shinAngle, swingTransform, swingingArms } from './swinging';
 import { SwingLegs, SwingRopes, SwingSeat } from './ChildSwing';
 import { SULK_LOOK, foldedArms, stampLiftPx, stampPuff } from './stompingArmsCrossed';
 import { StampPuff, SulkingGoal } from './SulkingGoal';
+import { ANNOYED_LOOK, annoyedPointingArms, annoyedShoulderRaisePx } from './stompingPointingAtCat';
+import { ScatteredBlocks } from './ScatteredBlocks';
 import { LEAN_PIVOT, ropeGripArms, ropeLean, ropeLook } from './swingRopeGrip';
 import { SwingRope } from './SwingRope';
 import { crayonArms, crayonHead } from './drawingWithCrayon';
@@ -382,6 +384,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return shakingBlanketArms(r.actionFrames ?? f, CHILD_BLANKET_RIG);
     case 'stomping-arms-crossed':
       return foldedArms(r.actionFrames ?? f, f);
+    case 'stomping-pointing-at-cat':
+      return annoyedPointingArms(r.actionFrames ?? f);
     case 'lifting-water-dipper':
       return dipperArms(r.actionFrames ?? f, f);
     case 'covering-mouth-with-hand':
@@ -607,6 +611,13 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     miring += sulk.headTiltDeg;
     turun += sulk.headDuckPx;
   }
+  // annoyed with Mochi: tense raised shoulders, a pout, pointing at it and stamping one foot twice
+  const annoyed = r.action === 'stomping-pointing-at-cat' ? ANNOYED_LOOK : null;
+  if (annoyed) {
+    miring += annoyed.headTiltDeg;
+    turun += annoyed.headDuckPx;
+  }
+  const stamping = sulk !== null || annoyed !== null;
   // cross with the ants: tense raised shoulders, a frown and the eyes on the ants while lifting the dipper
   const dipperFrames = r.action === 'lifting-water-dipper' ? (r.actionFrames ?? f) : null;
   const cross = dipperFrames === null ? null : CROSS_LOOK;
@@ -667,9 +678,9 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     gazeX = dig.gazeX;
     gazeDown = dig.gazeY;
   }
-  const stampPx = sulk ? stampLiftPx(sulkFrames) : 0;
-  const puff = sulk ? stampPuff(sulkFrames) : null;
-  const shoulderDrop = (sulk?.shoulderDropPx ?? 0) - (dipperFrames === null ? 0 : shoulderRaisePx(dipperFrames)) - (yawnFrames === null ? 0 : yawnShoulderLiftPx(yawnFrames)) + (relief?.shoulderDropPx ?? 0);
+  const stampPx = stamping ? stampLiftPx(sulkFrames) : 0;
+  const puff = stamping ? stampPuff(sulkFrames) : null;
+  const shoulderDrop = (sulk?.shoulderDropPx ?? 0) - (annoyed ? annoyedShoulderRaisePx(sulkFrames) : 0) - (dipperFrames === null ? 0 : shoulderRaisePx(dipperFrames)) - (yawnFrames === null ? 0 : yawnShoulderLiftPx(yawnFrames)) + (relief?.shoulderDropPx ?? 0);
   const frontShoulderLift =(scratching ? SCRATCH_SHOULDER_LIFT_PX : 0) - (wudhu?.shoulderDropPx ?? 0) + (sky?.shoulderLiftPx ?? 0) + (wave?.shoulderLiftPx ?? 0) + (duck?.shoulderLiftPx ?? 0);
   // washing the face and mouth, the back hand comes in front of the head
   // shaking out a blanket or a pillow, both hands hold its edge in front of the body
@@ -696,7 +707,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   const alisNaik = bicara ? Math.max(0, noiseS(f / 10, r.seed + 7)) : 0;
   const rambutAyun = Math.sin(f / 14) * 1.5;
   const langkah = r.jalan !== null ? Math.sin(r.jalan) * 20 : 0;
-  const frontHandArt = sky ? (
+  const frontHandArt = sky || annoyed ? (
     <PointingFinger armAngleDeg={pose.kanan.bahu + pose.kanan.siku} mirrored skin={k.kulit} outline={k.garis} />
   ) : heldItemArt(r);
   const backHandArt = brushing ? <RinseCup /> : undefined;
@@ -763,6 +774,8 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {stacking || schedule ? <PlayRug /> : null}
       {swingFrames === null ? null : <SwingRopes />}
       {sulk ? <SulkingGoal /> : null}
+      {annoyed ? <PlayRug /> : null}
+      {annoyed ? <ScatteredBlocks /> : null}
       {drawing ? <GrassPatch /> : null}
       {brushing ? <BrushingSink /> : null}
 
@@ -847,12 +860,12 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
             tutup={eyesShut}
             mulut={yawnFrames === null ? r.mulut : yawnMouth(r.mulut, yawnFrames)}
             bicara={bicara}
-            lihatX={ropeGaze?.gazeX ?? sky?.gazeX ?? sulk?.gazeX ?? cross?.gazeX ?? gazeX}
-            lihatY={yawn?.gazeY ?? sky?.gazeY ?? sulk?.gazeY ?? cross?.gazeY ?? (kickFrames === null ? gazeDown : kickGazeY(kickFrames))}
+            lihatX={ropeGaze?.gazeX ?? sky?.gazeX ?? sulk?.gazeX ?? annoyed?.gazeX ?? cross?.gazeX ?? gazeX}
+            lihatY={yawn?.gazeY ?? sky?.gazeY ?? sulk?.gazeY ?? annoyed?.gazeY ?? cross?.gazeY ?? (kickFrames === null ? gazeDown : kickGazeY(kickFrames))}
             starEyes={craving}
             lickLips={craving && !bicara ? lipLick(f) : 0}
             alisNaik={alisNaik}
-            pout={cross !== null}
+            pout={cross !== null || annoyed !== null}
           />
         </g>
         {brushFrames === null ? null : <MouthFoam elapsed={brushFrames} />}
