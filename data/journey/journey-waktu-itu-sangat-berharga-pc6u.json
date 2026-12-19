@@ -2,7 +2,7 @@
   "id": "journey-waktu-itu-sangat-berharga-pc6u",
   "status": "needs_script_approval",
   "created": "2026-12-18T08:14:12.726Z",
-  "updated": "2026-12-18T08:24:12.345Z",
+  "updated": "2026-12-19T01:06:50.844Z",
   "idea": {
     "theme": "waktu itu sangat berharga",
     "feeling": "nikmat yang paling banyak tidak disadari dan buang bunag adalah nikmat waktu…",
@@ -45,11 +45,21 @@
       "time": "2026-12-18T08:24:12.345Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-19T01:05:51.204Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-19T01:06:50.844Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
     }
   ],
   "note": "Naskah siap diperiksa",
   "script": {
-    "title": "Nikmat Waktu Luang dan Sehat yang Sering Terlupa (HR. Bukhari 6412)",
+    "title": "Nikmat Waktu Luang dan Sehat yang Sering Terlupa (QS. Al-'Asr: 1-3 & HR. Bukhari 6412)",
     "beats": [
       {
         "kind": "hook",
@@ -63,7 +73,14 @@
       },
       {
         "kind": "verse",
-        "narration": "Rasulullah bersabda, ada dua nikmat yang membuat banyak orang merugi, yaitu sehat, dan waktu luang.",
+        "narration": "Allah bersumpah demi waktu. Sungguh, manusia benar-benar dalam kerugian, kecuali yang beriman, beramal shalih, dan saling menasihati dalam kebenaran, dan kesabaran.",
+        "onScreen": "Allah bersumpah demi waktu. Manusia sungguh merugi, kecuali…",
+        "arabic": "وَالْعَصْرِ ۝ إِنَّ الْإِنْسَانَ لَفِي خُسْرٍ ۝ إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ",
+        "source": "QS. Al-'Asr: 1-3"
+      },
+      {
+        "kind": "verse",
+        "narration": "Rasulullah juga mengingatkan, ada dua nikmat yang membuat banyak orang merugi, sehat, dan waktu luang.",
         "onScreen": "Dua nikmat yang sering terlupa: sehat dan waktu luang.",
         "arabic": "نِعْمَتَانِ مَغْبُونٌ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ: الصِّحَّةُ وَالْفَرَاغُ",
         "source": "HR. Bukhari no. 6412"
@@ -86,6 +103,10 @@
     ],
     "evidences": [
       {
+        "text": "وَالْعَصْرِ ۝ إِنَّ الْإِنْسَانَ لَفِي خُسْرٍ ۝ إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ — Demi masa. Sungguh, manusia berada dalam kerugian, kecuali orang-orang yang beriman dan mengerjakan kebajikan serta saling menasihati untuk kebenaran dan saling menasihati untuk kesabaran.",
+        "source": "QS. Al-'Asr: 1-3"
+      },
+      {
         "text": "نِعْمَتَانِ مَغْبُونٌ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ: الصِّحَّةُ وَالْفَرَاغُ — Ada dua nikmat yang membuat banyak manusia merugi karenanya: kesehatan dan waktu luang.",
         "source": "HR. Bukhari no. 6412, dari Ibnu Abbas radhiyallahu 'anhuma"
       }
@@ -100,6 +121,13 @@
         "kind": "body",
         "title": "Kita semua pernah begitu",
         "body": "Niatnya cuma sebentar. Ternyata sudah tengah malam. Tanpa sadar, hari jadi bulan, bulan jadi tahun."
+      },
+      {
+        "kind": "verse",
+        "title": "Allah bersumpah demi waktu",
+        "body": "\"Demi masa. Sungguh, manusia berada dalam kerugian, kecuali orang-orang yang beriman, mengerjakan kebajikan, serta saling menasihati untuk kebenaran dan kesabaran.\"",
+        "arabic": "وَالْعَصْرِ ۝ إِنَّ الْإِنْسَانَ لَفِي خُسْرٍ ۝ إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ",
+        "source": "QS. Al-'Asr: 1-3"
       },
       {
         "kind": "verse",
@@ -129,7 +157,7 @@
         "body": "Mari kita jaga waktu yang tersisa, dan serahkan semuanya kepada Allah."
       }
     ],
-    "caption": "Niatnya cuma buka ponsel sebentar. Tahu-tahu sudah tengah malam. Kalau kamu pernah merasakannya, kamu tidak sendirian. Kita semua pernah.\n\nRasulullah ﷺ bersabda, \"Ada dua nikmat yang membuat banyak manusia merugi karenanya: kesehatan dan waktu luang.\" (HR. Bukhari no. 6412)\n\nCoba hitung pelan-pelan, tanpa menyalahkan diri. Dari 24 jam yang Allah titipkan, berapa jam untuk dunia, untuk orang tersayang, dan berapa jam untuk bekal pulang kepada Allah? Mulai dari lima menit saja hari ini.\n\nSemoga Allah memberkahi sisa waktu kita. Mari kita serahkan semuanya kepada Allah, dan memohon agar Allah menolong kita menjaga waktu.",
+    "caption": "Niatnya cuma buka ponsel sebentar. Tahu-tahu sudah tengah malam. Kalau kamu pernah merasakannya, kamu tidak sendirian. Kita semua pernah.\n\nAllah bersumpah demi waktu: \"Demi masa. Sungguh, manusia berada dalam kerugian, kecuali orang-orang yang beriman, mengerjakan kebajikan, serta saling menasihati untuk kebenaran dan kesabaran.\" (QS. Al-'Asr: 1-3). Rasulullah ﷺ juga bersabda, \"Ada dua nikmat yang membuat banyak manusia merugi karenanya: kesehatan dan waktu luang.\" (HR. Bukhari no. 6412)\n\nCoba hitung pelan-pelan, tanpa menyalahkan diri. Dari 24 jam yang Allah titipkan, berapa jam untuk dunia, untuk orang tersayang, dan berapa jam untuk bekal pulang kepada Allah? Mulai dari lima menit saja hari ini.\n\nSemoga Allah memberkahi sisa waktu kita. Mari kita serahkan semuanya kepada Allah, dan memohon agar Allah menolong kita menjaga waktu.",
     "hashtags": [
       "renunganislam",
       "nasihatislam",
@@ -138,6 +166,7 @@
       "muslimah",
       "waktuluang",
       "manajemenwaktu",
+      "suratalashr",
       "haditsshahih",
       "haditsbukhari",
       "nikmatallah",
@@ -146,22 +175,19 @@
       "kajianislam",
       "dakwahislam"
     ],
-    "shortTitle": "Waktu Cepat Berlalu? Dua Nikmat yang Sering Terlupa (HR. Bukhari)",
+    "shortTitle": "Waktu Cepat Berlalu? Surat Al-'Asr & Dua Nikmat yang Sering Terlupa",
     "voice": "female"
   },
   "review": {
     "decision": "approved",
     "shariaScore": 9,
-    "shareScore": 8,
+    "shareScore": 7,
     "notes": [
-      "Syariat: HR. Bukhari no. 6412 dari Ibnu Abbas shahih dan masyhur; teks Arab dan terjemahannya sesuai. Tidak ada huruf Arab atau transliterasi di narasi, tidak ada visualisasi, tidak ada tafsir karangan sendiri, dan tidak ada kata 'Dia'.",
-      "Catatan pemilik tentang 'dekat dengan ajal' sudah dilunakkan dengan baik menjadi 'bekal pulang kepada Allah', jadi tidak menakut-nakuti.",
-      "Hook: kalimat pertama 9 kata, seluruh hook 14 kata. Hook menyebut perasaan penonton dan memberi alasan untuk terus menonton ('ada yang diam-diam hilang').",
-      "Alur lengkap, validasinya hangat, dan ajakan penutupnya lembut tanpa meminta simpan, kirim, like, atau follow. Caption juga bersih. Perkiraan durasi sekitar 79 detik (110 kata).",
-      "Opsional (hook): frasa 'hidup begitu-begitu saja' sedikit lain dari tema waktu terbuang. Bisa diganti 'Merasa waktu habis, tapi tak tahu ke mana perginya?'",
-      "Opsional (beat ayat): teks layar 'sering terlupa' bisa diganti 'sering membuat merugi' supaya lebih dekat ke makna maghbun.",
-      "Opsional (beat ayat, narasi): tambahkan 'shallallahu alaihi wa sallam' setelah 'Rasulullah' sebagai adab.",
-      "Suara pria sudah cocok untuk nada renungan ini. Suara wanita juga bisa dicoba untuk konten berikutnya karena penontonnya kebanyakan muslimah."
+      "Syariat aman: QS. Al-'Asr: 1-3 dan HR. Bukhari no. 6412 benar teks Arab dan maknanya, sumber lengkap, narasi tanpa huruf Arab dan tanpa membacakan sumber, tidak ada 'Dia', tidak ada visualisasi terlarang.",
+      "Saran beat hook: buat lebih konkret sesuai catatan pemilik (scrolling). Usulan narasi: 'Niatnya scroll sebentar, tahu-tahu sudah tengah malam? Ternyata ada yang diam-diam hilang.' (13 kata). onScreen: 'Niatnya scroll sebentar, tahu-tahu tengah malam?'",
+      "Saran beat feeling pertama: ganti 'Tidak apa-apa' (terkesan membenarkan waktu yang terbuang) dengan 'Wajar, kita semua pernah begitu. Niatnya buka ponsel sebentar, ternyata sudah tengah malam.'",
+      "Saran beat feeling kedua ('Coba hitung pelan-pelan'): tambahkan 'tanpa menyalahkan diri' seperti di caption, dan boleh masukkan 'berapa jam untuk bersenang-senang' agar selaras dengan slide dan ide pemilik. Pertahankan onScreen '24 jam… bekal pulang kepada Allah' karena layak di-screenshot.",
+      "Cek durasi: narasi sekitar 140 kata. Pastikan hasil TTS tetap di bawah 90 detik tanpa dipercepat. Bila lebih, persingkat terjemahan Al-'Asr di narasi (terjemahan lengkap tetap di slide)."
     ]
   }
 }
