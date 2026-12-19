@@ -1,0 +1,160 @@
+{
+  "id": "journey-jadilah-orang-tua-yang-baik-ungf",
+  "status": "needs_script_approval",
+  "created": "2026-12-19T01:06:06.783Z",
+  "updated": "2026-12-19T01:07:05.816Z",
+  "idea": {
+    "theme": "jadilah orang tua yang baik",
+    "feeling": "pernah ga sih kamu pengen banget jadiin anak yg terbaik, pengen dia bisa ini…",
+    "angle": "",
+    "evidence": "",
+    "ownerNotes": "pernah ga sih kamu pengen banget jadiin anak yg terbaik, pengen dia bisa ini itu, bisa semuanya, pintar semuanya, hebat dalam segala hal, baik dalam akhlaq, sikap, paras. semuanya mau yg terbaik pokoknya. tapi kadag kita lupa jadi orang tua yang baik. hayo ? seharusnya kita jadi orang tua yg baik dulu ga sih ?"
+  },
+  "log": [
+    {
+      "time": "2026-12-19T01:06:06.783Z",
+      "by": "pemilik",
+      "message": "Ide: pernah ga sih kamu pengen banget jadiin anak yg terbaik, pengen dia bisa ini…"
+    },
+    {
+      "time": "2026-12-19T01:06:06.784Z",
+      "by": "pemilik",
+      "message": "Ide dari pemilik; langsung ditulis"
+    },
+    {
+      "time": "2026-12-19T01:06:07.942Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-19T01:07:05.816Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    }
+  ],
+  "note": "Naskah siap diperiksa",
+  "script": {
+    "title": "Ingin Anak Terbaik? Jadilah Teladan Dulu (QS. Al-Furqan: 74)",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Pengen anakmu jadi yang terbaik dalam segala hal? Ada doa yang mengingatkan kita.",
+        "onScreen": "Pengen anak jadi yang terbaik? Dengar doa ini dulu"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Kita ingin anak pintar, sopan, berakhlak baik, hebat di mana-mana. Itu wajar, karena kita sayang. Tapi kadang, kita lupa bertanya, sudahkah aku jadi contoh yang baik?",
+        "onScreen": "Kita minta anak jadi baik, tapi sudahkah kita memberi contoh?"
+      },
+      {
+        "kind": "verse",
+        "narration": "Allah mengajarkan doa ini. Ya Allah, anugerahkan kepada kami pasangan dan keturunan yang menyejukkan mata, dan jadikanlah kami pemimpin bagi orang-orang yang bertakwa.",
+        "onScreen": "Keturunan yang menyejukkan mata, dan kami jadi teladan",
+        "arabic": "رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا",
+        "source": "QS. Al-Furqan: 74"
+      },
+      {
+        "kind": "story",
+        "narration": "Pemimpin di sini artinya teladan dalam kebaikan. Jadi doanya bukan cuma meminta anak yang baik, tapi juga meminta agar kita layak dicontoh.",
+        "onScreen": "Doanya bukan cuma untuk anak, tapi juga untuk kita",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Furqan: 74"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Karena anak lebih mudah meniru apa yang kita lakukan, daripada apa yang kita katakan.",
+        "onScreen": "Anak lebih mudah meniru langkah kita daripada nasihat kita"
+      },
+      {
+        "kind": "step",
+        "narration": "Hari ini, pilih satu kebiasaan baik yang ingin kamu lihat di anakmu. Lakukan dulu di depannya. Lalu bacakan doa tadi, untuk dia, dan untuk dirimu.",
+        "onScreen": "Hari ini: contohkan satu kebiasaan baik, lalu baca doa ini"
+      },
+      {
+        "kind": "cta",
+        "narration": "Mari kita titipkan anak-anak kita kepada Allah, sambil terus memperbaiki diri.",
+        "onScreen": "Titipkan anak kepada Allah, sambil terus memperbaiki diri"
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Dan orang-orang yang berkata, \"Ya Tuhan kami, anugerahkanlah kepada kami pasangan kami dan keturunan kami sebagai penyejuk hati (kami), dan jadikanlah kami pemimpin bagi orang-orang yang bertakwa.\"",
+        "source": "QS. Al-Furqan: 74"
+      },
+      {
+        "text": "Makna \"jadikanlah kami pemimpin bagi orang-orang yang bertakwa\": jadikan kami teladan yang diikuti dalam kebaikan.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Furqan: 74"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Pengen anak jadi yang terbaik?",
+        "body": "Pintar, sopan, berakhlak, hebat dalam segala hal. Tapi sebelum itu, ada satu pertanyaan untuk kita."
+      },
+      {
+        "kind": "body",
+        "title": "Wajar, karena kita sayang",
+        "body": "Setiap orang tua ingin yang terbaik untuk anaknya. Tapi kadang kita sibuk menuntut anak jadi baik, sampai lupa bertanya: sudahkah aku jadi contoh yang baik?"
+      },
+      {
+        "kind": "verse",
+        "title": "Doa yang Allah ajarkan",
+        "body": "\"Ya Tuhan kami, anugerahkanlah kepada kami pasangan dan keturunan yang menyejukkan mata, dan jadikanlah kami pemimpin bagi orang-orang yang bertakwa.\"",
+        "arabic": "رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا",
+        "source": "QS. Al-Furqan: 74"
+      },
+      {
+        "kind": "body",
+        "title": "Bukan cuma untuk anak",
+        "body": "\"Pemimpin\" di sini artinya teladan dalam kebaikan. Jadi doanya bukan hanya meminta anak yang baik, tapi juga meminta agar kita layak dicontoh.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Furqan: 74"
+      },
+      {
+        "kind": "body",
+        "title": "Pelan-pelan ingat ini",
+        "body": "Anak lebih mudah meniru apa yang kita lakukan, daripada apa yang kita katakan."
+      },
+      {
+        "kind": "body",
+        "title": "Langkah kecil hari ini",
+        "body": "Pilih satu kebiasaan baik yang ingin kamu lihat di anakmu. Lakukan dulu di depannya. Lalu baca doa Al-Furqan: 74, untuk anakmu dan untuk dirimu."
+      },
+      {
+        "kind": "cta",
+        "body": "Mari kita titipkan anak-anak kita kepada Allah, sambil terus memperbaiki diri."
+      }
+    ],
+    "caption": "Pernah nggak sih, kamu pengen banget anakmu jadi yang terbaik? Pintar, sopan, akhlaknya baik, hebat dalam segala hal. Itu wajar, karena kita sayang.\n\nTapi kadang kita lupa satu hal. Sebelum menuntut anak jadi baik, sudahkah kita jadi orang tua yang baik?\n\nAllah mengajarkan doa indah dalam QS. Al-Furqan: 74, memohon keturunan yang menyejukkan mata, sekaligus memohon agar kita dijadikan teladan bagi orang-orang yang bertakwa. Dalam Tafsir Ibnu Katsir dijelaskan, maknanya adalah menjadi teladan yang diikuti dalam kebaikan. Doanya untuk anak, dan juga untuk diri kita.\n\nPelan-pelan saja, mulai dari satu kebiasaan baik hari ini. Mari kita titipkan anak-anak kita kepada Allah, dan memohon kepada Allah agar kita dimampukan menjadi contoh yang baik untuk mereka.",
+    "hashtags": [
+      "parenting",
+      "parentingislami",
+      "orangtua",
+      "ibumuda",
+      "anaksholeh",
+      "doauntukanak",
+      "doaorangtua",
+      "renunganislami",
+      "pengingatdiri",
+      "qurrotaayun",
+      "alfurqan74",
+      "muslimah",
+      "hijrah",
+      "tasniejourney"
+    ],
+    "shortTitle": "Ingin Anak Jadi Terbaik? Jadilah Teladan Dulu | Doa QS. Al-Furqan 74",
+    "voice": "female"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "Syariat aman: QS. Al-Furqan: 74 jadi landasan, teks Arab dan terjemahannya sesuai. Makna 'imam' sebagai teladan dalam kebaikan memang dari Tafsir Ibnu Katsir.",
+      "Opsional (beat verse): ayat ini adalah doa hamba-hamba Ar-Rahman yang Allah abadikan. Agar lebih tepat, 'Allah mengajarkan doa ini' bisa diganti 'Allah abadikan doa hamba-hamba-Nya yang istimewa ini'.",
+      "Opsional (hook): pertajam alasan untuk terus menonton. Narasi: 'Pengen anakmu jadi yang terbaik? Ada satu doa yang diam-diam menegur kita.' Teks layar: 'Pengen anak jadi yang terbaik? Doa ini menegur kita dulu'.",
+      "Opsional (beat feeling kedua & slide 2): tambahkan 'Kita juga masih belajar, dan itu tidak apa-apa.' supaya ibu yang lelah tidak merasa dihakimi oleh pertanyaan 'sudahkah aku jadi contoh yang baik?'.",
+      "Kalimat 'Anak lebih mudah meniru langkah kita daripada nasihat kita' layak di-screenshot. Pertahankan sebagai teks layar besar.",
+      "Ajakan penutup sudah sesuai pedoman: lembut, mengajak bertawakal, tanpa meminta simpan, kirim, like, atau follow. Suara perempuan cocok."
+    ]
+  }
+}

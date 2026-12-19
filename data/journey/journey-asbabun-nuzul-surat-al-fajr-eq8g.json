@@ -1,8 +1,8 @@
 {
   "id": "journey-asbabun-nuzul-surat-al-fajr-eq8g",
-  "status": "ready",
+  "status": "posted",
   "created": "2026-12-16T13:38:32.656Z",
-  "updated": "2026-12-18T14:34:14.658Z",
+  "updated": "2026-12-19T00:43:02.921Z",
   "idea": {
     "theme": "asbabun nuzul surat al fajr",
     "feeling": "dunia ini hanya tempat sementara, nanti kita akan kembali kepadaNya. tambahin perasaan capeknya dunia, masalah masalah yang ada di dunia, tapi ketika kita bener benar melakukan kebaikan dan ibadah sesuai pedoman al Quran, maka kita akan kembali dengan bahagia. Kalau kita lali ? capek dunia siksaan akhirat.",
@@ -169,6 +169,51 @@
       "time": "2026-12-18T14:34:14.658Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-18T14:52:50.358Z",
+      "by": "pemilik",
+      "message": "Sudah diupload: reel youtube, facebook; carousel facebook"
+    },
+    {
+      "time": "2026-12-18T14:52:52.302Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-18T14:53:37.958Z",
+      "by": "pemilik",
+      "message": "Sudah diupload: reel youtube, facebook; carousel facebook, threads"
+    },
+    {
+      "time": "2026-12-18T14:53:39.833Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-18T14:59:43.681Z",
+      "by": "pemilik",
+      "message": "Sudah diupload: reel youtube, facebook; carousel facebook, threads"
+    },
+    {
+      "time": "2026-12-18T14:59:46.100Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-18T15:00:20.969Z",
+      "by": "pemilik",
+      "message": "Sudah diupload: reel instagram, youtube, facebook; carousel facebook, threads"
+    },
+    {
+      "time": "2026-12-18T15:00:23.468Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-19T00:43:02.243Z",
+      "by": "spreadsheet",
+      "message": "Centang diperbarui dari Google Spreadsheet"
     }
   ],
   "script": {
@@ -386,9 +431,18 @@
   },
   "scheduledFor": "2026-12-18T16:00",
   "posted": {
+    "instagram": {
+      "at": "2026-12-18T15:00:20.969Z"
+    },
+    "tiktok": {
+      "at": "2026-12-19T00:43:02.243Z"
+    },
     "youtube": {
       "at": "2026-12-17T10:36:14.470Z",
       "url": "https://www.youtube.com/shorts/rWczzD-uCiI"
+    },
+    "facebook": {
+      "at": "2026-12-18T14:52:50.358Z"
     }
   },
   "drive": {
@@ -457,6 +511,23 @@
       "reel": "7muea6vkuivinqrjfofm6nodio",
       "carousel": "b9ba7k4ijrkco2ob0vavsmgmdo"
     },
-    "syncedAt": "2026-12-18T14:34:14.658Z"
+    "syncedAt": "2026-12-18T15:00:23.468Z"
+  },
+  "carouselPosted": {
+    "instagram": {
+      "at": "2026-12-19T00:43:02.243Z"
+    },
+    "tiktok": {
+      "at": "2026-12-19T00:43:02.243Z"
+    },
+    "youtube": {
+      "at": "2026-12-19T00:43:02.243Z"
+    },
+    "facebook": {
+      "at": "2026-12-18T14:52:50.358Z"
+    },
+    "threads": {
+      "at": "2026-12-18T14:53:37.958Z"
+    }
   }
 }

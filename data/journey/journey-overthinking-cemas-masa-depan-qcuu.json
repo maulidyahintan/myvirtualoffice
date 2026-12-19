@@ -1,8 +1,8 @@
 {
   "id": "journey-overthinking-cemas-masa-depan-qcuu",
-  "status": "needs_review",
+  "status": "ready",
   "created": "2026-12-16T13:19:35.574Z",
-  "updated": "2026-12-18T14:42:50.870Z",
+  "updated": "2026-12-18T14:47:40.381Z",
   "idea": {
     "theme": "overthinking & cemas masa depan",
     "feeling": "aku capek sama pikiranku sendiri. Semua skenario buruk udah kubayangin. Rasanya kayak harus ngatur dan mikirin semuanya sendirian, padahal aku nggak sanggup",
@@ -79,9 +79,28 @@
       "time": "2026-12-18T14:42:50.870Z",
       "by": "video-creator",
       "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-18T14:46:55.489Z",
+      "by": "pemilik",
+      "message": "Disetujui; tayang di YouTube 2026-12-21 11:00. Platform lain diposting manual kapan saja lalu dicentang"
+    },
+    {
+      "time": "2026-12-18T14:47:25.738Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-21T04:00:00.000Z: https://www.youtube.com/shorts/FH5EV2XU41Q"
+    },
+    {
+      "time": "2026-12-18T14:47:39.236Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (9 file)"
+    },
+    {
+      "time": "2026-12-18T14:47:40.381Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
     }
   ],
-  "note": "Reel & carousel siap ditonton",
   "script": {
     "title": "Overthinking & Cemas Masa Depan: Doa \"Jangan Serahkan Aku kepada Diriku Sendiri\" (HR. Abu Dawud 5090)",
     "beats": [
@@ -315,5 +334,35 @@
       ]
     }
   },
-  "animationKey": "7698c529"
+  "animationKey": "7698c529",
+  "scheduledFor": "2026-12-21T11:00",
+  "posted": {
+    "youtube": {
+      "at": "2026-12-18T14:47:25.738Z",
+      "url": "https://www.youtube.com/shorts/FH5EV2XU41Q"
+    }
+  },
+  "drive": {
+    "folderId": "1DqrBDrf60RqX8oL8jbI2VYq7yfxIF1pd",
+    "url": "https://drive.google.com/drive/folders/1DqrBDrf60RqX8oL8jbI2VYq7yfxIF1pd",
+    "uploadedAt": "2026-12-18T14:47:39.236Z",
+    "files": {
+      "reel.mp4": "1Q1kMVLOUfZFc3iG6T8mbGGXOClphyT4B",
+      "slide-01.jpg": "1BVr_IjqJJJScbcaxErP40VcjNlZMZFY6",
+      "slide-02.jpg": "1PDCSip3BtvaAWgMjp6apsXlTp9LF4oTZ",
+      "slide-03.jpg": "18xCXbDx4HmxlW7R7IQE0cGro7SgWaNo7",
+      "slide-04.jpg": "1xbC8Z6hGg0turfM3sPVRQahuRyo1ODSq",
+      "slide-05.jpg": "1D9v0mgTaLlrW05Kg7AoWNfYth7K0akEs",
+      "slide-06.jpg": "1zPgSHnCN938SAimI6RklKuP5fx4hiviY",
+      "slide-07.jpg": "1SOsSiBoDCboJAwp4SVVQ7MA-XgCNAsdf",
+      "caption.txt": "143mIk1T2xMAKG4Z7n-KSWmTYH50e69kE"
+    }
+  },
+  "calendar": {
+    "events": {
+      "reel": "e69ku3u89d7csh6arvn9rbul2c",
+      "carousel": "v7qfi4tp9tcu0e40fvc62th55k"
+    },
+    "syncedAt": "2026-12-18T14:47:40.381Z"
+  }
 }

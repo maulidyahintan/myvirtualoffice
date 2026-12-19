@@ -2,7 +2,7 @@
   "id": "journey-kenapa-harus-pusing-memeikirkan-harus-be-864b",
   "status": "ready",
   "created": "2026-12-17T00:45:17.435Z",
-  "updated": "2026-12-18T14:34:19.360Z",
+  "updated": "2026-12-19T00:43:02.919Z",
   "idea": {
     "theme": "kenapa harus pusing memeikirkan harus berbuat apa? bagaimana besok ?",
     "feeling": "kita manusia bingung banget harus bagaimana agar bagaimana, besok gimana nanti bagaimana, semuanya pusing difikirin",
@@ -144,6 +144,41 @@
       "time": "2026-12-18T14:34:19.360Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-18T15:00:32.729Z",
+      "by": "pemilik",
+      "message": "Sudah diupload: reel youtube; carousel instagram"
+    },
+    {
+      "time": "2026-12-18T15:00:34.863Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-18T15:00:37.662Z",
+      "by": "pemilik",
+      "message": "Sudah diupload: reel instagram, youtube; carousel belum ada"
+    },
+    {
+      "time": "2026-12-18T15:00:39.685Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-18T15:01:31.899Z",
+      "by": "pemilik",
+      "message": "Sudah diupload: reel instagram, youtube; carousel belum ada"
+    },
+    {
+      "time": "2026-12-18T15:01:34.448Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-19T00:43:02.243Z",
+      "by": "spreadsheet",
+      "message": "Centang diperbarui dari Google Spreadsheet"
     }
   ],
   "script": {
@@ -337,9 +372,18 @@
   },
   "scheduledFor": "2026-12-18T11:00",
   "posted": {
+    "instagram": {
+      "at": "2026-12-18T15:00:37.662Z"
+    },
+    "tiktok": {
+      "at": "2026-12-19T00:43:02.243Z"
+    },
     "youtube": {
       "at": "2026-12-17T10:25:14.523Z",
       "url": "https://www.youtube.com/shorts/4R9zQTJmcw4"
+    },
+    "facebook": {
+      "at": "2026-12-19T00:43:02.243Z"
     }
   },
   "drive": {
@@ -407,6 +451,17 @@
       "reel": "au06j1a55hhf7brifujmk2us3g",
       "carousel": "7o4j5i4ul5br20cn7bct68sko8"
     },
-    "syncedAt": "2026-12-18T14:34:19.360Z"
+    "syncedAt": "2026-12-18T15:01:34.448Z"
+  },
+  "carouselPosted": {
+    "instagram": {
+      "at": "2026-12-19T00:43:02.243Z"
+    },
+    "facebook": {
+      "at": "2026-12-19T00:43:02.243Z"
+    },
+    "threads": {
+      "at": "2026-12-19T00:43:02.243Z"
+    }
   }
 }

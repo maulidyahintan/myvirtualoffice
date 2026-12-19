@@ -1,0 +1,162 @@
+{
+  "id": "journey-waktu-itu-sangat-tidak-terasa-73p9",
+  "status": "needs_script_approval",
+  "created": "2026-12-19T00:47:48.093Z",
+  "updated": "2026-12-19T00:48:58.402Z",
+  "idea": {
+    "theme": "waktu itu sangat tidak terasa",
+    "feeling": "sadar ga sih klo waktu itu sangat cepat, perasaan baru kemaren kita jadi…",
+    "angle": "",
+    "evidence": "al asr",
+    "ownerNotes": "sadar ga sih klo waktu itu sangat cepat, perasaan baru kemaren kita jadi anak-anak, sekarang sudah dewasa,hari bulan tahun sangat cepat pokoknya, ga berasa banget. bisa juga kemaren baru dilahirkan bararti waktu meninggal sudah semakin dekat. berikan masalah yg sangat relevan dengan banyak orang tentang ini dan beri nasihat dari surat wal asri"
+  },
+  "log": [
+    {
+      "time": "2026-12-19T00:47:48.093Z",
+      "by": "pemilik",
+      "message": "Ide: sadar ga sih klo waktu itu sangat cepat, perasaan baru kemaren kita jadi…"
+    },
+    {
+      "time": "2026-12-19T00:47:48.094Z",
+      "by": "pemilik",
+      "message": "Ide dari pemilik; langsung ditulis"
+    },
+    {
+      "time": "2026-12-19T00:47:49.101Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-19T00:48:58.402Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    }
+  ],
+  "note": "Naskah siap diperiksa",
+  "script": {
+    "title": "Waktu Terasa Cepat: Renungan Surat Al-'Ashr",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Perasaan baru kemarin kita masih anak-anak, ya? Surat pendek ini untukmu.",
+        "onScreen": "Perasaan baru kemarin kita masih anak-anak…"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Sekarang, sudah dewasa. Hari, bulan, tahun, lewat begitu saja. Kita sering bilang, nanti saja. Taubatnya nanti, ngajinya nanti. Padahal, setiap hari yang berlalu, jatah umur kita ikut berkurang.",
+        "onScreen": "Waktu tidak menunggu kita siap."
+      },
+      {
+        "kind": "verse",
+        "narration": "Allah bersumpah, demi waktu. Sungguh, manusia benar-benar dalam kerugian. Kecuali orang yang beriman, dan beramal shalih, saling menasihati untuk kebenaran, dan saling menasihati untuk kesabaran.",
+        "onScreen": "Demi waktu, manusia dalam kerugian… kecuali mereka.",
+        "arabic": "وَالْعَصْرِ ۝ إِنَّ الْإِنْسَانَ لَفِي خُسْرٍ ۝ إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ",
+        "source": "QS. Al-'Ashr: 1–3"
+      },
+      {
+        "kind": "story",
+        "narration": "Imam Syafi'i pernah berkata, seandainya manusia mau merenungkan surat ini saja, itu sudah cukup bagi mereka.",
+        "onScreen": "Satu surat pendek, cukup untuk menata hidup.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-'Ashr"
+      },
+      {
+        "kind": "step",
+        "narration": "Malam ini, sebelum tidur, tanya dirimu. Hari ini, apa yang sudah kulakukan untuk Allah? Kalau belum ada, tidak apa, besok masih bisa dimulai. Satu kebaikan kecil pun, sangat berarti.",
+        "onScreen": "Sebelum tidur: hari ini, apa yang kulakukan untuk Allah?"
+      },
+      {
+        "kind": "cta",
+        "narration": "Mari kita isi sisa umur dengan yang Allah ridhai, selagi waktunya masih ada.",
+        "onScreen": "Isi sisa umur dengan yang Allah ridhai."
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Demi waktu. Sungguh, manusia benar-benar dalam kerugian, kecuali orang-orang yang beriman dan mengerjakan kebajikan serta saling menasihati untuk kebenaran dan saling menasihati untuk kesabaran.",
+        "source": "QS. Al-'Ashr: 1–3"
+      },
+      {
+        "text": "Imam Asy-Syafi'i berkata: seandainya manusia mau merenungkan surat ini, niscaya surat ini cukup bagi mereka.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-'Ashr"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Perasaan baru kemarin kita masih anak-anak…",
+        "body": "Sekarang sudah dewasa. Waktu secepat itu, ya?"
+      },
+      {
+        "kind": "body",
+        "title": "Tanpa terasa",
+        "body": "Hari, bulan, tahun lewat begitu saja. Kita sering bilang \"nanti saja\". Taubatnya nanti, ngajinya nanti. Padahal setiap hari yang berlalu, jatah umur kita ikut berkurang."
+      },
+      {
+        "kind": "body",
+        "title": "Waktu tidak menunggu kita siap.",
+        "body": "Ia terus berjalan, entah kita isi dengan kebaikan atau tidak."
+      },
+      {
+        "kind": "verse",
+        "title": "Allah bersumpah demi waktu",
+        "body": "Demi waktu. Sungguh, manusia dalam kerugian, kecuali yang beriman, beramal shalih, saling menasihati untuk kebenaran dan kesabaran.",
+        "arabic": "وَالْعَصْرِ ۝ إِنَّ الْإِنْسَانَ لَفِي خُسْرٍ ۝ إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ",
+        "source": "QS. Al-'Ashr: 1–3"
+      },
+      {
+        "kind": "body",
+        "title": "Empat hal agar tidak rugi",
+        "body": "1. Beriman kepada Allah\n2. Beramal shalih\n3. Saling menasihati dalam kebenaran\n4. Saling menasihati dalam kesabaran"
+      },
+      {
+        "kind": "body",
+        "title": "Cukup satu surat",
+        "body": "Imam Syafi'i berkata: seandainya manusia mau merenungkan surat ini, itu sudah cukup bagi mereka.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-'Ashr"
+      },
+      {
+        "kind": "body",
+        "title": "Langkah kecil malam ini",
+        "body": "Sebelum tidur, tanya dirimu: hari ini, apa yang sudah kulakukan untuk Allah? Kalau belum ada, besok masih bisa dimulai. Satu kebaikan kecil pun berarti."
+      },
+      {
+        "kind": "cta",
+        "body": "Mari kita isi sisa umur dengan yang Allah ridhai, selagi waktunya masih ada."
+      }
+    ],
+    "caption": "Perasaan baru kemarin kita main sepulang sekolah. Sekarang sudah sibuk dengan kerjaan, tanggung jawab, dan urusan yang tidak ada habisnya. Hari terasa panjang, tapi tahun lewat begitu cepat.\n\nDan diam-diam, setiap hari yang berlalu juga berarti jatah umur kita berkurang. Kita sering menunda: nanti taubatnya, nanti ngajinya, nanti berubahnya.\n\nAllah bersumpah demi waktu dalam QS. Al-'Ashr ayat 1–3: manusia benar-benar dalam kerugian, kecuali yang beriman, beramal shalih, serta saling menasihati dalam kebenaran dan kesabaran. Imam Syafi'i sampai berkata, seandainya manusia mau merenungkan surat ini, itu sudah cukup bagi mereka (Tafsir Ibnu Katsir).\n\nTidak perlu menunggu sempurna untuk memulai. Satu kebaikan kecil hari ini sudah sangat berarti. Semoga Allah memberkahi sisa umur kita, dan mari kita serahkan langkah-langkah kita kepada Allah.",
+    "hashtags": [
+      "suratalashr",
+      "demiwaktu",
+      "renunganislami",
+      "pengingatdiri",
+      "nasihatislam",
+      "muhasabahdiri",
+      "waktuitucepat",
+      "hijrah",
+      "muslimahindonesia",
+      "reminderislami",
+      "kajianislam",
+      "tafsiralquran",
+      "motivasiislami",
+      "islamindonesia"
+    ],
+    "shortTitle": "Baru Kemarin Masih Anak-anak? Renungan Surat Al-'Ashr tentang Waktu",
+    "voice": "male"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 7,
+    "notes": [
+      "Syariat aman: teks Arab dan makna QS. Al-'Ashr: 1–3 sudah benar dan sumbernya jelas. Ucapan Imam Syafi'i ('law tadabbara an-nāsu hādzihi as-sūrah lawasi'athum') memang dikutip Ibnu Katsir di tafsir surat Al-'Ashr, jadi sumbernya tepat. Narasi tidak berisi huruf Arab atau transliterasi, tidak ada visualisasi tokoh, dan tidak ada 'Dia' untuk Allah.",
+      "Beat 'story', teks layar: 'Satu surat pendek, cukup untuk menata hidup' sedikit menambah makna ucapan Imam Syafi'i. Sebaiknya lebih setia ke kutipannya, misalnya 'Satu surat ini pun sudah cukup.'",
+      "Beat 'hook': kalimat pertamanya kuat (7 kata, langsung terasa 'ini aku banget'). Tapi 'Surat pendek ini untukmu' terasa umum dan kurang memberi alasan untuk terus menonton. Saran: 'Perasaan baru kemarin kita masih anak-anak, ya? Allah bersumpah tentang ini.' atau '…Ada satu surat yang menjawabnya.'",
+      "Beat 'feeling': validasinya kurang. Narasi langsung berpindah ke 'kita sering bilang nanti saja', jadi terasa seperti teguran. Tambahkan satu kalimat sebelumnya, misalnya 'Wajar kalau kamu kaget sendiri, semua orang merasakannya.' Setelah itu baru masuk ke kebiasaan menunda.",
+      "Beat 'verse': pertimbangkan menambah satu kalimat penjelas yang sesuai tafsir masyhur, misalnya bahwa Allah menyebut empat hal agar kita tidak rugi. Isi ini sudah ada di slide 'Empat hal agar tidak rugi', jadi tinggal dibawa ke narasi supaya video dan carousel konsisten.",
+      "Durasi: total narasi sekitar 122 kata. Dengan kecepatan maksimal 1,4 kata per detik, durasinya sekitar 87 detik, sudah mepet batas 90 detik. Kalau menambah kalimat validasi, pangkas yang lain, misalnya 'Kalau belum ada, tidak apa' di beat 'step' cukup ditulis 'Belum ada? Besok masih bisa dimulai.'",
+      "Ajakan penutup sudah sesuai: lembut, mengajak kembali kepada Allah, dan tidak meminta simpan, kirim, like, atau follow. Caption juga bersih.",
+      "Suara pria cocok untuk renungan bernada tenang seperti ini. Carousel sudah lengkap dari cover sampai ajakan, dan teks layarnya bisa dibaca sekilas."
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "id": "journey-lelah-ingin-menyerah-actf",
-  "status": "needs_review",
+  "status": "ready",
   "created": "2026-12-16T10:19:11.331Z",
-  "updated": "2026-12-18T14:37:23.492Z",
+  "updated": "2026-12-18T14:43:22.274Z",
   "idea": {
     "theme": "lelah & ingin menyerah",
     "feeling": "capek banget, rasanya pengen berhenti aja dari semuanya. Bahkan sempat kepikiran 'andai aku nggak pernah ada'",
@@ -199,6 +199,26 @@
       "time": "2026-12-18T14:37:23.492Z",
       "by": "video-creator",
       "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-18T14:42:15.312Z",
+      "by": "pemilik",
+      "message": "Disetujui; tayang di YouTube 2026-12-20 11:00. Platform lain diposting manual kapan saja lalu dicentang"
+    },
+    {
+      "time": "2026-12-18T14:42:37.931Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-20T04:00:00.000Z: https://www.youtube.com/shorts/5GG3QKXWzF8"
+    },
+    {
+      "time": "2026-12-18T14:43:20.654Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (11 file)"
+    },
+    {
+      "time": "2026-12-18T14:43:22.274Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
     }
   ],
   "script": {
@@ -481,7 +501,6 @@
       ]
     }
   },
-  "note": "Reel & carousel siap ditonton",
   "carouselCaptions": {
     "instagram": {
       "caption": "Capek banget ingin menyerah? Di slide-slide ini ada kisah Maryam di pangkal pohon kurma, dan satu tugas kecil dari Allah untuk hari yang paling berat.\n\nBanyak dari kita mengira harus kuat dulu baru boleh dekat dengan Allah. Kisah ini menunjukkan sebaliknya. Saat Maryam berada di titik paling lelah, Allah tidak menunggunya kuat. Allah hanya memintanya bergerak sedikit (QS. Maryam: 25). Baca juga slide 7 pelan-pelan, karena di sana ada batas penting yang Rasulullah ﷺ ajarkan (HR. Bukhari no. 5671, Muslim no. 2680).\n\nKalau pikiran \"andai aku nggak pernah ada\" terus datang, tolong jangan dipendam sendiri. Ceritakan ke orang yang kamu percaya, atau hubungi 119 ekstensi 8 (layanan kesehatan jiwa Kemenkes). 🌿\n\nDari slide 8, goyangan kecil mana yang paling mungkin kamu lakukan hari ini?",
@@ -525,5 +544,37 @@
         "hasbiyallah"
       ]
     }
+  },
+  "scheduledFor": "2026-12-20T11:00",
+  "posted": {
+    "youtube": {
+      "at": "2026-12-18T14:42:37.931Z",
+      "url": "https://www.youtube.com/shorts/5GG3QKXWzF8"
+    }
+  },
+  "drive": {
+    "folderId": "1UVX12xOn-q27jhaeNTfEGxDff_WxW-9y",
+    "url": "https://drive.google.com/drive/folders/1UVX12xOn-q27jhaeNTfEGxDff_WxW-9y",
+    "uploadedAt": "2026-12-18T14:43:20.654Z",
+    "files": {
+      "reel.mp4": "1f0FhyOGDuNOfeA9ir6e02AfiTl84KzyO",
+      "slide-01.jpg": "1xVWJTkJGfqKbg7098aqEeAcF6gGVEoUk",
+      "slide-02.jpg": "1VJfBmQQeuhHN8tMEbtdWF7EgQIeBoXzw",
+      "slide-03.jpg": "1oI1ljJAxkKi3D54uhv8YoeBEwxr0had9",
+      "slide-04.jpg": "1H8aNMlrvlhJV3BlR7e7BOGShLAqZGF6A",
+      "slide-05.jpg": "1hIXznqyAWeVQeMXlOX8TykqbWfJvP2-A",
+      "slide-06.jpg": "1tGFhmMRHg-hQqcAKSboHaMpfGtP6sTRi",
+      "slide-07.jpg": "1GZiiB4EkQlGX7ABXm3NrlJ1chudqCfjy",
+      "slide-08.jpg": "1LMLt5VeG0k2yKgQHi6flhl84uPfxszDe",
+      "slide-09.jpg": "1-_QtClN0kkzpkyRgHGWeuR-mLv4GLkNe",
+      "caption.txt": "1DiW2aXVP5WEkM0WI9PL_VTrFuIONTMhr"
+    }
+  },
+  "calendar": {
+    "events": {
+      "reel": "q1rrd1uroq4g21jle0e77g75r4",
+      "carousel": "aomuotdigditg52eouj7uf6j6k"
+    },
+    "syncedAt": "2026-12-18T14:43:22.274Z"
   }
 }

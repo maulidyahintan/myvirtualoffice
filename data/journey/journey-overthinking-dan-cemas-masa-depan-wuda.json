@@ -2,7 +2,7 @@
   "id": "journey-overthinking-dan-cemas-masa-depan-wuda",
   "status": "posted",
   "created": "2026-12-16T13:52:37.822Z",
-  "updated": "2026-12-17T11:05:19.388Z",
+  "updated": "2026-12-18T15:00:02.057Z",
   "idea": {
     "theme": "overthinking dan cemas masa depan",
     "feeling": "tiap malam berfikir bagaimana cara mendapatkan uang, bagaimana masa depan keluarga, bagaimana caranya mendapatkan ini itu banyak sekali pikiran dunia",
@@ -159,6 +159,16 @@
       "time": "2026-12-17T11:05:19.388Z",
       "by": "pemilik",
       "message": "Sudah diupload: instagram, tiktok, youtube, facebook, threads"
+    },
+    {
+      "time": "2026-12-18T14:43:36.316Z",
+      "by": "pemilik",
+      "message": "Sudah diupload: reel instagram, tiktok, youtube, facebook; carousel instagram, facebook, tiktok, threads, youtube"
+    },
+    {
+      "time": "2026-12-18T15:00:02.057Z",
+      "by": "pemilik",
+      "message": "Sudah diupload: reel instagram, tiktok, youtube, facebook; carousel instagram, facebook, tiktok, threads, youtube"
     }
   ],
   "script": {
@@ -337,9 +347,6 @@
     },
     "facebook": {
       "at": "2026-12-17T11:05:19.387Z"
-    },
-    "threads": {
-      "at": "2026-12-17T11:05:19.387Z"
     }
   },
   "drive": {
@@ -356,6 +363,23 @@
       "slide-06.jpg": "1IIvkw1ZE0orOaRrT3_6UavWWngXNnYdv",
       "slide-07.jpg": "1VuzOjYrhY3CrDhciJEX-Tk9m9lda18os",
       "caption.txt": "164egpMRZc-y01HmFV1rU9VnHz_fePQ7V"
+    }
+  },
+  "carouselPosted": {
+    "instagram": {
+      "at": "2026-12-18T14:43:36.316Z"
+    },
+    "facebook": {
+      "at": "2026-12-18T14:43:36.316Z"
+    },
+    "tiktok": {
+      "at": "2026-12-18T14:43:36.316Z"
+    },
+    "threads": {
+      "at": "2026-12-18T14:43:36.316Z"
+    },
+    "youtube": {
+      "at": "2026-12-18T14:43:36.316Z"
     }
   }
 }
