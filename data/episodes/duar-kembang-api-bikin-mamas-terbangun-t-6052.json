@@ -1,0 +1,233 @@
+{
+  "id": "duar-kembang-api-bikin-mamas-terbangun-t-6052",
+  "created": "2026-12-18T06:14:07.728Z",
+  "modified": "2026-12-18T06:59:23.255Z",
+  "status": "needs_script_approval",
+  "idea": {
+    "title": "Duar! Kembang Api Bikin Mamas Terbangun Tengah Malam! Ibu Ajak Ingat Malam Itu untuk Istirahat",
+    "series": "kisah-sebelum-tidur",
+    "age": "4-6",
+    "moralMessage": "Suara keras di luar tidak perlu ditakuti. Allah menjadikan malam sebagai waktu istirahat (QS An-Naba 9–10). Jadi kita tenangkan hati, baca doa tidur 'Bismika Allahumma ahya wa amut' (HR. Bukhari no. 6324), lalu tidur lagi dengan tenang.",
+    "format": "standard",
+    "reason": "Berangkat dari rasa takut yang nyata. Pola 'takut + menenangkan' adalah yang terkuat di channel: Takut Gelap 107%, Hujan Deras ditonton ulang 1.008%. Waktunya pas dengan malam 31 Desember, saat banyak balita terbangun karena kembang api. Cerita panjang yang menenangkan masih jarang dibuat (pesaing Kabi 11.822 views/hari). Supaya tidak bernasib seperti video standard yang 50–62% penontonnya pergi di adegan salam, video langsung dibuka dengan suara 'DUAR!' dan Mamas yang kaget, lalu misteri 'suara apa itu?' baru dijawab di jendela. Episode ini juga menjadi pintu ke seri hafalan An-Naba.",
+    "references": [
+      "QS An-Naba 78:9–10",
+      "HR. Bukhari no. 6324 (doa sebelum tidur)",
+      "https://www.youtube.com/watch?v=0SaQ0g8s_Po (Kabi: Jangan Takut! Ada Allah, 11.822 views/hari)",
+      "Statistik channel: Takut Gelap? Ingat Allah Tidak Pernah Tidur, 107% ditonton"
+    ]
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-12-18T06:14:07.728Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-18T06:55:32.481Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-18T06:55:37.060Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-18T06:56:44.104Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T06:56:44.869Z",
+      "by": "penulis",
+      "message": "Naskah 316 kata, kurang dari 350 kata — dikembangkan"
+    },
+    {
+      "time": "2026-12-18T06:56:44.869Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-18T06:57:36.255Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T06:57:36.807Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-18T06:58:13.808Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T06:58:14.352Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-2"
+    },
+    {
+      "time": "2026-12-18T06:58:50.423Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T06:58:50.971Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-18T06:59:22.848Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T06:59:23.255Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    }
+  ],
+  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "script": {
+    "title": "Duar! Suara Apa Tengah Malam? Mamas Belajar Malam untuk Istirahat",
+    "summary": "Tengah malam, suara DUAR membangunkan Mamas, dan Mochi tidak ada di kasurnya. Saat suara itu datang lagi, Mamas bersembunyi di bawah selimut sampai bantalnya jatuh. Ia merasakan sesuatu yang hangat dan berbulu di dekat kakinya, tapi terlalu takut untuk melihat. Ibu mengajaknya melihat dari jendela. Ternyata suara itu kembang api tahun baru yang jauh dan kecil di langit. Dada Mamas masih berdebar, dan ia ingin menyalakan semua lampu lalu bermain sampai pagi. Ibu mengingatkan bahwa Allah menjadikan malam untuk istirahat (QS An-Naba 9–10). Mamas membaca ayatnya, lalu membaca doa sebelum tidur (HR. Bukhari no. 6324). Ibu berpesan: kalau nanti ada suara petir atau motor lewat, ingatlah Allah selalu menjaga kita. Mamas pun tenang. Di akhir cerita terungkap bahwa Mochi juga takut dan bersembunyi di ujung selimut. Mochi meregangkan badan, menggesek-gesekkan kepalanya ke jempol kaki Mamas, lalu tidur meringkuk.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "DUAR! DUAR! Mamas terlonjak bangun di tengah malam.",
+        "visualDirection": "bedroom-night: Mamas tiba-tiba duduk tegak di kasurnya, kamar gelap dengan lampu tidur kecil, ada kilatan cahaya lembut dan lambat di jendela (efek suara DUAR pelan dan teredam, tidak mengagetkan)."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ibu! Ibu! Suara apa itu? Mamas takut! Eh, Mochi juga tidak ada di kasur. Mochi ke mana, ya?",
+        "visualDirection": "bedroom-night: Mamas memeluk bantal sambil menoleh ke kasur kecil Mochi yang kosong di sudut kamar."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Ibu di sini, Mas. Ibu peluk, ya. Coba tarik napas pelan-pelan. Hirup... buang... Adik-adik juga ikut, yuk. Hirup... buang...",
+        "visualDirection": "bedroom-night: Ibu masuk ke kamar, duduk di tepi kasur, memeluk Mamas dengan hangat sambil menarik napas pelan bersama."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "DUAR! Suaranya datang lagi. Mamas langsung bersembunyi di bawah selimut. Telinganya ditutup rapat-rapat. Bantal Mamas sampai jatuh ke lantai. Bluk! Suaranya tetap terdengar. Di bawah selimut gelap dan panas. Ada yang hangat dan berbulu di dekat kaki. Tapi Mamas terlalu takut untuk melihat. Mamas malah makin gemetar.",
+        "visualDirection": "bedroom-night: gundukan selimut yang gemetar di atas kasur, gundukan kecil lain diam di ujung dekat kaki, bantal tergeletak di lantai, Ibu duduk di sampingnya dengan sabar (efek suara DUAR pelan dan teredam)."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Mas, bersembunyi tidak membuat takutnya hilang. Yuk, kita lihat dari jendela. Kita cari tahu suara apa itu.",
+        "visualDirection": "bedroom-night: Ibu membuka sedikit selimut dan mengulurkan tangan, Mamas mengintip pelan dari balik selimut."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Wah! Ada bunga cahaya di langit! Merah, hijau, kuning! Kok tidak seram, ya? Malah cantik! Itu kembang api, ya, Bu? Kenapa dinyalakan malam-malam?",
+        "visualDirection": "bedroom-night: Mamas dan Ibu berdiri di dekat jendela, kembang api kecil berwarna lembut mekar perlahan jauh di langit malam, tanpa kedip cepat."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Malam ini malam pergantian tahun, Mas. Banyak orang menyalakan kembang api. Suaranya keras, tapi letaknya jauh sekali. Kembang api itu tidak akan masuk ke kamar kita. Lihat, dari sini kembang apinya kecil sekali. Sebesar kancing baju Mamas.",
+        "visualDirection": "bedroom-night: Ibu menunjuk ke arah langit yang jauh, Mamas mengangguk pelan sambil memegang ujung abaya Ibu."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Tapi dada Mamas masih dug-dug-dug, Bu. Mamas tidak bisa tidur lagi. Boleh Mamas nyalakan semua lampu, lalu main mobil-mobilan sampai pagi?",
+        "visualDirection": "bedroom-night: Mamas kembali duduk di kasur sambil memegang dadanya dan melirik kotak mainan, Ibu duduk di sebelahnya."
+      },
+      {
+        "type": "question",
+        "speaker": "narrator",
+        "narration": "Adik-adik, apa yang bisa Mamas lakukan? Supaya hatinya tenang dan bisa tidur lagi? Coba pikirkan dulu, ya.",
+        "visualDirection": "bedroom-night: Mamas dan Ibu duduk diam di kasur, suasana tenang, ada jeda untuk penonton berpikir."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Hihi, kalau main sampai pagi, besok Mamas lemas. Nanti mengantuk waktu main bola sama Ali. Mas, Allah sudah menjadikan malam untuk kita beristirahat. Ayatnya ada di surat An-Naba. Mamas sudah hafal, kan? Coba baca, ya.",
+        "visualDirection": "bedroom-night: Ibu memiringkan kepala dengan lembut sambil merapikan peci rajut biru Mamas."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Wa ja'alnā naumakum subātā. Wa ja'alnal laila libāsā.",
+        "visualDirection": "bedroom-night: Mamas duduk bersila di kasur sambil membaca dengan suara pelan, cahaya lampu tidur yang hangat."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Pintar! Artinya, Allah menjadikan tidur kita untuk istirahat, dan malam sebagai pakaian. Malam menyelimuti kita seperti selimut hangat. Biarpun di luar ramai, kita tetap istirahat. Sekarang berbaring miring ke kanan, lalu baca doa tidur. Yuk, adik-adik juga ikut Mamas, ya!",
+        "visualDirection": "bedroom-night: Ibu menyelimuti Mamas yang berbaring miring ke kanan, mengajak penonton ikut berdoa."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Bismika Allāhumma amūtu wa aḥyā.",
+        "visualDirection": "bedroom-night: Mamas berbaring tenang miring ke kanan sambil memeluk guling dan berdoa pelan, Ibu duduk di sampingnya."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, dengan nama-Mu ya Allah, aku tidur dan aku bangun. Kita serahkan tidur kita kepada Allah. Allah yang menjaga kita sampai pagi. Nanti mungkin ada suara petir atau motor lewat. Mamas tinggal ingat: Allah selalu menjaga kita.",
+        "visualDirection": "bedroom-night: Ibu mengusap kepala Mamas, kamar tampak tenang dan hangat."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "DUAR! Kembang api terdengar lagi. Tapi kali ini Mamas tidak kaget. Tiba-tiba, selimut di dekat kaki Mamas bergerak-gerak. Mamas mengangkat selimutnya, dan muncullah Mochi! Ternyata dari tadi Mochi bersembunyi di situ. Rupanya Mochi juga takut kembang api! Mochi meregangkan badan panjang sekali, ekornya mengibas-ngibas. Lalu Mochi menggesek-gesekkan kepalanya ke jempol kaki Mamas. Hihi, geli! Mochi pun meringkuk lagi di kaki Mamas.",
+        "visualDirection": "bedroom-night: gundukan kecil di ujung selimut bergerak, Mochi si kucing oranye menyembul keluar, meregangkan badan panjang dengan ekor mengibas, menggesekkan kepala ke jempol kaki Mamas, lalu tidur bergelung di kakinya (efek suara DUAR pelan dan teredam)."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Adik-adik, kalau ada suara keras di malam hari, jangan takut, ya. Panggil Ibu atau Ayah, tarik napas pelan-pelan. Ingat, malam itu untuk istirahat. Baca doa, lalu tidur lagi dengan tenang. Selamat tidur, adik-adik. Wassalamu'alaikum!",
+        "visualDirection": "bedroom-night: Mamas dan Mochi tidur pulas di bawah selimut, cahaya kembang api samar dan lambat jauh di luar jendela, Ibu mematikan lampu besar."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "وَجَعَلْنَا نَوْمَكُمْ سُبَاتًا ۝ وَجَعَلْنَا اللَّيْلَ لِبَاسًا",
+        "latin": "Wa ja'alnā naumakum subātā. Wa ja'alnal laila libāsā.",
+        "translation": "Dan Kami menjadikan tidurmu untuk istirahat, dan Kami menjadikan malam sebagai pakaian.",
+        "source": "QS An-Naba' 78:9–10"
+      },
+      {
+        "type": "doa",
+        "arabicText": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+        "latin": "Bismika Allāhumma amūtu wa aḥyā.",
+        "translation": "Dengan nama-Mu ya Allah, aku mati (tidur) dan aku hidup (bangun).",
+        "source": "HR. Bukhari no. 6324, dari Hudzaifah radhiyallahu 'anhu"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 9,
+    "notes": [
+      "Lolos. Panjang 429 kata, masih dalam batas. Alurnya mengalir: kaget → sembunyi → melihat dari jendela → ayat → doa → tenang → Mochi ketemu. Tidak ada scene yang bertele-tele.",
+      "Pengikat cerita sudah kuat. Pertanyaan 'Mochi ke mana?' di scene 2 baru terjawab di scene 15. Petunjuknya ditanam dengan rapi di scene 4. Perasaan Mamas jelas berubah, dari takut lalu berdebar sampai tenang.",
+      "Pemisahan bacaan sudah benar. Ayat An-Naba ada di scene 11 dan doa di scene 13. Keduanya berdiri sendiri, hanya bacaan latin, dan dibacakan oleh mamas. Lafaz hadits juga tidak dibacakan.",
+      "Opsional (scene 1): kalimat pertama sudah langsung kejadian, bagus. Pertimbangkan memindahkan 'Assalamu'alaikum, adik-adik!' ke awal scene 3 di dialog Ibu, atau ke scene narator berikutnya. Dengan begitu suasana tegang di detik pertama tidak langsung terpotong salam.",
+      "Opsional (scene 14): arti doa 'aku tidur dan aku bangun' sudah tepat untuk anak 4–6 tahun. Supaya selaras dengan kolom evidences, Ibu bisa menambahkan satu kalimat pendek, misalnya 'Tidur itu seperti mati kecil, bangun seperti hidup lagi.' Boleh juga dibiarkan seperti sekarang.",
+      "Opsional (scene 7): kalimat 'Malam ini malam pergantian tahun… banyak orang menyalakan kembang api' sudah netral. Biarkan tetap deskriptif dan jangan ditambah ajakan merayakan, supaya tidak masuk wilayah khilafiyah.",
+      "Opsional (scene 10): 'Hihi' dari Ibu bisa diganti senyum lembut di visual, misalnya 'Ibu tersenyum'. Tujuannya supaya Ibu tidak terkesan menertawakan permintaan Mamas yang sedang takut.",
+      "Catatan produksi: pastikan efek suara DUAR di scene 1, 4, dan 15 benar-benar pelan dan teredam. Kilatan kembang api juga harus lambat, tanpa kedipan cepat, sesuai aturan visual konten anak."
+    ],
+    "humanCheck": [
+      "Dalil 1: QS An-Naba' 78:9–10, teks Arab: 'وَجَعَلْنَا نَوْمَكُمْ سُبَاتًا ۝ وَجَعَلْنَا اللَّيْلَ لِبَاسًا', latin: 'Wa ja'alnā naumakum subātā. Wa ja'alnal laila libāsā.', terjemahan: 'Dan Kami menjadikan tidurmu untuk istirahat, dan Kami menjadikan malam sebagai pakaian.' Cocokkan dengan mushaf dan terjemah Kemenag.",
+      "Dalil 2: doa sebelum tidur 'بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا' (Bismika Allāhumma amūtu wa aḥyā), sumbernya HR. Bukhari no. 6324 dari Hudzaifah radhiyallahu 'anhu. Hadits dan lafaznya masyhur. Tapi saya tidak 100% yakin nomor 6324 memuat urutan lafaz persis 'Bismika Allāhumma'. Riwayat Hudzaifah lain di Shahih Bukhari, misalnya no. 6312 dan 6314, ada yang memakai urutan 'Allāhumma bismika'. Mohon cek nomor dan urutan lafaznya di Shahih Bukhari.",
+      "Penjelasan Ibu di scene 12 bahwa 'libāsā' berarti malam menyelimuti seperti selimut hangat adalah perumpamaan, bukan tafsir harfiah. Mohon pastikan perumpamaan ini bisa diterima dan sejalan dengan makna tafsir (malam menutupi seperti pakaian).",
+      "Anjuran berbaring miring ke kanan di scene 12 dan 13 tidak diberi dalil di naskah. Ini sunnah yang masyhur (hadits al-Bara' bin 'Azib, HR. Bukhari dan Muslim). Karena tidak diklaim sebagai dalil, aman. Tetap konfirmasi bahwa ini tidak perlu dicantumkan di evidences.",
+      "Konteks malam tahun baru dan kembang api di scene 7: pastikan pemilik channel nyaman dengan penyebutan netral ini. Waktu tayangnya juga perlu dipertimbangkan (menjelang 31 Desember)."
+    ]
+  }
+}

@@ -26,15 +26,29 @@ const TikTokIcon = () => (
   </svg>
 );
 
+const ThreadsIcon = () => (
+  <svg width={ICON_SIZE} height={ICON_SIZE} viewBox="0 0 24 24" aria-hidden>
+    <rect x={1} y={1} width={22} height={22} rx={6} fill="#000000" />
+    <path
+      d="M15.6 11.4c-.3-2-1.6-3-3.6-3-1.7 0-2.9.8-3.4 2.1M16.3 11.8c1.6.9 2.3 2.4 1.8 4.1-.7 2.3-3 3.6-6 3.6-3.8 0-6.1-2.7-6.1-7.5S8.3 4.5 12 4.5c3.1 0 5.2 1.5 6 4.2M15.6 12.3c0 2.6-1.3 4-3.3 4-1.4 0-2.4-.8-2.4-2 0-1.4 1.3-2.2 3.3-2.2.9 0 1.7.1 2.4.2Z"
+      fill="none"
+      stroke="#FFFFFF"
+      strokeWidth={1.7}
+      strokeLinecap="round"
+    />
+  </svg>
+);
+
 const ICONS: Record<JourneyPlatform, () => React.ReactElement> = {
   instagram: InstagramIcon,
   tiktok: TikTokIcon,
   youtube: YouTubeIcon,
   facebook: () => <FacebookIcon />,
+  threads: ThreadsIcon,
 };
 
-/** The four platform icons of a journey post: in colour where it is uploaded, faded where not yet. */
-export function JourneyPlatformIcons({ post }: { post: Pick<JourneyPost, 'posted'> }) {
+/** The platform icons of a journey post: in colour where it is uploaded, faded where not yet. */
+export function JourneyPlatformIcons({ post }: { post: Pick<JourneyPost, 'posted' | 'carouselPosted'> }) {
   const on = postedOn(post);
   return (
     <span className="platform-icons">

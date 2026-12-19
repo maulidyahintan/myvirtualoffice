@@ -17,18 +17,36 @@ export interface FacebookConnection {
   connectedAt: string;
 }
 
-const connectionFile = () => path.join(paths.secrets(), 'facebook.json');
+/** Which brand's social accounts: the children's channel or tasnie.journey, each connected separately. */
+export type SocialAccount = 'kids' | 'journey';
 
-export function facebookConnection(): FacebookConnection | undefined {
+/** File in data/secrets holding a brand's Page connection. */
+export function facebookConnectionFileName(account: SocialAccount): string {
+  return account === 'journey' ? 'facebook-journey.json' : 'facebook.json';
+}
+
+/** File in data/secrets holding a brand's YouTube login (one Google account may hold both channels). */
+export function youtubeTokenFileName(account: SocialAccount): string {
+  return account === 'journey' ? 'youtube-journey-token.json' : 'youtube-token.json';
+}
+
+/** Whether the brand's YouTube channel is logged in (npm run auth:youtube / auth:youtube-journey). */
+export function isYoutubeConnected(account: SocialAccount): boolean {
+  return fs.existsSync(path.join(paths.secrets(), youtubeTokenFileName(account)));
+}
+
+const connectionFile = (account: SocialAccount) => path.join(paths.secrets(), facebookConnectionFileName(account));
+
+export function facebookConnection(account: SocialAccount = 'kids'): FacebookConnection | undefined {
   try {
-    return JSON.parse(fs.readFileSync(connectionFile(), 'utf8')) as FacebookConnection;
+    return JSON.parse(fs.readFileSync(connectionFile(account), 'utf8')) as FacebookConnection;
   } catch {
     return undefined;
   }
 }
 
-export function disconnectFacebook() {
-  fs.rmSync(connectionFile(), { force: true });
+export function disconnectFacebook(account: SocialAccount = 'kids') {
+  fs.rmSync(connectionFile(account), { force: true });
 }
 
 /** GET/POST a Graph API URL and return its JSON, throwing Meta's own error message on failure. */
@@ -44,7 +62,7 @@ export async function graphFetch<T = Record<string, unknown>>(url: string, init?
  * take that Page's token from /me/accounts (a Page token from a long-lived user token never expires).
  * `page` is the Page id (or empty when the account manages a single Page).
  */
-export async function connectFacebook(opts: { appId: string; appSecret: string; userToken: string; page?: string }): Promise<FacebookConnection> {
+export async function connectFacebook(opts: { appId: string; appSecret: string; userToken: string; page?: string; account?: SocialAccount }): Promise<FacebookConnection> {
   const q = new URLSearchParams({
     grant_type: 'fb_exchange_token',
     client_id: opts.appId,
@@ -68,7 +86,7 @@ export async function connectFacebook(opts: { appId: string; appSecret: string; 
   if (page.tasks && !page.tasks.includes('CREATE_CONTENT')) throw new Error(`Akun ini tidak punya izin membuat konten di Page "${page.name}"`);
   const conn: FacebookConnection = { pageId: page.id, pageName: page.name, pageToken: page.access_token, connectedAt: new Date().toISOString() };
   ensureDir(paths.secrets());
-  writeJsonAtomic(connectionFile(), conn);
+  writeJsonAtomic(connectionFile(opts.account ?? 'kids'), conn);
   return conn;
 }
 

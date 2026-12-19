@@ -9,11 +9,13 @@ import {
   paths,
   setStatus,
   loadConfig,
+  maxVolumeDb,
+  SILENT_RECORDING_MAX_DB,
   sceneVoiceFilter,
   updateEpisode,
   type Episode,
 } from '@kantor/shared';
-import { processAudio } from '@/lib/ffmpeg';
+import { processAudio, volumeReport } from '@/lib/ffmpeg';
 import { runOfficeCommand } from '@/lib/runner';
 
 const TIPE: Record<string, string> = {
@@ -120,6 +122,12 @@ export async function POST(req: Request, ctx: { params: Promise<{ id: string }> 
     if (!Number.isInteger(i) || i < 0 || i >= jumlah) return Response.json({ error: 'Nomor adegan tidak valid' }, { status: 400 });
     const nama = `${id}-adegan-${i + 1}-${Date.now().toString(36)}${path.extname(files[0].name).toLowerCase()}`;
     fs.writeFileSync(path.join(dir, nama), Buffer.from(await files[0].arrayBuffer()));
+    // a silent take (the microphone gave nothing) must not replace a good one or an AI voice
+    const loudest = maxVolumeDb(await volumeReport(path.join(dir, nama)));
+    if (loudest !== undefined && loudest < SILENT_RECORDING_MAX_DB) {
+      fs.rmSync(path.join(dir, nama), { force: true });
+      return Response.json({ error: 'Rekamannya hening (mikrofon tidak menangkap suara). Cek mikrofon, lalu rekam ulang.' }, { status: 400 });
+    }
     updateEpisode(id, (e) => {
       const per = Array.from({ length: jumlah }, (_, k) => e.audioPerScene?.[k] ?? null);
       if (per[i]) fs.rmSync(path.join(pub, per[i]!), { force: true });

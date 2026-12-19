@@ -1,0 +1,399 @@
+{
+  "id": "journey-overthinking-cemas-masa-depan-qcuu",
+  "status": "ready",
+  "created": "2026-12-16T13:19:35.574Z",
+  "updated": "2026-12-19T11:04:04.312Z",
+  "idea": {
+    "theme": "overthinking & cemas masa depan",
+    "feeling": "aku capek sama pikiranku sendiri. Semua skenario buruk udah kubayangin. Rasanya kayak harus ngatur dan mikirin semuanya sendirian, padahal aku nggak sanggup",
+    "angle": "Overthinking itu sering lahir dari perasaan bahwa semuanya harus kita pegang sendiri. Rasulullah ﷺ mengajarkan doa untuk orang yang sedang dihimpit kesusahan (da'awat al-makrub). Isinya justru meminta: 'jangan serahkan aku kepada diriku sendiri, walau sekejap mata.' Sudut pandangnya menenangkan. Kamu memang tidak didesain untuk menanggung semua kemungkinan sendirian. Bahkan Nabi pun meminta agar tidak dibiarkan bersandar pada dirinya sendiri. Yang diminta pun bukan 'kabulkan rencanaku', tapi 'perbaikilah seluruh urusanku', yaitu menyerahkan hasil kepada Allah yang lebih tahu. Langkah kecil: setiap kali pikiran mulai berputar malam ini, berhenti sebentar, tarik napas, lalu baca doa ini sekali dengan pelan. CTA: 'Simpan doa ini untuk malam-malam ketika pikiranmu nggak mau diam.' Visual: langit malam, lampu kamar redup, teks doa Arab beserta artinya.",
+    "evidence": "Hadits dari Abu Bakrah radhiyallahu 'anhu: Rasulullah ﷺ bersabda, 'Doa orang yang sedang dalam kesusahan adalah: Allaahumma rahmataka arjuu, falaa takilnii ilaa nafsii tharfata 'ain, wa ashlih lii sya'nii kullahu, laa ilaaha illaa anta' (Ya Allah, rahmat-Mu yang aku harapkan, maka jangan Engkau serahkan aku kepada diriku sendiri walau sekejap mata, dan perbaikilah seluruh urusanku, tiada tuhan selain Engkau). HR. Abu Dawud no. 5090 (Kitab al-Adab), juga diriwayatkan Ahmad. Dinilai hasan oleh Syaikh Al-Albani dalam Shahih Sunan Abi Dawud. Catatan untuk penulis naskah: sebelum terbit, cocokkan kembali nomor hadits dan teks Arabnya dengan edisi Sunan Abi Dawud yang dipakai, karena penomoran bisa berbeda antar-cetakan."
+  },
+  "log": [
+    {
+      "time": "2026-12-16T13:19:35.574Z",
+      "by": "riset",
+      "message": "Ide: aku capek sama pikiranku sendiri. Semua skenario buruk udah kubayangin. Rasanya kayak harus ngatur dan mikirin semuanya sendirian, padahal aku nggak sanggup"
+    },
+    {
+      "time": "2026-12-18T08:32:56.478Z",
+      "by": "pemilik",
+      "message": "Ide dipilih; mulai ditulis"
+    },
+    {
+      "time": "2026-12-18T08:32:57.443Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-18T08:33:47.099Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-18T08:49:57.299Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui; mengisi suara AI"
+    },
+    {
+      "time": "2026-12-18T08:49:59.961Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-18T08:51:20.525Z",
+      "by": "pengisi-suara",
+      "message": "7 beat sudah bersuara"
+    },
+    {
+      "time": "2026-12-18T08:51:20.525Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-18T08:51:25.237Z",
+      "by": "animator",
+      "message": "Animasi doodle gagal, memakai reel sederhana: Agen journey-animator tidak mengembalikan JSON: You've hit your session limit · resets 6:10pm (Asia/Jakarta)"
+    },
+    {
+      "time": "2026-12-18T08:52:07.739Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-18T14:26:41.807Z",
+      "by": "journey-caption",
+      "message": "Caption ditulis: 9 dari 9 (kata kunci: doa saat overthinking)"
+    },
+    {
+      "time": "2026-12-18T14:42:26.861Z",
+      "by": "animator",
+      "message": "Animasi doodle 7 adegan ditulis (percobaan ke-1)"
+    },
+    {
+      "time": "2026-12-18T14:42:26.863Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-18T14:42:50.870Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-18T14:46:55.489Z",
+      "by": "pemilik",
+      "message": "Disetujui; tayang di YouTube 2026-12-21 11:00. Platform lain diposting manual kapan saja lalu dicentang"
+    },
+    {
+      "time": "2026-12-18T14:47:25.738Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-21T04:00:00.000Z: https://www.youtube.com/shorts/FH5EV2XU41Q"
+    },
+    {
+      "time": "2026-12-18T14:47:39.236Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (9 file)"
+    },
+    {
+      "time": "2026-12-18T14:47:40.381Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-19T10:48:52.307Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-19T10:49:17.150Z",
+      "by": "video-creator",
+      "message": "Reel & carousel dirender ulang; status tetap"
+    },
+    {
+      "time": "2026-12-19T10:50:14.363Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (9 file)"
+    },
+    {
+      "time": "2026-12-19T10:50:15.141Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-19T10:58:38.893Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-19T11:04:04.312Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    }
+  ],
+  "script": {
+    "title": "Overthinking & Cemas Masa Depan: Doa \"Jangan Serahkan Aku kepada Diriku Sendiri\" (HR. Abu Dawud 5090)",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Capek sama pikiranmu sendiri? Ada doa dari Rasulullah, untuk malam seperti ini.",
+        "onScreen": "Capek sama pikiranmu sendiri? Ini doanya."
+      },
+      {
+        "kind": "feeling",
+        "narration": "Semua skenario buruk, sudah kamu bayangkan. Rasanya semua harus kamu pikirkan sendirian. Itu melelahkan, dan itu manusiawi.",
+        "onScreen": "Semua skenario buruk sudah kamu bayangkan, sendirian."
+      },
+      {
+        "kind": "story",
+        "narration": "Rasulullah mengajarkan doa, untuk orang yang sedang dihimpit kesusahan. Isinya bukan, kabulkan rencanaku.",
+        "onScreen": "Doa Rasulullah ﷺ untuk hati yang sedang sesak"
+      },
+      {
+        "kind": "verse",
+        "narration": "Ya Allah, rahmat-Mu yang aku harapkan. Jangan serahkan aku kepada diriku sendiri, walau sekejap mata. Perbaikilah seluruh urusanku. Tiada tuhan selain Engkau.",
+        "onScreen": "Jangan serahkan aku kepada diriku sendiri, walau sekejap mata.",
+        "arabic": "اللَّهُمَّ رَحْمَتَكَ أَرْجُو، فَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ، وَأَصْلِحْ لِي شَأْنِي كُلَّهُ، لَا إِلَهَ إِلَّا أَنْتَ",
+        "source": "HR. Abu Dawud no. 5090, dihasankan Al-Albani"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Kamu memang tidak diciptakan, untuk memikul semua kemungkinan sendirian. Yang kamu minta, bukan semuanya sesuai rencana. Tapi Allah yang memperbaiki seluruh urusanmu.",
+        "onScreen": "Kamu tidak diciptakan untuk memikul semua kemungkinan sendirian."
+      },
+      {
+        "kind": "step",
+        "narration": "Malam ini, setiap kali pikiranmu mulai berputar, berhenti sebentar. Tarik napas. Lalu baca doa ini sekali, pelan-pelan.",
+        "onScreen": "Pikiran mulai berputar? Berhenti, tarik napas, baca doa ini."
+      },
+      {
+        "kind": "cta",
+        "narration": "Mari kita serahkan seluruh urusan kepada Allah, agar hati lebih tenang.",
+        "onScreen": "Serahkan seluruh urusanmu kepada Allah."
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Dari Abu Bakrah radhiyallahu 'anhu, Rasulullah ﷺ bersabda: \"Doa orang yang sedang dalam kesusahan: Allahumma rahmataka arju, fa la takilni ila nafsi tharfata 'ain, wa ashlih li sya'ni kullahu, la ilaha illa anta (Ya Allah, rahmat-Mu yang aku harapkan, maka jangan Engkau serahkan aku kepada diriku sendiri walau sekejap mata, dan perbaikilah seluruh urusanku, tiada tuhan selain Engkau).\" Dinilai hasan oleh Syaikh Al-Albani dalam Shahih Sunan Abi Dawud. Catatan: cocokkan lagi nomor hadits dan teks Arab dengan edisi Sunan Abi Dawud yang dipakai sebelum terbit.",
+        "source": "HR. Abu Dawud no. 5090 (Kitab al-Adab); juga diriwayatkan Ahmad"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Capek sama pikiranmu sendiri?",
+        "body": "Ada doa dari Rasulullah ﷺ untuk malam-malam ketika pikiranmu nggak mau diam."
+      },
+      {
+        "kind": "body",
+        "title": "Kalau ini kamu…",
+        "body": "Semua skenario buruk sudah kamu bayangkan. Rasanya semua harus kamu atur dan pikirkan sendirian. Itu melelahkan, dan itu manusiawi."
+      },
+      {
+        "kind": "body",
+        "title": "Doa untuk hati yang sesak",
+        "body": "Rasulullah ﷺ mengajarkan doa khusus untuk orang yang sedang dihimpit kesusahan. Isinya bukan \"kabulkan rencanaku\", tapi menyerahkan seluruh urusan kepada Allah."
+      },
+      {
+        "kind": "verse",
+        "title": "Doa orang yang dalam kesusahan",
+        "body": "\"Ya Allah, rahmat-Mu yang aku harapkan. Jangan serahkan aku kepada diriku sendiri walau sekejap mata. Perbaikilah seluruh urusanku. Tiada tuhan selain Engkau.\"",
+        "arabic": "اللَّهُمَّ رَحْمَتَكَ أَرْجُو، فَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ، وَأَصْلِحْ لِي شَأْنِي كُلَّهُ، لَا إِلَهَ إِلَّا أَنْتَ",
+        "source": "HR. Abu Dawud no. 5090, dihasankan Al-Albani"
+      },
+      {
+        "kind": "body",
+        "title": "Pelan-pelan, ya",
+        "body": "Kamu tidak diciptakan untuk memikul semua kemungkinan sendirian. Yang kamu minta bukan semuanya sesuai rencanamu, tapi Allah yang memperbaiki seluruh urusanmu."
+      },
+      {
+        "kind": "body",
+        "title": "Langkah kecil malam ini",
+        "body": "Setiap kali pikiranmu mulai berputar: berhenti sebentar, tarik napas, lalu baca doa ini sekali dengan pelan."
+      },
+      {
+        "kind": "cta",
+        "body": "Mari kita serahkan seluruh urusan kepada Allah, agar hati lebih tenang."
+      }
+    ],
+    "caption": "Ada malam-malam ketika pikiran nggak mau diam. Semua kemungkinan buruk sudah terbayang, dan rasanya semuanya harus kita pegang sendirian.\n\nRasulullah ﷺ mengajarkan doa untuk orang yang sedang dihimpit kesusahan: \"Ya Allah, rahmat-Mu yang aku harapkan, maka jangan Engkau serahkan aku kepada diriku sendiri walau sekejap mata, dan perbaikilah seluruh urusanku, tiada tuhan selain Engkau.\" (HR. Abu Dawud no. 5090, dihasankan Syaikh Al-Albani).\n\nDoa ini nggak meminta supaya semua berjalan sesuai rencana kita. Doa ini meminta supaya Allah sendiri yang memperbaiki seluruh urusan kita. Kamu memang tidak diciptakan untuk menanggung semuanya sendirian.\n\nMalam ini, kalau pikiranmu mulai berputar lagi, berhenti sebentar, tarik napas, dan baca doa ini pelan-pelan. Mari kita serahkan seluruh urusan kepada Allah, agar hati lebih tenang.",
+    "hashtags": [
+      "overthinking",
+      "cemas",
+      "kecemasan",
+      "doaharian",
+      "doakesusahan",
+      "doamustajab",
+      "tawakal",
+      "renunganislami",
+      "pengingatdiri",
+      "muslimah",
+      "hijrah",
+      "haditsnabi",
+      "healingislami",
+      "quotesislami",
+      "tasniejourney"
+    ],
+    "shortTitle": "Capek Overthinking? Doa Rasulullah Saat Hati Sesak & Cemas Masa Depan",
+    "voice": "female"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "Dalil sudah benar: doa al-makrub dari Abu Bakrah ada di Sunan Abu Dawud no. 5090 (Kitab al-Adab, penomoran umum) dan juga diriwayatkan Ahmad. Syaikh Al-Albani menilainya hasan. Teks Arab dan artinya sudah sesuai. Narasi tidak memuat huruf Arab maupun transliterasi. Tidak ada visual yang menggambarkan Nabi.",
+      "Bagian evidences: kalimat 'Catatan: cocokkan lagi nomor hadits…' adalah catatan internal. Hapus sebelum terbit supaya tidak ikut tampil di mana pun. Nomor 5090 sudah cocok dengan penomoran yang umum dipakai.",
+      "Hashtag #doamustajab sebaiknya dihapus. Hadits ini tidak menyebut keutamaan 'mustajab' secara khusus, jadi tagar itu bisa terbaca sebagai klaim keutamaan tanpa dalil. Ganti dengan #doanabi atau #dzikirpagipetang.",
+      "Beat 3 (story): kalimat 'Isinya bukan, kabulkan rencanaku.' menggantung, dan koma setelah 'bukan' bisa membuat jeda suara AI terdengar janggal. Saran: 'Isinya bukan meminta rencanaku dikabulkan. Isinya justru begini.' Dengan begitu kalimat ini mengalir ke beat doa.",
+      "Beat 5 (feeling): susunan 'Yang kamu minta, bukan semuanya sesuai rencana. Tapi Allah yang memperbaiki seluruh urusanmu.' kurang rapi. Saran: 'Yang kamu minta bukan agar semuanya sesuai rencanamu. Tapi agar Allah memperbaiki seluruh urusanmu.' Sesuaikan juga kalimat yang sama di slide 'Pelan-pelan, ya' dan di caption.",
+      "Kekuatan: hook singkat (kalimat pertama 5 kata, total sekitar 13 kata), langsung menyebut perasaan penonton, dan memberi alasan untuk terus menonton. Alurnya sudah lengkap: hook → validasi → satu doa → langkah kecil → ajakan bertawakal. CTA sudah sesuai pedoman karena tidak meminta simpan atau kirim, padahal ide awalnya meminta 'simpan doa ini'. Kalimat 'Kamu tidak diciptakan untuk memikul semua kemungkinan sendirian' layak di-screenshot. Suara female cocok dengan materinya."
+    ]
+  },
+  "audio": [
+    "suara-1-mxsqzhlk.wav",
+    "suara-2-mxsqznrh.wav",
+    "suara-3-mxsqzt8v.wav",
+    "suara-4-mxsr00k4.wav",
+    "suara-5-mxsr0tnn.wav",
+    "suara-6-mxsr0zo4.wav",
+    "suara-7-mxsr1364.wav"
+  ],
+  "audioSeconds": [
+    7.2,
+    12.48,
+    9.88,
+    15.84,
+    14.84,
+    12.84,
+    5.84
+  ],
+  "voiceModel": "gemini-3.1-flash-tts-preview",
+  "files": {
+    "reel": "reel.mp4",
+    "slides": [
+      "slide-01.jpg",
+      "slide-02.jpg",
+      "slide-03.jpg",
+      "slide-04.jpg",
+      "slide-05.jpg",
+      "slide-06.jpg",
+      "slide-07.jpg"
+    ],
+    "carouselZip": "carousel.zip"
+  },
+  "captions": {
+    "instagram": {
+      "caption": "Pikiranmu nggak berhenti muter, padahal badan sudah capek banget?\n\nKalau kamu sedang mencari doa saat overthinking, Rasulullah ﷺ sudah mengajarkannya. Semua skenario buruk sudah kamu bayangkan, dan rasanya semuanya harus kamu pikirkan sendirian. Itu melelahkan, dan itu manusiawi.\n\nDoanya bukan \"kabulkan rencanaku\". Isinya: \"Ya Allah, rahmat-Mu yang aku harapkan. Jangan serahkan aku kepada diriku sendiri walau sekejap mata. Perbaikilah seluruh urusanku. Tiada tuhan selain Engkau.\" (HR. Abu Dawud no. 5090, dihasankan Al-Albani)\n\nMalam ini, setiap kali pikiranmu mulai berputar, berhenti sebentar. Tarik napas, lalu baca doa ini sekali, pelan-pelan 🤍\n\nYang paling sering bikin kamu overthinking: soal masa depan, soal orang lain, atau soal dirimu sendiri?",
+      "hashtags": [
+        "overthinking",
+        "doaharian",
+        "tawakal",
+        "pengingatdiri",
+        "muslimah"
+      ]
+    },
+    "tiktok": {
+      "caption": "Doa saat overthinking dan cemas masa depan, diajarkan langsung oleh Rasulullah ﷺ (HR. Abu Dawud no. 5090). Isinya bukan minta semua sesuai rencana, tapi minta Allah yang memperbaiki seluruh urusanmu. Kamu biasanya overthinking jam berapa?",
+      "hashtags": [
+        "overthinking",
+        "doaoverthinking",
+        "cemas",
+        "renunganislam"
+      ]
+    },
+    "youtube": {
+      "caption": "Doa saat overthinking dan cemas masa depan ini diajarkan Rasulullah ﷺ untuk orang yang sedang dihimpit kesusahan. Isinya: jangan serahkan aku kepada diriku sendiri walau sekejap mata, dan perbaikilah seluruh urusanku. Cocok dibaca setiap kali pikiran mulai berputar dan hati terasa gelisah.\n\nSumber: HR. Abu Dawud no. 5090, dihasankan Syaikh Al-Albani.",
+      "hashtags": [
+        "overthinking",
+        "doaharian",
+        "tawakal"
+      ],
+      "title": "Doa saat overthinking: diajarkan Rasulullah ﷺ"
+    },
+    "facebook": {
+      "caption": "Ada malam-malam ketika mata sudah terpejam, tapi pikiran justru makin ramai. Kalau kamu sedang mencari doa saat overthinking, doa ini untukmu. Semua kemungkinan buruk sudah terbayang, dan rasanya semua harus kita pegang sendirian.\n\nRasulullah ﷺ mengajarkan doa untuk orang yang sedang dalam kesusahan: \"Ya Allah, rahmat-Mu yang aku harapkan. Jangan serahkan aku kepada diriku sendiri walau sekejap mata. Perbaikilah seluruh urusanku. Tiada tuhan selain Engkau.\" (HR. Abu Dawud no. 5090, dihasankan Al-Albani). Kita tidak meminta semua berjalan sesuai rencana. Kita meminta Allah sendiri yang memperbaiki seluruh urusan kita.\n\nSemoga Allah menenangkan hati kita, dan tidak menyerahkan kita kepada diri kita sendiri walau sekejap mata. Aamiin 🤲",
+      "hashtags": [
+        "doaharian",
+        "overthinking",
+        "pengingatdiri"
+      ]
+    }
+  },
+  "carouselCaptions": {
+    "instagram": {
+      "caption": "1 doa saat overthinking yang diajarkan Rasulullah ﷺ, plus langkah kecil untuk malam ini.\n\nSlide-slide ini untuk kamu yang capek sama pikiran sendiri. Bacanya pelan-pelan saja, nggak perlu buru-buru. Doanya pendek, tapi isinya menyerahkan seluruh urusan kepada Allah (HR. Abu Dawud no. 5090).\n\nGeser sampai slide terakhir, lalu kembali ke slide doanya setiap kali pikiranmu mulai berputar lagi 🌙\n\nSetelah baca, kamu lebih merasa \"ini aku banget\" di slide berapa?",
+      "hashtags": [
+        "overthinking",
+        "cemas",
+        "tawakal",
+        "muhasabahdiri",
+        "muslimah"
+      ]
+    },
+    "facebook": {
+      "caption": "Catatan kecil untuk kamu yang sedang cemas memikirkan masa depan. Ini doa saat overthinking yang diajarkan Rasulullah ﷺ untuk orang yang sedang dihimpit kesusahan.\n\nYang membuat doa ini menenangkan: isinya bukan \"kabulkan rencanaku\". Kita justru memohon agar Allah tidak menyerahkan kita kepada diri kita sendiri walau sekejap mata, dan agar Allah yang memperbaiki seluruh urusan kita (HR. Abu Dawud no. 5090, dihasankan Al-Albani).\n\nSemoga setiap pikiran yang berat malam ini Allah ganti dengan ketenangan. Aamiin 🤍",
+      "hashtags": [
+        "doaharian",
+        "tawakal",
+        "renunganislam"
+      ]
+    },
+    "tiktok": {
+      "caption": "Geser pelan-pelan, slide 4 doanya, slide 6 langkah kecil untuk malam ini 🌿 Kamu overthinking-nya paling sering soal apa?",
+      "hashtags": [
+        "overthinking",
+        "doaharian",
+        "cemas",
+        "selfreminder"
+      ],
+      "title": "Doa saat overthinking & cemas masa depan"
+    },
+    "threads": {
+      "caption": "Pernah nggak, sudah capek tapi pikiran tetap muter terus soal masa depan? Doa saat overthinking yang paling menenangkan buatku: \"Jangan serahkan aku kepada diriku sendiri walau sekejap mata\" (HR. Abu Dawud no. 5090). Kalau pikiranmu lagi ramai, biasanya kamu ngapain biar lebih tenang?",
+      "hashtags": [
+        "overthinking"
+      ]
+    },
+    "youtube": {
+      "caption": "Assalamu'alaikum, teman-teman 🤍 Kali ini ada doa saat overthinking yang diajarkan Rasulullah ﷺ untuk orang yang sedang dalam kesusahan (HR. Abu Dawud no. 5090), lengkap dengan satu langkah kecil untuk malam ini. Isinya bukan meminta semua sesuai rencana, tapi meminta Allah yang memperbaiki seluruh urusan kita. Tulis aamiin di kolom komentar kalau kamu juga sedang belajar berserah.",
+      "hashtags": [
+        "overthinking",
+        "doaharian",
+        "tawakal"
+      ]
+    }
+  },
+  "animationKey": "7698c529",
+  "scheduledFor": "2026-12-21T11:00",
+  "posted": {
+    "youtube": {
+      "at": "2026-12-18T14:47:25.738Z",
+      "url": "https://www.youtube.com/shorts/FH5EV2XU41Q"
+    }
+  },
+  "drive": {
+    "folderId": "1DqrBDrf60RqX8oL8jbI2VYq7yfxIF1pd",
+    "url": "https://drive.google.com/drive/folders/1DqrBDrf60RqX8oL8jbI2VYq7yfxIF1pd",
+    "uploadedAt": "2026-12-19T10:50:14.363Z",
+    "files": {
+      "reel.mp4": "1Q1kMVLOUfZFc3iG6T8mbGGXOClphyT4B",
+      "slide-01.jpg": "1BVr_IjqJJJScbcaxErP40VcjNlZMZFY6",
+      "slide-02.jpg": "1PDCSip3BtvaAWgMjp6apsXlTp9LF4oTZ",
+      "slide-03.jpg": "18xCXbDx4HmxlW7R7IQE0cGro7SgWaNo7",
+      "slide-04.jpg": "1xbC8Z6hGg0turfM3sPVRQahuRyo1ODSq",
+      "slide-05.jpg": "1D9v0mgTaLlrW05Kg7AoWNfYth7K0akEs",
+      "slide-06.jpg": "1zPgSHnCN938SAimI6RklKuP5fx4hiviY",
+      "slide-07.jpg": "1SOsSiBoDCboJAwp4SVVQ7MA-XgCNAsdf",
+      "caption.txt": "143mIk1T2xMAKG4Z7n-KSWmTYH50e69kE"
+    }
+  },
+  "calendar": {
+    "events": {
+      "reel": "e69ku3u89d7csh6arvn9rbul2c",
+      "carousel": "v7qfi4tp9tcu0e40fvc62th55k"
+    },
+    "syncedAt": "2026-12-19T11:04:04.312Z"
+  },
+  "note": "Reel & carousel dirender ulang; status tetap"
+}

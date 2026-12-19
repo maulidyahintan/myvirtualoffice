@@ -1,6 +1,7 @@
 // Fungsi baca data YouTube (riset & analytics). Semua gratis, hanya memakai kuota harian.
 import { PACE_WINDOW_DAYS, type YouTubeMetrics } from '@kantor/shared';
-import { analytics, youtubeRead } from './client.ts';
+import type { SocialAccount } from '@kantor/shared';
+import { analytics, youtubeRead, youtubeWrite } from './client.ts';
 
 /** Seconds in an ISO 8601 duration from the YouTube API (e.g. PT1M5S). */
 export function durasiDetik(iso?: string | null) {
@@ -109,8 +110,8 @@ interface ViewsByType {
 }
 
 /** Views of Shorts and watch hours of long videos in the last `days` days (falls back to totals). */
-async function viewsByContentType(days: number): Promise<ViewsByType> {
-  const ya = analytics()!;
+async function viewsByContentType(days: number, account: SocialAccount): Promise<ViewsByType> {
+  const ya = analytics(account)!;
   const range = { ids: 'channel==MINE', startDate: tgl(days), endDate: tgl(0), metrics: 'views,estimatedMinutesWatched' };
   try {
     const res = await ya.reports.query({ ...range, dimensions: 'creatorContentType' });
@@ -131,11 +132,16 @@ async function viewsByContentType(days: number): Promise<ViewsByType> {
 }
 
 /** Numbers needed for the YouTube Partner Program progress. */
-export async function youtubeMetrics(): Promise<YouTubeMetrics> {
-  const ya = analytics();
-  if (!ya) throw new Error('Channel YouTube belum terhubung (npm run auth:youtube)');
-  const channel = await youtubeRead().channels.list({ part: ['statistics'], mine: true });
-  const [year, quarter, month] = await Promise.all([viewsByContentType(365), viewsByContentType(90), viewsByContentType(PACE_WINDOW_DAYS)]);
+export async function youtubeMetrics(account: SocialAccount = 'kids'): Promise<YouTubeMetrics> {
+  const ya = analytics(account);
+  if (!ya) throw new Error(`Channel YouTube belum terhubung (npm run ${account === 'journey' ? 'auth:youtube-journey' : 'auth:youtube'})`);
+  // "mine" must read the account's own channel, so the journey channel goes through its own sign-in
+  const channel = await (account === 'kids' ? youtubeRead() : youtubeWrite(account)).channels.list({ part: ['statistics'], mine: true });
+  const [year, quarter, month] = await Promise.all([
+    viewsByContentType(365, account),
+    viewsByContentType(90, account),
+    viewsByContentType(PACE_WINDOW_DAYS, account),
+  ]);
   const subs = await ya.reports.query({
     ids: 'channel==MINE',
     startDate: tgl(PACE_WINDOW_DAYS),

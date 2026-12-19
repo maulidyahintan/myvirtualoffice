@@ -105,6 +105,16 @@
   "dailyJourney": {
     "active": true,
     "time": "08:00",
-    "perDay": 2
-  }
+    "perDay": 3
+  },
+  "journeySchedule": {
+    "times": [
+      "11:00",
+      "16:00",
+      "20:00"
+    ]
+  },
+  "journeyCalendarGuests": [
+    "vector.squad7@gmail.com"
+  ]
 }

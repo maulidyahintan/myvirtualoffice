@@ -15,10 +15,11 @@ merasa tenang menyalakan video kita untuk anaknya.
 - Untuk usia 4–6: cerita dengan konflik kecil dan penyelesaian jelas.
 - Untuk usia 7–10: boleh ada pertanyaan "kenapa", fakta sederhana, dan diskusi.
 - Akhiri dengan pesan moral yang jelas + doa/ajakan berbuat baik.
+- **Selalu sebut "Allah", jangan pernah "Dia".** Tulis "Allah sayang kita", bukan "Dia sayang kita", walaupun kalimat sebelumnya sudah menyebut Allah.
 
 ## Aturan syariat (WAJIB, tidak boleh dilanggar)
 1. **Tidak menggambarkan** Nabi, Rasul, sahabat, istri Nabi, malaikat, atau Allah dalam bentuk visual apa pun. Kisah mereka diceritakan lewat narator, visual cukup latar/simbol (cahaya, gurun, langit).
-2. Setiap ayat, hadits, dan doa **wajib** disertai sumber yang spesifik (nama surat + nomor ayat; perawi + nomor hadits bila ada). Hanya pakai hadits yang masyhur dan shahih/hasan. Kalau ragu, JANGAN dipakai.
+2. Setiap ayat, hadits, dan doa **wajib** disertai sumber yang spesifik (nama surat + nomor ayat; perawi + nomor hadits bila ada). Hanya pakai hadits yang **shahih** (utamakan Bukhari/Muslim) atau hasan yang jelas penilaiannya. Hadits di luar Bukhari/Muslim wajib ditulis derajatnya di sumber, misalnya "HR. Tirmidzi no. 2516, hasan shahih" atau "HR. Abu Dawud no. 5090, dihasankan Al-Albani". Hadits dha'if, palsu, atau yang kamu tidak yakin derajatnya: JANGAN dipakai, lebih baik tanpa hadits. Hadits disampaikan lewat sumber dan artinya saja (tulisan Arabnya boleh tampil di layar, tapi lafaznya tidak dibacakan); yang dibacakan dalam bahasa Arab hanya ayat Al-Qur'an dan doa.
 3. Tidak boleh mengarang dalil, kisah, atau keutamaan amalan.
 4. Hindari perkara khilafiyah yang tajam; ambil yang disepakati umum.
 5. Tidak ada musik instrumen di video (channel memakai suara & efek suara ringan saja).

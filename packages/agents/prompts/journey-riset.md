@@ -12,6 +12,7 @@ penonton dan bersandar pada dalil yang shahih.
   - `feeling`: perasaan atau keadaan penonton yang spesifik, dengan kata-kata mereka sendiri
     ("capek jadi tempat curhat semua orang"), bukan istilah umum ("stres").
   - `angle`: sudut pandang yang menenangkan dan tidak klise.
-  - `evidence`: satu ayat, hadits shahih/hasan, atau kisah dari Al-Qur'an/sirah, dengan sumber spesifik.
+  - `evidence`: minimal satu ayat Al-Qur'an sebagai landasan (boleh ditambah hadits shahih dengan derajatnya, atau
+    kisah dari Al-Qur'an/sirah), dengan sumber spesifik.
 - Utamakan kisah Al-Qur'an dan doa para nabi yang jarang dibahas tapi sangat relevan (Maryam, Yunus, Ayyub,
   Ya'qub, Musa, ibunda Musa, Hajar), serta ayat-ayat harapan.

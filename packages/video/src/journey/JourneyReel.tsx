@@ -4,7 +4,8 @@ import { FPS } from '@kantor/shared/constants';
 import { JOURNEY_BREATH_SECONDS, phraseAt, reelTimeline, subtitlePhrases, type JourneyBeat, type SubtitlePhrase } from '@kantor/shared/journey';
 import { arabicFont } from '../theme';
 import { JourneySky } from './JourneySky';
-import { journeyColors, journeySans, journeySerif, journeyTextShadow } from './journeyTheme';
+import { journeyColors, journeyDisplay, journeySans, journeySerif, journeyTextShadow } from './journeyTheme';
+import { JourneySocials } from './JourneySocials';
 
 export interface JourneyReelProps {
   beats: JourneyBeat[];
@@ -23,12 +24,16 @@ const PHRASE_FADE_FRAMES = 5;
 const RISE_PX = 18;
 const SIDE_MARGIN_PX = 80;
 const PROGRESS_BAR_PX = 6;
-const SUBTITLE_SIZE_PX = 64;
-const HOOK_SUBTITLE_SIZE_PX = 76;
+const WATERMARK_TOP_PX = 1276;
+const WATERMARK_OPACITY = 0.42;
+const SUBTITLE_SIZE_PX = 48;
+const HOOK_SUBTITLE_SIZE_PX = 58;
 /** Words not yet spoken stay readable but dim, so the eye follows the voice. */
 const UNSPOKEN_OPACITY = 0.38;
 /** The illustration drifts and grows this much over its beat (Ken Burns), never still. */
 const ILLUSTRATION_ZOOM = 0.08;
+/** The hook's words stand as a big title from the very first frame, for viewers scrolling with the sound off. */
+const HOOK_TITLE = { top: 250, height: 270, sizePx: 92, width: 920 } as const;
 const ILLUSTRATION_DRIFT_PX = 40;
 
 export const calculateJourneyReelMetadata: CalculateMetadataFunction<JourneyReelProps> = ({ props }) => ({
@@ -63,6 +68,19 @@ const MovingIllustration: React.FC<{ src: string; progress: number; index: numbe
   );
 };
 
+const HookTitle: React.FC<{ text: string; opacity: number }> = ({ text, opacity }) => (
+  <div
+    style={{
+      position: 'absolute', top: HOOK_TITLE.top, height: HOOK_TITLE.height, left: '50%', transform: 'translateX(-50%)', width: HOOK_TITLE.width,
+      display: 'flex', alignItems: 'center', justifyContent: 'center', textAlign: 'center',
+      fontFamily: journeyDisplay, fontWeight: 600, fontSize: HOOK_TITLE.sizePx, lineHeight: 1.12,
+      color: journeyColors.cream, textShadow: journeyTextShadow, opacity,
+    }}
+  >
+    {text}
+  </div>
+);
+
 const VerseHeader: React.FC<{ beat: JourneyBeat }> = ({ beat }) => (
   <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 18, marginBottom: 44 }}>
     {beat.arabic ? (
@@ -90,6 +108,7 @@ export const JourneyReel: React.FC<JourneyReelProps> = ({ beats, seconds, phrase
   if (!beat || !span) return sky;
 
   const isLast = index === beats.length - 1;
+  const isHook = index === 0 && beat.kind === 'hook';
   const local = frame - span.from;
   const voiceSeconds = seconds[index] ?? span.frames / fps - JOURNEY_BREATH_SECONDS;
   const lines = phrases?.[index]?.length ? phrases[index] : subtitlePhrases(beat.narration, [], voiceSeconds);
@@ -99,7 +118,7 @@ export const JourneyReel: React.FC<JourneyReelProps> = ({ beats, seconds, phrase
   const lineShare = (now - line.start) / Math.max(0.001, line.end - line.start);
   const lineLocal = local - Math.round(line.start * fps);
 
-  const fadeIn = interpolate(local, [0, FADE_FRAMES], [0, 1], { extrapolateRight: 'clamp' });
+  const fadeIn = isHook ? 1 : interpolate(local, [0, FADE_FRAMES], [0, 1], { extrapolateRight: 'clamp' });
   const fadeOut = isLast ? 1 : interpolate(local, [span.frames - FADE_FRAMES, span.frames], [1, 0], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
   const lineIn = lineIndex === 0 ? 1 : interpolate(lineLocal, [0, PHRASE_FADE_FRAMES], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
   const illustration = illustrations?.[index];
@@ -108,6 +127,7 @@ export const JourneyReel: React.FC<JourneyReelProps> = ({ beats, seconds, phrase
     <AbsoluteFill>
       {sky}
       {illustration ? <MovingIllustration src={illustration} progress={local / span.frames} index={index} opacity={fadeIn * fadeOut} /> : null}
+      {isHook && beat.onScreen.trim() ? <HookTitle text={beat.onScreen} opacity={fadeOut} /> : null}
       <div style={{ position: 'absolute', top: 0, left: 0, height: PROGRESS_BAR_PX, width: `${(frame / durationInFrames) * 100}%`, background: journeyColors.gold, opacity: 0.85 }} />
       <AbsoluteFill
         style={{
@@ -120,7 +140,7 @@ export const JourneyReel: React.FC<JourneyReelProps> = ({ beats, seconds, phrase
           opacity: fadeIn * fadeOut,
         }}
       >
-        {beat.kind === 'verse' ? <VerseHeader beat={beat} /> : null}
+        {beat.kind === 'verse' || beat.source ? <VerseHeader beat={beat} /> : null}
         <div
           style={{
             fontFamily: journeySerif,
@@ -133,13 +153,17 @@ export const JourneyReel: React.FC<JourneyReelProps> = ({ beats, seconds, phrase
         >
           <SpokenLine text={line.text} share={lineShare} />
         </div>
-        {beat.kind === 'cta' ? (
-          <div style={{ marginTop: 48, fontFamily: journeySans, fontWeight: 700, fontSize: 34, color: journeyColors.gold, letterSpacing: 2 }}>SIMPAN · KIRIM · AAMIIN</div>
-        ) : null}
       </AbsoluteFill>
-      <div style={{ position: 'absolute', bottom: 150, width: '100%', textAlign: 'center', fontFamily: journeySans, fontWeight: 500, fontSize: 32, color: journeyColors.muted, letterSpacing: 1 }}>
-        {handle}
-      </div>
+      {beat.kind === 'cta' ? (
+        <div style={{ position: 'absolute', bottom: 130, width: '100%', opacity: interpolate(local, [FADE_FRAMES, FADE_FRAMES * 3], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }) }}>
+          <JourneySocials />
+        </div>
+      ) : (
+        // quiet watermark in the middle band, where cropping it would cut the words too (as in the Motlab reels)
+        <div style={{ position: 'absolute', top: WATERMARK_TOP_PX, width: '100%', textAlign: 'center', fontFamily: journeySans, fontWeight: 500, fontSize: 24, color: journeyColors.cream, opacity: WATERMARK_OPACITY, letterSpacing: 1 }}>
+          {handle}
+        </div>
+      )}
     </AbsoluteFill>
   );
 };

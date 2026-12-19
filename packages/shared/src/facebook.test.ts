@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { facebookState, isLiveOnFacebook, lastFacebookFailure, publishedPlatforms } from './facebook.ts';
+import { facebookConnectionFileName, facebookState, isLiveOnFacebook, lastFacebookFailure, publishedPlatforms, youtubeTokenFileName } from './facebook.ts';
 
 const entry = (message: string) => ({ time: '2026-11-14T03:00:00.000Z', by: 'channel-manager', message });
 
@@ -52,5 +52,14 @@ describe('isLiveOnFacebook', () => {
   it('is not live while still scheduled, or never posted', () => {
     expect(isLiveOnFacebook({ facebook: { ...post, publishTime: '2026-11-27T09:00:00Z' } }, now)).toBe(false);
     expect(isLiveOnFacebook({}, now)).toBe(false);
+  });
+});
+
+describe('separate accounts per brand', () => {
+  it('keeps the journey logins apart from the children channel', () => {
+    expect(youtubeTokenFileName('kids')).toBe('youtube-token.json');
+    expect(youtubeTokenFileName('journey')).toBe('youtube-journey-token.json');
+    expect(facebookConnectionFileName('kids')).toBe('facebook.json');
+    expect(facebookConnectionFileName('journey')).toBe('facebook-journey.json');
   });
 });

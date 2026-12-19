@@ -81,10 +81,21 @@ describe('voiceJourney', () => {
 
     expect(done.status).toBe('rendering');
     expect(speakJourney.mock.calls).toEqual([
-      ['kalimat 2', 'gemini-x'],
-      ['kalimat 3', 'gemini-x'],
+      ['kalimat 2', 'gemini-x', 'female'],
+      ['kalimat 3', 'gemini-x', 'female'],
     ]);
     expect(getJourneyPost('journey-v3')?.audio?.every(Boolean)).toBe(true);
+  });
+
+  it("speaks in the man's voice when the script chose it", async () => {
+    const base = post('journey-v5');
+    saveJourneyPost({ ...base, script: { ...base.script!, voice: 'male' } });
+    speakJourney.mockReset();
+    speakJourney.mockResolvedValue({ audio: oneSecond(), model: 'gemini-x' });
+
+    await voiceJourney('journey-v5');
+
+    expect(speakJourney.mock.calls.every((call) => call[2] === 'male')).toBe(true);
   });
 
   it('refuses a post without a script', async () => {

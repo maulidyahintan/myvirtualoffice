@@ -1,0 +1,38 @@
+{
+  "id": "sambung-ad-duha-7-9-tinggal-sedikit-lagi-297d",
+  "created": "2026-12-17T00:26:08.540Z",
+  "modified": "2026-12-17T00:26:08.540Z",
+  "status": "idea",
+  "idea": {
+    "title": "Sambung Ad-Duha 7–9! Tinggal Sedikit Lagi Tamat, Yuk",
+    "series": "hafalan",
+    "age": "1-10",
+    "moralMessage": "Allah selalu menolong dan mencukupi kita. Karena itu, kita harus menyayangi anak yatim dan tidak boleh berbuat kasar kepada mereka.",
+    "format": "short",
+    "reason": "Melanjutkan seri bertahap Ad-Duha (1–3 sudah dijadwalkan, 4–6 masih ide). Hafalan menang kalau ada kemajuan yang terlihat ('tinggal sedikit lagi tamat'). Shorts Ad-Duha di luar channel juga kuat (Aisyah Arrumi Ad-Duha 30rb views/hari). Ayat 9 tentang anak yatim nyambung dengan Al-Ma'un yang jadi video top kita.",
+    "references": [
+      "https://www.youtube.com/watch?v=PAW8GWqM5rY (Ad-Dhuha, Ngajilah TV, 30.728 views/hari)",
+      "https://www.youtube.com/watch?v=msMFoOuBUjY (Anak-anak Sambung Surat An-Nas, 15.442 views/hari)",
+      "QS. Ad-Duha: 7–9",
+      "Data channel: Hafalan Al-Ma'un | Belajar Peduli Anak Yatim, 4.578 views"
+    ],
+    "type": "memorization",
+    "hook": "Sambung Ad-Duha 7–9! Tinggal sedikit lagi tamat, yuk!",
+    "memorization": {
+      "surah": 93,
+      "surahName": "Ad-Duha",
+      "verseFrom": 7,
+      "verseTo": 9,
+      "repetitions": 2,
+      "basmalah": false
+    }
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-12-17T00:26:08.540Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    }
+  ]
+}

@@ -37,7 +37,7 @@ export function animationCheckTimes(sceneSeconds: readonly number[]): number[] {
 }
 
 /** FNV-1a: a short, stable fingerprint of a text. */
-function fingerprint(text: string): string {
+export function fingerprint(text: string): string {
   let hash = 0x811c9dc5;
   for (let i = 0; i < text.length; i++) {
     hash ^= text.charCodeAt(i);

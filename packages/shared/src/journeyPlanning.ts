@@ -2,17 +2,22 @@
 // the production report and the gallery. Pure, no Node APIs; local times are "YYYY-MM-DDTHH:MM" strings in the
 // office's time zone, so they compare as text.
 import {
+  JOURNEY_CAROUSEL_PLATFORMS,
   JOURNEY_PLATFORMS,
+  JOURNEY_REEL_PLATFORMS,
   JOURNEY_STATUS_LABEL,
   statusAfterPosting,
+  type JourneyCarouselPlatform,
   type JourneyIdea,
   type JourneyPlatform,
   type JourneyPost,
+  type JourneyReelPlatform,
   type JourneyStatus,
+  type JourneyUpload,
 } from './journey.ts';
 
 /** When journey posts go out by default: the evening, when adults scroll after work and maghrib. */
-export const DEFAULT_JOURNEY_POST_TIMES: readonly string[] = ['19:30'];
+export const DEFAULT_JOURNEY_POST_TIMES: readonly string[] = ['11:00', '16:00'];
 /** At most this many posting times a day can be set. */
 export const MAX_JOURNEY_POST_TIMES = 4;
 /** How far ahead a free slot is looked for (days). */
@@ -52,33 +57,99 @@ export function nextJourneySlot(posts: readonly Pick<JourneyPost, 'id' | 'schedu
   return undefined;
 }
 
+/**
+ * The YouTube slot a post gets when the owner approves it: the time it already holds when that is still ahead and
+ * nobody else holds it, else the nearest free slot.
+ */
+export function approvalSlot(
+  post: Pick<JourneyPost, 'id' | 'scheduledFor'>,
+  posts: readonly Pick<JourneyPost, 'id' | 'scheduledFor' | 'status'>[],
+  times: readonly string[],
+  nowLocal: string,
+): string | undefined {
+  const held = post.scheduledFor;
+  const takenByOther = posts.some((p) => p.id !== post.id && p.status !== 'rejected' && p.scheduledFor === held);
+  if (held && held > nowLocal && !takenByOther) return held;
+  return nextJourneySlot(posts, times, nowLocal, post.id);
+}
+
+/** A reel waiting to be watched and approved, and the slot it would get if approved now (in that order). */
+export interface ProjectedSlot<P> {
+  post: P;
+  slot: string;
+}
+
+/**
+ * Where the reels waiting in "Tonton & setujui" would go if the owner approved them one after another, oldest
+ * first: each takes the nearest slot left free by the scheduled posts and the ones projected before it.
+ */
+export function projectedSlots<P extends Pick<JourneyPost, 'id' | 'scheduledFor' | 'status' | 'created'>>(
+  posts: readonly P[],
+  times: readonly string[],
+  nowLocal: string,
+): ProjectedSlot<P>[] {
+  const taken: Pick<JourneyPost, 'id' | 'scheduledFor' | 'status'>[] = posts.filter((p) => p.status === 'ready' || p.status === 'posted');
+  const waiting = posts.filter((p) => p.status === 'needs_review').sort((a, b) => a.created.localeCompare(b.created));
+  const projected: ProjectedSlot<P>[] = [];
+  for (const post of waiting) {
+    const slot = approvalSlot(post, taken, times, nowLocal);
+    if (!slot) break;
+    projected.push({ post, slot });
+    taken.push({ id: post.id, scheduledFor: slot, status: 'ready' });
+  }
+  return projected;
+}
+
+/** The last day with a post, scheduled or projected (YYYY-MM-DD), or undefined when there is none ahead. */
+export function stockLastsUntil(slots: readonly (string | undefined)[], nowLocal: string): string | undefined {
+  const ahead = slots.filter((s): s is string => Boolean(s && s > nowLocal)).sort();
+  return ahead.at(-1)?.slice(0, 10);
+}
+
 const WEB_LINK = /^https?:\/\/\S+$/;
 
 /**
- * The posted record after the owner ticked the platforms it is uploaded on: ticked ones keep their first time (new
- * ones get `nowIso`) and take the link typed for them, else keep the old one; unticked ones are removed. Also
- * returns the status it leads to.
+ * Uploads after the owner ticked where something is posted: ticked platforms keep their first time (new ones get
+ * `nowIso`) and take the link typed for them, else keep the old one; unticked ones are removed.
  */
+export function tickedUploads<P extends string>(
+  platforms: readonly P[],
+  previous: Partial<Record<P, JourneyUpload>> | undefined,
+  ticked: readonly string[],
+  nowIso: string,
+  links: Partial<Record<string, string>> = {},
+): Partial<Record<P, JourneyUpload>> {
+  const uploads: Partial<Record<P, JourneyUpload>> = {};
+  for (const platform of platforms) {
+    if (!ticked.includes(platform)) continue;
+    const link = links[platform]?.trim();
+    const url = link && WEB_LINK.test(link) ? link : previous?.[platform]?.url;
+    uploads[platform] = { at: previous?.[platform]?.at ?? nowIso, ...(url ? { url } : {}) };
+  }
+  return uploads;
+}
+
+/** The reel's posted record after the owner ticked its platforms (see tickedUploads), and the status it leads to with the carousel's. */
 export function postedChecklist(
   previous: JourneyPost['posted'],
   ticked: readonly string[],
   nowIso: string,
   links: Partial<Record<string, string>> = {},
+  carouselPosted?: JourneyPost['carouselPosted'],
 ): { posted: NonNullable<JourneyPost['posted']>; status: JourneyStatus } {
-  const posted: NonNullable<JourneyPost['posted']> = {};
-  for (const platform of JOURNEY_PLATFORMS) {
-    if (!ticked.includes(platform)) continue;
-    const link = links[platform]?.trim();
-    const url = link && WEB_LINK.test(link) ? link : previous?.[platform]?.url;
-    posted[platform] = { at: previous?.[platform]?.at ?? nowIso, ...(url ? { url } : {}) };
-  }
-  return { posted, status: statusAfterPosting(posted) };
+  const posted = tickedUploads(JOURNEY_REEL_PLATFORMS, previous, ticked, nowIso, links);
+  return { posted, status: statusAfterPosting(posted, carouselPosted) };
 }
 
-/** Which platforms a post is on, in the fixed platform order. */
-export function postedOn(post: Pick<JourneyPost, 'posted'>): Record<JourneyPlatform, boolean> {
-  return Object.fromEntries(JOURNEY_PLATFORMS.map((p) => [p, Boolean(post.posted?.[p])])) as Record<JourneyPlatform, boolean>;
+/** Which platforms a post is fully on (its reel and its carousel, where the platform gets them), in platform order. */
+export function postedOn(post: Pick<JourneyPost, 'posted' | 'carouselPosted'>): Record<JourneyPlatform, boolean> {
+  const isReelDone = (p: JourneyPlatform) => !isReelPlatform(p) || Boolean(post.posted?.[p]);
+  const isCarouselDone = (p: JourneyPlatform) => !isCarouselPlatform(p) || Boolean(post.carouselPosted?.[p]);
+  return Object.fromEntries(JOURNEY_PLATFORMS.map((p) => [p, isReelDone(p) && isCarouselDone(p)])) as Record<JourneyPlatform, boolean>;
 }
+
+const isReelPlatform = (p: JourneyPlatform): p is JourneyReelPlatform => (JOURNEY_REEL_PLATFORMS as readonly string[]).includes(p);
+const isCarouselPlatform = (p: JourneyPlatform): p is JourneyCarouselPlatform => (JOURNEY_CAROUSEL_PLATFORMS as readonly string[]).includes(p);
 
 /** The weeks of a "YYYY-MM" month, Monday first, each day as "YYYY-MM-DD" (days of the months around included). */
 export function monthWeeks(month: string): string[][] {
@@ -149,7 +220,7 @@ export function journeyReport(posts: readonly JourneyPost[], nowIso: string): Jo
   return {
     total: posts.length,
     byStatus: statuses.map((status) => ({ status, label: JOURNEY_STATUS_LABEL[status], count: posts.filter((p) => p.status === status).length })).filter((s) => s.count),
-    postedPerPlatform: Object.fromEntries(JOURNEY_PLATFORMS.map((platform) => [platform, posts.filter((p) => p.posted?.[platform]).length])) as Record<JourneyPlatform, number>,
+    postedPerPlatform: Object.fromEntries(JOURNEY_PLATFORMS.map((platform) => [platform, posts.filter((p) => postedOn(p)[platform]).length])) as Record<JourneyPlatform, number>,
     postedEverywhere: posts.filter((p) => p.status === 'posted').length,
     readyToPost: posts.filter((p) => p.status === 'ready').length,
     postedLast7Days: posts.filter((p) => (firstPostedAt(p) ?? '') >= weekAgo).length,
@@ -160,13 +231,38 @@ export function journeyReport(posts: readonly JourneyPost[], nowIso: string): Jo
 
 /** Limits of an idea the owner types in. */
 export const MANUAL_IDEA_MAX_CHARS = 400;
+/** The owner's own words may be a whole outline. */
+export const MANUAL_IDEA_NOTES_MAX_CHARS = 3000;
+/** How much of the owner's words labels the idea until the script has a title. */
+export const IDEA_HEADLINE_MAX_CHARS = 80;
+
+/** What the owner fills in: a theme, their own words and an optional source. */
+export interface ManualIdeaFields {
+  theme?: string;
+  notes?: string;
+  evidence?: string;
+}
+
+/** A short label from the owner's words: the first line, cut at a word within the limit. */
+export function ideaHeadline(notes: string, maxChars = IDEA_HEADLINE_MAX_CHARS): string {
+  const firstLine = notes.trim().split(/\r?\n/)[0].trim();
+  if (firstLine.length <= maxChars) return firstLine;
+  const cut = firstLine.slice(0, maxChars);
+  const lastSpace = cut.lastIndexOf(' ');
+  return `${(lastSpace > 0 ? cut.slice(0, lastSpace) : cut).replace(/[\s,.;:!?-]+$/, '')}…`;
+}
 
 /** An idea typed by the owner, trimmed; problems (in Indonesian) when a field is missing or too long. */
-export function manualJourneyIdea(fields: Partial<Record<keyof JourneyIdea, string>>): { idea?: JourneyIdea; problems: string[] } {
-  const labels: Record<keyof JourneyIdea, string> = { theme: 'Tema', feeling: 'Perasaan penonton', angle: 'Sudut pandang', evidence: 'Dalil' };
-  const idea = Object.fromEntries((Object.keys(labels) as (keyof JourneyIdea)[]).map((key) => [key, (fields[key] ?? '').trim()])) as unknown as JourneyIdea;
+export function manualJourneyIdea(fields: ManualIdeaFields): { idea?: JourneyIdea; problems: string[] } {
+  const theme = (fields.theme ?? '').trim();
+  const notes = (fields.notes ?? '').trim();
+  const evidence = (fields.evidence ?? '').trim();
   const problems: string[] = [];
-  for (const key of ['theme', 'feeling'] as const) if (!idea[key]) problems.push(`${labels[key]} wajib diisi`);
-  for (const key of Object.keys(labels) as (keyof JourneyIdea)[]) if (idea[key].length > MANUAL_IDEA_MAX_CHARS) problems.push(`${labels[key]} terlalu panjang (maks ${MANUAL_IDEA_MAX_CHARS} huruf)`);
-  return problems.length ? { problems } : { idea, problems };
+  if (!theme) problems.push('Tema wajib diisi');
+  if (!notes) problems.push('Isi wajib diisi');
+  if (theme.length > MANUAL_IDEA_MAX_CHARS) problems.push(`Tema terlalu panjang (maks ${MANUAL_IDEA_MAX_CHARS} huruf)`);
+  if (notes.length > MANUAL_IDEA_NOTES_MAX_CHARS) problems.push(`Isi terlalu panjang (maks ${MANUAL_IDEA_NOTES_MAX_CHARS} huruf)`);
+  if (evidence.length > MANUAL_IDEA_MAX_CHARS) problems.push(`Dalil / sumber terlalu panjang (maks ${MANUAL_IDEA_MAX_CHARS} huruf)`);
+  if (problems.length) return { problems };
+  return { idea: { theme, feeling: ideaHeadline(notes), angle: '', evidence, ownerNotes: notes }, problems };
 }

@@ -207,6 +207,8 @@ export const SCENE_PROPS = [
  * with him).
  * Mamas only: climbing-off-bed-carefully (slides slowly down off the edge of a low bed at his right onto the floor,
  * stooping a little and holding the corner of the blanket, glancing carefully left and right; the bed is drawn with him).
+ * Mamas only: digging-pot-with-spoon (squats in front of a small flower pot at his right, raises a little spoon, aims
+ * it at the soil and slowly lowers it until its tip just touches the surface, as if about to dig; pot drawn with him).
  */
 export const ACTIONS = [
   'holding',
@@ -283,6 +285,7 @@ export const ACTIONS = [
   'ducking-under-desk',
   'brushing-teeth',
   'climbing-off-bed-carefully',
+  'digging-pot-with-spoon',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;

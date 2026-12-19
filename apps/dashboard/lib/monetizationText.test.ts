@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { forecastText, formatDate, formatDuration, formatNumber, paceText, percentDone } from './monetizationText';
+import { agoText, forecastText, formatDate, lastUpdatedText, formatDuration, formatNumber, paceText, percentDone } from './monetizationText';
 
 describe('formatNumber', () => {
   it('groups thousands the Indonesian way', () => {
@@ -52,5 +52,19 @@ describe('paceText', () => {
 
   it('says when the requirement is already met', () => {
     expect(paceText({ dailyRate: 1, neededPerDay: 0, unit: 'jam' })).toBe('sudah terpenuhi');
+  });
+});
+
+describe('lastUpdatedText', () => {
+  const now = new Date('2026-12-19T04:15:00Z');
+
+  it('gives the date and time in Jakarta time and how long ago', () => {
+    expect(lastUpdatedText('2026-12-19T01:15:00Z', 'Asia/Jakarta', now)).toBe('19 Desember 2026 pukul 08.15 WIB (3 jam lalu)');
+  });
+
+  it('says how long ago in minutes, hours or days', () => {
+    expect(agoText('2026-12-19T04:14:40Z', now)).toBe('baru saja');
+    expect(agoText('2026-12-19T03:50:00Z', now)).toBe('25 menit lalu');
+    expect(agoText('2026-12-17T04:15:00Z', now)).toBe('2 hari lalu');
   });
 });

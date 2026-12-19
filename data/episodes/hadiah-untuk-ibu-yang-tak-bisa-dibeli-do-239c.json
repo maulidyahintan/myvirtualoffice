@@ -1,8 +1,8 @@
 {
   "id": "hadiah-untuk-ibu-yang-tak-bisa-dibeli-do-239c",
   "created": "2026-12-11T01:44:14.032Z",
-  "modified": "2026-12-15T10:02:58.230Z",
-  "status": "needs_audio",
+  "modified": "2026-12-18T06:26:25.923Z",
+  "status": "scheduled",
   "idea": {
     "title": "Hadiah untuk Ibu yang Tak Bisa Dibeli! Doa \"Rabbanaghfirli wa Liwalidayya\"",
     "series": "doa-harian",
@@ -123,9 +123,164 @@
       "time": "2026-12-15T10:02:58.230Z",
       "by": "pengisi-suara",
       "message": "1 adegan diisi suara AI · rekam sendiri adegan 3"
+    },
+    {
+      "time": "2026-12-17T04:53:38.530Z",
+      "by": "render",
+      "message": "Suara adegan 1, 2, 4 hilang dari folder audio. Isi ulang suaranya (rekam atau suara AI), lalu render lagi."
+    },
+    {
+      "time": "2026-12-17T04:54:36.829Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 3 diupload"
+    },
+    {
+      "time": "2026-12-17T04:54:41.760Z",
+      "by": "pemilik",
+      "message": "Minta adegan 1 diisi suara AI"
+    },
+    {
+      "time": "2026-12-17T04:54:42.494Z",
+      "by": "pengisi-suara",
+      "message": "Membuat suara AI untuk adegan 1"
+    },
+    {
+      "time": "2026-12-17T04:54:42.822Z",
+      "by": "pengisi-suara",
+      "message": "0 adegan diisi suara AI · berhenti: Jatah suara AI gratis hari ini sudah habis (±10 adegan per model per hari); terisi lagi hari ini pukul 15.00 WIB (±3 jam 5 menit lagi) · rekam sendiri adegan 1"
+    },
+    {
+      "time": "2026-12-17T09:03:54.295Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 1 diubah"
+    },
+    {
+      "time": "2026-12-17T09:04:46.733Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 2 diubah"
+    },
+    {
+      "time": "2026-12-17T09:10:07.659Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-17T09:10:09.975Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 3 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-17T09:10:19.960Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/3)"
+    },
+    {
+      "time": "2026-12-17T09:10:29.028Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/3)"
+    },
+    {
+      "time": "2026-12-17T09:11:11.063Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (3/3)"
+    },
+    {
+      "time": "2026-12-17T09:11:11.064Z",
+      "by": "pengisi-suara",
+      "message": "3 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-12-17T09:11:16.720Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-17T09:11:19.792Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-17T09:15:12.334Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-17T09:35:49.837Z",
+      "by": "pemilik",
+      "message": "Narasi adegan 2 diubah; rekamannya perlu direkam ulang"
+    },
+    {
+      "time": "2026-12-17T09:35:49.838Z",
+      "by": "pemilik",
+      "message": "Adegan 2 perlu direkam ulang setelah narasinya diubah"
+    },
+    {
+      "time": "2026-12-17T09:35:52.264Z",
+      "by": "pemilik",
+      "message": "Minta adegan 2 diisi suara AI"
+    },
+    {
+      "time": "2026-12-17T09:35:53.000Z",
+      "by": "pengisi-suara",
+      "message": "Membuat suara AI untuk adegan 2"
+    },
+    {
+      "time": "2026-12-17T09:36:01.258Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (1/1)"
+    },
+    {
+      "time": "2026-12-17T09:36:01.259Z",
+      "by": "pengisi-suara",
+      "message": "1 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-12-17T09:36:21.980Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-17T09:36:22.658Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-17T09:39:17.098Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-18T06:26:07.116Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-18 18:30"
+    },
+    {
+      "time": "2026-12-18T06:26:13.306Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-18T06:26:21.358Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-12-18T06:26:21.359Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-18T11:30:00.000Z"
+    },
+    {
+      "time": "2026-12-18T06:26:21.364Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-12-18T06:26:25.923Z",
+      "by": "channel-manager",
+      "message": "Gagal mengirim ke Facebook: Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
     }
   ],
-  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
+  "statusNote": "Terjadwal tayang 2026-12-18T11:30:00.000Z",
   "script": {
     "title": "Hadiah untuk Ibu yang Tak Bisa Dibeli! Doa \"Rabbanaghfirli wa Liwalidayya\"",
     "summary": "Mamas ingin memberi hadiah untuk Ibu, tetapi tidak punya uang. Ternyata ada hadiah yang tidak bisa dibeli, yaitu doa. Mamas membaca doa dari QS Ibrahim ayat 41 untuk memohon ampunan bagi dirinya dan kedua orang tuanya. Pesannya: hadiah terbaik untuk Ibu dan Ayah adalah doa kita setiap hari.",
@@ -133,14 +288,16 @@
       {
         "type": "story",
         "speaker": "mamas",
-        "narration": "Hadiah untuk Ibu yang tidak bisa dibeli. Apa, ya?",
-        "visualDirection": "Ruang tamu, Mamas memegang celengan kosong sambil berpikir, Ibu melipat baju di belakangnya, Mochi mengintip dari balik bantal."
+        "narration": "Mamas mau belikan ibu hadiah, tapi tidak punya uang. Kan Mamas masih kecil.",
+        "visualDirection": "Ruang tamu, Mamas memegang celengan kosong sambil berpikir, Ibu melipat baju di belakangnya, Mochi mengintip dari balik bantal.",
+        "voiceTone": "penasaran dan berpikir"
       },
       {
         "type": "story",
         "speaker": "narrator",
-        "narration": "Mamas tidak punya uang. Tapi Mamas punya doa! Doa untuk Ayah dan Ibu. Yuk, ikut berdoa!",
-        "visualDirection": "Ruang tamu, Mamas tersenyum lalu duduk di samping Ibu dan mengangkat kedua tangannya, Mochi ikut duduk manis di dekatnya."
+        "narration": "Hadiah terbaik untuk orang tua bukan barang ya adhik-adhik. Tapi Doa! Doa untuk Ayah dan Ibu. Yuk, ikut berdoa!",
+        "visualDirection": "Ruang tamu, Mamas tersenyum lalu duduk di samping Ibu dan mengangkat kedua tangannya, Mochi ikut duduk manis di dekatnya.",
+        "voiceTone": "hangat lalu gembira"
       },
       {
         "type": "prayer",
@@ -188,7 +345,7 @@
     {
       "type": "story",
       "speaker": "mamas",
-      "narration": "Hadiah untuk Ibu yang tidak bisa dibeli. Apa, ya?",
+      "narration": "Mamas mau belikan ibu hadiah, tapi tidak punya uang. Kan Mamas masih kecil.",
       "background": "living-room",
       "characters": [
         "mamas",
@@ -222,7 +379,7 @@
     {
       "type": "story",
       "speaker": "narrator",
-      "narration": "Mamas tidak punya uang. Tapi Mamas punya doa! Doa untuk Ayah dan Ibu. Yuk, ikut berdoa!",
+      "narration": "Hadiah terbaik untuk orang tua bukan barang ya adhik-adhik. Tapi Doa! Doa untuk Ayah dan Ibu. Yuk, ikut berdoa!",
       "background": "living-room",
       "characters": [
         "mamas",
@@ -347,10 +504,10 @@
     "thumbnailText": "Hadiah untuk Ibu"
   },
   "audioPerScene": [
-    "audio/hadiah-untuk-ibu-yang-tak-bisa-dibeli-do-239c-adegan-1-ai-mxncs56x.wav",
-    "audio/hadiah-untuk-ibu-yang-tak-bisa-dibeli-do-239c-adegan-2-ai-mxncto5k.wav",
-    null,
-    "audio/hadiah-untuk-ibu-yang-tak-bisa-dibeli-do-239c-adegan-4-ai-mxoj9nas.wav"
+    "audio/hadiah-untuk-ibu-yang-tak-bisa-dibeli-do-239c-adegan-1-ai-mxrc9np1.wav",
+    "audio/hadiah-untuk-ibu-yang-tak-bisa-dibeli-do-239c-adegan-2-ai-mxrd6oyv.wav",
+    "audio/hadiah-untuk-ibu-yang-tak-bisa-dibeli-do-239c-adegan-3-mxr34sv1.mp3",
+    "audio/hadiah-untuk-ibu-yang-tak-bisa-dibeli-do-239c-adegan-4-ai-mxrcar4m.wav"
   ],
   "sceneOffsets": [
     null,
@@ -365,9 +522,135 @@
     true
   ],
   "aiVoiceModels": {
-    "audio/hadiah-untuk-ibu-yang-tak-bisa-dibeli-do-239c-adegan-1-ai-mxncs56x.wav": "gemini-2.5-flash-preview-tts",
-    "audio/hadiah-untuk-ibu-yang-tak-bisa-dibeli-do-239c-adegan-2-ai-mxncto5k.wav": "gemini-2.5-flash-preview-tts",
-    "audio/hadiah-untuk-ibu-yang-tak-bisa-dibeli-do-239c-adegan-4-ai-mxoj9nas.wav": "gemini-2.5-flash-preview-tts"
+    "audio/hadiah-untuk-ibu-yang-tak-bisa-dibeli-do-239c-adegan-1-ai-mxrc9np1.wav": "gemini-3.1-flash-tts-preview",
+    "audio/hadiah-untuk-ibu-yang-tak-bisa-dibeli-do-239c-adegan-2-ai-mxrc9uoo.wav": "gemini-3.1-flash-tts-preview",
+    "audio/hadiah-untuk-ibu-yang-tak-bisa-dibeli-do-239c-adegan-4-ai-mxrcar4m.wav": "gemini-3.1-flash-tts-preview",
+    "audio/hadiah-untuk-ibu-yang-tak-bisa-dibeli-do-239c-adegan-2-ai-mxrd6oyv.wav": "gemini-3.1-flash-tts-preview"
   },
-  "recordingMode": "per-scene"
+  "recordingMode": "per-scene",
+  "audioFile": "audio/hadiah-untuk-ibu-yang-tak-bisa-dibeli-do-239c-gabung.wav",
+  "render": {
+    "video": "hadiah-untuk-ibu-yang-tak-bisa-dibeli-do-239c.mp4",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 12.733333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 4.407021,
+              "end": 5.414562
+            },
+            {
+              "start": 6.347521,
+              "end": 6.707583
+            },
+            {
+              "start": 8.536125,
+              "end": 9.354437
+            },
+            {
+              "start": 9.498042,
+              "end": 9.915062
+            },
+            {
+              "start": 11.760292,
+              "end": 12.133229
+            }
+          ],
+          "seconds": 12.13
+        }
+      },
+      {
+        "start": 12.733333333333333,
+        "duration": 17.4,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.18325,
+              "end": 3.921187
+            },
+            {
+              "start": 5.735917,
+              "end": 6.508521
+            },
+            {
+              "start": 7.330563,
+              "end": 7.923938
+            },
+            {
+              "start": 9.082417,
+              "end": 9.978125
+            },
+            {
+              "start": 13.30675,
+              "end": 14.265458
+            }
+          ],
+          "seconds": 16.8
+        }
+      },
+      {
+        "start": 30.133333333333333,
+        "duration": 15.266666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 14.198688,
+              "end": 14.668667
+            }
+          ],
+          "seconds": 14.67
+        }
+      },
+      {
+        "start": 45.4,
+        "duration": 22.166666666666668,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.502458,
+              "end": 2.179604
+            },
+            {
+              "start": 3.581229,
+              "end": 4.051458
+            },
+            {
+              "start": 5.615292,
+              "end": 6.524396
+            },
+            {
+              "start": 9.818229,
+              "end": 10.498563
+            },
+            {
+              "start": 13.553708,
+              "end": 14.662521
+            },
+            {
+              "start": 15.928875,
+              "end": 16.787333
+            },
+            {
+              "start": 20.08725,
+              "end": 20.56
+            }
+          ],
+          "seconds": 20.56
+        }
+      }
+    ],
+    "time": "2026-12-17T09:39:17.097Z"
+  },
+  "selectedSchedule": "2026-12-18T11:30:00.000Z",
+  "youtube": {
+    "videoId": "KHR1-tA_SAw",
+    "url": "https://www.youtube.com/watch?v=KHR1-tA_SAw",
+    "publishTime": "2026-12-18T11:30:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
+  }
 }

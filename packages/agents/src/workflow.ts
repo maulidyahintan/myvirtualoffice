@@ -6,10 +6,13 @@ import {
   addLog,
   cleanVoiceTone,
   createEpisodeFromIdea,
+  forgetSceneAudio,
   getEpisode,
   isoToLocal,
   latestFile,
   listEpisodes,
+  missingAudioNote,
+  missingSceneAudio,
   weekPlan,
   DAY_CONTENT_LABEL,
   publishPlan,
@@ -35,6 +38,11 @@ import {
   visualStyle,
   needsHumanVoice,
   mixesArabicAndIndonesian,
+  hadithGradeProblems,
+  opensWithGreeting,
+  OPENING_GREETING_FEEDBACK,
+  hadithRecitedFeedback,
+  scenesReadingHadith,
   fillPrayerCards,
   setAiVoiceProgress,
   setSceneRevisionProgress,
@@ -190,6 +198,29 @@ export async function writeScript(id: string) {
       continue;
     }
     if (mixed.length) log(id, 'penulis')(`Scene ${mixed.join(', ')} masih mencampur bacaan Arab & bahasa Indonesia — mohon dicek pemilik channel`);
+    // a hadith is cited by its meaning; only Quran verses and prayers are recited in Arabic
+    const hadithRead = scenesReadingHadith(script.scenes, script.evidences);
+    if (hadithRead.length && round < cfg.maxAutoRevisions) {
+      log(id, 'penulis')(`Lafaz hadits masih dibacakan di scene ${hadithRead.join(', ')} — diganti artinya`);
+      feedback = hadithRecitedFeedback(hadithRead);
+      continue;
+    }
+    if (hadithRead.length) log(id, 'penulis')(`Scene ${hadithRead.join(', ')} masih membacakan lafaz hadits — mohon dicek pemilik channel`);
+    // the video opens straight on the hook: no greeting before or after it
+    if (opensWithGreeting(script.scenes) && round < cfg.maxAutoRevisions) {
+      log(id, 'penulis')('Scene 1 masih berisi salam pembuka — dihapus');
+      feedback = OPENING_GREETING_FEEDBACK;
+      continue;
+    }
+    if (opensWithGreeting(script.scenes)) log(id, 'penulis')('Scene 1 masih berisi salam pembuka — mohon dicek pemilik channel');
+    // only hadith known to be authentic: from Bukhari/Muslim or graded shahih/hasan beside the source
+    const ungraded = hadithGradeProblems(script.evidences.map((e) => e.source));
+    if (ungraded.length && round < cfg.maxAutoRevisions) {
+      log(id, 'penulis')(`${ungraded.length} hadits belum jelas keshahihannya — diperbaiki`);
+      feedback = `Perbaiki dalil, bagian lain naskah jangan diubah:\n- ${ungraded.join('\n- ')}`;
+      continue;
+    }
+    if (ungraded.length) log(id, 'penulis')(`Hadits belum jelas keshahihannya — mohon dicek pemilik channel: ${ungraded.join('; ')}`);
 
     setStatus(id, 'reviewing', 'reviewer', 'Memeriksa naskah');
     const review = await runAgent({
@@ -842,6 +873,12 @@ export async function illustrateEpisode(id: string, sceneNo?: number) {
 export async function render(id: string) {
   const ep = getEpisode(id);
   if (ep.idea.type === 'compilation') return renderCompilation(id);
+  const missing = missingSceneAudio(ep, (f) => fs.existsSync(path.join(paths.videoPkg(), 'public', f)));
+  if (missing.length) {
+    updateEpisode(id, (e) => forgetSceneAudio(e, missing));
+    setStatus(id, 'needs_audio', 'render', missingAudioNote(missing));
+    return;
+  }
   // per-scene recordings are merged during the render, so they count as audio too
   const hasAudio = Boolean(ep.audioFile) || Boolean(ep.audioParts?.length) || Boolean(ep.audioPerScene?.some(Boolean));
   setStatus(id, 'rendering', 'video-creator', hasAudio ? 'Render dengan rekaman suara' : 'Render pratinjau tanpa suara');

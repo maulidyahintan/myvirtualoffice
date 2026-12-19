@@ -138,7 +138,7 @@ export default async function JourneyDashboardPage({ searchParams }: { searchPar
 
       <h2 style={{ margin: '8px 0 0' }}>🗂️ Papan Kerja</h2>
       {/* finished and rejected posts fold into thin strips so the work columns get the room, like Kids' Draft */}
-      <div className="board" style={{ gridTemplateColumns: JOURNEY_SECTIONS.map((s) => (folded(s.key) ? '46px' : 'minmax(170px, 1fr)')).join(' ') }}>
+      <div className="board papan-penuh" style={{ gridTemplateColumns: JOURNEY_SECTIONS.map((s) => (folded(s.key) ? '46px' : 'minmax(170px, 1fr)')).join(' ') }}>
         {JOURNEY_SECTIONS.map((section) => {
           const shown = posts.filter((p) => section.statuses.includes(p.status));
           if (folded(section.key)) {

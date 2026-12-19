@@ -1,0 +1,16 @@
+{
+  "name": "pointing-over-fence",
+  "description": "Mamas berdiri di dekat pagar, menunjuk cemas ke arah rumah sebelah sambil berjinjit melihat ke balik pagar.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "azbanun-nuzul-surat-al-kafirun-d6e8",
+      "scene": 2
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-18T07:11:29.442Z",
+  "updated": "2026-12-18T07:11:29.442Z"
+}

@@ -1,5 +1,5 @@
 // Numbers from the connected Facebook Page, for monetization progress and the agents' reports.
-import { GRAPH, facebookConnection, graphFetch, type FacebookMetrics } from '@kantor/shared';
+import { GRAPH, facebookConnection, graphFetch, type FacebookMetrics, type SocialAccount } from '@kantor/shared';
 
 const INSIGHTS_DAYS = 60;
 const MS_PER_MINUTE = 60_000;
@@ -16,17 +16,17 @@ interface PageVideo {
   published?: boolean;
 }
 
-function connection() {
-  const conn = facebookConnection();
-  if (!conn) throw new Error('Page Facebook belum dihubungkan (Pengaturan → Facebook)');
+function connection(account: SocialAccount = 'kids') {
+  const conn = facebookConnection(account);
+  if (!conn) throw new Error(account === 'kids' ? 'Page Facebook belum dihubungkan (Pengaturan → Facebook)' : 'Page Facebook belum dihubungkan (Journey → Koneksi Akun)');
   return conn;
 }
 
 const query = (token: string, params: Record<string, string>) => new URLSearchParams({ ...params, access_token: token });
 
 /** Published videos and Reels of the Page (Reels are listed among the videos too). */
-export async function pageVideos(): Promise<PageVideo[]> {
-  const conn = connection();
+export async function pageVideos(account: SocialAccount = 'kids'): Promise<PageVideo[]> {
+  const conn = connection(account);
   const { data } = await graphFetch<{ data: PageVideo[] }>(
     `${GRAPH}/${conn.pageId}/videos?${query(conn.pageToken, { fields: 'id,title,description,created_time,length,views,published', limit: String(VIDEO_PAGE_SIZE) })}`,
   );
@@ -48,10 +48,10 @@ async function minutesViewed(pageId: string, token: string): Promise<number | nu
   }
 }
 
-export async function facebookMetrics(): Promise<FacebookMetrics> {
-  const conn = connection();
+export async function facebookMetrics(account: SocialAccount = 'kids'): Promise<FacebookMetrics> {
+  const conn = connection(account);
   const page = await graphFetch<{ followers_count?: number }>(`${GRAPH}/${conn.pageId}?${query(conn.pageToken, { fields: 'followers_count' })}`);
-  const videos = await pageVideos();
+  const videos = await pageVideos(account);
   return {
     followers: Number(page.followers_count ?? 0),
     videoViews: videos.reduce((sum, v) => sum + Number(v.views ?? 0), 0),

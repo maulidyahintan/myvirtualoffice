@@ -1,0 +1,239 @@
+{
+  "id": "badan-mamas-panas-tidak-bisa-main-hujan--b949",
+  "created": "2026-12-18T06:14:07.730Z",
+  "modified": "2026-12-18T06:59:18.769Z",
+  "status": "needs_script_approval",
+  "idea": {
+    "title": "Badan Mamas Panas, Tidak Bisa Main Hujan! Ibu Usap Kepala dan Baca Doa Rasulullah ﷺ",
+    "series": "kisah-sebelum-tidur",
+    "age": "4-6",
+    "moralMessage": "Saat sakit, kita bersabar dan berdoa. Ibu membacakan doa 'Allahumma rabban nas, adzhibil ba's...' (HR. Bukhari no. 5743, Muslim no. 2191). Kata Rasulullah ﷺ, sakit yang dialami seorang muslim menghapus kesalahannya (HR. Bukhari no. 5641, Muslim no. 2573). Sedih boleh, tapi kita ingat bahwa Allah yang menyembuhkan.",
+    "format": "standard",
+    "reason": "Desember adalah puncak musim hujan, saat anak sering demam. Emosinya jelas: Mamas kesal dan sedih karena tidak boleh main. Pola masalah + emosi yang ditenangkan adalah pola terkuat di channel. Video dibuka dengan misteri 'Kenapa Mamas tidak boleh keluar?' (Mamas menatap hujan dari jendela, Ali memanggil dari luar), tanpa salam pembuka. Format standard dibutuhkan untuk jam tonton YPP, dan suasana yang tenang cocok untuk diputar sebelum tidur.",
+    "references": [
+      "HR. Bukhari no. 5743, Muslim no. 2191 (doa untuk orang sakit)",
+      "HR. Bukhari no. 5641, Muslim no. 2573 (sakit menghapus kesalahan)",
+      "https://www.youtube.com/watch?v=0SaQ0g8s_Po (Kabi, cerita hujan + 'Ada Allah', 11.822 views/hari)",
+      "Retensi: Hujan Deras Sekali! Mamas takut (1.008%)"
+    ]
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-12-18T06:14:07.730Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-18T06:54:58.113Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-18T06:55:02.295Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-18T06:56:02.604Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T06:56:30.647Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T06:56:31.481Z",
+      "by": "penulis",
+      "message": "Naskah 339 kata, kurang dari 350 kata — dikembangkan"
+    },
+    {
+      "time": "2026-12-18T06:56:31.482Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-18T06:57:15.634Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T06:57:16.481Z",
+      "by": "penulis",
+      "message": "Bacaan Arab masih bercampur kalimat Indonesia di scene 10 — dipisahkan"
+    },
+    {
+      "time": "2026-12-18T06:57:16.482Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-2"
+    },
+    {
+      "time": "2026-12-18T06:58:12.002Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T06:58:43.112Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T06:58:43.705Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-18T06:59:18.348Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T06:59:18.769Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    }
+  ],
+  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "script": {
+    "title": "Badan Mamas Panas, Tidak Bisa Main Hujan! Ibu Usap Kepala dan Baca Doa Rasulullah ﷺ",
+    "summary": "Ali mengajak Mamas main hujan, tapi Mamas sedang demam. Mamas kesal dan diam-diam mencoba keluar, tapi kepalanya pusing. Ibu memeluknya, lalu mengompres dahinya (dan Mochi malah tidur di atas kain kompres yang dingin, lalu bersin kecil). Mamas minum obat dengan Bismillah. Setelah itu Ibu mengusap kepalanya sambil membaca doa Rasulullah ﷺ untuk orang sakit, lalu menjelaskan bahwa sakit yang dihadapi dengan sabar menghapus kesalahan. Ibu juga memberi contoh sabar saat sakit: tidak marah-marah, mau minum obat, dan mau istirahat. Pertanyaan di awal terjawab di akhir: benda yang diselipkan Ali di bawah pintu ternyata perahu kertas bertuliskan \"Cepat sembuh, Mamas!\". Mamas berjanji membalasnya dan tidur dengan tenang. Sedih boleh, tapi kita bersabar, berdoa, dan ingat bahwa Allah yang menyembuhkan.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "friend",
+        "narration": "Mamas! Ayo main hujan! Genangannya besar sekali!",
+        "visualDirection": "rainy-window: Ali berpayung di luar, melambai ke arah jendela; Mamas menempelkan tangan di kaca dari dalam."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Assalamu'alaikum, adik-adik! Mamas hanya diam di balik jendela. Kenapa Mamas tidak keluar, ya? Lalu Ali menyelipkan sesuatu di bawah pintu. Apa, ya, itu?",
+        "visualDirection": "house-front: Ali berpayung membungkuk menyelipkan benda kecil terlipat di bawah pintu, lalu berlari pulang."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ibu, Mamas mau main sama Ali! Sebentar saja, ya? Boleh, ya? Mamas pakai jas hujan, deh. Nanti tidak basah!",
+        "visualDirection": "living-room: Mamas menarik-narik ujung abaya Ibu dengan badan merengek."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Mas, coba Ibu pegang dahinya. Badanmu panas sekali. Mamas sedang demam. Kalau kehujanan, nanti sakitnya tambah parah.",
+        "visualDirection": "living-room: Ibu berjongkok, punggung tangannya menyentuh dahi Mamas dengan lembut."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas cemberut. Diam-diam dia berjinjit ke pintu. Tapi baru beberapa langkah, kepalanya pusing. Mamas terduduk di lantai. Mochi datang mengendus-endus pipinya. \"Ibu... kepala Mamas pusing. Mamas sedih. Kenapa Mamas harus sakit? Mamas kan mau main!\"",
+        "visualDirection": "living-room: Mamas terduduk dekat pintu memeluk lutut sambil terisak pelan, Mochi mengendus pipinya, Ibu bergegas mendekat; suasana redup karena hujan."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Sini, Sayang. Sedih itu boleh. Menangis juga boleh. Tapi keluar diam-diam tidak boleh, ya. Lihat, badan Mamas belum kuat.",
+        "visualDirection": "living-room: Ibu memeluk Mamas erat, mengusap punggungnya."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas mengangguk malu. \"Maaf, Ibu.\" Ibu menggendong Mamas ke kasur, lalu menaruh kain kompres di dahinya. Tiba-tiba Mochi melompat, menarik kain itu, lalu tidur di atasnya! Eh, kainnya dingin! Bulu Mochi berdiri, dan Mochi kabur ke bawah selimut. Mochi mengintip keluar, kumisnya bergoyang, lalu bersin kecil. Hatchi! Mamas tertawa kecil.",
+        "visualDirection": "bedroom-storm: Mochi meringkuk di atas kain kompres, lalu melompat kaget dengan bulu mengembang dan mengintip dari bawah selimut; Mamas tertawa di kasur, Ibu tersenyum."
+      },
+      {
+        "type": "question",
+        "speaker": "narrator",
+        "narration": "Adik-adik, kalau sedang sakit dan tidak boleh main, apa yang sebaiknya Mamas lakukan? Coba pikirkan dulu, ya...",
+        "visualDirection": "bedroom-storm: Mamas berbaring berselimut menatap jendela yang basah, lampu tidur hangat menyala."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Mas, yang menyembuhkan itu Allah. Minum obat dan istirahat adalah usaha kita. Ini obatnya, memang sedikit pahit. Kita mulai dengan Bismillah, ya. Yuk, adik-adik, ikut Mamas:",
+        "visualDirection": "bedroom-storm: Ibu duduk di tepi kasur memegang sendok obat di depan Mamas."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Bismillāh!",
+        "visualDirection": "bedroom-storm: Mamas memejamkan mata dan membuka mulut menerima sendok obat dari Ibu."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Nah, habis. Pintar! Lalu kita berdoa. Ibu usap kepala Mamas, ya, sambil membaca doa yang diajarkan Rasulullah ﷺ.",
+        "visualDirection": "bedroom-storm: Ibu meletakkan sendok, lalu tangan kanannya mengusap kepala Mamas dengan lembut."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mother",
+        "narration": "Allāhumma rabban-nās, adzhibil ba's, isyfihi wa antasy-syāfī, lā syifā'a illā syifā'uk, syifā'an lā yughādiru saqamā.",
+        "visualDirection": "bedroom-storm: Ibu mengusap kepala Mamas sambil berdoa, Mamas memejamkan mata dengan tenang, hujan pelan di jendela."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya: Ya Allah, Tuhan manusia, hilangkanlah penyakit ini. Sembuhkanlah dia, Engkaulah Yang Maha Menyembuhkan. Tidak ada kesembuhan selain dari-Mu, kesembuhan yang tidak menyisakan sakit. Yuk, adik-adik, ikut ucapkan bersama Mamas: Aamiin!",
+        "visualDirection": "bedroom-storm: Mamas dan Ibu menengadahkan tangan, Mochi mengintip dari bawah selimut."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Aamiin... Ibu, sakit itu tidak enak. Badan panas, kepala pusing, tidak bisa main. Memangnya sakit ada gunanya?",
+        "visualDirection": "bedroom-storm: Mamas menoleh ke Ibu dengan kepala sedikit miring, penasaran."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Ada, Mas. Rasulullah bersabda, artinya: 'Tidaklah seorang muslim tertimpa lelah, sakit, atau sedih, bahkan tertusuk duri, kecuali Allah menghapus sebagian kesalahannya.' (HR. Bukhari dan Muslim). Jadi kalau Mamas sabar, sakitnya jadi kebaikan. Sabar itu tidak marah-marah. Mau minum obat, mau istirahat, dan tetap berdoa. Kalau bosan, Mamas boleh dengar cerita atau main pelan-pelan di kasur.",
+        "visualDirection": "bedroom-storm: Ibu membetulkan selimut Mamas, cahaya lampu tidur hangat."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Lalu Ibu mengambil benda dari bawah pintu tadi. Ternyata perahu kertas dari Ali! Ada tulisannya: 'Cepat sembuh, Mamas! Nanti kita main bersama.' Mamas tersenyum lebar. \"Ibu, nanti kalau sudah sembuh, Mamas mau buat perahu juga untuk Ali. Supaya Ali senang!\" Ibu mengangguk. \"Masya Allah, itu baik sekali, Mas.\" Mamas berbisik, \"Mamas sabar istirahat dulu. Nanti kita main perahu, Ali!\" Adik-adik, kalau sakit, sedih itu boleh. Tapi kita sabar dan berdoa, karena Allah yang menyembuhkan. Selamat tidur, adik-adik!",
+        "visualDirection": "bedroom-night: Mamas memegang perahu kertas bertuliskan pesan di samping Ibu, lalu meletakkannya di dekat bantal dan tertidur lelap; Mochi mendengkur di kaki kasur, hujan reda, lampu tidur redup."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "doa",
+        "arabicText": "اللَّهُمَّ رَبَّ النَّاسِ، أَذْهِبِ الْبَاسَ، اشْفِهِ وَأَنْتَ الشَّافِي، لَا شِفَاءَ إِلَّا شِفَاؤُكَ، شِفَاءً لَا يُغَادِرُ سَقَمًا",
+        "latin": "Allāhumma rabban-nās, adzhibil ba's, isyfihi wa antasy-syāfī, lā syifā'a illā syifā'uk, syifā'an lā yughādiru saqamā.",
+        "translation": "Ya Allah, Tuhan manusia, hilangkanlah penyakit ini. Sembuhkanlah dia, Engkaulah Yang Maha Menyembuhkan. Tidak ada kesembuhan selain kesembuhan dari-Mu, kesembuhan yang tidak menyisakan sakit.",
+        "source": "HR. Bukhari no. 5743, Muslim no. 2191"
+      },
+      {
+        "type": "hadits",
+        "arabicText": "مَا يُصِيبُ الْمُسْلِمَ مِنْ نَصَبٍ وَلَا وَصَبٍ وَلَا هَمٍّ وَلَا حُزْنٍ وَلَا أَذًى وَلَا غَمٍّ، حَتَّى الشَّوْكَةِ يُشَاكُهَا، إِلَّا كَفَّرَ اللَّهُ بِهَا مِنْ خَطَايَاهُ",
+        "latin": "",
+        "translation": "Tidaklah seorang muslim tertimpa keletihan, sakit, kegelisahan, kesedihan, gangguan, atau kesusahan, bahkan duri yang menusuknya, kecuali Allah menghapus dengannya sebagian kesalahannya.",
+        "source": "HR. Bukhari no. 5641, Muslim no. 2573"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "LOLOS. Pembuka langsung masuk ke kejadian (Ali mengajak main hujan). Pertanyaan di awal, 'benda apa yang diselipkan Ali?', baru dijawab di scene 16. Perasaan Mamas jelas berubah: kesal dan sedih, lalu tenang dan ingin membalas kebaikan Ali. Panjangnya 427 kata, masih dalam batas.",
+      "Syariat aman. Tidak ada visualisasi Nabi, sahabat, atau malaikat. Lafaz hadits tidak dibacakan; scene 15 hanya menyebut arti dan sumbernya. Doa (scene 12) dan Bismillah (scene 10) masing-masing punya scene sendiri, terpisah dari artinya (scene 13). Tidak ada ayat Al-Qur'an yang dibacakan, jadi aturan pembicara mamas untuk ayat tidak berlaku. Doa dibacakan Ibu, dan itu wajar karena ini doa untuk orang lain (isyfihi).",
+      "Konsekuensinya jelas: Mamas keluar diam-diam, lalu pusing dan terduduk. Setelah itu Mamas minta maaf dan Ibu menasihati dengan lembut. Tidak ada ancaman yang menakutkan.",
+      "Perbaikan kecil (opsional): samakan teks Arab doa di evidences dengan latinnya. Arabnya tertulis 'الْبَاسَ' tanpa hamzah, sedangkan latinnya \"ba's\". Sarankan pakai 'الْبَأْسَ' (sama-sama diriwayatkan) supaya konsisten di layar.",
+      "Perbaikan kecil (opsional): beberapa dialog Mamas ada di scene narator. Contohnya scene 5 (\"Ibu... kepala Mamas pusing...\"), scene 7 (\"Maaf, Ibu.\"), dan scene 16 (\"Ibu, nanti kalau sudah sembuh...\", \"Mamas sabar istirahat dulu...\"). Kalimat Ibu di scene 16 (\"Masya Allah, itu baik sekali, Mas.\") juga masuk scene narator. Pecah jadi scene sendiri dengan speaker 'mamas' atau 'mother' supaya suaranya sesuai tokoh. Scene 16 juga terlalu panjang (±85 kata) untuk satu scene.",
+      "Perbaikan kecil (opsional): di scene 15, tulis 'Rasulullah ﷺ bersabda' supaya konsisten dengan scene 11.",
+      "Perbaikan kecil (opsional): beberapa kalimat lebih dari 12 kata, misalnya kutipan hadits di scene 15 dan 'Ibu menggendong Mamas ke kasur, lalu menaruh kain kompres di dahinya.' Kutipan hadits wajar panjang. Kalimat cerita lainnya bisa dipecah dua.",
+      "Momen lucu Mochi (tidur di kain kompres yang dingin lalu bersin) dan ajakan ke penonton (Bismillah, Aamiin, pertanyaan di scene 8) sudah ada dan cukup hidup."
+    ],
+    "humanCheck": [
+      "DOA (scene 12): 'Allāhumma rabban-nās, adzhibil ba's, isyfihi wa antasy-syāfī, lā syifā'a illā syifā'uk, syifā'an lā yughādiru saqamā.' Sumber: HR. Bukhari no. 5743 dan Muslim no. 2191, dari Aisyah r.a. Nabi ﷺ mengusap orang sakit dengan tangan kanan sambil membaca doa ini. Cek teks Arab (الْبَاسَ atau الْبَأْسَ), latin, dan nomornya.",
+      "Arti doa (scene 13): 'Ya Allah, Tuhan manusia, hilangkanlah penyakit ini. Sembuhkanlah dia, Engkaulah Yang Maha Menyembuhkan. Tidak ada kesembuhan selain dari-Mu, kesembuhan yang tidak menyisakan sakit.' Cek kesesuaian terjemahannya.",
+      "HADITS (scene 15): 'Tidaklah seorang muslim tertimpa lelah, sakit, atau sedih, bahkan tertusuk duri, kecuali Allah menghapus sebagian kesalahannya.' Sumber di evidences: HR. Bukhari no. 5641 dan Muslim no. 2573. Di Bukhari, hadits ini ada di no. 5641–5642, dari Abu Sa'id dan Abu Hurairah. Lafaz Muslim sedikit berbeda. Cek nomor dan apakah teks Arab di evidences sesuai lafaz Bukhari.",
+      "Bismillah sebelum minum obat (scene 9–10): ini adab umum makan dan minum, tidak diklaim sebagai keutamaan khusus. Cek bahwa memang tidak ada kesan dalil khusus.",
+      "Penekanan 'kalau Mamas sabar, sakitnya jadi kebaikan' untuk anak 4 tahun yang belum mukallaf. Maknanya didukung hadits 'amrul mu'min kulluhu khair' (HR. Muslim no. 2999). Pastikan pemilik channel setuju dengan pembingkaian 'menghapus kesalahan' untuk anak kecil.",
+      "Pastikan visual adegan obat tidak menampilkan merek obat atau dosis tertentu (menghindari kesan komersial atau saran medis)."
+    ]
+  }
+}

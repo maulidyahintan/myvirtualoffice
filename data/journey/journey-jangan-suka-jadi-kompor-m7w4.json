@@ -1,0 +1,446 @@
+{
+  "id": "journey-jangan-suka-jadi-kompor-m7w4",
+  "status": "ready",
+  "created": "2026-12-18T08:11:47.188Z",
+  "updated": "2026-12-19T11:03:55.142Z",
+  "idea": {
+    "theme": "jangan suka jadi kompor",
+    "feeling": "kadang kita suka kebawa suasana, ketika ada orang punya masalah, kita ikut…",
+    "angle": "",
+    "evidence": "al lahab",
+    "ownerNotes": "kadang kita suka kebawa suasana, ketika ada orang punya masalah, kita ikut kebawa suasana membicarakan, berghibah, dan tanpa sadar bisikan setan masuk. kita bukannya membantu mereka menyelesaikan masalahnya/meredamkan emosinya, tapi kita malah menyulutnya. kita buat mereka semakin berapi apai. jangan yaa, yuk belajar dari al quran. karena ingat, semua yg kita ucapkan ada pertanggung jawabannya. apapun itu."
+  },
+  "log": [
+    {
+      "time": "2026-12-18T08:11:47.188Z",
+      "by": "pemilik",
+      "message": "Ide: kadang kita suka kebawa suasana, ketika ada orang punya masalah, kita ikut…"
+    },
+    {
+      "time": "2026-12-18T08:11:47.189Z",
+      "by": "pemilik",
+      "message": "Ide dari pemilik; langsung ditulis"
+    },
+    {
+      "time": "2026-12-18T08:11:48.331Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-18T08:12:51.640Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-18T08:30:15.714Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui; mengisi suara AI"
+    },
+    {
+      "time": "2026-12-18T08:30:38.980Z",
+      "by": "journey-caption",
+      "message": "Caption ditulis untuk 5 platform"
+    },
+    {
+      "time": "2026-12-18T08:30:38.983Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-18T08:36:25.885Z",
+      "by": "pengisi-suara",
+      "message": "7 beat sudah bersuara"
+    },
+    {
+      "time": "2026-12-18T08:36:25.886Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-18T08:40:22.338Z",
+      "by": "animator",
+      "message": "Animasi doodle 7 adegan ditulis (percobaan ke-1)"
+    },
+    {
+      "time": "2026-12-18T08:40:46.035Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-18T08:42:38.455Z",
+      "by": "pemilik",
+      "message": "Disetujui; tayang di YouTube 2026-12-19 16:00. Platform lain diposting manual kapan saja lalu dicentang"
+    },
+    {
+      "time": "2026-12-18T08:42:48.823Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-19T09:00:00.000Z: https://www.youtube.com/shorts/-ZycwuqbUIY"
+    },
+    {
+      "time": "2026-12-18T08:43:17.292Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-18T14:24:44.838Z",
+      "by": "journey-caption",
+      "message": "Caption ditulis: 9 dari 9 (kata kunci: jangan jadi kompor saat teman curhat)"
+    },
+    {
+      "time": "2026-12-18T14:31:29.057Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-18T14:31:29.398Z",
+      "by": "kalender",
+      "message": "Gagal membuat jadwal di Google Kalender: Google Calendar API has not been used in project 546423402128 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/calendar-json.googleapis.com/overview?project=546423402128 then retry. If you enabled this API recently, wait a few minutes for the action to p"
+    },
+    {
+      "time": "2026-12-18T14:34:17.291Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-19T10:41:13.994Z",
+      "by": "spreadsheet",
+      "message": "Centang diperbarui dari Google Spreadsheet"
+    },
+    {
+      "time": "2026-12-19T10:45:40.556Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-19T10:46:04.792Z",
+      "by": "video-creator",
+      "message": "Reel & carousel dirender ulang; status tetap"
+    },
+    {
+      "time": "2026-12-19T10:47:11.398Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-19T10:47:12.293Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-19T10:49:26.896Z",
+      "by": "spreadsheet",
+      "message": "Centang diperbarui dari Google Spreadsheet"
+    },
+    {
+      "time": "2026-12-19T10:58:45.998Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 1 acara"
+    },
+    {
+      "time": "2026-12-19T11:03:55.142Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    }
+  ],
+  "script": {
+    "title": "Jangan Jadi Kompor: Belajar dari \"Pembawa Kayu Bakar\" (QS. Al-Lahab: 4)",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Niatnya membela teman, tapi malah ikut menyulut api? Ada satu ayat untuk kita.",
+        "onScreen": "Niatnya membela teman, malah ikut menyulut api?"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Temanmu cerita masalahnya. Kamu ikut kesal, ikut membicarakan orang itu. Rasanya seperti setia kawan. Padahal, apinya jadi makin besar.",
+        "onScreen": "Rasanya setia kawan, padahal apinya makin besar"
+      },
+      {
+        "kind": "verse",
+        "narration": "Allah menyebut istri Abu Lahab, sebagai pembawa kayu bakar.",
+        "onScreen": "\"...pembawa kayu bakar.\"",
+        "arabic": "وَامْرَأَتُهُ حَمَّالَةَ الْحَطَبِ",
+        "source": "QS. Al-Lahab: 4"
+      },
+      {
+        "kind": "story",
+        "narration": "Sebagian ulama salaf, yang dinukil Ibnu Katsir, menjelaskan, ia suka berjalan membawa adu domba di antara manusia. Kata-katanya menjadi kayu bakar, yang menyalakan api permusuhan.",
+        "onScreen": "Kata-kata bisa jadi kayu bakar yang menyalakan permusuhan",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Lahab: 4"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Ini bukan untuk menuduh siapa pun. Ini pengingat untuk diri kita sendiri. Karena setiap kata yang kita ucapkan, dicatat, dan ada pertanggungjawabannya di hadapan Allah.",
+        "onScreen": "Jangan jadi pembawa kayu bakar. Jadilah yang membawa air.",
+        "source": "QS. Qaf: 18"
+      },
+      {
+        "kind": "step",
+        "narration": "Mulai hari ini, saat ada yang curhat, tahan lisan sebentar. Ingat pesan Rasulullah, berkata baik, atau diam. Dengarkan, tenangkan, lalu doakan dia.",
+        "onScreen": "Saat ada yang curhat: dengarkan, tenangkan, doakan",
+        "source": "HR. Bukhari no. 6018 dan Muslim no. 47"
+      },
+      {
+        "kind": "cta",
+        "narration": "Yuk, kita jaga lisan, dan minta Allah melembutkan hati kita.",
+        "onScreen": "Yuk, jaga lisan dan minta Allah melembutkan hati kita"
+      }
+    ],
+    "evidences": [
+      {
+        "text": "وَامْرَأَتُهُ حَمَّالَةَ الْحَطَبِ — \"Dan (begitu pula) istrinya, pembawa kayu bakar.\"",
+        "source": "QS. Al-Lahab: 4"
+      },
+      {
+        "text": "Ibnu Katsir menukil dari Mujahid, 'Ikrimah, Al-Hasan, Qatadah, Ats-Tsauri, dan As-Suddi bahwa makna \"pembawa kayu bakar\" adalah ia berjalan menyebarkan namimah (adu domba) di antara manusia. Ada juga pendapat bahwa ia meletakkan duri di jalan yang dilalui Rasulullah ﷺ.",
+        "source": "Tafsir Ibnu Katsir, tafsir QS. Al-Lahab: 4"
+      },
+      {
+        "text": "مَا يَلْفِظُ مِنْ قَوْلٍ إِلَّا لَدَيْهِ رَقِيبٌ عَتِيدٌ — \"Tidak ada satu kata pun yang diucapkannya melainkan ada di dekatnya malaikat pengawas yang selalu siap (mencatat).\"",
+        "source": "QS. Qaf: 18"
+      },
+      {
+        "text": "مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ — \"Barang siapa beriman kepada Allah dan hari akhir, hendaklah ia berkata baik atau diam.\"",
+        "source": "HR. Bukhari no. 6018 dan Muslim no. 47"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Niatnya membela teman, malah ikut menyulut api?",
+        "body": "Satu ayat pendek yang mengingatkan kita tentang \"kayu bakar\" di lisan kita."
+      },
+      {
+        "kind": "body",
+        "title": "Pernah begini?",
+        "body": "Teman cerita masalahnya. Kita ikut kesal, ikut membicarakan orangnya, ikut menambah-nambahi. Rasanya setia kawan. Padahal, bukannya reda, apinya justru makin besar."
+      },
+      {
+        "kind": "verse",
+        "title": "Pembawa kayu bakar",
+        "body": "\"Dan (begitu pula) istrinya, pembawa kayu bakar.\"",
+        "arabic": "وَامْرَأَتُهُ حَمَّالَةَ الْحَطَبِ",
+        "source": "QS. Al-Lahab: 4"
+      },
+      {
+        "kind": "body",
+        "title": "Apa maksudnya?",
+        "body": "Ibnu Katsir menukil dari Mujahid, Qatadah, dan ulama salaf lainnya: ia suka berjalan menyebarkan adu domba di antara manusia. Kata-katanya menjadi kayu bakar yang menyalakan api permusuhan.",
+        "source": "Tafsir Ibnu Katsir"
+      },
+      {
+        "kind": "body",
+        "title": "Pengingat untuk diri sendiri",
+        "body": "Jangan jadi pembawa kayu bakar.\nJadilah yang membawa air."
+      },
+      {
+        "kind": "verse",
+        "title": "Setiap kata tercatat",
+        "body": "\"Tidak ada satu kata pun yang diucapkannya melainkan ada di dekatnya malaikat pengawas yang selalu siap (mencatat).\"",
+        "arabic": "مَا يَلْفِظُ مِنْ قَوْلٍ إِلَّا لَدَيْهِ رَقِيبٌ عَتِيدٌ",
+        "source": "QS. Qaf: 18"
+      },
+      {
+        "kind": "body",
+        "title": "Langkah kecil hari ini",
+        "body": "Saat ada yang curhat, tahan lisan sebentar. Ingat pesan Rasulullah ﷺ: berkata baik, atau diam. Dengarkan, tenangkan, lalu doakan dia.",
+        "source": "HR. Bukhari no. 6018 dan Muslim no. 47"
+      },
+      {
+        "kind": "cta",
+        "body": "Yuk, kita jaga lisan dan minta Allah melembutkan hati kita."
+      }
+    ],
+    "caption": "Kadang niat kita baik, ingin membela teman yang sedang ada masalah. Tapi tanpa sadar kita ikut kesal, ikut membicarakan, ikut menambah-nambahi. Bukannya meredakan, kita malah membuat apinya makin besar.\n\nAllah menyebut istri Abu Lahab sebagai \"pembawa kayu bakar\" (QS. Al-Lahab: 4). Dalam Tafsir Ibnu Katsir, sebagian ulama salaf seperti Mujahid dan Qatadah menjelaskan bahwa ia suka berjalan menyebarkan adu domba di antara manusia. Kata-katanya menjadi kayu bakar yang menyalakan permusuhan.\n\nIni pengingat untuk diri kita sendiri. Setiap kata yang kita ucapkan dicatat (QS. Qaf: 18). Rasulullah ﷺ berpesan, \"Barang siapa beriman kepada Allah dan hari akhir, hendaklah ia berkata baik atau diam\" (HR. Bukhari no. 6018 dan Muslim no. 47).\n\nSemoga Allah menjaga lisan kita, melembutkan hati kita, dan menjadikan kita orang yang meredakan, bukan yang menyulut. Mari serahkan hati kita kepada Allah dan memohon agar Allah membimbing setiap kata yang kita ucapkan.",
+    "hashtags": [
+      "renunganislam",
+      "jagalisan",
+      "ghibah",
+      "adudomba",
+      "nasihatislami",
+      "pengingatdiri",
+      "tafsiralquran",
+      "alquran",
+      "muslimah",
+      "hijrah",
+      "quotesislami",
+      "akhlakmulia",
+      "alLahab",
+      "sahabatsurga",
+      "tasniejourney"
+    ],
+    "shortTitle": "Jangan Jadi Kompor! Makna \"Pembawa Kayu Bakar\" di QS. Al-Lahab",
+    "voice": "female"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "Syariat aman. QS. Al-Lahab: 4 dan QS. Qaf: 18 benar, baik teks Arab maupun maknanya. HR. Bukhari no. 6018 dan Muslim no. 47 ('berkata baik atau diam') shahih, nomornya juga benar. Narasi tidak memuat huruf Arab atau transliterasi. Tidak ada visualisasi Nabi, sahabat, atau malaikat.",
+      "Tafsir: makna 'pembawa kayu bakar = menyebar namimah' memang dinukil Ibnu Katsir dari Mujahid dan ulama salaf lainnya. Kata 'sebagian ulama salaf' di beat story sudah tepat, karena Ibnu Katsir juga membawakan pendapat lain (duri di jalan, dan membawa kayu bakar untuk suaminya di neraka). Jangan diubah jadi 'makna ayat ini adalah…', karena itu menyempitkan tafsirnya.",
+      "Hook (beat 1) kuat dan pendek: kalimat pertama 8 kata, seluruh hook 13 kata. Langsung menyebut keadaan penonton dan memberi alasan untuk terus menonton. Layak dipakai sebagai judul besar.",
+      "Saran kecil untuk beat 2 (feeling): validasinya masih tipis. Tambahkan satu kalimat pendek sebelum 'Padahal…', misalnya 'Wajar, karena kamu peduli.' Dengan begitu penonton merasa dipahami dulu, baru diingatkan.",
+      "Beat 5: teks layar 'Jangan jadi pembawa kayu bakar. Jadilah yang membawa air.' sangat layak di-screenshot. Pertahankan. Kalimat 'ini bukan untuk menuduh siapa pun' juga sudah tepat, supaya penonton tidak merasa disamakan dengan istri Abu Lahab.",
+      "Ajakan penutup lembut dan mengajak kembali kepada Allah, tanpa meminta simpan, kirim, atau follow. Caption juga bersih. Suara perempuan cocok dengan audiens muslimah."
+    ]
+  },
+  "captions": {
+    "instagram": {
+      "caption": "Niatnya setia kawan, tapi kenapa masalah temanmu malah makin panas setelah kamu ikut bicara?\n\nKalau kamu pernah begitu, kamu tidak sendirian. Ini pengingat untuk kita semua: jangan jadi kompor saat teman curhat, walaupun niatnya membela.\n\nAllah menyebut istri Abu Lahab sebagai \"pembawa kayu bakar\" (QS. Al-Lahab: 4). Sebagian ulama salaf yang dinukil Ibnu Katsir menjelaskan, ia suka menyebarkan adu domba di antara manusia. Kata-katanya menjadi kayu bakar yang menyalakan api permusuhan (Tafsir Ibnu Katsir, QS. Al-Lahab: 4). Setiap kata kita pun dicatat (QS. Qaf: 18).\n\nLangkah kecil hari ini: saat ada yang curhat, tahan lisan sebentar. Berkata baik, atau diam (HR. Bukhari no. 6018 dan Muslim no. 47). Dengarkan, tenangkan, lalu doakan dia.\n\nKamu tipe yang refleks ikut kesal, atau yang bisa menahan diri dulu? 🤍",
+      "hashtags": [
+        "pengingatdiri",
+        "muslimah",
+        "jagalisan",
+        "adudomba",
+        "namimah"
+      ]
+    },
+    "tiktok": {
+      "caption": "Jangan jadi kompor saat teman curhat, walaupun niatnya membela. Allah menyebut \"pembawa kayu bakar\" dalam QS. Al-Lahab: 4, dan ini pengingat untuk kita semua. Pernah nggak, niatnya menenangkan tapi malah ikut memanaskan?",
+      "hashtags": [
+        "pengingatdiri",
+        "jagalisan",
+        "adudomba",
+        "namimah"
+      ]
+    },
+    "youtube": {
+      "caption": "Niat membela teman, tapi malah ikut menyulut api? Renungan singkat tentang jangan jadi kompor saat teman curhat, dari makna \"pembawa kayu bakar\" dalam QS. Al-Lahab: 4, yaitu orang yang suka menyebarkan adu domba (namimah). Ditutup dengan satu langkah kecil menjaga lisan: berkata baik, atau diam.\n\nSumber: QS. Al-Lahab: 4; Tafsir Ibnu Katsir, QS. Al-Lahab: 4; QS. Qaf: 18; HR. Bukhari no. 6018 dan Muslim no. 47.",
+      "hashtags": [
+        "jagalisan",
+        "adudomba",
+        "namimah"
+      ],
+      "title": "Jangan Jadi Kompor Saat Teman Curhat (QS. Al-Lahab: 4)"
+    },
+    "facebook": {
+      "caption": "Jangan jadi kompor saat teman curhat. Kalimatnya sederhana, tapi sering terlupa, apalagi saat hati kita ingin membela. Teman datang membawa sedihnya, kita ikut kesal, ikut membicarakan orang itu. Rasanya setia kawan. Padahal, apinya malah makin besar.\n\nAllah menyebut istri Abu Lahab sebagai \"pembawa kayu bakar\" (QS. Al-Lahab: 4). Sebagian ulama salaf yang dinukil Ibnu Katsir menjelaskan, ia suka berjalan membawa adu domba di antara manusia (Tafsir Ibnu Katsir, QS. Al-Lahab: 4). Ini bukan untuk menuduh siapa pun, tapi cermin untuk diri kita sendiri, karena setiap kata dicatat (QS. Qaf: 18).\n\nSemoga Allah menjaga lisan kita, melembutkan hati kita, dan menjadikan kita peredam, bukan penyulut. Aamiin 🤲",
+      "hashtags": [
+        "jagalisan",
+        "adudomba",
+        "pengingatdiri"
+      ]
+    }
+  },
+  "audio": [
+    "suara-1-mxsqb8cm.wav",
+    "suara-2-mxsqckq2.wav",
+    "suara-3-mxsqdm85.wav",
+    "suara-4-mxsqeigs.wav",
+    "suara-5-mxsqgctz.wav",
+    "suara-6-mxsqha5n.wav",
+    "suara-7-mxsqhwv0.wav"
+  ],
+  "audioSeconds": [
+    7.130958333333333,
+    12.250958333333333,
+    4.850958333333334,
+    15.770958333333333,
+    12.930958333333333,
+    15.090958333333333,
+    5.010958333333333
+  ],
+  "voiceModel": "gemini-2.5-flash-preview-tts",
+  "animationKey": "cce2df8b",
+  "files": {
+    "reel": "reel.mp4",
+    "slides": [
+      "slide-01.jpg",
+      "slide-02.jpg",
+      "slide-03.jpg",
+      "slide-04.jpg",
+      "slide-05.jpg",
+      "slide-06.jpg",
+      "slide-07.jpg",
+      "slide-08.jpg"
+    ],
+    "carouselZip": "carousel.zip"
+  },
+  "scheduledFor": "2026-12-19T16:00",
+  "posted": {
+    "instagram": {
+      "at": "2026-12-19T10:41:13.994Z"
+    },
+    "tiktok": {
+      "at": "2026-12-19T10:41:13.994Z"
+    },
+    "youtube": {
+      "at": "2026-12-18T08:42:48.823Z",
+      "url": "https://www.youtube.com/shorts/-ZycwuqbUIY"
+    },
+    "facebook": {
+      "at": "2026-12-19T10:49:26.896Z"
+    }
+  },
+  "drive": {
+    "folderId": "1v_nreNQIkERsDKvxt42jIEE7s_wv4PTc",
+    "url": "https://drive.google.com/drive/folders/1v_nreNQIkERsDKvxt42jIEE7s_wv4PTc",
+    "uploadedAt": "2026-12-19T10:47:11.398Z",
+    "files": {
+      "reel.mp4": "1O7EvqBWpNWpaH6-qGNbkY8vQQM0B7b4h",
+      "slide-01.jpg": "1ZIU_nOrQSfcB2l9k8HHOWHSdnIPQBC85",
+      "slide-02.jpg": "1O4nY-cxw7hWa4rLEbnycezo-33cXx0Gm",
+      "slide-03.jpg": "1h9_KYc8Nnc81PK--IMUCqcraEvogLR66",
+      "slide-04.jpg": "1dlM_Ys0a9kx2e7Pc0BBqsnyiAiJ3WVuq",
+      "slide-05.jpg": "12vlMuLTLOypit0KIojmWjJw3OHl5EvaA",
+      "slide-06.jpg": "1kj5Pb7ZjtM6Q3TH1cS5mHC9JrHmqBa5y",
+      "slide-07.jpg": "1OPbcYh5izq_7Fss_nvS4CO8fs2yZAtXn",
+      "slide-08.jpg": "1qxrioX_Z3M1VopsZ9-A9UeUXGPk3dhkm",
+      "caption.txt": "1-9RImJH16TDgpMq2ywYYiMBXs2czWh41"
+    }
+  },
+  "carouselCaptions": {
+    "instagram": {
+      "caption": "Jangan jadi kompor saat teman curhat: satu ayat tentang \"pembawa kayu bakar\" yang menegur kita dengan lembut.\n\nSlide ini bukan untuk menunjuk orang lain. Isinya cermin untuk diri sendiri, dari QS. Al-Lahab: 4 sampai pesan Rasulullah ﷺ tentang berkata baik atau diam. Geser pelan-pelan, slide terakhir untukmu 🌿\n\nKadang yang teman butuhkan bukan tambahan kayu bakar, tapi air: didengar, ditenangkan, lalu didoakan.\n\nMenurutmu, \"air\" apa yang paling menenangkan saat kamu sedang curhat?",
+      "hashtags": [
+        "muhasabahdiri",
+        "muslimah",
+        "jagalisan",
+        "adudomba",
+        "namimah"
+      ]
+    },
+    "facebook": {
+      "caption": "Catatan renungan hari ini, tentang jangan jadi kompor saat teman curhat. Sering kali kita merasa sedang membela, padahal tanpa sadar ikut menambah-nambahi cerita sampai apinya makin besar.\n\nDalam QS. Al-Lahab: 4, Allah menyebut \"pembawa kayu bakar\". Ibnu Katsir menukil dari Mujahid, Qatadah, dan ulama salaf lainnya bahwa maknanya adalah orang yang menyebarkan adu domba di antara manusia (Tafsir Ibnu Katsir). Dan tidak ada satu kata pun yang luput dari catatan (QS. Qaf: 18).\n\nSemoga Allah menjadikan kita pembawa air, bukan pembawa kayu bakar. Semoga Allah membimbing setiap kata yang kita ucapkan. Aamiin 🤲",
+      "hashtags": [
+        "jagalisan",
+        "namimah",
+        "muhasabahdiri"
+      ]
+    },
+    "tiktok": {
+      "caption": "Geser sampai habis, ada \"kayu bakar\" dan \"air\" yang bisa kita pilih saat teman curhat. Selama ini kamu lebih sering jadi yang mana?",
+      "hashtags": [
+        "muhasabahdiri",
+        "jagalisan",
+        "adudomba",
+        "namimah"
+      ],
+      "title": "Jangan jadi kompor saat teman curhat | QS. Al-Lahab: 4"
+    },
+    "threads": {
+      "caption": "Jujur, dulu aku kira ikut kesal saat teman curhat itu tanda setia kawan. Lalu ketemu ayat tentang \"pembawa kayu bakar\" (QS. Al-Lahab: 4), dan sejak itu aku belajar: jangan jadi kompor saat teman curhat. Kamu biasanya ngapain kalau ada yang cerita soal orang yang menyakitinya?",
+      "hashtags": [
+        "jagalisan"
+      ]
+    },
+    "youtube": {
+      "caption": "Assalamu'alaikum, teman-teman 🤍 Slide kali ini tentang jangan jadi kompor saat teman curhat, belajar dari makna \"pembawa kayu bakar\" dalam QS. Al-Lahab: 4 dan pesan Rasulullah ﷺ untuk berkata baik atau diam (HR. Bukhari no. 6018 dan Muslim no. 47). Ada satu langkah kecil di akhir slide yang bisa kita coba hari ini. Tulis aamiin di kolom komentar kalau kamu juga sedang belajar menjaga lisan.",
+      "hashtags": [
+        "jagalisan",
+        "adudomba",
+        "pengingatdiri"
+      ]
+    }
+  },
+  "calendar": {
+    "events": {
+      "reel": "5jsqrm4ghkscj50an16geieqos",
+      "carousel": "462anlkndb2k454rhjek4jbadk"
+    },
+    "syncedAt": "2026-12-19T11:03:55.142Z"
+  },
+  "carouselPosted": {},
+  "note": "Reel & carousel dirender ulang; status tetap"
+}

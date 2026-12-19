@@ -11,11 +11,15 @@ config();
 const researchJourney = vi.fn();
 const voiceJourney = vi.fn();
 const renderJourney = vi.fn();
-vi.mock('./journey.ts', () => ({ researchJourney: (n: number) => researchJourney(n) }));
+const writeJourney = vi.fn();
+vi.mock('./journey.ts', () => ({ researchJourney: (n: number) => researchJourney(n), writeJourney: (id: string) => writeJourney(id) }));
 vi.mock('./journeyVoice.ts', () => ({ voiceJourney: (id: string) => voiceJourney(id) }));
 vi.mock('./journeyRender.ts', () => ({ renderJourney: (id: string) => renderJourney(id) }));
+const writeJourneyCaptions = vi.fn().mockResolvedValue(undefined);
+vi.mock('./journeyCaptions.ts', () => ({ writeJourneyCaptions: (id: string) => writeJourneyCaptions(id) }));
 
-const { postsPerDay, produceJourney, readDailyJourneyState, runDailyJourneyIfDue } = await import('./journeyDaily.ts');
+const { postsPerDay, produceJourney, readDailyJourneyState, retryJourneysAfterLimit, runDailyJourneyIfDue } = await import('./journeyDaily.ts');
+const shared = await import('@kantor/shared');
 
 afterAll(() => {
   vi.useRealTimers();
@@ -85,9 +89,37 @@ describe('produceJourney', () => {
     expect(renderJourney).toHaveBeenCalledWith('journey-a');
   });
 
+  it('writes the platform captions first, and still voices the reel when they fail', async () => {
+    vi.spyOn(console, 'warn').mockImplementation(() => undefined);
+    writeJourneyCaptions.mockRejectedValue(new Error('agen sibuk'));
+    voiceJourney.mockResolvedValue({ status: 'rendering' });
+
+    await produceJourney('journey-a');
+
+    expect(writeJourneyCaptions).toHaveBeenCalledWith('journey-a');
+    expect(renderJourney).toHaveBeenCalledWith('journey-a');
+  });
+
   it('does not render while voices are missing', async () => {
     voiceJourney.mockResolvedValue({ status: 'failed', note: 'Jatah habis' });
     await produceJourney('journey-a');
     expect(renderJourney).not.toHaveBeenCalled();
+  });
+});
+
+describe('retryJourneysAfterLimit', () => {
+  it('renders again a voiced post that stopped on the usage limit, and leaves other failures alone', async () => {
+    const make = (note: string, theme: string) => {
+      const post = shared.createJourneyIdeaPost({ theme, feeling: 'capek', angle: '', evidence: '' } as never, 'uji');
+      const script = { title: 't', beats: [{ kind: 'hook', narration: 'Capek?', onScreen: 'Capek?' }], evidences: [], slides: [], caption: 'c', hashtags: [], shortTitle: 's' };
+      return shared.saveJourneyPost({ ...post, status: 'failed', note, updated: '2026-12-18T08:00:00.000Z', script: script as never, audio: ['suara-1.wav'] });
+    };
+    const limited = make("Render gagal: You've hit your session limit · resets 6:10pm (Asia/Jakarta)", 'lelah');
+    make('Render gagal: ffmpeg crashed', 'cemas');
+    renderJourney.mockClear();
+
+    expect(await retryJourneysAfterLimit('2026-12-18T12:00:00.000Z')).toEqual([limited.id]);
+    expect(renderJourney).toHaveBeenCalledTimes(1);
+    expect(renderJourney).toHaveBeenCalledWith(limited.id);
   });
 });

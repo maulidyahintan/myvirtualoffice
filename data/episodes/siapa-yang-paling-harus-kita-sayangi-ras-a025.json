@@ -1,8 +1,8 @@
 {
   "id": "siapa-yang-paling-harus-kita-sayangi-ras-a025",
   "created": "2026-12-10T04:55:52.464Z",
-  "modified": "2026-12-15T10:02:35.275Z",
-  "status": "needs_audio",
+  "modified": "2026-12-17T04:58:42.559Z",
+  "status": "scheduled",
   "idea": {
     "title": "Siapa yang Paling Harus Kita Sayangi? Rasulullah ﷺ Jawab \"Ibumu\" Tiga Kali",
     "series": "kenapa-ya",
@@ -108,9 +108,99 @@
       "time": "2026-12-15T10:02:35.275Z",
       "by": "orchestrator",
       "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-17T04:41:03.157Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-17T04:41:07.114Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 4 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-17T04:41:13.865Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/4)"
+    },
+    {
+      "time": "2026-12-17T04:41:23.444Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/4)"
+    },
+    {
+      "time": "2026-12-17T04:41:32.877Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/4)"
+    },
+    {
+      "time": "2026-12-17T04:41:42.726Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (4/4)"
+    },
+    {
+      "time": "2026-12-17T04:41:42.737Z",
+      "by": "pengisi-suara",
+      "message": "4 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-12-17T04:41:46.655Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-17T04:41:51.204Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-17T04:49:25.616Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-17T04:51:03.831Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-17 12:30"
+    },
+    {
+      "time": "2026-12-17T04:51:04.667Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-17T04:51:12.766Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-12-17T04:51:12.767Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-17T05:30:00.000Z"
+    },
+    {
+      "time": "2026-12-17T04:51:12.769Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-12-17T04:51:13.920Z",
+      "by": "channel-manager",
+      "message": "Gagal mengirim ke Facebook: Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+    },
+    {
+      "time": "2026-12-17T04:58:41.251Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-12-17T04:58:42.559Z",
+      "by": "channel-manager",
+      "message": "Gagal mengirim ke Facebook: Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
     }
   ],
-  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
+  "statusNote": "Terjadwal tayang 2026-12-17T05:30:00.000Z",
   "script": {
     "title": "Kenapa Rasulullah ﷺ Menyebut \"Ibumu\" Tiga Kali?",
     "summary": "Shorts seri Kenapa Ya. Seseorang bertanya kepada Rasulullah ﷺ siapa yang paling berhak diperlakukan baik. Beliau menjawab \"ibumu\" tiga kali, lalu \"ayahmu\". Alasannya dijelaskan lewat firman Allah di Surat Luqman ayat 14: ibu mengandung kita dalam keadaan lemah, lalu menyusui kita sampai dua tahun. Mamas melihat Ibu lelah di dapur dan langsung membantu mencuci piring, sementara Ibu menemaninya dari dekat. Penonton diajak membantu Ibu hari ini tanpa disuruh.",
@@ -292,5 +382,159 @@
       "belajar islam anak"
     ],
     "thumbnailText": "Ibumu 3 Kali?"
+  },
+  "audioPerScene": [
+    "audio/siapa-yang-paling-harus-kita-sayangi-ras-a025-adegan-1-ai-mxr2nla5.wav",
+    "audio/siapa-yang-paling-harus-kita-sayangi-ras-a025-adegan-2-ai-mxr2nsoe.wav",
+    "audio/siapa-yang-paling-harus-kita-sayangi-ras-a025-adegan-3-ai-mxr2nzyj.wav",
+    "audio/siapa-yang-paling-harus-kita-sayangi-ras-a025-adegan-4-ai-mxr2o7k0.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/siapa-yang-paling-harus-kita-sayangi-ras-a025-adegan-1-ai-mxr2nla5.wav": "gemini-3.1-flash-tts-preview",
+    "audio/siapa-yang-paling-harus-kita-sayangi-ras-a025-adegan-2-ai-mxr2nsoe.wav": "gemini-3.1-flash-tts-preview",
+    "audio/siapa-yang-paling-harus-kita-sayangi-ras-a025-adegan-3-ai-mxr2nzyj.wav": "gemini-3.1-flash-tts-preview",
+    "audio/siapa-yang-paling-harus-kita-sayangi-ras-a025-adegan-4-ai-mxr2o7k0.wav": "gemini-3.1-flash-tts-preview"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/siapa-yang-paling-harus-kita-sayangi-ras-a025-gabung.wav",
+  "render": {
+    "video": "siapa-yang-paling-harus-kita-sayangi-ras-a025.mp4",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 11.766666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 8.969375,
+              "end": 9.892917
+            }
+          ],
+          "seconds": 11.16
+        }
+      },
+      {
+        "start": 11.766666666666667,
+        "duration": 19.5,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.489604,
+              "end": 3.466667
+            },
+            {
+              "start": 6.625812,
+              "end": 7.714271
+            },
+            {
+              "start": 9.037437,
+              "end": 10.116458
+            },
+            {
+              "start": 11.448146,
+              "end": 12.249167
+            },
+            {
+              "start": 13.592083,
+              "end": 14.359875
+            },
+            {
+              "start": 15.135792,
+              "end": 16.226458
+            },
+            {
+              "start": 17.033646,
+              "end": 17.644437
+            },
+            {
+              "start": 18.537979,
+              "end": 18.913
+            }
+          ],
+          "seconds": 18.91
+        }
+      },
+      {
+        "start": 31.266666666666666,
+        "duration": 18.533333333333335,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.212417,
+              "end": 2.056854
+            },
+            {
+              "start": 7.430896,
+              "end": 8.406917
+            },
+            {
+              "start": 12.519167,
+              "end": 13.086875
+            },
+            {
+              "start": 17.510188,
+              "end": 17.92
+            }
+          ],
+          "seconds": 17.92
+        }
+      },
+      {
+        "start": 49.8,
+        "duration": 14.1,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.091812,
+              "end": 1.449542
+            },
+            {
+              "start": 3.072062,
+              "end": 3.526875
+            },
+            {
+              "start": 5.650812,
+              "end": 6.386208
+            },
+            {
+              "start": 7.185458,
+              "end": 7.64275
+            },
+            {
+              "start": 9.92775,
+              "end": 10.310479
+            },
+            {
+              "start": 12.04225,
+              "end": 12.495917
+            }
+          ],
+          "seconds": 12.5
+        }
+      }
+    ],
+    "time": "2026-12-17T04:49:25.614Z"
+  },
+  "selectedSchedule": "2026-12-17T05:30:00.000Z",
+  "youtube": {
+    "videoId": "8etKgRd6nVk",
+    "url": "https://www.youtube.com/watch?v=8etKgRd6nVk",
+    "publishTime": "2026-12-17T05:30:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
   }
 }

@@ -1,7 +1,7 @@
 {
   "id": "hafalan-surat-al-qari-ah-4adb",
   "created": "2026-12-11T03:32:41.015Z",
-  "modified": "2026-12-11T03:55:28.174Z",
+  "modified": "2026-12-16T20:50:44.108Z",
   "status": "scheduled",
   "idea": {
     "title": "Hafalan Surat Al-Qari'ah",
@@ -685,5 +685,108 @@
     "kind": "video",
     "publishTime": "2026-12-14T09:00:00.000Z",
     "pageId": "1383005048238430"
+  },
+  "retention": {
+    "measuredAt": "2026-12-16T20:50:40.216Z",
+    "videoId": "NMpemo-VN2Q",
+    "videoSeconds": 95,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 5,
+        "end": 13,
+        "audienceStart": 0.8439631578947369,
+        "audienceEnd": 0.6082,
+        "leftShare": 0.27935242870417143
+      },
+      {
+        "scene": 2,
+        "start": 13,
+        "end": 15,
+        "audienceStart": 0.6082,
+        "audienceEnd": 0.5718842105263159,
+        "leftShare": 0.05971027535955953
+      },
+      {
+        "scene": 3,
+        "start": 15,
+        "end": 18,
+        "audienceStart": 0.5718842105263159,
+        "audienceEnd": 0.4988947368421053,
+        "leftShare": 0.12762981096651893
+      },
+      {
+        "scene": 4,
+        "start": 18,
+        "end": 24,
+        "audienceStart": 0.4988947368421053,
+        "audienceEnd": 0.41139473684210526,
+        "leftShare": 0.17538769912438024
+      },
+      {
+        "scene": 5,
+        "start": 24,
+        "end": 34,
+        "audienceStart": 0.41139473684210526,
+        "audienceEnd": 0.2980210526315789,
+        "leftShare": 0.27558370114501385
+      },
+      {
+        "scene": 6,
+        "start": 34,
+        "end": 43,
+        "audienceStart": 0.2980210526315789,
+        "audienceEnd": 0.24739999999999998,
+        "leftShare": 0.16985730432325508
+      },
+      {
+        "scene": 7,
+        "start": 43,
+        "end": 51,
+        "audienceStart": 0.24739999999999998,
+        "audienceEnd": 0.20620000000000002,
+        "leftShare": 0.16653193209377515
+      },
+      {
+        "scene": 8,
+        "start": 51,
+        "end": 56,
+        "audienceStart": 0.20620000000000002,
+        "audienceEnd": 0.18573157894736841,
+        "leftShare": 0.09926489356271395
+      },
+      {
+        "scene": 9,
+        "start": 56,
+        "end": 64,
+        "audienceStart": 0.18573157894736841,
+        "audienceEnd": 0.1572,
+        "leftShare": 0.15361727450480311
+      },
+      {
+        "scene": 10,
+        "start": 64,
+        "end": 68,
+        "audienceStart": 0.1572,
+        "audienceEnd": 0.1495,
+        "leftShare": 0.04898218829516543
+      },
+      {
+        "scene": 11,
+        "start": 68,
+        "end": 74,
+        "audienceStart": 0.1495,
+        "audienceEnd": 0.14403684210526313,
+        "leftShare": 0.03654286217215297
+      },
+      {
+        "scene": 12,
+        "start": 74,
+        "end": 86.46666666666667,
+        "audienceStart": 0.14403684210526313,
+        "audienceEnd": 0.1108,
+        "leftShare": 0.2307523659882339
+      }
+    ]
   }
 }

@@ -1,0 +1,422 @@
+{
+  "id": "journey-pikiran-dan-omongan-orang-lain-biarin-aj-hpyr",
+  "status": "ready",
+  "created": "2026-12-18T08:36:16.947Z",
+  "updated": "2026-12-19T11:04:08.936Z",
+  "idea": {
+    "theme": "pikiran dan omongan orang lain biarin aja",
+    "feeling": "ga usah ngurusin omongan orang tentang kita, karena sebaik apapun kita pasti…",
+    "angle": "",
+    "evidence": "",
+    "ownerNotes": "ga usah ngurusin omongan orang tentang kita, karena sebaik apapun kita pasti ada celah buat diomongin, buat tidak disukai. yg penting mah jaga hati kita, fokus dapetin ridha allah saja. yg lain biarin"
+  },
+  "log": [
+    {
+      "time": "2026-12-18T08:36:16.947Z",
+      "by": "pemilik",
+      "message": "Ide: ga usah ngurusin omongan orang tentang kita, karena sebaik apapun kita pasti…"
+    },
+    {
+      "time": "2026-12-18T08:36:16.948Z",
+      "by": "pemilik",
+      "message": "Ide dari pemilik; langsung ditulis"
+    },
+    {
+      "time": "2026-12-18T08:36:17.780Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-18T08:37:37.061Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-18T08:38:40.471Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-18T08:48:52.145Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui; mengisi suara AI"
+    },
+    {
+      "time": "2026-12-18T08:48:54.770Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-18T08:52:31.234Z",
+      "by": "pengisi-suara",
+      "message": "7 beat sudah bersuara"
+    },
+    {
+      "time": "2026-12-18T08:52:31.235Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-18T08:52:35.899Z",
+      "by": "animator",
+      "message": "Animasi doodle gagal, memakai reel sederhana: Agen journey-animator tidak mengembalikan JSON: You've hit your session limit · resets 6:10pm (Asia/Jakarta)"
+    },
+    {
+      "time": "2026-12-18T08:53:14.868Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-18T14:27:10.829Z",
+      "by": "journey-caption",
+      "message": "Caption ditulis: 9 dari 9 (kata kunci: cara menghadapi omongan orang)"
+    },
+    {
+      "time": "2026-12-18T14:46:16.168Z",
+      "by": "animator",
+      "message": "Animasi doodle 7 adegan ditulis (percobaan ke-1)"
+    },
+    {
+      "time": "2026-12-18T14:46:16.169Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-18T14:46:38.868Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-18T14:50:32.377Z",
+      "by": "pemilik",
+      "message": "Disetujui sebagai jadwal tambahan; tayang di YouTube 2026-12-19 20:00. Platform lain diposting manual sesuai Google Kalender lalu dicentang"
+    },
+    {
+      "time": "2026-12-18T14:50:48.592Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-19T13:00:00.000Z: https://www.youtube.com/shorts/TxBdMlqxCAM"
+    },
+    {
+      "time": "2026-12-18T14:51:22.470Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-18T14:51:23.610Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-19T10:50:15.907Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-19T10:50:39.589Z",
+      "by": "video-creator",
+      "message": "Reel & carousel dirender ulang; status tetap"
+    },
+    {
+      "time": "2026-12-19T10:51:29.004Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-19T10:51:30.031Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-19T10:58:41.382Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-19T11:04:08.936Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    }
+  ],
+  "script": {
+    "title": "Omongan Orang, Biarkan Saja: Allah Tahu Hatimu Sesak (QS. Al-Hijr: 97–98)",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Capek diomongin orang? Ada satu ayat yang menjawab sesak ini.",
+        "onScreen": "Capek diomongin orang? Ada ayatnya."
+      },
+      {
+        "kind": "feeling",
+        "narration": "Kamu sudah berusaha baik, tapi ada yang salah paham. Itu wajar. Sebaik apa pun kita, selalu ada celah untuk diomongin.",
+        "onScreen": "Sebaik apa pun kamu, tetap ada yang tidak suka"
+      },
+      {
+        "kind": "story",
+        "narration": "Rasulullah, manusia paling mulia, juga diomongin. Dibilang penyihir, dibilang gila. Dan Allah tahu, hati beliau ikut sesak.",
+        "onScreen": "Rasulullah pun diomongin orang"
+      },
+      {
+        "kind": "verse",
+        "narration": "Allah berfirman, Kami sungguh mengetahui, dadamu menjadi sempit karena apa yang mereka ucapkan. Maka bertasbihlah dengan memuji Tuhanmu, dan jadilah di antara orang yang bersujud.",
+        "onScreen": "Allah tahu sesaknya dada Rasulullah karena ucapan mereka",
+        "arabic": "وَلَقَدْ نَعْلَمُ أَنَّكَ يَضِيقُ صَدْرُكَ بِمَا يَقُولُونَ ۝ فَسَبِّحْ بِحَمْدِ رَبِّكَ وَكُنْ مِنَ السَّاجِدِينَ",
+        "source": "QS. Al-Hijr: 97–98"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Kamu tidak harus disukai semua orang. Cukup Allah ridha.",
+        "onScreen": "Kamu tidak harus disukai semua orang. Cukup Allah ridha."
+      },
+      {
+        "kind": "step",
+        "narration": "Hari ini, saat hatimu sesak, ucapkan pelan, Maha Suci Allah, dengan memuji Allah. Lalu titipkan sesaknya, dalam doa di sujud shalatmu.",
+        "onScreen": "Ucapkan: Subhanallah wa bihamdih. Titipkan sesaknya di sujud shalatmu."
+      },
+      {
+        "kind": "cta",
+        "narration": "Biarkan orang bicara. Mari jaga hati, dan serahkan semuanya kepada Allah.",
+        "onScreen": "Biarkan orang bicara. Jaga hatimu, serahkan kepada Allah."
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Dan sungguh, Kami mengetahui bahwa dadamu menjadi sempit disebabkan apa yang mereka ucapkan. Maka bertasbihlah dengan memuji Tuhanmu dan jadilah engkau di antara orang yang bersujud (shalat). Ibnu Katsir menjelaskan: Allah mengetahui sesaknya dada Rasulullah karena gangguan ucapan kaum musyrik, maka obatnya adalah bertasbih, memuji Allah, dan memperbanyak shalat.",
+        "source": "QS. Al-Hijr: 97–98; Tafsir Ibnu Katsir (Tafsir Al-Qur'an al-'Azhim)"
+      },
+      {
+        "text": "Mereka berkata, \"Wahai orang yang kepadanya diturunkan Al-Qur'an, sesungguhnya engkau benar-benar orang gila.\"",
+        "source": "QS. Al-Hijr: 6"
+      },
+      {
+        "text": "Dan mereka heran karena mereka didatangi seorang pemberi peringatan dari kalangan mereka; dan orang-orang kafir berkata, \"Orang ini adalah penyihir yang banyak berdusta.\"",
+        "source": "QS. Shad: 4"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Capek diomongin orang?",
+        "body": "Ada satu ayat tentang hati yang sesak karena ucapan orang."
+      },
+      {
+        "kind": "body",
+        "title": "Itu wajar",
+        "body": "Kamu sudah berusaha baik, tapi tetap ada yang salah paham dan tidak suka. Sebaik apa pun kita, selalu ada celah untuk diomongin."
+      },
+      {
+        "kind": "body",
+        "title": "Rasulullah pun diomongin",
+        "body": "Manusia paling mulia pun dibilang gila, dibilang penyihir (QS. Al-Hijr: 6; QS. Shad: 4). Dan Allah tahu hati beliau ikut sesak."
+      },
+      {
+        "kind": "verse",
+        "title": "Allah tahu sesaknya dada Rasulullah",
+        "body": "\"Dan sungguh, Kami mengetahui bahwa dadamu menjadi sempit karena apa yang mereka ucapkan. Maka bertasbihlah dengan memuji Tuhanmu dan jadilah di antara orang yang bersujud.\"",
+        "arabic": "وَلَقَدْ نَعْلَمُ أَنَّكَ يَضِيقُ صَدْرُكَ بِمَا يَقُولُونَ ۝ فَسَبِّحْ بِحَمْدِ رَبِّكَ وَكُنْ مِنَ السَّاجِدِينَ",
+        "source": "QS. Al-Hijr: 97–98"
+      },
+      {
+        "kind": "body",
+        "title": "Penjelasan Ibnu Katsir (Tafsir Al-Qur'an al-'Azhim)",
+        "body": "Allah mengetahui sesaknya dada Rasulullah karena ucapan kaum musyrik. Obatnya: bertasbih, memuji Allah, dan shalat."
+      },
+      {
+        "kind": "body",
+        "title": "Pelan-pelan, ingat ini",
+        "body": "Jadi, kita tidak perlu sibuk membalas atau membela diri di depan semua orang. Kamu tidak harus disukai semua orang. Cukup Allah ridha."
+      },
+      {
+        "kind": "body",
+        "title": "Langkah kecil hari ini",
+        "body": "Saat hatimu sesak, ucapkan pelan: Subhanallah wa bihamdih (Maha Suci Allah, dengan memuji Allah), dari pesan QS. Al-Hijr: 98. Lalu titipkan sesaknya dalam doa di sujud shalatmu."
+      },
+      {
+        "kind": "cta",
+        "body": "Biarkan orang bicara. Mari jaga hati, dan serahkan semuanya kepada Allah."
+      }
+    ],
+    "caption": "Kamu sudah berusaha baik, tapi tetap saja ada yang salah paham. Ada yang membicarakanmu di belakang. Ada yang tidak suka, entah karena apa. Rasanya sesak, ya.\n\nTernyata Rasulullah, manusia paling mulia, juga diomongin orang. Beliau dibilang gila dan penyihir (QS. Al-Hijr: 6; QS. Shad: 4). Dan Allah tahu sesaknya hati beliau. Allah berfirman, \"Dan sungguh, Kami mengetahui bahwa dadamu menjadi sempit disebabkan apa yang mereka ucapkan. Maka bertasbihlah dengan memuji Tuhanmu dan jadilah di antara orang yang bersujud.\" (QS. Al-Hijr: 97–98)\n\nIbnu Katsir menjelaskan, obatnya adalah bertasbih, memuji Allah, dan memperbanyak shalat (Tafsir Ibnu Katsir).\n\nJadi, kita tidak perlu sibuk membalas atau membela diri di depan semua orang. Sebaik apa pun kita, selalu ada celah untuk diomongin. Kamu tidak harus disukai semua orang. Cukup Allah ridha. Biarkan orang bicara. Mari jaga hati kita, perbanyak tasbih, dan serahkan semuanya kepada Allah.",
+    "hashtags": [
+      "renunganislami",
+      "omonganorang",
+      "nasihatislami",
+      "pengingatdiri",
+      "quranquotes",
+      "alhijr",
+      "dzikir",
+      "ridhaallah",
+      "hijrah",
+      "muslimahindonesia",
+      "tenangkanhati",
+      "sabar",
+      "kajianislam",
+      "selfreminder"
+    ],
+    "shortTitle": "Capek Diomongin Orang? Ada Ayatnya | QS. Al-Hijr 97-98",
+    "voice": "female"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "Syariat: Teks Arab dan makna QS. Al-Hijr: 97–98 sudah sesuai. Ringkasan Ibnu Katsir juga sesuai isi tafsirnya: Allah tahu Nabi tersakiti oleh ucapan kaum musyrik, lalu menyuruh beliau bertasbih, memuji Allah, dan shalat. Dalil pendukung QS. Al-Hijr: 6 ('engkau benar-benar orang gila') dan QS. Shad: 4 ('penyihir yang banyak berdusta') juga tepat, dan sumbernya ditulis di slide 3 serta caption.",
+      "Syariat: Tidak ada visualisasi Nabi yang tersirat. Narasi tidak memuat huruf Arab atau transliterasi ayat; dzikir dibacakan lewat maknanya ('Maha Suci Allah, dengan memuji Allah'). Tidak ada 'Dia' sebagai pengganti Allah, tidak ada khilafiyah, dan tidak ada keutamaan amalan yang dikarang.",
+      "Opsional (syariat): Di slide 'Langkah kecil', kalimat 'dari pesan QS. Al-Hijr: 98' sudah aman. Kalau mau lebih kuat, tambahkan bahwa lafaz 'Subhanallah wa bihamdih' adalah dzikir yang diajarkan Nabi (HR. Bukhari no. 6405, Muslim no. 2691). Tidak perlu menyebut keutamaan pahalanya.",
+      "Daya sebar: Hook kuat. Kalimat pertama hanya 3 kata ('Capek diomongin orang?') dan langsung menyebut perasaan penonton. Seluruh hook 11 kata dan memberi alasan untuk terus menonton. Alurnya rapi: hook → validasi → kisah → ayat → langkah kecil → ajakan.",
+      "Daya sebar: 'Kamu tidak harus disukai semua orang. Cukup Allah ridha.' layak di-screenshot. Ajakan penutup lembut dan mengajak berserah kepada Allah, tanpa meminta simpan, kirim, like, atau follow. Pesan pemilik (jaga hati, fokus pada ridha Allah, biarkan omongan orang) tersampaikan.",
+      "Saran kecil (beat hook, onScreen): 'Ada ayatnya.' terasa agak datar sebagai judul besar. Coba ganti dengan 'Capek diomongin orang? Allah tahu sesaknya.' supaya lebih menyentuh.",
+      "Saran kecil (beat story): Kalimat 'Dan Allah tahu, hati beliau ikut sesak' mengulang isi ayat di beat berikutnya. Ganti dengan jembatan seperti 'Lalu Allah menurunkan ayat ini untuk beliau' agar tidak terasa diulang.",
+      "Saran kecil (slide 5): Judul 'Penjelasan Ibnu Katsir (Tafsir Al-Qur'an al-'Azhim)' terlalu panjang untuk dibaca sekilas. Pakai judul 'Kata Ibnu Katsir' dan pindahkan nama kitab ke baris sumber di bawah body.",
+      "Suara female cocok dengan penonton muslimah dan nada naskahnya yang lembut. Panjang narasi pas untuk reel 30–45 detik."
+    ]
+  },
+  "audio": [
+    "suara-1-mxsqyl4c.wav",
+    "suara-2-mxsqz0pg.wav",
+    "suara-3-mxsr0702.wav",
+    "suara-4-mxsr14o3.wav",
+    "suara-5-mxsr1nxx.wav",
+    "suara-6-mxsr27a8.wav",
+    "suara-7-mxsr2lq9.wav"
+  ],
+  "audioSeconds": [
+    5.090958333333333,
+    10.890958333333334,
+    12.450958333333332,
+    12.410958333333333,
+    4.210958333333333,
+    13.890958333333334,
+    6.6509583333333335
+  ],
+  "voiceModel": "gemini-2.5-flash-preview-tts",
+  "files": {
+    "reel": "reel.mp4",
+    "slides": [
+      "slide-01.jpg",
+      "slide-02.jpg",
+      "slide-03.jpg",
+      "slide-04.jpg",
+      "slide-05.jpg",
+      "slide-06.jpg",
+      "slide-07.jpg",
+      "slide-08.jpg"
+    ],
+    "carouselZip": "carousel.zip"
+  },
+  "captions": {
+    "instagram": {
+      "caption": "Sudah berusaha baik, tapi tetap saja ada yang salah paham. Sesak, ya? 🤍\n\nKalau kamu sedang mencari cara menghadapi omongan orang, kamu tidak sendirian. Sebaik apa pun kita, selalu ada celah untuk diomongin. Rasa sesak itu manusiawi.\n\nRasulullah, manusia paling mulia, juga dibilang gila dan penyihir. Dan Allah tahu hati beliau ikut sesak. Allah berfirman, \"Dan sungguh, Kami mengetahui bahwa dadamu menjadi sempit disebabkan apa yang mereka ucapkan. Maka bertasbihlah dengan memuji Tuhanmu dan jadilah di antara orang yang bersujud.\" (QS. Al-Hijr: 97–98)\n\nHari ini, saat hatimu sesak, ucapkan pelan: Subhanallah wa bihamdih. Lalu titipkan sesaknya dalam doa di sujud shalatmu. Kamu tidak harus disukai semua orang. Cukup Allah ridha.\n\nKalau diomongin orang, kamu tim yang langsung membela diri, atau yang memilih diam dulu?",
+      "hashtags": [
+        "omonganorang",
+        "sakithati",
+        "jagahati",
+        "pengingatdiri",
+        "muslimah"
+      ]
+    },
+    "tiktok": {
+      "caption": "Cara menghadapi omongan orang, kata Al-Qur'an: bertasbih, memuji Allah, lalu titipkan sesaknya di sujud (QS. Al-Hijr: 97–98). Rasulullah pun pernah diomongin. Kamu biasanya diomongin soal apa?",
+      "hashtags": [
+        "omonganorang",
+        "sakithati",
+        "jagahati",
+        "renunganislam"
+      ]
+    },
+    "youtube": {
+      "caption": "Cara menghadapi omongan orang ternyata pernah Allah ajarkan langsung kepada Rasulullah, saat beliau dibilang gila dan penyihir. Kalau kamu sakit hati karena omongan orang atau dibicarakan di belakang, Allah tahu sesaknya hatimu. Obatnya: bertasbih, memuji Allah, dan bersujud.\n\nSumber: QS. Al-Hijr: 97–98",
+      "hashtags": [
+        "omonganorang",
+        "sakithati",
+        "jagahati"
+      ],
+      "title": "Capek diomongin orang? Ini jawaban Al-Qur'an"
+    },
+    "facebook": {
+      "caption": "Pernah merasa sudah berbuat baik, tapi tetap saja ada yang salah paham dan membicarakan kita di belakang? Banyak dari kita sedang mencari cara menghadapi omongan orang tanpa ikut menyakiti hati sendiri.\n\nRasulullah pun pernah mengalaminya. Beliau dibilang gila, dibilang penyihir. Dan Allah tahu dada beliau ikut sesak. Allah berfirman, \"Dan sungguh, Kami mengetahui bahwa dadamu menjadi sempit disebabkan apa yang mereka ucapkan. Maka bertasbihlah dengan memuji Tuhanmu dan jadilah di antara orang yang bersujud.\" (QS. Al-Hijr: 97–98)\n\nKita tidak harus disukai semua orang. Cukup Allah ridha. Semoga Allah melapangkan dada kita setiap kali omongan orang terasa berat. Aamiin 🤲",
+      "hashtags": [
+        "omonganorang",
+        "sabar",
+        "renunganislam"
+      ]
+    }
+  },
+  "carouselCaptions": {
+    "instagram": {
+      "caption": "Cara menghadapi omongan orang, dari satu ayat yang Allah turunkan untuk menghibur Rasulullah 🌿\n\nSlide-slide ini bukan ajakan untuk membalas, tapi untuk menjaga hati. Ada penjelasan Ibnu Katsir tentang obat dada yang sempit, dan satu dzikir pendek yang bisa kamu ucapkan hari ini. Geser pelan-pelan, slide terakhir untukmu.\n\nDari semua slide, kalimat mana yang paling kamu butuhkan hari ini?",
+      "hashtags": [
+        "omonganorang",
+        "jagahati",
+        "sabar",
+        "selfreminder",
+        "muslimah"
+      ]
+    },
+    "facebook": {
+      "caption": "Ada satu catatan renungan yang ingin saya bagikan, untuk kamu yang sedang mencari cara menghadapi omongan orang.\n\nTernyata Rasulullah, manusia paling mulia, juga pernah diomongin. Dibilang gila, dibilang penyihir (QS. Al-Hijr: 6; QS. Shad: 4). Allah tahu dada beliau sesak, lalu Allah ajarkan obatnya: bertasbih dengan memuji Allah dan bersujud (QS. Al-Hijr: 97–98). Ibnu Katsir menjelaskan, obatnya adalah bertasbih, memuji Allah, dan memperbanyak shalat.\n\nJadi kita tidak perlu sibuk membela diri di depan semua orang. Ya Allah, lapangkan dada kami, jaga hati kami dari sakitnya ucapan orang, dan cukupkan kami dengan ridha-Mu. Aamiin 🤍",
+      "hashtags": [
+        "omonganorang",
+        "jagahati",
+        "nasihatislam"
+      ]
+    },
+    "tiktok": {
+      "caption": "Geser sampai akhir, ada satu dzikir pendek untuk hati yang sesak. Kamu lebih sering memendam omongan orang, atau langsung cerita ke seseorang?",
+      "hashtags": [
+        "omonganorang",
+        "sakithati",
+        "sabar",
+        "muhasabahdiri"
+      ],
+      "title": "Cara menghadapi omongan orang menurut Al-Qur'an"
+    },
+    "threads": {
+      "caption": "Jujur, bagian paling capek dari diomongin orang itu bukan omongannya, tapi keinginan untuk menjelaskan diri ke semua orang. Padahal Rasulullah pun dibilang gila dan penyihir, dan Allah cuma bilang: bertasbihlah dan bersujudlah (QS. Al-Hijr: 97–98). Kamu sendiri, gimana cara menghadapi omongan orang tanpa ikut sakit hati?",
+      "hashtags": [
+        "omonganorang"
+      ]
+    },
+    "youtube": {
+      "caption": "Assalamu'alaikum, teman-teman 🤍 Untuk yang sedang capek diomongin orang, slide kali ini membahas cara menghadapi omongan orang dari QS. Al-Hijr: 97–98, ayat yang Allah turunkan saat Rasulullah sesak karena ucapan kaum musyrik. Obatnya ternyata sederhana: bertasbih, memuji Allah, dan bersujud. Tulis aamiin di kolom komentar kalau kamu juga sedang belajar membiarkan orang bicara dan menyerahkan semuanya kepada Allah.",
+      "hashtags": [
+        "omonganorang",
+        "sakithati",
+        "renunganislam"
+      ]
+    }
+  },
+  "animationKey": "cdcc333b",
+  "scheduledFor": "2026-12-19T20:00",
+  "posted": {
+    "youtube": {
+      "at": "2026-12-18T14:50:48.592Z",
+      "url": "https://www.youtube.com/shorts/TxBdMlqxCAM"
+    }
+  },
+  "drive": {
+    "folderId": "1Uf1T00g2e9DpNjA_k4aFJU4wOqlwlgzT",
+    "url": "https://drive.google.com/drive/folders/1Uf1T00g2e9DpNjA_k4aFJU4wOqlwlgzT",
+    "uploadedAt": "2026-12-19T10:51:29.004Z",
+    "files": {
+      "reel.mp4": "1fgLQDNQx-VcRQAWFJtoUvcZEwkGuR5dU",
+      "slide-01.jpg": "1Vez75wdxVGHFkaNIQbF1eQXP3ntQVfRn",
+      "slide-02.jpg": "1arKFwwZX_K4II9ve6Uvw7X8E1yl6p-mr",
+      "slide-03.jpg": "1NqL3SslUx8qew0jFchIQwUOalgKsk70M",
+      "slide-04.jpg": "1X1jxaeYEbr-i9OiC099AIDfnkzr8f3DF",
+      "slide-05.jpg": "1MqrQ9n7X5Nhz1ty9KDekBk2-2lDtx1X5",
+      "slide-06.jpg": "1H2XqQvyG5PdaP2mfe8SIz1wj2eQC-dYV",
+      "slide-07.jpg": "1tNS2ebJSw4MpfL8Nw1xYu-Wlu1aGoTAD",
+      "slide-08.jpg": "13-sWDLRWPViezL7TjTCUou9omhkxkfxs",
+      "caption.txt": "1j6s4oO3D4WO0ieCV7csZVD2yHrmDeyJK"
+    }
+  },
+  "calendar": {
+    "events": {
+      "reel": "g0ll88to8tmt32vqda6tife1ug",
+      "carousel": "3pskaj5v941tvcvkp45fercds4"
+    },
+    "syncedAt": "2026-12-19T11:04:08.936Z"
+  },
+  "note": "Reel & carousel dirender ulang; status tetap"
+}

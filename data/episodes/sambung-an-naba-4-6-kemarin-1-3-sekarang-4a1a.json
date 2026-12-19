@@ -1,0 +1,38 @@
+{
+  "id": "sambung-an-naba-4-6-kemarin-1-3-sekarang-4a1a",
+  "created": "2026-12-17T00:26:08.539Z",
+  "modified": "2026-12-17T00:26:08.540Z",
+  "status": "idea",
+  "idea": {
+    "title": "Sambung An-Naba 4–6! Kemarin 1–3, Sekarang Lanjut, Yuk",
+    "series": "hafalan",
+    "age": "1-10",
+    "moralMessage": "Menghafal Al-Qur'an sedikit demi sedikit tapi rutin itu hebat. Allah menyukai amal yang terus-menerus walau sedikit.",
+    "format": "short",
+    "reason": "Format 'sambung ayat' sedang meledak: RSIA Channel 'Sambung Surat Al-Falaq' 117rb views/hari dan 'Sambung Al-Fatihah' 21rb/hari. Hafalan Juz 30 kita adalah sumber views & subscriber terbesar (Al-Ma'un 4.578 views, 16 sub). Ayat An-Naba 4–6 sangat pendek, jadi cocok diulang 3x tanpa lewat 60 detik dan melanjutkan An-Naba 1–3 yang sedang diproduksi. Tidak ada dalil keutamaan khusus, jadi hook-nya memakai tantangan.",
+    "references": [
+      "https://www.youtube.com/watch?v=5Ke2qy7GYvc (Sambung Surat Al-Falaq, 117.375 views/hari)",
+      "https://www.youtube.com/watch?v=X-6XhdTcMsc (Sambung Ayat Al-Fatihah, 21.683 views/hari)",
+      "HR. Bukhari no. 6464 & Muslim no. 783: amal yang paling dicintai Allah adalah yang terus-menerus walau sedikit",
+      "Episode sebelumnya: Hafalan Surat An-Naba' (ayat 1–3)"
+    ],
+    "type": "memorization",
+    "hook": "Kemarin 1–3, sekarang An-Naba 4–6. Bisa sambung?",
+    "memorization": {
+      "surah": 78,
+      "surahName": "An-Naba'",
+      "verseFrom": 4,
+      "verseTo": 6,
+      "repetitions": 3,
+      "basmalah": false
+    }
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-12-17T00:26:08.539Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    }
+  ]
+}

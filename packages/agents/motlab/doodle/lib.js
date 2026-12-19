@@ -2,7 +2,11 @@
 // second, like animation drawn on paper), a sky that moves from night to dawn over the whole video, and subtitles
 // that light up word by word with the voice. Every scene page calls run(index, draw). Kept in the repo and copied into
 // every post's Motlab project; the animator agent writes only scenes.js against it.
-import { BEATS } from '../beats.js';
+import * as beatsData from '../beats.js';
+
+const { BEATS } = beatsData;
+/** Follow list lines; older projects without one show the handle only. */
+const SOCIALS = beatsData.SOCIALS ?? [];
 
 export const W = 1080, H = 1920;
 export const C = {
@@ -88,6 +92,7 @@ function sky(g, k, t) {
 /** When word `w` of subtitle line `p` of a beat is spoken (seconds into the scene). */
 export function wordTime(beat, p, w) {
   const ph = beat.phrases[p];
+  if (ph.words?.[w] !== undefined) return ph.words[w];
   const n = ph.text.split(/\s+/).length;
   return ph.start + ((ph.end - ph.start) * w) / n;
 }
@@ -109,9 +114,14 @@ function subtitle(g, t, beat) {
   const i = Math.max(0, phrases.findLastIndex((p) => p.start <= t));
   const p = phrases[i];
   const words = p.text.split(/\s+/);
-  const lit = Math.max(1, Math.ceil(words.length * clamp((t - p.start) / (p.end - p.start))));
+  // words light up when they are spoken (their own start times), else spread evenly over the line
+  const lit = p.words
+    ? Math.max(1, p.words.filter((start) => start <= t).length)
+    : Math.max(1, Math.ceil(words.length * clamp((t - p.start) / (p.end - p.start))));
   const enter = i === 0 ? 1 : outCubic(prog(t, p.start, p.start + 0.2));
-  const size = beat.kind === 'hook' ? 74 : 62;
+  const size = beat.kind === 'hook' ? 58 : 48;
+  // the caller's alpha (fading out at the end card) dims every word
+  const base = g.globalAlpha;
   g.save();
   g.font = `${beat.kind === 'hook' ? 700 : 500} ${size}px Lora`;
   g.textBaseline = 'middle';
@@ -124,7 +134,7 @@ function subtitle(g, t, beat) {
     let x = (W - width) / 2;
     const y = SUBTITLE_Y + row * size * 1.32 + (1 - enter) * 18;
     for (const word of ln) {
-      g.globalAlpha = enter * (index < lit ? 1 : 0.38);
+      g.globalAlpha = base * enter * (index < lit ? 1 : 0.38);
       g.fillStyle = C.cream; g.fillText(word, x, y);
       x += g.measureText(word).width + space; index++;
     }
@@ -132,10 +142,17 @@ function subtitle(g, t, beat) {
   g.restore();
 }
 
-/** Arabic verse and its source above the picture, for verse beats. */
-export function verse(g, beat, alpha, y = 250) {
+/**
+ * The highest the verse may start: above it Instagram and TikTok lay the account name and buttons over the reel,
+ * and the verse would sit against the top edge.
+ */
+const VERSE_TOP_Y = 420;
+
+/** Arabic verse and its source above the picture, for verse beats (never higher than VERSE_TOP_Y). */
+export function verse(g, beat, alpha, y = VERSE_TOP_Y) {
   // on a carousel slide the slide writes its own verse below the drawing
   if (!beat.arabic || slideMode) return;
+  y = Math.max(y, VERSE_TOP_Y);
   g.save();
   g.globalAlpha = alpha; g.textAlign = 'center'; g.direction = 'rtl'; g.fillStyle = C.cream;
   g.shadowColor = 'rgba(16,18,38,0.6)'; g.shadowBlur = 14;
@@ -147,13 +164,111 @@ export function verse(g, beat, alpha, y = 250) {
   g.restore();
 }
 
+/** The source of a beat without Arabic (a story or a scholar's words), at the top where verse sources sit. */
+const SOURCE_LABEL = { y: 250, size: 30, maxWidth: W - 160 };
+function sourceLabel(g, beat, alpha) {
+  if (beat.arabic || !beat.source || slideMode) return;
+  g.save();
+  g.globalAlpha = alpha; g.textAlign = 'center'; g.direction = 'ltr'; g.fillStyle = C.gold;
+  g.shadowColor = 'rgba(16,18,38,0.6)'; g.shadowBlur = 10;
+  g.font = `700 ${SOURCE_LABEL.size}px Jakarta`;
+  g.fillText(beat.source, W / 2, SOURCE_LABEL.y, SOURCE_LABEL.maxWidth);
+  g.restore();
+}
+
 const offsets = BEATS.map((_, i) => BEATS.slice(0, i).reduce((s, b) => s + b.total, 0));
 const VIDEO_TOTAL = BEATS.reduce((s, b) => s + b.total, 0);
 const fonts = [
   ['Lora', 'lora-latin-500-normal', '500', 'normal'], ['Lora', 'lora-latin-700-normal', '700', 'normal'],
   ['Jakarta', 'plus-jakarta-sans-latin-700-normal', '700', 'normal'], ['Jakarta', 'plus-jakarta-sans-latin-500-normal', '500', 'normal'],
   ['Naskh', 'noto-naskh-arabic-arabic-500-normal', '500', 'normal'],
+  ['Cormorant', 'cormorant-garamond-latin-600-normal', '600', 'normal'],
 ];
+
+/**
+ * The handle as a quiet watermark in the empty band between the drawing and the subtitles: cutting it off would cut
+ * the words or the picture too, and app buttons and captions never cover it. Each beat it sits a little elsewhere
+ * and drifts slowly, so watermark removers that expect a fixed spot cannot erase it.
+ */
+const WATERMARK = { y: 1292, alpha: 0.42, size: 24, drift: 26, spots: [0, -150, 120, -70, 160, -130, 60] };
+function watermark(g, index, t) {
+  const x = W / 2 + WATERMARK.spots[index % WATERMARK.spots.length] + Math.sin(t * 0.35 + index) * WATERMARK.drift;
+  g.save();
+  g.globalAlpha = WATERMARK.alpha; g.textAlign = 'center'; g.textBaseline = 'middle'; g.direction = 'ltr';
+  g.letterSpacing = '1px'; g.font = `500 ${WATERMARK.size}px Jakarta`; g.fillStyle = C.cream;
+  g.shadowColor = 'rgba(16,18,38,0.5)'; g.shadowBlur = 6;
+  g.fillText('@tasnie.journey', x, WATERMARK.y);
+  g.restore();
+}
+
+/** Spacing of the follow list (px at scale 1). */
+const SOCIAL_ROW_PX = 92, SOCIAL_NAME_OFFSET_PX = 36, SOCIAL_CARD_PAD_PX = 34, SOCIAL_CARD_WIDTH_PX = 520;
+
+/** The follow list on a soft dark card: per line the platforms (small gold capitals) over the account name. */
+function socials(g, alpha, top, scale = 1) {
+  if (!SOCIALS.length || alpha <= 0) return;
+  const height = socialsHeight(scale);
+  const width = SOCIAL_CARD_WIDTH_PX * scale;
+  g.save();
+  g.globalAlpha *= alpha;
+  g.fillStyle = 'rgba(16,18,38,0.32)';
+  g.beginPath(); g.roundRect(W / 2 - width / 2, top, width, height, 28 * scale); g.fill();
+  g.textAlign = 'center'; g.textBaseline = 'middle'; g.direction = 'ltr';
+  g.shadowColor = 'rgba(16,18,38,0.5)'; g.shadowBlur = 8;
+  SOCIALS.forEach((s, i) => {
+    const y = top + (SOCIAL_CARD_PAD_PX + 12 + i * SOCIAL_ROW_PX) * scale;
+    g.letterSpacing = `${3 * scale}px`;
+    g.font = `700 ${Math.round(20 * scale)}px Jakarta`; g.fillStyle = C.gold; g.fillText(s.platforms.toUpperCase(), W / 2, y);
+    g.letterSpacing = '0px';
+    g.font = `500 ${Math.round(34 * scale)}px Lora`; g.fillStyle = C.cream; g.fillText(s.name, W / 2, y + SOCIAL_NAME_OFFSET_PX * scale);
+  });
+  g.restore();
+}
+
+/**
+ * The hook's words as a big title from the very first frame, so someone scrolling past with the sound off still
+ * reads why to stay; it fades out as the hook ends.
+ */
+const HOOK_TITLE = { top: 250, bottom: 520, size: 92, minSize: 64, lineHeight: 1.12, width: 920, fadeSeconds: 0.4 };
+function hookTitle(g, t, beat) {
+  const words = (beat.onScreen || '').split(/\s+/).filter(Boolean);
+  if (!words.length) return;
+  let size = HOOK_TITLE.size, lines;
+  // shrink until the title fits its band
+  for (;;) {
+    g.font = `600 ${size}px Cormorant`;
+    lines = wrap(g, words, HOOK_TITLE.width);
+    if (lines.length * size * HOOK_TITLE.lineHeight <= HOOK_TITLE.bottom - HOOK_TITLE.top || size <= HOOK_TITLE.minSize) break;
+    size -= 4;
+  }
+  const step = size * HOOK_TITLE.lineHeight;
+  const top = (HOOK_TITLE.top + HOOK_TITLE.bottom) / 2 - (lines.length * step) / 2 + size * 0.8;
+  g.save();
+  g.globalAlpha = 1 - prog(t, beat.total - HOOK_TITLE.fadeSeconds, beat.total);
+  g.textAlign = 'center'; g.fillStyle = C.cream;
+  g.shadowColor = 'rgba(16,18,38,0.55)'; g.shadowBlur = 18;
+  lines.forEach((l, i) => g.fillText(l.join(' '), W / 2, top + i * step));
+  g.restore();
+}
+
+/**
+ * The end card: once the closing words are said the picture and subtitle fade and the follow list comes up large
+ * in the middle of the screen, where no platform lays its caption or buttons over the reel. It fills the reel's
+ * last seconds (the shared JOURNEY_END_HOLD_SECONDS keeps that much after the voice).
+ */
+const END_CARD = { seconds: 3, fadeSeconds: 0.5, scale: 1.45 };
+
+/** The follow list's height at `scale` (px). */
+const socialsHeight = (scale) => (SOCIAL_CARD_PAD_PX * 2 + SOCIAL_ROW_PX * SOCIALS.length - (SOCIAL_ROW_PX - SOCIAL_NAME_OFFSET_PX - 24)) * scale;
+
+/** How far the end card has come in at `t` of the last beat, 0 (not yet) .. 1 (fully shown). */
+function endCardShown(t, beat) {
+  const start = beat.total - END_CARD.seconds;
+  return outCubic(prog(t, start, start + END_CARD.fadeSeconds));
+}
+
+/** The hook's picture starts this far in, so the first frame already shows it half drawn instead of an empty sky. */
+const HOOK_HEAD_START_SECONDS = 0.8;
 
 /** Wire scene `index` to the page contract; `draw(g, t, beat)` paints its picture over the sky. */
 export function run(index, draw) {
@@ -169,12 +284,18 @@ export function run(index, draw) {
     g.setTransform(SCALE, 0, 0, SCALE, 0, 0);
     const global = offsets[index] + t;
     sky(g, global / VIDEO_TOTAL, global);
-    const fadeIn = outCubic(prog(t, 0, 0.35));
-    const fadeOut = index === BEATS.length - 1 ? 1 : 1 - prog(t, beat.total - 0.3, beat.total);
-    g.save(); g.globalAlpha = fadeIn * fadeOut; draw(g, t, beat); g.restore();
+    const isHook = index === 0 && beat.kind === 'hook';
+    const fadeIn = isHook ? 1 : outCubic(prog(t, 0, 0.35));
+    const isLast = index === BEATS.length - 1;
+    const endCard = isLast && beat.kind === 'cta' ? endCardShown(t, beat) : 0;
+    const fadeOut = isLast ? 1 - endCard : 1 - prog(t, beat.total - 0.3, beat.total);
+    g.save(); g.globalAlpha = fadeIn * fadeOut; draw(g, isHook ? t + HOOK_HEAD_START_SECONDS : t, beat); g.restore();
+    if (isHook) hookTitle(g, t, beat);
+    else sourceLabel(g, beat, fadeIn * fadeOut);
     g.save(); g.globalAlpha = fadeOut; subtitle(g, t, beat); g.restore();
     g.fillStyle = C.gold; g.globalAlpha = 0.85; g.fillRect(0, 0, (W * global) / VIDEO_TOTAL, 6); g.globalAlpha = 1;
-    g.font = '500 30px Jakarta'; g.textAlign = 'center'; g.fillStyle = 'rgba(247,241,230,0.7)'; g.fillText('@tasnie.journey', W / 2, 1780);
+    if (endCard > 0) socials(g, endCard, (H - socialsHeight(END_CARD.scale)) / 2, END_CARD.scale);
+    else if (beat.kind !== 'cta') watermark(g, index, t);
     g.textAlign = 'start';
   };
   window.TOTAL = beat.total;
@@ -192,6 +313,8 @@ export const SLIDE_W = 1080, SLIDE_H = 1350;
 /** The beat's drawing is shrunk into the top of the slide. */
 const SLIDE_ART = { scale: 0.6, top: 40, sceneTop: 230, bottom: 700 };
 const SLIDE_TEXT = { top: 740, bottom: 1215, width: 900 };
+/** Height of the follow list on the last slide. */
+const SLIDE_SOCIALS_PX = 200;
 /** A slide's moment of its scene: near the end, when everything has been drawn. */
 const SLIDE_SCENE_SHARE = 0.9;
 
@@ -202,15 +325,15 @@ function textLines(g, text, size, weight = 500, family = 'Lora') {
 }
 
 /** The words of a slide, shrunk until they fit between the drawing and the handle; returns the blocks to draw. */
-function slideBlocks(g, slide) {
+function slideBlocks(g, slide, bottom = SLIDE_TEXT.bottom) {
   for (let scale = 1; scale > 0.5; scale -= 0.05) {
     const blocks = [];
-    if (slide.title) blocks.push({ lines: textLines(g, slide.title, Math.round((slide.kind === 'cover' ? 66 : 52) * scale), 700), size: Math.round((slide.kind === 'cover' ? 66 : 52) * scale), weight: 700, family: 'Lora', color: C.cream, gap: 18 });
+    if (slide.title) blocks.push({ lines: textLines(g, slide.title, Math.round((slide.kind === 'cover' ? 56 : 44) * scale), 700), size: Math.round((slide.kind === 'cover' ? 56 : 44) * scale), weight: 700, family: 'Lora', color: C.cream, gap: 18 });
     if (slide.arabic) blocks.push({ lines: textLines(g, slide.arabic, Math.round(44 * scale), 500, 'Naskh'), size: Math.round(44 * scale), weight: 500, family: 'Naskh', color: C.cream, gap: 14, rtl: true });
-    if (slide.body) blocks.push({ lines: textLines(g, slide.body, Math.round(38 * scale)), size: Math.round(38 * scale), weight: 500, family: 'Lora', color: C.cream, gap: 14 });
+    if (slide.body) blocks.push({ lines: textLines(g, slide.body, Math.round(32 * scale)), size: Math.round(32 * scale), weight: 500, family: 'Lora', color: C.cream, gap: 14 });
     if (slide.source) blocks.push({ lines: [slide.source], size: Math.round(28 * scale), weight: 700, family: 'Jakarta', color: C.gold, gap: 0 });
     const height = blocks.reduce((sum, b) => sum + b.lines.length * b.size * 1.35 + b.gap, 0);
-    if (height <= SLIDE_TEXT.bottom - SLIDE_TEXT.top || scale <= 0.55) return { blocks, height };
+    if (height <= bottom - SLIDE_TEXT.top || scale <= 0.55) return { blocks, height };
   }
   return { blocks: [], height: 0 };
 }
@@ -233,8 +356,10 @@ export function runSlide(slide, draw) {
     g.scale(SLIDE_ART.scale, SLIDE_ART.scale);
     if (draw && beat) draw(g, beat.total * SLIDE_SCENE_SHARE, beat);
     g.restore();
-    const { blocks, height } = slideBlocks(g, slide);
-    let y = SLIDE_TEXT.top + (SLIDE_TEXT.bottom - SLIDE_TEXT.top - height) / 2;
+    // the last slide keeps room under its words for the follow list
+    const bottom = slide.kind === 'cta' ? SLIDE_TEXT.bottom - SLIDE_SOCIALS_PX : SLIDE_TEXT.bottom;
+    const { blocks, height } = slideBlocks(g, slide, bottom);
+    let y = SLIDE_TEXT.top + (bottom - SLIDE_TEXT.top - height) / 2;
     g.save(); g.textAlign = 'center'; g.textBaseline = 'top'; g.shadowColor = 'rgba(16,18,38,0.6)'; g.shadowBlur = 14;
     for (const b of blocks) {
       g.font = `${b.weight} ${b.size}px ${b.family}`; g.fillStyle = b.color; g.direction = b.rtl ? 'rtl' : 'ltr';
@@ -242,8 +367,10 @@ export function runSlide(slide, draw) {
       y += b.gap;
     }
     g.restore();
-    g.font = '500 28px Jakarta'; g.textAlign = 'center'; g.fillStyle = 'rgba(247,241,230,0.7)'; g.direction = 'ltr';
-    g.fillText(slide.handle, SLIDE_W / 2, 1290);
+    if (slide.kind === 'cta') socials(g, 1, y + 24, 0.8);
+    g.font = '500 24px Jakarta'; g.textAlign = 'center'; g.fillStyle = 'rgba(247,241,230,0.7)'; g.direction = 'ltr';
+    // the watermark sits between the drawing and the words, where cropping it would cut the slide's content
+    if (slide.kind !== 'cta') { g.globalAlpha = 0.42; g.textBaseline = 'middle'; g.fillText(slide.handle, SLIDE_W / 2, (SLIDE_ART.bottom + SLIDE_TEXT.top) / 2); g.globalAlpha = 1; g.textBaseline = 'alphabetic'; }
     g.textAlign = 'right'; g.fillText(`${slide.position}/${slide.total}`, SLIDE_W - 48, 84);
     g.textAlign = 'start';
   };

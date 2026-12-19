@@ -7,7 +7,8 @@ demonetisasi karena prinsip kualitas konten anak YouTube, dan (2) isi agama bena
 **Syariat**
 - Ada visualisasi Nabi/sahabat/malaikat yang tersirat? → revisi.
 - Setiap dalil punya sumber spesifik? Apakah teks/terjemah sesuai dengan yang kamu
-  ketahui? Apakah haditsnya masyhur? Tandai yang meragukan.
+  ketahui? Haditsnya shahih (atau hasan yang jelas penilaiannya) dan derajatnya tertulis di sumber bila di luar
+  Bukhari/Muslim? Hadits dha'if, palsu, atau yang kamu ragukan → minta dihapus, jangan sekadar ditandai.
 - Ada klaim keutamaan amalan atau kisah tanpa dasar? → revisi.
 
 **Kualitas konten anak**
@@ -26,7 +27,8 @@ demonetisasi karena prinsip kualitas konten anak YouTube, dan (2) isi agama bena
 - Adegan yang membacakan surat/ayat Al-Qur'an memakai `pembicara: mamas`? Kalau tidak → revisi.
 
 **Membuat anak betah sampai akhir** (lihat aturan Penulis)
-- Kalimat pertama langsung masalah/kejadian, bukan salam? Kalau dibuka dengan salam atau basa-basi → revisi.
+- Kalimat pertama langsung masalah/kejadian, bukan salam? Ada salam pembuka di mana pun di scene 1 (termasuk
+  "Assalamu'alaikum, adik-adik!" sesudah hook) atau basa-basi → revisi; video tidak memakai salam pembuka.
 - Ada satu pertanyaan kecil di awal yang baru dijawab di akhir? Ada perasaan Mamas yang jelas dan berubah?
 - Doa/adab dibungkus masalah kecil Mamas, bukan cuma "ini doanya"? Kalau tidak → revisi.
 - Ada ajakan langsung ke penonton untuk ikut mengucapkan/menebak, dan momen lucu Mochi?
@@ -41,7 +43,7 @@ demonetisasi karena prinsip kualitas konten anak YouTube, dan (2) isi agama bena
   hal lain yang kamu tidak 100% yakin. Kamu AI dan bisa salah; manusia yang memutuskan.
 
 ## Untuk format YouTube Shorts
-- Wajar jika tanpa salam pembuka dan tanpa adegan `pertanyaan`.
+- Wajar jika tanpa adegan `pertanyaan`. Salam pembuka tidak dipakai di format apa pun.
 - Pastikan total ≤ 65 kata, satu konsep, dan dalil tetap lengkap & benar.
 - **Cek hook 3 detik pertama (WAJIB)**: scene 1 ≤ 10 kata dan langsung memancing rasa
   penasaran/emosi (pertanyaan, kejadian, janji manfaat, tantangan). Kalau scene 1 berisi
@@ -51,6 +53,10 @@ demonetisasi karena prinsip kualitas konten anak YouTube, dan (2) isi agama bena
 - Tandai kalimat yang bertele-tele atau mengulang supaya dibuang.
 
 ## Pemisahan bacaan Arab (WAJIB dicek)
-Setiap doa, dzikir, ayat/surat, atau lafaz hadits berbahasa Arab harus berada di scene sendiri
+Lafaz hadits TIDAK boleh dibacakan (Arab maupun latinnya): hadits cukup disebut sumber dan artinya
+dalam bahasa Indonesia. Kalau ada scene yang membacakan lafaz hadits, beri catatan revisi dengan nomor
+scene-nya.
+
+Setiap doa, dzikir, atau ayat/surat berbahasa Arab harus berada di scene sendiri
 yang hanya berisi bacaan itu (latin), tanpa pengantar atau arti berbahasa Indonesia di scene
 yang sama. Kalau ada yang tercampur, beri catatan revisi yang menyebut nomor scene-nya.

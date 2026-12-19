@@ -1,7 +1,9 @@
 import { describe, expect, it } from 'vitest';
 import { ACTIONS, DEFAULT_CHARACTER_LOOKS } from './constants.ts';
 import type { AppConfig } from './types.ts';
-import { CHILD_ONLY_ACTIONS, MOCHI_ONLY_ACTIONS, canPerform, characterLooks, faceStyleOf, mixesArabicAndIndonesian, needsHumanVoice } from './channel.ts';
+import { nextPartToRecord } from './studioOrder.ts';
+import { CHILD_ONLY_ACTIONS, MOCHI_ONLY_ACTIONS, canPerform, characterLooks, faceStyleOf, mixesArabicAndIndonesian, hadithRecitedFeedback, maxVolumeDb, needsHumanVoice, opensWithGreeting, scenesReadingHadith } from './channel.ts';
+import type { Evidence } from './types.ts';
 
 describe('canPerform', () => {
   it('lets Mochi do its own actions and play', () => {
@@ -19,7 +21,7 @@ describe('canPerform', () => {
   });
 
   it('lets Mamas and Mother do every action that is not cat-only', () => {
-    const humanActions = ACTIONS.filter((action) => !MOCHI_ONLY_ACTIONS.includes(action) && !CHILD_ONLY_ACTIONS.includes(action) && action !== 'hugging' && action !== 'scratching-head' && action !== 'sleeping-in-bed' && action !== 'stacking-blocks' && action !== 'turning-on-flashlight' && action !== 'doing-wudhu' && action !== 'drying-face-with-towel' && action !== 'falling-asleep' && action !== 'kicking-ball' && action !== 'lying-on-right-side' && action !== 'praying-hastily' && action !== 'rolling-in-bed' && action !== 'shaking-pillow' && action !== 'pointing-at-sky' && action !== 'swinging' && action !== 'pointing-at-bee' && action !== 'drawing-with-crayon' && action !== 'gripping-swing-rope' && action !== 'holding-shoulders' && action !== 'pushing-swing' && action !== 'shaking-hands' && action !== 'stomping-arms-crossed' && action !== 'tugging-swing-rope' && action !== 'lifting-water-dipper' && action !== 'lifting-plate-carefully' && action !== 'yawning-wide' && action !== 'waving-goodbye' && action !== 'watching-tv-hugging-pillow' && action !== 'knocking-door' && action !== 'catching-falling-cake' && action !== 'putting-toys-in-box' && action !== 'writing-schedule' && action !== 'peeking-into-box-sneakily' && action !== 'ducking-under-desk' && action !== 'brushing-teeth' && action !== 'climbing-off-bed-carefully');
+    const humanActions = ACTIONS.filter((action) => !MOCHI_ONLY_ACTIONS.includes(action) && !CHILD_ONLY_ACTIONS.includes(action) && action !== 'hugging' && action !== 'scratching-head' && action !== 'sleeping-in-bed' && action !== 'stacking-blocks' && action !== 'turning-on-flashlight' && action !== 'doing-wudhu' && action !== 'drying-face-with-towel' && action !== 'falling-asleep' && action !== 'kicking-ball' && action !== 'lying-on-right-side' && action !== 'praying-hastily' && action !== 'rolling-in-bed' && action !== 'shaking-pillow' && action !== 'pointing-at-sky' && action !== 'swinging' && action !== 'pointing-at-bee' && action !== 'drawing-with-crayon' && action !== 'gripping-swing-rope' && action !== 'holding-shoulders' && action !== 'pushing-swing' && action !== 'shaking-hands' && action !== 'stomping-arms-crossed' && action !== 'tugging-swing-rope' && action !== 'lifting-water-dipper' && action !== 'lifting-plate-carefully' && action !== 'yawning-wide' && action !== 'waving-goodbye' && action !== 'watching-tv-hugging-pillow' && action !== 'knocking-door' && action !== 'catching-falling-cake' && action !== 'putting-toys-in-box' && action !== 'digging-pot-with-spoon' && action !== 'writing-schedule' && action !== 'peeking-into-box-sneakily' && action !== 'ducking-under-desk' && action !== 'brushing-teeth' && action !== 'climbing-off-bed-carefully');
     for (const action of humanActions) {
       expect(canPerform('mamas', action)).toBe(true);
       expect(canPerform('mother', action)).toBe(true);
@@ -206,6 +208,11 @@ describe('canPerform', () => {
     for (const character of ['friend', 'mother', 'mochi'] as const) expect(canPerform(character, 'putting-toys-in-box')).toBe(false);
   });
 
+  it('lets only Mamas squat at the pot and aim a spoon at its soil', () => {
+    expect(canPerform('mamas', 'digging-pot-with-spoon')).toBe(true);
+    for (const character of ['friend', 'mother', 'mochi'] as const) expect(canPerform(character, 'digging-pot-with-spoon')).toBe(false);
+  });
+
   it('lets only Mamas duck under the desk, with Mother drawn beside him', () => {
     expect(canPerform('mamas', 'ducking-under-desk')).toBe(true);
     for (const character of ['friend', 'mother', 'mochi'] as const) expect(canPerform(character, 'ducking-under-desk')).toBe(false);
@@ -390,5 +397,104 @@ describe('needsHumanVoice with honorifics', () => {
   it('still asks for a human voice when a real recitation follows the honorific', () => {
     const scene = story("Rasulullah shallallāhu 'alaihi wa sallam mengajarkan: A'ūdzu billāhi minasy-syaithānir-rajīm.");
     expect(needsHumanVoice(scene)).toBe(true);
+  });
+});
+
+describe('scenesReadingHadith', () => {
+  const hadith: Evidence = {
+    type: 'hadits',
+    arabicText: 'لَا تَغْضَبْ وَلَكَ الْجَنَّةُ',
+    latin: "Laa taghdhab wa lakal jannah",
+    translation: 'Jangan marah, bagimu surga',
+    source: 'HR. Thabrani',
+  };
+  const prayer: Evidence = { type: 'doa', arabicText: 'بِسْمِ اللَّهِ', latin: 'Bismillaahirrahmaanirrahiim', translation: 'Dengan nama Allah', source: 'QS. Al-Fatihah: 1' };
+
+  const story = (narration: string) => ({ type: 'story' as const, narration });
+
+  it('finds a scene that reads the hadith in Latin letters', () => {
+    expect(scenesReadingHadith([story('Ayo dengar.'), story('Laa taghdhab, wa lakal jannah!')], [hadith])).toEqual([2]);
+  });
+
+  it('finds a scene that reads the hadith in Arabic letters', () => {
+    expect(scenesReadingHadith([story('لا تغضب ولك الجنة')], [hadith])).toEqual([1]);
+  });
+
+  it('lets a scene give only the source and the meaning', () => {
+    expect(scenesReadingHadith([story('Rasulullah bersabda, artinya: jangan marah, bagimu surga. Hadits riwayat Thabrani.')], [hadith])).toEqual([]);
+  });
+
+  it('leaves the recitation of prayers and verses alone', () => {
+    expect(scenesReadingHadith([story('Bismillaahirrahmaanirrahiim')], [prayer])).toEqual([]);
+  });
+
+  it('still lets a prayer taught by a hadith be recited', () => {
+    const rainPrayer: Evidence = { type: 'hadits', latin: "Allāhumma shayyiban nāfi'ā", translation: 'Ya Allah, turunkan hujan yang bermanfaat', source: 'HR. Bukhari no. 1032' };
+    expect(scenesReadingHadith([story("Allahumma shayyiban naafi'aa!")], [rainPrayer])).toEqual([]);
+  });
+
+  it('leaves prayer scenes alone', () => {
+    expect(scenesReadingHadith([{ type: 'prayer', narration: 'Laa taghdhab wa lakal jannah' }], [hadith])).toEqual([]);
+  });
+});
+
+describe('hadithRecitedFeedback', () => {
+  it('names the scenes and asks for the source and meaning only', () => {
+    const feedback = hadithRecitedFeedback([2, 5]);
+    expect(feedback).toContain('Scene 2, 5');
+    expect(feedback).toContain('artinya');
+  });
+});
+
+describe('speaking a hadith by its meaning', () => {
+  it('lets the AI voice read the meaning of a hadith shown on a card without Latin', () => {
+    const scene = { type: 'prayer' as const, narration: "Beliau bersabda, artinya: 'Jangan marah.'", prayer: { arabic: 'لَا تَغْضَبْ', latin: '' } };
+    expect(needsHumanVoice(scene)).toBe(false);
+  });
+
+  it('still asks for a recording when that card scene reads Arabic aloud', () => {
+    const scene = { type: 'prayer' as const, narration: 'Lā taghḍab.', prayer: { arabic: 'لَا تَغْضَبْ', latin: '' } };
+    expect(needsHumanVoice(scene)).toBe(true);
+  });
+});
+
+describe('opensWithGreeting', () => {
+  it('finds a greeting in the first scene, also after the hook', () => {
+    expect(opensWithGreeting([{ narration: "Byuur! Ombak dingin menyentuh kaki Mamas! Assalamu'alaikum, adik-adik!" }])).toBe(true);
+    expect(opensWithGreeting([{ narration: 'Halo teman-teman, hari ini kita belajar wudhu.' }])).toBe(true);
+    expect(opensWithGreeting([{ narration: 'Assalamualaikum! Mamas pulang.' }])).toBe(true);
+  });
+
+  it('accepts a hook alone, and a greeting later in the story', () => {
+    expect(opensWithGreeting([{ narration: 'DUAR! DUAR! Mamas terlonjak bangun di tengah malam.' }, { narration: "Assalamu'alaikum, Bu!" }])).toBe(false);
+    expect(opensWithGreeting([])).toBe(false);
+  });
+});
+
+describe('nextPartToRecord', () => {
+  // scenes 1-3 read by the AI voice, 4 and 6 recitations the owner reads, 5 read by the AI voice
+  const ai = [true, true, true, false, true, false];
+
+  it('opens on the first recitation, not on a scene the AI voice reads', () => {
+    expect(nextPartToRecord([false, false, false, false, false, false], ai, -1)).toBe(3);
+  });
+
+  it('moves on to the next recitation after a save, wrapping round', () => {
+    expect(nextPartToRecord([false, false, false, true, false, false], ai, 3)).toBe(5);
+    expect(nextPartToRecord([false, false, false, false, false, true], ai, 5)).toBe(3);
+  });
+
+  it('stays put when every recitation is recorded', () => {
+    expect(nextPartToRecord([false, false, false, true, false, true], ai, 5)).toBe(5);
+    expect(nextPartToRecord([true, true], [false, false], -1)).toBe(0);
+  });
+});
+
+describe('maxVolumeDb', () => {
+  it('reads the loudest level, also silence', () => {
+    expect(maxVolumeDb('[Parsed_volumedetect_0] mean_volume: -25.2 dB\n[Parsed_volumedetect_0] max_volume: -6.6 dB')).toBe(-6.6);
+    expect(maxVolumeDb('max_volume: -91.0 dB')).toBe(-91);
+    expect(maxVolumeDb('max_volume: -inf dB')).toBe(Number.NEGATIVE_INFINITY);
+    expect(maxVolumeDb('no audio')).toBeUndefined();
   });
 });

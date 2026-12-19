@@ -1,7 +1,7 @@
 {
   "id": "bzzz-ada-lebah-di-taman-mamas-takut-ibu--f8bb",
   "created": "2026-12-01T05:11:29.428Z",
-  "modified": "2026-12-16T04:21:29.923Z",
+  "modified": "2026-12-18T06:38:18.951Z",
   "status": "needs_audio",
   "idea": {
     "title": "Bzzz! Ada Lebah di Taman, Mamas Takut! Ibu Bilang Lebah pun Diberi Petunjuk oleh Allah",
@@ -104,6 +104,11 @@
       "time": "2026-12-16T04:21:29.923Z",
       "by": "orchestrator",
       "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-18T06:38:18.951Z",
+      "by": "pemilik",
+      "message": "Dipindah ke Draft (tidak ditayangkan dulu)"
     }
   ],
   "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
@@ -114,7 +119,7 @@
       {
         "type": "story",
         "speaker": "narrator",
-        "narration": "Assalamu'alaikum, adik-adik! Sore itu Mamas dan Ibu sedang jalan-jalan di taman bunga, lalu terdengar suara... bzzz, bzzz!",
+        "narration": "Sore itu Mamas dan Ibu sedang jalan-jalan di taman bunga, lalu terdengar suara... bzzz, bzzz!",
         "visualDirection": "bee-garden sore yang hangat; Mamas dan Ibu berjalan di antara bunga, Mochi mengikuti di belakang, seekor lebah kecil terbang dekat bunga kuning."
       },
       {
@@ -259,7 +264,7 @@
     {
       "type": "story",
       "speaker": "narrator",
-      "narration": "Assalamu'alaikum, adik-adik! Sore itu Mamas dan Ibu sedang jalan-jalan di taman bunga, lalu terdengar suara... bzzz, bzzz!",
+      "narration": "Sore itu Mamas dan Ibu sedang jalan-jalan di taman bunga, lalu terdengar suara... bzzz, bzzz!",
       "background": "bee-garden",
       "characters": [
         "mamas",
@@ -760,5 +765,6 @@
       "belajar akhlak anak muslim"
     ],
     "thumbnailText": "Takut Lebah?"
-  }
+  },
+  "draftedAt": "2026-12-18T06:38:18.938Z"
 }

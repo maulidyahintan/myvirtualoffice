@@ -2,32 +2,69 @@
 
 // Server actions of the tasnie.journey pages. Agent work runs in the background through the office CLI under a
 // busy marker ("journey" for new posts, "journey-<id>" for one post), so the page can show it as running.
+import fs from 'node:fs';
+import path from 'node:path';
 import { revalidatePath } from 'next/cache';
 import { redirect } from 'next/navigation';
 import {
   DEFAULT_DAILY_JOURNEY,
+  DRIVE_TOKEN_FILE,
   JOURNEY_BUSY_STATUSES,
-  JOURNEY_PLATFORMS,
+  JOURNEY_REEL_PLATFORMS,
   MAX_JOURNEY_PER_DAY,
   createJourneyIdeaPost,
+  isJourneyAutoPlatform,
+  isYoutubeConnected,
+  journeyUploadMarker,
   deleteJourneyPost,
   getJourneyPost,
   isBusy,
-  isLocalTime,
   isoToLocal,
+  journeyDriveMarker,
   journeyPostTimes,
   journeyRetryCommand,
   listJourneyPosts,
   loadConfig,
   manualJourneyIdea,
   markStarting,
-  nextJourneySlot,
+  approvalSlot,
+  paths,
   postedChecklist,
+  tickedUploads,
+  JOURNEY_CAROUSEL_PLATFORMS,
   saveConfig,
   setJourneyStatus,
   updateJourneyPost,
+  JOURNEY_SHEET_MARKER,
+  JOURNEY_SHEET_PROBLEM_FILE,
+  JOURNEY_SHEET_STATE_FILE,
 } from '@kantor/shared';
 import { runOfficeCommand } from '@/lib/runner';
+
+/** The checklist sheet: its link once made, why the last sync failed, and whether a sync is running. */
+export async function journeySheetInfo(): Promise<{ url?: string; problem?: string; busy: boolean }> {
+  const read = (file: string) => {
+    const location = path.join(paths.data(), file);
+    return fs.existsSync(location) ? fs.readFileSync(location, 'utf8') : undefined;
+  };
+  const state = read(JOURNEY_SHEET_STATE_FILE);
+  const url = state ? (JSON.parse(state) as { url?: string }).url : undefined;
+  return { url, problem: read(JOURNEY_SHEET_PROBLEM_FILE)?.trim(), busy: isBusy(JOURNEY_SHEET_MARKER) };
+}
+
+/** Sync the checklist sheet in the background (makes it the first time). */
+function startSheetSync(): void {
+  if (isBusy(JOURNEY_SHEET_MARKER)) return;
+  markStarting(JOURNEY_SHEET_MARKER);
+  runOfficeCommand(['journey-sheet'], JOURNEY_SHEET_MARKER);
+}
+
+/** The owner asked to sync (or make) the checklist sheet now. */
+export async function syncJourneySheetNow() {
+  if (!(await isDriveConnected())) return;
+  startSheetSync();
+  revalidatePath('/journey/jadwal');
+}
 
 const text = (form: FormData, key: string) => String(form.get(key) ?? '').trim();
 const TIME_PATTERN = /^([01]\d|2[0-3]):[0-5]\d$/;
@@ -48,6 +85,31 @@ function startForPost(id: string, command: string): boolean {
   return true;
 }
 
+/** Whether the owner connected Google Drive (npm run auth:drive). */
+export async function isDriveConnected(): Promise<boolean> {
+  return fs.existsSync(path.join(paths.secrets(), DRIVE_TOKEN_FILE));
+}
+
+/** A Google job of a post (Drive upload, then its calendar events) in the background, under the post's Drive marker. */
+function startGoogleJob(command: 'journey-drive' | 'journey-calendar', id: string): boolean {
+  const marker = journeyDriveMarker(id);
+  if (isBusy(marker)) return false;
+  markStarting(marker);
+  runOfficeCommand([command, id], marker);
+  return true;
+}
+
+/** Upload a post's ready files to Drive; its calendar events follow. */
+const startDriveUpload = (id: string) => startGoogleJob('journey-drive', id);
+
+/** Make or update the post's posting events in Google Calendar. */
+export async function syncJourneyCalendarNow(form: FormData) {
+  const post = getJourneyPost(text(form, 'id'));
+  if (!post || !['ready', 'posted'].includes(post.status) || !(await isDriveConnected())) return;
+  startGoogleJob('journey-calendar', post.id);
+  refresh(post.id);
+}
+
 /** The post when it exists and no agent is working on it. */
 function idlePost(form: FormData) {
   const post = getJourneyPost(text(form, 'id'));
@@ -65,7 +127,7 @@ export async function proposeJourneyIdeas(form: FormData) {
 
 /** Save an idea the owner typed in; written right away when asked. */
 export async function createJourneyIdea(form: FormData) {
-  const { idea, problems } = manualJourneyIdea({ theme: text(form, 'tema'), feeling: text(form, 'perasaan'), angle: text(form, 'sudut'), evidence: text(form, 'dalil') });
+  const { idea, problems } = manualJourneyIdea({ theme: text(form, 'tema'), notes: text(form, 'isi'), evidence: text(form, 'dalil') });
   if (!idea) redirect(`/journey/ide?galat=${encodeURIComponent(problems.join('; '))}`);
   const post = createJourneyIdeaPost(idea, 'pemilik');
   if (form.get('tulis') === 'on') {
@@ -146,11 +208,22 @@ export async function approveJourneyReel(form: FormData) {
   if (post?.status !== 'needs_review') return;
   const cfg = loadConfig();
   const now = isoToLocal(new Date().toISOString(), cfg.timeZone).slice(0, 16);
-  const slot = post.scheduledFor ?? nextJourneySlot(listJourneyPosts(), journeyPostTimes(cfg.journeySchedule?.times), now, post.id);
+  const slot = approvalSlot(post, listJourneyPosts(), journeyPostTimes(cfg.journeySchedule?.times), now);
   updateJourneyPost(post.id, (p) => {
     p.scheduledFor = slot;
   });
-  setJourneyStatus(post.id, 'ready', 'pemilik', `Disetujui${slot ? `; dijadwalkan ${slot.replace('T', ' ')}` : ''}. Posting manual ke tiap platform lalu centang yang sudah diupload`);
+  setJourneyStatus(post.id, 'ready', 'pemilik', `Disetujui${slot ? `; tayang di YouTube ${slot.replace('T', ' ')}` : ''}. Platform lain diposting manual kapan saja lalu dicentang`);
+  // the approved files go to the owner's Google Drive, and the Short to YouTube, by themselves once connected
+  if (await isDriveConnected()) startDriveUpload(post.id);
+  if (isYoutubeConnected('journey')) startYoutubeUpload(post.id);
+  refresh(post.id);
+}
+
+/** Upload (again) to Google Drive, e.g. after a failed upload or a re-render. */
+export async function uploadJourneyDrive(form: FormData) {
+  const post = getJourneyPost(text(form, 'id'));
+  if (!post?.files?.reel || !['ready', 'posted'].includes(post.status) || !(await isDriveConnected())) return;
+  startDriveUpload(post.id);
   refresh(post.id);
 }
 
@@ -175,31 +248,28 @@ export async function saveJourneyPosted(form: FormData) {
   const post = getJourneyPost(text(form, 'id'));
   if (!post || (post.status !== 'ready' && post.status !== 'posted')) return;
   const ticked = form.getAll('platform').map(String);
-  const links = Object.fromEntries(JOURNEY_PLATFORMS.map((p) => [p, text(form, `url-${p}`)]));
-  const { posted, status } = postedChecklist(post.posted, ticked, new Date().toISOString(), links);
+  const links = Object.fromEntries(JOURNEY_REEL_PLATFORMS.map((p) => [p, text(form, `url-${p}`)]));
+  const now = new Date().toISOString();
+  const carouselLinks = Object.fromEntries(JOURNEY_CAROUSEL_PLATFORMS.map((p) => [p, text(form, `carousel-url-${p}`)]));
+  const carouselPosted = tickedUploads(JOURNEY_CAROUSEL_PLATFORMS, post.carouselPosted, form.getAll('carousel').map(String), now, carouselLinks);
+  const { posted, status } = postedChecklist(post.posted, ticked, now, links, carouselPosted);
   updateJourneyPost(post.id, (p) => {
     p.posted = posted;
+    p.carouselPosted = carouselPosted;
     p.status = status;
-    p.log.push({ time: new Date().toISOString(), by: 'pemilik', message: `Sudah diupload: ${Object.keys(posted).join(', ') || 'belum ada'}` });
+    const carousels = Object.keys(carouselPosted).join(', ') || 'belum ada';
+    p.log.push({ time: now, by: 'pemilik', message: `Sudah diupload: reel ${Object.keys(posted).join(', ') || 'belum ada'}; carousel ${carousels}` });
   });
+  // posted platforms drop out of the calendar, and the ticks go to the checklist sheet
+  if (post.calendar && (await isDriveConnected())) startGoogleJob('journey-calendar', post.id);
+  if (await isDriveConnected()) startSheetSync();
   refresh(post.id);
 }
 
-/** Set or clear when the owner plans to post it. */
-export async function scheduleJourney(form: FormData) {
-  const post = getJourneyPost(text(form, 'id'));
-  const when = text(form, 'jadwal');
-  if (!post || (when && !isLocalTime(when))) return;
-  updateJourneyPost(post.id, (p) => {
-    p.scheduledFor = when || undefined;
-  });
-  refresh(post.id);
-}
-
-/** The posting times approved posts are scheduled into. */
+/** The daily YouTube slots approved reels are scheduled into. */
 export async function saveJourneyPostTimes(form: FormData) {
   const cfg = loadConfig();
-  cfg.journeySchedule = { times: journeyPostTimes(form.getAll('jam').map(String)) };
+  cfg.journeySchedule = { ...cfg.journeySchedule, times: journeyPostTimes(form.getAll('jam').map(String)) };
   saveConfig(cfg);
   refresh();
 }
@@ -215,4 +285,30 @@ export async function saveDailyJourney(form: FormData) {
   const anyDailyJob = active || cfg.dailyResearch?.active || cfg.dailyProduct?.active !== false;
   runOfficeCommand([anyDailyJob ? 'harian-pasang' : 'harian-lepas']);
   refresh();
+}
+
+/** Upload a post's reel to the tasnie.journey YouTube channel in the background, unless it runs already. */
+function startYoutubeUpload(id: string): boolean {
+  const marker = journeyUploadMarker(id, 'youtube');
+  if (isBusy(marker)) return false;
+  markStarting(marker);
+  runOfficeCommand(['journey-upload', id, 'youtube'], marker);
+  return true;
+}
+
+/** Upload (again) to an automatic platform, e.g. after a failed upload or once the channel is connected. */
+export async function uploadJourneyTo(form: FormData) {
+  const post = getJourneyPost(text(form, 'id'));
+  const platform = text(form, 'platform');
+  if (!post || !isJourneyAutoPlatform(platform) || post.posted?.[platform] || !['ready', 'posted'].includes(post.status)) return;
+  startYoutubeUpload(post.id);
+  refresh(post.id);
+}
+
+/** Have the caption specialist write each platform's caption again. */
+export async function rewriteJourneyCaptions(form: FormData) {
+  const post = getJourneyPost(text(form, 'id'));
+  if (!post?.script) return;
+  startForPost(post.id, 'journey-caption');
+  refresh(post.id);
 }

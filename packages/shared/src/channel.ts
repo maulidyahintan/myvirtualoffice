@@ -134,6 +134,8 @@ export function speaksArabic(scene: SpokenScene): boolean {
   // the prayer card's Latin wording read aloud, even without recognisable words or marks
   const latin = lettersOnly(scene.prayer?.latin ?? '');
   if (latin.length >= 12 && lettersOnly(scene.narration).includes(latin.slice(0, 12))) return true;
+  // a card without Latin shows a hadith whose meaning is spoken: nothing Arabic was found in the narration
+  if (scene.prayer && !scene.prayer.latin?.trim()) return false;
   // a prayer scene whose narration is not clearly Indonesian is treated as a recitation, to be safe
   if (scene.type === 'prayer' || scene.prayer) return indonesianWords(scene.narration) < 3 || (scene.narration.match(ARABIC_WORDS)?.length ?? 0) > 0;
   return false;
@@ -172,6 +174,44 @@ export function recitedEvidence(narration: string, evidences: Evidence[]): Evide
     const latin = lettersOnly(e.latin ?? '');
     return Boolean(e.arabicText) && latin.length >= 12 && spoken.includes(latin.slice(0, 12));
   });
+}
+
+/** How much of a hadith's opening identifies it in a narration. */
+const HADITH_OPENING_CHARS = 12;
+
+/** Arabic letters only (no harakat, spaces or punctuation), to find a hadith's wording in a narration. */
+const arabicLettersOnly = (text: string) => text.replace(/[^\u0621-\u064A]/g, '');
+
+/** Whether the narration reads this hadith's wording aloud, in Arabic letters or in Latin transliteration. */
+function readsHadith(narration: string, hadith: Evidence): boolean {
+  const latin = lettersOnly(hadith.latin ?? '');
+  if (latin.length >= HADITH_OPENING_CHARS && lettersOnly(narration).includes(latin.slice(0, HADITH_OPENING_CHARS))) return true;
+  const arabic = arabicLettersOnly(hadith.arabicText ?? '');
+  return arabic.length >= HADITH_OPENING_CHARS && arabicLettersOnly(narration).includes(arabic.slice(0, HADITH_OPENING_CHARS));
+}
+
+/** Openings of prayers and dzikir (plain letters); many come from a hadith but are still recited. */
+const PRAYER_OPENINGS = ['allahumma', 'audzu', 'auudzu', 'bismillah', 'subhana', 'astaghfir', 'alhamdulillah', 'hasbun', 'rabbana', 'rabbi', 'lahaula', 'muthirna'];
+
+/** Whether a hadith's wording is itself a prayer or dzikir (e.g. the prayer for rain, from HR. Bukhari). */
+function isPrayerWording(hadith: Evidence): boolean {
+  const opening = hadith.latin?.normalize('NFD').toLowerCase().replace(/[^a-z]/g, '') ?? '';
+  return PRAYER_OPENINGS.some((word) => opening.startsWith(word));
+}
+
+/**
+ * Scenes (numbered from 1) that read a hadith's Arabic wording aloud. A hadith is only cited with its source
+ * and its meaning in Indonesian; only Quran verses, prayers and dzikir are recited, also when a hadith
+ * teaches them. Its Arabic may still be shown.
+ */
+export function scenesReadingHadith(scenes: readonly Pick<Scene, 'type' | 'narration'>[], evidences: readonly Evidence[]): number[] {
+  const sayings = evidences.filter((e) => e.type === 'hadits' && !isPrayerWording(e));
+  return scenes.map((s, i) => (s.type !== 'prayer' && sayings.some((h) => readsHadith(s.narration, h)) ? i + 1 : 0)).filter(Boolean);
+}
+
+/** What the writer is told (in Indonesian) when these scenes still read a hadith's Arabic wording aloud. */
+export function hadithRecitedFeedback(scenes: readonly number[]): string {
+  return `Scene ${scenes.join(', ')} membacakan lafaz hadits dalam bahasa Arab. Hadits TIDAK dibacakan lafaznya: sebutkan sumbernya lalu artinya saja dalam bahasa Indonesia (misal "Rasulullah bersabda, artinya: … (HR. Bukhari)"). Tulisan Arabnya cukup ditampilkan di layar. Yang dibacakan dalam bahasa Arab hanya ayat Al-Qur'an dan doa. Bagian lain naskah jangan diubah.`;
 }
 
 /**
@@ -260,6 +300,7 @@ const ACTION_PERFORMERS: Partial<Record<Action, readonly Character[]>> = {
   'brushing-teeth': ['mamas'],
   'putting-toys-in-box': ['mamas'],
   'climbing-off-bed-carefully': ['mamas'],
+  'digging-pot-with-spoon': ['mamas'],
   // Ali is drawn inside Mamas's picture, on the other rope
   'tugging-swing-rope': ['mamas'],
   'covering-mouth-with-hand': ['mother', 'mamas'],
@@ -300,4 +341,28 @@ export function effectiveRecordingMode(ep: Episode): RecordingMode {
   if (ep.recordingMode) return ep.recordingMode;
   if (ep.idea.type === 'memorization' || ep.audioFile || ep.audioParts?.length) return 'sequential';
   return 'per-scene';
+}
+
+/** An opening greeting or self-introduction ("Assalamu'alaikum, adik-adik!", "Halo teman-teman"). */
+const OPENING_GREETING = /assalamu.?\s?'?alaikum|assalamualaikum|\bhalo,? (?:teman|adik)|\bhai,? (?:teman|adik)/i;
+
+/**
+ * Whether the first scene greets the viewers: the videos open straight on what catches their attention, with no
+ * greeting before or after the hook.
+ */
+export function opensWithGreeting(scenes: readonly Pick<Scene, 'narration'>[]): boolean {
+  return OPENING_GREETING.test(scenes[0]?.narration ?? '');
+}
+
+export const OPENING_GREETING_FEEDBACK =
+  "Scene 1 masih berisi salam pembuka (misalnya \"Assalamu'alaikum, adik-adik!\"). Hapus salamnya: scene 1 hanya hook yang langsung menarik perhatian penonton. Bagian lain naskah jangan diubah.";
+
+/** A recording quieter than this at its loudest is silence (the microphone gave nothing), in dBFS. */
+export const SILENT_RECORDING_MAX_DB = -50;
+
+/** The loudest level in ffmpeg's volumedetect output, or undefined when it is missing. */
+export function maxVolumeDb(volumedetectOutput: string): number | undefined {
+  const match = /max_volume:\s*(-?[\d.]+|-inf) dB/.exec(volumedetectOutput);
+  if (!match) return undefined;
+  return match[1] === '-inf' ? Number.NEGATIVE_INFINITY : Number(match[1]);
 }

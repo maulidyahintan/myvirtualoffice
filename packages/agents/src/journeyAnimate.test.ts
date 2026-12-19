@@ -29,7 +29,7 @@ const post: JourneyPost = {
   script: {
     title: 'Lelah',
     beats: [
-      { kind: 'hook', narration: 'Kalau kamu capek, dengar ini.', onScreen: '' },
+      { kind: 'hook', narration: 'Kalau kamu capek, dengar ini.', onScreen: 'Capek banget?' },
       { kind: 'verse', narration: 'Ia berkata, andai aku mati.', onScreen: '', arabic: 'يَا لَيْتَنِي', source: 'QS. Maryam: 23' },
     ],
     evidences: [],
@@ -48,7 +48,7 @@ const good = "import { line } from './lib.js';\nconst a = (g, t) => line(g, [[0,
 describe('animatedBeats', () => {
   it('gives each scene its words, verse, voice, length and subtitle lines', () => {
     const [hook, verse] = animatedBeats(post, phrases);
-    expect(hook).toMatchObject({ kind: 'hook', arabic: null, voice: 2, phrases: phrases[0] });
+    expect(hook).toMatchObject({ kind: 'hook', onScreen: 'Capek banget?', arabic: null, voice: 2, phrases: phrases[0] });
     expect(hook.total).toBeCloseTo(2 + JOURNEY_BREATH_SECONDS);
     expect(verse).toMatchObject({ kind: 'verse', arabic: 'يَا لَيْتَنِي', source: 'QS. Maryam: 23' });
   });
@@ -76,6 +76,7 @@ describe('prepareProject', () => {
     prepareProject(animatedBeats(post, phrases), dir);
     expect(fs.existsSync(path.join(dir, 'scenes', 'lib.js'))).toBe(true);
     expect(fs.existsSync(path.join(dir, 'fonts', 'lora-latin-500-normal.woff2'))).toBe(true);
+    expect(fs.existsSync(path.join(dir, 'fonts', 'cormorant-garamond-latin-600-normal.woff2'))).toBe(true);
     expect(fs.readFileSync(path.join(dir, 'beats.js'), 'utf8')).toMatch(/^export const BEATS = /);
     expect(fs.existsSync(path.join(dir, 'scenes', '02.html'))).toBe(true);
     expect(JSON.parse(fs.readFileSync(path.join(dir, 'project.json'), 'utf8'))).toEqual({ fps: FPS, scenes: ['scenes/01.html', 'scenes/02.html'], audio: [] });

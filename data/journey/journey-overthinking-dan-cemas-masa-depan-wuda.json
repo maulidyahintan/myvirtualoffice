@@ -1,0 +1,397 @@
+{
+  "id": "journey-overthinking-dan-cemas-masa-depan-wuda",
+  "status": "posted",
+  "created": "2026-12-16T13:52:37.822Z",
+  "updated": "2026-12-19T11:04:06.560Z",
+  "idea": {
+    "theme": "overthinking dan cemas masa depan",
+    "feeling": "tiap malam berfikir bagaimana cara mendapatkan uang, bagaimana masa depan keluarga, bagaimana caranya mendapatkan ini itu banyak sekali pikiran dunia",
+    "angle": "tawakal itu melangkah, lalu menitipkan hasilnya, bukan berhenti melangkah",
+    "evidence": "Ath Thalaq 3"
+  },
+  "log": [
+    {
+      "time": "2026-12-16T13:52:37.822Z",
+      "by": "pemilik",
+      "message": "Ide: tiap malam berfikir bagaimana cara mendapatkan uang, bagaimana masa depan keluarga, bagaimana caranya mendapatkan ini itu banyak sekali pikiran dunia"
+    },
+    {
+      "time": "2026-12-16T13:52:37.823Z",
+      "by": "pemilik",
+      "message": "Ide dari pemilik; langsung ditulis"
+    },
+    {
+      "time": "2026-12-16T13:52:38.805Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-16T13:53:36.347Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-16T13:54:41.570Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-17T04:02:12.566Z",
+      "by": "pemilik",
+      "message": "Penutup diganti dengan ajakan tawakal; setujui naskah untuk mengisi suara & render ulang"
+    },
+    {
+      "time": "2026-12-17T04:43:00.009Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui; mengisi suara AI"
+    },
+    {
+      "time": "2026-12-17T04:43:06.892Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-17T04:45:00.861Z",
+      "by": "pengisi-suara",
+      "message": "Suara berhenti di beat 6: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi hari ini pukul 15.00 WIB (±3 jam 15 menit lagi)"
+    },
+    {
+      "time": "2026-12-17T04:45:35.374Z",
+      "by": "pemilik",
+      "message": "Dilanjutkan dari langkah terakhir"
+    },
+    {
+      "time": "2026-12-17T04:45:42.043Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-17T04:45:42.200Z",
+      "by": "pengisi-suara",
+      "message": "Suara berhenti di beat 6: Semua 3 kunci Gemini sudah habis jatahnya. Episode ini sudah memakai suara model utama, dan jatahnya habis hari ini; supaya suaranya tidak tercampur, lanjutkan setelah terisi lagi hari ini pukul 15.00 WIB (±3 jam 14 menit lagi)"
+    },
+    {
+      "time": "2026-12-17T04:51:54.352Z",
+      "by": "pemilik",
+      "message": "Hook dipersingkat untuk 3 detik pertama; suara perempuan (beat 2–5 sudah bersuara perempuan)"
+    },
+    {
+      "time": "2026-12-17T08:49:00.151Z",
+      "by": "pemilik",
+      "message": "Dilanjutkan dari langkah terakhir"
+    },
+    {
+      "time": "2026-12-17T08:49:01.191Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-17T08:49:21.385Z",
+      "by": "pengisi-suara",
+      "message": "7 beat sudah bersuara"
+    },
+    {
+      "time": "2026-12-17T08:49:21.386Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-17T08:52:27.491Z",
+      "by": "animator",
+      "message": "Animasi doodle 7 adegan ditulis (percobaan ke-1)"
+    },
+    {
+      "time": "2026-12-17T08:52:50.803Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-17T10:01:26.904Z",
+      "by": "pemilik",
+      "message": "Render ulang"
+    },
+    {
+      "time": "2026-12-17T10:01:27.864Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-17T10:01:36.441Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-17T10:03:08.835Z",
+      "by": "pemilik",
+      "message": "\"Dia\" diganti \"Allah\" di naskah (8×); suara lama tetap dipakai"
+    },
+    {
+      "time": "2026-12-17T10:03:36.018Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-17T10:03:57.155Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-17T10:16:55.387Z",
+      "by": "pemilik",
+      "message": "Disetujui; dijadwalkan 2026-12-17 18:15. YouTube diupload otomatis; platform lain diposting manual lalu dicentang"
+    },
+    {
+      "time": "2026-12-17T10:17:08.459Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), langsung tayang: https://www.youtube.com/shorts/bE_oT327kvg"
+    },
+    {
+      "time": "2026-12-17T10:17:33.972Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (9 file)"
+    },
+    {
+      "time": "2026-12-17T10:31:17.440Z",
+      "by": "youtube",
+      "message": "Sudah tayang di YouTube sejak 2026-12-17 17:17 WIB (jadwal 18:15 dicatat ulang ke jam tayang sebenarnya)"
+    },
+    {
+      "time": "2026-12-17T11:05:19.388Z",
+      "by": "pemilik",
+      "message": "Sudah diupload: instagram, tiktok, youtube, facebook, threads"
+    },
+    {
+      "time": "2026-12-18T14:43:36.316Z",
+      "by": "pemilik",
+      "message": "Sudah diupload: reel instagram, tiktok, youtube, facebook; carousel instagram, facebook, tiktok, threads, youtube"
+    },
+    {
+      "time": "2026-12-18T15:00:02.057Z",
+      "by": "pemilik",
+      "message": "Sudah diupload: reel instagram, tiktok, youtube, facebook; carousel instagram, facebook, tiktok, threads, youtube"
+    },
+    {
+      "time": "2026-12-19T11:04:06.560Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    }
+  ],
+  "script": {
+    "title": "Overthinking Tiap Malam: Tawakal Itu Melangkah, Lalu Menitipkan Hasilnya (QS. Ath-Thalaq: 2–3)",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Tiap malam kepikiran uang dan masa depan keluarga? Ayat ini untukmu.",
+        "onScreen": "Tiap malam kepikiran uang dan masa depan? Ini untukmu"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Kamu nggak sendirian. Cemas soal hari esok itu manusiawi. Itu tanda, kamu sayang sama orang-orang yang kamu perjuangkan.",
+        "onScreen": "Cemasmu tanda kamu sayang mereka"
+      },
+      {
+        "kind": "verse",
+        "narration": "Allah berfirman, tentang orang yang bertakwa kepada-Nya. Allah memberinya rezeki, dari arah yang tidak disangka-sangka. Barang siapa bertawakal kepada Allah, niscaya Allah mencukupkan keperluannya. Allah pasti melaksanakan urusan-Nya, dan Allah telah menetapkan ukuran, bagi segala sesuatu.",
+        "onScreen": "Siapa bertawakal kepada Allah, Allah yang mencukupinya",
+        "arabic": "وَيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُ ۚ وَمَن يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ ۚ إِنَّ اللَّهَ بَالِغُ أَمْرِهِ ۚ قَدْ جَعَلَ اللَّهُ لِكُلِّ شَيْءٍ قَدْرًا",
+        "source": "QS. Ath-Thalaq: 3 (lanjutan ayat 2, tentang orang yang bertakwa)"
+      },
+      {
+        "kind": "story",
+        "narration": "Tawakal bukan berhenti berusaha. Tawakal itu, kamu tetap melangkah, lalu menitipkan hasilnya pada Allah. Bagianmu, ikhtiar. Bagian Allah, hasilnya.",
+        "onScreen": "Bagianmu ikhtiar. Bagian Allah hasilnya."
+      },
+      {
+        "kind": "feeling",
+        "narration": "Kamu nggak diminta memikul hari esok. Kamu cuma diminta melangkah, hari ini.",
+        "onScreen": "Kamu tak diminta memikul hari esok. Cukup melangkah hari ini."
+      },
+      {
+        "kind": "step",
+        "narration": "Malam ini, tulis satu langkah kecil untuk besok. Satu saja. Lalu letakkan penanya, dan bisikkan pelan, cukuplah Allah bagiku.",
+        "onScreen": "Tulis 1 langkah untuk besok. Lalu: Cukuplah Allah bagiku.",
+        "arabic": "حَسْبِيَ اللَّهُ",
+        "source": "QS. At-Taubah: 129"
+      },
+      {
+        "kind": "cta",
+        "narration": "Mari kita lebih bertawakal. Melangkah hari ini, lalu titipkan hari esok kepada Allah, agar hati lebih tenang.",
+        "onScreen": "Titipkan hari esok kepada Allah, hati akan lebih tenang 🤍"
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Konteks ayat 2: \"…Barang siapa bertakwa kepada Allah, niscaya Allah akan membukakan jalan keluar baginya.\" Lanjutan ayat 3: \"Dan Allah memberinya rezeki dari arah yang tidak disangka-sangkanya. Dan barang siapa bertawakal kepada Allah, niscaya Allah akan mencukupkan (keperluan)nya. Sesungguhnya Allah melaksanakan urusan-Nya. Sungguh, Allah telah mengadakan ketentuan bagi setiap sesuatu.\" Dalam Tafsir Ibnu Katsir, \"fahuwa hasbuh\" dimaknai: Allah yang mencukupi orang yang bersandar kepada-Nya.",
+        "source": "QS. Ath-Thalaq: 2–3"
+      },
+      {
+        "text": "\"Cukuplah Allah bagiku; tidak ada tuhan selain Allah. Hanya kepada-Nya aku bertawakal, dan Allah adalah Tuhan yang memiliki 'Arsy yang agung.\" (حَسْبِيَ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ ۖ عَلَيْهِ تَوَكَّلْتُ ۖ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ)",
+        "source": "QS. At-Taubah: 129"
+      },
+      {
+        "text": "Seseorang bertanya kepada Rasulullah ﷺ apakah ia melepas untanya lalu bertawakal. Beliau menjawab: \"Ikatlah untamu, lalu bertawakallah.\" (اعْقِلْهَا وَتَوَكَّلْ)",
+        "source": "HR. At-Tirmidzi no. 2517, hasan"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Tiap malam kepalamu ramai?",
+        "body": "Mikirin uang. Mikirin masa depan keluarga. Mikirin ini dan itu, sampai susah tidur."
+      },
+      {
+        "kind": "body",
+        "title": "Kamu nggak sendirian",
+        "body": "Cemas soal hari esok itu manusiawi. Itu tanda kamu sayang sama orang-orang yang kamu perjuangkan. Tapi pikiranmu juga butuh tempat untuk bersandar."
+      },
+      {
+        "kind": "verse",
+        "title": "Allah berfirman tentang orang yang bertakwa",
+        "body": "\"…Dan Allah memberinya rezeki dari arah yang tidak disangka-sangka. Barang siapa bertawakal kepada Allah, niscaya Allah mencukupkan keperluannya. Allah melaksanakan urusan-Nya, dan telah menetapkan ukuran bagi segala sesuatu.\"",
+        "arabic": "وَيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُ ۚ وَمَن يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ ۚ إِنَّ اللَّهَ بَالِغُ أَمْرِهِ ۚ قَدْ جَعَلَ اللَّهُ لِكُلِّ شَيْءٍ قَدْرًا",
+        "source": "QS. Ath-Thalaq: 3 (lanjutan ayat 2)"
+      },
+      {
+        "kind": "body",
+        "title": "Tawakal bukan berhenti melangkah",
+        "body": "Tawakal itu tetap berikhtiar, lalu menitipkan hasilnya kepada Allah. Seperti pesan Nabi ﷺ: \"Ikatlah untamu, lalu bertawakallah.\" (HR. At-Tirmidzi no. 2517). Bagianmu: ikhtiar. Bagian Allah: hasilnya."
+      },
+      {
+        "kind": "body",
+        "title": "Cukup hari ini",
+        "body": "Kamu nggak diminta memikul hari esok. Kamu cuma diminta melangkah hari ini."
+      },
+      {
+        "kind": "body",
+        "title": "Langkah kecil malam ini",
+        "body": "Tulis satu langkah kecil untuk besok. Satu saja. Lalu letakkan penanya, tarik napas, dan bisikkan: \"Cukuplah Allah bagiku.\" (QS. At-Taubah: 129)"
+      },
+      {
+        "kind": "cta",
+        "title": "Titipkan hari esok kepada Allah",
+        "body": "Mari lebih bertawakal: melangkah hari ini, lalu serahkan hasilnya kepada Allah, agar hati lebih tenang. 🤍"
+      }
+    ],
+    "caption": "Untuk kamu yang tiap malam kepalanya ramai. Mikirin uang, mikirin masa depan keluarga, mikirin cara dapetin ini dan itu, sampai susah tidur.\n\nCemas itu manusiawi. Tapi tentang orang yang bertakwa, Allah sudah menitipkan kalimat yang menenangkan: \"Dan Allah memberinya rezeki dari arah yang tidak disangka-sangka. Barang siapa bertawakal kepada Allah, niscaya Allah mencukupkan keperluannya.\" (QS. Ath-Thalaq: 2–3)\n\nTawakal bukan berhenti melangkah. Nabi ﷺ berpesan, \"Ikatlah untamu, lalu bertawakallah.\" (HR. At-Tirmidzi no. 2517, hasan). Tetap berikhtiar, lalu titipkan hasilnya kepada Allah. Kamu nggak diminta memikul hari esok, cukup melangkah hari ini. Lalu bisikkan, \"Cukuplah Allah bagiku.\" (QS. At-Taubah: 129)\n\nMari kita lebih bertawakal: melangkah hari ini, lalu titipkan hari esok kepada Allah, agar hati lebih tenang malam ini. 🤍",
+    "hashtags": [
+      "tawakal",
+      "overthinking",
+      "cemasmasadepan",
+      "renunganislami",
+      "pengingatdiri",
+      "quranquotes",
+      "athThalaq3",
+      "rezekidariAllah",
+      "hijrah",
+      "muslimahindonesia",
+      "nasihatislam",
+      "healingislami",
+      "selfreminder",
+      "tasniejourney"
+    ],
+    "shortTitle": "Overthinking Tiap Malam Soal Uang & Masa Depan? Baca QS. Ath-Thalaq: 2–3",
+    "voice": "female"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "Syariat: QS. Ath-Thalaq: 3 (teks Arab & terjemah) dan QS. At-Taubah: 129 sudah benar; konteks takwa dari ayat 2 disebut. Tidak ada visualisasi terlarang, khilafiyah, atau huruf Arab di narasi.",
+      "Slide 4 & caption: hadits 'Ikatlah untamu, lalu bertawakallah' dinilai gharib oleh At-Tirmidzi sendiri; status hasan dari Al-Albani. Sarankan tulis '(HR. At-Tirmidzi no. 2517, dihasankan Al-Albani)'.",
+      "Beat 'story' (opsional): klaim 'tawakal bukan berhenti berusaha' di reel belum bersandar ke dalil; bisa tambah satu kalimat pendek 'Nabi ﷺ berpesan: ikat untamu, lalu bertawakallah' seperti di carousel.",
+      "Durasi: narasi ±110 kata ≈ 80 detik pada 1,4 kata/detik. Kalau menambah hadits di beat story, ringkas narasi ayat (kalimat 'Allah pasti melaksanakan urusan-Nya…' cukup di slide).",
+      "Daya sebar kuat: hook langsung menyebut perasaan, validasi hangat, kalimat layak screenshot ('Bagianmu ikhtiar. Bagian Allah hasilnya.'), langkah kecil konkret, CTA tidak memaksa.",
+      "Hashtag: samakan jadi huruf kecil: 'athalaq3', 'rezekidariallah'."
+    ]
+  },
+  "audio": [
+    "suara-1-mxrbiclk.wav",
+    "suara-2-mxr2qayp.wav",
+    "suara-3-mxr2qjeq.wav",
+    "suara-4-mxr2qqg3.wav",
+    "suara-5-mxr2quqr.wav",
+    "suara-6-mxrbijk5.wav",
+    "suara-7-mxrbiokm.wav"
+  ],
+  "audioSeconds": [
+    5.84,
+    10.76,
+    25.12,
+    15.4,
+    8.36,
+    13.76,
+    9.44
+  ],
+  "voiceModel": "gemini-3.1-flash-tts-preview",
+  "animationKey": "6cb49ed7",
+  "files": {
+    "reel": "reel.mp4",
+    "slides": [
+      "slide-01.jpg",
+      "slide-02.jpg",
+      "slide-03.jpg",
+      "slide-04.jpg",
+      "slide-05.jpg",
+      "slide-06.jpg",
+      "slide-07.jpg"
+    ],
+    "carouselZip": "carousel.zip"
+  },
+  "scheduledFor": "2026-12-17T17:17",
+  "posted": {
+    "instagram": {
+      "at": "2026-12-17T11:05:19.387Z"
+    },
+    "tiktok": {
+      "at": "2026-12-17T11:05:19.387Z"
+    },
+    "youtube": {
+      "at": "2026-12-17T10:17:08.459Z",
+      "url": "https://www.youtube.com/shorts/bE_oT327kvg"
+    },
+    "facebook": {
+      "at": "2026-12-17T11:05:19.387Z"
+    }
+  },
+  "drive": {
+    "folderId": "17q6YpPA5AdWt0nWkeP8c3Lmx8H1M5LNo",
+    "url": "https://drive.google.com/drive/folders/17q6YpPA5AdWt0nWkeP8c3Lmx8H1M5LNo",
+    "uploadedAt": "2026-12-17T10:17:33.971Z",
+    "files": {
+      "reel.mp4": "1PaKhMGpWuWMCejLcQMPhjSQCCOgA8BGE",
+      "slide-01.jpg": "1fbBu8BMHd48L1ANTM95kdbL6ywVkLkpU",
+      "slide-02.jpg": "1ThCTiXNNjuq1SZK_eX418ddcW_Ynix87",
+      "slide-03.jpg": "1FqflXR6wIp7K_5wymCcJSYhrUtnrG6Cs",
+      "slide-04.jpg": "1WNFaEA3g4g4W7O029pryLfvmQtSmv3Ag",
+      "slide-05.jpg": "1ypW9wEZPN7OdXh467uy6JZI7265cTgwV",
+      "slide-06.jpg": "1IIvkw1ZE0orOaRrT3_6UavWWngXNnYdv",
+      "slide-07.jpg": "1VuzOjYrhY3CrDhciJEX-Tk9m9lda18os",
+      "caption.txt": "164egpMRZc-y01HmFV1rU9VnHz_fePQ7V"
+    }
+  },
+  "carouselPosted": {
+    "instagram": {
+      "at": "2026-12-18T14:43:36.316Z"
+    },
+    "facebook": {
+      "at": "2026-12-18T14:43:36.316Z"
+    },
+    "tiktok": {
+      "at": "2026-12-18T14:43:36.316Z"
+    },
+    "threads": {
+      "at": "2026-12-18T14:43:36.316Z"
+    },
+    "youtube": {
+      "at": "2026-12-18T14:43:36.316Z"
+    }
+  },
+  "calendar": {
+    "events": {
+      "reel": "ecjegk5etv7ved6cu4b223l73s",
+      "carousel": "vqte27jkl14bkiste8qfpvvc98"
+    },
+    "syncedAt": "2026-12-19T11:04:06.560Z"
+  }
+}

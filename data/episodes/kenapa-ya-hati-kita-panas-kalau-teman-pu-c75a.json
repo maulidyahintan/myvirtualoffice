@@ -1,7 +1,7 @@
 {
   "id": "kenapa-ya-hati-kita-panas-kalau-teman-pu-c75a",
   "created": "2026-11-05T16:07:59.224Z",
-  "modified": "2026-11-10T00:35:35.505Z",
+  "modified": "2026-12-17T04:53:38.535Z",
   "status": "needs_audio",
   "idea": {
     "title": "Kenapa Ya Hati Kita Panas Kalau Teman Punya Mainan Baru?",
@@ -118,6 +118,11 @@
       "time": "2026-11-10T00:35:35.505Z",
       "by": "pemilik",
       "message": "Dipindah ke Draft (tidak ditayangkan dulu)"
+    },
+    {
+      "time": "2026-12-17T04:53:38.535Z",
+      "by": "render",
+      "message": "Suara adegan 1, 2, 3 hilang dari folder audio. Isi ulang suaranya (rekam atau suara AI), lalu render lagi."
     }
   ],
   "twin": "kenapa-ya-hati-kita-panas-kalau-teman-pu-f8e7",
@@ -277,9 +282,9 @@
     "thumbnailText": "Kenapa Hati Panas?"
   },
   "audioPerScene": [
-    "audio/kenapa-ya-hati-kita-panas-kalau-teman-pu-c75a-adegan-1-ai-mw9ycw9a.wav",
-    "audio/kenapa-ya-hati-kita-panas-kalau-teman-pu-c75a-adegan-2-ai-mw9yd385.wav",
-    "audio/kenapa-ya-hati-kita-panas-kalau-teman-pu-c75a-adegan-3-ai-mw9yd95a.wav",
+    null,
+    null,
+    null,
     null
   ],
   "sceneOffsets": [
@@ -289,9 +294,9 @@
     null
   ],
   "aiVoiceScenes": [
-    true,
-    true,
-    true,
+    false,
+    false,
+    false,
     false
   ],
   "recordingMode": "per-scene",

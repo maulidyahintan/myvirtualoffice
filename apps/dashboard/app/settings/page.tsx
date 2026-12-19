@@ -3,6 +3,7 @@ import {
   CHARACTER_PITCH_LIMITS,
   MUSIC_TYPES,
   loadConfig,
+  isPaintedBackgroundsOn,
   SPEAKERS,
   FORMAT_SPEC,
   DEFAULT_MEMORIZATION_VOICE,
@@ -582,9 +583,15 @@ function PengaturanInstruksi() {
 
 /** Gaya visual bawaan: animasi saja, atau ditambah ilustrasi AI untuk adegan penting. */
 function PengaturanGayaVisual() {
-  const gaya = loadConfig().visualStyle ?? 'animation';
+  const cfg = loadConfig();
+  const gaya = cfg.visualStyle ?? 'animation';
+  const lukisan = isPaintedBackgroundsOn(cfg);
   return (
-    <Collapsible id="gaya-visual" judul="🎨 Gaya visual video" ringkasan={gaya === 'ai-illustration' ? 'animasi + ilustrasi AI' : 'animasi saja'}>
+    <Collapsible
+      id="gaya-visual"
+      judul="🎨 Gaya visual video"
+      ringkasan={`${gaya === 'ai-illustration' ? 'animasi + ilustrasi AI' : 'animasi saja'}${lukisan ? ' · latar lukisan Motlab' : ''}`}
+    >
       <form action={saveVisualStyle} className="stack">
         <p className="muted kecil" style={{ margin: 0 }}>
           <b>Animasi saja</b>: tokoh & latar yang digambar (seperti sekarang). <b>Animasi + ilustrasi AI</b>: adegan penting (kisah yang
@@ -599,6 +606,13 @@ function PengaturanGayaVisual() {
             </label>
           ))}
         </div>
+        <label className="kecil" style={{ display: 'flex', gap: 6, alignItems: 'flex-start' }}>
+          <input type="checkbox" name="lukisan" defaultChecked={lukisan} />
+          <span>
+            🖌️ <b>Latar lukisan Motlab</b>: ruangan & alam dilukis lebih nyata (cahaya, bayangan, gorden & daun bergerak pelan), Mamas & Ibu
+            tetap sama. Latar dilukis sekali lalu dipakai ulang; latar badai tetap gambar biasa supaya kilatnya pas dengan cerita.
+          </span>
+        </label>
         <SubmitButton type="submit" teksProses="Menyimpan…">
           💾 Simpan gaya visual
         </SubmitButton>

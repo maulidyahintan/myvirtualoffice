@@ -1,0 +1,262 @@
+{
+  "id": "anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67",
+  "created": "2026-12-18T06:59:45.579Z",
+  "modified": "2026-12-19T06:38:32.604Z",
+  "status": "needs_script_approval",
+  "idea": {
+    "title": "Anak kecil tidak boleh pergi sendiri tanpa orang dewasa",
+    "series": "asbabun-nuzul",
+    "age": "4-6",
+    "moralMessage": "jadi kemanapun kamu pergi harus izin ibu, tidak boleh pergi sendiri atau hanya dengan teman tanpa izin ke ibu. benar allah menjaga kita, tapi izin orang tua itu wajib ya",
+    "reason": "Ide dari pemilik channel",
+    "references": [],
+    "format": "standard"
+  },
+  "revisionCount": 2,
+  "log": [
+    {
+      "time": "2026-12-18T06:59:45.579Z",
+      "by": "pemilik",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-18T06:59:57.260Z",
+      "by": "pemilik",
+      "message": "Dibuat juga versi Shorts: anak-kecil-tidak-boleh-pergi-sendiri-tan-4fdb"
+    },
+    {
+      "time": "2026-12-18T06:59:57.260Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-18T06:59:58.218Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-18T07:01:40.813Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T07:01:41.403Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-18T07:02:22.183Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T07:02:22.748Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-18T07:03:06.949Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T07:03:07.430Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-18T07:03:47.114Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T07:03:47.554Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-19T06:35:36.245Z",
+      "by": "pemilik",
+      "message": "Minta revisi: ganti deh ceritanya, ceritanya ganti dengan ibu sedang masak di dapur. trus pas "
+    },
+    {
+      "time": "2026-12-19T06:35:37.048Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-19T06:36:42.914Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-19T06:36:43.372Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-19T06:37:19.984Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-19T06:37:20.427Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-19T06:37:52.803Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-19T06:37:53.344Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-19T06:38:32.112Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-19T06:38:32.604Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    }
+  ],
+  "twin": "anak-kecil-tidak-boleh-pergi-sendiri-tan-4fdb",
+  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "script": {
+    "title": "Mamas Pergi Tanpa Izin! Kenapa Harus Izin Ibu Dulu?",
+    "summary": "Ibu selesai memasak kejutan untuk Mamas, tapi Mamas tidak ada di rumah. Ibu mencari ke ruang tamu, halaman, sampai ke rumah Ali. Di ruang tamu, Ibu malah menemukan Mochi di bawah selimut di sofa, dengan kaus kaki Mamas di kepalanya. Ternyata Mamas pergi main bola dengan Ali ke taman bermain tanpa izin. Di sana bola menggelinding ke dekat jalan, motor lewat, dan Mamas jadi takut karena tidak ada orang dewasa. Ibu datang, memeluk Mamas, lalu menjelaskan: Allah memang menjaga kita, tapi Allah juga menyuruh kita berhati-hati. Ibu bercerita tentang kaum muslimin yang menggali parit bersama Rasulullah ﷺ. Ahli tafsir mengaitkan kisah itu dengan QS. An-Nur ayat 62: orang beriman tidak pergi sebelum meminta izin. Mamas minta maaf dan berjanji selalu izin dulu. Di akhir terjawab apa kejutan masakan Ibu, dan Mamas melepas kaus kaki dari kepala Mochi dengan lembut.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Ibu selesai memasak, tapi Mamas tidak ada di rumah!",
+        "visualDirection": "Dapur siang hari: Ibu mematikan kompor dan menoleh ke sekeliling dapur yang sepi."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Pagi ini Ibu memasak kejutan untuk Mamas. Apa, ya, kejutannya? Nanti kita lihat bersama. Ibu memanggil, 'Mas, makanannya sudah matang!' Tapi tidak ada jawaban.",
+        "visualDirection": "Dapur: Ibu menutup piring saji dengan tudung saji sambil memanggil ke arah ruang tamu."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Mas? Mamas di mana? Di ruang tamu tidak ada.",
+        "visualDirection": "Ruang tamu: Ibu melihat ke balik gorden, memiringkan kepala dengan tangan di dagu."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Ibu melihat selimut di sofa bergerak-gerak. 'Nah, ketahuan!' kata Ibu. Ibu membuka selimut... Ternyata Mochi! Kepalanya tertutup kaus kaki Mamas. Mochi menggeleng-geleng, kaus kakinya tidak mau lepas!",
+        "visualDirection": "Ruang tamu: Ibu membuka selimut di atas sofa, Mochi muncul dengan kaus kaki biru menutupi kepalanya dan menggeleng lucu."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Ibu mencari ke halaman. Sandal Mamas juga tidak ada! Ibu pergi ke rumah Ali. Kata ibunya Ali, Ali juga pergi tanpa pamit. Hati Ibu cemas. Ibu berjalan cepat ke taman bermain.",
+        "visualDirection": "Halaman rumah: Ibu menatap rak sandal yang kosong, lalu berjalan cepat keluar pagar dengan tangan di dada."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Di taman bermain, Mamas dan Ali asyik main bola. Tiba-tiba bolanya menggelinding jauh, ke dekat jalan. Bruum! Sebuah motor lewat. Mamas kaget dan mundur.",
+        "visualDirection": "Taman bermain: bola menggelinding ke tepi taman dekat jalan, Mamas berhenti dan mundur kaget, Ali berdiri di belakangnya."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ali, Mamas takut... Di sini tidak ada Ibu. Mamas mau pulang.",
+        "visualDirection": "Taman bermain: Mamas memeluk lututnya di dekat ayunan, Ali berdiri di sampingnya kebingungan."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Mamas! Ali! Alhamdulillah, kalian di sini. Ibu mencari ke mana-mana. Ibu khawatir sekali.",
+        "visualDirection": "Taman bermain: Ibu datang bergegas lalu berjongkok memeluk Mamas, Ali mendekat dengan kepala tertunduk."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Maaf, Bu... Mamas pikir cuma sebentar. Lagi pula, Allah kan menjaga kita?",
+        "visualDirection": "Taman bermain: Mamas menatap Ibu dengan bahu turun, masih dalam pelukan Ibu."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Benar, Sayang, Allah selalu menjaga kita. Tapi Allah juga menyuruh kita berhati-hati. Tadi ada motor lewat, kan? Kalau Mamas izin dulu, Ibu tahu Mamas di mana. Ibu juga bisa menemani.",
+        "visualDirection": "Taman bermain: Ibu duduk di bangku taman, Mamas dan Ali duduk di kanan-kirinya mendengarkan."
+      },
+      {
+        "type": "question",
+        "speaker": "narrator",
+        "narration": "Adik-adik, menurut kalian, kalau mau pergi main, apa yang harus Mamas lakukan dulu? Coba pikirkan, ya...",
+        "visualDirection": "Taman bermain tenang: Mamas dan Ali saling pandang di bangku, Ibu duduk tenang menunggu dengan tangan di pangkuan."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Mas, Ali, dengar cerita Ibu, ya. Dulu di Madinah, kaum muslimin menggali parit bersama Rasulullah ﷺ. Parit itu untuk melindungi kota. Kalau ada keperluan, mereka minta izin dulu kepada Rasulullah ﷺ. Ahli tafsir menyebut, ayat ini berkaitan dengan kisah itu. Yuk, Mas, kita baca.",
+        "visualDirection": "Ibu bercerita di bangku taman, lalu gambar beralih ke gurun Madinah bercahaya senja tanpa sosok manusia."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Innamal mu'minūnal-ladzīna āmanū billāhi wa rasūlihī, wa idzā kānū ma'ahū 'alā amrin jāmi'il lam yadzhabū ḥattā yasta'dzinūh.",
+        "visualDirection": "Taman bermain: Mamas duduk di samping Ibu dan membaca ayat dengan khusyuk, teks Arab tampil lembut di layar."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya: 'Sesungguhnya orang mukmin adalah mereka yang beriman kepada Allah dan Rasul-Nya. Apabila mereka bersama Rasulullah dalam suatu urusan bersama, mereka tidak pergi sebelum meminta izin.' Dari ayat ini kita belajar: orang beriman minta izin dulu sebelum pergi. Begitu juga kepada Ayah dan Ibu. Mau pergi ke mana pun, izin dulu. Jangan pergi sendiri, atau hanya dengan teman.",
+        "visualDirection": "Taman bermain: Ibu merangkul Mamas dan Ali, terjemahan ayat tampil lembut di layar."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Maafkan Mamas, Bu. Mulai sekarang, Mamas izin dulu. Yuk, adik-adik, ikut Mamas bilang: 'Ibu, boleh aku pergi main?'",
+        "visualDirection": "Taman bermain: Mamas memeluk Ibu erat, lalu menoleh ke arah penonton dengan tangan tertaut sopan."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Ali pulang dan minta maaf kepada ibunya. Lalu, apa kejutan Ibu? Ternyata perkedel bulat-bulat, mirip bola! Mochi ikut mengendus, kaus kaki masih di kepalanya. Mamas melepas kaus kaki itu pelan-pelan. Meong! Mochi senang sekali. Ingat ya, adik-adik: ke mana pun pergi, izin Ayah dan Ibu dulu. Assalamu'alaikum!",
+        "visualDirection": "Dapur: Ibu membuka tudung saji berisi perkedel bulat, Mamas bersorak lalu dengan lembut melepas kaus kaki dari kepala Mochi, Mochi menggosokkan badan ke kaki Mamas."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "إِنَّمَا الْمُؤْمِنُونَ الَّذِينَ آمَنُوا بِاللَّهِ وَرَسُولِهِ وَإِذَا كَانُوا مَعَهُ عَلَىٰ أَمْرٍ جَامِعٍ لَّمْ يَذْهَبُوا حَتَّىٰ يَسْتَأْذِنُوهُ",
+        "latin": "Innamal mu'minūnal-ladzīna āmanū billāhi wa rasūlihī, wa idzā kānū ma'ahū 'alā amrin jāmi'il lam yadzhabū ḥattā yasta'dzinūh.",
+        "translation": "Sesungguhnya orang mukmin adalah mereka yang beriman kepada Allah dan Rasul-Nya. Apabila mereka bersama Rasulullah dalam suatu urusan bersama, mereka tidak pergi sebelum meminta izin kepadanya. (Sebagian ahli tafsir, misalnya al-Wahidi dalam Asbabun Nuzul, menukil riwayat Ibnu Ishaq yang mengaitkan ayat ini dengan penggalian parit/Khandaq. Riwayat ini tidak bersanad bersambung yang kuat, jadi disampaikan sebagai 'berkaitan', bukan kepastian. Di episode ini ayat dipakai sebagai pelajaran tentang adab minta izin, bukan dalil langsung tentang izin kepada orang tua.)",
+        "source": "QS. An-Nur: 62 (bagian awal ayat)"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Sudah memenuhi syarat: kalimat pertama scene 1 langsung masalah ('Mamas tidak ada di rumah!') dan salam baru menyusul. Pertanyaan kecil di awal ('apa kejutannya?') baru dijawab di akhir (perkedel bola). Perasaan Mamas berubah dengan jelas: asyik, takut, menyesal, lalu senang. Perilaku negatif ada akibatnya (takut, Ibu cemas) dan ada penyelesaiannya (Mamas dan Ali minta maaf). Panjang 392 kata, sesuai batas.",
+      "Syariat: tidak ada gambar Nabi atau sahabat. Kisah Khandaq hanya diceritakan lewat Ibu, dan visualnya gurun tanpa sosok manusia. Ayat dibaca di scene sendiri (scene 13), hanya berisi bacaan latin, dengan pembicara: mamas. Itu sudah benar. Tidak ada hadits yang dibacakan.",
+      "Perbaikan kecil scene 3–4: Ibu bilang 'Di ruang tamu tidak ada', tapi di scene berikutnya baru membuka selimut di ruang tamu. Ini bertentangan. Usul: ganti scene 3 menjadi 'Mas? Mamas di mana? Ibu cari di ruang tamu, ya.'",
+      "Perbaikan kecil scene 4: Ibu meninggalkan Mochi dengan kaus kaki tersangkut di kepala sampai akhir cerita. Penonton bisa menangkap pesan bahwa hewan boleh dibiarkan tidak nyaman. Usul: tambahkan 'Ibu mau menolong, tapi Mochi lari ke bawah meja!' Dengan begitu, adegan Mamas melepas kaus kaki di akhir tetap masuk akal.",
+      "Usul scene 14: kalimat 'Begitu juga kepada Ayah dan Ibu' bisa diperhalus agar jelas ini penerapan adab, bukan arti ayat. Contoh: 'Adab minta izin ini juga kita pakai di rumah. Sebelum pergi, izin Ayah dan Ibu dulu.' Ini sejalan dengan catatan di evidence.",
+      "Usul scene 14: terjemahan ayat cukup panjang untuk anak 4–6 tahun. Kalimat penjelasan sesudahnya boleh dibuat lebih singkat. Contoh: 'Jadi, orang beriman minta izin dulu sebelum pergi.'",
+      "Visual scene 12 dan 13: pastikan teks Arab di layar memakai mushaf standar dan potongan ayatnya sama dengan yang dibaca, yaitu sampai يَسْتَأْذِنُوهُ."
+    ],
+    "humanCheck": [
+      "Dalil 1 – QS. An-Nur: 62 (bagian awal). Cocokkan teks Arab إِنَّمَا الْمُؤْمِنُونَ الَّذِينَ آمَنُوا بِاللَّهِ وَرَسُولِهِ وَإِذَا كَانُوا مَعَهُ عَلَىٰ أَمْرٍ جَامِعٍ لَّمْ يَذْهَبُوا حَتَّىٰ يَسْتَأْذِنُوهُ dengan mushaf.",
+      "Dalil 1 – latin: 'Innamal mu'minūnal-ladzīna āmanū billāhi wa rasūlihī, wa idzā kānū ma'ahū 'alā amrin jāmi'il lam yadzhabū ḥattā yasta'dzinūh.' Cek ejaannya, lalu dengarkan hasil TTS-nya untuk memastikan pelafalannya benar.",
+      "Dalil 1 – terjemahan: cocokkan dengan Terjemah Kemenag. Kata 'Rasulullah' di terjemahan adalah penjelas untuk kata ganti 'ma'ahū' (bersama beliau).",
+      "Kaitan ayat dengan kisah Khandaq: pastikan nukilan riwayat Ibnu Ishaq (lewat al-Wahidi, Asbabun Nuzul, dan juga disebut dalam tafsir seperti Ibnu Katsir) memang ada. Pastikan juga kalimat Ibu 'Ahli tafsir menyebut, ayat ini berkaitan dengan kisah itu' cukup hati-hati dan tidak terdengar sebagai kepastian.",
+      "Kalimat Ibu di scene 10, 'Allah juga menyuruh kita berhati-hati', disampaikan tanpa dalil. Prinsip umumnya benar (lihat QS. Al-Baqarah: 195 dan QS. An-Nisa: 71), tapi pastikan Anda nyaman memakainya tanpa sumber yang disebut.",
+      "Penerapan ayat ke izin orang tua di scene 14 adalah analogi adab, bukan makna langsung ayat. Pastikan cara penyampaiannya bisa diterima."
+    ]
+  }
+}

@@ -7,32 +7,6 @@ import { CharacterFigure } from './characters/CharacterFigure';
 import { arabicFont, titleFont, textFont, warna } from './theme';
 import { arabicFontSize } from './arabicText';
 import { verseProgressLabel, verseStars, type VerseStarState } from './memorizationProgress';
-import { currentWordIndex, verseWords } from './wordHighlight';
-
-/** A verse line whose word being read lights up (gold glow), so the child's eyes follow the reciter. */
-const HighlightedWords: React.FC<{ text: string; share: number; glow: string; gap: string }> = ({ text, share, glow, gap }) => {
-  const words = verseWords(text);
-  const current = currentWordIndex(words, share);
-  return (
-    <>
-      {words.map((word, i) => (
-        <span
-          key={i}
-          style={{
-            display: 'inline-block',
-            margin: `0 ${gap}`,
-            padding: '0 0.12em',
-            borderRadius: '0.3em',
-            background: i === current ? glow : 'transparent',
-            transform: i === current ? 'scale(1.06)' : undefined,
-          }}
-        >
-          {word}
-        </span>
-      ))}
-    </>
-  );
-};
 
 /** Frames one breath of the current verse's star takes (it gently grows and shrinks). */
 const STAR_PULSE_FRAMES = 24;
@@ -118,10 +92,6 @@ export const VerseView: React.FC<{
     if (isi >= m) bacaan = i;
   });
   const sejakBacaan = isi - (mulaiBacaan[bacaan] ?? 0);
-  // how far the current reading is (0..1), for the word that lights up
-  const akhirBacaan = mulaiBacaan[bacaan + 1] ?? durasi - transisi;
-  const panjangBacaan = Math.max(1, akhirBacaan - (mulaiBacaan[bacaan] ?? 0));
-  const bagianBacaan = isi < 0 ? -1 : sejakBacaan / panjangBacaan;
   const denyut = bacaan > 0 ? spring({ frame: sejakBacaan, fps, config: { damping: 10, stiffness: 160 } }) : 1;
   const masuk = spring({ frame: frame - transisi * 0.5, fps, config: { damping: 14, stiffness: 100 } });
 
@@ -213,10 +183,10 @@ export const VerseView: React.FC<{
               textShadow: `0 0 ${18 * (1 - denyut)}px rgba(232,176,74,0.9)`,
             }}
           >
-            <HighlightedWords text={verse.arabic} share={bagianBacaan} glow="rgba(232,176,74,0.35)" gap="0.08em" />
+            {verse.arabic}
           </div>
           <div style={{ fontFamily: textFont, fontStyle: 'italic', fontWeight: 700, fontSize: vertikal ? 38 : 36, color: '#5A5470', marginTop: 12 }}>
-            <HighlightedWords text={verse.latin} share={bagianBacaan} glow="rgba(232,176,74,0.3)" gap="0.1em" />
+            {verse.latin}
           </div>
           <div style={{ fontFamily: textFont, fontWeight: 700, fontSize: vertikal ? 36 : 32, color: '#2F6F5E', marginTop: 12, lineHeight: 1.35 }}>
             “{verse.meaning}”

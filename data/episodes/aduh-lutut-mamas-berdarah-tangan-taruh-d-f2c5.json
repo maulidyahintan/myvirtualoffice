@@ -1,0 +1,580 @@
+{
+  "id": "aduh-lutut-mamas-berdarah-tangan-taruh-d-f2c5",
+  "created": "2026-12-17T00:26:08.538Z",
+  "modified": "2026-12-19T09:21:37.733Z",
+  "status": "scheduled",
+  "idea": {
+    "title": "Aduh, Lutut Mamas Berdarah! Tangan Taruh di Sini, Baca Bismillah",
+    "series": "doa-harian",
+    "age": "1-3",
+    "moralMessage": "Kalau jatuh dan sakit, jangan panik. Letakkan tangan di bagian yang sakit, baca Bismillah tiga kali, lalu mohon perlindungan kepada Allah seperti yang diajarkan Rasulullah ﷺ.",
+    "format": "short",
+    "reason": "Doa dengan situasi menang jauh: 'Hujan deras sekali! Mamas takut' tersisa 1008% dan Hilal 65%, sedangkan doa tanpa cerita kalah (Baju 21%, Keluar Rumah ditinggalkan 80% di adegan arti). Shorts dibuka dengan aksi jatuh di playground, doanya dipendekkan, dan artinya cukup satu kalimat. Doa saat terluka belum ada di katalog dan jarang dibuat dalam bentuk cerita.",
+    "references": [
+      "HR. Muslim no. 2202 (Utsman bin Abi al-'Ash): letakkan tangan di tempat yang sakit, baca Bismillah 3x dan 'A'udzu billahi wa qudratihi min syarri ma ajidu wa uhadzir' 7x",
+      "https://www.youtube.com/watch?v=cAuh2MOZYOc (Doa Sebelum Tidur untuk Anak, Shorts 6,7rb views/hari)",
+      "Data channel: Hujan Deras Sekali! (tersisa 1008%), Doa Melihat Hilal (65%)"
+    ],
+    "hook": "Aduh, lutut Mamas berdarah! Tangan taruh di sini, ya."
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-12-17T00:26:08.538Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-17T09:05:31.708Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-17T09:05:32.446Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-17T09:05:59.015Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-17T09:05:59.499Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-17T09:06:28.916Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-17T09:06:29.310Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-18T06:48:32.356Z",
+      "by": "pemilik",
+      "message": "Adegan 1 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-18T06:48:49.530Z",
+      "by": "pemilik",
+      "message": "Adegan 1 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-18T06:51:39.505Z",
+      "by": "pemilik",
+      "message": "Adegan 2 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-18T06:51:46.837Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-18T06:51:51.933Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-18T06:52:01.299Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T06:52:10.463Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T06:52:11.209Z",
+      "by": "sutradara",
+      "message": "Adegan 1 butuh aksi baru \"holding-scraped-knee\" (Mamas terduduk di tanah dekat perosotan, satu kaki ditekuk, kedua tangan memegangi lutut yang lecet kemerahan, badan sedikit membungkuk dan bahu gemetar pelan menahan sakit.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-18T06:52:11.211Z",
+      "by": "sutradara",
+      "message": "Adegan 4 butuh aksi baru \"pawing-at-knee\" (Mochi duduk di samping Mamas yang terduduk, lalu pelan-pelan mengangkat satu kaki depannya dan menempelkannya lembut di lutut Mamas, kepala dimiringkan lucu sambil ekornya bergoyang.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-18T06:52:11.217Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-18T14:06:09.809Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-18T14:06:10.500Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 3 adegan dengan suara AI gratis (adegan 3 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-18T14:07:05.631Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/3)"
+    },
+    {
+      "time": "2026-12-18T14:07:11.077Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/3)"
+    },
+    {
+      "time": "2026-12-18T14:07:11.081Z",
+      "by": "pengisi-suara",
+      "message": "2 adegan diisi suara AI · berhenti: Episode ini sudah memakai suara model utama, dan jatahnya habis hari ini; supaya suaranya tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±17 jam 53 menit lagi) · rekam sendiri adegan 3, 4"
+    },
+    {
+      "time": "2026-12-19T06:41:23.066Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 3 diupload"
+    },
+    {
+      "time": "2026-12-19T06:43:46.681Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 3 diupload"
+    },
+    {
+      "time": "2026-12-19T09:14:31.662Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-19T09:14:32.698Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 1 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-19T09:14:44.440Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (1/1)"
+    },
+    {
+      "time": "2026-12-19T09:14:44.440Z",
+      "by": "pengisi-suara",
+      "message": "1 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-12-19T09:14:49.826Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-19T09:14:50.494Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-19T09:19:28.588Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-19T09:21:19.783Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-21 12:00"
+    },
+    {
+      "time": "2026-12-19T09:21:20.704Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-19T09:21:36.956Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-12-19T09:21:36.956Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-21T05:00:00.000Z"
+    },
+    {
+      "time": "2026-12-19T09:21:36.957Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-12-19T09:21:37.733Z",
+      "by": "channel-manager",
+      "message": "Gagal mengirim ke Facebook: Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+    }
+  ],
+  "statusNote": "Terjadwal tayang 2026-12-21T05:00:00.000Z",
+  "script": {
+    "title": "Aduh, Lutut Mamas Berdarah! Tangan Taruh di Sini, Baca Bismillah",
+    "summary": "Mamas jatuh di taman bermain dan lututnya berdarah. Ibu menenangkannya dan mengajarkan doa saat sakit dari HR. Muslim no. 2202: letakkan tangan di bagian yang sakit, baca Bismillah tiga kali, lalu baca doa berlindung kepada Allah tujuh kali. Mamas jadi tenang, Mochi ikut menempelkan kakinya di lutut Mamas, dan penutupnya menyambung lagi ke hook supaya enak ditonton berulang.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Aduh, lutut Mamas berdarah! Habis jatuh ya ?",
+        "visualDirection": "Playground siang. Mamas terduduk di dekat perosotan sambil memegang lututnya yang sedikit lecet, Ibu berlutut di sampingnya dan meletakkan tangan Mamas di atas lutut, Mochi berlari mendekat."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Jangan panik ya Mas. Ayo kita minta doa kesembuhan dulu.",
+        "visualDirection": "Playground. Ibu memeluk Mamas dengan lembut, tangan Mamas tetap di lutut, lalu Ibu menoleh ke arah penonton dengan gerakan mengajak."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Bismillah, bismillah, bismillah. A'udzu billahi wa qudratihi min syarri ma ajidu wa uhadziru.",
+        "visualDirection": "Playground tenang. Mamas memejamkan diri dengan tangan di lutut sambil berdoa, tulisan Arab doa tampil lembut di layar."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Artinya, aku berlindung kepada Allah dari sakit yang kurasakan. Mamas sudah tenang. Mochi ikut menempelkan kakinya di lutut Mamas! Kalau jatuh lagi? Tangan taruh di sini, baca Bismillah!",
+        "visualDirection": "Playground. Ibu menempelkan plester di lutut Mamas, Mochi menaruh kaki depannya di atas tangan Mamas dengan lucu, Mamas tertawa lalu bangkit untuk bermain lagi."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "doa",
+        "arabicText": "ضَعْ يَدَكَ عَلَى الَّذِي تَأَلَّمَ مِنْ جَسَدِكَ، وَقُلْ: بِاسْمِ اللهِ ثَلَاثًا، وَقُلْ سَبْعَ مَرَّاتٍ: أَعُوذُ بِاللهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ وَأُحَاذِرُ",
+        "latin": "Bismillah (3x). A'udzu billahi wa qudratihi min syarri ma ajidu wa uhadziru (7x).",
+        "translation": "Letakkan tanganmu di bagian tubuhmu yang sakit, ucapkan 'Bismillah' tiga kali, lalu ucapkan tujuh kali: 'Aku berlindung kepada Allah dan kekuasaan-Nya dari keburukan yang aku rasakan dan yang aku khawatirkan.'",
+        "source": "HR. Muslim no. 2202, dari Utsman bin Abi al-'Ash radhiyallahu 'anhu"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Lolos. Total naskah 65 kata (9+15+13+28), pas di batas atas. Tiap kalimat ≤ 12 kata. Isinya satu konsep: doa saat badan sakit.",
+      "Hook scene 1 (9 kata) langsung menampilkan kejadian (lutut berdarah) dan bikin penasaran ('taruh di sini'). Jawabannya sudah muncul di scene 2, tidak disimpan sampai akhir. Penutup kembali ke hook, jadi enak ditonton berulang. Bagus.",
+      "Pemisahan bacaan Arab sudah benar. Scene 3 hanya berisi bacaan latin (Bismillah 3x + doa). Artinya ada di scene 4. Lafaz hadits (bagian perintah 'dha' yadaka...') tidak dibacakan, hanya tampil di layar sebagai dalil. Doa dibacakan dengan speaker mamas. Sudah sesuai.",
+      "Perbaikan kecil scene 3 (visualDirection): 'Mamas memejamkan diri' tidak cocok dengan tokoh yang tanpa wajah (tidak punya mata). Ganti misalnya 'Mamas menunduk tenang dengan tangan di lutut'.",
+      "Perbaikan kecil scene 4: arti doanya disederhanakan dan menghilangkan 'dan kekuasaan-Nya' serta 'yang aku khawatirkan'. Untuk usia 1–3 ini masih bisa diterima. Kalau mau lebih lengkap tanpa menambah banyak kata: 'Aku berlindung kepada Allah dari sakit yang kurasakan dan kutakutkan.' Lalu buang 'Mamas sudah tenang' supaya tetap ≤ 65 kata, karena visualnya sudah menunjukkan Mamas tenang.",
+      "Ada yang tidak konsisten di scene 4. Narasinya bilang Mochi menempelkan kaki di LUTUT Mamas, tapi visualnya di TANGAN Mamas. Samakan saja ke 'di tangan Mamas', supaya tidak terkesan kaki kucing menyentuh luka (soal kebersihan dan supaya tidak ditiru anak).",
+      "Scene 2 menyuruh baca doa tujuh kali, tapi scene 3 hanya membacanya sekali. Supaya anak tidak bingung, tambahkan penghitung visual kecil di layar (1…7) atau keterangan 'diulang 7x' di scene 3. Cukup di visual, jumlah kata tidak bertambah.",
+      "Opsional: kata 'panik' di scene 2 agak sulit untuk anak 1–3 tahun. Ganti dengan 'Tenang, Mas.' Ini sekaligus menghemat 1 kata.",
+      "Opsional (visual): tampilkan luka sebagai lecet kecil saja, tanpa darah yang jelas atau mengalir, supaya tidak menakutkan balita. Ini sudah sesuai dengan arahan 'sedikit lecet' di scene 1, tinggal dijaga konsisten."
+    ],
+    "humanCheck": [
+      "Dalil: HR. Muslim no. 2202, dari Utsman bin Abi al-'Ash radhiyallahu 'anhu. Teks Arabnya: 'ضَعْ يَدَكَ عَلَى الَّذِي تَأَلَّمَ مِنْ جَسَدِكَ، وَقُلْ: بِاسْمِ اللهِ ثَلَاثًا، وَقُلْ سَبْعَ مَرَّاتٍ: أَعُوذُ بِاللهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ وَأُحَاذِرُ'. Cocokkan dengan kitab Shahih Muslim (Kitab as-Salam). Pastikan nomor 2202 sesuai dengan penomoran yang dipakai (Fuad Abdul Baqi) dan harakatnya benar.",
+      "Latin doa yang dibacakan di scene 3: 'A'udzu billahi wa qudratihi min syarri ma ajidu wa uhadziru'. Pastikan pelafalan suara AI benar, terutama 'qudratihi', 'ajidu', dan 'uhadziru' (dza, bukan za).",
+      "Terjemah di scene 4 disederhanakan menjadi 'aku berlindung kepada Allah dari sakit yang kurasakan'. Putuskan apakah versi sederhana ini cukup, atau perlu dilengkapi dengan 'dan kekuasaan-Nya / dan yang kukhawatirkan'.",
+      "Pastikan scene 3 di video final tidak menampilkan tulisan bagian perintah hadits ('ضع يدك...') seolah-olah itu bacaan doa. Yang tampil sebagai bacaan cukup lafaz Bismillah dan doa A'udzu-nya saja.",
+      "Cek visual: tokoh tetap tanpa wajah (tidak ada mata terpejam), luka tidak tampak mengerikan, dan kaki Mochi tidak menempel di luka."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Aduh, lutut Mamas berdarah! Habis jatuh ya ?",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "sad",
+      "screenText": "Lutut berdarah!",
+      "voiceTone": "cemas tapi lembut, menenangkan",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mother",
+          "action": "approaching"
+        },
+        {
+          "character": "mother",
+          "action": "holding-shoulders",
+          "at": "Habis jatuh"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Habis jatuh"
+        }
+      ],
+      "requestedAction": {
+        "name": "holding-scraped-knee",
+        "character": "mamas",
+        "description": "Mamas terduduk di tanah dekat perosotan, satu kaki ditekuk, kedua tangan memegangi lutut yang lecet kemerahan, badan sedikit membungkuk dan bahu gemetar pelan menahan sakit."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "crying"
+        },
+        {
+          "character": "mother",
+          "expression": "surprised"
+        },
+        {
+          "character": "mother",
+          "expression": "calm",
+          "at": "Habis jatuh"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Jangan panik ya Mas. Ayo kita minta doa kesembuhan dulu.",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Jangan panik",
+      "voiceTone": "lembut dan menenangkan",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mother",
+          "action": "hugging"
+        },
+        {
+          "character": "mochi",
+          "action": "circling",
+          "at": "Ayo kita"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mamas",
+          "expression": "calm",
+          "at": "Ayo kita"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Bismillah, bismillah, bismillah. A'udzu billahi wa qudratihi min syarri ma ajidu wa uhadziru.",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "بِسْمِ اللهِ (٣×)\nأَعُوذُ بِاللهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ وَأُحَاذِرُ (٧×)",
+        "latin": "Bismillah (3x). A'udzu billahi wa qudratihi min syarri ma ajidu wa uhadziru (7x).",
+        "meaning": "Aku berlindung kepada Allah dan kekuasaan-Nya dari keburukan yang aku rasakan dan yang aku khawatirkan. (HR. Muslim no. 2202)"
+      },
+      "voiceTone": "pelan, khusyuk",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Artinya, aku berlindung kepada Allah dari sakit yang kurasakan. Mamas sudah tenang. Mochi ikut menempelkan kakinya di lutut Mamas! Kalau jatuh lagi? Tangan taruh di sini, baca Bismillah!",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Baca Bismillah!",
+      "voiceTone": "hangat dan ceria",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Mochi ikut"
+        },
+        {
+          "character": "mother",
+          "action": "holding-shoulders",
+          "at": "Kalau jatuh lagi"
+        }
+      ],
+      "requestedAction": {
+        "name": "pawing-at-knee",
+        "character": "mochi",
+        "description": "Mochi duduk di samping Mamas yang terduduk, lalu pelan-pelan mengangkat satu kaki depannya dan menempelkannya lembut di lutut Mamas, kepala dimiringkan lucu sambil ekornya bergoyang."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Mochi ikut"
+        },
+        {
+          "character": "mother",
+          "expression": "happy",
+          "at": "Kalau jatuh lagi"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Aduh, Lutut Mamas Berdarah! Doa Saat Sakit untuk Anak",
+    "description": "Doa saat sakit untuk anak: letakkan tangan di bagian yang sakit, baca Bismillah 3x, lalu baca doa berlindung kepada Allah 7x. Mamas jatuh di taman bermain, dan Ibu mengajarkan doa ini dengan tenang (HR. Muslim no. 2202).\n#Shorts #DoaHarian #CeritaIslamiAnak",
+    "tags": [
+      "doa saat sakit",
+      "doa saat sakit untuk anak",
+      "doa ketika jatuh",
+      "doa harian anak",
+      "cerita islami anak",
+      "belajar doa untuk balita",
+      "doa HR Muslim 2202",
+      "adab anak muslim",
+      "shorts islami anak"
+    ],
+    "thumbnailText": "Doa Saat Sakit"
+  },
+  "audioPerScene": [
+    "audio/aduh-lutut-mamas-berdarah-tangan-taruh-d-f2c5-adegan-1-ai-mxt2b5b1.wav",
+    "audio/aduh-lutut-mamas-berdarah-tangan-taruh-d-f2c5-adegan-2-ai-mxt2b9ic.wav",
+    "audio/aduh-lutut-mamas-berdarah-tangan-taruh-d-f2c5-adegan-3-mxu1ww3b.mp3",
+    "audio/aduh-lutut-mamas-berdarah-tangan-taruh-d-f2c5-adegan-4-ai-mxu7b13q.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    false,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/aduh-lutut-mamas-berdarah-tangan-taruh-d-f2c5-adegan-1-ai-mxt2b5b1.wav": "gemini-3.1-flash-tts-preview",
+    "audio/aduh-lutut-mamas-berdarah-tangan-taruh-d-f2c5-adegan-2-ai-mxt2b9ic.wav": "gemini-3.1-flash-tts-preview",
+    "audio/aduh-lutut-mamas-berdarah-tangan-taruh-d-f2c5-adegan-4-ai-mxu7b13q.wav": "gemini-3.1-flash-tts-preview"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/aduh-lutut-mamas-berdarah-tangan-taruh-d-f2c5-gabung.wav",
+  "render": {
+    "video": "aduh-lutut-mamas-berdarah-tangan-taruh-d-f2c5.mp4",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 6.8,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0,
+              "end": 0.358312
+            },
+            {
+              "start": 1.564771,
+              "end": 2.116958
+            },
+            {
+              "start": 4.010521,
+              "end": 4.722646
+            }
+          ],
+          "seconds": 6.2
+        }
+      },
+      {
+        "start": 6.8,
+        "duration": 8.4,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.640958,
+              "end": 3.251667
+            },
+            {
+              "start": 4.203875,
+              "end": 4.611333
+            },
+            {
+              "start": 7.3995,
+              "end": 7.8
+            }
+          ],
+          "seconds": 7.8
+        }
+      },
+      {
+        "start": 15.2,
+        "duration": 26.066666666666666,
+        "speechAlignment": {
+          "pauses": [],
+          "seconds": 25.46
+        }
+      },
+      {
+        "start": 41.266666666666666,
+        "duration": 22.266666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.297271,
+              "end": 2.095042
+            },
+            {
+              "start": 4.216917,
+              "end": 4.662687
+            },
+            {
+              "start": 6.804958,
+              "end": 8.326
+            },
+            {
+              "start": 9.640354,
+              "end": 10.190875
+            },
+            {
+              "start": 10.828708,
+              "end": 11.199917
+            },
+            {
+              "start": 13.73875,
+              "end": 15.073958
+            },
+            {
+              "start": 16.055417,
+              "end": 17.179917
+            }
+          ],
+          "seconds": 20.68
+        }
+      }
+    ],
+    "time": "2026-12-19T09:19:28.563Z"
+  },
+  "selectedSchedule": "2026-12-21T05:00:00.000Z",
+  "youtube": {
+    "videoId": "gVfUubwguJI",
+    "url": "https://www.youtube.com/watch?v=gVfUubwguJI",
+    "publishTime": "2026-12-21T05:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
+  }
+}

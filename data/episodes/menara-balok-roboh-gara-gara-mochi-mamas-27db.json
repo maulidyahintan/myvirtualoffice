@@ -1,8 +1,8 @@
 {
   "id": "menara-balok-roboh-gara-gara-mochi-mamas-27db",
   "created": "2026-12-16T04:52:29.397Z",
-  "modified": "2026-12-16T09:14:58.117Z",
-  "status": "needs_audio",
+  "modified": "2026-12-19T09:22:48.060Z",
+  "status": "scheduled",
   "idea": {
     "title": "Menara Balok Roboh Gara-Gara Mochi! Mamas Bilang \"Qaddarallah\"",
     "series": "kisah-sebelum-tidur",
@@ -32,6 +32,116 @@
       "time": "2026-12-16T09:14:58.117Z",
       "by": "pemulihan",
       "message": "Naskah, adegan & 2 rekaman dipulihkan dari pekerjaan 16 Des pagi; belum ada suara: adegan 2, 3, 5, 6"
+    },
+    {
+      "time": "2026-12-17T09:42:40.701Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-17T09:42:44.455Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 4 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-17T09:42:44.653Z",
+      "by": "pengisi-suara",
+      "message": "0 adegan diisi suara AI · berhenti: Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±22 jam 17 menit lagi) · rekam sendiri adegan 2, 3, 5, 6"
+    },
+    {
+      "time": "2026-12-18T14:08:40.752Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-18T14:08:43.907Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 4 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-18T14:08:53.865Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (1/4)"
+    },
+    {
+      "time": "2026-12-18T14:09:09.410Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (2/4)"
+    },
+    {
+      "time": "2026-12-18T14:09:09.531Z",
+      "by": "pengisi-suara",
+      "message": "2 adegan diisi suara AI · berhenti: Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±17 jam 51 menit lagi) · rekam sendiri adegan 5, 6"
+    },
+    {
+      "time": "2026-12-19T09:15:00.525Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-19T09:15:03.683Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 2 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-19T09:15:18.998Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 5 diisi suara AI (1/2)"
+    },
+    {
+      "time": "2026-12-19T09:15:29.965Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 6 diisi suara AI (2/2)"
+    },
+    {
+      "time": "2026-12-19T09:15:29.966Z",
+      "by": "pengisi-suara",
+      "message": "2 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-12-19T09:15:48.694Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-19T09:15:52.384Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-19T09:20:27.254Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-19T09:22:30.860Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-21 18:30"
+    },
+    {
+      "time": "2026-12-19T09:22:31.549Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-19T09:22:46.989Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-12-19T09:22:46.990Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-21T11:30:00.000Z"
+    },
+    {
+      "time": "2026-12-19T09:22:46.991Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-12-19T09:22:48.060Z",
+      "by": "channel-manager",
+      "message": "Gagal mengirim ke Facebook: Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
     }
   ],
   "script": {
@@ -328,11 +438,11 @@
   "recordingMode": "per-scene",
   "audioPerScene": [
     "audio/menara-balok-roboh-gara-gara-mochi-mamas-27db-adegan-1-ai-mxpqs8sf.wav",
-    null,
-    null,
+    "audio/menara-balok-roboh-gara-gara-mochi-mamas-27db-adegan-2-ai-mxt2dgtj.wav",
+    "audio/menara-balok-roboh-gara-gara-mochi-mamas-27db-adegan-3-ai-mxt2dstc.wav",
     "audio/menara-balok-roboh-gara-gara-mochi-mamas-27db-adegan-4-mxpvi14c.mp3",
-    null,
-    null
+    "audio/menara-balok-roboh-gara-gara-mochi-mamas-27db-adegan-5-ai-mxu7brrj.wav",
+    "audio/menara-balok-roboh-gara-gara-mochi-mamas-27db-adegan-6-ai-mxu7c089.wav"
   ],
   "sceneOffsets": [
     null,
@@ -344,14 +454,148 @@
   ],
   "aiVoiceScenes": [
     true,
+    true,
+    true,
     false,
-    false,
-    false,
-    false,
-    false
+    true,
+    true
   ],
   "aiVoiceModels": {
-    "audio/menara-balok-roboh-gara-gara-mochi-mamas-27db-adegan-1-ai-mxpqs8sf.wav": "gemini-2.5-flash-preview-tts"
+    "audio/menara-balok-roboh-gara-gara-mochi-mamas-27db-adegan-1-ai-mxpqs8sf.wav": "gemini-2.5-flash-preview-tts",
+    "audio/menara-balok-roboh-gara-gara-mochi-mamas-27db-adegan-2-ai-mxt2dgtj.wav": "gemini-2.5-flash-preview-tts",
+    "audio/menara-balok-roboh-gara-gara-mochi-mamas-27db-adegan-3-ai-mxt2dstc.wav": "gemini-2.5-flash-preview-tts",
+    "audio/menara-balok-roboh-gara-gara-mochi-mamas-27db-adegan-5-ai-mxu7brrj.wav": "gemini-2.5-flash-preview-tts",
+    "audio/menara-balok-roboh-gara-gara-mochi-mamas-27db-adegan-6-ai-mxu7c089.wav": "gemini-2.5-flash-preview-tts"
   },
-  "statusNote": "Dipulihkan setelah perubahan tidak sengaja dibuang"
+  "statusNote": "Terjadwal tayang 2026-12-21T11:30:00.000Z",
+  "audioFile": "audio/menara-balok-roboh-gara-gara-mochi-mamas-27db-gabung.wav",
+  "render": {
+    "video": "menara-balok-roboh-gara-gara-mochi-mamas-27db.mp4",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 8.133333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0,
+              "end": 0.498854
+            },
+            {
+              "start": 1.825292,
+              "end": 2.193375
+            },
+            {
+              "start": 2.970667,
+              "end": 3.921687
+            },
+            {
+              "start": 4.662667,
+              "end": 5.093917
+            },
+            {
+              "start": 6.059771,
+              "end": 6.505146
+            }
+          ],
+          "seconds": 7.53
+        }
+      },
+      {
+        "start": 8.133333333333333,
+        "duration": 4.133333333333334,
+        "speechAlignment": {
+          "pauses": [],
+          "seconds": 3.54
+        }
+      },
+      {
+        "start": 12.266666666666667,
+        "duration": 11.9,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 5.094375,
+              "end": 5.870021
+            }
+          ],
+          "seconds": 11.29
+        }
+      },
+      {
+        "start": 24.166666666666668,
+        "duration": 7.3,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0,
+              "end": 0.758542
+            }
+          ],
+          "seconds": 6.72
+        }
+      },
+      {
+        "start": 31.466666666666665,
+        "duration": 8.8,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.268208,
+              "end": 1.655208
+            },
+            {
+              "start": 3.923208,
+              "end": 4.647312
+            },
+            {
+              "start": 6.348813,
+              "end": 6.784771
+            }
+          ],
+          "seconds": 8.17
+        }
+      },
+      {
+        "start": 40.266666666666666,
+        "duration": 16.866666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.829937,
+              "end": 3.19525
+            },
+            {
+              "start": 5.416417,
+              "end": 5.952271
+            },
+            {
+              "start": 7.129271,
+              "end": 7.962104
+            },
+            {
+              "start": 10.354417,
+              "end": 11.268104
+            },
+            {
+              "start": 12.846042,
+              "end": 13.30525
+            }
+          ],
+          "seconds": 15.29
+        }
+      }
+    ],
+    "time": "2026-12-19T09:20:27.253Z"
+  },
+  "selectedSchedule": "2026-12-21T11:30:00.000Z",
+  "youtube": {
+    "videoId": "GhEaSWFrZV4",
+    "url": "https://www.youtube.com/watch?v=GhEaSWFrZV4",
+    "publishTime": "2026-12-21T11:30:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
+  }
 }

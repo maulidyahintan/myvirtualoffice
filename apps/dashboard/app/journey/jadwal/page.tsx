@@ -7,18 +7,50 @@ import {
   loadConfig,
   monthWeeks,
   postsByDate,
+  projectedSlots,
+  stockLastsUntil,
   shiftMonth,
   type JourneyPost,
 } from '@kantor/shared';
 import { JourneyPlatformIcons } from '@/components/JourneyPlatformIcons';
 import { SubmitButton } from '@/components/SubmitButton';
 import { monthTitle, shortWhen } from '@/lib/journeyView';
-import { saveJourneyPostTimes } from '../actions';
+import { formatDate } from '@/lib/monetizationText';
+import { journeySheetInfo, saveJourneyPostTimes, syncJourneySheetNow } from '../actions';
 
 export const dynamic = 'force-dynamic';
 
 const WEEKDAYS = ['Sen', 'Sel', 'Rab', 'Kam', 'Jum', 'Sab', 'Min'];
 const MONTH_PATTERN = /^\d{4}-\d{2}$/;
+
+/** The posting checklist in Google Sheets: its link, the last problem, and a button to sync now. */
+async function SheetPanel() {
+  const { url, problem, busy } = await journeySheetInfo();
+  return (
+    <div className="panel row kecil" style={{ justifyContent: 'space-between', gap: 8 }}>
+      <div className="stack" style={{ gap: 4 }}>
+        <span>
+          📊 <b>Checklist di Google Spreadsheet</b>{' '}
+          {url ? (
+            <a href={url} target="_blank" rel="noreferrer">
+              Buka spreadsheet ↗
+            </a>
+          ) : (
+            'belum dibuat'
+          )}
+          {busy ? ' · sedang disinkronkan…' : null}
+        </span>
+        <span className="muted">Centang di spreadsheet dan di dashboard saling mengikuti; spreadsheet dibaca ulang tiap 30 menit atau saat kamu klik tombol ini.</span>
+        {problem && !busy ? <span className="peringatan">{problem}</span> : null}
+      </div>
+      {busy ? null : (
+        <form action={syncJourneySheetNow}>
+          <SubmitButton className="sekunder">{url ? '🔄 Sinkronkan sekarang' : '📊 Buat spreadsheet'}</SubmitButton>
+        </form>
+      )}
+    </div>
+  );
+}
 
 /** How a scheduled post looks: posted everywhere, waiting for its time, or its time has passed without all uploads. */
 function chipClass(post: JourneyPost, now: string): string {
@@ -37,14 +69,32 @@ export default async function JourneySchedulePage({ searchParams }: { searchPara
   const unscheduled = posts.filter((p) => p.status === 'ready' && !p.scheduledFor);
   const late = posts.filter((p) => p.status === 'ready' && p.scheduledFor && p.scheduledFor < now);
   const times = journeyPostTimes(cfg.journeySchedule?.times);
+  // reels waiting in "Tonton & setujui", placed where they would go if approved now: shows how far the stock reaches
+  const projected = projectedSlots(posts, times, now);
+  const projectedByDate = postsByDate(projected.map(({ post, slot }) => ({ post, scheduledFor: slot })));
+  const scheduledSlots = posts.filter((p) => p.status === 'ready').map((p) => p.scheduledFor);
+  const scheduledUntil = stockLastsUntil(scheduledSlots, now);
+  const stockUntil = stockLastsUntil([...scheduledSlots, ...projected.map((p) => p.slot)], now);
 
   return (
     <div className="stack">
       <div>
         <h1 style={{ margin: 0 }}>📅 Jadwal Tayang Journey</h1>
         <div className="muted kecil">
-          Reel yang kamu setujui otomatis mendapat slot kosong terdekat. Ikon platform menyala setelah kamu mencentang “sudah diupload” di halaman kontennya.
+          Reel yang kamu setujui otomatis mendapat slot YouTube kosong terdekat dan tayang di YouTube pada jam itu. Ikon platform lain menyala setelah kamu mencentang “sudah diupload” di halaman kontennya.
         </div>
+      </div>
+      <SheetPanel />
+
+      <div className="panel kecil" style={{ display: 'grid', gap: 4 }}>
+        <b>📦 Stok konten</b>
+        <span>
+          Terjadwal sampai: <b>{scheduledUntil ? formatDate(scheduledUntil) : 'belum ada jadwal ke depan'}</b>
+        </span>
+        <span>
+          Termasuk {projected.length} reel di <Link href="/journey">Tonton &amp; setujui</Link> (kotak bergaris di kalender):{' '}
+          <b>{stockUntil ? `cukup sampai ${formatDate(stockUntil)}` : '—'}</b>
+        </span>
       </div>
 
       {late.length ? (
@@ -85,6 +135,9 @@ export default async function JourneySchedulePage({ searchParams }: { searchPara
             <span>
               <i className="saran" /> Lewat jadwal, belum lengkap
             </span>
+            <span>
+              <i className="perkiraan" /> Menunggu ditonton (perkiraan slot)
+            </span>
           </div>
         </div>
         <div className="kalender">
@@ -110,6 +163,12 @@ export default async function JourneySchedulePage({ searchParams }: { searchPara
                       <span className="jadwal-judul">{post.script?.title ?? post.idea.feeling}</span>
                     </Link>
                   ))}
+                  {(projectedByDate.get(date) ?? []).map(({ post, scheduledFor }) => (
+                    <Link key={post.id} href={`/journey/${post.id}`} className="jadwal-chip perkiraan" title="Belum disetujui: slot ini perkiraan kalau disetujui sekarang">
+                      <span className="jadwal-jam">{scheduledFor.slice(11, 16)} · perkiraan</span>
+                      <span className="jadwal-judul">{post.script?.title ?? post.idea.feeling}</span>
+                    </Link>
+                  ))}
                 </div>
               );
             })}
@@ -118,14 +177,18 @@ export default async function JourneySchedulePage({ searchParams }: { searchPara
 
       <div className="grid-rencana">
         <form action={saveJourneyPostTimes} className="panel stack" style={{ gap: 8 }}>
-          <b>⏰ Jam tayang harian</b>
-          <span className="kecil muted">Reel yang disetujui mengisi jam-jam ini, satu postingan per jam, mulai hari ini.</span>
+          <b>⏰ Jam tayang YouTube harian</b>
+          <span className="kecil muted">
+            Reel yang disetujui otomatis mengisi slot kosong terdekat (reel pertama jam pertama, berikutnya jam kedua, lalu hari berikutnya) dan
+            tayang di YouTube pada jam itu. Sisanya diposting manual sesuai jadwal di Google Kalender: reel pertama → reel IG · FB · TikTok
+            12.30 dan carousel di 5 platform 19.45; reel kedua → reel 16.45 dan carousel esok paginya 07.30; reel ketiga → reel 21.00 dan carousel esok paginya 09.30.
+          </span>
           {Array.from({ length: MAX_JOURNEY_POST_TIMES }, (_, i) => (
             <input key={i} type="time" name="jam" defaultValue={times[i] ?? ''} aria-label={`Jam tayang ${i + 1}`} />
           ))}
           <div>
             <SubmitButton className="sekunder" teksProses="Menyimpan…">
-              Simpan jam tayang
+              Simpan jam tayang YouTube
             </SubmitButton>
           </div>
         </form>

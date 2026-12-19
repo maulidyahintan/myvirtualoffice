@@ -1,0 +1,37 @@
+{
+  "id": "sambung-ayat-az-zalzalah-1-3-bumi-bergon-ea15",
+  "created": "2026-12-18T06:14:07.729Z",
+  "modified": "2026-12-18T06:14:07.729Z",
+  "status": "idea",
+  "idea": {
+    "title": "Sambung Ayat Az-Zalzalah 1–3! Bumi Bergoncang, Adik Bisa Lanjutkan?",
+    "series": "hafalan",
+    "age": "1-10",
+    "moralMessage": "Semua kejadian di bumi diatur Allah. Kita hafalkan firman-Nya supaya hati selalu ingat kepada Allah dan rajin berbuat baik.",
+    "format": "short",
+    "reason": "Az-Zalzalah termasuk surat Juz 30 yang belum ada di channel, sehingga bisa membuka seri baru (1–3, lalu 4–6, lalu 7–8). Format tantangan sedang ramai, tetapi pesaingnya hanya rekaman santri tanpa arti untuk anak. Itulah celah yang kita isi. Shorts ini juga bisa dipasangkan sebagai related video dengan episode 'Lantai Bergoyang! Mamas Takut Gempa' yang sedang needs_video_approval.",
+    "references": [
+      "QS Az-Zalzalah 99:1–3",
+      "https://www.youtube.com/watch?v=msMFoOuBUjY (RSIA Sambung An-Nas, 15.175 views/hari)",
+      "Episode kantor: Lantai Bergoyang! Mamas Takut Gempa"
+    ],
+    "type": "memorization",
+    "hook": "Bumi bergoncang hebat! Adik bisa sambung ayatnya?",
+    "memorization": {
+      "surah": 99,
+      "surahName": "Az-Zalzalah",
+      "verseFrom": 1,
+      "verseTo": 3,
+      "repetitions": 2,
+      "basmalah": true
+    }
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-12-18T06:14:07.729Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    }
+  ]
+}

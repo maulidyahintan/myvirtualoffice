@@ -359,6 +359,15 @@ export interface EpisodeVideoProps {
   outroFrame?: number;
   /** Speed of the opening music so the whole track fits the opening (1 = normal). */
   introMusicRate?: number;
+  /** Painted Motlab backgrounds that replace the drawn ones (the characters stay as they are). */
+  backgroundVideos?: Partial<Record<Background, BackgroundVideo>>;
+}
+
+/** A looping background clip in the video package's public folder, painted at the stage size (1920×1080 or larger). */
+export interface BackgroundVideo {
+  src: string;
+  /** Length of one loop in frames: the clip repeats seamlessly. */
+  frames: number;
 }
 
 export type RecordingMode = 'sequential' | 'per-scene';
@@ -462,6 +471,8 @@ export interface AppConfig {
   youtubePlaylists?: Record<string, string>;
   /** Target dates (YYYY-MM-DD) the owner wants each platform to be monetized by. */
   monetizationGoals?: { youtube?: string; facebook?: string };
+  /** The same, for tasnie.journey. */
+  journeyMonetizationGoals?: { youtube?: string; facebook?: string };
   maxAutoRevisions: number;
   defaultPublishTime: string;
   timeZone: string;
@@ -472,7 +483,10 @@ export interface AppConfig {
   /** tasnie.journey posts researched and written each day (Journey page); off until the owner turns it on. */
   dailyJourney?: { active: boolean; time: string; perDay: number };
   /** tasnie.journey posting times ("HH:MM" local), filled into approved posts one slot each. */
+  /** tasnie.journey YouTube slots ("HH:MM" local): each approved reel takes the nearest free one. */
   journeySchedule?: { times: string[] };
+  /** E-mail addresses every tasnie.journey posting event is shared with (as guests). */
+  journeyCalendarGuests?: string[];
   /** Publish schedule plan from Channel Manager (owner can edit); basis for default schedule when approving video. */
   publishPlan?: PublishPlan;
   /** Voice effect per speaker (overrides DEFAULT_CHARACTER_VOICE). */
@@ -485,6 +499,8 @@ export interface AppConfig {
   faceStyle?: FaceStyle;
   /** Default visual style for new renders (episodes can override). */
   visualStyle?: VisualStyle;
+  /** Paint the backgrounds with Motlab (light, depth, soft motion) instead of the drawn ones; on unless false. */
+  paintedBackgrounds?: boolean;
   /** Backgrounds the Director must not use. */
   disabledBackgrounds?: Background[];
   /** Display names of backgrounds (overrides BACKGROUND_LABEL). */
