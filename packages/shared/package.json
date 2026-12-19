@@ -16,7 +16,8 @@
     "./productContent": "./src/productContent.ts",
     "./speechAlignment": "./src/speechAlignment.ts",
     "./compilationBridge": "./src/compilationBridge.ts",
-    "./journey": "./src/journey.ts"
+    "./journey": "./src/journey.ts",
+    "./studioOrder": "./src/studioOrder.ts"
   },
   "scripts": {
     "typecheck": "tsc --noEmit -p ."

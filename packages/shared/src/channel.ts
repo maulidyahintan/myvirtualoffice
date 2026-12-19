@@ -354,3 +354,13 @@ export function opensWithGreeting(scenes: readonly Pick<Scene, 'narration'>[]): 
 
 export const OPENING_GREETING_FEEDBACK =
   "Scene 1 masih berisi salam pembuka (misalnya \"Assalamu'alaikum, adik-adik!\"). Hapus salamnya: scene 1 hanya hook yang langsung menarik perhatian penonton. Bagian lain naskah jangan diubah.";
+
+/** A recording quieter than this at its loudest is silence (the microphone gave nothing), in dBFS. */
+export const SILENT_RECORDING_MAX_DB = -50;
+
+/** The loudest level in ffmpeg's volumedetect output, or undefined when it is missing. */
+export function maxVolumeDb(volumedetectOutput: string): number | undefined {
+  const match = /max_volume:\s*(-?[\d.]+|-inf) dB/.exec(volumedetectOutput);
+  if (!match) return undefined;
+  return match[1] === '-inf' ? Number.NEGATIVE_INFINITY : Number(match[1]);
+}

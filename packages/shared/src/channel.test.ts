@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { ACTIONS, DEFAULT_CHARACTER_LOOKS } from './constants.ts';
 import type { AppConfig } from './types.ts';
-import { CHILD_ONLY_ACTIONS, MOCHI_ONLY_ACTIONS, canPerform, characterLooks, faceStyleOf, mixesArabicAndIndonesian, hadithRecitedFeedback, needsHumanVoice, opensWithGreeting, scenesReadingHadith } from './channel.ts';
+import { nextPartToRecord } from './studioOrder.ts';
+import { CHILD_ONLY_ACTIONS, MOCHI_ONLY_ACTIONS, canPerform, characterLooks, faceStyleOf, mixesArabicAndIndonesian, hadithRecitedFeedback, maxVolumeDb, needsHumanVoice, opensWithGreeting, scenesReadingHadith } from './channel.ts';
 import type { Evidence } from './types.ts';
 
 describe('canPerform', () => {
@@ -457,5 +458,33 @@ describe('opensWithGreeting', () => {
   it('accepts a hook alone, and a greeting later in the story', () => {
     expect(opensWithGreeting([{ narration: 'DUAR! DUAR! Mamas terlonjak bangun di tengah malam.' }, { narration: "Assalamu'alaikum, Bu!" }])).toBe(false);
     expect(opensWithGreeting([])).toBe(false);
+  });
+});
+
+describe('nextPartToRecord', () => {
+  // scenes 1-3 read by the AI voice, 4 and 6 recitations the owner reads, 5 read by the AI voice
+  const ai = [true, true, true, false, true, false];
+
+  it('opens on the first recitation, not on a scene the AI voice reads', () => {
+    expect(nextPartToRecord([false, false, false, false, false, false], ai, -1)).toBe(3);
+  });
+
+  it('moves on to the next recitation after a save, wrapping round', () => {
+    expect(nextPartToRecord([false, false, false, true, false, false], ai, 3)).toBe(5);
+    expect(nextPartToRecord([false, false, false, false, false, true], ai, 5)).toBe(3);
+  });
+
+  it('stays put when every recitation is recorded', () => {
+    expect(nextPartToRecord([false, false, false, true, false, true], ai, 5)).toBe(5);
+    expect(nextPartToRecord([true, true], [false, false], -1)).toBe(0);
+  });
+});
+
+describe('maxVolumeDb', () => {
+  it('reads the loudest level, also silence', () => {
+    expect(maxVolumeDb('[Parsed_volumedetect_0] mean_volume: -25.2 dB\n[Parsed_volumedetect_0] max_volume: -6.6 dB')).toBe(-6.6);
+    expect(maxVolumeDb('max_volume: -91.0 dB')).toBe(-91);
+    expect(maxVolumeDb('max_volume: -inf dB')).toBe(Number.NEGATIVE_INFINITY);
+    expect(maxVolumeDb('no audio')).toBeUndefined();
   });
 });
