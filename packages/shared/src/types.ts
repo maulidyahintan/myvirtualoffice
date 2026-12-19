@@ -485,6 +485,8 @@ export interface AppConfig {
   /** tasnie.journey posting times ("HH:MM" local), filled into approved posts one slot each. */
   /** tasnie.journey YouTube slots ("HH:MM" local): each approved reel takes the nearest free one. */
   journeySchedule?: { times: string[] };
+  /** E-mail addresses every tasnie.journey posting event is shared with (as guests). */
+  journeyCalendarGuests?: string[];
   /** Publish schedule plan from Channel Manager (owner can edit); basis for default schedule when approving video. */
   publishPlan?: PublishPlan;
   /** Voice effect per speaker (overrides DEFAULT_CHARACTER_VOICE). */

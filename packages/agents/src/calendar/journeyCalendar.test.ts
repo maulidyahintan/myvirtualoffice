@@ -61,16 +61,39 @@ describe('syncJourneyCalendar', () => {
     expect(Object.keys(shared.getJourneyPost(ID)!.calendar!.events)).toEqual(['reel', 'carousel']);
   });
 
-  it('updates the same events next time and removes the ones no longer needed', async () => {
+  it('keeps a moment posted everywhere as a done record without a reminder', async () => {
     const { calendar, events, api } = fakeCalendar();
     await syncJourneyCalendar(ID, calendar);
     shared.updateJourneyPost(ID, (p) => {
       p.carouselPosted = Object.fromEntries(shared.JOURNEY_CAROUSEL_PLATFORMS.map((platform) => [platform, { at: 'x' }]));
     });
-    expect(await syncJourneyCalendar(ID, calendar)).toBe(1);
+    expect(await syncJourneyCalendar(ID, calendar)).toBe(2);
     expect(api.insert).toHaveBeenCalledTimes(2);
-    expect(events.size).toBe(1);
-    expect(shared.getJourneyPost(ID)!.calendar!.events.carousel).toBeUndefined();
+    const carousel = events.get(shared.getJourneyPost(ID)!.calendar!.events.carousel)!;
+    expect(carousel).toMatchObject({ summary: expect.stringMatching(/^✅/), reminders: { overrides: [] } });
+  });
+
+  it('removes the events of a post that lost its slot', async () => {
+    const { calendar, events } = fakeCalendar();
+    await syncJourneyCalendar(ID, calendar);
+    shared.updateJourneyPost(ID, (p) => {
+      p.scheduledFor = undefined;
+    });
+    expect(await syncJourneyCalendar(ID, calendar)).toBe(0);
+    expect(events.size).toBe(0);
+  });
+
+  it('shares every event with the guests from the settings, without e-mails', async () => {
+    const { calendar, api } = fakeCalendar();
+    const config = path.join(root, 'kantor.config.json');
+    const before = fs.readFileSync(config, 'utf8');
+    fs.writeFileSync(config, JSON.stringify({ ...JSON.parse(before), journeyCalendarGuests: ['Tim@Example.com'] }));
+    try {
+      await syncJourneyCalendar(ID, calendar);
+    } finally {
+      fs.writeFileSync(config, before);
+    }
+    expect(api.insert).toHaveBeenCalledWith(expect.objectContaining({ sendUpdates: 'none', requestBody: expect.objectContaining({ attendees: [{ email: 'tim@example.com' }] }) }));
   });
 
   it('makes an event again when the owner deleted it by hand', async () => {

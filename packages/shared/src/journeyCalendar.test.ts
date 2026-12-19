@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { dayPlanFor, journeyCalendarEvents, lastCalendarProblem, JOURNEY_DAY_PLAN } from './journeyCalendar.ts';
+import { calendarGuests, dayPlanFor, journeyCalendarEvents, lastCalendarProblem, JOURNEY_DAY_PLAN } from './journeyCalendar.ts';
 import type { JourneyPost, JourneyScript } from './journey.ts';
 
 const TIMES = ['11:00', '16:00'];
@@ -76,7 +76,7 @@ describe('journeyCalendarEvents', () => {
     expect(reel.description).toContain('http://localhost:3000/journey/journey-lelah-actf');
   });
 
-  it('leaves out platforms already ticked, and a task with none left', () => {
+  it('leaves out platforms already ticked, and keeps a task posted everywhere as a done record', () => {
     const events = journeyCalendarEvents(
       post({
         posted: { instagram: { at: 'x' }, facebook: { at: 'x' } },
@@ -85,7 +85,17 @@ describe('journeyCalendarEvents', () => {
       TIMES,
     );
     expect(events.find((e) => e.key === 'reel')?.title).toBe('🎬 Reel · TikTok · Lelah Ingin Menyerah');
-    expect(events.some((e) => e.key === 'carousel')).toBe(false);
+    const carousel = events.find((e) => e.key === 'carousel')!;
+    expect(carousel.isDone).toBe(true);
+    expect(carousel.title).toBe('✅ 🖼️ Carousel · Instagram, Facebook, TikTok, Threads, YouTube (tab Postingan) · Lelah Ingin Menyerah');
+    expect(events.find((e) => e.key === 'reel')!.isDone).toBe(false);
+  });
+});
+
+describe('calendarGuests', () => {
+  it('keeps valid addresses once, in lower case', () => {
+    expect(calendarGuests([' Teman@Gmail.com ', 'teman@gmail.com', 'bukan-email', ''])).toEqual(['teman@gmail.com']);
+    expect(calendarGuests(undefined)).toEqual([]);
   });
 
   it('works without Drive, still linking the dashboard', () => {

@@ -52,6 +52,15 @@ export interface JourneyCalendarEvent {
   end: string;
   title: string;
   description: string;
+  /** Everything of the moment is posted: the event stays as a record, without a reminder. */
+  isDone: boolean;
+}
+
+const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+/** The guests every posting event is shared with: valid e-mail addresses from the settings, each once, lower case. */
+export function calendarGuests(emails: readonly string[] | undefined): string[] {
+  return [...new Set((emails ?? []).map((e) => e.trim().toLowerCase()).filter((e) => EMAIL_PATTERN.test(e)))];
 }
 
 /** Plain platform names: the same event can be a reel or a carousel. */
@@ -149,9 +158,15 @@ function captionBlocks(post: Pick<JourneyPost, 'script' | 'captions' | 'carousel
   });
 }
 
+/** Event names of a task's platforms (YouTube's carousel goes on its Posts tab). */
+function platformNames(kind: JourneyPostingTask['kind'], platforms: readonly JourneyPlatform[]): string[] {
+  return platforms.map((p) => (kind === 'carousel' && p === 'youtube' ? 'YouTube (tab Postingan)' : PLATFORM_NAME[p]));
+}
+
 /**
  * The calendar events of an approved post: one per task of its slot's day plan, for the platforms it is not on
- * yet. Empty without a script or a YouTube slot.
+ * yet; a task posted everywhere stays as a ✅ record, so the day still shows all its posts. Empty without a script
+ * or a YouTube slot.
  */
 export function journeyCalendarEvents(
   post: Pick<JourneyPost, 'id' | 'script' | 'captions' | 'carouselCaptions' | 'scheduledFor' | 'drive' | 'files' | 'posted' | 'carouselPosted'>,
@@ -159,22 +174,18 @@ export function journeyCalendarEvents(
 ): JourneyCalendarEvent[] {
   if (!post.script || !post.scheduledFor) return [];
   const day = post.scheduledFor.slice(0, 10);
-  return dayPlanFor(post.scheduledFor, times).flatMap((task) => {
+  return dayPlanFor(post.scheduledFor, times).map((task) => {
     const platforms = platformsToDo(post, task);
-    if (!platforms.length) return [];
     const start = `${shiftDate(day, task.dayOffset)}T${task.time}`;
-    const names = platforms.map((p) => (task.kind === 'carousel' && p === 'youtube' ? 'YouTube (tab Postingan)' : PLATFORM_NAME[p]));
+    const end = addMinutes(start, JOURNEY_EVENT_MINUTES);
+    if (!platforms.length) {
+      const all = platformNames(task.kind, task.platforms).join(', ');
+      return { key: task.key, start, end, title: `✅ ${KIND_LABEL[task.kind]} · ${all} · ${post.script!.title}`, description: `Sudah diposting di ${all}.`, isDone: true };
+    }
+    const names = platformNames(task.kind, platforms);
     const header = [`${KIND_LABEL[task.kind]} di ${names.join(', ')}`, `Tayang di YouTube Shorts: ${post.scheduledFor!.replace('T', ' ')}`];
     const description = [header.join('\n'), linkLines(post, task.kind).join('\n'), ...captionBlocks(post, task.kind, platforms)].join('\n\n');
-    return [
-      {
-        key: task.key,
-        start,
-        end: addMinutes(start, JOURNEY_EVENT_MINUTES),
-        title: `${KIND_LABEL[task.kind]} · ${names.join(', ')} · ${post.script!.title}`,
-        description: description.slice(0, MAX_DESCRIPTION_CHARS),
-      },
-    ];
+    return { key: task.key, start, end, title: `${KIND_LABEL[task.kind]} · ${names.join(', ')} · ${post.script!.title}`, description: description.slice(0, MAX_DESCRIPTION_CHARS), isDone: false };
   });
 }
 

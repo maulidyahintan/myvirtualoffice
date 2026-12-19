@@ -2,7 +2,7 @@
 // day plan, with the captions and Drive links, and a reminder right at that time. A second sync updates the same
 // events, adds new ones and removes those no longer needed (a platform ticked as posted).
 import type { calendar_v3 } from 'googleapis';
-import { getJourneyPost, journeyCalendarEvents, loadConfig, updateJourneyPost, type JourneyCalendarEvent } from '@kantor/shared';
+import { calendarGuests, getJourneyPost, journeyCalendarEvents, loadConfig, updateJourneyPost, type JourneyCalendarEvent } from '@kantor/shared';
 import { calendarClient } from '../drive/client.ts';
 
 /** Calendar asked to do the work, so tests can hand in a fake one. */
@@ -12,13 +12,20 @@ const CALENDAR_ID = 'primary';
 /** The event's own popup at its start, so the phone rings when it is time to post. */
 const REMINDER_MINUTES = 0;
 
-function eventBody(event: JourneyCalendarEvent, timeZone: string): calendar_v3.Schema$Event {
+/**
+ * Guests see the event in their own calendar; no e-mail goes out for each of the many events and their updates.
+ */
+const SEND_UPDATES = 'none';
+
+export function eventBody(event: JourneyCalendarEvent, timeZone: string, guests: readonly string[] = []): calendar_v3.Schema$Event {
   return {
     summary: event.title,
     description: event.description,
     start: { dateTime: `${event.start}:00`, timeZone },
     end: { dateTime: `${event.end}:00`, timeZone },
-    reminders: { useDefault: false, overrides: [{ method: 'popup', minutes: REMINDER_MINUTES }] },
+    // a done post is only a record: nothing to be reminded of
+    reminders: { useDefault: false, overrides: event.isDone ? [] : [{ method: 'popup', minutes: REMINDER_MINUTES }] },
+    attendees: guests.map((email) => ({ email })),
   };
 }
 
@@ -32,21 +39,21 @@ function isGone(error: unknown): boolean {
 async function putEvent(api: CalendarApi, body: calendar_v3.Schema$Event, previousId?: string): Promise<string> {
   if (previousId) {
     try {
-      await api.events.update({ calendarId: CALENDAR_ID, eventId: previousId, requestBody: body });
+      await api.events.update({ calendarId: CALENDAR_ID, eventId: previousId, requestBody: body, sendUpdates: SEND_UPDATES });
       return previousId;
     } catch (error) {
       if (!isGone(error)) throw error;
       console.warn(`Acara kalender ${previousId} sudah dihapus; dibuat lagi`);
     }
   }
-  const made = await api.events.insert({ calendarId: CALENDAR_ID, requestBody: body });
+  const made = await api.events.insert({ calendarId: CALENDAR_ID, requestBody: body, sendUpdates: SEND_UPDATES });
   return made.data.id!;
 }
 
 /** Remove an event no longer in the plan; one already deleted by hand is fine. */
 async function removeEvent(api: CalendarApi, eventId: string): Promise<void> {
   try {
-    await api.events.delete({ calendarId: CALENDAR_ID, eventId });
+    await api.events.delete({ calendarId: CALENDAR_ID, eventId, sendUpdates: SEND_UPDATES });
   } catch (error) {
     if (!isGone(error)) throw error;
   }
@@ -61,7 +68,8 @@ export async function syncJourneyCalendar(id: string, api: CalendarApi | undefin
   const events = journeyCalendarEvents(post, cfg.journeySchedule?.times);
   const before = post.calendar?.events ?? {};
   const made: Record<string, string> = {};
-  for (const event of events) made[event.key] = await putEvent(api, eventBody(event, cfg.timeZone), before[event.key]);
+  const guests = calendarGuests(cfg.journeyCalendarGuests);
+  for (const event of events) made[event.key] = await putEvent(api, eventBody(event, cfg.timeZone, guests), before[event.key]);
   for (const [key, eventId] of Object.entries(before)) {
     if (!made[key]) await removeEvent(api, eventId);
   }
