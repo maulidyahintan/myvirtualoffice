@@ -113,5 +113,8 @@
       "16:00",
       "20:00"
     ]
-  }
+  },
+  "journeyCalendarGuests": [
+    "vector.squad7@gmail.com"
+  ]
 }
