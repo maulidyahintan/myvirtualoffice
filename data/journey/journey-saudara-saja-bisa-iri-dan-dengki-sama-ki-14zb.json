@@ -1,8 +1,8 @@
 {
   "id": "journey-saudara-saja-bisa-iri-dan-dengki-sama-ki-14zb",
-  "status": "needs_review",
+  "status": "ready",
   "created": "2026-12-18T12:07:20.183Z",
-  "updated": "2026-12-18T14:36:22.573Z",
+  "updated": "2026-12-18T14:43:55.301Z",
   "idea": {
     "theme": "saudara saja bisa iri dan dengki sama kita",
     "feeling": "teladani dari kusah nabi yusuf yang dimasukkan sumur oleh saudaranya karena iri…",
@@ -85,9 +85,28 @@
       "time": "2026-12-18T14:36:22.573Z",
       "by": "video-creator",
       "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-18T14:43:13.064Z",
+      "by": "pemilik",
+      "message": "Disetujui; tayang di YouTube 2026-12-20 16:00. Platform lain diposting manual kapan saja lalu dicentang"
+    },
+    {
+      "time": "2026-12-18T14:43:34.651Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-20T09:00:00.000Z: https://www.youtube.com/shorts/eXosCUG5RfM"
+    },
+    {
+      "time": "2026-12-18T14:43:54.217Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-18T14:43:55.301Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
     }
   ],
-  "note": "Reel & carousel siap ditonton",
   "script": {
     "title": "Disakiti Saudara Karena Iri: Belajar dari Kisah Nabi Yusuf di Dasar Sumur",
     "beats": [
@@ -118,7 +137,7 @@
         "kind": "feeling",
         "narration": "Sumur itu bukan akhir kisahnya. Allah menjadikannya jalan menuju kemuliaan. Bertahun-tahun kemudian, Yusuf justru memaafkan mereka. Dan ingat, iri mereka tidak bisa mengubah apa yang Allah tetapkan untukmu.",
         "onScreen": "Iri mereka tak bisa mengubah apa yang Allah tetapkan untukmu",
-        "source": "QS. Yusuf: 92; HR. Tirmidzi no. 2516"
+        "source": "QS. Yusuf: 92; HR. Tirmidzi no. 2516, hasan shahih"
       },
       {
         "kind": "step",
@@ -152,7 +171,7 @@
       },
       {
         "text": "Dari Ibnu Abbas, Rasulullah ﷺ bersabda: '...Ketahuilah, seandainya seluruh umat berkumpul untuk memberi manfaat kepadamu, mereka tidak akan bisa memberi manfaat kecuali dengan sesuatu yang telah Allah tetapkan untukmu. Dan seandainya mereka berkumpul untuk mencelakakanmu, mereka tidak akan bisa mencelakakanmu kecuali dengan sesuatu yang telah Allah tetapkan atasmu...' (Tirmidzi: hasan shahih)",
-        "source": "HR. Tirmidzi no. 2516"
+        "source": "HR. Tirmidzi no. 2516, hasan shahih"
       }
     ],
     "slides": [
@@ -188,7 +207,7 @@
       {
         "kind": "body",
         "body": "Iri mereka tidak bisa mengubah apa yang Allah tetapkan untukmu.",
-        "source": "HR. Tirmidzi no. 2516"
+        "source": "HR. Tirmidzi no. 2516, hasan shahih"
       },
       {
         "kind": "verse",
@@ -351,5 +370,36 @@
         "dengki"
       ]
     }
+  },
+  "scheduledFor": "2026-12-20T16:00",
+  "posted": {
+    "youtube": {
+      "at": "2026-12-18T14:43:34.651Z",
+      "url": "https://www.youtube.com/shorts/eXosCUG5RfM"
+    }
+  },
+  "drive": {
+    "folderId": "1mwaxkgvGKVpRR6AootaR9DbAoyNyhH8V",
+    "url": "https://drive.google.com/drive/folders/1mwaxkgvGKVpRR6AootaR9DbAoyNyhH8V",
+    "uploadedAt": "2026-12-18T14:43:54.217Z",
+    "files": {
+      "reel.mp4": "1TE9b2EVgxMRH2L8EJ0vaBqYkNThfeZ3K",
+      "slide-01.jpg": "1xdAtX7rgX8dsOFCLa127RMKMq8bQ1GmC",
+      "slide-02.jpg": "1qGXj9k9Sg5rw2fIA7hO4u25jg5lG6ru2",
+      "slide-03.jpg": "1mYn3Ag9rv7da1nG5Q6I9sfm3gT9vYW3e",
+      "slide-04.jpg": "1KzQyF5O-C1KulxOf1TwKWrWzKi9ii6-O",
+      "slide-05.jpg": "1hKD613mtiHCm7IiRka4kZ4NZZJLJH-g1",
+      "slide-06.jpg": "1ClunhKciN0k_-gjqCQej2mybSaVjus48",
+      "slide-07.jpg": "1h35kobyAYB7mPR6WSkzw-gV6npku1PRM",
+      "slide-08.jpg": "1MVfQ4g-32INdq91CuzmXrx1V4PxaRsaE",
+      "caption.txt": "1FkpQZqSol353uo5_GNCu8D5y-8cGD3aK"
+    }
+  },
+  "calendar": {
+    "events": {
+      "reel": "ql13k9efevcn1giad28737034c",
+      "carousel": "ae459gevifreq6chcp7iv7ssng"
+    },
+    "syncedAt": "2026-12-18T14:43:55.301Z"
   }
 }
