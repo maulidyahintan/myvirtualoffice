@@ -1,5 +1,32 @@
 [
   {
+    "id": "7227ef58-6928-4629-bc83-2315163912bc",
+    "time": "2026-12-19T09:22:48.060Z",
+    "kind": "error",
+    "title": "Gagal mengirim ke Facebook: Menara Balok Roboh! Mamas Belajar Bilang Qaddarallah",
+    "message": "Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+    "link": "/episode/menara-balok-roboh-gara-gara-mochi-mamas-27db",
+    "read": true
+  },
+  {
+    "id": "e2699888-113a-4e7f-b9ed-4c950003e84b",
+    "time": "2026-12-19T09:21:37.734Z",
+    "kind": "error",
+    "title": "Gagal mengirim ke Facebook: Aduh, Lutut Mamas Berdarah! Doa Saat Sakit untuk Anak",
+    "message": "Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+    "link": "/episode/aduh-lutut-mamas-berdarah-tangan-taruh-d-f2c5",
+    "read": true
+  },
+  {
+    "id": "bc169705-952a-4fe0-b4a3-683636c3fe53",
+    "time": "2026-12-19T06:35:15.436Z",
+    "kind": "error",
+    "title": "Gagal mengirim ke Facebook: Apa yang Dilakukan Saat Gempa? | Mamas Belajar Tenang & Ingat Allah",
+    "message": "Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+    "link": "/episode/lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55",
+    "read": true
+  },
+  {
     "id": "4d223159-8164-43fb-ae4d-8f42f04998b4",
     "time": "2026-12-18T14:26:14.488Z",
     "kind": "error",
