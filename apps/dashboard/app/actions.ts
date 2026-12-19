@@ -82,6 +82,8 @@ import {
   updateProduct,
   statusAfterListing,
   isLiveOnFacebook,
+  metricsMarker,
+  type SocialAccount,
 } from '@kantor/shared';
 import { runOfficeCommand, localToIso } from '@/lib/runner';
 
@@ -621,10 +623,15 @@ export async function addAllToPlaylists() {
   revalidatePath('/settings');
 }
 
+/** The account a monetization form is about: tasnie.journey or (by default) the children's channel. */
+const formAccount = (form: FormData): SocialAccount => (form.get('account') === 'journey' ? 'journey' : 'kids');
+const MONETIZATION_PATH: Record<SocialAccount, string> = { kids: '/monetization', journey: '/journey/monetisasi' };
+
 /** Catat ulang angka YouTube & Facebook hari ini (menu Monetisasi). */
-export async function refreshMetrics() {
-  runOfficeCommand(['metrik']);
-  revalidatePath('/monetization');
+export async function refreshMetrics(form: FormData) {
+  const account = formAccount(form);
+  runOfficeCommand(account === 'kids' ? ['metrik'] : ['metrik', account], metricsMarker(account));
+  revalidatePath(MONETIZATION_PATH[account]);
 }
 
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
@@ -634,9 +641,12 @@ export async function saveMonetizationGoals(form: FormData) {
   const cfg = loadConfig();
   const date = (key: string) => (ISO_DATE.test(teks(form, key)) ? teks(form, key) : undefined);
   const goals = { youtube: date('youtube'), facebook: date('facebook') };
-  cfg.monetizationGoals = goals.youtube || goals.facebook ? goals : undefined;
+  const kept = goals.youtube || goals.facebook ? goals : undefined;
+  const account = formAccount(form);
+  if (account === 'kids') cfg.monetizationGoals = kept;
+  else cfg.journeyMonetizationGoals = kept;
   saveConfig(cfg);
-  revalidatePath('/monetization');
+  revalidatePath(MONETIZATION_PATH[account]);
 }
 
 /** Pengaturan riset harian otomatis + pasang/lepas penjadwal macOS. */

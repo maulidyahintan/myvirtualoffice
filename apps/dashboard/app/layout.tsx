@@ -93,7 +93,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         { href: '/journey/koneksi', ikon: '🔗', label: 'Koneksi Akun' },
       ],
     },
-    { title: 'Analisis', item: [{ href: '/journey/laporan', ikon: '📊', label: 'Laporan' }] },
+    {
+      title: 'Analisis',
+      item: [
+        { href: '/journey/laporan', ikon: '📊', label: 'Laporan' },
+        { href: '/journey/monetisasi', ikon: '💰', label: 'Monetisasi' },
+      ],
+    },
   ];
 
   const menus: Record<Workspace, WorkspaceMenu> = {

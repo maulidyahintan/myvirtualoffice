@@ -51,8 +51,8 @@ export function youtubeWrite(account: SocialAccount = 'kids') {
   return google.youtube({ version: 'v3', auth });
 }
 
-export function analytics() {
-  const auth = authedClient();
+export function analytics(account: SocialAccount = 'kids') {
+  const auth = authedClient(account);
   if (!auth) return undefined;
   return google.youtubeAnalytics({ version: 'v2', auth });
 }

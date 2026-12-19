@@ -33,7 +33,7 @@
 //   npm run kantor -- status
 //   npm run kantor -- aksi-baru <nama> | aksi-setujui <nama> | aksi-tolak <nama>  (Pembuat Aksi: aksi baru yang diminta Sutradara)
 import './env.ts';
-import { CHAT_AGENTS, contentDuration, getEpisode, autoShortsCount, listEpisodes, setStatus, STATUS_LABEL, markDone, markBusy, addChatMessage, type ChatAgent, aiJobMarker, isBusy, shortsSplitMarker, parseSceneSelection, PRODUCT_TYPES, getJourneyPost, setJourneyStatus, journeyDriveMarker, JOURNEY_SHEET_MARKER, type Background, isJourneyAutoPlatform, JOURNEY_AUTO_PLATFORMS, journeyUploadMarker } from '@kantor/shared';
+import { CHAT_AGENTS, contentDuration, getEpisode, autoShortsCount, listEpisodes, setStatus, STATUS_LABEL, markDone, markBusy, addChatMessage, type ChatAgent, aiJobMarker, isBusy, shortsSplitMarker, parseSceneSelection, PRODUCT_TYPES, getJourneyPost, setJourneyStatus, journeyDriveMarker, JOURNEY_SHEET_MARKER, metricsMarker, type Background, isJourneyAutoPlatform, JOURNEY_AUTO_PLATFORMS, journeyUploadMarker } from '@kantor/shared';
 import { replyToChat } from './chat.ts';
 import { uninstallScheduler, installScheduler, runDailyResearchIfDue } from './automation.ts';
 import { makeProduct, redrawProduct, runDailyProductIfDue } from './productMaker.ts';
@@ -163,13 +163,10 @@ async function main() {
     case 'retensi':
       return void (await updateSceneRetention());
     case 'metrics':
-    case 'metrik':
-      markBusy('metrik');
-      try {
-        return void (await collectMetrics());
-      } finally {
-        markDone('metrik');
-      }
+    case 'metrik': {
+      const account = arg1 === 'journey' ? 'journey' : 'kids';
+      return runMarked(metricsMarker(account), () => collectMetrics(account));
+    }
     case 'daily-install':
     case 'harian-pasang':
       return installScheduler();
