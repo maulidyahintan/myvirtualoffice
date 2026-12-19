@@ -12,6 +12,7 @@ import {
   SHEET_TICK_COLUMNS,
   SHEET_TITLE,
   cellTick,
+  isAllTicked,
   listJourneyPosts,
   mergeTicks,
   paths,
@@ -81,6 +82,17 @@ function headerFormat(sheetId: number): sheets_v4.Schema$Request[] {
     { updateDimensionProperties: { range: { sheetId, dimension: 'COLUMNS', startIndex: FIRST_TICK_COLUMN, endIndex: ticksEnd }, properties: { pixelSize: COLUMN_WIDTHS_PX.tick }, fields: 'pixelSize' } },
     { updateDimensionProperties: { range: { sheetId, dimension: 'COLUMNS', startIndex: SHEET_ID_COLUMN, endIndex: SHEET_ID_COLUMN + 1 }, properties: { hiddenByUser: true }, fields: 'hiddenByUser' } },
   ];
+}
+
+/** Hide the rows posted everywhere and show the others again (a box cleared brings its row back). */
+function rowVisibility(rows: JourneySheetState['rows'], sheetId: number): sheets_v4.Schema$Request[] {
+  return Object.values(rows).map(({ row, ticks }) => ({
+    updateDimensionProperties: {
+      range: { sheetId, dimension: 'ROWS', startIndex: row - 1, endIndex: row },
+      properties: { hiddenByUser: isAllTicked(ticks) },
+      fields: 'hiddenByUser',
+    },
+  }));
 }
 
 /** Make the sheet with its header. */
@@ -156,6 +168,7 @@ export async function syncJourneySheet(api: SheetsApi | undefined = sheetsClient
         requests: [
           { setDataValidation: { range: range(SHEET_HEADER_ROWS, lastRow, FIRST_TICK_COLUMN, SHEET_ID_COLUMN, state.sheetId), rule: { condition: { type: 'BOOLEAN' } } } },
           { repeatCell: { range: range(SHEET_HEADER_ROWS, lastRow, FIRST_TICK_COLUMN, SHEET_ID_COLUMN, state.sheetId), cell: { userEnteredFormat: { horizontalAlignment: 'CENTER' } }, fields: 'userEnteredFormat.horizontalAlignment' } },
+          ...rowVisibility(rows, state.sheetId),
         ],
       },
     });

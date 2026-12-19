@@ -80,6 +80,9 @@ export function postsFromTicks(
 }
 
 /** Whether two tick lists are the same. */
+/** Whether every box of a row is ticked: posted everywhere, so the row is hidden to keep the list short. */
+export const isAllTicked = (ticks: readonly boolean[]) => ticks.length > 0 && ticks.every(Boolean);
+
 export const sameTicks = (a: readonly boolean[], b: readonly boolean[]) => a.length === b.length && a.every((v, i) => v === b[i]);
 
 /** Sheet cell text to a tick: Google sends TRUE/FALSE. */

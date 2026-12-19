@@ -84,4 +84,26 @@ describe('syncJourneySheet', () => {
     expect(cells.get('3:3')).toBe(true);
     expect(saved.log.at(-1)?.by).toBe('spreadsheet');
   });
+
+  it('hides a row once every box is ticked, and shows it again when one is cleared', async () => {
+    const { sheets, cells, api } = fakeSheets();
+    const allTicked = Object.fromEntries(shared.JOURNEY_PLATFORMS.map((p) => [p, { at: 'x' }]));
+    const allCarousels = Object.fromEntries(shared.JOURNEY_CAROUSEL_PLATFORMS.map((p) => [p, { at: 'x' }]));
+    savePost('selesai', '2026-12-19T11:00', { posted: allTicked, carouselPosted: allCarousels });
+    savePost('belum', '2026-12-19T16:00');
+    await syncJourneySheet(sheets, 'now');
+
+    const hidden = (call: number) => {
+      const requests = (api.batchUpdate.mock.calls[call] as unknown as [{ requestBody: { requests: { updateDimensionProperties?: { range: { dimension: string; startIndex: number }; properties: { hiddenByUser: boolean } } }[] } }])[0].requestBody.requests;
+      return requests.flatMap((r) => (r.updateDimensionProperties?.range.dimension === 'ROWS' ? [[r.updateDimensionProperties.range.startIndex + 1, r.updateDimensionProperties.properties.hiddenByUser]] : []));
+    };
+    expect(hidden(1)).toEqual([
+      [3, true],
+      [4, false],
+    ]);
+
+    cells.set('3:2', false); // a box cleared in the sheet
+    await syncJourneySheet(sheets, 'nanti');
+    expect(hidden(2)).toContainEqual([3, false]);
+  });
 });
