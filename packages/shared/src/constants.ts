@@ -211,6 +211,12 @@ export const SCENE_PROPS = [
  * it at the soil and slowly lowers it until its tip just touches the surface, as if about to dig; pot drawn with him).
  * Mamas only: pointing-at-cat (sleeves rolled up for wudhu, he sees Mochi lapping water from a dipper on the floor at
  * his right, gives a small startled hop back, leaning back a little, and points at the cat; Mochi and dipper drawn with him).
+ * Mamas only: stomping-pointing-at-cat (stands annoyed on a play carpet with toy blocks scattered around, shoulders
+ * raised and one fist on the hip, pointing down at Mochi at his right while gently stamping one foot twice, without
+ * shouting; the carpet and blocks are drawn with him).
+ * Mochi only: chasing-toy-car-and-tumbling (trots after a little red toy car gliding over the grass, tries to pat it
+ * with a front paw just as it rolls away, tumbles slowly onto its side, then gets back up shaking its head; the car is
+ * drawn with it).
  */
 export const ACTIONS = [
   'holding',
@@ -288,6 +294,8 @@ export const ACTIONS = [
   'brushing-teeth',
   'climbing-off-bed-carefully',
   'digging-pot-with-spoon',
+  'stomping-pointing-at-cat',
+  'chasing-toy-car-and-tumbling',
   'pointing-at-cat',
 ] as const;
 
