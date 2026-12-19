@@ -140,10 +140,17 @@ function subtitle(g, t, beat) {
   g.restore();
 }
 
-/** Arabic verse and its source above the picture, for verse beats. */
-export function verse(g, beat, alpha, y = 250) {
+/**
+ * The highest the verse may start: above it Instagram and TikTok lay the account name and buttons over the reel,
+ * and the verse would sit against the top edge.
+ */
+const VERSE_TOP_Y = 420;
+
+/** Arabic verse and its source above the picture, for verse beats (never higher than VERSE_TOP_Y). */
+export function verse(g, beat, alpha, y = VERSE_TOP_Y) {
   // on a carousel slide the slide writes its own verse below the drawing
   if (!beat.arabic || slideMode) return;
+  y = Math.max(y, VERSE_TOP_Y);
   g.save();
   g.globalAlpha = alpha; g.textAlign = 'center'; g.direction = 'rtl'; g.fillStyle = C.cream;
   g.shadowColor = 'rgba(16,18,38,0.6)'; g.shadowBlur = 14;
