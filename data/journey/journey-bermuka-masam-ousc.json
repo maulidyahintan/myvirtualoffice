@@ -1,8 +1,8 @@
 {
   "id": "journey-bermuka-masam-ousc",
-  "status": "failed",
+  "status": "needs_review",
   "created": "2026-12-18T13:21:45.948Z",
-  "updated": "2026-12-18T14:27:46.040Z",
+  "updated": "2026-12-19T10:12:17.033Z",
   "idea": {
     "theme": "bermuka masam",
     "feeling": "terkadang kita suka bilang, ohh maaf saya ga bisa muka dua. padahal dalam…",
@@ -60,9 +60,49 @@
       "time": "2026-12-18T14:27:46.039Z",
       "by": "journey-caption",
       "message": "Caption ditulis: 9 dari 9 (kata kunci: cara bersikap baik pada orang yang tidak disukai)"
+    },
+    {
+      "time": "2026-12-19T09:32:02.102Z",
+      "by": "pemilik",
+      "message": "Dilanjutkan dari langkah terakhir"
+    },
+    {
+      "time": "2026-12-19T09:32:02.850Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-19T09:32:21.200Z",
+      "by": "pengisi-suara",
+      "message": "7 beat sudah bersuara"
+    },
+    {
+      "time": "2026-12-19T09:32:21.201Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-19T09:35:17.797Z",
+      "by": "animator",
+      "message": "Animasi doodle 7 adegan ditulis (percobaan ke-1)"
+    },
+    {
+      "time": "2026-12-19T09:35:35.727Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-19T10:11:53.102Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-19T10:12:17.033Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
     }
   ],
-  "note": "Suara berhenti di beat 6: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±18 jam 2 menit lagi)",
+  "note": "Reel & carousel siap ditonton",
   "script": {
     "title": "Bermuka Masam: Tetap Baik pada Orang yang Tak Disukai Bukan Muka Dua (QS. Fushshilat: 34)",
     "beats": [
@@ -266,8 +306,8 @@
     "suara-3-mxt1y5wg.wav",
     "suara-4-mxt1yqc5.wav",
     "suara-5-mxt1z9nh.wav",
-    null,
-    null
+    "suara-6-mxu7xk63.wav",
+    "suara-7-mxu7xoi7.wav"
   ],
   "audioSeconds": [
     4.850958333333334,
@@ -275,8 +315,8 @@
     15.690958333333333,
     12.450958333333332,
     6.5709583333333335,
-    null,
-    null
+    11.690958333333333,
+    6.490958333333333
   ],
   "voiceModel": "gemini-2.5-flash-preview-tts",
   "carouselCaptions": {
@@ -322,5 +362,21 @@
         "senyumsedekah"
       ]
     }
+  },
+  "animationKey": "1735885c",
+  "files": {
+    "reel": "reel.mp4",
+    "slides": [
+      "slide-01.jpg",
+      "slide-02.jpg",
+      "slide-03.jpg",
+      "slide-04.jpg",
+      "slide-05.jpg",
+      "slide-06.jpg",
+      "slide-07.jpg",
+      "slide-08.jpg",
+      "slide-09.jpg"
+    ],
+    "carouselZip": "carousel.zip"
   }
 }
