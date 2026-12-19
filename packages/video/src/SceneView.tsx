@@ -728,15 +728,16 @@ export const SceneView: React.FC<{
       : undefined;
   const mochiStartledOnBed = aksiMochi === 'startled' && mochiOnBed ? mochiOnBed : undefined;
   // Mochi curled up at the foot of the bed, covering its head with its paws
-  const mochiCoveringOnBed = aksiMochi === 'covering-head-with-paws' ? (mochiOnBed ?? bedFoot) : undefined;
+  // Mamas ducking under the desk: the desk picture draws Mother and Mochi under it with him
+  const underDesk = data.actions?.some((a) => a.character === 'mamas' && a.action === 'ducking-under-desk') ?? false;
+  // ...where Mochi covers its head too, so it is not drawn on the bed as well
+  const mochiCoveringOnBed = aksiMochi === 'covering-head-with-paws' && !underDesk ? (mochiOnBed ?? bedFoot) : undefined;
   const dikelilingi = aksiMochi === 'circling' ? (['mamas', 'mother'] as const).find((id) => data.characters.includes(id)) : undefined;
   // touching characters: a child on the bed, Mochi carried or walking up to someone, Mother hugging a child
   const staging = isDoa ? {} : stageInteractions(aktif, { hasBed: Boolean(bedFoot) });
   const bedSeat = staging.sitterOnBed && bedFoot ? { x: bedFoot.x + BED_SEAT_OFFSET.x, y: bedFoot.y + BED_SEAT_OFFSET.y } : undefined;
   const mochiLepas = Boolean(kasur || dikelilingi || mochiStartledOnBed || mochiCoveringOnBed || mochiLeavesRow(staging));
   // abaikan id karakter lama yang sudah tidak ada (misal dari episode sebelum konsep berubah)
-  // Mamas ducking under the desk: the desk picture draws Mother and Mochi under it with him
-  const underDesk = data.actions?.some((a) => a.character === 'mamas' && a.action === 'ducking-under-desk') ?? false;
   const urut = isDoa
     ? []
     : data.characters.filter(
