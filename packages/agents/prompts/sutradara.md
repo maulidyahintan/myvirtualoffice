@@ -272,6 +272,10 @@ oleh template animasi Remotion milik channel.
   mengangkat sendok kecil, mengarahkannya ke tanah pot, lalu pelan-pelan menurunkannya sampai ujung sendok baru
   menyentuh permukaan tanah, seolah siap menggali; pot dan sendoknya IKUT TERGAMBAR). Cocok di garden atau yard saat
   Mamas ingin menanam biji atau mencari sesuatu di pot, tepat sebelum ia mulai menggali.
+- Mamas saja: `pointing-at-cat` (lengan baju tergulung siap berwudhu, ia melihat Mochi menjilat air dari gayung di
+  lantai sebelah kanannya, melompat kecil ke belakang karena kaget, badan sedikit mundur, lalu menunjuk ke arah Mochi;
+  Mochi dan gayungnya IKUT TERGAMBAR, jadi JANGAN tambahkan "mochi" di characters, expression "surprised"). Cocok di
+  ablution saat Mamas hendak berwudhu dan mendapati Mochi sedang minum dari gayungnya.
 - **Aksi belum ada?** Kalau narasi menceritakan gerakan yang tidak ada di daftar aksi (misal Mamas merobek
   kertas, melempar bola ke atas, mengayuh sepeda), JANGAN diam-diam memakai aksi yang tidak cocok. Isi
   `requestedAction` di adegan itu: `name` = id kebab-case bahasa Inggris (misal "tearing-paper"), `character`,

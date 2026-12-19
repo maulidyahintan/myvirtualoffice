@@ -88,6 +88,11 @@ import { SoilPot, Spoon } from './SpoonAndPot';
 
 import { climbLook, climbTransform, climbingArms } from './climbingOffBed';
 import { BedEdge, TrailingBlanket } from './BedEdge';
+import { ROLLED_SLEEVE_PX, bodyShift, bodyTransform as catStartleTransform, pointingAtCatArms, surprisedLook } from './pointingAtCat';
+import { CatAtDipper } from './CatAtDipper';
+
+/** The usual short sleeve of the shirt over the upper arm (rig px). */
+const SLEEVE_PX = 36;
 
 /** Without a known start the toys are already in the closed box and he stands satisfied. */
 const TOYS_PUT_AWAY = Number.POSITIVE_INFINITY;
@@ -368,6 +373,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return beePointingArms(r.actionFrames ?? BEE_CIRCLING, f);
     case 'pointing-at-sky':
       return pointingArms(r.actionFrames ?? f, f);
+    case 'pointing-at-cat':
+      return pointingAtCatArms(r.actionFrames ?? f, f);
     case 'waving-goodbye':
       return wavingArms(r.actionFrames ?? f);
     case 'knocking-door':
@@ -667,6 +674,16 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     gazeX = dig.gazeX;
     gazeDown = dig.gazeY;
   }
+  // seeing Mochi lap from the dipper: a soft startled hop back, leaning back, the eyes on the cat
+  const catFrames = r.action === 'pointing-at-cat' ? (r.actionFrames ?? f) : null;
+  if (catFrames !== null) {
+    const look = surprisedLook(catFrames);
+    bodyTransform = catStartleTransform(bodyShift(catFrames, f));
+    miring += look.headTiltDeg;
+    turun -= look.headLiftPx;
+    gazeX = look.gazeX;
+    gazeDown = look.gazeY;
+  }
   const stampPx = sulk ? stampLiftPx(sulkFrames) : 0;
   const puff = sulk ? stampPuff(sulkFrames) : null;
   const shoulderDrop = (sulk?.shoulderDropPx ?? 0) - (dipperFrames === null ? 0 : shoulderRaisePx(dipperFrames)) - (yawnFrames === null ? 0 : yawnShoulderLiftPx(yawnFrames)) + (relief?.shoulderDropPx ?? 0);
@@ -714,7 +731,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       warnaBawah={k.kulit}
       warnaTangan={k.kulit}
       garis={k.garis}
-      lenganBaju={{ panjang: 36, warna: k.lengan, garis: k.bajuGaris }}
+      lenganBaju={catFrames === null ? { panjang: SLEEVE_PX, warna: k.lengan, garis: k.bajuGaris } : { panjang: ROLLED_SLEEVE_PX, warna: k.lengan, garis: k.bajuGaris, gulungan: k.bajuGelap }}
       pegang={kanan ? frontHandArt : backHandArt}
     />
   );
@@ -881,7 +898,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {tidyFrames === null ? null : <ToyBoxFront elapsed={tidyFrames} />}
       {catchFrames === null ? null : <CaughtCake elapsed={catchFrames} />}
       {catchFrames === null ? null : <ReliefPuff elapsed={catchFrames} />}
-      {pointingBee ? <BeePointingFinger pose={pose.kanan} skin={k.kulit} outline={k.garis} /> : null}
+      {pointingBee || catFrames !== null ? <BeePointingFinger pose={pose.kanan} skin={k.kulit} outline={k.garis} /> : null}
 
       {/* mushaf terbuka di depan dada, dipegang kedua tangan */}
       {r.action === 'reading-quran' ? (
@@ -905,6 +922,14 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       <g>
         {body}
         <BeeFlower f={f} elapsed={beeElapsed} />
+      </g>
+    );
+  }
+  if (catFrames !== null) {
+    return (
+      <g>
+        {body}
+        <CatAtDipper f={f} elapsed={catFrames} />
       </g>
     );
   }
