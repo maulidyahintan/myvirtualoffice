@@ -1,7 +1,7 @@
 {
   "id": "aduh-lutut-mamas-berdarah-tangan-taruh-d-f2c5",
   "created": "2026-12-17T00:26:08.538Z",
-  "modified": "2026-12-18T06:52:11.217Z",
+  "modified": "2026-12-18T14:07:11.081Z",
   "status": "needs_audio",
   "idea": {
     "title": "Aduh, Lutut Mamas Berdarah! Tangan Taruh di Sini, Baca Bismillah",
@@ -103,6 +103,31 @@
       "time": "2026-12-18T06:52:11.217Z",
       "by": "orchestrator",
       "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-18T14:06:09.809Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-18T14:06:10.500Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 3 adegan dengan suara AI gratis (adegan 3 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-18T14:07:05.631Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/3)"
+    },
+    {
+      "time": "2026-12-18T14:07:11.077Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/3)"
+    },
+    {
+      "time": "2026-12-18T14:07:11.081Z",
+      "by": "pengisi-suara",
+      "message": "2 adegan diisi suara AI · berhenti: Episode ini sudah memakai suara model utama, dan jatahnya habis hari ini; supaya suaranya tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±17 jam 53 menit lagi) · rekam sendiri adegan 3, 4"
     }
   ],
   "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
@@ -348,5 +373,28 @@
       "shorts islami anak"
     ],
     "thumbnailText": "Doa Saat Sakit"
-  }
+  },
+  "audioPerScene": [
+    "audio/aduh-lutut-mamas-berdarah-tangan-taruh-d-f2c5-adegan-1-ai-mxt2b5b1.wav",
+    "audio/aduh-lutut-mamas-berdarah-tangan-taruh-d-f2c5-adegan-2-ai-mxt2b9ic.wav",
+    null,
+    null
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    false,
+    false
+  ],
+  "aiVoiceModels": {
+    "audio/aduh-lutut-mamas-berdarah-tangan-taruh-d-f2c5-adegan-1-ai-mxt2b5b1.wav": "gemini-3.1-flash-tts-preview",
+    "audio/aduh-lutut-mamas-berdarah-tangan-taruh-d-f2c5-adegan-2-ai-mxt2b9ic.wav": "gemini-3.1-flash-tts-preview"
+  },
+  "recordingMode": "per-scene"
 }

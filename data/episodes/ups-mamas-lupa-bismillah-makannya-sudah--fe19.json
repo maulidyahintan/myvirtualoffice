@@ -1,0 +1,28 @@
+{
+  "id": "ups-mamas-lupa-bismillah-makannya-sudah--fe19",
+  "created": "2026-12-19T00:54:12.369Z",
+  "modified": "2026-12-19T00:54:12.369Z",
+  "status": "idea",
+  "idea": {
+    "title": "Ups! Mamas Lupa Bismillah, Makannya Sudah Separuh!",
+    "series": "doa-harian",
+    "age": "1-3",
+    "moralMessage": "Kalau lupa membaca Bismillah sebelum makan, jangan sedih. Ucapkan 'Bismillahi awwalahu wa akhirahu' saat ingat, lalu lanjutkan makan dengan tangan kanan.",
+    "format": "short",
+    "reason": "Doa makan belum ada di daftar episode. Pedoman melarang doa tanpa cerita ('Doa Memakai Baju' 21%, 'Pakai Baju Sendiri' 62% pergi di adegan 2). Karena itu doa dibungkus dengan kejadian lupa yang dialami semua balita. Data retensi: pembuka berupa kejadian dan emosi Mamas ('Hujan Deras Sekali!') hanya kehilangan 5% di adegan 1. Lafaz doa dibacakan setelah masalahnya jelas, karena Shorts yang dibuka dengan lafaz Arab kehilangan 69–94%.",
+    "references": [
+      "HR. Abu Dawud no. 3767 dan at-Tirmidzi no. 1858 (shahih): jika lupa menyebut nama Allah di awal makan, ucapkan 'Bismillahi awwalahu wa akhirahu'",
+      "HR. al-Bukhari no. 5376 dan Muslim no. 2022: 'Sebutlah nama Allah, makanlah dengan tangan kananmu, dan makanlah yang dekat denganmu'",
+      "retensi_per_adegan: 'Hujan Deras Sekali!' 5% pergi di adegan 1 vs 'Jawab Iya, Bu' 94% pergi saat arti dibacakan"
+    ],
+    "hook": "Ups! Sudah makan separuh, Mamas lupa Bismillah!"
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-12-19T00:54:12.369Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    }
+  ]
+}

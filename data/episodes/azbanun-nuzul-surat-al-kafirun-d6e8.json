@@ -1,7 +1,7 @@
 {
   "id": "azbanun-nuzul-surat-al-kafirun-d6e8",
   "created": "2026-12-18T07:00:53.125Z",
-  "modified": "2026-12-18T07:11:29.446Z",
+  "modified": "2026-12-18T14:07:10.516Z",
   "status": "needs_audio",
   "idea": {
     "title": "azbanun nuzul surat al kafirun",
@@ -163,6 +163,31 @@
       "time": "2026-12-18T07:11:29.446Z",
       "by": "orchestrator",
       "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-18T14:05:54.772Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-18T14:05:55.501Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 15 adegan dengan suara AI gratis (adegan 11 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-18T14:06:01.422Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/15)"
+    },
+    {
+      "time": "2026-12-18T14:07:10.436Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/15)"
+    },
+    {
+      "time": "2026-12-18T14:07:10.516Z",
+      "by": "pengisi-suara",
+      "message": "2 adegan diisi suara AI · berhenti: Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±17 jam 53 menit lagi) · rekam sendiri adegan 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16"
     }
   ],
   "twin": "azbanun-nuzul-surat-al-kafirun-7dd5",
@@ -885,5 +910,64 @@
       "al mumtahanah ayat 8"
     ],
     "thumbnailText": "Untukmu Agamamu, Untukku Agamaku"
-  }
+  },
+  "audioPerScene": [
+    "audio/azbanun-nuzul-surat-al-kafirun-d6e8-adegan-1-ai-mxt29rrg.wav",
+    "audio/azbanun-nuzul-surat-al-kafirun-d6e8-adegan-2-ai-mxt2b90i.wav",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "aiVoiceModels": {
+    "audio/azbanun-nuzul-surat-al-kafirun-d6e8-adegan-1-ai-mxt29rrg.wav": "gemini-3.1-flash-tts-preview",
+    "audio/azbanun-nuzul-surat-al-kafirun-d6e8-adegan-2-ai-mxt2b90i.wav": "gemini-3.1-flash-tts-preview"
+  },
+  "recordingMode": "per-scene"
 }

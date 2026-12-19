@@ -1,7 +1,7 @@
 {
   "id": "menara-balok-roboh-gara-gara-mochi-mamas-27db",
   "created": "2026-12-16T04:52:29.397Z",
-  "modified": "2026-12-17T09:42:44.653Z",
+  "modified": "2026-12-18T14:09:09.531Z",
   "status": "needs_audio",
   "idea": {
     "title": "Menara Balok Roboh Gara-Gara Mochi! Mamas Bilang \"Qaddarallah\"",
@@ -47,6 +47,31 @@
       "time": "2026-12-17T09:42:44.653Z",
       "by": "pengisi-suara",
       "message": "0 adegan diisi suara AI · berhenti: Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±22 jam 17 menit lagi) · rekam sendiri adegan 2, 3, 5, 6"
+    },
+    {
+      "time": "2026-12-18T14:08:40.752Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-18T14:08:43.907Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 4 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-18T14:08:53.865Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (1/4)"
+    },
+    {
+      "time": "2026-12-18T14:09:09.410Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (2/4)"
+    },
+    {
+      "time": "2026-12-18T14:09:09.531Z",
+      "by": "pengisi-suara",
+      "message": "2 adegan diisi suara AI · berhenti: Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±17 jam 51 menit lagi) · rekam sendiri adegan 5, 6"
     }
   ],
   "script": {
@@ -343,8 +368,8 @@
   "recordingMode": "per-scene",
   "audioPerScene": [
     "audio/menara-balok-roboh-gara-gara-mochi-mamas-27db-adegan-1-ai-mxpqs8sf.wav",
-    null,
-    null,
+    "audio/menara-balok-roboh-gara-gara-mochi-mamas-27db-adegan-2-ai-mxt2dgtj.wav",
+    "audio/menara-balok-roboh-gara-gara-mochi-mamas-27db-adegan-3-ai-mxt2dstc.wav",
     "audio/menara-balok-roboh-gara-gara-mochi-mamas-27db-adegan-4-mxpvi14c.mp3",
     null,
     null
@@ -359,14 +384,16 @@
   ],
   "aiVoiceScenes": [
     true,
-    false,
-    false,
+    true,
+    true,
     false,
     false,
     false
   ],
   "aiVoiceModels": {
-    "audio/menara-balok-roboh-gara-gara-mochi-mamas-27db-adegan-1-ai-mxpqs8sf.wav": "gemini-2.5-flash-preview-tts"
+    "audio/menara-balok-roboh-gara-gara-mochi-mamas-27db-adegan-1-ai-mxpqs8sf.wav": "gemini-2.5-flash-preview-tts",
+    "audio/menara-balok-roboh-gara-gara-mochi-mamas-27db-adegan-2-ai-mxt2dgtj.wav": "gemini-2.5-flash-preview-tts",
+    "audio/menara-balok-roboh-gara-gara-mochi-mamas-27db-adegan-3-ai-mxt2dstc.wav": "gemini-2.5-flash-preview-tts"
   },
   "statusNote": "Dipulihkan setelah perubahan tidak sengaja dibuang"
 }

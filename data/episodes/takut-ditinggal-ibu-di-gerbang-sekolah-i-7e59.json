@@ -1,7 +1,7 @@
 {
   "id": "takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59",
   "created": "2026-12-16T04:52:29.397Z",
-  "modified": "2026-12-18T06:38:05.535Z",
+  "modified": "2026-12-18T14:10:14.324Z",
   "status": "needs_audio",
   "idea": {
     "title": "Takut Ditinggal Ibu di Gerbang Sekolah! Ibu Titipkan Mamas kepada Allah",
@@ -58,6 +58,26 @@
       "time": "2026-12-18T06:38:05.535Z",
       "by": "pemilik",
       "message": "Narasi adegan 3 diubah; rekamannya perlu direkam ulang"
+    },
+    {
+      "time": "2026-12-18T14:08:34.406Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-18T14:08:38.590Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 3 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-18T14:10:14.320Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/3)"
+    },
+    {
+      "time": "2026-12-18T14:10:14.324Z",
+      "by": "pengisi-suara",
+      "message": "1 adegan diisi suara AI · berhenti: Episode ini sudah memakai suara model cadangan, dan jatahnya habis hari ini; supaya suaranya tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±17 jam 50 menit lagi) · rekam sendiri adegan 2, 3"
     }
   ],
   "script": {
@@ -267,7 +287,7 @@
   },
   "recordingMode": "per-scene",
   "audioPerScene": [
-    null,
+    "audio/takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59-adegan-1-ai-mxt2f6wf.wav",
     null,
     null
   ],
@@ -277,13 +297,14 @@
     null
   ],
   "aiVoiceScenes": [
-    false,
+    true,
     false,
     false
   ],
   "aiVoiceModels": {
     "audio/takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59-adegan-1-ai-mxpqlje1.wav": "gemini-2.5-flash-preview-tts",
-    "audio/takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59-adegan-4-ai-mxpqm5z1.wav": "gemini-2.5-flash-preview-tts"
+    "audio/takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59-adegan-4-ai-mxpqm5z1.wav": "gemini-2.5-flash-preview-tts",
+    "audio/takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59-adegan-1-ai-mxt2f6wf.wav": "gemini-2.5-flash-preview-tts"
   },
   "statusNote": "Dipulihkan setelah perubahan tidak sengaja dibuang"
 }

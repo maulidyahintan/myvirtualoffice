@@ -1,0 +1,37 @@
+{
+  "id": "dua-ayat-sebelum-tidur-yang-cukup-bagimu-c83f",
+  "created": "2026-12-19T00:54:12.369Z",
+  "modified": "2026-12-19T00:54:12.369Z",
+  "status": "idea",
+  "idea": {
+    "title": "Dua Ayat Sebelum Tidur yang Cukup Bagimu | Akhir Al-Baqarah 285–286",
+    "series": "hafalan",
+    "age": "1-10",
+    "moralMessage": "Sebelum tidur, kita serahkan diri kepada Allah. Allah tidak membebani kita melebihi kemampuan kita (QS. Al-Baqarah: 286).",
+    "format": "short",
+    "reason": "Ayat Kursi sebelum tidur dan seri tidur adalah tema terkuat channel ('Takut Gelap' 53% bertahan sampai akhir). Akhir Al-Baqarah belum pernah dibuat. Keutamaannya muttafaq 'alaih, jadi hook keutamaannya jujur. Arti ayat 286 ('Allah tidak membebani di luar kemampuan') menyentuh orang tua. Catatan durasi: jika render lebih dari 58 detik, pecah menjadi 285 dan 286.",
+    "references": [
+      "HR. al-Bukhari no. 5009 dan Muslim no. 807: 'Siapa membaca dua ayat terakhir surat Al-Baqarah pada malam hari, keduanya mencukupinya'",
+      "Episode kita: Hafalan Surat Al-Baqarah (ayat 255–255), sudah terjadwal",
+      "Episode kita: Mati Lampu Malam-Malam! Mamas Takut, Ibu Ajak Baca Ayat Kursi"
+    ],
+    "type": "memorization",
+    "hook": "Dua ayat ini dibaca malam, cukup bagimu kata Rasulullah ﷺ",
+    "memorization": {
+      "surah": 2,
+      "surahName": "Al-Baqarah",
+      "verseFrom": 285,
+      "verseTo": 286,
+      "repetitions": 1,
+      "basmalah": false
+    }
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-12-19T00:54:12.369Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    }
+  ]
+}
