@@ -5,6 +5,7 @@
 import { alignChunks, type SpeechPause } from './speechAlignment.ts';
 import { wordWeight } from './sceneTimeline.ts';
 import { isUsageLimit } from './agentErrors.ts';
+import { hadithGradeProblems, quranProblems } from './dalil.ts';
 
 export const JOURNEY_HANDLE = '@tasnie.journey';
 
@@ -528,6 +529,8 @@ export function journeyScriptProblems(script: JourneyScript): string[] {
     if (beat.arabic && /[؀-ۿ]/.test(beat.narration)) problems.push(`Narasi beat ${i + 1} tidak boleh berisi huruf Arab (suara AI hanya membaca maknanya)`);
   });
   if (!script.evidences.length) problems.push('Wajib ada minimal satu dalil dengan sumber');
+  const sources = [...script.evidences.map((e) => e.source), ...beats.map((b) => b.source)];
+  problems.push(...quranProblems(sources), ...hadithGradeProblems(sources));
   if (script.slides.length < JOURNEY_SLIDES.min || script.slides.length > JOURNEY_SLIDES.max) {
     problems.push(`Carousel harus ${JOURNEY_SLIDES.min}–${JOURNEY_SLIDES.max} slide (sekarang ${script.slides.length})`);
   }

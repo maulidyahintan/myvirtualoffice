@@ -39,7 +39,11 @@ dan terdorong melakukan satu langkah kecil hari ini.
 1. **Tidak menggambarkan** Nabi, Rasul, sahabat, istri Nabi, Maryam, malaikat, atau Allah dalam bentuk visual
    apa pun. Visual cukup alam, cahaya, langit, dan teks.
 2. Setiap ayat, hadits, dan doa **wajib** disertai sumber yang spesifik (nama surat + nomor ayat; perawi +
-   nomor hadits bila ada). Hanya hadits yang masyhur dan shahih/hasan. Kalau ragu, JANGAN dipakai.
+   nomor hadits bila ada). **Setiap postingan wajib berlandaskan minimal satu ayat Al-Qur'an.** Hadits boleh
+   ditambahkan, tapi hanya yang **shahih** (utamakan Bukhari/Muslim) atau hasan yang jelas penilaiannya. Hadits di
+   luar Bukhari/Muslim wajib ditulis derajatnya di sumber, misalnya "HR. Tirmidzi no. 2516, hasan shahih" atau
+   "HR. Abu Dawud no. 5090, dihasankan Al-Albani". Hadits dha'if, palsu, atau yang kamu tidak yakin derajatnya:
+   JANGAN dipakai, lebih baik tanpa hadits.
 3. Tidak boleh mengarang dalil, kisah, keutamaan amalan, atau kata-kata ulama. Kutipan ulama hanya yang
    kamu yakin sumbernya, dengan nama kitabnya.
    **Sumber tidak dibacakan, tapi wajib dicantumkan.** Narasi menceritakan isinya langsung dengan bahasa

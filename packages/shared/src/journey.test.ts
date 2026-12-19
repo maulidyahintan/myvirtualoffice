@@ -522,3 +522,18 @@ describe('nextJourneyVoice', () => {
     expect(journey.nextJourneyVoice([post('a', '2026-12-01', 'female'), post('b', '2026-12-02', 'female')], 'b')).toBe('male');
   });
 });
+
+describe('journeyScriptProblems on dalil', () => {
+  it('accepts the sample script, which rests on a verse', () => {
+    expect(journey.journeyScriptProblems(goodScript()).filter((p) => /Qur'an|Hadits/.test(p))).toEqual([]);
+  });
+
+  it('asks for a Quran verse and a graded hadith', () => {
+    const base = goodScript();
+    const hadith = 'HR. Abu Dawud no. 5090';
+    const script = { ...base, beats: base.beats.map((b) => ({ ...b, source: b.source && hadith })), evidences: [{ text: 'doa', source: hadith }] };
+    const problems = journey.journeyScriptProblems(script);
+    expect(problems.some((p) => p.includes("ayat Al-Qur'an"))).toBe(true);
+    expect(problems.some((p) => p.includes('HR. Abu Dawud no. 5090'))).toBe(true);
+  });
+});

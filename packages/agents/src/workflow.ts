@@ -38,6 +38,7 @@ import {
   visualStyle,
   needsHumanVoice,
   mixesArabicAndIndonesian,
+  hadithGradeProblems,
   hadithRecitedFeedback,
   scenesReadingHadith,
   fillPrayerCards,
@@ -203,6 +204,14 @@ export async function writeScript(id: string) {
       continue;
     }
     if (hadithRead.length) log(id, 'penulis')(`Scene ${hadithRead.join(', ')} masih membacakan lafaz hadits — mohon dicek pemilik channel`);
+    // only hadith known to be authentic: from Bukhari/Muslim or graded shahih/hasan beside the source
+    const ungraded = hadithGradeProblems(script.evidences.map((e) => e.source));
+    if (ungraded.length && round < cfg.maxAutoRevisions) {
+      log(id, 'penulis')(`${ungraded.length} hadits belum jelas keshahihannya — diperbaiki`);
+      feedback = `Perbaiki dalil, bagian lain naskah jangan diubah:\n- ${ungraded.join('\n- ')}`;
+      continue;
+    }
+    if (ungraded.length) log(id, 'penulis')(`Hadits belum jelas keshahihannya — mohon dicek pemilik channel: ${ungraded.join('; ')}`);
 
     setStatus(id, 'reviewing', 'reviewer', 'Memeriksa naskah');
     const review = await runAgent({
