@@ -569,8 +569,11 @@ export function beatSpans(beats: readonly Pick<JourneyBeat, 'narration'>[], seco
 
 /** Pause after each beat's voice, so one thought settles before the next appears. */
 export const JOURNEY_BREATH_SECONDS = 0.6;
-/** The last frame (handle and call to action) stays on screen a little after the voice ends. */
-export const JOURNEY_END_HOLD_SECONDS = 1.5;
+/**
+ * Time after the last words, for the end card with the follow list (shown for its last 3 s by the doodle library),
+ * so the card only comes up once the voice has ended.
+ */
+export const JOURNEY_END_HOLD_SECONDS = 3.5;
 
 export interface ReelTimeline {
   spans: BeatSpan[];

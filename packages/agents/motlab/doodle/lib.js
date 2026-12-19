@@ -120,6 +120,8 @@ function subtitle(g, t, beat) {
     : Math.max(1, Math.ceil(words.length * clamp((t - p.start) / (p.end - p.start))));
   const enter = i === 0 ? 1 : outCubic(prog(t, p.start, p.start + 0.2));
   const size = beat.kind === 'hook' ? 58 : 48;
+  // the caller's alpha (fading out at the end card) dims every word
+  const base = g.globalAlpha;
   g.save();
   g.font = `${beat.kind === 'hook' ? 700 : 500} ${size}px Lora`;
   g.textBaseline = 'middle';
@@ -132,7 +134,7 @@ function subtitle(g, t, beat) {
     let x = (W - width) / 2;
     const y = SUBTITLE_Y + row * size * 1.32 + (1 - enter) * 18;
     for (const word of ln) {
-      g.globalAlpha = enter * (index < lit ? 1 : 0.38);
+      g.globalAlpha = base * enter * (index < lit ? 1 : 0.38);
       g.fillStyle = C.cream; g.fillText(word, x, y);
       x += g.measureText(word).width + space; index++;
     }
@@ -205,7 +207,7 @@ const SOCIAL_ROW_PX = 92, SOCIAL_NAME_OFFSET_PX = 36, SOCIAL_CARD_PAD_PX = 34, S
 /** The follow list on a soft dark card: per line the platforms (small gold capitals) over the account name. */
 function socials(g, alpha, top, scale = 1) {
   if (!SOCIALS.length || alpha <= 0) return;
-  const height = (SOCIAL_CARD_PAD_PX * 2 + SOCIAL_ROW_PX * SOCIALS.length - (SOCIAL_ROW_PX - SOCIAL_NAME_OFFSET_PX - 24)) * scale;
+  const height = socialsHeight(scale);
   const width = SOCIAL_CARD_WIDTH_PX * scale;
   g.save();
   g.globalAlpha *= alpha;
@@ -249,6 +251,22 @@ function hookTitle(g, t, beat) {
   g.restore();
 }
 
+/**
+ * The end card: once the closing words are said the picture and subtitle fade and the follow list comes up large
+ * in the middle of the screen, where no platform lays its caption or buttons over the reel. It fills the reel's
+ * last seconds (the shared JOURNEY_END_HOLD_SECONDS keeps that much after the voice).
+ */
+const END_CARD = { seconds: 3, fadeSeconds: 0.5, scale: 1.45 };
+
+/** The follow list's height at `scale` (px). */
+const socialsHeight = (scale) => (SOCIAL_CARD_PAD_PX * 2 + SOCIAL_ROW_PX * SOCIALS.length - (SOCIAL_ROW_PX - SOCIAL_NAME_OFFSET_PX - 24)) * scale;
+
+/** How far the end card has come in at `t` of the last beat, 0 (not yet) .. 1 (fully shown). */
+function endCardShown(t, beat) {
+  const start = beat.total - END_CARD.seconds;
+  return outCubic(prog(t, start, start + END_CARD.fadeSeconds));
+}
+
 /** The hook's picture starts this far in, so the first frame already shows it half drawn instead of an empty sky. */
 const HOOK_HEAD_START_SECONDS = 0.8;
 
@@ -268,14 +286,16 @@ export function run(index, draw) {
     sky(g, global / VIDEO_TOTAL, global);
     const isHook = index === 0 && beat.kind === 'hook';
     const fadeIn = isHook ? 1 : outCubic(prog(t, 0, 0.35));
-    const fadeOut = index === BEATS.length - 1 ? 1 : 1 - prog(t, beat.total - 0.3, beat.total);
+    const isLast = index === BEATS.length - 1;
+    const endCard = isLast && beat.kind === 'cta' ? endCardShown(t, beat) : 0;
+    const fadeOut = isLast ? 1 - endCard : 1 - prog(t, beat.total - 0.3, beat.total);
     g.save(); g.globalAlpha = fadeIn * fadeOut; draw(g, isHook ? t + HOOK_HEAD_START_SECONDS : t, beat); g.restore();
     if (isHook) hookTitle(g, t, beat);
     else sourceLabel(g, beat, fadeIn * fadeOut);
     g.save(); g.globalAlpha = fadeOut; subtitle(g, t, beat); g.restore();
     g.fillStyle = C.gold; g.globalAlpha = 0.85; g.fillRect(0, 0, (W * global) / VIDEO_TOTAL, 6); g.globalAlpha = 1;
-    if (beat.kind === 'cta') socials(g, outCubic(prog(t, 0.4, 1.2)), 1580);
-    else watermark(g, index, t);
+    if (endCard > 0) socials(g, endCard, (H - socialsHeight(END_CARD.scale)) / 2, END_CARD.scale);
+    else if (beat.kind !== 'cta') watermark(g, index, t);
     g.textAlign = 'start';
   };
   window.TOTAL = beat.total;
