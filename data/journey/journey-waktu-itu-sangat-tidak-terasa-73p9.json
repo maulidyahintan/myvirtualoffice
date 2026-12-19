@@ -1,8 +1,8 @@
 {
   "id": "journey-waktu-itu-sangat-tidak-terasa-73p9",
-  "status": "needs_script_approval",
+  "status": "failed",
   "created": "2026-12-19T00:47:48.093Z",
-  "updated": "2026-12-19T00:48:58.402Z",
+  "updated": "2026-12-19T09:55:16.726Z",
   "idea": {
     "theme": "waktu itu sangat tidak terasa",
     "feeling": "sadar ga sih klo waktu itu sangat cepat, perasaan baru kemaren kita jadi…",
@@ -30,33 +30,73 @@
       "time": "2026-12-19T00:48:58.402Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-19T09:40:37.806Z",
+      "by": "pemilik",
+      "message": "Minta revisi: ganti hooknya lebih umum dan ngena ya, sisanya uda oke semua"
+    },
+    {
+      "time": "2026-12-19T09:40:38.495Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-19T09:41:30.867Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-19T09:42:18.820Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-19T09:53:32.582Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui; mengisi suara AI"
+    },
+    {
+      "time": "2026-12-19T09:53:57.783Z",
+      "by": "journey-caption",
+      "message": "Caption ditulis: 9 dari 9 (kata kunci: waktu terasa cepat berlalu)"
+    },
+    {
+      "time": "2026-12-19T09:53:57.785Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-19T09:55:16.726Z",
+      "by": "pengisi-suara",
+      "message": "Suara berhenti di beat 6: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±22 jam 5 menit lagi)"
     }
   ],
-  "note": "Naskah siap diperiksa",
+  "note": "Suara berhenti di beat 6: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±22 jam 5 menit lagi)",
   "script": {
     "title": "Waktu Terasa Cepat: Renungan Surat Al-'Ashr",
     "beats": [
       {
         "kind": "hook",
-        "narration": "Perasaan baru kemarin kita masih anak-anak, ya? Surat pendek ini untukmu.",
-        "onScreen": "Perasaan baru kemarin kita masih anak-anak…"
+        "narration": "Sadar nggak sih, waktu cepat banget berlalu? Baru kemarin kita anak-anak. Surat pendek ini untukmu.",
+        "onScreen": "Sadar nggak, waktu kok cepat banget berlalu?"
       },
       {
         "kind": "feeling",
-        "narration": "Sekarang, sudah dewasa. Hari, bulan, tahun, lewat begitu saja. Kita sering bilang, nanti saja. Taubatnya nanti, ngajinya nanti. Padahal, setiap hari yang berlalu, jatah umur kita ikut berkurang.",
+        "narration": "Sekarang, sudah dewasa. Hari, bulan, tahun, lewat begitu saja. Wajar kalau kamu kaget. Hampir semua orang merasakannya. Kadang tanpa sadar, kita bilang, nanti saja. Taubatnya nanti, ngajinya nanti. Padahal, setiap hari yang berlalu, jatah umur kita ikut berkurang.",
         "onScreen": "Waktu tidak menunggu kita siap."
       },
       {
         "kind": "verse",
         "narration": "Allah bersumpah, demi waktu. Sungguh, manusia benar-benar dalam kerugian. Kecuali orang yang beriman, dan beramal shalih, saling menasihati untuk kebenaran, dan saling menasihati untuk kesabaran.",
-        "onScreen": "Demi waktu, manusia dalam kerugian… kecuali mereka.",
+        "onScreen": "Demi waktu, manusia rugi… kecuali yang beriman & beramal shalih.",
         "arabic": "وَالْعَصْرِ ۝ إِنَّ الْإِنْسَانَ لَفِي خُسْرٍ ۝ إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ",
         "source": "QS. Al-'Ashr: 1–3"
       },
       {
         "kind": "story",
         "narration": "Imam Syafi'i pernah berkata, seandainya manusia mau merenungkan surat ini saja, itu sudah cukup bagi mereka.",
-        "onScreen": "Satu surat pendek, cukup untuk menata hidup.",
+        "onScreen": "Imam Syafi'i: satu surat ini cukup bagi manusia.",
         "source": "Tafsir Ibnu Katsir, QS. Al-'Ashr"
       },
       {
@@ -66,8 +106,8 @@
       },
       {
         "kind": "cta",
-        "narration": "Mari kita isi sisa umur dengan yang Allah ridhai, selagi waktunya masih ada.",
-        "onScreen": "Isi sisa umur dengan yang Allah ridhai."
+        "narration": "Mari kita isi sisa umur dengan yang Allah ridhai, dan minta kepada Allah agar waktu kita diberkahi.",
+        "onScreen": "Isi sisa umur dengan yang Allah ridhai, minta Allah memberkahinya."
       }
     ],
     "evidences": [
@@ -89,7 +129,7 @@
       {
         "kind": "body",
         "title": "Tanpa terasa",
-        "body": "Hari, bulan, tahun lewat begitu saja. Kita sering bilang \"nanti saja\". Taubatnya nanti, ngajinya nanti. Padahal setiap hari yang berlalu, jatah umur kita ikut berkurang."
+        "body": "Hari, bulan, tahun lewat begitu saja. Wajar kalau kamu kaget, hampir semua orang merasakannya. Kadang tanpa sadar, kita bilang \"nanti saja\". Taubatnya nanti, ngajinya nanti. Padahal setiap hari yang berlalu, jatah umur kita ikut berkurang."
       },
       {
         "kind": "body",
@@ -121,7 +161,7 @@
       },
       {
         "kind": "cta",
-        "body": "Mari kita isi sisa umur dengan yang Allah ridhai, selagi waktunya masih ada."
+        "body": "Mari kita isi sisa umur dengan yang Allah ridhai, dan minta kepada Allah agar waktu kita diberkahi."
       }
     ],
     "caption": "Perasaan baru kemarin kita main sepulang sekolah. Sekarang sudah sibuk dengan kerjaan, tanggung jawab, dan urusan yang tidak ada habisnya. Hari terasa panjang, tapi tahun lewat begitu cepat.\n\nDan diam-diam, setiap hari yang berlalu juga berarti jatah umur kita berkurang. Kita sering menunda: nanti taubatnya, nanti ngajinya, nanti berubahnya.\n\nAllah bersumpah demi waktu dalam QS. Al-'Ashr ayat 1–3: manusia benar-benar dalam kerugian, kecuali yang beriman, beramal shalih, serta saling menasihati dalam kebenaran dan kesabaran. Imam Syafi'i sampai berkata, seandainya manusia mau merenungkan surat ini, itu sudah cukup bagi mereka (Tafsir Ibnu Katsir).\n\nTidak perlu menunggu sempurna untuk memulai. Satu kebaikan kecil hari ini sudah sangat berarti. Semoga Allah memberkahi sisa umur kita, dan mari kita serahkan langkah-langkah kita kepada Allah.",
@@ -147,16 +187,113 @@
   "review": {
     "decision": "approved",
     "shariaScore": 9,
-    "shareScore": 7,
+    "shareScore": 8,
     "notes": [
-      "Syariat aman: teks Arab dan makna QS. Al-'Ashr: 1–3 sudah benar dan sumbernya jelas. Ucapan Imam Syafi'i ('law tadabbara an-nāsu hādzihi as-sūrah lawasi'athum') memang dikutip Ibnu Katsir di tafsir surat Al-'Ashr, jadi sumbernya tepat. Narasi tidak berisi huruf Arab atau transliterasi, tidak ada visualisasi tokoh, dan tidak ada 'Dia' untuk Allah.",
-      "Beat 'story', teks layar: 'Satu surat pendek, cukup untuk menata hidup' sedikit menambah makna ucapan Imam Syafi'i. Sebaiknya lebih setia ke kutipannya, misalnya 'Satu surat ini pun sudah cukup.'",
-      "Beat 'hook': kalimat pertamanya kuat (7 kata, langsung terasa 'ini aku banget'). Tapi 'Surat pendek ini untukmu' terasa umum dan kurang memberi alasan untuk terus menonton. Saran: 'Perasaan baru kemarin kita masih anak-anak, ya? Allah bersumpah tentang ini.' atau '…Ada satu surat yang menjawabnya.'",
-      "Beat 'feeling': validasinya kurang. Narasi langsung berpindah ke 'kita sering bilang nanti saja', jadi terasa seperti teguran. Tambahkan satu kalimat sebelumnya, misalnya 'Wajar kalau kamu kaget sendiri, semua orang merasakannya.' Setelah itu baru masuk ke kebiasaan menunda.",
-      "Beat 'verse': pertimbangkan menambah satu kalimat penjelas yang sesuai tafsir masyhur, misalnya bahwa Allah menyebut empat hal agar kita tidak rugi. Isi ini sudah ada di slide 'Empat hal agar tidak rugi', jadi tinggal dibawa ke narasi supaya video dan carousel konsisten.",
-      "Durasi: total narasi sekitar 122 kata. Dengan kecepatan maksimal 1,4 kata per detik, durasinya sekitar 87 detik, sudah mepet batas 90 detik. Kalau menambah kalimat validasi, pangkas yang lain, misalnya 'Kalau belum ada, tidak apa' di beat 'step' cukup ditulis 'Belum ada? Besok masih bisa dimulai.'",
-      "Ajakan penutup sudah sesuai: lembut, mengajak kembali kepada Allah, dan tidak meminta simpan, kirim, like, atau follow. Caption juga bersih.",
-      "Suara pria cocok untuk renungan bernada tenang seperti ini. Carousel sudah lengkap dari cover sampai ajakan, dan teks layarnya bisa dibaca sekilas."
+      "Syariat aman: teks Arab QS. Al-'Ashr 1–3 benar, maknanya sesuai, sumbernya lengkap. Kutipan Imam Syafi'i memang tercantum di Tafsir Ibnu Katsir surat Al-'Ashr. Tidak ada hadits, visual terlarang, khilafiyah, maupun huruf Arab di narasi.",
+      "Opsional (beat hook): ganti penutup 'Surat pendek ini untukmu' dengan 'Ada satu surat pendek yang menjawabnya.' agar alasan untuk terus menonton lebih kuat. Teks layar bisa jadi 'Sadar nggak, waktu kok secepat ini?'",
+      "Opsional (beat feeling): tambahkan validasi umum seperti 'Orang-orang shalih pun merasa waktu begitu singkat.' Jangan mengarang kisah spesifik.",
+      "Opsional (beat cta onScreen): persingkat jadi 'Isi sisa umur dengan yang Allah ridhai.' agar terbaca sekilas.",
+      "Opsional (beat verse onScreen): ganti '&' dengan 'dan'.",
+      "Opsional (hashtag): ganti #hijrah dengan yang lebih spesifik, misalnya #muhasabah."
     ]
-  }
+  },
+  "captions": {
+    "instagram": {
+      "caption": "Kemarin rasanya masih pakai seragam sekolah. Sekarang tiba-tiba sudah dewasa, ya? 🌙\n\nKalau kamu juga merasa waktu terasa cepat berlalu, kamu tidak sendirian. Hampir semua orang kaget saat menyadarinya. Apalagi waktu sadar banyak hal yang masih kita bilang \"nanti saja\".\n\nAllah sampai bersumpah demi waktu dalam QS. Al-'Ashr: 1–3. Manusia benar-benar dalam kerugian, kecuali yang beriman, beramal shalih, saling menasihati dalam kebenaran dan kesabaran. Imam Syafi'i berkata, seandainya manusia mau merenungkan surat ini saja, itu sudah cukup bagi mereka (Tafsir Ibnu Katsir, QS. Al-'Ashr).\n\nMalam ini, sebelum tidur, coba tanya dirimu: hari ini, apa yang sudah kulakukan untuk Allah? Kalau belum ada, tidak apa. Besok masih bisa dimulai.\n\nKamu paling sering bilang \"nanti saja\" untuk hal apa? 🤍",
+      "hashtags": [
+        "suratalashr",
+        "waktucepatberlalu",
+        "muhasabahdiri",
+        "pengingatdiri",
+        "muslimah"
+      ]
+    },
+    "tiktok": {
+      "caption": "Waktu terasa cepat berlalu, baru kemarin kita masih anak-anak. Allah sampai bersumpah demi waktu di surat Al-'Ashr. Jujur, hal apa yang paling sering kamu tunda dengan \"nanti saja\"?",
+      "hashtags": [
+        "suratalashr",
+        "waktucepatberlalu",
+        "demiwaktu",
+        "renunganislam"
+      ]
+    },
+    "youtube": {
+      "caption": "Waktu terasa cepat berlalu, dan tanpa sadar kita sering menunda taubat dan kebaikan. Renungan singkat ini membahas makna surat Al-'Ashr: Allah bersumpah demi waktu, dan hanya empat golongan yang tidak rugi. Ditutup dengan satu langkah kecil sebelum tidur malam ini.\n\nSumber: QS. Al-'Ashr: 1–3; perkataan Imam Syafi'i dalam Tafsir Ibnu Katsir, QS. Al-'Ashr.",
+      "hashtags": [
+        "suratalashr",
+        "waktucepatberlalu",
+        "tafsiralquran"
+      ],
+      "title": "Waktu terasa cepat berlalu? Renungi Surat Al-'Ashr"
+    },
+    "facebook": {
+      "caption": "Rasanya baru kemarin kita main sepulang sekolah. Sekarang hari-hari diisi kerjaan, tanggung jawab, dan urusan rumah. Waktu terasa cepat berlalu, dan diam-diam jatah umur kita ikut berkurang. Sementara taubat, ngaji, dan berubah masih sering kita bilang \"nanti saja\".\n\nAllah bersumpah demi waktu dalam QS. Al-'Ashr: 1–3. Manusia benar-benar dalam kerugian, kecuali yang beriman, beramal shalih, serta saling menasihati dalam kebenaran dan kesabaran. Imam Syafi'i berkata, seandainya manusia mau merenungkan surat ini, itu sudah cukup bagi mereka (Tafsir Ibnu Katsir).\n\nSemoga Allah memberkahi sisa umur kita, dan memudahkan kita mengisinya dengan yang Allah ridhai. Aamiin 🤲",
+      "hashtags": [
+        "suratalashr",
+        "waktucepatberlalu",
+        "muhasabahdiri"
+      ]
+    }
+  },
+  "carouselCaptions": {
+    "instagram": {
+      "caption": "4 hal agar tidak rugi saat waktu terasa cepat berlalu, langsung dari surat Al-'Ashr 🌿\n\nSurat ini cuma tiga ayat, tapi Imam Syafi'i bilang merenungkannya saja sudah cukup bagi manusia (Tafsir Ibnu Katsir, QS. Al-'Ashr). Baca pelan-pelan, satu slide satu tarikan napas. Slide terakhir berisi langkah kecil yang bisa kamu mulai malam ini.\n\nDari empat hal di slide 5, mana yang paling ingin kamu kuatkan tahun depan?",
+      "hashtags": [
+        "suratalashr",
+        "waktucepatberlalu",
+        "demiwaktu",
+        "renunganislam",
+        "muslimah"
+      ]
+    },
+    "facebook": {
+      "caption": "Catatan kecil untuk diri sendiri, dan mungkin juga untukmu.\n\nWaktu terasa cepat berlalu. Hari, bulan, tahun lewat begitu saja, sementara banyak kebaikan masih kita simpan di daftar \"nanti\". Lewat QS. Al-'Ashr: 1–3, Allah bersumpah demi waktu dan mengingatkan bahwa manusia dalam kerugian, kecuali yang beriman, beramal shalih, dan saling menasihati dalam kebenaran dan kesabaran.\n\nTidak perlu menunggu sempurna untuk mulai. Satu kebaikan kecil hari ini pun berarti. Ya Allah, berkahilah sisa umur kami dan jadikan kami termasuk orang yang tidak merugi. Aamiin 🤲",
+      "hashtags": [
+        "suratalashr",
+        "waktucepatberlalu",
+        "pengingatdiri"
+      ]
+    },
+    "tiktok": {
+      "caption": "Geser sampai slide terakhir, ada langkah kecil untuk malam ini 🌙 Dari empat hal agar tidak rugi, mana yang paling berat buatmu?",
+      "hashtags": [
+        "suratalashr",
+        "waktucepatberlalu",
+        "demiwaktu",
+        "muhasabahdiri"
+      ],
+      "title": "Waktu terasa cepat berlalu? Ini pesan Surat Al-'Ashr"
+    },
+    "threads": {
+      "caption": "Kadang aku kaget sendiri. Perasaan baru kemarin masih anak-anak, sekarang waktu terasa cepat berlalu, tapi daftar \"nanti saja\" masih panjang. Kamu juga merasakannya? Hal apa yang paling lama kamu tunda?",
+      "hashtags": [
+        "suratalashr"
+      ]
+    },
+    "youtube": {
+      "caption": "Assalamu'alaikum, teman-teman 🤍 Waktu terasa cepat berlalu, ya? Di slide ini kita merenungi surat Al-'Ashr (QS. Al-'Ashr: 1–3): Allah bersumpah demi waktu, lalu menyebut empat hal agar kita tidak rugi, ditutup dengan satu pertanyaan muhasabah sebelum tidur. Hari ini, satu kebaikan kecil apa yang sudah kamu lakukan untuk Allah? Ceritakan di kolom komentar, ya.",
+      "hashtags": [
+        "suratalashr",
+        "waktucepatberlalu",
+        "muhasabahdiri"
+      ]
+    }
+  },
+  "audio": [
+    "suara-1-mxu8pmen.wav",
+    "suara-2-mxu8q1ok.wav",
+    "suara-3-mxu8qd4f.wav",
+    "suara-4-mxu8qpkn.wav",
+    "suara-5-mxu8r5t7.wav",
+    null
+  ],
+  "audioSeconds": [
+    8.130958333333334,
+    25.210958333333334,
+    18.370958333333334,
+    7.850958333333334,
+    19.570958333333333,
+    null
+  ],
+  "voiceModel": "gemini-2.5-flash-preview-tts"
 }

@@ -48,10 +48,10 @@
     "journey-ain-itu-nyata-sihir-juga-nyata-mima": {
       "row": 6,
       "ticks": [
-        false,
-        false,
         true,
-        false,
+        true,
+        true,
+        true,
         false,
         false,
         false,
