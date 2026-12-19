@@ -2,7 +2,7 @@
   "id": "journey-bermuka-masam-ousc",
   "status": "needs_review",
   "created": "2026-12-18T13:21:45.948Z",
-  "updated": "2026-12-19T10:12:17.033Z",
+  "updated": "2026-12-19T10:20:07.664Z",
   "idea": {
     "theme": "bermuka masam",
     "feeling": "terkadang kita suka bilang, ohh maaf saya ga bisa muka dua. padahal dalam…",
@@ -98,6 +98,26 @@
     },
     {
       "time": "2026-12-19T10:12:17.033Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-19T10:19:08.892Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-19T10:19:29.841Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-19T10:19:44.041Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-19T10:20:07.664Z",
       "by": "video-creator",
       "message": "Reel & carousel siap ditonton"
     }
