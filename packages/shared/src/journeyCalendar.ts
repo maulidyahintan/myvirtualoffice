@@ -30,6 +30,11 @@ export const JOURNEY_DAY_PLAN: readonly (readonly JourneyPostingTask[])[] = [
     { key: 'reel', kind: 'reel', platforms: MANUAL_REEL_PLATFORMS, time: '16:45', dayOffset: 0 },
     { key: 'carousel', kind: 'carousel', platforms: JOURNEY_CAROUSEL_PLATFORMS, time: '07:30', dayOffset: 1 },
   ],
+  // the evening slot: reels after Isya, the busiest scrolling hour; its carousel the next mid-morning
+  [
+    { key: 'reel', kind: 'reel', platforms: MANUAL_REEL_PLATFORMS, time: '21:00', dayOffset: 0 },
+    { key: 'carousel', kind: 'carousel', platforms: JOURNEY_CAROUSEL_PLATFORMS, time: '09:30', dayOffset: 1 },
+  ],
 ];
 
 /** How long each event blocks in the calendar. */
@@ -70,8 +75,8 @@ function addMinutes(local: string, minutes: number): string {
 
 /** An extra post outside the daily slots: its reels this long after it goes live on YouTube. */
 const EXTRA_REEL_DELAY_MINUTES = 30;
-/** …and its carousel the next morning, after the regular morning carousel. */
-const EXTRA_CAROUSEL_TIME = '09:30';
+/** …and its carousel the next morning, after the regular morning carousels (07:30, 09:30). */
+const EXTRA_CAROUSEL_TIME = '10:30';
 
 /** The plan of an extra post at `time`: reels half an hour after YouTube, the carousel the next morning. */
 function extraPlan(time: string): readonly JourneyPostingTask[] {

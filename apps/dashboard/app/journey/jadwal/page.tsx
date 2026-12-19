@@ -181,7 +181,7 @@ export default async function JourneySchedulePage({ searchParams }: { searchPara
           <span className="kecil muted">
             Reel yang disetujui otomatis mengisi slot kosong terdekat (reel pertama jam pertama, berikutnya jam kedua, lalu hari berikutnya) dan
             tayang di YouTube pada jam itu. Sisanya diposting manual sesuai jadwal di Google Kalender: reel pertama → reel IG · FB · TikTok
-            12.30 dan carousel di 5 platform 19.45; reel kedua → reel 16.45 dan carousel esok paginya 07.30.
+            12.30 dan carousel di 5 platform 19.45; reel kedua → reel 16.45 dan carousel esok paginya 07.30; reel ketiga → reel 21.00 dan carousel esok paginya 09.30.
           </span>
           {Array.from({ length: MAX_JOURNEY_POST_TIMES }, (_, i) => (
             <input key={i} type="time" name="jam" defaultValue={times[i] ?? ''} aria-label={`Jam tayang ${i + 1}`} />

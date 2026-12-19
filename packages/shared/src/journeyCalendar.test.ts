@@ -27,16 +27,24 @@ describe('dayPlanFor', () => {
   it('takes the plan of the slot by its order in the day', () => {
     expect(dayPlanFor('2026-12-19T11:00', TIMES)).toBe(JOURNEY_DAY_PLAN[0]);
     expect(dayPlanFor('2026-12-19T16:00', TIMES)).toBe(JOURNEY_DAY_PLAN[1]);
+    expect(dayPlanFor('2026-12-19T20:00', ['11:00', '16:00', '20:00'])).toBe(JOURNEY_DAY_PLAN[2]);
+  });
+
+  it('posts the evening slot\'s reels after Isya and its carousel the next mid-morning', () => {
+    expect(JOURNEY_DAY_PLAN[2].map((t) => [t.key, t.time, t.dayOffset])).toEqual([
+      ['reel', '21:00', 0],
+      ['carousel', '09:30', 1],
+    ]);
   });
 
   it('uses the last plan for later slots', () => {
-    expect(dayPlanFor('2026-12-19T20:00', ['11:00', '16:00', '20:00'])).toBe(JOURNEY_DAY_PLAN[1]);
+    expect(dayPlanFor('2026-12-19T21:30', ['11:00', '16:00', '20:00', '21:30'])).toBe(JOURNEY_DAY_PLAN[2]);
   });
 
   it('plans an extra post: reels half an hour after YouTube, the carousel the next morning', () => {
     expect(dayPlanFor('2026-12-19T20:00', TIMES).map((t) => [t.key, t.time, t.dayOffset])).toEqual([
       ['reel', '20:30', 0],
-      ['carousel', '09:30', 1],
+      ['carousel', '10:30', 1],
     ]);
     expect(dayPlanFor('2026-12-19T23:45', TIMES)[0]).toMatchObject({ time: '00:15', dayOffset: 1 });
   });
