@@ -2,7 +2,7 @@
   "id": "journey-pikiran-dan-omongan-orang-lain-biarin-aj-hpyr",
   "status": "ready",
   "created": "2026-12-18T08:36:16.947Z",
-  "updated": "2026-12-19T10:58:41.382Z",
+  "updated": "2026-12-19T11:04:08.936Z",
   "idea": {
     "theme": "pikiran dan omongan orang lain biarin aja",
     "feeling": "ga usah ngurusin omongan orang tentang kita, karena sebaik apapun kita pasti…",
@@ -128,6 +128,11 @@
     },
     {
       "time": "2026-12-19T10:58:41.382Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-19T11:04:08.936Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 2 acara"
     }
@@ -411,7 +416,7 @@
       "reel": "g0ll88to8tmt32vqda6tife1ug",
       "carousel": "3pskaj5v941tvcvkp45fercds4"
     },
-    "syncedAt": "2026-12-19T10:58:41.382Z"
+    "syncedAt": "2026-12-19T11:04:08.936Z"
   },
   "note": "Reel & carousel dirender ulang; status tetap"
 }

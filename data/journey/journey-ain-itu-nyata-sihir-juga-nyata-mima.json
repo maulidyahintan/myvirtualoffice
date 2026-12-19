@@ -2,7 +2,7 @@
   "id": "journey-ain-itu-nyata-sihir-juga-nyata-mima",
   "status": "ready",
   "created": "2026-12-17T09:20:19.906Z",
-  "updated": "2026-12-19T10:54:08.714Z",
+  "updated": "2026-12-19T11:03:51.042Z",
   "idea": {
     "theme": "ain itu nyata, sihir juga nyata",
     "feeling": "tau ga ? tidak semua orang berbahagia dengan kebahagiaan kita, begitu juga…",
@@ -160,6 +160,11 @@
       "time": "2026-12-19T10:54:08.714Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 1 acara"
+    },
+    {
+      "time": "2026-12-19T11:03:51.042Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
     }
   ],
   "script": {
@@ -438,9 +443,10 @@
   },
   "calendar": {
     "events": {
+      "reel": "gkh6p73l4rnk8bj5l8k23o5994",
       "carousel": "lqnu9d5r22mmo47emdvifcv66s"
     },
-    "syncedAt": "2026-12-19T10:54:08.714Z"
+    "syncedAt": "2026-12-19T11:03:51.042Z"
   },
   "carouselPosted": {},
   "note": "Reel & carousel dirender ulang; status tetap"

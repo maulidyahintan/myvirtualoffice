@@ -2,7 +2,7 @@
   "id": "journey-jangan-suka-jadi-kompor-m7w4",
   "status": "ready",
   "created": "2026-12-18T08:11:47.188Z",
-  "updated": "2026-12-19T10:58:45.998Z",
+  "updated": "2026-12-19T11:03:55.142Z",
   "idea": {
     "theme": "jangan suka jadi kompor",
     "feeling": "kadang kita suka kebawa suasana, ketika ada orang punya masalah, kita ikut…",
@@ -135,6 +135,11 @@
       "time": "2026-12-19T10:58:45.998Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 1 acara"
+    },
+    {
+      "time": "2026-12-19T11:03:55.142Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
     }
   ],
   "script": {
@@ -431,9 +436,10 @@
   },
   "calendar": {
     "events": {
+      "reel": "5jsqrm4ghkscj50an16geieqos",
       "carousel": "462anlkndb2k454rhjek4jbadk"
     },
-    "syncedAt": "2026-12-19T10:58:45.998Z"
+    "syncedAt": "2026-12-19T11:03:55.142Z"
   },
   "carouselPosted": {},
   "note": "Reel & carousel dirender ulang; status tetap"
