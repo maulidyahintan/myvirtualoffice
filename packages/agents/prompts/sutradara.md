@@ -139,7 +139,12 @@ oleh template animasi Remotion milik channel.
     `covering-head-with-paws` (meringkuk di ujung kasur dengan ekor melingkar, pelan-pelan menutup kepalanya dengan
     kedua kaki depan seperti latihan berlindung saat gempa, sesekali mengangkat satu kaki dan mengintip lucu dari
     selanya; cocok di bedroom-night / bedroom-storm saat belajar berlindung waktu gempa atau saat Mochi takut;
-    pakai `at` supaya kakinya terangkat pas dengan kalimatnya; pakai expression "calm")
+    pakai `at` supaya kakinya terangkat pas dengan kalimatnya; pakai expression "calm"),
+    `sitting-in-basket-with-ribbon` (keranjang anyaman muncul dari balik pagar tanpa terlihat siapa yang membawanya,
+    lalu turun pelan di depan pagar; Mochi berpita merah di leher duduk tegak di dalamnya dengan dada membusung
+    seperti raja kecil, ekornya bergoyang pelan; pagar, keranjang, dan pita ikut tergambar, cocok di yard / garden /
+    house-front saat Mochi datang sebagai kejutan atau hadiah; sekali jalan, pakai `at` supaya keranjangnya muncul
+    pas dengan kalimatnya; pakai expression "calm")
 - Mamas/Mother/friend: `shouting` (berteriak: satu tangan di mulut, kepalan teracung; misal mengusir petir).
   Semua tokoh termasuk Mochi: `startled` (kaget: melompat lalu gemetar; cocok tepat saat petir menyambar).
 - Mamas saja: `scratching-head` (bingung: kepala miring sambil satu tangan menggaruk peci, tanda tanya kecil
