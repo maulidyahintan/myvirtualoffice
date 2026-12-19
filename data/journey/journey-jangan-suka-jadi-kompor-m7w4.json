@@ -2,7 +2,7 @@
   "id": "journey-jangan-suka-jadi-kompor-m7w4",
   "status": "ready",
   "created": "2026-12-18T08:11:47.188Z",
-  "updated": "2026-12-18T14:34:17.291Z",
+  "updated": "2026-12-19T10:49:27.770Z",
   "idea": {
     "theme": "jangan suka jadi kompor",
     "feeling": "kadang kita suka kebawa suasana, ketika ada orang punya masalah, kita ikut…",
@@ -100,6 +100,36 @@
       "time": "2026-12-18T14:34:17.291Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-19T10:41:13.994Z",
+      "by": "spreadsheet",
+      "message": "Centang diperbarui dari Google Spreadsheet"
+    },
+    {
+      "time": "2026-12-19T10:45:40.556Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-19T10:46:04.792Z",
+      "by": "video-creator",
+      "message": "Reel & carousel dirender ulang; status tetap"
+    },
+    {
+      "time": "2026-12-19T10:47:11.398Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-19T10:47:12.293Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-19T10:49:26.896Z",
+      "by": "spreadsheet",
+      "message": "Centang diperbarui dari Google Spreadsheet"
     }
   ],
   "script": {
@@ -319,15 +349,24 @@
   },
   "scheduledFor": "2026-12-19T16:00",
   "posted": {
+    "instagram": {
+      "at": "2026-12-19T10:41:13.994Z"
+    },
+    "tiktok": {
+      "at": "2026-12-19T10:41:13.994Z"
+    },
     "youtube": {
       "at": "2026-12-18T08:42:48.823Z",
       "url": "https://www.youtube.com/shorts/-ZycwuqbUIY"
+    },
+    "facebook": {
+      "at": "2026-12-19T10:49:26.896Z"
     }
   },
   "drive": {
     "folderId": "1v_nreNQIkERsDKvxt42jIEE7s_wv4PTc",
     "url": "https://drive.google.com/drive/folders/1v_nreNQIkERsDKvxt42jIEE7s_wv4PTc",
-    "uploadedAt": "2026-12-18T14:31:29.057Z",
+    "uploadedAt": "2026-12-19T10:47:11.398Z",
     "files": {
       "reel.mp4": "1O7EvqBWpNWpaH6-qGNbkY8vQQM0B7b4h",
       "slide-01.jpg": "1ZIU_nOrQSfcB2l9k8HHOWHSdnIPQBC85",
@@ -390,6 +429,8 @@
       "reel": "5o0mh7bpbr1kq2asj3bt8dcssk",
       "carousel": "462anlkndb2k454rhjek4jbadk"
     },
-    "syncedAt": "2026-12-18T14:34:17.291Z"
-  }
+    "syncedAt": "2026-12-19T10:47:12.293Z"
+  },
+  "carouselPosted": {},
+  "note": "Reel & carousel dirender ulang; status tetap"
 }

@@ -2,7 +2,7 @@
   "id": "journey-ain-itu-nyata-sihir-juga-nyata-mima",
   "status": "ready",
   "created": "2026-12-17T09:20:19.906Z",
-  "updated": "2026-12-19T06:35:26.372Z",
+  "updated": "2026-12-19T10:54:08.714Z",
   "idea": {
     "theme": "ain itu nyata, sihir juga nyata",
     "feeling": "tau ga ? tidak semua orang berbahagia dengan kebahagiaan kita, begitu juga…",
@@ -140,6 +140,26 @@
       "time": "2026-12-19T06:35:25.254Z",
       "by": "spreadsheet",
       "message": "Centang diperbarui dari Google Spreadsheet"
+    },
+    {
+      "time": "2026-12-19T10:52:59.142Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-19T10:53:19.204Z",
+      "by": "video-creator",
+      "message": "Reel & carousel dirender ulang; status tetap"
+    },
+    {
+      "time": "2026-12-19T10:54:07.645Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (8 file)"
+    },
+    {
+      "time": "2026-12-19T10:54:08.714Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 1 acara"
     }
   ],
   "script": {
@@ -360,7 +380,7 @@
   "drive": {
     "folderId": "1ohrMHyXm4GZPW1Hgw6W7Nt7GCeFZwbDA",
     "url": "https://drive.google.com/drive/folders/1ohrMHyXm4GZPW1Hgw6W7Nt7GCeFZwbDA",
-    "uploadedAt": "2026-12-18T14:30:18.675Z",
+    "uploadedAt": "2026-12-19T10:54:07.645Z",
     "files": {
       "reel.mp4": "1LSiyOfJgfu92YzjWQkxlcNdkNnK90yEn",
       "slide-01.jpg": "1_tV_XZPbMY5bgkwz_0STWdiHzQIGhi1o",
@@ -418,10 +438,10 @@
   },
   "calendar": {
     "events": {
-      "reel": "qepfo2nn70a5nhl2strkrn57cg",
       "carousel": "lqnu9d5r22mmo47emdvifcv66s"
     },
-    "syncedAt": "2026-12-18T14:34:12.014Z"
+    "syncedAt": "2026-12-19T10:54:08.714Z"
   },
-  "carouselPosted": {}
+  "carouselPosted": {},
+  "note": "Reel & carousel dirender ulang; status tetap"
 }

@@ -2,7 +2,7 @@
   "id": "journey-kenapa-harus-pusing-memeikirkan-harus-be-864b",
   "status": "ready",
   "created": "2026-12-17T00:45:17.435Z",
-  "updated": "2026-12-19T00:43:02.919Z",
+  "updated": "2026-12-19T10:55:33.071Z",
   "idea": {
     "theme": "kenapa harus pusing memeikirkan harus berbuat apa? bagaimana besok ?",
     "feeling": "kita manusia bingung banget harus bagaimana agar bagaimana, besok gimana nanti bagaimana, semuanya pusing difikirin",
@@ -179,6 +179,26 @@
       "time": "2026-12-19T00:43:02.243Z",
       "by": "spreadsheet",
       "message": "Centang diperbarui dari Google Spreadsheet"
+    },
+    {
+      "time": "2026-12-19T10:54:09.717Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-19T10:54:36.654Z",
+      "by": "video-creator",
+      "message": "Reel & carousel dirender ulang; status tetap"
+    },
+    {
+      "time": "2026-12-19T10:55:32.099Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (9 file)"
+    },
+    {
+      "time": "2026-12-19T10:55:33.071Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 1 acara"
     }
   ],
   "script": {
@@ -389,7 +409,7 @@
   "drive": {
     "folderId": "1qn5pt2-hSPqpPDvNsHGpD9GeVEnVl0qT",
     "url": "https://drive.google.com/drive/folders/1qn5pt2-hSPqpPDvNsHGpD9GeVEnVl0qT",
-    "uploadedAt": "2026-12-18T14:29:04.984Z",
+    "uploadedAt": "2026-12-19T10:55:32.099Z",
     "files": {
       "reel.mp4": "1X_mZOnEdbjEOTUcsV2EKUYp_hr__zv3v",
       "slide-01.jpg": "1f0CQJsIegwR7kIX6sqXtNK7f4f8B47dC",
@@ -448,10 +468,9 @@
   },
   "calendar": {
     "events": {
-      "reel": "au06j1a55hhf7brifujmk2us3g",
       "carousel": "7o4j5i4ul5br20cn7bct68sko8"
     },
-    "syncedAt": "2026-12-18T15:01:34.448Z"
+    "syncedAt": "2026-12-19T10:55:33.071Z"
   },
   "carouselPosted": {
     "instagram": {
@@ -463,5 +482,6 @@
     "threads": {
       "at": "2026-12-19T00:43:02.243Z"
     }
-  }
+  },
+  "note": "Reel & carousel dirender ulang; status tetap"
 }

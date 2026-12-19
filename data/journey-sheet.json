@@ -62,10 +62,10 @@
     "journey-jangan-suka-jadi-kompor-m7w4": {
       "row": 7,
       "ticks": [
-        false,
-        false,
         true,
-        false,
+        true,
+        true,
+        true,
         false,
         false,
         false,
