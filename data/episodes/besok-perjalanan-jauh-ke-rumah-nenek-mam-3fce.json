@@ -274,7 +274,7 @@
       {
         "type": "story",
         "speaker": "narrator",
-        "narration": "Assalamu'alaikum, adik-adik! Malam ini Mamas belum bisa tidur. Besok pagi, Mamas akan pergi jauh ke rumah Nenek! Mamas sudah menyiapkan tasnya.",
+        "narration": "Malam ini Mamas belum bisa tidur. Besok pagi, Mamas akan pergi jauh ke rumah Nenek! Mamas sudah menyiapkan tasnya.",
         "visualDirection": "bedroom-night: kamar hangat diterangi lampu tidur, Mamas duduk tegak di kasur memeluk tasnya dengan semangat, lalu tas bergoyang dan Mochi menyembul keluar sehingga Mamas terlonjak kaget."
       },
       {
@@ -409,7 +409,7 @@
     {
       "type": "story",
       "speaker": "narrator",
-      "narration": "Assalamu'alaikum, adik-adik! Malam ini Mamas belum bisa tidur. Besok pagi, Mamas akan pergi jauh ke rumah Nenek! Mamas sudah menyiapkan tasnya.",
+      "narration": "Malam ini Mamas belum bisa tidur. Besok pagi, Mamas akan pergi jauh ke rumah Nenek! Mamas sudah menyiapkan tasnya.",
       "background": "bedroom-night",
       "characters": [
         "mamas",

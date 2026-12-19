@@ -119,7 +119,7 @@
       {
         "type": "story",
         "speaker": "narrator",
-        "narration": "Assalamu'alaikum, adik-adik! Sore itu Mamas dan Ibu sedang jalan-jalan di taman bunga, lalu terdengar suara... bzzz, bzzz!",
+        "narration": "Sore itu Mamas dan Ibu sedang jalan-jalan di taman bunga, lalu terdengar suara... bzzz, bzzz!",
         "visualDirection": "bee-garden sore yang hangat; Mamas dan Ibu berjalan di antara bunga, Mochi mengikuti di belakang, seekor lebah kecil terbang dekat bunga kuning."
       },
       {
@@ -264,7 +264,7 @@
     {
       "type": "story",
       "speaker": "narrator",
-      "narration": "Assalamu'alaikum, adik-adik! Sore itu Mamas dan Ibu sedang jalan-jalan di taman bunga, lalu terdengar suara... bzzz, bzzz!",
+      "narration": "Sore itu Mamas dan Ibu sedang jalan-jalan di taman bunga, lalu terdengar suara... bzzz, bzzz!",
       "background": "bee-garden",
       "characters": [
         "mamas",

@@ -1,8 +1,8 @@
 {
   "id": "lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55",
   "created": "2026-11-29T05:41:30.714Z",
-  "modified": "2026-12-19T01:44:28.107Z",
-  "status": "needs_video_approval",
+  "modified": "2026-12-19T06:35:15.435Z",
+  "status": "scheduled",
   "idea": {
     "title": "Lantai Bergoyang! Mamas Takut Gempa, Ibu Ajak Merunduk dan Mengingat Allah",
     "series": "kisah-sebelum-tidur",
@@ -333,9 +333,39 @@
       "time": "2026-12-19T01:44:28.107Z",
       "by": "video-creator",
       "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-19T06:33:32.275Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-20 16:00"
+    },
+    {
+      "time": "2026-12-19T06:33:33.393Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-19T06:35:14.811Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak\""
+    },
+    {
+      "time": "2026-12-19T06:35:14.811Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-20T09:00:00.000Z"
+    },
+    {
+      "time": "2026-12-19T06:35:14.814Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-12-19T06:35:15.435Z",
+      "by": "channel-manager",
+      "message": "Gagal mengirim ke Facebook: Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
     }
   ],
-  "statusNote": "Video siap ditonton & disetujui",
+  "statusNote": "Terjadwal tayang 2026-12-20T09:00:00.000Z",
   "script": {
     "title": "Lantai Bergoyang! Mamas Takut Gempa, Ibu Ajak Merunduk dan Mengingat Allah",
     "summary": "Malam hari, lantai kamar Mamas tiba-tiba bergoyang karena gempa. Mamas panik dan mau lari keluar. Ibu menahannya dengan lembut lalu mengajak merunduk di bawah meja, melindungi kepala, dan berpegangan. Mochi ternyata sudah merunduk lebih dulu. Sambil menunggu, Ibu dan Mamas berdoa kepada Allah. Setelah guncangan berhenti, mereka keluar ke teras pelan-pelan, dan alhamdulillah semua selamat. Saat mau tidur, Mamas masih deg-degan. Ibu mengingatkan bahwa hati menjadi tenang dengan mengingat Allah (QS. Ar-Ra'd: 28). Mereka bersyukur, membaca doa tidur, lalu tidur dengan tenang.",
@@ -1625,5 +1655,15 @@
       }
     ],
     "time": "2026-12-19T01:44:28.106Z"
+  },
+  "selectedSchedule": "2026-12-20T09:00:00.000Z",
+  "youtube": {
+    "videoId": "x5VQnFuLWdk",
+    "url": "https://www.youtube.com/watch?v=x5VQnFuLWdk",
+    "publishTime": "2026-12-20T09:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak",
+      "id": "PLUgYsxxA9xw8"
+    }
   }
 }

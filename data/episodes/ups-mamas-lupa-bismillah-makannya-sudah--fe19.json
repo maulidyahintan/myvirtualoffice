@@ -1,8 +1,8 @@
 {
   "id": "ups-mamas-lupa-bismillah-makannya-sudah--fe19",
   "created": "2026-12-19T00:54:12.369Z",
-  "modified": "2026-12-19T00:54:12.369Z",
-  "status": "idea",
+  "modified": "2026-12-19T06:36:49.039Z",
+  "status": "needs_script_approval",
   "idea": {
     "title": "Ups! Mamas Lupa Bismillah, Makannya Sudah Separuh!",
     "series": "doa-harian",
@@ -17,12 +17,108 @@
     ],
     "hook": "Ups! Sudah makan separuh, Mamas lupa Bismillah!"
   },
-  "revisionCount": 0,
+  "revisionCount": 1,
   "log": [
     {
       "time": "2026-12-19T00:54:12.369Z",
       "by": "riset",
       "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-19T06:36:05.325Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-19T06:36:06.029Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-19T06:36:27.804Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-19T06:36:28.231Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-19T06:36:48.490Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-19T06:36:49.039Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
     }
-  ]
+  ],
+  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "script": {
+    "title": "Ups! Mamas Lupa Bismillah, Makannya Sudah Separuh!",
+    "summary": "Mamas sudah makan separuh piring, lalu sadar lupa membaca Bismillah. Ibu menenangkannya dan mengajarkan doa saat lupa, \"Bismillahi awwalahu wa akhirahu\". Mamas membacanya, lalu lanjut makan dengan tangan kanan. Penutupnya menyambung lagi ke hook. Naskah 51 kata, 4 scene.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ups! Sudah makan separuh, Mamas lupa Bismillah!",
+        "visualDirection": "Dapur siang hari: Mamas berhenti menyendok dan memegang kepala dengan kaget di depan piring nasi yang tinggal separuh, sementara Mochi di kursi sebelah ikut kaget dan sejumput nasi menempel di kumisnya."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Tidak apa-apa, Mas. Begitu ingat, langsung baca doa ini. Rasulullah yang mengajarkannya. Yuk, adik ikut juga!",
+        "visualDirection": "Dapur: Ibu duduk di samping Mamas dan mengusap punggungnya dengan lembut, Mamas mulai tenang, dan Mochi menegakkan telinga seolah ikut mendengarkan."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Bismillāhi awwalahu wa ākhirahu.",
+        "visualDirection": "Dapur: Mamas duduk tegak dan menengadahkan kedua tangan dengan tenang di depan piringnya, sementara teks Arab dan latin doa tampil besar di layar."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Artinya, dengan nama Allah di awal dan akhirnya. Mamas lanjut makan dengan tangan kanan. Nyam, nyam! Kalau lupa Bismillah lagi? Mamas sudah tahu doanya!",
+        "visualDirection": "Dapur: Mamas tersenyum dan makan dengan tangan kanan, Ibu mengacungkan jempol, dan Mochi menjilati kumisnya sampai nasinya hilang."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "doa",
+        "arabicText": "بِسْمِ اللَّهِ أَوَّلَهُ وَآخِرَهُ",
+        "latin": "Bismillāhi awwalahu wa ākhirahu",
+        "translation": "Dengan nama Allah di awal dan akhirnya.",
+        "source": "HR. Abu Dawud no. 3767 dan at-Tirmidzi no. 1858 (at-Tirmidzi: hasan shahih; dishahihkan Al-Albani). Diucapkan oleh orang yang lupa menyebut nama Allah di awal makan."
+      },
+      {
+        "type": "hadits",
+        "arabicText": "يَا غُلَامُ، سَمِّ اللَّهَ، وَكُلْ بِيَمِينِكَ، وَكُلْ مِمَّا يَلِيكَ",
+        "latin": "",
+        "translation": "Wahai anak, sebutlah nama Allah, makanlah dengan tangan kananmu, dan makanlah yang dekat denganmu.",
+        "source": "HR. al-Bukhari no. 5376 dan Muslim no. 2022"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Lolos. Hook di scene 1 kuat. Isinya 7 kata, langsung masalah dan emosi kaget, tanpa salam. Jawabannya sudah muncul di scene 2–3, tidak disimpan sampai akhir, dan penutupnya menyambung lagi ke hook.",
+      "Total 51 kata dan hanya satu konsep (doa saat lupa Bismillah). Cocok untuk usia 1–3. Tidak ada kalimat yang bertele-tele.",
+      "Bacaan Arab sudah terpisah dengan benar. Scene 3 hanya berisi doa latin, dan artinya ada di scene 4. Lafaz hadits tidak dibacakan.",
+      "Tidak ada visualisasi Nabi. 'Rasulullah' hanya disebut dalam dialog.",
+      "Saran opsional (bukan alasan revisi), pesan utama: supaya anak tidak mengira boleh sengaja lupa, scene 4 bisa ditambah 'Besok, Bismillah dulu ya!' (+4 kata, total 55). Pesan utamanya tetap: Bismillah di awal makan.",
+      "Saran opsional, panggilan penonton: di scene 2, ganti 'Yuk, adik ikut juga!' menjadi 'Yuk, adik-adik ikut juga!' supaya sesuai panggilan penonton di pedoman.",
+      "Saran opsional, shalawat: pertimbangkan menambah shalawat di teks layar setelah 'Rasulullah' (ﷺ), tanpa menambah narasi."
+    ],
+    "humanCheck": [
+      "Dalil 1 (doa): بِسْمِ اللَّهِ أَوَّلَهُ وَآخِرَهُ, dibaca 'Bismillāhi awwalahu wa ākhirahu', artinya 'Dengan nama Allah di awal dan akhirnya'. Sumber: HR. Abu Dawud no. 3767 dan at-Tirmidzi no. 1858. Mohon cek: penilaian at-Tirmidzi 'hasan shahih' dan Al-Albani 'shahih', serta nomor haditsnya di edisi yang dipakai. Catatan: redaksi at-Tirmidzi memakai 'fī awwalihi wa ākhirihi', sedangkan teks yang dipakai mengikuti redaksi Abu Dawud.",
+      "Dalil 2 (hadits, tidak dibacakan): يَا غُلَامُ، سَمِّ اللَّهَ، وَكُلْ بِيَمِينِكَ، وَكُلْ مِمَّا يَلِيكَ, artinya 'Wahai anak, sebutlah nama Allah, makanlah dengan tangan kananmu, dan makanlah yang dekat denganmu.' Sumber: HR. al-Bukhari no. 5376 dan Muslim no. 2022 (dari Umar bin Abi Salamah). Mohon cek nomornya.",
+      "Pastikan teks Arab doa di layar (scene 3) sama persis dengan bagian evidences, lengkap dengan harakatnya.",
+      "Pastikan visual Mochi di kursi meja makan tidak terlihat seperti mengajarkan kucing makan di piring manusia, dan tetap tenang (tidak overstimulating)."
+    ]
+  }
 }

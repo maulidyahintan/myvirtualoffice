@@ -148,7 +148,7 @@
       {
         "type": "story",
         "speaker": "narrator",
-        "narration": "Assalamu'alaikum, adik-adik! Tengah malam itu, Mamas tiba-tiba terbangun karena kebelet pipis.",
+        "narration": "Tengah malam itu, Mamas tiba-tiba terbangun karena kebelet pipis.",
         "visualDirection": "bedroom-night: kamar Mamas remang-remang. Mamas duduk di kasur dan Mochi tidur meringkuk di ujung kasur."
       },
       {
@@ -290,7 +290,7 @@
     {
       "type": "story",
       "speaker": "narrator",
-      "narration": "Assalamu'alaikum, adik-adik! Tengah malam itu, Mamas tiba-tiba terbangun karena kebelet pipis.",
+      "narration": "Tengah malam itu, Mamas tiba-tiba terbangun karena kebelet pipis.",
       "background": "bedroom-night",
       "characters": [
         "mamas",

@@ -1,7 +1,7 @@
 {
   "id": "aduh-lutut-mamas-berdarah-tangan-taruh-d-f2c5",
   "created": "2026-12-17T00:26:08.538Z",
-  "modified": "2026-12-18T14:07:11.081Z",
+  "modified": "2026-12-19T06:43:46.681Z",
   "status": "needs_audio",
   "idea": {
     "title": "Aduh, Lutut Mamas Berdarah! Tangan Taruh di Sini, Baca Bismillah",
@@ -128,6 +128,16 @@
       "time": "2026-12-18T14:07:11.081Z",
       "by": "pengisi-suara",
       "message": "2 adegan diisi suara AI · berhenti: Episode ini sudah memakai suara model utama, dan jatahnya habis hari ini; supaya suaranya tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±17 jam 53 menit lagi) · rekam sendiri adegan 3, 4"
+    },
+    {
+      "time": "2026-12-19T06:41:23.066Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 3 diupload"
+    },
+    {
+      "time": "2026-12-19T06:43:46.681Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 3 diupload"
     }
   ],
   "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
@@ -377,7 +387,7 @@
   "audioPerScene": [
     "audio/aduh-lutut-mamas-berdarah-tangan-taruh-d-f2c5-adegan-1-ai-mxt2b5b1.wav",
     "audio/aduh-lutut-mamas-berdarah-tangan-taruh-d-f2c5-adegan-2-ai-mxt2b9ic.wav",
-    null,
+    "audio/aduh-lutut-mamas-berdarah-tangan-taruh-d-f2c5-adegan-3-mxu1ww3b.mp3",
     null
   ],
   "sceneOffsets": [

@@ -1,8 +1,8 @@
 {
   "id": "ombak-besar-di-pantai-mamas-takut-siapa--67fa",
   "created": "2026-12-19T00:54:12.370Z",
-  "modified": "2026-12-19T00:54:12.370Z",
-  "status": "idea",
+  "modified": "2026-12-19T06:46:38.385Z",
+  "status": "needs_script_approval",
   "idea": {
     "title": "Ombak Besar di Pantai! Mamas Takut, Siapa yang Menahan Laut?",
     "series": "kisah-sebelum-tidur",
@@ -17,12 +17,206 @@
       "HaiBunda: tips menenangkan anak takut suara/situasi baru dengan pelukan dan penjelasan setelah tenang (https://www.haibunda.com/parenting/20191231104354-62-74465/7-tips-anak-tak-gampang-takut-suara-kembang-api-di-malam-tahun-baru)"
     ]
   },
-  "revisionCount": 0,
+  "revisionCount": 1,
   "log": [
     {
       "time": "2026-12-19T00:54:12.370Z",
       "by": "riset",
       "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-19T06:35:46.318Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-19T06:35:47.139Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-19T06:37:03.966Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-19T06:37:04.400Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-19T06:37:36.454Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-19T06:37:36.996Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-19T06:38:06.890Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-19T06:38:07.405Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-19T06:38:41.601Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-19T06:38:42.150Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-19T06:46:38.385Z",
+      "by": "pemilik",
+      "message": "Adegan 1 diubah sebelum naskah disetujui"
     }
-  ]
+  ],
+  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "script": {
+    "title": "Ombak Besar di Pantai! Mamas Takut, Siapa yang Menahan Laut?",
+    "summary": "Saat libur sekolah, Mamas bermain di pantai bersama Ibu dan Mochi. Ombak besar datang, dan Mamas takut ditelan laut. Ia mencoba mengusir ombak dengan sekop, tetapi malah jatuh terduduk di pasir basah. Mochi bersembunyi di ember pasir. Ibu memeluk Mamas dan mengajaknya membaca Ḥasbunallāhu wa ni'mal wakīl. Sambil berpegangan tangan dengan Ibu, Mamas mencoba lagi. Kali ini ombak hanya menggelitik kakinya. Malamnya, Mamas bertanya kenapa ombak berhenti di pasir. Ibu menjelaskan bahwa Allah yang mengatur laut dan menundukkannya untuk kita supaya kita bersyukur (QS. Al-Jatsiyah: 12). Ibu juga mengingatkan bahwa ada ombak yang sangat besar, jadi main air harus di pinggir dan dekat Ayah atau Ibu.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Byuur! Ombak dingin menyentuh kaki Mamas! Libur telah tiba ! Mamas main ke pantai",
+        "visualDirection": "Latar ocean siang cerah, ombak kecil menyapu kaki Mamas yang berdiri di pasir, Mamas tampak kaget."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Hari ini libur sekolah. Mamas, Ibu, dan Mochi bermain di pantai. Tapi lihat! Dari jauh, datang ombak yang lebih besar. Ombak itu bergulung-gulung, menuju Mamas. Apakah ombak itu akan menelan Mamas? Nanti kita cari tahu bersama, ya.",
+        "visualDirection": "Latar ocean, Ibu duduk di tikar, Mochi di samping ember pasir, dan di kejauhan ombak besar bergulung pelan."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ibuuu! Ombaknya besar sekali! Mamas takut ditelan laut!",
+        "visualDirection": "Latar ocean, Mamas berlari kecil menjauhi air dengan tangan terangkat, tampak ketakutan."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Eh, tunggu! Mamas punya sekop! Pergi, ombak! Jangan ke sini!",
+        "visualDirection": "Latar ocean, Mamas berbalik dan mengacungkan sekop plastik kecil ke arah ombak, berdiri gagah tapi kakinya gemetar."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas mengayunkan sekop kecilnya. Tapi ombak tetap datang. Byuur! Mamas jatuh terduduk di pasir basah. Mochi juga kaget, ekornya kena air. Mochi melompat tinggi, lalu masuk ke ember pasir Mamas! Yang kelihatan cuma ekornya yang basah, bergoyang-goyang.",
+        "visualDirection": "Latar ocean, Mamas terduduk basah di pasir, Mochi melompat lalu bersembunyi di ember sehingga hanya ekor oranye basahnya yang menyembul."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Sini, Mas. Ibu peluk dulu. Tarik napas pelan-pelan, ya. Lihat, Ibu ada di sini. Mamas tidak sendirian. Ombak tidak bisa diusir dengan sekop, Mas. Laut ini besar, tapi Allah Maha Besar. Allah yang mengatur laut. Kalau takut, kita ingat Allah, lalu pegang tangan Ibu.",
+        "visualDirection": "Latar ocean, Ibu berlutut memeluk Mamas yang basah, dan suasana menjadi tenang."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Yuk, ucapkan dzikir ini bersama Ibu. Adik-adik di rumah juga ikut, ya!",
+        "visualDirection": "Latar ocean, Ibu dan Mamas duduk berdampingan menghadap laut sambil berpegangan tangan."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Ḥasbunallāhu wa ni'mal wakīl.",
+        "visualDirection": "Latar ocean, Mamas menunduk tenang di pelukan Ibu, dan ombak bergerak pelan di belakang mereka."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, cukuplah Allah bagi kami. Allah sebaik-baik pelindung. Nah, sekarang Mamas coba lagi, ya. Ibu pegang tangan Mamas erat-erat.",
+        "visualDirection": "Latar ocean, Ibu berdiri dan mengulurkan tangan, lalu Mamas menyambutnya dengan ragu."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas menggandeng tangan Ibu. Mereka berdiri di pasir dekat air. Ombak datang lagi. Byuur! Ombak sampai di kaki Mamas... lalu berhenti, dan kembali ke laut. Mamas tertawa geli. \"Bu, ombaknya cuma menggelitik kaki!\" Mochi mengintip dari ember, lalu bersin. Hacih!",
+        "visualDirection": "Latar ocean, Mamas dan Ibu bergandengan sementara air menyapu pergelangan kaki lalu surut, dan Mochi mengintip dari ember sambil bersin."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Malamnya, Mamas berbaring di kamar. Mochi tidur bergelung di kakinya. Tapi Mamas masih penasaran. \"Bu, kenapa ombak berhenti di pasir? Kenapa ombak tidak mengejar Mamas?\"",
+        "visualDirection": "Latar bedroom-night, Mamas berbaring berselimut, Mochi bergelung di ujung kasur, dan Ibu duduk di tepi ranjang."
+      },
+      {
+        "type": "question",
+        "speaker": "narrator",
+        "narration": "Adik-adik, menurut kalian, kenapa ombak berhenti di pantai? Coba tebak dulu, ya...",
+        "visualDirection": "Latar bedroom-night, kamera mendekat ke jendela kamar yang menampakkan langit malam yang tenang."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Karena Allah yang mengatur laut, Mas. Tadi Mamas lihat sendiri, kan? Ombak datang, lalu kembali. Semua sesuai aturan Allah. Tapi ada ombak yang besar sekali. Makanya Mamas main di pinggir saja, dekat Ibu. Allah juga menundukkan laut untuk kita. Supaya kapal bisa berlayar, dan nelayan bisa menangkap ikan. Di Al-Qur'an, Allah menjelaskannya. Mamas yang baca, ya.",
+        "visualDirection": "Latar bedroom-night, Ibu mengelus kepala Mamas dengan lembut, diterangi lampu tidur yang hangat."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Allāhul-ladzī sakhkhara lakumul-baḥra litajriyal-fulku fīhi bi'amrihī wa litabtaghū min faḍlihī wa la'allakum tasykurūn.",
+        "visualDirection": "Latar bedroom-night, Mamas duduk bersandar di bantal dan membaca dengan tenang, sementara Ibu menyimak."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, Allah-lah yang menundukkan laut untukmu, agar kapal-kapal dapat berlayar dengan perintah-Nya, agar kamu mencari karunia-Nya, dan agar kamu bersyukur. Itu surat Al-Jatsiyah ayat dua belas. Laut itu nikmat dari Allah, Mas. Kita bersyukur, tapi tetap hati-hati. Main air harus dekat Ayah atau Ibu, ya.",
+        "visualDirection": "Latar bedroom-night, Ibu tersenyum dan merapikan selimut Mamas, dan Mochi menggeliat pelan."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas tersenyum. \"Alhamdulillah! Besok Mamas main ombak lagi, sambil pegang tangan Ibu!\" Jadi, adik-adik, laut yang besar pun diatur oleh Allah. Kalau takut, ingat Allah dan tetap dekat dengan Ayah dan Ibu. Selamat tidur. Wassalamu'alaikum.",
+        "visualDirection": "Latar bedroom-night, Mamas memeluk guling dan bersandar tenang dengan kepala tertunduk, Mochi tidur di kakinya, dan lampu kamar meredup pelan."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "اللَّهُ الَّذِي سَخَّرَ لَكُمُ الْبَحْرَ لِتَجْرِيَ الْفُلْكُ فِيهِ بِأَمْرِهِ وَلِتَبْتَغُوا مِن فَضْلِهِ وَلَعَلَّكُمْ تَشْكُرُونَ",
+        "latin": "Allāhul-ladzī sakhkhara lakumul-baḥra litajriyal-fulku fīhi bi'amrihī wa litabtaghū min faḍlihī wa la'allakum tasykurūn.",
+        "translation": "Allah-lah yang menundukkan laut untukmu agar kapal-kapal dapat berlayar di atasnya dengan perintah-Nya, agar kamu dapat mencari sebagian karunia-Nya, dan agar kamu bersyukur.",
+        "source": "QS. Al-Jatsiyah: 12"
+      },
+      {
+        "type": "doa",
+        "arabicText": "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ",
+        "latin": "Ḥasbunallāhu wa ni'mal wakīl.",
+        "translation": "Cukuplah Allah bagi kami, dan Allah sebaik-baik pelindung.",
+        "source": "QS. Ali 'Imran: 173; HR. Bukhari no. 4563 (dari Ibnu Abbas: diucapkan Nabi Ibrahim saat dilempar ke api dan oleh Nabi Muhammad ﷺ saat menghadapi ancaman)"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Tokoh tanpa wajah: ganti arahan visual yang menyebut ekspresi wajah dengan bahasa tubuh, supaya alat gambar tidak menggambar wajah. Scene 1: 'Mamas tampak kaget' → 'Mamas melompat kecil, kedua tangan terangkat'. Scene 3: 'tampak ketakutan' → 'bahu terangkat, berlari kecil'. Scene 15: 'Ibu tersenyum' → 'Ibu merapikan selimut dengan lembut'. Scene 9: 'dengan ragu' → 'tangan Mamas terulur pelan'.",
+      "Scene 2 (pengawasan orang tua): di visual, Ibu duduk di tikar saat Mamas sendirian dekat air. Sebaiknya Ibu terlihat dekat dan mengawasi, misalnya berdiri beberapa langkah di belakang Mamas. Ini sejalan dengan pesan 'main air harus dekat Ayah atau Ibu'.",
+      "Scene 2: kalimat 'Apakah ombak itu akan menelan Mamas?' agak menakutkan untuk usia 4–6. Saran ganti: 'Wah, apa yang akan Mamas lakukan?'",
+      "Scene 14 (bacaan ayat) memakai type 'story'. Kalau sistem punya type khusus bacaan (misalnya 'prayer' atau 'ayat'), samakan supaya konsisten dengan scene 8.",
+      "Scene 10, 11, dan 16: kalimat langsung Mamas dibacakan narator dalam tanda kutip. Lebih hidup kalau dipisah menjadi scene pendek dengan speaker 'mamas'. Tetap jaga jumlah kata di bawah 560.",
+      "Scene 15: arti ayat panjang, wajar karena terjemah. Kalimat sesudahnya sudah pendek, jadi sudah baik."
+    ],
+    "humanCheck": [
+      "Dalil 1 – QS. Al-Jatsiyah: 12. Cocokkan teks Arab 'اللَّهُ الَّذِي سَخَّرَ لَكُمُ الْبَحْرَ لِتَجْرِيَ الْفُلْكُ فِيهِ بِأَمْرِهِ وَلِتَبْتَغُوا مِن فَضْلِهِ وَلَعَلَّكُمْ تَشْكُرُونَ' dengan mushaf. Cek juga transliterasi latin yang dibaca Mamas (scene 14) dan terjemahnya dengan terjemah Kemenag.",
+      "Dalil 2 – Ḥasbunallāhu wa ni'mal wakīl (حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ). Cocokkan dengan QS. Ali 'Imran: 173. Lalu cek HR. Bukhari no. 4563, riwayat Ibnu Abbas bahwa kalimat ini diucapkan Nabi Ibrahim saat dilempar ke api dan oleh Nabi Muhammad ﷺ saat diancam. Penomoran bisa berbeda antar-edisi (ada yang memuatnya di no. 4563–4564), jadi pastikan nomornya sesuai edisi yang dirujuk channel.",
+      "Cek terjemah 'wa ni'mal wakīl' sebagai 'sebaik-baik pelindung'. Ada terjemah lain: 'sebaik-baik tempat bersandar/penolong'. Pastikan ini terjemah yang ingin dipakai channel.",
+      "Cek apakah mengajarkan kalimat ini sebagai dzikir saat takut bisa diterima. Saya menilainya wajar berdasarkan riwayat Bukhari di atas, dan naskah tidak mengklaim keutamaan khusus.",
+      "Scene 13: penjelasan 'ombak berhenti karena Allah yang mengatur laut' disampaikan tanpa penjelasan sains. Pastikan tidak terkesan anak aman dari ombak kapan saja. Naskah sudah menambahkan peringatan bahwa ada ombak yang sangat besar.",
+      "Pastikan visual tokoh di semua scene tetap tanpa wajah, terutama scene yang arahannya menyebut ekspresi (scene 1, 3, 9, 15)."
+    ]
+  }
 }

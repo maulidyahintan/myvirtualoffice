@@ -272,7 +272,7 @@
       {
         "type": "story",
         "speaker": "narrator",
-        "narration": "Assalamu'alaikum, adik-adik! Sore itu Mamas sedang membangun istana pasir di taman bermain. Ibu duduk di bangku bersama Mochi, dan Ali bermain bola tidak jauh dari situ.",
+        "narration": "Sore itu Mamas sedang membangun istana pasir di taman bermain. Ibu duduk di bangku bersama Mochi, dan Ali bermain bola tidak jauh dari situ.",
         "visualDirection": "Taman bermain sore yang cerah. Mamas berjongkok di bak pasir, Ibu duduk di bangku dengan Mochi, dan Ali menggiring bola di kejauhan."
       },
       {
@@ -400,7 +400,7 @@
     {
       "type": "story",
       "speaker": "narrator",
-      "narration": "Assalamu'alaikum, adik-adik! Sore itu Mamas sedang membangun istana pasir di taman bermain. Ibu duduk di bangku bersama Mochi, dan Ali bermain bola tidak jauh dari situ.",
+      "narration": "Sore itu Mamas sedang membangun istana pasir di taman bermain. Ibu duduk di bangku bersama Mochi, dan Ali bermain bola tidak jauh dari situ.",
       "background": "playground",
       "characters": [
         "mamas",
