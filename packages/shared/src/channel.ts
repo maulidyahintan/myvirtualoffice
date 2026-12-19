@@ -340,3 +340,17 @@ export function effectiveRecordingMode(ep: Episode): RecordingMode {
   if (ep.idea.type === 'memorization' || ep.audioFile || ep.audioParts?.length) return 'sequential';
   return 'per-scene';
 }
+
+/** An opening greeting or self-introduction ("Assalamu'alaikum, adik-adik!", "Halo teman-teman"). */
+const OPENING_GREETING = /assalamu.?\s?'?alaikum|assalamualaikum|\bhalo,? (?:teman|adik)|\bhai,? (?:teman|adik)/i;
+
+/**
+ * Whether the first scene greets the viewers: the videos open straight on what catches their attention, with no
+ * greeting before or after the hook.
+ */
+export function opensWithGreeting(scenes: readonly Pick<Scene, 'narration'>[]): boolean {
+  return OPENING_GREETING.test(scenes[0]?.narration ?? '');
+}
+
+export const OPENING_GREETING_FEEDBACK =
+  "Scene 1 masih berisi salam pembuka (misalnya \"Assalamu'alaikum, adik-adik!\"). Hapus salamnya: scene 1 hanya hook yang langsung menarik perhatian penonton. Bagian lain naskah jangan diubah.";

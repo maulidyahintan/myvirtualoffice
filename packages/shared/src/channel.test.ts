@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { ACTIONS, DEFAULT_CHARACTER_LOOKS } from './constants.ts';
 import type { AppConfig } from './types.ts';
-import { CHILD_ONLY_ACTIONS, MOCHI_ONLY_ACTIONS, canPerform, characterLooks, faceStyleOf, mixesArabicAndIndonesian, hadithRecitedFeedback, needsHumanVoice, scenesReadingHadith } from './channel.ts';
+import { CHILD_ONLY_ACTIONS, MOCHI_ONLY_ACTIONS, canPerform, characterLooks, faceStyleOf, mixesArabicAndIndonesian, hadithRecitedFeedback, needsHumanVoice, opensWithGreeting, scenesReadingHadith } from './channel.ts';
 import type { Evidence } from './types.ts';
 
 describe('canPerform', () => {
@@ -444,5 +444,18 @@ describe('speaking a hadith by its meaning', () => {
   it('still asks for a recording when that card scene reads Arabic aloud', () => {
     const scene = { type: 'prayer' as const, narration: 'Lā taghḍab.', prayer: { arabic: 'لَا تَغْضَبْ', latin: '' } };
     expect(needsHumanVoice(scene)).toBe(true);
+  });
+});
+
+describe('opensWithGreeting', () => {
+  it('finds a greeting in the first scene, also after the hook', () => {
+    expect(opensWithGreeting([{ narration: "Byuur! Ombak dingin menyentuh kaki Mamas! Assalamu'alaikum, adik-adik!" }])).toBe(true);
+    expect(opensWithGreeting([{ narration: 'Halo teman-teman, hari ini kita belajar wudhu.' }])).toBe(true);
+    expect(opensWithGreeting([{ narration: 'Assalamualaikum! Mamas pulang.' }])).toBe(true);
+  });
+
+  it('accepts a hook alone, and a greeting later in the story', () => {
+    expect(opensWithGreeting([{ narration: 'DUAR! DUAR! Mamas terlonjak bangun di tengah malam.' }, { narration: "Assalamu'alaikum, Bu!" }])).toBe(false);
+    expect(opensWithGreeting([])).toBe(false);
   });
 });

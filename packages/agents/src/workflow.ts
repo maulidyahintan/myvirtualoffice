@@ -39,6 +39,8 @@ import {
   needsHumanVoice,
   mixesArabicAndIndonesian,
   hadithGradeProblems,
+  opensWithGreeting,
+  OPENING_GREETING_FEEDBACK,
   hadithRecitedFeedback,
   scenesReadingHadith,
   fillPrayerCards,
@@ -204,6 +206,13 @@ export async function writeScript(id: string) {
       continue;
     }
     if (hadithRead.length) log(id, 'penulis')(`Scene ${hadithRead.join(', ')} masih membacakan lafaz hadits — mohon dicek pemilik channel`);
+    // the video opens straight on the hook: no greeting before or after it
+    if (opensWithGreeting(script.scenes) && round < cfg.maxAutoRevisions) {
+      log(id, 'penulis')('Scene 1 masih berisi salam pembuka — dihapus');
+      feedback = OPENING_GREETING_FEEDBACK;
+      continue;
+    }
+    if (opensWithGreeting(script.scenes)) log(id, 'penulis')('Scene 1 masih berisi salam pembuka — mohon dicek pemilik channel');
     // only hadith known to be authentic: from Bukhari/Muslim or graded shahih/hasan beside the source
     const ungraded = hadithGradeProblems(script.evidences.map((e) => e.source));
     if (ungraded.length && round < cfg.maxAutoRevisions) {

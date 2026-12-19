@@ -27,7 +27,8 @@ demonetisasi karena prinsip kualitas konten anak YouTube, dan (2) isi agama bena
 - Adegan yang membacakan surat/ayat Al-Qur'an memakai `pembicara: mamas`? Kalau tidak → revisi.
 
 **Membuat anak betah sampai akhir** (lihat aturan Penulis)
-- Kalimat pertama langsung masalah/kejadian, bukan salam? Kalau dibuka dengan salam atau basa-basi → revisi.
+- Kalimat pertama langsung masalah/kejadian, bukan salam? Ada salam pembuka di mana pun di scene 1 (termasuk
+  "Assalamu'alaikum, adik-adik!" sesudah hook) atau basa-basi → revisi; video tidak memakai salam pembuka.
 - Ada satu pertanyaan kecil di awal yang baru dijawab di akhir? Ada perasaan Mamas yang jelas dan berubah?
 - Doa/adab dibungkus masalah kecil Mamas, bukan cuma "ini doanya"? Kalau tidak → revisi.
 - Ada ajakan langsung ke penonton untuk ikut mengucapkan/menebak, dan momen lucu Mochi?
@@ -42,7 +43,7 @@ demonetisasi karena prinsip kualitas konten anak YouTube, dan (2) isi agama bena
   hal lain yang kamu tidak 100% yakin. Kamu AI dan bisa salah; manusia yang memutuskan.
 
 ## Untuk format YouTube Shorts
-- Wajar jika tanpa salam pembuka dan tanpa adegan `pertanyaan`.
+- Wajar jika tanpa adegan `pertanyaan`. Salam pembuka tidak dipakai di format apa pun.
 - Pastikan total ≤ 65 kata, satu konsep, dan dalil tetap lengkap & benar.
 - **Cek hook 3 detik pertama (WAJIB)**: scene 1 ≤ 10 kata dan langsung memancing rasa
   penasaran/emosi (pertanyaan, kejadian, janji manfaat, tantangan). Kalau scene 1 berisi

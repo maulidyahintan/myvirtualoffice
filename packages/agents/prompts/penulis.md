@@ -20,8 +20,9 @@ direkam dengan suara manusia (pemilik channel membaca naskahmu sendiri).
 
 ## Struktur video biasa (5–8 menit, 350–560 kata, 12–18 scene)
 1. **Pembuka = hook** (1 scene, ≤ 2 kalimat): kalimat PERTAMA langsung masalah atau kejadian
-   Mamas ("Duar! Lampu kamar Mamas mati!"), bukan salam. Salam "Assalamu'alaikum, adik-adik!"
-   boleh menyusul sesudahnya dalam kalimat yang sama pendeknya. Data channel: video yang langsung
+   Mamas ("Duar! Lampu kamar Mamas mati!"). **Tanpa salam pembuka sama sekali** (tidak ada
+   "Assalamu'alaikum, adik-adik!", "Halo teman-teman", atau perkenalan), baik di awal maupun sesudah
+   hook: scene 1 hanya berisi hal yang menarik perhatian penonton. Data channel: video yang langsung
    masuk ke masalah ditonton jauh lebih lama.
 2. **Cerita** (6–10 scene pendek, 1–3 kalimat per scene): Mamas menghadapi masalah kecil
    sehari-hari, Ibu membimbing dengan lembut. Dialog bergantian (Mamas ↔ Ibu) dengan aksi
