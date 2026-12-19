@@ -1,5 +1,14 @@
 [
   {
+    "id": "4d223159-8164-43fb-ae4d-8f42f04998b4",
+    "time": "2026-12-18T14:26:14.488Z",
+    "kind": "error",
+    "title": "Gagal mengirim ke Facebook: Mau Main Keluar? Izin Ibu Dulu! | Adab Anak Muslim",
+    "message": "Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+    "link": "/episode/anak-kecil-tidak-boleh-pergi-sendiri-tan-4fdb",
+    "read": true
+  },
+  {
     "id": "91e1f8be-c391-4a7d-a2bb-a83d77559d37",
     "time": "2026-12-18T07:25:42.307Z",
     "kind": "error",
