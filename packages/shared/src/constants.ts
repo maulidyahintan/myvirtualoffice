@@ -212,6 +212,8 @@ export const SCENE_PROPS = [
  * Mamas only: stomping-pointing-at-cat (stands annoyed on a play carpet with toy blocks scattered around, shoulders
  * raised and one fist on the hip, pointing down at Mochi at his right while gently stamping one foot twice, without
  * shouting; the carpet and blocks are drawn with him).
+ * Mamas only: waving-shovel-at-waves (stands tall facing the sea, one fist on the hip, thrusts a small plastic shovel up
+ * towards the waves and swings it to and fro as if shooing them away, while his knees tremble a little; e.g. ocean).
  */
 export const ACTIONS = [
   'holding',
@@ -290,6 +292,7 @@ export const ACTIONS = [
   'climbing-off-bed-carefully',
   'digging-pot-with-spoon',
   'stomping-pointing-at-cat',
+  'waving-shovel-at-waves',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;
