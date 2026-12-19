@@ -209,6 +209,8 @@ export const SCENE_PROPS = [
  * stooping a little and holding the corner of the blanket, glancing carefully left and right; the bed is drawn with him).
  * Mamas only: digging-pot-with-spoon (squats in front of a small flower pot at his right, raises a little spoon, aims
  * it at the soil and slowly lowers it until its tip just touches the surface, as if about to dig; pot drawn with him).
+ * Mamas only: pointing-at-cat (sleeves rolled up for wudhu, he sees Mochi lapping water from a dipper on the floor at
+ * his right, gives a small startled hop back, leaning back a little, and points at the cat; Mochi and dipper drawn with him).
  * Mamas only: stomping-pointing-at-cat (stands annoyed on a play carpet with toy blocks scattered around, shoulders
  * raised and one fist on the hip, pointing down at Mochi at his right while gently stamping one foot twice, without
  * shouting; the carpet and blocks are drawn with him).
@@ -294,6 +296,7 @@ export const ACTIONS = [
   'digging-pot-with-spoon',
   'stomping-pointing-at-cat',
   'chasing-toy-car-and-tumbling',
+  'pointing-at-cat',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;
