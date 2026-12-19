@@ -149,6 +149,14 @@ async function main() {
     }
     case 'journey-render':
       return runMarked(`journey-${need(arg1)}`, () => renderJourney(arg1!));
+    case 'journey-render-ulang':
+      // an approved post drawn again from its saved animation (no AI): it keeps its status and slot, and Drive and
+      // the calendar get the new files; what is already on YouTube stays as it is
+      return runMarked(`journey-${need(arg1)}`, async () => {
+        await renderJourney(arg1!, { keepStatus: true });
+        await uploadJourneyToDriveLogged(arg1!);
+        await syncJourneyCalendarLogged(arg1!);
+      });
     case 'produk-gambar-ulang':
     case 'product-redraw':
       return void (await redrawProduct(need(arg1)));

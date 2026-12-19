@@ -16,6 +16,7 @@ import {
   paths,
   reelTimeline,
   setJourneyStatus,
+  statusAfterRender,
   updateJourneyPost,
   isUsageLimit,
   type JourneyPost,
@@ -177,9 +178,10 @@ async function renderPlainSlides(post: JourneyPost, dir: string): Promise<string
 }
 
 /** Render the reel and carousel of a voiced post; ends waiting for the owner to watch and approve it. */
-export async function renderJourney(id: string): Promise<JourneyPost> {
+export async function renderJourney(id: string, { keepStatus = false }: { keepStatus?: boolean } = {}): Promise<JourneyPost> {
   const post = getJourneyPost(id);
   if (!post?.script) throw new Error(`Postingan journey ${id} belum punya naskah`);
+  const previous = post.status;
   if (!post.audio?.length || post.audio.some((file) => !file)) throw new Error(`Postingan journey ${id} belum bersuara lengkap`);
   const dir = journeyFilesDir(id);
   setJourneyStatus(id, 'rendering', 'video-creator', 'Merender reel & carousel');
@@ -193,8 +195,9 @@ export async function renderJourney(id: string): Promise<JourneyPost> {
     });
   } catch (error) {
     const message = error instanceof Error ? error.message : String(error);
-    setJourneyStatus(id, 'failed', 'video-creator', `Render gagal: ${message.slice(0, 300)}`);
+    setJourneyStatus(id, statusAfterRender(previous, keepStatus, false), 'video-creator', `Render gagal: ${message.slice(0, 300)}`);
     throw error;
   }
-  return setJourneyStatus(id, 'needs_review', 'video-creator', 'Reel & carousel siap ditonton');
+  const done = keepStatus ? 'Reel & carousel dirender ulang; status tetap' : 'Reel & carousel siap ditonton';
+  return setJourneyStatus(id, statusAfterRender(previous, keepStatus, true), 'video-creator', done);
 }

@@ -570,6 +570,15 @@ export function beatSpans(beats: readonly Pick<JourneyBeat, 'narration'>[], seco
 /** Pause after each beat's voice, so one thought settles before the next appears. */
 export const JOURNEY_BREATH_SECONDS = 0.6;
 /**
+ * The status a post takes after a render: a fresh render goes to the owner to watch ("needs_review", or "failed"),
+ * a re-render that keeps the status returns to the one it had, so a reel already approved stays scheduled.
+ */
+export function statusAfterRender(previous: JourneyStatus, keepStatus: boolean, succeeded: boolean): JourneyStatus {
+  if (keepStatus) return previous;
+  return succeeded ? 'needs_review' : 'failed';
+}
+
+/**
  * Time after the last words, for the end card with the follow list (shown for its last 3 s by the doodle library),
  * so the card only comes up once the voice has ended.
  */

@@ -537,3 +537,15 @@ describe('journeyScriptProblems on dalil', () => {
     expect(problems.some((p) => p.includes('HR. Abu Dawud no. 5090'))).toBe(true);
   });
 });
+
+describe('statusAfterRender', () => {
+  it('sends a fresh render to the owner to watch, or marks it failed', () => {
+    expect(journey.statusAfterRender('rendering', false, true)).toBe('needs_review');
+    expect(journey.statusAfterRender('voicing', false, false)).toBe('failed');
+  });
+
+  it('keeps an approved post ready when it is drawn again, even if the render fails', () => {
+    expect(journey.statusAfterRender('ready', true, true)).toBe('ready');
+    expect(journey.statusAfterRender('ready', true, false)).toBe('ready');
+  });
+});
