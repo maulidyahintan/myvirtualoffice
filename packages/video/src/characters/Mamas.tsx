@@ -86,6 +86,9 @@ import { FloorToys, TidyingLegs, ToyBoxBack, ToyBoxFront, heldToyArt } from './T
 import { digCrouchPx, digLook, diggingArms, squatFrames } from './diggingPotWithSpoon';
 import { SoilPot, Spoon } from './SpoonAndPot';
 
+import { climbLook, climbTransform, climbingArms } from './climbingOffBed';
+import { BedEdge, TrailingBlanket } from './BedEdge';
+
 /** Without a known start the toys are already in the closed box and he stands satisfied. */
 const TOYS_PUT_AWAY = Number.POSITIVE_INFINITY;
 /** Without a known start the spoon tip already rests on the soil of the pot. */
@@ -399,6 +402,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
     }
     case 'putting-toys-in-box':
       return tidyingArms(r.actionFrames ?? TOYS_PUT_AWAY);
+    case 'climbing-off-bed-carefully':
+      return climbingArms(r.actionFrames ?? f);
     case 'digging-pot-with-spoon':
       return diggingArms(r.actionFrames ?? SPOON_ON_SOIL);
     case 'hugging-knees':
@@ -641,6 +646,16 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     turun += tidy.headDropPx;
     gazeX = tidy.gazeX;
     gazeDown = tidy.gazeY;
+  }
+  // climbing off the bed: sliding down from the mattress, stooped, glancing left and right
+  const climbFrames = r.action === 'climbing-off-bed-carefully' ? (r.actionFrames ?? f) : null;
+  if (climbFrames !== null) {
+    const look = climbLook(climbFrames);
+    bodyTransform = climbTransform(climbFrames);
+    miring += look.headTiltDeg;
+    turun += look.headDuckPx;
+    gazeX = look.gazeX;
+    gazeDown = look.gazeY;
   }
   // about to dig in the pot: squatting low, the head bowed towards the pot, the eyes on the spoon tip
   const digFrames = r.action === 'digging-pot-with-spoon' ? (r.actionFrames ?? SPOON_ON_SOIL) : null;
@@ -900,6 +915,15 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
         {body}
         <SofaLegs k={k} id={id} />
         <Television f={f} />
+      </g>
+    );
+  }
+  if (climbFrames !== null) {
+    return (
+      <g>
+        <BedEdge />
+        <TrailingBlanket elapsed={climbFrames} />
+        {body}
       </g>
     );
   }

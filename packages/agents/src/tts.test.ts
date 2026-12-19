@@ -16,7 +16,7 @@ const PCM_BYTES = 480;
 const audioAnswer = () => new Response(JSON.stringify({ candidates: [{ content: { parts: [{ inlineData: { data: Buffer.alloc(PCM_BYTES).toString('base64') } }] } }] }));
 const usage = (file: string) => JSON.parse(fs.readFileSync(path.join(root, 'data', file), 'utf8'));
 const fetchMock = vi.fn();
-const { aiVoiceUsage } = await import('@kantor/shared');
+const { aiVoiceUsage, aiVoiceKeyEnv, MAX_AI_VOICE_KEYS } = await import('@kantor/shared');
 const usage0 = () => aiVoiceUsage(new Date(), 'journey');
 
 beforeEach(() => {
@@ -25,6 +25,11 @@ beforeEach(() => {
   vi.stubEnv('GEMINI_API_KEY', 'channel-key');
   vi.stubEnv('GEMINI_API_KEY_JOURNEY', 'journey-key');
   vi.stubEnv('GEMINI_TTS_MODEL', '');
+  // keep the owner's real backup keys out of the tests
+  for (let slot = 2; slot <= MAX_AI_VOICE_KEYS; slot++) {
+    vi.stubEnv(aiVoiceKeyEnv('journey', slot), '');
+    vi.stubEnv(aiVoiceKeyEnv('channel', slot), '');
+  }
   fs.rmSync(path.join(root, 'data'), { recursive: true, force: true });
   fs.mkdirSync(path.join(root, 'data'));
 });

@@ -264,6 +264,10 @@ oleh template animasi Remotion milik channel.
   gajah kayu, dan memasukkannya dengan rapi ke kotak mainan di sebelah kanannya, lalu menutup kotaknya dan berdiri
   tersenyum puas; mainan dan kotaknya IKUT TERGAMBAR, expression "happy"). Cocok di living-room untuk cerita Mamas
   belajar merapikan mainannya sendiri sesudah bermain (bertanggung jawab dan menjaga kebersihan).
+- Mamas saja: `climbing-off-bed-carefully` (turun pelan-pelan dari tepi kasur rendah di sebelah kanannya ke lantai,
+  badan sedikit membungkuk hati-hati sambil memegang ujung selimut, menoleh ke kiri dan ke kanan; kasurnya IKUT
+  TERGAMBAR, expression "thinking" atau "calm"). Cocok di bedroom-night atau bedroom-storm untuk cerita Mamas bangun
+  diam-diam di malam hari (misalnya hendak menemui Ibu atau mengambil wudhu tanpa membangunkan yang lain).
 - Mamas saja: `digging-pot-with-spoon` (berjongkok di depan pot kecil berisi tanah dan tunas di sebelah kanannya,
   mengangkat sendok kecil, mengarahkannya ke tanah pot, lalu pelan-pelan menurunkannya sampai ujung sendok baru
   menyentuh permukaan tanah, seolah siap menggali; pot dan sendoknya IKUT TERGAMBAR). Cocok di garden atau yard saat
