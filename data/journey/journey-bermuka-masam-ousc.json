@@ -1,8 +1,8 @@
 {
   "id": "journey-bermuka-masam-ousc",
-  "status": "needs_review",
+  "status": "ready",
   "created": "2026-12-18T13:21:45.948Z",
-  "updated": "2026-12-19T10:20:07.664Z",
+  "updated": "2026-12-19T11:11:55.272Z",
   "idea": {
     "theme": "bermuka masam",
     "feeling": "terkadang kita suka bilang, ohh maaf saya ga bisa muka dua. padahal dalam…",
@@ -120,9 +120,28 @@
       "time": "2026-12-19T10:20:07.664Z",
       "by": "video-creator",
       "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-19T11:10:36.001Z",
+      "by": "pemilik",
+      "message": "Disetujui; tayang di YouTube 2026-12-20 20:00. Platform lain diposting manual kapan saja lalu dicentang"
+    },
+    {
+      "time": "2026-12-19T11:11:21.744Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-20T13:00:00.000Z: https://www.youtube.com/shorts/5-g-fKbqrsY"
+    },
+    {
+      "time": "2026-12-19T11:11:54.190Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (11 file)"
+    },
+    {
+      "time": "2026-12-19T11:11:55.272Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
     }
   ],
-  "note": "Reel & carousel siap ditonton",
   "script": {
     "title": "Bermuka Masam: Tetap Baik pada Orang yang Tak Disukai Bukan Muka Dua (QS. Fushshilat: 34)",
     "beats": [
@@ -398,5 +417,37 @@
       "slide-09.jpg"
     ],
     "carouselZip": "carousel.zip"
+  },
+  "scheduledFor": "2026-12-20T20:00",
+  "posted": {
+    "youtube": {
+      "at": "2026-12-19T11:11:21.744Z",
+      "url": "https://www.youtube.com/shorts/5-g-fKbqrsY"
+    }
+  },
+  "drive": {
+    "folderId": "1Rx1iM7ErE599fSD28T94AW_CDm_0pMPY",
+    "url": "https://drive.google.com/drive/folders/1Rx1iM7ErE599fSD28T94AW_CDm_0pMPY",
+    "uploadedAt": "2026-12-19T11:11:54.190Z",
+    "files": {
+      "reel.mp4": "13knTWVfVQsIdtzprEy9kNgxe5FiSsyEa",
+      "slide-01.jpg": "1df0U0tyKB-XZepJaTfKxkWnccCkDJayi",
+      "slide-02.jpg": "1ohXcQxcPVGfH4Bk3WI-1GhnwmXal6MGy",
+      "slide-03.jpg": "17xLjV2KLMchFm_8FGt_lG2MZuJJso1nZ",
+      "slide-04.jpg": "1iy-Fgud-4VkyVBJbTyAi5C-urchp5ojk",
+      "slide-05.jpg": "1C7T1A58tZfPv-0Iv-Vb1K2IIIXAc5eCg",
+      "slide-06.jpg": "1GewZv9gMFoKzcvOLu0L8YHs0wtz-W5zo",
+      "slide-07.jpg": "1ukLYKozxFXCXLfhNer16N-I-7olvq29w",
+      "slide-08.jpg": "1SjkxolCJc4qPcZlXP4dywM015X0Q_4Jj",
+      "slide-09.jpg": "1lLnW6HJGvSzTipvmqO3ZpuYjG9QZkLuO",
+      "caption.txt": "1nWaotcFNiHXCdJuTiIoY9cm4BF77Nw9C"
+    }
+  },
+  "calendar": {
+    "events": {
+      "reel": "ng12gphutgi2b2rpuvq1jild7s",
+      "carousel": "g55dkb44q7i1rgbvogb6sdreno"
+    },
+    "syncedAt": "2026-12-19T11:11:55.272Z"
   }
 }

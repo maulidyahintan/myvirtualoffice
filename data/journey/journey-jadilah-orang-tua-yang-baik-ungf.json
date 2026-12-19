@@ -1,8 +1,8 @@
 {
   "id": "journey-jadilah-orang-tua-yang-baik-ungf",
-  "status": "needs_review",
+  "status": "ready",
   "created": "2026-12-19T01:06:06.783Z",
-  "updated": "2026-12-19T10:33:34.096Z",
+  "updated": "2026-12-19T11:12:06.164Z",
   "idea": {
     "theme": "jadilah orang tua yang baik",
     "feeling": "pernah ga sih kamu pengen banget jadiin anak yg terbaik, pengen dia bisa ini…",
@@ -90,9 +90,28 @@
       "time": "2026-12-19T10:33:34.096Z",
       "by": "video-creator",
       "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-19T11:10:44.216Z",
+      "by": "pemilik",
+      "message": "Disetujui; tayang di YouTube 2026-12-21 20:00. Platform lain diposting manual kapan saja lalu dicentang"
+    },
+    {
+      "time": "2026-12-19T11:11:46.100Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-21T13:00:00.000Z: https://www.youtube.com/shorts/YwYbjMG1yBQ"
+    },
+    {
+      "time": "2026-12-19T11:12:05.138Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (9 file)"
+    },
+    {
+      "time": "2026-12-19T11:12:06.164Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
     }
   ],
-  "note": "Reel & carousel siap ditonton",
   "script": {
     "title": "Ingin Anak Terbaik? Jadilah Teladan Dulu (QS. Al-Furqan: 74)",
     "beats": [
@@ -328,5 +347,35 @@
       "slide-07.jpg"
     ],
     "carouselZip": "carousel.zip"
+  },
+  "scheduledFor": "2026-12-21T20:00",
+  "posted": {
+    "youtube": {
+      "at": "2026-12-19T11:11:46.100Z",
+      "url": "https://www.youtube.com/shorts/YwYbjMG1yBQ"
+    }
+  },
+  "drive": {
+    "folderId": "1hJKru4IHSbElPlSfAxgciCv_T3RsICM8",
+    "url": "https://drive.google.com/drive/folders/1hJKru4IHSbElPlSfAxgciCv_T3RsICM8",
+    "uploadedAt": "2026-12-19T11:12:05.138Z",
+    "files": {
+      "reel.mp4": "1JYcFNhizIVTViQRTX69A20jZv3t8pYfj",
+      "slide-01.jpg": "1L1QZ59M-TPHo52LyyrZ_o0Dagvg4LXkM",
+      "slide-02.jpg": "15Gea6UlEZHo_ej7rIHXgYYOVUu3mBG4l",
+      "slide-03.jpg": "1sLOTkalzi_PowwS3Li1lLbcgOr4qdwMd",
+      "slide-04.jpg": "1FAxGNwc5kxOm1776GPuWsiTNi-0f4fUd",
+      "slide-05.jpg": "1BIHQ9t0r7RyI8YL7IrsF6Kg7W-ZRS25y",
+      "slide-06.jpg": "1wKOHB_fASzkFVfpRlG_gRSd_Hyt13sE_",
+      "slide-07.jpg": "1Nxp3G0FzD5tVRhaF2_fX110Su3peVdac",
+      "caption.txt": "1z2_Bqomxt303QkNmzQJDbr-r-DqPOAxK"
+    }
+  },
+  "calendar": {
+    "events": {
+      "reel": "3fe7b1a2ppq25upkibo5eooh10",
+      "carousel": "fac1sa7rvss67ocgv0qhn8hh00"
+    },
+    "syncedAt": "2026-12-19T11:12:06.164Z"
   }
 }

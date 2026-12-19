@@ -1,8 +1,8 @@
 {
   "id": "journey-prasangka-perempuan-itu-bisikan-setan-lwcy",
-  "status": "needs_review",
+  "status": "ready",
   "created": "2026-12-19T02:23:17.266Z",
-  "updated": "2026-12-19T10:33:58.685Z",
+  "updated": "2026-12-19T11:12:07.184Z",
   "idea": {
     "theme": "prasangka perempuan itu bisikan setan",
     "feeling": "kadang sebagai perempuan kita cuma berprasangka, misal \"ehh ko si dia sinis ya…",
@@ -115,9 +115,28 @@
       "time": "2026-12-19T10:33:58.685Z",
       "by": "video-creator",
       "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-19T11:10:40.990Z",
+      "by": "pemilik",
+      "message": "Disetujui; tayang di YouTube 2026-12-21 16:00. Platform lain diposting manual kapan saja lalu dicentang"
+    },
+    {
+      "time": "2026-12-19T11:11:34.546Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-21T09:00:00.000Z: https://www.youtube.com/shorts/An1QAaZ6L40"
+    },
+    {
+      "time": "2026-12-19T11:12:05.897Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-19T11:12:07.184Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
     }
   ],
-  "note": "Reel & carousel siap ditonton",
   "script": {
     "title": "Prasangka \"Kok dia sinis ya sama aku?\" Bisa Jadi Bisikan Setan (An-Nas 4–6)",
     "beats": [
@@ -376,5 +395,36 @@
       "slide-08.jpg"
     ],
     "carouselZip": "carousel.zip"
+  },
+  "scheduledFor": "2026-12-21T16:00",
+  "posted": {
+    "youtube": {
+      "at": "2026-12-19T11:11:34.546Z",
+      "url": "https://www.youtube.com/shorts/An1QAaZ6L40"
+    }
+  },
+  "drive": {
+    "folderId": "1EKHyvcmG5gyVqA5HfSPO02w_19FvM3bI",
+    "url": "https://drive.google.com/drive/folders/1EKHyvcmG5gyVqA5HfSPO02w_19FvM3bI",
+    "uploadedAt": "2026-12-19T11:12:05.897Z",
+    "files": {
+      "reel.mp4": "1sEHAb1Icfz_HcirzXo4NRucyYwR68Scl",
+      "slide-01.jpg": "1yc-1inHQQ1qSzbRNVmY0AbNq9DN5cP0v",
+      "slide-02.jpg": "14MmaSayemGqO-COj8Zzz18_MeUof4-nQ",
+      "slide-03.jpg": "1V9XycNONhPjKA2GUVJ0mPLdbxWGkdalJ",
+      "slide-04.jpg": "1MFz6_W2apl4qlNw1wyH94ThqT8CquAZY",
+      "slide-05.jpg": "1I_6qv2S8YXMkAg1HB_xKU0N6DsqrMi41",
+      "slide-06.jpg": "13889EbHM0LgrtW0f5qW8rAXYneZ2ANjg",
+      "slide-07.jpg": "11RNAT1KOdTUppGUc7qcy-ikFVrf9l1gu",
+      "slide-08.jpg": "1ZHzxT2FLJS8MOnV0f2kT4aayoUE2ZeEy",
+      "caption.txt": "1LOCwX5nr96clE8Hn5qEObBUxVwhnwkrc"
+    }
+  },
+  "calendar": {
+    "events": {
+      "reel": "i7rgohilgaor2k5dpqrq7ej1ds",
+      "carousel": "24793t372prhp1s1cmq2unj2a0"
+    },
+    "syncedAt": "2026-12-19T11:12:07.184Z"
   }
 }

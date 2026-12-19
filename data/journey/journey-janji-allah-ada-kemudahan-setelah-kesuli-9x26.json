@@ -1,0 +1,168 @@
+{
+  "id": "journey-janji-allah-ada-kemudahan-setelah-kesuli-9x26",
+  "status": "needs_script_approval",
+  "created": "2026-12-19T12:29:49.854Z",
+  "updated": "2026-12-19T12:30:50.080Z",
+  "idea": {
+    "theme": "janji allah ada kemudahan setelah kesulitan",
+    "feeling": "lagi ada di fase sulit ? uda mulai nyerah ? suudzon sama allah ? kenapa ya kok…",
+    "angle": "",
+    "evidence": "al insyirah",
+    "ownerNotes": "lagi ada di fase sulit ? uda mulai nyerah ? suudzon sama allah ? kenapa ya kok hidup gini allah. kenapa sih ya allah ? kenapa kenapa kenapa ? jangan suudzon ya sama allah, allah lagi siapin kamu, mantesin kamu, nunggu waktu yg tepat buat kamu. asalkan kamu berusaha, tetap ikhtiar , doa, ibadah dan berlaku baik. insyaallah semua puasa itu ada hari rayanya"
+  },
+  "log": [
+    {
+      "time": "2026-12-19T12:29:49.854Z",
+      "by": "pemilik",
+      "message": "Ide: lagi ada di fase sulit ? uda mulai nyerah ? suudzon sama allah ? kenapa ya kok…"
+    },
+    {
+      "time": "2026-12-19T12:29:49.855Z",
+      "by": "pemilik",
+      "message": "Ide dari pemilik; langsung ditulis"
+    },
+    {
+      "time": "2026-12-19T12:29:50.574Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-19T12:30:50.080Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    }
+  ],
+  "note": "Naskah siap diperiksa",
+  "script": {
+    "title": "Janji Allah: Bersama Kesulitan Ada Kemudahan (Al-Insyirah 5–6), untuk yang sedang ingin menyerah",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Lagi di fase sulit, sampai mulai nyerah? Dengar ini dulu.",
+        "onScreen": "Lagi di fase sulit, sampai mulai nyerah?"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Rasanya ingin bertanya terus. Kenapa hidupku begini, ya Allah? Kenapa, kenapa, kenapa? Itu manusiawi. Hati yang lelah memang banyak bertanya.",
+        "onScreen": "\"Kenapa hidupku begini, ya Allah?\""
+      },
+      {
+        "kind": "verse",
+        "narration": "Tapi dengar janji Allah. Sesungguhnya, bersama kesulitan ada kemudahan. Sesungguhnya, bersama kesulitan ada kemudahan. Allah mengulangnya, dua kali.",
+        "onScreen": "Bersama kesulitan, ada kemudahan. Allah mengulangnya dua kali.",
+        "arabic": "فَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا ۝ إِنَّ مَعَ ٱلْعُسْرِ يُسْرًا",
+        "source": "QS. Al-Insyirah: 5–6"
+      },
+      {
+        "kind": "story",
+        "narration": "Para ulama menjelaskan, kesulitan di ayat itu satu, sedangkan kemudahannya dua. Satu kesulitan, tidak akan mengalahkan dua kemudahan.",
+        "onScreen": "Satu kesulitan tidak akan mengalahkan dua kemudahan.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Insyirah: 5–6"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Jadi, jangan suudzon sama Allah, ya. Allah tidak sedang meninggalkanmu. Allah sedang menyiapkanmu, memantaskanmu, dan menunggu waktu yang paling tepat.",
+        "onScreen": "Allah bukan meninggalkanmu. Allah sedang memantaskanmu."
+      },
+      {
+        "kind": "step",
+        "narration": "Tugasmu hari ini sederhana. Tetap ikhtiar, tetap shalat, tetap berbuat baik. Lalu bisikkan satu doa pendek, ya Allah, aku yakin janji-Mu benar.",
+        "onScreen": "Tetap ikhtiar, doa, ibadah, dan berbuat baik."
+      },
+      {
+        "kind": "cta",
+        "narration": "Ingat, setiap puasa pasti ada hari rayanya. Mari serahkan semuanya kepada Allah.",
+        "onScreen": "Setiap puasa pasti ada hari rayanya."
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Maka sesungguhnya bersama kesulitan ada kemudahan. Sesungguhnya bersama kesulitan ada kemudahan.",
+        "source": "QS. Al-Insyirah: 5–6"
+      },
+      {
+        "text": "Kata 'al-'usr' (kesulitan) disebut dengan bentuk ma'rifah sehingga yang dimaksud satu kesulitan yang sama, sedangkan 'yusr' (kemudahan) disebut nakirah sehingga kemudahannya dua. Karena itu dikatakan: satu kesulitan tidak akan mengalahkan dua kemudahan.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Insyirah: 5–6"
+      },
+      {
+        "text": "Maka apabila engkau telah selesai (dari suatu urusan), tetaplah bekerja keras (untuk urusan yang lain), dan hanya kepada Tuhanmulah engkau berharap.",
+        "source": "QS. Al-Insyirah: 7–8"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Lagi di fase sulit, sampai mulai nyerah?",
+        "body": "Sebelum kamu benar-benar berhenti, baca ini dulu."
+      },
+      {
+        "kind": "body",
+        "title": "\"Kenapa hidupku begini, ya Allah?\"",
+        "body": "Kenapa, kenapa, kenapa? Pertanyaan itu manusiawi. Hati yang lelah memang banyak bertanya. Kamu tidak sendirian merasakannya."
+      },
+      {
+        "kind": "verse",
+        "title": "Janji Allah",
+        "body": "Maka sesungguhnya bersama kesulitan ada kemudahan. Sesungguhnya bersama kesulitan ada kemudahan.",
+        "arabic": "فَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا ۝ إِنَّ مَعَ ٱلْعُسْرِ يُسْرًا",
+        "source": "QS. Al-Insyirah: 5–6"
+      },
+      {
+        "kind": "body",
+        "title": "Satu kesulitan, dua kemudahan",
+        "body": "Kesulitan di ayat itu satu, sedangkan kemudahannya dua. Satu kesulitan tidak akan mengalahkan dua kemudahan. Dan kemudahan itu datang bersama kesulitan, bukan jauh setelahnya.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Insyirah: 5–6"
+      },
+      {
+        "kind": "body",
+        "title": "Jangan suudzon sama Allah",
+        "body": "Allah bukan meninggalkanmu. Allah sedang menyiapkanmu, memantaskanmu, dan menunggu waktu yang paling tepat untukmu."
+      },
+      {
+        "kind": "body",
+        "title": "Langkah kecil hari ini",
+        "body": "Tetap ikhtiar, tetap shalat, tetap berbuat baik. Lalu bisikkan doa pendek: \"Ya Allah, aku yakin janji-Mu benar.\" Hanya kepada Allah kita berharap.",
+        "source": "QS. Al-Insyirah: 7–8"
+      },
+      {
+        "kind": "cta",
+        "title": "Setiap puasa pasti ada hari rayanya",
+        "body": "Mari serahkan semuanya kepada Allah."
+      }
+    ],
+    "caption": "Kenapa hidupku begini, ya Allah? Kalau pertanyaan itu terus muncul di kepalamu belakangan ini, nggak apa-apa. Hati yang lelah memang banyak bertanya.\n\nTapi Allah sudah menjawabnya lebih dulu: \"Maka sesungguhnya bersama kesulitan ada kemudahan. Sesungguhnya bersama kesulitan ada kemudahan.\" (QS. Al-Insyirah: 5–6). Allah mengulangnya dua kali. Para ulama menjelaskan, kesulitannya satu, kemudahannya dua. Satu kesulitan tidak akan mengalahkan dua kemudahan (Tafsir Ibnu Katsir, QS. Al-Insyirah: 5–6).\n\nAllah tidak sedang meninggalkanmu. Allah sedang menyiapkanmu, memantaskanmu, dan menunggu waktu yang paling tepat. Tugas kita tetap ikhtiar, berdoa, beribadah, dan berbuat baik, lalu hanya kepada Allah kita berharap (QS. Al-Insyirah: 7–8).\n\nSetiap puasa pasti ada hari rayanya. Mari serahkan semuanya kepada Allah, dan berbaik sangka bahwa janji Allah selalu benar.",
+    "hashtags": [
+      "renunganislami",
+      "alinsyirah",
+      "bersamakesulitanadakemudahan",
+      "janjiallah",
+      "husnudzon",
+      "motivasiislami",
+      "pengingatdiri",
+      "healingislami",
+      "sabar",
+      "tawakal",
+      "muslimahindonesia",
+      "quotesislami",
+      "kajianislam",
+      "hijrah"
+    ],
+    "shortTitle": "Lagi di Fase Sulit? Janji Allah di Al-Insyirah: Bersama Kesulitan Ada Kemudahan",
+    "voice": "male"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "Syariat: landasannya benar. Teks Arab QS. Al-Insyirah: 5–6 sudah tepat, dan terjemahannya sesuai. Penjelasan 'satu kesulitan tidak akan mengalahkan dua kemudahan' (al-'usr ma'rifah, yusr nakirah) memang masyhur dan dibawakan Ibnu Katsir di tafsir ayat ini. Tidak ada hadits lemah, tidak ada gambar tokoh, tidak ada khilafiyah. Di narasi tidak ada huruf Arab atau transliterasi. Tidak ada 'Dia' untuk Allah.",
+      "Hook sudah kuat: kalimat pertama 7 kata, seluruh hook 10 kata. Hook langsung menyebut keadaan penonton dan memberi alasan untuk terus menonton ('Dengar ini dulu'). Teks layarnya cocok jadi judul besar.",
+      "Alurnya jelas: hook → validasi ('Kenapa, kenapa, kenapa? Itu manusiawi') → satu ayat inti beserta tafsirnya → penguatan → langkah kecil → ajakan bertawakal. Ajakan penutupnya lembut dan tidak meminta simpan, kirim, like, atau follow.",
+      "Kalimat yang layak di-screenshot: 'Satu kesulitan tidak akan mengalahkan dua kemudahan.' dan 'Setiap puasa pasti ada hari rayanya.' Isinya setia pada catatan pemilik.",
+      "Saran opsional (tidak wajib), beat 'story': frasa 'Para ulama menjelaskan,' boleh dibuang. Sumbernya sudah tampil di layar, jadi narasi bisa langsung: 'Kesulitan di ayat itu satu, sedangkan kemudahannya dua.'",
+      "Saran opsional, beat feeling ke-2 dan slide 5: 'Allah sedang menyiapkanmu, memantaskanmu, dan menunggu waktu yang paling tepat' terdengar seperti memastikan maksud Allah atas keadaan tiap orang. Bisa dilunakkan menjadi 'Bisa jadi Allah sedang menyiapkanmu…' supaya tetap husnuzan tanpa memastikan hal yang ghaib.",
+      "Saran opsional, beat step: doa 'Ya Allah, aku yakin janji-Mu benar' adalah doa bebas dan tidak masalah. Kalau mau lebih kuat, bisa ditambah doa ma'tsur pendek seperti 'Hasbunallah wa ni'mal wakil' (QS. Ali 'Imran: 173), tapi narasinya cukup membaca maknanya saja.",
+      "Suara male cocok untuk materi ini dan wajar diucapkan. Carousel sudah lengkap dari cover sampai ajakan, dan teks per slide singkat."
+    ]
+  }
+}
