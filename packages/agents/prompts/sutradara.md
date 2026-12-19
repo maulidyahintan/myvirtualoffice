@@ -128,6 +128,11 @@ oleh template animasi Remotion milik channel.
     bersin lucu "Hacih!", lalu terguling pelan ke samping di rumput dan bangun lagi sambil menggeleng-gelengkan
     kepala; tulisan "Hacih!" ikut tergambar, cocok di garden / yard / playground saat Mochi bermain di rumput atau
     mencium bunga; sekali jalan, pakai `at` supaya bersinnya pas dengan kalimatnya; pakai expression "calm"),
+    `chasing-toy-car-and-tumbling` (berlari kecil mengejar mobil mainan merah yang meluncur di rumput, mencoba
+    menepuknya dengan kaki depan tapi mobilnya keburu meluncur pergi, lalu terguling pelan ke samping dengan lucu dan
+    bangun lagi sambil menggeleng-gelengkan kepala; mobil mainannya ikut tergambar, cocok di garden / yard /
+    playground saat Mochi bermain; sekali jalan, pakai `at` supaya gulingannya pas dengan kalimatnya; pakai
+    expression "calm"),
     `wandering-lost` (Mochi yang basah kuyup berjalan pelan dengan bingung sambil menoleh ke kiri lalu ke kanan,
     berhenti, badannya gemetar pelan dengan tetes air menetes dari bulunya, lalu mengeong lirih "meong..."; cocok
     di night-storm / rainy-window / house-front / yard saat Mochi tersesat kehujanan dan mencari jalan pulang;
