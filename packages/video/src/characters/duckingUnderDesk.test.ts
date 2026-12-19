@@ -1,4 +1,8 @@
 import { describe, expect, it } from 'vitest';
+/** Mother.tsx's MOTHER_KNEEL_DROP (importing Mother.tsx here would load its fonts). */
+const MOTHER_KNEEL_DROP = 80;
+/** Mother's hands reach this far above the spot they rest on (her rig px). */
+const MOTHER_HAND_HEIGHT_PX = 30;
 import type { ArmPose } from './motion';
 import { frontPalm } from './scratchingHead';
 import {
@@ -13,6 +17,9 @@ import {
   DUCK_FRAMES,
   FULLY_DUCKED,
   MOTHER_BESIDE_X,
+  MOCHI_TO_CHILD_SCALE,
+  MOCHI_UNDER_X,
+  motherTopInChildRig,
   MOTHER_LEFT_SHOULDER,
   MOTHER_RIGHT_SHOULDER,
   MOTHER_TO_CHILD_SCALE,
@@ -102,8 +109,16 @@ describe('Mother ducking beside the desk', () => {
     expect(distance(unmirroredPalm(kanan, MOTHER_RIGHT_SHOULDER, MOTHER_UPPER_ARM, MOTHER_FOREARM_TO_PALM), mirroredRight)).toBeLessThan(HAND_RADIUS_PX);
   });
 
-  it('kneels clear of the desk, to its right', () => {
+  it('kneels under the desk: between its legs, her ducked hands below its top', () => {
     const halfKneelingWidth = 102 * MOTHER_TO_CHILD_SCALE;
-    expect(MOTHER_BESIDE_X - halfKneelingWidth).toBeGreaterThan(DESK.right - DESK.legWidthPx);
+    expect(MOTHER_BESIDE_X + halfKneelingWidth).toBeLessThan(DESK_RIGHT_LEG_X - DESK.legWidthPx / 2);
+    expect(motherTopInChildRig(MOTHER_KNEEL_DROP, MOTHER_HAND_HEIGHT_PX)).toBeGreaterThan(DESK.topY + DESK.topThicknessPx);
+  });
+
+  it('leaves room for Mochi between Mamas and Mother', () => {
+    const mochiHalfWidth = 110 * MOCHI_TO_CHILD_SCALE;
+    const motherLeft = MOTHER_BESIDE_X - 102 * MOTHER_TO_CHILD_SCALE;
+    expect(MOCHI_UNDER_X + mochiHalfWidth).toBeLessThan(motherLeft);
+    expect(MOCHI_UNDER_X - mochiHalfWidth).toBeGreaterThan(220);
   });
 });

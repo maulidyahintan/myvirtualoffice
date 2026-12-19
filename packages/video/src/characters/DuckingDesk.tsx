@@ -1,10 +1,23 @@
-// The sturdy wooden study desk Mamas ducks under ('ducking-under-desk'), and Mother kneeling beside it with her
-// head ducked and both hands over it. Drawn in Mamas's rig, outside his body's sway so the desk stands still.
+// The long sturdy wooden desk Mamas ducks under ('ducking-under-desk'), with Mother kneeling under it beside him,
+// her head ducked and both hands over it, and Mochi curled up between them covering its head. Drawn in Mamas's
+// rig, outside his body's sway so the desk stands still.
 import React from 'react';
 import type { RigProps } from './motion';
 import { eyelid } from './motion';
+import { COVERED_FRAME } from './coveringHead';
+import { Mochi } from './Mochi';
 import { Mother } from './Mother';
-import { DESK, DESK_LEFT_LEG_X, DESK_RIGHT_LEG_X, MOTHER_BESIDE_X, MOTHER_TO_CHILD_SCALE, motherBesideTransform } from './duckingUnderDesk';
+import {
+  DESK,
+  DESK_LEFT_LEG_X,
+  DESK_RIGHT_LEG_X,
+  MOCHI_TO_CHILD_SCALE,
+  MOCHI_UNDER_X,
+  MOTHER_BESIDE_X,
+  MOTHER_TO_CHILD_SCALE,
+  mochiUnderTransform,
+  motherBesideTransform,
+} from './duckingUnderDesk';
 
 const WOOD = '#B07A4C';
 const WOOD_LIGHT = '#C99566';
@@ -20,6 +33,9 @@ const MOTHER_SEED = 2;
 /** Mother looks towards Mamas, on her left (screen left). */
 const LOOK_AT_MAMAS = -1;
 const MOTHER_SHADOW_RX = 150;
+/** Mochi's seed in the rigs, so its blinking differs from the others'. */
+const MOCHI_SEED = 3;
+const MOCHI_SHADOW_RX = 90;
 const MOTHER_SHADOW_RY_PX = 10;
 
 const Leg: React.FC<{ x: number; top: number; bottom: number; fill: string }> = ({ x, top, bottom, fill }) => (
@@ -42,7 +58,7 @@ export const StudyDesk: React.FC = () => {
   );
 };
 
-/** Mother kneeling beside the desk, ducking with both hands over her head, quietly looking at Mamas. */
+/** Mother kneeling under the desk beside Mamas, ducking with both hands over her head, quietly looking at Mamas. */
 export const MotherBesideDesk: React.FC<{ rig: RigProps }> = ({ rig }) => {
   const motherRig: RigProps = {
     ...rig,
@@ -62,6 +78,32 @@ export const MotherBesideDesk: React.FC<{ rig: RigProps }> = ({ rig }) => {
       <ellipse cx={MOTHER_BESIDE_X} cy={DESK.floorY} rx={MOTHER_SHADOW_RX} ry={MOTHER_SHADOW_RY_PX * MOTHER_TO_CHILD_SCALE} fill="rgba(0,0,0,0.15)" />
       <g transform={motherBesideTransform()}>
         <Mother {...motherRig} />
+      </g>
+    </g>
+  );
+};
+
+/** Mochi curled up under the desk between Mamas and Mother, its paws over its head (already there when they come). */
+export const MochiUnderDesk: React.FC<{ rig: RigProps }> = ({ rig }) => {
+  const mochiRig: RigProps = {
+    ...rig,
+    bicara: false,
+    lambai: false,
+    seed: MOCHI_SEED,
+    tutup: eyelid(rig.f, MOCHI_SEED),
+    mulut: { buka: 0, bulat: 0 },
+    jalan: null,
+    action: 'covering-head-with-paws',
+    // already curled up when they come, peeking out now and then as the scene goes on
+    actionFrames: COVERED_FRAME + rig.f,
+    heldItem: undefined,
+    carriedCat: undefined,
+  };
+  return (
+    <g>
+      <ellipse cx={MOCHI_UNDER_X} cy={DESK.floorY} rx={MOCHI_SHADOW_RX} ry={MOTHER_SHADOW_RY_PX * MOCHI_TO_CHILD_SCALE} fill="rgba(0,0,0,0.15)" />
+      <g transform={mochiUnderTransform()}>
+        <Mochi {...mochiRig} />
       </g>
     </g>
   );

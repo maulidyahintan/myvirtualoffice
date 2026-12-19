@@ -27,6 +27,7 @@ import { handshakePair } from './characters/shakingHands';
 import { drawOrder, mochiLeavesRow, rowAtStart, stageInteractions } from './characters/staging';
 import { FRONT_DOOR, FrontDoor } from './backgrounds/HouseFront';
 import { DOOR_STANCE_X, doorOpen, doorReach, placeAroundDoor } from './backgrounds/door';
+import { DESK_PICTURE_SHIFT_X, DRAWN_UNDER_DESK } from './characters/duckingUnderDesk';
 import { Foreground } from './backgrounds/Foreground';
 import { ScenePropsLayer } from './props/SceneProps';
 import { CharacterFigure, CHARACTER_SCALE, type Entrance } from './characters/CharacterFigure';
@@ -734,14 +735,20 @@ export const SceneView: React.FC<{
   const bedSeat = staging.sitterOnBed && bedFoot ? { x: bedFoot.x + BED_SEAT_OFFSET.x, y: bedFoot.y + BED_SEAT_OFFSET.y } : undefined;
   const mochiLepas = Boolean(kasur || dikelilingi || mochiStartledOnBed || mochiCoveringOnBed || mochiLeavesRow(staging));
   // abaikan id karakter lama yang sudah tidak ada (misal dari episode sebelum konsep berubah)
+  // Mamas ducking under the desk: the desk picture draws Mother and Mochi under it with him
+  const underDesk = data.actions?.some((a) => a.character === 'mamas' && a.action === 'ducking-under-desk') ?? false;
   const urut = isDoa
     ? []
-    : data.characters.filter((id) => id in CHARACTER_SCALE && !(mochiLepas && id === 'mochi') && id !== staging.sitterOnBed);
+    : data.characters.filter(
+        (id) => id in CHARACTER_SCALE && !(mochiLepas && id === 'mochi') && id !== staging.sitterOnBed && !(underDesk && DRAWN_UNDER_DESK.includes(id)),
+      );
   const tinggiDari = (id: KarakterId) => (vertikal ? 470 : TINGGI_DASAR) * CHARACTER_SCALE[id];
   // tokoh berdiri di kanan kasur supaya Mochi yang tidur di ujungnya (atau anak yang duduk di kasur) tidak tertutup
   const kasurDipakai = kasur ?? (bedSeat ? bedFoot : undefined);
   const geserKasur = kasurDipakai && urut.length ? Math.max(0, kasurDipakai.x + 110 + (tinggiDari(urut[0]) * 240) / 400 / 2 - posisiX(urut.length, vertikal)[0]) : 0;
-  const xs = posisiX(urut.length, vertikal).map((x) => x + geserKasur);
+  // Mamas under the desk stands left of centre so the whole desk, with Mother and Mochi under it, is in the middle
+  const geserMeja = (id: KarakterId) => (underDesk && id === 'mamas' ? (DESK_PICTURE_SHIFT_X * tinggiDari('mamas')) / 400 : 0);
+  const xs = posisiX(urut.length, vertikal).map((x, i) => x + geserKasur - geserMeja(urut[i]));
   // a scene whose actions change keeps everyone at the spot they started on
   const barisAwal = sequenced ? rowAtStart(data.characters.filter((id) => id in CHARACTER_SCALE), activeActions(timed, 0), { hasBed: Boolean(bedFoot) }) : [];
   const xsAwal = posisiX(barisAwal.length, vertikal);
@@ -853,7 +860,8 @@ export const SceneView: React.FC<{
     // the whole fall must stay in view: one wide shot for the scene
     rencana.splice(0, rencana.length, { shot: 'lebar', mulai: 0, durasi });
   }
-  if (wideShot) rencana.splice(0, rencana.length, { shot: 'lebar', mulai: 0, durasi });
+  // under the desk all three must stay in view, so the camera keeps the whole desk
+  if (wideShot || underDesk) rencana.splice(0, rencana.length, { shot: 'lebar', mulai: 0, durasi });
   // karakter yang baru berjalan masuk harus terlihat: jangan buka dengan close-up
   if (adaYangBaru && ['dekat', 'reaksi', 'bahu'].includes(rencana[0].shot)) rencana[0].shot = 'sedang';
   const iShot = Math.max(0, rencana.findLastIndex((r) => frame >= r.mulai));

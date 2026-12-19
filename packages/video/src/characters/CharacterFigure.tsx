@@ -14,7 +14,7 @@ import { shoutMouth, startleJump } from './reactions';
 import { sobBounce } from './emotion';
 import { Sofa } from './Sofa';
 import { SideSwingPicture } from './SideSwing';
-import { MotherBesideDesk, StudyDesk } from './DuckingDesk';
+import { MochiUnderDesk, MotherBesideDesk, StudyDesk } from './DuckingDesk';
 import { ContactShadow, PaintedShading } from './PaintedShading';
 
 /** Cara karakter muncul di adegan. */
@@ -211,6 +211,7 @@ export const CharacterFigure: React.FC<Props> = ({
       )}
       {underDesk && (
         <PaintedShading>
+          <MochiUnderDesk rig={rig} />
           <MotherBesideDesk rig={rig} />
         </PaintedShading>
       )}

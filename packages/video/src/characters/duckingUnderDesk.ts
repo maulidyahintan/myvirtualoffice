@@ -1,6 +1,7 @@
-// Ducking under a desk (action 'ducking-under-desk'): Mamas crouches under a sturdy wooden study desk, his head
+// Ducking under a desk (action 'ducking-under-desk'): Mamas crouches under a long sturdy wooden desk, his head
 // ducked low; one hand slowly comes up to cover his head while the other grips the desk's leg tightly. Mother
-// kneels beside the desk, ducking her head too with both hands over it. Pure functions of the frames since the
+// kneels under the same desk beside him, ducking her head with both hands over it, and Mochi curls up between them
+// covering its head with its paws. Pure functions of the frames since the
 // action started, in Mamas's 240×400 rig (Mother's arms in her own rig), unit-tested.
 import { mixPose, type ArmPose } from './motion';
 import { reachFrontArm } from './scratchingHead';
@@ -36,15 +37,21 @@ export const CHILD_SHOULDER_LIFT_PX = 12;
 /** Spot on the side of the cap the front hand covers (head drawing coordinates). */
 export const CAP_COVER_SPOT: Point = { x: 172, y: 86 };
 
-/** The study desk in Mamas's rig: its top above his ducked head, a leg either side of him (rig px). */
-export const DESK = { left: -10, right: 262, topY: 70, topThicknessPx: 20, legWidthPx: 22, floorY: 392 } as const;
+/**
+ * The desk in Mamas's rig: long enough for Mamas, Mochi and kneeling Mother side by side, its top above Mother's
+ * ducked hands; Mamas grips its left leg (rig px).
+ */
+export const DESK = { left: -10, right: 720, topY: -50, topThicknessPx: 22, legWidthPx: 24, floorY: 392 } as const;
 export const DESK_LEFT_LEG_X = DESK.left + 30;
 export const DESK_RIGHT_LEG_X = DESK.right - 30;
 /** Where the back hand grips the left desk leg (Mamas's rig px, on stage). */
 export const DESK_GRIP_Y = 318;
 
-/** Mother kneels to the right of the desk; her rig is drawn this much bigger than Mamas's (1.22 / 0.82). */
-export const MOTHER_BESIDE_X = 400;
+/** Mother kneels under the desk's right end; her rig is drawn this much bigger than Mamas's (1.22 / 0.82). */
+export const MOTHER_BESIDE_X = 520;
+/** Mochi curls up under the desk between Mamas and Mother, at its own size (0.5 / 0.82). */
+export const MOCHI_UNDER_X = 292;
+export const MOCHI_TO_CHILD_SCALE = 0.5 / 0.82;
 const RIG_CENTRE_X = 120;
 export const MOTHER_TO_CHILD_SCALE = 1.22 / 0.82;
 /** Mother's head and shoulders (see Mother.tsx), and how far her palm's centre lies past the wrist. */
@@ -136,7 +143,28 @@ export function motherDuckArms(elapsed: number): { kiri: ArmPose; kanan: ArmPose
   return { kiri: mixPose(MOTHER_REST_POSE, leftPose, t), kanan: mixPose(MOTHER_REST_POSE, rightPose, t) };
 }
 
-/** Where Mother's rig sits in Mamas's rig: beside the desk, scaled to her size around her feet. */
+/** How far the middle of the desk picture lies right of Mamas (rig px): he is placed this much left of centre. */
+export const DESK_PICTURE_SHIFT_X = (DESK.left + DESK.right) / 2 - RIG_CENTRE_X;
+
+/** Who the desk picture already draws besides Mamas, so the scene does not draw them a second time. */
+export const DRAWN_UNDER_DESK: readonly string[] = ['mother', 'mochi'];
+
+/** Where another rig stands in Mamas's rig: at `x` on the floor, scaled to its size around its feet. */
+const placedRig = (x: number, scale: number): string => `translate(${x} ${DESK.floorY}) scale(${scale}) translate(${-RIG_CENTRE_X} ${-DESK.floorY})`;
+
+/** Where Mother's rig sits in Mamas's rig: under the desk, scaled to her size around her feet. */
 export function motherBesideTransform(): string {
-  return `translate(${MOTHER_BESIDE_X} ${DESK.floorY}) scale(${MOTHER_TO_CHILD_SCALE}) translate(${-RIG_CENTRE_X} ${-DESK.floorY})`;
+  return placedRig(MOTHER_BESIDE_X, MOTHER_TO_CHILD_SCALE);
+}
+
+/** Where Mochi's rig sits in Mamas's rig: under the desk between the two. */
+export function mochiUnderTransform(): string {
+  return placedRig(MOCHI_UNDER_X, MOCHI_TO_CHILD_SCALE);
+}
+
+/** How high Mother's hands reach when she is fully ducked, in Mamas's rig (her kneel drop in her own rig px). */
+export function motherTopInChildRig(kneelDropPx: number, handHeightPx: number): number {
+  const { left } = motherHandTargets(FULLY_DUCKED);
+  const topInHerRig = left.y + kneelDropPx - handHeightPx;
+  return DESK.floorY + (topInHerRig - DESK.floorY) * MOTHER_TO_CHILD_SCALE;
 }
