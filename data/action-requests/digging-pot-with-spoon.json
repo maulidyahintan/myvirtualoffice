@@ -10,7 +10,10 @@
       "scene": 3
     }
   ],
-  "status": "requested",
+  "status": "ready",
   "created": "2026-12-16T09:14:58.073Z",
-  "updated": "2026-12-16T09:14:58.073Z"
+  "updated": "2026-12-16T13:43:25.650Z",
+  "note": "Aksi baru `digging-pot-with-spoon` sudah jadi, dan hanya Mamas yang boleh memakainya. Mamas berjongkok pelan di depan pot kecil di sebelah kanannya. Pot dari tanah liat itu berisi tanah dan satu tunas kecil. Ia mengangkat sendok kecil, membidik tanah sebentar dengan gerakan geser yang sangat halus, lalu menurunkan sendok perlahan sampai ujungnya baru menyentuh tanah. Sesudah itu ia diam di posisi itu sambil menatap ujung sendok. Typecheck ketiga paket dan seluruh test lolos, termasuk test baru yang memastikan sendok tidak pernah masuk ke bawah permukaan tanah. Tampilan gambarnya belum dicek mata; itu baru terlihat di klip contoh.",
+  "branch": "action/digging-pot-with-spoon",
+  "sample": "aksi-digging-pot-with-spoon.mp4"
 }

@@ -1,0 +1,16 @@
+{
+  "name": "walking-hand-in-hand",
+  "description": "Mamas menggandeng tangan Ibu, berjalan pelan berdua ke pasir dekat air lalu berdiri bergandengan; saat ombak kecil menyapu kakinya Mamas sedikit berjinjit lalu tertawa geli.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "ombak-besar-di-pantai-mamas-takut-siapa--67fa",
+      "scene": 10
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-19T06:52:31.688Z",
+  "updated": "2026-12-19T06:52:31.688Z"
+}

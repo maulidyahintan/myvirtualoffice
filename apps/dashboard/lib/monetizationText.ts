@@ -51,3 +51,25 @@ export function paceText(r: Pick<RequirementProgress, 'dailyRate' | 'neededPerDa
   if (r.neededPerDay === 0) return 'sudah terpenuhi';
   return `butuh ${formatNumber(r.neededPerDay)} ${r.unit}/hari, ${now}`;
 }
+
+const MS_PER_MINUTE = 60_000;
+const MINUTES_PER_HOUR = 60;
+const HOURS_PER_DAY = 24;
+
+/** How long ago, in words: "baru saja", "15 menit lalu", "3 jam lalu", "2 hari lalu". */
+export function agoText(fromIso: string, now: Date): string {
+  const minutes = Math.max(0, Math.floor((now.getTime() - Date.parse(fromIso)) / MS_PER_MINUTE));
+  if (minutes < 1) return 'baru saja';
+  if (minutes < MINUTES_PER_HOUR) return `${minutes} menit lalu`;
+  const hours = Math.floor(minutes / MINUTES_PER_HOUR);
+  if (hours < HOURS_PER_DAY) return `${hours} jam lalu`;
+  return `${Math.floor(hours / HOURS_PER_DAY)} hari lalu`;
+}
+
+/** "19 Desember 2026 pukul 08.15 WIB (3 jam lalu)": when the numbers were last taken, in the channel's time zone. */
+export function lastUpdatedText(takenAtIso: string, timeZone: string, now: Date): string {
+  const parts = new Intl.DateTimeFormat('en-CA', { timeZone, year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(new Date(takenAtIso));
+  const part = (type: string) => parts.find((p) => p.type === type)?.value ?? '';
+  const zone = timeZone === 'Asia/Jakarta' ? ' WIB' : '';
+  return `${formatDate(`${part('year')}-${part('month')}-${part('day')}`)} pukul ${part('hour')}.${part('minute')}${zone} (${agoText(takenAtIso, now)})`;
+}

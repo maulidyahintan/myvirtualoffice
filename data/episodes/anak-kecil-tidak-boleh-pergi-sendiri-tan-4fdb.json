@@ -1,0 +1,660 @@
+{
+  "id": "anak-kecil-tidak-boleh-pergi-sendiri-tan-4fdb",
+  "created": "2026-12-18T06:59:57.259Z",
+  "modified": "2026-12-18T14:26:14.488Z",
+  "status": "scheduled",
+  "idea": {
+    "title": "Anak kecil tidak boleh pergi sendiri tanpa orang dewasa",
+    "series": "asbabun-nuzul",
+    "age": "4-6",
+    "moralMessage": "jadi kemanapun kamu pergi harus izin ibu, tidak boleh pergi sendiri atau hanya dengan teman tanpa izin ke ibu. benar allah menjaga kita, tapi izin orang tua itu wajib ya",
+    "reason": "Ide dari pemilik channel",
+    "references": [],
+    "format": "short"
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-12-18T06:59:57.259Z",
+      "by": "pemilik",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-18T06:59:57.259Z",
+      "by": "pemilik",
+      "message": "Kembaran Shorts dari episode anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67"
+    },
+    {
+      "time": "2026-12-18T06:59:57.261Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-18T06:59:58.218Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-18T07:00:28.335Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T07:00:28.824Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-18T07:00:58.726Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T07:00:59.213Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-18T07:01:20.617Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T07:01:21.084Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-18T07:01:49.359Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T07:01:49.917Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-18T07:02:36.425Z",
+      "by": "pemilik",
+      "message": "Adegan 2 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-18T07:03:08.595Z",
+      "by": "pemilik",
+      "message": "Adegan 1 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-18T07:03:52.016Z",
+      "by": "pemilik",
+      "message": "Adegan 1 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-18T07:05:40.087Z",
+      "by": "pemilik",
+      "message": "Adegan 4 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-18T07:05:43.125Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-18T07:05:43.822Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-18T07:05:53.984Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T07:06:03.282Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T07:06:03.883Z",
+      "by": "sutradara",
+      "message": "Adegan 1 butuh aksi baru \"pulling-friend-by-hand\" (Mamas memegang tangan Ali dan menariknya dengan semangat menuju pagar, badan condong ke depan sambil melangkah kecil-kecil, Ali ikut terseret pelan sambil tertawa.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-18T07:06:03.884Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-18T14:05:36.293Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-18T14:05:37.432Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 4 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-18T14:05:44.453Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/4)"
+    },
+    {
+      "time": "2026-12-18T14:05:52.771Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/4)"
+    },
+    {
+      "time": "2026-12-18T14:06:01.987Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/4)"
+    },
+    {
+      "time": "2026-12-18T14:06:12.926Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (4/4)"
+    },
+    {
+      "time": "2026-12-18T14:06:12.926Z",
+      "by": "pengisi-suara",
+      "message": "4 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-12-18T14:07:18.706Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-18T14:07:19.402Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-18T14:10:17.062Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-18T14:16:25.785119Z",
+      "by": "pemilik",
+      "message": "Adegan 2: Ibu tidak lagi membuka pintu supaya Ibu, Mamas, dan Mochi masuk bingkai vertikal; render ulang"
+    },
+    {
+      "time": "2026-12-18T14:16:26.827Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-18T14:19:16.837Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-18T14:25:46.332Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-20 18:30"
+    },
+    {
+      "time": "2026-12-18T14:25:47.049Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-18T14:26:12.868Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Asbabun Nuzul Shorts\""
+    },
+    {
+      "time": "2026-12-18T14:26:12.869Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-20T11:30:00.000Z"
+    },
+    {
+      "time": "2026-12-18T14:26:12.870Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-12-18T14:26:14.488Z",
+      "by": "channel-manager",
+      "message": "Gagal mengirim ke Facebook: Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+    }
+  ],
+  "twin": "anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67",
+  "statusNote": "Terjadwal tayang 2026-12-20T11:30:00.000Z",
+  "script": {
+    "title": "Mau Pergi? Izin Ibu Dulu! #shorts",
+    "summary": "Mamas mengajak Ali ke taman tanpa bilang Ibu. Ibu menahan dengan lembut, dan Mochi ikut menghadang di pintu. Anak kecil tidak boleh pergi sendiri atau hanya berdua teman. Izin Ibu dulu, karena kalau Ibu ridha, Allah juga ridha. Mamas pun minta izin, Ibu mengangguk, lalu ikut menemani ke taman.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ali, ayo main yuk, kita ke lapangan komplek sebelah saja! Seru loh!",
+        "visualDirection": "Teras depan rumah (house-front), Mamas menarik tangan Ali menuju pagar dengan semangat, suasana siang cerah."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Eits, Mas! Mau kemana ? Anak kecil tidak boleh pergi sendiri ya. Walau berdua dengan Ali, harus izin Ibu.",
+        "visualDirection": "Teras (house-front), Ibu keluar dengan lembut, Mochi berguling melintang di depan pintu sambil mengibas ekor, Mamas dan Ali berhenti lalu tertawa kecil."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Izin Ibu dulu, ya. Kalau Ibu ridha, Allah juga ridha. Rasulullah bersabda, artinya: 'Ridha Allah ada pada ridha orang tua.' (HR. at-Tirmidzi)",
+        "visualDirection": "Teras (house-front), Ibu berjongkok sejajar Mamas dan Ali yang mengangguk bersama, teks layar 'Rasulullah ﷺ' dan tulisan Arab hadits tampil lembut."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ibu, Mamas boleh ke lapangan main bola? Berdua sama Ali bu. Teman-teman, ke mana pun perginya, jangan lupa izin Ibu dulu ya!",
+        "visualDirection": "Di teras (house-front) Ibu mengangguk tersenyum dan Ali melambai minta izin ke rumahnya, lalu saat 'Asyik, Ibu ikut!' pindah ke taman bermain (playground) dengan Mamas, Ali, dan Ibu bergandengan serta Mochi mengikuti riang."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "hadits",
+        "arabicText": "رِضَى الرَّبِّ فِي رِضَى الْوَالِدِ، وَسَخَطُ الرَّبِّ فِي سَخَطِ الْوَالِدِ",
+        "latin": "",
+        "translation": "Ridha Allah ada pada ridha orang tua, dan murka Allah ada pada murka orang tua.",
+        "source": "HR. at-Tirmidzi no. 1899 (dishahihkan oleh al-Albani)"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Jumlah kata: 63 (8 + 19 + 22 + 14), masih di bawah batas 65. Naskah hanya membahas satu konsep: izin kepada Ibu sebelum pergi. Semua kalimat paling panjang 12 kata.",
+      "Hook scene 1 sudah lolos. Panjangnya 8 kata, langsung berupa kejadian yang memancing reaksi ('Tidak usah bilang Ibu!'), dan dijawab cepat di scene 2. Tidak ada clickbait.",
+      "Perilaku negatif sudah dikoreksi dan diselesaikan. Mamas akhirnya minta izin, lalu Ibu menemani ke taman. Tidak ada ancaman yang menakut-nakuti.",
+      "Syariat aman. Lafaz hadits tidak dibacakan, hanya sumber dan artinya. Tulisan Arab cukup tampil di layar. Nabi tidak divisualkan, hanya teks 'Rasulullah ﷺ'.",
+      "Logika visual scene 2 kurang pas. Mamas dan Ali sedang menuju PAGAR, tapi Mochi menghadang PINTU. Ganti narasinya jadi 'Lihat, Mochi ikut menghadang pagar!' dan sesuaikan arahan visualnya: Mochi berguling melintang di depan pagar.",
+      "Saran untuk scene 3: tulis 'Rasulullah ﷺ bersabda' di narasi/teks layar supaya adab shalawat terlihat. Jumlah kata yang diucapkan tidak berubah.",
+      "Saran untuk scene 4: kalimat Mamas melompat dari bertanya ('boleh ke taman?') langsung ke 'Asyik, Ibu ikut!' tanpa jawaban Ibu yang terdengar. Kalau mau lebih jelas, ganti 'Asyik, Ibu ikut!' dengan 'Ibu mengangguk! Asyik!'. Jumlah katanya hampir sama.",
+      "Untuk produksi: scene 4 pindah latar di tengah scene (house-front ke playground). Pastikan tim visual siap dengan transisi lembut. Kalau sulit, scene ini bisa dipecah jadi dua scene tanpa menambah kata.",
+      "Belum ada ajakan langsung ke penonton (catatan, bukan alasan revisi). Kalau ada ruang, ubah penutup jadi 'Ayo ucapkan: izin Ibu dulu!' tanpa melewati 65 kata. Misalnya, ganti 'Ke mana pun' dengan 'Ayo ucapkan'."
+    ],
+    "humanCheck": [
+      "Dalil 1 (hadits): HR. at-Tirmidzi no. 1899, dari Abdullah bin 'Amr. Teks: 'رِضَى الرَّبِّ فِي رِضَى الْوَالِدِ، وَسَخَطُ الرَّبِّ فِي سَخَطِ الْوَالِدِ'. Terjemah: 'Ridha Allah ada pada ridha orang tua, dan murka Allah ada pada murka orang tua.' Cocokkan nomor hadits dengan edisi yang dipakai, karena penomoran bisa berbeda antar-cetakan. Cek juga status dari al-Albani: tercatat di Shahih at-Tirmidzi dan as-Silsilah ash-Shahihah no. 516, dengan status hasan/shahih.",
+      "Lafaz aslinya 'al-walid', secara harfiah ayah atau orang tua. Narasi menerapkannya ke Ibu ('Kalau Ibu ridha, Allah juga ridha'). Ini penerapan yang umum dan wajar, tapi tolong pastikan Anda nyaman dengan penyederhanaan ini untuk anak.",
+      "Kalimat 'Anak kecil tidak boleh pergi sendiri. Walau berdua Ali, harus izin Ibu' adalah nasihat keselamatan/adab, bukan dalil. Pastikan tidak tampil seolah-olah bagian dari hadits.",
+      "Pastikan teks Arab hadits yang tampil di layar memakai harakat yang benar dan tidak dibacakan oleh pengisi suara.",
+      "Judul '#shorts' memakai tanda seru ('Izin Ibu Dulu!'). Isinya sesuai dengan video, jadi bukan clickbait, tapi tetap cek thumbnail-nya."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ali, ayo main yuk, kita ke lapangan komplek sebelah saja! Seru loh!",
+      "background": "house-front",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "happy",
+      "screenText": "Mau ke mana?",
+      "voiceTone": "bersemangat dan ceria",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "ball"
+        },
+        {
+          "character": "friend",
+          "action": "approaching",
+          "at": "kita ke lapangan"
+        }
+      ],
+      "requestedAction": {
+        "name": "pulling-friend-by-hand",
+        "character": "mamas",
+        "description": "Mamas memegang tangan Ali dan menariknya dengan semangat menuju pagar, badan condong ke depan sambil melangkah kecil-kecil, Ali ikut terseret pelan sambil tertawa."
+      },
+      "moods": [
+        {
+          "character": "friend",
+          "expression": "surprised",
+          "at": "Seru loh"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Eits, Mas! Mau kemana ? Anak kecil tidak boleh pergi sendiri ya. Walau berdua dengan Ali, harus izin Ibu.",
+      "background": "house-front",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Izin dulu!",
+      "voiceTone": "lembut tapi tegas",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "ball"
+        },
+        {
+          "character": "mamas",
+          "action": "startled",
+          "at": "Eits"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Anak kecil"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Eits"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Walau berdua"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Izin Ibu dulu, ya. Kalau Ibu ridha, Allah juga ridha. Rasulullah bersabda, artinya: 'Ridha Allah ada pada ridha orang tua.' (HR. at-Tirmidzi)",
+      "background": "house-front",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Ridha orang tua",
+      "prayer": {
+        "arabic": "رِضَى الرَّبِّ فِي رِضَى الْوَالِدِ، وَسَخَطُ الرَّبِّ فِي سَخَطِ الْوَالِدِ",
+        "latin": "",
+        "meaning": "Ridha Allah ada pada ridha orang tua, dan murka Allah ada pada murka orang tua. (HR. at-Tirmidzi no. 1899)"
+      },
+      "voiceTone": "hangat dan lembut",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mochi",
+          "action": "circling",
+          "at": "Rasulullah bersabda"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Kalau Ibu ridha"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ibu, Mamas boleh ke lapangan main bola? Berdua sama Ali bu. Teman-teman, ke mana pun perginya, jangan lupa izin Ibu dulu ya!",
+      "background": "house-front",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Izin Ibu dulu",
+      "voiceTone": "sopan lalu ceria",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "ball"
+        },
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Berdua sama Ali"
+        },
+        {
+          "character": "mochi",
+          "action": "circling",
+          "at": "Teman-teman"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "playground",
+          "at": "ke mana pun perginya",
+          "until": "jangan lupa"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "thinking"
+        },
+        {
+          "character": "mother",
+          "expression": "happy",
+          "at": "Berdua sama Ali"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Mau Main Keluar? Izin Ibu Dulu! | Adab Anak Muslim",
+    "description": "Mamas mengajak Ali main ke lapangan, tapi belum izin Ibu. Yuk ajari anak minta izin orang tua sebelum pergi, karena ridha Allah ada pada ridha orang tua (HR. at-Tirmidzi no. 1899).\n#Shorts #AdabAnak #CeritaIslamiAnak",
+    "tags": [
+      "izin orang tua",
+      "adab anak muslim",
+      "cerita islami anak",
+      "minta izin ibu sebelum pergi",
+      "berbakti kepada orang tua untuk anak",
+      "ridha Allah ridha orang tua",
+      "hadits birrul walidain anak",
+      "shorts islami anak",
+      "Mamas dan Ali"
+    ],
+    "thumbnailText": "Izin Ibu Dulu!"
+  },
+  "audioPerScene": [
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-4fdb-adegan-1-ai-mxt29eo4.wav",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-4fdb-adegan-2-ai-mxt29l36.wav",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-4fdb-adegan-3-ai-mxt29s74.wav",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-4fdb-adegan-4-ai-mxt2a0n1.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-4fdb-adegan-1-ai-mxt29eo4.wav": "gemini-3.1-flash-tts-preview",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-4fdb-adegan-2-ai-mxt29l36.wav": "gemini-3.1-flash-tts-preview",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-4fdb-adegan-3-ai-mxt29s74.wav": "gemini-3.1-flash-tts-preview",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-4fdb-adegan-4-ai-mxt2a0n1.wav": "gemini-3.1-flash-tts-preview"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-4fdb-gabung.wav",
+  "render": {
+    "video": "anak-kecil-tidak-boleh-pergi-sendiri-tan-4fdb.mp4",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 10.933333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.153417,
+              "end": 1.658708
+            },
+            {
+              "start": 3.445125,
+              "end": 4.115979
+            },
+            {
+              "start": 4.983333,
+              "end": 5.346667
+            },
+            {
+              "start": 8.182792,
+              "end": 8.703042
+            },
+            {
+              "start": 9.977604,
+              "end": 10.331542
+            }
+          ],
+          "seconds": 10.33
+        }
+      },
+      {
+        "start": 10.933333333333334,
+        "duration": 15.766666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.520333,
+              "end": 3.096396
+            },
+            {
+              "start": 4.546542,
+              "end": 5.454042
+            },
+            {
+              "start": 6.820187,
+              "end": 7.212917
+            },
+            {
+              "start": 9.207604,
+              "end": 10.303333
+            },
+            {
+              "start": 12.349771,
+              "end": 13.301125
+            },
+            {
+              "start": 14.808021,
+              "end": 15.16
+            }
+          ],
+          "seconds": 15.16
+        }
+      },
+      {
+        "start": 26.7,
+        "duration": 18.366666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.922125,
+              "end": 2.826938
+            },
+            {
+              "start": 4.193375,
+              "end": 4.733187
+            },
+            {
+              "start": 6.345771,
+              "end": 7.336208
+            },
+            {
+              "start": 9.192354,
+              "end": 9.757917
+            },
+            {
+              "start": 10.627146,
+              "end": 11.40625
+            },
+            {
+              "start": 12.626875,
+              "end": 12.999542
+            },
+            {
+              "start": 14.926125,
+              "end": 15.730437
+            },
+            {
+              "start": 17.392563,
+              "end": 17.76
+            }
+          ],
+          "seconds": 17.76
+        }
+      },
+      {
+        "start": 45.06666666666667,
+        "duration": 21.433333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0,
+              "end": 0.652771
+            },
+            {
+              "start": 2.055,
+              "end": 2.705875
+            },
+            {
+              "start": 6.654854,
+              "end": 7.463979
+            },
+            {
+              "start": 9.812812,
+              "end": 10.325062
+            },
+            {
+              "start": 11.176521,
+              "end": 11.853708
+            },
+            {
+              "start": 13.118604,
+              "end": 13.586271
+            },
+            {
+              "start": 15.783208,
+              "end": 16.278917
+            },
+            {
+              "start": 19.434208,
+              "end": 19.8505
+            }
+          ],
+          "seconds": 19.85
+        }
+      }
+    ],
+    "time": "2026-12-18T14:19:16.836Z"
+  },
+  "selectedSchedule": "2026-12-20T11:30:00.000Z",
+  "youtube": {
+    "videoId": "9ESrmi9qCqw",
+    "url": "https://www.youtube.com/watch?v=9ESrmi9qCqw",
+    "publishTime": "2026-12-20T11:30:00.000Z",
+    "playlist": {
+      "name": "Asbabun Nuzul Shorts",
+      "id": "PLWBaWG4SyLFs"
+    }
+  }
+}

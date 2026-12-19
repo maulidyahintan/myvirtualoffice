@@ -269,6 +269,14 @@ oleh template animasi Remotion milik channel.
   menghentakkan satu kaki pelan dua kali, tanpa berteriak; karpet dan baloknya IKUT TERGAMBAR, tampilkan `mochi` sesudah
   `mamas` di adegan supaya tunjukannya pas; pakai `at` supaya hentakannya pas, expression "sad"). Cocok di
   living-room saat Mochi merobohkan menara balok Mamas, sebelum Mamas belajar memaafkan dan bersabar.
+- Mamas saja: `climbing-off-bed-carefully` (turun pelan-pelan dari tepi kasur rendah di sebelah kanannya ke lantai,
+  badan sedikit membungkuk hati-hati sambil memegang ujung selimut, menoleh ke kiri dan ke kanan; kasurnya IKUT
+  TERGAMBAR, expression "thinking" atau "calm"). Cocok di bedroom-night atau bedroom-storm untuk cerita Mamas bangun
+  diam-diam di malam hari (misalnya hendak menemui Ibu atau mengambil wudhu tanpa membangunkan yang lain).
+- Mamas saja: `digging-pot-with-spoon` (berjongkok di depan pot kecil berisi tanah dan tunas di sebelah kanannya,
+  mengangkat sendok kecil, mengarahkannya ke tanah pot, lalu pelan-pelan menurunkannya sampai ujung sendok baru
+  menyentuh permukaan tanah, seolah siap menggali; pot dan sendoknya IKUT TERGAMBAR). Cocok di garden atau yard saat
+  Mamas ingin menanam biji atau mencari sesuatu di pot, tepat sebelum ia mulai menggali.
 - **Aksi belum ada?** Kalau narasi menceritakan gerakan yang tidak ada di daftar aksi (misal Mamas merobek
   kertas, melempar bola ke atas, mengayuh sepeda), JANGAN diam-diam memakai aksi yang tidak cocok. Isi
   `requestedAction` di adegan itu: `name` = id kebab-case bahasa Inggris (misal "tearing-paper"), `character`,
@@ -339,6 +347,9 @@ oleh template animasi Remotion milik channel.
   dialog supaya ada reaksi.
 - `screenText` (opsional, ≤ 5 kata): kata kunci besar di layar, misal "Jujur itu indah".
 - Untuk type `prayer`: isi `prayer` dengan arabic, latin, meaning yang sama dengan evidences di naskah.
+- Adegan yang menyampaikan arti hadits: boleh dijadikan type `prayer` dengan `prayer` berisi arabic
+  hadits dari evidences, `latin` kosong (""), dan meaning = arti + sumbernya, supaya tulisan Arabnya
+  tampil di layar. Suaranya tetap narasi bahasa Indonesia (artinya), bukan lafaz hadits.
 - Untuk type `question`: expression "thinking", `screenText` berisi pertanyaan singkat.
 - Ingat pedoman: tenang, tidak overstimulating.
 

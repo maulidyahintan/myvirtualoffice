@@ -26,18 +26,26 @@
 //   npm run kantor -- journey-produksi <id>     (isi suara AI journey lalu render reel & carousel)
 //   npm run kantor -- journey-render <id>       (render ulang reel & carousel yang sudah bersuara)
 //   npm run kantor -- journey-ilustrasi <id>    (gambar ilustrasi AI per beat untuk latar reel)
+//   npm run kantor -- journey-upload <id> youtube  (upload reel journey ke channel YouTube tasnie.journey)
+//   npm run kantor -- journey-caption <id>      (tulis ulang caption khusus tiap platform)
 //   npm run kantor -- journey-animasi <id>      (tulis ulang animasi doodle Motlab lalu render ulang)
 //   npm run kantor -- laporan
 //   npm run kantor -- status
 //   npm run kantor -- aksi-baru <nama> | aksi-setujui <nama> | aksi-tolak <nama>  (Pembuat Aksi: aksi baru yang diminta Sutradara)
 import './env.ts';
-import { CHAT_AGENTS, contentDuration, getEpisode, autoShortsCount, listEpisodes, setStatus, STATUS_LABEL, markDone, markBusy, addChatMessage, type ChatAgent, aiJobMarker, isBusy, shortsSplitMarker, parseSceneSelection, PRODUCT_TYPES, getJourneyPost, setJourneyStatus } from '@kantor/shared';
+import { CHAT_AGENTS, contentDuration, getEpisode, autoShortsCount, listEpisodes, setStatus, STATUS_LABEL, markDone, markBusy, addChatMessage, type ChatAgent, aiJobMarker, isBusy, shortsSplitMarker, parseSceneSelection, PRODUCT_TYPES, getJourneyPost, setJourneyStatus, journeyDriveMarker, JOURNEY_SHEET_MARKER, metricsMarker, type Background, isJourneyAutoPlatform, JOURNEY_AUTO_PLATFORMS, journeyUploadMarker } from '@kantor/shared';
 import { replyToChat } from './chat.ts';
 import { uninstallScheduler, installScheduler, runDailyResearchIfDue } from './automation.ts';
 import { makeProduct, redrawProduct, runDailyProductIfDue } from './productMaker.ts';
 import { makeJourneyPosts, researchJourney, writeJourney } from './journey.ts';
-import { postsPerDay, produceJourney, runDailyJourneyIfDue } from './journeyDaily.ts';
+import { postsPerDay, produceJourney, retryJourneysAfterLimit, runDailyJourneyIfDue } from './journeyDaily.ts';
+import { uploadJourneyToDriveLogged } from './drive/journeyDrive.ts';
+import { syncJourneyCalendarLogged } from './calendar/journeyCalendar.ts';
+import { readJourneySheetState, syncJourneySheetLogged } from './sheet/journeySheet.ts';
+import { currentKeys, paintBackground, readManifest, readPaintingSources } from './paintBackgrounds.ts';
 import { renderJourney } from './journeyRender.ts';
+import { publishJourney } from './journeyPublish.ts';
+import { writeJourneyCaptions } from './journeyCaptions.ts';
 import { illustrateJourney } from './journeyIllustrate.ts';
 import { animateJourney } from './journeyAnimate.ts';
 import { shortFromScenes, splitIntoShorts } from './shorts.ts';
@@ -94,6 +102,9 @@ async function main() {
       await collectMetricsIfDue();
       await runDailyResearchIfDue();
       await runDailyProductIfDue();
+      await retryJourneysAfterLimit();
+      // ticks made in the sheet (from a phone, say) come to the dashboard every half hour
+      if (readJourneySheetState()) await runMarked(JOURNEY_SHEET_MARKER, () => syncJourneySheetLogged());
       return runDailyJourneyIfDue();
     case 'journey':
       return runMarked('journey', () => makeJourneyPosts(postsPerDay(Number(arg1) || undefined)));
@@ -115,8 +126,37 @@ async function main() {
         await animateJourney(arg1!, { fresh: true });
         await renderJourney(arg1!);
       });
+    case 'latar-motlab':
+    case 'paint-backgrounds':
+      return paintBackgroundsCommand(process.argv.slice(3));
+    case 'journey-drive':
+      // the calendar events carry the Drive links, so they follow the upload
+      return runMarked(journeyDriveMarker(need(arg1)), async () => {
+        await uploadJourneyToDriveLogged(arg1!);
+        await syncJourneyCalendarLogged(arg1!);
+        await syncJourneySheetLogged();
+      });
+    case 'journey-sheet':
+      return runMarked(JOURNEY_SHEET_MARKER, () => syncJourneySheetLogged());
+    case 'journey-calendar':
+      return runMarked(journeyDriveMarker(need(arg1)), () => syncJourneyCalendarLogged(arg1!));
+    case 'journey-caption':
+      return runMarked(`journey-${need(arg1)}`, () => writeJourneyCaptions(arg1!));
+    case 'journey-upload': {
+      const platform = arg2 ?? '';
+      if (!isJourneyAutoPlatform(platform)) throw new Error(`Platform "${platform}" tidak bisa diupload otomatis: ${JOURNEY_AUTO_PLATFORMS.join(', ')}`);
+      return runMarked(journeyUploadMarker(need(arg1), platform), async () => console.log((await publishJourney(arg1!, platform)).url));
+    }
     case 'journey-render':
       return runMarked(`journey-${need(arg1)}`, () => renderJourney(arg1!));
+    case 'journey-render-ulang':
+      // an approved post drawn again from its saved animation (no AI): it keeps its status and slot, and Drive and
+      // the calendar get the new files; what is already on YouTube stays as it is
+      return runMarked(`journey-${need(arg1)}`, async () => {
+        await renderJourney(arg1!, { keepStatus: true });
+        await uploadJourneyToDriveLogged(arg1!);
+        await syncJourneyCalendarLogged(arg1!);
+      });
     case 'produk-gambar-ulang':
     case 'product-redraw':
       return void (await redrawProduct(need(arg1)));
@@ -131,13 +171,10 @@ async function main() {
     case 'retensi':
       return void (await updateSceneRetention());
     case 'metrics':
-    case 'metrik':
-      markBusy('metrik');
-      try {
-        return void (await collectMetrics());
-      } finally {
-        markDone('metrik');
-      }
+    case 'metrik': {
+      const account = arg1 === 'journey' ? 'journey' : 'kids';
+      return runMarked(metricsMarker(account), () => collectMetrics(account));
+    }
     case 'daily-install':
     case 'harian-pasang':
       return installScheduler();
@@ -280,6 +317,25 @@ async function main() {
  * AI helper jobs on one episode never run side by side (repeated clicks would spend the small free
  * quota twice and write over each other): a second one while the first is running is skipped.
  */
+/**
+ * Paint Motlab backgrounds: the given ones, or every one that is missing or out of date ("semua" repaints all).
+ */
+async function paintBackgroundsCommand(ids: string[]) {
+  const sources = readPaintingSources();
+  const keys = currentKeys(sources);
+  const manifest = readManifest();
+  const all = Object.keys(keys) as Background[];
+  const unknown = ids.filter((id) => id !== 'semua' && !all.includes(id as Background));
+  if (unknown.length) throw new Error(`Latar tidak dikenal: ${unknown.join(', ')}. Pilihan: ${all.join(', ')}`);
+  const chosen = ids.includes('semua') ? all : ids.length ? (ids as Background[]) : all.filter((id) => manifest[id]?.key !== keys[id]);
+  if (!chosen.length) return console.log('Semua latar Motlab sudah terlukis dan terbaru.');
+  for (const [i, id] of chosen.entries()) {
+    console.log(`(${i + 1}/${chosen.length}) Melukis ${id}…`);
+    await paintBackground(id, sources);
+  }
+  console.log(`${chosen.length} latar selesai dilukis.`);
+}
+
 async function oneAtATime(id: string, work: () => Promise<void>) {
   const marker = aiJobMarker(id);
   if (isBusy(marker)) {

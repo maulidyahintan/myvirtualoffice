@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { JourneyPost } from './journey.ts';
+import * as planning from './journeyPlanning.ts';
 import {
   DEFAULT_JOURNEY_POST_TIMES,
   addLocalDays,
@@ -7,10 +8,13 @@ import {
   journeyGallery,
   journeyPostTimes,
   journeyReport,
+  ideaHeadline,
   manualJourneyIdea,
   monthWeeks,
+  approvalSlot,
   nextJourneySlot,
   postedChecklist,
+  tickedUploads,
   postedOn,
   postsByDate,
   shiftMonth,
@@ -39,6 +43,22 @@ describe('journeyPostTimes', () => {
   });
 });
 
+describe('approvalSlot', () => {
+  const times = ['11:00', '16:00'];
+
+  it('gives the first approved reel the 11:00 slot and the second the 16:00 slot', () => {
+    const first = approvalSlot(post('a'), [], times, '2026-12-17T20:00');
+    expect(first).toBe('2026-12-18T11:00');
+    expect(approvalSlot(post('b'), [post('a', { scheduledFor: first })], times, '2026-12-17T20:00')).toBe('2026-12-18T16:00');
+  });
+
+  it('keeps a slot the post still holds, and moves one that passed or another post took', () => {
+    expect(approvalSlot(post('a', { scheduledFor: '2026-12-18T16:00' }), [], times, '2026-12-17T20:00')).toBe('2026-12-18T16:00');
+    expect(approvalSlot(post('a', { scheduledFor: '2026-12-17T11:00' }), [], times, '2026-12-17T20:00')).toBe('2026-12-18T11:00');
+    expect(approvalSlot(post('a', { scheduledFor: '2026-12-18T11:00' }), [post('b', { scheduledFor: '2026-12-18T11:00' })], times, '2026-12-17T20:00')).toBe('2026-12-18T16:00');
+  });
+});
+
 describe('nextJourneySlot', () => {
   const times = ['07:00', '19:30'];
 
@@ -57,6 +77,20 @@ describe('nextJourneySlot', () => {
   });
 });
 
+describe('tickedUploads', () => {
+  it('records the carousel on the ticked platforms only, keeping the first time and an earlier link', () => {
+    const previous = { instagram: { at: 'pertama', url: 'https://ig/p/1' } };
+    expect(tickedUploads(['instagram', 'facebook'], previous, ['instagram', 'facebook', 'tiktok'], 'sekarang', { facebook: 'https://fb.com/p/2' })).toEqual({
+      instagram: { at: 'pertama', url: 'https://ig/p/1' },
+      facebook: { at: 'sekarang', url: 'https://fb.com/p/2' },
+    });
+  });
+
+  it('drops a platform that is no longer ticked', () => {
+    expect(tickedUploads(['instagram', 'facebook'], { facebook: { at: 'x' } }, [], 'now')).toEqual({});
+  });
+});
+
 describe('postedChecklist', () => {
   it('records newly ticked platforms and keeps the first time of those already posted', () => {
     const { posted, status } = postedChecklist({ instagram: { at: 'pertama', url: 'https://ig/p/1' } }, ['instagram', 'tiktok'], 'sekarang');
@@ -64,8 +98,8 @@ describe('postedChecklist', () => {
     expect(status).toBe('ready');
   });
 
-  it('removes unticked platforms and ignores unknown ones', () => {
-    expect(postedChecklist({ facebook: { at: 'x' } }, ['myspace'], 'now').posted).toEqual({});
+  it('removes unticked platforms and ignores unknown ones, and Threads (it gets the carousel only)', () => {
+    expect(postedChecklist({ facebook: { at: 'x' } }, ['myspace', 'threads'], 'now').posted).toEqual({});
   });
 
   it('takes a typed web link and ignores anything else', () => {
@@ -73,14 +107,24 @@ describe('postedChecklist', () => {
     expect(posted).toEqual({ youtube: { at: 'x', url: 'https://youtu.be/lama' }, tiktok: { at: 'now', url: 'https://tiktok.com/@t/1' } });
   });
 
-  it('is posted once every platform is ticked', () => {
-    expect(postedChecklist(undefined, ['instagram', 'tiktok', 'youtube', 'facebook'], 'now').status).toBe('posted');
+  it('is posted once every reel and carousel is ticked', () => {
+    const reels = ['instagram', 'tiktok', 'youtube', 'facebook'];
+    const carousels = { instagram: { at: 'x' }, facebook: { at: 'x' }, tiktok: { at: 'x' }, threads: { at: 'x' }, youtube: { at: 'x' } };
+    expect(postedChecklist(undefined, reels, 'now').status).toBe('ready');
+    expect(postedChecklist(undefined, reels, 'now', {}, carousels).status).toBe('posted');
   });
 });
 
 describe('postedOn', () => {
-  it('tells each platform', () => {
-    expect(postedOn({ posted: { youtube: { at: 'x' } } })).toEqual({ instagram: false, tiktok: false, youtube: true, facebook: false });
+  it('lights a platform once its reel and its carousel are both on it', () => {
+    const x = { at: 'x' };
+    expect(postedOn({ posted: { youtube: x, instagram: x }, carouselPosted: { youtube: x, threads: x } })).toEqual({
+      instagram: false,
+      tiktok: false,
+      youtube: true,
+      facebook: false,
+      threads: true,
+    });
   });
 });
 
@@ -126,7 +170,7 @@ describe('journeyReport', () => {
   it('counts statuses, platforms, the last week and themes', () => {
     const report = journeyReport(
       [
-        post('a', { status: 'posted', posted: { instagram: { at: '2026-12-15T10:00:00Z' }, tiktok: { at: '2026-12-15T10:00:00Z' }, youtube: { at: '2026-12-15T10:00:00Z' }, facebook: { at: '2026-12-15T10:00:00Z' } } }),
+        post('a', { status: 'posted', posted: { instagram: { at: '2026-12-15T10:00:00Z' }, tiktok: { at: '2026-12-15T10:00:00Z' }, youtube: { at: '2026-12-15T10:00:00Z' }, facebook: { at: '2026-12-15T10:00:00Z' } }, carouselPosted: Object.fromEntries(['instagram', 'facebook', 'tiktok', 'threads', 'youtube'].map((p) => [p, { at: '2026-12-15T10:00:00Z' }])) }),
         post('b', { status: 'ready', posted: { instagram: { at: '2026-11-01T10:00:00Z' } } }),
         post('c', { status: 'idea', idea: { theme: 'cemas', feeling: 'f', angle: '', evidence: '' } }),
         post('d', { status: 'rejected' }),
@@ -135,7 +179,8 @@ describe('journeyReport', () => {
     );
     expect(report.total).toBe(4);
     expect(report.byStatus).toEqual(expect.arrayContaining([{ status: 'ready', label: expect.any(String), count: 1 }]));
-    expect(report.postedPerPlatform).toEqual({ instagram: 2, tiktok: 1, youtube: 1, facebook: 1 });
+    // b has only its Instagram reel, without the carousel: not fully on Instagram yet
+    expect(report.postedPerPlatform).toEqual({ instagram: 1, tiktok: 1, youtube: 1, facebook: 1, threads: 1 });
     expect(report.postedEverywhere).toBe(1);
     expect(report.readyToPost).toBe(1);
     expect(report.postedLast7Days).toBe(1);
@@ -149,14 +194,56 @@ describe('journeyReport', () => {
 });
 
 describe('manualJourneyIdea', () => {
-  it('trims the owner’s idea', () => {
-    expect(manualJourneyIdea({ theme: ' cemas ', feeling: ' overthinking ', angle: '', evidence: 'QS. Ath-Thalaq: 3' })).toEqual({
-      idea: { theme: 'cemas', feeling: 'overthinking', angle: '', evidence: 'QS. Ath-Thalaq: 3' },
+  it('keeps the owner’s own words and labels the idea with them', () => {
+    expect(manualJourneyIdea({ theme: ' cemas ', notes: ' sering kepikiran rezeki\nsolusinya tawakal ', evidence: 'QS. Ath-Thalaq: 3' })).toEqual({
+      idea: { theme: 'cemas', feeling: 'sering kepikiran rezeki', angle: '', evidence: 'QS. Ath-Thalaq: 3', ownerNotes: 'sering kepikiran rezeki\nsolusinya tawakal' },
       problems: [],
     });
   });
 
-  it('needs a theme and a feeling, and refuses very long fields', () => {
-    expect(manualJourneyIdea({ angle: 'x'.repeat(401) }).problems).toEqual(['Tema wajib diisi', 'Perasaan penonton wajib diisi', 'Sudut pandang terlalu panjang (maks 400 huruf)']);
+  it('needs a theme and the owner’s words, and refuses very long fields', () => {
+    expect(manualJourneyIdea({ evidence: 'x'.repeat(401) }).problems).toEqual(['Tema wajib diisi', 'Isi wajib diisi', 'Dalil / sumber terlalu panjang (maks 400 huruf)']);
+    expect(manualJourneyIdea({ theme: 't', notes: 'x'.repeat(3001) }).problems).toEqual(['Isi terlalu panjang (maks 3000 huruf)']);
+  });
+});
+
+describe('ideaHeadline', () => {
+  it('uses a short first line as it is', () => {
+    expect(ideaHeadline('  takut masa depan \n detail lain')).toBe('takut masa depan');
+  });
+
+  it('cuts a long line at a word and marks the cut', () => {
+    expect(ideaHeadline('aku sering cemas soal uang, anak, dan masa depan', 20)).toBe('aku sering cemas…');
+  });
+
+  it('cuts a single long word at the limit', () => {
+    expect(ideaHeadline('x'.repeat(30), 10)).toBe(`${'x'.repeat(10)}…`);
+  });
+});
+
+describe('projectedSlots', () => {
+  const times = ['11:00', '16:00'];
+  const now = '2026-12-19T09:00';
+  const post = (id: string, status: JourneyPost['status'], created: string, scheduledFor?: string) => ({ id, status, created, scheduledFor });
+
+  it('places the reels waiting for review in the free slots after the scheduled ones, oldest first', () => {
+    const posts = [
+      post('a', 'ready', '2026-12-10', '2026-12-19T11:00'),
+      post('b', 'ready', '2026-12-10', '2026-12-19T16:00'),
+      post('newer', 'needs_review', '2026-12-18'),
+      post('older', 'needs_review', '2026-12-17'),
+      post('draft', 'needs_script_approval', '2026-12-16'),
+    ];
+    expect(planning.projectedSlots(posts, times, now).map((p) => [p.post.id, p.slot])).toEqual([
+      ['older', '2026-12-20T11:00'],
+      ['newer', '2026-12-20T16:00'],
+    ]);
+  });
+});
+
+describe('stockLastsUntil', () => {
+  it('gives the last day ahead with a post', () => {
+    expect(planning.stockLastsUntil(['2026-12-18T11:00', '2026-12-21T16:00', undefined, '2026-12-20T11:00'], '2026-12-19T09:00')).toBe('2026-12-21');
+    expect(planning.stockLastsUntil(['2026-12-18T11:00'], '2026-12-19T09:00')).toBeUndefined();
   });
 });

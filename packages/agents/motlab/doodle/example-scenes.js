@@ -247,11 +247,6 @@ function cups(g, t, beat) {
     const an = Math.atan2(y - py, x - px);
     line(g, rotateAround([[x - 40, y - 26], [x + 34, y], [x - 40, y + 26], [x - 24, y], [x - 40, y - 26]], x, y, an), 1, { seed: 1810, width: 5, fill: 'rgba(247,241,230,0.9)' });
   }
-  const cta = outCubic(prog(t, send + 2, send + 2.8));
-  if (cta > 0) {
-    g.save(); g.globalAlpha *= cta; g.textAlign = 'center'; g.font = '700 40px Jakarta'; g.fillStyle = C.gold;
-    g.fillText('SIMPAN · KIRIM · AAMIIN', 540, 1230 + (1 - cta) * 20); g.restore();
-  }
 }
 
 export const SCENES = [battery, lantern, lonePalm, spring, fallingDate, heard, steps, cups];

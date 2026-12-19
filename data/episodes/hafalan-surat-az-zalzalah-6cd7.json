@@ -1,0 +1,564 @@
+{
+  "id": "hafalan-surat-az-zalzalah-6cd7",
+  "created": "2026-12-18T06:53:29.010Z",
+  "modified": "2026-12-18T07:18:56.667Z",
+  "status": "scheduled",
+  "idea": {
+    "title": "Hafalan Surat Az-Zalzalah",
+    "series": "memorization",
+    "age": "1-10",
+    "moralMessage": "Menghafal Surat Az-Zalzalah (Guncangan)",
+    "type": "memorization",
+    "memorization": {
+      "surah": 99,
+      "surahName": "Az-Zalzalah",
+      "verseFrom": 1,
+      "verseTo": 8,
+      "repetitions": 1,
+      "basmalah": true
+    },
+    "reason": "Ide hafalan dari pemilik channel",
+    "references": [],
+    "format": "standard"
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-12-18T06:53:29.010Z",
+      "by": "pemilik",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-18T06:53:29.024Z",
+      "by": "pemilik",
+      "message": "Mengambil teks surat"
+    },
+    {
+      "time": "2026-12-18T06:53:33.811Z",
+      "by": "orchestrator",
+      "message": "Mengambil teks Surat Az-Zalzalah dari equran.id"
+    },
+    {
+      "time": "2026-12-18T06:53:33.991Z",
+      "by": "orchestrator",
+      "message": "Teks surat siap dicek pemilik channel"
+    },
+    {
+      "time": "2026-12-18T06:54:38.584Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-18T06:54:44.178Z",
+      "by": "sutradara",
+      "message": "Memilih latar sesuai arti ayat & menyusun metadata"
+    },
+    {
+      "time": "2026-12-18T06:54:48.710Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T06:55:02.152Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T06:55:02.599Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: baca surat ayat demi ayat, jeda ±1 detik antar bacaan"
+    },
+    {
+      "time": "2026-12-18T06:56:21.383Z",
+      "by": "pemilik",
+      "message": "Bagian 1 rekaman diupload (1.1 MB), total 1 bagian"
+    },
+    {
+      "time": "2026-12-18T06:56:25.004Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-18T06:57:49.936Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-18T07:13:44.455Z",
+      "by": "pemilik",
+      "message": "Waktu bacaan dikoreksi manual"
+    },
+    {
+      "time": "2026-12-18T07:13:45.149Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-18T07:14:20.065Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-18T07:18:43.842Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-21 16:00"
+    },
+    {
+      "time": "2026-12-18T07:18:44.542Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-18T07:18:56.200Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Hafalan\""
+    },
+    {
+      "time": "2026-12-18T07:18:56.201Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-21T09:00:00.000Z"
+    },
+    {
+      "time": "2026-12-18T07:18:56.201Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-12-18T07:18:56.667Z",
+      "by": "channel-manager",
+      "message": "Gagal mengirim ke Facebook: Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+    }
+  ],
+  "statusNote": "Terjadwal tayang 2026-12-21T09:00:00.000Z",
+  "memorization": {
+    "surahName": "Az-Zalzalah",
+    "surahMeaning": "Guncangan",
+    "verses": [
+      {
+        "number": 0,
+        "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "meaning": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang.",
+        "background": "dawn",
+        "moods": [
+          "light"
+        ]
+      },
+      {
+        "number": 1,
+        "arabic": "اِذَا زُلْزِلَتِ الْاَرْضُ زِلْزَالَهَاۙ",
+        "latin": "Iżā zulzilatil-arḍu zilzālahā.",
+        "meaning": "Apabila bumi diguncangkan dengan guncangan yang dahsyat,",
+        "background": "mountain",
+        "moods": []
+      },
+      {
+        "number": 2,
+        "arabic": "وَاَخْرَجَتِ الْاَرْضُ اَثْقَالَهَاۙ",
+        "latin": "Wa akhrajatil-arḍu aṡqālahā.",
+        "meaning": "bumi mengeluarkan isi perutnya,",
+        "background": "mountain",
+        "moods": []
+      },
+      {
+        "number": 3,
+        "arabic": "وَقَالَ الْاِنْسَانُ مَا لَهَاۚ",
+        "latin": "Wa qālal-insānu mā lahā.",
+        "meaning": "dan manusia bertanya, “Apa yang terjadi dengannya (bumi)?”",
+        "background": "mountain",
+        "moods": []
+      },
+      {
+        "number": 4,
+        "arabic": "يَوْمَىِٕذٍ تُحَدِّثُ اَخْبَارَهَاۙ",
+        "latin": "Yauma'iżin tuḥaddiṡu akhbārahā.",
+        "meaning": "Pada hari itu (bumi) menyampaikan berita (tentang apa yang diperbuat manusia di atasnya)",
+        "background": "desert",
+        "moods": []
+      },
+      {
+        "number": 5,
+        "arabic": "بِاَنَّ رَبَّكَ اَوْحٰى لَهَاۗ",
+        "latin": "Bi'anna rabbaka auḥā lahā.",
+        "meaning": "karena sesungguhnya Tuhanmu telah memerintahkan (yang demikian itu) kepadanya.",
+        "background": "desert",
+        "moods": [
+          "light"
+        ]
+      },
+      {
+        "number": 6,
+        "arabic": "يَوْمَىِٕذٍ يَّصْدُرُ النَّاسُ اَشْتَاتًا ەۙ لِّيُرَوْا اَعْمَالَهُمْۗ",
+        "latin": "Yauma'iżiy yaṣdurun-nāsu asytātā(n), liyurau a‘mālahum.",
+        "meaning": "Pada hari itu manusia keluar (dari kuburnya) dalam keadaan terpencar untuk diperlihatkan kepada mereka (balasan) semua perbuatan mereka.",
+        "background": "night-sky",
+        "moods": []
+      },
+      {
+        "number": 7,
+        "arabic": "فَمَنْ يَّعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَّرَهٗۚ",
+        "latin": "Famay ya‘mal miṡqāla żarratin khairay yarah(ū).",
+        "meaning": "Siapa yang mengerjakan kebaikan seberat zarah, dia akan melihat (balasan)-nya.",
+        "background": "garden",
+        "moods": [
+          "light",
+          "butterflies"
+        ]
+      },
+      {
+        "number": 8,
+        "arabic": "وَمَنْ يَّعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَّرَهٗ ࣖ",
+        "latin": "Wa may ya‘mal miṡqāla żarratin syarray yarah(ū).",
+        "meaning": "Siapa yang mengerjakan kejahatan seberat zarah, dia akan melihat (balasan)-nya.",
+        "background": "night-sky",
+        "moods": []
+      }
+    ],
+    "segmentEffect": "aresample=48000,asetrate=57082,aresample=48000,atempo=0.71476",
+    "segmentStarts": [
+      0,
+      7,
+      14,
+      20,
+      26,
+      32,
+      37,
+      49,
+      59
+    ]
+  },
+  "script": {
+    "title": "Hafalan Surat Az-Zalzalah",
+    "summary": "Surat ke-99 (Guncangan), 8 ayat. Tiap ayat dibaca 1x.",
+    "scenes": [
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "visualDirection": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang."
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Iżā zulzilatil-arḍu zilzālahā.",
+        "visualDirection": "Apabila bumi diguncangkan dengan guncangan yang dahsyat,"
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Wa akhrajatil-arḍu aṡqālahā.",
+        "visualDirection": "bumi mengeluarkan isi perutnya,"
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Wa qālal-insānu mā lahā.",
+        "visualDirection": "dan manusia bertanya, “Apa yang terjadi dengannya (bumi)?”"
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Yauma'iżin tuḥaddiṡu akhbārahā.",
+        "visualDirection": "Pada hari itu (bumi) menyampaikan berita (tentang apa yang diperbuat manusia di atasnya)"
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Bi'anna rabbaka auḥā lahā.",
+        "visualDirection": "karena sesungguhnya Tuhanmu telah memerintahkan (yang demikian itu) kepadanya."
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Yauma'iżiy yaṣdurun-nāsu asytātā(n), liyurau a‘mālahum.",
+        "visualDirection": "Pada hari itu manusia keluar (dari kuburnya) dalam keadaan terpencar untuk diperlihatkan kepada mereka (balasan) semua perbuatan mereka."
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Famay ya‘mal miṡqāla żarratin khairay yarah(ū).",
+        "visualDirection": "Siapa yang mengerjakan kebaikan seberat zarah, dia akan melihat (balasan)-nya."
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Wa may ya‘mal miṡqāla żarratin syarray yarah(ū).",
+        "visualDirection": "Siapa yang mengerjakan kejahatan seberat zarah, dia akan melihat (balasan)-nya."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "translation": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang.",
+        "source": "Basmalah"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "اِذَا زُلْزِلَتِ الْاَرْضُ زِلْزَالَهَاۙ",
+        "latin": "Iżā zulzilatil-arḍu zilzālahā.",
+        "translation": "Apabila bumi diguncangkan dengan guncangan yang dahsyat,",
+        "source": "QS. Az-Zalzalah: 1"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "وَاَخْرَجَتِ الْاَرْضُ اَثْقَالَهَاۙ",
+        "latin": "Wa akhrajatil-arḍu aṡqālahā.",
+        "translation": "bumi mengeluarkan isi perutnya,",
+        "source": "QS. Az-Zalzalah: 2"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "وَقَالَ الْاِنْسَانُ مَا لَهَاۚ",
+        "latin": "Wa qālal-insānu mā lahā.",
+        "translation": "dan manusia bertanya, “Apa yang terjadi dengannya (bumi)?”",
+        "source": "QS. Az-Zalzalah: 3"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "يَوْمَىِٕذٍ تُحَدِّثُ اَخْبَارَهَاۙ",
+        "latin": "Yauma'iżin tuḥaddiṡu akhbārahā.",
+        "translation": "Pada hari itu (bumi) menyampaikan berita (tentang apa yang diperbuat manusia di atasnya)",
+        "source": "QS. Az-Zalzalah: 4"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "بِاَنَّ رَبَّكَ اَوْحٰى لَهَاۗ",
+        "latin": "Bi'anna rabbaka auḥā lahā.",
+        "translation": "karena sesungguhnya Tuhanmu telah memerintahkan (yang demikian itu) kepadanya.",
+        "source": "QS. Az-Zalzalah: 5"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "يَوْمَىِٕذٍ يَّصْدُرُ النَّاسُ اَشْتَاتًا ەۙ لِّيُرَوْا اَعْمَالَهُمْۗ",
+        "latin": "Yauma'iżiy yaṣdurun-nāsu asytātā(n), liyurau a‘mālahum.",
+        "translation": "Pada hari itu manusia keluar (dari kuburnya) dalam keadaan terpencar untuk diperlihatkan kepada mereka (balasan) semua perbuatan mereka.",
+        "source": "QS. Az-Zalzalah: 6"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "فَمَنْ يَّعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَّرَهٗۚ",
+        "latin": "Famay ya‘mal miṡqāla żarratin khairay yarah(ū).",
+        "translation": "Siapa yang mengerjakan kebaikan seberat zarah, dia akan melihat (balasan)-nya.",
+        "source": "QS. Az-Zalzalah: 7"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "وَمَنْ يَّعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَّرَهٗ ࣖ",
+        "latin": "Wa may ya‘mal miṡqāla żarratin syarray yarah(ū).",
+        "translation": "Siapa yang mengerjakan kejahatan seberat zarah, dia akan melihat (balasan)-nya.",
+        "source": "QS. Az-Zalzalah: 8"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 10,
+    "notes": [
+      "Teks diambil otomatis dari equran.id (Kemenag RI), tidak ditulis AI."
+    ],
+    "humanCheck": [
+      "Cocokkan teks Arab & harakat dengan mushaf kamu.",
+      "Pastikan rentang ayat sesuai yang ingin dihafalkan."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Bismillāhir-raḥmānir-raḥīm(i).",
+      "background": "dawn",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "meaning": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Iżā zulzilatil-arḍu zilzālahā.",
+      "background": "mountain",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "اِذَا زُلْزِلَتِ الْاَرْضُ زِلْزَالَهَاۙ",
+        "latin": "Iżā zulzilatil-arḍu zilzālahā.",
+        "meaning": "Apabila bumi diguncangkan dengan guncangan yang dahsyat,"
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Wa akhrajatil-arḍu aṡqālahā.",
+      "background": "mountain",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "وَاَخْرَجَتِ الْاَرْضُ اَثْقَالَهَاۙ",
+        "latin": "Wa akhrajatil-arḍu aṡqālahā.",
+        "meaning": "bumi mengeluarkan isi perutnya,"
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Wa qālal-insānu mā lahā.",
+      "background": "mountain",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "وَقَالَ الْاِنْسَانُ مَا لَهَاۚ",
+        "latin": "Wa qālal-insānu mā lahā.",
+        "meaning": "dan manusia bertanya, “Apa yang terjadi dengannya (bumi)?”"
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Yauma'iżin tuḥaddiṡu akhbārahā.",
+      "background": "desert",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "يَوْمَىِٕذٍ تُحَدِّثُ اَخْبَارَهَاۙ",
+        "latin": "Yauma'iżin tuḥaddiṡu akhbārahā.",
+        "meaning": "Pada hari itu (bumi) menyampaikan berita (tentang apa yang diperbuat manusia di atasnya)"
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Bi'anna rabbaka auḥā lahā.",
+      "background": "desert",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "بِاَنَّ رَبَّكَ اَوْحٰى لَهَاۗ",
+        "latin": "Bi'anna rabbaka auḥā lahā.",
+        "meaning": "karena sesungguhnya Tuhanmu telah memerintahkan (yang demikian itu) kepadanya."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Yauma'iżiy yaṣdurun-nāsu asytātā(n), liyurau a‘mālahum.",
+      "background": "night-sky",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "يَوْمَىِٕذٍ يَّصْدُرُ النَّاسُ اَشْتَاتًا ەۙ لِّيُرَوْا اَعْمَالَهُمْۗ",
+        "latin": "Yauma'iżiy yaṣdurun-nāsu asytātā(n), liyurau a‘mālahum.",
+        "meaning": "Pada hari itu manusia keluar (dari kuburnya) dalam keadaan terpencar untuk diperlihatkan kepada mereka (balasan) semua perbuatan mereka."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Famay ya‘mal miṡqāla żarratin khairay yarah(ū).",
+      "background": "garden",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "فَمَنْ يَّعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَّرَهٗۚ",
+        "latin": "Famay ya‘mal miṡqāla żarratin khairay yarah(ū).",
+        "meaning": "Siapa yang mengerjakan kebaikan seberat zarah, dia akan melihat (balasan)-nya."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Wa may ya‘mal miṡqāla żarratin syarray yarah(ū).",
+      "background": "night-sky",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "وَمَنْ يَّعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَّرَهٗ ࣖ",
+        "latin": "Wa may ya‘mal miṡqāla żarratin syarray yarah(ū).",
+        "meaning": "Siapa yang mengerjakan kejahatan seberat zarah, dia akan melihat (balasan)-nya."
+      }
+    }
+  ],
+  "metadata": {
+    "title": "Hafalan Surat Az-Zalzalah untuk Anak | Juz Amma, 8 Ayat",
+    "description": "Hafalan Surat Az-Zalzalah untuk anak, 8 ayat dibaca pelan dan jelas. Yuk, adik-adik, menghafal surat ke-99 dalam Juz Amma ini bersama-sama!\n\nSurat Az-Zalzalah artinya \"Guncangan\". Surat ini terdiri dari 8 ayat. Isinya tentang hari kiamat, saat bumi berguncang dan menceritakan semua yang terjadi di atasnya. Pada hari itu, setiap orang akan melihat semua amalnya, sekecil apa pun. Setiap ayat dibacakan satu kali, jadi anak bisa mendengar dan menirukan dengan tenang.\n\nPelajaran hari ini:\n• Allah melihat semua perbuatan kita, yang besar maupun yang kecil.\n• Kebaikan kecil pun ada balasannya, jadi jangan malas berbuat baik.\n• Yuk, jauhi perbuatan buruk walaupun kelihatannya kecil.\n\n\"Siapa yang mengerjakan kebaikan seberat zarah, dia akan melihat (balasan)nya. Siapa yang mengerjakan kejahatan seberat zarah, dia akan melihat (balasan)nya.\" (QS. Az-Zalzalah: 7–8)\n\nTeks Arab dan terjemahan: Kemenag RI melalui equran.id.\n\nAyah dan Bunda, temani si kecil mengulang hafalan ini beberapa kali sehari. Misalnya setelah shalat atau sebelum tidur. Ulangi ayat per ayat dengan sabar, lalu ceritakan artinya dengan bahasa sederhana. Tonton juga hafalan surat pendek lainnya di Tasnie Office.\n\n#HafalanSuratPendek #JuzAmmaAnak #CeritaIslamiAnak",
+    "tags": [
+      "hafalan surat az-zalzalah",
+      "surat az zalzalah untuk anak",
+      "hafalan juz amma anak",
+      "surat pendek untuk anak",
+      "belajar mengaji anak",
+      "hafalan surat pendek",
+      "az zalzalah 8 ayat",
+      "arti surat az zalzalah",
+      "murojaah juz 30 anak",
+      "tahfidz anak",
+      "belajar al quran untuk anak",
+      "cerita islami anak",
+      "video islami anak",
+      "tasnie office"
+    ],
+    "thumbnailText": "Az-Zalzalah"
+  },
+  "recordingMode": "sequential",
+  "audioParts": [
+    "audio/hafalan-surat-az-zalzalah-6cd7-mxsmx7r9-1.mp3"
+  ],
+  "audioFile": "audio/hafalan-surat-az-zalzalah-6cd7-mxsmx7r9-1.mp3",
+  "render": {
+    "video": "hafalan-surat-az-zalzalah-6cd7.mp4",
+    "thumbnail": "hafalan-surat-az-zalzalah-6cd7.png",
+    "scenes": [
+      {
+        "start": 5,
+        "duration": 7
+      },
+      {
+        "start": 12,
+        "duration": 7
+      },
+      {
+        "start": 19,
+        "duration": 6
+      },
+      {
+        "start": 25,
+        "duration": 6
+      },
+      {
+        "start": 31,
+        "duration": 6
+      },
+      {
+        "start": 37,
+        "duration": 5
+      },
+      {
+        "start": 42,
+        "duration": 12
+      },
+      {
+        "start": 54,
+        "duration": 10
+      },
+      {
+        "start": 64,
+        "duration": 12.666666666666666
+      }
+    ],
+    "time": "2026-12-18T07:14:20.064Z"
+  },
+  "selectedSchedule": "2026-12-21T09:00:00.000Z",
+  "youtube": {
+    "videoId": "2P-0i4vf40k",
+    "url": "https://www.youtube.com/watch?v=2P-0i4vf40k",
+    "publishTime": "2026-12-21T09:00:00.000Z",
+    "playlist": {
+      "name": "Hafalan",
+      "id": "PLQpeKIzmWSxQ"
+    }
+  }
+}

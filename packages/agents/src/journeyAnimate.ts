@@ -25,6 +25,7 @@ import {
   paths,
   slideBeats,
   subtitlePhrases,
+  journeySocialLines,
   updateJourneyPost,
   type JourneyPost,
   type SubtitlePhrase,
@@ -49,6 +50,7 @@ const FONT_FILES = [
   'plus-jakarta-sans-latin-500-normal.woff2',
   'plus-jakarta-sans-latin-700-normal.woff2',
   'noto-naskh-arabic-arabic-500-normal.woff2',
+  'cormorant-garamond-latin-600-normal.woff2',
   'LICENSE-OFL-1.1.txt',
 ];
 
@@ -96,6 +98,8 @@ export async function beatPhrases(post: JourneyPost, dir: string): Promise<Subti
 export interface AnimatedBeat {
   kind: string;
   narration: string;
+  /** Big on-screen words; the hook's is drawn as the title from the first frame. */
+  onScreen: string;
   arabic: string | null;
   source: string | null;
   voice: number;
@@ -110,6 +114,7 @@ export function animatedBeats(post: JourneyPost, phrases: readonly SubtitlePhras
   return beats.map((beat, i) => ({
     kind: beat.kind,
     narration: beat.narration,
+    onScreen: beat.onScreen,
     arabic: beat.arabic ?? null,
     source: beat.source ?? null,
     voice: post.audioSeconds?.[i] ?? 0,
@@ -191,7 +196,10 @@ export function prepareProject(beats: readonly AnimatedBeat[], projectDir: strin
   fs.mkdirSync(path.join(projectDir, 'fonts'), { recursive: true });
   fs.copyFileSync(path.join(paths.doodle(), 'lib.js'), path.join(projectDir, 'scenes', 'lib.js'));
   for (const font of FONT_FILES) fs.copyFileSync(path.join(paths.videoPkg(), 'public', 'fonts', font), path.join(projectDir, 'fonts', font));
-  fs.writeFileSync(path.join(projectDir, 'beats.js'), `export const BEATS = ${JSON.stringify(beats, null, 2)};\n`);
+  fs.writeFileSync(
+    path.join(projectDir, 'beats.js'),
+    `export const BEATS = ${JSON.stringify(beats, null, 2)};\nexport const SOCIALS = ${JSON.stringify(journeySocialLines())};\n`,
+  );
   beats.forEach((_, i) => fs.writeFileSync(path.join(projectDir, animationScenePage(i)), scenePage(i)));
   fs.writeFileSync(path.join(projectDir, 'project.json'), `${JSON.stringify(motlabProject(beats.length, FPS), null, 2)}\n`);
 }

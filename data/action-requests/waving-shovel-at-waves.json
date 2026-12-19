@@ -1,0 +1,16 @@
+{
+  "name": "waving-shovel-at-waves",
+  "description": "Mamas berdiri menghadap laut, mengacungkan sekop plastik kecil ke arah ombak lalu mengayun-ayunkannya seperti mengusir, badan tegak gagah tapi lututnya sedikit gemetar.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "ombak-besar-di-pantai-mamas-takut-siapa--67fa",
+      "scene": 4
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-19T06:52:31.688Z",
+  "updated": "2026-12-19T06:52:31.688Z"
+}

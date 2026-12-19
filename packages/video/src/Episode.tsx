@@ -340,6 +340,7 @@ export const Episode: React.FC<EpisodeVideoProps> = ({
   outroFrame,
   introMusicRate = 1,
   hook,
+  backgroundVideos,
 }) => {
   const frames = sceneFrameCounts ?? (memorization ? memorizationFrames(memorization.verses, memorization.repetitions) : sceneFrames(scenes));
   const bawaan = introOutroFrames(format);
@@ -392,6 +393,7 @@ export const Episode: React.FC<EpisodeVideoProps> = ({
             sebelumnya={i > 0 && scenes[i - 1].type !== 'prayer' ? scenes[i - 1].characters : []}
             transisi={TRANSISI}
             latarBaru={i === 0 || scenes[i - 1].background !== a.background}
+            backgroundVideo={backgroundVideos?.[a.background]}
           />
         </Sequence>
       );

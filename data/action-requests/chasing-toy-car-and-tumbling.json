@@ -1,0 +1,16 @@
+{
+  "name": "chasing-toy-car-and-tumbling",
+  "description": "Mochi berlari kecil mengejar mobil mainan merah yang meluncur di rumput, mencoba menepuknya dengan kaki depan, lalu terguling pelan ke samping dengan lucu dan bangun lagi sambil menggeleng-gelengkan kepala",
+  "characters": [
+    "mochi"
+  ],
+  "scenes": [
+    {
+      "episodeId": "mainan-baru-ali-keren-sekali-mamas-bilan-ee49",
+      "scene": 5
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-19T09:18:19.034Z",
+  "updated": "2026-12-19T09:18:19.034Z"
+}

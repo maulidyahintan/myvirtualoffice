@@ -1,0 +1,57 @@
+import { describe, expect, it } from 'vitest';
+import { cellTick, mergeTicks, postTicks, postsFromTicks, sheetEpisodeLabel, sheetHeader, SHEET_TICK_COLUMNS } from './journeySheet.ts';
+
+const x = { at: 'x' };
+
+describe('sheetHeader', () => {
+  it('lays out No, Episode, Reels over 4 platforms and Carousel over 5, as the owner drew it', () => {
+    const [top, bottom] = sheetHeader();
+    expect(top.slice(0, 3)).toEqual(['No', 'Episode', 'Reels']);
+    expect(top[6]).toBe('Carousel');
+    expect(bottom.slice(2, 11)).toEqual(['IG', 'TIKTOK', 'YT', 'FB', 'IG', 'TIKTOK', 'YT', 'FB', 'Threads']);
+    expect(top).toHaveLength(2 + SHEET_TICK_COLUMNS.length + 1);
+  });
+});
+
+describe('postTicks', () => {
+  it('reads the reel and carousel ticks in column order', () => {
+    expect(postTicks({ posted: { youtube: x }, carouselPosted: { threads: x } })).toEqual([false, false, true, false, false, false, false, false, true]);
+  });
+});
+
+describe('mergeTicks', () => {
+  const dashboard = [true, false, false];
+
+  it('takes a box the owner changed in the sheet since the last sync', () => {
+    expect(mergeTicks(dashboard, [true, true, false], [true, false, false])).toEqual([true, true, false]);
+    expect(mergeTicks([false, false, false], [false, false, false], [true, false, false])).toEqual([false, false, false]);
+  });
+
+  it('keeps the dashboard where the sheet is unchanged, and for a new row', () => {
+    expect(mergeTicks(dashboard, [false, false, false], [false, false, false])).toEqual(dashboard);
+    expect(mergeTicks(dashboard, undefined, undefined)).toEqual(dashboard);
+  });
+});
+
+describe('postsFromTicks', () => {
+  it('records the ticked boxes, keeps an earlier time and link, and is posted once all nine are ticked', () => {
+    const post = { posted: { youtube: { at: 'kemarin', url: 'https://youtu.be/a' } } };
+    const some = postsFromTicks(post, [true, false, true, false, false, false, false, false, true], 'sekarang');
+    expect(some.posted).toEqual({ instagram: { at: 'sekarang' }, youtube: { at: 'kemarin', url: 'https://youtu.be/a' } });
+    expect(some.carouselPosted).toEqual({ threads: { at: 'sekarang' } });
+    expect(some.status).toBe('ready');
+    expect(postsFromTicks(post, Array(9).fill(true), 'now').status).toBe('posted');
+  });
+});
+
+describe('sheetEpisodeLabel', () => {
+  it('starts with when it goes live on YouTube', () => {
+    expect(sheetEpisodeLabel({ scheduledFor: '2026-12-19T20:00', script: { title: 'Omongan Orang' } as never, idea: { theme: 't' } as never })).toBe('Sab, 19 Des 20.00 · Omongan Orang');
+  });
+});
+
+describe('cellTick', () => {
+  it('reads Google booleans and their text', () => {
+    expect([true, 'TRUE', false, 'FALSE', '', undefined].map(cellTick)).toEqual([true, true, false, false, false, false]);
+  });
+});

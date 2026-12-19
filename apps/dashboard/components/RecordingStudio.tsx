@@ -1,4 +1,5 @@
 'use client';
+import { nextPartToRecord } from '@kantor/shared/studioOrder';
 
 import { useEffect, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
@@ -14,6 +15,8 @@ export interface StudioPart {
   start?: number;
   duration?: number;
   saved: boolean;
+  /** read by the AI voice: the studio does not move here by itself, and warns before replacing that voice */
+  aiVoiced: boolean;
   /** silence (seconds) before recording stops by itself; longer for verses read repeatedly */
   silenceStop: number;
   /** estimated reading time (seconds); recording won't auto-stop before ±70% of this */
@@ -76,7 +79,8 @@ export function RecordingStudio({
   satuan: string;
 }) {
   const router = useRouter();
-  const [aktif, setAktif] = useState(() => Math.max(0, bagian.findIndex((b) => !b.saved)));
+  const aiVoiced = bagian.map((p) => p.aiVoiced);
+  const [aktif, setAktif] = useState(() => nextPartToRecord(bagian.map((p) => p.saved), aiVoiced, -1));
   const [take, setTake] = useState<Record<number, Take>>({});
   const [tersimpan, setTersimpan] = useState(() => bagian.map((b) => b.saved));
   const [status, setStatus] = useState<Status>('siap');
@@ -331,10 +335,8 @@ export function RecordingStudio({
       const { [aktif]: _, ...sisa } = s;
       return sisa;
     });
-    // lanjut ke bagian berikutnya yang belum direkam
-    const lanjut = baru.findIndex((s, i) => !s && i > aktif);
-    const pertama = baru.findIndex((s) => !s);
-    if (lanjut >= 0 || pertama >= 0) setAktif(lanjut >= 0 ? lanjut : pertama);
+    // lanjut ke bagian berikutnya yang harus kamu baca (adegan bersuara AI dilewati)
+    setAktif(nextPartToRecord(baru, aiVoiced, aktif));
     setStatus('siap');
     router.refresh();
   }

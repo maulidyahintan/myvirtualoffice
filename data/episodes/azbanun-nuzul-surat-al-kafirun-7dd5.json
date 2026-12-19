@@ -1,0 +1,125 @@
+{
+  "id": "azbanun-nuzul-surat-al-kafirun-7dd5",
+  "created": "2026-12-18T07:01:01.867Z",
+  "modified": "2026-12-18T07:02:01.047Z",
+  "status": "needs_script_approval",
+  "idea": {
+    "title": "azbanun nuzul surat al kafirun",
+    "series": "asbabun-nuzul",
+    "age": "4-6",
+    "moralMessage": "toleransi antar agama",
+    "reason": "Ide dari pemilik channel",
+    "references": [],
+    "format": "short"
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-12-18T07:01:01.867Z",
+      "by": "pemilik",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-18T07:01:01.867Z",
+      "by": "pemilik",
+      "message": "Kembaran Shorts dari episode azbanun-nuzul-surat-al-kafirun-d6e8"
+    },
+    {
+      "time": "2026-12-18T07:01:01.870Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-18T07:01:02.601Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-18T07:01:31.592Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T07:01:32.120Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-18T07:02:00.537Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T07:02:01.047Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    }
+  ],
+  "twin": "azbanun-nuzul-surat-al-kafirun-d6e8",
+  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "script": {
+    "title": "Tawaran Aneh untuk Rasulullah ﷺ | Asbabun Nuzul Surat Al-Kafirun",
+    "summary": "Shorts asbabun nuzul untuk anak 4–6 tahun. Pemimpin Quraisy menawarkan Rasulullah ﷺ untuk bergantian menyembah: setahun menyembah berhala, setahun menyembah Allah. Allah menjawab dengan Surat Al-Kafirun. Mamas membaca ayat terakhirnya, lalu Ibu menjelaskan arti toleransi: kita tetap baik kepada semua teman, tetapi ibadah hanya untuk Allah. Penutup kembali ke hook: \"tawaran aneh tadi? Jawabannya tegas: tidak!\" Total ±54 kata. Catatan: kisah sebab turunnya surat ini adalah riwayat yang dinukil para ahli tafsir (Ath-Thabari, Ibnu Katsir), bukan hadits Bukhari/Muslim, jadi narasinya tidak menyebut \"hadits\" dan tidak mengarang dialog Nabi.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Ada tawaran aneh untuk Rasulullah ﷺ. Apa jawabannya?",
+        "visualDirection": "Latar desert: siluet kota Makkah kuno saat senja dengan cahaya lembut di langit, tanpa sosok manusia, suasana penasaran dan tenang."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Pemimpin Quraisy menawarkan bergantian. Setahun menyembah berhala mereka. Setahun menyembah Allah. Allah menjawab dengan Surat Al-Kafirun. Ayat terakhirnya berbunyi:",
+        "visualDirection": "Latar desert: dua jalan pasir yang bercabang dengan cahaya terang turun dari langit di atas salah satunya, tanpa sosok Nabi atau manusia, lalu transisi lembut ke mushaf terbuka."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Lakum dīnukum wa liya dīn.",
+        "visualDirection": "Latar living-room: Mamas duduk bersila memegang mushaf kecil dengan tenang, teks Arab ayat 6 Surat Al-Kafirun tampil di layar."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, untukmu agamamu, untukku agamaku. Kita tetap baik kepada semua teman. Tapi ibadah hanya untuk Allah. Jadi, tawaran aneh tadi? Jawabannya tegas: tidak!",
+        "visualDirection": "Latar living-room: Ibu duduk di samping Mamas sambil tersenyum lembut, pada kata 'tidak!' Mochi ikut menggelengkan kepala berkali-kali dengan lucu sampai hampir terguling dari bantal."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "لَكُمْ دِينُكُمْ وَلِيَ دِينِ",
+        "latin": "Lakum dīnukum wa liya dīn.",
+        "translation": "Untukmu agamamu, dan untukku agamaku.",
+        "source": "QS. Al-Kafirun (109): 6"
+      },
+      {
+        "type": "atsar",
+        "translation": "Para pemimpin Quraisy (di antaranya Al-Walid bin al-Mughirah, Al-'Ash bin Wail, Al-Aswad bin al-Muththalib, dan Umayyah bin Khalaf) menawarkan kepada Rasulullah ﷺ: 'Kami menyembah apa yang engkau sembah, dan engkau menyembah apa yang kami sembah', yaitu bergantian setahun-setahun. Lalu Allah menurunkan Surat Al-Kafirun.",
+        "source": "Riwayat Ibnu Ishaq dan Ath-Thabari (Jami' al-Bayan, tafsir QS. Al-Kafirun) dari Sa'id bin Mina; disebutkan juga dalam Tafsir Ibnu Katsir dan Lubab an-Nuqul karya As-Suyuthi"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Naskah lolos. Panjangnya ±53 kata, masih di batas 45–65. Isinya cuma satu konsep: Surat Al-Kafirun dan batas toleransi dalam ibadah. Semua kalimat ≤12 kata.",
+      "Hook scene 1 sudah kuat. Panjangnya 7 kata, berupa kejadian plus pertanyaan, dan tidak dibuka dengan salam. Jawabannya sudah muncul di scene 2 ('Allah menjawab dengan Surat Al-Kafirun'), jadi tidak disimpan sampai akhir. Penutup 'Jawabannya tegas: tidak!' mengulang hook dengan rapi dan bukan clickbait.",
+      "Pemisahan bacaan Arab sudah benar. Scene 3 hanya berisi latin ayat dan dibacakan pembicara `mamas`. Pengantar ada di scene 2 dan arti ada di scene 4, keduanya terpisah dari bacaan. Tidak ada lafaz hadits yang dibacakan.",
+      "Visual sudah aman secara syariat. Tidak ada sosok Nabi atau manusia di latar desert, hanya siluet kota, jalan bercabang, dan cahaya sebagai simbol. Latar desert dan living-room termasuk daftar latar yang diizinkan.",
+      "Pesan toleransinya seimbang dan pas untuk usia 4–6: tetap baik kepada semua teman, tetapi ibadah hanya untuk Allah. Tidak ada unsur menakut-nakuti dan tidak ada ejekan kepada agama lain.",
+      "Opsional: di scene 2, kata 'berhala' bisa terasa abstrak untuk anak 4 tahun. Coba ganti 'Setahun menyembah berhala mereka' menjadi 'Setahun menyembah patung berhala mereka'. Tambahannya cuma 1 kata, total jadi sekitar 54 kata.",
+      "Opsional: di scene 4, Mochi yang menggeleng 'berkali-kali sampai hampir terguling' sebaiknya digerakkan pelan, 2–3 kali gelengan saja. Visual harus tetap tenang dan tidak overstimulating.",
+      "Opsional: scene 2 berisi 5 kalimat. Tempo TTS-nya perlu dijaga tetap pelan (≤1,4 kata/detik) supaya anak bisa mengikuti urutan tawaran lalu jawaban."
+    ],
+    "humanCheck": [
+      "DALIL 1 (ayat): QS. Al-Kafirun (109): 6. Arab: لَكُمْ دِينُكُمْ وَلِيَ دِينِ. Latin: 'Lakum dīnukum wa liya dīn.' Terjemah: 'Untukmu agamamu, dan untukku agamaku.' Cocokkan dengan mushaf dan terjemah Kemenag ('Untukmu agamamu, dan untukkulah agamaku'), lalu pastikan ini memang ayat terakhir (ayat 6).",
+      "DALIL 2 (asbabun nuzul): tawaran bergantian setahun-setahun dari pemimpin Quraisy, lalu turun Surat Al-Kafirun. Sumbernya Ibnu Ishaq dan Ath-Thabari (Jami' al-Bayan) dari Sa'id bin Mina, juga dinukil Ibnu Katsir dan As-Suyuthi (Lubab an-Nuqul). Riwayat dari Sa'id bin Mina (tabi'in) ini mursal, dan ada jalur lain dari Ibnu Abbas yang sanadnya diperbincangkan. Riwayat ini masyhur di kitab tafsir, tetapi sebaiknya dicek ke ustadz apakah layak dipakai. Naskah sudah benar tidak menyebutnya 'hadits'.",
+      "Cek nama-nama tokoh Quraisy di kolom evidence: Al-Walid bin al-Mughirah, Al-'Ash bin Wail, Al-Aswad bin al-Muththalib, Umayyah bin Khalaf. Nama-nama ini tidak dibacakan, tetapi kalau ditampilkan di deskripsi video, pastikan sesuai sumber.",
+      "Cek pengucapan TTS: apakah 'ﷺ' dibaca 'shallallahu 'alaihi wa sallam'? Kalau iya, durasinya bertambah. Cek juga apakah 'dīnukum' / 'dīn' dengan diakritik dibaca dengan benar oleh suara Mamas.",
+      "Pastikan teks Arab ayat yang tampil di layar pada scene 3 berharakat lengkap dan benar."
+    ]
+  }
+}

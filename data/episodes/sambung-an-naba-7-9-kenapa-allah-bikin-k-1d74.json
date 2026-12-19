@@ -1,0 +1,38 @@
+{
+  "id": "sambung-an-naba-7-9-kenapa-allah-bikin-k-1d74",
+  "created": "2026-12-18T06:14:07.729Z",
+  "modified": "2026-12-18T06:14:07.729Z",
+  "status": "idea",
+  "idea": {
+    "title": "Sambung An-Naba 7–9! Kenapa Allah Bikin Kita Ngantuk? Jawabannya di Ayat 9",
+    "series": "hafalan",
+    "age": "1-10",
+    "moralMessage": "Rasa ngantuk dan tidur adalah nikmat dari Allah supaya tubuh kita bisa beristirahat. Jadi jangan begadang, dan bersyukurlah sebelum tidur.",
+    "format": "short",
+    "reason": "Melanjutkan seri bertahap An-Naba: ayat 1–3 sedang needs_audio, ayat 4–6 masih berupa idea. Hafalan pendek adalah pendorong subscriber terbesar (Al-Ma'un +16 sub, Ad-Duha 1–3 ditonton 306%). Format tantangan 'sambung ayat' sedang sangat laku (RSIA 116.264 views/hari, Twins Al-Lahab 10.299 views/hari). Hook-nya jujur karena ayat 9 memang berarti 'Kami jadikan tidurmu untuk istirahat'. Shorts ini berpasangan dengan episode kembang api.",
+    "references": [
+      "QS An-Naba 78:7–9",
+      "https://www.youtube.com/watch?v=5Ke2qy7GYvc (RSIA Sambung Al-Falaq, 116.264 views/hari)",
+      "https://www.youtube.com/watch?v=gS1wTtHeiUQ (Tantangan Sambung Ayat Al-Lahab, 10.299 views/hari)",
+      "Statistik channel: Hafalan Ad-Duha 1–3, 306% ditonton"
+    ],
+    "type": "memorization",
+    "hook": "Kenapa Allah bikin kita ngantuk? Jawabannya di ayat 9!",
+    "memorization": {
+      "surah": 78,
+      "surahName": "An-Naba'",
+      "verseFrom": 7,
+      "verseTo": 9,
+      "repetitions": 2,
+      "basmalah": false
+    }
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-12-18T06:14:07.729Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    }
+  ]
+}

@@ -17,6 +17,7 @@ import { AntRow, BiscuitPlate, CrouchingAbaya, PicnicMat } from './BiscuitPlate'
 import { FULLY_DUCKED, motherDuckArms, motherDuckPx } from './duckingUnderDesk';
 import { Face } from './Face';
 import { shade, useLook } from './looks';
+import { Fold, PaintedLayer } from './PaintedLayer';
 
 // Mother: kerudung pink panjang menutup dada, abaya navy sampai mata kaki.
 const W_ASLI = {
@@ -192,6 +193,8 @@ export const Mother: React.FC<RigProps> = (r) => {
     />
   );
 
+  const abayaOutline = `M80 186 Q64 290 ${44 + kibarBawah} 386 Q120 400 ${196 + kibarBawah} 386 Q176 290 160 186 Z`;
+  const hijabOutline = `M120 30 C62 30 52 84 56 124 C58 156 ${46 + kibar} 186 ${38 + kibar} 214 Q120 ${244 + kibar} ${202 + kibar} 214 C${194 + kibar} 186 182 156 184 124 C188 84 178 30 120 30 Z`;
   return (
     <g>
       <defs>
@@ -225,13 +228,8 @@ export const Mother: React.FC<RigProps> = (r) => {
       {kneeling || liftingPlate ? null : (
       <>
       {/* abaya navy, ujung bawah bergoyang pelan */}
-      <path
-        d={`M80 186 Q64 290 ${44 + kibarBawah} 386 Q120 400 ${196 + kibarBawah} 386 Q176 290 160 186 Z`}
-        fill={`url(#abaya-${id})`}
-        stroke={w.abayaBayang}
-        strokeWidth={3}
-        strokeLinejoin="round"
-      />
+      <path d={abayaOutline} fill={`url(#abaya-${id})`} stroke={w.abayaBayang} strokeWidth={3} strokeLinejoin="round" />
+      <AbayaFolds outline={abayaOutline} sway={kibarBawah} light={w.abayaTerang} dark={w.abayaGelap} />
       <path d={`M104 230 Q98 310 ${90 + kibarBawah * 0.6} 392`} stroke={w.abayaBayang} strokeWidth={4} fill="none" strokeLinecap="round" />
       <path d={`M136 230 Q142 310 ${150 + kibarBawah * 0.6} 392`} stroke={w.abayaBayang} strokeWidth={4} fill="none" strokeLinecap="round" />
       <path d={`M120 214 L${120 + kibarBawah * 0.5} 392`} stroke={w.abayaAksen} strokeWidth={5} strokeLinecap="round" />
@@ -248,18 +246,14 @@ export const Mother: React.FC<RigProps> = (r) => {
       {/* kepala + kerudung */}
       <g transform={`translate(0 ${turun}) rotate(${miring} 120 180) translate(120 180) scale(1.12) translate(-120 -180)`}>
         {/* kerudung panjang menjuntai menutup dada */}
-        <path
-          d={`M120 30 C62 30 52 84 56 124 C58 156 ${46 + kibar} 186 ${38 + kibar} 214 Q120 ${244 + kibar} ${202 + kibar} 214 C${194 + kibar} 186 182 156 184 124 C188 84 178 30 120 30 Z`}
-          fill={`url(#kerudung-${id})`}
-          stroke={w.kerudungBayang}
-          strokeWidth={3}
-          strokeLinejoin="round"
-        />
+        <path d={hijabOutline} fill={`url(#kerudung-${id})`} stroke={w.kerudungBayang} strokeWidth={3} strokeLinejoin="round" />
+        <HijabDrape outline={hijabOutline} sway={kibar} light={w.kerudungTerang} dark={w.kerudungGelap} />
         <path d={`M70 176 Q92 ${206 + kibar} 112 ${232 + kibar}`} stroke={w.kerudungBayang} strokeWidth={4} fill="none" strokeLinecap="round" />
         <path d={`M170 176 Q150 ${208 + kibar} 136 ${232 + kibar}`} stroke={w.kerudungBayang} strokeWidth={4} fill="none" strokeLinecap="round" />
         <path d="M84 50 Q120 38 156 50" stroke={w.kerudungTerang} strokeWidth={6} fill="none" strokeLinecap="round" opacity={0.8} />
         {/* wajah oval dibingkai kerudung */}
         <ellipse cx={120} cy={106} rx={50} ry={54} fill={`url(#kulit-${id})`} stroke={w.kerudungBayang} strokeWidth={4} />
+        <FaceFrameShadow shadow={w.kulitGelap} />
         <ellipse cx={104} cy={92} rx={14} ry={7} fill="#FFFFFF" opacity={0.18} transform="rotate(-15 104 92)" />
         {/* ciput di dahi */}
         <path d="M76 98 Q78 52 120 50 Q162 52 164 98 Q150 72 120 70 Q90 72 76 98 Z" fill={w.kerudungAtas} />
@@ -329,4 +323,54 @@ const KneelingAbaya: React.FC<{ w: ReturnType<typeof paletIbu>; id: string }> = 
     <path d="M120 214 L120 300" stroke={w.abayaAksen} strokeWidth={5} strokeLinecap="round" />
     <path d="M90 262 Q84 290 70 316 M150 262 Q156 290 170 316" stroke={w.abayaBayang} strokeWidth={4} fill="none" strokeLinecap="round" />
   </>
+);
+
+/**
+ * The long hijab painted as cloth: the shadow the chin casts on it, folds falling from under the face to the hem
+ * (each a darker valley beside a lit ridge) and a sheen along the hem, all kept inside the hijab.
+ */
+const HijabDrape: React.FC<{ outline: string; sway: number; light: string; dark: string }> = ({ outline, sway, light, dark }) => (
+  <PaintedLayer clip={<path d={outline} />}>
+    <ellipse cx={120} cy={172} rx={54} ry={20} fill={dark} opacity={0.55} />
+    {[-1, 1].map((side) => (
+      <React.Fragment key={side}>
+        <Fold d={`M${120 + side * 34} 168 Q${120 + side * 46} ${196 + sway * 0.5} ${120 + side * 58 + sway} 226`} color={dark} width={9} opacity={0.5} />
+        <Fold d={`M${120 + side * 46} 162 Q${120 + side * 60} ${190 + sway * 0.5} ${120 + side * 74 + sway} 214`} color={light} width={6} opacity={0.55} />
+        <Fold d={`M${120 + side * 16} 176 Q${120 + side * 20} ${204 + sway * 0.5} ${120 + side * 26 + sway} 236`} color={dark} width={6} opacity={0.35} />
+      </React.Fragment>
+    ))}
+    <Fold d={`M${44 + sway} 206 Q120 ${236 + sway} ${196 + sway} 206`} color={dark} width={8} opacity={0.4} />
+    <Fold d="M66 70 Q60 110 66 140" color={light} width={8} opacity={0.5} />
+    <Fold d="M176 76 Q182 112 176 146" color={dark} width={10} opacity={0.35} />
+  </PaintedLayer>
+);
+
+/** The face sits a little inside the hijab: a soft shadow along the top and the sides of the opening. */
+const FaceFrameShadow: React.FC<{ shadow: string }> = ({ shadow }) => (
+  <PaintedLayer clip={<ellipse cx={120} cy={106} rx={48} ry={52} />}>
+    <ellipse cx={120} cy={106} rx={50} ry={54} fill="none" stroke={shadow} strokeWidth={10} opacity={0.35} />
+  </PaintedLayer>
+);
+
+const ABAYA_FOLDS = [
+  { x: 92, to: 70, lit: true, width: 7, opacity: 0.45 },
+  { x: 100, to: 84, lit: false, width: 10, opacity: 0.5 },
+  { x: 112, to: 106, lit: true, width: 5, opacity: 0.35 },
+  { x: 130, to: 138, lit: false, width: 9, opacity: 0.45 },
+  { x: 144, to: 162, lit: true, width: 6, opacity: 0.3 },
+  { x: 152, to: 178, lit: false, width: 10, opacity: 0.45 },
+];
+
+/**
+ * The abaya painted as heavy cloth: the hijab's shadow across the chest, long folds down to the hem that swing with
+ * it (a dark valley and a lit ridge each), and a darker hem where the cloth gathers.
+ */
+const AbayaFolds: React.FC<{ outline: string; sway: number; light: string; dark: string }> = ({ outline, sway, light, dark }) => (
+  <PaintedLayer clip={<path d={outline} />}>
+    <Fold d="M60 236 Q120 262 180 236" color={dark} width={22} opacity={0.55} />
+    {ABAYA_FOLDS.map((fold) => (
+      <Fold key={fold.x} d={`M${fold.x} 240 Q${(fold.x + fold.to) / 2} 320 ${fold.to + sway * 0.8} 392`} color={fold.lit ? light : dark} width={fold.width} opacity={fold.opacity} />
+    ))}
+    <Fold d={`M${40 + sway} 384 Q120 402 ${200 + sway} 384`} color={dark} width={16} opacity={0.5} />
+  </PaintedLayer>
 );

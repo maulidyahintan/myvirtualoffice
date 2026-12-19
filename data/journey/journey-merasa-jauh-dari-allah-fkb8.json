@@ -1,0 +1,178 @@
+{
+  "id": "journey-merasa-jauh-dari-allah-fkb8",
+  "status": "needs_script_approval",
+  "created": "2026-12-18T06:14:38.228Z",
+  "updated": "2026-12-19T01:07:59.472Z",
+  "idea": {
+    "theme": "merasa jauh dari Allah",
+    "feeling": "udah lama banget aku nggak ngaji, shalat cuma biar gugur kewajiban, doa juga hampir nggak pernah. Rasanya aku udah terlalu jauh, malu mau balik lagi ke Allah",
+    "angle": "Rasa 'malu mau balik' itu tanda hatimu masih hidup. Kamu tidak perlu langsung jadi orang yang sempurna untuk kembali. Allah tidak menunggumu menempuh semua jarak itu sendirian. Cukup satu langkah kecil yang jujur, karena Allah membalas langkah kecil itu dengan kedekatan yang jauh lebih besar. Yang menghalangi kita biasanya bukan jaraknya, tapi prasangka kita bahwa Allah sudah tidak mau menerima. Langkah kecil hari ini: sebelum tidur, ambil wudhu, shalat dua rakaat (atau duduk saja dan berdoa) dengan bahasamu sendiri: 'Ya Allah, aku mau pulang.' Penutup: Yuk, kita mulai pulang kepada Allah, satu langkah kecil saja hari ini.",
+    "evidence": "Hadits qudsi dari Abu Hurairah radhiyallahu 'anhu: Allah Ta'ala berfirman, 'Aku sesuai dengan persangkaan hamba-Ku kepada-Ku, dan Aku bersamanya ketika ia mengingat-Ku... Jika ia mendekat kepada-Ku sejengkal, Aku mendekat kepadanya sehasta. Jika ia mendekat kepada-Ku sehasta, Aku mendekat kepadanya sedepa. Jika ia datang kepada-Ku dengan berjalan, Aku datang kepadanya dengan berlari kecil.' HR. Bukhari no. 7405 (Kitab at-Tauhid) dan Muslim no. 2675 (Kitab adz-Dzikr wad-Du'a). Catatan untuk penulis naskah: bacakan lafaz haditsnya apa adanya, jangan menggambarkan atau menafsirkan 'berlari' secara fisik dan jangan masuk ke pembahasan takwil sifat. Fokusnya pada pesan bahwa Allah menyambut hamba yang kembali. Visual: jalan setapak saat fajar, cahaya di ujung jalan, teks."
+  },
+  "log": [
+    {
+      "time": "2026-12-18T06:14:38.228Z",
+      "by": "riset",
+      "message": "Ide: udah lama banget aku nggak ngaji, shalat cuma biar gugur kewajiban, doa juga hampir nggak pernah. Rasanya aku udah terlalu jauh, malu mau balik lagi ke Allah"
+    },
+    {
+      "time": "2026-12-18T08:26:03.525Z",
+      "by": "pemilik",
+      "message": "Ide dipilih; mulai ditulis"
+    },
+    {
+      "time": "2026-12-18T08:26:04.378Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-18T08:27:03.998Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-19T01:06:51.970Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-19T01:07:59.472Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    }
+  ],
+  "note": "Naskah siap diperiksa",
+  "script": {
+    "title": "Merasa Jauh dari Allah, Malu Mau Kembali – QS. Az-Zumar: 53 & Hadits Qudsi Sejengkal Sehasta",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Merasa terlalu jauh dari Allah, malu mau kembali? Dengarkan ini dulu.",
+        "onScreen": "Merasa terlalu jauh dari Allah? Dengarkan ini dulu."
+      },
+      {
+        "kind": "feeling",
+        "narration": "Lama nggak ngaji. Shalat sekadar gugur kewajiban. Doa, hampir nggak pernah. Tapi rasa malu itu, justru tanda hatimu masih hidup.",
+        "onScreen": "Rasa malu itu tanda hatimu masih hidup"
+      },
+      {
+        "kind": "story",
+        "narration": "Yang menghalangi biasanya bukan jaraknya, tapi prasangka bahwa Allah sudah tak mau menerima.",
+        "onScreen": "Bukan jarak yang menghalangimu, tapi prasangkamu tentang Allah"
+      },
+      {
+        "kind": "verse",
+        "narration": "Padahal Allah sendiri memanggil, wahai hamba-hamba-Ku yang melampaui batas terhadap dirinya, jangan berputus asa dari rahmat Allah. Sungguh, Allah mengampuni dosa-dosa semuanya.",
+        "onScreen": "Jangan berputus asa dari rahmat Allah",
+        "arabic": "قُلْ يَا عِبَادِيَ الَّذِينَ أَسْرَفُوا عَلَىٰ أَنفُسِهِمْ لَا تَقْنَطُوا مِن رَّحْمَةِ اللَّهِ ۚ إِنَّ اللَّهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا ۚ إِنَّهُ هُوَ الْغَفُورُ الرَّحِيمُ",
+        "source": "QS. Az-Zumar: 53"
+      },
+      {
+        "kind": "verse",
+        "narration": "Allah juga berfirman, Aku sesuai persangkaan hamba-Ku kepada-Ku. Jika ia mendekat sejengkal, Aku mendekat sehasta. Jika ia datang berjalan, Aku datang kepadanya dengan berlari kecil.",
+        "onScreen": "Kamu mendekat sejengkal, Allah mendekat sehasta",
+        "arabic": "أَنَا عِنْدَ ظَنِّ عَبْدِي بِي ... وَإِنْ تَقَرَّبَ إِلَيَّ بِشِبْرٍ تَقَرَّبْتُ إِلَيْهِ ذِرَاعًا ... وَإِنْ أَتَانِي يَمْشِي أَتَيْتُهُ هَرْوَلَةً",
+        "source": "HR. Bukhari no. 7405 dan Muslim no. 2675"
+      },
+      {
+        "kind": "step",
+        "narration": "Kamu nggak perlu sempurna dulu. Malam ini, ambil wudhu. Shalat dua rakaat, atau duduk saja, lalu bilang, Ya Allah, aku mau pulang.",
+        "onScreen": "Malam ini: wudhu, lalu bisikkan \"Ya Allah, aku mau pulang.\""
+      },
+      {
+        "kind": "cta",
+        "narration": "Yuk, kita mulai pulang kepada Allah, satu langkah kecil saja hari ini.",
+        "onScreen": "Yuk, pulang kepada Allah. Satu langkah kecil hari ini."
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Katakanlah, \"Wahai hamba-hamba-Ku yang melampaui batas terhadap diri mereka sendiri! Janganlah kamu berputus asa dari rahmat Allah. Sesungguhnya Allah mengampuni dosa-dosa semuanya. Sungguh, Allah-lah Yang Maha Pengampun, Maha Penyayang.\"",
+        "source": "QS. Az-Zumar: 53"
+      },
+      {
+        "text": "Allah Ta'ala berfirman: Aku sesuai dengan persangkaan hamba-Ku kepada-Ku, dan Aku bersamanya ketika ia mengingat-Ku... Jika ia mendekat kepada-Ku sejengkal, Aku mendekat kepadanya sehasta. Jika ia mendekat kepada-Ku sehasta, Aku mendekat kepadanya sedepa. Jika ia datang kepada-Ku dengan berjalan, Aku datang kepadanya dengan berlari kecil. (Hadits qudsi dari Abu Hurairah radhiyallahu 'anhu)",
+        "source": "HR. Bukhari no. 7405 (Kitab at-Tauhid) dan Muslim no. 2675 (Kitab adz-Dzikr wad-Du'a)"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Merasa terlalu jauh dari Allah?",
+        "body": "Malu mau kembali? Baca ini dulu, pelan-pelan."
+      },
+      {
+        "kind": "body",
+        "title": "Kalau ini kamu...",
+        "body": "Lama nggak ngaji. Shalat sekadar gugur kewajiban. Doa hampir nggak pernah. Lalu muncul rasa malu untuk kembali. Rasa malu itu justru tanda hatimu masih hidup."
+      },
+      {
+        "kind": "body",
+        "title": "Kamu nggak perlu sempurna dulu",
+        "body": "Bukan jarak yang menghalangimu, tapi prasangkamu bahwa Allah sudah tak mau menerima. Padahal Allah tidak menunggumu menempuh semua jarak itu sendirian."
+      },
+      {
+        "kind": "verse",
+        "title": "Allah sendiri yang memanggil",
+        "body": "\"Wahai hamba-hamba-Ku yang melampaui batas terhadap diri mereka sendiri! Janganlah kamu berputus asa dari rahmat Allah. Sesungguhnya Allah mengampuni dosa-dosa semuanya.\"",
+        "arabic": "قُلْ يَا عِبَادِيَ الَّذِينَ أَسْرَفُوا عَلَىٰ أَنفُسِهِمْ لَا تَقْنَطُوا مِن رَّحْمَةِ اللَّهِ ۚ إِنَّ اللَّهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا ۚ إِنَّهُ هُوَ الْغَفُورُ الرَّحِيمُ",
+        "source": "QS. Az-Zumar: 53"
+      },
+      {
+        "kind": "verse",
+        "title": "Allah menyambut yang kembali",
+        "body": "\"Aku sesuai persangkaan hamba-Ku kepada-Ku... Jika ia mendekat sejengkal, Aku mendekat sehasta. Jika sehasta, Aku mendekat sedepa. Jika ia datang berjalan, Aku datang kepadanya dengan berlari kecil.\"",
+        "arabic": "أَنَا عِنْدَ ظَنِّ عَبْدِي بِي ... وَإِنْ تَقَرَّبَ إِلَيَّ بِشِبْرٍ تَقَرَّبْتُ إِلَيْهِ ذِرَاعًا، وَإِنْ تَقَرَّبَ إِلَيَّ ذِرَاعًا تَقَرَّبْتُ إِلَيْهِ بَاعًا، وَإِنْ أَتَانِي يَمْشِي أَتَيْتُهُ هَرْوَلَةً",
+        "source": "HR. Bukhari no. 7405 dan Muslim no. 2675"
+      },
+      {
+        "kind": "body",
+        "title": "Langkah kecilmu berarti",
+        "body": "Satu langkah kecil yang jujur, Allah sambut dengan kedekatan yang jauh lebih besar."
+      },
+      {
+        "kind": "body",
+        "title": "Langkah kecil malam ini",
+        "body": "Sebelum tidur, ambil wudhu. Shalat dua rakaat, atau duduk saja, lalu bisikkan dengan bahasamu sendiri: \"Ya Allah, aku mau pulang.\""
+      },
+      {
+        "kind": "cta",
+        "body": "Yuk, kita mulai pulang kepada Allah. Satu langkah kecil saja hari ini."
+      }
+    ],
+    "caption": "Lama nggak ngaji. Shalat cuma biar gugur kewajiban. Doa pun hampir nggak pernah. Lalu muncul rasa malu, seolah sudah terlalu jauh untuk kembali kepada Allah.\n\nRasa malu itu justru tanda hatimu masih hidup. Kamu nggak perlu jadi sempurna dulu untuk pulang. Allah sendiri yang memanggil: \"Wahai hamba-hamba-Ku yang melampaui batas terhadap diri mereka sendiri! Janganlah kamu berputus asa dari rahmat Allah. Sesungguhnya Allah mengampuni dosa-dosa semuanya.\" (QS. Az-Zumar: 53)\n\nDalam hadits qudsi, Allah berfirman: \"Aku sesuai persangkaan hamba-Ku kepada-Ku... Jika ia mendekat kepada-Ku sejengkal, Aku mendekat kepadanya sehasta... Jika ia datang kepada-Ku dengan berjalan, Aku datang kepadanya dengan berlari kecil.\" (HR. Bukhari no. 7405 dan Muslim no. 2675)\n\nMalam ini, sebelum tidur, ambil wudhu, lalu bisikkan dengan bahasamu sendiri: \"Ya Allah, aku mau pulang.\" Yuk, kita mulai pulang kepada Allah, satu langkah kecil saja, dan berbaik sangka bahwa Allah selalu menyambut hamba-Nya yang kembali.",
+    "hashtags": [
+      "renunganislami",
+      "hijrah",
+      "kembalikepadaAllah",
+      "haditsqudsi",
+      "taubat",
+      "pengingatdiri",
+      "muslimah",
+      "nasihatislami",
+      "dakwahislam",
+      "husnudzon",
+      "jauhdariAllah",
+      "motivasiislami",
+      "selfreminder",
+      "quotesislami",
+      "azzumar53"
+    ],
+    "shortTitle": "Merasa Jauh dari Allah & Malu Kembali? Ayat dan Hadits Ini Untukmu",
+    "voice": "female"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "Syariat aman. QS. Az-Zumar: 53 sesuai, baik teks Arab maupun maknanya. Hadits qudsi sejengkal–sehasta benar ada di HR. Bukhari no. 7405 dan Muslim no. 2675, dan lafaz Arabnya sesuai. Kata 'berlari kecil' dibacakan apa adanya, tanpa takwil dan tanpa gambaran fisik. Narasi tidak berisi huruf Arab atau transliterasi. Tidak ada visualisasi makhluk mulia, dan tidak ada khilafiyah.",
+      "Langkah kecil (wudhu, shalat dua rakaat atau duduk berdoa dengan bahasa sendiri) tidak menyebut keutamaan yang dikarang. Ini bagus, pertahankan.",
+      "Hook (opsional): 'Dengarkan ini dulu' masih generik sebagai alasan untuk terus menonton. Alternatif yang lebih tajam, tetap maks 10 kata: 'Malu mau kembali kepada Allah? Allah justru menunggumu.' Teks layarnya juga bisa disamakan supaya kuat sebagai judul besar.",
+      "Beat 3 (kind 'story'): isinya renungan, bukan kisah. Tidak masalah secara isi, tapi lebih rapi kalau labelnya disesuaikan, atau beat ini digabung ke validasi.",
+      "Ada dua dalil inti (ayat + hadits). Ini masih dalam aturan karena ayat menjadi landasan dan haditsnya shahih. Supaya alurnya tidak terasa berat, bisa ditambah jembatan singkat di awal beat hadits, misalnya 'Dan lihat betapa Allah menyambutmu…'.",
+      "Slide 3: judul 'Kamu nggak perlu sempurna dulu' kurang nyambung dengan isinya, yang membahas prasangka. Sarannya, ganti judul menjadi 'Yang menghalangimu bukan jaraknya', lalu pindahkan kalimat 'nggak perlu sempurna' ke slide langkah kecil.",
+      "Kalimat yang layak di-screenshot sudah ada: 'Rasa malu itu tanda hatimu masih hidup' dan 'Kamu mendekat sejengkal, Allah mendekat sehasta.' Ajakan penutup lembut dan tidak meminta simpan, kirim, atau follow. Suara perempuan cocok dengan materinya."
+    ]
+  }
+}

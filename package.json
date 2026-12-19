@@ -17,6 +17,8 @@
     "harian:pasang": "node --import tsx packages/agents/src/cli.ts harian-pasang",
     "harian:lepas": "node --import tsx packages/agents/src/cli.ts harian-lepas",
     "auth:youtube": "node --import tsx packages/agents/src/youtube/auth.ts",
+    "auth:youtube-journey": "node --import tsx packages/agents/src/youtube/auth.ts journey",
+    "auth:drive": "node --import tsx packages/agents/src/drive/auth.ts",
     "studio": "npm run studio -w @kantor/video",
     "typecheck": "npm run typecheck --workspaces --if-present",
     "test": "vitest run --passWithNoTests"

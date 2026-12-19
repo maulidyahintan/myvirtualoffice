@@ -1,0 +1,528 @@
+{
+  "id": "harus-jujur-tidak-boleh-bohong-4601",
+  "created": "2026-12-18T06:58:21.357Z",
+  "modified": "2026-12-19T09:28:17.854Z",
+  "status": "needs_video_approval",
+  "idea": {
+    "title": "harus jujur tidak boleh bohong",
+    "series": "kenapa-ya",
+    "age": "4-6",
+    "moralMessage": "materi harus jujur kepada semua orang terutama kedua orang tua, misal buat contoh masalah kecil yg sering terjadi. misal bohong belum cuci tangan bilangnya sudah",
+    "reason": "Ide dari pemilik channel",
+    "references": [],
+    "format": "short"
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-12-18T06:58:21.357Z",
+      "by": "pemilik",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-18T06:58:21.357Z",
+      "by": "pemilik",
+      "message": "Kembaran Shorts dari episode harus-jujur-tidak-boleh-bohong-650b"
+    },
+    {
+      "time": "2026-12-18T06:58:36.811Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-18T06:58:40.186Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-18T06:59:05.069Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T06:59:05.500Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-18T06:59:29.240Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T06:59:29.757Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-19T09:16:50.191Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-19T09:16:58.501Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-19T09:17:06.645Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-19T09:17:17.477Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-19T09:17:18.241Z",
+      "by": "sutradara",
+      "message": "Adegan 1 butuh aksi baru \"hiding-hands-behind-back\" (Mamas berdiri tegak sambil menyembunyikan kedua tangan di belakang punggung, badan sedikit bergoyang ke kiri-kanan dan kepala menoleh pelan seolah tidak terjadi apa-apa, tanda menutupi sesuatu.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-19T09:17:18.242Z",
+      "by": "sutradara",
+      "message": "Adegan 2 butuh aksi baru \"checking-child-hands\" (Ibu berjongkok setinggi Mamas, mengangkat kedua tangan Mamas dengan lembut dan membalik telapaknya untuk melihat jari-jari yang belepotan cokelat.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-19T09:17:18.246Z",
+      "by": "sutradara",
+      "message": "Adegan 4 butuh aksi baru \"washing-hands\" (Mamas berdiri di depan wastafel kecil, membasahi tangan di bawah keran, menggosok telapak dan sela jari sampai berbusa, membilasnya, lalu mengangkat kedua tangan yang bersih ke arah Ibu sambil tersenyum bangga.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-19T09:17:18.257Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-19T09:19:51.757Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-19T09:19:55.126Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 4 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-19T09:20:04.456Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/4)"
+    },
+    {
+      "time": "2026-12-19T09:20:22.695Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/4)"
+    },
+    {
+      "time": "2026-12-19T09:20:53.795Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/4)"
+    },
+    {
+      "time": "2026-12-19T09:21:14.258Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (4/4)"
+    },
+    {
+      "time": "2026-12-19T09:21:14.259Z",
+      "by": "pengisi-suara",
+      "message": "4 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-12-19T09:25:45.705Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-19T09:25:47.366Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-19T09:28:17.854Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    }
+  ],
+  "twin": "harus-jujur-tidak-boleh-bohong-650b",
+  "statusNote": "Video siap ditonton & disetujui",
+  "script": {
+    "title": "Mamas Bilang Sudah Cuci Tangan, Padahal Belum!",
+    "summary": "Mamas bilang ke Ibu sudah cuci tangan, padahal belum. Ketahuan dari sisa cokelat di jarinya, apalagi Mochi ikut menjilatinya. Mamas malu, lalu berani jujur dan minta maaf. Ibu berterima kasih karena Mamas jujur dan menyampaikan hadits bahwa kejujuran menuntun kepada kebaikan. Di akhir, Mamas benar-benar mencuci tangan, jadi kata \"sudah\"-nya kali ini benar. Penutup ini menyambung kembali ke hook.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas bilang sudah cuci tangan. Padahal belum!",
+        "visualDirection": "Dapur siang hari: Mamas berdiri di dekat meja makan sambil menyembunyikan kedua tangan di belakang punggung, Ibu menoleh dari dekat wastafel."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Ibu memegang tangan Mamas. Masih ada cokelatnya! Mochi ikut menjilat jari Mamas. Hihi!",
+        "visualDirection": "Dapur: Ibu memegang tangan Mamas yang belepotan cokelat, Mochi melompat ke kursi lalu menjilati jari Mamas, dan Mamas tersentak geli."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Maaf, Bu. Mamas tadi bohong. Mamas belum cuci tangan.",
+        "visualDirection": "Dapur: Mamas menunduk malu di depan Ibu yang berjongkok sejajar dengannya, Mochi duduk diam memperhatikan."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Ibu tersenyum. \"Terima kasih sudah jujur, Mas.\" Rasulullah bersabda, artinya: \"Kejujuran menuntun kepada kebaikan.\" (HR. Bukhari dan Muslim). Sekarang Mamas bilang sudah cuci tangan. Dan benar sudah!",
+        "visualDirection": "Wastafel dapur: Mamas mencuci tangan berbusa dengan gembira ditemani Ibu, tulisan Arab hadits tampil lembut di layar, lalu Mamas menunjukkan tangannya yang bersih sementara Mochi mengibaskan ekor."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "hadits",
+        "arabicText": "إِنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ، وَإِنَّ الْبِرَّ يَهْدِي إِلَى الْجَنَّةِ",
+        "latin": "",
+        "translation": "Sesungguhnya kejujuran menuntun kepada kebaikan, dan kebaikan menuntun ke surga.",
+        "source": "HR. Bukhari no. 6094 dan Muslim no. 2607"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8,
+    "notes": [
+      "Secara umum lolos: hook scene 1 cuma 7 kata dan langsung ke kejadian. Satu konsep (jujur), total sekitar 56 kata, bohongnya ketahuan lalu Mamas mengaku dan minta maaf, dan penutupnya menyambung ke hook (\"Dan benar sudah!\"). Tidak ada visualisasi Nabi/sahabat, dan lafaz hadits tidak dibacakan.",
+      "SARAN KUAT (scene 2): Mochi menjilat cokelat sebaiknya diganti. Cokelat beracun untuk kucing, dan ini contoh yang kurang baik untuk anak dan orang tua yang punya hewan. Ganti cokelatnya dengan selai/remah biskuit, atau Mochi cukup mengendus jari Mamas lalu bersin lucu. Contoh: \"Ibu memegang tangan Mamas. Masih ada selainya! Mochi mengendus, lalu bersin. Hihi!\" Kalau diganti, sesuaikan juga summary dan visualDirection.",
+      "Scene 4 terlalu padat: ucapan Ibu, hadits, lalu adegan cuci tangan ada di satu scene. Usulan: pecah jadi (a) speaker mother: \"Terima kasih sudah jujur, Mas.\" (b) narrator: \"Rasulullah ﷺ bersabda, artinya: Kejujuran menuntun kepada kebaikan. (HR. Bukhari dan Muslim)\" (c) narrator: \"Sekarang Mamas bilang sudah cuci tangan. Dan benar sudah!\" Jumlah kata tidak bertambah, dan visual tiap scene jadi lebih fokus.",
+      "Tambahkan ﷺ setelah \"Rasulullah\" di teks narasi atau teks layar.",
+      "Karena tokohnya tanpa wajah, \"Ibu tersenyum\" sebaiknya diganti gestur yang bisa terlihat, misalnya \"Ibu mengusap kepala Mamas.\"",
+      "Catatan kecil: Mamas masih bisa langsung mengajak penonton, misalnya \"Kamu sudah cuci tangan belum?\", asalkan tetap ≤ 65 kata. Tidak wajib."
+    ],
+    "humanCheck": [
+      "Dalil hadits: HR. Bukhari no. 6094 dan Muslim no. 2607. Teks Arab di layar: إِنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ، وَإِنَّ الْبِرَّ يَهْدِي إِلَى الْجَنَّةِ. Narasi hanya membacakan potongan artinya, \"Kejujuran menuntun kepada kebaikan.\" Cek apakah nomor dan teksnya sesuai kitab, dan apakah potongan arti ini boleh dipakai.",
+      "Pastikan lafaz hadits hanya tampil sebagai tulisan di layar dan tidak ikut dibacakan TTS.",
+      "Putuskan apakah adegan Mochi menjilat cokelat diganti, karena cokelat berbahaya untuk kucing.",
+      "Cek visual: semua tokoh tetap tanpa wajah dan tidak ada musik instrumen."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas bilang sudah cuci tangan. Padahal belum!",
+      "background": "kitchen",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "thinking",
+      "screenText": "Sudah cuci tangan?",
+      "props": [
+        "chocolate-cake"
+      ],
+      "voiceTone": "bercerita jenaka penuh rahasia",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head"
+        }
+      ],
+      "requestedAction": {
+        "name": "hiding-hands-behind-back",
+        "character": "mamas",
+        "description": "Mamas berdiri tegak sambil menyembunyikan kedua tangan di belakang punggung, badan sedikit bergoyang ke kiri-kanan dan kepala menoleh pelan seolah tidak terjadi apa-apa, tanda menutupi sesuatu."
+      },
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        },
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Padahal belum"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Ibu memegang tangan Mamas. Masih ada cokelatnya! Mochi ikut menjilat jari Mamas. Hihi!",
+      "background": "kitchen",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "surprised",
+      "screenText": "Ketahuan!",
+      "props": [
+        "chocolate-cake"
+      ],
+      "voiceTone": "kaget lalu geli",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mamas",
+          "action": "startled",
+          "at": "Masih ada cokelatnya"
+        },
+        {
+          "character": "mochi",
+          "action": "licking",
+          "at": "Mochi ikut"
+        }
+      ],
+      "requestedAction": {
+        "name": "checking-child-hands",
+        "character": "mother",
+        "description": "Ibu berjongkok setinggi Mamas, mengangkat kedua tangan Mamas dengan lembut dan membalik telapaknya untuk melihat jari-jari yang belepotan cokelat."
+      },
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Hihi"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Maaf, Bu. Mamas tadi bohong. Mamas belum cuci tangan.",
+      "background": "kitchen",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "sad",
+      "screenText": "Maaf, Bu",
+      "voiceTone": "malu, pelan, dan menyesal",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mother",
+          "action": "holding-shoulders",
+          "at": "Mamas tadi bohong"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "belum cuci tangan"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Ibu tersenyum. \"Terima kasih sudah jujur, Mas.\" Rasulullah bersabda, artinya: \"Kejujuran menuntun kepada kebaikan.\" (HR. Bukhari dan Muslim). Sekarang Mamas bilang sudah cuci tangan. Dan benar sudah!",
+      "background": "kitchen",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Jujur itu baik",
+      "prayer": {
+        "arabic": "إِنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ، وَإِنَّ الْبِرَّ يَهْدِي إِلَى الْجَنَّةِ",
+        "latin": "",
+        "meaning": "Sesungguhnya kejujuran menuntun kepada kebaikan, dan kebaikan menuntun ke surga. (HR. Bukhari no. 6094 dan Muslim no. 2607)"
+      },
+      "voiceTone": "hangat dan bangga",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Terima kasih sudah jujur"
+        },
+        {
+          "character": "mamas",
+          "action": "brushing-teeth",
+          "at": "Sekarang Mamas bilang"
+        },
+        {
+          "character": "mochi",
+          "action": "circling",
+          "at": "Dan benar sudah"
+        }
+      ],
+      "requestedAction": {
+        "name": "washing-hands",
+        "character": "mamas",
+        "description": "Mamas berdiri di depan wastafel kecil, membasahi tangan di bawah keran, menggosok telapak dan sela jari sampai berbusa, membilasnya, lalu mengangkat kedua tangan yang bersih ke arah Ibu sambil tersenyum bangga."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Terima kasih sudah jujur"
+        },
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Bilang Sudah Cuci Tangan, Padahal Belum! | Belajar Jujur",
+    "description": "Cerita anak tentang jujur: Mamas bilang sudah cuci tangan, padahal belum. Ketahuan oleh Ibu, lalu Mamas berani jujur dan minta maaf. Dalil: \"Kejujuran menuntun kepada kebaikan\" (HR. Bukhari no. 6094 dan Muslim no. 2607).\n#Shorts #CeritaIslamiAnak #BelajarJujur",
+    "tags": [
+      "cerita anak jujur",
+      "belajar jujur untuk anak",
+      "cerita islami anak",
+      "adab anak muslim",
+      "cuci tangan sebelum makan",
+      "hadits tentang jujur",
+      "kenapa harus jujur",
+      "shorts islami anak",
+      "Mamas dan Ibu"
+    ],
+    "thumbnailText": "Sudah Cuci Tangan?"
+  },
+  "audioPerScene": [
+    "audio/harus-jujur-tidak-boleh-bohong-4601-adegan-1-ai-mxu7hw13.wav",
+    "audio/harus-jujur-tidak-boleh-bohong-4601-adegan-2-ai-mxu7ia3p.wav",
+    "audio/harus-jujur-tidak-boleh-bohong-4601-adegan-3-ai-mxu7iy3m.wav",
+    "audio/harus-jujur-tidak-boleh-bohong-4601-adegan-4-ai-mxu7jdvz.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/harus-jujur-tidak-boleh-bohong-4601-adegan-1-ai-mxu7hw13.wav": "gemini-2.5-flash-preview-tts",
+    "audio/harus-jujur-tidak-boleh-bohong-4601-adegan-2-ai-mxu7ia3p.wav": "gemini-2.5-flash-preview-tts",
+    "audio/harus-jujur-tidak-boleh-bohong-4601-adegan-3-ai-mxu7iy3m.wav": "gemini-2.5-flash-preview-tts",
+    "audio/harus-jujur-tidak-boleh-bohong-4601-adegan-4-ai-mxu7jdvz.wav": "gemini-2.5-flash-preview-tts"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/harus-jujur-tidak-boleh-bohong-4601-gabung.wav",
+  "render": {
+    "video": "harus-jujur-tidak-boleh-bohong-4601.mp4",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 6.933333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.615417,
+              "end": 4.229812
+            }
+          ],
+          "seconds": 6.33
+        }
+      },
+      {
+        "start": 6.933333333333334,
+        "duration": 13.4,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.80275,
+              "end": 4.236312
+            },
+            {
+              "start": 4.236958,
+              "end": 4.814458
+            },
+            {
+              "start": 7.142812,
+              "end": 8.090417
+            }
+          ],
+          "seconds": 12.81
+        }
+      },
+      {
+        "start": 20.333333333333332,
+        "duration": 7.033333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.423375,
+              "end": 1.896021
+            },
+            {
+              "start": 3.64425,
+              "end": 4.32325
+            }
+          ],
+          "seconds": 6.41
+        }
+      },
+      {
+        "start": 27.366666666666667,
+        "duration": 27.566666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.882562,
+              "end": 3.117875
+            },
+            {
+              "start": 5.087354,
+              "end": 6.930562
+            },
+            {
+              "start": 8.807583,
+              "end": 9.396562
+            },
+            {
+              "start": 10.121333,
+              "end": 10.783312
+            },
+            {
+              "start": 14.043437,
+              "end": 15.475521
+            },
+            {
+              "start": 18.085958,
+              "end": 19.822937
+            },
+            {
+              "start": 20.659771,
+              "end": 21.042396
+            },
+            {
+              "start": 23.256,
+              "end": 24.500521
+            }
+          ],
+          "seconds": 25.97
+        }
+      }
+    ],
+    "time": "2026-12-19T09:28:17.853Z"
+  }
+}

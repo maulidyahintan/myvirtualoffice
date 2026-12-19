@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import {
   JOURNEY_BUSY_STATUSES,
   JOURNEY_PLATFORMS,
+  JOURNEY_CAROUSEL_PLATFORMS,
   JOURNEY_PLATFORM_LABEL,
   JOURNEY_STATUS_LABEL,
   JOURNEY_UPLOAD_URL,
@@ -10,8 +11,27 @@ import {
   estimatedReelSeconds,
   getJourneyPost,
   isBusy,
+  loadConfig,
+  isJourneyAutoPlatform,
+  JOURNEY_AUTO_PLATFORMS,
+  isYoutubeConnected,
+  journeyUploadMarker,
+  journeyDriveMarker,
   journeyScriptProblems,
-  platformCaption,
+  lastDriveProblem,
+  lastCalendarProblem,
+  postCaption,
+  JOURNEY_CAROUSEL_LABEL,
+  JOURNEY_REEL_PLATFORMS,
+  JOURNEY_YOUTUBE_POSTS_URL,
+  carouselCaptionProblems,
+  plannedPostingTime,
+  postCarouselCaption,
+  type JourneyCarouselPlatform,
+  approvalSlot,
+  journeyPostTimes,
+  isoToLocal,
+  listJourneyPosts,
   type JourneyBeatKind,
   type JourneyPlatform,
   type JourneyPost,
@@ -20,19 +40,23 @@ import { AutoRefresh } from '@/components/AutoRefresh';
 import { CopyButton } from '@/components/CopyButton';
 import { SubmitButton } from '@/components/SubmitButton';
 import { JourneyPlatformIcons } from '@/components/JourneyPlatformIcons';
-import { journeyFileUrl } from '@/lib/journeyView';
+import { journeyFileUrl, shortWhen } from '@/lib/journeyView';
 import {
   approveJourneyReel,
   approveJourneyScript,
   deleteJourney,
+  isDriveConnected,
   reanimateJourney,
   rejectJourney,
   rerenderJourney,
   retryJourney,
   reviseJourneyScript,
   saveJourneyPosted,
-  scheduleJourney,
+  uploadJourneyDrive,
+  syncJourneyCalendarNow,
   writeJourneyIdea,
+  uploadJourneyTo,
+  rewriteJourneyCaptions,
 } from '../actions';
 
 export const dynamic = 'force-dynamic';
@@ -169,24 +193,41 @@ function MediaView({ post }: { post: JourneyPost }) {
   );
 }
 
-/** One platform's ready-to-paste caption, with copy buttons, the upload link and the "posted" mark. */
-function PlatformPanel({ post, platform }: { post: JourneyPost; platform: JourneyPlatform }) {
-  if (!post.script) return null;
-  const caption = platformCaption(platform, post.script);
-  const problems = captionProblems(platform, caption);
-  const posted = post.posted?.[platform];
+/** Where the owner posts a carousel by hand: YouTube's is a post on the channel's own page. */
+const carouselUploadUrl = (platform: JourneyCarouselPlatform) => (platform === 'youtube' ? JOURNEY_YOUTUBE_POSTS_URL : JOURNEY_UPLOAD_URL[platform]);
+
+/** One platform's ready-to-paste reel or carousel caption, with its planned time, copy buttons, the upload link and the "posted" mark. */
+function PlatformPanel({ post, platform, kind, times }: { post: JourneyPost; platform: JourneyPlatform; kind: 'reel' | 'carousel'; times?: string[] }) {
+  const isReel = kind === 'reel';
+  const carouselPlatform = platform as JourneyCarouselPlatform;
+  const caption = isReel ? postCaption(post, platform) : postCarouselCaption(post, carouselPlatform);
+  if (!caption) return null;
+  const problems = isReel ? captionProblems(platform, caption) : carouselCaptionProblems(carouselPlatform, caption);
+  const posted = isReel ? post.posted?.[platform] : post.carouselPosted?.[carouselPlatform];
+  const auto = isReel && isJourneyAutoPlatform(platform);
+  const label = isReel ? JOURNEY_PLATFORM_LABEL[platform] : JOURNEY_CAROUSEL_LABEL[carouselPlatform];
+  const isWritten = Boolean(isReel ? post.captions?.[platform] : (post.carouselCaptions?.[carouselPlatform] ?? (platform === 'threads' ? post.captions?.threads : undefined)));
+  const when = plannedPostingTime(post, times, kind, platform);
   return (
     <div className="panel stack" style={{ gap: 6 }}>
       <div className="row" style={{ justifyContent: 'space-between', gap: 8 }}>
-        <b>{JOURNEY_PLATFORM_LABEL[platform]}</b>
+        <b>
+          {isReel ? '🎬' : '🖼️'} {label} <span className="kecil muted">{auto ? '· otomatis' : '· manual'}</span>
+        </b>
         {posted ? (
           <span className="badge selesai">✓ sudah diposting</span>
         ) : (
-          <a className="tombol sekunder kecil" href={JOURNEY_UPLOAD_URL[platform]} target="_blank" rel="noreferrer">
-            Buka {JOURNEY_PLATFORM_LABEL[platform]} ↗
+          <a className="tombol sekunder kecil" href={isReel ? JOURNEY_UPLOAD_URL[platform] : carouselUploadUrl(carouselPlatform)} target="_blank" rel="noreferrer">
+            Buka {label} ↗
           </a>
         )}
       </div>
+      {!posted && when ? (
+        <span className="kecil">
+          🕒 {auto ? 'Tayang otomatis' : 'Posting'}: <b>{shortWhen(when)}</b>
+        </span>
+      ) : null}
+      {isWritten ? null : <span className="kecil muted">Caption umum (belum ditulis khusus untuk {label}).</span>}
       {problems.length ? <p className="kecil peringatan" style={{ margin: 0 }}>⚠️ {problems.join('; ')}</p> : null}
       {caption.title ? (
         <div className="row kecil" style={{ gap: 8, alignItems: 'baseline' }}>
@@ -203,6 +244,7 @@ function PlatformPanel({ post, platform }: { post: JourneyPost; platform: Journe
       <div>
         <CopyButton text={caption.text} label="Salin caption" />
       </div>
+      {auto && !posted ? <YoutubeUpload post={post} /> : null}
       {posted?.url ? (
         <a className="kecil" href={posted.url} target="_blank" rel="noreferrer">
           Lihat postingannya ↗
@@ -212,21 +254,70 @@ function PlatformPanel({ post, platform }: { post: JourneyPost; platform: Journe
   );
 }
 
+/** The Short's automatic upload: running, how to connect the channel, or a button to try (again). */
+function YoutubeUpload({ post }: { post: JourneyPost }) {
+  if (!isYoutubeConnected('journey')) {
+    return (
+      <p className="kecil muted" style={{ margin: 0 }}>
+        Upload otomatis: hubungkan dulu channel YouTube tasnie.journey di <Link href="/journey/koneksi">Koneksi Akun</Link>.
+      </p>
+    );
+  }
+  if (isBusy(journeyUploadMarker(post.id, 'youtube'))) return <p className="kecil" style={{ margin: 0 }}>⏳ Mengupload ke YouTube…</p>;
+  return (
+    <form action={uploadJourneyTo} className="row" style={{ gap: 8 }}>
+      <input type="hidden" name="id" value={post.id} />
+      <input type="hidden" name="platform" value="youtube" />
+      <SubmitButton teksProses="Memulai upload…">🚀 Upload ke YouTube sekarang</SubmitButton>
+      <span className="kecil muted">Biasanya otomatis saat reel disetujui; pakai ini kalau tadi gagal.</span>
+    </form>
+  );
+}
+
+/** Ask the caption specialist to write every platform's caption again. */
+function CaptionRewrite({ post, busy }: { post: JourneyPost; busy: boolean }) {
+  return (
+    <form action={rewriteJourneyCaptions} className="row" style={{ gap: 8 }}>
+      <input type="hidden" name="id" value={post.id} />
+      <SubmitButton className="sekunder kecil" teksProses="Menulis…" disabled={busy}>
+        ✍️ {post.captions ? 'Tulis ulang caption per platform' : 'Tulis caption khusus per platform'}
+      </SubmitButton>
+      <span className="kecil muted">Pembuka, kata kunci pencarian, dan hashtag disesuaikan dengan tiap platform.</span>
+    </form>
+  );
+}
+
 /** Tick boxes for the platforms the post is uploaded on, with an optional link to each post. */
 function UploadChecklist({ post }: { post: JourneyPost }) {
   return (
     <form action={saveJourneyPosted} className="panel stack" style={{ gap: 8 }}>
       <IdField id={post.id} />
       <div className="row" style={{ justifyContent: 'space-between', gap: 8 }}>
-        <b>Sudah diupload di</b>
+        <b>Reel sudah diupload di</b>
         <JourneyPlatformIcons post={post} />
       </div>
-      {JOURNEY_PLATFORMS.map((platform) => (
+      {JOURNEY_REEL_PLATFORMS.map((platform) => (
         <div key={platform} className="row" style={{ gap: 8 }}>
           <label className="row" style={{ gap: 6, minWidth: 170 }}>
             <input type="checkbox" name="platform" value={platform} defaultChecked={Boolean(post.posted?.[platform])} /> {JOURNEY_PLATFORM_LABEL[platform]}
           </label>
           <input type="url" name={`url-${platform}`} defaultValue={post.posted?.[platform]?.url ?? ''} placeholder="Tautan postingan (opsional)" style={{ flex: 1, minWidth: 180 }} />
+        </div>
+      ))}
+      <b style={{ marginTop: 6 }}>Carousel sudah diupload di</b>
+      {JOURNEY_CAROUSEL_PLATFORMS.map((platform) => (
+        <div key={platform} className="row" style={{ gap: 8 }}>
+          <label className="row" style={{ gap: 6, minWidth: 170 }}>
+            <input type="checkbox" name="carousel" value={platform} defaultChecked={Boolean(post.carouselPosted?.[platform])} /> 🖼️{' '}
+            {JOURNEY_CAROUSEL_LABEL[platform]}
+          </label>
+          <input
+            type="url"
+            name={`carousel-url-${platform}`}
+            defaultValue={post.carouselPosted?.[platform]?.url ?? ''}
+            placeholder="Tautan carousel (opsional)"
+            style={{ flex: 1, minWidth: 180 }}
+          />
         </div>
       ))}
       <div>
@@ -237,19 +328,86 @@ function UploadChecklist({ post }: { post: JourneyPost }) {
 }
 
 /** When the owner plans to post it (filled with the next free slot on approval), changeable. */
-function ScheduleForm({ post }: { post: JourneyPost }) {
+/** Where the approved files are in Google Drive, or how to connect it. */
+function DrivePanel({ post, connected, uploading }: { post: JourneyPost; connected: boolean; uploading: boolean }) {
+  if (!connected) {
+    return (
+      <div className="panel kecil">
+        ☁️ <b>Google Drive belum terhubung.</b> Jalankan sekali <code>npm run auth:drive</code> di terminal proyek, lalu login dengan akun Google
+        tempat file mau disimpan. Setelah itu reel yang kamu setujui otomatis diunggah ke folder <b>Tasnie Journey</b>.
+      </div>
+    );
+  }
+  const problem = lastDriveProblem(post);
   return (
-    <form action={scheduleJourney} className="panel row" style={{ gap: 8, alignItems: 'center' }}>
-      <IdField id={post.id} />
-      <b>📅 Jadwal tayang</b>
-      <input type="datetime-local" name="jadwal" defaultValue={post.scheduledFor ?? ''} />
-      <SubmitButton className="sekunder" teksProses="Menyimpan…">
-        Simpan jadwal
-      </SubmitButton>
-      <Link href="/journey/jadwal" className="kecil">
-        Lihat kalender →
-      </Link>
-    </form>
+    <div className="panel row kecil" style={{ justifyContent: 'space-between', gap: 8 }}>
+      <div className="stack" style={{ gap: 4 }}>
+        <span>
+          ☁️ <b>Google Drive</b>{' '}
+          {uploading ? 'sedang mengunggah…' : null}
+          {!uploading && post.drive ? (
+            <>
+              · diunggah {new Date(post.drive.uploadedAt).toLocaleString('id-ID', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Asia/Jakarta' })} ·{' '}
+              <a href={post.drive.url} target="_blank" rel="noreferrer">
+                Buka folder →
+              </a>
+            </>
+          ) : null}
+          {!uploading && !post.drive && !problem ? 'belum diunggah' : null}
+        </span>
+        {problem && !uploading ? <span className="peringatan">{problem}</span> : null}
+      </div>
+      {uploading ? null : (
+        <form action={uploadJourneyDrive}>
+          <input type="hidden" name="id" value={post.id} />
+          <SubmitButton type="submit" className="sekunder">
+            {post.drive ? '☁️ Unggah ulang' : '☁️ Unggah ke Drive'}
+          </SubmitButton>
+        </form>
+      )}
+    </div>
+  );
+}
+
+/** The post's posting events in Google Calendar, and a button to (re)make them. */
+function CalendarPanel({ post, connected, busy }: { post: JourneyPost; connected: boolean; busy: boolean }) {
+  if (!connected) return null;
+  const problem = lastCalendarProblem(post);
+  const count = Object.keys(post.calendar?.events ?? {}).length;
+  return (
+    <div className="panel row kecil" style={{ justifyContent: 'space-between', gap: 8 }}>
+      <div className="stack" style={{ gap: 4 }}>
+        <span>
+          📅 <b>Google Kalender</b> {busy ? 'sedang diperbarui…' : null}
+          {!busy && post.calendar ? `· ${count} jadwal posting (jam, caption & link Drive) sudah ada di kalendermu` : null}
+          {!busy && !post.calendar && !problem ? 'belum dijadwalkan' : null}
+        </span>
+        {problem && !busy ? <span className="peringatan">{problem}</span> : null}
+      </div>
+      {busy ? null : (
+        <form action={syncJourneyCalendarNow}>
+          <input type="hidden" name="id" value={post.id} />
+          <SubmitButton type="submit" className="sekunder">
+            {post.calendar ? '📅 Perbarui di Kalender' : '📅 Kirim ke Google Kalender'}
+          </SubmitButton>
+        </form>
+      )}
+    </div>
+  );
+}
+
+/** The YouTube slot the reel goes live at: held once approved, else the nearest free one it would get now. */
+function YoutubeSlot({ post, slot }: { post: JourneyPost; slot?: string }) {
+  if (!slot) return null;
+  const held = post.status === 'ready' || post.status === 'posted';
+  return (
+    <div className="panel row kecil" style={{ gap: 8, alignItems: 'center' }}>
+      <span>
+        📅 {held ? 'Tayang di YouTube' : 'Kalau disetujui sekarang, tayang di YouTube'}: <b>{shortWhen(slot)}</b>
+        {held ? null : <span className="muted"> (slot kosong terdekat)</span>}
+      </span>
+      <Link href="/journey/jadwal">Lihat kalender →</Link>
+    </div>
   );
 }
 
@@ -333,17 +491,30 @@ function OwnerActions({ post, busy }: { post: JourneyPost; busy: boolean }) {
   }
 }
 
+/** The post's YouTube slot: the one it holds once approved, else the one approving it now would give. */
+function youtubeSlot(post: JourneyPost): string | undefined {
+  if (post.status === 'ready' || post.status === 'posted') return post.scheduledFor;
+  const cfg = loadConfig();
+  const now = isoToLocal(new Date().toISOString(), cfg.timeZone).slice(0, 16);
+  return approvalSlot(post, listJourneyPosts(), journeyPostTimes(cfg.journeySchedule?.times), now);
+}
+
 export default async function JourneyPostPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
   const post = getJourneyPost(id);
   if (!post) notFound();
+  const uploading = isBusy(journeyDriveMarker(post.id));
+  const publishing = JOURNEY_AUTO_PLATFORMS.some((platform) => isBusy(journeyUploadMarker(post.id, platform)));
   const busy = JOURNEY_BUSY_STATUSES.includes(post.status) || isBusy(`journey-${post.id}`);
+  const driveConnected = await isDriveConnected();
   const canRevise = !busy && ['needs_script_approval', 'needs_review', 'failed'].includes(post.status);
   const showPlatforms = post.status === 'ready' || post.status === 'posted';
   const showSchedule = showPlatforms || post.status === 'needs_review';
+  const slot = youtubeSlot(post);
+  const postTimes = loadConfig().journeySchedule?.times;
   return (
     <div className="stack">
-      <AutoRefresh aktif={busy} detik={AUTO_REFRESH_SECONDS} />
+      <AutoRefresh aktif={busy || uploading || publishing} detik={AUTO_REFRESH_SECONDS} />
       <Link href="/journey" className="kecil">
         ← Dashboard journey
       </Link>
@@ -352,23 +523,33 @@ export default async function JourneyPostPage({ params }: { params: Promise<{ id
         <span className="badge">{JOURNEY_STATUS_LABEL[post.status]}</span>
       </div>
       <div className="kecil muted">
-        Tema: {post.idea.theme} · Perasaan: {post.idea.feeling}
+        Tema: {post.idea.theme}
+        {post.idea.ownerNotes ? null : ` · Perasaan: ${post.idea.feeling}`}
       </div>
       {post.note ? <p className={`kecil ${post.status === 'failed' ? 'peringatan' : 'muted'}`}>{post.note}</p> : null}
-      {post.idea.angle || post.idea.evidence ? (
+      {post.idea.angle || post.idea.evidence || post.idea.ownerNotes ? (
         <div className="panel kecil stack" style={{ gap: 4 }}>
+          {post.idea.ownerNotes ? <span style={{ whiteSpace: 'pre-wrap' }}>📝 Isi dari kamu: {post.idea.ownerNotes}</span> : null}
           {post.idea.angle ? <span>🧭 Sudut pandang: {post.idea.angle}</span> : null}
           {post.idea.evidence ? <span>📜 Dalil: {post.idea.evidence}</span> : null}
         </div>
       ) : null}
       <OwnerActions post={post} busy={busy} />
-      {showSchedule ? <ScheduleForm post={post} /> : null}
+      {showSchedule ? <YoutubeSlot post={post} slot={slot} /> : null}
+      {showPlatforms ? <DrivePanel post={post} connected={driveConnected} uploading={uploading} /> : null}
+      {showPlatforms ? <CalendarPanel post={post} connected={driveConnected} busy={uploading} /> : null}
       <MediaView post={post} />
       {showPlatforms ? <UploadChecklist post={post} /> : null}
       {showPlatforms ? (
         <div className="stack" style={{ gap: 8 }}>
-          {JOURNEY_PLATFORMS.map((platform) => (
-            <PlatformPanel key={platform} post={post} platform={platform} />
+          <CaptionRewrite post={post} busy={busy} />
+          <b>🎬 Reel (video)</b>
+          {JOURNEY_REEL_PLATFORMS.map((platform) => (
+            <PlatformPanel key={`reel-${platform}`} post={post} platform={platform} kind="reel" times={postTimes} />
+          ))}
+          <b>🖼️ Carousel (slide)</b>
+          {JOURNEY_CAROUSEL_PLATFORMS.map((platform) => (
+            <PlatformPanel key={`carousel-${platform}`} post={post} platform={platform} kind="carousel" times={postTimes} />
           ))}
         </div>
       ) : null}

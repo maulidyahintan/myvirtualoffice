@@ -25,6 +25,7 @@ import { curiousHead, leanAngle, leanTransform, pointingArms as beePointingArms 
 /** Without a known start the child is already leaning in and the bee already circles the flower. */
 const BEE_CIRCLING = Number.POSITIVE_INFINITY;
 import { Face } from './Face';
+import { Fold, PaintedLayer } from './PaintedLayer';
 import { CHILD_COVER_RIG, coverMouthArms, nodDropPx, yawnEyelid } from './coveringMouth';
 import { SleepingInBed } from './SleepingInBed';
 import { childSleepArms } from './sleepMotion';
@@ -84,9 +85,16 @@ import { BrushingSink, MouthFoam, RinseCup, Toothbrush } from './BrushingSink';
 const CAKE_CAUGHT = Number.POSITIVE_INFINITY;
 import { crouchPx, tidyLook, tidyingArms } from './puttingToysAway';
 import { FloorToys, TidyingLegs, ToyBoxBack, ToyBoxFront, heldToyArt } from './ToyTidying';
+import { digCrouchPx, digLook, diggingArms, squatFrames } from './diggingPotWithSpoon';
+import { SoilPot, Spoon } from './SpoonAndPot';
+
+import { climbLook, climbTransform, climbingArms } from './climbingOffBed';
+import { BedEdge, TrailingBlanket } from './BedEdge';
 
 /** Without a known start the toys are already in the closed box and he stands satisfied. */
 const TOYS_PUT_AWAY = Number.POSITIVE_INFINITY;
+/** Without a known start the spoon tip already rests on the soil of the pot. */
+const SPOON_ON_SOIL = Number.POSITIVE_INFINITY;
 
 /** Without a known start the hands are already clasped after the shake. */
 const HANDS_CLASPED = Number.POSITIVE_INFINITY;
@@ -398,6 +406,10 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
     }
     case 'putting-toys-in-box':
       return tidyingArms(r.actionFrames ?? TOYS_PUT_AWAY);
+    case 'climbing-off-bed-carefully':
+      return climbingArms(r.actionFrames ?? f);
+    case 'digging-pot-with-spoon':
+      return diggingArms(r.actionFrames ?? SPOON_ON_SOIL);
     case 'hugging-knees':
     case 'hiding-under-blanket': {
       // both forearms wrapped around the knees in front of the chest
@@ -646,6 +658,26 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     gazeX = tidy.gazeX;
     gazeDown = tidy.gazeY;
   }
+  // climbing off the bed: sliding down from the mattress, stooped, glancing left and right
+  const climbFrames = r.action === 'climbing-off-bed-carefully' ? (r.actionFrames ?? f) : null;
+  if (climbFrames !== null) {
+    const look = climbLook(climbFrames);
+    bodyTransform = climbTransform(climbFrames);
+    miring += look.headTiltDeg;
+    turun += look.headDuckPx;
+    gazeX = look.gazeX;
+    gazeDown = look.gazeY;
+  }
+  // about to dig in the pot: squatting low, the head bowed towards the pot, the eyes on the spoon tip
+  const digFrames = r.action === 'digging-pot-with-spoon' ? (r.actionFrames ?? SPOON_ON_SOIL) : null;
+  if (digFrames !== null) {
+    const dig = digLook(digFrames);
+    bodyTransform = `translate(0 ${digCrouchPx(digFrames)})`;
+    miring += dig.headTiltDeg;
+    turun += dig.headDropPx;
+    gazeX = dig.gazeX;
+    gazeDown = dig.gazeY;
+  }
   const stampPx = stamping ? stampLiftPx(sulkFrames) : 0;
   const puff = stamping ? stampPuff(sulkFrames) : null;
   const shoulderDrop = (sulk?.shoulderDropPx ?? 0) - (annoyed ? annoyedShoulderRaisePx(sulkFrames) : 0) - (dipperFrames === null ? 0 : shoulderRaisePx(dipperFrames)) - (yawnFrames === null ? 0 : yawnShoulderLiftPx(yawnFrames)) + (relief?.shoulderDropPx ?? 0);
@@ -749,7 +781,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
 
       {/* kaki & sandal */}
       {wudhu ? <BareLegs k={k} id={id} footLiftPx={wudhu.footLiftPx} /> : null}
-      {sitting || wudhu || swingFrames !== null || tidyFrames !== null ? null : [0, 1].map((i) => (
+      {sitting || wudhu || swingFrames !== null || tidyFrames !== null || digFrames !== null ? null :[0, 1].map((i) => (
         <g key={i} transform={`translate(0 ${-i * stampPx}) rotate(${(i ? -1 : 1) * langkah + i * kickLegDeg + legTilt} ${103 + i * 34} 316)`}>
           <rect x={90 + i * 34} y={312} width={26} height={60} rx={11} fill={`url(#celana-${id})`} />
           {/* sepatu putih */}
@@ -774,6 +806,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
         strokeLinejoin="round"
       />
       {outfit === 'koko' ? <KokoDetails k={k} id={id} /> : <TShirtDetails k={k} />}
+      <ShirtShading light={k.bajuTerang} dark={k.bajuGelap} />
 
       {r.action === 'wearing-backpack' ? <BackpackStraps /> : null}
       {huggingKnees || underBlanket || yawn || duck ? <SittingLegs k={k} id={id} /> : null}
@@ -802,6 +835,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
           d="M120 62 C170 62 194 98 193 138 C192 178 162 198 120 198 C78 198 48 178 47 138 C46 98 70 62 120 62 Z"
           fill={`url(#kulit-${id})`}
         />
+        <HeadShading shadow={k.kulitGelap} underCap={headwear === 'knit-cap'} />
         {/* kilau dahi & pipi */}
         <ellipse cx={100} cy={112} rx={24} ry={10} fill="#FFFFFF" opacity={0.18} transform="rotate(-12 100 112)" />
         {/* cambang */}
@@ -815,7 +849,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
           />
           <path d="M92 95 Q112 90 136 94" stroke="#6A564C" strokeWidth={3} fill="none" strokeLinecap="round" opacity={0.7} />
         </g>
-        {headwear === 'knit-cap' ? <KnitCap k={k} id={id} /> : <ShortHair k={k} />}
+        {headwear === 'knit-cap' ? <><KnitCap k={k} id={id} /><CapShading dark={k.peciGelap} /></> : <ShortHair k={k} />}
         <g transform="translate(120 132)">
           <Face
             frame={f}
@@ -853,6 +887,8 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {tidyFrames === null ? null : <TidyingLegs k={k} elapsed={tidyFrames} />}
       {tidyFrames === null ? null : <FloorToys elapsed={tidyFrames} />}
       {tidyFrames === null ? null : <ToyBoxBack elapsed={tidyFrames} />}
+      {digFrames === null ? null : <TidyingLegs k={k} elapsed={squatFrames(digFrames)} />}
+      {digFrames === null ? null : <SoilPot f={f} elapsed={digFrames} />}
       {backArmInFront ? tangan(false) : null}
       {tangan(true)}
       {tidyFrames === null ? null : <ToyBoxFront elapsed={tidyFrames} />}
@@ -895,6 +931,15 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       </g>
     );
   }
+  if (climbFrames !== null) {
+    return (
+      <g>
+        <BedEdge />
+        <TrailingBlanket elapsed={climbFrames} />
+        {body}
+      </g>
+    );
+  }
   if (lyingOnSide) return <LyingOnRightSide f={f} elapsed={rolledFrames}>{body}</LyingOnRightSide>;
   if (swingFrames !== null) return <g transform={swingTransform(swingFrames)}>{body}</g>;
   if (!lyingInBed) return body;
@@ -913,7 +958,48 @@ export function heldItemArt(r: RigProps): React.ReactNode {
   if (r.action === 'stacking-blocks') return heldBlock(r.actionFrames ?? TOWER_BUILT);
   if (r.action === 'drawing-with-crayon') return <Crayon />;
   if (r.action === 'putting-toys-in-box') return heldToyArt(r.actionFrames ?? TOYS_PUT_AWAY);
+  if (r.action === 'digging-pot-with-spoon') return <Spoon />;
   if (r.action === 'writing-schedule') return <Crayon color={crayonColor(r.actionFrames ?? r.f)} />;
   if (r.action === 'brushing-teeth') return <Toothbrush elapsed={r.actionFrames ?? r.f} />;
   return null;
 }
+
+const SHIRT_OUTLINE = 'M66 214 Q68 205 92 200 L148 200 Q172 205 174 214 L178 322 Q120 330 62 322 Z';
+
+/**
+ * The shirt painted as cloth: shade under the chin and along the sides where the arms hang, a soft crease across
+ * the tummy and light on the chest.
+ */
+const ShirtShading: React.FC<{ light: string; dark: string }> = ({ light, dark }) => (
+  <PaintedLayer clip={<path d={SHIRT_OUTLINE} />}>
+    <ellipse cx={120} cy={206} rx={50} ry={12} fill={dark} opacity={0.5} />
+    <Fold d="M70 216 Q66 270 68 322" color={dark} width={14} opacity={0.4} />
+    <Fold d="M170 216 Q174 270 172 322" color={dark} width={14} opacity={0.45} />
+    <Fold d="M86 236 Q100 226 112 236" color={light} width={10} opacity={0.6} />
+    <Fold d="M80 298 Q104 306 118 300" color={dark} width={5} opacity={0.35} />
+    <Fold d="M126 304 Q146 300 162 308" color={dark} width={5} opacity={0.3} />
+    <Fold d="M64 320 Q120 330 176 320" color={dark} width={10} opacity={0.35} />
+  </PaintedLayer>
+);
+
+const FACE_OUTLINE = 'M120 62 C170 62 194 98 193 138 C192 178 162 198 120 198 C78 198 48 178 47 138 C46 98 70 62 120 62 Z';
+
+/** Round cheeks: shade under the jaw and along the far cheek, and the cap's shadow on the forehead. */
+const HeadShading: React.FC<{ shadow: string; underCap: boolean }> = ({ shadow, underCap }) => (
+  <PaintedLayer clip={<path d={FACE_OUTLINE} />} softness={5}>
+    <Fold d="M64 172 Q120 206 176 172" color={shadow} width={16} opacity={0.4} />
+    <Fold d="M186 112 Q194 140 184 170" color={shadow} width={12} opacity={0.3} />
+    {underCap ? <Fold d="M54 100 Q120 90 186 100" color={shadow} width={14} opacity={0.45} /> : null}
+  </PaintedLayer>
+);
+
+const CAP_OUTLINE = 'M58 96 Q56 52 92 40 Q120 32 148 40 Q184 52 182 96 Q120 84 58 96 Z';
+
+/** The knitted cap as a rounded dome: darker towards the sides and the brim. */
+const CapShading: React.FC<{ dark: string }> = ({ dark }) => (
+  <PaintedLayer clip={<path d={CAP_OUTLINE} />}>
+    <Fold d="M62 92 Q60 60 84 46" color={dark} width={12} opacity={0.35} />
+    <Fold d="M178 92 Q180 60 156 46" color={dark} width={14} opacity={0.45} />
+    <Fold d="M60 92 Q120 80 180 92" color={dark} width={10} opacity={0.4} />
+  </PaintedLayer>
+);

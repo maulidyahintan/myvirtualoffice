@@ -1,0 +1,978 @@
+{
+  "id": "azbanun-nuzul-surat-al-kafirun-d6e8",
+  "created": "2026-12-18T07:00:53.125Z",
+  "modified": "2026-12-19T06:44:36.834Z",
+  "status": "needs_audio",
+  "idea": {
+    "title": "azbanun nuzul surat al kafirun",
+    "series": "asbabun-nuzul",
+    "age": "4-6",
+    "moralMessage": "toleransi antar agama",
+    "reason": "Ide dari pemilik channel",
+    "references": [],
+    "format": "standard"
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-12-18T07:00:53.125Z",
+      "by": "pemilik",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-18T07:00:53.126Z",
+      "by": "pemilik",
+      "message": "Dibuat juga versi Shorts: azbanun-nuzul-surat-al-kafirun-4880"
+    },
+    {
+      "time": "2026-12-18T07:01:01.868Z",
+      "by": "pemilik",
+      "message": "Dibuat juga versi Shorts: azbanun-nuzul-surat-al-kafirun-7dd5"
+    },
+    {
+      "time": "2026-12-18T07:01:01.868Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-18T07:01:02.601Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-18T07:02:10.206Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T07:02:10.755Z",
+      "by": "penulis",
+      "message": "Naskah 332 kata, kurang dari 350 kata — dikembangkan"
+    },
+    {
+      "time": "2026-12-18T07:02:10.756Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-18T07:03:01.353Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T07:03:01.797Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-18T07:03:43.471Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T07:03:43.952Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-2"
+    },
+    {
+      "time": "2026-12-18T07:04:25.882Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T07:04:26.432Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-18T07:04:57.512Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T07:04:57.925Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-18T07:06:30.544Z",
+      "by": "pemilik",
+      "message": "Adegan 4 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-18T07:07:22.585Z",
+      "by": "pemilik",
+      "message": "Adegan 1 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-18T07:08:11.692Z",
+      "by": "pemilik",
+      "message": "Adegan 2 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-18T07:09:50.191Z",
+      "by": "pemilik",
+      "message": "Adegan 13 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-18T07:10:30.053Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-18T07:10:30.745Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-18T07:10:49.414Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T07:11:28.991Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T07:11:29.443Z",
+      "by": "sutradara",
+      "message": "Adegan 2 butuh aksi baru \"pointing-over-fence\" (Mamas berdiri di dekat pagar, menunjuk cemas ke arah rumah sebelah sambil berjinjit melihat ke balik pagar.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-18T07:11:29.443Z",
+      "by": "sutradara",
+      "message": "Adegan 3 butuh aksi baru \"holding-friends-arm\" (Ali memegang lengan Mamas dengan kedua tangan, menahannya pelan supaya tidak berjalan ke pagar, badannya sedikit condong ke belakang dengan ragu.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-18T07:11:29.444Z",
+      "by": "sutradara",
+      "message": "Adegan 4 butuh aksi baru \"sitting-in-basket-with-ribbon\" (Keranjang anyaman muncul dari balik pagar tanpa menampilkan orang; Mochi berpita merah di leher duduk tegak di dalamnya dengan dada membusung seperti raja kecil, ekornya bergoyang pelan.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-18T07:11:29.444Z",
+      "by": "sutradara",
+      "message": "Adegan 7 butuh aksi baru \"chasing-own-ribbon\" (Mochi berputar-putar pelan di karpet mengejar ujung pita merah di lehernya sendiri, lalu berhenti pusing dan duduk.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-18T07:11:29.445Z",
+      "by": "sutradara",
+      "message": "Adegan 15 butuh aksi baru \"jumping-into-laundry-basket\" (Mochi berpita merah melompat ringan ke dalam keranjang jemuran di dekat pagar, lalu meringkuk nyaman di antara kaus kaki warna-warni, hanya kepala dan ekornya yang menyembul.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-18T07:11:29.446Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-18T14:05:54.772Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-18T14:05:55.501Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 15 adegan dengan suara AI gratis (adegan 11 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-18T14:06:01.422Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/15)"
+    },
+    {
+      "time": "2026-12-18T14:07:10.436Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/15)"
+    },
+    {
+      "time": "2026-12-18T14:07:10.516Z",
+      "by": "pengisi-suara",
+      "message": "2 adegan diisi suara AI · berhenti: Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±17 jam 53 menit lagi) · rekam sendiri adegan 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16"
+    },
+    {
+      "time": "2026-12-19T06:44:36.834Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 11 diupload"
+    }
+  ],
+  "twin": "azbanun-nuzul-surat-al-kafirun-7dd5",
+  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
+  "script": {
+    "title": "Untukmu Agamamu, Untukku Agamaku | Asbabun Nuzul Surat Al-Kafirun",
+    "summary": "Mochi melompati pagar ke rumah Tante Lina, tetangga Mamas yang beragama Kristen. Ali melarang Mamas mendekat karena beda agama. Mamas jadi bingung, padahal Tante Lina selalu baik. Ibu menceritakan sebab turunnya surat Al-Kafirun menurut para ulama tafsir. Para pemuka Quraisy meminta ibadah dilakukan bergantian, lalu Allah menurunkan surat ini sebagai jawaban yang tegas. Mamas belajar bahwa ibadah hanya untuk Allah dan tidak boleh dicampur. Surat ini juga tidak menyuruh kita memusuhi tetangga. Kepada tetangga yang berbeda agama, kita tetap berbuat baik: membalas senyum, menolong, dan berbagi. Rasa penasaran tentang hadiah balasan untuk Tante Lina terjawab di akhir cerita, dan Ali pun meminta maaf.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Hup! Mochi melompati pagar dan menghilang ke halaman tetangga!",
+        "visualDirection": "Halaman rumah sore hari, Mochi melompati pagar rendah sementara bola menggelinding di rumput."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas dan Ali sedang bermain bola. Mamas kaget. Mochi masuk ke rumah sebelah, itu rumah Tante Lina. Sudah lama dia tidak keluar. Tante Lina beragama Kristen. Ia beribadah di gereja.",
+        "visualDirection": "Mamas dan Ali berdiri di dekat pagar halaman, Mamas menunjuk cemas ke rumah sebelah yang tampak seperti rumah biasa, tanpa simbol atau bangunan gereja."
+      },
+      {
+        "type": "story",
+        "speaker": "friend",
+        "narration": "Mas, jangan ke sana! Tante Lina kan beda agama sama kita. Jangan dekat-dekat! Nanti kita ikut-ikutan agamanya.",
+        "visualDirection": "Ali memegang lengan Mamas di halaman rumah, bahasa tubuhnya ragu dan melarang."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Tak lama, dari balik pagar, Tante Lina menyodorkan keranjang. Ada Mochi di dalamnya! Di leher Mochi ada pita merah. Mochi duduk tegak, gayanya seperti raja kecil! Tante Lina bilang, Mochi tadi tidur di keranjang jemuran.",
+        "visualDirection": "Halaman rumah, keranjang berisi Mochi berpita merah muncul dari balik pagar tanpa menampilkan orang; Mochi duduk tegak dengan gaya lucu, Mamas dan Ali menatap kagum."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Terima kasih, Tante! Ali, Tante Lina baik, ya. Mamas mau membalas kebaikannya. Tapi dengan apa, ya? Kue? Gambar? Hmm, Mamas tanya Ibu dulu, deh.",
+        "visualDirection": "Mamas memeluk Mochi di halaman, Ali berdiri di sampingnya sambil menggaruk kepala."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ibu, kata Ali kita tidak boleh dekat Tante Lina, karena beda agama. Benar, Bu? Padahal waktu kita mudik, Tante Lina menyiram bunga kita. Mamas jadi bingung.",
+        "visualDirection": "Ruang tamu, Mamas duduk di samping Ibu, Mochi masih berpita merah menggulung diri di pangkuan Mamas."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Pertanyaan bagus, Mas. Eh, lihat Mochi! Dia berputar-putar mengejar pita di lehernya sendiri. Hihi. Ibu ceritakan dulu, ya. Ini kisah turunnya surat Al-Kafirun.",
+        "visualDirection": "Ruang tamu yang hangat, Mochi berputar-putar lucu mengejar pita merahnya di karpet, Ibu mengusap kepala Mamas dengan lembut."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Para ulama tafsir menceritakan. Dahulu di Makkah, Rasulullah ﷺ mengajak orang menyembah Allah saja. Lalu beberapa pemuka Quraisy datang membawa tawaran. Mereka minta Rasulullah ﷺ menyembah berhala mereka setahun. Lalu mereka menyembah Allah setahun. Begitu bergantian.",
+        "visualDirection": "Gurun dan kota tua Makkah dari kejauhan di bawah cahaya senja, tanpa tokoh manusia."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Lalu Allah menurunkan surat Al-Kafirun. Jawabannya jelas: ibadah tidak boleh dicampur. Rasulullah ﷺ menolak tawaran itu dengan tegas, tanpa memaksa mereka.",
+        "visualDirection": "Langit malam berbintang dengan cahaya lembut turun ke atas gurun, tanpa tokoh."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Yuk, adik-adik, kita baca bersama Mamas. Ikuti pelan-pelan, ya.",
+        "visualDirection": "Ruang tamu, Ibu mengangkat tangan mengajak, Mamas duduk tegak bersiap membaca."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Bismillāhir-raḥmānir-raḥīm. Qul yā ayyuhal-kāfirūn. Lā a'budu mā ta'budūn. Wa lā antum 'ābidūna mā a'bud. Wa lā ana 'ābidum mā 'abattum. Wa lā antum 'ābidūna mā a'bud. Lakum dīnukum wa liya dīn.",
+        "visualDirection": "Ruang tamu tenang, Mamas membaca dengan khusyuk, teks ayat tampil lembut di layar."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Ayat terakhir artinya, \"Untukmu agamamu, dan untukku agamaku.\" Ibadah itu seperti shalat dan berdoa. Ibadah kita hanya untuk Allah. Jadi, Mas, kita tidak ikut ibadah agama lain. Tapi kita juga tidak memaksa dan tidak mengejek. Surat ini tidak menyuruh kita memusuhi tetangga, ya.",
+        "visualDirection": "Ruang tamu, Ibu menjelaskan dengan bahasa tubuh yang lembut, Mamas mengangguk."
+      },
+      {
+        "type": "question",
+        "speaker": "narrator",
+        "narration": "Adik-adik, menurut kalian, bolehkah Mamas tetap berbuat baik kepada Tante Lina?",
+        "visualDirection": "Mamas menopang dagu berpikir di ruang tamu, Mochi memiringkan kepala ikut berpikir."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Boleh, Mas! Allah berfirman dalam surat Al-Mumtahanah ayat 8. Artinya, Allah tidak melarang kita berbuat baik dan adil. Kepada orang yang tidak memusuhi dan menyerang kita. Contohnya, Mas: membalas senyum Tante Lina, menolong membawakan belanjaannya, dan berbagi makanan. Ibadah tidak dicampur, tapi kebaikan tetap jalan.",
+        "visualDirection": "Ruang tamu, Mamas melompat senang dari sofa, Ibu memeluknya."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Sore itu Mamas tahu hadiah balasannya! Jeruk manis dari pohon di halaman. Ali ikut membawa keranjang dan meminta maaf, \"Tadi Ali salah, ya.\" Mamas tersenyum, \"Tidak apa-apa, Ali. Kita sama-sama belajar.\" Eh, Mochi langsung melompat masuk ke keranjang jemuran Tante Lina lagi! Ia meringkuk di antara kaus kaki. Semua tertawa.",
+        "visualDirection": "Halaman rumah senja, Mamas dan Ali membawa keranjang jeruk ke pagar tetangga, Mochi melompat ke keranjang jemuran dan meringkuk di antara kaus kaki dengan lucu."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ibadah kita untuk Allah saja. Kebaikan kita untuk semua orang! Wassalamu'alaikum, adik-adik!",
+        "visualDirection": "Halaman rumah senja, Mamas dan Ali melambaikan tangan, Mochi berpita merah duduk di keranjang."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "قُلْ يَا أَيُّهَا الْكَافِرُونَ ۝ لَا أَعْبُدُ مَا تَعْبُدُونَ ۝ وَلَا أَنتُمْ عَابِدُونَ مَا أَعْبُدُ ۝ وَلَا أَنَا عَابِدٌ مَّا عَبَدتُّمْ ۝ وَلَا أَنتُمْ عَابِدُونَ مَا أَعْبُدُ ۝ لَكُمْ دِينُكُمْ وَلِيَ دِينِ",
+        "latin": "Qul yā ayyuhal-kāfirūn. Lā a'budu mā ta'budūn. Wa lā antum 'ābidūna mā a'bud. Wa lā ana 'ābidum mā 'abattum. Wa lā antum 'ābidūna mā a'bud. Lakum dīnukum wa liya dīn.",
+        "translation": "Katakanlah (Muhammad), 'Wahai orang-orang kafir! Aku tidak akan menyembah apa yang kamu sembah. Dan kamu bukan penyembah apa yang aku sembah. Dan aku tidak pernah menjadi penyembah apa yang kamu sembah. Dan kamu tidak pernah (pula) menjadi penyembah apa yang aku sembah. Untukmu agamamu, dan untukku agamaku.'",
+        "source": "QS. Al-Kafirun [109]: 1–6"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "لَّا يَنْهَاكُمُ اللَّهُ عَنِ الَّذِينَ لَمْ يُقَاتِلُوكُمْ فِي الدِّينِ وَلَمْ يُخْرِجُوكُم مِّن دِيَارِكُمْ أَن تَبَرُّوهُمْ وَتُقْسِطُوا إِلَيْهِمْ ۚ إِنَّ اللَّهَ يُحِبُّ الْمُقْسِطِينَ",
+        "latin": "",
+        "translation": "Allah tidak melarang kamu berbuat baik dan berlaku adil terhadap orang-orang yang tidak memerangimu dalam urusan agama dan tidak mengusir kamu dari kampung halamanmu. Sesungguhnya Allah mencintai orang-orang yang berlaku adil.",
+        "source": "QS. Al-Mumtahanah [60]: 8"
+      },
+      {
+        "type": "atsar",
+        "arabicText": "",
+        "latin": "",
+        "translation": "Sebab turunnya surat Al-Kafirun: para pemuka Quraisy meminta Rasulullah ﷺ menyembah sesembahan mereka selama setahun, dan mereka akan menyembah Allah selama setahun. Lalu Allah menurunkan surat Al-Kafirun sebagai penolakan.",
+        "source": "Versi 'setahun–setahun' berasal dari riwayat Ibnu Abbas yang dikeluarkan ath-Thabari dalam Jami' al-Bayan (tafsir QS. Al-Kafirun) dan ath-Thabarani. Riwayat semakna datang dari Wahb bin Munabbih (Abdurrazzaq, Ibnu Abi Hatim). Riwayat-riwayat ini dihimpun as-Suyuthi dalam Lubab an-Nuqul dan disebutkan Ibnu Katsir dalam tafsirnya. Sanadnya dibicarakan ulama (sebagian mursal), karena itu di narasi disampaikan sebagai cerita para ulama tafsir."
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "LOLOS. Pembukanya langsung kejadian (\"Hup! Mochi melompati pagar…\"), baru setelah itu salam. Panjangnya 423 kata, temponya mengalir, dan kalimatnya pendek-pendek.",
+      "Pertanyaan kecil di awal (\"membalas kebaikan Tante Lina dengan apa?\") baru terjawab di akhir (jeruk manis). Perasaan Mamas jelas berubah: bingung, lalu lega dan senang.",
+      "Perilaku negatif ditutup dengan baik. Ali yang melarang Mamas mendekat di akhir meminta maaf, dan Mamas memaafkan.",
+      "Bacaan surat sudah benar. Scene 11 hanya berisi latin Basmalah dan Al-Kafirun 1–6, pembicaranya `mamas`. Pengantar ada di scene 10, arti ada di scene 12, jadi tidak tercampur. Tidak ada lafaz hadits yang dibacakan.",
+      "Tidak ada visualisasi Nabi atau sahabat. Scene 8–9 cukup memakai gurun dan langit. Tante Lina tidak digambar dan tidak diberi dialog langsung (cukup lewat narasi \"Tante Lina bilang\"). Ini sesuai aturan.",
+      "Saran kecil scene 4: pastikan visual keranjang dari balik pagar tidak menampilkan tangan atau lengan manusia. Kalau perlu, ubah jadi keranjang yang diletakkan di atas pagar.",
+      "Saran kecil scene 7: ganti \"Dia berputar-putar\" menjadi \"Mochi berputar-putar\". Kata \"Dia\" di sini memang merujuk ke Mochi, tapi pedoman channel menghindari \"Dia\" supaya tidak tertukar dengan penyebutan Allah.",
+      "Saran kecil scene 14: arti Al-Mumtahanah ayat 8 di narasi sudah disederhanakan. Tambahkan kata \"kurang lebih\" (\"Artinya kurang lebih…\") supaya jujur bahwa itu ringkasan. Atau dekatkan ke teks aslinya: \"…kepada orang yang tidak memerangi kita karena agama dan tidak mengusir kita dari rumah.\"",
+      "Saran kecil scene 8: visual \"kota tua Makkah\" jangan menampilkan Ka'bah dengan berhala, figur manusia, atau patung. Gurun dan siluet bangunan sederhana sudah cukup.",
+      "Ajakan ke penonton (\"Yuk, adik-adik, kita baca bersama\"), scene pertanyaan, dan momen lucu Mochi (gaya raja kecil, mengejar pita, meringkuk di antara kaus kaki) sudah ada. Bagus."
+    ],
+    "humanCheck": [
+      "Dalil 1: QS. Al-Kafirun [109]: 1–6. Cek teks Arab, latin di scene 11 (termasuk Basmalah dan \"'ābidum mā 'abattum\"), dan terjemah ayat 6: \"Untukmu agamamu, dan untukku agamaku.\"",
+      "Dalil 2: QS. Al-Mumtahanah [60]: 8. Cek teks Arab dan terjemah. Pastikan juga parafrase di scene 14 (\"tidak memusuhi dan menyerang kita\") bisa diterima sebagai penyederhanaan untuk anak.",
+      "Dalil 3 (asbabun nuzul Al-Kafirun, tawaran ibadah bergantian setahun–setahun): cek rujukannya, yaitu riwayat Ibnu Abbas di Tafsir ath-Thabari (Jami' al-Bayan) dan ath-Thabarani, riwayat Wahb bin Munabbih (Abdurrazzaq, Ibnu Abi Hatim), Lubab an-Nuqul karya as-Suyuthi, dan Tafsir Ibnu Katsir. Sanadnya diperbincangkan ulama dan sebagian mursal. Putuskan apakah penyampaian \"Para ulama tafsir menceritakan\" sudah cukup hati-hati menurut standar channel (\"kalau ragu, jangan dipakai\").",
+      "Scene 9: kalimat \"Rasulullah ﷺ menolak tawaran itu dengan tegas, tanpa memaksa mereka\". Pastikan bagian \"tanpa memaksa mereka\" bisa diterima sebagai penjelasan makna ayat 6, bukan detail kisah tambahan.",
+      "Kepekaan topik antaragama: pastikan pengenalan Tante Lina sebagai pemeluk Kristen dan pesan \"tidak ikut ibadah agama lain\" terasa hormat dan tidak menyinggung penonton maupun orang tua.",
+      "Visual scene 4: pastikan tidak ada bagian tubuh Tante Lina yang tergambar."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Hup! Mochi melompati pagar dan menghilang ke halaman tetangga!",
+      "background": "yard",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "surprised",
+      "screenText": "Mochi ke mana?",
+      "props": [
+        "ball"
+      ],
+      "voiceTone": "bercerita seru dan kaget",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "chasing-leaf-over-fence",
+          "at": "Hup"
+        },
+        {
+          "character": "mamas",
+          "action": "startled",
+          "at": "menghilang"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas dan Ali sedang bermain bola. Mamas kaget. Mochi masuk ke rumah sebelah, itu rumah Tante Lina. Sudah lama dia tidak keluar. Tante Lina beragama Kristen. Ia beribadah di gereja.",
+      "background": "yard",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "kicking-ball"
+        },
+        {
+          "character": "friend",
+          "action": "playing",
+          "heldItem": "ball"
+        },
+        {
+          "character": "mamas",
+          "action": "startled",
+          "at": "Mamas kaget"
+        },
+        {
+          "character": "friend",
+          "action": "approaching",
+          "at": "Sudah lama"
+        }
+      ],
+      "requestedAction": {
+        "name": "pointing-over-fence",
+        "character": "mamas",
+        "description": "Mamas berdiri di dekat pagar, menunjuk cemas ke arah rumah sebelah sambil berjinjit melihat ke balik pagar."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Mamas kaget"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Sudah lama"
+        },
+        {
+          "character": "friend",
+          "expression": "thinking",
+          "at": "Tante Lina beragama"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "friend",
+      "narration": "Mas, jangan ke sana! Tante Lina kan beda agama sama kita. Jangan dekat-dekat! Nanti kita ikut-ikutan agamanya.",
+      "background": "yard",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "thinking",
+      "voiceTone": "ragu dan melarang",
+      "actions": [
+        {
+          "character": "friend",
+          "action": "approaching"
+        },
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Nanti kita"
+        }
+      ],
+      "requestedAction": {
+        "name": "holding-friends-arm",
+        "character": "friend",
+        "description": "Ali memegang lengan Mamas dengan kedua tangan, menahannya pelan supaya tidak berjalan ke pagar, badannya sedikit condong ke belakang dengan ragu."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad",
+          "at": "Jangan dekat-dekat"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Tak lama, dari balik pagar, Tante Lina menyodorkan keranjang. Ada Mochi di dalamnya! Di leher Mochi ada pita merah. Mochi duduk tegak, gayanya seperti raja kecil! Tante Lina bilang, Mochi tadi tidur di keranjang jemuran.",
+      "background": "yard",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "surprised",
+      "voiceTone": "lucu dan hangat",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Ada Mochi"
+        }
+      ],
+      "requestedAction": {
+        "name": "sitting-in-basket-with-ribbon",
+        "character": "mochi",
+        "description": "Keranjang anyaman muncul dari balik pagar tanpa menampilkan orang; Mochi berpita merah di leher duduk tegak di dalamnya dengan dada membusung seperti raja kecil, ekornya bergoyang pelan."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Mochi duduk tegak"
+        },
+        {
+          "character": "friend",
+          "expression": "happy",
+          "at": "raja kecil"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Terima kasih, Tante! Ali, Tante Lina baik, ya. Mamas mau membalas kebaikannya. Tapi dengan apa, ya? Kue? Gambar? Hmm, Mamas tanya Ibu dulu, deh.",
+      "background": "yard",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "carrying-cat"
+        },
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Tapi dengan apa"
+        },
+        {
+          "character": "mochi",
+          "action": "circling",
+          "at": "Tapi dengan apa"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Tapi dengan apa"
+        },
+        {
+          "character": "friend",
+          "expression": "thinking",
+          "at": "Tante Lina baik"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ibu, kata Ali kita tidak boleh dekat Tante Lina, karena beda agama. Benar, Bu? Padahal waktu kita mudik, Tante Lina menyiram bunga kita. Mamas jadi bingung.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "voiceTone": "bingung dan polos",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "carrying-cat"
+        },
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Mamas jadi bingung"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping",
+          "at": "Mamas jadi bingung"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Pertanyaan bagus, Mas. Eh, lihat Mochi! Dia berputar-putar mengejar pita di lehernya sendiri. Hihi. Ibu ceritakan dulu, ya. Ini kisah turunnya surat Al-Kafirun.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "playing",
+          "at": "lihat Mochi"
+        },
+        {
+          "character": "mother",
+          "action": "holding-shoulders",
+          "at": "Ibu ceritakan"
+        }
+      ],
+      "requestedAction": {
+        "name": "chasing-own-ribbon",
+        "character": "mochi",
+        "description": "Mochi berputar-putar pelan di karpet mengejar ujung pita merah di lehernya sendiri, lalu berhenti pusing dan duduk."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Ini kisah"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Para ulama tafsir menceritakan. Dahulu di Makkah, Rasulullah ﷺ mengajak orang menyembah Allah saja. Lalu beberapa pemuka Quraisy datang membawa tawaran. Mereka minta Rasulullah ﷺ menyembah berhala mereka setahun. Lalu mereka menyembah Allah setahun. Begitu bergantian.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "voiceTone": "bercerita tenang dan khidmat",
+      "cutaways": [
+        {
+          "background": "desert",
+          "at": "Dahulu di Makkah",
+          "until": "Begitu bergantian"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Begitu bergantian"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Lalu Allah menurunkan surat Al-Kafirun. Jawabannya jelas: ibadah tidak boleh dicampur. Rasulullah ﷺ menolak tawaran itu dengan tegas, tanpa memaksa mereka.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "Ibadah tidak dicampur",
+      "voiceTone": "khidmat dan tegas lembut",
+      "cutaways": [
+        {
+          "background": "night-sky",
+          "at": "Lalu Allah menurunkan",
+          "until": "Rasulullah ﷺ menolak"
+        },
+        {
+          "background": "dawn",
+          "at": "Rasulullah ﷺ menolak",
+          "until": "tanpa memaksa"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Yuk, adik-adik, kita baca bersama Mamas. Ikuti pelan-pelan, ya.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "happy",
+      "props": [
+        "quran-stand"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "quran"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Bismillāhir-raḥmānir-raḥīm. Qul yā ayyuhal-kāfirūn. Lā a'budu mā ta'budūn. Wa lā antum 'ābidūna mā a'bud. Wa lā ana 'ābidum mā 'abattum. Wa lā antum 'ābidūna mā a'bud. Lakum dīnukum wa liya dīn.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "قُلْ يَا أَيُّهَا الْكَافِرُونَ ۝ لَا أَعْبُدُ مَا تَعْبُدُونَ ۝ وَلَا أَنتُمْ عَابِدُونَ مَا أَعْبُدُ ۝ وَلَا أَنَا عَابِدٌ مَّا عَبَدتُّمْ ۝ وَلَا أَنتُمْ عَابِدُونَ مَا أَعْبُدُ ۝ لَكُمْ دِينُكُمْ وَلِيَ دِينِ",
+        "latin": "Qul yā ayyuhal-kāfirūn. Lā a'budu mā ta'budūn. Wa lā antum 'ābidūna mā a'bud. Wa lā ana 'ābidum mā 'abattum. Wa lā antum 'ābidūna mā a'bud. Lakum dīnukum wa liya dīn.",
+        "meaning": "Katakanlah (Muhammad), 'Wahai orang-orang kafir! Aku tidak akan menyembah apa yang kamu sembah. Dan kamu bukan penyembah apa yang aku sembah. Dan aku tidak pernah menjadi penyembah apa yang kamu sembah. Dan kamu tidak pernah (pula) menjadi penyembah apa yang aku sembah. Untukmu agamamu, dan untukku agamaku.' (QS. Al-Kafirun [109]: 1–6)",
+        "arabicOnly": true
+      },
+      "props": [
+        "quran-stand"
+      ],
+      "voiceTone": "membaca pelan dan khusyuk",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "reading-quran"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Ayat terakhir artinya, \"Untukmu agamamu, dan untukku agamaku.\" Ibadah itu seperti shalat dan berdoa. Ibadah kita hanya untuk Allah. Jadi, Mas, kita tidak ikut ibadah agama lain. Tapi kita juga tidak memaksa dan tidak mengejek. Surat ini tidak menyuruh kita memusuhi tetangga, ya.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Untukmu agamamu, untukku agamaku",
+      "voiceTone": "lembut dan menenangkan",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders",
+          "at": "Jadi, Mas"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Ibadah itu"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Surat ini tidak"
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "speaker": "narrator",
+      "narration": "Adik-adik, menurut kalian, bolehkah Mamas tetap berbuat baik kepada Tante Lina?",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "screenText": "Bolehkah tetap berbuat baik?",
+      "voiceTone": "bertanya hangat",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "bolehkah"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Boleh, Mas! Allah berfirman dalam surat Al-Mumtahanah ayat 8. Artinya, Allah tidak melarang kita berbuat baik dan adil. Kepada orang yang tidak memusuhi dan menyerang kita. Contohnya, Mas: membalas senyum Tante Lina, menolong membawakan belanjaannya, dan berbagi makanan. Ibadah tidak dicampur, tapi kebaikan tetap jalan.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "QS. Al-Mumtahanah: 8",
+      "props": [
+        "fruit-plate"
+      ],
+      "voiceTone": "gembira dan lembut",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Ibadah tidak dicampur"
+        },
+        {
+          "character": "mochi",
+          "action": "circling",
+          "at": "Contohnya"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Boleh, Mas"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Artinya"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Sore itu Mamas tahu hadiah balasannya! Jeruk manis dari pohon di halaman. Ali ikut membawa keranjang dan meminta maaf, \"Tadi Ali salah, ya.\" Mamas tersenyum, \"Tidak apa-apa, Ali. Kita sama-sama belajar.\" Eh, Mochi langsung melompat masuk ke keranjang jemuran Tante Lina lagi! Ia meringkuk di antara kaus kaki. Semua tertawa.",
+      "background": "yard-evening",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "happy",
+      "props": [
+        "fruit-basket"
+      ],
+      "voiceTone": "hangat dan lucu",
+      "actions": [
+        {
+          "character": "friend",
+          "action": "approaching",
+          "at": "Ali ikut membawa"
+        },
+        {
+          "character": "mamas",
+          "action": "shaking-hands",
+          "at": "Tidak apa-apa, Ali"
+        },
+        {
+          "character": "mochi",
+          "action": "chasing-leaf-over-fence",
+          "at": "Eh, Mochi"
+        }
+      ],
+      "requestedAction": {
+        "name": "jumping-into-laundry-basket",
+        "character": "mochi",
+        "description": "Mochi berpita merah melompat ringan ke dalam keranjang jemuran di dekat pagar, lalu meringkuk nyaman di antara kaus kaki warna-warni, hanya kepala dan ekornya yang menyembul."
+      },
+      "moods": [
+        {
+          "character": "friend",
+          "expression": "sad",
+          "at": "Tadi Ali salah"
+        },
+        {
+          "character": "friend",
+          "expression": "happy",
+          "at": "Kita sama-sama belajar"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ibadah kita untuk Allah saja. Kebaikan kita untuk semua orang! Wassalamu'alaikum, adik-adik!",
+      "background": "yard-evening",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Kebaikan untuk semua",
+      "props": [
+        "fruit-basket"
+      ],
+      "voiceTone": "ceria dan hangat",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "waving-goodbye",
+          "at": "Wassalamu'alaikum"
+        },
+        {
+          "character": "mochi",
+          "action": "grooming-tail"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Asbabun Nuzul Surat Al-Kafirun untuk Anak | Berbuat Baik ke Tetangga",
+    "description": "Asbabun nuzul surat Al-Kafirun untuk anak: kisah sebab turunnya surat ini. Ibadah kita hanya untuk Allah, dan kita tetap berbuat baik kepada tetangga.\n\nMochi melompati pagar ke rumah Tante Lina, tetangga Mamas yang beragama Kristen. Ali melarang Mamas mendekat karena mereka beda agama. Mamas jadi bingung, karena Tante Lina selalu baik. Lalu Ibu menceritakan sebab turunnya surat Al-Kafirun. Para pemuka Quraisy menawarkan ibadah secara bergantian, dan Allah menurunkan surat ini sebagai jawaban yang tegas.\n\nPelajaran hari ini:\n• Ibadah kita hanya untuk Allah dan tidak dicampur.\n• Kita tidak memaksa dan tidak mengejek agama lain.\n• Kepada tetangga yang berbeda agama, kita tetap berbuat baik dan adil.\n\nDalil:\n• QS. Al-Kafirun [109]: 1–6\n• QS. Al-Mumtahanah [60]: 8\n• Kisah sebab turunnya surat: riwayat Ibnu Abbas dalam tafsir ath-Thabari (Jami' al-Bayan), dihimpun as-Suyuthi dalam Lubab an-Nuqul. Sanadnya dibicarakan para ulama, jadi kisah ini disampaikan sebagai penuturan para ulama tafsir.\nTerjemah ayat: Kemenag RI.\n\nAyah dan Bunda, yuk dampingi si kecil menonton. Setelah itu, ajak ia mengulang bacaan surat Al-Kafirun bersama. Tonton juga kisah lainnya di seri Asbabun Nuzul.\n\n#CeritaIslamiAnak #AsbabunNuzul #SuratAlKafirun",
+    "tags": [
+      "asbabun nuzul surat al kafirun",
+      "surat al kafirun untuk anak",
+      "cerita islami anak",
+      "kisah asbabun nuzul untuk anak",
+      "sebab turunnya surat al kafirun",
+      "lakum dinukum waliyadin",
+      "toleransi dalam islam untuk anak",
+      "berbuat baik kepada tetangga beda agama",
+      "adab bertetangga anak muslim",
+      "hafalan surat pendek anak",
+      "kartun islami anak",
+      "belajar akhlak anak muslim",
+      "al mumtahanah ayat 8"
+    ],
+    "thumbnailText": "Untukmu Agamamu, Untukku Agamaku"
+  },
+  "audioPerScene": [
+    "audio/azbanun-nuzul-surat-al-kafirun-d6e8-adegan-1-ai-mxt29rrg.wav",
+    "audio/azbanun-nuzul-surat-al-kafirun-d6e8-adegan-2-ai-mxt2b90i.wav",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    "audio/azbanun-nuzul-surat-al-kafirun-d6e8-adegan-11-mxu1xysf.mp3",
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "aiVoiceModels": {
+    "audio/azbanun-nuzul-surat-al-kafirun-d6e8-adegan-1-ai-mxt29rrg.wav": "gemini-3.1-flash-tts-preview",
+    "audio/azbanun-nuzul-surat-al-kafirun-d6e8-adegan-2-ai-mxt2b90i.wav": "gemini-3.1-flash-tts-preview"
+  },
+  "recordingMode": "per-scene"
+}

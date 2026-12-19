@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { getEpisode, SPEAKER_LABEL, speakerNames, countWords, loadConfig, MAX_PITCH, DEFAULT_MEMORIZATION_VOICE, DEFAULT_CHARACTER_VOICE, memorizationVoice, speakerVoice, speaksArabic, type Episode } from '@kantor/shared';
+import { getEpisode, needsHumanVoice, SPEAKER_LABEL, speakerNames, countWords, loadConfig, MAX_PITCH, DEFAULT_MEMORIZATION_VOICE, DEFAULT_CHARACTER_VOICE, memorizationVoice, speakerVoice, speaksArabic, type Episode } from '@kantor/shared';
 import { RecordingStudio, type StudioPart } from '@/components/RecordingStudio';
 
 export const dynamic = 'force-dynamic';
@@ -37,12 +37,19 @@ function daftarBagian(ep: Episode): StudioPart[] {
           // ±5 huruf per detik, dikali jumlah bacaan
           estimate: (a.arabic.replace(/[\u064B-\u065F\u0670\u06D6-\u06ED\s]/g, '').length / 5) * (a.number > 0 ? ulang : 1),
           voice: suaraAyat,
+          aiVoiced: false,
         }))
       : (ep.scenes ?? []).map((a, i) => ({
           title: `Adegan ${i + 1} · ${namaTokoh[a.speaker] ?? a.speaker}`,
           text: a.narration,
           arabic: false,
-          notes: a.type === 'question' ? 'Jeda berpikir ±3 detik untuk anak ditambahkan otomatis setelah pertanyaan.' : '',
+          notes: [
+            needsHumanVoice(a) ? '' : '🤖 Adegan ini dibacakan suara AI. Rekam hanya kalau kamu ingin mengganti suara AI-nya dengan suaramu.',
+            a.type === 'question' ? 'Jeda berpikir ±3 detik untuk anak ditambahkan otomatis setelah pertanyaan.' : '',
+          ]
+            .filter(Boolean)
+            .join(' '),
+          aiVoiced: !needsHumanVoice(a),
           silenceStop: 2.5,
           // ±2,3 kata per detik (membaca pelan untuk anak)
           estimate: countWords(a.narration) / 2.3,

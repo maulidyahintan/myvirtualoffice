@@ -1,0 +1,493 @@
+{
+  "id": "journey-kenapa-harus-pusing-memeikirkan-harus-be-864b",
+  "status": "ready",
+  "created": "2026-12-17T00:45:17.435Z",
+  "updated": "2026-12-19T11:03:58.829Z",
+  "idea": {
+    "theme": "kenapa harus pusing memeikirkan harus berbuat apa? bagaimana besok ?",
+    "feeling": "kita manusia bingung banget harus bagaimana agar bagaimana, besok gimana nanti bagaimana, semuanya pusing difikirin",
+    "angle": "padahal Allah sudah mengatur semuanya, contoh saja seorang lebah aja allah tunjukkan harus bagaimana dan melakukan apa. semuanya sudah allah atur, cukup kita usahakan.",
+    "evidence": "An Nahl"
+  },
+  "log": [
+    {
+      "time": "2026-12-17T00:45:17.435Z",
+      "by": "pemilik",
+      "message": "Ide: kita manusia bingung banget harus bagaimana agar bagaimana, besok gimana nanti bagaimana, semuanya pusing difikirin"
+    },
+    {
+      "time": "2026-12-17T00:45:17.437Z",
+      "by": "pemilik",
+      "message": "Ide dari pemilik; langsung ditulis"
+    },
+    {
+      "time": "2026-12-17T00:45:18.611Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-17T00:46:04.195Z",
+      "by": "journey-tulis",
+      "message": "Agen journey-reviewer tidak mengembalikan JSON: You've hit your weekly limit · resets 11am (Asia/Jakarta)"
+    },
+    {
+      "time": "2026-12-17T00:57:30.829Z",
+      "by": "pemilik",
+      "message": "Dilanjutkan dari langkah terakhir"
+    },
+    {
+      "time": "2026-12-17T00:57:31.756Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-17T00:57:47.744Z",
+      "by": "pengisi-suara",
+      "message": "Suara berhenti di beat 3: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi hari ini pukul 15.00 WIB (±7 jam 2 menit lagi)"
+    },
+    {
+      "time": "2026-12-17T04:02:12.566Z",
+      "by": "pemilik",
+      "message": "Penutup diganti dengan ajakan tawakal; setujui naskah untuk mengisi suara & render ulang"
+    },
+    {
+      "time": "2026-12-17T04:51:54.352Z",
+      "by": "pemilik",
+      "message": "Hook dipersingkat untuk 3 detik pertama; suara laki-laki"
+    },
+    {
+      "time": "2026-12-17T10:03:08.835Z",
+      "by": "pemilik",
+      "message": "\"Dia\" diganti \"Allah\" di naskah (4×); suara lama tetap dipakai"
+    },
+    {
+      "time": "2026-12-17T10:10:12.044Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui; mengisi suara AI"
+    },
+    {
+      "time": "2026-12-17T10:10:34.861Z",
+      "by": "journey-caption",
+      "message": "Caption ditulis untuk 5 platform"
+    },
+    {
+      "time": "2026-12-17T10:10:34.864Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-17T10:12:08.950Z",
+      "by": "pengisi-suara",
+      "message": "Suara berhenti di beat 6: Google tidak mengirim suara (sudah dicoba 2 kali); coba lagi sebentar lagi, atau ubah sedikit kalimat adegannya"
+    },
+    {
+      "time": "2026-12-17T10:14:42.588Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-17T10:14:58.849Z",
+      "by": "pengisi-suara",
+      "message": "7 beat sudah bersuara"
+    },
+    {
+      "time": "2026-12-17T10:14:58.849Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-17T10:19:41.923Z",
+      "by": "animator",
+      "message": "Animasi doodle 7 adegan ditulis (percobaan ke-1)"
+    },
+    {
+      "time": "2026-12-17T10:20:06.372Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-17T10:24:46.507Z",
+      "by": "pemilik",
+      "message": "Disetujui; dijadwalkan 2026-12-18 11:00. YouTube diupload otomatis; platform lain diposting manual lalu dicentang"
+    },
+    {
+      "time": "2026-12-17T10:25:14.523Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-18T09:00:00.000Z: https://www.youtube.com/shorts/4R9zQTJmcw4"
+    },
+    {
+      "time": "2026-12-17T10:25:21.265Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (9 file)"
+    },
+    {
+      "time": "2026-12-17T10:31:17.440Z",
+      "by": "youtube",
+      "message": "Jadwal tayang YouTube dipindah ke slotnya: 2026-12-18 11:00 WIB"
+    },
+    {
+      "time": "2026-12-18T14:22:49.102Z",
+      "by": "journey-caption",
+      "message": "Caption ditulis: 9 dari 9 (kata kunci: cara tenang saat overthinking masa depan)"
+    },
+    {
+      "time": "2026-12-18T14:29:04.984Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (9 file)"
+    },
+    {
+      "time": "2026-12-18T14:29:05.287Z",
+      "by": "kalender",
+      "message": "Gagal membuat jadwal di Google Kalender: Google Calendar API has not been used in project 546423402128 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/calendar-json.googleapis.com/overview?project=546423402128 then retry. If you enabled this API recently, wait a few minutes for the action to p"
+    },
+    {
+      "time": "2026-12-18T14:34:19.360Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-18T15:00:32.729Z",
+      "by": "pemilik",
+      "message": "Sudah diupload: reel youtube; carousel instagram"
+    },
+    {
+      "time": "2026-12-18T15:00:34.863Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-18T15:00:37.662Z",
+      "by": "pemilik",
+      "message": "Sudah diupload: reel instagram, youtube; carousel belum ada"
+    },
+    {
+      "time": "2026-12-18T15:00:39.685Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-18T15:01:31.899Z",
+      "by": "pemilik",
+      "message": "Sudah diupload: reel instagram, youtube; carousel belum ada"
+    },
+    {
+      "time": "2026-12-18T15:01:34.448Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-19T00:43:02.243Z",
+      "by": "spreadsheet",
+      "message": "Centang diperbarui dari Google Spreadsheet"
+    },
+    {
+      "time": "2026-12-19T10:54:09.717Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-19T10:54:36.654Z",
+      "by": "video-creator",
+      "message": "Reel & carousel dirender ulang; status tetap"
+    },
+    {
+      "time": "2026-12-19T10:55:32.099Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (9 file)"
+    },
+    {
+      "time": "2026-12-19T10:55:33.071Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 1 acara"
+    },
+    {
+      "time": "2026-12-19T11:03:58.829Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    }
+  ],
+  "script": {
+    "title": "Pusing Mikirin Besok? Belajar Tenang dari Lebah (QS. An-Nahl: 68–69)",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Kepalamu penuh mikirin besok gimana? Belajar tenang dari lebah, yuk.",
+        "onScreen": "Pusing mikirin besok? Belajar tenang dari lebah"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Itu wajar. Kamu manusia, punya rencana, punya rasa takut. Tapi coba tarik napas sebentar. Lihat seekor makhluk kecil, yang Allah abadikan dalam Al-Qur'an.",
+        "onScreen": "Wajar kok bingung. Tarik napas dulu, ya."
+      },
+      {
+        "kind": "verse",
+        "narration": "Dan Tuhanmu mengilhamkan kepada lebah, buatlah sarang di gunung, di pohon, dan di tempat yang dibuat manusia. Lalu makanlah dari segala buah, dan tempuhlah jalan Tuhanmu, yang telah dimudahkan bagimu.",
+        "onScreen": "Allah sendiri yang menunjukkan jalan kepada lebah.",
+        "arabic": "وَأَوْحَىٰ رَبُّكَ إِلَى النَّحْلِ أَنِ اتَّخِذِي مِنَ الْجِبَالِ بُيُوتًا وَمِنَ الشَّجَرِ وَمِمَّا يَعْرِشُونَ ۝ ثُمَّ كُلِي مِن كُلِّ الثَّمَرَاتِ فَاسْلُكِي سُبُلَ رَبِّكِ ذُلُلًا",
+        "source": "QS. An-Nahl: 68–69"
+      },
+      {
+        "kind": "story",
+        "narration": "Lebah tidak pernah ikut kursus. Allah yang mengilhamkan, di mana membangun rumah, ke mana terbang mencari makan. Kata Ibnu Katsir, jalan itu dimudahkan baginya, sampai ia pulang ke sarangnya tanpa tersesat.",
+        "onScreen": "Lebah tidak tahu masa depan. Tapi ia tidak pernah tersesat pulang."
+      },
+      {
+        "kind": "feeling",
+        "narration": "Kalau lebah kecil saja Allah bimbing, apalagi kamu. Tugasmu berusaha. Mengatur hasilnya, itu urusan Allah.",
+        "onScreen": "Tugasmu berusaha. Mengatur hasilnya, itu urusan Allah."
+      },
+      {
+        "kind": "step",
+        "narration": "Hari ini, kerjakan saja satu hal yang ada di depanmu. Lalu bisikkan, cukuplah Allah bagiku, tiada Tuhan selain Allah, kepada-Nya aku bertawakal.",
+        "onScreen": "Kerjakan satu hal hari ini. Sisanya, serahkan pada Allah.",
+        "arabic": "حَسْبِيَ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ ۖ عَلَيْهِ تَوَكَّلْتُ ۖ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ",
+        "source": "QS. At-Taubah: 129"
+      },
+      {
+        "kind": "cta",
+        "narration": "Yuk, kita kerjakan bagian kita, lalu serahkan sisanya kepada Allah. Insya Allah, hati akan lebih tenang.",
+        "onScreen": "Kerjakan bagianmu, serahkan sisanya kepada Allah 🤍"
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Dan Tuhanmu mengilhamkan kepada lebah: \"Buatlah sarang di gunung-gunung, di pohon-pohon, dan di tempat-tempat yang dibuat manusia. Kemudian makanlah dari segala (macam) buah-buahan, lalu tempuhlah jalan Tuhanmu yang telah dimudahkan (bagimu).\" Dari perut lebah itu keluar minuman (madu) yang bermacam-macam warnanya, di dalamnya terdapat obat bagi manusia. Sungguh, pada yang demikian itu benar-benar terdapat tanda bagi orang yang berpikir.",
+        "source": "QS. An-Nahl: 68–69"
+      },
+      {
+        "text": "Penjelasan Ibnu Katsir: \"wahyu\" kepada lebah di sini bermakna ilham dan petunjuk; \"jalan yang dimudahkan\" berarti jalan yang Allah mudahkan baginya, sehingga lebah pergi mencari makan lalu kembali ke sarangnya tanpa tersesat.",
+        "source": "Tafsir Ibnu Katsir, QS. An-Nahl: 68–69"
+      },
+      {
+        "text": "Cukuplah Allah bagiku; tidak ada Tuhan selain Allah. Hanya kepada-Nya aku bertawakal, dan Allah adalah Tuhan yang memiliki 'Arsy yang agung.",
+        "source": "QS. At-Taubah: 129"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Besok gimana? Nanti gimana?",
+        "body": "Kalau kepalamu lagi penuh mikirin masa depan, geser pelan-pelan. Ini buat kamu."
+      },
+      {
+        "kind": "body",
+        "title": "Wajar kok",
+        "body": "Bingung, cemas, dan banyak rencana itu manusiawi. Kamu bukan lemah. Kamu cuma lagi capek memikul semuanya sendirian."
+      },
+      {
+        "kind": "verse",
+        "title": "Lihatlah lebah",
+        "body": "\"Dan Tuhanmu mengilhamkan kepada lebah: buatlah sarang di gunung, di pohon, dan di tempat yang dibuat manusia. Lalu makanlah dari segala buah, dan tempuhlah jalan Tuhanmu yang telah dimudahkan.\"",
+        "arabic": "وَأَوْحَىٰ رَبُّكَ إِلَى النَّحْلِ أَنِ اتَّخِذِي مِنَ الْجِبَالِ بُيُوتًا وَمِنَ الشَّجَرِ وَمِمَّا يَعْرِشُونَ ۝ ثُمَّ كُلِي مِن كُلِّ الثَّمَرَاتِ فَاسْلُكِي سُبُلَ رَبِّكِ ذُلُلًا",
+        "source": "QS. An-Nahl: 68–69"
+      },
+      {
+        "kind": "body",
+        "title": "Ia tidak pernah tersesat pulang",
+        "body": "Lebah tidak ikut kursus. Allah yang mengilhamkan ke mana ia terbang dan di mana ia membangun rumah. Kata Ibnu Katsir, jalannya dimudahkan, sampai ia pulang tanpa tersesat."
+      },
+      {
+        "kind": "body",
+        "title": "Apalagi kamu",
+        "body": "Kalau lebah kecil saja Allah bimbing, apalagi kamu.\n\nTugasmu berusaha. Mengatur hasilnya, itu urusan Allah."
+      },
+      {
+        "kind": "verse",
+        "title": "Langkah kecil hari ini",
+        "body": "Kerjakan satu hal yang ada di depanmu. Lalu bisikkan: \"Cukuplah Allah bagiku, tiada Tuhan selain Allah, kepada-Nya aku bertawakal.\"",
+        "arabic": "حَسْبِيَ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ ۖ عَلَيْهِ تَوَكَّلْتُ ۖ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ",
+        "source": "QS. At-Taubah: 129"
+      },
+      {
+        "kind": "cta",
+        "body": "Kerjakan bagianmu hari ini, lalu serahkan sisanya kepada Allah. Insya Allah, hati akan lebih tenang. 🤍",
+        "title": "Serahkan sisanya kepada Allah"
+      }
+    ],
+    "caption": "Besok harus gimana? Kalau rencana ini gagal, terus gimana? Kalau kepalamu lagi seramai itu, pelan-pelan dulu, ya. Kamu nggak harus memikirkan semuanya sekaligus.\n\nAllah mengilhamkan kepada lebah di mana ia membangun rumah, ke mana ia mencari makan, dan jalan pulang yang dimudahkan baginya (QS. An-Nahl: 68–69, dijelaskan dalam Tafsir Ibnu Katsir). Lebah kecil saja Allah bimbing, apalagi kamu.\n\nTugasmu berusaha. Mengatur hasilnya, itu urusan Allah. Hari ini, kerjakan satu hal saja, lalu bisikkan: \"Cukuplah Allah bagiku, kepada-Nya aku bertawakal\" (QS. At-Taubah: 129).\n\nYuk, kita kerjakan bagian kita hari ini, lalu serahkan sisanya kepada Allah. Insya Allah, hati akan lebih tenang. 🤍",
+    "hashtags": [
+      "renunganislami",
+      "tawakal",
+      "overthinking",
+      "quotesislami",
+      "pengingatdiri",
+      "nasihatislam",
+      "muslimahindonesia",
+      "hijrahyuk",
+      "annahl",
+      "kisahlebah",
+      "tafsiralquran",
+      "healingislami",
+      "cemasmasadepan",
+      "tasniejourney"
+    ],
+    "shortTitle": "Pusing Mikirin Masa Depan? Belajar Tawakal dari Lebah | QS An-Nahl 68-69",
+    "voice": "male"
+  },
+  "captions": {
+    "instagram": {
+      "caption": "Malam-malam kepikiran \"besok gimana, nanti gimana\" sampai susah tidur? 🌙\n\nKalau kamu lagi cari cara tenang saat overthinking masa depan, kamu nggak sendirian. Punya rencana dan punya rasa takut itu manusiawi. Kamu bukan lemah.\n\nAllah mengilhamkan kepada lebah di mana membangun sarang dan ke mana terbang mencari makan. Jalannya dimudahkan, sampai lebah pulang tanpa tersesat (QS. An-Nahl: 68–69, Tafsir Ibnu Katsir). Lebah kecil saja Allah bimbing, apalagi kamu.\n\nHari ini, kerjakan satu hal saja yang ada di depanmu. Lalu bisikkan: \"Cukuplah Allah bagiku, tiada Tuhan selain Allah, kepada-Nya aku bertawakal\" (QS. At-Taubah: 129).\n\nSatu hal kecil apa yang mau kamu kerjakan hari ini?",
+      "hashtags": [
+        "overthinking",
+        "tawakal",
+        "suratannahl",
+        "pengingatdiri",
+        "muslimah"
+      ]
+    },
+    "tiktok": {
+      "caption": "Cara tenang saat overthinking masa depan: belajar dari lebah yang Allah bimbing pulang tanpa tersesat (QS. An-Nahl: 68–69). Tugasmu berusaha, hasilnya urusan Allah. Hal apa yang paling bikin kamu kepikiran soal besok?",
+      "hashtags": [
+        "renunganislam",
+        "overthinking",
+        "tawakal",
+        "masadepan"
+      ]
+    },
+    "youtube": {
+      "caption": "Cara tenang saat overthinking masa depan, lewat lebah yang Allah ilhamkan jalan hidupnya dalam Al-Qur'an. Kalau kamu sedang cemas memikirkan hari esok atau takut masa depan, renungan ini mengajakmu mengerjakan satu hal hari ini, lalu bertawakal kepada Allah dengan doa dari QS. At-Taubah: 129.\n\nSumber: QS. An-Nahl: 68–69 (Tafsir Ibnu Katsir), QS. At-Taubah: 129.",
+      "hashtags": [
+        "overthinking",
+        "tawakal",
+        "suratannahl"
+      ],
+      "title": "Overthinking masa depan? Belajar tenang dari lebah"
+    },
+    "facebook": {
+      "caption": "Pernah nggak, badan sudah rebahan tapi kepala masih sibuk memikirkan besok? Cemas memikirkan hari esok itu wajar. Kita manusia, punya rencana, punya rasa takut. Ini sedikit cara tenang saat overthinking masa depan.\n\nAllah mengabadikan seekor makhluk kecil dalam Al-Qur'an, yaitu lebah. Lebah tidak pernah ikut kursus. Allah yang mengilhamkan di mana ia membangun rumah dan ke mana ia terbang mencari makan. Jalannya dimudahkan, sampai ia pulang ke sarang tanpa tersesat (QS. An-Nahl: 68–69, Tafsir Ibnu Katsir). Kalau lebah kecil saja Allah bimbing, apalagi kita.\n\nSemoga Allah menenangkan hati kita dan memudahkan setiap langkah kita esok hari. Aamiin 🤲",
+      "hashtags": [
+        "tawakal",
+        "overthinking",
+        "renunganislam"
+      ]
+    }
+  },
+  "audio": [
+    "suara-1-mxref9a8.wav",
+    "suara-2-mxreffks.wav",
+    "suara-3-mxrefmdy.wav",
+    "suara-4-mxrefsv5.wav",
+    "suara-5-mxrefxfh.wav",
+    "suara-6-mxreknpj.wav",
+    "suara-7-mxrekso0.wav"
+  ],
+  "audioSeconds": [
+    5.6,
+    15.64,
+    17.68,
+    17.24,
+    9.8,
+    16.56,
+    9.6
+  ],
+  "voiceModel": "gemini-3.1-flash-tts-preview",
+  "animationKey": "85e3a0e4",
+  "files": {
+    "reel": "reel.mp4",
+    "slides": [
+      "slide-01.jpg",
+      "slide-02.jpg",
+      "slide-03.jpg",
+      "slide-04.jpg",
+      "slide-05.jpg",
+      "slide-06.jpg",
+      "slide-07.jpg"
+    ],
+    "carouselZip": "carousel.zip"
+  },
+  "scheduledFor": "2026-12-18T11:00",
+  "posted": {
+    "instagram": {
+      "at": "2026-12-18T15:00:37.662Z"
+    },
+    "tiktok": {
+      "at": "2026-12-19T00:43:02.243Z"
+    },
+    "youtube": {
+      "at": "2026-12-17T10:25:14.523Z",
+      "url": "https://www.youtube.com/shorts/4R9zQTJmcw4"
+    },
+    "facebook": {
+      "at": "2026-12-19T00:43:02.243Z"
+    }
+  },
+  "drive": {
+    "folderId": "1qn5pt2-hSPqpPDvNsHGpD9GeVEnVl0qT",
+    "url": "https://drive.google.com/drive/folders/1qn5pt2-hSPqpPDvNsHGpD9GeVEnVl0qT",
+    "uploadedAt": "2026-12-19T10:55:32.099Z",
+    "files": {
+      "reel.mp4": "1X_mZOnEdbjEOTUcsV2EKUYp_hr__zv3v",
+      "slide-01.jpg": "1f0CQJsIegwR7kIX6sqXtNK7f4f8B47dC",
+      "slide-02.jpg": "11370I5h7Mtc2ub9sYPF8Fj1gmWhfmbOq",
+      "slide-03.jpg": "1IIbObuR_DjUODYzA_5mPBnvgSnlNvDqV",
+      "slide-04.jpg": "1QvMastShOQoE3t3SulJu4I8mejeicsm3",
+      "slide-05.jpg": "1fgiIiuaw9X2TdVWXVXSRCHI6OPTo_Yps",
+      "slide-06.jpg": "1R6Lq0wXIZIMEFxvjrrxmxgi9rtzYBymt",
+      "slide-07.jpg": "1_A6Yi-suempBLR2BLn442yA_d2XUQcQs",
+      "caption.txt": "1qXzMNPDt3cul6NEzQpV68C79gCP5X40W"
+    }
+  },
+  "carouselCaptions": {
+    "instagram": {
+      "caption": "Cara tenang saat overthinking masa depan, lewat 1 makhluk kecil yang Allah abadikan dalam Al-Qur'an 🌿\n\nLebah tidak tahu peta, tapi selalu pulang ke sarangnya. Bukan karena ia pintar merencanakan, tapi karena Allah yang membimbing dan memudahkan jalannya (QS. An-Nahl: 68–69, Tafsir Ibnu Katsir).\n\nGeser pelan-pelan. Di slide 6 ada satu langkah kecil dan doa pendek yang bisa kamu bisikkan hari ini.\n\nKamu paling sering overthinking soal apa: kerjaan, jodoh, keluarga, atau rezeki?",
+      "hashtags": [
+        "overthinking",
+        "tawakal",
+        "suratannahl",
+        "muhasabahdiri",
+        "muslimah"
+      ]
+    },
+    "facebook": {
+      "caption": "Beberapa hari ini saya belajar satu hal tentang cara tenang saat overthinking masa depan. Pelajarannya datang dari lebah.\n\nDalam QS. An-Nahl: 68–69, Allah menceritakan bagaimana lebah diilhamkan untuk membangun sarang, mencari makan dari segala buah, lalu menempuh jalan yang sudah dimudahkan. Ibnu Katsir menjelaskan, karena itulah lebah bisa pulang ke sarangnya tanpa tersesat. Kalau lebah kecil saja Allah bimbing, apalagi kita yang selalu berdoa kepada Allah.\n\nTugas kita berusaha, hasilnya urusan Allah. Semoga kita dimampukan mengerjakan bagian kita hari ini dan menyerahkan sisanya kepada Allah. Aamiin 🤍",
+      "hashtags": [
+        "tawakal",
+        "overthinking",
+        "renunganislam"
+      ]
+    },
+    "tiktok": {
+      "caption": "Geser sampai slide terakhir, ada doa pendek dari QS. At-Taubah: 129 untukmu. Kamu tim yang mikirin semua rencana sampai detail, atau yang jalanin dulu baru mikir?",
+      "hashtags": [
+        "renunganislam",
+        "overthinking",
+        "tawakal",
+        "masadepan"
+      ],
+      "title": "Cara tenang saat overthinking masa depan"
+    },
+    "threads": {
+      "caption": "Overthinking masa depan itu capek ya. Kadang aku ingat lebah: nggak pernah ikut kursus, tapi Allah bimbing jalannya sampai pulang tanpa tersesat (QS. An-Nahl: 68–69). Kalau lebah saja Allah tuntun, apalagi kita. Kamu sekarang lagi kepikiran soal apa?",
+      "hashtags": [
+        "overthinking"
+      ]
+    },
+    "youtube": {
+      "caption": "Assalamu'alaikum, teman-teman 🤍 Kalau kamu lagi cemas memikirkan hari esok, slide ini mengajak belajar cara tenang saat overthinking masa depan dari lebah, yang jalannya Allah mudahkan sampai pulang tanpa tersesat (QS. An-Nahl: 68–69). Di akhir ada satu langkah kecil dan doa tawakal dari QS. At-Taubah: 129. Hari ini, satu hal apa yang mau kamu kerjakan dulu? Tulis di kolom komentar, ya.",
+      "hashtags": [
+        "overthinking",
+        "tawakal",
+        "suratannahl"
+      ]
+    }
+  },
+  "calendar": {
+    "events": {
+      "reel": "8tgn3ikdg607fptb75u8mc1np4",
+      "carousel": "7o4j5i4ul5br20cn7bct68sko8"
+    },
+    "syncedAt": "2026-12-19T11:03:58.829Z"
+  },
+  "carouselPosted": {
+    "instagram": {
+      "at": "2026-12-19T00:43:02.243Z"
+    },
+    "facebook": {
+      "at": "2026-12-19T00:43:02.243Z"
+    },
+    "threads": {
+      "at": "2026-12-19T00:43:02.243Z"
+    }
+  },
+  "note": "Reel & carousel dirender ulang; status tetap"
+}

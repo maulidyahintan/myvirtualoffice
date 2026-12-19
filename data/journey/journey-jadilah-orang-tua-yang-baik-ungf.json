@@ -1,0 +1,381 @@
+{
+  "id": "journey-jadilah-orang-tua-yang-baik-ungf",
+  "status": "ready",
+  "created": "2026-12-19T01:06:06.783Z",
+  "updated": "2026-12-19T11:12:06.164Z",
+  "idea": {
+    "theme": "jadilah orang tua yang baik",
+    "feeling": "pernah ga sih kamu pengen banget jadiin anak yg terbaik, pengen dia bisa ini…",
+    "angle": "",
+    "evidence": "",
+    "ownerNotes": "pernah ga sih kamu pengen banget jadiin anak yg terbaik, pengen dia bisa ini itu, bisa semuanya, pintar semuanya, hebat dalam segala hal, baik dalam akhlaq, sikap, paras. semuanya mau yg terbaik pokoknya. tapi kadag kita lupa jadi orang tua yang baik. hayo ? seharusnya kita jadi orang tua yg baik dulu ga sih ?"
+  },
+  "log": [
+    {
+      "time": "2026-12-19T01:06:06.783Z",
+      "by": "pemilik",
+      "message": "Ide: pernah ga sih kamu pengen banget jadiin anak yg terbaik, pengen dia bisa ini…"
+    },
+    {
+      "time": "2026-12-19T01:06:06.784Z",
+      "by": "pemilik",
+      "message": "Ide dari pemilik; langsung ditulis"
+    },
+    {
+      "time": "2026-12-19T01:06:07.942Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-19T01:07:05.816Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-19T09:39:19.313Z",
+      "by": "pemilik",
+      "message": "Minta revisi: ubah hooknya dulu coba, yg lainnya. sisanya uda keren banget."
+    },
+    {
+      "time": "2026-12-19T09:39:20.008Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-19T09:40:03.098Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-19T09:47:58.301Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui; mengisi suara AI"
+    },
+    {
+      "time": "2026-12-19T09:48:35.704Z",
+      "by": "journey-caption",
+      "message": "Caption ditulis: 9 dari 9 (kata kunci: doa agar anak sholeh)"
+    },
+    {
+      "time": "2026-12-19T09:48:35.706Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-19T09:52:04.971Z",
+      "by": "pengisi-suara",
+      "message": "7 beat sudah bersuara"
+    },
+    {
+      "time": "2026-12-19T09:52:04.972Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-19T09:56:15.992Z",
+      "by": "animator",
+      "message": "Animasi doodle 7 adegan ditulis (percobaan ke-1)"
+    },
+    {
+      "time": "2026-12-19T09:56:33.720Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-19T10:33:10.260Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-19T10:33:34.096Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-19T11:10:44.216Z",
+      "by": "pemilik",
+      "message": "Disetujui; tayang di YouTube 2026-12-21 20:00. Platform lain diposting manual kapan saja lalu dicentang"
+    },
+    {
+      "time": "2026-12-19T11:11:46.100Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-21T13:00:00.000Z: https://www.youtube.com/shorts/YwYbjMG1yBQ"
+    },
+    {
+      "time": "2026-12-19T11:12:05.138Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (9 file)"
+    },
+    {
+      "time": "2026-12-19T11:12:06.164Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    }
+  ],
+  "script": {
+    "title": "Ingin Anak Terbaik? Jadilah Teladan Dulu (QS. Al-Furqan: 74)",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Pengen banget anakmu pintar, sopan, hebat semuanya? Tunggu, doa ini buat kita dulu.",
+        "onScreen": "Pengen anak hebat semuanya? Doa ini buat kita dulu"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Kita ingin anak pintar, sopan, berakhlak baik, hebat di mana-mana. Itu wajar, karena kita sayang. Tapi kadang, kita lupa bertanya, sudahkah aku jadi contoh yang baik?",
+        "onScreen": "Kita minta anak jadi baik, tapi sudahkah kita memberi contoh?"
+      },
+      {
+        "kind": "verse",
+        "narration": "Allah mengajarkan doa ini. Ya Allah, anugerahkan kepada kami pasangan dan keturunan yang menyejukkan mata, dan jadikanlah kami pemimpin bagi orang-orang yang bertakwa.",
+        "onScreen": "Keturunan yang menyejukkan mata, dan kami jadi teladan",
+        "arabic": "رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا",
+        "source": "QS. Al-Furqan: 74"
+      },
+      {
+        "kind": "story",
+        "narration": "Pemimpin di sini artinya teladan dalam kebaikan. Jadi doanya bukan cuma meminta anak yang baik, tapi juga meminta agar kita layak dicontoh.",
+        "onScreen": "Doanya bukan cuma untuk anak, tapi juga untuk kita",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Furqan: 74"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Karena anak lebih mudah meniru apa yang kita lakukan, daripada apa yang kita katakan.",
+        "onScreen": "Anak lebih mudah meniru langkah kita daripada nasihat kita"
+      },
+      {
+        "kind": "step",
+        "narration": "Hari ini, pilih satu kebiasaan baik yang ingin kamu lihat di anakmu. Lakukan dulu di depannya. Lalu bacakan doa tadi, untuk dia, dan untuk dirimu.",
+        "onScreen": "Hari ini: contohkan satu kebiasaan baik, lalu baca doa ini"
+      },
+      {
+        "kind": "cta",
+        "narration": "Mari kita titipkan anak-anak kita kepada Allah, sambil terus memperbaiki diri.",
+        "onScreen": "Titipkan anak kepada Allah, sambil terus memperbaiki diri"
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Dan orang-orang yang berkata, \"Ya Tuhan kami, anugerahkanlah kepada kami pasangan kami dan keturunan kami sebagai penyejuk hati (kami), dan jadikanlah kami pemimpin bagi orang-orang yang bertakwa.\"",
+        "source": "QS. Al-Furqan: 74"
+      },
+      {
+        "text": "Makna \"jadikanlah kami pemimpin bagi orang-orang yang bertakwa\": jadikan kami teladan yang diikuti dalam kebaikan.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Furqan: 74"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Pengen anak jadi yang terbaik?",
+        "body": "Pintar, sopan, berakhlak, hebat dalam segala hal. Tapi sebelum itu, ada satu pertanyaan untuk kita."
+      },
+      {
+        "kind": "body",
+        "title": "Wajar, karena kita sayang",
+        "body": "Setiap orang tua ingin yang terbaik untuk anaknya. Tapi kadang kita sibuk menuntut anak jadi baik, sampai lupa bertanya: sudahkah aku jadi contoh yang baik?"
+      },
+      {
+        "kind": "verse",
+        "title": "Doa yang Allah ajarkan",
+        "body": "\"Ya Tuhan kami, anugerahkanlah kepada kami pasangan dan keturunan yang menyejukkan mata, dan jadikanlah kami pemimpin bagi orang-orang yang bertakwa.\"",
+        "arabic": "رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا",
+        "source": "QS. Al-Furqan: 74"
+      },
+      {
+        "kind": "body",
+        "title": "Bukan cuma untuk anak",
+        "body": "\"Pemimpin\" di sini artinya teladan dalam kebaikan. Jadi doanya bukan hanya meminta anak yang baik, tapi juga meminta agar kita layak dicontoh.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Furqan: 74"
+      },
+      {
+        "kind": "body",
+        "title": "Pelan-pelan ingat ini",
+        "body": "Anak lebih mudah meniru apa yang kita lakukan, daripada apa yang kita katakan."
+      },
+      {
+        "kind": "body",
+        "title": "Langkah kecil hari ini",
+        "body": "Pilih satu kebiasaan baik yang ingin kamu lihat di anakmu. Lakukan dulu di depannya. Lalu baca doa Al-Furqan: 74, untuk anakmu dan untuk dirimu."
+      },
+      {
+        "kind": "cta",
+        "body": "Mari kita titipkan anak-anak kita kepada Allah, sambil terus memperbaiki diri."
+      }
+    ],
+    "caption": "Pernah nggak sih, kamu pengen banget anakmu jadi yang terbaik? Pintar, sopan, akhlaknya baik, hebat dalam segala hal. Itu wajar, karena kita sayang.\n\nTapi kadang kita lupa satu hal. Sebelum menuntut anak jadi baik, sudahkah kita jadi orang tua yang baik?\n\nAllah mengajarkan doa indah dalam QS. Al-Furqan: 74, memohon keturunan yang menyejukkan mata, sekaligus memohon agar kita dijadikan teladan bagi orang-orang yang bertakwa. Dalam Tafsir Ibnu Katsir dijelaskan, maknanya adalah menjadi teladan yang diikuti dalam kebaikan. Doanya untuk anak, dan juga untuk diri kita.\n\nPelan-pelan saja, mulai dari satu kebiasaan baik hari ini. Mari kita titipkan anak-anak kita kepada Allah, dan memohon kepada Allah agar kita dimampukan menjadi contoh yang baik untuk mereka.",
+    "hashtags": [
+      "parenting",
+      "parentingislami",
+      "orangtua",
+      "ibumuda",
+      "anaksholeh",
+      "doauntukanak",
+      "doaorangtua",
+      "renunganislami",
+      "pengingatdiri",
+      "qurrotaayun",
+      "alfurqan74",
+      "muslimah",
+      "hijrah",
+      "tasniejourney"
+    ],
+    "shortTitle": "Ingin Anak Jadi Terbaik? Jadilah Teladan Dulu | Doa QS. Al-Furqan 74",
+    "voice": "female"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "Opsional (validasi): bisa tambah setengah kalimat seperti 'Tidak ada orang tua yang sempurna' supaya penonton yang merasa belum jadi contoh yang baik tidak merasa bersalah.",
+      "Opsional (beat story / slide 4): di Tafsir Ibnu Katsir, 'menyejukkan mata' juga berarti anak yang taat kepada Allah. Penjelasan ini bisa ditambahkan supaya isinya lebih kaya.",
+      "Opsional (hashtag): #hijrah kurang nyambung dengan tema parenting; sebaiknya diganti, misalnya dengan #parentingmuslim."
+    ]
+  },
+  "captions": {
+    "instagram": {
+      "caption": "Kita rajin mendoakan anak jadi baik. Tapi pernahkah kita mendoakan diri sendiri juga? 🤍\n\nKalau kamu sedang mencari doa agar anak sholeh, ada satu doa dari Al-Qur'an yang isinya bukan cuma untuk anak. Wajar kok kalau kamu ingin anakmu pintar, sopan, dan berakhlak baik. Itu tanda sayang.\n\nDoanya ada di QS. Al-Furqan: 74. Kita memohon keturunan yang menyejukkan mata, lalu memohon agar dijadikan pemimpin bagi orang-orang yang bertakwa. Menurut Tafsir Ibnu Katsir, artinya teladan yang diikuti dalam kebaikan. Jadi kita juga sedang meminta agar layak dicontoh.\n\nHari ini, pilih satu kebiasaan baik yang ingin kamu lihat di anakmu. Lakukan dulu di depannya, lalu bacakan doa ini untuk dia dan untuk dirimu.\n\nKebiasaan baik apa yang ingin kamu contohkan lebih dulu?",
+      "hashtags": [
+        "doaanaksholeh",
+        "parentingislami",
+        "mendidikanak",
+        "ibumuslimah",
+        "pengingatdiri"
+      ]
+    },
+    "tiktok": {
+      "caption": "Doa agar anak sholeh ada di QS. Al-Furqan: 74, dan ternyata isinya juga untuk kita sebagai orang tua. Anak lebih mudah meniru apa yang kita lakukan daripada apa yang kita katakan. Kebiasaan baik apa yang mau kamu contohkan duluan?",
+      "hashtags": [
+        "doaanaksholeh",
+        "parentingislami",
+        "mendidikanak",
+        "pengingatdiri"
+      ]
+    },
+    "youtube": {
+      "caption": "Doa agar anak sholeh yang Allah ajarkan dalam Al-Qur'an ternyata juga memohon agar kita, orang tua, menjadi teladan dalam kebaikan. Renungan singkat tentang cara jadi orang tua yang baik dalam Islam: anak lebih mudah meniru apa yang kita lakukan, jadi mulailah dari satu kebiasaan baik hari ini.\n\nSumber: QS. Al-Furqan: 74; Tafsir Ibnu Katsir, QS. Al-Furqan: 74",
+      "hashtags": [
+        "doaanaksholeh",
+        "parentingislami",
+        "mendidikanak"
+      ],
+      "title": "Doa agar anak sholeh, tapi untuk orang tua dulu"
+    },
+    "facebook": {
+      "caption": "Setiap orang tua pasti punya harapan besar untuk anaknya. Pintar, sopan, akhlaknya baik, hebat di mana-mana. Kita pun sering memanjatkan doa agar anak sholeh. Tapi kadang kita lupa bertanya pada diri sendiri: sudahkah aku jadi contoh yang baik untuknya?\n\nAllah mengajarkan doa dalam QS. Al-Furqan: 74, memohon pasangan dan keturunan yang menyejukkan mata, sekaligus memohon agar kita dijadikan pemimpin bagi orang-orang yang bertakwa. Dalam Tafsir Ibnu Katsir, maknanya adalah teladan yang diikuti dalam kebaikan. Doa untuk anak, dan juga untuk kita.\n\nSemoga Allah menjadikan anak-anak kita penyejuk mata, dan memampukan kita menjadi teladan yang baik untuk mereka. Aamiin 🤲",
+      "hashtags": [
+        "doaanaksholeh",
+        "parentingislami",
+        "ibumuslimah"
+      ]
+    }
+  },
+  "carouselCaptions": {
+    "instagram": {
+      "caption": "Doa agar anak sholeh dari QS. Al-Furqan: 74, dan satu pertanyaan yang sering terlupa sebelum membacanya 🌿\n\nSlide-slide ini bukan untuk membuatmu merasa bersalah. Justru untuk mengingatkan bahwa doa ini juga memeluk kita sebagai orang tua, yang sama-sama masih belajar.\n\nGeser pelan-pelan, langkah kecilnya ada di slide terakhir. Kamu bisa kembali ke sini kapan pun butuh pengingat.\n\nMenurutmu, kebiasaan apa dari dirimu yang paling sering ditiru anak?",
+      "hashtags": [
+        "doaanaksholeh",
+        "parentingislami",
+        "mendidikanak",
+        "ibumuslimah",
+        "renunganislam"
+      ]
+    },
+    "facebook": {
+      "caption": "Catatan kecil untuk sesama orang tua hari ini. Kita sering memanjatkan doa agar anak sholeh, dan itu baik sekali. Tapi saat membaca QS. Al-Furqan: 74 lagi, ternyata ada bagian yang juga untuk kita sendiri.\n\nSelain memohon keturunan yang menyejukkan mata, kita memohon agar dijadikan pemimpin bagi orang-orang yang bertakwa. Dalam Tafsir Ibnu Katsir, artinya teladan dalam kebaikan. Karena anak lebih mudah meniru apa yang kita lakukan daripada apa yang kita katakan.\n\nYa Allah, jadikanlah anak-anak kami penyejuk mata, dan mampukan kami menjadi contoh yang baik untuk mereka. Aamiin 🤍",
+      "hashtags": [
+        "parentingislami",
+        "doaanaksholeh",
+        "renunganislam"
+      ]
+    },
+    "tiktok": {
+      "caption": "Geser sampai slide terakhir, ada langkah kecil untuk hari ini 🌿 Kamu lebih sering menasihati anak, atau mencontohkan langsung?",
+      "hashtags": [
+        "doaanaksholeh",
+        "parentingislami",
+        "mendidikanak",
+        "renunganislam"
+      ],
+      "title": "Doa agar anak sholeh dari QS. Al-Furqan: 74"
+    },
+    "threads": {
+      "caption": "Dulu kukira doa agar anak sholeh itu isinya cuma tentang anak. Ternyata di QS. Al-Furqan: 74 kita juga memohon agar dijadikan teladan dalam kebaikan. Kalau anak meniru satu kebiasaanmu hari ini, kamu berharap kebiasaan yang mana?",
+      "hashtags": [
+        "parentingislami"
+      ]
+    },
+    "youtube": {
+      "caption": "Assalamu'alaikum, teman-teman 🤍 Kali ini tentang doa agar anak sholeh dari QS. Al-Furqan: 74, yang ternyata juga memohon agar kita dijadikan teladan dalam kebaikan (Tafsir Ibnu Katsir). Anak lebih mudah meniru apa yang kita lakukan, jadi yuk mulai dari satu kebiasaan baik hari ini. Kebiasaan apa yang ingin kamu contohkan lebih dulu? Ceritakan di kolom komentar, ya.",
+      "hashtags": [
+        "doaanaksholeh",
+        "parentingislami",
+        "mendidikanak"
+      ]
+    }
+  },
+  "audio": [
+    "suara-1-mxu8izq2.wav",
+    "suara-2-mxu8jaas.wav",
+    "suara-3-mxu8jp21.wav",
+    "suara-4-mxu8jz5v.wav",
+    "suara-5-mxu8kehb.wav",
+    "suara-6-mxu8mp03.wav",
+    "suara-7-mxu8n1wq.wav"
+  ],
+  "audioSeconds": [
+    8.210958333333334,
+    17.370958333333334,
+    11.970958333333334,
+    12.890958333333334,
+    6.450958333333333,
+    12.090958333333333,
+    6.450958333333333
+  ],
+  "voiceModel": "gemini-2.5-flash-preview-tts",
+  "animationKey": "459675a6",
+  "files": {
+    "reel": "reel.mp4",
+    "slides": [
+      "slide-01.jpg",
+      "slide-02.jpg",
+      "slide-03.jpg",
+      "slide-04.jpg",
+      "slide-05.jpg",
+      "slide-06.jpg",
+      "slide-07.jpg"
+    ],
+    "carouselZip": "carousel.zip"
+  },
+  "scheduledFor": "2026-12-21T20:00",
+  "posted": {
+    "youtube": {
+      "at": "2026-12-19T11:11:46.100Z",
+      "url": "https://www.youtube.com/shorts/YwYbjMG1yBQ"
+    }
+  },
+  "drive": {
+    "folderId": "1hJKru4IHSbElPlSfAxgciCv_T3RsICM8",
+    "url": "https://drive.google.com/drive/folders/1hJKru4IHSbElPlSfAxgciCv_T3RsICM8",
+    "uploadedAt": "2026-12-19T11:12:05.138Z",
+    "files": {
+      "reel.mp4": "1JYcFNhizIVTViQRTX69A20jZv3t8pYfj",
+      "slide-01.jpg": "1L1QZ59M-TPHo52LyyrZ_o0Dagvg4LXkM",
+      "slide-02.jpg": "15Gea6UlEZHo_ej7rIHXgYYOVUu3mBG4l",
+      "slide-03.jpg": "1sLOTkalzi_PowwS3Li1lLbcgOr4qdwMd",
+      "slide-04.jpg": "1FAxGNwc5kxOm1776GPuWsiTNi-0f4fUd",
+      "slide-05.jpg": "1BIHQ9t0r7RyI8YL7IrsF6Kg7W-ZRS25y",
+      "slide-06.jpg": "1wKOHB_fASzkFVfpRlG_gRSd_Hyt13sE_",
+      "slide-07.jpg": "1Nxp3G0FzD5tVRhaF2_fX110Su3peVdac",
+      "caption.txt": "1z2_Bqomxt303QkNmzQJDbr-r-DqPOAxK"
+    }
+  },
+  "calendar": {
+    "events": {
+      "reel": "3fe7b1a2ppq25upkibo5eooh10",
+      "carousel": "fac1sa7rvss67ocgv0qhn8hh00"
+    },
+    "syncedAt": "2026-12-19T11:12:06.164Z"
+  }
+}

@@ -2,7 +2,7 @@
 // Scheduled at the same time as on YouTube, so both go live together.
 import fs from 'node:fs';
 import path from 'node:path';
-import { GRAPH, GRAPH_VERSION, facebookConnection, facebookShortKind, graphFetch, normalizeMetadata, paths, type Episode } from '@kantor/shared';
+import { GRAPH, GRAPH_VERSION, facebookConnection, facebookShortKind, graphFetch, normalizeMetadata, paths, type Episode, type FacebookConnection } from '@kantor/shared';
 import { durasiAudio } from './render.ts';
 
 /** Meta only schedules at least 10 minutes ahead; closer than this the post goes live right away. */
@@ -28,41 +28,54 @@ function caption(ep: Episode): { title: string; description: string } {
   return { title: meta.title, description };
 }
 
+/** The publish time Meta accepts: far enough ahead to schedule, otherwise undefined (post right away). */
+export function facebookPublishTime(publishTime: string | undefined, nowMs = Date.now()): string | undefined {
+  return publishTime && new Date(publishTime).getTime() > nowMs + MIN_SCHEDULE_MS ? publishTime : undefined;
+}
+
+/**
+ * Post a vertical video as a Reel on the Page: start an upload session, send the bytes to rupload, then finish
+ * (publish now, or schedule at `unix` seconds). Returns the Reel's video id.
+ */
+export async function uploadReel(conn: FacebookConnection, file: string, post: { title: string; description: string; unix?: string }): Promise<string> {
+  const start = await graphFetch<{ video_id: string; upload_url: string }>(`${GRAPH}/${conn.pageId}/video_reels`, {
+    method: 'POST',
+    body: new URLSearchParams({ upload_phase: 'start', access_token: conn.pageToken }),
+  });
+  const size = fs.statSync(file).size;
+  await graphFetch(start.upload_url || `https://rupload.facebook.com/video-upload/${GRAPH_VERSION}/${start.video_id}`, {
+    method: 'POST',
+    headers: { Authorization: `OAuth ${conn.pageToken}`, offset: '0', file_size: String(size) },
+    body: await fs.openAsBlob(file),
+  });
+  await graphFetch(`${GRAPH}/${conn.pageId}/video_reels`, {
+    method: 'POST',
+    body: new URLSearchParams({
+      upload_phase: 'finish',
+      video_id: start.video_id,
+      video_state: post.unix ? 'SCHEDULED' : 'PUBLISHED',
+      ...(post.unix ? { scheduled_publish_time: post.unix } : {}),
+      title: post.title,
+      description: post.description,
+      access_token: conn.pageToken,
+    }),
+  });
+  return start.video_id;
+}
+
 export async function postToFacebook(ep: Episode, publishTime?: string): Promise<FacebookPost> {
   const conn = facebookConnection();
   if (!conn) throw new Error('Page Facebook belum dihubungkan (Pengaturan → Facebook)');
   if (!ep.render?.video || !ep.metadata) throw new Error('Episode belum dirender / belum punya metadata');
   const file = path.join(paths.renders(), ep.render.video);
-  const when = publishTime && new Date(publishTime).getTime() > Date.now() + MIN_SCHEDULE_MS ? publishTime : undefined;
+  const when = facebookPublishTime(publishTime);
   const unix = when ? String(Math.floor(new Date(when).getTime() / 1000)) : undefined;
   const { title, description } = caption(ep);
 
   // a Short goes as a Reel, unless it is longer than the Reels API takes: then as an ordinary Page video
   if (ep.idea.format === 'short' && facebookShortKind(await durasiAudio(file)) === 'reel') {
-    // Reels: start an upload session, send the bytes to rupload, then finish (publish or schedule)
-    const start = await graphFetch<{ video_id: string; upload_url: string }>(`${GRAPH}/${conn.pageId}/video_reels`, {
-      method: 'POST',
-      body: new URLSearchParams({ upload_phase: 'start', access_token: conn.pageToken }),
-    });
-    const size = fs.statSync(file).size;
-    await graphFetch(start.upload_url || `https://rupload.facebook.com/video-upload/${GRAPH_VERSION}/${start.video_id}`, {
-      method: 'POST',
-      headers: { Authorization: `OAuth ${conn.pageToken}`, offset: '0', file_size: String(size) },
-      body: await fs.openAsBlob(file),
-    });
-    await graphFetch(`${GRAPH}/${conn.pageId}/video_reels`, {
-      method: 'POST',
-      body: new URLSearchParams({
-        upload_phase: 'finish',
-        video_id: start.video_id,
-        video_state: unix ? 'SCHEDULED' : 'PUBLISHED',
-        ...(unix ? { scheduled_publish_time: unix } : {}),
-        title,
-        description,
-        access_token: conn.pageToken,
-      }),
-    });
-    return { videoId: start.video_id, url: `https://www.facebook.com/reel/${start.video_id}`, kind: 'reel', publishTime: when, pageId: conn.pageId };
+    const videoId = await uploadReel(conn, file, { title, description, unix });
+    return { videoId, url: `https://www.facebook.com/reel/${videoId}`, kind: 'reel', publishTime: when, pageId: conn.pageId };
   }
 
   // Page video (16:9) with the episode thumbnail, sent in chunks: a long video is too big for one request

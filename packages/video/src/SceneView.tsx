@@ -1,6 +1,7 @@
 import React from 'react';
 import { AbsoluteFill, Easing, interpolate, spring, useCurrentFrame, useVideoConfig } from 'remotion';
-import type { Action, Scene as AdeganData, Character as KarakterId } from '@kantor/shared/types';
+import type { Action, BackgroundVideo, Scene as AdeganData, Character as KarakterId } from '@kantor/shared/types';
+import { VideoBackdrop } from './backgrounds/VideoBackdrop';
 import { Backdrop, DARK_BACKGROUNDS, STORM_BACKGROUNDS } from './backgrounds/Backdrop';
 import { LightningCuesProvider, lightningAt } from './backgrounds/LightningCues';
 import { activeActions, didEarlier, expressionAt, hasTimedActions, timeActions } from '@kantor/shared/sceneTimeline';
@@ -26,9 +27,12 @@ import { handshakePair } from './characters/shakingHands';
 import { drawOrder, mochiLeavesRow, rowAtStart, stageInteractions } from './characters/staging';
 import { FRONT_DOOR, FrontDoor } from './backgrounds/HouseFront';
 import { DOOR_STANCE_X, doorOpen, doorReach, placeAroundDoor } from './backgrounds/door';
+import { DESK_PICTURE_SHIFT_X, DRAWN_UNDER_DESK } from './characters/duckingUnderDesk';
 import { Foreground } from './backgrounds/Foreground';
 import { ScenePropsLayer } from './props/SceneProps';
 import { CharacterFigure, CHARACTER_SCALE, type Entrance } from './characters/CharacterFigure';
+import { CharacterLightContext } from './characters/PaintedShading';
+import { characterLight } from './characters/characterLight';
 import { noiseS } from './characters/motion';
 import { ExpressionEffect } from './Effects';
 import { arabicFont, titleFont, textFont, warna } from './theme';
@@ -490,7 +494,7 @@ const KartuDoa: React.FC<{ prayer: NonNullable<AdeganData['prayer']>; title?: st
         </div>
         {prayer.arabicOnly ? null : (
           <>
-            <div style={{ fontFamily: textFont, fontStyle: 'italic', fontSize: 40, color: '#5A5470', marginTop: 18 }}>{prayer.latin}</div>
+            {prayer.latin ? <div style={{ fontFamily: textFont, fontStyle: 'italic', fontSize: 40, color: '#5A5470', marginTop: 18 }}>{prayer.latin}</div> : null}
             <div style={{ fontFamily: textFont, fontWeight: 700, fontSize: 40, color: '#2F6F5E', marginTop: 18 }}>“{prayer.meaning}”</div>
           </>
         )}
@@ -672,7 +676,9 @@ export const SceneView: React.FC<{
   latarBaru?: boolean;
   /** one calm wide shot for the whole scene (a book illustration: everyone in view, no camera beats) */
   wideShot?: boolean;
-}> = ({ data, durasi, denganSubtitle, indeks = 0, sebelumnya = [], transisi = 0, latarBaru = true, wideShot = false }) => {
+  /** a painted Motlab background replacing the drawn one (and its drawn foreground, which would clash) */
+  backgroundVideo?: BackgroundVideo;
+}> = ({ data, durasi, denganSubtitle, indeks = 0, sebelumnya = [], transisi = 0, latarBaru = true, wideShot = false, backgroundVideo }) => {
   const frame = useCurrentFrame();
   const { fps, width: fw, height: fh } = useVideoConfig();
   const vertikal = fh > fw;
@@ -722,7 +728,10 @@ export const SceneView: React.FC<{
       : undefined;
   const mochiStartledOnBed = aksiMochi === 'startled' && mochiOnBed ? mochiOnBed : undefined;
   // Mochi curled up at the foot of the bed, covering its head with its paws
-  const mochiCoveringOnBed = aksiMochi === 'covering-head-with-paws' ? (mochiOnBed ?? bedFoot) : undefined;
+  // Mamas ducking under the desk: the desk picture draws Mother and Mochi under it with him
+  const underDesk = data.actions?.some((a) => a.character === 'mamas' && a.action === 'ducking-under-desk') ?? false;
+  // ...where Mochi covers its head too, so it is not drawn on the bed as well
+  const mochiCoveringOnBed = aksiMochi === 'covering-head-with-paws' && !underDesk ? (mochiOnBed ?? bedFoot) : undefined;
   const dikelilingi = aksiMochi === 'circling' ? (['mamas', 'mother'] as const).find((id) => data.characters.includes(id)) : undefined;
   // touching characters: a child on the bed, Mochi carried or walking up to someone, Mother hugging a child
   const staging = isDoa ? {} : stageInteractions(aktif, { hasBed: Boolean(bedFoot) });
@@ -731,12 +740,16 @@ export const SceneView: React.FC<{
   // abaikan id karakter lama yang sudah tidak ada (misal dari episode sebelum konsep berubah)
   const urut = isDoa
     ? []
-    : data.characters.filter((id) => id in CHARACTER_SCALE && !(mochiLepas && id === 'mochi') && id !== staging.sitterOnBed);
+    : data.characters.filter(
+        (id) => id in CHARACTER_SCALE && !(mochiLepas && id === 'mochi') && id !== staging.sitterOnBed && !(underDesk && DRAWN_UNDER_DESK.includes(id)),
+      );
   const tinggiDari = (id: KarakterId) => (vertikal ? 470 : TINGGI_DASAR) * CHARACTER_SCALE[id];
   // tokoh berdiri di kanan kasur supaya Mochi yang tidur di ujungnya (atau anak yang duduk di kasur) tidak tertutup
   const kasurDipakai = kasur ?? (bedSeat ? bedFoot : undefined);
   const geserKasur = kasurDipakai && urut.length ? Math.max(0, kasurDipakai.x + 110 + (tinggiDari(urut[0]) * 240) / 400 / 2 - posisiX(urut.length, vertikal)[0]) : 0;
-  const xs = posisiX(urut.length, vertikal).map((x) => x + geserKasur);
+  // Mamas under the desk stands left of centre so the whole desk, with Mother and Mochi under it, is in the middle
+  const geserMeja = (id: KarakterId) => (underDesk && id === 'mamas' ? (DESK_PICTURE_SHIFT_X * tinggiDari('mamas')) / 400 : 0);
+  const xs = posisiX(urut.length, vertikal).map((x, i) => x + geserKasur - geserMeja(urut[i]));
   // a scene whose actions change keeps everyone at the spot they started on
   const barisAwal = sequenced ? rowAtStart(data.characters.filter((id) => id in CHARACTER_SCALE), activeActions(timed, 0), { hasBed: Boolean(bedFoot) }) : [];
   const xsAwal = posisiX(barisAwal.length, vertikal);
@@ -848,7 +861,8 @@ export const SceneView: React.FC<{
     // the whole fall must stay in view: one wide shot for the scene
     rencana.splice(0, rencana.length, { shot: 'lebar', mulai: 0, durasi });
   }
-  if (wideShot) rencana.splice(0, rencana.length, { shot: 'lebar', mulai: 0, durasi });
+  // under the desk all three must stay in view, so the camera keeps the whole desk
+  if (wideShot || underDesk) rencana.splice(0, rencana.length, { shot: 'lebar', mulai: 0, durasi });
   // karakter yang baru berjalan masuk harus terlihat: jangan buka dengan close-up
   if (adaYangBaru && ['dekat', 'reaksi', 'bahu'].includes(rencana[0].shot)) rencana[0].shot = 'sedang';
   const iShot = Math.max(0, rencana.findLastIndex((r) => frame >= r.mulai));
@@ -944,6 +958,7 @@ export const SceneView: React.FC<{
 
   return (
     <LightningCuesProvider cues={lightningCues}>
+    <CharacterLightContext.Provider value={characterLight(data.background)}>
     <AbsoluteFill style={{ backgroundColor: '#000', overflow: 'hidden', ...transitionStyle(indeks, pTransisi) }}>
       <AbsoluteFill style={{ transform: `scale(${hentak * (lensa.putarZ ? 1.08 : 1)}) rotate(${lensa.putarZ ?? 0}deg)` }}>
         {/* background: bidang belakang yang ikut berputar sedikit & kabur saat close-up (2.5D) */}
@@ -954,7 +969,7 @@ export const SceneView: React.FC<{
           }}
         >
           <div style={stageStyle(kamLatar, fw, fh)}>
-            <Backdrop id={data.background} />
+            {backgroundVideo ? <VideoBackdrop video={backgroundVideo} /> : <Backdrop id={data.background} />}
             {adaPintu ? <FrontDoor open={bukaPintu} /> : null}
             {/* Mochi di kasur ikut bidang latar, supaya tidak bergeser dari kasurnya saat kamera bergerak */}
             {fall && kasur ? (
@@ -1119,7 +1134,7 @@ export const SceneView: React.FC<{
         </div>
 
         {/* lapisan depan: perabot/tanaman kabur yang menyapu cepat saat kamera bergerak */}
-        {lensa.depan > 0.05 && !isDoa ? (
+        {lensa.depan > 0.05 && !isDoa && !backgroundVideo ? (
           <div style={{ ...stageStyle(clampCamera(kamDepan, fw, fh), fw, fh), opacity: lensa.depan, filter: 'blur(5px)' }}>
             <Foreground id={data.background} />
           </div>
@@ -1168,6 +1183,7 @@ export const SceneView: React.FC<{
 
       {denganSubtitle && !isDoa ? <Subtitle text={data.narration} durasi={durasiIsi} speaker={data.speaker} mulai={transisi} shifts={data.subtitleShifts} alignment={data.speechAlignment} /> : null}
     </AbsoluteFill>
+    </CharacterLightContext.Provider>
     </LightningCuesProvider>
   );
 };

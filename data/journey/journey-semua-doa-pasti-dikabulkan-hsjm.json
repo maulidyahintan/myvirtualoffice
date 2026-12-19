@@ -1,0 +1,179 @@
+{
+  "id": "journey-semua-doa-pasti-dikabulkan-hsjm",
+  "status": "needs_script_approval",
+  "created": "2026-12-17T09:16:39.490Z",
+  "updated": "2026-12-19T01:09:04.401Z",
+  "idea": {
+    "theme": "semua doa pasti dikabulkan",
+    "feeling": "sebenarnya semua doa baik pasti dikabulkan, hanya menunngu waktu yang tepat…",
+    "angle": "",
+    "evidence": "",
+    "ownerNotes": "sebenarnya semua doa baik pasti dikabulkan, hanya menunngu waktu yang tepat. alloh tau yg terbaik bagi umatnya. kita hanya perlu menunggu da memantaskan diri. mungkin ketika itu belum terwujud, mungkin waktunya belum pas, atau kita yg belum pantas, atau bisa jadi itu bukan yg terbaik untuk kita. berprasangka baik yuk ke allah"
+  },
+  "log": [
+    {
+      "time": "2026-12-17T09:16:39.490Z",
+      "by": "pemilik",
+      "message": "Ide: sebenarnya semua doa baik pasti dikabulkan, hanya menunngu waktu yang tepat…"
+    },
+    {
+      "time": "2026-12-17T09:16:39.491Z",
+      "by": "pemilik",
+      "message": "Ide dari pemilik; langsung ditulis"
+    },
+    {
+      "time": "2026-12-17T09:16:40.455Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-17T09:17:34.697Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-19T01:08:00.550Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-19T01:09:04.401Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    }
+  ],
+  "note": "Naskah siap diperiksa",
+  "script": {
+    "title": "Doa Belum Terkabul? Allah Dekat & Menjawab dengan 3 Cara (QS. Al-Baqarah: 186 + HR. Ahmad 11133)",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Doamu belum juga terkabul? Dengarkan ini dulu, sebelum kamu menyerah.",
+        "onScreen": "Doamu belum terkabul? Jangan menyerah dulu"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Capek ya, berdoa lama sekali, tapi rasanya belum ada yang berubah. Itu manusiawi.",
+        "onScreen": "Lelah menunggu jawaban itu manusiawi"
+      },
+      {
+        "kind": "verse",
+        "narration": "Allah berfirman, jika hamba-Ku bertanya tentang Aku, sungguh Aku dekat. Aku mengabulkan doa orang yang berdoa, apabila ia berdoa kepada-Ku.",
+        "onScreen": "Allah dekat. Allah mengabulkan doa orang yang berdoa",
+        "arabic": "وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ الدَّاعِ إِذَا دَعَانِ",
+        "source": "QS. Al-Baqarah: 186"
+      },
+      {
+        "kind": "verse",
+        "narration": "Rasulullah juga mengabarkan, doa yang tidak berisi dosa dan tidak memutus silaturahim, pasti dijawab dengan satu dari tiga cara. Disegerakan, disimpan untuk akhirat, atau kamu dijauhkan dari keburukan yang setara.",
+        "onScreen": "Disegerakan, disimpan untuk akhirat, atau dijauhkan dari keburukan",
+        "arabic": "مَا مِنْ مُسْلِمٍ يَدْعُو بِدَعْوَةٍ لَيْسَ فِيهَا إِثْمٌ وَلَا قَطِيعَةُ رَحِمٍ، إِلَّا أَعْطَاهُ اللَّهُ بِهَا إِحْدَى ثَلَاثٍ: إِمَّا أَنْ تُعَجَّلَ لَهُ دَعْوَتُهُ، وَإِمَّا أَنْ يَدَّخِرَهَا لَهُ فِي الْآخِرَةِ، وَإِمَّا أَنْ يَصْرِفَ عَنْهُ مِنَ السُّوءِ مِثْلَهَا",
+        "source": "HR. Ahmad no. 11133, dari Abu Sa'id al-Khudri (dinilai shahih oleh al-Albani)"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Jadi, tidak ada doa baik yang sia-sia. Mungkin waktunya belum tepat. Mungkin kamu sedang dipantaskan. Atau Allah tahu, itu bukan yang terbaik untukmu.",
+        "onScreen": "Doa yang belum terjawab bukan doa yang ditolak"
+      },
+      {
+        "kind": "step",
+        "narration": "Hari ini, ulangi satu doamu dengan tenang. Lalu bisikkan dalam hati, ya Allah, aku percaya pada pilihan-Mu.",
+        "onScreen": "Ulangi satu doamu, lalu bisikkan: aku percaya pilihan-Mu"
+      },
+      {
+        "kind": "cta",
+        "narration": "Yuk, berprasangka baik kepada Allah. Allah tidak pernah lupa doamu.",
+        "onScreen": "Berprasangka baiklah kepada Allah. Allah tak pernah lupa doamu"
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Dan apabila hamba-hamba-Ku bertanya kepadamu tentang Aku, maka sesungguhnya Aku dekat. Aku mengabulkan permohonan orang yang berdoa apabila ia berdoa kepada-Ku. Maka hendaklah mereka memenuhi perintah-Ku dan beriman kepada-Ku, agar mereka memperoleh kebenaran.",
+        "source": "QS. Al-Baqarah: 186"
+      },
+      {
+        "text": "Tidaklah seorang muslim berdoa dengan doa yang tidak mengandung dosa dan tidak memutus silaturahim, kecuali Allah memberinya salah satu dari tiga hal: doanya segera dikabulkan, disimpan untuknya di akhirat, atau ia dihindarkan dari keburukan yang semisal.",
+        "source": "HR. Ahmad no. 11133, dari Abu Sa'id al-Khudri; dinilai shahih oleh al-Albani (Shahih at-Targhib wat-Tarhib)"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Doamu belum terkabul?",
+        "body": "Sebelum kamu berhenti berdoa, baca ini dulu."
+      },
+      {
+        "kind": "body",
+        "title": "Lelah menunggu itu wajar",
+        "body": "Berdoa lama, tapi rasanya belum ada yang berubah. Kamu tidak sendirian. Hati memang ingin cepat melihat jawaban."
+      },
+      {
+        "kind": "verse",
+        "title": "Allah itu dekat",
+        "body": "\"Jika hamba-hamba-Ku bertanya tentang Aku, sesungguhnya Aku dekat. Aku mengabulkan doa orang yang berdoa apabila ia berdoa kepada-Ku.\"",
+        "arabic": "وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ الدَّاعِ إِذَا دَعَانِ",
+        "source": "QS. Al-Baqarah: 186"
+      },
+      {
+        "kind": "verse",
+        "title": "Allah menjawab dengan 3 cara",
+        "body": "Doa yang tidak berisi dosa dan tidak memutus silaturahim pasti dijawab: disegerakan, disimpan untuk akhirat, atau kamu dijauhkan dari keburukan yang setara.",
+        "arabic": "مَا مِنْ مُسْلِمٍ يَدْعُو بِدَعْوَةٍ لَيْسَ فِيهَا إِثْمٌ وَلَا قَطِيعَةُ رَحِمٍ، إِلَّا أَعْطَاهُ اللَّهُ بِهَا إِحْدَى ثَلَاثٍ: إِمَّا أَنْ تُعَجَّلَ لَهُ دَعْوَتُهُ، وَإِمَّا أَنْ يَدَّخِرَهَا لَهُ فِي الْآخِرَةِ، وَإِمَّا أَنْ يَصْرِفَ عَنْهُ مِنَ السُّوءِ مِثْلَهَا",
+        "source": "HR. Ahmad no. 11133 (shahih menurut al-Albani)"
+      },
+      {
+        "kind": "body",
+        "title": "Mungkin…",
+        "body": "Waktunya belum tepat. Kamu sedang dipantaskan. Atau Allah tahu itu bukan yang terbaik untukmu. Apa pun jawabannya, tidak ada doa baik yang sia-sia."
+      },
+      {
+        "kind": "body",
+        "title": "Pegang kalimat ini",
+        "body": "Doa yang belum terjawab bukan doa yang ditolak."
+      },
+      {
+        "kind": "body",
+        "title": "Langkah kecil hari ini",
+        "body": "Ulangi satu doamu dengan tenang. Lalu bisikkan dalam hati: \"Ya Allah, aku percaya pada pilihan-Mu.\""
+      },
+      {
+        "kind": "cta",
+        "body": "Yuk, berprasangka baik kepada Allah. Allah tidak pernah lupa doamu."
+      }
+    ],
+    "caption": "Ada doa yang sudah lama kamu ulang-ulang, sampai rasanya hampir lelah memintanya. Kalau hari ini kamu bertanya-tanya, \"Apa Allah mendengarku?\", tenang dulu. Allah mendengar. Allah sendiri yang berfirman bahwa Allah dekat dan mengabulkan doa orang yang berdoa kepada-Nya (QS. Al-Baqarah: 186).\n\nRasulullah ﷺ juga mengabarkan, doa seorang muslim yang tidak berisi dosa dan tidak memutus silaturahim pasti Allah balas dengan salah satu dari tiga: disegerakan, disimpan untuk akhiratnya, atau ia dijauhkan dari keburukan yang setara (HR. Ahmad no. 11133, dinilai shahih oleh al-Albani).\n\nJadi doa yang belum terwujud belum tentu ditolak. Mungkin waktunya belum tepat, mungkin kamu sedang dipantaskan, atau bisa jadi Allah sedang menjagamu dari sesuatu yang tidak kamu lihat.\n\nTeruslah berdoa dengan tenang. Serahkan waktunya dan caranya kepada Allah, karena Allah yang paling tahu apa yang terbaik untukmu.",
+    "hashtags": [
+      "doa",
+      "doaterkabul",
+      "doabelumterkabul",
+      "husnudzon",
+      "prasangkabaik",
+      "renunganislami",
+      "pengingatdiri",
+      "muslimah",
+      "hijrah",
+      "tawakal",
+      "sabar",
+      "nasihatislami",
+      "quotesislami",
+      "dakwahislam",
+      "tasniejourney"
+    ],
+    "shortTitle": "Doa Belum Terkabul? Allah Dekat & Ini 3 Cara Allah Menjawab Doamu",
+    "voice": "male"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "Syariat aman: teks Arab dan makna QS. Al-Baqarah: 186 sesuai; hadits HR. Ahmad no. 11133 (Abu Sa'id al-Khudri) sesuai lafalnya dan dishahihkan al-Albani.",
+      "Opsional (beat verse ke-2 & slide 4): tambahkan rujukan 'Shahih at-Targhib no. 1633' di source agar penilaian al-Albani mudah dicek; saat ini rujukan itu hanya ada di evidences.",
+      "Opsional (narasi beat verse ke-2): awali dengan 'doa seorang muslim yang…' agar lebih dekat dengan lafal haditsnya.",
+      "Opsional: pengingat 'doa dikabulkan selama tidak tergesa-gesa lalu berhenti berdoa' (HR. Bukhari no. 6340, Muslim no. 2735) cocok dengan pesan 'sebelum kamu menyerah', tapi tidak wajib agar inti tetap satu.",
+      "Teks layar beat hadits agak panjang; bisa dipadatkan jadi '3 jawaban Allah: disegerakan, disimpan, atau dijauhkan dari keburukan'.",
+      "Hook sudah kuat (4 kata pertama, total 11 kata, menyebut keadaan penonton dan memberi alasan terus menonton). Kalimat 'Doa yang belum terjawab bukan doa yang ditolak' layak di-screenshot.",
+      "Voice male masih cocok; pertimbangkan suara wanita karena penonton mayoritas muslimah dan langkah kecilnya berupa bisikan doa yang personal."
+    ]
+  }
+}

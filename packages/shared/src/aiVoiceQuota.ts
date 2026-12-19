@@ -92,15 +92,43 @@ export type AiVoiceAccount = 'channel' | 'journey';
 /** The environment variable holding each account's API key. */
 export const AI_VOICE_KEY_ENV: Record<AiVoiceAccount, string> = { channel: 'GEMINI_API_KEY', journey: 'GEMINI_API_KEY_JOURNEY' };
 
-const USAGE_FILE: Record<AiVoiceAccount, string> = { channel: 'suara-ai.json', journey: 'suara-ai-journey.json' };
+const USAGE_FILE: Record<AiVoiceAccount, string> = { channel: 'suara-ai', journey: 'suara-ai-journey' };
 
-const usageFile = (account: AiVoiceAccount) => path.join(paths.data(), USAGE_FILE[account]);
+/** Keys an account can hold: the main key and backups `<NAME>_2` … `<NAME>_5`, each a separate free project. */
+export const MAX_AI_VOICE_KEYS = 5;
 
-/** Today's AI voice usage; a file from an earlier quota day counts as a fresh day (the model is kept). */
-export function aiVoiceUsage(now = new Date(), account: AiVoiceAccount = 'channel'): AiVoiceUsage {
+/** Environment variable of an account's key in `slot` (1 = the main key, 2… = backups). */
+export const aiVoiceKeyEnv = (account: AiVoiceAccount, slot: number) => (slot === 1 ? AI_VOICE_KEY_ENV[account] : `${AI_VOICE_KEY_ENV[account]}_${slot}`);
+
+/** One filled-in API key of an account. */
+export interface AiVoiceKey {
+  slot: number;
+  env: string;
+  key: string;
+}
+
+/**
+ * The account's keys that are filled in, main key first: when one key's free quota runs out for the day, the next
+ * one speaks. Every key has its own quota, so each comes from a different Google AI Studio project.
+ */
+export function aiVoiceKeys(account: AiVoiceAccount, env: Record<string, string | undefined> = process.env): AiVoiceKey[] {
+  return Array.from({ length: MAX_AI_VOICE_KEYS }, (_, i) => i + 1).flatMap((slot) => {
+    const name = aiVoiceKeyEnv(account, slot);
+    const key = env[name]?.trim();
+    return key ? [{ slot, env: name, key }] : [];
+  });
+}
+
+/** Usage file of an account's key: `suara-ai-journey.json` for the main key, `suara-ai-journey-2.json` for a backup. */
+export const aiVoiceUsageFile = (account: AiVoiceAccount, slot = 1) => `${USAGE_FILE[account]}${slot === 1 ? '' : `-${slot}`}.json`;
+
+const usageFile = (account: AiVoiceAccount, slot: number) => path.join(paths.data(), aiVoiceUsageFile(account, slot));
+
+/** Today's AI voice usage of one key; a file from an earlier quota day counts as a fresh day. */
+export function aiVoiceUsage(now = new Date(), account: AiVoiceAccount = 'channel', slot = 1): AiVoiceUsage {
   const today = quotaDay(now);
   try {
-    const usage = JSON.parse(fs.readFileSync(usageFile(account), 'utf8')) as AiVoiceUsage;
+    const usage = JSON.parse(fs.readFileSync(usageFile(account, slot), 'utf8')) as AiVoiceUsage;
     // a new quota day starts fresh: every model has its quota again, so none is remembered as the one in use
     return usage.date === today ? usage : { date: today, requests: 0, characters: 0 };
   } catch {
@@ -109,6 +137,6 @@ export function aiVoiceUsage(now = new Date(), account: AiVoiceAccount = 'channe
   }
 }
 
-export function saveAiVoiceUsage(usage: AiVoiceUsage, account: AiVoiceAccount = 'channel'): void {
-  writeJsonAtomic(usageFile(account), usage);
+export function saveAiVoiceUsage(usage: AiVoiceUsage, account: AiVoiceAccount = 'channel', slot = 1): void {
+  writeJsonAtomic(usageFile(account, slot), usage);
 }

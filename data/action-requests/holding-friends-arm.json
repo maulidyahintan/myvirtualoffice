@@ -1,0 +1,16 @@
+{
+  "name": "holding-friends-arm",
+  "description": "Ali memegang lengan Mamas dengan kedua tangan, menahannya pelan supaya tidak berjalan ke pagar, badannya sedikit condong ke belakang dengan ragu.",
+  "characters": [
+    "friend"
+  ],
+  "scenes": [
+    {
+      "episodeId": "azbanun-nuzul-surat-al-kafirun-d6e8",
+      "scene": 3
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-18T07:11:29.442Z",
+  "updated": "2026-12-18T07:11:29.442Z"
+}

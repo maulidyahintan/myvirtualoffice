@@ -1,8 +1,8 @@
 {
   "id": "lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa",
   "created": "2026-12-16T04:52:29.398Z",
-  "modified": "2026-12-16T09:14:58.106Z",
-  "status": "needs_audio",
+  "modified": "2026-12-18T06:25:43.807Z",
+  "status": "scheduled",
   "idea": {
     "title": "Lampu Dapur Menyala Jam 3 Pagi! Siapa yang Makan di Malam Gelap?",
     "series": "kisah-sebelum-tidur",
@@ -44,6 +44,136 @@
       "time": "2026-12-16T09:14:58.106Z",
       "by": "pemulihan",
       "message": "Naskah, adegan & 3 rekaman dipulihkan dari pekerjaan 16 Des pagi; belum ada suara: adegan 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16"
+    },
+    {
+      "by": "pemilik",
+      "message": "Hadits sahur kini disampaikan lewat artinya (aturan: lafaz hadits tidak dibacakan)",
+      "time": "2026-12-17T07:23:13.718160Z"
+    },
+    {
+      "time": "2026-12-17T09:11:36.228Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-17T09:11:39.611Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 12 adegan dengan suara AI gratis (adegan 15 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-17T09:12:05.508Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (1/12)"
+    },
+    {
+      "time": "2026-12-17T09:12:27.744Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 5 diisi suara AI (2/12)"
+    },
+    {
+      "time": "2026-12-17T09:12:45.870Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 6 diisi suara AI (3/12)"
+    },
+    {
+      "time": "2026-12-17T09:12:56.307Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 7 diisi suara AI (4/12)"
+    },
+    {
+      "time": "2026-12-17T09:13:07.936Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 8 diisi suara AI (5/12)"
+    },
+    {
+      "time": "2026-12-17T09:13:17.555Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 9 diisi suara AI (6/12)"
+    },
+    {
+      "time": "2026-12-17T09:13:30.942Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 10 diisi suara AI (7/12)"
+    },
+    {
+      "time": "2026-12-17T09:13:58.647Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 11 diisi suara AI (8/12)"
+    },
+    {
+      "time": "2026-12-17T09:14:18.752Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 12 diisi suara AI (9/12)"
+    },
+    {
+      "time": "2026-12-17T09:14:28.886Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 13 diisi suara AI (10/12)"
+    },
+    {
+      "time": "2026-12-17T09:14:53.173Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 14 diisi suara AI (11/12)"
+    },
+    {
+      "time": "2026-12-17T09:15:49.808Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 16 diisi suara AI (12/12)"
+    },
+    {
+      "time": "2026-12-17T09:15:49.808Z",
+      "by": "pengisi-suara",
+      "message": "12 adegan diisi suara AI · rekam sendiri adegan 15"
+    },
+    {
+      "time": "2026-12-17T09:41:40.624Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 15 diupload"
+    },
+    {
+      "time": "2026-12-17T09:41:51.900Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-17T09:41:52.881Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-17T09:57:12.465Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-18T06:24:50.673Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-18 16:00"
+    },
+    {
+      "time": "2026-12-18T06:24:53.798Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-18T06:25:43.321Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak\""
+    },
+    {
+      "time": "2026-12-18T06:25:43.329Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-18T09:00:00.000Z"
+    },
+    {
+      "time": "2026-12-18T06:25:43.334Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-12-18T06:25:43.807Z",
+      "by": "channel-manager",
+      "message": "Gagal mengirim ke Facebook: Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
     }
   ],
   "script": {
@@ -119,19 +249,19 @@
       {
         "type": "story",
         "speaker": "mother",
-        "narration": "Sahur itu makan sebelum waktu Subuh, supaya kuat berpuasa seharian. Rasulullah ﷺ punya pesan tentang sahur. Coba Mas ikuti, ya.",
+        "narration": "Sahur itu makan sebelum waktu Subuh, supaya kuat berpuasa seharian. Rasulullah ﷺ punya pesan tentang sahur.",
         "visualDirection": "Ibu duduk menghadap Mamas dengan lembut, Mochi duduk manis di lantai mendengarkan."
       },
       {
         "type": "story",
-        "speaker": "mamas",
-        "narration": "Tasaḥḥarū, fa inna fis-saḥūri barakah.",
+        "speaker": "mother",
+        "narration": "Rasulullah bersabda, artinya: 'Bersahurlah kalian, karena dalam sahur ada berkah.' Hadits riwayat Bukhari dan Muslim.",
         "visualDirection": "Dapur dengan cahaya hangat lampu, Mamas duduk tegak dengan kedua tangan di pangkuan."
       },
       {
         "type": "story",
         "speaker": "mother",
-        "narration": "Artinya, bersahurlah, karena dalam sahur ada berkah. Berkah itu kebaikan dari Allah yang terus bertambah. Sebentar lagi Ramadhan. Mas mau belajar sahur bareng Ibu? Sebelum makan, kita baca apa? Yuk, adik-adik, ikut Mamas!",
+        "narration": "Berkah itu kebaikan dari Allah yang terus bertambah. Sebentar lagi Ramadhan. Mas mau belajar sahur bareng Ibu? Sebelum makan, kita baca apa? Yuk, adik-adik, ikut Mamas!",
         "visualDirection": "Ibu menyendokkan sedikit nasi dan telur ke piring kecil Mamas, Mamas mengangguk semangat."
       },
       {
@@ -151,7 +281,6 @@
       {
         "type": "hadits",
         "arabicText": "تَسَحَّرُوا فَإِنَّ فِي السَّحُورِ بَرَكَةً",
-        "latin": "Tasaḥḥarū, fa inna fis-saḥūri barakah.",
         "translation": "Bersahurlah kalian, karena dalam sahur ada keberkahan.",
         "source": "HR. al-Bukhari no. 1923 dan Muslim no. 1095, dari Anas bin Malik radhiyallahu 'anhu"
       },
@@ -613,7 +742,7 @@
     {
       "type": "story",
       "speaker": "mother",
-      "narration": "Sahur itu makan sebelum waktu Subuh, supaya kuat berpuasa seharian. Rasulullah ﷺ punya pesan tentang sahur. Coba Mas ikuti, ya.",
+      "narration": "Sahur itu makan sebelum waktu Subuh, supaya kuat berpuasa seharian. Rasulullah ﷺ punya pesan tentang sahur.",
       "background": "kitchen",
       "characters": [
         "mother",
@@ -641,9 +770,9 @@
       "screenText": "Makan sebelum Subuh"
     },
     {
-      "type": "story",
-      "speaker": "mamas",
-      "narration": "Tasaḥḥarū, fa inna fis-saḥūri barakah.",
+      "type": "prayer",
+      "speaker": "mother",
+      "narration": "Rasulullah bersabda, artinya: 'Bersahurlah kalian, karena dalam sahur ada berkah.' Hadits riwayat Bukhari dan Muslim.",
       "background": "kitchen",
       "characters": [
         "mamas",
@@ -656,14 +785,14 @@
       ],
       "prayer": {
         "arabic": "تَسَحَّرُوا فَإِنَّ فِي السَّحُورِ بَرَكَةً",
-        "latin": "Tasaḥḥarū, fa inna fis-saḥūri barakah.",
+        "latin": "",
         "meaning": "Bersahurlah kalian, karena dalam sahur ada keberkahan. (HR. al-Bukhari no. 1923 dan Muslim no. 1095)"
       }
     },
     {
       "type": "story",
       "speaker": "mother",
-      "narration": "Artinya, bersahurlah, karena dalam sahur ada berkah. Berkah itu kebaikan dari Allah yang terus bertambah. Sebentar lagi Ramadhan. Mas mau belajar sahur bareng Ibu? Sebelum makan, kita baca apa? Yuk, adik-adik, ikut Mamas!",
+      "narration": "Berkah itu kebaikan dari Allah yang terus bertambah. Sebentar lagi Ramadhan. Mas mau belajar sahur bareng Ibu? Sebelum makan, kita baca apa? Yuk, adik-adik, ikut Mamas!",
       "background": "kitchen",
       "characters": [
         "mother",
@@ -820,19 +949,19 @@
     "audio/lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa-adegan-1-ai-mxpqrsot.wav",
     "audio/lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa-adegan-2-ai-mxpqs5ik.wav",
     "audio/lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa-adegan-3-ai-mxpqsayg.wav",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
+    "audio/lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa-adegan-4-ai-mxrcbx43.wav",
+    "audio/lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa-adegan-5-ai-mxrcce82.wav",
+    "audio/lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa-adegan-6-ai-mxrccs9q.wav",
+    "audio/lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa-adegan-7-ai-mxrcd0bi.wav",
+    "audio/lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa-adegan-8-ai-mxrcd9b1.wav",
+    "audio/lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa-adegan-9-ai-mxrcdgqa.wav",
+    "audio/lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa-adegan-10-ai-mxrcdr25.wav",
+    "audio/lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa-adegan-11-ai-mxrcecfp.wav",
+    "audio/lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa-adegan-12-ai-mxrcery5.wav",
+    "audio/lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa-adegan-13-ai-mxrcezrp.wav",
+    "audio/lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa-adegan-14-ai-mxrcfii2.wav",
+    "audio/lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa-adegan-15-mxrddyto.webm",
+    "audio/lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa-adegan-16-ai-mxrcgq7j.wav"
   ],
   "sceneOffsets": [
     null,
@@ -849,31 +978,597 @@
     null,
     null,
     null,
-    null,
+    2.132,
     null
   ],
   "aiVoiceScenes": [
     true,
     true,
     true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
     false,
-    false,
-    false,
-    false,
-    false,
-    false,
-    false,
-    false,
-    false,
-    false,
-    false,
-    false,
-    false
+    true
   ],
   "aiVoiceModels": {
     "audio/lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa-adegan-1-ai-mxpqrsot.wav": "gemini-2.5-flash-preview-tts",
     "audio/lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa-adegan-2-ai-mxpqs5ik.wav": "gemini-2.5-flash-preview-tts",
-    "audio/lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa-adegan-3-ai-mxpqsayg.wav": "gemini-2.5-flash-preview-tts"
+    "audio/lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa-adegan-3-ai-mxpqsayg.wav": "gemini-2.5-flash-preview-tts",
+    "audio/lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa-adegan-4-ai-mxrcbx43.wav": "gemini-2.5-flash-preview-tts",
+    "audio/lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa-adegan-5-ai-mxrcce82.wav": "gemini-2.5-flash-preview-tts",
+    "audio/lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa-adegan-6-ai-mxrccs9q.wav": "gemini-2.5-flash-preview-tts",
+    "audio/lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa-adegan-7-ai-mxrcd0bi.wav": "gemini-2.5-flash-preview-tts",
+    "audio/lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa-adegan-8-ai-mxrcd9b1.wav": "gemini-2.5-flash-preview-tts",
+    "audio/lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa-adegan-9-ai-mxrcdgqa.wav": "gemini-2.5-flash-preview-tts",
+    "audio/lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa-adegan-10-ai-mxrcdr25.wav": "gemini-2.5-flash-preview-tts",
+    "audio/lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa-adegan-11-ai-mxrcecfp.wav": "gemini-2.5-flash-preview-tts",
+    "audio/lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa-adegan-12-ai-mxrcery5.wav": "gemini-2.5-flash-preview-tts",
+    "audio/lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa-adegan-13-ai-mxrcezrp.wav": "gemini-2.5-flash-preview-tts",
+    "audio/lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa-adegan-14-ai-mxrcfii2.wav": "gemini-2.5-flash-preview-tts",
+    "audio/lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa-adegan-16-ai-mxrcgq7j.wav": "gemini-2.5-flash-preview-tts"
   },
-  "statusNote": "Dipulihkan setelah perubahan tidak sengaja dibuang"
+  "statusNote": "Terjadwal tayang 2026-12-18T09:00:00.000Z",
+  "audioFile": "audio/lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa-gabung.wav",
+  "render": {
+    "video": "lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa.mp4",
+    "thumbnail": "lampu-dapur-menyala-jam-3-pagi-siapa-yan-18aa.png",
+    "scenes": [
+      {
+        "start": 5,
+        "duration": 11.566666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.532396,
+              "end": 4.1315
+            },
+            {
+              "start": 6.909771,
+              "end": 7.495271
+            }
+          ],
+          "seconds": 10.97
+        }
+      },
+      {
+        "start": 16.566666666666666,
+        "duration": 23.266666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.306021,
+              "end": 1.693583
+            },
+            {
+              "start": 3.346771,
+              "end": 4.476812
+            },
+            {
+              "start": 7.200396,
+              "end": 8.627313
+            },
+            {
+              "start": 10.834542,
+              "end": 12.414958
+            },
+            {
+              "start": 12.902271,
+              "end": 13.499
+            },
+            {
+              "start": 15.014583,
+              "end": 16.306354
+            },
+            {
+              "start": 17.249917,
+              "end": 18.956604
+            }
+          ],
+          "seconds": 22.65
+        }
+      },
+      {
+        "start": 39.833333333333336,
+        "duration": 8.666666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0.845687,
+              "end": 1.426146
+            },
+            {
+              "start": 2.507437,
+              "end": 3.237437
+            },
+            {
+              "start": 4.344896,
+              "end": 4.737729
+            },
+            {
+              "start": 5.353063,
+              "end": 5.767937
+            },
+            {
+              "start": 7.696875,
+              "end": 8.073688
+            }
+          ],
+          "seconds": 8.07
+        }
+      },
+      {
+        "start": 48.5,
+        "duration": 35.86666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.132667,
+              "end": 3.65525
+            },
+            {
+              "start": 6.481979,
+              "end": 7.570396
+            },
+            {
+              "start": 8.273563,
+              "end": 8.820021
+            },
+            {
+              "start": 9.379021,
+              "end": 9.938875
+            },
+            {
+              "start": 10.393792,
+              "end": 10.949896
+            },
+            {
+              "start": 12.660875,
+              "end": 13.658604
+            },
+            {
+              "start": 15.7225,
+              "end": 16.471167
+            },
+            {
+              "start": 18.241812,
+              "end": 19.102729
+            },
+            {
+              "start": 22.407687,
+              "end": 23.049583
+            },
+            {
+              "start": 24.829771,
+              "end": 26.099229
+            },
+            {
+              "start": 32.44725,
+              "end": 32.836042
+            }
+          ],
+          "seconds": 35.29
+        }
+      },
+      {
+        "start": 84.36666666666666,
+        "duration": 18.466666666666665,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.193354,
+              "end": 1.765771
+            },
+            {
+              "start": 3.706167,
+              "end": 4.176437
+            },
+            {
+              "start": 5.942021,
+              "end": 6.413542
+            },
+            {
+              "start": 8.620229,
+              "end": 9.373458
+            },
+            {
+              "start": 11.547875,
+              "end": 12.115667
+            },
+            {
+              "start": 14.323083,
+              "end": 14.975187
+            },
+            {
+              "start": 15.875854,
+              "end": 16.245708
+            }
+          ],
+          "seconds": 17.84
+        }
+      },
+      {
+        "start": 102.83333333333333,
+        "duration": 28.566666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.947771,
+              "end": 4.77975
+            },
+            {
+              "start": 6.226396,
+              "end": 6.707
+            },
+            {
+              "start": 7.852167,
+              "end": 8.870854
+            },
+            {
+              "start": 10.533583,
+              "end": 11.039708
+            },
+            {
+              "start": 13.370104,
+              "end": 14.263354
+            },
+            {
+              "start": 14.617062,
+              "end": 15.230937
+            },
+            {
+              "start": 15.38825,
+              "end": 16.144917
+            },
+            {
+              "start": 17.642375,
+              "end": 18.630625
+            },
+            {
+              "start": 21.770312,
+              "end": 22.572229
+            },
+            {
+              "start": 25.053646,
+              "end": 25.949979
+            }
+          ],
+          "seconds": 27.97
+        }
+      },
+      {
+        "start": 131.4,
+        "duration": 16,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.074562,
+              "end": 1.597271
+            },
+            {
+              "start": 2.585854,
+              "end": 3.461062
+            },
+            {
+              "start": 4.660542,
+              "end": 5.526562
+            },
+            {
+              "start": 9.042125,
+              "end": 10.702708
+            }
+          ],
+          "seconds": 12.41
+        }
+      },
+      {
+        "start": 147.4,
+        "duration": 15.433333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.939083,
+              "end": 3.308187
+            },
+            {
+              "start": 3.308312,
+              "end": 4.036604
+            },
+            {
+              "start": 4.763312,
+              "end": 5.129229
+            },
+            {
+              "start": 8.676687,
+              "end": 9.794104
+            },
+            {
+              "start": 11.486458,
+              "end": 12.392437
+            }
+          ],
+          "seconds": 14.85
+        }
+      },
+      {
+        "start": 162.83333333333334,
+        "duration": 8.466666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0.829083,
+              "end": 1.351104
+            },
+            {
+              "start": 3.080125,
+              "end": 3.667875
+            },
+            {
+              "start": 4.565083,
+              "end": 5.147896
+            }
+          ],
+          "seconds": 7.85
+        }
+      },
+      {
+        "start": 171.3,
+        "duration": 16.3,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.2155,
+              "end": 1.68225
+            },
+            {
+              "start": 4.435708,
+              "end": 5.160958
+            },
+            {
+              "start": 8.889667,
+              "end": 9.676167
+            },
+            {
+              "start": 11.612375,
+              "end": 12.138083
+            }
+          ],
+          "seconds": 15.69
+        }
+      },
+      {
+        "start": 187.6,
+        "duration": 32,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.705708,
+              "end": 3.608729
+            },
+            {
+              "start": 5.672583,
+              "end": 6.537021
+            },
+            {
+              "start": 9.073167,
+              "end": 10.103792
+            },
+            {
+              "start": 16.129292,
+              "end": 17.172146
+            },
+            {
+              "start": 19.569021,
+              "end": 20.451479
+            },
+            {
+              "start": 21.474146,
+              "end": 21.992313
+            },
+            {
+              "start": 24.483208,
+              "end": 24.929396
+            },
+            {
+              "start": 27.077396,
+              "end": 27.988521
+            },
+            {
+              "start": 29.376229,
+              "end": 29.830125
+            }
+          ],
+          "seconds": 31.41
+        }
+      },
+      {
+        "start": 219.6,
+        "duration": 17.233333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.809625,
+              "end": 2.309833
+            },
+            {
+              "start": 4.678771,
+              "end": 5.45825
+            },
+            {
+              "start": 8.438375,
+              "end": 10.108521
+            },
+            {
+              "start": 13.525167,
+              "end": 13.989
+            },
+            {
+              "start": 16.191354,
+              "end": 16.650958
+            }
+          ],
+          "seconds": 16.65
+        }
+      },
+      {
+        "start": 236.83333333333334,
+        "duration": 16.666666666666668,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.410917,
+              "end": 3.261083
+            },
+            {
+              "start": 4.115437,
+              "end": 5.198354
+            },
+            {
+              "start": 6.986479,
+              "end": 8.196104
+            },
+            {
+              "start": 11.393375,
+              "end": 12.668896
+            }
+          ],
+          "seconds": 16.05
+        }
+      },
+      {
+        "start": 253.5,
+        "duration": 22.233333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 6.044437,
+              "end": 7.239812
+            },
+            {
+              "start": 9.685083,
+              "end": 10.875167
+            },
+            {
+              "start": 13.450875,
+              "end": 14.769833
+            },
+            {
+              "start": 15.927812,
+              "end": 16.395521
+            },
+            {
+              "start": 17.624625,
+              "end": 18.93525
+            },
+            {
+              "start": 19.140417,
+              "end": 19.512667
+            },
+            {
+              "start": 20.091229,
+              "end": 20.531437
+            }
+          ],
+          "seconds": 21.65
+        }
+      },
+      {
+        "start": 275.73333333333335,
+        "duration": 3.2333333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0,
+              "end": 0.491792
+            },
+            {
+              "start": 1.966542,
+              "end": 2.613354
+            }
+          ],
+          "seconds": 2.61
+        }
+      },
+      {
+        "start": 278.96666666666664,
+        "duration": 42.333333333333336,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 4.898625,
+              "end": 5.583083
+            },
+            {
+              "start": 7.817604,
+              "end": 9.015771
+            },
+            {
+              "start": 10.520167,
+              "end": 11.061562
+            },
+            {
+              "start": 13.809125,
+              "end": 14.430646
+            },
+            {
+              "start": 16.556083,
+              "end": 17.67775
+            },
+            {
+              "start": 19.103333,
+              "end": 19.954375
+            },
+            {
+              "start": 21.566042,
+              "end": 22.603125
+            },
+            {
+              "start": 26.221687,
+              "end": 26.752292
+            },
+            {
+              "start": 29.365854,
+              "end": 30.543271
+            },
+            {
+              "start": 32.0655,
+              "end": 32.911125
+            },
+            {
+              "start": 34.796042,
+              "end": 35.245021
+            },
+            {
+              "start": 37.880104,
+              "end": 38.710333
+            },
+            {
+              "start": 40.285583,
+              "end": 40.701625
+            }
+          ],
+          "seconds": 40.7
+        }
+      }
+    ],
+    "time": "2026-12-17T09:57:12.463Z"
+  },
+  "selectedSchedule": "2026-12-18T09:00:00.000Z",
+  "youtube": {
+    "videoId": "C5mcnss_7o8",
+    "url": "https://www.youtube.com/watch?v=C5mcnss_7o8",
+    "publishTime": "2026-12-18T09:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak",
+      "id": "PLUgYsxxA9xw8"
+    }
+  }
 }

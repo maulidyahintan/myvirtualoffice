@@ -1,8 +1,8 @@
 {
   "id": "hafal-3-ayat-pertama-juz-amma-surat-an-n-cd75",
   "created": "2026-12-11T01:44:14.034Z",
-  "modified": "2026-12-12T01:39:09.108Z",
-  "status": "needs_audio",
+  "modified": "2026-12-18T07:25:42.306Z",
+  "status": "scheduled",
   "idea": {
     "title": "Hafal 3 Ayat Pertama Juz Amma! Surat An-Naba Ayat 1–3",
     "series": "hafalan",
@@ -72,23 +72,73 @@
       "time": "2026-12-12T01:39:09.108Z",
       "by": "orchestrator",
       "message": "Siap direkam: baca surat dengan tiap ayat diulang 3x, jeda ±1 detik antar bacaan"
+    },
+    {
+      "time": "2026-12-18T06:45:22.255337Z",
+      "by": "pemilik",
+      "message": "Adegan 1 (Basmalah) dihapus; video langsung mulai dari ayat 1"
+    },
+    {
+      "time": "2026-12-18T06:45:52.142Z",
+      "by": "pemilik",
+      "message": "Bagian 1 rekaman diupload (0.2 MB), total 1 bagian"
+    },
+    {
+      "time": "2026-12-18T06:46:01.449Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-18T06:46:38.137Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-18T07:19:14.812Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-18T07:19:25.425Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-18T07:25:35.615Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-20 12:00"
+    },
+    {
+      "time": "2026-12-18T07:25:36.317Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-18T07:25:41.413Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Hafalan Shorts\""
+    },
+    {
+      "time": "2026-12-18T07:25:41.414Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-20T05:00:00.000Z"
+    },
+    {
+      "time": "2026-12-18T07:25:41.415Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-12-18T07:25:42.306Z",
+      "by": "channel-manager",
+      "message": "Gagal mengirim ke Facebook: Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
     }
   ],
-  "statusNote": "Siap direkam: baca surat dengan tiap ayat diulang 3x, jeda ±1 detik antar bacaan",
+  "statusNote": "Terjadwal tayang 2026-12-20T05:00:00.000Z",
   "memorization": {
     "surahName": "An-Naba'",
     "surahMeaning": "Berita Besar",
     "verses": [
-      {
-        "number": 0,
-        "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
-        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
-        "meaning": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang.",
-        "background": "dawn",
-        "moods": [
-          "light"
-        ]
-      },
       {
         "number": 1,
         "arabic": "عَمَّ يَتَسَاۤءَلُوْنَۚ ",
@@ -115,18 +165,13 @@
         "background": "desert",
         "moods": []
       }
-    ]
+    ],
+    "segmentEffect": "aresample=48000,asetrate=57082,aresample=48000,atempo=0.71476"
   },
   "script": {
     "title": "Hafalan Surat An-Naba' (ayat 1–3)",
     "summary": "Surat ke-78 (Berita Besar), 40 ayat. Tiap ayat dibaca 3x.",
     "scenes": [
-      {
-        "type": "prayer",
-        "speaker": "narrator",
-        "narration": "Bismillāhir-raḥmānir-raḥīm(i).",
-        "visualDirection": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang."
-      },
       {
         "type": "prayer",
         "speaker": "narrator",
@@ -192,19 +237,6 @@
     {
       "type": "prayer",
       "speaker": "narrator",
-      "narration": "Bismillāhir-raḥmānir-raḥīm(i).",
-      "background": "dawn",
-      "characters": [],
-      "expression": "calm",
-      "prayer": {
-        "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
-        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
-        "meaning": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang."
-      }
-    },
-    {
-      "type": "prayer",
-      "speaker": "narrator",
       "narration": "‘Amma yatasā'alūn(a).",
       "background": "desert",
       "characters": [],
@@ -257,5 +289,38 @@
       "shorts islami anak"
     ],
     "thumbnailText": "An-Naba'"
+  },
+  "recordingMode": "sequential",
+  "audioParts": [
+    "audio/hafal-3-ayat-pertama-juz-amma-surat-an-n-cd75-mxsmjq88-1.mp3"
+  ],
+  "audioFile": "audio/hafal-3-ayat-pertama-juz-amma-surat-an-n-cd75-mxsmjq88-1.mp3",
+  "render": {
+    "video": "hafal-3-ayat-pertama-juz-amma-surat-an-n-cd75.mp4",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 6
+      },
+      {
+        "start": 6,
+        "duration": 6.2
+      },
+      {
+        "start": 12.2,
+        "duration": 7.7
+      }
+    ],
+    "time": "2026-12-18T07:19:25.425Z"
+  },
+  "selectedSchedule": "2026-12-20T05:00:00.000Z",
+  "youtube": {
+    "videoId": "bmebg3jrW6s",
+    "url": "https://www.youtube.com/watch?v=bmebg3jrW6s",
+    "publishTime": "2026-12-20T05:00:00.000Z",
+    "playlist": {
+      "name": "Hafalan Shorts",
+      "id": "PLCRBfD4cosHY"
+    }
   }
 }

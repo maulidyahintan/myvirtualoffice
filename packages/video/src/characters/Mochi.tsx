@@ -1,6 +1,7 @@
 import React from 'react';
 import { warna as warnaTema } from '../theme';
 import { shade, useFaceless, useLook } from './looks';
+import { Fold, PaintedLayer } from './PaintedLayer';
 
 /** Theme colors with Mochi's fur/belly from Settings (original palette when unchanged). */
 function useWarnaMochi() {
@@ -351,6 +352,7 @@ export const Mochi: React.FC<RigProps & MochiPoseProps> = (r) => {
       <g transform={`translate(120 380) scale(${mengembang} ${napas * mengembang}) translate(-120 -380)`}>
         <ellipse cx={120} cy={326} rx={72} ry={58} fill={warna.mochi} stroke={warna.mochiBelang} strokeWidth={3} />
         <ellipse cx={120} cy={342} rx={40} ry={36} fill={warna.mochiPerut} />
+        <FurShading cx={120} cy={326} rx={72} ry={58} dark={warna.mochiBelang} light={warna.mochiPerut} />
         <path d="M70 300 Q78 296 82 306 M66 322 Q74 318 78 328 M170 300 Q162 296 158 306" stroke={warna.mochiBelang} strokeWidth={5} fill="none" strokeLinecap="round" />
         {grooming ? null : <ellipse
           cx={88 - (main ? Math.max(0, Math.sin(f / 6)) * 22 : 0) + paw.dx}
@@ -379,6 +381,7 @@ export const Mochi: React.FC<RigProps & MochiPoseProps> = (r) => {
         <ellipse cx={120} cy={232} rx={66} ry={55} fill={warna.mochi} stroke={warna.mochiBelang} strokeWidth={3} />
         <path d="M100 184 L106 204 M120 180 L120 202 M140 184 L134 204" stroke={warna.mochiBelang} strokeWidth={6} strokeLinecap="round" />
         <ellipse cx={120} cy={258} rx={30} ry={18} fill={warna.mochiPerut} />
+        <FurShading cx={120} cy={232} rx={66} ry={55} dark={warna.mochiBelang} light={warna.mochiPerut} />
         {faceless ? null : (
           <>
         {senang && mataBuka ? (
@@ -431,3 +434,15 @@ export const Mochi: React.FC<RigProps & MochiPoseProps> = (r) => {
   if (onSwing) return <MochiOnSwing elapsed={elapsed}>{body}</MochiOnSwing>;
   return pushing ? <MochiPushingToyCar elapsed={elapsed} renderMochi={() => body} /> : body;
 };
+
+/**
+ * Soft fur on a round part of Mochi (body or head): lighter fluff on top, a shaded underside and back, and soft tufts
+ * along the edge, kept inside the part so the outline stays clean.
+ */
+const FurShading: React.FC<{ cx: number; cy: number; rx: number; ry: number; dark: string; light: string }> = ({ cx, cy, rx, ry, dark, light }) => (
+  <PaintedLayer clip={<ellipse cx={cx} cy={cy} rx={rx} ry={ry} />} softness={5}>
+    <ellipse cx={cx - rx * 0.2} cy={cy - ry * 0.55} rx={rx * 0.6} ry={ry * 0.3} fill={light} opacity={0.45} />
+    <Fold d={`M${cx - rx} ${cy + ry * 0.3} Q${cx} ${cy + ry * 1.25} ${cx + rx} ${cy + ry * 0.3}`} color={dark} width={ry * 0.35} opacity={0.4} />
+    <Fold d={`M${cx + rx * 0.92} ${cy - ry * 0.6} Q${cx + rx * 1.05} ${cy} ${cx + rx * 0.9} ${cy + ry * 0.6}`} color={dark} width={rx * 0.22} opacity={0.3} />
+  </PaintedLayer>
+);

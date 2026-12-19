@@ -1,0 +1,115 @@
+{
+  "id": "mochi-minum-air-wudhu-mamas-masih-boleh--350e",
+  "created": "2026-12-19T00:54:12.369Z",
+  "modified": "2026-12-19T06:36:52.639Z",
+  "status": "needs_script_approval",
+  "idea": {
+    "title": "Mochi Minum Air Wudhu Mamas! Masih Boleh Dipakai?",
+    "series": "kenapa-ya",
+    "age": "7-10",
+    "moralMessage": "Kucing tidak najis karena ia hewan yang sering berada di sekitar kita. Rasulullah ﷺ mengajarkan kita menyayangi kucing, bukan mengusirnya.",
+    "format": "short",
+    "reason": "Pertanyaan 'kenapa' yang belum terpikir, sesuai pola hook kuat di pedoman ('Kenapa kucing Rasulullah tidak diusir?'). Mochi jarang menjadi pusat cerita, padahal kucing menarik bagi anak. Emosi jelas: Mamas kesal atau ragu, lalu tenang setelah tahu hadits. Latar `ablution` tersedia. Satu Shorts membahas satu hal saja.",
+    "references": [
+      "HR. Abu Dawud no. 75, at-Tirmidzi no. 92 (hasan shahih), an-Nasa'i no. 68: Abu Qatadah memiringkan bejana air wudhu untuk kucing. 'Kucing itu tidak najis, ia termasuk hewan yang berkeliling di sekitar kalian'",
+      "Pedoman channel: contoh hook kuat 'Kenapa kucing Rasulullah tidak diusir?'"
+    ],
+    "hook": "Mochi minum air wudhu Mamas! Masih boleh dipakai?"
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-12-19T00:54:12.369Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-19T06:36:00.771Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-19T06:36:01.480Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-19T06:36:28.236Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-19T06:36:28.679Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-19T06:36:52.122Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-19T06:36:52.639Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    }
+  ],
+  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "script": {
+    "title": "Mochi Minum Air Wudhu Mamas! Masih Boleh Dipakai?",
+    "summary": "Mamas kaget karena Mochi minum dari wadah air wudhunya. Mamas ragu, apakah airnya masih boleh dipakai? Ibu menjelaskan bahwa kucing tidak najis, berdasarkan sabda Rasulullah ﷺ (HR. Abu Dawud no. 75, at-Tirmidzi no. 92). Jadi air wudhu itu tetap boleh dipakai dan Mochi tidak perlu diusir. Kucing kita sayangi.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ibu! Mochi minum air wudhu Mamas! Masih boleh dipakai?",
+        "visualDirection": "Tempat wudhu (ablution): Mamas memakai peci biru, lengan bajunya tergulung, dan menunjuk kaget ke arah Mochi yang asyik menjilat air dari gayung."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Boleh, Mas! Rasulullah bersabda, artinya: 'Kucing itu tidak najis. Ia termasuk hewan yang berkeliling di sekitar kalian.' Hadits riwayat Abu Dawud dan Tirmidzi.",
+        "visualDirection": "Tempat wudhu: Ibu jongkok di samping Mamas dan tersenyum lembut. Tulisan Arab hadits muncul tenang di layar, tanpa menggambarkan sosok Nabi."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Jadi Mochi tidak usah diusir, ya, Bu?",
+        "visualDirection": "Mochi tiba-tiba bersin kecil sehingga kumisnya yang basah memercikkan air ke peci Mamas, lalu Mamas tertawa sambil mengelus Mochi."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Betul. Kucing itu disayangi, bukan diusir. Kalau Mochi minum air wudhu lagi? Airnya tetap boleh dipakai!",
+        "visualDirection": "Tempat wudhu: Mamas berwudhu dengan tenang memakai air yang sama, sementara Mochi duduk manis di sebelahnya sambil mengibaskan ekor."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "hadits",
+        "arabicText": "إِنَّهَا لَيْسَتْ بِنَجَسٍ، إِنَّهَا مِنَ الطَّوَّافِينَ عَلَيْكُمْ وَالطَّوَّافَاتِ",
+        "latin": "",
+        "translation": "Kucing itu tidak najis. Ia termasuk hewan (jantan dan betina) yang berkeliling di sekitar kalian.",
+        "source": "HR. Abu Dawud no. 75, at-Tirmidzi no. 92 (hasan shahih), an-Nasa'i no. 68, dari Abu Qatadah radhiyallahu 'anhu; dishahihkan Al-Albani"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Naskahnya lolos. Panjangnya pas 55 kata dan hanya membahas satu konsep: air sisa minum kucing tetap suci. Hook di scene 1 cuma 9 kata, langsung berupa kejadian dan pertanyaan, tanpa salam. Jawabannya muncul cepat di scene 2, jadi tidak clickbait.",
+      "Dalilnya tepat. Hadits Abu Qatadah ini memang bercerita tentang kucing yang minum dari bejana air wudhu. Sumbernya lengkap: Abu Dawud 75, at-Tirmidzi 92 (hasan shahih), an-Nasa'i 68, dan dishahihkan Al-Albani. Lafaz Arabnya tidak dibacakan, cukup artinya. Tulisan Arab hanya muncul di layar, dan ini sesuai aturan.",
+      "Tidak ada visualisasi Nabi. Narasi juga tidak memuat bacaan doa atau ayat berbahasa Arab, jadi aturan pemisahan scene tidak berlaku di sini.",
+      "Saran perapian (tidak wajib) untuk scene 4: kalimat 'Kalau Mochi minum air wudhu lagi? Airnya tetap boleh dipakai!' cuma mengulang jawaban di scene 2. Ganti dengan pesan moral singkat yang lebih padat, misalnya: 'Betul. Mochi bersih, airnya suci. Kucing kita sayangi, ya!'",
+      "Saran (tidak wajib) untuk scene 2: 'Boleh, Mas! Airnya tetap suci.' lebih tepat untuk anak 7–10 tahun daripada sekadar 'Boleh'. Pertimbangkan juga menambah 'shallallahu 'alaihi wa sallam' setelah 'Rasulullah' di narasi, sebagai adab.",
+      "Momen lucu Mochi (bersin dan memercikkan air ke peci) sudah ada. Shorts memang tidak wajib punya ajakan langsung ke penonton."
+    ],
+    "humanCheck": [
+      "Dalil 1: hadits Abu Qatadah. Teks Arab: 'إِنَّهَا لَيْسَتْ بِنَجَسٍ، إِنَّهَا مِنَ الطَّوَّافِينَ عَلَيْكُمْ وَالطَّوَّافَاتِ'. Cocokkan dengan kitab aslinya, termasuk harakatnya.",
+      "Sumber dalil 1: HR. Abu Dawud no. 75, at-Tirmidzi no. 92 (Tirmidzi menilainya hasan shahih), an-Nasa'i no. 68, dan dishahihkan Al-Albani. Cek nomor hadits sesuai edisi atau penomoran yang channel pakai.",
+      "Terjemah dalil 1: 'Kucing itu tidak najis. Ia termasuk hewan (jantan dan betina) yang berkeliling di sekitar kalian.' Pastikan sesuai terjemah yang channel rujuk.",
+      "Catatan fiqih: hukum asal air sisa minum kucing memang suci. Para ulama mengecualikan kasus ketika ada najis yang terlihat di mulut kucing, misalnya sehabis makan bangkai. Untuk Shorts ini tidak perlu dibahas, tapi pertimbangkan apakah kalimat 'Airnya tetap boleh dipakai!' di scene 4 perlu dilunakkan."
+    ]
+  }
+}

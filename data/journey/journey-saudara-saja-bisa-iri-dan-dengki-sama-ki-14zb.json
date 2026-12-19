@@ -1,0 +1,436 @@
+{
+  "id": "journey-saudara-saja-bisa-iri-dan-dengki-sama-ki-14zb",
+  "status": "ready",
+  "created": "2026-12-18T12:07:20.183Z",
+  "updated": "2026-12-19T11:04:10.942Z",
+  "idea": {
+    "theme": "saudara saja bisa iri dan dengki sama kita",
+    "feeling": "teladani dari kusah nabi yusuf yang dimasukkan sumur oleh saudaranya karena iri…",
+    "angle": "",
+    "evidence": "",
+    "ownerNotes": "teladani dari kusah nabi yusuf yang dimasukkan sumur oleh saudaranya karena iri dan dengki"
+  },
+  "log": [
+    {
+      "time": "2026-12-18T12:07:20.183Z",
+      "by": "pemilik",
+      "message": "Ide: teladani dari kusah nabi yusuf yang dimasukkan sumur oleh saudaranya karena iri…"
+    },
+    {
+      "time": "2026-12-18T12:07:20.185Z",
+      "by": "pemilik",
+      "message": "Ide dari pemilik; langsung ditulis"
+    },
+    {
+      "time": "2026-12-18T12:07:21.315Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-18T12:08:34.749Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-18T12:09:37.839Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-18T13:01:54.237Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui; mengisi suara AI"
+    },
+    {
+      "time": "2026-12-18T13:02:14.883Z",
+      "by": "journey-caption",
+      "message": "Caption ditulis untuk 5 platform"
+    },
+    {
+      "time": "2026-12-18T13:02:14.886Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-18T13:04:16.327Z",
+      "by": "pengisi-suara",
+      "message": "7 beat sudah bersuara"
+    },
+    {
+      "time": "2026-12-18T13:04:16.327Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-18T13:08:01.333Z",
+      "by": "animator",
+      "message": "Animasi doodle 7 adegan ditulis (percobaan ke-1)"
+    },
+    {
+      "time": "2026-12-18T13:08:24.703Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-18T14:26:15.030Z",
+      "by": "journey-caption",
+      "message": "Caption ditulis: 9 dari 9 (kata kunci: cara menghadapi saudara yang iri)"
+    },
+    {
+      "time": "2026-12-18T14:36:00.495Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-18T14:36:22.573Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-18T14:43:13.064Z",
+      "by": "pemilik",
+      "message": "Disetujui; tayang di YouTube 2026-12-20 16:00. Platform lain diposting manual kapan saja lalu dicentang"
+    },
+    {
+      "time": "2026-12-18T14:43:34.651Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-20T09:00:00.000Z: https://www.youtube.com/shorts/eXosCUG5RfM"
+    },
+    {
+      "time": "2026-12-18T14:43:54.217Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-18T14:43:55.301Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-19T10:51:31.050Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-19T10:51:56.634Z",
+      "by": "video-creator",
+      "message": "Reel & carousel dirender ulang; status tetap"
+    },
+    {
+      "time": "2026-12-19T10:52:57.325Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-19T10:52:58.147Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-19T10:58:43.739Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-19T11:04:10.942Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    }
+  ],
+  "script": {
+    "title": "Disakiti Saudara Karena Iri: Belajar dari Kisah Nabi Yusuf di Dasar Sumur",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Disakiti saudara sendiri karena iri? Kisah ini untukmu.",
+        "onScreen": "Disakiti saudara sendiri karena iri? Kisah ini untukmu"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Sakitnya beda, ya. Bukan orang asing, tapi keluarga sendiri. Kamu tidak berlebihan, Nabi Yusuf pun pernah merasakannya.",
+        "onScreen": "Luka dari keluarga sendiri memang paling dalam"
+      },
+      {
+        "kind": "story",
+        "narration": "Saudara-saudaranya iri, karena merasa ayah mereka lebih menyayangi Yusuf. Lalu mereka membawanya pergi, dan memasukkannya ke dalam sumur.",
+        "onScreen": "Karena iri, saudara Yusuf memasukkannya ke dalam sumur",
+        "source": "QS. Yusuf: 8–15"
+      },
+      {
+        "kind": "verse",
+        "narration": "Tapi di dasar sumur yang gelap itu, Allah mewahyukan kepadanya, kelak kamu akan menceritakan perbuatan mereka ini, sedang mereka tidak menyadarinya.",
+        "onScreen": "Di dasar sumur pun, Allah bersama Yusuf",
+        "arabic": "فَلَمَّا ذَهَبُوا بِهِ وَأَجْمَعُوا أَنْ يَجْعَلُوهُ فِي غَيَابَتِ الْجُبِّ ۚ وَأَوْحَيْنَا إِلَيْهِ لَتُنَبِّئَنَّهُمْ بِأَمْرِهِمْ هَٰذَا وَهُمْ لَا يَشْعُرُونَ",
+        "source": "QS. Yusuf: 15"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Sumur itu bukan akhir kisahnya. Allah menjadikannya jalan menuju kemuliaan. Bertahun-tahun kemudian, Yusuf justru memaafkan mereka. Dan ingat, iri mereka tidak bisa mengubah apa yang Allah tetapkan untukmu.",
+        "onScreen": "Iri mereka tak bisa mengubah apa yang Allah tetapkan untukmu",
+        "source": "QS. Yusuf: 92; HR. Tirmidzi no. 2516, hasan shahih"
+      },
+      {
+        "kind": "step",
+        "narration": "Hari ini, jangan balas dengki dengan dengki. Ucapkan seperti Nabi Ya'qub, Allah sajalah tempat memohon pertolongan, atas apa yang kalian ceritakan.",
+        "onScreen": "Jangan balas dengki. Allah sajalah tempat memohon pertolongan.",
+        "arabic": "وَاللَّهُ الْمُسْتَعَانُ عَلَىٰ مَا تَصِفُونَ",
+        "source": "QS. Yusuf: 18"
+      },
+      {
+        "kind": "cta",
+        "narration": "Mari serahkan luka ini kepada Allah. Allah melihat semuanya, dan Allah sebaik-baik penolong.",
+        "onScreen": "Serahkan lukamu kepada Allah, sebaik-baik penolong"
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Ketika mereka berkata, 'Sesungguhnya Yusuf dan saudaranya lebih dicintai ayah kita daripada kita, padahal kita ini satu golongan yang kuat.'",
+        "source": "QS. Yusuf: 8"
+      },
+      {
+        "text": "Maka ketika mereka membawanya dan sepakat memasukkannya ke dasar sumur, Kami wahyukan kepadanya, 'Engkau kelak pasti akan menceritakan perbuatan mereka ini kepada mereka, sedang mereka tidak menyadari.' (Menurut Ibnu Katsir, wahyu ini Allah turunkan untuk menghibur dan menguatkan hati Yusuf saat berada di dalam sumur.)",
+        "source": "QS. Yusuf: 15; Tafsir Ibnu Katsir"
+      },
+      {
+        "text": "Ya'qub berkata, '...Maka kesabaran yang baik itulah (kesabaranku). Dan Allah sajalah tempat memohon pertolongan terhadap apa yang kamu ceritakan.'",
+        "source": "QS. Yusuf: 18"
+      },
+      {
+        "text": "Yusuf berkata, 'Pada hari ini tidak ada cercaan terhadap kamu, mudah-mudahan Allah mengampuni kamu.'",
+        "source": "QS. Yusuf: 92"
+      },
+      {
+        "text": "Dari Ibnu Abbas, Rasulullah ﷺ bersabda: '...Ketahuilah, seandainya seluruh umat berkumpul untuk memberi manfaat kepadamu, mereka tidak akan bisa memberi manfaat kecuali dengan sesuatu yang telah Allah tetapkan untukmu. Dan seandainya mereka berkumpul untuk mencelakakanmu, mereka tidak akan bisa mencelakakanmu kecuali dengan sesuatu yang telah Allah tetapkan atasmu...' (Tirmidzi: hasan shahih)",
+        "source": "HR. Tirmidzi no. 2516, hasan shahih"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Disakiti saudara sendiri karena iri?",
+        "body": "Kamu tidak sendirian. Nabi Yusuf pun pernah merasakannya."
+      },
+      {
+        "kind": "body",
+        "title": "Lukanya memang beda",
+        "body": "Bukan orang asing yang menyakiti, tapi keluarga sendiri. Wajar kalau rasanya lebih dalam. Kamu tidak berlebihan."
+      },
+      {
+        "kind": "body",
+        "title": "Kisah Nabi Yusuf",
+        "body": "Saudara-saudaranya iri karena merasa ayah mereka lebih menyayangi Yusuf. Mereka membawanya pergi, lalu memasukkannya ke dalam sumur.",
+        "source": "QS. Yusuf: 8–15"
+      },
+      {
+        "kind": "verse",
+        "title": "Di dasar sumur pun, Allah bersamanya",
+        "body": "\"...Kami wahyukan kepadanya, 'Engkau kelak pasti akan menceritakan perbuatan mereka ini kepada mereka, sedang mereka tidak menyadari.'\"",
+        "arabic": "فَلَمَّا ذَهَبُوا بِهِ وَأَجْمَعُوا أَنْ يَجْعَلُوهُ فِي غَيَابَتِ الْجُبِّ ۚ وَأَوْحَيْنَا إِلَيْهِ لَتُنَبِّئَنَّهُمْ بِأَمْرِهِمْ هَٰذَا وَهُمْ لَا يَشْعُرُونَ",
+        "source": "QS. Yusuf: 15"
+      },
+      {
+        "kind": "body",
+        "title": "Sumur itu bukan akhir",
+        "body": "Allah menjadikan sumur itu jalan menuju kemuliaan. Bertahun-tahun kemudian, Yusuf justru memaafkan saudara-saudaranya.",
+        "source": "QS. Yusuf: 92"
+      },
+      {
+        "kind": "body",
+        "body": "Iri mereka tidak bisa mengubah apa yang Allah tetapkan untukmu.",
+        "source": "HR. Tirmidzi no. 2516, hasan shahih"
+      },
+      {
+        "kind": "verse",
+        "title": "Langkah kecil hari ini",
+        "body": "Jangan balas dengki dengan dengki. Ucapkan seperti Nabi Ya'qub: \"Dan Allah sajalah tempat memohon pertolongan atas apa yang kamu ceritakan.\"",
+        "arabic": "وَاللَّهُ الْمُسْتَعَانُ عَلَىٰ مَا تَصِفُونَ",
+        "source": "QS. Yusuf: 18"
+      },
+      {
+        "kind": "cta",
+        "body": "Mari serahkan luka ini kepada Allah. Allah melihat semuanya, dan Allah sebaik-baik penolong."
+      }
+    ],
+    "caption": "Ada luka yang lebih sakit dari luka biasa, yaitu disakiti saudara sendiri karena iri. Kalau kamu sedang merasakannya, kamu tidak berlebihan.\n\nNabi Yusuf pun pernah merasakannya. Saudara-saudaranya iri karena merasa ayah mereka lebih menyayangi Yusuf (QS. Yusuf: 8), lalu mereka memasukkannya ke dalam sumur. Tapi di dasar sumur itu, Allah meneguhkan hatinya: kelak ia akan menceritakan perbuatan mereka, sedang mereka tidak menyadarinya (QS. Yusuf: 15).\n\nSumur itu bukan akhir kisahnya. Allah mengangkat derajat Yusuf, dan bertahun-tahun kemudian Yusuf justru memaafkan mereka (QS. Yusuf: 92). Iri orang lain tidak bisa mengubah apa yang Allah tetapkan untukmu (HR. Tirmidzi no. 2516).\n\nHari ini, jangan balas dengki dengan dengki. Ucapkan seperti Nabi Ya'qub, \"Wallahul musta'an\", hanya Allah tempat memohon pertolongan (QS. Yusuf: 18). Mari serahkan luka ini kepada Allah, dan biarkan Allah yang menolong hatimu.",
+    "hashtags": [
+      "kisahnabiyusuf",
+      "nabiyusuf",
+      "iridengki",
+      "dengki",
+      "hasad",
+      "saudara",
+      "keluarga",
+      "renunganislami",
+      "pengingatdiri",
+      "muslimah",
+      "sabar",
+      "tawakal",
+      "kisahnabi",
+      "quotesislami",
+      "kisahquran"
+    ],
+    "shortTitle": "Disakiti Saudara Karena Iri? Belajar dari Kisah Nabi Yusuf di Sumur",
+    "voice": "female"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "Syariat: QS. Yusuf: 8, 15, 18, dan 92 sesuai teks dan maknanya. Teks Arab QS. Yusuf: 15 dan potongan ayat 18 benar. Hadits HR. Tirmidzi no. 2516 (hadits Ibnu Abbas, dinilai hasan shahih oleh Tirmidzi) masyhur dan sesuai. Narasi bebas huruf Arab dan transliterasi. Tidak ada visualisasi Nabi.",
+      "Beat feeling ke-2 dan slide 5: kalimat 'Allah menjadikannya jalan menuju kemuliaan' sebaiknya diberi sumber QS. Yusuf: 21 (Allah memberi Yusuf kedudukan di negeri itu). Sekarang sumbernya hanya QS. Yusuf: 92, padahal ayat itu tentang memaafkan.",
+      "Beat step (opsional): frasa 'atas apa yang kalian ceritakan' terasa janggal kalau langsung ditujukan ke penonton. Saran: 'Ucapkan seperti Nabi Ya'qub ketika hatinya terluka: Allah sajalah tempat memohon pertolongan.' Sumbernya tetap QS. Yusuf: 18.",
+      "Slide 6 belum punya judul. Tambahkan judul singkat, misalnya 'Yang Allah tetapkan tetap milikmu', supaya kalimat yang layak di-screenshot itu tampil sebagai kartu kutipan yang utuh.",
+      "Hook sudah kuat: 8 kata, menyebut keadaan penonton, dan langsung memberi alasan untuk terus menonton. Validasi 'Kamu tidak berlebihan' tepat. Ajakan penutup lembut dan tidak meminta share atau like. Suara perempuan cocok dengan materinya.",
+      "Durasi: narasi sekitar 140 kata. Kalau AI membacanya pelan, durasinya bisa mendekati atau melewati 90 detik. Kalau perlu, persingkat beat feeling ke-2, misalnya hapus 'Dan ingat,'."
+    ]
+  },
+  "captions": {
+    "instagram": {
+      "caption": "Yang paling sulit dimaafkan kadang bukan orang asing, tapi saudara sendiri 🤍\n\nKalau kamu sedang mencari cara menghadapi saudara yang iri, pelan-pelan dulu. Rasa sakitmu wajar. Kamu tidak berlebihan. Nabi Yusuf pun pernah disakiti saudara-saudaranya karena iri, sampai dimasukkan ke dalam sumur (QS. Yusuf: 8–15).\n\nTapi di dasar sumur yang gelap itu, Allah menguatkan hatinya: kelak Yusuf akan menceritakan perbuatan mereka, sedang mereka tidak menyadarinya (QS. Yusuf: 15). Sumur itu bukan akhir. Bertahun-tahun kemudian, Yusuf justru memaafkan mereka (QS. Yusuf: 92).\n\nHari ini, coba satu langkah kecil. Jangan balas dengki dengan dengki. Ucapkan seperti Nabi Ya'qub, \"Wallahul musta'an\", hanya Allah tempat memohon pertolongan (QS. Yusuf: 18).\n\nKamu tim yang memilih diam dan menjaga jarak, atau yang masih berusaha tetap dekat?",
+      "hashtags": [
+        "irihati",
+        "kisahnabiyusuf",
+        "dengki",
+        "pengingatdiri",
+        "muslimah"
+      ]
+    },
+    "tiktok": {
+      "caption": "Cara menghadapi saudara yang iri, belajar dari Nabi Yusuf yang dibuang ke sumur oleh saudaranya sendiri. Iri mereka tidak bisa mengubah apa yang Allah tetapkan untukmu 🌿 Kamu pernah disakiti keluarga sendiri juga?",
+      "hashtags": [
+        "irihati",
+        "kisahnabiyusuf",
+        "dengki",
+        "renunganislam"
+      ]
+    },
+    "youtube": {
+      "caption": "Bingung cara menghadapi saudara yang iri dan dengki sama kita? Nabi Yusuf pun pernah disakiti saudara sendiri, sampai dibuang ke sumur, tapi Allah menguatkan hatinya dan menjadikan sumur itu jalan menuju kemuliaan. Langkah kecil hari ini: jangan balas dengki dengan dengki, serahkan kepada Allah.\n\nSumber: QS. Yusuf: 8–15, 18, 92; HR. Tirmidzi no. 2516",
+      "hashtags": [
+        "kisahnabiyusuf",
+        "irihati",
+        "dengki"
+      ],
+      "title": "Cara menghadapi saudara yang iri: kisah Nabi Yusuf"
+    },
+    "facebook": {
+      "caption": "Disakiti orang lain itu sakit. Tapi disakiti saudara sendiri, rasanya jauh lebih dalam. Kalau kamu sedang mencari cara menghadapi saudara yang iri, ketahuilah kamu tidak sendirian. Nabi Yusuf pun pernah merasakannya.\n\nSaudara-saudaranya iri karena merasa ayah mereka lebih menyayangi Yusuf, lalu mereka memasukkannya ke dalam sumur (QS. Yusuf: 8–15). Tapi Allah tidak meninggalkannya. Sumur itu menjadi jalan menuju kemuliaan, dan bertahun-tahun kemudian Yusuf justru memaafkan mereka (QS. Yusuf: 92). Iri mereka tidak bisa mengubah apa yang Allah tetapkan untukmu (HR. Tirmidzi no. 2516).\n\nSemoga Allah melapangkan hati kita yang sedang terluka oleh keluarga sendiri, dan menjadikan Allah satu-satunya tempat kita memohon pertolongan (QS. Yusuf: 18). Aamiin 🤲",
+      "hashtags": [
+        "kisahnabiyusuf",
+        "irihati",
+        "renunganislam"
+      ]
+    }
+  },
+  "audio": [
+    "suara-1-mxszzv2k.wav",
+    "suara-2-mxt0010q.wav",
+    "suara-3-mxt006jp.wav",
+    "suara-4-mxt00ceh.wav",
+    "suara-5-mxt00x9d.wav",
+    "suara-6-mxt0279r.wav",
+    "suara-7-mxt02cw3.wav"
+  ],
+  "audioSeconds": [
+    5.2,
+    10.8,
+    11.28,
+    11.2,
+    17.24,
+    13.8,
+    9.48
+  ],
+  "voiceModel": "gemini-3.1-flash-tts-preview",
+  "animationKey": "b5ae47a3",
+  "files": {
+    "reel": "reel.mp4",
+    "slides": [
+      "slide-01.jpg",
+      "slide-02.jpg",
+      "slide-03.jpg",
+      "slide-04.jpg",
+      "slide-05.jpg",
+      "slide-06.jpg",
+      "slide-07.jpg",
+      "slide-08.jpg"
+    ],
+    "carouselZip": "carousel.zip"
+  },
+  "carouselCaptions": {
+    "instagram": {
+      "caption": "Cara menghadapi saudara yang iri, 4 pelajaran dari sumur Nabi Yusuf 🌙\n\nSlide-slide ini untuk kamu yang terluka oleh keluarga sendiri, tapi tetap ingin menjaga hati. Ada luka yang tidak perlu dibalas, cukup dibawa kepada Allah. Bacalah pelan-pelan, ada satu kalimat dari Nabi Ya'qub di slide 7 yang bisa kamu ucapkan hari ini (QS. Yusuf: 18).\n\nDari semua slide, kalimat mana yang paling terasa untukmu hari ini?",
+      "hashtags": [
+        "irihati",
+        "kisahnabiyusuf",
+        "sakithati",
+        "muhasabahdiri",
+        "muslimah"
+      ]
+    },
+    "facebook": {
+      "caption": "Catatan renungan hari ini, tentang cara menghadapi saudara yang iri.\n\nKadang yang membuat hati paling berat bukan cercaan orang asing, tapi sikap saudara sendiri. Nabi Yusuf pernah dibuang ke sumur oleh saudara-saudaranya karena iri. Tapi di dasar sumur itu, Allah menguatkan hatinya (QS. Yusuf: 15), dan kelak Yusuf memilih memaafkan (QS. Yusuf: 92).\n\nDari kisah itu kita belajar: iri mereka tidak bisa mengubah apa yang Allah tetapkan untuk kita (HR. Tirmidzi no. 2516). Ya Allah, lapangkan hati kami, jauhkan kami dari membalas dengki dengan dengki, dan jadikan Engkau satu-satunya tempat kami memohon pertolongan. Aamiin 🤍",
+      "hashtags": [
+        "kisahnabiyusuf",
+        "irihati",
+        "renunganislam"
+      ]
+    },
+    "tiktok": {
+      "caption": "Geser pelan-pelan, slide terakhir untukmu yang sedang terluka oleh keluarga sendiri 🌿 Kamu lebih memilih menjaga jarak, atau tetap berusaha dekat?",
+      "hashtags": [
+        "irihati",
+        "kisahnabiyusuf",
+        "dengki",
+        "pengingatdiri"
+      ],
+      "title": "Cara menghadapi saudara yang iri, belajar dari Nabi Yusuf"
+    },
+    "threads": {
+      "caption": "Jujur, disakiti saudara sendiri karena iri itu lukanya beda. Aku belajar dari Nabi Yusuf: dibuang ke sumur oleh saudaranya, tapi bertahun-tahun kemudian justru memaafkan mereka. Menurutmu, memaafkan keluarga yang menyakiti itu lebih berat daripada memaafkan orang lain?",
+      "hashtags": [
+        "irihati"
+      ]
+    },
+    "youtube": {
+      "caption": "Assalamu'alaikum, teman-teman 🤍 Slide kali ini tentang cara menghadapi saudara yang iri, lewat kisah Nabi Yusuf yang dibuang ke sumur oleh saudaranya sendiri, lalu Allah angkat derajatnya. Ada satu kalimat Nabi Ya'qub yang bisa kita ucapkan saat hati terluka (QS. Yusuf: 18). Kamu pernah mengalami luka seperti ini? Ceritakan di kolom komentar ya.",
+      "hashtags": [
+        "kisahnabiyusuf",
+        "irihati",
+        "dengki"
+      ]
+    }
+  },
+  "scheduledFor": "2026-12-20T16:00",
+  "posted": {
+    "youtube": {
+      "at": "2026-12-18T14:43:34.651Z",
+      "url": "https://www.youtube.com/shorts/eXosCUG5RfM"
+    }
+  },
+  "drive": {
+    "folderId": "1mwaxkgvGKVpRR6AootaR9DbAoyNyhH8V",
+    "url": "https://drive.google.com/drive/folders/1mwaxkgvGKVpRR6AootaR9DbAoyNyhH8V",
+    "uploadedAt": "2026-12-19T10:52:57.325Z",
+    "files": {
+      "reel.mp4": "1TE9b2EVgxMRH2L8EJ0vaBqYkNThfeZ3K",
+      "slide-01.jpg": "1xdAtX7rgX8dsOFCLa127RMKMq8bQ1GmC",
+      "slide-02.jpg": "1qGXj9k9Sg5rw2fIA7hO4u25jg5lG6ru2",
+      "slide-03.jpg": "1mYn3Ag9rv7da1nG5Q6I9sfm3gT9vYW3e",
+      "slide-04.jpg": "1KzQyF5O-C1KulxOf1TwKWrWzKi9ii6-O",
+      "slide-05.jpg": "1hKD613mtiHCm7IiRka4kZ4NZZJLJH-g1",
+      "slide-06.jpg": "1ClunhKciN0k_-gjqCQej2mybSaVjus48",
+      "slide-07.jpg": "1h35kobyAYB7mPR6WSkzw-gV6npku1PRM",
+      "slide-08.jpg": "1MVfQ4g-32INdq91CuzmXrx1V4PxaRsaE",
+      "caption.txt": "1FkpQZqSol353uo5_GNCu8D5y-8cGD3aK"
+    }
+  },
+  "calendar": {
+    "events": {
+      "reel": "ql13k9efevcn1giad28737034c",
+      "carousel": "ae459gevifreq6chcp7iv7ssng"
+    },
+    "syncedAt": "2026-12-19T11:04:10.942Z"
+  },
+  "note": "Reel & carousel dirender ulang; status tetap"
+}

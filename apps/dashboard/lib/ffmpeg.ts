@@ -22,3 +22,19 @@ export function processAudio(masuk: string, filter: string): Promise<Buffer> {
     });
   });
 }
+
+/** ffmpeg's report on how loud a file is (its stderr with volumedetect), for spotting silent recordings. */
+export function volumeReport(file: string): Promise<string> {
+  return new Promise((resolve, reject) => {
+    const p = spawn('npx', ['--no-install', 'remotion', 'ffmpeg', '-hide_banner', '-i', file, '-af', 'volumedetect', '-f', 'null', '-'], {
+      cwd: paths.videoPkg(),
+      shell: process.platform === 'win32',
+    });
+    let report = '';
+    p.stderr.on('data', (chunk: Buffer) => {
+      report += chunk.toString();
+    });
+    p.on('error', reject);
+    p.on('close', () => resolve(report));
+  });
+}

@@ -12,7 +12,11 @@ const {
   JOURNEY_SECTIONS,
   JOURNEY_STATUSES,
   JOURNEY_THEMES,
+  JOURNEY_VOICES,
   beatSpans,
+  firstSentence,
+  hookProblems,
+  journeyVoiceGender,
   captionProblems,
   estimatedReelSeconds,
   isDailyJourneyDue,
@@ -21,7 +25,10 @@ const {
   journeyWaitingForOwner,
   nextJourneyTheme,
   normalizeHashtag,
+  allahPronounPlaces,
   platformCaption,
+  postCaption,
+  threadsText,
   reelTimeline,
   JOURNEY_BREATH_SECONDS,
   JOURNEY_END_HOLD_SECONDS,
@@ -42,20 +49,20 @@ function goodScript(): JourneyScript {
   return {
     title: 'Saat kamu lelah pura-pura kuat',
     beats: [
-      { kind: 'hook', narration: words(20), onScreen: 'Kalau hari ini kamu capek pura-pura kuat…' },
+      { kind: 'hook', narration: 'Kalau kamu capek pura-pura kuat, ini untukmu. Dengar sebentar, ya.', onScreen: 'Kalau hari ini kamu capek pura-pura kuat…' },
       { kind: 'feeling', narration: words(25), onScreen: 'Menangis bukan berarti imanmu hilang' },
       { kind: 'verse', narration: words(30), onScreen: 'Maryam pun pernah berkata begitu', arabic: 'يَا لَيْتَنِي مِتُّ قَبْلَ هَٰذَا', source: 'QS. Maryam: 23' },
       { kind: 'step', narration: words(25), onScreen: 'Satu langkah kecil hari ini' },
-      { kind: 'cta', narration: words(20), onScreen: 'Kirim ke sahabat yang sedang diuji' },
+      { kind: 'cta', narration: words(20), onScreen: 'Serahkan semuanya kepada Allah' },
     ],
     evidences: [{ text: 'Kisah Maryam saat melahirkan', source: 'QS. Maryam: 23–26' }],
     slides: [
       { kind: 'cover', body: 'Kalau kamu lelah…' },
       { kind: 'body', body: 'Menangis bukan berarti lemah iman' },
       { kind: 'verse', body: 'Maryam pun pernah berkata begitu', arabic: 'يَا لَيْتَنِي', source: 'QS. Maryam: 23' },
-      { kind: 'cta', body: 'Simpan & kirim' },
+      { kind: 'cta', body: 'Mari bertawakal' },
     ],
-    caption: 'Untuk kamu yang sedang lelah. Simpan, lalu kirim ke yang butuh.',
+    caption: 'Untuk kamu yang sedang lelah. Mari serahkan semuanya kepada Allah.',
     hashtags: ['renungan islam', '#PengingatDiri', 'kisahmaryam'],
     shortTitle: 'Saat kamu lelah pura-pura kuat',
   };
@@ -94,7 +101,7 @@ describe('normalizeHashtag', () => {
 describe('platformCaption', () => {
   it('adds the hashtags after the caption', () => {
     const caption = platformCaption('instagram', goodScript());
-    expect(caption.text).toBe('Untuk kamu yang sedang lelah. Simpan, lalu kirim ke yang butuh.\n\n#RenunganIslam #PengingatDiri #Kisahmaryam');
+    expect(caption.text).toBe('Untuk kamu yang sedang lelah. Mari serahkan semuanya kepada Allah.\n\n#RenunganIslam #PengingatDiri #Kisahmaryam');
     expect(caption.title).toBeUndefined();
   });
 
@@ -114,6 +121,30 @@ describe('platformCaption', () => {
     expect(platformCaption('youtube', goodScript()).title).toBe('Saat kamu lelah pura-pura kuat #Shorts');
     expect(platformCaption('youtube', { ...goodScript(), shortTitle: 'Lelah #Shorts' }).title).toBe('Lelah #Shorts');
   });
+  it('uses the caption, hashtags and title written for the platform', () => {
+    const written = { caption: 'Pernah merasa sendirian?', hashtags: ['tawakal', 'doa', 'sabar', 'ikhlas'], title: 'Lelah tapi tetap kuat' };
+    expect(platformCaption('youtube', goodScript(), written)).toEqual({ title: 'Lelah tapi tetap kuat #Shorts', text: 'Pernah merasa sendirian?\n\n#Tawakal #Doa #Sabar #Ikhlas' });
+  });
+
+  it('keeps Threads to one topic tag and the opening that fits 500 characters', () => {
+    const script = { ...goodScript(), caption: `${'a'.repeat(300)}\n\n${'b'.repeat(300)}` };
+    const caption = platformCaption('threads', script);
+    expect(caption.text).toBe(`${'a'.repeat(300)}\n\n#RenunganIslam`);
+    expect(captionProblems('threads', caption)).toEqual([]);
+  });
+
+  it('cuts Threads at a sentence when the first paragraph is already too long', () => {
+    expect(threadsText(`${'Kalimat panjang sekali. '.repeat(30)}`, 100)).toBe('Kalimat panjang sekali. Kalimat panjang sekali. Kalimat panjang sekali. Kalimat panjang sekali.');
+  });
+});
+
+describe('postCaption', () => {
+  it('prefers the caption written for the platform and falls back to the script', () => {
+    const post = { script: goodScript(), captions: { tiktok: { caption: 'Khusus TikTok', hashtags: ['renungan'] } } };
+    expect(postCaption(post, 'tiktok')?.text).toBe('Khusus TikTok\n\n#Renungan');
+    expect(postCaption(post, 'instagram')?.text).toContain('Untuk kamu yang sedang lelah.');
+    expect(postCaption({}, 'instagram')).toBeUndefined();
+  });
 });
 
 describe('captionProblems', () => {
@@ -130,8 +161,8 @@ describe('captionProblems', () => {
   });
 
   it('flags too many hashtags', () => {
-    const text = Array.from({ length: 31 }, (_, i) => `#t${i}`).join(' ');
-    expect(captionProblems('instagram', { text })).toEqual(['Instagram Reels paling banyak 30 hashtag (sekarang 31)']);
+    const text = Array.from({ length: 6 }, (_, i) => `#t${i}`).join(' ');
+    expect(captionProblems('instagram', { text })).toEqual(['Instagram Reels paling banyak 5 hashtag (sekarang 6)']);
   });
 
   it('needs a YouTube title of at most 100 characters', () => {
@@ -146,6 +177,48 @@ describe('estimatedReelSeconds', () => {
   });
 });
 
+describe('hookProblems', () => {
+  const hook = (narration: string, onScreen = 'Capek banget?') => ({ narration, onScreen });
+
+  it('accepts a quick hook whose first sentence gives the feeling and a reason to stay', () => {
+    expect(hookProblems(hook('Kalau kamu capek sama dunia, ayat ini untukmu. Dengar sebentar, ya.'))).toEqual([]);
+  });
+
+  it('flags a first sentence too long to land in three seconds', () => {
+    expect(hookProblems(hook('Kalau hari ini kamu capek sama dunia, masalah datang terus, dan rasanya nggak ada habisnya.'))).toEqual([
+      'Kalimat pertama hook maks 10 kata: sebut perasaannya dan alasan untuk terus menonton',
+    ]);
+  });
+
+  it('flags a hook longer than about eight seconds', () => {
+    expect(hookProblems(hook(`Capek? ${words(16)}.`))).toContain('Hook terlalu panjang (maks 16 kata, ±8 detik)');
+  });
+
+  it('asks for the big title text on screen', () => {
+    expect(hookProblems(hook('Capek banget? Ini untukmu.', ' '))).toEqual(['Hook wajib punya teks layar (judul besar di detik pertama)']);
+  });
+});
+
+describe('firstSentence', () => {
+  it('ends at a full stop, question mark or ellipsis', () => {
+    expect(firstSentence('Capek banget? Ada kisah untukmu.')).toBe('Capek banget?');
+    expect(firstSentence('Kalau kepalamu penuh… dengar ini.')).toBe('Kalau kepalamu penuh…');
+    expect(firstSentence('Tanpa titik')).toBe('Tanpa titik');
+  });
+});
+
+describe('journeyVoiceGender', () => {
+  it("keeps the woman's voice for a post written before voices could differ", () => {
+    expect(journeyVoiceGender(undefined)).toBe('female');
+    expect(journeyVoiceGender({})).toBe('female');
+  });
+
+  it('uses the voice the post chose', () => {
+    expect(journeyVoiceGender({ voice: 'male' })).toBe('male');
+    expect(JOURNEY_VOICES.male.name).not.toBe(JOURNEY_VOICES.female.name);
+  });
+});
+
 describe('journeyScriptProblems', () => {
   it('accepts a script that follows the format', () => {
     expect(journeyScriptProblems(goodScript())).toEqual([]);
@@ -156,7 +229,7 @@ describe('journeyScriptProblems', () => {
     script.beats = [...script.beats].reverse();
     const problems = journeyScriptProblems(script);
     expect(problems).toContain('Beat pertama harus hook');
-    expect(problems).toContain('Beat terakhir harus ajakan (simpan / kirim ke orang yang butuh)');
+    expect(problems).toContain('Beat terakhir harus ajakan singkat untuk bertawakal / berserah kepada Allah');
   });
 
   it('flags narration too short or too long for the reel', () => {
@@ -239,6 +312,15 @@ describe('subtitlePhrases', () => {
     expect(phrases[0].start).toBe(0);
   });
 
+  it('times each word to the pause inside a joined line and to the breath before the voice', () => {
+    // "Sakitnya beda," then a pause, then "ya."; the voice starts after 0.3 s of breath
+    const [line] = subtitlePhrases('Sakitnya beda, ya.', [{ start: 0, end: 0.3 }, { start: 1.6, end: 2.3 }], 3.4);
+    expect(line.text).toBe('Sakitnya beda, ya.');
+    expect(line.start).toBe(0);
+    expect(line.words?.[0]).toBeCloseTo(0.3);
+    expect(line.words?.[2]).toBeCloseTo(2.3);
+  });
+
   it('joins a short last line to the line before it', () => {
     const phrases = subtitlePhrases('Pilih satu langkah kecil hari ini, cukup.', [], 4);
     expect(phrases.map((p) => p.text)).toEqual(['Pilih satu langkah kecil hari ini, cukup.']);
@@ -248,7 +330,11 @@ describe('subtitlePhrases', () => {
     const narration = `${words(15)}.`;
     const phrases = subtitlePhrases(narration, [], 7.5);
     expect(phrases.map((p) => p.text.split(' ').length)).toEqual([8, 7]);
-    expect(phrases[1].start).toBeCloseTo(4);
+    // the second part starts with its first word; the full stop after the last word takes time too, so before 4 s
+    expect(phrases[1].start).toBe(phrases[1].words?.[0]);
+    expect(phrases[1].start).toBeCloseTo(phrases[0].end);
+    expect(phrases[1].start).toBeGreaterThan(3);
+    expect(phrases[1].start).toBeLessThan(4);
     expect(phrases[1].end).toBeCloseTo(7.5);
   });
 });
@@ -296,10 +382,14 @@ describe('board helpers', () => {
     expect(journeyWaitingForOwner(posts)).toBe(4);
   });
 
-  it('is posted only once every platform has it', () => {
+  it('is posted only once the reel is on its 4 platforms and the carousel on all 5', () => {
     const at = { at: '2026-12-16T10:00:00Z' };
-    expect(statusAfterPosting({ instagram: at })).toBe('ready');
-    expect(statusAfterPosting({ instagram: at, tiktok: at, youtube: at, facebook: at })).toBe('posted');
+    const reels = { instagram: at, tiktok: at, youtube: at, facebook: at };
+    const carousels = { instagram: at, facebook: at, tiktok: at, threads: at, youtube: at };
+    expect(statusAfterPosting({ instagram: at }, undefined)).toBe('ready');
+    expect(statusAfterPosting(reels, undefined)).toBe('ready');
+    expect(statusAfterPosting(reels, { ...carousels, threads: undefined })).toBe('ready');
+    expect(statusAfterPosting(reels, carousels)).toBe('posted');
   });
 
   it('makes an id from the theme and the time', () => {
@@ -351,5 +441,111 @@ describe('journey store', () => {
 
   it('refuses to update a post that does not exist', () => {
     expect(() => store.updateJourneyPost('journey-none', () => undefined)).toThrow('tidak ditemukan');
+  });
+});
+
+describe('journeySocialLines', () => {
+  it('puts platforms with the same account name on one line, in order', () => {
+    expect(journey.journeySocialLines()).toEqual([
+      { platforms: 'Instagram · TikTok · Threads', name: '@tasnie.journey' },
+      { platforms: 'Facebook · YouTube', name: 'Tasnie Journey' },
+    ]);
+  });
+
+  it('keeps a platform with its own name on its own line', () => {
+    expect(journey.journeySocialLines([{ platform: 'Instagram', name: '@a' }, { platform: 'TikTok', name: '@b' }])).toHaveLength(2);
+  });
+});
+
+describe('allahPronounPlaces', () => {
+  const script = (narration: string, caption = 'Untuk kamu.') => ({
+    beats: [{ kind: 'hook' as const, narration, onScreen: 'Tenang' }],
+    slides: [{ kind: 'cover' as const, body: 'Kalau kamu lelah' }],
+    caption,
+  });
+
+  it('finds where Allah is called "Dia"', () => {
+    expect(allahPronounPlaces(script('Dia tidak pernah lupa doamu.', 'Karena Dia yang paling tahu.'))).toEqual(['narasi beat 1', 'caption']);
+  });
+
+  it('accepts Allah by name, the lowercase "dia" for people and words containing "dia"', () => {
+    expect(allahPronounPlaces(script('Allah tidak pernah lupa doamu. Temanmu, dia juga lelah. Dunia ini sementara, ada di Media.'))).toEqual([]);
+  });
+
+  it('is reported as a script problem', () => {
+    expect(journeyScriptProblems({ ...goodScript(), caption: 'Dia mendengar.' })).toContain('Sebut "Allah", jangan "Dia", di caption');
+  });
+});
+
+describe('spokenReferenceBeats', () => {
+  it('finds beats that read a tafsir, narrator or reference number aloud', () => {
+    const beats = [
+      { narration: 'Dalam tafsir Ibnu Katsir disebutkan, pemuka Quraisy menawarkan gantian menyembah.' },
+      { narration: 'Para pemimpin Quraisy pernah menawar ke Nabi: bagaimana kalau gantian?' },
+      { narration: 'Allah kabulkan. Diriwayatkan oleh Imam Tirmidzi.' },
+      { narration: 'Seperti dalam QS. Al-Kafirun ayat 6.' },
+    ];
+    expect(journey.spokenReferenceBeats(beats)).toEqual([1, 3, 4]);
+  });
+
+  it('lets the story be told when the reference stays on screen', () => {
+    expect(journey.spokenReferenceBeats([{ narration: 'Rasulullah bersabda, tidak ada doa yang sia-sia.' }])).toEqual([]);
+  });
+});
+
+describe('postsToRetryAfterLimit', () => {
+  const limit = "Render gagal: You've hit your session limit · resets 6:10pm (Asia/Jakarta)";
+  const post = (id: string, status: JourneyPost['status'], note: string, updated: string) => ({ id, status, note, updated });
+
+  it('picks failed posts stopped by the usage limit at least 30 minutes ago', () => {
+    const posts = [
+      post('a', 'failed', limit, '2026-12-18T08:00:00Z'),
+      post('b', 'failed', limit, '2026-12-18T08:50:00Z'),
+      post('c', 'failed', 'Render gagal: ffmpeg crashed', '2026-12-18T08:00:00Z'),
+      post('d', 'needs_review', limit, '2026-12-18T08:00:00Z'),
+    ];
+    expect(journey.postsToRetryAfterLimit(posts, '2026-12-18T09:00:00Z')).toEqual(['a']);
+  });
+});
+
+describe('nextJourneyVoice', () => {
+  const post = (id: string, created: string, voice?: 'female' | 'male') => ({ id, created, script: { voice } as never });
+
+  it('takes turns with the latest written script, a man after a woman and back', () => {
+    expect(journey.nextJourneyVoice([post('a', '2026-12-01', 'male'), post('b', '2026-12-02', 'female')])).toBe('male');
+    expect(journey.nextJourneyVoice([post('a', '2026-12-01', 'female'), post('b', '2026-12-02', 'male')])).toBe('female');
+  });
+
+  it('starts with a woman, reads an older script without a voice as a woman, and skips the post being written', () => {
+    expect(journey.nextJourneyVoice([])).toBe('female');
+    expect(journey.nextJourneyVoice([post('a', '2026-12-01')])).toBe('male');
+    expect(journey.nextJourneyVoice([post('a', '2026-12-01', 'female'), post('b', '2026-12-02', 'female')], 'b')).toBe('male');
+  });
+});
+
+describe('journeyScriptProblems on dalil', () => {
+  it('accepts the sample script, which rests on a verse', () => {
+    expect(journey.journeyScriptProblems(goodScript()).filter((p) => /Qur'an|Hadits/.test(p))).toEqual([]);
+  });
+
+  it('asks for a Quran verse and a graded hadith', () => {
+    const base = goodScript();
+    const hadith = 'HR. Abu Dawud no. 5090';
+    const script = { ...base, beats: base.beats.map((b) => ({ ...b, source: b.source && hadith })), evidences: [{ text: 'doa', source: hadith }] };
+    const problems = journey.journeyScriptProblems(script);
+    expect(problems.some((p) => p.includes("ayat Al-Qur'an"))).toBe(true);
+    expect(problems.some((p) => p.includes('HR. Abu Dawud no. 5090'))).toBe(true);
+  });
+});
+
+describe('statusAfterRender', () => {
+  it('sends a fresh render to the owner to watch, or marks it failed', () => {
+    expect(journey.statusAfterRender('rendering', false, true)).toBe('needs_review');
+    expect(journey.statusAfterRender('voicing', false, false)).toBe('failed');
+  });
+
+  it('keeps an approved post ready when it is drawn again, even if the render fails', () => {
+    expect(journey.statusAfterRender('ready', true, true)).toBe('ready');
+    expect(journey.statusAfterRender('ready', true, false)).toBe('ready');
   });
 });

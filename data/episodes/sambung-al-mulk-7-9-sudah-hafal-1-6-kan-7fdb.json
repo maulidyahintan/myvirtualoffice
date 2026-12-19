@@ -1,0 +1,37 @@
+{
+  "id": "sambung-al-mulk-7-9-sudah-hafal-1-6-kan-7fdb",
+  "created": "2026-12-19T00:54:12.368Z",
+  "modified": "2026-12-19T00:54:12.368Z",
+  "status": "idea",
+  "idea": {
+    "title": "Sambung Al-Mulk 7–9! Sudah Hafal 1–6, Kan?",
+    "series": "hafalan",
+    "age": "7-10",
+    "moralMessage": "Menghafal sedikit demi sedikit tapi rutin. Al-Mulk adalah surat yang dijanjikan memberi syafaat bagi pembacanya.",
+    "format": "short",
+    "reason": "Melanjutkan seri bertahap Al-Mulk (1–3 dan 4–6 sudah terjadwal), sesuai pedoman: hafalan menang kalau ada tantangan dan kemajuan. Data retensi: Shorts hafalan yang dibuka dengan basmalah kehilangan 28–30% di adegan 1, jadi pembukanya teks tantangan. Ali 'Imran 133 tanpa hook kehilangan 94%.",
+    "references": [
+      "Keutamaan Surat Al-Mulk: HR. at-Tirmidzi no. 2891, Abu Dawud no. 1400 (hasan), 'Ada satu surat dalam Al-Qur'an berisi tiga puluh ayat yang memberi syafaat bagi pembacanya hingga ia diampuni, yaitu Tabarakalladzi biyadihil mulk'",
+      "Episode kita: Hafalan Surat Al-Mulk (ayat 1–3) dan (ayat 4–6)",
+      "retensi_per_adegan: Hafalan Al-Falaq & Quraisy, adegan Basmalah ditinggalkan 28–30%"
+    ],
+    "type": "memorization",
+    "hook": "Sambung Al-Mulk 7–9! Sudah hafal 1–6, kan?",
+    "memorization": {
+      "surah": 67,
+      "surahName": "Al-Mulk",
+      "verseFrom": 7,
+      "verseTo": 9,
+      "repetitions": 2,
+      "basmalah": false
+    }
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-12-19T00:54:12.368Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    }
+  ]
+}

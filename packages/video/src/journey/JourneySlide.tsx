@@ -4,6 +4,7 @@ import type { JourneySlide as Slide } from '@kantor/shared/journey';
 import { arabicFont } from '../theme';
 import { JourneySky } from './JourneySky';
 import { journeyColors, journeySans, journeySerif, journeyTextShadow } from './journeyTheme';
+import { JourneySocials } from './JourneySocials';
 
 export const JOURNEY_SLIDE_SIZE = { width: 1080, height: 1350 } as const;
 
@@ -20,15 +21,16 @@ const SIDE_MARGIN_PX = 100;
 /** Each slide shows the sky a little further towards dawn, so swiping feels like moving forward. */
 const SKY_FRAMES_PER_SLIDE = 120;
 const SKY_TOTAL_FRAMES = 1200;
+const SLIDE_SOCIALS_SCALE = 0.85;
 
-const BODY_SIZE: Record<Slide['kind'], number> = { cover: 78, body: 52, verse: 46, cta: 58 };
+const BODY_SIZE: Record<Slide['kind'], number> = { cover: 64, body: 42, verse: 38, cta: 46 };
 
 /** One 4:5 carousel slide of a tasnie.journey post, in the same look as its reel. */
 export const JourneySlide: React.FC<JourneySlideProps> = ({ slide, position, total, handle }) => (
   <AbsoluteFill>
     <JourneySky frame={(position - 1) * SKY_FRAMES_PER_SLIDE} durationInFrames={SKY_TOTAL_FRAMES} width={JOURNEY_SLIDE_SIZE.width} height={JOURNEY_SLIDE_SIZE.height} />
     <AbsoluteFill style={{ justifyContent: 'center', alignItems: 'center', padding: `0 ${SIDE_MARGIN_PX}px`, textAlign: 'center', color: journeyColors.cream, textShadow: journeyTextShadow, gap: 40 }}>
-      {slide.title ? <div style={{ fontFamily: journeySans, fontWeight: 700, fontSize: 34, letterSpacing: 3, color: journeyColors.gold, textTransform: 'uppercase' }}>{slide.title}</div> : null}
+      {slide.title ? <div style={{ fontFamily: journeySans, fontWeight: 700, fontSize: 28, letterSpacing: 3, color: journeyColors.gold, textTransform: 'uppercase' }}>{slide.title}</div> : null}
       {slide.arabic ? (
         <div dir="rtl" style={{ fontFamily: arabicFont, fontSize: 58, lineHeight: 1.9 }}>
           {slide.arabic}
@@ -47,8 +49,9 @@ export const JourneySlide: React.FC<JourneySlideProps> = ({ slide, position, tot
         {slide.body}
       </div>
       {slide.source ? <div style={{ fontFamily: journeySans, fontWeight: 700, fontSize: 30, color: journeyColors.gold }}>{slide.source}</div> : null}
+      {slide.kind === 'cta' ? <JourneySocials scale={SLIDE_SOCIALS_SCALE} /> : null}
     </AbsoluteFill>
-    <div style={{ position: 'absolute', bottom: 64, left: SIDE_MARGIN_PX, right: SIDE_MARGIN_PX, display: 'flex', justifyContent: 'space-between', fontFamily: journeySans, fontWeight: 500, fontSize: 28, color: journeyColors.muted }}>
+    <div style={{ position: 'absolute', bottom: 64, left: SIDE_MARGIN_PX, right: SIDE_MARGIN_PX, display: 'flex', justifyContent: 'space-between', fontFamily: journeySans, fontWeight: 500, fontSize: 24, color: journeyColors.muted }}>
       <span>{handle}</span>
       <span>{slide.kind === 'cover' ? 'geser →' : `${position}/${total}`}</span>
     </div>

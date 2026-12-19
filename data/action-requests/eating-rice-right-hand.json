@@ -1,0 +1,16 @@
+{
+  "name": "eating-rice-right-hand",
+  "description": "Mamas duduk di depan piring nasi, menyendok nasi dengan sendok di tangan kanan lalu memasukkannya ke mulut pelan-pelan, mengunyah dengan senang, berulang; tangan kiri diam di meja.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "ups-mamas-lupa-bismillah-makannya-sudah--fe19",
+      "scene": 4
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-19T09:16:36.557Z",
+  "updated": "2026-12-19T09:16:36.557Z"
+}

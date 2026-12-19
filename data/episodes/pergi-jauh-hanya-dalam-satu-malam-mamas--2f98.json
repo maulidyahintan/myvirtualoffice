@@ -1,0 +1,201 @@
+{
+  "id": "pergi-jauh-hanya-dalam-satu-malam-mamas--2f98",
+  "created": "2026-12-17T00:26:08.540Z",
+  "modified": "2026-12-18T06:57:53.265Z",
+  "status": "needs_script_approval",
+  "idea": {
+    "title": "Pergi Jauh Hanya dalam Satu Malam? Mamas Penasaran Kisah Isra Mi'raj",
+    "series": "kisah-sebelum-tidur",
+    "age": "4-6",
+    "moralMessage": "Tidak ada yang sulit bagi Allah. 'Subhanallah' artinya Mahasuci Allah. Kita mengucapkannya saat takjub pada kuasa Allah, dan kita menjaga shalat yang menjadi hadiah dari malam Isra Mi'raj.",
+    "format": "standard",
+    "reason": "Momen Isra Mi'raj jatuh pada 5 Jan 2027 (libur nasional), dan pencarian ramai sejak akhir Desember: lagu 'Di Suatu Malam di Bulan Rajab' 4,8rb/hari, Kabi 9 menit 1,2rb/hari. Celahnya: belum ada versi tenang pengantar tidur dengan satu misteri kecil ('bagaimana bisa sejauh itu dalam satu malam?') yang dijawab di akhir lewat QS Al-Isra 1. Video dibuka langsung dengan pertanyaan Mamas di night-sky, tanpa salam, karena salam pembuka membuat 36–62% penonton pergi. Rasulullah ﷺ tidak digambarkan. Kisah dituturkan narator, visualnya cukup langit malam, gurun, dan masjid. Video ini dipasangkan dengan Shorts Hafalan Al-Isra 1 yang sedang diproduksi.",
+    "references": [
+      "QS. Al-Isra': 1",
+      "HR. Bukhari no. 349 & Muslim no. 162 (kewajiban shalat pada malam Mi'raj)",
+      "https://www.youtube.com/watch?v=rl0bD8hcUkI (Kabi: Isra Miraj, 9,4 menit, 1.268 views/hari)",
+      "https://www.youtube.com/watch?v=cA52zRaADTo (Lagu Di Suatu Malam di Bulan Rajab, 4.785 views/hari)",
+      "https://nasional.kompas.com/read/2026/09/15/14232211/ini-daftar-lengkap-hari-libur-nasional-2027-beserta-jadwal-cuti-bersama"
+    ]
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-12-17T00:26:08.540Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-18T06:55:26.414Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-18T06:55:30.120Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-18T06:57:03.177Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T06:57:03.797Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-18T06:57:52.702Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-18T06:57:53.265Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    }
+  ],
+  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "script": {
+    "title": "Pergi Jauh Hanya dalam Satu Malam? Mamas Penasaran Kisah Isra Mi'raj",
+    "summary": "Malam sebelum tidur, Mamas penasaran: kata Ali, Nabi Muhammad ﷺ pergi sangat jauh hanya dalam satu malam. Mamas mencoba melompat ke bintang dari atas kasur. Mochi ikut melompat lalu jatuh bersama bantal. Ibu kemudian menuturkan kisah Isra Mi'raj dan hadiah shalat lima waktu (HR. Bukhari no. 349). Rahasia \"bagaimana bisa sejauh itu?\" baru terjawab di akhir lewat QS. Al-Isra: 1, yaitu Allah yang memperjalankan Nabi. Tidak ada yang sulit bagi Allah. Mamas belajar mengucapkan \"Subhanallah\" saat takjub dan berniat menjaga shalat.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ibu, bisa tidak orang pergi jauh sekali, lalu pulang lagi, hanya dalam satu malam? Bagaimana caranya, ya?",
+        "visualDirection": "night-sky: langit malam penuh bintang dilihat dari jendela kamar, Mamas menunjuk ke atas dengan penasaran."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Malam itu Mamas belum mau tidur. Tadi siang, Ali bercerita di sekolah. Sebentar lagi libur Isra Mi'raj. Katanya, Nabi Muhammad pergi jauh sekali hanya dalam satu malam. Mamas jadi penasaran. Kok bisa, ya?",
+        "visualDirection": "bedroom-night: Mamas duduk di kasur memeluk lutut, Mochi bergelung di ujung kasur, lampu tidur temaram."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ibu, mungkin Mamas juga bisa! Mamas lompat yang tinggi, sampai ke bintang! Satu, dua, tiga... hup!",
+        "visualDirection": "bedroom-night: Mamas berdiri di atas kasur, bersiap melompat sambil merentangkan tangan ke arah jendela berbintang."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas melompat di atas kasur. Mochi ikut melompat, lebih tinggi lagi! Bruk! Mochi mendarat di tumpukan bantal, lalu meluncur jatuh bersama bantalnya. Mochi duduk, menjilat kakinya, pura-pura tidak terjadi apa-apa. Mamas tertawa, lalu cemberut. 'Yah, bintangnya masih jauh, Bu.'",
+        "visualDirection": "bedroom-night: Mochi tergelincir pelan dari tumpukan bantal ke lantai, lalu duduk santai menjilat kaki; Mamas tertawa lalu menunduk lesu."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Hihi, Mamas dan Mochi memang tidak bisa terbang ke bintang, Mas. Yuk, berbaring dulu. Ibu ceritakan kisah Isra Mi'raj, ya.",
+        "visualDirection": "bedroom-night: Ibu duduk di tepi kasur merapikan selimut, Mamas berbaring, Mochi naik kembali ke kasur."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Dahulu, di kota Makkah, ada Nabi kita, Nabi Muhammad shallallahu 'alaihi wa sallam. Pada suatu malam, Nabi diperjalankan dari Masjidil Haram di Makkah, ke Masjidil Aqsa di Palestina. Perjalanan malam ini disebut Isra.",
+        "visualDirection": "desert: gurun yang tenang di bawah langit malam berbintang, seberkas cahaya lembut melintas di cakrawala, tanpa sosok manusia."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Jaraknya jauh sekali. Dulu, orang naik unta perlu berminggu-minggu untuk sampai ke sana. Lalu dari sana, Nabi naik ke langit yang tinggi, lebih tinggi dari semua bintang. Perjalanan naik ini disebut Mi'raj.",
+        "visualDirection": "night-sky: cahaya lembut naik perlahan menembus langit berbintang yang luas dan tenang, tanpa sosok apa pun."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Di sana, Allah memberi hadiah istimewa untuk kita semua, Mas. Hadiahnya adalah shalat lima waktu. Dalam hadits riwayat Bukhari, Allah berfirman, artinya: 'Shalat itu lima, dan pahalanya lima puluh.'",
+        "visualDirection": "mosque: masjid yang tenang di malam hari dengan cahaya hangat dari dalam, teks hadits Arab tampil lembut di layar."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Wah, hadiahnya shalat! Shalat lima kali, tapi pahalanya seperti lima puluh! Tapi Bu, Mamas masih bingung. Naik unta saja berminggu-minggu. Kok Nabi bisa pergi dan pulang dalam satu malam?",
+        "visualDirection": "bedroom-night: Mamas duduk lagi di kasur sambil menghitung jari, lalu menggaruk peci birunya dengan bingung."
+      },
+      {
+        "type": "question",
+        "speaker": "narrator",
+        "narration": "Adik-adik, menurut kalian, siapa yang membuat perjalanan sejauh itu bisa terjadi dalam satu malam? Coba tebak dalam hati, ya... Sudah? Kita dengar jawaban Ibu.",
+        "visualDirection": "night-sky: langit berbintang dengan tanda tanya kecil bercahaya lembut, jeda tenang untuk berpikir."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Jawabannya ada di Al-Qur'an, Mas. Di surat Al-Isra, ayat pertama. Mamas sudah belajar ayatnya bersama Ibu, kan? Yuk, Mamas yang baca.",
+        "visualDirection": "bedroom-night: Ibu membuka mushaf kecil, Mamas mendekat bersandar pada Ibu, Mochi menyimak di pangkuan Mamas."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Subhaanalladzii asraa bi'abdihii lailam minal masjidil haraami ilal masjidil aqshalladzii baaraknaa haulahuu linuriyahuu min aayaatinaa, innahuu huwas samii'ul bashiir.",
+        "visualDirection": "bedroom-night: tulisan Arab QS. Al-Isra ayat 1 tampil lembut di layar, Mamas membaca dari mushaf bersama Ibu."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya: 'Mahasuci Allah, yang telah memperjalankan hamba-Nya pada malam hari, dari Masjidil Haram ke Masjidil Aqsa.' Lihat, Mas. Yang memperjalankan Nabi adalah Allah. Tidak ada yang sulit bagi Allah. Allah yang menciptakan bintang, langit, dan jalan sejauh apa pun.",
+        "visualDirection": "night-sky: langit malam luas penuh bintang, cahaya lembut berkilau, terjemahan ayat tampil di layar."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Kalau kita takjub pada kuasa Allah, kita ucapkan Subhanallah. Artinya, Mahasuci Allah. Kata itu juga ada di awal ayat tadi. Yuk, adik-adik, ikut ucapkan bersama Mamas!",
+        "visualDirection": "bedroom-night: Ibu tersenyum mengajak, Mamas mengangkat kedua tangan dengan takjub menghadap jendela berbintang."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Subhaanallaah!",
+        "visualDirection": "bedroom-night: Mamas mengucap dengan gembira, tulisan سُبْحَانَ اللّٰهِ tampil lembut di layar, beri jeda agar penonton ikut."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Oh, jadi itu jawabannya, Bu! Allah yang memperjalankan Nabi. Mamas mau jaga hadiah dari Allah, besok shalat Subuh bersama Ibu, ya! Eh, lihat, Bu, Mochi sudah tidur duluan di bantal Mamas!",
+        "visualDirection": "bedroom-night: Mamas berbaring di bawah selimut, Mochi meringkuk nyenyak di atas bantal Mamas, Ibu meredupkan lampu, bintang berkelip di jendela."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "سُبْحَٰنَ ٱلَّذِىٓ أَسْرَىٰ بِعَبْدِهِۦ لَيْلًا مِّنَ ٱلْمَسْجِدِ ٱلْحَرَامِ إِلَى ٱلْمَسْجِدِ ٱلْأَقْصَا ٱلَّذِى بَٰرَكْنَا حَوْلَهُۥ لِنُرِيَهُۥ مِنْ ءَايَٰتِنَآ ۚ إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلْبَصِيرُ",
+        "latin": "Subhaanalladzii asraa bi'abdihii lailam minal masjidil haraami ilal masjidil aqshalladzii baaraknaa haulahuu linuriyahuu min aayaatinaa, innahuu huwas samii'ul bashiir.",
+        "translation": "Mahasuci Allah, yang telah memperjalankan hamba-Nya (Muhammad) pada malam hari dari Masjidil Haram ke Masjidil Aqsa yang telah Kami berkahi sekelilingnya, agar Kami perlihatkan kepadanya sebagian tanda-tanda kebesaran Kami. Sesungguhnya Dia Maha Mendengar, Maha Melihat.",
+        "source": "QS. Al-Isra' [17]: 1"
+      },
+      {
+        "type": "hadits",
+        "arabicText": "هِيَ خَمْسٌ وَهِيَ خَمْسُونَ، لاَ يُبَدَّلُ الْقَوْلُ لَدَىَّ",
+        "latin": "",
+        "translation": "(Allah berfirman:) Shalat itu lima, dan (pahalanya) lima puluh. Keputusan di sisi-Ku tidak berubah.",
+        "source": "HR. Bukhari no. 349 (kisah kewajiban shalat pada malam Mi'raj; lihat juga HR. Muslim no. 162)"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "LOLOS. Panjangnya 409 kata, jadi masih dalam batas 350–560. Tempo ceritanya pas dan tidak ada scene yang bertele-tele. Pembukanya langsung berupa pertanyaan Mamas, tanpa salam. Pertanyaan 'bagaimana bisa sejauh itu?' baru terjawab di akhir lewat QS. Al-Isra: 1. Perasaan Mamas jelas dan berubah: penasaran, cemberut, bingung, lalu paham dan bertekad shalat. Momen lucu Mochi ada di scene 4 dan 16. Ada juga ajakan ke penonton untuk ikut mengucapkan Subhanallah (scene 14–15).",
+      "Syariat sudah aman. Nabi tidak divisualkan, hanya digambarkan sebagai cahaya, gurun, dan langit. Ayat dibaca Mamas di scene sendiri (scene 12, pembicara: mamas). Lafaz hadits tidak dibacakan, hanya artinya (scene 8). Dzikir 'Subhaanallaah' juga sudah di scene sendiri (scene 15).",
+      "Saran keamanan (sangat dianjurkan, bukan alasan revisi): di scene 3–4 Mamas melompat di atas kasur. Adegan ini mudah ditiru anak 4 tahun. Di scene 5, tambahkan satu kalimat lembut dari Ibu, misalnya: 'Lompat di kasur bisa jatuh, Mas. Nanti sakit.' Dengan begitu perilakunya punya penyelesaian yang jelas.",
+      "Scene 4: kalimat Mamas 'Yah, bintangnya masih jauh, Bu.' sekarang dibacakan narator. Lebih baik dipindah ke scene tersendiri dengan speaker: mamas supaya suaranya tidak janggal.",
+      "Scene 1: latarnya 'night-sky', tetapi visualDirection menggambarkan Mamas di kamar menunjuk ke jendela. Supaya konsisten, ganti latar ke 'bedroom-night' dengan jendela berbintang.",
+      "Beberapa kalimat lebih dari 12 kata. Di scene 6, 'Pada suatu malam, Nabi diperjalankan dari Masjidil Haram di Makkah, ke Masjidil Aqsa di Palestina.' bisa dipecah jadi 'Pada suatu malam, Nabi diperjalankan Allah. Dari Masjidil Haram di Makkah, ke Masjidil Aqsa di Palestina.' Di scene 10, pecah jadi 'Adik-adik, perjalanan itu jauh sekali. Siapa yang membuatnya bisa terjadi dalam satu malam?'",
+      "Opsional untuk scene 2: penyebutan pertama 'Nabi Muhammad' bisa diberi 'shallallahu 'alaihi wa sallam', atau cukup biarkan di scene 6 seperti sekarang.",
+      "Di visual scene 6–7 ('cahaya melintas/naik'), tegaskan ke ilustrator: tidak boleh ada siluet manusia, hewan tunggangan (Buraq), atau sosok bersayap. Cukup berkas cahaya abstrak."
+    ],
+    "humanCheck": [
+      "DALIL 1 – Ayat QS. Al-Isra' [17]: 1. Cocokkan teks Arab di evidence dengan mushaf. Cek latin yang dibaca Mamas di scene 12: 'Subhaanalladzii asraa bi'abdihii lailam minal masjidil haraami ilal masjidil aqshalladzii baaraknaa haulahuu linuriyahuu min aayaatinaa, innahuu huwas samii'ul bashiir.' Cek juga terjemahan potongan di scene 13: 'Mahasuci Allah, yang telah memperjalankan hamba-Nya pada malam hari, dari Masjidil Haram ke Masjidil Aqsa.'",
+      "DALIL 2 – Hadits HR. Bukhari no. 349 (Kitab ash-Shalat, hadits Anas dari Abu Dzar tentang Mi'raj). Pastikan nomornya benar dan lafaz 'هِيَ خَمْسٌ وَهِيَ خَمْسُونَ، لاَ يُبَدَّلُ الْقَوْلُ لَدَىَّ' memang ada di riwayat itu.",
+      "Rujukan tambahan 'HR. Muslim no. 162': cek apakah lafaz 'hiya khamsun wa hiya khamsuun' ada di no. 162 (riwayat Anas) atau di no. 163 (riwayat Abu Dzar). Sesuaikan nomornya, atau hapus rujukan Muslim kalau ragu.",
+      "Terjemah hadits di scene 8: 'Shalat itu lima, dan pahalanya lima puluh.' Kata 'pahalanya' adalah tafsiran makna (lafaz aslinya 'lima dan ia lima puluh'). Pastikan pemilik channel nyaman dengan penyederhanaan ini.",
+      "Fakta sejarah di scene 7: perjalanan Makkah–Baitul Maqdis dengan unta butuh 'berminggu-minggu'. Riwayat sirah menyebut kafilah Quraisy menempuhnya sekitar sebulan. Fakta ini wajar, tetapi perlu dikonfirmasi.",
+      "Scene 14: anjuran mengucap 'Subhanallah' saat takjub. Ini praktik yang dikenal dari sunnah, misalnya Nabi ﷺ mengucap Subhanallah saat heran (HR. Bukhari no. 283). Naskah tidak mengklaim keutamaan khusus, tetapi tetap perlu dicek.",
+      "Pastikan tidak ada visual (termasuk di thumbnail) yang menyiratkan sosok Nabi, Jibril, atau Buraq."
+    ]
+  }
+}

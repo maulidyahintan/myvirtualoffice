@@ -1,8 +1,8 @@
 {
   "id": "hafalan-qs-al-isra-ayat-1-perjalanan-sem-9688",
   "created": "2026-12-10T04:55:52.466Z",
-  "modified": "2026-12-12T01:39:14.250Z",
-  "status": "needs_audio",
+  "modified": "2026-12-18T07:25:03.707Z",
+  "status": "scheduled",
   "idea": {
     "title": "Hafalan QS Al-Isra Ayat 1: Perjalanan Semalam Rasulullah ﷺ | Menyambut Isra Mi'raj",
     "series": "hafalan",
@@ -17,15 +17,15 @@
       "https://www.youtube.com/watch?v=rl0bD8hcUkI (Kabi Isra Miraj, 9,4 menit, 1.278 views/hari)"
     ],
     "type": "memorization",
-    "hook": "Ayat ini menceritakan perjalanan Rasulullah ﷺ dalam satu malam.",
     "memorization": {
       "surah": 17,
       "surahName": "Al-Isra",
       "verseFrom": 1,
       "verseTo": 1,
       "repetitions": 2,
-      "basmalah": true
-    }
+      "basmalah": false
+    },
+    "hook": "Ayat ini menceritakan perjalanan Rasulullah ﷺ dalam satu malam."
   },
   "revisionCount": 0,
   "log": [
@@ -73,23 +73,93 @@
       "time": "2026-12-12T01:39:14.250Z",
       "by": "orchestrator",
       "message": "Siap direkam: baca surat dengan tiap ayat diulang 2x, jeda ±1 detik antar bacaan"
+    },
+    {
+      "time": "2026-12-18T06:42:21.375630Z",
+      "by": "pemilik",
+      "message": "Adegan 1 (Basmalah) dihapus; video langsung mulai dari ayat 1"
+    },
+    {
+      "time": "2026-12-18T06:43:08.298Z",
+      "by": "pemilik",
+      "message": "Bagian 1 rekaman diupload (0.2 MB), total 1 bagian"
+    },
+    {
+      "time": "2026-12-18T06:43:17.158Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-18T06:44:52.802Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-18T07:15:21.900966Z",
+      "by": "pemilik",
+      "message": "Teks hook besar di awal dihilangkan; tampilan seperti hafalan biasa"
+    },
+    {
+      "time": "2026-12-18T07:15:26.502Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-18T07:15:42.588Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-18T07:18:42.240587Z",
+      "by": "pemilik",
+      "message": "Teks hook dikembalikan; sorotan kata berjalan dimatikan karena tidak pas dengan suara"
+    },
+    {
+      "time": "2026-12-18T07:18:56.765Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-18T07:19:13.695Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-18T07:24:56.988Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-19 18:30"
+    },
+    {
+      "time": "2026-12-18T07:24:57.681Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-18T07:25:02.972Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Hafalan Shorts\""
+    },
+    {
+      "time": "2026-12-18T07:25:02.973Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-19T11:30:00.000Z"
+    },
+    {
+      "time": "2026-12-18T07:25:02.974Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-12-18T07:25:03.707Z",
+      "by": "channel-manager",
+      "message": "Gagal mengirim ke Facebook: Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
     }
   ],
-  "statusNote": "Siap direkam: baca surat dengan tiap ayat diulang 2x, jeda ±1 detik antar bacaan",
+  "statusNote": "Terjadwal tayang 2026-12-19T11:30:00.000Z",
   "memorization": {
     "surahName": "Al-Isra'",
     "surahMeaning": "Memperjalankan Malam Hari",
     "verses": [
-      {
-        "number": 0,
-        "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
-        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
-        "meaning": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang.",
-        "background": "night-sky",
-        "moods": [
-          "stars"
-        ]
-      },
       {
         "number": 1,
         "arabic": "سُبْحٰنَ الَّذِيْٓ اَسْرٰى بِعَبْدِهٖ لَيْلًا مِّنَ الْمَسْجِدِ الْحَرَامِ اِلَى الْمَسْجِدِ الْاَقْصَا الَّذِيْ بٰرَكْنَا حَوْلَهٗ لِنُرِيَهٗ مِنْ اٰيٰتِنَاۗ اِنَّهٗ هُوَ السَّمِيْعُ الْبَصِيْرُ",
@@ -101,7 +171,12 @@
           "light"
         ]
       }
-    ]
+    ],
+    "segmentStarts": [
+      0,
+      16.958979000000003
+    ],
+    "segmentEffect": "aresample=48000,asetrate=57082,aresample=48000,atempo=0.71476"
   },
   "script": {
     "title": "Hafalan Surat Al-Isra' (ayat 1–1)",
@@ -110,24 +185,11 @@
       {
         "type": "prayer",
         "speaker": "narrator",
-        "narration": "Bismillāhir-raḥmānir-raḥīm(i).",
-        "visualDirection": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang."
-      },
-      {
-        "type": "prayer",
-        "speaker": "narrator",
         "narration": "Subḥānal-lażī asrā bi‘abdihī lailam minal-masjidil ḥarāmi ilal-masjidil-aqṣal-lażī bāraknā ḥaulahū linuriyahū min āyātinā, innahū huwas-samī‘ul-baṣīr(u).",
         "visualDirection": "Maha Suci (Allah) yang telah memperjalankan hamba-Nya (Nabi Muhammad) pada malam hari dari Masjidilharam ke Masjidilaqsa yang telah Kami berkahi sekelilingnya agar Kami perlihatkan kepadanya sebagian tanda-tanda (kebesaran) Kami. Sesungguhnya Dia Maha Mendengar lagi Maha Melihat."
       }
     ],
     "evidences": [
-      {
-        "type": "ayat",
-        "arabicText": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
-        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
-        "translation": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang.",
-        "source": "Basmalah"
-      },
       {
         "type": "ayat",
         "arabicText": "سُبْحٰنَ الَّذِيْٓ اَسْرٰى بِعَبْدِهٖ لَيْلًا مِّنَ الْمَسْجِدِ الْحَرَامِ اِلَى الْمَسْجِدِ الْاَقْصَا الَّذِيْ بٰرَكْنَا حَوْلَهٗ لِنُرِيَهٗ مِنْ اٰيٰتِنَاۗ اِنَّهٗ هُوَ السَّمِيْعُ الْبَصِيْرُ",
@@ -149,19 +211,6 @@
     ]
   },
   "scenes": [
-    {
-      "type": "prayer",
-      "speaker": "narrator",
-      "narration": "Bismillāhir-raḥmānir-raḥīm(i).",
-      "background": "night-sky",
-      "characters": [],
-      "expression": "calm",
-      "prayer": {
-        "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
-        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
-        "meaning": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang."
-      }
-    },
     {
       "type": "prayer",
       "speaker": "narrator",
@@ -191,5 +240,30 @@
       "cerita islami anak"
     ],
     "thumbnailText": "Al-Isra' Ayat 1"
+  },
+  "recordingMode": "sequential",
+  "audioParts": [
+    "audio/hafalan-qs-al-isra-ayat-1-perjalanan-sem-9688-mxsmg7s4-1.mp3"
+  ],
+  "audioFile": "audio/hafalan-qs-al-isra-ayat-1-perjalanan-sem-9688-mxsmg7s4-1.mp3",
+  "render": {
+    "video": "hafalan-qs-al-isra-ayat-1-perjalanan-sem-9688.mp4",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 37.166666666666664
+      }
+    ],
+    "time": "2026-12-18T07:19:13.695Z"
+  },
+  "selectedSchedule": "2026-12-19T11:30:00.000Z",
+  "youtube": {
+    "videoId": "Y7iY8K-6Kd4",
+    "url": "https://www.youtube.com/watch?v=Y7iY8K-6Kd4",
+    "publishTime": "2026-12-19T11:30:00.000Z",
+    "playlist": {
+      "name": "Hafalan Shorts",
+      "id": "PLCRBfD4cosHY"
+    }
   }
 }
