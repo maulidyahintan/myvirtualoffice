@@ -1,0 +1,16 @@
+{
+  "name": "washing-hands",
+  "description": "Mamas berdiri di depan wastafel kecil, membasahi tangan di bawah keran, menggosok telapak dan sela jari sampai berbusa, membilasnya, lalu mengangkat kedua tangan yang bersih ke arah Ibu sambil tersenyum bangga.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "harus-jujur-tidak-boleh-bohong-4601",
+      "scene": 4
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-19T09:17:18.239Z",
+  "updated": "2026-12-19T09:17:18.239Z"
+}

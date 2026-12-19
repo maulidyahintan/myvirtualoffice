@@ -1,7 +1,7 @@
 {
   "id": "ombak-besar-di-pantai-mamas-takut-siapa--67fa",
   "created": "2026-12-19T00:54:12.370Z",
-  "modified": "2026-12-19T06:56:39.527Z",
+  "modified": "2026-12-19T09:17:44.906Z",
   "status": "needs_audio",
   "idea": {
     "title": "Ombak Besar di Pantai! Mamas Takut, Siapa yang Menahan Laut?",
@@ -153,6 +153,76 @@
       "time": "2026-12-19T07:30:00.000Z",
       "by": "pemilik",
       "message": "Rekaman dzikir yang tersimpan di adegan 1 dipindah ke adegan 8 (rekaman adegan 8 sebelumnya hening)"
+    },
+    {
+      "time": "2026-12-19T09:15:23.244Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-19T09:15:26.652Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 14 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-19T09:15:33.286Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/14)"
+    },
+    {
+      "time": "2026-12-19T09:15:45.368Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/14)"
+    },
+    {
+      "time": "2026-12-19T09:15:54.946Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/14)"
+    },
+    {
+      "time": "2026-12-19T09:16:02.710Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (4/14)"
+    },
+    {
+      "time": "2026-12-19T09:16:15.055Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 5 diisi suara AI (5/14)"
+    },
+    {
+      "time": "2026-12-19T09:16:28.764Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 6 diisi suara AI (6/14)"
+    },
+    {
+      "time": "2026-12-19T09:17:06.063Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 7 diisi suara AI (7/14)"
+    },
+    {
+      "time": "2026-12-19T09:17:14.275Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 9 diisi suara AI (8/14)"
+    },
+    {
+      "time": "2026-12-19T09:17:28.253Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 10 diisi suara AI (9/14)"
+    },
+    {
+      "time": "2026-12-19T09:17:39.058Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 11 diisi suara AI (10/14)"
+    },
+    {
+      "time": "2026-12-19T09:17:44.792Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 12 diisi suara AI (11/14)"
+    },
+    {
+      "time": "2026-12-19T09:17:44.906Z",
+      "by": "pengisi-suara",
+      "message": "11 adegan diisi suara AI · berhenti: Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±22 jam 42 menit lagi) · rekam sendiri adegan 13, 15, 16"
     }
   ],
   "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
@@ -889,18 +959,18 @@
     "thumbnailText": "Siapa Menahan Laut?"
   },
   "audioPerScene": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
+    "audio/ombak-besar-di-pantai-mamas-takut-siapa--67fa-adegan-1-ai-mxu7c2sk.wav",
+    "audio/ombak-besar-di-pantai-mamas-takut-siapa--67fa-adegan-2-ai-mxu7cc46.wav",
+    "audio/ombak-besar-di-pantai-mamas-takut-siapa--67fa-adegan-3-ai-mxu7cji7.wav",
+    "audio/ombak-besar-di-pantai-mamas-takut-siapa--67fa-adegan-4-ai-mxu7cphm.wav",
+    "audio/ombak-besar-di-pantai-mamas-takut-siapa--67fa-adegan-5-ai-mxu7cz0i.wav",
+    "audio/ombak-besar-di-pantai-mamas-takut-siapa--67fa-adegan-6-ai-mxu7d9kp.wav",
+    "audio/ombak-besar-di-pantai-mamas-takut-siapa--67fa-adegan-7-ai-mxu7e2do.wav",
     "audio/ombak-besar-di-pantai-mamas-takut-siapa--67fa-adegan-1-mxu2dgf9.webm",
-    null,
-    null,
-    null,
-    null,
+    "audio/ombak-besar-di-pantai-mamas-takut-siapa--67fa-adegan-9-ai-mxu7e8p8.wav",
+    "audio/ombak-besar-di-pantai-mamas-takut-siapa--67fa-adegan-10-ai-mxu7eji2.wav",
+    "audio/ombak-besar-di-pantai-mamas-takut-siapa--67fa-adegan-11-ai-mxu7eru7.wav",
+    "audio/ombak-besar-di-pantai-mamas-takut-siapa--67fa-adegan-12-ai-mxu7ew9h.wav",
     null,
     "audio/ombak-besar-di-pantai-mamas-takut-siapa--67fa-adegan-14-mxu29d28.mp3",
     null,
@@ -924,5 +994,36 @@
     null,
     null
   ],
-  "recordingMode": "per-scene"
+  "recordingMode": "per-scene",
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+  ],
+  "aiVoiceModels": {
+    "audio/ombak-besar-di-pantai-mamas-takut-siapa--67fa-adegan-1-ai-mxu7c2sk.wav": "gemini-3.1-flash-tts-preview",
+    "audio/ombak-besar-di-pantai-mamas-takut-siapa--67fa-adegan-2-ai-mxu7cc46.wav": "gemini-3.1-flash-tts-preview",
+    "audio/ombak-besar-di-pantai-mamas-takut-siapa--67fa-adegan-3-ai-mxu7cji7.wav": "gemini-3.1-flash-tts-preview",
+    "audio/ombak-besar-di-pantai-mamas-takut-siapa--67fa-adegan-4-ai-mxu7cphm.wav": "gemini-3.1-flash-tts-preview",
+    "audio/ombak-besar-di-pantai-mamas-takut-siapa--67fa-adegan-5-ai-mxu7cz0i.wav": "gemini-3.1-flash-tts-preview",
+    "audio/ombak-besar-di-pantai-mamas-takut-siapa--67fa-adegan-6-ai-mxu7d9kp.wav": "gemini-3.1-flash-tts-preview",
+    "audio/ombak-besar-di-pantai-mamas-takut-siapa--67fa-adegan-7-ai-mxu7e2do.wav": "gemini-3.1-flash-tts-preview",
+    "audio/ombak-besar-di-pantai-mamas-takut-siapa--67fa-adegan-9-ai-mxu7e8p8.wav": "gemini-3.1-flash-tts-preview",
+    "audio/ombak-besar-di-pantai-mamas-takut-siapa--67fa-adegan-10-ai-mxu7eji2.wav": "gemini-3.1-flash-tts-preview",
+    "audio/ombak-besar-di-pantai-mamas-takut-siapa--67fa-adegan-11-ai-mxu7eru7.wav": "gemini-3.1-flash-tts-preview",
+    "audio/ombak-besar-di-pantai-mamas-takut-siapa--67fa-adegan-12-ai-mxu7ew9h.wav": "gemini-3.1-flash-tts-preview"
+  }
 }

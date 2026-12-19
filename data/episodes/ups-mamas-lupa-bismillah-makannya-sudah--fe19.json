@@ -1,8 +1,8 @@
 {
   "id": "ups-mamas-lupa-bismillah-makannya-sudah--fe19",
   "created": "2026-12-19T00:54:12.369Z",
-  "modified": "2026-12-19T06:36:49.039Z",
-  "status": "needs_script_approval",
+  "modified": "2026-12-19T09:30:35.534Z",
+  "status": "needs_video_approval",
   "idea": {
     "title": "Ups! Mamas Lupa Bismillah, Makannya Sudah Separuh!",
     "series": "doa-harian",
@@ -53,9 +53,89 @@
       "time": "2026-12-19T06:36:49.039Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-19T09:16:14.064Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-19T09:16:17.643Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-19T09:16:26.429Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-19T09:16:35.608Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-19T09:16:36.561Z",
+      "by": "sutradara",
+      "message": "Adegan 4 butuh aksi baru \"eating-rice-right-hand\" (Mamas duduk di depan piring nasi, menyendok nasi dengan sendok di tangan kanan lalu memasukkannya ke mulut pelan-pelan, mengunyah dengan senang, berulang; tangan kiri diam di meja.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-19T09:16:36.566Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-19T09:18:52.509Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-19T09:18:59.400Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 3 adegan dengan suara AI gratis (adegan 3 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-19T09:19:11.006Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/3)"
+    },
+    {
+      "time": "2026-12-19T09:19:18.875Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/3)"
+    },
+    {
+      "time": "2026-12-19T09:19:42.313Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (3/3)"
+    },
+    {
+      "time": "2026-12-19T09:19:42.315Z",
+      "by": "pengisi-suara",
+      "message": "3 adegan diisi suara AI · rekam sendiri adegan 3"
+    },
+    {
+      "time": "2026-12-19T09:28:29.897Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 3 diupload"
+    },
+    {
+      "time": "2026-12-19T09:28:37.428Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-19T09:28:38.440Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-19T09:30:35.534Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
     }
   ],
-  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "statusNote": "Video siap ditonton & disetujui",
   "script": {
     "title": "Ups! Mamas Lupa Bismillah, Makannya Sudah Separuh!",
     "summary": "Mamas sudah makan separuh piring, lalu sadar lupa membaca Bismillah. Ibu menenangkannya dan mengajarkan doa saat lupa, \"Bismillahi awwalahu wa akhirahu\". Mamas membacanya, lalu lanjut makan dengan tangan kanan. Penutupnya menyambung lagi ke hook. Naskah 51 kata, 4 scene.",
@@ -120,5 +200,286 @@
       "Pastikan teks Arab doa di layar (scene 3) sama persis dengan bagian evidences, lengkap dengan harakatnya.",
       "Pastikan visual Mochi di kursi meja makan tidak terlihat seperti mengajarkan kucing makan di piring manusia, dan tetap tenang (tidak overstimulating)."
     ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ups! Sudah makan separuh, Mamas lupa Bismillah!",
+      "background": "kitchen",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "surprised",
+      "screenText": "Lupa Bismillah!",
+      "props": [
+        "rice-plate"
+      ],
+      "voiceTone": "kaget dan sedikit panik, lucu",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "startled"
+        },
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Mamas lupa Bismillah"
+        },
+        {
+          "character": "mochi",
+          "action": "startled",
+          "at": "Mamas lupa"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Mamas lupa Bismillah"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Tidak apa-apa, Mas. Begitu ingat, langsung baca doa ini. Rasulullah yang mengajarkannya. Yuk, adik ikut juga!",
+      "background": "kitchen",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Tidak apa-apa",
+      "props": [
+        "rice-plate"
+      ],
+      "voiceTone": "lembut menenangkan",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Rasulullah"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Begitu ingat"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Bismillāhi awwalahu wa ākhirahu.",
+      "background": "kitchen",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "بِسْمِ اللَّهِ أَوَّلَهُ وَآخِرَهُ",
+        "latin": "Bismillāhi awwalahu wa ākhirahu",
+        "meaning": "Dengan nama Allah di awal dan akhirnya. (HR. Abu Dawud no. 3767, at-Tirmidzi no. 1858, hasan shahih)"
+      },
+      "props": [
+        "rice-plate"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Artinya, dengan nama Allah di awal dan akhirnya. Mamas lanjut makan dengan tangan kanan. Nyam, nyam! Kalau lupa Bismillah lagi? Mamas sudah tahu doanya!",
+      "background": "kitchen",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Ingat, baca doa!",
+      "props": [
+        "rice-plate"
+      ],
+      "voiceTone": "ceria dan hangat",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "circling",
+          "at": "Nyam, nyam"
+        }
+      ],
+      "requestedAction": {
+        "name": "eating-rice-right-hand",
+        "character": "mamas",
+        "description": "Mamas duduk di depan piring nasi, menyendok nasi dengan sendok di tangan kanan lalu memasukkannya ke mulut pelan-pelan, mengunyah dengan senang, berulang; tangan kiri diam di meja."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Kalau lupa Bismillah lagi"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Mamas sudah tahu doanya"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Lupa Bismillah Saat Makan? Ini Doanya untuk Anak!",
+    "description": "Mamas lupa membaca Bismillah sebelum makan. Ibu mengajarkan doa saat lupa, \"Bismillāhi awwalahu wa ākhirahu\", dengan nama Allah di awal dan akhirnya (HR. Abu Dawud no. 3767 dan at-Tirmidzi no. 1858, hasan shahih).\n#Shorts #DoaHarian #CeritaIslamiAnak",
+    "tags": [
+      "doa lupa bismillah",
+      "doa lupa baca doa sebelum makan",
+      "bismillahi awwalahu wa akhirahu",
+      "doa makan anak",
+      "doa harian anak",
+      "adab makan anak muslim",
+      "cerita islami anak",
+      "belajar doa untuk balita",
+      "shorts islami anak"
+    ],
+    "thumbnailText": "Lupa Bismillah?"
+  },
+  "audioPerScene": [
+    "audio/ups-mamas-lupa-bismillah-makannya-sudah--fe19-adegan-1-ai-mxu7gqs5.wav",
+    "audio/ups-mamas-lupa-bismillah-makannya-sudah--fe19-adegan-2-ai-mxu7gwuw.wav",
+    "audio/ups-mamas-lupa-bismillah-makannya-sudah--fe19-adegan-3-mxu7sppw.mp3",
+    "audio/ups-mamas-lupa-bismillah-makannya-sudah--fe19-adegan-4-ai-mxu7hexy.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    false,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/ups-mamas-lupa-bismillah-makannya-sudah--fe19-adegan-1-ai-mxu7gqs5.wav": "gemini-2.5-flash-preview-tts",
+    "audio/ups-mamas-lupa-bismillah-makannya-sudah--fe19-adegan-2-ai-mxu7gwuw.wav": "gemini-2.5-flash-preview-tts",
+    "audio/ups-mamas-lupa-bismillah-makannya-sudah--fe19-adegan-4-ai-mxu7hexy.wav": "gemini-2.5-flash-preview-tts"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/ups-mamas-lupa-bismillah-makannya-sudah--fe19-gabung.wav",
+  "render": {
+    "video": "ups-mamas-lupa-bismillah-makannya-sudah--fe19.mp4",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 5.866666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0.858542,
+              "end": 1.215146
+            },
+            {
+              "start": 2.749771,
+              "end": 3.171542
+            }
+          ],
+          "seconds": 5.28
+        }
+      },
+      {
+        "start": 5.866666666666666,
+        "duration": 12.233333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 6.165208,
+              "end": 6.712083
+            },
+            {
+              "start": 9.050833,
+              "end": 9.722542
+            },
+            {
+              "start": 9.907187,
+              "end": 10.277917
+            }
+          ],
+          "seconds": 11.61
+        }
+      },
+      {
+        "start": 18.1,
+        "duration": 6.066666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 4.314479,
+              "end": 5.436146
+            }
+          ],
+          "seconds": 5.47
+        }
+      },
+      {
+        "start": 24.166666666666668,
+        "duration": 21.366666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.476229,
+              "end": 2.072083
+            },
+            {
+              "start": 4.589917,
+              "end": 4.990188
+            },
+            {
+              "start": 6.063667,
+              "end": 7.136521
+            },
+            {
+              "start": 7.924979,
+              "end": 8.354625
+            },
+            {
+              "start": 10.895979,
+              "end": 11.621146
+            },
+            {
+              "start": 13.422812,
+              "end": 14.552208
+            },
+            {
+              "start": 16.49,
+              "end": 17.078833
+            }
+          ],
+          "seconds": 19.77
+        }
+      }
+    ],
+    "time": "2026-12-19T09:30:35.531Z"
   }
 }

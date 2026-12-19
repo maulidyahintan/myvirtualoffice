@@ -1,8 +1,8 @@
 {
   "id": "aduh-lutut-mamas-berdarah-tangan-taruh-d-f2c5",
   "created": "2026-12-17T00:26:08.538Z",
-  "modified": "2026-12-19T06:43:46.681Z",
-  "status": "needs_audio",
+  "modified": "2026-12-19T09:21:37.733Z",
+  "status": "scheduled",
   "idea": {
     "title": "Aduh, Lutut Mamas Berdarah! Tangan Taruh di Sini, Baca Bismillah",
     "series": "doa-harian",
@@ -138,9 +138,74 @@
       "time": "2026-12-19T06:43:46.681Z",
       "by": "pemilik",
       "message": "Rekaman adegan 3 diupload"
+    },
+    {
+      "time": "2026-12-19T09:14:31.662Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-19T09:14:32.698Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 1 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-19T09:14:44.440Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (1/1)"
+    },
+    {
+      "time": "2026-12-19T09:14:44.440Z",
+      "by": "pengisi-suara",
+      "message": "1 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-12-19T09:14:49.826Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-19T09:14:50.494Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-19T09:19:28.588Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-19T09:21:19.783Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-21 12:00"
+    },
+    {
+      "time": "2026-12-19T09:21:20.704Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-19T09:21:36.956Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-12-19T09:21:36.956Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-21T05:00:00.000Z"
+    },
+    {
+      "time": "2026-12-19T09:21:36.957Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-12-19T09:21:37.733Z",
+      "by": "channel-manager",
+      "message": "Gagal mengirim ke Facebook: Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
     }
   ],
-  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
+  "statusNote": "Terjadwal tayang 2026-12-21T05:00:00.000Z",
   "script": {
     "title": "Aduh, Lutut Mamas Berdarah! Tangan Taruh di Sini, Baca Bismillah",
     "summary": "Mamas jatuh di taman bermain dan lututnya berdarah. Ibu menenangkannya dan mengajarkan doa saat sakit dari HR. Muslim no. 2202: letakkan tangan di bagian yang sakit, baca Bismillah tiga kali, lalu baca doa berlindung kepada Allah tujuh kali. Mamas jadi tenang, Mochi ikut menempelkan kakinya di lutut Mamas, dan penutupnya menyambung lagi ke hook supaya enak ditonton berulang.",
@@ -388,7 +453,7 @@
     "audio/aduh-lutut-mamas-berdarah-tangan-taruh-d-f2c5-adegan-1-ai-mxt2b5b1.wav",
     "audio/aduh-lutut-mamas-berdarah-tangan-taruh-d-f2c5-adegan-2-ai-mxt2b9ic.wav",
     "audio/aduh-lutut-mamas-berdarah-tangan-taruh-d-f2c5-adegan-3-mxu1ww3b.mp3",
-    null
+    "audio/aduh-lutut-mamas-berdarah-tangan-taruh-d-f2c5-adegan-4-ai-mxu7b13q.wav"
   ],
   "sceneOffsets": [
     null,
@@ -400,11 +465,116 @@
     true,
     true,
     false,
-    false
+    true
   ],
   "aiVoiceModels": {
     "audio/aduh-lutut-mamas-berdarah-tangan-taruh-d-f2c5-adegan-1-ai-mxt2b5b1.wav": "gemini-3.1-flash-tts-preview",
-    "audio/aduh-lutut-mamas-berdarah-tangan-taruh-d-f2c5-adegan-2-ai-mxt2b9ic.wav": "gemini-3.1-flash-tts-preview"
+    "audio/aduh-lutut-mamas-berdarah-tangan-taruh-d-f2c5-adegan-2-ai-mxt2b9ic.wav": "gemini-3.1-flash-tts-preview",
+    "audio/aduh-lutut-mamas-berdarah-tangan-taruh-d-f2c5-adegan-4-ai-mxu7b13q.wav": "gemini-3.1-flash-tts-preview"
   },
-  "recordingMode": "per-scene"
+  "recordingMode": "per-scene",
+  "audioFile": "audio/aduh-lutut-mamas-berdarah-tangan-taruh-d-f2c5-gabung.wav",
+  "render": {
+    "video": "aduh-lutut-mamas-berdarah-tangan-taruh-d-f2c5.mp4",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 6.8,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0,
+              "end": 0.358312
+            },
+            {
+              "start": 1.564771,
+              "end": 2.116958
+            },
+            {
+              "start": 4.010521,
+              "end": 4.722646
+            }
+          ],
+          "seconds": 6.2
+        }
+      },
+      {
+        "start": 6.8,
+        "duration": 8.4,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.640958,
+              "end": 3.251667
+            },
+            {
+              "start": 4.203875,
+              "end": 4.611333
+            },
+            {
+              "start": 7.3995,
+              "end": 7.8
+            }
+          ],
+          "seconds": 7.8
+        }
+      },
+      {
+        "start": 15.2,
+        "duration": 26.066666666666666,
+        "speechAlignment": {
+          "pauses": [],
+          "seconds": 25.46
+        }
+      },
+      {
+        "start": 41.266666666666666,
+        "duration": 22.266666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.297271,
+              "end": 2.095042
+            },
+            {
+              "start": 4.216917,
+              "end": 4.662687
+            },
+            {
+              "start": 6.804958,
+              "end": 8.326
+            },
+            {
+              "start": 9.640354,
+              "end": 10.190875
+            },
+            {
+              "start": 10.828708,
+              "end": 11.199917
+            },
+            {
+              "start": 13.73875,
+              "end": 15.073958
+            },
+            {
+              "start": 16.055417,
+              "end": 17.179917
+            }
+          ],
+          "seconds": 20.68
+        }
+      }
+    ],
+    "time": "2026-12-19T09:19:28.563Z"
+  },
+  "selectedSchedule": "2026-12-21T05:00:00.000Z",
+  "youtube": {
+    "videoId": "gVfUubwguJI",
+    "url": "https://www.youtube.com/watch?v=gVfUubwguJI",
+    "publishTime": "2026-12-21T05:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
+  }
 }

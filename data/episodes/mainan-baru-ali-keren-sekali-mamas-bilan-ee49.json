@@ -1,8 +1,8 @@
 {
   "id": "mainan-baru-ali-keren-sekali-mamas-bilan-ee49",
   "created": "2026-12-18T06:14:07.730Z",
-  "modified": "2026-12-18T06:57:31.375Z",
-  "status": "needs_script_approval",
+  "modified": "2026-12-19T09:28:56.537Z",
+  "status": "needs_audio",
   "idea": {
     "title": "Mainan Baru Ali Keren Sekali! Mamas Bilang \"Masya Allah, La Quwwata Illa Billah\"",
     "series": "doa-harian",
@@ -73,9 +73,59 @@
       "time": "2026-12-18T06:57:31.375Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-19T09:17:32.069Z",
+      "by": "pemilik",
+      "message": "Adegan 2 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-19T09:17:48.663Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-19T09:17:55.540Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-19T09:18:08.768Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-19T09:18:18.023Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-19T09:18:19.037Z",
+      "by": "sutradara",
+      "message": "Adegan 5 butuh aksi baru \"chasing-toy-car-and-tumbling\" (Mochi berlari kecil mengejar mobil mainan merah yang meluncur di rumput, mencoba menepuknya dengan kaki depan, lalu terguling pelan ke samping dengan lucu dan bangun lagi sambil menggeleng-gelengkan kepala); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-19T09:18:19.042Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-19T09:28:52.857Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-19T09:28:56.293Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 4 adegan dengan suara AI gratis (adegan 3 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-19T09:28:56.536Z",
+      "by": "pengisi-suara",
+      "message": "0 adegan diisi suara AI · berhenti: Jatah suara AI gratis hari ini sudah habis (±10 adegan per model per hari); terisi lagi besok pukul 15.00 WIB (±22 jam 31 menit lagi) · rekam sendiri adegan 1, 2, 3, 4, 5"
     }
   ],
-  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
   "script": {
     "title": "Mainan Ali Keren! Mamas Bilang \"Masya Allah, La Quwwata Illa Billah\"",
     "summary": "Ali memamerkan mobil mainan barunya yang mengkilap. Hati Mamas terasa sedikit panas karena iri, terlihat dari Mamas yang menunduk dan cemberut. Ibu mengajak Mamas ingat Allah dengan mengucapkan kalimat dari QS Al-Kahfi ayat 39, \"Masya Allah, la quwwata illa billah\". Sesudah mengucapkannya, Mamas tersenyum dan ikut senang. Mochi mengejar mobil Ali sampai terguling. Penutupnya kembali ke hook: \"Mainan teman keren? Bilang Masya Allah, ya!\"",
@@ -89,7 +139,7 @@
       {
         "type": "story",
         "speaker": "mother",
-        "narration": "Hati Mamas terasa panas, ya? Itu namanya iri, Mas. Kalau lihat yang bagus, ingat Allah. Yuk, ucapkan bersama. Adik-adik, ikut juga!",
+        "narration": "Hati Mamas terasa panas, ya? Itu namanya iri, Mas. Kalau lihat yang bagus, ingat Allah. Ucapkan...",
         "visualDirection": "Halaman rumah (yard): Ibu berjongkok di samping Mamas dan mengusap bahunya dengan lembut, Mamas memeluk lututnya sambil melirik mobil Ali."
       },
       {
@@ -140,5 +190,210 @@
       "Latin di scene 3, 'Masya Allah, la quwwata illa billah', perlu dicek pelafalannya di TTS/rekaman suara Mamas: panjang-pendek 'Mā syā'allāh' dan 'quwwata' harus tetap jelas.",
       "Pastikan tulisan Arab yang tampil di layar pada scene 3 memakai harakat lengkap dan tidak ada salah ketik."
     ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mainan Ali keren! Mamas harus bilang apa?",
+      "background": "yard",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "sad",
+      "screenText": "Mainan Ali keren!",
+      "voiceTone": "penasaran dan sedikit menggoda",
+      "actions": [
+        {
+          "character": "friend",
+          "action": "holding",
+          "heldItem": "toy-car"
+        },
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "harus bilang apa"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Mamas harus"
+        }
+      ],
+      "moods": [
+        {
+          "character": "friend",
+          "expression": "happy"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "harus bilang apa"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Hati Mamas terasa panas, ya? Itu namanya iri, Mas. Kalau lihat yang bagus, ingat Allah. Ucapkan...",
+      "background": "yard",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Ingat Allah",
+      "voiceTone": "lembut dan menenangkan",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mother",
+          "action": "holding-shoulders",
+          "at": "Itu namanya iri"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Kalau lihat"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "ingat Allah"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Masya Allah, la quwwata illa billah.",
+      "background": "yard",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "مَا شَاءَ اللَّهُ لَا قُوَّةَ إِلَّا بِاللَّهِ",
+        "latin": "Mā syā'allāh, lā quwwata illā billāh",
+        "meaning": "(Inilah) yang dikehendaki Allah, tidak ada kekuatan kecuali dengan (pertolongan) Allah. (QS Al-Kahfi 18:39)"
+      },
+      "voiceTone": "tenang dan khusyuk",
+      "actions": [
+        {
+          "character": "friend",
+          "action": "holding",
+          "heldItem": "toy-car"
+        }
+      ],
+      "moods": [
+        {
+          "character": "friend",
+          "expression": "happy",
+          "at": "la quwwata"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Artinya, ini kehendak Allah. Kekuatan hanya dari Allah. Mamas tersenyum, hatinya jadi senang.",
+      "background": "yard",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "happy",
+      "screenText": "Hati jadi senang",
+      "voiceTone": "hangat dan lega",
+      "actions": [
+        {
+          "character": "friend",
+          "action": "holding",
+          "heldItem": "toy-car"
+        },
+        {
+          "character": "mamas",
+          "action": "approaching",
+          "at": "Mamas tersenyum"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "calm"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Mamas tersenyum"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mochi mengejar mobil Ali, lalu terguling. Mainan teman keren? Bilang Masya Allah, ya!",
+      "background": "yard",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Bilang Masya Allah!",
+      "voiceTone": "ceria dan hangat",
+      "actions": [
+        {
+          "character": "friend",
+          "action": "playing",
+          "heldItem": "toy-car"
+        },
+        {
+          "character": "mamas",
+          "action": "playing",
+          "heldItem": "ball"
+        },
+        {
+          "character": "mochi",
+          "action": "chasing-leaf",
+          "at": "Mochi mengejar"
+        }
+      ],
+      "requestedAction": {
+        "name": "chasing-toy-car-and-tumbling",
+        "character": "mochi",
+        "description": "Mochi berlari kecil mengejar mobil mainan merah yang meluncur di rumput, mencoba menepuknya dengan kaki depan, lalu terguling pelan ke samping dengan lucu dan bangun lagi sambil menggeleng-gelengkan kepala"
+      }
+    }
+  ],
+  "metadata": {
+    "title": "Mainan Ali Keren! Mamas Harus Bilang Apa? | Masya Allah",
+    "description": "Mamas belajar mengucapkan \"Masya Allah, la quwwata illa billah\" saat melihat mainan baru Ali, supaya hatinya tidak iri dan ikut senang. Bacaan ini dari QS Al-Kahfi ayat 39 (teks & terjemah Kemenag RI).\n#Shorts #DoaHarian #CeritaIslamiAnak",
+    "tags": [
+      "masya allah la quwwata illa billah",
+      "doa melihat sesuatu yang bagus",
+      "doa harian anak",
+      "cerita islami anak",
+      "adab tidak iri untuk anak",
+      "QS Al-Kahfi ayat 39",
+      "belajar doa anak balita",
+      "shorts islami anak",
+      "akhlak anak muslim",
+      "Mamas dan Ibu"
+    ],
+    "thumbnailText": "Bilang Masya Allah!"
   }
 }

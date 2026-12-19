@@ -1,8 +1,8 @@
 {
   "id": "dua-ayat-sebelum-tidur-yang-cukup-bagimu-c83f",
   "created": "2026-12-19T00:54:12.369Z",
-  "modified": "2026-12-19T06:36:38.089Z",
-  "status": "needs_audio",
+  "modified": "2026-12-19T09:32:04.071Z",
+  "status": "needs_video_approval",
   "idea": {
     "title": "Dua Ayat Sebelum Tidur yang Cukup Bagimu | Akhir Al-Baqarah 285–286",
     "series": "hafalan",
@@ -72,9 +72,39 @@
       "time": "2026-12-19T06:36:38.089Z",
       "by": "orchestrator",
       "message": "Siap direkam: baca surat ayat demi ayat, jeda ±1 detik antar bacaan"
+    },
+    {
+      "time": "2026-12-19T09:25:28.751Z",
+      "by": "pemilik",
+      "message": "Bagian 1 rekaman diupload (1.1 MB), total 1 bagian"
+    },
+    {
+      "time": "2026-12-19T09:25:29.494Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-19T09:26:24.260Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-19T09:31:18.196Z",
+      "by": "pemilik",
+      "message": "Waktu bacaan dikoreksi manual"
+    },
+    {
+      "time": "2026-12-19T09:31:19.224Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-19T09:32:04.071Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
     }
   ],
-  "statusNote": "Siap direkam: baca surat ayat demi ayat, jeda ±1 detik antar bacaan",
+  "statusNote": "Video siap ditonton & disetujui",
   "memorization": {
     "surahName": "Al-Baqarah",
     "surahMeaning": "Sapi",
@@ -101,6 +131,11 @@
           "light"
         ]
       }
+    ],
+    "segmentEffect": "aresample=48000,asetrate=57082,aresample=48000,atempo=0.71476",
+    "segmentStarts": [
+      0,
+      42
     ]
   },
   "script": {
@@ -191,5 +226,24 @@
       "shorts islami anak"
     ],
     "thumbnailText": "Al-Baqarah 285–286"
+  },
+  "recordingMode": "sequential",
+  "audioParts": [
+    "audio/dua-ayat-sebelum-tidur-yang-cukup-bagimu-c83f-mxu7ou99-1.mp3"
+  ],
+  "audioFile": "audio/dua-ayat-sebelum-tidur-yang-cukup-bagimu-c83f-mxu7ou99-1.mp3",
+  "render": {
+    "video": "dua-ayat-sebelum-tidur-yang-cukup-bagimu-c83f.mp4",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 42
+      },
+      {
+        "start": 42,
+        "duration": 85.66666666666667
+      }
+    ],
+    "time": "2026-12-19T09:32:04.071Z"
   }
 }
