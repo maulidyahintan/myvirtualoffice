@@ -7,12 +7,15 @@ import {
   loadConfig,
   monthWeeks,
   postsByDate,
+  projectedSlots,
+  stockLastsUntil,
   shiftMonth,
   type JourneyPost,
 } from '@kantor/shared';
 import { JourneyPlatformIcons } from '@/components/JourneyPlatformIcons';
 import { SubmitButton } from '@/components/SubmitButton';
 import { monthTitle, shortWhen } from '@/lib/journeyView';
+import { formatDate } from '@/lib/monetizationText';
 import { journeySheetInfo, saveJourneyPostTimes, syncJourneySheetNow } from '../actions';
 
 export const dynamic = 'force-dynamic';
@@ -66,6 +69,12 @@ export default async function JourneySchedulePage({ searchParams }: { searchPara
   const unscheduled = posts.filter((p) => p.status === 'ready' && !p.scheduledFor);
   const late = posts.filter((p) => p.status === 'ready' && p.scheduledFor && p.scheduledFor < now);
   const times = journeyPostTimes(cfg.journeySchedule?.times);
+  // reels waiting in "Tonton & setujui", placed where they would go if approved now: shows how far the stock reaches
+  const projected = projectedSlots(posts, times, now);
+  const projectedByDate = postsByDate(projected.map(({ post, slot }) => ({ post, scheduledFor: slot })));
+  const scheduledSlots = posts.filter((p) => p.status === 'ready').map((p) => p.scheduledFor);
+  const scheduledUntil = stockLastsUntil(scheduledSlots, now);
+  const stockUntil = stockLastsUntil([...scheduledSlots, ...projected.map((p) => p.slot)], now);
 
   return (
     <div className="stack">
@@ -76,6 +85,17 @@ export default async function JourneySchedulePage({ searchParams }: { searchPara
         </div>
       </div>
       <SheetPanel />
+
+      <div className="panel kecil" style={{ display: 'grid', gap: 4 }}>
+        <b>📦 Stok konten</b>
+        <span>
+          Terjadwal sampai: <b>{scheduledUntil ? formatDate(scheduledUntil) : 'belum ada jadwal ke depan'}</b>
+        </span>
+        <span>
+          Termasuk {projected.length} reel di <Link href="/journey">Tonton &amp; setujui</Link> (kotak bergaris di kalender):{' '}
+          <b>{stockUntil ? `cukup sampai ${formatDate(stockUntil)}` : '—'}</b>
+        </span>
+      </div>
 
       {late.length ? (
         <p className="peringatan kecil" style={{ margin: 0 }}>
@@ -115,6 +135,9 @@ export default async function JourneySchedulePage({ searchParams }: { searchPara
             <span>
               <i className="saran" /> Lewat jadwal, belum lengkap
             </span>
+            <span>
+              <i className="perkiraan" /> Menunggu ditonton (perkiraan slot)
+            </span>
           </div>
         </div>
         <div className="kalender">
@@ -137,6 +160,12 @@ export default async function JourneySchedulePage({ searchParams }: { searchPara
                       <span className="jadwal-jam">
                         {post.scheduledFor!.slice(11, 16)} <JourneyPlatformIcons post={post} />
                       </span>
+                      <span className="jadwal-judul">{post.script?.title ?? post.idea.feeling}</span>
+                    </Link>
+                  ))}
+                  {(projectedByDate.get(date) ?? []).map(({ post, scheduledFor }) => (
+                    <Link key={post.id} href={`/journey/${post.id}`} className="jadwal-chip perkiraan" title="Belum disetujui: slot ini perkiraan kalau disetujui sekarang">
+                      <span className="jadwal-jam">{scheduledFor.slice(11, 16)} · perkiraan</span>
                       <span className="jadwal-judul">{post.script?.title ?? post.idea.feeling}</span>
                     </Link>
                   ))}

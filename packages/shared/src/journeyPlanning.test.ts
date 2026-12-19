@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { JourneyPost } from './journey.ts';
+import * as planning from './journeyPlanning.ts';
 import {
   DEFAULT_JOURNEY_POST_TIMES,
   addLocalDays,
@@ -217,5 +218,32 @@ describe('ideaHeadline', () => {
 
   it('cuts a single long word at the limit', () => {
     expect(ideaHeadline('x'.repeat(30), 10)).toBe(`${'x'.repeat(10)}…`);
+  });
+});
+
+describe('projectedSlots', () => {
+  const times = ['11:00', '16:00'];
+  const now = '2026-12-19T09:00';
+  const post = (id: string, status: JourneyPost['status'], created: string, scheduledFor?: string) => ({ id, status, created, scheduledFor });
+
+  it('places the reels waiting for review in the free slots after the scheduled ones, oldest first', () => {
+    const posts = [
+      post('a', 'ready', '2026-12-10', '2026-12-19T11:00'),
+      post('b', 'ready', '2026-12-10', '2026-12-19T16:00'),
+      post('newer', 'needs_review', '2026-12-18'),
+      post('older', 'needs_review', '2026-12-17'),
+      post('draft', 'needs_script_approval', '2026-12-16'),
+    ];
+    expect(planning.projectedSlots(posts, times, now).map((p) => [p.post.id, p.slot])).toEqual([
+      ['older', '2026-12-20T11:00'],
+      ['newer', '2026-12-20T16:00'],
+    ]);
+  });
+});
+
+describe('stockLastsUntil', () => {
+  it('gives the last day ahead with a post', () => {
+    expect(planning.stockLastsUntil(['2026-12-18T11:00', '2026-12-21T16:00', undefined, '2026-12-20T11:00'], '2026-12-19T09:00')).toBe('2026-12-21');
+    expect(planning.stockLastsUntil(['2026-12-18T11:00'], '2026-12-19T09:00')).toBeUndefined();
   });
 });

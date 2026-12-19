@@ -419,6 +419,8 @@ main:has(.halaman-papan) { padding-bottom: 20px; }
 .legenda i.tayang, .jadwal-chip.tayang { background: #eef0f2; border: 1px solid #d7dbe0; }
 .legenda i.terjadwal, .jadwal-chip.terjadwal { background: var(--hijau-muda); border: 1px solid #b9dccd; }
 .legenda i.saran, .jadwal-chip.saran { background: var(--emas-muda); border: 1.5px dashed #e3b45a; }
+.legenda i.perkiraan, .jadwal-chip.perkiraan { background: #fff; border: 1.5px dashed #9fb7d6; }
+.jadwal-chip.perkiraan .jadwal-jam { color: var(--muted); }
 
 .kalender { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: var(--line); gap: 1px; }
 .kalender-hari { background: #faf6ee; padding: 8px 10px; font-size: 12px; font-weight: 800; color: var(--muted); text-transform: uppercase; letter-spacing: 0.6px; }

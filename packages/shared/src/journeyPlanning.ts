@@ -73,6 +73,39 @@ export function approvalSlot(
   return nextJourneySlot(posts, times, nowLocal, post.id);
 }
 
+/** A reel waiting to be watched and approved, and the slot it would get if approved now (in that order). */
+export interface ProjectedSlot<P> {
+  post: P;
+  slot: string;
+}
+
+/**
+ * Where the reels waiting in "Tonton & setujui" would go if the owner approved them one after another, oldest
+ * first: each takes the nearest slot left free by the scheduled posts and the ones projected before it.
+ */
+export function projectedSlots<P extends Pick<JourneyPost, 'id' | 'scheduledFor' | 'status' | 'created'>>(
+  posts: readonly P[],
+  times: readonly string[],
+  nowLocal: string,
+): ProjectedSlot<P>[] {
+  const taken: Pick<JourneyPost, 'id' | 'scheduledFor' | 'status'>[] = posts.filter((p) => p.status === 'ready' || p.status === 'posted');
+  const waiting = posts.filter((p) => p.status === 'needs_review').sort((a, b) => a.created.localeCompare(b.created));
+  const projected: ProjectedSlot<P>[] = [];
+  for (const post of waiting) {
+    const slot = approvalSlot(post, taken, times, nowLocal);
+    if (!slot) break;
+    projected.push({ post, slot });
+    taken.push({ id: post.id, scheduledFor: slot, status: 'ready' });
+  }
+  return projected;
+}
+
+/** The last day with a post, scheduled or projected (YYYY-MM-DD), or undefined when there is none ahead. */
+export function stockLastsUntil(slots: readonly (string | undefined)[], nowLocal: string): string | undefined {
+  const ahead = slots.filter((s): s is string => Boolean(s && s > nowLocal)).sort();
+  return ahead.at(-1)?.slice(0, 10);
+}
+
 const WEB_LINK = /^https?:\/\/\S+$/;
 
 /**
