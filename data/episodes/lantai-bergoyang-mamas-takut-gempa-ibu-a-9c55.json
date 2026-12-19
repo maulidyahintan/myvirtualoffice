@@ -1,7 +1,7 @@
 {
   "id": "lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55",
   "created": "2026-11-29T05:41:30.714Z",
-  "modified": "2026-12-18T06:47:00.461Z",
+  "modified": "2026-12-19T01:44:28.107Z",
   "status": "needs_video_approval",
   "idea": {
     "title": "Lantai Bergoyang! Mamas Takut Gempa, Ibu Ajak Merunduk dan Mengingat Allah",
@@ -311,6 +311,26 @@
     },
     {
       "time": "2026-12-18T06:47:00.460Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-19T01:12:56.185Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-19T01:27:55.926Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-19T01:28:43.652Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-19T01:44:28.107Z",
       "by": "video-creator",
       "message": "Video siap ditonton & disetujui"
     }
@@ -632,12 +652,8 @@
       "screenText": "Ingat Allah",
       "actions": [
         {
-          "character": "mother",
-          "action": "hugging"
-        },
-        {
-          "character": "mochi",
-          "action": "approaching"
+          "character": "mamas",
+          "action": "ducking-under-desk"
         }
       ],
       "moods": [
@@ -654,18 +670,14 @@
       "background": "bedroom-night",
       "characters": [
         "mamas",
-        "mother"
+        "mother",
+        "mochi"
       ],
       "expression": "calm",
       "actions": [
         {
           "character": "mamas",
-          "action": "praying"
-        },
-        {
-          "character": "mamas",
-          "action": "hugging-knees",
-          "at": "Bu, Mamas masih takut"
+          "action": "ducking-under-desk"
         }
       ],
       "moods": [
@@ -1612,6 +1624,6 @@
         }
       }
     ],
-    "time": "2026-12-18T06:47:00.448Z"
+    "time": "2026-12-19T01:44:28.106Z"
   }
 }
