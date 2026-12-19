@@ -2,7 +2,7 @@
   "id": "journey-lelah-ingin-menyerah-actf",
   "status": "ready",
   "created": "2026-12-16T10:19:11.331Z",
-  "updated": "2026-12-19T10:48:51.546Z",
+  "updated": "2026-12-19T10:58:36.671Z",
   "idea": {
     "theme": "lelah & ingin menyerah",
     "feeling": "capek banget, rasanya pengen berhenti aja dari semuanya. Bahkan sempat kepikiran 'andai aku nggak pernah ada'",
@@ -237,6 +237,11 @@
     },
     {
       "time": "2026-12-19T10:48:51.546Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-19T10:58:36.671Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 2 acara"
     }
@@ -595,7 +600,7 @@
       "reel": "q1rrd1uroq4g21jle0e77g75r4",
       "carousel": "aomuotdigditg52eouj7uf6j6k"
     },
-    "syncedAt": "2026-12-19T10:48:51.546Z"
+    "syncedAt": "2026-12-19T10:58:36.671Z"
   },
   "note": "Reel & carousel dirender ulang; status tetap"
 }
