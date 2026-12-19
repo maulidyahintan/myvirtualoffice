@@ -264,6 +264,10 @@ oleh template animasi Remotion milik channel.
   gajah kayu, dan memasukkannya dengan rapi ke kotak mainan di sebelah kanannya, lalu menutup kotaknya dan berdiri
   tersenyum puas; mainan dan kotaknya IKUT TERGAMBAR, expression "happy"). Cocok di living-room untuk cerita Mamas
   belajar merapikan mainannya sendiri sesudah bermain (bertanggung jawab dan menjaga kebersihan).
+- Mamas saja: `digging-pot-with-spoon` (berjongkok di depan pot kecil berisi tanah dan tunas di sebelah kanannya,
+  mengangkat sendok kecil, mengarahkannya ke tanah pot, lalu pelan-pelan menurunkannya sampai ujung sendok baru
+  menyentuh permukaan tanah, seolah siap menggali; pot dan sendoknya IKUT TERGAMBAR). Cocok di garden atau yard saat
+  Mamas ingin menanam biji atau mencari sesuatu di pot, tepat sebelum ia mulai menggali.
 - **Aksi belum ada?** Kalau narasi menceritakan gerakan yang tidak ada di daftar aksi (misal Mamas merobek
   kertas, melempar bola ke atas, mengayuh sepeda), JANGAN diam-diam memakai aksi yang tidak cocok. Isi
   `requestedAction` di adegan itu: `name` = id kebab-case bahasa Inggris (misal "tearing-paper"), `character`,
