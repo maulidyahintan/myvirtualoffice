@@ -212,6 +212,8 @@ export const SCENE_PROPS = [
  * Mamas only: stomping-pointing-at-cat (stands annoyed on a play carpet with toy blocks scattered around, shoulders
  * raised and one fist on the hip, pointing down at Mochi at his right while gently stamping one foot twice, without
  * shouting; the carpet and blocks are drawn with him).
+ * Mamas only: washing-hands (stands behind a small sink, wets his hands under the tap, rubs the palms and between
+ * the fingers into a soapy lather, rinses it off, then lifts both clean hands proudly with a smile; sink drawn with him).
  */
 export const ACTIONS = [
   'holding',
@@ -290,6 +292,7 @@ export const ACTIONS = [
   'climbing-off-bed-carefully',
   'digging-pot-with-spoon',
   'stomping-pointing-at-cat',
+  'washing-hands',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;

@@ -260,6 +260,11 @@ oleh template animasi Remotion milik channel.
   bawah, depan, lalu belakang, busa putih muncul di mulut, sesekali berkumur dari gelas kecil; wastafelnya IKUT
   TERGAMBAR, expression "happy" atau "calm"). Cocok di kitchen atau bedroom-night untuk cerita menjaga kebersihan
   (sikat gigi sebelum tidur, "kebersihan sebagian dari iman").
+- Mamas saja: `washing-hands` (berdiri di depan wastafel kecil, membasahi tangan di bawah keran, menggosok telapak dan
+  sela jari sampai berbusa sementara keran ditutup, membilasnya, lalu mengangkat kedua tangan yang bersih sambil
+  tersenyum bangga; wastafelnya IKUT TERGAMBAR, tampilkan `mother` di adegan supaya Mamas menoleh kepadanya,
+  expression "happy" atau "calm"). Cocok di kitchen untuk cerita mencuci tangan sebelum makan atau sesudah bermain
+  (menjaga kebersihan, berdoa sebelum makan).
 - Mamas saja: `putting-toys-in-box` (berjongkok memungut mainan dari lantai satu per satu, mobil-mobilan, balok, lalu
   gajah kayu, dan memasukkannya dengan rapi ke kotak mainan di sebelah kanannya, lalu menutup kotaknya dan berdiri
   tersenyum puas; mainan dan kotaknya IKUT TERGAMBAR, expression "happy"). Cocok di living-room untuk cerita Mamas
