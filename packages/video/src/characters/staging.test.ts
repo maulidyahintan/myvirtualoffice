@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { Scene } from '@kantor/shared/types';
-import { drawOrder, mochiLeavesRow, rowAtStart, stageInteractions } from './staging';
+import { actionLeader, actionShown, drawOrder, mochiLeavesRow, rowAtStart, stageInteractions } from './staging';
 
 const scene = (characters: Scene['characters'], actions: Scene['actions'] = []): Pick<Scene, 'characters' | 'actions'> => ({ characters, actions });
 
@@ -91,9 +91,31 @@ describe('stageInteractions', () => {
     expect(stageInteractions(scene(['mother', 'mamas']), { hasBed: false }).heldByShoulders).toBeUndefined();
   });
 
+  it('picks Mamas as the child whose hands Mother checks, else the friend, and nobody without a child', () => {
+    const checking = [{ character: 'mother' as const, action: 'checking-child-hands' as const }];
+    expect(stageInteractions(scene(['friend', 'mother', 'mamas'], checking), { hasBed: false }).handsChecked).toBe('mamas');
+    expect(stageInteractions(scene(['mother', 'friend'], checking), { hasBed: false }).handsChecked).toBe('friend');
+    expect(stageInteractions(scene(['mother'], checking), { hasBed: false }).handsChecked).toBeUndefined();
+    expect(stageInteractions(scene(['mother', 'mamas']), { hasBed: false }).handsChecked).toBeUndefined();
+  });
+
   it('ignores actions of characters that are not in the scene', () => {
     const s = scene(['mamas'], [{ character: 'mochi', action: 'licking' }]);
     expect(stageInteractions(s, { hasBed: false }).carrier).toBeUndefined();
+  });
+});
+
+describe('actionShown', () => {
+  it('draws the child whose hands Mother checks doing her action, in step with her', () => {
+    expect(actionShown(false, true, undefined)).toBe('checking-child-hands');
+    expect(actionShown(false, true, 'holding')).toBe('checking-child-hands');
+    expect(actionLeader('mamas', true)).toBe('mother');
+  });
+
+  it('keeps the handshake partner and everyone else as before', () => {
+    expect(actionShown(true, false, undefined)).toBe('shaking-hands');
+    expect(actionShown(false, false, 'holding')).toBe('holding');
+    expect(actionLeader('friend', false)).toBe('friend');
   });
 });
 

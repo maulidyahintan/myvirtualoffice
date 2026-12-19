@@ -90,6 +90,8 @@ import { SoilPot, Spoon } from './SpoonAndPot';
 
 import { climbLook, climbTransform, climbingArms } from './climbingOffBed';
 import { BedEdge, TrailingBlanket } from './BedEdge';
+import { CHECK_FLIP_END, checkedChildArms, handFlip } from './checkingHands';
+import { ChocolateHand } from './ChocolateHand';
 
 /** Without a known start the toys are already in the closed box and he stands satisfied. */
 const TOYS_PUT_AWAY = Number.POSITIVE_INFINITY;
@@ -410,6 +412,9 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return climbingArms(r.actionFrames ?? f);
     case 'digging-pot-with-spoon':
       return diggingArms(r.actionFrames ?? SPOON_ON_SOIL);
+    // Mother checks his hands: both arms follow her hand up (the action is hers, passed on to the child)
+    case 'checking-child-hands':
+      return checkedChildArms(r.actionFrames ?? CHECK_FLIP_END);
     case 'hugging-knees':
     case 'hiding-under-blanket': {
       // both forearms wrapped around the knees in front of the chest
@@ -711,6 +716,8 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     <PointingFinger armAngleDeg={pose.kanan.bahu + pose.kanan.siku} mirrored skin={k.kulit} outline={k.garis} />
   ) : heldItemArt(r);
   const backHandArt = brushing ? <RinseCup /> : undefined;
+  // hands Mother checks turn over slowly, showing the chocolate on the fingers
+  const checkedHand = r.action === 'checking-child-hands' ? <ChocolateHand flip={handFlip(r.actionFrames ?? CHECK_FLIP_END)} skin={k.kulit} outline={k.garis} /> : undefined;
 
   const tangan = (kanan: boolean) => (
     <Arm
@@ -726,7 +733,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       warnaTangan={k.kulit}
       garis={k.garis}
       lenganBaju={{ panjang: 36, warna: k.lengan, garis: k.bajuGaris }}
-      pegang={kanan ? frontHandArt : backHandArt}
+      pegang={checkedHand ?? (kanan ? frontHandArt : backHandArt)}
     />
   );
 
