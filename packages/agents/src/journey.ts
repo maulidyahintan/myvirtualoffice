@@ -3,15 +3,18 @@
 // revisions, then waits for the owner to check its sources before it is voiced and rendered.
 import {
   createJourneyIdeaPost,
+  JOURNEY_VOICE_LABEL,
   getJourneyPost,
   journeyScriptProblems,
   listJourneyPosts,
   loadConfig,
   nextJourneyTheme,
+  nextJourneyVoice,
   setJourneyStatus,
   updateJourneyPost,
   type JourneyIdea,
   type JourneyPost,
+  type JourneyVoiceGender,
 } from '@kantor/shared';
 import { runAgent } from './run-agent.ts';
 import { JourneyResearchSchema, JourneyReviewSchema, JourneyScriptSchema } from './schemas.ts';
@@ -60,9 +63,10 @@ export const OWNER_NOTES_GUIDE =
   'Ide ini ditulis pemilik dengan kata-katanya sendiri di "ownerNotes" (masalah atau garis besar). Pakai isinya sebagai bahan utama, tapi tentukan sendiri perasaan penonton dan sudut pandangnya, lalu tulis dari sudut pandang penonton. Kalau dalilnya kosong, pilih dalil yang sahih dengan sumber yang jelas.';
 
 /** The writer's prompt for one round: the idea, the last script and the notes to follow. */
-function writerPrompt(post: JourneyPost, feedback: string): string {
+function writerPrompt(post: JourneyPost, feedback: string, voice: JourneyVoiceGender): string {
   return [
     `Ide renungan:\n${JSON.stringify(post.idea, null, 2)}`,
+    `Suara pembaca naskah ini: ${JOURNEY_VOICE_LABEL[voice]} (isi "voice": "${voice}"). Tulis narasi yang wajar diucapkan suara ini.`,
     post.idea.ownerNotes ? OWNER_NOTES_GUIDE : '',
     post.script ? `Naskah sebelumnya:\n${JSON.stringify(post.script, null, 2)}` : '',
     feedback,
@@ -81,6 +85,8 @@ export async function writeJourney(id: string): Promise<JourneyPost> {
   let post = getJourneyPost(id);
   if (!post) throw new Error(`Postingan journey ${id} tidak ditemukan`);
   let feedback = post.feedback ? `Catatan dari pemilik (WAJIB diikuti):\n${post.feedback}` : '';
+  // a rewrite keeps its narrator; a new script takes turns with the one before (women and men alike)
+  const voice = post.script?.voice ?? nextJourneyVoice(listJourneyPosts(), id);
 
   for (let round = 0; round <= maxRounds; round++) {
     setJourneyStatus(id, 'writing', 'penulis', round === 0 ? 'Mulai menulis naskah' : `Revisi otomatis ke-${round}`);
@@ -90,10 +96,10 @@ export async function writeJourney(id: string): Promise<JourneyPost> {
       schema: JourneyScriptSchema,
       maxTurns: WRITE_MAX_TURNS,
       onProgress: progress(id, 'journey-penulis'),
-      prompt: writerPrompt(post, feedback),
+      prompt: writerPrompt(post, feedback, voice),
     });
     post = updateJourneyPost(id, (p) => {
-      p.script = script;
+      p.script = { ...script, voice };
     });
 
     // a script that breaks the format goes back to the writer before spending a review on it

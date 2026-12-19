@@ -27,11 +27,9 @@ habis, merasa ditemani, lalu kembali bersandar kepada Allah.
 5. **hashtags**: 10–15 hashtag yang relevan dan memang dicari (campuran umum dan spesifik), tanpa tanda #.
 6. **shortTitle**: judul YouTube Shorts maksimal 80 karakter, berisi kata yang dicari orang.
 7. **title**: judul internal untuk dashboard.
-8. **voice**: siapa yang membacakan, `female` atau `male`, pilih yang paling cocok dengan materinya. Perempuan
-   untuk yang menenangkan dan memeluk (lelah, sedih, kehilangan, kisah muslimah). Laki-laki untuk yang
-   menguatkan dan meneguhkan (tanggung jawab, rezeki dan kerja, ayah dan suami, bangkit setelah jatuh, kisah
-   ketegasan). Kalau keduanya cocok, ganti dari pilihan postingan sebelumnya supaya bervariasi. Narasi harus
-   wajar diucapkan suara yang dipilih.
+8. **voice**: siapa yang membacakan, `female` atau `male`. Sudah ditentukan di permintaan (bergantian
+   perempuan dan laki-laki supaya penontonnya rata); isi persis seperti itu. Narasi harus wajar diucapkan
+   suara tersebut, dan tetap menyapa semua penonton, laki-laki maupun perempuan.
 
 ## 3 detik pertama (WAJIB, supaya tidak di-skip)
 - Kalimat pertama hook **maks 10 kata**, berisi perasaan penonton dengan kata-kata mereka sendiri **dan** alasan

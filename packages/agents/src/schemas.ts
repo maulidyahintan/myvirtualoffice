@@ -216,7 +216,7 @@ export const JourneyScriptSchema = z.object({
   caption: z.string().describe('caption body without hashtags, ending with a gentle invitation to trust in Allah'),
   hashtags: z.array(z.string()).min(5).max(20).describe('without the # sign'),
   shortTitle: z.string().max(90).describe('YouTube Shorts title, at most 80 characters'),
-  voice: z.enum(JOURNEY_VOICE_GENDERS).describe("narrator: 'female' or 'male', whichever fits the material"),
+  voice: z.enum(JOURNEY_VOICE_GENDERS).describe("narrator: 'female' or 'male', exactly as the request assigns"),
 });
 
 export const JourneyReviewSchema = z.object({

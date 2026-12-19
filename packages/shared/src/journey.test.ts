@@ -507,3 +507,18 @@ describe('postsToRetryAfterLimit', () => {
     expect(journey.postsToRetryAfterLimit(posts, '2026-12-18T09:00:00Z')).toEqual(['a']);
   });
 });
+
+describe('nextJourneyVoice', () => {
+  const post = (id: string, created: string, voice?: 'female' | 'male') => ({ id, created, script: { voice } as never });
+
+  it('takes turns with the latest written script, a man after a woman and back', () => {
+    expect(journey.nextJourneyVoice([post('a', '2026-12-01', 'male'), post('b', '2026-12-02', 'female')])).toBe('male');
+    expect(journey.nextJourneyVoice([post('a', '2026-12-01', 'female'), post('b', '2026-12-02', 'male')])).toBe('female');
+  });
+
+  it('starts with a woman, reads an older script without a voice as a woman, and skips the post being written', () => {
+    expect(journey.nextJourneyVoice([])).toBe('female');
+    expect(journey.nextJourneyVoice([post('a', '2026-12-01')])).toBe('male');
+    expect(journey.nextJourneyVoice([post('a', '2026-12-01', 'female'), post('b', '2026-12-02', 'female')], 'b')).toBe('male');
+  });
+});

@@ -62,6 +62,19 @@ export const JOURNEY_VOICES: Record<JourneyVoiceGender, { name: string; style: s
   },
 };
 
+/**
+ * The narrator of a new script: the other voice than the latest script before it, so women and men take turns and
+ * the posts reach both audiences. The first post gets the woman's voice.
+ */
+export function nextJourneyVoice(posts: readonly Pick<JourneyPost, 'id' | 'created' | 'script'>[], excludeId?: string): JourneyVoiceGender {
+  const latest = posts
+    .filter((p) => p.id !== excludeId && p.script)
+    .sort((a, b) => a.created.localeCompare(b.created))
+    .at(-1);
+  if (!latest) return DEFAULT_JOURNEY_VOICE;
+  return journeyVoiceGender(latest.script) === 'female' ? 'male' : 'female';
+}
+
 /** The voice of a post: its own choice, or the woman's voice for a post from before the choice existed. */
 export function journeyVoiceGender(script: Pick<JourneyScript, 'voice'> | undefined): JourneyVoiceGender {
   return script?.voice ?? DEFAULT_JOURNEY_VOICE;

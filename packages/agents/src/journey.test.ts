@@ -81,6 +81,19 @@ describe('writeJourney', () => {
     expect(runAgent.mock.calls.every(([spec]) => spec.guide === 'journey')).toBe(true);
   });
 
+  it('gives the next script the other voice than the one before, whatever the writer filled in', async () => {
+    const first = createJourneyPost(idea);
+    agentAnswers({ 'journey-penulis': [goodScript()], 'journey-reviewer': [approved] });
+    expect((await writeJourney(first.id)).script?.voice).toBe('female');
+
+    const second = createJourneyPost({ ...idea, feeling: 'takut masa depan' });
+    agentAnswers({ 'journey-penulis': [goodScript()], 'journey-reviewer': [approved] });
+    const done = await writeJourney(second.id);
+
+    expect(done.script?.voice).toBe('male');
+    expect(runAgent.mock.calls.filter(([spec]) => spec.peran === 'journey-penulis').at(-1)?.[0].prompt).toContain('Laki-laki');
+  });
+
   it('sends a script that breaks the format back to the writer before any review', async () => {
     const post = createJourneyPost(idea);
     const tooShort = { ...goodScript(), beats: goodScript().beats.map((b) => ({ ...b, narration: 'pendek' })) };
