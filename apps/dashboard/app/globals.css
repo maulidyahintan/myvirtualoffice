@@ -398,6 +398,11 @@ main:has(.halaman-papan) { padding-bottom: 20px; }
 .halaman-papan .kolom { display: flex; flex-direction: column; min-height: 0; padding-bottom: 0; }
 .halaman-papan .kolom-isi { flex: 1; min-height: 0; overflow-y: auto; padding: 2px 2px 70px; margin: 0 -2px; scrollbar-width: thin; }
 @media (max-width: 900px) { .halaman-papan { height: calc(100dvh - 62px - 40px); } }
+/* a board below other panels (Journey): as tall as the screen once scrolled to, each column scrolling on its own */
+.board.papan-penuh { height: calc(100dvh - 40px); overflow-y: hidden; padding-bottom: 4px; }
+.papan-penuh .kolom { display: flex; flex-direction: column; min-height: 0; padding-bottom: 0; }
+.papan-penuh .kolom-isi { flex: 1; min-height: 0; overflow-y: auto; padding: 2px 2px 70px; margin: 0 -2px; scrollbar-width: thin; }
+@media (max-width: 900px) { .board.papan-penuh { height: calc(100dvh - 62px - 40px); } }
 
 /* ---------- Jadwal Tayang: pilihan tampilan & kalender ---------- */
 .pilih-tampilan { display: inline-flex; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 3px; box-shadow: var(--bayang); }
