@@ -3,7 +3,7 @@ import { isBusy, loadConfig, metricsHistory, metricsMarker, monetizationOverview
 import { refreshMetrics, saveMonetizationGoals } from '@/app/actions';
 import { AutoRefresh } from '@/components/AutoRefresh';
 import { SubmitButton } from '@/components/SubmitButton';
-import { forecastText, formatDate, formatNumber, paceText, percentDone } from '@/lib/monetizationText';
+import { forecastText, formatDate, formatNumber, lastUpdatedText, paceText, percentDone } from '@/lib/monetizationText';
 
 const YOUTUBE_REQUIREMENTS =
   'Syarat YouTube Partner Program untuk pendapatan iklan: 1.000 subscriber, ditambah 4.000 jam tonton video panjang publik dalam 12 bulan atau 10 juta views Shorts dalam 90 hari.';
@@ -119,7 +119,11 @@ export function MonetizationView({ account }: { account: SocialAccount }) {
           <h1>💰 Monetisasi{account === 'journey' ? ' Tasnie Journey' : ''}</h1>
           <div className="muted">
             Perkiraan kapan YouTube dan Facebook bisa dimonetisasi, dihitung dari laju pertumbuhan 28 hari terakhir. Angka dicatat otomatis
-            sekali sehari{snapshot ? `; terakhir ${formatDate(snapshot.date)}` : ''} ({history.length} catatan).
+            sekali sehari ({history.length} catatan).
+          </div>
+          <div className="kecil" style={{ marginTop: 4 }}>
+            🕒 Data terakhir diperbarui: <b>{snapshot ? lastUpdatedText(snapshot.takenAt, cfg.timeZone, new Date()) : 'belum pernah'}</b>
+            {busy ? ' · sedang memperbarui…' : ''}
           </div>
         </div>
         <div className="row" style={{ gap: 8 }}>
