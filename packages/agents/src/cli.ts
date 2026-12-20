@@ -43,7 +43,7 @@ import { uploadJourneyToDriveLogged } from './drive/journeyDrive.ts';
 import { syncJourneyCalendarLogged } from './calendar/journeyCalendar.ts';
 import { readJourneySheetState, syncJourneySheetLogged } from './sheet/journeySheet.ts';
 import { currentKeys, paintBackground, readManifest, readPaintingSources } from './paintBackgrounds.ts';
-import { renderJourney } from './journeyRender.ts';
+import { renderJourney, renderJourneyCarousel } from './journeyRender.ts';
 import { publishJourney } from './journeyPublish.ts';
 import { writeJourneyCaptions } from './journeyCaptions.ts';
 import { illustrateJourney } from './journeyIllustrate.ts';
@@ -149,6 +149,15 @@ async function main() {
     }
     case 'journey-render':
       return runMarked(`journey-${need(arg1)}`, () => renderJourney(arg1!));
+    case 'journey-carousel-ulang':
+      // only the slides drawn again (the reel and its status stay), then Drive and the calendar get them
+      return runMarked(`journey-${need(arg1)}`, async () => {
+        const post = await renderJourneyCarousel(arg1!);
+        // only a post already in Drive (approved) is updated there; a new one goes up when it is approved
+        if (!post.drive) return;
+        await uploadJourneyToDriveLogged(arg1!);
+        await syncJourneyCalendarLogged(arg1!);
+      });
     case 'journey-render-ulang':
       // an approved post drawn again from its saved animation (no AI): it keeps its status and slot, and Drive and
       // the calendar get the new files; what is already on YouTube stays as it is

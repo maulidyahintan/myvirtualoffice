@@ -178,6 +178,33 @@ async function renderPlainSlides(post: JourneyPost, dir: string): Promise<string
 }
 
 /** Render the reel and carousel of a voiced post; ends waiting for the owner to watch and approve it. */
+/** Draw the carousel slides, zip them and note them on the post (the reel file stays as it is). */
+async function renderCarousel(post: JourneyPost, dir: string): Promise<void> {
+  const slides = await renderSlides(post, dir);
+  fs.rmSync(path.join(dir, CAROUSEL_ZIP), { force: true });
+  await run('zip', ['-j', '-q', path.join(dir, CAROUSEL_ZIP), ...slides.map((f) => path.join(dir, f))]);
+  updateJourneyPost(post.id, (p) => {
+    p.files = { reel: REEL_FILE, slides, carouselZip: CAROUSEL_ZIP };
+  });
+}
+
+/**
+ * Draw only the carousel again, from the saved animation (no AI unless the script changed since), keeping the
+ * post's status and its reel: for a new slide look on posts whose reel is already out.
+ */
+export async function renderJourneyCarousel(id: string): Promise<JourneyPost> {
+  const post = getJourneyPost(id);
+  if (!post?.script) throw new Error(`Postingan journey ${id} belum punya naskah`);
+  if (!post.files?.reel) throw new Error(`Postingan journey ${id} belum dirender`);
+  // refreshes the drawing library in the project; reuses the scenes while the script and voices are unchanged
+  if (hasScenes(path.join(journeyFilesDir(id), JOURNEY_ANIMATION_DIR))) await animateJourney(id);
+  await renderCarousel(getJourneyPost(id)!, journeyFilesDir(id));
+  updateJourneyPost(id, (p) => {
+    p.log.push({ time: new Date().toISOString(), by: 'video-creator', message: 'Carousel dirender ulang' });
+  });
+  return getJourneyPost(id)!;
+}
+
 export async function renderJourney(id: string, { keepStatus = false }: { keepStatus?: boolean } = {}): Promise<JourneyPost> {
   const post = getJourneyPost(id);
   if (!post?.script) throw new Error(`Postingan journey ${id} belum punya naskah`);
@@ -187,12 +214,7 @@ export async function renderJourney(id: string, { keepStatus = false }: { keepSt
   setJourneyStatus(id, 'rendering', 'video-creator', 'Merender reel & carousel');
   try {
     await renderReel(post, dir);
-    const slides = await renderSlides(post, dir);
-    fs.rmSync(path.join(dir, CAROUSEL_ZIP), { force: true });
-    await run('zip', ['-j', '-q', path.join(dir, CAROUSEL_ZIP), ...slides.map((f) => path.join(dir, f))]);
-    updateJourneyPost(id, (p) => {
-      p.files = { reel: REEL_FILE, slides, carouselZip: CAROUSEL_ZIP };
-    });
+    await renderCarousel(post, dir);
   } catch (error) {
     const message = error instanceof Error ? error.message : String(error);
     setJourneyStatus(id, statusAfterRender(previous, keepStatus, false), 'video-creator', `Render gagal: ${message.slice(0, 300)}`);
