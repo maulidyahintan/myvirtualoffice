@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { cellTick, mergeTicks, postTicks, postsFromTicks, sheetEpisodeLabel, sheetHeader, SHEET_TICK_COLUMNS } from './journeySheet.ts';
+import { cellTick, mergeTicks, overdueTicks, postTicks, postsFromTicks, sheetEpisodeLabel, sheetHeader, SHEET_TICK_COLUMNS } from './journeySheet.ts';
 
 const x = { at: 'x' };
 
@@ -60,5 +60,22 @@ describe('sheetEpisodeLabel', () => {
 describe('cellTick', () => {
   it('reads Google booleans and their text', () => {
     expect([true, 'TRUE', false, 'FALSE', '', undefined].map(cellTick)).toEqual([true, true, false, false, false, false]);
+  });
+});
+
+describe('overdueTicks', () => {
+  const times = ['05:00', '10:30', '18:00'];
+  const post = { scheduledFor: '2026-12-21T10:30' };
+
+  it('marks the clear boxes whose planned time has passed', () => {
+    // noon slot: IG & FB reels 12:00, TikTok 12:30, YouTube 10:30, carousels 15:30
+    const ticks = SHEET_TICK_COLUMNS.map((c) => c.kind === 'reel' && c.platform === 'youtube');
+    const overdue = overdueTicks(post, ticks, times, '2026-12-21T12:15');
+    expect(SHEET_TICK_COLUMNS.filter((_, i) => overdue[i]).map((c) => `${c.kind}:${c.platform}`)).toEqual(['reel:instagram', 'reel:facebook']);
+  });
+
+  it('marks nothing before the time, and never a ticked box', () => {
+    expect(overdueTicks(post, SHEET_TICK_COLUMNS.map(() => false), times, '2026-12-21T09:00').some(Boolean)).toBe(false);
+    expect(overdueTicks(post, SHEET_TICK_COLUMNS.map(() => true), times, '2026-12-22T09:00').some(Boolean)).toBe(false);
   });
 });

@@ -3,7 +3,7 @@
 // merging of ticks are tested without Google.
 import { statusAfterPosting, type JourneyCarouselPlatform, type JourneyPost, type JourneyReelPlatform, type JourneyStatus } from './journey.ts';
 import { tickedUploads } from './journeyPlanning.ts';
-import { planTimesOf } from './journeyCalendar.ts';
+import { planTimesOf, plannedPostingTime } from './journeyCalendar.ts';
 
 /** One tick column: a reel or the carousel on one platform. */
 export interface SheetTickColumn {
@@ -81,6 +81,22 @@ export function postsFromTicks(
 }
 
 /** Whether two tick lists are the same. */
+/**
+ * Per tick column, whether its planned posting time ("YYYY-MM-DDTHH:MM" local) has passed while its box is still
+ * clear: the boxes the sheet paints red.
+ */
+export function overdueTicks(
+  post: Pick<JourneyPost, 'scheduledFor' | 'postingPlan'>,
+  ticks: readonly boolean[],
+  times: readonly string[] | undefined,
+  nowLocal: string,
+): boolean[] {
+  return SHEET_TICK_COLUMNS.map((column, i) => {
+    const due = plannedPostingTime(post, times, column.kind, column.platform);
+    return !ticks[i] && due !== undefined && due < nowLocal;
+  });
+}
+
 /** Whether every box of a row is ticked: posted everywhere, so the row is hidden to keep the list short. */
 export const isAllTicked = (ticks: readonly boolean[]) => ticks.length > 0 && ticks.every(Boolean);
 

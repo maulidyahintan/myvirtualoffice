@@ -13,6 +13,8 @@ import {
   SHEET_TITLE,
   cellTick,
   isAllTicked,
+  isoToLocal,
+  overdueTicks,
   listJourneyPosts,
   loadConfig,
   mergeTicks,
@@ -85,6 +87,26 @@ function headerFormat(sheetId: number): sheets_v4.Schema$Request[] {
   ];
 }
 
+/** A box whose posting time passed without a tick; the others go back to white. */
+const OVERDUE_FILL = { red: 0.96, green: 0.6, blue: 0.6 };
+const CLEAR_FILL = { red: 1, green: 1, blue: 1 };
+
+/** Paint each row's overdue boxes red and the rest white. */
+function overdueColours(rows: JourneySheetState['rows'], sheetId: number, nowLocal: string): sheets_v4.Schema$Request[] {
+  const times = loadConfig().journeySchedule?.times;
+  return Object.entries(rows).map(([id, { row, ticks }]) => {
+    const post = listJourneyPosts().find((p) => p.id === id)!;
+    const overdue = overdueTicks(post, ticks, times, nowLocal);
+    return {
+      updateCells: {
+        range: range(row - 1, row, FIRST_TICK_COLUMN, SHEET_ID_COLUMN, sheetId),
+        rows: [{ values: overdue.map((late) => ({ userEnteredFormat: { backgroundColor: late ? OVERDUE_FILL : CLEAR_FILL } })) }],
+        fields: 'userEnteredFormat.backgroundColor',
+      },
+    };
+  });
+}
+
 /** Hide the rows posted everywhere and show the others again (a box cleared brings its row back). */
 function rowVisibility(rows: JourneySheetState['rows'], sheetId: number): sheets_v4.Schema$Request[] {
   return Object.values(rows).map(({ row, ticks }) => ({
@@ -143,7 +165,11 @@ function takeTicks(post: JourneyPost, ticks: boolean[], nowIso: string): void {
  * Sync the sheet and the dashboard: new approved posts get a row at the bottom (rows never move, so the owner's
  * place stays), each post takes the boxes changed in the sheet, and the sheet takes every post's ticks.
  */
-export async function syncJourneySheet(api: SheetsApi | undefined = sheetsClient(), nowIso = new Date().toISOString()): Promise<JourneySheetState> {
+export async function syncJourneySheet(
+  api: SheetsApi | undefined = sheetsClient(),
+  nowIso = new Date().toISOString(),
+  nowLocal = isoToLocal(new Date().toISOString(), loadConfig().timeZone).slice(0, 16),
+): Promise<JourneySheetState> {
   if (!api) throw new Error('Google belum terhubung. Jalankan sekali: npm run auth:drive');
   const state = readJourneySheetState() ?? (await createSheet(api));
   // the header carries the posting times, so it follows the schedule each time
@@ -171,6 +197,7 @@ export async function syncJourneySheet(api: SheetsApi | undefined = sheetsClient
           { setDataValidation: { range: range(SHEET_HEADER_ROWS, lastRow, FIRST_TICK_COLUMN, SHEET_ID_COLUMN, state.sheetId), rule: { condition: { type: 'BOOLEAN' } } } },
           { repeatCell: { range: range(SHEET_HEADER_ROWS, lastRow, FIRST_TICK_COLUMN, SHEET_ID_COLUMN, state.sheetId), cell: { userEnteredFormat: { horizontalAlignment: 'CENTER' } }, fields: 'userEnteredFormat.horizontalAlignment' } },
           ...rowVisibility(rows, state.sheetId),
+          ...overdueColours(rows, state.sheetId, nowLocal),
           // sheets made before the header carried times: let its lines wrap
           { repeatCell: { range: range(0, SHEET_HEADER_ROWS, 0, SHEET_ID_COLUMN, state.sheetId), cell: { userEnteredFormat: { wrapStrategy: 'WRAP' } }, fields: 'userEnteredFormat.wrapStrategy' } },
         ],
