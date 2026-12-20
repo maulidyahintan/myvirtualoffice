@@ -1,5 +1,14 @@
 [
   {
+    "id": "d895b8a9-1d66-42bd-9386-dba63560ebe6",
+    "time": "2026-12-20T09:25:31.026Z",
+    "kind": "error",
+    "title": "Gagal mengirim ke Facebook: Bilang Sudah Cuci Tangan, Padahal Belum! | Belajar Jujur",
+    "message": "Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+    "link": "/episode/harus-jujur-tidak-boleh-bohong-4601",
+    "read": false
+  },
+  {
     "id": "7227ef58-6928-4629-bc83-2315163912bc",
     "time": "2026-12-19T09:22:48.060Z",
     "kind": "error",

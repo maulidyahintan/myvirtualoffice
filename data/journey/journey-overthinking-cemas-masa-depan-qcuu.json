@@ -2,7 +2,7 @@
   "id": "journey-overthinking-cemas-masa-depan-qcuu",
   "status": "ready",
   "created": "2026-12-16T13:19:35.574Z",
-  "updated": "2026-12-20T09:18:12.568Z",
+  "updated": "2026-12-20T09:25:29.132Z",
   "idea": {
     "theme": "overthinking & cemas masa depan",
     "feeling": "aku capek sama pikiranku sendiri. Semua skenario buruk udah kubayangin. Rasanya kayak harus ngatur dan mikirin semuanya sendirian, padahal aku nggak sanggup",
@@ -142,6 +142,21 @@
     },
     {
       "time": "2026-12-20T09:18:12.568Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
+    },
+    {
+      "time": "2026-12-20T09:24:43.100Z",
+      "by": "video-creator",
+      "message": "Carousel dirender ulang"
+    },
+    {
+      "time": "2026-12-20T09:25:27.102Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (9 file)"
+    },
+    {
+      "time": "2026-12-20T09:25:29.132Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 4 acara"
     }
@@ -390,7 +405,7 @@
   "drive": {
     "folderId": "1DqrBDrf60RqX8oL8jbI2VYq7yfxIF1pd",
     "url": "https://drive.google.com/drive/folders/1DqrBDrf60RqX8oL8jbI2VYq7yfxIF1pd",
-    "uploadedAt": "2026-12-20T08:14:58.582Z",
+    "uploadedAt": "2026-12-20T09:25:27.102Z",
     "files": {
       "reel.mp4": "1Q1kMVLOUfZFc3iG6T8mbGGXOClphyT4B",
       "slide-01.jpg": "1BVr_IjqJJJScbcaxErP40VcjNlZMZFY6",
@@ -410,7 +425,7 @@
       "reel-tiktok": "rh3sdcpm97t1d7hkhq05gh84fs",
       "carousel": "v7qfi4tp9tcu0e40fvc62th55k"
     },
-    "syncedAt": "2026-12-20T09:18:12.568Z"
+    "syncedAt": "2026-12-20T09:25:29.132Z"
   },
   "note": "Reel & carousel dirender ulang; status tetap",
   "postingPlan": "morning"

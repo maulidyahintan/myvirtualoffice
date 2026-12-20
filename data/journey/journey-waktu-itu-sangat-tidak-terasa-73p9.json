@@ -2,7 +2,7 @@
   "id": "journey-waktu-itu-sangat-tidak-terasa-73p9",
   "status": "needs_review",
   "created": "2026-12-19T00:47:48.093Z",
-  "updated": "2026-12-20T08:14:10.879Z",
+  "updated": "2026-12-20T09:21:45.484Z",
   "idea": {
     "theme": "waktu itu sangat tidak terasa",
     "feeling": "sadar ga sih klo waktu itu sangat cepat, perasaan baru kemaren kita jadi…",
@@ -100,6 +100,21 @@
       "time": "2026-12-20T08:14:10.879Z",
       "by": "video-creator",
       "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-20T09:21:07.189Z",
+      "by": "video-creator",
+      "message": "Carousel dirender ulang"
+    },
+    {
+      "time": "2026-12-20T09:21:45.481Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-20T09:21:45.484Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 0 acara"
     }
   ],
   "note": "Reel & carousel siap ditonton",
@@ -340,5 +355,26 @@
       "slide-08.jpg"
     ],
     "carouselZip": "carousel.zip"
+  },
+  "drive": {
+    "folderId": "12QP8PS4DAUuq2AYbF5CpKezcGVypUc1T",
+    "url": "https://drive.google.com/drive/folders/12QP8PS4DAUuq2AYbF5CpKezcGVypUc1T",
+    "uploadedAt": "2026-12-20T09:21:45.481Z",
+    "files": {
+      "reel.mp4": "1QfeRbTcfy5Fd8lFUcU7BPLddUDvAe9Q2",
+      "slide-01.jpg": "1wM2q-hZCxLyLsX2oQeOdYeWu8y12G3JL",
+      "slide-02.jpg": "1kg2A7WQakqtFSwrvL5BqTxAg-PxhhnDf",
+      "slide-03.jpg": "1y8Q2d6kfczXXOmGAuqQ8l75Px62aZV-J",
+      "slide-04.jpg": "1VCMa2LkiI2byjQVbAWgQnAjm0bjG6sY9",
+      "slide-05.jpg": "1medx0aG63p5e6fZ9sM8Z0K9jSW4xIrbc",
+      "slide-06.jpg": "1oqJTmaegnEPh7SuuuxsgvR3veeEWndkF",
+      "slide-07.jpg": "1z91Y2cVLKrArHLHBTB-1TUPl_EuDJkye",
+      "slide-08.jpg": "1s_xpTWjLWD90qmV9p_nVsp-BZVZnnjBL",
+      "caption.txt": "1Ulda2IoeJCOsAuc2MtrpSa8RQBd7O_vp"
+    }
+  },
+  "calendar": {
+    "events": {},
+    "syncedAt": "2026-12-20T09:21:45.484Z"
   }
 }
