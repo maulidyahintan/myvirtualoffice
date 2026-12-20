@@ -1,8 +1,8 @@
 {
   "id": "mochi-minum-air-wudhu-mamas-masih-boleh--350e",
   "created": "2026-12-19T00:54:12.369Z",
-  "modified": "2026-12-19T06:36:52.639Z",
-  "status": "needs_script_approval",
+  "modified": "2026-12-19T12:44:40.596Z",
+  "status": "needs_audio",
   "idea": {
     "title": "Mochi Minum Air Wudhu Mamas! Masih Boleh Dipakai?",
     "series": "kenapa-ya",
@@ -52,9 +52,49 @@
       "time": "2026-12-19T06:36:52.639Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-19T12:36:20.940Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-19T12:36:22.036Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-19T12:36:30.958Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-19T12:36:38.755Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-19T12:36:39.240Z",
+      "by": "sutradara",
+      "message": "Adegan 1 butuh aksi baru \"pointing-at-cat\" (Mamas dengan lengan baju tergulung menunjuk kaget ke arah Mochi yang sedang menjilat air dari gayung di tempat wudhu, badan sedikit mundur.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-19T12:36:39.241Z",
+      "by": "sutradara",
+      "message": "Adegan 3 butuh aksi baru \"petting-cat\" (Mamas berjongkok sambil tertawa kecil lalu mengelus punggung Mochi pelan-pelan dengan satu tangan, pecinya sedikit basah terkena percikan bersin Mochi.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-19T12:36:39.242Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-19T12:44:40.596Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"pointing-at-cat\" sudah tersedia untuk adegan 1; klik \"Pakai di adegan\" di halaman Aksi Baru"
     }
   ],
-  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
   "script": {
     "title": "Mochi Minum Air Wudhu Mamas! Masih Boleh Dipakai?",
     "summary": "Mamas kaget karena Mochi minum dari wadah air wudhunya. Mamas ragu, apakah airnya masih boleh dipakai? Ibu menjelaskan bahwa kucing tidak najis, berdasarkan sabda Rasulullah ﷺ (HR. Abu Dawud no. 75, at-Tirmidzi no. 92). Jadi air wudhu itu tetap boleh dipakai dan Mochi tidak perlu diusir. Kucing kita sayangi.",
@@ -111,5 +151,189 @@
       "Terjemah dalil 1: 'Kucing itu tidak najis. Ia termasuk hewan (jantan dan betina) yang berkeliling di sekitar kalian.' Pastikan sesuai terjemah yang channel rujuk.",
       "Catatan fiqih: hukum asal air sisa minum kucing memang suci. Para ulama mengecualikan kasus ketika ada najis yang terlihat di mulut kucing, misalnya sehabis makan bangkai. Untuk Shorts ini tidak perlu dibahas, tapi pertimbangkan apakah kalimat 'Airnya tetap boleh dipakai!' di scene 4 perlu dilunakkan."
     ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ibu! Mochi minum air wudhu Mamas! Masih boleh dipakai?",
+      "background": "ablution",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "surprised",
+      "screenText": "Mochi minum air wudhu?",
+      "voiceTone": "kaget dan bingung",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "drinking-from-bowl"
+        },
+        {
+          "character": "mamas",
+          "action": "startled"
+        },
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Masih boleh"
+        }
+      ],
+      "requestedAction": {
+        "name": "pointing-at-cat",
+        "character": "mamas",
+        "description": "Mamas dengan lengan baju tergulung menunjuk kaget ke arah Mochi yang sedang menjilat air dari gayung di tempat wudhu, badan sedikit mundur."
+      },
+      "moods": [
+        {
+          "character": "mochi",
+          "expression": "calm"
+        },
+        {
+          "character": "mother",
+          "expression": "calm"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Masih boleh"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Boleh, Mas! Rasulullah bersabda, artinya: 'Kucing itu tidak najis. Ia termasuk hewan yang berkeliling di sekitar kalian.' Hadits riwayat Abu Dawud dan Tirmidzi.",
+      "background": "ablution",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Kucing tidak najis",
+      "prayer": {
+        "arabic": "إِنَّهَا لَيْسَتْ بِنَجَسٍ، إِنَّهَا مِنَ الطَّوَّافِينَ عَلَيْكُمْ وَالطَّوَّافَاتِ",
+        "latin": "",
+        "meaning": "Kucing itu tidak najis. Ia termasuk hewan (jantan dan betina) yang berkeliling di sekitar kalian. (HR. Abu Dawud no. 75, at-Tirmidzi no. 92 (hasan shahih), an-Nasa'i no. 68, dari Abu Qatadah radhiyallahu 'anhu; dishahihkan Al-Albani)"
+      },
+      "voiceTone": "lembut dan menenangkan",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mochi",
+          "action": "drinking-from-bowl"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "tidak najis"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Jadi Mochi tidak usah diusir, ya, Bu?",
+      "background": "ablution",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Tidak diusir",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "sneezing-and-rolling"
+        }
+      ],
+      "requestedAction": {
+        "name": "petting-cat",
+        "character": "mamas",
+        "description": "Mamas berjongkok sambil tertawa kecil lalu mengelus punggung Mochi pelan-pelan dengan satu tangan, pecinya sedikit basah terkena percikan bersin Mochi."
+      },
+      "moods": [
+        {
+          "character": "mochi",
+          "expression": "calm"
+        },
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Betul. Kucing itu disayangi, bukan diusir. Kalau Mochi minum air wudhu lagi? Airnya tetap boleh dipakai!",
+      "background": "ablution",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Kucing disayangi",
+      "voiceTone": "hangat dan ceria",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "licking",
+          "at": "disayangi"
+        },
+        {
+          "character": "mamas",
+          "action": "doing-wudhu",
+          "at": "Airnya"
+        },
+        {
+          "character": "mochi",
+          "action": "grooming-tail",
+          "at": "Airnya"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        },
+        {
+          "character": "mamas",
+          "expression": "calm",
+          "at": "Airnya"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Kucing Minum Air Wudhu! Masih Boleh Dipakai?",
+    "description": "Mochi minum air wudhu Mamas! Apakah air wudhu bekas diminum kucing masih boleh dipakai? Ibu menjelaskan bahwa kucing tidak najis, jadi airnya tetap boleh dipakai (HR. Abu Dawud no. 75, at-Tirmidzi no. 92, hasan shahih).\n#Shorts #CeritaIslamiAnak #BelajarWudhu",
+    "tags": [
+      "kucing minum air wudhu",
+      "apakah kucing najis",
+      "air wudhu bekas kucing",
+      "belajar wudhu anak",
+      "cerita islami anak",
+      "fiqih anak",
+      "hadits tentang kucing",
+      "shorts islami anak",
+      "kenapa ya",
+      "mamas dan mochi"
+    ],
+    "thumbnailText": "Kucing Najis?"
   }
 }

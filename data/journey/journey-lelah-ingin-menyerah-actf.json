@@ -2,7 +2,7 @@
   "id": "journey-lelah-ingin-menyerah-actf",
   "status": "ready",
   "created": "2026-12-16T10:19:11.331Z",
-  "updated": "2026-12-19T11:04:02.017Z",
+  "updated": "2026-12-20T08:12:56.948Z",
   "idea": {
     "theme": "lelah & ingin menyerah",
     "feeling": "capek banget, rasanya pengen berhenti aja dari semuanya. Bahkan sempat kepikiran 'andai aku nggak pernah ada'",
@@ -249,6 +249,21 @@
       "time": "2026-12-19T11:04:02.017Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-20T08:12:54.359Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (11 file)"
+    },
+    {
+      "time": "2026-12-20T08:12:55.920Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
+    },
+    {
+      "time": "2026-12-20T08:12:55.922Z",
+      "by": "spreadsheet",
+      "message": "Centang diperbarui dari Google Spreadsheet"
     }
   ],
   "script": {
@@ -577,15 +592,24 @@
   },
   "scheduledFor": "2026-12-20T11:00",
   "posted": {
+    "instagram": {
+      "at": "2026-12-20T08:12:55.922Z"
+    },
+    "tiktok": {
+      "at": "2026-12-20T08:12:55.922Z"
+    },
     "youtube": {
       "at": "2026-12-18T14:42:37.931Z",
       "url": "https://www.youtube.com/shorts/5GG3QKXWzF8"
+    },
+    "facebook": {
+      "at": "2026-12-20T08:12:55.922Z"
     }
   },
   "drive": {
     "folderId": "1UVX12xOn-q27jhaeNTfEGxDff_WxW-9y",
     "url": "https://drive.google.com/drive/folders/1UVX12xOn-q27jhaeNTfEGxDff_WxW-9y",
-    "uploadedAt": "2026-12-19T10:48:48.639Z",
+    "uploadedAt": "2026-12-20T08:12:54.359Z",
     "files": {
       "reel.mp4": "1f0FhyOGDuNOfeA9ir6e02AfiTl84KzyO",
       "slide-01.jpg": "1xVWJTkJGfqKbg7098aqEeAcF6gGVEoUk",
@@ -603,9 +627,12 @@
   "calendar": {
     "events": {
       "reel": "q1rrd1uroq4g21jle0e77g75r4",
+      "reel-tiktok": "7ah9emnhooqujbk9em21p80nfg",
       "carousel": "aomuotdigditg52eouj7uf6j6k"
     },
-    "syncedAt": "2026-12-19T11:04:02.017Z"
+    "syncedAt": "2026-12-20T08:12:55.920Z"
   },
-  "note": "Reel & carousel dirender ulang; status tetap"
+  "note": "Reel & carousel dirender ulang; status tetap",
+  "postingPlan": "noon",
+  "carouselPosted": {}
 }

@@ -1,0 +1,155 @@
+{
+  "id": "journey-pelit-dan-kikir-i3xf",
+  "status": "needs_script_approval",
+  "created": "2026-12-20T08:11:55.875Z",
+  "updated": "2026-12-20T08:13:01.438Z",
+  "idea": {
+    "theme": "pelit dan kikir",
+    "feeling": "pernah ga sih mikir, sayang uangnya mau diamalin, sayang uangnya buat bantu…",
+    "angle": "",
+    "evidence": "",
+    "ownerNotes": "pernah ga sih mikir, sayang uangnya mau diamalin, sayang uangnya buat bantu saudara, sayang uangnya buat umroh, mending ditabung aja deh. beli rumah, mobil, jalan jalan mampu, tapi amal ibadah dan umroh sulit ?"
+  },
+  "log": [
+    {
+      "time": "2026-12-20T08:11:55.875Z",
+      "by": "pemilik",
+      "message": "Ide: pernah ga sih mikir, sayang uangnya mau diamalin, sayang uangnya buat bantu…"
+    },
+    {
+      "time": "2026-12-20T08:11:55.876Z",
+      "by": "pemilik",
+      "message": "Ide dari pemilik; langsung ditulis"
+    },
+    {
+      "time": "2026-12-20T08:11:56.658Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-20T08:13:01.438Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    }
+  ],
+  "note": "Naskah siap diperiksa",
+  "script": {
+    "title": "Sayang Uang untuk Sedekah, tapi Mampu untuk Liburan (Saba: 39)",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Sayang uangnya kalau buat sedekah, tapi buat liburan mampu? Ini untukmu.",
+        "onScreen": "Sayang uang buat sedekah, tapi liburan mampu?"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Buat rumah, mobil, jalan-jalan, rasanya selalu ada jalan. Tapi buat bantu saudara, sedekah, atau niat umroh, hati tiba-tiba bilang, mending ditabung dulu. Takut kekurangan itu manusiawi. Kita semua pernah merasakannya.",
+        "onScreen": "Untuk dunia selalu ada jalan. Untuk memberi, kok terasa berat?"
+      },
+      {
+        "kind": "verse",
+        "narration": "Allah berfirman, apa saja yang kamu infakkan, Allah akan menggantinya. Dan Allah adalah sebaik-baik pemberi rezeki.",
+        "onScreen": "Apa pun yang kamu infakkan, Allah akan menggantinya.",
+        "arabic": "وَمَا أَنفَقْتُم مِّن شَيْءٍ فَهُوَ يُخْلِفُهُ ۖ وَهُوَ خَيْرُ الرَّازِقِينَ",
+        "source": "QS. Saba': 39"
+      },
+      {
+        "kind": "story",
+        "narration": "Nabi pernah mengingatkan, harta kita yang sebenarnya hanya tiga. Yang kita makan lalu habis, yang kita pakai lalu usang, dan yang kita berikan, itulah yang benar-benar tersimpan.",
+        "onScreen": "Yang ditabung bisa ditinggal. Yang disedekahkan, tersimpan selamanya.",
+        "source": "HR. Muslim no. 2959"
+      },
+      {
+        "kind": "step",
+        "narration": "Hari ini, coba sisihkan sedikit saja. Sepuluh ribu pun cukup, untuk saudara atau masjid terdekat. Lalu bisikkan, ya Allah, lapangkan hatiku untuk memberi.",
+        "onScreen": "Hari ini: sisihkan sedikit, walau sepuluh ribu."
+      },
+      {
+        "kind": "cta",
+        "narration": "Mari kita percayakan rezeki kepada Allah, agar hati lebih lapang.",
+        "onScreen": "Percayakan rezekimu kepada Allah."
+      }
+    ],
+    "evidences": [
+      {
+        "text": "وَمَا أَنفَقْتُم مِّن شَيْءٍ فَهُوَ يُخْلِفُهُ ۖ وَهُوَ خَيْرُ الرَّازِقِينَ — Dan apa saja yang kamu infakkan, Allah akan menggantinya, dan Allah adalah sebaik-baik pemberi rezeki.",
+        "source": "QS. Saba': 39"
+      },
+      {
+        "text": "يَقُولُ الْعَبْدُ مَالِي مَالِي، إِنَّمَا لَهُ مِنْ مَالِهِ ثَلَاثٌ: مَا أَكَلَ فَأَفْنَى، أَوْ لَبِسَ فَأَبْلَى، أَوْ أَعْطَى فَاقْتَنَى، وَمَا سِوَى ذَلِكَ فَهُوَ ذَاهِبٌ وَتَارِكُهُ لِلنَّاسِ — Seorang hamba berkata, 'Hartaku, hartaku.' Padahal hartanya hanya tiga: yang ia makan lalu habis, yang ia pakai lalu usang, atau yang ia berikan lalu tersimpan (untuk akhiratnya). Selain itu akan pergi dan ia tinggalkan untuk orang lain.",
+        "source": "HR. Muslim no. 2959"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Sayang uangnya…",
+        "body": "Buat liburan mampu. Buat sedekah, bantu saudara, atau umroh, kok terasa berat?"
+      },
+      {
+        "kind": "body",
+        "title": "Kamu nggak sendirian",
+        "body": "Rumah, mobil, jalan-jalan, selalu ada jalan. Tapi saat mau memberi, hati berbisik: mending ditabung dulu. Takut kekurangan itu manusiawi. Kita semua pernah merasakannya."
+      },
+      {
+        "kind": "verse",
+        "title": "Janji Allah",
+        "body": "Apa saja yang kamu infakkan, Allah akan menggantinya. Dan Allah adalah sebaik-baik pemberi rezeki.",
+        "arabic": "وَمَا أَنفَقْتُم مِّن شَيْءٍ فَهُوَ يُخْلِفُهُ ۖ وَهُوَ خَيْرُ الرَّازِقِينَ",
+        "source": "QS. Saba': 39"
+      },
+      {
+        "kind": "body",
+        "title": "Hartamu yang sebenarnya",
+        "body": "Hanya tiga: yang kamu makan lalu habis, yang kamu pakai lalu usang, dan yang kamu berikan, itulah yang tersimpan. Selebihnya akan ditinggalkan untuk orang lain.",
+        "source": "HR. Muslim no. 2959"
+      },
+      {
+        "kind": "body",
+        "title": "Pelan-pelan saja",
+        "body": "Yang ditabung bisa ditinggal. Yang disedekahkan, tersimpan selamanya."
+      },
+      {
+        "kind": "body",
+        "title": "Langkah kecil hari ini",
+        "body": "Sisihkan sedikit, walau sepuluh ribu, untuk saudara atau masjid terdekat. Lalu bisikkan: \"Ya Allah, lapangkan hatiku untuk memberi.\""
+      },
+      {
+        "kind": "cta",
+        "body": "Mari kita percayakan rezeki kepada Allah, agar hati lebih lapang."
+      }
+    ],
+    "caption": "Pernah nggak sih, mau sedekah tapi langsung mikir, \"sayang ah, mending ditabung\"? Padahal untuk rumah, mobil, atau jalan-jalan, rasanya selalu bisa diusahakan. Tapi untuk bantu saudara, beramal, atau niat umroh, tiba-tiba terasa berat.\n\nRasa takut kekurangan itu manusiawi. Tapi Allah sudah berjanji: apa saja yang kita infakkan, Allah akan menggantinya, dan Allah sebaik-baik pemberi rezeki (QS. Saba': 39).\n\nNabi juga mengingatkan, harta kita yang sebenarnya hanya yang kita makan, yang kita pakai, dan yang kita berikan. Yang terakhir itulah yang benar-benar tersimpan untuk kita (HR. Muslim no. 2959).\n\nMulai dari yang kecil saja hari ini. Mari kita percayakan rezeki kepada Allah, dan minta kepada Allah agar hati kita dilapangkan untuk memberi.",
+    "hashtags": [
+      "sedekah",
+      "keutamaansedekah",
+      "rezeki",
+      "pelit",
+      "kikir",
+      "renunganislam",
+      "pengingatdiri",
+      "nasihatislami",
+      "muslimah",
+      "hijrah",
+      "tawakal",
+      "quotesislami",
+      "dakwahislam",
+      "tasniejourney"
+    ],
+    "shortTitle": "Sayang Uang Buat Sedekah? Ini Janji Allah di QS. Saba 39",
+    "voice": "female"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "Dalil sudah dicek dan benar: teks Arab QS. Saba': 39 (bagian akhir ayat) cocok, dan artinya sesuai. HR. Muslim no. 2959 (dari Abu Hurairah, 'mālī mālī… a'ṭā faqtanā') shahih, nomor dan maknanya juga tepat. Tidak ada visualisasi, khilafiyah tajam, atau huruf Arab di narasi. Kata 'Dia' juga tidak dipakai.",
+      "Hook (opsional): 9 kata dan menyebut keadaan penonton, jadi sudah memenuhi aturan. Namun kalimat 'tapi buat liburan mampu?' bisa terasa menyindir. Kalau mau lebih lembut, bisa diganti 'Mau sedekah, tapi hati bilang sayang uangnya? Ini untukmu.' Teks layar boleh tetap seperti sekarang.",
+      "Beat story / slide 5 (opsional): 'Yang ditabung bisa ditinggal' bisa terdengar seolah menabung itu salah. Usul: 'Yang kita simpan akan kita tinggalkan. Yang kita berikan, tersimpan untuk akhirat kita.' Ini lebih dekat dengan makna 'faqtanā' dan lebih tepat daripada kata 'selamanya'.",
+      "Slide 5: judul 'Pelan-pelan saja' tidak cocok dengan isinya. Ganti dengan 'Yang benar-benar tersimpan', atau pindahkan judul 'Pelan-pelan saja' ke slide langkah kecil.",
+      "Beat feeling (opsional): bisa ditambah setengah kalimat bahwa menabung dan menikmati rezeki itu tidak salah, supaya penonton yang suka liburan tidak merasa dihakimi. Contoh: 'Menabung itu baik, kok. Hanya saja…'",
+      "Doa di langkah kecil ('ya Allah, lapangkan hatiku untuk memberi') adalah doa bebas, bukan doa ma'tsur. Jadi sudah benar tidak diberi sumber. Jangan beri label 'doa Nabi' di caption atau di layar."
+    ]
+  }
+}

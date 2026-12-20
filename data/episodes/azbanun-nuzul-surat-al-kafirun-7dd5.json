@@ -1,8 +1,8 @@
 {
   "id": "azbanun-nuzul-surat-al-kafirun-7dd5",
   "created": "2026-12-18T07:01:01.867Z",
-  "modified": "2026-12-18T07:02:01.047Z",
-  "status": "needs_script_approval",
+  "modified": "2026-12-19T12:36:49.871Z",
+  "status": "needs_audio",
   "idea": {
     "title": "azbanun nuzul surat al kafirun",
     "series": "asbabun-nuzul",
@@ -53,10 +53,40 @@
       "time": "2026-12-18T07:02:01.047Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-19T12:36:30.605Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-19T12:36:31.311Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-19T12:36:42.448Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-19T12:36:49.448Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-19T12:36:49.870Z",
+      "by": "sutradara",
+      "message": "Adegan 4 butuh aksi baru \"shaking-head-no\" (Mochi duduk di atas bantal lalu menggelengkan kepala ke kiri-kanan berkali-kali dengan lucu seperti berkata 'tidak', badannya ikut bergoyang sampai hampir terguling dari bantal, lalu duduk tegak lagi.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-19T12:36:49.871Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
     }
   ],
   "twin": "azbanun-nuzul-surat-al-kafirun-d6e8",
-  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
   "script": {
     "title": "Tawaran Aneh untuk Rasulullah ﷺ | Asbabun Nuzul Surat Al-Kafirun",
     "summary": "Shorts asbabun nuzul untuk anak 4–6 tahun. Pemimpin Quraisy menawarkan Rasulullah ﷺ untuk bergantian menyembah: setahun menyembah berhala, setahun menyembah Allah. Allah menjawab dengan Surat Al-Kafirun. Mamas membaca ayat terakhirnya, lalu Ibu menjelaskan arti toleransi: kita tetap baik kepada semua teman, tetapi ibadah hanya untuk Allah. Penutup kembali ke hook: \"tawaran aneh tadi? Jawabannya tegas: tidak!\" Total ±54 kata. Catatan: kisah sebab turunnya surat ini adalah riwayat yang dinukil para ahli tafsir (Ath-Thabari, Ibnu Katsir), bukan hadits Bukhari/Muslim, jadi narasinya tidak menyebut \"hadits\" dan tidak mengarang dialog Nabi.",
@@ -121,5 +151,177 @@
       "Cek pengucapan TTS: apakah 'ﷺ' dibaca 'shallallahu 'alaihi wa sallam'? Kalau iya, durasinya bertambah. Cek juga apakah 'dīnukum' / 'dīn' dengan diakritik dibaca dengan benar oleh suara Mamas.",
       "Pastikan teks Arab ayat yang tampil di layar pada scene 3 berharakat lengkap dan benar."
     ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Ada tawaran aneh untuk Rasulullah ﷺ. Apa jawabannya?",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "thinking",
+      "screenText": "Tawaran aneh?",
+      "voiceTone": "bercerita penasaran dan lembut",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "desert",
+          "at": "untuk Rasulullah",
+          "until": "Apa jawabannya?"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        },
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Apa jawabannya?"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Pemimpin Quraisy menawarkan bergantian. Setahun menyembah berhala mereka. Setahun menyembah Allah. Allah menjawab dengan Surat Al-Kafirun. Ayat terakhirnya berbunyi:",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "thinking",
+      "screenText": "Surat Al-Kafirun",
+      "props": [
+        "quran-stand"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "quran",
+          "at": "Allah menjawab"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "desert",
+          "at": "Pemimpin Quraisy",
+          "until": "Allah menjawab"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Allah menjawab"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Lakum dīnukum wa liya dīn.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "لَكُمْ دِينُكُمْ وَلِيَ دِينِ",
+        "latin": "Lakum dīnukum wa liya dīn.",
+        "meaning": "Untukmu agamamu, dan untukku agamaku. (QS. Al-Kafirun: 6)"
+      },
+      "props": [
+        "quran-stand"
+      ],
+      "voiceTone": "tenang dan khusyuk",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "reading-quran"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya, untukmu agamamu, untukku agamaku. Kita tetap baik kepada semua teman. Tapi ibadah hanya untuk Allah. Jadi, tawaran aneh tadi? Jawabannya tegas: tidak!",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Hanya untuk Allah",
+      "props": [
+        "pillow"
+      ],
+      "voiceTone": "lembut lalu tegas di akhir",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders",
+          "at": "Kita tetap baik"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Tapi ibadah"
+        }
+      ],
+      "requestedAction": {
+        "name": "shaking-head-no",
+        "character": "mochi",
+        "description": "Mochi duduk di atas bantal lalu menggelengkan kepala ke kiri-kanan berkali-kali dengan lucu seperti berkata 'tidak', badannya ikut bergoyang sampai hampir terguling dari bantal, lalu duduk tegak lagi."
+      },
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Jadi, tawaran aneh tadi?"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Jawabannya tegas"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Asbabun Nuzul Al-Kafirun: Tawaran Aneh untuk Rasulullah ﷺ",
+    "description": "Kenapa Surat Al-Kafirun turun? Pemimpin Quraisy menawarkan ibadah bergantian, lalu Allah menjawab dengan tegas: ibadah hanya untuk Allah, dan kita tetap baik kepada semua teman. Sumber: QS. Al-Kafirun (109): 6; kisah sebab turunnya dinukil dalam Tafsir Ath-Thabari dan Ibnu Katsir.\n#Shorts #AsbabunNuzul #CeritaIslamiAnak",
+    "tags": [
+      "asbabun nuzul untuk anak",
+      "surat al kafirun",
+      "asbabun nuzul al kafirun",
+      "kisah turunnya surat al kafirun",
+      "lakum dinukum wa liya din",
+      "toleransi dalam islam untuk anak",
+      "cerita islami anak",
+      "shorts islami anak",
+      "belajar al quran anak"
+    ],
+    "thumbnailText": "Jawabannya: Tidak!"
   }
 }

@@ -1,7 +1,7 @@
 {
   "id": "takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59",
   "created": "2026-12-16T04:52:29.397Z",
-  "modified": "2026-12-18T14:10:14.324Z",
+  "modified": "2026-12-20T08:16:36.012Z",
   "status": "needs_audio",
   "idea": {
     "title": "Takut Ditinggal Ibu di Gerbang Sekolah! Ibu Titipkan Mamas kepada Allah",
@@ -78,6 +78,31 @@
       "time": "2026-12-18T14:10:14.324Z",
       "by": "pengisi-suara",
       "message": "1 adegan diisi suara AI · berhenti: Episode ini sudah memakai suara model cadangan, dan jatahnya habis hari ini; supaya suaranya tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±17 jam 50 menit lagi) · rekam sendiri adegan 2, 3"
+    },
+    {
+      "time": "2026-12-20T08:15:32.007Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-20T08:15:33.001Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 2 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-20T08:16:02.665Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (1/2)"
+    },
+    {
+      "time": "2026-12-20T08:16:36.011Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (2/2)"
+    },
+    {
+      "time": "2026-12-20T08:16:36.012Z",
+      "by": "pengisi-suara",
+      "message": "2 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
     }
   ],
   "script": {
@@ -288,8 +313,8 @@
   "recordingMode": "per-scene",
   "audioPerScene": [
     "audio/takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59-adegan-1-ai-mxt2f6wf.wav",
-    null,
-    null
+    "audio/takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59-adegan-2-ai-mxvkneco.wav",
+    "audio/takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59-adegan-3-ai-mxvko42z.wav"
   ],
   "sceneOffsets": [
     null,
@@ -298,13 +323,15 @@
   ],
   "aiVoiceScenes": [
     true,
-    false,
-    false
+    true,
+    true
   ],
   "aiVoiceModels": {
     "audio/takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59-adegan-1-ai-mxpqlje1.wav": "gemini-2.5-flash-preview-tts",
     "audio/takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59-adegan-4-ai-mxpqm5z1.wav": "gemini-2.5-flash-preview-tts",
-    "audio/takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59-adegan-1-ai-mxt2f6wf.wav": "gemini-2.5-flash-preview-tts"
+    "audio/takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59-adegan-1-ai-mxt2f6wf.wav": "gemini-2.5-flash-preview-tts",
+    "audio/takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59-adegan-2-ai-mxvkneco.wav": "gemini-2.5-flash-preview-tts",
+    "audio/takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59-adegan-3-ai-mxvko42z.wav": "gemini-2.5-flash-preview-tts"
   },
   "statusNote": "Dipulihkan setelah perubahan tidak sengaja dibuang"
 }

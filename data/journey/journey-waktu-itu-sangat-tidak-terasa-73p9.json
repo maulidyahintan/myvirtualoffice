@@ -1,8 +1,8 @@
 {
   "id": "journey-waktu-itu-sangat-tidak-terasa-73p9",
-  "status": "failed",
+  "status": "needs_review",
   "created": "2026-12-19T00:47:48.093Z",
-  "updated": "2026-12-19T09:55:16.726Z",
+  "updated": "2026-12-20T08:14:10.879Z",
   "idea": {
     "theme": "waktu itu sangat tidak terasa",
     "feeling": "sadar ga sih klo waktu itu sangat cepat, perasaan baru kemaren kita jadi…",
@@ -70,9 +70,39 @@
       "time": "2026-12-19T09:55:16.726Z",
       "by": "pengisi-suara",
       "message": "Suara berhenti di beat 6: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±22 jam 5 menit lagi)"
+    },
+    {
+      "time": "2026-12-20T08:09:34.924Z",
+      "by": "pemilik",
+      "message": "Dilanjutkan dari langkah terakhir"
+    },
+    {
+      "time": "2026-12-20T08:09:35.885Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-20T08:09:52.208Z",
+      "by": "pengisi-suara",
+      "message": "6 beat sudah bersuara"
+    },
+    {
+      "time": "2026-12-20T08:09:52.209Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-20T08:13:47.080Z",
+      "by": "animator",
+      "message": "Animasi doodle 6 adegan ditulis (percobaan ke-1)"
+    },
+    {
+      "time": "2026-12-20T08:14:10.879Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
     }
   ],
-  "note": "Suara berhenti di beat 6: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±22 jam 5 menit lagi)",
+  "note": "Reel & carousel siap ditonton",
   "script": {
     "title": "Waktu Terasa Cepat: Renungan Surat Al-'Ashr",
     "beats": [
@@ -285,7 +315,7 @@
     "suara-3-mxu8qd4f.wav",
     "suara-4-mxu8qpkn.wav",
     "suara-5-mxu8r5t7.wav",
-    null
+    "suara-6-mxvkfgi7.wav"
   ],
   "audioSeconds": [
     8.130958333333334,
@@ -293,7 +323,22 @@
     18.370958333333334,
     7.850958333333334,
     19.570958333333333,
-    null
+    8.130958333333334
   ],
-  "voiceModel": "gemini-2.5-flash-preview-tts"
+  "voiceModel": "gemini-2.5-flash-preview-tts",
+  "animationKey": "a7060603",
+  "files": {
+    "reel": "reel.mp4",
+    "slides": [
+      "slide-01.jpg",
+      "slide-02.jpg",
+      "slide-03.jpg",
+      "slide-04.jpg",
+      "slide-05.jpg",
+      "slide-06.jpg",
+      "slide-07.jpg",
+      "slide-08.jpg"
+    ],
+    "carouselZip": "carousel.zip"
+  }
 }

@@ -2,7 +2,7 @@
   "id": "journey-jadilah-orang-tua-yang-baik-ungf",
   "status": "ready",
   "created": "2026-12-19T01:06:06.783Z",
-  "updated": "2026-12-19T11:12:06.164Z",
+  "updated": "2026-12-20T08:16:17.576Z",
   "idea": {
     "theme": "jadilah orang tua yang baik",
     "feeling": "pernah ga sih kamu pengen banget jadiin anak yg terbaik, pengen dia bisa ini…",
@@ -110,6 +110,16 @@
       "time": "2026-12-19T11:12:06.164Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-20T08:16:16.092Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (9 file)"
+    },
+    {
+      "time": "2026-12-20T08:16:17.576Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
     }
   ],
   "script": {
@@ -358,7 +368,7 @@
   "drive": {
     "folderId": "1hJKru4IHSbElPlSfAxgciCv_T3RsICM8",
     "url": "https://drive.google.com/drive/folders/1hJKru4IHSbElPlSfAxgciCv_T3RsICM8",
-    "uploadedAt": "2026-12-19T11:12:05.138Z",
+    "uploadedAt": "2026-12-20T08:16:16.092Z",
     "files": {
       "reel.mp4": "1JYcFNhizIVTViQRTX69A20jZv3t8pYfj",
       "slide-01.jpg": "1L1QZ59M-TPHo52LyyrZ_o0Dagvg4LXkM",
@@ -374,8 +384,10 @@
   "calendar": {
     "events": {
       "reel": "3fe7b1a2ppq25upkibo5eooh10",
+      "reel-tiktok": "sb8lipmgi1k1agm1ejjo8hhcv0",
       "carousel": "fac1sa7rvss67ocgv0qhn8hh00"
     },
-    "syncedAt": "2026-12-19T11:12:06.164Z"
-  }
+    "syncedAt": "2026-12-20T08:16:17.576Z"
+  },
+  "postingPlan": "evening"
 }

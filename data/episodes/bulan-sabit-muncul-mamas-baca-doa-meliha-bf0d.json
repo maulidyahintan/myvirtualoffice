@@ -1,7 +1,7 @@
 {
   "id": "bulan-sabit-muncul-mamas-baca-doa-meliha-bf0d",
   "created": "2026-11-18T01:43:36.224Z",
-  "modified": "2026-12-16T04:47:20.784Z",
+  "modified": "2026-12-20T08:11:09.016Z",
   "status": "scheduled",
   "idea": {
     "title": "Bulan Sabit Muncul! Mamas Baca Doa Melihat Hilal",
@@ -556,7 +556,7 @@
     "0": "bulan-sabit-muncul-mamas-baca-doa-meliha-bf0d-adegan-1.mp4"
   },
   "retention": {
-    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "measuredAt": "2026-12-20T07:09:33.710Z",
     "videoId": "tFw2c6sP05c",
     "videoSeconds": 78,
     "scenes": [
@@ -564,33 +564,33 @@
         "scene": 1,
         "start": 1.5,
         "end": 10.633333333333333,
-        "audienceStart": 1.4380538461538463,
-        "audienceEnd": 0.9259239316239316,
-        "leftShare": 0.35612707820338874
+        "audienceStart": 1.443769230769231,
+        "audienceEnd": 0.9337478632478634,
+        "leftShare": 0.35325684787563416
       },
       {
         "scene": 2,
         "start": 10.633333333333333,
         "end": 21.433333333333334,
-        "audienceStart": 0.9259239316239316,
-        "audienceEnd": 0.7118623931623932,
-        "leftShare": 0.231186959479605
+        "audienceStart": 0.9337478632478634,
+        "audienceEnd": 0.7255581196581197,
+        "leftShare": 0.2229614136578535
       },
       {
         "scene": 3,
         "start": 21.433333333333334,
         "end": 52.4,
-        "audienceStart": 0.7118623931623932,
-        "audienceEnd": 0.520097435897436,
-        "leftShare": 0.26938486863037725
+        "audienceStart": 0.7255581196581197,
+        "audienceEnd": 0.5334615384615385,
+        "leftShare": 0.2647569863694673
       },
       {
         "scene": 4,
         "start": 52.4,
         "end": 75.76666666666667,
-        "audienceStart": 0.520097435897436,
-        "audienceEnd": 0.46571709401709405,
-        "leftShare": 0.10455798880551648
+        "audienceStart": 0.5334615384615385,
+        "audienceEnd": 0.4708444444444444,
+        "leftShare": 0.11737883521589387
       }
     ]
   }

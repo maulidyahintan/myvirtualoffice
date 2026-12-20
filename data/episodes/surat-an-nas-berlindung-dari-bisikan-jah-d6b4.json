@@ -1,7 +1,7 @@
 {
   "id": "surat-an-nas-berlindung-dari-bisikan-jah-d6b4",
   "created": "2026-10-30T12:11:59.300Z",
-  "modified": "2026-12-16T04:47:54.757Z",
+  "modified": "2026-12-20T08:10:53.455Z",
   "status": "scheduled",
   "statusNote": "Terjadwal tayang 2026-11-10T05:00:00.000Z",
   "idea": {
@@ -227,7 +227,7 @@
     }
   },
   "retention": {
-    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "measuredAt": "2026-12-20T07:09:33.710Z",
     "videoId": "QTa4lPSC9rw",
     "videoSeconds": 54,
     "scenes": [
@@ -235,17 +235,17 @@
         "scene": 1,
         "start": 1.5,
         "end": 7.5,
-        "audienceStart": 1.430111111111111,
-        "audienceEnd": 1.2315,
-        "leftShare": 0.1388780980498795
+        "audienceStart": 1.4288111111111113,
+        "audienceEnd": 1.2279888888888888,
+        "leftShare": 0.14055197405768605
       },
       {
         "scene": 2,
         "start": 7.5,
         "end": 51.733333333333334,
-        "audienceStart": 1.2315,
-        "audienceEnd": 0.5338716049382716,
-        "leftShare": 0.5664867194979524
+        "audienceStart": 1.2279888888888888,
+        "audienceEnd": 0.5323518518518519,
+        "leftShare": 0.5664847974858018
       }
     ]
   }

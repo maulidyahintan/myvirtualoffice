@@ -1,7 +1,7 @@
 {
   "id": "kenapa-shalat-kita-lima-waktu-hadiah-dar-f9e5",
   "created": "2026-11-14T02:36:16.636Z",
-  "modified": "2026-12-16T04:47:24.158Z",
+  "modified": "2026-12-20T08:11:07.850Z",
   "status": "scheduled",
   "idea": {
     "title": "Kenapa Shalat Kita Lima Waktu? Hadiah dari Malam Isra Mi'raj",
@@ -1267,7 +1267,7 @@
     "pageId": "1383005048238430"
   },
   "retention": {
-    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "measuredAt": "2026-12-20T07:09:33.710Z",
     "videoId": "Ids-Thv-g0Y",
     "videoSeconds": 399,
     "scenes": [
@@ -1275,129 +1275,129 @@
         "scene": 1,
         "start": 5,
         "end": 22.033333333333335,
-        "audienceStart": 0.8214280701754386,
-        "audienceEnd": 0.4841791979949875,
-        "leftShare": 0.41056409492850954
+        "audienceStart": 0.8031075187969926,
+        "audienceEnd": 0.49253341687552216,
+        "leftShare": 0.386715470410104
       },
       {
         "scene": 2,
         "start": 22.033333333333335,
         "end": 30.200000000000003,
-        "audienceStart": 0.4841791979949875,
-        "audienceEnd": 0.45246165413533834,
-        "leftShare": 0.06550786153348431
+        "audienceStart": 0.49253341687552216,
+        "audienceEnd": 0.46135012531328323,
+        "leftShare": 0.06331203222728721
       },
       {
         "scene": 3,
         "start": 30.2,
         "end": 43.53333333333333,
-        "audienceStart": 0.45246165413533834,
-        "audienceEnd": 0.43939999999999996,
-        "leftShare": 0.028867980338133647
+        "audienceStart": 0.46135012531328323,
+        "audienceEnd": 0.4429,
+        "leftShare": 0.0399915905533883
       },
       {
         "scene": 4,
         "start": 43.53333333333333,
         "end": 65.06666666666666,
-        "audienceStart": 0.43939999999999996,
-        "audienceEnd": 0.40909999999999996,
-        "leftShare": 0.06895766954938554
+        "audienceStart": 0.4429,
+        "audienceEnd": 0.4,
+        "leftShare": 0.09686159403928651
       },
       {
         "scene": 5,
         "start": 65.06666666666666,
         "end": 85.33333333333333,
-        "audienceStart": 0.40909999999999996,
-        "audienceEnd": 0.46622005012531326,
+        "audienceStart": 0.4,
+        "audienceEnd": 0.46263124477861317,
         "leftShare": 0
       },
       {
         "scene": 6,
         "start": 85.33333333333333,
         "end": 108.43333333333334,
-        "audienceStart": 0.46622005012531326,
-        "audienceEnd": 0.4420617376775271,
-        "leftShare": 0.05181740347995056
+        "audienceStart": 0.46263124477861317,
+        "audienceEnd": 0.4311207184628237,
+        "leftShare": 0.06811153952835258
       },
       {
         "scene": 7,
         "start": 108.43333333333334,
         "end": 125.60000000000001,
-        "audienceStart": 0.4420617376775271,
-        "audienceEnd": 0.4314761904761905,
-        "leftShare": 0.023945857103467527
+        "audienceStart": 0.4311207184628237,
+        "audienceEnd": 0.4211453634085213,
+        "leftShare": 0.023138194540661017
       },
       {
         "scene": 8,
         "start": 125.6,
         "end": 166.1,
-        "audienceStart": 0.4314761904761904,
-        "audienceEnd": 0.4242,
-        "leftShare": 0.016863480852002843
+        "audienceStart": 0.42114536340852127,
+        "audienceEnd": 0.4143,
+        "leftShare": 0.016254158310372024
       },
       {
         "scene": 9,
         "start": 166.1,
         "end": 201.2,
-        "audienceStart": 0.4242,
-        "audienceEnd": 0.3852335839598997,
-        "leftShare": 0.09185859509688898
+        "audienceStart": 0.4143,
+        "audienceEnd": 0.3774927318295739,
+        "leftShare": 0.08884206654700966
       },
       {
         "scene": 10,
         "start": 201.2,
         "end": 221.43333333333334,
-        "audienceStart": 0.3852335839598997,
-        "audienceEnd": 0.35609415204678374,
-        "leftShare": 0.07564094390106235
+        "audienceStart": 0.3774927318295739,
+        "audienceEnd": 0.3500415204678364,
+        "leftShare": 0.07271984079982463
       },
       {
         "scene": 11,
         "start": 221.43333333333334,
         "end": 248.4,
-        "audienceStart": 0.35609415204678374,
-        "audienceEnd": 0.3333,
-        "leftShare": 0.06401158771006454
+        "audienceStart": 0.3500415204678364,
+        "audienceEnd": 0.3322556390977444,
+        "leftShare": 0.05081077623683283
       },
       {
         "scene": 12,
         "start": 248.4,
         "end": 271.9666666666667,
-        "audienceStart": 0.3333,
-        "audienceEnd": 0.2727,
-        "leftShare": 0.18181818181818177
+        "audienceStart": 0.3322556390977444,
+        "audienceEnd": 0.2810647451963241,
+        "leftShare": 0.1540708053606903
       },
       {
         "scene": 13,
         "start": 271.96666666666664,
         "end": 300.6333333333333,
-        "audienceStart": 0.2727,
-        "audienceEnd": 0.23189498746867182,
-        "leftShare": 0.1496333426157982
+        "audienceStart": 0.28106474519632435,
+        "audienceEnd": 0.21868437761069354,
+        "leftShare": 0.22194305280819904
       },
       {
         "scene": 14,
         "start": 300.6333333333333,
         "end": 336.56666666666666,
-        "audienceStart": 0.23189498746867182,
-        "audienceEnd": 0.1818,
-        "leftShare": 0.21602445147909666
+        "audienceStart": 0.21868437761069354,
+        "audienceEnd": 0.1714,
+        "leftShare": 0.21622201881686387
       },
       {
         "scene": 15,
         "start": 336.56666666666666,
         "end": 356.2,
-        "audienceStart": 0.1818,
-        "audienceEnd": 0.1859523809523809,
+        "audienceStart": 0.1714,
+        "audienceEnd": 0.17530651629072677,
         "leftShare": 0
       },
       {
         "scene": 16,
         "start": 356.2,
         "end": 390.7,
-        "audienceStart": 0.1859523809523809,
-        "audienceEnd": 0.1515,
-        "leftShare": 0.1852752880921893
+        "audienceStart": 0.17530651629072677,
+        "audienceEnd": 0.1429,
+        "leftShare": 0.18485631325297736
       }
     ]
   }

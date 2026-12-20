@@ -1,8 +1,8 @@
 {
   "id": "journey-ain-itu-nyata-sihir-juga-nyata-mima",
-  "status": "ready",
+  "status": "posted",
   "created": "2026-12-17T09:20:19.906Z",
-  "updated": "2026-12-19T11:03:51.042Z",
+  "updated": "2026-12-20T08:16:21.766Z",
   "idea": {
     "theme": "ain itu nyata, sihir juga nyata",
     "feeling": "tau ga ? tidak semua orang berbahagia dengan kebahagiaan kita, begitu juga…",
@@ -163,6 +163,16 @@
     },
     {
       "time": "2026-12-19T11:03:51.042Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-19T13:58:19.133Z",
+      "by": "spreadsheet",
+      "message": "Centang diperbarui dari Google Spreadsheet"
+    },
+    {
+      "time": "2026-12-20T08:16:21.766Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 2 acara"
     }
@@ -446,8 +456,24 @@
       "reel": "gkh6p73l4rnk8bj5l8k23o5994",
       "carousel": "lqnu9d5r22mmo47emdvifcv66s"
     },
-    "syncedAt": "2026-12-19T11:03:51.042Z"
+    "syncedAt": "2026-12-20T08:16:21.766Z"
   },
-  "carouselPosted": {},
+  "carouselPosted": {
+    "instagram": {
+      "at": "2026-12-19T13:58:19.133Z"
+    },
+    "tiktok": {
+      "at": "2026-12-19T13:58:19.133Z"
+    },
+    "youtube": {
+      "at": "2026-12-19T13:58:19.133Z"
+    },
+    "facebook": {
+      "at": "2026-12-19T13:58:19.133Z"
+    },
+    "threads": {
+      "at": "2026-12-19T13:58:19.133Z"
+    }
+  },
   "note": "Reel & carousel dirender ulang; status tetap"
 }

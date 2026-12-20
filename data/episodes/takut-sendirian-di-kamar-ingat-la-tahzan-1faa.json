@@ -1,7 +1,7 @@
 {
   "id": "takut-sendirian-di-kamar-ingat-la-tahzan-1faa",
   "created": "2026-11-23T06:56:05.223Z",
-  "modified": "2026-12-16T04:47:04.310Z",
+  "modified": "2026-12-20T08:11:21.694Z",
   "status": "scheduled",
   "idea": {
     "title": "Takut Sendirian di Kamar? Ingat \"La Tahzan, Innallaha Ma'ana\"",
@@ -598,7 +598,7 @@
     }
   ],
   "retention": {
-    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "measuredAt": "2026-12-20T07:09:33.710Z",
     "videoId": "IWPuaFcrEBM",
     "videoSeconds": 69,
     "scenes": [
@@ -606,32 +606,32 @@
         "scene": 1,
         "start": 1.5,
         "end": 17.1,
-        "audienceStart": 0.9101173913043479,
-        "audienceEnd": 0.1333,
-        "leftShare": 0.8535353776626999
+        "audienceStart": 0.9157608695652174,
+        "audienceEnd": 0.125,
+        "leftShare": 0.8635014836795252
       },
       {
         "scene": 2,
         "start": 17.1,
         "end": 29.166666666666668,
-        "audienceStart": 0.1333,
-        "audienceEnd": 0.1333,
+        "audienceStart": 0.125,
+        "audienceEnd": 0.125,
         "leftShare": 0
       },
       {
         "scene": 3,
         "start": 29.166666666666668,
         "end": 36.93333333333334,
-        "audienceStart": 0.1333,
-        "audienceEnd": 0.0667,
-        "leftShare": 0.49962490622655664
+        "audienceStart": 0.125,
+        "audienceEnd": 0.0625,
+        "leftShare": 0.5
       },
       {
         "scene": 4,
         "start": 36.93333333333333,
         "end": 66.86666666666666,
-        "audienceStart": 0.0667,
-        "audienceEnd": 0.0667,
+        "audienceStart": 0.0625,
+        "audienceEnd": 0.0625,
         "leftShare": 0
       }
     ]

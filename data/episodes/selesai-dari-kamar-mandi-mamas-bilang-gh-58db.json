@@ -1,7 +1,7 @@
 {
   "id": "selesai-dari-kamar-mandi-mamas-bilang-gh-58db",
   "created": "2026-11-27T01:15:29.888Z",
-  "modified": "2026-12-16T04:46:32.250Z",
+  "modified": "2026-12-20T08:11:51.388Z",
   "status": "scheduled",
   "idea": {
     "title": "Selesai dari Kamar Mandi, Mamas Bilang \"Ghufranaka\"",
@@ -522,7 +522,7 @@
     "pageId": "1383005048238430"
   },
   "retention": {
-    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "measuredAt": "2026-12-20T07:09:33.710Z",
     "videoId": "ng87Vg0IhLU",
     "videoSeconds": 43,
     "scenes": [
@@ -530,33 +530,33 @@
         "scene": 1,
         "start": 0,
         "end": 13.566666666666666,
-        "audienceStart": 1.6666999999999998,
-        "audienceEnd": 0.9632891472868216,
-        "leftShare": 0.4220380708664897
+        "audienceStart": 1.5556,
+        "audienceEnd": 0.858298449612403,
+        "leftShare": 0.4482524751784501
       },
       {
         "scene": 2,
         "start": 13.566666666666666,
         "end": 20.566666666666666,
-        "audienceStart": 0.9632891472868216,
-        "audienceEnd": 0.7446751937984496,
-        "leftShare": 0.22694530931248946
+        "audienceStart": 0.858298449612403,
+        "audienceEnd": 0.6205821705426356,
+        "leftShare": 0.2769622608279405
       },
       {
         "scene": 3,
         "start": 20.566666666666666,
         "end": 22.866666666666667,
-        "audienceStart": 0.7446751937984496,
-        "audienceEnd": 0.7214255813953487,
-        "leftShare": 0.031221145268058303
+        "audienceStart": 0.6205821705426356,
+        "audienceEnd": 0.6012046511627906,
+        "leftShare": 0.03122474395759922
       },
       {
         "scene": 4,
         "start": 22.866666666666667,
         "end": 40.03333333333333,
-        "audienceStart": 0.7214255813953487,
-        "audienceEnd": 0.4,
-        "leftShare": 0.44554225644960066
+        "audienceStart": 0.6012046511627906,
+        "audienceEnd": 0.3333,
+        "leftShare": 0.4456130714302292
       }
     ]
   }

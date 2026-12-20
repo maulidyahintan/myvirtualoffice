@@ -2,7 +2,7 @@
   "id": "journey-bermuka-masam-ousc",
   "status": "ready",
   "created": "2026-12-18T13:21:45.948Z",
-  "updated": "2026-12-19T11:11:55.272Z",
+  "updated": "2026-12-20T08:14:19.198Z",
   "idea": {
     "theme": "bermuka masam",
     "feeling": "terkadang kita suka bilang, ohh maaf saya ga bisa muka dua. padahal dalam…",
@@ -140,6 +140,16 @@
       "time": "2026-12-19T11:11:55.272Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-20T08:14:17.571Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (11 file)"
+    },
+    {
+      "time": "2026-12-20T08:14:19.198Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
     }
   ],
   "script": {
@@ -428,7 +438,7 @@
   "drive": {
     "folderId": "1Rx1iM7ErE599fSD28T94AW_CDm_0pMPY",
     "url": "https://drive.google.com/drive/folders/1Rx1iM7ErE599fSD28T94AW_CDm_0pMPY",
-    "uploadedAt": "2026-12-19T11:11:54.190Z",
+    "uploadedAt": "2026-12-20T08:14:17.571Z",
     "files": {
       "reel.mp4": "13knTWVfVQsIdtzprEy9kNgxe5FiSsyEa",
       "slide-01.jpg": "1df0U0tyKB-XZepJaTfKxkWnccCkDJayi",
@@ -446,8 +456,10 @@
   "calendar": {
     "events": {
       "reel": "ng12gphutgi2b2rpuvq1jild7s",
+      "reel-tiktok": "9mkip6lu7t8qikflan6nong0ms",
       "carousel": "g55dkb44q7i1rgbvogb6sdreno"
     },
-    "syncedAt": "2026-12-19T11:11:55.272Z"
-  }
+    "syncedAt": "2026-12-20T08:14:19.198Z"
+  },
+  "postingPlan": "evening"
 }

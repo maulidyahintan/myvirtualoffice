@@ -1,7 +1,7 @@
 {
   "id": "biji-kacang-mamas-tidak-tumbuh-tumbuh-si-d85b",
   "created": "2026-12-16T04:52:29.398Z",
-  "modified": "2026-12-18T07:24:45.570Z",
+  "modified": "2026-12-19T12:34:51.115Z",
   "status": "scheduled",
   "idea": {
     "title": "Biji Kacang Mamas Tidak Tumbuh-Tumbuh! Siapa yang Membelahnya Diam-Diam?",
@@ -97,6 +97,11 @@
       "time": "2026-12-18T07:24:45.570Z",
       "by": "channel-manager",
       "message": "Gagal mengirim ke Facebook: Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+    },
+    {
+      "time": "2026-12-19T12:34:51.115Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"digging-pot-with-spoon\" sudah tersedia untuk adegan 3; klik \"Pakai di adegan\" di halaman Aksi Baru"
     }
   ],
   "script": {

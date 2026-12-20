@@ -10,7 +10,10 @@
       "scene": 4
     }
   ],
-  "status": "requested",
+  "status": "ready",
   "created": "2026-12-19T09:17:18.239Z",
-  "updated": "2026-12-19T09:17:18.239Z"
+  "updated": "2026-12-19T12:44:34.342Z",
+  "note": "Mamas berdiri di depan wastafel kecil (ikut tergambar): membasahi tangan di bawah keran, lalu keran ditutup saat ia menggosok telapak dan sela jari sampai berbusa putih, keran dibuka lagi untuk membilas sampai busanya hilang, lalu ia pelan-pelan mengangkat kedua tangan yang bersih ke samping kepala sambil tersenyum bangga dan menoleh ke Ibu, dengan kilauan kecil yang berkelip lembut di dekat tangannya. Tuas keran ikut berputar saat air menyala dan mati, dan semua perpindahan gerak dibuat halus tanpa sentakan.",
+  "branch": "action/washing-hands",
+  "sample": "aksi-washing-hands.mp4"
 }
