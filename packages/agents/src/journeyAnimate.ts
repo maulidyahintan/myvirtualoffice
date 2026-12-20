@@ -159,7 +159,13 @@ export function slidePage(index: number): string {
 /** Whether a post's Motlab project has its doodle scenes written. */
 export const hasScenes = (projectDir: string) => fs.existsSync(path.join(projectDir, 'scenes', ANIMATION_SCENES_FILE));
 
-const SLIDE_JPEG_QSCALE = '2';
+const SLIDE_JPEG_QSCALE = '1';
+/**
+ * Slides are drawn at twice their size and shrunk to SLIDE_OUTPUT (4:5), so lines and letters stay sharp on a phone's
+ * dense screen; 1440 wide is the largest Instagram keeps, and the other platforms take it as it is.
+ */
+const SLIDE_DRAW_SCALE = '2';
+export const SLIDE_OUTPUT = { width: 1440, height: 1800 };
 
 /**
  * Draw the carousel in the doodle look: every slide shows the drawing of its beat above its words, on the same sky
@@ -177,11 +183,11 @@ export async function renderDoodleSlides(post: JourneyPost, projectDir: string, 
     const stills = path.join(projectDir, 'cek-slide');
     fs.rmSync(stills, { recursive: true, force: true });
     try {
-      await motlab(['stills', path.join(projectDir, animationSlidePage(i)), stills, '0']);
+      await motlab(['stills', path.join(projectDir, animationSlidePage(i)), stills, '0', '--scale', SLIDE_DRAW_SCALE]);
       const png = fs.readdirSync(stills).find((f) => f.endsWith('.png'));
       if (!png) throw new Error(`Slide ${i + 1} tidak tergambar`);
       const file = fileName(i + 1);
-      await run(ffmpegBinary, ['-hide_banner', '-loglevel', 'error', '-y', '-i', path.join(stills, png), '-q:v', SLIDE_JPEG_QSCALE, path.join(outputDir, file)]);
+      await run(ffmpegBinary, ['-hide_banner', '-loglevel', 'error', '-y', '-i', path.join(stills, png), '-vf', `scale=${SLIDE_OUTPUT.width}:${SLIDE_OUTPUT.height}:flags=lanczos`, '-q:v', SLIDE_JPEG_QSCALE, path.join(outputDir, file)]);
       files.push(file);
     } finally {
       fs.rmSync(stills, { recursive: true, force: true });

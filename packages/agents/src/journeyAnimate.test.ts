@@ -13,7 +13,7 @@ fs.cpSync(path.join(repo, 'packages', 'video', 'public', 'fonts'), path.join(roo
 const runAgent = vi.fn();
 vi.mock('./run-agent.ts', () => ({ runAgent: (...args: unknown[]) => runAgent(...args) }));
 
-const { SceneError, animatedBeats, hasScenes, prepareProject, scenePage, slidePage, writeScenes, MAX_ANIMATION_ATTEMPTS } = await import('./journeyAnimate.ts');
+const { SceneError, animatedBeats, hasScenes, prepareProject, scenePage, slidePage, writeScenes, MAX_ANIMATION_ATTEMPTS, SLIDE_OUTPUT } = await import('./journeyAnimate.ts');
 const { animationCodeProblems, FPS, JOURNEY_BREATH_SECONDS } = await import('@kantor/shared');
 type JourneyPost = import('@kantor/shared').JourneyPost;
 
@@ -134,5 +134,12 @@ describe('writeScenes', () => {
 describe('the example scenes the animator learns from', () => {
   it('pass the same checks as the animator’s own code', () => {
     expect(animationCodeProblems(fs.readFileSync(path.join(repo, 'packages', 'agents', 'motlab', 'doodle', 'example-scenes.js'), 'utf8'))).toEqual([]);
+  });
+});
+
+describe('SLIDE_OUTPUT', () => {
+  it('saves slides in 4:5 at the largest width Instagram keeps', () => {
+    expect(SLIDE_OUTPUT.width / SLIDE_OUTPUT.height).toBe(4 / 5);
+    expect(SLIDE_OUTPUT.width).toBe(1440);
   });
 });
