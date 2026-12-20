@@ -3,6 +3,7 @@
 // merging of ticks are tested without Google.
 import { statusAfterPosting, type JourneyCarouselPlatform, type JourneyPost, type JourneyReelPlatform, type JourneyStatus } from './journey.ts';
 import { tickedUploads } from './journeyPlanning.ts';
+import { planTimesOf } from './journeyCalendar.ts';
 
 /** One tick column: a reel or the carousel on one platform. */
 export interface SheetTickColumn {
@@ -29,11 +30,11 @@ export const SHEET_HEADER_ROWS = 2;
 /** Columns: No, Episode, the ticks, then the post id (hidden; ties a row to its post). */
 export const SHEET_ID_COLUMN = 2 + SHEET_TICK_COLUMNS.length;
 
-/** The two header rows. */
-export function sheetHeader(): string[][] {
+/** The two header rows; under each platform, when it is posted across the day's slots. */
+export function sheetHeader(times?: readonly string[]): string[][] {
   const reels = SHEET_TICK_COLUMNS.filter((c) => c.kind === 'reel').length;
   const top = ['No', 'Episode', 'Reels', ...Array(reels - 1).fill(''), 'Carousel', ...Array(SHEET_TICK_COLUMNS.length - reels - 1).fill(''), 'id'];
-  const bottom = ['', '', ...SHEET_TICK_COLUMNS.map((c) => c.label), ''];
+  const bottom = ['', '', ...SHEET_TICK_COLUMNS.map((c) => `${c.label}\n${planTimesOf(c.kind, c.platform, times)}`), ''];
   return [top, bottom];
 }
 

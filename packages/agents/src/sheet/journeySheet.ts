@@ -14,6 +14,7 @@ import {
   cellTick,
   isAllTicked,
   listJourneyPosts,
+  loadConfig,
   mergeTicks,
   paths,
   postTicks,
@@ -71,8 +72,8 @@ function headerFormat(sheetId: number): sheets_v4.Schema$Request[] {
     {
       repeatCell: {
         range: range(0, SHEET_HEADER_ROWS, 0, ticksEnd, sheetId),
-        cell: { userEnteredFormat: { textFormat: { bold: true }, horizontalAlignment: 'CENTER', verticalAlignment: 'MIDDLE', backgroundColor: HEADER_FILL } },
-        fields: 'userEnteredFormat(textFormat,horizontalAlignment,verticalAlignment,backgroundColor)',
+        cell: { userEnteredFormat: { textFormat: { bold: true }, horizontalAlignment: 'CENTER', verticalAlignment: 'MIDDLE', backgroundColor: HEADER_FILL, wrapStrategy: 'WRAP' } },
+        fields: 'userEnteredFormat(textFormat,horizontalAlignment,verticalAlignment,backgroundColor,wrapStrategy)',
       },
     },
     { updateBorders: { range: range(0, SHEET_HEADER_ROWS, 0, ticksEnd, sheetId), top: border, bottom: border, left: border, right: border, innerHorizontal: border, innerVertical: border } },
@@ -100,7 +101,6 @@ async function createSheet(api: SheetsApi): Promise<JourneySheetState> {
   const made = await api.spreadsheets.create({ requestBody: { properties: { title: SHEET_TITLE } }, fields: 'spreadsheetId,spreadsheetUrl,sheets.properties.sheetId' });
   const spreadsheetId = made.data.spreadsheetId!;
   const sheetId = made.data.sheets?.[0]?.properties?.sheetId ?? 0;
-  await api.spreadsheets.values.update({ spreadsheetId, range: `A1:${LAST_COLUMN}2`, valueInputOption: 'RAW', requestBody: { values: sheetHeader() } });
   await api.spreadsheets.batchUpdate({ spreadsheetId, requestBody: { requests: headerFormat(sheetId) } });
   return { spreadsheetId, sheetId, url: made.data.spreadsheetUrl!, rows: {} };
 }
@@ -146,6 +146,8 @@ function takeTicks(post: JourneyPost, ticks: boolean[], nowIso: string): void {
 export async function syncJourneySheet(api: SheetsApi | undefined = sheetsClient(), nowIso = new Date().toISOString()): Promise<JourneySheetState> {
   if (!api) throw new Error('Google belum terhubung. Jalankan sekali: npm run auth:drive');
   const state = readJourneySheetState() ?? (await createSheet(api));
+  // the header carries the posting times, so it follows the schedule each time
+  await api.spreadsheets.values.update({ spreadsheetId: state.spreadsheetId, range: `A1:${LAST_COLUMN}2`, valueInputOption: 'RAW', requestBody: { values: sheetHeader(loadConfig().journeySchedule?.times) } });
   const inSheet = await sheetTicks(api, state);
   let nextRow = Math.max(SHEET_HEADER_ROWS, ...[...inSheet.values()].map((r) => r.row)) + 1;
   const rows: JourneySheetState['rows'] = {};
@@ -169,6 +171,8 @@ export async function syncJourneySheet(api: SheetsApi | undefined = sheetsClient
           { setDataValidation: { range: range(SHEET_HEADER_ROWS, lastRow, FIRST_TICK_COLUMN, SHEET_ID_COLUMN, state.sheetId), rule: { condition: { type: 'BOOLEAN' } } } },
           { repeatCell: { range: range(SHEET_HEADER_ROWS, lastRow, FIRST_TICK_COLUMN, SHEET_ID_COLUMN, state.sheetId), cell: { userEnteredFormat: { horizontalAlignment: 'CENTER' } }, fields: 'userEnteredFormat.horizontalAlignment' } },
           ...rowVisibility(rows, state.sheetId),
+          // sheets made before the header carried times: let its lines wrap
+          { repeatCell: { range: range(0, SHEET_HEADER_ROWS, 0, SHEET_ID_COLUMN, state.sheetId), cell: { userEnteredFormat: { wrapStrategy: 'WRAP' } }, fields: 'userEnteredFormat.wrapStrategy' } },
         ],
       },
     });

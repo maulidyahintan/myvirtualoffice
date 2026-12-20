@@ -95,6 +95,10 @@ export const JOURNEY_STATUSES = [
 ] as const;
 export type JourneyStatus = (typeof JOURNEY_STATUSES)[number];
 
+/** The day plans for manual posting: morning, noon and evening slots, and an extra post outside them. */
+export const JOURNEY_PLAN_NAMES = ['morning', 'noon', 'evening', 'extra'] as const;
+export type JourneyPlanName = (typeof JOURNEY_PLAN_NAMES)[number];
+
 export const JOURNEY_STATUS_LABEL: Record<JourneyStatus, string> = {
   idea: 'Ide',
   writing: 'Sedang ditulis…',
@@ -263,6 +267,8 @@ export interface JourneyPost {
   animationKey?: string;
   /** When the owner plans to post it, local "YYYY-MM-DDTHH:MM" (filled with the next free slot on approval). */
   scheduledFor?: string;
+  /** The day plan its manual posts follow, when set by hand (posts on slots older than the current ones). */
+  postingPlan?: JourneyPlanName;
   /** Files in data/journey/<id>/. */
   files?: { reel?: string; slides?: string[]; carouselZip?: string };
   posted?: Partial<Record<JourneyPlatform, JourneyUpload>>;

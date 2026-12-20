@@ -5,11 +5,18 @@ const x = { at: 'x' };
 
 describe('sheetHeader', () => {
   it('lays out No, Episode, Reels over 4 platforms and Carousel over 5, as the owner drew it', () => {
-    const [top, bottom] = sheetHeader();
+    const [top, bottom] = sheetHeader(['05:00', '10:30', '18:00']);
     expect(top.slice(0, 3)).toEqual(['No', 'Episode', 'Reels']);
     expect(top[6]).toBe('Carousel');
-    expect(bottom.slice(2, 11)).toEqual(['IG', 'TIKTOK', 'YT', 'FB', 'IG', 'TIKTOK', 'YT', 'FB', 'Threads']);
+    expect(bottom.slice(2, 11).map((cell) => cell.split('\n')[0])).toEqual(['IG', 'TIKTOK', 'YT', 'FB', 'IG', 'TIKTOK', 'YT', 'FB', 'Threads']);
     expect(top).toHaveLength(2 + SHEET_TICK_COLUMNS.length + 1);
+  });
+
+  it('writes under each platform when it is posted across the day', () => {
+    const [, bottom] = sheetHeader(['05:00', '10:30', '18:00']);
+    expect(bottom[2]).toBe('IG\n06.30 · 12.00 · 19.30');
+    expect(bottom[5]).toBe('FB\n05.30 · 12.00 · 19.30');
+    expect(bottom[10]).toBe('Threads\n09.00 · 15.30 · 21.30');
   });
 });
 
