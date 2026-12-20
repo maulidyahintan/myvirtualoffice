@@ -45,11 +45,17 @@ export function addLocalDays(date: string, days: number): string {
  * Undefined when nothing is free within the search window.
  */
 export function nextJourneySlot(posts: readonly Pick<JourneyPost, 'id' | 'scheduledFor' | 'status'>[], times: readonly string[], nowLocal: string, exceptId?: string): string | undefined {
-  const taken = new Set(posts.filter((p) => p.id !== exceptId && p.scheduledFor && p.status !== 'rejected').map((p) => p.scheduledFor));
+  const held = posts.filter((p) => p.id !== exceptId && p.scheduledFor && p.status !== 'rejected').map((p) => p.scheduledFor!);
+  const taken = new Set(held);
+  const slots = journeyPostTimes(times);
+  // a day is full once it holds as many posts as there are daily slots, also when they sit at other times
+  // (posts kept on the old slots after the times changed, or an extra post)
+  const postsOn = (date: string) => held.filter((slot) => slot.startsWith(date)).length;
   const today = nowLocal.slice(0, 10);
   for (let day = 0; day < SLOT_SEARCH_DAYS; day++) {
     const date = addLocalDays(today, day);
-    for (const time of journeyPostTimes(times)) {
+    if (postsOn(date) >= slots.length) continue;
+    for (const time of slots) {
       const slot = `${date}T${time}`;
       if (slot > nowLocal && !taken.has(slot)) return slot;
     }
