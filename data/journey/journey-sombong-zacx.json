@@ -1,8 +1,8 @@
 {
   "id": "journey-sombong-zacx",
-  "status": "needs_review",
+  "status": "ready",
   "created": "2026-12-20T08:25:17.361Z",
-  "updated": "2026-12-20T10:03:03.871Z",
+  "updated": "2026-12-20T10:04:50.721Z",
   "idea": {
     "theme": "sombong",
     "feeling": "manusia sering merasa ini semua milikku, ini semua karenaku, ini upayaku…",
@@ -80,9 +80,28 @@
       "time": "2026-12-20T10:03:03.871Z",
       "by": "video-creator",
       "message": "Carousel dirender ulang"
+    },
+    {
+      "time": "2026-12-20T10:03:58.314Z",
+      "by": "pemilik",
+      "message": "Disetujui; tayang di YouTube 2026-12-23 05:00. Platform lain diposting manual kapan saja lalu dicentang"
+    },
+    {
+      "time": "2026-12-20T10:04:13.542Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-22T22:00:00.000Z: https://www.youtube.com/shorts/v15i36yJSfE"
+    },
+    {
+      "time": "2026-12-20T10:04:48.607Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (9 file)"
+    },
+    {
+      "time": "2026-12-20T10:04:50.721Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
     }
   ],
-  "note": "Reel & carousel siap ditonton",
   "script": {
     "title": "Sombong: \"Ini Semua Karena Aku\" — Kisah Qarun (QS. Al-Qashash: 78)",
     "beats": [
@@ -336,5 +355,37 @@
       "slide-07.jpg"
     ],
     "carouselZip": "carousel.zip"
+  },
+  "scheduledFor": "2026-12-23T05:00",
+  "posted": {
+    "youtube": {
+      "at": "2026-12-20T10:04:13.542Z",
+      "url": "https://www.youtube.com/shorts/v15i36yJSfE"
+    }
+  },
+  "drive": {
+    "folderId": "1hXqZoGbsMuI29ClBKakOIpsoWsy4JNly",
+    "url": "https://drive.google.com/drive/folders/1hXqZoGbsMuI29ClBKakOIpsoWsy4JNly",
+    "uploadedAt": "2026-12-20T10:04:48.607Z",
+    "files": {
+      "reel.mp4": "1-KtiHT2KNm5OiT0GhN4wXrbgUUnTWbBj",
+      "slide-01.jpg": "1aD1nrmV6j2XZIha_YLOfs-GG-DukB2yq",
+      "slide-02.jpg": "13j1zrXAUfO30GM1ksuftBI4TDr6nrP-z",
+      "slide-03.jpg": "14u7Rv45Fu4Dg9yVaUT0POCbug5Y8ofjW",
+      "slide-04.jpg": "1RC_vqhE-_7lD7Iok-Ym_kQIMxyJc1c2G",
+      "slide-05.jpg": "1y0qnpD7AZENZKV_RJherVNEl3u5kx9yd",
+      "slide-06.jpg": "1chKOh3a51w8d087lzq3laWS5fpSL05kS",
+      "slide-07.jpg": "1nAXpLenDckNgY3DMl34myg1yZBvYF_H5",
+      "caption.txt": "159LDLP3p3ovcn3ekG1GzqN9ClNlUgmQo"
+    }
+  },
+  "calendar": {
+    "events": {
+      "reel-facebook": "trov70riun5e0q3e9kep8kh25g",
+      "reel": "14lnugpclu6q3ct47bb6pl44h8",
+      "reel-tiktok": "m7pmdhsmntr2n128qn1s6nv76c",
+      "carousel": "2ha95nmm2p3pvf4t073s8dub88"
+    },
+    "syncedAt": "2026-12-20T10:04:50.721Z"
   }
 }

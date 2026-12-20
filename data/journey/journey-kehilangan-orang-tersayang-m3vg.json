@@ -1,8 +1,8 @@
 {
   "id": "journey-kehilangan-orang-tersayang-m3vg",
-  "status": "needs_review",
+  "status": "ready",
   "created": "2026-12-20T08:15:02.428Z",
-  "updated": "2026-12-20T10:02:57.354Z",
+  "updated": "2026-12-20T10:04:44.796Z",
   "idea": {
     "theme": "kehilangan orang tersayang",
     "feeling": "aku nyesel banget. Belum sempat bahagiain beliau, belum sempat minta maaf, belum sempat bilang sayang. Sekarang semuanya udah telat",
@@ -74,9 +74,28 @@
       "time": "2026-12-20T10:02:57.354Z",
       "by": "video-creator",
       "message": "Carousel dirender ulang"
+    },
+    {
+      "time": "2026-12-20T10:03:48.594Z",
+      "by": "pemilik",
+      "message": "Disetujui; tayang di YouTube 2026-12-22 10:30. Platform lain diposting manual kapan saja lalu dicentang"
+    },
+    {
+      "time": "2026-12-20T10:04:09.940Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-22T03:30:00.000Z: https://www.youtube.com/shorts/29ZxvrQyjaE"
+    },
+    {
+      "time": "2026-12-20T10:04:43.217Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-20T10:04:44.796Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
     }
   ],
-  "note": "Reel & carousel siap ditonton",
   "script": {
     "title": "Belum Sempat Berbakti? Doamu Masih Sampai kepada Orang Tua (QS. Al-Isra: 24)",
     "beats": [
@@ -340,5 +359,37 @@
       "slide-08.jpg"
     ],
     "carouselZip": "carousel.zip"
+  },
+  "scheduledFor": "2026-12-22T10:30",
+  "posted": {
+    "youtube": {
+      "at": "2026-12-20T10:04:09.940Z",
+      "url": "https://www.youtube.com/shorts/29ZxvrQyjaE"
+    }
+  },
+  "drive": {
+    "folderId": "11wL8xSGdT8oYuRC7PdmPfqR-lWVHUEbg",
+    "url": "https://drive.google.com/drive/folders/11wL8xSGdT8oYuRC7PdmPfqR-lWVHUEbg",
+    "uploadedAt": "2026-12-20T10:04:43.217Z",
+    "files": {
+      "reel.mp4": "1bfV3Ne8TXz1oNXjZYLrPqPim8RZBBPHd",
+      "slide-01.jpg": "15t2RFO2J2eCoirdvrpIYqF2fbCr3ea4_",
+      "slide-02.jpg": "1rLDHgPCcs8VgXtTGn-Zxjlm34Cii9OsS",
+      "slide-03.jpg": "1YQdmkgpXAGuX-sHkbJ8zP7I0ytsmHKDw",
+      "slide-04.jpg": "1bWwXhSwS1LFXeWQlRL4jK7KlRU1hg3D8",
+      "slide-05.jpg": "1uCrBXYg-rdbzLDz1RoYFVFhrbhNa0VA0",
+      "slide-06.jpg": "1mAt74ZgsDhbieA2ner3xOsh3MG5s7fFj",
+      "slide-07.jpg": "1Kzmlh0Y1w_eqHQ1saxReR_5Hs3AzIVOX",
+      "slide-08.jpg": "16gy9UDoj_x5zWyUftT1MdaG0DVdAnjwK",
+      "caption.txt": "1qfNpFbvUTPj2If2Jvy0qFIxHcoVl5pwC"
+    }
+  },
+  "calendar": {
+    "events": {
+      "reel": "ep5qvehao8h2j96dfs22g5u9dc",
+      "reel-tiktok": "tqomi1ut94iv5tcc265u7bkits",
+      "carousel": "05q12uevmj0lqho306ro0b6gos"
+    },
+    "syncedAt": "2026-12-20T10:04:44.796Z"
   }
 }

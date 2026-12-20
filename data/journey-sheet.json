@@ -104,10 +104,10 @@
     "journey-saudara-saja-bisa-iri-dan-dengki-sama-ki-14zb": {
       "row": 10,
       "ticks": [
-        false,
-        false,
         true,
-        false,
+        true,
+        true,
+        true,
         false,
         false,
         false,
@@ -159,6 +159,62 @@
     },
     "journey-jadilah-orang-tua-yang-baik-ungf": {
       "row": 14,
+      "ticks": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "journey-waktu-itu-sangat-tidak-terasa-73p9": {
+      "row": 15,
+      "ticks": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "journey-kehilangan-orang-tersayang-m3vg": {
+      "row": 16,
+      "ticks": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "journey-belum-dikaruniai-anak-ul3c": {
+      "row": 17,
+      "ticks": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "journey-sombong-zacx": {
+      "row": 18,
       "ticks": [
         false,
         false,

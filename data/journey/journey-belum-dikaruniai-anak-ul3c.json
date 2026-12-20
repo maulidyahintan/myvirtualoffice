@@ -1,8 +1,8 @@
 {
   "id": "journey-belum-dikaruniai-anak-ul3c",
-  "status": "needs_review",
+  "status": "ready",
   "created": "2026-12-20T08:21:37.992Z",
-  "updated": "2026-12-20T10:02:50.078Z",
+  "updated": "2026-12-20T10:04:38.681Z",
   "idea": {
     "theme": "belum dikaruniai anak",
     "feeling": "ada mereka yg tidak diminta tapi dikasih, tapi ada yg meminta dan ingin sekali…",
@@ -75,9 +75,28 @@
       "time": "2026-12-20T10:02:50.078Z",
       "by": "video-creator",
       "message": "Carousel dirender ulang"
+    },
+    {
+      "time": "2026-12-20T10:03:53.892Z",
+      "by": "pemilik",
+      "message": "Disetujui; tayang di YouTube 2026-12-22 18:00. Platform lain diposting manual kapan saja lalu dicentang"
+    },
+    {
+      "time": "2026-12-20T10:04:08.604Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-22T11:00:00.000Z: https://www.youtube.com/shorts/3moILz3DQAY"
+    },
+    {
+      "time": "2026-12-20T10:04:36.891Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (9 file)"
+    },
+    {
+      "time": "2026-12-20T10:04:38.681Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
     }
   ],
-  "note": "Reel & carousel siap ditonton",
   "script": {
     "title": "Belum Dikaruniai Anak: Belajar Sabar dari Doa Nabi Zakaria",
     "beats": [
@@ -331,5 +350,36 @@
       "slide-07.jpg"
     ],
     "carouselZip": "carousel.zip"
+  },
+  "scheduledFor": "2026-12-22T18:00",
+  "posted": {
+    "youtube": {
+      "at": "2026-12-20T10:04:08.604Z",
+      "url": "https://www.youtube.com/shorts/3moILz3DQAY"
+    }
+  },
+  "drive": {
+    "folderId": "1fc2IeNjya4G4Rlw0DaJMKZsO6SpSOcNC",
+    "url": "https://drive.google.com/drive/folders/1fc2IeNjya4G4Rlw0DaJMKZsO6SpSOcNC",
+    "uploadedAt": "2026-12-20T10:04:36.891Z",
+    "files": {
+      "reel.mp4": "1N4ZRRwj8vKVILiatVdBVtryeO-hmYXGt",
+      "slide-01.jpg": "1uQT1yac3f4eLRAd9T0Kt-1gQyPX57Tlv",
+      "slide-02.jpg": "1TwSBoRL0mdqvfi_cJaax2pwX7BDzHN3R",
+      "slide-03.jpg": "11MLlmOAZvHwoAWp13E6tKKgkAm_obIj5",
+      "slide-04.jpg": "1HZRTrBPLafaeY4Gg-AN_N60XwTJbCAmp",
+      "slide-05.jpg": "15bO33dlGhVFr3m-qmb1cOoa-8OtQiaok",
+      "slide-06.jpg": "1XStEkxX6O4MYgRz3xaG6eyc1tQPqOBlz",
+      "slide-07.jpg": "1FH5MJm2jQ9FDEDPa-P6Zs22_ZDos_5yE",
+      "caption.txt": "1QuGzdT0RuFRBRHHoXrz-sNbPi-MHpuwy"
+    }
+  },
+  "calendar": {
+    "events": {
+      "reel": "fq5gbk0dgfajl5d4jsq75p8d3s",
+      "reel-tiktok": "42536ems2nr3fa9hhgdi7tnsfg",
+      "carousel": "htrldoc1vd0ql00ok9danql7bs"
+    },
+    "syncedAt": "2026-12-20T10:04:38.681Z"
   }
 }
