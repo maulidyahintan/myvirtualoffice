@@ -1,8 +1,8 @@
 {
   "id": "ombak-besar-di-pantai-mamas-takut-siapa--67fa",
   "created": "2026-12-19T00:54:12.370Z",
-  "modified": "2026-12-20T08:49:00.569Z",
-  "status": "needs_video_approval",
+  "modified": "2026-12-20T09:35:51.724Z",
+  "status": "scheduled",
   "idea": {
     "title": "Ombak Besar di Pantai! Mamas Takut, Siapa yang Menahan Laut?",
     "series": "kisah-sebelum-tidur",
@@ -268,9 +268,39 @@
       "time": "2026-12-20T08:49:00.569Z",
       "by": "video-creator",
       "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-20T09:35:04.787Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-22 16:00"
+    },
+    {
+      "time": "2026-12-20T09:35:05.501Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-20T09:35:50.962Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak\""
+    },
+    {
+      "time": "2026-12-20T09:35:50.963Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-22T09:00:00.000Z"
+    },
+    {
+      "time": "2026-12-20T09:35:50.966Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-12-20T09:35:51.724Z",
+      "by": "channel-manager",
+      "message": "Gagal mengirim ke Facebook: Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
     }
   ],
-  "statusNote": "Video siap ditonton & disetujui",
+  "statusNote": "Terjadwal tayang 2026-12-22T09:00:00.000Z",
   "script": {
     "title": "Ombak Besar di Pantai! Mamas Takut, Siapa yang Menahan Laut?",
     "summary": "Saat libur sekolah, Mamas bermain di pantai bersama Ibu dan Mochi. Ombak besar datang, dan Mamas takut ditelan laut. Ia mencoba mengusir ombak dengan sekop, tetapi malah jatuh terduduk di pasir basah. Mochi bersembunyi di ember pasir. Ibu memeluk Mamas dan mengajaknya membaca Ḥasbunallāhu wa ni'mal wakīl. Sambil berpegangan tangan dengan Ibu, Mamas mencoba lagi. Kali ini ombak hanya menggelitik kakinya. Malamnya, Mamas bertanya kenapa ombak berhenti di pasir. Ibu menjelaskan bahwa Allah yang mengatur laut dan menundukkannya untuk kita supaya kita bersyukur (QS. Al-Jatsiyah: 12). Ibu juga mengingatkan bahwa ada ombak yang sangat besar, jadi main air harus di pinggir dan dekat Ayah atau Ibu.",
@@ -1644,5 +1674,15 @@
       }
     ],
     "time": "2026-12-20T08:49:00.561Z"
+  },
+  "selectedSchedule": "2026-12-22T09:00:00.000Z",
+  "youtube": {
+    "videoId": "e62ohsN12xc",
+    "url": "https://www.youtube.com/watch?v=e62ohsN12xc",
+    "publishTime": "2026-12-22T09:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak",
+      "id": "PLUgYsxxA9xw8"
+    }
   }
 }

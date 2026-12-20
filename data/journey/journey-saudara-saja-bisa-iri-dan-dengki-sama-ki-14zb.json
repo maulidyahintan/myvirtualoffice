@@ -2,7 +2,7 @@
   "id": "journey-saudara-saja-bisa-iri-dan-dengki-sama-ki-14zb",
   "status": "ready",
   "created": "2026-12-18T12:07:20.183Z",
-  "updated": "2026-12-20T09:23:48.438Z",
+  "updated": "2026-12-20T09:58:19.139Z",
   "idea": {
     "theme": "saudara saja bisa iri dan dengki sama kita",
     "feeling": "teladani dari kusah nabi yusuf yang dimasukkan sumur oleh saudaranya karena iri…",
@@ -163,6 +163,21 @@
     },
     {
       "time": "2026-12-20T09:23:48.438Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-20T09:57:42.837Z",
+      "by": "video-creator",
+      "message": "Carousel dirender ulang"
+    },
+    {
+      "time": "2026-12-20T09:58:18.365Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-20T09:58:19.139Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 2 acara"
     }
@@ -441,7 +456,7 @@
   "drive": {
     "folderId": "1mwaxkgvGKVpRR6AootaR9DbAoyNyhH8V",
     "url": "https://drive.google.com/drive/folders/1mwaxkgvGKVpRR6AootaR9DbAoyNyhH8V",
-    "uploadedAt": "2026-12-20T09:23:47.387Z",
+    "uploadedAt": "2026-12-20T09:58:18.365Z",
     "files": {
       "reel.mp4": "1TE9b2EVgxMRH2L8EJ0vaBqYkNThfeZ3K",
       "slide-01.jpg": "1xdAtX7rgX8dsOFCLa127RMKMq8bQ1GmC",
@@ -460,7 +475,7 @@
       "reel": "ql13k9efevcn1giad28737034c",
       "carousel": "ae459gevifreq6chcp7iv7ssng"
     },
-    "syncedAt": "2026-12-20T09:23:48.438Z"
+    "syncedAt": "2026-12-20T09:58:19.139Z"
   },
   "note": "Reel & carousel dirender ulang; status tetap"
 }
