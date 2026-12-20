@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { calendarGuests, dayPlanFor, journeyCalendarEvents, lastCalendarProblem, planTimesOf, JOURNEY_DAY_PLAN } from './journeyCalendar.ts';
+import { calendarGuests, dayPlanFor, eventColorId, CAROUSEL_COLOR_ID, REEL_COLOR_ID, journeyCalendarEvents, lastCalendarProblem, planTimesOf, JOURNEY_DAY_PLAN } from './journeyCalendar.ts';
 import type { JourneyPost, JourneyScript } from './journey.ts';
 
 const TIMES = ['05:00', '10:30', '18:00'];
@@ -113,6 +113,15 @@ describe('journeyCalendarEvents', () => {
     expect(carousel.isDone).toBe(true);
     expect(carousel.title).toBe('✅ 🖼️ Carousel · Instagram, Facebook, TikTok, Threads, YouTube (tab Postingan) · Lelah Ingin Menyerah');
     expect(events.find((e) => e.key === 'reel')!.isDone).toBe(false);
+  });
+});
+
+describe('eventColorId', () => {
+  it('colours reels and the carousels still to post apart, and lets a posted carousel take the calendar colour', () => {
+    expect(eventColorId({ kind: 'reel', isDone: false })).toBe(REEL_COLOR_ID);
+    expect(eventColorId({ kind: 'carousel', isDone: false })).toBe(CAROUSEL_COLOR_ID);
+    expect(eventColorId({ kind: 'carousel', isDone: true })).toBeUndefined();
+    expect(CAROUSEL_COLOR_ID).not.toBe(REEL_COLOR_ID);
   });
 });
 

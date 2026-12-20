@@ -49,6 +49,20 @@ export interface JourneyCalendarEvent {
   description: string;
   /** Everything of the moment is posted: the event stays as a record, without a reminder. */
   isDone: boolean;
+  kind: JourneyPostingTask['kind'];
+}
+
+/**
+ * Google Calendar event colours: reels in Peacock blue, the carousels still to post in Tangerine, its warm
+ * opposite, so the two stand apart at a glance; a carousel already posted falls back to the calendar's colour.
+ */
+export const REEL_COLOR_ID = '7';
+export const CAROUSEL_COLOR_ID = '6';
+
+/** The colour of an event, or undefined for the calendar's own. */
+export function eventColorId(event: Pick<JourneyCalendarEvent, 'kind' | 'isDone'>): string | undefined {
+  if (event.kind === 'reel') return REEL_COLOR_ID;
+  return event.isDone ? undefined : CAROUSEL_COLOR_ID;
 }
 
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -186,12 +200,12 @@ export function journeyCalendarEvents(
     const end = addMinutes(start, JOURNEY_EVENT_MINUTES);
     if (!platforms.length) {
       const all = platformNames(task.kind, task.platforms).join(', ');
-      return { key: task.key, start, end, title: `✅ ${KIND_LABEL[task.kind]} · ${all} · ${post.script!.title}`, description: `Sudah diposting di ${all}.`, isDone: true };
+      return { key: task.key, start, end, title: `✅ ${KIND_LABEL[task.kind]} · ${all} · ${post.script!.title}`, description: `Sudah diposting di ${all}.`, isDone: true, kind: task.kind };
     }
     const names = platformNames(task.kind, platforms);
     const header = [`${KIND_LABEL[task.kind]} di ${names.join(', ')}`, `Tayang di YouTube Shorts: ${post.scheduledFor!.replace('T', ' ')}`];
     const description = [header.join('\n'), linkLines(post, task.kind).join('\n'), ...captionBlocks(post, task.kind, platforms)].join('\n\n');
-    return { key: task.key, start, end, title: `${KIND_LABEL[task.kind]} · ${names.join(', ')} · ${post.script!.title}`, description: description.slice(0, MAX_DESCRIPTION_CHARS), isDone: false };
+    return { key: task.key, start, end, title: `${KIND_LABEL[task.kind]} · ${names.join(', ')} · ${post.script!.title}`, description: description.slice(0, MAX_DESCRIPTION_CHARS), isDone: false, kind: task.kind };
   });
 }
 
