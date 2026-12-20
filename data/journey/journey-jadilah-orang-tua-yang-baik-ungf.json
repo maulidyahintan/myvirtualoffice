@@ -2,7 +2,7 @@
   "id": "journey-jadilah-orang-tua-yang-baik-ungf",
   "status": "ready",
   "created": "2026-12-19T01:06:06.783Z",
-  "updated": "2026-12-20T10:01:16.944Z",
+  "updated": "2026-12-20T10:54:16.010Z",
   "idea": {
     "theme": "jadilah orang tua yang baik",
     "feeling": "pernah ga sih kamu pengen banget jadiin anak yg terbaik, pengen dia bisa ini…",
@@ -153,6 +153,21 @@
     },
     {
       "time": "2026-12-20T10:01:16.944Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
+    },
+    {
+      "time": "2026-12-20T10:53:35.744Z",
+      "by": "video-creator",
+      "message": "Carousel dirender ulang"
+    },
+    {
+      "time": "2026-12-20T10:54:14.644Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (9 file)"
+    },
+    {
+      "time": "2026-12-20T10:54:16.010Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 3 acara"
     }
@@ -403,7 +418,7 @@
   "drive": {
     "folderId": "1hJKru4IHSbElPlSfAxgciCv_T3RsICM8",
     "url": "https://drive.google.com/drive/folders/1hJKru4IHSbElPlSfAxgciCv_T3RsICM8",
-    "uploadedAt": "2026-12-20T10:01:15.397Z",
+    "uploadedAt": "2026-12-20T10:54:14.644Z",
     "files": {
       "reel.mp4": "1JYcFNhizIVTViQRTX69A20jZv3t8pYfj",
       "slide-01.jpg": "1L1QZ59M-TPHo52LyyrZ_o0Dagvg4LXkM",
@@ -422,7 +437,7 @@
       "reel-tiktok": "sb8lipmgi1k1agm1ejjo8hhcv0",
       "carousel": "fac1sa7rvss67ocgv0qhn8hh00"
     },
-    "syncedAt": "2026-12-20T10:01:16.944Z"
+    "syncedAt": "2026-12-20T10:54:16.010Z"
   },
   "postingPlan": "evening"
 }

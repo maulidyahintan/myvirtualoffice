@@ -2,7 +2,7 @@
   "id": "journey-lelah-ingin-menyerah-actf",
   "status": "ready",
   "created": "2026-12-16T10:19:11.331Z",
-  "updated": "2026-12-20T09:57:35.402Z",
+  "updated": "2026-12-20T10:55:56.286Z",
   "idea": {
     "theme": "lelah & ingin menyerah",
     "feeling": "capek banget, rasanya pengen berhenti aja dari semuanya. Bahkan sempat kepikiran 'andai aku nggak pernah ada'",
@@ -297,6 +297,21 @@
     },
     {
       "time": "2026-12-20T09:57:35.402Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
+    },
+    {
+      "time": "2026-12-20T10:55:09.703Z",
+      "by": "video-creator",
+      "message": "Carousel dirender ulang"
+    },
+    {
+      "time": "2026-12-20T10:55:54.796Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (11 file)"
+    },
+    {
+      "time": "2026-12-20T10:55:56.286Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 3 acara"
     }
@@ -644,7 +659,7 @@
   "drive": {
     "folderId": "1UVX12xOn-q27jhaeNTfEGxDff_WxW-9y",
     "url": "https://drive.google.com/drive/folders/1UVX12xOn-q27jhaeNTfEGxDff_WxW-9y",
-    "uploadedAt": "2026-12-20T09:57:34.018Z",
+    "uploadedAt": "2026-12-20T10:55:54.796Z",
     "files": {
       "reel.mp4": "1f0FhyOGDuNOfeA9ir6e02AfiTl84KzyO",
       "slide-01.jpg": "1xVWJTkJGfqKbg7098aqEeAcF6gGVEoUk",
@@ -665,7 +680,7 @@
       "reel-tiktok": "7ah9emnhooqujbk9em21p80nfg",
       "carousel": "aomuotdigditg52eouj7uf6j6k"
     },
-    "syncedAt": "2026-12-20T09:57:35.402Z"
+    "syncedAt": "2026-12-20T10:55:56.286Z"
   },
   "note": "Reel & carousel dirender ulang; status tetap",
   "postingPlan": "noon",

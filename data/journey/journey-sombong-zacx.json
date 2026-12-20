@@ -2,7 +2,7 @@
   "id": "journey-sombong-zacx",
   "status": "ready",
   "created": "2026-12-20T08:25:17.361Z",
-  "updated": "2026-12-20T10:04:50.721Z",
+  "updated": "2026-12-20T10:51:43.906Z",
   "idea": {
     "theme": "sombong",
     "feeling": "manusia sering merasa ini semua milikku, ini semua karenaku, ini upayaku…",
@@ -98,6 +98,21 @@
     },
     {
       "time": "2026-12-20T10:04:50.721Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
+    },
+    {
+      "time": "2026-12-20T10:51:07.387Z",
+      "by": "video-creator",
+      "message": "Carousel dirender ulang"
+    },
+    {
+      "time": "2026-12-20T10:51:41.797Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (9 file)"
+    },
+    {
+      "time": "2026-12-20T10:51:43.906Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 4 acara"
     }
@@ -366,7 +381,7 @@
   "drive": {
     "folderId": "1hXqZoGbsMuI29ClBKakOIpsoWsy4JNly",
     "url": "https://drive.google.com/drive/folders/1hXqZoGbsMuI29ClBKakOIpsoWsy4JNly",
-    "uploadedAt": "2026-12-20T10:04:48.607Z",
+    "uploadedAt": "2026-12-20T10:51:41.797Z",
     "files": {
       "reel.mp4": "1-KtiHT2KNm5OiT0GhN4wXrbgUUnTWbBj",
       "slide-01.jpg": "1aD1nrmV6j2XZIha_YLOfs-GG-DukB2yq",
@@ -386,6 +401,6 @@
       "reel-tiktok": "m7pmdhsmntr2n128qn1s6nv76c",
       "carousel": "2ha95nmm2p3pvf4t073s8dub88"
     },
-    "syncedAt": "2026-12-20T10:04:50.721Z"
+    "syncedAt": "2026-12-20T10:51:43.906Z"
   }
 }

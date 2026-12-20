@@ -2,7 +2,7 @@
   "id": "journey-prasangka-perempuan-itu-bisikan-setan-lwcy",
   "status": "ready",
   "created": "2026-12-19T02:23:17.266Z",
-  "updated": "2026-12-20T10:00:32.762Z",
+  "updated": "2026-12-20T10:58:15.255Z",
   "idea": {
     "theme": "prasangka perempuan itu bisikan setan",
     "feeling": "kadang sebagai perempuan kita cuma berprasangka, misal \"ehh ko si dia sinis ya…",
@@ -178,6 +178,21 @@
     },
     {
       "time": "2026-12-20T10:00:32.762Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
+    },
+    {
+      "time": "2026-12-20T10:57:36.864Z",
+      "by": "video-creator",
+      "message": "Carousel dirender ulang"
+    },
+    {
+      "time": "2026-12-20T10:58:13.914Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-20T10:58:15.255Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 3 acara"
     }
@@ -451,7 +466,7 @@
   "drive": {
     "folderId": "1EKHyvcmG5gyVqA5HfSPO02w_19FvM3bI",
     "url": "https://drive.google.com/drive/folders/1EKHyvcmG5gyVqA5HfSPO02w_19FvM3bI",
-    "uploadedAt": "2026-12-20T10:00:31.276Z",
+    "uploadedAt": "2026-12-20T10:58:13.914Z",
     "files": {
       "reel.mp4": "1sEHAb1Icfz_HcirzXo4NRucyYwR68Scl",
       "slide-01.jpg": "1yc-1inHQQ1qSzbRNVmY0AbNq9DN5cP0v",
@@ -471,7 +486,7 @@
       "reel-tiktok": "625vvr2c45qv7q5ddfffva280k",
       "carousel": "24793t372prhp1s1cmq2unj2a0"
     },
-    "syncedAt": "2026-12-20T10:00:32.762Z"
+    "syncedAt": "2026-12-20T10:58:15.255Z"
   },
   "postingPlan": "noon"
 }

@@ -2,7 +2,7 @@
   "id": "journey-pikiran-dan-omongan-orang-lain-biarin-aj-hpyr",
   "status": "ready",
   "created": "2026-12-18T08:36:16.947Z",
-  "updated": "2026-12-20T10:02:00.414Z",
+  "updated": "2026-12-20T10:57:29.373Z",
   "idea": {
     "theme": "pikiran dan omongan orang lain biarin aja",
     "feeling": "ga usah ngurusin omongan orang tentang kita, karena sebaik apapun kita pasti…",
@@ -178,6 +178,21 @@
     },
     {
       "time": "2026-12-20T10:02:00.414Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-20T10:56:53.128Z",
+      "by": "video-creator",
+      "message": "Carousel dirender ulang"
+    },
+    {
+      "time": "2026-12-20T10:57:28.330Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-20T10:57:29.373Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 2 acara"
     }
@@ -451,7 +466,7 @@
   "drive": {
     "folderId": "1Uf1T00g2e9DpNjA_k4aFJU4wOqlwlgzT",
     "url": "https://drive.google.com/drive/folders/1Uf1T00g2e9DpNjA_k4aFJU4wOqlwlgzT",
-    "uploadedAt": "2026-12-20T10:01:59.336Z",
+    "uploadedAt": "2026-12-20T10:57:28.330Z",
     "files": {
       "reel.mp4": "1fgLQDNQx-VcRQAWFJtoUvcZEwkGuR5dU",
       "slide-01.jpg": "1Vez75wdxVGHFkaNIQbF1eQXP3ntQVfRn",
@@ -470,7 +485,7 @@
       "reel": "g0ll88to8tmt32vqda6tife1ug",
       "carousel": "3pskaj5v941tvcvkp45fercds4"
     },
-    "syncedAt": "2026-12-20T10:02:00.414Z"
+    "syncedAt": "2026-12-20T10:57:29.373Z"
   },
   "note": "Reel & carousel dirender ulang; status tetap",
   "carouselPosted": {}

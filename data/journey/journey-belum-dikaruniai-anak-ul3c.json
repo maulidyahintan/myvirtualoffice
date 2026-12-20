@@ -2,7 +2,7 @@
   "id": "journey-belum-dikaruniai-anak-ul3c",
   "status": "ready",
   "created": "2026-12-20T08:21:37.992Z",
-  "updated": "2026-12-20T10:04:38.681Z",
+  "updated": "2026-12-20T10:52:42.455Z",
   "idea": {
     "theme": "belum dikaruniai anak",
     "feeling": "ada mereka yg tidak diminta tapi dikasih, tapi ada yg meminta dan ingin sekali…",
@@ -93,6 +93,21 @@
     },
     {
       "time": "2026-12-20T10:04:38.681Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
+    },
+    {
+      "time": "2026-12-20T10:52:03.385Z",
+      "by": "video-creator",
+      "message": "Carousel dirender ulang"
+    },
+    {
+      "time": "2026-12-20T10:52:41.165Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (9 file)"
+    },
+    {
+      "time": "2026-12-20T10:52:42.455Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 3 acara"
     }
@@ -361,7 +376,7 @@
   "drive": {
     "folderId": "1fc2IeNjya4G4Rlw0DaJMKZsO6SpSOcNC",
     "url": "https://drive.google.com/drive/folders/1fc2IeNjya4G4Rlw0DaJMKZsO6SpSOcNC",
-    "uploadedAt": "2026-12-20T10:04:36.891Z",
+    "uploadedAt": "2026-12-20T10:52:41.164Z",
     "files": {
       "reel.mp4": "1N4ZRRwj8vKVILiatVdBVtryeO-hmYXGt",
       "slide-01.jpg": "1uQT1yac3f4eLRAd9T0Kt-1gQyPX57Tlv",
@@ -380,6 +395,6 @@
       "reel-tiktok": "42536ems2nr3fa9hhgdi7tnsfg",
       "carousel": "htrldoc1vd0ql00ok9danql7bs"
     },
-    "syncedAt": "2026-12-20T10:04:38.681Z"
+    "syncedAt": "2026-12-20T10:52:42.455Z"
   }
 }

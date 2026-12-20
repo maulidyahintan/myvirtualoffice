@@ -2,7 +2,7 @@
   "id": "journey-kehilangan-orang-tersayang-m3vg",
   "status": "ready",
   "created": "2026-12-20T08:15:02.428Z",
-  "updated": "2026-12-20T10:04:44.796Z",
+  "updated": "2026-12-20T10:55:00.344Z",
   "idea": {
     "theme": "kehilangan orang tersayang",
     "feeling": "aku nyesel banget. Belum sempat bahagiain beliau, belum sempat minta maaf, belum sempat bilang sayang. Sekarang semuanya udah telat",
@@ -92,6 +92,21 @@
     },
     {
       "time": "2026-12-20T10:04:44.796Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
+    },
+    {
+      "time": "2026-12-20T10:54:23.917Z",
+      "by": "video-creator",
+      "message": "Carousel dirender ulang"
+    },
+    {
+      "time": "2026-12-20T10:54:58.615Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-20T10:55:00.344Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 3 acara"
     }
@@ -370,7 +385,7 @@
   "drive": {
     "folderId": "11wL8xSGdT8oYuRC7PdmPfqR-lWVHUEbg",
     "url": "https://drive.google.com/drive/folders/11wL8xSGdT8oYuRC7PdmPfqR-lWVHUEbg",
-    "uploadedAt": "2026-12-20T10:04:43.217Z",
+    "uploadedAt": "2026-12-20T10:54:58.615Z",
     "files": {
       "reel.mp4": "1bfV3Ne8TXz1oNXjZYLrPqPim8RZBBPHd",
       "slide-01.jpg": "15t2RFO2J2eCoirdvrpIYqF2fbCr3ea4_",
@@ -390,6 +405,6 @@
       "reel-tiktok": "tqomi1ut94iv5tcc265u7bkits",
       "carousel": "05q12uevmj0lqho306ro0b6gos"
     },
-    "syncedAt": "2026-12-20T10:04:44.796Z"
+    "syncedAt": "2026-12-20T10:55:00.344Z"
   }
 }
