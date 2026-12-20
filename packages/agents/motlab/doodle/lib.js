@@ -74,18 +74,10 @@ export function glow(g, x, y, r, color = C.glow, alpha = 0.5) {
 
 const mix = (a, b, k) => { const p = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16)); const x = p(a), y = p(b); return `rgb(${x.map((v, i) => Math.round(lerp(v, y[i], k))).join(',')})`; };
 
-/**
- * Sky colours, top (night → dusk → late) and bottom (dusk → dawn → warm). The reel is a violet night warming to a
- * rose dawn; the carousel takes its opposite, a deep teal night opening onto sage and sand, so a feed tells the two
- * apart while the cream lines and gold accents stay the same.
- */
-const REEL_SKY = { night: C.night, dusk: C.dusk, late: '#7A5C7E', dawn: C.dawn, warm: '#E8B48E' };
-const CAROUSEL_SKY = { night: '#0F3138', dusk: '#1F4F55', late: '#3B6F6A', dawn: '#7E9F88', warm: '#D6B68A' };
-
 /** Night sky that warms toward dawn over the whole video (`k` 0..1), with stars that fade as it lightens. */
-function sky(g, k, t, palette = REEL_SKY) {
-  const top = k < 0.6 ? mix(palette.night, palette.dusk, k / 0.6) : mix(palette.dusk, palette.late, (k - 0.6) / 0.4);
-  const bottom = k < 0.5 ? mix(palette.dusk, palette.dawn, k / 0.5) : mix(palette.dawn, palette.warm, (k - 0.5) / 0.5);
+function sky(g, k, t) {
+  const top = k < 0.6 ? mix(C.night, C.dusk, k / 0.6) : mix(C.dusk, '#7A5C7E', (k - 0.6) / 0.4);
+  const bottom = k < 0.5 ? mix(C.dusk, C.dawn, k / 0.5) : mix(C.dawn, '#E8B48E', (k - 0.5) / 0.5);
   const grad = g.createLinearGradient(0, 0, 0, H);
   grad.addColorStop(0, top); grad.addColorStop(1, bottom);
   g.fillStyle = grad; g.fillRect(0, 0, W, H);
@@ -357,7 +349,7 @@ export function runSlide(slide, draw) {
     pose = slide.position * 7;
     g.setTransform(SCALE, 0, 0, SCALE, 0, 0);
     const k = slide.total > 1 ? (slide.position - 1) / (slide.total - 1) : 0;
-    g.save(); g.scale(1, SLIDE_H / H); sky(g, k * 0.9, slide.position * 3.1, CAROUSEL_SKY); g.restore();
+    g.save(); g.scale(1, SLIDE_H / H); sky(g, k * 0.9, slide.position * 3.1); g.restore();
     g.save();
     g.beginPath(); g.rect(0, SLIDE_ART.top, SLIDE_W, SLIDE_ART.bottom - SLIDE_ART.top); g.clip();
     g.translate((SLIDE_W - W * SLIDE_ART.scale) / 2, SLIDE_ART.top - SLIDE_ART.sceneTop * SLIDE_ART.scale);
