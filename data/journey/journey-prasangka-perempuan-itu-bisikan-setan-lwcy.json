@@ -2,7 +2,7 @@
   "id": "journey-prasangka-perempuan-itu-bisikan-setan-lwcy",
   "status": "ready",
   "created": "2026-12-19T02:23:17.266Z",
-  "updated": "2026-12-20T08:15:39.460Z",
+  "updated": "2026-12-20T09:18:19.422Z",
   "idea": {
     "theme": "prasangka perempuan itu bisikan setan",
     "feeling": "kadang sebagai perempuan kita cuma berprasangka, misal \"ehh ko si dia sinis ya…",
@@ -143,6 +143,11 @@
     },
     {
       "time": "2026-12-20T08:15:39.460Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
+    },
+    {
+      "time": "2026-12-20T09:18:19.422Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 3 acara"
     }
@@ -436,7 +441,7 @@
       "reel-tiktok": "625vvr2c45qv7q5ddfffva280k",
       "carousel": "24793t372prhp1s1cmq2unj2a0"
     },
-    "syncedAt": "2026-12-20T08:15:39.459Z"
+    "syncedAt": "2026-12-20T09:18:19.422Z"
   },
   "postingPlan": "noon"
 }

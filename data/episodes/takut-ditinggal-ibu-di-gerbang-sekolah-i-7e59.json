@@ -1,8 +1,8 @@
 {
   "id": "takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59",
   "created": "2026-12-16T04:52:29.397Z",
-  "modified": "2026-12-20T08:16:36.012Z",
-  "status": "needs_audio",
+  "modified": "2026-12-20T08:19:36.371Z",
+  "status": "needs_video_approval",
   "idea": {
     "title": "Takut Ditinggal Ibu di Gerbang Sekolah! Ibu Titipkan Mamas kepada Allah",
     "series": "kisah-sebelum-tidur",
@@ -103,6 +103,21 @@
       "time": "2026-12-20T08:16:36.012Z",
       "by": "pengisi-suara",
       "message": "2 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-12-20T08:16:43.200Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-20T08:16:43.900Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-20T08:19:36.371Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
     }
   ],
   "script": {
@@ -333,5 +348,107 @@
     "audio/takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59-adegan-2-ai-mxvkneco.wav": "gemini-2.5-flash-preview-tts",
     "audio/takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59-adegan-3-ai-mxvko42z.wav": "gemini-2.5-flash-preview-tts"
   },
-  "statusNote": "Dipulihkan setelah perubahan tidak sengaja dibuang"
+  "statusNote": "Video siap ditonton & disetujui",
+  "audioFile": "audio/takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59-gabung.wav",
+  "render": {
+    "video": "takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59.mp4",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 11.633333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.006083,
+              "end": 1.385812
+            },
+            {
+              "start": 2.841583,
+              "end": 3.476271
+            },
+            {
+              "start": 7.418625,
+              "end": 8.316104
+            }
+          ],
+          "seconds": 11.04
+        }
+      },
+      {
+        "start": 11.633333333333333,
+        "duration": 30.466666666666665,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.451417,
+              "end": 2.184063
+            },
+            {
+              "start": 5.003854,
+              "end": 5.896708
+            },
+            {
+              "start": 9.553458,
+              "end": 10.763354
+            },
+            {
+              "start": 15.496021,
+              "end": 17.145
+            },
+            {
+              "start": 24.514229,
+              "end": 25.896625
+            },
+            {
+              "start": 27.380187,
+              "end": 28.250812
+            }
+          ],
+          "seconds": 29.87
+        }
+      },
+      {
+        "start": 42.1,
+        "duration": 21.6,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.342729,
+              "end": 1.798917
+            },
+            {
+              "start": 3.118688,
+              "end": 3.523354
+            },
+            {
+              "start": 5.406458,
+              "end": 6.076313
+            },
+            {
+              "start": 6.808479,
+              "end": 7.205021
+            },
+            {
+              "start": 9.835729,
+              "end": 10.547667
+            },
+            {
+              "start": 12.642604,
+              "end": 13.140146
+            },
+            {
+              "start": 14.5245,
+              "end": 15.287229
+            },
+            {
+              "start": 16.579625,
+              "end": 17.220708
+            }
+          ],
+          "seconds": 19.98
+        }
+      }
+    ],
+    "time": "2026-12-20T08:19:36.370Z"
+  }
 }

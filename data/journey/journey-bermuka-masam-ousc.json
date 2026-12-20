@@ -2,7 +2,7 @@
   "id": "journey-bermuka-masam-ousc",
   "status": "ready",
   "created": "2026-12-18T13:21:45.948Z",
-  "updated": "2026-12-20T08:14:19.198Z",
+  "updated": "2026-12-20T09:17:59.124Z",
   "idea": {
     "theme": "bermuka masam",
     "feeling": "terkadang kita suka bilang, ohh maaf saya ga bisa muka dua. padahal dalam…",
@@ -148,6 +148,11 @@
     },
     {
       "time": "2026-12-20T08:14:19.198Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
+    },
+    {
+      "time": "2026-12-20T09:17:59.124Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 3 acara"
     }
@@ -459,7 +464,7 @@
       "reel-tiktok": "9mkip6lu7t8qikflan6nong0ms",
       "carousel": "g55dkb44q7i1rgbvogb6sdreno"
     },
-    "syncedAt": "2026-12-20T08:14:19.198Z"
+    "syncedAt": "2026-12-20T09:17:59.124Z"
   },
   "postingPlan": "evening"
 }

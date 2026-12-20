@@ -1,8 +1,8 @@
 {
   "id": "mochi-minum-air-wudhu-mamas-masih-boleh--350e",
   "created": "2026-12-19T00:54:12.369Z",
-  "modified": "2026-12-19T12:44:40.596Z",
-  "status": "needs_audio",
+  "modified": "2026-12-20T08:46:49.939Z",
+  "status": "needs_video_approval",
   "idea": {
     "title": "Mochi Minum Air Wudhu Mamas! Masih Boleh Dipakai?",
     "series": "kenapa-ya",
@@ -92,9 +92,59 @@
       "time": "2026-12-19T12:44:40.596Z",
       "by": "pembuat-aksi",
       "message": "Aksi baru \"pointing-at-cat\" sudah tersedia untuk adegan 1; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-20T08:30:54.927Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-20T08:30:58.971Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 4 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-20T08:31:28.288Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/4)"
+    },
+    {
+      "time": "2026-12-20T08:31:47.294Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/4)"
+    },
+    {
+      "time": "2026-12-20T08:32:27.682Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/4)"
+    },
+    {
+      "time": "2026-12-20T08:32:43.727Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (4/4)"
+    },
+    {
+      "time": "2026-12-20T08:32:43.728Z",
+      "by": "pengisi-suara",
+      "message": "4 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-12-20T08:41:54.964Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-20T08:42:00.409Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-20T08:46:49.939Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
     }
   ],
-  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
+  "statusNote": "Video siap ditonton & disetujui",
   "script": {
     "title": "Mochi Minum Air Wudhu Mamas! Masih Boleh Dipakai?",
     "summary": "Mamas kaget karena Mochi minum dari wadah air wudhunya. Mamas ragu, apakah airnya masih boleh dipakai? Ibu menjelaskan bahwa kucing tidak najis, berdasarkan sabda Rasulullah ﷺ (HR. Abu Dawud no. 75, at-Tirmidzi no. 92). Jadi air wudhu itu tetap boleh dipakai dan Mochi tidak perlu diusir. Kucing kita sayangi.",
@@ -335,5 +385,125 @@
       "mamas dan mochi"
     ],
     "thumbnailText": "Kucing Najis?"
+  },
+  "audioPerScene": [
+    "audio/mochi-minum-air-wudhu-mamas-masih-boleh--350e-adegan-1-ai-mxvl78k9.wav",
+    "audio/mochi-minum-air-wudhu-mamas-masih-boleh--350e-adegan-2-ai-mxvl7n8b.wav",
+    "audio/mochi-minum-air-wudhu-mamas-masih-boleh--350e-adegan-3-ai-mxvl8ie8.wav",
+    "audio/mochi-minum-air-wudhu-mamas-masih-boleh--350e-adegan-4-ai-mxvl8ury.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/mochi-minum-air-wudhu-mamas-masih-boleh--350e-adegan-1-ai-mxvl78k9.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mochi-minum-air-wudhu-mamas-masih-boleh--350e-adegan-2-ai-mxvl7n8b.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mochi-minum-air-wudhu-mamas-masih-boleh--350e-adegan-3-ai-mxvl8ie8.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mochi-minum-air-wudhu-mamas-masih-boleh--350e-adegan-4-ai-mxvl8ury.wav": "gemini-2.5-flash-preview-tts"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/mochi-minum-air-wudhu-mamas-masih-boleh--350e-gabung.wav",
+  "render": {
+    "video": "mochi-minum-air-wudhu-mamas-masih-boleh--350e.mp4",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 7.033333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.023146,
+              "end": 1.527167
+            },
+            {
+              "start": 4.0345,
+              "end": 4.702708
+            }
+          ],
+          "seconds": 6.42
+        }
+      },
+      {
+        "start": 7.033333333333333,
+        "duration": 18.866666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.222771,
+              "end": 2.581062
+            },
+            {
+              "start": 4.691063,
+              "end": 5.159042
+            },
+            {
+              "start": 5.926021,
+              "end": 6.657208
+            },
+            {
+              "start": 7.5805,
+              "end": 7.938021
+            },
+            {
+              "start": 8.951562,
+              "end": 9.355625
+            },
+            {
+              "start": 14.090438,
+              "end": 14.888562
+            },
+            {
+              "start": 16.770417,
+              "end": 17.165354
+            }
+          ],
+          "seconds": 18.29
+        }
+      },
+      {
+        "start": 25.9,
+        "duration": 5.6,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.032771,
+              "end": 1.4665
+            }
+          ],
+          "seconds": 4.98
+        }
+      },
+      {
+        "start": 31.5,
+        "duration": 13.166666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.492729,
+              "end": 1.846771
+            },
+            {
+              "start": 5.517313,
+              "end": 6.326875
+            },
+            {
+              "start": 8.805979,
+              "end": 9.307854
+            }
+          ],
+          "seconds": 11.57
+        }
+      }
+    ],
+    "time": "2026-12-20T08:46:49.938Z"
   }
 }

@@ -1,7 +1,7 @@
 {
   "id": "anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67",
   "created": "2026-12-18T06:59:45.579Z",
-  "modified": "2026-12-19T12:36:54.522Z",
+  "modified": "2026-12-20T08:43:04.715Z",
   "status": "needs_audio",
   "idea": {
     "title": "Anak kecil tidak boleh pergi sendiri tanpa orang dewasa",
@@ -158,6 +158,26 @@
       "time": "2026-12-19T12:36:54.522Z",
       "by": "orchestrator",
       "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-20T08:42:29.732Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-20T08:42:35.567Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 15 adegan dengan suara AI gratis (adegan 13 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-20T08:43:04.572Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/15)"
+    },
+    {
+      "time": "2026-12-20T08:43:04.715Z",
+      "by": "pengisi-suara",
+      "message": "1 adegan diisi suara AI · berhenti: Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±23 jam 17 menit lagi) · rekam sendiri adegan 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16"
     }
   ],
   "twin": "anak-kecil-tidak-boleh-pergi-sendiri-tan-4fdb",
@@ -797,5 +817,63 @@
       "kisah perang khandaq untuk anak"
     ],
     "thumbnailText": "Izin Ibu Dulu, Ya!"
-  }
+  },
+  "audioPerScene": [
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-1-ai-mxvlm5tl.wav",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "aiVoiceModels": {
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-1-ai-mxvlm5tl.wav": "gemini-2.5-flash-preview-tts"
+  },
+  "recordingMode": "per-scene"
 }

@@ -1,8 +1,8 @@
 {
   "id": "journey-kehilangan-orang-tersayang-m3vf",
-  "status": "idea",
+  "status": "needs_script_approval",
   "created": "2026-12-20T08:15:02.427Z",
-  "updated": "2026-12-20T08:15:02.427Z",
+  "updated": "2026-12-20T08:23:20.853Z",
   "idea": {
     "theme": "kehilangan orang tersayang",
     "feeling": "udah berbulan-bulan, tapi aku masih suka nangis tiba-tiba. Orang bilang 'ikhlasin dong', dan aku jadi takut aku ini nggak ikhlas sama takdir Allah",
@@ -14,6 +14,170 @@
       "time": "2026-12-20T08:15:02.427Z",
       "by": "riset",
       "message": "Ide: udah berbulan-bulan, tapi aku masih suka nangis tiba-tiba. Orang bilang 'ikhlasin dong', dan aku jadi takut aku ini nggak ikhlas sama takdir Allah"
+    },
+    {
+      "time": "2026-12-20T08:22:05.346Z",
+      "by": "pemilik",
+      "message": "Ide dipilih; mulai ditulis"
+    },
+    {
+      "time": "2026-12-20T08:22:06.121Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-20T08:23:20.853Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
     }
-  ]
+  ],
+  "note": "Naskah siap diperiksa",
+  "script": {
+    "title": "Menangis Bukan Tanda Tidak Ikhlas — Kehilangan Orang Tersayang (Rasulullah ﷺ & Ibrahim)",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Masih suka nangis tiba-tiba, padahal sudah berbulan-bulan? Dengarkan ini dulu.",
+        "onScreen": "Masih nangis tiba-tiba? Itu bukan tanda kamu tak ikhlas"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Orang bilang, ikhlasin dong. Lalu kamu jadi takut, jangan-jangan kamu nggak ridha sama takdir Allah.",
+        "onScreen": "\"Ikhlasin dong...\" lalu kamu takut tak ridha"
+      },
+      {
+        "kind": "verse",
+        "narration": "Padahal, Allah sendiri yang menciptakan tawa, dan Allah juga yang menciptakan tangis.",
+        "onScreen": "Allah yang menciptakan tawa, Allah pula yang menciptakan tangis",
+        "arabic": "وَأَنَّهُۥ هُوَ أَضْحَكَ وَأَبْكَىٰ",
+        "source": "QS. An-Najm: 43 · Tafsir Ibnu Katsir"
+      },
+      {
+        "kind": "story",
+        "narration": "Rasulullah pun menangis, saat putranya, Ibrahim, wafat di pangkuan beliau. Seorang sahabat heran melihatnya. Beliau menjawab, ini adalah kasih sayang.",
+        "onScreen": "Rasulullah ﷺ menangis: \"Ini adalah kasih sayang\"",
+        "source": "HR. Bukhari no. 1303, dari Anas bin Malik"
+      },
+      {
+        "kind": "verse",
+        "narration": "Lalu beliau bersabda, mata ini menangis, hati ini bersedih, tapi kami hanya mengucapkan yang diridhai Allah. Sungguh kami sedih berpisah denganmu, wahai Ibrahim.",
+        "onScreen": "Mata menangis, hati bersedih, lisan tetap menjaga ridha Allah",
+        "arabic": "إِنَّ الْعَيْنَ تَدْمَعُ، وَالْقَلْبَ يَحْزَنُ، وَلَا نَقُولُ إِلَّا مَا يَرْضَى رَبُّنَا، وَإِنَّا بِفِرَاقِكَ يَا إِبْرَاهِيمُ لَمَحْزُونُونَ",
+        "source": "HR. Bukhari no. 1303; Muslim no. 2315"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Jadi, ikhlas bukan berarti tidak sedih. Ikhlas artinya, sedihmu kamu bawa pulang kepada Allah.",
+        "onScreen": "Ikhlas bukan tidak sedih. Ikhlas itu membawa sedihmu pulang kepada Allah."
+      },
+      {
+        "kind": "step",
+        "narration": "Kalau tangis datang lagi, biarkan saja. Ucapkan, kita milik Allah, dan kepada Allah kita kembali. Lalu ceritakan rindumu kepada Allah.",
+        "onScreen": "Biarkan tangis datang, ucapkan istirja', ceritakan rindumu kepada Allah",
+        "arabic": "إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ",
+        "source": "QS. Al-Baqarah: 156"
+      },
+      {
+        "kind": "cta",
+        "narration": "Mari kita titipkan rindu ini kepada Allah, yang tak pernah lelah mendengar.",
+        "onScreen": "Titipkan rindumu kepada Allah"
+      }
+    ],
+    "evidences": [
+      {
+        "text": "وَأَنَّهُۥ هُوَ أَضْحَكَ وَأَبْكَىٰ — Dan sesungguhnya Allah-lah yang menjadikan (orang) tertawa dan menangis. Ibnu Katsir menjelaskan: Allah yang menciptakan pada hamba-Nya tawa dan tangis beserta sebab-sebabnya.",
+        "source": "QS. An-Najm: 43; Tafsir Ibnu Katsir, QS. An-Najm: 43"
+      },
+      {
+        "text": "Saat Ibrahim putra Rasulullah ﷺ wafat, mata beliau berlinang. Abdurrahman bin 'Auf bertanya, 'Engkau juga (menangis), wahai Rasulullah?' Beliau menjawab, 'Wahai Ibnu 'Auf, ini adalah rahmat.' Lalu bersabda: 'Sesungguhnya mata menangis, hati bersedih, dan kami tidak mengucapkan kecuali yang diridhai Rabb kami. Sungguh kami sangat bersedih karena berpisah denganmu, wahai Ibrahim.'",
+        "source": "HR. Bukhari no. 1303 dan Muslim no. 2315, dari Anas bin Malik"
+      },
+      {
+        "text": "إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ — Sesungguhnya kami milik Allah dan kepada-Nya kami kembali.",
+        "source": "QS. Al-Baqarah: 156"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Masih nangis tiba-tiba?",
+        "body": "Sudah berbulan-bulan, tapi air mata masih datang. Itu bukan tanda kamu tidak ikhlas."
+      },
+      {
+        "kind": "body",
+        "title": "\"Ikhlasin dong...\"",
+        "body": "Kalimat itu membuatmu takut, jangan-jangan kamu tidak ridha dengan takdir Allah. Rasa takut itu wajar. Tapi mari lihat dulu apa kata Allah dan Rasul-Nya."
+      },
+      {
+        "kind": "verse",
+        "title": "Tangis itu ciptaan Allah",
+        "body": "\"Dan sesungguhnya Allah-lah yang menjadikan (orang) tertawa dan menangis.\"",
+        "arabic": "وَأَنَّهُۥ هُوَ أَضْحَكَ وَأَبْكَىٰ",
+        "source": "QS. An-Najm: 43"
+      },
+      {
+        "kind": "body",
+        "title": "Rasulullah ﷺ pun menangis",
+        "body": "Saat putranya, Ibrahim, wafat di pangkuan beliau, air mata beliau mengalir. Abdurrahman bin 'Auf heran. Beliau menjawab, \"Ini adalah rahmat (kasih sayang).\"",
+        "source": "HR. Bukhari no. 1303"
+      },
+      {
+        "kind": "verse",
+        "title": "Pegangan untuk hati yang rindu",
+        "body": "\"Mata menangis, hati bersedih, dan kami tidak mengucapkan kecuali yang diridhai Rabb kami.\"",
+        "arabic": "إِنَّ الْعَيْنَ تَدْمَعُ، وَالْقَلْبَ يَحْزَنُ، وَلَا نَقُولُ إِلَّا مَا يَرْضَى رَبُّنَا",
+        "source": "HR. Bukhari no. 1303; Muslim no. 2315"
+      },
+      {
+        "kind": "body",
+        "title": "Ikhlas itu...",
+        "body": "Ikhlas bukan berarti tidak sedih. Ikhlas artinya, sedihmu tetap kamu bawa pulang kepada Allah."
+      },
+      {
+        "kind": "body",
+        "title": "Langkah kecil hari ini",
+        "body": "Kalau tangis datang lagi, biarkan saja. Ucapkan: إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ (QS. Al-Baqarah: 156). Lalu ceritakan rindumu kepada Allah."
+      },
+      {
+        "kind": "cta",
+        "body": "Mari kita titipkan rindu ini kepada Allah, yang tak pernah lelah mendengar."
+      }
+    ],
+    "caption": "Sudah berbulan-bulan, tapi air matamu masih suka datang tiba-tiba. Lalu ada yang bilang, \"Ikhlasin dong,\" dan kamu mulai takut, jangan-jangan kamu tidak ridha dengan takdir Allah.\n\nAllah sendiri yang menciptakan tawa dan tangis (QS. An-Najm: 43). Rasulullah ﷺ pun menangis saat putranya, Ibrahim, wafat. Beliau menyebut tangis itu rahmat, lalu bersabda, \"Mata menangis, hati bersedih, dan kami tidak mengucapkan kecuali yang diridhai Rabb kami\" (HR. Bukhari no. 1303; Muslim no. 2315).\n\nJadi ikhlas bukan berarti tidak sedih. Ikhlas artinya sedihmu tetap kamu bawa pulang kepada Allah. Kalau tangis datang lagi, biarkan saja, ucapkan \"Innā lillāhi wa innā ilaihi rāji'ūn\" (QS. Al-Baqarah: 156), lalu ceritakan rindumu kepada Allah.\n\nMari kita titipkan rindu dan doa untuk orang yang kita sayangi kepada Allah. Semoga Allah menenangkan hatimu dan mempertemukan kalian kembali di surga-Nya.",
+    "hashtags": [
+      "renunganislami",
+      "kehilangan",
+      "kehilanganorangtersayang",
+      "ikhlas",
+      "sabar",
+      "dukacita",
+      "rindu",
+      "muslimah",
+      "pengingatdiri",
+      "hijrah",
+      "nasihatislam",
+      "haditsshahih",
+      "quranquotes",
+      "innalillahi",
+      "tasniejourney"
+    ],
+    "shortTitle": "Masih Nangis karena Kehilangan? Bukan Berarti Tak Ikhlas #shorts",
+    "voice": "male"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "Syariat: QS. An-Najm: 43, HR. Bukhari no. 1303 / Muslim no. 2315 (dari Anas bin Malik), dan QS. Al-Baqarah: 156 sudah benar beserta teks Arab dan maknanya. Tidak ada khilafiyah, narasi bebas huruf Arab dan transliterasi, dan nama 'Allah' dipakai terus.",
+      "Beat 4 & slide 4 (opsional): 'wafat di pangkuan beliau' masih bisa diterima karena riwayat Muslim no. 2315 menyebut Ibrahim menghembuskan napas terakhir di tangan Rasulullah ﷺ. Supaya lebih dekat ke lafaz riwayat, bisa diganti 'saat putranya, Ibrahim, menghembuskan napas terakhir dalam dekapan beliau'.",
+      "Visual beat 4–5: pastikan hanya hujan di kaca, cahaya, dan langit. Tidak boleh ada sosok laki-laki menggendong bayi atau siluet yang mengisyaratkan Nabi ﷺ dan Ibrahim.",
+      "Beat 1 (hook): ganti 'Dengarkan ini dulu.' dengan 'Itu bukan tanda kamu tak ikhlas.' supaya sama dengan teks layar dan langsung memberi alasan untuk terus menonton.",
+      "Beat 2 (feeling): tambahkan validasi singkat di narasi, misalnya 'Rasa takut itu wajar.' (sudah ada di slide 2).",
+      "Beat 7 onScreen: istilah 'istirja'' kurang dikenal awam. Ganti dengan 'Ucapkan: kita milik Allah, kepada Allah kita kembali'.",
+      "Beat 5: isinya hadits tapi kind-nya 'verse'. Sebaiknya diganti menjadi 'story' atau tipe untuk hadits supaya label di layar tepat.",
+      "Beat 6 adalah kalimat yang layak di-screenshot, pertahankan. CTA dan caption sudah sesuai aturan (lembut, mengajak kembali kepada Allah, tanpa minta simpan/share/like/follow).",
+      "Voice (opsional): suara laki-laki masih wajar, tapi untuk topik duka dengan penonton mayoritas muslimah, suara perempuan yang hangat mungkin terasa lebih dekat."
+    ]
+  }
 }
