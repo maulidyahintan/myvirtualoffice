@@ -2,7 +2,7 @@
   "id": "journey-overthinking-cemas-masa-depan-qcuu",
   "status": "ready",
   "created": "2026-12-16T13:19:35.574Z",
-  "updated": "2026-12-20T10:56:44.793Z",
+  "updated": "2026-12-21T12:45:48.547Z",
   "idea": {
     "theme": "overthinking & cemas masa depan",
     "feeling": "aku capek sama pikiranku sendiri. Semua skenario buruk udah kubayangin. Rasanya kayak harus ngatur dan mikirin semuanya sendirian, padahal aku nggak sanggup",
@@ -187,6 +187,21 @@
     },
     {
       "time": "2026-12-20T10:56:44.793Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
+    },
+    {
+      "time": "2026-12-21T06:27:21.892Z",
+      "by": "spreadsheet",
+      "message": "Centang diperbarui dari Google Spreadsheet"
+    },
+    {
+      "time": "2026-12-21T12:45:34.767Z",
+      "by": "jadwal",
+      "message": "Jadwal posting diatur ulang (2 sehari): carousel 2026-12-23 12:00"
+    },
+    {
+      "time": "2026-12-21T12:45:48.547Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 4 acara"
     }
@@ -427,9 +442,18 @@
   "animationKey": "7698c529",
   "scheduledFor": "2026-12-21T11:00",
   "posted": {
+    "instagram": {
+      "at": "2026-12-21T06:27:21.892Z"
+    },
+    "tiktok": {
+      "at": "2026-12-21T06:27:21.892Z"
+    },
     "youtube": {
       "at": "2026-12-18T14:47:25.738Z",
       "url": "https://www.youtube.com/shorts/FH5EV2XU41Q"
+    },
+    "facebook": {
+      "at": "2026-12-21T06:27:21.892Z"
     }
   },
   "drive": {
@@ -455,8 +479,10 @@
       "reel-tiktok": "rh3sdcpm97t1d7hkhq05gh84fs",
       "carousel": "v7qfi4tp9tcu0e40fvc62th55k"
     },
-    "syncedAt": "2026-12-20T10:56:44.793Z"
+    "syncedAt": "2026-12-21T12:45:48.547Z"
   },
   "note": "Reel & carousel dirender ulang; status tetap",
-  "postingPlan": "morning"
+  "postingPlan": "morning",
+  "carouselPosted": {},
+  "carouselAt": "2026-12-23T12:00"
 }

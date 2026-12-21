@@ -2,7 +2,7 @@
   "id": "journey-prasangka-perempuan-itu-bisikan-setan-lwcy",
   "status": "ready",
   "created": "2026-12-19T02:23:17.266Z",
-  "updated": "2026-12-20T10:58:15.255Z",
+  "updated": "2026-12-21T12:45:50.195Z",
   "idea": {
     "theme": "prasangka perempuan itu bisikan setan",
     "feeling": "kadang sebagai perempuan kita cuma berprasangka, misal \"ehh ko si dia sinis ya…",
@@ -193,6 +193,21 @@
     },
     {
       "time": "2026-12-20T10:58:15.255Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
+    },
+    {
+      "time": "2026-12-21T06:27:21.892Z",
+      "by": "spreadsheet",
+      "message": "Centang diperbarui dari Google Spreadsheet"
+    },
+    {
+      "time": "2026-12-21T12:45:34.767Z",
+      "by": "jadwal",
+      "message": "Jadwal posting diatur ulang (2 sehari): carousel 2026-12-23 21:30"
+    },
+    {
+      "time": "2026-12-21T12:45:50.195Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 3 acara"
     }
@@ -458,9 +473,18 @@
   },
   "scheduledFor": "2026-12-21T16:00",
   "posted": {
+    "instagram": {
+      "at": "2026-12-21T06:27:21.892Z"
+    },
+    "tiktok": {
+      "at": "2026-12-21T06:27:21.892Z"
+    },
     "youtube": {
       "at": "2026-12-19T11:11:34.546Z",
       "url": "https://www.youtube.com/shorts/An1QAaZ6L40"
+    },
+    "facebook": {
+      "at": "2026-12-21T06:27:21.892Z"
     }
   },
   "drive": {
@@ -486,7 +510,9 @@
       "reel-tiktok": "625vvr2c45qv7q5ddfffva280k",
       "carousel": "24793t372prhp1s1cmq2unj2a0"
     },
-    "syncedAt": "2026-12-20T10:58:15.255Z"
+    "syncedAt": "2026-12-21T12:45:50.195Z"
   },
-  "postingPlan": "noon"
+  "postingPlan": "noon",
+  "carouselPosted": {},
+  "carouselAt": "2026-12-23T21:30"
 }

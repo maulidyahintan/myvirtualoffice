@@ -1,0 +1,171 @@
+{
+  "id": "journey-pelit-ke-istri-31by",
+  "status": "needs_script_approval",
+  "created": "2026-12-21T07:19:53.470Z",
+  "updated": "2026-12-21T07:22:06.824Z",
+  "idea": {
+    "theme": "pelit ke istri",
+    "feeling": "suami yang perhitungan ke istri",
+    "angle": "",
+    "evidence": "",
+    "ownerNotes": "suami yang perhitungan ke istri"
+  },
+  "log": [
+    {
+      "time": "2026-12-21T07:19:53.470Z",
+      "by": "pemilik",
+      "message": "Ide: suami yang perhitungan ke istri"
+    },
+    {
+      "time": "2026-12-21T07:19:53.471Z",
+      "by": "pemilik",
+      "message": "Ide dari pemilik; langsung ditulis"
+    },
+    {
+      "time": "2026-12-21T07:19:54.184Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-21T07:21:09.421Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-21T07:22:06.824Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    }
+  ],
+  "note": "Naskah siap diperiksa",
+  "script": {
+    "title": "Suami yang Perhitungan ke Istri: Nafkah Itu Tabungan di Sisi Allah (QS. At-Talaq: 7)",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Takut uangmu habis kalau terus memberi ke istri? Allah punya janji untukmu.",
+        "onScreen": "Takut kekurangan kalau memberi ke istri?"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Mungkin bukan karena kamu pelit. Kamu cuma takut. Takut uangnya kurang, takut masa depan nggak aman. Itu manusiawi.",
+        "onScreen": "Kadang bukan pelit, tapi takut kekurangan."
+      },
+      {
+        "kind": "verse",
+        "narration": "Allah berfirman, yang diberi kelapangan, berilah nafkah sesuai kelapangannya. Yang rezekinya sempit, berilah dari apa yang Allah berikan. Dan Allah akan memberi kelapangan, setelah kesempitan.",
+        "onScreen": "Allah akan memberi kelapangan setelah kesempitan.",
+        "arabic": "لِيُنفِقْ ذُو سَعَةٍ مِّن سَعَتِهِۦ ۖ وَمَن قُدِرَ عَلَيْهِ رِزْقُهُۥ فَلْيُنفِقْ مِمَّآ ءَاتَىٰهُ ٱللَّهُ ۚ لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا مَآ ءَاتَىٰهَا ۚ سَيَجْعَلُ ٱللَّهُ بَعْدَ عُسْرٍ يُسْرًا",
+        "source": "QS. At-Talaq: 7"
+      },
+      {
+        "kind": "verse",
+        "narration": "Nabi pernah bilang, nafkah yang kamu berikan karena Allah, pasti berpahala. Bahkan sesuap makanan, yang kamu taruh di mulut istrimu.",
+        "onScreen": "Sesuap untuk istrimu pun, Allah catat sebagai pahala.",
+        "arabic": "إِنَّكَ لَنْ تُنْفِقَ نَفَقَةً تَبْتَغِي بِهَا وَجْهَ اللَّهِ إِلَّا أُجِرْتَ عَلَيْهَا، حَتَّى مَا تَجْعَلُ فِي فَمِ امْرَأَتِكَ",
+        "source": "HR. Bukhari no. 56 dan Muslim no. 1628"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Kerja kerasmu untuk keluarga itu sudah ibadah. Memberi istri sesuai kemampuanmu, bukan kerugian. Itu tabunganmu, di sisi Allah.",
+        "onScreen": "Memberi sesuai kemampuan bukan rugi. Itu tabunganmu di sisi Allah."
+      },
+      {
+        "kind": "step",
+        "narration": "Hari ini, berikan sesuatu untuk istrimu, dan jangan tanya dipakai untuk apa. Niatkan karena Allah.",
+        "onScreen": "Hari ini: beri untuk istrimu, jangan tanya dipakai untuk apa."
+      },
+      {
+        "kind": "cta",
+        "narration": "Mari kita percaya pada Allah, Yang Maha Memberi rezeki. Semoga hati kita lebih lapang.",
+        "onScreen": "Percayakan rezekimu kepada Allah. Lapangkan hatimu."
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Hendaklah orang yang mampu memberi nafkah menurut kemampuannya, dan orang yang disempitkan rezekinya hendaklah memberi nafkah dari harta yang diberikan Allah kepadanya. Allah tidak membebani seseorang melainkan sesuai dengan apa yang Allah berikan kepadanya. Allah kelak akan memberikan kelapangan setelah kesempitan.",
+        "source": "QS. At-Talaq: 7"
+      },
+      {
+        "text": "Sesungguhnya tidaklah engkau memberikan suatu nafkah yang dengannya engkau mengharap wajah Allah, melainkan engkau diberi pahala karenanya, hingga sesuap makanan yang engkau letakkan di mulut istrimu.",
+        "source": "HR. Bukhari no. 56 dan Muslim no. 1628 (dari Sa'd bin Abi Waqqash)"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Takut kekurangan kalau memberi ke istri?",
+        "body": "Baca ini dulu, pelan-pelan."
+      },
+      {
+        "kind": "body",
+        "title": "Mungkin bukan pelit",
+        "body": "Mungkin kamu cuma takut. Takut uangnya kurang. Takut masa depan nggak aman. Rasa itu manusiawi, dan Allah tahu beratnya tanggung jawabmu."
+      },
+      {
+        "kind": "verse",
+        "title": "Sesuai kemampuanmu",
+        "body": "Yang lapang, berilah nafkah sesuai kelapangannya. Yang sempit, berilah dari apa yang Allah berikan. Allah akan memberi kelapangan setelah kesempitan.",
+        "arabic": "لِيُنفِقْ ذُو سَعَةٍ مِّن سَعَتِهِۦ ۖ وَمَن قُدِرَ عَلَيْهِ رِزْقُهُۥ فَلْيُنفِقْ مِمَّآ ءَاتَىٰهُ ٱللَّهُ ۚ لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا مَآ ءَاتَىٰهَا ۚ سَيَجْعَلُ ٱللَّهُ بَعْدَ عُسْرٍ يُسْرًا",
+        "source": "QS. At-Talaq: 7"
+      },
+      {
+        "kind": "verse",
+        "title": "Sesuap pun berpahala",
+        "body": "Nafkah yang kamu berikan karena Allah pasti berpahala, bahkan sesuap makanan yang kamu taruh di mulut istrimu.",
+        "arabic": "إِنَّكَ لَنْ تُنْفِقَ نَفَقَةً تَبْتَغِي بِهَا وَجْهَ اللَّهِ إِلَّا أُجِرْتَ عَلَيْهَا، حَتَّى مَا تَجْعَلُ فِي فَمِ امْرَأَتِكَ",
+        "source": "HR. Bukhari no. 56 dan Muslim no. 1628"
+      },
+      {
+        "kind": "body",
+        "title": "Ingat ini",
+        "body": "Kerja kerasmu untuk keluarga itu sudah ibadah. Memberi istri sesuai kemampuanmu bukan kerugian. Itu tabunganmu di sisi Allah."
+      },
+      {
+        "kind": "body",
+        "title": "Langkah kecil hari ini",
+        "body": "Berikan sesuatu untuk istrimu, dan jangan tanya dipakai untuk apa. Sekecil apa pun. Niatkan karena Allah, semoga hatimu jadi lebih ringan."
+      },
+      {
+        "kind": "cta",
+        "body": "Mari kita percaya pada Allah, Yang Maha Memberi rezeki. Semoga hati kita lebih lapang."
+      }
+    ],
+    "caption": "Kadang kita menghitung setiap rupiah yang keluar untuk istri. Bukan karena tidak sayang, tapi karena takut. Takut uangnya kurang, takut masa depan nggak aman.\n\nAllah tidak meminta di luar kemampuan kita. Allah meminta kita memberi sesuai yang Allah titipkan, lalu Allah janjikan kelapangan setelah kesempitan (QS. At-Talaq: 7).\n\nRasulullah ﷺ juga mengingatkan, nafkah yang diberikan karena Allah pasti berpahala, bahkan sesuap makanan yang kita taruh di mulut istri (HR. Bukhari no. 56 dan Muslim no. 1628). Jadi uang untuk istri bukan kerugian. Itu tabungan kita di sisi Allah.\n\nMari kita percayakan rezeki kepada Allah, Yang Maha Memberi. Semoga Allah melapangkan hati dan rezeki kita, dan menjadikan rumah kita penuh kasih sayang.",
+    "hashtags": [
+      "renunganislami",
+      "nasihatpernikahan",
+      "suamiistri",
+      "nafkahistri",
+      "rumahtangga",
+      "pernikahanislami",
+      "suamisholeh",
+      "rezeki",
+      "tawakal",
+      "pengingatdiri",
+      "dakwahislam",
+      "muslimindonesia",
+      "keluargasakinah",
+      "hijrah",
+      "tasniejourney"
+    ],
+    "shortTitle": "Suami Perhitungan ke Istri? Ini Pengingat dari Allah | QS. At-Talaq: 7",
+    "voice": "male"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "Syariat aman. Teks Arab QS. At-Talaq: 7 benar dan maknanya sesuai. Ayat ini turun dalam konteks nafkah istri yang ditalak, tapi para mufassir memakai prinsip 'nafkah sesuai kemampuan' untuk nafkah secara umum. Jadi penerapannya di sini tidak termasuk tafsir karangan sendiri.",
+      "Hadits Sa'd bin Abi Waqqash shahih. Nomornya juga benar (Bukhari no. 56, Muslim no. 1628), dan lafazh Arabnya sesuai riwayat Bukhari. Kebetulan hadits ini juga cocok dengan rasa 'takut masa depan nggak aman', karena asalnya dari kekhawatiran Sa'd soal hartanya. Penempatannya pas.",
+      "Aman: narasi tanpa huruf Arab maupun transliterasi. Tidak ada kata 'Dia' untuk Allah. CTA lembut dan tidak meminta simpan, kirim, like, atau follow. Tidak ada visualisasi tokoh yang tersirat.",
+      "Hook kuat. Kalimat pertama 8 kata, seluruh hook 12 kata. Hook langsung menyebut rasa takut penonton, lalu 'Allah punya janji untukmu' memberi alasan untuk terus menonton. Teks layar hook singkat dan tajam.",
+      "Validasi di beat 2 ('Mungkin bukan karena kamu pelit. Kamu cuma takut.') sangat baik. Bagian ini tidak menghakimi, jadi suami tidak merasa diserang, dan kalimatnya layak di-screenshot.",
+      "Saran kecil (opsional), beat 4 'Nabi pernah bilang': sebaiknya 'Rasulullah pernah berpesan' supaya lebih santun tapi tetap santai.",
+      "Saran kecil (opsional), beat 5 dan slide 5: kalimat 'Itu tabunganmu di sisi Allah' itu kiasan untuk pahala. Bisa dibuat lebih jelas, misalnya 'Itu pahala yang Allah simpan untukmu'.",
+      "Saran kecil (opsional), langkah kecil: 'jangan tanya dipakai untuk apa' sebaiknya diberi konteks 'hadiah kecil di luar nafkah wajib'. Dengan begitu tidak terkesan suami tidak boleh tahu atau membimbing pemakaian nafkah rumah tangga.",
+      "Suara male cocok karena naskah ini menyapa suami. Perlu diingat, penonton inti akun ini muslimah, jadi kemungkinan besar konten ini dibagikan istri ke suaminya. Nada naskah yang lembut dan tidak menyindir sudah tepat untuk itu, jadi pertahankan."
+    ]
+  }
+}

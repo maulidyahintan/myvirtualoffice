@@ -2,7 +2,7 @@
   "id": "journey-sombong-zacx",
   "status": "ready",
   "created": "2026-12-20T08:25:17.361Z",
-  "updated": "2026-12-20T10:51:43.906Z",
+  "updated": "2026-12-21T12:45:44.835Z",
   "idea": {
     "theme": "sombong",
     "feeling": "manusia sering merasa ini semua milikku, ini semua karenaku, ini upayaku…",
@@ -115,6 +115,16 @@
       "time": "2026-12-20T10:51:43.906Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 4 acara"
+    },
+    {
+      "time": "2026-12-21T12:45:34.767Z",
+      "by": "jadwal",
+      "message": "Jadwal posting diatur ulang (2 sehari): reels sosmed 2026-12-23 malam, carousel 2026-12-26 12:00"
+    },
+    {
+      "time": "2026-12-21T12:45:44.835Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
     }
   ],
   "script": {
@@ -396,11 +406,16 @@
   },
   "calendar": {
     "events": {
-      "reel-facebook": "trov70riun5e0q3e9kep8kh25g",
       "reel": "14lnugpclu6q3ct47bb6pl44h8",
       "reel-tiktok": "m7pmdhsmntr2n128qn1s6nv76c",
       "carousel": "2ha95nmm2p3pvf4t073s8dub88"
     },
-    "syncedAt": "2026-12-20T10:51:43.906Z"
-  }
+    "syncedAt": "2026-12-21T12:45:44.835Z"
+  },
+  "postingPlan": "morning",
+  "reelSlot": {
+    "date": "2026-12-23",
+    "plan": "evening"
+  },
+  "carouselAt": "2026-12-26T12:00"
 }

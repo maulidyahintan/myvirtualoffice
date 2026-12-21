@@ -2,7 +2,7 @@
   "id": "journey-belum-dikaruniai-anak-ul3c",
   "status": "ready",
   "created": "2026-12-20T08:21:37.992Z",
-  "updated": "2026-12-20T10:52:42.455Z",
+  "updated": "2026-12-21T12:45:42.617Z",
   "idea": {
     "theme": "belum dikaruniai anak",
     "feeling": "ada mereka yg tidak diminta tapi dikasih, tapi ada yg meminta dan ingin sekali…",
@@ -110,6 +110,16 @@
       "time": "2026-12-20T10:52:42.455Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 3 acara"
+    },
+    {
+      "time": "2026-12-21T12:45:34.767Z",
+      "by": "jadwal",
+      "message": "Jadwal posting diatur ulang (2 sehari): reels sosmed 2026-12-23 pagi, carousel 2026-12-25 21:30"
+    },
+    {
+      "time": "2026-12-21T12:45:42.617Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
     }
   ],
   "script": {
@@ -391,10 +401,17 @@
   },
   "calendar": {
     "events": {
+      "reel-facebook": "kie19sbve9srt4j4vhki83cllk",
       "reel": "fq5gbk0dgfajl5d4jsq75p8d3s",
       "reel-tiktok": "42536ems2nr3fa9hhgdi7tnsfg",
       "carousel": "htrldoc1vd0ql00ok9danql7bs"
     },
-    "syncedAt": "2026-12-20T10:52:42.455Z"
-  }
+    "syncedAt": "2026-12-21T12:45:42.617Z"
+  },
+  "postingPlan": "evening",
+  "reelSlot": {
+    "date": "2026-12-23",
+    "plan": "morning"
+  },
+  "carouselAt": "2026-12-25T21:30"
 }

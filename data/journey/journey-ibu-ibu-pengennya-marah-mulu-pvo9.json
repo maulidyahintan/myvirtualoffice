@@ -1,8 +1,8 @@
 {
   "id": "journey-ibu-ibu-pengennya-marah-mulu-pvo9",
-  "status": "failed",
+  "status": "needs_review",
   "created": "2026-12-18T12:26:34.521Z",
-  "updated": "2026-12-18T14:28:40.007Z",
+  "updated": "2026-12-21T11:27:05.033Z",
   "idea": {
     "theme": "ibu ibu pengennya marah mulu",
     "feeling": "sebagai seorang ibu ibu sepertinya kesabaran itu setipis tisu banget, pengen…",
@@ -65,9 +65,39 @@
       "time": "2026-12-18T14:28:40.007Z",
       "by": "pengisi-suara",
       "message": "Suara berhenti di beat 2: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±17 jam 31 menit lagi)"
+    },
+    {
+      "time": "2026-12-21T11:21:00.356Z",
+      "by": "pemilik",
+      "message": "Dilanjutkan dari langkah terakhir"
+    },
+    {
+      "time": "2026-12-21T11:21:01.124Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-21T11:23:14.204Z",
+      "by": "pengisi-suara",
+      "message": "7 beat sudah bersuara"
+    },
+    {
+      "time": "2026-12-21T11:23:14.206Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-21T11:26:42.562Z",
+      "by": "animator",
+      "message": "Animasi doodle 7 adegan ditulis (percobaan ke-1)"
+    },
+    {
+      "time": "2026-12-21T11:27:05.033Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
     }
   ],
-  "note": "Suara berhenti di beat 2: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±17 jam 31 menit lagi)",
+  "note": "Reel & carousel siap ditonton",
   "script": {
     "title": "Ibu yang Sabarnya Setipis Tisu: Menahan Amarah (QS. Ali 'Imran: 134)",
     "beats": [
@@ -286,21 +316,35 @@
   },
   "audio": [
     "suara-1-mxt32vv7.wav",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
+    "suara-2-mxx6pai8.wav",
+    "suara-3-mxx6pew7.wav",
+    "suara-4-mxx6qlaq.wav",
+    "suara-5-mxx6qrgv.wav",
+    "suara-6-mxx6ru20.wav",
+    "suara-7-mxx6rzbv.wav"
   ],
   "audioSeconds": [
     6.36,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
+    14.04,
+    9.56,
+    15.08,
+    15.28,
+    9.72,
+    11.28
   ],
-  "voiceModel": "gemini-3.1-flash-tts-preview"
+  "voiceModel": "gemini-3.1-flash-tts-preview",
+  "animationKey": "a842d66b",
+  "files": {
+    "reel": "reel.mp4",
+    "slides": [
+      "slide-01.jpg",
+      "slide-02.jpg",
+      "slide-03.jpg",
+      "slide-04.jpg",
+      "slide-05.jpg",
+      "slide-06.jpg",
+      "slide-07.jpg"
+    ],
+    "carouselZip": "carousel.zip"
+  }
 }

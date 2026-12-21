@@ -1,8 +1,8 @@
 {
   "id": "journey-bermuka-masam-ousc",
-  "status": "ready",
+  "status": "posted",
   "created": "2026-12-18T13:21:45.948Z",
-  "updated": "2026-12-20T10:53:28.701Z",
+  "updated": "2026-12-20T14:37:33.606Z",
   "idea": {
     "theme": "bermuka masam",
     "feeling": "terkadang kita suka bilang, ohh maaf saya ga bisa muka dua. padahal dalam…",
@@ -200,6 +200,21 @@
       "time": "2026-12-20T10:53:28.701Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 3 acara"
+    },
+    {
+      "time": "2026-12-20T11:15:47.897Z",
+      "by": "spreadsheet",
+      "message": "Centang diperbarui dari Google Spreadsheet"
+    },
+    {
+      "time": "2026-12-20T12:45:58.107Z",
+      "by": "spreadsheet",
+      "message": "Centang diperbarui dari Google Spreadsheet"
+    },
+    {
+      "time": "2026-12-20T14:37:32.446Z",
+      "by": "spreadsheet",
+      "message": "Centang diperbarui dari Google Spreadsheet"
     }
   ],
   "script": {
@@ -480,9 +495,18 @@
   },
   "scheduledFor": "2026-12-20T20:00",
   "posted": {
+    "instagram": {
+      "at": "2026-12-20T12:45:58.107Z"
+    },
+    "tiktok": {
+      "at": "2026-12-20T14:37:32.446Z"
+    },
     "youtube": {
       "at": "2026-12-19T11:11:21.744Z",
       "url": "https://www.youtube.com/shorts/5-g-fKbqrsY"
+    },
+    "facebook": {
+      "at": "2026-12-20T11:15:47.897Z"
     }
   },
   "drive": {
@@ -511,5 +535,22 @@
     },
     "syncedAt": "2026-12-20T10:53:28.701Z"
   },
-  "postingPlan": "evening"
+  "postingPlan": "evening",
+  "carouselPosted": {
+    "instagram": {
+      "at": "2026-12-20T14:37:32.446Z"
+    },
+    "tiktok": {
+      "at": "2026-12-20T14:37:32.446Z"
+    },
+    "youtube": {
+      "at": "2026-12-20T14:37:32.446Z"
+    },
+    "facebook": {
+      "at": "2026-12-20T14:37:32.446Z"
+    },
+    "threads": {
+      "at": "2026-12-20T14:37:32.446Z"
+    }
+  }
 }

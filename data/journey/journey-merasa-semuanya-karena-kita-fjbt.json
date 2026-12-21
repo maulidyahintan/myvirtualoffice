@@ -1,8 +1,8 @@
 {
   "id": "journey-merasa-semuanya-karena-kita-fjbt",
-  "status": "needs_script_approval",
+  "status": "needs_review",
   "created": "2026-12-18T08:34:35.033Z",
-  "updated": "2026-12-18T13:08:38.885Z",
+  "updated": "2026-12-21T12:04:42.437Z",
   "idea": {
     "theme": "merasa semuanya karena kita",
     "feeling": "kadang kita suka ngerasa, semua yg terjadi karena usaha kita. kalau kita ga ada…",
@@ -70,60 +70,135 @@
       "time": "2026-12-18T13:08:38.885Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-21T11:26:16.908Z",
+      "by": "pemilik",
+      "message": "Minta revisi: ganti hooknya lebih umum dan menarik"
+    },
+    {
+      "time": "2026-12-21T11:26:18.043Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-21T11:27:25.575Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-21T11:28:33.666Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-21T11:43:30.487Z",
+      "by": "pemilik",
+      "message": "Naskah diedit sendiri"
+    },
+    {
+      "time": "2026-12-21T11:44:12.190Z",
+      "by": "pemilik",
+      "message": "Minta revisi: aku baru mngedit beberapa teks, coba sepdankan lagi, lalu perbaiki bagian validasi ya"
+    },
+    {
+      "time": "2026-12-21T11:44:13.352Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-21T11:45:29.604Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-21T11:46:38.010Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-21T11:55:34.267Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui; mengisi suara AI"
+    },
+    {
+      "time": "2026-12-21T11:56:19.569Z",
+      "by": "journey-caption",
+      "message": "Caption ditulis: 9 dari 9 (kata kunci: merasa semua tergantung kita)"
+    },
+    {
+      "time": "2026-12-21T11:56:19.571Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-21T11:59:08.711Z",
+      "by": "pengisi-suara",
+      "message": "8 beat sudah bersuara"
+    },
+    {
+      "time": "2026-12-21T11:59:08.712Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-21T12:04:16.381Z",
+      "by": "animator",
+      "message": "Animasi doodle 8 adegan ditulis (percobaan ke-1)"
+    },
+    {
+      "time": "2026-12-21T12:04:42.437Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
     }
   ],
-  "note": "Naskah siap diperiksa",
+  "note": "Reel & carousel siap ditonton",
   "script": {
-    "title": "Merasa Semuanya Karena Kita: Pengingat dari Pemilik Dua Kebun (QS. Al-Kahfi: 39 & 42)",
+    "title": "Kalau Bukan Aku, Semua Berantakan? Pengingat dari Pemilik Dua Kebun (QS. Al-Kahfi: 39 & 42)",
     "beats": [
       {
         "kind": "hook",
-        "narration": "Pernah merasa, kalau bukan kamu, semuanya berantakan? Ada ayat yang meringankan bahumu.",
-        "onScreen": "Merasa semuanya berantakan kalau bukan kamu?"
+        "narration": "Pernah merasa, kalau bukan kamu, siapa lagi? Semua tergantung kamu? Dengar kisah ini dulu.",
+        "onScreen": "Merasa semua tergantung kamu?"
       },
       {
         "kind": "feeling",
-        "narration": "Kamu memang menjaga banyak hal. Capek itu nyata. Tapi diam-diam, hati mulai berbisik, semua ini karena aku.",
-        "onScreen": "Diam-diam hati berbisik: \"semua ini karena aku.\""
+        "narration": "Wajar kok. Kamu memang menjaga banyak hal. Rumah, kerjaan, orang-orang tersayang. Saking capeknya, hati berbisik, kalau aku nggak ada, gimana coba? Rasa ini manusiawi. Siapa pun bisa merasakannya.",
+        "onScreen": "Capek menjaga semuanya, sampai hati berbisik: \"semua ini karena aku.\""
       },
       {
         "kind": "story",
-        "narration": "Di surat Al-Kahfi, ada pemilik dua kebun, yang yakin kebunnya abadi. Sahabatnya mengingatkan:",
+        "narration": "Di surat Al-Kahfi, ada pemilik dua kebun. Ia yakin kebunnya tidak akan pernah rusak. Sahabatnya lalu mengingatkan.",
         "onScreen": "Pemilik dua kebun yang yakin kebunnya abadi",
-        "source": "QS. Al-Kahfi: 32–36; Tafsir Ibnu Katsir"
+        "source": "QS. Al-Kahfi: 32–37; Tafsir Ibnu Katsir"
       },
       {
         "kind": "verse",
-        "narration": "Mengapa saat memasuki kebunmu, kamu tidak berkata, inilah yang Allah kehendaki, tidak ada kekuatan kecuali dengan pertolongan Allah.",
+        "narration": "Kenapa waktu masuk kebunmu, kamu tidak bilang begini? Semua ini terjadi karena Allah menghendakinya. Tidak ada kekuatan, kecuali dengan pertolongan Allah.",
         "onScreen": "Tidak ada kekuatan kecuali dengan pertolongan Allah",
         "arabic": "وَلَوْلَآ إِذْ دَخَلْتَ جَنَّتَكَ قُلْتَ مَا شَآءَ ٱللَّهُ لَا قُوَّةَ إِلَّا بِٱللَّهِ",
         "source": "QS. Al-Kahfi: 39"
       },
       {
         "kind": "story",
-        "narration": "Lalu kebun itu dibinasakan. Ia hanya bisa membolak-balikkan tangannya, menyesali semuanya.",
+        "narration": "Lalu kebun itu hancur. Ia cuma bisa membolak-balik tangannya, tanda menyesal.",
         "onScreen": "Kebunnya hancur. Ia hanya bisa menyesal.",
         "source": "QS. Al-Kahfi: 42"
       },
       {
         "kind": "feeling",
-        "narration": "Semua yang kita jaga, Allah bisa mengambilnya kapan saja. Jadi sebenarnya, siapa yang selama ini menjaga?",
-        "onScreen": "Jadi sebenarnya, siapa yang selama ini menjaga?"
-      },
-      {
-        "kind": "feeling",
-        "narration": "Usahamu nyata. Tapi yang membuatnya berhasil, itu Allah. Jadi bahumu, tak perlu memikul semuanya sendiri.",
-        "onScreen": "Usahamu nyata. Tapi yang membuatnya berhasil, itu Allah."
+        "narration": "Kamu bukan dia. Ini cuma pengingat lembut. Semua yang kita jaga, sebenarnya Allah yang menjaga. Usahamu nyata. Tapi yang membuatnya berhasil, itu Allah. Jadi bahumu tak perlu memikul semuanya sendiri.",
+        "onScreen": "Bahumu tak perlu memikul semuanya sendiri. Allah yang menjaga."
       },
       {
         "kind": "step",
-        "narration": "Hari ini, setiap melihat hasil kerjamu, ucapkan pelan kalimat dari ayat tadi.",
+        "narration": "Hari ini, tiap lihat hasil kerjamu, bilang pelan: semua ini karena Allah.",
         "onScreen": "Hari ini ucapkan: Masya Allah, la quwwata illa billah",
         "source": "QS. Al-Kahfi: 39"
       },
       {
         "kind": "cta",
-        "narration": "Semua ini titipan Allah, mari bersyukur, dan bersandar hanya kepada Allah.",
+        "narration": "Semua ini titipan Allah. Yuk, bersyukur, dan bersandar hanya kepada Allah.",
         "onScreen": "Semuanya milik Allah. Kita hanya dititipi."
       }
     ],
@@ -133,8 +208,8 @@
         "source": "QS. Al-Kahfi: 39"
       },
       {
-        "text": "Kisah pemilik dua kebun yang subur, yang memasuki kebunnya dan berkata, \"Aku kira kebun ini tidak akan binasa selama-lamanya.\"",
-        "source": "QS. Al-Kahfi: 32–36; Tafsir Ibnu Katsir"
+        "text": "Kisah pemilik dua kebun yang subur, yang memasuki kebunnya dan berkata, \"Aku kira kebun ini tidak akan binasa selama-lamanya\" (ayat 35), lalu sahabatnya menegurnya.",
+        "source": "QS. Al-Kahfi: 32–37; Tafsir Ibnu Katsir"
       },
       {
         "text": "Dan harta kekayaannya dibinasakan, lalu dia membolak-balikkan kedua telapak tangannya (tanda menyesal) terhadap apa yang telah dia belanjakan untuk itu, sedang pohon anggur roboh bersama penyangganya, lalu dia berkata, \"Betapa sekiranya dahulu aku tidak mempersekutukan Tuhanku dengan sesuatu pun.\"",
@@ -148,69 +223,64 @@
     "slides": [
       {
         "kind": "cover",
-        "title": "Merasa semuanya berantakan kalau bukan kamu?",
-        "body": "Ada ayat yang meringankan bahumu."
+        "title": "Kalau bukan aku, semua berantakan?",
+        "body": "Ada kisah di Al-Qur'an yang perlu kamu dengar."
       },
       {
         "kind": "body",
         "title": "Wajar, kok",
-        "body": "Kamu memang menjaga banyak hal sekaligus. Capek itu nyata. Tapi pelan-pelan hati berbisik, \"Semua ini karena aku. Kalau aku nggak ada, gimana coba?\""
+        "body": "Kamu memang menjaga banyak hal. Rumah, kerjaan, orang-orang tersayang. Saking capeknya, hati berbisik, \"Kalau aku nggak ada, gimana coba?\" Rasa ini manusiawi. Siapa pun bisa merasakannya."
       },
       {
         "kind": "body",
         "title": "Kisah pemilik dua kebun",
-        "body": "Di surat Al-Kahfi, ada lelaki dengan dua kebun yang subur. Ia yakin kebunnya tidak akan pernah binasa. Sahabatnya lalu mengingatkannya dengan sebuah kalimat.",
-        "source": "QS. Al-Kahfi: 32–36; Tafsir Ibnu Katsir"
+        "body": "Di surat Al-Kahfi, ada lelaki dengan dua kebun yang subur. Ia yakin kebunnya tidak akan pernah habis atau rusak. Sahabatnya lalu mengingatkannya dengan sebuah kalimat.",
+        "source": "QS. Al-Kahfi: 32–37; Tafsir Ibnu Katsir"
       },
       {
         "kind": "verse",
         "title": "QS. Al-Kahfi: 39",
-        "body": "\"Mengapa ketika memasuki kebunmu, kamu tidak berkata: inilah yang Allah kehendaki, tidak ada kekuatan kecuali dengan pertolongan Allah.\"",
+        "body": "\"Kenapa waktu masuk kebunmu, kamu tidak bilang: semua ini terjadi karena Allah menghendakinya, tidak ada kekuatan kecuali dengan pertolongan Allah?\"",
         "arabic": "وَلَوْلَآ إِذْ دَخَلْتَ جَنَّتَكَ قُلْتَ مَا شَآءَ ٱللَّهُ لَا قُوَّةَ إِلَّا بِٱللَّهِ",
         "source": "QS. Al-Kahfi: 39"
       },
       {
         "kind": "body",
         "title": "Lalu kebunnya hancur",
-        "body": "Kebun yang ia banggakan dibinasakan. Ia hanya bisa membolak-balikkan telapak tangannya, menyesali semua yang telah ia keluarkan untuk kebun itu.",
+        "body": "Kebun yang ia banggakan hancur. Ia cuma bisa membolak-balik tangannya, tanda menyesal atas semua yang sudah ia keluarkan.",
         "source": "QS. Al-Kahfi: 42"
       },
       {
         "kind": "body",
-        "title": "Coba tanya hatimu",
-        "body": "Semua yang kita jaga, Allah bisa mengambilnya kapan saja. Jadi sebenarnya, siapa yang selama ini menjaga?"
-      },
-      {
-        "kind": "body",
-        "title": "Jawabannya: Allah",
-        "body": "Usahamu nyata. Tapi yang membuatnya berhasil, itu Allah. Jadi bahumu tak perlu memikul semuanya sendiri."
+        "title": "Siapa yang selama ini menjaga?",
+        "body": "Kamu bukan dia. Ini cuma pengingat lembut. Semua yang kita jaga, sebenarnya Allah yang menjaga. Usahamu nyata. Tapi yang membuatnya berhasil, itu Allah. Jadi bahumu tak perlu memikul semuanya sendiri."
       },
       {
         "kind": "body",
         "title": "Semuanya titipan",
-        "body": "Allah juga mengingatkan, \"Dan segala nikmat yang ada padamu, maka dari Allah-lah datangnya.\" Rumah, pekerjaan, keluarga, kemampuanmu, semuanya titipan Allah.",
+        "body": "Allah mengingatkan, \"Nikmat apa pun yang ada padamu, semuanya dari Allah.\" Rumah, pekerjaan, keluarga, kemampuanmu, semuanya titipan Allah.",
         "source": "QS. An-Nahl: 53"
       },
       {
         "kind": "body",
         "title": "Langkah kecil hari ini",
-        "body": "Setiap melihat hasil kerjamu, ucapkan pelan: \"Masya Allah, la quwwata illa billah.\" Semoga hatimu terasa lebih ringan, karena Allah yang menjaga semuanya.",
+        "body": "Setiap melihat hasil kerjamu, ucapkan pelan: \"Masya Allah, la quwwata illa billah.\" Semua ini karena Allah, tidak ada kekuatan kecuali dengan pertolongan Allah.",
         "source": "QS. Al-Kahfi: 39"
       },
       {
         "kind": "cta",
         "title": "Semuanya milik Allah",
-        "body": "Kita hanya dititipi. Mari kita bersyukur, dan bersandar hanya kepada Allah."
+        "body": "Kita hanya dititipi. Yuk, bersyukur, dan bersandar hanya kepada Allah."
       }
     ],
-    "caption": "Kadang tanpa sadar kita merasa, semua berjalan karena kita. Kalau kita nggak ada, rumah gimana, kerjaan gimana, semuanya gimana?\n\nUsahamu memang nyata, dan itu berharga. Tapi di surat Al-Kahfi ayat 39, ada pengingat lembut untuk pemilik dua kebun yang subur: ucapkan \"Masya Allah, la quwwata illa billah\", karena semua terjadi atas kehendak Allah, dan tidak ada kekuatan kecuali dengan pertolongan Allah.\n\nLalu di ayat 42, kebun yang ia banggakan itu dibinasakan, dan ia hanya bisa menyesal. Coba tanya hati kita pelan-pelan: kalau Allah mencabut semuanya, masih bisakah kita bilang \"semua ini karena aku\"?\n\nAllah berfirman, \"Dan segala nikmat yang ada padamu, maka dari Allah-lah datangnya\" (QS. An-Nahl: 53). Semua yang kita punya hanya titipan. Dan justru di situ letak ringannya: bukan kita yang memikul segalanya, tapi Allah yang menjaga.\n\nKarena semuanya memang milik Allah, dan kita hanya dititipi. Mari kita bersyukur atas setiap titipan, terus berusaha, lalu bersandar hanya kepada Allah.",
+    "caption": "Kadang tanpa sadar kita merasa, semua berjalan karena kita. Kalau kita nggak ada, rumah gimana, kerjaan gimana, semuanya gimana? Rasa ini wajar, apalagi saat kita sedang capek menjaga banyak hal.\n\nUsahamu memang nyata, dan itu berharga. Tapi di surat Al-Kahfi ayat 39, ada teguran dari seorang sahabat untuk pemilik dua kebun yang subur: ucapkan \"Masya Allah, la quwwata illa billah\", karena semua terjadi atas kehendak Allah, dan tidak ada kekuatan kecuali dengan pertolongan Allah.\n\nLalu di ayat 42, kebun yang ia banggakan itu hancur, dan ia hanya bisa menyesal. Allah juga berfirman, \"Nikmat apa pun yang ada padamu, semuanya dari Allah\" (QS. An-Nahl: 53). Semua yang kita punya hanya titipan. Justru di situ letak ringannya: bukan kita yang memikul segalanya, tapi Allah yang menjaga.\n\nMari kita bersyukur atas setiap titipan, terus berusaha, lalu bersandar hanya kepada Allah.",
     "hashtags": [
       "renunganislami",
       "pengingatdiri",
       "tawakal",
       "masyaallah",
       "masyaallahlaquwwataillabillah",
-      "semuatitipanAllah",
+      "semuatitipanallah",
       "alkahfi",
       "nasihatislami",
       "muslimah",
@@ -220,7 +290,7 @@
       "dakwahislam",
       "islamindonesia"
     ],
-    "shortTitle": "Merasa Semua Karena Usahamu? Ingat Ayat Ini (QS. Al-Kahfi: 39)",
+    "shortTitle": "Kalau Bukan Aku, Semua Berantakan? Ingat Ayat Ini (QS. Al-Kahfi: 39)",
     "voice": "female"
   },
   "review": {
@@ -228,12 +298,131 @@
     "shariaScore": 9,
     "shareScore": 8,
     "notes": [
-      "Syariat aman: teks Arab dan makna QS. Al-Kahfi: 39 benar; ayat 32–36, 42, dan An-Nahl: 53 sesuai sumbernya; tidak ada transliterasi yang dibacakan, tidak ada 'Dia' untuk Allah, tidak ada visual tokoh yang dilarang.",
-      "Hook kuat: kalimat pertama 7 kata, seluruh hook 12 kata, menyebut perasaan dan memberi alasan terus menonton. Validasi datang sebelum nasihat, ajakan penutup lembut dan tanpa minta simpan/kirim/like/follow.",
-      "Opsional, beat 6 (feeling) dan slide 'Coba tanya hatimu': 'Allah bisa mengambilnya kapan saja' bisa terasa menakutkan bagi ibu yang lelah. Saran: 'Semua yang kita jaga, sejak awal Allah yang menjaganya. Jadi sebenarnya, siapa yang selama ini menjaga?'",
-      "Opsional, durasi: narasi sekitar 124 kata, kira-kira 89 detik pada 1,4 kata/detik, mepet batas 90 detik. Saran pendekkan beat 2: 'Kamu menjaga banyak hal. Capek itu nyata. Tapi diam-diam hati berbisik, semua ini karena aku.'",
-      "Catatan konteks: dosa pemilik kebun (ayat 35–38) lebih berat dari sekadar merasa berjasa. Naskah sudah tidak menyamakan penonton dengan dia, jangan tambahkan kalimat 'kamu seperti dia'.",
-      "Opsional, slide 'Semuanya titipan': An-Nahl: 53 menambah ayat kedua di carousel/caption. Masih boleh sebagai pendukung, tapi bisa digabung dengan slide 'Jawabannya: Allah' agar fokus pada satu ayat inti."
+      "Syariat aman: teks Arab dan makna QS. Al-Kahfi: 39 benar. Kisah ayat 35 dan 42 serta QS. An-Nahl: 53 sesuai isi Al-Qur'an, dan semua sumbernya tercantum. Tidak ada hadits lemah, penggambaran tokoh, atau khilafiyah.",
+      "Hook kuat: kalimat pertama 7 kata, langsung menyebut perasaan penonton, dan memberi alasan untuk terus menonton.",
+      "Kalimat yang layak di-screenshot: 'Usahamu nyata. Tapi yang membuatnya berhasil, itu Allah.' dan 'Bahumu tak perlu memikul semuanya sendiri.'",
+      "Opsional, slide 'Lalu kebunnya hancur': kalimatnya 14 kata. Pecah jadi 'Ia cuma bisa membolak-balik tangannya. Tanda menyesal atas semua yang sudah ia keluarkan.'",
+      "Opsional, beat verse: tambahkan 'Sahabatnya bilang:' di awal narasi supaya jelas siapa yang bicara.",
+      "Opsional, beat step: tambahkan arti singkat di teks layar, misalnya 'Masya Allah, la quwwata illa billah: semua karena Allah', supaya cocok dengan narasinya."
     ]
+  },
+  "captions": {
+    "instagram": {
+      "caption": "Capek, tapi takut berhenti. Rasanya kalau kamu lepas tangan sebentar saja, semuanya ikut runtuh. 🤍\n\nKalau kamu sering merasa semua tergantung kita, sampai nggak berani istirahat, itu wajar. Kamu memang menjaga banyak hal: rumah, kerjaan, orang-orang tersayang.\n\nDi surat Al-Kahfi ada kisah pemilik dua kebun. Ia yakin kebunnya tidak akan pernah rusak. Sahabatnya lalu mengingatkan: semua ini terjadi karena Allah menghendakinya, tidak ada kekuatan kecuali dengan pertolongan Allah (QS. Al-Kahfi: 39). Tak lama, kebun itu hancur, dan ia hanya bisa menyesal (QS. Al-Kahfi: 42).\n\nUsahamu nyata. Tapi yang menjaga semuanya tetap Allah. Hari ini, tiap lihat hasil kerjamu, coba bilang pelan: semua ini karena Allah. 🌿\n\nHal apa yang paling sering bikin kamu merasa harus memikul semuanya sendiri?",
+      "hashtags": [
+        "pengingatdiri",
+        "muslimah",
+        "suratalkahfi",
+        "tawakal",
+        "mashaallah"
+      ]
+    },
+    "tiktok": {
+      "caption": "Merasa semua tergantung kita, sampai takut istirahat? Kisah pemilik dua kebun di QS. Al-Kahfi: 39 mengingatkan: yang menjaga semuanya itu Allah. Kamu paling sering merasa begini soal rumah, kerjaan, atau keluarga?",
+      "hashtags": [
+        "pengingatdiri",
+        "suratalkahfi",
+        "tawakal",
+        "mashaallah"
+      ]
+    },
+    "youtube": {
+      "caption": "Merasa semua tergantung kita, seolah kalau kita nggak ada semuanya berantakan? Lewat kisah pemilik dua kebun di surat Al-Kahfi, kita diingatkan: usaha kita nyata, tapi yang menjaga dan membuatnya berhasil adalah Allah. Langkah kecilnya, tiap melihat hasil kerjamu, ucapkan pelan bahwa semua ini karena Allah, seperti makna masya Allah la quwwata illa billah.\n\nSumber: QS. Al-Kahfi: 32–37, 39, 42; Tafsir Ibnu Katsir",
+      "hashtags": [
+        "suratalkahfi",
+        "tawakal",
+        "mashaallah"
+      ],
+      "title": "Merasa semua tergantung kita? Ingat kisah dua kebun"
+    },
+    "facebook": {
+      "caption": "Pernah nggak, lagi capek-capeknya ngurus rumah dan kerjaan, lalu hati berbisik, \"Kalau aku nggak ada, gimana coba?\" Perasaan merasa semua tergantung kita ini manusiawi. Siapa pun bisa merasakannya, apalagi yang sedang menjaga banyak hal.\n\nDi surat Al-Kahfi, ada pemilik dua kebun yang yakin kebunnya tidak akan pernah rusak. Sahabatnya menegur dengan lembut: semua ini terjadi karena Allah menghendakinya, tidak ada kekuatan kecuali dengan pertolongan Allah (QS. Al-Kahfi: 39). Lalu kebun itu hancur, dan ia hanya bisa membolak-balik tangannya karena menyesal (QS. Al-Kahfi: 42).\n\nUsaha kita nyata, tapi yang menjaga semuanya adalah Allah. Semoga Allah meringankan bahu kita, dan mengajari kita bersyukur serta bersandar hanya kepada Allah. Aamiin. 🤲",
+      "hashtags": [
+        "tawakal",
+        "suratalkahfi",
+        "renunganislam"
+      ]
+    }
+  },
+  "carouselCaptions": {
+    "instagram": {
+      "caption": "Merasa semua tergantung kita? Di slide ini ada satu kisah dan satu kalimat dari Al-Qur'an yang bisa bikin bahumu lebih ringan. 🌙\n\nKisah pemilik dua kebun bukan untuk menghakimi kamu yang sedang capek. Ia pengingat bahwa rumah, pekerjaan, keluarga, sampai kemampuanmu, semuanya titipan Allah. Allah sendiri yang bilang, nikmat apa pun yang ada padamu datangnya dari Allah (QS. An-Nahl: 53).\n\nGeser pelan-pelan. Di slide 8 ada kalimat pendek yang bisa kamu ucapkan setiap melihat hasil kerjamu.\n\nTitipan Allah mana yang paling sering bikin kamu lupa istirahat?",
+      "hashtags": [
+        "muhasabahdiri",
+        "muslimah",
+        "suratalkahfi",
+        "bersyukur",
+        "tawakal"
+      ]
+    },
+    "facebook": {
+      "caption": "Catatan kecil untuk kamu yang sedang merasa semua tergantung kita. Rumah, kerjaan, anak, orang tua, rasanya kalau kita berhenti sebentar, semua ikut berantakan.\n\nDi surat Al-Kahfi, ada lelaki dengan dua kebun subur yang yakin kebunnya tak akan pernah rusak. Sahabatnya mengingatkan untuk mengucapkan \"Masya Allah, la quwwata illa billah\" (QS. Al-Kahfi: 39). Kebun itu akhirnya hancur, dan ia hanya bisa menyesal (QS. Al-Kahfi: 42). Allah juga mengingatkan, nikmat apa pun yang ada pada kita, semuanya dari Allah (QS. An-Nahl: 53).\n\nKita hanya dititipi. Ya Allah, ajari kami bersyukur atas setiap titipan-Mu, dan jangan biarkan kami bersandar pada diri sendiri. Aamiin. 🤍",
+      "hashtags": [
+        "bersyukur",
+        "suratalkahfi",
+        "renunganislam"
+      ]
+    },
+    "tiktok": {
+      "caption": "Geser pelan-pelan sampai slide 8, ada kalimat pendek yang bisa kamu amalkan hari ini. Kamu tim yang susah minta tolong, atau yang susah istirahat?",
+      "hashtags": [
+        "pengingatdiri",
+        "suratalkahfi",
+        "bersyukur",
+        "tawakal"
+      ],
+      "title": "Merasa semua tergantung kita? Baca kisah dua kebun ini"
+    },
+    "threads": {
+      "caption": "Jujur, kadang aku merasa semua tergantung kita. Berhenti sebentar saja, rasanya rumah dan kerjaan bakal berantakan. Lalu kisah pemilik dua kebun di Al-Kahfi menegur pelan: yang menjaga semua itu Allah, bukan kita. Kamu juga pernah ngerasa gini nggak?",
+      "hashtags": [
+        "tawakal"
+      ]
+    },
+    "youtube": {
+      "caption": "Assalamu'alaikum, teman-teman 🤍 Kalau akhir-akhir ini kamu merasa semua tergantung kita, slide kali ini untukmu. Isinya kisah pemilik dua kebun di surat Al-Kahfi, pengingat bahwa semua yang kita punya adalah titipan Allah (QS. An-Nahl: 53), dan satu kalimat pendek dari QS. Al-Kahfi: 39 untuk diucapkan hari ini. Titipan Allah apa yang paling ingin kamu syukuri minggu ini? Tulis di kolom komentar, ya.",
+      "hashtags": [
+        "suratalkahfi",
+        "bersyukur",
+        "tawakal"
+      ]
+    }
+  },
+  "audio": [
+    "suara-1-mxx7yuu2.wav",
+    "suara-2-mxx7z235.wav",
+    "suara-3-mxx801mg.wav",
+    "suara-4-mxx80845.wav",
+    "suara-5-mxx80d42.wav",
+    "suara-6-mxx80l3z.wav",
+    "suara-7-mxx80syi.wav",
+    "suara-8-mxx825r9.wav"
+  ],
+  "audioSeconds": [
+    7.6109583333333335,
+    17.730958333333334,
+    11.450958333333332,
+    12.010958333333333,
+    6.970958333333333,
+    18.050958333333334,
+    7.210958333333333,
+    6.370958333333333
+  ],
+  "voiceModel": "gemini-2.5-flash-preview-tts",
+  "animationKey": "0e182390",
+  "files": {
+    "reel": "reel.mp4",
+    "slides": [
+      "slide-01.jpg",
+      "slide-02.jpg",
+      "slide-03.jpg",
+      "slide-04.jpg",
+      "slide-05.jpg",
+      "slide-06.jpg",
+      "slide-07.jpg",
+      "slide-08.jpg",
+      "slide-09.jpg"
+    ],
+    "carouselZip": "carousel.zip"
   }
 }

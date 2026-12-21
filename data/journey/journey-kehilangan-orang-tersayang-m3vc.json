@@ -1,8 +1,8 @@
 {
   "id": "journey-kehilangan-orang-tersayang-m3vc",
-  "status": "idea",
+  "status": "needs_script_approval",
   "created": "2026-12-20T08:15:02.424Z",
-  "updated": "2026-12-20T08:15:02.424Z",
+  "updated": "2026-12-21T12:16:07.956Z",
   "idea": {
     "theme": "kehilangan orang tersayang",
     "feeling": "sejak ibu/ayah pergi, hatiku rasanya kosong. Aku tetap kerja, tetap masak, tetap senyum, tapi di dalam kayak nggak ada isinya lagi",
@@ -14,6 +14,184 @@
       "time": "2026-12-20T08:15:02.424Z",
       "by": "riset",
       "message": "Ide: sejak ibu/ayah pergi, hatiku rasanya kosong. Aku tetap kerja, tetap masak, tetap senyum, tapi di dalam kayak nggak ada isinya lagi"
+    },
+    {
+      "time": "2026-12-21T12:12:46.830Z",
+      "by": "pemilik",
+      "message": "Ide dipilih; mulai ditulis"
+    },
+    {
+      "time": "2026-12-21T12:12:47.827Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-21T12:14:02.046Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-21T12:15:04.365Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-2"
+    },
+    {
+      "time": "2026-12-21T12:16:07.956Z",
+      "by": "orchestrator",
+      "message": "Batas revisi otomatis tercapai — periksa catatan reviewer"
     }
-  ]
+  ],
+  "note": "Batas revisi otomatis tercapai — periksa catatan reviewer",
+  "script": {
+    "title": "Hati Kosong Setelah Ditinggal Orang Tua: Ibunda Musa & Janji Berkumpul di Surga",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Sejak ayah atau ibu pergi, hatimu terasa kosong? Al-Qur'an pernah menyebut rasa ini.",
+        "onScreen": "Sejak ayah atau ibu pergi, hatiku terasa kosong"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Kamu tetap kerja. Tetap masak. Tetap senyum. Tapi di dalam, rasanya nggak ada isinya lagi. Itu wajar, dan itu nyata.",
+        "onScreen": "Tetap senyum di luar, tapi kosong di dalam. Itu nyata."
+      },
+      {
+        "kind": "story",
+        "narration": "Ibunda Nabi Musa pernah merasakannya. Atas petunjuk Allah, ia harus melepas bayinya ke sungai. Setelah itu, hatinya cuma berisi Musa.",
+        "onScreen": "Ibunda Musa pun pernah merasa sekosong ini",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Qashash: 7–10"
+      },
+      {
+        "kind": "verse",
+        "narration": "Allah sendiri menggambarkan, hati ibunda Musa menjadi kosong. Ia hampir saja membuka rahasia tentang Musa. Tapi Allah menguatkan hatinya. Supaya ia tetap beriman.",
+        "onScreen": "Hatinya kosong, lalu Allah yang menguatkannya",
+        "arabic": "وَأَصْبَحَ فُؤَادُ أُمِّ مُوسَىٰ فَارِغًا ۖ إِن كَادَتْ لَتُبْدِي بِهِ لَوْلَا أَن رَّبَطْنَا عَلَىٰ قَلْبِهَا لِتَكُونَ مِنَ الْمُؤْمِنِينَ",
+        "source": "QS. Al-Qashash: 10"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Allah tidak membiarkannya sendirian. Allah yang mengikat hatinya, supaya ia tetap kuat.",
+        "onScreen": "Hati yang kosong tidak Allah biarkan sendirian."
+      },
+      {
+        "kind": "verse",
+        "narration": "Ibunda Musa bertemu anaknya lagi di dunia. Kita mungkin tidak. Tapi Allah punya janji lain. Orang beriman, akan Allah kumpulkan dengan anaknya yang ikut beriman, di surga. Jadi kosong ini bukan akhir. Ini masa menunggu.",
+        "onScreen": "Kosong ini bukan akhir cerita. Ini masa menunggu.",
+        "arabic": "وَالَّذِينَ آمَنُوا وَاتَّبَعَتْهُمْ ذُرِّيَّتُهُم بِإِيمَانٍ أَلْحَقْنَا بِهِمْ ذُرِّيَّتَهُمْ",
+        "source": "QS. Ath-Thur: 21"
+      },
+      {
+        "kind": "step",
+        "narration": "Malam ini, bisikkan dengan kalimatmu sendiri. Ya Allah, ikatlah hatiku, seperti Engkau mengikat hati ibunda Musa.",
+        "onScreen": "\"Ya Allah, ikatlah hatiku seperti hati ibunda Musa.\""
+      },
+      {
+        "kind": "cta",
+        "narration": "Mari titipkan rindu ini kepada Allah. Semoga Allah kumpulkan kita lagi di surga.",
+        "onScreen": "Titipkan rindumu kepada Allah"
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Dan hati ibu Musa menjadi kosong. Hampir saja ia membuka rahasia tentang Musa, seandainya Kami tidak meneguhkan hatinya, supaya ia termasuk orang-orang yang beriman.",
+        "source": "QS. Al-Qashash: 10"
+      },
+      {
+        "text": "Dan Kami ilhamkan kepada ibu Musa, 'Susuilah dia, dan apabila engkau khawatir terhadapnya, maka hanyutkanlah dia ke sungai (Nil).'",
+        "source": "QS. Al-Qashash: 7"
+      },
+      {
+        "text": "Hati ibunda Musa kosong dari segala urusan dunia kecuali Musa.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Qashash: 10"
+      },
+      {
+        "text": "Maka Kami kembalikan Musa kepada ibunya, agar senang hatinya dan tidak bersedih hati.",
+        "source": "QS. Al-Qashash: 13"
+      },
+      {
+        "text": "Dan orang-orang yang beriman, lalu anak cucu mereka mengikuti mereka dalam keimanan, Kami pertemukan mereka dengan anak cucu mereka (di surga), dan Kami tidak mengurangi sedikit pun pahala amal mereka.",
+        "source": "QS. Ath-Thur: 21"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Sejak ayah atau ibu pergi, hatiku terasa kosong",
+        "body": "Tetap kerja, tetap masak, tetap senyum. Tapi di dalam, rasanya nggak ada isinya lagi."
+      },
+      {
+        "kind": "body",
+        "title": "Rasa kosong itu nyata",
+        "body": "Kamu tidak berlebihan. Kamu tidak lemah iman. Kehilangan memang meninggalkan ruang kosong di hati."
+      },
+      {
+        "kind": "body",
+        "title": "Ibunda Musa pun pernah merasakannya",
+        "body": "Atas petunjuk Allah, ia harus melepas bayinya ke sungai. Setelah itu, hatinya kosong dari segala urusan dunia, kecuali Musa.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Qashash: 7–10"
+      },
+      {
+        "kind": "verse",
+        "title": "Allah sendiri yang menggambarkannya",
+        "body": "\"Dan hati ibu Musa menjadi kosong. Hampir saja ia membuka rahasia tentang Musa, seandainya Kami tidak meneguhkan hatinya, supaya ia termasuk orang-orang yang beriman.\"",
+        "arabic": "وَأَصْبَحَ فُؤَادُ أُمِّ مُوسَىٰ فَارِغًا ۖ إِن كَادَتْ لَتُبْدِي بِهِ لَوْلَا أَن رَّبَطْنَا عَلَىٰ قَلْبِهَا لِتَكُونَ مِنَ الْمُؤْمِنِينَ",
+        "source": "QS. Al-Qashash: 10"
+      },
+      {
+        "kind": "body",
+        "body": "Hati yang kosong tidak Allah biarkan sendirian. Allah yang mengikatnya, supaya tetap kuat."
+      },
+      {
+        "kind": "verse",
+        "title": "Dan ada janji pertemuan",
+        "body": "Ibunda Musa bertemu anaknya lagi di dunia. Kita mungkin tidak. Tapi Allah punya janji lain: \"Orang-orang beriman, dan anak cucu mereka yang mengikuti mereka dalam iman, Kami kumpulkan bersama mereka.\" Kosong ini bukan akhir. Ini masa menunggu.",
+        "arabic": "وَالَّذِينَ آمَنُوا وَاتَّبَعَتْهُمْ ذُرِّيَّتُهُم بِإِيمَانٍ أَلْحَقْنَا بِهِمْ ذُرِّيَّتَهُمْ",
+        "source": "QS. Ath-Thur: 21"
+      },
+      {
+        "kind": "body",
+        "title": "Langkah kecil malam ini",
+        "body": "Bisikkan dengan kalimatmu sendiri: \"Ya Allah, ikatlah hatiku, seperti Engkau mengikat hati ibunda Musa.\""
+      },
+      {
+        "kind": "cta",
+        "body": "Mari titipkan rindu ini kepada Allah. Semoga Allah kumpulkan kita lagi di surga."
+      }
+    ],
+    "caption": "Sejak ayah atau ibu pergi, hidup tetap jalan. Kerja tetap, masak tetap, senyum pun tetap. Tapi ada ruang di hati yang rasanya kosong, dan nggak ada yang bisa mengisinya.\n\nRasa itu nyata. Al-Qur'an sendiri menyebutnya. Saat ibunda Musa harus melepas bayinya ke sungai atas petunjuk Allah, Allah menggambarkan hatinya \"kosong\", hampir saja ia membuka rahasia tentang Musa. Allah tidak membiarkannya sendirian. Allah yang meneguhkan hatinya (QS. Al-Qashash: 7–10; Tafsir Ibnu Katsir).\n\nIbunda Musa bertemu anaknya lagi di dunia. Kita mungkin tidak. Tapi Allah punya janji lain: orang beriman dan keturunannya yang ikut beriman akan Allah kumpulkan kembali di surga (QS. Ath-Thur: 21). Kosong ini bukan akhir cerita. Ini masa menunggu.\n\nMalam ini, coba bisikkan dengan kalimatmu sendiri: \"Ya Allah, ikatlah hatiku seperti Engkau mengikat hati ibunda Musa.\" Mari titipkan rindu ini, dan berserah kepada Allah. Semoga Allah kumpulkan kita lagi di surga.",
+    "hashtags": [
+      "renunganislami",
+      "kehilanganorangtua",
+      "rinduibu",
+      "rinduayah",
+      "ibundamusa",
+      "kisahnabimusa",
+      "alqashash",
+      "rinduorangtua",
+      "kehilangan",
+      "pengingatdiri",
+      "quotesislami",
+      "muslimahindonesia",
+      "tawakal",
+      "doauntukorangtua",
+      "dakwahislam"
+    ],
+    "shortTitle": "Hati Kosong Ditinggal Ayah/Ibu? Ibunda Musa Pernah Merasakannya",
+    "voice": "male"
+  },
+  "review": {
+    "decision": "revise",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "SYARIAT: aman. Teks Arab QS. Al-Qashash: 10 dan QS. Ath-Thur: 21 (potongan awal) sudah sesuai. Maknanya setia. Makna 'kosong dari segala urusan dunia kecuali Musa' memang ada di Tafsir Ibnu Katsir. Tidak ada hadits, tidak ada visual sosok (keranjang kosong tanpa sosok sudah tepat). Doa di beat step juga jelas sebagai doa dengan kalimat sendiri, tidak diklaim sebagai doa ma'tsur.",
+      "WAJIB (format): narasi ±76 detik, maksimal 75. Potong sekitar 12–15 kata dengan tiga perubahan di bawah. Totalnya jadi ±146 kata, sekitar 73 detik.",
+      "Beat 5 (feeling): isinya mengulang beat 4 ('Allah menguatkan hatinya'). Ringkas jadi satu kalimat saja: 'Allah tidak membiarkannya sendirian.' Teks layar tetap seperti sekarang.",
+      "Beat 6 (verse Ath-Thur): ganti 'Kita mungkin tidak' jadi 'Kita tidak, di dunia ini.' Orang tua penonton sudah wafat, jadi kata 'mungkin' terasa janggal. Balik juga sudut pandang ayatnya supaya penonton (yang posisinya sebagai anak) langsung merasa ini tentang dirinya. Usulan: 'Ibunda Musa bertemu anaknya lagi di dunia. Kita tidak, di dunia ini. Tapi Allah punya janji lain. Anak yang ikut beriman, Allah kumpulkan dengan orang tuanya di surga. Jadi kosong ini bukan akhir. Ini masa menunggu.' Versi ini tetap setia pada makna 'alhaqna bihim dzurriyyatahum', yaitu keturunan disusulkan kepada orang tuanya.",
+      "Beat 4 (verse Al-Qashash): sedikit dipadatkan supaya alurnya lebih enak didengar: 'Allah sendiri bilang, hati ibunda Musa menjadi kosong. Ia hampir membuka rahasia tentang Musa. Tapi Allah menguatkan hatinya, supaya ia tetap beriman.'",
+      "Slide 6 (verse Ath-Thur): body-nya terlalu panjang untuk dibaca sekilas. Pisahkan kutipan ayatnya. Kalimat 'Kosong ini bukan akhir. Ini masa menunggu.' cukup tampil sebagai penutup slide, atau pindahkan ke slide berikutnya. Ganti juga 'Kita mungkin tidak' jadi 'Kita tidak, di dunia ini.'",
+      "Yang sudah bagus, jangan diubah: hook 9 kata yang menyebut perasaan sekaligus memberi alasan untuk terus menonton ('Al-Qur'an pernah menyebut rasa ini'), validasi 'tetap kerja, tetap masak, tetap senyum', kalimat yang layak di-screenshot 'Kosong ini bukan akhir cerita. Ini masa menunggu.', dan CTA yang lembut tanpa meminta simpan atau kirim.",
+      "Opsional: penonton utamanya muslimah, dan gambarannya sangat domestik ('tetap masak'). Suara perempuan yang lembut mungkin terasa lebih dekat. Suara male tetap boleh dipakai, asalkan nadanya pelan dan hangat."
+    ]
+  }
 }
