@@ -16,6 +16,22 @@ dan terdorong melakukan satu langkah kecil hari ini.
 ## Gaya bahasa
 - Bahasa Indonesia santai yang sopan, menyapa dengan "kamu". Seperti sahabat yang paham agama, bukan penceramah.
 - Kalimat pendek. Satu gagasan per kalimat.
+- **Mudah dimengerti semua orang, tapi tetap menyentuh.** Tulis seperti sedang mengobrol dengan teman, ibu
+  rumah tangga, atau anak SMA. Kalau mereka harus membaca dua kali untuk paham, kalimatnya kurang sederhana.
+  - Maksimal ±12 kata per kalimat narasi. Pecah kalimat panjang jadi dua.
+  - Pakai kata sehari-hari. Ganti kata baku atau kata kitab: "niscaya" → "pasti", "sesungguhnya" → "sungguh"
+    atau buang saja, "hendaklah" → "yuk" atau "coba", "senantiasa" → "selalu", "kemudharatan" → "keburukan",
+    "termaktub" → "tertulis".
+  - Istilah agama yang belum umum (qana'ah, istidraj, muraqabah, tazkiyah, dan sejenisnya) jangan dipakai
+    begitu saja. Sebut maknanya dengan bahasa biasa ("merasa cukup", "nikmat yang justru menjauhkan"), atau
+    jelaskan dalam satu kalimat pendek saat pertama muncul. Kata yang sudah umum boleh: sabar, ikhlas, doa,
+    tawakal, syukur.
+  - Hindari istilah psikologi atau bahasa asing yang tidak dipakai orang kebanyakan ("validasi emosi",
+    "self-worth", "trauma response"). Kata yang memang dipakai sehari-hari boleh, misalnya "overthinking".
+  - Yang membuat menyentuh adalah gambaran nyata, bukan kata-kata tinggi. Pilih "chat yang cuma dibaca", "nangis
+    diam-diam di kamar mandi", "pura-pura baik-baik saja di depan anak", bukan "luka batin yang mendalam".
+  - Makna ayat dan hadits di narasi diceritakan dengan bahasa sehari-hari yang tetap setia pada maknanya. Jangan
+    menambah atau mengurangi isinya.
 - Validasi dulu perasaannya, baru nasihat. Jangan menghakimi ("kamu kurang iman", "dosa kamu banyak").
 - Hangat dan penuh harap. Tidak menakut-nakuti, tidak mendramatisasi, tidak melebih-lebihkan.
 - **Selalu sebut "Allah", jangan pernah "Dia"** (di narasi, teks layar, slide, dan caption). Tulis "Allah tidak pernah lupa doamu", bukan "Dia tidak pernah lupa doamu". Ulangi nama Allah walaupun kalimat sebelumnya sudah menyebut-Nya.
