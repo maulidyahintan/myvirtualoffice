@@ -1,7 +1,7 @@
 {
   "id": "azbanun-nuzul-surat-al-kafirun-d6e8",
   "created": "2026-12-18T07:00:53.125Z",
-  "modified": "2026-12-19T06:44:36.834Z",
+  "modified": "2026-12-21T12:04:50.893Z",
   "status": "needs_audio",
   "idea": {
     "title": "azbanun nuzul surat al kafirun",
@@ -193,6 +193,71 @@
       "time": "2026-12-19T06:44:36.834Z",
       "by": "pemilik",
       "message": "Rekaman adegan 11 diupload"
+    },
+    {
+      "time": "2026-12-21T12:02:35.284Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-21T12:02:36.371Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 13 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-21T12:02:46.809Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (1/13)"
+    },
+    {
+      "time": "2026-12-21T12:02:57.081Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (2/13)"
+    },
+    {
+      "time": "2026-12-21T12:03:08.330Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 5 diisi suara AI (3/13)"
+    },
+    {
+      "time": "2026-12-21T12:03:18.042Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 6 diisi suara AI (4/13)"
+    },
+    {
+      "time": "2026-12-21T12:03:26.848Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 7 diisi suara AI (5/13)"
+    },
+    {
+      "time": "2026-12-21T12:04:15.811Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 8 diisi suara AI (6/13)"
+    },
+    {
+      "time": "2026-12-21T12:04:25.441Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 9 diisi suara AI (7/13)"
+    },
+    {
+      "time": "2026-12-21T12:04:31.406Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 10 diisi suara AI (8/13)"
+    },
+    {
+      "time": "2026-12-21T12:04:45.395Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 12 diisi suara AI (9/13)"
+    },
+    {
+      "time": "2026-12-21T12:04:50.711Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 13 diisi suara AI (10/13)"
+    },
+    {
+      "time": "2026-12-21T12:04:50.893Z",
+      "by": "pengisi-suara",
+      "message": "10 adegan diisi suara AI · berhenti: Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±19 jam 55 menit lagi) · rekam sendiri adegan 14, 15, 16"
     }
   ],
   "twin": "azbanun-nuzul-surat-al-kafirun-7dd5",
@@ -919,17 +984,17 @@
   "audioPerScene": [
     "audio/azbanun-nuzul-surat-al-kafirun-d6e8-adegan-1-ai-mxt29rrg.wav",
     "audio/azbanun-nuzul-surat-al-kafirun-d6e8-adegan-2-ai-mxt2b90i.wav",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
+    "audio/azbanun-nuzul-surat-al-kafirun-d6e8-adegan-3-ai-mxx86u1j.wav",
+    "audio/azbanun-nuzul-surat-al-kafirun-d6e8-adegan-4-ai-mxx871yw.wav",
+    "audio/azbanun-nuzul-surat-al-kafirun-d6e8-adegan-5-ai-mxx87and.wav",
+    "audio/azbanun-nuzul-surat-al-kafirun-d6e8-adegan-6-ai-mxx87i55.wav",
+    "audio/azbanun-nuzul-surat-al-kafirun-d6e8-adegan-7-ai-mxx87oxq.wav",
+    "audio/azbanun-nuzul-surat-al-kafirun-d6e8-adegan-8-ai-mxx88qpu.wav",
+    "audio/azbanun-nuzul-surat-al-kafirun-d6e8-adegan-9-ai-mxx88y5b.wav",
+    "audio/azbanun-nuzul-surat-al-kafirun-d6e8-adegan-10-ai-mxx892r0.wav",
     "audio/azbanun-nuzul-surat-al-kafirun-d6e8-adegan-11-mxu1xysf.mp3",
-    null,
-    null,
+    "audio/azbanun-nuzul-surat-al-kafirun-d6e8-adegan-12-ai-mxx89djl.wav",
+    "audio/azbanun-nuzul-surat-al-kafirun-d6e8-adegan-13-ai-mxx89hna.wav",
     null,
     null,
     null
@@ -955,24 +1020,34 @@
   "aiVoiceScenes": [
     true,
     true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
     false,
-    false,
-    false,
-    false,
-    false,
-    false,
-    false,
-    false,
-    false,
-    false,
-    false,
+    true,
+    true,
     false,
     false,
     false
   ],
   "aiVoiceModels": {
     "audio/azbanun-nuzul-surat-al-kafirun-d6e8-adegan-1-ai-mxt29rrg.wav": "gemini-3.1-flash-tts-preview",
-    "audio/azbanun-nuzul-surat-al-kafirun-d6e8-adegan-2-ai-mxt2b90i.wav": "gemini-3.1-flash-tts-preview"
+    "audio/azbanun-nuzul-surat-al-kafirun-d6e8-adegan-2-ai-mxt2b90i.wav": "gemini-3.1-flash-tts-preview",
+    "audio/azbanun-nuzul-surat-al-kafirun-d6e8-adegan-3-ai-mxx86u1j.wav": "gemini-3.1-flash-tts-preview",
+    "audio/azbanun-nuzul-surat-al-kafirun-d6e8-adegan-4-ai-mxx871yw.wav": "gemini-3.1-flash-tts-preview",
+    "audio/azbanun-nuzul-surat-al-kafirun-d6e8-adegan-5-ai-mxx87and.wav": "gemini-3.1-flash-tts-preview",
+    "audio/azbanun-nuzul-surat-al-kafirun-d6e8-adegan-6-ai-mxx87i55.wav": "gemini-3.1-flash-tts-preview",
+    "audio/azbanun-nuzul-surat-al-kafirun-d6e8-adegan-7-ai-mxx87oxq.wav": "gemini-3.1-flash-tts-preview",
+    "audio/azbanun-nuzul-surat-al-kafirun-d6e8-adegan-8-ai-mxx88qpu.wav": "gemini-3.1-flash-tts-preview",
+    "audio/azbanun-nuzul-surat-al-kafirun-d6e8-adegan-9-ai-mxx88y5b.wav": "gemini-3.1-flash-tts-preview",
+    "audio/azbanun-nuzul-surat-al-kafirun-d6e8-adegan-10-ai-mxx892r0.wav": "gemini-3.1-flash-tts-preview",
+    "audio/azbanun-nuzul-surat-al-kafirun-d6e8-adegan-12-ai-mxx89djl.wav": "gemini-3.1-flash-tts-preview",
+    "audio/azbanun-nuzul-surat-al-kafirun-d6e8-adegan-13-ai-mxx89hna.wav": "gemini-3.1-flash-tts-preview"
   },
   "recordingMode": "per-scene"
 }

@@ -1,8 +1,8 @@
 {
   "id": "mainan-baru-ali-keren-sekali-mamas-bilan-ee49",
   "created": "2026-12-18T06:14:07.730Z",
-  "modified": "2026-12-20T08:30:24.253Z",
-  "status": "needs_audio",
+  "modified": "2026-12-20T11:08:01.876Z",
+  "status": "needs_video_approval",
   "idea": {
     "title": "Mainan Baru Ali Keren Sekali! Mamas Bilang \"Masya Allah, La Quwwata Illa Billah\"",
     "series": "doa-harian",
@@ -163,9 +163,49 @@
       "time": "2026-12-20T08:30:24.253Z",
       "by": "pengisi-suara",
       "message": "4 adegan diisi suara AI · rekam sendiri adegan 3"
+    },
+    {
+      "time": "2026-12-20T11:01:46.276Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 3 diupload"
+    },
+    {
+      "time": "2026-12-20T11:02:32.718Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 3 diupload"
+    },
+    {
+      "time": "2026-12-20T11:03:24.634Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 3 diupload"
+    },
+    {
+      "time": "2026-12-20T11:03:47.806Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 3 diupload"
+    },
+    {
+      "time": "2026-12-20T11:04:18.491Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 3 diupload"
+    },
+    {
+      "time": "2026-12-20T11:04:29.318Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-20T11:04:30.267Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-20T11:08:01.876Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
     }
   ],
-  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
+  "statusNote": "Video siap ditonton & disetujui",
   "script": {
     "title": "Mainan Ali Keren! Mamas Bilang \"Masya Allah, La Quwwata Illa Billah\"",
     "summary": "Ali memamerkan mobil mainan barunya yang mengkilap. Hati Mamas terasa sedikit panas karena iri, terlihat dari Mamas yang menunduk dan cemberut. Ibu mengajak Mamas ingat Allah dengan mengucapkan kalimat dari QS Al-Kahfi ayat 39, \"Masya Allah, la quwwata illa billah\". Sesudah mengucapkannya, Mamas tersenyum dan ikut senang. Mochi mengejar mobil Ali sampai terguling. Penutupnya kembali ke hook: \"Mainan teman keren? Bilang Masya Allah, ya!\"",
@@ -439,14 +479,14 @@
   "audioPerScene": [
     "audio/mainan-baru-ali-keren-sekali-mamas-bilan-ee49-adegan-1-ai-mxvl5fxx.wav",
     "audio/mainan-baru-ali-keren-sekali-mamas-bilan-ee49-adegan-2-ai-mxvl5ktf.wav",
-    null,
+    "audio/mainan-baru-ali-keren-sekali-mamas-bilan-ee49-adegan-3-mxvqns1g.webm",
     "audio/mainan-baru-ali-keren-sekali-mamas-bilan-ee49-adegan-4-ai-mxvl5qa1.wav",
     "audio/mainan-baru-ali-keren-sekali-mamas-bilan-ee49-adegan-5-ai-mxvl5v5i.wav"
   ],
   "sceneOffsets": [
     null,
     null,
-    null,
+    2.133,
     null,
     null
   ],
@@ -463,5 +503,129 @@
     "audio/mainan-baru-ali-keren-sekali-mamas-bilan-ee49-adegan-4-ai-mxvl5qa1.wav": "gemini-3.1-flash-tts-preview",
     "audio/mainan-baru-ali-keren-sekali-mamas-bilan-ee49-adegan-5-ai-mxvl5v5i.wav": "gemini-3.1-flash-tts-preview"
   },
-  "recordingMode": "per-scene"
+  "recordingMode": "per-scene",
+  "audioFile": "audio/mainan-baru-ali-keren-sekali-mamas-bilan-ee49-gabung.wav",
+  "render": {
+    "video": "mainan-baru-ali-keren-sekali-mamas-bilan-ee49.mp4",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 7.266666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.581667,
+              "end": 3.437667
+            },
+            {
+              "start": 6.21875,
+              "end": 6.652
+            }
+          ],
+          "seconds": 6.65
+        }
+      },
+      {
+        "start": 7.266666666666667,
+        "duration": 13.333333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.022667,
+              "end": 3.556563
+            },
+            {
+              "start": 6.713875,
+              "end": 7.151687
+            },
+            {
+              "start": 10.926438,
+              "end": 11.692771
+            }
+          ],
+          "seconds": 12.76
+        }
+      },
+      {
+        "start": 20.6,
+        "duration": 8.133333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0,
+              "end": 0.372562
+            },
+            {
+              "start": 0.384729,
+              "end": 0.907083
+            },
+            {
+              "start": 2.68575,
+              "end": 3.190167
+            },
+            {
+              "start": 7.091979,
+              "end": 7.520792
+            }
+          ],
+          "seconds": 7.52
+        }
+      },
+      {
+        "start": 28.733333333333334,
+        "duration": 14.566666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.545229,
+              "end": 2.1975
+            },
+            {
+              "start": 3.950125,
+              "end": 5.217167
+            },
+            {
+              "start": 7.975479,
+              "end": 9.327813
+            },
+            {
+              "start": 11.160083,
+              "end": 11.796729
+            },
+            {
+              "start": 13.552083,
+              "end": 13.978
+            }
+          ],
+          "seconds": 13.98
+        }
+      },
+      {
+        "start": 43.3,
+        "duration": 12.533333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.269708,
+              "end": 1.649625
+            },
+            {
+              "start": 3.568771,
+              "end": 4.200521
+            },
+            {
+              "start": 6.218875,
+              "end": 7.016417
+            },
+            {
+              "start": 8.454396,
+              "end": 8.991146
+            }
+          ],
+          "seconds": 10.92
+        }
+      }
+    ],
+    "time": "2026-12-20T11:08:01.874Z"
+  }
 }

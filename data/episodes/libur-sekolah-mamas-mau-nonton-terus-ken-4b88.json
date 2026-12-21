@@ -1,7 +1,7 @@
 {
   "id": "libur-sekolah-mamas-mau-nonton-terus-ken-4b88",
   "created": "2026-12-03T00:26:29.276Z",
-  "modified": "2026-12-16T04:29:15.162Z",
+  "modified": "2026-12-21T06:25:30.228Z",
   "status": "scheduled",
   "idea": {
     "title": "Libur Sekolah, Mamas Mau Nonton Terus! Kenapa Ya Waktu Luang Itu Nikmat dari Allah?",
@@ -1688,5 +1688,132 @@
     "kind": "video",
     "publishTime": "2026-12-16T09:00:00.000Z",
     "pageId": "1383005048238430"
+  },
+  "retention": {
+    "measuredAt": "2026-12-21T06:25:21.942Z",
+    "videoId": "f60feTvevjc",
+    "videoSeconds": 368,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 5,
+        "end": 21.966666666666665,
+        "audienceStart": 0.6641304347826087,
+        "audienceEnd": 0.5030797101449276,
+        "leftShare": 0.24249863611565736
+      },
+      {
+        "scene": 2,
+        "start": 21.966666666666665,
+        "end": 33.3,
+        "audienceStart": 0.5030797101449276,
+        "audienceEnd": 0.40489130434782605,
+        "leftShare": 0.19517464890169267
+      },
+      {
+        "scene": 3,
+        "start": 33.3,
+        "end": 45.53333333333333,
+        "audienceStart": 0.40489130434782605,
+        "audienceEnd": 0.4,
+        "leftShare": 0.012080536912751572
+      },
+      {
+        "scene": 4,
+        "start": 45.53333333333333,
+        "end": 80.26666666666667,
+        "audienceStart": 0.4,
+        "audienceEnd": 0.4,
+        "leftShare": 0
+      },
+      {
+        "scene": 5,
+        "start": 80.26666666666667,
+        "end": 110.06666666666666,
+        "audienceStart": 0.4,
+        "audienceEnd": 0.4909420289855072,
+        "leftShare": 0
+      },
+      {
+        "scene": 6,
+        "start": 110.06666666666666,
+        "end": 137.46666666666667,
+        "audienceStart": 0.4909420289855072,
+        "audienceEnd": 0.4,
+        "leftShare": 0.18523985239852392
+      },
+      {
+        "scene": 7,
+        "start": 137.46666666666667,
+        "end": 156.46666666666667,
+        "audienceStart": 0.4,
+        "audienceEnd": 0.4,
+        "leftShare": 0
+      },
+      {
+        "scene": 8,
+        "start": 156.46666666666667,
+        "end": 194.06666666666666,
+        "audienceStart": 0.4,
+        "audienceEnd": 0.3264492753623191,
+        "leftShare": 0.18387681159420233
+      },
+      {
+        "scene": 9,
+        "start": 194.06666666666666,
+        "end": 217.53333333333333,
+        "audienceStart": 0.3264492753623191,
+        "audienceEnd": 0.3112318840579717,
+        "leftShare": 0.046614872364038606
+      },
+      {
+        "scene": 10,
+        "start": 217.53333333333333,
+        "end": 230.63333333333333,
+        "audienceStart": 0.3112318840579717,
+        "audienceEnd": 0.3327898550724636,
+        "leftShare": 0
+      },
+      {
+        "scene": 11,
+        "start": 230.63333333333333,
+        "end": 255.03333333333333,
+        "audienceStart": 0.3327898550724636,
+        "audienceEnd": 0.3697463768115935,
+        "leftShare": 0
+      },
+      {
+        "scene": 12,
+        "start": 255.03333333333333,
+        "end": 296.9,
+        "audienceStart": 0.3697463768115935,
+        "audienceEnd": 0.23206521739130492,
+        "leftShare": 0.3723664870161658
+      },
+      {
+        "scene": 13,
+        "start": 296.9,
+        "end": 316.3333333333333,
+        "audienceStart": 0.23206521739130492,
+        "audienceEnd": 0.3,
+        "leftShare": 0
+      },
+      {
+        "scene": 14,
+        "start": 316.3333333333333,
+        "end": 328.26666666666665,
+        "audienceStart": 0.3,
+        "audienceEnd": 0.2,
+        "leftShare": 0.33333333333333326
+      },
+      {
+        "scene": 15,
+        "start": 328.26666666666665,
+        "end": 359.26666666666665,
+        "audienceStart": 0.2,
+        "audienceEnd": 0.33731884057971084,
+        "leftShare": 0
+      }
+    ]
   }
 }

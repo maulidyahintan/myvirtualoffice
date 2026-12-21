@@ -1,8 +1,8 @@
 {
   "id": "azbanun-nuzul-surat-al-kafirun-7dd5",
   "created": "2026-12-18T07:01:01.867Z",
-  "modified": "2026-12-20T08:17:36.330Z",
-  "status": "needs_audio",
+  "modified": "2026-12-20T11:09:32.312Z",
+  "status": "needs_video_approval",
   "idea": {
     "title": "azbanun nuzul surat al kafirun",
     "series": "asbabun-nuzul",
@@ -113,10 +113,35 @@
       "time": "2026-12-20T08:17:36.330Z",
       "by": "pengisi-suara",
       "message": "3 adegan diisi suara AI · rekam sendiri adegan 3"
+    },
+    {
+      "time": "2026-12-20T11:05:09.128Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 3 diupload"
+    },
+    {
+      "time": "2026-12-20T11:05:33.796Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 3 diupload"
+    },
+    {
+      "time": "2026-12-20T11:05:48.493Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-20T11:05:52.196Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-20T11:09:32.312Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
     }
   ],
   "twin": "azbanun-nuzul-surat-al-kafirun-d6e8",
-  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
+  "statusNote": "Video siap ditonton & disetujui",
   "script": {
     "title": "Tawaran Aneh untuk Rasulullah ﷺ | Asbabun Nuzul Surat Al-Kafirun",
     "summary": "Shorts asbabun nuzul untuk anak 4–6 tahun. Pemimpin Quraisy menawarkan Rasulullah ﷺ untuk bergantian menyembah: setahun menyembah berhala, setahun menyembah Allah. Allah menjawab dengan Surat Al-Kafirun. Mamas membaca ayat terakhirnya, lalu Ibu menjelaskan arti toleransi: kita tetap baik kepada semua teman, tetapi ibadah hanya untuk Allah. Penutup kembali ke hook: \"tawaran aneh tadi? Jawabannya tegas: tidak!\" Total ±54 kata. Catatan: kisah sebab turunnya surat ini adalah riwayat yang dinukil para ahli tafsir (Ath-Thabari, Ibnu Katsir), bukan hadits Bukhari/Muslim, jadi narasinya tidak menyebut \"hadits\" dan tidak mengarang dialog Nabi.",
@@ -357,13 +382,13 @@
   "audioPerScene": [
     "audio/azbanun-nuzul-surat-al-kafirun-7dd5-adegan-1-ai-mxvkoxyl.wav",
     "audio/azbanun-nuzul-surat-al-kafirun-7dd5-adegan-2-ai-mxvkp63e.wav",
-    null,
+    "audio/azbanun-nuzul-surat-al-kafirun-7dd5-adegan-3-mxvqpd1s.webm",
     "audio/azbanun-nuzul-surat-al-kafirun-7dd5-adegan-4-ai-mxvkpema.wav"
   ],
   "sceneOffsets": [
     null,
     null,
-    null,
+    2.128,
     null
   ],
   "aiVoiceScenes": [
@@ -377,5 +402,111 @@
     "audio/azbanun-nuzul-surat-al-kafirun-7dd5-adegan-2-ai-mxvkp63e.wav": "gemini-3.1-flash-tts-preview",
     "audio/azbanun-nuzul-surat-al-kafirun-7dd5-adegan-4-ai-mxvkpema.wav": "gemini-3.1-flash-tts-preview"
   },
-  "recordingMode": "per-scene"
+  "recordingMode": "per-scene",
+  "audioFile": "audio/azbanun-nuzul-surat-al-kafirun-7dd5-gabung.wav",
+  "render": {
+    "video": "azbanun-nuzul-surat-al-kafirun-7dd5.mp4",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 8.8,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 5.462604,
+              "end": 6.395792
+            }
+          ],
+          "seconds": 8.2
+        }
+      },
+      {
+        "start": 8.8,
+        "duration": 22.733333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.025771,
+              "end": 2.406
+            },
+            {
+              "start": 4.521063,
+              "end": 5.362958
+            },
+            {
+              "start": 8.5765,
+              "end": 9.367396
+            },
+            {
+              "start": 11.969479,
+              "end": 13.548354
+            },
+            {
+              "start": 17.691458,
+              "end": 19.00825
+            },
+            {
+              "start": 21.769813,
+              "end": 22.134
+            }
+          ],
+          "seconds": 22.13
+        }
+      },
+      {
+        "start": 31.533333333333335,
+        "duration": 7.166666666666667,
+        "speechAlignment": {
+          "pauses": [],
+          "seconds": 6.56
+        }
+      },
+      {
+        "start": 38.7,
+        "duration": 24.333333333333332,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.436208,
+              "end": 2.243313
+            },
+            {
+              "start": 4.1975,
+              "end": 4.983917
+            },
+            {
+              "start": 6.948979,
+              "end": 8.187917
+            },
+            {
+              "start": 10.62625,
+              "end": 11.780646
+            },
+            {
+              "start": 13.239417,
+              "end": 13.704979
+            },
+            {
+              "start": 15.074771,
+              "end": 16.424062
+            },
+            {
+              "start": 17.379458,
+              "end": 17.812375
+            },
+            {
+              "start": 19.029771,
+              "end": 19.945354
+            },
+            {
+              "start": 21.231312,
+              "end": 22.126812
+            }
+          ],
+          "seconds": 22.73
+        }
+      }
+    ],
+    "time": "2026-12-20T11:09:32.311Z"
+  }
 }
