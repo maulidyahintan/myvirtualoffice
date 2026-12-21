@@ -99,6 +99,17 @@ export type JourneyStatus = (typeof JOURNEY_STATUSES)[number];
 export const JOURNEY_PLAN_NAMES = ['morning', 'noon', 'evening', 'extra'] as const;
 export type JourneyPlanName = (typeof JOURNEY_PLAN_NAMES)[number];
 
+/** The two daily peaks the manual reels go out at (Instagram, Facebook, TikTok), apart from the YouTube slot. */
+export const JOURNEY_REEL_PEAKS = ['morning', 'evening'] as const;
+export type JourneyReelPeak = (typeof JOURNEY_REEL_PEAKS)[number];
+
+/** The day and peak a post's manual reels go out at. */
+export interface JourneyReelSlot {
+  /** Local "YYYY-MM-DD". */
+  date: string;
+  plan: JourneyReelPeak;
+}
+
 export const JOURNEY_STATUS_LABEL: Record<JourneyStatus, string> = {
   idea: 'Ide',
   writing: 'Sedang ditulis…',
@@ -269,6 +280,10 @@ export interface JourneyPost {
   scheduledFor?: string;
   /** The day plan its manual posts follow, when set by hand (posts on slots older than the current ones). */
   postingPlan?: JourneyPlanName;
+  /** When its manual reels go out, queued two a day apart from YouTube; absent on older posts (then the YouTube slot's plan). */
+  reelSlot?: JourneyReelSlot;
+  /** When its carousel goes out, local "YYYY-MM-DDTHH:MM", queued two a day; absent on older posts (then the plan's). */
+  carouselAt?: string;
   /** Files in data/journey/<id>/. */
   files?: { reel?: string; slides?: string[]; carouselZip?: string };
   posted?: Partial<Record<JourneyPlatform, JourneyUpload>>;

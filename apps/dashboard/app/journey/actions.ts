@@ -13,6 +13,8 @@ import {
   JOURNEY_REEL_PLATFORMS,
   MAX_JOURNEY_PER_DAY,
   applyScriptEdits,
+  nextCarouselTime,
+  nextReelSlot,
   createJourneyIdeaPost,
   isEditableScriptField,
   scriptChanged,
@@ -230,11 +232,20 @@ export async function approveJourneyReel(form: FormData) {
   if (post?.status !== 'needs_review') return;
   const cfg = loadConfig();
   const now = isoToLocal(new Date().toISOString(), cfg.timeZone).slice(0, 16);
-  const slot = approvalSlot(post, listJourneyPosts(), journeyPostTimes(cfg.journeySchedule?.times), now);
+  const posts = listJourneyPosts();
+  const slot = approvalSlot(post, posts, journeyPostTimes(cfg.journeySchedule?.times), now);
+  // Instagram, Facebook and TikTok take the next free reel peak, the carousel the next free carousel time (two a day each)
+  const reelSlot = nextReelSlot(posts, now, new Set([post.id]));
+  const carouselAt = nextCarouselTime(posts, now, new Set([post.id]));
   updateJourneyPost(post.id, (p) => {
     p.scheduledFor = slot;
+    p.reelSlot = reelSlot;
+    p.carouselAt = carouselAt;
   });
-  setJourneyStatus(post.id, 'ready', 'pemilik', `Disetujui${slot ? `; tayang di YouTube ${slot.replace('T', ' ')}` : ''}. Platform lain diposting manual kapan saja lalu dicentang`);
+  const youtube = slot ? `; tayang di YouTube ${slot.replace('T', ' ')}` : '';
+  const social = reelSlot ? `; reels sosmed ${reelSlot.date} ${reelSlot.plan === 'morning' ? 'pagi' : 'malam'}` : '';
+  const carousel = carouselAt ? `; carousel ${carouselAt.replace('T', ' ')}` : '';
+  setJourneyStatus(post.id, 'ready', 'pemilik', `Disetujui${youtube}${social}${carousel}. Diposting manual sesuai jadwal lalu dicentang`);
   // the approved files go to the owner's Google Drive, and the Short to YouTube, by themselves once connected
   if (await isDriveConnected()) startDriveUpload(post.id);
   if (isYoutubeConnected('journey')) startYoutubeUpload(post.id);

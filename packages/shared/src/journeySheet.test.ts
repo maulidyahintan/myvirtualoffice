@@ -13,10 +13,11 @@ describe('sheetHeader', () => {
   });
 
   it('writes under each platform when it is posted across the day', () => {
-    const [, bottom] = sheetHeader(['05:00', '10:30', '18:00']);
-    expect(bottom[2]).toBe('IG\n06.30 · 12.00 · 19.30');
-    expect(bottom[5]).toBe('FB\n05.30 · 12.00 · 19.30');
-    expect(bottom[10]).toBe('Threads\n09.00 · 15.30 · 21.30');
+    const [, bottom] = sheetHeader(['05:00', '18:00']);
+    expect(bottom[2]).toBe('IG\n06.30 · 19.30');
+    expect(bottom[4]).toBe('YT\n05.00 · 18.00');
+    expect(bottom[5]).toBe('FB\n05.30 · 19.30');
+    expect(bottom[10]).toBe('Threads\n12.00 · 21.30');
   });
 });
 

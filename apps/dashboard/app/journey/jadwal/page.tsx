@@ -179,10 +179,9 @@ export default async function JourneySchedulePage({ searchParams }: { searchPara
         <form action={saveJourneyPostTimes} className="panel stack" style={{ gap: 8 }}>
           <b>⏰ Jam tayang YouTube harian</b>
           <span className="kecil muted">
-            Reel yang disetujui otomatis mengisi slot kosong terdekat dan tayang di YouTube pada jam itu. Sisanya diposting
-            manual sesuai jadwal di Google Kalender, tiap platform di jam ramainya: slot pagi → FB 05.30, IG 06.30, TikTok
-            07.00, carousel 09.00; slot siang → IG &amp; FB 12.00, TikTok 12.30, carousel 15.30; slot malam → IG &amp; FB
-            19.30, TikTok 20.30, carousel 21.30.
+            Reel yang disetujui otomatis mengisi slot kosong terdekat dan tayang di YouTube pada jam itu. Sosmed lain
+            diposting manual sesuai Google Kalender, masing-masing antre 2 sehari di jam ramainya: reels pagi → FB 05.30,
+            IG 06.30, TikTok 07.00; reels malam → IG &amp; FB 19.30, TikTok 20.30; carousel 12.00 dan 21.30.
           </span>
           {Array.from({ length: MAX_JOURNEY_POST_TIMES }, (_, i) => (
             <input key={i} type="time" name="jam" defaultValue={times[i] ?? ''} aria-label={`Jam tayang ${i + 1}`} />

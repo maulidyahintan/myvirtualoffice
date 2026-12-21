@@ -41,6 +41,7 @@ import { makeJourneyPosts, researchJourney, writeJourney } from './journey.ts';
 import { postsPerDay, produceJourney, retryJourneysAfterLimit, runDailyJourneyIfDue } from './journeyDaily.ts';
 import { uploadJourneyToDriveLogged } from './drive/journeyDrive.ts';
 import { syncJourneyCalendarLogged } from './calendar/journeyCalendar.ts';
+import { requeueJourneySocial } from './journeyRequeue.ts';
 import { readJourneySheetState, syncJourneySheetLogged } from './sheet/journeySheet.ts';
 import { currentKeys, paintBackground, readManifest, readPaintingSources } from './paintBackgrounds.ts';
 import { renderJourney, renderJourneyCarousel } from './journeyRender.ts';
@@ -138,6 +139,14 @@ async function main() {
       });
     case 'journey-sheet':
       return runMarked(JOURNEY_SHEET_MARKER, () => syncJourneySheetLogged());
+    case 'journey-atur-ulang-sosmed':
+      // the reels and carousels not posted yet go two a day from that day on; the calendar and the sheet follow
+      return runMarked(JOURNEY_SHEET_MARKER, async () => {
+        const moved = requeueJourneySocial(need(arg1));
+        for (const id of moved) await syncJourneyCalendarLogged(id);
+        await syncJourneySheetLogged();
+        console.log(`Jadwal ${moved.length} postingan diatur ulang`);
+      });
     case 'journey-calendar':
       return runMarked(journeyDriveMarker(need(arg1)), () => syncJourneyCalendarLogged(arg1!));
     case 'journey-caption':
