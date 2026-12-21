@@ -12,7 +12,9 @@ import {
   JOURNEY_BUSY_STATUSES,
   JOURNEY_REEL_PLATFORMS,
   MAX_JOURNEY_PER_DAY,
+  applyScriptEdits,
   createJourneyIdeaPost,
+  scriptChanged,
   isJourneyAutoPlatform,
   isYoutubeConnected,
   journeyUploadMarker,
@@ -153,6 +155,25 @@ export async function approveJourneyScript(form: FormData) {
   if (post?.status !== 'needs_script_approval' || !post.script) return;
   setJourneyStatus(post.id, 'voicing', 'pemilik', 'Naskah disetujui; mengisi suara AI');
   startForPost(post.id, 'journey-produksi');
+  refresh(post.id);
+}
+
+/** The owner's own edits to the script while checking it; nothing is saved when a needed part is left empty. */
+export async function saveJourneyScriptEdits(form: FormData) {
+  const post = idlePost(form);
+  if (post?.status !== 'needs_script_approval' || !post.script) return;
+  const result = applyScriptEdits(post.script, (name) => (form.has(name) ? String(form.get(name)) : undefined));
+  const now = new Date().toISOString();
+  updateJourneyPost(post.id, (p) => {
+    if (!result.script) {
+      p.note = `Editan belum tersimpan: ${result.problems.join('; ')}`;
+      return;
+    }
+    if (!scriptChanged(post.script!, result.script)) return;
+    p.script = result.script;
+    p.note = 'Naskah sudah kamu edit; periksa lagi lalu setujui';
+    p.log.push({ time: now, by: 'pemilik', message: 'Naskah diedit sendiri' });
+  });
   refresh(post.id);
 }
 

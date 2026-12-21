@@ -18,6 +18,8 @@ import {
   journeyUploadMarker,
   journeyDriveMarker,
   journeyScriptProblems,
+  scriptFieldName,
+  SCRIPT_FIELD_MAX_CHARS,
   lastDriveProblem,
   lastCalendarProblem,
   postCaption,
@@ -51,6 +53,7 @@ import {
   rerenderJourney,
   retryJourney,
   reviseJourneyScript,
+  saveJourneyScriptEdits,
   saveJourneyPosted,
   uploadJourneyDrive,
   syncJourneyCalendarNow,
@@ -146,6 +149,68 @@ function ReviewView({ post }: { post: JourneyPost }) {
         </ul>
       ) : null}
     </div>
+  );
+}
+
+/** The owner rewrites the words themself while checking the script: beats, slides and titles (the Arabic stays). */
+function EditScriptForm({ post }: { post: JourneyPost }) {
+  const script = post.script;
+  if (!script) return null;
+  const max = SCRIPT_FIELD_MAX_CHARS;
+  return (
+    <details className="panel">
+      <summary>
+        <b>✏️ Edit naskah sendiri</b>
+      </summary>
+      <form action={saveJourneyScriptEdits} className="stack" style={{ gap: 12, marginTop: 12 }}>
+        <IdField id={post.id} />
+        <label className="stack kecil" style={{ gap: 4 }}>
+          Judul
+          <input name={scriptFieldName.title} defaultValue={script.title} maxLength={max.title} required />
+        </label>
+        <label className="stack kecil" style={{ gap: 4 }}>
+          Judul YouTube Shorts
+          <input name={scriptFieldName.shortTitle} defaultValue={script.shortTitle} maxLength={max.shortTitle} />
+        </label>
+        {script.beats.map((beat, i) => (
+          <fieldset key={i} className="stack" style={{ gap: 6, border: 'none', borderLeft: '3px solid var(--line)', padding: '0 0 0 12px', margin: 0 }}>
+            <span className="kecil muted">
+              {i + 1}. {BEAT_LABEL[beat.kind]}
+            </span>
+            <label className="stack kecil" style={{ gap: 4 }}>
+              Teks di layar
+              <textarea name={scriptFieldName.beat(i, 'onScreen')} defaultValue={beat.onScreen} rows={2} maxLength={max.onScreen} required />
+            </label>
+            {beat.arabic ? (
+              <div dir="rtl" className="muted" style={{ fontSize: 20 }}>
+                {beat.arabic}
+              </div>
+            ) : null}
+            <label className="stack kecil" style={{ gap: 4 }}>
+              🎙️ Narasi (dibacakan suara AI)
+              <textarea name={scriptFieldName.beat(i, 'narration')} defaultValue={beat.narration} rows={3} maxLength={max.narration} required />
+            </label>
+            <label className="stack kecil" style={{ gap: 4 }}>
+              Sumber (tampil di layar, tidak dibacakan)
+              <input name={scriptFieldName.beat(i, 'source')} defaultValue={beat.source ?? ''} maxLength={max.source} />
+            </label>
+          </fieldset>
+        ))}
+        <b className="kecil">Carousel</b>
+        {script.slides.map((slide, i) => (
+          <fieldset key={i} className="stack" style={{ gap: 6, border: 'none', borderLeft: '3px solid var(--line)', padding: '0 0 0 12px', margin: 0 }}>
+            <span className="kecil muted">Slide {i + 1}</span>
+            <input name={scriptFieldName.slide(i, 'title')} defaultValue={slide.title ?? ''} maxLength={max.slideTitle} placeholder="Judul slide" />
+            <textarea name={scriptFieldName.slide(i, 'body')} defaultValue={slide.body} rows={3} maxLength={max.slideBody} required />
+            <input name={scriptFieldName.slide(i, 'source')} defaultValue={slide.source ?? ''} maxLength={max.source} placeholder="Sumber (boleh kosong)" />
+          </fieldset>
+        ))}
+        <span className="kecil muted">Teks Arab tidak bisa diubah di sini, supaya ayatnya tidak salah ketik. Untuk mengganti ayat, pakai “Minta tulis ulang”.</span>
+        <div>
+          <SubmitButton teksProses="Menyimpan…">💾 Simpan naskah</SubmitButton>
+        </div>
+      </form>
+    </details>
   );
 }
 
@@ -555,6 +620,7 @@ export default async function JourneyPostPage({ params }: { params: Promise<{ id
       ) : null}
       <ReviewView post={post} />
       <ScriptView post={post} />
+      {!busy && post.status === 'needs_script_approval' ? <EditScriptForm post={post} /> : null}
       {canRevise ? <ReviseForm post={post} /> : null}
       <details className="kecil">
         <summary>Riwayat ({post.log.length})</summary>
