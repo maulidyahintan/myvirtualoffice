@@ -18,6 +18,8 @@ import {
   journeyUploadMarker,
   journeyDriveMarker,
   journeyScriptProblems,
+  isLongJourney,
+  nextLongVideoSlot,
   scriptFieldName,
   SCRIPT_FIELD_MAX_CHARS,
   lastDriveProblem,
@@ -67,6 +69,8 @@ export const dynamic = 'force-dynamic';
 
 const AUTO_REFRESH_SECONDS = 6;
 const REEL_PREVIEW_WIDTH_PX = 300;
+/** A long video's preview, 16:9. */
+const LONG_PREVIEW_WIDTH_PX = 640;
 const SLIDE_PREVIEW_WIDTH_PX = 150;
 
 const BEAT_LABEL: Record<JourneyBeatKind, string> = {
@@ -85,14 +89,14 @@ const IdField = ({ id }: { id: string }) => <input type="hidden" name="id" value
 function ScriptView({ post, canEdit }: { post: JourneyPost; canEdit: boolean }) {
   const script = post.script;
   if (!script) return <p className="muted">Naskah sedang ditulis…</p>;
-  const problems = journeyScriptProblems(script);
+  const problems = journeyScriptProblems(script, post.format);
   // while the owner checks the script, its words can be typed in place (the Arabic stays as quoted)
   const save = canEdit ? saveJourneyScriptField : undefined;
   const max = SCRIPT_FIELD_MAX_CHARS;
   return (
     <div className="panel stack" style={{ gap: 12 }}>
       <div className="row" style={{ justifyContent: 'space-between' }}>
-        <b>Naskah Reel</b>
+        <b>{isLongJourney(post) ? 'Naskah video YouTube panjang' : 'Naskah Reel'}</b>
         <span className="kecil muted">±{estimatedReelSeconds(script.beats)} detik</span>
       </div>
       {problems.length ? <p className="kecil peringatan" style={{ margin: 0 }}>⚠️ {problems.join('; ')}</p> : null}
@@ -128,6 +132,7 @@ function ScriptView({ post, canEdit }: { post: JourneyPost; canEdit: boolean }) 
           </span>
         ))}
       </div>
+      {script.slides.length ? (
       <details className="kecil">
         <summary>Carousel ({script.slides.length} slide)</summary>
         <ol>
@@ -140,6 +145,7 @@ function ScriptView({ post, canEdit }: { post: JourneyPost; canEdit: boolean }) 
           ))}
         </ol>
       </details>
+      ) : null}
     </div>
   );
 }
@@ -186,7 +192,12 @@ function MediaView({ post }: { post: JourneyPost }) {
     <div className="panel stack" style={{ gap: 10 }}>
       <b>Hasil</b>
       <div className="row" style={{ gap: 16, alignItems: 'flex-start' }}>
-        <video controls preload="metadata" src={fileUrl(post, files.reel)} style={{ width: REEL_PREVIEW_WIDTH_PX, borderRadius: 12, background: '#000' }} />
+        <video
+          controls
+          preload="metadata"
+          src={fileUrl(post, files.reel)}
+          style={{ width: isLongJourney(post) ? LONG_PREVIEW_WIDTH_PX : REEL_PREVIEW_WIDTH_PX, maxWidth: '100%', borderRadius: 12, background: '#000' }}
+        />
         <div className="row" style={{ gap: 8, flex: 1 }}>
           {files.slides?.map((slide) => (
             // eslint-disable-next-line @next/next/no-img-element -- local file served by our own route
@@ -196,7 +207,7 @@ function MediaView({ post }: { post: JourneyPost }) {
       </div>
       <div className="row" style={{ gap: 8 }}>
         <a className="tombol sekunder kecil" href={fileUrl(post, files.reel, true)}>
-          ⬇️ Unduh Reel (MP4)
+          ⬇️ {isLongJourney(post) ? 'Unduh video (MP4)' : 'Unduh Reel (MP4)'}
         </a>
         {files.carouselZip ? (
           <a className="tombol sekunder kecil" href={fileUrl(post, files.carouselZip, true)}>
@@ -511,6 +522,7 @@ function youtubeSlot(post: JourneyPost): string | undefined {
   if (post.status === 'ready' || post.status === 'posted') return post.scheduledFor;
   const cfg = loadConfig();
   const now = isoToLocal(new Date().toISOString(), cfg.timeZone).slice(0, 16);
+  if (isLongJourney(post)) return nextLongVideoSlot(listJourneyPosts(), now, post.id);
   return approvalSlot(post, listJourneyPosts(), journeyPostTimes(cfg.journeySchedule?.times), now);
 }
 
@@ -524,6 +536,10 @@ export default async function JourneyPostPage({ params }: { params: Promise<{ id
   const driveConnected = await isDriveConnected();
   const canRevise = !busy && ['needs_script_approval', 'needs_review', 'failed'].includes(post.status);
   const showPlatforms = post.status === 'ready' || post.status === 'posted';
+  // a long video goes to YouTube by itself: no calendar, checklist or captions to paste on other platforms
+  const isLong = isLongJourney(post);
+  const showManualPosting = showPlatforms && !isLong;
+  const source = post.sourceId ? getJourneyPost(post.sourceId) : undefined;
   const showSchedule = showPlatforms || post.status === 'needs_review';
   const slot = youtubeSlot(post);
   const postTimes = loadConfig().journeySchedule?.times;
@@ -537,6 +553,17 @@ export default async function JourneyPostPage({ params }: { params: Promise<{ id
         <h1 style={{ margin: 0 }}>{post.script?.title ?? post.idea.feeling}</h1>
         <span className="badge">{JOURNEY_STATUS_LABEL[post.status]}</span>
       </div>
+      {isLong ? (
+        <div className="kecil">
+          🎞️ <b>Video YouTube panjang (16:9, 3–5 menit)</b>
+          {source ? (
+            <>
+              {' '}
+              dari reel <Link href={`/journey/${source.id}`}>{source.script?.title ?? source.id}</Link>
+            </>
+          ) : null}
+        </div>
+      ) : null}
       <div className="kecil muted">
         Tema: {post.idea.theme}
         {post.idea.ownerNotes ? null : ` · Perasaan: ${post.idea.feeling}`}
@@ -552,10 +579,11 @@ export default async function JourneyPostPage({ params }: { params: Promise<{ id
       <OwnerActions post={post} busy={busy} />
       {showSchedule ? <YoutubeSlot post={post} slot={slot} /> : null}
       {showPlatforms ? <DrivePanel post={post} connected={driveConnected} uploading={uploading} /> : null}
-      {showPlatforms ? <CalendarPanel post={post} connected={driveConnected} busy={uploading} /> : null}
+      {showManualPosting ? <CalendarPanel post={post} connected={driveConnected} busy={uploading} /> : null}
       <MediaView post={post} />
-      {showPlatforms ? <UploadChecklist post={post} /> : null}
-      {showPlatforms ? (
+      {showManualPosting ? <UploadChecklist post={post} /> : null}
+      {showPlatforms && isLong ? <PlatformPanel post={post} platform="youtube" kind="reel" times={postTimes} /> : null}
+      {showManualPosting ? (
         <div className="stack" style={{ gap: 8 }}>
           <CaptionRewrite post={post} busy={busy} />
           <b>🎬 Reel (video)</b>

@@ -27,6 +27,7 @@ import {
   subtitlePhrases,
   journeySocialLines,
   updateJourneyPost,
+  type JourneyFormat,
   type JourneyPost,
   type SubtitlePhrase,
 } from '@kantor/shared';
@@ -123,12 +124,18 @@ export function animatedBeats(post: JourneyPost, phrases: readonly SubtitlePhras
   }));
 }
 
+/** How a scene's canvas fits the browser window when the page is opened to look at it. */
+const SCENE_CANVAS_STYLE: Record<JourneyFormat, string> = {
+  reel: 'canvas { display: block; height: min(100vh, 100vw * 16 / 9); aspect-ratio: 9 / 16; }',
+  long: 'canvas { display: block; width: min(100vw, 100vh * 16 / 9); aspect-ratio: 16 / 9; }',
+};
+
 /** The page of one scene: it only wires scene `index` of scenes.js to the library. */
-export function scenePage(index: number): string {
+export function scenePage(index: number, format: JourneyFormat = 'reel'): string {
   return [
     '<!doctype html>',
     `<html lang="id"><head><meta charset="utf-8"><title>Adegan ${index + 1}</title>`,
-    '<style>html, body { margin: 0; height: 100%; background: #000; display: grid; place-items: center; } canvas { display: block; height: min(100vh, 100vw * 16 / 9); aspect-ratio: 9 / 16; }</style>',
+    `<style>html, body { margin: 0; height: 100%; background: #000; display: grid; place-items: center; } ${SCENE_CANVAS_STYLE[format]}</style>`,
     '</head><body><canvas id="c"></canvas>',
     '<script type="module">',
     "import { run } from './lib.js';",
@@ -197,16 +204,16 @@ export async function renderDoodleSlides(post: JourneyPost, projectDir: string, 
 }
 
 /** Write the Motlab project of a post (library, fonts, beats, pages); the scenes file is left as it is. */
-export function prepareProject(beats: readonly AnimatedBeat[], projectDir: string): void {
+export function prepareProject(beats: readonly AnimatedBeat[], projectDir: string, format: JourneyFormat = 'reel'): void {
   fs.mkdirSync(path.join(projectDir, 'scenes'), { recursive: true });
   fs.mkdirSync(path.join(projectDir, 'fonts'), { recursive: true });
   fs.copyFileSync(path.join(paths.doodle(), 'lib.js'), path.join(projectDir, 'scenes', 'lib.js'));
   for (const font of FONT_FILES) fs.copyFileSync(path.join(paths.videoPkg(), 'public', 'fonts', font), path.join(projectDir, 'fonts', font));
   fs.writeFileSync(
     path.join(projectDir, 'beats.js'),
-    `export const BEATS = ${JSON.stringify(beats, null, 2)};\nexport const SOCIALS = ${JSON.stringify(journeySocialLines())};\n`,
+    `export const BEATS = ${JSON.stringify(beats, null, 2)};\nexport const SOCIALS = ${JSON.stringify(journeySocialLines())};\nexport const FORMAT = ${JSON.stringify(format)};\n`,
   );
-  beats.forEach((_, i) => fs.writeFileSync(path.join(projectDir, animationScenePage(i)), scenePage(i)));
+  beats.forEach((_, i) => fs.writeFileSync(path.join(projectDir, animationScenePage(i)), scenePage(i, format)));
   fs.writeFileSync(path.join(projectDir, 'project.json'), `${JSON.stringify(motlabProject(beats.length, FPS), null, 2)}\n`);
 }
 
@@ -222,8 +229,20 @@ export async function checkScenes(projectDir: string, beats: readonly AnimatedBe
 
 const AnimationSchema = z.object({ code: z.string().describe('The whole scenes.js module') });
 
+/** The canvas a long video's scenes are drawn on, in place of the reel's (told to the animator). */
+export const WIDE_LAYOUT_GUIDE = [
+  'FORMAT VIDEO INI 16:9 (1920×1080) untuk YouTube, BUKAN Reel 9:16. Abaikan "Tata letak kanvas 1080×1920" di pedomanmu dan pakai tata letak ini (`W`, `H` = 1920, 1080):',
+  '- y 0–110: sumber kisah/tafsir (ditulis `lib.js`) dan progress bar, jangan digambari.',
+  '- Beat `hook` dan `verse`: kolom kanan x 1040–1840 berisi judul hook / ayat Arab dan sumbernya (ditulis `lib.js`; `verse(g, beat, alpha)` otomatis ke kolom itu). Gambar di kolom kiri, x 80–980, y 130–820.',
+  '- Beat lain: gambar boleh selebar x 160–1760, y 130–820.',
+  '- y 830–870: watermark, y 880–1060: subtitle. Jangan digambari. Tanah, kalau ada, di sekitar y 790.',
+  '- Contoh scenes.js di bawah dibuat untuk 9:16. Tiru gaya dan mutunya, tapi pindahkan koordinatnya ke tata letak ini.',
+  '- Videonya 3–5 menit dengan banyak beat. Supaya kodenya ringkas, buat beberapa fungsi gambar bersama (misalnya pelita, jendela, jalan) lalu pakai ulang dengan variasi di beat yang nyambung.',
+].join('\n');
+
 function animatorPrompt(post: JourneyPost, beats: readonly AnimatedBeat[], feedback?: { code: string; problem: string }): string {
   const parts = [
+    ...(post.format === 'long' ? [WIDE_LAYOUT_GUIDE] : []),
     `Tema: ${post.idea.theme}. Perasaan penonton: ${post.idea.feeling}.`,
     `Data ${beats.length} beat (satu adegan per beat, berurutan). Waktu dalam detik sejak awal adegan:\n${JSON.stringify(
       beats.map((b, i) => ({ beat: i + 1, kind: b.kind, narasi: b.narration, adaAyat: Boolean(b.arabic), sumber: b.source, lamaAdegan: b.total, subtitle: b.phrases })),
@@ -274,7 +293,7 @@ export async function animateJourney(id: string, { fresh = false }: { fresh?: bo
   const dir = journeyFilesDir(id);
   const projectDir = path.join(dir, JOURNEY_ANIMATION_DIR);
   const beats = animatedBeats(post, await beatPhrases(post, dir));
-  prepareProject(beats, projectDir);
+  prepareProject(beats, projectDir, post.format ?? 'reel');
   const key = animationKey(post);
   const scenes = path.join(projectDir, 'scenes', ANIMATION_SCENES_FILE);
   if (!fresh && post.animationKey === key && fs.existsSync(scenes)) return projectDir;

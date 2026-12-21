@@ -13,6 +13,8 @@ import {
   JOURNEY_REEL_PLATFORMS,
   MAX_JOURNEY_PER_DAY,
   applyScriptEdits,
+  isLongJourney,
+  nextLongVideoSlot,
   nextCarouselTime,
   nextReelSlot,
   createJourneyIdeaPost,
@@ -227,12 +229,24 @@ export async function reanimateJourney(form: FormData) {
 }
 
 /** The owner watched the reel and checked the slides: ready to post by hand. */
+/** A watched long video takes the next free daily long-video slot and goes up to YouTube by itself. */
+async function approveLongVideo(id: string, slot: string | undefined) {
+  updateJourneyPost(id, (p) => {
+    p.scheduledFor = slot;
+  });
+  setJourneyStatus(id, 'ready', 'pemilik', `Video panjang disetujui${slot ? `; tayang di YouTube ${slot.replace('T', ' ')}` : ''}`);
+  if (await isDriveConnected()) startDriveUpload(id);
+  if (isYoutubeConnected('journey')) startYoutubeUpload(id);
+  refresh(id);
+}
+
 export async function approveJourneyReel(form: FormData) {
   const post = idlePost(form);
   if (post?.status !== 'needs_review') return;
   const cfg = loadConfig();
   const now = isoToLocal(new Date().toISOString(), cfg.timeZone).slice(0, 16);
   const posts = listJourneyPosts();
+  if (isLongJourney(post)) return approveLongVideo(post.id, nextLongVideoSlot(posts, now, post.id));
   const slot = approvalSlot(post, posts, journeyPostTimes(cfg.journeySchedule?.times), now);
   // Instagram, Facebook and TikTok take the next free reel peak, the carousel the next free carousel time (two a day each)
   const reelSlot = nextReelSlot(posts, now, new Set([post.id]));

@@ -13,7 +13,7 @@ fs.cpSync(path.join(repo, 'packages', 'video', 'public', 'fonts'), path.join(roo
 const runAgent = vi.fn();
 vi.mock('./run-agent.ts', () => ({ runAgent: (...args: unknown[]) => runAgent(...args) }));
 
-const { SceneError, animatedBeats, hasScenes, prepareProject, scenePage, slidePage, writeScenes, MAX_ANIMATION_ATTEMPTS, SLIDE_OUTPUT } = await import('./journeyAnimate.ts');
+const { SceneError, animatedBeats, hasScenes, prepareProject, scenePage, slidePage, writeScenes, MAX_ANIMATION_ATTEMPTS, SLIDE_OUTPUT, WIDE_LAYOUT_GUIDE } = await import('./journeyAnimate.ts');
 const { animationCodeProblems, FPS, JOURNEY_BREATH_SECONDS } = await import('@kantor/shared');
 type JourneyPost = import('@kantor/shared').JourneyPost;
 
@@ -59,6 +59,11 @@ describe('scenePage', () => {
     const page = scenePage(2);
     expect(page).toContain("import { SCENES } from './scenes.js';");
     expect(page).toContain('run(2, SCENES[2]);');
+    expect(page).toContain('aspect-ratio: 9 / 16');
+  });
+
+  it('shows a long video scene 16:9', () => {
+    expect(scenePage(0, 'long')).toContain('aspect-ratio: 16 / 9');
   });
 });
 
@@ -80,6 +85,13 @@ describe('prepareProject', () => {
     expect(fs.readFileSync(path.join(dir, 'beats.js'), 'utf8')).toMatch(/^export const BEATS = /);
     expect(fs.existsSync(path.join(dir, 'scenes', '02.html'))).toBe(true);
     expect(JSON.parse(fs.readFileSync(path.join(dir, 'project.json'), 'utf8'))).toEqual({ fps: FPS, scenes: ['scenes/01.html', 'scenes/02.html'], audio: [] });
+    expect(fs.readFileSync(path.join(dir, 'beats.js'), 'utf8')).toContain('export const FORMAT = "reel";');
+  });
+
+  it('tells the library a long video is drawn wide', () => {
+    const dir = path.join(root, 'proyek-panjang');
+    prepareProject(animatedBeats(post, phrases), dir, 'long');
+    expect(fs.readFileSync(path.join(dir, 'beats.js'), 'utf8')).toContain('export const FORMAT = "long";');
   });
 });
 
@@ -96,6 +108,13 @@ describe('writeScenes', () => {
     expect(fs.readFileSync(scenes, 'utf8')).toBe(good);
     expect(hasScenes(dir)).toBe(true);
     expect(runAgent.mock.calls[0][0]).toMatchObject({ peran: 'journey-animator', guide: 'journey' });
+    expect(runAgent.mock.calls[0][0].prompt).not.toContain(WIDE_LAYOUT_GUIDE);
+  });
+
+  it('gives the animator the 16:9 layout for a long video', async () => {
+    runAgent.mockResolvedValue({ code: good });
+    await writeScenes({ ...post, format: 'long' }, beats, dir, vi.fn().mockResolvedValue(undefined));
+    expect(runAgent.mock.calls.at(-1)?.[0].prompt).toContain(WIDE_LAYOUT_GUIDE);
   });
 
   it('sends Motlab’s error and the code back to the animator to fix', async () => {

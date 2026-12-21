@@ -133,6 +133,12 @@ describe('queued posting', () => {
   });
 });
 
+describe('long videos in the calendar', () => {
+  it('makes no events for a long video, which goes to YouTube by itself', () => {
+    expect(journeyCalendarEvents(post({ format: 'long' }), TIMES)).toEqual([]);
+  });
+});
+
 describe('requeueSocialPosting', () => {
   const all = { instagram: x, facebook: x, tiktok: x, youtube: x };
   const carouselsDone = { instagram: x, facebook: x, tiktok: x, threads: x, youtube: x };

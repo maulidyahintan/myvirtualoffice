@@ -12,13 +12,14 @@ const researchJourney = vi.fn();
 const voiceJourney = vi.fn();
 const renderJourney = vi.fn();
 const writeJourney = vi.fn();
-vi.mock('./journey.ts', () => ({ researchJourney: (n: number) => researchJourney(n), writeJourney: (id: string) => writeJourney(id) }));
+const makeLongJourneyVideo = vi.fn();
+vi.mock('./journey.ts', () => ({ researchJourney: (n: number) => researchJourney(n), writeJourney: (id: string) => writeJourney(id), makeLongJourneyVideo: () => makeLongJourneyVideo() }));
 vi.mock('./journeyVoice.ts', () => ({ voiceJourney: (id: string) => voiceJourney(id) }));
 vi.mock('./journeyRender.ts', () => ({ renderJourney: (id: string) => renderJourney(id) }));
 const writeJourneyCaptions = vi.fn().mockResolvedValue(undefined);
 vi.mock('./journeyCaptions.ts', () => ({ writeJourneyCaptions: (id: string) => writeJourneyCaptions(id) }));
 
-const { postsPerDay, produceJourney, readDailyJourneyState, retryJourneysAfterLimit, runDailyJourneyIfDue } = await import('./journeyDaily.ts');
+const { postsPerDay, produceJourney, readDailyJourneyState, retryJourneysAfterLimit, runDailyJourneyIfDue, runDailyLongVideoIfDue } = await import('./journeyDaily.ts');
 const shared = await import('@kantor/shared');
 
 afterAll(() => {
@@ -82,6 +83,24 @@ describe('runDailyJourneyIfDue', () => {
   });
 });
 
+describe('runDailyLongVideoIfDue', () => {
+  it('makes one long video a day after the set time', async () => {
+    config({ active: true, time: '08:00', perDay: 2 });
+    makeLongJourneyVideo.mockImplementation(async () => shared.saveJourneyPost({ ...shared.createJourneyIdeaPost({ theme: 'lelah' } as never, 'uji'), format: 'long' }));
+
+    await runDailyLongVideoIfDue();
+    await runDailyLongVideoIfDue();
+
+    expect(makeLongJourneyVideo).toHaveBeenCalledTimes(1);
+  });
+
+  it('waits while the daily job is off', async () => {
+    config();
+    await runDailyLongVideoIfDue();
+    expect(makeLongJourneyVideo).not.toHaveBeenCalled();
+  });
+});
+
 describe('produceJourney', () => {
   it('renders once every beat is voiced', async () => {
     voiceJourney.mockResolvedValue({ status: 'rendering' });
@@ -98,6 +117,14 @@ describe('produceJourney', () => {
 
     expect(writeJourneyCaptions).toHaveBeenCalledWith('journey-a');
     expect(renderJourney).toHaveBeenCalledWith('journey-a');
+  });
+
+  it('writes no platform captions for a long video, which keeps its own YouTube description', async () => {
+    const long = shared.saveJourneyPost({ ...shared.createJourneyIdeaPost({ theme: 'cemas' } as never, 'uji'), format: 'long' });
+    voiceJourney.mockResolvedValue({ status: 'rendering' });
+    await produceJourney(long.id);
+    expect(writeJourneyCaptions).not.toHaveBeenCalled();
+    expect(renderJourney).toHaveBeenCalledWith(long.id);
   });
 
   it('does not render while voices are missing', async () => {

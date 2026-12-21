@@ -60,6 +60,18 @@ describe('publishJourney to YouTube', () => {
     expect(shared.getJourneyPost(ID)?.posted?.youtube?.url).toBe('https://www.youtube.com/shorts/yt1');
   });
 
+  it('uploads a long video as a regular video without #Shorts, and the post is done once it is on YouTube', async () => {
+    savePost({ format: 'long', scheduledFor: '2026-12-18T16:00' });
+    const { deps, insert } = fakes();
+
+    const upload = await publishJourney(ID, 'youtube', deps);
+
+    const body = insert.mock.calls[0][0] as unknown as { requestBody: { snippet: { title: string } } };
+    expect(body.requestBody.snippet.title).toBe('Saat kamu lelah');
+    expect(upload.url).toBe('https://www.youtube.com/watch?v=yt1');
+    expect(shared.getJourneyPost(ID)?.status).toBe('posted');
+  });
+
   it('uses the title and caption written for YouTube', async () => {
     savePost({ captions: { youtube: { caption: 'Khusus YouTube', hashtags: ['tawakal'], title: 'Judul YouTube' } } });
     const { deps, insert } = fakes();

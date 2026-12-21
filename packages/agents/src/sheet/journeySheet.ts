@@ -130,7 +130,8 @@ async function createSheet(api: SheetsApi): Promise<JourneySheetState> {
 /** The approved posts in the order they go live. */
 function approvedPosts(): JourneyPost[] {
   return listJourneyPosts()
-    .filter((p) => (p.status === 'ready' || p.status === 'posted') && p.scheduledFor)
+    // a long video goes to YouTube by itself: nothing to tick
+    .filter((p) => (p.status === 'ready' || p.status === 'posted') && p.scheduledFor && p.format !== 'long')
     .sort((a, b) => a.scheduledFor!.localeCompare(b.scheduledFor!));
 }
 

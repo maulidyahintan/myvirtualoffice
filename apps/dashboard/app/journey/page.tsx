@@ -16,7 +16,7 @@ import {
 import { AutoRefresh } from '@/components/AutoRefresh';
 import { JourneyPlatformIcons } from '@/components/JourneyPlatformIcons';
 import { SubmitButton } from '@/components/SubmitButton';
-import { FOLDED_JOURNEY_SECTIONS, openSections, shortWhen, toggleSectionHref } from '@/lib/journeyView';
+import { FOLDED_JOURNEY_SECTIONS, openSections, shortWhen, toggleSectionHref, postLabel } from '@/lib/journeyView';
 import { proposeJourneyIdeas } from './actions';
 
 export const dynamic = 'force-dynamic';
@@ -37,7 +37,7 @@ function PostCard({ post }: { post: JourneyPost }) {
   const showPlatforms = post.status === 'ready' || post.status === 'posted';
   return (
     <Link href={`/journey/${post.id}`} className="kartu">
-      <div className="judul">{post.script?.title ?? post.idea.feeling}</div>
+      <div className="judul">{postLabel(post)}</div>
       <div className="kecil muted" style={{ marginBottom: 6 }}>
         {post.idea.theme}
       </div>
@@ -123,7 +123,7 @@ export default async function JourneyDashboardPage({ searchParams }: { searchPar
           upcoming.map((post) => (
             <Link key={post.id} href={`/journey/${post.id}`} className="row kecil" style={{ gap: 10, textDecoration: 'none', color: 'inherit' }}>
               <b style={{ minWidth: 130 }}>{shortWhen(post.scheduledFor!)}</b>
-              <span style={{ flex: 1 }}>{post.script?.title ?? post.idea.feeling}</span>
+              <span style={{ flex: 1 }}>{postLabel(post)}</span>
               <JourneyPlatformIcons post={post} />
             </Link>
           ))

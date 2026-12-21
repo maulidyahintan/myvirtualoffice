@@ -12,6 +12,7 @@ import {
   JOURNEY_ANIMATION_DIR,
   JOURNEY_HANDLE,
   getJourneyPost,
+  isLongJourney,
   journeyFilesDir,
   paths,
   reelTimeline,
@@ -35,6 +36,8 @@ const MS_PER_SECOND = 1000;
 const SLIDE_JPEG_QUALITY = 92;
 
 export const REEL_FILE = 'reel.mp4';
+/** The long YouTube video's file (16:9). */
+export const LONG_VIDEO_FILE = 'video-panjang.mp4';
 export const CAROUSEL_ZIP = 'carousel.zip';
 const SILENT_REEL = 'reel-tanpa-suara.mp4';
 
@@ -135,11 +138,23 @@ async function renderSilentReel(post: JourneyPost, dir: string): Promise<string>
   }
 }
 
+/** The silent picture of a long video: only the doodle animation, which alone is drawn 16:9. */
+async function renderSilentLongVideo(post: JourneyPost): Promise<string> {
+  try {
+    return await renderAnimation(await animateJourney(post.id));
+  } catch (error) {
+    const message = error instanceof Error ? error.message : String(error);
+    if (isUsageLimit(message)) throw new Error(`Animasi tertunda, dicoba lagi otomatis setelah batas Claude terisi: ${message}`);
+    throw error;
+  }
+}
+
+/** The voiced video: the silent picture with every beat's voice laid on; a reel or, for a long video, the 16:9 one. */
 async function renderReel(post: JourneyPost, dir: string): Promise<void> {
-  const silent = await renderSilentReel(post, dir);
+  const silent = isLongJourney(post) ? await renderSilentLongVideo(post) : await renderSilentReel(post, dir);
   const voices = placedVoices(post, dir);
   if (!voices.length) throw new Error('Belum ada suara untuk direkatkan ke reel');
-  const output = path.join(dir, REEL_FILE);
+  const output = path.join(dir, isLongJourney(post) ? LONG_VIDEO_FILE : REEL_FILE);
   fs.rmSync(output, { force: true });
   const log = await ffmpeg(voiceMixArgs(silent, voices, output));
   // Remotion's ffmpeg wrapper does not fail on errors, so the output file is the proof
@@ -211,15 +226,22 @@ export async function renderJourney(id: string, { keepStatus = false }: { keepSt
   const previous = post.status;
   if (!post.audio?.length || post.audio.some((file) => !file)) throw new Error(`Postingan journey ${id} belum bersuara lengkap`);
   const dir = journeyFilesDir(id);
-  setJourneyStatus(id, 'rendering', 'video-creator', 'Merender reel & carousel');
+  const isLong = isLongJourney(post);
+  setJourneyStatus(id, 'rendering', 'video-creator', isLong ? 'Merender video YouTube panjang (16:9)' : 'Merender reel & carousel');
   try {
     await renderReel(post, dir);
-    await renderCarousel(post, dir);
+    // a long video has no carousel; its reel has one
+    if (isLong) {
+      updateJourneyPost(id, (p) => {
+        p.files = { reel: LONG_VIDEO_FILE };
+      });
+    } else await renderCarousel(post, dir);
   } catch (error) {
     const message = error instanceof Error ? error.message : String(error);
     setJourneyStatus(id, statusAfterRender(previous, keepStatus, false), 'video-creator', `Render gagal: ${message.slice(0, 300)}`);
     throw error;
   }
-  const done = keepStatus ? 'Reel & carousel dirender ulang; status tetap' : 'Reel & carousel siap ditonton';
+  const what = isLong ? 'Video panjang' : 'Reel & carousel';
+  const done = keepStatus ? `${what} dirender ulang; status tetap` : `${what} siap ditonton`;
   return setJourneyStatus(id, statusAfterRender(previous, keepStatus, true), 'video-creator', done);
 }

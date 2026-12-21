@@ -14,7 +14,7 @@ import {
 } from '@kantor/shared';
 import { JourneyPlatformIcons } from '@/components/JourneyPlatformIcons';
 import { SubmitButton } from '@/components/SubmitButton';
-import { monthTitle, shortWhen } from '@/lib/journeyView';
+import { monthTitle, shortWhen, postLabel } from '@/lib/journeyView';
 import { formatDate } from '@/lib/monetizationText';
 import { journeySheetInfo, saveJourneyPostTimes, syncJourneySheetNow } from '../actions';
 
@@ -103,7 +103,7 @@ export default async function JourneySchedulePage({ searchParams }: { searchPara
           {late.map((p, i) => (
             <span key={p.id}>
               {i ? ', ' : ''}
-              <Link href={`/journey/${p.id}`}>{p.script?.title ?? p.idea.feeling}</Link>
+              <Link href={`/journey/${p.id}`}>{postLabel(p)}</Link>
             </span>
           ))}
         </p>
@@ -160,13 +160,13 @@ export default async function JourneySchedulePage({ searchParams }: { searchPara
                       <span className="jadwal-jam">
                         {post.scheduledFor!.slice(11, 16)} <JourneyPlatformIcons post={post} />
                       </span>
-                      <span className="jadwal-judul">{post.script?.title ?? post.idea.feeling}</span>
+                      <span className="jadwal-judul">{postLabel(post)}</span>
                     </Link>
                   ))}
                   {(projectedByDate.get(date) ?? []).map(({ post, scheduledFor }) => (
                     <Link key={post.id} href={`/journey/${post.id}`} className="jadwal-chip perkiraan" title="Belum disetujui: slot ini perkiraan kalau disetujui sekarang">
                       <span className="jadwal-jam">{scheduledFor.slice(11, 16)} · perkiraan</span>
-                      <span className="jadwal-judul">{post.script?.title ?? post.idea.feeling}</span>
+                      <span className="jadwal-judul">{postLabel(post)}</span>
                     </Link>
                   ))}
                 </div>
@@ -197,7 +197,7 @@ export default async function JourneySchedulePage({ searchParams }: { searchPara
           {unscheduled.length ? (
             unscheduled.map((post) => (
               <Link key={post.id} href={`/journey/${post.id}`} className="row kecil" style={{ gap: 8 }}>
-                <span style={{ flex: 1 }}>{post.script?.title ?? post.idea.feeling}</span>
+                <span style={{ flex: 1 }}>{postLabel(post)}</span>
                 <JourneyPlatformIcons post={post} />
               </Link>
             ))

@@ -241,6 +241,16 @@ describe('journeyScriptProblems', () => {
     expect(journeyScriptProblems(long).some((p) => p.startsWith('Narasi ±150 detik'))).toBe(true);
   });
 
+  it('holds a long video to three to five and a half minutes and asks no carousel of it', () => {
+    const long = goodScript();
+    long.slides = [];
+    // the hook stays as short as a reel's; the rest tells it in full
+    long.beats = long.beats.map((b, i) => (i === 0 ? b : { ...b, narration: words(110) }));
+    expect(journeyScriptProblems(long, 'long')).toEqual([]);
+    expect(journeyScriptProblems(goodScript(), 'long').some((p) => p.includes('harus 180–330 detik'))).toBe(true);
+    expect(journeyScriptProblems(long).some((p) => p.startsWith('Carousel harus'))).toBe(true);
+  });
+
   it('needs a source for every verse', () => {
     const script = goodScript();
     script.beats[2] = { ...script.beats[2], source: ' ' };

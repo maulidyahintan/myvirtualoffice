@@ -268,10 +268,11 @@ function platformNames(kind: JourneyPostingTask['kind'], platforms: readonly Jou
  * or a YouTube slot.
  */
 export function journeyCalendarEvents(
-  post: Pick<JourneyPost, 'id' | 'script' | 'captions' | 'carouselCaptions' | 'drive' | 'files' | 'posted' | 'carouselPosted'> & PlannedPost,
+  post: Pick<JourneyPost, 'id' | 'script' | 'captions' | 'carouselCaptions' | 'drive' | 'files' | 'posted' | 'carouselPosted' | 'format'> & PlannedPost,
   times: readonly string[] | undefined,
 ): JourneyCalendarEvent[] {
-  if (!post.script) return [];
+  // a long video goes to YouTube by itself: nothing to post by hand
+  if (!post.script || post.format === 'long') return [];
   return datedTasks(post, times).map(({ task, start }) => {
     const platforms = platformsToDo(post, task);
     const end = addMinutes(start, JOURNEY_EVENT_MINUTES);
@@ -299,7 +300,7 @@ export interface JourneyRequeue {
   postingPlan?: JourneyPlanName;
 }
 
-type RequeuedPost = QueuedPost & PlannedPost & Pick<JourneyPost, 'posted' | 'carouselPosted'>;
+type RequeuedPost = QueuedPost & PlannedPost & Pick<JourneyPost, 'posted' | 'carouselPosted' | 'format'>;
 
 const hasReelsToPost = (post: RequeuedPost) => MANUAL_REEL_PLATFORMS.some((platform) => !post.posted?.[platform]);
 const hasCarouselToPost = (post: RequeuedPost) => JOURNEY_CAROUSEL_PLATFORMS.some((platform) => !post.carouselPosted?.[platform]);
@@ -311,7 +312,7 @@ const hasCarouselToPost = (post: RequeuedPost) => JOURNEY_CAROUSEL_PLATFORMS.som
  * the YouTube times later does not move its posts.
  */
 export function requeueSocialPosting(posts: readonly RequeuedPost[], times: readonly string[] | undefined, fromDate: string): Map<string, JourneyRequeue> {
-  const approved = posts.filter((p) => p.scheduledFor && (p.status === 'ready' || p.status === 'posted')).sort((a, b) => a.scheduledFor!.localeCompare(b.scheduledFor!));
+  const approved = posts.filter((p) => p.scheduledFor && p.format !== 'long' && (p.status === 'ready' || p.status === 'posted')).sort((a, b) => a.scheduledFor!.localeCompare(b.scheduledFor!));
   const reelDay = (post: RequeuedPost) => datedTasks(post, times).find(({ task }) => task.kind === 'reel')?.start.slice(0, 10) ?? '';
   const moveReels = approved.filter((p) => hasReelsToPost(p) && reelDay(p) >= fromDate);
   const moveCarousels = approved.filter(hasCarouselToPost);

@@ -99,6 +99,13 @@ export type JourneyStatus = (typeof JOURNEY_STATUSES)[number];
 export const JOURNEY_PLAN_NAMES = ['morning', 'noon', 'evening', 'extra'] as const;
 export type JourneyPlanName = (typeof JOURNEY_PLAN_NAMES)[number];
 
+/** A Reel (9:16, under a minute and a half) or a long YouTube video (16:9, a few minutes) made from a reel's theme. */
+export const JOURNEY_FORMATS = ['reel', 'long'] as const;
+export type JourneyFormat = (typeof JOURNEY_FORMATS)[number];
+
+/** Whether a post is a long YouTube video (absent format = a reel, as every post was before). */
+export const isLongJourney = (post: Pick<JourneyPost, 'format'>) => post.format === 'long';
+
 /** The two daily peaks the manual reels go out at (Instagram, Facebook, TikTok), apart from the YouTube slot. */
 export const JOURNEY_REEL_PEAKS = ['morning', 'evening'] as const;
 export type JourneyReelPeak = (typeof JOURNEY_REEL_PEAKS)[number];
@@ -298,6 +305,10 @@ export interface JourneyPost {
   /** The posting events made in the owner's Google Calendar (see journeyCalendar.ts), by plan task key. */
   calendar?: { events: Record<string, string>; syncedAt: string };
   log: { time: string; by: string; message: string }[];
+  /** 'long' for a long YouTube video; absent for a reel. */
+  format?: JourneyFormat;
+  /** For a long video: the reel post whose theme it tells in full. */
+  sourceId?: string;
 }
 
 // ---------------------------------------------------------------- themes
@@ -474,6 +485,8 @@ export const JOURNEY_REEL_SECONDS = { min: 30, max: 75 } as const;
 /** The journey voice speaks about two words a second (measured on the chosen voice); used to estimate the reel length before voicing. */
 export const JOURNEY_WORDS_PER_SECOND = 2;
 export const JOURNEY_SLIDES = { min: 4, max: 10 } as const;
+/** A long YouTube video's narration: three to five minutes and a half. */
+export const JOURNEY_LONG_SECONDS = { min: 180, max: 330 } as const;
 const MAX_ON_SCREEN_WORDS = 14;
 /** The hook is heard in the first seconds: at most about eight seconds of voice. */
 export const JOURNEY_HOOK_MAX_WORDS = 16;
@@ -534,15 +547,16 @@ export function spokenReferenceBeats(beats: readonly Pick<JourneyBeat, 'narratio
   return beats.flatMap((beat, i) => (SPOKEN_REFERENCE.test(beat.narration) ? [i + 1] : []));
 }
 
-export function journeyScriptProblems(script: JourneyScript): string[] {
+export function journeyScriptProblems(script: JourneyScript, format: JourneyFormat = 'reel'): string[] {
   const problems: string[] = [];
   const beats = script.beats;
   if (beats[0]?.kind === 'hook') problems.push(...hookProblems(beats[0]));
   else problems.push('Beat pertama harus hook');
   if (beats.at(-1)?.kind !== 'cta') problems.push('Beat terakhir harus ajakan singkat untuk bertawakal / berserah kepada Allah');
   const seconds = estimatedReelSeconds(beats);
-  if (seconds < JOURNEY_REEL_SECONDS.min || seconds > JOURNEY_REEL_SECONDS.max) {
-    problems.push(`Narasi ±${seconds} detik; harus ${JOURNEY_REEL_SECONDS.min}–${JOURNEY_REEL_SECONDS.max} detik (±${JOURNEY_WORDS_PER_SECOND} kata per detik)`);
+  const length = format === 'long' ? JOURNEY_LONG_SECONDS : JOURNEY_REEL_SECONDS;
+  if (seconds < length.min || seconds > length.max) {
+    problems.push(`Narasi ±${seconds} detik; harus ${length.min}–${length.max} detik (±${JOURNEY_WORDS_PER_SECOND} kata per detik)`);
   }
   beats.forEach((beat, i) => {
     if (wordCount(beat.onScreen) > MAX_ON_SCREEN_WORDS) problems.push(`Teks layar beat ${i + 1} terlalu panjang (maks ${MAX_ON_SCREEN_WORDS} kata)`);
@@ -552,17 +566,23 @@ export function journeyScriptProblems(script: JourneyScript): string[] {
   if (!script.evidences.length) problems.push('Wajib ada minimal satu dalil dengan sumber');
   const sources = [...script.evidences.map((e) => e.source), ...beats.map((b) => b.source)];
   problems.push(...quranProblems(sources), ...hadithGradeProblems(sources));
-  if (script.slides.length < JOURNEY_SLIDES.min || script.slides.length > JOURNEY_SLIDES.max) {
-    problems.push(`Carousel harus ${JOURNEY_SLIDES.min}–${JOURNEY_SLIDES.max} slide (sekarang ${script.slides.length})`);
-  }
-  if (script.slides[0]?.kind !== 'cover') problems.push('Slide pertama carousel harus cover');
-  if (script.slides.at(-1)?.kind !== 'cta') problems.push('Slide terakhir carousel harus ajakan');
+  // a long video has no carousel of its own (the reel of its theme has one)
+  if (format === 'reel') problems.push(...slideProblems(script.slides));
   const spoken = spokenReferenceBeats(beats);
   if (spoken.length) {
     problems.push(`Jangan bacakan nama kitab/perawi di narasi beat ${spoken.join(', ')}; ceritakan langsung, lalu tulis sumbernya di "source" beat itu (tampil di layar)`);
   }
   const pronouns = allahPronounPlaces(script);
   if (pronouns.length) problems.push(`Sebut "Allah", jangan "Dia", di ${pronouns.join(', ')}`);
+  return problems;
+}
+
+/** What is wrong with a reel's carousel slides. */
+function slideProblems(slides: readonly JourneySlide[]): string[] {
+  const problems: string[] = [];
+  if (slides.length < JOURNEY_SLIDES.min || slides.length > JOURNEY_SLIDES.max) problems.push(`Carousel harus ${JOURNEY_SLIDES.min}–${JOURNEY_SLIDES.max} slide (sekarang ${slides.length})`);
+  if (slides[0]?.kind !== 'cover') problems.push('Slide pertama carousel harus cover');
+  if (slides.at(-1)?.kind !== 'cta') problems.push('Slide terakhir carousel harus ajakan');
   return problems;
 }
 
@@ -737,7 +757,9 @@ export function journeyWaitingForOwner(posts: readonly Pick<JourneyPost, 'status
 }
 
 /** After the owner ticks what is posted: posted once the reel and the carousel are on every one of their platforms. */
-export function statusAfterPosting(posted: JourneyPost['posted'], carouselPosted: JourneyPost['carouselPosted']): JourneyStatus {
+export function statusAfterPosting(posted: JourneyPost['posted'], carouselPosted: JourneyPost['carouselPosted'], format: JourneyFormat = 'reel'): JourneyStatus {
+  // a long video only goes to YouTube
+  if (format === 'long') return posted?.youtube ? 'posted' : 'ready';
   const reelsDone = JOURNEY_REEL_PLATFORMS.every((platform) => posted?.[platform]);
   const carouselsDone = JOURNEY_CAROUSEL_PLATFORMS.every((platform) => carouselPosted?.[platform]);
   return reelsDone && carouselsDone ? 'posted' : 'ready';
