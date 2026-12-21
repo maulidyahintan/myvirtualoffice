@@ -14,6 +14,7 @@ import {
   MAX_JOURNEY_PER_DAY,
   applyScriptEdits,
   createJourneyIdeaPost,
+  isEditableScriptField,
   scriptChanged,
   isJourneyAutoPlatform,
   isYoutubeConnected,
@@ -158,23 +159,23 @@ export async function approveJourneyScript(form: FormData) {
   refresh(post.id);
 }
 
-/** The owner's own edits to the script while checking it; nothing is saved when a needed part is left empty. */
-export async function saveJourneyScriptEdits(form: FormData) {
-  const post = idlePost(form);
-  if (post?.status !== 'needs_script_approval' || !post.script) return;
-  const result = applyScriptEdits(post.script, (name) => (form.has(name) ? String(form.get(name)) : undefined));
-  const now = new Date().toISOString();
-  updateJourneyPost(post.id, (p) => {
-    if (!result.script) {
-      p.note = `Editan belum tersimpan: ${result.problems.join('; ')}`;
-      return;
-    }
-    if (!scriptChanged(post.script!, result.script)) return;
-    p.script = result.script;
-    p.note = 'Naskah sudah kamu edit; periksa lagi lalu setujui';
-    p.log.push({ time: now, by: 'pemilik', message: 'Naskah diedit sendiri' });
-  });
-  refresh(post.id);
+/**
+ * One field of the script typed in place by the owner while checking it. Answers why it was not saved, or nothing.
+ */
+export async function saveJourneyScriptField(id: string, field: string, value: string): Promise<string | undefined> {
+  const post = getJourneyPost(id);
+  if (!post?.script || post.status !== 'needs_script_approval' || isBusy(`journey-${post.id}`)) return 'Naskah ini sudah tidak bisa diedit';
+  if (!isEditableScriptField(field)) return 'Bagian ini tidak bisa diedit';
+  const result = applyScriptEdits(post.script, (name) => (name === field ? value : undefined));
+  if (!result.script) return result.problems.join('; ');
+  if (scriptChanged(post.script, result.script)) {
+    updateJourneyPost(post.id, (p) => {
+      p.script = result.script;
+      p.log.push({ time: new Date().toISOString(), by: 'pemilik', message: 'Naskah diedit sendiri' });
+    });
+    refresh(post.id);
+  }
+  return undefined;
 }
 
 /** Rewrite the script following the owner's notes. */

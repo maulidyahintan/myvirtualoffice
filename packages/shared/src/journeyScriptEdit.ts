@@ -14,6 +14,11 @@ export const scriptFieldName = {
   slide: (index: number, part: 'title' | 'body' | 'source') => `slide.${index}.${part}`,
 };
 
+const EDITABLE_FIELD = /^(title|shortTitle|beat\.\d{1,2}\.(onScreen|narration|source)|slide\.\d{1,2}\.(title|body|source))$/;
+
+/** Whether a field name is one the owner may edit (input from the browser is checked before it is used). */
+export const isEditableScriptField = (name: string) => EDITABLE_FIELD.test(name);
+
 /** Reads one form field; undefined when the form does not carry it. */
 export type FieldReader = (name: string) => string | undefined;
 

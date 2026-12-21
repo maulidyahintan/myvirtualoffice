@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { JourneyScript } from './journey.ts';
-import { applyScriptEdits, scriptChanged, scriptFieldName, SCRIPT_FIELD_MAX_CHARS } from './journeyScriptEdit.ts';
+import { applyScriptEdits, isEditableScriptField, scriptChanged, scriptFieldName, SCRIPT_FIELD_MAX_CHARS } from './journeyScriptEdit.ts';
 
 const script = (): JourneyScript => ({
   title: 'Lelah',
@@ -49,5 +49,12 @@ describe('scriptChanged', () => {
     const before = script();
     expect(scriptChanged(before, applyScriptEdits(before, reader({})).script!)).toBe(false);
     expect(scriptChanged(before, applyScriptEdits(before, reader({ [scriptFieldName.beat(0, 'onScreen')]: 'Lelah?' })).script!)).toBe(true);
+  });
+});
+
+describe('isEditableScriptField', () => {
+  it('accepts the words of beats, slides and titles, and nothing else', () => {
+    expect(['title', 'beat.0.narration', 'beat.12.onScreen', 'slide.3.body', 'beat.1.source'].every(isEditableScriptField)).toBe(true);
+    expect(['beat.0.arabic', 'caption', 'beat.x.narration', 'beat.0.narration.extra', '__proto__'].some(isEditableScriptField)).toBe(false);
   });
 });
