@@ -214,6 +214,9 @@ export const SCENE_PROPS = [
  * Mamas only: stomping-pointing-at-cat (stands annoyed on a play carpet with toy blocks scattered around, shoulders
  * raised and one fist on the hip, pointing down at Mochi at his right while gently stamping one foot twice, without
  * shouting; the carpet and blocks are drawn with him).
+ * Mochi only: sitting-in-basket-with-ribbon (a woven basket rises from behind a garden fence with nobody in sight and
+ * glides down in front of it; Mochi, a red ribbon bow at its neck, sits upright inside with its chest puffed out like
+ * a little king while its tail sways slowly; the fence, basket and ribbon are drawn with it).
  * Mochi only: chasing-toy-car-and-tumbling (trots after a little red toy car gliding over the grass, tries to pat it
  * with a front paw just as it rolls away, tumbles slowly onto its side, then gets back up shaking its head; the car is
  * drawn with it).
@@ -295,6 +298,7 @@ export const ACTIONS = [
   'climbing-off-bed-carefully',
   'digging-pot-with-spoon',
   'stomping-pointing-at-cat',
+  'sitting-in-basket-with-ribbon',
   'chasing-toy-car-and-tumbling',
   'pointing-at-cat',
 ] as const;
