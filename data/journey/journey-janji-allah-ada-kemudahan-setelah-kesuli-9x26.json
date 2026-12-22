@@ -1,8 +1,8 @@
 {
   "id": "journey-janji-allah-ada-kemudahan-setelah-kesuli-9x26",
-  "status": "needs_script_approval",
+  "status": "failed",
   "created": "2026-12-19T12:29:49.854Z",
-  "updated": "2026-12-19T12:30:50.080Z",
+  "updated": "2026-12-22T12:13:53.197Z",
   "idea": {
     "theme": "janji allah ada kemudahan setelah kesulitan",
     "feeling": "lagi ada di fase sulit ? uda mulai nyerah ? suudzon sama allah ? kenapa ya kok…",
@@ -30,9 +30,29 @@
       "time": "2026-12-19T12:30:50.080Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-22T12:13:14.379Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui; mengisi suara AI"
+    },
+    {
+      "time": "2026-12-22T12:13:52.952Z",
+      "by": "journey-caption",
+      "message": "Caption ditulis: 9 dari 9 (kata kunci: bersama kesulitan ada kemudahan)"
+    },
+    {
+      "time": "2026-12-22T12:13:52.971Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-22T12:13:53.197Z",
+      "by": "pengisi-suara",
+      "message": "Suara berhenti di beat 1: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara AI gratis hari ini sudah habis (±10 adegan per model per hari); terisi lagi besok pukul 15.00 WIB (±19 jam 46 menit lagi)"
     }
   ],
-  "note": "Naskah siap diperiksa",
+  "note": "Suara berhenti di beat 1: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara AI gratis hari ini sudah habis (±10 adegan per model per hari); terisi lagi besok pukul 15.00 WIB (±19 jam 46 menit lagi)",
   "script": {
     "title": "Janji Allah: Bersama Kesulitan Ada Kemudahan (Al-Insyirah 5–6), untuk yang sedang ingin menyerah",
     "beats": [
@@ -164,5 +184,87 @@
       "Saran opsional, beat step: doa 'Ya Allah, aku yakin janji-Mu benar' adalah doa bebas dan tidak masalah. Kalau mau lebih kuat, bisa ditambah doa ma'tsur pendek seperti 'Hasbunallah wa ni'mal wakil' (QS. Ali 'Imran: 173), tapi narasinya cukup membaca maknanya saja.",
       "Suara male cocok untuk materi ini dan wajar diucapkan. Carousel sudah lengkap dari cover sampai ajakan, dan teks per slide singkat."
     ]
+  },
+  "captions": {
+    "instagram": {
+      "caption": "Capek nanya \"kenapa hidupku begini, ya Allah?\" tiap malam, sampai rasanya mau berhenti aja?\n\nNggak apa-apa. Hati yang lelah memang banyak bertanya. Tapi Allah sudah menjawab lebih dulu: bersama kesulitan ada kemudahan. Bukan sekali, Allah mengulangnya dua kali (QS. Al-Insyirah: 5–6).\n\nPara ulama menjelaskan, kesulitan di ayat itu satu, kemudahannya dua. Satu kesulitan tidak akan mengalahkan dua kemudahan (Tafsir Ibnu Katsir, QS. Al-Insyirah: 5–6). Allah tidak sedang meninggalkanmu. Allah sedang menyiapkanmu.\n\nHari ini, cukup satu langkah kecil. Tetap shalat, tetap berbuat baik, lalu bisikkan: \"Ya Allah, aku yakin janji-Mu benar.\" 🤍\n\nKamu sedang di fase yang mana: masih banyak bertanya, atau sudah mulai belajar berserah?",
+      "hashtags": [
+        "renunganislam",
+        "muslimah",
+        "bersamakesulitanadakemudahan",
+        "alinsyirah",
+        "jangannyerah"
+      ]
+    },
+    "tiktok": {
+      "caption": "Bersama kesulitan ada kemudahan, dan Allah mengulangnya dua kali di QS. Al-Insyirah: 5–6. Satu kesulitan, dua kemudahan. Kamu lagi di fase sulit yang mana sekarang?",
+      "hashtags": [
+        "pengingatdiri",
+        "bersamakesulitanadakemudahan",
+        "alinsyirah",
+        "jangannyerah"
+      ]
+    },
+    "youtube": {
+      "caption": "Lagi di fase sulit sampai ingin menyerah? Ingat janji Allah: bersama kesulitan ada kemudahan. Ayat inna ma'al usri yusra di surat Al-Insyirah ayat 5–6 diulang dua kali, dan para ulama menjelaskan satu kesulitan tidak akan mengalahkan dua kemudahan.\n\nSumber: QS. Al-Insyirah: 5–6; Tafsir Ibnu Katsir, QS. Al-Insyirah: 5–6.",
+      "hashtags": [
+        "bersamakesulitanadakemudahan",
+        "alinsyirah",
+        "jangannyerah"
+      ],
+      "title": "Bersama Kesulitan Ada Kemudahan, Allah Ulangi 2 Kali"
+    },
+    "facebook": {
+      "caption": "Ada masa ketika kita tetap senyum di depan keluarga, padahal di dalam hati terus bertanya: kenapa hidupku begini, ya Allah? Kalau kamu sedang di masa itu, Allah sudah menitipkan jawabannya. Bersama kesulitan ada kemudahan. Allah mengulangnya dua kali, di QS. Al-Insyirah: 5–6.\n\nPara ulama menjelaskan, kesulitan di ayat itu satu, sedangkan kemudahannya dua. Satu kesulitan tidak akan mengalahkan dua kemudahan (Tafsir Ibnu Katsir, QS. Al-Insyirah: 5–6). Allah tidak sedang meninggalkan kita. Allah sedang menyiapkan waktu yang paling tepat.\n\nSetiap puasa pasti ada hari rayanya. Semoga Allah lapangkan setiap dada yang sedang sesak hari ini. Aamiin ya Rabbal 'alamin 🤲",
+      "hashtags": [
+        "bersamakesulitanadakemudahan",
+        "alinsyirah",
+        "renunganislam"
+      ]
+    }
+  },
+  "carouselCaptions": {
+    "instagram": {
+      "caption": "Bersama kesulitan ada kemudahan: 5 hal yang perlu kamu baca sebelum benar-benar berhenti.\n\nAyat ini mungkin sudah sering kamu dengar. Tapi pernah sadar kenapa Allah mengulangnya dua kali? Di slide 4 ada penjelasan yang bikin hati lebih lega. Kemudahan itu datang bersama kesulitan, bukan jauh setelahnya.\n\nGeser pelan-pelan, langkah kecilnya ada di slide 6 🌿\n\nSlide mana yang paling kena di hatimu hari ini?",
+      "hashtags": [
+        "muhasabahdiri",
+        "muslimah",
+        "bersamakesulitanadakemudahan",
+        "alinsyirah",
+        "husnudzon"
+      ]
+    },
+    "facebook": {
+      "caption": "Catatan kecil untuk siapa pun yang sedang lelah. Kadang pertanyaan \"kenapa, kenapa, kenapa?\" muncul begitu saja saat hidup terasa berat. Itu manusiawi. Kita semua pernah di sana.\n\nLewat surat Al-Insyirah, Allah berjanji: bersama kesulitan ada kemudahan, dan Allah mengulangnya dua kali (QS. Al-Insyirah: 5–6). Satu kesulitan tidak akan mengalahkan dua kemudahan (Tafsir Ibnu Katsir, QS. Al-Insyirah: 5–6). Tugas kita tetap ikhtiar, dan hanya kepada Allah kita berharap (QS. Al-Insyirah: 7–8).\n\nYa Allah, kuatkan hati kami yang hampir menyerah, dan tepati janji-Mu di waktu yang paling tepat. Aamiin 🤍",
+      "hashtags": [
+        "bersamakesulitanadakemudahan",
+        "alinsyirah",
+        "renunganislam"
+      ]
+    },
+    "tiktok": {
+      "caption": "Geser sampai slide terakhir dulu sebelum kamu berhenti 🌙 Kamu tim yang curhat ke orang, atau yang diam-diam curhat ke Allah?",
+      "hashtags": [
+        "selfreminder",
+        "bersamakesulitanadakemudahan",
+        "alinsyirah",
+        "jangannyerah"
+      ],
+      "title": "Bersama kesulitan ada kemudahan, untuk yang mau nyerah"
+    },
+    "threads": {
+      "caption": "Jujur, akhir-akhir ini aku sering banget nanya \"kenapa hidupku begini, ya Allah?\" Terus ingat lagi, Allah bilang bersama kesulitan ada kemudahan, dua kali, di QS. Al-Insyirah: 5–6. Kamu sendiri, apa yang bikin kamu bertahan waktu lagi di titik paling capek?",
+      "hashtags": [
+        "bersamakesulitanadakemudahan"
+      ]
+    },
+    "youtube": {
+      "caption": "Assalamu'alaikum, teman-teman yang sedang berjuang 🤍 Slide kali ini tentang janji Allah: bersama kesulitan ada kemudahan, yang diulang dua kali di QS. Al-Insyirah: 5–6. Satu kesulitan tidak akan mengalahkan dua kemudahan (Tafsir Ibnu Katsir), dan ada satu langkah kecil untuk hari ini. Tulis di kolom komentar, kesulitan apa yang sedang kamu titipkan kepada Allah?",
+      "hashtags": [
+        "bersamakesulitanadakemudahan",
+        "alinsyirah",
+        "husnudzon"
+      ]
+    }
   }
 }

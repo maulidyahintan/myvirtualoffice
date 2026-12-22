@@ -10,7 +10,10 @@
       "scene": 4
     }
   ],
-  "status": "requested",
+  "status": "ready",
   "created": "2026-12-19T06:52:31.688Z",
-  "updated": "2026-12-19T06:52:31.688Z"
+  "updated": "2026-12-19T12:44:27.953Z",
+  "note": "Mamas berdiri tegak gagah dengan satu kepalan di pinggang dan dagu sedikit terangkat. Ia mengacungkan sekop plastik kecil (gagang merah, sendok kuning) ke arah ombak, lalu mengayun-ayunkannya pelan seperti mengusir. Kedua lututnya ikut bergetar sedikit dengan lembut, jadi kelihatan bahwa sebenarnya ia agak takut.",
+  "branch": "action/waving-shovel-at-waves",
+  "sample": "aksi-waving-shovel-at-waves.mp4"
 }

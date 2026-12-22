@@ -13,7 +13,10 @@ import {
   SHEET_TITLE,
   cellTick,
   isAllTicked,
+  isoToLocal,
+  overdueTicks,
   listJourneyPosts,
+  loadConfig,
   mergeTicks,
   paths,
   postTicks,
@@ -71,8 +74,8 @@ function headerFormat(sheetId: number): sheets_v4.Schema$Request[] {
     {
       repeatCell: {
         range: range(0, SHEET_HEADER_ROWS, 0, ticksEnd, sheetId),
-        cell: { userEnteredFormat: { textFormat: { bold: true }, horizontalAlignment: 'CENTER', verticalAlignment: 'MIDDLE', backgroundColor: HEADER_FILL } },
-        fields: 'userEnteredFormat(textFormat,horizontalAlignment,verticalAlignment,backgroundColor)',
+        cell: { userEnteredFormat: { textFormat: { bold: true }, horizontalAlignment: 'CENTER', verticalAlignment: 'MIDDLE', backgroundColor: HEADER_FILL, wrapStrategy: 'WRAP' } },
+        fields: 'userEnteredFormat(textFormat,horizontalAlignment,verticalAlignment,backgroundColor,wrapStrategy)',
       },
     },
     { updateBorders: { range: range(0, SHEET_HEADER_ROWS, 0, ticksEnd, sheetId), top: border, bottom: border, left: border, right: border, innerHorizontal: border, innerVertical: border } },
@@ -82,6 +85,26 @@ function headerFormat(sheetId: number): sheets_v4.Schema$Request[] {
     { updateDimensionProperties: { range: { sheetId, dimension: 'COLUMNS', startIndex: FIRST_TICK_COLUMN, endIndex: ticksEnd }, properties: { pixelSize: COLUMN_WIDTHS_PX.tick }, fields: 'pixelSize' } },
     { updateDimensionProperties: { range: { sheetId, dimension: 'COLUMNS', startIndex: SHEET_ID_COLUMN, endIndex: SHEET_ID_COLUMN + 1 }, properties: { hiddenByUser: true }, fields: 'hiddenByUser' } },
   ];
+}
+
+/** A box whose posting time passed without a tick; the others go back to white. */
+const OVERDUE_FILL = { red: 0.96, green: 0.6, blue: 0.6 };
+const CLEAR_FILL = { red: 1, green: 1, blue: 1 };
+
+/** Paint each row's overdue boxes red and the rest white. */
+function overdueColours(rows: JourneySheetState['rows'], sheetId: number, nowLocal: string): sheets_v4.Schema$Request[] {
+  const times = loadConfig().journeySchedule?.times;
+  return Object.entries(rows).map(([id, { row, ticks }]) => {
+    const post = listJourneyPosts().find((p) => p.id === id)!;
+    const overdue = overdueTicks(post, ticks, times, nowLocal);
+    return {
+      updateCells: {
+        range: range(row - 1, row, FIRST_TICK_COLUMN, SHEET_ID_COLUMN, sheetId),
+        rows: [{ values: overdue.map((late) => ({ userEnteredFormat: { backgroundColor: late ? OVERDUE_FILL : CLEAR_FILL } })) }],
+        fields: 'userEnteredFormat.backgroundColor',
+      },
+    };
+  });
 }
 
 /** Hide the rows posted everywhere and show the others again (a box cleared brings its row back). */
@@ -100,7 +123,6 @@ async function createSheet(api: SheetsApi): Promise<JourneySheetState> {
   const made = await api.spreadsheets.create({ requestBody: { properties: { title: SHEET_TITLE } }, fields: 'spreadsheetId,spreadsheetUrl,sheets.properties.sheetId' });
   const spreadsheetId = made.data.spreadsheetId!;
   const sheetId = made.data.sheets?.[0]?.properties?.sheetId ?? 0;
-  await api.spreadsheets.values.update({ spreadsheetId, range: `A1:${LAST_COLUMN}2`, valueInputOption: 'RAW', requestBody: { values: sheetHeader() } });
   await api.spreadsheets.batchUpdate({ spreadsheetId, requestBody: { requests: headerFormat(sheetId) } });
   return { spreadsheetId, sheetId, url: made.data.spreadsheetUrl!, rows: {} };
 }
@@ -108,7 +130,8 @@ async function createSheet(api: SheetsApi): Promise<JourneySheetState> {
 /** The approved posts in the order they go live. */
 function approvedPosts(): JourneyPost[] {
   return listJourneyPosts()
-    .filter((p) => (p.status === 'ready' || p.status === 'posted') && p.scheduledFor)
+    // a long video goes to YouTube by itself: nothing to tick
+    .filter((p) => (p.status === 'ready' || p.status === 'posted') && p.scheduledFor && p.format !== 'long')
     .sort((a, b) => a.scheduledFor!.localeCompare(b.scheduledFor!));
 }
 
@@ -143,9 +166,15 @@ function takeTicks(post: JourneyPost, ticks: boolean[], nowIso: string): void {
  * Sync the sheet and the dashboard: new approved posts get a row at the bottom (rows never move, so the owner's
  * place stays), each post takes the boxes changed in the sheet, and the sheet takes every post's ticks.
  */
-export async function syncJourneySheet(api: SheetsApi | undefined = sheetsClient(), nowIso = new Date().toISOString()): Promise<JourneySheetState> {
+export async function syncJourneySheet(
+  api: SheetsApi | undefined = sheetsClient(),
+  nowIso = new Date().toISOString(),
+  nowLocal = isoToLocal(new Date().toISOString(), loadConfig().timeZone).slice(0, 16),
+): Promise<JourneySheetState> {
   if (!api) throw new Error('Google belum terhubung. Jalankan sekali: npm run auth:drive');
   const state = readJourneySheetState() ?? (await createSheet(api));
+  // the header carries the posting times, so it follows the schedule each time
+  await api.spreadsheets.values.update({ spreadsheetId: state.spreadsheetId, range: `A1:${LAST_COLUMN}2`, valueInputOption: 'RAW', requestBody: { values: sheetHeader(loadConfig().journeySchedule?.times) } });
   const inSheet = await sheetTicks(api, state);
   let nextRow = Math.max(SHEET_HEADER_ROWS, ...[...inSheet.values()].map((r) => r.row)) + 1;
   const rows: JourneySheetState['rows'] = {};
@@ -169,6 +198,9 @@ export async function syncJourneySheet(api: SheetsApi | undefined = sheetsClient
           { setDataValidation: { range: range(SHEET_HEADER_ROWS, lastRow, FIRST_TICK_COLUMN, SHEET_ID_COLUMN, state.sheetId), rule: { condition: { type: 'BOOLEAN' } } } },
           { repeatCell: { range: range(SHEET_HEADER_ROWS, lastRow, FIRST_TICK_COLUMN, SHEET_ID_COLUMN, state.sheetId), cell: { userEnteredFormat: { horizontalAlignment: 'CENTER' } }, fields: 'userEnteredFormat.horizontalAlignment' } },
           ...rowVisibility(rows, state.sheetId),
+          ...overdueColours(rows, state.sheetId, nowLocal),
+          // sheets made before the header carried times: let its lines wrap
+          { repeatCell: { range: range(0, SHEET_HEADER_ROWS, 0, SHEET_ID_COLUMN, state.sheetId), cell: { userEnteredFormat: { wrapStrategy: 'WRAP' } }, fields: 'userEnteredFormat.wrapStrategy' } },
         ],
       },
     });

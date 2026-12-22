@@ -1,8 +1,8 @@
 {
   "id": "pergi-jauh-hanya-dalam-satu-malam-mamas--2f98",
   "created": "2026-12-17T00:26:08.540Z",
-  "modified": "2026-12-18T06:57:53.265Z",
-  "status": "needs_script_approval",
+  "modified": "2026-12-22T09:28:14.582Z",
+  "status": "needs_audio",
   "idea": {
     "title": "Pergi Jauh Hanya dalam Satu Malam? Mamas Penasaran Kisah Isra Mi'raj",
     "series": "kisah-sebelum-tidur",
@@ -54,9 +54,104 @@
       "time": "2026-12-18T06:57:53.265Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-21T07:16:54.828Z",
+      "by": "pemilik",
+      "message": "Adegan 10 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-21T07:17:18.756Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-21T07:17:19.531Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-21T07:17:39.256Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-21T07:18:18.443Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-21T07:18:18.894Z",
+      "by": "sutradara",
+      "message": "Adegan 3 butuh aksi baru \"jumping-on-bed\" (Mamas berdiri di atas kasur, merentangkan kedua tangan ke arah jendela berbintang, menekuk lutut sambil berhitung, lalu melompat kecil ke atas dan mendarat lembut di kasur yang memantul pelan.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-21T07:18:18.896Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-22T09:26:10.865Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-22T09:26:12.022Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 14 adegan dengan suara AI gratis (adegan 12, 15 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-22T09:26:30.084Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/14)"
+    },
+    {
+      "time": "2026-12-22T09:26:41.876Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/14)"
+    },
+    {
+      "time": "2026-12-22T09:26:53.368Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/14)"
+    },
+    {
+      "time": "2026-12-22T09:27:08.631Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (4/14)"
+    },
+    {
+      "time": "2026-12-22T09:27:19.062Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 5 diisi suara AI (5/14)"
+    },
+    {
+      "time": "2026-12-22T09:27:31.279Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 6 diisi suara AI (6/14)"
+    },
+    {
+      "time": "2026-12-22T09:27:45.482Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 7 diisi suara AI (7/14)"
+    },
+    {
+      "time": "2026-12-22T09:27:57.894Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 8 diisi suara AI (8/14)"
+    },
+    {
+      "time": "2026-12-22T09:28:14.483Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 9 diisi suara AI (9/14)"
+    },
+    {
+      "time": "2026-12-22T09:28:14.582Z",
+      "by": "pengisi-suara",
+      "message": "9 adegan diisi suara AI · berhenti: Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±22 jam 32 menit lagi) · rekam sendiri adegan 10, 11, 12, 13, 14, 15, 16"
     }
   ],
-  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
   "script": {
     "title": "Pergi Jauh Hanya dalam Satu Malam? Mamas Penasaran Kisah Isra Mi'raj",
     "summary": "Malam sebelum tidur, Mamas penasaran: kata Ali, Nabi Muhammad ﷺ pergi sangat jauh hanya dalam satu malam. Mamas mencoba melompat ke bintang dari atas kasur. Mochi ikut melompat lalu jatuh bersama bantal. Ibu kemudian menuturkan kisah Isra Mi'raj dan hadiah shalat lima waktu (HR. Bukhari no. 349). Rahasia \"bagaimana bisa sejauh itu?\" baru terjawab di akhir lewat QS. Al-Isra: 1, yaitu Allah yang memperjalankan Nabi. Tidak ada yang sulit bagi Allah. Mamas belajar mengucapkan \"Subhanallah\" saat takjub dan berniat menjaga shalat.",
@@ -118,7 +213,7 @@
       {
         "type": "question",
         "speaker": "narrator",
-        "narration": "Adik-adik, menurut kalian, siapa yang membuat perjalanan sejauh itu bisa terjadi dalam satu malam? Coba tebak dalam hati, ya... Sudah? Kita dengar jawaban Ibu.",
+        "narration": "Adik-adik, menurut kalian, siapa yang membuat perjalanan sejauh itu bisa terjadi dalam satu malam? Coba tebak ya... Sudah? Coba kita dengar jawaban Ibu.",
         "visualDirection": "night-sky: langit berbintang dengan tanda tanya kecil bercahaya lembut, jeda tenang untuk berpikir."
       },
       {
@@ -197,5 +292,604 @@
       "Scene 14: anjuran mengucap 'Subhanallah' saat takjub. Ini praktik yang dikenal dari sunnah, misalnya Nabi ﷺ mengucap Subhanallah saat heran (HR. Bukhari no. 283). Naskah tidak mengklaim keutamaan khusus, tetapi tetap perlu dicek.",
       "Pastikan tidak ada visual (termasuk di thumbnail) yang menyiratkan sosok Nabi, Jibril, atau Buraq."
     ]
-  }
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ibu, bisa tidak orang pergi jauh sekali, lalu pulang lagi, hanya dalam satu malam? Bagaimana caranya, ya?",
+      "background": "night-sky",
+      "characters": [
+        "mamas"
+      ],
+      "expression": "thinking",
+      "screenText": "Satu malam saja?",
+      "voiceTone": "penasaran dan polos",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "pointing-at-sky",
+          "at": "pergi jauh sekali"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "hanya dalam satu malam"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Malam itu Mamas belum mau tidur. Tadi siang, Ali bercerita di sekolah. Sebentar lagi libur Isra Mi'raj. Katanya, Nabi Muhammad pergi jauh sekali hanya dalam satu malam. Mamas jadi penasaran. Kok bisa, ya?",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "voiceTone": "bercerita hangat sebelum tidur",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Mamas jadi penasaran"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Mamas jadi penasaran"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ibu, mungkin Mamas juga bisa! Mamas lompat yang tinggi, sampai ke bintang! Satu, dua, tiga... hup!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "voiceTone": "bersemangat dan ceria",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "pointing-at-sky",
+          "at": "sampai ke bintang"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Satu, dua, tiga"
+        }
+      ],
+      "requestedAction": {
+        "name": "jumping-on-bed",
+        "character": "mamas",
+        "description": "Mamas berdiri di atas kasur, merentangkan kedua tangan ke arah jendela berbintang, menekuk lutut sambil berhitung, lalu melompat kecil ke atas dan mendarat lembut di kasur yang memantul pelan."
+      },
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "surprised",
+          "at": "hup"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas melompat di atas kasur. Mochi ikut melompat, lebih tinggi lagi! Bruk! Mochi mendarat di tumpukan bantal, lalu meluncur jatuh bersama bantalnya. Mochi duduk, menjilat kakinya, pura-pura tidak terjadi apa-apa. Mamas tertawa, lalu cemberut. 'Yah, bintangnya masih jauh, Bu.'",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "voiceTone": "lucu dan jenaka",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "falling",
+          "at": "Bruk"
+        },
+        {
+          "character": "mochi",
+          "action": "grooming-tail",
+          "at": "Mochi duduk"
+        },
+        {
+          "character": "mamas",
+          "action": "hugging-knees",
+          "at": "lalu cemberut"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mochi",
+          "expression": "surprised",
+          "at": "Bruk"
+        },
+        {
+          "character": "mochi",
+          "expression": "calm",
+          "at": "Mochi duduk"
+        },
+        {
+          "character": "mamas",
+          "expression": "sad",
+          "at": "lalu cemberut"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Hihi, Mamas dan Mochi memang tidak bisa terbang ke bintang, Mas. Yuk, berbaring dulu. Ibu ceritakan kisah Isra Mi'raj, ya.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "props": [
+        "pillow"
+      ],
+      "voiceTone": "lembut dan geli",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "lying-on-right-side",
+          "at": "Yuk, berbaring dulu"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Ibu ceritakan"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Dahulu, di kota Makkah, ada Nabi kita, Nabi Muhammad shallallahu 'alaihi wa sallam. Pada suatu malam, Nabi diperjalankan dari Masjidil Haram di Makkah, ke Masjidil Aqsa di Palestina. Perjalanan malam ini disebut Isra.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "Isra",
+      "voiceTone": "bercerita tenang dan khidmat",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "lying-on-right-side"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "desert",
+          "at": "Dahulu, di kota Makkah",
+          "until": "Pada suatu malam"
+        },
+        {
+          "background": "mosque",
+          "at": "Pada suatu malam",
+          "until": "Perjalanan malam ini"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Jaraknya jauh sekali. Dulu, orang naik unta perlu berminggu-minggu untuk sampai ke sana. Lalu dari sana, Nabi naik ke langit yang tinggi, lebih tinggi dari semua bintang. Perjalanan naik ini disebut Mi'raj.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "Mi'raj",
+      "voiceTone": "bercerita tenang dan takjub",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "lying-on-right-side"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "desert",
+          "at": "Dulu, orang naik unta",
+          "until": "Lalu dari sana"
+        },
+        {
+          "background": "night-sky",
+          "at": "Nabi naik ke langit",
+          "until": "Perjalanan naik ini"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Perjalanan naik ini"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Di sana, Allah memberi hadiah istimewa untuk kita semua, Mas. Hadiahnya adalah shalat lima waktu. Dalam hadits riwayat Bukhari, Allah berfirman, artinya: 'Shalat itu lima, dan pahalanya lima puluh.'",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "Hadiah shalat",
+      "prayer": {
+        "arabic": "هِيَ خَمْسٌ وَهِيَ خَمْسُونَ، لاَ يُبَدَّلُ الْقَوْلُ لَدَىَّ",
+        "latin": "",
+        "meaning": "(Allah berfirman:) Shalat itu lima, dan (pahalanya) lima puluh. Keputusan di sisi-Ku tidak berubah. (HR. Bukhari no. 349; lihat juga HR. Muslim no. 162)"
+      },
+      "voiceTone": "lembut dan penuh syukur",
+      "cutaways": [
+        {
+          "background": "mosque",
+          "at": "Hadiahnya adalah shalat",
+          "until": "Dalam hadits"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Hadiahnya adalah shalat"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Wah, hadiahnya shalat! Shalat lima kali, tapi pahalanya seperti lima puluh! Tapi Bu, Mamas masih bingung. Naik unta saja berminggu-minggu. Kok Nabi bisa pergi dan pulang dalam satu malam?",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "voiceTone": "senang lalu bingung",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Tapi Bu"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Tapi Bu"
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "speaker": "narrator",
+      "narration": "Adik-adik, menurut kalian, siapa yang membuat perjalanan sejauh itu bisa terjadi dalam satu malam? Coba tebak ya... Sudah? Coba kita dengar jawaban Ibu.",
+      "background": "night-sky",
+      "characters": [],
+      "expression": "thinking",
+      "screenText": "Siapa yang membuatnya?",
+      "voiceTone": "mengajak berpikir dengan lembut"
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Jawabannya ada di Al-Qur'an, Mas. Di surat Al-Isra, ayat pertama. Mamas sudah belajar ayatnya bersama Ibu, kan? Yuk, Mamas yang baca.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "QS. Al-Isra: 1",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding",
+          "heldItem": "quran"
+        },
+        {
+          "character": "mamas",
+          "action": "approaching",
+          "at": "Mamas sudah belajar"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Yuk, Mamas yang baca"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Mamas sudah belajar"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Subhaanalladzii asraa bi'abdihii lailam minal masjidil haraami ilal masjidil aqshalladzii baaraknaa haulahuu linuriyahuu min aayaatinaa, innahuu huwas samii'ul bashiir.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "سُبْحَٰنَ ٱلَّذِىٓ أَسْرَىٰ بِعَبْدِهِۦ لَيْلًا مِّنَ ٱلْمَسْجِدِ ٱلْحَرَامِ إِلَى ٱلْمَسْجِدِ ٱلْأَقْصَا ٱلَّذِى بَٰرَكْنَا حَوْلَهُۥ لِنُرِيَهُۥ مِنْ ءَايَٰتِنَآ ۚ إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلْبَصِيرُ",
+        "latin": "Subhaanalladzii asraa bi'abdihii lailam minal masjidil haraami ilal masjidil aqshalladzii baaraknaa haulahuu linuriyahuu min aayaatinaa, innahuu huwas samii'ul bashiir.",
+        "meaning": "Mahasuci Allah, yang telah memperjalankan hamba-Nya (Muhammad) pada malam hari dari Masjidil Haram ke Masjidil Aqsa yang telah Kami berkahi sekelilingnya, agar Kami perlihatkan kepadanya sebagian tanda-tanda kebesaran Kami. Sesungguhnya Dia Maha Mendengar, Maha Melihat. (QS. Al-Isra' [17]: 1)",
+        "arabicOnly": true
+      },
+      "props": [
+        "quran-stand"
+      ],
+      "voiceTone": "membaca pelan dan khusyuk",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "reading-quran"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya: 'Mahasuci Allah, yang telah memperjalankan hamba-Nya pada malam hari, dari Masjidil Haram ke Masjidil Aqsa.' Lihat, Mas. Yang memperjalankan Nabi adalah Allah. Tidak ada yang sulit bagi Allah. Allah yang menciptakan bintang, langit, dan jalan sejauh apa pun.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "Tidak ada yang sulit bagi Allah",
+      "voiceTone": "lembut, yakin, dan menenangkan",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders",
+          "at": "Lihat, Mas"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "night-sky",
+          "at": "Mahasuci Allah",
+          "until": "Lihat, Mas"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Tidak ada yang sulit"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Allah yang menciptakan"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Kalau kita takjub pada kuasa Allah, kita ucapkan Subhanallah. Artinya, Mahasuci Allah. Kata itu juga ada di awal ayat tadi. Yuk, adik-adik, ikut ucapkan bersama Mamas!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Subhanallah",
+      "voiceTone": "ceria mengajak",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "pointing-at-sky",
+          "at": "Yuk, adik-adik"
+        },
+        {
+          "character": "mochi",
+          "action": "circling",
+          "at": "Kata itu juga"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Subhaanallaah!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "happy",
+      "prayer": {
+        "arabic": "سُبْحَانَ اللّٰهِ",
+        "latin": "Subhaanallaah",
+        "meaning": "Mahasuci Allah"
+      },
+      "voiceTone": "takjub dan gembira",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "pointing-at-sky"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Oh, jadi itu jawabannya, Bu! Allah yang memperjalankan Nabi. Mamas mau jaga hadiah dari Allah, besok shalat Subuh bersama Ibu, ya! Eh, lihat, Bu, Mochi sudah tidur duluan di bantal Mamas!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Jaga shalat",
+      "props": [
+        "pillow"
+      ],
+      "voiceTone": "lega, senang, lalu geli",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "lying-on-right-side"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        },
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "besok shalat Subuh"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Eh, lihat"
+        },
+        {
+          "character": "mother",
+          "expression": "calm",
+          "at": "besok shalat Subuh"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Kisah Isra Mi'raj untuk Anak | Mamas dan Hadiah Shalat Lima Waktu",
+    "description": "Kisah Isra Mi'raj untuk anak, diceritakan dengan lembut sebelum tidur. Mamas penasaran: bagaimana Nabi Muhammad ﷺ bisa pergi sejauh itu hanya dalam satu malam?\n\nMalam itu Mamas belum mau tidur. Ia mencoba melompat ke bintang dari atas kasur. Mochi ikut melompat, lalu jatuh bersama bantal. Ibu kemudian menceritakan Isra, perjalanan malam dari Masjidil Haram ke Masjidil Aqsa, lalu Mi'raj, naik ke langit yang tinggi. Di sana Allah memberi hadiah shalat lima waktu. Jawaban rasa penasaran Mamas ada di surat Al-Isra ayat 1.\n\nPelajaran hari ini:\n• Allah yang memperjalankan Nabi Muhammad ﷺ. Tidak ada yang sulit bagi Allah.\n• Shalat lima waktu adalah hadiah istimewa dari Allah.\n• Saat takjub pada kuasa Allah, kita ucapkan \"Subhanallah\".\n\nDalil:\n• QS. Al-Isra' [17]: 1, \"Mahasuci Allah, yang telah memperjalankan hamba-Nya pada malam hari dari Masjidil Haram ke Masjidil Aqsa...\"\n• HR. Bukhari no. 349, Allah berfirman: \"Shalat itu lima, dan (pahalanya) lima puluh.\"\n\nAyah dan Bunda, yuk temani si kecil menonton, lalu ajak ia mengucapkan Subhanallah dan bersiap shalat bersama. Tonton juga kisah sebelum tidur Mamas lainnya untuk menemani waktu istirahat anak.\n\n#CeritaIslamiAnak #IsraMiraj #KisahSebelumTidur",
+    "tags": [
+      "kisah isra miraj untuk anak",
+      "isra miraj",
+      "cerita isra miraj anak",
+      "kisah nabi muhammad untuk anak",
+      "cerita islami anak",
+      "kisah sebelum tidur",
+      "dongeng islami sebelum tidur",
+      "hadiah shalat lima waktu",
+      "asal mula shalat lima waktu",
+      "surat al isra ayat 1",
+      "belajar subhanallah",
+      "kartun islami anak",
+      "cerita anak muslim",
+      "Mamas dan Ibu"
+    ],
+    "thumbnailText": "Kisah Isra Mi'raj"
+  },
+  "audioPerScene": [
+    "audio/pergi-jauh-hanya-dalam-satu-malam-mamas--2f98-adegan-1-ai-mxyi1pkx.wav",
+    "audio/pergi-jauh-hanya-dalam-satu-malam-mamas--2f98-adegan-2-ai-mxyi1yo5.wav",
+    "audio/pergi-jauh-hanya-dalam-satu-malam-mamas--2f98-adegan-3-ai-mxyi27jq.wav",
+    "audio/pergi-jauh-hanya-dalam-satu-malam-mamas--2f98-adegan-4-ai-mxyi2jbj.wav",
+    "audio/pergi-jauh-hanya-dalam-satu-malam-mamas--2f98-adegan-5-ai-mxyi2rdb.wav",
+    "audio/pergi-jauh-hanya-dalam-satu-malam-mamas--2f98-adegan-6-ai-mxyi30st.wav",
+    "audio/pergi-jauh-hanya-dalam-satu-malam-mamas--2f98-adegan-7-ai-mxyi3bra.wav",
+    "audio/pergi-jauh-hanya-dalam-satu-malam-mamas--2f98-adegan-8-ai-mxyi3lbx.wav",
+    "audio/pergi-jauh-hanya-dalam-satu-malam-mamas--2f98-adegan-9-ai-mxyi3y4s.wav",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "aiVoiceModels": {
+    "audio/pergi-jauh-hanya-dalam-satu-malam-mamas--2f98-adegan-1-ai-mxyi1pkx.wav": "gemini-3.1-flash-tts-preview",
+    "audio/pergi-jauh-hanya-dalam-satu-malam-mamas--2f98-adegan-2-ai-mxyi1yo5.wav": "gemini-3.1-flash-tts-preview",
+    "audio/pergi-jauh-hanya-dalam-satu-malam-mamas--2f98-adegan-3-ai-mxyi27jq.wav": "gemini-3.1-flash-tts-preview",
+    "audio/pergi-jauh-hanya-dalam-satu-malam-mamas--2f98-adegan-4-ai-mxyi2jbj.wav": "gemini-3.1-flash-tts-preview",
+    "audio/pergi-jauh-hanya-dalam-satu-malam-mamas--2f98-adegan-5-ai-mxyi2rdb.wav": "gemini-3.1-flash-tts-preview",
+    "audio/pergi-jauh-hanya-dalam-satu-malam-mamas--2f98-adegan-6-ai-mxyi30st.wav": "gemini-3.1-flash-tts-preview",
+    "audio/pergi-jauh-hanya-dalam-satu-malam-mamas--2f98-adegan-7-ai-mxyi3bra.wav": "gemini-3.1-flash-tts-preview",
+    "audio/pergi-jauh-hanya-dalam-satu-malam-mamas--2f98-adegan-8-ai-mxyi3lbx.wav": "gemini-3.1-flash-tts-preview",
+    "audio/pergi-jauh-hanya-dalam-satu-malam-mamas--2f98-adegan-9-ai-mxyi3y4s.wav": "gemini-3.1-flash-tts-preview"
+  },
+  "recordingMode": "per-scene"
 }

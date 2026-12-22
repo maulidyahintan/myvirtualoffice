@@ -1,7 +1,7 @@
 {
   "id": "mamas-lupa-tiga-kata-ajaib-belajar-bilan-b1cb",
   "created": "2026-12-07T05:58:23.528Z",
-  "modified": "2026-12-14T14:15:37.803Z",
+  "modified": "2026-12-20T08:12:10.703Z",
   "status": "scheduled",
   "idea": {
     "title": "Mamas Lupa Tiga Kata Ajaib! Belajar Bilang Tolong, Maaf, dan Terima Kasih kepada Ali",
@@ -1607,5 +1607,132 @@
   "derivatives": [
     "tiga-kata-ajaib-tolong-maaf-terima-kasih-5854",
     "ucapkan-terima-kasih-tanda-syukur-kepada-ccfe"
-  ]
+  ],
+  "retention": {
+    "measuredAt": "2026-12-20T07:09:33.710Z",
+    "videoId": "5Gxsn20UZVg",
+    "videoSeconds": 350,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 5,
+        "end": 17.6,
+        "audienceStart": 0.9889714285714286,
+        "audienceEnd": 0.5341028571428571,
+        "leftShare": 0.4599410643092391
+      },
+      {
+        "scene": 2,
+        "start": 17.6,
+        "end": 37.96666666666667,
+        "audienceStart": 0.5341028571428571,
+        "audienceEnd": 0.16553333333333337,
+        "leftShare": 0.6900721815665967
+      },
+      {
+        "scene": 3,
+        "start": 37.96666666666667,
+        "end": 45.733333333333334,
+        "audienceStart": 0.16553333333333337,
+        "audienceEnd": 0.15380000000000002,
+        "leftShare": 0.07088199758356828
+      },
+      {
+        "scene": 4,
+        "start": 45.733333333333334,
+        "end": 82.03333333333333,
+        "audienceStart": 0.15380000000000002,
+        "audienceEnd": 0.07690000000000001,
+        "leftShare": 0.5
+      },
+      {
+        "scene": 5,
+        "start": 82.03333333333333,
+        "end": 114.76666666666667,
+        "audienceStart": 0.07690000000000001,
+        "audienceEnd": 0.07690000000000001,
+        "leftShare": 0
+      },
+      {
+        "scene": 6,
+        "start": 114.76666666666667,
+        "end": 144.86666666666667,
+        "audienceStart": 0.07690000000000001,
+        "audienceEnd": 0.07690000000000001,
+        "leftShare": 0
+      },
+      {
+        "scene": 7,
+        "start": 144.86666666666667,
+        "end": 182.60000000000002,
+        "audienceStart": 0.07690000000000001,
+        "audienceEnd": 0.07690000000000001,
+        "leftShare": 0
+      },
+      {
+        "scene": 8,
+        "start": 182.6,
+        "end": 199.76666666666665,
+        "audienceStart": 0.07690000000000001,
+        "audienceEnd": 0.07690000000000001,
+        "leftShare": 0
+      },
+      {
+        "scene": 9,
+        "start": 199.76666666666668,
+        "end": 216.76666666666668,
+        "audienceStart": 0.07690000000000001,
+        "audienceEnd": 0.07690000000000001,
+        "leftShare": 0
+      },
+      {
+        "scene": 10,
+        "start": 216.76666666666668,
+        "end": 249.5,
+        "audienceStart": 0.07690000000000001,
+        "audienceEnd": 0.07690000000000001,
+        "leftShare": 0
+      },
+      {
+        "scene": 11,
+        "start": 249.5,
+        "end": 267.96666666666664,
+        "audienceStart": 0.07690000000000001,
+        "audienceEnd": 0.07690000000000001,
+        "leftShare": 0
+      },
+      {
+        "scene": 12,
+        "start": 267.96666666666664,
+        "end": 282.8333333333333,
+        "audienceStart": 0.07690000000000001,
+        "audienceEnd": 0.07690000000000001,
+        "leftShare": 0
+      },
+      {
+        "scene": 13,
+        "start": 282.8333333333333,
+        "end": 298.1333333333333,
+        "audienceStart": 0.07690000000000001,
+        "audienceEnd": 0.07690000000000001,
+        "leftShare": 0
+      },
+      {
+        "scene": 14,
+        "start": 298.1333333333333,
+        "end": 301.9,
+        "audienceStart": 0.07690000000000001,
+        "audienceEnd": 0.07690000000000001,
+        "leftShare": 0
+      },
+      {
+        "scene": 15,
+        "start": 301.9,
+        "end": 341.2333333333333,
+        "audienceStart": 0.07690000000000001,
+        "audienceEnd": 0.07690000000000001,
+        "leftShare": 0
+      }
+    ]
+  }
 }

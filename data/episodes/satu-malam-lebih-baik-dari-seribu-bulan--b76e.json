@@ -1,0 +1,38 @@
+{
+  "id": "satu-malam-lebih-baik-dari-seribu-bulan--b76e",
+  "created": "2026-12-22T04:01:35.514Z",
+  "modified": "2026-12-22T04:01:35.515Z",
+  "status": "idea",
+  "idea": {
+    "title": "Satu Malam Lebih Baik dari Seribu Bulan! Hafal Al-Qadr 1–3",
+    "series": "hafalan",
+    "age": "1-10",
+    "moralMessage": "Allah memberi malam istimewa di bulan Ramadhan. Yuk, kita siapkan hati dari sekarang dengan menghafal suratnya.",
+    "format": "short",
+    "reason": "Shorts hafalan Juz 30 yang judulnya menyebut makna adalah mesin subscriber kita sekarang (Al-Ma'un 4.412 views dan 18 subscriber, Quraisy 2.370). Seri 3 ayat seperti Ad-Duha 1–3 ditonton 197%. Al-Qadr belum ada di daftar episode, dan Ramadhan tinggal ±7 minggu. Hook-nya diambil langsung dari isi ayat 3, jadi jujur.",
+    "references": [
+      "QS. Al-Qadr: 1–5 (ayat 3: 'Lailatul Qadar itu lebih baik daripada seribu bulan')",
+      "HR. Bukhari no. 2014 & Muslim no. 760 (keutamaan menghidupkan Lailatul Qadar)",
+      "https://www.youtube.com/watch?v=5Ke2qy7GYvc (Sambung Al-Falaq, ±110 rb views/hari)",
+      "Data channel: Hafalan Ad-Duha 1–3, 197% ditonton"
+    ],
+    "type": "memorization",
+    "hook": "Ada satu malam lebih baik dari seribu bulan!",
+    "memorization": {
+      "surah": 97,
+      "surahName": "Al-Qadr",
+      "verseFrom": 1,
+      "verseTo": 3,
+      "repetitions": 2,
+      "basmalah": true
+    }
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-12-22T04:01:35.514Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    }
+  ]
+}

@@ -1,0 +1,421 @@
+{
+  "id": "journey-sombong-zacx",
+  "status": "ready",
+  "created": "2026-12-20T08:25:17.361Z",
+  "updated": "2026-12-21T12:45:44.835Z",
+  "idea": {
+    "theme": "sombong",
+    "feeling": "manusia sering merasa ini semua milikku, ini semua karenaku, ini upayaku…",
+    "angle": "",
+    "evidence": "",
+    "ownerNotes": "manusia sering merasa ini semua milikku, ini semua karenaku, ini upayaku, mereka kurang upaya sih, kalau ga ada aku mereka bisa apa? padahal ini semua sebenernya karena allah , bukan kita. kita sama sekali tidak punya kuasa apa apa"
+  },
+  "log": [
+    {
+      "time": "2026-12-20T08:25:17.361Z",
+      "by": "pemilik",
+      "message": "Ide: manusia sering merasa ini semua milikku, ini semua karenaku, ini upayaku…"
+    },
+    {
+      "time": "2026-12-20T08:25:17.362Z",
+      "by": "pemilik",
+      "message": "Ide dari pemilik; langsung ditulis"
+    },
+    {
+      "time": "2026-12-20T08:25:18.382Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-20T08:26:27.485Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-20T08:27:16.949Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-20T08:28:44.142Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui; mengisi suara AI"
+    },
+    {
+      "time": "2026-12-20T08:29:15.009Z",
+      "by": "journey-caption",
+      "message": "Caption ditulis: 9 dari 9 (kata kunci: cara menghilangkan sifat sombong)"
+    },
+    {
+      "time": "2026-12-20T08:29:15.011Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-20T08:33:04.503Z",
+      "by": "pengisi-suara",
+      "message": "7 beat sudah bersuara"
+    },
+    {
+      "time": "2026-12-20T08:33:04.508Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-20T08:37:11.100Z",
+      "by": "animator",
+      "message": "Animasi doodle 7 adegan ditulis (percobaan ke-1)"
+    },
+    {
+      "time": "2026-12-20T08:37:52.776Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-20T09:28:02.145Z",
+      "by": "video-creator",
+      "message": "Carousel dirender ulang"
+    },
+    {
+      "time": "2026-12-20T10:03:03.871Z",
+      "by": "video-creator",
+      "message": "Carousel dirender ulang"
+    },
+    {
+      "time": "2026-12-20T10:03:58.314Z",
+      "by": "pemilik",
+      "message": "Disetujui; tayang di YouTube 2026-12-23 05:00. Platform lain diposting manual kapan saja lalu dicentang"
+    },
+    {
+      "time": "2026-12-20T10:04:13.542Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-22T22:00:00.000Z: https://www.youtube.com/shorts/v15i36yJSfE"
+    },
+    {
+      "time": "2026-12-20T10:04:48.607Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (9 file)"
+    },
+    {
+      "time": "2026-12-20T10:04:50.721Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
+    },
+    {
+      "time": "2026-12-20T10:51:07.387Z",
+      "by": "video-creator",
+      "message": "Carousel dirender ulang"
+    },
+    {
+      "time": "2026-12-20T10:51:41.797Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (9 file)"
+    },
+    {
+      "time": "2026-12-20T10:51:43.906Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
+    },
+    {
+      "time": "2026-12-21T12:45:34.767Z",
+      "by": "jadwal",
+      "message": "Jadwal posting diatur ulang (2 sehari): reels sosmed 2026-12-23 malam, carousel 2026-12-26 12:00"
+    },
+    {
+      "time": "2026-12-21T12:45:44.835Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
+    }
+  ],
+  "script": {
+    "title": "Sombong: \"Ini Semua Karena Aku\" — Kisah Qarun (QS. Al-Qashash: 78)",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Pernah merasa, kalau bukan karena aku, mereka bisa apa? Ada orang kaya yang dulu bilang begitu.",
+        "onScreen": "\"Kalau bukan karena aku, mereka bisa apa?\""
+      },
+      {
+        "kind": "feeling",
+        "narration": "Wajar, kita sudah berusaha keras. Tapi pelan-pelan, hati bisa berbisik, ini milikku, ini karena aku.",
+        "onScreen": "Usahamu nyata. Tapi hati bisa diam-diam berbisik: \"ini karena aku\""
+      },
+      {
+        "kind": "story",
+        "narration": "Dulu ada Qarun, hartanya begitu banyak, sampai kunci-kunci gudangnya berat dipikul orang-orang kuat. Saat kaumnya menasihati agar tidak membanggakan diri, ia menjawab,",
+        "onScreen": "Qarun: kunci gudangnya saja berat dipikul orang-orang kuat",
+        "source": "QS. Al-Qashash: 76–77, Tafsir Ibnu Katsir"
+      },
+      {
+        "kind": "verse",
+        "narration": "Aku mendapatkan semua ini, karena ilmu yang ada padaku.",
+        "onScreen": "\"Aku mendapatkan semua ini karena ilmuku sendiri.\"",
+        "arabic": "قَالَ إِنَّمَآ أُوتِيتُهُۥ عَلَىٰ عِلْمٍ عِندِىٓ",
+        "source": "QS. Al-Qashash: 78"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Padahal, pikiran yang cerdas, tangan yang bekerja, napas yang kita hirup, semuanya titipan Allah. Kita tidak punya daya dan kekuatan apa pun, kecuali dengan pertolongan Allah.",
+        "onScreen": "Bahkan upayamu pun, Allah yang mampukan."
+      },
+      {
+        "kind": "step",
+        "narration": "Hari ini, setiap kali berhasil, ucapkan dalam hati: ini terjadi karena kehendak Allah, tidak ada kekuatan kecuali dengan pertolongan Allah.",
+        "onScreen": "Setiap berhasil, bisikkan: semua karena kehendak Allah",
+        "arabic": "مَا شَآءَ ٱللَّهُ لَا قُوَّةَ إِلَّا بِٱللَّهِ",
+        "source": "QS. Al-Kahf: 39"
+      },
+      {
+        "kind": "cta",
+        "narration": "Mari kembalikan semua pujian kepada Allah, agar hati lebih lapang dan rendah hati.",
+        "onScreen": "Kembalikan semua pujian kepada Allah"
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Sungguh, Qarun termasuk kaum Musa... Kami telah menganugerahkan kepadanya perbendaharaan harta yang kunci-kuncinya sungguh berat dipikul oleh sejumlah orang yang kuat. Ketika kaumnya berkata kepadanya, 'Janganlah engkau terlalu bangga...'",
+        "source": "QS. Al-Qashash: 76 (Tafsir Ibnu Katsir)"
+      },
+      {
+        "text": "قَالَ إِنَّمَآ أُوتِيتُهُۥ عَلَىٰ عِلْمٍ عِندِىٓ — Dia (Qarun) berkata, 'Sesungguhnya aku diberi (harta itu) semata-mata karena ilmu yang ada padaku.'",
+        "source": "QS. Al-Qashash: 78"
+      },
+      {
+        "text": "وَمَا بِكُم مِّن نِّعْمَةٍۢ فَمِنَ ٱللَّهِ — Dan nikmat apa pun yang ada padamu, maka itu dari Allah.",
+        "source": "QS. An-Nahl: 53"
+      },
+      {
+        "text": "وَلَوْلَآ إِذْ دَخَلْتَ جَنَّتَكَ قُلْتَ مَا شَآءَ ٱللَّهُ لَا قُوَّةَ إِلَّا بِٱللَّهِ — Mengapa ketika engkau memasuki kebunmu tidak mengucapkan, 'Maa syaa Allah, laa quwwata illaa billaah' (Sungguh atas kehendak Allah, tidak ada kekuatan kecuali dengan pertolongan Allah).",
+        "source": "QS. Al-Kahf: 39"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "\"Kalau bukan karena aku, mereka bisa apa?\"",
+        "body": "Pernah terlintas begitu? Ada kisah yang perlu kita dengar."
+      },
+      {
+        "kind": "body",
+        "title": "Wajar, kamu sudah berusaha",
+        "body": "Kamu bekerja keras, berkorban, menanggung banyak hal. Tapi pelan-pelan hati bisa berbisik: ini milikku, ini karena aku, mereka saja yang kurang usaha."
+      },
+      {
+        "kind": "verse",
+        "title": "Kisah Qarun",
+        "body": "Hartanya melimpah, kuncinya saja berat dipikul orang-orang kuat. Saat dinasihati agar tidak membanggakan diri, ia berkata: \"Aku mendapatkan semua ini karena ilmu yang ada padaku.\"",
+        "arabic": "قَالَ إِنَّمَآ أُوتِيتُهُۥ عَلَىٰ عِلْمٍ عِندِىٓ",
+        "source": "QS. Al-Qashash: 76–78"
+      },
+      {
+        "kind": "body",
+        "title": "Bahkan upayamu pun, Allah yang mampukan",
+        "body": "Pikiran yang cerdas, tangan yang bekerja, kesempatan yang datang, napas yang kita hirup, semuanya titipan Allah. Kita tidak punya daya dan kekuatan apa pun, kecuali dengan pertolongan Allah."
+      },
+      {
+        "kind": "verse",
+        "body": "\"Dan nikmat apa pun yang ada padamu, maka itu dari Allah.\"",
+        "arabic": "وَمَا بِكُم مِّن نِّعْمَةٍۢ فَمِنَ ٱللَّهِ",
+        "source": "QS. An-Nahl: 53"
+      },
+      {
+        "kind": "body",
+        "title": "Langkah kecil hari ini",
+        "body": "Setiap kali berhasil atau dipuji, bisikkan dalam hati: \"Ini terjadi karena kehendak Allah, tidak ada kekuatan kecuali dengan pertolongan Allah.\"",
+        "arabic": "مَا شَآءَ ٱللَّهُ لَا قُوَّةَ إِلَّا بِٱللَّهِ",
+        "source": "QS. Al-Kahf: 39"
+      },
+      {
+        "kind": "cta",
+        "body": "Mari kembalikan semua pujian kepada Allah, agar hati lebih lapang dan rendah hati."
+      }
+    ],
+    "caption": "\"Ini hasil kerja kerasku.\" \"Kalau bukan karena aku, mereka bisa apa?\"\nKadang kalimat itu tidak terucap, tapi diam-diam tinggal di hati. Wajar, kita memang sudah berusaha keras. Tapi di situlah sombong sering masuk tanpa permisi.\n\nQarun pernah berkata, \"Aku mendapatkan semua ini karena ilmu yang ada padaku.\" (QS. Al-Qashash: 78). Padahal Allah sudah mengingatkan, nikmat apa pun yang ada pada kita, semuanya dari Allah (QS. An-Nahl: 53). Bahkan kemampuan untuk berusaha pun Allah yang berikan.\n\nLangkah kecil hari ini: setiap kali berhasil, bisikkan \"Maa syaa Allah, laa quwwata illaa billaah\" (QS. Al-Kahf: 39). Sungguh atas kehendak Allah, tidak ada kekuatan kecuali dengan pertolongan Allah.\n\nMari kembalikan semua pujian kepada Allah, dan bersandar hanya kepada Allah, agar hati lebih lapang dan rendah hati.",
+    "hashtags": [
+      "renunganislami",
+      "sombong",
+      "rendahhati",
+      "kisahqarun",
+      "pengingatdiri",
+      "nasehatislami",
+      "muhasabahdiri",
+      "tawakal",
+      "masyaallah",
+      "quotesislami",
+      "hijrah",
+      "muslimahindonesia",
+      "kajianislam",
+      "alquran",
+      "tasniejourney"
+    ],
+    "shortTitle": "Pernah Merasa \"Kalau Bukan Karena Aku\"? Kisah Qarun | Renungan Sombong",
+    "voice": "female"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "Syariat aman. Teks Arab dan makna QS. Al-Qashash: 78, QS. An-Nahl: 53, dan QS. Al-Kahf: 39 sudah benar. Kisah Qarun (kunci gudang yang berat dipikul orang-orang kuat, nasihat kaumnya agar tidak membanggakan diri, lalu jawabannya) sesuai dengan QS. Al-Qashash: 76–78. Tidak ada hadits, tidak ada visualisasi nabi, dan tidak ada transliterasi di narasi.",
+      "Saran kecil (opsional), beat feeling kedua: kalimat 'Kita tidak punya daya dan kekuatan apa pun, kecuali dengan pertolongan Allah' adalah makna 'laa quwwata illaa billaah'. Supaya rapi, isi `source` beat ini dengan 'QS. Al-Kahf: 39'. Bisa juga dengan QS. An-Nahl: 53, yang sudah dipakai di carousel. Dengan begitu, klaim akidahnya tetap punya landasan yang tampil di layar.",
+      "Saran kecil (opsional), beat story: `source` cukup ditulis 'QS. Al-Qashash: 76, Tafsir Ibnu Katsir'. Nasihat 'jangan terlalu bangga' dan kisah kuncinya ada di ayat 76.",
+      "Hook kuat. Kalimat pertama 9 kata dan menyentuh bisikan hati penonton. Kalimat kedua, 'Ada orang kaya yang dulu bilang begitu', memberi alasan untuk terus menonton. Seluruh hook masih di bawah 16 kata.",
+      "Validasinya lembut ('Wajar, kita sudah berusaha keras') dan tidak menghakimi. Ini penting untuk tema sombong.",
+      "Kalimat yang layak di-screenshot: 'Bahkan upayamu pun, Allah yang mampukan.' Cocok juga dijadikan judul slide.",
+      "Ajakan penutupnya sudah sesuai pedoman: mengajak kembali kepada Allah dan tidak meminta simpan, kirim, like, atau follow. Tidak ada pemakaian 'Dia' untuk Allah di narasi, slide, maupun caption.",
+      "Suara female cocok dengan gaya renungan yang lembut. Carousel lengkap dan alurnya runtut, dari cover sampai ajakan."
+    ]
+  },
+  "captions": {
+    "instagram": {
+      "caption": "Kadang kalimat itu tidak pernah terucap, tapi diam-diam tinggal di hati: \"Ini semua karena aku.\"\n\nKalau kamu sedang mencari cara menghilangkan sifat sombong, mulailah dari sini. Wajar kok, kamu memang sudah berusaha keras. Tapi justru di situ sombong sering masuk tanpa permisi.\n\nQarun punya harta yang kunci gudangnya saja berat dipikul orang-orang kuat. Saat dinasihati, ia menjawab, \"Aku mendapatkan semua ini karena ilmu yang ada padaku.\" (QS. Al-Qashash: 78). Padahal pikiran, tenaga, bahkan napas kita, semuanya titipan Allah.\n\nLangkah kecil hari ini: setiap kali berhasil, bisikkan \"Maa syaa Allah, laa quwwata illaa billaah\" (QS. Al-Kahf: 39). 🤍\n\nKapan terakhir kali kamu merasa, \"ini hasil kerjaku sendiri\"?",
+      "hashtags": [
+        "sombong",
+        "kisahqarun",
+        "rendahhati",
+        "renunganislam",
+        "muslimah"
+      ]
+    },
+    "tiktok": {
+      "caption": "Cara menghilangkan sifat sombong: belajar dari Qarun yang bilang \"ini semua karena ilmuku\" (QS. Al-Qashash: 78). Pernah nggak, kamu diam-diam merasa begitu juga?",
+      "hashtags": [
+        "sombong",
+        "kisahqarun",
+        "rendahhati",
+        "pengingatdiri"
+      ]
+    },
+    "youtube": {
+      "caption": "Cara menghilangkan sifat sombong dimulai dari menyadari bahwa semua yang kita punya adalah titipan Allah. Kisah Qarun mengingatkan kita: merasa sukses karena usaha sendiri bisa menjadi pintu sombong karena harta. Langkah kecilnya, setiap kali berhasil, ucapkan \"Maa syaa Allah, laa quwwata illaa billaah\".\n\nSumber: QS. Al-Qashash: 76–78 (Tafsir Ibnu Katsir), QS. Al-Kahf: 39",
+      "hashtags": [
+        "sombong",
+        "kisahqarun",
+        "rendahhati"
+      ],
+      "title": "Cara menghilangkan sifat sombong: belajar dari Qarun"
+    },
+    "facebook": {
+      "caption": "Kita semua pernah lelah berjuang. Lalu saat berhasil, ada bisikan halus di hati: \"Kalau bukan karena aku, mereka bisa apa?\" Di sinilah kita perlu belajar cara menghilangkan sifat sombong, sebelum bisikan itu menetap.\n\nDulu ada Qarun. Hartanya begitu banyak, kunci gudangnya saja berat dipikul orang-orang kuat. Saat kaumnya menasihati agar tidak membanggakan diri, ia menjawab, \"Aku mendapatkan semua ini karena ilmu yang ada padaku.\" (QS. Al-Qashash: 78). Ia lupa, kecerdasan dan tenaganya pun titipan Allah.\n\nSemoga Allah menjaga hati kita agar selalu mengembalikan setiap keberhasilan kepada Allah. Maa syaa Allah, laa quwwata illaa billaah (QS. Al-Kahf: 39). Aamiin? 🤲",
+      "hashtags": [
+        "kisahqarun",
+        "sombong",
+        "muhasabahdiri"
+      ]
+    }
+  },
+  "carouselCaptions": {
+    "instagram": {
+      "caption": "3 pelajaran dari kisah Qarun tentang cara menghilangkan sifat sombong, pelan-pelan di tiap slide.\n\nSombong tidak selalu terlihat dari gaya bicara. Kadang ia bersembunyi di pikiran \"mereka saja yang kurang usaha\". Di slide 5 ada satu ayat yang bisa kamu ingat tiap kali merasa hebat: nikmat apa pun yang ada padamu, itu dari Allah (QS. An-Nahl: 53). Geser sampai akhir, ada kalimat pendek yang bisa kamu bisikkan hari ini 🌿\n\nKamu paling sering merasa \"ini karena aku\" saat apa: di pekerjaan, di rumah, atau di pertemanan?",
+      "hashtags": [
+        "sombong",
+        "kisahqarun",
+        "rendahhati",
+        "muhasabahdiri",
+        "muslimah"
+      ]
+    },
+    "facebook": {
+      "caption": "Catatan kecil hari ini, tentang cara menghilangkan sifat sombong yang sering datang diam-diam.\n\nKita sudah bekerja keras, berkorban, menanggung banyak hal. Wajar kalau ingin dihargai. Tapi Qarun pernah berkata, \"Aku mendapatkan semua ini karena ilmu yang ada padaku\" (QS. Al-Qashash: 78), dan ia lupa dari mana semua itu berasal. Padahal Allah mengingatkan, nikmat apa pun yang ada pada kita, itu dari Allah (QS. An-Nahl: 53).\n\nYa Allah, jadikan kami hamba yang setiap berhasil ingat kepada-Mu, dan jauhkan hati kami dari merasa paling berjasa. Aamiin 🤲",
+      "hashtags": [
+        "sombong",
+        "kisahqarun",
+        "renunganislam"
+      ]
+    },
+    "tiktok": {
+      "caption": "Geser pelan-pelan, slide terakhir untuk hatimu. Kamu pernah diam-diam merasa \"kalau bukan karena aku, mereka bisa apa?\"",
+      "hashtags": [
+        "sombong",
+        "kisahqarun",
+        "rendahhati",
+        "pengingatdiri"
+      ],
+      "title": "Cara menghilangkan sifat sombong, dari kisah Qarun"
+    },
+    "threads": {
+      "caption": "Jujur, kadang setelah capek berjuang, hati suka berbisik \"ini semua karena aku\". Ternyata itu kalimat Qarun (QS. Al-Qashash: 78), dan aku jadi mikir soal cara menghilangkan sifat sombong yang nggak kelihatan ini. Kamu biasanya ngingetin diri sendiri pakai cara apa?",
+      "hashtags": [
+        "sombong"
+      ]
+    },
+    "youtube": {
+      "caption": "Assalamu'alaikum, teman-teman 🤍 Kali ini kita belajar cara menghilangkan sifat sombong dari kisah Qarun, yang merasa hartanya semata hasil ilmunya sendiri (QS. Al-Qashash: 76–78). Di slide berikutnya ada pengingat bahwa nikmat apa pun yang ada pada kita itu dari Allah (QS. An-Nahl: 53), plus satu kalimat dari QS. Al-Kahf: 39 untuk diucapkan setiap kali berhasil. Kamu sedang di fase yang mana: lagi berjuang, atau lagi menikmati hasil?",
+      "hashtags": [
+        "sombong",
+        "kisahqarun",
+        "rendahhati"
+      ]
+    }
+  },
+  "audio": [
+    "suara-1-mxvl515a.wav",
+    "suara-2-mxvl5p0s.wav",
+    "suara-3-mxvl6o3y.wav",
+    "suara-4-mxvl7u97.wav",
+    "suara-5-mxvl8l33.wav",
+    "suara-6-mxvl93iv.wav",
+    "suara-7-mxvl9at1.wav"
+  ],
+  "audioSeconds": [
+    8.330958333333333,
+    9.490958333333333,
+    14.170958333333333,
+    4.6109583333333335,
+    14.490958333333333,
+    10.850958333333333,
+    6.5709583333333335
+  ],
+  "voiceModel": "gemini-2.5-flash-preview-tts",
+  "animationKey": "db80ddce",
+  "files": {
+    "reel": "reel.mp4",
+    "slides": [
+      "slide-01.jpg",
+      "slide-02.jpg",
+      "slide-03.jpg",
+      "slide-04.jpg",
+      "slide-05.jpg",
+      "slide-06.jpg",
+      "slide-07.jpg"
+    ],
+    "carouselZip": "carousel.zip"
+  },
+  "scheduledFor": "2026-12-23T05:00",
+  "posted": {
+    "youtube": {
+      "at": "2026-12-20T10:04:13.542Z",
+      "url": "https://www.youtube.com/shorts/v15i36yJSfE"
+    }
+  },
+  "drive": {
+    "folderId": "1hXqZoGbsMuI29ClBKakOIpsoWsy4JNly",
+    "url": "https://drive.google.com/drive/folders/1hXqZoGbsMuI29ClBKakOIpsoWsy4JNly",
+    "uploadedAt": "2026-12-20T10:51:41.797Z",
+    "files": {
+      "reel.mp4": "1-KtiHT2KNm5OiT0GhN4wXrbgUUnTWbBj",
+      "slide-01.jpg": "1aD1nrmV6j2XZIha_YLOfs-GG-DukB2yq",
+      "slide-02.jpg": "13j1zrXAUfO30GM1ksuftBI4TDr6nrP-z",
+      "slide-03.jpg": "14u7Rv45Fu4Dg9yVaUT0POCbug5Y8ofjW",
+      "slide-04.jpg": "1RC_vqhE-_7lD7Iok-Ym_kQIMxyJc1c2G",
+      "slide-05.jpg": "1y0qnpD7AZENZKV_RJherVNEl3u5kx9yd",
+      "slide-06.jpg": "1chKOh3a51w8d087lzq3laWS5fpSL05kS",
+      "slide-07.jpg": "1nAXpLenDckNgY3DMl34myg1yZBvYF_H5",
+      "caption.txt": "159LDLP3p3ovcn3ekG1GzqN9ClNlUgmQo"
+    }
+  },
+  "calendar": {
+    "events": {
+      "reel": "14lnugpclu6q3ct47bb6pl44h8",
+      "reel-tiktok": "m7pmdhsmntr2n128qn1s6nv76c",
+      "carousel": "2ha95nmm2p3pvf4t073s8dub88"
+    },
+    "syncedAt": "2026-12-21T12:45:44.835Z"
+  },
+  "postingPlan": "morning",
+  "reelSlot": {
+    "date": "2026-12-23",
+    "plan": "evening"
+  },
+  "carouselAt": "2026-12-26T12:00"
+}

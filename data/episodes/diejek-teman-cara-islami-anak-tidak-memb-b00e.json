@@ -1,7 +1,7 @@
 {
   "id": "diejek-teman-cara-islami-anak-tidak-memb-b00e",
   "created": "2026-11-16T13:57:07.225Z",
-  "modified": "2026-11-16T14:00:13.772Z",
+  "modified": "2026-12-21T06:25:45.029Z",
   "status": "scheduled",
   "idea": {
     "title": "Diejek Teman? Cara Islami Anak Tidak Membalas",
@@ -297,5 +297,36 @@
     "kind": "reel",
     "publishTime": "2026-11-17T11:30:00.000Z",
     "pageId": "1383005048238430"
+  },
+  "retention": {
+    "measuredAt": "2026-12-21T06:25:21.942Z",
+    "videoId": "S65nuZ6M06o",
+    "videoSeconds": 54,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 1.5,
+        "end": 14.2,
+        "audienceStart": 1.1,
+        "audienceEnd": 0.8,
+        "leftShare": 0.2727272727272727
+      },
+      {
+        "scene": 2,
+        "start": 14.2,
+        "end": 25.866666666666667,
+        "audienceStart": 0.8,
+        "audienceEnd": 0.6,
+        "leftShare": 0.2500000000000001
+      },
+      {
+        "scene": 3,
+        "start": 25.866666666666667,
+        "end": 51.46666666666667,
+        "audienceStart": 0.6,
+        "audienceEnd": 0.3,
+        "leftShare": 0.5
+      }
+    ]
   }
 }

@@ -1,0 +1,361 @@
+{
+  "id": "journey-hafalan-al-quran-s14f",
+  "status": "ready",
+  "created": "2026-12-21T10:55:16.911Z",
+  "updated": "2026-12-21T15:30:10.070Z",
+  "idea": {
+    "theme": "hafalan al quran",
+    "feeling": "pernah ga sih kamu mikir ? alquran itu pedoman hidup muslim. tapi al quran yg…",
+    "angle": "",
+    "evidence": "",
+    "ownerNotes": "pernah ga sih kamu mikir ? alquran itu pedoman hidup muslim. tapi al quran yg cuma 1 buku aja, kamu tidak hafal, jangankan hafal, uda pernah baca dan pahami seluruhnya aja dari awal sampai akhir ? padahal 12 tahun pendidikan wajib dan kuliah 4-10 tahun pun kamu lalui, ratusan lagu kamu hafal, novel novel tebal kamu khatam"
+  },
+  "log": [
+    {
+      "time": "2026-12-21T10:55:16.911Z",
+      "by": "pemilik",
+      "message": "Ide: pernah ga sih kamu mikir ? alquran itu pedoman hidup muslim. tapi al quran yg…"
+    },
+    {
+      "time": "2026-12-21T10:55:16.912Z",
+      "by": "pemilik",
+      "message": "Ide dari pemilik; langsung ditulis"
+    },
+    {
+      "time": "2026-12-21T10:55:17.897Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-21T10:56:30.441Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-21T10:59:56.695Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui; mengisi suara AI"
+    },
+    {
+      "time": "2026-12-21T11:00:22.322Z",
+      "by": "journey-caption",
+      "message": "Caption ditulis: 9 dari 9 (kata kunci: cara mulai rutin baca al quran)"
+    },
+    {
+      "time": "2026-12-21T11:00:22.324Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-21T11:02:22.277Z",
+      "by": "pengisi-suara",
+      "message": "6 beat sudah bersuara"
+    },
+    {
+      "time": "2026-12-21T11:02:22.278Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-21T11:05:18.126Z",
+      "by": "animator",
+      "message": "Animasi doodle 6 adegan ditulis (percobaan ke-1)"
+    },
+    {
+      "time": "2026-12-21T11:05:38.909Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-21T15:29:28.066Z",
+      "by": "pemilik",
+      "message": "Disetujui; tayang di YouTube 2026-12-23 18:00; reels sosmed 2026-12-24 pagi; carousel 2026-12-26 21:30. Diposting manual sesuai jadwal lalu dicentang"
+    },
+    {
+      "time": "2026-12-21T15:29:41.410Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-23T11:00:00.000Z: https://www.youtube.com/shorts/bXqIYfxDiXw"
+    },
+    {
+      "time": "2026-12-21T15:30:07.690Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (9 file)"
+    },
+    {
+      "time": "2026-12-21T15:30:10.070Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
+    }
+  ],
+  "script": {
+    "title": "Ratusan lagu hafal, tapi Al-Qur'an belum pernah khatam (QS. Al-Qamar: 17 & HR. Muslim 798)",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Ratusan lagu hafal, tapi Al-Qur'an belum pernah khatam? Ini untukmu.",
+        "onScreen": "Ratusan lagu hafal, Al-Qur'an belum pernah khatam?"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Sekolah dua belas tahun, kuliah bertahun-tahun, novel tebal pun selesai dibaca. Tapi Al-Qur'an, pedoman hidup kita, belum pernah dibaca dan dipahami sampai akhir. Kalau ini terasa menampar, tidak apa-apa. Rasa malu itu, tanda hatimu masih peduli.",
+        "onScreen": "Bukan Al-Qur'an yang sulit. Kita yang belum memberinya waktu."
+      },
+      {
+        "kind": "verse",
+        "narration": "Padahal, Allah sudah menjanjikan kemudahan. Sungguh, Allah telah memudahkan Al-Qur'an untuk diingat dan dipelajari. Maka, adakah yang mau mengambil pelajaran?",
+        "onScreen": "Allah telah memudahkan Al-Qur'an untuk diingat",
+        "arabic": "وَلَقَدْ يَسَّرْنَا الْقُرْآنَ لِلذِّكْرِ فَهَلْ مِنْ مُدَّكِرٍ",
+        "source": "QS. Al-Qamar: 17"
+      },
+      {
+        "kind": "verse",
+        "narration": "Dan kalau bacaanmu masih terbata-bata, terasa berat, Rasulullah bilang, kamu dapat dua pahala. Pahala membacanya, dan pahala atas susah payahmu.",
+        "onScreen": "Masih terbata-bata? Kamu dapat dua pahala.",
+        "arabic": "الْمَاهِرُ بِالْقُرْآنِ مَعَ السَّفَرَةِ الْكِرَامِ الْبَرَرَةِ، وَالَّذِي يَقْرَأُ الْقُرْآنَ وَيَتَتَعْتَعُ فِيهِ وَهُوَ عَلَيْهِ شَاقٌّ لَهُ أَجْرَانِ",
+        "source": "HR. Muslim no. 798"
+      },
+      {
+        "kind": "step",
+        "narration": "Mulai hari ini, cukup satu ayat. Baca, lalu baca artinya pelan-pelan. Satu ayat sehari, lebih baik daripada menunggu waktu yang sempurna.",
+        "onScreen": "Hari ini: satu ayat, plus artinya. Itu cukup."
+      },
+      {
+        "kind": "cta",
+        "narration": "Yuk, kita kembali mendekat kepada Allah, lewat Al-Qur'an, satu ayat demi satu ayat.",
+        "onScreen": "Kembali kepada Allah, satu ayat demi satu ayat."
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Dan sungguh, telah Kami mudahkan Al-Qur'an untuk peringatan, maka adakah orang yang mau mengambil pelajaran? (Ibnu Katsir menjelaskan: Allah memudahkan lafaz dan maknanya bagi siapa saja yang menghendakinya.)",
+        "source": "QS. Al-Qamar: 17; Tafsir Ibnu Katsir"
+      },
+      {
+        "text": "Orang yang mahir membaca Al-Qur'an bersama para malaikat yang mulia lagi taat. Dan orang yang membaca Al-Qur'an dengan terbata-bata dan merasa kesulitan, baginya dua pahala.",
+        "source": "HR. Muslim no. 798 (juga HR. Bukhari no. 4937 dengan lafaz yang mirip)"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Ratusan lagu hafal…",
+        "body": "…tapi Al-Qur'an, pedoman hidup kita, belum pernah khatam?"
+      },
+      {
+        "kind": "body",
+        "title": "Pernah kepikiran?",
+        "body": "Sekolah 12 tahun, kuliah bertahun-tahun, novel tebal pun selesai. Tapi satu kitab pedoman hidup belum pernah kita baca dan pahami sampai akhir. Kalau terasa menampar, tidak apa-apa. Rasa malu itu tanda hatimu masih peduli."
+      },
+      {
+        "kind": "body",
+        "body": "Bukan Al-Qur'an yang sulit. Kita yang belum memberinya waktu."
+      },
+      {
+        "kind": "verse",
+        "title": "Allah sudah memudahkannya",
+        "body": "\"Dan sungguh, telah Kami mudahkan Al-Qur'an untuk peringatan, maka adakah orang yang mau mengambil pelajaran?\"",
+        "arabic": "وَلَقَدْ يَسَّرْنَا الْقُرْآنَ لِلذِّكْرِ فَهَلْ مِنْ مُدَّكِرٍ",
+        "source": "QS. Al-Qamar: 17"
+      },
+      {
+        "kind": "verse",
+        "title": "Masih terbata-bata?",
+        "body": "\"Orang yang membaca Al-Qur'an dengan terbata-bata dan merasa kesulitan, baginya dua pahala.\"",
+        "arabic": "وَالَّذِي يَقْرَأُ الْقُرْآنَ وَيَتَتَعْتَعُ فِيهِ وَهُوَ عَلَيْهِ شَاقٌّ لَهُ أَجْرَانِ",
+        "source": "HR. Muslim no. 798"
+      },
+      {
+        "kind": "body",
+        "title": "Langkah kecil hari ini",
+        "body": "Cukup satu ayat. Baca, lalu baca artinya pelan-pelan. Satu ayat sehari lebih baik daripada menunggu waktu yang sempurna."
+      },
+      {
+        "kind": "cta",
+        "body": "Yuk, kita kembali mendekat kepada Allah, lewat Al-Qur'an, satu ayat demi satu ayat."
+      }
+    ],
+    "caption": "Ratusan lagu kita hafal. Novel tebal kita selesaikan dalam semalam. Sekolah dan kuliah bertahun-tahun kita jalani. Tapi Al-Qur'an, satu kitab yang jadi pedoman hidup kita, belum pernah kita baca dan pahami sampai akhir.\n\nKalau ini terasa menampar, tidak apa-apa. Rasa malu itu tanda hatimu masih peduli. Dan kabar baiknya, Allah sendiri yang memudahkan Al-Qur'an untuk diingat dan dipelajari (QS. Al-Qamar: 17).\n\nKalau bacaanmu masih terbata-bata dan terasa berat, Rasulullah ﷺ bersabda bahwa kamu mendapat dua pahala (HR. Muslim no. 798). Jadi tidak ada kata terlambat untuk mulai.\n\nMulai hari ini, cukup satu ayat beserta artinya. Semoga Allah melembutkan hati kita dan memudahkan langkah kita untuk kembali dekat dengan Al-Qur'an. Mari bersandar kepada Allah dan memohon kemudahan dari-Nya.",
+    "hashtags": [
+      "alquran",
+      "ngajialquran",
+      "hafalanalquran",
+      "tadabburquran",
+      "khatamquran",
+      "renunganislami",
+      "pengingatdiri",
+      "hijrah",
+      "muslimah",
+      "nasihatislami",
+      "quranjourney",
+      "belajarngaji",
+      "satuayatsehari",
+      "dakwahislam"
+    ],
+    "shortTitle": "Ratusan Lagu Hafal, Al-Qur'an Belum Khatam? Renungan QS. Al-Qamar 17",
+    "voice": "female"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "Syariat: QS. Al-Qamar: 17 (teks Arab, makna, dan ringkasan Tafsir Ibnu Katsir) sesuai. HR. Muslim no. 798 shahih, teks Arab sesuai, dan rujukan HR. Bukhari no. 4937 dengan lafaz mirip benar. Penjelasan dua pahala (pahala membaca + pahala susah payahnya) sesuai penjelasan para pensyarah hadits. Tidak ada huruf Arab di narasi, tidak ada visualisasi, tidak ada khilafiyah.",
+      "Caption, kalimat terakhir: 'memohon kemudahan dari-Nya' melanggar aturan selalu menyebut 'Allah'. Ganti menjadi 'memohon kemudahan dari Allah'.",
+      "Beat verse pertama: 'Allah sudah menjanjikan kemudahan' kurang setia pada lafaz ayat, karena ayatnya menyatakan Allah TELAH memudahkan, bukan menjanjikan. Ganti menjadi 'Padahal, Allah sudah memudahkannya.'",
+      "Caption, kalimat kedua: 'Novel tebal kita selesaikan dalam semalam' terlalu melebih-lebihkan. Cukup 'Novel tebal kita selesaikan.'",
+      "Opsional, hook: 'Ini untukmu' agak umum. Bisa diganti dengan alasan yang lebih kuat untuk terus menonton, misalnya 'Ada kabar baik untukmu.'",
+      "Opsional, beat feeling: tambahkan satu kalimat bahwa banyak orang baik pun pernah berada di titik ini, supaya validasinya tidak hanya terasa seperti teguran.",
+      "Kekuatan: kalimat 'Rasa malu itu tanda hatimu masih peduli' dan 'Bukan Al-Qur'an yang sulit. Kita yang belum memberinya waktu.' layak di-screenshot. Langkah kecilnya (satu ayat sehari plus artinya) konkret. Ajakan penutup lembut tanpa meminta simpan/kirim/like/follow. Durasi sekitar 85 detik, aman di bawah 90 detik."
+    ]
+  },
+  "captions": {
+    "instagram": {
+      "caption": "Lirik lagu hafal di luar kepala, tapi kapan terakhir kamu buka Al-Qur'an sampai paham artinya?\n\nKalau kamu sedang cari cara mulai rutin baca Al-Qur'an, tapi malu karena belum pernah khatam, kamu tidak sendirian. Rasa malu itu justru tanda hatimu masih peduli.\n\nAllah sendiri yang bilang, Al-Qur'an sudah dimudahkan untuk diingat dan dipelajari (QS. Al-Qamar: 17). Dan kalau bacaanmu masih terbata-bata, Rasulullah ﷺ bilang kamu dapat dua pahala (HR. Muslim no. 798).\n\nLangkah kecilnya: satu ayat hari ini. Baca, lalu baca artinya pelan-pelan. 🌿\n\nKamu biasanya paling sempat buka Al-Qur'an jam berapa? Pagi, siang, atau sebelum tidur?",
+      "hashtags": [
+        "pengingatdiri",
+        "muslimah",
+        "bacaalquran",
+        "khatamalquran",
+        "belajarngaji"
+      ]
+    },
+    "tiktok": {
+      "caption": "Cara mulai rutin baca Al-Qur'an kalau belum pernah khatam: cukup satu ayat sehari, plus artinya. Terbata-bata pun tetap dapat dua pahala. Kamu sekarang lagi di surat apa? 🤍",
+      "hashtags": [
+        "muhasabahdiri",
+        "bacaalquran",
+        "khatamalquran",
+        "belajarngaji"
+      ]
+    },
+    "youtube": {
+      "caption": "Cara mulai rutin baca Al-Qur'an saat kamu malu belum pernah khatam dan bacaan masih terbata-bata. Allah sudah memudahkan Al-Qur'an, dan susah payahmu membacanya dibalas dua pahala. Langkah kecilnya: satu ayat sehari, baca artinya pelan-pelan.\n\nSumber: QS. Al-Qamar: 17; HR. Muslim no. 798",
+      "hashtags": [
+        "bacaalquran",
+        "khatamalquran",
+        "belajarngaji"
+      ],
+      "title": "Belum pernah khatam Al-Qur'an? Mulai dari satu ayat"
+    },
+    "facebook": {
+      "caption": "Dua belas tahun sekolah kita jalani. Novel tebal kita habiskan. Lagu-lagu lama masih hafal liriknya. Tapi Al-Qur'an, pedoman hidup kita, belum pernah kita baca dan pahami sampai akhir.\n\nKalau kamu sedang mencari cara mulai rutin baca Al-Qur'an, kabar baiknya Allah sudah memudahkannya (QS. Al-Qamar: 17). Bacaan yang masih terbata-bata pun tidak sia-sia. Rasulullah ﷺ bilang, ada dua pahala untuk itu (HR. Muslim no. 798).\n\nMulai hari ini, cukup satu ayat beserta artinya. Semoga Allah melembutkan hati kita dan memudahkan langkah kita kembali dekat dengan Al-Qur'an. Aamiin 🤲",
+      "hashtags": [
+        "bacaalquran",
+        "khatamalquran",
+        "pengingatdiri"
+      ]
+    }
+  },
+  "carouselCaptions": {
+    "instagram": {
+      "caption": "Cara mulai rutin baca Al-Qur'an, untuk kamu yang belum pernah khatam: 2 kabar baik dan 1 langkah kecil di slide ini.\n\nKadang yang bikin berat bukan bacaannya, tapi rasa \"sudah terlambat\". Padahal Allah sudah memudahkan Al-Qur'an (QS. Al-Qamar: 17), dan bacaan yang terbata-bata justru dapat dua pahala (HR. Muslim no. 798). Geser pelan-pelan, slide terakhir untukmu. 🌿\n\nJujur, apa yang paling bikin kamu menunda buka Al-Qur'an selama ini?",
+      "hashtags": [
+        "muhasabahdiri",
+        "muslimah",
+        "bacaalquran",
+        "khatamalquran",
+        "satuayatsehari"
+      ]
+    },
+    "facebook": {
+      "caption": "Catatan kecil hari ini, untuk saya dan kamu.\n\nKita sanggup menamatkan sekolah, kuliah, bahkan novel tebal. Tapi Al-Qur'an belum pernah kita baca dan pahami sampai akhir. Kalau kamu ingin tahu cara mulai rutin baca Al-Qur'an, mungkin jawabannya sederhana: bukan Al-Qur'an yang sulit, kita yang belum memberinya waktu.\n\nAllah sudah memudahkannya (QS. Al-Qamar: 17). Yang masih terbata-bata pun dapat dua pahala (HR. Muslim no. 798). Semoga Allah memudahkan kita membaca satu ayat demi satu ayat, sampai khatam dan paham. Aamiin 🤲",
+      "hashtags": [
+        "bacaalquran",
+        "khatamalquran",
+        "muhasabahdiri"
+      ]
+    },
+    "tiktok": {
+      "caption": "Geser sampai akhir, ada langkah kecil yang bisa kamu mulai malam ini. Kamu tim baca pagi atau sebelum tidur? 🌙",
+      "hashtags": [
+        "pengingatdiri",
+        "bacaalquran",
+        "khatamalquran",
+        "satuayatsehari"
+      ],
+      "title": "Cara mulai rutin baca Al-Qur'an walau belum khatam"
+    },
+    "threads": {
+      "caption": "Aku baru sadar: lirik lagu bisa hafal ratusan, tapi Al-Qur'an belum pernah khatam sambil paham artinya. Katanya bacaan yang masih terbata-bata justru dapat dua pahala (HR. Muslim no. 798). Kalian mulai rutin baca Al-Qur'an dari mana dulu?",
+      "hashtags": [
+        "bacaalquran"
+      ]
+    },
+    "youtube": {
+      "caption": "Assalamu'alaikum, teman-teman 🤍 Slide kali ini untuk kamu yang ingin mulai rutin baca Al-Qur'an, tapi malu karena belum pernah khatam. Allah sudah memudahkan Al-Qur'an (QS. Al-Qamar: 17), dan yang membaca dengan terbata-bata dapat dua pahala (HR. Muslim no. 798). Hari ini kamu baca ayat apa? Ceritakan di komentar, yuk.",
+      "hashtags": [
+        "bacaalquran",
+        "khatamalquran",
+        "satuayatsehari"
+      ]
+    }
+  },
+  "audio": [
+    "suara-1-mxx5ypsu.wav",
+    "suara-2-mxx5yzou.wav",
+    "suara-3-mxx5z53c.wav",
+    "suara-4-mxx5zbkx.wav",
+    "suara-5-mxx5zhxy.wav",
+    "suara-6-mxx615c3.wav"
+  ],
+  "audioSeconds": [
+    6.050958333333333,
+    21.810958333333332,
+    12.610958333333333,
+    12.010958333333333,
+    11.370958333333334,
+    6.6109583333333335
+  ],
+  "voiceModel": "gemini-2.5-flash-preview-tts",
+  "animationKey": "47924bd0",
+  "files": {
+    "reel": "reel.mp4",
+    "slides": [
+      "slide-01.jpg",
+      "slide-02.jpg",
+      "slide-03.jpg",
+      "slide-04.jpg",
+      "slide-05.jpg",
+      "slide-06.jpg",
+      "slide-07.jpg"
+    ],
+    "carouselZip": "carousel.zip"
+  },
+  "scheduledFor": "2026-12-23T18:00",
+  "reelSlot": {
+    "date": "2026-12-24",
+    "plan": "morning"
+  },
+  "carouselAt": "2026-12-26T21:30",
+  "posted": {
+    "youtube": {
+      "at": "2026-12-21T15:29:41.410Z",
+      "url": "https://www.youtube.com/shorts/bXqIYfxDiXw"
+    }
+  },
+  "drive": {
+    "folderId": "1ZvkWK9s1mot_i-_9gQL4Ew_0M-N3x7Fw",
+    "url": "https://drive.google.com/drive/folders/1ZvkWK9s1mot_i-_9gQL4Ew_0M-N3x7Fw",
+    "uploadedAt": "2026-12-21T15:30:07.689Z",
+    "files": {
+      "reel.mp4": "1BT-OLQ27ODLq9U85e6iHDYkr0TyZ4slm",
+      "slide-01.jpg": "1tGJ3VxW9g41a2p-7vp5xU_c2weah4vSB",
+      "slide-02.jpg": "1TozrBY1yBLpSIviqicJRx1Cp38ezYmNS",
+      "slide-03.jpg": "1ygqwavQRu-D7Sf0jZcU3DUbY3eltoGOg",
+      "slide-04.jpg": "1YNOEtY_urE4T6kV4TO4mc_b0zX4s88ea",
+      "slide-05.jpg": "1i-i301YEolO4oh43fS0p6GlHvP_2NfqP",
+      "slide-06.jpg": "1VKbWn5ZQ2_zv6vrOqipysozoBqN0A0lE",
+      "slide-07.jpg": "10oxl_lU_mhFkzkU_cAS6Q7SzAqstSuJd",
+      "caption.txt": "1K2397wgZpqSgu6ZXUWe_yZrltx1A_F1F"
+    }
+  },
+  "calendar": {
+    "events": {
+      "reel-facebook": "uie0f9feoqdal55gapml4ig8q8",
+      "reel": "kt4m9ibc1l8r5nfm5alru25gas",
+      "reel-tiktok": "r3s0fperl86pjdrcf6cl2ffrcg",
+      "carousel": "cpl49f9g7rav2e43a498ogl35c"
+    },
+    "syncedAt": "2026-12-21T15:30:10.070Z"
+  }
+}

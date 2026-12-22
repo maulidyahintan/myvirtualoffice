@@ -55,10 +55,10 @@ beforeEach(() => {
 describe('syncJourneyCalendar', () => {
   it('makes one event per moment of the day, at local time with a popup at the start', async () => {
     const { calendar, events } = fakeCalendar();
-    expect(await syncJourneyCalendar(ID, calendar)).toBe(2);
+    expect(await syncJourneyCalendar(ID, calendar)).toBe(4);
     const reel = [...events.values()].find((e) => e.summary?.startsWith('🎬'))!;
-    expect(reel).toMatchObject({ start: { dateTime: '2026-12-19T12:30:00', timeZone: 'Asia/Jakarta' }, reminders: { overrides: [{ method: 'popup', minutes: 0 }] } });
-    expect(Object.keys(shared.getJourneyPost(ID)!.calendar!.events)).toEqual(['reel', 'carousel']);
+    expect(reel).toMatchObject({ start: { dateTime: '2026-12-19T05:30:00', timeZone: 'Asia/Jakarta' }, reminders: { overrides: [{ method: 'popup', minutes: 0 }] } });
+    expect(Object.keys(shared.getJourneyPost(ID)!.calendar!.events)).toEqual(['reel-facebook', 'reel', 'reel-tiktok', 'carousel']);
   });
 
   it('keeps a moment posted everywhere as a done record without a reminder', async () => {
@@ -67,8 +67,8 @@ describe('syncJourneyCalendar', () => {
     shared.updateJourneyPost(ID, (p) => {
       p.carouselPosted = Object.fromEntries(shared.JOURNEY_CAROUSEL_PLATFORMS.map((platform) => [platform, { at: 'x' }]));
     });
-    expect(await syncJourneyCalendar(ID, calendar)).toBe(2);
-    expect(api.insert).toHaveBeenCalledTimes(2);
+    expect(await syncJourneyCalendar(ID, calendar)).toBe(4);
+    expect(api.insert).toHaveBeenCalledTimes(4);
     const carousel = events.get(shared.getJourneyPost(ID)!.calendar!.events.carousel)!;
     expect(carousel).toMatchObject({ summary: expect.stringMatching(/^✅/), reminders: { overrides: [] } });
   });
@@ -101,8 +101,8 @@ describe('syncJourneyCalendar', () => {
     await syncJourneyCalendar(ID, calendar);
     events.delete(shared.getJourneyPost(ID)!.calendar!.events.reel);
     await syncJourneyCalendar(ID, calendar);
-    expect(api.insert).toHaveBeenCalledTimes(3);
-    expect(events.size).toBe(2);
+    expect(api.insert).toHaveBeenCalledTimes(5);
+    expect(events.size).toBe(4);
   });
 
   it('asks to connect Google first', async () => {

@@ -19,6 +19,8 @@ export interface Staging {
   dried?: Character;
   /** Child whose shoulders Mother holds, standing close at her right. */
   heldByShoulders?: Character;
+  /** Child whose hands Mother lifts and checks, standing at her right. */
+  handsChecked?: Character;
   /** Child holding out a hand to shake, and the other child who takes it. */
   handshakeGiver?: Character;
   handshakePartner?: Character;
@@ -43,14 +45,16 @@ export function stageInteractions(scene: Pick<Scene, 'characters' | 'actions'>, 
   const free = children.filter((id) => id !== sitterOnBed && id !== carrier);
   const dried = actionOf('mother') === 'drying-face-with-towel' ? free.find((id) => id === 'mamas') ?? free[0] : undefined;
   const heldByShoulders = actionOf('mother') === 'holding-shoulders' ? free.find((id) => id === 'mamas') ?? free[0] : undefined;
+  const handsChecked = actionOf('mother') === 'checking-child-hands' ? free.find((id) => id === 'mamas') ?? free[0] : undefined;
   // shaking hands: the other free child, not busy with an action of its own, takes the offered hand
   const handshakeGiver = free.find((id) => actionOf(id) === 'shaking-hands');
-  const handshakePartner = handshakeGiver ? free.find((id) => id !== handshakeGiver && id !== dried && id !== heldByShoulders && actionOf(id) === undefined) : undefined;
+  const handshakePartner = handshakeGiver ? free.find((id) => id !== handshakeGiver && id !== dried && id !== heldByShoulders && id !== handsChecked && actionOf(id) === undefined) : undefined;
 
   return {
     sitterOnBed,
     dried,
     heldByShoulders,
+    handsChecked,
     carrier,
     carriedCat: carrier ? (mochiAction === 'licking' ? 'licking' : 'calm') : undefined,
     approachTarget,
@@ -58,6 +62,20 @@ export function stageInteractions(scene: Pick<Scene, 'characters' | 'actions'>, 
     handshakeGiver,
     handshakePartner,
   };
+}
+
+/**
+ * The action a character is drawn doing: a child shaking hands as the partner, a child whose hands Mother checks
+ * following her action with its arms, else its own action.
+ */
+export function actionShown(shakingHands: boolean, handsChecked: boolean, own: Action | undefined): Action | undefined {
+  if (handsChecked) return 'checking-child-hands';
+  return shakingHands ? 'shaking-hands' : own;
+}
+
+/** Whose action start a character keeps step with: Mother's when she checks its hands, else the given one. */
+export function actionLeader(leader: Character, handsChecked: boolean): Character {
+  return handsChecked ? 'mother' : leader;
 }
 
 /** Mochi leaves the row of standing characters when it is carried or walks up to someone. */

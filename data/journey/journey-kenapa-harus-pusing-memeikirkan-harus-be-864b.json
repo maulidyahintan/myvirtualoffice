@@ -1,8 +1,8 @@
 {
   "id": "journey-kenapa-harus-pusing-memeikirkan-harus-be-864b",
-  "status": "ready",
+  "status": "posted",
   "created": "2026-12-17T00:45:17.435Z",
-  "updated": "2026-12-19T11:03:58.829Z",
+  "updated": "2026-12-21T12:45:34.768Z",
   "idea": {
     "theme": "kenapa harus pusing memeikirkan harus berbuat apa? bagaimana besok ?",
     "feeling": "kita manusia bingung banget harus bagaimana agar bagaimana, besok gimana nanti bagaimana, semuanya pusing difikirin",
@@ -204,6 +204,21 @@
       "time": "2026-12-19T11:03:58.829Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-20T08:16:27.518Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-20T09:18:06.342Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-20T10:55:49.326Z",
+      "by": "spreadsheet",
+      "message": "Centang diperbarui dari Google Spreadsheet"
     }
   ],
   "script": {
@@ -476,11 +491,17 @@
       "reel": "8tgn3ikdg607fptb75u8mc1np4",
       "carousel": "7o4j5i4ul5br20cn7bct68sko8"
     },
-    "syncedAt": "2026-12-19T11:03:58.829Z"
+    "syncedAt": "2026-12-20T09:18:06.342Z"
   },
   "carouselPosted": {
     "instagram": {
       "at": "2026-12-19T00:43:02.243Z"
+    },
+    "tiktok": {
+      "at": "2026-12-20T10:55:49.326Z"
+    },
+    "youtube": {
+      "at": "2026-12-20T10:55:49.326Z"
     },
     "facebook": {
       "at": "2026-12-19T00:43:02.243Z"
@@ -489,5 +510,6 @@
       "at": "2026-12-19T00:43:02.243Z"
     }
   },
-  "note": "Reel & carousel dirender ulang; status tetap"
+  "note": "Reel & carousel dirender ulang; status tetap",
+  "postingPlan": "extra"
 }

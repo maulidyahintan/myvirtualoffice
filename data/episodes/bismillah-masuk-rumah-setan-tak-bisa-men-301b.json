@@ -1,7 +1,7 @@
 {
   "id": "bismillah-masuk-rumah-setan-tak-bisa-men-301b",
   "created": "2026-11-20T11:21:20.274Z",
-  "modified": "2026-12-16T04:47:13.766Z",
+  "modified": "2026-12-20T08:11:12.752Z",
   "status": "scheduled",
   "idea": {
     "title": "Bismillah Masuk Rumah, Setan Tak Bisa Menginap!",
@@ -371,7 +371,7 @@
     "pageId": "1383005048238430"
   },
   "retention": {
-    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "measuredAt": "2026-12-20T07:09:33.710Z",
     "videoId": "XOtMbGZ5nGU",
     "videoSeconds": 59,
     "scenes": [
@@ -379,33 +379,33 @@
         "scene": 1,
         "start": 1.5,
         "end": 11.366666666666667,
-        "audienceStart": 1.2305237288135593,
-        "audienceEnd": 0.5333,
-        "leftShare": 0.56660730101142
+        "audienceStart": 1.1920983050847458,
+        "audienceEnd": 0.5,
+        "leftShare": 0.5805715033170396
       },
       {
         "scene": 2,
         "start": 11.366666666666667,
         "end": 38.46666666666667,
-        "audienceStart": 0.5333,
-        "audienceEnd": 0.25351073446327693,
-        "leftShare": 0.5246376627352767
+        "audienceStart": 0.5,
+        "audienceEnd": 0.21122542372881362,
+        "leftShare": 0.5775491525423728
       },
       {
         "scene": 3,
         "start": 38.46666666666667,
         "end": 50.16666666666667,
-        "audienceStart": 0.25351073446327693,
-        "audienceEnd": 0.2667,
+        "audienceStart": 0.21122542372881362,
+        "audienceEnd": 0.22219999999999998,
         "leftShare": 0
       },
       {
         "scene": 4,
         "start": 50.166666666666664,
         "end": 55.96666666666666,
-        "audienceStart": 0.2667,
-        "audienceEnd": 0.2572790960451973,
-        "leftShare": 0.03532397433371848
+        "audienceStart": 0.22219999999999998,
+        "audienceEnd": 0.21436101694915216,
+        "leftShare": 0.03527895162397754
       }
     ]
   }

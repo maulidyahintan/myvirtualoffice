@@ -1,0 +1,16 @@
+{
+  "name": "jumping-on-bed",
+  "description": "Mamas berdiri di atas kasur, merentangkan kedua tangan ke arah jendela berbintang, menekuk lutut sambil berhitung, lalu melompat kecil ke atas dan mendarat lembut di kasur yang memantul pelan.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "pergi-jauh-hanya-dalam-satu-malam-mamas--2f98",
+      "scene": 3
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-21T07:18:18.893Z",
+  "updated": "2026-12-21T07:18:18.893Z"
+}

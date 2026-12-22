@@ -1,7 +1,7 @@
 {
   "id": "ada-kesulitan-allah-janjikan-kemudahan-d-f24b",
   "created": "2026-12-08T08:16:52.275Z",
-  "modified": "2026-12-16T04:46:16.683Z",
+  "modified": "2026-12-20T08:12:04.955Z",
   "status": "scheduled",
   "idea": {
     "title": "Ada Kesulitan? Allah Janjikan Kemudahan Dua Kali! Hafalan Al-Insyirah 5–6",
@@ -275,7 +275,7 @@
     "pageId": "1383005048238430"
   },
   "retention": {
-    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "measuredAt": "2026-12-20T07:09:33.710Z",
     "videoId": "u5q9JXJwqx8",
     "videoSeconds": 15,
     "scenes": [
@@ -283,17 +283,17 @@
         "scene": 1,
         "start": 0,
         "end": 6.3,
-        "audienceStart": 1.0476,
-        "audienceEnd": 0.4286,
-        "leftShare": 0.5908743795341733
+        "audienceStart": 1.3673,
+        "audienceEnd": 0.7959,
+        "leftShare": 0.41790389819352003
       },
       {
         "scene": 2,
         "start": 6.3,
         "end": 12.3,
-        "audienceStart": 0.4286,
-        "audienceEnd": 0.1429,
-        "leftShare": 0.6665888940737283
+        "audienceStart": 0.7959,
+        "audienceEnd": 0.48979999999999996,
+        "leftShare": 0.38459605478075143
       }
     ]
   }

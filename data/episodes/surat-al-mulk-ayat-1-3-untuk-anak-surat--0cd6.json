@@ -1,7 +1,7 @@
 {
   "id": "surat-al-mulk-ayat-1-3-untuk-anak-surat--0cd6",
   "created": "2026-12-07T05:55:53.297Z",
-  "modified": "2026-12-16T04:46:19.036Z",
+  "modified": "2026-12-20T08:12:01.648Z",
   "status": "scheduled",
   "idea": {
     "title": "Surat Al-Mulk Ayat 1–3 untuk Anak: Surat yang Membela Pembacanya",
@@ -360,7 +360,7 @@
     "pageId": "1383005048238430"
   },
   "retention": {
-    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "measuredAt": "2026-12-20T07:09:33.710Z",
     "videoId": "KBu1DU3NzZI",
     "videoSeconds": 80,
     "scenes": [
@@ -368,33 +368,33 @@
         "scene": 1,
         "start": 0,
         "end": 11.233333333333333,
-        "audienceStart": 1.0833,
-        "audienceEnd": 0.4167,
-        "leftShare": 0.6153420105234007
+        "audienceStart": 1.0541,
+        "audienceEnd": 0.4054,
+        "leftShare": 0.6154065079214497
       },
       {
         "scene": 2,
         "start": 11.233333333333333,
         "end": 26.233333333333334,
-        "audienceStart": 0.4167,
-        "audienceEnd": 0.3333,
-        "leftShare": 0.20014398848092163
+        "audienceStart": 0.4054,
+        "audienceEnd": 0.2432,
+        "leftShare": 0.4000986679822397
       },
       {
         "scene": 3,
         "start": 26.233333333333334,
         "end": 47.3,
-        "audienceStart": 0.3333,
-        "audienceEnd": 0.20829999999999999,
-        "leftShare": 0.37503750375037503
+        "audienceStart": 0.2432,
+        "audienceEnd": 0.1351,
+        "leftShare": 0.44449013157894735
       },
       {
         "scene": 4,
         "start": 47.3,
         "end": 77.66666666666666,
-        "audienceStart": 0.20829999999999999,
-        "audienceEnd": 0.16670000000000001,
-        "leftShare": 0.19971195391262586
+        "audienceStart": 0.1351,
+        "audienceEnd": 0.1081,
+        "leftShare": 0.19985196150999263
       }
     ]
   }

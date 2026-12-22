@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-21",
+  "takenAt": "2026-12-21T06:25:19.376Z",
+  "youtube": {
+    "subscribers": 296,
+    "watchHours365": 362.4,
+    "shortsViews90": 32350,
+    "recent": {
+      "subscribersNet": 154,
+      "watchHours": 260.1,
+      "shortsViews": 16482
+    },
+    "splitByContentType": true
+  },
+  "facebookError": "Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+}

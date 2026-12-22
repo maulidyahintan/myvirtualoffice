@@ -1,7 +1,7 @@
 {
   "id": "salam-masuk-rumah-mamas-lupa-apa-adab-an-fa84",
   "created": "2026-11-20T11:21:20.262Z",
-  "modified": "2026-12-16T04:47:12.765Z",
+  "modified": "2026-12-20T08:11:13.458Z",
   "status": "scheduled",
   "idea": {
     "title": "Salam Masuk Rumah: Mamas Lupa Apa? | Adab Anak Muslim",
@@ -341,7 +341,7 @@
     "pageId": "1383005048238430"
   },
   "retention": {
-    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "measuredAt": "2026-12-20T07:09:33.710Z",
     "videoId": "FePxauANXg8",
     "videoSeconds": 58,
     "scenes": [
@@ -350,23 +350,23 @@
         "start": 1.5,
         "end": 12.566666666666666,
         "audienceStart": 1,
-        "audienceEnd": 0.07690000000000001,
-        "leftShare": 0.9231
+        "audienceEnd": 0.07139999999999999,
+        "leftShare": 0.9286
       },
       {
         "scene": 2,
         "start": 12.566666666666666,
         "end": 43.16666666666667,
-        "audienceStart": 0.07690000000000001,
-        "audienceEnd": 0.07690000000000001,
+        "audienceStart": 0.07139999999999999,
+        "audienceEnd": 0.07139999999999999,
         "leftShare": 0
       },
       {
         "scene": 3,
         "start": 43.166666666666664,
         "end": 55.86666666666666,
-        "audienceStart": 0.07690000000000001,
-        "audienceEnd": 0.07690000000000001,
+        "audienceStart": 0.07139999999999999,
+        "audienceEnd": 0.07139999999999999,
         "leftShare": 0
       }
     ]
