@@ -1,7 +1,7 @@
 {
   "id": "surat-al-kautsar-untuk-anak-hadiah-sunga-c217",
   "created": "2026-12-03T10:42:17.412Z",
-  "modified": "2026-12-16T04:46:49.443Z",
+  "modified": "2026-12-20T08:11:38.033Z",
   "status": "scheduled",
   "idea": {
     "title": "Surat Al-Kautsar untuk Anak: Hadiah Sungai dari Allah",
@@ -316,7 +316,7 @@
     "pageId": "1383005048238430"
   },
   "retention": {
-    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "measuredAt": "2026-12-20T07:09:33.710Z",
     "videoId": "FuOwWdnLpF8",
     "videoSeconds": 56,
     "scenes": [
@@ -325,15 +325,15 @@
         "start": 1.5,
         "end": 25.233333333333334,
         "audienceStart": 1,
-        "audienceEnd": 0.2,
-        "leftShare": 0.8
+        "audienceEnd": 0.0909,
+        "leftShare": 0.9091
       },
       {
         "scene": 2,
         "start": 25.233333333333334,
         "end": 53.13333333333333,
-        "audienceStart": 0.2,
-        "audienceEnd": 0.2,
+        "audienceStart": 0.0909,
+        "audienceEnd": 0.0909,
         "leftShare": 0
       }
     ]

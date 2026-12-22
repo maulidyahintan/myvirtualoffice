@@ -1,7 +1,7 @@
 {
   "id": "menara-balok-roboh-gara-gara-mochi-mamas-27db",
   "created": "2026-12-16T04:52:29.397Z",
-  "modified": "2026-12-19T09:22:48.060Z",
+  "modified": "2026-12-19T12:38:49.643Z",
   "status": "scheduled",
   "idea": {
     "title": "Menara Balok Roboh Gara-Gara Mochi! Mamas Bilang \"Qaddarallah\"",
@@ -142,6 +142,11 @@
       "time": "2026-12-19T09:22:48.060Z",
       "by": "channel-manager",
       "message": "Gagal mengirim ke Facebook: Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+    },
+    {
+      "time": "2026-12-19T12:38:49.643Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"stomping-pointing-at-cat\" sudah tersedia untuk adegan 2; klik \"Pakai di adegan\" di halaman Aksi Baru"
     }
   ],
   "script": {

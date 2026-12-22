@@ -22,6 +22,8 @@ const {
   isDailyJourneyDue,
   journeyId,
   journeyScriptProblems,
+  stockPhraseProblems,
+  JOURNEY_STOCK_PHRASE_RECENT_SCRIPTS,
   journeyWaitingForOwner,
   nextJourneyTheme,
   normalizeHashtag,
@@ -49,7 +51,7 @@ function goodScript(): JourneyScript {
   return {
     title: 'Saat kamu lelah pura-pura kuat',
     beats: [
-      { kind: 'hook', narration: 'Kalau kamu capek pura-pura kuat, ini untukmu. Dengar sebentar, ya.', onScreen: 'Kalau hari ini kamu capek pura-pura kuat…' },
+      { kind: 'hook', narration: 'Senyum di depan anak, nangis di kamar mandi? Maryam pernah begitu.', onScreen: 'Pura-pura kuat di depan anak?' },
       { kind: 'feeling', narration: words(25), onScreen: 'Menangis bukan berarti imanmu hilang' },
       { kind: 'verse', narration: words(30), onScreen: 'Maryam pun pernah berkata begitu', arabic: 'يَا لَيْتَنِي مِتُّ قَبْلَ هَٰذَا', source: 'QS. Maryam: 23' },
       { kind: 'step', narration: words(25), onScreen: 'Satu langkah kecil hari ini' },
@@ -199,6 +201,43 @@ describe('hookProblems', () => {
   });
 });
 
+describe('stockPhraseProblems', () => {
+  const beat = (kind: 'hook' | 'feeling', narration: string, onScreen = 'Teks layar') => ({ kind, narration, onScreen });
+  const plain = [beat('hook', 'Grup WA keluarga ramai ghibah, kamu ikut ketik?')];
+
+  it('allows a stock phrase or a tired opening the latest scripts did not lean on', () => {
+    const beats = [beat('hook', 'Capek kerja tapi tak ada yang lihat?'), beat('feeling', 'Itu manusiawi.')];
+    expect(stockPhraseProblems(beats, [plain, plain, plain])).toEqual([]);
+  });
+
+  it('flags a stock phrase one of the latest scripts already used, naming the beat', () => {
+    const recent = [plain, [beat('feeling', 'Wajar kalau kamu kecewa. Dengarkan ini dulu.')]];
+    const beats = [beat('hook', 'Doamu belum terkabul? Dengarkan ini dulu.'), beat('feeling', 'Wajar kalau kamu ragu. Itu manusiawi.')];
+    expect(stockPhraseProblems(beats, recent)).toEqual([
+      'Beat 1 memakai "dengarkan ini dulu", yang sudah dipakai naskah terbaru; ganti dengan kata-kata yang khas untuk masalah ini',
+      'Beat 2 memakai "wajar kalau/kok…", yang sudah dipakai naskah terbaru; ganti dengan kata-kata yang khas untuk masalah ini',
+    ]);
+  });
+
+  it('forgets a phrase used only before the latest scripts', () => {
+    const old = [beat('feeling', 'Itu manusiawi.')];
+    const recent = [...Array.from({ length: JOURNEY_STOCK_PHRASE_RECENT_SCRIPTS }, () => plain), old];
+    expect(stockPhraseProblems([beat('feeling', 'Itu manusiawi.')], recent)).toEqual([]);
+  });
+
+  it('reads the phrases on screen too', () => {
+    expect(stockPhraseProblems([beat('feeling', 'Banyak yang mengalaminya.', 'Kamu nggak sendirian')], [[beat('feeling', 'kamu tidak sendirian')]])).toHaveLength(1);
+  });
+
+  it('flags a tired opening right after another, but not tiredness later in the script', () => {
+    const tired = [beat('hook', 'Lelah menunggu jodoh?')];
+    expect(stockPhraseProblems([beat('hook', 'Capek berjuang tapi tidak ada yang lihat?')], [plain, tired])).toEqual([
+      'Naskah terbaru sudah dibuka dengan "capek/lelah"; buka hook ini dengan masalah atau kejadiannya',
+    ]);
+    expect(stockPhraseProblems([beat('hook', 'Kerja sampai malam, tak ada yang lihat?'), beat('feeling', 'Lelahmu tercatat.')], [tired])).toEqual([]);
+  });
+});
+
 describe('firstSentence', () => {
   it('ends at a full stop, question mark or ellipsis', () => {
     expect(firstSentence('Capek banget? Ada kisah untukmu.')).toBe('Capek banget?');
@@ -239,6 +278,16 @@ describe('journeyScriptProblems', () => {
     const long = goodScript();
     long.beats = long.beats.map((b) => ({ ...b, narration: words(60) }));
     expect(journeyScriptProblems(long).some((p) => p.startsWith('Narasi ±150 detik'))).toBe(true);
+  });
+
+  it('holds a long video to three to five and a half minutes and asks no carousel of it', () => {
+    const long = goodScript();
+    long.slides = [];
+    // the hook stays as short as a reel's; the rest tells it in full
+    long.beats = long.beats.map((b, i) => (i === 0 ? b : { ...b, narration: words(110) }));
+    expect(journeyScriptProblems(long, 'long')).toEqual([]);
+    expect(journeyScriptProblems(goodScript(), 'long').some((p) => p.includes('harus 180–330 detik'))).toBe(true);
+    expect(journeyScriptProblems(long).some((p) => p.startsWith('Carousel harus'))).toBe(true);
   });
 
   it('needs a source for every verse', () => {

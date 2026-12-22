@@ -31,3 +31,9 @@ export function toggleSectionHref(open: ReadonlySet<string>, key: string): strin
   else next.add(key);
   return next.size ? `/journey?buka=${[...next].join(',')}` : '/journey';
 }
+
+/** A post's name on the board and the schedule: its title (else the feeling), marked 🎞️ for a long YouTube video. */
+export function postLabel(post: { format?: string; script?: { title: string }; idea: { feeling: string } }): string {
+  const title = post.script?.title ?? post.idea.feeling;
+  return post.format === 'long' ? `🎞️ ${title}` : title;
+}

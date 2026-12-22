@@ -1,6 +1,6 @@
 // Automatic upload of an approved tasnie.journey reel to the brand's own YouTube channel and Facebook Page
 // (separate from the children's channel). Pure helpers; the uploads themselves live in the agents package.
-import { platformCaption, statusAfterPosting, type JourneyPlatform, type JourneyPost, type JourneyStatus } from './journey.ts';
+import { platformCaption, statusAfterPosting, type JourneyFormat, type JourneyPlatform, type JourneyPost, type JourneyStatus } from './journey.ts';
 import { localToIso } from './schedule.ts';
 
 /** Platforms uploaded by themselves once the reel is approved; the others are posted by hand and ticked. */
@@ -22,10 +22,16 @@ export function journeyPublishAt(scheduledFor: string | undefined, zone: string,
 }
 
 /** Title, description and tags for the YouTube upload, from the same caption the owner would paste. */
-export function journeyYoutubeSnippet(script: NonNullable<JourneyPost['script']>, written?: NonNullable<JourneyPost['captions']>['youtube']): { title: string; description: string; tags: string[] } {
+export function journeyYoutubeSnippet(
+  script: NonNullable<JourneyPost['script']>,
+  written?: NonNullable<JourneyPost['captions']>['youtube'],
+  format: JourneyFormat = 'reel',
+): { title: string; description: string; tags: string[] } {
   const caption = platformCaption('youtube', script, written);
   const tags = [...new Set([...(written?.hashtags ?? []), ...script.hashtags].map((tag) => tag.replace(/#/g, '').trim()).filter(Boolean))];
-  return { title: caption.title ?? script.shortTitle, description: caption.text, tags };
+  const title = caption.title ?? script.shortTitle;
+  // a long video is no Short: its title goes without the #Shorts tag
+  return { title: format === 'long' ? title.replace(/\s*#Shorts\b/gi, '').trim() : title, description: caption.text, tags };
 }
 
 /** The posted record after an automatic upload to one platform, and the status it leads to. */
@@ -35,7 +41,8 @@ export function withPlatformPosted(
   nowIso: string,
   url: string,
   carouselPosted?: JourneyPost['carouselPosted'],
+  format: JourneyFormat = 'reel',
 ): { posted: NonNullable<JourneyPost['posted']>; status: JourneyStatus } {
   const posted = { ...previous, [platform]: { at: nowIso, url } };
-  return { posted, status: statusAfterPosting(posted, carouselPosted) };
+  return { posted, status: statusAfterPosting(posted, carouselPosted, format) };
 }

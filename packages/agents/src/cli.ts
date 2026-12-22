@@ -37,13 +37,14 @@ import { CHAT_AGENTS, contentDuration, getEpisode, autoShortsCount, listEpisodes
 import { replyToChat } from './chat.ts';
 import { uninstallScheduler, installScheduler, runDailyResearchIfDue } from './automation.ts';
 import { makeProduct, redrawProduct, runDailyProductIfDue } from './productMaker.ts';
-import { makeJourneyPosts, researchJourney, writeJourney } from './journey.ts';
-import { postsPerDay, produceJourney, retryJourneysAfterLimit, runDailyJourneyIfDue } from './journeyDaily.ts';
+import { makeJourneyPosts, makeLongJourneyVideo, researchJourney, writeJourney } from './journey.ts';
+import { postsPerDay, produceJourney, retryJourneysAfterLimit, runDailyJourneyIfDue, runDailyLongVideoIfDue } from './journeyDaily.ts';
 import { uploadJourneyToDriveLogged } from './drive/journeyDrive.ts';
 import { syncJourneyCalendarLogged } from './calendar/journeyCalendar.ts';
+import { requeueJourneySocial } from './journeyRequeue.ts';
 import { readJourneySheetState, syncJourneySheetLogged } from './sheet/journeySheet.ts';
 import { currentKeys, paintBackground, readManifest, readPaintingSources } from './paintBackgrounds.ts';
-import { renderJourney } from './journeyRender.ts';
+import { renderJourney, renderJourneyCarousel } from './journeyRender.ts';
 import { publishJourney } from './journeyPublish.ts';
 import { writeJourneyCaptions } from './journeyCaptions.ts';
 import { illustrateJourney } from './journeyIllustrate.ts';
@@ -105,9 +106,13 @@ async function main() {
       await retryJourneysAfterLimit();
       // ticks made in the sheet (from a phone, say) come to the dashboard every half hour
       if (readJourneySheetState()) await runMarked(JOURNEY_SHEET_MARKER, () => syncJourneySheetLogged());
-      return runDailyJourneyIfDue();
+      await runDailyJourneyIfDue();
+      return runMarked('journey-panjang', () => runDailyLongVideoIfDue());
     case 'journey':
       return runMarked('journey', () => makeJourneyPosts(postsPerDay(Number(arg1) || undefined)));
+    case 'journey-panjang':
+      // one long YouTube video now, from the next approved reel without one (the daily job makes one a day)
+      return runMarked('journey-panjang', async () => console.log((await makeLongJourneyVideo())?.id ?? 'Belum ada reel disetujui tanpa video panjang'));
     case 'journey-ide':
     case 'journey-ideas':
       return runMarked('journey', () => researchJourney(postsPerDay(Number(arg1) || undefined)));
@@ -138,6 +143,14 @@ async function main() {
       });
     case 'journey-sheet':
       return runMarked(JOURNEY_SHEET_MARKER, () => syncJourneySheetLogged());
+    case 'journey-atur-ulang-sosmed':
+      // the reels and carousels not posted yet go two a day from that day on; the calendar and the sheet follow
+      return runMarked(JOURNEY_SHEET_MARKER, async () => {
+        const moved = requeueJourneySocial(need(arg1));
+        for (const id of moved) await syncJourneyCalendarLogged(id);
+        await syncJourneySheetLogged();
+        console.log(`Jadwal ${moved.length} postingan diatur ulang`);
+      });
     case 'journey-calendar':
       return runMarked(journeyDriveMarker(need(arg1)), () => syncJourneyCalendarLogged(arg1!));
     case 'journey-caption':
@@ -149,6 +162,15 @@ async function main() {
     }
     case 'journey-render':
       return runMarked(`journey-${need(arg1)}`, () => renderJourney(arg1!));
+    case 'journey-carousel-ulang':
+      // only the slides drawn again (the reel and its status stay), then Drive and the calendar get them
+      return runMarked(`journey-${need(arg1)}`, async () => {
+        const post = await renderJourneyCarousel(arg1!);
+        // only a post already in Drive (approved) is updated there; a new one goes up when it is approved
+        if (!post.drive) return;
+        await uploadJourneyToDriveLogged(arg1!);
+        await syncJourneyCalendarLogged(arg1!);
+      });
     case 'journey-render-ulang':
       // an approved post drawn again from its saved animation (no AI): it keeps its status and slot, and Drive and
       // the calendar get the new files; what is already on YouTube stays as it is

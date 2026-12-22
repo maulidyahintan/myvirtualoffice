@@ -25,6 +25,30 @@ export interface YouTubeMetrics {
   splitByContentType: boolean;
 }
 
+/** YouTube Analytics content types whose watch time counts as public long-form watch hours for the Partner Program. */
+const LONG_FORM_CONTENT_TYPES = new Set(['videoondemand', 'livestream']);
+const SHORTS_CONTENT_TYPE = 'shorts';
+const MINUTES_PER_HOUR = 60;
+
+/** One row of a YouTube Analytics report by creatorContentType: [type, views, minutes watched]. */
+export type ContentTypeRow = readonly [type: string, views: number, minutesWatched: number];
+
+/**
+ * Shorts views and long-form watch hours from a report by content type. Only regular videos and live streams count
+ * as long-form: community posts ("posts") and stories have watch time of their own, which YouTube never counts
+ * towards the 4,000 public watch hours, so a channel with only Shorts and posts has none.
+ */
+export function watchTimeByContentType(rows: readonly ContentTypeRow[]): { shortsViews: number; longFormHours: number } {
+  let shortsViews = 0;
+  let longFormMinutes = 0;
+  for (const [type, views, minutes] of rows) {
+    const kind = type.toLowerCase();
+    if (kind === SHORTS_CONTENT_TYPE) shortsViews += Number(views);
+    else if (LONG_FORM_CONTENT_TYPES.has(kind)) longFormMinutes += Number(minutes);
+  }
+  return { shortsViews, longFormHours: longFormMinutes / MINUTES_PER_HOUR };
+}
+
 export interface FacebookMetrics {
   followers: number;
   /** Views of all published Page videos and Reels. */

@@ -1,8 +1,8 @@
 {
   "id": "ups-mamas-lupa-bismillah-makannya-sudah--fe19",
   "created": "2026-12-19T00:54:12.369Z",
-  "modified": "2026-12-19T09:30:35.534Z",
-  "status": "needs_video_approval",
+  "modified": "2026-12-20T09:36:15.835Z",
+  "status": "scheduled",
   "idea": {
     "title": "Ups! Mamas Lupa Bismillah, Makannya Sudah Separuh!",
     "series": "doa-harian",
@@ -133,9 +133,39 @@
       "time": "2026-12-19T09:30:35.534Z",
       "by": "video-creator",
       "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-20T09:36:04.847Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-22 18:30"
+    },
+    {
+      "time": "2026-12-20T09:36:05.531Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-20T09:36:14.830Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-12-20T09:36:14.831Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-22T11:30:00.000Z"
+    },
+    {
+      "time": "2026-12-20T09:36:14.832Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-12-20T09:36:15.835Z",
+      "by": "channel-manager",
+      "message": "Gagal mengirim ke Facebook: Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
     }
   ],
-  "statusNote": "Video siap ditonton & disetujui",
+  "statusNote": "Terjadwal tayang 2026-12-22T11:30:00.000Z",
   "script": {
     "title": "Ups! Mamas Lupa Bismillah, Makannya Sudah Separuh!",
     "summary": "Mamas sudah makan separuh piring, lalu sadar lupa membaca Bismillah. Ibu menenangkannya dan mengajarkan doa saat lupa, \"Bismillahi awwalahu wa akhirahu\". Mamas membacanya, lalu lanjut makan dengan tangan kanan. Penutupnya menyambung lagi ke hook. Naskah 51 kata, 4 scene.",
@@ -481,5 +511,15 @@
       }
     ],
     "time": "2026-12-19T09:30:35.531Z"
+  },
+  "selectedSchedule": "2026-12-22T11:30:00.000Z",
+  "youtube": {
+    "videoId": "zsTz4BC2s2E",
+    "url": "https://www.youtube.com/watch?v=zsTz4BC2s2E",
+    "publishTime": "2026-12-22T11:30:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
   }
 }

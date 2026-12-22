@@ -2,7 +2,19 @@
 // the reel, the carousel or the Threads text, with the captions and the Drive links in the event. Pure, so the plan
 // is tested without Google.
 import { journeyPostTimes } from './journeyPlanning.ts';
-import { JOURNEY_CAROUSEL_LABEL, JOURNEY_CAROUSEL_PLATFORMS, postCaption, postCarouselCaption, type JourneyCarouselPlatform, type JourneyPlatform, type JourneyPost } from './journey.ts';
+import {
+  JOURNEY_CAROUSEL_LABEL,
+  JOURNEY_CAROUSEL_PLATFORMS,
+  JOURNEY_REEL_PEAKS,
+  postCaption,
+  postCarouselCaption,
+  type JourneyCarouselPlatform,
+  type JourneyPlanName,
+  type JourneyPlatform,
+  type JourneyPost,
+  type JourneyReelPeak,
+  type JourneyReelSlot,
+} from './journey.ts';
 
 /** What is posted at one moment of the day. */
 export interface JourneyPostingTask {
@@ -16,26 +28,32 @@ export interface JourneyPostingTask {
 }
 
 /**
- * The day around each YouTube slot, by slot order (later slots follow the last plan). Reels reach new viewers
- * first, after a prayer when people pick their phones up again; the carousel comes back hours later for followers
- * and for saving, at least ±3 hours from the account's other posts. YouTube's reel goes live by itself.
+ * The day around each YouTube slot (morning, noon, evening), each platform at its own busiest time for Indonesian
+ * women of 18–40. YouTube goes live 1–2 hours before the peak, as Shorts take a while to be spread; Facebook's
+ * mothers are up first, after Subuh; Instagram at the peaks (after Subuh, the lunch break, after Isya); TikTok a
+ * little later, as it keeps testing a reel for hours. Carousels fill the gaps between the reels, for saving.
  */
 const MANUAL_REEL_PLATFORMS: readonly JourneyPlatform[] = ['instagram', 'facebook', 'tiktok'];
+const reelTask = (key: string, platforms: readonly JourneyPlatform[], time: string): JourneyPostingTask => ({ key, kind: 'reel', platforms, time, dayOffset: 0 });
+const carouselTask = (time: string, dayOffset = 0): JourneyPostingTask => ({ key: 'carousel', kind: 'carousel', platforms: JOURNEY_CAROUSEL_PLATFORMS, time, dayOffset });
 export const JOURNEY_DAY_PLAN: readonly (readonly JourneyPostingTask[])[] = [
-  [
-    { key: 'reel', kind: 'reel', platforms: MANUAL_REEL_PLATFORMS, time: '12:30', dayOffset: 0 },
-    { key: 'carousel', kind: 'carousel', platforms: JOURNEY_CAROUSEL_PLATFORMS, time: '19:45', dayOffset: 0 },
-  ],
-  [
-    { key: 'reel', kind: 'reel', platforms: MANUAL_REEL_PLATFORMS, time: '16:45', dayOffset: 0 },
-    { key: 'carousel', kind: 'carousel', platforms: JOURNEY_CAROUSEL_PLATFORMS, time: '07:30', dayOffset: 1 },
-  ],
-  // the evening slot: reels after Isya, the busiest scrolling hour; its carousel the next mid-morning
-  [
-    { key: 'reel', kind: 'reel', platforms: MANUAL_REEL_PLATFORMS, time: '21:00', dayOffset: 0 },
-    { key: 'carousel', kind: 'carousel', platforms: JOURNEY_CAROUSEL_PLATFORMS, time: '09:30', dayOffset: 1 },
-  ],
+  [reelTask('reel-facebook', ['facebook'], '05:30'), reelTask('reel', ['instagram'], '06:30'), reelTask('reel-tiktok', ['tiktok'], '07:00'), carouselTask('09:00')],
+  [reelTask('reel', ['instagram', 'facebook'], '12:00'), reelTask('reel-tiktok', ['tiktok'], '12:30'), carouselTask('15:30')],
+  [reelTask('reel', ['instagram', 'facebook'], '19:30'), reelTask('reel-tiktok', ['tiktok'], '20:30'), carouselTask('21:30')],
 ];
+/** The day plan of each named slot. */
+const PLAN_INDEX: Record<Exclude<JourneyPlanName, 'extra'>, number> = { morning: 0, noon: 1, evening: 2 };
+/** Which plan each YouTube slot of the day follows, by how many slots a day there are. */
+const PLANS_BY_SLOT_COUNT: Record<number, readonly Exclude<JourneyPlanName, 'extra'>[]> = { 1: ['evening'], 2: ['morning', 'evening'], 3: ['morning', 'noon', 'evening'] };
+
+/** The manual reels of a peak: Facebook's mothers first after Subuh, Instagram at the peak, TikTok a little later. */
+export const reelTasksOf = (peak: JourneyReelPeak): readonly JourneyPostingTask[] => JOURNEY_DAY_PLAN[PLAN_INDEX[peak]].filter((task) => task.kind === 'reel');
+
+/**
+ * Two carousels a day, away from the reels: the lunch break, when women save something to read later, and the last
+ * scroll before sleep, after the evening reels.
+ */
+export const JOURNEY_CAROUSEL_TIMES: readonly string[] = ['12:00', '21:30'];
 
 /** How long each event blocks in the calendar. */
 export const JOURNEY_EVENT_MINUTES = 15;
@@ -54,6 +72,20 @@ export interface JourneyCalendarEvent {
   description: string;
   /** Everything of the moment is posted: the event stays as a record, without a reminder. */
   isDone: boolean;
+  kind: JourneyPostingTask['kind'];
+}
+
+/**
+ * Google Calendar event colours: reels in Peacock blue, the carousels still to post in Tangerine, its warm
+ * opposite, so the two stand apart at a glance; a carousel already posted falls back to the calendar's colour.
+ */
+export const REEL_COLOR_ID = '7';
+export const CAROUSEL_COLOR_ID = '6';
+
+/** The colour of an event, or undefined for the calendar's own. */
+export function eventColorId(event: Pick<JourneyCalendarEvent, 'kind' | 'isDone'>): string | undefined {
+  if (event.kind === 'reel') return REEL_COLOR_ID;
+  return event.isDone ? undefined : CAROUSEL_COLOR_ID;
 }
 
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -84,7 +116,7 @@ function addMinutes(local: string, minutes: number): string {
 
 /** An extra post outside the daily slots: its reels this long after it goes live on YouTube. */
 const EXTRA_REEL_DELAY_MINUTES = 30;
-/** …and its carousel the next morning, after the regular morning carousels (07:30, 09:30). */
+/** …and its carousel the next morning, after the morning carousel (09:00). */
 const EXTRA_CAROUSEL_TIME = '10:30';
 
 /** The plan of an extra post at `time`: reels half an hour after YouTube, the carousel the next morning. */
@@ -97,15 +129,84 @@ function extraPlan(time: string): readonly JourneyPostingTask[] {
 }
 
 /**
- * The plan for a post's YouTube slot: by the slot's place among the day's times; a later slot follows the last
- * plan, and an extra time outside the slots gets its own (see extraPlan).
+ * The plan for a post's YouTube slot: the one set on the post, else by the slot's place among the day's times (a
+ * later slot follows the last plan); an extra time outside the slots gets its own (see extraPlan).
  */
-export function dayPlanFor(slot: string, times: readonly string[] | undefined): readonly JourneyPostingTask[] {
-  const sorted = journeyPostTimes(times);
-  const time = slot.slice(11, 16);
-  const order = sorted.indexOf(time);
-  if (order < 0) return extraPlan(time);
-  return JOURNEY_DAY_PLAN[Math.min(order, JOURNEY_DAY_PLAN.length - 1)];
+export function dayPlanFor(slot: string, times: readonly string[] | undefined, plan?: JourneyPlanName): readonly JourneyPostingTask[] {
+  const name = plan ?? planNameOf(slot, times);
+  return name === 'extra' ? extraPlan(slot.slice(11, 16)) : JOURNEY_DAY_PLAN[PLAN_INDEX[name]];
+}
+
+/** The plan a YouTube slot follows by its place among the day's times ('extra' outside them); a later slot takes the last. */
+export function planNameOf(slot: string, times: readonly string[] | undefined): JourneyPlanName {
+  const slots = journeyPostTimes(times);
+  const order = slots.indexOf(slot.slice(11, 16));
+  if (order < 0) return 'extra';
+  const names = PLANS_BY_SLOT_COUNT[slots.length] ?? PLANS_BY_SLOT_COUNT[3];
+  return names[Math.min(order, names.length - 1)];
+}
+
+/** "HH.MM · HH.MM · …": when a platform's reel or carousel goes out in a day, for the sheet header. */
+export function planTimesOf(kind: JourneyPostingTask['kind'], platform: JourneyPlatform, times: readonly string[] | undefined): string {
+  let at: readonly string[] = JOURNEY_CAROUSEL_TIMES;
+  if (kind === 'reel') {
+    at = platform === 'youtube' ? journeyPostTimes(times) : JOURNEY_REEL_PEAKS.flatMap((peak) => reelTasksOf(peak).filter((t) => t.platforms.includes(platform)).map((t) => t.time));
+  }
+  return at.map((t) => t.replace(':', '.')).join(' · ');
+}
+
+/** A task of a post with the local moment it is due ("YYYY-MM-DDTHH:MM"). */
+interface DatedTask {
+  task: JourneyPostingTask;
+  start: string;
+}
+
+type PlannedPost = Pick<JourneyPost, 'scheduledFor' | 'postingPlan' | 'reelSlot' | 'carouselAt'>;
+
+/**
+ * Every manual posting task of a post with when it is due: the reels at their queued peak, the carousel at its queued
+ * time; an older post without them follows its YouTube slot's day plan.
+ */
+export function datedTasks(post: PlannedPost, times: readonly string[] | undefined): DatedTask[] {
+  const slotPlan = post.scheduledFor ? dayPlanFor(post.scheduledFor, times, post.postingPlan) : [];
+  const onSlotDay = (task: JourneyPostingTask): DatedTask => ({ task, start: `${shiftDate(post.scheduledFor!.slice(0, 10), task.dayOffset)}T${task.time}` });
+  const { reelSlot, carouselAt } = post;
+  const reels = reelSlot
+    ? reelTasksOf(reelSlot.plan).map((task) => ({ task, start: `${reelSlot.date}T${task.time}` }))
+    : slotPlan.filter((t) => t.kind === 'reel').map(onSlotDay);
+  const carousels = carouselAt ? [{ task: carouselTask(carouselAt.slice(11, 16)), start: carouselAt }] : slotPlan.filter((t) => t.kind === 'carousel').map(onSlotDay);
+  return [...reels, ...carousels];
+}
+
+/** How many days ahead a queue looks for a free place. */
+const QUEUE_SEARCH_DAYS = 365;
+
+type QueuedPost = Pick<JourneyPost, 'id' | 'status' | 'reelSlot' | 'carouselAt'>;
+const holdsPlace = (post: QueuedPost, exceptIds: ReadonlySet<string>) => post.status !== 'rejected' && !exceptIds.has(post.id);
+const reelKey = (slot: JourneyReelSlot) => `${slot.date}/${slot.plan}`;
+
+/** The first reel peak after `nowLocal` that no other post's reels hold, from `nowLocal`'s day on. */
+export function nextReelSlot(posts: readonly QueuedPost[], nowLocal: string, exceptIds: ReadonlySet<string> = new Set()): JourneyReelSlot | undefined {
+  const held = new Set(posts.filter((p) => p.reelSlot && holdsPlace(p, exceptIds)).map((p) => reelKey(p.reelSlot!)));
+  for (let day = 0; day < QUEUE_SEARCH_DAYS; day++) {
+    const date = shiftDate(nowLocal.slice(0, 10), day);
+    for (const plan of JOURNEY_REEL_PEAKS) {
+      const slot = { date, plan };
+      if (`${date}T${reelTasksOf(plan)[0].time}` > nowLocal && !held.has(reelKey(slot))) return slot;
+    }
+  }
+  return undefined;
+}
+
+/** The first carousel time after `nowLocal` that no other post's carousel holds. */
+export function nextCarouselTime(posts: readonly QueuedPost[], nowLocal: string, exceptIds: ReadonlySet<string> = new Set()): string | undefined {
+  const held = new Set(posts.filter((p) => p.carouselAt && holdsPlace(p, exceptIds)).map((p) => p.carouselAt!));
+  for (let day = 0; day < QUEUE_SEARCH_DAYS; day++) {
+    const date = shiftDate(nowLocal.slice(0, 10), day);
+    const free = JOURNEY_CAROUSEL_TIMES.map((time) => `${date}T${time}`).find((at) => at > nowLocal && !held.has(at));
+    if (free) return free;
+  }
+  return undefined;
 }
 
 /**
@@ -113,15 +214,13 @@ export function dayPlanFor(slot: string, times: readonly string[] | undefined): 
  * at its slot); undefined before the post has a slot.
  */
 export function plannedPostingTime(
-  post: Pick<JourneyPost, 'scheduledFor'>,
+  post: PlannedPost,
   times: readonly string[] | undefined,
   kind: JourneyPostingTask['kind'],
   platform: JourneyPlatform,
 ): string | undefined {
-  if (!post.scheduledFor) return undefined;
   if (kind === 'reel' && platform === 'youtube') return post.scheduledFor;
-  const task = dayPlanFor(post.scheduledFor, times).find((t) => t.kind === kind && t.platforms.includes(platform));
-  return task && `${shiftDate(post.scheduledFor.slice(0, 10), task.dayOffset)}T${task.time}`;
+  return datedTasks(post, times).find(({ task }) => task.kind === kind && task.platforms.includes(platform))?.start;
 }
 
 /** Platforms of a task the post is not on yet. */
@@ -169,23 +268,22 @@ function platformNames(kind: JourneyPostingTask['kind'], platforms: readonly Jou
  * or a YouTube slot.
  */
 export function journeyCalendarEvents(
-  post: Pick<JourneyPost, 'id' | 'script' | 'captions' | 'carouselCaptions' | 'scheduledFor' | 'drive' | 'files' | 'posted' | 'carouselPosted'>,
+  post: Pick<JourneyPost, 'id' | 'script' | 'captions' | 'carouselCaptions' | 'drive' | 'files' | 'posted' | 'carouselPosted' | 'format'> & PlannedPost,
   times: readonly string[] | undefined,
 ): JourneyCalendarEvent[] {
-  if (!post.script || !post.scheduledFor) return [];
-  const day = post.scheduledFor.slice(0, 10);
-  return dayPlanFor(post.scheduledFor, times).map((task) => {
+  // a long video goes to YouTube by itself: nothing to post by hand
+  if (!post.script || post.format === 'long') return [];
+  return datedTasks(post, times).map(({ task, start }) => {
     const platforms = platformsToDo(post, task);
-    const start = `${shiftDate(day, task.dayOffset)}T${task.time}`;
     const end = addMinutes(start, JOURNEY_EVENT_MINUTES);
     if (!platforms.length) {
       const all = platformNames(task.kind, task.platforms).join(', ');
-      return { key: task.key, start, end, title: `✅ ${KIND_LABEL[task.kind]} · ${all} · ${post.script!.title}`, description: `Sudah diposting di ${all}.`, isDone: true };
+      return { key: task.key, start, end, title: `✅ ${KIND_LABEL[task.kind]} · ${all} · ${post.script!.title}`, description: `Sudah diposting di ${all}.`, isDone: true, kind: task.kind };
     }
     const names = platformNames(task.kind, platforms);
-    const header = [`${KIND_LABEL[task.kind]} di ${names.join(', ')}`, `Tayang di YouTube Shorts: ${post.scheduledFor!.replace('T', ' ')}`];
+    const header = [`${KIND_LABEL[task.kind]} di ${names.join(', ')}`, ...(post.scheduledFor ? [`Tayang di YouTube Shorts: ${post.scheduledFor.replace('T', ' ')}`] : [])];
     const description = [header.join('\n'), linkLines(post, task.kind).join('\n'), ...captionBlocks(post, task.kind, platforms)].join('\n\n');
-    return { key: task.key, start, end, title: `${KIND_LABEL[task.kind]} · ${names.join(', ')} · ${post.script!.title}`, description: description.slice(0, MAX_DESCRIPTION_CHARS), isDone: false };
+    return { key: task.key, start, end, title: `${KIND_LABEL[task.kind]} · ${names.join(', ')} · ${post.script!.title}`, description: description.slice(0, MAX_DESCRIPTION_CHARS), isDone: false, kind: task.kind };
   });
 }
 
@@ -193,4 +291,55 @@ export function journeyCalendarEvents(
 export function lastCalendarProblem(post: Pick<JourneyPost, 'log'>): string | undefined {
   const last = [...post.log].reverse().find((entry) => entry.by === 'kalender');
   return last && !last.message.startsWith('Jadwal posting') ? last.message : undefined;
+}
+
+/** What requeueing changes on one post. */
+export interface JourneyRequeue {
+  reelSlot?: JourneyReelSlot;
+  carouselAt?: string;
+  postingPlan?: JourneyPlanName;
+}
+
+type RequeuedPost = QueuedPost & PlannedPost & Pick<JourneyPost, 'posted' | 'carouselPosted' | 'format'>;
+
+const hasReelsToPost = (post: RequeuedPost) => MANUAL_REEL_PLATFORMS.some((platform) => !post.posted?.[platform]);
+const hasCarouselToPost = (post: RequeuedPost) => JOURNEY_CAROUSEL_PLATFORMS.some((platform) => !post.carouselPosted?.[platform]);
+
+/**
+ * Moves the approved posts' manual posting onto the two-a-day queues from `fromDate` ("YYYY-MM-DD") on, in YouTube
+ * order: the reels not posted yet that were due on or after that day, and every carousel not posted yet (late ones
+ * too). Reels due before that day stay where they are. Every post also gets its day plan written down, so changing
+ * the YouTube times later does not move its posts.
+ */
+export function requeueSocialPosting(posts: readonly RequeuedPost[], times: readonly string[] | undefined, fromDate: string): Map<string, JourneyRequeue> {
+  const approved = posts.filter((p) => p.scheduledFor && p.format !== 'long' && (p.status === 'ready' || p.status === 'posted')).sort((a, b) => a.scheduledFor!.localeCompare(b.scheduledFor!));
+  const reelDay = (post: RequeuedPost) => datedTasks(post, times).find(({ task }) => task.kind === 'reel')?.start.slice(0, 10) ?? '';
+  const moveReels = approved.filter((p) => hasReelsToPost(p) && reelDay(p) >= fromDate);
+  const moveCarousels = approved.filter(hasCarouselToPost);
+  const start = `${fromDate}T00:00`;
+  const changes = new Map<string, JourneyRequeue>();
+  const change = (id: string) => changes.get(id) ?? (changes.set(id, {}), changes.get(id)!);
+
+  for (const post of approved) if (!post.postingPlan) change(post.id).postingPlan = planNameOf(post.scheduledFor!, times);
+  // the moved posts give up their places; each takes the next free one in YouTube order
+  const queue: QueuedPost[] = posts.map((p) => ({ ...p }));
+  const movedReels = new Set(moveReels.map((p) => p.id));
+  const movedCarousels = new Set(moveCarousels.map((p) => p.id));
+  for (const p of queue) {
+    if (movedReels.has(p.id)) p.reelSlot = undefined;
+    if (movedCarousels.has(p.id)) p.carouselAt = undefined;
+  }
+  for (const post of moveReels) {
+    const slot = nextReelSlot(queue, start);
+    if (!slot) break;
+    change(post.id).reelSlot = slot;
+    queue.find((p) => p.id === post.id)!.reelSlot = slot;
+  }
+  for (const post of moveCarousels) {
+    const at = nextCarouselTime(queue, start);
+    if (!at) break;
+    change(post.id).carouselAt = at;
+    queue.find((p) => p.id === post.id)!.carouselAt = at;
+  }
+  return changes;
 }

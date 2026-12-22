@@ -29,6 +29,8 @@ import { MochiPushingToyCar } from './ToyCarUnderSofa';
 import { patPaw, peekPose, type PawOffset } from './pushingToyCar';
 import { MochiChasingLeaf } from './FloatingLeaf';
 import { MochiSneezingAndRolling } from './SneezingCat';
+import { MochiChasingToyCar } from './ToyCarChase';
+import { chaseExpression } from './chasingToyCar';
 import { MochiPawingAtTv } from './TvScreen';
 import { MochiCoveringHead } from './MochiCoveringHead';
 import { MochiInBasket } from './BasketOverFence';
@@ -292,6 +294,25 @@ export const Mochi: React.FC<RigProps & MochiPoseProps> = (r) => {
             tutup={pose.eyesShut ? 1 : tutup}
             expression={pose.sneezing ? 'surprised' : expression}
             headBowPx={pose.headBowPx}
+            headTiltDeg={pose.headTiltDeg}
+          />
+        )}
+      />
+    );
+  }
+  if (r.action === 'chasing-toy-car-and-tumbling') {
+    return (
+      <MochiChasingToyCar
+        elapsed={r.actionFrames ?? 0}
+        renderMochi={(pose) => (
+          <Mochi
+            {...r}
+            action={undefined}
+            jalan={pose.step}
+            lihatX={pose.lookX}
+            tutup={pose.eyesShut ? 1 : tutup}
+            expression={chaseExpression(expression, pose.surprised)}
+            frontPaw={pose.paw}
             headTiltDeg={pose.headTiltDeg}
           />
         )}

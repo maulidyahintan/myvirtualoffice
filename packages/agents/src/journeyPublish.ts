@@ -51,14 +51,17 @@ function readyReel(id: string): { post: JourneyPost & { script: NonNullable<Jour
   return { post: post as JourneyPost & { script: NonNullable<JourneyPost['script']> }, file };
 }
 
-/** Upload the reel as a Short to the tasnie.journey channel, scheduled at the post's slot when still ahead. */
+/**
+ * Upload the reel as a Short (or a long post's 16:9 video as a regular video) to the tasnie.journey channel,
+ * scheduled at the post's slot when still ahead.
+ */
 export async function uploadJourneyToYoutube(id: string, deps: JourneyPublishDeps = defaultDeps): Promise<JourneyUpload> {
   const { post, file } = readyReel(id);
   const youtube = deps.youtube();
   const channel = (await youtube.channels.list({ part: ['snippet'], mine: true })).data.items?.[0]?.snippet?.title ?? 'channel tidak dikenal';
   const cfg = loadConfig();
   const publishAt = journeyPublishAt(post.scheduledFor, cfg.timeZone, deps.now().toISOString());
-  const snippet = journeyYoutubeSnippet(post.script, post.captions?.youtube);
+  const snippet = journeyYoutubeSnippet(post.script, post.captions?.youtube, post.format);
   const res = await youtube.videos.insert({
     part: ['snippet', 'status'],
     notifySubscribers: true,
@@ -78,7 +81,9 @@ export async function uploadJourneyToYoutube(id: string, deps: JourneyPublishDep
   });
   const videoId = res.data.id;
   if (!videoId) throw new Error('YouTube tidak mengembalikan id video');
-  return { url: `https://www.youtube.com/shorts/${videoId}`, publishAt, account: channel };
+  // a long video is watched on its own page, a Short in the Shorts player
+  const url = post.format === 'long' ? `https://www.youtube.com/watch?v=${videoId}` : `https://www.youtube.com/shorts/${videoId}`;
+  return { url, publishAt, account: channel };
 }
 
 const UPLOADERS: Record<JourneyAutoPlatform, (id: string, deps?: JourneyPublishDeps) => Promise<JourneyUpload>> = {
@@ -93,7 +98,7 @@ export async function publishJourney(id: string, platform: JourneyAutoPlatform, 
     const time = deps.now().toISOString();
     const when = upload.publishAt ? `terjadwal ${upload.publishAt}` : 'langsung tayang';
     updateJourneyPost(id, (p) => {
-      const { posted, status } = withPlatformPosted(p.posted, platform, time, upload.url, p.carouselPosted);
+      const { posted, status } = withPlatformPosted(p.posted, platform, time, upload.url, p.carouselPosted, p.format);
       p.posted = posted;
       p.status = status;
       p.note = undefined;

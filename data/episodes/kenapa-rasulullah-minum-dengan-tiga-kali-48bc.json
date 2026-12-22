@@ -1,7 +1,7 @@
 {
   "id": "kenapa-rasulullah-minum-dengan-tiga-kali-48bc",
   "created": "2026-12-11T01:44:14.034Z",
-  "modified": "2026-12-16T04:22:14.523Z",
+  "modified": "2026-12-20T08:12:09.163Z",
   "status": "scheduled",
   "idea": {
     "title": "Kenapa Rasulullah ﷺ Minum dengan Tiga Kali Napas?",
@@ -547,5 +547,44 @@
     "kind": "reel",
     "publishTime": "2026-12-16T11:30:00.000Z",
     "pageId": "1383005048238430"
+  },
+  "retention": {
+    "measuredAt": "2026-12-20T07:09:33.710Z",
+    "videoId": "ZQ7ElIdeIOo",
+    "videoSeconds": 55,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 0,
+        "end": 9.3,
+        "audienceStart": 1.2353,
+        "audienceEnd": 0.8930909090909092,
+        "leftShare": 0.27702508775932233
+      },
+      {
+        "scene": 2,
+        "start": 9.3,
+        "end": 22.4,
+        "audienceStart": 0.8930909090909092,
+        "audienceEnd": 0.5294,
+        "leftShare": 0.40722719869706847
+      },
+      {
+        "scene": 3,
+        "start": 22.4,
+        "end": 38.2,
+        "audienceStart": 0.5294,
+        "audienceEnd": 0.5294,
+        "leftShare": 0
+      },
+      {
+        "scene": 4,
+        "start": 38.2,
+        "end": 52.400000000000006,
+        "audienceStart": 0.5294,
+        "audienceEnd": 0.39573636363636255,
+        "leftShare": 0.2524813682728323
+      }
+    ]
   }
 }

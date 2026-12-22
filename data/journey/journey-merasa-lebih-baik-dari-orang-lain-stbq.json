@@ -2,7 +2,7 @@
   "id": "journey-merasa-lebih-baik-dari-orang-lain-stbq",
   "status": "needs_script_approval",
   "created": "2026-12-19T02:28:39.926Z",
-  "updated": "2026-12-19T09:47:06.637Z",
+  "updated": "2026-12-21T11:25:04.450Z",
   "idea": {
     "theme": "merasa lebih baik dari orang lain",
     "feeling": "pernah ga sih kalian merasa lebih baik dari orang lain, padahal itu tidak…",
@@ -65,6 +65,41 @@
       "time": "2026-12-19T09:47:06.637Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-21T11:03:48.038Z",
+      "by": "pemilik",
+      "message": "Minta revisi: gani bagian ini \"Ayat ini menegurku juga\",  \"Wajar, kok. Kita semua pernah begitu. \", \"Lalu doakan dia diam-diam. Malaik"
+    },
+    {
+      "time": "2026-12-21T11:03:48.977Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-21T11:04:51.278Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-21T11:05:40.487Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-21T11:24:13.381Z",
+      "by": "pemilik",
+      "message": "Minta revisi: ganti ini amalanku hari ini sudah apa saja"
+    },
+    {
+      "time": "2026-12-21T11:24:14.364Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-21T11:25:04.450Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
     }
   ],
   "note": "Naskah siap diperiksa",
@@ -73,17 +108,17 @@
     "beats": [
       {
         "kind": "hook",
-        "narration": "Diam-diam merasa lebih baik dari orang lain? Ayat ini menegurku juga.",
+        "narration": "Diam-diam merasa lebih baik dari orang lain? Coba dengar ayat ini dulu.",
         "onScreen": "Diam-diam merasa lebih baik dari dia?"
       },
       {
         "kind": "feeling",
-        "narration": "Melihat orang lain berbuat salah, terjerumus maksiat, atau bersikap buruk. Spontan hati berkomentar, kok gitu sih, aku sih nggak. Wajar, kok. Kita semua pernah begitu. Tapi jangan dibiarkan tumbuh.",
+        "narration": "Lihat orang lain berbuat salah. Lalu hati spontan bilang, kok gitu sih, aku sih nggak. Bisikan seperti ini sering datang tanpa kita sadari. Wajar. Hati kita memang gampang membandingkan. Tapi jangan dibiarkan tumbuh.",
         "onScreen": "\"Kok gitu sih? Aku sih nggak...\""
       },
       {
         "kind": "verse",
-        "narration": "Allah berfirman, janganlah kamu menganggap dirimu suci. Allah yang paling mengetahui, siapa yang bertakwa.",
+        "narration": "Allah bilang, jangan merasa dirimu suci. Allah yang paling tahu siapa yang bertakwa.",
         "onScreen": "Jangan merasa suci. Allah paling tahu siapa yang bertakwa.",
         "arabic": "فَلَا تُزَكُّوٓا۟ أَنفُسَكُمْ ۖ هُوَ أَعْلَمُ بِمَنِ ٱتَّقَىٰٓ",
         "source": "QS. An-Najm: 32"
@@ -95,13 +130,12 @@
       },
       {
         "kind": "step",
-        "narration": "Jadi, kalau bisikan itu datang lagi, ucapkan astaghfirullah. Lalu doakan dia diam-diam. Malaikat akan berkata, untukmu juga kebaikan yang sama.",
-        "onScreen": "Istighfar, lalu doakan dia diam-diam.",
-        "source": "HR. Muslim no. 2732"
+        "narration": "Jadi, kalau bisikan itu datang lagi, ucapkan astaghfirullah. Lalu ingatkan diri, yang Allah tanya nanti adalah amalanku sendiri.",
+        "onScreen": "Istighfar, lalu ingat: yang Allah tanya nanti amalanku sendiri."
       },
       {
         "kind": "cta",
-        "narration": "Yuk, sibukkan diri memperbaiki amalan sendiri, karena itu yang akan Allah tanyakan. Biarlah penilaian tentang hati manusia, kita serahkan kepada Allah.",
+        "narration": "Yuk, sibuk memperbaiki amalan sendiri. Karena yang kita dapat hanya dari usaha kita sendiri. Biarlah penilaian tentang hati manusia, kita serahkan kepada Allah.",
         "onScreen": "Sibuk memperbaiki diri. Biar Allah yang menilai.",
         "source": "QS. An-Najm: 38–39"
       }
@@ -114,27 +148,23 @@
       {
         "text": "أَلَّا تَزِرُ وَازِرَةٌ وِزْرَ أُخْرَىٰ ۝ وَأَن لَّيْسَ لِلْإِنسَانِ إِلَّا مَا سَعَىٰ — Bahwa seseorang tidak akan memikul dosa orang lain, dan bahwa manusia hanya memperoleh apa yang telah diusahakannya.",
         "source": "QS. An-Najm: 38–39"
-      },
-      {
-        "text": "مَا مِنْ عَبْدٍ مُسْلِمٍ يَدْعُو لِأَخِيهِ بِظَهْرِ الْغَيْبِ إِلَّا قَالَ الْمَلَكُ: وَلَكَ بِمِثْلٍ — Tidaklah seorang hamba muslim mendoakan saudaranya tanpa sepengetahuannya, melainkan malaikat berkata: 'Dan untukmu juga yang semisalnya.'",
-        "source": "HR. Muslim no. 2732"
       }
     ],
     "slides": [
       {
         "kind": "cover",
         "title": "Diam-diam merasa lebih baik dari dia?",
-        "body": "Kesalahan orang lain terlihat jelas, tapi kesalahan sendiri sering luput dari pandangan. Pernah?"
+        "body": "Salah orang lain kelihatan jelas. Salah sendiri sering tak terlihat."
       },
       {
         "kind": "body",
-        "title": "Itu manusiawi",
-        "body": "Melihat orang lain berbuat salah, terjerumus maksiat, atau bersikap buruk, spontan hati berkomentar, \"Kok gitu sih? Aku sih nggak.\" Kita semua pernah. Tapi jangan dibiarkan tumbuh."
+        "title": "Bisikan yang datang tanpa sadar",
+        "body": "Lihat orang lain berbuat salah. Hati spontan bilang, \"Kok gitu sih? Aku sih nggak.\" Bisikan ini sering datang tanpa sadar. Tapi jangan dibiarkan tumbuh."
       },
       {
         "kind": "verse",
         "title": "Allah yang paling tahu",
-        "body": "\"Maka janganlah kamu menganggap dirimu suci. Allah paling mengetahui siapa yang bertakwa.\"",
+        "body": "\"Jangan merasa dirimu suci. Allah yang paling tahu siapa yang bertakwa.\"",
         "arabic": "فَلَا تُزَكُّوٓا۟ أَنفُسَكُمْ ۖ هُوَ أَعْلَمُ بِمَنِ ٱتَّقَىٰٓ",
         "source": "QS. An-Najm: 32"
       },
@@ -146,17 +176,16 @@
       {
         "kind": "body",
         "title": "Langkah kecil hari ini",
-        "body": "Saat bisikan itu datang, ucapkan astaghfirullah. Lalu doakan dia diam-diam. Malaikat berkata, \"Untukmu juga yang semisalnya.\"",
-        "source": "HR. Muslim no. 2732"
+        "body": "Saat bisikan itu datang, ucapkan astaghfirullah. Lalu ingatkan diri, \"Yang Allah tanya nanti adalah amalanku sendiri.\""
       },
       {
         "kind": "cta",
         "title": "Sibuk memperbaiki diri. Biar Allah yang menilai.",
-        "body": "Amalan kita sendiri yang akan Allah tanyakan. Yuk, serahkan penilaian tentang hati manusia kepada Allah.",
+        "body": "Yang kita dapat hanya dari usaha kita sendiri. Yuk, serahkan penilaian tentang hati manusia kepada Allah.",
         "source": "QS. An-Najm: 38–39"
       }
     ],
-    "caption": "Pernah diam-diam merasa lebih baik dari orang lain? Melihat seseorang berbuat salah, terjerumus maksiat, atau bersikap buruk, lalu hati spontan berkomentar, \"Kok gitu sih? Aku sih nggak.\" Itu manusiawi. Kita semua pernah. Tapi bisikan kecil itu jangan dibiarkan tumbuh, karena pelan-pelan bisa membuat hati merasa paling benar.\n\nAllah mengingatkan dalam QS. An-Najm: 32, \"Maka janganlah kamu menganggap dirimu suci. Allah paling mengetahui siapa yang bertakwa.\" Kita hanya melihat luarnya. Kita tidak tahu tangisnya di sepertiga malam, taubatnya yang diam-diam, atau sedekah yang ia sembunyikan. Bisa jadi dia jauh lebih mulia di sisi Allah.\n\nJadi, saat bisikan itu datang lagi, ucapkan istighfar, lalu doakan dia tanpa sepengetahuannya. Rasulullah ﷺ bersabda, setiap kali seorang muslim mendoakan saudaranya diam-diam, malaikat berkata, \"Untukmu juga yang semisalnya.\" (HR. Muslim no. 2732)\n\nSeseorang tidak memikul dosa orang lain, dan manusia hanya memperoleh apa yang ia usahakan (QS. An-Najm: 38–39). Yuk, sibukkan diri memperbaiki amalan sendiri, dan serahkan penilaian tentang hati manusia kepada Allah. Semoga Allah menjaga hati kita dari merasa lebih baik dari orang lain, dan menjadikan kita hamba yang rendah hati di hadapan Allah.",
+    "caption": "Pernah diam-diam merasa lebih baik dari orang lain? Melihat seseorang berbuat salah, lalu hati spontan berkomentar, \"Kok gitu sih? Aku sih nggak.\" Wajar, hati kita memang gampang membandingkan. Tapi jangan dibiarkan tumbuh, karena pelan-pelan bisa membuat hati merasa paling benar.\n\nAllah mengingatkan dalam QS. An-Najm: 32, \"Jangan merasa dirimu suci. Allah yang paling tahu siapa yang bertakwa.\" Kita hanya melihat luarnya. Kita tidak tahu tangisnya di sepertiga malam, taubatnya yang diam-diam, atau sedekah yang ia sembunyikan. Bisa jadi dia jauh lebih mulia di sisi Allah.\n\nJadi, saat bisikan itu datang lagi, ucapkan istighfar. Lalu ingatkan diri, \"Yang Allah tanya nanti adalah amalanku sendiri.\"\n\nSeseorang tidak memikul dosa orang lain, dan manusia hanya memperoleh apa yang ia usahakan (QS. An-Najm: 38–39). Yuk, sibuk memperbaiki amalan sendiri, dan serahkan penilaian tentang hati manusia kepada Allah. Semoga Allah menjaga hati kita dari merasa lebih baik dari orang lain, dan menjadikan kita hamba yang rendah hati di hadapan Allah.",
     "hashtags": [
       "renunganislam",
       "pengingatdiri",
@@ -164,7 +193,7 @@
       "muhasabahdiri",
       "rendahhati",
       "jangansukamenghakimi",
-      "tazkiyatunnafs",
+      "introspeksidiri",
       "annajm32",
       "ayatalquran",
       "hijrah",
@@ -181,12 +210,13 @@
     "shariaScore": 9,
     "shareScore": 8,
     "notes": [
-      "Syariat: QS. An-Najm: 32 (teks Arab & makna) benar; 'huwa' diterjemahkan 'Allah' sesuai pedoman. HR. Muslim no. 2732 sesuai dan shahih. QS. An-Najm: 38–39 benar. Narasi tanpa huruf Arab/transliterasi ayat, sumber tidak dibacakan, tidak ada tafsir/kisah karangan.",
-      "Hook: kalimat pertama 7 kata, total 12 kata, menyebut perasaan penonton; 'Ayat ini menegurku juga' memberi alasan terus menonton tanpa menghakimi.",
-      "Alur lengkap hook → validasi → ayat → langkah kecil → ajakan berserah kepada Allah, tanpa ajakan simpan/kirim/like/follow. Kalimat screenshot kuat: 'Kamu lihat salahnya. Bisa jadi Allah melihat taubatnya.'",
-      "Catatan kecil beat step: narasi menyebut 'Malaikat', jadi visual beat ini cukup cahaya/alam, tanpa sayap, sosok, atau siluet.",
-      "Catatan kecil beat CTA: source QS. An-Najm: 38–39 belum tersirat di narasi. Opsional: tambahkan 'Seseorang tidak memikul dosa orang lain.' sebelum 'Yuk, sibukkan diri…'.",
-      "Catatan kecil slide 4: judul terlalu panjang untuk dibaca sekilas. Pendekkan menjadi 'Bisa jadi Allah melihat taubatnya.' dan pindahkan 'Kamu lihat salahnya.' ke awal body."
+      "Syariat aman: teks Arab dan makna QS. An-Najm: 32 serta 38–39 benar. Pemahamannya sesuai tafsir masyhur (larangan memuji diri/merasa suci). Tidak ada hadits, kisah karangan, visual makhluk, atau transliterasi ayat di narasi.",
+      "Hook kuat: kalimat pertama 7 kata, seluruh hook 13 kata, langsung menyebut perasaan dan memberi alasan untuk terus menonton.",
+      "Kalimat layak screenshot: 'Kamu lihat salahnya. Bisa jadi Allah melihat taubatnya.'",
+      "Opsional, beat 3 (verse): 'Allah bilang' terasa terlalu santai untuk firman. Usul: 'Allah mengingatkan, jangan merasa dirimu suci.'",
+      "Opsional, onScreen beat 5 (step): persingkat menjadi 'Istighfar. Ingat, yang ditanya amalanku sendiri.'",
+      "Opsional, beat 2 (feeling): tambahkan 'Siapa pun bisa merasakannya.' agar validasi terasa lebih menemani.",
+      "Opsional, beat 6 (cta): 'Karena yang kita dapat hanya dari usaha kita sendiri' bisa dipadatkan menjadi 'Yang kita bawa nanti cuma usaha kita sendiri.' (tetap setia pada QS. An-Najm: 39)."
     ]
   }
 }

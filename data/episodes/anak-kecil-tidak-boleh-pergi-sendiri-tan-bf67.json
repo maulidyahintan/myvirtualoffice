@@ -1,8 +1,8 @@
 {
   "id": "anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67",
   "created": "2026-12-18T06:59:45.579Z",
-  "modified": "2026-12-19T06:38:32.604Z",
-  "status": "needs_script_approval",
+  "modified": "2026-12-22T09:31:52.478Z",
+  "status": "needs_audio",
   "idea": {
     "title": "Anak kecil tidak boleh pergi sendiri tanpa orang dewasa",
     "series": "asbabun-nuzul",
@@ -123,10 +123,165 @@
       "time": "2026-12-19T06:38:32.604Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-19T12:36:02.111Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-19T12:36:02.871Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-19T12:36:20.789Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-19T12:36:53.957Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-19T12:36:54.520Z",
+      "by": "sutradara",
+      "message": "Adegan 4 butuh aksi baru \"shaking-sock-off-head\" (Mochi keluar dari bawah selimut di atas sofa dengan kaus kaki biru Mamas menutupi kepalanya, lalu menggeleng-gelengkan kepala dengan lucu mencoba melepas kaus kaki itu, tapi kaus kakinya tetap menempel.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-19T12:36:54.521Z",
+      "by": "sutradara",
+      "message": "Adegan 16 butuh aksi baru \"removing-sock-from-cat\" (Mamas berjongkok di depan Mochi yang kepalanya tertutup kaus kaki biru, lalu dengan kedua tangan menarik kaus kaki itu pelan-pelan dan lembut sampai lepas; Mochi menggeleng sebentar lalu mengusapkan badannya ke kaki Mamas dengan senang.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-19T12:36:54.522Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-20T08:42:29.732Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-20T08:42:35.567Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 15 adegan dengan suara AI gratis (adegan 13 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-20T08:43:04.572Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/15)"
+    },
+    {
+      "time": "2026-12-20T08:43:04.715Z",
+      "by": "pengisi-suara",
+      "message": "1 adegan diisi suara AI · berhenti: Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±23 jam 17 menit lagi) · rekam sendiri adegan 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16"
+    },
+    {
+      "time": "2026-12-20T11:00:17.538Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 13 diupload"
+    },
+    {
+      "time": "2026-12-21T12:14:39.658Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-21T12:14:40.645Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 14 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-21T12:14:51.833Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (1/14)"
+    },
+    {
+      "time": "2026-12-21T12:17:23.495Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (2/14)"
+    },
+    {
+      "time": "2026-12-21T12:17:38.129Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (3/14)"
+    },
+    {
+      "time": "2026-12-21T12:17:38.202Z",
+      "by": "pengisi-suara",
+      "message": "3 adegan diisi suara AI · berhenti: Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±19 jam 42 menit lagi) · rekam sendiri adegan 5, 6, 7, 8, 9, 10, 11, 12, 14, 15, 16"
+    },
+    {
+      "time": "2026-12-22T09:24:57.717Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-22T09:24:58.699Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 11 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-22T09:25:27.884Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 5 diisi suara AI (1/11)"
+    },
+    {
+      "time": "2026-12-22T09:25:53.301Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 6 diisi suara AI (2/11)"
+    },
+    {
+      "time": "2026-12-22T09:26:41.944Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 7 diisi suara AI (3/11)"
+    },
+    {
+      "time": "2026-12-22T09:27:27.401Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 8 diisi suara AI (4/11)"
+    },
+    {
+      "time": "2026-12-22T09:27:58.345Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 9 diisi suara AI (5/11)"
+    },
+    {
+      "time": "2026-12-22T09:28:30.831Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 10 diisi suara AI (6/11)"
+    },
+    {
+      "time": "2026-12-22T09:29:31.377Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 11 diisi suara AI (7/11)"
+    },
+    {
+      "time": "2026-12-22T09:30:21.034Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 12 diisi suara AI (8/11)"
+    },
+    {
+      "time": "2026-12-22T09:31:23.319Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 14 diisi suara AI (9/11)"
+    },
+    {
+      "time": "2026-12-22T09:31:52.300Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 15 diisi suara AI (10/11)"
+    },
+    {
+      "time": "2026-12-22T09:31:52.478Z",
+      "by": "pengisi-suara",
+      "message": "10 adegan diisi suara AI · berhenti: Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±22 jam 28 menit lagi) · rekam sendiri adegan 16"
     }
   ],
   "twin": "anak-kecil-tidak-boleh-pergi-sendiri-tan-4fdb",
-  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
   "script": {
     "title": "Mamas Pergi Tanpa Izin! Kenapa Harus Izin Ibu Dulu?",
     "summary": "Ibu selesai memasak kejutan untuk Mamas, tapi Mamas tidak ada di rumah. Ibu mencari ke ruang tamu, halaman, sampai ke rumah Ali. Di ruang tamu, Ibu malah menemukan Mochi di bawah selimut di sofa, dengan kaus kaki Mamas di kepalanya. Ternyata Mamas pergi main bola dengan Ali ke taman bermain tanpa izin. Di sana bola menggelinding ke dekat jalan, motor lewat, dan Mamas jadi takut karena tidak ada orang dewasa. Ibu datang, memeluk Mamas, lalu menjelaskan: Allah memang menjaga kita, tapi Allah juga menyuruh kita berhati-hati. Ibu bercerita tentang kaum muslimin yang menggali parit bersama Rasulullah ﷺ. Ahli tafsir mengaitkan kisah itu dengan QS. An-Nur ayat 62: orang beriman tidak pergi sebelum meminta izin. Mamas minta maaf dan berjanji selalu izin dulu. Di akhir terjawab apa kejutan masakan Ibu, dan Mamas melepas kaus kaki dari kepala Mochi dengan lembut.",
@@ -258,5 +413,580 @@
       "Kalimat Ibu di scene 10, 'Allah juga menyuruh kita berhati-hati', disampaikan tanpa dalil. Prinsip umumnya benar (lihat QS. Al-Baqarah: 195 dan QS. An-Nisa: 71), tapi pastikan Anda nyaman memakainya tanpa sumber yang disebut.",
       "Penerapan ayat ke izin orang tua di scene 14 adalah analogi adab, bukan makna langsung ayat. Pastikan cara penyampaiannya bisa diterima."
     ]
-  }
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Ibu selesai memasak, tapi Mamas tidak ada di rumah!",
+      "background": "kitchen",
+      "characters": [
+        "mother"
+      ],
+      "expression": "surprised",
+      "screenText": "Mamas di mana?",
+      "props": [
+        "rice-plate"
+      ],
+      "voiceTone": "penasaran dan sedikit tegang"
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Pagi ini Ibu memasak kejutan untuk Mamas. Apa, ya, kejutannya? Nanti kita lihat bersama. Ibu memanggil, 'Mas, makanannya sudah matang!' Tapi tidak ada jawaban.",
+      "background": "kitchen",
+      "characters": [
+        "mother"
+      ],
+      "expression": "happy",
+      "props": [
+        "rice-plate"
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "thinking",
+          "at": "Tapi tidak ada jawaban"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Mas? Mamas di mana? Di ruang tamu tidak ada.",
+      "background": "living-room",
+      "characters": [
+        "mother"
+      ],
+      "expression": "thinking",
+      "props": [
+        "pillow"
+      ],
+      "voiceTone": "bingung dan mulai cemas"
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Ibu melihat selimut di sofa bergerak-gerak. 'Nah, ketahuan!' kata Ibu. Ibu membuka selimut... Ternyata Mochi! Kepalanya tertutup kaus kaki Mamas. Mochi menggeleng-geleng, kaus kakinya tidak mau lepas!",
+      "background": "living-room",
+      "characters": [
+        "mother",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "voiceTone": "lucu dan riang",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "hiding-behind-sofa"
+        },
+        {
+          "character": "mother",
+          "action": "approaching",
+          "at": "Ibu membuka selimut"
+        },
+        {
+          "character": "mochi",
+          "action": "startled",
+          "at": "Ternyata Mochi"
+        }
+      ],
+      "requestedAction": {
+        "name": "shaking-sock-off-head",
+        "character": "mochi",
+        "description": "Mochi keluar dari bawah selimut di atas sofa dengan kaus kaki biru Mamas menutupi kepalanya, lalu menggeleng-gelengkan kepala dengan lucu mencoba melepas kaus kaki itu, tapi kaus kakinya tetap menempel."
+      },
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "happy",
+          "at": "Nah, ketahuan"
+        },
+        {
+          "character": "mother",
+          "expression": "surprised",
+          "at": "Ternyata Mochi"
+        },
+        {
+          "character": "mochi",
+          "expression": "surprised",
+          "at": "Ternyata Mochi"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Ibu mencari ke halaman. Sandal Mamas juga tidak ada! Ibu pergi ke rumah Ali. Kata ibunya Ali, Ali juga pergi tanpa pamit. Hati Ibu cemas. Ibu berjalan cepat ke taman bermain.",
+      "background": "yard",
+      "characters": [
+        "mother"
+      ],
+      "expression": "thinking",
+      "voiceTone": "cemas dan khawatir",
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "sad",
+          "at": "Hati Ibu cemas"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Di taman bermain, Mamas dan Ali asyik main bola. Tiba-tiba bolanya menggelinding jauh, ke dekat jalan. Bruum! Sebuah motor lewat. Mamas kaget dan mundur.",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "happy",
+      "voiceTone": "tegang",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "playing",
+          "heldItem": "ball"
+        },
+        {
+          "character": "mamas",
+          "action": "kicking-ball",
+          "at": "Tiba-tiba"
+        },
+        {
+          "character": "mamas",
+          "action": "startled",
+          "at": "Bruum"
+        },
+        {
+          "character": "friend",
+          "action": "startled",
+          "at": "Bruum"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Bruum"
+        },
+        {
+          "character": "friend",
+          "expression": "surprised",
+          "at": "Bruum"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ali, Mamas takut... Di sini tidak ada Ibu. Mamas mau pulang.",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "sad",
+      "voiceTone": "ketakutan dan sedikit gemetar",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        }
+      ],
+      "moods": [
+        {
+          "character": "friend",
+          "expression": "thinking"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Mamas! Ali! Alhamdulillah, kalian di sini. Ibu mencari ke mana-mana. Ibu khawatir sekali.",
+      "background": "playground",
+      "characters": [
+        "mother",
+        "mamas",
+        "friend"
+      ],
+      "expression": "sad",
+      "voiceTone": "lega tapi masih khawatir",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mother",
+          "action": "approaching"
+        },
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Alhamdulillah"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm",
+          "at": "Alhamdulillah"
+        },
+        {
+          "character": "mamas",
+          "expression": "crying",
+          "at": "Ibu khawatir sekali"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Maaf, Bu... Mamas pikir cuma sebentar. Lagi pula, Allah kan menjaga kita?",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "mother",
+        "friend"
+      ],
+      "expression": "sad",
+      "voiceTone": "pelan dan menyesal",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "hugging"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Lagi pula"
+        },
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Benar, Sayang, Allah selalu menjaga kita. Tapi Allah juga menyuruh kita berhati-hati. Tadi ada motor lewat, kan? Kalau Mamas izin dulu, Ibu tahu Mamas di mana. Ibu juga bisa menemani.",
+      "background": "playground",
+      "characters": [
+        "mother",
+        "mamas",
+        "friend"
+      ],
+      "expression": "calm",
+      "screenText": "Allah menjaga kita",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Tadi ada motor"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Ibu juga bisa menemani"
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "speaker": "narrator",
+      "narration": "Adik-adik, menurut kalian, kalau mau pergi main, apa yang harus Mamas lakukan dulu? Coba pikirkan, ya...",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "friend",
+        "mother"
+      ],
+      "expression": "thinking",
+      "screenText": "Harus apa dulu?",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Mas, Ali, dengar cerita Ibu, ya. Dulu di Madinah, kaum muslimin menggali parit bersama Rasulullah ﷺ. Parit itu untuk melindungi kota. Kalau ada keperluan, mereka minta izin dulu kepada Rasulullah ﷺ. Ahli tafsir menyebut, ayat ini berkaitan dengan kisah itu. Yuk, Mas, kita baca.",
+      "background": "playground",
+      "characters": [
+        "mother",
+        "mamas",
+        "friend"
+      ],
+      "expression": "calm",
+      "voiceTone": "bercerita lembut",
+      "cutaways": [
+        {
+          "background": "desert",
+          "at": "Dulu di Madinah",
+          "until": "Kalau ada keperluan"
+        },
+        {
+          "background": "dawn",
+          "at": "Kalau ada keperluan",
+          "until": "Ahli tafsir"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        },
+        {
+          "character": "friend",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Innamal mu'minūnal-ladzīna āmanū billāhi wa rasūlihī, wa idzā kānū ma'ahū 'alā amrin jāmi'il lam yadzhabū ḥattā yasta'dzinūh.",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "إِنَّمَا الْمُؤْمِنُونَ الَّذِينَ آمَنُوا بِاللَّهِ وَرَسُولِهِ وَإِذَا كَانُوا مَعَهُ عَلَىٰ أَمْرٍ جَامِعٍ لَّمْ يَذْهَبُوا حَتَّىٰ يَسْتَأْذِنُوهُ",
+        "latin": "Innamal mu'minūnal-ladzīna āmanū billāhi wa rasūlihī, wa idzā kānū ma'ahū 'alā amrin jāmi'il lam yadzhabū ḥattā yasta'dzinūh.",
+        "meaning": "Sesungguhnya orang mukmin adalah mereka yang beriman kepada Allah dan Rasul-Nya. Apabila mereka bersama Rasulullah dalam suatu urusan bersama, mereka tidak pergi sebelum meminta izin kepadanya. (QS. An-Nur: 62, bagian awal ayat)"
+      }
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya: 'Sesungguhnya orang mukmin adalah mereka yang beriman kepada Allah dan Rasul-Nya. Apabila mereka bersama Rasulullah dalam suatu urusan bersama, mereka tidak pergi sebelum meminta izin.' Dari ayat ini kita belajar: orang beriman minta izin dulu sebelum pergi. Begitu juga kepada Ayah dan Ibu. Mau pergi ke mana pun, izin dulu. Jangan pergi sendiri, atau hanya dengan teman.",
+      "background": "playground",
+      "characters": [
+        "mother",
+        "mamas",
+        "friend"
+      ],
+      "expression": "calm",
+      "screenText": "Izin dulu, ya",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders",
+          "at": "Dari ayat ini"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        },
+        {
+          "character": "friend",
+          "expression": "thinking",
+          "at": "Jangan pergi sendiri"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Maafkan Mamas, Bu. Mulai sekarang, Mamas izin dulu. Yuk, adik-adik, ikut Mamas bilang: 'Ibu, boleh aku pergi main?'",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "mother",
+        "friend"
+      ],
+      "expression": "happy",
+      "screenText": "Ibu, boleh aku main?",
+      "voiceTone": "menyesal lalu ceria",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "hugging"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Yuk, adik-adik"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Ali pulang dan minta maaf kepada ibunya. Lalu, apa kejutan Ibu? Ternyata perkedel bulat-bulat, mirip bola! Mochi ikut mengendus, kaus kaki masih di kepalanya. Mamas melepas kaus kaki itu pelan-pelan. Meong! Mochi senang sekali. Ingat ya, adik-adik: ke mana pun pergi, izin Ayah dan Ibu dulu. Assalamu'alaikum!",
+      "background": "kitchen",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Izin dulu, ya!",
+      "props": [
+        "rice-plate"
+      ],
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Mochi ikut mengendus"
+        },
+        {
+          "character": "mamas",
+          "action": "carrying-cat",
+          "at": "Mamas melepas"
+        },
+        {
+          "character": "mochi",
+          "action": "licking",
+          "at": "Meong"
+        }
+      ],
+      "requestedAction": {
+        "name": "removing-sock-from-cat",
+        "character": "mamas",
+        "description": "Mamas berjongkok di depan Mochi yang kepalanya tertutup kaus kaki biru, lalu dengan kedua tangan menarik kaus kaki itu pelan-pelan dan lembut sampai lepas; Mochi menggeleng sebentar lalu mengusapkan badannya ke kaki Mamas dengan senang."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Ternyata perkedel"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Mochi ikut"
+        },
+        {
+          "character": "mother",
+          "expression": "calm",
+          "at": "Ingat ya"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Adab Minta Izin Sebelum Pergi | Mamas Main Tanpa Izin Ibu",
+    "description": "Cerita islami anak tentang adab minta izin sebelum pergi. Mamas pergi main bola bersama Ali tanpa izin Ibu, lalu belajar kenapa harus izin dulu.\n\nIbu selesai memasak kejutan, tapi Mamas tidak ada di rumah. Ibu mencari ke ruang tamu, ke halaman, sampai ke rumah Ali. Ternyata Mamas dan Ali sedang main bola di taman bermain. Bolanya menggelinding ke dekat jalan, lalu ada motor lewat. Mamas jadi takut karena tidak ada orang dewasa. Ibu datang, memeluk Mamas, dan menjelaskan dengan lembut.\n\nPelajaran hari ini:\n• Minta izin Ayah dan Ibu sebelum pergi ke mana pun.\n• Allah selalu menjaga kita, dan Allah juga menyuruh kita berhati-hati.\n• Kalau salah, segera minta maaf dan berjanji memperbaiki diri.\n\nDalil: QS. An-Nur ayat 62 (bagian awal). Orang beriman tidak pergi sebelum meminta izin kepada Rasulullah ﷺ. Sebagian ahli tafsir, misalnya al-Wahidi dalam Asbabun Nuzul yang menukil riwayat Ibnu Ishaq, mengaitkan ayat ini dengan penggalian parit (Khandaq). Riwayat itu sanadnya tidak kuat, jadi di video ini disebut \"berkaitan\", bukan sebagai kepastian. Di sini ayat dipakai sebagai pelajaran tentang adab minta izin.\n\nAyah dan Bunda, yuk dampingi si kecil menonton. Setelah itu, latih bersama kalimat \"Ibu, boleh aku pergi main?\". Tonton juga cerita Mamas lainnya di seri Asbabun Nuzul.\n\n#CeritaIslamiAnak #AdabAnakMuslim #AsbabunNuzul",
+    "tags": [
+      "cerita islami anak",
+      "adab minta izin",
+      "adab minta izin untuk anak",
+      "izin orang tua sebelum pergi",
+      "cerita anak muslim",
+      "kartun islami anak",
+      "asbabun nuzul untuk anak",
+      "QS An-Nur ayat 62",
+      "adab anak muslim",
+      "belajar akhlak anak",
+      "cerita Mamas dan Ibu",
+      "dongeng islami anak 4-6 tahun",
+      "keselamatan anak bermain",
+      "kisah perang khandaq untuk anak"
+    ],
+    "thumbnailText": "Izin Ibu Dulu, Ya!"
+  },
+  "audioPerScene": [
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-1-ai-mxvlm5tl.wav",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-2-ai-mxx8mdh3.wav",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-3-ai-mxx8pmhy.wav",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-4-ai-mxx8pxsg.wav",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-5-ai-mxyi0dl7.wav",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-6-ai-mxyi0x78.wav",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-7-ai-mxyi1yqb.wav",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-8-ai-mxyi2xt3.wav",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-9-ai-mxyi3lol.wav",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-10-ai-mxyi4ar1.wav",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-11-ai-mxyi5lgu.wav",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-12-ai-mxyi6nri.wav",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-13-mxvqilzr.mp3",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-14-ai-mxyi7zua.wav",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-15-ai-mxyi8m7d.wav",
+    null
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false
+  ],
+  "aiVoiceModels": {
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-1-ai-mxvlm5tl.wav": "gemini-2.5-flash-preview-tts",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-2-ai-mxx8mdh3.wav": "gemini-2.5-flash-preview-tts",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-3-ai-mxx8pmhy.wav": "gemini-2.5-flash-preview-tts",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-4-ai-mxx8pxsg.wav": "gemini-2.5-flash-preview-tts",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-5-ai-mxyi0dl7.wav": "gemini-2.5-flash-preview-tts",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-6-ai-mxyi0x78.wav": "gemini-2.5-flash-preview-tts",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-7-ai-mxyi1yqb.wav": "gemini-2.5-flash-preview-tts",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-8-ai-mxyi2xt3.wav": "gemini-2.5-flash-preview-tts",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-9-ai-mxyi3lol.wav": "gemini-2.5-flash-preview-tts",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-10-ai-mxyi4ar1.wav": "gemini-2.5-flash-preview-tts",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-11-ai-mxyi5lgu.wav": "gemini-2.5-flash-preview-tts",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-12-ai-mxyi6nri.wav": "gemini-2.5-flash-preview-tts",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-14-ai-mxyi7zua.wav": "gemini-2.5-flash-preview-tts",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-15-ai-mxyi8m7d.wav": "gemini-2.5-flash-preview-tts"
+  },
+  "recordingMode": "per-scene"
 }

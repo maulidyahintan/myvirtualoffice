@@ -1,8 +1,8 @@
 {
   "id": "takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59",
   "created": "2026-12-16T04:52:29.397Z",
-  "modified": "2026-12-18T14:10:14.324Z",
-  "status": "needs_audio",
+  "modified": "2026-12-21T15:40:12.743Z",
+  "status": "scheduled",
   "idea": {
     "title": "Takut Ditinggal Ibu di Gerbang Sekolah! Ibu Titipkan Mamas kepada Allah",
     "series": "kisah-sebelum-tidur",
@@ -78,6 +78,76 @@
       "time": "2026-12-18T14:10:14.324Z",
       "by": "pengisi-suara",
       "message": "1 adegan diisi suara AI · berhenti: Episode ini sudah memakai suara model cadangan, dan jatahnya habis hari ini; supaya suaranya tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±17 jam 50 menit lagi) · rekam sendiri adegan 2, 3"
+    },
+    {
+      "time": "2026-12-20T08:15:32.007Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-20T08:15:33.001Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 2 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-20T08:16:02.665Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (1/2)"
+    },
+    {
+      "time": "2026-12-20T08:16:36.011Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (2/2)"
+    },
+    {
+      "time": "2026-12-20T08:16:36.012Z",
+      "by": "pengisi-suara",
+      "message": "2 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-12-20T08:16:43.200Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-20T08:16:43.900Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-20T08:19:36.371Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-21T15:39:56.963Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-24 12:00"
+    },
+    {
+      "time": "2026-12-21T15:39:58.089Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-21T15:40:11.094Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-12-21T15:40:11.095Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-24T05:00:00.000Z"
+    },
+    {
+      "time": "2026-12-21T15:40:11.097Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-12-21T15:40:12.743Z",
+      "by": "channel-manager",
+      "message": "Gagal mengirim ke Facebook: Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
     }
   ],
   "script": {
@@ -288,8 +358,8 @@
   "recordingMode": "per-scene",
   "audioPerScene": [
     "audio/takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59-adegan-1-ai-mxt2f6wf.wav",
-    null,
-    null
+    "audio/takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59-adegan-2-ai-mxvkneco.wav",
+    "audio/takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59-adegan-3-ai-mxvko42z.wav"
   ],
   "sceneOffsets": [
     null,
@@ -298,13 +368,127 @@
   ],
   "aiVoiceScenes": [
     true,
-    false,
-    false
+    true,
+    true
   ],
   "aiVoiceModels": {
     "audio/takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59-adegan-1-ai-mxpqlje1.wav": "gemini-2.5-flash-preview-tts",
     "audio/takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59-adegan-4-ai-mxpqm5z1.wav": "gemini-2.5-flash-preview-tts",
-    "audio/takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59-adegan-1-ai-mxt2f6wf.wav": "gemini-2.5-flash-preview-tts"
+    "audio/takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59-adegan-1-ai-mxt2f6wf.wav": "gemini-2.5-flash-preview-tts",
+    "audio/takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59-adegan-2-ai-mxvkneco.wav": "gemini-2.5-flash-preview-tts",
+    "audio/takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59-adegan-3-ai-mxvko42z.wav": "gemini-2.5-flash-preview-tts"
   },
-  "statusNote": "Dipulihkan setelah perubahan tidak sengaja dibuang"
+  "statusNote": "Terjadwal tayang 2026-12-24T05:00:00.000Z",
+  "audioFile": "audio/takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59-gabung.wav",
+  "render": {
+    "video": "takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59.mp4",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 11.633333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.006083,
+              "end": 1.385812
+            },
+            {
+              "start": 2.841583,
+              "end": 3.476271
+            },
+            {
+              "start": 7.418625,
+              "end": 8.316104
+            }
+          ],
+          "seconds": 11.04
+        }
+      },
+      {
+        "start": 11.633333333333333,
+        "duration": 30.466666666666665,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.451417,
+              "end": 2.184063
+            },
+            {
+              "start": 5.003854,
+              "end": 5.896708
+            },
+            {
+              "start": 9.553458,
+              "end": 10.763354
+            },
+            {
+              "start": 15.496021,
+              "end": 17.145
+            },
+            {
+              "start": 24.514229,
+              "end": 25.896625
+            },
+            {
+              "start": 27.380187,
+              "end": 28.250812
+            }
+          ],
+          "seconds": 29.87
+        }
+      },
+      {
+        "start": 42.1,
+        "duration": 21.6,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.342729,
+              "end": 1.798917
+            },
+            {
+              "start": 3.118688,
+              "end": 3.523354
+            },
+            {
+              "start": 5.406458,
+              "end": 6.076313
+            },
+            {
+              "start": 6.808479,
+              "end": 7.205021
+            },
+            {
+              "start": 9.835729,
+              "end": 10.547667
+            },
+            {
+              "start": 12.642604,
+              "end": 13.140146
+            },
+            {
+              "start": 14.5245,
+              "end": 15.287229
+            },
+            {
+              "start": 16.579625,
+              "end": 17.220708
+            }
+          ],
+          "seconds": 19.98
+        }
+      }
+    ],
+    "time": "2026-12-20T08:19:36.370Z"
+  },
+  "selectedSchedule": "2026-12-24T05:00:00.000Z",
+  "youtube": {
+    "videoId": "sLwCCm_4ArM",
+    "url": "https://www.youtube.com/watch?v=sLwCCm_4ArM",
+    "publishTime": "2026-12-24T05:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
+  }
 }

@@ -1,7 +1,7 @@
 {
   "id": "kenapa-turun-surat-ad-dhuha-allah-tidak--c7fd",
   "created": "2026-11-13T00:52:53.162Z",
-  "modified": "2026-12-16T04:47:34.167Z",
+  "modified": "2026-12-20T08:11:05.770Z",
   "status": "scheduled",
   "idea": {
     "title": "Kenapa Turun Surat Ad-Dhuha? Allah Tidak Pernah Meninggalkan Kita",
@@ -1027,7 +1027,7 @@
     "diejek-teman-cara-islami-anak-tidak-memb-b00e"
   ],
   "retention": {
-    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "measuredAt": "2026-12-20T07:09:33.710Z",
     "videoId": "HQ2_otXltD8",
     "videoSeconds": 316,
     "scenes": [
@@ -1035,128 +1035,128 @@
         "scene": 1,
         "start": 5,
         "end": 19.866666666666667,
-        "audienceStart": 0.8002468354430379,
-        "audienceEnd": 0.5298341772151899,
-        "leftShare": 0.3379115620971377
+        "audienceStart": 0.8038177215189873,
+        "audienceEnd": 0.5330852320675105,
+        "leftShare": 0.33680831139162903
       },
       {
         "scene": 2,
         "start": 19.866666666666667,
         "end": 32.56666666666666,
-        "audienceStart": 0.5298341772151899,
-        "audienceEnd": 0.41263248945147685,
-        "leftShare": 0.2212044688768956
+        "audienceStart": 0.5330852320675105,
+        "audienceEnd": 0.40525485232067515,
+        "leftShare": 0.2397935115385953
       },
       {
         "scene": 3,
         "start": 32.56666666666667,
         "end": 52.5,
-        "audienceStart": 0.4126324894514768,
-        "audienceEnd": 0.30495316455696203,
-        "leftShare": 0.2609569717538619
+        "audienceStart": 0.4052548523206751,
+        "audienceEnd": 0.2994829113924051,
+        "leftShare": 0.26100104742132346
       },
       {
         "scene": 4,
         "start": 52.5,
         "end": 80.93333333333334,
-        "audienceStart": 0.30495316455696203,
-        "audienceEnd": 0.24747383966244726,
-        "leftShare": 0.18848574658348305
+        "audienceStart": 0.2994829113924051,
+        "audienceEnd": 0.24305147679324896,
+        "leftShare": 0.18842956460115168
       },
       {
         "scene": 5,
         "start": 80.93333333333334,
         "end": 85.93333333333334,
-        "audienceStart": 0.24747383966244726,
-        "audienceEnd": 0.2615649789029535,
+        "audienceStart": 0.24305147679324896,
+        "audienceEnd": 0.25692911392405055,
         "leftShare": 0
       },
       {
         "scene": 6,
         "start": 85.93333333333334,
         "end": 99.73333333333333,
-        "audienceStart": 0.2615649789029535,
-        "audienceEnd": 0.3011135021097046,
+        "audienceStart": 0.25692911392405055,
+        "audienceEnd": 0.29574514767932486,
         "leftShare": 0
       },
       {
         "scene": 7,
         "start": 99.73333333333333,
         "end": 106.76666666666667,
-        "audienceStart": 0.3011135021097046,
-        "audienceEnd": 0.2727,
-        "leftShare": 0.09436143484310688
+        "audienceStart": 0.29574514767932486,
+        "audienceEnd": 0.26789999999999997,
+        "leftShare": 0.09415250900250527
       },
       {
         "scene": 8,
         "start": 106.76666666666667,
         "end": 126.2,
-        "audienceStart": 0.2727,
-        "audienceEnd": 0.2533544303797468,
-        "leftShare": 0.07094084935919764
+        "audienceStart": 0.26789999999999997,
+        "audienceEnd": 0.24886708860759493,
+        "leftShare": 0.07104483535798822
       },
       {
         "scene": 9,
         "start": 126.2,
         "end": 137.9,
-        "audienceStart": 0.2533544303797468,
-        "audienceEnd": 0.21313164556962028,
-        "leftShare": 0.15876092930302255
+        "audienceStart": 0.24886708860759493,
+        "audienceEnd": 0.20927911392405066,
+        "leftShare": 0.15907276010274396
       },
       {
         "scene": 10,
         "start": 137.9,
         "end": 161.33333333333334,
-        "audienceStart": 0.21313164556962028,
-        "audienceEnd": 0.19900168776371313,
-        "leftShare": 0.06629685501720362
+        "audienceStart": 0.20927911392405066,
+        "audienceEnd": 0.19542362869198318,
+        "leftShare": 0.06620577167149022
       },
       {
         "scene": 11,
         "start": 161.33333333333334,
         "end": 191.60000000000002,
-        "audienceStart": 0.19900168776371313,
-        "audienceEnd": 0.2,
+        "audienceStart": 0.19542362869198318,
+        "audienceEnd": 0.19640000000000002,
         "leftShare": 0
       },
       {
         "scene": 12,
         "start": 191.6,
         "end": 208.43333333333334,
-        "audienceStart": 0.2,
-        "audienceEnd": 0.1818,
-        "leftShare": 0.09100000000000008
+        "audienceStart": 0.19640000000000002,
+        "audienceEnd": 0.17859999999999998,
+        "leftShare": 0.09063136456211829
       },
       {
         "scene": 13,
         "start": 208.43333333333334,
         "end": 227.63333333333333,
-        "audienceStart": 0.1818,
-        "audienceEnd": 0.1636,
-        "leftShare": 0.10011001100110006
+        "audienceStart": 0.17859999999999998,
+        "audienceEnd": 0.1607,
+        "leftShare": 0.10022396416573331
       },
       {
         "scene": 14,
         "start": 227.63333333333333,
         "end": 242.93333333333334,
-        "audienceStart": 0.1636,
-        "audienceEnd": 0.14550000000000002,
-        "leftShare": 0.11063569682151575
+        "audienceStart": 0.1607,
+        "audienceEnd": 0.1429,
+        "leftShare": 0.11076540136901059
       },
       {
         "scene": 15,
         "start": 242.93333333333334,
         "end": 270.73333333333335,
-        "audienceStart": 0.14550000000000002,
-        "audienceEnd": 0.0909,
-        "leftShare": 0.375257731958763
+        "audienceStart": 0.1429,
+        "audienceEnd": 0.08929999999999999,
+        "leftShare": 0.37508747375787266
       },
       {
         "scene": 16,
         "start": 270.73333333333335,
         "end": 307.1666666666667,
-        "audienceStart": 0.0909,
-        "audienceEnd": 0.17807552742616023,
+        "audienceStart": 0.08929999999999999,
+        "audienceEnd": 0.1749369198312235,
         "leftShare": 0
       }
     ]

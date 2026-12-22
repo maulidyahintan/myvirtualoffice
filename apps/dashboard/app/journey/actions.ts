@@ -12,7 +12,14 @@ import {
   JOURNEY_BUSY_STATUSES,
   JOURNEY_REEL_PLATFORMS,
   MAX_JOURNEY_PER_DAY,
+  applyScriptEdits,
+  isLongJourney,
+  nextLongVideoSlot,
+  nextCarouselTime,
+  nextReelSlot,
   createJourneyIdeaPost,
+  isEditableScriptField,
+  scriptChanged,
   isJourneyAutoPlatform,
   isYoutubeConnected,
   journeyUploadMarker,
@@ -156,6 +163,25 @@ export async function approveJourneyScript(form: FormData) {
   refresh(post.id);
 }
 
+/**
+ * One field of the script typed in place by the owner while checking it. Answers why it was not saved, or nothing.
+ */
+export async function saveJourneyScriptField(id: string, field: string, value: string): Promise<string | undefined> {
+  const post = getJourneyPost(id);
+  if (!post?.script || post.status !== 'needs_script_approval' || isBusy(`journey-${post.id}`)) return 'Naskah ini sudah tidak bisa diedit';
+  if (!isEditableScriptField(field)) return 'Bagian ini tidak bisa diedit';
+  const result = applyScriptEdits(post.script, (name) => (name === field ? value : undefined));
+  if (!result.script) return result.problems.join('; ');
+  if (scriptChanged(post.script, result.script)) {
+    updateJourneyPost(post.id, (p) => {
+      p.script = result.script;
+      p.log.push({ time: new Date().toISOString(), by: 'pemilik', message: 'Naskah diedit sendiri' });
+    });
+    refresh(post.id);
+  }
+  return undefined;
+}
+
 /** Rewrite the script following the owner's notes. */
 export async function reviseJourneyScript(form: FormData) {
   const post = idlePost(form);
@@ -203,16 +229,37 @@ export async function reanimateJourney(form: FormData) {
 }
 
 /** The owner watched the reel and checked the slides: ready to post by hand. */
+/** A watched long video takes the next free daily long-video slot and goes up to YouTube by itself. */
+async function approveLongVideo(id: string, slot: string | undefined) {
+  updateJourneyPost(id, (p) => {
+    p.scheduledFor = slot;
+  });
+  setJourneyStatus(id, 'ready', 'pemilik', `Video panjang disetujui${slot ? `; tayang di YouTube ${slot.replace('T', ' ')}` : ''}`);
+  if (await isDriveConnected()) startDriveUpload(id);
+  if (isYoutubeConnected('journey')) startYoutubeUpload(id);
+  refresh(id);
+}
+
 export async function approveJourneyReel(form: FormData) {
   const post = idlePost(form);
   if (post?.status !== 'needs_review') return;
   const cfg = loadConfig();
   const now = isoToLocal(new Date().toISOString(), cfg.timeZone).slice(0, 16);
-  const slot = approvalSlot(post, listJourneyPosts(), journeyPostTimes(cfg.journeySchedule?.times), now);
+  const posts = listJourneyPosts();
+  if (isLongJourney(post)) return approveLongVideo(post.id, nextLongVideoSlot(posts, now, post.id));
+  const slot = approvalSlot(post, posts, journeyPostTimes(cfg.journeySchedule?.times), now);
+  // Instagram, Facebook and TikTok take the next free reel peak, the carousel the next free carousel time (two a day each)
+  const reelSlot = nextReelSlot(posts, now, new Set([post.id]));
+  const carouselAt = nextCarouselTime(posts, now, new Set([post.id]));
   updateJourneyPost(post.id, (p) => {
     p.scheduledFor = slot;
+    p.reelSlot = reelSlot;
+    p.carouselAt = carouselAt;
   });
-  setJourneyStatus(post.id, 'ready', 'pemilik', `Disetujui${slot ? `; tayang di YouTube ${slot.replace('T', ' ')}` : ''}. Platform lain diposting manual kapan saja lalu dicentang`);
+  const youtube = slot ? `; tayang di YouTube ${slot.replace('T', ' ')}` : '';
+  const social = reelSlot ? `; reels sosmed ${reelSlot.date} ${reelSlot.plan === 'morning' ? 'pagi' : 'malam'}` : '';
+  const carousel = carouselAt ? `; carousel ${carouselAt.replace('T', ' ')}` : '';
+  setJourneyStatus(post.id, 'ready', 'pemilik', `Disetujui${youtube}${social}${carousel}. Diposting manual sesuai jadwal lalu dicentang`);
   // the approved files go to the owner's Google Drive, and the Short to YouTube, by themselves once connected
   if (await isDriveConnected()) startDriveUpload(post.id);
   if (isYoutubeConnected('journey')) startYoutubeUpload(post.id);
