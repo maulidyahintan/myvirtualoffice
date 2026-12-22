@@ -219,6 +219,10 @@ oleh template animasi Remotion milik channel.
 - Teman (Ali) saja: `swinging` (duduk di dudukan ayunan, kedua tangan memegang tali, berayun maju-mundur pelan;
   kaki terjulur saat maju dan ditekuk saat mundur; ayunannya ikut tergambar; pakai `at` supaya mulai dari diam).
   Cocok di playground, yard, atau school-yard saat bermain dengan gembira atau bergantian main ayunan.
+- Teman (Ali) saja: `holding-friends-arm` (berdiri di kiri Mamas dan memegang lengan Mamas pelan dengan kedua tangan,
+  menahannya supaya tidak berjalan ke pagar; badannya sedikit condong ke belakang, ragu; Mamas harus ada di adegan,
+  lengannya otomatis terjulur ke belakang ke tangan Ali). Cocok di yard, garden, atau playground saat Ali ragu dan
+  mengajak Mamas jangan pergi ke luar pagar; pakai expression "thinking"/"sad", pakai `at` supaya pas.
 - Mamas saja: `stomping-arms-crossed` (berdiri membelakangi gawang bola dengan bahu turun dan kedua tangan terlipat
   di dada, lalu menghentakkan satu kaki pelan dua kali tanda kesal, tanpa berteriak; gawangnya ikut tergambar; pakai
   `at` supaya hentakannya pas, expression "sad"). Cocok di playground, yard, atau school-yard saat Mamas kesal

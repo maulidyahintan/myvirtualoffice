@@ -25,6 +25,7 @@ import { SHOULDERS_CHILD_OFFSET_RIG } from './characters/holdingShoulders';
 import { CHECK_CHILD_OFFSET_RIG } from './characters/checkingHands';
 import { approach, bedClimbY, childApproachGoal, hugArmAims } from './characters/interactions';
 import { handshakePair } from './characters/shakingHands';
+import { armHoldPair } from './characters/holdingFriendsArm';
 import { actionLeader, actionShown, drawOrder, mochiLeavesRow, rowAtStart, stageInteractions } from './characters/staging';
 import { FRONT_DOOR, FrontDoor } from './backgrounds/HouseFront';
 import { DOOR_STANCE_X, doorOpen, doorReach, placeAroundDoor } from './backgrounds/door';
@@ -789,6 +790,14 @@ export const SceneView: React.FC<{
   const iDisalami = staging.handshakePartner ? urut.indexOf(staging.handshakePartner) : -1;
   const salaman = iSalam >= 0 && iDisalami >= 0 ? handshakePair(xs[iSalam], xs[iDisalami], { giver: tinggiDari(urut[iSalam]), partner: tinggiDari(urut[iDisalami]) }) : undefined;
   if (salaman) [xs[iSalam], xs[iDisalami]] = [salaman.giverX, salaman.partnerX];
+  // holding Mamas's arm: Ali stands at Mamas's left, close enough for Mamas's stretched-back arm to reach his hands
+  const iPemegang = urut.findIndex((id) => id === 'friend' && aktif.actions?.some((a) => a.character === id && a.action === 'holding-friends-arm'));
+  const iDipegangLengan = iPemegang >= 0 ? urut.indexOf('mamas') : -1;
+  const lenganDipegang = iPemegang >= 0 && iDipegangLengan >= 0;
+  if (lenganDipegang) {
+    const pasangan = armHoldPair(xs[iPemegang], xs[iDipegangLengan], tinggiDari('friend'));
+    [xs[iPemegang], xs[iDipegangLengan]] = [pasangan.holderX, pasangan.heldX];
+  }
   // a child walking up to someone (action 'approaching'): from its spot to beside them, legs stepping
   const jalanAnak = new Map<number, { step: number | null; facing: -1 | 1 }>();
   urut.forEach((id, i) => {
@@ -816,7 +825,9 @@ export const SceneView: React.FC<{
   // Mother is drawn before the child she hugs, so her arm can lie over the child
   // ...and drawn after the child whose face she dries, so the towel lies on the child's face
   // ...and after the child whose shoulders she holds, so her hands lie on the child's shoulders
-  const urutanGambar = iDisentuh >= 0 && iIbu >= 0 ? drawOrder(urut.length, iDisentuh, iIbu) : drawOrder(urut.length, iIbu, iDipeluk);
+  let urutanGambar = iDisentuh >= 0 && iIbu >= 0 ? drawOrder(urut.length, iDisentuh, iIbu) : drawOrder(urut.length, iIbu, iDipeluk);
+  // ...and Ali, holding Mamas's arm, is drawn after Mamas, so his hands lie on Mamas's arm
+  if (lenganDipegang && iDisentuh < 0 && iDipeluk < 0) urutanGambar = drawOrder(urut.length, iDipegangLengan, iPemegang);
   const iPembicara = urut.findIndex((id) => id === data.speaker);
 
   // titik wajah tiap karakter & tengah rombongan, untuk membidik kamera
@@ -1058,14 +1069,16 @@ export const SceneView: React.FC<{
             // the two children shaking hands already stand together and move as one pair
             const bersalaman = Boolean(salaman) && (i === iSalam || i === iDisalami);
             const sisiSalam = i === iDisalami ? salaman?.partnerSide : salaman?.side;
-            const masuk: Entrance = sebelumnya.includes(id) || dalamPelukan || disentuh || bersalaman || i === iPembuka || duduk ? 'ada' : vertikal || xs[i] === 960 ? 'muncul' : xs[i] < 960 ? 'kiri' : 'kanan';
+            // ...and so do Ali and Mamas, whose arm he holds
+            const memegangLengan = lenganDipegang && (i === iPemegang || i === iDipegangLengan);
+            const masuk: Entrance = sebelumnya.includes(id) || dalamPelukan || disentuh || bersalaman || memegangLengan || i === iPembuka || duduk ? 'ada' : vertikal || xs[i] === 960 ? 'muncul' : xs[i] < 960 ? 'kiri' : 'kanan';
             const aksiIni = aktif.actions?.find((a) => a.character === id);
             const gaya = gerakHidup(id, i, frame, {
               bicara: data.speaker === id,
               mendengar: i !== iPembicara && iPembicara >= 0,
               lihatX,
               // the hug pair stays still, so Mother's arm stays on the child's shoulders
-              beraksi: (!!aksiIni && aksiIni.action !== 'circling') || dalamPelukan || disentuh || bersalaman,
+              beraksi: (!!aksiIni && aksiIni.action !== 'circling') || dalamPelukan || disentuh || bersalaman || memegangLengan,
               aksi: aksiIni?.action,
             });
             if (gaya.lihatX !== undefined) lihatX = gaya.lihatX;
@@ -1118,6 +1131,7 @@ export const SceneView: React.FC<{
                   // the friend takes the hand in step with Mamas, so both hands shake together
                   actionStart={startOf(actionLeader(bersalaman ? urut[iSalam] : id, diperiksa))}
                   handshakeSide={bersalaman ? sisiSalam : undefined}
+                  armHoldStart={memegangLengan ? startOf('friend') : undefined}
                   listening={iPembicara >= 0 && i !== iPembicara}
                   langkah={jalanAnak.get(i)?.step ?? undefined}
                 />
