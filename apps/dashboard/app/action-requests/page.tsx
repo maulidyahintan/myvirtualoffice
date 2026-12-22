@@ -4,7 +4,8 @@ import {
   ACTION_REQUEST_GROUPS,
   ACTION_REQUEST_STATUS_LABEL,
   STATUS_LABEL,
-  countActionSteps,
+  hasEpisodeAired,
+  pruneActionRequestsOfAiredEpisodes,
   episodeActionNeeds,
   episodesWithActionRequests,
   groupActionRequests,
@@ -23,7 +24,7 @@ import { AutoRefresh } from '@/components/AutoRefresh';
 import { SubmitButton } from '@/components/SubmitButton';
 import { StayInPlaceForm } from '@/components/StayInPlaceForm';
 import { EpisodeActionNeeds, actionStepSummary } from '@/components/EpisodeActionNeeds';
-import { orderEpisodeCards } from '@/lib/actionNeedsView';
+import { openActionNeeds, orderEpisodeCards } from '@/lib/actionNeedsView';
 
 export const dynamic = 'force-dynamic';
 
@@ -58,7 +59,7 @@ function sceneOf(id: string, scene: number) {
 /** Whether an episode still waits to air; a deleted one no longer waits for anything. */
 function isEpisodeWaiting(id: string): boolean {
   try {
-    return getEpisode(id).status !== 'published';
+    return !hasEpisodeAired(getEpisode(id), Date.now());
   } catch {
     return false; // the episode was deleted after it asked for the action
   }
@@ -202,27 +203,26 @@ function BoardColumn({ group, requests, isFolded, toggleHref }: { group: ActionR
 function waitingEpisode(id: string) {
   try {
     const ep = getEpisode(id);
-    return ep.status === 'published' ? undefined : ep;
+    return hasEpisodeAired(ep, Date.now()) ? undefined : ep;
   } catch {
     return undefined; // the episode was deleted after it asked for its actions
   }
 }
 
-/** One card per episode still waiting to air: the new actions it asked for and what each still needs. */
+/** One card per episode still waiting to air, newest on top: only the new actions it still needs worked on. */
 function EpisodeView({ requests }: { requests: ActionRequest[] }) {
   const cards = episodesWithActionRequests(requests).flatMap((id) => {
     const ep = waitingEpisode(id);
     if (!ep) return [];
-    const needs = episodeActionNeeds(requests, id, (scene, action) => sceneUsesAction(ep.scenes?.[scene - 1], action));
+    const needs = openActionNeeds(episodeActionNeeds(requests, id, (scene, action) => sceneUsesAction(ep.scenes?.[scene - 1], action)));
     if (!needs.length) return [];
-    const counts = countActionSteps(needs);
-    return [{ id, ep, needs, open: counts.build + counts.review + counts.apply, airTime: ep.youtube?.publishTime ?? ep.selectedSchedule }];
+    return [{ id, ep, needs, created: ep.created, airTime: ep.youtube?.publishTime ?? ep.selectedSchedule }];
   });
-  if (!cards.length) return <p className="muted">Tidak ada episode yang menunggu aksi baru.</p>;
+  if (!cards.length) return <p className="muted">Semua aksi baru untuk episode yang belum tayang sudah dipakai.</p>;
   return (
     <div className="stack">
-      {orderEpisodeCards(cards).map(({ id, ep, needs, open, airTime }) => (
-        <details key={id} className="panel" open={open > 0}>
+      {orderEpisodeCards(cards).map(({ id, ep, needs, airTime }) => (
+        <details key={id} className="panel" open>
           <summary className="row" style={{ justifyContent: 'space-between', gap: 8, cursor: 'pointer' }}>
             <span>
               <b>{ep.script?.title ?? ep.idea.title}</b>{' '}
@@ -231,7 +231,7 @@ function EpisodeView({ requests }: { requests: ActionRequest[] }) {
                 {airTime ? ` · tayang ${new Date(airTime).toLocaleString('id-ID', { dateStyle: 'medium', timeStyle: 'short' })}` : ''}
               </span>
             </span>
-            <span className={`badge ${open ? 'tunggu' : 'selesai'}`}>{actionStepSummary(needs)}</span>
+            <span className="badge tunggu">{actionStepSummary(needs)}</span>
           </summary>
           <div className="stack" style={{ gap: 8, marginTop: 8 }}>
             <Link href={`/episode/${id}`} className="kecil">
@@ -248,6 +248,8 @@ function EpisodeView({ requests }: { requests: ActionRequest[] }) {
 export default async function NewActionsPage({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
   const sp = await searchParams;
   const opened = new Set(String(sp.open ?? '').split(',').filter(Boolean));
+  // unbuilt requests of episodes that aired (or were deleted) can no longer help: drop them so they don't confuse
+  pruneActionRequestsOfAiredEpisodes(isEpisodeWaiting);
   const requests = listActionRequests();
   const running = requests.some((r) => r.status === 'building' || isBusy(`aksi-${r.name}`));
   const isBoard = sp.tampil === 'papan';

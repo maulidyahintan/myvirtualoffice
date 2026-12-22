@@ -3,6 +3,7 @@ import { Fredoka, Plus_Jakarta_Sans } from 'next/font/google';
 import {
   WAITING_STATUSES,
   groupActionRequests,
+  hasEpisodeAired,
   journeyWaitingForOwner,
   listActionRequests,
   listEpisodes,
@@ -36,7 +37,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   const siapTayang = episodes.filter((e) => e.status === 'needs_video_approval' && !e.draftedAt).length;
   // actions the Director asked for, waiting for the owner to have them built or approved
   // (TODO and PREVIEW only: a request whose episodes all aired was missed and no longer waits)
-  const waitingEpisodeIds = new Set(episodes.filter((e) => e.status !== 'published').map((e) => e.id));
+  const now = Date.now();
+  const waitingEpisodeIds = new Set(episodes.filter((e) => !hasEpisodeAired(e, now)).map((e) => e.id));
   const actionGroups = groupActionRequests(listActionRequests(), (id) => waitingEpisodeIds.has(id));
   const aksiMenunggu = actionGroups.todo.filter((r) => r.status === 'requested').length + actionGroups.preview.length;
   // digital products to review, or ready to upload by hand

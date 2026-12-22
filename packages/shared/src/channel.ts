@@ -285,6 +285,7 @@ const ACTION_PERFORMERS: Partial<Record<Action, readonly Character[]>> = {
   'performing-salah': CHILDREN,
   'shaking-pillow': ['mamas'],
   'pointing-at-sky': ['mamas'],
+  'pointing-over-fence': ['mamas'],
   'waving-goodbye': ['mamas'],
   // Mother is drawn inside Mamas's picture, kneeling beside the desk
   'ducking-under-desk': ['mamas'],
@@ -313,6 +314,8 @@ const ACTION_PERFORMERS: Partial<Record<Action, readonly Character[]>> = {
   'pointing-at-cat': ['mamas'],
   'waving-shovel-at-waves': ['mamas'],
   'eating-rice-right-hand': ['mamas'],
+  // Mochi is drawn inside Mamas's picture, squatting beside it
+  'petting-cat': ['mamas'],
   // Ali is drawn inside Mamas's picture, on the other rope
   'tugging-swing-rope': ['mamas'],
   'covering-mouth-with-hand': ['mother', 'mamas'],

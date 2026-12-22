@@ -39,6 +39,11 @@ oleh template animasi Remotion milik channel.
   berurutan (`at`), perubahan ekspresi (`moods` + `at`), dan kilat (`lightningAt`). Kamera otomatis memotong
   di setiap kejadian (zoom cepat saat kaget, shot lebar saat tokoh berpindah, close-up pada yang beraksi).
   Saat Ibu menjelaskan panjang, Mamas cukup `happy` (otomatis mendengarkan dengan antusias, tanpa melompat).
+- **Manfaatkan aksi yang sudah dibuat.** Channel ini sudah punya banyak aksi khusus (mencuci tangan, wudhu,
+  makan nasi dengan tangan kanan, menggandeng lengan teman, Mochi mengejar pita, melompat ke keranjang, dan
+  lainnya; daftar terbarunya ada di pesan). Sebelum memilih `holding`/`playing` yang umum atau adegan tanpa
+  aksi, cek dulu apakah ada aksi yang lebih pas dengan narasinya, lalu pakai. Aksi itu tidak terikat pada episode
+  yang dulu memintanya. Jangan memaksakan: pakai hanya kalau gerakannya memang cocok dengan kalimatnya.
 - `actions` (opsional, per tokoh yang tampil): apa yang sedang dilakukan tokoh
   - Mamas/Mother/friend: `holding` + `heldItem`, `reading-quran`, `praying`, `eating` + `heldItem`
     (apple/banana/date/cake/milk-glass/honey-jar), `playing` + `heldItem` (ball/toy-car/toy-elephant/doll)
@@ -213,6 +218,11 @@ oleh template animasi Remotion milik channel.
   depannya; lebah lalu terbang pelan memutari bunga dan jari Mamas mengikutinya; bunga dan lebahnya ikut tergambar).
   Cocok di garden, yard, atau playground saat Mamas menemukan dan mengagumi ciptaan Allah; pakai expression
   "surprised"/"happy".
+- Mamas saja: `pointing-over-fence` (berdiri di samping pagar kayu tinggi di sebelah kanannya, pelan-pelan berjinjit
+  untuk melihat ke balik pagar dan menunjuk cemas ke arah rumah tetangga dengan gerakan menunjuk kecil yang lembut,
+  tangan satunya memegang perut; pagar dan atap rumah sebelah ikut tergambar; pakai `at` supaya mulai dari diam).
+  Cocok di yard, garden, atau house-front saat Mamas khawatir melihat sesuatu di rumah sebelah (misalnya kucing
+  tetangga, bola yang jatuh ke sana); pakai expression "surprised"/"thinking".
 - Mamas saja: `pointing-at-sky` (mendongak dengan senang, satu tangan terangkat tinggi dan jarinya menunjuk ke langit
   arah bulan sabit, badan sedikit berjinjit naik-turun pelan; pakai `at` supaya tangannya terangkat pas). Cocok di
   night-sky, yard-evening, atau house-front saat melihat hilal/bulan sabit, bintang, atau mengagumi ciptaan Allah.
@@ -313,6 +323,10 @@ oleh template animasi Remotion milik channel.
   lantai sebelah kanannya, melompat kecil ke belakang karena kaget, badan sedikit mundur, lalu menunjuk ke arah Mochi;
   Mochi dan gayungnya IKUT TERGAMBAR, jadi JANGAN tambahkan "mochi" di characters, expression "surprised"). Cocok di
   ablution saat Mamas hendak berwudhu dan mendapati Mochi sedang minum dari gayungnya.
+- Mamas saja: `petting-cat` (berjongkok di samping Mochi di sebelah kanannya sambil tertawa kecil, lalu mengelus
+  punggung Mochi pelan-pelan dengan satu tangan berulang kali, Mochi memejam keenakan; pecinya bertitik-titik basah
+  terkena percikan bersin Mochi; Mochi IKUT TERGAMBAR, jadi JANGAN tambahkan "mochi" di characters, expression
+  "happy"). Cocok di yard, garden atau living-room sesudah Mochi bersin, untuk cerita sayang binatang dan tidak marah.
 - Mamas saja: `waving-shovel-at-waves` (berdiri tegak gagah menghadap laut dengan satu kepalan di pinggang,
   mengacungkan sekop plastik kecil ke arah ombak lalu mengayun-ayunkannya seperti mengusir, tapi lututnya sedikit
   gemetar; sekopnya IKUT TERGAMBAR, expression "surprised" atau "thinking"). Cocok di ocean saat Mamas berlagak berani

@@ -51,6 +51,8 @@ import { shade, useLook } from './looks';
 import { kickArms, kickGazeY, kickHeadTilt, kickLegAngle } from './kickingBall';
 import { KickedBall } from './KickedBall';
 import { pointingArms, skyLook } from './pointingAtSky';
+import { fenceLook, fencePointingArms } from './pointingOverFence';
+import { NeighborFence } from './NeighborFence';
 import { PointingFinger } from './PointingFinger';
 import { shinAngle, swingTransform, swingingArms } from './swinging';
 import { SwingLegs, SwingRopes, SwingSeat } from './ChildSwing';
@@ -102,6 +104,8 @@ import { CHECK_FLIP_END, checkedChildArms, handFlip } from './checkingHands';
 import { ChocolateHand } from './ChocolateHand';
 import { ROLLED_SLEEVE_PX, bodyShift, bodyTransform as catStartleTransform, pointingAtCatArms, surprisedLook } from './pointingAtCat';
 import { CatAtDipper } from './CatAtDipper';
+import { petCrouchPx, petLook, pettingArms } from './pettingCat';
+import { DampCap, PettedCat } from './PettedCat';
 import { HELD_TO_HOLDER_TRANSFORM, heldArmPose, holdLean, holdLook, holdingArms } from './holdingFriendsArm';
 
 /** The usual short sleeve of the shirt over the upper arm (rig px). */
@@ -415,6 +419,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return beePointingArms(r.actionFrames ?? BEE_CIRCLING, f);
     case 'pointing-at-sky':
       return pointingArms(r.actionFrames ?? f, f);
+    case 'pointing-over-fence':
+      return fencePointingArms(r.actionFrames ?? f);
     case 'pointing-at-cat':
       return pointingAtCatArms(r.actionFrames ?? f, f);
     case 'waving-goodbye':
@@ -469,6 +475,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return diggingArms(r.actionFrames ?? SPOON_ON_SOIL);
     case 'eating-rice-right-hand':
       return eatingRiceArms(r.actionFrames ?? f);
+    case 'petting-cat':
+      return pettingArms(r.actionFrames ?? f);
     // Mother checks his hands: both arms follow her hand up (the action is hers, passed on to the child)
     case 'checking-child-hands':
       return checkedChildArms(r.actionFrames ?? CHECK_FLIP_END);
@@ -677,6 +685,15 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     miring += sky.headTiltDeg;
     turun -= sky.headLiftPx;
   }
+  // peering over the fence on tiptoe: the head leans towards it, the eyes look over its top
+  const overFence = r.action === 'pointing-over-fence' ? fenceLook(r.actionFrames ?? f) : null;
+  if (overFence) {
+    bodyTransform = `translate(0 ${-overFence.tiptoeLiftPx})`;
+    miring += overFence.headTiltDeg;
+    turun -= overFence.headLiftPx;
+    gazeX = overFence.gazeX;
+    gazeDown = overFence.gazeY;
+  }
   // waving goodbye: the head sways gently with the waving hand
   const wave = r.action === 'waving-goodbye' ? waveLook(r.actionFrames ?? f) : null;
   if (wave) miring += wave.headTiltDeg;
@@ -800,10 +817,20 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     gazeX = look.gazeX;
     gazeDown = look.gazeY;
   }
+  // petting Mochi: squatting beside it, giggling softly, the eyes on the cat
+  const petFrames = r.action === 'petting-cat' ? (r.actionFrames ?? f) : null;
+  if (petFrames !== null) {
+    const look = petLook(petFrames, f);
+    bodyTransform = `translate(0 ${petCrouchPx(petFrames)})`;
+    miring += look.headTiltDeg;
+    turun += look.headDropPx;
+    gazeX = look.gazeX;
+    gazeDown = look.gazeY;
+  }
   const stampPx = stamping ? stampLiftPx(sulkFrames) : 0;
   const puff = stamping ? stampPuff(sulkFrames) : null;
   const shoulderDrop = (sulk?.shoulderDropPx ?? 0) - (annoyed ? annoyedShoulderRaisePx(sulkFrames) : 0) - (dipperFrames === null ? 0 : shoulderRaisePx(dipperFrames)) - (yawnFrames === null ? 0 : yawnShoulderLiftPx(yawnFrames)) + (relief?.shoulderDropPx ?? 0);
-  const frontShoulderLift =(scratching ? SCRATCH_SHOULDER_LIFT_PX : 0) - (wudhu?.shoulderDropPx ?? 0) + (sky?.shoulderLiftPx ?? 0) + (wave?.shoulderLiftPx ?? 0) + (shoo?.shoulderLiftPx ?? 0) + (duck?.shoulderLiftPx ?? 0);
+  const frontShoulderLift =(scratching ? SCRATCH_SHOULDER_LIFT_PX : 0) - (wudhu?.shoulderDropPx ?? 0) + (sky?.shoulderLiftPx ?? 0) + (overFence?.shoulderLiftPx ?? 0) + (wave?.shoulderLiftPx ?? 0) + (shoo?.shoulderLiftPx ?? 0) + (duck?.shoulderLiftPx ?? 0);
   // washing the face and mouth, the back hand comes in front of the head
   // shaking out a blanket or a pillow, both hands hold its edge in front of the body
   const shakingBlanket = r.action === 'shaking-blanket';
@@ -827,13 +854,14 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   if (fallingAsleep) faceExpression = FALLING_ASLEEP_FACE;
   if (tidy?.satisfied) faceExpression = 'happy';
   if (washing && washing.proud > PROUD_SMILE_FROM) faceExpression = 'happy';
+  if (petFrames !== null) faceExpression = 'happy';
   let faceMouth = yawnFrames === null ? r.mulut : yawnMouth(r.mulut, yawnFrames);
   // eating: the mouth opens round for the spoon, then chews softly (while talking it follows the words)
   if (riceFrames !== null && !bicara) faceMouth = eatingMouth(riceFrames);
   const alisNaik = bicara ? Math.max(0, noiseS(f / 10, r.seed + 7)) : 0;
   const rambutAyun = Math.sin(f / 14) * 1.5;
   const langkah = r.jalan !== null ? Math.sin(r.jalan) * 20 : 0;
-  const frontHandArt = sky || annoyed ? (
+  const frontHandArt = sky || overFence || annoyed ? (
     <PointingFinger armAngleDeg={pose.kanan.bahu + pose.kanan.siku} mirrored skin={k.kulit} outline={k.garis} />
   ) : heldItemArt(r);
   const frontHandHeld = shoo ? <SandShovel angleDeg={pose.kanan.bahu + pose.kanan.siku} /> : frontHandArt;
@@ -910,7 +938,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
 
       {/* kaki & sandal */}
       {wudhu ? <BareLegs k={k} id={id} footLiftPx={wudhu.footLiftPx} /> : null}
-      {sitting || wudhu || swingFrames !== null || tidyFrames !== null || digFrames !== null ? null :[0, 1].map((i) => (
+      {sitting || wudhu || swingFrames !== null || tidyFrames !== null || digFrames !== null || petFrames !== null ? null :[0, 1].map((i) => (
         <g key={i} transform={`translate(0 ${-i * stampPx}) rotate(${(i ? -1 : 1) * (langkah + kneeDeg) + i * kickLegDeg + legTilt}${103 + i * 34} 316)`}>
           <rect x={90 + i * 34} y={312} width={26} height={60} rx={11} fill={`url(#celana-${id})`} />
           {/* sepatu putih */}
@@ -981,6 +1009,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
           <path d="M92 95 Q112 90 136 94" stroke="#6A564C" strokeWidth={3} fill="none" strokeLinecap="round" opacity={0.7} />
         </g>
         {headwear === 'knit-cap' ? <><KnitCap k={k} id={id} /><CapShading dark={k.peciGelap} /></> : <ShortHair k={k} />}
+        {petFrames !== null && headwear === 'knit-cap' ? <DampCap f={f} damp={k.peciGelap} /> : null}
         <g transform="translate(120 132)">
           <Face
             frame={f}
@@ -1020,6 +1049,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {tidyFrames === null ? null : <ToyBoxBack elapsed={tidyFrames} />}
       {digFrames === null ? null : <TidyingLegs k={k} elapsed={squatFrames(digFrames)} />}
       {digFrames === null ? null : <SoilPot f={f} elapsed={digFrames} />}
+      {petFrames === null ? null : <TidyingLegs k={k} elapsed={squatFrames(petFrames)} />}
       {holdFrames !== null && r.armHoldFrames !== undefined ? <HeldFriendArm elapsed={holdFrames} leanDeg={holdLeanDeg} clipId={`panel-${id}`} /> : null}
       {backArmInFront ? tangan(false) : null}
       {tangan(true)}
@@ -1053,11 +1083,27 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       </g>
     );
   }
+  if (overFence) {
+    return (
+      <g>
+        <NeighborFence />
+        {body}
+      </g>
+    );
+  }
   if (catFrames !== null) {
     return (
       <g>
         {body}
         <CatAtDipper f={f} elapsed={catFrames} />
+      </g>
+    );
+  }
+  if (petFrames !== null) {
+    return (
+      <g>
+        <PettedCat f={f} elapsed={petFrames} />
+        {body}
       </g>
     );
   }
