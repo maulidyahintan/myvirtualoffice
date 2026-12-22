@@ -28,6 +28,7 @@ export * from './sceneRetention.ts';
 export * from './retentionReport.ts';
 export * from './compilationBridge.ts';
 export * from './journey.ts';
+export * from './quranSurahs.ts';
 export * from './journeyStore.ts';
 export * from './journeyAnimation.ts';
 export * from './journeyPlanning.ts';

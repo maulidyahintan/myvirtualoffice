@@ -602,3 +602,15 @@ main:has(.halaman-papan) { padding-bottom: 20px; }
 .inline-edit.sedang-edit .inline-edit-tombol { margin-left: 0; opacity: 1; font-weight: 700; }
 .inline-edit-tombol.simpan { color: #fff; background: var(--hijau); border-color: var(--hijau); }
 .inline-edit-tombol.batal { color: var(--ink); }
+
+/* Surat Al-Qur'an (journey): every surah, with the posts that draw on it */
+.surat-daftar { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px; align-items: start; }
+.surat-kotak { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 10px 12px; }
+.surat-kotak.ada { border-color: #bfdccf; }
+.surat-kotak summary { display: flex; align-items: center; gap: 10px; color: var(--ink); font-weight: 600; list-style: none; }
+.surat-kotak summary::-webkit-details-marker { display: none; }
+.surat-nomor { flex: none; width: 30px; height: 30px; display: grid; place-items: center; border-radius: 50%; background: var(--hijau-muda); color: var(--hijau); font-size: 12px; font-weight: 700; }
+.surat-kotak:not(.ada) .surat-nomor { background: #f1ede6; color: var(--muted); }
+.surat-nama { flex: 1; }
+.surat-episodes { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 8px; }
+.surat-episode { display: grid; gap: 4px; padding-top: 8px; border-top: 1px dashed var(--line); font-size: 14px; }
