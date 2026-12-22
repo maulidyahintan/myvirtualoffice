@@ -35,6 +35,7 @@ import { MochiPawingAtTv } from './TvScreen';
 import { MochiCoveringHead } from './MochiCoveringHead';
 import { MochiInBasket } from './BasketOverFence';
 import { seatedExpression } from './sittingInBasket';
+import { MochiChasingRibbon } from './ChasingRibbon';
 import { leafHop, swipePaw } from './chasingLeaf';
 import { DrinkingTongue, MochiDrinkingFromBowl } from './WaterBowl';
 import { drinkingBow, drinkingTailWag, eyesShutWhileDrinking, walkStep } from './drinkingFromBowl';
@@ -342,6 +343,27 @@ export const Mochi: React.FC<RigProps & MochiPoseProps> = (r) => {
             expression={seatedExpression(expression)}
             tailWagDeg={pose.tailWagDeg}
             headBowPx={pose.headBowPx}
+          />
+        )}
+      />
+    );
+  }
+  if (r.action === 'chasing-own-ribbon') {
+    return (
+      <MochiChasingRibbon
+        elapsed={r.actionFrames ?? 0}
+        renderMochi={(pose) => (
+          <Mochi
+            {...r}
+            action={undefined}
+            jalan={null}
+            lihatX={pose.lookX}
+            tutup={pose.eyesShut ? 1 : tutup}
+            expression={seatedExpression(expression)}
+            frontPaw={pose.paw}
+            headTiltDeg={pose.headTiltDeg}
+            headBowPx={pose.headBowPx}
+            tailWagDeg={pose.tailWagDeg}
           />
         )}
       />
