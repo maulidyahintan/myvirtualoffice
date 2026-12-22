@@ -222,6 +222,8 @@ export const SCENE_PROPS = [
  * drawn with it).
  * Mother only: checking-child-hands (kneels at Mamas's height, Mamas at her right, gently lifts both his hands and
  * slowly turns them palms up to look at his chocolate-smeared fingers).
+ * Mamas only: waving-shovel-at-waves (stands tall facing the sea, one fist on the hip, thrusts a small plastic shovel up
+ * towards the waves and swings it to and fro as if shooing them away, while his knees tremble a little; e.g. ocean).
  */
 export const ACTIONS = [
   'holding',
@@ -304,6 +306,7 @@ export const ACTIONS = [
   'chasing-toy-car-and-tumbling',
   'pointing-at-cat',
   'checking-child-hands',
+  'waving-shovel-at-waves',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;

@@ -294,6 +294,10 @@ oleh template animasi Remotion milik channel.
   lantai sebelah kanannya, melompat kecil ke belakang karena kaget, badan sedikit mundur, lalu menunjuk ke arah Mochi;
   Mochi dan gayungnya IKUT TERGAMBAR, jadi JANGAN tambahkan "mochi" di characters, expression "surprised"). Cocok di
   ablution saat Mamas hendak berwudhu dan mendapati Mochi sedang minum dari gayungnya.
+- Mamas saja: `waving-shovel-at-waves` (berdiri tegak gagah menghadap laut dengan satu kepalan di pinggang,
+  mengacungkan sekop plastik kecil ke arah ombak lalu mengayun-ayunkannya seperti mengusir, tapi lututnya sedikit
+  gemetar; sekopnya IKUT TERGAMBAR, expression "surprised" atau "thinking"). Cocok di ocean saat Mamas berlagak berani
+  menghadapi ombak besar padahal sebenarnya takut, sebelum Ibu menenangkannya atau ia belajar berdoa minta perlindungan.
 - **Aksi belum ada?** Kalau narasi menceritakan gerakan yang tidak ada di daftar aksi (misal Mamas merobek
   kertas, melempar bola ke atas, mengayuh sepeda), JANGAN diam-diam memakai aksi yang tidak cocok. Isi
   `requestedAction` di adegan itu: `name` = id kebab-case bahasa Inggris (misal "tearing-paper"), `character`,

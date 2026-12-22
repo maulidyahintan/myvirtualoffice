@@ -69,6 +69,8 @@ import { CROSS_LOOK, dipperArms, shoulderRaisePx } from './waterDipper';
 import { AntRow, WaterDipper } from './DipperAndAnts';
 import { yawnArms, yawnHead, yawnMouth, yawnShoulderLiftPx } from './yawningWide';
 import { waveLook, wavingArms } from './wavingGoodbye';
+import { kneeTremble, shooLook, shovelArms } from './wavingShovel';
+import { SandShovel } from './SandShovel';
 import { knockLook, knockingArms } from './knockingDoor';
 import { KnockedDoor } from './KnockedDoor';
 import { TV_GAZE, pillowHugArms, pillowSquash, tvBodyTransform, tvHeadDuckPx } from './watchingTv';
@@ -381,6 +383,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return pointingAtCatArms(r.actionFrames ?? f, f);
     case 'waving-goodbye':
       return wavingArms(r.actionFrames ?? f);
+    case 'waving-shovel-at-waves':
+      return shovelArms(r.actionFrames ?? f);
     case 'knocking-door':
       return knockingArms(r.actionFrames ?? f);
     case 'swinging':
@@ -607,6 +611,14 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   // waving goodbye: the head sways gently with the waving hand
   const wave = r.action === 'waving-goodbye' ? waveLook(r.actionFrames ?? f) : null;
   if (wave) miring += wave.headTiltDeg;
+  // shooing the waves with a toy shovel: chin up, eyes on the waves, the knees quivering a little
+  const shooFrames = r.action === 'waving-shovel-at-waves' ? (r.actionFrames ?? f) : null;
+  const shoo = shooFrames === null ? null : shooLook(shooFrames);
+  if (shoo) {
+    miring += shoo.headTiltDeg;
+    turun -= shoo.headLiftPx;
+  }
+  const kneeDeg = shooFrames === null ? 0 : kneeTremble(shooFrames);
   // peeking into the cake box: glancing right and left, then ducking to peek in as the lid opens
   const peekFrames = r.action === 'peeking-into-box-sneakily' ? (r.actionFrames ?? f) : null;
   const peek = peekFrames === null ? null : peekLook(peekFrames);
@@ -703,7 +715,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   const stampPx = stamping ? stampLiftPx(sulkFrames) : 0;
   const puff = stamping ? stampPuff(sulkFrames) : null;
   const shoulderDrop = (sulk?.shoulderDropPx ?? 0) - (annoyed ? annoyedShoulderRaisePx(sulkFrames) : 0) - (dipperFrames === null ? 0 : shoulderRaisePx(dipperFrames)) - (yawnFrames === null ? 0 : yawnShoulderLiftPx(yawnFrames)) + (relief?.shoulderDropPx ?? 0);
-  const frontShoulderLift =(scratching ? SCRATCH_SHOULDER_LIFT_PX : 0) - (wudhu?.shoulderDropPx ?? 0) + (sky?.shoulderLiftPx ?? 0) + (wave?.shoulderLiftPx ?? 0) + (duck?.shoulderLiftPx ?? 0);
+  const frontShoulderLift =(scratching ? SCRATCH_SHOULDER_LIFT_PX : 0) - (wudhu?.shoulderDropPx ?? 0) + (sky?.shoulderLiftPx ?? 0) + (wave?.shoulderLiftPx ?? 0) + (shoo?.shoulderLiftPx ?? 0) + (duck?.shoulderLiftPx ?? 0);
   // washing the face and mouth, the back hand comes in front of the head
   // shaking out a blanket or a pillow, both hands hold its edge in front of the body
   const shakingBlanket = r.action === 'shaking-blanket';
@@ -732,6 +744,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   const frontHandArt = sky || annoyed ? (
     <PointingFinger armAngleDeg={pose.kanan.bahu + pose.kanan.siku} mirrored skin={k.kulit} outline={k.garis} />
   ) : heldItemArt(r);
+  const frontHandHeld = shoo ? <SandShovel angleDeg={pose.kanan.bahu + pose.kanan.siku} /> : frontHandArt;
   const backHandArt = brushing ? <RinseCup /> : undefined;
   // hands Mother checks turn over slowly, showing the chocolate on the fingers
   const checkedHand = r.action === 'checking-child-hands' ? <ChocolateHand flip={handFlip(r.actionFrames ?? CHECK_FLIP_END)} skin={k.kulit} outline={k.garis} /> : undefined;
@@ -750,7 +763,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       warnaTangan={k.kulit}
       garis={k.garis}
       lenganBaju={catFrames === null ? { panjang: SLEEVE_PX, warna: k.lengan, garis: k.bajuGaris } : { panjang: ROLLED_SLEEVE_PX, warna: k.lengan, garis: k.bajuGaris, gulungan: k.bajuGelap }}
-      pegang={checkedHand ?? (kanan ? frontHandArt : backHandArt)}
+      pegang={checkedHand ?? (kanan ? frontHandHeld : backHandArt)}
     />
   );
 
@@ -806,7 +819,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {/* kaki & sandal */}
       {wudhu ? <BareLegs k={k} id={id} footLiftPx={wudhu.footLiftPx} /> : null}
       {sitting || wudhu || swingFrames !== null || tidyFrames !== null || digFrames !== null ? null :[0, 1].map((i) => (
-        <g key={i} transform={`translate(0 ${-i * stampPx}) rotate(${(i ? -1 : 1) * langkah + i * kickLegDeg + legTilt} ${103 + i * 34} 316)`}>
+        <g key={i} transform={`translate(0 ${-i * stampPx}) rotate(${(i ? -1 : 1) * (langkah + kneeDeg) + i * kickLegDeg + legTilt}${103 + i * 34} 316)`}>
           <rect x={90 + i * 34} y={312} width={26} height={60} rx={11} fill={`url(#celana-${id})`} />
           {/* sepatu putih */}
           <path d={`M${80 + i * 40} 388 Q${78 + i * 40} 368 ${100 + i * 40} 366 Q${122 + i * 40} 368 ${122 + i * 40} 388 Z`} fill={k.sandal} />
@@ -884,8 +897,8 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
             tutup={eyesShut}
             mulut={yawnFrames === null ? r.mulut : yawnMouth(r.mulut, yawnFrames)}
             bicara={bicara}
-            lihatX={ropeGaze?.gazeX ?? sky?.gazeX ?? sulk?.gazeX ?? annoyed?.gazeX ?? cross?.gazeX ?? gazeX}
-            lihatY={yawn?.gazeY ?? sky?.gazeY ?? sulk?.gazeY ?? annoyed?.gazeY ?? cross?.gazeY ?? (kickFrames === null ? gazeDown : kickGazeY(kickFrames))}
+            lihatX={ropeGaze?.gazeX ?? sky?.gazeX ?? shoo?.gazeX ?? sulk?.gazeX ?? annoyed?.gazeX ?? cross?.gazeX ?? gazeX}
+            lihatY={yawn?.gazeY ?? sky?.gazeY ?? shoo?.gazeY ?? sulk?.gazeY ?? annoyed?.gazeY ?? cross?.gazeY ?? (kickFrames === null ? gazeDown : kickGazeY(kickFrames))}
             starEyes={craving}
             lickLips={craving && !bicara ? lipLick(f) : 0}
             alisNaik={alisNaik}
