@@ -28,6 +28,8 @@ const RESEARCH_MAX_TURNS = 20;
 const WRITE_MAX_TURNS = 4;
 /** Recent posts shown to the research so it doesn't repeat an angle or evidence. */
 const RECENT_POSTS_FOR_RESEARCH = 20;
+/** Other scripts shown to the writer and reviewer so a new one doesn't open or argue like them. */
+const OTHER_SCRIPTS_FOR_WRITER = 15;
 
 const progress = (id: string | undefined, role: string) => (message: string) => console.log(`[${role}${id ? ` ${id}` : ''}] ${message}`);
 
@@ -71,6 +73,24 @@ export const OWNER_NOTES_GUIDE =
 export const LONG_VIDEO_REVIEW_NOTE =
   'Ini naskah VIDEO YOUTUBE PANJANG 16:9 (3–5 menit, 12–24 beat, 360–600 kata), bukan Reel. Abaikan aturan panjang Reel dan carousel (video ini tidak punya carousel). Nilai juga apakah kisah dan dalilnya dijelaskan lengkap, alurnya mengalir dari beat ke beat, dan 30 detik pertamanya membuat orang bertahan.';
 
+/**
+ * The hooks, problems and surahs of the latest other scripts, newest first, so the writer and reviewer can keep a
+ * new script from sounding like them (a long video's own source reel is left out: it is meant to match it).
+ */
+export function otherScriptsNote(posts: readonly JourneyPost[], post: Pick<JourneyPost, 'id' | 'sourceId'>, limit = OTHER_SCRIPTS_FOR_WRITER): string {
+  const lines = posts
+    .filter((p) => p.id !== post.id && p.id !== post.sourceId)
+    .sort((a, b) => b.created.localeCompare(a.created))
+    .flatMap(({ idea, script }) => {
+      const hook = script?.beats[0]?.narration;
+      if (!hook) return [];
+      return [`- Hook: "${hook}" | masalah: ${idea.feeling} | dalil: ${script.evidences.map((e) => e.source).join('; ')}`];
+    })
+    .slice(0, limit);
+  if (!lines.length) return '';
+  return `Naskah lain yang sudah ada (masalah, hook, dan kalimatnya JANGAN mirip; buka dengan bentuk yang berbeda):\n${lines.join('\n')}`;
+}
+
 /** The reel a long video tells in full, for the writer. */
 function sourceReel(post: JourneyPost): string {
   const source = post.sourceId ? getJourneyPost(post.sourceId) : undefined;
@@ -80,10 +100,11 @@ function sourceReel(post: JourneyPost): string {
 }
 
 /** The writer's prompt for one round: the idea, the last script and the notes to follow. */
-function writerPrompt(post: JourneyPost, feedback: string, voice: JourneyVoiceGender): string {
+function writerPrompt(post: JourneyPost, feedback: string, voice: JourneyVoiceGender, others: string): string {
   return [
     `Ide renungan:\n${JSON.stringify(post.idea, null, 2)}`,
     isLongJourney(post) ? sourceReel(post) : '',
+    others,
     `Suara pembaca naskah ini: ${JOURNEY_VOICE_LABEL[voice]} (isi "voice": "${voice}"). Tulis narasi yang wajar diucapkan suara ini.`,
     post.idea.ownerNotes ? OWNER_NOTES_GUIDE : '',
     post.script ? `Naskah sebelumnya:\n${JSON.stringify(post.script, null, 2)}` : '',
@@ -95,8 +116,8 @@ function writerPrompt(post: JourneyPost, feedback: string, voice: JourneyVoiceGe
 }
 
 /** One round of the writer: the reel writer, or the long-video writer (whose script has no carousel). */
-async function writeScriptRound(post: JourneyPost, feedback: string, voice: JourneyVoiceGender): Promise<JourneyScript> {
-  const prompt = writerPrompt(post, feedback, voice);
+async function writeScriptRound(post: JourneyPost, feedback: string, voice: JourneyVoiceGender, others: string): Promise<JourneyScript> {
+  const prompt = writerPrompt(post, feedback, voice, others);
   if (!isLongJourney(post)) {
     return runAgent({ peran: 'journey-penulis', guide: 'journey', schema: JourneyScriptSchema, maxTurns: WRITE_MAX_TURNS, onProgress: progress(post.id, 'journey-penulis'), prompt });
   }
@@ -124,9 +145,10 @@ export async function writeJourney(id: string): Promise<JourneyPost> {
   const voice = post.script?.voice ?? nextJourneyVoice(listJourneyPosts(), id);
 
   const format = post.format ?? 'reel';
+  const others = otherScriptsNote(listJourneyPosts(), post);
   for (let round = 0; round <= maxRounds; round++) {
     setJourneyStatus(id, 'writing', 'penulis', round === 0 ? 'Mulai menulis naskah' : `Revisi otomatis ke-${round}`);
-    const script = await writeScriptRound(post, feedback, voice);
+    const script = await writeScriptRound(post, feedback, voice, others);
     post = updateJourneyPost(id, (p) => {
       p.script = { ...script, voice };
     });
@@ -144,7 +166,7 @@ export async function writeJourney(id: string): Promise<JourneyPost> {
       schema: JourneyReviewSchema,
       maxTurns: WRITE_MAX_TURNS,
       onProgress: progress(id, 'journey-reviewer'),
-      prompt: [format === 'long' ? LONG_VIDEO_REVIEW_NOTE : '', `Ide:\n${JSON.stringify(post.idea, null, 2)}`, `Naskah:\n${JSON.stringify(script, null, 2)}`, problems.length ? `Masalah format yang masih ada:\n- ${problems.join('\n- ')}` : '', 'Periksa naskah ini.']
+      prompt: [format === 'long' ? LONG_VIDEO_REVIEW_NOTE : '', `Ide:\n${JSON.stringify(post.idea, null, 2)}`, `Naskah:\n${JSON.stringify(script, null, 2)}`, others, problems.length ? `Masalah format yang masih ada:\n- ${problems.join('\n- ')}` : '', 'Periksa naskah ini.']
         .filter(Boolean)
         .join('\n\n'),
     });

@@ -14,11 +14,15 @@ bertele-tele.
 ## Yang kamu tulis
 1. **beats**: 12–24 beat berurutan, dengan `kind` yang sama seperti Reel (`hook`, `feeling`, `story`, `verse`,
    `step`, `cta`). Beat pertama `hook`, beat terakhir `cta`. Alur yang disarankan:
-   - `hook` (maks 16 kata): perasaan penonton dan janji isi video, sama tajamnya dengan Reel.
-   - 2–3 beat `feeling`: validasi yang nyata. Gambarkan situasinya dengan contoh sehari-hari.
-   - Beberapa beat `story` dan `verse`: kisah atau ayat utama diceritakan berurutan, lalu maknanya dijelaskan
-     (apa artinya untuk kita sekarang). Satu beat = satu gagasan.
-   - 3–4 beat `step`: langkah kecil yang konkret, masing-masing satu beat, misalnya dengan doa pendek.
+   - `hook` (maks 16 kata): masalah penonton dan janji isi video, sama tajamnya dengan Reel.
+   - 2–3 beat `feeling`: masalahnya digambarkan dengan dua–tiga contoh kejadian sehari-hari yang berbeda
+     (di rumah, di kantor, di media sosial), bukan kalimat penghibur umum.
+   - Beberapa beat `story`: **asbabun nuzul** diceritakan utuh dan berurutan (siapa, apa yang terjadi, lalu
+     ayat turun), atau latar suratnya bila tidak ada riwayat sebab turun yang kamu yakin. Jangan mengarang.
+   - Beat `verse` lalu `story`: ayatnya, lalu pelajarannya untuk masalah tadi (apa yang selama ini keliru kita
+     lakukan, dan apa yang Allah ajarkan). Satu beat = satu gagasan.
+   - 3–4 beat `step`: yang bisa kita ikuti hari ini, masing-masing satu beat. Campur tindakan nyata (minta maaf,
+     membayar utang, keluar dari obrolan) dengan doa atau dzikir pendek.
    - `cta`: ajakan lembut kembali kepada Allah, satu–dua kalimat.
    - Total narasi **360–600 kata** (±3–5 menit; suaranya ±2 kata per detik). Satu beat ±15–40 kata.
    - `narration`, `onScreen`, `arabic`, `source`: aturannya sama dengan Reel. Narasi tanpa huruf Arab, tanpa
@@ -39,6 +43,8 @@ bertele-tele.
   panjang, perkenalan, atau "di video kali ini".
 - Setiap beat menjawab "lalu apa?" dari beat sebelumnya, supaya penonton ingin tahu kelanjutannya.
 - Satu–dua kalimat "tamparan lembut" yang layak di-screenshot.
+- Dilarang memakai kalimat template di pedoman ("itu manusiawi", "wajar kalau…", "dengarkan ini dulu", "ini
+  untukmu", "kamu tidak sendirian").
 - Jangan menggurui, jangan menakut-nakuti, jangan clickbait. Jangan meminta like, subscribe, simpan, atau
   kirim, dan jangan membacakan nama akun (daftar media sosial muncul sendiri di layar).
 

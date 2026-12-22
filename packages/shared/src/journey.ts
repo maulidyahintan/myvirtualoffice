@@ -506,6 +506,36 @@ export function firstSentence(text: string): string {
   return text.trim().split(/(?<=[.?!…])\s+/)[0] ?? '';
 }
 
+/**
+ * Stock phrases every script used to share ("capek…? wajar, itu manusiawi, dengarkan ini dulu"): the owner found the
+ * posts sounding alike whatever their surah, so a script with one goes back to the writer.
+ */
+export const JOURNEY_STOCK_PHRASES: readonly { pattern: RegExp; label: string }[] = [
+  { pattern: /\bitu manusiawi\b/i, label: 'itu manusiawi' },
+  { pattern: /\bwajar (?:saja |aja )?(?:kalau|kok|kamu)\b/i, label: 'wajar kalau/kok…' },
+  { pattern: /\bdengarkan ini\b|\bdengar(?:kan)? (?:ayat|surat|kisah) ini dulu\b/i, label: 'dengarkan ini dulu' },
+  { pattern: /\bini untukmu\b|\bada (?:satu )?(?:ayat|kisah) untukmu\b/i, label: 'ini untukmu' },
+  { pattern: /\bkamu (?:tidak|nggak|gak) sendirian\b/i, label: 'kamu tidak sendirian' },
+];
+
+/** A hook that opens on tiredness, the feeling almost every earlier post opened on. */
+const TIRED_OPENING = /^\s*(?:kalau kamu )?(?:capek|cape|lelah)\b/i;
+
+/** Where a script falls back on the stock phrases or the tired opening (empty when it speaks in its own words). */
+export function stockPhraseProblems(beats: readonly Pick<JourneyBeat, 'kind' | 'narration' | 'onScreen'>[]): string[] {
+  const problems: string[] = [];
+  beats.forEach((beat, i) => {
+    const text = `${beat.narration}\n${beat.onScreen}`;
+    const found = JOURNEY_STOCK_PHRASES.filter((phrase) => phrase.pattern.test(text)).map((phrase) => `"${phrase.label}"`);
+    if (found.length) problems.push(`Beat ${i + 1} memakai kalimat template ${found.join(', ')}; tulis dengan kata-kata yang khas untuk masalah ini`);
+  });
+  const hook = beats[0];
+  if (hook?.kind === 'hook' && (TIRED_OPENING.test(hook.narration) || TIRED_OPENING.test(hook.onScreen))) {
+    problems.push('Hook jangan dibuka dengan "capek/lelah"; buka dengan masalah atau kejadiannya');
+  }
+  return problems;
+}
+
 /** What makes the hook too slow to hold someone who is scrolling (empty when it is quick enough). */
 export function hookProblems(hook: Pick<JourneyBeat, 'narration' | 'onScreen'> | undefined): string[] {
   if (!hook) return [];
@@ -563,6 +593,7 @@ export function journeyScriptProblems(script: JourneyScript, format: JourneyForm
     if ((beat.kind === 'verse' || beat.arabic) && !beat.source?.trim()) problems.push(`Beat ${i + 1} berisi ayat/hadits tanpa sumber`);
     if (beat.arabic && /[؀-ۿ]/.test(beat.narration)) problems.push(`Narasi beat ${i + 1} tidak boleh berisi huruf Arab (suara AI hanya membaca maknanya)`);
   });
+  problems.push(...stockPhraseProblems(beats));
   if (!script.evidences.length) problems.push('Wajib ada minimal satu dalil dengan sumber');
   const sources = [...script.evidences.map((e) => e.source), ...beats.map((b) => b.source)];
   problems.push(...quranProblems(sources), ...hadithGradeProblems(sources));

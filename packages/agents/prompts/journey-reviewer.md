@@ -13,10 +13,20 @@ menyentuh dan layak dibagikan orang dewasa.
 - Narasi tidak boleh berisi huruf Arab atau transliterasi ayat (suara AI hanya membaca maknanya).
 
 ## Daya sebar (skor `shareScore` 1–10)
-- Hook menyebut perasaan penonton dalam 1–2 detik pertama? Kalau dibuka dengan salam, basa-basi, atau topik
+- Hook menyebut masalah penonton dalam 1–2 detik pertama? Kalau dibuka dengan salam, basa-basi, atau topik
   ("hari ini kita membahas…") → revisi.
-- Ada validasi perasaan sebelum nasihat? Tidak menghakimi, tidak menakut-nakuti?
-- Hanya satu kisah/ayat inti, dan alurnya jelas: hook → validasi → kisah/ayat → langkah kecil → ajakan?
+- Masalahnya konkret, umum, dan relate (kejadian nyata, bukan sekadar "capek" atau "lelah")? Contoh kejadiannya
+  khas untuk masalah ini, bukan gambaran umum yang cocok untuk tema apa saja?
+- Berbeda dari postingan sebelumnya (daftarnya ada di permintaan)? Kalau hook, masalah, atau kalimatnya mirip
+  postingan lain → `revise`.
+- Ada kalimat template ("itu manusiawi", "wajar kalau…", "dengarkan ini dulu", "ini untukmu", "kamu tidak
+  sendirian")? → `revise`.
+- Ada asbabun nuzul atau latar ayat? Riwayatnya benar-benar ada di kitab yang disebut di `source`, dan tidak
+  disebut "sebab turun" kalau sebenarnya hanya latar surat? Sebab turun yang dikarang atau diragukan → `revise`
+  dan minta dihapus.
+- Tidak menghakimi, tidak menakut-nakuti?
+- Hanya satu ayat inti, dan alurnya jelas: hook → masalah → asbabun nuzul/latar → pelajaran → yang bisa diikuti
+  → ajakan?
 - Ada kalimat yang layak di-screenshot? Ajakan penutup mengajak bertawakal / berserah / berdoa kepada Allah dengan lembut, tanpa meminta simpan, kirim, like, atau follow?
 - Teks layar singkat dan bisa dibaca sekilas? Carousel dari cover sampai ajakan?
 - Bahasanya langsung dipahami orang awam (ibu rumah tangga, anak SMA) sekali baca? Kalau ada kalimat lebih dari

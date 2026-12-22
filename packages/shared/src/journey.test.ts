@@ -22,6 +22,7 @@ const {
   isDailyJourneyDue,
   journeyId,
   journeyScriptProblems,
+  stockPhraseProblems,
   journeyWaitingForOwner,
   nextJourneyTheme,
   normalizeHashtag,
@@ -49,7 +50,7 @@ function goodScript(): JourneyScript {
   return {
     title: 'Saat kamu lelah pura-pura kuat',
     beats: [
-      { kind: 'hook', narration: 'Kalau kamu capek pura-pura kuat, ini untukmu. Dengar sebentar, ya.', onScreen: 'Kalau hari ini kamu capek pura-pura kuat…' },
+      { kind: 'hook', narration: 'Senyum di depan anak, nangis di kamar mandi? Maryam pernah begitu.', onScreen: 'Pura-pura kuat di depan anak?' },
       { kind: 'feeling', narration: words(25), onScreen: 'Menangis bukan berarti imanmu hilang' },
       { kind: 'verse', narration: words(30), onScreen: 'Maryam pun pernah berkata begitu', arabic: 'يَا لَيْتَنِي مِتُّ قَبْلَ هَٰذَا', source: 'QS. Maryam: 23' },
       { kind: 'step', narration: words(25), onScreen: 'Satu langkah kecil hari ini' },
@@ -196,6 +197,37 @@ describe('hookProblems', () => {
 
   it('asks for the big title text on screen', () => {
     expect(hookProblems(hook('Capek banget? Ini untukmu.', ' '))).toEqual(['Hook wajib punya teks layar (judul besar di detik pertama)']);
+  });
+});
+
+describe('stockPhraseProblems', () => {
+  const beat = (kind: 'hook' | 'feeling', narration: string, onScreen = 'Teks layar') => ({ kind, narration, onScreen });
+
+  it('accepts beats written in their own words', () => {
+    expect(stockPhraseProblems([beat('hook', 'Grup WA keluarga ramai ghibah, kamu ikut ketik?'), beat('feeling', 'Awalnya cuma baca, lalu ikut kirim stiker.')])).toEqual([]);
+  });
+
+  it('flags the stock phrases every earlier script shared, naming the beat', () => {
+    const problems = stockPhraseProblems([beat('hook', 'Doamu belum terkabul? Dengarkan ini dulu.'), beat('feeling', 'Wajar kalau kamu kecewa. Itu manusiawi.')]);
+    expect(problems).toEqual([
+      'Beat 1 memakai kalimat template "dengarkan ini dulu"; tulis dengan kata-kata yang khas untuk masalah ini',
+      'Beat 2 memakai kalimat template "itu manusiawi", "wajar kalau/kok…"; tulis dengan kata-kata yang khas untuk masalah ini',
+    ]);
+  });
+
+  it('flags the phrases on screen too', () => {
+    expect(stockPhraseProblems([beat('feeling', 'Banyak yang mengalaminya.', 'Kamu nggak sendirian')])).toHaveLength(1);
+  });
+
+  it('flags a hook that opens on tiredness, but not tiredness later in the script', () => {
+    expect(stockPhraseProblems([beat('hook', 'Capek berjuang tapi tidak ada yang lihat?')])).toEqual(['Hook jangan dibuka dengan "capek/lelah"; buka dengan masalah atau kejadiannya']);
+    expect(stockPhraseProblems([beat('hook', 'Kerja sampai malam, tak ada yang lihat?'), beat('feeling', 'Lelahmu tercatat di sisi Allah.')])).toEqual([]);
+  });
+
+  it('sends a stock phrase back to the writer as a format problem', () => {
+    const script = goodScript();
+    script.beats = [{ ...script.beats[0], narration: 'Malu minta hal sama terus? Itu manusiawi.' }, ...script.beats.slice(1)];
+    expect(journeyScriptProblems(script).some((p) => p.includes('"itu manusiawi"'))).toBe(true);
   });
 });
 
