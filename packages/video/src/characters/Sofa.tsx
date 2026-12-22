@@ -3,7 +3,7 @@
 import React from 'react';
 import { tailRise, tailSway } from './sofaHide';
 
-const SOFA = { body: '#7FA6A0', arm: '#6A918B', cushion: '#8DB5AE', line: '#58807A', leg: '#7A5A44' } as const;
+export const SOFA = { body: '#7FA6A0', arm: '#6A918B', cushion: '#8DB5AE', line: '#58807A', leg: '#7A5A44' } as const;
 /** Top of the backrest (rig px): Mochi's ears stay below it once it has landed. */
 const BACKREST_TOP_Y = 130;
 const FLOOR_Y = 392;
