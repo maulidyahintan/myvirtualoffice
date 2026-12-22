@@ -49,6 +49,8 @@ interface Props {
   listening?: boolean;
   /** shaking hands: the side the other child stands on (-1 screen left, 1 screen right) */
   handshakeSide?: -1 | 1;
+  /** Ali holding Mamas's arm: scene frame at which Ali took hold (given to both children of the pair) */
+  armHoldStart?: number;
 }
 
 const SEED: Record<KarakterId, number> = { mamas: 1, mother: 2, mochi: 3, friend: 4 };
@@ -72,6 +74,7 @@ export const CharacterFigure: React.FC<Props> = ({
   actionStart = 0,
   listening = false,
   handshakeSide = 1,
+  armHoldStart,
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -170,6 +173,7 @@ export const CharacterFigure: React.FC<Props> = ({
     actionFrames: frame - actionStart,
     listening,
     handshakeSide,
+    armHoldFrames: armHoldStart === undefined ? undefined : frame - armHoldStart,
   };
 
   return (
