@@ -1,0 +1,37 @@
+{
+  "id": "bilang-ah-ke-ibu-saja-tidak-boleh-ini-ay-a61d",
+  "created": "2026-12-21T06:27:21.865Z",
+  "modified": "2026-12-21T06:27:21.866Z",
+  "status": "idea",
+  "idea": {
+    "title": "Bilang \"Ah\" ke Ibu Saja Tidak Boleh! Ini Ayatnya (Al-Isra 23–24)",
+    "series": "hafalan",
+    "age": "1-10",
+    "moralMessage": "Allah memerintahkan kita berbakti kepada ibu dan ayah: tidak berkata kasar, bahkan \"ah\" pun tidak, lalu mendoakan mereka \"Rabbirhamhuma kama rabbayani shaghira\".",
+    "format": "short",
+    "reason": "Shorts hafalan stabil menjadi sumber subscriber (Al-Ma'un 18 sub, Al-Humazah 10). Potongan ayat yang artinya menyentuh orang tua belum ada di daftar episode. Hook-nya kejutan yang jujur karena isinya persis kandungan ayat 23. Arti ditampilkan singkat sebagai teks, sebab arti yang dibacakan panjang membuat penonton pergi (data retensi).",
+    "references": [
+      "QS. Al-Isra' ayat 23–24",
+      "Hadits pembanding (tidak dibacakan): 'Ridha Allah ada pada ridha orang tua' — HR. Tirmidzi no. 1899, dishahihkan Al-Albani",
+      "Pembanding: 'Cuma 13 detik, dengerin ademnya Ummi & Dedek ngaji Surat Al-Humazah' — UMMI CUT, 25.053 views/hari https://www.youtube.com/watch?v=spRSfWjQiS0"
+    ],
+    "type": "memorization",
+    "hook": "Bilang \"ah\" ke Ibu saja tidak boleh!",
+    "memorization": {
+      "surah": 17,
+      "surahName": "Al-Isra'",
+      "verseFrom": 23,
+      "verseTo": 24,
+      "repetitions": 1,
+      "basmalah": false
+    }
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-12-21T06:27:21.865Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    }
+  ]
+}

@@ -7,8 +7,17 @@ import * as beatsData from '../beats.js';
 const { BEATS } = beatsData;
 /** Follow list lines; older projects without one show the handle only. */
 const SOCIALS = beatsData.SOCIALS ?? [];
+/** A long YouTube video is drawn 16:9; a reel (and every project written before) 9:16. */
+const WIDE = beatsData.FORMAT === 'long';
 
-export const W = 1080, H = 1920;
+export const W = WIDE ? 1920 : 1080, H = WIDE ? 1080 : 1920;
+/**
+ * Where the words go. The reel stacks them (title or verse on top, picture, subtitles); the wide video puts the hook
+ * title and the verse in a column on the right, the picture on the left, the subtitles along the bottom.
+ */
+const LAYOUT = WIDE
+  ? { subtitleY: 925, subtitleWidth: 1500, textColumnX: 1440, textColumnWidth: 760, textTop: 150, textBottom: 790, sourceY: 72, watermarkY: 848, watermarkSpread: 1.7 }
+  : { subtitleY: 1430, subtitleWidth: W - 160, textColumnX: W / 2, textColumnWidth: 920, textTop: 250, textBottom: 520, sourceY: 250, watermarkY: 1292, watermarkSpread: 1 };
 export const C = {
   night: '#1B2140', dusk: '#46385E', dawn: '#B97E7A', glow: '#F1CFA0', cream: '#F7F1E6', gold: '#D9B26F', dim: 'rgba(247,241,230,0.36)', rose: '#E09A8C',
 };
@@ -107,7 +116,6 @@ function wrap(g, words, maxWidth) {
   return lines;
 }
 
-const SUBTITLE_Y = 1430;
 /** The line being spoken, each word lit as it is said and the rest dim, rising in when it starts. */
 function subtitle(g, t, beat) {
   const phrases = beat.phrases;
@@ -126,13 +134,13 @@ function subtitle(g, t, beat) {
   g.font = `${beat.kind === 'hook' ? 700 : 500} ${size}px Lora`;
   g.textBaseline = 'middle';
   g.shadowColor = 'rgba(16,18,38,0.65)'; g.shadowBlur = 18;
-  const lines = wrap(g, words, W - 160);
+  const lines = wrap(g, words, LAYOUT.subtitleWidth);
   const space = g.measureText(' ').width;
   let index = 0;
   lines.forEach((ln, row) => {
     const width = g.measureText(ln.join(' ')).width;
     let x = (W - width) / 2;
-    const y = SUBTITLE_Y + row * size * 1.32 + (1 - enter) * 18;
+    const y = LAYOUT.subtitleY + row * size * 1.32 + (1 - enter) * 18;
     for (const word of ln) {
       g.globalAlpha = base * enter * (index < lit ? 1 : 0.38);
       g.fillStyle = C.cream; g.fillText(word, x, y);
@@ -148,24 +156,34 @@ function subtitle(g, t, beat) {
  */
 const VERSE_TOP_Y = 420;
 
-/** Arabic verse and its source above the picture, for verse beats (never higher than VERSE_TOP_Y). */
+/** Line height of the verse's Arabic (px). */
+const VERSE_ROW_PX = 88;
+
+/**
+ * Arabic verse and its source, for verse beats: above the picture on a reel (never higher than VERSE_TOP_Y), in the
+ * middle of the right-hand column on a wide video (where `y` is not used).
+ */
 export function verse(g, beat, alpha, y = VERSE_TOP_Y) {
   // on a carousel slide the slide writes its own verse below the drawing
   if (!beat.arabic || slideMode) return;
-  y = Math.max(y, VERSE_TOP_Y);
   g.save();
   g.globalAlpha = alpha; g.textAlign = 'center'; g.direction = 'rtl'; g.fillStyle = C.cream;
   g.shadowColor = 'rgba(16,18,38,0.6)'; g.shadowBlur = 14;
   g.font = '500 50px Naskh';
-  const lines = wrap(g, beat.arabic.split(/\s+/), W - 180);
-  lines.forEach((ln, row) => g.fillText(ln.join(' '), W / 2, y + row * 88));
+  const lines = wrap(g, beat.arabic.split(/\s+/), WIDE ? LAYOUT.textColumnWidth : W - 180);
+  const height = lines.length * VERSE_ROW_PX + 10;
+  const top = WIDE ? (LAYOUT.textTop + LAYOUT.textBottom - height) / 2 + 40 : Math.max(y, VERSE_TOP_Y);
+  lines.forEach((ln, row) => g.fillText(ln.join(' '), LAYOUT.textColumnX, top + row * VERSE_ROW_PX));
   g.direction = 'ltr'; g.font = '700 32px Jakarta'; g.fillStyle = C.gold;
-  if (beat.source) g.fillText(beat.source, W / 2, y + lines.length * 88 + 10);
+  const sourceY = top + lines.length * VERSE_ROW_PX + 10;
+  // the wide column is narrow, so a long source is squeezed into it
+  if (beat.source && WIDE) g.fillText(beat.source, LAYOUT.textColumnX, sourceY, LAYOUT.textColumnWidth);
+  else if (beat.source) g.fillText(beat.source, LAYOUT.textColumnX, sourceY);
   g.restore();
 }
 
 /** The source of a beat without Arabic (a story or a scholar's words), at the top where verse sources sit. */
-const SOURCE_LABEL = { y: 250, size: 30, maxWidth: W - 160 };
+const SOURCE_LABEL = { y: LAYOUT.sourceY, size: 30, maxWidth: W - 160 };
 function sourceLabel(g, beat, alpha) {
   if (beat.arabic || !beat.source || slideMode) return;
   g.save();
@@ -190,9 +208,9 @@ const fonts = [
  * the words or the picture too, and app buttons and captions never cover it. Each beat it sits a little elsewhere
  * and drifts slowly, so watermark removers that expect a fixed spot cannot erase it.
  */
-const WATERMARK = { y: 1292, alpha: 0.42, size: 24, drift: 26, spots: [0, -150, 120, -70, 160, -130, 60] };
+const WATERMARK = { y: LAYOUT.watermarkY, alpha: 0.42, size: 24, drift: 26, spots: [0, -150, 120, -70, 160, -130, 60] };
 function watermark(g, index, t) {
-  const x = W / 2 + WATERMARK.spots[index % WATERMARK.spots.length] + Math.sin(t * 0.35 + index) * WATERMARK.drift;
+  const x = W / 2 + (WATERMARK.spots[index % WATERMARK.spots.length] + Math.sin(t * 0.35 + index) * WATERMARK.drift) * LAYOUT.watermarkSpread;
   g.save();
   g.globalAlpha = WATERMARK.alpha; g.textAlign = 'center'; g.textBaseline = 'middle'; g.direction = 'ltr';
   g.letterSpacing = '1px'; g.font = `500 ${WATERMARK.size}px Jakarta`; g.fillStyle = C.cream;
@@ -229,7 +247,7 @@ function socials(g, alpha, top, scale = 1) {
  * The hook's words as a big title from the very first frame, so someone scrolling past with the sound off still
  * reads why to stay; it fades out as the hook ends.
  */
-const HOOK_TITLE = { top: 250, bottom: 520, size: 92, minSize: 64, lineHeight: 1.12, width: 920, fadeSeconds: 0.4 };
+const HOOK_TITLE = { top: LAYOUT.textTop, bottom: LAYOUT.textBottom, size: 92, minSize: 64, lineHeight: 1.12, width: LAYOUT.textColumnWidth, fadeSeconds: 0.4 };
 function hookTitle(g, t, beat) {
   const words = (beat.onScreen || '').split(/\s+/).filter(Boolean);
   if (!words.length) return;
@@ -247,7 +265,7 @@ function hookTitle(g, t, beat) {
   g.globalAlpha = 1 - prog(t, beat.total - HOOK_TITLE.fadeSeconds, beat.total);
   g.textAlign = 'center'; g.fillStyle = C.cream;
   g.shadowColor = 'rgba(16,18,38,0.55)'; g.shadowBlur = 18;
-  lines.forEach((l, i) => g.fillText(l.join(' '), W / 2, top + i * step));
+  lines.forEach((l, i) => g.fillText(l.join(' '), LAYOUT.textColumnX, top + i * step));
   g.restore();
 }
 

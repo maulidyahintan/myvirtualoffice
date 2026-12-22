@@ -2,7 +2,7 @@
   "id": "journey-saudara-saja-bisa-iri-dan-dengki-sama-ki-14zb",
   "status": "ready",
   "created": "2026-12-18T12:07:20.183Z",
-  "updated": "2026-12-19T11:04:10.942Z",
+  "updated": "2026-12-21T12:45:36.164Z",
   "idea": {
     "theme": "saudara saja bisa iri dan dengki sama kita",
     "feeling": "teladani dari kusah nabi yusuf yang dimasukkan sumur oleh saudaranya karena iri…",
@@ -133,6 +133,81 @@
     },
     {
       "time": "2026-12-19T11:04:10.942Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-20T08:13:36.744Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-20T08:13:37.798Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-20T09:18:21.327Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-20T09:23:11.152Z",
+      "by": "video-creator",
+      "message": "Carousel dirender ulang"
+    },
+    {
+      "time": "2026-12-20T09:23:47.387Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-20T09:23:48.438Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-20T09:57:42.837Z",
+      "by": "video-creator",
+      "message": "Carousel dirender ulang"
+    },
+    {
+      "time": "2026-12-20T09:58:18.365Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-20T09:58:19.139Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-20T10:42:46.821Z",
+      "by": "spreadsheet",
+      "message": "Centang diperbarui dari Google Spreadsheet"
+    },
+    {
+      "time": "2026-12-20T10:58:23.473Z",
+      "by": "video-creator",
+      "message": "Carousel dirender ulang"
+    },
+    {
+      "time": "2026-12-20T10:59:02.821Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-20T10:59:04.614Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-21T12:45:34.767Z",
+      "by": "jadwal",
+      "message": "Jadwal posting diatur ulang (2 sehari): carousel 2026-12-22 21:30"
+    },
+    {
+      "time": "2026-12-21T12:45:36.164Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 2 acara"
     }
@@ -403,15 +478,24 @@
   },
   "scheduledFor": "2026-12-20T16:00",
   "posted": {
+    "instagram": {
+      "at": "2026-12-20T10:42:46.821Z"
+    },
+    "tiktok": {
+      "at": "2026-12-20T10:42:46.821Z"
+    },
     "youtube": {
       "at": "2026-12-18T14:43:34.651Z",
       "url": "https://www.youtube.com/shorts/eXosCUG5RfM"
+    },
+    "facebook": {
+      "at": "2026-12-20T10:42:46.821Z"
     }
   },
   "drive": {
     "folderId": "1mwaxkgvGKVpRR6AootaR9DbAoyNyhH8V",
     "url": "https://drive.google.com/drive/folders/1mwaxkgvGKVpRR6AootaR9DbAoyNyhH8V",
-    "uploadedAt": "2026-12-19T10:52:57.325Z",
+    "uploadedAt": "2026-12-20T10:59:02.821Z",
     "files": {
       "reel.mp4": "1TE9b2EVgxMRH2L8EJ0vaBqYkNThfeZ3K",
       "slide-01.jpg": "1xdAtX7rgX8dsOFCLa127RMKMq8bQ1GmC",
@@ -430,7 +514,10 @@
       "reel": "ql13k9efevcn1giad28737034c",
       "carousel": "ae459gevifreq6chcp7iv7ssng"
     },
-    "syncedAt": "2026-12-19T11:04:10.942Z"
+    "syncedAt": "2026-12-21T12:45:36.164Z"
   },
-  "note": "Reel & carousel dirender ulang; status tetap"
+  "note": "Reel & carousel dirender ulang; status tetap",
+  "carouselPosted": {},
+  "postingPlan": "extra",
+  "carouselAt": "2026-12-22T21:30"
 }

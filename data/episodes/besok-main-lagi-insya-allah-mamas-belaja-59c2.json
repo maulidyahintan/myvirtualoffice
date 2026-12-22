@@ -1,7 +1,7 @@
 {
   "id": "besok-main-lagi-insya-allah-mamas-belaja-59c2",
   "created": "2026-11-21T00:33:27.914Z",
-  "modified": "2026-12-16T04:47:06.164Z",
+  "modified": "2026-12-20T08:11:20.261Z",
   "status": "scheduled",
   "idea": {
     "title": "Besok Main Lagi, Insya Allah! Mamas Belajar Kalimat Baik",
@@ -544,7 +544,7 @@
     "pageId": "1383005048238430"
   },
   "retention": {
-    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "measuredAt": "2026-12-20T07:09:33.710Z",
     "videoId": "RxGweBweSqA",
     "videoSeconds": 58,
     "scenes": [
@@ -553,31 +553,31 @@
         "start": 1.5,
         "end": 10.666666666666666,
         "audienceStart": 1,
-        "audienceEnd": 0.23079999999999998,
-        "leftShare": 0.7692
+        "audienceEnd": 0.2143,
+        "leftShare": 0.7857000000000001
       },
       {
         "scene": 2,
         "start": 10.666666666666666,
         "end": 20.433333333333334,
-        "audienceStart": 0.23079999999999998,
-        "audienceEnd": 0.23079999999999998,
+        "audienceStart": 0.2143,
+        "audienceEnd": 0.2143,
         "leftShare": 0
       },
       {
         "scene": 3,
         "start": 20.433333333333334,
         "end": 41.33333333333333,
-        "audienceStart": 0.23079999999999998,
-        "audienceEnd": 0.07690000000000001,
-        "leftShare": 0.6668110918544193
+        "audienceStart": 0.2143,
+        "audienceEnd": 0.07139999999999999,
+        "leftShare": 0.6668222118525432
       },
       {
         "scene": 4,
         "start": 41.333333333333336,
         "end": 55.16666666666667,
-        "audienceStart": 0.07690000000000001,
-        "audienceEnd": 0.07690000000000001,
+        "audienceStart": 0.07139999999999999,
+        "audienceEnd": 0.07139999999999999,
         "leftShare": 0
       }
     ]

@@ -1,8 +1,8 @@
 {
   "id": "mochi-minum-air-wudhu-mamas-masih-boleh--350e",
   "created": "2026-12-19T00:54:12.369Z",
-  "modified": "2026-12-19T06:36:52.639Z",
-  "status": "needs_script_approval",
+  "modified": "2026-12-20T09:39:38.894Z",
+  "status": "scheduled",
   "idea": {
     "title": "Mochi Minum Air Wudhu Mamas! Masih Boleh Dipakai?",
     "series": "kenapa-ya",
@@ -52,9 +52,129 @@
       "time": "2026-12-19T06:36:52.639Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-19T12:36:20.940Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-19T12:36:22.036Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-19T12:36:30.958Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-19T12:36:38.755Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-19T12:36:39.240Z",
+      "by": "sutradara",
+      "message": "Adegan 1 butuh aksi baru \"pointing-at-cat\" (Mamas dengan lengan baju tergulung menunjuk kaget ke arah Mochi yang sedang menjilat air dari gayung di tempat wudhu, badan sedikit mundur.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-19T12:36:39.241Z",
+      "by": "sutradara",
+      "message": "Adegan 3 butuh aksi baru \"petting-cat\" (Mamas berjongkok sambil tertawa kecil lalu mengelus punggung Mochi pelan-pelan dengan satu tangan, pecinya sedikit basah terkena percikan bersin Mochi.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-19T12:36:39.242Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-19T12:44:40.596Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"pointing-at-cat\" sudah tersedia untuk adegan 1; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-20T08:30:54.927Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-20T08:30:58.971Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 4 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-20T08:31:28.288Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/4)"
+    },
+    {
+      "time": "2026-12-20T08:31:47.294Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/4)"
+    },
+    {
+      "time": "2026-12-20T08:32:27.682Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/4)"
+    },
+    {
+      "time": "2026-12-20T08:32:43.727Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (4/4)"
+    },
+    {
+      "time": "2026-12-20T08:32:43.728Z",
+      "by": "pengisi-suara",
+      "message": "4 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-12-20T08:41:54.964Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-20T08:42:00.409Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-20T08:46:49.939Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-20T09:39:29.076Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-23 18:30"
+    },
+    {
+      "time": "2026-12-20T09:39:29.760Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-20T09:39:37.824Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-12-20T09:39:37.824Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-23T11:30:00.000Z"
+    },
+    {
+      "time": "2026-12-20T09:39:37.825Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-12-20T09:39:38.894Z",
+      "by": "channel-manager",
+      "message": "Gagal mengirim ke Facebook: Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
     }
   ],
-  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "statusNote": "Terjadwal tayang 2026-12-23T11:30:00.000Z",
   "script": {
     "title": "Mochi Minum Air Wudhu Mamas! Masih Boleh Dipakai?",
     "summary": "Mamas kaget karena Mochi minum dari wadah air wudhunya. Mamas ragu, apakah airnya masih boleh dipakai? Ibu menjelaskan bahwa kucing tidak najis, berdasarkan sabda Rasulullah ﷺ (HR. Abu Dawud no. 75, at-Tirmidzi no. 92). Jadi air wudhu itu tetap boleh dipakai dan Mochi tidak perlu diusir. Kucing kita sayangi.",
@@ -111,5 +231,319 @@
       "Terjemah dalil 1: 'Kucing itu tidak najis. Ia termasuk hewan (jantan dan betina) yang berkeliling di sekitar kalian.' Pastikan sesuai terjemah yang channel rujuk.",
       "Catatan fiqih: hukum asal air sisa minum kucing memang suci. Para ulama mengecualikan kasus ketika ada najis yang terlihat di mulut kucing, misalnya sehabis makan bangkai. Untuk Shorts ini tidak perlu dibahas, tapi pertimbangkan apakah kalimat 'Airnya tetap boleh dipakai!' di scene 4 perlu dilunakkan."
     ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ibu! Mochi minum air wudhu Mamas! Masih boleh dipakai?",
+      "background": "ablution",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "surprised",
+      "screenText": "Mochi minum air wudhu?",
+      "voiceTone": "kaget dan bingung",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "drinking-from-bowl"
+        },
+        {
+          "character": "mamas",
+          "action": "startled"
+        },
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Masih boleh"
+        }
+      ],
+      "requestedAction": {
+        "name": "pointing-at-cat",
+        "character": "mamas",
+        "description": "Mamas dengan lengan baju tergulung menunjuk kaget ke arah Mochi yang sedang menjilat air dari gayung di tempat wudhu, badan sedikit mundur."
+      },
+      "moods": [
+        {
+          "character": "mochi",
+          "expression": "calm"
+        },
+        {
+          "character": "mother",
+          "expression": "calm"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Masih boleh"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Boleh, Mas! Rasulullah bersabda, artinya: 'Kucing itu tidak najis. Ia termasuk hewan yang berkeliling di sekitar kalian.' Hadits riwayat Abu Dawud dan Tirmidzi.",
+      "background": "ablution",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Kucing tidak najis",
+      "prayer": {
+        "arabic": "إِنَّهَا لَيْسَتْ بِنَجَسٍ، إِنَّهَا مِنَ الطَّوَّافِينَ عَلَيْكُمْ وَالطَّوَّافَاتِ",
+        "latin": "",
+        "meaning": "Kucing itu tidak najis. Ia termasuk hewan (jantan dan betina) yang berkeliling di sekitar kalian. (HR. Abu Dawud no. 75, at-Tirmidzi no. 92 (hasan shahih), an-Nasa'i no. 68, dari Abu Qatadah radhiyallahu 'anhu; dishahihkan Al-Albani)"
+      },
+      "voiceTone": "lembut dan menenangkan",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mochi",
+          "action": "drinking-from-bowl"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "tidak najis"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Jadi Mochi tidak usah diusir, ya, Bu?",
+      "background": "ablution",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Tidak diusir",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "sneezing-and-rolling"
+        }
+      ],
+      "requestedAction": {
+        "name": "petting-cat",
+        "character": "mamas",
+        "description": "Mamas berjongkok sambil tertawa kecil lalu mengelus punggung Mochi pelan-pelan dengan satu tangan, pecinya sedikit basah terkena percikan bersin Mochi."
+      },
+      "moods": [
+        {
+          "character": "mochi",
+          "expression": "calm"
+        },
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Betul. Kucing itu disayangi, bukan diusir. Kalau Mochi minum air wudhu lagi? Airnya tetap boleh dipakai!",
+      "background": "ablution",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Kucing disayangi",
+      "voiceTone": "hangat dan ceria",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "licking",
+          "at": "disayangi"
+        },
+        {
+          "character": "mamas",
+          "action": "doing-wudhu",
+          "at": "Airnya"
+        },
+        {
+          "character": "mochi",
+          "action": "grooming-tail",
+          "at": "Airnya"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        },
+        {
+          "character": "mamas",
+          "expression": "calm",
+          "at": "Airnya"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Kucing Minum Air Wudhu! Masih Boleh Dipakai?",
+    "description": "Mochi minum air wudhu Mamas! Apakah air wudhu bekas diminum kucing masih boleh dipakai? Ibu menjelaskan bahwa kucing tidak najis, jadi airnya tetap boleh dipakai (HR. Abu Dawud no. 75, at-Tirmidzi no. 92, hasan shahih).\n#Shorts #CeritaIslamiAnak #BelajarWudhu",
+    "tags": [
+      "kucing minum air wudhu",
+      "apakah kucing najis",
+      "air wudhu bekas kucing",
+      "belajar wudhu anak",
+      "cerita islami anak",
+      "fiqih anak",
+      "hadits tentang kucing",
+      "shorts islami anak",
+      "kenapa ya",
+      "mamas dan mochi"
+    ],
+    "thumbnailText": "Kucing Najis?"
+  },
+  "audioPerScene": [
+    "audio/mochi-minum-air-wudhu-mamas-masih-boleh--350e-adegan-1-ai-mxvl78k9.wav",
+    "audio/mochi-minum-air-wudhu-mamas-masih-boleh--350e-adegan-2-ai-mxvl7n8b.wav",
+    "audio/mochi-minum-air-wudhu-mamas-masih-boleh--350e-adegan-3-ai-mxvl8ie8.wav",
+    "audio/mochi-minum-air-wudhu-mamas-masih-boleh--350e-adegan-4-ai-mxvl8ury.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/mochi-minum-air-wudhu-mamas-masih-boleh--350e-adegan-1-ai-mxvl78k9.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mochi-minum-air-wudhu-mamas-masih-boleh--350e-adegan-2-ai-mxvl7n8b.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mochi-minum-air-wudhu-mamas-masih-boleh--350e-adegan-3-ai-mxvl8ie8.wav": "gemini-2.5-flash-preview-tts",
+    "audio/mochi-minum-air-wudhu-mamas-masih-boleh--350e-adegan-4-ai-mxvl8ury.wav": "gemini-2.5-flash-preview-tts"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/mochi-minum-air-wudhu-mamas-masih-boleh--350e-gabung.wav",
+  "render": {
+    "video": "mochi-minum-air-wudhu-mamas-masih-boleh--350e.mp4",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 7.033333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.023146,
+              "end": 1.527167
+            },
+            {
+              "start": 4.0345,
+              "end": 4.702708
+            }
+          ],
+          "seconds": 6.42
+        }
+      },
+      {
+        "start": 7.033333333333333,
+        "duration": 18.866666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.222771,
+              "end": 2.581062
+            },
+            {
+              "start": 4.691063,
+              "end": 5.159042
+            },
+            {
+              "start": 5.926021,
+              "end": 6.657208
+            },
+            {
+              "start": 7.5805,
+              "end": 7.938021
+            },
+            {
+              "start": 8.951562,
+              "end": 9.355625
+            },
+            {
+              "start": 14.090438,
+              "end": 14.888562
+            },
+            {
+              "start": 16.770417,
+              "end": 17.165354
+            }
+          ],
+          "seconds": 18.29
+        }
+      },
+      {
+        "start": 25.9,
+        "duration": 5.6,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.032771,
+              "end": 1.4665
+            }
+          ],
+          "seconds": 4.98
+        }
+      },
+      {
+        "start": 31.5,
+        "duration": 13.166666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.492729,
+              "end": 1.846771
+            },
+            {
+              "start": 5.517313,
+              "end": 6.326875
+            },
+            {
+              "start": 8.805979,
+              "end": 9.307854
+            }
+          ],
+          "seconds": 11.57
+        }
+      }
+    ],
+    "time": "2026-12-20T08:46:49.938Z"
+  },
+  "selectedSchedule": "2026-12-23T11:30:00.000Z",
+  "youtube": {
+    "videoId": "7g-x8VW8rAI",
+    "url": "https://www.youtube.com/watch?v=7g-x8VW8rAI",
+    "publishTime": "2026-12-23T11:30:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
   }
 }

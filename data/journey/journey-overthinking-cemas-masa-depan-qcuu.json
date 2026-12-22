@@ -2,7 +2,7 @@
   "id": "journey-overthinking-cemas-masa-depan-qcuu",
   "status": "ready",
   "created": "2026-12-16T13:19:35.574Z",
-  "updated": "2026-12-19T11:04:04.312Z",
+  "updated": "2026-12-21T12:45:48.547Z",
   "idea": {
     "theme": "overthinking & cemas masa depan",
     "feeling": "aku capek sama pikiranku sendiri. Semua skenario buruk udah kubayangin. Rasanya kayak harus ngatur dan mikirin semuanya sendirian, padahal aku nggak sanggup",
@@ -129,6 +129,81 @@
       "time": "2026-12-19T11:04:04.312Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-20T08:14:58.582Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (9 file)"
+    },
+    {
+      "time": "2026-12-20T08:15:00.682Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
+    },
+    {
+      "time": "2026-12-20T09:18:12.568Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
+    },
+    {
+      "time": "2026-12-20T09:24:43.100Z",
+      "by": "video-creator",
+      "message": "Carousel dirender ulang"
+    },
+    {
+      "time": "2026-12-20T09:25:27.102Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (9 file)"
+    },
+    {
+      "time": "2026-12-20T09:25:29.132Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
+    },
+    {
+      "time": "2026-12-20T09:59:14.720Z",
+      "by": "video-creator",
+      "message": "Carousel dirender ulang"
+    },
+    {
+      "time": "2026-12-20T09:59:49.774Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (9 file)"
+    },
+    {
+      "time": "2026-12-20T09:59:51.520Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
+    },
+    {
+      "time": "2026-12-20T10:56:03.742Z",
+      "by": "video-creator",
+      "message": "Carousel dirender ulang"
+    },
+    {
+      "time": "2026-12-20T10:56:42.733Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (9 file)"
+    },
+    {
+      "time": "2026-12-20T10:56:44.793Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
+    },
+    {
+      "time": "2026-12-21T06:27:21.892Z",
+      "by": "spreadsheet",
+      "message": "Centang diperbarui dari Google Spreadsheet"
+    },
+    {
+      "time": "2026-12-21T12:45:34.767Z",
+      "by": "jadwal",
+      "message": "Jadwal posting diatur ulang (2 sehari): carousel 2026-12-23 12:00"
+    },
+    {
+      "time": "2026-12-21T12:45:48.547Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
     }
   ],
   "script": {
@@ -367,15 +442,24 @@
   "animationKey": "7698c529",
   "scheduledFor": "2026-12-21T11:00",
   "posted": {
+    "instagram": {
+      "at": "2026-12-21T06:27:21.892Z"
+    },
+    "tiktok": {
+      "at": "2026-12-21T06:27:21.892Z"
+    },
     "youtube": {
       "at": "2026-12-18T14:47:25.738Z",
       "url": "https://www.youtube.com/shorts/FH5EV2XU41Q"
+    },
+    "facebook": {
+      "at": "2026-12-21T06:27:21.892Z"
     }
   },
   "drive": {
     "folderId": "1DqrBDrf60RqX8oL8jbI2VYq7yfxIF1pd",
     "url": "https://drive.google.com/drive/folders/1DqrBDrf60RqX8oL8jbI2VYq7yfxIF1pd",
-    "uploadedAt": "2026-12-19T10:50:14.363Z",
+    "uploadedAt": "2026-12-20T10:56:42.733Z",
     "files": {
       "reel.mp4": "1Q1kMVLOUfZFc3iG6T8mbGGXOClphyT4B",
       "slide-01.jpg": "1BVr_IjqJJJScbcaxErP40VcjNlZMZFY6",
@@ -390,10 +474,15 @@
   },
   "calendar": {
     "events": {
+      "reel-facebook": "4kpol6geqqsnlhghesbj18c6ug",
       "reel": "e69ku3u89d7csh6arvn9rbul2c",
+      "reel-tiktok": "rh3sdcpm97t1d7hkhq05gh84fs",
       "carousel": "v7qfi4tp9tcu0e40fvc62th55k"
     },
-    "syncedAt": "2026-12-19T11:04:04.312Z"
+    "syncedAt": "2026-12-21T12:45:48.547Z"
   },
-  "note": "Reel & carousel dirender ulang; status tetap"
+  "note": "Reel & carousel dirender ulang; status tetap",
+  "postingPlan": "morning",
+  "carouselPosted": {},
+  "carouselAt": "2026-12-23T12:00"
 }

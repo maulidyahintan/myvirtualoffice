@@ -1,7 +1,7 @@
 {
   "id": "surat-an-nas-al-falaq-dua-surat-perlindu-7490",
   "created": "2026-10-30T12:11:59.284Z",
-  "modified": "2026-12-16T04:47:59.863Z",
+  "modified": "2026-12-20T08:10:50.174Z",
   "status": "scheduled",
   "statusNote": "Terjadwal tayang 2026-11-08T11:30:00.000Z",
   "idea": {
@@ -239,7 +239,7 @@
     }
   },
   "retention": {
-    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "measuredAt": "2026-12-20T07:09:33.710Z",
     "videoId": "VM2gX6pd7m4",
     "videoSeconds": 54,
     "scenes": [
@@ -247,9 +247,9 @@
         "scene": 1,
         "start": 1.5,
         "end": 51.9,
-        "audienceStart": 1.0926,
-        "audienceEnd": 0.22219999999999998,
-        "leftShare": 0.7966318872414424
+        "audienceStart": 1.0877,
+        "audienceEnd": 0.21050000000000002,
+        "leftShare": 0.8064723728969385
       }
     ]
   }

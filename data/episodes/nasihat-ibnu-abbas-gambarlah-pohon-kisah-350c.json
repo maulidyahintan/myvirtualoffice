@@ -1,7 +1,7 @@
 {
   "id": "nasihat-ibnu-abbas-gambarlah-pohon-kisah-350c",
   "created": "2026-12-01T06:14:58.714Z",
-  "modified": "2026-12-16T04:46:56.729Z",
+  "modified": "2026-12-20T08:11:28.590Z",
   "status": "scheduled",
   "idea": {
     "title": "Nasihat Ibnu Abbas: Gambarlah Pohon | Kisah Anak Muslim",
@@ -311,7 +311,7 @@
     "pageId": "1383005048238430"
   },
   "retention": {
-    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "measuredAt": "2026-12-20T07:09:33.710Z",
     "videoId": "CWG7D_KZ8rI",
     "videoSeconds": 55,
     "scenes": [
@@ -320,16 +320,16 @@
         "start": 1.5,
         "end": 32.46666666666667,
         "audienceStart": 1,
-        "audienceEnd": 0.1429,
-        "leftShare": 0.8571
+        "audienceEnd": 0.1176,
+        "leftShare": 0.8824
       },
       {
         "scene": 2,
         "start": 32.46666666666667,
         "end": 52.8,
-        "audienceStart": 0.1429,
-        "audienceEnd": 0.07139999999999999,
-        "leftShare": 0.5003498950314906
+        "audienceStart": 0.1176,
+        "audienceEnd": 0.0588,
+        "leftShare": 0.5
       }
     ]
   }

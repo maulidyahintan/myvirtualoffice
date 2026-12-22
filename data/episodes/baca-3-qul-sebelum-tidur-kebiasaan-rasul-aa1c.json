@@ -1,7 +1,7 @@
 {
   "id": "baca-3-qul-sebelum-tidur-kebiasaan-rasul-aa1c",
   "created": "2026-10-30T12:11:05.809Z",
-  "modified": "2026-12-16T04:47:53.121Z",
+  "modified": "2026-12-20T08:10:55.133Z",
   "status": "scheduled",
   "statusNote": "Terjadwal tayang 2026-11-11T11:30:00.000Z",
   "idea": {
@@ -220,7 +220,7 @@
     }
   },
   "retention": {
-    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "measuredAt": "2026-12-20T07:09:33.710Z",
     "videoId": "tpHB7z_bW5I",
     "videoSeconds": 57,
     "scenes": [
@@ -228,17 +228,17 @@
         "scene": 1,
         "start": 1.5,
         "end": 47.36666666666667,
-        "audienceStart": 1.1703052631578947,
-        "audienceEnd": 0.33640000000000003,
-        "leftShare": 0.7125536297322336
+        "audienceStart": 1.1699421052631578,
+        "audienceEnd": 0.32789999999999997,
+        "leftShare": 0.7197297212187738
       },
       {
         "scene": 2,
         "start": 47.36666666666667,
         "end": 54.766666666666666,
-        "audienceStart": 0.33640000000000003,
-        "audienceEnd": 0.2455,
-        "leftShare": 0.27021403091557683
+        "audienceStart": 0.32789999999999997,
+        "audienceEnd": 0.2459,
+        "leftShare": 0.25007624275693796
       }
     ]
   }

@@ -1,0 +1,16 @@
+{
+  "name": "petting-cat",
+  "description": "Mamas berjongkok sambil tertawa kecil lalu mengelus punggung Mochi pelan-pelan dengan satu tangan, pecinya sedikit basah terkena percikan bersin Mochi.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "mochi-minum-air-wudhu-mamas-masih-boleh--350e",
+      "scene": 3
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-19T12:36:39.239Z",
+  "updated": "2026-12-19T12:36:39.239Z"
+}

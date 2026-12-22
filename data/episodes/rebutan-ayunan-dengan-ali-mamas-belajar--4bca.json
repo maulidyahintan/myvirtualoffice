@@ -1,7 +1,7 @@
 {
   "id": "rebutan-ayunan-dengan-ali-mamas-belajar--4bca",
   "created": "2026-11-17T05:12:26.751Z",
-  "modified": "2026-12-16T04:47:03.616Z",
+  "modified": "2026-12-20T08:11:22.552Z",
   "status": "scheduled",
   "idea": {
     "title": "Rebutan Ayunan dengan Ali! Mamas Belajar Antri dan Sabar",
@@ -1956,7 +1956,7 @@
     "sabar-menunggu-giliran-main-ayunan-doa-a-78d2"
   ],
   "retention": {
-    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "measuredAt": "2026-12-20T07:09:33.710Z",
     "videoId": "g0pZQAwik_E",
     "videoSeconds": 368,
     "scenes": [
@@ -1964,128 +1964,128 @@
         "scene": 1,
         "start": 5,
         "end": 29.066666666666666,
-        "audienceStart": 0.8706163043478261,
-        "audienceEnd": 0.5976144927536232,
-        "leftShare": 0.3135730519068409
+        "audienceStart": 0.8818293478260869,
+        "audienceEnd": 0.5892014492753624,
+        "leftShare": 0.33184186857935705
       },
       {
         "scene": 2,
         "start": 29.066666666666666,
         "end": 35.766666666666666,
-        "audienceStart": 0.5976144927536232,
-        "audienceEnd": 0.5438489130434784,
-        "leftShare": 0.08996699437861633
+        "audienceStart": 0.5892014492753624,
+        "audienceEnd": 0.5400360507246378,
+        "leftShare": 0.08344412358657871
       },
       {
         "scene": 3,
         "start": 35.766666666666666,
         "end": 45.5,
-        "audienceStart": 0.5438489130434784,
-        "audienceEnd": 0.5238,
-        "leftShare": 0.03686485816673046
+        "audienceStart": 0.5400360507246378,
+        "audienceEnd": 0.5217,
+        "leftShare": 0.03395338274182591
       },
       {
         "scene": 4,
         "start": 45.5,
         "end": 64.3,
-        "audienceStart": 0.5238,
-        "audienceEnd": 0.4636532608695652,
-        "leftShare": 0.1148276806613876
+        "audienceStart": 0.5217,
+        "audienceEnd": 0.46680760869565213,
+        "leftShare": 0.10521830803976984
       },
       {
         "scene": 5,
         "start": 64.3,
         "end": 87.83333333333333,
-        "audienceStart": 0.4636532608695652,
-        "audienceEnd": 0.384147463768116,
-        "leftShare": 0.17147684231172866
+        "audienceStart": 0.46680760869565213,
+        "audienceEnd": 0.4158829710144928,
+        "leftShare": 0.1090912760043743
       },
       {
         "scene": 6,
         "start": 87.83333333333333,
         "end": 104.03333333333333,
-        "audienceStart": 0.384147463768116,
-        "audienceEnd": 0.3223485507246375,
-        "leftShare": 0.1608728909395647
+        "audienceStart": 0.4158829710144928,
+        "audienceEnd": 0.3378418478260868,
+        "leftShare": 0.18765164391808298
       },
       {
         "scene": 7,
         "start": 104.03333333333333,
         "end": 130.63333333333333,
-        "audienceStart": 0.3223485507246375,
-        "audienceEnd": 0.27384311594202904,
-        "leftShare": 0.15047511357990762
+        "audienceStart": 0.3378418478260868,
+        "audienceEnd": 0.29348931159420294,
+        "leftShare": 0.13128194898672085
       },
       {
         "scene": 8,
         "start": 130.63333333333333,
         "end": 163.43333333333334,
-        "audienceStart": 0.27384311594202904,
-        "audienceEnd": 0.23809999999999998,
-        "leftShare": 0.1305240623598355
+        "audienceStart": 0.29348931159420294,
+        "audienceEnd": 0.2609,
+        "leftShare": 0.11104088055943573
       },
       {
         "scene": 9,
         "start": 163.43333333333334,
         "end": 188.13333333333333,
-        "audienceStart": 0.23809999999999998,
-        "audienceEnd": 0.23809999999999998,
+        "audienceStart": 0.2609,
+        "audienceEnd": 0.2609,
         "leftShare": 0
       },
       {
         "scene": 10,
         "start": 188.13333333333333,
         "end": 232.13333333333333,
-        "audienceStart": 0.23809999999999998,
-        "audienceEnd": 0.2143,
-        "leftShare": 0.09995800083998319
+        "audienceStart": 0.2609,
+        "audienceEnd": 0.2391,
+        "leftShare": 0.08355691835952472
       },
       {
         "scene": 11,
         "start": 232.13333333333333,
         "end": 249.03333333333333,
-        "audienceStart": 0.2143,
-        "audienceEnd": 0.1905,
-        "leftShare": 0.1110592627158189
+        "audienceStart": 0.2391,
+        "audienceEnd": 0.21739999999999998,
+        "leftShare": 0.09075700543705567
       },
       {
         "scene": 12,
         "start": 249.03333333333333,
         "end": 265.5,
-        "audienceStart": 0.1905,
-        "audienceEnd": 0.1905,
+        "audienceStart": 0.21739999999999998,
+        "audienceEnd": 0.21739999999999998,
         "leftShare": 0
       },
       {
         "scene": 13,
         "start": 265.5,
         "end": 283.06666666666666,
-        "audienceStart": 0.1905,
-        "audienceEnd": 0.16670000000000001,
-        "leftShare": 0.12493438320209971
+        "audienceStart": 0.21739999999999998,
+        "audienceEnd": 0.1957,
+        "leftShare": 0.09981600735970553
       },
       {
         "scene": 14,
         "start": 283.06666666666666,
         "end": 293.6,
-        "audienceStart": 0.16670000000000001,
-        "audienceEnd": 0.16670000000000001,
+        "audienceStart": 0.1957,
+        "audienceEnd": 0.1957,
         "leftShare": 0
       },
       {
         "scene": 15,
         "start": 293.6,
         "end": 331.90000000000003,
-        "audienceStart": 0.16670000000000001,
-        "audienceEnd": 0.14742717391304375,
-        "leftShare": 0.11561383375498657
+        "audienceStart": 0.1957,
+        "audienceEnd": 0.1821744565217396,
+        "leftShare": 0.06911366110506079
       },
       {
         "scene": 16,
         "start": 331.9,
         "end": 359.59999999999997,
-        "audienceStart": 0.14742717391304322,
-        "audienceEnd": 0.16670000000000001,
+        "audienceStart": 0.18217445652173864,
+        "audienceEnd": 0.1957,
         "leftShare": 0
       }
     ]

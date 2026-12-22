@@ -1,7 +1,7 @@
 {
   "id": "ada-monster-di-dinding-kamar-mamas-terny-31ee",
   "created": "2026-12-08T08:16:52.279Z",
-  "modified": "2026-12-14T13:53:05.806Z",
+  "modified": "2026-12-20T08:12:12.266Z",
   "status": "scheduled",
   "idea": {
     "title": "Ada Monster di Dinding Kamar Mamas! Ternyata Bayangan Ciptaan Allah",
@@ -650,5 +650,44 @@
     "kind": "reel",
     "publishTime": "2026-12-15T05:00:00.000Z",
     "pageId": "1383005048238430"
+  },
+  "retention": {
+    "measuredAt": "2026-12-20T07:09:33.710Z",
+    "videoId": "YtL0TmLVduQ",
+    "videoSeconds": 58,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 0,
+        "end": 5.566666666666666,
+        "audienceStart": 7.5,
+        "audienceEnd": 7.414588505747126,
+        "leftShare": 0.011388199233716478
+      },
+      {
+        "scene": 2,
+        "start": 5.566666666666666,
+        "end": 11.8,
+        "audienceStart": 7.414588505747126,
+        "audienceEnd": 7.1429,
+        "leftShare": 0.036642425339793006
+      },
+      {
+        "scene": 3,
+        "start": 11.8,
+        "end": 23.666666666666668,
+        "audienceStart": 7.1429,
+        "audienceEnd": 7.0993229885057465,
+        "leftShare": 0.006100745004725461
+      },
+      {
+        "scene": 4,
+        "start": 23.666666666666668,
+        "end": 55.733333333333334,
+        "audienceStart": 7.0993229885057465,
+        "audienceEnd": 6.7143,
+        "leftShare": 0.054233761321906826
+      }
+    ]
   }
 }

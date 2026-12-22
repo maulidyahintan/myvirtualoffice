@@ -1,0 +1,363 @@
+{
+  "id": "siapa-yang-membelah-biji-kisah-mamas-qs--e275",
+  "created": "2026-12-22T12:06:06.732Z",
+  "modified": "2026-12-22T12:18:39.139Z",
+  "status": "needs_video_approval",
+  "idea": {
+    "title": "Siapa yang Membelah Biji? Kisah Mamas & QS Al-An'am 95",
+    "series": "kenapa-ya",
+    "age": "4-6",
+    "moralMessage": "Kita yang menanam dan menyiram, tapi Allah yang membelah biji dan menumbuhkannya. Kalau sudah berusaha, kita bersabar dan bertawakal.",
+    "format": "short",
+    "reason": "Pola retensi yang dipakai: misteri kecil + emosi kesal/tidak sabar yang berubah jadi kagum. Pembukanya di tengah kejadian: 'Sudah tiga hari, kok belum tumbuh?!' Lalu tiap pagi ada petunjuk baru (tanah retak, kulit biji terbelah, tunas kecil), dan pertanyaan 'siapa yang membelahnya waktu Mamas tidur?' baru dijawab di akhir dengan QS Al-An'am 95. Bentuknya cerita yang ditonton, bukan kisah panjang yang dinarasikan, karena video biasa adalah format terlemah kita (14% tersisa di akhir). Pertanyaan 'kenapa' cocok dengan seri Kenapa Ya. Usianya diturunkan ke 4–6 supaya sesuai Mamas. Latar: garden, yard, dawn, bedroom-night.",
+    "references": [
+      "QS Al-An'am 6:95: 'Sesungguhnya Allah yang menumbuhkan (membelah) butir tumbuh-tumbuhan dan biji buah-buahan'",
+      "QS Al-Waqi'ah 56:63–64: 'Kamukah yang menumbuhkannya atau Kamikah yang menumbuhkan?'",
+      "Data internal retensi_per_adegan: standard/cerita rata-rata 39% pergi di adegan 1, 14% tersisa di akhir"
+    ]
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-12-22T12:06:06.732Z",
+      "by": "sutradara",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-22T12:06:06.743Z",
+      "by": "sutradara",
+      "message": "Shorts 2 dari episode biji-kacang-mamas-tidak-tumbuh-tumbuh-si-d85b: adegan 10, 12, 13, 15. Inti pelajaran tauhid: biji terbelah sendiri, Mamas bertanya siapa yang membelahnya, lalu dijawab dengan QS. Al-An'am: 95 dan ditutup dzikir Masya Allah."
+    },
+    {
+      "time": "2026-12-22T12:06:06.743Z",
+      "by": "sutradara",
+      "message": "Menunggu giliran render"
+    },
+    {
+      "time": "2026-12-22T12:12:18.733Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-22T12:18:39.139Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    }
+  ],
+  "source": {
+    "id": "biji-kacang-mamas-tidak-tumbuh-tumbuh-si-d85b",
+    "scenes": [
+      9,
+      11,
+      12,
+      14
+    ]
+  },
+  "script": {
+    "title": "Siapa yang Membelah Biji? Kisah Mamas & QS Al-An'am 95",
+    "summary": "Sudah tiga hari, biji kacang Mamas belum juga tumbuh. Mamas tidak sabar dan hampir menggali potnya. Ibu menahannya dan memberi teka-teki: ada yang bekerja diam-diam di dalam tanah, bahkan waktu Mamas tidur. Setiap pagi Mamas menemukan petunjuk: tanah retak (dan hidung Mochi penuh tanah), lalu kulit biji yang terbelah dan tunas kecil. Di akhir, Ibu menjawab dengan QS Al-An'am ayat 95: Allah-lah yang membelah biji. Kita menanam dan menyiram, Allah yang menumbuhkan. Rasa tidak sabar Mamas berubah jadi kagum, lalu ia mengucapkan \"Masya Allah, la quwwata illa billah\".",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Bu! Ibu! Bijinya terbelah! Tapi Mamas tidak membelahnya. Ibu juga tidak. Mochi juga bukan, Mochi saja takut sama tanah! Lalu siapa yang membelahnya, Bu?",
+        "visualDirection": "Taman, Mamas melompat-lompat memanggil Ibu sambil menunjuk pot, Mochi mengintip dari kejauhan."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Yang membelahnya adalah Allah, Mas. Allah sudah memberi tahu kita di dalam Al-Qur'an, surat Al-An'am. Yuk, Mamas bacakan.",
+        "visualDirection": "Taman, Ibu membelai kepala Mamas sambil tersenyum, sinar matahari pagi menyinari tunas."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Innallāha fāliqul ḥabbi wan-nawā.",
+        "visualDirection": "Taman pagi yang tenang, Mamas duduk bersila di samping pot dengan tunas kecil."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Mā syā'allāh, lā quwwata illā billāh.",
+        "visualDirection": "Taman pagi, Mamas menatap tunas dengan kagum sambil menangkupkan kedua tangan."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "إِنَّ ٱللَّهَ فَالِقُ ٱلْحَبِّ وَٱلنَّوَىٰ",
+        "latin": "Innallāha fāliqul ḥabbi wan-nawā",
+        "translation": "Sesungguhnya Allah yang membelah butir tumbuh-tumbuhan dan biji buah-buahan.",
+        "source": "QS Al-An'am 6:95 (potongan awal ayat)"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "مَا شَاءَ ٱللَّهُ لَا قُوَّةَ إِلَّا بِٱللَّهِ",
+        "latin": "Mā syā'allāh, lā quwwata illā billāh",
+        "translation": "Ini terjadi atas kehendak Allah, tidak ada kekuatan kecuali dengan pertolongan Allah.",
+        "source": "QS Al-Kahf 18:39 (kalimat yang dianjurkan diucapkan ketika melihat kebun/sesuatu yang menakjubkan)"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Lolos. Pembuka langsung ke masalah (\"Sudah tiga hari, kok belum tumbuh juga?!\"). Pertanyaan \"siapa yang bekerja diam-diam\" dipasang di scene 6 dan baru dijawab di scene 12. Perasaan Mamas berubah dengan jelas dari tidak sabar menjadi kagum. Dzikir dibungkus masalah kecil Mamas. Momen lucu Mochi (bersin tanah, \"takut sama tanah\") dan pertanyaan interaktif juga ada.",
+      "Pemisahan bacaan Arab sudah benar. Scene 13 (QS Al-An'am 95) dan scene 15 (Masya Allah) hanya berisi latin dan memakai speaker mamas. Artinya ada di scene terpisah.",
+      "Saran aqidah (kecil), scene 6: kalimat \"ada yang sedang bekerja diam-diam\" jawabannya ternyata Allah. Kata \"bekerja diam-diam\" terlalu manusiawi untuk Allah. Ganti dengan \"Di dalam tanah, ada yang sedang menumbuhkan bijinya. Bahkan waktu Mamas tidur.\" Rasa penasarannya tetap terjaga.",
+      "Scene 16: ajakan \"ikut Mamas ucapkan Masya Allah!\" hanya menyebut separuh kalimat, padahal yang dibaca dan dijelaskan adalah kalimat lengkapnya. Ubah jadi \"yuk, ikut Mamas ucapkan: Masya Allah, la quwwata illa billah!\" supaya anak meniru kalimat yang sama.",
+      "Ada kalimat yang lebih dari 12 kata. Scene 14: \"Jadi kalau sudah berusaha, kita bersabar, lalu bertawakal, menyerahkan hasilnya kepada Allah.\" Pecah jadi \"Kalau sudah berusaha, kita bersabar. Lalu kita serahkan hasilnya kepada Allah. Itu namanya tawakal.\" Scene 16: \"Artinya, semua terjadi karena kehendak Allah, dan tidak ada kekuatan...\" Pecah jadi dua kalimat.",
+      "Latarnya tidak konsisten. Pot ada di halaman rumah (scene 1–8, 16), tapi scene 9–15 pindah ke \"taman\". Samakan semuanya ke `yard` (pagi/fajar boleh lewat deskripsi cahaya) supaya pot tidak terlihat berpindah tempat.",
+      "Scene 12: \"Yuk, Mamas bacakan\" bisa diganti \"Yuk, Mas, ikuti Ibu, ya\" atau \"Mamas sudah hafal, kan? Yuk, bacakan\". Dengan begitu wajar kalau anak 4 tahun bisa melafalkan ayatnya.",
+      "Panjang 353 kata, tipis di atas batas minimal tapi tidak terasa terburu-buru. Kalau mau menambah, kembangkan reaksi Mamas waktu melihat tanah retak (pagi pertama) dengan 1–2 kalimat dialog. Jangan mengulang pesan.",
+      "Judul masih jujur karena pertanyaannya dijawab di video. Tapi \"Diam-Diam?\" agak dramatis. Alternatif: \"Biji Kacang Mamas Terbelah! Siapa yang Menumbuhkannya?\""
+    ],
+    "humanCheck": [
+      "Dalil 1: QS Al-An'am 6:95, potongan awal ayat. Arab: إِنَّ ٱللَّهَ فَالِقُ ٱلْحَبِّ وَٱلنَّوَىٰ. Latin: Innallāha fāliqul ḥabbi wan-nawā. Terjemah di naskah: \"Sesungguhnya Allah yang membelah butir tumbuh-tumbuhan dan biji buah-buahan.\" Cek apakah pilihan kata ini bisa diterima. Seingat saya terjemah Kemenag memakai \"menumbuhkan\", sedangkan \"membelah\" adalah makna harfiah fāliq. Mohon bandingkan dengan Al-Qur'an Kemenag.",
+      "Dalil 2: QS Al-Kahf 18:39. Arab: مَا شَاءَ ٱللَّهُ لَا قُوَّةَ إِلَّا بِٱللَّهِ. Latin: Mā syā'allāh, lā quwwata illā billāh. Terjemah: \"Ini terjadi atas kehendak Allah, tidak ada kekuatan kecuali dengan pertolongan Allah.\" Cek teks dan terjemahnya. Cek juga keterangan bahwa kalimat ini dianjurkan diucapkan ketika melihat sesuatu yang menakjubkan. Konteks asli ayatnya adalah teguran kepada pemilik kebun saat memasuki kebunnya sendiri. Pastikan penerapan umum ini sesuai penjelasan ulama yang Anda ikuti.",
+      "Pastikan pelafalan latin di scene 13 dan 15 dibaca TTS dengan benar (panjang-pendek, ḥ pada ḥabbi), atau cek ulang audionya.",
+      "Cek bahwa kalimat \"Kita yang menanam dan menyiram, tapi Allah yang membelah biji dan menumbuhkannya\" (scene 14) disampaikan dengan nada yang tepat dan tidak memberi kesan usaha manusia tidak berguna.",
+      "Cek visual: tunas melengkung keluar dari kulit biji yang terbelah (scene 9). Pastikan masuk akal dan tidak ada efek kedip atau warna menyilaukan."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Bu! Ibu! Bijinya terbelah! Tapi Mamas tidak membelahnya. Ibu juga tidak. Mochi juga bukan, Mochi saja takut sama tanah! Lalu siapa yang membelahnya, Bu?",
+      "background": "yard",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "surprised",
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Lalu siapa"
+        }
+      ],
+      "actions": [
+        {
+          "character": "mother",
+          "action": "approaching",
+          "at": "Bu! Ibu!"
+        },
+        {
+          "character": "mochi",
+          "action": "grooming-tail",
+          "at": "Mochi juga bukan"
+        },
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Lalu siapa"
+        }
+      ],
+      "props": [
+        "potted-tree"
+      ],
+      "voiceTone": "bersemangat lalu penasaran"
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Yang membelahnya adalah Allah, Mas. Allah sudah memberi tahu kita di dalam Al-Qur'an, surat Al-An'am. Yuk, Mamas bacakan.",
+      "background": "yard",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Yuk, Mamas bacakan"
+        }
+      ],
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        }
+      ],
+      "props": [
+        "potted-tree"
+      ],
+      "screenText": "Allah yang membelah"
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Innallāha fāliqul ḥabbi wan-nawā.",
+      "background": "yard",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "reading-quran",
+          "heldItem": "quran"
+        }
+      ],
+      "props": [
+        "potted-tree",
+        "prayer-mat"
+      ],
+      "prayer": {
+        "arabic": "إِنَّ ٱللَّهَ فَالِقُ ٱلْحَبِّ وَٱلنَّوَىٰ",
+        "latin": "Innallāha fāliqul ḥabbi wan-nawā",
+        "meaning": "Sesungguhnya Allah yang membelah butir tumbuh-tumbuhan dan biji buah-buahan. (QS Al-An'am 6:95)"
+      },
+      "screenText": "QS Al-An'am: 95",
+      "voiceTone": "tenang dan khusyuk"
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Mā syā'allāh, lā quwwata illā billāh.",
+      "background": "yard",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        }
+      ],
+      "props": [
+        "potted-tree"
+      ],
+      "prayer": {
+        "arabic": "مَا شَاءَ ٱللَّهُ لَا قُوَّةَ إِلَّا بِٱللَّهِ",
+        "latin": "Mā syā'allāh, lā quwwata illā billāh",
+        "meaning": "Ini terjadi atas kehendak Allah, tidak ada kekuatan kecuali dengan pertolongan Allah. (QS Al-Kahf 18:39)"
+      },
+      "voiceTone": "kagum dan tenang"
+    }
+  ],
+  "metadata": {
+    "title": "Siapa yang Membelah Biji? Kisah Mamas & QS Al-An'am 95",
+    "description": "Biji kacang Mamas terbelah sendiri. Siapa yang membelahnya? Ibu menjawab dengan ayat Al-Qur'an: Allah yang membelah butir tumbuh-tumbuhan dan biji buah-buahan (QS. Al-An'am: 95).\n#Shorts\n#MengenalAllah #KisahAnakMuslim",
+    "tags": [
+      "mengenal Allah untuk anak",
+      "QS Al-An'am 95",
+      "biji kacang tumbuh",
+      "cerita anak muslim",
+      "kartun islami anak",
+      "Masya Allah la quwwata illa billah",
+      "tauhid untuk anak",
+      "belajar Al-Quran anak"
+    ],
+    "thumbnailText": "Siapa Membelahnya?"
+  },
+  "recordingMode": "per-scene",
+  "audioPerScene": [
+    "audio/siapa-yang-membelah-biji-kisah-mamas-qs--e275-adegan-1.wav",
+    "audio/siapa-yang-membelah-biji-kisah-mamas-qs--e275-adegan-2.wav",
+    "audio/siapa-yang-membelah-biji-kisah-mamas-qs--e275-adegan-3.mp3",
+    "audio/siapa-yang-membelah-biji-kisah-mamas-qs--e275-adegan-4.mp3"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "statusNote": "Video siap ditonton & disetujui",
+  "audioFile": "audio/siapa-yang-membelah-biji-kisah-mamas-qs--e275-gabung.wav",
+  "render": {
+    "video": "siapa-yang-membelah-biji-kisah-mamas-qs--e275.mp4",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 17.7,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0.714542,
+              "end": 1.130187
+            },
+            {
+              "start": 1.651375,
+              "end": 2.129521
+            },
+            {
+              "start": 4.07825,
+              "end": 4.611667
+            },
+            {
+              "start": 6.991187,
+              "end": 7.528417
+            },
+            {
+              "start": 8.831083,
+              "end": 9.335396
+            },
+            {
+              "start": 13.3065,
+              "end": 13.915771
+            }
+          ],
+          "seconds": 17.11
+        }
+      },
+      {
+        "start": 17.7,
+        "duration": 14.166666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.784875,
+              "end": 4.58025
+            },
+            {
+              "start": 8.198688,
+              "end": 8.903313
+            },
+            {
+              "start": 10.612438,
+              "end": 11.426708
+            }
+          ],
+          "seconds": 13.54
+        }
+      },
+      {
+        "start": 31.866666666666667,
+        "duration": 7.8,
+        "speechAlignment": {
+          "pauses": [],
+          "seconds": 7.2
+        }
+      },
+      {
+        "start": 39.666666666666664,
+        "duration": 11.233333333333333,
+        "speechAlignment": {
+          "pauses": [],
+          "seconds": 9.65
+        }
+      }
+    ],
+    "time": "2026-12-22T12:18:39.136Z"
+  }
+}

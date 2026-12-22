@@ -1,0 +1,417 @@
+{
+  "id": "journey-belum-dikaruniai-anak-ul3c",
+  "status": "ready",
+  "created": "2026-12-20T08:21:37.992Z",
+  "updated": "2026-12-21T12:45:42.617Z",
+  "idea": {
+    "theme": "belum dikaruniai anak",
+    "feeling": "ada mereka yg tidak diminta tapi dikasih, tapi ada yg meminta dan ingin sekali…",
+    "angle": "",
+    "evidence": "",
+    "ownerNotes": "ada mereka yg tidak diminta tapi dikasih, tapi ada yg meminta dan ingin sekali keturunan tapi belum diberi. belajar dari nabi nabi yg berjuang lama dan sabar untuk mendapatkan keturunan"
+  },
+  "log": [
+    {
+      "time": "2026-12-20T08:21:37.992Z",
+      "by": "pemilik",
+      "message": "Ide: ada mereka yg tidak diminta tapi dikasih, tapi ada yg meminta dan ingin sekali…"
+    },
+    {
+      "time": "2026-12-20T08:21:37.993Z",
+      "by": "pemilik",
+      "message": "Ide dari pemilik; langsung ditulis"
+    },
+    {
+      "time": "2026-12-20T08:21:38.726Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-20T08:23:19.582Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-20T08:32:58.163Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui; mengisi suara AI"
+    },
+    {
+      "time": "2026-12-20T08:33:31.336Z",
+      "by": "journey-caption",
+      "message": "Caption ditulis: 9 dari 9 (kata kunci: doa nabi zakaria minta keturunan)"
+    },
+    {
+      "time": "2026-12-20T08:33:31.372Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-20T08:35:32.399Z",
+      "by": "pengisi-suara",
+      "message": "7 beat sudah bersuara"
+    },
+    {
+      "time": "2026-12-20T08:35:32.401Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-20T08:39:45.853Z",
+      "by": "animator",
+      "message": "Animasi doodle 7 adegan ditulis (percobaan ke-1)"
+    },
+    {
+      "time": "2026-12-20T08:40:30.422Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-20T09:27:48.471Z",
+      "by": "video-creator",
+      "message": "Carousel dirender ulang"
+    },
+    {
+      "time": "2026-12-20T10:02:50.078Z",
+      "by": "video-creator",
+      "message": "Carousel dirender ulang"
+    },
+    {
+      "time": "2026-12-20T10:03:53.892Z",
+      "by": "pemilik",
+      "message": "Disetujui; tayang di YouTube 2026-12-22 18:00. Platform lain diposting manual kapan saja lalu dicentang"
+    },
+    {
+      "time": "2026-12-20T10:04:08.604Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-22T11:00:00.000Z: https://www.youtube.com/shorts/3moILz3DQAY"
+    },
+    {
+      "time": "2026-12-20T10:04:36.891Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (9 file)"
+    },
+    {
+      "time": "2026-12-20T10:04:38.681Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
+    },
+    {
+      "time": "2026-12-20T10:52:03.385Z",
+      "by": "video-creator",
+      "message": "Carousel dirender ulang"
+    },
+    {
+      "time": "2026-12-20T10:52:41.165Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (9 file)"
+    },
+    {
+      "time": "2026-12-20T10:52:42.455Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
+    },
+    {
+      "time": "2026-12-21T12:45:34.767Z",
+      "by": "jadwal",
+      "message": "Jadwal posting diatur ulang (2 sehari): reels sosmed 2026-12-23 pagi, carousel 2026-12-25 21:30"
+    },
+    {
+      "time": "2026-12-21T12:45:42.617Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
+    }
+  ],
+  "script": {
+    "title": "Belum Dikaruniai Anak: Belajar Sabar dari Doa Nabi Zakaria",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Lihat orang lain mudah punya anak, sementara kamu masih menunggu? Ini untukmu.",
+        "onScreen": "Mereka tak meminta tapi diberi. Kamu meminta, belum juga."
+      },
+      {
+        "kind": "feeling",
+        "narration": "Rasanya perih, ya. Ada yang tidak meminta, tapi diberi. Kamu meminta bertahun-tahun, tapi belum juga. Perasaan itu manusiawi, dan Allah tahu semuanya.",
+        "onScreen": "Perih itu manusiawi. Allah tahu semuanya."
+      },
+      {
+        "kind": "story",
+        "narration": "Nabi Zakaria pun lama menunggu. Rambutnya memutih, istrinya belum juga mengandung. Nabi Ibrahim pun baru dikaruniai anak di usia tua. Tapi mereka tidak berhenti berdoa.",
+        "onScreen": "Para nabi pun lama menunggu, tapi tak berhenti berdoa.",
+        "source": "Tafsir Ibnu Katsir, QS. Maryam: 2–9 & QS. Hud: 71–72"
+      },
+      {
+        "kind": "verse",
+        "narration": "Nabi Zakaria berdoa, Ya Tuhanku, tulangku sudah lemah, kepalaku penuh uban, tapi aku belum pernah kecewa berdoa kepada-Mu.",
+        "onScreen": "\"Aku belum pernah kecewa berdoa kepada-Mu.\"",
+        "arabic": "قَالَ رَبِّ إِنِّي وَهَنَ الْعَظْمُ مِنِّي وَاشْتَعَلَ الرَّأْسُ شَيْبًا وَلَمْ أَكُنْ بِدُعَائِكَ رَبِّ شَقِيًّا",
+        "source": "QS. Maryam: 4"
+      },
+      {
+        "kind": "verse",
+        "narration": "Dan Allah mengabulkannya, dengan Yahya. Jadi, yang tertunda belum tentu ditolak. Allah tahu waktu dan cara terbaik untukmu.",
+        "onScreen": "Yang tertunda belum tentu ditolak.",
+        "arabic": "فَاسْتَجَبْنَا لَهُ وَوَهَبْنَا لَهُ يَحْيَىٰ وَأَصْلَحْنَا لَهُ زَوْجَهُ",
+        "source": "QS. Al-Anbiya: 90"
+      },
+      {
+        "kind": "step",
+        "narration": "Hari ini, coba ulangi doa Nabi Zakaria. Ya Tuhanku, jangan biarkan aku sendirian, dan Engkaulah sebaik-baik pewaris.",
+        "onScreen": "Langkah kecil hari ini: ulangi doa Nabi Zakaria.",
+        "arabic": "رَبِّ لَا تَذَرْنِي فَرْدًا وَأَنتَ خَيْرُ الْوَارِثِينَ",
+        "source": "QS. Al-Anbiya: 89"
+      },
+      {
+        "kind": "cta",
+        "narration": "Mari kita titipkan harapan ini kepada Allah, dan terus berdoa dengan hati yang tenang.",
+        "onScreen": "Titipkan harapanmu kepada Allah, terus berdoa dengan tenang."
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Ia (Zakaria) berkata, \"Ya Tuhanku, sungguh tulangku telah lemah dan kepalaku telah dipenuhi uban, dan aku belum pernah kecewa dalam berdoa kepada-Mu, ya Tuhanku.\"",
+        "source": "QS. Maryam: 4"
+      },
+      {
+        "text": "Dan (ingatlah) Zakaria, ketika ia berdoa kepada Tuhannya, \"Ya Tuhanku, janganlah Engkau biarkan aku hidup seorang diri (tanpa keturunan), dan Engkaulah ahli waris yang terbaik.\"",
+        "source": "QS. Al-Anbiya: 89"
+      },
+      {
+        "text": "Maka Kami kabulkan doanya, dan Kami anugerahkan kepadanya Yahya, dan Kami jadikan istrinya dapat mengandung.",
+        "source": "QS. Al-Anbiya: 90"
+      },
+      {
+        "text": "Kisah Nabi Ibrahim dan istrinya yang diberi kabar gembira tentang kelahiran Ishaq di usia tua.",
+        "source": "QS. Hud: 71–72; Tafsir Ibnu Katsir"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Masih Menunggu Buah Hati?",
+        "body": "Ada yang tidak meminta, tapi diberi. Kamu meminta bertahun-tahun, tapi belum juga."
+      },
+      {
+        "kind": "body",
+        "title": "Perih Itu Manusiawi",
+        "body": "Melihat kabar kehamilan orang lain, lalu diam-diam menahan tangis. Itu wajar. Kamu tidak kurang iman. Allah tahu setiap doa yang kamu bisikkan."
+      },
+      {
+        "kind": "body",
+        "title": "Para Nabi Pun Menunggu",
+        "body": "Nabi Zakaria menunggu hingga rambutnya memutih. Nabi Ibrahim baru dikaruniai anak di usia tua. Mereka tidak berhenti berdoa kepada Allah.",
+        "source": "Tafsir Ibnu Katsir, QS. Maryam: 2–9 & QS. Hud: 71–72"
+      },
+      {
+        "kind": "verse",
+        "title": "Doa Seorang Nabi yang Lama Menunggu",
+        "body": "\"Ya Tuhanku, tulangku telah lemah, kepalaku penuh uban, dan aku belum pernah kecewa berdoa kepada-Mu.\"",
+        "arabic": "قَالَ رَبِّ إِنِّي وَهَنَ الْعَظْمُ مِنِّي وَاشْتَعَلَ الرَّأْسُ شَيْبًا وَلَمْ أَكُنْ بِدُعَائِكَ رَبِّ شَقِيًّا",
+        "source": "QS. Maryam: 4"
+      },
+      {
+        "kind": "verse",
+        "title": "Yang Tertunda Belum Tentu Ditolak",
+        "body": "Allah mengabulkan doa Nabi Zakaria dan menganugerahkan Yahya. Allah tahu waktu dan cara terbaik untukmu.",
+        "arabic": "فَاسْتَجَبْنَا لَهُ وَوَهَبْنَا لَهُ يَحْيَىٰ وَأَصْلَحْنَا لَهُ زَوْجَهُ",
+        "source": "QS. Al-Anbiya: 90"
+      },
+      {
+        "kind": "verse",
+        "title": "Langkah Kecil Hari Ini",
+        "body": "Ulangi doa Nabi Zakaria: \"Ya Tuhanku, jangan biarkan aku sendirian, dan Engkaulah sebaik-baik pewaris.\"",
+        "arabic": "رَبِّ لَا تَذَرْنِي فَرْدًا وَأَنتَ خَيْرُ الْوَارِثِينَ",
+        "source": "QS. Al-Anbiya: 89"
+      },
+      {
+        "kind": "cta",
+        "body": "Mari kita titipkan harapan ini kepada Allah, dan terus berdoa dengan hati yang tenang."
+      }
+    ],
+    "caption": "Ada yang tidak meminta, tapi diberi. Ada yang meminta bertahun-tahun, tapi belum juga. Kalau kamu sedang di posisi yang kedua, perih itu manusiawi. Kamu tidak sendirian, dan Allah tahu setiap doa yang kamu bisikkan.\n\nNabi Zakaria pun lama menunggu, sampai rambutnya memutih. Tapi beliau berkata, \"Aku belum pernah kecewa berdoa kepada-Mu, ya Tuhanku\" (QS. Maryam: 4). Lalu Allah mengabulkan doanya dan menganugerahkan Yahya (QS. Al-Anbiya: 89–90). Nabi Ibrahim pun baru dikaruniai anak di usia tua (QS. Hud: 71–72).\n\nYang tertunda belum tentu ditolak. Hari ini, coba ulangi doa Nabi Zakaria: \"Rabbi laa tadzarnii fardan wa anta khairul waaritsiin.\"\n\nMari kita titipkan harapan ini kepada Allah, dan terus berdoa dengan hati yang tenang. Allah tahu waktu dan cara terbaik untukmu.",
+    "hashtags": [
+      "promilislami",
+      "menantibuahhati",
+      "doaagarcepathamil",
+      "doanabizakaria",
+      "belumpunyaanak",
+      "pejuanggarisdua",
+      "renunganislami",
+      "nasihatislami",
+      "sabar",
+      "tawakal",
+      "muslimahindonesia",
+      "pengingatdiri",
+      "quranquotes",
+      "tasniejourney"
+    ],
+    "shortTitle": "Belum Dikaruniai Anak? Doa Nabi Zakaria Saat Lama Menunggu Buah Hati",
+    "voice": "male"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "Beat 'step' dan slide 'Langkah Kecil Hari Ini': tambahkan '(tanpa keturunan)' setelah 'jangan biarkan aku sendirian' seperti terjemahan Kemenag, supaya jelas ini doa memohon anak.",
+      "Beat 'story' dan slide 'Para Nabi Pun Menunggu': tambahkan QS. Ibrahim: 39 ke source. Ayat ini menyebut Ismail dan Ishaq dianugerahkan di hari tua, jadi lebih tepat untuk klaim Nabi Ibrahim 'dikaruniai anak di usia tua'.",
+      "Beat 'verse' (QS. Al-Anbiya: 90): pertimbangkan menambah satu kalimat lembut, misalnya 'Apa pun ketetapan-Nya, doamu tidak pernah sia-sia di sisi Allah', agar ayat tidak terdengar seperti janji pasti akan punya anak.",
+      "Hashtag: hapus #doaagarcepathamil karena bisa terkesan menjanjikan khasiat tertentu dari doa, padahal itu tidak ada dalilnya.",
+      "Voice: pertimbangkan suara 'female' karena penonton utamanya muslimah dan topiknya sangat personal. Suara male tetap boleh karena narasinya netral."
+    ]
+  },
+  "captions": {
+    "instagram": {
+      "caption": "Diam-diam menahan tangis setiap ada kabar kehamilan orang lain? Kamu tidak sendirian 🤍\n\nKalau kamu belum dikaruniai anak dan lelah menunggu, video ini mengajakmu belajar dari doa Nabi Zakaria minta keturunan. Perih yang kamu rasakan itu manusiawi. Itu bukan tanda kamu kurang iman.\n\nNabi Zakaria menunggu sampai tulangnya lemah dan rambutnya memutih. Tapi beliau berkata, \"Aku belum pernah kecewa berdoa kepada-Mu, ya Tuhanku\" (QS. Maryam: 4). Lalu Allah mengabulkannya dengan Yahya (QS. Al-Anbiya: 90). Yang tertunda belum tentu ditolak.\n\nHari ini, coba ulangi doa beliau: \"Rabbi laa tadzarnii fardan wa anta khairul waaritsiin\" (QS. Al-Anbiya: 89).\n\nTulis aamiin kalau kamu juga sedang menitipkan harapan ini kepada Allah 🤲",
+      "hashtags": [
+        "menunggubuahhati",
+        "doanabizakaria",
+        "pejuanggarisdua",
+        "muslimah",
+        "renunganislam"
+      ]
+    },
+    "tiktok": {
+      "caption": "Doa Nabi Zakaria minta keturunan, untuk kamu yang belum dikaruniai anak. Beliau menunggu sampai rambutnya memutih, dan tetap tidak berhenti berdoa kepada Allah. Sudah berapa lama kamu menunggu buah hati?",
+      "hashtags": [
+        "menunggubuahhati",
+        "doanabizakaria",
+        "pejuanggarisdua",
+        "renunganislam"
+      ]
+    },
+    "youtube": {
+      "caption": "Doa Nabi Zakaria minta keturunan ini untuk kamu yang belum dikaruniai anak dan lelah menunggu buah hati. Nabi Zakaria dan Nabi Ibrahim pun lama menunggu, tapi mereka tidak berhenti berdoa kepada Allah. Yang tertunda belum tentu ditolak.\n\nSumber: QS. Maryam: 2–9 & 4, QS. Al-Anbiya: 89–90, QS. Hud: 71–72 (Tafsir Ibnu Katsir)",
+      "hashtags": [
+        "doanabizakaria",
+        "menunggubuahhati",
+        "pejuanggarisdua"
+      ],
+      "title": "Doa Nabi Zakaria Minta Keturunan, Saat Lama Menunggu"
+    },
+    "facebook": {
+      "caption": "Untuk kamu yang sudah bertahun-tahun menunggu, ada doa Nabi Zakaria minta keturunan yang bisa kamu ulang hari ini. Rasanya memang perih saat belum dikaruniai anak, sementara orang lain seolah mudah diberi. Perasaan itu manusiawi, dan Allah tahu semuanya.\n\nNabi Zakaria menunggu sampai tulangnya lemah dan kepalanya penuh uban. Beliau tetap berdoa, \"Aku belum pernah kecewa berdoa kepada-Mu, ya Tuhanku\" (QS. Maryam: 4). Allah pun mengabulkannya dengan Yahya (QS. Al-Anbiya: 90).\n\nSemoga Allah menguatkan hati setiap ayah dan ibu yang masih menunggu, dan memberi yang terbaik pada waktu terbaik. Aamiin 🤲",
+      "hashtags": [
+        "menunggubuahhati",
+        "doanabizakaria",
+        "pejuanggarisdua"
+      ]
+    }
+  },
+  "carouselCaptions": {
+    "instagram": {
+      "caption": "Doa Nabi Zakaria minta keturunan dan 3 pelajaran untukmu yang masih menunggu buah hati 🌿\n\nSlide ini ditulis untuk kamu yang pernah tersenyum di depan orang lain, lalu menangis sendiri saat malam. Bacalah pelan-pelan. Di slide 6 ada doa pendek yang bisa kamu ulang setiap selesai shalat.\n\nDari semua slide, kalimat mana yang paling terasa untukmu hari ini?",
+      "hashtags": [
+        "menunggubuahhati",
+        "doanabizakaria",
+        "pejuanggarisdua",
+        "muslimah",
+        "pengingatdiri"
+      ]
+    },
+    "facebook": {
+      "caption": "Catatan kecil hari ini tentang doa Nabi Zakaria minta keturunan, untuk teman-teman yang belum dikaruniai anak.\n\nAda yang tidak meminta, tapi diberi. Ada yang meminta bertahun-tahun, tapi belum juga. Kalau kamu di posisi yang kedua, ternyata para nabi pun pernah merasakannya. Nabi Zakaria dan Nabi Ibrahim menunggu sampai usia tua, dan mereka tetap berdoa kepada Allah.\n\nYa Allah, jangan biarkan kami sendirian, dan Engkaulah sebaik-baik pewaris (QS. Al-Anbiya: 89). Aamiin 🤲",
+      "hashtags": [
+        "menunggubuahhati",
+        "doanabizakaria",
+        "pejuanggarisdua"
+      ]
+    },
+    "tiktok": {
+      "caption": "Geser pelan-pelan, doanya ada di slide 6 🤍 Kamu lebih sering memendam perih ini sendiri, atau sudah bisa cerita ke pasangan?",
+      "hashtags": [
+        "menunggubuahhati",
+        "doanabizakaria",
+        "pejuanggarisdua",
+        "pengingatdiri"
+      ],
+      "title": "Doa Nabi Zakaria minta keturunan saat lama menunggu"
+    },
+    "threads": {
+      "caption": "Yang paling berat saat belum dikaruniai anak itu bukan pertanyaan orang lain, tapi diam-diam bertanya ke diri sendiri, \"kenapa belum juga?\" Aku menemukan ketenangan dari doa Nabi Zakaria minta keturunan: beliau menunggu sampai rambutnya memutih, tapi berkata belum pernah kecewa berdoa kepada Allah (QS. Maryam: 4). Kamu biasanya menguatkan hati dengan cara apa saat menunggu?",
+      "hashtags": [
+        "menunggubuahhati"
+      ]
+    },
+    "youtube": {
+      "caption": "Assalamu'alaikum, teman-teman yang masih menunggu buah hati 🤍 Kali ini kita belajar dari doa Nabi Zakaria minta keturunan, beliau yang menunggu sampai tulangnya lemah lalu Allah anugerahkan Yahya (QS. Maryam: 4, QS. Al-Anbiya: 89–90). Yang tertunda belum tentu ditolak. Tulis aamiin di kolom komentar kalau kamu juga sedang menitipkan harapan ini kepada Allah.",
+      "hashtags": [
+        "doanabizakaria",
+        "menunggubuahhati",
+        "pejuanggarisdua"
+      ]
+    }
+  },
+  "audio": [
+    "suara-1-mxvlae9h.wav",
+    "suara-2-mxvlax6i.wav",
+    "suara-3-mxvlbaoe.wav",
+    "suara-4-mxvlbmzo.wav",
+    "suara-5-mxvlbz4q.wav",
+    "suara-6-mxvlca57.wav",
+    "suara-7-mxvlcgx9.wav"
+  ],
+  "audioSeconds": [
+    6.370958333333333,
+    13.370958333333334,
+    14.050958333333334,
+    11.810958333333334,
+    11.210958333333334,
+    10.930958333333333,
+    6.370958333333333
+  ],
+  "voiceModel": "gemini-2.5-flash-preview-tts",
+  "animationKey": "2e95a698",
+  "files": {
+    "reel": "reel.mp4",
+    "slides": [
+      "slide-01.jpg",
+      "slide-02.jpg",
+      "slide-03.jpg",
+      "slide-04.jpg",
+      "slide-05.jpg",
+      "slide-06.jpg",
+      "slide-07.jpg"
+    ],
+    "carouselZip": "carousel.zip"
+  },
+  "scheduledFor": "2026-12-22T18:00",
+  "posted": {
+    "youtube": {
+      "at": "2026-12-20T10:04:08.604Z",
+      "url": "https://www.youtube.com/shorts/3moILz3DQAY"
+    }
+  },
+  "drive": {
+    "folderId": "1fc2IeNjya4G4Rlw0DaJMKZsO6SpSOcNC",
+    "url": "https://drive.google.com/drive/folders/1fc2IeNjya4G4Rlw0DaJMKZsO6SpSOcNC",
+    "uploadedAt": "2026-12-20T10:52:41.164Z",
+    "files": {
+      "reel.mp4": "1N4ZRRwj8vKVILiatVdBVtryeO-hmYXGt",
+      "slide-01.jpg": "1uQT1yac3f4eLRAd9T0Kt-1gQyPX57Tlv",
+      "slide-02.jpg": "1TwSBoRL0mdqvfi_cJaax2pwX7BDzHN3R",
+      "slide-03.jpg": "11MLlmOAZvHwoAWp13E6tKKgkAm_obIj5",
+      "slide-04.jpg": "1HZRTrBPLafaeY4Gg-AN_N60XwTJbCAmp",
+      "slide-05.jpg": "15bO33dlGhVFr3m-qmb1cOoa-8OtQiaok",
+      "slide-06.jpg": "1XStEkxX6O4MYgRz3xaG6eyc1tQPqOBlz",
+      "slide-07.jpg": "1FH5MJm2jQ9FDEDPa-P6Zs22_ZDos_5yE",
+      "caption.txt": "1QuGzdT0RuFRBRHHoXrz-sNbPi-MHpuwy"
+    }
+  },
+  "calendar": {
+    "events": {
+      "reel-facebook": "kie19sbve9srt4j4vhki83cllk",
+      "reel": "fq5gbk0dgfajl5d4jsq75p8d3s",
+      "reel-tiktok": "42536ems2nr3fa9hhgdi7tnsfg",
+      "carousel": "htrldoc1vd0ql00ok9danql7bs"
+    },
+    "syncedAt": "2026-12-21T12:45:42.617Z"
+  },
+  "postingPlan": "evening",
+  "reelSlot": {
+    "date": "2026-12-23",
+    "plan": "morning"
+  },
+  "carouselAt": "2026-12-25T21:30"
+}

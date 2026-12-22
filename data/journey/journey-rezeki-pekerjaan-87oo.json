@@ -1,0 +1,389 @@
+{
+  "id": "journey-rezeki-pekerjaan-87oo",
+  "status": "ready",
+  "created": "2026-12-21T06:27:55.752Z",
+  "updated": "2026-12-21T15:36:52.381Z",
+  "idea": {
+    "theme": "rezeki & pekerjaan",
+    "feeling": "udah ngirim lamaran puluhan kali, ditolak terus atau nggak ada kabar. Lama-lama aku ngerasa nggak berguna, malu ditanya 'sekarang kerja di mana?'",
+    "angle": "Nabi Musa juga pernah ada di titik nol. Ia jauh dari rumah, tidak punya pekerjaan, tidak punya bekal, dan lapar. Ia tidak mengeluh 'kenapa aku begini'. Ia melakukan satu kebaikan kecil, yaitu membantu dua perempuan memberi minum ternak mereka, lalu duduk di bawah naungan pohon dan mengaku butuh kepada Allah. Jawaban Allah datang lewat pintu yang tidak ia lamar: pekerjaan, tempat tinggal, sekaligus keluarga. Pesannya: menganggur bukan berarti tidak berharga. Mengaku butuh kepada Allah bukan tanda lemah, justru itu doa yang paling jujur. Langkah kecil: hafalkan dan ucapkan doa Nabi Musa ini setiap kali habis mengirim lamaran, lalu lakukan satu kebaikan kecil untuk orang lain hari ini.",
+    "evidence": "QS. Al-Qashash ayat 23–28, terutama ayat 24: 'Rabbi innī limā anzalta ilayya min khairin faqīr' (Ya Tuhanku, sesungguhnya aku sangat membutuhkan kebaikan apa pun yang Engkau turunkan kepadaku). Ayat 25–27: salah satu perempuan itu datang memanggilnya, lalu ayahnya menawarkan pekerjaan selama delapan sampai sepuluh tahun sekaligus menikahkannya. Rujukan tafsir: Tafsir Ibnu Katsir, QS. Al-Qashash ayat 23–24 (Musa tiba di Madyan dalam keadaan lapar dan tanpa bekal). Visual: jangan menggambarkan Nabi Musa atau kedua perempuan itu. Cukup sumur di gurun, bayangan pohon saat siang yang terik, lalu senja yang teduh."
+  },
+  "log": [
+    {
+      "time": "2026-12-21T06:27:55.752Z",
+      "by": "riset",
+      "message": "Ide: udah ngirim lamaran puluhan kali, ditolak terus atau nggak ada kabar. Lama-lama aku ngerasa nggak berguna, malu ditanya 'sekarang kerja di mana?'"
+    },
+    {
+      "time": "2026-12-21T07:21:05.910Z",
+      "by": "pemilik",
+      "message": "Ide dipilih; mulai ditulis"
+    },
+    {
+      "time": "2026-12-21T07:21:06.736Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-21T07:22:35.323Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-21T12:14:01.793Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui; mengisi suara AI"
+    },
+    {
+      "time": "2026-12-21T12:14:30.299Z",
+      "by": "journey-caption",
+      "message": "Caption ditulis: 9 dari 9 (kata kunci: doa saat lamaran kerja ditolak terus)"
+    },
+    {
+      "time": "2026-12-21T12:14:30.305Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-21T12:16:40.980Z",
+      "by": "pengisi-suara",
+      "message": "8 beat sudah bersuara"
+    },
+    {
+      "time": "2026-12-21T12:16:40.981Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-21T12:23:23.773Z",
+      "by": "animator",
+      "message": "Animasi doodle 8 adegan ditulis (percobaan ke-1)"
+    },
+    {
+      "time": "2026-12-21T12:23:46.505Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-21T15:36:05.274Z",
+      "by": "pemilik",
+      "message": "Disetujui; tayang di YouTube 2026-12-25 18:00; reels sosmed 2026-12-26 pagi; carousel 2026-12-28 21:30. Diposting manual sesuai jadwal lalu dicentang"
+    },
+    {
+      "time": "2026-12-21T15:36:19.743Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-25T11:00:00.000Z: https://www.youtube.com/shorts/Bj-3uoO6i8g"
+    },
+    {
+      "time": "2026-12-21T15:36:49.776Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-21T15:36:52.381Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
+    }
+  ],
+  "script": {
+    "title": "Lamaran Ditolak Terus: Doa Nabi Musa di Titik Nol (QS. Al-Qashash: 24)",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Puluhan lamaran ditolak, sampai merasa nggak berguna? Ada kisah untukmu.",
+        "onScreen": "Lamaran ditolak terus? Kisah ini untukmu."
+      },
+      {
+        "kind": "feeling",
+        "narration": "Capek ya, ditanya kerja di mana, cuma bisa senyum. Itu manusiawi. Nabi Musa pun pernah ada di titik nol.",
+        "onScreen": "Malu ditanya 'kerja di mana?' Nabi Musa pun pernah di titik nol."
+      },
+      {
+        "kind": "story",
+        "narration": "Beliau tiba di negeri asing, tanpa bekal, tanpa pekerjaan, dan lapar. Di sebuah sumur, beliau membantu dua perempuan memberi minum ternak mereka.",
+        "onScreen": "Jauh dari rumah, tanpa bekal, lapar, tapi tetap menolong.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Qashash: 23–24"
+      },
+      {
+        "kind": "verse",
+        "narration": "Lalu beliau berteduh, dan berdoa. Ya Rabbku, aku sangat butuh kebaikan apa pun yang Engkau turunkan kepadaku.",
+        "onScreen": "'Ya Rabbku, aku sangat butuh kebaikan dari-Mu.'",
+        "arabic": "فَسَقَىٰ لَهُمَا ثُمَّ تَوَلَّىٰٓ إِلَى ٱلظِّلِّ فَقَالَ رَبِّ إِنِّى لِمَآ أَنزَلْتَ إِلَىَّ مِنْ خَيْرٍ فَقِيرٌ",
+        "source": "QS. Al-Qashash: 24"
+      },
+      {
+        "kind": "story",
+        "narration": "Tak lama, beliau dipanggil. Ayah perempuan itu memberinya pekerjaan, tempat tinggal, bahkan pernikahan. Lewat pintu yang tidak pernah beliau lamar.",
+        "onScreen": "Jawaban Allah datang lewat pintu yang tidak ia lamar.",
+        "source": "QS. Al-Qashash: 25–27"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Menganggur bukan berarti tidak berharga. Mengaku butuh kepada Allah, bukan tanda lemah. Itu doa yang paling jujur.",
+        "onScreen": "Menganggur bukan berarti tidak berharga."
+      },
+      {
+        "kind": "step",
+        "narration": "Setiap habis kirim lamaran, ucapkan doa ini. Lalu lakukan satu kebaikan kecil hari ini.",
+        "onScreen": "Habis kirim lamaran: baca doa ini, lalu lakukan satu kebaikan kecil."
+      },
+      {
+        "kind": "cta",
+        "narration": "Yuk, serahkan rezekimu kepada Allah. Allah tahu pintu terbaik untukmu.",
+        "onScreen": "Serahkan rezekimu kepada Allah. Allah tahu pintu terbaik."
+      }
+    ],
+    "evidences": [
+      {
+        "text": "فَسَقَىٰ لَهُمَا ثُمَّ تَوَلَّىٰٓ إِلَى ٱلظِّلِّ فَقَالَ رَبِّ إِنِّى لِمَآ أَنزَلْتَ إِلَىَّ مِنْ خَيْرٍ فَقِيرٌ — Maka Musa memberi minum (ternak) kedua perempuan itu, kemudian ia kembali ke tempat yang teduh lalu berdoa, 'Ya Tuhanku, sesungguhnya aku sangat membutuhkan kebaikan apa pun yang Engkau turunkan kepadaku.'",
+        "source": "QS. Al-Qashash: 24"
+      },
+      {
+        "text": "Musa tiba di negeri Madyan, mendapati sekelompok orang memberi minum ternak dan dua perempuan yang menahan ternaknya menunggu; Musa membantu mereka. Ibnu Katsir menyebutkan Musa tiba dalam keadaan lapar dan tanpa bekal.",
+        "source": "QS. Al-Qashash: 23; Tafsir Ibnu Katsir, QS. Al-Qashash: 23–24"
+      },
+      {
+        "text": "Salah satu perempuan itu datang dengan malu-malu dan berkata, 'Ayahku memanggilmu untuk memberi balasan atas kebaikanmu memberi minum ternak kami.'",
+        "source": "QS. Al-Qashash: 25"
+      },
+      {
+        "text": "Ayah perempuan itu berkata, 'Aku bermaksud menikahkanmu dengan salah satu dari kedua putriku ini, dengan ketentuan engkau bekerja padaku delapan tahun, dan jika engkau sempurnakan sepuluh tahun, maka itu kebaikan darimu.'",
+        "source": "QS. Al-Qashash: 27"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Lamaran ditolak terus?",
+        "body": "Sampai merasa nggak berguna dan malu ditanya 'sekarang kerja di mana?' Geser, ada kisah untukmu."
+      },
+      {
+        "kind": "body",
+        "title": "Kamu nggak sendirian",
+        "body": "Rasa capek dan malu itu manusiawi. Nabi Musa pun pernah ada di titik nol: jauh dari rumah, tanpa bekal, tanpa pekerjaan, dan lapar.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Qashash: 23–24"
+      },
+      {
+        "kind": "body",
+        "title": "Tetap menolong",
+        "body": "Di sebuah sumur di Madyan, beliau melihat dua perempuan menunggu. Dalam keadaan lapar pun, beliau membantu memberi minum ternak mereka.",
+        "source": "QS. Al-Qashash: 23–24"
+      },
+      {
+        "kind": "verse",
+        "title": "Lalu beliau berteduh dan berdoa",
+        "body": "'Ya Rabbku, sesungguhnya aku sangat membutuhkan kebaikan apa pun yang Engkau turunkan kepadaku.'",
+        "arabic": "رَبِّ إِنِّى لِمَآ أَنزَلْتَ إِلَىَّ مِنْ خَيْرٍ فَقِيرٌ",
+        "source": "QS. Al-Qashash: 24"
+      },
+      {
+        "kind": "body",
+        "title": "Pintu yang tidak dilamar",
+        "body": "Tak lama, beliau dipanggil. Ayah perempuan itu memberinya pekerjaan, tempat tinggal, bahkan pernikahan. Jawaban Allah datang lewat pintu yang tidak pernah beliau lamar.",
+        "source": "QS. Al-Qashash: 25–27"
+      },
+      {
+        "kind": "body",
+        "title": "Ingat ini",
+        "body": "Menganggur bukan berarti tidak berharga. Mengaku butuh kepada Allah bukan tanda lemah. Itu doa yang paling jujur."
+      },
+      {
+        "kind": "body",
+        "title": "Langkah kecil hari ini",
+        "body": "Setiap habis mengirim lamaran, ucapkan doa Nabi Musa ini. Lalu lakukan satu kebaikan kecil untuk orang lain hari ini."
+      },
+      {
+        "kind": "cta",
+        "body": "Yuk, serahkan rezekimu kepada Allah. Allah tahu pintu terbaik untukmu."
+      }
+    ],
+    "caption": "Puluhan lamaran sudah terkirim. Ada yang ditolak, ada yang nggak pernah dibalas. Lalu datang pertanyaan yang paling berat: \"Sekarang kerja di mana?\" Kalau kamu sedang di titik ini, pelan-pelan ya. Kamu tidak sendirian.\n\nNabi Musa pernah tiba di Madyan tanpa bekal, tanpa pekerjaan, dan dalam keadaan lapar (Tafsir Ibnu Katsir, QS. Al-Qashash: 23–24). Beliau tetap menolong dua perempuan memberi minum ternak mereka, lalu berteduh dan berdoa: \"Ya Rabbku, sesungguhnya aku sangat membutuhkan kebaikan apa pun yang Engkau turunkan kepadaku.\" (QS. Al-Qashash: 24)\n\nJawaban Allah datang lewat pintu yang tidak pernah beliau lamar: pekerjaan, tempat tinggal, sekaligus keluarga (QS. Al-Qashash: 25–27). Menganggur bukan berarti tidak berharga. Mengaku butuh kepada Allah adalah doa yang paling jujur.\n\nSetiap habis mengirim lamaran, ucapkan doa ini, lalu lakukan satu kebaikan kecil hari ini. Mari kita serahkan rezeki kita kepada Allah, dan percaya Allah tahu pintu mana yang terbaik untuk kita.",
+    "hashtags": [
+      "renunganislami",
+      "doanabimusa",
+      "rezeki",
+      "pencarikerja",
+      "lamarankerja",
+      "doamencaripekerjaan",
+      "fresh graduate",
+      "quranindonesia",
+      "alqashash24",
+      "tawakal",
+      "muslimahindonesia",
+      "pengingatdiri",
+      "kisahnabi",
+      "hijrah"
+    ],
+    "shortTitle": "Lamaran Ditolak Terus? Doa Nabi Musa Saat Butuh Rezeki & Pekerjaan",
+    "voice": "female"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "Beat story ke-2 & slide 'Pintu yang tidak dilamar': kata 'tempat tinggal' tidak disebut eksplisit dalam QS. Al-Qashash: 25–27 (hanya tersirat dari perjanjian kerja). Ganti dengan 'pekerjaan, rasa aman, bahkan pernikahan' (ayat 25: selamat dari kaum zalim), atau tambahkan 'Tafsir Ibnu Katsir' di source.",
+      "Beat feeling ke-2 & slide 'Ingat ini': 'Itu doa yang paling jujur' terdengar seperti klaim keutamaan tanpa dalil. Lunakkan menjadi 'Itu doa yang sangat jujur'.",
+      "Beat step: onScreen 'baca doa ini' tidak menampilkan doanya. Usul: \"Habis kirim lamaran, baca: 'Ya Rabbku, aku sangat butuh kebaikan dari-Mu.' Lalu satu kebaikan kecil.\"",
+      "Hook (opsional): 'Ada kisah untukmu' agak umum; 'Doa Nabi Musa ini untukmu.' lebih memancing rasa penasaran.",
+      "Hashtag: 'fresh graduate' berspasi sehingga tidak valid, ganti jadi 'freshgraduate'. 'hijrah' kurang relevan, bisa diganti 'doarezeki'."
+    ]
+  },
+  "captions": {
+    "instagram": {
+      "caption": "Senyum waktu ditanya \"kerja di mana?\", padahal di dalam rasanya remuk. 🤍\n\nKalau kamu sedang mencari doa saat lamaran kerja ditolak terus, pelan-pelan ya. Capek dan malu itu manusiawi. Kamu tidak sendirian.\n\nNabi Musa pernah ada di titik nol. Tiba di negeri asing, tanpa bekal, tanpa pekerjaan, dan lapar (Tafsir Ibnu Katsir, QS. Al-Qashash: 23–24). Beliau tetap menolong orang lain. Lalu berteduh dan berdoa: \"Ya Rabbku, aku sangat butuh kebaikan apa pun yang Engkau turunkan kepadaku.\" (QS. Al-Qashash: 24)\n\nJawaban Allah datang lewat pintu yang tidak pernah beliau lamar (QS. Al-Qashash: 25–27). Coba hari ini: setiap habis kirim lamaran, ucapkan doa ini. Lalu lakukan satu kebaikan kecil.\n\nSudah berapa lama kamu berjuang mencari kerja? Cerita di sini, kita saling menguatkan.",
+      "hashtags": [
+        "renunganislam",
+        "muslimah",
+        "doanabimusa",
+        "pejuangloker",
+        "doarezeki"
+      ]
+    },
+    "tiktok": {
+      "caption": "Doa saat lamaran kerja ditolak terus, ini doa Nabi Musa waktu beliau di titik nol. Jawaban Allah datang lewat pintu yang tidak beliau lamar. Kamu sudah kirim berapa lamaran bulan ini?",
+      "hashtags": [
+        "pengingatdiri",
+        "doanabimusa",
+        "pejuangloker",
+        "susahcarikerja"
+      ]
+    },
+    "youtube": {
+      "caption": "Doa saat lamaran kerja ditolak terus bisa kamu pelajari dari Nabi Musa. Beliau pernah tanpa bekal, tanpa pekerjaan, dan lapar, lalu berdoa \"Rabbi inni lima anzalta ilayya min khairin faqir\". Allah menjawab lewat pintu yang tidak pernah beliau lamar, untukmu yang sedang susah cari kerja atau capek nganggur.\n\nSumber: QS. Al-Qashash: 23–27; Tafsir Ibnu Katsir, QS. Al-Qashash: 23–24",
+      "hashtags": [
+        "doanabimusa",
+        "doarezeki",
+        "pejuangloker"
+      ],
+      "title": "Doa saat lamaran kerja ditolak terus: doa Nabi Musa"
+    },
+    "facebook": {
+      "caption": "Puluhan lamaran sudah dikirim. Ada yang ditolak, ada yang tidak pernah dibalas. Kalau kamu sedang butuh doa saat lamaran kerja ditolak terus, kisah ini untukmu.\n\nNabi Musa pernah tiba di Madyan tanpa bekal, tanpa pekerjaan, dan lapar (Tafsir Ibnu Katsir, QS. Al-Qashash: 23–24). Beliau tetap menolong dua perempuan memberi minum ternak mereka. Lalu beliau berteduh dan berdoa: \"Ya Rabbku, aku sangat butuh kebaikan apa pun yang Engkau turunkan kepadaku.\" (QS. Al-Qashash: 24) Tak lama, Allah memberinya pekerjaan, tempat tinggal, bahkan keluarga (QS. Al-Qashash: 25–27).\n\nMenganggur bukan berarti tidak berharga. Semoga Allah bukakan pintu rezeki terbaik untuk kita dan keluarga kita. Aamiin. 🤲",
+      "hashtags": [
+        "doanabimusa",
+        "doarezeki",
+        "renunganislam"
+      ]
+    }
+  },
+  "carouselCaptions": {
+    "instagram": {
+      "caption": "Doa saat lamaran kerja ditolak terus, dan 1 kisah Nabi Musa yang akan menguatkanmu. 🌿\n\nYang paling menyentuh dari kisah ini: dalam keadaan lapar pun, Nabi Musa tetap menolong orang lain. Lalu beliau tidak gengsi mengaku butuh kepada Allah. Dari situ, pintu yang tidak pernah beliau lamar justru terbuka. Geser pelan-pelan, slide terakhir untukmu.\n\nDari slide-slide ini, kalimat mana yang paling kamu butuhkan hari ini?",
+      "hashtags": [
+        "muhasabahdiri",
+        "muslimah",
+        "doanabimusa",
+        "pejuangloker",
+        "rezeki"
+      ]
+    },
+    "facebook": {
+      "caption": "Ada satu pertanyaan yang paling berat untuk yang sedang mencari kerja: \"Sekarang kerja di mana?\" Kalau kamu sedang mencari doa saat lamaran kerja ditolak terus, catatan kecil ini untukmu.\n\nNabi Musa pernah berada di titik nol. Jauh dari rumah, tanpa bekal, tanpa pekerjaan. Beliau berteduh dan berdoa dengan jujur: \"Ya Rabbku, sesungguhnya aku sangat membutuhkan kebaikan apa pun yang Engkau turunkan kepadaku.\" (QS. Al-Qashash: 24). Allah menjawabnya lewat pintu yang tidak pernah beliau lamar.\n\nYa Allah, mudahkan langkah kami yang sedang mencari rezeki. Bukakan pintu yang terbaik menurut-Mu. Aamiin. 🤲",
+      "hashtags": [
+        "doanabimusa",
+        "doarezeki",
+        "nasihatislam"
+      ]
+    },
+    "tiktok": {
+      "caption": "Geser sampai akhir, ada doa yang bisa kamu ucapkan setiap habis kirim lamaran. Kamu lebih sering ditolak, atau di-ghosting HRD?",
+      "hashtags": [
+        "renunganislam",
+        "doanabimusa",
+        "pejuangloker",
+        "susahcarikerja"
+      ],
+      "title": "Doa Nabi Musa saat lamaran kerja ditolak terus"
+    },
+    "threads": {
+      "caption": "Lamaran kerja ditolak terus itu capeknya beda. Belum lagi senyum terpaksa tiap ditanya \"kerja di mana?\". Aku baru sadar, Nabi Musa pun pernah di titik nol, dan doanya cuma mengaku butuh kepada Allah. Kamu sendiri, apa yang bikin kamu tetap bertahan saat sedang cari kerja?",
+      "hashtags": [
+        "pejuangloker"
+      ]
+    },
+    "youtube": {
+      "caption": "Halo, teman-teman Tasnie Journey 🤍 Untuk kamu yang butuh doa saat lamaran kerja ditolak terus, slide ini berisi kisah Nabi Musa di Madyan dan doa beliau di QS. Al-Qashash: 24. Allah menjawab doa itu lewat pintu yang tidak pernah beliau lamar. Kamu sedang di fase apa sekarang: masih kirim lamaran, menunggu kabar, atau sedang istirahat dulu?",
+      "hashtags": [
+        "doanabimusa",
+        "doarezeki",
+        "pejuangloker"
+      ]
+    }
+  },
+  "audio": [
+    "suara-1-mxx8m2m4.wav",
+    "suara-2-mxx8m80e.wav",
+    "suara-3-mxx8mdl7.wav",
+    "suara-4-mxx8mhrk.wav",
+    "suara-5-mxx8mrzl.wav",
+    "suara-6-mxx8oekh.wav",
+    "suara-7-mxx8okx4.wav",
+    "suara-8-mxx8opoz.wav"
+  ],
+  "audioSeconds": [
+    5.890958333333334,
+    10.010958333333333,
+    11.970958333333334,
+    9.570958333333333,
+    11.930958333333333,
+    9.410958333333333,
+    7.6509583333333335,
+    6.050958333333333
+  ],
+  "voiceModel": "gemini-2.5-flash-preview-tts",
+  "animationKey": "e82fb9c7",
+  "files": {
+    "reel": "reel.mp4",
+    "slides": [
+      "slide-01.jpg",
+      "slide-02.jpg",
+      "slide-03.jpg",
+      "slide-04.jpg",
+      "slide-05.jpg",
+      "slide-06.jpg",
+      "slide-07.jpg",
+      "slide-08.jpg"
+    ],
+    "carouselZip": "carousel.zip"
+  },
+  "scheduledFor": "2026-12-25T18:00",
+  "reelSlot": {
+    "date": "2026-12-26",
+    "plan": "morning"
+  },
+  "carouselAt": "2026-12-28T21:30",
+  "posted": {
+    "youtube": {
+      "at": "2026-12-21T15:36:19.743Z",
+      "url": "https://www.youtube.com/shorts/Bj-3uoO6i8g"
+    }
+  },
+  "drive": {
+    "folderId": "1m5oKN5Qx-NHz8lyaExtsbv1JjwdgaD5F",
+    "url": "https://drive.google.com/drive/folders/1m5oKN5Qx-NHz8lyaExtsbv1JjwdgaD5F",
+    "uploadedAt": "2026-12-21T15:36:49.775Z",
+    "files": {
+      "reel.mp4": "1nPK2CF4y2d3yzChr1F9pgA-HEkM7TPjY",
+      "slide-01.jpg": "1-CgQPjKyftLOVnQfdUtNS8lADIR4eyFX",
+      "slide-02.jpg": "16sCEq37EZUnn1lk4E2rgaiFS8b2f4mVa",
+      "slide-03.jpg": "1_Dert4bTx88awg504w1G0HPZT4RmnO15",
+      "slide-04.jpg": "1FlCIpZKp-JnbJyI_MRXdjHhBK_DxjO6k",
+      "slide-05.jpg": "1ByFpB886ZXGJeHZ6_UimGhIOmBX5OCJS",
+      "slide-06.jpg": "1J92dBgrzCSJk6f7e6qCqjHtt7zdaIZ3Y",
+      "slide-07.jpg": "1yNbYvjxtljjiK1VVWz0j81m49z6r3-NZ",
+      "slide-08.jpg": "1TjtLWvoT7WyJDhm2MiEK_YZM8q2Ke3iP",
+      "caption.txt": "1wMLtlI3iIMBlk153ArTZIwnIDvyGjbTI"
+    }
+  },
+  "calendar": {
+    "events": {
+      "reel-facebook": "c2rbvkackmu31cuhhsklbovuj0",
+      "reel": "e1jhrj8hlfa79vt1fbfqbknrvc",
+      "reel-tiktok": "s7c4ob88bcmhuafbujdral5efo",
+      "carousel": "6sbnkgktijoos7vsel2gdap95k"
+    },
+    "syncedAt": "2026-12-21T15:36:52.381Z"
+  }
+}

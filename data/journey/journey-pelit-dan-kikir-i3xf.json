@@ -1,0 +1,389 @@
+{
+  "id": "journey-pelit-dan-kikir-i3xf",
+  "status": "ready",
+  "created": "2026-12-20T08:11:55.875Z",
+  "updated": "2026-12-21T15:31:57.115Z",
+  "idea": {
+    "theme": "pelit dan kikir",
+    "feeling": "pernah ga sih mikir, sayang uangnya mau diamalin, sayang uangnya buat bantu…",
+    "angle": "",
+    "evidence": "",
+    "ownerNotes": "pernah ga sih mikir, sayang uangnya mau diamalin, sayang uangnya buat bantu saudara, sayang uangnya buat umroh, mending ditabung aja deh. beli rumah, mobil, jalan jalan mampu, tapi amal ibadah dan umroh sulit ?"
+  },
+  "log": [
+    {
+      "time": "2026-12-20T08:11:55.875Z",
+      "by": "pemilik",
+      "message": "Ide: pernah ga sih mikir, sayang uangnya mau diamalin, sayang uangnya buat bantu…"
+    },
+    {
+      "time": "2026-12-20T08:11:55.876Z",
+      "by": "pemilik",
+      "message": "Ide dari pemilik; langsung ditulis"
+    },
+    {
+      "time": "2026-12-20T08:11:56.658Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-20T08:13:01.438Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-20T08:20:30.306Z",
+      "by": "pemilik",
+      "message": "Minta revisi: revisi bagian hook langkah kecil dan ajakan"
+    },
+    {
+      "time": "2026-12-20T08:20:31.510Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-20T08:21:29.678Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-20T08:46:43.039Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui; mengisi suara AI"
+    },
+    {
+      "time": "2026-12-20T08:47:21.002Z",
+      "by": "journey-caption",
+      "message": "Caption ditulis: 9 dari 9 (kata kunci: cara menghilangkan sifat pelit)"
+    },
+    {
+      "time": "2026-12-20T08:47:21.010Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-20T08:48:03.473Z",
+      "by": "pengisi-suara",
+      "message": "Suara berhenti di beat 6: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±23 jam 12 menit lagi)"
+    },
+    {
+      "time": "2026-12-21T10:52:10.857Z",
+      "by": "pemilik",
+      "message": "Dilanjutkan dari langkah terakhir"
+    },
+    {
+      "time": "2026-12-21T10:52:11.978Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-21T10:52:17.367Z",
+      "by": "pengisi-suara",
+      "message": "6 beat sudah bersuara"
+    },
+    {
+      "time": "2026-12-21T10:52:17.367Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-21T10:58:50.813Z",
+      "by": "animator",
+      "message": "Animasi doodle 6 adegan ditulis (percobaan ke-1)"
+    },
+    {
+      "time": "2026-12-21T10:59:14.309Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-21T15:31:12.403Z",
+      "by": "pemilik",
+      "message": "Disetujui; tayang di YouTube 2026-12-24 05:00; reels sosmed 2026-12-24 malam; carousel 2026-12-27 12:00. Diposting manual sesuai jadwal lalu dicentang"
+    },
+    {
+      "time": "2026-12-21T15:31:24.037Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-23T22:00:00.000Z: https://www.youtube.com/shorts/20Ctqm0Jh68"
+    },
+    {
+      "time": "2026-12-21T15:31:55.440Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (9 file)"
+    },
+    {
+      "time": "2026-12-21T15:31:57.115Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
+    }
+  ],
+  "script": {
+    "title": "Sayang Uang untuk Sedekah, tapi Mampu untuk Liburan (Saba: 39) – revisi hook, langkah kecil, ajakan",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Pernah mikir, sayang uangnya buat amal, mending ditabung? Ada janji Allah yang mungkin kamu lupa.",
+        "onScreen": "Sayang uangnya buat amal, mending ditabung aja?"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Buat rumah, mobil, jalan-jalan, rasanya selalu ada jalan. Tapi buat bantu saudara, sedekah, atau niat umroh, hati tiba-tiba bilang, mending ditabung dulu. Takut kekurangan itu manusiawi. Kita semua pernah merasakannya.",
+        "onScreen": "Untuk dunia selalu ada jalan. Untuk memberi, kok terasa berat?"
+      },
+      {
+        "kind": "verse",
+        "narration": "Allah berfirman, apa saja yang kamu infakkan, Allah akan menggantinya. Dan Allah adalah sebaik-baik pemberi rezeki.",
+        "onScreen": "Apa pun yang kamu infakkan, Allah akan menggantinya.",
+        "arabic": "وَمَا أَنفَقْتُم مِّن شَيْءٍ فَهُوَ يُخْلِفُهُ ۖ وَهُوَ خَيْرُ الرَّازِقِينَ",
+        "source": "QS. Saba': 39"
+      },
+      {
+        "kind": "story",
+        "narration": "Nabi pernah mengingatkan, harta kita yang sebenarnya hanya tiga. Yang kita makan lalu habis, yang kita pakai lalu usang, dan yang kita berikan, itulah yang benar-benar tersimpan.",
+        "onScreen": "Yang ditabung bisa ditinggal. Yang disedekahkan, tersimpan selamanya.",
+        "source": "HR. Muslim no. 2959"
+      },
+      {
+        "kind": "step",
+        "narration": "Hari ini, siapkan satu amplop kecil. Isi duluan, sebelum uang terpakai yang lain. Untuk sedekah, saudara, atau tabungan umroh. Lalu berdoa, ya Allah, lapangkan hatiku untuk memberi.",
+        "onScreen": "Sisihkan untuk Allah di awal, bukan dari sisa."
+      },
+      {
+        "kind": "cta",
+        "narration": "Yuk, belajar memberi, dan serahkan rezeki kita kepada Allah.",
+        "onScreen": "Belajar memberi, serahkan rezeki kepada Allah."
+      }
+    ],
+    "evidences": [
+      {
+        "text": "وَمَا أَنفَقْتُم مِّن شَيْءٍ فَهُوَ يُخْلِفُهُ ۖ وَهُوَ خَيْرُ الرَّازِقِينَ — Dan apa saja yang kamu infakkan, Allah akan menggantinya, dan Allah adalah sebaik-baik pemberi rezeki.",
+        "source": "QS. Saba': 39"
+      },
+      {
+        "text": "يَقُولُ الْعَبْدُ مَالِي مَالِي، إِنَّمَا لَهُ مِنْ مَالِهِ ثَلَاثٌ: مَا أَكَلَ فَأَفْنَى، أَوْ لَبِسَ فَأَبْلَى، أَوْ أَعْطَى فَاقْتَنَى، وَمَا سِوَى ذَلِكَ فَهُوَ ذَاهِبٌ وَتَارِكُهُ لِلنَّاسِ — Seorang hamba berkata, 'Hartaku, hartaku.' Padahal hartanya hanya tiga: yang ia makan lalu habis, yang ia pakai lalu usang, atau yang ia berikan lalu tersimpan (untuk akhiratnya). Selain itu akan pergi dan ia tinggalkan untuk orang lain.",
+        "source": "HR. Muslim no. 2959"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Sayang uangnya buat amal?",
+        "body": "Mending ditabung aja, katanya. Padahal ada janji Allah yang mungkin kamu lupa."
+      },
+      {
+        "kind": "body",
+        "title": "Kamu nggak sendirian",
+        "body": "Rumah, mobil, jalan-jalan, selalu ada jalan. Tapi saat mau memberi, hati berbisik: mending ditabung dulu. Takut kekurangan itu manusiawi. Kita semua pernah merasakannya."
+      },
+      {
+        "kind": "verse",
+        "title": "Janji Allah",
+        "body": "Apa saja yang kamu infakkan, Allah akan menggantinya. Dan Allah adalah sebaik-baik pemberi rezeki.",
+        "arabic": "وَمَا أَنفَقْتُم مِّن شَيْءٍ فَهُوَ يُخْلِفُهُ ۖ وَهُوَ خَيْرُ الرَّازِقِينَ",
+        "source": "QS. Saba': 39"
+      },
+      {
+        "kind": "body",
+        "title": "Hartamu yang sebenarnya",
+        "body": "Hanya tiga: yang kamu makan lalu habis, yang kamu pakai lalu usang, dan yang kamu berikan, itulah yang tersimpan. Selebihnya akan ditinggalkan untuk orang lain.",
+        "source": "HR. Muslim no. 2959"
+      },
+      {
+        "kind": "body",
+        "title": "Pelan-pelan saja",
+        "body": "Yang ditabung bisa ditinggal. Yang disedekahkan, tersimpan selamanya."
+      },
+      {
+        "kind": "body",
+        "title": "Langkah kecil hari ini",
+        "body": "Siapkan satu amplop kecil. Isi duluan, sebelum uang terpakai yang lain: untuk sedekah, saudara, atau tabungan umroh. Sisihkan untuk Allah di awal, bukan dari sisa. Lalu berdoa: \"Ya Allah, lapangkan hatiku untuk memberi.\""
+      },
+      {
+        "kind": "cta",
+        "body": "Yuk, belajar memberi, dan serahkan rezeki kita kepada Allah."
+      }
+    ],
+    "caption": "Pernah nggak sih, mau sedekah tapi langsung mikir, \"sayang ah, mending ditabung\"? Padahal untuk rumah, mobil, atau jalan-jalan, rasanya selalu bisa diusahakan. Tapi untuk bantu saudara, beramal, atau niat umroh, tiba-tiba terasa berat.\n\nRasa takut kekurangan itu manusiawi. Tapi Allah sudah berjanji: apa saja yang kita infakkan, Allah akan menggantinya, dan Allah sebaik-baik pemberi rezeki (QS. Saba': 39).\n\nNabi juga mengingatkan, harta kita yang sebenarnya hanya yang kita makan, yang kita pakai, dan yang kita berikan. Yang terakhir itulah yang benar-benar tersimpan untuk kita (HR. Muslim no. 2959).\n\nMulai dari satu amplop kecil hari ini, disisihkan di awal, bukan dari sisa. Yuk, belajar memberi, dan serahkan rezeki kita kepada Allah, sambil memohon agar Allah melapangkan hati kita untuk memberi.",
+    "hashtags": [
+      "sedekah",
+      "keutamaansedekah",
+      "rezeki",
+      "pelit",
+      "kikir",
+      "renunganislam",
+      "pengingatdiri",
+      "nasihatislami",
+      "muslimah",
+      "hijrah",
+      "tawakal",
+      "quotesislami",
+      "dakwahislam",
+      "tasniejourney"
+    ],
+    "shortTitle": "Sayang Uang Buat Sedekah? Ini Janji Allah di QS. Saba 39",
+    "voice": "female"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "Syariat: QS. Saba': 39 (teks Arab dan makna) benar dan sumbernya tertulis. HR. Muslim no. 2959 shahih, lafal dan maknanya sesuai riwayat Abu Hurairah tentang tiga harta. Tidak ada visualisasi Nabi atau sahabat, tidak ada khilafiyah, dan narasi tidak berisi huruf Arab atau transliterasi.",
+      "Field `title`: hapus catatan internal '– revisi hook, langkah kecil, ajakan'. Itu catatan revisi, bukan bagian judul.",
+      "Beat story (onScreen) dan slide 5: 'Yang ditabung bisa ditinggal' bisa terbaca seolah menabung itu tercela, padahal menabung itu mubah. Saran: 'Yang hanya disimpan akhirnya ditinggal untuk orang lain. Yang diberikan, tersimpan untukmu.' Kalimat ini lebih dekat dengan lafal hadits. Hindari juga kata 'selamanya' yang tidak ada di lafal hadits.",
+      "Slide 5: judul 'Pelan-pelan saja' tidak nyambung dengan isinya. Ganti misalnya dengan 'Yang benar-benar tersimpan', lalu tambahkan source 'HR. Muslim no. 2959' karena isinya diambil dari hadits tersebut.",
+      "Hook sudah baik: kalimat pertama 8 kata, seluruh hook 15 kata, langsung menyebut keadaan penonton dan memberi alasan untuk terus menonton. Alurnya jelas dari hook, validasi, ayat, hadits, langkah kecil, sampai ajakan.",
+      "Langkah kecil 'sisihkan untuk Allah di awal, bukan dari sisa' konkret dan layak di-screenshot. Ajakan penutup lembut dan mengajak bertawakal, tanpa permintaan simpan, kirim, like, atau follow. Suara perempuan cocok dengan penonton muslimah.",
+      "Opsional: di beat feeling, tambahkan satu kalimat seperti 'Orang shalih pun pernah merasa berat untuk memberi' supaya validasinya lebih dalam."
+    ]
+  },
+  "captions": {
+    "instagram": {
+      "caption": "Untuk liburan selalu ada jalan. Untuk sedekah, kok tiba-tiba terasa berat? 🤍\n\nKalau kamu sedang mencari cara menghilangkan sifat pelit, mulai dengan jujur dulu ke diri sendiri: rasa takut kekurangan itu manusiawi. Kita semua pernah merasakannya.\n\nTapi Allah sudah berjanji, apa saja yang kamu infakkan, Allah akan menggantinya, dan Allah adalah sebaik-baik pemberi rezeki (QS. Saba': 39). Nabi juga mengingatkan, harta kita yang sebenarnya hanya tiga: yang dimakan, yang dipakai, dan yang diberikan. Yang terakhir itulah yang benar-benar tersimpan (HR. Muslim no. 2959).\n\nLangkah kecil hari ini: siapkan satu amplop. Isi duluan, sebelum uang terpakai yang lain. Lalu berdoa, \"Ya Allah, lapangkan hatiku untuk memberi.\"\n\nKamu paling sering bilang \"nanti aja\" untuk yang mana: sedekah, bantu saudara, atau tabungan umroh?",
+      "hashtags": [
+        "sedekah",
+        "sifatpelit",
+        "keutamaansedekah",
+        "pengingatdiri",
+        "muslimah"
+      ]
+    },
+    "tiktok": {
+      "caption": "Cara menghilangkan sifat pelit: ingat janji Allah di QS. Saba': 39, apa pun yang kamu infakkan, Allah yang menggantinya. Mulai dari satu amplop kecil yang diisi duluan, bukan dari sisa. Jujur, kamu paling berat keluar uang buat apa?",
+      "hashtags": [
+        "sedekah",
+        "sifatpelit",
+        "rezeki",
+        "pengingatdiri"
+      ]
+    },
+    "youtube": {
+      "caption": "Berat untuk sedekah, tapi untuk liburan selalu ada jalan? Ini cara menghilangkan sifat pelit dan rasa takut miskin kalau sedekah: mengingat janji Allah bahwa setiap infak pasti diganti, dan bahwa harta yang benar-benar tersimpan adalah yang kita berikan. Ditutup dengan satu langkah kecil, amplop sedekah yang diisi di awal.\n\nSumber: QS. Saba': 39 · HR. Muslim no. 2959",
+      "hashtags": [
+        "sedekah",
+        "sifatpelit",
+        "keutamaansedekah"
+      ],
+      "title": "Cara menghilangkan sifat pelit: ingat janji Allah ini"
+    },
+    "facebook": {
+      "caption": "Pernah nggak, untuk rumah, mobil, atau jalan-jalan rasanya selalu bisa diusahakan, tapi begitu mau bantu saudara atau sedekah, hati langsung berbisik, \"mending ditabung dulu\"? Kalau kamu sedang mencari cara menghilangkan sifat pelit, ketahuilah, rasa takut kekurangan itu manusiawi. Kita semua pernah merasakannya.\n\nAllah sudah berjanji, apa saja yang kita infakkan, Allah akan menggantinya, dan Allah adalah sebaik-baik pemberi rezeki (QS. Saba': 39). Nabi pun mengingatkan, dari semua harta kita, yang benar-benar tersimpan hanyalah yang kita berikan (HR. Muslim no. 2959).\n\nHari ini, coba siapkan satu amplop kecil dan isi duluan, sebelum uang terpakai untuk yang lain. Semoga Allah melapangkan hati kita untuk memberi, dan mencukupkan rezeki kita. Aamiin 🤲",
+      "hashtags": [
+        "sedekah",
+        "sifatpelit",
+        "muhasabahdiri"
+      ]
+    }
+  },
+  "carouselCaptions": {
+    "instagram": {
+      "caption": "2 pengingat dari Al-Qur'an dan hadits untuk kamu yang sedang belajar cara menghilangkan sifat pelit 🌿\n\nSlide-slide ini bukan untuk menghakimi. Ini untuk menemani hati yang masih ragu setiap kali mau memberi. Geser pelan-pelan, di slide keenam ada satu kebiasaan sederhana yang bisa kamu mulai hari ini juga.\n\nDari tiga harta yang disebut Nabi, mana yang paling banyak mengisi hidupmu bulan ini: yang dimakan, yang dipakai, atau yang diberikan?",
+      "hashtags": [
+        "sedekah",
+        "sifatpelit",
+        "infak",
+        "renunganislam",
+        "muslimah"
+      ]
+    },
+    "facebook": {
+      "caption": "Catatan kecil hari ini, tentang hati yang sering sayang uangnya untuk amal. Sering kali bukan karena tidak punya, tapi karena takut kekurangan. Kalau kamu juga sedang mencari cara menghilangkan sifat pelit, kamu tidak sendirian.\n\nAda janji Allah yang mungkin kita lupa: apa saja yang kita infakkan, Allah akan menggantinya (QS. Saba': 39). Dan ada pengingat dari Nabi, bahwa harta yang ditabung bisa ditinggal untuk orang lain, sedangkan yang disedekahkan tersimpan untuk kita (HR. Muslim no. 2959).\n\nYa Allah, lapangkan hati kami untuk memberi, dan jadikan rezeki kami berkah. Aamiin 🤍",
+      "hashtags": [
+        "sedekah",
+        "sifatpelit",
+        "renunganislam"
+      ]
+    },
+    "tiktok": {
+      "caption": "Geser sampai slide terakhir, ada satu langkah kecil yang bisa kamu mulai hari ini. Kamu tim yang sedekah di awal gajian, atau yang nunggu sisa?",
+      "hashtags": [
+        "sedekah",
+        "sifatpelit",
+        "keutamaansedekah",
+        "pengingatdiri"
+      ],
+      "title": "Cara menghilangkan sifat pelit menurut Al-Qur'an"
+    },
+    "threads": {
+      "caption": "Aneh ya, untuk liburan selalu ada jalan, tapi untuk sedekah kok rasanya \"nanti dulu\". Lagi belajar cara menghilangkan sifat pelit, dan ternyata yang paling susah itu melawan rasa takut kekurangan. Kamu pernah ngerasain hal yang sama nggak?",
+      "hashtags": [
+        "sedekah"
+      ]
+    },
+    "youtube": {
+      "caption": "Assalamu'alaikum, teman-teman 🤍 Kali ini slide-slide tentang cara menghilangkan sifat pelit: janji Allah bahwa setiap infak pasti diganti (QS. Saba': 39), pengingat Nabi bahwa harta yang tersimpan adalah yang kita berikan (HR. Muslim no. 2959), dan satu amplop kecil yang bisa kamu mulai hari ini. Tulis aamiin di kolom komentar kalau kamu juga sedang belajar melapangkan hati untuk memberi.",
+      "hashtags": [
+        "sedekah",
+        "sifatpelit",
+        "keutamaansedekah"
+      ]
+    }
+  },
+  "audio": [
+    "suara-1-mxvlrs82.wav",
+    "suara-2-mxvls1og.wav",
+    "suara-3-mxvls6w1.wav",
+    "suara-4-mxvlsdp3.wav",
+    "suara-5-mxvlskeh.wav",
+    "suara-6-mxx5o6l1.wav"
+  ],
+  "audioSeconds": [
+    8.16,
+    23.8,
+    10.28,
+    15.56,
+    18.64,
+    6.36
+  ],
+  "voiceModel": "gemini-3.1-flash-tts-preview",
+  "animationKey": "f7e9f94f",
+  "files": {
+    "reel": "reel.mp4",
+    "slides": [
+      "slide-01.jpg",
+      "slide-02.jpg",
+      "slide-03.jpg",
+      "slide-04.jpg",
+      "slide-05.jpg",
+      "slide-06.jpg",
+      "slide-07.jpg"
+    ],
+    "carouselZip": "carousel.zip"
+  },
+  "scheduledFor": "2026-12-24T05:00",
+  "reelSlot": {
+    "date": "2026-12-24",
+    "plan": "evening"
+  },
+  "carouselAt": "2026-12-27T12:00",
+  "posted": {
+    "youtube": {
+      "at": "2026-12-21T15:31:24.037Z",
+      "url": "https://www.youtube.com/shorts/20Ctqm0Jh68"
+    }
+  },
+  "drive": {
+    "folderId": "1uzTuZT1KP5e6AmFsV27qLGNBMTGXhBDR",
+    "url": "https://drive.google.com/drive/folders/1uzTuZT1KP5e6AmFsV27qLGNBMTGXhBDR",
+    "uploadedAt": "2026-12-21T15:31:55.439Z",
+    "files": {
+      "reel.mp4": "18l0dkzftD5Lei5KjJjQBU10nO-RIivb1",
+      "slide-01.jpg": "1K28K7aejN5tJjizy0ymJMeo9oQC_i7h0",
+      "slide-02.jpg": "190zUFGSG85YzS3JDDcVsQAPzcD5Vj1Ud",
+      "slide-03.jpg": "16VBj6kKB3b5n6WxfGgLcpCgM6Vkokpq0",
+      "slide-04.jpg": "1RxXv9hr4jyGim0DdD1O84DtIJ_hlGtUf",
+      "slide-05.jpg": "11XkW9jNC1HhC7mtMzkEDILcCxyhnrvKm",
+      "slide-06.jpg": "1Qp3n7ylUId19LO1gDw84P0cF-HS_8G6K",
+      "slide-07.jpg": "1cYCLUdbf73DRN6kGuEFmRPFISGeq9uzJ",
+      "caption.txt": "12RbjW60mw-qznxgTiSC3gAtbAcBvzf1q"
+    }
+  },
+  "calendar": {
+    "events": {
+      "reel": "7kfh7gaql0cs8phen9084hivk4",
+      "reel-tiktok": "4p4kvno44kt7blqh3o3m7heo9s",
+      "carousel": "lj5hsbjnsnuldcujjhogtj1fl4"
+    },
+    "syncedAt": "2026-12-21T15:31:57.115Z"
+  }
+}

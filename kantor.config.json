@@ -105,13 +105,12 @@
   "dailyJourney": {
     "active": true,
     "time": "08:00",
-    "perDay": 3
+    "perDay": 2
   },
   "journeySchedule": {
     "times": [
-      "11:00",
-      "16:00",
-      "20:00"
+      "05:00",
+      "18:00"
     ]
   },
   "journeyCalendarGuests": [

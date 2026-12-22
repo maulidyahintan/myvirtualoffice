@@ -1,7 +1,7 @@
 {
   "id": "doa-saat-takut-hasbunallah-wa-ni-mal-wak-1c60",
   "created": "2026-12-11T03:10:06.157Z",
-  "modified": "2026-12-16T04:46:18.224Z",
+  "modified": "2026-12-20T08:12:02.419Z",
   "status": "scheduled",
   "idea": {
     "title": "Doa Saat Takut: Hasbunallah wa Ni'mal Wakil | Kisah Mamas",
@@ -280,7 +280,7 @@
     "pageId": "1383005048238430"
   },
   "retention": {
-    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "measuredAt": "2026-12-20T07:09:33.710Z",
     "videoId": "Gn-roz6kDTE",
     "videoSeconds": 36,
     "scenes": [
@@ -288,17 +288,17 @@
         "scene": 1,
         "start": 0,
         "end": 3.1,
-        "audienceStart": 1.3,
-        "audienceEnd": 1.2,
-        "leftShare": 0.07692307692307698
+        "audienceStart": 1.2,
+        "audienceEnd": 1.1333,
+        "leftShare": 0.05558333333333332
       },
       {
         "scene": 2,
         "start": 3.1,
         "end": 33.93333333333333,
-        "audienceStart": 1.2,
-        "audienceEnd": 0.23329999999999998,
-        "leftShare": 0.8055833333333333
+        "audienceStart": 1.1333,
+        "audienceEnd": 0.15560000000000002,
+        "leftShare": 0.8627018441718874
       }
     ]
   }

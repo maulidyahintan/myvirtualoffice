@@ -1,0 +1,221 @@
+{
+  "id": "journey-azbabun-nuzul-al-insiqaq-bmu3",
+  "status": "needs_script_approval",
+  "created": "2026-12-22T09:34:13.083Z",
+  "updated": "2026-12-22T12:18:56.213Z",
+  "idea": {
+    "theme": "azbabun nuzul al insiqaq",
+    "feeling": "azbabun nuzul al insiqaq",
+    "angle": "",
+    "evidence": "al insiqaq",
+    "ownerNotes": "azbabun nuzul al insiqaq"
+  },
+  "log": [
+    {
+      "time": "2026-12-22T09:34:13.083Z",
+      "by": "pemilik",
+      "message": "Ide: azbabun nuzul al insiqaq"
+    },
+    {
+      "time": "2026-12-22T09:34:13.088Z",
+      "by": "pemilik",
+      "message": "Ide dari pemilik; langsung ditulis"
+    },
+    {
+      "time": "2026-12-22T09:34:17.241Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-22T09:35:42.673Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-22T09:36:56.566Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-2"
+    },
+    {
+      "time": "2026-12-22T09:38:14.052Z",
+      "by": "orchestrator",
+      "message": "Batas revisi otomatis tercapai — periksa catatan reviewer"
+    },
+    {
+      "time": "2026-12-22T12:14:52.910Z",
+      "by": "pemilik",
+      "message": "Minta revisi: bagian ini ganti deh \"Malamnya, tidak ada yang bilang terima kasih. \""
+    },
+    {
+      "time": "2026-12-22T12:14:59.947Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-22T12:16:08.820Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-22T12:17:43.680Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-2"
+    },
+    {
+      "time": "2026-12-22T12:18:56.213Z",
+      "by": "orchestrator",
+      "message": "Batas revisi otomatis tercapai — periksa catatan reviewer"
+    }
+  ],
+  "note": "Batas revisi otomatis tercapai — periksa catatan reviewer",
+  "script": {
+    "title": "Al-Insyiqaq: Lelahmu Sedang Berjalan Menuju Allah (QS. 84: 6–9), revisi 2",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Capek berjuang, tapi rasanya tidak ada yang lihat? Dengar surat ini.",
+        "onScreen": "Capek berjuang, tapi tak ada yang melihat?"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Bangun pagi, kerja, urus rumah, menahan sabar. Sampai malam, rasanya semua itu lewat begitu saja. Wajar kalau kamu lelah.",
+        "onScreen": "Sudah berusaha keras, tapi tidak ada yang menghargai"
+      },
+      {
+        "kind": "story",
+        "narration": "Surat ini turun di Makkah. Di dalamnya, Allah memanggil setiap manusia.",
+        "onScreen": "Di surat ini, Allah memanggilmu langsung",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Insyiqaq (Makkiyah)"
+      },
+      {
+        "kind": "verse",
+        "narration": "Wahai manusia, kamu sedang bersusah payah menuju Tuhanmu. Dan kamu pasti bertemu Allah.",
+        "onScreen": "Kamu sedang bersusah payah menuju Allah. Dan kamu pasti bertemu Allah.",
+        "arabic": "يَا أَيُّهَا الْإِنْسَانُ إِنَّكَ كَادِحٌ إِلَىٰ رَبِّكَ كَدْحًا فَمُلَاقِيهِ",
+        "source": "QS. Al-Insyiqaq: 6"
+      },
+      {
+        "kind": "story",
+        "narration": "Lelah yang kamu niatkan untuk Allah, tercatat. Ada yang menerima catatan amal dengan tangan kanan. Allah janjikan, hisab mereka mudah. Hisab itu perhitungan amal.",
+        "onScreen": "Lelah yang kamu niatkan untuk Allah, tidak hilang.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Insyiqaq: 6–8"
+      },
+      {
+        "kind": "story",
+        "narration": "Nabi ﷺ pernah bersabda, hisab yang mudah itu, amalnya hanya diperlihatkan. Lalu Allah berfirman, orang itu pulang ke keluarganya dengan gembira.",
+        "onScreen": "Hisab mudah: amal hanya diperlihatkan, lalu pulang dengan gembira",
+        "source": "HR. Bukhari no. 4939 & 103; HR. Muslim no. 2876; QS. Al-Insyiqaq: 9"
+      },
+      {
+        "kind": "step",
+        "narration": "Malam ini, baca ayat enam sampai sembilan. Lalu bisikkan, Ya Allah, lelahku hari ini untuk-Mu.",
+        "onScreen": "Malam ini: baca Al-Insyiqaq 6–9, lalu titipkan lelahmu."
+      },
+      {
+        "kind": "cta",
+        "narration": "Mari kita serahkan semua lelah kepada Allah. Allah tidak pernah lupa.",
+        "onScreen": "Serahkan semua lelahmu kepada Allah"
+      }
+    ],
+    "evidences": [
+      {
+        "text": "يَا أَيُّهَا الْإِنْسَانُ إِنَّكَ كَادِحٌ إِلَىٰ رَبِّكَ كَدْحًا فَمُلَاقِيهِ — Wahai manusia, sungguh kamu telah bekerja keras menuju Tuhanmu, maka kamu akan menemui-Nya.",
+        "source": "QS. Al-Insyiqaq: 6"
+      },
+      {
+        "text": "فَأَمَّا مَنْ أُوتِيَ كِتَابَهُ بِيَمِينِهِ، فَسَوْفَ يُحَاسَبُ حِسَابًا يَسِيرًا، وَيَنْقَلِبُ إِلَىٰ أَهْلِهِ مَسْرُورًا — Adapun orang yang catatannya diberikan dari sebelah kanannya, maka dia akan dihisab dengan pemeriksaan yang mudah, dan dia akan kembali kepada keluarganya dengan gembira.",
+        "source": "QS. Al-Insyiqaq: 7–9"
+      },
+      {
+        "text": "Nabi ﷺ bersabda: 'Siapa yang hisabnya diperiksa dengan teliti, dia akan diazab.' Aisyah bertanya: 'Bukankah Allah berfirman: maka dia akan dihisab dengan hisab yang mudah?' Nabi ﷺ menjawab: 'Itu hanyalah al-'ardh (amal hanya diperlihatkan).'",
+        "source": "HR. Bukhari no. 4939 (juga no. 103); HR. Muslim no. 2876"
+      },
+      {
+        "text": "Surat Al-Insyiqaq adalah surat Makkiyah. Ayat 6 berlaku umum: setiap manusia berusaha dan beramal, baik atau buruk, dan pasti akan menemui balasannya di hadapan Allah.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Insyiqaq (Makkiyah)"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Capek berjuang, tapi tak ada yang melihat?",
+        "body": "Ada ayat di surat Al-Insyiqaq yang terasa menyapa hati yang lelah."
+      },
+      {
+        "kind": "body",
+        "title": "Kamu tidak sendiri",
+        "body": "Bangun pagi, kerja, urus rumah, menahan sabar. Sampai malam, rasanya semua itu lewat begitu saja. Lelah seperti itu manusiawi."
+      },
+      {
+        "kind": "body",
+        "title": "Tentang surat ini",
+        "body": "Surat ini turun di Makkah. Di dalamnya, Allah memanggil setiap manusia, termasuk kamu.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Insyiqaq (Makkiyah)"
+      },
+      {
+        "kind": "verse",
+        "title": "Allah memanggilmu",
+        "body": "\"Wahai manusia, kamu sedang bersusah payah menuju Tuhanmu, dan kamu pasti akan bertemu dengan Allah.\"",
+        "arabic": "يَا أَيُّهَا الْإِنْسَانُ إِنَّكَ كَادِحٌ إِلَىٰ رَبِّكَ كَدْحًا فَمُلَاقِيهِ",
+        "source": "QS. Al-Insyiqaq: 6"
+      },
+      {
+        "kind": "body",
+        "title": "Lelah yang diniatkan untuk Allah tidak hilang",
+        "body": "Semua lelah yang kamu niatkan untuk Allah, tercatat. Ada orang yang menerima catatan amalnya dengan tangan kanan. Allah janjikan, hisab mereka mudah. Hisab itu perhitungan amal.",
+        "source": "Tafsir Ibnu Katsir; QS. Al-Insyiqaq: 6–8"
+      },
+      {
+        "kind": "body",
+        "title": "Hisab mudah: amal hanya diperlihatkan",
+        "body": "Nabi ﷺ pernah bersabda, hisab yang mudah itu, amalnya hanya diperlihatkan. Lalu Allah berfirman, orang itu pulang ke keluarganya dengan gembira.",
+        "source": "HR. Bukhari no. 4939 & 103; HR. Muslim no. 2876; QS. Al-Insyiqaq: 9"
+      },
+      {
+        "kind": "body",
+        "title": "Langkah kecil malam ini",
+        "body": "Baca QS. Al-Insyiqaq ayat 6–9 pelan-pelan. Belum hafal? Baca artinya juga boleh. Lalu bisikkan: \"Ya Allah, lelahku hari ini untuk-Mu.\""
+      },
+      {
+        "kind": "cta",
+        "title": "Titipkan lelahmu",
+        "body": "Mari kita serahkan semua lelah kepada Allah. Allah tidak pernah lupa."
+      }
+    ],
+    "caption": "Ada hari-hari ketika kamu sudah berusaha sekuat tenaga, tapi rasanya tidak ada yang melihat. Semuanya seperti lewat begitu saja. Kalau kamu sedang di titik itu, ayat ini untukmu.\n\nSurat Al-Insyiqaq turun di Makkah. Di dalamnya, Allah memanggil setiap manusia: \"Wahai manusia, kamu sedang bersusah payah menuju Tuhanmu, dan kamu pasti akan bertemu dengan Allah.\" (QS. Al-Insyiqaq: 6)\n\nLelah yang kamu niatkan untuk Allah, tercatat. Ada orang yang menerima catatan amalnya dengan tangan kanan. Allah janjikan, hisab mereka mudah, lalu mereka pulang ke keluarganya dengan gembira (QS. Al-Insyiqaq: 7–9). Nabi ﷺ menjelaskan, hisab yang mudah itu artinya amalnya hanya diperlihatkan (HR. Bukhari no. 4939; HR. Muslim no. 2876).\n\nMari kita titipkan semua lelah hari ini kepada Allah. Semoga Allah memudahkan hisab kita, dan perjalanan kita sampai bertemu Allah.",
+    "hashtags": [
+      "alinsyiqaq",
+      "tafsiralquran",
+      "juzamma",
+      "renunganislami",
+      "pengingatdiri",
+      "hijrah",
+      "muslimah",
+      "nasehatislami",
+      "quotesislami",
+      "tawakal",
+      "sabar",
+      "lelah",
+      "dakwahislam",
+      "kajianislam",
+      "tasniejourney"
+    ],
+    "shortTitle": "Capek Berjuang Tapi Tak Dihargai? Renungan Surat Al-Insyiqaq",
+    "voice": "male"
+  },
+  "review": {
+    "decision": "revise",
+    "shariaScore": 7,
+    "shareScore": 7,
+    "notes": [
+      "Dalil sudah benar: teks Arab QS. Al-Insyiqaq: 6 dan 7–9 sesuai, maknanya juga sesuai. Hadits 'man nuqisya al-hisab' dengan jawaban 'itu hanyalah al-'ardh' memang ada di HR. Bukhari no. 103 dan 4939, serta HR. Muslim no. 2876. Kalau mau, tambahkan juga no. 6536–6537.",
+      "Beat 6, narasi (WAJIB): ada simbol Arab 'ﷺ'. Narasi tidak boleh berisi huruf Arab, dan suara AI bisa salah membacanya. Ganti jadi: 'Nabi pernah menjelaskan hisab yang mudah. Amalnya cuma diperlihatkan. Tidak diperiksa satu per satu.' Kalimat ketiga ini juga membuat makna al-'ardh lawan munaqasyah lebih jelas. Simbol ﷺ di slide, teks layar, dan caption boleh tetap ada.",
+      "Beat 6, narasi: 'Lalu Allah berfirman, orang itu pulang ke keluarganya dengan gembira.' Kalimat ini menyambung hadits ke ayat 9 seolah urutan kejadian. Sederhanakan jadi: 'Lalu orang itu pulang ke keluarganya dengan gembira.' Sumber QS. Al-Insyiqaq: 9 sudah tertulis di source.",
+      "Beat 5 dan slide 5, ketepatan tafsir: Ibnu Katsir menjelaskan bahwa ayat 6 berlaku umum, untuk amal baik maupun buruk. Kalimat 'Lelah yang kamu niatkan untuk Allah, tercatat' lalu langsung 'menerima catatan dengan tangan kanan' terkesan menjanjikan bahwa semua lelah pasti dapat catatan kanan. Usul narasi: 'Semua usaha kita tercatat. Yang baik, juga yang buruk. Orang yang menerima catatan amal dengan tangan kanan, hisabnya mudah. Hisab itu perhitungan amal.' Teks layar 'Lelah yang kamu niatkan untuk Allah, tidak hilang' boleh tetap dipakai, karena memang layak di-screenshot.",
+      "Permintaan pemilik soal asbabun nuzul: riwayat yang mengaitkan ayat 7 dan 10 dengan Abu Salamah dan Al-Aswad bin Abdul Asad sanadnya lemah, jadi memang jangan dipakai. Menyebut surat ini Makkiyah sudah jujur. Tapi beat 3 jadi terlalu tipis. Kalau mau lebih hidup dan tetap shahih, isi dengan: 'Abu Hurairah pernah melihat Nabi sujud saat membaca surat ini.' Sumbernya HR. Bukhari no. 768 dan HR. Muslim no. 578. Kalau ini dipakai, beat 3 jadi satu-satunya kisah, jadi jangan tambah kisah lain.",
+      "Hook: sudah bagus dan menyebut perasaan penonton (8 kata). Alasan untuk terus menonton masih lemah. Usul: 'Capek berjuang, tapi tidak ada yang lihat? Allah menjawabnya di sini.'",
+      "Caption, kalimat terakhir, susunannya janggal: 'dan perjalanan kita sampai bertemu Allah'. Ganti jadi: 'Semoga Allah memudahkan hisab kita. Semoga perjalanan kita berakhir indah saat bertemu Allah.'",
+      "Yang lain sudah baik: validasi perasaan memakai gambaran nyata, istilah 'hisab' sudah dijelaskan, langkah kecilnya konkret, dan ajakan penutup lembut tanpa meminta simpan atau kirim. Carousel lengkap dari cover sampai ajakan. Suara laki-laki cocok dengan nada renungan ini."
+    ]
+  }
+}
