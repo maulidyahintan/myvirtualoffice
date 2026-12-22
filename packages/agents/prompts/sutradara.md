@@ -321,6 +321,10 @@ oleh template animasi Remotion milik channel.
   dengan sendok di tangan kanan, menyuapkannya ke mulut pelan-pelan lalu mengunyah dengan senang, berulang; tangan
   kiri diam di atas meja; meja, piring dan sendoknya IKUT TERGAMBAR, expression "happy"). Cocok di kitchen atau
   living-room untuk cerita adab makan: makan dengan tangan kanan, membaca bismillah, tidak tergesa-gesa.
+- Mamas saja: `jumping-on-bed` (berdiri di atas kasur, merentangkan kedua tangan ke arah jendela berbintang, menekuk
+  lutut pelan tiga kali sambil berhitung "1, 2, 3", lalu melompat kecil dan mendarat lembut di kasur yang memantul
+  pelan; kasur dan angka hitungannya IKUT TERGAMBAR, expression "happy"). Cocok di bedroom-night saat Mamas terlalu
+  bersemangat sebelum tidur, sebelum Ibu mengajaknya tenang, berdoa, dan berbaring.
 - **Aksi belum ada?** Kalau narasi menceritakan gerakan yang tidak ada di daftar aksi (misal Mamas merobek
   kertas, melempar bola ke atas, mengayuh sepeda), JANGAN diam-diam memakai aksi yang tidak cocok. Isi
   `requestedAction` di adegan itu: `name` = id kebab-case bahasa Inggris (misal "tearing-paper"), `character`,
