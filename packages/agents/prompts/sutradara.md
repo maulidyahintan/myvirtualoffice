@@ -136,6 +136,11 @@ oleh template animasi Remotion milik channel.
     bangun lagi sambil menggeleng-gelengkan kepala; mobil mainannya ikut tergambar, cocok di garden / yard /
     playground saat Mochi bermain; sekali jalan, pakai `at` supaya gulingannya pas dengan kalimatnya; pakai
     expression "calm"),
+    `chasing-own-ribbon` (Mochi berputar-putar pelan di atas karpet bundar mengejar ujung pita merah di lehernya
+    sendiri yang selalu terayun menjauh, lalu berhenti pusing dengan bintang-bintang kecil berputar di atas kepalanya
+    dan akhirnya duduk; karpet, pita, dan bintangnya ikut tergambar, cocok di living-room / bedroom-night saat Mochi
+    bermain sendiri dengan lucu; sekali jalan, pakai `at` supaya pusingnya pas dengan kalimatnya; pakai expression
+    "calm"),
     `wandering-lost` (Mochi yang basah kuyup berjalan pelan dengan bingung sambil menoleh ke kiri lalu ke kanan,
     berhenti, badannya gemetar pelan dengan tetes air menetes dari bulunya, lalu mengeong lirih "meong..."; cocok
     di night-storm / rainy-window / house-front / yard saat Mochi tersesat kehujanan dan mencari jalan pulang;
