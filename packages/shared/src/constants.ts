@@ -226,6 +226,9 @@ export const SCENE_PROPS = [
  * Mochi only: jumping-into-laundry-basket (trots up to a laundry basket by the fence and hops lightly into it, then
  * curls up snugly among colourful socks so only its head, with the red ribbon bow, and its swaying tail poke out;
  * the basket and socks are drawn with it).
+ * Mamas only: pointing-over-fence (stands beside a tall garden fence at his right, rises slowly onto tiptoe to peer
+ * over it and anxiously points over its top at the house next door with small gentle jabs, the other hand worried on
+ * the tummy; the fence and the neighbour's roof are drawn with him).
  * Mother only: checking-child-hands (kneels at Mamas's height, Mamas at her right, gently lifts both his hands and
  * slowly turns them palms up to look at his chocolate-smeared fingers).
  * Mamas only: waving-shovel-at-waves (stands tall facing the sea, one fist on the hip, thrusts a small plastic shovel up
@@ -328,6 +331,7 @@ export const ACTIONS = [
   'chasing-own-ribbon',
   'jumping-into-laundry-basket',
   'holding-friends-arm',
+  'pointing-over-fence',
   'petting-cat',
 ] as const;
 
