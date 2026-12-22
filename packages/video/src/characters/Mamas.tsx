@@ -51,6 +51,8 @@ import { shade, useLook } from './looks';
 import { kickArms, kickGazeY, kickHeadTilt, kickLegAngle } from './kickingBall';
 import { KickedBall } from './KickedBall';
 import { pointingArms, skyLook } from './pointingAtSky';
+import { fenceLook, fencePointingArms } from './pointingOverFence';
+import { NeighborFence } from './NeighborFence';
 import { PointingFinger } from './PointingFinger';
 import { shinAngle, swingTransform, swingingArms } from './swinging';
 import { SwingLegs, SwingRopes, SwingSeat } from './ChildSwing';
@@ -413,6 +415,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return beePointingArms(r.actionFrames ?? BEE_CIRCLING, f);
     case 'pointing-at-sky':
       return pointingArms(r.actionFrames ?? f, f);
+    case 'pointing-over-fence':
+      return fencePointingArms(r.actionFrames ?? f);
     case 'pointing-at-cat':
       return pointingAtCatArms(r.actionFrames ?? f, f);
     case 'waving-goodbye':
@@ -673,6 +677,15 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     miring += sky.headTiltDeg;
     turun -= sky.headLiftPx;
   }
+  // peering over the fence on tiptoe: the head leans towards it, the eyes look over its top
+  const overFence = r.action === 'pointing-over-fence' ? fenceLook(r.actionFrames ?? f) : null;
+  if (overFence) {
+    bodyTransform = `translate(0 ${-overFence.tiptoeLiftPx})`;
+    miring += overFence.headTiltDeg;
+    turun -= overFence.headLiftPx;
+    gazeX = overFence.gazeX;
+    gazeDown = overFence.gazeY;
+  }
   // waving goodbye: the head sways gently with the waving hand
   const wave = r.action === 'waving-goodbye' ? waveLook(r.actionFrames ?? f) : null;
   if (wave) miring += wave.headTiltDeg;
@@ -789,7 +802,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   const stampPx = stamping ? stampLiftPx(sulkFrames) : 0;
   const puff = stamping ? stampPuff(sulkFrames) : null;
   const shoulderDrop = (sulk?.shoulderDropPx ?? 0) - (annoyed ? annoyedShoulderRaisePx(sulkFrames) : 0) - (dipperFrames === null ? 0 : shoulderRaisePx(dipperFrames)) - (yawnFrames === null ? 0 : yawnShoulderLiftPx(yawnFrames)) + (relief?.shoulderDropPx ?? 0);
-  const frontShoulderLift =(scratching ? SCRATCH_SHOULDER_LIFT_PX : 0) - (wudhu?.shoulderDropPx ?? 0) + (sky?.shoulderLiftPx ?? 0) + (wave?.shoulderLiftPx ?? 0) + (shoo?.shoulderLiftPx ?? 0) + (duck?.shoulderLiftPx ?? 0);
+  const frontShoulderLift =(scratching ? SCRATCH_SHOULDER_LIFT_PX : 0) - (wudhu?.shoulderDropPx ?? 0) + (sky?.shoulderLiftPx ?? 0) + (overFence?.shoulderLiftPx ?? 0) + (wave?.shoulderLiftPx ?? 0) + (shoo?.shoulderLiftPx ?? 0) + (duck?.shoulderLiftPx ?? 0);
   // washing the face and mouth, the back hand comes in front of the head
   // shaking out a blanket or a pillow, both hands hold its edge in front of the body
   const shakingBlanket = r.action === 'shaking-blanket';
@@ -819,7 +832,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   const alisNaik = bicara ? Math.max(0, noiseS(f / 10, r.seed + 7)) : 0;
   const rambutAyun = Math.sin(f / 14) * 1.5;
   const langkah = r.jalan !== null ? Math.sin(r.jalan) * 20 : 0;
-  const frontHandArt = sky || annoyed ? (
+  const frontHandArt = sky || overFence || annoyed ? (
     <PointingFinger armAngleDeg={pose.kanan.bahu + pose.kanan.siku} mirrored skin={k.kulit} outline={k.garis} />
   ) : heldItemArt(r);
   const frontHandHeld = shoo ? <SandShovel angleDeg={pose.kanan.bahu + pose.kanan.siku} /> : frontHandArt;
@@ -1036,6 +1049,14 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       <g>
         {body}
         <BeeFlower f={f} elapsed={beeElapsed} />
+      </g>
+    );
+  }
+  if (overFence) {
+    return (
+      <g>
+        <NeighborFence />
+        {body}
       </g>
     );
   }
