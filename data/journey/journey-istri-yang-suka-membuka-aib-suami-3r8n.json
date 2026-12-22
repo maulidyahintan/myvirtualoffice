@@ -1,8 +1,8 @@
 {
   "id": "journey-istri-yang-suka-membuka-aib-suami-3r8n",
-  "status": "failed",
+  "status": "ready",
   "created": "2026-12-21T07:20:27.047Z",
-  "updated": "2026-12-21T12:28:49.571Z",
+  "updated": "2026-12-22T11:55:58.000Z",
   "idea": {
     "theme": "istri yang suka membuka aib suami",
     "feeling": "menceritakan kesana kesini kekurangan suami",
@@ -170,9 +170,58 @@
       "time": "2026-12-21T12:28:49.571Z",
       "by": "pengisi-suara",
       "message": "Suara berhenti di beat 3: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±19 jam 31 menit lagi)"
+    },
+    {
+      "time": "2026-12-22T09:24:46.204Z",
+      "by": "pemilik",
+      "message": "Dilanjutkan dari langkah terakhir"
+    },
+    {
+      "time": "2026-12-22T09:24:47.401Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-22T09:26:07.386Z",
+      "by": "pengisi-suara",
+      "message": "7 beat sudah bersuara"
+    },
+    {
+      "time": "2026-12-22T09:26:07.386Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-22T09:29:00.378Z",
+      "by": "animator",
+      "message": "Animasi doodle 7 adegan ditulis (percobaan ke-1)"
+    },
+    {
+      "time": "2026-12-22T09:29:43.458Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-22T11:55:17.500Z",
+      "by": "pemilik",
+      "message": "Disetujui; tayang di YouTube 2026-12-26 18:00; reels sosmed 2026-12-27 pagi; carousel 2026-12-29 21:30. Diposting manual sesuai jadwal lalu dicentang"
+    },
+    {
+      "time": "2026-12-22T11:55:36.525Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-26T11:00:00.000Z: https://www.youtube.com/shorts/KesRrHDX0zk"
+    },
+    {
+      "time": "2026-12-22T11:55:55.335Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (9 file)"
+    },
+    {
+      "time": "2026-12-22T11:55:58.000Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
     }
   ],
-  "note": "Suara berhenti di beat 3: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±19 jam 31 menit lagi)",
   "script": {
     "title": "Saat Kecewa pada Suami: Pakaian Itu Menutupi",
     "beats": [
@@ -397,20 +446,71 @@
   "audio": [
     "suara-1-mxx944no.wav",
     "suara-2-mxx94bj9.wav",
-    null,
-    null,
-    null,
-    null,
-    null
+    "suara-3-mxyhzmq4.wav",
+    "suara-4-mxyhzqfl.wav",
+    "suara-5-mxyhzvru.wav",
+    "suara-6-mxyi053g.wav",
+    "suara-7-mxyi182h.wav"
   ],
   "audioSeconds": [
     7.08,
     17.12,
-    null,
-    null,
-    null,
-    null,
-    null
+    8.6,
+    6.08,
+    13.6,
+    18.08,
+    7.68
   ],
-  "voiceModel": "gemini-3.1-flash-tts-preview"
+  "voiceModel": "gemini-3.1-flash-tts-preview",
+  "animationKey": "99c7cf3b",
+  "files": {
+    "reel": "reel.mp4",
+    "slides": [
+      "slide-01.jpg",
+      "slide-02.jpg",
+      "slide-03.jpg",
+      "slide-04.jpg",
+      "slide-05.jpg",
+      "slide-06.jpg",
+      "slide-07.jpg"
+    ],
+    "carouselZip": "carousel.zip"
+  },
+  "scheduledFor": "2026-12-26T18:00",
+  "reelSlot": {
+    "date": "2026-12-27",
+    "plan": "morning"
+  },
+  "carouselAt": "2026-12-29T21:30",
+  "posted": {
+    "youtube": {
+      "at": "2026-12-22T11:55:36.525Z",
+      "url": "https://www.youtube.com/shorts/KesRrHDX0zk"
+    }
+  },
+  "drive": {
+    "folderId": "1j-5q_PW8POZK_bApmqqCahQupzoxEdGQ",
+    "url": "https://drive.google.com/drive/folders/1j-5q_PW8POZK_bApmqqCahQupzoxEdGQ",
+    "uploadedAt": "2026-12-22T11:55:55.334Z",
+    "files": {
+      "reel.mp4": "1_V316cYjAgTKjFWWGQ2HBheNTGdaWV2Z",
+      "slide-01.jpg": "1aoP9utqLqWuQcBHSZp3PDbEB79amOyAv",
+      "slide-02.jpg": "17FUAUC2le_kAvVNI4w0JaQjHoZ3dehs4",
+      "slide-03.jpg": "1om7BZyWC9tD3Cxp6PQE2AQc2SYPkqb1Z",
+      "slide-04.jpg": "1_95WZrAbjDRRKDT6MytTSaQO3hndHRsm",
+      "slide-05.jpg": "16kt45vYnt9EVVLnHLUGym-Hd0vzsuyfV",
+      "slide-06.jpg": "1SRmS9e_oUjoUbZRBU3LNa62OOB_Q9zdi",
+      "slide-07.jpg": "1WffSL4jwptcnuk-qDI0R1dw9j26tLsAo",
+      "caption.txt": "1rkjIw0fDhsNoLa_QuTtyVkrXb4s6BrCt"
+    }
+  },
+  "calendar": {
+    "events": {
+      "reel-facebook": "o9q8cen8hvjctg43t2aegbcqm0",
+      "reel": "hp0u9sd6ro5mas5p8jdamoliuc",
+      "reel-tiktok": "84nb8k7igft7fcje7bbiutpcr0",
+      "carousel": "ojv4d7gccn2vjce8c89uri5070"
+    },
+    "syncedAt": "2026-12-22T11:55:58.000Z"
+  }
 }

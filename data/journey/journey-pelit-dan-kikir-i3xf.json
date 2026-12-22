@@ -1,8 +1,8 @@
 {
   "id": "journey-pelit-dan-kikir-i3xf",
-  "status": "needs_review",
+  "status": "ready",
   "created": "2026-12-20T08:11:55.875Z",
-  "updated": "2026-12-21T10:59:14.309Z",
+  "updated": "2026-12-21T15:31:57.115Z",
   "idea": {
     "theme": "pelit dan kikir",
     "feeling": "pernah ga sih mikir, sayang uangnya mau diamalin, sayang uangnya buat bantu…",
@@ -95,9 +95,28 @@
       "time": "2026-12-21T10:59:14.309Z",
       "by": "video-creator",
       "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-21T15:31:12.403Z",
+      "by": "pemilik",
+      "message": "Disetujui; tayang di YouTube 2026-12-24 05:00; reels sosmed 2026-12-24 malam; carousel 2026-12-27 12:00. Diposting manual sesuai jadwal lalu dicentang"
+    },
+    {
+      "time": "2026-12-21T15:31:24.037Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-23T22:00:00.000Z: https://www.youtube.com/shorts/20Ctqm0Jh68"
+    },
+    {
+      "time": "2026-12-21T15:31:55.440Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (9 file)"
+    },
+    {
+      "time": "2026-12-21T15:31:57.115Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
     }
   ],
-  "note": "Reel & carousel siap ditonton",
   "script": {
     "title": "Sayang Uang untuk Sedekah, tapi Mampu untuk Liburan (Saba: 39) – revisi hook, langkah kecil, ajakan",
     "beats": [
@@ -330,5 +349,41 @@
       "slide-07.jpg"
     ],
     "carouselZip": "carousel.zip"
+  },
+  "scheduledFor": "2026-12-24T05:00",
+  "reelSlot": {
+    "date": "2026-12-24",
+    "plan": "evening"
+  },
+  "carouselAt": "2026-12-27T12:00",
+  "posted": {
+    "youtube": {
+      "at": "2026-12-21T15:31:24.037Z",
+      "url": "https://www.youtube.com/shorts/20Ctqm0Jh68"
+    }
+  },
+  "drive": {
+    "folderId": "1uzTuZT1KP5e6AmFsV27qLGNBMTGXhBDR",
+    "url": "https://drive.google.com/drive/folders/1uzTuZT1KP5e6AmFsV27qLGNBMTGXhBDR",
+    "uploadedAt": "2026-12-21T15:31:55.439Z",
+    "files": {
+      "reel.mp4": "18l0dkzftD5Lei5KjJjQBU10nO-RIivb1",
+      "slide-01.jpg": "1K28K7aejN5tJjizy0ymJMeo9oQC_i7h0",
+      "slide-02.jpg": "190zUFGSG85YzS3JDDcVsQAPzcD5Vj1Ud",
+      "slide-03.jpg": "16VBj6kKB3b5n6WxfGgLcpCgM6Vkokpq0",
+      "slide-04.jpg": "1RxXv9hr4jyGim0DdD1O84DtIJ_hlGtUf",
+      "slide-05.jpg": "11XkW9jNC1HhC7mtMzkEDILcCxyhnrvKm",
+      "slide-06.jpg": "1Qp3n7ylUId19LO1gDw84P0cF-HS_8G6K",
+      "slide-07.jpg": "1cYCLUdbf73DRN6kGuEFmRPFISGeq9uzJ",
+      "caption.txt": "12RbjW60mw-qznxgTiSC3gAtbAcBvzf1q"
+    }
+  },
+  "calendar": {
+    "events": {
+      "reel": "7kfh7gaql0cs8phen9084hivk4",
+      "reel-tiktok": "4p4kvno44kt7blqh3o3m7heo9s",
+      "carousel": "lj5hsbjnsnuldcujjhogtj1fl4"
+    },
+    "syncedAt": "2026-12-21T15:31:57.115Z"
   }
 }

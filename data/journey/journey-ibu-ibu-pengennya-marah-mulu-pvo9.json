@@ -1,8 +1,8 @@
 {
   "id": "journey-ibu-ibu-pengennya-marah-mulu-pvo9",
-  "status": "needs_review",
+  "status": "ready",
   "created": "2026-12-18T12:26:34.521Z",
-  "updated": "2026-12-21T11:27:05.033Z",
+  "updated": "2026-12-21T15:38:28.711Z",
   "idea": {
     "theme": "ibu ibu pengennya marah mulu",
     "feeling": "sebagai seorang ibu ibu sepertinya kesabaran itu setipis tisu banget, pengen…",
@@ -95,9 +95,28 @@
       "time": "2026-12-21T11:27:05.033Z",
       "by": "video-creator",
       "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-21T15:37:45.003Z",
+      "by": "pemilik",
+      "message": "Disetujui; tayang di YouTube 2026-12-26 05:00; reels sosmed 2026-12-26 malam; carousel 2026-12-29 12:00. Diposting manual sesuai jadwal lalu dicentang"
+    },
+    {
+      "time": "2026-12-21T15:37:55.714Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-25T22:00:00.000Z: https://www.youtube.com/shorts/7WK0_t7j6_Q"
+    },
+    {
+      "time": "2026-12-21T15:38:26.624Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (9 file)"
+    },
+    {
+      "time": "2026-12-21T15:38:28.711Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
     }
   ],
-  "note": "Reel & carousel siap ditonton",
   "script": {
     "title": "Ibu yang Sabarnya Setipis Tisu: Menahan Amarah (QS. Ali 'Imran: 134)",
     "beats": [
@@ -346,5 +365,41 @@
       "slide-07.jpg"
     ],
     "carouselZip": "carousel.zip"
+  },
+  "scheduledFor": "2026-12-26T05:00",
+  "reelSlot": {
+    "date": "2026-12-26",
+    "plan": "evening"
+  },
+  "carouselAt": "2026-12-29T12:00",
+  "posted": {
+    "youtube": {
+      "at": "2026-12-21T15:37:55.714Z",
+      "url": "https://www.youtube.com/shorts/7WK0_t7j6_Q"
+    }
+  },
+  "drive": {
+    "folderId": "1BuQlI9XhsO9wLZtdfKxRmZo_n-rSgUL4",
+    "url": "https://drive.google.com/drive/folders/1BuQlI9XhsO9wLZtdfKxRmZo_n-rSgUL4",
+    "uploadedAt": "2026-12-21T15:38:26.623Z",
+    "files": {
+      "reel.mp4": "14liVdjcsqH6XIg109GbG3_ERL1AEJUKd",
+      "slide-01.jpg": "1E-tvzd2zX0HQuto_vgJtXKOtgWg4sgbL",
+      "slide-02.jpg": "1NU6Pro0gzY1uAN9Hofx3dF6Xyu6DrjYL",
+      "slide-03.jpg": "164J46Deium6Hwes7rsnBz71aESPt5pAy",
+      "slide-04.jpg": "1C13f2pHCsXIDMAd_O0289uW1HBanDKuO",
+      "slide-05.jpg": "1Cx2_0aMhjd55_7CYMNl5xartAtk0asbO",
+      "slide-06.jpg": "1RBJWlVxWc0X7QYeA1p16AiFg9uTf6d3q",
+      "slide-07.jpg": "1vL5XOHYo6TpWCs-o58zOFNsjDAxznVui",
+      "caption.txt": "1oziKBObNnzch5-LF0BkaadUxvcF6_zz-"
+    }
+  },
+  "calendar": {
+    "events": {
+      "reel": "8r44blq1au5etjt3fsvl5tfc8s",
+      "reel-tiktok": "au8kdhn822m0cuu0fdk57kkl1s",
+      "carousel": "dg8fmuee5se0e1kob8dj5u7270"
+    },
+    "syncedAt": "2026-12-21T15:38:28.711Z"
   }
 }

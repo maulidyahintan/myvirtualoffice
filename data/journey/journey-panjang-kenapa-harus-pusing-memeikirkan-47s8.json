@@ -1,0 +1,274 @@
+{
+  "id": "journey-panjang-kenapa-harus-pusing-memeikirkan-47s8",
+  "status": "failed",
+  "format": "long",
+  "sourceId": "journey-kenapa-harus-pusing-memeikirkan-harus-be-864b",
+  "created": "2026-12-22T04:20:31.208Z",
+  "updated": "2026-12-22T09:39:26.165Z",
+  "idea": {
+    "theme": "kenapa harus pusing memeikirkan harus berbuat apa? bagaimana besok ?",
+    "feeling": "kita manusia bingung banget harus bagaimana agar bagaimana, besok gimana nanti bagaimana, semuanya pusing difikirin",
+    "angle": "padahal Allah sudah mengatur semuanya, contoh saja seorang lebah aja allah tunjukkan harus bagaimana dan melakukan apa. semuanya sudah allah atur, cukup kita usahakan.",
+    "evidence": "An Nahl"
+  },
+  "log": [
+    {
+      "time": "2026-12-22T04:20:31.208Z",
+      "by": "orchestrator",
+      "message": "Video YouTube panjang dari reel \"Pusing Mikirin Besok? Belajar Tenang dari Lebah (QS. An-Nahl: 68–69)\""
+    },
+    {
+      "time": "2026-12-22T04:20:31.219Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-22T05:02:40.693Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-22T05:04:22.894Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-22T09:31:01.786Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui; mengisi suara AI"
+    },
+    {
+      "time": "2026-12-22T09:31:05.736Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-22T09:39:26.165Z",
+      "by": "pengisi-suara",
+      "message": "Suara berhenti di beat 15: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±22 jam 21 menit lagi)"
+    }
+  ],
+  "note": "Suara berhenti di beat 15: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±22 jam 21 menit lagi)",
+  "script": {
+    "title": "Pusing Mikirin Besok? Belajar Tenang dari Lebah (QS. An-Nahl: 68–69) – Video Panjang",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Pusing mikirin besok? Ada makhluk kecil yang tidak pernah bingung.",
+        "onScreen": "Pusing mikirin besok?"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Besok harus ngapain? Kalau rencana ini gagal, terus gimana? Kerjaan belum beres. Tagihan menunggu. Anak juga harus diurus. Semuanya berputar di kepala, terus-menerus.",
+        "onScreen": "Besok gimana? Kalau gagal, terus gimana?"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Kamu rebahan, mata sudah terpejam. Tapi pikiran masih jalan ke mana-mana. Pagi-pagi bangun, rasanya sudah capek duluan. Padahal harinya belum dimulai.",
+        "onScreen": "Mata terpejam, tapi pikiran masih jalan ke mana-mana."
+      },
+      {
+        "kind": "feeling",
+        "narration": "Itu wajar. Kamu manusia, punya rencana, punya rasa takut. Cemas bukan berarti kamu buruk. Tapi coba tarik napas sebentar. Lihat seekor makhluk kecil yang Allah abadikan dalam Al-Qur'an.",
+        "onScreen": "Wajar kok bingung. Tarik napas dulu, ya."
+      },
+      {
+        "kind": "verse",
+        "narration": "Allah berfirman. Tuhanmu memberi ilham kepada lebah. Ilham itu petunjuk yang Allah taruh di dalam dirinya. Buatlah rumah di gunung-gunung, di pohon-pohon, dan di bangunan yang dibuat manusia.",
+        "onScreen": "Allah sendiri yang menunjukkan lebah di mana membangun rumah.",
+        "arabic": "وَأَوْحَىٰ رَبُّكَ إِلَى النَّحْلِ أَنِ اتَّخِذِي مِنَ الْجِبَالِ بُيُوتًا وَمِنَ الشَّجَرِ وَمِمَّا يَعْرِشُونَ",
+        "source": "QS. An-Nahl: 68"
+      },
+      {
+        "kind": "verse",
+        "narration": "Lalu makanlah dari segala macam buah. Dan tempuhlah jalan Tuhanmu, yang sudah dimudahkan untukmu.",
+        "onScreen": "Ikuti jalan yang sudah Allah mudahkan.",
+        "arabic": "ثُمَّ كُلِي مِن كُلِّ الثَّمَرَاتِ فَاسْلُكِي سُبُلَ رَبِّكِ ذُلُلًا",
+        "source": "QS. An-Nahl: 69"
+      },
+      {
+        "kind": "story",
+        "narration": "Coba bayangkan. Lebah tidak pernah ikut kursus. Tidak ada yang mengajarinya membangun sarang. Allah sendiri yang memberinya petunjuk. Di mana membangun rumah, ke mana terbang mencari makan.",
+        "onScreen": "Lebah tidak pernah ikut kursus. Allah yang membimbingnya.",
+        "source": "Tafsir Ibnu Katsir, QS. An-Nahl: 68"
+      },
+      {
+        "kind": "story",
+        "narration": "Jalan itu Allah mudahkan baginya. Lebah terbang jauh, dari bunga ke bunga. Lalu ia pulang ke sarangnya, tanpa tersesat.",
+        "onScreen": "Allah mudahkan jalannya. Ia pulang tanpa tersesat.",
+        "source": "Tafsir Ibnu Katsir, QS. An-Nahl: 69"
+      },
+      {
+        "kind": "verse",
+        "narration": "Dan lihat hasilnya. Dari perut lebah keluar minuman yang warnanya bermacam-macam. Di dalamnya ada obat untuk manusia. Kata Allah, itu tanda bagi orang yang mau berpikir.",
+        "onScreen": "Dari perut lebah, lahir madu yang menyembuhkan.",
+        "arabic": "يَخْرُجُ مِن بُطُونِهَا شَرَابٌ مُّخْتَلِفٌ أَلْوَانُهُ فِيهِ شِفَاءٌ لِّلنَّاسِ ۗ إِنَّ فِي ذَٰلِكَ لَآيَةً لِّقَوْمٍ يَتَفَكَّرُونَ",
+        "source": "QS. An-Nahl: 69"
+      },
+      {
+        "kind": "story",
+        "narration": "Lebah tidak bingung harus ke mana. Allah yang memberinya petunjuk. Ia cukup terbang dan bekerja. Dan dari kerjanya, lahir manfaat besar.",
+        "onScreen": "Lebah tidak bingung. Allah yang menunjukkan jalannya.",
+        "source": "Tafsir Ibnu Katsir, QS. An-Nahl: 68–69"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Kalau lebah kecil saja Allah bimbing, apalagi kamu. Tugasmu berusaha. Mengatur hasilnya, itu urusan Allah.",
+        "onScreen": "Tugasmu berusaha. Mengatur hasilnya, itu urusan Allah."
+      },
+      {
+        "kind": "verse",
+        "narration": "Allah juga menegaskan. Semua makhluk yang bergerak di bumi, Allah yang menanggung rezekinya. Allah tahu tempat tinggalnya, dan tempat ia nanti disimpan. Semuanya sudah tertulis jelas.",
+        "onScreen": "Setiap makhluk di bumi, rezekinya ditanggung Allah.",
+        "arabic": "وَمَا مِن دَابَّةٍ فِي الْأَرْضِ إِلَّا عَلَى اللَّهِ رِزْقُهَا وَيَعْلَمُ مُسْتَقَرَّهَا وَمُسْتَوْدَعَهَا ۚ كُلٌّ فِي كِتَابٍ مُّبِينٍ",
+        "source": "QS. Hud: 6"
+      },
+      {
+        "kind": "verse",
+        "narration": "Rasulullah pernah memberi contoh. Kalau kalian sungguh-sungguh bertawakal kepada Allah, kalian akan diberi rezeki seperti burung. Pagi berangkat dengan perut kosong. Sore pulang dengan perut kenyang.",
+        "onScreen": "Pagi berangkat lapar, sore pulang kenyang.",
+        "arabic": "لَوْ أَنَّكُمْ كُنْتُمْ تَوَكَّلُونَ عَلَى اللَّهِ حَقَّ تَوَكُّلِهِ لَرُزِقْتُمْ كَمَا تُرْزَقُ الطَّيْرُ تَغْدُو خِمَاصًا وَتَرُوحُ بِطَانًا",
+        "source": "HR. Tirmidzi no. 2344, hasan shahih"
+      },
+      {
+        "kind": "story",
+        "narration": "Perhatikan. Burung tidak diam di sarang menunggu makanan jatuh. Ia tetap terbang pagi-pagi. Jadi tawakal bukan berarti diam. Tawakal itu berusaha, lalu hatinya tenang menyerahkan hasilnya kepada Allah.",
+        "onScreen": "Tawakal bukan diam. Tawakal itu berusaha, lalu tenang."
+      },
+      {
+        "kind": "feeling",
+        "narration": "Jadi kamu tidak harus tahu semua jawaban hari ini. Besok itu milik Allah. Hari ini, itu bagianmu.",
+        "onScreen": "Besok itu milik Allah. Hari ini, itu bagianmu."
+      },
+      {
+        "kind": "step",
+        "narration": "Langkah pertama. Dari semua yang bikin pusing, pilih satu hal yang ada di depanmu. Cuci piring, balas satu pesan, atau selesaikan satu tugas. Kerjakan itu saja dulu.",
+        "onScreen": "1. Pilih satu hal di depanmu. Kerjakan itu dulu."
+      },
+      {
+        "kind": "step",
+        "narration": "Langkah kedua. Sebelum mulai, bisikkan doa ini. Cukuplah Allah bagiku. Tidak ada Tuhan selain Allah. Hanya kepada Allah aku bertawakal. Allah pemilik Arsy, singgasana yang agung.",
+        "onScreen": "2. Bisikkan: Cukuplah Allah bagiku.",
+        "arabic": "حَسْبِيَ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ ۖ عَلَيْهِ تَوَكَّلْتُ ۖ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ",
+        "source": "QS. At-Taubah: 129"
+      },
+      {
+        "kind": "step",
+        "narration": "Langkah ketiga. Kalau pikiran soal besok datang lagi, tulis saja di kertas. Lalu katakan dalam hati, ini urusan besok. Aku titipkan kepada Allah.",
+        "onScreen": "3. Tulis cemasmu, lalu titipkan kepada Allah."
+      },
+      {
+        "kind": "step",
+        "narration": "Langkah keempat. Malam sebelum tidur, ingat satu hal yang sudah kamu kerjakan hari ini. Syukuri itu. Lalu serahkan sisanya kepada Allah, dan istirahatlah dengan tenang.",
+        "onScreen": "4. Syukuri yang sudah dikerjakan. Lalu istirahat."
+      },
+      {
+        "kind": "cta",
+        "narration": "Yuk, kita kerjakan bagian kita, lalu serahkan sisanya kepada Allah. Insya Allah, hati akan lebih tenang.",
+        "onScreen": "Kerjakan bagianmu, serahkan sisanya kepada Allah 🤍"
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Dan Tuhanmu mengilhamkan kepada lebah: \"Buatlah sarang di gunung-gunung, di pohon-pohon, dan di tempat-tempat yang dibuat manusia. Kemudian makanlah dari segala (macam) buah-buahan, lalu tempuhlah jalan Tuhanmu yang telah dimudahkan (bagimu).\" Dari perut lebah itu keluar minuman (madu) yang bermacam-macam warnanya, di dalamnya terdapat obat bagi manusia. Sungguh, pada yang demikian itu benar-benar terdapat tanda bagi orang yang berpikir.",
+        "source": "QS. An-Nahl: 68–69"
+      },
+      {
+        "text": "Penjelasan Ibnu Katsir: \"wahyu\" kepada lebah di sini bermakna ilham dan petunjuk; \"jalan yang dimudahkan\" berarti jalan yang Allah mudahkan baginya, sehingga lebah pergi mencari makan lalu kembali ke sarangnya tanpa tersesat.",
+        "source": "Tafsir Ibnu Katsir, QS. An-Nahl: 68–69"
+      },
+      {
+        "text": "Dan tidak satu pun makhluk bergerak (bernyawa) di bumi melainkan semuanya dijamin Allah rezekinya. Allah mengetahui tempat kediamannya dan tempat penyimpanannya. Semua (tertulis) dalam Kitab yang nyata (Lauh Mahfuzh).",
+        "source": "QS. Hud: 6"
+      },
+      {
+        "text": "Seandainya kalian bertawakal kepada Allah dengan sebenar-benarnya tawakal, niscaya kalian akan diberi rezeki sebagaimana burung diberi rezeki: pergi pagi hari dalam keadaan lapar dan pulang sore hari dalam keadaan kenyang.",
+        "source": "HR. Tirmidzi no. 2344, hasan shahih"
+      },
+      {
+        "text": "Cukuplah Allah bagiku; tidak ada Tuhan selain Allah. Hanya kepada Allah aku bertawakal, dan Allah adalah Tuhan yang memiliki 'Arsy yang agung.",
+        "source": "QS. At-Taubah: 129"
+      }
+    ],
+    "caption": "Pusing mikirin besok harus gimana? Overthinking soal masa depan, rezeki, dan rencana yang belum jelas sampai susah tidur? Pelan-pelan dulu, ya. Kamu nggak harus memikirkan semuanya sekaligus.\n\nDi video ini kita belajar tenang dan tawakal dari seekor lebah. Allah sendiri yang memberi ilham kepada lebah, yaitu petunjuk yang Allah taruh di dalam dirinya: di mana membangun rumah, ke mana mencari makan, dan jalan pulang yang dimudahkan baginya. Dari perut lebah, lahir madu yang menjadi obat bagi manusia. Kita juga melihat bagaimana Allah menanggung rezeki setiap makhluk, dan bagaimana burung diberi rezeki karena tetap terbang di pagi hari. Tawakal bukan berarti diam. Tawakal artinya berusaha, lalu hatinya tenang menyerahkan hasilnya kepada Allah.\n\nDi akhir video ada empat langkah kecil yang bisa kamu lakukan hari ini, termasuk doa pendek untuk menenangkan hati.\n\nSumber dalil:\n- QS. An-Nahl: 68–69\n- Tafsir Ibnu Katsir, QS. An-Nahl: 68–69\n- QS. Hud: 6\n- HR. Tirmidzi no. 2344, hasan shahih\n- QS. At-Taubah: 129\n\nBesok itu milik Allah. Hari ini, itu bagianmu. Yuk, kita kerjakan bagian kita, lalu serahkan sisanya kepada Allah. Insya Allah, hati akan lebih tenang. 🤍",
+    "hashtags": [
+      "tawakal",
+      "overthinking",
+      "pusing mikirin masa depan",
+      "renungan islami",
+      "QS An Nahl",
+      "kisah lebah dalam Al-Quran",
+      "hati tenang",
+      "cemas masa depan",
+      "rezeki sudah diatur Allah",
+      "doa hasbiyallah",
+      "muslimah",
+      "nasihat islami",
+      "motivasi islami",
+      "healing islami"
+    ],
+    "shortTitle": "Pusing Mikirin Besok? Belajar Tawakal dari Lebah | QS. An-Nahl 68–69",
+    "voice": "female",
+    "slides": []
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "Syariat: teks Arab QS. An-Nahl 68–69, Hud 6, At-Taubah 129 sesuai; HR. Tirmidzi no. 2344 (hasan shahih) derajatnya tertulis; tafsir ilham & 'jalan yang dimudahkan' sesuai Ibnu Katsir. Tidak ada visual terlarang, tidak ada fadhilah dikarang, tidak ada huruf Arab di narasi, selalu 'Allah'.",
+      "Hook kuat (10 kata, kalimat pertama 3 kata, menyebut perasaan + rasa penasaran). 30 detik pertama penuh gambaran nyata. Alur lebah → Hud 6 → burung → tawakal bukan diam → langkah → ajakan mengalir; 20 beat, ±480 kata.",
+      "Opsional – Beat 6 (QS. An-Nahl: 69): 'Lalu makanlah dari segala macam buah' bisa dikira perintah untuk penonton. Ganti: 'Lalu Allah berkata kepada lebah: makanlah dari segala macam buah.'",
+      "Opsional – Beat 12 (QS. Hud: 6): 'tempat ia nanti disimpan' kurang jelas. Ganti: 'Allah tahu tempat ia tinggal, dan tempat ia nanti berpulang.'",
+      "Opsional – Beat 13: kalimat hadits 13 kata. Pecah: 'Kalau kalian benar-benar bertawakal kepada Allah, Allah akan memberi rezeki. Seperti Allah memberi rezeki kepada burung.'",
+      "Opsional – Beat 4: tambahkan validasi umum 'Orang-orang baik pun pernah merasa cemas.' tanpa menambah kisah tertentu.",
+      "Opsional – Beat 5: 'Allah berfirman' terasa ceramah; bisa 'Di surat An-Nahl, Allah bilang begini.'",
+      "Opsional – Hapus '– Video Panjang' dari title (label internal)."
+    ]
+  },
+  "audio": [
+    "suara-1-mxyi82mo.wav",
+    "suara-2-mxyi9tlo.wav",
+    "suara-3-mxyiaouw.wav",
+    "suara-4-mxyibloz.wav",
+    "suara-5-mxyich5m.wav",
+    "suara-6-mxyicu2n.wav",
+    "suara-7-mxyie548.wav",
+    "suara-8-mxyiejec.wav",
+    "suara-9-mxyif9do.wav",
+    "suara-10-mxyig0vx.wav",
+    "suara-11-mxyigd2d.wav",
+    "suara-12-mxyigzt2.wav",
+    "suara-13-mxyihh5k.wav",
+    "suara-14-mxyiicbu.wav",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "audioSeconds": [
+    4.690958333333334,
+    15.530958333333333,
+    12.930958333333333,
+    16.090958333333333,
+    15.490958333333333,
+    8.170958333333333,
+    13.730958333333334,
+    11.330958333333333,
+    13.170958333333333,
+    12.530958333333333,
+    9.930958333333333,
+    14.650958333333334,
+    15.610958333333333,
+    17.050958333333334,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "voiceModel": "gemini-2.5-flash-preview-tts"
+}

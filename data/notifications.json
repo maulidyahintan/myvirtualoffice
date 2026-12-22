@@ -1,5 +1,32 @@
 [
   {
+    "id": "e6551bab-ee7c-4084-a11f-38de32086298",
+    "time": "2026-12-22T12:04:11.105Z",
+    "kind": "error",
+    "title": "Gagal mengirim ke Facebook: Asbabun Nuzul Surat Al-Kafirun untuk Anak | Berbuat Baik ke Tetangga",
+    "message": "Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+    "link": "/episode/azbanun-nuzul-surat-al-kafirun-d6e8",
+    "read": true
+  },
+  {
+    "id": "f67324e0-5140-4c3f-9682-cd3690e1abb6",
+    "time": "2026-12-21T15:42:22.124Z",
+    "kind": "error",
+    "title": "Gagal mengirim ke Facebook: Mainan Ali Keren! Mamas Harus Bilang Apa? | Masya Allah",
+    "message": "Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+    "link": "/episode/mainan-baru-ali-keren-sekali-mamas-bilan-ee49",
+    "read": true
+  },
+  {
+    "id": "6055daaa-a1d0-4ef9-8f31-7dec53d2928b",
+    "time": "2026-12-21T15:40:12.743Z",
+    "kind": "error",
+    "title": "Gagal mengirim ke Facebook: Takut Ditinggal di Sekolah? Doa Menitipkan Anak ke Allah",
+    "message": "Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+    "link": "/episode/takut-ditinggal-ibu-di-gerbang-sekolah-i-7e59",
+    "read": true
+  },
+  {
     "id": "ca8cfd0c-33d1-4fec-9919-bb0a0a6b5114",
     "time": "2026-12-20T09:39:38.895Z",
     "kind": "error",

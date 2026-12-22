@@ -1,8 +1,8 @@
 {
   "id": "journey-rezeki-pekerjaan-87oo",
-  "status": "needs_review",
+  "status": "ready",
   "created": "2026-12-21T06:27:55.752Z",
-  "updated": "2026-12-21T12:23:46.505Z",
+  "updated": "2026-12-21T15:36:52.381Z",
   "idea": {
     "theme": "rezeki & pekerjaan",
     "feeling": "udah ngirim lamaran puluhan kali, ditolak terus atau nggak ada kabar. Lama-lama aku ngerasa nggak berguna, malu ditanya 'sekarang kerja di mana?'",
@@ -64,9 +64,28 @@
       "time": "2026-12-21T12:23:46.505Z",
       "by": "video-creator",
       "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-21T15:36:05.274Z",
+      "by": "pemilik",
+      "message": "Disetujui; tayang di YouTube 2026-12-25 18:00; reels sosmed 2026-12-26 pagi; carousel 2026-12-28 21:30. Diposting manual sesuai jadwal lalu dicentang"
+    },
+    {
+      "time": "2026-12-21T15:36:19.743Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-25T11:00:00.000Z: https://www.youtube.com/shorts/Bj-3uoO6i8g"
+    },
+    {
+      "time": "2026-12-21T15:36:49.776Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-21T15:36:52.381Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
     }
   ],
-  "note": "Reel & carousel siap ditonton",
   "script": {
     "title": "Lamaran Ditolak Terus: Doa Nabi Musa di Titik Nol (QS. Al-Qashash: 24)",
     "beats": [
@@ -328,5 +347,43 @@
       "slide-08.jpg"
     ],
     "carouselZip": "carousel.zip"
+  },
+  "scheduledFor": "2026-12-25T18:00",
+  "reelSlot": {
+    "date": "2026-12-26",
+    "plan": "morning"
+  },
+  "carouselAt": "2026-12-28T21:30",
+  "posted": {
+    "youtube": {
+      "at": "2026-12-21T15:36:19.743Z",
+      "url": "https://www.youtube.com/shorts/Bj-3uoO6i8g"
+    }
+  },
+  "drive": {
+    "folderId": "1m5oKN5Qx-NHz8lyaExtsbv1JjwdgaD5F",
+    "url": "https://drive.google.com/drive/folders/1m5oKN5Qx-NHz8lyaExtsbv1JjwdgaD5F",
+    "uploadedAt": "2026-12-21T15:36:49.775Z",
+    "files": {
+      "reel.mp4": "1nPK2CF4y2d3yzChr1F9pgA-HEkM7TPjY",
+      "slide-01.jpg": "1-CgQPjKyftLOVnQfdUtNS8lADIR4eyFX",
+      "slide-02.jpg": "16sCEq37EZUnn1lk4E2rgaiFS8b2f4mVa",
+      "slide-03.jpg": "1_Dert4bTx88awg504w1G0HPZT4RmnO15",
+      "slide-04.jpg": "1FlCIpZKp-JnbJyI_MRXdjHhBK_DxjO6k",
+      "slide-05.jpg": "1ByFpB886ZXGJeHZ6_UimGhIOmBX5OCJS",
+      "slide-06.jpg": "1J92dBgrzCSJk6f7e6qCqjHtt7zdaIZ3Y",
+      "slide-07.jpg": "1yNbYvjxtljjiK1VVWz0j81m49z6r3-NZ",
+      "slide-08.jpg": "1TjtLWvoT7WyJDhm2MiEK_YZM8q2Ke3iP",
+      "caption.txt": "1wMLtlI3iIMBlk153ArTZIwnIDvyGjbTI"
+    }
+  },
+  "calendar": {
+    "events": {
+      "reel-facebook": "c2rbvkackmu31cuhhsklbovuj0",
+      "reel": "e1jhrj8hlfa79vt1fbfqbknrvc",
+      "reel-tiktok": "s7c4ob88bcmhuafbujdral5efo",
+      "carousel": "6sbnkgktijoos7vsel2gdap95k"
+    },
+    "syncedAt": "2026-12-21T15:36:52.381Z"
   }
 }

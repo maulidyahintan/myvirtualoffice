@@ -1,8 +1,8 @@
 {
   "id": "journey-berperilaku-kepada-kedua-orang-tua-aqzn",
-  "status": "needs_review",
+  "status": "ready",
   "created": "2026-12-17T10:07:10.115Z",
-  "updated": "2026-12-21T11:26:38.232Z",
+  "updated": "2026-12-21T15:35:07.583Z",
   "idea": {
     "theme": "berperilaku kepada kedua orang tua",
     "feeling": "mungkin memang ketika kita semakin dewasa, pasti ada hal yang membuat kta tidak…",
@@ -85,9 +85,28 @@
       "time": "2026-12-21T11:26:38.232Z",
       "by": "video-creator",
       "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-21T15:34:33.829Z",
+      "by": "pemilik",
+      "message": "Disetujui; tayang di YouTube 2026-12-25 05:00; reels sosmed 2026-12-25 malam; carousel 2026-12-28 12:00. Diposting manual sesuai jadwal lalu dicentang"
+    },
+    {
+      "time": "2026-12-21T15:34:50.965Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-24T22:00:00.000Z: https://www.youtube.com/shorts/c7SdqvJa_Ss"
+    },
+    {
+      "time": "2026-12-21T15:35:05.865Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (8 file)"
+    },
+    {
+      "time": "2026-12-21T15:35:07.583Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
     }
   ],
-  "note": "Reel & carousel siap ditonton",
   "script": {
     "title": "Kesal dengan Orang Tua? Bahkan \"Ah\" pun Jangan (QS. Al-Isra: 23)",
     "beats": [
@@ -324,5 +343,40 @@
       "slide-06.jpg"
     ],
     "carouselZip": "carousel.zip"
+  },
+  "scheduledFor": "2026-12-25T05:00",
+  "reelSlot": {
+    "date": "2026-12-25",
+    "plan": "evening"
+  },
+  "carouselAt": "2026-12-28T12:00",
+  "posted": {
+    "youtube": {
+      "at": "2026-12-21T15:34:50.965Z",
+      "url": "https://www.youtube.com/shorts/c7SdqvJa_Ss"
+    }
+  },
+  "drive": {
+    "folderId": "10T7Z3pPfdPqxoiBq_tt_jFf9ykMtowZZ",
+    "url": "https://drive.google.com/drive/folders/10T7Z3pPfdPqxoiBq_tt_jFf9ykMtowZZ",
+    "uploadedAt": "2026-12-21T15:35:05.863Z",
+    "files": {
+      "reel.mp4": "1ibKD6wIBjYjjhi3biVgsM-uDdzt4Ufih",
+      "slide-01.jpg": "1QoZ4PaGLjGoCYfbbWqGjLcdjcd8dfuyU",
+      "slide-02.jpg": "1iIvVfXah-O0aQtWHApuuzqaLSLAD6bhJ",
+      "slide-03.jpg": "1l6yZtmuRiWXEDNJw2XBRv3hSbL5KW4yv",
+      "slide-04.jpg": "1B1GVJXhKqxs18bLzYORHq-vTucV6n8S0",
+      "slide-05.jpg": "1VNX3gNI9VK7JArtFeFD9VhuepxotAdIx",
+      "slide-06.jpg": "1iGxSeYSV3C3P0ypVK09zJCcMskA6EENJ",
+      "caption.txt": "1U9CB8ehF2ANqLMVWJ3ldwbopERlqaspc"
+    }
+  },
+  "calendar": {
+    "events": {
+      "reel": "dbrd26e22b6if8j87k6hoe9c0o",
+      "reel-tiktok": "tou5ia6jgqlnl14nattif68r1k",
+      "carousel": "fdivfp4jkqrla4r0jra601oots"
+    },
+    "syncedAt": "2026-12-21T15:35:07.583Z"
   }
 }

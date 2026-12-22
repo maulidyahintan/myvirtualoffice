@@ -1,8 +1,8 @@
 {
   "id": "journey-kehilangan-orang-tersayang-m3vc",
-  "status": "needs_script_approval",
+  "status": "failed",
   "created": "2026-12-20T08:15:02.424Z",
-  "updated": "2026-12-21T12:16:07.956Z",
+  "updated": "2026-12-22T11:53:01.210Z",
   "idea": {
     "theme": "kehilangan orang tersayang",
     "feeling": "sejak ibu/ayah pergi, hatiku rasanya kosong. Aku tetap kerja, tetap masak, tetap senyum, tapi di dalam kayak nggak ada isinya lagi",
@@ -39,9 +39,29 @@
       "time": "2026-12-21T12:16:07.956Z",
       "by": "orchestrator",
       "message": "Batas revisi otomatis tercapai — periksa catatan reviewer"
+    },
+    {
+      "time": "2026-12-22T11:51:10.173Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui; mengisi suara AI"
+    },
+    {
+      "time": "2026-12-22T11:51:50.196Z",
+      "by": "journey-caption",
+      "message": "Caption ditulis: 9 dari 9 (kata kunci: hati kosong setelah orang tua meninggal)"
+    },
+    {
+      "time": "2026-12-22T11:51:50.199Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-22T11:53:01.210Z",
+      "by": "pengisi-suara",
+      "message": "Suara berhenti di beat 6: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±20 jam 7 menit lagi)"
     }
   ],
-  "note": "Batas revisi otomatis tercapai — periksa catatan reviewer",
+  "note": "Suara berhenti di beat 6: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±20 jam 7 menit lagi)",
   "script": {
     "title": "Hati Kosong Setelah Ditinggal Orang Tua: Ibunda Musa & Janji Berkumpul di Surga",
     "beats": [
@@ -193,5 +213,108 @@
       "Yang sudah bagus, jangan diubah: hook 9 kata yang menyebut perasaan sekaligus memberi alasan untuk terus menonton ('Al-Qur'an pernah menyebut rasa ini'), validasi 'tetap kerja, tetap masak, tetap senyum', kalimat yang layak di-screenshot 'Kosong ini bukan akhir cerita. Ini masa menunggu.', dan CTA yang lembut tanpa meminta simpan atau kirim.",
       "Opsional: penonton utamanya muslimah, dan gambarannya sangat domestik ('tetap masak'). Suara perempuan yang lembut mungkin terasa lebih dekat. Suara male tetap boleh dipakai, asalkan nadanya pelan dan hangat."
     ]
-  }
+  },
+  "captions": {
+    "instagram": {
+      "caption": "Hidup tetap jalan, tapi ada bagian hati yang ikut pergi bersama ayah atau ibu.\n\nKalau hatimu terasa kosong setelah orang tua meninggal, kamu tidak berlebihan. Kamu tetap kerja, tetap masak, tetap senyum. Tapi di dalam, rasanya nggak ada isinya lagi. Itu wajar, dan itu nyata.\n\nAl-Qur'an pernah menyebut rasa ini. Setelah melepas bayinya ke sungai atas petunjuk Allah, hati ibunda Musa menjadi kosong. Tapi Allah tidak membiarkannya sendirian. Allah yang meneguhkan hatinya (QS. Al-Qashash: 10).\n\nAllah juga punya janji. Orang beriman dan anak cucunya yang ikut beriman, akan Allah kumpulkan di surga (QS. Ath-Thur: 21). Kosong ini bukan akhir. Ini masa menunggu. Malam ini, coba bisikkan: \"Ya Allah, ikatlah hatiku, seperti Engkau mengikat hati ibunda Musa.\"\n\nSiapa yang paling kamu rindukan malam ini? 🤍",
+      "hashtags": [
+        "rinduorangtua",
+        "kehilanganorangtua",
+        "kisahnabimusa",
+        "renunganislam",
+        "muslimah"
+      ]
+    },
+    "tiktok": {
+      "caption": "Hati kosong setelah orang tua meninggal? Al-Qur'an pernah menyebut rasa ini lewat kisah ibunda Nabi Musa (QS. Al-Qashash: 10). Kamu sedang rindu siapa malam ini, ayah atau ibu?",
+      "hashtags": [
+        "rinduorangtua",
+        "kehilanganorangtua",
+        "kisahnabimusa",
+        "pengingatdiri"
+      ]
+    },
+    "youtube": {
+      "caption": "Hati kosong setelah orang tua meninggal itu nyata, dan Al-Qur'an pernah menyebut rasa ini lewat kisah ibunda Nabi Musa. Untukmu yang sedang rindu orang tua yang sudah meninggal, Allah meneguhkan hati yang kosong dan berjanji mengumpulkan keluarga yang beriman di surga.\n\nSumber: QS. Al-Qashash: 7–10 (Tafsir Ibnu Katsir), QS. Ath-Thur: 21",
+      "hashtags": [
+        "rinduorangtua",
+        "kehilanganorangtua",
+        "kisahnabimusa"
+      ],
+      "title": "Hati kosong setelah orang tua meninggal? Ini kata Al-Qur'an"
+    },
+    "facebook": {
+      "caption": "Ada yang hilang sejak ayah atau ibu pergi. Hati terasa kosong setelah orang tua meninggal, padahal hidup tetap berjalan seperti biasa. Kerja tetap, masak tetap, senyum di depan keluarga pun tetap.\n\nIbunda Nabi Musa pernah merasakan kosong yang sama. Atas petunjuk Allah, ia melepas bayinya ke sungai. Allah sendiri menggambarkan hatinya menjadi kosong, lalu Allah meneguhkan hatinya supaya tetap beriman (QS. Al-Qashash: 10).\n\nIbunda Musa bertemu anaknya lagi di dunia. Kita mungkin tidak. Tapi Allah berjanji mengumpulkan orang beriman dengan anak cucunya yang ikut beriman, di surga (QS. Ath-Thur: 21). Semoga Allah kumpulkan kita lagi dengan ayah dan ibu di surga. Aamiin 🤲",
+      "hashtags": [
+        "rinduorangtua",
+        "kehilanganorangtua",
+        "renunganislam"
+      ]
+    }
+  },
+  "carouselCaptions": {
+    "instagram": {
+      "caption": "Untukmu yang hatinya kosong setelah orang tua meninggal: 3 hal yang Allah ajarkan lewat hati ibunda Musa.\n\nRasa kosong itu bukan tanda imanmu lemah. Bahkan hati seorang ibu yang dipilih Allah pun pernah merasakannya (QS. Al-Qashash: 10). Bedanya, Allah tidak membiarkan hati itu sendirian.\n\nGeser pelan-pelan sampai slide terakhir. Ada janji pertemuan di sana, dan satu doa kecil untuk malam ini 🌙\n\nKamu sekarang lebih sering menangis, atau lebih sering diam?",
+      "hashtags": [
+        "rinduorangtua",
+        "kehilanganorangtua",
+        "kisahnabimusa",
+        "muhasabahdiri",
+        "muslimah"
+      ]
+    },
+    "facebook": {
+      "caption": "Catatan kecil untuk siapa pun yang sedang rindu orang tua yang sudah meninggal. Hati kosong setelah orang tua meninggal itu nyata. Kamu tidak berlebihan, dan kamu tidak lemah iman.\n\nSaya belajar dari kisah ibunda Nabi Musa. Setelah melepas bayinya ke sungai atas petunjuk Allah, hatinya kosong dari segala urusan dunia, kecuali Musa (Tafsir Ibnu Katsir, QS. Al-Qashash: 7–10). Allah yang mengikat hatinya, supaya ia tetap kuat.\n\nDan Allah punya janji untuk keluarga yang beriman: dikumpulkan kembali di surga (QS. Ath-Thur: 21). Ya Allah, ikatlah hati kami, dan kumpulkan kami lagi dengan orang tua kami di surga. Aamiin 🤍",
+      "hashtags": [
+        "rinduorangtua",
+        "kehilanganorangtua",
+        "pengingatdiri"
+      ]
+    },
+    "tiktok": {
+      "caption": "Geser pelan-pelan, ada janji Allah untukmu di slide keenam. Hal kecil apa yang paling bikin kamu kangen ayah atau ibu?",
+      "hashtags": [
+        "rinduorangtua",
+        "kehilanganorangtua",
+        "kisahnabimusa",
+        "renunganislam"
+      ],
+      "title": "Hati kosong setelah orang tua meninggal"
+    },
+    "threads": {
+      "caption": "Sejak orang tua meninggal, hati rasanya kosong, walau hidup tetap jalan. Ternyata Al-Qur'an pernah menyebut rasa ini: hati ibunda Musa juga menjadi kosong, lalu Allah meneguhkannya (QS. Al-Qashash: 10). Kamu, apa yang biasanya tiba-tiba bikin kamu kangen mereka?",
+      "hashtags": [
+        "rinduorangtua"
+      ]
+    },
+    "youtube": {
+      "caption": "Assalamu'alaikum, teman-teman 🤍 Kali ini slide untuk kamu yang hatinya kosong setelah orang tua meninggal. Lewat kisah ibunda Nabi Musa, kita belajar bahwa Allah tidak membiarkan hati yang kosong sendirian (QS. Al-Qashash: 10), dan Allah berjanji mengumpulkan keluarga yang beriman di surga (QS. Ath-Thur: 21). Tulis aamiin di kolom komentar kalau kamu juga sedang menitipkan rindu kepada Allah.",
+      "hashtags": [
+        "rinduorangtua",
+        "kehilanganorangtua",
+        "kisahnabimusa"
+      ]
+    }
+  },
+  "audio": [
+    "suara-1-mxyn8tdw.wav",
+    "suara-2-mxyn8z24.wav",
+    "suara-3-mxyn94t6.wav",
+    "suara-4-mxyn9ax8.wav",
+    "suara-5-mxyn9fnr.wav",
+    null,
+    null,
+    null
+  ],
+  "audioSeconds": [
+    9.2,
+    12.52,
+    12.24,
+    15.24,
+    8.04,
+    null,
+    null,
+    null
+  ],
+  "voiceModel": "gemini-3.1-flash-tts-preview"
 }

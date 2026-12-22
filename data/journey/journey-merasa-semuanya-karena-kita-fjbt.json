@@ -1,8 +1,8 @@
 {
   "id": "journey-merasa-semuanya-karena-kita-fjbt",
-  "status": "needs_review",
+  "status": "ready",
   "created": "2026-12-18T08:34:35.033Z",
-  "updated": "2026-12-21T12:04:42.437Z",
+  "updated": "2026-12-21T15:33:55.681Z",
   "idea": {
     "theme": "merasa semuanya karena kita",
     "feeling": "kadang kita suka ngerasa, semua yg terjadi karena usaha kita. kalau kita ga ada…",
@@ -150,9 +150,28 @@
       "time": "2026-12-21T12:04:42.437Z",
       "by": "video-creator",
       "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-21T15:33:03.330Z",
+      "by": "pemilik",
+      "message": "Disetujui; tayang di YouTube 2026-12-24 18:00; reels sosmed 2026-12-25 pagi; carousel 2026-12-27 21:30. Diposting manual sesuai jadwal lalu dicentang"
+    },
+    {
+      "time": "2026-12-21T15:33:22.931Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-24T11:00:00.000Z: https://www.youtube.com/shorts/DJpDZhoctMg"
+    },
+    {
+      "time": "2026-12-21T15:33:53.251Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (11 file)"
+    },
+    {
+      "time": "2026-12-21T15:33:55.681Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
     }
   ],
-  "note": "Reel & carousel siap ditonton",
   "script": {
     "title": "Kalau Bukan Aku, Semua Berantakan? Pengingat dari Pemilik Dua Kebun (QS. Al-Kahfi: 39 & 42)",
     "beats": [
@@ -424,5 +443,44 @@
       "slide-09.jpg"
     ],
     "carouselZip": "carousel.zip"
+  },
+  "scheduledFor": "2026-12-24T18:00",
+  "reelSlot": {
+    "date": "2026-12-25",
+    "plan": "morning"
+  },
+  "carouselAt": "2026-12-27T21:30",
+  "posted": {
+    "youtube": {
+      "at": "2026-12-21T15:33:22.931Z",
+      "url": "https://www.youtube.com/shorts/DJpDZhoctMg"
+    }
+  },
+  "drive": {
+    "folderId": "11o7gCdTaV1EpCUjQ_T-rrf8OYLPnNd-N",
+    "url": "https://drive.google.com/drive/folders/11o7gCdTaV1EpCUjQ_T-rrf8OYLPnNd-N",
+    "uploadedAt": "2026-12-21T15:33:53.249Z",
+    "files": {
+      "reel.mp4": "1rovQTcSb9O37J1Eyq7fFlpD-YN8tcHWF",
+      "slide-01.jpg": "1I34AeDFsDCliJGmFQRwv4_gOHUW_fXoc",
+      "slide-02.jpg": "1whnSYi2Qvti3EoqiN6bK1FwG8lWosSjJ",
+      "slide-03.jpg": "1U6f_FANhsKKMoHjK2f4KQ5kmHXcbNChz",
+      "slide-04.jpg": "1wvqtphkUzZBHtqDf01Pad9FWtOuoH6fN",
+      "slide-05.jpg": "1m7-1OB38kYrpaUUog1N00KRkpuGsmYMg",
+      "slide-06.jpg": "1PVOyG5OIaDiJu8JyFGPldwA1De7nZm3P",
+      "slide-07.jpg": "18EwRnK41j1adKW2Asl2Vk83XMdwzY3eU",
+      "slide-08.jpg": "1qomtzQCQZQn4iesd2WNpNZlJbEWTpEFW",
+      "slide-09.jpg": "18uejAxPXsQ9u1fABc2k_asnl32SfkDYJ",
+      "caption.txt": "1KgtkEqkyS9lX9VPg1BT_WxLA8fBfLTzD"
+    }
+  },
+  "calendar": {
+    "events": {
+      "reel-facebook": "22ngi7btuv3ottsfeoi37vs8b8",
+      "reel": "6gbnhnrjd4mbinlb3i0ca30h8g",
+      "reel-tiktok": "9153psauvo399ibp7capgcclhs",
+      "carousel": "vl7m1q16q46rc8kkd3nrg269eg"
+    },
+    "syncedAt": "2026-12-21T15:33:55.681Z"
   }
 }
