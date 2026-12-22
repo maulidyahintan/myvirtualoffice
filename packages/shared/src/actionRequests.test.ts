@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import {
   actionsToBuild,
+  directorNewActionsNote,
   hasEpisodeAired,
   pruneUnbuiltRequests,
   countActionSteps,
@@ -200,5 +201,37 @@ describe('pruneUnbuiltRequests', () => {
   it('keeps requests that are built, being built or decided, whatever their episodes', () => {
     const kept = (['building', 'ready', 'approved', 'rejected'] as const).map((status) => request(status, status, ['aired-1']));
     expect(pruneUnbuiltRequests(kept, isWaiting)).toEqual({ changed: [], removed: [] });
+  });
+});
+
+describe('directorNewActionsNote', () => {
+  const made = (name: string, status: ActionRequest['status'], updated: string, description = `gerakan ${name}`) => ({
+    name,
+    description,
+    characters: ['mamas', 'friend'] as ActionRequest['characters'],
+    status,
+    updated,
+  });
+
+  it('lists the approved actions newest first, with who does them and how they look', () => {
+    const note = directorNewActionsNote([
+      made('older', 'approved', '2026-12-01T00:00:00Z'),
+      made('not-yet', 'ready', '2026-12-20T00:00:00Z'),
+      made('newest', 'approved', '2026-12-22T00:00:00Z'),
+    ]);
+    expect(note).toContain('(2 aksi, terbaru di atas)');
+    expect(note.split('\n').slice(1)).toEqual(['- `newest` (mamas/friend): gerakan newest', '- `older` (mamas/friend): gerakan older']);
+    expect(note).not.toContain('not-yet');
+  });
+
+  it('keeps the note short: a limited number of actions and shortened descriptions', () => {
+    const many = Array.from({ length: 5 }, (_, i) => made(`a${i}`, 'approved', `2026-12-0${i + 1}T00:00:00Z`, 'x'.repeat(300)));
+    const lines = directorNewActionsNote(many, 2).split('\n').slice(1);
+    expect(lines).toHaveLength(2);
+    expect(lines[0]).toBe(`- \`a4\` (mamas/friend): ${'x'.repeat(160)}…`);
+  });
+
+  it('is empty when no action was made yet', () => {
+    expect(directorNewActionsNote([made('x', 'requested', NOW)])).toBe('');
   });
 });

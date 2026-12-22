@@ -61,6 +61,8 @@ import {
   scriptWordCount,
   type Speaker,
   isLiveOnFacebook,
+  directorNewActionsNote,
+  listActionRequests,
 } from '@kantor/shared';
 import { fetchSurah, BASMALAH } from './quran.ts';
 import { runAgent } from './run-agent.ts';
@@ -430,6 +432,7 @@ export async function direct(id: string) {
       prompt: [
         formatInfo(ep),
         `Naskah yang sudah disetujui:\n${JSON.stringify(ep.script, null, 2)}`,
+        directorNewActionsNote(listActionRequests()),
         // notes for the scenes left by the owner (e.g. together with a script revision)
         ep.directionFeedback ? `Catatan dari pemilik channel untuk adegan (WAJIB diikuti):\n${ep.directionFeedback}` : '',
         'Susun adegannya.',
@@ -513,9 +516,12 @@ export async function reviseDirection(id: string) {
       formatInfo(ep),
       `Naskah yang sudah disetujui (narasi TIDAK boleh diubah, sudah direkam):\n${JSON.stringify(ep.script, null, 2)}`,
       `Adegan saat ini:\n${JSON.stringify(ep.scenes, null, 2)}`,
+      directorNewActionsNote(listActionRequests()),
       `Catatan revisi dari pemilik channel (WAJIB diikuti, pertahankan bagian lain yang sudah bagus):\n${feedback}`,
       'Susun ulang adegannya.',
-    ].join('\n\n'),
+    ]
+      .filter(Boolean)
+      .join('\n\n'),
   });
   const revised = alignWithScript(ep, direction.scenes);
   updateEpisode(id, (e) => {
@@ -766,9 +772,12 @@ async function reviseSceneNow(id: string, sceneNo: number, note: string) {
         formatInfo(ep),
         `Semua adegan saat ini (untuk konteks):\n${JSON.stringify(ep.scenes!.map(({ illustration: _, ...s }) => s), null, 1)}`,
         `Revisi HANYA adegan ${sceneNo}. Narasi, speaker, dan type TIDAK boleh diubah (sudah direkam).`,
+        directorNewActionsNote(listActionRequests()),
         `Catatan pemilik channel untuk adegan ini (WAJIB diikuti, pertahankan yang sudah bagus):\n${note}`,
         'Kembalikan adegan itu saja.',
-      ].join('\n\n'),
+      ]
+        .filter(Boolean)
+        .join('\n\n'),
     });
     updateEpisode(id, (e) => {
       const before = e.scenes![i];

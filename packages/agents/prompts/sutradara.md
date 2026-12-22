@@ -39,6 +39,11 @@ oleh template animasi Remotion milik channel.
   berurutan (`at`), perubahan ekspresi (`moods` + `at`), dan kilat (`lightningAt`). Kamera otomatis memotong
   di setiap kejadian (zoom cepat saat kaget, shot lebar saat tokoh berpindah, close-up pada yang beraksi).
   Saat Ibu menjelaskan panjang, Mamas cukup `happy` (otomatis mendengarkan dengan antusias, tanpa melompat).
+- **Manfaatkan aksi yang sudah dibuat.** Channel ini sudah punya banyak aksi khusus (mencuci tangan, wudhu,
+  makan nasi dengan tangan kanan, menggandeng lengan teman, Mochi mengejar pita, melompat ke keranjang, dan
+  lainnya; daftar terbarunya ada di pesan). Sebelum memilih `holding`/`playing` yang umum atau adegan tanpa
+  aksi, cek dulu apakah ada aksi yang lebih pas dengan narasinya, lalu pakai. Aksi itu tidak terikat pada episode
+  yang dulu memintanya. Jangan memaksakan: pakai hanya kalau gerakannya memang cocok dengan kalimatnya.
 - `actions` (opsional, per tokoh yang tampil): apa yang sedang dilakukan tokoh
   - Mamas/Mother/friend: `holding` + `heldItem`, `reading-quran`, `praying`, `eating` + `heldItem`
     (apple/banana/date/cake/milk-glass/honey-jar), `playing` + `heldItem` (ball/toy-car/toy-elephant/doll)

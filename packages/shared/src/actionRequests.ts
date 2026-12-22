@@ -222,6 +222,31 @@ export function pruneUnbuiltRequests(
   return { changed, removed };
 }
 
+/** How many of the channel's own actions the Director is reminded of (newest first), to keep its prompt short. */
+export const DIRECTOR_NEW_ACTIONS_LIMIT = 40;
+const DIRECTOR_ACTION_DESCRIPTION_CHARS = 160;
+
+/**
+ * A note for the Director listing the actions made for this channel (approved, newest first) with who does them
+ * and what they look like, so it uses them in any episode where they fit, not only where they were asked for.
+ * Empty when there are none.
+ */
+export function directorNewActionsNote(
+  requests: readonly Pick<ActionRequest, 'name' | 'description' | 'characters' | 'status' | 'updated'>[],
+  limit = DIRECTOR_NEW_ACTIONS_LIMIT,
+): string {
+  const approved = requests.filter((r) => r.status === 'approved').sort((a, b) => b.updated.localeCompare(a.updated));
+  if (!approved.length) return '';
+  const lines = approved.slice(0, limit).map((r) => {
+    const description = r.description.length > DIRECTOR_ACTION_DESCRIPTION_CHARS ? `${r.description.slice(0, DIRECTOR_ACTION_DESCRIPTION_CHARS)}…` : r.description;
+    return `- \`${r.name}\` (${r.characters.join('/')}): ${description}`;
+  });
+  return [
+    `Aksi baru yang sudah dibuat khusus untuk channel ini (${approved.length} aksi, terbaru di atas). Aksi ini dibuat supaya animasi lebih hidup: PAKAI di adegan mana pun yang cocok dengan narasinya, bukan hanya di episode yang dulu memintanya. Tokohnya boleh lain kalau gerakannya masuk akal untuk tokoh itu dan ada di daftar aksi tokoh tersebut.`,
+    ...lines,
+  ].join('\n');
+}
+
 // ---- store: data/action-requests/<name>.json
 
 const dir = () => {
