@@ -1,7 +1,7 @@
 {
   "id": "anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67",
   "created": "2026-12-18T06:59:45.579Z",
-  "modified": "2026-12-21T12:17:38.202Z",
+  "modified": "2026-12-22T09:31:52.478Z",
   "status": "needs_audio",
   "idea": {
     "title": "Anak kecil tidak boleh pergi sendiri tanpa orang dewasa",
@@ -213,6 +213,71 @@
       "time": "2026-12-21T12:17:38.202Z",
       "by": "pengisi-suara",
       "message": "3 adegan diisi suara AI · berhenti: Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±19 jam 42 menit lagi) · rekam sendiri adegan 5, 6, 7, 8, 9, 10, 11, 12, 14, 15, 16"
+    },
+    {
+      "time": "2026-12-22T09:24:57.717Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-22T09:24:58.699Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 11 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-22T09:25:27.884Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 5 diisi suara AI (1/11)"
+    },
+    {
+      "time": "2026-12-22T09:25:53.301Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 6 diisi suara AI (2/11)"
+    },
+    {
+      "time": "2026-12-22T09:26:41.944Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 7 diisi suara AI (3/11)"
+    },
+    {
+      "time": "2026-12-22T09:27:27.401Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 8 diisi suara AI (4/11)"
+    },
+    {
+      "time": "2026-12-22T09:27:58.345Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 9 diisi suara AI (5/11)"
+    },
+    {
+      "time": "2026-12-22T09:28:30.831Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 10 diisi suara AI (6/11)"
+    },
+    {
+      "time": "2026-12-22T09:29:31.377Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 11 diisi suara AI (7/11)"
+    },
+    {
+      "time": "2026-12-22T09:30:21.034Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 12 diisi suara AI (8/11)"
+    },
+    {
+      "time": "2026-12-22T09:31:23.319Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 14 diisi suara AI (9/11)"
+    },
+    {
+      "time": "2026-12-22T09:31:52.300Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 15 diisi suara AI (10/11)"
+    },
+    {
+      "time": "2026-12-22T09:31:52.478Z",
+      "by": "pengisi-suara",
+      "message": "10 adegan diisi suara AI · berhenti: Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±22 jam 28 menit lagi) · rekam sendiri adegan 16"
     }
   ],
   "twin": "anak-kecil-tidak-boleh-pergi-sendiri-tan-4fdb",
@@ -858,17 +923,17 @@
     "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-2-ai-mxx8mdh3.wav",
     "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-3-ai-mxx8pmhy.wav",
     "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-4-ai-mxx8pxsg.wav",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-5-ai-mxyi0dl7.wav",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-6-ai-mxyi0x78.wav",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-7-ai-mxyi1yqb.wav",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-8-ai-mxyi2xt3.wav",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-9-ai-mxyi3lol.wav",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-10-ai-mxyi4ar1.wav",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-11-ai-mxyi5lgu.wav",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-12-ai-mxyi6nri.wav",
     "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-13-mxvqilzr.mp3",
-    null,
-    null,
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-14-ai-mxyi7zua.wav",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-15-ai-mxyi8m7d.wav",
     null
   ],
   "sceneOffsets": [
@@ -894,24 +959,34 @@
     true,
     true,
     true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
     false,
-    false,
-    false,
-    false,
-    false,
-    false,
-    false,
-    false,
-    false,
-    false,
-    false,
+    true,
+    true,
     false
   ],
   "aiVoiceModels": {
     "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-1-ai-mxvlm5tl.wav": "gemini-2.5-flash-preview-tts",
     "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-2-ai-mxx8mdh3.wav": "gemini-2.5-flash-preview-tts",
     "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-3-ai-mxx8pmhy.wav": "gemini-2.5-flash-preview-tts",
-    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-4-ai-mxx8pxsg.wav": "gemini-2.5-flash-preview-tts"
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-4-ai-mxx8pxsg.wav": "gemini-2.5-flash-preview-tts",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-5-ai-mxyi0dl7.wav": "gemini-2.5-flash-preview-tts",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-6-ai-mxyi0x78.wav": "gemini-2.5-flash-preview-tts",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-7-ai-mxyi1yqb.wav": "gemini-2.5-flash-preview-tts",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-8-ai-mxyi2xt3.wav": "gemini-2.5-flash-preview-tts",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-9-ai-mxyi3lol.wav": "gemini-2.5-flash-preview-tts",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-10-ai-mxyi4ar1.wav": "gemini-2.5-flash-preview-tts",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-11-ai-mxyi5lgu.wav": "gemini-2.5-flash-preview-tts",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-12-ai-mxyi6nri.wav": "gemini-2.5-flash-preview-tts",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-14-ai-mxyi7zua.wav": "gemini-2.5-flash-preview-tts",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-15-ai-mxyi8m7d.wav": "gemini-2.5-flash-preview-tts"
   },
   "recordingMode": "per-scene"
 }

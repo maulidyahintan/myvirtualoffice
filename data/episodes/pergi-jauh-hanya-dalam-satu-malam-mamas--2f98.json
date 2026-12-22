@@ -1,7 +1,7 @@
 {
   "id": "pergi-jauh-hanya-dalam-satu-malam-mamas--2f98",
   "created": "2026-12-17T00:26:08.540Z",
-  "modified": "2026-12-21T07:18:18.896Z",
+  "modified": "2026-12-22T09:28:14.582Z",
   "status": "needs_audio",
   "idea": {
     "title": "Pergi Jauh Hanya dalam Satu Malam? Mamas Penasaran Kisah Isra Mi'raj",
@@ -89,6 +89,66 @@
       "time": "2026-12-21T07:18:18.896Z",
       "by": "orchestrator",
       "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-22T09:26:10.865Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-22T09:26:12.022Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 14 adegan dengan suara AI gratis (adegan 12, 15 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-22T09:26:30.084Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/14)"
+    },
+    {
+      "time": "2026-12-22T09:26:41.876Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/14)"
+    },
+    {
+      "time": "2026-12-22T09:26:53.368Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/14)"
+    },
+    {
+      "time": "2026-12-22T09:27:08.631Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (4/14)"
+    },
+    {
+      "time": "2026-12-22T09:27:19.062Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 5 diisi suara AI (5/14)"
+    },
+    {
+      "time": "2026-12-22T09:27:31.279Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 6 diisi suara AI (6/14)"
+    },
+    {
+      "time": "2026-12-22T09:27:45.482Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 7 diisi suara AI (7/14)"
+    },
+    {
+      "time": "2026-12-22T09:27:57.894Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 8 diisi suara AI (8/14)"
+    },
+    {
+      "time": "2026-12-22T09:28:14.483Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 9 diisi suara AI (9/14)"
+    },
+    {
+      "time": "2026-12-22T09:28:14.582Z",
+      "by": "pengisi-suara",
+      "message": "9 adegan diisi suara AI · berhenti: Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±22 jam 32 menit lagi) · rekam sendiri adegan 10, 11, 12, 13, 14, 15, 16"
     }
   ],
   "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
@@ -765,5 +825,71 @@
       "Mamas dan Ibu"
     ],
     "thumbnailText": "Kisah Isra Mi'raj"
-  }
+  },
+  "audioPerScene": [
+    "audio/pergi-jauh-hanya-dalam-satu-malam-mamas--2f98-adegan-1-ai-mxyi1pkx.wav",
+    "audio/pergi-jauh-hanya-dalam-satu-malam-mamas--2f98-adegan-2-ai-mxyi1yo5.wav",
+    "audio/pergi-jauh-hanya-dalam-satu-malam-mamas--2f98-adegan-3-ai-mxyi27jq.wav",
+    "audio/pergi-jauh-hanya-dalam-satu-malam-mamas--2f98-adegan-4-ai-mxyi2jbj.wav",
+    "audio/pergi-jauh-hanya-dalam-satu-malam-mamas--2f98-adegan-5-ai-mxyi2rdb.wav",
+    "audio/pergi-jauh-hanya-dalam-satu-malam-mamas--2f98-adegan-6-ai-mxyi30st.wav",
+    "audio/pergi-jauh-hanya-dalam-satu-malam-mamas--2f98-adegan-7-ai-mxyi3bra.wav",
+    "audio/pergi-jauh-hanya-dalam-satu-malam-mamas--2f98-adegan-8-ai-mxyi3lbx.wav",
+    "audio/pergi-jauh-hanya-dalam-satu-malam-mamas--2f98-adegan-9-ai-mxyi3y4s.wav",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "aiVoiceModels": {
+    "audio/pergi-jauh-hanya-dalam-satu-malam-mamas--2f98-adegan-1-ai-mxyi1pkx.wav": "gemini-3.1-flash-tts-preview",
+    "audio/pergi-jauh-hanya-dalam-satu-malam-mamas--2f98-adegan-2-ai-mxyi1yo5.wav": "gemini-3.1-flash-tts-preview",
+    "audio/pergi-jauh-hanya-dalam-satu-malam-mamas--2f98-adegan-3-ai-mxyi27jq.wav": "gemini-3.1-flash-tts-preview",
+    "audio/pergi-jauh-hanya-dalam-satu-malam-mamas--2f98-adegan-4-ai-mxyi2jbj.wav": "gemini-3.1-flash-tts-preview",
+    "audio/pergi-jauh-hanya-dalam-satu-malam-mamas--2f98-adegan-5-ai-mxyi2rdb.wav": "gemini-3.1-flash-tts-preview",
+    "audio/pergi-jauh-hanya-dalam-satu-malam-mamas--2f98-adegan-6-ai-mxyi30st.wav": "gemini-3.1-flash-tts-preview",
+    "audio/pergi-jauh-hanya-dalam-satu-malam-mamas--2f98-adegan-7-ai-mxyi3bra.wav": "gemini-3.1-flash-tts-preview",
+    "audio/pergi-jauh-hanya-dalam-satu-malam-mamas--2f98-adegan-8-ai-mxyi3lbx.wav": "gemini-3.1-flash-tts-preview",
+    "audio/pergi-jauh-hanya-dalam-satu-malam-mamas--2f98-adegan-9-ai-mxyi3y4s.wav": "gemini-3.1-flash-tts-preview"
+  },
+  "recordingMode": "per-scene"
 }

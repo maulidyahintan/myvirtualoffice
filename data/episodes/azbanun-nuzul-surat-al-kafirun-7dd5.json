@@ -1,8 +1,8 @@
 {
   "id": "azbanun-nuzul-surat-al-kafirun-7dd5",
   "created": "2026-12-18T07:01:01.867Z",
-  "modified": "2026-12-20T11:09:32.312Z",
-  "status": "needs_video_approval",
+  "modified": "2026-12-21T15:40:13.311Z",
+  "status": "published",
   "idea": {
     "title": "azbanun nuzul surat al kafirun",
     "series": "asbabun-nuzul",
@@ -138,10 +138,30 @@
       "time": "2026-12-20T11:09:32.312Z",
       "by": "video-creator",
       "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-21T15:40:04.367Z",
+      "by": "pemilik",
+      "message": "Video disetujui"
+    },
+    {
+      "time": "2026-12-21T15:40:05.334Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-21T15:40:13.310Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Asbabun Nuzul Shorts\""
+    },
+    {
+      "time": "2026-12-21T15:40:13.311Z",
+      "by": "channel-manager",
+      "message": "Terupload sebagai PRIVATE — atur tayang di YouTube Studio"
     }
   ],
   "twin": "azbanun-nuzul-surat-al-kafirun-d6e8",
-  "statusNote": "Video siap ditonton & disetujui",
+  "statusNote": "Terupload sebagai PRIVATE — atur tayang di YouTube Studio",
   "script": {
     "title": "Tawaran Aneh untuk Rasulullah ﷺ | Asbabun Nuzul Surat Al-Kafirun",
     "summary": "Shorts asbabun nuzul untuk anak 4–6 tahun. Pemimpin Quraisy menawarkan Rasulullah ﷺ untuk bergantian menyembah: setahun menyembah berhala, setahun menyembah Allah. Allah menjawab dengan Surat Al-Kafirun. Mamas membaca ayat terakhirnya, lalu Ibu menjelaskan arti toleransi: kita tetap baik kepada semua teman, tetapi ibadah hanya untuk Allah. Penutup kembali ke hook: \"tawaran aneh tadi? Jawabannya tegas: tidak!\" Total ±54 kata. Catatan: kisah sebab turunnya surat ini adalah riwayat yang dinukil para ahli tafsir (Ath-Thabari, Ibnu Katsir), bukan hadits Bukhari/Muslim, jadi narasinya tidak menyebut \"hadits\" dan tidak mengarang dialog Nabi.",
@@ -508,5 +528,13 @@
       }
     ],
     "time": "2026-12-20T11:09:32.311Z"
+  },
+  "youtube": {
+    "videoId": "5UggQqpVlrI",
+    "url": "https://www.youtube.com/watch?v=5UggQqpVlrI",
+    "playlist": {
+      "name": "Asbabun Nuzul Shorts",
+      "id": "PLWBaWG4SyLFs"
+    }
   }
 }
