@@ -555,7 +555,16 @@ export default async function JourneyPostPage({ params }: { params: Promise<{ id
       </div>
       {isLong ? (
         <div className="kecil">
-          🎞️ <b>Video YouTube panjang (16:9, 3–5 menit)</b>
+          🎞️ <b>{post.compilation?.length ? `Kompilasi ${post.compilation.length} reel (16:9, suara & animasi dari reel aslinya)` : 'Video YouTube panjang (16:9, 3–5 menit)'}</b>
+          {post.compilation?.length ? (
+            <ol className="kecil" style={{ margin: '6px 0 0', paddingLeft: 20 }}>
+              {post.compilation.map((part) => (
+                <li key={part.id}>
+                  <Link href={`/journey/${part.id}`}>{part.title}</Link>
+                </li>
+              ))}
+            </ol>
+          ) : null}
           {source ? (
             <>
               {' '}

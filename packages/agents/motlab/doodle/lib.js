@@ -313,9 +313,11 @@ const HEADLINE = { size: 76, hookSize: 96, minSize: 48, lineHeight: 1.14 };
 const SUBTITLE_BAND = { top: 872, alpha: 0.42 };
 const PROGRESS = { height: 6, gapPx: 4 };
 
-/** How many step beats come before each beat (1-based for a step), so the card can say "Langkah 2 dari 4". */
-const STEP_NUMBER = BEATS.map((_, i) => BEATS.slice(0, i + 1).filter((b) => b.kind === 'step').length);
-const STEP_TOTAL = BEATS.filter((b) => b.kind === 'step').length;
+/** The beats of the same reel as beat `i`: in a compilation its own part, else the whole video. */
+const samePart = (i) => BEATS.filter((b) => (b.part?.index ?? 0) === (BEATS[i].part?.index ?? 0));
+/** Each beat's step number within its reel (1-based for a step), so the card can say "Langkah 2 dari 4". */
+const STEP_NUMBER = BEATS.map((b, i) => BEATS.slice(0, i + 1).filter((x) => x.kind === 'step' && (x.part?.index ?? 0) === (b.part?.index ?? 0)).length);
+const STEP_TOTAL = BEATS.map((_, i) => samePart(i).filter((b) => b.kind === 'step').length);
 const HADITH_SOURCE = /\bHR\b|Bukhari|Muslim|Tirmidzi|Abu Dawud|Ahmad/i;
 
 /** The small gold label of a beat's card: which part of the video this is. */
@@ -324,8 +326,10 @@ function cardLabel(beat, index) {
     case 'feeling': return 'MASALAHNYA';
     case 'story': return beat.source ? 'KISAHNYA' : 'PELAJARANNYA';
     case 'verse': return HADITH_SOURCE.test(beat.source ?? '') && !/\bQS\b/.test(beat.source ?? '') ? 'SABDA NABI ﷺ' : 'FIRMAN ALLAH';
-    case 'step': return STEP_TOTAL > 1 ? `LANGKAH ${STEP_NUMBER[index]} DARI ${STEP_TOTAL}` : 'LANGKAH KECIL';
+    case 'step': return STEP_TOTAL[index] > 1 ? `LANGKAH ${STEP_NUMBER[index]} DARI ${STEP_TOTAL[index]}` : 'LANGKAH KECIL';
     case 'cta': return 'PENUTUP';
+    // in a compilation each reel opens with its part, so the viewer knows a new one starts
+    case 'hook': return beat.part ? `BAGIAN ${beat.part.index + 1} DARI ${beat.part.total}` : '';
     default: return '';
   }
 }

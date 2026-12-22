@@ -35,6 +35,7 @@ export function nextLongVideoSource<P extends Pick<JourneyPost, 'id' | 'status' 
 }
 
 /** Whether today's long video was already started (one a day), by when the long posts were created (local dates). */
-export function longVideoMadeOn(posts: readonly Pick<JourneyPost, 'format' | 'created'>[], date: string, toLocalDate: (iso: string) => string): boolean {
-  return posts.some((p) => isLongJourney(p) && toLocalDate(p.created) === date);
+export function longVideoMadeOn(posts: readonly Pick<JourneyPost, 'format' | 'created' | 'compilation'>[], date: string, toLocalDate: (iso: string) => string): boolean {
+  // a compilation is made by hand on top of the daily long video, so it never takes the day's place
+  return posts.some((p) => isLongJourney(p) && !p.compilation?.length && toLocalDate(p.created) === date);
 }

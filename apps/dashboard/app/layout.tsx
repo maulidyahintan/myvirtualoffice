@@ -84,6 +84,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         { href: '/journey/ide', ikon: '💡', label: 'Ide Manual' },
         { href: '/journey/riset', ikon: '🔎', label: 'Riset Ide' },
         { href: '/journey/surat', ikon: '📖', label: "Surat Al-Qur'an" },
+        { href: '/journey/kompilasi', ikon: '🎞️', label: 'Kompilasi reel' },
       ],
     },
     {

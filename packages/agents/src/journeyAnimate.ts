@@ -18,6 +18,8 @@ import {
   animationScenePage,
   animationSceneSeconds,
   animationSlidePage,
+  compilationPartAt,
+  journeyScenesFile,
   JOURNEY_HANDLE,
   getJourneyPost,
   journeyFilesDir,
@@ -106,6 +108,8 @@ export interface AnimatedBeat {
   voice: number;
   total: number;
   phrases: SubtitlePhrase[];
+  /** In a compilation: which reel (0-based, of `total`) the beat comes from; null in a single post. */
+  part: { index: number; total: number; title: string } | null;
 }
 
 /** The beats as the scenes see them: kind, words, verse, voice length, scene length and timed subtitle lines. */
@@ -121,6 +125,7 @@ export function animatedBeats(post: JourneyPost, phrases: readonly SubtitlePhras
     voice: post.audioSeconds?.[i] ?? 0,
     total: totals[i],
     phrases: phrases[i] ?? [],
+    part: post.compilation ? (compilationPartAt(post.compilation, i) ?? null) : null,
   }));
 }
 
@@ -201,6 +206,22 @@ export async function renderDoodleSlides(post: JourneyPost, projectDir: string, 
     }
   }
   return files;
+}
+
+/** The file a compilation keeps reel `part`'s scenes in, beside the library its imports expect. */
+export const compilationScenesFile = (part: number) => `bagian-${part + 1}.js`;
+
+/**
+ * A compilation's scenes: every reel's own scenes.js copied next to the library, and a scenes.js that plays them one
+ * after another. The reels' scenes draw in the reel's coordinates, which the wide layout fits into its picture panel.
+ */
+export function writeCompilationScenes(post: JourneyPost, projectDir: string): void {
+  const parts = post.compilation ?? [];
+  const scenesDir = path.join(projectDir, 'scenes');
+  parts.forEach((part, i) => fs.copyFileSync(journeyScenesFile(part.id), path.join(scenesDir, compilationScenesFile(i))));
+  const imports = parts.map((_, i) => `import { SCENES as PART_${i + 1} } from './${compilationScenesFile(i)}';`);
+  const all = parts.map((_, i) => `...PART_${i + 1}`).join(', ');
+  fs.writeFileSync(path.join(scenesDir, ANIMATION_SCENES_FILE), `${imports.join('\n')}\n\nexport const SCENES = [${all}];\n`);
 }
 
 /** Write the Motlab project of a post (library, fonts, beats, pages); the scenes file is left as it is. */
@@ -296,6 +317,14 @@ export async function animateJourney(id: string, { fresh = false }: { fresh?: bo
   const beats = animatedBeats(post, await beatPhrases(post, dir));
   prepareProject(beats, projectDir, post.format ?? 'reel');
   const key = animationKey(post);
+  // a compilation draws with its reels' own scenes: nothing for the animator to write
+  if (post.compilation?.length) {
+    writeCompilationScenes(post, projectDir);
+    updateJourneyPost(id, (p) => {
+      p.animationKey = key;
+    });
+    return projectDir;
+  }
   const scenes = path.join(projectDir, 'scenes', ANIMATION_SCENES_FILE);
   if (!fresh && post.animationKey === key && fs.existsSync(scenes)) return projectDir;
   const attempt = await writeScenes(post, beats, projectDir);

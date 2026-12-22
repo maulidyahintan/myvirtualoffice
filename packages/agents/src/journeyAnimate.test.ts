@@ -13,8 +13,8 @@ fs.cpSync(path.join(repo, 'packages', 'video', 'public', 'fonts'), path.join(roo
 const runAgent = vi.fn();
 vi.mock('./run-agent.ts', () => ({ runAgent: (...args: unknown[]) => runAgent(...args) }));
 
-const { SceneError, animatedBeats, hasScenes, prepareProject, scenePage, slidePage, writeScenes, MAX_ANIMATION_ATTEMPTS, SLIDE_OUTPUT, WIDE_LAYOUT_GUIDE } = await import('./journeyAnimate.ts');
-const { animationCodeProblems, FPS, JOURNEY_BREATH_SECONDS } = await import('@kantor/shared');
+const { SceneError, animatedBeats, compilationScenesFile, hasScenes, prepareProject, scenePage, slidePage, writeCompilationScenes, writeScenes, MAX_ANIMATION_ATTEMPTS, SLIDE_OUTPUT, WIDE_LAYOUT_GUIDE } = await import('./journeyAnimate.ts');
+const { animationCodeProblems, FPS, JOURNEY_BREATH_SECONDS, journeyScenesFile } = await import('@kantor/shared');
 type JourneyPost = import('@kantor/shared').JourneyPost;
 
 afterAll(() => fs.rmSync(root, { recursive: true, force: true }));
@@ -51,6 +51,33 @@ describe('animatedBeats', () => {
     expect(hook).toMatchObject({ kind: 'hook', onScreen: 'Capek banget?', arabic: null, voice: 2, phrases: phrases[0] });
     expect(hook.total).toBeCloseTo(2 + JOURNEY_BREATH_SECONDS);
     expect(verse).toMatchObject({ kind: 'verse', arabic: 'يَا لَيْتَنِي', source: 'QS. Maryam: 23' });
+    expect(hook.part).toBeNull();
+  });
+
+  it('tells each beat of a compilation which reel it comes from', () => {
+    const compilation = { ...post, compilation: [{ id: 'r1', title: 'Satu', beatCount: 1 }, { id: 'r2', title: 'Dua', beatCount: 1 }] };
+    expect(animatedBeats(compilation, phrases).map((b) => b.part)).toEqual([
+      { index: 0, total: 2, title: 'Satu' },
+      { index: 1, total: 2, title: 'Dua' },
+    ]);
+  });
+});
+
+describe('writeCompilationScenes', () => {
+  it("copies every reel's scenes beside the library and plays them one after another", () => {
+    for (const id of ['r1', 'r2']) {
+      fs.mkdirSync(path.dirname(journeyScenesFile(id)), { recursive: true });
+      fs.writeFileSync(journeyScenesFile(id), `export const SCENES = ['${id}'];`);
+    }
+    const projectDir = path.join(root, 'kompilasi');
+    fs.mkdirSync(path.join(projectDir, 'scenes'), { recursive: true });
+
+    writeCompilationScenes({ ...post, compilation: [{ id: 'r1', title: 'Satu', beatCount: 1 }, { id: 'r2', title: 'Dua', beatCount: 1 }] }, projectDir);
+
+    expect(fs.readFileSync(path.join(projectDir, 'scenes', compilationScenesFile(1)), 'utf8')).toBe("export const SCENES = ['r2'];");
+    expect(fs.readFileSync(path.join(projectDir, 'scenes', 'scenes.js'), 'utf8')).toBe(
+      "import { SCENES as PART_1 } from './bagian-1.js';\nimport { SCENES as PART_2 } from './bagian-2.js';\n\nexport const SCENES = [...PART_1, ...PART_2];\n",
+    );
   });
 });
 

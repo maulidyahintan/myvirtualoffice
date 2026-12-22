@@ -18,6 +18,7 @@ import {
   nextCarouselTime,
   nextReelSlot,
   createJourneyIdeaPost,
+  createJourneyCompilation,
   isEditableScriptField,
   scriptChanged,
   isJourneyAutoPlatform,
@@ -47,6 +48,7 @@ import {
   JOURNEY_SHEET_STATE_FILE,
 } from '@kantor/shared';
 import { runOfficeCommand } from '@/lib/runner';
+import { orderedSelection } from '@/lib/compilationView';
 
 /** The checklist sheet: its link once made, why the last sync failed, and whether a sync is running. */
 export async function journeySheetInfo(): Promise<{ url?: string; problem?: string; busy: boolean }> {
@@ -358,4 +360,22 @@ export async function rewriteJourneyCaptions(form: FormData) {
   if (!post?.script) return;
   startForPost(post.id, 'journey-caption');
   refresh(post.id);
+}
+
+/**
+ * Join the chosen finished reels (in the order they are listed) into one long YouTube video that reuses their own
+ * voices and doodle scenes, then render it in the background; back to the picker with the reasons when it can't.
+ */
+export async function createJourneyCompilationAction(form: FormData) {
+  const ids = orderedSelection(form);
+  let id: string;
+  try {
+    id = createJourneyCompilation(ids, text(form, 'judul')).id;
+  } catch (error) {
+    const message = error instanceof Error ? error.message : String(error);
+    redirect(`/journey/kompilasi?galat=${encodeURIComponent(message)}`);
+  }
+  startForPost(id, 'journey-render');
+  refresh(id);
+  redirect(`/journey/${id}`);
 }

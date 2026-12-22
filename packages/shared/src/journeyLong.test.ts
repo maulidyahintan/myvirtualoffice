@@ -36,4 +36,9 @@ describe('longVideoMadeOn', () => {
     expect(longVideoMadeOn([post('a', { format: 'long' })], '2026-12-21', toLocal)).toBe(true);
     expect(longVideoMadeOn([post('a')], '2026-12-21', toLocal)).toBe(false);
   });
+
+  it("does not count a compilation, made by hand on top of the day's long video", () => {
+    const compilation = { ...post('k', { format: 'long' }), compilation: [{ id: 'a', title: 'A', beatCount: 3 }] };
+    expect(longVideoMadeOn([compilation], '2026-12-21', (iso) => iso.slice(0, 10))).toBe(false);
+  });
 });

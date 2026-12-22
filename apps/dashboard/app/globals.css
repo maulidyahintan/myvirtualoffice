@@ -614,3 +614,6 @@ main:has(.halaman-papan) { padding-bottom: 20px; }
 .surat-nama { flex: 1; }
 .surat-episodes { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 8px; }
 .surat-episode { display: grid; gap: 4px; padding-top: 8px; border-top: 1px dashed var(--line); font-size: 14px; }
+
+/* journey compilation picker: the chosen surah */
+.badge.aktif { background: var(--hijau-muda); color: var(--hijau-tua); }
