@@ -1,7 +1,7 @@
 {
   "id": "ups-mamas-lupa-bismillah-makannya-sudah--fe19",
   "created": "2026-12-19T00:54:12.369Z",
-  "modified": "2026-12-20T09:36:15.835Z",
+  "modified": "2026-12-22T13:20:19.439Z",
   "status": "scheduled",
   "idea": {
     "title": "Ups! Mamas Lupa Bismillah, Makannya Sudah Separuh!",
@@ -163,6 +163,11 @@
       "time": "2026-12-20T09:36:15.835Z",
       "by": "channel-manager",
       "message": "Gagal mengirim ke Facebook: Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+    },
+    {
+      "time": "2026-12-22T13:20:19.439Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"eating-rice-right-hand\" sudah tersedia untuk adegan 4; klik \"Pakai di adegan\" di halaman Aksi Baru"
     }
   ],
   "statusNote": "Terjadwal tayang 2026-12-22T11:30:00.000Z",

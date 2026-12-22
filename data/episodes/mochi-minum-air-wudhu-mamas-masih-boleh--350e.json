@@ -1,7 +1,7 @@
 {
   "id": "mochi-minum-air-wudhu-mamas-masih-boleh--350e",
   "created": "2026-12-19T00:54:12.369Z",
-  "modified": "2026-12-20T09:39:38.894Z",
+  "modified": "2026-12-22T21:33:56.142Z",
   "status": "scheduled",
   "idea": {
     "title": "Mochi Minum Air Wudhu Mamas! Masih Boleh Dipakai?",
@@ -172,6 +172,11 @@
       "time": "2026-12-20T09:39:38.894Z",
       "by": "channel-manager",
       "message": "Gagal mengirim ke Facebook: Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+    },
+    {
+      "time": "2026-12-22T21:33:56.142Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"petting-cat\" sudah tersedia untuk adegan 3; klik \"Pakai di adegan\" di halaman Aksi Baru"
     }
   ],
   "statusNote": "Terjadwal tayang 2026-12-23T11:30:00.000Z",

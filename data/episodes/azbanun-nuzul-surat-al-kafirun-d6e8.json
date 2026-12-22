@@ -1,8 +1,8 @@
 {
   "id": "azbanun-nuzul-surat-al-kafirun-d6e8",
   "created": "2026-12-18T07:00:53.125Z",
-  "modified": "2026-12-22T12:04:11.105Z",
-  "status": "scheduled",
+  "modified": "2026-12-22T21:51:56.473Z",
+  "status": "rendering",
   "idea": {
     "title": "azbanun nuzul surat al kafirun",
     "series": "asbabun-nuzul",
@@ -333,10 +333,155 @@
       "time": "2026-12-22T12:04:11.105Z",
       "by": "channel-manager",
       "message": "Gagal mengirim ke Facebook: Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+    },
+    {
+      "time": "2026-12-22T13:14:30.094Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"sitting-in-basket-with-ribbon\" sudah tersedia untuk adegan 4; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-22T13:51:59.487Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"chasing-own-ribbon\" sudah tersedia untuk adegan 7; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-22T21:20:11.652Z",
+      "by": "pemilik",
+      "message": "Edit ulang video: pasang aksi-aksi baru"
+    },
+    {
+      "time": "2026-12-22T21:20:17.452Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 4: Pakai aksi baru \"sitting-in-basket-with-ribbon\" di adegan ini: Keranjang anyaman"
+    },
+    {
+      "time": "2026-12-22T21:20:21.012Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-22T21:20:21.844Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 4"
+    },
+    {
+      "time": "2026-12-22T21:21:38.325Z",
+      "by": "video-creator",
+      "message": "Pratinjau adegan 4 siap. Kalau sudah cocok, render ulang video lengkap."
+    },
+    {
+      "time": "2026-12-22T21:21:39.623Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 7: Pakai aksi baru \"chasing-own-ribbon\" di adegan ini: Mochi berputar-putar pelan d"
+    },
+    {
+      "time": "2026-12-22T21:21:44.902Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-22T21:21:45.766Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 7"
+    },
+    {
+      "time": "2026-12-22T21:22:36.513Z",
+      "by": "video-creator",
+      "message": "Pratinjau adegan 7 siap. Kalau sudah cocok, render ulang video lengkap."
+    },
+    {
+      "time": "2026-12-22T21:23:15.985Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"holding-friends-arm\" sudah tersedia untuk adegan 3; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-22T21:24:00.989Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"jumping-into-laundry-basket\" sudah tersedia untuk adegan 15; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-22T21:25:28.326Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 3: Pakai aksi baru \"holding-friends-arm\" di adegan ini: Ali memegang lengan Mamas d"
+    },
+    {
+      "time": "2026-12-22T21:25:36.688Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-22T21:25:37.224Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 3"
+    },
+    {
+      "time": "2026-12-22T21:26:37.429Z",
+      "by": "video-creator",
+      "message": "Pratinjau adegan 3 siap. Kalau sudah cocok, render ulang video lengkap."
+    },
+    {
+      "time": "2026-12-22T21:26:38.488Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 15: Pakai aksi baru \"jumping-into-laundry-basket\" di adegan ini: Mochi berpita merah"
+    },
+    {
+      "time": "2026-12-22T21:26:44.209Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-22T21:26:44.745Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 15"
+    },
+    {
+      "time": "2026-12-22T21:28:48.646Z",
+      "by": "video-creator",
+      "message": "Pratinjau adegan 15 siap. Kalau sudah cocok, render ulang video lengkap."
+    },
+    {
+      "time": "2026-12-22T21:28:53.446Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"pointing-over-fence\" sudah tersedia untuk adegan 2; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-22T21:29:39.403Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 2: Pakai aksi baru \"pointing-over-fence\" di adegan ini: Mamas berdiri di dekat paga"
+    },
+    {
+      "time": "2026-12-22T21:29:47.336Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-22T21:29:47.891Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 2"
+    },
+    {
+      "time": "2026-12-22T21:31:08.015Z",
+      "by": "video-creator",
+      "message": "Pratinjau adegan 2 siap. Kalau sudah cocok, render ulang video lengkap."
+    },
+    {
+      "time": "2026-12-22T21:31:11.149Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-22T21:51:13.547Z",
+      "by": "render",
+      "message": "Remotion keluar dengan kode 1"
+    },
+    {
+      "time": "2026-12-22T21:51:30.777Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
     }
   ],
   "twin": "azbanun-nuzul-surat-al-kafirun-7dd5",
-  "statusNote": "Terjadwal tayang 2026-12-23T09:00:00.000Z",
+  "statusNote": "Render dengan rekaman suara",
   "script": {
     "title": "Untukmu Agamamu, Untukku Agamaku | Asbabun Nuzul Surat Al-Kafirun",
     "summary": "Mochi melompati pagar ke rumah Tante Lina, tetangga Mamas yang beragama Kristen. Ali melarang Mamas mendekat karena beda agama. Mamas jadi bingung, padahal Tante Lina selalu baik. Ibu menceritakan sebab turunnya surat Al-Kafirun menurut para ulama tafsir. Para pemuka Quraisy meminta ibadah dilakukan bergantian, lalu Allah menurunkan surat ini sebagai jawaban yang tegas. Mamas belajar bahwa ibadah hanya untuk Allah dan tidak boleh dicampur. Surat ini juga tidak menyuruh kita memusuhi tetangga. Kepada tetangga yang berbeda agama, kita tetap berbuat baik: membalas senyum, menolong, dan berbagi. Rasa penasaran tentang hadiah balasan untuk Tante Lina terjawab di akhir cerita, dan Ali pun meminta maaf.",
@@ -525,10 +670,14 @@
         "friend"
       ],
       "expression": "happy",
+      "props": [
+        "ball"
+      ],
       "actions": [
         {
           "character": "mamas",
-          "action": "kicking-ball"
+          "action": "kicking-ball",
+          "at": "bermain bola"
         },
         {
           "character": "friend",
@@ -541,16 +690,16 @@
           "at": "Mamas kaget"
         },
         {
+          "character": "mamas",
+          "action": "pointing-over-fence",
+          "at": "Mochi masuk ke rumah sebelah"
+        },
+        {
           "character": "friend",
           "action": "approaching",
           "at": "Sudah lama"
         }
       ],
-      "requestedAction": {
-        "name": "pointing-over-fence",
-        "character": "mamas",
-        "description": "Mamas berdiri di dekat pagar, menunjuk cemas ke arah rumah sebelah sambil berjinjit melihat ke balik pagar."
-      },
       "moods": [
         {
           "character": "mamas",
@@ -583,24 +732,20 @@
       "actions": [
         {
           "character": "friend",
-          "action": "approaching"
-        },
-        {
-          "character": "mamas",
-          "action": "scratching-head",
-          "at": "Nanti kita"
+          "action": "holding-friends-arm",
+          "at": "Mas, jangan ke sana"
         }
       ],
-      "requestedAction": {
-        "name": "holding-friends-arm",
-        "character": "friend",
-        "description": "Ali memegang lengan Mamas dengan kedua tangan, menahannya pelan supaya tidak berjalan ke pagar, badannya sedikit condong ke belakang dengan ragu."
-      },
       "moods": [
         {
           "character": "mamas",
           "expression": "sad",
           "at": "Jangan dekat-dekat"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Nanti kita"
         }
       ]
     },
@@ -619,16 +764,15 @@
       "actions": [
         {
           "character": "mochi",
-          "action": "approaching",
-          "at": "Ada Mochi"
+          "action": "sitting-in-basket-with-ribbon",
+          "at": "menyodorkan keranjang"
         }
       ],
-      "requestedAction": {
-        "name": "sitting-in-basket-with-ribbon",
-        "character": "mochi",
-        "description": "Keranjang anyaman muncul dari balik pagar tanpa menampilkan orang; Mochi berpita merah di leher duduk tegak di dalamnya dengan dada membusung seperti raja kecil, ekornya bergoyang pelan."
-      },
       "moods": [
+        {
+          "character": "mochi",
+          "expression": "calm"
+        },
         {
           "character": "mamas",
           "expression": "happy",
@@ -727,10 +871,11 @@
         "mochi"
       ],
       "expression": "happy",
+      "voiceTone": "hangat lalu geli melihat Mochi",
       "actions": [
         {
           "character": "mochi",
-          "action": "playing",
+          "action": "chasing-own-ribbon",
           "at": "lihat Mochi"
         },
         {
@@ -739,12 +884,21 @@
           "at": "Ibu ceritakan"
         }
       ],
-      "requestedAction": {
-        "name": "chasing-own-ribbon",
-        "character": "mochi",
-        "description": "Mochi berputar-putar pelan di karpet mengejar ujung pita merah di lehernya sendiri, lalu berhenti pusing dan duduk."
-      },
       "moods": [
+        {
+          "character": "mochi",
+          "expression": "calm"
+        },
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "lihat Mochi"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Hihi"
+        },
         {
           "character": "mamas",
           "expression": "thinking",
@@ -985,16 +1139,15 @@
         },
         {
           "character": "mochi",
-          "action": "chasing-leaf-over-fence",
+          "action": "jumping-into-laundry-basket",
           "at": "Eh, Mochi"
         }
       ],
-      "requestedAction": {
-        "name": "jumping-into-laundry-basket",
-        "character": "mochi",
-        "description": "Mochi berpita merah melompat ringan ke dalam keranjang jemuran di dekat pagar, lalu meringkuk nyaman di antara kaus kaki warna-warni, hanya kepala dan ekornya yang menyembul."
-      },
       "moods": [
+        {
+          "character": "mochi",
+          "expression": "calm"
+        },
         {
           "character": "friend",
           "expression": "sad",
@@ -1004,6 +1157,16 @@
           "character": "friend",
           "expression": "happy",
           "at": "Kita sama-sama belajar"
+        },
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Eh, Mochi"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Semua tertawa"
         }
       ]
     },
@@ -1685,13 +1848,22 @@
     "time": "2026-12-22T09:43:29.644Z"
   },
   "selectedSchedule": "2026-12-23T09:00:00.000Z",
-  "youtube": {
-    "videoId": "9rvftDVoStQ",
-    "url": "https://www.youtube.com/watch?v=9rvftDVoStQ",
-    "publishTime": "2026-12-23T09:00:00.000Z",
-    "playlist": {
-      "name": "Asbabun Nuzul",
-      "id": "PLD-usmJsNuYc"
+  "youtubeHistory": [
+    {
+      "videoId": "9rvftDVoStQ",
+      "url": "https://www.youtube.com/watch?v=9rvftDVoStQ",
+      "publishTime": "2026-12-23T09:00:00.000Z",
+      "playlist": {
+        "name": "Asbabun Nuzul",
+        "id": "PLD-usmJsNuYc"
+      }
     }
+  ],
+  "scenePreviews": {
+    "1": "azbanun-nuzul-surat-al-kafirun-d6e8-adegan-2.mp4",
+    "2": "azbanun-nuzul-surat-al-kafirun-d6e8-adegan-3.mp4",
+    "3": "azbanun-nuzul-surat-al-kafirun-d6e8-adegan-4.mp4",
+    "6": "azbanun-nuzul-surat-al-kafirun-d6e8-adegan-7.mp4",
+    "14": "azbanun-nuzul-surat-al-kafirun-d6e8-adegan-15.mp4"
   }
 }

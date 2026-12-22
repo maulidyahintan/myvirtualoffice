@@ -1,0 +1,17 @@
+{
+  "name": "slipping-paper-under-door",
+  "description": "Ali memegang payung, membungkuk di depan pintu rumah lalu menyelipkan benda kertas kecil terlipat ke celah bawah pintu, kemudian berdiri dan berlari kecil pulang.",
+  "characters": [
+    "friend"
+  ],
+  "scenes": [
+    {
+      "episodeId": "badan-mamas-panas-tidak-bisa-main-hujan--b949",
+      "scene": 2
+    }
+  ],
+  "status": "building",
+  "created": "2026-12-22T21:53:16.190Z",
+  "updated": "2026-12-22T21:54:33.606Z",
+  "note": "Pembuat aksi sedang menulis gerakannya…"
+}

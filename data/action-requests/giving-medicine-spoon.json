@@ -1,0 +1,16 @@
+{
+  "name": "giving-medicine-spoon",
+  "description": "Ibu duduk di tepi kasur, menuang sirup obat ke sendok kecil lalu menyodorkannya pelan ke depan mulut Mamas.",
+  "characters": [
+    "mother"
+  ],
+  "scenes": [
+    {
+      "episodeId": "badan-mamas-panas-tidak-bisa-main-hujan--b949",
+      "scene": 9
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-22T21:53:16.190Z",
+  "updated": "2026-12-22T21:53:16.190Z"
+}

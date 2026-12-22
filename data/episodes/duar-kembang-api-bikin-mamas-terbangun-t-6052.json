@@ -1,8 +1,8 @@
 {
   "id": "duar-kembang-api-bikin-mamas-terbangun-t-6052",
   "created": "2026-12-18T06:14:07.728Z",
-  "modified": "2026-12-18T06:59:23.255Z",
-  "status": "needs_script_approval",
+  "modified": "2026-12-22T21:53:40.362Z",
+  "status": "needs_audio",
   "idea": {
     "title": "Duar! Kembang Api Bikin Mamas Terbangun Tengah Malam! Ibu Ajak Ingat Malam Itu untuk Istirahat",
     "series": "kisah-sebelum-tidur",
@@ -88,9 +88,49 @@
       "time": "2026-12-18T06:59:23.255Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-22T21:52:35.104Z",
+      "by": "pemilik",
+      "message": "Adegan 9 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-22T21:52:43.100Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-22T21:52:49.586Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-22T21:53:07.304Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-22T21:53:39.676Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-22T21:53:40.354Z",
+      "by": "sutradara",
+      "message": "Kartu doa (teks Arab) dipasang otomatis di adegan 11"
+    },
+    {
+      "time": "2026-12-22T21:53:40.358Z",
+      "by": "sutradara",
+      "message": "Adegan 15 butuh aksi baru \"stretching-and-rubbing-toe\" (Mochi keluar dari bawah ujung selimut, meregangkan badan panjang sekali dengan kaki depan terjulur dan ekor mengibas-ngibas, lalu menggesek-gesekkan kepalanya pelan ke jempol kaki Mamas yang menyembul dari selimut, kemudian meringkuk tidur di kaki Mamas.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-22T21:53:40.362Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
     }
   ],
-  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
   "script": {
     "title": "Duar! Suara Apa Tengah Malam? Mamas Belajar Malam untuk Istirahat",
     "summary": "Tengah malam, suara DUAR membangunkan Mamas, dan Mochi tidak ada di kasurnya. Saat suara itu datang lagi, Mamas bersembunyi di bawah selimut sampai bantalnya jatuh. Ia merasakan sesuatu yang hangat dan berbulu di dekat kakinya, tapi terlalu takut untuk melihat. Ibu mengajaknya melihat dari jendela. Ternyata suara itu kembang api tahun baru yang jauh dan kecil di langit. Dada Mamas masih berdebar, dan ia ingin menyalakan semua lampu lalu bermain sampai pagi. Ibu mengingatkan bahwa Allah menjadikan malam untuk istirahat (QS An-Naba 9–10). Mamas membaca ayatnya, lalu membaca doa sebelum tidur (HR. Bukhari no. 6324). Ibu berpesan: kalau nanti ada suara petir atau motor lewat, ingatlah Allah selalu menjaga kita. Mamas pun tenang. Di akhir cerita terungkap bahwa Mochi juga takut dan bersembunyi di ujung selimut. Mochi meregangkan badan, menggesek-gesekkan kepalanya ke jempol kaki Mamas, lalu tidur meringkuk.",
@@ -146,7 +186,7 @@
       {
         "type": "question",
         "speaker": "narrator",
-        "narration": "Adik-adik, apa yang bisa Mamas lakukan? Supaya hatinya tenang dan bisa tidur lagi? Coba pikirkan dulu, ya.",
+        "narration": "Adik-adik, apa yang bisa Mamas lakukan? Supaya hatinya tenang dan bisa tidur lagi?",
         "visualDirection": "bedroom-night: Mamas dan Ibu duduk diam di kasur, suasana tenang, ada jeda untuk penonton berpikir."
       },
       {
@@ -229,5 +269,565 @@
       "Anjuran berbaring miring ke kanan di scene 12 dan 13 tidak diberi dalil di naskah. Ini sunnah yang masyhur (hadits al-Bara' bin 'Azib, HR. Bukhari dan Muslim). Karena tidak diklaim sebagai dalil, aman. Tetap konfirmasi bahwa ini tidak perlu dicantumkan di evidences.",
       "Konteks malam tahun baru dan kembang api di scene 7: pastikan pemilik channel nyaman dengan penyebutan netral ini. Waktu tayangnya juga perlu dipertimbangkan (menjelang 31 Desember)."
     ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "DUAR! DUAR! Mamas terlonjak bangun di tengah malam.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas"
+      ],
+      "expression": "surprised",
+      "screenText": "DUAR!",
+      "voiceTone": "bercerita tegang tapi lembut, tidak mengagetkan",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "sleeping-in-bed"
+        },
+        {
+          "character": "mamas",
+          "action": "startled",
+          "at": "Mamas terlonjak"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "calm"
+        },
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Mamas terlonjak"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ibu! Ibu! Suara apa itu? Mamas takut! Eh, Mochi juga tidak ada di kasur. Mochi ke mana, ya?",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas"
+      ],
+      "expression": "surprised",
+      "props": [
+        "pillow"
+      ],
+      "voiceTone": "ketakutan dan sedikit gemetar",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Mochi ke mana"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Eh, Mochi"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Ibu di sini, Mas. Ibu peluk, ya. Coba tarik napas pelan-pelan. Hirup... buang... Adik-adik juga ikut, yuk. Hirup... buang...",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "Tarik napas pelan",
+      "voiceTone": "lembut menenangkan, pelan",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mother",
+          "action": "approaching"
+        },
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Ibu peluk"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mamas",
+          "expression": "calm",
+          "at": "Hirup"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "DUAR! Suaranya datang lagi. Mamas langsung bersembunyi di bawah selimut. Telinganya ditutup rapat-rapat. Bantal Mamas sampai jatuh ke lantai. Bluk! Suaranya tetap terdengar. Di bawah selimut gelap dan panas. Ada yang hangat dan berbulu di dekat kaki. Tapi Mamas terlalu takut untuk melihat. Mamas malah makin gemetar.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "surprised",
+      "voiceTone": "bercerita tegang dan sedikit misterius",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "startled"
+        },
+        {
+          "character": "mamas",
+          "action": "hiding-under-blanket",
+          "at": "bersembunyi di bawah selimut"
+        },
+        {
+          "character": "mother",
+          "action": "startled",
+          "at": "DUAR"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm",
+          "at": "Telinganya"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Ada yang hangat"
+        },
+        {
+          "character": "mamas",
+          "expression": "sad",
+          "at": "makin gemetar"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Mas, bersembunyi tidak membuat takutnya hilang. Yuk, kita lihat dari jendela. Kita cari tahu suara apa itu.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "voiceTone": "lembut dan mengajak",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hiding-under-blanket"
+        },
+        {
+          "character": "mamas",
+          "action": "climbing-off-bed-carefully",
+          "at": "Yuk, kita lihat"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Yuk, kita lihat"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Wah! Ada bunga cahaya di langit! Merah, hijau, kuning! Kok tidak seram, ya? Malah cantik! Itu kembang api, ya, Bu? Kenapa dinyalakan malam-malam?",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "surprised",
+      "screenText": "Kembang api!",
+      "voiceTone": "takjub dan kagum",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "pointing-at-sky",
+          "at": "Wah"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "night-sky",
+          "at": "Ada bunga cahaya",
+          "until": "Kok tidak seram"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Malah cantik"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Kenapa dinyalakan"
+        },
+        {
+          "character": "mother",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Malam ini malam pergantian tahun, Mas. Banyak orang menyalakan kembang api. Suaranya keras, tapi letaknya jauh sekali. Kembang api itu tidak akan masuk ke kamar kita. Lihat, dari sini kembang apinya kecil sekali. Sebesar kancing baju Mamas.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "Jauh sekali",
+      "cutaways": [
+        {
+          "background": "night-sky",
+          "at": "Lihat, dari sini",
+          "until": "Sebesar kancing"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        },
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Sebesar kancing"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Tapi dada Mamas masih dug-dug-dug, Bu. Mamas tidak bisa tidur lagi. Boleh Mamas nyalakan semua lampu, lalu main mobil-mobilan sampai pagi?",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "thinking",
+      "props": [
+        "toy-box"
+      ],
+      "voiceTone": "masih sedikit gelisah, lalu berharap",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "toy-car",
+          "at": "Boleh Mamas"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "main mobil-mobilan"
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "speaker": "narrator",
+      "narration": "Adik-adik, apa yang bisa Mamas lakukan? Supaya hatinya tenang dan bisa tidur lagi?",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "thinking",
+      "screenText": "Apa yang bisa Mamas lakukan?",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Hihi, kalau main sampai pagi, besok Mamas lemas. Nanti mengantuk waktu main bola sama Ali. Mas, Allah sudah menjadikan malam untuk kita beristirahat. Ayatnya ada di surat An-Naba. Mamas sudah hafal, kan? Coba baca, ya.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "happy",
+      "screenText": "Malam untuk istirahat",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders",
+          "at": "Mas, Allah"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Mamas sudah hafal"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Wa ja'alnā naumakum subātā. Wa ja'alnal laila libāsā.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "QS An-Naba: 9–10",
+      "voiceTone": "tenang dan khusyuk",
+      "prayer": {
+        "arabic": "وَجَعَلْنَا نَوْمَكُمْ سُبَاتًا ۝ وَجَعَلْنَا اللَّيْلَ لِبَاسًا",
+        "latin": "Wa ja'alnā naumakum subātā. Wa ja'alnal laila libāsā.",
+        "meaning": "Dan Kami menjadikan tidurmu untuk istirahat, dan Kami menjadikan malam sebagai pakaian. (QS An-Naba' 78:9–10)"
+      }
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Pintar! Artinya, Allah menjadikan tidur kita untuk istirahat, dan malam sebagai pakaian. Malam menyelimuti kita seperti selimut hangat. Biarpun di luar ramai, kita tetap istirahat. Sekarang berbaring miring ke kanan, lalu baca doa tidur. Yuk, adik-adik juga ikut Mamas, ya!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "Malam seperti selimut",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "lying-on-right-side",
+          "at": "Sekarang berbaring"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        },
+        {
+          "character": "mother",
+          "expression": "happy",
+          "at": "Pintar"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Bismika Allāhumma amūtu wa aḥyā.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "Doa sebelum tidur",
+      "prayer": {
+        "arabic": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+        "latin": "Bismika Allāhumma amūtu wa aḥyā.",
+        "meaning": "Dengan nama-Mu ya Allah, aku mati (tidur) dan aku hidup (bangun). (HR. Bukhari no. 6324)"
+      },
+      "voiceTone": "pelan dan khusyuk",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "lying-on-right-side"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya, dengan nama-Mu ya Allah, aku tidur dan aku bangun. Kita serahkan tidur kita kepada Allah. Allah yang menjaga kita sampai pagi. Nanti mungkin ada suara petir atau motor lewat. Mamas tinggal ingat: Allah selalu menjaga kita.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "Allah selalu menjaga",
+      "voiceTone": "lembut menenangkan",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "lying-on-right-side"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Nanti mungkin"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Mamas tinggal ingat"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "DUAR! Kembang api terdengar lagi. Tapi kali ini Mamas tidak kaget. Tiba-tiba, selimut di dekat kaki Mamas bergerak-gerak. Mamas mengangkat selimutnya, dan muncullah Mochi! Ternyata dari tadi Mochi bersembunyi di situ. Rupanya Mochi juga takut kembang api! Mochi meregangkan badan panjang sekali, ekornya mengibas-ngibas. Lalu Mochi menggesek-gesekkan kepalanya ke jempol kaki Mamas. Hihi, geli! Mochi pun meringkuk lagi di kaki Mamas.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "voiceTone": "hangat dan sedikit geli",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "lying-on-right-side"
+        },
+        {
+          "character": "mochi",
+          "action": "hiding-behind-pillow"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "muncullah Mochi"
+        },
+        {
+          "character": "mochi",
+          "action": "grooming-tail",
+          "at": "Mochi meregangkan badan"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping",
+          "at": "Mochi pun meringkuk"
+        }
+      ],
+      "requestedAction": {
+        "name": "stretching-and-rubbing-toe",
+        "character": "mochi",
+        "description": "Mochi keluar dari bawah ujung selimut, meregangkan badan panjang sekali dengan kaki depan terjulur dan ekor mengibas-ngibas, lalu menggesek-gesekkan kepalanya pelan ke jempol kaki Mamas yang menyembul dari selimut, kemudian meringkuk tidur di kaki Mamas."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Tiba-tiba"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "muncullah Mochi"
+        },
+        {
+          "character": "mochi",
+          "expression": "surprised",
+          "at": "Rupanya Mochi"
+        },
+        {
+          "character": "mochi",
+          "expression": "happy",
+          "at": "Hihi, geli"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Adik-adik, kalau ada suara keras di malam hari, jangan takut, ya. Panggil Ibu atau Ayah, tarik napas pelan-pelan. Ingat, malam itu untuk istirahat. Baca doa, lalu tidur lagi dengan tenang. Selamat tidur, adik-adik. Wassalamu'alaikum!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Malam untuk istirahat",
+      "voiceTone": "lembut, pelan seperti pengantar tidur",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "falling-asleep"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "blackout": {
+        "at": "Selamat tidur"
+      }
+    }
+  ],
+  "metadata": {
+    "title": "Doa Sebelum Tidur | Mamas Takut Suara Kembang Api Tengah Malam",
+    "description": "Cerita islami anak tentang doa sebelum tidur: Mamas terbangun karena suara DUAR di tengah malam, lalu belajar tenang dan tidur lagi.\n\nTengah malam, suara keras membangunkan Mamas. Mochi juga tidak ada di kasurnya! Mamas bersembunyi di bawah selimut, tapi takutnya tidak hilang. Ibu lalu mengajak Mamas melihat dari jendela. Ternyata itu kembang api malam tahun baru. Letaknya jauh dan kelihatan kecil sekali. Ibu mengingatkan bahwa Allah menjadikan malam untuk beristirahat. Mamas pun membaca ayat dan doa sebelum tidur. Di akhir cerita, ada kejutan kecil dari Mochi.\n\nPelajaran hari ini:\n• Kalau takut, panggil Ibu atau Ayah, lalu tarik napas pelan-pelan.\n• Cari tahu sumber suaranya, jangan hanya bersembunyi.\n• Malam untuk istirahat. Baca doa sebelum tidur, karena Allah selalu menjaga kita.\n\nDalil:\n• \"Dan Kami menjadikan tidurmu untuk istirahat, dan Kami menjadikan malam sebagai pakaian.\" (QS An-Naba' 78:9–10)\n• Doa sebelum tidur: Bismika Allāhumma amūtu wa aḥyā, \"Dengan nama-Mu ya Allah, aku mati (tidur) dan aku hidup (bangun).\" (HR. Bukhari no. 6324, dari Hudzaifah radhiyallahu 'anhu)\n\nAyah dan Bunda, yuk temani si kecil menonton sebelum tidur. Ajak ia ikut membaca doanya bersama Mamas. Video ini juga cocok untuk anak yang takut suara petir atau kembang api. Tonton juga kisah sebelum tidur lainnya bersama Mamas, Ibu, dan Mochi.\n\n#CeritaIslamiAnak #DoaSebelumTidur #KisahSebelumTidur",
+    "tags": [
+      "doa sebelum tidur",
+      "doa sebelum tidur untuk anak",
+      "cerita islami anak",
+      "kisah sebelum tidur anak",
+      "dongeng islami sebelum tidur",
+      "anak takut suara keras malam",
+      "anak takut kembang api",
+      "surat an naba ayat 9-10",
+      "bismika allahumma amutu wa ahya",
+      "adab tidur anak muslim",
+      "kartun islami anak",
+      "cerita anak muslim",
+      "mamas dan ibu",
+      "belajar doa harian anak"
+    ],
+    "thumbnailText": "Duar! Suara Apa?"
   }
 }
