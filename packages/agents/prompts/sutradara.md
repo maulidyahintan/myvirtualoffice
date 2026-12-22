@@ -313,6 +313,10 @@ oleh template animasi Remotion milik channel.
   lantai sebelah kanannya, melompat kecil ke belakang karena kaget, badan sedikit mundur, lalu menunjuk ke arah Mochi;
   Mochi dan gayungnya IKUT TERGAMBAR, jadi JANGAN tambahkan "mochi" di characters, expression "surprised"). Cocok di
   ablution saat Mamas hendak berwudhu dan mendapati Mochi sedang minum dari gayungnya.
+- Mamas saja: `petting-cat` (berjongkok di samping Mochi di sebelah kanannya sambil tertawa kecil, lalu mengelus
+  punggung Mochi pelan-pelan dengan satu tangan berulang kali, Mochi memejam keenakan; pecinya bertitik-titik basah
+  terkena percikan bersin Mochi; Mochi IKUT TERGAMBAR, jadi JANGAN tambahkan "mochi" di characters, expression
+  "happy"). Cocok di yard, garden atau living-room sesudah Mochi bersin, untuk cerita sayang binatang dan tidak marah.
 - Mamas saja: `waving-shovel-at-waves` (berdiri tegak gagah menghadap laut dengan satu kepalan di pinggang,
   mengacungkan sekop plastik kecil ke arah ombak lalu mengayun-ayunkannya seperti mengusir, tapi lututnya sedikit
   gemetar; sekopnya IKUT TERGAMBAR, expression "surprised" atau "thinking"). Cocok di ocean saat Mamas berlagak berani

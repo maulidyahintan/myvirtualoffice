@@ -237,6 +237,9 @@ export const SCENE_PROPS = [
  * on the table; the table, plate and spoon are drawn with him).
  * Friend only: holding-friends-arm (stands at Mamas's left and gently holds Mamas's arm, stretched back towards him,
  * with both hands, keeping him from walking off to the fence, leaning back a little and swaying, unsure).
+ * Mamas only: petting-cat (squats down beside Mochi at his right, giggling softly, and slowly strokes its back with one
+ * hand again and again while Mochi shuts its eyes, content; his cap is speckled with droplets from Mochi's sneeze;
+ * Mochi is drawn with him).
  */
 export const ACTIONS = [
   'holding',
@@ -325,6 +328,7 @@ export const ACTIONS = [
   'chasing-own-ribbon',
   'jumping-into-laundry-basket',
   'holding-friends-arm',
+  'petting-cat',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;

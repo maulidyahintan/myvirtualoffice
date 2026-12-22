@@ -100,6 +100,8 @@ import { CHECK_FLIP_END, checkedChildArms, handFlip } from './checkingHands';
 import { ChocolateHand } from './ChocolateHand';
 import { ROLLED_SLEEVE_PX, bodyShift, bodyTransform as catStartleTransform, pointingAtCatArms, surprisedLook } from './pointingAtCat';
 import { CatAtDipper } from './CatAtDipper';
+import { petCrouchPx, petLook, pettingArms } from './pettingCat';
+import { DampCap, PettedCat } from './PettedCat';
 import { HELD_TO_HOLDER_TRANSFORM, heldArmPose, holdLean, holdLook, holdingArms } from './holdingFriendsArm';
 
 /** The usual short sleeve of the shirt over the upper arm (rig px). */
@@ -465,6 +467,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return diggingArms(r.actionFrames ?? SPOON_ON_SOIL);
     case 'eating-rice-right-hand':
       return eatingRiceArms(r.actionFrames ?? f);
+    case 'petting-cat':
+      return pettingArms(r.actionFrames ?? f);
     // Mother checks his hands: both arms follow her hand up (the action is hers, passed on to the child)
     case 'checking-child-hands':
       return checkedChildArms(r.actionFrames ?? CHECK_FLIP_END);
@@ -786,6 +790,16 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     gazeX = look.gazeX;
     gazeDown = look.gazeY;
   }
+  // petting Mochi: squatting beside it, giggling softly, the eyes on the cat
+  const petFrames = r.action === 'petting-cat' ? (r.actionFrames ?? f) : null;
+  if (petFrames !== null) {
+    const look = petLook(petFrames, f);
+    bodyTransform = `translate(0 ${petCrouchPx(petFrames)})`;
+    miring += look.headTiltDeg;
+    turun += look.headDropPx;
+    gazeX = look.gazeX;
+    gazeDown = look.gazeY;
+  }
   const stampPx = stamping ? stampLiftPx(sulkFrames) : 0;
   const puff = stamping ? stampPuff(sulkFrames) : null;
   const shoulderDrop = (sulk?.shoulderDropPx ?? 0) - (annoyed ? annoyedShoulderRaisePx(sulkFrames) : 0) - (dipperFrames === null ? 0 : shoulderRaisePx(dipperFrames)) - (yawnFrames === null ? 0 : yawnShoulderLiftPx(yawnFrames)) + (relief?.shoulderDropPx ?? 0);
@@ -813,6 +827,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   if (fallingAsleep) faceExpression = FALLING_ASLEEP_FACE;
   if (tidy?.satisfied) faceExpression = 'happy';
   if (washing && washing.proud > PROUD_SMILE_FROM) faceExpression = 'happy';
+  if (petFrames !== null) faceExpression = 'happy';
   let faceMouth = yawnFrames === null ? r.mulut : yawnMouth(r.mulut, yawnFrames);
   // eating: the mouth opens round for the spoon, then chews softly (while talking it follows the words)
   if (riceFrames !== null && !bicara) faceMouth = eatingMouth(riceFrames);
@@ -896,7 +911,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
 
       {/* kaki & sandal */}
       {wudhu ? <BareLegs k={k} id={id} footLiftPx={wudhu.footLiftPx} /> : null}
-      {sitting || wudhu || swingFrames !== null || tidyFrames !== null || digFrames !== null ? null :[0, 1].map((i) => (
+      {sitting || wudhu || swingFrames !== null || tidyFrames !== null || digFrames !== null || petFrames !== null ? null :[0, 1].map((i) => (
         <g key={i} transform={`translate(0 ${-i * stampPx}) rotate(${(i ? -1 : 1) * (langkah + kneeDeg) + i * kickLegDeg + legTilt}${103 + i * 34} 316)`}>
           <rect x={90 + i * 34} y={312} width={26} height={60} rx={11} fill={`url(#celana-${id})`} />
           {/* sepatu putih */}
@@ -967,6 +982,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
           <path d="M92 95 Q112 90 136 94" stroke="#6A564C" strokeWidth={3} fill="none" strokeLinecap="round" opacity={0.7} />
         </g>
         {headwear === 'knit-cap' ? <><KnitCap k={k} id={id} /><CapShading dark={k.peciGelap} /></> : <ShortHair k={k} />}
+        {petFrames !== null && headwear === 'knit-cap' ? <DampCap f={f} damp={k.peciGelap} /> : null}
         <g transform="translate(120 132)">
           <Face
             frame={f}
@@ -1006,6 +1022,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {tidyFrames === null ? null : <ToyBoxBack elapsed={tidyFrames} />}
       {digFrames === null ? null : <TidyingLegs k={k} elapsed={squatFrames(digFrames)} />}
       {digFrames === null ? null : <SoilPot f={f} elapsed={digFrames} />}
+      {petFrames === null ? null : <TidyingLegs k={k} elapsed={squatFrames(petFrames)} />}
       {holdFrames !== null && r.armHoldFrames !== undefined ? <HeldFriendArm elapsed={holdFrames} leanDeg={holdLeanDeg} clipId={`panel-${id}`} /> : null}
       {backArmInFront ? tangan(false) : null}
       {tangan(true)}
@@ -1044,6 +1061,14 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       <g>
         {body}
         <CatAtDipper f={f} elapsed={catFrames} />
+      </g>
+    );
+  }
+  if (petFrames !== null) {
+    return (
+      <g>
+        <PettedCat f={f} elapsed={petFrames} />
+        {body}
       </g>
     );
   }
