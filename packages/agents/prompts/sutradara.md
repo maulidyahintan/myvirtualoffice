@@ -74,6 +74,9 @@ oleh template animasi Remotion milik channel.
     kecil sampai kering; sertakan Mamas di adegan; cocok setelah berwudu, cuci muka, kehujanan, atau habis menangis)
   - Mother: `holding-shoulders` (Ibu berjongkok setinggi Mamas dan memegang kedua bahunya dengan lembut sambil
     berbicara pelan; sertakan Mamas di adegan; cocok saat Ibu menasihati, menenangkan, atau menyemangati Mamas)
+  - Mother: `checking-child-hands` (Ibu berjongkok setinggi Mamas, mengangkat kedua tangan Mamas dengan lembut lalu
+    membalik telapaknya untuk melihat jari-jari yang belepotan cokelat; sertakan Mamas di adegan; cocok saat Ibu
+    tahu Mamas diam-diam makan cokelat/kue, atau sebelum mengajak cuci tangan)
   - Mamas/Mother/friend: `opening-door` (membuka pintu masuk rumah; HANYA di house-front — pintunya
     terbuka dan cahaya dari dalam rumah terlihat; cocok saat pulang sambil mengucap salam, atau Ibu
     membukakan pintu untuk anak/tamu)
