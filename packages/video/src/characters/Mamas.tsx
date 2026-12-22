@@ -82,6 +82,8 @@ import { catchArms, catchLook } from './catchingCake';
 import { CakeBox, CaughtCake, ReliefPuff } from './CakeCatch';
 import { brushingMotion } from './brushingTeeth';
 import { BrushingSink, MouthFoam, RinseCup, Toothbrush } from './BrushingSink';
+import { washingHandsMotion } from './washingHands';
+import { WashingHand, WashingSink } from './WashingSink';
 
 /** Without a known start the cake has already been caught and the sigh of relief is over. */
 const CAKE_CAUGHT = Number.POSITIVE_INFINITY;
@@ -107,6 +109,8 @@ const SPOON_ON_SOIL = Number.POSITIVE_INFINITY;
 
 /** Without a known start the hands are already clasped after the shake. */
 const HANDS_CLASPED = Number.POSITIVE_INFINITY;
+/** Showing the washed hands, the face breaks into a proud smile once the hands are more than halfway up. */
+const PROUD_SMILE_FROM = 0.5;
 
 // Mamas: anak laki-laki ±4 tahun. Peci rajut biru, baju koko putih
 // berkerah abu-abu, kancing kayu, panel bawah abu-abu bermotif, saku di dada.
@@ -417,6 +421,10 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       const { kiri, kanan } = brushingMotion(r.actionFrames ?? f);
       return { kiri, kanan };
     }
+    case 'washing-hands': {
+      const { kiri, kanan } = washingHandsMotion(r.actionFrames ?? f, r.lihatX);
+      return { kiri, kanan };
+    }
     case 'putting-toys-in-box':
       return tidyingArms(r.actionFrames ?? TOYS_PUT_AWAY);
     case 'climbing-off-bed-carefully':
@@ -672,6 +680,15 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     miring += brushing.headTiltDeg;
     turun -= brushing.headLiftPx;
   }
+  // washing the hands: the head bows over the sink, then lifts proudly to show the clean hands
+  const washFrames = r.action === 'washing-hands' ? (r.actionFrames ?? f) : null;
+  const washing = washFrames === null ? null : washingHandsMotion(washFrames, r.lihatX);
+  if (washing) {
+    miring += washing.headTiltDeg;
+    turun += washing.headDuckPx;
+    gazeX = washing.gazeX;
+    gazeDown = washing.gazeY;
+  }
   // putting the toys away: squatting low, the eyes on the busy hand, then standing up with a satisfied nod
   const tidyFrames = r.action === 'putting-toys-in-box' ? (r.actionFrames ?? TOYS_PUT_AWAY) : null;
   const tidy = tidyFrames === null ? null : tidyLook(tidyFrames);
@@ -722,7 +739,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   const shakingPillow = r.action === 'shaking-pillow';
   // on the swing the child sits on the seat holding the ropes, the legs swinging with it
   const swingFrames = r.action === 'swinging' ? (r.actionFrames ?? f) : null;
-  const backArmInFront = Boolean(r.carriedCat || wudhu || shakingBlanket || shakingPillow || cross || peek || brushing);
+  const backArmInFront = Boolean(r.carriedCat || wudhu || shakingBlanket || shakingPillow || cross || peek || brushing || washing);
   const backArmBehindBody = expression === 'thinking' && !backArmInFront;
   const asleepFrames = r.actionFrames ?? ASLEEP;
   let eyesShut = licked || sleeping ? 1 : r.tutup;
@@ -738,6 +755,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   let faceExpression = licked ? 'happy' : expression;
   if (fallingAsleep) faceExpression = FALLING_ASLEEP_FACE;
   if (tidy?.satisfied) faceExpression = 'happy';
+  if (washing && washing.proud > PROUD_SMILE_FROM) faceExpression = 'happy';
   const alisNaik = bicara ? Math.max(0, noiseS(f / 10, r.seed + 7)) : 0;
   const rambutAyun = Math.sin(f / 14) * 1.5;
   const langkah = r.jalan !== null ? Math.sin(r.jalan) * 20 : 0;
@@ -745,7 +763,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     <PointingFinger armAngleDeg={pose.kanan.bahu + pose.kanan.siku} mirrored skin={k.kulit} outline={k.garis} />
   ) : heldItemArt(r);
   const frontHandHeld = shoo ? <SandShovel angleDeg={pose.kanan.bahu + pose.kanan.siku} /> : frontHandArt;
-  const backHandArt = brushing ? <RinseCup /> : undefined;
+  const backHandArt = brushing ? <RinseCup /> : washingHandArt(r);
   // hands Mother checks turn over slowly, showing the chocolate on the fingers
   const checkedHand = r.action === 'checking-child-hands' ? <ChocolateHand flip={handFlip(r.actionFrames ?? CHECK_FLIP_END)} skin={k.kulit} outline={k.garis} /> : undefined;
 
@@ -852,6 +870,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {craving ? <CravingTreat item={r.heldItem ?? 'chocolate-cake'} f={f} /> : null}
       {blocksCollapsing ? <BlockTower elapsed={r.actionFrames ?? 0} /> : null}
       {catchFrames === null ? null : <CakeBox elapsed={catchFrames} />}
+      {washFrames === null ? null : <WashingSink elapsed={washFrames} f={f} />}
 
       {/* lengan (saat menggendong Mochi digambar sesudah Mochi) */}
       {backArmBehindBody || backArmInFront ? null : tangan(false)}
@@ -1006,7 +1025,12 @@ export function heldItemArt(r: RigProps): React.ReactNode {
   if (r.action === 'digging-pot-with-spoon') return <Spoon />;
   if (r.action === 'writing-schedule') return <Crayon color={crayonColor(r.actionFrames ?? r.f)} />;
   if (r.action === 'brushing-teeth') return <Toothbrush elapsed={r.actionFrames ?? r.f} />;
-  return null;
+  return washingHandArt(r);
+}
+
+/** Soap lather or clean sparkles on each hand while washing the hands (nothing for other actions). */
+function washingHandArt(r: RigProps): React.ReactNode {
+  return r.action === 'washing-hands' ? <WashingHand elapsed={r.actionFrames ?? r.f} /> : null;
 }
 
 const SHIRT_OUTLINE = 'M66 214 Q68 205 92 200 L148 200 Q172 205 174 214 L178 322 Q120 330 62 322 Z';
