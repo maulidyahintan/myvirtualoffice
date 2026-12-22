@@ -1,6 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import {
   actionsToBuild,
+  hasEpisodeAired,
+  pruneUnbuiltRequests,
   countActionSteps,
   episodeActionNeeds,
   episodesWithActionRequests,
@@ -151,5 +153,52 @@ describe('episodeActionNeeds', () => {
     const later = request('later', 'requested', [['ep-c', 1]], '2026-11-20T00:00:00.000Z');
     const earlier = request('earlier', 'requested', [['ep-b', 2], ['ep-a', 1]], '2026-11-01T00:00:00.000Z');
     expect(episodesWithActionRequests([later, earlier])).toEqual(['ep-b', 'ep-a', 'ep-c']);
+  });
+});
+
+describe('hasEpisodeAired', () => {
+  const now = Date.parse('2026-12-23T10:00:00Z');
+  const youtube = (publishTime: string) => ({ videoId: 'v', url: 'u', publishTime });
+
+  it('counts a published episode and a scheduled one whose air time passed', () => {
+    expect(hasEpisodeAired({ status: 'published' }, now)).toBe(true);
+    expect(hasEpisodeAired({ status: 'scheduled', youtube: youtube('2026-12-23T09:00:00Z') }, now)).toBe(true);
+  });
+
+  it('does not count one still waiting to air or being edited', () => {
+    expect(hasEpisodeAired({ status: 'scheduled', youtube: youtube('2026-12-24T09:00:00Z') }, now)).toBe(false);
+    expect(hasEpisodeAired({ status: 'needs_video_approval' }, now)).toBe(false);
+  });
+});
+
+describe('pruneUnbuiltRequests', () => {
+  const request = (name: string, status: ActionRequest['status'], episodes: string[]): ActionRequest => ({
+    name,
+    description: name,
+    characters: ['mamas'],
+    scenes: episodes.map((episodeId) => ({ episodeId, scene: 1 })),
+    status,
+    created: NOW,
+    updated: NOW,
+  });
+  const isWaiting = (id: string) => id.startsWith('waiting');
+
+  it('removes unbuilt requests only aired episodes asked for and trims shared ones', () => {
+    const result = pruneUnbuiltRequests(
+      [
+        request('only-aired', 'requested', ['aired-1']),
+        request('failed-aired', 'failed', ['aired-1', 'aired-2']),
+        request('shared', 'requested', ['aired-1', 'waiting-1']),
+        request('still-needed', 'requested', ['waiting-1']),
+      ],
+      isWaiting,
+    );
+    expect(result.removed).toEqual(['only-aired', 'failed-aired']);
+    expect(result.changed.map((r) => [r.name, r.scenes.map((s) => s.episodeId)])).toEqual([['shared', ['waiting-1']]]);
+  });
+
+  it('keeps requests that are built, being built or decided, whatever their episodes', () => {
+    const kept = (['building', 'ready', 'approved', 'rejected'] as const).map((status) => request(status, status, ['aired-1']));
+    expect(pruneUnbuiltRequests(kept, isWaiting)).toEqual({ changed: [], removed: [] });
   });
 });

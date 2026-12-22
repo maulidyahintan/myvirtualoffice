@@ -1,15 +1,21 @@
 import { describe, expect, it } from 'vitest';
-import { actionStepSummary, orderEpisodeCards } from './actionNeedsView';
+import { actionStepSummary, openActionNeeds, orderEpisodeCards } from './actionNeedsView';
 
 describe('orderEpisodeCards', () => {
-  it('puts episodes with open actions first, nearest air time on top and unknown times last', () => {
+  it('puts the newest episode on top', () => {
     const cards = [
-      { id: 'done-soon', airTime: '2026-12-23T09:00', open: 0 },
-      { id: 'open-later', airTime: '2026-12-30T09:00', open: 2 },
-      { id: 'open-unscheduled', open: 1 },
-      { id: 'open-soon', airTime: '2026-12-24T09:00', open: 1 },
+      { id: 'old', created: '2026-12-01T00:00:00Z' },
+      { id: 'newest', created: '2026-12-22T00:00:00Z' },
+      { id: 'middle', created: '2026-12-10T00:00:00Z' },
     ];
-    expect(orderEpisodeCards(cards).map((c) => c.id)).toEqual(['open-soon', 'open-later', 'open-unscheduled', 'done-soon']);
+    expect(orderEpisodeCards(cards).map((c) => c.id)).toEqual(['newest', 'middle', 'old']);
+  });
+});
+
+describe('openActionNeeds', () => {
+  it('keeps only the actions that still need work', () => {
+    const needs = [{ step: 'build' as const }, { step: 'done' as const }, { step: 'review' as const }, { step: 'apply' as const }];
+    expect(openActionNeeds(needs).map((n) => n.step)).toEqual(['build', 'review', 'apply']);
   });
 });
 

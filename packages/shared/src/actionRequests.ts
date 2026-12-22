@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { ACTIONS } from './constants.ts';
 import { paths } from './store.ts';
-import type { Character, Scene } from './types.ts';
+import type { Character, Episode, Scene } from './types.ts';
 
 export const ACTION_REQUEST_STATUSES = ['requested', 'building', 'ready', 'approved', 'rejected', 'failed'] as const;
 export type ActionRequestStatus = (typeof ACTION_REQUEST_STATUSES)[number];
@@ -190,6 +190,38 @@ export function actionsToBuild(requests: readonly ActionRequest[], episodeId: st
     .map((r) => r.name);
 }
 
+/**
+ * Whether an episode already aired: marked published, or scheduled with its air time passed. Its video can no
+ * longer change, so the actions it asked for no longer help it.
+ */
+export function hasEpisodeAired(ep: Pick<Episode, 'status' | 'youtube'>, now: number): boolean {
+  if (ep.status === 'published') return true;
+  const publishTime = ep.youtube?.publishTime;
+  return ep.status === 'scheduled' && Boolean(publishTime) && new Date(publishTime!).getTime() <= now;
+}
+
+/** Requests not built yet, which can be dropped without losing anything the builder made. */
+const isUnbuilt = (request: Pick<ActionRequest, 'status'>) => request.status === 'requested' || request.status === 'failed';
+
+/**
+ * Unbuilt requests cleaned of episodes that no longer wait to air (aired or deleted): the ones still needed by
+ * another episode keep only those, the rest are removed. Built, approved or running requests stay as they are.
+ */
+export function pruneUnbuiltRequests(
+  requests: readonly ActionRequest[],
+  isEpisodeWaiting: (episodeId: string) => boolean,
+): { changed: ActionRequest[]; removed: string[] } {
+  const changed: ActionRequest[] = [];
+  const removed: string[] = [];
+  for (const request of requests) {
+    if (!isUnbuilt(request)) continue;
+    const scenes = request.scenes.filter((ref) => isEpisodeWaiting(ref.episodeId));
+    if (!scenes.length) removed.push(request.name);
+    else if (scenes.length < request.scenes.length) changed.push({ ...request, scenes });
+  }
+  return { changed, removed };
+}
+
 // ---- store: data/action-requests/<name>.json
 
 const dir = () => {
@@ -227,4 +259,17 @@ export function updateActionRequest(name: string, change: Partial<Omit<ActionReq
   const next = { ...current, ...change, updated: new Date().toISOString() };
   saveActionRequest(next);
   return next;
+}
+
+/** Delete a request's file (an unbuilt request no episode needs any more). */
+export function deleteActionRequest(name: string) {
+  fs.rmSync(path.join(dir(), `${path.basename(name)}.json`), { force: true });
+}
+
+/** Drop the unbuilt requests of episodes that aired or were deleted, so only work still needed is listed. */
+export function pruneActionRequestsOfAiredEpisodes(isEpisodeWaiting: (episodeId: string) => boolean): { changed: string[]; removed: string[] } {
+  const { changed, removed } = pruneUnbuiltRequests(listActionRequests(), isEpisodeWaiting);
+  for (const request of changed) saveActionRequest(request);
+  for (const name of removed) deleteActionRequest(name);
+  return { changed: changed.map((r) => r.name), removed };
 }
