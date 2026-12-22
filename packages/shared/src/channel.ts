@@ -7,6 +7,7 @@ import {
   DEFAULT_CHARACTER_LOOKS,
   DEFAULT_CHARACTER_PROFILES,
   DEFAULT_FACE_STYLE,
+  EXTRA_ADULTS,
   SPEAKERS,
 } from './constants.ts';
 import type { Action, AppConfig, Background, Character, CharacterLooks, CharacterProfile, Episode, FaceStyle, Evidence, RecordingMode, Scene, Speaker, VisualStyle } from './types.ts';
@@ -35,6 +36,9 @@ export function characterLooks(cfg: AppConfig): Required<{ [K in keyof Character
     mother: { ...DEFAULT_CHARACTER_LOOKS.mother, ...own.mother },
     mochi: { ...DEFAULT_CHARACTER_LOOKS.mochi, ...own.mochi },
     friend: { ...DEFAULT_CHARACTER_LOOKS.friend, ...own.friend },
+    man: { ...DEFAULT_CHARACTER_LOOKS.man, ...own.man },
+    woman: { ...DEFAULT_CHARACTER_LOOKS.woman, ...own.woman },
+    teacher: { ...DEFAULT_CHARACTER_LOOKS.teacher, ...own.teacher },
   };
 }
 
@@ -336,8 +340,18 @@ export const MOCHI_ONLY_ACTIONS: readonly Action[] = (Object.keys(ACTION_PERFORM
 /** Actions only the children can do (school bag, hugging their knees, carrying the cat). */
 export const CHILD_ONLY_ACTIONS: readonly Action[] = (Object.keys(ACTION_PERFORMERS) as Action[]).filter((a) => ACTION_PERFORMERS[a] === CHILDREN);
 
+/**
+ * The simple things the extra grown-ups (neighbours, sellers, the teacher) are drawn doing: walking up, holding
+ * something (fruit for sale, a book), a fright, waving, reading the Qur'an and raising hands in du'a.
+ */
+export const EXTRA_ADULT_ACTIONS: readonly Action[] = ['approaching', 'holding', 'startled', 'waving-goodbye', 'reading-quran', 'praying'];
+
+/** Whether a character is one of the extra grown-ups (not the family). */
+export const isExtraAdult = (character: string): boolean => (EXTRA_ADULTS as readonly string[]).includes(character);
+
 /** Whether a character can perform this scene action. */
 export function canPerform(character: Character, action: Action): boolean {
+  if (isExtraAdult(character)) return EXTRA_ADULT_ACTIONS.includes(action);
   const performers = ACTION_PERFORMERS[action];
   return performers ? performers.includes(character) : character !== 'mochi';
 }

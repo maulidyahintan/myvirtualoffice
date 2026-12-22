@@ -39,7 +39,9 @@ export const Face: React.FC<{
   listening?: boolean;
   /** sulking: brows drawn down at the middle and a small, firm frown */
   pout?: boolean;
-}> = ({ expression, gaya, kulit, tutup, mulut, bicara, lihatX, lihatY, alisNaik, starEyes = false, lickLips = 0, frame = 0, listening = false, pout = false }) => {
+  /** small lashes at the outer corners of the eyes (off for a grown man) */
+  lashes?: boolean;
+}> = ({ expression, gaya, kulit, tutup, mulut, bicara, lihatX, lihatY, alisNaik, starEyes = false, lickLips = 0, frame = 0, listening = false, pout = false, lashes = true }) => {
   const uid = useId().replace(/:/g, '');
   const faceless = useFaceless();
   const anak = gaya === 'anak';
@@ -111,7 +113,7 @@ export const Face: React.FC<{
       return (
         <g key={x}>
           <path d={`M${x - sx * 0.9} ${mataY + 2} Q${x} ${mataY + sy * 0.55} ${x + sx * 0.9} ${mataY + 2}`} stroke={garisMata} strokeWidth={anak ? 4.5 : 4} fill="none" strokeLinecap="round" />
-          {bulu}
+          {lashes ? bulu : null}
         </g>
       );
     }
@@ -158,7 +160,7 @@ export const Face: React.FC<{
           fill="none"
           strokeLinecap="round"
         />
-        {bulu}
+        {lashes ? bulu : null}
       </g>
     );
   };

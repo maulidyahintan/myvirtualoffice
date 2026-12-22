@@ -42,7 +42,12 @@ export const CHAT_AGENTS = ['manajer', 'riset', 'penulis', 'reviewer', 'sutradar
 /** Content type: story (script + characters) or memorization (Quranic recitation). */
 export const CONTENT_TYPES = ['story', 'memorization', 'compilation'] as const;
 
-export const CHARACTERS = ['mamas', 'mother', 'mochi', 'friend'] as const;
+export const CHARACTERS = ['mamas', 'mother', 'mochi', 'friend', 'man', 'woman', 'teacher'] as const;
+/**
+ * Other grown-ups for extra roles and the people around the family: a man and a woman (neighbours, sellers, a
+ * friend's parents) and a teacher at school. They do the simple things only (see EXTRA_ADULT_ACTIONS).
+ */
+export const EXTRA_ADULTS = ['man', 'woman', 'teacher'] as const;
 
 /**
  * How characters' faces are drawn: 'faceless' (no eyes, nose or mouth, only rosy cheeks; feelings show through
@@ -398,7 +403,7 @@ export function pitchFilter(semitones: number): string | undefined {
 }
 
 /** Voice per speaker in per-scene recording. Can be changed in Settings page. */
-export const SPEAKERS = ['narrator', 'mother', 'mamas', 'mochi', 'friend'] as const;
+export const SPEAKERS = ['narrator', 'mother', 'mamas', 'mochi', 'friend', 'man', 'woman', 'teacher'] as const;
 export const DEFAULT_CHARACTER_VOICE: Record<(typeof SPEAKERS)[number], { pitch: number; tempo: number; note: string }> = {
   narrator: { pitch: 0, tempo: 1, note: 'suara asli' },
   // Small pitch shifts only: too much shift sounds like robot/chipmunk
@@ -406,6 +411,9 @@ export const DEFAULT_CHARACTER_VOICE: Record<(typeof SPEAKERS)[number], { pitch:
   mamas: { pitch: 2.5, tempo: 1, note: 'lebih muda & ceria, tetap natural' },
   mochi: { pitch: 4, tempo: 1, note: 'kecil & menggemaskan' },
   friend: { pitch: 3.5, tempo: 1, note: 'anak-anak, sedikit beda dari Mamas' },
+  man: { pitch: -2.5, tempo: 0.96, note: 'bapak-bapak, berat & ramah' },
+  woman: { pitch: -0.5, tempo: 0.98, note: 'ibu-ibu, ramah' },
+  teacher: { pitch: 0, tempo: 0.96, note: 'guru, jelas & sabar' },
 };
 export const CHARACTER_PITCH_LIMITS = { min: -6, max: 9 };
 /** Memorization video recitation voice: higher like children & slower for easy following. */
@@ -460,7 +468,16 @@ export const NO_DRAFT_STATUSES: EpisodeStatus[] = ['uploading', 'scheduled', 'pu
 export const FPS = 30;
 
 /** Indonesian display labels for code-level enum values (the UI stays Indonesian). */
-export const SPEAKER_LABEL: Record<(typeof SPEAKERS)[number], string> = { narrator: 'Narator', mother: 'Ibu', mamas: 'Mamas', mochi: 'Mochi', friend: 'Ali' };
+export const SPEAKER_LABEL: Record<(typeof SPEAKERS)[number], string> = {
+  narrator: 'Narator',
+  mother: 'Ibu',
+  mamas: 'Mamas',
+  mochi: 'Mochi',
+  friend: 'Ali',
+  man: 'Pak Hasan',
+  woman: 'Bu Aminah',
+  teacher: 'Bu Guru',
+};
 export const SCENE_TYPE_LABEL: Record<(typeof SCENE_TYPES)[number], string> = { story: 'cerita', prayer: 'doa', question: 'pertanyaan' };
 export const EXPRESSION_LABEL: Record<(typeof EXPRESSIONS)[number], string> = {
   happy: 'senang',
@@ -519,6 +536,21 @@ export const DEFAULT_CHARACTER_PROFILES: Record<(typeof SPEAKERS)[number], { nam
     description:
       'Teman sebaya Mamas di sekolah dan tetangga, anak laki-laki 5 tahun. Rambut hitam pendek, kaos hijau bergaris, celana biru. Ramah, aktif, suka bermain bola; kadang berbeda pendapat dengan Mamas, lalu mereka belajar saling mengalah.',
   },
+  man: {
+    name: 'Pak Hasan',
+    description:
+      'Bapak dewasa untuk peran tambahan: tetangga, pedagang buah/sayur, penjual di warung, satpam sekolah, atau ayah teman. Peci hitam, kemeja batik cokelat, celana abu-abu, janggut tipis. Ramah dan suka menyapa anak-anak. Anak-anak memanggilnya "Pak".',
+  },
+  woman: {
+    name: 'Bu Aminah',
+    description:
+      'Ibu dewasa untuk peran tambahan: tetangga, pedagang kue/sayur, penjual di pasar, atau ibu teman. Kerudung toska, tunik krem, rok cokelat. Hangat dan suka memuji anak yang sopan. Anak-anak memanggilnya "Bu".',
+  },
+  teacher: {
+    name: 'Bu Guru',
+    description:
+      'Guru Mamas dan Ali di sekolah atau TPA. Kerudung biru muda, seragam guru khaki, berkacamata, sering memeluk buku. Sabar, jelas, dan suka bertanya kepada murid. Murid memanggilnya "Bu Guru".',
+  },
   narrator: { name: 'Narator', description: 'Suara hangat yang bercerita sebelum tidur.' },
 };
 
@@ -528,6 +560,9 @@ export const DEFAULT_CHARACTER_LOOKS = {
   mother: { skin: '#F7CFB4', hijab: '#F3A9C2', dress: '#24305E' },
   mochi: { fur: '#F0A04B', belly: '#FCE3C4' },
   friend: { skin: '#E3AD87', hair: '#2A1E1A', shirt: '#3FA27A', pants: '#3E5A8C' },
+  man: { skin: '#D9A07C', cap: '#2B2B30', shirt: '#9A5B34', pants: '#5E6470' },
+  woman: { skin: '#F2C4A2', hijab: '#3FA7A0', shirt: '#EFE3C8', skirt: '#7A5440' },
+  teacher: { skin: '#F4C9AC', hijab: '#8EC3E6', shirt: '#B8A47A', skirt: '#4A3C33' },
 } as const;
 
 /** Indonesian labels of the editable color parts, for the Settings form. */
@@ -538,6 +573,7 @@ export const CHARACTER_LOOK_LABEL: Record<string, string> = {
   pants: 'Celana',
   hijab: 'Kerudung',
   dress: 'Abaya / gamis',
+  skirt: 'Rok',
   fur: 'Bulu',
   hair: 'Rambut',
   belly: 'Perut',
@@ -612,4 +648,7 @@ export const AI_VOICES: Record<(typeof SPEAKERS)[number], AiVoiceSound & { style
   },
   mochi: { voice: 'Puck', style: `Ucapkan dengan lucu dan riang, ${CHILD_PACE}` },
   friend: { voice: 'Sadachbia', style: `Ucapkan dengan riang seperti anak laki-laki berumur lima tahun, ${CHILD_PACE}`, pitch: 2 },
+  man: { voice: 'Umbriel', style: `Ucapkan dengan ramah dan hangat seperti bapak-bapak tetangga yang menyapa anak kecil, ${CHILD_PACE}` },
+  woman: { voice: 'Aoede', style: `Ucapkan dengan ramah dan hangat seperti ibu-ibu tetangga yang berbicara kepada anak kecil, ${CHILD_PACE}` },
+  teacher: { voice: 'Erinome', style: `Ucapkan dengan sabar, jelas, dan ceria seperti ibu guru TK yang mengajak muridnya belajar, ${CHILD_PACE}` },
 };

@@ -61,7 +61,11 @@ import { SubmitButton } from '@/components/SubmitButton';
 /** Tempo field range in percent, from the speaking tempo limits. */
 const TEMPO_PERCENT = { min: SPEAKING_TEMPO_LIMITS.min * 100, max: SPEAKING_TEMPO_LIMITS.max * 100 };
 
-const NAMA_SPEAKERS = { narrator: '📖 Narator', mother: '🧕 Ibu', mamas: '👦 Mamas', mochi: '🐱 Mochi', friend: '🧒 Teman Mamas', memorization: '🕌 Bacaan hafalan' } as const;
+const NAMA_SPEAKERS = { narrator: '📖 Narator', mother: '🧕 Ibu', mamas: '👦 Mamas', mochi: '🐱 Mochi', friend: '🧒 Teman Mamas',
+  man: '👨 Pak (tetangga/pedagang)',
+  woman: '👩 Bu (tetangga/pedagang)',
+  teacher: '👩‍🏫 Bu Guru',
+  memorization: '🕌 Bacaan hafalan' } as const;
 
 export const dynamic = 'force-dynamic';
 

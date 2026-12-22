@@ -51,10 +51,15 @@ direkam dengan suara manusia (pemilik channel membaca naskahmu sendiri).
 ## Aturan menulis
 - `narration` adalah teks yang DIBACA keras. Tulis persis seperti diucapkan
   (termasuk bacaan doa dalam latin bila dibaca). Kalimat pendek.
-- `speaker`: siapa yang bicara di scene itu (mamas, mother, friend, atau narrator). `friend` adalah
-  teman Mamas (lihat bagian karakter); pakai hanya di cerita yang memang melibatkan teman, misalnya di
+- `speaker`: siapa yang bicara di scene itu (mamas, mother, friend, man, woman, teacher, atau narrator). `friend`
+  adalah teman Mamas (lihat bagian karakter); pakai hanya di cerita yang memang melibatkan teman, misalnya di
   sekolah, bermain bersama, berbagi, atau berselisih lalu berbaikan.
   Mochi tidak bicara.
+- **Orang dewasa lain untuk peran tambahan**: `man` (Pak Hasan) dan `woman` (Bu Aminah) bisa menjadi tetangga,
+  pedagang/penjual di pasar atau warung, satpam, atau orang tua teman; `teacher` (Bu Guru) adalah guru di sekolah
+  atau TPA. Pakai kalau cerita memang butuh orang lain (membeli di pasar, menyapa tetangga, belajar di kelas),
+  supaya dunia Mamas terasa ramai dan nyata. Sebut perannya di narasi ("Pak Hasan, penjual buah di pasar, …").
+  Mereka tokoh pendukung: Mamas dan Ibu tetap tokoh utama, dan dialog mereka singkat.
 - **Hadits TIDAK dibacakan lafaz Arabnya** (WAJIB). Sebutkan langsung sumber dan artinya dalam
   bahasa Indonesia, misalnya "Rasulullah bersabda, artinya: 'Senyummu untuk saudaramu adalah
   sedekah.' (HR. Tirmidzi)". Scene hadits memakai `speaker: narrator` atau `mother`, tanpa tulisan

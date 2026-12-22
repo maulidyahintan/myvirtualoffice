@@ -6,6 +6,17 @@ import { CHILD_ONLY_ACTIONS, MOCHI_ONLY_ACTIONS, canPerform, characterLooks, fac
 import type { Evidence } from './types.ts';
 
 describe('canPerform', () => {
+  it('lets the extra grown-ups do only the simple actions they are drawn for', () => {
+    for (const character of ['man', 'woman', 'teacher'] as const) {
+      for (const action of ['approaching', 'holding', 'startled', 'waving-goodbye', 'reading-quran', 'praying'] as const) {
+        expect(canPerform(character, action)).toBe(true);
+      }
+      for (const action of ['hugging', 'eating', 'kicking-ball', 'doing-wudhu', 'sleeping', 'hugging-knees'] as const) {
+        expect(canPerform(character, action)).toBe(false);
+      }
+    }
+  });
+
   it('lets Mochi do its own actions and play', () => {
     for (const action of [...MOCHI_ONLY_ACTIONS, 'playing'] as const) expect(canPerform('mochi', action)).toBe(true);
   });

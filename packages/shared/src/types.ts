@@ -453,6 +453,9 @@ export interface CharacterLooks {
   mother?: { skin?: string; hijab?: string; dress?: string };
   mochi?: { fur?: string; belly?: string };
   friend?: { skin?: string; hair?: string; shirt?: string; pants?: string };
+  man?: { skin?: string; cap?: string; shirt?: string; pants?: string };
+  woman?: { skin?: string; hijab?: string; shirt?: string; skirt?: string };
+  teacher?: { skin?: string; hijab?: string; shirt?: string; skirt?: string };
 }
 
 export interface AppConfig {

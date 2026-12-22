@@ -21,8 +21,14 @@ oleh template animasi Remotion milik channel.
     school-canteen (kantin: jajan, makan bekal, antre)
   - belanja: market (lapak buah, sayur, kue), store (minimarket, rak & kasir)
   - alam & kisah: night-sky, night-storm (malam hujan petir di luar rumah), dawn, desert, ocean, mountain
-- `characters`: mamas, mother, mochi, friend (teman Mamas) (0–3 per adegan; kosong untuk adegan narrator murni,
-  misal kisah Nabi → pakai night-sky atau mosque tanpa karakter)
+- `characters`: mamas, mother, mochi, friend (teman Mamas), man (Pak Hasan), woman (Bu Aminah), teacher (Bu Guru)
+  (0–3 per adegan; kosong untuk adegan narrator murni, misal kisah Nabi → pakai night-sky atau mosque tanpa karakter)
+- **Orang dewasa lain** (`man`, `woman`, `teacher`) untuk peran tambahan dan orang-orang di sekitar keluarga: tetangga
+  di yard/garden, pedagang di market (beri `holding` + `heldItem` buah/kue yang dijual), satpam atau guru di
+  school-gate/school-yard, jamaah di mosque. Tampilkan mereka hanya saat narasi menyebut atau melibatkan
+  mereka. Mereka hanya bisa: tanpa aksi (berdiri, bicara, bereaksi lewat expression), `approaching`, `holding` +
+  `heldItem`, `startled`, `waving-goodbye`, `reading-quran`, `praying`. Bu Guru otomatis memeluk buku di dada.
+  Tetap maksimal 2 karakter manusia per adegan di layar vertikal.
 - **Tokoh digambar tanpa wajah (faceless)** kecuali pemilik channel memilih berwajah di Pengaturan: tidak ada mata,
   hidung, atau mulut. Perasaan terbaca dari gerak tubuh, aksi, dan efek di atas kepala, jadi tunjukkan perasaan
   lewat aksi juga (misal `startled` saat kaget, `hugging-knees` saat sedih, `shouting`, `craving`, Mother `hugging`),

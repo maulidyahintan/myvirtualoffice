@@ -6,6 +6,7 @@ import { Mother } from './Mother';
 import { Mamas } from './Mamas';
 import { Mochi } from './Mochi';
 import { Friend } from './Friend';
+import { Adult } from './Adult';
 import { cravingHop } from './craving';
 import { tiptoeLift } from './pointingAtSky';
 import { waveTiptoeLift } from './wavingGoodbye';
@@ -53,7 +54,7 @@ interface Props {
   armHoldStart?: number;
 }
 
-const SEED: Record<KarakterId, number> = { mamas: 1, mother: 2, mochi: 3, friend: 4 };
+const SEED: Record<KarakterId, number> = { mamas: 1, mother: 2, mochi: 3, friend: 4, man: 5, woman: 6, teacher: 7 };
 export const DURASI_JALAN = 34;
 
 export const CharacterFigure: React.FC<Props> = ({
@@ -205,6 +206,7 @@ export const CharacterFigure: React.FC<Props> = ({
           {id === 'mother' && <Mother {...rig} />}
           {id === 'mochi' && <Mochi {...rig} />}
           {id === 'friend' && <Friend {...rig} />}
+          {(id === 'man' || id === 'woman' || id === 'teacher') && <Adult {...rig} who={id} />}
         </PaintedShading>
       </g>
       {/* outside the body's sway, so the sofa stays still in front of the hiding cat */}
@@ -240,4 +242,5 @@ function mulutMakan(f: number): Mouth {
 }
 
 /** Tinggi relatif tiap karakter supaya proporsinya masuk akal. */
-export const CHARACTER_SCALE: Record<KarakterId, number> = { mamas: 0.82, mother: 1.22, mochi: 0.5, friend: 0.86 };
+// the extra grown-ups stand about Mother's height: the man a little taller, the women a little shorter
+export const CHARACTER_SCALE: Record<KarakterId, number> = { mamas: 0.82, mother: 1.22, mochi: 0.5, friend: 0.86, man: 1.28, woman: 1.18, teacher: 1.2 };
