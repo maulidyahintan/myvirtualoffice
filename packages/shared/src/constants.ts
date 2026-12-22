@@ -223,6 +223,9 @@ export const SCENE_PROPS = [
  * Mochi only: chasing-own-ribbon (slowly turns round and round on a round carpet after the loose end of the red ribbon
  * bow at its neck, then stops dizzy, sways with little stars circling its head and sits down; carpet, ribbon and stars
  * are drawn with it).
+ * Mochi only: jumping-into-laundry-basket (trots up to a laundry basket by the fence and hops lightly into it, then
+ * curls up snugly among colourful socks so only its head, with the red ribbon bow, and its swaying tail poke out;
+ * the basket and socks are drawn with it).
  * Mother only: checking-child-hands (kneels at Mamas's height, Mamas at her right, gently lifts both his hands and
  * slowly turns them palms up to look at his chocolate-smeared fingers).
  * Mamas only: waving-shovel-at-waves (stands tall facing the sea, one fist on the hip, thrusts a small plastic shovel up
@@ -318,6 +321,7 @@ export const ACTIONS = [
   'washing-hands',
   'eating-rice-right-hand',
   'chasing-own-ribbon',
+  'jumping-into-laundry-basket',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;

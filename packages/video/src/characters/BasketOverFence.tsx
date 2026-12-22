@@ -116,7 +116,7 @@ function bowLoop(direction: number): string {
 }
 
 /** Red ribbon round Mochi's neck with a bow under the chin; follows the head. */
-const RibbonBow: React.FC<{ headBowPx: number }> = ({ headBowPx }) => (
+export const RibbonBow: React.FC<{ headBowPx: number }> = ({ headBowPx }) => (
   <g transform={`translate(0 ${headBowPx})`}>
     <path
       d={`M${RIG_CENTER_X - COLLAR_HALF_WIDTH_PX} ${COLLAR_Y} Q${RIG_CENTER_X} ${COLLAR_Y + COLLAR_SAG_PX} ${RIG_CENTER_X + COLLAR_HALF_WIDTH_PX} ${COLLAR_Y}`}
