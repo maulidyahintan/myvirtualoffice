@@ -3,6 +3,7 @@
 // merging of ticks are tested without Google.
 import { statusAfterPosting, type JourneyCarouselPlatform, type JourneyPost, type JourneyReelPlatform, type JourneyStatus } from './journey.ts';
 import { tickedUploads } from './journeyPlanning.ts';
+import { planTimesOf, plannedPostingTime } from './journeyCalendar.ts';
 
 /** One tick column: a reel or the carousel on one platform. */
 export interface SheetTickColumn {
@@ -29,11 +30,11 @@ export const SHEET_HEADER_ROWS = 2;
 /** Columns: No, Episode, the ticks, then the post id (hidden; ties a row to its post). */
 export const SHEET_ID_COLUMN = 2 + SHEET_TICK_COLUMNS.length;
 
-/** The two header rows. */
-export function sheetHeader(): string[][] {
+/** The two header rows; under each platform, when it is posted across the day's slots. */
+export function sheetHeader(times?: readonly string[]): string[][] {
   const reels = SHEET_TICK_COLUMNS.filter((c) => c.kind === 'reel').length;
   const top = ['No', 'Episode', 'Reels', ...Array(reels - 1).fill(''), 'Carousel', ...Array(SHEET_TICK_COLUMNS.length - reels - 1).fill(''), 'id'];
-  const bottom = ['', '', ...SHEET_TICK_COLUMNS.map((c) => c.label), ''];
+  const bottom = ['', '', ...SHEET_TICK_COLUMNS.map((c) => `${c.label}\n${planTimesOf(c.kind, c.platform, times)}`), ''];
   return [top, bottom];
 }
 
@@ -80,6 +81,22 @@ export function postsFromTicks(
 }
 
 /** Whether two tick lists are the same. */
+/**
+ * Per tick column, whether its planned posting time ("YYYY-MM-DDTHH:MM" local) has passed while its box is still
+ * clear: the boxes the sheet paints red.
+ */
+export function overdueTicks(
+  post: Pick<JourneyPost, 'scheduledFor' | 'postingPlan'>,
+  ticks: readonly boolean[],
+  times: readonly string[] | undefined,
+  nowLocal: string,
+): boolean[] {
+  return SHEET_TICK_COLUMNS.map((column, i) => {
+    const due = plannedPostingTime(post, times, column.kind, column.platform);
+    return !ticks[i] && due !== undefined && due < nowLocal;
+  });
+}
+
 /** Whether every box of a row is ticked: posted everywhere, so the row is hidden to keep the list short. */
 export const isAllTicked = (ticks: readonly boolean[]) => ticks.length > 0 && ticks.every(Boolean);
 

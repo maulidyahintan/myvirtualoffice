@@ -44,12 +44,19 @@ export function addLocalDays(date: string, days: number): string {
  * The first posting slot after `nowLocal` that no other post holds: today's later times first, then the next days.
  * Undefined when nothing is free within the search window.
  */
-export function nextJourneySlot(posts: readonly Pick<JourneyPost, 'id' | 'scheduledFor' | 'status'>[], times: readonly string[], nowLocal: string, exceptId?: string): string | undefined {
-  const taken = new Set(posts.filter((p) => p.id !== exceptId && p.scheduledFor && p.status !== 'rejected').map((p) => p.scheduledFor));
+export function nextJourneySlot(posts: readonly Pick<JourneyPost, 'id' | 'scheduledFor' | 'status' | 'format'>[], times: readonly string[], nowLocal: string, exceptId?: string): string | undefined {
+  // long videos keep their own daily slot (see journeyLong.ts) and leave the Shorts' alone
+  const held = posts.filter((p) => p.id !== exceptId && p.scheduledFor && p.status !== 'rejected' && p.format !== 'long').map((p) => p.scheduledFor!);
+  const taken = new Set(held);
+  const slots = journeyPostTimes(times);
+  // a day is full once it holds as many posts as there are daily slots, also when they sit at other times
+  // (posts kept on the old slots after the times changed, or an extra post)
+  const postsOn = (date: string) => held.filter((slot) => slot.startsWith(date)).length;
   const today = nowLocal.slice(0, 10);
   for (let day = 0; day < SLOT_SEARCH_DAYS; day++) {
     const date = addLocalDays(today, day);
-    for (const time of journeyPostTimes(times)) {
+    if (postsOn(date) >= slots.length) continue;
+    for (const time of slots) {
       const slot = `${date}T${time}`;
       if (slot > nowLocal && !taken.has(slot)) return slot;
     }
@@ -63,12 +70,12 @@ export function nextJourneySlot(posts: readonly Pick<JourneyPost, 'id' | 'schedu
  */
 export function approvalSlot(
   post: Pick<JourneyPost, 'id' | 'scheduledFor'>,
-  posts: readonly Pick<JourneyPost, 'id' | 'scheduledFor' | 'status'>[],
+  posts: readonly Pick<JourneyPost, 'id' | 'scheduledFor' | 'status' | 'format'>[],
   times: readonly string[],
   nowLocal: string,
 ): string | undefined {
   const held = post.scheduledFor;
-  const takenByOther = posts.some((p) => p.id !== post.id && p.status !== 'rejected' && p.scheduledFor === held);
+  const takenByOther = posts.some((p) => p.id !== post.id && p.status !== 'rejected' && p.format !== 'long' && p.scheduledFor === held);
   if (held && held > nowLocal && !takenByOther) return held;
   return nextJourneySlot(posts, times, nowLocal, post.id);
 }
@@ -83,13 +90,14 @@ export interface ProjectedSlot<P> {
  * Where the reels waiting in "Tonton & setujui" would go if the owner approved them one after another, oldest
  * first: each takes the nearest slot left free by the scheduled posts and the ones projected before it.
  */
-export function projectedSlots<P extends Pick<JourneyPost, 'id' | 'scheduledFor' | 'status' | 'created'>>(
+export function projectedSlots<P extends Pick<JourneyPost, 'id' | 'scheduledFor' | 'status' | 'created' | 'format'>>(
   posts: readonly P[],
   times: readonly string[],
   nowLocal: string,
 ): ProjectedSlot<P>[] {
-  const taken: Pick<JourneyPost, 'id' | 'scheduledFor' | 'status'>[] = posts.filter((p) => p.status === 'ready' || p.status === 'posted');
-  const waiting = posts.filter((p) => p.status === 'needs_review').sort((a, b) => a.created.localeCompare(b.created));
+  const reels = posts.filter((p) => p.format !== 'long');
+  const taken: Pick<JourneyPost, 'id' | 'scheduledFor' | 'status'>[] = reels.filter((p) => p.status === 'ready' || p.status === 'posted');
+  const waiting = reels.filter((p) => p.status === 'needs_review').sort((a, b) => a.created.localeCompare(b.created));
   const projected: ProjectedSlot<P>[] = [];
   for (const post of waiting) {
     const slot = approvalSlot(post, taken, times, nowLocal);

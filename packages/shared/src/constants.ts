@@ -209,9 +209,23 @@ export const SCENE_PROPS = [
  * stooping a little and holding the corner of the blanket, glancing carefully left and right; the bed is drawn with him).
  * Mamas only: digging-pot-with-spoon (squats in front of a small flower pot at his right, raises a little spoon, aims
  * it at the soil and slowly lowers it until its tip just touches the surface, as if about to dig; pot drawn with him).
+ * Mamas only: pointing-at-cat (sleeves rolled up for wudhu, he sees Mochi lapping water from a dipper on the floor at
+ * his right, gives a small startled hop back, leaning back a little, and points at the cat; Mochi and dipper drawn with him).
  * Mamas only: stomping-pointing-at-cat (stands annoyed on a play carpet with toy blocks scattered around, shoulders
  * raised and one fist on the hip, pointing down at Mochi at his right while gently stamping one foot twice, without
  * shouting; the carpet and blocks are drawn with him).
+ * Mochi only: sitting-in-basket-with-ribbon (a woven basket rises from behind a garden fence with nobody in sight and
+ * glides down in front of it; Mochi, a red ribbon bow at its neck, sits upright inside with its chest puffed out like
+ * a little king while its tail sways slowly; the fence, basket and ribbon are drawn with it).
+ * Mochi only: chasing-toy-car-and-tumbling (trots after a little red toy car gliding over the grass, tries to pat it
+ * with a front paw just as it rolls away, tumbles slowly onto its side, then gets back up shaking its head; the car is
+ * drawn with it).
+ * Mother only: checking-child-hands (kneels at Mamas's height, Mamas at her right, gently lifts both his hands and
+ * slowly turns them palms up to look at his chocolate-smeared fingers).
+ * Mamas only: waving-shovel-at-waves (stands tall facing the sea, one fist on the hip, thrusts a small plastic shovel up
+ * towards the waves and swings it to and fro as if shooing them away, while his knees tremble a little; e.g. ocean).
+ * Mamas only: washing-hands (stands behind a small sink, wets his hands under the tap, rubs the palms and between
+ * the fingers into a soapy lather, rinses it off, then lifts both clean hands proudly with a smile; sink drawn with him).
  * Mamas only: eating-rice-right-hand (sits cross-legged behind a low table with a plate of rice, scoops rice with a
  * spoon in his right hand, slowly brings it to his mouth and chews happily, again and again; the left hand rests still
  * on the table; the table, plate and spoon are drawn with him).
@@ -293,6 +307,12 @@ export const ACTIONS = [
   'climbing-off-bed-carefully',
   'digging-pot-with-spoon',
   'stomping-pointing-at-cat',
+  'sitting-in-basket-with-ribbon',
+  'chasing-toy-car-and-tumbling',
+  'pointing-at-cat',
+  'checking-child-hands',
+  'waving-shovel-at-waves',
+  'washing-hands',
   'eating-rice-right-hand',
 ] as const;
 

@@ -1,7 +1,7 @@
 {
   "id": "arti-al-waswas-al-khannas-berlindung-dar-ffe2",
   "created": "2026-10-30T12:12:08.847Z",
-  "modified": "2026-12-16T04:47:53.905Z",
+  "modified": "2026-12-20T08:10:54.097Z",
   "status": "scheduled",
   "statusNote": "Terjadwal tayang 2026-11-11T05:00:00.000Z",
   "idea": {
@@ -228,7 +228,7 @@
     }
   },
   "retention": {
-    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "measuredAt": "2026-12-20T07:09:33.710Z",
     "videoId": "EMYHzzgXBu8",
     "videoSeconds": 54,
     "scenes": [

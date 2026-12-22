@@ -22,9 +22,10 @@ import { cutawayWindows } from './camera/cutaways';
 import { MOTHER_KNEEL_DROP } from './characters/Mother';
 import { MOTHER_RIG_HEIGHT, TOWEL_CHILD_OFFSET_RIG } from './characters/towelMotion';
 import { SHOULDERS_CHILD_OFFSET_RIG } from './characters/holdingShoulders';
+import { CHECK_CHILD_OFFSET_RIG } from './characters/checkingHands';
 import { approach, bedClimbY, childApproachGoal, hugArmAims } from './characters/interactions';
 import { handshakePair } from './characters/shakingHands';
-import { drawOrder, mochiLeavesRow, rowAtStart, stageInteractions } from './characters/staging';
+import { actionLeader, actionShown, drawOrder, mochiLeavesRow, rowAtStart, stageInteractions } from './characters/staging';
 import { FRONT_DOOR, FrontDoor } from './backgrounds/HouseFront';
 import { DOOR_STANCE_X, doorOpen, doorReach, placeAroundDoor } from './backgrounds/door';
 import { DESK_PICTURE_SHIFT_X, DRAWN_UNDER_DESK } from './characters/duckingUnderDesk';
@@ -772,8 +773,11 @@ export const SceneView: React.FC<{
   // shoulders held: the child stands close at Mother's right, within reach of both her kneeling arms
   const iDipegangBahu = staging.heldByShoulders ? urut.indexOf(staging.heldByShoulders) : -1;
   if (iIbu >= 0 && iDipegangBahu >= 0) xs[iDipegangBahu] = xs[iIbu] + (SHOULDERS_CHILD_OFFSET_RIG * tinggiDari('mother')) / MOTHER_RIG_HEIGHT;
-  // the child Mother touches with her own arms (towel, hands on the shoulders) is drawn behind her
-  const iDisentuh = iDikeringkan >= 0 ? iDikeringkan : iDipegangBahu;
+  // hands checked: the child stands at Mother's right, its hands lifted by her kneeling arm
+  const iDiperiksa = staging.handsChecked ? urut.indexOf(staging.handsChecked) : -1;
+  if (iIbu >= 0 && iDiperiksa >= 0) xs[iDiperiksa] = xs[iIbu] + (CHECK_CHILD_OFFSET_RIG * tinggiDari('mother')) / MOTHER_RIG_HEIGHT;
+  // the child Mother touches with her own arms (towel, hands on the shoulders, hands lifted) is drawn behind her
+  const iDisentuh = [iDikeringkan, iDipegangBahu, iDiperiksa].find((i) => i >= 0) ?? -1;
   // on the narrow Shorts stage the child at her right could stand past its edge: move them both left
   if (iIbu >= 0 && iDisentuh >= 0) {
     const shift = pairShiftToFit(xs[iDisentuh], (tinggiDari(urut[iDisentuh]) * 240) / 400 / 2, fw);
@@ -1045,7 +1049,10 @@ export const SceneView: React.FC<{
             // ...and so do Mother and the child whose shoulders she holds
             const disentuh =
               (Boolean(staging.dried) && (id === 'mother' || id === staging.dried)) ||
-              (Boolean(staging.heldByShoulders) && (id === 'mother' || id === staging.heldByShoulders));
+              (Boolean(staging.heldByShoulders) && (id === 'mother' || id === staging.heldByShoulders)) ||
+              (Boolean(staging.handsChecked) && (id === 'mother' || id === staging.handsChecked));
+            // the child whose hands Mother checks moves its arms with her, in step with her action
+            const diperiksa = id === staging.handsChecked && iIbu >= 0;
             // someone sitting (hugging the knees, under a blanket) is already there instead of walking in
             const duduk = SITTING_ACTIONS.includes(aktif.actions?.find((a) => a.character === id)?.action ?? 'holding');
             // the two children shaking hands already stand together and move as one pair
@@ -1104,12 +1111,12 @@ export const SceneView: React.FC<{
                   offset={i * 37}
                   lihatX={lihatX}
                   masuk={masuk}
-                  action={bersalaman ? 'shaking-hands' : aksiIni?.action}
+                  action={actionShown(bersalaman, diperiksa, aksiIni?.action)}
                   heldItem={aksiIni?.heldItem}
                   carriedCat={staging.carrier === id ? staging.carriedCat : undefined}
                   reach={i === iPembuka ? doorReach(sejakPintu) : undefined}
                   // the friend takes the hand in step with Mamas, so both hands shake together
-                  actionStart={bersalaman ? startOf(urut[iSalam]) : startOf(id)}
+                  actionStart={startOf(actionLeader(bersalaman ? urut[iSalam] : id, diperiksa))}
                   handshakeSide={bersalaman ? sisiSalam : undefined}
                   listening={iPembicara >= 0 && i !== iPembicara}
                   langkah={jalanAnak.get(i)?.step ?? undefined}

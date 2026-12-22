@@ -1,7 +1,7 @@
 {
   "id": "al-mushawwir-mamas-baca-qs-al-hasyr-24-u-05b0",
   "created": "2026-12-02T12:24:59.138Z",
-  "modified": "2026-12-16T04:46:50.764Z",
+  "modified": "2026-12-20T08:11:34.353Z",
   "status": "scheduled",
   "idea": {
     "title": "Al-Mushawwir: Mamas Baca QS Al-Hasyr 24 untuk Anak",
@@ -292,7 +292,7 @@
     "pageId": "1383005048238430"
   },
   "retention": {
-    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "measuredAt": "2026-12-20T07:09:33.710Z",
     "videoId": "mYJYmzuHdLU",
     "videoSeconds": 61,
     "scenes": [
@@ -300,17 +300,17 @@
         "scene": 1,
         "start": 1.5,
         "end": 30.466666666666665,
-        "audienceStart": 1.0673065573770493,
-        "audienceEnd": 0.29710874316939895,
-        "leftShare": 0.7216275482279841
+        "audienceStart": 1.0495540983606557,
+        "audienceEnd": 0.282872131147541,
+        "leftShare": 0.730483515247693
       },
       {
         "scene": 2,
         "start": 30.466666666666665,
         "end": 58.2,
-        "audienceStart": 0.29710874316939895,
-        "audienceEnd": 0.13026721311475406,
-        "leftShare": 0.5615503881671999
+        "audienceStart": 0.282872131147541,
+        "audienceEnd": 0.10789999999999997,
+        "leftShare": 0.6185555658584081
       }
     ]
   }

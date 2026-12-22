@@ -1,15 +1,23 @@
 import { describe, expect, it } from 'vitest';
-import { cellTick, mergeTicks, postTicks, postsFromTicks, sheetEpisodeLabel, sheetHeader, SHEET_TICK_COLUMNS } from './journeySheet.ts';
+import { cellTick, mergeTicks, overdueTicks, postTicks, postsFromTicks, sheetEpisodeLabel, sheetHeader, SHEET_TICK_COLUMNS } from './journeySheet.ts';
 
 const x = { at: 'x' };
 
 describe('sheetHeader', () => {
   it('lays out No, Episode, Reels over 4 platforms and Carousel over 5, as the owner drew it', () => {
-    const [top, bottom] = sheetHeader();
+    const [top, bottom] = sheetHeader(['05:00', '10:30', '18:00']);
     expect(top.slice(0, 3)).toEqual(['No', 'Episode', 'Reels']);
     expect(top[6]).toBe('Carousel');
-    expect(bottom.slice(2, 11)).toEqual(['IG', 'TIKTOK', 'YT', 'FB', 'IG', 'TIKTOK', 'YT', 'FB', 'Threads']);
+    expect(bottom.slice(2, 11).map((cell) => cell.split('\n')[0])).toEqual(['IG', 'TIKTOK', 'YT', 'FB', 'IG', 'TIKTOK', 'YT', 'FB', 'Threads']);
     expect(top).toHaveLength(2 + SHEET_TICK_COLUMNS.length + 1);
+  });
+
+  it('writes under each platform when it is posted across the day', () => {
+    const [, bottom] = sheetHeader(['05:00', '18:00']);
+    expect(bottom[2]).toBe('IG\n06.30 · 19.30');
+    expect(bottom[4]).toBe('YT\n05.00 · 18.00');
+    expect(bottom[5]).toBe('FB\n05.30 · 19.30');
+    expect(bottom[10]).toBe('Threads\n12.00 · 21.30');
   });
 });
 
@@ -53,5 +61,22 @@ describe('sheetEpisodeLabel', () => {
 describe('cellTick', () => {
   it('reads Google booleans and their text', () => {
     expect([true, 'TRUE', false, 'FALSE', '', undefined].map(cellTick)).toEqual([true, true, false, false, false, false]);
+  });
+});
+
+describe('overdueTicks', () => {
+  const times = ['05:00', '10:30', '18:00'];
+  const post = { scheduledFor: '2026-12-21T10:30' };
+
+  it('marks the clear boxes whose planned time has passed', () => {
+    // noon slot: IG & FB reels 12:00, TikTok 12:30, YouTube 10:30, carousels 15:30
+    const ticks = SHEET_TICK_COLUMNS.map((c) => c.kind === 'reel' && c.platform === 'youtube');
+    const overdue = overdueTicks(post, ticks, times, '2026-12-21T12:15');
+    expect(SHEET_TICK_COLUMNS.filter((_, i) => overdue[i]).map((c) => `${c.kind}:${c.platform}`)).toEqual(['reel:instagram', 'reel:facebook']);
+  });
+
+  it('marks nothing before the time, and never a ticked box', () => {
+    expect(overdueTicks(post, SHEET_TICK_COLUMNS.map(() => false), times, '2026-12-21T09:00').some(Boolean)).toBe(false);
+    expect(overdueTicks(post, SHEET_TICK_COLUMNS.map(() => true), times, '2026-12-22T09:00').some(Boolean)).toBe(false);
   });
 });

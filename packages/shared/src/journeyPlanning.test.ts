@@ -247,3 +247,15 @@ describe('stockLastsUntil', () => {
     expect(planning.stockLastsUntil(['2026-12-18T11:00'], '2026-12-19T09:00')).toBeUndefined();
   });
 });
+
+describe('nextJourneySlot with a full day', () => {
+  it('skips a day that already holds as many posts as there are slots, even at other times', () => {
+    const posts = ['11:00', '16:00', '20:00'].map((time, i) => ({ id: `old-${i}`, status: 'ready' as const, scheduledFor: `2026-12-20T${time}` }));
+    expect(planning.nextJourneySlot(posts, ['05:00', '10:30', '18:00'], '2026-12-20T15:00')).toBe('2026-12-21T05:00');
+  });
+
+  it('still fills the free slots of a day that is not full', () => {
+    const posts = [{ id: 'a', status: 'ready' as const, scheduledFor: '2026-12-20T11:00' }];
+    expect(planning.nextJourneySlot(posts, ['05:00', '10:30', '18:00'], '2026-12-20T15:00')).toBe('2026-12-20T18:00');
+  });
+});

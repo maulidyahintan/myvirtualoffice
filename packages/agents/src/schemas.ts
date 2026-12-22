@@ -219,6 +219,13 @@ export const JourneyScriptSchema = z.object({
   voice: z.enum(JOURNEY_VOICE_GENDERS).describe("narrator: 'female' or 'male', exactly as the request assigns"),
 });
 
+/** A long YouTube video's script: more beats, a full title, and no carousel (its reel has one). */
+export const JourneyLongScriptSchema = JourneyScriptSchema.omit({ slides: true }).extend({
+  beats: z.array(JourneyBeatSchema).min(8).max(32),
+  shortTitle: z.string().max(100).describe('YouTube video title, at most 90 characters, without #Shorts'),
+  caption: z.string().describe('YouTube description without hashtags: why to watch, what it tells, the sources, a gentle invitation to trust in Allah'),
+});
+
 export const JourneyReviewSchema = z.object({
   decision: z.enum(['approved', 'revise']),
   shariaScore: z.number().int().min(1).max(10),

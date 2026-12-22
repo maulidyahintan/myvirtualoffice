@@ -10,7 +10,10 @@
       "scene": 2
     }
   ],
-  "status": "requested",
+  "status": "ready",
   "created": "2026-12-19T09:17:18.239Z",
-  "updated": "2026-12-19T09:17:18.239Z"
+  "updated": "2026-12-19T12:43:59.080Z",
+  "note": "Aksi baru `checking-child-hands`: Ibu berlutut setinggi Mamas yang berdiri di kanannya. Tangan kanan Ibu masuk pelan ke bawah tangan Mamas, lalu mengangkat kedua tangan Mamas dengan lembut sampai setinggi dada. Setelah itu telapaknya dibalik perlahan sampai jari-jari yang belepotan cokelat terlihat, sementara kepala Ibu condong ke arah tangan Mamas. Semua gerak dibuat halus tanpa sentakan. Typecheck dan semua test (1.420) lolos, dan cara pakainya sudah ditambahkan ke panduan Sutradara.",
+  "branch": "action/checking-child-hands",
+  "sample": "aksi-checking-child-hands.mp4"
 }

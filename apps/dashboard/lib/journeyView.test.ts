@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { journeyFileUrl, monthTitle, openSections, shortWhen, toggleSectionHref } from './journeyView';
+import { journeyFileUrl, monthTitle, openSections, shortWhen, toggleSectionHref, postLabel } from './journeyView';
 
 describe('shortWhen', () => {
   it('shows the day, date and time in Indonesian', () => {
@@ -31,5 +31,13 @@ describe('folded board columns', () => {
     expect(toggleSectionHref(new Set(), 'tayang')).toBe('/journey?buka=tayang');
     expect(toggleSectionHref(new Set(['tayang', 'tolak']), 'tayang')).toBe('/journey?buka=tolak');
     expect(toggleSectionHref(new Set(['tolak']), 'tolak')).toBe('/journey');
+  });
+});
+
+describe('postLabel', () => {
+  it('names a post by its title, else its feeling, and marks a long video', () => {
+    expect(postLabel({ script: { title: 'Saat lelah' }, idea: { feeling: 'capek' } })).toBe('Saat lelah');
+    expect(postLabel({ idea: { feeling: 'capek' } })).toBe('capek');
+    expect(postLabel({ format: 'long', script: { title: 'Saat lelah' }, idea: { feeling: 'capek' } })).toBe('🎞️ Saat lelah');
   });
 });

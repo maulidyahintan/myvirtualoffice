@@ -1,7 +1,7 @@
 {
   "id": "hafalan-surat-al-humazah-54b2",
   "created": "2026-12-02T23:37:18.595Z",
-  "modified": "2026-12-16T04:46:50.153Z",
+  "modified": "2026-12-20T08:11:36.575Z",
   "status": "scheduled",
   "idea": {
     "title": "Hafalan Surat Al-Humazah",
@@ -603,7 +603,7 @@
     "pageId": "1383005048238430"
   },
   "retention": {
-    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "measuredAt": "2026-12-20T07:09:33.710Z",
     "videoId": "2cEoTuSI8RU",
     "videoSeconds": 88,
     "scenes": [
@@ -611,81 +611,81 @@
         "scene": 1,
         "start": 5,
         "end": 13,
-        "audienceStart": 0.8640272727272728,
-        "audienceEnd": 0.6455818181818183,
-        "leftShare": 0.2528224067001251
+        "audienceStart": 0.880640909090909,
+        "audienceEnd": 0.6583818181818182,
+        "leftShare": 0.25238333651627676
       },
       {
         "scene": 2,
         "start": 13,
         "end": 19,
-        "audienceStart": 0.6455818181818183,
-        "audienceEnd": 0.5257590909090909,
-        "leftShare": 0.18560424704987755
+        "audienceStart": 0.6583818181818182,
+        "audienceEnd": 0.5424727272727272,
+        "leftShare": 0.1760514760708073
       },
       {
         "scene": 3,
         "start": 19,
         "end": 26,
-        "audienceStart": 0.5257590909090909,
-        "audienceEnd": 0.41757272727272726,
-        "leftShare": 0.20577174129181186
+        "audienceStart": 0.5424727272727272,
+        "audienceEnd": 0.43326363636363635,
+        "leftShare": 0.20131720069714432
       },
       {
         "scene": 4,
         "start": 26,
         "end": 33,
-        "audienceStart": 0.41757272727272726,
-        "audienceEnd": 0.3565,
-        "leftShare": 0.1462565040384909
+        "audienceStart": 0.43326363636363635,
+        "audienceEnd": 0.37185,
+        "leftShare": 0.1417465746238905
       },
       {
         "scene": 5,
         "start": 33,
         "end": 42,
-        "audienceStart": 0.3565,
-        "audienceEnd": 0.2990090909090909,
-        "leftShare": 0.1612648221343873
+        "audienceStart": 0.37185,
+        "audienceEnd": 0.3141181818181818,
+        "leftShare": 0.15525566271834934
       },
       {
         "scene": 6,
         "start": 42,
         "end": 48,
-        "audienceStart": 0.2990090909090909,
-        "audienceEnd": 0.2746181818181818,
-        "leftShare": 0.0815724666322094
+        "audienceStart": 0.3141181818181818,
+        "audienceEnd": 0.2893818181818182,
+        "leftShare": 0.07874858912395444
       },
       {
         "scene": 7,
         "start": 48,
         "end": 52,
-        "audienceStart": 0.2746181818181818,
-        "audienceEnd": 0.2651363636363636,
-        "leftShare": 0.03452727754237295
+        "audienceStart": 0.2893818181818182,
+        "audienceEnd": 0.28086363636363637,
+        "leftShare": 0.029435787886403553
       },
       {
         "scene": 8,
         "start": 52,
         "end": 58,
-        "audienceStart": 0.2651363636363636,
-        "audienceEnd": 0.2383636363636364,
-        "leftShare": 0.10097719869706823
+        "audienceStart": 0.28086363636363637,
+        "audienceEnd": 0.25671818181818185,
+        "leftShare": 0.08596860333387268
       },
       {
         "scene": 9,
         "start": 58,
         "end": 65,
-        "audienceStart": 0.2383636363636364,
-        "audienceEnd": 0.22499545454545453,
-        "leftShare": 0.056083142639206884
+        "audienceStart": 0.25671818181818185,
+        "audienceEnd": 0.24357272727272727,
+        "leftShare": 0.051205779241474625
       },
       {
         "scene": 10,
         "start": 65,
         "end": 79.96666666666667,
-        "audienceStart": 0.22499545454545453,
-        "audienceEnd": 0.1566636363636364,
-        "leftShare": 0.3037031051132344
+        "audienceStart": 0.24357272727272727,
+        "audienceEnd": 0.15799242424242427,
+        "leftShare": 0.3513542094328119
       }
     ]
   }

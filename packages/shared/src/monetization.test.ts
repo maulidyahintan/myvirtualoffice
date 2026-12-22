@@ -13,6 +13,7 @@ import {
   platformProgress,
   requiredDailyRate,
   youtubePaths,
+  watchTimeByContentType,
   type MetricsSnapshot,
   type YouTubeMetrics,
 } from './monetization.ts';
@@ -189,5 +190,16 @@ describe('monetizationOverview', () => {
     expect(overview.snapshot).toBe(latest);
     expect(overview.youtube?.goal).toBe('2027-06-01');
     expect(overview.facebook?.paths[0].requirements[0].dailyRate).toBeCloseTo(1);
+  });
+});
+
+describe('watchTimeByContentType', () => {
+  it("leaves community posts' watch time out of the long-form watch hours (a channel of Shorts and posts has none)", () => {
+    expect(watchTimeByContentType([['shorts', 6863, 2931], ['posts', 2977, 279]])).toEqual({ shortsViews: 6863, longFormHours: 0 });
+  });
+
+  it('counts regular videos and live streams as long-form, whatever the case of the type', () => {
+    const result = watchTimeByContentType([['videoOnDemand', 10, 90], ['LIVE_STREAM', 1, 0], ['liveStream', 5, 30], ['story', 3, 60], ['SHORTS', 4, 8]]);
+    expect(result).toEqual({ shortsViews: 4, longFormHours: 2 });
   });
 });

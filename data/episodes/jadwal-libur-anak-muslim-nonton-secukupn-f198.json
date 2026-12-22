@@ -1,0 +1,300 @@
+{
+  "id": "jadwal-libur-anak-muslim-nonton-secukupn-f198",
+  "created": "2026-12-22T12:06:21.820Z",
+  "modified": "2026-12-22T12:18:39.138Z",
+  "status": "needs_video_approval",
+  "idea": {
+    "title": "Jadwal Libur Anak Muslim: Nonton Secukupnya, Yuk!",
+    "series": "kenapa-ya",
+    "age": "7-10",
+    "moralMessage": "Waktu luang adalah nikmat yang sering dilalaikan (HR. Bukhari no. 6412). Saat libur kita tetap mengatur waktu: menonton secukupnya, lalu bermain di luar, membantu Ibu, dan mengaji.",
+    "format": "short",
+    "reason": "Libur semester mulai pertengahan Desember dan screen time adalah keluhan utama orang tua saat libur. Belum ada episode bertema waktu atau libur di daftar kita. Seri kenapa-ya (7–10) membutuhkan topik 'kenapa' dengan dalil shahih yang jelas. Alurnya punya konflik kecil: Ali mengajak main bola, Mamas menolak karena menonton. Konsekuensinya jelas tanpa menggurui. Latar: living-room, yard, playground.",
+    "references": [
+      "HR. Bukhari no. 6412: \"Dua nikmat yang banyak manusia tertipu padanya: kesehatan dan waktu luang\"",
+      "Awas, Bumi Rusak! – Kabi https://www.youtube.com/watch?v=q_zBo9RWZ1A (contoh cerita akhlak harian, 9.706 views/hari)",
+      "Aku Berani Mengakui Kesalahan – Kabi https://www.youtube.com/watch?v=DZd1IGzN6NI (19.879 views/hari, cerita adab sehari-hari)"
+    ]
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-12-22T12:06:21.820Z",
+      "by": "sutradara",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-22T12:06:21.826Z",
+      "by": "sutradara",
+      "message": "Shorts 2 dari episode libur-sekolah-mamas-mau-nonton-terus-ken-4b88: adegan 9, 11. Mamas sadar liburnya terbuang karena menonton seharian dan bertanya caranya agar tidak rugi lagi, lalu Ibu mengajaknya membuat jadwal libur: menonton secukupnya, bermain di luar, membantu Ibu, dan mengaji."
+    },
+    {
+      "time": "2026-12-22T12:06:21.827Z",
+      "by": "sutradara",
+      "message": "Menunggu giliran render"
+    },
+    {
+      "time": "2026-12-22T12:12:49.318Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-22T12:18:39.138Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    }
+  ],
+  "source": {
+    "id": "libur-sekolah-mamas-mau-nonton-terus-ken-4b88",
+    "scenes": [
+      8,
+      10
+    ]
+  },
+  "script": {
+    "title": "Jadwal Libur Anak Muslim: Nonton Secukupnya, Yuk!",
+    "summary": "Di hari pertama libur, Mamas menonton kartun sejak pagi. Ia menolak ajakan Ali bermain bola dan mengabaikan pengingat Ibu. Mochi lucu menepuk bola di layar televisi. Mamas baru sadar hari sudah sore. Lapangan sudah sepi, mata Mamas pegal, dan liburnya terasa rugi. Ibu menjelaskan hadits bahwa kesehatan dan waktu luang adalah dua nikmat yang sering membuat manusia tertipu (HR. Bukhari no. 6412). Mamas lalu membuat jadwal libur: menonton secukupnya, bermain di luar, membantu Ibu, dan mengaji. Keesokan harinya Mamas hampir menekan tombol 'lanjut', tetapi Mochi duduk di atas remot. Mamas pun mematikan televisi sendiri. Episode ditutup dengan doa agar Allah menolong kita berdzikir, bersyukur, dan beribadah dengan baik.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Berarti hari libur itu seperti sekantong kue, ya, Bu? Hari ini Mamas tukar semuanya dengan nonton saja. Mamas rugi, deh. Besok Mamas mau tukar dengan yang lebih bagus, Bu. Tapi bagaimana caranya?",
+        "visualDirection": "Ruang tamu, Mamas menunduk menyesal sambil memainkan ujung bantal, lalu menatap Ibu penuh harap."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Yuk, kita buat jadwal libur. Nonton boleh, tapi secukupnya. Satu episode saja. Kalau episodenya habis, Mas sendiri yang mematikan televisi. Lalu main di luar, bantu Ibu, dan mengaji. Badan sehat, hati juga senang.",
+        "visualDirection": "Ruang tamu malam, Ibu dan Mamas menulis jadwal di kertas besar dengan gambar televisi, bola, sapu, dan Al-Qur'an."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "hadits",
+        "arabicText": "نِعْمَتَانِ مَغْبُونٌ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ: الصِّحَّةُ وَالْفَرَاغُ",
+        "latin": "Ni'matāni maghbūnun fīhimā katsīrun minan nās: ash-shiḥḥatu wal-farāgh.",
+        "translation": "Dua nikmat yang banyak manusia tertipu padanya: kesehatan dan waktu luang.",
+        "source": "HR. Bukhari no. 6412, dari Ibnu Abbas radhiyallahu 'anhuma"
+      },
+      {
+        "type": "doa",
+        "arabicText": "اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ",
+        "latin": "Allāhumma a'innī 'alā dzikrika wa syukrika wa ḥusni 'ibādatik.",
+        "translation": "Ya Allah, tolonglah aku untuk mengingat-Mu, bersyukur kepada-Mu, dan beribadah dengan baik kepada-Mu.",
+        "source": "HR. Abu Dawud no. 1522 dan an-Nasa'i no. 1303, dari Mu'adz bin Jabal radhiyallahu 'anhu (dishahihkan al-Albani)"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Opsional – Scene 14: sebutkan sumber doa secara lisan, misalnya 'Ini doa yang diajarkan Rasulullah ﷺ kepada sahabat Mu'adz bin Jabal.' Sekarang sumber doa hanya ada di bagian dalil, sedangkan sumber hadits di scene 9 sudah disebut lisan.",
+      "Opsional – Scene 9: pecah kalimat 13 kata 'Artinya, ada dua nikmat yang banyak manusia tertipu padanya: kesehatan dan waktu luang.' menjadi 'Artinya, ada dua nikmat. Banyak manusia tertipu padanya. Yaitu kesehatan dan waktu luang.'",
+      "Opsional – Scene 13: pecah kalimat 'Mamas main bola bersama Ali, membantu Ibu menyiram tanaman, dan mengaji sore hari.' menjadi dua kalimat agar ≤ 12 kata.",
+      "Opsional – Scene 5: narasi menyebut 'lapangan sudah sepi', tetapi gambarnya halaman rumah. Tambahkan di arahan visual bahwa Mamas memandang ke arah lapangan di ujung jalan, atau ganti narasi menjadi 'Di luar sudah sepi.'",
+      "Opsional – Scene 6: kalimat 'Padahal tadi pagi Mamas mau main sepeda juga' tidak memajukan cerita. Boleh dihapus supaya lebih ringkas.",
+      "Sudah baik: bacaan Arab terpisah di scene 8 dan 15 (dibaca Mamas, tanpa pengantar atau arti), tidak ada visualisasi Nabi atau sahabat, perilaku negatif ada konsekuensi dan penyelesaian, ada momen interaktif di scene 11, panjang 426 kata, dan perumpamaan kue–permen tepat untuk makna 'tertipu/rugi'."
+    ],
+    "humanCheck": [
+      "Hadits 1 – Sumber: HR. Bukhari no. 6412, dari Ibnu Abbas radhiyallahu 'anhuma. Teks: نِعْمَتَانِ مَغْبُونٌ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ: الصِّحَّةُ وَالْفَرَاغُ. Latin: 'Ni'matāni maghbūnun fīhimā katsīrun minan nās: ash-shiḥḥatu wal-farāgh.' Arti: 'Dua nikmat yang banyak manusia tertipu padanya: kesehatan dan waktu luang.' Cocokkan teks, latin, dan arti dengan kitab atau sumber tepercaya.",
+      "Doa – Sumber: HR. Abu Dawud no. 1522 dan an-Nasa'i no. 1303, dari Mu'adz bin Jabal radhiyallahu 'anhu, dishahihkan al-Albani. Teks: اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ. Latin: 'Allāhumma a'innī 'alā dzikrika wa syukrika wa ḥusni 'ibādatik.' Arti: 'Ya Allah, tolonglah aku untuk mengingat-Mu, bersyukur kepada-Mu, dan beribadah dengan baik kepada-Mu.' Nomor hadits an-Nasa'i bisa berbeda antar-cetakan; pastikan juga keterangan 'dishahihkan al-Albani' benar.",
+      "Konteks doa: dalam haditsnya doa ini dianjurkan di akhir setiap shalat, sedangkan di video dibaca saat senja sebagai doa umum. Naskah tidak mengklaim keutamaan apa pun; pastikan Ibu/Bapak nyaman dengan penempatan ini.",
+      "Penjelasan kata 'tertipu' (maghbūn) sebagai 'rugi tanpa sadar' lewat perumpamaan tukar-menukar kue: saya menilai sesuai makna bahasanya, tetapi mohon dipastikan.",
+      "Pelafalan latin oleh suara AI: pastikan huruf ḥ, gh, dan 'ain terdengar wajar dan tidak terlalu cepat."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Berarti hari libur itu seperti sekantong kue, ya, Bu? Hari ini Mamas tukar semuanya dengan nonton saja. Mamas rugi, deh. Besok Mamas mau tukar dengan yang lebih bagus, Bu. Tapi bagaimana caranya?",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "props": [
+        "cake"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees",
+          "at": "Mamas rugi"
+        },
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Tapi bagaimana"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Mamas rugi"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad",
+          "at": "Mamas rugi"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Besok Mamas"
+        },
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Yuk, kita buat jadwal libur. Nonton boleh, tapi secukupnya. Satu episode saja. Kalau episodenya habis, Mas sendiri yang mematikan televisi. Lalu main di luar, bantu Ibu, dan mengaji. Badan sehat, hati juga senang.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Jadwal libur",
+      "props": [
+        "ball",
+        "quran"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "book"
+        },
+        {
+          "character": "mother",
+          "action": "holding-shoulders",
+          "at": "Kalau episodenya"
+        },
+        {
+          "character": "mochi",
+          "action": "playing",
+          "heldItem": "ball",
+          "at": "main di luar"
+        }
+      ],
+      "requestedAction": {
+        "name": "writing-schedule",
+        "character": "mamas",
+        "description": "Mamas duduk bersila di karpet di samping Ibu, menulis dan menggambar jadwal di kertas besar dengan krayon: gambar televisi, bola, sapu, dan Al-Qur'an, sesekali menoleh ke Ibu sambil mengangguk."
+      }
+    }
+  ],
+  "metadata": {
+    "title": "Jadwal Libur Anak Muslim: Nonton Secukupnya, Yuk!",
+    "description": "Cara mengatur waktu libur anak supaya tidak rugi: menonton secukupnya, lalu bermain di luar, membantu Ibu, dan mengaji. Waktu luang adalah nikmat dari Allah (HR. Bukhari no. 6412).\n#Shorts #CeritaIslamiAnak #LiburSekolah",
+    "tags": [
+      "jadwal libur anak",
+      "mengatur waktu",
+      "libur sekolah",
+      "cerita islami anak",
+      "anak muslim",
+      "menonton tv secukupnya",
+      "waktu luang",
+      "HR Bukhari 6412",
+      "Mamas"
+    ],
+    "thumbnailText": "Libur Tidak Rugi"
+  },
+  "recordingMode": "per-scene",
+  "audioPerScene": [
+    "audio/jadwal-libur-anak-muslim-nonton-secukupn-f198-adegan-1.wav",
+    "audio/jadwal-libur-anak-muslim-nonton-secukupn-f198-adegan-2.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null
+  ],
+  "statusNote": "Video siap ditonton & disetujui",
+  "audioFile": "audio/jadwal-libur-anak-muslim-nonton-secukupn-f198-gabung.wav",
+  "render": {
+    "video": "jadwal-libur-anak-muslim-nonton-secukupn-f198.mp4",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 23.433333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 6.133708,
+              "end": 6.953604
+            },
+            {
+              "start": 12.162062,
+              "end": 12.796646
+            },
+            {
+              "start": 14.572979,
+              "end": 15.250479
+            },
+            {
+              "start": 19.585667,
+              "end": 20.328646
+            }
+          ],
+          "seconds": 22.84
+        }
+      },
+      {
+        "start": 23.433333333333334,
+        "duration": 26.666666666666668,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0,
+              "end": 0.481042
+            },
+            {
+              "start": 1.119167,
+              "end": 1.489062
+            },
+            {
+              "start": 3.493146,
+              "end": 4.05775
+            },
+            {
+              "start": 7.397833,
+              "end": 7.935271
+            },
+            {
+              "start": 9.369167,
+              "end": 10.194937
+            },
+            {
+              "start": 12.227812,
+              "end": 12.646437
+            },
+            {
+              "start": 14.939187,
+              "end": 15.903375
+            },
+            {
+              "start": 20.8155,
+              "end": 21.691729
+            },
+            {
+              "start": 22.826708,
+              "end": 23.200896
+            }
+          ],
+          "seconds": 25.06
+        }
+      }
+    ],
+    "time": "2026-12-22T12:18:39.135Z"
+  }
+}

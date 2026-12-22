@@ -95,6 +95,28 @@ export const JOURNEY_STATUSES = [
 ] as const;
 export type JourneyStatus = (typeof JOURNEY_STATUSES)[number];
 
+/** The day plans for manual posting: morning, noon and evening slots, and an extra post outside them. */
+export const JOURNEY_PLAN_NAMES = ['morning', 'noon', 'evening', 'extra'] as const;
+export type JourneyPlanName = (typeof JOURNEY_PLAN_NAMES)[number];
+
+/** A Reel (9:16, under a minute and a half) or a long YouTube video (16:9, a few minutes) made from a reel's theme. */
+export const JOURNEY_FORMATS = ['reel', 'long'] as const;
+export type JourneyFormat = (typeof JOURNEY_FORMATS)[number];
+
+/** Whether a post is a long YouTube video (absent format = a reel, as every post was before). */
+export const isLongJourney = (post: Pick<JourneyPost, 'format'>) => post.format === 'long';
+
+/** The two daily peaks the manual reels go out at (Instagram, Facebook, TikTok), apart from the YouTube slot. */
+export const JOURNEY_REEL_PEAKS = ['morning', 'evening'] as const;
+export type JourneyReelPeak = (typeof JOURNEY_REEL_PEAKS)[number];
+
+/** The day and peak a post's manual reels go out at. */
+export interface JourneyReelSlot {
+  /** Local "YYYY-MM-DD". */
+  date: string;
+  plan: JourneyReelPeak;
+}
+
 export const JOURNEY_STATUS_LABEL: Record<JourneyStatus, string> = {
   idea: 'Ide',
   writing: 'Sedang ditulis…',
@@ -263,6 +285,12 @@ export interface JourneyPost {
   animationKey?: string;
   /** When the owner plans to post it, local "YYYY-MM-DDTHH:MM" (filled with the next free slot on approval). */
   scheduledFor?: string;
+  /** The day plan its manual posts follow, when set by hand (posts on slots older than the current ones). */
+  postingPlan?: JourneyPlanName;
+  /** When its manual reels go out, queued two a day apart from YouTube; absent on older posts (then the YouTube slot's plan). */
+  reelSlot?: JourneyReelSlot;
+  /** When its carousel goes out, local "YYYY-MM-DDTHH:MM", queued two a day; absent on older posts (then the plan's). */
+  carouselAt?: string;
   /** Files in data/journey/<id>/. */
   files?: { reel?: string; slides?: string[]; carouselZip?: string };
   posted?: Partial<Record<JourneyPlatform, JourneyUpload>>;
@@ -277,6 +305,10 @@ export interface JourneyPost {
   /** The posting events made in the owner's Google Calendar (see journeyCalendar.ts), by plan task key. */
   calendar?: { events: Record<string, string>; syncedAt: string };
   log: { time: string; by: string; message: string }[];
+  /** 'long' for a long YouTube video; absent for a reel. */
+  format?: JourneyFormat;
+  /** For a long video: the reel post whose theme it tells in full. */
+  sourceId?: string;
 }
 
 // ---------------------------------------------------------------- themes
@@ -453,6 +485,8 @@ export const JOURNEY_REEL_SECONDS = { min: 30, max: 75 } as const;
 /** The journey voice speaks about two words a second (measured on the chosen voice); used to estimate the reel length before voicing. */
 export const JOURNEY_WORDS_PER_SECOND = 2;
 export const JOURNEY_SLIDES = { min: 4, max: 10 } as const;
+/** A long YouTube video's narration: three to five minutes and a half. */
+export const JOURNEY_LONG_SECONDS = { min: 180, max: 330 } as const;
 const MAX_ON_SCREEN_WORDS = 14;
 /** The hook is heard in the first seconds: at most about eight seconds of voice. */
 export const JOURNEY_HOOK_MAX_WORDS = 16;
@@ -470,6 +504,52 @@ export function estimatedReelSeconds(beats: readonly Pick<JourneyBeat, 'narratio
 /** The first sentence of a narration: up to the first full stop, question or exclamation mark, or ellipsis. */
 export function firstSentence(text: string): string {
   return text.trim().split(/(?<=[.?!…])\s+/)[0] ?? '';
+}
+
+/**
+ * Stock phrases every script used to share ("capek…? wajar, itu manusiawi, dengarkan ini dulu"): the owner found the
+ * posts sounding alike whatever their surah. They stay allowed where truly needed, just not post after post.
+ */
+export const JOURNEY_STOCK_PHRASES: readonly { pattern: RegExp; label: string }[] = [
+  { pattern: /\bitu manusiawi\b/i, label: 'itu manusiawi' },
+  { pattern: /\bwajar (?:saja |aja )?(?:kalau|kok|kamu)\b/i, label: 'wajar kalau/kok…' },
+  { pattern: /\bdengarkan ini\b|\bdengar(?:kan)? (?:ayat|surat|kisah) ini dulu\b/i, label: 'dengarkan ini dulu' },
+  { pattern: /\bini untukmu\b|\bada (?:satu )?(?:ayat|kisah) untukmu\b/i, label: 'ini untukmu' },
+  { pattern: /\bkamu (?:tidak|nggak|gak) sendirian\b/i, label: 'kamu tidak sendirian' },
+];
+
+/** How many of the latest other scripts a stock phrase must be absent from before it may be used again. */
+export const JOURNEY_STOCK_PHRASE_RECENT_SCRIPTS = 5;
+/** How many of the latest other hooks must not open on tiredness before a new one may. */
+export const JOURNEY_TIRED_OPENING_RECENT_SCRIPTS = 3;
+
+/** A hook that opens on tiredness, the feeling almost every earlier post opened on. */
+const TIRED_OPENING = /^\s*(?:kalau kamu )?(?:capek|cape|lelah)\b/i;
+
+type PhraseBeat = Pick<JourneyBeat, 'kind' | 'narration' | 'onScreen'>;
+
+const beatText = (beat: PhraseBeat) => `${beat.narration}\n${beat.onScreen}`;
+const opensTired = (beats: readonly PhraseBeat[]) => {
+  const hook = beats[0];
+  return hook?.kind === 'hook' && (TIRED_OPENING.test(hook.narration) || TIRED_OPENING.test(hook.onScreen));
+};
+
+/**
+ * Where a script repeats what the latest other scripts already leaned on: a stock phrase one of them used, or a
+ * tired opening right after another. `recent` holds the other scripts' beats, newest first. Empty when it doesn't.
+ */
+export function stockPhraseProblems(beats: readonly PhraseBeat[], recent: readonly (readonly PhraseBeat[])[]): string[] {
+  const recentText = recent.slice(0, JOURNEY_STOCK_PHRASE_RECENT_SCRIPTS).map((other) => other.map(beatText).join('\n'));
+  const usedLately = JOURNEY_STOCK_PHRASES.filter((phrase) => recentText.some((text) => phrase.pattern.test(text)));
+  const problems: string[] = [];
+  beats.forEach((beat, i) => {
+    const found = usedLately.filter((phrase) => phrase.pattern.test(beatText(beat))).map((phrase) => `"${phrase.label}"`);
+    if (found.length) problems.push(`Beat ${i + 1} memakai ${found.join(', ')}, yang sudah dipakai naskah terbaru; ganti dengan kata-kata yang khas untuk masalah ini`);
+  });
+  if (opensTired(beats) && recent.slice(0, JOURNEY_TIRED_OPENING_RECENT_SCRIPTS).some(opensTired)) {
+    problems.push('Naskah terbaru sudah dibuka dengan "capek/lelah"; buka hook ini dengan masalah atau kejadiannya');
+  }
+  return problems;
 }
 
 /** What makes the hook too slow to hold someone who is scrolling (empty when it is quick enough). */
@@ -513,15 +593,16 @@ export function spokenReferenceBeats(beats: readonly Pick<JourneyBeat, 'narratio
   return beats.flatMap((beat, i) => (SPOKEN_REFERENCE.test(beat.narration) ? [i + 1] : []));
 }
 
-export function journeyScriptProblems(script: JourneyScript): string[] {
+export function journeyScriptProblems(script: JourneyScript, format: JourneyFormat = 'reel'): string[] {
   const problems: string[] = [];
   const beats = script.beats;
   if (beats[0]?.kind === 'hook') problems.push(...hookProblems(beats[0]));
   else problems.push('Beat pertama harus hook');
   if (beats.at(-1)?.kind !== 'cta') problems.push('Beat terakhir harus ajakan singkat untuk bertawakal / berserah kepada Allah');
   const seconds = estimatedReelSeconds(beats);
-  if (seconds < JOURNEY_REEL_SECONDS.min || seconds > JOURNEY_REEL_SECONDS.max) {
-    problems.push(`Narasi ±${seconds} detik; harus ${JOURNEY_REEL_SECONDS.min}–${JOURNEY_REEL_SECONDS.max} detik (±${JOURNEY_WORDS_PER_SECOND} kata per detik)`);
+  const length = format === 'long' ? JOURNEY_LONG_SECONDS : JOURNEY_REEL_SECONDS;
+  if (seconds < length.min || seconds > length.max) {
+    problems.push(`Narasi ±${seconds} detik; harus ${length.min}–${length.max} detik (±${JOURNEY_WORDS_PER_SECOND} kata per detik)`);
   }
   beats.forEach((beat, i) => {
     if (wordCount(beat.onScreen) > MAX_ON_SCREEN_WORDS) problems.push(`Teks layar beat ${i + 1} terlalu panjang (maks ${MAX_ON_SCREEN_WORDS} kata)`);
@@ -531,17 +612,23 @@ export function journeyScriptProblems(script: JourneyScript): string[] {
   if (!script.evidences.length) problems.push('Wajib ada minimal satu dalil dengan sumber');
   const sources = [...script.evidences.map((e) => e.source), ...beats.map((b) => b.source)];
   problems.push(...quranProblems(sources), ...hadithGradeProblems(sources));
-  if (script.slides.length < JOURNEY_SLIDES.min || script.slides.length > JOURNEY_SLIDES.max) {
-    problems.push(`Carousel harus ${JOURNEY_SLIDES.min}–${JOURNEY_SLIDES.max} slide (sekarang ${script.slides.length})`);
-  }
-  if (script.slides[0]?.kind !== 'cover') problems.push('Slide pertama carousel harus cover');
-  if (script.slides.at(-1)?.kind !== 'cta') problems.push('Slide terakhir carousel harus ajakan');
+  // a long video has no carousel of its own (the reel of its theme has one)
+  if (format === 'reel') problems.push(...slideProblems(script.slides));
   const spoken = spokenReferenceBeats(beats);
   if (spoken.length) {
     problems.push(`Jangan bacakan nama kitab/perawi di narasi beat ${spoken.join(', ')}; ceritakan langsung, lalu tulis sumbernya di "source" beat itu (tampil di layar)`);
   }
   const pronouns = allahPronounPlaces(script);
   if (pronouns.length) problems.push(`Sebut "Allah", jangan "Dia", di ${pronouns.join(', ')}`);
+  return problems;
+}
+
+/** What is wrong with a reel's carousel slides. */
+function slideProblems(slides: readonly JourneySlide[]): string[] {
+  const problems: string[] = [];
+  if (slides.length < JOURNEY_SLIDES.min || slides.length > JOURNEY_SLIDES.max) problems.push(`Carousel harus ${JOURNEY_SLIDES.min}–${JOURNEY_SLIDES.max} slide (sekarang ${slides.length})`);
+  if (slides[0]?.kind !== 'cover') problems.push('Slide pertama carousel harus cover');
+  if (slides.at(-1)?.kind !== 'cta') problems.push('Slide terakhir carousel harus ajakan');
   return problems;
 }
 
@@ -716,7 +803,9 @@ export function journeyWaitingForOwner(posts: readonly Pick<JourneyPost, 'status
 }
 
 /** After the owner ticks what is posted: posted once the reel and the carousel are on every one of their platforms. */
-export function statusAfterPosting(posted: JourneyPost['posted'], carouselPosted: JourneyPost['carouselPosted']): JourneyStatus {
+export function statusAfterPosting(posted: JourneyPost['posted'], carouselPosted: JourneyPost['carouselPosted'], format: JourneyFormat = 'reel'): JourneyStatus {
+  // a long video only goes to YouTube
+  if (format === 'long') return posted?.youtube ? 'posted' : 'ready';
   const reelsDone = JOURNEY_REEL_PLATFORMS.every((platform) => posted?.[platform]);
   const carouselsDone = JOURNEY_CAROUSEL_PLATFORMS.every((platform) => carouselPosted?.[platform]);
   return reelsDone && carouselsDone ? 'posted' : 'ready';

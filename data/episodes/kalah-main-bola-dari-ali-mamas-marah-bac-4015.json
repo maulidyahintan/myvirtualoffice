@@ -1,7 +1,7 @@
 {
   "id": "kalah-main-bola-dari-ali-mamas-marah-bac-4015",
   "created": "2026-11-18T01:43:36.223Z",
-  "modified": "2026-12-16T04:47:10.490Z",
+  "modified": "2026-12-20T08:11:16.007Z",
   "status": "scheduled",
   "idea": {
     "title": "Kalah Main Bola dari Ali, Mamas Marah? Baca A'udzubillah",
@@ -593,7 +593,7 @@
     "pageId": "1383005048238430"
   },
   "retention": {
-    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "measuredAt": "2026-12-20T07:09:33.710Z",
     "videoId": "X-beezYyvD4",
     "videoSeconds": 63,
     "scenes": [
@@ -601,33 +601,33 @@
         "scene": 1,
         "start": 1.5,
         "end": 16.766666666666666,
-        "audienceStart": 1.871,
-        "audienceEnd": 1.1613,
-        "leftShare": 0.3793158738642437
+        "audienceStart": 1.8182,
+        "audienceEnd": 1.1212,
+        "leftShare": 0.38334616653833464
       },
       {
         "scene": 2,
         "start": 16.766666666666666,
         "end": 30.43333333333333,
-        "audienceStart": 1.1613,
-        "audienceEnd": 1.0323,
-        "leftShare": 0.11108240764660293
+        "audienceStart": 1.1212,
+        "audienceEnd": 1,
+        "leftShare": 0.10809846592936134
       },
       {
         "scene": 3,
         "start": 30.433333333333334,
         "end": 40.43333333333334,
-        "audienceStart": 1.0323,
-        "audienceEnd": 1.0323,
+        "audienceStart": 1,
+        "audienceEnd": 1,
         "leftShare": 0
       },
       {
         "scene": 4,
         "start": 40.43333333333333,
         "end": 60.56666666666666,
-        "audienceStart": 1.0323,
-        "audienceEnd": 0.9031999999999999,
-        "leftShare": 0.12506054441538328
+        "audienceStart": 1,
+        "audienceEnd": 0.8484999999999999,
+        "leftShare": 0.15150000000000008
       }
     ]
   }

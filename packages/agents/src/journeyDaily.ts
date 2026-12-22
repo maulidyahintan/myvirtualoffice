@@ -8,8 +8,10 @@ import {
   getJourneyPost,
   isBusy,
   isDailyJourneyDue,
+  isLongJourney,
   isoToLocal,
   journeyRetryCommand,
+  longVideoMadeOn,
   listJourneyPosts,
   loadConfig,
   markBusy,
@@ -19,7 +21,7 @@ import {
   setJourneyStatus,
   writeJsonAtomic,
 } from '@kantor/shared';
-import { researchJourney, writeJourney } from './journey.ts';
+import { makeLongJourneyVideo, researchJourney, writeJourney } from './journey.ts';
 import { writeJourneyCaptions } from './journeyCaptions.ts';
 import { renderJourney } from './journeyRender.ts';
 import { voiceJourney } from './journeyVoice.ts';
@@ -66,11 +68,27 @@ export async function runDailyJourneyIfDue(): Promise<void> {
 }
 
 /**
+ * Today's long YouTube video, once a day after the daily journey time: written from the next approved reel's theme
+ * and left waiting for the owner's check. A day's failure is not retried the same day (its post stays, failed).
+ */
+export async function runDailyLongVideoIfDue(): Promise<void> {
+  const cfg = loadConfig();
+  const settings = cfg.dailyJourney ?? DEFAULT_DAILY_JOURNEY;
+  const [date, time] = isoToLocal(new Date().toISOString(), cfg.timeZone).split('T');
+  const madeToday = longVideoMadeOn(listJourneyPosts(), date, (iso) => isoToLocal(iso, cfg.timeZone).slice(0, 10));
+  if (!isDailyJourneyDue(settings, date, time, madeToday ? date : undefined)) return console.log('Video panjang harian: belum waktunya, nonaktif, atau sudah dibuat hari ini');
+  const post = await makeLongJourneyVideo();
+  console.log(post ? `✅ Video panjang harian: naskah "${post.script?.title}" menunggu diperiksa` : 'Video panjang harian: belum ada reel disetujui yang bisa dibuat versi panjangnya');
+}
+
+/**
  * After the owner approves the script: the platform captions (once), every beat voiced, then the render once all
  * are voiced. Captions that fail to come leave the shared caption in place; they never hold the reel back.
  */
 export async function produceJourney(id: string): Promise<void> {
-  if (!getJourneyPost(id)?.captions) {
+  const post = getJourneyPost(id);
+  // a long video only goes to YouTube, with the description its writer wrote
+  if (!post?.captions && !(post && isLongJourney(post))) {
     await writeJourneyCaptions(id).catch((error: unknown) => console.warn(`Caption per platform untuk ${id} gagal, memakai caption umum:`, error instanceof Error ? error.message : error));
   }
   const voiced = await voiceJourney(id);

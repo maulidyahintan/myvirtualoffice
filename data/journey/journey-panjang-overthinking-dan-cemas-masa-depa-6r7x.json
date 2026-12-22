@@ -1,0 +1,222 @@
+{
+  "id": "journey-panjang-overthinking-dan-cemas-masa-depa-6r7x",
+  "status": "needs_script_approval",
+  "format": "long",
+  "sourceId": "journey-overthinking-dan-cemas-masa-depan-wuda",
+  "created": "2026-12-21T12:58:42.381Z",
+  "updated": "2026-12-21T13:02:16.338Z",
+  "idea": {
+    "theme": "overthinking dan cemas masa depan",
+    "feeling": "tiap malam berfikir bagaimana cara mendapatkan uang, bagaimana masa depan keluarga, bagaimana caranya mendapatkan ini itu banyak sekali pikiran dunia",
+    "angle": "tawakal itu melangkah, lalu menitipkan hasilnya, bukan berhenti melangkah",
+    "evidence": "Ath Thalaq 3"
+  },
+  "log": [
+    {
+      "time": "2026-12-21T12:58:42.381Z",
+      "by": "orchestrator",
+      "message": "Video YouTube panjang dari reel \"Overthinking Tiap Malam: Tawakal Itu Melangkah, Lalu Menitipkan Hasilnya (QS. Ath-Thalaq: 2–3)\""
+    },
+    {
+      "time": "2026-12-21T12:58:42.394Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-21T13:00:51.975Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-21T13:02:16.338Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    }
+  ],
+  "note": "Naskah siap diperiksa",
+  "script": {
+    "title": "[YouTube Panjang] Overthinking Tiap Malam soal Uang & Masa Depan: Tawakal Itu Melangkah, Lalu Menitipkan Hasilnya (QS. Ath-Thalaq: 2–3)",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Tiap malam kepikiran uang dan masa depan keluarga? Ada ayat yang menenangkan untukmu.",
+        "onScreen": "Tiap malam kepikiran uang dan masa depan? Ini untukmu"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Lampu kamar sudah mati. Anak-anak sudah tidur. Tapi kepalamu justru makin ramai. Bulan depan bayar apa dulu? Cicilan, uang sekolah, uang dapur. Kamu buka aplikasi bank, lalu menutupnya lagi.",
+        "onScreen": "Lampu sudah mati, tapi kepalamu makin ramai"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Kamu mikirin cara dapat uang tambahan. Mikirin orang tua yang makin sepuh. Mikirin rumah yang belum terbeli. Satu pikiran selesai, datang sepuluh lagi. Tahu-tahu, sudah jam dua pagi.",
+        "onScreen": "Satu pikiran selesai, datang sepuluh lagi"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Kamu nggak sendirian. Cemas soal hari esok itu manusiawi. Itu tanda kamu sayang sama orang-orang yang kamu perjuangkan. Cuma, hatimu nggak diciptakan untuk memikul semuanya sendirian.",
+        "onScreen": "Cemasmu tanda kamu sayang mereka"
+      },
+      {
+        "kind": "verse",
+        "narration": "Untuk malam-malam seperti ini, Allah sudah menitipkan sebuah janji. Siapa yang bertakwa kepada Allah, Allah akan membukakan jalan keluar untuknya. Takwa itu menjaga diri dari yang Allah larang. Termasuk saat mencari uang, tetap pilih yang halal.",
+        "onScreen": "Siapa bertakwa, Allah bukakan jalan keluar",
+        "arabic": "وَمَن يَتَّقِ اللَّهَ يَجْعَل لَّهُ مَخْرَجًا",
+        "source": "QS. Ath-Thalaq: 2"
+      },
+      {
+        "kind": "verse",
+        "narration": "Lalu Allah memberinya rezeki dari arah yang tak pernah ia sangka. Siapa yang bertawakal kepada Allah, Allah yang mencukupinya. Urusan Allah pasti terlaksana. Allah sudah menetapkan ukuran untuk segala sesuatu.",
+        "onScreen": "Siapa bertawakal kepada Allah, Allah yang mencukupinya",
+        "arabic": "وَيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُ ۚ وَمَن يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ ۚ إِنَّ اللَّهَ بَالِغُ أَمْرِهِ ۚ قَدْ جَعَلَ اللَّهُ لِكُلِّ شَيْءٍ قَدْرًا",
+        "source": "QS. Ath-Thalaq: 3"
+      },
+      {
+        "kind": "story",
+        "narration": "Coba resapi kata mencukupi. Artinya, orang yang bersandar pada Allah, cukup Allah yang mengurus keperluannya. Bukan separuh. Bukan sebagian. Cukup.",
+        "onScreen": "Bersandar pada Allah, cukup Allah yang mengurus",
+        "source": "Tafsir Ibnu Katsir, QS. Ath-Thalaq: 3"
+      },
+      {
+        "kind": "story",
+        "narration": "Di ujung ayat tadi, Allah bilang semua sudah ada ukurannya. Termasuk rezekimu. Bahkan sejak kamu masih di dalam kandungan, rezekimu sudah tertulis. Begadang memikirkannya tidak membuatnya bertambah. Overthinking tidak menambah rezeki. Tapi bisa menghabiskan tenangmu.",
+        "onScreen": "Overthinking tidak menambah rezeki. Tapi bisa menghabiskan tenangmu.",
+        "source": "QS. Ath-Thalaq: 3; Tafsir Ibnu Katsir; HR. Bukhari no. 3208, Muslim no. 2643"
+      },
+      {
+        "kind": "story",
+        "narration": "Lalu, apa kita diam saja menunggu? Ternyata tidak. Dulu, ada seseorang bertanya ke Nabi. Untaku kulepas saja, lalu aku bertawakal? Atau kuikat dulu?",
+        "onScreen": "Untaku kulepas saja, lalu bertawakal?"
+      },
+      {
+        "kind": "story",
+        "narration": "Nabi menjawab singkat. Ikat dulu untamu, lalu bertawakallah.",
+        "onScreen": "Ikat dulu untamu, lalu bertawakallah",
+        "arabic": "اعْقِلْهَا وَتَوَكَّلْ",
+        "source": "HR. At-Tirmidzi no. 2517, dihasankan Al-Albani"
+      },
+      {
+        "kind": "story",
+        "narration": "Jadi tawakal bukan berhenti melangkah. Kamu tetap kerja. Tetap usaha. Tetap mengikat untamu. Lalu hasilnya kamu titipkan pada Allah. Bagianmu ikhtiar. Bagian Allah, hasilnya.",
+        "onScreen": "Bagianmu ikhtiar. Bagian Allah hasilnya."
+      },
+      {
+        "kind": "story",
+        "narration": "Nabi juga memberi gambaran yang indah. Kalau kalian benar-benar bertawakal pada Allah… Allah akan memberi rezeki seperti burung. Pagi berangkat dengan perut kosong. Sore pulang dengan perut kenyang.",
+        "onScreen": "Pagi pergi dengan perut kosong, sore pulang kenyang",
+        "arabic": "لَوْ أَنَّكُمْ كُنْتُمْ تَوَكَّلُونَ عَلَى اللَّهِ حَقَّ تَوَكُّلِهِ لَرُزِقْتُمْ كَمَا تُرْزَقُ الطَّيْرُ، تَغْدُو خِمَاصًا وَتَرُوحُ بِطَانًا",
+        "source": "HR. At-Tirmidzi no. 2344, hasan shahih"
+      },
+      {
+        "kind": "story",
+        "narration": "Burung itu nggak tahu besok makan di mana. Tapi ia tetap terbang keluar sarang. Ia nggak memikul hari esok. Ia cukup terbang, hari ini.",
+        "onScreen": "Burung tak memikul hari esok. Ia cukup terbang hari ini."
+      },
+      {
+        "kind": "feeling",
+        "narration": "Kamu juga begitu. Kamu nggak diminta memikul hari esok. Kamu cuma diminta melangkah, hari ini.",
+        "onScreen": "Kamu tak diminta memikul hari esok. Cukup melangkah hari ini."
+      },
+      {
+        "kind": "step",
+        "narration": "Malam ini, ambil kertas. Tulis satu langkah kecil untuk besok. Satu saja. Misalnya, kirim satu lamaran. Atau catat pengeluaran hari ini.",
+        "onScreen": "Tulis 1 langkah kecil untuk besok. Satu saja."
+      },
+      {
+        "kind": "step",
+        "narration": "Besok pagi, kerjakan langkah itu. Sekecil apa pun. Itulah caramu mengikat unta. Sisanya, biarkan Allah yang mengurus.",
+        "onScreen": "Kerjakan langkah itu. Itulah caramu mengikat unta."
+      },
+      {
+        "kind": "step",
+        "narration": "Kalau pikiran datang lagi tengah malam, jangan dilawan dengan scroll. Ambil wudhu. Shalat dua rakaat. Lalu ceritakan semuanya pada Allah, apa adanya.",
+        "onScreen": "Cemas tengah malam? Wudhu, shalat, ceritakan pada Allah"
+      },
+      {
+        "kind": "step",
+        "narration": "Sebelum tidur, tarik napas pelan. Lalu bisikkan: Cukuplah Allah bagiku. Tidak ada tuhan selain Allah. Hanya kepada Allah aku bertawakal.",
+        "onScreen": "Bisikkan: Cukuplah Allah bagiku",
+        "arabic": "حَسْبِيَ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ ۖ عَلَيْهِ تَوَكَّلْتُ",
+        "source": "QS. At-Taubah: 129"
+      },
+      {
+        "kind": "verse",
+        "narration": "Dan ingat satu hal. Allah tidak pernah mengantuk, dan tidak pernah tidur. Pikiranmu boleh ramai. Tapi Allah tetap terjaga. Jadi, kamu boleh tidur.",
+        "onScreen": "Allah tidak pernah tidur. Jadi kamu boleh tidur.",
+        "arabic": "لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ",
+        "source": "QS. Al-Baqarah: 255"
+      },
+      {
+        "kind": "cta",
+        "narration": "Mari kita lebih bertawakal. Melangkah hari ini, lalu titipkan hari esok kepada Allah, agar hati lebih tenang.",
+        "onScreen": "Titipkan hari esok kepada Allah, hati akan lebih tenang 🤍"
+      }
+    ],
+    "evidences": [
+      {
+        "text": "\"…Barang siapa bertakwa kepada Allah, Allah akan membukakan jalan keluar baginya. Dan Allah memberinya rezeki dari arah yang tidak disangka-sangkanya. Dan barang siapa bertawakal kepada Allah, Allah akan mencukupkan (keperluan)nya. Sesungguhnya Allah melaksanakan urusan-Nya. Sungguh, Allah telah mengadakan ketentuan bagi setiap sesuatu.\"",
+        "source": "QS. Ath-Thalaq: 2–3"
+      },
+      {
+        "text": "Makna \"fahuwa hasbuh\": Allah yang mencukupi orang yang bersandar (bertawakal) kepada-Nya. Ujung ayat \"qad ja'alallahu likulli syai'in qadra\": Allah telah menetapkan ukuran bagi segala sesuatu.",
+        "source": "Tafsir Ibnu Katsir, QS. Ath-Thalaq: 3"
+      },
+      {
+        "text": "Hadits Ibnu Mas'ud: janin di dalam rahim, lalu diutus malaikat dan diperintahkan menulis empat perkara: rezekinya, ajalnya, amalnya, dan celaka atau bahagianya.",
+        "source": "HR. Bukhari no. 3208, Muslim no. 2643"
+      },
+      {
+        "text": "Seseorang bertanya: \"Wahai Rasulullah, apakah aku ikat untaku lalu bertawakal, atau aku lepaskan lalu bertawakal?\" Beliau menjawab: \"Ikatlah, lalu bertawakallah.\" (اعْقِلْهَا وَتَوَكَّلْ)",
+        "source": "HR. At-Tirmidzi no. 2517, dihasankan Al-Albani"
+      },
+      {
+        "text": "\"Seandainya kalian bertawakal kepada Allah dengan sebenar-benarnya tawakal, niscaya kalian diberi rezeki sebagaimana burung diberi rezeki; pergi di pagi hari dalam keadaan lapar dan pulang di sore hari dalam keadaan kenyang.\"",
+        "source": "HR. At-Tirmidzi no. 2344, hasan shahih"
+      },
+      {
+        "text": "\"Cukuplah Allah bagiku; tidak ada tuhan selain Dia. Hanya kepada-Nya aku bertawakal, dan Dia adalah Tuhan yang memiliki 'Arsy yang agung.\"",
+        "source": "QS. At-Taubah: 129"
+      },
+      {
+        "text": "\"…Allah tidak mengantuk dan tidak tidur…\" (bagian dari Ayat Kursi)",
+        "source": "QS. Al-Baqarah: 255"
+      }
+    ],
+    "caption": "Untuk kamu yang tiap malam susah tidur karena overthinking. Mikirin uang, cicilan, masa depan keluarga, dan cara dapetin ini itu. Kepala ramai, padahal badan sudah capek.\n\nVideo ini menemani kamu yang cemas soal masa depan. Isinya janji Allah tentang rezeki dan tawakal di surat Ath-Thalaq ayat 2–3: siapa yang bertakwa, Allah bukakan jalan keluar, dan siapa yang bertawakal kepada Allah, Allah yang mencukupinya. Takwa juga berarti tetap memilih jalan yang halal saat mencari uang. Rezekimu sudah ada ukurannya, bahkan sudah tertulis sejak dalam kandungan. Kita juga belajar bahwa tawakal bukan berhenti berusaha, lewat pesan Nabi ﷺ, \"Ikat dulu untamu, lalu bertawakallah\", dan gambaran burung yang pagi pergi dengan perut kosong lalu sore pulang kenyang. Di akhir video ada langkah kecil yang bisa kamu lakukan malam ini: menulis satu langkah untuk besok, mengerjakannya, shalat dan bercerita kepada Allah saat cemas datang, lalu membisikkan \"Cukuplah Allah bagiku\" sebelum tidur.\n\nSumber dalil:\n- QS. Ath-Thalaq: 2–3\n- Tafsir Ibnu Katsir, QS. Ath-Thalaq: 3\n- HR. Bukhari no. 3208, Muslim no. 2643 (rezeki ditulis sejak dalam kandungan)\n- HR. At-Tirmidzi no. 2517, dihasankan Al-Albani (ikatlah untamu, lalu bertawakal)\n- HR. At-Tirmidzi no. 2344, hasan shahih (rezeki seperti burung)\n- QS. At-Taubah: 129\n- QS. Al-Baqarah: 255\n\nKamu tidak diminta memikul hari esok, cukup melangkah hari ini. Mari kita lebih bertawakal dan titipkan hari esok kepada Allah, agar hati lebih tenang malam ini. 🤍",
+    "hashtags": [
+      "overthinking",
+      "cemas masa depan",
+      "tawakal",
+      "rezeki",
+      "renungan islami",
+      "ath thalaq ayat 2 3",
+      "hasbiyallah",
+      "susah tidur",
+      "motivasi islami",
+      "kajian islam",
+      "pengingat diri",
+      "muslimah",
+      "rezeki dari arah tak disangka",
+      "tenang hati"
+    ],
+    "shortTitle": "Overthinking Tiap Malam soal Uang & Masa Depan? Tawakal Menurut QS. Ath-Thalaq 2–3",
+    "voice": "male",
+    "slides": []
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "Syariat: dalil sudah dicek. Teks Arab QS. Ath-Thalaq: 2–3, potongan At-Taubah: 129, dan potongan Al-Baqarah: 255 sesuai mushaf. Hadits Bukhari 3208/Muslim 2643 shahih. Tirmidzi 2517 dihasankan Al-Albani. Tirmidzi 2344 hasan shahih, teks Arabnya cocok. Tidak ada visualisasi Nabi/sahabat, tidak ada huruf Arab atau transliterasi di narasi, kata 'Dia' tidak dipakai di narasi.",
+      "Beat verse pertama (Ath-Thalaq: 2), saran kecil: takwa sekarang hanya dijelaskan sebagai 'menjaga diri dari yang Allah larang'. Biar lengkap, ganti jadi: 'Takwa itu menjalankan perintah Allah dan menjauhi larangan-Nya.'",
+      "Beat doa sebelum tidur, saran kecil: tulis sumber 'QS. At-Taubah: 129 (sebagian)' karena ayat yang dikutip hanya potongan.",
+      "Daftar dalil (evidences), saran kecil: terjemahan At-Taubah: 129 masih memakai 'Dia' dan '-Nya'. Kalau teks ini tampil di layar atau deskripsi, ganti dengan 'Allah'.",
+      "Hook kuat: kalimat pertama 8 kata, seluruh hook 13 kata, langsung menyebut keadaan penonton dan memberi alasan untuk terus menonton. Tiga beat perasaan di 30 detik pertama sangat nyata (lampu kamar mati, buka aplikasi bank lalu ditutup lagi, jam dua pagi), jadi orang akan bertahan.",
+      "Alur mengalir: ayat → makna 'mencukupi' → rezeki sudah ada ukurannya → jembatan 'apa kita diam saja?' → hadits unta → burung → langkah kecil → 'Allah tidak tidur, jadi kamu boleh tidur'. Sudut 'tawakal itu melangkah, lalu menitipkan hasilnya' tersampaikan jelas.",
+      "Kalimat yang layak di-screenshot: 'Overthinking tidak menambah rezeki. Tapi bisa menghabiskan tenangmu.' dan 'Allah tidak pernah tidur. Jadi kamu boleh tidur.'",
+      "Beat ajakan penutup, saran kecil: kalimat kedua 13 kata. Pecah jadi: 'Melangkah hari ini. Lalu titipkan hari esok kepada Allah, agar hati lebih tenang.'",
+      "Suara: penonton kebanyakan muslimah dan beat kedua menyebut 'anak-anak sudah tidur'. Suara laki-laki tetap wajar, tapi suara perempuan bisa terasa lebih dekat seperti sahabat. Silakan pertimbangkan."
+    ]
+  }
+}
