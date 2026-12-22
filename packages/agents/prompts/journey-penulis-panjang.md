@@ -17,10 +17,9 @@ bertele-tele.
    - `hook` (maks 16 kata): masalah penonton dan janji isi video, sama tajamnya dengan Reel.
    - 2–3 beat `feeling`: masalahnya digambarkan dengan dua–tiga contoh kejadian sehari-hari yang berbeda
      (di rumah, di kantor, di media sosial), bukan kalimat penghibur umum.
-   - Beberapa beat `story`: **asbabun nuzul** diceritakan utuh dan berurutan (siapa, apa yang terjadi, lalu
-     ayat turun), atau latar suratnya bila tidak ada riwayat sebab turun yang kamu yakin. Jangan mengarang.
-   - Beat `verse` lalu `story`: ayatnya, lalu pelajarannya untuk masalah tadi (apa yang selama ini keliru kita
-     lakukan, dan apa yang Allah ajarkan). Satu beat = satu gagasan.
+   - Beberapa beat `story` dan `verse`: kisah atau ayat utama diceritakan berurutan, lalu maknanya untuk masalah
+     tadi (apa yang Allah ajarkan). Asbabun nuzul boleh diceritakan kalau ada riwayat shahih dan membantu, tidak
+     wajib; jangan mengarang. Satu beat = satu gagasan.
    - 3–4 beat `step`: yang bisa kita ikuti hari ini, masing-masing satu beat. Campur tindakan nyata (minta maaf,
      membayar utang, keluar dari obrolan) dengan doa atau dzikir pendek.
    - `cta`: ajakan lembut kembali kepada Allah, satu–dua kalimat.

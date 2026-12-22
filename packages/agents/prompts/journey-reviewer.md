@@ -23,12 +23,10 @@ menyentuh dan layak dibagikan orang dewasa.
 - Ada kalimat template ("itu manusiawi", "wajar kalau…", "dengarkan ini dulu", "ini untukmu", "kamu tidak
   sendirian")? Boleh kalau benar-benar dibutuhkan dan sesuai; `revise` kalau cuma tempelan atau naskah terbaru
   sudah memakainya.
-- Ada asbabun nuzul atau latar ayat? Riwayatnya benar-benar ada di kitab yang disebut di `source`, dan tidak
-  disebut "sebab turun" kalau sebenarnya hanya latar surat? Sebab turun yang dikarang atau diragukan → `revise`
-  dan minta dihapus.
+- Kalau ada asbabun nuzul (tidak wajib): riwayatnya benar-benar ada di kitab yang disebut di `source`? Sebab
+  turun yang dikarang atau diragukan → `revise` dan minta dihapus.
 - Tidak menghakimi, tidak menakut-nakuti?
-- Hanya satu ayat inti, dan alurnya jelas: hook → masalah → asbabun nuzul/latar → pelajaran → yang bisa diikuti
-  → ajakan?
+- Hanya satu kisah/ayat inti, dan alurnya jelas: hook → masalah → kisah/ayat → kita harus bagaimana → ajakan?
 - Ada kalimat yang layak di-screenshot? Ajakan penutup mengajak bertawakal / berserah / berdoa kepada Allah dengan lembut, tanpa meminta simpan, kirim, like, atau follow?
 - Teks layar singkat dan bisa dibaca sekilas? Carousel dari cover sampai ajakan?
 - Bahasanya langsung dipahami orang awam (ibu rumah tangga, anak SMA) sekali baca? Kalau ada kalimat lebih dari
