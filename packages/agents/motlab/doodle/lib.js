@@ -10,14 +10,20 @@ const SOCIALS = beatsData.SOCIALS ?? [];
 /** A long YouTube video is drawn 16:9; a reel (and every project written before) 9:16. */
 const WIDE = beatsData.FORMAT === 'long';
 
-export const W = WIDE ? 1920 : 1080, H = WIDE ? 1080 : 1920;
+/**
+ * Scenes always draw on the reel's 1080×1920 canvas (`W`, `H`), so the animator writes one kind of scene whatever the
+ * format; on a wide video the screen is 1920×1080 (`SW`, `SH`) and the scene's picture area is fitted into its left
+ * panel (see PANEL).
+ */
+export const W = 1080, H = 1920;
+const SW = WIDE ? 1920 : W, SH = WIDE ? 1080 : H;
 /**
  * Where the words go. The reel stacks them (title or verse on top, picture, subtitles); the wide video puts the hook
  * title and the verse in a column on the right, the picture on the left, the subtitles along the bottom.
  */
 const LAYOUT = WIDE
-  ? { subtitleY: 925, subtitleWidth: 1500, textColumnX: 1440, textColumnWidth: 760, textTop: 150, textBottom: 790, sourceY: 72, watermarkY: 848, watermarkSpread: 1.7 }
-  : { subtitleY: 1430, subtitleWidth: W - 160, textColumnX: W / 2, textColumnWidth: 920, textTop: 250, textBottom: 520, sourceY: 250, watermarkY: 1292, watermarkSpread: 1 };
+  ? { subtitleY: 972, subtitleWidth: 1640, textColumnX: 1420, textColumnWidth: 740, textTop: 150, textBottom: 790, sourceY: 72, watermarkY: 902, watermarkSpread: 1.7 }
+  : { subtitleY: 1430, subtitleWidth: SW - 160, textColumnX: W / 2, textColumnWidth: 920, textTop: 250, textBottom: 520, sourceY: 250, watermarkY: 1292, watermarkSpread: 1 };
 export const C = {
   night: '#1B2140', dusk: '#46385E', dawn: '#B97E7A', glow: '#F1CFA0', cream: '#F7F1E6', gold: '#D9B26F', dim: 'rgba(247,241,230,0.36)', rose: '#E09A8C',
 };
@@ -87,14 +93,14 @@ const mix = (a, b, k) => { const p = (h) => [1, 3, 5].map((i) => parseInt(h.slic
 function sky(g, k, t) {
   const top = k < 0.6 ? mix(C.night, C.dusk, k / 0.6) : mix(C.dusk, '#7A5C7E', (k - 0.6) / 0.4);
   const bottom = k < 0.5 ? mix(C.dusk, C.dawn, k / 0.5) : mix(C.dawn, '#E8B48E', (k - 0.5) / 0.5);
-  const grad = g.createLinearGradient(0, 0, 0, H);
+  const grad = g.createLinearGradient(0, 0, 0, SH);
   grad.addColorStop(0, top); grad.addColorStop(1, bottom);
-  g.fillStyle = grad; g.fillRect(0, 0, W, H);
-  glow(g, W / 2, H * 1.05, 900, C.glow, 0.25 + 0.35 * k);
+  g.fillStyle = grad; g.fillRect(0, 0, SW, SH);
+  glow(g, SW / 2, SH * 1.05, 900, C.glow, 0.25 + 0.35 * k);
   for (let i = 0; i < 46; i++) {
     const twinkle = 0.5 + 0.5 * Math.sin(t * 1.3 + i * 2.1);
     g.fillStyle = `rgba(247,241,230,${(0.55 - 0.5 * k) * twinkle})`;
-    g.beginPath(); g.arc(hash(i) * W, hash(i + 99) * H * 0.55, 1.5 + hash(i + 7) * 2.2, 0, Math.PI * 2); g.fill();
+    g.beginPath(); g.arc(hash(i) * SW, hash(i + 99) * SH * 0.55, 1.5 + hash(i + 7) * 2.2, 0, Math.PI * 2); g.fill();
   }
 }
 
@@ -139,7 +145,7 @@ function subtitle(g, t, beat) {
   let index = 0;
   lines.forEach((ln, row) => {
     const width = g.measureText(ln.join(' ')).width;
-    let x = (W - width) / 2;
+    let x = (SW - width) / 2;
     const y = LAYOUT.subtitleY + row * size * 1.32 + (1 - enter) * 18;
     for (const word of ln) {
       g.globalAlpha = base * enter * (index < lit ? 1 : 0.38);
@@ -165,12 +171,12 @@ const VERSE_ROW_PX = 88;
  */
 export function verse(g, beat, alpha, y = VERSE_TOP_Y) {
   // on a carousel slide the slide writes its own verse below the drawing
-  if (!beat.arabic || slideMode) return;
+  if (!beat.arabic || slideMode || WIDE) return;
   g.save();
   g.globalAlpha = alpha; g.textAlign = 'center'; g.direction = 'rtl'; g.fillStyle = C.cream;
   g.shadowColor = 'rgba(16,18,38,0.6)'; g.shadowBlur = 14;
   g.font = '500 50px Naskh';
-  const lines = wrap(g, beat.arabic.split(/\s+/), WIDE ? LAYOUT.textColumnWidth : W - 180);
+  const lines = wrap(g, beat.arabic.split(/\s+/), WIDE ? LAYOUT.textColumnWidth : SW - 180);
   const height = lines.length * VERSE_ROW_PX + 10;
   const top = WIDE ? (LAYOUT.textTop + LAYOUT.textBottom - height) / 2 + 40 : Math.max(y, VERSE_TOP_Y);
   lines.forEach((ln, row) => g.fillText(ln.join(' '), LAYOUT.textColumnX, top + row * VERSE_ROW_PX));
@@ -183,14 +189,14 @@ export function verse(g, beat, alpha, y = VERSE_TOP_Y) {
 }
 
 /** The source of a beat without Arabic (a story or a scholar's words), at the top where verse sources sit. */
-const SOURCE_LABEL = { y: LAYOUT.sourceY, size: 30, maxWidth: W - 160 };
+const SOURCE_LABEL = { y: LAYOUT.sourceY, size: 30, maxWidth: SW - 160 };
 function sourceLabel(g, beat, alpha) {
   if (beat.arabic || !beat.source || slideMode) return;
   g.save();
   g.globalAlpha = alpha; g.textAlign = 'center'; g.direction = 'ltr'; g.fillStyle = C.gold;
   g.shadowColor = 'rgba(16,18,38,0.6)'; g.shadowBlur = 10;
   g.font = `700 ${SOURCE_LABEL.size}px Jakarta`;
-  g.fillText(beat.source, W / 2, SOURCE_LABEL.y, SOURCE_LABEL.maxWidth);
+  g.fillText(beat.source, SW / 2, SOURCE_LABEL.y, SOURCE_LABEL.maxWidth);
   g.restore();
 }
 
@@ -210,7 +216,7 @@ const fonts = [
  */
 const WATERMARK = { y: LAYOUT.watermarkY, alpha: 0.42, size: 24, drift: 26, spots: [0, -150, 120, -70, 160, -130, 60] };
 function watermark(g, index, t) {
-  const x = W / 2 + (WATERMARK.spots[index % WATERMARK.spots.length] + Math.sin(t * 0.35 + index) * WATERMARK.drift) * LAYOUT.watermarkSpread;
+  const x = SW / 2 + (WATERMARK.spots[index % WATERMARK.spots.length] + Math.sin(t * 0.35 + index) * WATERMARK.drift) * LAYOUT.watermarkSpread;
   g.save();
   g.globalAlpha = WATERMARK.alpha; g.textAlign = 'center'; g.textBaseline = 'middle'; g.direction = 'ltr';
   g.letterSpacing = '1px'; g.font = `500 ${WATERMARK.size}px Jakarta`; g.fillStyle = C.cream;
@@ -230,15 +236,15 @@ function socials(g, alpha, top, scale = 1) {
   g.save();
   g.globalAlpha *= alpha;
   g.fillStyle = 'rgba(16,18,38,0.32)';
-  g.beginPath(); g.roundRect(W / 2 - width / 2, top, width, height, 28 * scale); g.fill();
+  g.beginPath(); g.roundRect(SW / 2 - width / 2, top, width, height, 28 * scale); g.fill();
   g.textAlign = 'center'; g.textBaseline = 'middle'; g.direction = 'ltr';
   g.shadowColor = 'rgba(16,18,38,0.5)'; g.shadowBlur = 8;
   SOCIALS.forEach((s, i) => {
     const y = top + (SOCIAL_CARD_PAD_PX + 12 + i * SOCIAL_ROW_PX) * scale;
     g.letterSpacing = `${3 * scale}px`;
-    g.font = `700 ${Math.round(20 * scale)}px Jakarta`; g.fillStyle = C.gold; g.fillText(s.platforms.toUpperCase(), W / 2, y);
+    g.font = `700 ${Math.round(20 * scale)}px Jakarta`; g.fillStyle = C.gold; g.fillText(s.platforms.toUpperCase(), SW / 2, y);
     g.letterSpacing = '0px';
-    g.font = `500 ${Math.round(34 * scale)}px Lora`; g.fillStyle = C.cream; g.fillText(s.name, W / 2, y + SOCIAL_NAME_OFFSET_PX * scale);
+    g.font = `500 ${Math.round(34 * scale)}px Lora`; g.fillStyle = C.cream; g.fillText(s.name, SW / 2, y + SOCIAL_NAME_OFFSET_PX * scale);
   });
   g.restore();
 }
@@ -288,6 +294,156 @@ function endCardShown(t, beat) {
 /** The hook's picture starts this far in, so the first frame already shows it half drawn instead of an empty sky. */
 const HOOK_HEAD_START_SECONDS = 0.8;
 
+// ---- the wide (16:9) YouTube video: picture panel on the left, a card of words on the right, hills, subtitle band ----
+
+/**
+ * Where a scene's picture lands on the wide screen: the reel's picture area (y SCENE_TOP–SCENE_BOTTOM, the whole
+ * width) shrunk into the left panel, so the drawing fills half the screen instead of floating small in the sky.
+ */
+const PANEL = { x: 60, y: 184, scale: 0.82, sceneTop: 440 };
+/** Where the drawn ground of a scene (reel y ±1210) lands, so the hills across the screen meet it. */
+const HORIZON_Y = PANEL.y + (1210 - PANEL.sceneTop) * PANEL.scale;
+/** The card of words on the right: label, key line or verse, source. */
+const CARD = { x: 990, y: 110, width: 860, height: 640, minHeight: 380, pad: 60, radius: 36, riseSeconds: 0.5, risePx: 22 };
+const CARD_TEXT_WIDTH = CARD.width - CARD.pad * 2;
+const CARD_CENTER_X = CARD.x + CARD.width / 2;
+/** How far below its label the gold stroke runs (px). */
+const RULE_OFFSET_PX = 8;
+const HEADLINE = { size: 76, hookSize: 96, minSize: 48, lineHeight: 1.14 };
+const SUBTITLE_BAND = { top: 872, alpha: 0.42 };
+const PROGRESS = { height: 6, gapPx: 4 };
+
+/** How many step beats come before each beat (1-based for a step), so the card can say "Langkah 2 dari 4". */
+const STEP_NUMBER = BEATS.map((_, i) => BEATS.slice(0, i + 1).filter((b) => b.kind === 'step').length);
+const STEP_TOTAL = BEATS.filter((b) => b.kind === 'step').length;
+const HADITH_SOURCE = /\bHR\b|Bukhari|Muslim|Tirmidzi|Abu Dawud|Ahmad/i;
+
+/** The small gold label of a beat's card: which part of the video this is. */
+function cardLabel(beat, index) {
+  switch (beat.kind) {
+    case 'feeling': return 'MASALAHNYA';
+    case 'story': return beat.source ? 'KISAHNYA' : 'PELAJARANNYA';
+    case 'verse': return HADITH_SOURCE.test(beat.source ?? '') && !/\bQS\b/.test(beat.source ?? '') ? 'SABDA NABI ﷺ' : 'FIRMAN ALLAH';
+    case 'step': return STEP_TOTAL > 1 ? `LANGKAH ${STEP_NUMBER[index]} DARI ${STEP_TOTAL}` : 'LANGKAH KECIL';
+    case 'cta': return 'PENUTUP';
+    default: return '';
+  }
+}
+
+/** Lines of a text in a font, shrunk from `size` until they fit `maxHeight`. */
+function fitLines(g, text, family, weight, size, minSize, maxHeight, lineHeight) {
+  const words = (text || '').split(/\s+/).filter(Boolean);
+  for (;;) {
+    g.font = `${weight} ${size}px ${family}`;
+    const lines = wrap(g, words, CARD_TEXT_WIDTH);
+    if (lines.length * size * lineHeight <= maxHeight || size <= minSize) return { lines: lines.map((l) => l.join(' ')), size };
+    size -= 4;
+  }
+}
+
+/** The blocks of words in a beat's card, top to bottom: label, then the verse (Arabic, source, gist) or the key line and source. */
+function cardBlocks(g, beat, index) {
+  const blocks = [];
+  const label = cardLabel(beat, index);
+  if (label) blocks.push({ lines: [label], size: 22, family: 'Jakarta', weight: 700, color: C.gold, gap: 44, spacing: 4, rule: true });
+  if (beat.arabic) {
+    const arabic = fitLines(g, beat.arabic, 'Naskh', 500, 56, 38, 300, 1.7);
+    blocks.push({ ...arabic, family: 'Naskh', weight: 500, color: C.cream, gap: 18, rtl: true, lineHeight: 1.7 });
+    if (beat.source) blocks.push({ lines: [beat.source], size: 28, family: 'Jakarta', weight: 700, color: C.gold, gap: 26, squeeze: true });
+    if (beat.onScreen) blocks.push({ ...fitLines(g, beat.onScreen, 'Lora', 500, 38, 28, 140, 1.3), family: 'Lora', weight: 500, color: C.cream, gap: 0, lineHeight: 1.3 });
+    return blocks;
+  }
+  const isHook = beat.kind === 'hook';
+  const headline = fitLines(g, beat.onScreen, 'Cormorant', 600, isHook ? HEADLINE.hookSize : HEADLINE.size, HEADLINE.minSize, isHook ? 470 : 400, HEADLINE.lineHeight);
+  blocks.push({ ...headline, family: 'Cormorant', weight: 600, color: C.cream, gap: 26, lineHeight: HEADLINE.lineHeight });
+  if (beat.source) blocks.push({ lines: [beat.source], size: 26, family: 'Jakarta', weight: 700, color: C.gold, gap: 0, squeeze: true });
+  return blocks;
+}
+
+/** The card of words beside the picture, rising in as the beat starts; the hook's is there from the first frame. */
+function infoCard(g, t, beat, index, alpha) {
+  if (alpha <= 0) return;
+  const enter = index === 0 ? 1 : outCubic(prog(t, 0, CARD.riseSeconds));
+  const blocks = cardBlocks(g, beat, index);
+  const height = blocks.reduce((sum, b) => sum + b.lines.length * b.size * (b.lineHeight ?? 1.25) + b.gap, 0);
+  g.save();
+  g.globalAlpha = alpha * enter;
+  g.translate(0, (1 - enter) * CARD.risePx);
+  // the card hugs its words (never smaller than minHeight), centred in the space beside the picture
+  const cardHeight = clamp(height + CARD.pad * 2, CARD.minHeight, CARD.height);
+  const cardTop = CARD.y + (CARD.height - cardHeight) / 2;
+  g.fillStyle = 'rgba(16,18,38,0.30)';
+  g.beginPath(); g.roundRect(CARD.x, cardTop, CARD.width, cardHeight, CARD.radius); g.fill();
+  g.strokeStyle = 'rgba(217,178,111,0.35)'; g.lineWidth = 2; g.stroke();
+  let y = cardTop + (cardHeight - height) / 2;
+  g.textAlign = 'center'; g.textBaseline = 'top';
+  g.shadowColor = 'rgba(16,18,38,0.55)'; g.shadowBlur = 14;
+  for (const b of blocks) {
+    g.font = `${b.weight} ${b.size}px ${b.family}`; g.fillStyle = b.color; g.direction = b.rtl ? 'rtl' : 'ltr';
+    g.letterSpacing = `${b.spacing ?? 0}px`;
+    const step = b.size * (b.lineHeight ?? 1.25);
+    for (const ln of b.lines) {
+      g.fillText(ln, CARD_CENTER_X, y, b.squeeze ? CARD_TEXT_WIDTH : undefined);
+      y += step;
+    }
+    g.letterSpacing = '0px';
+    if (b.rule) {
+      // a short hand-drawn gold stroke under the label, drawn in as the card comes up
+      const k = index === 0 ? 1 : outCubic(prog(t, 0.15, 0.9));
+      const ruleY = y + RULE_OFFSET_PX;
+      line(g, bezier([CARD_CENTER_X - 70, ruleY], [CARD_CENTER_X - 20, ruleY - 6], [CARD_CENTER_X + 20, ruleY + 6], [CARD_CENTER_X + 70, ruleY], 16), k, { color: C.gold, width: 3, seed: 40 + index, alpha: 0.8 });
+    }
+    y += b.gap;
+  }
+  g.restore();
+}
+
+/** Two layers of soft hand-drawn hills across the screen, the ground the picture stands on, drifting very slowly. */
+function horizon(g, global) {
+  const layers = [
+    { y: HORIZON_Y - 26, amp: 26, waves: 2.2, fill: 'rgba(16,18,38,0.16)', stroke: 0.22, seed: 7, drift: 6 },
+    { y: HORIZON_Y, amp: 18, waves: 3.1, fill: 'rgba(16,18,38,0.26)', stroke: 0.5, seed: 3, drift: 10 },
+  ];
+  for (const layer of layers) {
+    const shift = Math.sin(global * 0.05 + layer.seed) * layer.drift;
+    const pts = [];
+    for (let x = -40; x <= SW + 40; x += 40) pts.push([x + shift, layer.y - layer.amp * Math.sin((x / SW) * Math.PI * layer.waves + layer.seed)]);
+    g.save();
+    g.fillStyle = layer.fill;
+    g.beginPath(); g.moveTo(pts[0][0], SH);
+    for (const [x, y] of pts) g.lineTo(x, y);
+    g.lineTo(pts.at(-1)[0], SH); g.closePath(); g.fill();
+    g.restore();
+    line(g, pts, 1, { color: C.cream, width: 3, seed: layer.seed, alpha: layer.stroke });
+  }
+}
+
+/** A soft dark band under the subtitles so the words read on the bright dawn sky at the end of the video. */
+function subtitleBand(g, alpha) {
+  const grad = g.createLinearGradient(0, SUBTITLE_BAND.top, 0, SH);
+  grad.addColorStop(0, 'rgba(16,18,38,0)'); grad.addColorStop(0.45, `rgba(16,18,38,${SUBTITLE_BAND.alpha * alpha})`); grad.addColorStop(1, `rgba(16,18,38,${SUBTITLE_BAND.alpha * alpha})`);
+  g.fillStyle = grad; g.fillRect(0, SUBTITLE_BAND.top, SW, SH - SUBTITLE_BAND.top);
+}
+
+/** The progress bar cut into one segment per beat, so the viewer sees the parts of the video and where they are. */
+function segmentedProgress(g, global) {
+  g.save();
+  BEATS.forEach((b, i) => {
+    const x = (offsets[i] / VIDEO_TOTAL) * SW + (i ? PROGRESS.gapPx / 2 : 0);
+    const width = (b.total / VIDEO_TOTAL) * SW - PROGRESS.gapPx;
+    const done = clamp((global - offsets[i]) / b.total);
+    g.fillStyle = 'rgba(247,241,230,0.18)'; g.fillRect(x, 0, width, PROGRESS.height);
+    g.fillStyle = C.gold; g.globalAlpha = 0.9; g.fillRect(x, 0, width * done, PROGRESS.height); g.globalAlpha = 1;
+  });
+  g.restore();
+}
+
+/** Move the scene's reel coordinates into the wide screen's left panel. */
+function toPanel(g) {
+  g.translate(PANEL.x, PANEL.y - PANEL.sceneTop * PANEL.scale);
+  g.scale(PANEL.scale, PANEL.scale);
+}
+
 /** Wire scene `index` to the page contract; `draw(g, t, beat)` paints its picture over the sky. */
 export function run(index, draw) {
   const beat = BEATS[index];
@@ -295,24 +451,28 @@ export function run(index, draw) {
   if (typeof draw !== 'function') throw new Error(`SCENES[${index}] belum ada: tulis satu fungsi gambar untuk setiap beat`);
   const params = new URLSearchParams(location.search), SCALE = parseFloat(params.get('scale') || '1');
   const cv = document.querySelector('#c'), ctx = cv.getContext('2d');
-  cv.width = Math.round(W * SCALE); cv.height = Math.round(H * SCALE);
+  cv.width = Math.round(SW * SCALE); cv.height = Math.round(SH * SCALE);
   const render = (t) => {
     pose = Math.floor(t * POSES_PER_SECOND + 1e-6) + index * 100;
     const g = ctx;
     g.setTransform(SCALE, 0, 0, SCALE, 0, 0);
     const global = offsets[index] + t;
     sky(g, global / VIDEO_TOTAL, global);
+    if (WIDE) horizon(g, global);
     const isHook = index === 0 && beat.kind === 'hook';
     const fadeIn = isHook ? 1 : outCubic(prog(t, 0, 0.35));
     const isLast = index === BEATS.length - 1;
     const endCard = isLast && beat.kind === 'cta' ? endCardShown(t, beat) : 0;
     const fadeOut = isLast ? 1 - endCard : 1 - prog(t, beat.total - 0.3, beat.total);
-    g.save(); g.globalAlpha = fadeIn * fadeOut; draw(g, isHook ? t + HOOK_HEAD_START_SECONDS : t, beat); g.restore();
-    if (isHook) hookTitle(g, t, beat);
+    g.save(); g.globalAlpha = fadeIn * fadeOut; if (WIDE) toPanel(g); draw(g, isHook ? t + HOOK_HEAD_START_SECONDS : t, beat); g.restore();
+    if (WIDE) infoCard(g, t, beat, index, isHook ? fadeOut : fadeIn * fadeOut);
+    else if (isHook) hookTitle(g, t, beat);
     else sourceLabel(g, beat, fadeIn * fadeOut);
+    if (WIDE) subtitleBand(g, fadeOut);
     g.save(); g.globalAlpha = fadeOut; subtitle(g, t, beat); g.restore();
-    g.fillStyle = C.gold; g.globalAlpha = 0.85; g.fillRect(0, 0, (W * global) / VIDEO_TOTAL, 6); g.globalAlpha = 1;
-    if (endCard > 0) socials(g, endCard, (H - socialsHeight(END_CARD.scale)) / 2, END_CARD.scale);
+    if (WIDE) segmentedProgress(g, global);
+    else { g.fillStyle = C.gold; g.globalAlpha = 0.85; g.fillRect(0, 0, (W * global) / VIDEO_TOTAL, 6); g.globalAlpha = 1; }
+    if (endCard > 0) socials(g, endCard, (SH - socialsHeight(END_CARD.scale)) / 2, END_CARD.scale);
     else if (beat.kind !== 'cta') watermark(g, index, t);
     g.textAlign = 'start';
   };

@@ -229,14 +229,15 @@ export async function checkScenes(projectDir: string, beats: readonly AnimatedBe
 
 const AnimationSchema = z.object({ code: z.string().describe('The whole scenes.js module') });
 
-/** The canvas a long video's scenes are drawn on, in place of the reel's (told to the animator). */
+/**
+ * What the animator is told for a long video: its scenes keep the reel's 1080×1920 coordinates (like the example),
+ * and lib.js fits their picture area into the left half of the 16:9 screen beside a card of words, so the drawing
+ * has to be big and full to hold half a wide screen.
+ */
 export const WIDE_LAYOUT_GUIDE = [
-  'FORMAT VIDEO INI 16:9 (1920×1080) untuk YouTube, BUKAN Reel 9:16. Abaikan "Tata letak kanvas 1080×1920" di pedomanmu dan pakai tata letak ini (`W`, `H` = 1920, 1080):',
-  '- y 0–110: sumber kisah/tafsir (ditulis `lib.js`) dan progress bar, jangan digambari.',
-  '- Beat `hook` dan `verse`: kolom kanan x 1040–1840 berisi judul hook / ayat Arab dan sumbernya (ditulis `lib.js`; `verse(g, beat, alpha)` otomatis ke kolom itu). Gambar di kolom kiri, x 80–980, y 130–820.',
-  '- Beat lain: gambar boleh selebar x 160–1760, y 130–820.',
-  '- y 830–870: watermark, y 880–1060: subtitle. Jangan digambari. Tanah, kalau ada, di sekitar y 790.',
-  '- Contoh scenes.js di bawah dibuat untuk 9:16. Tiru gaya dan mutunya, tapi pindahkan koordinatnya ke tata letak ini.',
+  'FORMAT VIDEO INI 16:9 untuk YouTube. Tetap gambar dengan koordinat Reel 1080×1920 (`W`, `H` tetap 1080, 1920) seperti contoh. `lib.js` memasang area gambar (x 0–1080, y 440–1270) ke separuh kiri layar lebar, dan menulis judul hook, ayat Arab, sumber, dan teks layar setiap beat di kartu sebelah kanan.',
+  '- Untuk SEMUA beat (termasuk `hook` dan `verse`): gambar di x 60–1020, y 460–1250. Tidak perlu memanggil `verse()` dan jangan menulis teks apa pun; kartu kanan yang menulisnya.',
+  '- Gambar BESAR dan PENUH: area ini mengisi setengah layar YouTube. Objek utama tingginya 450–700 px, ditambah 2–4 detail pendukung (tanah, tanaman, benda di sekitar, cahaya) supaya tidak ada ruang kosong. Tanah di sekitar y 1210 (bertemu garis bukit yang digambar `lib.js` di seluruh layar).',
   '- Videonya 3–5 menit dengan banyak beat. Supaya kodenya ringkas, buat beberapa fungsi gambar bersama (misalnya pelita, jendela, jalan) lalu pakai ulang dengan variasi di beat yang nyambung.',
 ].join('\n');
 
