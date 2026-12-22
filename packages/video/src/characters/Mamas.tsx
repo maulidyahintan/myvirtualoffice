@@ -91,6 +91,8 @@ import { crouchPx, tidyLook, tidyingArms } from './puttingToysAway';
 import { FloorToys, TidyingLegs, ToyBoxBack, ToyBoxFront, heldToyArt } from './ToyTidying';
 import { digCrouchPx, digLook, diggingArms, squatFrames } from './diggingPotWithSpoon';
 import { SoilPot, Spoon } from './SpoonAndPot';
+import { eatingLook, eatingMouth, eatingRiceArms } from './eatingRice';
+import { RiceMeal, RiceSpoon } from './RiceMeal';
 
 import { climbLook, climbTransform, climbingArms } from './climbingOffBed';
 import { BedEdge, TrailingBlanket } from './BedEdge';
@@ -431,6 +433,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return climbingArms(r.actionFrames ?? f);
     case 'digging-pot-with-spoon':
       return diggingArms(r.actionFrames ?? SPOON_ON_SOIL);
+    case 'eating-rice-right-hand':
+      return eatingRiceArms(r.actionFrames ?? f);
     // Mother checks his hands: both arms follow her hand up (the action is hers, passed on to the child)
     case 'checking-child-hands':
       return checkedChildArms(r.actionFrames ?? CHECK_FLIP_END);
@@ -534,7 +538,14 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   const tvFrames = r.action === 'watching-tv-hugging-pillow' ? (r.actionFrames ?? f) : null;
   // crouched under the desk, knees up like sitting, the head ducked towards the hand covering it
   const duck = r.action === 'ducking-under-desk' ? childDuck(r.actionFrames ?? FULLY_DUCKED) : null;
-  const sitting = huggingKnees || underBlanket || stacking || drawing !== null || schedule !== null || yawn !== null || tvFrames !== null || duck !== null;
+  // eating rice he sits cross-legged behind a low table, the head bowing to the spoon and bobbing as he chews
+  const riceFrames = r.action === 'eating-rice-right-hand' ? (r.actionFrames ?? f) : null;
+  const meal = riceFrames === null ? null : eatingLook(riceFrames);
+  if (meal) {
+    miring += meal.headTiltDeg;
+    turun += meal.headDropPx;
+  }
+  const sitting = huggingKnees || underBlanket || stacking || drawing !== null || schedule !== null || yawn !== null || tvFrames !== null || duck !== null || meal !== null;
   const craving = r.action === 'craving';
   const blocksCollapsing = r.action === 'blocks-collapsing';
   // looking down: sad, reading, hugging the knees; a little down at the treat or the blocks
@@ -558,6 +569,10 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   }
   const lookingAside = craving || blocksCollapsing || stacking || pointingBee || knockFrames !== null || r.action === 'kicking-ball';
   let gazeX = drawing?.gazeX ?? schedule?.gazeX ?? (lookingAside ? 1 : r.lihatX);
+  if (meal) {
+    gazeX = meal.gazeX;
+    gazeDown = meal.gazeY;
+  }
   // shaking hands, the child looks at the friend whose hand it holds
   if (r.action === 'shaking-hands') gazeX = r.handshakeSide ?? 1;
   // bowed over the paper while drawing, the head lifted while looking at what he draws
@@ -756,6 +771,9 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   if (fallingAsleep) faceExpression = FALLING_ASLEEP_FACE;
   if (tidy?.satisfied) faceExpression = 'happy';
   if (washing && washing.proud > PROUD_SMILE_FROM) faceExpression = 'happy';
+  let faceMouth = yawnFrames === null ? r.mulut : yawnMouth(r.mulut, yawnFrames);
+  // eating: the mouth opens round for the spoon, then chews softly (while talking it follows the words)
+  if (riceFrames !== null && !bicara) faceMouth = eatingMouth(riceFrames);
   const alisNaik = bicara ? Math.max(0, noiseS(f / 10, r.seed + 7)) : 0;
   const rambutAyun = Math.sin(f / 14) * 1.5;
   const langkah = r.jalan !== null ? Math.sin(r.jalan) * 20 : 0;
@@ -870,6 +888,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {craving ? <CravingTreat item={r.heldItem ?? 'chocolate-cake'} f={f} /> : null}
       {blocksCollapsing ? <BlockTower elapsed={r.actionFrames ?? 0} /> : null}
       {catchFrames === null ? null : <CakeBox elapsed={catchFrames} />}
+      {riceFrames === null ? null : <RiceMeal k={k} elapsed={riceFrames} />}
       {washFrames === null ? null : <WashingSink elapsed={washFrames} f={f} />}
 
       {/* lengan (saat menggendong Mochi digambar sesudah Mochi) */}
@@ -914,7 +933,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
             gaya="anak"
             kulit={k.kulit}
             tutup={eyesShut}
-            mulut={yawnFrames === null ? r.mulut : yawnMouth(r.mulut, yawnFrames)}
+            mulut={faceMouth}
             bicara={bicara}
             lihatX={ropeGaze?.gazeX ?? sky?.gazeX ?? shoo?.gazeX ?? sulk?.gazeX ?? annoyed?.gazeX ?? cross?.gazeX ?? gazeX}
             lihatY={yawn?.gazeY ?? sky?.gazeY ?? shoo?.gazeY ?? sulk?.gazeY ?? annoyed?.gazeY ?? cross?.gazeY ?? (kickFrames === null ? gazeDown : kickGazeY(kickFrames))}
@@ -1023,6 +1042,7 @@ export function heldItemArt(r: RigProps): React.ReactNode {
   if (r.action === 'drawing-with-crayon') return <Crayon />;
   if (r.action === 'putting-toys-in-box') return heldToyArt(r.actionFrames ?? TOYS_PUT_AWAY);
   if (r.action === 'digging-pot-with-spoon') return <Spoon />;
+  if (r.action === 'eating-rice-right-hand') return <RiceSpoon elapsed={r.actionFrames ?? r.f} />;
   if (r.action === 'writing-schedule') return <Crayon color={crayonColor(r.actionFrames ?? r.f)} />;
   if (r.action === 'brushing-teeth') return <Toothbrush elapsed={r.actionFrames ?? r.f} />;
   return washingHandArt(r);

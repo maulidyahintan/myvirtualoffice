@@ -303,6 +303,10 @@ oleh template animasi Remotion milik channel.
   mengacungkan sekop plastik kecil ke arah ombak lalu mengayun-ayunkannya seperti mengusir, tapi lututnya sedikit
   gemetar; sekopnya IKUT TERGAMBAR, expression "surprised" atau "thinking"). Cocok di ocean saat Mamas berlagak berani
   menghadapi ombak besar padahal sebenarnya takut, sebelum Ibu menenangkannya atau ia belajar berdoa minta perlindungan.
+- Mamas saja: `eating-rice-right-hand` (duduk bersila di balik meja pendek dengan sepiring nasi, menyendok nasi
+  dengan sendok di tangan kanan, menyuapkannya ke mulut pelan-pelan lalu mengunyah dengan senang, berulang; tangan
+  kiri diam di atas meja; meja, piring dan sendoknya IKUT TERGAMBAR, expression "happy"). Cocok di kitchen atau
+  living-room untuk cerita adab makan: makan dengan tangan kanan, membaca bismillah, tidak tergesa-gesa.
 - **Aksi belum ada?** Kalau narasi menceritakan gerakan yang tidak ada di daftar aksi (misal Mamas merobek
   kertas, melempar bola ke atas, mengayuh sepeda), JANGAN diam-diam memakai aksi yang tidak cocok. Isi
   `requestedAction` di adegan itu: `name` = id kebab-case bahasa Inggris (misal "tearing-paper"), `character`,

@@ -226,6 +226,9 @@ export const SCENE_PROPS = [
  * towards the waves and swings it to and fro as if shooing them away, while his knees tremble a little; e.g. ocean).
  * Mamas only: washing-hands (stands behind a small sink, wets his hands under the tap, rubs the palms and between
  * the fingers into a soapy lather, rinses it off, then lifts both clean hands proudly with a smile; sink drawn with him).
+ * Mamas only: eating-rice-right-hand (sits cross-legged behind a low table with a plate of rice, scoops rice with a
+ * spoon in his right hand, slowly brings it to his mouth and chews happily, again and again; the left hand rests still
+ * on the table; the table, plate and spoon are drawn with him).
  */
 export const ACTIONS = [
   'holding',
@@ -310,6 +313,7 @@ export const ACTIONS = [
   'checking-child-hands',
   'waving-shovel-at-waves',
   'washing-hands',
+  'eating-rice-right-hand',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;
