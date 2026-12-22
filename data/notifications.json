@@ -1,5 +1,59 @@
 [
   {
+    "id": "81f0d9bd-ef18-483f-9562-aa293c1f06f4",
+    "time": "2026-12-22T22:12:21.630Z",
+    "kind": "error",
+    "title": "Gagal mengirim ke Facebook: Asbabun Nuzul Surat Al-Kafirun untuk Anak | Berbuat Baik ke Tetangga",
+    "message": "Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+    "link": "/episode/azbanun-nuzul-surat-al-kafirun-d6e8",
+    "read": false
+  },
+  {
+    "id": "ade74544-878f-4e56-9f8e-27a756ae5e3d",
+    "time": "2026-12-22T21:58:29.875Z",
+    "kind": "error",
+    "title": "Gagal membuat aksi baru \"sleeping-on-cold-compress\"",
+    "message": "Pembuat aksi berhenti: Claude menolak permintaan: You've hit your session limit · resets 5:30am (Asia/Jakarta)",
+    "link": "/action-requests",
+    "read": false
+  },
+  {
+    "id": "091ea2d2-46e7-4ec8-9664-bfa65829fc87",
+    "time": "2026-12-22T21:58:24.979Z",
+    "kind": "error",
+    "title": "Gagal membuat aksi baru \"pressing-hands-on-window\"",
+    "message": "Pembuat aksi berhenti: Claude menolak permintaan: You've hit your session limit · resets 5:30am (Asia/Jakarta)",
+    "link": "/action-requests",
+    "read": false
+  },
+  {
+    "id": "2b57a38e-0e38-46a8-bd55-7e2c01694f72",
+    "time": "2026-12-22T21:58:08.122Z",
+    "kind": "error",
+    "title": "Gagal membuat aksi baru \"holding-paper-boat\"",
+    "message": "Pembuat aksi berhenti: Claude menolak permintaan: You've hit your session limit · resets 5:30am (Asia/Jakarta)",
+    "link": "/action-requests",
+    "read": false
+  },
+  {
+    "id": "df5d6fb9-a830-479f-a96f-03a986c760e4",
+    "time": "2026-12-22T21:58:07.670Z",
+    "kind": "error",
+    "title": "Gagal membuat aksi baru \"tiptoeing-dizzy\"",
+    "message": "Pembuat aksi berhenti: Claude menolak permintaan: You've hit your session limit · resets 5:30am (Asia/Jakarta)",
+    "link": "/action-requests",
+    "read": false
+  },
+  {
+    "id": "7d782d72-f4bd-4255-9e48-eb53554d4d30",
+    "time": "2026-12-22T21:58:06.764Z",
+    "kind": "error",
+    "title": "Gagal membuat aksi baru \"slipping-paper-under-door\"",
+    "message": "Pembuat aksi berhenti: Claude menolak permintaan: You've hit your session limit · resets 5:30am (Asia/Jakarta)",
+    "link": "/action-requests",
+    "read": false
+  },
+  {
     "id": "f83ff502-9d6a-4819-81fa-58c2a06e8176",
     "time": "2026-12-22T21:51:13.565Z",
     "kind": "error",

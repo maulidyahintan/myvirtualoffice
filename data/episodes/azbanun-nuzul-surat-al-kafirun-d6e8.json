@@ -1,8 +1,8 @@
 {
   "id": "azbanun-nuzul-surat-al-kafirun-d6e8",
   "created": "2026-12-18T07:00:53.125Z",
-  "modified": "2026-12-22T21:51:56.473Z",
-  "status": "rendering",
+  "modified": "2026-12-22T22:12:21.629Z",
+  "status": "scheduled",
   "idea": {
     "title": "azbanun nuzul surat al kafirun",
     "series": "asbabun-nuzul",
@@ -478,10 +478,50 @@
       "time": "2026-12-22T21:51:30.777Z",
       "by": "video-creator",
       "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-22T22:11:32.852Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-22T22:11:34.017Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-22T22:12:18.866Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Asbabun Nuzul\""
+    },
+    {
+      "time": "2026-12-22T22:12:18.867Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-23T09:00:00.000Z"
+    },
+    {
+      "time": "2026-12-22T22:12:19.846Z",
+      "by": "channel-manager",
+      "message": "Video lama https://www.youtube.com/watch?v=9rvftDVoStQ dijadikan private (jadwal tayang dibatalkan)"
+    },
+    {
+      "time": "2026-12-22T22:12:21.021Z",
+      "by": "channel-manager",
+      "message": "Video lama dikeluarkan dari playlist \"Asbabun Nuzul\""
+    },
+    {
+      "time": "2026-12-22T22:12:21.023Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-12-22T22:12:21.628Z",
+      "by": "channel-manager",
+      "message": "Gagal mengirim ke Facebook: Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
     }
   ],
   "twin": "azbanun-nuzul-surat-al-kafirun-7dd5",
-  "statusNote": "Render dengan rekaman suara",
+  "statusNote": "Terjadwal tayang 2026-12-23T09:00:00.000Z",
   "script": {
     "title": "Untukmu Agamamu, Untukku Agamaku | Asbabun Nuzul Surat Al-Kafirun",
     "summary": "Mochi melompati pagar ke rumah Tante Lina, tetangga Mamas yang beragama Kristen. Ali melarang Mamas mendekat karena beda agama. Mamas jadi bingung, padahal Tante Lina selalu baik. Ibu menceritakan sebab turunnya surat Al-Kafirun menurut para ulama tafsir. Para pemuka Quraisy meminta ibadah dilakukan bergantian, lalu Allah menurunkan surat ini sebagai jawaban yang tegas. Mamas belajar bahwa ibadah hanya untuk Allah dan tidak boleh dicampur. Surat ini juga tidak menyuruh kita memusuhi tetangga. Kepada tetangga yang berbeda agama, kita tetap berbuat baik: membalas senyum, menolong, dan berbagi. Rasa penasaran tentang hadiah balasan untuk Tante Lina terjawab di akhir cerita, dan Ali pun meminta maaf.",
@@ -1845,7 +1885,7 @@
         }
       }
     ],
-    "time": "2026-12-22T09:43:29.644Z"
+    "time": "2026-12-22T22:11:32.844Z"
   },
   "selectedSchedule": "2026-12-23T09:00:00.000Z",
   "youtubeHistory": [
@@ -1856,14 +1896,17 @@
       "playlist": {
         "name": "Asbabun Nuzul",
         "id": "PLD-usmJsNuYc"
-      }
+      },
+      "withdrawn": "2026-12-22T22:12:19.844Z"
     }
   ],
-  "scenePreviews": {
-    "1": "azbanun-nuzul-surat-al-kafirun-d6e8-adegan-2.mp4",
-    "2": "azbanun-nuzul-surat-al-kafirun-d6e8-adegan-3.mp4",
-    "3": "azbanun-nuzul-surat-al-kafirun-d6e8-adegan-4.mp4",
-    "6": "azbanun-nuzul-surat-al-kafirun-d6e8-adegan-7.mp4",
-    "14": "azbanun-nuzul-surat-al-kafirun-d6e8-adegan-15.mp4"
+  "youtube": {
+    "videoId": "n5zW7NLj-fk",
+    "url": "https://www.youtube.com/watch?v=n5zW7NLj-fk",
+    "publishTime": "2026-12-23T09:00:00.000Z",
+    "playlist": {
+      "name": "Asbabun Nuzul",
+      "id": "PLD-usmJsNuYc"
+    }
   }
 }
