@@ -208,6 +208,11 @@ oleh template animasi Remotion milik channel.
   depannya; lebah lalu terbang pelan memutari bunga dan jari Mamas mengikutinya; bunga dan lebahnya ikut tergambar).
   Cocok di garden, yard, atau playground saat Mamas menemukan dan mengagumi ciptaan Allah; pakai expression
   "surprised"/"happy".
+- Mamas saja: `pointing-over-fence` (berdiri di samping pagar kayu tinggi di sebelah kanannya, pelan-pelan berjinjit
+  untuk melihat ke balik pagar dan menunjuk cemas ke arah rumah tetangga dengan gerakan menunjuk kecil yang lembut,
+  tangan satunya memegang perut; pagar dan atap rumah sebelah ikut tergambar; pakai `at` supaya mulai dari diam).
+  Cocok di yard, garden, atau house-front saat Mamas khawatir melihat sesuatu di rumah sebelah (misalnya kucing
+  tetangga, bola yang jatuh ke sana); pakai expression "surprised"/"thinking".
 - Mamas saja: `pointing-at-sky` (mendongak dengan senang, satu tangan terangkat tinggi dan jarinya menunjuk ke langit
   arah bulan sabit, badan sedikit berjinjit naik-turun pelan; pakai `at` supaya tangannya terangkat pas). Cocok di
   night-sky, yard-evening, atau house-front saat melihat hilal/bulan sabit, bintang, atau mengagumi ciptaan Allah.
