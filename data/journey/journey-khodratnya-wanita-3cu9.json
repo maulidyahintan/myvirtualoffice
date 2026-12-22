@@ -2,7 +2,7 @@
   "id": "journey-khodratnya-wanita-3cu9",
   "status": "needs_script_approval",
   "created": "2026-12-18T12:09:03.681Z",
-  "updated": "2026-12-18T12:23:33.146879Z",
+  "updated": "2026-12-22T13:48:47.384Z",
   "idea": {
     "theme": "khodratnya wanita",
     "feeling": "seharusnya wanita itu menutup aurat, menjaga pakaian dan tingkah lakunya. bukan…",
@@ -35,141 +35,180 @@
       "time": "2026-12-18T12:23:33.146879Z",
       "by": "pemilik",
       "message": "Nama kitab/perawi tidak lagi dibacakan; sumber tampil di layar"
+    },
+    {
+      "time": "2026-12-22T13:12:45.695Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-22T13:14:14.059Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-22T13:15:27.997Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-2"
+    },
+    {
+      "time": "2026-12-22T13:16:39.758Z",
+      "by": "orchestrator",
+      "message": "Batas revisi otomatis tercapai — periksa catatan reviewer"
+    },
+    {
+      "time": "2026-12-22T13:45:48.067Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-22T13:46:25.457Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-22T13:47:28.565Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-2"
+    },
+    {
+      "time": "2026-12-22T13:48:47.384Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
     }
   ],
   "note": "Naskah siap diperiksa",
   "script": {
-    "title": "Kodrat Wanita: Terlalu Berharga untuk Jadi Tontonan (QS. Al-Ahzab: 59)",
+    "title": "Joget Demi Views, yang Datang Komentar Genit: Pelajaran Gelang Kaki & Kerudung dalam QS. An-Nur: 31",
     "beats": [
       {
         "kind": "hook",
-        "narration": "Capek ingin dilihat, tapi hati makin kosong? Ini untukmu.",
-        "onScreen": "Capek cari perhatian, tapi hati makin kosong?"
+        "narration": "“Cantik, DM dong.” Itu yang datang setelah joget semalam. Padahal, bukan itu yang dicari.",
+        "onScreen": "Joget demi views, yang datang komentar genit?"
       },
       {
         "kind": "feeling",
-        "narration": "Wajar kok, ingin dianggap cantik, ingin diperhatikan. Apalagi saat yang berjoget dan tampil terbuka, justru ramai dipuji. Tapi setelah layar mati, kenapa hati terasa sepi?",
-        "onScreen": "Ramai dipuji, tapi sepi setelah layar mati"
+        "narration": "Baju ketat, lagu viral, joget di depan kamera HP. Tiap lima menit, cek jumlah penonton. Yang datang, komentar genit orang asing. Padahal, kita cuma pengin dianggap ada.",
+        "onScreen": "Kita cuma pengin dianggap ada"
       },
       {
         "kind": "story",
-        "narration": "Padahal, kamu terlalu berharga untuk dijadikan tontonan.",
-        "onScreen": "Kamu terlalu berharga untuk dijadikan tontonan."
+        "narration": "Dulu, ada perempuan yang sengaja menghentakkan kaki. Supaya gelang kakinya berbunyi, dan orang menoleh.",
+        "onScreen": "Dulu, gelang kaki dibunyikan supaya orang menoleh",
+        "source": "Tafsir Ibnu Katsir, QS. An-Nur: 31"
       },
       {
         "kind": "verse",
-        "narration": "Allah memerintahkan perempuan beriman mengulurkan jilbabnya, agar mudah dikenali, dan tidak diganggu. Dan Allah Maha Pengampun, Maha Penyayang.",
-        "onScreen": "Agar mudah dikenali, dan tidak diganggu",
-        "arabic": "يَا أَيُّهَا النَّبِيُّ قُلْ لِأَزْوَاجِكَ وَبَنَاتِكَ وَنِسَاءِ الْمُؤْمِنِينَ يُدْنِينَ عَلَيْهِنَّ مِنْ جَلَابِيبِهِنَّ ۚ ذَٰلِكَ أَدْنَىٰ أَنْ يُعْرَفْنَ فَلَا يُؤْذَيْنَ ۗ وَكَانَ اللَّهُ غَفُورًا رَحِيمًا",
-        "source": "QS. Al-Ahzab: 59"
+        "narration": "Allah melarangnya. Jangan hentakkan kaki untuk memamerkan perhiasan yang tersembunyi. Ulurkan kerudung sampai menutup dada. Kembalilah kepada Allah, kalian semua yang beriman, supaya kalian beruntung.",
+        "onScreen": "Ulurkan kerudung sampai dada, jangan pamerkan perhiasan yang tersembunyi",
+        "arabic": "وَلْيَضْرِبْنَ بِخُمُرِهِنَّ عَلَىٰ جُيُوبِهِنَّ ۖ ... وَلَا يَضْرِبْنَ بِأَرْجُلِهِنَّ لِيُعْلَمَ مَا يُخْفِينَ مِنْ زِينَتِهِنَّ ۚ وَتُوبُوا إِلَى اللَّهِ جَمِيعًا أَيُّهَ الْمُؤْمِنُونَ لَعَلَّكُمْ تُفْلِحُونَ",
+        "source": "QS. An-Nur: 31 (sebagian)"
       },
       {
         "kind": "feeling",
-        "narration": "Jilbab itu tanda kehormatan. Dari jauh orang sudah tahu, ini perempuan beriman, jangan diganggu. Jadi menutup aurat bukan mengekang, tapi cara Allah menjagamu.",
-        "onScreen": "Menutup aurat bukan mengekang, tapi cara Allah menjagamu",
-        "source": "Tafsir Ibnu Katsir, QS. Al-Ahzab: 59"
+        "narration": "Coba kita renungkan. Bunyi gelang kaki saja Allah atur. Bagaimana dengan joget kita di depan kamera? Ajakan kembalinya pun untuk semua, laki-laki juga.",
+        "onScreen": "Bunyi gelang kaki saja Allah atur. Apalagi gerak tubuh kita di depan kamera."
       },
       {
         "kind": "step",
-        "narration": "Satu langkah hari ini. Sebelum memposting, tanyakan, ini untuk siapa? Lalu berdoa, ya Allah, aku memohon petunjuk, takwa, penjagaan diri, dan kecukupan.",
-        "onScreen": "Sebelum posting, tanya hatimu: ini untuk siapa?",
-        "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى",
-        "source": "HR. Muslim no. 2721"
+        "narration": "Sebelum posting, tanya diri, aku mau dilihat siapa? Kalau bajunya belum menutup, ganti dulu. Kalau kita yang menonton, geser saja.",
+        "onScreen": "Sebelum posting, tanya: aku mau dilihat siapa?"
       },
       {
         "kind": "cta",
-        "narration": "Mari kembali kepada Allah, pelan-pelan saja. Allah paling tahu cara memuliakanmu.",
-        "onScreen": "Pelan-pelan kembali. Allah paling tahu cara memuliakanmu."
+        "narration": "Pintu taubat Allah masih terbuka. Ya Allah, jaga aku dari ingin dilihat selain oleh-Mu.",
+        "onScreen": "Ya Allah, jaga aku dari ingin dilihat selain oleh-Mu."
       }
     ],
     "evidences": [
       {
-        "text": "Wahai Nabi, katakanlah kepada istri-istrimu, anak-anak perempuanmu, dan istri-istri orang mukmin, hendaklah mereka mengulurkan jilbabnya ke seluruh tubuh mereka. Yang demikian itu agar mereka lebih mudah dikenali, sehingga mereka tidak diganggu. Dan Allah Maha Pengampun, Maha Penyayang.",
-        "source": "QS. Al-Ahzab: 59 (penjelasan: Tafsir Ibnu Katsir)"
+        "text": "\"…Dan hendaklah mereka menutupkan kain kerudung ke dadanya… Dan janganlah mereka menghentakkan kakinya agar diketahui perhiasan yang mereka sembunyikan. Dan bertaubatlah kamu semua kepada Allah, wahai orang-orang yang beriman, agar kamu beruntung.\"",
+        "source": "QS. An-Nur: 31 (sebagian)"
       },
       {
-        "text": "Allahumma innī as'alukal hudā wat-tuqā wal-'afāfa wal-ghinā — Ya Allah, aku memohon kepada-Mu petunjuk, ketakwaan, penjagaan diri, dan kecukupan.",
-        "source": "HR. Muslim no. 2721"
+        "text": "Pada masa jahiliyah, sebagian perempuan memakai gelang kaki. Saat berjalan, mereka menghentakkan kaki ke tanah agar bunyi gelangnya terdengar. Allah melarang hal itu. Termasuk di dalamnya segala cara menampakkan perhiasan yang tersembunyi untuk menarik perhatian, misalnya memakai wewangian saat keluar rumah.",
+        "source": "Tafsir Ibnu Katsir, QS. An-Nur: 31"
       }
     ],
     "slides": [
       {
         "kind": "cover",
-        "title": "Capek cari perhatian, tapi hati makin kosong?",
-        "body": "Renungan untuk muslimah yang lelah ingin dilihat."
+        "title": "Joget demi views, yang datang komentar genit?",
+        "body": "“Cantik, DM dong.” Padahal, bukan itu yang dicari."
       },
       {
         "kind": "body",
-        "title": "Itu manusiawi",
-        "body": "Ingin dianggap cantik dan diperhatikan itu wajar. Apalagi saat yang berjoget dan tampil terbuka justru ramai dipuji. Tapi setelah layar mati, kenapa hati terasa sepi?"
+        "title": "Kejadiannya akrab sekali",
+        "body": "Baju ketat, lagu viral, joget di depan kamera HP. Tiap lima menit cek jumlah penonton. Yang datang? Komentar genit dari orang asing. Risih, kecewa. Padahal kita cuma pengin dianggap ada."
       },
       {
         "kind": "body",
-        "title": "Pelan-pelan, ingat ini",
-        "body": "Kamu terlalu berharga untuk dijadikan tontonan."
+        "title": "Dulu, sebuah gelang kaki",
+        "body": "Sebagian perempuan sengaja menghentakkan kaki saat berjalan, supaya gelang kakinya berbunyi dan orang menoleh.",
+        "source": "Tafsir Ibnu Katsir, QS. An-Nur: 31"
       },
       {
         "kind": "verse",
-        "title": "Allah menjagamu",
-        "body": "\"…hendaklah mereka mengulurkan jilbabnya. Yang demikian itu agar mereka lebih mudah dikenali, sehingga tidak diganggu. Dan Allah Maha Pengampun, Maha Penyayang.\"",
-        "arabic": "ذَٰلِكَ أَدْنَىٰ أَنْ يُعْرَفْنَ فَلَا يُؤْذَيْنَ ۗ وَكَانَ اللَّهُ غَفُورًا رَحِيمًا",
-        "source": "QS. Al-Ahzab: 59"
+        "title": "Allah melarangnya dalam Al-Qur'an",
+        "body": "\"Ulurkan kerudung sampai menutup dada… Jangan hentakkan kaki untuk memamerkan perhiasan yang tersembunyi. Kembalilah kepada Allah, kalian semua yang beriman, supaya kalian beruntung.\"",
+        "arabic": "وَلْيَضْرِبْنَ بِخُمُرِهِنَّ عَلَىٰ جُيُوبِهِنَّ ۖ ... وَلَا يَضْرِبْنَ بِأَرْجُلِهِنَّ لِيُعْلَمَ مَا يُخْفِينَ مِنْ زِينَتِهِنَّ ۚ وَتُوبُوا إِلَى اللَّهِ جَمِيعًا أَيُّهَ الْمُؤْمِنُونَ لَعَلَّكُمْ تُفْلِحُونَ",
+        "source": "QS. An-Nur: 31 (sebagian)"
       },
       {
         "kind": "body",
-        "title": "Bukan mengekang",
-        "body": "Ibnu Katsir menjelaskan, jilbab menjadi tanda kehormatan perempuan beriman. Menutup aurat dan menjaga sikap bukan untuk membatasimu, tapi cara Allah menjaga dan memuliakanmu."
+        "title": "Renungkan",
+        "body": "Bunyi gelang kaki saja Allah atur. Apalagi gerak tubuh kita di depan kamera."
       },
       {
         "kind": "body",
-        "title": "Tidak ada kata terlambat",
-        "body": "Ayat ini ditutup dengan \"Allah Maha Pengampun, Maha Penyayang\". Siapa pun kamu kemarin, pintu Allah tetap terbuka hari ini."
+        "title": "Untuk kita semua",
+        "body": "Ayat ini tidak ditutup dengan celaan, tapi dengan ajakan kembali kepada Allah untuk semua orang beriman. Perempuan yang tampil, dan laki-laki yang menonton.",
+        "source": "QS. An-Nur: 31"
       },
       {
         "kind": "body",
         "title": "Satu langkah hari ini",
-        "body": "Sebelum memposting, tanya hatimu: ini untuk siapa? Lalu berdoa: \"Ya Allah, aku memohon petunjuk, ketakwaan, penjagaan diri, dan kecukupan.\"",
-        "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى",
-        "source": "HR. Muslim no. 2721"
+        "body": "Sebelum posting, tanya diri: aku mau dilihat siapa? Kalau bajunya belum menutup, ganti dulu. Kalau gerakannya untuk cari perhatian, tahan dulu. Video lama yang bikin nggak tenang, boleh diarsipkan. Kalau kita yang menonton, geser saja."
       },
       {
         "kind": "cta",
-        "title": "Pelan-pelan kembali",
-        "body": "Mari kembali kepada Allah, pelan-pelan saja. Allah paling tahu cara memuliakanmu."
+        "title": "Pulang kepada Allah",
+        "body": "Mari pulang kepada Allah. Pintu taubat Allah masih terbuka. Ya Allah, jaga aku dari ingin dilihat selain oleh-Mu."
       }
     ],
-    "caption": "Ingin dilihat, ingin dipuji, ingin dianggap cantik. Itu manusiawi, kok. Tapi kadang, setelah semua tepuk tangan itu, hati justru terasa makin kosong.\n\nAllah berfirman dalam QS. Al-Ahzab: 59 agar perempuan beriman mengulurkan jilbabnya, \"agar mereka lebih mudah dikenali, sehingga tidak diganggu.\" Ibnu Katsir menjelaskan, itu tanda kehormatan. Menutup aurat dan menjaga sikap bukan untuk mengekangmu, tapi cara Allah menjagamu. Kamu terlalu berharga untuk dijadikan tontonan.\n\nAyat itu ditutup dengan \"Allah Maha Pengampun, Maha Penyayang\". Tidak ada kata terlambat. Mulai dari satu langkah kecil, lalu berdoa seperti yang diajarkan Rasulullah ﷺ (HR. Muslim no. 2721): \"Ya Allah, aku memohon petunjuk, ketakwaan, penjagaan diri, dan kecukupan.\"\n\nMari kembali kepada Allah, pelan-pelan saja, dan serahkan hatimu kepada Allah yang paling tahu cara memuliakanmu.",
+    "caption": "\\\"Cantik, DM dong.\\\" Itu yang datang setelah joget semalam. Baju ketat dipilih, lagu viral diputar, lalu tiap lima menit kita cek jumlah penonton. Tapi yang datang cuma komentar genit dari orang yang tidak kita kenal. Risih, kecewa. Padahal, kita cuma pengin dianggap ada.\\n\\nDulu, sebagian perempuan sengaja menghentakkan kaki supaya bunyi gelang kakinya terdengar orang (Tafsir Ibnu Katsir). Allah melarangnya dalam QS. An-Nur: 31. Di ayat yang sama, Allah meminta kerudung diulurkan sampai menutup dada.\\n\\nKalau bunyi gelang kaki saja Allah atur, bagaimana dengan gerak tubuh kita di depan kamera? Ayat itu pun ditutup dengan ajakan yang lembut: \\\"Kembalilah kepada Allah, kalian semua yang beriman, supaya kalian beruntung.\\\" Ajakan itu untuk kita semua, yang tampil dan yang menonton.\\n\\nMari pulang kepada Allah pelan-pelan, dan berdoa dengan bahasa kita sendiri: Ya Allah, jaga aku dari ingin dilihat selain oleh-Mu.",
     "hashtags": [
       "muslimah",
       "hijrah",
       "renunganislam",
       "menutupaurat",
-      "hijab",
-      "jilbab",
       "muslimahindonesia",
       "pengingatdiri",
       "hijrahmuslimah",
       "nasihatislami",
-      "quranquotes",
-      "alahzab59",
-      "selflovemuslimah",
+      "tafsiralquran",
+      "annur31",
+      "hijab",
+      "kerudung",
+      "taubat",
+      "jagadiri",
       "tasniejourney"
     ],
-    "shortTitle": "Capek Cari Perhatian? Kamu Terlalu Berharga untuk Jadi Tontonan #muslimah",
+    "shortTitle": "Joget Demi Views, yang Datang Komentar Genit? Ayat Gelang Kaki QS. An-Nur 31",
     "voice": "male"
   },
   "review": {
     "decision": "approved",
     "shariaScore": 9,
-    "shareScore": 7,
+    "shareScore": 8,
     "notes": [
-      "Hook (teks layar) & slide cover: frasa 'cari perhatian' terdengar seperti cap negatif ('caper'), jadi penonton bisa merasa dituduh. Samakan dengan narasinya: 'Capek ingin dilihat, tapi hati makin kosong?'",
-      "Hook (narasi): 'Ini untukmu' kurang memberi alasan untuk terus menonton. Saran: 'Capek ingin dilihat, tapi hati makin kosong? Ada yang Allah ingin kamu tahu.' (tetap ≤16 kata).",
-      "Beat 5 (tafsir): pisahkan dengan jelas mana penjelasan Ibnu Katsir dan mana renungan kita. Saran: 'Ibnu Katsir menjelaskan, jilbab membuat perempuan beriman dikenali sebagai perempuan terhormat. Jadi menutup aurat bukan mengekang. Itu cara Allah menjagamu.' Lakukan hal yang sama di slide 5 dan caption.",
-      "Beat 2 (feeling): kalimat 'yang berjoget dan tampil terbuka' sebaiknya tetap tanpa nada mengejek. Boleh ditambah validasi 'perasaan ini manusiawi, siapa pun bisa merasakannya' supaya penonton tidak merasa jadi sasaran.",
-      "Beat 3 berlabel 'story' tapi hanya satu kalimat penegasan. Tidak masalah, tapi beri jeda visual yang cukup supaya kalimat utama ini terasa.",
-      "Visual: pakai alam, cahaya, kain/kerudung tanpa sosok, dan teks saja. Hindari menampilkan tubuh perempuan atau orang berjoget, walaupun sebagai contoh yang tidak baik.",
-      "Suara female cocok dengan materi dan penonton muslimah."
+      "Syariat aman: teks Arab QS. An-Nur: 31 (bagian kerudung, hentakan kaki, dan ajakan taubat) sesuai mushaf, termasuk penulisan أَيُّهَ. Narasi setia pada maknanya. Keterangan gelang kaki memang ada di Tafsir Ibnu Katsir.",
+      "Hook dari potongan komentar 'Cantik, DM dong.' bentuknya berbeda dari semua hook sebelumnya, 14 kata, dan memberi alasan untuk terus menonton. Tidak ada kalimat template.",
+      "Beat cta + slide cta + teks layar + caption: doa 'Ya Allah, jaga aku dari ingin dilihat selain oleh-Mu' agak janggal diucapkan. Usulan: 'Ya Allah, cukupkan aku dengan penilaian-Mu, bukan penilaian orang.' atau 'Ya Allah, jaga aku dari haus dilihat orang.'",
+      "Caption: hapus sisa escape \\\\\\\" dan \\\\n. Pakai tanda kutip biasa dan baris baru sungguhan.",
+      "Visual hook & beat feeling pertama: jangan tampilkan perempuan berjoget, tubuh, atau pakaian ketat (termasuk siluet). Pakai layar HP, ikon komentar, ring light, cahaya, atau alam.",
+      "Beat story (opsional): tambahkan 'di masa jahiliyah' supaya penonton paham ini kebiasaan sebelum Islam, sesuai teks tafsirnya.",
+      "Teks layar beat verse sedikit panjang. Usulan: 'Ulurkan kerudung. Jangan pamerkan yang tersembunyi.'"
     ]
   }
 }

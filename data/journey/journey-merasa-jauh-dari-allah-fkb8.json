@@ -2,7 +2,7 @@
   "id": "journey-merasa-jauh-dari-allah-fkb8",
   "status": "needs_script_approval",
   "created": "2026-12-18T06:14:38.228Z",
-  "updated": "2026-12-19T01:07:59.472Z",
+  "updated": "2026-12-22T13:30:12.563Z",
   "idea": {
     "theme": "merasa jauh dari Allah",
     "feeling": "udah lama banget aku nggak ngaji, shalat cuma biar gugur kewajiban, doa juga hampir nggak pernah. Rasanya aku udah terlalu jauh, malu mau balik lagi ke Allah",
@@ -39,45 +39,55 @@
       "time": "2026-12-19T01:07:59.472Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-22T13:29:05.171Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-22T13:30:12.563Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
     }
   ],
   "note": "Naskah siap diperiksa",
   "script": {
-    "title": "Merasa Jauh dari Allah, Malu Mau Kembali – QS. Az-Zumar: 53 & Hadits Qudsi Sejengkal Sehasta",
+    "title": "Mushaf Berdebu, Malu Kembali kepada Allah – QS. Az-Zumar: 53 & Hadits Qudsi Sejengkal Sehasta",
     "beats": [
       {
         "kind": "hook",
-        "narration": "Merasa terlalu jauh dari Allah, malu mau kembali? Dengarkan ini dulu.",
-        "onScreen": "Merasa terlalu jauh dari Allah? Dengarkan ini dulu."
+        "narration": "Mushaf di rak sudah berdebu, malu mau membukanya lagi? Ada kabar baik dari Allah.",
+        "onScreen": "Mushaf sudah berdebu, malu mau membukanya lagi?"
       },
       {
         "kind": "feeling",
-        "narration": "Lama nggak ngaji. Shalat sekadar gugur kewajiban. Doa, hampir nggak pernah. Tapi rasa malu itu, justru tanda hatimu masih hidup.",
-        "onScreen": "Rasa malu itu tanda hatimu masih hidup"
+        "narration": "Lama nggak ngaji. Shalat asal gugur kewajiban. Doa, hampir nggak pernah. Rasanya sudah terlalu jauh untuk kembali.",
+        "onScreen": "Lama nggak ngaji, shalat asal gugur, doa hampir nggak pernah"
       },
       {
-        "kind": "story",
-        "narration": "Yang menghalangi biasanya bukan jaraknya, tapi prasangka bahwa Allah sudah tak mau menerima.",
+        "kind": "feeling",
+        "narration": "Tapi rasa malu itu, tanda hatimu masih hidup. Yang menghalangi bukan jaraknya. Tapi prasangka kita tentang Allah.",
         "onScreen": "Bukan jarak yang menghalangimu, tapi prasangkamu tentang Allah"
       },
       {
         "kind": "verse",
-        "narration": "Padahal Allah sendiri memanggil, wahai hamba-hamba-Ku yang melampaui batas terhadap dirinya, jangan berputus asa dari rahmat Allah. Sungguh, Allah mengampuni dosa-dosa semuanya.",
-        "onScreen": "Jangan berputus asa dari rahmat Allah",
+        "narration": "Allah sendiri memanggil. Wahai hamba-hamba-Ku yang sudah melampaui batas, jangan putus asa dari rahmat Allah. Allah mengampuni semua dosa.",
+        "onScreen": "Jangan putus asa dari rahmat Allah",
         "arabic": "قُلْ يَا عِبَادِيَ الَّذِينَ أَسْرَفُوا عَلَىٰ أَنفُسِهِمْ لَا تَقْنَطُوا مِن رَّحْمَةِ اللَّهِ ۚ إِنَّ اللَّهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا ۚ إِنَّهُ هُوَ الْغَفُورُ الرَّحِيمُ",
         "source": "QS. Az-Zumar: 53"
       },
       {
         "kind": "verse",
-        "narration": "Allah juga berfirman, Aku sesuai persangkaan hamba-Ku kepada-Ku. Jika ia mendekat sejengkal, Aku mendekat sehasta. Jika ia datang berjalan, Aku datang kepadanya dengan berlari kecil.",
+        "narration": "Allah juga berfirman, Aku sesuai prasangka hamba-Ku. Jika ia mendekat sejengkal, Aku mendekat sehasta. Jika ia datang berjalan, Aku datang kepadanya dengan berlari kecil.",
         "onScreen": "Kamu mendekat sejengkal, Allah mendekat sehasta",
         "arabic": "أَنَا عِنْدَ ظَنِّ عَبْدِي بِي ... وَإِنْ تَقَرَّبَ إِلَيَّ بِشِبْرٍ تَقَرَّبْتُ إِلَيْهِ ذِرَاعًا ... وَإِنْ أَتَانِي يَمْشِي أَتَيْتُهُ هَرْوَلَةً",
         "source": "HR. Bukhari no. 7405 dan Muslim no. 2675"
       },
       {
         "kind": "step",
-        "narration": "Kamu nggak perlu sempurna dulu. Malam ini, ambil wudhu. Shalat dua rakaat, atau duduk saja, lalu bilang, Ya Allah, aku mau pulang.",
-        "onScreen": "Malam ini: wudhu, lalu bisikkan \"Ya Allah, aku mau pulang.\""
+        "narration": "Nggak perlu sempurna dulu. Malam ini, ambil wudhu. Shalat dua rakaat, atau duduk saja. Lalu bilang, Ya Allah, aku mau pulang.",
+        "onScreen": "Malam ini: wudhu, lalu bilang \"Ya Allah, aku mau pulang.\""
       },
       {
         "kind": "cta",
@@ -98,18 +108,18 @@
     "slides": [
       {
         "kind": "cover",
-        "title": "Merasa terlalu jauh dari Allah?",
-        "body": "Malu mau kembali? Baca ini dulu, pelan-pelan."
+        "title": "Mushaf sudah berdebu?",
+        "body": "Malu mau membukanya lagi, malu mau kembali kepada Allah? Ada kabar baik."
       },
       {
         "kind": "body",
-        "title": "Kalau ini kamu...",
-        "body": "Lama nggak ngaji. Shalat sekadar gugur kewajiban. Doa hampir nggak pernah. Lalu muncul rasa malu untuk kembali. Rasa malu itu justru tanda hatimu masih hidup."
+        "title": "Kejadiannya begini",
+        "body": "Lama nggak ngaji. Shalat cepat-cepat, asal gugur kewajiban. Doa hampir nggak pernah. Lalu muncul rasa malu, seolah sudah terlalu jauh untuk kembali."
       },
       {
         "kind": "body",
-        "title": "Kamu nggak perlu sempurna dulu",
-        "body": "Bukan jarak yang menghalangimu, tapi prasangkamu bahwa Allah sudah tak mau menerima. Padahal Allah tidak menunggumu menempuh semua jarak itu sendirian."
+        "title": "Rasa malu itu pertanda baik",
+        "body": "Rasa malu itu tanda hatimu masih hidup. Bukan jarak yang menghalangimu, tapi prasangkamu bahwa Allah sudah tak mau menerima."
       },
       {
         "kind": "verse",
@@ -127,20 +137,20 @@
       },
       {
         "kind": "body",
-        "title": "Langkah kecilmu berarti",
-        "body": "Satu langkah kecil yang jujur, Allah sambut dengan kedekatan yang jauh lebih besar."
+        "title": "Nggak perlu sempurna dulu",
+        "body": "Allah tidak menunggumu menempuh semua jarak itu sendirian. Satu langkah kecil yang jujur, Allah sambut dengan kedekatan yang jauh lebih besar."
       },
       {
         "kind": "body",
         "title": "Langkah kecil malam ini",
-        "body": "Sebelum tidur, ambil wudhu. Shalat dua rakaat, atau duduk saja, lalu bisikkan dengan bahasamu sendiri: \"Ya Allah, aku mau pulang.\""
+        "body": "Sebelum tidur, ambil wudhu. Shalat dua rakaat, atau duduk saja, lalu bilang dengan bahasamu sendiri: \"Ya Allah, aku mau pulang.\""
       },
       {
         "kind": "cta",
         "body": "Yuk, kita mulai pulang kepada Allah. Satu langkah kecil saja hari ini."
       }
     ],
-    "caption": "Lama nggak ngaji. Shalat cuma biar gugur kewajiban. Doa pun hampir nggak pernah. Lalu muncul rasa malu, seolah sudah terlalu jauh untuk kembali kepada Allah.\n\nRasa malu itu justru tanda hatimu masih hidup. Kamu nggak perlu jadi sempurna dulu untuk pulang. Allah sendiri yang memanggil: \"Wahai hamba-hamba-Ku yang melampaui batas terhadap diri mereka sendiri! Janganlah kamu berputus asa dari rahmat Allah. Sesungguhnya Allah mengampuni dosa-dosa semuanya.\" (QS. Az-Zumar: 53)\n\nDalam hadits qudsi, Allah berfirman: \"Aku sesuai persangkaan hamba-Ku kepada-Ku... Jika ia mendekat kepada-Ku sejengkal, Aku mendekat kepadanya sehasta... Jika ia datang kepada-Ku dengan berjalan, Aku datang kepadanya dengan berlari kecil.\" (HR. Bukhari no. 7405 dan Muslim no. 2675)\n\nMalam ini, sebelum tidur, ambil wudhu, lalu bisikkan dengan bahasamu sendiri: \"Ya Allah, aku mau pulang.\" Yuk, kita mulai pulang kepada Allah, satu langkah kecil saja, dan berbaik sangka bahwa Allah selalu menyambut hamba-Nya yang kembali.",
+    "caption": "Mushaf di rak sudah berdebu. Shalat cepat-cepat, asal gugur kewajiban. Doa pun hampir nggak pernah. Lalu muncul rasa malu, seolah sudah terlalu jauh untuk kembali kepada Allah.\n\nRasa malu itu justru tanda hatimu masih hidup. Yang menghalangi biasanya bukan jaraknya, tapi prasangka kita bahwa Allah sudah tak mau menerima. Padahal Allah sendiri yang memanggil: \"Wahai hamba-hamba-Ku yang melampaui batas terhadap diri mereka sendiri! Janganlah kamu berputus asa dari rahmat Allah. Sesungguhnya Allah mengampuni dosa-dosa semuanya.\" (QS. Az-Zumar: 53)\n\nDalam hadits qudsi, Allah berfirman: \"Aku sesuai persangkaan hamba-Ku kepada-Ku... Jika ia mendekat kepada-Ku sejengkal, Aku mendekat kepadanya sehasta... Jika ia datang kepada-Ku dengan berjalan, Aku datang kepadanya dengan berlari kecil.\" (HR. Bukhari no. 7405 dan Muslim no. 2675)\n\nMalam ini, sebelum tidur, ambil wudhu, lalu bilang dengan bahasamu sendiri: \"Ya Allah, aku mau pulang.\" Yuk, kita mulai pulang kepada Allah, satu langkah kecil saja, sambil berbaik sangka bahwa Allah selalu menyambut hamba-Nya yang kembali.",
     "hashtags": [
       "renunganislami",
       "hijrah",
@@ -148,7 +158,6 @@
       "haditsqudsi",
       "taubat",
       "pengingatdiri",
-      "muslimah",
       "nasihatislami",
       "dakwahislam",
       "husnudzon",
@@ -156,9 +165,10 @@
       "motivasiislami",
       "selfreminder",
       "quotesislami",
-      "azzumar53"
+      "azzumar53",
+      "muslimindonesia"
     ],
-    "shortTitle": "Merasa Jauh dari Allah & Malu Kembali? Ayat dan Hadits Ini Untukmu",
+    "shortTitle": "Merasa Jauh dari Allah & Malu Kembali? Allah Menyambutmu | Hadits Qudsi",
     "voice": "female"
   },
   "review": {
@@ -166,13 +176,12 @@
     "shariaScore": 9,
     "shareScore": 8,
     "notes": [
-      "Syariat aman. QS. Az-Zumar: 53 sesuai, baik teks Arab maupun maknanya. Hadits qudsi sejengkal–sehasta benar ada di HR. Bukhari no. 7405 dan Muslim no. 2675, dan lafaz Arabnya sesuai. Kata 'berlari kecil' dibacakan apa adanya, tanpa takwil dan tanpa gambaran fisik. Narasi tidak berisi huruf Arab atau transliterasi. Tidak ada visualisasi makhluk mulia, dan tidak ada khilafiyah.",
-      "Langkah kecil (wudhu, shalat dua rakaat atau duduk berdoa dengan bahasa sendiri) tidak menyebut keutamaan yang dikarang. Ini bagus, pertahankan.",
-      "Hook (opsional): 'Dengarkan ini dulu' masih generik sebagai alasan untuk terus menonton. Alternatif yang lebih tajam, tetap maks 10 kata: 'Malu mau kembali kepada Allah? Allah justru menunggumu.' Teks layarnya juga bisa disamakan supaya kuat sebagai judul besar.",
-      "Beat 3 (kind 'story'): isinya renungan, bukan kisah. Tidak masalah secara isi, tapi lebih rapi kalau labelnya disesuaikan, atau beat ini digabung ke validasi.",
-      "Ada dua dalil inti (ayat + hadits). Ini masih dalam aturan karena ayat menjadi landasan dan haditsnya shahih. Supaya alurnya tidak terasa berat, bisa ditambah jembatan singkat di awal beat hadits, misalnya 'Dan lihat betapa Allah menyambutmu…'.",
-      "Slide 3: judul 'Kamu nggak perlu sempurna dulu' kurang nyambung dengan isinya, yang membahas prasangka. Sarannya, ganti judul menjadi 'Yang menghalangimu bukan jaraknya', lalu pindahkan kalimat 'nggak perlu sempurna' ke slide langkah kecil.",
-      "Kalimat yang layak di-screenshot sudah ada: 'Rasa malu itu tanda hatimu masih hidup' dan 'Kamu mendekat sejengkal, Allah mendekat sehasta.' Ajakan penutup lembut dan tidak meminta simpan, kirim, atau follow. Suara perempuan cocok dengan materinya."
+      "Syariat: QS. Az-Zumar: 53 sudah benar, baik teks Arab maupun maknanya. Hadits qudsi 'sejengkal–sehasta–berlari kecil' juga benar, yaitu HR. Bukhari no. 7405 dan Muslim no. 2675 (keduanya shahih). Lafaznya dibacakan apa adanya, tanpa menafsirkan 'berlari' secara fisik. Narasi tidak berisi huruf Arab atau transliterasi. Tidak ada kisah karangan, khilafiyah, atau visualisasi makhluk yang dilarang.",
+      "Saran opsional untuk beat verse pertama: 'Allah mengampuni semua dosa' sudah setia pada ayatnya. Dalam Tafsir Ibnu Katsir, janji ini berlaku bagi yang bertaubat. Supaya konteksnya utuh, bisa ditambah satu kalimat pendek: 'Asal kita mau kembali kepada Allah.' Sumbernya: 'QS. Az-Zumar: 53; Tafsir Ibnu Katsir, QS. Az-Zumar: 53–54'.",
+      "Bahasa di beat verse 1: frasa 'yang sudah melampaui batas' terasa agak kaku untuk orang awam. Boleh diganti 'yang sudah kebablasan berbuat dosa' atau 'yang sudah banyak salah pada dirinya sendiri'. Maknanya tetap sama (asrafu 'ala anfusihim).",
+      "Hook (9 kata + 5 kata): gambaran 'mushaf di rak sudah berdebu' khas untuk masalahnya dan langsung kena. Bentuknya berbeda dari hook 'Ratusan lagu hafal…', dan tidak memakai kalimat template seperti 'ini untukmu' atau 'dengar ini dulu'. Bagus.",
+      "Opsional untuk beat feeling 1: tambahkan satu adegan yang lebih hidup supaya penonton merasa 'ini aku banget'. Contoh: 'Adzan terdengar, jari tetap scroll.' Kalimatnya tetap pendek.",
+      "Kalimat yang layak di-screenshot sudah ada: 'Bukan jarak yang menghalangimu, tapi prasangkamu tentang Allah' dan 'Ya Allah, aku mau pulang.' Ajakan penutupnya lembut dan mengajak kembali kepada Allah, tanpa meminta simpan, share, atau follow. Suara perempuan cocok dengan nadanya."
     ]
   }
 }

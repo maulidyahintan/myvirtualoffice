@@ -2,7 +2,7 @@
   "id": "journey-merasa-jauh-dari-allah-fkba",
   "status": "needs_script_approval",
   "created": "2026-12-18T06:14:38.230Z",
-  "updated": "2026-12-18T13:03:36.886Z",
+  "updated": "2026-12-22T17:54:26.079Z",
   "idea": {
     "theme": "merasa jauh dari Allah",
     "feeling": "aku yang menjauh duluan dari Allah. Sekarang hidupku rasanya gelap dan sesak, dan aku ngerasa nggak pantas minta tolong karena ini salahku sendiri",
@@ -29,50 +29,115 @@
       "time": "2026-12-18T13:03:36.886Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-22T13:22:04.052Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-22T13:22:52.295Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-22T13:23:48.927Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-2"
+    },
+    {
+      "time": "2026-12-22T13:25:14.931Z",
+      "by": "orchestrator",
+      "message": "Batas revisi otomatis tercapai — periksa catatan reviewer"
+    },
+    {
+      "time": "2026-12-22T13:48:48.452Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-22T13:49:19.405Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-22T13:50:00.888Z",
+      "by": "journey-tulis",
+      "message": "Agen journey-reviewer tidak mengembalikan JSON: You've hit your session limit · resets 12:20am (Asia/Jakarta)"
+    },
+    {
+      "time": "2026-12-22T14:46:46.297Z",
+      "by": "orchestrator",
+      "message": "Dicoba lagi otomatis setelah batas Claude terisi: Agen journey-reviewer tidak mengembalikan JSON: You've hit your session limit · resets 12:20am (Asia/Jakarta)"
+    },
+    {
+      "time": "2026-12-22T14:46:48.749Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-22T14:46:48.755Z",
+      "by": "pengisi-suara",
+      "message": "Suara berhenti di beat 1: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara AI gratis hari ini sudah habis; terisi lagi besok pukul 15.00 WIB (±17 jam 13 menit lagi)"
+    },
+    {
+      "time": "2026-12-22T17:35:52.865Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-22T17:52:39.715Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-22T17:54:26.079Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
     }
   ],
   "note": "Naskah siap diperiksa",
   "script": {
-    "title": "Jauh dari Allah karena salah sendiri? Doa Nabi Yunus di tiga lapis gelap (QS. Al-Anbiya: 87–88)",
+    "title": "Malu berdoa karena dulu menjauh duluan: doa Nabi Yunus di tiga lapis gelap (QS. Al-Anbiya: 87–88)",
     "beats": [
       {
         "kind": "hook",
-        "narration": "Kamu yang menjauh duluan dari Allah, dengarkan kisah ini.",
-        "onScreen": "Kamu yang menjauh duluan dari Allah, ini untukmu"
+        "narration": "Malu berdoa karena menjauh duluan, padahal ada jalan pulang? Nabi Yunus menemukannya di tempat tergelap.",
+        "onScreen": "Menjauh duluan, lalu malu berdoa? Ini jalan pulangnya."
       },
       {
         "kind": "feeling",
-        "narration": "Hidup terasa gelap, dada sesak. Rasanya nggak pantas minta tolong, karena ini salah sendiri. Itu manusiawi. Seorang nabi pun pernah di titik gelap.",
-        "onScreen": "Merasa nggak pantas minta tolong, karena salah sendiri?"
+        "narration": "Dulu, shalatmu rapi. Lalu kerjaan dan HP, pelan-pelan menang. Sajadah terlipat di lemari. Mau berdoa, tapi malu sendiri. Rasanya nggak pantas minta tolong. Jadi diam saja.",
+        "onScreen": "Sajadah terlipat di lemari. Mau berdoa, tapi malu sendiri."
       },
       {
         "kind": "story",
-        "narration": "Nabi Yunus pernah pergi meninggalkan kaumnya dalam keadaan marah, sebelum Allah mengizinkannya. Beliau lalu terkurung dalam gelapnya perut ikan, gelapnya lautan, dan gelapnya malam.",
-        "onScreen": "Tiga lapis gelap: perut ikan, lautan, dan malam",
+        "narration": "Nabi Yunus pernah pergi dari kaumnya, dalam keadaan marah, sebelum Allah mengizinkan. Beliau lalu terkurung dalam gelapnya perut ikan, laut, dan malam. Salahnya beda dengan kita. Tapi cara pulangnya, bisa kita tiru.",
+        "onScreen": "Tiga lapis gelap: perut ikan, dalamnya laut, dan malam",
         "source": "Tafsir Ibnu Katsir, QS. Al-Anbiya: 87"
       },
       {
         "kind": "verse",
-        "narration": "Di titik paling gelap itu, beliau tidak membela diri. Beliau berdoa, tidak ada tuhan selain Engkau, Mahasuci Engkau, sungguh aku termasuk orang yang zalim. Allah pun menyelamatkannya dari duka. Dan begitulah Allah menyelamatkan orang-orang beriman.",
-        "onScreen": "Begitulah Allah menyelamatkan orang-orang beriman",
+        "narration": "Beliau tidak mencari alasan. Beliau berdoa. Tidak ada tuhan selain Engkau. Mahasuci Engkau. Aku termasuk orang yang zalim. Allah mengabulkannya, dan menyelamatkannya dari duka. Begitulah Allah menyelamatkan orang beriman.",
+        "onScreen": "Tidak mencari alasan. Langsung mengaku salah kepada Allah.",
         "arabic": "وَذَا النُّونِ إِذ ذَّهَبَ مُغَاضِبًا فَظَنَّ أَن لَّن نَّقْدِرَ عَلَيْهِ فَنَادَىٰ فِي الظُّلُمَاتِ أَن لَّا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ ۝ فَاسْتَجَبْنَا لَهُ وَنَجَّيْنَاهُ مِنَ الْغَمِّ ۚ وَكَذَٰلِكَ نُنجِي الْمُؤْمِنِينَ",
         "source": "QS. Al-Anbiya: 87–88"
       },
       {
         "kind": "feeling",
-        "narration": "Ternyata, rasa bersalah bukan alasan untuk menjauh. Justru pengakuan itu, jalan pulang kepada Allah.",
-        "onScreen": "Rasa bersalah bukan alasan menjauh. Justru itu jalan pulang."
+        "narration": "Jadi, rasa malu kita itu bukan tembok. Justru, itu pintu pulang.",
+        "onScreen": "Rasa malu itu bukan tembok. Justru itu pintu pulang."
       },
       {
         "kind": "step",
-        "narration": "Hari ini, saat dada terasa sesak, baca doa itu pelan-pelan, beberapa kali.",
-        "onScreen": "Saat dada sesak, baca doa Nabi Yunus pelan-pelan",
+        "narration": "Malam ini, gelar lagi sajadahnya. Baca doa itu pelan-pelan, beberapa kali. Terutama saat dada terasa sesak.",
+        "onScreen": "Saat dada sesak, gelar sajadah. Baca doa Nabi Yunus.",
         "arabic": "لَا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ",
         "source": "QS. Al-Anbiya: 87"
       },
       {
         "kind": "cta",
-        "narration": "Mari akui semuanya kepada Allah dengan jujur. Allah selalu membuka pintu, untuk hamba yang kembali.",
+        "narration": "Yuk, akui semuanya kepada Allah dengan jujur. Allah selalu membuka pintu, untuk hamba yang kembali.",
         "onScreen": "Allah selalu membuka pintu untuk hamba yang kembali"
       }
     ],
@@ -93,52 +158,52 @@
     "slides": [
       {
         "kind": "cover",
-        "title": "Kamu yang menjauh duluan dari Allah",
-        "body": "Hidup terasa gelap dan sesak. Rasanya nggak pantas minta tolong, karena ini salah sendiri. Geser dulu, ada kisah untukmu."
+        "title": "\"Masa baru inget Allah pas lagi susah?\"",
+        "body": "Dulu shalatnya rapi. Sekarang sajadah terlipat di lemari. Masalah datang, mau berdoa, tapi malu sendiri."
       },
       {
         "kind": "body",
-        "title": "Perasaan itu manusiawi",
-        "body": "Merasa bersalah, merasa jauh, merasa malu untuk kembali. Kamu tidak sendirian. Seorang nabi pun pernah berada di titik paling gelap dalam hidupnya."
+        "title": "Aku yang pergi duluan",
+        "body": "Kerjaan dan HP pelan-pelan menang. Shalat mulai bolong. Sekarang dada sesak, dan muncul satu pikiran: aku yang ninggalin, masa sekarang minta tolong?"
       },
       {
         "kind": "body",
         "title": "Tiga lapis gelap",
-        "body": "Nabi Yunus pernah pergi meninggalkan kaumnya dalam keadaan marah, sebelum Allah mengizinkannya. Beliau lalu terkurung dalam gelapnya perut ikan, gelapnya lautan, dan gelapnya malam.",
+        "body": "Nabi Yunus pernah pergi dari kaumnya dalam keadaan marah, sebelum Allah mengizinkan. Beliau lalu terkurung dalam gelapnya perut ikan, laut, dan malam. Salahnya beda dengan kita, tapi cara pulangnya bisa kita tiru.",
         "source": "Tafsir Ibnu Katsir, QS. Al-Anbiya: 87"
       },
       {
         "kind": "verse",
-        "title": "Beliau tidak membela diri",
-        "body": "\"Maka ia menyeru dalam keadaan yang sangat gelap: Tidak ada tuhan selain Engkau, Mahasuci Engkau, sesungguhnya aku termasuk orang-orang yang zalim.\"",
+        "title": "Beliau tidak mencari alasan",
+        "body": "\"Maka ia menyeru dalam keadaan yang sangat gelap: Tidak ada tuhan selain Engkau, Mahasuci Engkau, aku termasuk orang yang zalim.\"",
         "arabic": "فَنَادَىٰ فِي الظُّلُمَاتِ أَن لَّا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ",
         "source": "QS. Al-Anbiya: 87"
       },
       {
         "kind": "verse",
         "title": "Bukan hanya untuk Nabi Yunus",
-        "body": "\"Maka Kami kabulkan doanya dan Kami selamatkan dia dari kedukaan. Dan demikianlah Kami menyelamatkan orang-orang yang beriman.\"",
+        "body": "\"Maka Kami kabulkan doanya dan Kami selamatkan dia dari duka. Dan demikianlah Kami menyelamatkan orang-orang yang beriman.\"",
         "arabic": "فَاسْتَجَبْنَا لَهُ وَنَجَّيْنَاهُ مِنَ الْغَمِّ ۚ وَكَذَٰلِكَ نُنجِي الْمُؤْمِنِينَ",
         "source": "QS. Al-Anbiya: 88"
       },
       {
         "kind": "body",
-        "title": "Rasa bersalah bukan alasan menjauh",
-        "body": "Justru pengakuan yang jujur itulah jalan pulang kepada Allah."
+        "title": "Rasa malu itu bukan tembok",
+        "body": "Rasa malu kita karena pernah menjauh, justru itu pintu pulang. Yang menyelamatkan Nabi Yunus bukan pembelaan diri, tapi pengakuan yang jujur kepada Allah."
       },
       {
         "kind": "body",
-        "title": "Langkah kecil hari ini",
-        "body": "Saat dada terasa sesak, baca pelan-pelan beberapa kali: Laa ilaaha illaa anta, subhaanaka, innii kuntu minazh-zhaalimiin.",
-        "source": "QS. Al-Anbiya: 87; HR. Tirmidzi no. 3505"
+        "title": "Langkah kecil malam ini",
+        "body": "Gelar lagi sajadahnya. Baca pelan-pelan beberapa kali, terutama saat dada terasa sesak: Laa ilaaha illaa anta, subhaanaka, innii kuntu minazh-zhaalimiin. Lalu ceritakan salahmu kepada Allah, apa adanya.",
+        "source": "QS. Al-Anbiya: 87; HR. Tirmidzi no. 3505, shahih (Al-Albani)"
       },
       {
         "kind": "cta",
-        "title": "Pulanglah kepada Allah",
-        "body": "Mari akui semuanya kepada Allah dengan jujur. Allah selalu membuka pintu untuk hamba yang kembali."
+        "title": "Pulang kepada Allah",
+        "body": "Yuk, akui semuanya kepada Allah dengan jujur. Allah selalu membuka pintu untuk hamba yang kembali."
       }
     ],
-    "caption": "Untuk kamu yang merasa menjauh duluan dari Allah. Sekarang hidup terasa gelap dan sesak, dan rasanya nggak pantas minta tolong karena ini salah sendiri.\n\nNabi Yunus 'alaihissalam pun pernah pergi dalam keadaan marah, sebelum Allah mengizinkannya. Beliau lalu terkurung dalam tiga lapis gelap: perut ikan, lautan, dan malam (Tafsir Ibnu Katsir, QS. Al-Anbiya: 87). Di sana beliau tidak membela diri. Beliau mengakui kesalahannya kepada Allah, dan Allah menyelamatkannya. Ayatnya ditutup dengan janji: \"Dan demikianlah Kami menyelamatkan orang-orang yang beriman.\" (QS. Al-Anbiya: 87–88)\n\nRasulullah ﷺ juga mengabarkan bahwa tidaklah seorang muslim berdoa dengan doa Dzun Nun ini dalam suatu urusan, kecuali Allah mengabulkannya (HR. Tirmidzi no. 3505, dinilai shahih oleh Al-Albani).\n\nJadi rasa bersalah bukan alasan untuk menjauh. Saat dada terasa sesak, bacalah pelan-pelan: Laa ilaaha illaa anta, subhaanaka, innii kuntu minazh-zhaalimiin. Mari kita akui semuanya kepada Allah dengan jujur, karena Allah selalu membuka pintu untuk hamba yang kembali.",
+    "caption": "Dulu shalatnya rapi. Lalu kerjaan dan HP pelan-pelan menang, dan sajadah terlipat di lemari. Sekarang masalah datang, dada sesak, tapi mau berdoa pun malu: \"Aku yang ninggalin Allah, masa sekarang minta tolong?\"\n\nNabi Yunus 'alaihissalam pernah pergi dari kaumnya dalam keadaan marah, sebelum Allah mengizinkan. Beliau lalu terkurung dalam tiga lapis gelap: perut ikan, laut, dan malam (Tafsir Ibnu Katsir, QS. Al-Anbiya: 87). Salah beliau berbeda dengan kita, tapi cara beliau pulang bisa kita tiru. Beliau tidak mencari alasan, beliau mengakui kesalahannya kepada Allah, dan Allah menyelamatkannya. Ayatnya ditutup dengan janji: \"Dan demikianlah Kami menyelamatkan orang-orang yang beriman.\" (QS. Al-Anbiya: 87–88)\n\nRasulullah ﷺ juga mengabarkan, tidaklah seorang muslim berdoa dengan doa Dzun Nun ini dalam suatu urusan, kecuali Allah mengabulkannya (HR. Tirmidzi no. 3505, dinilai shahih oleh Al-Albani).\n\nRasa malu kita itu bukan tembok, justru pintu pulang. Malam ini, gelar lagi sajadahnya. Saat dada terasa sesak, baca pelan-pelan: Laa ilaaha illaa anta, subhaanaka, innii kuntu minazh-zhaalimiin. Mari kita akui semuanya kepada Allah dengan jujur, karena Allah selalu membuka pintu untuk hamba yang kembali.",
     "hashtags": [
       "renunganislami",
       "jauhdariallah",
@@ -147,16 +212,16 @@
       "doanabiyunus",
       "nabiyunus",
       "laailahaillaanta",
-      "dzikir",
+      "doasaatsusah",
       "hijrah",
       "pengingatdiri",
-      "muslimahindonesia",
-      "quotesislami",
       "kisahnabi",
-      "tawakal",
-      "tasniejourney"
+      "nasihatislami",
+      "dakwahislam",
+      "muslimindonesia",
+      "tawakal"
     ],
-    "shortTitle": "Merasa Jauh dari Allah karena Salah Sendiri? Doa Nabi Yunus untukmu",
+    "shortTitle": "Malu Berdoa karena Dulu Jauh dari Allah? Doa Nabi Yunus di Tiga Gelap",
     "voice": "male"
   },
   "review": {
@@ -164,13 +229,14 @@
     "shariaScore": 9,
     "shareScore": 8,
     "notes": [
-      "Syariat: teks Arab dan makna QS. Al-Anbiya 87–88 sesuai; penafsiran tiga lapis gelap sesuai nukilan Ibnu Katsir dari Ibnu Mas'ud & Ibnu Abbas; HR. Tirmidzi 3505 shahih dan hanya jadi penguat di caption/slide. Tidak ada transliterasi atau sumber yang dibacakan di narasi, tidak ada 'Dia', tidak ada visual Nabi Yunus/ikan.",
-      "Adab (opsional): pertahankan rumusan bahwa Nabi Yunus 'pergi meninggalkan kaumnya', jangan sampai terkesan beliau 'menjauh dari Allah' seperti penonton.",
-      "Hook (opsional): teks layar bisa dipertajam menjadi 'Menjauh duluan dari Allah? Ini untukmu' agar lebih kuat sebagai judul besar.",
-      "Beat feeling #1 (opsional): ubah 'Seorang nabi pun pernah di titik gelap' menjadi 'Seorang nabi pun pernah berada di titik paling gelap' supaya maknanya tentang keadaan, bukan jauh dari Allah.",
-      "Beat feeling #2 (opsional): hilangkan koma janggal untuk suara AI, ganti menjadi 'Justru pengakuan itulah jalan pulang kepada Allah.'",
-      "Slide 'Langkah kecil hari ini' (opsional): tambahkan terjemahan doa di samping transliterasi agar pembaca paham maknanya.",
-      "Kalimat 'Rasa bersalah bukan alasan menjauh. Justru itu jalan pulang.' sangat layak di-screenshot; CTA lembut tanpa meminta simpan/kirim/like/follow. Durasi sekitar 75–80 detik, aman."
+      "Syariat aman. QS. Al-Anbiya: 87–88 (teks Arab dan makna) sesuai. Penjelasan Ibnu Katsir tentang tiga lapis gelap (perut ikan, laut, malam) dari Ibnu Mas'ud dan Ibnu Abbas juga benar. HR. Tirmidzi no. 3505 dari Sa'd bin Abi Waqqash memang dinilai shahih oleh Al-Albani, dan derajatnya sudah tertulis. Narasi tidak memuat huruf Arab atau transliterasi. Transliterasi hanya ada di slide dan caption, jadi tidak masalah.",
+      "Adab kepada Nabi terjaga. Kalimat 'Salahnya beda dengan kita' mencegah penonton menyamakan kesalahan Nabi Yunus dengan dosa kita. Kalimat ini jangan dihapus saat menyunting.",
+      "Visual: pastikan beat story dan verse hanya menampilkan laut malam, air dalam yang gelap, dan cahaya pagi. Jangan ada siluet orang di dalam ikan, siluet ikan besar, atau sosok di pantai yang bisa dikira Nabi Yunus.",
+      "Saran kecil di beat hook (tidak wajib): 'padahal ada jalan pulang?' terdengar agak janggal kalau diucapkan. Usulan: 'Malu berdoa, karena dulu kamu yang menjauh? Nabi Yunus pulang dari tempat tergelap.' Jumlah katanya tetap di bawah 16 dan kejadiannya lebih terasa milik penonton.",
+      "Saran kecil di beat feeling kedua: 'Rasa malu kita itu bukan tembok. Justru, itu pintu pulang.' Agar sejalan dengan ayat, yang menyelamatkan Nabi Yunus adalah pengakuan, bukan rasa malunya. Pertimbangkan: 'Rasa malu itu bukan tembok. Kalau diakui kepada Allah, itu jadi pintu pulang.' Slide 6 sudah benar karena menyebut 'pengakuan yang jujur'.",
+      "Slide 6: kalimat 'Yang menyelamatkan Nabi Yunus bukan pembelaan diri, tapi pengakuan yang jujur kepada Allah' agak panjang (±14 kata). Bisa dipecah: 'Nabi Yunus tidak membela diri. Beliau mengaku jujur kepada Allah.'",
+      "Catatan pengulangan: Surat Al-Anbiya sudah dipakai di episode menunggu anak (ayat 89–90, kisah Nabi Zakariya). Ayat, kisah, dan masalahnya berbeda, jadi masih bisa diterima. Tapi untuk episode berikutnya, sebaiknya hindari surat Al-Anbiya dulu.",
+      "Daya sebar baik. Gambaran 'sajadah terlipat di lemari' khas untuk masalah ini, dan 'Rasa malu itu bukan tembok' layak di-screenshot. Tidak ada kalimat template. Ajakan penutup lembut dan mengajak kembali kepada Allah tanpa meminta simpan atau kirim. Suara laki-laki cocok."
     ]
   }
 }

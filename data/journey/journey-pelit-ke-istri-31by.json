@@ -2,7 +2,7 @@
   "id": "journey-pelit-ke-istri-31by",
   "status": "needs_script_approval",
   "created": "2026-12-21T07:19:53.470Z",
-  "updated": "2026-12-21T07:22:06.824Z",
+  "updated": "2026-12-22T12:37:24.461Z",
   "idea": {
     "theme": "pelit ke istri",
     "feeling": "suami yang perhitungan ke istri",
@@ -35,121 +35,140 @@
       "time": "2026-12-21T07:22:06.824Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-22T12:36:04.367Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-22T12:37:24.461Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
     }
   ],
   "note": "Naskah siap diperiksa",
   "script": {
-    "title": "Suami yang Perhitungan ke Istri: Nafkah Itu Tabungan di Sisi Allah (QS. At-Talaq: 7)",
+    "title": "Suami Perhitungan ke Istri: Kisah Hindun Mengadu ke Nabi & Nafkah \"Bil Ma'ruf\" (QS. Al-Baqarah: 233)",
     "beats": [
       {
         "kind": "hook",
-        "narration": "Takut uangmu habis kalau terus memberi ke istri? Allah punya janji untukmu.",
-        "onScreen": "Takut kekurangan kalau memberi ke istri?"
+        "narration": "Uang belanja ditanya sampai ke struk parkir? Seorang istri pernah mengadu ke Nabi soal ini.",
+        "onScreen": "Suami perhitungan ke istri? Pernah diadukan ke Nabi."
       },
       {
         "kind": "feeling",
-        "narration": "Mungkin bukan karena kamu pelit. Kamu cuma takut. Takut uangnya kurang, takut masa depan nggak aman. Itu manusiawi.",
-        "onScreen": "Kadang bukan pelit, tapi takut kekurangan."
+        "narration": "Istri minta tambahan uang dapur. Jawabannya, \"Kemarin kan sudah, habis buat apa?\" Padahal susu anak habis, harga cabai naik.",
+        "onScreen": "\"Kemarin kan sudah dikasih, habis buat apa?\""
+      },
+      {
+        "kind": "story",
+        "narration": "Dulu, Hindun, istri Abu Sufyan, datang ke Nabi. Ia bilang, suamiku pelit. Nafkahnya tidak cukup untukku dan anakku. Nabi tidak memarahinya. Nabi bilang, ambil secukupnya, dengan cara yang baik.",
+        "onScreen": "Nabi: \"Ambillah secukupnya, dengan cara yang baik.\"",
+        "source": "HR. Bukhari no. 5364 dan Muslim no. 1714"
       },
       {
         "kind": "verse",
-        "narration": "Allah berfirman, yang diberi kelapangan, berilah nafkah sesuai kelapangannya. Yang rezekinya sempit, berilah dari apa yang Allah berikan. Dan Allah akan memberi kelapangan, setelah kesempitan.",
-        "onScreen": "Allah akan memberi kelapangan setelah kesempitan.",
-        "arabic": "لِيُنفِقْ ذُو سَعَةٍ مِّن سَعَتِهِۦ ۖ وَمَن قُدِرَ عَلَيْهِ رِزْقُهُۥ فَلْيُنفِقْ مِمَّآ ءَاتَىٰهُ ٱللَّهُ ۚ لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا مَآ ءَاتَىٰهَا ۚ سَيَجْعَلُ ٱللَّهُ بَعْدَ عُسْرٍ يُسْرًا",
-        "source": "QS. At-Talaq: 7"
+        "narration": "Allah berfirman, ayah wajib memberi makan dan pakaian kepada ibu anaknya, dengan cara yang baik. Tidak ada yang dibebani melebihi kemampuannya.",
+        "onScreen": "Nafkah istri: dengan cara yang baik, sesuai kemampuan.",
+        "arabic": "وَعَلَى ٱلْمَوْلُودِ لَهُۥ رِزْقُهُنَّ وَكِسْوَتُهُنَّ بِٱلْمَعْرُوفِ ۚ لَا تُكَلَّفُ نَفْسٌ إِلَّا وُسْعَهَا",
+        "source": "QS. Al-Baqarah: 233"
       },
       {
-        "kind": "verse",
-        "narration": "Nabi pernah bilang, nafkah yang kamu berikan karena Allah, pasti berpahala. Bahkan sesuap makanan, yang kamu taruh di mulut istrimu.",
-        "onScreen": "Sesuap untuk istrimu pun, Allah catat sebagai pahala.",
-        "arabic": "إِنَّكَ لَنْ تُنْفِقَ نَفَقَةً تَبْتَغِي بِهَا وَجْهَ اللَّهِ إِلَّا أُجِرْتَ عَلَيْهَا، حَتَّى مَا تَجْعَلُ فِي فَمِ امْرَأَتِكَ",
-        "source": "HR. Bukhari no. 56 dan Muslim no. 1628"
-      },
-      {
-        "kind": "feeling",
-        "narration": "Kerja kerasmu untuk keluarga itu sudah ibadah. Memberi istri sesuai kemampuanmu, bukan kerugian. Itu tabunganmu, di sisi Allah.",
-        "onScreen": "Memberi sesuai kemampuan bukan rugi. Itu tabunganmu di sisi Allah."
+        "kind": "story",
+        "narration": "Cara yang baik itu, tidak boros, tidak pelit, sesuai kemampuan suami. Jadi ukurannya bukan sesedikit apa yang bisa kita kasih. Tapi, cukupkah dia?",
+        "onScreen": "Ukurannya bukan sesedikit apa kamu kasih, tapi cukupkah dia.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Baqarah: 233"
       },
       {
         "kind": "step",
-        "narration": "Hari ini, berikan sesuatu untuk istrimu, dan jangan tanya dipakai untuk apa. Niatkan karena Allah.",
-        "onScreen": "Hari ini: beri untuk istrimu, jangan tanya dipakai untuk apa."
+        "narration": "Hari ini, coba tanya istri, uang dapur cukup nggak? Dengarkan jawabannya, tanpa minta laporan.",
+        "onScreen": "Tanya istri: \"Cukup nggak?\" Dengarkan, tanpa minta laporan."
       },
       {
         "kind": "cta",
-        "narration": "Mari kita percaya pada Allah, Yang Maha Memberi rezeki. Semoga hati kita lebih lapang.",
-        "onScreen": "Percayakan rezekimu kepada Allah. Lapangkan hatimu."
+        "narration": "Rezeki ini titipan Allah. Yuk memberi dengan lapang, dan percaya Allah yang mencukupkan.",
+        "onScreen": "Memberi dengan lapang, percaya Allah yang mencukupkan."
       }
     ],
     "evidences": [
       {
-        "text": "Hendaklah orang yang mampu memberi nafkah menurut kemampuannya, dan orang yang disempitkan rezekinya hendaklah memberi nafkah dari harta yang diberikan Allah kepadanya. Allah tidak membebani seseorang melainkan sesuai dengan apa yang Allah berikan kepadanya. Allah kelak akan memberikan kelapangan setelah kesempitan.",
-        "source": "QS. At-Talaq: 7"
+        "text": "Hindun binti 'Utbah berkata: 'Wahai Rasulullah, sesungguhnya Abu Sufyan adalah laki-laki yang pelit. Ia tidak memberiku nafkah yang mencukupi aku dan anakku, kecuali apa yang aku ambil darinya tanpa sepengetahuannya.' Beliau bersabda: 'Ambillah apa yang mencukupimu dan anakmu dengan cara yang ma'ruf (baik).' (إِنَّ أَبَا سُفْيَانَ رَجُلٌ شَحِيحٌ ... خُذِي مَا يَكْفِيكِ وَوَلَدَكِ بِالْمَعْرُوفِ)",
+        "source": "HR. Bukhari no. 5364 dan Muslim no. 1714, dari 'Aisyah"
       },
       {
-        "text": "Sesungguhnya tidaklah engkau memberikan suatu nafkah yang dengannya engkau mengharap wajah Allah, melainkan engkau diberi pahala karenanya, hingga sesuap makanan yang engkau letakkan di mulut istrimu.",
-        "source": "HR. Bukhari no. 56 dan Muslim no. 1628 (dari Sa'd bin Abi Waqqash)"
+        "text": "Dan kewajiban ayah memberi makan dan pakaian kepada para ibu dengan cara yang ma'ruf. Seseorang tidak dibebani melainkan menurut kadar kemampuannya.",
+        "source": "QS. Al-Baqarah: 233"
+      },
+      {
+        "text": "Makna 'bil ma'ruf': sesuai kebiasaan yang berlaku bagi wanita semisal mereka di negerinya, tanpa berlebihan dan tanpa kikir, menurut kemampuan suami, apakah ia lapang, sedang, atau sempit.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Baqarah: 233"
       }
     ],
     "slides": [
       {
         "kind": "cover",
-        "title": "Takut kekurangan kalau memberi ke istri?",
-        "body": "Baca ini dulu, pelan-pelan."
+        "title": "Suami perhitungan ke istri?",
+        "body": "Seorang istri pernah mengadukan hal ini langsung ke Nabi ﷺ."
       },
       {
         "kind": "body",
-        "title": "Mungkin bukan pelit",
-        "body": "Mungkin kamu cuma takut. Takut uangnya kurang. Takut masa depan nggak aman. Rasa itu manusiawi, dan Allah tahu beratnya tanggung jawabmu."
-      },
-      {
-        "kind": "verse",
-        "title": "Sesuai kemampuanmu",
-        "body": "Yang lapang, berilah nafkah sesuai kelapangannya. Yang sempit, berilah dari apa yang Allah berikan. Allah akan memberi kelapangan setelah kesempitan.",
-        "arabic": "لِيُنفِقْ ذُو سَعَةٍ مِّن سَعَتِهِۦ ۖ وَمَن قُدِرَ عَلَيْهِ رِزْقُهُۥ فَلْيُنفِقْ مِمَّآ ءَاتَىٰهُ ٱللَّهُ ۚ لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا مَآ ءَاتَىٰهَا ۚ سَيَجْعَلُ ٱللَّهُ بَعْدَ عُسْرٍ يُسْرًا",
-        "source": "QS. At-Talaq: 7"
-      },
-      {
-        "kind": "verse",
-        "title": "Sesuap pun berpahala",
-        "body": "Nafkah yang kamu berikan karena Allah pasti berpahala, bahkan sesuap makanan yang kamu taruh di mulut istrimu.",
-        "arabic": "إِنَّكَ لَنْ تُنْفِقَ نَفَقَةً تَبْتَغِي بِهَا وَجْهَ اللَّهِ إِلَّا أُجِرْتَ عَلَيْهَا، حَتَّى مَا تَجْعَلُ فِي فَمِ امْرَأَتِكَ",
-        "source": "HR. Bukhari no. 56 dan Muslim no. 1628"
+        "title": "Adegan yang sering terjadi",
+        "body": "Istri minta tambahan uang dapur. Jawabannya: \"Kemarin kan sudah, habis buat apa?\" Padahal susu anak habis, harga cabai naik. Akhirnya istri diam-diam menambal pakai tabungannya sendiri."
       },
       {
         "kind": "body",
-        "title": "Ingat ini",
-        "body": "Kerja kerasmu untuk keluarga itu sudah ibadah. Memberi istri sesuai kemampuanmu bukan kerugian. Itu tabunganmu di sisi Allah."
+        "title": "Hindun mengadu ke Nabi",
+        "body": "Hindun, istri Abu Sufyan, berkata: \"Suamiku pelit. Nafkahnya tidak cukup untukku dan anakku.\" Nabi tidak memarahinya. Nabi menjawab: \"Ambillah secukupnya untukmu dan anakmu, dengan cara yang baik.\"",
+        "source": "HR. Bukhari no. 5364 dan Muslim no. 1714"
+      },
+      {
+        "kind": "verse",
+        "title": "Yang Allah tetapkan",
+        "body": "Ayah wajib memberi makan dan pakaian kepada ibu anaknya dengan cara yang baik. Tidak ada yang dibebani melebihi kemampuannya.",
+        "arabic": "وَعَلَى ٱلْمَوْلُودِ لَهُۥ رِزْقُهُنَّ وَكِسْوَتُهُنَّ بِٱلْمَعْرُوفِ ۚ لَا تُكَلَّفُ نَفْسٌ إِلَّا وُسْعَهَا",
+        "source": "QS. Al-Baqarah: 233"
+      },
+      {
+        "kind": "body",
+        "title": "\"Cara yang baik\" itu apa?",
+        "body": "Sesuai kebiasaan yang wajar di tempatnya. Tidak boros, tidak pelit. Menurut kemampuan suami, saat lapang maupun sempit.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Baqarah: 233"
+      },
+      {
+        "kind": "body",
+        "title": "Renungkan",
+        "body": "Ukuran nafkah bukan sesedikit apa yang bisa kita kasih. Tapi: cukupkah dia, sampai tak perlu menambal diam-diam?"
       },
       {
         "kind": "body",
         "title": "Langkah kecil hari ini",
-        "body": "Berikan sesuatu untuk istrimu, dan jangan tanya dipakai untuk apa. Sekecil apa pun. Niatkan karena Allah, semoga hatimu jadi lebih ringan."
+        "body": "Duduk berdua. Tanya istri: \"Uang dapur cukup nggak?\" Dengarkan jawabannya tanpa memotong, tanpa minta laporan. Kalau masih mampu, tambahkan sedikit."
       },
       {
         "kind": "cta",
-        "body": "Mari kita percaya pada Allah, Yang Maha Memberi rezeki. Semoga hati kita lebih lapang."
+        "body": "Rezeki ini titipan Allah. Yuk memberi dengan lapang, dan percaya Allah yang mencukupkan."
       }
     ],
-    "caption": "Kadang kita menghitung setiap rupiah yang keluar untuk istri. Bukan karena tidak sayang, tapi karena takut. Takut uangnya kurang, takut masa depan nggak aman.\n\nAllah tidak meminta di luar kemampuan kita. Allah meminta kita memberi sesuai yang Allah titipkan, lalu Allah janjikan kelapangan setelah kesempitan (QS. At-Talaq: 7).\n\nRasulullah ﷺ juga mengingatkan, nafkah yang diberikan karena Allah pasti berpahala, bahkan sesuap makanan yang kita taruh di mulut istri (HR. Bukhari no. 56 dan Muslim no. 1628). Jadi uang untuk istri bukan kerugian. Itu tabungan kita di sisi Allah.\n\nMari kita percayakan rezeki kepada Allah, Yang Maha Memberi. Semoga Allah melapangkan hati dan rezeki kita, dan menjadikan rumah kita penuh kasih sayang.",
+    "caption": "\"Kemarin kan sudah dikasih, habis buat apa?\" Kalimat pendek ini sering membuat istri memilih diam, lalu diam-diam menambal kebutuhan rumah dengan tabungannya sendiri.\n\nDi zaman Nabi ﷺ, Hindun, istri Abu Sufyan, pernah mengadu bahwa suaminya pelit dan nafkahnya tidak mencukupi dia dan anaknya. Nabi ﷺ menjawab, \"Ambillah apa yang mencukupimu dan anakmu dengan cara yang baik\" (HR. Bukhari no. 5364 dan Muslim no. 1714).\n\nAllah menetapkan, ayah wajib menanggung makan dan pakaian istri dengan cara yang baik, sesuai kemampuannya (QS. Al-Baqarah: 233). Para ulama menjelaskan, cara yang baik itu tidak boros dan tidak pelit, menurut kelapangan suami (Tafsir Ibnu Katsir). Jadi ukurannya bukan sesedikit apa yang bisa kita beri, tapi apakah keluarga kita tercukupi.\n\nSemoga Allah melapangkan hati dan rezeki kita. Mari memberi dengan tenang, karena Allah yang mencukupkan setiap yang kita keluarkan untuk keluarga.",
     "hashtags": [
-      "renunganislami",
-      "nasihatpernikahan",
-      "suamiistri",
+      "suamipelit",
       "nafkahistri",
+      "suamiistri",
       "rumahtangga",
+      "nasihatpernikahan",
       "pernikahanislami",
-      "suamisholeh",
-      "rezeki",
-      "tawakal",
-      "pengingatdiri",
-      "dakwahislam",
-      "muslimindonesia",
       "keluargasakinah",
-      "hijrah",
+      "suamisholeh",
+      "kisahsahabat",
+      "tafsiralquran",
+      "renunganislami",
+      "pengingatdiri",
+      "muslimindonesia",
+      "rezeki",
       "tasniejourney"
     ],
-    "shortTitle": "Suami Perhitungan ke Istri? Ini Pengingat dari Allah | QS. At-Talaq: 7",
+    "shortTitle": "Suami Pelit ke Istri? Kisah Hindun Mengadu ke Nabi | QS. Al-Baqarah 233",
     "voice": "male"
   },
   "review": {
@@ -157,15 +176,14 @@
     "shariaScore": 9,
     "shareScore": 8,
     "notes": [
-      "Syariat aman. Teks Arab QS. At-Talaq: 7 benar dan maknanya sesuai. Ayat ini turun dalam konteks nafkah istri yang ditalak, tapi para mufassir memakai prinsip 'nafkah sesuai kemampuan' untuk nafkah secara umum. Jadi penerapannya di sini tidak termasuk tafsir karangan sendiri.",
-      "Hadits Sa'd bin Abi Waqqash shahih. Nomornya juga benar (Bukhari no. 56, Muslim no. 1628), dan lafazh Arabnya sesuai riwayat Bukhari. Kebetulan hadits ini juga cocok dengan rasa 'takut masa depan nggak aman', karena asalnya dari kekhawatiran Sa'd soal hartanya. Penempatannya pas.",
-      "Aman: narasi tanpa huruf Arab maupun transliterasi. Tidak ada kata 'Dia' untuk Allah. CTA lembut dan tidak meminta simpan, kirim, like, atau follow. Tidak ada visualisasi tokoh yang tersirat.",
-      "Hook kuat. Kalimat pertama 8 kata, seluruh hook 12 kata. Hook langsung menyebut rasa takut penonton, lalu 'Allah punya janji untukmu' memberi alasan untuk terus menonton. Teks layar hook singkat dan tajam.",
-      "Validasi di beat 2 ('Mungkin bukan karena kamu pelit. Kamu cuma takut.') sangat baik. Bagian ini tidak menghakimi, jadi suami tidak merasa diserang, dan kalimatnya layak di-screenshot.",
-      "Saran kecil (opsional), beat 4 'Nabi pernah bilang': sebaiknya 'Rasulullah pernah berpesan' supaya lebih santun tapi tetap santai.",
-      "Saran kecil (opsional), beat 5 dan slide 5: kalimat 'Itu tabunganmu di sisi Allah' itu kiasan untuk pahala. Bisa dibuat lebih jelas, misalnya 'Itu pahala yang Allah simpan untukmu'.",
-      "Saran kecil (opsional), langkah kecil: 'jangan tanya dipakai untuk apa' sebaiknya diberi konteks 'hadiah kecil di luar nafkah wajib'. Dengan begitu tidak terkesan suami tidak boleh tahu atau membimbing pemakaian nafkah rumah tangga.",
-      "Suara male cocok karena naskah ini menyapa suami. Perlu diingat, penonton inti akun ini muslimah, jadi kemungkinan besar konten ini dibagikan istri ke suaminya. Nada naskah yang lembut dan tidak menyindir sudah tepat untuk itu, jadi pertahankan."
+      "Syariat: Hadits Hindun sudah tepat (HR. Bukhari no. 5364, Muslim no. 1714, dari 'Aisyah). Teks Arab dan makna QS. Al-Baqarah: 233 sesuai. Penjelasan 'bil ma'ruf' (tidak boros, tidak pelit, sesuai kemampuan suami saat lapang, sedang, atau sempit) sesuai Tafsir Ibnu Katsir. Kisah Hindun tidak disebut sebagai sebab turun ayat, dan itu sudah benar.",
+      "Catatan konteks ayat: QS. Al-Baqarah: 233 aslinya membahas nafkah untuk ibu yang menyusui anak. Narasi sudah setia dengan menyebut 'ibu anaknya'. Ayat ini juga biasa dipakai ulama sebagai dalil nafkah istri, jadi aman. Jangan diubah jadi 'Allah berfirman tentang nafkah istri' secara umum.",
+      "Beat story (Hindun): kalimat 'Nabi tidak memarahinya.' tidak ada di teks hadits, tapi tersirat dari jawaban Nabi. Lebih aman pakai 'Nabi tidak menyalahkannya, Nabi menjawab…'. Ini opsional, bukan masalah syariat.",
+      "Beat verse: kalimat 'Allah berfirman, ayah wajib memberi makan dan pakaian kepada ibu anaknya, dengan cara yang baik.' panjangnya ±15 kata. Pecah jadi dua: 'Allah berfirman, ayah wajib memberi makan ibu anaknya. Juga pakaiannya, dengan cara yang baik.'",
+      "Hook kuat dan konkret. 'Struk parkir' khas untuk suami yang perhitungan, panjangnya 7 kata, dan total hook 16 kata. Bentuknya juga berbeda dari postingan sebelumnya. Tidak ada kalimat template.",
+      "Daya sebar: 'Ukurannya bukan sesedikit apa yang bisa kita kasih. Tapi, cukupkah dia?' layak di-screenshot. Adegan 'Kemarin kan sudah, habis buat apa?' dan 'menambal diam-diam pakai tabungan sendiri' sangat relate dan mudah dikirim istri ke suaminya.",
+      "Opsional: detail 'menambal diam-diam pakai tabungannya sendiri' ada di slide dan caption, tapi tidak ada di narasi. Pertimbangkan satu kalimat pendek di beat feeling, misalnya 'Akhirnya istri diam-diam pakai tabungannya.', supaya pelajaran 'cukupkah dia' makin kena.",
+      "Suara male cocok karena ajakan ditujukan ke suami. Nada bercermin bersama ('kita kasih') sudah tidak menghakimi. Ajakan penutup mengajak tawakal tanpa meminta simpan, kirim, atau follow, dan selalu menyebut 'Allah'."
     ]
   }
 }

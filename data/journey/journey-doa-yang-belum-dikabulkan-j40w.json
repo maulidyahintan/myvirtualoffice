@@ -2,7 +2,7 @@
   "id": "journey-doa-yang-belum-dikabulkan-j40w",
   "status": "needs_script_approval",
   "created": "2026-12-19T01:25:08.000Z",
-  "updated": "2026-12-19T09:41:42.441Z",
+  "updated": "2026-12-22T12:46:28.045Z",
   "idea": {
     "theme": "doa yang belum dikabulkan",
     "feeling": "aku capek berharap. Tiap kali mulai yakin, kecewa lagi. Sekarang aku takut berdoa yang besar-besar, takut sakit hati lagi kalau nggak terjadi",
@@ -39,61 +39,69 @@
       "time": "2026-12-19T09:41:42.441Z",
       "by": "orchestrator",
       "message": "Batas revisi otomatis tercapai — periksa catatan reviewer"
+    },
+    {
+      "time": "2026-12-22T12:43:44.971Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-22T12:45:05.852Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-22T12:46:28.045Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
     }
   ],
-  "note": "Batas revisi otomatis tercapai — periksa catatan reviewer",
+  "note": "Naskah siap diperiksa",
   "script": {
-    "title": "Capek Berharap? Belajar dari Harapan Nabi Ya'qub (QS. Yusuf 83–87)",
+    "title": "Doa Makin Kecil karena Takut Kecewa: Harapan Nabi Ya'qub (QS. Yusuf 83–87)",
     "beats": [
       {
         "kind": "hook",
-        "narration": "Capek berharap karena takut kecewa lagi? Ada seorang nabi yang patah berkali-kali, tapi harapannya justru membesar.",
-        "onScreen": "Capek berharap karena takut kecewa lagi?"
+        "narration": "Doamu makin hari makin kecil, karena takut kecewa lagi? Nabi Ya'qub kehilangan anak-anaknya, doanya makin besar.",
+        "onScreen": "Doamu makin kecil karena takut kecewa lagi?"
       },
       {
         "kind": "feeling",
-        "narration": "Wajar kamu lelah. Berkali-kali yakin, berkali-kali patah. Takut berdoa besar karena takut sakit hati lagi, itu bukan tanda imanmu lemah. Itu tanda kamu sudah lama berjuang.",
-        "onScreen": "Berkali-kali yakin, berkali-kali patah. Itu manusiawi."
+        "narration": "Dulu doamu, ya Allah, sembuhkan ibuku. Sekarang cuma, yang terbaik aja, ya Allah. Takut sakit hati lagi.",
+        "onScreen": "Yang mengecil itu doamu, bukan kuasa Allah."
       },
       {
         "kind": "verse",
         "narration": "Nabi Ya'qub kehilangan Yusuf bertahun-tahun. Lalu anaknya yang lain ikut tertahan jauh. Beliau menangis, sampai matanya memutih karena sedih.",
-        "onScreen": "Seorang nabi pun menangis sampai matanya memutih",
+        "onScreen": "Bertahun-tahun menunggu, matanya sampai memutih",
         "arabic": "وَتَوَلَّىٰ عَنْهُمْ وَقَالَ يَا أَسَفَىٰ عَلَىٰ يُوسُفَ وَابْيَضَّتْ عَيْنَاهُ مِنَ الْحُزْنِ فَهُوَ كَظِيمٌ",
         "source": "QS. Yusuf: 84; Tafsir Ibnu Katsir, QS. Yusuf: 83–84"
       },
       {
         "kind": "verse",
-        "narration": "Secara logika, harapannya makin kecil. Tapi beliau justru berkata, semoga Allah mendatangkan mereka semua kepadaku. Jadi jangan takut berdoa yang besar kepada Allah.",
-        "onScreen": "Harapan makin kecil, tapi doanya makin besar",
+        "narration": "Kalau dihitung, peluangnya makin kecil. Tapi doa beliau justru makin besar. Semoga Allah mendatangkan mereka semua kepadaku.",
+        "onScreen": "Anak-anaknya jauh, doanya minta semua kembali",
         "arabic": "فَصَبْرٌ جَمِيلٌ ۖ عَسَى اللَّهُ أَن يَأْتِيَنِي بِهِمْ جَمِيعًا ۚ إِنَّهُ هُوَ الْعَلِيمُ الْحَكِيمُ",
-        "source": "QS. Yusuf: 83"
+        "source": "QS. Yusuf: 83; Tafsir Ibnu Katsir, QS. Yusuf: 83"
       },
       {
         "kind": "verse",
-        "narration": "Sedihnya tidak diumbar ke manusia. Beliau adukan hanya kepada Allah. Kata beliau, hanya kepada Allah aku mengadukan susah dan sedihku.",
-        "onScreen": "Tidak diumbar ke manusia. Diadukan hanya kepada Allah.",
-        "arabic": "قَالَ إِنَّمَا أَشْكُو بَثِّي وَحُزْنِي إِلَى اللَّهِ وَأَعْلَمُ مِنَ اللَّهِ مَا لَا تَعْلَمُونَ",
-        "source": "QS. Yusuf: 86; Tafsir Ibnu Katsir, QS. Yusuf: 84–86"
-      },
-      {
-        "kind": "verse",
-        "narration": "Lalu beliau menyuruh anak-anaknya mencari lagi. Jangan putus asa dari rahmat Allah. Akhirnya, Allah mengumpulkan mereka kembali.",
-        "onScreen": "Harapan itu bergerak, bukan cuma ditunggu",
+        "narration": "Sedihnya beliau adukan hanya kepada Allah. Lalu anak-anaknya disuruh mencari lagi, jangan putus asa dari rahmat Allah. Allah pun mempertemukan mereka.",
+        "onScreen": "Diadukan kepada Allah, lalu bergerak mencari lagi",
         "arabic": "يَا بَنِيَّ اذْهَبُوا فَتَحَسَّسُوا مِن يُوسُفَ وَأَخِيهِ وَلَا تَيْأَسُوا مِن رَّوْحِ اللَّهِ",
-        "source": "QS. Yusuf: 87, 96, 100"
+        "source": "QS. Yusuf: 86–87, 96, 100; Tafsir Ibnu Katsir, QS. Yusuf: 86–87"
       },
       {
         "kind": "step",
-        "narration": "Malam ini, adukan satu kekecewaanmu dengan jujur kepada Allah, dengan bahasamu sendiri, dalam sujud atau setelah shalat. Lalu lakukan satu ikhtiar kecil untuk doamu.",
-        "onScreen": "Malam ini: adukan kepada Allah, lalu satu ikhtiar kecil",
+        "narration": "Malam ini, adukan kecewamu kepada Allah. Bilang seperti Nabi Ya'qub, hanya kepada Allah aku adukan susah dan sedihku. Lalu ucapkan lagi doa besarmu, utuh, dan lakukan satu langkah kecil.",
+        "onScreen": "Malam ini: adukan kecewamu, ucapkan lagi doa besarmu, utuh",
         "arabic": "إِنَّمَا أَشْكُو بَثِّي وَحُزْنِي إِلَى اللَّهِ",
         "source": "QS. Yusuf: 86"
       },
       {
         "kind": "cta",
-        "narration": "Kecewa boleh. Menangis boleh. Tapi berhenti berharap kepada Allah, jangan. Yuk, tetap berharap kepada Allah, walau hati pernah kecewa.",
-        "onScreen": "Kecewa boleh. Menangis boleh. Berhenti berharap kepada Allah, jangan."
+        "narration": "Kecewa boleh, menangis boleh. Tapi tetap berharap besar kepada Allah. Allah tahu waktu terbaiknya.",
+        "onScreen": "Kecewa boleh. Berhenti berharap kepada Allah, jangan."
       }
     ],
     "evidences": [
@@ -102,7 +110,7 @@
         "source": "QS. Yusuf: 83"
       },
       {
-        "text": "Ya'qub berpaling dari mereka seraya berkata: 'Aduhai duka citaku terhadap Yusuf', dan kedua matanya menjadi putih karena sedih, dan dia menahan kesedihannya (tidak mengeluh kepada makhluk).",
+        "text": "Ya'qub berpaling dari mereka seraya berkata: 'Aduhai duka citaku terhadap Yusuf', dan kedua matanya menjadi putih karena sedih, dan dia menahan kesedihannya.",
         "source": "QS. Yusuf: 84"
       },
       {
@@ -122,91 +130,91 @@
         "source": "QS. Yusuf: 100"
       },
       {
-        "text": "Penjelasan kisah kesabaran dan harapan Nabi Ya'qub setelah kehilangan Yusuf dan saudaranya; makna 'kazhīm': menahan kesedihan dan tidak mengeluh kepada makhluk.",
+        "text": "Penjelasan kesabaran dan harapan Nabi Ya'qub setelah kehilangan Yusuf lalu saudaranya; 'semuanya' (jamī'an) mencakup Yusuf, saudaranya, dan kakak tertua yang memilih tinggal di Mesir; makna 'kazhim': menahan kesedihan dan tidak mengeluhkannya kepada makhluk, hanya kepada Allah.",
         "source": "Tafsir Ibnu Katsir, QS. Yusuf: 83–87"
       }
     ],
     "slides": [
       {
         "kind": "cover",
-        "title": "Capek berharap karena takut kecewa lagi?",
-        "body": "Ada seorang nabi yang menunggu bertahun-tahun. Harapannya justru makin besar."
+        "title": "Doamu makin kecil karena takut kecewa lagi?",
+        "body": "Seorang nabi kehilangan anak-anaknya. Doanya justru makin besar."
       },
       {
         "kind": "body",
-        "title": "Kamu tidak sendirian",
-        "body": "Berkali-kali yakin, berkali-kali patah. Wajar kalau kamu lelah. Nabi Ya'qub kehilangan Yusuf bertahun-tahun, lalu anaknya yang lain ikut tertahan jauh. Beliau menangis sampai matanya memutih karena sedih.",
+        "title": "Doa yang diam-diam dikecilkan",
+        "body": "Dulu doamu: \"Ya Allah, sembuhkan ibuku.\" Bertahun-tahun belum datang. Sekarang cuma: \"Yang terbaik aja, ya Allah.\" Bukan karena sudah merasa cukup, tapi supaya tidak sakit hati lagi."
+      },
+      {
+        "kind": "verse",
+        "title": "Bertahun-tahun menunggu",
+        "body": "Nabi Ya'qub kehilangan Yusuf bertahun-tahun, lalu anaknya yang lain ikut tertahan jauh. Beliau menangis sampai matanya memutih karena sedih.",
+        "arabic": "وَابْيَضَّتْ عَيْنَاهُ مِنَ الْحُزْنِ فَهُوَ كَظِيمٌ",
         "source": "QS. Yusuf: 84; Tafsir Ibnu Katsir, QS. Yusuf: 83–84"
       },
       {
         "kind": "verse",
-        "title": "Harapan yang justru membesar",
-        "body": "\"Maka kesabaran yang baik itulah. Mudah-mudahan Allah mendatangkan mereka semuanya kepadaku.\"",
+        "title": "Peluang kecil, doa besar",
+        "body": "\"Maka kesabaran yang baik itulah. Mudah-mudahan Allah mendatangkan mereka semuanya kepadaku.\" Bukan satu anak. Semuanya.",
         "arabic": "فَصَبْرٌ جَمِيلٌ ۖ عَسَى اللَّهُ أَن يَأْتِيَنِي بِهِمْ جَمِيعًا",
-        "source": "QS. Yusuf: 83"
+        "source": "QS. Yusuf: 83; Tafsir Ibnu Katsir, QS. Yusuf: 83"
+      },
+      {
+        "kind": "body",
+        "body": "Yang mengecil itu doamu, bukan kuasa Allah."
       },
       {
         "kind": "verse",
-        "title": "Sedih yang diadukan kepada Allah",
-        "body": "\"Hanya kepada Allah aku mengadukan kesusahan dan kesedihanku.\" Tidak diumbar ke manusia, tapi dicurahkan kepada Allah.",
-        "arabic": "إِنَّمَا أَشْكُو بَثِّي وَحُزْنِي إِلَى اللَّهِ",
-        "source": "QS. Yusuf: 86"
-      },
-      {
-        "kind": "verse",
-        "title": "Harapan yang bergerak",
-        "body": "Beliau menyuruh anak-anaknya pergi mencari lagi: \"Jangan berputus asa dari rahmat Allah.\" Akhirnya Allah kembalikan penglihatannya dan Allah kumpulkan mereka semua.",
+        "title": "Diadukan, lalu bergerak",
+        "body": "\"Hanya kepada Allah aku mengadukan susah dan sedihku.\" Lalu beliau menyuruh anak-anaknya mencari lagi: \"Jangan putus asa dari rahmat Allah.\" Akhirnya Allah kumpulkan mereka kembali.",
         "arabic": "وَلَا تَيْأَسُوا مِن رَّوْحِ اللَّهِ",
-        "source": "QS. Yusuf: 87, 96, 100"
+        "source": "QS. Yusuf: 86–87, 96, 100"
       },
       {
         "kind": "body",
-        "body": "Kecewa boleh. Menangis boleh. Berhenti berharap kepada Allah, jangan."
-      },
-      {
-        "kind": "body",
-        "title": "Langkah kecil malam ini",
-        "body": "Dalam sujud, adukan satu kekecewaanmu kepada Allah dengan bahasamu sendiri. Setelah shalat, ingat kalimat Nabi Ya'qub: \"Hanya kepada Allah aku mengadukan susah dan sedihku.\" Lalu lakukan satu ikhtiar kecil untuk hal yang kamu doakan.",
+        "title": "Langkah malam ini",
+        "body": "Setelah shalat, adukan kecewamu dengan jujur kepada Allah: \"Hanya kepada Allah aku adukan susah dan sedihku.\" Ucapkan lagi doa besarmu, utuh, jangan dikecilkan. Lalu lakukan satu langkah kecil untuk doa itu.",
         "arabic": "إِنَّمَا أَشْكُو بَثِّي وَحُزْنِي إِلَى اللَّهِ",
         "source": "QS. Yusuf: 86"
       },
       {
         "kind": "cta",
-        "body": "Yuk, tetap berharap kepada Allah, walau hati pernah kecewa."
+        "body": "Kecewa boleh, menangis boleh. Tapi tetap berharap besar kepada Allah. Allah tahu waktu terbaiknya."
       }
     ],
-    "caption": "Pernah merasa capek berharap? Tiap kali mulai yakin, kecewa lagi. Sampai akhirnya takut berdoa yang besar-besar, karena takut sakit hati kalau tidak terjadi.\n\nNabi Ya'qub menunggu Yusuf bertahun-tahun, lalu kehilangan anaknya yang lain. Beliau menangis sampai matanya memutih (QS. Yusuf: 84). Tapi justru saat itu beliau berkata, \"Mudah-mudahan Allah mendatangkan mereka semuanya kepadaku\" (QS. Yusuf: 83). Kesedihannya tidak diumbar ke manusia, tapi beliau adukan hanya kepada Allah (QS. Yusuf: 86), lalu beliau menyuruh anak-anaknya mencari lagi tanpa berputus asa dari rahmat Allah (QS. Yusuf: 87). Akhirnya Allah kumpulkan mereka kembali (QS. Yusuf: 96, 100). Rujukan: Tafsir Ibnu Katsir, QS. Yusuf: 83–87.\n\nKecewa itu boleh. Menangis juga boleh. Tapi jangan biarkan kecewa membuatmu berhenti berharap kepada Allah, dan jangan takut berdoa yang besar kepada Allah.\n\nMalam ini, adukan satu kekecewaanmu dengan jujur kepada Allah, lalu lakukan satu ikhtiar kecil. Mari kita serahkan semuanya kepada Allah, karena Allah Maha Mengetahui dan Maha Bijaksana.",
+    "caption": "Dulu doamu panjang dan yakin. Sekarang tanganmu masih terangkat, tapi kalimatnya kamu kecilkan, \"yang penting cukup aja ya Allah\". Bukan karena sudah merasa cukup, tapi karena takut kecewa lagi.\n\nNabi Ya'qub kehilangan Yusuf bertahun-tahun, lalu anaknya yang lain ikut tertahan jauh. Beliau menangis sampai matanya memutih (QS. Yusuf: 84). Kalau dihitung, peluangnya makin kecil. Tapi justru saat itu beliau berdoa lebih besar: \"Mudah-mudahan Allah mendatangkan mereka semuanya kepadaku\" (QS. Yusuf: 83). Sedihnya beliau adukan hanya kepada Allah (QS. Yusuf: 86), lalu beliau menyuruh anak-anaknya mencari lagi tanpa putus asa dari rahmat Allah (QS. Yusuf: 87). Allah pun mengembalikan penglihatannya dan mengumpulkan mereka kembali (QS. Yusuf: 96, 100). Rujukan: Tafsir Ibnu Katsir, QS. Yusuf: 83–87.\n\nKecewa boleh, menangis juga boleh. Yang mengecil itu doa kita, bukan kuasa Allah.\n\nMalam ini, adukan kecewamu dengan jujur kepada Allah, lalu ucapkan lagi doa besarmu dengan utuh. Mari kita serahkan semuanya kepada Allah, karena Allah Maha Mengetahui dan Maha Bijaksana.",
     "hashtags": [
       "renunganislami",
       "doabelumdikabulkan",
+      "doa",
       "kisahnabi",
       "nabiyaqub",
       "suratyusuf",
       "janganputusasa",
+      "rahmatallah",
       "tawakal",
-      "pengingatdiri",
-      "muslimah",
-      "hijrah",
-      "doa",
       "sabar",
-      "quotesislami",
+      "pengingatdiri",
+      "kajianislam",
+      "motivasiislami",
       "dakwahislam"
     ],
-    "shortTitle": "Capek Berharap & Takut Kecewa Lagi? Kisah Nabi Ya'qub (QS. Yusuf 83-87)",
+    "shortTitle": "Doa Belum Dikabulkan, Takut Kecewa Lagi? Harapan Nabi Ya'qub (QS. Yusuf 83-87)",
     "voice": "male"
   },
   "review": {
-    "decision": "revise",
+    "decision": "approved",
     "shariaScore": 9,
     "shareScore": 8,
     "notes": [
-      "FORMAT (wajib): narasi sekitar 82 detik, harus ≤75 detik. Target sekitar 140 kata (60–72 detik). Pangkas sekitar 20 kata dengan saran di bawah.",
-      "Beat 2 (feeling): ringkas jadi 'Berkali-kali yakin, berkali-kali patah. Wajar kalau kamu takut berdoa besar lagi. Itu bukan tanda imanmu lemah.' Kalimat 'Wajar kamu lelah' dan 'Itu tanda kamu sudah lama berjuang' dihapus. Teks layar tetap.",
-      "Beat 4 (verse, QS. Yusuf: 83): hapus kalimat 'Jadi jangan takut berdoa yang besar kepada Allah.' Pesan itu dipindahkan ke CTA. Narasi jadi: 'Secara logika, harapannya makin kecil. Tapi beliau justru berdoa: semoga Allah mendatangkan mereka semua kepadaku.'",
-      "Beat 7 (step): ringkas jadi 'Malam ini, adukan satu kekecewaanmu kepada Allah dalam sujud, dengan bahasamu sendiri. Lalu lakukan satu ikhtiar kecil untuk doamu.'",
-      "Beat 8 (cta): hilangkan pengulangan 'berharap kepada Allah'. Contoh: 'Kecewa boleh. Menangis boleh. Tapi berhenti berharap kepada Allah, jangan. Yuk, berdoa lagi kepada Allah, termasuk doa yang besar.' Pesan 'jangan takut berdoa besar' tetap ada, dan ajakannya lembut kembali kepada Allah.",
-      "Syariat sudah aman, tidak perlu diubah. Ayat, teks Arab, makna, dan rujukan Tafsir Ibnu Katsir sudah sesuai. Tidak ada visualisasi nabi dan tidak ada transliterasi di narasi.",
-      "Setelah dipangkas, hitung ulang durasinya. Pastikan hook tetap maksimal 16 kata dan carousel tidak perlu diubah."
+      "Syariat aman: teks Arab dan makna QS. Yusuf 83, 84, 86, 87 sesuai; rujukan Ibnu Katsir (jamī'an mencakup tiga anak, makna kazhim) sesuai; tanpa hadits, tanpa transliterasi di narasi, tanpa visual nabi, tanpa kata 'Dia'.",
+      "Hook kuat dan baru: kalimat pertama 9 kata, total 16 kata; menyebut perasaan dan langsung memberi kontras (doa makin kecil vs doa Nabi Ya'qub makin besar). Kalimat layak screenshot: 'Yang mengecil itu doamu, bukan kuasa Allah.'",
+      "Opsional, beat verse ke-2: ayat 83 muncul sebelum ayat 84 di mushaf, jadi hindari kesan urutan waktu. Ubah 'Tapi doa beliau justru makin besar.' menjadi 'Tapi saat itu, doa beliau justru makin besar.'",
+      "Opsional, beat feeling: supaya doa 'yang terbaik' tidak terdengar keliru, tulis: 'Sekarang cuma \"yang terbaik aja, ya Allah.\" Bukan karena ikhlas. Karena takut sakit hati lagi.' Beri tanda kutip pada doa agar suara AI membacanya jelas.",
+      "Opsional, beat step dan slide 'Langkah malam ini': 'satu langkah kecil' masih umum. Hubungkan dengan contoh ibu: 'Lalu lakukan satu langkah kecil. Misalnya, telepon dokter ibumu besok.'",
+      "Opsional, caption: samakan kutipan doa ('yang penting cukup aja ya Allah') dengan narasi dan slide ('yang terbaik aja, ya Allah').",
+      "Opsional, slide verse 'Peluang kecil, doa besar': sederhanakan 'Maka kesabaran yang baik itulah' menjadi 'Aku akan bersabar dengan baik'.",
+      "Catatan jadwal: QS. Yusuf 86 sudah dipakai di postingan 'Kecewa sama suami', dan tema menunggu doa dekat dengan postingan Zakariya. Masalah di naskah ini cukup berbeda, tapi naskah berikutnya sebaiknya bukan tema sedih atau menunggu."
     ]
   }
 }

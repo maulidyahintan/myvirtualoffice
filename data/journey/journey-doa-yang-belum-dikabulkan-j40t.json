@@ -2,7 +2,7 @@
   "id": "journey-doa-yang-belum-dikabulkan-j40t",
   "status": "needs_script_approval",
   "created": "2026-12-19T01:25:07.997Z",
-  "updated": "2026-12-19T09:40:32.944Z",
+  "updated": "2026-12-22T13:38:43.414Z",
   "idea": {
     "theme": "doa yang belum dikabulkan",
     "feeling": "udah bertahun-tahun doa yang sama terus, sampai malu sendiri sama Allah karena mintanya itu-itu lagi, dan mulai mikir 'apa aku berhenti aja ya mintanya?'",
@@ -34,143 +34,160 @@
       "time": "2026-12-19T09:40:32.944Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-22T12:46:29.076Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-22T12:47:42.104Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-22T12:49:11.833Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-2"
+    },
+    {
+      "time": "2026-12-22T13:01:00.579Z",
+      "by": "orchestrator",
+      "message": "Batas revisi otomatis tercapai — periksa catatan reviewer"
+    },
+    {
+      "time": "2026-12-22T13:37:16.306Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-22T13:38:43.414Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
     }
   ],
   "note": "Naskah siap diperiksa",
   "script": {
-    "title": "Malu Mengulang Doa yang Sama? Belajar dari Doa Nabi Zakariya (QS. Maryam 3–9)",
+    "title": "Malu Mengulang Doa yang Sama Bertahun-tahun: Yang Menahan Doa Justru Berhenti Berdoa (HR. Muslim 2735; QS. Al-A'raf 55–56)",
     "beats": [
       {
         "kind": "hook",
-        "narration": "Malu minta hal yang sama terus ke Allah? Jangan berhenti dulu.",
-        "onScreen": "Malu minta hal yang sama terus ke Allah?"
+        "narration": "Doa yang sama tiga tahun, mulai malu memintanya? Nabi menyebut satu hal yang menahan doa.",
+        "onScreen": "Doa yang sama tiga tahun. Mulai malu memintanya?"
       },
       {
         "kind": "feeling",
-        "narration": "Bertahun-tahun, doanya itu-itu lagi. Sampai terpikir, apa aku berhenti saja? Itu manusiawi.",
-        "onScreen": "Bertahun-tahun doa yang sama… apa berhenti saja?"
-      },
-      {
-        "kind": "story",
-        "narration": "Nabi Zakariya juga lama menanti seorang anak. Tulangnya rapuh, rambutnya memutih, istrinya mandul. Tapi beliau tetap berdoa diam-diam, seperti curhat yang hanya Allah dengar.",
-        "onScreen": "Sudah tua, istrinya mandul. Beliau tetap berdoa, diam-diam.",
-        "source": "QS. Maryam: 3–5; Tafsir Ibnu Katsir"
+        "narration": "Kalimatnya sudah hafal. Tangan terangkat, lalu turun lagi. Malu, mintanya itu-itu terus. Sudahlah, berhenti saja?",
+        "onScreen": "Tangan terangkat, lalu turun lagi. Malu, mintanya itu-itu terus."
       },
       {
         "kind": "verse",
-        "narration": "Ya Rabbku, tulangku telah lemah, kepalaku penuh uban, dan aku belum pernah kecewa berdoa kepada-Mu.",
-        "onScreen": "\"Aku belum pernah kecewa setiap berdoa kepada-Mu, ya Rabbku.\"",
-        "arabic": "إِذْ نَادَىٰ رَبَّهُۥ نِدَآءً خَفِيًّا ۝ قَالَ رَبِّ إِنِّى وَهَنَ ٱلْعَظْمُ مِنِّى وَٱشْتَعَلَ ٱلرَّأْسُ شَيْبًا وَلَمْ أَكُنۢ بِدُعَآئِكَ رَبِّ شَقِيًّا",
-        "source": "QS. Maryam: 3–4"
+        "narration": "Nabi bilang, doa terus dikabulkan. Asal bukan minta dosa, atau memutus silaturahmi, dan tidak terburu-buru. Yaitu berkata, aku sudah berdoa, tapi belum juga dikabulkan. Lalu putus asa, dan berhenti berdoa.",
+        "onScreen": "Doa tertahan saat kita putus asa, lalu berhenti berdoa.",
+        "arabic": "يَقُولُ: قَدْ دَعَوْتُ وَقَدْ دَعَوْتُ فَلَمْ أَرَ يَسْتَجِيبُ لِي، فَيَسْتَحْسِرُ عِنْدَ ذَٰلِكَ وَيَدَعُ الدُّعَاءَ",
+        "source": "HR. Muslim no. 2735, dari Abu Hurairah"
       },
       {
-        "kind": "story",
-        "narration": "Alasannya bukan keadaan yang membaik, tapi ingat kebaikan Allah selama ini. Lalu Allah mengabarkan lahirnya Yahya. Saat beliau heran, Allah menjawab, hal itu mudah bagi-Ku. Mengulang doa itu tidak memalukan. Itu tanda kamu masih yakin kepada Allah.",
-        "onScreen": "Mengulang doa bukan memalukan. Itu tanda kamu masih yakin kepada Allah.",
-        "source": "Tafsir Ibnu Katsir, QS. Maryam: 4; QS. Maryam: 7–9"
+        "kind": "verse",
+        "narration": "Allah sendiri bilang, berdoalah kepada Tuhanmu, dengan rendah hati dan suara pelan. Berdoa sambil takut pada Allah, tapi tetap berharap. Rahmat Allah dekat dengan orang yang berbuat baik.",
+        "onScreen": "Allah sendiri yang menyuruh kita meminta. Rahmat Allah itu dekat.",
+        "arabic": "ٱدْعُوا۟ رَبَّكُمْ تَضَرُّعًا وَخُفْيَةً ... وَٱدْعُوهُ خَوْفًا وَطَمَعًا ۚ إِنَّ رَحْمَتَ ٱللَّهِ قَرِيبٌ مِّنَ ٱلْمُحْسِنِينَ",
+        "source": "QS. Al-A'raf: 55–56; Tafsir Ibnu Katsir, QS. Al-A'raf: 55–56"
       },
       {
         "kind": "step",
-        "narration": "Hari ini, tulis tiga doa lama yang Allah kabulkan. Lalu sebelum doa yang kamu tunggu, ucapkan kalimat Nabi Zakariya: aku belum pernah kecewa berdoa kepada-Mu, ya Rabbku.",
-        "onScreen": "Tulis 3 doa lama yang sudah Allah kabulkan.",
-        "arabic": "وَلَمْ أَكُنۢ بِدُعَآئِكَ رَبِّ شَقِيًّا",
-        "source": "QS. Maryam: 4"
+        "narration": "Yang memalukan bukan mengulang doa, tapi berhenti memintanya. Malam ini, tulis tiga doa lama yang Allah kabulkan. Itu membuat harapanmu hidup lagi. Lalu minta lagi, pelan.",
+        "onScreen": "Yang memalukan bukan mengulang doa. Tapi berhenti memintanya."
       },
       {
         "kind": "cta",
-        "narration": "Jangan berhenti meminta. Yuk, kita terus berharap kepada Allah.",
-        "onScreen": "Jangan berhenti meminta. Terus berharap kepada Allah."
+        "narration": "Angkat lagi tanganmu, tanpa malu. Mari serahkan penantian ini kepada Allah.",
+        "onScreen": "Angkat lagi tanganmu. Serahkan penantianmu kepada Allah."
       }
     ],
     "evidences": [
       {
-        "text": "(Yaitu) ketika ia berdoa kepada Tuhannya dengan suara yang lembut. Ia berkata: Ya Tuhanku, sungguh tulangku telah lemah dan kepalaku telah dipenuhi uban, dan aku belum pernah kecewa dalam berdoa kepada-Mu, ya Tuhanku.",
-        "source": "QS. Maryam: 3–4"
+        "text": "Berdoalah kepada Tuhanmu dengan rendah hati dan suara yang lembut. Sungguh, Allah tidak menyukai orang-orang yang melampaui batas. Dan janganlah kamu berbuat kerusakan di bumi setelah (diciptakan) dengan baik. Berdoalah kepada-Nya dengan rasa takut dan penuh harap. Sesungguhnya rahmat Allah sangat dekat kepada orang yang berbuat kebaikan. (ٱدْعُوا۟ رَبَّكُمْ تَضَرُّعًا وَخُفْيَةً ۚ إِنَّهُۥ لَا يُحِبُّ ٱلْمُعْتَدِينَ ۝ وَلَا تُفْسِدُوا۟ فِى ٱلْأَرْضِ بَعْدَ إِصْلَٰحِهَا وَٱدْعُوهُ خَوْفًا وَطَمَعًا ۚ إِنَّ رَحْمَتَ ٱللَّهِ قَرِيبٌ مِّنَ ٱلْمُحْسِنِينَ)",
+        "source": "QS. Al-A'raf: 55–56"
       },
       {
-        "text": "Dan sungguh, aku khawatir terhadap kerabatku sepeninggalku, sedangkan istriku seorang yang mandul, maka anugerahilah aku dari sisi-Mu seorang anak.",
-        "source": "QS. Maryam: 5"
+        "text": "Tadharru'an: dengan merendahkan diri dan khusyuk. Khufyah: dengan suara pelan, tidak dikeraskan. Khaufan wa thama'an: takut akan hukuman Allah dan berharap pada pahala serta rahmat-Nya. Rahmat Allah dekat dengan orang yang berbuat baik, yaitu yang menaati perintah-Nya.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-A'raf: 55–56"
       },
       {
-        "text": "Kabar gembira tentang kelahiran Yahya. Zakariya heran karena istrinya mandul dan ia sudah sangat tua. Allah menjawab: 'Demikianlah. Tuhanmu berfirman: Hal itu mudah bagi-Ku, dan sungguh Aku telah menciptakanmu sebelumnya, padahal (ketika itu) kamu belum berwujud sama sekali.'",
-        "source": "QS. Maryam: 7–9"
-      },
-      {
-        "text": "Zakariya berdoa dengan suara lembut dan tersembunyi, dan bertawasul dengan kebiasaan Allah yang selalu mengabulkan doanya selama ini.",
-        "source": "Tafsir Ibnu Katsir, QS. Maryam: 3–4"
+        "text": "Doa seorang hamba akan terus dikabulkan selama ia tidak berdoa untuk dosa atau memutus silaturahmi, dan selama ia tidak tergesa-gesa. Ditanyakan: Wahai Rasulullah, apa maksud tergesa-gesa? Beliau menjawab: Ia berkata, 'Aku sudah berdoa, aku sudah berdoa, tapi aku tidak melihat doaku dikabulkan.' Lalu ia putus asa saat itu dan meninggalkan doa.",
+        "source": "HR. Muslim no. 2735, dari Abu Hurairah"
       },
       {
         "text": "Doa salah seorang dari kalian akan dikabulkan selama ia tidak tergesa-gesa, yaitu berkata: 'Aku sudah berdoa, tapi belum juga dikabulkan.'",
-        "source": "HR. Bukhari no. 6340 dan Muslim no. 2735, dari Abu Hurairah"
+        "source": "HR. Bukhari no. 6340, dari Abu Hurairah"
       }
     ],
     "slides": [
       {
         "kind": "cover",
-        "title": "Malu minta hal yang sama terus ke Allah?",
-        "body": "Bertahun-tahun doanya itu-itu lagi. Sebelum kamu berhenti, baca ini dulu."
+        "title": "Doa yang sama tiga tahun. Mulai malu memintanya?",
+        "body": "Jangan berhenti dulu. Nabi menyebut satu hal yang menahan doa."
       },
       {
         "kind": "body",
-        "title": "Perasaan itu manusiawi",
-        "body": "Lelah menunggu. Malu karena mintanya itu-itu lagi. Lalu muncul bisikan: \"Apa aku berhenti saja?\" Kamu tidak sendirian merasakannya."
-      },
-      {
-        "kind": "body",
-        "title": "Nabi Zakariya juga pernah menunggu",
-        "body": "Tulangnya sudah rapuh, rambutnya memutih, istrinya mandul. Tapi beliau tetap berdoa, pelan dan diam-diam, seperti curhat yang hanya Allah dengar.",
-        "source": "QS. Maryam: 3–5; Tafsir Ibnu Katsir"
+        "title": "Tangan terangkat, lalu turun lagi",
+        "body": "Selesai shalat, kalimatnya sudah hafal. Tangan terangkat, lalu turun lagi. Malu, mintanya itu-itu terus. Lalu muncul bisikan: \"Sudahlah, berhenti saja.\""
       },
       {
         "kind": "verse",
-        "title": "Doa Nabi Zakariya",
-        "body": "\"Ya Tuhanku, sungguh tulangku telah lemah dan kepalaku dipenuhi uban, dan aku belum pernah kecewa dalam berdoa kepada-Mu, ya Tuhanku.\"",
-        "arabic": "إِذْ نَادَىٰ رَبَّهُۥ نِدَآءً خَفِيًّا ۝ قَالَ رَبِّ إِنِّى وَهَنَ ٱلْعَظْمُ مِنِّى وَٱشْتَعَلَ ٱلرَّأْسُ شَيْبًا وَلَمْ أَكُنۢ بِدُعَآئِكَ رَبِّ شَقِيًّا",
-        "source": "QS. Maryam: 3–4"
+        "title": "Yang menahan doa",
+        "body": "Doa terus dikabulkan, selama bukan doa untuk dosa atau memutus silaturahmi, dan selama tidak tergesa-gesa, yaitu berkata: \"Aku sudah berdoa, sudah berdoa, tapi belum juga dikabulkan.\" Lalu ia putus asa dan meninggalkan doa.",
+        "arabic": "يَقُولُ: قَدْ دَعَوْتُ وَقَدْ دَعَوْتُ فَلَمْ أَرَ يَسْتَجِيبُ لِي، فَيَسْتَحْسِرُ عِنْدَ ذَٰلِكَ وَيَدَعُ الدُّعَاءَ",
+        "source": "HR. Muslim no. 2735, dari Abu Hurairah"
       },
       {
         "kind": "body",
-        "title": "Alasannya terus meminta",
-        "body": "Bukan karena keadaannya membaik. Beliau ingat kebaikan Allah selama ini. Lalu Allah mengabarkan lahirnya Yahya. Saat beliau heran, Allah menjawab: \"Hal itu mudah bagi-Ku.\"",
-        "source": "Tafsir Ibnu Katsir, QS. Maryam: 4; QS. Maryam: 7–9"
+        "title": "Yang memalukan bukan mengulang doa.",
+        "body": "Tapi berhenti memintanya."
+      },
+      {
+        "kind": "verse",
+        "title": "Allah sendiri yang menyuruh meminta",
+        "body": "\"Berdoalah kepada Tuhanmu dengan rendah hati dan suara yang lembut... Berdoalah dengan rasa takut dan penuh harap. Sungguh, rahmat Allah dekat dengan orang yang berbuat baik.\"",
+        "arabic": "ٱدْعُوا۟ رَبَّكُمْ تَضَرُّعًا وَخُفْيَةً ... وَٱدْعُوهُ خَوْفًا وَطَمَعًا ۚ إِنَّ رَحْمَتَ ٱللَّهِ قَرِيبٌ مِّنَ ٱلْمُحْسِنِينَ",
+        "source": "QS. Al-A'raf: 55–56"
       },
       {
         "kind": "body",
-        "title": "Mengulang doa bukan memalukan",
-        "body": "Itu tanda kamu masih yakin kepada Allah. Doa dikabulkan selama kita tidak tergesa-gesa berkata, \"Aku sudah berdoa, tapi belum dikabulkan.\"",
-        "source": "HR. Bukhari no. 6340 dan Muslim no. 2735"
+        "title": "Rendah hati dan pelan",
+        "body": "Datang sebagai hamba yang butuh, dengan suara pelan yang cukup Allah dengar. Takut pada Allah, tapi tetap berharap pada rahmat Allah.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-A'raf: 55–56"
       },
       {
         "kind": "body",
-        "title": "Langkah kecil hari ini",
-        "body": "Tulis 3 doa lama yang sudah Allah kabulkan. Lalu sebelum doa yang sedang kamu tunggu, ucapkan: \"Wa lam akun bidu'ā'ika rabbi syaqiyyā.\" (Aku belum pernah kecewa berdoa kepada-Mu, ya Rabbku.)",
-        "source": "QS. Maryam: 4"
+        "title": "Langkah kecil malam ini",
+        "body": "Tulis 3 doa lama yang sudah Allah kabulkan. Doa lama itu membuat harapanmu hidup lagi. Lalu angkat lagi tanganmu, dan minta lagi dengan pelan."
       },
       {
         "kind": "cta",
-        "title": "Jangan berhenti meminta",
-        "body": "Yuk, kita terus berharap kepada Allah. Seperti Nabi Zakariya, semoga kamu pun tidak pernah kecewa berdoa kepada Allah."
+        "title": "Angkat lagi tanganmu",
+        "body": "Tanpa malu. Mari serahkan penantian ini kepada Allah."
       }
     ],
-    "caption": "Pernah merasa malu sama Allah karena doanya itu-itu lagi? Bertahun-tahun meminta hal yang sama, sampai muncul pikiran, \"Apa aku berhenti saja ya?\"\n\nNabi Zakariya lama menanti seorang anak. Beliau berdoa saat tulangnya sudah rapuh, rambutnya memutih, dan istrinya mandul. Doanya lembut dan diam-diam, dan beliau bersandar pada kebaikan Allah selama ini: \"Aku belum pernah kecewa dalam berdoa kepada-Mu, ya Tuhanku.\" (QS. Maryam: 3–5, Tafsir Ibnu Katsir). Lalu Allah mengabarkan lahirnya Yahya. Saat beliau heran, Allah menjawab, \"Hal itu mudah bagi-Ku.\" (QS. Maryam: 7–9)\n\nRasulullah ﷺ juga mengingatkan, doa seseorang dikabulkan selama ia tidak tergesa-gesa berkata, \"Aku sudah berdoa tapi belum dikabulkan.\" (HR. Bukhari no. 6340 dan Muslim no. 2735)\n\nHari ini, coba tulis tiga doa lama yang sudah Allah kabulkan. Jadikan itu alasan untuk tetap berharap. Mari terus meminta dan berserah kepada Allah. Seperti Nabi Zakariya, semoga kamu pun tidak pernah kecewa berdoa kepada Allah.",
+    "caption": "Selesai shalat, tangan terangkat, kalimatnya sudah hafal. Doa yang sama, tahun ketiga. Kadang tangan turun lagi di tengah jalan. Malu, mintanya itu-itu terus. Lalu terpikir untuk berhenti saja.\n\nRasulullah ﷺ menyebut, doa seseorang terus dikabulkan selama bukan doa untuk dosa atau memutus silaturahmi, dan selama ia tidak tergesa-gesa, yaitu berkata, \"Aku sudah berdoa, sudah berdoa, tapi belum juga dikabulkan,\" lalu ia putus asa dan meninggalkan doa (HR. Muslim no. 2735). Jadi yang perlu kita jaga bukan rasa malu karena mengulang, tapi godaan untuk berhenti.\n\nAllah sendiri yang menyuruh kita meminta: \"Berdoalah kepada Tuhanmu dengan rendah hati dan suara yang lembut... Berdoalah dengan rasa takut dan penuh harap. Sungguh, rahmat Allah dekat dengan orang yang berbuat baik.\" (QS. Al-A'raf: 55–56; Tafsir Ibnu Katsir)\n\nMalam ini, coba tulis tiga doa lama yang sudah Allah kabulkan, supaya harapanmu hidup lagi, lalu angkat lagi tanganmu tanpa malu. Mari serahkan penantian ini kepada Allah, dan terus berharap hanya kepada Allah.",
     "hashtags": [
       "renunganislam",
       "doa",
       "doabelumdikabulkan",
-      "nabizakariya",
-      "suratmaryam",
+      "doamustajab",
+      "suratalaraf",
+      "haditsshahih",
       "tawakal",
       "sabar",
       "nasihatislami",
       "pengingatdiri",
-      "muslimah",
-      "hijrah",
       "quotesislami",
       "kajianislam",
       "motivasiislami",
       "tasniejourney"
     ],
-    "shortTitle": "Malu Doa yang Sama Terus? Kisah Doa Nabi Zakariya #shorts",
+    "shortTitle": "Malu Doa yang Sama Terus? Ini yang Membuat Doa Tertahan #shorts",
     "voice": "male"
   },
   "review": {
@@ -178,10 +195,11 @@
     "shariaScore": 9,
     "shareScore": 8,
     "notes": [
-      "Syariat aman: teks Arab QS. Maryam 3–4 benar, terjemah sesuai, tafsir tawasul dengan kebiasaan Allah mengabulkan doa sesuai Ibnu Katsir, hadits Bukhari 6340/Muslim 2735 shahih. Tidak ada transliterasi di narasi, tidak ada visual tokoh, tidak ada 'Dia'.",
-      "Hook kuat: 8 kata kalimat pertama, total 11 kata, menyebut rasa malu penonton plus alasan terus menonton.",
-      "Beat 5 (story kedua): pembuka 'Alasannya…' ambigu setelah beat ayat. Ganti menjadi 'Beliau terus berdoa bukan karena keadaannya membaik, tapi karena ingat kebaikan Allah selama ini.'",
-      "Beat 5 terlalu padat (alasan berdoa + kabar Yahya + pesan untuk penonton). Pertimbangkan memindahkan 'Mengulang doa itu tidak memalukan. Itu tanda kamu masih yakin kepada Allah.' ke awal beat step atau beat tersendiri agar kalimat yang layak di-screenshot itu mendapat jeda."
+      "Syariat: HR. Muslim no. 2735 (teks Arab potongan 'يقول: قد دعوت... ويدع الدعاء' sesuai) dan HR. Bukhari no. 6340 benar; QS. Al-A'raf: 55–56 dan ringkasan Tafsir Ibnu Katsir (tadharru', khufyah, khaufan wa thama'an) setia. Tidak ada visualisasi tokoh, tidak ada asbabun nuzul karangan, narasi bebas huruf Arab. Mengganti kisah Zakariya dengan hadits ini tepat karena QS. Maryam: 4 sudah dipakai di postingan 'menunggu anak'.",
+      "Daya sebar: hook segar (8 kata pertama, menyebut rasa malu + alasan menonton), tanpa kalimat template, gambaran 'tangan terangkat, lalu turun lagi' khas masalah ini, kalimat 'Yang memalukan bukan mengulang doa, tapi berhenti memintanya' layak di-screenshot, CTA lembut tanpa minta like/follow.",
+      "Saran kecil — Hook: 'Nabi menyebut satu hal yang menahan doa' kurang presisi karena haditsnya menyebut tiga hal (doa dosa, memutus silaturahmi, terburu-buru). Usulan: 'Nabi menyebut kapan doa jadi tertahan.' Sesuaikan juga body cover slide.",
+      "Saran kecil — Beat verse 1: 'Yaitu berkata, aku sudah berdoa, tapi belum juga dikabulkan.' terasa menggantung saat didengar. Usulan: 'Terburu-buru itu seperti apa? Berkata, aku sudah berdoa, tapi belum dikabulkan. Lalu putus asa, dan berhenti berdoa.'",
+      "Saran kecil — Slide 3 (verse hadits): body satu kalimat panjang (>30 kata), sulit dibaca sekilas. Pecah: 'Doa terus dikabulkan. Asal bukan minta dosa atau memutus silaturahmi. Dan tidak terburu-buru: \"Aku sudah berdoa, tapi belum dikabulkan.\" Lalu putus asa dan berhenti berdoa.'"
     ]
   }
 }
