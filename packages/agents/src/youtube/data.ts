@@ -1,5 +1,5 @@
 // Fungsi baca data YouTube (riset & analytics). Semua gratis, hanya memakai kuota harian.
-import { PACE_WINDOW_DAYS, type YouTubeMetrics } from '@kantor/shared';
+import { PACE_WINDOW_DAYS, watchTimeByContentType, type ContentTypeRow, type YouTubeMetrics } from '@kantor/shared';
 import type { SocialAccount } from '@kantor/shared';
 import { analytics, youtubeRead, youtubeWrite } from './client.ts';
 
@@ -101,8 +101,6 @@ export async function statistikChannel() {
   };
 }
 
-const SHORTS_CONTENT_TYPE = /short/i;
-
 interface ViewsByType {
   shortsViews: number;
   longFormHours: number;
@@ -115,14 +113,8 @@ async function viewsByContentType(days: number, account: SocialAccount): Promise
   const range = { ids: 'channel==MINE', startDate: tgl(days), endDate: tgl(0), metrics: 'views,estimatedMinutesWatched' };
   try {
     const res = await ya.reports.query({ ...range, dimensions: 'creatorContentType' });
-    const rows = (res.data.rows ?? []) as [string, number, number][];
-    const shorts = rows.filter(([type]) => SHORTS_CONTENT_TYPE.test(type));
-    const longForm = rows.filter(([type]) => !SHORTS_CONTENT_TYPE.test(type));
-    return {
-      shortsViews: shorts.reduce((sum, [, views]) => sum + Number(views), 0),
-      longFormHours: longForm.reduce((sum, [, , minutes]) => sum + Number(minutes), 0) / 60,
-      split: true,
-    };
+    const rows = (res.data.rows ?? []).map(([type, views, minutes]): ContentTypeRow => [String(type), Number(views), Number(minutes)]);
+    return { ...watchTimeByContentType(rows), split: true };
   } catch {
     // older accounts or API changes: no content-type split, so use the channel totals
     const res = await ya.reports.query(range);

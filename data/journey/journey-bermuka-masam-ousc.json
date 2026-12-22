@@ -1,8 +1,8 @@
 {
   "id": "journey-bermuka-masam-ousc",
-  "status": "ready",
+  "status": "posted",
   "created": "2026-12-18T13:21:45.948Z",
-  "updated": "2026-12-19T11:11:55.272Z",
+  "updated": "2026-12-20T14:37:33.606Z",
   "idea": {
     "theme": "bermuka masam",
     "feeling": "terkadang kita suka bilang, ohh maaf saya ga bisa muka dua. padahal dalam…",
@@ -140,6 +140,81 @@
       "time": "2026-12-19T11:11:55.272Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 2 acara"
+    },
+    {
+      "time": "2026-12-20T08:14:17.571Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (11 file)"
+    },
+    {
+      "time": "2026-12-20T08:14:19.198Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
+    },
+    {
+      "time": "2026-12-20T09:17:59.124Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
+    },
+    {
+      "time": "2026-12-20T09:23:55.800Z",
+      "by": "video-creator",
+      "message": "Carousel dirender ulang"
+    },
+    {
+      "time": "2026-12-20T09:24:34.809Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (11 file)"
+    },
+    {
+      "time": "2026-12-20T09:24:36.669Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
+    },
+    {
+      "time": "2026-12-20T09:58:26.629Z",
+      "by": "video-creator",
+      "message": "Carousel dirender ulang"
+    },
+    {
+      "time": "2026-12-20T09:59:06.474Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (11 file)"
+    },
+    {
+      "time": "2026-12-20T09:59:07.735Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
+    },
+    {
+      "time": "2026-12-20T10:52:50.800Z",
+      "by": "video-creator",
+      "message": "Carousel dirender ulang"
+    },
+    {
+      "time": "2026-12-20T10:53:26.973Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (11 file)"
+    },
+    {
+      "time": "2026-12-20T10:53:28.701Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
+    },
+    {
+      "time": "2026-12-20T11:15:47.897Z",
+      "by": "spreadsheet",
+      "message": "Centang diperbarui dari Google Spreadsheet"
+    },
+    {
+      "time": "2026-12-20T12:45:58.107Z",
+      "by": "spreadsheet",
+      "message": "Centang diperbarui dari Google Spreadsheet"
+    },
+    {
+      "time": "2026-12-20T14:37:32.446Z",
+      "by": "spreadsheet",
+      "message": "Centang diperbarui dari Google Spreadsheet"
     }
   ],
   "script": {
@@ -420,15 +495,24 @@
   },
   "scheduledFor": "2026-12-20T20:00",
   "posted": {
+    "instagram": {
+      "at": "2026-12-20T12:45:58.107Z"
+    },
+    "tiktok": {
+      "at": "2026-12-20T14:37:32.446Z"
+    },
     "youtube": {
       "at": "2026-12-19T11:11:21.744Z",
       "url": "https://www.youtube.com/shorts/5-g-fKbqrsY"
+    },
+    "facebook": {
+      "at": "2026-12-20T11:15:47.897Z"
     }
   },
   "drive": {
     "folderId": "1Rx1iM7ErE599fSD28T94AW_CDm_0pMPY",
     "url": "https://drive.google.com/drive/folders/1Rx1iM7ErE599fSD28T94AW_CDm_0pMPY",
-    "uploadedAt": "2026-12-19T11:11:54.190Z",
+    "uploadedAt": "2026-12-20T10:53:26.973Z",
     "files": {
       "reel.mp4": "13knTWVfVQsIdtzprEy9kNgxe5FiSsyEa",
       "slide-01.jpg": "1df0U0tyKB-XZepJaTfKxkWnccCkDJayi",
@@ -446,8 +530,27 @@
   "calendar": {
     "events": {
       "reel": "ng12gphutgi2b2rpuvq1jild7s",
+      "reel-tiktok": "9mkip6lu7t8qikflan6nong0ms",
       "carousel": "g55dkb44q7i1rgbvogb6sdreno"
     },
-    "syncedAt": "2026-12-19T11:11:55.272Z"
+    "syncedAt": "2026-12-20T10:53:28.701Z"
+  },
+  "postingPlan": "evening",
+  "carouselPosted": {
+    "instagram": {
+      "at": "2026-12-20T14:37:32.446Z"
+    },
+    "tiktok": {
+      "at": "2026-12-20T14:37:32.446Z"
+    },
+    "youtube": {
+      "at": "2026-12-20T14:37:32.446Z"
+    },
+    "facebook": {
+      "at": "2026-12-20T14:37:32.446Z"
+    },
+    "threads": {
+      "at": "2026-12-20T14:37:32.446Z"
+    }
   }
 }

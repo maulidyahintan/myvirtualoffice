@@ -7,12 +7,14 @@ const root = fs.mkdtempSync(path.join(os.tmpdir(), 'kantor-journey-agents-'));
 process.env.KANTOR_ROOT = root;
 fs.writeFileSync(path.join(root, 'kantor.config.json'), JSON.stringify({ maxAutoRevisions: 2 }));
 
+import type { JourneyPost } from '@kantor/shared';
+
 const runAgent = vi.fn();
 vi.mock('./run-agent.ts', () => ({ runAgent: (spec: unknown) => runAgent(spec) }));
 
-const { createJourneyPost, makeJourneyPosts, OWNER_NOTES_GUIDE, writeJourney } = await import('./journey.ts');
+const { createJourneyPost, LONG_VIDEO_REVIEW_NOTE, makeJourneyPosts, makeLongJourneyVideo, otherScriptsNote, OWNER_NOTES_GUIDE, writeJourney } = await import('./journey.ts');
 const { getJourneyPost, listJourneyPosts, JOURNEY_THEMES } = await import('@kantor/shared');
-const { JourneyScriptSchema } = await import('./schemas.ts');
+const { JourneyLongScriptSchema, JourneyScriptSchema } = await import('./schemas.ts');
 
 afterAll(() => fs.rmSync(root, { recursive: true, force: true }));
 
@@ -22,7 +24,7 @@ const words = (n: number) => Array.from({ length: n }, (_, i) => `kata${i}`).joi
 const goodScript = () => ({
   title: 'Saat kamu lelah',
   beats: [
-    { kind: 'hook', narration: 'Kalau kamu capek sama dunia, ini untukmu. Dengar sebentar, ya.', onScreen: 'Kalau hari ini kamu capek…' },
+    { kind: 'hook', narration: 'Senyum di depan anak, nangis di kamar mandi? Maryam pernah begitu.', onScreen: 'Pura-pura kuat di depan anak?' },
     { kind: 'verse', narration: words(50), onScreen: 'Maryam pun pernah begitu', arabic: 'يَا لَيْتَنِي', source: 'QS. Maryam: 23' },
     { kind: 'step', narration: words(30), onScreen: 'Satu langkah kecil' },
     { kind: 'cta', narration: words(25), onScreen: 'Serahkan semuanya kepada Allah' },
@@ -155,8 +157,66 @@ describe('writeJourney', () => {
     expect(runAgent.mock.calls[0][0].prompt).not.toContain(OWNER_NOTES_GUIDE);
   });
 
+  it("shows the writer and the reviewer the other scripts' hooks so a new one opens differently", async () => {
+    const first = createJourneyPost(idea);
+    agentAnswers({ 'journey-penulis': [goodScript()], 'journey-reviewer': [approved] });
+    await writeJourney(first.id);
+
+    const second = createJourneyPost({ ...idea, feeling: 'gengsi minta maaf ke pasangan' });
+    agentAnswers({ 'journey-penulis': [goodScript()], 'journey-reviewer': [approved] });
+    await writeJourney(second.id);
+
+    const [writer, reviewer] = runAgent.mock.calls.slice(-2).map(([spec]) => spec.prompt);
+    for (const prompt of [writer, reviewer]) {
+      expect(prompt).toContain('Naskah lain yang sudah ada');
+      expect(prompt).toContain('Senyum di depan anak, nangis di kamar mandi?');
+    }
+  });
+
+  it('sends back a stock phrase the latest script already used, but not a first use', async () => {
+    const withPhrase = () => {
+      const script = goodScript();
+      script.beats = [...script.beats.slice(0, 2), { kind: 'feeling', narration: 'Itu manusiawi.', onScreen: 'Itu manusiawi' }, ...script.beats.slice(2)];
+      return script;
+    };
+    const first = createJourneyPost({ ...idea, feeling: 'ragu menikah' });
+    agentAnswers({ 'journey-penulis': [withPhrase()], 'journey-reviewer': [approved] });
+    await writeJourney(first.id);
+    expect(runAgent.mock.calls.map(([spec]) => spec.peran)).toEqual(['journey-penulis', 'journey-reviewer']);
+
+    const second = createJourneyPost({ ...idea, feeling: 'iri pada teman' });
+    agentAnswers({ 'journey-penulis': [withPhrase(), goodScript()], 'journey-reviewer': [approved] });
+    await writeJourney(second.id);
+    expect(runAgent.mock.calls[3][0].prompt).toContain('"itu manusiawi", yang sudah dipakai naskah terbaru');
+  });
+
   it('refuses a post that does not exist', async () => {
     await expect(writeJourney('journey-none')).rejects.toThrow('tidak ditemukan');
+  });
+});
+
+describe('otherScriptsNote', () => {
+  const post = (id: string, created: string, hook?: string, extra: Partial<JourneyPost> = {}) =>
+    ({
+      id,
+      created,
+      idea: { ...idea, feeling: `masalah ${id}` },
+      script: hook ? { ...goodScript(), beats: [{ kind: 'hook', narration: hook, onScreen: hook }] } : undefined,
+      ...extra,
+    }) as JourneyPost;
+
+  it('lists the newest other scripts with their hook, problem and evidence, up to the limit', () => {
+    const posts = [post('a', '2026-12-01', 'Hook lama'), post('b', '2026-12-03', 'Hook baru'), post('c', '2026-12-02', 'Hook tengah')];
+    const note = otherScriptsNote(posts, { id: 'x' }, 2);
+    expect(note.split('\n').slice(1)).toEqual([
+      '- Hook: "Hook baru" | masalah: masalah b | dalil: QS. Maryam: 23–26',
+      '- Hook: "Hook tengah" | masalah: masalah c | dalil: QS. Maryam: 23–26',
+    ]);
+  });
+
+  it("leaves out the post itself, a long video's source reel and posts without a script", () => {
+    const posts = [post('self', '2026-12-03', 'Sendiri'), post('reel', '2026-12-02', 'Sumber'), post('idea', '2026-12-01')];
+    expect(otherScriptsNote(posts, { id: 'self', sourceId: 'reel' })).toBe('');
   });
 });
 
@@ -187,5 +247,44 @@ describe('makeJourneyPosts', () => {
 
     expect(posts).toHaveLength(1);
     expect(listJourneyPosts().map((p) => p.status).sort()).toEqual(['failed', 'needs_script_approval']);
+  });
+});
+
+/** A long video's script: the hook kept short, the rest told in full (about four minutes), no carousel. */
+const longScript = () => {
+  const { slides: _slides, ...script } = goodScript();
+  return {
+    ...script,
+    shortTitle: 'Saat kamu lelah: kisah Maryam dan pelajaran untuk kita',
+    beats: [script.beats[0], ...Array.from({ length: 9 }, (_, i) => ({ kind: i % 3 === 0 ? 'story' : 'feeling', narration: words(50), onScreen: `Bagian ${i + 1}` })), script.beats[1], script.beats[3]],
+  };
+};
+
+describe('makeLongJourneyVideo', () => {
+  const approveReel = () => {
+    const reel = createJourneyPost(idea);
+    fs.writeFileSync(path.join(root, 'data', 'journey', `${reel.id}.json`), JSON.stringify({ ...reel, status: 'ready', scheduledFor: '2026-12-22T05:00', script: goodScript() }));
+    return reel;
+  };
+
+  it("writes a long video from an approved reel's theme with the long-video writer, and waits for the owner", async () => {
+    const reel = approveReel();
+    expect(JourneyLongScriptSchema.safeParse(longScript()).success).toBe(true);
+    agentAnswers({ 'journey-penulis-panjang': [longScript()], 'journey-reviewer': [approved] });
+
+    const long = await makeLongJourneyVideo();
+
+    expect(long).toMatchObject({ format: 'long', sourceId: reel.id, status: 'needs_script_approval' });
+    expect(long?.script?.slides).toEqual([]);
+    expect(runAgent.mock.calls[0][0].prompt).toContain('Naskah Reel sumber');
+    expect(runAgent.mock.calls[1][0].prompt).toContain(LONG_VIDEO_REVIEW_NOTE);
+    expect(long?.review?.decision).toBe('approved');
+  });
+
+  it('makes nothing when every approved reel already has its long video', async () => {
+    approveReel();
+    agentAnswers({ 'journey-penulis-panjang': [longScript()], 'journey-reviewer': [approved] });
+    await makeLongJourneyVideo();
+    expect(await makeLongJourneyVideo()).toBeUndefined();
   });
 });

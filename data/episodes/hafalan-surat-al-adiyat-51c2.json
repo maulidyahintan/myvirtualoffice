@@ -1,7 +1,7 @@
 {
   "id": "hafalan-surat-al-adiyat-51c2",
   "created": "2026-12-16T04:28:28.545Z",
-  "modified": "2026-12-16T04:42:43.238Z",
+  "modified": "2026-12-20T08:12:07.708Z",
   "status": "scheduled",
   "idea": {
     "title": "Hafalan Surat Al-'Adiyat",
@@ -682,5 +682,108 @@
     "kind": "video",
     "publishTime": "2026-12-17T09:00:00.000Z",
     "pageId": "1383005048238430"
+  },
+  "retention": {
+    "measuredAt": "2026-12-20T07:09:33.710Z",
+    "videoId": "UUsND2yTIOo",
+    "videoSeconds": 99,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 5,
+        "end": 11,
+        "audienceStart": 0.7883444444444445,
+        "audienceEnd": 0.5778666666666666,
+        "leftShare": 0.26698707558737733
+      },
+      {
+        "scene": 2,
+        "start": 11,
+        "end": 14,
+        "audienceStart": 0.5778666666666666,
+        "audienceEnd": 0.49866464646464653,
+        "leftShare": 0.13705933352910726
+      },
+      {
+        "scene": 3,
+        "start": 14,
+        "end": 18,
+        "audienceStart": 0.49866464646464653,
+        "audienceEnd": 0.3993272727272727,
+        "leftShare": 0.199206770405001
+      },
+      {
+        "scene": 4,
+        "start": 18,
+        "end": 22,
+        "audienceStart": 0.3993272727272727,
+        "audienceEnd": 0.33524444444444446,
+        "leftShare": 0.16047696378252307
+      },
+      {
+        "scene": 5,
+        "start": 22,
+        "end": 26,
+        "audienceStart": 0.33524444444444446,
+        "audienceEnd": 0.2713545454545454,
+        "leftShare": 0.19057705518662715
+      },
+      {
+        "scene": 6,
+        "start": 26,
+        "end": 30,
+        "audienceStart": 0.2713545454545454,
+        "audienceEnd": 0.2412848484848485,
+        "leftShare": 0.11081331591231403
+      },
+      {
+        "scene": 7,
+        "start": 30,
+        "end": 40,
+        "audienceStart": 0.2412848484848485,
+        "audienceEnd": 0.17435252525252526,
+        "leftShare": 0.2773996115074182
+      },
+      {
+        "scene": 8,
+        "start": 40,
+        "end": 48,
+        "audienceStart": 0.17435252525252526,
+        "audienceEnd": 0.14937878787878783,
+        "leftShare": 0.1432370270379879
+      },
+      {
+        "scene": 9,
+        "start": 48,
+        "end": 57,
+        "audienceStart": 0.14937878787878783,
+        "audienceEnd": 0.12382121212121211,
+        "leftShare": 0.17109240288061656
+      },
+      {
+        "scene": 10,
+        "start": 57,
+        "end": 66,
+        "audienceStart": 0.12382121212121211,
+        "audienceEnd": 0.10120000000000004,
+        "leftShare": 0.18269254301167337
+      },
+      {
+        "scene": 11,
+        "start": 66,
+        "end": 72,
+        "audienceStart": 0.10120000000000004,
+        "audienceEnd": 0.09826363636363636,
+        "leftShare": 0.029015450952210253
+      },
+      {
+        "scene": 12,
+        "start": 72,
+        "end": 90.16666666666667,
+        "audienceStart": 0.09826363636363636,
+        "audienceEnd": 0.06897609427609427,
+        "leftShare": 0.2980506642269988
+      }
+    ]
   }
 }

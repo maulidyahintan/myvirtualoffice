@@ -1,8 +1,8 @@
 {
   "id": "journey-waktu-itu-sangat-tidak-terasa-73p9",
-  "status": "failed",
+  "status": "ready",
   "created": "2026-12-19T00:47:48.093Z",
-  "updated": "2026-12-19T09:55:16.726Z",
+  "updated": "2026-12-22T09:45:07.571Z",
   "idea": {
     "theme": "waktu itu sangat tidak terasa",
     "feeling": "sadar ga sih klo waktu itu sangat cepat, perasaan baru kemaren kita jadi…",
@@ -70,9 +70,118 @@
       "time": "2026-12-19T09:55:16.726Z",
       "by": "pengisi-suara",
       "message": "Suara berhenti di beat 6: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±22 jam 5 menit lagi)"
+    },
+    {
+      "time": "2026-12-20T08:09:34.924Z",
+      "by": "pemilik",
+      "message": "Dilanjutkan dari langkah terakhir"
+    },
+    {
+      "time": "2026-12-20T08:09:35.885Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-20T08:09:52.208Z",
+      "by": "pengisi-suara",
+      "message": "6 beat sudah bersuara"
+    },
+    {
+      "time": "2026-12-20T08:09:52.209Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-20T08:13:47.080Z",
+      "by": "animator",
+      "message": "Animasi doodle 6 adegan ditulis (percobaan ke-1)"
+    },
+    {
+      "time": "2026-12-20T08:14:10.879Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-20T09:21:07.189Z",
+      "by": "video-creator",
+      "message": "Carousel dirender ulang"
+    },
+    {
+      "time": "2026-12-20T09:21:45.481Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-20T09:21:45.484Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 0 acara"
+    },
+    {
+      "time": "2026-12-20T10:02:07.052Z",
+      "by": "video-creator",
+      "message": "Carousel dirender ulang"
+    },
+    {
+      "time": "2026-12-20T10:02:43.642Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-20T10:02:43.646Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 0 acara"
+    },
+    {
+      "time": "2026-12-20T10:03:33.299Z",
+      "by": "pemilik",
+      "message": "Disetujui; tayang di YouTube 2026-12-22 05:00. Platform lain diposting manual kapan saja lalu dicentang"
+    },
+    {
+      "time": "2026-12-20T10:03:52.117Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-21T22:00:00.000Z: https://www.youtube.com/shorts/l_zJuZMoFMk"
+    },
+    {
+      "time": "2026-12-20T10:04:17.036Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-20T10:04:19.708Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
+    },
+    {
+      "time": "2026-12-20T10:59:12.102Z",
+      "by": "video-creator",
+      "message": "Carousel dirender ulang"
+    },
+    {
+      "time": "2026-12-20T10:59:50.720Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-20T10:59:52.297Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
+    },
+    {
+      "time": "2026-12-21T12:45:34.767Z",
+      "by": "jadwal",
+      "message": "Jadwal posting diatur ulang (2 sehari): reels sosmed 2026-12-22 pagi, carousel 2026-12-24 21:30"
+    },
+    {
+      "time": "2026-12-21T12:45:38.408Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
+    },
+    {
+      "time": "2026-12-22T09:45:05.910Z",
+      "by": "spreadsheet",
+      "message": "Centang diperbarui dari Google Spreadsheet"
     }
   ],
-  "note": "Suara berhenti di beat 6: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±22 jam 5 menit lagi)",
   "script": {
     "title": "Waktu Terasa Cepat: Renungan Surat Al-'Ashr",
     "beats": [
@@ -285,7 +394,7 @@
     "suara-3-mxu8qd4f.wav",
     "suara-4-mxu8qpkn.wav",
     "suara-5-mxu8r5t7.wav",
-    null
+    "suara-6-mxvkfgi7.wav"
   ],
   "audioSeconds": [
     8.130958333333334,
@@ -293,7 +402,71 @@
     18.370958333333334,
     7.850958333333334,
     19.570958333333333,
-    null
+    8.130958333333334
   ],
-  "voiceModel": "gemini-2.5-flash-preview-tts"
+  "voiceModel": "gemini-2.5-flash-preview-tts",
+  "animationKey": "a7060603",
+  "files": {
+    "reel": "reel.mp4",
+    "slides": [
+      "slide-01.jpg",
+      "slide-02.jpg",
+      "slide-03.jpg",
+      "slide-04.jpg",
+      "slide-05.jpg",
+      "slide-06.jpg",
+      "slide-07.jpg",
+      "slide-08.jpg"
+    ],
+    "carouselZip": "carousel.zip"
+  },
+  "drive": {
+    "folderId": "12QP8PS4DAUuq2AYbF5CpKezcGVypUc1T",
+    "url": "https://drive.google.com/drive/folders/12QP8PS4DAUuq2AYbF5CpKezcGVypUc1T",
+    "uploadedAt": "2026-12-20T10:59:50.720Z",
+    "files": {
+      "reel.mp4": "1QfeRbTcfy5Fd8lFUcU7BPLddUDvAe9Q2",
+      "slide-01.jpg": "1wM2q-hZCxLyLsX2oQeOdYeWu8y12G3JL",
+      "slide-02.jpg": "1kg2A7WQakqtFSwrvL5BqTxAg-PxhhnDf",
+      "slide-03.jpg": "1y8Q2d6kfczXXOmGAuqQ8l75Px62aZV-J",
+      "slide-04.jpg": "1VCMa2LkiI2byjQVbAWgQnAjm0bjG6sY9",
+      "slide-05.jpg": "1medx0aG63p5e6fZ9sM8Z0K9jSW4xIrbc",
+      "slide-06.jpg": "1oqJTmaegnEPh7SuuuxsgvR3veeEWndkF",
+      "slide-07.jpg": "1z91Y2cVLKrArHLHBTB-1TUPl_EuDJkye",
+      "slide-08.jpg": "1s_xpTWjLWD90qmV9p_nVsp-BZVZnnjBL",
+      "caption.txt": "1Ulda2IoeJCOsAuc2MtrpSa8RQBd7O_vp"
+    }
+  },
+  "calendar": {
+    "events": {
+      "reel-facebook": "t761l6jklsr4n1bmkrd4nod9vc",
+      "reel": "lhe03krqdf6l1830e95i7pc1tg",
+      "reel-tiktok": "lp7bcr2g9rgpd1k6nl7l9cc4u8",
+      "carousel": "n98ffnhsrcal6d45u8k6tse838"
+    },
+    "syncedAt": "2026-12-21T12:45:38.408Z"
+  },
+  "scheduledFor": "2026-12-22T05:00",
+  "posted": {
+    "instagram": {
+      "at": "2026-12-22T09:45:05.910Z"
+    },
+    "tiktok": {
+      "at": "2026-12-22T09:45:05.910Z"
+    },
+    "youtube": {
+      "at": "2026-12-20T10:03:52.117Z",
+      "url": "https://www.youtube.com/shorts/l_zJuZMoFMk"
+    },
+    "facebook": {
+      "at": "2026-12-22T09:45:05.910Z"
+    }
+  },
+  "postingPlan": "morning",
+  "reelSlot": {
+    "date": "2026-12-22",
+    "plan": "morning"
+  },
+  "carouselAt": "2026-12-24T21:30",
+  "carouselPosted": {}
 }

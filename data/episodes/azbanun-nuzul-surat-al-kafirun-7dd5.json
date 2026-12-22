@@ -1,8 +1,8 @@
 {
   "id": "azbanun-nuzul-surat-al-kafirun-7dd5",
   "created": "2026-12-18T07:01:01.867Z",
-  "modified": "2026-12-18T07:02:01.047Z",
-  "status": "needs_script_approval",
+  "modified": "2026-12-21T15:40:13.311Z",
+  "status": "published",
   "idea": {
     "title": "azbanun nuzul surat al kafirun",
     "series": "asbabun-nuzul",
@@ -53,10 +53,115 @@
       "time": "2026-12-18T07:02:01.047Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-19T12:36:30.605Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-19T12:36:31.311Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-19T12:36:42.448Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-19T12:36:49.448Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-19T12:36:49.870Z",
+      "by": "sutradara",
+      "message": "Adegan 4 butuh aksi baru \"shaking-head-no\" (Mochi duduk di atas bantal lalu menggelengkan kepala ke kiri-kanan berkali-kali dengan lucu seperti berkata 'tidak', badannya ikut bergoyang sampai hampir terguling dari bantal, lalu duduk tegak lagi.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-19T12:36:49.871Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-20T08:17:04.950Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-20T08:17:08.427Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 3 adegan dengan suara AI gratis (adegan 3 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-20T08:17:14.734Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/3)"
+    },
+    {
+      "time": "2026-12-20T08:17:25.282Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/3)"
+    },
+    {
+      "time": "2026-12-20T08:17:36.328Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (3/3)"
+    },
+    {
+      "time": "2026-12-20T08:17:36.330Z",
+      "by": "pengisi-suara",
+      "message": "3 adegan diisi suara AI · rekam sendiri adegan 3"
+    },
+    {
+      "time": "2026-12-20T11:05:09.128Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 3 diupload"
+    },
+    {
+      "time": "2026-12-20T11:05:33.796Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 3 diupload"
+    },
+    {
+      "time": "2026-12-20T11:05:48.493Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-20T11:05:52.196Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-20T11:09:32.312Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-21T15:40:04.367Z",
+      "by": "pemilik",
+      "message": "Video disetujui"
+    },
+    {
+      "time": "2026-12-21T15:40:05.334Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-21T15:40:13.310Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Asbabun Nuzul Shorts\""
+    },
+    {
+      "time": "2026-12-21T15:40:13.311Z",
+      "by": "channel-manager",
+      "message": "Terupload sebagai PRIVATE — atur tayang di YouTube Studio"
     }
   ],
   "twin": "azbanun-nuzul-surat-al-kafirun-d6e8",
-  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "statusNote": "Terupload sebagai PRIVATE — atur tayang di YouTube Studio",
   "script": {
     "title": "Tawaran Aneh untuk Rasulullah ﷺ | Asbabun Nuzul Surat Al-Kafirun",
     "summary": "Shorts asbabun nuzul untuk anak 4–6 tahun. Pemimpin Quraisy menawarkan Rasulullah ﷺ untuk bergantian menyembah: setahun menyembah berhala, setahun menyembah Allah. Allah menjawab dengan Surat Al-Kafirun. Mamas membaca ayat terakhirnya, lalu Ibu menjelaskan arti toleransi: kita tetap baik kepada semua teman, tetapi ibadah hanya untuk Allah. Penutup kembali ke hook: \"tawaran aneh tadi? Jawabannya tegas: tidak!\" Total ±54 kata. Catatan: kisah sebab turunnya surat ini adalah riwayat yang dinukil para ahli tafsir (Ath-Thabari, Ibnu Katsir), bukan hadits Bukhari/Muslim, jadi narasinya tidak menyebut \"hadits\" dan tidak mengarang dialog Nabi.",
@@ -121,5 +226,315 @@
       "Cek pengucapan TTS: apakah 'ﷺ' dibaca 'shallallahu 'alaihi wa sallam'? Kalau iya, durasinya bertambah. Cek juga apakah 'dīnukum' / 'dīn' dengan diakritik dibaca dengan benar oleh suara Mamas.",
       "Pastikan teks Arab ayat yang tampil di layar pada scene 3 berharakat lengkap dan benar."
     ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Ada tawaran aneh untuk Rasulullah ﷺ. Apa jawabannya?",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "thinking",
+      "screenText": "Tawaran aneh?",
+      "voiceTone": "bercerita penasaran dan lembut",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "desert",
+          "at": "untuk Rasulullah",
+          "until": "Apa jawabannya?"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        },
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Apa jawabannya?"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Pemimpin Quraisy menawarkan bergantian. Setahun menyembah berhala mereka. Setahun menyembah Allah. Allah menjawab dengan Surat Al-Kafirun. Ayat terakhirnya berbunyi:",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "thinking",
+      "screenText": "Surat Al-Kafirun",
+      "props": [
+        "quran-stand"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "quran",
+          "at": "Allah menjawab"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "desert",
+          "at": "Pemimpin Quraisy",
+          "until": "Allah menjawab"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Allah menjawab"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Lakum dīnukum wa liya dīn.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "لَكُمْ دِينُكُمْ وَلِيَ دِينِ",
+        "latin": "Lakum dīnukum wa liya dīn.",
+        "meaning": "Untukmu agamamu, dan untukku agamaku. (QS. Al-Kafirun: 6)"
+      },
+      "props": [
+        "quran-stand"
+      ],
+      "voiceTone": "tenang dan khusyuk",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "reading-quran"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya, untukmu agamamu, untukku agamaku. Kita tetap baik kepada semua teman. Tapi ibadah hanya untuk Allah. Jadi, tawaran aneh tadi? Jawabannya tegas: tidak!",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Hanya untuk Allah",
+      "props": [
+        "pillow"
+      ],
+      "voiceTone": "lembut lalu tegas di akhir",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders",
+          "at": "Kita tetap baik"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Tapi ibadah"
+        }
+      ],
+      "requestedAction": {
+        "name": "shaking-head-no",
+        "character": "mochi",
+        "description": "Mochi duduk di atas bantal lalu menggelengkan kepala ke kiri-kanan berkali-kali dengan lucu seperti berkata 'tidak', badannya ikut bergoyang sampai hampir terguling dari bantal, lalu duduk tegak lagi."
+      },
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Jadi, tawaran aneh tadi?"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Jawabannya tegas"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Asbabun Nuzul Al-Kafirun: Tawaran Aneh untuk Rasulullah ﷺ",
+    "description": "Kenapa Surat Al-Kafirun turun? Pemimpin Quraisy menawarkan ibadah bergantian, lalu Allah menjawab dengan tegas: ibadah hanya untuk Allah, dan kita tetap baik kepada semua teman. Sumber: QS. Al-Kafirun (109): 6; kisah sebab turunnya dinukil dalam Tafsir Ath-Thabari dan Ibnu Katsir.\n#Shorts #AsbabunNuzul #CeritaIslamiAnak",
+    "tags": [
+      "asbabun nuzul untuk anak",
+      "surat al kafirun",
+      "asbabun nuzul al kafirun",
+      "kisah turunnya surat al kafirun",
+      "lakum dinukum wa liya din",
+      "toleransi dalam islam untuk anak",
+      "cerita islami anak",
+      "shorts islami anak",
+      "belajar al quran anak"
+    ],
+    "thumbnailText": "Jawabannya: Tidak!"
+  },
+  "audioPerScene": [
+    "audio/azbanun-nuzul-surat-al-kafirun-7dd5-adegan-1-ai-mxvkoxyl.wav",
+    "audio/azbanun-nuzul-surat-al-kafirun-7dd5-adegan-2-ai-mxvkp63e.wav",
+    "audio/azbanun-nuzul-surat-al-kafirun-7dd5-adegan-3-mxvqpd1s.webm",
+    "audio/azbanun-nuzul-surat-al-kafirun-7dd5-adegan-4-ai-mxvkpema.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    2.128,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    false,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/azbanun-nuzul-surat-al-kafirun-7dd5-adegan-1-ai-mxvkoxyl.wav": "gemini-3.1-flash-tts-preview",
+    "audio/azbanun-nuzul-surat-al-kafirun-7dd5-adegan-2-ai-mxvkp63e.wav": "gemini-3.1-flash-tts-preview",
+    "audio/azbanun-nuzul-surat-al-kafirun-7dd5-adegan-4-ai-mxvkpema.wav": "gemini-3.1-flash-tts-preview"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/azbanun-nuzul-surat-al-kafirun-7dd5-gabung.wav",
+  "render": {
+    "video": "azbanun-nuzul-surat-al-kafirun-7dd5.mp4",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 8.8,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 5.462604,
+              "end": 6.395792
+            }
+          ],
+          "seconds": 8.2
+        }
+      },
+      {
+        "start": 8.8,
+        "duration": 22.733333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.025771,
+              "end": 2.406
+            },
+            {
+              "start": 4.521063,
+              "end": 5.362958
+            },
+            {
+              "start": 8.5765,
+              "end": 9.367396
+            },
+            {
+              "start": 11.969479,
+              "end": 13.548354
+            },
+            {
+              "start": 17.691458,
+              "end": 19.00825
+            },
+            {
+              "start": 21.769813,
+              "end": 22.134
+            }
+          ],
+          "seconds": 22.13
+        }
+      },
+      {
+        "start": 31.533333333333335,
+        "duration": 7.166666666666667,
+        "speechAlignment": {
+          "pauses": [],
+          "seconds": 6.56
+        }
+      },
+      {
+        "start": 38.7,
+        "duration": 24.333333333333332,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.436208,
+              "end": 2.243313
+            },
+            {
+              "start": 4.1975,
+              "end": 4.983917
+            },
+            {
+              "start": 6.948979,
+              "end": 8.187917
+            },
+            {
+              "start": 10.62625,
+              "end": 11.780646
+            },
+            {
+              "start": 13.239417,
+              "end": 13.704979
+            },
+            {
+              "start": 15.074771,
+              "end": 16.424062
+            },
+            {
+              "start": 17.379458,
+              "end": 17.812375
+            },
+            {
+              "start": 19.029771,
+              "end": 19.945354
+            },
+            {
+              "start": 21.231312,
+              "end": 22.126812
+            }
+          ],
+          "seconds": 22.73
+        }
+      }
+    ],
+    "time": "2026-12-20T11:09:32.311Z"
+  },
+  "youtube": {
+    "videoId": "5UggQqpVlrI",
+    "url": "https://www.youtube.com/watch?v=5UggQqpVlrI",
+    "playlist": {
+      "name": "Asbabun Nuzul Shorts",
+      "id": "PLWBaWG4SyLFs"
+    }
   }
 }

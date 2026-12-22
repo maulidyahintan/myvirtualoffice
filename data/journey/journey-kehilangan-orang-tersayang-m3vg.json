@@ -1,0 +1,426 @@
+{
+  "id": "journey-kehilangan-orang-tersayang-m3vg",
+  "status": "ready",
+  "created": "2026-12-20T08:15:02.428Z",
+  "updated": "2026-12-21T12:45:40.181Z",
+  "idea": {
+    "theme": "kehilangan orang tersayang",
+    "feeling": "aku nyesel banget. Belum sempat bahagiain beliau, belum sempat minta maaf, belum sempat bilang sayang. Sekarang semuanya udah telat",
+    "angle": "Pintu bakti kepada orang tua tidak ikut tertutup saat mereka wafat. Al-Qur'an mengajarkan doa untuk orang tua yang dibalas dengan mengingat 'sebagaimana mereka mendidikku waktu kecil'. Doa itu tetap bisa kamu panjatkan, bahkan setelah mereka tiada. Rasulullah ﷺ juga mengabarkan bahwa doa anak yang shalih termasuk amal yang pahalanya terus mengalir kepada orang yang sudah meninggal. Artinya, rasa 'belum sempat' itu bisa diubah jadi 'masih bisa'. Setiap doamu malam ini adalah hadiah yang sampai kepada mereka. Langkah kecil: setelah shalat hari ini, baca 'Rabbirhamhumā kamā rabbayānī shaghīrā', lalu sebut nama beliau dalam doamu. Visual: sajadah di dekat jendela, cahaya lampu malam, langit fajar.",
+    "evidence": "QS. Al-Isra ayat 24: '…dan ucapkanlah: Wahai Tuhanku, sayangilah keduanya sebagaimana mereka berdua telah mendidikku pada waktu kecil.' Rujukan tafsir: Tafsir Ibnu Katsir, QS. Al-Isra ayat 23–24. Hadits shahih: 'Apabila manusia meninggal dunia, terputuslah amalnya kecuali dari tiga perkara: sedekah jariyah, ilmu yang bermanfaat, atau anak shalih yang mendoakannya.' HR. Muslim no. 1631 dari Abu Hurairah."
+  },
+  "log": [
+    {
+      "time": "2026-12-20T08:15:02.428Z",
+      "by": "riset",
+      "message": "Ide: aku nyesel banget. Belum sempat bahagiain beliau, belum sempat minta maaf, belum sempat bilang sayang. Sekarang semuanya udah telat"
+    },
+    {
+      "time": "2026-12-20T08:21:56.175Z",
+      "by": "pemilik",
+      "message": "Ide dipilih; mulai ditulis"
+    },
+    {
+      "time": "2026-12-20T08:21:57.037Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-20T08:23:03.910Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-20T08:33:58.204Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui; mengisi suara AI"
+    },
+    {
+      "time": "2026-12-20T08:34:44.064Z",
+      "by": "journey-caption",
+      "message": "Caption ditulis: 9 dari 9 (kata kunci: doa untuk orang tua yang sudah meninggal)"
+    },
+    {
+      "time": "2026-12-20T08:34:44.066Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-20T08:36:24.546Z",
+      "by": "pengisi-suara",
+      "message": "8 beat sudah bersuara"
+    },
+    {
+      "time": "2026-12-20T08:36:24.547Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-20T08:42:12.056Z",
+      "by": "animator",
+      "message": "Animasi doodle 8 adegan ditulis (percobaan ke-2)"
+    },
+    {
+      "time": "2026-12-20T08:43:08.294Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-20T09:27:55.704Z",
+      "by": "video-creator",
+      "message": "Carousel dirender ulang"
+    },
+    {
+      "time": "2026-12-20T10:02:57.354Z",
+      "by": "video-creator",
+      "message": "Carousel dirender ulang"
+    },
+    {
+      "time": "2026-12-20T10:03:48.594Z",
+      "by": "pemilik",
+      "message": "Disetujui; tayang di YouTube 2026-12-22 10:30. Platform lain diposting manual kapan saja lalu dicentang"
+    },
+    {
+      "time": "2026-12-20T10:04:09.940Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-22T03:30:00.000Z: https://www.youtube.com/shorts/29ZxvrQyjaE"
+    },
+    {
+      "time": "2026-12-20T10:04:43.217Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-20T10:04:44.796Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
+    },
+    {
+      "time": "2026-12-20T10:54:23.917Z",
+      "by": "video-creator",
+      "message": "Carousel dirender ulang"
+    },
+    {
+      "time": "2026-12-20T10:54:58.615Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-20T10:55:00.344Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
+    },
+    {
+      "time": "2026-12-21T12:45:34.767Z",
+      "by": "jadwal",
+      "message": "Jadwal posting diatur ulang (2 sehari): reels sosmed 2026-12-22 malam, carousel 2026-12-25 12:00"
+    },
+    {
+      "time": "2026-12-21T12:45:40.181Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
+    }
+  ],
+  "script": {
+    "title": "Belum Sempat Berbakti? Doamu Masih Sampai kepada Orang Tua (QS. Al-Isra: 24)",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Nyesel belum sempat bahagiain orang tua? Tenang, ternyata belum telat.",
+        "onScreen": "Belum sempat berbakti? Pintunya belum tertutup."
+      },
+      {
+        "kind": "feeling",
+        "narration": "Belum sempat minta maaf. Belum sempat bilang sayang. Rasanya semua sudah terlambat. Sesak itu wajar, itu tanda cintamu masih hidup.",
+        "onScreen": "Sesak itu tanda cintamu masih hidup."
+      },
+      {
+        "kind": "verse",
+        "narration": "Allah mengajarkan kita doa untuk orang tua. Ya Rabb, sayangilah keduanya, sebagaimana mereka mendidikku waktu kecil.",
+        "onScreen": "Sayangilah keduanya, sebagaimana mereka mendidikku waktu kecil.",
+        "arabic": "وَاخْفِضْ لَهُمَا جَنَاحَ الذُّلِّ مِنَ الرَّحْمَةِ وَقُل رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا",
+        "source": "QS. Al-Isra: 24"
+      },
+      {
+        "kind": "story",
+        "narration": "Doa ini dipanjatkan saat mereka sudah tua, dan juga saat mereka telah wafat. Jadi baktimu, tidak ikut terkubur bersama mereka.",
+        "onScreen": "Baktimu tidak ikut terkubur bersama mereka.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Isra: 23–24"
+      },
+      {
+        "kind": "verse",
+        "narration": "Rasulullah juga mengabarkan, saat seseorang wafat, amalnya terputus, kecuali tiga. Salah satunya, doa anak shalih untuknya.",
+        "onScreen": "Doa anak shalih, amal yang terus mengalir.",
+        "arabic": "إِذَا مَاتَ الإِنْسَانُ انْقَطَعَ عَنْهُ عَمَلُهُ إِلَّا مِنْ ثَلَاثَةٍ: إِلَّا مِنْ صَدَقَةٍ جَارِيَةٍ، أَوْ عِلْمٍ يُنْتَفَعُ بِهِ، أَوْ وَلَدٍ صَالِحٍ يَدْعُو لَهُ",
+        "source": "HR. Muslim no. 1631, dari Abu Hurairah"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Jadi, ubah kata belum sempat, menjadi masih bisa. Setiap doamu, adalah hadiah untuk mereka.",
+        "onScreen": "Ubah \"belum sempat\" menjadi \"masih bisa\"."
+      },
+      {
+        "kind": "step",
+        "narration": "Setelah shalat hari ini, baca doa itu pelan-pelan, lalu sebut nama ayah atau ibumu.",
+        "onScreen": "Setelah shalat: baca doa ini, sebut nama beliau.",
+        "arabic": "رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا",
+        "source": "QS. Al-Isra: 24"
+      },
+      {
+        "kind": "cta",
+        "narration": "Mari kita titipkan rindu ini kepada Allah, lewat doa yang tak pernah putus.",
+        "onScreen": "Titipkan rindumu kepada Allah, lewat doa."
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Dan rendahkanlah dirimu terhadap keduanya dengan penuh kasih sayang, dan ucapkanlah: Wahai Tuhanku, sayangilah keduanya sebagaimana mereka berdua telah mendidikku pada waktu kecil.",
+        "source": "QS. Al-Isra: 24"
+      },
+      {
+        "text": "Ibnu Katsir menjelaskan doa 'Rabbirhamhumā kamā rabbayānī shaghīrā' dipanjatkan untuk orang tua di masa tua mereka dan ketika mereka wafat.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Isra: 23–24"
+      },
+      {
+        "text": "Apabila manusia meninggal dunia, terputuslah amalnya kecuali dari tiga perkara: sedekah jariyah, ilmu yang bermanfaat, atau anak shalih yang mendoakannya.",
+        "source": "HR. Muslim no. 1631, dari Abu Hurairah"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Belum sempat berbakti?",
+        "body": "Belum sempat bahagiain, belum sempat minta maaf, belum sempat bilang sayang. Pintunya ternyata belum tertutup."
+      },
+      {
+        "kind": "body",
+        "title": "Sesak itu wajar",
+        "body": "Penyesalan setelah kehilangan itu manusiawi. Sesak itu tanda cintamu kepada mereka masih hidup."
+      },
+      {
+        "kind": "verse",
+        "title": "Doa yang Allah ajarkan",
+        "body": "\"…dan ucapkanlah: Wahai Tuhanku, sayangilah keduanya sebagaimana mereka berdua telah mendidikku pada waktu kecil.\"",
+        "arabic": "وَاخْفِضْ لَهُمَا جَنَاحَ الذُّلِّ مِنَ الرَّحْمَةِ وَقُل رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا",
+        "source": "QS. Al-Isra: 24"
+      },
+      {
+        "kind": "body",
+        "title": "Bukan hanya saat mereka hidup",
+        "body": "Doa ini dipanjatkan saat orang tua sudah tua, dan juga ketika mereka telah wafat. Baktimu tidak ikut terkubur bersama mereka.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Isra: 23–24"
+      },
+      {
+        "kind": "verse",
+        "title": "Amal yang terus mengalir",
+        "body": "\"Apabila manusia meninggal, terputuslah amalnya kecuali tiga: sedekah jariyah, ilmu yang bermanfaat, atau anak shalih yang mendoakannya.\"",
+        "arabic": "إِذَا مَاتَ الإِنْسَانُ انْقَطَعَ عَنْهُ عَمَلُهُ إِلَّا مِنْ ثَلَاثَةٍ: إِلَّا مِنْ صَدَقَةٍ جَارِيَةٍ، أَوْ عِلْمٍ يُنْتَفَعُ بِهِ، أَوْ وَلَدٍ صَالِحٍ يَدْعُو لَهُ",
+        "source": "HR. Muslim no. 1631"
+      },
+      {
+        "kind": "body",
+        "title": "Ubah \"belum sempat\" menjadi \"masih bisa\"",
+        "body": "Setiap doamu adalah hadiah untuk mereka."
+      },
+      {
+        "kind": "body",
+        "title": "Langkah kecil hari ini",
+        "body": "Setelah shalat, baca \"Rabbirhamhumā kamā rabbayānī shaghīrā\", lalu sebut nama ayah atau ibumu dalam doa.",
+        "arabic": "رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا",
+        "source": "QS. Al-Isra: 24"
+      },
+      {
+        "kind": "cta",
+        "body": "Mari kita titipkan rindu ini kepada Allah, lewat doa yang tak pernah putus."
+      }
+    ],
+    "caption": "Belum sempat membahagiakan. Belum sempat minta maaf. Belum sempat bilang sayang. Kalau kalimat-kalimat itu terus terulang di kepalamu, kamu tidak sendirian. Sesak itu tanda cintamu kepada mereka masih hidup.\n\nAllah mengajarkan doa untuk orang tua dalam QS. Al-Isra: 24: \"Wahai Tuhanku, sayangilah keduanya sebagaimana mereka berdua telah mendidikku pada waktu kecil.\" Dalam Tafsir Ibnu Katsir dijelaskan, doa ini dipanjatkan saat mereka sudah tua dan juga ketika mereka telah wafat.\n\nRasulullah ﷺ juga bersabda bahwa amal seseorang terputus saat ia meninggal, kecuali tiga, salah satunya doa anak shalih yang mendoakannya (HR. Muslim no. 1631). Jadi, \"belum sempat\" itu masih bisa diubah menjadi \"masih bisa\".\n\nMalam ini, selepas shalat, sebut nama beliau dalam doamu. Titipkan rindu dan penyesalanmu kepada Allah, karena Allah Maha Mendengar setiap doa anak untuk orang tuanya.",
+    "hashtags": [
+      "renunganislami",
+      "doauntukorangtua",
+      "birrulwalidain",
+      "kehilanganorangtua",
+      "rindumamah",
+      "rinduayah",
+      "doaanakshalih",
+      "qsalisra24",
+      "nasihatislami",
+      "pengingatdiri",
+      "islamitu_indah",
+      "muslimahindonesia",
+      "haditsshahih",
+      "dakwahislam"
+    ],
+    "shortTitle": "Belum Sempat Berbakti ke Orang Tua yang Sudah Wafat? Doa Ini Masih Sampai",
+    "voice": "male"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "Syariat aman: teks Arab dan makna QS. Al-Isra: 24 benar; klaim Tafsir Ibnu Katsir ('في كبرهما وعند وفاتهما', saat orang tua sudah tua dan saat mereka wafat) sesuai; HR. Muslim no. 1631 dari Abu Hurairah shahih dan teks Arabnya sesuai. Narasi tidak berisi huruf Arab atau transliterasi, visual aman, tidak ada 'Dia' sebagai pengganti 'Allah'.",
+      "Hook (opsional): 'orang tua' di kalimat pertama belum jelas soal kehilangan, bisa disangka untuk orang tua yang masih hidup. Saran: 'Nyesel belum sempat berbakti, padahal beliau sudah tiada? Ternyata belum telat.'",
+      "Beat hadits dan slide 5 (opsional): kata 'anak shalih' bisa membuat penonton yang menyesal berpikir 'aku bukan anak shalih'. Tambahkan di beat 'Ubah belum sempat menjadi masih bisa' kalimat lembut seperti 'Doamu malam ini adalah bagian dari keshalihan itu.'",
+      "Beat hadits diberi kind 'verse'. Kalau sistem membedakan ayat dan hadits, sesuaikan labelnya agar tidak terbaca sebagai ayat Al-Qur'an.",
+      "Caption paragraf 3: kalimat \"'belum sempat' itu masih bisa diubah menjadi 'masih bisa'\" janggal. Ganti dengan \"Jadi, 'belum sempat' itu bisa kamu ubah menjadi 'masih bisa'.\"",
+      "Voice (opsional): suara male boleh dipakai, tapi untuk tema duka dan penonton yang kebanyakan muslimah, suara female yang lembut mungkin terasa lebih hangat."
+    ]
+  },
+  "captions": {
+    "instagram": {
+      "caption": "Ada sesak yang datang tiap kali ingat: belum sempat bahagiain ayah atau ibu.\n\nKalau kamu sedang mencari doa untuk orang tua yang sudah meninggal, mungkin karena penyesalan itu belum juga reda. Belum sempat minta maaf. Belum sempat bilang sayang. Sesak itu wajar, karena itu tanda cintamu masih hidup.\n\nAllah sendiri yang mengajarkan doanya: \"Ya Rabb, sayangilah keduanya, sebagaimana mereka mendidikku waktu kecil\" (QS. Al-Isra: 24). Dalam Tafsir Ibnu Katsir dijelaskan, doa ini dipanjatkan saat orang tua sudah tua, dan juga saat mereka telah wafat. Rasulullah ﷺ juga mengabarkan, doa anak shalih termasuk amal yang tidak terputus (HR. Muslim no. 1631).\n\nLangkah kecil hari ini: setelah shalat, baca doa itu pelan-pelan, lalu sebut nama ayah atau ibumu.\n\nNama siapa yang akan kamu sebut dalam doamu hari ini? 🤍",
+      "hashtags": [
+        "doauntukorangtua",
+        "kehilanganorangtua",
+        "birrulwalidain",
+        "renunganislam",
+        "muslimah"
+      ]
+    },
+    "tiktok": {
+      "caption": "Doa untuk orang tua yang sudah meninggal ternyata Allah ajarkan langsung di QS. Al-Isra: 24. Belum sempat berbakti bukan berarti sudah telat, doamu masih bisa jadi hadiah untuk mereka. Kamu sedang paling rindu ayah atau ibu?",
+      "hashtags": [
+        "doauntukorangtua",
+        "kehilanganorangtua",
+        "birrulwalidain",
+        "pengingatdiri"
+      ]
+    },
+    "youtube": {
+      "caption": "Menyesal belum sempat berbakti kepada orang tua? Allah mengajarkan doa untuk orang tua yang sudah meninggal dalam QS. Al-Isra: 24, dan Rasulullah ﷺ mengabarkan bahwa doa anak shalih termasuk amal yang tidak terputus. Ubah \"belum sempat\" menjadi \"masih bisa\", mulai dari doa setelah shalat hari ini.\n\nSumber: QS. Al-Isra: 24; Tafsir Ibnu Katsir, QS. Al-Isra: 23–24; HR. Muslim no. 1631, dari Abu Hurairah",
+      "hashtags": [
+        "doauntukorangtua",
+        "kehilanganorangtua",
+        "birrulwalidain"
+      ],
+      "title": "Doa untuk Orang Tua yang Sudah Meninggal (QS. Al-Isra: 24)"
+    },
+    "facebook": {
+      "caption": "Banyak dari kita yang menyimpan penyesalan setelah orang tua berpulang. Belum sempat membahagiakan, belum sempat minta maaf, belum sempat bilang sayang. Kalau kamu juga sedang mencari doa untuk orang tua yang sudah meninggal, semoga video ini menemanimu.\n\nAllah mengajarkan doa \"Rabbirhamhumā kamā rabbayānī shaghīrā\", sayangilah keduanya sebagaimana mereka mendidikku waktu kecil (QS. Al-Isra: 24). Doa ini dipanjatkan saat mereka sudah tua, dan juga ketika mereka telah wafat (Tafsir Ibnu Katsir, QS. Al-Isra: 23–24). Rasulullah ﷺ pun mengabarkan, doa anak shalih termasuk amal yang terus mengalir untuk orang tuanya (HR. Muslim no. 1631).\n\nJadi baktimu belum selesai. Selepas shalat hari ini, sebut nama ayah atau ibumu dalam doa. Semoga Allah merahmati orang tua kita semua dan mengumpulkan kita kembali di surga-Nya. Aamiin 🤲",
+      "hashtags": [
+        "doauntukorangtua",
+        "kehilanganorangtua",
+        "renunganislam"
+      ]
+    }
+  },
+  "carouselCaptions": {
+    "instagram": {
+      "caption": "Doa untuk orang tua yang sudah meninggal, dan kenapa baktimu sebenarnya belum berakhir. Geser pelan-pelan, slide terakhir untukmu.\n\nPenyesalan setelah kehilangan sering datang di saat sepi: waktu lihat foto lama, waktu mencium aroma masakan yang mirip masakan ibu, waktu ingin bercerita tapi tidak ada lagi yang mendengar. Lewat QS. Al-Isra: 24, Allah menunjukkan bahwa pintu bakti itu masih terbuka. Di slide 7 ada lafaz doanya, supaya bisa kamu baca lagi setiap selesai shalat. 🌿\n\nKalimat \"belum sempat\" apa yang paling sering terulang di kepalamu?",
+      "hashtags": [
+        "doauntukorangtua",
+        "birrulwalidain",
+        "rinduorangtua",
+        "pengingatdiri",
+        "muslimah"
+      ]
+    },
+    "facebook": {
+      "caption": "Ada satu catatan yang ingin saya bagikan untuk kamu yang sudah ditinggal ayah atau ibu. Rasa \"belum sempat\" itu berat sekali. Belum sempat membahagiakan, belum sempat minta maaf, belum sempat bilang sayang. Kalau kamu sedang mencari doa untuk orang tua yang sudah meninggal, slide-slide ini untukmu.\n\nAllah mengajarkan doa untuk keduanya dalam QS. Al-Isra: 24, dan Tafsir Ibnu Katsir menjelaskan doa itu dipanjatkan juga ketika mereka telah wafat. Rasulullah ﷺ mengabarkan, doa anak shalih termasuk amal yang tidak terputus (HR. Muslim no. 1631). Jadi \"belum sempat\" masih bisa menjadi \"masih bisa\".\n\nYa Allah, sayangilah ayah dan ibu kami sebagaimana mereka mendidik kami waktu kecil. Aamiin 🤍",
+      "hashtags": [
+        "doauntukorangtua",
+        "birrulwalidain",
+        "kehilanganorangtua"
+      ]
+    },
+    "tiktok": {
+      "caption": "Geser sampai slide 7, ada doa pendek dari QS. Al-Isra: 24 yang bisa kamu baca setelah shalat hari ini. Kamu sedang rindu ayah, ibu, atau keduanya?",
+      "hashtags": [
+        "doauntukorangtua",
+        "rinduorangtua",
+        "birrulwalidain",
+        "renunganislam"
+      ],
+      "title": "Doa untuk orang tua yang sudah meninggal"
+    },
+    "threads": {
+      "caption": "Yang paling berat dari kehilangan orang tua ternyata bukan cuma rindunya, tapi daftar \"belum sempat\" yang terus terulang. Dari QS. Al-Isra: 24 aku belajar, doa untuk orang tua yang sudah meninggal adalah bakti yang masih bisa kita lanjutkan. Kalau boleh tahu, apa yang paling kamu sesali belum sempat kamu lakukan untuk mereka?",
+      "hashtags": [
+        "doauntukorangtua"
+      ]
+    },
+    "youtube": {
+      "caption": "Assalamu'alaikum, teman-teman 🤍 Postingan kali ini untuk kamu yang sedang mencari doa untuk orang tua yang sudah meninggal dan masih menyimpan rasa \"belum sempat berbakti\". Di slide ini ada doa yang Allah ajarkan dalam QS. Al-Isra: 24, penjelasannya dari Tafsir Ibnu Katsir, dan kabar dari Rasulullah ﷺ bahwa doa anak shalih tidak terputus pahalanya (HR. Muslim no. 1631). Tulis aamiin di kolom komentar kalau kamu juga sedang belajar mendoakan ayah dan ibu setiap selesai shalat.",
+      "hashtags": [
+        "doauntukorangtua",
+        "birrulwalidain",
+        "kehilanganorangtua"
+      ]
+    }
+  },
+  "audio": [
+    "suara-1-mxvlbjl9.wav",
+    "suara-2-mxvlbvxu.wav",
+    "suara-3-mxvlc0pj.wav",
+    "suara-4-mxvlc6gx.wav",
+    "suara-5-mxvld834.wav",
+    "suara-6-mxvldd85.wav",
+    "suara-7-mxvldh3j.wav",
+    "suara-8-mxvldl5s.wav"
+  ],
+  "audioSeconds": [
+    6.44,
+    15.48,
+    11.08,
+    12.84,
+    12,
+    11.84,
+    8.64,
+    7.08
+  ],
+  "voiceModel": "gemini-3.1-flash-tts-preview",
+  "animationKey": "f39e913b",
+  "files": {
+    "reel": "reel.mp4",
+    "slides": [
+      "slide-01.jpg",
+      "slide-02.jpg",
+      "slide-03.jpg",
+      "slide-04.jpg",
+      "slide-05.jpg",
+      "slide-06.jpg",
+      "slide-07.jpg",
+      "slide-08.jpg"
+    ],
+    "carouselZip": "carousel.zip"
+  },
+  "scheduledFor": "2026-12-22T10:30",
+  "posted": {
+    "youtube": {
+      "at": "2026-12-20T10:04:09.940Z",
+      "url": "https://www.youtube.com/shorts/29ZxvrQyjaE"
+    }
+  },
+  "drive": {
+    "folderId": "11wL8xSGdT8oYuRC7PdmPfqR-lWVHUEbg",
+    "url": "https://drive.google.com/drive/folders/11wL8xSGdT8oYuRC7PdmPfqR-lWVHUEbg",
+    "uploadedAt": "2026-12-20T10:54:58.615Z",
+    "files": {
+      "reel.mp4": "1bfV3Ne8TXz1oNXjZYLrPqPim8RZBBPHd",
+      "slide-01.jpg": "15t2RFO2J2eCoirdvrpIYqF2fbCr3ea4_",
+      "slide-02.jpg": "1rLDHgPCcs8VgXtTGn-Zxjlm34Cii9OsS",
+      "slide-03.jpg": "1YQdmkgpXAGuX-sHkbJ8zP7I0ytsmHKDw",
+      "slide-04.jpg": "1bWwXhSwS1LFXeWQlRL4jK7KlRU1hg3D8",
+      "slide-05.jpg": "1uCrBXYg-rdbzLDz1RoYFVFhrbhNa0VA0",
+      "slide-06.jpg": "1mAt74ZgsDhbieA2ner3xOsh3MG5s7fFj",
+      "slide-07.jpg": "1Kzmlh0Y1w_eqHQ1saxReR_5Hs3AzIVOX",
+      "slide-08.jpg": "16gy9UDoj_x5zWyUftT1MdaG0DVdAnjwK",
+      "caption.txt": "1qfNpFbvUTPj2If2Jvy0qFIxHcoVl5pwC"
+    }
+  },
+  "calendar": {
+    "events": {
+      "reel": "ep5qvehao8h2j96dfs22g5u9dc",
+      "reel-tiktok": "tqomi1ut94iv5tcc265u7bkits",
+      "carousel": "05q12uevmj0lqho306ro0b6gos"
+    },
+    "syncedAt": "2026-12-21T12:45:40.181Z"
+  },
+  "postingPlan": "noon",
+  "reelSlot": {
+    "date": "2026-12-22",
+    "plan": "evening"
+  },
+  "carouselAt": "2026-12-25T12:00"
+}

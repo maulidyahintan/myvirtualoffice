@@ -1,7 +1,7 @@
 {
   "id": "kenapa-ya-shaf-shalat-harus-lurus-dan-ra-8d2f",
   "created": "2026-11-19T04:16:48.224Z",
-  "modified": "2026-12-16T04:47:05.174Z",
+  "modified": "2026-12-20T08:11:20.933Z",
   "status": "scheduled",
   "idea": {
     "title": "Kenapa Ya Shaf Shalat Harus Lurus dan Rapat?",
@@ -531,7 +531,7 @@
     "pageId": "1383005048238430"
   },
   "retention": {
-    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "measuredAt": "2026-12-20T07:09:33.710Z",
     "videoId": "3JcuXfZPUpg",
     "videoSeconds": 61,
     "scenes": [
@@ -540,31 +540,31 @@
         "start": 1.5,
         "end": 15.766666666666667,
         "audienceStart": 1,
-        "audienceEnd": 0.1,
-        "leftShare": 0.9
+        "audienceEnd": 0.0909,
+        "leftShare": 0.9091
       },
       {
         "scene": 2,
         "start": 15.766666666666667,
         "end": 29.06666666666667,
-        "audienceStart": 0.1,
-        "audienceEnd": 0.1,
+        "audienceStart": 0.0909,
+        "audienceEnd": 0.0909,
         "leftShare": 0
       },
       {
         "scene": 3,
         "start": 29.066666666666666,
         "end": 48.9,
-        "audienceStart": 0.1,
-        "audienceEnd": 0.1,
+        "audienceStart": 0.0909,
+        "audienceEnd": 0.0909,
         "leftShare": 0
       },
       {
         "scene": 4,
         "start": 48.9,
         "end": 58.56666666666666,
-        "audienceStart": 0.1,
-        "audienceEnd": 0.1,
+        "audienceStart": 0.0909,
+        "audienceEnd": 0.0909,
         "leftShare": 0
       }
     ]

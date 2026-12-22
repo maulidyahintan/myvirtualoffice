@@ -1,7 +1,7 @@
 {
   "id": "doa-saat-gugup-untuk-anak-doa-nabi-musa--5168",
   "created": "2026-12-09T03:33:54.003Z",
-  "modified": "2026-12-16T04:46:26.506Z",
+  "modified": "2026-12-20T08:11:55.725Z",
   "status": "scheduled",
   "idea": {
     "title": "Doa Saat Gugup untuk Anak – Doa Nabi Musa QS. Thaha 25-28",
@@ -341,7 +341,7 @@
     "pageId": "1383005048238430"
   },
   "retention": {
-    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "measuredAt": "2026-12-20T07:09:33.710Z",
     "videoId": "M_nhQU2OwSQ",
     "videoSeconds": 62,
     "scenes": [
@@ -349,17 +349,17 @@
         "scene": 1,
         "start": 0,
         "end": 18.066666666666666,
-        "audienceStart": 0.9412,
-        "audienceEnd": 0.29410000000000003,
-        "leftShare": 0.6875265618359541
+        "audienceStart": 1,
+        "audienceEnd": 0.6667000000000001,
+        "leftShare": 0.33329999999999993
       },
       {
         "scene": 2,
         "start": 18.066666666666666,
         "end": 59.43333333333334,
-        "audienceStart": 0.29410000000000003,
-        "audienceEnd": 0.0588,
-        "leftShare": 0.8000680040802448
+        "audienceStart": 0.6667000000000001,
+        "audienceEnd": 0.0222,
+        "leftShare": 0.9667016649167541
       }
     ]
   }

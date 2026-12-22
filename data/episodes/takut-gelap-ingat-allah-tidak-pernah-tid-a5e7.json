@@ -1,7 +1,7 @@
 {
   "id": "takut-gelap-ingat-allah-tidak-pernah-tid-a5e7",
   "created": "2026-10-30T12:11:05.804Z",
-  "modified": "2026-12-16T04:48:08.863Z",
+  "modified": "2026-12-20T07:10:38.773Z",
   "status": "scheduled",
   "statusNote": "Terjadwal tayang 2026-10-31T05:00:00.000Z",
   "idea": {
@@ -244,7 +244,7 @@
     }
   ],
   "retention": {
-    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "measuredAt": "2026-12-20T07:09:33.710Z",
     "videoId": "43QIbkC4TFs",
     "videoSeconds": 50,
     "scenes": [
@@ -252,25 +252,25 @@
         "scene": 1,
         "start": 1.5,
         "end": 12.433333333333334,
-        "audienceStart": 1.3762,
-        "audienceEnd": 0.9629399999999999,
-        "leftShare": 0.30029065542799027
+        "audienceStart": 1.3736000000000002,
+        "audienceEnd": 0.9590399999999999,
+        "leftShare": 0.30180547466511376
       },
       {
         "scene": 2,
         "start": 12.433333333333334,
         "end": 23.9,
-        "audienceStart": 0.9629399999999999,
-        "audienceEnd": 0.79132,
-        "leftShare": 0.17822501921199652
+        "audienceStart": 0.9590399999999999,
+        "audienceEnd": 0.78812,
+        "leftShare": 0.17821988655321974
       },
       {
         "scene": 3,
         "start": 23.9,
         "end": 47.33333333333333,
-        "audienceStart": 0.79132,
-        "audienceEnd": 0.5313333333333333,
-        "leftShare": 0.32854808000134794
+        "audienceStart": 0.78812,
+        "audienceEnd": 0.5284,
+        "leftShare": 0.32954372430594336
       }
     ]
   }

@@ -1,6 +1,22 @@
 import React from 'react';
 import type { ArmPose } from './motion';
 
+/** The thick folded band of a rolled-up sleeve (rig px): its height and how far it bulges past the arm. */
+const CUFF_HEIGHT_PX = 10;
+const CUFF_BULGE_PX = 6;
+const CUFF_OUTLINE_PX = 2.5;
+
+/** Folds of a rolled-up sleeve, a soft band around the upper arm at the sleeve's end. */
+const RolledCuff: React.FC<{ y: number; halfWidth: number; color: string; outline: string }> = ({ y, halfWidth, color, outline }) => {
+  const half = halfWidth + CUFF_BULGE_PX;
+  return (
+    <g>
+      <rect x={-half} y={y - CUFF_HEIGHT_PX / 2} width={half * 2} height={CUFF_HEIGHT_PX} rx={CUFF_HEIGHT_PX / 2} fill={color} stroke={outline} strokeWidth={CUFF_OUTLINE_PX} />
+      <path d={`M${-half + 3} ${y} Q0 ${y + 2} ${half - 3} ${y}`} stroke={outline} strokeWidth={CUFF_OUTLINE_PX / 2} fill="none" strokeLinecap="round" />
+    </g>
+  );
+};
+
 /**
  * Arm dua ruas (lengan atas + lengan bawah) dengan tangan.
  * Digambar menggantung ke bawah dari titik bahu (x, y). Arm kanan layar
@@ -18,8 +34,8 @@ export const Arm: React.FC<{
   warnaBawah: string;
   warnaTangan: string;
   garis: string;
-  /** lengan baju pendek yang menutup sebagian lengan atas */
-  lenganBaju?: { panjang: number; warna: string; garis: string };
+  /** lengan baju pendek yang menutup sebagian lengan atas; `gulungan` = warna lipatan kalau lengan baju digulung */
+  lenganBaju?: { panjang: number; warna: string; garis: string; gulungan?: string };
   /** manset di ujung lengan bawah */
   manset?: string;
   /** benda di genggaman (digambar tegak, tidak ikut berputar bersama lengan) */
@@ -51,6 +67,7 @@ export const Arm: React.FC<{
           strokeLinejoin="round"
         />
       ) : null}
+      {lenganBaju?.gulungan ? <RolledCuff y={lenganBaju.panjang} halfWidth={t2} color={lenganBaju.gulungan} outline={lenganBaju.garis} /> : null}
     </g>
   );
 };

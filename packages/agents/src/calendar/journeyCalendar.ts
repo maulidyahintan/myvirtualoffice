@@ -2,7 +2,7 @@
 // day plan, with the captions and Drive links, and a reminder right at that time. A second sync updates the same
 // events, adds new ones and removes those no longer needed (a platform ticked as posted).
 import type { calendar_v3 } from 'googleapis';
-import { calendarGuests, getJourneyPost, journeyCalendarEvents, loadConfig, updateJourneyPost, type JourneyCalendarEvent } from '@kantor/shared';
+import { calendarGuests, eventColorId, getJourneyPost, journeyCalendarEvents, loadConfig, updateJourneyPost, type JourneyCalendarEvent } from '@kantor/shared';
 import { calendarClient } from '../drive/client.ts';
 
 /** Calendar asked to do the work, so tests can hand in a fake one. */
@@ -26,6 +26,8 @@ export function eventBody(event: JourneyCalendarEvent, timeZone: string, guests:
     // a done post is only a record: nothing to be reminded of
     reminders: { useDefault: false, overrides: event.isDone ? [] : [{ method: 'popup', minutes: REMINDER_MINUTES }] },
     attendees: guests.map((email) => ({ email })),
+    // null clears a colour set before (a carousel once to post, now done)
+    colorId: eventColorId(event) ?? null,
   };
 }
 

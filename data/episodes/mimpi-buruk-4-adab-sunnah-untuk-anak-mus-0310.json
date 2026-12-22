@@ -1,7 +1,7 @@
 {
   "id": "mimpi-buruk-4-adab-sunnah-untuk-anak-mus-0310",
   "created": "2026-12-08T08:14:57.327Z",
-  "modified": "2026-12-08T08:19:09.634Z",
+  "modified": "2026-12-20T08:12:16.042Z",
   "status": "scheduled",
   "idea": {
     "title": "Mimpi Buruk? 4 Adab Sunnah untuk Anak Muslim | Mamas",
@@ -372,5 +372,36 @@
     "kind": "reel",
     "publishTime": "2026-12-09T11:30:00.000Z",
     "pageId": "1383005048238430"
+  },
+  "retention": {
+    "measuredAt": "2026-12-20T07:09:33.710Z",
+    "videoId": "j7ESdKzAgD8",
+    "videoSeconds": 66,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 0,
+        "end": 28.4,
+        "audienceStart": 1,
+        "audienceEnd": 0.2,
+        "leftShare": 0.8
+      },
+      {
+        "scene": 2,
+        "start": 28.4,
+        "end": 35.766666666666666,
+        "audienceStart": 0.2,
+        "audienceEnd": 0.2,
+        "leftShare": 0
+      },
+      {
+        "scene": 3,
+        "start": 35.766666666666666,
+        "end": 63.666666666666664,
+        "audienceStart": 0.2,
+        "audienceEnd": 0.2,
+        "leftShare": 0
+      }
+    ]
   }
 }

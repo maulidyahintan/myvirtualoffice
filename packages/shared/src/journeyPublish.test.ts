@@ -26,6 +26,10 @@ describe('journeyYoutubeSnippet', () => {
       tags: ['renungan', 'Tawakal'],
     });
   });
+
+  it('drops the #Shorts tag from a long video title', () => {
+    expect(journeyYoutubeSnippet(script, undefined, 'long').title).toBe('Saat kamu lelah');
+  });
 });
 
 describe('withPlatformPosted', () => {
@@ -41,6 +45,10 @@ describe('withPlatformPosted', () => {
     const carousels = { instagram: { at: 'a' }, facebook: { at: 'a' }, tiktok: { at: 'a' }, threads: { at: 'a' }, youtube: { at: 'a' } };
     expect(withPlatformPosted(previous, 'youtube', 'b', 'https://youtu.be/r').status).toBe('ready');
     expect(withPlatformPosted(previous, 'youtube', 'b', 'https://youtu.be/r', carousels).status).toBe('posted');
+  });
+
+  it('is posted once a long video is on YouTube, the only place it goes', () => {
+    expect(withPlatformPosted(undefined, 'youtube', 'b', 'https://youtu.be/l', undefined, 'long').status).toBe('posted');
   });
 });
 

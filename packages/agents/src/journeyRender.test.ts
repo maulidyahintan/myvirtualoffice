@@ -3,7 +3,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { FPS, JOURNEY_BREATH_SECONDS, type JourneyPost } from '@kantor/shared';
-import { illustrationUrls, placedVoices, slideFile, voiceMixArgs } from './journeyRender.ts';
+import { illustrationUrls, placedVoices, renderJourneyCarousel, slideFile, voiceMixArgs } from './journeyRender.ts';
 
 const post = (audio: (string | null)[], seconds: (number | null)[]): JourneyPost => ({
   id: 'journey-r',
@@ -69,5 +69,11 @@ describe('illustrationUrls', () => {
 
   it('is empty for a post without pictures', () => {
     expect(illustrationUrls(post(['x'], [1]), '/nowhere')).toEqual([]);
+  });
+});
+
+describe('renderJourneyCarousel', () => {
+  it('refuses a post without a script before drawing anything', async () => {
+    await expect(renderJourneyCarousel('journey-tidak-ada-zzzz')).rejects.toThrow('belum punya naskah');
   });
 });

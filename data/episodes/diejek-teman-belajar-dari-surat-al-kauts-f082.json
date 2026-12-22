@@ -1,7 +1,7 @@
 {
   "id": "diejek-teman-belajar-dari-surat-al-kauts-f082",
   "created": "2026-12-03T10:52:05.272Z",
-  "modified": "2026-12-16T04:46:43.983Z",
+  "modified": "2026-12-20T08:11:41.470Z",
   "status": "scheduled",
   "idea": {
     "title": "Diejek Teman? Belajar dari Surat Al-Kautsar | Cerita Anak Muslim",
@@ -312,7 +312,7 @@
     "pageId": "1383005048238430"
   },
   "retention": {
-    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "measuredAt": "2026-12-20T07:09:33.710Z",
     "videoId": "NU-6egCPVnU",
     "videoSeconds": 68,
     "scenes": [
@@ -321,15 +321,15 @@
         "start": 1.5,
         "end": 50.2,
         "audienceStart": 1,
-        "audienceEnd": 0.1,
-        "leftShare": 0.9
+        "audienceEnd": 0.0909,
+        "leftShare": 0.9091
       },
       {
         "scene": 2,
         "start": 50.2,
         "end": 65.4,
-        "audienceStart": 0.1,
-        "audienceEnd": 0.1,
+        "audienceStart": 0.0909,
+        "audienceEnd": 0.0909,
         "leftShare": 0
       }
     ]

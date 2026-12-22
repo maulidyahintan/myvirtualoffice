@@ -1,7 +1,7 @@
 {
   "id": "hafalan-surat-an-nasr-ec61",
   "created": "2026-11-09T14:16:03.812Z",
-  "modified": "2026-12-16T04:47:48.683Z",
+  "modified": "2026-12-20T08:10:57.979Z",
   "status": "scheduled",
   "idea": {
     "title": "Hafalan Surat An-Nasr",
@@ -365,7 +365,7 @@
     }
   },
   "retention": {
-    "measuredAt": "2026-12-16T04:46:13.829Z",
+    "measuredAt": "2026-12-20T07:09:33.710Z",
     "videoId": "6EJ-Mk3U7Js",
     "videoSeconds": 66,
     "scenes": [
@@ -373,33 +373,33 @@
         "scene": 1,
         "start": 10,
         "end": 19,
-        "audienceStart": 0.6696060606060605,
-        "audienceEnd": 0.5491393939393939,
-        "leftShare": 0.17990677467529526
+        "audienceStart": 0.669290909090909,
+        "audienceEnd": 0.5484393939393939,
+        "leftShare": 0.18056649733322472
       },
       {
         "scene": 2,
         "start": 19,
         "end": 27,
-        "audienceStart": 0.5491393939393939,
-        "audienceEnd": 0.4199454545454545,
-        "leftShare": 0.23526620165989764
+        "audienceStart": 0.5484393939393939,
+        "audienceEnd": 0.41963636363636364,
+        "leftShare": 0.23485371715888048
       },
       {
         "scene": 3,
         "start": 27,
         "end": 39,
-        "audienceStart": 0.4199454545454545,
-        "audienceEnd": 0.30799999999999994,
-        "leftShare": 0.26657141620123836
+        "audienceStart": 0.41963636363636364,
+        "audienceEnd": 0.3079,
+        "leftShare": 0.26626949740034667
       },
       {
         "scene": 4,
         "start": 39,
         "end": 57.3,
-        "audienceStart": 0.30799999999999994,
-        "audienceEnd": 0.1925909090909091,
-        "leftShare": 0.3747048406139314
+        "audienceStart": 0.3079,
+        "audienceEnd": 0.19269090909090908,
+        "leftShare": 0.3741769759957484
       }
     ]
   }
