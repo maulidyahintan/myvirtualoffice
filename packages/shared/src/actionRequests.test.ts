@@ -1,5 +1,9 @@
 import { describe, expect, it } from 'vitest';
 import {
+  actionsToBuild,
+  countActionSteps,
+  episodeActionNeeds,
+  episodesWithActionRequests,
   actionRequestGroup,
   actionSlug,
   groupActionRequests,
@@ -98,5 +102,54 @@ describe('groupActionRequests', () => {
     expect(groups.done.map((r) => r.name)).toEqual(['b', 'd']);
     expect(groups.todo).toEqual([]);
     expect(groups.missed).toEqual([]);
+  });
+});
+
+describe('episodeActionNeeds', () => {
+  const request = (name: string, status: ActionRequest['status'], scenes: [string, number][], created = NOW): ActionRequest => ({
+    name,
+    description: `gerakan ${name}`,
+    characters: ['mamas'],
+    scenes: scenes.map(([episodeId, scene]) => ({ episodeId, scene })),
+    status,
+    created,
+    updated: created,
+  });
+  const requests = [
+    request('tearing-book', 'requested', [['ep-a', 3], ['ep-b', 1]]),
+    request('waving-flag', 'ready', [['ep-a', 5]]),
+    request('jumping-rope', 'approved', [['ep-a', 2], ['ep-a', 7]]),
+    request('hugging-tree', 'approved', [['ep-a', 4]]),
+    request('spinning', 'rejected', [['ep-a', 1]]),
+    request('crawling', 'failed', [['ep-a', 6]]),
+  ];
+  /** Scene 4 uses hugging-tree, scene 2 uses jumping-rope; nothing else is in place yet. */
+  const usesAction = (scene: number, action: string) => (scene === 4 && action === 'hugging-tree') || (scene === 2 && action === 'jumping-rope');
+
+  it("lists the episode's actions with the step each is at, leaving out turned-down ones", () => {
+    const needs = episodeActionNeeds(requests, 'ep-a', usesAction);
+    expect(needs.map((n) => [n.request.name, n.step, n.scenes, n.unusedScenes])).toEqual([
+      ['tearing-book', 'build', [3], [3]],
+      ['waving-flag', 'review', [5], [5]],
+      ['jumping-rope', 'apply', [2, 7], [7]],
+      ['hugging-tree', 'done', [4], []],
+      ['crawling', 'build', [6], [6]],
+    ]);
+  });
+
+  it('counts the actions at each step', () => {
+    expect(countActionSteps(episodeActionNeeds(requests, 'ep-a', usesAction))).toEqual({ build: 2, review: 1, apply: 1, done: 1 });
+    expect(countActionSteps(episodeActionNeeds(requests, 'ep-none', usesAction))).toEqual({ build: 0, review: 0, apply: 0, done: 0 });
+  });
+
+  it('names the actions the builder can start on for an episode', () => {
+    expect(actionsToBuild(requests, 'ep-a')).toEqual(['tearing-book', 'crawling']);
+    expect(actionsToBuild(requests, 'ep-b')).toEqual(['tearing-book']);
+  });
+
+  it('lists the episodes in the order they first asked', () => {
+    const later = request('later', 'requested', [['ep-c', 1]], '2026-11-20T00:00:00.000Z');
+    const earlier = request('earlier', 'requested', [['ep-b', 2], ['ep-a', 1]], '2026-11-01T00:00:00.000Z');
+    expect(episodesWithActionRequests([later, earlier])).toEqual(['ep-b', 'ep-a', 'ep-c']);
   });
 });

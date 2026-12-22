@@ -121,6 +121,75 @@ export function groupActionRequests<T extends Pick<ActionRequest, 'status' | 'sc
   return groups;
 }
 
+/** What an episode still needs done for one new action it asked for, in the order the owner does them. */
+export const EPISODE_ACTION_STEPS = ['build', 'review', 'apply', 'done'] as const;
+export type EpisodeActionStep = (typeof EPISODE_ACTION_STEPS)[number];
+
+export const EPISODE_ACTION_STEP_LABEL: Record<EpisodeActionStep, string> = {
+  build: 'Belum dibuat',
+  review: 'Siap ditinjau',
+  apply: 'Belum dipasang di adegan',
+  done: 'Sudah dipakai',
+};
+
+/** One new action an episode asked for: the request, the episode's scenes needing it, and the step it is at. */
+export interface EpisodeActionNeed {
+  request: ActionRequest;
+  /** 1-based scenes of this episode that asked for it. */
+  scenes: number[];
+  /** Of those, the scenes not using it yet (only meaningful once it is approved). */
+  unusedScenes: number[];
+  step: EpisodeActionStep;
+}
+
+/** The step a request is at for an episode, from its status and whether its scenes use it yet. */
+function needStep(status: ActionRequestStatus, unusedScenes: readonly number[]): EpisodeActionStep {
+  if (status === 'ready') return 'review';
+  if (status === 'approved') return unusedScenes.length ? 'apply' : 'done';
+  return 'build';
+}
+
+/**
+ * The new actions an episode asked for (turned-down ones left out), so the owner sees before rendering which are
+ * still missing. `usesAction` tells whether a scene (1-based) of the episode already uses an action.
+ */
+export function episodeActionNeeds(
+  requests: readonly ActionRequest[],
+  episodeId: string,
+  usesAction: (scene: number, action: string) => boolean,
+): EpisodeActionNeed[] {
+  return requests.flatMap((request) => {
+    if (request.status === 'rejected') return [];
+    const scenes = [...new Set(request.scenes.filter((ref) => ref.episodeId === episodeId).map((ref) => ref.scene))].sort((a, b) => a - b);
+    if (!scenes.length) return [];
+    const unusedScenes = scenes.filter((scene) => !usesAction(scene, request.name));
+    return [{ request, scenes, unusedScenes, step: needStep(request.status, unusedScenes) }];
+  });
+}
+
+/** How many of an episode's new actions are at each step. */
+export function countActionSteps(needs: readonly Pick<EpisodeActionNeed, 'step'>[]): Record<EpisodeActionStep, number> {
+  const counts: Record<EpisodeActionStep, number> = { build: 0, review: 0, apply: 0, done: 0 };
+  for (const need of needs) counts[need.step]++;
+  return counts;
+}
+
+/** The episodes that asked for new actions, in the order they first asked. */
+export function episodesWithActionRequests(requests: readonly Pick<ActionRequest, 'scenes' | 'created'>[]): string[] {
+  const refs = [...requests].sort((a, b) => a.created.localeCompare(b.created)).flatMap((r) => r.scenes.map((ref) => ref.episodeId));
+  return [...new Set(refs)];
+}
+
+/** The busy marker of an episode's "build them all" queue. */
+export const episodeActionQueueMarker = (episodeId: string) => `aksi-episode-${episodeId}`;
+
+/** The requests of an episode the builder can start on: asked for or failed, and not already being built. */
+export function actionsToBuild(requests: readonly ActionRequest[], episodeId: string): string[] {
+  return requests
+    .filter((r) => (r.status === 'requested' || r.status === 'failed') && r.scenes.some((ref) => ref.episodeId === episodeId))
+    .map((r) => r.name);
+}
+
 // ---- store: data/action-requests/<name>.json
 
 const dir = () => {

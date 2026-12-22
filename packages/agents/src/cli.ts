@@ -5,6 +5,7 @@
 //   npm run kantor -- sutradara <id>
 //   npm run kantor -- render <id>
 //   npm run kantor -- suara-ai <id> [adegan]  (isi adegan yang belum direkam dengan suara AI gratis)
+//   npm run kantor -- aksi-baru-episode <id> [aksi…]  (buat satu per satu semua aksi baru yang diminta episode ini)
 //   npm run kantor -- revisi-adegan <id> <adegan> "arahan"  (perbaiki satu adegan + render pratinjaunya)
 //   npm run kantor -- ilustrasi <id> [adegan]  (gambar AI gratis untuk adegan penting; nomor adegan = gambar ulang)
 //   npm run kantor -- upload <id> [2026-11-01T16:30:00+07:00]
@@ -70,6 +71,7 @@ import {
   repostToFacebook,
 } from './workflow.ts';
 import { approveActionRequest, buildActionRequest, rejectActionRequest } from './actionBuilder.ts';
+import { buildEpisodeActions } from './actionQueue.ts';
 
 import { collectMetrics, collectMetricsIfDue } from './metrics.ts';
 import { updateSceneRetention } from './youtube/retention.ts';
@@ -223,6 +225,11 @@ async function main() {
       return oneAtATime(need(arg1), () => fillAiVoices(arg1, arg2 ? Number(arg2) : undefined));
     case 'aksi-baru':
       return runMarked(`aksi-${need(arg1)}`, () => buildActionRequest(arg1));
+    case 'aksi-baru-episode': {
+      // the dashboard names the actions it queued (they already show as waiting), else every unbuilt one
+      const names = process.argv.slice(4);
+      return buildEpisodeActions(need(arg1), buildActionRequest, names.length ? names : undefined);
+    }
     case 'aksi-setujui':
       return runMarked(`aksi-${need(arg1)}`, () => approveActionRequest(arg1));
     case 'aksi-tolak':

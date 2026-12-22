@@ -51,6 +51,10 @@ import {
   FORMAT_CHOICES,
   FORMAT_CHOICE_LABEL,
   type Episode,
+  countActionSteps,
+  episodeActionNeeds,
+  listActionRequests,
+  sceneUsesAction,
   aiVoiceBlock,
   aiVoiceUsageSummary,
   aiVoiceModelLabel,
@@ -99,6 +103,7 @@ import { ShortsScenePicker, type PickableScene } from '@/components/ShortsSceneP
 import { Badge } from '@/components/Badge';
 import { AskAgentButton } from '@/components/AskAgentButton';
 import { SubmitButton } from '@/components/SubmitButton';
+import { EpisodeActionNeeds, actionStepSummary } from '@/components/EpisodeActionNeeds';
 import { VoiceToneField } from '@/components/VoiceToneField';
 import { CopyButton } from '@/components/CopyButton';
 import { sceneRowKey } from '@/lib/sceneListKey';
@@ -1504,6 +1509,34 @@ function IsiKompilasi({ ep }: { ep: Episode }) {
   );
 }
 
+/**
+ * The new actions this episode asked for, and what each still needs, so none is missed before rendering.
+ * Hidden once the episode aired: its video can no longer change.
+ */
+function AksiBaruEpisode({ ep }: { ep: Episode }) {
+  if (ep.status === 'published') return null;
+  const needs = episodeActionNeeds(listActionRequests(), ep.id, (scene, action) => sceneUsesAction(ep.scenes?.[scene - 1], action));
+  if (!needs.length) return null;
+  const counts = countActionSteps(needs);
+  const open = counts.build + counts.review + counts.apply;
+  return (
+    <details className={`panel ${open ? 'info-draft' : ''}`} open={open > 0}>
+      <summary className="row" style={{ justifyContent: 'space-between', gap: 8, cursor: 'pointer' }}>
+        <b>🧩 Aksi baru untuk episode ini ({needs.length})</b>
+        <span className={`badge ${open ? 'tunggu' : 'selesai'}`}>{actionStepSummary(needs)}</span>
+      </summary>
+      <div className="stack" style={{ gap: 8, marginTop: 8 }}>
+        {open ? (
+          <p className="kecil peringatan" style={{ margin: 0 }}>
+            ⚠️ Render setelah semua aksi “Sudah dipakai”, supaya tidak ada gerakan yang terlewat. Kalau videonya sudah diupload, pakai “Edit ulang” lalu render ulang.
+          </p>
+        ) : null}
+        <EpisodeActionNeeds episodeId={ep.id} needs={needs} />
+      </div>
+    </details>
+  );
+}
+
 export default async function HalamanEpisode({
   params,
   searchParams,
@@ -1582,6 +1615,8 @@ export default async function HalamanEpisode({
           </div>
         </div>
       ) : null}
+
+      <AksiBaruEpisode ep={ep} />
 
       <div className="grid2">
         <div className="stack">

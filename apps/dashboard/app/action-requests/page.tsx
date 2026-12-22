@@ -3,6 +3,10 @@ import {
   ACTION_REQUEST_GROUP_LABEL,
   ACTION_REQUEST_GROUPS,
   ACTION_REQUEST_STATUS_LABEL,
+  STATUS_LABEL,
+  countActionSteps,
+  episodeActionNeeds,
+  episodesWithActionRequests,
   groupActionRequests,
   getEpisode,
   isBusy,
@@ -18,6 +22,8 @@ import { approveAction, buildAction, rejectAction, applyNewAction } from '../act
 import { AutoRefresh } from '@/components/AutoRefresh';
 import { SubmitButton } from '@/components/SubmitButton';
 import { StayInPlaceForm } from '@/components/StayInPlaceForm';
+import { EpisodeActionNeeds, actionStepSummary } from '@/components/EpisodeActionNeeds';
+import { orderEpisodeCards } from '@/lib/actionNeedsView';
 
 export const dynamic = 'force-dynamic';
 
@@ -192,11 +198,59 @@ function BoardColumn({ group, requests, isFolded, toggleHref }: { group: ActionR
   );
 }
 
+/** An episode that still waits to air, or undefined when it aired or was deleted. */
+function waitingEpisode(id: string) {
+  try {
+    const ep = getEpisode(id);
+    return ep.status === 'published' ? undefined : ep;
+  } catch {
+    return undefined; // the episode was deleted after it asked for its actions
+  }
+}
+
+/** One card per episode still waiting to air: the new actions it asked for and what each still needs. */
+function EpisodeView({ requests }: { requests: ActionRequest[] }) {
+  const cards = episodesWithActionRequests(requests).flatMap((id) => {
+    const ep = waitingEpisode(id);
+    if (!ep) return [];
+    const needs = episodeActionNeeds(requests, id, (scene, action) => sceneUsesAction(ep.scenes?.[scene - 1], action));
+    if (!needs.length) return [];
+    const counts = countActionSteps(needs);
+    return [{ id, ep, needs, open: counts.build + counts.review + counts.apply, airTime: ep.youtube?.publishTime ?? ep.selectedSchedule }];
+  });
+  if (!cards.length) return <p className="muted">Tidak ada episode yang menunggu aksi baru.</p>;
+  return (
+    <div className="stack">
+      {orderEpisodeCards(cards).map(({ id, ep, needs, open, airTime }) => (
+        <details key={id} className="panel" open={open > 0}>
+          <summary className="row" style={{ justifyContent: 'space-between', gap: 8, cursor: 'pointer' }}>
+            <span>
+              <b>{ep.script?.title ?? ep.idea.title}</b>{' '}
+              <span className="kecil muted">
+                · {STATUS_LABEL[ep.status]}
+                {airTime ? ` · tayang ${new Date(airTime).toLocaleString('id-ID', { dateStyle: 'medium', timeStyle: 'short' })}` : ''}
+              </span>
+            </span>
+            <span className={`badge ${open ? 'tunggu' : 'selesai'}`}>{actionStepSummary(needs)}</span>
+          </summary>
+          <div className="stack" style={{ gap: 8, marginTop: 8 }}>
+            <Link href={`/episode/${id}`} className="kecil">
+              Buka episode →
+            </Link>
+            <EpisodeActionNeeds episodeId={id} needs={needs} withReview />
+          </div>
+        </details>
+      ))}
+    </div>
+  );
+}
+
 export default async function NewActionsPage({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
   const sp = await searchParams;
   const opened = new Set(String(sp.open ?? '').split(',').filter(Boolean));
   const requests = listActionRequests();
   const running = requests.some((r) => r.status === 'building' || isBusy(`aksi-${r.name}`));
+  const isBoard = sp.tampil === 'papan';
   const groups = groupActionRequests(requests, isEpisodeWaiting);
   const isFolded = (group: ActionRequestGroup) => FOLDED_GROUPS.includes(group) && !opened.has(group);
   const toggleHref = (group: ActionRequestGroup) => {
@@ -204,10 +258,10 @@ export default async function NewActionsPage({ searchParams }: { searchParams: P
     const next = new Set(opened);
     if (next.has(group)) next.delete(group);
     else next.add(group);
-    return next.size ? `/action-requests?open=${[...next].join(',')}` : '/action-requests';
+    return next.size ? `/action-requests?tampil=papan&open=${[...next].join(',')}` : '/action-requests?tampil=papan';
   };
   return (
-    <div className="stack halaman-papan">
+    <div className={`stack ${isBoard ? 'halaman-papan' : ''}`}>
       <div className="row" style={{ justifyContent: 'space-between' }}>
         <div>
           <h1>🧩 Aksi Baru</h1>
@@ -218,11 +272,28 @@ export default async function NewActionsPage({ searchParams }: { searchParams: P
         </div>
         <AutoRefresh aktif={running} detik={8} />
       </div>
-      <div className="board" style={{ gridTemplateColumns: ACTION_REQUEST_GROUPS.map((group) => (isFolded(group) ? '46px' : 'minmax(260px, 1fr)')).join(' ') }}>
-        {ACTION_REQUEST_GROUPS.map((group) => (
-          <BoardColumn key={group} group={group} requests={groups[group]} isFolded={isFolded(group)} toggleHref={toggleHref(group)} />
-        ))}
+      <div className="row" style={{ gap: 6 }}>
+        <Link href="/action-requests" className={`badge${isBoard ? '' : ' aktif'}`}>
+          🎬 Per episode
+        </Link>
+        <Link href="/action-requests?tampil=papan" className={`badge${isBoard ? ' aktif' : ''}`}>
+          🧩 Papan semua aksi
+        </Link>
       </div>
+      {isBoard ? null : (
+        <p className="kecil muted" style={{ margin: 0 }}>
+          Sebelum merender episode, pastikan semua aksinya “Sudah dipakai”: buat yang belum, tinjau klip contohnya, lalu pasang di adegannya.
+        </p>
+      )}
+      {isBoard ? (
+        <div className="board" style={{ gridTemplateColumns: ACTION_REQUEST_GROUPS.map((group) => (isFolded(group) ? '46px' : 'minmax(260px, 1fr)')).join(' ') }}>
+          {ACTION_REQUEST_GROUPS.map((group) => (
+            <BoardColumn key={group} group={group} requests={groups[group]} isFolded={isFolded(group)} toggleHref={toggleHref(group)} />
+          ))}
+        </div>
+      ) : (
+        <EpisodeView requests={requests} />
+      )}
     </div>
   );
 }

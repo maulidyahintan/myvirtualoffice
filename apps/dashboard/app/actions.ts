@@ -14,6 +14,9 @@ import {
   selectionProblem,
   getActionRequest,
   updateActionRequest,
+  actionsToBuild,
+  episodeActionQueueMarker,
+  listActionRequests,
   moveSubtitleLine,
   withEditedScene,
   alignedLineStarts,
@@ -1082,6 +1085,20 @@ export async function moveSubtitle(form: FormData) {
 /** Have the action builder write an action the Director asked for (on its own branch, with a sample clip). */
 export async function buildAction(form: FormData) {
   await startActionJob(form, 'aksi-baru', { status: 'building', note: 'Menyiapkan salinan proyek untuk Pembuat Aksi…' });
+}
+
+/**
+ * Build, one after another, every new action an episode still needs, so none is missed before it is rendered.
+ * Each queued request shows as waiting its turn until the builder gets to it.
+ */
+export async function buildEpisodeActions(form: FormData) {
+  const id = teks(form, 'id');
+  const marker = episodeActionQueueMarker(id);
+  const names = actionsToBuild(listActionRequests(), id).filter((name) => !isBusy(`aksi-${name}`));
+  if (!names.length || isBusy(marker)) return;
+  markStarting(marker);
+  for (const name of names) updateActionRequest(name, { status: 'building', note: 'Menunggu giliran Pembuat Aksi…' });
+  runOfficeCommand(['aksi-baru-episode', id, ...names], marker);
 }
 
 /** Merge a built action into the project after the owner watched its sample. */
