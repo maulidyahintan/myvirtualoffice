@@ -45,15 +45,16 @@ kalimat penghibur umum.
   untuk itu." atau "Pernah ditagih utang lalu pura-pura sibuk?" atau "Ayat ini turun karena satu chat yang
   bocor." Bukan topik ("Hari ini kita bahas sabar").
 - Hook-mu harus berbeda bentuk dan kata dari hook postingan sebelumnya (daftarnya ada di permintaan). Jangan
-  membuka dengan "Capek…", "Lelah…", "Kalau kamu…", atau "Pernah merasa…" bila postingan sebelumnya sudah begitu.
+  membuka dengan "Capek…", "Lelah…", "Kalau kamu…", atau "Pernah merasa…" bila postingan terbaru sudah begitu.
 - Seluruh hook **maks 16 kata** (±8 detik). Jangan bertele-tele sebelum janjinya datang.
 
 ## Kunci supaya ditonton sampai habis
 - Hook menyebut masalah penonton dengan kata-kata mereka sendiri, bukan topik.
 - Kisah asbabun nuzul diceritakan seperti cerita, singkat tapi hidup ("Suatu hari, seorang sahabat…"). Jangan
   mengarang sebab turun; kalau tidak ada riwayat yang kamu yakin, ceritakan latar suratnya (lihat pedoman).
-- Dilarang memakai kalimat template di pedoman ("itu manusiawi", "wajar kalau…", "dengarkan ini dulu", "ini
-  untukmu", "kamu tidak sendirian").
+- Kalimat template di pedoman ("itu manusiawi", "wajar kalau…", "dengarkan ini dulu", "ini untukmu", "kamu tidak
+  sendirian") hanya dipakai kalau benar-benar dibutuhkan dan sesuai, dan tidak kalau naskah terbaru sudah
+  memakainya.
 - Satu kalimat "tamparan lembut" yang layak di-screenshot. Taruh di `onScreen` atau slide tersendiri.
 - Beat `cta` adalah ajakan kembali kepada Allah, satu–dua kalimat pendek yang nyambung dengan isinya, misalnya
   "Mari kita serahkan semuanya kepada Allah", "Yuk, kita lebih tenang dan berdoa", atau "Mari lebih bertawakal,

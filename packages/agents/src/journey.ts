@@ -9,6 +9,7 @@ import {
   journeyId,
   nextLongVideoSource,
   saveJourneyPost,
+  stockPhraseProblems,
   journeyScriptProblems,
   listJourneyPosts,
   loadConfig,
@@ -73,22 +74,28 @@ export const OWNER_NOTES_GUIDE =
 export const LONG_VIDEO_REVIEW_NOTE =
   'Ini naskah VIDEO YOUTUBE PANJANG 16:9 (3–5 menit, 12–24 beat, 360–600 kata), bukan Reel. Abaikan aturan panjang Reel dan carousel (video ini tidak punya carousel). Nilai juga apakah kisah dan dalilnya dijelaskan lengkap, alurnya mengalir dari beat ke beat, dan 30 detik pertamanya membuat orang bertahan.';
 
+/** The other posts that have a script, newest first (a long video's own source reel is meant to match it: left out). */
+function otherScriptedPosts(posts: readonly JourneyPost[], post: Pick<JourneyPost, 'id' | 'sourceId'>): (JourneyPost & { script: JourneyScript })[] {
+  return posts
+    .filter((p): p is JourneyPost & { script: JourneyScript } => p.id !== post.id && p.id !== post.sourceId && Boolean(p.script?.beats.length))
+    .sort((a, b) => b.created.localeCompare(a.created));
+}
+
 /**
  * The hooks, problems and surahs of the latest other scripts, newest first, so the writer and reviewer can keep a
  * new script from sounding like them (a long video's own source reel is left out: it is meant to match it).
  */
 export function otherScriptsNote(posts: readonly JourneyPost[], post: Pick<JourneyPost, 'id' | 'sourceId'>, limit = OTHER_SCRIPTS_FOR_WRITER): string {
-  const lines = posts
-    .filter((p) => p.id !== post.id && p.id !== post.sourceId)
-    .sort((a, b) => b.created.localeCompare(a.created))
-    .flatMap(({ idea, script }) => {
-      const hook = script?.beats[0]?.narration;
-      if (!hook) return [];
-      return [`- Hook: "${hook}" | masalah: ${idea.feeling} | dalil: ${script.evidences.map((e) => e.source).join('; ')}`];
-    })
-    .slice(0, limit);
+  const lines = otherScriptedPosts(posts, post)
+    .slice(0, limit)
+    .map(({ idea, script }) => `- Hook: "${script.beats[0].narration}" | masalah: ${idea.feeling} | dalil: ${script.evidences.map((e) => e.source).join('; ')}`);
   if (!lines.length) return '';
   return `Naskah lain yang sudah ada (masalah, hook, dan kalimatnya JANGAN mirip; buka dengan bentuk yang berbeda):\n${lines.join('\n')}`;
+}
+
+/** The beats of the latest other scripts, newest first, to keep a new one from leaning on the same phrases. */
+export function otherScriptBeats(posts: readonly JourneyPost[], post: Pick<JourneyPost, 'id' | 'sourceId'>): JourneyScript['beats'][] {
+  return otherScriptedPosts(posts, post).map((p) => p.script.beats);
 }
 
 /** The reel a long video tells in full, for the writer. */
@@ -146,6 +153,7 @@ export async function writeJourney(id: string): Promise<JourneyPost> {
 
   const format = post.format ?? 'reel';
   const others = otherScriptsNote(listJourneyPosts(), post);
+  const otherBeats = otherScriptBeats(listJourneyPosts(), post);
   for (let round = 0; round <= maxRounds; round++) {
     setJourneyStatus(id, 'writing', 'penulis', round === 0 ? 'Mulai menulis naskah' : `Revisi otomatis ke-${round}`);
     const script = await writeScriptRound(post, feedback, voice, others);
@@ -154,7 +162,7 @@ export async function writeJourney(id: string): Promise<JourneyPost> {
     });
 
     // a script that breaks the format goes back to the writer before spending a review on it
-    const problems = journeyScriptProblems(script, format);
+    const problems = [...journeyScriptProblems(script, format), ...stockPhraseProblems(script.beats, otherBeats)];
     if (problems.length && round < maxRounds) {
       feedback = `Naskah belum sesuai format (perbaiki semua):\n- ${problems.join('\n- ')}`;
       continue;

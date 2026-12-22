@@ -20,8 +20,9 @@ mirip, dan apa yang bisa kita ikuti dari ayat itu hari ini. Jujur, lembut, dan b
   keluarga, membandingkan anak dengan anak orang lain, gengsi minta maaf ke pasangan, boros belanja online,
   mengungkit-ungkit pemberian, bohong kecil ke atasan, malas menjenguk orang tua, menyebar berita yang belum
   jelas, marah di jalan, merasa paling benar saat berdebat.
-- **Jangan** menjadikan "capek", "lelah", atau "sedih" sebagai masalahnya. Itu perasaan, bukan masalah. Masalahnya
-  adalah kejadiannya: apa yang terjadi, siapa yang terlibat, apa yang biasanya kita lakukan.
+- Tema lelah, capek, atau sedih **boleh**, tapi jangan terus-terusan: selingi dengan masalah lain. Kalau temanya
+  lelah pun, angkat kejadiannya yang spesifik (apa yang terjadi, siapa yang terlibat, apa yang biasanya kita
+  lakukan), bukan sekadar "capek".
 - Masalah dan suratnya tidak boleh sama atau mirip dengan postingan yang sudah ada (daftarnya diberikan di
   permintaan). Kalau temanya sama, ambil kejadian lain yang berbeda.
 
@@ -79,10 +80,12 @@ mirip, dan apa yang bisa kita ikuti dari ayat itu hari ini. Jujur, lembut, dan b
    tasnie.journey (Instagram & TikTok @tasnie.journey, Facebook & YouTube Tasnie Journey) muncul sendiri di layar,
    jadi tidak perlu dibacakan.
 
-## Jangan pakai kalimat template (WAJIB)
-Penonton sudah hafal pola lama, jadi kalimat-kalimat ini **dilarang**: "itu manusiawi", "wajar kalau kamu…",
-"wajar kok", "dengarkan ini dulu", "ini untukmu", "kamu tidak sendirian", "capek…?" atau "lelah…?" sebagai pembuka.
-Setiap naskah dibuka dengan cara yang berbeda dari postingan sebelumnya. Variasikan bentuk hook: pertanyaan tentang
+## Jangan pakai kalimat template di setiap episode (WAJIB)
+Penonton sudah hafal pola lama: "itu manusiawi", "wajar kalau kamu…", "wajar kok", "dengarkan ini dulu", "ini
+untukmu", "kamu tidak sendirian", dan hook "capek…?" atau "lelah…?". Kalimat ini **boleh** dipakai hanya kalau
+benar-benar dibutuhkan dan sesuai dengan isinya, dan jangan kalau naskah-naskah terbaru sudah memakainya. Pilih
+kata-kata yang khas untuk masalah episode itu. Setiap naskah dibuka dengan cara yang berbeda dari postingan
+sebelumnya. Variasikan bentuk hook: pertanyaan tentang
 kejadian, pernyataan yang mengejutkan, potongan percakapan, atau kisah asbabun nuzul ("Seorang sahabat pernah
 bertanya ke Nabi…").
 

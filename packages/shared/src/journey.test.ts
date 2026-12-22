@@ -23,6 +23,7 @@ const {
   journeyId,
   journeyScriptProblems,
   stockPhraseProblems,
+  JOURNEY_STOCK_PHRASE_RECENT_SCRIPTS,
   journeyWaitingForOwner,
   nextJourneyTheme,
   normalizeHashtag,
@@ -202,32 +203,38 @@ describe('hookProblems', () => {
 
 describe('stockPhraseProblems', () => {
   const beat = (kind: 'hook' | 'feeling', narration: string, onScreen = 'Teks layar') => ({ kind, narration, onScreen });
+  const plain = [beat('hook', 'Grup WA keluarga ramai ghibah, kamu ikut ketik?')];
 
-  it('accepts beats written in their own words', () => {
-    expect(stockPhraseProblems([beat('hook', 'Grup WA keluarga ramai ghibah, kamu ikut ketik?'), beat('feeling', 'Awalnya cuma baca, lalu ikut kirim stiker.')])).toEqual([]);
+  it('allows a stock phrase or a tired opening the latest scripts did not lean on', () => {
+    const beats = [beat('hook', 'Capek kerja tapi tak ada yang lihat?'), beat('feeling', 'Itu manusiawi.')];
+    expect(stockPhraseProblems(beats, [plain, plain, plain])).toEqual([]);
   });
 
-  it('flags the stock phrases every earlier script shared, naming the beat', () => {
-    const problems = stockPhraseProblems([beat('hook', 'Doamu belum terkabul? Dengarkan ini dulu.'), beat('feeling', 'Wajar kalau kamu kecewa. Itu manusiawi.')]);
-    expect(problems).toEqual([
-      'Beat 1 memakai kalimat template "dengarkan ini dulu"; tulis dengan kata-kata yang khas untuk masalah ini',
-      'Beat 2 memakai kalimat template "itu manusiawi", "wajar kalau/kok…"; tulis dengan kata-kata yang khas untuk masalah ini',
+  it('flags a stock phrase one of the latest scripts already used, naming the beat', () => {
+    const recent = [plain, [beat('feeling', 'Wajar kalau kamu kecewa. Dengarkan ini dulu.')]];
+    const beats = [beat('hook', 'Doamu belum terkabul? Dengarkan ini dulu.'), beat('feeling', 'Wajar kalau kamu ragu. Itu manusiawi.')];
+    expect(stockPhraseProblems(beats, recent)).toEqual([
+      'Beat 1 memakai "dengarkan ini dulu", yang sudah dipakai naskah terbaru; ganti dengan kata-kata yang khas untuk masalah ini',
+      'Beat 2 memakai "wajar kalau/kok…", yang sudah dipakai naskah terbaru; ganti dengan kata-kata yang khas untuk masalah ini',
     ]);
   });
 
-  it('flags the phrases on screen too', () => {
-    expect(stockPhraseProblems([beat('feeling', 'Banyak yang mengalaminya.', 'Kamu nggak sendirian')])).toHaveLength(1);
+  it('forgets a phrase used only before the latest scripts', () => {
+    const old = [beat('feeling', 'Itu manusiawi.')];
+    const recent = [...Array.from({ length: JOURNEY_STOCK_PHRASE_RECENT_SCRIPTS }, () => plain), old];
+    expect(stockPhraseProblems([beat('feeling', 'Itu manusiawi.')], recent)).toEqual([]);
   });
 
-  it('flags a hook that opens on tiredness, but not tiredness later in the script', () => {
-    expect(stockPhraseProblems([beat('hook', 'Capek berjuang tapi tidak ada yang lihat?')])).toEqual(['Hook jangan dibuka dengan "capek/lelah"; buka dengan masalah atau kejadiannya']);
-    expect(stockPhraseProblems([beat('hook', 'Kerja sampai malam, tak ada yang lihat?'), beat('feeling', 'Lelahmu tercatat di sisi Allah.')])).toEqual([]);
+  it('reads the phrases on screen too', () => {
+    expect(stockPhraseProblems([beat('feeling', 'Banyak yang mengalaminya.', 'Kamu nggak sendirian')], [[beat('feeling', 'kamu tidak sendirian')]])).toHaveLength(1);
   });
 
-  it('sends a stock phrase back to the writer as a format problem', () => {
-    const script = goodScript();
-    script.beats = [{ ...script.beats[0], narration: 'Malu minta hal sama terus? Itu manusiawi.' }, ...script.beats.slice(1)];
-    expect(journeyScriptProblems(script).some((p) => p.includes('"itu manusiawi"'))).toBe(true);
+  it('flags a tired opening right after another, but not tiredness later in the script', () => {
+    const tired = [beat('hook', 'Lelah menunggu jodoh?')];
+    expect(stockPhraseProblems([beat('hook', 'Capek berjuang tapi tidak ada yang lihat?')], [plain, tired])).toEqual([
+      'Naskah terbaru sudah dibuka dengan "capek/lelah"; buka hook ini dengan masalah atau kejadiannya',
+    ]);
+    expect(stockPhraseProblems([beat('hook', 'Kerja sampai malam, tak ada yang lihat?'), beat('feeling', 'Lelahmu tercatat.')], [tired])).toEqual([]);
   });
 });
 

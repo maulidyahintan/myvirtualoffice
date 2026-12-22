@@ -173,6 +173,23 @@ describe('writeJourney', () => {
     }
   });
 
+  it('sends back a stock phrase the latest script already used, but not a first use', async () => {
+    const withPhrase = () => {
+      const script = goodScript();
+      script.beats = [...script.beats.slice(0, 2), { kind: 'feeling', narration: 'Itu manusiawi.', onScreen: 'Itu manusiawi' }, ...script.beats.slice(2)];
+      return script;
+    };
+    const first = createJourneyPost({ ...idea, feeling: 'ragu menikah' });
+    agentAnswers({ 'journey-penulis': [withPhrase()], 'journey-reviewer': [approved] });
+    await writeJourney(first.id);
+    expect(runAgent.mock.calls.map(([spec]) => spec.peran)).toEqual(['journey-penulis', 'journey-reviewer']);
+
+    const second = createJourneyPost({ ...idea, feeling: 'iri pada teman' });
+    agentAnswers({ 'journey-penulis': [withPhrase(), goodScript()], 'journey-reviewer': [approved] });
+    await writeJourney(second.id);
+    expect(runAgent.mock.calls[3][0].prompt).toContain('"itu manusiawi", yang sudah dipakai naskah terbaru');
+  });
+
   it('refuses a post that does not exist', async () => {
     await expect(writeJourney('journey-none')).rejects.toThrow('tidak ditemukan');
   });

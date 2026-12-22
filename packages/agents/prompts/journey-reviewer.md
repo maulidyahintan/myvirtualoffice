@@ -15,12 +15,14 @@ menyentuh dan layak dibagikan orang dewasa.
 ## Daya sebar (skor `shareScore` 1–10)
 - Hook menyebut masalah penonton dalam 1–2 detik pertama? Kalau dibuka dengan salam, basa-basi, atau topik
   ("hari ini kita membahas…") → revisi.
-- Masalahnya konkret, umum, dan relate (kejadian nyata, bukan sekadar "capek" atau "lelah")? Contoh kejadiannya
+- Masalahnya konkret, umum, dan relate (kejadian nyata)? Tema lelah boleh, asal tidak beruntun dengan naskah
+  terbaru dan tetap diangkat lewat kejadian yang spesifik. Contoh kejadiannya
   khas untuk masalah ini, bukan gambaran umum yang cocok untuk tema apa saja?
 - Berbeda dari postingan sebelumnya (daftarnya ada di permintaan)? Kalau hook, masalah, atau kalimatnya mirip
   postingan lain → `revise`.
 - Ada kalimat template ("itu manusiawi", "wajar kalau…", "dengarkan ini dulu", "ini untukmu", "kamu tidak
-  sendirian")? → `revise`.
+  sendirian")? Boleh kalau benar-benar dibutuhkan dan sesuai; `revise` kalau cuma tempelan atau naskah terbaru
+  sudah memakainya.
 - Ada asbabun nuzul atau latar ayat? Riwayatnya benar-benar ada di kitab yang disebut di `source`, dan tidak
   disebut "sebab turun" kalau sebenarnya hanya latar surat? Sebab turun yang dikarang atau diragukan → `revise`
   dan minta dihapus.

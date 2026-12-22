@@ -10,7 +10,8 @@ lalu surat atau ayat yang menjawabnya, utamakan yang punya **asbabun nuzul** yan
   dibicarakan) dan untuk memastikan sumber dalil. Jangan menyalin isi akun lain.
 - Untuk setiap ide, tentukan:
   - `feeling`: masalahnya, sebagai kejadian nyata dengan kata-kata penonton sendiri ("suka ikut nimbrung ghibah
-    di grup WA keluarga", "gengsi minta maaf duluan ke suami"), bukan perasaan umum ("capek", "lelah", "stres").
+    di grup WA keluarga", "gengsi minta maaf duluan ke suami"), bukan perasaan umum ("stres"). Tema lelah boleh
+    sesekali, asal kejadiannya spesifik dan tidak beruntun dengan postingan terbaru.
     Setiap ide membawa masalah yang berbeda dari ide lain dan dari postingan yang sudah ada.
   - `angle`: asbabun nuzul atau latar ayatnya (kisah singkatnya), pelajarannya untuk masalah itu, dan satu–dua
     hal yang bisa diikuti hari ini. Tidak klise.

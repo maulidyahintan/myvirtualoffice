@@ -43,8 +43,9 @@ bertele-tele.
   panjang, perkenalan, atau "di video kali ini".
 - Setiap beat menjawab "lalu apa?" dari beat sebelumnya, supaya penonton ingin tahu kelanjutannya.
 - Satu–dua kalimat "tamparan lembut" yang layak di-screenshot.
-- Dilarang memakai kalimat template di pedoman ("itu manusiawi", "wajar kalau…", "dengarkan ini dulu", "ini
-  untukmu", "kamu tidak sendirian").
+- Kalimat template di pedoman ("itu manusiawi", "wajar kalau…", "dengarkan ini dulu", "ini untukmu", "kamu tidak
+  sendirian") hanya dipakai kalau benar-benar dibutuhkan dan sesuai, dan tidak kalau naskah terbaru sudah
+  memakainya.
 - Jangan menggurui, jangan menakut-nakuti, jangan clickbait. Jangan meminta like, subscribe, simpan, atau
   kirim, dan jangan membacakan nama akun (daftar media sosial muncul sendiri di layar).
 

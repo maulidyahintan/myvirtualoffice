@@ -508,7 +508,7 @@ export function firstSentence(text: string): string {
 
 /**
  * Stock phrases every script used to share ("capek…? wajar, itu manusiawi, dengarkan ini dulu"): the owner found the
- * posts sounding alike whatever their surah, so a script with one goes back to the writer.
+ * posts sounding alike whatever their surah. They stay allowed where truly needed, just not post after post.
  */
 export const JOURNEY_STOCK_PHRASES: readonly { pattern: RegExp; label: string }[] = [
   { pattern: /\bitu manusiawi\b/i, label: 'itu manusiawi' },
@@ -518,20 +518,36 @@ export const JOURNEY_STOCK_PHRASES: readonly { pattern: RegExp; label: string }[
   { pattern: /\bkamu (?:tidak|nggak|gak) sendirian\b/i, label: 'kamu tidak sendirian' },
 ];
 
+/** How many of the latest other scripts a stock phrase must be absent from before it may be used again. */
+export const JOURNEY_STOCK_PHRASE_RECENT_SCRIPTS = 5;
+/** How many of the latest other hooks must not open on tiredness before a new one may. */
+export const JOURNEY_TIRED_OPENING_RECENT_SCRIPTS = 3;
+
 /** A hook that opens on tiredness, the feeling almost every earlier post opened on. */
 const TIRED_OPENING = /^\s*(?:kalau kamu )?(?:capek|cape|lelah)\b/i;
 
-/** Where a script falls back on the stock phrases or the tired opening (empty when it speaks in its own words). */
-export function stockPhraseProblems(beats: readonly Pick<JourneyBeat, 'kind' | 'narration' | 'onScreen'>[]): string[] {
+type PhraseBeat = Pick<JourneyBeat, 'kind' | 'narration' | 'onScreen'>;
+
+const beatText = (beat: PhraseBeat) => `${beat.narration}\n${beat.onScreen}`;
+const opensTired = (beats: readonly PhraseBeat[]) => {
+  const hook = beats[0];
+  return hook?.kind === 'hook' && (TIRED_OPENING.test(hook.narration) || TIRED_OPENING.test(hook.onScreen));
+};
+
+/**
+ * Where a script repeats what the latest other scripts already leaned on: a stock phrase one of them used, or a
+ * tired opening right after another. `recent` holds the other scripts' beats, newest first. Empty when it doesn't.
+ */
+export function stockPhraseProblems(beats: readonly PhraseBeat[], recent: readonly (readonly PhraseBeat[])[]): string[] {
+  const recentText = recent.slice(0, JOURNEY_STOCK_PHRASE_RECENT_SCRIPTS).map((other) => other.map(beatText).join('\n'));
+  const usedLately = JOURNEY_STOCK_PHRASES.filter((phrase) => recentText.some((text) => phrase.pattern.test(text)));
   const problems: string[] = [];
   beats.forEach((beat, i) => {
-    const text = `${beat.narration}\n${beat.onScreen}`;
-    const found = JOURNEY_STOCK_PHRASES.filter((phrase) => phrase.pattern.test(text)).map((phrase) => `"${phrase.label}"`);
-    if (found.length) problems.push(`Beat ${i + 1} memakai kalimat template ${found.join(', ')}; tulis dengan kata-kata yang khas untuk masalah ini`);
+    const found = usedLately.filter((phrase) => phrase.pattern.test(beatText(beat))).map((phrase) => `"${phrase.label}"`);
+    if (found.length) problems.push(`Beat ${i + 1} memakai ${found.join(', ')}, yang sudah dipakai naskah terbaru; ganti dengan kata-kata yang khas untuk masalah ini`);
   });
-  const hook = beats[0];
-  if (hook?.kind === 'hook' && (TIRED_OPENING.test(hook.narration) || TIRED_OPENING.test(hook.onScreen))) {
-    problems.push('Hook jangan dibuka dengan "capek/lelah"; buka dengan masalah atau kejadiannya');
+  if (opensTired(beats) && recent.slice(0, JOURNEY_TIRED_OPENING_RECENT_SCRIPTS).some(opensTired)) {
+    problems.push('Naskah terbaru sudah dibuka dengan "capek/lelah"; buka hook ini dengan masalah atau kejadiannya');
   }
   return problems;
 }
@@ -593,7 +609,6 @@ export function journeyScriptProblems(script: JourneyScript, format: JourneyForm
     if ((beat.kind === 'verse' || beat.arabic) && !beat.source?.trim()) problems.push(`Beat ${i + 1} berisi ayat/hadits tanpa sumber`);
     if (beat.arabic && /[؀-ۿ]/.test(beat.narration)) problems.push(`Narasi beat ${i + 1} tidak boleh berisi huruf Arab (suara AI hanya membaca maknanya)`);
   });
-  problems.push(...stockPhraseProblems(beats));
   if (!script.evidences.length) problems.push('Wajib ada minimal satu dalil dengan sumber');
   const sources = [...script.evidences.map((e) => e.source), ...beats.map((b) => b.source)];
   problems.push(...quranProblems(sources), ...hadithGradeProblems(sources));
