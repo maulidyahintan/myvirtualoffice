@@ -36,6 +36,7 @@ import { MochiCoveringHead } from './MochiCoveringHead';
 import { MochiInBasket } from './BasketOverFence';
 import { seatedExpression } from './sittingInBasket';
 import { MochiChasingRibbon } from './ChasingRibbon';
+import { MochiIntoLaundryBasket } from './LaundryBasket';
 import { leafHop, swipePaw } from './chasingLeaf';
 import { DrinkingTongue, MochiDrinkingFromBowl } from './WaterBowl';
 import { drinkingBow, drinkingTailWag, eyesShutWhileDrinking, walkStep } from './drinkingFromBowl';
@@ -364,6 +365,25 @@ export const Mochi: React.FC<RigProps & MochiPoseProps> = (r) => {
             headTiltDeg={pose.headTiltDeg}
             headBowPx={pose.headBowPx}
             tailWagDeg={pose.tailWagDeg}
+          />
+        )}
+      />
+    );
+  }
+  if (r.action === 'jumping-into-laundry-basket') {
+    return (
+      <MochiIntoLaundryBasket
+        elapsed={r.actionFrames ?? 0}
+        renderMochi={(pose, tailWagDeg) => (
+          <Mochi
+            {...r}
+            action={undefined}
+            jalan={pose.step}
+            lihatX={pose.lookX}
+            tutup={pose.eyesShut ? 1 : tutup}
+            expression={seatedExpression(expression)}
+            headBowPx={pose.headBowPx}
+            tailWagDeg={tailWagDeg}
           />
         )}
       />

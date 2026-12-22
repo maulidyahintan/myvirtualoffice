@@ -223,6 +223,9 @@ export const SCENE_PROPS = [
  * Mochi only: chasing-own-ribbon (slowly turns round and round on a round carpet after the loose end of the red ribbon
  * bow at its neck, then stops dizzy, sways with little stars circling its head and sits down; carpet, ribbon and stars
  * are drawn with it).
+ * Mochi only: jumping-into-laundry-basket (trots up to a laundry basket by the fence and hops lightly into it, then
+ * curls up snugly among colourful socks so only its head, with the red ribbon bow, and its swaying tail poke out;
+ * the basket and socks are drawn with it).
  * Mamas only: pointing-over-fence (stands beside a tall garden fence at his right, rises slowly onto tiptoe to peer
  * over it and anxiously points over its top at the house next door with small gentle jabs, the other hand worried on
  * the tummy; the fence and the neighbour's roof are drawn with him).
@@ -235,6 +238,8 @@ export const SCENE_PROPS = [
  * Mamas only: eating-rice-right-hand (sits cross-legged behind a low table with a plate of rice, scoops rice with a
  * spoon in his right hand, slowly brings it to his mouth and chews happily, again and again; the left hand rests still
  * on the table; the table, plate and spoon are drawn with him).
+ * Friend only: holding-friends-arm (stands at Mamas's left and gently holds Mamas's arm, stretched back towards him,
+ * with both hands, keeping him from walking off to the fence, leaning back a little and swaying, unsure).
  */
 export const ACTIONS = [
   'holding',
@@ -321,6 +326,8 @@ export const ACTIONS = [
   'washing-hands',
   'eating-rice-right-hand',
   'chasing-own-ribbon',
+  'jumping-into-laundry-basket',
+  'holding-friends-arm',
   'pointing-over-fence',
 ] as const;
 

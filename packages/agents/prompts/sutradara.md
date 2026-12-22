@@ -141,6 +141,11 @@ oleh template animasi Remotion milik channel.
     dan akhirnya duduk; karpet, pita, dan bintangnya ikut tergambar, cocok di living-room / bedroom-night saat Mochi
     bermain sendiri dengan lucu; sekali jalan, pakai `at` supaya pusingnya pas dengan kalimatnya; pakai expression
     "calm"),
+    `jumping-into-laundry-basket` (Mochi berpita merah berlari kecil ke keranjang jemuran di dekat pagar, melompat
+    ringan masuk ke dalamnya, lalu meringkuk nyaman di antara kaus kaki warna-warni sampai hanya kepala dan ekornya
+    yang menyembul, ekornya bergoyang pelan; keranjang dan kaus kakinya ikut tergambar, cocok di yard / garden saat
+    Mochi mencari tempat tidur siang yang hangat; sekali jalan, pakai `at` supaya lompatannya pas dengan kalimatnya;
+    pakai expression "calm"),
     `wandering-lost` (Mochi yang basah kuyup berjalan pelan dengan bingung sambil menoleh ke kiri lalu ke kanan,
     berhenti, badannya gemetar pelan dengan tetes air menetes dari bulunya, lalu mengeong lirih "meong..."; cocok
     di night-storm / rainy-window / house-front / yard saat Mochi tersesat kehujanan dan mencari jalan pulang;
@@ -219,6 +224,10 @@ oleh template animasi Remotion milik channel.
 - Teman (Ali) saja: `swinging` (duduk di dudukan ayunan, kedua tangan memegang tali, berayun maju-mundur pelan;
   kaki terjulur saat maju dan ditekuk saat mundur; ayunannya ikut tergambar; pakai `at` supaya mulai dari diam).
   Cocok di playground, yard, atau school-yard saat bermain dengan gembira atau bergantian main ayunan.
+- Teman (Ali) saja: `holding-friends-arm` (berdiri di kiri Mamas dan memegang lengan Mamas pelan dengan kedua tangan,
+  menahannya supaya tidak berjalan ke pagar; badannya sedikit condong ke belakang, ragu; Mamas harus ada di adegan,
+  lengannya otomatis terjulur ke belakang ke tangan Ali). Cocok di yard, garden, atau playground saat Ali ragu dan
+  mengajak Mamas jangan pergi ke luar pagar; pakai expression "thinking"/"sad", pakai `at` supaya pas.
 - Mamas saja: `stomping-arms-crossed` (berdiri membelakangi gawang bola dengan bahu turun dan kedua tangan terlipat
   di dada, lalu menghentakkan satu kaki pelan dua kali tanda kesal, tanpa berteriak; gawangnya ikut tergambar; pakai
   `at` supaya hentakannya pas, expression "sad"). Cocok di playground, yard, atau school-yard saat Mamas kesal
