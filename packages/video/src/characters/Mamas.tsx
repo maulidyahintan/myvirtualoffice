@@ -98,6 +98,8 @@ import { RiceMeal, RiceSpoon } from './RiceMeal';
 
 import { climbLook, climbTransform, climbingArms } from './climbingOffBed';
 import { BedEdge, TrailingBlanket } from './BedEdge';
+import { bedJumpArms, bedJumpLook, bedJumpTransform } from './jumpingOnBed';
+import { CountedNumber, JumpingBed } from './JumpingBed';
 import { CHECK_FLIP_END, checkedChildArms, handFlip } from './checkingHands';
 import { ChocolateHand } from './ChocolateHand';
 import { ROLLED_SLEEVE_PX, bodyShift, bodyTransform as catStartleTransform, pointingAtCatArms, surprisedLook } from './pointingAtCat';
@@ -467,6 +469,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return tidyingArms(r.actionFrames ?? TOYS_PUT_AWAY);
     case 'climbing-off-bed-carefully':
       return climbingArms(r.actionFrames ?? f);
+    case 'jumping-on-bed':
+      return bedJumpArms(r.actionFrames ?? f, f);
     case 'digging-pot-with-spoon':
       return diggingArms(r.actionFrames ?? SPOON_ON_SOIL);
     case 'eating-rice-right-hand':
@@ -780,6 +784,16 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     bodyTransform = climbTransform(climbFrames);
     miring += look.headTiltDeg;
     turun += look.headDuckPx;
+    gazeX = look.gazeX;
+    gazeDown = look.gazeY;
+  }
+  // jumping on the bed: up on the mattress, bending the knees while counting, then a small hop; eyes on the window
+  const bedJumpFrames = r.action === 'jumping-on-bed' ? (r.actionFrames ?? f) : null;
+  if (bedJumpFrames !== null) {
+    const look = bedJumpLook(bedJumpFrames);
+    bodyTransform = bedJumpTransform(bedJumpFrames);
+    miring += look.headTiltDeg;
+    turun -= look.headLiftPx;
     gazeX = look.gazeX;
     gazeDown = look.gazeY;
   }
@@ -1109,6 +1123,15 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
         <BedEdge />
         <TrailingBlanket elapsed={climbFrames} />
         {body}
+      </g>
+    );
+  }
+  if (bedJumpFrames !== null) {
+    return (
+      <g>
+        <JumpingBed elapsed={bedJumpFrames} />
+        {body}
+        <CountedNumber elapsed={bedJumpFrames} />
       </g>
     );
   }
