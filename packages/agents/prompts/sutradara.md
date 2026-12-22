@@ -141,6 +141,11 @@ oleh template animasi Remotion milik channel.
     dan akhirnya duduk; karpet, pita, dan bintangnya ikut tergambar, cocok di living-room / bedroom-night saat Mochi
     bermain sendiri dengan lucu; sekali jalan, pakai `at` supaya pusingnya pas dengan kalimatnya; pakai expression
     "calm"),
+    `jumping-into-laundry-basket` (Mochi berpita merah berlari kecil ke keranjang jemuran di dekat pagar, melompat
+    ringan masuk ke dalamnya, lalu meringkuk nyaman di antara kaus kaki warna-warni sampai hanya kepala dan ekornya
+    yang menyembul, ekornya bergoyang pelan; keranjang dan kaus kakinya ikut tergambar, cocok di yard / garden saat
+    Mochi mencari tempat tidur siang yang hangat; sekali jalan, pakai `at` supaya lompatannya pas dengan kalimatnya;
+    pakai expression "calm"),
     `wandering-lost` (Mochi yang basah kuyup berjalan pelan dengan bingung sambil menoleh ke kiri lalu ke kanan,
     berhenti, badannya gemetar pelan dengan tetes air menetes dari bulunya, lalu mengeong lirih "meong..."; cocok
     di night-storm / rainy-window / house-front / yard saat Mochi tersesat kehujanan dan mencari jalan pulang;
