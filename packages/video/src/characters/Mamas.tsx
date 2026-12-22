@@ -100,9 +100,37 @@ import { CHECK_FLIP_END, checkedChildArms, handFlip } from './checkingHands';
 import { ChocolateHand } from './ChocolateHand';
 import { ROLLED_SLEEVE_PX, bodyShift, bodyTransform as catStartleTransform, pointingAtCatArms, surprisedLook } from './pointingAtCat';
 import { CatAtDipper } from './CatAtDipper';
+import { HELD_TO_HOLDER_TRANSFORM, heldArmPose, holdLean, holdLook, holdingArms } from './holdingFriendsArm';
 
 /** The usual short sleeve of the shirt over the upper arm (rig px). */
 const SLEEVE_PX = 36;
+
+/**
+ * Mamas's arm held back by Ali, drawn again in Ali's picture over Ali's shirt only (clipped to it), in the upright
+ * scene, so it passes in front of Ali's body and under his hands; outside the shirt Mamas's own arm shows.
+ */
+const HeldFriendArm: React.FC<{ elapsed: number; leanDeg: number; clipId: string }> = ({ elapsed, leanDeg, clipId }) => {
+  const mamas = useMamasPalette();
+  return (
+    <g clipPath={`url(#${clipId})`}>
+      <g transform={`rotate(${-leanDeg} ${LEAN_PIVOT.x} ${LEAN_PIVOT.y}) ${HELD_TO_HOLDER_TRANSFORM}`}>
+        <Arm
+          x={76}
+          y={216}
+          pose={heldArmPose(elapsed)}
+          atas={50}
+          bawah={44}
+          tebal={23}
+          warnaAtas={mamas.kulit}
+          warnaBawah={mamas.kulit}
+          warnaTangan={mamas.kulit}
+          garis={mamas.garis}
+          lenganBaju={{ panjang: SLEEVE_PX, warna: mamas.lengan, garis: mamas.bajuGaris }}
+        />
+      </g>
+    </g>
+  );
+};
 
 /** Without a known start the toys are already in the closed box and he stands satisfied. */
 const TOYS_PUT_AWAY = Number.POSITIVE_INFINITY;
@@ -399,6 +427,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return handshakeArms(r.actionFrames ?? HANDS_CLASPED, r.handshakeSide ?? 1);
     case 'gripping-swing-rope':
       return ropeGripArms(r.actionFrames ?? f, f);
+    case 'holding-friends-arm':
+      return holdingArms(r.actionFrames ?? f, f);
     case 'shaking-blanket':
       return shakingBlanketArms(r.actionFrames ?? f, CHILD_BLANKET_RIG);
     case 'stomping-arms-crossed':
@@ -503,6 +533,9 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   const pose = poseMamas(r);
   // opening the front door: the left arm stretches out to the handle
   if (r.action === 'opening-door') pose.kiri = mixPose(pose.kiri, CHILD_DOOR_REACH, r.reach ?? 0);
+  // held back by Ali at his left: the back arm stretches back to Ali's hands
+  const holdFrames = r.action === 'holding-friends-arm' ? (r.actionFrames ?? f) : null;
+  if (holdFrames === null && r.armHoldFrames !== undefined) pose.kiri = heldArmPose(r.armHoldFrames);
 
   // kepala: miring pelan, mengangguk saat bicara, tertunduk saat sedih
   let miring = noiseS(f / 45, r.seed) * 3;
@@ -592,6 +625,15 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   if (ropeGaze) {
     bodyTransform = `rotate(${ropeLeanDeg} ${LEAN_PIVOT.x} ${LEAN_PIVOT.y})`;
     miring += ropeGaze.headTiltDeg;
+  }
+  // holding Mamas's arm: the whole body leans back from the feet, unsure, the eyes on Mamas
+  const holdLeanDeg = holdFrames === null ? 0 : holdLean(holdFrames, f);
+  if (holdFrames !== null) {
+    const look = holdLook(holdFrames, f);
+    bodyTransform = `rotate(${holdLeanDeg} ${LEAN_PIVOT.x} ${LEAN_PIVOT.y})`;
+    miring += look.headTiltDeg;
+    gazeX = look.gazeX;
+    gazeDown = look.gazeY;
   }
   const licked = r.carriedCat === 'licking';
   // sitting with the head resting low over the knees; leaning away, giggling, while Mochi licks the cheek
@@ -754,7 +796,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   const shakingPillow = r.action === 'shaking-pillow';
   // on the swing the child sits on the seat holding the ropes, the legs swinging with it
   const swingFrames = r.action === 'swinging' ? (r.actionFrames ?? f) : null;
-  const backArmInFront = Boolean(r.carriedCat || wudhu || shakingBlanket || shakingPillow || cross || peek || brushing || washing);
+  const backArmInFront = Boolean(r.carriedCat || wudhu || shakingBlanket || shakingPillow || cross || peek || brushing || washing || holdFrames !== null);
   const backArmBehindBody = expression === 'thinking' && !backArmInFront;
   const asleepFrames = r.actionFrames ?? ASLEEP;
   let eyesShut = licked || sleeping ? 1 : r.tutup;
@@ -964,6 +1006,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {tidyFrames === null ? null : <ToyBoxBack elapsed={tidyFrames} />}
       {digFrames === null ? null : <TidyingLegs k={k} elapsed={squatFrames(digFrames)} />}
       {digFrames === null ? null : <SoilPot f={f} elapsed={digFrames} />}
+      {holdFrames !== null && r.armHoldFrames !== undefined ? <HeldFriendArm elapsed={holdFrames} leanDeg={holdLeanDeg} clipId={`panel-${id}`} /> : null}
       {backArmInFront ? tangan(false) : null}
       {tangan(true)}
       {tidyFrames === null ? null : <ToyBoxFront elapsed={tidyFrames} />}

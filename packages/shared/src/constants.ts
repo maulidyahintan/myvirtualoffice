@@ -232,6 +232,8 @@ export const SCENE_PROPS = [
  * Mamas only: eating-rice-right-hand (sits cross-legged behind a low table with a plate of rice, scoops rice with a
  * spoon in his right hand, slowly brings it to his mouth and chews happily, again and again; the left hand rests still
  * on the table; the table, plate and spoon are drawn with him).
+ * Friend only: holding-friends-arm (stands at Mamas's left and gently holds Mamas's arm, stretched back towards him,
+ * with both hands, keeping him from walking off to the fence, leaning back a little and swaying, unsure).
  */
 export const ACTIONS = [
   'holding',
@@ -318,6 +320,7 @@ export const ACTIONS = [
   'washing-hands',
   'eating-rice-right-hand',
   'chasing-own-ribbon',
+  'holding-friends-arm',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;

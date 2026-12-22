@@ -92,6 +92,8 @@ export interface RigProps {
   listening?: boolean;
   /** Shaking hands: the side the other child stands on (-1 screen left, 1 screen right). */
   handshakeSide?: -1 | 1;
+  /** Frames since Ali took hold of Mamas's arm (both children of the pair); undefined when nobody holds an arm. */
+  armHoldFrames?: number;
 }
 
 /**
