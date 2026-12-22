@@ -1,5 +1,50 @@
 [
   {
+    "id": "f83ff502-9d6a-4819-81fa-58c2a06e8176",
+    "time": "2026-12-22T21:51:13.565Z",
+    "kind": "error",
+    "title": "Gagal: Asbabun Nuzul Surat Al-Kafirun untuk Anak | Berbuat Baik ke Tetangga",
+    "message": "Remotion keluar dengan kode 1",
+    "link": "/episode/azbanun-nuzul-surat-al-kafirun-d6e8",
+    "read": false
+  },
+  {
+    "id": "244e5e25-42fc-4280-8d76-8e27c3f42c31",
+    "time": "2026-12-22T21:37:05.163Z",
+    "kind": "error",
+    "title": "Aksi \"jumping-on-bed\" belum bisa digabung",
+    "message": "Belum bisa digabung: error: Your local changes to the following files would be overwritten by merge:\n\tpackages/shared/src/channel.test.ts\n\tpackages/shared/src/channel.ts\n\tpackages/shared/src/constants.ts\nPlease commit your changes or stash them before you merge.\nAborting\nMerge with strategy ort fail",
+    "link": "/action-requests",
+    "read": false
+  },
+  {
+    "id": "88092013-ca95-4d0a-abfe-1d1161f1e9bc",
+    "time": "2026-12-22T13:50:02.534Z",
+    "kind": "error",
+    "title": "Gagal membuat aksi baru \"pointing-over-fence\"",
+    "message": "Pembuat aksi berhenti: Claude menolak permintaan: You've hit your session limit · resets 12:20am (Asia/Jakarta)",
+    "link": "/action-requests",
+    "read": false
+  },
+  {
+    "id": "b1f376c2-06fa-435b-a58e-04287c4e1238",
+    "time": "2026-12-22T13:49:59.745Z",
+    "kind": "error",
+    "title": "Gagal membuat aksi baru \"jumping-into-laundry-basket\"",
+    "message": "Pembuat aksi berhenti: Claude menolak permintaan: You've hit your session limit · resets 12:20am (Asia/Jakarta)",
+    "link": "/action-requests",
+    "read": false
+  },
+  {
+    "id": "2f5b40d6-0aad-4f44-aa0e-e8ef07867d1d",
+    "time": "2026-12-22T13:49:57.564Z",
+    "kind": "error",
+    "title": "Gagal membuat aksi baru \"holding-friends-arm\"",
+    "message": "Pembuat aksi berhenti: Claude menolak permintaan: You've hit your session limit · resets 12:20am (Asia/Jakarta)",
+    "link": "/action-requests",
+    "read": false
+  },
+  {
     "id": "e6551bab-ee7c-4084-a11f-38de32086298",
     "time": "2026-12-22T12:04:11.105Z",
     "kind": "error",
