@@ -1,0 +1,259 @@
+{
+  "id": "journey-panjang-asbabun-nuzul-surat-al-fajr-v0kx",
+  "status": "needs_script_approval",
+  "format": "long",
+  "sourceId": "journey-asbabun-nuzul-surat-al-fajr-eq8g",
+  "created": "2026-12-23T01:13:04.689Z",
+  "updated": "2026-12-23T01:51:38.665Z",
+  "idea": {
+    "theme": "asbabun nuzul surat al fajr",
+    "feeling": "dunia ini hanya tempat sementara, nanti kita akan kembali kepadaNya. tambahin perasaan capeknya dunia, masalah masalah yang ada di dunia, tapi ketika kita bener benar melakukan kebaikan dan ibadah sesuai pedoman al Quran, maka kita akan kembali dengan bahagia. Kalau kita lali ? capek dunia siksaan akhirat.",
+    "angle": "bayangin kamu dipanggil dengan lembut oleh Allah, wahai jiwa yang tenang, kembalilah kepada Tuhanmu dengan rida dan diridhai, lalu masuklah ke dalam golongan hambaku, dan masukkan ke dalam surga-Ku",
+    "evidence": "AL fajr 27 - 30"
+  },
+  "log": [
+    {
+      "time": "2026-12-23T01:13:04.689Z",
+      "by": "orchestrator",
+      "message": "Video YouTube panjang dari reel \"Al-Fajr 27–30: Panggilan Lembut untuk Jiwa yang Lelah\""
+    },
+    {
+      "time": "2026-12-23T01:13:04.713Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-23T01:31:57.085Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-23T01:49:30.301Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-2"
+    },
+    {
+      "time": "2026-12-23T01:51:38.665Z",
+      "by": "orchestrator",
+      "message": "Batas revisi otomatis tercapai — periksa catatan reviewer"
+    }
+  ],
+  "note": "Batas revisi otomatis tercapai — periksa catatan reviewer",
+  "script": {
+    "title": "Al-Fajr 27–30 (Video Panjang): Dunia Tempat Singgah, Semoga Kita Dipanggil Pulang dengan Lembut",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Ada satu panggilan dari Allah. Setiap orang yang capek ingin mendengarnya.",
+        "onScreen": "Ada satu panggilan dari Allah yang ingin didengar setiap orang capek."
+      },
+      {
+        "kind": "feeling",
+        "narration": "Pagi sudah dikejar waktu. Anak belum mandi, sarapan belum siap. Pesan tagihan listrik masuk lagi. Kamu sudah capek sebelum hari dimulai.",
+        "onScreen": "Sudah capek, sebelum hari dimulai."
+      },
+      {
+        "kind": "feeling",
+        "narration": "Di kantor, kerjaan menumpuk. Pulang kerja, ternyata masih harus cuci piring dan cek PR anak. Mau rebahan sebentar, eh, ada chat kerjaan masuk lagi. Kamu cuma ingin tidur.",
+        "onScreen": "Pulang kerja, masih cuci piring dan cek PR anak."
+      },
+      {
+        "kind": "feeling",
+        "narration": "Satu masalah selesai, datang masalah lain. Lalu muncul pertanyaan pelan di kepala. Sebenarnya, semua capek ini untuk apa? Di ujung surat Al-Fajr, ada satu panggilan paling lembut. Kita akan sampai ke sana.",
+        "onScreen": "Semua capek ini, sebenarnya untuk apa?"
+      },
+      {
+        "kind": "verse",
+        "narration": "Nabi pernah memegang pundak seorang sahabat. Lalu beliau berpesan. Jadilah di dunia seperti orang asing, atau orang yang sedang dalam perjalanan.",
+        "onScreen": "Jadilah di dunia seperti orang yang sedang dalam perjalanan.",
+        "arabic": "كُنْ فِي الدُّنْيَا كَأَنَّكَ غَرِيبٌ أَوْ عَابِرُ سَبِيلٍ",
+        "source": "HR. Bukhari no. 6416, dari Ibnu Umar"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Orang yang sedang dalam perjalanan tidak membangun rumah di terminal. Ia tahu, itu cuma tempat singgah. Dunia juga begitu. Capeknya nyata, tapi tidak selamanya.",
+        "onScreen": "Tidak ada musafir yang membangun rumah di terminal."
+      },
+      {
+        "kind": "story",
+        "narration": "Surat Al-Fajr mengajak kita melihat perjalanan ini sampai ujung. Di awal surat ini, Allah bersumpah demi waktu fajar. Lalu Allah mengingatkan kita tentang kaum-kaum yang kuat dan megah. Kaum 'Ad, kaum Tsamud, dan Fir'aun. Semua kemegahan itu akhirnya hilang.",
+        "onScreen": "'Ad, Tsamud, Fir'aun. Semegah apa pun, semuanya berakhir.",
+        "source": "QS. Al-Fajr: 1–13"
+      },
+      {
+        "kind": "verse",
+        "narration": "Lalu Allah menggambarkan kita, manusia. Saat Allah menguji dengan rezeki lapang, kita bilang, Tuhanku memuliakanku. Saat rezeki disempitkan, kita bilang, Tuhanku menghinakanku.",
+        "onScreen": "Rezeki lapang: \"Aku dimuliakan.\" Rezeki sempit: \"Aku dihinakan.\"",
+        "arabic": "فَأَمَّا الْإِنسَانُ إِذَا مَا ابْتَلَاهُ رَبُّهُ فَأَكْرَمَهُ وَنَعَّمَهُ فَيَقُولُ رَبِّي أَكْرَمَنِ ۝ وَأَمَّا إِذَا مَا ابْتَلَاهُ فَقَدَرَ عَلَيْهِ رِزْقَهُ فَيَقُولُ رَبِّي أَهَانَنِ",
+        "source": "QS. Al-Fajr: 15–16"
+      },
+      {
+        "kind": "story",
+        "narration": "Allah menjawab: tidak begitu. Lapang bukan tanda dimuliakan. Sempit bukan tanda dihinakan. Dua-duanya ujian. Kemuliaan ada pada taat kepada Allah, di saat lapang maupun sempit.",
+        "onScreen": "Lapang bukan tanda dimuliakan. Sempit bukan tanda dihinakan.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Fajr: 15–17"
+      },
+      {
+        "kind": "story",
+        "narration": "Lalu Allah menyebut kebiasaan yang membuat kita lalai. Tidak memuliakan anak yatim. Tidak saling mengajak memberi makan orang miskin. Dan mencintai harta dengan cinta yang berlebihan.",
+        "onScreen": "Lupa anak yatim. Lupa orang miskin. Terlalu cinta harta.",
+        "source": "QS. Al-Fajr: 17–20"
+      },
+      {
+        "kind": "verse",
+        "narration": "Sampai tiba hari ketika bumi diguncang sehancur-hancurnya. Saat itu manusia baru ingat. Ia berkata, andai dulu aku siapkan kebaikan untuk hidupku ini.",
+        "onScreen": "\"Andai dulu aku menyiapkan kebaikan untuk hidupku ini.\"",
+        "arabic": "يَقُولُ يَا لَيْتَنِي قَدَّمْتُ لِحَيَاتِي",
+        "source": "QS. Al-Fajr: 21–24"
+      },
+      {
+        "kind": "verse",
+        "narration": "Hidup yang ia sesali ternyata hidup setelah pulang. Kalau kita lalai, penyesalannya tidak berhenti di dunia. Hari itu, tidak ada siksa seberat siksa Allah.",
+        "onScreen": "Lalai di dunia, menyesal di akhirat.",
+        "arabic": "فَيَوْمَئِذٍ لَّا يُعَذِّبُ عَذَابَهُ أَحَدٌ ۝ وَلَا يُوثِقُ وَثَاقَهُ أَحَدٌ",
+        "source": "QS. Al-Fajr: 25–26; Tafsir Ibnu Katsir, QS. Al-Fajr: 24"
+      },
+      {
+        "kind": "verse",
+        "narration": "Tapi surat ini tidak berhenti di situ. Ada panggilan yang sangat lembut. Wahai jiwa yang tenang, kembalilah kepada Tuhanmu. Kamu rida, dan Allah pun rida kepadamu. Masuklah ke golongan hamba-hamba-Ku. Masuklah ke surga-Ku.",
+        "onScreen": "Wahai jiwa yang tenang, kembalilah kepada Tuhanmu…",
+        "arabic": "يَا أَيَّتُهَا النَّفْسُ الْمُطْمَئِنَّةُ ۝ ارْجِعِي إِلَىٰ رَبِّكِ رَاضِيَةً مَّرْضِيَّةً ۝ فَادْخُلِي فِي عِبَادِي ۝ وَادْخُلِي جَنَّتِي",
+        "source": "QS. Al-Fajr: 27–30"
+      },
+      {
+        "kind": "story",
+        "narration": "Panggilan ini disampaikan kepada orang beriman saat wafatnya. Lalu disampaikan lagi pada hari kiamat. Bayangkan, setelah semua capek ini, kamu dipanggil pulang selembut itu.",
+        "onScreen": "Dipanggil saat wafat, dipanggil lagi di hari kiamat.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Fajr: 27–30"
+      },
+      {
+        "kind": "story",
+        "narration": "Jiwa yang tenang adalah jiwa yang mantap, dan teguh bersama kebenaran. Bukan berarti hidupnya tanpa masalah. Ia tetap capek, tetap diuji. Tapi hatinya bersandar kepada Allah.",
+        "onScreen": "Jiwa yang tenang bukan jiwa tanpa masalah.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Fajr: 27 (makna jiwa yang tenang)"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Dengar lagi kalimatnya. Rida dan diridai. Kamu rida kepada Allah, dan Allah rida kepadamu. Di surga, tidak ada lagi rasa lelah. Capeknya benar-benar selesai.",
+        "onScreen": "Kamu rida kepada Allah. Allah rida kepadamu.",
+        "arabic": "لَا يَمَسُّهُمْ فِيهَا نَصَبٌ وَمَا هُم مِّنْهَا بِمُخْرَجِينَ",
+        "source": "QS. Al-Fajr: 28; QS. Al-Hijr: 48"
+      },
+      {
+        "kind": "step",
+        "narration": "Setiap kali capek datang, bisikkan ke diri sendiri. Aku sedang dalam perjalanan. Lalu kerjakan yang ada di depanmu, dengan niat karena Allah. Cucian dan lembur pun bisa jadi bekal.",
+        "onScreen": "Saat capek: \"Aku sedang dalam perjalanan pulang.\"",
+        "source": "HR. Bukhari no. 1 dan Muslim no. 1907 (amal tergantung niat)"
+      },
+      {
+        "kind": "step",
+        "narration": "Kirim satu kebaikan hari ini, seperti yang disebut surat ini. Belikan makan untuk orang yang butuh. Atau titipkan sedikit uang untuk anak yatim di dekatmu.",
+        "onScreen": "Hari ini: beri makan satu orang, atau santuni satu anak yatim."
+      },
+      {
+        "kind": "step",
+        "narration": "Setelah shalat, mintalah kebaikan dua-duanya. Ya Tuhan kami, beri kami kebaikan di dunia, dan kebaikan di akhirat. Dan lindungi kami dari siksa neraka.",
+        "onScreen": "Minta kebaikan dunia, dan kebaikan akhirat.",
+        "arabic": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
+        "source": "QS. Al-Baqarah: 201"
+      },
+      {
+        "kind": "step",
+        "narration": "Malam ini, baca empat ayat terakhir Al-Fajr pelan-pelan. Lalu tanya dirimu. Kebaikan apa hari ini, yang sudah kukirim untuk pulangku nanti?",
+        "onScreen": "Malam ini: baca Al-Fajr 27–30. Apa bekalku hari ini?",
+        "source": "QS. Al-Fajr: 27–30"
+      },
+      {
+        "kind": "cta",
+        "narration": "Capekmu hari ini, serahkan kepada Allah. Bekalmu, siapkan sedikit demi sedikit. Semoga kelak, kitalah yang dipanggil Allah, wahai jiwa yang tenang.",
+        "onScreen": "Semoga kitalah yang dipanggil: wahai jiwa yang tenang 🤍"
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Jadilah engkau di dunia seakan-akan orang asing atau orang yang sedang dalam perjalanan.",
+        "source": "HR. Bukhari no. 6416, dari Ibnu Umar"
+      },
+      {
+        "text": "Demi fajar, demi malam yang sepuluh... Tidakkah engkau perhatikan bagaimana Tuhanmu berbuat terhadap kaum 'Ad, Tsamud, dan Fir'aun yang berbuat sewenang-wenang, lalu mereka dibinasakan.",
+        "source": "QS. Al-Fajr: 1–13"
+      },
+      {
+        "text": "Adapun manusia, apabila Tuhannya mengujinya lalu memuliakannya dan memberinya kesenangan, ia berkata, \"Tuhanku telah memuliakanku.\" Adapun bila Tuhannya mengujinya lalu membatasi rezekinya, ia berkata, \"Tuhanku telah menghinakanku.\"",
+        "source": "QS. Al-Fajr: 15–16"
+      },
+      {
+        "text": "Sekali-kali tidak; kelapangan bukan tanda Allah memuliakan dan kesempitan bukan tanda Allah menghinakan. Kemuliaan ada pada ketaatan kepada Allah dalam dua keadaan itu.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Fajr: 15–17"
+      },
+      {
+        "text": "Sekali-kali tidak! Kamu tidak memuliakan anak yatim, tidak saling mengajak memberi makan orang miskin, memakan harta warisan dengan rakus, dan mencintai harta dengan kecintaan yang berlebihan.",
+        "source": "QS. Al-Fajr: 17–20"
+      },
+      {
+        "text": "Ketika bumi diguncangkan berturut-turut... pada hari itu manusia teringat, tetapi tidak berguna lagi baginya. Ia berkata, \"Alangkah baiknya sekiranya dahulu aku mengerjakan kebajikan untuk hidupku ini.\"",
+        "source": "QS. Al-Fajr: 21–24"
+      },
+      {
+        "text": "Maka pada hari itu tidak ada seorang pun yang menyiksa seperti siksaan Allah, dan tidak ada seorang pun yang mengikat seperti ikatan Allah.",
+        "source": "QS. Al-Fajr: 25–26"
+      },
+      {
+        "text": "Wahai jiwa yang tenang, kembalilah kepada Tuhanmu dengan hati yang rida dan diridai Allah. Maka masuklah ke dalam golongan hamba-hamba-Ku, dan masuklah ke dalam surga-Ku.",
+        "source": "QS. Al-Fajr: 27–30"
+      },
+      {
+        "text": "Panggilan 'wahai jiwa yang tenang' disampaikan kepada jiwa orang beriman ketika wafat dan juga pada hari kiamat. Jiwa yang tenang adalah jiwa yang mantap dan kokoh bersama kebenaran.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Fajr: 27–30"
+      },
+      {
+        "text": "Mereka tidak merasa lelah di dalamnya (surga) dan mereka tidak akan dikeluarkan darinya.",
+        "source": "QS. Al-Hijr: 48"
+      },
+      {
+        "text": "Sesungguhnya setiap amal tergantung pada niatnya, dan setiap orang mendapatkan sesuai apa yang ia niatkan.",
+        "source": "HR. Bukhari no. 1 dan Muslim no. 1907, dari Umar bin Khattab"
+      },
+      {
+        "text": "Ya Tuhan kami, berilah kami kebaikan di dunia dan kebaikan di akhirat, dan lindungilah kami dari azab neraka.",
+        "source": "QS. Al-Baqarah: 201"
+      }
+    ],
+    "caption": "Ada hari-hari ketika dunia terasa berat sekali. Pagi dikejar waktu, pulang kerja masih harus cuci piring dan cek PR anak, dan satu masalah selesai langsung datang masalah lain. Kalau kamu sedang bertanya \"semua capek ini untuk apa?\", video renungan tentang surat Al-Fajr ayat 27–30 ini semoga menenangkan hatimu.\n\nDi video ini kita menyusuri surat Al-Fajr dari sumpah Allah demi waktu fajar sampai ayat terakhirnya: kaum-kaum megah yang akhirnya hilang, manusia yang mengira rezeki lapang tanda dimuliakan dan rezeki sempit tanda dihinakan, orang yang menyesal \"andai dulu aku menyiapkan kebaikan untuk hidupku ini\", sampai panggilan paling lembut: \"Wahai jiwa yang tenang, kembalilah kepada Tuhanmu dengan hati yang rida dan diridai.\" Kita juga belajar arti jiwa yang tenang, makna rida dan diridai, dan empat langkah sederhana menyiapkan bekal mulai hari ini.\n\nSumber dalil:\n- HR. Bukhari no. 6416 (jadilah di dunia seperti orang yang sedang dalam perjalanan)\n- QS. Al-Fajr: 1–13, 15–16, 17–20, 21–24, 25–26, 27–30\n- Tafsir Ibnu Katsir, QS. Al-Fajr: 15–17 dan 27–30\n- QS. Al-Hijr: 48 (di surga tidak ada lagi rasa lelah)\n- HR. Bukhari no. 1 dan Muslim no. 1907 (amal tergantung niat)\n- QS. Al-Baqarah: 201 (doa kebaikan dunia dan akhirat)\n\nCapek di dunia itu sementara. Serahkan semuanya kepada Allah, siapkan bekal sedikit demi sedikit, dan berdoalah agar kelak kita termasuk jiwa yang dipanggil Allah dengan selembut itu. 🤍",
+    "hashtags": [
+      "wahai jiwa yang tenang",
+      "surat al fajr",
+      "al fajr ayat 27 30",
+      "nafsul muthmainnah",
+      "tafsir al fajr",
+      "renungan islami",
+      "capek dengan dunia",
+      "dunia tempat singgah",
+      "bekal akhirat",
+      "pengingat diri",
+      "kajian al quran",
+      "motivasi islami",
+      "hijrah",
+      "tasnie journey"
+    ],
+    "shortTitle": "Wahai Jiwa yang Tenang: Makna Al-Fajr 27–30 untuk Hati yang Capek dengan Dunia",
+    "voice": "female",
+    "slides": []
+  },
+  "review": {
+    "decision": "revise",
+    "shariaScore": 9,
+    "shareScore": 6,
+    "notes": [
+      "SYARIAT: secara umum aman. Arab, terjemahan, dan sumbernya sudah tepat: HR. Bukhari 6416 (Nabi memegang pundak Ibnu Umar), Al-Fajr 1–13, 15–16, 17–20, 21–26, dan 27–30, QS. Al-Hijr 48, HR. Bukhari 1 / Muslim 1907, dan QS. Al-Baqarah 201. Penjelasan Ibnu Katsir juga sesuai: panggilan itu diucapkan saat wafat dan pada hari kiamat, jiwa yang tenang artinya jiwa yang tetap bersama kebenaran, 'li hayati' artinya hidup di akhirat, dan kemuliaan ada pada taat saat lapang maupun sempit. Naskah tidak memakai asbabun nuzul. Itu keputusan yang BENAR, karena riwayat tentang Hamzah, Utsman, atau Abu Bakr untuk ayat 27–30 sanadnya lemah atau mursal. Jangan ditambahkan, dan judul jangan diberi kata 'asbabun nuzul'.",
+      "BEAT 1 (hook): kalimat pertama 'Ada satu panggilan dari Allah.' belum menyebut perasaan atau kejadian penonton. Kata 'capek' juga masih umum. Padahal naskah-naskah terbaru sudah beruntun membahas beban dunia ('Pusing mikirin besok', 'Jam dua pagi menghitung gaji', 'Lagi di fase sulit'). Jadi pembukanya harus langsung berupa kejadian yang khas. Usulan narasi: 'Tagihan masuk, cucian numpuk, anak rewel. Semua di satu pagi.' lalu 'Di ujung surat Al-Fajr, ada panggilan yang kamu tunggu.' Usulan teks layar: 'Satu panggilan Allah untuk hati yang lelah dengan dunia.' Hindari bentuk 'Capek…?'.",
+      "BEAT 2–4: adegannya sudah bagus (tagihan listrik, PR anak, chat kerjaan). Supaya hook tidak mengulang isi beat 2, pindahkan 'tagihan listrik' ke hook, lalu buka beat 2 dengan adegan lain, misalnya 'Belum jam tujuh, kamu sudah teriak tiga kali.'",
+      "BEAT 12: kalimat 'Hidup yang ia sesali ternyata hidup setelah pulang.' membingungkan karena harus dibaca dua kali. Ganti dengan: 'Hidup yang ia maksud adalah hidup di akhirat. Bukan hidup di dunia.'",
+      "BEAT 15: 'jiwa yang mantap, dan teguh bersama kebenaran' terasa seperti bahasa kitab. Sederhanakan jadi: 'Jiwa yang tenang itu hatinya mantap di jalan yang benar.'",
+      "BEAT 16: kata 'rida' belum dijelaskan. Tambahkan satu kalimat pendek: 'Rida artinya menerima dengan lapang hati.' Teks Arab di beat ini juga perlu dibetulkan. Sekarang yang tampil adalah Al-Hijr 48, padahal teks layarnya tentang rida (Al-Fajr 28), sehingga penonton bisa mengira Arab itu ayat rida. Pecah jadi dua beat: (a) rida, dengan Arab 'رَاضِيَةً مَّرْضِيَّةً' dan sumber QS. Al-Fajr: 28; (b) 'Di surga, tidak ada lagi rasa lelah', dengan Arab Al-Hijr 48 dan sumber QS. Al-Hijr: 48.",
+      "BEAT 10: hanya tiga dari empat kebiasaan di ayat 17–20 yang disebut. Ini masih boleh. Tapi karena sumbernya ayat 17–20, sebaiknya tambahkan 'Memakan harta warisan dengan rakus' agar lengkap dan setia pada ayat.",
+      "Alur dan durasi sudah baik: hook → capek dunia → orang yang sedang dalam perjalanan → isi surat dari awal sampai ayat 27–30 → langkah → ajakan. Ada kalimat yang membuat penonton bertahan di 30 detik pertama ('Kita akan sampai ke sana'). Jumlah kata sekitar 480, tidak ada kata 'Dia', dan tidak ada kalimat template. CTA sudah lembut dan mengajak kembali kepada Allah tanpa minta share, like, atau follow. Pertahankan semua ini.",
+      "Kalimat yang layak di-screenshot sudah ada ('Tidak ada musafir yang membangun rumah di terminal.' dan 'Jiwa yang tenang bukan jiwa tanpa masalah.'). Kalimat ini sebaiknya dipakai juga sebagai teks thumbnail atau judul pendek, karena lebih khas daripada 'Wahai Jiwa yang Tenang' yang sudah banyak dipakai akun lain."
+    ]
+  }
+}

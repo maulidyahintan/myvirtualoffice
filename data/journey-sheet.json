@@ -202,10 +202,10 @@
     "journey-belum-dikaruniai-anak-ul3c": {
       "row": 17,
       "ticks": [
-        false,
-        false,
         true,
-        false,
+        true,
+        true,
+        true,
         false,
         false,
         false,
