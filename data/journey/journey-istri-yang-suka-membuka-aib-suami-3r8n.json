@@ -2,7 +2,7 @@
   "id": "journey-istri-yang-suka-membuka-aib-suami-3r8n",
   "status": "ready",
   "created": "2026-12-21T07:20:27.047Z",
-  "updated": "2026-12-22T11:55:58.000Z",
+  "updated": "2026-12-23T14:00:52.035Z",
   "idea": {
     "theme": "istri yang suka membuka aib suami",
     "feeling": "menceritakan kesana kesini kekurangan suami",
@@ -220,6 +220,26 @@
       "time": "2026-12-22T11:55:58.000Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 4 acara"
+    },
+    {
+      "time": "2026-12-23T13:59:52.857Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-23T14:00:18.503Z",
+      "by": "video-creator",
+      "message": "Reel & carousel dirender ulang; status tetap"
+    },
+    {
+      "time": "2026-12-23T14:00:50.128Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (9 file)"
+    },
+    {
+      "time": "2026-12-23T14:00:52.035Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
     }
   ],
   "script": {
@@ -240,7 +260,8 @@
         "narration": "Allah berfirman, istri adalah pakaian bagi suaminya. Suami juga pakaian bagi istrinya.",
         "onScreen": "Kalian saling menjadi pakaian.",
         "arabic": "هُنَّ لِبَاسٌ لَّكُمْ وَأَنتُمْ لِبَاسٌ لَّهُنَّ",
-        "source": "QS. Al-Baqarah: 187"
+        "source": "QS. Al-Baqarah: 187",
+        "translation": "Mereka (para istri) adalah pakaian bagimu, dan kamu adalah pakaian bagi mereka."
       },
       {
         "kind": "feeling",
@@ -258,7 +279,8 @@
         "narration": "Hari ini, adukan dulu kepada Allah, sebelum cerita ke siapa pun. Seperti Nabi Ya'qub, yang mengadu hanya kepada Allah. Bukan berarti dipendam sendiri. Butuh bantuan? Pilih satu orang amanah yang bisa menolong.",
         "onScreen": "Adukan dulu kepada Allah, sebelum cerita ke siapa pun.",
         "arabic": "إِنَّمَا أَشْكُو بَثِّي وَحُزْنِي إِلَى اللَّهِ",
-        "source": "QS. Yusuf: 86"
+        "source": "QS. Yusuf: 86",
+        "translation": "Sesungguhnya hanya kepada Allah aku mengadukan kesusahan dan kesedihanku."
       },
       {
         "kind": "cta",
@@ -491,7 +513,7 @@
   "drive": {
     "folderId": "1j-5q_PW8POZK_bApmqqCahQupzoxEdGQ",
     "url": "https://drive.google.com/drive/folders/1j-5q_PW8POZK_bApmqqCahQupzoxEdGQ",
-    "uploadedAt": "2026-12-22T11:55:55.334Z",
+    "uploadedAt": "2026-12-23T14:00:50.128Z",
     "files": {
       "reel.mp4": "1_V316cYjAgTKjFWWGQ2HBheNTGdaWV2Z",
       "slide-01.jpg": "1aoP9utqLqWuQcBHSZp3PDbEB79amOyAv",
@@ -511,6 +533,7 @@
       "reel-tiktok": "84nb8k7igft7fcje7bbiutpcr0",
       "carousel": "ojv4d7gccn2vjce8c89uri5070"
     },
-    "syncedAt": "2026-12-22T11:55:58.000Z"
-  }
+    "syncedAt": "2026-12-23T14:00:52.035Z"
+  },
+  "note": "Reel & carousel dirender ulang; status tetap"
 }

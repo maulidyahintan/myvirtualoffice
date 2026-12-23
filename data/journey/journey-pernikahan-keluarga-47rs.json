@@ -1,8 +1,8 @@
 {
   "id": "journey-pernikahan-keluarga-47rs",
-  "status": "idea",
+  "status": "needs_script_approval",
   "created": "2026-12-22T04:20:31.192Z",
-  "updated": "2026-12-22T04:20:31.192Z",
+  "updated": "2026-12-23T11:02:02.783Z",
   "idea": {
     "theme": "pernikahan & keluarga",
     "feeling": "nikah udah beberapa tahun, tapi rumah rasanya dingin. Ngobrol sama suami cuma soal tagihan dan jadwal anak. Aku kangen rumah yang hangat, tapi nggak tahu mulai dari mana",
@@ -14,6 +14,154 @@
       "time": "2026-12-22T04:20:31.192Z",
       "by": "riset",
       "message": "Ide: nikah udah beberapa tahun, tapi rumah rasanya dingin. Ngobrol sama suami cuma soal tagihan dan jadwal anak. Aku kangen rumah yang hangat, tapi nggak tahu mulai dari mana"
+    },
+    {
+      "time": "2026-12-23T11:00:41.061Z",
+      "by": "pemilik",
+      "message": "Ide dipilih; mulai ditulis"
+    },
+    {
+      "time": "2026-12-23T11:00:41.807Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-23T11:02:02.783Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
     }
-  ]
+  ],
+  "note": "Naskah siap diperiksa",
+  "script": {
+    "title": "Rumah terasa dingin, obrolan dengan pasangan cuma soal tagihan: doa penyejuk mata (QS. Al-Furqan: 74)",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "\"Token udah diisi?\" \"Udah.\" Cuma itu obrolan kalian seharian? Allah ajarkan doanya.",
+        "onScreen": "Ngobrol sama pasangan cuma soal tagihan?"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Nikah sudah beberapa tahun. Yang dibahas cuma cicilan, dan jadwal anak. Duduk berdua, tapi sibuk HP masing-masing. Kangen rumah yang hangat, tapi bingung mulai dari mana.",
+        "onScreen": "Serumah, sekamar, tapi rasanya seperti teman sekos."
+      },
+      {
+        "kind": "verse",
+        "narration": "Allah mengabadikan doa hamba-hamba Yang Maha Pengasih. Ya Tuhan kami, jadikan pasangan dan anak kami penyejuk mata. Jadikan kami teladan, bagi orang yang bertakwa.",
+        "onScreen": "Doa hamba pilihan Allah: pasangan dan anak, penyejuk mata.",
+        "arabic": "وَالَّذِينَ يَقُولُونَ رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا",
+        "source": "QS. Al-Furqan: 74"
+      },
+      {
+        "kind": "story",
+        "narration": "Penyejuk mata itu apa? Seorang ulama menjawab, saat kita melihat pasangan dan anak taat kepada Allah. Bukan rumah sempurna, seperti di media sosial. Dan rasa hangat itu, boleh diminta. Allah yang memegang hati kalian berdua.",
+        "onScreen": "Rumah hangat bukan cuma hasil usaha. Kehangatan itu bisa diminta.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Furqan: 74 (penjelasan Hasan Al-Bashri)"
+      },
+      {
+        "kind": "step",
+        "narration": "Mulai dari kita. Doakan dia dulu, sebelum menuntutnya. Malam ini, setelah shalat atau sebelum tidur, baca doa ini sekali. Sebut nama pasangan dan anakmu, dalam hati.",
+        "onScreen": "Sudah sering menuntutnya. Sudahkah sekali saja mendoakannya?"
+      },
+      {
+        "kind": "cta",
+        "narration": "Yuk, kita minta kehangatan rumah, langsung kepada Allah.",
+        "onScreen": "Minta kehangatan rumahmu kepada Allah."
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Dan orang-orang yang berkata: Ya Tuhan kami, anugerahkanlah kepada kami pasangan kami dan keturunan kami sebagai penyejuk mata, dan jadikanlah kami pemimpin bagi orang-orang yang bertakwa.",
+        "source": "QS. Al-Furqan: 74 (bagian dari sifat 'ibadur-Rahman yang disebut mulai QS. Al-Furqan: 63)"
+      },
+      {
+        "text": "Hasan Al-Bashri ditanya tentang makna ayat ini, lalu menjelaskan: yaitu Allah memperlihatkan kepada seorang hamba muslim istrinya, saudaranya, dan kerabatnya dalam keadaan taat kepada Allah.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Furqan: 74"
+      },
+      {
+        "text": "Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa cinta dan kasih sayang.",
+        "source": "QS. Ar-Rum: 21"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "\"Token udah diisi?\" \"Udah.\"",
+        "body": "Cuma itu obrolan kalian seharian? Allah sendiri mengajarkan doanya."
+      },
+      {
+        "kind": "body",
+        "title": "Rumah yang mulai dingin",
+        "body": "Nikah sudah beberapa tahun. Yang dibahas cuma cicilan, tagihan, dan jadwal anak. Duduk berdua, tapi sibuk HP masing-masing. Kangen rumah yang hangat, tapi bingung mulai dari mana."
+      },
+      {
+        "kind": "verse",
+        "title": "Doa hamba-hamba pilihan Allah",
+        "body": "\"Ya Tuhan kami, anugerahkan kepada kami pasangan dan keturunan kami sebagai penyejuk mata, dan jadikan kami teladan bagi orang-orang yang bertakwa.\"",
+        "arabic": "رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا",
+        "source": "QS. Al-Furqan: 74"
+      },
+      {
+        "kind": "body",
+        "title": "Penyejuk mata itu apa?",
+        "body": "Hasan Al-Bashri menjelaskan: saat Allah memperlihatkan kepada kita pasangan dan keluarga kita taat kepada Allah. Ukurannya bukan rumah sempurna seperti di media sosial.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Furqan: 74"
+      },
+      {
+        "kind": "verse",
+        "title": "Rasa cinta itu dari Allah",
+        "body": "Allah yang menjadikan rasa cinta dan kasih sayang di antara suami dan istri. Jadi kehangatan rumah boleh, dan perlu, kita minta kepada Allah.",
+        "arabic": "وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً",
+        "source": "QS. Ar-Rum: 21"
+      },
+      {
+        "kind": "body",
+        "title": "Sudahkah kita mendoakannya?",
+        "body": "Sudah sering menuntutnya. Sudahkah sekali saja mendoakannya?"
+      },
+      {
+        "kind": "body",
+        "title": "Langkah kecil malam ini",
+        "body": "Setelah shalat atau sebelum tidur, baca doa ini satu kali. Sebut nama pasangan dan anakmu dalam hati. Mulai dari kita: doakan dia dulu, sebelum menuntutnya."
+      },
+      {
+        "kind": "cta",
+        "body": "Yuk, kita minta kehangatan rumah langsung kepada Allah, yang memegang hati kita semua."
+      }
+    ],
+    "caption": "\"Token udah diisi?\" \"Udah.\" Lalu hening lagi. Serumah, sekamar, tapi obrolan cuma soal cicilan dan jadwal anak. Kita kangen rumah yang hangat, tapi bingung harus mulai dari mana.\n\nAllah sendiri mengajarkan doa hamba-hamba pilihan-Nya: \"Ya Tuhan kami, anugerahkan kepada kami pasangan dan keturunan kami sebagai penyejuk mata, dan jadikan kami teladan bagi orang-orang yang bertakwa.\" (QS. Al-Furqan: 74)\n\nHasan Al-Bashri menjelaskan, penyejuk mata itu saat kita melihat pasangan dan keluarga kita taat kepada Allah (Tafsir Ibnu Katsir, QS. Al-Furqan: 74). Ukurannya bukan rumah sempurna seperti di media sosial. Rasa cinta dan kasih sayang pun Allah yang menumbuhkan (QS. Ar-Rum: 21).\n\nMalam ini, sebelum menuntut apa pun darinya, coba doakan dia dulu. Serahkan hati kalian berdua kepada Allah, karena Allah yang paling tahu cara menghangatkan rumahmu kembali.",
+    "hashtags": [
+      "renunganislami",
+      "doapasangan",
+      "rumahtangga",
+      "pernikahanislami",
+      "keluargasakinah",
+      "doapenyejukhati",
+      "alfurqan74",
+      "rabbanahablana",
+      "suamiistri",
+      "nasihatpernikahan",
+      "pengingatdiri",
+      "quotesislami",
+      "muslimahindonesia",
+      "tasniejourney"
+    ],
+    "shortTitle": "Rumah Terasa Dingin dengan Pasangan? Doa Penyejuk Mata QS Al-Furqan 74",
+    "voice": "male"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "Syariat aman: teks Arab QS. Al-Furqan: 74 dan potongan QS. Ar-Rum: 21 sudah tepat. Makna di narasi setia pada ayatnya ('imam' = teladan dalam kebaikan, sesuai Ibnu Katsir). Penjelasan Hasan Al-Bashri memang ada di Tafsir Ibnu Katsir dan sumbernya dicantumkan. Narasi tidak memuat huruf Arab, tidak ada hadits yang diragukan, tidak ada visual sosok, dan tidak menyalahkan suami.",
+      "Hook: bentuknya potongan percakapan ('Token udah diisi?' 'Udah.'). Bentuk ini belum pernah dipakai di daftar naskah sebelumnya. Panjangnya 12 kata (batas 16) dan adegannya sangat 'ini rumahku banget'. Teks layar hook sudah tajam sebagai judul.",
+      "Catatan suara: dialog di hook diucapkan satu suara laki-laki. Pastikan ada jeda yang jelas antara 'Token udah diisi?' dan 'Udah.' supaya terdengar seperti dua orang, bukan satu kalimat.",
+      "Beat verse, saran opsional: 'Allah mengabadikan doa hamba-hamba Yang Maha Pengasih' agak baku. Bisa diganti 'Di Al-Qur'an, Allah menyimpan doa orang-orang yang Allah sayangi.' atau 'Allah sendiri yang menuliskan doa ini di Al-Qur'an.'",
+      "Beat feeling: koma di 'cuma cicilan, dan jadwal anak' terasa janggal. Lebih baik 'Yang dibahas cuma cicilan dan jadwal anak.'",
+      "Tema pernikahan sudah muncul di dua naskah terbaru (suami yang ceritanya ke mana-mana, suami yang perhitungan). Masalah di naskah ini berbeda (rumah terasa dingin), jadi tetap lolos. Untuk naskah berikutnya, selingi dulu dengan tema di luar rumah tangga.",
+      "Bagian yang kuat dan layak di-screenshot: 'Serumah, sekamar, tapi rasanya seperti teman sekos.' dan 'Sudah sering menuntutnya. Sudahkah sekali saja mendoakannya?' Ajakan penutup lembut, mengajak kembali kepada Allah, dan tidak meminta share atau like.",
+      "Kalimat template tidak ada. Semua menyebut 'Allah', bukan 'Dia', di narasi, teks layar, slide, dan caption (kata 'Dia' hanya ada di terjemahan pada evidences, dan bagian itu tidak tampil)."
+    ]
+  }
 }

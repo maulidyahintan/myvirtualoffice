@@ -1,8 +1,8 @@
 {
   "id": "journey-rezeki-pekerjaan-87or",
-  "status": "idea",
+  "status": "needs_script_approval",
   "created": "2026-12-21T06:27:55.755Z",
-  "updated": "2026-12-21T06:27:55.755Z",
+  "updated": "2026-12-23T11:03:31.316Z",
   "idea": {
     "theme": "rezeki & pekerjaan",
     "feeling": "aku udah kerja dari pagi sampai malam, lembur juga. Tapi hasilnya kok nggak sebanding, kayak lari di tempat. Capek banget, dan mulai mikir usahaku sia-sia",
@@ -14,6 +14,179 @@
       "time": "2026-12-21T06:27:55.755Z",
       "by": "riset",
       "message": "Ide: aku udah kerja dari pagi sampai malam, lembur juga. Tapi hasilnya kok nggak sebanding, kayak lari di tempat. Capek banget, dan mulai mikir usahaku sia-sia"
+    },
+    {
+      "time": "2026-12-23T11:00:52.543Z",
+      "by": "pemilik",
+      "message": "Ide dipilih; mulai ditulis"
+    },
+    {
+      "time": "2026-12-23T11:00:53.291Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-23T11:02:17.930Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-23T11:03:31.316Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
     }
-  ]
+  ],
+  "note": "Naskah siap diperiksa",
+  "script": {
+    "title": "Lembur terus, saldo tetap tipis: lari Hajar dan air yang datang dari arah lain",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Lembur terus, saldo tetap tipis? Seorang ibu lari tujuh kali, airnya muncul di tempat lain.",
+        "onScreen": "Lembur terus, saldo tetap tipis?"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Berangkat pagi, pulang anak sudah tidur. Tapi tanggal tua, dompet tetap kosong. Rasanya seperti lari di tempat.",
+        "onScreen": "Kerja pagi sampai malam, tapi rasanya lari di tempat."
+      },
+      {
+        "kind": "story",
+        "narration": "Dulu, Hajar, istri Nabi Ibrahim, ditinggal di lembah kering bersama bayinya. Bayinya menangis kehausan. Ia berlari bolak-balik, dari bukit Shafa ke Marwah. Tujuh kali. Tidak ada apa-apa.",
+        "onScreen": "Tujuh kali bolak-balik, di lembah tanpa air.",
+        "source": "HR. Bukhari no. 3364, dari Ibnu Abbas"
+      },
+      {
+        "kind": "story",
+        "narration": "Lalu air memancar di dekat bayinya. Bukan di bukit tempat ia berlari.",
+        "onScreen": "Air itu muncul bukan di tempat ia berlari.",
+        "source": "HR. Bukhari no. 3364, dari Ibnu Abbas"
+      },
+      {
+        "kind": "verse",
+        "narration": "Tapi larinya tidak sia-sia. Allah menjadikan Shafa dan Marwah tanda agama Allah. Sampai hari ini, jutaan orang mengulang langkahnya.",
+        "onScreen": "Shafa dan Marwah, tanda agama Allah.",
+        "arabic": "إِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَائِرِ اللَّهِ",
+        "source": "QS. Al-Baqarah: 158"
+      },
+      {
+        "kind": "step",
+        "narration": "Lari itu tugas kita. Dari mana airnya, itu urusan Allah.",
+        "onScreen": "Usahamu dicatat Allah, walau hasilnya datang dari arah lain.",
+        "source": "QS. Ali 'Imran: 195"
+      },
+      {
+        "kind": "step",
+        "narration": "Sebelum berangkat kerja, doakan keluargamu, seperti doa Nabi Ibrahim: Ya Allah, beri mereka rezeki dari buah-buahan, agar mereka bersyukur.",
+        "onScreen": "Sebelum berangkat, doakan keluargamu: Ya Allah, berilah mereka rezeki.",
+        "arabic": "وَارْزُقْهُم مِّنَ الثَّمَرَاتِ لَعَلَّهُمْ يَشْكُرُونَ",
+        "source": "QS. Ibrahim: 37; Tafsir Ibnu Katsir, QS. Ibrahim: 37"
+      },
+      {
+        "kind": "cta",
+        "narration": "Yuk, tetap melangkah, dan biarkan Allah yang memancarkan hasilnya.",
+        "onScreen": "Tetap melangkah. Biarkan Allah yang memancarkan hasilnya."
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Kisah Hajar berlari tujuh kali antara Shafa dan Marwah mencari air untuk Ismail, lalu air Zamzam memancar di dekat sang bayi. Nabi ﷺ bersabda: 'Itulah sa'i yang dilakukan manusia di antara keduanya.'",
+        "source": "HR. Bukhari no. 3364, dari Ibnu Abbas"
+      },
+      {
+        "text": "إِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَائِرِ اللَّهِ — Sungguh, Shafa dan Marwah adalah sebagian dari syiar (tanda-tanda agama) Allah.",
+        "source": "QS. Al-Baqarah: 158"
+      },
+      {
+        "text": "رَبَّنَا إِنِّي أَسْكَنتُ مِن ذُرِّيَّتِي بِوَادٍ غَيْرِ ذِي زَرْعٍ عِندَ بَيْتِكَ الْمُحَرَّمِ ... وَارْزُقْهُم مِّنَ الثَّمَرَاتِ لَعَلَّهُمْ يَشْكُرُونَ — Ya Tuhan kami, aku telah menempatkan sebagian keturunanku di lembah yang tidak bertanaman, di dekat rumah-Mu yang dihormati ... dan berilah mereka rezeki dari buah-buahan, mudah-mudahan mereka bersyukur.",
+        "source": "QS. Ibrahim: 37; Tafsir Ibnu Katsir, QS. Ibrahim: 37"
+      },
+      {
+        "text": "أَنِّي لَا أُضِيعُ عَمَلَ عَامِلٍ مِّنكُم مِّن ذَكَرٍ أَوْ أُنثَىٰ — Sungguh, Aku tidak menyia-nyiakan amal orang yang beramal di antara kamu, baik laki-laki maupun perempuan.",
+        "source": "QS. Ali 'Imran: 195"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Lembur terus, saldo tetap tipis?",
+        "body": "Seorang ibu pernah lari tujuh kali mencari air. Airnya justru muncul di tempat lain."
+      },
+      {
+        "kind": "body",
+        "title": "Rasanya lari di tempat",
+        "body": "Berangkat pagi, pulang anak sudah tidur. Lembur juga. Tapi tanggal tua, saldo tetap tipis. Lama-lama muncul pikiran: jangan-jangan usahaku sia-sia."
+      },
+      {
+        "kind": "body",
+        "title": "Tujuh kali berlari",
+        "body": "Hajar, istri Nabi Ibrahim, ditinggal di lembah kering bersama bayinya. Bayinya menangis kehausan. Ia berlari bolak-balik dari bukit Shafa ke Marwah. Tujuh kali. Tidak ada apa-apa.",
+        "source": "HR. Bukhari no. 3364"
+      },
+      {
+        "kind": "body",
+        "title": "Airnya datang dari arah lain",
+        "body": "Air justru memancar di dekat bayinya. Bukan di bukit tempat ia berlari. Itulah air Zamzam.",
+        "source": "HR. Bukhari no. 3364"
+      },
+      {
+        "kind": "verse",
+        "title": "Larinya tidak sia-sia",
+        "body": "\"Sungguh, Shafa dan Marwah adalah tanda agama Allah.\" Sampai hari ini, jutaan orang mengulang langkahnya dalam ibadah sa'i, saat haji dan umrah.",
+        "arabic": "إِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَائِرِ اللَّهِ",
+        "source": "QS. Al-Baqarah: 158; HR. Bukhari no. 3364"
+      },
+      {
+        "kind": "body",
+        "title": "Usahamu dicatat Allah",
+        "body": "Walau hasilnya datang dari arah yang berbeda dengan arah larimu. Lari itu tugas kita. Dari mana airnya, itu urusan Allah.",
+        "source": "QS. Ali 'Imran: 195"
+      },
+      {
+        "kind": "body",
+        "title": "Mulai hari ini",
+        "body": "Sebelum berangkat kerja, doakan keluargamu seperti doa Nabi Ibrahim untuk keluarganya: \"Berilah mereka rezeki dari buah-buahan, agar mereka bersyukur.\"",
+        "arabic": "وَارْزُقْهُم مِّنَ الثَّمَرَاتِ لَعَلَّهُمْ يَشْكُرُونَ",
+        "source": "QS. Ibrahim: 37"
+      },
+      {
+        "kind": "cta",
+        "body": "Yuk, tetap melangkah, dan biarkan Allah yang memancarkan hasilnya."
+      }
+    ],
+    "caption": "Berangkat pagi, pulang anak sudah tidur. Lembur juga. Tapi tanggal tua, saldo tetap tipis, dan pelan-pelan muncul pikiran: jangan-jangan semua usahaku sia-sia.\n\nHajar, istri Nabi Ibrahim, pernah berlari bolak-balik tujuh kali antara Shafa dan Marwah, mencari air untuk bayinya. Di bukit itu ia tidak menemukan apa-apa. Air justru memancar di dekat bayinya, di tempat yang tidak ia sangka (HR. Bukhari no. 3364). Tapi larinya tidak sia-sia. Allah menjadikan Shafa dan Marwah tanda agama Allah (QS. Al-Baqarah: 158), dan jutaan orang mengulang langkahnya dalam sa'i saat haji dan umrah.\n\nLari itu tugas kita, dari mana airnya itu urusan Allah. Sebelum berangkat kerja hari ini, doakan keluargamu seperti doa Nabi Ibrahim: \"Berilah mereka rezeki dari buah-buahan, agar mereka bersyukur\" (QS. Ibrahim: 37).\n\nMari tetap melangkah, dan serahkan hasilnya kepada Allah. Allah sendiri berjanji tidak menyia-nyiakan amal orang yang beramal (QS. Ali 'Imran: 195).",
+    "hashtags": [
+      "renunganislami",
+      "rezeki",
+      "ikhtiar",
+      "tawakal",
+      "kisahhajar",
+      "airzamzam",
+      "safamarwah",
+      "sai",
+      "doarezeki",
+      "kerjaadalahibadah",
+      "motivasiislami",
+      "pengingatdiri",
+      "alquran",
+      "nasihatislam",
+      "tasniejourney"
+    ],
+    "shortTitle": "Lembur Terus, Saldo Tetap Tipis? Kisah Hajar & Air Zamzam",
+    "voice": "male"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "Syariat aman. Kisah Hajar berlari tujuh kali, air yang memancar di dekat bayinya, dan sabda 'itulah sa'i manusia di antara keduanya' sesuai dengan HR. Bukhari no. 3364. Teks Arab dan makna QS. Al-Baqarah: 158 dan QS. Ibrahim: 37 benar. QS. Ali 'Imran: 195 ('Aku tidak menyia-nyiakan amal') juga tepat sebagai dasar beat step. Tidak ada huruf Arab atau transliterasi di narasi. Tidak ada penggambaran Hajar, Ismail, atau malaikat.",
+      "Hook kuat. Kalimat pertama hanya 5 kata ('Lembur terus, saldo tetap tipis?') dan seluruh hook 16 kata. Masalahnya langsung disebut, dan teaser 'airnya muncul di tempat lain' membuat orang ingin terus menonton. Bentuknya juga beda dari hook lama yang memakai pola '…? Ada ayat/kisah untukmu.'",
+      "Masalahnya beda dari naskah rezeki sebelumnya. Naskah 'jam dua pagi menghitung gaji' tentang cemas memikirkan masa depan, dan naskah 'lamaran ditolak' tentang belum punya kerja. Naskah ini tentang kerja keras yang hasilnya terasa tidak sebanding. Gambaran 'berangkat pagi, pulang anak sudah tidur' dan 'tanggal tua' sangat khas dan gampang membuat orang merasa 'ini aku banget'.",
+      "Kalimat 'Lari itu tugas kita. Dari mana airnya, itu urusan Allah.' layak di-screenshot. Sebaiknya dipakai juga sebagai judul slide 6 (sekarang 'Usahamu dicatat Allah').",
+      "Saran opsional untuk beat step 1: tambahkan satu kalimat pendek tentang niat, sesuai angle di ide, misalnya 'Niatkan kerjamu untuk Allah. Maka tidak ada langkah yang sia-sia.' Dengan begitu janji QS. Ali 'Imran: 195 (amal yang tidak disia-siakan) lebih jelas tersambung ke pekerjaan dunia.",
+      "Saran kecil di beat feeling: 'dompet tetap kosong' agak berlebihan dan tidak sama dengan hook yang bilang 'tipis'. Ganti dengan 'saldo tetap tipis' supaya konsisten dan tidak terasa dramatis.",
+      "Saran opsional untuk beat story 1: di riwayat yang sama, Hajar sempat berkata bahwa Allah tidak akan menelantarkan mereka. Kalimat ini bisa memperkuat pesan tawakal kalau durasinya cukup, misalnya 'Hajar yakin, Allah tidak akan menelantarkan mereka.' dengan source HR. Bukhari no. 3364."
+    ]
+  }
 }

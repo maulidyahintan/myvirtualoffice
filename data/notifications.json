@@ -1,5 +1,14 @@
 [
   {
+    "id": "2a1da79d-fddb-43b1-8411-e2f7fffbe413",
+    "time": "2026-12-23T13:56:22.613Z",
+    "kind": "error",
+    "title": "Gagal mengirim ke Facebook: Adab Minta Izin Sebelum Pergi | Mamas Main Tanpa Izin Ibu",
+    "message": "Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+    "link": "/episode/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67",
+    "read": false
+  },
+  {
     "id": "6d75766e-1e43-4d49-8703-6ecd8b887ef3",
     "time": "2026-12-23T06:17:04.107Z",
     "kind": "error",

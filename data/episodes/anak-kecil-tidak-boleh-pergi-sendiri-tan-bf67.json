@@ -1,8 +1,8 @@
 {
   "id": "anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67",
   "created": "2026-12-18T06:59:45.579Z",
-  "modified": "2026-12-23T10:02:13.477Z",
-  "status": "needs_video_approval",
+  "modified": "2026-12-23T13:56:22.612Z",
+  "status": "scheduled",
   "idea": {
     "title": "Anak kecil tidak boleh pergi sendiri tanpa orang dewasa",
     "series": "asbabun-nuzul",
@@ -398,10 +398,40 @@
       "time": "2026-12-23T10:02:13.477Z",
       "by": "video-creator",
       "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-23T13:55:03.277Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-25 16:00"
+    },
+    {
+      "time": "2026-12-23T13:55:04.208Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-23T13:56:20.747Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Asbabun Nuzul\""
+    },
+    {
+      "time": "2026-12-23T13:56:20.749Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-25T09:00:00.000Z"
+    },
+    {
+      "time": "2026-12-23T13:56:20.751Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-12-23T13:56:22.612Z",
+      "by": "channel-manager",
+      "message": "Gagal mengirim ke Facebook: Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
     }
   ],
   "twin": "anak-kecil-tidak-boleh-pergi-sendiri-tan-4fdb",
-  "statusNote": "Video siap ditonton & disetujui",
+  "statusNote": "Terjadwal tayang 2026-12-25T09:00:00.000Z",
   "script": {
     "title": "Mamas Pergi Tanpa Izin! Kenapa Harus Izin Ibu Dulu?",
     "summary": "Ibu selesai memasak kejutan untuk Mamas, tapi Mamas tidak ada di rumah. Ibu mencari ke ruang tamu, halaman, sampai ke rumah Ali. Di ruang tamu, Ibu malah menemukan Mochi di bawah selimut di sofa, dengan kaus kaki Mamas di kepalanya. Ternyata Mamas pergi main bola dengan Ali ke taman bermain tanpa izin. Di sana bola menggelinding ke dekat jalan, motor lewat, dan Mamas jadi takut karena tidak ada orang dewasa. Ibu datang, memeluk Mamas, lalu menjelaskan: Allah memang menjaga kita, tapi Allah juga menyuruh kita berhati-hati. Ibu bercerita tentang kaum muslimin yang menggali parit bersama Rasulullah ﷺ. Ahli tafsir mengaitkan kisah itu dengan QS. An-Nur ayat 62: orang beriman tidak pergi sebelum meminta izin. Mamas minta maaf dan berjanji selalu izin dulu. Di akhir terjawab apa kejutan masakan Ibu, dan Mamas melepas kaus kaki dari kepala Mochi dengan lembut.",
@@ -1613,5 +1643,15 @@
       }
     ],
     "time": "2026-12-23T10:02:13.475Z"
+  },
+  "selectedSchedule": "2026-12-25T09:00:00.000Z",
+  "youtube": {
+    "videoId": "Xe20Gd9HelI",
+    "url": "https://www.youtube.com/watch?v=Xe20Gd9HelI",
+    "publishTime": "2026-12-25T09:00:00.000Z",
+    "playlist": {
+      "name": "Asbabun Nuzul",
+      "id": "PLD-usmJsNuYc"
+    }
   }
 }

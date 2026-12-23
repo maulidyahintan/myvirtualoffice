@@ -2,7 +2,7 @@
   "id": "journey-prasangka-perempuan-itu-bisikan-setan-lwcy",
   "status": "ready",
   "created": "2026-12-19T02:23:17.266Z",
-  "updated": "2026-12-21T12:45:50.195Z",
+  "updated": "2026-12-23T14:07:49.461Z",
   "idea": {
     "theme": "prasangka perempuan itu bisikan setan",
     "feeling": "kadang sebagai perempuan kita cuma berprasangka, misal \"ehh ko si dia sinis ya…",
@@ -210,6 +210,26 @@
       "time": "2026-12-21T12:45:50.195Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 3 acara"
+    },
+    {
+      "time": "2026-12-23T14:06:07.507Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-23T14:07:09.345Z",
+      "by": "video-creator",
+      "message": "Reel & carousel dirender ulang; status tetap"
+    },
+    {
+      "time": "2026-12-23T14:07:48.098Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-23T14:07:49.461Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
     }
   ],
   "script": {
@@ -230,7 +250,8 @@
         "narration": "Allah mengajarkan kita berlindung, dari kejahatan bisikan yang bersembunyi, yang berbisik ke dalam dada manusia, dari golongan jin dan manusia.",
         "onScreen": "Berlindung dari bisikan yang berbisik di dalam dada",
         "arabic": "مِن شَرِّ ٱلْوَسْوَاسِ ٱلْخَنَّاسِ ۝ ٱلَّذِى يُوَسْوِسُ فِى صُدُورِ ٱلنَّاسِ ۝ مِنَ ٱلْجِنَّةِ وَٱلنَّاسِ",
-        "source": "QS. An-Nas: 4–6"
+        "source": "QS. An-Nas: 4–6",
+        "translation": "Dari kejahatan (bisikan) setan yang bersembunyi, yang membisikkan (kejahatan) ke dalam dada manusia, dari (golongan) jin dan manusia."
       },
       {
         "kind": "story",
@@ -490,7 +511,7 @@
   "drive": {
     "folderId": "1EKHyvcmG5gyVqA5HfSPO02w_19FvM3bI",
     "url": "https://drive.google.com/drive/folders/1EKHyvcmG5gyVqA5HfSPO02w_19FvM3bI",
-    "uploadedAt": "2026-12-20T10:58:13.914Z",
+    "uploadedAt": "2026-12-23T14:07:48.098Z",
     "files": {
       "reel.mp4": "1sEHAb1Icfz_HcirzXo4NRucyYwR68Scl",
       "slide-01.jpg": "1yc-1inHQQ1qSzbRNVmY0AbNq9DN5cP0v",
@@ -510,9 +531,10 @@
       "reel-tiktok": "625vvr2c45qv7q5ddfffva280k",
       "carousel": "24793t372prhp1s1cmq2unj2a0"
     },
-    "syncedAt": "2026-12-21T12:45:50.195Z"
+    "syncedAt": "2026-12-23T14:07:49.461Z"
   },
   "postingPlan": "noon",
   "carouselPosted": {},
-  "carouselAt": "2026-12-23T21:30"
+  "carouselAt": "2026-12-23T21:30",
+  "note": "Reel & carousel dirender ulang; status tetap"
 }

@@ -1,8 +1,8 @@
 {
   "id": "journey-menjadi-ibu-v0ko",
-  "status": "idea",
+  "status": "needs_script_approval",
   "created": "2026-12-23T01:13:04.680Z",
-  "updated": "2026-12-23T01:13:04.680Z",
+  "updated": "2026-12-23T11:03:06.710Z",
   "idea": {
     "theme": "menjadi ibu",
     "feeling": "habis bentak anak gara-gara susu tumpah atau PR nggak dikerjain. Malamnya lihat dia tidur pulas, aku nyesel banget. Besok kejadian lagi.",
@@ -14,6 +14,174 @@
       "time": "2026-12-23T01:13:04.680Z",
       "by": "riset",
       "message": "Ide: habis bentak anak gara-gara susu tumpah atau PR nggak dikerjain. Malamnya lihat dia tidur pulas, aku nyesel banget. Besok kejadian lagi."
+    },
+    {
+      "time": "2026-12-23T11:00:36.609Z",
+      "by": "pemilik",
+      "message": "Ide dipilih; mulai ditulis"
+    },
+    {
+      "time": "2026-12-23T11:00:37.620Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-23T11:02:00.559Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-23T11:03:06.710Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
     }
-  ]
+  ],
+  "note": "Naskah siap diperiksa",
+  "script": {
+    "title": "Habis Bentak Anak, Malamnya Cuma Bisa Lihat Dia Tidur: Cara Luqman Menegur dengan \"Wahai Anakku\" (QS. Luqman: 13–17)",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Susu tumpah, lalu anak kena bentak? Luqman menegur anaknya dengan cara lain.",
+        "onScreen": "Susu tumpah, anak kena bentak?"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Gelas jatuh, lantai lengket, PR belum disentuh. Suara kita naik. Malamnya, lihat dia tidur pulas, hati rasanya diremas. Besok, kejadian lagi.",
+        "onScreen": "Malamnya nyesel. Besoknya terulang lagi."
+      },
+      {
+        "kind": "verse",
+        "narration": "Luqman menasihati anaknya: wahai anakku, jangan menyekutukan Allah. Itu kezaliman yang sangat besar.",
+        "onScreen": "\"Wahai anakku…\" — cara Luqman membuka nasihat",
+        "arabic": "وَإِذْ قَالَ لُقْمَانُ لِابْنِهِ وَهُوَ يَعِظُهُ يَا بُنَيَّ لَا تُشْرِكْ بِاللَّهِ ۖ إِنَّ الشِّرْكَ لَظُلْمٌ عَظِيمٌ",
+        "source": "QS. Luqman: 13"
+      },
+      {
+        "kind": "story",
+        "narration": "Nasihatnya berat. Tapi Luqman berkali-kali memanggil, wahai anakku. Saat menyuruh shalat dan sabar, panggilannya tetap sama. Teguran tetap ada, caranya yang membuat nasihat masuk.",
+        "onScreen": "Nasihat berat, dibuka dengan panggilan sayang",
+        "source": "QS. Luqman: 16–17; Tafsir Ibnu Katsir, QS. Luqman: 13–19"
+      },
+      {
+        "kind": "step",
+        "narration": "Hari ini, coba tarik satu napas sebelum menegur. Panggil dulu, Nak, sayangnya Ibu, baru bilang masalahnya.",
+        "onScreen": "Tarik napas. Panggil dengan sayang. Baru tegur."
+      },
+      {
+        "kind": "step",
+        "narration": "Kalau sudah telanjur membentak, minta maaf sebelum dia tidur. Maaf ya, tadi Ibu marahnya kebesaran. Anak belajar minta maaf, dari melihat orang tuanya.",
+        "onScreen": "\"Maaf ya, tadi Ibu marahnya kebesaran.\""
+      },
+      {
+        "kind": "cta",
+        "narration": "Allah Maha Lembut, dan mencintai kelembutan. Yuk, minta kepada Allah hati yang lebih lembut.",
+        "onScreen": "Minta kepada Allah hati yang lebih lembut",
+        "source": "HR. Muslim no. 2593, dari Aisyah"
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Dan (ingatlah) ketika Luqman berkata kepada anaknya, ketika dia memberi nasihat kepadanya: \"Wahai anakku, janganlah engkau menyekutukan Allah. Sungguh, menyekutukan Allah itu benar-benar kezaliman yang besar.\"",
+        "source": "QS. Luqman: 13"
+      },
+      {
+        "text": "\"Wahai anakku, sungguh jika ada (suatu perbuatan) seberat biji sawi, dan berada dalam batu, di langit, atau di bumi, niscaya Allah akan memberinya (balasan). Sungguh, Allah Mahahalus, Mahateliti.\"",
+        "source": "QS. Luqman: 16"
+      },
+      {
+        "text": "\"Wahai anakku, laksanakanlah shalat, suruhlah (manusia) berbuat yang makruf dan cegahlah (mereka) dari yang mungkar, dan bersabarlah terhadap apa yang menimpamu. Sungguh, yang demikian itu termasuk perkara yang penting.\"",
+        "source": "QS. Luqman: 17"
+      },
+      {
+        "text": "Luqman menasihati anaknya, orang yang paling ia cintai dan paling layak diberi ilmu terbaik, dimulai dari perkara paling penting: tauhid, lalu shalat, amar makruf, dan sabar.",
+        "source": "Tafsir Ibnu Katsir, QS. Luqman: 13–19"
+      },
+      {
+        "text": "\"Sungguh, kelembutan tidak ada pada sesuatu kecuali menghiasinya, dan tidaklah kelembutan dicabut dari sesuatu kecuali memperburuknya.\"",
+        "source": "HR. Muslim no. 2594, dari Aisyah"
+      },
+      {
+        "text": "\"Wahai Aisyah, sungguh Allah Maha Lembut dan mencintai kelembutan.\"",
+        "source": "HR. Muslim no. 2593, dari Aisyah"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Susu tumpah, anak kena bentak?",
+        "body": "Malamnya nyesel lihat dia tidur. Besoknya terulang lagi. Luqman punya cara menegur yang lain."
+      },
+      {
+        "kind": "body",
+        "title": "Kejadiannya selalu mirip",
+        "body": "Gelas jatuh, lantai lengket, PR belum disentuh. Suara kita naik. Malamnya, lihat dia tidur pulas, hati rasanya diremas. Lalu kita usap kepalanya, minta maaf dalam hati."
+      },
+      {
+        "kind": "verse",
+        "title": "Cara Luqman membuka nasihat",
+        "body": "\"Wahai anakku, janganlah engkau menyekutukan Allah. Sungguh, menyekutukan Allah itu kezaliman yang besar.\"",
+        "arabic": "وَإِذْ قَالَ لُقْمَانُ لِابْنِهِ وَهُوَ يَعِظُهُ يَا بُنَيَّ لَا تُشْرِكْ بِاللَّهِ ۖ إِنَّ الشِّرْكَ لَظُلْمٌ عَظِيمٌ",
+        "source": "QS. Luqman: 13"
+      },
+      {
+        "kind": "body",
+        "title": "Nasihat berat, panggilan lembut",
+        "body": "Soal tauhid, shalat, dan sabar, Luqman selalu memulai dengan \"wahai anakku\". Teguran tetap ada. Tapi caranya yang membuat nasihat masuk ke hati.",
+        "source": "QS. Luqman: 13, 16–17; Tafsir Ibnu Katsir, QS. Luqman: 13–19"
+      },
+      {
+        "kind": "body",
+        "body": "Bentakan bikin anak takut.\nKelembutan bikin anak paham."
+      },
+      {
+        "kind": "verse",
+        "title": "Kelembutan itu menghiasi",
+        "body": "\"Sungguh, kelembutan tidak ada pada sesuatu kecuali menghiasinya, dan tidaklah kelembutan dicabut dari sesuatu kecuali memperburuknya.\"",
+        "arabic": "إِنَّ الرِّفْقَ لَا يَكُونُ فِي شَيْءٍ إِلَّا زَانَهُ، وَلَا يُنْزَعُ مِنْ شَيْءٍ إِلَّا شَانَهُ",
+        "source": "HR. Muslim no. 2594, dari Aisyah"
+      },
+      {
+        "kind": "body",
+        "title": "Coba hari ini",
+        "body": "1. Tarik satu napas sebelum menegur. Panggil dulu: \"Nak, sayangnya Ibu…\", baru sampaikan masalahnya.\n2. Kalau telanjur membentak, minta maaf sebelum dia tidur: \"Maaf ya, tadi Ibu marahnya kebesaran.\""
+      },
+      {
+        "kind": "cta",
+        "body": "Allah Maha Lembut dan mencintai kelembutan. Yuk, minta kepada Allah hati yang lebih lembut untuk anak-anak kita.",
+        "source": "HR. Muslim no. 2593"
+      }
+    ],
+    "caption": "Susu tumpah, PR belum dikerjakan, dan suara kita sudah naik duluan. Malamnya, melihat dia tidur pulas, rasa nyesel itu datang. Besok, kejadian lagi.\n\nLuqman menasihati anaknya soal hal paling berat dalam hidup: tauhid, shalat, dan sabar. Tapi setiap nasihatnya dibuka dengan panggilan sayang, \"wahai anakku\" (QS. Luqman: 13, 16–17; Tafsir Ibnu Katsir). Teguran tetap perlu. Caranya yang membuat nasihat itu masuk.\n\nNabi ﷺ bersabda, kelembutan tidak ada pada sesuatu kecuali menghiasinya, dan kalau dicabut, semuanya jadi buruk (HR. Muslim no. 2594). Hari ini, coba tarik satu napas sebelum menegur. Kalau sudah telanjur membentak, minta maaf sebelum dia tidur.\n\nAllah Maha Lembut dan mencintai kelembutan (HR. Muslim no. 2593). Yuk, kita mohon kepada Allah hati yang lebih lembut, dan serahkan pendidikan anak-anak kita kepada Allah.",
+    "hashtags": [
+      "parenting islami",
+      "ibu muda",
+      "mendidik anak",
+      "marah pada anak",
+      "nasihat luqman",
+      "surat luqman",
+      "renungan islami",
+      "pengingat diri",
+      "kelembutan",
+      "orang tua muslim",
+      "keluarga sakinah",
+      "hadits shahih",
+      "tasniejourney",
+      "muhasabah"
+    ],
+    "shortTitle": "Habis Bentak Anak, Malamnya Cuma Bisa Lihat Dia Tidur? Cara Luqman Menegur",
+    "voice": "male"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "Syariat aman: teks Arab QS. Luqman: 13 benar, panggilan 'yā bunayya' memang ada di ayat 13, 16, 17; ringkasan Tafsir Ibnu Katsir sesuai (anak yang paling dicintai, dimulai dari tauhid); HR. Muslim 2594 dan 2593 dari Aisyah tepat, teks Arab dan maknanya benar. Tidak ada visualisasi sosok, tidak ada huruf Arab/transliterasi di narasi, selalu menyebut 'Allah'.",
+      "Hook kuat dan berbeda dari postingan lain: 'Susu tumpah, lalu anak kena bentak?' (6 kata, seluruh hook 12 kata), kejadian spesifik, bentuk pasif tidak menghakimi ibu. Tidak ada kalimat template.",
+      "Gambaran khas masalah ('lantai lengket', 'PR belum disentuh', 'lihat dia tidur pulas'); langkah konkret dan bisa dilakukan hari ini; slide 5 ('Bentakan bikin anak takut. Kelembutan bikin anak paham.') dan kalimat 'Maaf ya, tadi Ibu marahnya kebesaran' layak di-screenshot. CTA lembut mengajak meminta kepada Allah, tanpa minta like/share.",
+      "Perbaikan kecil (opsional): slide 4 'Luqman selalu memulai dengan \"wahai anakku\"' dan caption 'setiap nasihatnya dibuka dengan panggilan sayang' sedikit berlebihan karena nasihat di ayat 18–19 tidak diawali 'yā bunayya'. Ganti jadi 'Luqman berkali-kali memulai dengan \"wahai anakku\"' dan 'nasihat-nasihatnya dibuka dengan panggilan sayang'.",
+      "Perbaikan kecil: samakan source slide CTA menjadi 'HR. Muslim no. 2593, dari Aisyah' seperti di beat CTA."
+    ]
+  }
 }

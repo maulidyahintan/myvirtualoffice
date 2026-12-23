@@ -1,8 +1,8 @@
 {
   "id": "journey-overthinking-cemas-masa-depan-qcus",
-  "status": "idea",
+  "status": "needs_script_approval",
   "created": "2026-12-16T13:19:35.572Z",
-  "updated": "2026-12-16T13:19:35.572Z",
+  "updated": "2026-12-23T11:04:29.187Z",
   "idea": {
     "theme": "overthinking & cemas masa depan",
     "feeling": "tiap malam otakku muter terus: 'gimana kalau nanti gagal? gimana kalau semua yang aku takutin beneran kejadian?' Aku udah berusaha, tapi hatiku tetap nggak tenang",
@@ -14,6 +14,154 @@
       "time": "2026-12-16T13:19:35.572Z",
       "by": "riset",
       "message": "Ide: tiap malam otakku muter terus: 'gimana kalau nanti gagal? gimana kalau semua yang aku takutin beneran kejadian?' Aku udah berusaha, tapi hatiku tetap nggak tenang"
+    },
+    {
+      "time": "2026-12-23T11:00:56.029Z",
+      "by": "pemilik",
+      "message": "Ide dipilih; mulai ditulis"
+    },
+    {
+      "time": "2026-12-23T11:00:56.794Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-23T11:01:47.062Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-23T11:02:51.021Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-2"
+    },
+    {
+      "time": "2026-12-23T11:04:29.187Z",
+      "by": "orchestrator",
+      "message": "Batas revisi otomatis tercapai — periksa catatan reviewer"
     }
-  ]
+  ],
+  "note": "Batas revisi otomatis tercapai — periksa catatan reviewer",
+  "script": {
+    "title": "Cemas sebelum sidang skripsi: \"Jangan sedih, Allah bersama kita\" (QS. At-Taubah: 40, kisah gua saat hijrah)",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Besok sidang, kepalamu sudah memutar skenario gagal? Di sebuah gua, ada jawabannya.",
+        "onScreen": "Besok sidang, kepala sibuk bayangin gagal?"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Slide sudah kamu buka sepuluh kali. Latihan juga sudah. Tapi kepala terus bertanya. Gimana kalau penguji tanya yang aku nggak tahu? Gimana kalau ayah ibu kecewa?",
+        "onScreen": "Slide dibuka sepuluh kali, tapi hati belum tenang"
+      },
+      {
+        "kind": "story",
+        "narration": "Saat hijrah, Nabi dan Abu Bakar bersembunyi di gua. Dari dalam, kaki para pengejar kelihatan. Abu Bakar bilang, kalau mereka melihat ke bawah, kita pasti ketahuan. Nabi menjawab, apa dugaanmu tentang dua orang, yang ketiganya Allah?",
+        "onScreen": "Dua orang di dalam gua, dan yang ketiga adalah Allah",
+        "source": "HR. Bukhari no. 3653 dan Muslim no. 2381, dari Abu Bakar"
+      },
+      {
+        "kind": "verse",
+        "narration": "Allah mengabadikan kalimat itu. Jangan sedih, Allah bersama kita. Lalu Allah menurunkan ketenangan-Nya.",
+        "onScreen": "Kamu tidak harus tahu hasilnya. Cukup tahu Allah bersamamu.",
+        "arabic": "إِذْ هُمَا فِى ٱلْغَارِ إِذْ يَقُولُ لِصَٰحِبِهِۦ لَا تَحْزَنْ إِنَّ ٱللَّهَ مَعَنَا ۖ فَأَنزَلَ ٱللَّهُ سَكِينَتَهُۥ عَلَيْهِ",
+        "source": "QS. At-Taubah: 40"
+      },
+      {
+        "kind": "step",
+        "narration": "Malam ini, tulis satu kekhawatiranmu di kertas. Di bawahnya, tulis satu hal yang bisa kamu siapkan sekarang. Kerjakan, lalu istirahat. Sisanya, titipkan kepada Allah.",
+        "onScreen": "Satu cemas, satu langkah hari ini. Sisanya titipkan kepada Allah."
+      },
+      {
+        "kind": "cta",
+        "narration": "Kita sudah berusaha. Mari serahkan hasilnya kepada Allah, biar hati lebih tenang.",
+        "onScreen": "Usahamu sudah. Hasilnya, serahkan kepada Allah."
+      }
+    ],
+    "evidences": [
+      {
+        "text": "...ketika keduanya berada di dalam gua, ketika dia berkata kepada temannya, 'Jangan engkau bersedih, sungguh Allah bersama kita.' Maka Allah menurunkan ketenangan-Nya kepadanya dan menguatkannya dengan bala tentara yang tidak kamu lihat...",
+        "source": "QS. At-Taubah: 40"
+      },
+      {
+        "text": "Abu Bakar berkata: Aku berkata kepada Nabi saat kami di dalam gua, 'Seandainya salah seorang dari mereka melihat ke bawah kakinya, pasti ia melihat kita.' Nabi menjawab, 'Apa dugaanmu, wahai Abu Bakar, tentang dua orang yang ketiganya adalah Allah?'",
+        "source": "HR. Bukhari no. 3653 dan Muslim no. 2381, dari Abu Bakar"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Besok sidang, kepala sibuk bayangin gagal?",
+        "body": "Di sebuah gua, ada kalimat yang menenangkan orang yang sedang sangat cemas."
+      },
+      {
+        "kind": "body",
+        "title": "Sudah siap, tapi belum tenang",
+        "body": "Slide sudah dibuka sepuluh kali. Latihan juga sudah. Tapi kepala terus bertanya: gimana kalau penguji tanya yang aku nggak tahu? Gimana kalau ayah ibu kecewa?"
+      },
+      {
+        "kind": "body",
+        "title": "Kaki pengejar di depan gua",
+        "body": "Saat hijrah, Nabi dan Abu Bakar bersembunyi di gua. Abu Bakar berkata, \"Kalau mereka melihat ke bawah, pasti kita terlihat.\" Nabi menjawab, \"Apa dugaanmu tentang dua orang, yang ketiganya Allah?\"",
+        "source": "HR. Bukhari no. 3653 dan Muslim no. 2381"
+      },
+      {
+        "kind": "verse",
+        "title": "Jangan sedih, Allah bersama kita",
+        "body": "Allah mengabadikan kalimat itu dalam Al-Qur'an. Lalu Allah menurunkan ketenangan-Nya.",
+        "arabic": "لَا تَحْزَنْ إِنَّ ٱللَّهَ مَعَنَا ۖ فَأَنزَلَ ٱللَّهُ سَكِينَتَهُۥ عَلَيْهِ",
+        "source": "QS. At-Taubah: 40"
+      },
+      {
+        "kind": "body",
+        "title": "Kamu cukup tahu langkah hari ini",
+        "body": "Mereka sudah berusaha, sampai bersembunyi di gua. Sisanya, Allah. Kamu tidak harus tahu hasilnya besok. Cukup tahu Allah bersamamu."
+      },
+      {
+        "kind": "body",
+        "title": "Coba malam ini",
+        "body": "Tulis satu kekhawatiranmu di kertas. Di bawahnya, tulis satu hal yang bisa kamu siapkan sekarang. Kerjakan, lalu istirahat. Tutup dengan doa bebas: \"Ya Allah, turunkan ketenangan-Mu ke hatiku.\""
+      },
+      {
+        "kind": "cta",
+        "body": "Usahamu sudah. Mari serahkan hasilnya kepada Allah, biar hati lebih tenang."
+      }
+    ],
+    "caption": "Besok sidang. Slide sudah dibuka berkali-kali, latihan juga sudah. Tapi kepala terus memutar skenario gagal: pertanyaan penguji yang nggak bisa dijawab, wajah ayah ibu yang kecewa.\n\nDulu, saat hijrah, Nabi dan Abu Bakar bersembunyi di sebuah gua. Dari dalam, kaki para pengejar terlihat. Abu Bakar berkata, \"Kalau mereka melihat ke bawah, pasti kita terlihat.\" Nabi menjawab, \"Apa dugaanmu tentang dua orang, yang ketiganya Allah?\" (HR. Bukhari no. 3653 dan Muslim no. 2381).\n\nAllah mengabadikan kalimat itu: \"Jangan sedih, sungguh Allah bersama kita.\" Lalu Allah menurunkan ketenangan-Nya (QS. At-Taubah: 40). Kita tidak harus tahu hasilnya besok. Cukup lakukan bagian kita hari ini: tulis satu kekhawatiran, lalu satu hal yang bisa disiapkan sekarang.\n\nMalam ini, setelah usaha selesai, mari berdoa pelan: \"Ya Allah, turunkan ketenangan-Mu ke hatiku.\" Lalu serahkan hasilnya kepada Allah, dan istirahatlah dengan tenang.",
+    "hashtags": [
+      "overthinking",
+      "cemas",
+      "sidangskripsi",
+      "mahasiswaakhir",
+      "takutgagal",
+      "latahzan",
+      "innallahamaana",
+      "attaubah40",
+      "kisahhijrah",
+      "tawakal",
+      "ketenanganhati",
+      "renunganislam",
+      "pengingatdiri",
+      "islamindonesia",
+      "tasniejourney"
+    ],
+    "shortTitle": "Cemas Sebelum Sidang Skripsi? Kalimat Nabi di Gua Ini Menenangkan",
+    "voice": "male"
+  },
+  "review": {
+    "decision": "revise",
+    "shariaScore": 8,
+    "shareScore": 7,
+    "notes": [
+      "Catatan umum: naskah tidak memakai kisah ibunda Musa (QS. Al-Qashash 7, 10, 13) dari ide. Itu tepat, karena postingan 'hati terasa kosong' sudah memakai ketiga ayat itu, dan Al-Qashash juga sudah dipakai di dua postingan lain. Ganti ke QS. At-Taubah: 40 dan kisah gua sudah sesuai aturan. Pemilik ide sebaiknya diberi tahu soal pergantian ini.",
+      "SYARIAT, beat 'verse' dan slide verse: 'Allah mengabadikan kalimat itu' muncul tepat setelah kalimat Nabi di hadits ('apa dugaanmu tentang dua orang, yang ketiganya Allah?'). Penonton jadi mengira kalimat hadits itulah yang ada di ayat. Padahal ayatnya merekam kalimat lain: 'Jangan sedih, sungguh Allah bersama kita.' Perbaiki narasi jadi: 'Allah mengabadikan peristiwa ini di Al-Qur'an. Nabi berkata, jangan sedih, Allah bersama kita. Lalu Allah menurunkan ketenangan-Nya.' Slide verse juga ganti jadi 'Allah mengabadikan peristiwa ini dalam Al-Qur'an.' Begitu juga di caption.",
+      "SYARIAT, beat 'story': kalimat 'Dari dalam, kaki para pengejar kelihatan' tidak ada di HR. Bukhari no. 3653. Isinya ada di riwayat lain, yaitu Abu Bakar mengangkat kepala lalu melihat kaki orang-orang itu (HR. Bukhari no. 3922). Tambahkan ke source: 'HR. Bukhari no. 3653 dan 3922, Muslim no. 2381, dari Abu Bakar'. Kalau tidak, hapus kalimat itu.",
+      "SYARIAT/VISUAL, beat 'story' dan slide 3: teks layar 'Dua orang di dalam gua...' dan judul 'Kaki pengejar di depan gua' mudah membuat visualnya diisi sosok manusia, siluet, atau jejak kaki tokoh. Tegaskan di arahan visual: cukup mulut gua yang kosong, batu, langit malam, dan cahaya. Jangan ada sosok, siluet, atau bayangan Nabi dan Abu Bakar.",
+      "BAHASA, beat 'story': 'Nabi menjawab, apa dugaanmu tentang dua orang, yang ketiganya Allah?' terasa kaku, dan orang awam bisa bingung membaca 'ketiganya Allah'. Versi sederhana yang tetap setia pada makna: 'Nabi menjawab, apa yang kamu khawatirkan dari dua orang, kalau Allah yang ketiga?' Bisa juga ditambah satu kalimat pendek: 'Maksudnya, Allah menjaga dan menolong mereka.' Makna 'bersama' sebagai penjagaan dan pertolongan ini sesuai Tafsir Ibnu Katsir.",
+      "HOOK: kalimat pertama sudah kuat dan spesifik ('Besok sidang, kepalamu sudah memutar skenario gagal?', 7 kata). Namun bentuknya, pertanyaan + 'Ada/di sebuah ... ada jawabannya', sama dengan banyak hook sebelumnya ('Ada makhluk kecil...', 'Ada kisah untukmu', 'Ada ayat tentang...'). Tema cemas soal hari esok juga baru dipakai di 'Pusing mikirin besok?' dan 'Jam dua pagi...'. Variasikan bentuknya, misalnya dengan potongan pikiran: 'Gimana kalau besok penguji tanya yang aku nggak tahu?' Teks layar hook boleh tetap.",
+      "BEAT 'step': doa bebas 'Ya Allah, turunkan ketenangan-Mu ke hatiku' hanya ada di slide dan caption, tidak ada di narasi. Masukkan ke narasi sebelum 'Sisanya, titipkan kepada Allah' supaya langkahnya utuh dan nyambung dengan kata 'ketenangan' di ayat.",
+      "Yang sudah baik dan perlu dipertahankan: kejadiannya khas ('slide dibuka sepuluh kali', 'ayah ibu kecewa'). Kalimatnya layak di-screenshot ('Kamu tidak harus tahu hasilnya. Cukup tahu Allah bersamamu.'). Ajakan penutup lembut tanpa meminta simpan, kirim, atau like. Tidak ada kalimat template. Narasi tidak berisi huruf Arab. Tidak ada kata 'Dia'. Suara laki-laki cocok."
+    ]
+  }
 }

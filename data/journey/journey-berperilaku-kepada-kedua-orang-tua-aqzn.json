@@ -2,7 +2,7 @@
   "id": "journey-berperilaku-kepada-kedua-orang-tua-aqzn",
   "status": "ready",
   "created": "2026-12-17T10:07:10.115Z",
-  "updated": "2026-12-21T15:35:07.583Z",
+  "updated": "2026-12-23T13:57:51.335Z",
   "idea": {
     "theme": "berperilaku kepada kedua orang tua",
     "feeling": "mungkin memang ketika kita semakin dewasa, pasti ada hal yang membuat kta tidak…",
@@ -105,6 +105,26 @@
       "time": "2026-12-21T15:35:07.583Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 3 acara"
+    },
+    {
+      "time": "2026-12-23T13:56:55.018Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-23T13:57:18.084Z",
+      "by": "video-creator",
+      "message": "Reel & carousel dirender ulang; status tetap"
+    },
+    {
+      "time": "2026-12-23T13:57:50.090Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (8 file)"
+    },
+    {
+      "time": "2026-12-23T13:57:51.335Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
     }
   ],
   "script": {
@@ -125,7 +145,8 @@
         "narration": "Allah berfirman, jika salah satu atau keduanya sudah lanjut usia di sisimu, jangan katakan ah kepada mereka, jangan membentak mereka, dan ucapkanlah perkataan yang mulia.",
         "onScreen": "Jangan katakan \"ah\", jangan membentak, ucapkan kata yang mulia.",
         "arabic": "إِمَّا يَبْلُغَنَّ عِندَكَ ٱلْكِبَرَ أَحَدُهُمَآ أَوْ كِلَاهُمَا فَلَا تَقُل لَّهُمَآ أُفٍّ وَلَا تَنْهَرْهُمَا وَقُل لَّهُمَا قَوْلًا كَرِيمًا",
-        "source": "QS. Al-Isra: 23"
+        "source": "QS. Al-Isra: 23",
+        "translation": "Jika salah seorang di antara keduanya atau kedua-duanya sampai berusia lanjut dalam pemeliharaanmu, maka sekali-kali janganlah engkau mengatakan kepada keduanya perkataan \"ah\" dan janganlah engkau membentak keduanya, dan ucapkanlah kepada keduanya perkataan yang mulia."
       },
       {
         "kind": "feeling",
@@ -137,7 +158,8 @@
         "narration": "Kalau emosi mulai naik, diam dulu sebentar. Tarik napas, lalu bisikkan doa ini. Ya Allah, sayangilah mereka, sebagaimana mereka mengasuhku waktu kecil.",
         "onScreen": "Diam sejenak, lalu doakan mereka.",
         "arabic": "رَّبِّ ٱرْحَمْهُمَا كَمَا رَبَّيَانِى صَغِيرًا",
-        "source": "QS. Al-Isra: 24"
+        "source": "QS. Al-Isra: 24",
+        "translation": "Wahai Tuhanku, sayangilah keduanya sebagaimana mereka berdua telah mendidik aku pada waktu kecil."
       },
       {
         "kind": "cta",
@@ -359,7 +381,7 @@
   "drive": {
     "folderId": "10T7Z3pPfdPqxoiBq_tt_jFf9ykMtowZZ",
     "url": "https://drive.google.com/drive/folders/10T7Z3pPfdPqxoiBq_tt_jFf9ykMtowZZ",
-    "uploadedAt": "2026-12-21T15:35:05.863Z",
+    "uploadedAt": "2026-12-23T13:57:50.090Z",
     "files": {
       "reel.mp4": "1ibKD6wIBjYjjhi3biVgsM-uDdzt4Ufih",
       "slide-01.jpg": "1QoZ4PaGLjGoCYfbbWqGjLcdjcd8dfuyU",
@@ -377,6 +399,7 @@
       "reel-tiktok": "tou5ia6jgqlnl14nattif68r1k",
       "carousel": "fdivfp4jkqrla4r0jra601oots"
     },
-    "syncedAt": "2026-12-21T15:35:07.583Z"
-  }
+    "syncedAt": "2026-12-23T13:57:51.335Z"
+  },
+  "note": "Reel & carousel dirender ulang; status tetap"
 }

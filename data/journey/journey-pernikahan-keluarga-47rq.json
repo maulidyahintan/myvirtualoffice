@@ -1,8 +1,8 @@
 {
   "id": "journey-pernikahan-keluarga-47rq",
-  "status": "idea",
+  "status": "needs_script_approval",
   "created": "2026-12-22T04:20:31.190Z",
-  "updated": "2026-12-22T04:20:31.190Z",
+  "updated": "2026-12-23T11:01:53.149Z",
   "idea": {
     "theme": "pernikahan & keluarga",
     "feeling": "tiap hari masak, nyuci, ngurus anak, beresin rumah, tapi nggak ada yang lihat. Nggak ada yang bilang makasih. Kadang aku mikir, capekku ini ada artinya nggak sih?",
@@ -14,6 +14,146 @@
       "time": "2026-12-22T04:20:31.190Z",
       "by": "riset",
       "message": "Ide: tiap hari masak, nyuci, ngurus anak, beresin rumah, tapi nggak ada yang lihat. Nggak ada yang bilang makasih. Kadang aku mikir, capekku ini ada artinya nggak sih?"
+    },
+    {
+      "time": "2026-12-23T11:00:45.251Z",
+      "by": "pemilik",
+      "message": "Ide dipilih; mulai ditulis"
+    },
+    {
+      "time": "2026-12-23T11:00:45.984Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-23T11:01:53.149Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
     }
-  ]
+  ],
+  "note": "Naskah siap diperiksa",
+  "script": {
+    "title": "Kerja rumah yang tak terlihat – QS. Ali 'Imran: 195 (Ummu Salamah)",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Seharian masak dan nyuci, tapi tak ada yang bilang makasih? Ayat ini menjawabnya.",
+        "onScreen": "Seharian beres-beres, tak ada yang bilang makasih?"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Bangun paling pagi. Piring dicuci, baju dijemur, mainan diberesin lagi. Malamnya rumah rapi, tapi nggak ada yang sadar. Diam-diam kamu bertanya, capekku ini ada artinya?",
+        "onScreen": "Rumah rapi, tapi nggak ada yang sadar"
+      },
+      {
+        "kind": "story",
+        "narration": "Rasa seperti ini pernah disampaikan Ummu Salamah ke Nabi. Ya Rasulullah, aku tidak mendengar Allah menyebut perempuan, sedikit pun, soal hijrah. Lalu Allah menurunkan jawabannya.",
+        "onScreen": "Ummu Salamah pernah menanyakan ini langsung ke Nabi ﷺ",
+        "source": "HR. Tirmidzi no. 3023, dishahihkan Al-Albani; Tafsir Ibnu Katsir, QS. Ali 'Imran: 195"
+      },
+      {
+        "kind": "verse",
+        "narration": "Allah berfirman, Aku tidak menyia-nyiakan amal siapa pun di antara kalian, laki-laki maupun perempuan.",
+        "onScreen": "Allah tidak menyia-nyiakan amal siapa pun, laki-laki maupun perempuan",
+        "arabic": "فَاسْتَجَابَ لَهُمْ رَبُّهُمْ أَنِّي لَا أُضِيعُ عَمَلَ عَامِلٍ مِّنكُم مِّن ذَكَرٍ أَوْ أُنثَىٰ ۖ بَعْضُكُم مِّن بَعْضٍ",
+        "source": "QS. Ali 'Imran: 195"
+      },
+      {
+        "kind": "step",
+        "narration": "Jadi, amal apa pun yang tak dilihat manusia, tetap dicatat Allah. Sebelum masak, bisikkan, ya Allah, ini untuk-Mu. Selesai, ucapkan alhamdulillah.",
+        "onScreen": "Amal yang tak dilihat manusia, tetap utuh di catatan Allah"
+      },
+      {
+        "kind": "cta",
+        "narration": "Yang tak terlihat manusia, selalu terlihat oleh Allah. Mari bekerja dengan hati tenang, dan berserah kepada Allah.",
+        "onScreen": "Allah selalu melihat. Bekerjalah dengan hati tenang."
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Maka Tuhan mereka mengabulkan permohonan mereka: Sungguh Aku tidak menyia-nyiakan amal orang yang beramal di antara kamu, baik laki-laki maupun perempuan, (karena) sebagian kamu dari sebagian yang lain.",
+        "source": "QS. Ali 'Imran: 195"
+      },
+      {
+        "text": "Ummu Salamah berkata, 'Wahai Rasulullah, aku tidak mendengar Allah menyebut perempuan sedikit pun dalam hal hijrah.' Lalu Allah menurunkan ayat: 'Maka Tuhan mereka mengabulkan permohonan mereka…'",
+        "source": "HR. Tirmidzi no. 3023, dishahihkan Al-Albani (shahih li ghairihi); dishahihkan Al-Hakim sesuai syarat Bukhari"
+      },
+      {
+        "text": "Ibnu Katsir menyebutkan riwayat Ummu Salamah ini saat menafsirkan ayat tersebut.",
+        "source": "Tafsir Ibnu Katsir, QS. Ali 'Imran: 195"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Seharian beres-beres, tak ada yang bilang makasih?",
+        "body": "Ada ayat yang menjawab rasa ini."
+      },
+      {
+        "kind": "body",
+        "title": "Kerja yang tak terlihat",
+        "body": "Bangun paling pagi. Piring dicuci, baju dijemur, mainan diberesin lagi. Malamnya rumah rapi, tapi nggak ada yang sadar. Lalu muncul tanya: capekku ini ada artinya?"
+      },
+      {
+        "kind": "body",
+        "title": "Pertanyaan Ummu Salamah",
+        "body": "Ummu Salamah pernah berkata ke Nabi ﷺ: \"Ya Rasulullah, aku tidak mendengar Allah menyebut perempuan sedikit pun soal hijrah.\" Lalu Allah menurunkan jawabannya.",
+        "source": "HR. Tirmidzi no. 3023, dishahihkan Al-Albani; Tafsir Ibnu Katsir, QS. Ali 'Imran: 195"
+      },
+      {
+        "kind": "verse",
+        "body": "\"Maka Tuhan mereka mengabulkan permohonan mereka: Sungguh Aku tidak menyia-nyiakan amal orang yang beramal di antara kamu, baik laki-laki maupun perempuan…\"",
+        "arabic": "فَاسْتَجَابَ لَهُمْ رَبُّهُمْ أَنِّي لَا أُضِيعُ عَمَلَ عَامِلٍ مِّنكُم مِّن ذَكَرٍ أَوْ أُنثَىٰ ۖ بَعْضُكُم مِّن بَعْضٍ",
+        "source": "QS. Ali 'Imran: 195"
+      },
+      {
+        "kind": "body",
+        "title": "Amal yang tak dilihat manusia, tetap utuh di catatan Allah",
+        "body": "Kamu tidak perlu menunggu ucapan terima kasih dulu untuk merasa berarti. Allah sudah melihat semuanya."
+      },
+      {
+        "kind": "body",
+        "title": "Mulai hari ini",
+        "body": "Sebelum masak atau beres-beres, niatkan dalam hati: \"Ya Allah, ini untuk-Mu.\" Setelah selesai, ucapkan \"Alhamdulillah.\""
+      },
+      {
+        "kind": "cta",
+        "body": "Yang tak terlihat manusia, selalu terlihat oleh Allah. Mari bekerja dengan hati tenang, dan berserah kepada Allah."
+      }
+    ],
+    "caption": "Piring dicuci, baju dijemur, rumah dirapikan lagi. Tapi sampai malam, tak ada yang sadar, apalagi bilang makasih. Lalu diam-diam muncul tanya: kerjaku ini ada artinya nggak sih?\n\nRasa \"nggak disebut\" ini pernah disampaikan Ummu Salamah kepada Nabi ﷺ. Beliau berkata, ia tidak mendengar Allah menyebut perempuan sedikit pun soal hijrah. Lalu Allah menurunkan jawaban: Allah tidak menyia-nyiakan amal siapa pun, laki-laki maupun perempuan (QS. Ali 'Imran: 195; HR. Tirmidzi no. 3023, dishahihkan Al-Albani; Tafsir Ibnu Katsir).\n\nAmal yang tak dilihat manusia, tetap utuh di catatan Allah. Coba sebelum mulai bekerja di rumah, niatkan dalam hati, \"Ya Allah, ini untuk-Mu,\" lalu tutup dengan \"Alhamdulillah.\"\n\nSemoga setiap lelah di rumah kita menjadi amal yang diterima. Mari serahkan semuanya kepada Allah, karena Allah selalu melihat.",
+    "hashtags": [
+      "renunganislam",
+      "iburumahtangga",
+      "istrisholehah",
+      "pernikahanislami",
+      "keluargasakinah",
+      "aliimran195",
+      "ummusalamah",
+      "amalan",
+      "niatikhlas",
+      "tafsiralquran",
+      "asbabunnuzul",
+      "motivasiislami",
+      "pengingatdiri",
+      "muslimahindonesia",
+      "tasniejourney"
+    ],
+    "shortTitle": "Kerja Rumah Tak Dihargai? Allah Tidak Menyia-nyiakan Amalmu | Ali Imran 195",
+    "voice": "male"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "Syariat aman. Ayat intinya ada, yaitu QS. Ali 'Imran: 195, dan teks Arabnya sesuai mushaf. Sebab turunnya ayat (asbabun nuzul) lewat Ummu Salamah memang ada di HR. Tirmidzi no. 3023 dan disebut Ibnu Katsir saat menafsirkan ayat ini. Derajatnya juga sudah tertulis. Naskah tidak mengklaim ayat ini turun khusus tentang pekerjaan rumah, dan Nabi ﷺ maupun Ummu Salamah tidak digambarkan secara visual.",
+      "Beat story (saran kecil, tidak wajib): 'Rasa seperti ini' terlalu menyamakan pertanyaan Ummu Salamah dengan rasa capek tidak dihargai. Lebih setia kalau ditulis: 'Rasa nggak disebut ini pernah juga disampaikan Ummu Salamah ke Nabi.' Kata 'hijrah' juga bisa membingungkan orang awam, karena sekarang 'hijrah' sering berarti 'mulai rajin beragama'. Bisa diganti: '...soal hijrah, pindah ke Madinah.'",
+      "Hook sudah kuat. Kalimat pertamanya 9 kata, kejadiannya konkret, dan ada alasan untuk terus menonton ('Ayat ini menjawabnya'). Bentuknya juga berbeda dari hook sebelumnya, dan tidak ada kalimat template seperti 'ini untukmu' atau 'dengar ini dulu'.",
+      "Beat feeling sudah menggambarkan kejadian yang khas: piring dicuci, baju dijemur, mainan diberesin lagi, rumah rapi tapi nggak ada yang sadar. Pas dengan masalahnya dan bukan gambaran umum.",
+      "Beat cta: 'Yang tak terlihat manusia, selalu terlihat oleh Allah' layak di-screenshot. Ajakan penutupnya mengajak berserah kepada Allah dengan lembut, tanpa minta share, simpan, atau like.",
+      "Suara (saran): naskah ini ditujukan untuk istri atau ibu yang mengurus rumah, dan kisahnya tentang perempuan, jadi suara 'female' mungkin lebih menyentuh dan wajar. Suara 'male' tetap bisa dipakai, karena terdengar seperti orang terdekat yang akhirnya melihat kerja ibu atau istri. Silakan dipertimbangkan.",
+      "Carousel lengkap dari cover sampai ajakan, dan teks layarnya singkat. Caption dan sumbernya rapi."
+    ]
+  }
 }

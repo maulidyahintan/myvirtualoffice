@@ -2,7 +2,7 @@
   "id": "journey-pelit-dan-kikir-i3xf",
   "status": "ready",
   "created": "2026-12-20T08:11:55.875Z",
-  "updated": "2026-12-21T15:31:57.115Z",
+  "updated": "2026-12-23T14:06:03.875Z",
   "idea": {
     "theme": "pelit dan kikir",
     "feeling": "pernah ga sih mikir, sayang uangnya mau diamalin, sayang uangnya buat bantu…",
@@ -115,6 +115,26 @@
       "time": "2026-12-21T15:31:57.115Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 3 acara"
+    },
+    {
+      "time": "2026-12-23T14:04:27.488Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-23T14:05:23.608Z",
+      "by": "video-creator",
+      "message": "Reel & carousel dirender ulang; status tetap"
+    },
+    {
+      "time": "2026-12-23T14:06:02.276Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (9 file)"
+    },
+    {
+      "time": "2026-12-23T14:06:03.875Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
     }
   ],
   "script": {
@@ -135,7 +155,8 @@
         "narration": "Allah berfirman, apa saja yang kamu infakkan, Allah akan menggantinya. Dan Allah adalah sebaik-baik pemberi rezeki.",
         "onScreen": "Apa pun yang kamu infakkan, Allah akan menggantinya.",
         "arabic": "وَمَا أَنفَقْتُم مِّن شَيْءٍ فَهُوَ يُخْلِفُهُ ۖ وَهُوَ خَيْرُ الرَّازِقِينَ",
-        "source": "QS. Saba': 39"
+        "source": "QS. Saba': 39",
+        "translation": "Dan apa saja yang kamu infakkan, Allah akan menggantinya, dan Allah adalah sebaik-baik pemberi rezeki."
       },
       {
         "kind": "story",
@@ -365,7 +386,7 @@
   "drive": {
     "folderId": "1uzTuZT1KP5e6AmFsV27qLGNBMTGXhBDR",
     "url": "https://drive.google.com/drive/folders/1uzTuZT1KP5e6AmFsV27qLGNBMTGXhBDR",
-    "uploadedAt": "2026-12-21T15:31:55.439Z",
+    "uploadedAt": "2026-12-23T14:06:02.276Z",
     "files": {
       "reel.mp4": "18l0dkzftD5Lei5KjJjQBU10nO-RIivb1",
       "slide-01.jpg": "1K28K7aejN5tJjizy0ymJMeo9oQC_i7h0",
@@ -384,6 +405,7 @@
       "reel-tiktok": "4p4kvno44kt7blqh3o3m7heo9s",
       "carousel": "lj5hsbjnsnuldcujjhogtj1fl4"
     },
-    "syncedAt": "2026-12-21T15:31:57.115Z"
-  }
+    "syncedAt": "2026-12-23T14:06:03.875Z"
+  },
+  "note": "Reel & carousel dirender ulang; status tetap"
 }

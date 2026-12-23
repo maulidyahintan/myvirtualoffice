@@ -2,7 +2,7 @@
   "id": "journey-kehilangan-orang-tersayang-m3vg",
   "status": "ready",
   "created": "2026-12-20T08:15:02.428Z",
-  "updated": "2026-12-22T13:21:15.268Z",
+  "updated": "2026-12-23T14:03:01.033Z",
   "idea": {
     "theme": "kehilangan orang tersayang",
     "feeling": "aku nyesel banget. Belum sempat bahagiain beliau, belum sempat minta maaf, belum sempat bilang sayang. Sekarang semuanya udah telat",
@@ -124,6 +124,26 @@
       "time": "2026-12-22T13:21:13.376Z",
       "by": "spreadsheet",
       "message": "Centang diperbarui dari Google Spreadsheet"
+    },
+    {
+      "time": "2026-12-23T14:01:56.427Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-23T14:02:23.857Z",
+      "by": "video-creator",
+      "message": "Reel & carousel dirender ulang; status tetap"
+    },
+    {
+      "time": "2026-12-23T14:02:59.560Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-23T14:03:01.033Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
     }
   ],
   "script": {
@@ -144,7 +164,8 @@
         "narration": "Allah mengajarkan kita doa untuk orang tua. Ya Rabb, sayangilah keduanya, sebagaimana mereka mendidikku waktu kecil.",
         "onScreen": "Sayangilah keduanya, sebagaimana mereka mendidikku waktu kecil.",
         "arabic": "وَاخْفِضْ لَهُمَا جَنَاحَ الذُّلِّ مِنَ الرَّحْمَةِ وَقُل رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا",
-        "source": "QS. Al-Isra: 24"
+        "source": "QS. Al-Isra: 24",
+        "translation": "Dan rendahkanlah dirimu terhadap keduanya dengan penuh kasih sayang, dan ucapkanlah, \"Wahai Tuhanku, sayangilah keduanya sebagaimana mereka berdua telah mendidik aku pada waktu kecil.\""
       },
       {
         "kind": "story",
@@ -157,7 +178,8 @@
         "narration": "Rasulullah juga mengabarkan, saat seseorang wafat, amalnya terputus, kecuali tiga. Salah satunya, doa anak shalih untuknya.",
         "onScreen": "Doa anak shalih, amal yang terus mengalir.",
         "arabic": "إِذَا مَاتَ الإِنْسَانُ انْقَطَعَ عَنْهُ عَمَلُهُ إِلَّا مِنْ ثَلَاثَةٍ: إِلَّا مِنْ صَدَقَةٍ جَارِيَةٍ، أَوْ عِلْمٍ يُنْتَفَعُ بِهِ، أَوْ وَلَدٍ صَالِحٍ يَدْعُو لَهُ",
-        "source": "HR. Muslim no. 1631, dari Abu Hurairah"
+        "source": "HR. Muslim no. 1631, dari Abu Hurairah",
+        "translation": "Apabila manusia meninggal dunia, terputuslah amalnya kecuali dari tiga perkara: sedekah jariyah, ilmu yang bermanfaat, atau anak shalih yang mendoakannya."
       },
       {
         "kind": "feeling",
@@ -169,7 +191,8 @@
         "narration": "Setelah shalat hari ini, baca doa itu pelan-pelan, lalu sebut nama ayah atau ibumu.",
         "onScreen": "Setelah shalat: baca doa ini, sebut nama beliau.",
         "arabic": "رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا",
-        "source": "QS. Al-Isra: 24"
+        "source": "QS. Al-Isra: 24",
+        "translation": "Wahai Tuhanku, sayangilah keduanya sebagaimana mereka berdua telah mendidik aku pada waktu kecil."
       },
       {
         "kind": "cta",
@@ -409,7 +432,7 @@
   "drive": {
     "folderId": "11wL8xSGdT8oYuRC7PdmPfqR-lWVHUEbg",
     "url": "https://drive.google.com/drive/folders/11wL8xSGdT8oYuRC7PdmPfqR-lWVHUEbg",
-    "uploadedAt": "2026-12-20T10:54:58.615Z",
+    "uploadedAt": "2026-12-23T14:02:59.560Z",
     "files": {
       "reel.mp4": "1bfV3Ne8TXz1oNXjZYLrPqPim8RZBBPHd",
       "slide-01.jpg": "15t2RFO2J2eCoirdvrpIYqF2fbCr3ea4_",
@@ -429,7 +452,7 @@
       "reel-tiktok": "tqomi1ut94iv5tcc265u7bkits",
       "carousel": "05q12uevmj0lqho306ro0b6gos"
     },
-    "syncedAt": "2026-12-21T12:45:40.181Z"
+    "syncedAt": "2026-12-23T14:03:01.033Z"
   },
   "postingPlan": "noon",
   "reelSlot": {
@@ -437,5 +460,6 @@
     "plan": "evening"
   },
   "carouselAt": "2026-12-25T12:00",
-  "carouselPosted": {}
+  "carouselPosted": {},
+  "note": "Reel & carousel dirender ulang; status tetap"
 }

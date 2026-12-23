@@ -2,7 +2,7 @@
   "id": "journey-hafalan-al-quran-s14f",
   "status": "ready",
   "created": "2026-12-21T10:55:16.911Z",
-  "updated": "2026-12-21T15:30:10.070Z",
+  "updated": "2026-12-23T13:58:51.338Z",
   "idea": {
     "theme": "hafalan al quran",
     "feeling": "pernah ga sih kamu mikir ? alquran itu pedoman hidup muslim. tapi al quran yg…",
@@ -85,6 +85,26 @@
       "time": "2026-12-21T15:30:10.070Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 4 acara"
+    },
+    {
+      "time": "2026-12-23T13:57:52.116Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-23T13:58:15.293Z",
+      "by": "video-creator",
+      "message": "Reel & carousel dirender ulang; status tetap"
+    },
+    {
+      "time": "2026-12-23T13:58:49.747Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (9 file)"
+    },
+    {
+      "time": "2026-12-23T13:58:51.338Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
     }
   ],
   "script": {
@@ -105,14 +125,16 @@
         "narration": "Padahal, Allah sudah menjanjikan kemudahan. Sungguh, Allah telah memudahkan Al-Qur'an untuk diingat dan dipelajari. Maka, adakah yang mau mengambil pelajaran?",
         "onScreen": "Allah telah memudahkan Al-Qur'an untuk diingat",
         "arabic": "وَلَقَدْ يَسَّرْنَا الْقُرْآنَ لِلذِّكْرِ فَهَلْ مِنْ مُدَّكِرٍ",
-        "source": "QS. Al-Qamar: 17"
+        "source": "QS. Al-Qamar: 17",
+        "translation": "Dan sungguh, telah Kami mudahkan Al-Qur'an untuk peringatan, maka adakah orang yang mau mengambil pelajaran?"
       },
       {
         "kind": "verse",
         "narration": "Dan kalau bacaanmu masih terbata-bata, terasa berat, Rasulullah bilang, kamu dapat dua pahala. Pahala membacanya, dan pahala atas susah payahmu.",
         "onScreen": "Masih terbata-bata? Kamu dapat dua pahala.",
         "arabic": "الْمَاهِرُ بِالْقُرْآنِ مَعَ السَّفَرَةِ الْكِرَامِ الْبَرَرَةِ، وَالَّذِي يَقْرَأُ الْقُرْآنَ وَيَتَتَعْتَعُ فِيهِ وَهُوَ عَلَيْهِ شَاقٌّ لَهُ أَجْرَانِ",
-        "source": "HR. Muslim no. 798"
+        "source": "HR. Muslim no. 798",
+        "translation": "Orang yang mahir membaca Al-Qur'an bersama para malaikat yang mulia lagi taat. Dan orang yang membaca Al-Qur'an dengan terbata-bata dan merasa berat, baginya dua pahala."
       },
       {
         "kind": "step",
@@ -336,7 +358,7 @@
   "drive": {
     "folderId": "1ZvkWK9s1mot_i-_9gQL4Ew_0M-N3x7Fw",
     "url": "https://drive.google.com/drive/folders/1ZvkWK9s1mot_i-_9gQL4Ew_0M-N3x7Fw",
-    "uploadedAt": "2026-12-21T15:30:07.689Z",
+    "uploadedAt": "2026-12-23T13:58:49.747Z",
     "files": {
       "reel.mp4": "1BT-OLQ27ODLq9U85e6iHDYkr0TyZ4slm",
       "slide-01.jpg": "1tGJ3VxW9g41a2p-7vp5xU_c2weah4vSB",
@@ -356,6 +378,7 @@
       "reel-tiktok": "r3s0fperl86pjdrcf6cl2ffrcg",
       "carousel": "cpl49f9g7rav2e43a498ogl35c"
     },
-    "syncedAt": "2026-12-21T15:30:10.070Z"
-  }
+    "syncedAt": "2026-12-23T13:58:51.338Z"
+  },
+  "note": "Reel & carousel dirender ulang; status tetap"
 }

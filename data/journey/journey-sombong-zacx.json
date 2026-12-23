@@ -2,7 +2,7 @@
   "id": "journey-sombong-zacx",
   "status": "ready",
   "created": "2026-12-20T08:25:17.361Z",
-  "updated": "2026-12-21T12:45:44.835Z",
+  "updated": "2026-12-23T14:11:05.674Z",
   "idea": {
     "theme": "sombong",
     "feeling": "manusia sering merasa ini semua milikku, ini semua karenaku, ini upayaku…",
@@ -125,6 +125,36 @@
       "time": "2026-12-21T12:45:44.835Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 3 acara"
+    },
+    {
+      "time": "2026-12-23T13:02:15.061Z",
+      "by": "spreadsheet",
+      "message": "Centang diperbarui dari Google Spreadsheet"
+    },
+    {
+      "time": "2026-12-23T13:32:18.910Z",
+      "by": "spreadsheet",
+      "message": "Centang diperbarui dari Google Spreadsheet"
+    },
+    {
+      "time": "2026-12-23T14:09:33.636Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-23T14:10:32.476Z",
+      "by": "video-creator",
+      "message": "Reel & carousel dirender ulang; status tetap"
+    },
+    {
+      "time": "2026-12-23T14:11:04.171Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (9 file)"
+    },
+    {
+      "time": "2026-12-23T14:11:05.674Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
     }
   ],
   "script": {
@@ -151,7 +181,8 @@
         "narration": "Aku mendapatkan semua ini, karena ilmu yang ada padaku.",
         "onScreen": "\"Aku mendapatkan semua ini karena ilmuku sendiri.\"",
         "arabic": "قَالَ إِنَّمَآ أُوتِيتُهُۥ عَلَىٰ عِلْمٍ عِندِىٓ",
-        "source": "QS. Al-Qashash: 78"
+        "source": "QS. Al-Qashash: 78",
+        "translation": "Dia (Qarun) berkata, \"Sesungguhnya aku diberi (harta itu), semata-mata karena ilmu yang ada padaku.\""
       },
       {
         "kind": "feeling",
@@ -163,7 +194,8 @@
         "narration": "Hari ini, setiap kali berhasil, ucapkan dalam hati: ini terjadi karena kehendak Allah, tidak ada kekuatan kecuali dengan pertolongan Allah.",
         "onScreen": "Setiap berhasil, bisikkan: semua karena kehendak Allah",
         "arabic": "مَا شَآءَ ٱللَّهُ لَا قُوَّةَ إِلَّا بِٱللَّهِ",
-        "source": "QS. Al-Kahf: 39"
+        "source": "QS. Al-Kahf: 39",
+        "translation": "Sungguh, atas kehendak Allah, tidak ada kekuatan kecuali dengan (pertolongan) Allah."
       },
       {
         "kind": "cta",
@@ -383,15 +415,24 @@
   },
   "scheduledFor": "2026-12-23T05:00",
   "posted": {
+    "instagram": {
+      "at": "2026-12-23T13:02:15.061Z"
+    },
+    "tiktok": {
+      "at": "2026-12-23T13:32:18.910Z"
+    },
     "youtube": {
       "at": "2026-12-20T10:04:13.542Z",
       "url": "https://www.youtube.com/shorts/v15i36yJSfE"
+    },
+    "facebook": {
+      "at": "2026-12-23T13:02:15.061Z"
     }
   },
   "drive": {
     "folderId": "1hXqZoGbsMuI29ClBKakOIpsoWsy4JNly",
     "url": "https://drive.google.com/drive/folders/1hXqZoGbsMuI29ClBKakOIpsoWsy4JNly",
-    "uploadedAt": "2026-12-20T10:51:41.797Z",
+    "uploadedAt": "2026-12-23T14:11:04.171Z",
     "files": {
       "reel.mp4": "1-KtiHT2KNm5OiT0GhN4wXrbgUUnTWbBj",
       "slide-01.jpg": "1aD1nrmV6j2XZIha_YLOfs-GG-DukB2yq",
@@ -410,12 +451,14 @@
       "reel-tiktok": "m7pmdhsmntr2n128qn1s6nv76c",
       "carousel": "2ha95nmm2p3pvf4t073s8dub88"
     },
-    "syncedAt": "2026-12-21T12:45:44.835Z"
+    "syncedAt": "2026-12-23T14:11:05.674Z"
   },
   "postingPlan": "morning",
   "reelSlot": {
     "date": "2026-12-23",
     "plan": "evening"
   },
-  "carouselAt": "2026-12-26T12:00"
+  "carouselAt": "2026-12-26T12:00",
+  "carouselPosted": {},
+  "note": "Reel & carousel dirender ulang; status tetap"
 }

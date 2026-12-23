@@ -2,7 +2,7 @@
   "id": "journey-belum-dikaruniai-anak-ul3c",
   "status": "ready",
   "created": "2026-12-20T08:21:37.992Z",
-  "updated": "2026-12-23T02:41:22.623Z",
+  "updated": "2026-12-23T13:56:54.238Z",
   "idea": {
     "theme": "belum dikaruniai anak",
     "feeling": "ada mereka yg tidak diminta tapi dikasih, tapi ada yg meminta dan ingin sekali…",
@@ -125,6 +125,26 @@
       "time": "2026-12-23T02:41:21.581Z",
       "by": "spreadsheet",
       "message": "Centang diperbarui dari Google Spreadsheet"
+    },
+    {
+      "time": "2026-12-23T13:55:53.104Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-23T13:56:17.882Z",
+      "by": "video-creator",
+      "message": "Reel & carousel dirender ulang; status tetap"
+    },
+    {
+      "time": "2026-12-23T13:56:52.429Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (9 file)"
+    },
+    {
+      "time": "2026-12-23T13:56:54.238Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
     }
   ],
   "script": {
@@ -151,21 +171,24 @@
         "narration": "Nabi Zakaria berdoa, Ya Tuhanku, tulangku sudah lemah, kepalaku penuh uban, tapi aku belum pernah kecewa berdoa kepada-Mu.",
         "onScreen": "\"Aku belum pernah kecewa berdoa kepada-Mu.\"",
         "arabic": "قَالَ رَبِّ إِنِّي وَهَنَ الْعَظْمُ مِنِّي وَاشْتَعَلَ الرَّأْسُ شَيْبًا وَلَمْ أَكُنْ بِدُعَائِكَ رَبِّ شَقِيًّا",
-        "source": "QS. Maryam: 4"
+        "source": "QS. Maryam: 4",
+        "translation": "Dia (Zakaria) berkata, \"Ya Tuhanku, sungguh tulangku telah lemah dan kepalaku telah dipenuhi uban, dan aku belum pernah kecewa dalam berdoa kepada-Mu, ya Tuhanku.\""
       },
       {
         "kind": "verse",
         "narration": "Dan Allah mengabulkannya, dengan Yahya. Jadi, yang tertunda belum tentu ditolak. Allah tahu waktu dan cara terbaik untukmu.",
         "onScreen": "Yang tertunda belum tentu ditolak.",
         "arabic": "فَاسْتَجَبْنَا لَهُ وَوَهَبْنَا لَهُ يَحْيَىٰ وَأَصْلَحْنَا لَهُ زَوْجَهُ",
-        "source": "QS. Al-Anbiya: 90"
+        "source": "QS. Al-Anbiya: 90",
+        "translation": "Maka Kami kabulkan doanya, dan Kami anugerahkan kepadanya Yahya, dan Kami jadikan istrinya (dapat mengandung)."
       },
       {
         "kind": "step",
         "narration": "Hari ini, coba ulangi doa Nabi Zakaria. Ya Tuhanku, jangan biarkan aku sendirian, dan Engkaulah sebaik-baik pewaris.",
         "onScreen": "Langkah kecil hari ini: ulangi doa Nabi Zakaria.",
         "arabic": "رَبِّ لَا تَذَرْنِي فَرْدًا وَأَنتَ خَيْرُ الْوَارِثِينَ",
-        "source": "QS. Al-Anbiya: 89"
+        "source": "QS. Al-Anbiya: 89",
+        "translation": "Ya Tuhanku, janganlah Engkau biarkan aku hidup seorang diri (tanpa keturunan), dan Engkaulah ahli waris yang terbaik."
       },
       {
         "kind": "cta",
@@ -400,7 +423,7 @@
   "drive": {
     "folderId": "1fc2IeNjya4G4Rlw0DaJMKZsO6SpSOcNC",
     "url": "https://drive.google.com/drive/folders/1fc2IeNjya4G4Rlw0DaJMKZsO6SpSOcNC",
-    "uploadedAt": "2026-12-20T10:52:41.164Z",
+    "uploadedAt": "2026-12-23T13:56:52.429Z",
     "files": {
       "reel.mp4": "1N4ZRRwj8vKVILiatVdBVtryeO-hmYXGt",
       "slide-01.jpg": "1uQT1yac3f4eLRAd9T0Kt-1gQyPX57Tlv",
@@ -420,7 +443,7 @@
       "reel-tiktok": "42536ems2nr3fa9hhgdi7tnsfg",
       "carousel": "htrldoc1vd0ql00ok9danql7bs"
     },
-    "syncedAt": "2026-12-21T12:45:42.617Z"
+    "syncedAt": "2026-12-23T13:56:54.238Z"
   },
   "postingPlan": "evening",
   "reelSlot": {
@@ -428,5 +451,6 @@
     "plan": "morning"
   },
   "carouselAt": "2026-12-25T21:30",
-  "carouselPosted": {}
+  "carouselPosted": {},
+  "note": "Reel & carousel dirender ulang; status tetap"
 }

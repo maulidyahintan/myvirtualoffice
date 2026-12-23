@@ -216,10 +216,10 @@
     "journey-sombong-zacx": {
       "row": 18,
       "ticks": [
-        false,
-        false,
         true,
-        false,
+        true,
+        true,
+        true,
         false,
         false,
         false,
@@ -313,6 +313,48 @@
     },
     "journey-istri-yang-suka-membuka-aib-suami-3r8n": {
       "row": 25,
+      "ticks": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "journey-azbabun-nuzul-al-insiqaq-bmu3": {
+      "row": 26,
+      "ticks": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "journey-kehilangan-orang-tersayang-m3vc": {
+      "row": 27,
+      "ticks": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "journey-khodratnya-wanita-3cu9": {
+      "row": 28,
       "ticks": [
         false,
         false,

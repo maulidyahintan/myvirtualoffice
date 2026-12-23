@@ -1,8 +1,8 @@
 {
   "id": "journey-azbabun-nuzul-al-insiqaq-bmu3",
-  "status": "needs_review",
+  "status": "ready",
   "created": "2026-12-22T09:34:13.083Z",
-  "updated": "2026-12-23T10:02:49.700Z",
+  "updated": "2026-12-23T13:55:52.320Z",
   "idea": {
     "theme": "azbabun nuzul al insiqaq",
     "feeling": "azbabun nuzul al insiqaq",
@@ -135,9 +135,48 @@
       "time": "2026-12-23T10:02:49.700Z",
       "by": "video-creator",
       "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-23T13:19:46.890Z",
+      "by": "pemilik",
+      "message": "Disetujui; tayang di YouTube 2026-12-27 05:00; reels sosmed 2026-12-27 malam; carousel 2026-12-30 12:00. Diposting manual sesuai jadwal lalu dicentang"
+    },
+    {
+      "time": "2026-12-23T13:20:17.333Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-26T22:00:00.000Z: https://www.youtube.com/shorts/Nhh_1tF75VU"
+    },
+    {
+      "time": "2026-12-23T13:20:31.708Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-23T13:20:34.483Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
+    },
+    {
+      "time": "2026-12-23T13:54:38.883Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-23T13:55:06.608Z",
+      "by": "video-creator",
+      "message": "Reel & carousel dirender ulang; status tetap"
+    },
+    {
+      "time": "2026-12-23T13:55:50.697Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-23T13:55:52.320Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
     }
   ],
-  "note": "Reel & carousel siap ditonton",
   "script": {
     "title": "Al-Insyiqaq 9 & 13: Dua Jenis Gembira Bersama Keluarga",
     "beats": [
@@ -162,7 +201,8 @@
         "narration": "Yang satu, catatan amalnya diterima dari kanan. Amalnya diperiksa dengan mudah, dia pulang ke keluarganya dengan gembira. Yang lain, catatan amalnya diterima dari belakang punggung. Padahal dulu, dia juga gembira bersama keluarganya.",
         "onScreen": "Dua orang, sama-sama gembira bersama keluarga. Nasibnya berbeda.",
         "arabic": "فَأَمَّا مَنْ أُوتِيَ كِتَابَهُ بِيَمِينِهِ ۝ فَسَوْفَ يُحَاسَبُ حِسَابًا يَسِيرًا ۝ وَيَنْقَلِبُ إِلَىٰ أَهْلِهِ مَسْرُورًا ۝ وَأَمَّا مَنْ أُوتِيَ كِتَابَهُ وَرَاءَ ظَهْرِهِ ۝ ... إِنَّهُ كَانَ فِي أَهْلِهِ مَسْرُورًا",
-        "source": "QS. Al-Insyiqaq: 7–10, 13"
+        "source": "QS. Al-Insyiqaq: 7–10, 13",
+        "translation": "Adapun orang yang diberikan catatannya dari sebelah kanannya, maka dia akan diperiksa dengan pemeriksaan yang mudah, dan dia akan kembali kepada keluarganya dengan gembira. Dan adapun orang yang diberikan catatannya dari belakang punggungnya, … sungguh, dia dahulu (di dunia) bergembira di kalangan keluarganya."
       },
       {
         "kind": "story",
@@ -396,5 +436,43 @@
       "slide-08.jpg"
     ],
     "carouselZip": "carousel.zip"
-  }
+  },
+  "scheduledFor": "2026-12-27T05:00",
+  "reelSlot": {
+    "date": "2026-12-27",
+    "plan": "evening"
+  },
+  "carouselAt": "2026-12-30T12:00",
+  "posted": {
+    "youtube": {
+      "at": "2026-12-23T13:20:17.333Z",
+      "url": "https://www.youtube.com/shorts/Nhh_1tF75VU"
+    }
+  },
+  "drive": {
+    "folderId": "1SwPIH9BtJ1QLLVodpMV5YRHFmJPPmn-T",
+    "url": "https://drive.google.com/drive/folders/1SwPIH9BtJ1QLLVodpMV5YRHFmJPPmn-T",
+    "uploadedAt": "2026-12-23T13:55:50.697Z",
+    "files": {
+      "reel.mp4": "1UKXfWfwsbzVdnsLTwWt6F2361Hu4I9z_",
+      "slide-01.jpg": "1GGAnXj-0lewMsdmIYCpVDURssEfKbWPd",
+      "slide-02.jpg": "1ZPykH2mY9FSDy5jZL5E-xKj7uM6TcT0W",
+      "slide-03.jpg": "1tr4RjMeKXUo9PM9i5BTkQf1i51Llia-k",
+      "slide-04.jpg": "1AUlHIr18UAQRR29O84TQVkyCzqfuAslD",
+      "slide-05.jpg": "1jQj7cjj0aXQNI42hBafzPGRhquvEszRX",
+      "slide-06.jpg": "1pSiMoLbOG3keGaId4fOgnHjw2i363VSx",
+      "slide-07.jpg": "1rfBxqeblrUIkInW-loNS3vIy9R2xPwuV",
+      "slide-08.jpg": "1rLAXo7IrI5hW9JJGQKs8fjtVR4YLhYuC",
+      "caption.txt": "1XkbR65N7EuNQix0jKMMspyd0TmtaUEeW"
+    }
+  },
+  "calendar": {
+    "events": {
+      "reel": "prtmbckodslqmbmjfo7cincnok",
+      "reel-tiktok": "97rlvjeb59h91oigvd9uptddc0",
+      "carousel": "7t4jq6ugo51l39iphphp5tmrgk"
+    },
+    "syncedAt": "2026-12-23T13:55:52.320Z"
+  },
+  "note": "Reel & carousel dirender ulang; status tetap"
 }

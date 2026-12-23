@@ -1,10 +1,10 @@
 {
   "id": "journey-panjang-overthinking-dan-cemas-masa-depa-6r7x",
-  "status": "needs_script_approval",
+  "status": "failed",
   "format": "long",
   "sourceId": "journey-overthinking-dan-cemas-masa-depan-wuda",
   "created": "2026-12-21T12:58:42.381Z",
-  "updated": "2026-12-22T12:36:03.529Z",
+  "updated": "2026-12-23T14:30:49.019Z",
   "idea": {
     "theme": "overthinking dan cemas masa depan",
     "feeling": "tiap malam berfikir bagaimana cara mendapatkan uang, bagaimana masa depan keluarga, bagaimana caranya mendapatkan ini itu banyak sekali pikiran dunia",
@@ -51,9 +51,24 @@
       "time": "2026-12-22T12:36:03.529Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-23T14:30:48.298Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui; mengisi suara AI"
+    },
+    {
+      "time": "2026-12-23T14:30:49.010Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-23T14:30:49.019Z",
+      "by": "pengisi-suara",
+      "message": "Suara berhenti di beat 1: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara AI gratis hari ini sudah habis; terisi lagi besok pukul 15.00 WIB (±17 jam 29 menit lagi)"
     }
   ],
-  "note": "Naskah siap diperiksa",
+  "note": "Suara berhenti di beat 1: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara AI gratis hari ini sudah habis; terisi lagi besok pukul 15.00 WIB (±17 jam 29 menit lagi)",
   "script": {
     "title": "[YouTube Panjang] Menghitung Gaji di Kalkulator Tiap Malam: Janji Rezeki di Tengah Surat tentang Perceraian & Tawakal yang Melangkah (QS. Ath-Thalaq: 2–3)",
     "beats": [

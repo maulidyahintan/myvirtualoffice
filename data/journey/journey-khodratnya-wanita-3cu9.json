@@ -1,8 +1,8 @@
 {
   "id": "journey-khodratnya-wanita-3cu9",
-  "status": "needs_review",
+  "status": "ready",
   "created": "2026-12-18T12:09:03.681Z",
-  "updated": "2026-12-23T10:26:50.847Z",
+  "updated": "2026-12-23T14:21:35.125Z",
   "idea": {
     "theme": "khodratnya wanita",
     "feeling": "seharusnya wanita itu menutup aurat, menjaga pakaian dan tingkah lakunya. bukan…",
@@ -190,9 +190,38 @@
       "time": "2026-12-23T10:26:50.847Z",
       "by": "video-creator",
       "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-23T13:53:16.852Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-23T13:53:41.435Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-23T14:20:51.432Z",
+      "by": "pemilik",
+      "message": "Disetujui; tayang di YouTube 2026-12-28 05:00; reels sosmed 2026-12-28 malam; carousel 2026-12-31 12:00. Diposting manual sesuai jadwal lalu dicentang"
+    },
+    {
+      "time": "2026-12-23T14:21:25.485Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-27T22:00:00.000Z: https://www.youtube.com/shorts/kQjU1CeoLxQ"
+    },
+    {
+      "time": "2026-12-23T14:21:33.311Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-23T14:21:35.125Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
     }
   ],
-  "note": "Reel & carousel siap ditonton",
   "script": {
     "title": "Dipuji Cantik Saat Joget? Pelajaran Gelang Kaki di QS. An-Nur: 31",
     "beats": [
@@ -217,7 +246,8 @@
         "narration": "Allah melarangnya. Jangan hentakkan kaki, untuk memamerkan perhiasan yang tersembunyi. Ulurkan kerudung, sampai menutup dada. Kembalilah kepada Allah, wahai orang beriman, supaya kalian beruntung.",
         "onScreen": "Ulurkan kerudung. Jangan pamerkan perhiasan.",
         "arabic": "وَلْيَضْرِبْنَ بِخُمُرِهِنَّ عَلَىٰ جُيُوبِهِنَّ ۖ ... وَلَا يَضْرِبْنَ بِأَرْجُلِهِنَّ لِيُعْلَمَ مَا يُخْفِينَ مِنْ زِينَتِهِنَّ ۚ وَتُوبُوا إِلَى اللَّهِ جَمِيعًا أَيُّهَ الْمُؤْمِنُونَ لَعَلَّكُمْ تُفْلِحُونَ",
-        "source": "QS. An-Nur: 31 (sebagian)"
+        "source": "QS. An-Nur: 31 (sebagian)",
+        "translation": "Dan hendaklah mereka menutupkan kain kerudung ke dadanya… Dan janganlah mereka menghentakkan kakinya agar diketahui perhiasan yang mereka sembunyikan. Dan bertaubatlah kamu semua kepada Allah, wahai orang-orang yang beriman, agar kamu beruntung."
       },
       {
         "kind": "feeling",
@@ -443,5 +473,42 @@
       "slide-08.jpg"
     ],
     "carouselZip": "carousel.zip"
+  },
+  "scheduledFor": "2026-12-28T05:00",
+  "reelSlot": {
+    "date": "2026-12-28",
+    "plan": "evening"
+  },
+  "carouselAt": "2026-12-31T12:00",
+  "posted": {
+    "youtube": {
+      "at": "2026-12-23T14:21:25.485Z",
+      "url": "https://www.youtube.com/shorts/kQjU1CeoLxQ"
+    }
+  },
+  "drive": {
+    "folderId": "108_ZJcrIpwHcNtywApI6xVtCcCVX0Hfm",
+    "url": "https://drive.google.com/drive/folders/108_ZJcrIpwHcNtywApI6xVtCcCVX0Hfm",
+    "uploadedAt": "2026-12-23T14:21:33.306Z",
+    "files": {
+      "reel.mp4": "1XdwSQcf4QzmjWVCQx3e067EdjIWs12TR",
+      "slide-01.jpg": "1zS9XTGw-QRCv2myIbVX_Q9c1z5_Jmwxk",
+      "slide-02.jpg": "1HEjOb2q5Fcu2RtKrF0sqxER_vtr_78py",
+      "slide-03.jpg": "1I2fgsu4kPFOOSwFvWDbpqHdqJfeNRDpP",
+      "slide-04.jpg": "13RGSbAj4n7Cjkn39iYB9E6I5k7Rk6Lg2",
+      "slide-05.jpg": "1sZDh3VkzlkeHCYQdsYefrdMF5j5Sxbtd",
+      "slide-06.jpg": "1TfxGFWMlUw6QTA-ITNAYjBABKyYqUBv-",
+      "slide-07.jpg": "1DVNfs6XSqBTq_8PNWLNBiyAaQKsE7Hqb",
+      "slide-08.jpg": "1TOVab1uhg4QEp2mNUf0zvaGHCBqO-HCk",
+      "caption.txt": "1z9Aep7ygbIRXHRIvXlx1WR1k6_ZAPZ8H"
+    }
+  },
+  "calendar": {
+    "events": {
+      "reel": "2pl4i3k55rvkr0doajj9fc5l3o",
+      "reel-tiktok": "qj41f927scm0mcnu8fvjcfjdmc",
+      "carousel": "ifa8fuov54rb1vagvg2fhnp8o4"
+    },
+    "syncedAt": "2026-12-23T14:21:35.125Z"
   }
 }

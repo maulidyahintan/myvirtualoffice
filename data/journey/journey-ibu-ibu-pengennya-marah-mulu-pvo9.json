@@ -2,7 +2,7 @@
   "id": "journey-ibu-ibu-pengennya-marah-mulu-pvo9",
   "status": "ready",
   "created": "2026-12-18T12:26:34.521Z",
-  "updated": "2026-12-21T15:38:28.711Z",
+  "updated": "2026-12-23T13:59:52.019Z",
   "idea": {
     "theme": "ibu ibu pengennya marah mulu",
     "feeling": "sebagai seorang ibu ibu sepertinya kesabaran itu setipis tisu banget, pengen…",
@@ -115,6 +115,26 @@
       "time": "2026-12-21T15:38:28.711Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 3 acara"
+    },
+    {
+      "time": "2026-12-23T13:58:52.122Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-23T13:59:18.391Z",
+      "by": "video-creator",
+      "message": "Reel & carousel dirender ulang; status tetap"
+    },
+    {
+      "time": "2026-12-23T13:59:50.717Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (9 file)"
+    },
+    {
+      "time": "2026-12-23T13:59:52.019Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
     }
   ],
   "script": {
@@ -135,7 +155,8 @@
         "narration": "Allah memuji orang-orang yang menahan amarahnya, dan memaafkan orang lain. Dan Allah mencintai orang-orang yang berbuat baik.",
         "onScreen": "Menahan amarah, memaafkan, dan dicintai Allah.",
         "arabic": "وَالْكَاظِمِينَ الْغَيْظَ وَالْعَافِينَ عَنِ النَّاسِ ۗ وَاللَّهُ يُحِبُّ الْمُحْسِنِينَ",
-        "source": "QS. Ali 'Imran: 134"
+        "source": "QS. Ali 'Imran: 134",
+        "translation": "…dan orang-orang yang menahan amarahnya dan memaafkan (kesalahan) orang lain. Dan Allah mencintai orang-orang yang berbuat kebaikan."
       },
       {
         "kind": "story",
@@ -148,7 +169,8 @@
         "narration": "Saat dada mulai panas, berhenti sejenak. Ucapkan, aku berlindung kepada Allah dari setan yang terkutuk. Diam dulu, tarik napas, baru bicara.",
         "onScreen": "Dada panas? Berhenti, ber-ta'awudz, diam dulu.",
         "arabic": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
-        "source": "HR. Bukhari no. 3282, Muslim no. 2610"
+        "source": "HR. Bukhari no. 3282, Muslim no. 2610",
+        "translation": "Aku berlindung kepada Allah dari setan yang terkutuk."
       },
       {
         "kind": "feeling",
@@ -381,7 +403,7 @@
   "drive": {
     "folderId": "1BuQlI9XhsO9wLZtdfKxRmZo_n-rSgUL4",
     "url": "https://drive.google.com/drive/folders/1BuQlI9XhsO9wLZtdfKxRmZo_n-rSgUL4",
-    "uploadedAt": "2026-12-21T15:38:26.623Z",
+    "uploadedAt": "2026-12-23T13:59:50.717Z",
     "files": {
       "reel.mp4": "14liVdjcsqH6XIg109GbG3_ERL1AEJUKd",
       "slide-01.jpg": "1E-tvzd2zX0HQuto_vgJtXKOtgWg4sgbL",
@@ -400,6 +422,7 @@
       "reel-tiktok": "au8kdhn822m0cuu0fdk57kkl1s",
       "carousel": "dg8fmuee5se0e1kob8dj5u7270"
     },
-    "syncedAt": "2026-12-21T15:38:28.711Z"
-  }
+    "syncedAt": "2026-12-23T13:59:52.019Z"
+  },
+  "note": "Reel & carousel dirender ulang; status tetap"
 }

@@ -1,0 +1,184 @@
+{
+  "id": "journey-memaafkan-luka-lama-weny",
+  "status": "needs_script_approval",
+  "created": "2026-12-23T11:02:01.534Z",
+  "updated": "2026-12-23T11:05:32.287Z",
+  "idea": {
+    "theme": "memaafkan & luka lama",
+    "feeling": "tiap kumpul Lebaran atau arisan keluarga, kakak/adik yang dulu suka ngejek dan ngejatuhin aku waktu kecil bersikap biasa aja, ketawa-ketawa. Aku senyum, tapi dalam hati semua kejadian dulu muncul lagi, dan rasanya pengen banget ngungkit 'kamu inget nggak dulu kamu gimana ke aku?'",
+    "angle": "Nabi Yusuf pernah disakiti oleh saudara kandungnya sendiri. Ia dibuang ke sumur, dijual, lalu terpisah dari ayahnya bertahun-tahun. Saat akhirnya mereka datang dan mengaku salah, Yusuf punya semua alasan untuk mengungkit. Tapi kalimatnya justru: 'Pada hari ini tidak ada celaan untuk kalian. Semoga Allah mengampuni kalian' (QS. Yusuf: 92). Lalu saat keluarga berkumpul lagi (ayat 100), Yusuf bersyukur Allah mengeluarkannya dari penjara. Ia menyebut perpecahan itu terjadi karena setan merusak hubungan 'antara aku dan saudara-saudaraku'. Di ayat itu ia tidak menyebut sumur, dan tidak menuding satu nama pun. Pelajarannya: memaafkan luka masa kecil tidak harus diawali dengan sidang ulang. Kadang yang paling memulihkan adalah memilih tidak membuka lagi daftar kesalahan, lalu menyerahkan keadilannya kepada Allah. Langkah hari ini: (1) saat kalimat ungkitan sudah di ujung lidah, ganti dengan doa dalam hati seperti doa Yusuf: 'Yaghfirullahu lakum', semoga Allah mengampuni kalian; (2) ceritakan luka itu kepada Allah di sujud malam ini, bukan di meja makan keluarga. Catatan untuk penulis naskah: jangan mengklaim ada ulama yang menafsirkan bahwa Yusuf sengaja tidak menyebut sumur, karena belum terverifikasi di Tafsir Ibnu Katsir. Cukup sampaikan apa yang memang tertulis di ayatnya. Jangan juga menyuruh penonton memendam semuanya. Kalau lukanya berat, boleh dibicarakan baik-baik secara pribadi. Yang dihindari adalah mengungkit untuk mempermalukan. Kisah ini berbeda dari postingan Nabi Ya'qub (harapan doa) karena sudut pandangnya Yusuf dan saudara-saudaranya.",
+    "evidence": "QS. Yusuf ayat 92: 'Dia (Yusuf) berkata: Pada hari ini tidak ada cercaan terhadap kamu, mudah-mudahan Allah mengampuni kamu, dan Dia adalah Maha Penyayang di antara para penyayang.' Penguat dari ayat yang sama kisahnya, QS. Yusuf ayat 100: '…Dan sesungguhnya Tuhanku telah berbuat baik kepadaku ketika Dia membebaskan aku dari penjara dan ketika membawa kamu dari dusun padang pasir, setelah setan merusak (hubungan) antara aku dan saudara-saudaraku…' Latar kisah dibuang ke sumur: QS. Yusuf ayat 8–15. Rujukan tafsir: Tafsir Ibnu Katsir, QS. Yusuf ayat 89–92 (Yusuf tidak mencela dan tidak mengungkit kesalahan mereka setelah mereka mengaku salah) dan ayat 100. Visual: jangan menggambarkan Nabi Yusuf atau saudara-saudaranya. Cukup meja makan Lebaran yang ramai piring tanpa sosok, sumur tua di padang pasir, lalu cahaya senja di atas atap rumah."
+  },
+  "log": [
+    {
+      "time": "2026-12-23T11:02:01.534Z",
+      "by": "riset",
+      "message": "Ide: tiap kumpul Lebaran atau arisan keluarga, kakak/adik yang dulu suka ngejek dan ngejatuhin aku waktu kecil bersikap biasa aja, ketawa-ketawa. Aku senyum, tapi dalam hati semua kejadian dulu muncul lagi, dan rasanya pengen banget ngungkit 'kamu inget nggak dulu kamu gimana ke aku?'"
+    },
+    {
+      "time": "2026-12-23T11:02:13.629Z",
+      "by": "pemilik",
+      "message": "Ide dipilih; mulai ditulis"
+    },
+    {
+      "time": "2026-12-23T11:02:14.667Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-23T11:03:41.614Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-23T11:04:10.783Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-2"
+    },
+    {
+      "time": "2026-12-23T11:05:32.287Z",
+      "by": "orchestrator",
+      "message": "Batas revisi otomatis tercapai — periksa catatan reviewer"
+    }
+  ],
+  "note": "Batas revisi otomatis tercapai — periksa catatan reviewer",
+  "script": {
+    "title": "Saudara yang dulu menyakiti, kini ketawa di meja Lebaran — QS. Yusuf: 92 & 100",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Dulu dia ngejek kamu, sekarang ketawa santai di meja Lebaran? Nabi Yusuf pernah di posisi itu.",
+        "onScreen": "Dulu dia ngejek kamu, sekarang ketawa santai di meja Lebaran"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Kamu ikut senyum. Tapi dalam hati, ada kalimat di ujung lidah. Inget nggak, dulu kamu gimana ke aku?",
+        "onScreen": "Senyum di luar, kalimat ungkitan sudah di ujung lidah"
+      },
+      {
+        "kind": "story",
+        "narration": "Yusuf dibuang ke sumur oleh kakak-kakaknya sendiri. Dijual, lalu terpisah dari ayahnya bertahun-tahun. Saat mereka mengaku salah, Yusuf bisa saja mengungkit semuanya.",
+        "onScreen": "Dibuang ke sumur oleh saudara sendiri",
+        "source": "QS. Yusuf: 8–15; Tafsir Ibnu Katsir, QS. Yusuf: 89–92"
+      },
+      {
+        "kind": "verse",
+        "narration": "Tapi Yusuf bilang, hari ini tidak ada celaan untuk kalian. Semoga Allah mengampuni kalian. Allah paling penyayang.",
+        "onScreen": "\"Hari ini tidak ada celaan untuk kalian.\"",
+        "arabic": "قَالَ لَا تَثْرِيبَ عَلَيْكُمُ ٱلْيَوْمَ ۖ يَغْفِرُ ٱللَّهُ لَكُمْ ۖ وَهُوَ أَرْحَمُ ٱلرَّٰحِمِينَ",
+        "source": "QS. Yusuf: 92"
+      },
+      {
+        "kind": "story",
+        "narration": "Saat keluarga berkumpul lagi, Yusuf hanya menyebut setan yang merusak hubungan mereka. Tidak menyebut sumur. Tidak menuding satu nama.",
+        "onScreen": "Memaafkan tidak harus dimulai dengan sidang ulang",
+        "source": "QS. Yusuf: 100; Tafsir Ibnu Katsir, QS. Yusuf: 100"
+      },
+      {
+        "kind": "step",
+        "narration": "Saat ungkitan di ujung lidah, ganti dengan doa dalam hati. Semoga Allah mengampuni kalian. Lukanya berat? Bicarakan baik-baik berdua, bukan untuk mempermalukan. Ceritakan ke Allah, di sujud malam ini.",
+        "onScreen": "Ganti ungkitan dengan doa: \"Semoga Allah mengampuni kalian\""
+      },
+      {
+        "kind": "cta",
+        "narration": "Mari serahkan keadilannya kepada Allah. Supaya hati kita ikut pulang.",
+        "onScreen": "Serahkan keadilannya kepada Allah"
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Yusuf berkata: Pada hari ini tidak ada cercaan terhadap kalian, semoga Allah mengampuni kalian, dan Allah adalah Yang Maha Penyayang di antara para penyayang.",
+        "source": "QS. Yusuf: 92"
+      },
+      {
+        "text": "…Dan Tuhanku telah berbuat baik kepadaku ketika mengeluarkan aku dari penjara dan ketika membawa kalian dari dusun padang pasir, setelah setan merusak (hubungan) antara aku dan saudara-saudaraku…",
+        "source": "QS. Yusuf: 100"
+      },
+      {
+        "text": "Saudara-saudara Yusuf bersepakat membuangnya ke dasar sumur, lalu pulang kepada ayah mereka dengan baju berlumur darah palsu.",
+        "source": "QS. Yusuf: 8–15"
+      },
+      {
+        "text": "Setelah saudara-saudaranya mengaku salah, Yusuf tidak mencela dan tidak mengungkit kesalahan mereka, bahkan mendoakan ampunan untuk mereka.",
+        "source": "Tafsir Ibnu Katsir, QS. Yusuf: 89–92"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Dulu dia ngejek kamu.",
+        "body": "Sekarang ketawa santai di meja Lebaran. Nabi Yusuf pernah di posisi itu."
+      },
+      {
+        "kind": "body",
+        "title": "Senyum di luar, ramai di dalam",
+        "body": "Kamu ikut senyum. Tapi di kepala, ejekan masa kecil diputar ulang. Kalimat itu sudah di ujung lidah: \"Inget nggak, dulu kamu gimana ke aku?\""
+      },
+      {
+        "kind": "body",
+        "title": "Luka Yusuf lebih dalam",
+        "body": "Yusuf dibuang ke sumur oleh kakak-kakaknya sendiri, lalu dijual, dan terpisah dari ayahnya bertahun-tahun. Saat mereka datang mengaku salah, Yusuf punya semua alasan untuk mengungkit.",
+        "source": "QS. Yusuf: 8–15; Tafsir Ibnu Katsir, QS. Yusuf: 89–92"
+      },
+      {
+        "kind": "verse",
+        "body": "\"Pada hari ini tidak ada celaan untuk kalian. Semoga Allah mengampuni kalian. Allah Maha Penyayang di antara para penyayang.\"",
+        "arabic": "قَالَ لَا تَثْرِيبَ عَلَيْكُمُ ٱلْيَوْمَ ۖ يَغْفِرُ ٱللَّهُ لَكُمْ ۖ وَهُوَ أَرْحَمُ ٱلرَّٰحِمِينَ",
+        "source": "QS. Yusuf: 92"
+      },
+      {
+        "kind": "body",
+        "title": "Tanpa menuding satu nama",
+        "body": "Saat keluarga berkumpul lagi, Yusuf bersyukur kepada Allah. Ia menyebut setan yang merusak hubungan \"antara aku dan saudara-saudaraku\". Tidak menyebut sumur. Tidak menuding siapa pun.",
+        "source": "QS. Yusuf: 100"
+      },
+      {
+        "kind": "body",
+        "title": "Memaafkan tidak harus dimulai dengan sidang ulang.",
+        "body": "Kadang yang paling menenangkan adalah tidak membuka lagi daftar kesalahan. Lalu serahkan keadilannya kepada Allah."
+      },
+      {
+        "kind": "body",
+        "title": "Yang bisa kita lakukan hari ini",
+        "body": "1. Saat ungkitan di ujung lidah, ganti dengan doa dalam hati: \"Semoga Allah mengampuni kalian.\"\n2. Lukanya berat? Bicarakan baik-baik berdua, bukan untuk mempermalukan.\n3. Ceritakan semuanya kepada Allah di sujud malam ini."
+      },
+      {
+        "kind": "cta",
+        "body": "Mari serahkan keadilannya kepada Allah, supaya hati kita ikut pulang dengan tenang."
+      }
+    ],
+    "caption": "Lebaran atau arisan keluarga, meja penuh piring, semua ketawa. Lalu dia, yang dulu suka ngejek dan ngejatuhin kita waktu kecil, bersikap biasa saja. Kita ikut senyum, padahal di dalam hati semua kejadian lama muncul lagi.\n\nNabi Yusuf pernah disakiti jauh lebih dalam oleh saudara-saudaranya sendiri. Dibuang ke sumur, dijual, terpisah dari ayahnya bertahun-tahun (QS. Yusuf: 8–15). Tapi saat mereka datang mengaku salah, kalimatnya justru: \"Pada hari ini tidak ada celaan untuk kalian. Semoga Allah mengampuni kalian\" (QS. Yusuf: 92; Tafsir Ibnu Katsir, QS. Yusuf: 89–92).\n\nSaat keluarganya berkumpul lagi, Yusuf bersyukur kepada Allah. Soal perpecahan dulu, ia cukup menyebut setan yang merusak hubungan \"antara aku dan saudara-saudaraku\" (QS. Yusuf: 100). Tidak ada sidang ulang. Kalau lukanya berat, boleh dibicarakan baik-baik secara pribadi, asal bukan untuk mempermalukan.\n\nMalam ini, mari ceritakan luka itu kepada Allah di dalam sujud, dan serahkan keadilannya kepada Allah. Semoga Allah melapangkan hati kita dan mengampuni kita semua.",
+    "hashtags": [
+      "renunganislami",
+      "kisahnabiyusuf",
+      "suratyusuf",
+      "memaafkan",
+      "lukamasakecil",
+      "hubungansaudara",
+      "keluarga",
+      "lebaran",
+      "silaturahmi",
+      "nasihatislami",
+      "pengingatdiri",
+      "muslimindonesia",
+      "tadabburquran",
+      "ikhlas",
+      "tasniejourney"
+    ],
+    "shortTitle": "Luka Masa Kecil dari Saudara Sendiri? Cara Nabi Yusuf Memaafkan",
+    "voice": "male"
+  },
+  "review": {
+    "decision": "revise",
+    "shariaScore": 8,
+    "shareScore": 8,
+    "notes": [
+      "Beat 3 (story) dan slide 3, 'Dijual': penjualan Yusuf ada di QS. Yusuf: 19–20, bukan 8–15. Tambahkan 'QS. Yusuf: 19–20' ke source. Pertahankan bentuk pasif 'dijual', jangan ditulis 'dijual kakaknya', karena ulama berbeda pendapat siapa yang menjual (kakak-kakaknya atau rombongan dagang).",
+      "Beat 5 (story), 'Yusuf hanya menyebut setan yang merusak hubungan mereka': kata 'hanya' berlebihan, karena di ayat 100 Yusuf juga memuji kebaikan Allah yang mengeluarkannya dari penjara. Ganti: 'Saat keluarga berkumpul lagi, Yusuf memuji Allah. Soal perpecahan dulu, ia cukup menyebut setan. Tidak menyebut sumur. Tidak menuding satu nama.'",
+      "Beat 5 source: hapus 'Tafsir Ibnu Katsir, QS. Yusuf: 100', sisakan 'QS. Yusuf: 100' seperti di slide 5. Teks layar 'Memaafkan tidak harus dimulai dengan sidang ulang' adalah kesimpulan kita sendiri, bukan perkataan Ibnu Katsir, dan catatan di ide sudah melarang mengklaim tafsir soal 'tidak menyebut sumur'.",
+      "Hook: kata 'dia' belum jelas menunjuk siapa. Sebut saudaranya supaya penonton langsung merasa 'ini kakakku banget'. Usulan narasi: 'Kakakmu dulu suka ngejek, sekarang ketawa santai di meja Lebaran?' (10 kata). Teks layar: 'Dulu kakakmu ngejek kamu. Sekarang ketawa santai di meja Lebaran.' Sesuaikan juga judul slide cover.",
+      "Durasi: narasi sekitar 128 kata, jadi dengan batas 1,4 kata/detik videonya sekitar 91 detik, sedikit lewat dari 90. Pangkas beberapa kata, misalnya di beat 6 cukup 'Lukanya berat? Bicarakan baik-baik berdua.' Kalimat 'bukan untuk mempermalukan' tetap ada di slide 7 dan caption.",
+      "Pertahankan: kalimat ungkitan 'Inget nggak, dulu kamu gimana ke aku?', CTA 'Supaya hati kita ikut pulang', teks Arab QS. Yusuf: 92 yang sudah benar, dan pesan tetap boleh bicara baik-baik kalau lukanya berat. Tidak ada kalimat template, tidak ada sosok yang digambarkan, dan hook berbeda dari postingan sebelumnya."
+    ]
+  }
+}

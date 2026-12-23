@@ -1,0 +1,177 @@
+{
+  "id": "journey-memaafkan-luka-lama-wenv",
+  "status": "needs_script_approval",
+  "created": "2026-12-23T11:02:01.531Z",
+  "updated": "2026-12-23T11:04:29.721Z",
+  "idea": {
+    "theme": "memaafkan & luka lama",
+    "feeling": "saudara yang dulu nyebar cerita jelek soal aku ke keluarga besar, sekarang chat minta dipinjami uang. Jari udah ngetik 'maaf, lagi nggak ada', padahal sebenarnya ada. Rasanya kok enak banget dia, dulu nyakitin, sekarang butuh",
+    "angle": "Ada sahabat yang pernah ada di posisi ini, persis. Abu Bakar rutin menafkahi Misthah, kerabatnya yang miskin. Lalu Misthah ikut menyebar fitnah keji tentang Aisyah, putri Abu Bakar sendiri. Abu Bakar bersumpah tidak akan memberinya apa-apa lagi. Allah lalu menurunkan QS. An-Nur ayat 22: jangan bersumpah berhenti memberi kepada kerabat, maafkan dan lapangkan dada, 'tidakkah kamu ingin Allah mengampunimu?' Abu Bakar langsung menjawab, 'Tentu, demi Allah, aku ingin Allah mengampuniku', lalu bantuannya diberikan lagi. Pelajarannya: Allah tidak menyuruh pura-pura lukanya tidak ada. Lukanya besar dan diakui. Tapi luka itu jangan sampai memutus kebaikan kita ke kerabat. Pertanyaan di akhir ayat itu yang jadi kuncinya. Saat memaafkan terasa berat, ingat dosa kita sendiri yang juga ingin Allah ampuni. Langkah hari ini: (1) sebelum membalas chat itu, ucapkan pelan pertanyaan dari ayat ini: 'Aku ingin Allah mengampuniku, kan?' (2) kalau memang mampu, bantu sesuai kemampuan, walau sedikit, dan jangan sertai dengan sindiran soal masa lalu. Catatan untuk penulis naskah: memaafkan tidak berarti harus percaya lagi atau membiarkan diri disakiti lagi. Jangan memaksa penonton memberi di luar kemampuannya. Pastikan masalahnya berbeda dari postingan 'pelit dan kikir'. Fokusnya luka lama yang menahan kebaikan, bukan sayang uang.",
+    "evidence": "QS. An-Nur ayat 22: 'Dan janganlah orang-orang yang mempunyai kelebihan dan kelapangan di antara kamu bersumpah bahwa mereka tidak akan memberi (bantuan) kepada kerabat(nya), orang-orang miskin, dan orang-orang yang berhijrah di jalan Allah. Hendaklah mereka memaafkan dan berlapang dada. Tidakkah kamu ingin Allah mengampunimu? Dan Allah Maha Pengampun, Maha Penyayang.' Asbabun nuzul shahih: hadits panjang Aisyah tentang peristiwa berita bohong (haditsul ifki), HR. Bukhari no. 4750 dan Muslim no. 2770. Isinya: Abu Bakar bersumpah berhenti menafkahi Misthah bin Utsatsah karena ikut menyebar fitnah. Setelah ayat ini turun, Abu Bakar berkata, 'Tentu, demi Allah, aku ingin Allah mengampuniku', lalu melanjutkan nafkahnya. Riwayat yang sama dibawakan juga dalam Tafsir Ibnu Katsir, QS. An-Nur ayat 22. Catatan: sunnah.com menampilkan riwayat ringkasnya dengan nomor 4757. Penulis naskah sebaiknya mengecek ulang penomoran sebelum tayang. Visual: jangan menggambarkan Abu Bakar, Aisyah, atau Misthah. Cukup layar HP dengan chat yang belum dibalas, tangan yang ragu di atas tombol kirim (tanpa wajah), lalu cahaya pagi di jendela."
+  },
+  "log": [
+    {
+      "time": "2026-12-23T11:02:01.531Z",
+      "by": "riset",
+      "message": "Ide: saudara yang dulu nyebar cerita jelek soal aku ke keluarga besar, sekarang chat minta dipinjami uang. Jari udah ngetik 'maaf, lagi nggak ada', padahal sebenarnya ada. Rasanya kok enak banget dia, dulu nyakitin, sekarang butuh"
+    },
+    {
+      "time": "2026-12-23T11:02:19.706Z",
+      "by": "pemilik",
+      "message": "Ide dipilih; mulai ditulis"
+    },
+    {
+      "time": "2026-12-23T11:02:20.728Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-23T11:03:33.072Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-23T11:04:29.721Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    }
+  ],
+  "note": "Naskah siap diperiksa",
+  "script": {
+    "title": "Saudara yang dulu menyebar aib, sekarang pinjam uang (Abu Bakar & Misthah, QS. An-Nur: 22)",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Yang dulu menyebar aibmu, sekarang chat minta pinjam uang. Abu Bakar pernah di posisi ini.",
+        "onScreen": "Dulu menyebar aibmu, sekarang chat minta pinjam uang"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Dulu dia menjelekkanmu ke keluarga besar. Sekarang dia minta tolong. Jarimu sudah mengetik, maaf, lagi nggak ada. Padahal ada.",
+        "onScreen": "\"Maaf, lagi nggak ada.\" Padahal sebenarnya ada."
+      },
+      {
+        "kind": "story",
+        "narration": "Abu Bakar biasa menafkahi Misthah, kerabatnya yang miskin. Lalu Misthah ikut menyebar fitnah tentang Aisyah, putri Abu Bakar. Abu Bakar pun bersumpah tidak akan membantunya lagi.",
+        "onScreen": "Dibantu terus, malah ikut memfitnah putrinya",
+        "source": "HR. Bukhari no. 4750 dan Muslim no. 2770, dari Aisyah"
+      },
+      {
+        "kind": "verse",
+        "narration": "Lalu Allah menurunkan ayat ini. Jangan bersumpah berhenti memberi kepada kerabat, orang miskin, dan yang berhijrah. Maafkan, dan lapangkan dada. Tidakkah kamu ingin Allah mengampunimu?",
+        "onScreen": "Tidakkah kamu ingin Allah mengampunimu?",
+        "arabic": "وَلَا يَأْتَلِ أُولُو الْفَضْلِ مِنكُمْ وَالسَّعَةِ أَن يُؤْتُوٓا۟ أُولِى الْقُرْبَىٰ وَالْمَسَٰكِينَ وَالْمُهَٰجِرِينَ فِى سَبِيلِ اللَّهِ ۖ وَلْيَعْفُوا۟ وَلْيَصْفَحُوٓا۟ ۗ أَلَا تُحِبُّونَ أَن يَغْفِرَ اللَّهُ لَكُمْ ۗ وَاللَّهُ غَفُورٌ رَّحِيمٌ",
+        "source": "QS. An-Nur: 22"
+      },
+      {
+        "kind": "story",
+        "narration": "Abu Bakar langsung menjawab, tentu, aku ingin Allah mengampuniku. Bantuannya pun diberikan lagi.",
+        "onScreen": "Kita ingin diampuni Allah, tapi berat memaafkan saudara sendiri.",
+        "source": "HR. Bukhari no. 4750; Tafsir Ibnu Katsir, QS. An-Nur: 22"
+      },
+      {
+        "kind": "step",
+        "narration": "Sebelum membalas chatnya, bisikkan pelan, aku ingin Allah mengampuniku, kan? Kalau mampu, bantu walau sedikit. Tanpa sindiran soal masa lalu. Memaafkan bukan berarti harus percaya lagi.",
+        "onScreen": "Bantu semampumu, tanpa sindiran. Memaafkan bukan berarti percaya lagi."
+      },
+      {
+        "kind": "cta",
+        "narration": "Mari serahkan luka itu kepada Allah. Allah Maha Pengampun, Maha Penyayang.",
+        "onScreen": "Serahkan lukamu kepada Allah, Yang Maha Pengampun"
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Dan janganlah orang-orang yang mempunyai kelebihan dan kelapangan di antara kamu bersumpah bahwa mereka tidak akan memberi (bantuan) kepada kerabat(nya), orang-orang miskin, dan orang-orang yang berhijrah di jalan Allah. Hendaklah mereka memaafkan dan berlapang dada. Tidakkah kamu ingin Allah mengampunimu? Dan Allah Maha Pengampun, Maha Penyayang.",
+        "source": "QS. An-Nur: 22"
+      },
+      {
+        "text": "Hadits panjang Aisyah tentang berita bohong (haditsul ifki): Abu Bakar, yang biasa menafkahi Misthah bin Utsatsah karena kekerabatan dan kemiskinannya, bersumpah tidak akan memberinya lagi setelah Misthah ikut menyebarkan fitnah. Allah menurunkan QS. An-Nur: 22, lalu Abu Bakar berkata, 'Tentu, demi Allah, aku ingin Allah mengampuniku,' dan melanjutkan nafkahnya kepada Misthah.",
+        "source": "HR. Bukhari no. 4750 dan Muslim no. 2770, dari Aisyah"
+      },
+      {
+        "text": "Riwayat sebab turunnya ayat tentang sumpah Abu Bakar terhadap Misthah dan jawabannya setelah ayat turun.",
+        "source": "Tafsir Ibnu Katsir, QS. An-Nur: 22"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Dulu menyebar aibmu, sekarang minta pinjam uang",
+        "body": "Abu Bakar pernah ada di posisi ini. Persis."
+      },
+      {
+        "kind": "body",
+        "title": "Jari sudah mengetik",
+        "body": "Dulu dia menjelekkanmu ke keluarga besar. Sekarang dia chat, minta tolong. Kamu sudah mengetik \"Maaf, lagi nggak ada.\" Padahal sebenarnya ada."
+      },
+      {
+        "kind": "body",
+        "title": "Kisah Abu Bakar dan Misthah",
+        "body": "Abu Bakar rutin menafkahi Misthah, kerabatnya yang miskin. Lalu Misthah ikut menyebar fitnah keji tentang Aisyah, putri Abu Bakar sendiri. Abu Bakar bersumpah tidak akan memberinya lagi.",
+        "source": "HR. Bukhari no. 4750 dan Muslim no. 2770"
+      },
+      {
+        "kind": "verse",
+        "title": "Allah menurunkan ayat",
+        "body": "\"Maafkan dan lapangkan dada. Tidakkah kamu ingin Allah mengampunimu? Allah Maha Pengampun, Maha Penyayang.\"",
+        "arabic": "وَلْيَعْفُوا۟ وَلْيَصْفَحُوٓا۟ ۗ أَلَا تُحِبُّونَ أَن يَغْفِرَ اللَّهُ لَكُمْ ۗ وَاللَّهُ غَفُورٌ رَّحِيمٌ",
+        "source": "QS. An-Nur: 22"
+      },
+      {
+        "kind": "body",
+        "title": "Jawaban Abu Bakar",
+        "body": "\"Tentu, demi Allah, aku ingin Allah mengampuniku.\" Lalu bantuannya kepada Misthah diberikan lagi.",
+        "source": "HR. Bukhari no. 4750; Tafsir Ibnu Katsir, QS. An-Nur: 22"
+      },
+      {
+        "kind": "body",
+        "title": "Lukanya diakui",
+        "body": "Allah tidak menyuruh kita pura-pura lukanya tidak ada. Tapi luka itu jangan sampai memutus kebaikan kita kepada kerabat.\n\nKita ingin diampuni Allah, tapi berat memaafkan saudara sendiri."
+      },
+      {
+        "kind": "body",
+        "title": "Hari ini, coba begini",
+        "body": "1. Sebelum membalas chatnya, bisikkan: \"Aku ingin Allah mengampuniku, kan?\"\n2. Kalau mampu, bantu sesuai kemampuan, walau sedikit. Tanpa sindiran soal masa lalu.\n\nMemaafkan bukan berarti harus percaya lagi atau membiarkan diri disakiti lagi."
+      },
+      {
+        "kind": "cta",
+        "body": "Mari serahkan luka itu kepada Allah. Allah Maha Pengampun, Maha Penyayang."
+      }
+    ],
+    "caption": "Dulu dia cerita jelek soal kita ke keluarga besar. Sekarang dia chat, minta dipinjami uang. Jari sudah mengetik \"maaf, lagi nggak ada\", padahal sebenarnya ada. Rasanya kok enak banget dia.\n\nAbu Bakar pernah merasakan yang jauh lebih berat. Misthah, kerabat miskin yang ia nafkahi, ikut menyebar fitnah tentang Aisyah, putrinya sendiri. Abu Bakar bersumpah berhenti membantunya. Lalu Allah menurunkan QS. An-Nur: 22: \"Hendaklah mereka memaafkan dan berlapang dada. Tidakkah kamu ingin Allah mengampunimu?\" Abu Bakar menjawab, \"Tentu, demi Allah, aku ingin Allah mengampuniku,\" lalu bantuannya diberikan lagi (HR. Bukhari no. 4750 dan Muslim no. 2770; Tafsir Ibnu Katsir, QS. An-Nur: 22).\n\nAllah tidak meminta kita pura-pura lukanya tidak ada. Memaafkan juga bukan berarti harus percaya lagi, atau memberi di luar kemampuan. Hanya, jangan sampai luka lama memutus kebaikan kita kepada kerabat.\n\nMari kita serahkan luka itu kepada Allah, dan berdoa agar Allah melapangkan hati kita, sebagaimana kita berharap Allah mengampuni dosa-dosa kita.",
+    "hashtags": [
+      "renunganislam",
+      "memaafkan",
+      "lukalama",
+      "silaturahmi",
+      "keluarga",
+      "saudara",
+      "abubakar",
+      "kisahsahabat",
+      "annur22",
+      "alquran",
+      "tafsiralquran",
+      "asbabunnuzul",
+      "nasihatislam",
+      "berlapangdada",
+      "tasniejourney"
+    ],
+    "shortTitle": "Saudara yang Dulu Memfitnah, Kini Pinjam Uang? Kisah Abu Bakar & QS An-Nur 22",
+    "voice": "male"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "Syariat sudah aman. Teks Arab QS. An-Nur: 22 sudah benar. Maknanya setia dan tidak ditambah atau dikurangi. Asbabun nuzul (sumpah Abu Bakar soal Misthah dan jawabannya 'Tentu, demi Allah, aku ingin Allah mengampuniku') memang ada dalam hadits panjang tentang berita bohong (haditsul ifki), HR. Bukhari no. 4750 dan Muslim no. 2770. Riwayat ini juga dibawakan Ibnu Katsir. Nomor 4750 untuk riwayat panjangnya sudah benar. Versi ringkasnya ada di no. 4757, jadi sumbernya tidak perlu diubah.",
+      "Visual aman. Naskah tidak menggambarkan Abu Bakar, Aisyah, atau Misthah. Narasi juga bersih dari huruf Arab dan transliterasi.",
+      "Hook sudah kuat dan bentuknya beda dari postingan sebelumnya. Kalimat pertama 9 kata, dan seluruh hook 14 kata. Isinya adegan yang sangat khas ('yang dulu menyebar aibmu, sekarang chat minta pinjam uang'). Ada juga alasan untuk terus menonton: 'Abu Bakar pernah di posisi ini.' Tidak ada kalimat template.",
+      "Masalahnya jelas beda dari tema pelit atau kikir. Fokusnya luka lama yang menahan kebaikan. Adegan 'maaf, lagi nggak ada. Padahal ada.' terasa nyata dan pas untuk masalah ini.",
+      "Saran kecil (tidak wajib), beat story pertama: banyak penonton awam mungkin belum tahu siapa Aisyah. Supaya beratnya luka Abu Bakar langsung terasa, bisa ditulis: 'Lalu Misthah ikut menyebar fitnah tentang Aisyah. Aisyah itu istri Nabi, putri Abu Bakar sendiri.'",
+      "Saran kecil (tidak wajib), beat step: tambahkan pilihan untuk yang memang tidak mampu, supaya tidak terkesan menyuruh berbohong 'lagi nggak ada'. Contohnya: 'Kalau memang belum bisa, tolak dengan jujur dan baik.' Kalimat ini tetap pendek, sesuai pedoman.",
+      "Ajakan penutup sudah lembut. Isinya mengajak berserah kepada Allah dan nyambung dengan masalahnya. Tidak ada permintaan simpan, kirim, like, atau follow. Teks layar singkat, dan carousel lengkap dari cover sampai ajakan. Suara laki-laki cocok untuk kisah Abu Bakar."
+    ]
+  }
+}

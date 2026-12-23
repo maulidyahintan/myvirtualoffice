@@ -1,7 +1,7 @@
 {
   "id": "pergi-jauh-hanya-dalam-satu-malam-mamas--2f98",
   "created": "2026-12-17T00:26:08.540Z",
-  "modified": "2026-12-23T10:49:20.515Z",
+  "modified": "2026-12-23T14:22:16.668Z",
   "status": "needs_video_approval",
   "idea": {
     "title": "Pergi Jauh Hanya dalam Satu Malam? Mamas Penasaran Kisah Isra Mi'raj",
@@ -242,6 +242,16 @@
     },
     {
       "time": "2026-12-23T10:49:20.515Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-23T14:03:46.219Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-23T14:22:16.668Z",
       "by": "video-creator",
       "message": "Video siap ditonton & disetujui"
     }
@@ -736,7 +746,7 @@
       ]
     },
     {
-      "type": "story",
+      "type": "prayer",
       "speaker": "mamas",
       "narration": "Subhaanalladzii asraa bi'abdihii lailam minal masjidil haraami ilal masjidil aqshalladzii baaraknaa haulahuu linuriyahuu min aayaatinaa, innahuu huwas samii'ul bashiir.",
       "background": "bedroom-night",
@@ -749,7 +759,7 @@
         "arabic": "سُبْحَٰنَ ٱلَّذِىٓ أَسْرَىٰ بِعَبْدِهِۦ لَيْلًا مِّنَ ٱلْمَسْجِدِ ٱلْحَرَامِ إِلَى ٱلْمَسْجِدِ ٱلْأَقْصَا ٱلَّذِى بَٰرَكْنَا حَوْلَهُۥ لِنُرِيَهُۥ مِنْ ءَايَٰتِنَآ ۚ إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلْبَصِيرُ",
         "latin": "Subhaanalladzii asraa bi'abdihii lailam minal masjidil haraami ilal masjidil aqshalladzii baaraknaa haulahuu linuriyahuu min aayaatinaa, innahuu huwas samii'ul bashiir.",
         "meaning": "Mahasuci Allah, yang telah memperjalankan hamba-Nya (Muhammad) pada malam hari dari Masjidil Haram ke Masjidil Aqsa yang telah Kami berkahi sekelilingnya, agar Kami perlihatkan kepadanya sebagian tanda-tanda kebesaran Kami. Sesungguhnya Dia Maha Mendengar, Maha Melihat. (QS. Al-Isra' [17]: 1)",
-        "arabicOnly": true
+        "withoutLatin": true
       },
       "props": [
         "quran-stand"
@@ -1584,6 +1594,6 @@
         }
       }
     ],
-    "time": "2026-12-23T10:49:20.505Z"
+    "time": "2026-12-23T14:22:16.667Z"
   }
 }

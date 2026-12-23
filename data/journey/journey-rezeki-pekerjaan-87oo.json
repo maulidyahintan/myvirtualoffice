@@ -2,7 +2,7 @@
   "id": "journey-rezeki-pekerjaan-87oo",
   "status": "ready",
   "created": "2026-12-21T06:27:55.752Z",
-  "updated": "2026-12-21T15:36:52.381Z",
+  "updated": "2026-12-23T14:09:27.045Z",
   "idea": {
     "theme": "rezeki & pekerjaan",
     "feeling": "udah ngirim lamaran puluhan kali, ditolak terus atau nggak ada kabar. Lama-lama aku ngerasa nggak berguna, malu ditanya 'sekarang kerja di mana?'",
@@ -84,6 +84,26 @@
       "time": "2026-12-21T15:36:52.381Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 4 acara"
+    },
+    {
+      "time": "2026-12-23T14:07:53.947Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-23T14:08:49.008Z",
+      "by": "video-creator",
+      "message": "Reel & carousel dirender ulang; status tetap"
+    },
+    {
+      "time": "2026-12-23T14:09:24.746Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-23T14:09:27.045Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
     }
   ],
   "script": {
@@ -110,7 +130,8 @@
         "narration": "Lalu beliau berteduh, dan berdoa. Ya Rabbku, aku sangat butuh kebaikan apa pun yang Engkau turunkan kepadaku.",
         "onScreen": "'Ya Rabbku, aku sangat butuh kebaikan dari-Mu.'",
         "arabic": "فَسَقَىٰ لَهُمَا ثُمَّ تَوَلَّىٰٓ إِلَى ٱلظِّلِّ فَقَالَ رَبِّ إِنِّى لِمَآ أَنزَلْتَ إِلَىَّ مِنْ خَيْرٍ فَقِيرٌ",
-        "source": "QS. Al-Qashash: 24"
+        "source": "QS. Al-Qashash: 24",
+        "translation": "Maka dia (Musa) memberi minum (ternak) kedua perempuan itu, kemudian dia kembali ke tempat yang teduh lalu berdoa, \"Ya Tuhanku, sesungguhnya aku sangat memerlukan sesuatu kebaikan (makanan) yang Engkau turunkan kepadaku.\""
       },
       {
         "kind": "story",
@@ -363,7 +384,7 @@
   "drive": {
     "folderId": "1m5oKN5Qx-NHz8lyaExtsbv1JjwdgaD5F",
     "url": "https://drive.google.com/drive/folders/1m5oKN5Qx-NHz8lyaExtsbv1JjwdgaD5F",
-    "uploadedAt": "2026-12-21T15:36:49.775Z",
+    "uploadedAt": "2026-12-23T14:09:24.746Z",
     "files": {
       "reel.mp4": "1nPK2CF4y2d3yzChr1F9pgA-HEkM7TPjY",
       "slide-01.jpg": "1-CgQPjKyftLOVnQfdUtNS8lADIR4eyFX",
@@ -384,6 +405,7 @@
       "reel-tiktok": "s7c4ob88bcmhuafbujdral5efo",
       "carousel": "6sbnkgktijoos7vsel2gdap95k"
     },
-    "syncedAt": "2026-12-21T15:36:52.381Z"
-  }
+    "syncedAt": "2026-12-23T14:09:27.045Z"
+  },
+  "note": "Reel & carousel dirender ulang; status tetap"
 }

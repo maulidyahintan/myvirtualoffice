@@ -1,10 +1,10 @@
 {
   "id": "journey-panjang-kenapa-harus-pusing-memeikirkan-47s8",
-  "status": "needs_review",
+  "status": "posted",
   "format": "long",
   "sourceId": "journey-kenapa-harus-pusing-memeikirkan-harus-be-864b",
   "created": "2026-12-22T04:20:31.208Z",
-  "updated": "2026-12-23T10:12:34.939Z",
+  "updated": "2026-12-23T14:30:47.037Z",
   "idea": {
     "theme": "kenapa harus pusing memeikirkan harus berbuat apa? bagaimana besok ?",
     "feeling": "kita manusia bingung banget harus bagaimana agar bagaimana, besok gimana nanti bagaimana, semuanya pusing difikirin",
@@ -76,9 +76,33 @@
       "time": "2026-12-23T10:12:34.939Z",
       "by": "video-creator",
       "message": "Video panjang siap ditonton"
+    },
+    {
+      "time": "2026-12-23T13:53:42.188Z",
+      "by": "video-creator",
+      "message": "Merender video YouTube panjang (16:9)"
+    },
+    {
+      "time": "2026-12-23T13:54:38.118Z",
+      "by": "video-creator",
+      "message": "Video panjang siap ditonton"
+    },
+    {
+      "time": "2026-12-23T14:29:20.118Z",
+      "by": "pemilik",
+      "message": "Video panjang disetujui; tayang di YouTube 2026-12-24 16:00"
+    },
+    {
+      "time": "2026-12-23T14:30:11.588Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (2 file)"
+    },
+    {
+      "time": "2026-12-23T14:30:47.036Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-24T09:00:00.000Z: https://www.youtube.com/watch?v=QYO_X1gI3eM"
     }
   ],
-  "note": "Video panjang siap ditonton",
   "script": {
     "title": "Pusing Mikirin Besok? Belajar Tenang dari Lebah (QS. An-Nahl: 68–69) – Video Panjang",
     "beats": [
@@ -107,14 +131,16 @@
         "narration": "Allah berfirman. Tuhanmu memberi ilham kepada lebah. Ilham itu petunjuk yang Allah taruh di dalam dirinya. Buatlah rumah di gunung-gunung, di pohon-pohon, dan di bangunan yang dibuat manusia.",
         "onScreen": "Allah sendiri yang menunjukkan lebah di mana membangun rumah.",
         "arabic": "وَأَوْحَىٰ رَبُّكَ إِلَى النَّحْلِ أَنِ اتَّخِذِي مِنَ الْجِبَالِ بُيُوتًا وَمِنَ الشَّجَرِ وَمِمَّا يَعْرِشُونَ",
-        "source": "QS. An-Nahl: 68"
+        "source": "QS. An-Nahl: 68",
+        "translation": "Dan Tuhanmu mengilhamkan kepada lebah, \"Buatlah sarang di gunung-gunung, di pohon-pohon kayu, dan di tempat-tempat yang dibikin manusia.\""
       },
       {
         "kind": "verse",
         "narration": "Lalu makanlah dari segala macam buah. Dan tempuhlah jalan Tuhanmu, yang sudah dimudahkan untukmu.",
         "onScreen": "Ikuti jalan yang sudah Allah mudahkan.",
         "arabic": "ثُمَّ كُلِي مِن كُلِّ الثَّمَرَاتِ فَاسْلُكِي سُبُلَ رَبِّكِ ذُلُلًا",
-        "source": "QS. An-Nahl: 69"
+        "source": "QS. An-Nahl: 69",
+        "translation": "Kemudian makanlah dari segala (macam) buah-buahan, lalu tempuhlah jalan Tuhanmu yang telah dimudahkan (bagimu)."
       },
       {
         "kind": "story",
@@ -133,7 +159,8 @@
         "narration": "Dan lihat hasilnya. Dari perut lebah keluar minuman yang warnanya bermacam-macam. Di dalamnya ada obat untuk manusia. Kata Allah, itu tanda bagi orang yang mau berpikir.",
         "onScreen": "Dari perut lebah, lahir madu yang menyembuhkan.",
         "arabic": "يَخْرُجُ مِن بُطُونِهَا شَرَابٌ مُّخْتَلِفٌ أَلْوَانُهُ فِيهِ شِفَاءٌ لِّلنَّاسِ ۗ إِنَّ فِي ذَٰلِكَ لَآيَةً لِّقَوْمٍ يَتَفَكَّرُونَ",
-        "source": "QS. An-Nahl: 69"
+        "source": "QS. An-Nahl: 69",
+        "translation": "Dari perut lebah itu keluar minuman (madu) yang bermacam-macam warnanya, di dalamnya terdapat obat bagi manusia. Sungguh, pada yang demikian itu benar-benar terdapat tanda (kebesaran Allah) bagi orang yang berpikir."
       },
       {
         "kind": "story",
@@ -151,14 +178,16 @@
         "narration": "Allah juga menegaskan. Semua makhluk yang bergerak di bumi, Allah yang menanggung rezekinya. Allah tahu tempat tinggalnya, dan tempat ia nanti disimpan. Semuanya sudah tertulis jelas.",
         "onScreen": "Setiap makhluk di bumi, rezekinya ditanggung Allah.",
         "arabic": "وَمَا مِن دَابَّةٍ فِي الْأَرْضِ إِلَّا عَلَى اللَّهِ رِزْقُهَا وَيَعْلَمُ مُسْتَقَرَّهَا وَمُسْتَوْدَعَهَا ۚ كُلٌّ فِي كِتَابٍ مُّبِينٍ",
-        "source": "QS. Hud: 6"
+        "source": "QS. Hud: 6",
+        "translation": "Dan tidak satu pun makhluk bergerak (bernyawa) di bumi melainkan semuanya dijamin Allah rezekinya. Allah mengetahui tempat kediamannya dan tempat penyimpanannya. Semua (tertulis) dalam Kitab yang nyata (Lauh Mahfuzh)."
       },
       {
         "kind": "verse",
         "narration": "Rasulullah pernah memberi contoh. Kalau kalian sungguh-sungguh bertawakal kepada Allah, kalian akan diberi rezeki seperti burung. Pagi berangkat dengan perut kosong. Sore pulang dengan perut kenyang.",
         "onScreen": "Pagi berangkat lapar, sore pulang kenyang.",
         "arabic": "لَوْ أَنَّكُمْ كُنْتُمْ تَوَكَّلُونَ عَلَى اللَّهِ حَقَّ تَوَكُّلِهِ لَرُزِقْتُمْ كَمَا تُرْزَقُ الطَّيْرُ تَغْدُو خِمَاصًا وَتَرُوحُ بِطَانًا",
-        "source": "HR. Tirmidzi no. 2344, hasan shahih"
+        "source": "HR. Tirmidzi no. 2344, hasan shahih",
+        "translation": "Seandainya kalian bertawakal kepada Allah dengan sebenar-benarnya tawakal, niscaya kalian akan diberi rezeki sebagaimana burung diberi rezeki: pergi pagi hari dalam keadaan lapar dan pulang sore hari dalam keadaan kenyang."
       },
       {
         "kind": "story",
@@ -180,7 +209,8 @@
         "narration": "Langkah kedua. Sebelum mulai, bisikkan doa ini. Cukuplah Allah bagiku. Tidak ada Tuhan selain Allah. Hanya kepada Allah aku bertawakal. Allah pemilik Arsy, singgasana yang agung.",
         "onScreen": "2. Bisikkan: Cukuplah Allah bagiku.",
         "arabic": "حَسْبِيَ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ ۖ عَلَيْهِ تَوَكَّلْتُ ۖ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ",
-        "source": "QS. At-Taubah: 129"
+        "source": "QS. At-Taubah: 129",
+        "translation": "Cukuplah Allah bagiku; tidak ada tuhan selain Allah. Hanya kepada Allah aku bertawakal, dan Allah adalah Tuhan yang memiliki 'Arsy (singgasana) yang agung."
       },
       {
         "kind": "step",
@@ -304,5 +334,21 @@
   "animationKey": "938d576d",
   "files": {
     "reel": "video-panjang.mp4"
+  },
+  "scheduledFor": "2026-12-24T16:00",
+  "drive": {
+    "folderId": "1lDkZPRMpe9vtDGix7BkLQs4fKmYwrJ-r",
+    "url": "https://drive.google.com/drive/folders/1lDkZPRMpe9vtDGix7BkLQs4fKmYwrJ-r",
+    "uploadedAt": "2026-12-23T14:30:11.588Z",
+    "files": {
+      "video-panjang.mp4": "1-ONCizmrw5B22KOk9gMb8A83waUHYNG7",
+      "caption.txt": "1MUVpQBTkW_iPevsVPiFrv0mOw4QAkmO6"
+    }
+  },
+  "posted": {
+    "youtube": {
+      "at": "2026-12-23T14:30:47.036Z",
+      "url": "https://www.youtube.com/watch?v=QYO_X1gI3eM"
+    }
   }
 }

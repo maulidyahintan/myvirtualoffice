@@ -2,7 +2,7 @@
   "id": "journey-jadilah-orang-tua-yang-baik-ungf",
   "status": "ready",
   "created": "2026-12-19T01:06:06.783Z",
-  "updated": "2026-12-21T12:45:53.248Z",
+  "updated": "2026-12-23T14:01:55.334Z",
   "idea": {
     "theme": "jadilah orang tua yang baik",
     "feeling": "pernah ga sih kamu pengen banget jadiin anak yg terbaik, pengen dia bisa ini…",
@@ -185,6 +185,26 @@
       "time": "2026-12-21T12:45:51.925Z",
       "by": "spreadsheet",
       "message": "Centang diperbarui dari Google Spreadsheet"
+    },
+    {
+      "time": "2026-12-23T14:00:52.815Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-23T14:01:18.170Z",
+      "by": "video-creator",
+      "message": "Reel & carousel dirender ulang; status tetap"
+    },
+    {
+      "time": "2026-12-23T14:01:53.444Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (9 file)"
+    },
+    {
+      "time": "2026-12-23T14:01:55.334Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
     }
   ],
   "script": {
@@ -205,7 +225,8 @@
         "narration": "Allah mengajarkan doa ini. Ya Allah, anugerahkan kepada kami pasangan dan keturunan yang menyejukkan mata, dan jadikanlah kami pemimpin bagi orang-orang yang bertakwa.",
         "onScreen": "Keturunan yang menyejukkan mata, dan kami jadi teladan",
         "arabic": "رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا",
-        "source": "QS. Al-Furqan: 74"
+        "source": "QS. Al-Furqan: 74",
+        "translation": "Ya Tuhan kami, anugerahkanlah kepada kami pasangan kami dan keturunan kami sebagai penyejuk hati (kami), dan jadikanlah kami pemimpin bagi orang-orang yang bertakwa."
       },
       {
         "kind": "story",
@@ -442,7 +463,7 @@
   "drive": {
     "folderId": "1hJKru4IHSbElPlSfAxgciCv_T3RsICM8",
     "url": "https://drive.google.com/drive/folders/1hJKru4IHSbElPlSfAxgciCv_T3RsICM8",
-    "uploadedAt": "2026-12-20T10:54:14.644Z",
+    "uploadedAt": "2026-12-23T14:01:53.444Z",
     "files": {
       "reel.mp4": "1JYcFNhizIVTViQRTX69A20jZv3t8pYfj",
       "slide-01.jpg": "1L1QZ59M-TPHo52LyyrZ_o0Dagvg4LXkM",
@@ -461,9 +482,10 @@
       "reel-tiktok": "sb8lipmgi1k1agm1ejjo8hhcv0",
       "carousel": "fac1sa7rvss67ocgv0qhn8hh00"
     },
-    "syncedAt": "2026-12-21T12:45:51.924Z"
+    "syncedAt": "2026-12-23T14:01:55.334Z"
   },
   "postingPlan": "evening",
   "carouselAt": "2026-12-24T12:00",
-  "carouselPosted": {}
+  "carouselPosted": {},
+  "note": "Reel & carousel dirender ulang; status tetap"
 }

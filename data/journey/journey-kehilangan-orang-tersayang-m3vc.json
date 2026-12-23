@@ -1,8 +1,8 @@
 {
   "id": "journey-kehilangan-orang-tersayang-m3vc",
-  "status": "needs_review",
+  "status": "ready",
   "created": "2026-12-20T08:15:02.424Z",
-  "updated": "2026-12-23T10:33:16.536Z",
+  "updated": "2026-12-23T14:19:43.689Z",
   "idea": {
     "theme": "kehilangan orang tersayang",
     "feeling": "sejak ibu/ayah pergi, hatiku rasanya kosong. Aku tetap kerja, tetap masak, tetap senyum, tapi di dalam kayak nggak ada isinya lagi",
@@ -89,9 +89,48 @@
       "time": "2026-12-23T10:33:16.536Z",
       "by": "video-creator",
       "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-23T13:26:00.781Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-23T13:26:32.116Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-23T13:52:45.399Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-23T13:53:16.049Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-23T14:18:56.635Z",
+      "by": "pemilik",
+      "message": "Disetujui; tayang di YouTube 2026-12-27 18:00; reels sosmed 2026-12-28 pagi; carousel 2026-12-30 21:30. Diposting manual sesuai jadwal lalu dicentang"
+    },
+    {
+      "time": "2026-12-23T14:19:28.620Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-27T11:00:00.000Z: https://www.youtube.com/shorts/6E-oqW3ttm4"
+    },
+    {
+      "time": "2026-12-23T14:19:41.412Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-23T14:19:43.689Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
     }
   ],
-  "note": "Reel & carousel siap ditonton",
   "script": {
     "title": "Hati Kosong Setelah Ditinggal Orang Tua: Ibunda Musa & Janji Berkumpul di Surga",
     "beats": [
@@ -116,7 +155,8 @@
         "narration": "Allah sendiri menggambarkan, hati ibunda Musa menjadi kosong. Ia hampir saja membuka rahasia tentang Musa. Tapi Allah menguatkan hatinya. Supaya ia tetap beriman.",
         "onScreen": "Hatinya kosong, lalu Allah yang menguatkannya",
         "arabic": "وَأَصْبَحَ فُؤَادُ أُمِّ مُوسَىٰ فَارِغًا ۖ إِن كَادَتْ لَتُبْدِي بِهِ لَوْلَا أَن رَّبَطْنَا عَلَىٰ قَلْبِهَا لِتَكُونَ مِنَ الْمُؤْمِنِينَ",
-        "source": "QS. Al-Qashash: 10"
+        "source": "QS. Al-Qashash: 10",
+        "translation": "Dan hati ibu Musa menjadi kosong. Sungguh, hampir saja dia menyatakannya (rahasia tentang Musa), seandainya tidak Kami teguhkan hatinya, agar dia termasuk orang-orang yang beriman."
       },
       {
         "kind": "feeling",
@@ -128,7 +168,8 @@
         "narration": "Ibunda Musa bertemu anaknya lagi di dunia. Kita mungkin tidak. Tapi Allah punya janji lain. Orang beriman, akan Allah kumpulkan dengan anaknya yang ikut beriman, di surga. Jadi kosong ini bukan akhir. Ini masa menunggu.",
         "onScreen": "Kosong ini bukan akhir cerita. Ini masa menunggu.",
         "arabic": "وَالَّذِينَ آمَنُوا وَاتَّبَعَتْهُمْ ذُرِّيَّتُهُم بِإِيمَانٍ أَلْحَقْنَا بِهِمْ ذُرِّيَّتَهُمْ",
-        "source": "QS. Ath-Thur: 21"
+        "source": "QS. Ath-Thur: 21",
+        "translation": "Dan orang-orang yang beriman, beserta anak cucu mereka yang mengikuti mereka dalam keimanan, Kami pertemukan mereka dengan anak cucu mereka (di surga)."
       },
       {
         "kind": "step",
@@ -361,5 +402,43 @@
       "slide-08.jpg"
     ],
     "carouselZip": "carousel.zip"
+  },
+  "scheduledFor": "2026-12-27T18:00",
+  "reelSlot": {
+    "date": "2026-12-28",
+    "plan": "morning"
+  },
+  "carouselAt": "2026-12-30T21:30",
+  "posted": {
+    "youtube": {
+      "at": "2026-12-23T14:19:28.620Z",
+      "url": "https://www.youtube.com/shorts/6E-oqW3ttm4"
+    }
+  },
+  "drive": {
+    "folderId": "17Zv9RT3o_HntOFVrT1or2J6T6sDYeh6D",
+    "url": "https://drive.google.com/drive/folders/17Zv9RT3o_HntOFVrT1or2J6T6sDYeh6D",
+    "uploadedAt": "2026-12-23T14:19:41.407Z",
+    "files": {
+      "reel.mp4": "1ns07jUd5rFOTMVlmC-ychFwkr13kw6iR",
+      "slide-01.jpg": "1H1I4x1pCA1k55QLGXcfEZhho2i_IVSG3",
+      "slide-02.jpg": "11RMqhElLzKB4w8urfduv4G7yRbgRDhgV",
+      "slide-03.jpg": "12rCuKCs9AW8NCMl1a2CaP7OHZE6MG013",
+      "slide-04.jpg": "1XhI7AsFkhJ0yJlba14kr1C7WoTZdJTZK",
+      "slide-05.jpg": "136dXim2ikyRePE3mVMO4oYCsRqmPNaVF",
+      "slide-06.jpg": "1O_Es-ZqftdZerhIhmeoQSKSv6cTXqLSF",
+      "slide-07.jpg": "1EVGjQ3N7ZlUh1y-QCGSzSyM7Z10UHdlc",
+      "slide-08.jpg": "1GXbVR78MymDxPMa4tHevHavv6vY3VriC",
+      "caption.txt": "16iRK_imuKw2sxyVXUGDn4DfiH0vJHKHw"
+    }
+  },
+  "calendar": {
+    "events": {
+      "reel-facebook": "uveptq1chpiksk8rbh17sv6cds",
+      "reel": "v97t3imlh5mhs9aa43u58jndt4",
+      "reel-tiktok": "5vikcopuvsmef080cqotr9hnls",
+      "carousel": "6quslbnlasfatmnuiqlod4enks"
+    },
+    "syncedAt": "2026-12-23T14:19:43.689Z"
   }
 }

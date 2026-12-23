@@ -1,8 +1,8 @@
 {
   "id": "journey-rezeki-pekerjaan-87os",
-  "status": "idea",
+  "status": "needs_script_approval",
   "created": "2026-12-21T06:27:55.756Z",
-  "updated": "2026-12-21T06:27:55.756Z",
+  "updated": "2026-12-23T11:04:49.511Z",
   "idea": {
     "theme": "rezeki & pekerjaan",
     "feeling": "gaji pas-pasan, belum akhir bulan udah habis. Tiap malam aku overthinking: nanti cukup nggak ya buat bulan depan?",
@@ -14,6 +14,183 @@
       "time": "2026-12-21T06:27:55.756Z",
       "by": "riset",
       "message": "Ide: gaji pas-pasan, belum akhir bulan udah habis. Tiap malam aku overthinking: nanti cukup nggak ya buat bulan depan?"
+    },
+    {
+      "time": "2026-12-23T11:00:48.830Z",
+      "by": "pemilik",
+      "message": "Ide dipilih; mulai ditulis"
+    },
+    {
+      "time": "2026-12-23T11:00:49.579Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-23T11:02:10.764Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-23T11:03:34.222Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-2"
+    },
+    {
+      "time": "2026-12-23T11:04:49.511Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
     }
-  ]
+  ],
+  "note": "Naskah siap diperiksa",
+  "script": {
+    "title": "Bilang \"sudah makan\" padahal saldo menipis: pelajaran menggoyang pohon kurma (QS. Maryam: 25)",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Bilang 'sudah makan' ke teman, padahal saldo menipis? Ada pelajaran dari pohon kurma.",
+        "onScreen": "Bilang 'sudah makan', padahal saldo menipis?"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Tanggal dua puluh, saldo tinggal tiga digit. Keranjang online dikosongkan lagi. Uang belanja diputar-putar, biar cukup sampai gajian. Malu cerita, jadi pura-pura baik-baik saja.",
+        "onScreen": "Saldo tiga digit, keranjang dikosongkan, pura-pura baik-baik saja"
+      },
+      {
+        "kind": "story",
+        "narration": "Maryam pernah di titik paling lemah. Sendirian, jauh dari siapa pun, kesakitan karena melahirkan.",
+        "onScreen": "Sendirian, kesakitan, jauh dari siapa pun",
+        "source": "QS. Maryam: 23; Tafsir Ibnu Katsir, QS. Maryam: 23–26"
+      },
+      {
+        "kind": "verse",
+        "narration": "Allah berfirman, goyangkan pangkal pohon kurma itu ke arahmu. Kurma yang masak akan jatuh untukmu.",
+        "onScreen": "Goyangkan pohon kurma itu, kurma masak akan jatuh untukmu",
+        "arabic": "وَهُزِّيٓ إِلَيْكِ بِجِذْعِ ٱلنَّخْلَةِ تُسَٰقِطْ عَلَيْكِ رُطَبًا جَنِيًّا",
+        "source": "QS. Maryam: 25"
+      },
+      {
+        "kind": "story",
+        "narration": "Tangan ibu yang baru melahirkan, mana kuat menggoyang pohon kurma? Tapi kurmanya tetap jatuh. Allah tidak meminta usahamu sebesar hasilnya. Allah cuma memintamu bergerak.",
+        "onScreen": "Allah tidak minta usahamu sebesar hasilnya. Cukup bergerak.",
+        "source": "QS. Maryam: 25; Tafsir Al-Qurthubi, QS. Maryam: 25"
+      },
+      {
+        "kind": "step",
+        "narration": "Malam ini, catat satu pengeluaran. Atau sisihkan dua ribu untuk sedekah. Lalu ingat kata Maryam waktu kecil, makanan ini dari Allah. Allah memberi rezeki kepada siapa yang Allah mau, tanpa batas.",
+        "onScreen": "Satu langkah kecil: catat, atau sedekah dua ribu",
+        "source": "QS. Ali 'Imran: 37; Tafsir Ibnu Katsir, QS. Ali 'Imran: 37"
+      },
+      {
+        "kind": "cta",
+        "narration": "Mari bergerak semampunya, lalu serahkan cukupnya kepada Allah.",
+        "onScreen": "Bergerak semampunya, serahkan cukupnya kepada Allah"
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Dan goyangkanlah pangkal pohon kurma itu ke arahmu, niscaya pohon itu akan menggugurkan buah kurma yang masak kepadamu.",
+        "source": "QS. Maryam: 25"
+      },
+      {
+        "text": "Rasa sakit akan melahirkan memaksanya (bersandar) pada pangkal pohon kurma. Dia berkata, 'Aduhai, alangkah baiknya aku mati sebelum ini...'",
+        "source": "QS. Maryam: 23"
+      },
+      {
+        "text": "Penjelasan kisah Maryam saat melahirkan, perintah menggoyang pangkal kurma, dan pemberian makan serta minum untuknya.",
+        "source": "Tafsir Ibnu Katsir, QS. Maryam: 23–26"
+      },
+      {
+        "text": "Pembahasan bahwa Allah tetap memerintahkan Maryam berusaha (menggoyang pangkal kurma), meskipun rezeki itu datang dari Allah; dalil disyariatkannya mengambil sebab.",
+        "source": "Tafsir Al-Qurthubi, QS. Maryam: 25"
+      },
+      {
+        "text": "Maryam menjawab, 'Makanan itu dari sisi Allah.' Sungguh, Allah memberi rezeki kepada siapa yang Allah kehendaki tanpa hitungan.",
+        "source": "QS. Ali 'Imran: 37"
+      },
+      {
+        "text": "Penjelasan bahwa Zakariya mendapati makanan di mihrab Maryam saat Maryam masih kecil, dan Maryam menjawab bahwa makanan itu dari sisi Allah.",
+        "source": "Tafsir Ibnu Katsir, QS. Ali 'Imran: 37"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Bilang 'sudah makan', padahal saldo menipis?",
+        "body": "Ajakan makan teman kamu tolak, padahal sedang menghemat. Ada pelajaran dari pohon kurma untuk gaji yang pas-pasan."
+      },
+      {
+        "kind": "body",
+        "title": "Tanggal tua, pura-pura baik-baik saja",
+        "body": "Tanggal dua puluh, saldo tinggal tiga digit. Keranjang belanja online dikosongkan lagi. Uang belanja diputar-putar biar cukup sampai gajian. Malu cerita, jadi pura-pura baik-baik saja."
+      },
+      {
+        "kind": "body",
+        "title": "Titik paling lemah",
+        "body": "Maryam pernah sendirian, jauh dari siapa pun, kesakitan karena melahirkan. Di saat itulah Allah memberinya perintah yang sederhana.",
+        "source": "QS. Maryam: 23; Tafsir Ibnu Katsir, QS. Maryam: 23–26"
+      },
+      {
+        "kind": "verse",
+        "body": "\"Goyangkan pangkal pohon kurma itu ke arahmu, pohon itu akan menjatuhkan kurma yang masak untukmu.\"",
+        "arabic": "وَهُزِّيٓ إِلَيْكِ بِجِذْعِ ٱلنَّخْلَةِ تُسَٰقِطْ عَلَيْكِ رُطَبًا جَنِيًّا",
+        "source": "QS. Maryam: 25"
+      },
+      {
+        "kind": "body",
+        "title": "Allah tidak minta usahamu sebesar hasilnya",
+        "body": "Tangan ibu yang baru melahirkan, mana kuat menggoyang pohon kurma? Tapi kurmanya tetap jatuh. Allah cuma memintamu bergerak. Yang mencukupkan, Allah.",
+        "source": "QS. Maryam: 25; Tafsir Al-Qurthubi, QS. Maryam: 25"
+      },
+      {
+        "kind": "verse",
+        "body": "Sejak kecil Maryam yakin: \"Makanan itu dari sisi Allah. Allah memberi rezeki kepada siapa yang Allah kehendaki tanpa hitungan.\"",
+        "arabic": "قَالَتْ هُوَ مِنْ عِندِ ٱللَّهِ ۖ إِنَّ ٱللَّهَ يَرْزُقُ مَن يَشَآءُ بِغَيْرِ حِسَابٍ",
+        "source": "QS. Ali 'Imran: 37"
+      },
+      {
+        "kind": "body",
+        "title": "Malam ini, coba begini",
+        "body": "Catat satu pengeluaran hari ini. Atau sisihkan dua ribu untuk sedekah. Lalu ingat kata Maryam waktu kecil: makanan ini dari Allah, dan Allah memberi rezeki tanpa batas.",
+        "source": "QS. Ali 'Imran: 37; Tafsir Ibnu Katsir, QS. Ali 'Imran: 37"
+      },
+      {
+        "kind": "cta",
+        "body": "Mari bergerak semampunya, lalu serahkan cukupnya kepada Allah."
+      }
+    ],
+    "caption": "\"Sudah makan, kok.\" Padahal sebenarnya sedang menghemat. Tanggal dua puluh, saldo tinggal tiga digit, keranjang belanja online dikosongkan lagi, dan uang belanja diputar-putar biar cukup sampai gajian. Malu cerita, jadi pura-pura baik-baik saja.\n\nMaryam pernah ada di titik paling lemah. Sendirian, kesakitan karena melahirkan. Allah tidak menyuruhnya memikirkan semuanya. Allah hanya menyuruhnya menggoyang pangkal pohon kurma, lalu kurma yang masak jatuh untuknya (QS. Maryam: 25; Tafsir Ibnu Katsir, QS. Maryam: 23–26). Usahanya kecil, hasilnya dari Allah. Allah tetap memintanya bergerak, walau yang mencukupkan adalah Allah (Tafsir Al-Qurthubi, QS. Maryam: 25).\n\nSejak kecil Maryam sudah yakin, rezeki itu \"dari sisi Allah\", dan Allah memberi rezeki kepada siapa yang Allah kehendaki tanpa hitungan (QS. Ali 'Imran: 37).\n\nHari ini, yuk ambil satu langkah kecil: catat satu pengeluaran, atau sisihkan sedikit untuk sedekah. Lalu serahkan sisanya kepada Allah, karena cukupnya rezeki ada di tangan Allah.",
+    "hashtags": [
+      "renunganislami",
+      "rezeki",
+      "rezekidariallah",
+      "gajipaspasan",
+      "tanggaltua",
+      "tawakal",
+      "kisahmaryam",
+      "surahmaryam",
+      "quranindonesia",
+      "pengingatdiri",
+      "muslimindonesia",
+      "nasihatislam",
+      "keuangankeluarga",
+      "tasniejourney"
+    ],
+    "shortTitle": "Bilang \"Sudah Makan\" Padahal Saldo Menipis? Pelajaran Pohon Kurma | QS Maryam 25",
+    "voice": "male"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 8,
+    "shareScore": 7,
+    "notes": [
+      "Syariat aman. Ada ayat inti, QS. Maryam: 25, dan teks Arabnya benar. Teks Arab QS. Ali 'Imran: 37 juga benar. Tidak ada hadits. Narasi tidak memuat huruf Arab atau transliterasi. Tidak ada arahan visual yang menggambarkan Maryam. Tetap pastikan visualnya hanya pohon kurma, gurun, air, dan cahaya, tanpa siluet perempuan.",
+      "Pelajaran 'Allah tetap memintanya bergerak' sesuai dengan pembahasan Al-Qurthubi tentang QS. Maryam: 25. Beliau menjelaskan bahwa Maryam tetap diperintah berusaha, padahal rezekinya dari Allah. Jadi ini bukan tafsir karangan sendiri.",
+      "Beat verse (saran, tidak wajib): menurut Ibnu Katsir, dalam ayat 24–25 perintah itu disampaikan oleh suara yang memanggil Maryam. Suara itu adalah Jibril, atau menurut pendapat lain Isa. Supaya lebih tepat, narasi bisa diubah jadi: 'Lalu ada suara yang memanggilnya. Goyangkan pangkal pohon kurma itu ke arahmu. Kurma yang masak akan jatuh untukmu.' Kata 'Allah berfirman' tetap boleh karena ayat itu firman Allah. Usulan ini hanya agar kisahnya lebih jelas.",
+      "Hook sudah tajam, kalimat pertamanya 9 kata, dan bentuknya berbeda dari postingan sebelumnya. Tapi adegan 'bilang sudah makan ke teman' tidak muncul lagi di beat feeling. Saran: tambahkan satu kalimat pendek di beat feeling, misalnya 'Teman ngajak makan siang, kamu bilang sudah kenyang.' Dengan begitu hook dan masalahnya tersambung.",
+      "Perasaan utama di ide, yaitu overthinking tiap malam ('cukup nggak buat bulan depan?'), belum tersentuh. Bisa ditambah satu kalimat di beat feeling: 'Malamnya, kamu menghitung ulang: cukup nggak buat bulan depan?' Lalu beat step 'Malam ini…' jadi terasa sebagai jawabannya. Hati-hati: jangan sampai mirip naskah Ath-Thalaq 'jam dua pagi menghitung gaji'.",
+      "Catatan variasi: ini naskah ketiga atau keempat dengan tema rezeki. Sebelumnya ada An-Nahl, Ath-Thalaq, dan Saba' 39. Sudutnya sudah cukup berbeda, yaitu tanggal tua, malu, dan pura-pura baik-baik saja. Tapi untuk naskah berikutnya, sebaiknya selingi dengan tema yang bukan rezeki.",
+      "Kalimat 'Allah tidak meminta usahamu sebesar hasilnya' sangat layak di-screenshot. Pertahankan.",
+      "Ajakan penutup sudah lembut dan nyambung dengan masalahnya, tanpa minta like, simpan, atau share. Suara male cocok. Semua kalimat narasi di bawah ±12 kata, dan bahasanya mudah dipahami orang awam."
+    ]
+  }
 }
