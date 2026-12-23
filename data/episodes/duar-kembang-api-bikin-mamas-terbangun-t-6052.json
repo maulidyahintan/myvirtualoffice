@@ -1,7 +1,7 @@
 {
   "id": "duar-kembang-api-bikin-mamas-terbangun-t-6052",
   "created": "2026-12-18T06:14:07.728Z",
-  "modified": "2026-12-22T21:53:40.362Z",
+  "modified": "2026-12-23T02:24:48.198Z",
   "status": "needs_audio",
   "idea": {
     "title": "Duar! Kembang Api Bikin Mamas Terbangun Tengah Malam! Ibu Ajak Ingat Malam Itu untuk Istirahat",
@@ -128,6 +128,11 @@
       "time": "2026-12-22T21:53:40.362Z",
       "by": "orchestrator",
       "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-23T02:24:48.198Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"stretching-and-rubbing-toe\" sudah tersedia untuk adegan 15; klik \"Pakai di adegan\" di halaman Aksi Baru"
     }
   ],
   "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",

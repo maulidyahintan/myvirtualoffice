@@ -1,7 +1,7 @@
 {
   "id": "anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67",
   "created": "2026-12-18T06:59:45.579Z",
-  "modified": "2026-12-22T09:31:52.478Z",
+  "modified": "2026-12-23T01:06:51.695Z",
   "status": "needs_audio",
   "idea": {
     "title": "Anak kecil tidak boleh pergi sendiri tanpa orang dewasa",
@@ -278,6 +278,91 @@
       "time": "2026-12-22T09:31:52.478Z",
       "by": "pengisi-suara",
       "message": "10 adegan diisi suara AI · berhenti: Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±22 jam 28 menit lagi) · rekam sendiri adegan 16"
+    },
+    {
+      "time": "2026-12-23T01:04:54.680Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"removing-sock-from-cat\" sudah tersedia untuk adegan 16; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-23T01:05:46.017Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"shaking-sock-off-head\" sudah tersedia untuk adegan 4; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-23T01:06:17.296Z",
+      "by": "pemilik",
+      "message": "Minta adegan 4 memakai aksi baru \"shaking-sock-off-head\""
+    },
+    {
+      "time": "2026-12-23T01:06:18.360Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 4: Pakai aksi baru \"shaking-sock-off-head\" di adegan ini: Mochi keluar dari bawah s"
+    },
+    {
+      "time": "2026-12-23T01:06:27.813Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-23T01:06:28.370Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 4"
+    },
+    {
+      "time": "2026-12-23T01:06:28.372Z",
+      "by": "video-creator",
+      "message": "Adegan 4 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-12-23T01:06:32.163Z",
+      "by": "pemilik",
+      "message": "Minta adegan 16 memakai aksi baru \"removing-sock-from-cat\""
+    },
+    {
+      "time": "2026-12-23T01:06:33.177Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 16: Pakai aksi baru \"removing-sock-from-cat\" di adegan ini: Mamas berjongkok di depa"
+    },
+    {
+      "time": "2026-12-23T01:06:41.591Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-23T01:06:42.143Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 16"
+    },
+    {
+      "time": "2026-12-23T01:06:42.144Z",
+      "by": "video-creator",
+      "message": "Adegan 16 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-12-23T01:06:43.028Z",
+      "by": "pemilik",
+      "message": "Minta adegan 16 memakai aksi baru \"removing-sock-from-cat\""
+    },
+    {
+      "time": "2026-12-23T01:06:43.865Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 16: Pakai aksi baru \"removing-sock-from-cat\" di adegan ini: Mamas berjongkok di depa"
+    },
+    {
+      "time": "2026-12-23T01:06:51.134Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-23T01:06:51.693Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 16"
+    },
+    {
+      "time": "2026-12-23T01:06:51.695Z",
+      "by": "video-creator",
+      "message": "Adegan 16 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
     }
   ],
   "twin": "anak-kecil-tidak-boleh-pergi-sendiri-tan-4fdb",
@@ -477,25 +562,16 @@
       "voiceTone": "lucu dan riang",
       "actions": [
         {
-          "character": "mochi",
-          "action": "hiding-behind-sofa"
-        },
-        {
           "character": "mother",
           "action": "approaching",
-          "at": "Ibu membuka selimut"
+          "at": "Nah, ketahuan"
         },
         {
           "character": "mochi",
-          "action": "startled",
-          "at": "Ternyata Mochi"
+          "action": "shaking-sock-off-head",
+          "at": "Ibu membuka selimut"
         }
       ],
-      "requestedAction": {
-        "name": "shaking-sock-off-head",
-        "character": "mochi",
-        "description": "Mochi keluar dari bawah selimut di atas sofa dengan kaus kaki biru Mamas menutupi kepalanya, lalu menggeleng-gelengkan kepala dengan lucu mencoba melepas kaus kaki itu, tapi kaus kakinya tetap menempel."
-      },
       "moods": [
         {
           "character": "mother",
@@ -508,9 +584,13 @@
           "at": "Ternyata Mochi"
         },
         {
+          "character": "mother",
+          "expression": "happy",
+          "at": "Mochi menggeleng-geleng"
+        },
+        {
           "character": "mochi",
-          "expression": "surprised",
-          "at": "Ternyata Mochi"
+          "expression": "calm"
         }
       ]
     },
@@ -848,36 +928,21 @@
       "background": "kitchen",
       "characters": [
         "mamas",
-        "mother",
-        "mochi"
+        "mother"
       ],
       "expression": "happy",
       "screenText": "Izin dulu, ya!",
       "props": [
         "rice-plate"
       ],
+      "voiceTone": "hangat dan ceria",
       "actions": [
         {
-          "character": "mochi",
-          "action": "approaching",
-          "at": "Mochi ikut mengendus"
-        },
-        {
           "character": "mamas",
-          "action": "carrying-cat",
-          "at": "Mamas melepas"
-        },
-        {
-          "character": "mochi",
-          "action": "licking",
-          "at": "Meong"
+          "action": "removing-sock-from-cat",
+          "at": "Mochi ikut mengendus"
         }
       ],
-      "requestedAction": {
-        "name": "removing-sock-from-cat",
-        "character": "mamas",
-        "description": "Mamas berjongkok di depan Mochi yang kepalanya tertutup kaus kaki biru, lalu dengan kedua tangan menarik kaus kaki itu pelan-pelan dan lembut sampai lepas; Mochi menggeleng sebentar lalu mengusapkan badannya ke kaki Mamas dengan senang."
-      },
       "moods": [
         {
           "character": "mamas",
@@ -886,8 +951,13 @@
         },
         {
           "character": "mamas",
+          "expression": "calm",
+          "at": "Mochi ikut mengendus"
+        },
+        {
+          "character": "mamas",
           "expression": "happy",
-          "at": "Mochi ikut"
+          "at": "Meong"
         },
         {
           "character": "mother",

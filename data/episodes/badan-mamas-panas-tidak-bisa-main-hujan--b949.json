@@ -1,7 +1,7 @@
 {
   "id": "badan-mamas-panas-tidak-bisa-main-hujan--b949",
   "created": "2026-12-18T06:14:07.730Z",
-  "modified": "2026-12-22T21:53:16.209Z",
+  "modified": "2026-12-23T02:23:36.487Z",
   "status": "needs_audio",
   "idea": {
     "title": "Badan Mamas Panas, Tidak Bisa Main Hujan! Ibu Usap Kepala dan Baca Doa Rasulullah ﷺ",
@@ -168,6 +168,51 @@
       "time": "2026-12-22T21:53:16.209Z",
       "by": "orchestrator",
       "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-23T02:12:42.259Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"slipping-paper-under-door\" sudah tersedia untuk adegan 2; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-23T02:13:48.535Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"giving-medicine-spoon\" sudah tersedia untuk adegan 9; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-23T02:14:58.726Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"sleeping-on-cold-compress\" sudah tersedia untuk adegan 7; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-23T02:16:25.332Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"tiptoeing-dizzy\" sudah tersedia untuk adegan 5; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-23T02:17:58.108Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"pressing-hands-on-window\" sudah tersedia untuk adegan 1; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-23T02:19:13.446Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"stroking-child-head\" sudah tersedia untuk adegan 11; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-23T02:20:18.648Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"tugging-mothers-dress\" sudah tersedia untuk adegan 3; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-23T02:21:50.640Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"holding-paper-boat\" sudah tersedia untuk adegan 16; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-23T02:23:36.487Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"checking-forehead\" sudah tersedia untuk adegan 4; klik \"Pakai di adegan\" di halaman Aksi Baru"
     }
   ],
   "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",

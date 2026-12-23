@@ -1,8 +1,8 @@
 {
   "id": "harus-jujur-tidak-boleh-bohong-650b",
   "created": "2026-12-18T06:58:21.355Z",
-  "modified": "2026-12-18T07:00:22.492Z",
-  "status": "needs_script_approval",
+  "modified": "2026-12-23T01:08:32.163Z",
+  "status": "needs_audio",
   "idea": {
     "title": "harus jujur tidak boleh bohong",
     "series": "kenapa-ya",
@@ -53,10 +53,50 @@
       "time": "2026-12-18T07:00:22.492Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-23T01:07:47.030Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-23T01:07:48.130Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-23T01:07:58.670Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-23T01:08:31.771Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-23T01:08:32.162Z",
+      "by": "sutradara",
+      "message": "Adegan 4 butuh aksi baru \"wiping-hands-on-pants\" (Mamas mengusap-usap kedua telapak tangannya yang kotor tanah ke celananya sampai meninggalkan noda cokelat, lalu berbalik dan berlari kecil keluar layar menuju rumah.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-23T01:08:32.162Z",
+      "by": "sutradara",
+      "message": "Adegan 6 butuh aksi baru \"hiding-hands-behind-back\" (Mamas berdiri kaku dan cepat-cepat menyembunyikan kedua tangannya di balik punggung, bahu sedikit terangkat, kepala agak menunduk sambil tersenyum kaku.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-23T01:08:32.162Z",
+      "by": "sutradara",
+      "message": "Adegan 7 butuh aksi baru \"wiping-hands-with-napkin\" (Mamas duduk di kursi makan, diam-diam menggosok-gosok kedua tangannya dengan serbet di bawah meja sambil melirik ke arah Ibu, tapi noda tanah cokelat di jarinya tetap tidak hilang.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-23T01:08:32.163Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
     }
   ],
   "twin": "harus-jujur-tidak-boleh-bohong-4601",
-  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
   "script": {
     "title": "Kenapa Ya Harus Jujur? Mamas Bilang Sudah Cuci Tangan",
     "summary": "Setelah bermain tanah bersama Mochi, Mamas lapar dan bilang kepada Ibu bahwa ia sudah cuci tangan, padahal belum. Dadanya jadi berdebar. Mamas mencoba menyembunyikan tangannya, tapi Mochi malah bersin di dekat tangan Mamas. Ibu bertanya sekali lagi dengan lembut, lalu Mamas mengaku. Ibu menjelaskan kenapa kita harus jujur walaupun soal kecil, terutama kepada orang tua. Alasannya: Allah Maha Melihat, kuman bisa membuat sakit, dan kejujuran membawa ke surga (HR. Bukhari dan Muslim). Mamas lalu mencuci tangan bersama penonton dan membaca Bismillah. Di akhir terungkap bahwa Ibu sudah tahu dari awal dan sengaja menunggu Mamas jujur sendiri.",
@@ -196,5 +236,523 @@
       "Klaim kesehatan di scene 11 ('kumannya ikut masuk ke perut, Mas bisa sakit perut') sudah memakai kata 'bisa' dan menurut saya wajar. Mohon cek apakah sudah pas menurut Anda.",
       "Scene 13: pastikan efek cipratan air dan Mochi yang kabur tetap tenang, tanpa suara keras atau gerakan cepat yang berlebihan."
     ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "\"Sudah, Bu!\" kata Mamas. Padahal tangannya masih penuh tanah!",
+      "background": "kitchen",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "surprised",
+      "screenText": "Sudah cuci tangan?",
+      "props": [
+        "rice-plate"
+      ],
+      "voiceTone": "bercerita penuh rasa penasaran",
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Padahal"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Siang tadi, Mamas dan Mochi menanam biji cabai di halaman. Mereka menggali tanah bersama. Mochi ikut menggali, sampai hidungnya cokelat semua! Nanti, Mamas akan berbohong kecil. Kira-kira, Ibu tahu tidak, ya? Jawabannya ada di akhir cerita.",
+      "background": "yard",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Ibu tahu tidak?",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "digging-pot-with-spoon"
+        },
+        {
+          "character": "mochi",
+          "action": "sneezing-and-rolling",
+          "at": "Mochi ikut menggali"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mochi",
+          "expression": "calm"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Nanti, Mamas akan berbohong kecil"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Mas, makan siang sudah siap! Ada ayam goreng kesukaan Mas. Cuci tangan pakai sabun dulu, ya!",
+      "background": "kitchen",
+      "characters": [
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "props": [
+        "rice-plate",
+        "fruit-plate"
+      ],
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "circling"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Wah, ayam goreng! Perut Mamas langsung berbunyi. Kruuuk! Tapi wastafel rasanya jauh sekali. Mamas hanya mengelap tangannya ke celana. Lalu ia berlari ke meja makan.",
+      "background": "yard",
+      "characters": [
+        "mamas"
+      ],
+      "expression": "happy",
+      "requestedAction": {
+        "name": "wiping-hands-on-pants",
+        "character": "mamas",
+        "description": "Mamas mengusap-usap kedua telapak tangannya yang kotor tanah ke celananya sampai meninggalkan noda cokelat, lalu berbalik dan berlari kecil keluar layar menuju rumah."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Kruuuk"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Tapi wastafel"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Wah, cepat sekali, Mas. Sudah cuci tangan pakai sabun?",
+      "background": "kitchen",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "props": [
+        "rice-plate"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "approaching"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        },
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Sudah cuci tangan"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Su... sudah, Bu!",
+      "background": "kitchen",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "thinking",
+      "props": [
+        "rice-plate"
+      ],
+      "voiceTone": "gugup dan terbata-bata",
+      "requestedAction": {
+        "name": "hiding-hands-behind-back",
+        "character": "mamas",
+        "description": "Mamas berdiri kaku dan cepat-cepat menyembunyikan kedua tangannya di balik punggung, bahu sedikit terangkat, kepala agak menunduk sambil tersenyum kaku."
+      },
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Dada Mamas berdebar. Deg, deg, deg. Rasanya tidak enak sekali. Diam-diam, Mamas mengelap tangannya pakai serbet. Tapi tanahnya tidak mau hilang! Tiba-tiba, hup! Mochi melompat ke kursi sebelah. Mochi mengendus tangan Mamas... lalu bersin. Hachiii! Butiran tanah jatuh dari jari Mamas.",
+      "background": "kitchen",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "sad",
+      "screenText": "Deg, deg, deg",
+      "props": [
+        "rice-plate"
+      ],
+      "voiceTone": "tegang lalu lucu",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "hup"
+        },
+        {
+          "character": "mamas",
+          "action": "startled",
+          "at": "Hachiii"
+        },
+        {
+          "character": "mochi",
+          "action": "startled",
+          "at": "Hachiii"
+        }
+      ],
+      "requestedAction": {
+        "name": "wiping-hands-with-napkin",
+        "character": "mamas",
+        "description": "Mamas duduk di kursi makan, diam-diam menggosok-gosok kedua tangannya dengan serbet di bawah meja sambil melirik ke arah Ibu, tapi noda tanah cokelat di jarinya tetap tidak hilang."
+      },
+      "moods": [
+        {
+          "character": "mochi",
+          "expression": "calm"
+        },
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Hachiii"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Ibu tidak marah, Mas. Ibu hanya mau tanya sekali lagi. Tangan Mas sudah dicuci, belum?",
+      "background": "kitchen",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "voiceTone": "lembut dan sabar",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Belum, Bu. Maaf, Mamas bohong. Mamas malu... Tapi kenapa sih, Bu, kita harus jujur? Kan cuma soal cuci tangan.",
+      "background": "kitchen",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "voiceTone": "malu dan pelan, lalu penasaran",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "checking-child-hands"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Tapi kenapa"
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "speaker": "narrator",
+      "narration": "Hmm, menurut adik-adik, kenapa ya kita harus jujur, walaupun soal kecil? Coba pikirkan dulu... Sudah punya jawaban? Yuk, kita dengar kata Ibu.",
+      "background": "kitchen",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "screenText": "Kenapa harus jujur?",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Terima kasih sudah jujur, Mas. Begini. Kalau Mas bilang sudah, padahal belum, kumannya ikut masuk ke perut. Mas bisa sakit perut. Lalu, walaupun Ibu tidak melihat, Allah selalu melihat. Allah Maha Melihat semua yang kita lakukan.",
+      "background": "kitchen",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "happy",
+      "screenText": "Allah Maha Melihat",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "checking-child-hands",
+          "at": "kumannya"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        },
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "sakit perut"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Allah selalu melihat"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Rasulullah bersabda, artinya: 'Sesungguhnya kejujuran membawa kepada kebaikan, dan kebaikan membawa ke surga.' Hadits riwayat Bukhari dan Muslim. Jadi, jujurlah kepada semua orang, ya, Mas. Terutama kepada Ayah dan Ibu. Supaya Ayah dan Ibu selalu bisa percaya sama Mas.",
+      "background": "kitchen",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "إِنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ، وَإِنَّ الْبِرَّ يَهْدِي إِلَى الْجَنَّةِ",
+        "latin": "",
+        "meaning": "Sesungguhnya kejujuran membawa kepada kebaikan, dan kebaikan membawa ke surga. (HR. Bukhari no. 6094 dan Muslim no. 2607)"
+      },
+      "actions": [
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Jadi, jujurlah"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Jadi, jujurlah"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas tersenyum lega. Dadanya tidak berdebar lagi. Mamas berlari ke wastafel. Yuk, adik-adik, ikut Mamas cuci tangan! Gosok telapak tangan... gosok punggung tangan... sela-sela jari... lalu bilas dengan air. Nah, bersih! Mochi juga mau ikut... eh, Mochi kabur kena cipratan air! Sekarang Mamas siap makan. Yuk, ikut Mamas berdoa!",
+      "background": "kitchen",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Yuk, cuci tangan!",
+      "voiceTone": "riang dan mengajak",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "washing-hands",
+          "at": "Yuk, adik-adik, ikut Mamas cuci tangan"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Mochi juga mau ikut"
+        },
+        {
+          "character": "mochi",
+          "action": "startled",
+          "at": "Mochi kabur"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mochi",
+          "expression": "surprised",
+          "at": "Mochi kabur"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Bismillāh.",
+      "background": "kitchen",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "بِسْمِ اللَّهِ",
+        "latin": "Bismillāh",
+        "meaning": "Dengan nama Allah. (HR. Bukhari no. 5376 dan Muslim no. 2022)"
+      },
+      "props": [
+        "rice-plate"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Mas, Ibu mau cerita rahasia. Sebenarnya, Ibu sudah tahu dari awal. Sabun di wastafel masih kering. Lalu ada bekas tangan cokelat di celana Mas. Ibu sengaja menunggu Mas jujur sendiri. Dan Mas berhasil!",
+      "background": "kitchen",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "happy",
+      "screenText": "Ibu sudah tahu!",
+      "voiceTone": "hangat seperti berbagi rahasia",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Dan Mas berhasil"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Ibu sudah tahu dari awal"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Dan Mas berhasil"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Jadi, Ibu sudah tahu, adik-adik! Dan Allah selalu tahu. Yuk, selalu jujur, walaupun soal kecil. Jujur itu membuat hati tenang. Wassalamu'alaikum, adik-adik!",
+      "background": "kitchen",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Jujur itu menenangkan",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "eating-rice-right-hand"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Kenapa Ya Harus Jujur? Cerita Anak Islami Mamas & Cuci Tangan",
+    "description": "Kenapa ya kita harus jujur, walaupun soal kecil? Cerita anak islami tentang Mamas yang bilang sudah cuci tangan, padahal belum.\n\nMamas habis menanam biji cabai bersama Mochi. Tangannya penuh tanah. Saat Ibu memanggil makan siang, Mamas bilang sudah cuci tangan. Dadanya jadi berdebar. Mochi malah bersin di dekat tangan Mamas! Ibu bertanya sekali lagi dengan lembut, dan Mamas pun mengaku. Ibu lalu menjelaskan kenapa kita harus jujur. Di akhir cerita ada rahasia kecil dari Ibu.\n\nPelajaran hari ini:\n• Jujur walaupun soal kecil, terutama kepada Ayah dan Ibu.\n• Allah Maha Melihat semua yang kita lakukan.\n• Cuci tangan pakai sabun dan baca Bismillah sebelum makan.\n\nDalil:\n\"Sesungguhnya kejujuran membawa kepada kebaikan, dan kebaikan membawa ke surga.\" (HR. Bukhari no. 6094 dan Muslim no. 2607)\nDoa sebelum makan \"Bismillah\": \"Wahai anak, sebutlah nama Allah, makanlah dengan tangan kananmu.\" (HR. Bukhari no. 5376 dan Muslim no. 2022)\n\nAyah dan Bunda, yuk temani si kecil menonton. Ajak ia menjawab pertanyaan di tengah cerita, lalu praktikkan cuci tangan bersama. Tonton juga episode lain seri \"Kenapa Ya?\" bersama Mamas.\n\n#CeritaIslamiAnak #BelajarJujur #AdabMakan",
+    "tags": [
+      "cerita islami anak",
+      "kenapa harus jujur",
+      "cerita anak jujur",
+      "belajar jujur untuk anak",
+      "cerita anak tentang kejujuran",
+      "hadits tentang kejujuran",
+      "cuci tangan sebelum makan",
+      "doa sebelum makan untuk anak",
+      "adab makan anak muslim",
+      "kartun islami anak",
+      "Mamas kenapa ya",
+      "akhlak anak muslim",
+      "pendidikan karakter anak",
+      "cerita anak usia 4-6 tahun"
+    ],
+    "thumbnailText": "Kenapa Harus Jujur?"
   }
 }

@@ -1,0 +1,38 @@
+{
+  "id": "tinggal-2-ayat-ad-duha-tamat-sambung-aya-153b",
+  "created": "2026-12-23T01:12:32.589Z",
+  "modified": "2026-12-23T01:12:32.590Z",
+  "status": "idea",
+  "idea": {
+    "title": "Tinggal 2 Ayat, Ad-Duha Tamat! Sambung Ayat 10–11, Yuk",
+    "series": "hafalan",
+    "age": "1-10",
+    "moralMessage": "Allah menyayangi kita, maka kita juga menyayangi orang lain: tidak membentak orang yang meminta, dan suka menceritakan nikmat Allah dengan bersyukur.",
+    "format": "short",
+    "reason": "Hafalan Ad-Duha 1–3 adalah video hafalan terbaik channel: ditonton 211% (diulang-ulang), 2.505 views dalam 28 hari. Ad-Duha 4–6 dan 7–9 sudah ada sebagai ide, jadi 10–11 menutup seri dan memberi rasa 'tamat' yang mendorong penonton memutar ulang seluruh seri. Hook tantangan sesuai pola hafalan yang menang (tantangan + kemajuan).",
+    "references": [
+      "Data channel: 'Hafalan Ad-Duha Ayat 1–3: Penghibur Hati Rasulullah ﷺ' (8dev7XU9dkY), 211% ditonton",
+      "QS Ad-Duha 93:10–11",
+      "Sebab turunnya Ad-Duha: HR. Bukhari no. 4950 (Jundub bin Sufyan)",
+      "https://www.youtube.com/watch?v=PAW8GWqM5rY (Ad-Dhuha, Ngajilah TV, ±27 rb views/hari)"
+    ],
+    "type": "memorization",
+    "hook": "Tinggal 2 ayat lagi, Ad-Duha tamat! Bisa?",
+    "memorization": {
+      "surah": 93,
+      "surahName": "Ad-Duha",
+      "verseFrom": 10,
+      "verseTo": 11,
+      "repetitions": 3,
+      "basmalah": false
+    }
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-12-23T01:12:32.589Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    }
+  ]
+}
