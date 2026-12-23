@@ -106,6 +106,8 @@ import { ROLLED_SLEEVE_PX, bodyShift, bodyTransform as catStartleTransform, poin
 import { CatAtDipper } from './CatAtDipper';
 import { petCrouchPx, petLook, pettingArms } from './pettingCat';
 import { DampCap, PettedCat } from './PettedCat';
+import { isSockOff, removingSockArms, sockCrouchPx, sockLook } from './removingSock';
+import { SockedCat } from './SockedCat';
 import { HELD_TO_HOLDER_TRANSFORM, heldArmPose, holdLean, holdLook, holdingArms } from './holdingFriendsArm';
 
 /** The usual short sleeve of the shirt over the upper arm (rig px). */
@@ -477,6 +479,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return eatingRiceArms(r.actionFrames ?? f);
     case 'petting-cat':
       return pettingArms(r.actionFrames ?? f);
+    case 'removing-sock-from-cat':
+      return removingSockArms(r.actionFrames ?? f);
     // Mother checks his hands: both arms follow her hand up (the action is hers, passed on to the child)
     case 'checking-child-hands':
       return checkedChildArms(r.actionFrames ?? CHECK_FLIP_END);
@@ -827,6 +831,16 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     gazeX = look.gazeX;
     gazeDown = look.gazeY;
   }
+  // taking the sock off Mochi: squatting in front of it, the eyes on the cat, giggling softly once it is free
+  const sockFrames = r.action === 'removing-sock-from-cat' ? (r.actionFrames ?? f) : null;
+  if (sockFrames !== null) {
+    const look = sockLook(sockFrames, f);
+    bodyTransform = `translate(0 ${sockCrouchPx(sockFrames)})`;
+    miring += look.headTiltDeg;
+    turun += look.headDropPx;
+    gazeX = 0;
+    gazeDown = look.gazeY;
+  }
   const stampPx = stamping ? stampLiftPx(sulkFrames) : 0;
   const puff = stamping ? stampPuff(sulkFrames) : null;
   const shoulderDrop = (sulk?.shoulderDropPx ?? 0) - (annoyed ? annoyedShoulderRaisePx(sulkFrames) : 0) - (dipperFrames === null ? 0 : shoulderRaisePx(dipperFrames)) - (yawnFrames === null ? 0 : yawnShoulderLiftPx(yawnFrames)) + (relief?.shoulderDropPx ?? 0);
@@ -837,7 +851,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   const shakingPillow = r.action === 'shaking-pillow';
   // on the swing the child sits on the seat holding the ropes, the legs swinging with it
   const swingFrames = r.action === 'swinging' ? (r.actionFrames ?? f) : null;
-  const backArmInFront = Boolean(r.carriedCat || wudhu || shakingBlanket || shakingPillow || cross || peek || brushing || washing || holdFrames !== null);
+  const backArmInFront = Boolean(r.carriedCat || wudhu || shakingBlanket || shakingPillow || cross || peek || brushing || washing || holdFrames !== null || sockFrames !== null);
   const backArmBehindBody = expression === 'thinking' && !backArmInFront;
   const asleepFrames = r.actionFrames ?? ASLEEP;
   let eyesShut = licked || sleeping ? 1 : r.tutup;
@@ -855,6 +869,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   if (tidy?.satisfied) faceExpression = 'happy';
   if (washing && washing.proud > PROUD_SMILE_FROM) faceExpression = 'happy';
   if (petFrames !== null) faceExpression = 'happy';
+  if (sockFrames !== null && isSockOff(sockFrames)) faceExpression = 'happy';
   let faceMouth = yawnFrames === null ? r.mulut : yawnMouth(r.mulut, yawnFrames);
   // eating: the mouth opens round for the spoon, then chews softly (while talking it follows the words)
   if (riceFrames !== null && !bicara) faceMouth = eatingMouth(riceFrames);
@@ -938,7 +953,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
 
       {/* kaki & sandal */}
       {wudhu ? <BareLegs k={k} id={id} footLiftPx={wudhu.footLiftPx} /> : null}
-      {sitting || wudhu || swingFrames !== null || tidyFrames !== null || digFrames !== null || petFrames !== null ? null :[0, 1].map((i) => (
+      {sitting || wudhu || swingFrames !== null || tidyFrames !== null || digFrames !== null || petFrames !== null || sockFrames !== null ? null :[0, 1].map((i) => (
         <g key={i} transform={`translate(0 ${-i * stampPx}) rotate(${(i ? -1 : 1) * (langkah + kneeDeg) + i * kickLegDeg + legTilt}${103 + i * 34} 316)`}>
           <rect x={90 + i * 34} y={312} width={26} height={60} rx={11} fill={`url(#celana-${id})`} />
           {/* sepatu putih */}
@@ -1050,6 +1065,8 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {digFrames === null ? null : <TidyingLegs k={k} elapsed={squatFrames(digFrames)} />}
       {digFrames === null ? null : <SoilPot f={f} elapsed={digFrames} />}
       {petFrames === null ? null : <TidyingLegs k={k} elapsed={squatFrames(petFrames)} />}
+      {sockFrames === null ? null : <TidyingLegs k={k} elapsed={squatFrames(sockFrames)} />}
+      {sockFrames === null ? null : <SockedCat f={f} elapsed={sockFrames} />}
       {holdFrames !== null && r.armHoldFrames !== undefined ? <HeldFriendArm elapsed={holdFrames} leanDeg={holdLeanDeg} clipId={`panel-${id}`} /> : null}
       {backArmInFront ? tangan(false) : null}
       {tangan(true)}
