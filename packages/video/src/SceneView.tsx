@@ -31,6 +31,7 @@ import { actionLeader, actionShown, drawOrder, mochiLeavesRow, rowAtStart, stage
 import { FRONT_DOOR, FrontDoor } from './backgrounds/HouseFront';
 import { DOOR_STANCE_X, doorOpen, doorReach, placeAroundDoor } from './backgrounds/door';
 import { DESK_PICTURE_SHIFT_X, DRAWN_UNDER_DESK } from './characters/duckingUnderDesk';
+import { TUG_PICTURE_SHIFT_X } from './characters/tuggingDress';
 import { Foreground } from './backgrounds/Foreground';
 import { ScenePropsLayer } from './props/SceneProps';
 import { CharacterFigure, CHARACTER_SCALE, type Entrance } from './characters/CharacterFigure';
@@ -736,6 +737,8 @@ export const SceneView: React.FC<{
   // Mochi curled up at the foot of the bed, covering its head with its paws
   // Mamas ducking under the desk: the desk picture draws Mother and Mochi under it with him
   const underDesk = data.actions?.some((a) => a.character === 'mamas' && a.action === 'ducking-under-desk') ?? false;
+  // Mamas tugging Mother's hem: Mother is drawn in his picture, standing at his right
+  const tuggingHem = data.actions?.some((a) => a.character === 'mamas' && a.action === 'tugging-mothers-dress') ?? false;
   // ...where Mochi covers its head too, so it is not drawn on the bed as well
   const mochiCoveringOnBed = aksiMochi === 'covering-head-with-paws' && !underDesk ? (mochiOnBed ?? bedFoot) : undefined;
   const dikelilingi = aksiMochi === 'circling' ? (['mamas', 'mother'] as const).find((id) => data.characters.includes(id)) : undefined;
@@ -747,7 +750,7 @@ export const SceneView: React.FC<{
   const urut = isDoa
     ? []
     : data.characters.filter(
-        (id) => id in CHARACTER_SCALE && !(mochiLepas && id === 'mochi') && id !== staging.sitterOnBed && !(underDesk && DRAWN_UNDER_DESK.includes(id)),
+        (id) => id in CHARACTER_SCALE && !(mochiLepas && id === 'mochi') && id !== staging.sitterOnBed && !(underDesk && DRAWN_UNDER_DESK.includes(id)) && !(tuggingHem && id === 'mother'),
       );
   const tinggiDari = (id: KarakterId) => (vertikal ? 470 : TINGGI_DASAR) * CHARACTER_SCALE[id];
   // tokoh berdiri di kanan kasur supaya Mochi yang tidur di ujungnya (atau anak yang duduk di kasur) tidak tertutup
@@ -755,7 +758,9 @@ export const SceneView: React.FC<{
   const geserKasur = kasurDipakai && urut.length ? Math.max(0, kasurDipakai.x + 110 + (tinggiDari(urut[0]) * 240) / 400 / 2 - posisiX(urut.length, vertikal)[0]) : 0;
   // Mamas under the desk stands left of centre so the whole desk, with Mother and Mochi under it, is in the middle
   const geserMeja = (id: KarakterId) => (underDesk && id === 'mamas' ? (DESK_PICTURE_SHIFT_X * tinggiDari('mamas')) / 400 : 0);
-  const xs = posisiX(urut.length, vertikal).map((x, i) => x + geserKasur - geserMeja(urut[i]));
+  // Mamas tugging Mother's hem stands left of centre so he and Mother beside him are in the middle
+  const geserTarik = (id: KarakterId) => (tuggingHem && id === 'mamas' ? (TUG_PICTURE_SHIFT_X * tinggiDari('mamas')) / 400 : 0);
+  const xs = posisiX(urut.length, vertikal).map((x, i) => x + geserKasur - geserMeja(urut[i]) - geserTarik(urut[i]));
   // a scene whose actions change keeps everyone at the spot they started on
   const barisAwal = sequenced ? rowAtStart(data.characters.filter((id) => id in CHARACTER_SCALE), activeActions(timed, 0), { hasBed: Boolean(bedFoot) }) : [];
   const xsAwal = posisiX(barisAwal.length, vertikal);

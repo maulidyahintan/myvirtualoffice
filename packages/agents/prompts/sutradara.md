@@ -279,6 +279,11 @@ oleh template animasi Remotion milik channel.
   berlawanan dan menariknya kuat-kuat ke arah sendiri sambil condong ke belakang dan cemberut; dudukan ayunan miring
   diam di tengah; ayunan dan Ali IKUT TERGAMBAR, jadi jangan tambahkan "friend" di adegan itu). Cocok di playground,
   yard, atau garden untuk cerita bertengkar berebut mainan sebelum belajar bergantian dan berbagi.
+- Mamas saja: `tugging-mothers-dress` (berdiri di kiri Ibu, menarik-narik pelan ujung abaya Ibu dengan satu tangan
+  berulang-ulang sambil badannya bergoyang pelan ke kiri-kanan merengek, mata menatap ke atas ke wajah Ibu; Ibu IKUT
+  TERGAMBAR berdiri tenang di sampingnya, jadi Ibu tidak perlu diberi aksi lain di adegan itu). Pakai expression
+  "sad". Cocok di kitchen, living-room, atau market saat Mamas merengek minta sesuatu (jajan, mainan, belum mau
+  tidur) sebelum Ibu menasihati dengan lembut tentang sabar dan meminta dengan sopan.
 - Mother/Mamas: `covering-mouth-with-hand` (mengangkat telapak tangan kanan pelan-pelan dan menempelkannya di depan
   mulut seperti sedang menguap, mata setengah terpejam, lalu menurunkannya dan mengangguk lembut; Ibu melakukannya
   sambil duduk). Cocok di bedroom-night atau living-room saat Ibu mengajari adab menguap (menutup mulut dengan
