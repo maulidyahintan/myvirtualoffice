@@ -136,8 +136,12 @@ export interface Scene {
   /** Large on-screen text (optional), e.g. prayer name. */
   screenText?: string;
   /** For prayer scenes: Arabic text + latin + meaning. */
-  /** `arabicOnly` shows just the Arabic on the card (a long recitation would not fit with latin and meaning). */
-  prayer?: { arabic: string; latin: string; meaning: string; arabicOnly?: boolean };
+  /**
+   * `arabicOnly` shows just the Arabic on the card (a long recitation would not fit with latin and meaning);
+   * `withoutLatin` shows the Arabic and its meaning, for a Quran verse being recited (the latin is still kept: it
+   * tells that the scene recites).
+   */
+  prayer?: { arabic: string; latin: string; meaning: string; arabicOnly?: boolean; withoutLatin?: boolean };
   /** Supporting props around characters (max 3). */
   props?: SceneProp[];
   /**

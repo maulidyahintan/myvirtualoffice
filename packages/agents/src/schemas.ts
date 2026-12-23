@@ -79,9 +79,9 @@ export const SceneSchema = z.object({
   expression: z.enum(EXPRESSIONS),
   screenText: z.string().optional(),
   prayer: z
-    .object({ arabic: z.string(), latin: z.string(), meaning: z.string(), arabicOnly: z.boolean().optional() })
+    .object({ arabic: z.string(), latin: z.string(), meaning: z.string(), arabicOnly: z.boolean().optional(), withoutLatin: z.boolean().optional() })
     .optional()
-    .describe('arabicOnly: card shows only the Arabic, for a long recitation (e.g. Ayat Kursi)'),
+    .describe('arabicOnly: card shows only the Arabic, for a very long recitation (e.g. Ayat Kursi); withoutLatin: card shows the Arabic and its meaning, for a recited Quran verse'),
   props: z.array(z.enum(SCENE_PROPS)).max(3).optional().describe('supporting props around characters'),
   voiceTone: z.string().max(MAX_VOICE_TONE_CHARS).optional().describe('mood of the AI voice for this scene in Indonesian, e.g. "ketakutan"'),
   actions: z
