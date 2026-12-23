@@ -39,6 +39,7 @@ import { MochiChasingRibbon } from './ChasingRibbon';
 import { MochiIntoLaundryBasket } from './LaundryBasket';
 import { MochiOnColdCompress } from './MochiOnCompress';
 import { MochiShakingSock, SockOnHead } from './SockOnSofa';
+import { MochiStretchingAtToe } from './ToeBlanket';
 import { leafHop, swipePaw } from './chasingLeaf';
 import { DrinkingTongue, MochiDrinkingFromBowl } from './WaterBowl';
 import { drinkingBow, drinkingTailWag, eyesShutWhileDrinking, walkStep } from './drinkingFromBowl';
@@ -409,6 +410,28 @@ export const Mochi: React.FC<RigProps & MochiPoseProps> = (r) => {
             headTiltDeg={pose.headTiltDeg}
             tailWagDeg={pose.tailWagDeg}
             headCover={<SockOnHead pose={pose} />}
+          />
+        )}
+      />
+    );
+  }
+  if (r.action === 'stretching-and-rubbing-toe') {
+    return (
+      <MochiStretchingAtToe
+        elapsed={r.actionFrames ?? 0}
+        renderSleeping={() => <MochiTidur f={f} />}
+        renderMochi={(pose) => (
+          <Mochi
+            {...r}
+            action={undefined}
+            jalan={pose.step}
+            lihatX={pose.lookX}
+            tutup={pose.eyesShut ? 1 : tutup}
+            expression={seatedExpression(expression)}
+            frontPaw={pose.frontPaw}
+            headBowPx={pose.headBowPx}
+            headTiltDeg={pose.headTiltDeg}
+            tailWagDeg={pose.tailWagDeg}
           />
         )}
       />
