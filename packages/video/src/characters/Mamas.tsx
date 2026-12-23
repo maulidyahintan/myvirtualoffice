@@ -17,6 +17,8 @@ import { stackingArms } from './stackingBlocks';
 import { BlockPlay, PlayRug, heldBlock } from './BlockPlay';
 import { Mochi } from './Mochi';
 import { lipLick, sparkleTwinkle } from './craving';
+import { SWAY_PIVOT, holdsHem, tugArms, whineLook, whineSway } from './tuggingDress';
+import { MotherBesideChild, PulledHem } from './TuggedAbaya';
 import { childScratchArms, questionMarkBob, scratchHeadTilt, SCRATCH_HEAD_DUCK_PX, SCRATCH_SHOULDER_LIFT_PX } from './scratchingHead';
 import { BlockTower } from './BlockTower';
 import { BeeFlower, PointingFinger as BeePointingFinger } from './BeeFlower';
@@ -439,6 +441,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return ropeGripArms(r.actionFrames ?? f, f);
     case 'holding-friends-arm':
       return holdingArms(r.actionFrames ?? f, f);
+    case 'tugging-mothers-dress':
+      return tugArms(r.actionFrames ?? f);
     case 'shaking-blanket':
       return shakingBlanketArms(r.actionFrames ?? f, CHILD_BLANKET_RIG);
     case 'stomping-arms-crossed':
@@ -647,6 +651,15 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   if (holdFrames !== null) {
     const look = holdLook(holdFrames, f);
     bodyTransform = `rotate(${holdLeanDeg} ${LEAN_PIVOT.x} ${LEAN_PIVOT.y})`;
+    miring += look.headTiltDeg;
+    gazeX = look.gazeX;
+    gazeDown = look.gazeY;
+  }
+  // tugging Mother's hem: the whole body sways softly from the feet, whining, the eyes up at her
+  const tugFrames = r.action === 'tugging-mothers-dress' ? (r.actionFrames ?? f) : null;
+  if (tugFrames !== null) {
+    const look = whineLook(tugFrames);
+    bodyTransform = `rotate(${whineSway(tugFrames)} ${SWAY_PIVOT.x} ${SWAY_PIVOT.y})`;
     miring += look.headTiltDeg;
     gazeX = look.gazeX;
     gazeDown = look.gazeY;
@@ -1149,6 +1162,15 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
         <JumpingBed elapsed={bedJumpFrames} />
         {body}
         <CountedNumber elapsed={bedJumpFrames} />
+      </g>
+    );
+  }
+  if (tugFrames !== null) {
+    return (
+      <g>
+        <MotherBesideChild rig={r} />
+        {holdsHem(tugFrames) ? <PulledHem elapsed={tugFrames} /> : null}
+        {body}
       </g>
     );
   }

@@ -325,6 +325,8 @@ const ACTION_PERFORMERS: Partial<Record<Action, readonly Character[]>> = {
   'removing-sock-from-cat': ['mamas'],
   // Ali is drawn inside Mamas's picture, on the other rope
   'tugging-swing-rope': ['mamas'],
+  // Mother is drawn inside Mamas's picture, standing at his right
+  'tugging-mothers-dress': ['mamas'],
   'covering-mouth-with-hand': ['mother', 'mamas'],
   'hiding-under-sofa': ['mochi'],
   'jumping-over-puddle': ['mochi'],
