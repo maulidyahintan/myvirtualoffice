@@ -1,8 +1,8 @@
 {
   "id": "ali-sakit-tidak-bisa-main-bola-mamas-bil-14e8",
   "created": "2026-12-21T06:27:21.867Z",
-  "modified": "2026-12-21T06:27:21.867Z",
-  "status": "idea",
+  "modified": "2026-12-23T04:55:30.234Z",
+  "status": "needs_script_approval",
   "idea": {
     "title": "Ali Sakit, Tidak Bisa Main Bola! Mamas Bilang \"La Ba'sa Thahurun Insya Allah\"",
     "series": "doa-harian",
@@ -16,12 +16,101 @@
     ],
     "hook": "Ali sakit, tidak bisa main! Mamas bilang apa?"
   },
-  "revisionCount": 0,
+  "revisionCount": 1,
   "log": [
     {
       "time": "2026-12-21T06:27:21.867Z",
       "by": "riset",
       "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-23T04:54:44.176Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-23T04:54:44.877Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-23T04:55:06.154Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-23T04:55:06.673Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-23T04:55:29.704Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-23T04:55:30.234Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
     }
-  ]
+  ],
+  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "script": {
+    "title": "Ali Sakit, Tidak Bisa Main! Mamas Bilang \"Laa Ba'sa Thahuurun Insya Allah\"",
+    "summary": "Ali sakit dan berselimut di sofa. Bolanya tergeletak diam. Mochi mendorong bola ke kaki Ali dengan lucu, lalu Ibu mengajak Mamas mendoakan Ali dengan doa menjenguk orang sakit dari Rasulullah ﷺ: \"Laa ba'sa, thahuurun insya Allah.\" Pesannya: kalau teman sakit, kita jenguk dan doakan dengan lembut. Penutupnya menyambung lagi ke hook.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Ali sakit, tidak bisa main! Mamas bilang apa?",
+        "visualDirection": "Living-room: Ali (friend) berselimut di sofa, wajah tertunduk lesu, bola tergeletak di lantai; Mamas berdiri di pintu, sedih."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Ali demam, berselimut di sofa. Bolanya diam di lantai. Mochi mendorong bola ke kaki Ali. Duk! Ali tersenyum kecil. Ibu berbisik, \"Doakan Ali, Mas. Adik ikut, ya!\"",
+        "visualDirection": "Living-room: Mochi mendorong bola dengan kepalanya ke kaki Ali lalu terguling lucu, Ali tersenyum; Ibu berlutut di samping Mamas dan berbisik lembut."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Laa ba'sa, thahuurun insya Allah.",
+        "visualDirection": "Living-room: Mamas berdiri di samping sofa, tangan menengadah dengan tenang, tulisan Arab doa tampil di layar."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Artinya, tidak apa-apa, semoga jadi pembersih dosa, insya Allah. Teman sakit? Doakan begitu, ya! Kalau Ali sakit lagi, Mamas sudah tahu bilang apa!",
+        "visualDirection": "Living-room: Ali tersenyum, Mamas duduk di dekatnya sambil memegang bola, Mochi meringkuk di atas selimut Ali, suasana hangat."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "doa",
+        "arabicText": "لَا بَأْسَ، طَهُورٌ إِنْ شَاءَ اللَّهُ",
+        "latin": "Laa ba'sa, thahuurun insya Allah.",
+        "translation": "Tidak apa-apa, (semoga sakit ini) menjadi pembersih (dari dosa), insya Allah.",
+        "source": "HR. Bukhari no. 3616 (juga no. 5656), ucapan Rasulullah ﷺ ketika menjenguk orang sakit"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Syariat aman: tidak ada visualisasi Nabi, sahabat, atau malaikat. Doa menjenguk orang sakit 'Laa ba'sa, thahuurun in syaa Allah' bersumber dari HR. Bukhari no. 3616 dan 5656 (kisah Nabi ﷺ menjenguk seorang Arab badui). Sumbernya sudah spesifik dan sesuai dengan yang saya ketahui. Doa ini boleh dibacakan karena berupa doa, bukan lafaz hadits yang dinarasikan.",
+      "Pemisahan bacaan Arab sudah benar: scene 3 hanya berisi bacaan latin dan dibacakan oleh mamas. Artinya ada di scene 4.",
+      "Hook scene 1 sudah baik: 7 kata, berupa pertanyaan, tanpa salam. Jawabannya muncul di scene 3, tidak ditahan sampai akhir, jadi bukan clickbait. Penutup kembali menyambung ke hook.",
+      "Panjang sekitar 60 kata, masih ≤ 65 kata, dan hanya satu konsep. Sudah ada ajakan ke penonton ('Adik ikut, ya!') dan momen lucu Mochi.",
+      "Saran opsional untuk visual (tokoh tanpa wajah): di scene 1, ganti 'wajah tertunduk lesu' dengan 'kepala tertunduk, bahu lesu'. Di scene 2 dan 4, ganti 'Ali tersenyum' dengan bahasa tubuh, misalnya 'Ali mengangkat kepala, tangannya menyentuh bola'. Tujuannya supaya generator gambar tidak menggambar wajah.",
+      "Saran opsional untuk scene 4: 'Kalau Ali sakit lagi' terdengar seperti berharap Ali sakit lagi. Ganti dengan 'Kalau teman sakit, Mamas sudah tahu bilang apa!'. Setelah itu, hapus 'Teman sakit? Doakan begitu, ya!' karena isinya mengulang. Hasilnya lebih ringkas dan tetap di bawah 65 kata.",
+      "Opsional untuk usia 1–3: 'pembersih dosa' cukup abstrak. Narasi boleh ditambah 'semoga cepat sembuh' sebagai konteks, tapi jangan masuk ke terjemahan doa."
+    ],
+    "humanCheck": [
+      "Dalil: doa 'لَا بَأْسَ، طَهُورٌ إِنْ شَاءَ اللَّهُ' (Laa ba'sa, thahuurun in syaa Allah). Sumber yang ditulis: HR. Bukhari no. 3616 dan no. 5656. Cocokkan teks Arab dan nomor haditsnya dengan Shahih al-Bukhari (penomoran Fathul Bari). Riwayat yang sama juga ada di no. 5662 dan 7470.",
+      "Terjemahan: 'Tidak apa-apa, (semoga sakit ini) menjadi pembersih (dari dosa), insya Allah.' Pastikan narasi scene 4 ('semoga jadi pembersih dosa') tidak menyimpang dari makna ini.",
+      "Ejaan latin di layar dan pelafalan TTS: 'insya Allah' sebaiknya dibaca 'in syaa Allah'. Pastikan suara mamas melafalkan 'ba'sa' dan 'thahuurun' dengan benar.",
+      "Cek hasil gambar: Ali, Mamas, Ibu, dan Mochi tetap tanpa wajah walaupun arahan visual menyebut 'wajah' atau 'tersenyum'."
+    ]
+  }
 }

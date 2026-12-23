@@ -1,8 +1,8 @@
 {
   "id": "jadwal-libur-anak-muslim-nonton-secukupn-f198",
   "created": "2026-12-22T12:06:21.820Z",
-  "modified": "2026-12-22T12:18:39.138Z",
-  "status": "needs_video_approval",
+  "modified": "2026-12-23T04:59:52.352Z",
+  "status": "scheduled",
   "idea": {
     "title": "Jadwal Libur Anak Muslim: Nonton Secukupnya, Yuk!",
     "series": "kenapa-ya",
@@ -42,6 +42,36 @@
       "time": "2026-12-22T12:18:39.138Z",
       "by": "video-creator",
       "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-23T04:59:42.999Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-25 12:00"
+    },
+    {
+      "time": "2026-12-23T04:59:43.956Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-23T04:59:51.573Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-12-23T04:59:51.574Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-25T05:00:00.000Z"
+    },
+    {
+      "time": "2026-12-23T04:59:51.575Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-12-23T04:59:52.352Z",
+      "by": "channel-manager",
+      "message": "Gagal mengirim ke Facebook: Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
     }
   ],
   "source": {
@@ -219,7 +249,7 @@
     null,
     null
   ],
-  "statusNote": "Video siap ditonton & disetujui",
+  "statusNote": "Terjadwal tayang 2026-12-25T05:00:00.000Z",
   "audioFile": "audio/jadwal-libur-anak-muslim-nonton-secukupn-f198-gabung.wav",
   "render": {
     "video": "jadwal-libur-anak-muslim-nonton-secukupn-f198.mp4",
@@ -296,5 +326,15 @@
       }
     ],
     "time": "2026-12-22T12:18:39.135Z"
+  },
+  "selectedSchedule": "2026-12-25T05:00:00.000Z",
+  "youtube": {
+    "videoId": "1xlvUKIrKeA",
+    "url": "https://www.youtube.com/watch?v=1xlvUKIrKeA",
+    "publishTime": "2026-12-25T05:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
   }
 }

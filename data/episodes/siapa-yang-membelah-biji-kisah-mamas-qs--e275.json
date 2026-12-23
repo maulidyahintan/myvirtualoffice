@@ -1,8 +1,8 @@
 {
   "id": "siapa-yang-membelah-biji-kisah-mamas-qs--e275",
   "created": "2026-12-22T12:06:06.732Z",
-  "modified": "2026-12-22T12:18:39.139Z",
-  "status": "needs_video_approval",
+  "modified": "2026-12-23T04:58:47.944Z",
+  "status": "rejected",
   "idea": {
     "title": "Siapa yang Membelah Biji? Kisah Mamas & QS Al-An'am 95",
     "series": "kenapa-ya",
@@ -42,6 +42,11 @@
       "time": "2026-12-22T12:18:39.139Z",
       "by": "video-creator",
       "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-23T04:58:47.944Z",
+      "by": "pemilik",
+      "message": "ga nyambung"
     }
   ],
   "source": {
@@ -282,7 +287,7 @@
     null,
     null
   ],
-  "statusNote": "Video siap ditonton & disetujui",
+  "statusNote": "ga nyambung",
   "audioFile": "audio/siapa-yang-membelah-biji-kisah-mamas-qs--e275-gabung.wav",
   "render": {
     "video": "siapa-yang-membelah-biji-kisah-mamas-qs--e275.mp4",

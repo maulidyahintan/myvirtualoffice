@@ -1,5 +1,23 @@
 [
   {
+    "id": "3e460811-94c9-454f-bcaf-c6d4d6c0d16b",
+    "time": "2026-12-23T05:04:43.222Z",
+    "kind": "error",
+    "title": "Gagal mengirim ke Facebook: Biji Kacang Belum Tumbuh? Belajar Sabar Bersama Mamas",
+    "message": "Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+    "link": "/episode/biji-kacang-belum-tumbuh-belajar-sabar-b-1ce0",
+    "read": false
+  },
+  {
+    "id": "e40ba09a-5ed2-413f-b0c3-2ef79fc80ab5",
+    "time": "2026-12-23T04:59:52.352Z",
+    "kind": "error",
+    "title": "Gagal mengirim ke Facebook: Jadwal Libur Anak Muslim: Nonton Secukupnya, Yuk!",
+    "message": "Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+    "link": "/episode/jadwal-libur-anak-muslim-nonton-secukupn-f198",
+    "read": false
+  },
+  {
     "id": "81f0d9bd-ef18-483f-9562-aa293c1f06f4",
     "time": "2026-12-22T22:12:21.630Z",
     "kind": "error",

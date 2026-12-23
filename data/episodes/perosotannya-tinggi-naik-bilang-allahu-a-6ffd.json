@@ -1,8 +1,8 @@
 {
   "id": "perosotannya-tinggi-naik-bilang-allahu-a-6ffd",
   "created": "2026-12-22T04:01:35.516Z",
-  "modified": "2026-12-22T04:01:35.516Z",
-  "status": "idea",
+  "modified": "2026-12-23T04:57:15.578Z",
+  "status": "needs_script_approval",
   "idea": {
     "title": "Perosotannya Tinggi! Naik Bilang \"Allahu Akbar\", Turun Bilang Apa?",
     "series": "doa-harian",
@@ -17,12 +17,172 @@
     ],
     "hook": "Naik bilang Allahu Akbar. Turun bilang apa, ya?"
   },
-  "revisionCount": 0,
+  "revisionCount": 1,
   "log": [
     {
       "time": "2026-12-22T04:01:35.516Z",
       "by": "riset",
       "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-23T04:54:31.754Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-23T04:54:32.458Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-23T04:54:56.931Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-23T04:54:57.392Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-23T04:55:41.156Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-23T04:55:41.575Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-23T04:55:55.856Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-23T04:55:56.417Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-23T04:56:28.987Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-23T04:56:29.411Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-2"
+    },
+    {
+      "time": "2026-12-23T04:56:47.764Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-23T04:56:48.265Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-23T04:57:15.028Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-23T04:57:15.577Z",
+      "by": "reviewer",
+      "message": "Batas revisi otomatis tercapai — diserahkan ke manusia dengan catatan."
+    },
+    {
+      "time": "2026-12-23T04:57:15.578Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
     }
-  ]
+  ],
+  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "script": {
+    "title": "Perosotannya Tinggi! Naik Bilang \"Allahu Akbar\", Turun Bilang Apa?",
+    "summary": "Mamas melihat perosotan yang tinggi dan bertanya-tanya, saat naik dan turun harus bilang apa. Ibu mengingatkan bahwa Allah Maha Besar, jadi Mamas naik pelan-pelan sambil mengucapkan \"Allahu akbar\". Saat meluncur turun dengan tangan memegang sisi perosotan, Mamas mengucapkan \"Subhanallah\", seperti para sahabat Nabi yang bertakbir saat berjalan naik dan bertasbih saat turun (HR. Bukhari no. 2993). Mochi ikut meluncur lalu terguling lucu di pasir. Akhirnya Mamas tidak takut lagi.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Perosotannya tinggi! Naik dan turun, bilang apa, ya?",
+        "visualDirection": "Playground siang yang cerah, Mamas berdiri di bawah perosotan tinggi sambil menengadah dan memegang peci birunya dengan ragu."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Perosotannya tinggi. Mamas takut. Ibu berbisik, \"Allah Maha Besar, Mas.\" Mamas naik pelan-pelan.",
+        "visualDirection": "Playground, Ibu berdiri di samping tangga perosotan sambil mengusap punggung Mamas, Mamas mulai memanjat pelan-pelan, Mochi menunggu di bawah."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Allāhu akbar!",
+        "visualDirection": "Playground, Mamas memanjat anak tangga perosotan satu per satu dengan tangan berpegangan erat pada pegangan tangga."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Kalau turun? Sahabat Nabi memuji Allah. Hadits riwayat Bukhari. Yuk, ucapkan bersama Mamas!",
+        "visualDirection": "Playground, Mamas duduk di puncak perosotan bersiap meluncur dengan kedua tangan memegang sisi perosotan, Ibu menunggu di bawah."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Subḥānallāh!",
+        "visualDirection": "Playground, Mamas meluncur turun pelan dengan kedua tangan memegang sisi perosotan, Ibu menunggu di ujung bawah perosotan."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Wuuush! Mamas meluncur sambil tertawa. Mochi ikut meluncur, lalu terguling di pasir. Hihi! Perosotan tinggi? Mamas tidak takut lagi!",
+        "visualDirection": "Playground, Mamas sampai di ujung bawah perosotan dan duduk dengan badan riang lalu dipeluk Ibu, Mochi berguling di pasir dengan bulu berantakan."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "hadits",
+        "arabicText": "كُنَّا إِذَا صَعِدْنَا كَبَّرْنَا، وَإِذَا نَزَلْنَا سَبَّحْنَا",
+        "latin": "",
+        "translation": "Jabir bin Abdillah berkata: \"Dahulu jika kami berjalan naik, kami bertakbir (Allahu akbar), dan jika kami berjalan turun, kami bertasbih (Subhanallah).\"",
+        "source": "HR. Bukhari no. 2993"
+      },
+      {
+        "type": "doa",
+        "arabicText": "اللهُ أَكْبَرُ",
+        "latin": "Allāhu akbar",
+        "translation": "Allah Maha Besar (dzikir yang diucapkan saat berjalan naik).",
+        "source": "HR. Bukhari no. 2993"
+      },
+      {
+        "type": "doa",
+        "arabicText": "سُبْحَانَ اللهِ",
+        "latin": "Subḥānallāh",
+        "translation": "Maha Suci Allah (dzikir yang diucapkan saat berjalan turun).",
+        "source": "HR. Bukhari no. 2993"
+      }
+    ]
+  },
+  "review": {
+    "decision": "needs_revision",
+    "score": 8,
+    "notes": [
+      "Scene 4 (makna dzikir kurang tepat): 'Sahabat Nabi memuji Allah' tidak tepat. Subhanallah itu tasbih, artinya 'Maha Suci Allah' atau menyucikan Allah. Memuji Allah adalah tahmid (Alhamdulillah). Anak bisa salah paham bedanya. Ganti, misalnya: 'Kalau turun? Sahabat Nabi menyucikan Allah. Hadits riwayat Bukhari. Yuk, ucapkan bersama Mamas!'",
+      "Scene 2 (pengulangan): 'Perosotannya tinggi.' sudah ada di scene 1, jadi buang. Usulan: 'Mamas takut. Ibu berbisik, \"Allah Maha Besar, Mas.\" Mamas naik pelan-pelan.' Jumlah kata tetap dalam batas 45–65.",
+      "Hook scene 1 sudah baik: 8 kata, tanpa salam, langsung masalah. Hook dijawab cepat di scene 2–5, tidak disimpan sampai akhir. Pertahankan.",
+      "Bacaan Arab sudah benar. Scene 3 dan 5 masing-masing hanya berisi bacaan, dibawakan Mamas. Lafaz hadits tidak dibacakan, cukup sumber dan artinya. Pertahankan.",
+      "Perasaan Mamas jelas berubah dari takut menjadi tidak takut. Ajakan ke penonton ('Yuk, ucapkan bersama Mamas!') dan momen lucu Mochi sudah ada. Visual tidak menggambarkan sahabat. Adab keselamatan juga terlihat: berpegangan dan meluncur pelan. Bagus.",
+      "Opsional: di visualDirection scene 6, pastikan Mochi meluncur pelan dan jatuh ke pasir dengan lucu, tidak terlihat seperti kecelakaan yang menakutkan."
+    ],
+    "humanCheck": [
+      "Dalil 1 (hadits): HR. Bukhari no. 2993. Lafaz: كُنَّا إِذَا صَعِدْنَا كَبَّرْنَا، وَإِذَا نَزَلْنَا سَبَّحْنَا. Arti: 'Dahulu jika kami berjalan naik, kami bertakbir, dan jika kami berjalan turun, kami bertasbih.' Diriwayatkan oleh Jabir bin Abdillah. Mohon cek nomornya di edisi yang Anda pakai, karena penomoran bisa berbeda.",
+      "Dalil 2 (dzikir naik): اللهُ أَكْبَرُ, 'Allāhu akbar', artinya Allah Maha Besar. Sumbernya HR. Bukhari no. 2993.",
+      "Dalil 3 (dzikir turun): سُبْحَانَ اللهِ, 'Subḥānallāh', artinya Maha Suci Allah. Sumbernya HR. Bukhari no. 2993.",
+      "Konteks hadits: aslinya tentang naik dan turun saat safar, yaitu jalan menanjak atau menurun. Sebagian ulama juga menerapkannya untuk naik-turun secara umum, seperti tangga. Mohon pastikan pemakaiannya untuk perosotan di taman bermain bisa diterima. Naskah sudah aman karena tidak mengklaim ini sunnah khusus perosotan, tapi perlu keputusan Anda.",
+      "Pastikan narasi akhir memakai 'menyucikan Allah' atau 'bilang Subhanallah', bukan 'memuji Allah'."
+    ]
+  }
 }

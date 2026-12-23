@@ -1,8 +1,8 @@
 {
   "id": "biji-kacang-belum-tumbuh-belajar-sabar-b-1ce0",
   "created": "2026-12-22T12:06:06.722Z",
-  "modified": "2026-12-22T12:12:18.729Z",
-  "status": "needs_video_approval",
+  "modified": "2026-12-23T05:04:43.221Z",
+  "status": "scheduled",
   "idea": {
     "title": "Biji Kacang Belum Tumbuh? Belajar Sabar Bersama Mamas",
     "series": "kenapa-ya",
@@ -42,6 +42,36 @@
       "time": "2026-12-22T12:12:18.729Z",
       "by": "video-creator",
       "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-23T05:04:24.528Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-25 18:30"
+    },
+    {
+      "time": "2026-12-23T05:04:27.341Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-23T05:04:42.228Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-12-23T05:04:42.229Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-25T11:30:00.000Z"
+    },
+    {
+      "time": "2026-12-23T05:04:42.229Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-12-23T05:04:43.221Z",
+      "by": "channel-manager",
+      "message": "Gagal mengirim ke Facebook: Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
     }
   ],
   "source": {
@@ -248,7 +278,7 @@
     null,
     null
   ],
-  "statusNote": "Video siap ditonton & disetujui",
+  "statusNote": "Terjadwal tayang 2026-12-25T11:30:00.000Z",
   "audioFile": "audio/biji-kacang-belum-tumbuh-belajar-sabar-b-1ce0-gabung.wav",
   "render": {
     "video": "biji-kacang-belum-tumbuh-belajar-sabar-b-1ce0.mp4",
@@ -334,5 +364,15 @@
       }
     ],
     "time": "2026-12-22T12:12:18.725Z"
+  },
+  "selectedSchedule": "2026-12-25T11:30:00.000Z",
+  "youtube": {
+    "videoId": "66CmYUcogJE",
+    "url": "https://www.youtube.com/watch?v=66CmYUcogJE",
+    "publishTime": "2026-12-25T11:30:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
   }
 }

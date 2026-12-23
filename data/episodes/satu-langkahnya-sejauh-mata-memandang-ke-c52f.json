@@ -1,8 +1,8 @@
 {
   "id": "satu-langkahnya-sejauh-mata-memandang-ke-c52f",
   "created": "2026-12-23T01:12:32.591Z",
-  "modified": "2026-12-23T01:12:32.591Z",
-  "status": "idea",
+  "modified": "2026-12-23T04:55:43.788Z",
+  "status": "needs_script_approval",
   "idea": {
     "title": "Satu Langkahnya Sejauh Mata Memandang! Kendaraan Rasulullah ﷺ Saat Isra Mi'raj",
     "series": "kenapa-ya",
@@ -19,12 +19,116 @@
     ],
     "hook": "Satu langkahnya sejauh mata memandang! Hewan apa itu?"
   },
-  "revisionCount": 0,
+  "revisionCount": 1,
   "log": [
     {
       "time": "2026-12-23T01:12:32.591Z",
       "by": "riset",
       "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-23T04:54:13.810Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-23T04:54:14.570Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-23T04:54:43.515Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-23T04:54:43.984Z",
+      "by": "penulis",
+      "message": "Naskah 67 kata, melebihi batas 65 kata — dipadatkan"
+    },
+    {
+      "time": "2026-12-23T04:54:43.984Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-23T04:55:01.287Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-23T04:55:01.738Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-23T04:55:43.359Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-23T04:55:43.788Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
     }
-  ]
+  ],
+  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "script": {
+    "title": "Satu Langkahnya Sejauh Mata Memandang! Kendaraan Rasulullah ﷺ Saat Isra Mi'raj",
+    "summary": "Mamas memandang langit malam dan penasaran pada hewan yang satu langkahnya sejauh mata memandang. Ibu menjelaskan bahwa itu Buraq, kendaraan Rasulullah ﷺ saat Isra Mi'raj (HR. Muslim no. 162). Dalam satu malam Rasulullah ﷺ pergi dari Makkah ke Baitul Maqdis lalu naik ke langit, karena bagi Allah tidak ada yang mustahil. Oleh-oleh dari perjalanan itu untuk kita adalah shalat lima waktu. Buraq tidak digambarkan, hanya cahaya di langit malam. (±64 kata, 4 scene)",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Satu langkahnya sejauh mata memandang! Hewan apa itu?",
+        "visualDirection": "Latar night-sky: Mamas di samping Ibu menunjuk ke ujung cakrawala yang penuh bintang, Mochi ikut mendongak sampai terjengkang pelan ke belakang."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Namanya Buraq, Mas. Kendaraan Rasulullah ﷺ saat Isra Mi'raj. Rasulullah bersabda, artinya: \"Buraq meletakkan langkahnya di ujung pandangannya.\" Riwayat Muslim.",
+        "visualDirection": "Latar night-sky: Ibu bercerita sambil merangkul Mamas, di langit hanya ada garis cahaya lembut yang melesat jauh (Buraq TIDAK digambarkan), teks sumber HR. Muslim no. 162 tampil di layar."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Malam itu, dari Makkah ke Baitul Maqdis. Lalu naik ke langit. Semua dalam satu malam! Bagi Allah, tidak ada yang mustahil.",
+        "visualDirection": "Latar night-sky: cahaya lembut bergerak dari ufuk lalu naik ke langit berlapis bintang, Mamas melongo kagum dan Mochi menutup matanya dengan kaki depan karena silau."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Oleh-olehnya untuk kita: shalat lima waktu! Tiap memandang sejauh mata, Mamas ingat Buraq. Yuk, shalat!",
+        "visualDirection": "Latar night-sky: Mamas (tanpa wajah, gestur riang) membentangkan tangan ke arah cakrawala, Mochi melompat kecil di sampingnya, suasana tenang dan hangat."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "hadits",
+        "arabicText": "أُتِيتُ بِالْبُرَاقِ، وَهُوَ دَابَّةٌ أَبْيَضُ طَوِيلٌ، فَوْقَ الْحِمَارِ وَدُونَ الْبَغْلِ، يَضَعُ حَافِرَهُ عِنْدَ مُنْتَهَى طَرْفِهِ",
+        "latin": "",
+        "translation": "Didatangkan kepadaku Buraq, yaitu hewan putih yang panjang, lebih besar dari keledai dan lebih kecil dari bighal. Ia meletakkan langkahnya di ujung pandangannya. (Dalam hadits yang sama disebutkan perjalanan ke Baitul Maqdis, naik ke langit, dan diwajibkannya shalat yang akhirnya menjadi lima waktu.)",
+        "source": "HR. Muslim no. 162, dari Anas bin Malik radhiyallahu 'anhu"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8,
+    "notes": [
+      "Scene 3: kalimat 'Malam itu, dari Makkah ke Baitul Maqdis' tidak punya subjek. Ganti jadi 'Malam itu, Rasulullah ﷺ pergi dari Makkah ke Baitul Maqdis.' Kata yang bertambah bisa diambil dari scene 4 agar total tetap ≤65 kata.",
+      "Scene 3 & 4 (arahan visual): 'Mamas melongo' dan 'Mochi menutup matanya' bertentangan dengan aturan tokoh tanpa wajah (mengandaikan ada mulut/mata). Ganti misalnya jadi 'Mamas memegang pipi, kagum' dan 'Mochi menutupi kepalanya dengan kaki depan'. Hapus juga kata 'silau' agar cahaya tetap lembut dan tidak menyilaukan.",
+      "Scene 4: kalimat 'Tiap memandang sejauh mata, Mamas ingat Buraq' tidak menyambung ke ajakan shalat. Saran pengganti: 'Allah memberi kita hadiah: shalat lima waktu! Yuk, jaga shalat!' Kalimat ini juga lebih jelas menyebut bahwa yang mewajibkan shalat adalah Allah.",
+      "Hook scene 1 sudah bagus (7 kata, tanpa salam, langsung dijawab di scene 2). Hadits juga sudah benar hanya disampaikan lewat arti + sumber, tanpa lafaz dibacakan."
+    ],
+    "humanCheck": [
+      "Teks Arab hadits: cocokkan HR. Muslim no. 162, dari Anas bin Malik, dengan kitab aslinya: «أُتِيتُ بِالْبُرَاقِ، وَهُوَ دَابَّةٌ أَبْيَضُ طَوِيلٌ، فَوْقَ الْحِمَارِ وَدُونَ الْبَغْلِ، يَضَعُ حَافِرَهُ عِنْدَ مُنْتَهَى طَرْفِهِ».",
+      "Terjemahan: 'Didatangkan kepadaku Buraq, yaitu hewan putih yang panjang, lebih besar dari keledai dan lebih kecil dari bighal. Ia meletakkan langkahnya di ujung pandangannya.' Kata حَافِرَهُ secara harfiah berarti 'kukunya' (kaki berkuku); diterjemahkan 'langkahnya' cukup wajar, tapi tetap perlu dipastikan.",
+      "Catatan tambahan di terjemahan: cek bahwa Muslim no. 162 memang memuat perjalanan ke Baitul Maqdis, naik ke langit, dan shalat 50 waktu yang diringankan menjadi 5. Ini dasar untuk pernyataan di scene 3 dan 4.",
+      "Penomoran: nomor 162 mengikuti penomoran Fuad Abdul Baqi. Pastikan sama dengan edisi rujukan yang dipakai.",
+      "Kata 'oleh-oleh' (scene 4): istilah untuk shalat lima waktu ini umum dalam ceramah di Indonesia, tapi tidak ada di teks hadits. Pastikan pemilik channel nyaman memakainya.",
+      "Cahaya di scene 2–3: pastikan hasil gambarnya tidak berbentuk sosok, siluet hewan, atau manusia; harus tetap garis/titik cahaya yang abstrak.",
+      "Hasil gambar tokoh: setelah arahan visual diperbaiki, cek bahwa Mamas dan Mochi benar-benar tergambar tanpa wajah."
+    ]
+  }
 }

@@ -1,7 +1,7 @@
 {
   "id": "hafalan-surat-al-bayyinah-6dd9",
   "created": "2026-12-22T12:03:02.813Z",
-  "modified": "2026-12-22T12:09:40.199Z",
+  "modified": "2026-12-23T05:04:38.877Z",
   "status": "needs_video_approval",
   "idea": {
     "title": "Hafalan Surat Al-Bayyinah",
@@ -80,6 +80,36 @@
     },
     {
       "time": "2026-12-22T12:09:40.199Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-23T04:57:44.511Z",
+      "by": "pemilik",
+      "message": "Waktu bacaan dikoreksi manual"
+    },
+    {
+      "time": "2026-12-23T04:57:45.189Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-23T04:59:17.198Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-23T05:03:07.305Z",
+      "by": "pemilik",
+      "message": "Waktu bacaan dikoreksi manual"
+    },
+    {
+      "time": "2026-12-23T05:03:08.034Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-23T05:04:38.877Z",
       "by": "video-creator",
       "message": "Video siap ditonton & disetujui"
     }
@@ -175,7 +205,18 @@
         ]
       }
     ],
-    "segmentEffect": "aresample=48000,asetrate=57082,aresample=48000,atempo=0.71476"
+    "segmentEffect": "aresample=48000,asetrate=57082,aresample=48000,atempo=0.71476",
+    "segmentStarts": [
+      0,
+      6,
+      21,
+      32,
+      37,
+      51,
+      79,
+      100,
+      115
+    ]
   },
   "script": {
     "title": "Hafalan Surat Al-Bayyinah",
@@ -464,41 +505,41 @@
     "scenes": [
       {
         "start": 5,
-        "duration": 7.066666666666666
+        "duration": 6
       },
       {
-        "start": 12.066666666666666,
-        "duration": 20.433333333333334
+        "start": 11,
+        "duration": 15
       },
       {
-        "start": 32.5,
-        "duration": 8.933333333333334
+        "start": 26,
+        "duration": 11
       },
       {
-        "start": 41.43333333333333,
-        "duration": 4.1
+        "start": 37,
+        "duration": 5
       },
       {
-        "start": 45.53333333333333,
-        "duration": 16.366666666666667
+        "start": 42,
+        "duration": 14
       },
       {
-        "start": 61.9,
-        "duration": 29.366666666666667
+        "start": 56,
+        "duration": 28
       },
       {
-        "start": 91.26666666666667,
-        "duration": 23.8
+        "start": 84,
+        "duration": 21
       },
       {
-        "start": 115.06666666666666,
-        "duration": 14.866666666666667
+        "start": 105,
+        "duration": 15
       },
       {
-        "start": 129.93333333333334,
-        "duration": 30.1
+        "start": 120,
+        "duration": 40
       }
     ],
-    "time": "2026-12-22T12:09:40.194Z"
+    "time": "2026-12-23T05:04:38.877Z"
   }
 }
