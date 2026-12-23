@@ -24,6 +24,7 @@ import { MOTHER_RIG_HEIGHT, TOWEL_CHILD_OFFSET_RIG } from './characters/towelMot
 import { SHOULDERS_CHILD_OFFSET_RIG } from './characters/holdingShoulders';
 import { CHECK_CHILD_OFFSET_RIG } from './characters/checkingHands';
 import { FOREHEAD_CHILD_OFFSET_RIG } from './characters/foreheadCheck';
+import { MEDICINE_CHILD_OFFSET_RIG } from './characters/givingMedicine';
 import { approach, bedClimbY, childApproachGoal, hugArmAims } from './characters/interactions';
 import { handshakePair } from './characters/shakingHands';
 import { armHoldPair } from './characters/holdingFriendsArm';
@@ -31,6 +32,7 @@ import { actionLeader, actionShown, drawOrder, mochiLeavesRow, rowAtStart, stage
 import { FRONT_DOOR, FrontDoor } from './backgrounds/HouseFront';
 import { DOOR_STANCE_X, doorOpen, doorReach, placeAroundDoor } from './backgrounds/door';
 import { DESK_PICTURE_SHIFT_X, DRAWN_UNDER_DESK } from './characters/duckingUnderDesk';
+import { TUG_PICTURE_SHIFT_X } from './characters/tuggingDress';
 import { Foreground } from './backgrounds/Foreground';
 import { ScenePropsLayer } from './props/SceneProps';
 import { CharacterFigure, CHARACTER_SCALE, type Entrance } from './characters/CharacterFigure';
@@ -67,7 +69,7 @@ const DEFAULT_FLASHLIGHT_SPOT = { x: 1400, y: 620 };
 /** A cutaway without an end shows its place this long (seconds). */
 const DEFAULT_CUTAWAY_SECONDS = 4;
 /** Actions done sitting or lying down: such a character does not walk into the scene. */
-const SITTING_ACTIONS: readonly Action[] = ['hugging-knees', 'hiding-under-blanket', 'sleeping-in-bed', 'falling-asleep', 'lying-on-right-side', 'rolling-in-bed', 'stacking-blocks', 'grooming-tail', 'drawing-with-crayon', 'sitting-on-swing', 'yawning-wide', 'watching-tv-hugging-pillow', 'writing-schedule', 'ducking-under-desk', 'eating-rice-right-hand'];
+const SITTING_ACTIONS: readonly Action[] = ['hugging-knees', 'hiding-under-blanket', 'sleeping-in-bed', 'falling-asleep', 'lying-on-right-side', 'rolling-in-bed', 'stacking-blocks', 'grooming-tail', 'drawing-with-crayon', 'sitting-on-swing', 'yawning-wide', 'watching-tv-hugging-pillow', 'writing-schedule', 'ducking-under-desk', 'eating-rice-right-hand', 'holding-paper-boat'];
 /** A child diving from the floor onto the bed: frames in the air and height of the leap. */
 const DIVE_FRAMES = 14;
 const DIVE_ARC_HEIGHT = 150;
@@ -736,6 +738,8 @@ export const SceneView: React.FC<{
   // Mochi curled up at the foot of the bed, covering its head with its paws
   // Mamas ducking under the desk: the desk picture draws Mother and Mochi under it with him
   const underDesk = data.actions?.some((a) => a.character === 'mamas' && a.action === 'ducking-under-desk') ?? false;
+  // Mamas tugging Mother's hem: Mother is drawn in his picture, standing at his right
+  const tuggingHem = data.actions?.some((a) => a.character === 'mamas' && a.action === 'tugging-mothers-dress') ?? false;
   // ...where Mochi covers its head too, so it is not drawn on the bed as well
   const mochiCoveringOnBed = aksiMochi === 'covering-head-with-paws' && !underDesk ? (mochiOnBed ?? bedFoot) : undefined;
   const dikelilingi = aksiMochi === 'circling' ? (['mamas', 'mother'] as const).find((id) => data.characters.includes(id)) : undefined;
@@ -747,7 +751,7 @@ export const SceneView: React.FC<{
   const urut = isDoa
     ? []
     : data.characters.filter(
-        (id) => id in CHARACTER_SCALE && !(mochiLepas && id === 'mochi') && id !== staging.sitterOnBed && !(underDesk && DRAWN_UNDER_DESK.includes(id)),
+        (id) => id in CHARACTER_SCALE && !(mochiLepas && id === 'mochi') && id !== staging.sitterOnBed && !(underDesk && DRAWN_UNDER_DESK.includes(id)) && !(tuggingHem && id === 'mother'),
       );
   const tinggiDari = (id: KarakterId) => (vertikal ? 470 : TINGGI_DASAR) * CHARACTER_SCALE[id];
   // tokoh berdiri di kanan kasur supaya Mochi yang tidur di ujungnya (atau anak yang duduk di kasur) tidak tertutup
@@ -755,7 +759,9 @@ export const SceneView: React.FC<{
   const geserKasur = kasurDipakai && urut.length ? Math.max(0, kasurDipakai.x + 110 + (tinggiDari(urut[0]) * 240) / 400 / 2 - posisiX(urut.length, vertikal)[0]) : 0;
   // Mamas under the desk stands left of centre so the whole desk, with Mother and Mochi under it, is in the middle
   const geserMeja = (id: KarakterId) => (underDesk && id === 'mamas' ? (DESK_PICTURE_SHIFT_X * tinggiDari('mamas')) / 400 : 0);
-  const xs = posisiX(urut.length, vertikal).map((x, i) => x + geserKasur - geserMeja(urut[i]));
+  // Mamas tugging Mother's hem stands left of centre so he and Mother beside him are in the middle
+  const geserTarik = (id: KarakterId) => (tuggingHem && id === 'mamas' ? (TUG_PICTURE_SHIFT_X * tinggiDari('mamas')) / 400 : 0);
+  const xs = posisiX(urut.length, vertikal).map((x, i) => x + geserKasur - geserMeja(urut[i]) - geserTarik(urut[i]));
   // a scene whose actions change keeps everyone at the spot they started on
   const barisAwal = sequenced ? rowAtStart(data.characters.filter((id) => id in CHARACTER_SCALE), activeActions(timed, 0), { hasBed: Boolean(bedFoot) }) : [];
   const xsAwal = posisiX(barisAwal.length, vertikal);
@@ -784,9 +790,12 @@ export const SceneView: React.FC<{
   // forehead felt: the child stands at Mother's right, its forehead within reach of her kneeling arm
   const iDahiDiraba = staging.foreheadChecked ? urut.indexOf(staging.foreheadChecked) : -1;
   if (iIbu >= 0 && iDahiDiraba >= 0) xs[iDahiDiraba] = xs[iIbu] + (FOREHEAD_CHILD_OFFSET_RIG * tinggiDari('mother')) / MOTHER_RIG_HEIGHT;
-  // the child Mother touches with her own arms (towel, hands on the shoulders, hands lifted, hand on the forehead)
-  // is drawn behind her
-  const iDisentuh = [iDikeringkan, iDipegangBahu, iDiperiksa, iDahiDiraba].find((i) => i >= 0) ?? -1;
+  // given medicine: the child stands at Mother's right, the spoon in her seated arm reaching its mouth
+  const iDiberiObat = staging.givenMedicine ? urut.indexOf(staging.givenMedicine) : -1;
+  if (iIbu >= 0 && iDiberiObat >= 0) xs[iDiberiObat] = xs[iIbu] + (MEDICINE_CHILD_OFFSET_RIG * tinggiDari('mother')) / MOTHER_RIG_HEIGHT;
+  // the child Mother touches with her own arms (towel, hands on the shoulders, hands lifted, hand on the forehead,
+  // spoon) is drawn behind her
+  const iDisentuh = [iDikeringkan, iDipegangBahu, iDiperiksa, iDahiDiraba, iDiberiObat].find((i) => i >= 0) ?? -1;
   // on the narrow Shorts stage the child at her right could stand past its edge: move them both left
   if (iIbu >= 0 && iDisentuh >= 0) {
     const shift = pairShiftToFit(xs[iDisentuh], (tinggiDari(urut[iDisentuh]) * 240) / 400 / 2, fw);
@@ -1069,7 +1078,8 @@ export const SceneView: React.FC<{
             const disentuh =
               (Boolean(staging.dried) && (id === 'mother' || id === staging.dried)) ||
               (Boolean(staging.heldByShoulders) && (id === 'mother' || id === staging.heldByShoulders)) ||
-              (Boolean(staging.handsChecked) && (id === 'mother' || id === staging.handsChecked));
+              (Boolean(staging.handsChecked) && (id === 'mother' || id === staging.handsChecked)) ||
+              (Boolean(staging.givenMedicine) && (id === 'mother' || id === staging.givenMedicine));
             // the child whose hands Mother checks moves its arms with her, in step with her action
             const diperiksa = id === staging.handsChecked && iIbu >= 0;
             // someone sitting (hugging the knees, under a blanket) is already there instead of walking in
