@@ -254,6 +254,8 @@ export const SCENE_PROPS = [
  * Mamas only: removing-sock-from-cat (squats in front of Mochi, whose head is stuck in a blue sock, and with both hands
  * slowly and gently draws the sock up until it comes off; Mochi shakes its head for a moment, then happily rubs its
  * body against his legs; Mochi and the sock are drawn with him).
+ * Mamas only: holding-paper-boat (sits on the bed holding a small paper boat that reads "Cepat sembuh, Mamas!" in both
+ * hands, looks at it with a smile, then slowly sets it down beside the pillow; the boat and pillow are drawn with him).
  */
 export const ACTIONS = [
   'holding',
@@ -346,6 +348,7 @@ export const ACTIONS = [
   'pointing-over-fence',
   'petting-cat',
   'removing-sock-from-cat',
+  'holding-paper-boat',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;
