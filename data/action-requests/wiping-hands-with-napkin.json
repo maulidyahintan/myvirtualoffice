@@ -1,0 +1,16 @@
+{
+  "name": "wiping-hands-with-napkin",
+  "description": "Mamas duduk di kursi makan, diam-diam menggosok-gosok kedua tangannya dengan serbet di bawah meja sambil melirik ke arah Ibu, tapi noda tanah cokelat di jarinya tetap tidak hilang.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "harus-jujur-tidak-boleh-bohong-650b",
+      "scene": 7
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-23T01:08:32.161Z",
+  "updated": "2026-12-23T01:08:32.161Z"
+}
