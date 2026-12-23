@@ -111,6 +111,8 @@ import { ClosedDoor, DizzyLegs, DizzyStars } from './DizzyTiptoe';
 import { isSockOff, removingSockArms, sockCrouchPx, sockLook } from './removingSock';
 import { SockedCat } from './SockedCat';
 import { HELD_TO_HOLDER_TRANSFORM, heldArmPose, holdLean, holdLook, holdingArms } from './holdingFriendsArm';
+import { isSquatting, runHome, slipBodyTransform, slipLook, slippingPaperArms, squatTimelineFrames } from './slippingPaper';
+import { FrontDoor, HeldUmbrella, SlippedPaper } from './FrontDoorNote';
 
 /** The usual short sleeve of the shirt over the upper arm (rig px). */
 const SLEEVE_PX = 36;
@@ -485,6 +487,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return removingSockArms(r.actionFrames ?? f);
     case 'tiptoeing-dizzy':
       return dizzyArms(r.actionFrames ?? f);
+    case 'slipping-paper-under-door':
+      return slippingPaperArms(r.actionFrames ?? f);
     // Mother checks his hands: both arms follow her hand up (the action is hers, passed on to the child)
     case 'checking-child-hands':
       return checkedChildArms(r.actionFrames ?? CHECK_FLIP_END);
@@ -857,6 +861,17 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   }
   const dizzySinking = dizzyFrames !== null && isSinking(dizzyFrames);
   const dizzyStepDeg = dizzyFrames === null ? 0 : stepSwingDeg(dizzyFrames);
+  // slipping a folded paper under the front door: squatting before it, the eyes on the paper, then running off home
+  const slipFrames = r.action === 'slipping-paper-under-door' ? (r.actionFrames ?? f) : null;
+  if (slipFrames !== null) {
+    const look = slipLook(slipFrames);
+    bodyTransform = slipBodyTransform(slipFrames);
+    miring += look.headTiltDeg;
+    turun += look.headDropPx;
+    gazeX = look.gazeX;
+    gazeDown = look.gazeY;
+  }
+  const slipSquatting = slipFrames !== null && isSquatting(slipFrames);
   const stampPx = stamping ? stampLiftPx(sulkFrames) : 0;
   const puff = stamping ? stampPuff(sulkFrames) : null;
   const shoulderDrop = (sulk?.shoulderDropPx ?? 0) - (annoyed ? annoyedShoulderRaisePx(sulkFrames) : 0) - (dipperFrames === null ? 0 : shoulderRaisePx(dipperFrames)) - (yawnFrames === null ? 0 : yawnShoulderLiftPx(yawnFrames)) + (relief?.shoulderDropPx ?? 0);
@@ -892,12 +907,13 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   if (riceFrames !== null && !bicara) faceMouth = eatingMouth(riceFrames);
   const alisNaik = bicara ? Math.max(0, noiseS(f / 10, r.seed + 7)) : 0;
   const rambutAyun = Math.sin(f / 14) * 1.5;
-  const langkah = r.jalan !== null ? Math.sin(r.jalan) * 20 : 0;
+  const langkah = (r.jalan !== null ? Math.sin(r.jalan) * 20 : 0) + (slipFrames === null ? 0 : runHome(slipFrames).strideDeg);
   const frontHandArt = sky || overFence || annoyed ? (
     <PointingFinger armAngleDeg={pose.kanan.bahu + pose.kanan.siku} mirrored skin={k.kulit} outline={k.garis} />
   ) : heldItemArt(r);
   const frontHandHeld = shoo ? <SandShovel angleDeg={pose.kanan.bahu + pose.kanan.siku} /> : frontHandArt;
-  const backHandArt = brushing ? <RinseCup /> : washingHandArt(r);
+  let backHandArt = brushing ? <RinseCup /> : washingHandArt(r);
+  if (slipFrames !== null) backHandArt = <HeldUmbrella />;
   // hands Mother checks turn over slowly, showing the chocolate on the fingers
   const checkedHand = r.action === 'checking-child-hands' ? <ChocolateHand flip={handFlip(r.actionFrames ?? CHECK_FLIP_END)} skin={k.kulit} outline={k.garis} /> : undefined;
 
@@ -970,7 +986,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
 
       {/* kaki & sandal */}
       {wudhu ? <BareLegs k={k} id={id} footLiftPx={wudhu.footLiftPx} /> : null}
-      {sitting || wudhu || swingFrames !== null || tidyFrames !== null || digFrames !== null || petFrames !== null || sockFrames !== null || dizzySinking ? null :[0, 1].map((i) => (
+      {sitting || wudhu || swingFrames !== null || tidyFrames !== null || digFrames !== null || petFrames !== null || sockFrames !== null || dizzySinking || slipSquatting ? null :[0, 1].map((i) => (
         <g key={i} transform={`translate(0 ${-i * stampPx}) rotate(${(i ? -1 : 1) * (langkah + kneeDeg + dizzyStepDeg) + i * kickLegDeg + legTilt}${103 + i * 34} 316)`}>
           <rect x={90 + i * 34} y={312} width={26} height={60} rx={11} fill={`url(#celana-${id})`} />
           {/* sepatu putih */}
@@ -1086,6 +1102,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {sockFrames === null ? null : <TidyingLegs k={k} elapsed={squatFrames(sockFrames)} />}
       {sockFrames === null ? null : <SockedCat f={f} elapsed={sockFrames} />}
       {dizzySinking && dizzyFrames !== null ? <DizzyLegs k={k} elapsed={dizzyFrames} /> : null}
+      {slipFrames !== null && slipSquatting ? <TidyingLegs k={k} elapsed={squatTimelineFrames(slipFrames)} /> : null}
       {holdFrames !== null && r.armHoldFrames !== undefined ? <HeldFriendArm elapsed={holdFrames} leanDeg={holdLeanDeg} clipId={`panel-${id}`} /> : null}
       {backArmInFront ? tangan(false) : null}
       {tangan(true)}
@@ -1148,6 +1165,15 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       <g>
         <PettedCat f={f} elapsed={petFrames} />
         {body}
+      </g>
+    );
+  }
+  if (slipFrames !== null) {
+    return (
+      <g>
+        <FrontDoor />
+        <g opacity={runHome(slipFrames).opacity}>{body}</g>
+        <SlippedPaper elapsed={slipFrames} />
       </g>
     );
   }

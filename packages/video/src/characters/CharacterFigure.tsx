@@ -11,6 +11,7 @@ import { cravingHop } from './craving';
 import { tiptoeLift } from './pointingAtSky';
 import { waveTiptoeLift } from './wavingGoodbye';
 import { handshakeLean } from './shakingHands';
+import { runHome } from './slippingPaper';
 import { shoutMouth, startleJump } from './reactions';
 import { sobBounce } from './emotion';
 import { Sofa } from './Sofa';
@@ -154,6 +155,8 @@ export const CharacterFigure: React.FC<Props> = ({
   }
   // shaking hands: the whole body leans a little towards the friend, pivoting on the feet
   const lean = action === 'shaking-hands' ? handshakeLean(frame - actionStart, handshakeSide) : 0;
+  // running home after slipping the paper under the door: the shadow goes along and fades with the child
+  const runAway = action === 'slipping-paper-under-door' ? runHome(frame - actionStart) : null;
   const sy = (1 + napas * 0.01 + tekanBicara + regang) * skalaMuncul;
   const sx = (1 - napas * 0.006 + tekanBicara * 0.5 - regang * 0.6) * skalaMuncul;
 
@@ -193,7 +196,9 @@ export const CharacterFigure: React.FC<Props> = ({
           <SideSwingPicture action={swingPicture} elapsed={frame - actionStart} id={`ayunan-${id}`} />
         </PaintedShading>
       ) : (
-        <ContactShadow rx={(78 + napas * 2) * (1 - naik / 120)} lifted={Math.min(1, naik / 120)} />
+        <g transform={`translate(${runAway?.offsetPx ?? 0} 0)`} opacity={runAway?.opacity ?? 1}>
+          <ContactShadow rx={(78 + napas * 2) * (1 - naik / 120)} lifted={Math.min(1, naik / 120)} />
+        </g>
       )}
       {underDesk && (
         <PaintedShading>

@@ -37,6 +37,8 @@ import { MochiInBasket } from './BasketOverFence';
 import { seatedExpression } from './sittingInBasket';
 import { MochiChasingRibbon } from './ChasingRibbon';
 import { MochiIntoLaundryBasket } from './LaundryBasket';
+import { MochiOnColdCompress } from './MochiOnCompress';
+import { MochiShakingSock, SockOnHead } from './SockOnSofa';
 import { leafHop, swipePaw } from './chasingLeaf';
 import { DrinkingTongue, MochiDrinkingFromBowl } from './WaterBowl';
 import { drinkingBow, drinkingTailWag, eyesShutWhileDrinking, walkStep } from './drinkingFromBowl';
@@ -82,6 +84,10 @@ interface MochiPoseProps {
   headBowPx?: number;
   /** front paw raised by the caller (e.g. patting the TV screen), instead of the action's own paw */
   frontPaw?: PawOffset;
+  /** swing of the whiskers (degrees), mirrored on both sides (e.g. wiggling after a sneeze) */
+  whiskerWiggleDeg?: number;
+  /** something worn on the head (e.g. a sock pulled over it), drawn inside the head so it tilts along */
+  headCover?: React.ReactNode;
 }
 
 /** Ekor dari beberapa ruas yang bergelombang seperti ekor kucing sungguhan. */
@@ -389,6 +395,45 @@ export const Mochi: React.FC<RigProps & MochiPoseProps> = (r) => {
       />
     );
   }
+  if (r.action === 'shaking-sock-off-head') {
+    return (
+      <MochiShakingSock
+        elapsed={r.actionFrames ?? 0}
+        renderMochi={(pose) => (
+          <Mochi
+            {...r}
+            action={undefined}
+            jalan={pose.step}
+            lihatX={pose.lookX}
+            expression={seatedExpression(expression)}
+            headTiltDeg={pose.headTiltDeg}
+            tailWagDeg={pose.tailWagDeg}
+            headCover={<SockOnHead pose={pose} />}
+          />
+        )}
+      />
+    );
+  }
+  if (r.action === 'sleeping-on-cold-compress') {
+    return (
+      <MochiOnColdCompress
+        elapsed={r.actionFrames ?? 0}
+        furStripe={warna.mochiBelang}
+        renderCurled={() => <MochiTidur f={f} />}
+        renderStanding={(pose) => (
+          <Mochi
+            {...r}
+            action={undefined}
+            jalan={pose.step}
+            tutup={pose.eyesShut ? 1 : tutup}
+            expression={pose.surprised ? 'surprised' : seatedExpression(expression)}
+            headBowPx={pose.headBowPx}
+            whiskerWiggleDeg={pose.whiskerDeg}
+          />
+        )}
+      />
+    );
+  }
   const main = r.action === 'playing';
   const g = warna.garis;
   const kaget = expression === 'surprised';
@@ -501,12 +546,16 @@ export const Mochi: React.FC<RigProps & MochiPoseProps> = (r) => {
         ) : (
           <path d="M120 257 q-7 10 -14 4 M120 257 q7 10 14 4" stroke={g} strokeWidth={3} fill="none" strokeLinecap="round" />
         )}
-        <path d="M70 252 L38 245 M70 261 L40 265 M170 252 L202 245 M170 261 L200 265" stroke={g} strokeWidth={2.5} strokeLinecap="round" />
+        <g stroke={g} strokeWidth={2.5} strokeLinecap="round">
+          <path d="M70 252 L38 245 M70 261 L40 265" transform={`rotate(${r.whiskerWiggleDeg ?? 0} 70 256)`} />
+          <path d="M170 252 L202 245 M170 261 L200 265" transform={`rotate(${-(r.whiskerWiggleDeg ?? 0)} 170 256)`} />
+        </g>
         {r.action === 'licking' ? <LickingTongue f={f} /> : null}
         {grooming ? <GroomingTongue elapsed={elapsed} /> : null}
         {drinking ? <DrinkingTongue elapsed={elapsed} /> : null}
           </>
         )}
+        {r.headCover}
       </g>
       </g>
     </g>
