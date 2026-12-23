@@ -13,6 +13,7 @@ import {
   JOURNEY_REEL_PLATFORMS,
   MAX_JOURNEY_PER_DAY,
   applyScriptEdits,
+  canRecordJourney,
   isLongJourney,
   nextLongVideoSlot,
   nextCarouselTime,
@@ -210,6 +211,21 @@ export async function retryJourney(form: FormData) {
   setJourneyStatus(post.id, command === 'journey-tulis' ? 'writing' : 'voicing', 'pemilik', 'Dilanjutkan dari langkah terakhir');
   startForPost(post.id, command);
   refresh(post.id);
+}
+
+/**
+ * The owner recorded every beat (or kept some AI voices): approve the script if it still waited, then write the
+ * captions if missing and render with these voices. Voicing skips the beats that already have a voice.
+ */
+export async function renderJourneyRecordings(form: FormData) {
+  const post = idlePost(form);
+  if (!post || !canRecordJourney(post, isBusy(`journey-${post.id}`)) || !post.script) return;
+  const beats = post.script.beats.length;
+  if (post.audio?.length !== beats || !post.audio.every(Boolean)) return;
+  setJourneyStatus(post.id, 'rendering', 'pemilik', 'Render dengan rekaman suara sendiri');
+  startForPost(post.id, 'journey-produksi');
+  refresh(post.id);
+  redirect(`/journey/${post.id}`);
 }
 
 /** Render the reel and carousel again from the same voices. */

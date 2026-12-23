@@ -18,6 +18,7 @@
     "./speechAlignment": "./src/speechAlignment.ts",
     "./compilationBridge": "./src/compilationBridge.ts",
     "./journey": "./src/journey.ts",
+    "./journeyRecording": "./src/journeyRecording.ts",
     "./studioOrder": "./src/studioOrder.ts"
   },
   "scripts": {

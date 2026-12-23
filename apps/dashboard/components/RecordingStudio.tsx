@@ -4,6 +4,7 @@ import { nextPartToRecord } from '@kantor/shared/studioOrder';
 import { useEffect, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { renderVideo, saveCharacterEffects, savePitch } from '@/app/actions';
+import { pickRecordingFormat } from '@/lib/browserRecording';
 
 export interface StudioPart {
   title: string;
@@ -37,16 +38,7 @@ interface Take {
 type Status = 'siap' | 'hitung' | 'rekam' | 'putar' | 'simpan';
 
 /** Format rekaman yang didukung browser (Chrome/Firefox: webm, Safari: mp4). */
-function recordingFormat(): { mime: string; ext: string } {
-  const pilihan: [string, string][] = [
-    ['audio/webm;codecs=opus', '.webm'],
-    ['audio/webm', '.webm'],
-    ['audio/mp4', '.m4a'],
-    ['audio/ogg;codecs=opus', '.ogg'],
-  ];
-  for (const [mime, ext] of pilihan) if (MediaRecorder.isTypeSupported(mime)) return { mime, ext };
-  return { mime: '', ext: '.webm' };
-}
+const recordingFormat = () => pickRecordingFormat((mime) => MediaRecorder.isTypeSupported(mime));
 
 const formatSeconds = (d: number) => `${d.toFixed(1)} dtk`;
 

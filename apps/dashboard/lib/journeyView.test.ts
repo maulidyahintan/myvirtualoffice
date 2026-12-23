@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { journeyFileUrl, monthTitle, openSections, shortWhen, toggleSectionHref, postLabel } from './journeyView';
+import { journeyFileUrl, monthTitle, openSections, shortWhen, toggleSectionHref, postLabel, voiceSummary } from './journeyView';
 
 describe('shortWhen', () => {
   it('shows the day, date and time in Indonesian', () => {
@@ -39,5 +39,16 @@ describe('postLabel', () => {
     expect(postLabel({ script: { title: 'Saat lelah' }, idea: { feeling: 'capek' } })).toBe('Saat lelah');
     expect(postLabel({ idea: { feeling: 'capek' } })).toBe('capek');
     expect(postLabel({ format: 'long', script: { title: 'Saat lelah' }, idea: { feeling: 'capek' } })).toBe('🎞️ Saat lelah');
+  });
+});
+
+describe('voiceSummary', () => {
+  it('counts the owner voices, the AI voices and the beats still silent', () => {
+    expect(voiceSummary([{ voiceUrl: 'a', isOwn: true }, { voiceUrl: 'b', isOwn: false }, { isOwn: false }])).toEqual({ own: 1, ai: 1, missing: 1, isMixed: true });
+  });
+
+  it('is not mixed when one voice reads every beat', () => {
+    expect(voiceSummary([{ voiceUrl: 'a', isOwn: true }, { voiceUrl: 'b', isOwn: true }]).isMixed).toBe(false);
+    expect(voiceSummary([{ voiceUrl: 'a', isOwn: false }, { isOwn: false }]).isMixed).toBe(false);
   });
 });

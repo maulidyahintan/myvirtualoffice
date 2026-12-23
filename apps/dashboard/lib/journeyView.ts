@@ -1,4 +1,15 @@
 // Small display helpers of the tasnie.journey pages. Pure, unit-tested.
+import type { JourneyBeatKind } from '@kantor/shared';
+
+/** What each kind of beat is called on the pages. */
+export const BEAT_LABEL: Record<JourneyBeatKind, string> = {
+  hook: '🎣 Hook',
+  feeling: '💭 Validasi',
+  story: '📖 Kisah',
+  verse: '📜 Ayat / hadits',
+  step: '👣 Langkah kecil',
+  cta: '📤 Ajakan',
+};
 
 /** "Rab, 16 Des 19.30" from a local "YYYY-MM-DDTHH:MM". */
 export function shortWhen(local: string): string {
@@ -36,4 +47,11 @@ export function toggleSectionHref(open: ReadonlySet<string>, key: string): strin
 export function postLabel(post: { format?: string; script?: { title: string }; idea: { feeling: string } }): string {
   const title = post.script?.title ?? post.idea.feeling;
   return post.format === 'long' ? `🎞️ ${title}` : title;
+}
+
+/** How a post's beats are voiced: by the owner, by the AI, or not yet; mixed = both kinds in one reel. */
+export function voiceSummary(beats: readonly { voiceUrl?: string; isOwn: boolean }[]): { own: number; ai: number; missing: number; isMixed: boolean } {
+  const own = beats.filter((beat) => beat.voiceUrl && beat.isOwn).length;
+  const ai = beats.filter((beat) => beat.voiceUrl && !beat.isOwn).length;
+  return { own, ai, missing: beats.length - own - ai, isMixed: own > 0 && ai > 0 };
 }

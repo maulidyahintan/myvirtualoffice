@@ -36,7 +36,8 @@ import {
   journeyPostTimes,
   isoToLocal,
   listJourneyPosts,
-  type JourneyBeatKind,
+  canRecordJourney,
+  isOwnRecording,
   type JourneyPlatform,
   type JourneyPost,
 } from '@kantor/shared';
@@ -45,7 +46,7 @@ import { CopyButton } from '@/components/CopyButton';
 import { SubmitButton } from '@/components/SubmitButton';
 import { JourneyPlatformIcons } from '@/components/JourneyPlatformIcons';
 import { InlineEdit } from '@/components/InlineEdit';
-import { journeyFileUrl, shortWhen } from '@/lib/journeyView';
+import { BEAT_LABEL, journeyFileUrl, shortWhen } from '@/lib/journeyView';
 import {
   approveJourneyReel,
   approveJourneyScript,
@@ -72,15 +73,6 @@ const REEL_PREVIEW_WIDTH_PX = 300;
 /** A long video's preview, 16:9. */
 const LONG_PREVIEW_WIDTH_PX = 640;
 const SLIDE_PREVIEW_WIDTH_PX = 150;
-
-const BEAT_LABEL: Record<JourneyBeatKind, string> = {
-  hook: '🎣 Hook',
-  feeling: '💭 Validasi',
-  story: '📖 Kisah',
-  verse: '📜 Ayat / hadits',
-  step: '👣 Langkah kecil',
-  cta: '📤 Ajakan',
-};
 
 const fileUrl = journeyFileUrl;
 
@@ -121,7 +113,12 @@ function ScriptView({ post, canEdit }: { post: JourneyPost; canEdit: boolean }) 
               Sumber: <InlineEdit id={post.id} field={scriptFieldName.beat(i, 'source')} value={beat.source ?? ''} save={save} maxLength={max.source} />
             </span>
           ) : null}
-          {post.audio?.[i] ? <audio controls preload="none" src={fileUrl(post, post.audio[i]!)} style={{ maxWidth: 360 }} /> : null}
+          {post.audio?.[i] ? (
+            <span className="row kecil" style={{ gap: 8 }}>
+              <audio controls preload="none" src={fileUrl(post, post.audio[i]!)} style={{ maxWidth: 360 }} />
+              {isOwnRecording(post.audio[i]) ? '🎙️ suaramu' : '🤖 suara AI'}
+            </span>
+          ) : null}
         </div>
       ))}
       <div className="stack" style={{ gap: 4 }}>
@@ -437,6 +434,17 @@ function YoutubeSlot({ post, slot }: { post: JourneyPost; slot?: string }) {
   );
 }
 
+/** The way into the recording studio, for days the AI voice quota has run out. */
+function RecordLink({ post }: { post: JourneyPost }) {
+  if (!canRecordJourney(post)) return null;
+  const hasOwnVoice = post.audio?.some(isOwnRecording);
+  return (
+    <Link className="tombol sekunder" href={`/journey/${post.id}/rekam`}>
+      🎙️ {hasOwnVoice ? 'Lanjut rekam suara sendiri' : 'Rekam suara sendiri'}
+    </Link>
+  );
+}
+
 function OwnerActions({ post, busy }: { post: JourneyPost; busy: boolean }) {
   if (busy) return <p className="muted">⏳ {JOURNEY_STATUS_LABEL[post.status]} Halaman ini menyegarkan sendiri.</p>;
   const reject = (
@@ -465,6 +473,7 @@ function OwnerActions({ post, busy }: { post: JourneyPost; busy: boolean }) {
             <IdField id={post.id} />
             <SubmitButton teksProses="Memulai…">✅ Dalil sudah saya cek, buat suara & video</SubmitButton>
           </form>
+          <RecordLink post={post} />
           {reject}
         </div>
       );
@@ -487,6 +496,7 @@ function OwnerActions({ post, busy }: { post: JourneyPost; busy: boolean }) {
               ✏️ Buat ulang animasi
             </SubmitButton>
           </form>
+          <RecordLink post={post} />
           {reject}
         </div>
       );
@@ -497,6 +507,7 @@ function OwnerActions({ post, busy }: { post: JourneyPost; busy: boolean }) {
             <IdField id={post.id} />
             <SubmitButton teksProses="Memulai…">🔁 Lanjutkan dari langkah terakhir</SubmitButton>
           </form>
+          <RecordLink post={post} />
           {reject}
         </div>
       );

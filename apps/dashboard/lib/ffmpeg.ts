@@ -38,3 +38,16 @@ export function volumeReport(file: string): Promise<string> {
     p.on('close', () => resolve(report));
   });
 }
+
+/** Run Remotion's ffmpeg with these arguments; resolves with its log (stderr), rejects when it fails. */
+export function runFfmpeg(args: readonly string[]): Promise<string> {
+  return new Promise((resolve, reject) => {
+    const p = spawn('npx', ['--no-install', 'remotion', 'ffmpeg', ...args], { cwd: paths.videoPkg(), shell: process.platform === 'win32' });
+    let log = '';
+    p.stderr.on('data', (chunk: Buffer) => {
+      log += chunk.toString();
+    });
+    p.on('error', reject);
+    p.on('close', (code) => (code === 0 ? resolve(log) : reject(new Error(`ffmpeg berhenti dengan kode ${code}: ${log.slice(-300)}`))));
+  });
+}
