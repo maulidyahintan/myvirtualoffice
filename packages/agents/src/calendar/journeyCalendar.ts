@@ -2,7 +2,7 @@
 // day plan, with the captions and Drive links, and a reminder right at that time. A second sync updates the same
 // events, adds new ones and removes those no longer needed (a platform ticked as posted).
 import type { calendar_v3 } from 'googleapis';
-import { calendarGuests, eventColorId, getJourneyPost, journeyCalendarEvents, loadConfig, updateJourneyPost, type JourneyCalendarEvent } from '@kantor/shared';
+import { calendarGuests, eventColorId, getJourneyPost, isLongJourney, journeyCalendarEvents, loadConfig, updateJourneyPost, type JourneyCalendarEvent } from '@kantor/shared';
 import { calendarClient } from '../drive/client.ts';
 
 /** Calendar asked to do the work, so tests can hand in a fake one. */
@@ -61,11 +61,13 @@ async function removeEvent(api: CalendarApi, eventId: string): Promise<void> {
   }
 }
 
-/** Make or update the post's posting events and remember them on the post. Returns how many there are. */
+/** Make or update the post's posting events and remember them on the post (none for a long video). Returns how many there are. */
 export async function syncJourneyCalendar(id: string, api: CalendarApi | undefined = calendarClient()): Promise<number> {
   if (!api) throw new Error('Google Kalender belum terhubung. Jalankan sekali: npm run auth:drive');
   const post = getJourneyPost(id);
   if (!post) throw new Error(`Postingan journey ${id} tidak ditemukan`);
+  // a long video goes to YouTube by itself: it never has posting events, nor a note about them
+  if (isLongJourney(post)) return 0;
   const cfg = loadConfig();
   const events = journeyCalendarEvents(post, cfg.journeySchedule?.times);
   const before = post.calendar?.events ?? {};

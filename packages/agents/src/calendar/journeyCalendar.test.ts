@@ -105,7 +105,24 @@ describe('syncJourneyCalendar', () => {
     expect(events.size).toBe(4);
   });
 
-  it('asks to connect Google first', async () => {
+  it('leaves a long video out of the calendar, without a note in its log', async () => {
+    const { calendar, api } = fakeCalendar();
+    shared.updateJourneyPost(ID, (p) => {
+      p.format = 'long';
+    });
+    const logLength = shared.getJourneyPost(ID)!.log.length;
+    try {
+      expect(await syncJourneyCalendar(ID, calendar)).toBe(0);
+      expect(api.insert).not.toHaveBeenCalled();
+      expect(shared.getJourneyPost(ID)!.log).toHaveLength(logLength);
+    } finally {
+      shared.updateJourneyPost(ID, (p) => {
+        p.format = undefined;
+      });
+    }
+  });
+
+    it('asks to connect Google first', async () => {
     await expect(syncJourneyCalendar(ID, undefined)).rejects.toThrow('npm run auth:drive');
   });
 });
