@@ -297,6 +297,8 @@ const ACTION_PERFORMERS: Partial<Record<Action, readonly Character[]>> = {
   swinging: ['friend'],
   // Mamas, standing at Ali's right, stretches his arm back to Ali's hands
   'holding-friends-arm': ['friend'],
+  // the front door and the folded paper are drawn with Ali; at the end he runs off home
+  'slipping-paper-under-door': ['friend'],
   'stomping-arms-crossed': ['mamas'],
   'stomping-pointing-at-cat': ['mamas'],
   'pushing-swing': ['mamas'],
