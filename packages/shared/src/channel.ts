@@ -269,6 +269,7 @@ const ACTION_PERFORMERS: Partial<Record<Action, readonly Character[]>> = {
   'chasing-own-ribbon': ['mochi'],
   'jumping-into-laundry-basket': ['mochi'],
   'shaking-sock-off-head': ['mochi'],
+  'sleeping-on-cold-compress': ['mochi'],
   playing: ['mamas', 'mother', 'mochi', 'friend'],
   'wearing-backpack': CHILDREN,
   'hugging-knees': CHILDREN,
@@ -297,6 +298,8 @@ const ACTION_PERFORMERS: Partial<Record<Action, readonly Character[]>> = {
   swinging: ['friend'],
   // Mamas, standing at Ali's right, stretches his arm back to Ali's hands
   'holding-friends-arm': ['friend'],
+  // the front door and the folded paper are drawn with Ali; at the end he runs off home
+  'slipping-paper-under-door': ['friend'],
   'stomping-arms-crossed': ['mamas'],
   'stomping-pointing-at-cat': ['mamas'],
   'pushing-swing': ['mamas'],
@@ -323,6 +326,10 @@ const ACTION_PERFORMERS: Partial<Record<Action, readonly Character[]>> = {
   'petting-cat': ['mamas'],
   // Mochi, its head in a sock, is drawn inside Mamas's picture, sitting in front of him
   'removing-sock-from-cat': ['mamas'],
+  // the rain-wet window is drawn inside Mamas's picture, in front of him
+  'pressing-hands-on-window': ['mamas'],
+  // the door he tiptoes towards is drawn inside Mamas's picture
+  'tiptoeing-dizzy': ['mamas'],
   // Ali is drawn inside Mamas's picture, on the other rope
   'tugging-swing-rope': ['mamas'],
   'covering-mouth-with-hand': ['mother', 'mamas'],
@@ -336,6 +343,8 @@ const ACTION_PERFORMERS: Partial<Record<Action, readonly Character[]>> = {
   'lifting-plate-carefully': ['mother'],
   // Mamas, asleep in bed, is drawn inside Mother's picture
   'stroking-child-head': ['mother'],
+  // the bed she sits on is drawn with her; Mamas stands at her right
+  'giving-medicine-spoon': ['mother'],
   'shaking-blanket': ['mamas', 'mother'],
 };
 
