@@ -10,7 +10,10 @@
       "scene": 4
     }
   ],
-  "status": "requested",
+  "status": "ready",
   "created": "2026-12-19T12:36:54.520Z",
-  "updated": "2026-12-19T12:36:54.520Z"
+  "updated": "2026-12-22T21:57:26.135Z",
+  "note": "Aksi baru `shaking-sock-off-head` untuk Mochi sudah jadi. Awalnya Mochi tersembunyi di bawah selimut kuning di atas sofa, dan selimutnya bergoyang pelan. Lalu Mochi merangkak keluar ke kanan dengan kaus kaki biru Mamas menutupi kepalanya dan duduk. Setelah itu ia menggeleng-gelengkan kepala beberapa kali, setiap kali tiga gelengan lembut lalu berhenti sebentar; kaus kakinya sedikit terangkat lalu menempel lagi, dan ujungnya ikut berayun lucu.",
+  "branch": "action/shaking-sock-off-head",
+  "sample": "aksi-shaking-sock-off-head.mp4"
 }

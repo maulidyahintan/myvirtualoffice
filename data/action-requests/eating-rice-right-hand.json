@@ -10,10 +10,9 @@
       "scene": 4
     }
   ],
-  "status": "ready",
+  "status": "approved",
   "created": "2026-12-19T09:16:36.557Z",
-  "updated": "2026-12-19T12:45:14.801Z",
-  "note": "Aksi baru `eating-rice-right-hand` sudah jadi, khusus untuk Mamas. Mamas duduk bersila di balik meja pendek dengan sepiring nasi. Ia menyendok nasi dengan tangan kanan, lalu pelan-pelan menyuapkannya; kepalanya menunduk sedikit menyambut sendok dan mulutnya membulat terbuka. Setelah itu ia mengunyah dengan senang (sekitar 2 kunyahan per detik) sambil kepala sedikit mengangguk. Gerakan ini berulang setiap 5 detik, nasi di piring makin sedikit tiap suapan, dan tangan kirinya diam di atas meja. Typecheck dan semua test lolos, tetapi klipnya belum saya render jadi tampilannya belum dicek mata. Yang perlu dilihat: posisi tangan kanan saat menyuap (sikunya di depan dada) dan apakah ujung sendok pas di mulut saat kepala sedang bergoyang pelan.",
-  "branch": "action/eating-rice-right-hand",
+  "updated": "2026-12-22T13:20:19.439Z",
+  "note": "Sudah digabung ke proyek dan siap dipakai Sutradara.",
   "sample": "aksi-eating-rice-right-hand.mp4"
 }

@@ -10,7 +10,10 @@
       "scene": 16
     }
   ],
-  "status": "requested",
+  "status": "ready",
   "created": "2026-12-19T12:36:54.520Z",
-  "updated": "2026-12-19T12:36:54.520Z"
+  "updated": "2026-12-22T21:57:39.988Z",
+  "note": "Aksi baru `removing-sock-from-cat` sudah jadi dan lolos semua typecheck serta test, tetapi gambarnya belum saya lihat. Klip contoh perlu dicek di tiga titik: (1) di akhir tarikan, kaus kaki yang mengerut naik sampai sekitar dagu Mamas, jadi bisa sedikit menutupi dagu; (2) telinga Mochi yang berkedut kadang bisa menyembul sedikit dari kaus kaki; (3) Mochi digambar setengah ukuran asli supaya muat di depan Mamas, jadi mungkin terlihat kecil. Gerakannya: Mamas berjongkok di depan Mochi yang kepalanya tertutup kaus kaki biru. Kedua tangannya memegang sisi kaus kaki lalu menariknya ke atas pelan-pelan sambil sedikit digoyang, sementara Mochi menunduk keluar, sampai kaus kaki mengerut dan lepas. Mamas tersenyum dan menurunkan kaus kaki ke sampingnya. Mochi menggeleng sebentar dengan lembut, lalu dengan mata terpejam senang mengusapkan badannya ke kaki Mamas, ke kiri dan ke kanan perlahan. Mochi dan kaus kakinya sudah ikut tergambar bersama Mamas, jadi Sutradara tidak perlu menambahkan \"mochi\" di daftar tokoh.",
+  "branch": "action/removing-sock-from-cat",
+  "sample": "aksi-removing-sock-from-cat.mp4"
 }

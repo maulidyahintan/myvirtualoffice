@@ -2,7 +2,7 @@
   "id": "journey-merasa-lebih-baik-dari-orang-lain-stbq",
   "status": "needs_script_approval",
   "created": "2026-12-19T02:28:39.926Z",
-  "updated": "2026-12-21T11:25:04.450Z",
+  "updated": "2026-12-22T13:37:15.160Z",
   "idea": {
     "theme": "merasa lebih baik dari orang lain",
     "feeling": "pernah ga sih kalian merasa lebih baik dari orang lain, padahal itu tidak…",
@@ -100,109 +100,177 @@
       "time": "2026-12-21T11:25:04.450Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-22T12:39:38.325Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-22T12:41:06.760Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-22T12:42:23.745Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-2"
+    },
+    {
+      "time": "2026-12-22T12:43:43.912Z",
+      "by": "orchestrator",
+      "message": "Batas revisi otomatis tercapai — periksa catatan reviewer"
+    },
+    {
+      "time": "2026-12-22T13:36:02.672Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-22T13:37:15.160Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
     }
   ],
   "note": "Naskah siap diperiksa",
   "script": {
-    "title": "Merasa Lebih Baik dari Orang Lain — QS. An-Najm: 32",
+    "title": "Merasa Lebih Baik dari Orang Lain: \"Bisa Jadi Mereka Lebih Mulia\" (QS. Al-Hujurat: 11)",
     "beats": [
       {
         "kind": "hook",
-        "narration": "Diam-diam merasa lebih baik dari orang lain? Coba dengar ayat ini dulu.",
-        "onScreen": "Diam-diam merasa lebih baik dari dia?"
+        "narration": "Tetanggamu tanpa kerudung, bisa jadi lebih mulia darimu. Ada ayat yang bilang begitu.",
+        "onScreen": "Tetanggamu tanpa kerudung, bisa jadi lebih mulia darimu"
       },
       {
         "kind": "feeling",
-        "narration": "Lihat orang lain berbuat salah. Lalu hati spontan bilang, kok gitu sih, aku sih nggak. Bisikan seperti ini sering datang tanpa kita sadari. Wajar. Hati kita memang gampang membandingkan. Tapi jangan dibiarkan tumbuh.",
-        "onScreen": "\"Kok gitu sih? Aku sih nggak...\""
+        "narration": "Pulang kajian, lihat tetangga keluar rumah tanpa kerudung. Atau teman kantor tetap main HP, padahal azan sudah terdengar. Hati langsung menilai, tanpa diminta.",
+        "onScreen": "Lihat sekilas, hati langsung menilai"
       },
       {
         "kind": "verse",
-        "narration": "Allah bilang, jangan merasa dirimu suci. Allah yang paling tahu siapa yang bertakwa.",
-        "onScreen": "Jangan merasa suci. Allah paling tahu siapa yang bertakwa.",
-        "arabic": "فَلَا تُزَكُّوٓا۟ أَنفُسَكُمْ ۖ هُوَ أَعْلَمُ بِمَنِ ٱتَّقَىٰٓ",
-        "source": "QS. An-Najm: 32"
+        "narration": "Wahai orang beriman, jangan mengolok-olok orang lain. Bisa jadi, mereka lebih baik. Begitu juga sesama perempuan. Artinya, orang yang kita remehkan bisa jadi lebih dicintai Allah.",
+        "onScreen": "Bisa jadi, mereka lebih baik darimu",
+        "arabic": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا يَسْخَرْ قَوْمٌ مِّن قَوْمٍ عَسَىٰٓ أَن يَكُونُوا۟ خَيْرًا مِّنْهُمْ وَلَا نِسَآءٌ مِّن نِّسَآءٍ عَسَىٰٓ أَن يَكُنَّ خَيْرًا مِّنْهُنَّ",
+        "source": "QS. Al-Hujurat: 11; Tafsir Ibnu Katsir, QS. Al-Hujurat: 11"
       },
       {
-        "kind": "feeling",
-        "narration": "Kita cuma melihat luarnya. Kita tidak tahu tangisnya di sepertiga malam. Tidak tahu sedekah yang ia sembunyikan. Bisa jadi, dia jauh lebih mulia di sisi Allah.",
-        "onScreen": "Kamu lihat salahnya. Bisa jadi Allah melihat taubatnya."
+        "kind": "verse",
+        "narration": "Nabi pernah bilang, sombong itu menolak kebenaran dan meremehkan orang.",
+        "onScreen": "Meremehkan orang, diam-diam itu bibit sombong",
+        "arabic": "الْكِبْرُ بَطَرُ الْحَقِّ وَغَمْطُ النَّاسِ",
+        "source": "HR. Muslim no. 91"
+      },
+      {
+        "kind": "story",
+        "narration": "Bisa jadi, tetangga itu merawat ibunya yang sakit tiap malam. Kerudung tetap perintah Allah. Yang dilarang itu meremehkan orangnya. Kita cuma lihat lima menit hidupnya. Allah melihat seluruhnya.",
+        "onScreen": "Kita lihat lima menit hidupnya. Allah melihat seluruhnya."
       },
       {
         "kind": "step",
-        "narration": "Jadi, kalau bisikan itu datang lagi, ucapkan astaghfirullah. Lalu ingatkan diri, yang Allah tanya nanti adalah amalanku sendiri.",
-        "onScreen": "Istighfar, lalu ingat: yang Allah tanya nanti amalanku sendiri."
+        "narration": "Kalau hati mulai menilai, bisikkan doa. Ya Allah, baikkan dia, dan baikkan aku juga.",
+        "onScreen": "\"Ya Allah, baikkan dia, dan baikkan aku juga.\""
+      },
+      {
+        "kind": "step",
+        "narration": "Nanti, setiap orang menanggung amalnya sendiri.",
+        "onScreen": "Nanti, setiap orang menanggung amalnya sendiri",
+        "source": "QS. Al-Muddatsir: 38"
       },
       {
         "kind": "cta",
-        "narration": "Yuk, sibuk memperbaiki amalan sendiri. Karena yang kita dapat hanya dari usaha kita sendiri. Biarlah penilaian tentang hati manusia, kita serahkan kepada Allah.",
-        "onScreen": "Sibuk memperbaiki diri. Biar Allah yang menilai.",
-        "source": "QS. An-Najm: 38–39"
+        "narration": "Yuk, serahkan isi hati manusia kepada Allah. Kita fokus merapikan diri sendiri saja.",
+        "onScreen": "Serahkan isi hati manusia kepada Allah"
       }
     ],
     "evidences": [
       {
-        "text": "فَلَا تُزَكُّوٓا۟ أَنفُسَكُمْ ۖ هُوَ أَعْلَمُ بِمَنِ ٱتَّقَىٰٓ — Maka janganlah kamu menganggap dirimu suci. Allah paling mengetahui siapa yang bertakwa.",
-        "source": "QS. An-Najm: 32"
+        "text": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا يَسْخَرْ قَوْمٌ مِّن قَوْمٍ عَسَىٰٓ أَن يَكُونُوا۟ خَيْرًا مِّنْهُمْ وَلَا نِسَآءٌ مِّن نِّسَآءٍ عَسَىٰٓ أَن يَكُنَّ خَيْرًا مِّنْهُنَّ — Wahai orang-orang yang beriman, janganlah suatu kaum mengolok-olok kaum yang lain, boleh jadi mereka (yang diolok-olok) lebih baik dari mereka (yang mengolok-olok). Dan jangan pula perempuan mengolok-olok perempuan lain, boleh jadi perempuan (yang diolok-olok) lebih baik dari perempuan (yang mengolok-olok).",
+        "source": "QS. Al-Hujurat: 11"
       },
       {
-        "text": "أَلَّا تَزِرُ وَازِرَةٌ وِزْرَ أُخْرَىٰ ۝ وَأَن لَّيْسَ لِلْإِنسَانِ إِلَّا مَا سَعَىٰ — Bahwa seseorang tidak akan memikul dosa orang lain, dan bahwa manusia hanya memperoleh apa yang telah diusahakannya.",
-        "source": "QS. An-Najm: 38–39"
+        "text": "Pada ayat ini dijelaskan bahwa bisa jadi orang yang diremehkan lebih mulia dan lebih dicintai di sisi Allah daripada orang yang meremehkannya.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Hujurat: 11"
+      },
+      {
+        "text": "الْكِبْرُ بَطَرُ الْحَقِّ وَغَمْطُ النَّاسِ — Sombong itu menolak kebenaran dan meremehkan manusia.",
+        "source": "HR. Muslim no. 91"
+      },
+      {
+        "text": "كُلُّ نَفْسٍۭ بِمَا كَسَبَتْ رَهِينَةٌ — Setiap jiwa tertahan (bertanggung jawab) atas apa yang telah dikerjakannya.",
+        "source": "QS. Al-Muddatsir: 38"
       }
     ],
     "slides": [
       {
         "kind": "cover",
-        "title": "Diam-diam merasa lebih baik dari dia?",
-        "body": "Salah orang lain kelihatan jelas. Salah sendiri sering tak terlihat."
+        "title": "Tetanggamu tanpa kerudung, bisa jadi lebih mulia darimu",
+        "body": "Ada ayat Al-Qur'an yang bilang begitu."
       },
       {
         "kind": "body",
-        "title": "Bisikan yang datang tanpa sadar",
-        "body": "Lihat orang lain berbuat salah. Hati spontan bilang, \"Kok gitu sih? Aku sih nggak.\" Bisikan ini sering datang tanpa sadar. Tapi jangan dibiarkan tumbuh."
+        "title": "Kejadiannya sering begini",
+        "body": "Pulang kajian, lihat tetangga keluar rumah tanpa kerudung. Atau teman kantor tetap main HP padahal azan sudah terdengar. Hati langsung menilai, tanpa diminta."
       },
       {
         "kind": "verse",
-        "title": "Allah yang paling tahu",
-        "body": "\"Jangan merasa dirimu suci. Allah yang paling tahu siapa yang bertakwa.\"",
-        "arabic": "فَلَا تُزَكُّوٓا۟ أَنفُسَكُمْ ۖ هُوَ أَعْلَمُ بِمَنِ ٱتَّقَىٰٓ",
-        "source": "QS. An-Najm: 32"
+        "title": "Bisa jadi, mereka lebih baik",
+        "body": "\"Wahai orang beriman, jangan suatu kaum mengolok-olok kaum lain, bisa jadi mereka lebih baik. Jangan pula perempuan kepada perempuan lain, bisa jadi mereka lebih baik.\"",
+        "arabic": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا يَسْخَرْ قَوْمٌ مِّن قَوْمٍ عَسَىٰٓ أَن يَكُونُوا۟ خَيْرًا مِّنْهُمْ وَلَا نِسَآءٌ مِّن نِّسَآءٍ عَسَىٰٓ أَن يَكُنَّ خَيْرًا مِّنْهُنَّ",
+        "source": "QS. Al-Hujurat: 11"
       },
       {
         "kind": "body",
-        "title": "Kamu lihat salahnya. Bisa jadi Allah melihat taubatnya.",
-        "body": "Kita cuma melihat luarnya. Kita tidak tahu tangisnya di sepertiga malam, atau sedekah yang ia sembunyikan. Tidak ada yang tahu amalan setiap manusia, kecuali Allah."
+        "title": "Diam-diam, ini bibit sombong",
+        "body": "Nabi ﷺ bersabda, sombong itu menolak kebenaran dan meremehkan manusia. Merasa lebih baik dari orang lain sering jadi pintu masuknya.",
+        "arabic": "الْكِبْرُ بَطَرُ الْحَقِّ وَغَمْطُ النَّاسِ",
+        "source": "HR. Muslim no. 91"
       },
       {
         "kind": "body",
-        "title": "Langkah kecil hari ini",
-        "body": "Saat bisikan itu datang, ucapkan astaghfirullah. Lalu ingatkan diri, \"Yang Allah tanya nanti adalah amalanku sendiri.\""
+        "title": "Yang diremehkan, bisa lebih mulia",
+        "body": "Orang yang kita remehkan, bisa jadi lebih mulia dan lebih dicintai di sisi Allah daripada kita.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Hujurat: 11"
+      },
+      {
+        "kind": "body",
+        "title": "Kita lihat lima menit hidupnya. Allah melihat seluruhnya.",
+        "body": "Bisa jadi tetangga itu merawat ibunya yang sakit tiap malam. Kerudung tetap perintah Allah. Yang dilarang itu meremehkan orangnya. Kita tidak pernah tahu. Hanya Allah yang tahu amal setiap orang."
+      },
+      {
+        "kind": "body",
+        "title": "Yang bisa kita lakukan hari ini",
+        "body": "Saat hati mulai menilai, bisikkan doa dengan bahasamu sendiri: \"Ya Allah, baikkan dia, dan baikkan aku juga.\" Lalu tanya diri sendiri: shalatku, lisanku, hatiku sudah benar?"
+      },
+      {
+        "kind": "body",
+        "title": "Nanti, setiap orang menanggung amalnya sendiri",
+        "body": "Setiap jiwa tertahan oleh apa yang ia kerjakan sendiri.",
+        "source": "QS. Al-Muddatsir: 38"
       },
       {
         "kind": "cta",
-        "title": "Sibuk memperbaiki diri. Biar Allah yang menilai.",
-        "body": "Yang kita dapat hanya dari usaha kita sendiri. Yuk, serahkan penilaian tentang hati manusia kepada Allah.",
-        "source": "QS. An-Najm: 38–39"
+        "title": "Serahkan isi hati manusia kepada Allah",
+        "body": "Yuk, kita fokus merapikan diri sendiri saja, dan biarkan Allah yang menilai."
       }
     ],
-    "caption": "Pernah diam-diam merasa lebih baik dari orang lain? Melihat seseorang berbuat salah, lalu hati spontan berkomentar, \"Kok gitu sih? Aku sih nggak.\" Wajar, hati kita memang gampang membandingkan. Tapi jangan dibiarkan tumbuh, karena pelan-pelan bisa membuat hati merasa paling benar.\n\nAllah mengingatkan dalam QS. An-Najm: 32, \"Jangan merasa dirimu suci. Allah yang paling tahu siapa yang bertakwa.\" Kita hanya melihat luarnya. Kita tidak tahu tangisnya di sepertiga malam, taubatnya yang diam-diam, atau sedekah yang ia sembunyikan. Bisa jadi dia jauh lebih mulia di sisi Allah.\n\nJadi, saat bisikan itu datang lagi, ucapkan istighfar. Lalu ingatkan diri, \"Yang Allah tanya nanti adalah amalanku sendiri.\"\n\nSeseorang tidak memikul dosa orang lain, dan manusia hanya memperoleh apa yang ia usahakan (QS. An-Najm: 38–39). Yuk, sibuk memperbaiki amalan sendiri, dan serahkan penilaian tentang hati manusia kepada Allah. Semoga Allah menjaga hati kita dari merasa lebih baik dari orang lain, dan menjadikan kita hamba yang rendah hati di hadapan Allah.",
+    "caption": "Tetangga keluar rumah tanpa kerudung. Teman kantor tetap santai main HP, padahal azan sudah terdengar. Hati langsung menilai, tanpa diminta. Kita juga sering begini, merasa lebih baik hanya dari sekilas yang kita lihat.\n\nAllah berfirman dalam QS. Al-Hujurat: 11, \"Janganlah suatu kaum mengolok-olok kaum yang lain, boleh jadi mereka lebih baik… dan jangan pula perempuan kepada perempuan lain, boleh jadi mereka lebih baik.\" Dalam Tafsir Ibnu Katsir dijelaskan, bisa jadi orang yang diremehkan justru lebih mulia dan lebih dicintai di sisi Allah. Nabi ﷺ juga mengingatkan, sombong itu menolak kebenaran dan meremehkan manusia (HR. Muslim no. 91).\n\nKerudung tetap perintah Allah. Yang dilarang itu meremehkan orangnya. Kita cuma melihat lima menit hidupnya. Allah melihat seluruhnya: tangisnya, sabarnya, sedekahnya yang tersembunyi. Dan nanti, setiap jiwa menanggung apa yang ia kerjakan sendiri (QS. Al-Muddatsir: 38).\n\nSaat hati mulai menilai, coba bisikkan dengan bahasamu sendiri, \"Ya Allah, baikkan dia, dan baikkan aku juga.\" Serahkan isi hati manusia kepada Allah, dan semoga Allah melembutkan hati kita agar selalu rendah hati di hadapan Allah.",
     "hashtags": [
       "renunganislam",
       "pengingatdiri",
-      "nasihatislam",
       "muhasabahdiri",
-      "rendahhati",
       "jangansukamenghakimi",
+      "rendahhati",
+      "alhujurat11",
+      "tafsiralquran",
+      "nasihatislam",
       "introspeksidiri",
-      "annajm32",
-      "ayatalquran",
-      "hijrah",
       "muslimah",
+      "hijrah",
+      "kajianislam",
       "selfreminder",
-      "islamitudamai",
-      "dakwahislam"
+      "bahayasombong"
     ],
-    "shortTitle": "Merasa Lebih Baik dari Orang Lain? Renungkan Ayat Ini | QS An-Najm 32",
+    "shortTitle": "Merasa Lebih Baik dari Orang Lain? Ayat Ini Menjawabnya | QS Al-Hujurat 11",
     "voice": "female"
   },
   "review": {
@@ -210,13 +278,13 @@
     "shariaScore": 9,
     "shareScore": 8,
     "notes": [
-      "Syariat aman: teks Arab dan makna QS. An-Najm: 32 serta 38–39 benar. Pemahamannya sesuai tafsir masyhur (larangan memuji diri/merasa suci). Tidak ada hadits, kisah karangan, visual makhluk, atau transliterasi ayat di narasi.",
-      "Hook kuat: kalimat pertama 7 kata, seluruh hook 13 kata, langsung menyebut perasaan dan memberi alasan untuk terus menonton.",
-      "Kalimat layak screenshot: 'Kamu lihat salahnya. Bisa jadi Allah melihat taubatnya.'",
-      "Opsional, beat 3 (verse): 'Allah bilang' terasa terlalu santai untuk firman. Usul: 'Allah mengingatkan, jangan merasa dirimu suci.'",
-      "Opsional, onScreen beat 5 (step): persingkat menjadi 'Istighfar. Ingat, yang ditanya amalanku sendiri.'",
-      "Opsional, beat 2 (feeling): tambahkan 'Siapa pun bisa merasakannya.' agar validasi terasa lebih menemani.",
-      "Opsional, beat 6 (cta): 'Karena yang kita dapat hanya dari usaha kita sendiri' bisa dipadatkan menjadi 'Yang kita bawa nanti cuma usaha kita sendiri.' (tetap setia pada QS. An-Najm: 39)."
+      "Syariat: QS. Al-Hujurat: 11 (Arab dan makna) sesuai, makna dari Tafsir Ibnu Katsir benar, HR. Muslim no. 91 dan QS. Al-Muddatsir: 38 benar. Kalimat 'Kerudung tetap perintah Allah. Yang dilarang itu meremehkan orangnya' sudah tepat dan menjaga hook supaya tidak terbaca meremehkan kewajiban berkerudung.",
+      "Daya sebar: hook berupa pernyataan mengejutkan (7 kata), bentuknya berbeda dari hook sebelumnya yang hampir semua pertanyaan. Kejadiannya khas ('pulang kajian', main HP saat azan). 'Kita lihat lima menit hidupnya. Allah melihat seluruhnya.' layak di-screenshot. Penutup lembut, tanpa minta simpan, kirim, like, atau follow.",
+      "Opsional, beat hook dan slide cover: 'Ada ayat yang bilang begitu' agak melebih-lebihkan karena ayatnya tidak menyebut kerudung, dan polanya mirip hook-hook lain ('Ada ayat…', 'Ada kisah…'). Usulan: 'Kok bisa? Al-Qur'an sendiri yang bilang bisa jadi.'",
+      "Opsional, beat step 1: tambahkan 'dengan bahasamu sendiri' di narasi seperti di slide, supaya penonton tidak mengira doa ini doa dari Nabi: 'Kalau hati mulai menilai, bisikkan doa dengan bahasamu sendiri.'",
+      "Opsional, beat step 2: isinya ayat, belum langkah yang bisa dilakukan. Tambahkan langkah dari slide 7 ke narasi: 'Lalu tanya diri sendiri. Shalatku sudah benar? Lisanku sudah terjaga?'",
+      "Opsional, teks layar beat hadits dan judul slide 4: hadits ini menyebut meremehkan orang sebagai bagian dari sombong itu sendiri, jadi kata 'bibit' terlalu lunak. Usulan: 'Meremehkan orang, itu bagian dari sombong.'",
+      "Catatan: surat Al-Hujurat (ayat 12) sudah dipakai sebagai dalil tambahan di naskah suudzon. Naskah ini masih aman karena memakai ayat 11 sebagai dalil inti dengan masalah yang lain, tapi jangan pakai surat Al-Hujurat lagi dalam waktu dekat."
     ]
   }
 }

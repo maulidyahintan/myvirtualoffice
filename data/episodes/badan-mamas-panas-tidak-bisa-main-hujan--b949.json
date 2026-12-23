@@ -1,8 +1,8 @@
 {
   "id": "badan-mamas-panas-tidak-bisa-main-hujan--b949",
   "created": "2026-12-18T06:14:07.730Z",
-  "modified": "2026-12-18T06:59:18.769Z",
-  "status": "needs_script_approval",
+  "modified": "2026-12-22T21:53:16.209Z",
+  "status": "needs_audio",
   "idea": {
     "title": "Badan Mamas Panas, Tidak Bisa Main Hujan! Ibu Usap Kepala dan Baca Doa Rasulullah ﷺ",
     "series": "kisah-sebelum-tidur",
@@ -93,9 +93,84 @@
       "time": "2026-12-18T06:59:18.769Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-22T21:52:05.116Z",
+      "by": "pemilik",
+      "message": "Adegan 2 diubah sebelum naskah disetujui"
+    },
+    {
+      "time": "2026-12-22T21:52:09.679Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-22T21:52:15.927Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-22T21:52:27.887Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-22T21:53:15.130Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-22T21:53:16.191Z",
+      "by": "sutradara",
+      "message": "Adegan 1 butuh aksi baru \"pressing-hands-on-window\" (Mamas berdiri di dalam rumah, menempelkan kedua telapak tangan di kaca jendela yang basah hujan, menatap keluar ke arah Ali dengan bahu turun.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-22T21:53:16.193Z",
+      "by": "sutradara",
+      "message": "Adegan 2 butuh aksi baru \"slipping-paper-under-door\" (Ali memegang payung, membungkuk di depan pintu rumah lalu menyelipkan benda kertas kecil terlipat ke celah bawah pintu, kemudian berdiri dan berlari kecil pulang.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-22T21:53:16.194Z",
+      "by": "sutradara",
+      "message": "Adegan 3 butuh aksi baru \"tugging-mothers-dress\" (Mamas menarik-narik pelan ujung abaya Ibu dengan satu tangan sambil badannya bergoyang merengek.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-22T21:53:16.196Z",
+      "by": "sutradara",
+      "message": "Adegan 4 butuh aksi baru \"checking-forehead\" (Ibu berjongkok setinggi Mamas lalu menempelkan punggung tangannya pelan-pelan ke dahi Mamas untuk merasakan panasnya.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-22T21:53:16.198Z",
+      "by": "sutradara",
+      "message": "Adegan 5 butuh aksi baru \"tiptoeing-dizzy\" (Mamas berjinjit pelan-pelan menuju pintu, lalu langkahnya goyah, memegang kepala karena pusing, dan perlahan terduduk di lantai.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-22T21:53:16.201Z",
+      "by": "sutradara",
+      "message": "Adegan 7 butuh aksi baru \"sleeping-on-cold-compress\" (Mochi menarik kain kompres basah dari dahi Mamas dengan mulut, meringkuk tidur di atasnya, lalu tersentak karena dingin, bulunya mengembang berdiri, dan ia bersin kecil 'hatchi' sambil kumisnya bergoyang.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-22T21:53:16.203Z",
+      "by": "sutradara",
+      "message": "Adegan 9 butuh aksi baru \"giving-medicine-spoon\" (Ibu duduk di tepi kasur, menuang sirup obat ke sendok kecil lalu menyodorkannya pelan ke depan mulut Mamas.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-22T21:53:16.204Z",
+      "by": "sutradara",
+      "message": "Adegan 11 butuh aksi baru \"stroking-child-head\" (Ibu duduk di tepi kasur dan mengusap kepala Mamas yang berbaring dengan tangan kanan, pelan dan berulang, penuh kasih sayang.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-22T21:53:16.204Z",
+      "by": "sutradara",
+      "message": "Adegan 16 butuh aksi baru \"holding-paper-boat\" (Mamas duduk di kasur memegang perahu kertas kecil bertuliskan 'Cepat sembuh, Mamas!' dengan kedua tangan, menatapnya sambil tersenyum, lalu meletakkannya pelan di dekat bantal.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-22T21:53:16.209Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
     }
   ],
-  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
   "script": {
     "title": "Badan Mamas Panas, Tidak Bisa Main Hujan! Ibu Usap Kepala dan Baca Doa Rasulullah ﷺ",
     "summary": "Ali mengajak Mamas main hujan, tapi Mamas sedang demam. Mamas kesal dan diam-diam mencoba keluar, tapi kepalanya pusing. Ibu memeluknya, lalu mengompres dahinya (dan Mochi malah tidur di atas kain kompres yang dingin, lalu bersin kecil). Mamas minum obat dengan Bismillah. Setelah itu Ibu mengusap kepalanya sambil membaca doa Rasulullah ﷺ untuk orang sakit, lalu menjelaskan bahwa sakit yang dihadapi dengan sabar menghapus kesalahan. Ibu juga memberi contoh sabar saat sakit: tidak marah-marah, mau minum obat, dan mau istirahat. Pertanyaan di awal terjawab di akhir: benda yang diselipkan Ali di bawah pintu ternyata perahu kertas bertuliskan \"Cepat sembuh, Mamas!\". Mamas berjanji membalasnya dan tidur dengan tenang. Sedih boleh, tapi kita bersabar, berdoa, dan ingat bahwa Allah yang menyembuhkan.",
@@ -109,7 +184,7 @@
       {
         "type": "story",
         "speaker": "narrator",
-        "narration": "Assalamu'alaikum, adik-adik! Mamas hanya diam di balik jendela. Kenapa Mamas tidak keluar, ya? Lalu Ali menyelipkan sesuatu di bawah pintu. Apa, ya, itu?",
+        "narration": "Mamas hanya diam di balik jendela. Kenapa Mamas tidak keluar, ya? Lalu Ali menyelipkan sesuatu di bawah pintu. Apa, ya, itu?",
         "visualDirection": "house-front: Ali berpayung membungkuk menyelipkan benda kecil terlipat di bawah pintu, lalu berlari pulang."
       },
       {
@@ -235,5 +310,654 @@
       "Penekanan 'kalau Mamas sabar, sakitnya jadi kebaikan' untuk anak 4 tahun yang belum mukallaf. Maknanya didukung hadits 'amrul mu'min kulluhu khair' (HR. Muslim no. 2999). Pastikan pemilik channel setuju dengan pembingkaian 'menghapus kesalahan' untuk anak kecil.",
       "Pastikan visual adegan obat tidak menampilkan merek obat atau dosis tertentu (menghindari kesan komersial atau saran medis)."
     ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "friend",
+      "narration": "Mamas! Ayo main hujan! Genangannya besar sekali!",
+      "background": "rainy-window",
+      "characters": [
+        "friend",
+        "mamas"
+      ],
+      "expression": "happy",
+      "screenText": "Ayo main hujan!",
+      "voiceTone": "riang dan bersemangat, berseru dari luar",
+      "requestedAction": {
+        "name": "pressing-hands-on-window",
+        "character": "mamas",
+        "description": "Mamas berdiri di dalam rumah, menempelkan kedua telapak tangan di kaca jendela yang basah hujan, menatap keluar ke arah Ali dengan bahu turun."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad",
+          "at": "Genangannya"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas hanya diam di balik jendela. Kenapa Mamas tidak keluar, ya? Lalu Ali menyelipkan sesuatu di bawah pintu. Apa, ya, itu?",
+      "background": "house-front",
+      "characters": [
+        "friend"
+      ],
+      "expression": "thinking",
+      "screenText": "Apa itu, ya?",
+      "voiceTone": "bercerita penasaran dan lembut",
+      "actions": [
+        {
+          "character": "friend",
+          "action": "approaching",
+          "at": "Lalu Ali menyelipkan"
+        }
+      ],
+      "requestedAction": {
+        "name": "slipping-paper-under-door",
+        "character": "friend",
+        "description": "Ali memegang payung, membungkuk di depan pintu rumah lalu menyelipkan benda kertas kecil terlipat ke celah bawah pintu, kemudian berdiri dan berlari kecil pulang."
+      }
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ibu, Mamas mau main sama Ali! Sebentar saja, ya? Boleh, ya? Mamas pakai jas hujan, deh. Nanti tidak basah!",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "voiceTone": "merengek manja",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "approaching"
+        },
+        {
+          "character": "mochi",
+          "action": "circling",
+          "at": "Boleh, ya?"
+        }
+      ],
+      "requestedAction": {
+        "name": "tugging-mothers-dress",
+        "character": "mamas",
+        "description": "Mamas menarik-narik pelan ujung abaya Ibu dengan satu tangan sambil badannya bergoyang merengek."
+      },
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "thinking"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Mas, coba Ibu pegang dahinya. Badanmu panas sekali. Mamas sedang demam. Kalau kehujanan, nanti sakitnya tambah parah.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Mamas demam",
+      "voiceTone": "lembut dan sedikit khawatir",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mochi",
+          "action": "circling"
+        }
+      ],
+      "requestedAction": {
+        "name": "checking-forehead",
+        "character": "mother",
+        "description": "Ibu berjongkok setinggi Mamas lalu menempelkan punggung tangannya pelan-pelan ke dahi Mamas untuk merasakan panasnya."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Badanmu panas"
+        },
+        {
+          "character": "mamas",
+          "expression": "sad",
+          "at": "Kalau kehujanan"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas cemberut. Diam-diam dia berjinjit ke pintu. Tapi baru beberapa langkah, kepalanya pusing. Mamas terduduk di lantai. Mochi datang mengendus-endus pipinya. \"Ibu... kepala Mamas pusing. Mamas sedih. Kenapa Mamas harus sakit? Mamas kan mau main!\"",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mochi",
+        "mother"
+      ],
+      "expression": "sad",
+      "voiceTone": "sedih dan pelan, lalu terisak",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "kepalanya pusing"
+        },
+        {
+          "character": "mamas",
+          "action": "hugging-knees",
+          "at": "Mamas terduduk"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Mochi datang"
+        },
+        {
+          "character": "mother",
+          "action": "approaching",
+          "at": "Kenapa Mamas harus sakit"
+        }
+      ],
+      "requestedAction": {
+        "name": "tiptoeing-dizzy",
+        "character": "mamas",
+        "description": "Mamas berjinjit pelan-pelan menuju pintu, lalu langkahnya goyah, memegang kepala karena pusing, dan perlahan terduduk di lantai."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "crying",
+          "at": "Mamas sedih"
+        },
+        {
+          "character": "mother",
+          "expression": "surprised",
+          "at": "Ibu... kepala"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Sini, Sayang. Sedih itu boleh. Menangis juga boleh. Tapi keluar diam-diam tidak boleh, ya. Lihat, badan Mamas belum kuat.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Sedih itu boleh",
+      "voiceTone": "lembut menenangkan",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "hugging"
+        },
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mochi",
+          "action": "circling",
+          "at": "Tapi keluar"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "crying"
+        },
+        {
+          "character": "mamas",
+          "expression": "sad",
+          "at": "Tapi keluar"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas mengangguk malu. \"Maaf, Ibu.\" Ibu menggendong Mamas ke kasur, lalu menaruh kain kompres di dahinya. Tiba-tiba Mochi melompat, menarik kain itu, lalu tidur di atasnya! Eh, kainnya dingin! Bulu Mochi berdiri, dan Mochi kabur ke bawah selimut. Mochi mengintip keluar, kumisnya bergoyang, lalu bersin kecil. Hatchi! Mamas tertawa kecil.",
+      "background": "bedroom-storm",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Hatchi!",
+      "voiceTone": "bercerita lucu dan hangat",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "lying-on-right-side"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Tiba-tiba Mochi melompat"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping",
+          "at": "lalu tidur di atasnya"
+        },
+        {
+          "character": "mochi",
+          "action": "startled",
+          "at": "Eh, kainnya dingin"
+        },
+        {
+          "character": "mochi",
+          "action": "hiding-behind-pillow",
+          "at": "Mochi kabur"
+        }
+      ],
+      "requestedAction": {
+        "name": "sleeping-on-cold-compress",
+        "character": "mochi",
+        "description": "Mochi menarik kain kompres basah dari dahi Mamas dengan mulut, meringkuk tidur di atasnya, lalu tersentak karena dingin, bulunya mengembang berdiri, dan ia bersin kecil 'hatchi' sambil kumisnya bergoyang."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mochi",
+          "expression": "surprised",
+          "at": "Eh, kainnya dingin"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Mamas tertawa"
+        },
+        {
+          "character": "mother",
+          "expression": "happy",
+          "at": "Hatchi"
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "speaker": "narrator",
+      "narration": "Adik-adik, kalau sedang sakit dan tidak boleh main, apa yang sebaiknya Mamas lakukan? Coba pikirkan dulu, ya...",
+      "background": "bedroom-storm",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "screenText": "Apa yang dilakukan?",
+      "voiceTone": "bertanya lembut, mengajak berpikir",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "lying-on-right-side"
+        },
+        {
+          "character": "mochi",
+          "action": "hiding-behind-pillow"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Mas, yang menyembuhkan itu Allah. Minum obat dan istirahat adalah usaha kita. Ini obatnya, memang sedikit pahit. Kita mulai dengan Bismillah, ya. Yuk, adik-adik, ikut Mamas:",
+      "background": "bedroom-storm",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "Allah yang menyembuhkan",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mother",
+          "action": "holding-shoulders",
+          "at": "Ini obatnya"
+        }
+      ],
+      "requestedAction": {
+        "name": "giving-medicine-spoon",
+        "character": "mother",
+        "description": "Ibu duduk di tepi kasur, menuang sirup obat ke sendok kecil lalu menyodorkannya pelan ke depan mulut Mamas."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "sedikit pahit"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Bismillah"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Bismillāh!",
+      "background": "bedroom-storm",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "بِسْمِ اللَّهِ",
+        "latin": "Bismillāh",
+        "meaning": "Dengan nama Allah"
+      },
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Nah, habis. Pintar! Lalu kita berdoa. Ibu usap kepala Mamas, ya, sambil membaca doa yang diajarkan Rasulullah ﷺ.",
+      "background": "bedroom-storm",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "happy",
+      "screenText": "Pintar!",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "lying-on-right-side",
+          "at": "Lalu kita berdoa"
+        },
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        }
+      ],
+      "requestedAction": {
+        "name": "stroking-child-head",
+        "character": "mother",
+        "description": "Ibu duduk di tepi kasur dan mengusap kepala Mamas yang berbaring dengan tangan kanan, pelan dan berulang, penuh kasih sayang."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "calm",
+          "at": "Ibu usap"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mother",
+      "narration": "Allāhumma rabban-nās, adzhibil ba's, isyfihi wa antasy-syāfī, lā syifā'a illā syifā'uk, syifā'an lā yughādiru saqamā.",
+      "background": "bedroom-storm",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "اللَّهُمَّ رَبَّ النَّاسِ، أَذْهِبِ الْبَاسَ، اشْفِهِ وَأَنْتَ الشَّافِي، لَا شِفَاءَ إِلَّا شِفَاؤُكَ، شِفَاءً لَا يُغَادِرُ سَقَمًا",
+        "latin": "Allāhumma rabban-nās, adzhibil ba's, isyfihi wa antasy-syāfī, lā syifā'a illā syifā'uk, syifā'an lā yughādiru saqamā.",
+        "meaning": "Ya Allah, Tuhan manusia, hilangkanlah penyakit ini. Sembuhkanlah dia, Engkaulah Yang Maha Menyembuhkan. Tidak ada kesembuhan selain kesembuhan dari-Mu, kesembuhan yang tidak menyisakan sakit. (HR. Bukhari no. 5743, Muslim no. 2191)"
+      },
+      "voiceTone": "khusyuk dan lembut",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "lying-on-right-side"
+        },
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya: Ya Allah, Tuhan manusia, hilangkanlah penyakit ini. Sembuhkanlah dia, Engkaulah Yang Maha Menyembuhkan. Tidak ada kesembuhan selain dari-Mu, kesembuhan yang tidak menyisakan sakit. Yuk, adik-adik, ikut ucapkan bersama Mamas: Aamiin!",
+      "background": "bedroom-storm",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Aamiin!",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        },
+        {
+          "character": "mother",
+          "action": "praying"
+        },
+        {
+          "character": "mochi",
+          "action": "hiding-behind-pillow",
+          "at": "Yuk, adik-adik"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Aamiin"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Aamiin... Ibu, sakit itu tidak enak. Badan panas, kepala pusing, tidak bisa main. Memangnya sakit ada gunanya?",
+      "background": "bedroom-storm",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "screenText": "Sakit ada gunanya?",
+      "voiceTone": "lesu lalu penasaran",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Memangnya sakit"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Badan panas"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad",
+          "at": "sakit itu tidak enak"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Memangnya"
+        },
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Ada, Mas. Rasulullah bersabda, artinya: 'Tidaklah seorang muslim tertimpa lelah, sakit, atau sedih, bahkan tertusuk duri, kecuali Allah menghapus sebagian kesalahannya.' (HR. Bukhari dan Muslim). Jadi kalau Mamas sabar, sakitnya jadi kebaikan. Sabar itu tidak marah-marah. Mau minum obat, mau istirahat, dan tetap berdoa. Kalau bosan, Mamas boleh dengar cerita atau main pelan-pelan di kasur.",
+      "background": "bedroom-storm",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Sabar saat sakit",
+      "voiceTone": "lembut dan menenangkan",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mother",
+          "action": "holding-shoulders",
+          "at": "Jadi kalau Mamas sabar"
+        },
+        {
+          "character": "mamas",
+          "action": "lying-on-right-side",
+          "at": "mau istirahat"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping",
+          "at": "Kalau bosan"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Allah menghapus"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "sakitnya jadi kebaikan"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Lalu Ibu mengambil benda dari bawah pintu tadi. Ternyata perahu kertas dari Ali! Ada tulisannya: 'Cepat sembuh, Mamas! Nanti kita main bersama.' Mamas tersenyum lebar. \"Ibu, nanti kalau sudah sembuh, Mamas mau buat perahu juga untuk Ali. Supaya Ali senang!\" Ibu mengangguk. \"Masya Allah, itu baik sekali, Mas.\" Mamas berbisik, \"Mamas sabar istirahat dulu. Nanti kita main perahu, Ali!\" Adik-adik, kalau sakit, sedih itu boleh. Tapi kita sabar dan berdoa, karena Allah yang menyembuhkan. Selamat tidur, adik-adik!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Sabar dan berdoa",
+      "voiceTone": "hangat, lalu berbisik pelan menjelang tidur",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "approaching"
+        },
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Ibu mengangguk"
+        },
+        {
+          "character": "mamas",
+          "action": "falling-asleep",
+          "at": "Mamas berbisik"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "requestedAction": {
+        "name": "holding-paper-boat",
+        "character": "mamas",
+        "description": "Mamas duduk di kasur memegang perahu kertas kecil bertuliskan 'Cepat sembuh, Mamas!' dengan kedua tangan, menatapnya sambil tersenyum, lalu meletakkannya pelan di dekat bantal."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking"
+        },
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Ternyata perahu kertas"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Mamas tersenyum lebar"
+        },
+        {
+          "character": "mamas",
+          "expression": "calm",
+          "at": "Mamas berbisik"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Doa untuk Orang Sakit | Mamas Demam dan Belajar Sabar bersama Ibu",
+    "description": "Doa untuk orang sakit dari Rasulullah ﷺ dalam cerita islami anak sebelum tidur: Mamas sedang demam dan belajar sabar bersama Ibu.\n\nHujan turun deras. Ali mengajak Mamas main hujan, tapi badan Mamas panas. Mamas kesal dan diam-diam mau keluar, lalu kepalanya pusing. Ibu memeluknya, mengompres dahinya, dan mengajaknya minum obat dengan Bismillah. Mochi ikut membuat Mamas tertawa. Lalu Ibu mengusap kepala Mamas sambil membaca doa untuk orang sakit. Apa sebenarnya benda yang Ali selipkan di bawah pintu?\n\nPelajaran hari ini:\n• Yang menyembuhkan adalah Allah. Minum obat dan istirahat adalah usaha kita.\n• Sedih saat sakit itu boleh, tapi kita tetap sabar: tidak marah-marah, mau minum obat, dan mau istirahat.\n• Sakit yang dihadapi dengan sabar menghapus sebagian kesalahan.\n\nDalil:\n• Doa \"Allāhumma rabban-nās, adzhibil ba's…\" (HR. Bukhari no. 5743, Muslim no. 2191)\n• Hadits tentang sakit yang menghapus kesalahan (HR. Bukhari no. 5641, Muslim no. 2573)\n\nAyah dan Bunda, yuk temani si kecil menonton dan hafalkan doa ini bersama. Bacakan doa ini saat ada anggota keluarga yang sakit. Tonton juga cerita lainnya di seri Kisah Sebelum Tidur.\n\n#CeritaIslamiAnak #DoaHarian #KisahSebelumTidur",
+    "tags": [
+      "doa untuk orang sakit",
+      "doa orang sakit untuk anak",
+      "cerita islami anak",
+      "kisah sebelum tidur",
+      "cerita sebelum tidur anak muslim",
+      "sabar saat sakit",
+      "doa harian anak",
+      "allahumma rabban nas adzhibil ba's",
+      "belajar sabar untuk anak",
+      "cerita anak demam",
+      "adab minum obat bismillah",
+      "kartun islami anak",
+      "Mamas dan Ibu",
+      "akhlak anak muslim"
+    ],
+    "thumbnailText": "Sakit? Sabar & Berdoa"
   }
 }

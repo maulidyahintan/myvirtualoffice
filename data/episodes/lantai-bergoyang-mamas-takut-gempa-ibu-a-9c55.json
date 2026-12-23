@@ -1,7 +1,7 @@
 {
   "id": "lantai-bergoyang-mamas-takut-gempa-ibu-a-9c55",
   "created": "2026-11-29T05:41:30.714Z",
-  "modified": "2026-12-19T06:35:15.435Z",
+  "modified": "2026-12-22T21:27:19.876Z",
   "status": "scheduled",
   "idea": {
     "title": "Lantai Bergoyang! Mamas Takut Gempa, Ibu Ajak Merunduk dan Mengingat Allah",
@@ -1665,5 +1665,140 @@
       "name": "Obrolan Islami Anak",
       "id": "PLUgYsxxA9xw8"
     }
+  },
+  "retention": {
+    "measuredAt": "2026-12-22T21:27:17.677Z",
+    "videoId": "x5VQnFuLWdk",
+    "videoSeconds": 347,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 5,
+        "end": 21.5,
+        "audienceStart": 0.9316752161383285,
+        "audienceEnd": 0.476521037463977,
+        "leftShare": 0.48853309693146696
+      },
+      {
+        "scene": 2,
+        "start": 21.5,
+        "end": 38.66666666666667,
+        "audienceStart": 0.476521037463977,
+        "audienceEnd": 0.3134226705091258,
+        "leftShare": 0.3422689747820016
+      },
+      {
+        "scene": 3,
+        "start": 38.666666666666664,
+        "end": 47.3,
+        "audienceStart": 0.31342267050912587,
+        "audienceEnd": 0.2878,
+        "leftShare": 0.08175117156491662
+      },
+      {
+        "scene": 4,
+        "start": 47.3,
+        "end": 74.03333333333333,
+        "audienceStart": 0.2878,
+        "audienceEnd": 0.19898616714697406,
+        "leftShare": 0.30859566661927007
+      },
+      {
+        "scene": 5,
+        "start": 74.03333333333333,
+        "end": 103.13333333333333,
+        "audienceStart": 0.19898616714697406,
+        "audienceEnd": 0.14991729106628243,
+        "leftShare": 0.24659440796429155
+      },
+      {
+        "scene": 6,
+        "start": 103.13333333333334,
+        "end": 122.06666666666668,
+        "audienceStart": 0.14991729106628232,
+        "audienceEnd": 0.1354204610951008,
+        "leftShare": 0.09669885220092511
+      },
+      {
+        "scene": 7,
+        "start": 122.06666666666666,
+        "end": 136.29999999999998,
+        "audienceStart": 0.13542046109510086,
+        "audienceEnd": 0.12431268011527373,
+        "leftShare": 0.08202439195674094
+      },
+      {
+        "scene": 8,
+        "start": 136.3,
+        "end": 168.46666666666667,
+        "audienceStart": 0.12431268011527377,
+        "audienceEnd": 0.11834380403458214,
+        "leftShare": 0.048015022081068115
+      },
+      {
+        "scene": 9,
+        "start": 168.46666666666667,
+        "end": 184.83333333333334,
+        "audienceStart": 0.11834380403458214,
+        "audienceEnd": 0.1223,
+        "leftShare": 0
+      },
+      {
+        "scene": 10,
+        "start": 184.83333333333334,
+        "end": 210.60000000000002,
+        "audienceStart": 0.1223,
+        "audienceEnd": 0.10292017291066274,
+        "leftShare": 0.15846138257839137
+      },
+      {
+        "scene": 11,
+        "start": 210.6,
+        "end": 225.5,
+        "audienceStart": 0.10292017291066281,
+        "audienceEnd": 0.1007,
+        "leftShare": 0.021571795381552406
+      },
+      {
+        "scene": 12,
+        "start": 225.5,
+        "end": 240.7,
+        "audienceStart": 0.1007,
+        "audienceEnd": 0.1007,
+        "leftShare": 0
+      },
+      {
+        "scene": 13,
+        "start": 240.7,
+        "end": 260.8,
+        "audienceStart": 0.1007,
+        "audienceEnd": 0.0863,
+        "leftShare": 0.1429990069513406
+      },
+      {
+        "scene": 14,
+        "start": 260.8,
+        "end": 295.6,
+        "audienceStart": 0.0863,
+        "audienceEnd": 0.0647,
+        "leftShare": 0.2502896871378911
+      },
+      {
+        "scene": 15,
+        "start": 295.6,
+        "end": 301.2666666666667,
+        "audienceStart": 0.0647,
+        "audienceEnd": 0.0647,
+        "leftShare": 0
+      },
+      {
+        "scene": 16,
+        "start": 301.26666666666665,
+        "end": 337.96666666666664,
+        "audienceStart": 0.0647,
+        "audienceEnd": 0.05188703170028822,
+        "leftShare": 0.19803660432321135
+      }
+    ]
   }
 }

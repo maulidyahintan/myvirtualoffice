@@ -338,6 +338,11 @@ oleh template animasi Remotion milik channel.
   punggung Mochi pelan-pelan dengan satu tangan berulang kali, Mochi memejam keenakan; pecinya bertitik-titik basah
   terkena percikan bersin Mochi; Mochi IKUT TERGAMBAR, jadi JANGAN tambahkan "mochi" di characters, expression
   "happy"). Cocok di yard, garden atau living-room sesudah Mochi bersin, untuk cerita sayang binatang dan tidak marah.
+- Mamas saja: `removing-sock-from-cat` (berjongkok di depan Mochi yang kepalanya tertutup kaus kaki biru, lalu dengan
+  kedua tangan menarik kaus kaki itu ke atas pelan-pelan dan lembut sampai lepas; Mochi menggeleng sebentar lalu
+  mengusapkan badannya ke kaki Mamas dengan senang; Mochi dan kaus kakinya IKUT TERGAMBAR, jadi JANGAN tambahkan
+  "mochi" di characters, expression "calm" atau "happy"). Cocok di living-room atau bedroom-night saat Mochi bermain kaus
+  kaki sampai kepalanya tersangkut, untuk cerita menolong binatang dengan lembut dan sabar.
 - Mamas saja: `waving-shovel-at-waves` (berdiri tegak gagah menghadap laut dengan satu kepalan di pinggang,
   mengacungkan sekop plastik kecil ke arah ombak lalu mengayun-ayunkannya seperti mengusir, tapi lututnya sedikit
   gemetar; sekopnya IKUT TERGAMBAR, expression "surprised" atau "thinking"). Cocok di ocean saat Mamas berlagak berani

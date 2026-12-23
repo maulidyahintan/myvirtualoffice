@@ -1,7 +1,7 @@
 {
   "id": "pergi-jauh-hanya-dalam-satu-malam-mamas--2f98",
   "created": "2026-12-17T00:26:08.540Z",
-  "modified": "2026-12-22T09:28:14.582Z",
+  "modified": "2026-12-22T21:48:27.320Z",
   "status": "needs_audio",
   "idea": {
     "title": "Pergi Jauh Hanya dalam Satu Malam? Mamas Penasaran Kisah Isra Mi'raj",
@@ -149,6 +149,36 @@
       "time": "2026-12-22T09:28:14.582Z",
       "by": "pengisi-suara",
       "message": "9 adegan diisi suara AI · berhenti: Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±22 jam 32 menit lagi) · rekam sendiri adegan 10, 11, 12, 13, 14, 15, 16"
+    },
+    {
+      "time": "2026-12-22T21:44:46.762Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"jumping-on-bed\" sudah tersedia untuk adegan 3; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-22T21:48:14.025Z",
+      "by": "pemilik",
+      "message": "Minta adegan 3 memakai aksi baru \"jumping-on-bed\""
+    },
+    {
+      "time": "2026-12-22T21:48:19.324Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 3: Pakai aksi baru \"jumping-on-bed\" di adegan ini: Mamas berdiri di atas kasur, mer"
+    },
+    {
+      "time": "2026-12-22T21:48:26.585Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-22T21:48:27.312Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 3"
+    },
+    {
+      "time": "2026-12-22T21:48:27.320Z",
+      "by": "video-creator",
+      "message": "Adegan 3 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
     }
   ],
   "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
@@ -369,8 +399,8 @@
       "actions": [
         {
           "character": "mamas",
-          "action": "pointing-at-sky",
-          "at": "sampai ke bintang"
+          "action": "jumping-on-bed",
+          "at": "Mamas lompat yang tinggi"
         },
         {
           "character": "mochi",
@@ -378,11 +408,6 @@
           "at": "Satu, dua, tiga"
         }
       ],
-      "requestedAction": {
-        "name": "jumping-on-bed",
-        "character": "mamas",
-        "description": "Mamas berdiri di atas kasur, merentangkan kedua tangan ke arah jendela berbintang, menekuk lutut sambil berhitung, lalu melompat kecil ke atas dan mendarat lembut di kasur yang memantul pelan."
-      },
       "moods": [
         {
           "character": "mother",

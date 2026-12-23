@@ -2,7 +2,7 @@
   "id": "journey-tentang-negara-dan-pemerintah-dzolim-96mj",
   "status": "needs_script_approval",
   "created": "2026-12-18T13:09:34.795Z",
-  "updated": "2026-12-18T13:59:08.087Z",
+  "updated": "2026-12-22T17:52:40.804Z",
   "idea": {
     "theme": "tentang negara, dan pemerintah dzolim",
     "feeling": "misal masalahnya orang orang indonesia dan pemerintahannya yg dzolim ini",
@@ -60,123 +60,167 @@
       "time": "2026-12-18T13:59:08.087Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-22T13:01:01.807Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-22T13:02:18.631Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-22T13:03:47.685Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-2"
+    },
+    {
+      "time": "2026-12-22T13:05:19.531Z",
+      "by": "orchestrator",
+      "message": "Batas revisi otomatis tercapai — periksa catatan reviewer"
+    },
+    {
+      "time": "2026-12-22T13:38:44.608Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-22T13:40:03.490Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
     }
   ],
   "note": "Naskah siap diperiksa",
   "script": {
-    "title": "Lelah Melihat Ketidakadilan di Negeri Sendiri (QS. Al-Balad: 5) – revisi",
+    "title": "Koruptor Dihukum Ringan, Kita Langsung Memaki? (QS. Al-Balad: 5–7, 17)",
     "beats": [
       {
         "kind": "hook",
-        "narration": "Capek lihat yang zalim seolah tak tersentuh? Ada satu ayat untukmu.",
-        "onScreen": "Capek lihat yang zalim seolah tak tersentuh?"
+        "narration": "Koruptor dihukum ringan, jempolmu langsung memaki? Ada ayat yang bertanya pada mereka.",
+        "onScreen": "Korupsi miliaran, hukumannya ringan. Kita langsung memaki?"
       },
       {
         "kind": "feeling",
-        "narration": "Lihat berita saja, dada sudah sesak. Rasanya, yang lemah selalu kalah. Kalau kamu sedih dan marah, itu manusiawi. Itu tanda hatimu masih peduli.",
-        "onScreen": "Sedih melihat ketidakadilan, tanda hatimu masih peduli"
+        "narration": "Harga naik, gaji segitu-gitu saja. Lalu muncul berita, yang korupsi miliaran dihukum ringan. Jempol langsung panas. Tapi habis memaki, hati malah makin sesak.",
+        "onScreen": "Habis memaki di kolom komentar, hati malah makin sesak"
       },
       {
         "kind": "verse",
-        "narration": "Allah bertanya, apakah manusia mengira, tidak ada seorang pun yang berkuasa atasnya? Ayat ini tentang manusia yang merasa kuat, dan aman dari siapa pun. Padahal sekuat apa pun dia merasa, Allah jauh lebih berkuasa atasnya.",
-        "onScreen": "Sekuat apa pun seseorang merasa, Allah jauh lebih berkuasa atasnya",
-        "arabic": "أَيَحْسَبُ أَن لَّن يَقْدِرَ عَلَيْهِ أَحَدٌ",
-        "source": "QS. Al-Balad: 5; Tafsir Ibnu Katsir"
+        "narration": "Allah bertanya, apakah manusia mengira, tidak ada yang berkuasa atasnya? Apakah manusia mengira, tidak ada yang melihatnya?",
+        "onScreen": "Apakah manusia mengira tidak ada yang melihatnya?",
+        "arabic": "أَيَحْسَبُ أَن لَّن يَقْدِرَ عَلَيْهِ أَحَدٌ ۝ يَقُولُ أَهْلَكْتُ مَالًا لُّبَدًا ۝ أَيَحْسَبُ أَن لَّمْ يَرَهُ أَحَدٌ",
+        "source": "QS. Al-Balad: 5–7"
+      },
+      {
+        "kind": "story",
+        "narration": "Ayat ini tentang orang yang merasa kuat karena hartanya. Padahal Allah melihatnya, dan berkuasa penuh atasnya.",
+        "onScreen": "Allah melihat semuanya, dan Allah berkuasa penuh.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Balad: 5–7"
+      },
+      {
+        "kind": "story",
+        "narration": "Hari ini, kita melihatnya pada pejabat yang merasa kebal. Lolos dari hukuman dunia, tapi tidak lolos dari pandangan Allah.",
+        "onScreen": "Lolos dari hukuman dunia, tapi tidak lolos dari pandangan Allah."
       },
       {
         "kind": "step",
-        "narration": "Kita tak bisa mengubah semuanya. Tapi saat keadilan terasa jauh, kita bisa jadi bagian kecil darinya. Di surat yang sama, Allah menunjukkan jalan yang mendaki, yaitu menolong yang lapar, anak yatim, dan orang miskin. Hari ini, bantu satu orang di dekatmu.",
-        "onScreen": "Saat keadilan terasa jauh, jadilah bagian kecil darinya. Bantu satu orang hari ini",
-        "source": "QS. Al-Balad: 11–16"
+        "narration": "Di surat yang sama, Allah memuji orang beriman. Mereka saling mengingatkan untuk sabar dan sayang. Saat mau mengetik makian, tahan dulu. Ajak teman untuk sabar. Allah juga melihat kita. Jadi jangan ikut zalim, walau kecil.",
+        "onScreen": "Tahan jempol. Ajak sabar. Jangan ikut zalim, walau kecil.",
+        "source": "QS. Al-Balad: 17"
       },
       {
         "kind": "cta",
-        "narration": "Mari serahkan negeri ini kepada Allah, Yang Maha Adil. Ya Allah, jadikan negeri kami aman, dan beri pemimpin kami hidayah dan keadilan.",
-        "onScreen": "Ya Allah, beri negeri kami aman dan pemimpin yang adil."
+        "narration": "Malam ini, ganti komentar marah dengan doa. Ya Allah, beri negeri kami pemimpin yang adil.",
+        "onScreen": "Ya Allah, beri negeri kami pemimpin yang adil."
       }
     ],
     "evidences": [
       {
-        "text": "Apakah manusia itu mengira bahwa tidak ada seorang pun yang berkuasa atasnya? (Menurut Tafsir Ibnu Katsir: tentang manusia yang tertipu oleh kekuatannya sendiri dan mengira tak ada yang mampu menguasainya.)",
-        "source": "QS. Al-Balad: 5; Tafsir Ibnu Katsir"
+        "text": "Apakah manusia itu mengira bahwa tidak ada seorang pun yang berkuasa atasnya? Dia mengatakan, \"Aku telah menghabiskan harta yang banyak.\" Apakah dia mengira bahwa tidak ada seorang pun yang melihatnya?",
+        "source": "QS. Al-Balad: 5–7"
       },
       {
-        "text": "Tetapi dia tidak menempuh jalan yang mendaki lagi sukar. Tahukah kamu apakah jalan yang mendaki lagi sukar itu? (Yaitu) melepaskan budak, atau memberi makan pada hari kelaparan, kepada anak yatim yang ada hubungan kerabat, atau orang miskin yang sangat fakir.",
-        "source": "QS. Al-Balad: 11–16"
+        "text": "Ayat ini tentang manusia yang tertipu oleh kekuatan dan hartanya, mengira tidak ada yang mampu menguasainya dan tidak ada yang melihatnya. Mujahid berkata: 'Apakah ia mengira Allah tidak melihatnya?' Padahal Allah melihatnya dan berkuasa penuh atasnya.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Balad: 5–7"
+      },
+      {
+        "text": "Kemudian dia termasuk orang-orang yang beriman dan saling berpesan untuk bersabar dan saling berpesan untuk berkasih sayang.",
+        "source": "QS. Al-Balad: 17"
       }
     ],
     "slides": [
       {
         "kind": "cover",
-        "title": "Capek lihat yang zalim seolah tak tersentuh?",
-        "body": "Ada satu ayat untukmu, di surat Al-Balad."
+        "title": "Koruptor dihukum ringan, kita langsung memaki?",
+        "body": "Ada ayat yang bertanya pada mereka."
       },
       {
         "kind": "body",
-        "title": "Perasaanmu wajar",
-        "body": "Lihat berita saja, dada sudah sesak. Rasanya yang lemah selalu kalah. Kalau kamu sedih dan marah, itu manusiawi. Itu tanda hatimu masih peduli."
+        "title": "Kejadiannya",
+        "body": "Harga naik, gaji segitu-gitu saja. Lalu muncul berita, yang korupsi miliaran dihukum ringan. Jempol langsung panas, kolom komentar penuh makian. Tapi habis memaki, hati malah makin sesak."
       },
       {
         "kind": "verse",
         "title": "Allah bertanya",
-        "body": "\"Apakah manusia itu mengira bahwa tidak ada seorang pun yang berkuasa atasnya?\"",
-        "arabic": "أَيَحْسَبُ أَن لَّن يَقْدِرَ عَلَيْهِ أَحَدٌ",
-        "source": "QS. Al-Balad: 5; Tafsir Ibnu Katsir"
+        "body": "\"Apakah manusia mengira tidak ada seorang pun yang berkuasa atasnya? ... Apakah manusia mengira tidak ada seorang pun yang melihatnya?\"",
+        "arabic": "أَيَحْسَبُ أَن لَّن يَقْدِرَ عَلَيْهِ أَحَدٌ ۝ يَقُولُ أَهْلَكْتُ مَالًا لُّبَدًا ۝ أَيَحْسَبُ أَن لَّمْ يَرَهُ أَحَدٌ",
+        "source": "QS. Al-Balad: 5–7"
       },
       {
         "kind": "body",
-        "title": "Allah lebih berkuasa",
-        "body": "Ayat ini tentang manusia yang merasa kuat dan aman dari siapa pun. Padahal sekuat apa pun seseorang merasa, Allah jauh lebih berkuasa atasnya.",
-        "source": "Tafsir Ibnu Katsir, QS. Al-Balad: 5"
+        "title": "Maknanya",
+        "body": "Ayat ini tentang orang yang merasa kuat karena hartanya. Ia mengira tidak ada yang bisa menguasainya, dan tidak ada yang melihatnya. Padahal Allah melihat semuanya, dan Allah berkuasa penuh atasnya.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Balad: 5–7"
       },
       {
         "kind": "body",
-        "title": "Jalan yang mendaki",
-        "body": "Kita tak bisa mengubah semuanya. Tapi saat keadilan terasa jauh, kita bisa jadi bagian kecil darinya. Di surat yang sama, Allah menunjukkan jalan yang mendaki: menolong yang lapar, anak yatim, dan orang miskin. Hari ini, bantu satu orang di dekatmu.",
-        "source": "QS. Al-Balad: 11–16"
+        "title": "Ingat ini",
+        "body": "Hari ini, kita sering melihatnya pada pejabat yang merasa kebal. Lolos dari hukuman dunia, tapi tidak lolos dari pandangan Allah."
       },
       {
         "kind": "body",
-        "title": "Doa untuk negeri kami",
-        "body": "\"Ya Allah, jadikan negeri kami aman, dan beri pemimpin kami hidayah dan keadilan.\""
+        "title": "Kita harus bagaimana?",
+        "body": "Di surat yang sama, Allah memuji orang beriman. Mereka saling mengingatkan untuk sabar dan untuk sayang. Saat mau mengetik makian, tahan dulu. Hapus komentarnya, lalu ajak teman untuk sabar. Allah juga melihat kita. Jadi jangan ikut zalim, walau kecil: ke bawahan, ke pembeli, ke tetangga.",
+        "source": "QS. Al-Balad: 17"
       },
       {
         "kind": "cta",
-        "body": "Mari kita serahkan negeri ini kepada Allah, Yang Maha Adil, sambil terus berdoa."
+        "body": "Malam ini, ganti komentar marah dengan doa. Ya Allah, beri negeri kami pemimpin yang adil."
       }
     ],
-    "caption": "Ada hari-hari ketika membaca berita saja sudah bikin dada sesak. Rasanya yang lemah selalu kalah. Kalau kamu sedih dan marah, itu manusiawi. Itu tanda hatimu masih peduli.\n\nDi surat Al-Balad, Allah bertanya, \"Apakah manusia itu mengira bahwa tidak ada seorang pun yang berkuasa atasnya?\" (QS. Al-Balad: 5). Ayat ini tentang manusia yang merasa kuat dan aman dari siapa pun (Tafsir Ibnu Katsir). Padahal sekuat apa pun seseorang merasa, Allah jauh lebih berkuasa atasnya.\n\nKita tak bisa mengubah semuanya. Tapi saat keadilan terasa jauh, kita bisa jadi bagian kecil darinya. Di surat yang sama, Allah menunjukkan jalan yang mendaki: menolong yang lapar, anak yatim, dan orang miskin (QS. Al-Balad: 11–16). Hari ini, bantu satu orang di dekatmu.\n\nMari kita serahkan negeri ini kepada Allah, Yang Maha Adil, sambil berdoa: Ya Allah, jadikan negeri kami aman, dan beri pemimpin kami hidayah dan keadilan.",
+    "caption": "Harga naik, gaji segitu-gitu saja. Lalu muncul berita, yang korupsi miliaran dihukum ringan. Jempol langsung panas, kolom komentar penuh makian. Tapi habis memaki, hati kita malah makin sesak.\n\nDi surat Al-Balad, Allah bertanya, \"Apakah manusia mengira tidak ada seorang pun yang berkuasa atasnya? ... Apakah manusia mengira tidak ada seorang pun yang melihatnya?\" (QS. Al-Balad: 5–7). Ayat ini tentang orang yang merasa kuat karena hartanya. Padahal Allah melihat semuanya, dan Allah berkuasa penuh atasnya (Tafsir Ibnu Katsir, QS. Al-Balad: 5–7). Hari ini, kita sering melihatnya pada pejabat yang merasa kebal. Lolos dari hukuman dunia, tapi tidak lolos dari pandangan Allah.\n\nDi surat yang sama, Allah memuji orang beriman. Mereka saling mengingatkan untuk sabar dan untuk sayang (QS. Al-Balad: 17). Jadi, saat mau mengetik makian, tahan dulu dan hapus komentarnya. Lalu ajak teman untuk sabar. Allah juga melihat kita, jadi jangan ikut zalim, walau kecil: ke bawahan, ke pembeli, ke tetangga.\n\nMalam ini, ganti satu komentar marah dengan satu doa. Mari serahkan negeri ini kepada Allah, Yang Maha Adil: Ya Allah, beri negeri kami pemimpin yang adil, dan jadikan negeri kami aman.",
     "hashtags": [
       "renunganislami",
       "suratalbalad",
       "doauntuknegeri",
+      "keadilan",
+      "pemimpinadil",
       "tafsiralquran",
-      "tawakal",
-      "sabar",
       "pengingatdiri",
       "muhasabah",
       "kajianislam",
-      "quotesislami",
-      "muslimahindonesia",
       "nasihatislami",
-      "sedekah",
+      "tawakal",
+      "quotesislami",
+      "muslimindonesia",
       "tasniejourney"
     ],
-    "shortTitle": "Capek Lihat yang Zalim Seolah Tak Tersentuh? Renungan Surat Al-Balad",
+    "shortTitle": "Koruptor Dihukum Ringan, Kita Langsung Memaki? Jawaban Surat Al-Balad",
     "voice": "female"
   },
   "review": {
     "decision": "approved",
-    "shariaScore": 8,
-    "shareScore": 8,
+    "shariaScore": 9,
+    "shareScore": 7,
     "notes": [
-      "Syariat OK: teks Arab QS. Al-Balad: 5 (أَيَحْسَبُ أَن لَّن يَقْدِرَ عَلَيْهِ أَحَدٌ) benar. Penjelasannya sesuai Tafsir Ibnu Katsir: manusia yang tertipu oleh kekuatannya sendiri. Ringkasan QS. Al-Balad: 11–16 (memberi makan saat lapar, anak yatim, orang miskin) setia pada ayatnya. Ada satu catatan: 'melepaskan budak' memang tidak disebut, tapi itu wajar untuk penonton masa kini dan tidak mengubah makna.",
-      "Isu politik berhasil diredam: tidak ada nama pemerintah, partai, atau tokoh. Doa penutup mendoakan hidayah dan keadilan bagi pemimpin, tidak mengutuk. Pertahankan nada ini. Jangan menambah visual demo, gedung DPR/istana, atau foto pejabat di b-roll. Cukup alam, langit, dan cahaya.",
-      "Beat verse: ayat ini tentang manusia secara umum, bukan khusus penguasa. Narasi sudah benar ('Ayat ini tentang manusia yang merasa kuat'). Jangan diubah menjadi 'ayat ini tentang pemimpin zalim', karena itu menafsirkan sendiri.",
-      "Slide 'Doa untuk negeri kami': doa ini susunan sendiri, bukan doa ma'tsur. Supaya tidak disangka kutipan ayat atau hadits, hapus tanda kutipnya atau beri label kecil 'Doa kita'. Jangan beri sumber dalil.",
-      "Durasi: narasi sekitar 132 kata. Dengan tempo pelan (±1,4 kata/detik), durasinya bisa sekitar 94 detik, melewati batas 90 detik. Saran pemangkasan: di beat step, hapus 'Kita tak bisa mengubah semuanya.' atau ringkas menjadi 'Di surat yang sama, Allah menunjukkan jalan yang mendaki: menolong yang lapar, yatim, dan miskin.' Di beat verse, 'dan aman dari siapa pun' bisa dihapus.",
-      "Opsional untuk memperkuat validasi: tambahkan satu kalimat pendek tanpa dalil baru, misalnya 'Orang-orang shalih dulu juga pernah sesak melihat kezaliman.' Ini memenuhi poin validasi 'orang shalih pun pernah merasakannya'.",
-      "Daya sebar baik. Hook 7 kata, menyebut perasaan penonton, dan memberi alasan untuk terus menonton ('Ada satu ayat untukmu'). Kalimat 'Sekuat apa pun seseorang merasa, Allah jauh lebih berkuasa atasnya' layak di-screenshot. CTA lembut, mengajak berserah dan berdoa, tanpa meminta share atau like. Suara male cocok untuk tema ini. Aturan 'Allah, bukan Dia' terpenuhi: kata 'dia' di beat verse merujuk ke manusia, bukan Allah."
+      "Syariat aman: teks Arab dan makna QS. Al-Balad 5–7 tepat. Ringkasan Tafsir Ibnu Katsir (termasuk ucapan Mujahid) setia. QS. Al-Balad 17 dipakai dengan tepat. Tanpa hadits, tanpa visual terlarang, tanpa huruf Arab di narasi.",
+      "Isu politik aman: tidak menyebut tokoh atau partai, arahnya dibalik ke diri sendiri, lalu ditutup doa untuk pemimpin yang adil. Beat 5 adalah renungan, bukan tafsir, dan tepat tanpa source.",
+      "Saran hook (beat hook dan slide cover): kalimat kedua mengulang pola '…? Ada ayat…' dari banyak postingan lama, dan seolah ayatnya khusus untuk koruptor. Usulan: 'Surat Al-Balad punya pertanyaan untuk mereka, dan untuk kita.'",
+      "Saran beat step: terlalu padat dengan enam kalimat. Hapus 'Ajak teman untuk sabar.' supaya fokus ke satu langkah: tahan jempol dan jangan ikut zalim.",
+      "Saran slide 'Ingat ini' dan caption: 'kita sering melihatnya pada pejabat yang merasa kebal' diubah jadi 'pada sebagian pejabat yang merasa kebal' agar tidak menyamaratakan.",
+      "Kekuatan: kejadiannya khas ('Harga naik, gaji segitu-gitu saja', 'habis memaki, hati malah makin sesak'). Ada kalimat layak di-screenshot ('Lolos dari hukuman dunia, tapi tidak lolos dari pandangan Allah'). Penutup berupa doa yang lembut tanpa minta share. Suara perempuan cocok."
     ]
   }
 }

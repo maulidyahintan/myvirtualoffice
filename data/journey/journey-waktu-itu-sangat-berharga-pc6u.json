@@ -2,7 +2,7 @@
   "id": "journey-waktu-itu-sangat-berharga-pc6u",
   "status": "needs_script_approval",
   "created": "2026-12-18T08:14:12.726Z",
-  "updated": "2026-12-19T01:06:50.844Z",
+  "updated": "2026-12-22T13:22:03.259Z",
   "idea": {
     "theme": "waktu itu sangat berharga",
     "feeling": "nikmat yang paling banyak tidak disadari dan buang bunag adalah nikmat waktu…",
@@ -55,139 +55,161 @@
       "time": "2026-12-19T01:06:50.844Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-22T13:19:16.549Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-22T13:20:47.944Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-22T13:22:03.259Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
     }
   ],
   "note": "Naskah siap diperiksa",
   "script": {
-    "title": "Nikmat Waktu Luang dan Sehat yang Sering Terlupa (QS. Al-'Asr: 1-3 & HR. Bukhari 6412)",
+    "title": "Niatnya 5 Menit, Tahu-tahu Jam 1 Malam: Umur yang Terasa Cuma Sehari (HR. Bukhari 6412 & QS. Al-Mu'minun: 112–114)",
     "beats": [
       {
         "kind": "hook",
-        "narration": "Merasa waktu cepat sekali berlalu, tapi hidup begitu-begitu saja? Ternyata ada yang diam-diam hilang.",
-        "onScreen": "Waktu cepat berlalu, tapi hidup begitu-begitu saja?"
+        "narration": "Niatnya cek notif sebentar. Tahu-tahu, jam satu malam. Ada ayat yang bikin kamu mikir ulang.",
+        "onScreen": "Niatnya 5 menit. Tahu-tahu jam 1 malam."
       },
       {
         "kind": "feeling",
-        "narration": "Tidak apa-apa, kita semua pernah begitu. Niatnya cuma sebentar, ternyata sudah tengah malam. Tanpa sadar, hari jadi bulan, bulan jadi tahun.",
-        "onScreen": "Niatnya sebentar, tahu-tahu sudah bertahun-tahun."
-      },
-      {
-        "kind": "verse",
-        "narration": "Allah bersumpah demi waktu. Sungguh, manusia benar-benar dalam kerugian, kecuali yang beriman, beramal shalih, dan saling menasihati dalam kebenaran, dan kesabaran.",
-        "onScreen": "Allah bersumpah demi waktu. Manusia sungguh merugi, kecuali…",
-        "arabic": "وَالْعَصْرِ ۝ إِنَّ الْإِنْسَانَ لَفِي خُسْرٍ ۝ إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ",
-        "source": "QS. Al-'Asr: 1-3"
-      },
-      {
-        "kind": "verse",
-        "narration": "Rasulullah juga mengingatkan, ada dua nikmat yang membuat banyak orang merugi, sehat, dan waktu luang.",
-        "onScreen": "Dua nikmat yang sering terlupa: sehat dan waktu luang.",
-        "arabic": "نِعْمَتَانِ مَغْبُونٌ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ: الصِّحَّةُ وَالْفَرَاغُ",
+        "narration": "Lalu satu video lagi, satu episode drama lagi. Nabi pernah bilang, ada dua nikmat yang sering terbuang. Sehat, dan waktu luang.",
+        "onScreen": "Sehat dan waktu luang: dua nikmat yang paling sering terbuang.",
         "source": "HR. Bukhari no. 6412"
       },
       {
-        "kind": "feeling",
-        "narration": "Coba hitung pelan-pelan. Dari dua puluh empat jam, berapa jam untuk dunia? Berapa jam untuk orang tersayang? Dan berapa jam, untuk bekal pulang kepada Allah?",
-        "onScreen": "Dari 24 jam, berapa jam untuk bekal pulang kepada Allah?"
+        "kind": "verse",
+        "narration": "Kelak, orang yang menyia-nyiakan hidupnya ditanya Allah. Berapa tahun kalian di bumi? Jawabnya, sehari, atau setengah hari. Allah berfirman, kalian memang hanya sebentar, seandainya kalian tahu.",
+        "onScreen": "\"Berapa tahun kalian di bumi?\" \"Sehari, atau setengah hari.\"",
+        "arabic": "قَالَ كَمْ لَبِثْتُمْ فِي الْأَرْضِ عَدَدَ سِنِينَ ۝ قَالُوا لَبِثْنَا يَوْمًا أَوْ بَعْضَ يَوْمٍ فَاسْأَلِ الْعَادِّينَ ۝ قَالَ إِنْ لَبِثْتُمْ إِلَّا قَلِيلًا ۖ لَوْ أَنَّكُمْ كُنْتُمْ تَعْلَمُونَ",
+        "source": "QS. Al-Mu'minun: 112–114"
+      },
+      {
+        "kind": "story",
+        "narration": "Hidup puluhan tahun, terasa cuma sehari. Kalau tahu sesingkat itu, kita pasti isi dengan taat. Begitu juga jam-jam kita di depan layar.",
+        "onScreen": "Yang kamu scroll bukan cuma layar, tapi umurmu sendiri.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Mu'minun: 112–114"
       },
       {
         "kind": "step",
-        "narration": "Mulai dari yang kecil. Hari ini, sebelum membuka ponsel, sisihkan lima menit. Baca satu halaman Al-Qur'an, atau berdzikir dengan tenang.",
-        "onScreen": "Sebelum buka ponsel, sisihkan 5 menit untuk Allah."
+        "narration": "Buka screen time-mu. Berapa jam untuk dunia, untuk orang tersayang, untuk bekal akhirat?",
+        "onScreen": "Berapa jam untuk dunia? Untuk keluarga? Untuk akhirat?"
+      },
+      {
+        "kind": "step",
+        "narration": "Pasang batas waktu di aplikasi. Saat habis, pakai lima belas menit untuk Allah. Dzikir, telepon orang tua, atau tidur awal supaya bangun Subuh.",
+        "onScreen": "Batas aplikasi habis? Pakai 15 menit itu untuk Allah."
       },
       {
         "kind": "cta",
-        "narration": "Mari kita jaga waktu yang tersisa, dan serahkan semuanya kepada Allah.",
-        "onScreen": "Jaga waktu yang tersisa, serahkan semuanya kepada Allah."
+        "narration": "Ya Allah, jangan biarkan umurku habis di layar.",
+        "onScreen": "Ya Allah, jangan biarkan umurku habis di layar."
       }
     ],
     "evidences": [
       {
-        "text": "وَالْعَصْرِ ۝ إِنَّ الْإِنْسَانَ لَفِي خُسْرٍ ۝ إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ — Demi masa. Sungguh, manusia berada dalam kerugian, kecuali orang-orang yang beriman dan mengerjakan kebajikan serta saling menasihati untuk kebenaran dan saling menasihati untuk kesabaran.",
-        "source": "QS. Al-'Asr: 1-3"
+        "text": "نِعْمَتَانِ مَغْبُونٌ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ: الصِّحَّةُ وَالْفَرَاغُ — Ada dua nikmat yang membuat banyak manusia tertipu (merugi) karenanya: kesehatan dan waktu luang.",
+        "source": "HR. Bukhari no. 6412, dari Ibnu Abbas radhiyallahu 'anhuma"
       },
       {
-        "text": "نِعْمَتَانِ مَغْبُونٌ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ: الصِّحَّةُ وَالْفَرَاغُ — Ada dua nikmat yang membuat banyak manusia merugi karenanya: kesehatan dan waktu luang.",
-        "source": "HR. Bukhari no. 6412, dari Ibnu Abbas radhiyallahu 'anhuma"
+        "text": "قَالَ كَمْ لَبِثْتُمْ فِي الْأَرْضِ عَدَدَ سِنِينَ ۝ قَالُوا لَبِثْنَا يَوْمًا أَوْ بَعْضَ يَوْمٍ فَاسْأَلِ الْعَادِّينَ ۝ قَالَ إِنْ لَبِثْتُمْ إِلَّا قَلِيلًا ۖ لَوْ أَنَّكُمْ كُنْتُمْ تَعْلَمُونَ — Allah berfirman, \"Berapa tahun lamanya kalian tinggal di bumi?\" Mereka menjawab, \"Kami tinggal (di bumi) sehari atau setengah hari, maka tanyakanlah kepada mereka yang menghitung.\" Allah berfirman, \"Kalian tidak tinggal (di bumi) melainkan sebentar saja, kalau kalian benar-benar mengetahui.\" (Tanya-jawab dengan orang-orang yang menyia-nyiakan hidupnya, lanjutan ayat 106–111.)",
+        "source": "QS. Al-Mu'minun: 112–114"
+      },
+      {
+        "text": "Ibnu Katsir menjelaskan: Allah mengingatkan betapa singkatnya waktu mereka di dunia dibandingkan dengan akhirat. Seandainya mereka tahu, tentu mereka akan mengisinya dengan ketaatan.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Mu'minun: 112–114"
       }
     ],
     "slides": [
       {
         "kind": "cover",
-        "title": "Waktu cepat berlalu, tapi hidup begitu-begitu saja?",
-        "body": "Mungkin ada yang diam-diam hilang."
+        "title": "Niatnya 5 menit. Tahu-tahu jam 1 malam.",
+        "body": "Ada ayat yang bikin kamu mikir ulang."
       },
       {
         "kind": "body",
-        "title": "Kita semua pernah begitu",
-        "body": "Niatnya cuma sebentar. Ternyata sudah tengah malam. Tanpa sadar, hari jadi bulan, bulan jadi tahun."
+        "title": "Satu video lagi…",
+        "body": "Cek notifikasi. Satu video lagi. Satu episode drama lagi. Tahu-tahu sudah jam satu malam. Besoknya terulang lagi. Hari jadi bulan, bulan jadi tahun."
       },
       {
         "kind": "verse",
-        "title": "Allah bersumpah demi waktu",
-        "body": "\"Demi masa. Sungguh, manusia berada dalam kerugian, kecuali orang-orang yang beriman, mengerjakan kebajikan, serta saling menasihati untuk kebenaran dan kesabaran.\"",
-        "arabic": "وَالْعَصْرِ ۝ إِنَّ الْإِنْسَانَ لَفِي خُسْرٍ ۝ إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ",
-        "source": "QS. Al-'Asr: 1-3"
-      },
-      {
-        "kind": "verse",
-        "title": "Dua nikmat yang sering terlupa",
+        "title": "Dua nikmat yang paling sering terbuang",
         "body": "\"Ada dua nikmat yang membuat banyak manusia merugi karenanya: kesehatan dan waktu luang.\"",
         "arabic": "نِعْمَتَانِ مَغْبُونٌ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ: الصِّحَّةُ وَالْفَرَاغُ",
         "source": "HR. Bukhari no. 6412"
       },
       {
-        "kind": "body",
-        "title": "Coba hitung pelan-pelan",
-        "body": "Dari 24 jam: berapa jam untuk dunia? Berapa jam untuk orang tersayang? Berapa jam untuk bersenang-senang?"
+        "kind": "verse",
+        "title": "Puluhan tahun, terasa sehari",
+        "body": "Kelak, orang yang menyia-nyiakan hidupnya ditanya Allah, \"Berapa tahun kalian tinggal di bumi?\" Mereka menjawab, \"Sehari atau setengah hari.\" Allah berfirman, \"Kalian hanya tinggal sebentar, kalau kalian tahu.\"",
+        "arabic": "قَالَ كَمْ لَبِثْتُمْ فِي الْأَرْضِ عَدَدَ سِنِينَ ۝ قَالُوا لَبِثْنَا يَوْمًا أَوْ بَعْضَ يَوْمٍ فَاسْأَلِ الْعَادِّينَ ۝ قَالَ إِنْ لَبِثْتُمْ إِلَّا قَلِيلًا ۖ لَوْ أَنَّكُمْ كُنْتُمْ تَعْلَمُونَ",
+        "source": "QS. Al-Mu'minun: 112–114"
       },
       {
         "kind": "body",
-        "title": "Lalu satu pertanyaan lagi",
-        "body": "Berapa jam untuk bekal pulang kepada Allah?"
+        "title": "Umurmu ikut ter-scroll",
+        "body": "Hidup puluhan tahun, terasa cuma sehari. Kalau tahu sesingkat itu, kita pasti mengisinya dengan taat. Yang kamu scroll bukan cuma layar, tapi umurmu sendiri.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Mu'minun: 112–114"
       },
       {
         "kind": "body",
-        "title": "Mulai dari yang kecil",
-        "body": "Hari ini, sebelum membuka ponsel, sisihkan 5 menit. Baca satu halaman Al-Qur'an, atau berdzikir dengan tenang."
+        "title": "Buka screen time-mu",
+        "body": "Dari 24 jam: berapa jam untuk dunia? Berapa jam untuk bersenang-senang? Berapa jam untuk orang tersayang? Berapa jam untuk bekal akhirat?"
+      },
+      {
+        "kind": "body",
+        "title": "Pasang batas, isi untuk Allah",
+        "body": "Pasang batas waktu di aplikasi. Saat batasnya habis, pakai 15 menit itu untuk Allah: dzikir, telepon orang tua, atau tidur lebih awal supaya bisa bangun Subuh."
       },
       {
         "kind": "cta",
         "title": "Selagi masih sehat dan lapang",
-        "body": "Mari kita jaga waktu yang tersisa, dan serahkan semuanya kepada Allah."
+        "body": "Ya Allah, jangan biarkan umurku habis di layar. Berkahilah sisa umur kami."
       }
     ],
-    "caption": "Niatnya cuma buka ponsel sebentar. Tahu-tahu sudah tengah malam. Kalau kamu pernah merasakannya, kamu tidak sendirian. Kita semua pernah.\n\nAllah bersumpah demi waktu: \"Demi masa. Sungguh, manusia berada dalam kerugian, kecuali orang-orang yang beriman, mengerjakan kebajikan, serta saling menasihati untuk kebenaran dan kesabaran.\" (QS. Al-'Asr: 1-3). Rasulullah ﷺ juga bersabda, \"Ada dua nikmat yang membuat banyak manusia merugi karenanya: kesehatan dan waktu luang.\" (HR. Bukhari no. 6412)\n\nCoba hitung pelan-pelan, tanpa menyalahkan diri. Dari 24 jam yang Allah titipkan, berapa jam untuk dunia, untuk orang tersayang, dan berapa jam untuk bekal pulang kepada Allah? Mulai dari lima menit saja hari ini.\n\nSemoga Allah memberkahi sisa waktu kita. Mari kita serahkan semuanya kepada Allah, dan memohon agar Allah menolong kita menjaga waktu.",
+    "caption": "Niatnya cuma cek notif sebentar. Lalu satu video lagi, satu episode drama lagi. Tahu-tahu sudah jam satu malam, dan besok terulang lagi. Hari jadi bulan, bulan jadi tahun.\n\nRasulullah ﷺ bersabda, \"Ada dua nikmat yang membuat banyak manusia merugi karenanya: kesehatan dan waktu luang.\" (HR. Bukhari no. 6412)\n\nKelak, orang-orang yang menyia-nyiakan hidupnya ditanya Allah, \"Berapa tahun kalian tinggal di bumi?\" Mereka menjawab, \"Sehari atau setengah hari.\" Allah berfirman, \"Kalian hanya tinggal sebentar, kalau kalian tahu.\" (QS. Al-Mu'minun: 112–114, lihat Tafsir Ibnu Katsir)\n\nMalam ini, coba buka screen time-mu tanpa menyalahkan diri. Dari 24 jam yang Allah titipkan, berapa untuk dunia, untuk orang tersayang, dan untuk bekal akhirat? Pasang batas di aplikasi, lalu berikan 15 menit itu untuk Allah. Yuk, berdoa bersama: Ya Allah, jangan biarkan umur kami habis di layar, dan berkahilah sisa umur kami.",
     "hashtags": [
       "renunganislam",
-      "nasihatislam",
       "pengingatdiri",
-      "hijrah",
-      "muslimah",
+      "screentime",
       "waktuluang",
+      "nikmatsehat",
       "manajemenwaktu",
-      "suratalashr",
-      "haditsshahih",
-      "haditsbukhari",
-      "nikmatallah",
       "bekalakhirat",
+      "haditsbukhari",
+      "suratalmuminun",
+      "nasihatislam",
       "selfreminder",
       "kajianislam",
-      "dakwahislam"
+      "muslimindonesia",
+      "hijrah",
+      "kecanduanhp"
     ],
-    "shortTitle": "Waktu Cepat Berlalu? Surat Al-'Asr & Dua Nikmat yang Sering Terlupa",
+    "shortTitle": "Niatnya 5 Menit, Tahu-tahu Jam 1 Malam? Nikmat Waktu Luang yang Terbuang",
     "voice": "female"
   },
   "review": {
     "decision": "approved",
     "shariaScore": 9,
-    "shareScore": 7,
+    "shareScore": 8,
     "notes": [
-      "Syariat aman: QS. Al-'Asr: 1-3 dan HR. Bukhari no. 6412 benar teks Arab dan maknanya, sumber lengkap, narasi tanpa huruf Arab dan tanpa membacakan sumber, tidak ada 'Dia', tidak ada visualisasi terlarang.",
-      "Saran beat hook: buat lebih konkret sesuai catatan pemilik (scrolling). Usulan narasi: 'Niatnya scroll sebentar, tahu-tahu sudah tengah malam? Ternyata ada yang diam-diam hilang.' (13 kata). onScreen: 'Niatnya scroll sebentar, tahu-tahu tengah malam?'",
-      "Saran beat feeling pertama: ganti 'Tidak apa-apa' (terkesan membenarkan waktu yang terbuang) dengan 'Wajar, kita semua pernah begitu. Niatnya buka ponsel sebentar, ternyata sudah tengah malam.'",
-      "Saran beat feeling kedua ('Coba hitung pelan-pelan'): tambahkan 'tanpa menyalahkan diri' seperti di caption, dan boleh masukkan 'berapa jam untuk bersenang-senang' agar selaras dengan slide dan ide pemilik. Pertahankan onScreen '24 jam… bekal pulang kepada Allah' karena layak di-screenshot.",
-      "Cek durasi: narasi sekitar 140 kata. Pastikan hasil TTS tetap di bawah 90 detik tanpa dipercepat. Bila lebih, persingkat terjemahan Al-'Asr di narasi (terjemahan lengkap tetap di slide)."
+      "Syariat: HR. Bukhari no. 6412 shahih, dan teks Arab serta maknanya sudah benar. Teks Arab QS. Al-Mu'minun: 112–114 dan terjemahannya juga sesuai. Penjelasan Ibnu Katsir (dunia itu singkat dibanding akhirat, dan seandainya mereka tahu, tentu mereka tidak memilih yang fana) dirangkum dengan setia. Narasi tidak berisi huruf Arab atau transliterasi, dan tidak ada visualisasi tokoh atau khilafiyah. Selalu menyebut 'Allah', tidak pernah 'Dia'.",
+      "Catatan konteks ayat (beat verse, tidak wajib diubah): dalam ayat 106–111, yang ditanya adalah penghuni neraka yang dulu mengejek orang beriman. Ungkapan 'orang yang menyia-nyiakan hidupnya' masih bisa diterima karena Ibnu Katsir juga menarik pelajaran umum. Tapi jangan dipersempit menjadi 'orang yang suka scroll' supaya tidak terkesan menakut-nakuti atau salah menerapkan ayat. Rumusan yang sekarang sudah aman.",
+      "Hook: kalimat pertama hanya 4 kata dan seluruh hook 15 kata. Adegannya sangat 'ini aku banget', dan teks layarnya tajam. Ada satu ketidaksesuaian kecil: hook menjanjikan 'Ada ayat', padahal beat berikutnya hadits. Saran: 'Ada ayat yang bikin kamu mikir ulang' → 'Al-Qur'an punya kabar soal jam-jam itu.' atau cukup 'Ternyata umur pun bisa terasa begitu.' Pola penutup 'Ada … untukmu/ayat' juga sudah sering dipakai di hook sebelumnya, jadi lebih baik diganti.",
+      "Kemiripan dengan naskah lain: latar 'larut malam' agak mirip hook 'Jam dua pagi, masih menghitung gaji…'. Bentuk dan masalahnya berbeda (pernyataan vs pertanyaan; scroll vs cemas soal rezeki), jadi masih bisa diterima.",
+      "Bahasa: semua kalimat di bawah ±12 kata dan mudah dipahami. 'Screen time' adalah nama fitur yang umum di HP, jadi boleh. 'Berkahilah' di slide CTA sedikit baku. Bisa diganti 'Ya Allah, berkahi sisa umur kami.'",
+      "Kalimat yang layak di-screenshot: 'Yang kamu scroll bukan cuma layar, tapi umurmu sendiri.' Ini kuat. Langkahnya konkret (cek screen time, pasang batas aplikasi, 15 menit untuk dzikir, telepon orang tua, atau tidur awal) dan sesuai catatan pemilik soal pembagian jam untuk dunia, keluarga, dan akhirat.",
+      "CTA berupa doa yang lembut dan nyambung dengan masalahnya, tanpa meminta simpan, share, atau like. Suara perempuan cocok. Carousel lengkap dari cover sampai ajakan."
     ]
   }
 }

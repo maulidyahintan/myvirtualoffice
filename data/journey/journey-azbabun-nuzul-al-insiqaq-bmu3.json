@@ -2,7 +2,7 @@
   "id": "journey-azbabun-nuzul-al-insiqaq-bmu3",
   "status": "needs_script_approval",
   "created": "2026-12-22T09:34:13.083Z",
-  "updated": "2026-12-22T12:18:56.213Z",
+  "updated": "2026-12-22T13:36:01.535Z",
   "idea": {
     "theme": "azbabun nuzul al insiqaq",
     "feeling": "azbabun nuzul al insiqaq",
@@ -65,157 +65,185 @@
       "time": "2026-12-22T12:18:56.213Z",
       "by": "orchestrator",
       "message": "Batas revisi otomatis tercapai — periksa catatan reviewer"
+    },
+    {
+      "time": "2026-12-22T12:28:47.327Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-22T12:29:40.678Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-22T12:30:41.148Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-2"
+    },
+    {
+      "time": "2026-12-22T12:31:58.560Z",
+      "by": "orchestrator",
+      "message": "Batas revisi otomatis tercapai — periksa catatan reviewer"
+    },
+    {
+      "time": "2026-12-22T13:34:21.164Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-22T13:34:53.985Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-22T13:36:01.535Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
     }
   ],
-  "note": "Batas revisi otomatis tercapai — periksa catatan reviewer",
+  "note": "Naskah siap diperiksa",
   "script": {
-    "title": "Al-Insyiqaq: Lelahmu Sedang Berjalan Menuju Allah (QS. 84: 6–9), revisi 2",
+    "title": "Al-Insyiqaq 9 & 13: Dua Jenis Gembira Bersama Keluarga",
     "beats": [
       {
         "kind": "hook",
-        "narration": "Capek berjuang, tapi rasanya tidak ada yang lihat? Dengar surat ini.",
-        "onScreen": "Capek berjuang, tapi tak ada yang melihat?"
+        "narration": "Nyesel, pulang jalan-jalan baru sadar Ashar kelewat? Ada ayat tentang dua keluarga gembira.",
+        "onScreen": "Pulang jalan-jalan, baru sadar Ashar lewat"
       },
       {
         "kind": "feeling",
-        "narration": "Bangun pagi, kerja, urus rumah, menahan sabar. Sampai malam, rasanya semua itu lewat begitu saja. Wajar kalau kamu lelah.",
-        "onScreen": "Sudah berusaha keras, tapi tidak ada yang menghargai"
+        "narration": "Minggu sore, di mall bareng pasangan dan anak. Makan, ketawa, foto-foto. Sampai rumah, azan Magrib sudah terdengar.",
+        "onScreen": "Makan, ketawa, foto-foto… tahu-tahu sudah Magrib"
       },
       {
         "kind": "story",
-        "narration": "Surat ini turun di Makkah. Di dalamnya, Allah memanggil setiap manusia.",
-        "onScreen": "Di surat ini, Allah memanggilmu langsung",
-        "source": "Tafsir Ibnu Katsir, QS. Al-Insyiqaq (Makkiyah)"
+        "narration": "Surat ini turun di Makkah, saat banyak orang tidak percaya hari kebangkitan. Allah gambarkan, nanti manusia terbagi dua.",
+        "onScreen": "Saat langit terbelah, manusia terbagi dua",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Insyiqaq (Makkiyah): 1–15"
       },
       {
         "kind": "verse",
-        "narration": "Wahai manusia, kamu sedang bersusah payah menuju Tuhanmu. Dan kamu pasti bertemu Allah.",
-        "onScreen": "Kamu sedang bersusah payah menuju Allah. Dan kamu pasti bertemu Allah.",
-        "arabic": "يَا أَيُّهَا الْإِنْسَانُ إِنَّكَ كَادِحٌ إِلَىٰ رَبِّكَ كَدْحًا فَمُلَاقِيهِ",
-        "source": "QS. Al-Insyiqaq: 6"
+        "narration": "Yang satu, catatan amalnya diterima dari kanan. Amalnya diperiksa dengan mudah, dia pulang ke keluarganya dengan gembira. Yang lain, catatan amalnya diterima dari belakang punggung. Padahal dulu, dia juga gembira bersama keluarganya.",
+        "onScreen": "Dua orang, sama-sama gembira bersama keluarga. Nasibnya berbeda.",
+        "arabic": "فَأَمَّا مَنْ أُوتِيَ كِتَابَهُ بِيَمِينِهِ ۝ فَسَوْفَ يُحَاسَبُ حِسَابًا يَسِيرًا ۝ وَيَنْقَلِبُ إِلَىٰ أَهْلِهِ مَسْرُورًا ۝ وَأَمَّا مَنْ أُوتِيَ كِتَابَهُ وَرَاءَ ظَهْرِهِ ۝ ... إِنَّهُ كَانَ فِي أَهْلِهِ مَسْرُورًا",
+        "source": "QS. Al-Insyiqaq: 7–10, 13"
       },
       {
         "kind": "story",
-        "narration": "Lelah yang kamu niatkan untuk Allah, tercatat. Ada yang menerima catatan amal dengan tangan kanan. Allah janjikan, hisab mereka mudah. Hisab itu perhitungan amal.",
-        "onScreen": "Lelah yang kamu niatkan untuk Allah, tidak hilang.",
-        "source": "Tafsir Ibnu Katsir, QS. Al-Insyiqaq: 6–8"
-      },
-      {
-        "kind": "story",
-        "narration": "Nabi ﷺ pernah bersabda, hisab yang mudah itu, amalnya hanya diperlihatkan. Lalu Allah berfirman, orang itu pulang ke keluarganya dengan gembira.",
-        "onScreen": "Hisab mudah: amal hanya diperlihatkan, lalu pulang dengan gembira",
-        "source": "HR. Bukhari no. 4939 & 103; HR. Muslim no. 2876; QS. Al-Insyiqaq: 9"
+        "narration": "Bedanya, orang kedua yakin tidak akan kembali kepada Allah. Kita beriman. Tapi kita bisa ikut lupa, kalau gembira membuat shalat terlewat. Ajak keluargamu gembira sampai surga, bukan cuma sampai sore.",
+        "onScreen": "Ajak keluargamu gembira sampai surga, bukan cuma sampai sore.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Insyiqaq: 9, 13–14"
       },
       {
         "kind": "step",
-        "narration": "Malam ini, baca ayat enam sampai sembilan. Lalu bisikkan, Ya Allah, lelahku hari ini untuk-Mu.",
-        "onScreen": "Malam ini: baca Al-Insyiqaq 6–9, lalu titipkan lelahmu."
+        "narration": "Akhir pekan ini, cek jadwal shalat sebelum berangkat. Saat azan, berhenti sebentar, shalat berjamaah dulu. Kalau terlanjur lewat, segera shalat begitu ingat.",
+        "onScreen": "Cek jadwal shalat sebelum jalan. Azan? Berhenti, shalat berjamaah.",
+        "source": "HR. Bukhari no. 597 dan Muslim no. 684"
       },
       {
         "kind": "cta",
-        "narration": "Mari kita serahkan semua lelah kepada Allah. Allah tidak pernah lupa.",
-        "onScreen": "Serahkan semua lelahmu kepada Allah"
+        "narration": "Yuk, minta kepada Allah, kumpulkan kita dan keluarga di surga.",
+        "onScreen": "Semoga Allah kumpulkan kita dan keluarga di surga"
       }
     ],
     "evidences": [
       {
-        "text": "يَا أَيُّهَا الْإِنْسَانُ إِنَّكَ كَادِحٌ إِلَىٰ رَبِّكَ كَدْحًا فَمُلَاقِيهِ — Wahai manusia, sungguh kamu telah bekerja keras menuju Tuhanmu, maka kamu akan menemui-Nya.",
-        "source": "QS. Al-Insyiqaq: 6"
-      },
-      {
-        "text": "فَأَمَّا مَنْ أُوتِيَ كِتَابَهُ بِيَمِينِهِ، فَسَوْفَ يُحَاسَبُ حِسَابًا يَسِيرًا، وَيَنْقَلِبُ إِلَىٰ أَهْلِهِ مَسْرُورًا — Adapun orang yang catatannya diberikan dari sebelah kanannya, maka dia akan dihisab dengan pemeriksaan yang mudah, dan dia akan kembali kepada keluarganya dengan gembira.",
+        "text": "فَأَمَّا مَنْ أُوتِيَ كِتَابَهُ بِيَمِينِهِ ۝ فَسَوْفَ يُحَاسَبُ حِسَابًا يَسِيرًا ۝ وَيَنْقَلِبُ إِلَىٰ أَهْلِهِ مَسْرُورًا — Adapun orang yang diberikan catatannya dari sebelah kanannya, maka dia akan dihisab dengan pemeriksaan yang mudah, dan dia akan kembali kepada keluarganya dengan gembira.",
         "source": "QS. Al-Insyiqaq: 7–9"
       },
       {
-        "text": "Nabi ﷺ bersabda: 'Siapa yang hisabnya diperiksa dengan teliti, dia akan diazab.' Aisyah bertanya: 'Bukankah Allah berfirman: maka dia akan dihisab dengan hisab yang mudah?' Nabi ﷺ menjawab: 'Itu hanyalah al-'ardh (amal hanya diperlihatkan).'",
-        "source": "HR. Bukhari no. 4939 (juga no. 103); HR. Muslim no. 2876"
+        "text": "وَأَمَّا مَنْ أُوتِيَ كِتَابَهُ وَرَاءَ ظَهْرِهِ ۝ فَسَوْفَ يَدْعُو ثُبُورًا ۝ وَيَصْلَىٰ سَعِيرًا ۝ إِنَّهُ كَانَ فِي أَهْلِهِ مَسْرُورًا ۝ إِنَّهُ ظَنَّ أَنْ لَنْ يَحُورَ — Adapun orang yang diberikan catatannya dari belakang punggungnya, dia akan berteriak celaka, dan dia akan masuk neraka yang menyala. Sungguh dia dahulu (di dunia) bergembira di tengah keluarganya. Sungguh dia yakin tidak akan kembali (kepada Allah).",
+        "source": "QS. Al-Insyiqaq: 10–14"
       },
       {
-        "text": "Surat Al-Insyiqaq adalah surat Makkiyah. Ayat 6 berlaku umum: setiap manusia berusaha dan beramal, baik atau buruk, dan pasti akan menemui balasannya di hadapan Allah.",
-        "source": "Tafsir Ibnu Katsir, QS. Al-Insyiqaq (Makkiyah)"
+        "text": "Surat Al-Insyiqaq adalah surat Makkiyah. Ayat 9: orang yang hisabnya mudah kembali kepada keluarganya di surga dengan gembira. Ayat 13–14: orang yang di dunia bergembira di tengah keluarganya tanpa memikirkan akibat dan tanpa takut pada apa yang ada di hadapannya, karena dia yakin tidak akan kembali kepada Allah setelah mati.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Insyiqaq: 9, 13–14"
+      },
+      {
+        "text": "مَنْ نَسِيَ صَلَاةً فَلْيُصَلِّ إِذَا ذَكَرَهَا، لَا كَفَّارَةَ لَهَا إِلَّا ذَلِكَ — Siapa yang lupa shalat, hendaklah ia shalat ketika ingat. Tidak ada tebusannya kecuali itu.",
+        "source": "HR. Bukhari no. 597 dan Muslim no. 684"
       }
     ],
     "slides": [
       {
         "kind": "cover",
-        "title": "Capek berjuang, tapi tak ada yang melihat?",
-        "body": "Ada ayat di surat Al-Insyiqaq yang terasa menyapa hati yang lelah."
+        "title": "Pulang jalan-jalan, baru sadar Ashar lewat",
+        "body": "\"Yah, Ashar-nya udah lewat…\" Surat Al-Insyiqaq membahas dua jenis gembira bersama keluarga. Nasib keduanya berbeda jauh."
       },
       {
         "kind": "body",
-        "title": "Kamu tidak sendiri",
-        "body": "Bangun pagi, kerja, urus rumah, menahan sabar. Sampai malam, rasanya semua itu lewat begitu saja. Lelah seperti itu manusiawi."
+        "title": "Kejadian yang sering terjadi",
+        "body": "Minggu sore, di mall bareng pasangan dan anak. Makan, ketawa, foto-foto. Sampai rumah, azan Magrib sudah terdengar. Baru sadar, Ashar terlewat."
       },
       {
         "kind": "body",
-        "title": "Tentang surat ini",
-        "body": "Surat ini turun di Makkah. Di dalamnya, Allah memanggil setiap manusia, termasuk kamu.",
+        "title": "Latar surat ini",
+        "body": "Surat Al-Insyiqaq turun di Makkah, saat banyak orang tidak percaya akan dibangkitkan. Allah menggambarkan langit terbelah, lalu manusia terbagi dua golongan.",
         "source": "Tafsir Ibnu Katsir, QS. Al-Insyiqaq (Makkiyah)"
       },
       {
         "kind": "verse",
-        "title": "Allah memanggilmu",
-        "body": "\"Wahai manusia, kamu sedang bersusah payah menuju Tuhanmu, dan kamu pasti akan bertemu dengan Allah.\"",
-        "arabic": "يَا أَيُّهَا الْإِنْسَانُ إِنَّكَ كَادِحٌ إِلَىٰ رَبِّكَ كَدْحًا فَمُلَاقِيهِ",
-        "source": "QS. Al-Insyiqaq: 6"
+        "title": "Dua jenis gembira",
+        "body": "Yang satu menerima catatan amal dari kanan, pemeriksaannya mudah, lalu \"kembali kepada keluarganya dengan gembira\". Yang lain menerima catatan amal dari belakang punggung, padahal \"dahulu (di dunia) bergembira di tengah keluarganya\".",
+        "arabic": "وَيَنْقَلِبُ إِلَىٰ أَهْلِهِ مَسْرُورًا ۝ ... إِنَّهُ كَانَ فِي أَهْلِهِ مَسْرُورًا",
+        "source": "QS. Al-Insyiqaq: 7–10, 13"
       },
       {
         "kind": "body",
-        "title": "Lelah yang diniatkan untuk Allah tidak hilang",
-        "body": "Semua lelah yang kamu niatkan untuk Allah, tercatat. Ada orang yang menerima catatan amalnya dengan tangan kanan. Allah janjikan, hisab mereka mudah. Hisab itu perhitungan amal.",
-        "source": "Tafsir Ibnu Katsir; QS. Al-Insyiqaq: 6–8"
+        "title": "Apa bedanya?",
+        "body": "Orang kedua gembira tanpa memikirkan akibat, karena yakin tidak akan kembali kepada Allah. Kita beriman. Tapi kita bisa ikut lupa seperti dia, kalau gembira membuat shalat terlewat.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Insyiqaq: 13–14"
       },
       {
         "kind": "body",
-        "title": "Hisab mudah: amal hanya diperlihatkan",
-        "body": "Nabi ﷺ pernah bersabda, hisab yang mudah itu, amalnya hanya diperlihatkan. Lalu Allah berfirman, orang itu pulang ke keluarganya dengan gembira.",
-        "source": "HR. Bukhari no. 4939 & 103; HR. Muslim no. 2876; QS. Al-Insyiqaq: 9"
+        "title": "Pegangan untuk kita",
+        "body": "Ajak keluargamu gembira sampai surga, bukan cuma sampai sore."
       },
       {
         "kind": "body",
-        "title": "Langkah kecil malam ini",
-        "body": "Baca QS. Al-Insyiqaq ayat 6–9 pelan-pelan. Belum hafal? Baca artinya juga boleh. Lalu bisikkan: \"Ya Allah, lelahku hari ini untuk-Mu.\""
+        "title": "Yang bisa kita lakukan akhir pekan ini",
+        "body": "Cek jadwal shalat sebelum berangkat. Pilih tempat yang ada mushalanya. Saat azan, berhenti sebentar, lalu ajak semuanya shalat berjamaah dulu. Kalau terlanjur terlewat, segera shalat begitu ingat.",
+        "source": "HR. Bukhari no. 597 dan Muslim no. 684"
       },
       {
         "kind": "cta",
-        "title": "Titipkan lelahmu",
-        "body": "Mari kita serahkan semua lelah kepada Allah. Allah tidak pernah lupa."
+        "title": "Kumpul lagi di surga",
+        "body": "Yuk, kita minta kepada Allah, agar bisa berkumpul lagi bersama keluarga di surga."
       }
     ],
-    "caption": "Ada hari-hari ketika kamu sudah berusaha sekuat tenaga, tapi rasanya tidak ada yang melihat. Semuanya seperti lewat begitu saja. Kalau kamu sedang di titik itu, ayat ini untukmu.\n\nSurat Al-Insyiqaq turun di Makkah. Di dalamnya, Allah memanggil setiap manusia: \"Wahai manusia, kamu sedang bersusah payah menuju Tuhanmu, dan kamu pasti akan bertemu dengan Allah.\" (QS. Al-Insyiqaq: 6)\n\nLelah yang kamu niatkan untuk Allah, tercatat. Ada orang yang menerima catatan amalnya dengan tangan kanan. Allah janjikan, hisab mereka mudah, lalu mereka pulang ke keluarganya dengan gembira (QS. Al-Insyiqaq: 7–9). Nabi ﷺ menjelaskan, hisab yang mudah itu artinya amalnya hanya diperlihatkan (HR. Bukhari no. 4939; HR. Muslim no. 2876).\n\nMari kita titipkan semua lelah hari ini kepada Allah. Semoga Allah memudahkan hisab kita, dan perjalanan kita sampai bertemu Allah.",
+    "caption": "Jalan-jalan bareng keluarga itu nikmat. Anak ketawa, pasangan senang, perut kenyang. Lalu sampai rumah, kita baru sadar: Ashar sudah lewat.\n\nSurat Al-Insyiqaq turun di Makkah. Di dalamnya, Allah menyebut dua orang yang sama-sama gembira bersama keluarga. Yang satu, kelak kembali kepada keluarganya dengan gembira (QS. Al-Insyiqaq: 7–9). Yang lain, gembiranya hanya di dunia, karena dia yakin tidak akan kembali kepada Allah (QS. Al-Insyiqaq: 10–14; Tafsir Ibnu Katsir).\n\nGembira bersama keluarga tidak salah. Yang perlu kita jaga, jangan sampai gembira itu membuat kita lupa Allah. Cek jadwal shalat sebelum berangkat, dan saat azan, ajak semuanya berhenti sebentar untuk shalat. Kalau terlanjur terlewat, segera shalat begitu ingat (HR. Bukhari no. 597 dan Muslim no. 684).\n\nSemoga Allah menjaga shalat kita di tengah kesibukan dan kesenangan, dan mengumpulkan kita bersama keluarga di surga-Nya. Mari kita titipkan keluarga kita kepada Allah.",
     "hashtags": [
       "alinsyiqaq",
       "tafsiralquran",
       "juzamma",
+      "shalattepatwaktu",
+      "jagashalat",
+      "keluargasakinah",
+      "liburankeluarga",
       "renunganislami",
       "pengingatdiri",
-      "hijrah",
-      "muslimah",
       "nasehatislami",
-      "quotesislami",
-      "tawakal",
-      "sabar",
-      "lelah",
-      "dakwahislam",
       "kajianislam",
+      "parentingislami",
+      "dakwahislam",
       "tasniejourney"
     ],
-    "shortTitle": "Capek Berjuang Tapi Tak Dihargai? Renungan Surat Al-Insyiqaq",
+    "shortTitle": "Liburan Keluarga Sampai Shalat Kelewat? Pesan Surat Al-Insyiqaq",
     "voice": "male"
   },
   "review": {
-    "decision": "revise",
-    "shariaScore": 7,
-    "shareScore": 7,
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
     "notes": [
-      "Dalil sudah benar: teks Arab QS. Al-Insyiqaq: 6 dan 7–9 sesuai, maknanya juga sesuai. Hadits 'man nuqisya al-hisab' dengan jawaban 'itu hanyalah al-'ardh' memang ada di HR. Bukhari no. 103 dan 4939, serta HR. Muslim no. 2876. Kalau mau, tambahkan juga no. 6536–6537.",
-      "Beat 6, narasi (WAJIB): ada simbol Arab 'ﷺ'. Narasi tidak boleh berisi huruf Arab, dan suara AI bisa salah membacanya. Ganti jadi: 'Nabi pernah menjelaskan hisab yang mudah. Amalnya cuma diperlihatkan. Tidak diperiksa satu per satu.' Kalimat ketiga ini juga membuat makna al-'ardh lawan munaqasyah lebih jelas. Simbol ﷺ di slide, teks layar, dan caption boleh tetap ada.",
-      "Beat 6, narasi: 'Lalu Allah berfirman, orang itu pulang ke keluarganya dengan gembira.' Kalimat ini menyambung hadits ke ayat 9 seolah urutan kejadian. Sederhanakan jadi: 'Lalu orang itu pulang ke keluarganya dengan gembira.' Sumber QS. Al-Insyiqaq: 9 sudah tertulis di source.",
-      "Beat 5 dan slide 5, ketepatan tafsir: Ibnu Katsir menjelaskan bahwa ayat 6 berlaku umum, untuk amal baik maupun buruk. Kalimat 'Lelah yang kamu niatkan untuk Allah, tercatat' lalu langsung 'menerima catatan dengan tangan kanan' terkesan menjanjikan bahwa semua lelah pasti dapat catatan kanan. Usul narasi: 'Semua usaha kita tercatat. Yang baik, juga yang buruk. Orang yang menerima catatan amal dengan tangan kanan, hisabnya mudah. Hisab itu perhitungan amal.' Teks layar 'Lelah yang kamu niatkan untuk Allah, tidak hilang' boleh tetap dipakai, karena memang layak di-screenshot.",
-      "Permintaan pemilik soal asbabun nuzul: riwayat yang mengaitkan ayat 7 dan 10 dengan Abu Salamah dan Al-Aswad bin Abdul Asad sanadnya lemah, jadi memang jangan dipakai. Menyebut surat ini Makkiyah sudah jujur. Tapi beat 3 jadi terlalu tipis. Kalau mau lebih hidup dan tetap shahih, isi dengan: 'Abu Hurairah pernah melihat Nabi sujud saat membaca surat ini.' Sumbernya HR. Bukhari no. 768 dan HR. Muslim no. 578. Kalau ini dipakai, beat 3 jadi satu-satunya kisah, jadi jangan tambah kisah lain.",
-      "Hook: sudah bagus dan menyebut perasaan penonton (8 kata). Alasan untuk terus menonton masih lemah. Usul: 'Capek berjuang, tapi tidak ada yang lihat? Allah menjawabnya di sini.'",
-      "Caption, kalimat terakhir, susunannya janggal: 'dan perjalanan kita sampai bertemu Allah'. Ganti jadi: 'Semoga Allah memudahkan hisab kita. Semoga perjalanan kita berakhir indah saat bertemu Allah.'",
-      "Yang lain sudah baik: validasi perasaan memakai gambaran nyata, istilah 'hisab' sudah dijelaskan, langkah kecilnya konkret, dan ajakan penutup lembut tanpa meminta simpan atau kirim. Carousel lengkap dari cover sampai ajakan. Suara laki-laki cocok dengan nada renungan ini."
+      "Syariat: Teks Arab QS. Al-Insyiqaq 7–10 dan 13–14 sudah sesuai. Penjelasannya juga mengikuti Tafsir Ibnu Katsir: ayat 9 tentang kembali ke keluarga di surga, ayat 13–14 tentang gembira tanpa memikirkan akibat karena yakin tidak akan kembali kepada Allah.",
+      "Syariat: Hadits 'Siapa yang lupa shalat, shalat ketika ingat' memang ada di Bukhari no. 597 dan Muslim no. 684. Hadits ini cocok untuk kejadian 'baru sadar Ashar terlewat'.",
+      "Asbabun nuzul (permintaan pemilik): Saya tidak menemukan riwayat shahih yang khusus tentang sebab turunnya Al-Insyiqaq 7–14. Ada riwayat bahwa ayat 7 turun tentang Abu Salamah dan ayat 10 tentang saudaranya, Al-Aswad bin Abdul Asad, tapi riwayat ini lemah dan tidak shahih. Jangan ditambahkan. Naskah sudah benar karena hanya menyebut latar umum: surat Makkiyah, saat banyak orang mengingkari hari kebangkitan. Kalimat itu bukan klaim sebab turun.",
+      "Beat story 1 (opsional): Supaya tidak terbaca sebagai sebab turun, ubah sedikit menjadi 'Surat ini turun di Makkah. Saat itu banyak orang tidak percaya akan dibangkitkan.' Kalimatnya juga jadi lebih pendek.",
+      "Hook (opsional, sebaiknya diubah): Kata pembuka 'Nyesel' sudah dipakai di hook 'Nyesel belum sempat bahagiain orang tua?'. Coba buka dengan potongan percakapan, misalnya: '\"Yah, Ashar-nya udah lewat…\" Pulang dari mall, baru sadar.' Lalu: 'Al-Insyiqaq menyebut dua orang yang sama-sama gembira.'",
+      "Hook: 'dua keluarga gembira' kurang tepat. Ayatnya bercerita tentang dua orang yang sama-sama gembira bersama keluarganya, bukan dua keluarga. Ganti dengan 'dua orang yang sama-sama gembira bersama keluarga'.",
+      "Daya sebar: Kejadian Minggu sore di mall sangat khas dan belum ada di postingan sebelumnya. Kalimat 'Ajak keluargamu gembira sampai surga, bukan cuma sampai sore' layak di-screenshot. Ajakan penutupnya berupa doa yang lembut dan tidak meminta share. Suara male cocok untuk naskah ini."
     ]
   }
 }
