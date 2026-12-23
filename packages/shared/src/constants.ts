@@ -236,6 +236,9 @@ export const SCENE_PROPS = [
  * the tummy; the fence and the neighbour's roof are drawn with him).
  * Mother only: checking-child-hands (kneels at Mamas's height, Mamas at her right, gently lifts both his hands and
  * slowly turns them palms up to look at his chocolate-smeared fingers).
+ * Mochi only: sleeping-on-cold-compress (reaches up to the edge of the bed, takes the wet compress cloth in its mouth,
+ * tugs it down onto the floor and curls up asleep on it; then startles at the cold, its fur puffing up, and gives a
+ * small "Hatchi!" sneeze with its whiskers wiggling; the bed edge and cloth are drawn with it).
  * Mamas only: waving-shovel-at-waves (stands tall facing the sea, one fist on the hip, thrusts a small plastic shovel up
  * towards the waves and swings it to and fro as if shooing them away, while his knees tremble a little; e.g. ocean).
  * Mamas only: washing-hands (stands behind a small sink, wets his hands under the tap, rubs the palms and between
@@ -259,6 +262,20 @@ export const SCENE_PROPS = [
  * body against his legs; Mochi and the sock are drawn with him).
  * Mamas only: tugging-mothers-dress (stands at Mother's left and gently tugs the hem of her abaya with one hand again
  * and again, his body swaying softly side to side, whining, his eyes up at her; Mother is drawn standing with him).
+ * Mamas only: pressing-hands-on-window (seen from outside through a rain-wet window: he slowly presses both palms
+ * flat on the glass and gazes out towards Ali, the shoulders sinking with a quiet sigh, the head drooping a little
+ * while raindrops trickle down the pane; the window is drawn with him).
+ * Mamas only: tiptoeing-dizzy (creeps slowly on tiptoe towards a door at his right, then his steps falter, he sways
+ * gently holding the side of his head with one hand, little stars circling over it, and slowly sinks down to sit on
+ * the floor; the door is drawn with him).
+ * Friend only: slipping-paper-under-door (holding an umbrella over his head, squats before a house's front door at his
+ * right, slides a small folded paper into the gap under the door, then stands up and runs off home with little steps;
+ * the door and the paper are drawn with him).
+ * Mother only: giving-medicine-spoon (sits on the edge of a bed, Mamas at her right, slowly pours pink syrup from a
+ * small bottle into a little spoon, then gently holds the spoon out in front of his mouth; the bed is drawn with her).
+ * Mother only: stroking-child-head (sits on the edge of a bed where Mamas lies asleep, his head on the pillow at her
+ * right, and slowly, again and again, strokes his head with her right hand, leaning towards him lovingly; the bed and
+ * Mamas are drawn with her).
  */
 export const ACTIONS = [
   'holding',
@@ -352,6 +369,12 @@ export const ACTIONS = [
   'petting-cat',
   'shaking-sock-off-head',
   'removing-sock-from-cat',
+  'slipping-paper-under-door',
+  'giving-medicine-spoon',
+  'sleeping-on-cold-compress',
+  'tiptoeing-dizzy',
+  'pressing-hands-on-window',
+  'stroking-child-head',
   'tugging-mothers-dress',
 ] as const;
 
