@@ -108,6 +108,8 @@ import { petCrouchPx, petLook, pettingArms } from './pettingCat';
 import { DampCap, PettedCat } from './PettedCat';
 import { isSockOff, removingSockArms, sockCrouchPx, sockLook } from './removingSock';
 import { SockedCat } from './SockedCat';
+import { windowArms, windowLook, windowShoulderDropPx } from './pressingHandsOnWindow';
+import { WetWindowPane } from './WetWindowPane';
 import { HELD_TO_HOLDER_TRANSFORM, heldArmPose, holdLean, holdLook, holdingArms } from './holdingFriendsArm';
 
 /** The usual short sleeve of the shirt over the upper arm (rig px). */
@@ -481,6 +483,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return pettingArms(r.actionFrames ?? f);
     case 'removing-sock-from-cat':
       return removingSockArms(r.actionFrames ?? f);
+    case 'pressing-hands-on-window':
+      return windowArms(r.actionFrames ?? f);
     // Mother checks his hands: both arms follow her hand up (the action is hers, passed on to the child)
     case 'checking-child-hands':
       return checkedChildArms(r.actionFrames ?? CHECK_FLIP_END);
@@ -841,9 +845,18 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     gazeX = 0;
     gazeDown = look.gazeY;
   }
+  // pressing both palms on the rain-wet window: the head droops with a sigh, the eyes look out through the glass
+  const windowFrames = r.action === 'pressing-hands-on-window' ? (r.actionFrames ?? f) : null;
+  if (windowFrames !== null) {
+    const look = windowLook(windowFrames);
+    miring += look.headTiltDeg;
+    turun += look.headDropPx;
+    gazeX = look.gazeX;
+    gazeDown = look.gazeY;
+  }
   const stampPx = stamping ? stampLiftPx(sulkFrames) : 0;
   const puff = stamping ? stampPuff(sulkFrames) : null;
-  const shoulderDrop = (sulk?.shoulderDropPx ?? 0) - (annoyed ? annoyedShoulderRaisePx(sulkFrames) : 0) - (dipperFrames === null ? 0 : shoulderRaisePx(dipperFrames)) - (yawnFrames === null ? 0 : yawnShoulderLiftPx(yawnFrames)) + (relief?.shoulderDropPx ?? 0);
+  const shoulderDrop = (sulk?.shoulderDropPx ?? 0) - (annoyed ? annoyedShoulderRaisePx(sulkFrames) : 0) - (dipperFrames === null ? 0 : shoulderRaisePx(dipperFrames)) - (yawnFrames === null ? 0 : yawnShoulderLiftPx(yawnFrames)) + (relief?.shoulderDropPx ?? 0) + (windowFrames === null ? 0 : windowShoulderDropPx(windowFrames, f));
   const frontShoulderLift =(scratching ? SCRATCH_SHOULDER_LIFT_PX : 0) - (wudhu?.shoulderDropPx ?? 0) + (sky?.shoulderLiftPx ?? 0) + (overFence?.shoulderLiftPx ?? 0) + (wave?.shoulderLiftPx ?? 0) + (shoo?.shoulderLiftPx ?? 0) + (duck?.shoulderLiftPx ?? 0);
   // washing the face and mouth, the back hand comes in front of the head
   // shaking out a blanket or a pillow, both hands hold its edge in front of the body
@@ -1070,6 +1083,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {holdFrames !== null && r.armHoldFrames !== undefined ? <HeldFriendArm elapsed={holdFrames} leanDeg={holdLeanDeg} clipId={`panel-${id}`} /> : null}
       {backArmInFront ? tangan(false) : null}
       {tangan(true)}
+      {windowFrames === null ? null : <WetWindowPane f={f} elapsed={windowFrames} arms={pose} shoulderDropPx={shoulderDrop} skin={k.kulit} outline={k.garis} />}
       {tidyFrames === null ? null : <ToyBoxFront elapsed={tidyFrames} />}
       {catchFrames === null ? null : <CaughtCake elapsed={catchFrames} />}
       {catchFrames === null ? null : <ReliefPuff elapsed={catchFrames} />}

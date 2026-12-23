@@ -338,6 +338,11 @@ oleh template animasi Remotion milik channel.
   mengusapkan badannya ke kaki Mamas dengan senang; Mochi dan kaus kakinya IKUT TERGAMBAR, jadi JANGAN tambahkan
   "mochi" di characters, expression "calm" atau "happy"). Cocok di living-room atau bedroom-night saat Mochi bermain kaus
   kaki sampai kepalanya tersangkut, untuk cerita menolong binatang dengan lembut dan sabar.
+- Mamas saja: `pressing-hands-on-window` (terlihat dari luar lewat kaca jendela yang basah hujan: pelan-pelan
+  menempelkan kedua telapak tangan di kaca dan menatap keluar ke arah Ali, bahunya turun dengan helaan napas, kepalanya
+  sedikit tertunduk sementara tetes hujan mengalir di kaca; jendelanya IKUT TERGAMBAR dan menutupi kaki, jadi Ali
+  JANGAN dimasukkan di characters adegan ini, expression "sad"). Cocok di rainy-window atau living-room saat Mamas
+  tidak boleh keluar karena hujan dan rindu bermain, untuk cerita sabar menunggu hujan reda.
 - Mamas saja: `waving-shovel-at-waves` (berdiri tegak gagah menghadap laut dengan satu kepalan di pinggang,
   mengacungkan sekop plastik kecil ke arah ombak lalu mengayun-ayunkannya seperti mengusir, tapi lututnya sedikit
   gemetar; sekopnya IKUT TERGAMBAR, expression "surprised" atau "thinking"). Cocok di ocean saat Mamas berlagak berani

@@ -254,6 +254,9 @@ export const SCENE_PROPS = [
  * Mamas only: removing-sock-from-cat (squats in front of Mochi, whose head is stuck in a blue sock, and with both hands
  * slowly and gently draws the sock up until it comes off; Mochi shakes its head for a moment, then happily rubs its
  * body against his legs; Mochi and the sock are drawn with him).
+ * Mamas only: pressing-hands-on-window (seen from outside through a rain-wet window: he slowly presses both palms
+ * flat on the glass and gazes out towards Ali, the shoulders sinking with a quiet sigh, the head drooping a little
+ * while raindrops trickle down the pane; the window is drawn with him).
  */
 export const ACTIONS = [
   'holding',
@@ -346,6 +349,7 @@ export const ACTIONS = [
   'pointing-over-fence',
   'petting-cat',
   'removing-sock-from-cat',
+  'pressing-hands-on-window',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;
