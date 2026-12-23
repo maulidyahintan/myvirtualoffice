@@ -157,6 +157,11 @@ oleh template animasi Remotion milik channel.
     yang menyembul, ekornya bergoyang pelan; keranjang dan kaus kakinya ikut tergambar, cocok di yard / garden saat
     Mochi mencari tempat tidur siang yang hangat; sekali jalan, pakai `at` supaya lompatannya pas dengan kalimatnya;
     pakai expression "calm"),
+    `sleeping-on-cold-compress` (Mochi menjangkau tepi kasur, menggigit kain kompres basah dengan mulutnya, menariknya
+    turun ke lantai lalu meringkuk tidur di atasnya; tiba-tiba tersentak kedinginan, bulunya mengembang berdiri, lalu
+    bersin kecil "Hatchi!" sambil kumisnya bergoyang; tepi kasur dan kainnya ikut tergambar, cocok di bedroom-night
+    saat Mamas sakit dikompres dan Mochi ikut "menolong" dengan lucu; sekali jalan, pakai `at` supaya bersinnya pas
+    dengan kalimatnya; pakai expression "calm"),
     `wandering-lost` (Mochi yang basah kuyup berjalan pelan dengan bingung sambil menoleh ke kiri lalu ke kanan,
     berhenti, badannya gemetar pelan dengan tetes air menetes dari bulunya, lalu mengeong lirih "meong..."; cocok
     di night-storm / rainy-window / house-front / yard saat Mochi tersesat kehujanan dan mencari jalan pulang;
