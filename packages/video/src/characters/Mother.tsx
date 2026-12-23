@@ -16,6 +16,8 @@ import { MOTHER_COVER_RIG, coverMouthArms, nodDropPx, yawnEyelid } from './cover
 import { ANTS_HEAD_TILT_DEG, GAZE_AHEAD, GAZE_DOWN, antsGaze, crouchDropPx, plateArms } from './plateLifting';
 import { AntRow, BiscuitPlate, CrouchingAbaya, PicnicMat } from './BiscuitPlate';
 import { FULLY_DUCKED, motherDuckArms, motherDuckPx } from './duckingUnderDesk';
+import { MEDICINE_LEAN_DEG, SEATED_DROP_RIG, medicineArms } from './givingMedicine';
+import { BedSeat, MedicineSpoon, SeatedAbaya, SyrupBottle } from './MedicineSpoon';
 import { Face } from './Face';
 import { shade, useLook } from './looks';
 import { Fold, PaintedLayer } from './PaintedLayer';
@@ -114,6 +116,8 @@ function poseIbu(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return plateArms(r.actionFrames ?? f);
     case 'ducking-under-desk':
       return motherDuckArms(r.actionFrames ?? FULLY_DUCKED);
+    case 'giving-medicine-spoon':
+      return medicineArms(r.actionFrames ?? f);
   }
   if (expression === 'surprised') {
     // kedua tangan terangkat ke dada
@@ -177,7 +181,10 @@ export const Mother: React.FC<RigProps> = (r) => {
   const plateFrames = r.actionFrames ?? f;
   const plateDrop = liftingPlate ? crouchDropPx(plateFrames) : 0;
   if (liftingPlate) miring += antsGaze(plateFrames) * ANTS_HEAD_TILT_DEG;
-  const bodyDrop = kneeling ? MOTHER_KNEEL_DROP : plateDrop;
+  // giving medicine she sits on the edge of the bed, her head leaning a little towards the child
+  const givingMedicine = r.action === 'giving-medicine-spoon';
+  if (givingMedicine) miring += MEDICINE_LEAN_DEG;
+  const bodyDrop = givingMedicine ? SEATED_DROP_RIG : kneelOrCrouchDrop(kneeling, plateDrop);
   const tanganDepan = r.action !== undefined && r.action !== 'sleeping';
   const alisNaik = bicara ? Math.max(0, noiseS(f / 11, r.seed + 7)) : 0;
 
@@ -231,7 +238,13 @@ export const Mother: React.FC<RigProps> = (r) => {
         </>
       ) : null}
       {kneeling ? <KneelingAbaya w={w} id={id} /> : null}
-      {kneeling || liftingPlate ? null : (
+      {givingMedicine ? (
+        <>
+          <BedSeat />
+          <SeatedAbaya fill={`url(#abaya-${id})`} stroke={w.abayaBayang} accent={w.abayaAksen} shoe={w.sepatu} />
+        </>
+      ) : null}
+      {kneeling || liftingPlate || givingMedicine ? null : (
       <>
       {/* abaya navy, ujung bawah bergoyang pelan */}
       <path d={abayaOutline} fill={`url(#abaya-${id})`} stroke={w.abayaBayang} strokeWidth={3} strokeLinejoin="round" />
@@ -307,7 +320,18 @@ function heldInHand(r: RigProps, rightHand: boolean): React.ReactNode {
     return rightHand === (direction === 1) ? <Flashlight elapsed={r.actionFrames ?? 0} frame={r.f} direction={direction} /> : undefined;
   }
   if (r.action === 'drying-face-with-towel') return rightHand ? <Towel /> : undefined;
+  if (r.action === 'giving-medicine-spoon') return medicineInHand(r.actionFrames ?? r.f, rightHand);
   return rightHand ? heldItemArt({ ...r, action: r.action === 'playing' ? 'holding' : r.action }) : undefined;
+}
+
+/** Giving medicine: the spoon in her right hand (towards the child), the syrup bottle in her left. */
+function medicineInHand(elapsed: number, rightHand: boolean): React.ReactNode {
+  return rightHand ? <MedicineSpoon elapsed={elapsed} /> : <SyrupBottle elapsed={elapsed} />;
+}
+
+/** How much lower she is drawn when not seated: kneeling, else crouching for the plate (rig px). */
+function kneelOrCrouchDrop(kneeling: boolean, plateDrop: number): number {
+  return kneeling ? MOTHER_KNEEL_DROP : plateDrop;
 }
 
 /** Where her eyes look vertically when not lifting the plate: down into the Qur'an while reading, else ahead. */

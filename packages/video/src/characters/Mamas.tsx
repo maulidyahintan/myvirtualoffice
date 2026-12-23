@@ -106,11 +106,15 @@ import { ROLLED_SLEEVE_PX, bodyShift, bodyTransform as catStartleTransform, poin
 import { CatAtDipper } from './CatAtDipper';
 import { petCrouchPx, petLook, pettingArms } from './pettingCat';
 import { DampCap, PettedCat } from './PettedCat';
+import { dizzyArms, dizzyBodyTransform, dizzyLook, isSinking, stepSwingDeg } from './tiptoeingDizzy';
+import { ClosedDoor, DizzyLegs, DizzyStars } from './DizzyTiptoe';
 import { isSockOff, removingSockArms, sockCrouchPx, sockLook } from './removingSock';
 import { SockedCat } from './SockedCat';
 import { windowArms, windowLook, windowShoulderDropPx } from './pressingHandsOnWindow';
 import { WetWindowPane } from './WetWindowPane';
 import { HELD_TO_HOLDER_TRANSFORM, heldArmPose, holdLean, holdLook, holdingArms } from './holdingFriendsArm';
+import { isSquatting, runHome, slipBodyTransform, slipLook, slippingPaperArms, squatTimelineFrames } from './slippingPaper';
+import { FrontDoor, HeldUmbrella, SlippedPaper } from './FrontDoorNote';
 
 /** The usual short sleeve of the shirt over the upper arm (rig px). */
 const SLEEVE_PX = 36;
@@ -485,6 +489,10 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return removingSockArms(r.actionFrames ?? f);
     case 'pressing-hands-on-window':
       return windowArms(r.actionFrames ?? f);
+    case 'tiptoeing-dizzy':
+      return dizzyArms(r.actionFrames ?? f);
+    case 'slipping-paper-under-door':
+      return slippingPaperArms(r.actionFrames ?? f);
     // Mother checks his hands: both arms follow her hand up (the action is hers, passed on to the child)
     case 'checking-child-hands':
       return checkedChildArms(r.actionFrames ?? CHECK_FLIP_END);
@@ -854,10 +862,33 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     gazeX = look.gazeX;
     gazeDown = look.gazeY;
   }
+  // tiptoeing to the door, then dizzy: swaying with a hand on the head and slowly sinking down to sit on the floor
+  const dizzyFrames = r.action === 'tiptoeing-dizzy' ? (r.actionFrames ?? f) : null;
+  const dizzy = dizzyFrames === null ? null : dizzyLook(dizzyFrames);
+  if (dizzyFrames !== null && dizzy) {
+    bodyTransform = dizzyBodyTransform(dizzyFrames);
+    miring += dizzy.headTiltDeg;
+    turun += dizzy.headDuckPx;
+    gazeX = dizzy.gazeX;
+    gazeDown = dizzy.gazeY;
+  }
+  const dizzySinking = dizzyFrames !== null && isSinking(dizzyFrames);
+  const dizzyStepDeg = dizzyFrames === null ? 0 : stepSwingDeg(dizzyFrames);
+  // slipping a folded paper under the front door: squatting before it, the eyes on the paper, then running off home
+  const slipFrames = r.action === 'slipping-paper-under-door' ? (r.actionFrames ?? f) : null;
+  if (slipFrames !== null) {
+    const look = slipLook(slipFrames);
+    bodyTransform = slipBodyTransform(slipFrames);
+    miring += look.headTiltDeg;
+    turun += look.headDropPx;
+    gazeX = look.gazeX;
+    gazeDown = look.gazeY;
+  }
+  const slipSquatting = slipFrames !== null && isSquatting(slipFrames);
   const stampPx = stamping ? stampLiftPx(sulkFrames) : 0;
   const puff = stamping ? stampPuff(sulkFrames) : null;
   const shoulderDrop = (sulk?.shoulderDropPx ?? 0) - (annoyed ? annoyedShoulderRaisePx(sulkFrames) : 0) - (dipperFrames === null ? 0 : shoulderRaisePx(dipperFrames)) - (yawnFrames === null ? 0 : yawnShoulderLiftPx(yawnFrames)) + (relief?.shoulderDropPx ?? 0) + (windowFrames === null ? 0 : windowShoulderDropPx(windowFrames, f));
-  const frontShoulderLift =(scratching ? SCRATCH_SHOULDER_LIFT_PX : 0) - (wudhu?.shoulderDropPx ?? 0) + (sky?.shoulderLiftPx ?? 0) + (overFence?.shoulderLiftPx ?? 0) + (wave?.shoulderLiftPx ?? 0) + (shoo?.shoulderLiftPx ?? 0) + (duck?.shoulderLiftPx ?? 0);
+  const frontShoulderLift =(scratching ? SCRATCH_SHOULDER_LIFT_PX : 0) - (wudhu?.shoulderDropPx ?? 0) + (sky?.shoulderLiftPx ?? 0) + (overFence?.shoulderLiftPx ?? 0) + (wave?.shoulderLiftPx ?? 0) + (shoo?.shoulderLiftPx ?? 0) + (duck?.shoulderLiftPx ?? 0) + (dizzy?.shoulderLiftPx ?? 0);
   // washing the face and mouth, the back hand comes in front of the head
   // shaking out a blanket or a pillow, both hands hold its edge in front of the body
   const shakingBlanket = r.action === 'shaking-blanket';
@@ -877,6 +908,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   // yawning wide: the eyes squeeze shut, then stay half closed and drowsy
   if (yawn) eyesShut = Math.max(eyesShut, yawn.eyelid);
   if (relief) eyesShut = Math.max(eyesShut, relief.eyelid);
+  if (dizzy) eyesShut = Math.max(eyesShut, dizzy.eyelid);
   let faceExpression = licked ? 'happy' : expression;
   if (fallingAsleep) faceExpression = FALLING_ASLEEP_FACE;
   if (tidy?.satisfied) faceExpression = 'happy';
@@ -888,12 +920,13 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   if (riceFrames !== null && !bicara) faceMouth = eatingMouth(riceFrames);
   const alisNaik = bicara ? Math.max(0, noiseS(f / 10, r.seed + 7)) : 0;
   const rambutAyun = Math.sin(f / 14) * 1.5;
-  const langkah = r.jalan !== null ? Math.sin(r.jalan) * 20 : 0;
+  const langkah = (r.jalan !== null ? Math.sin(r.jalan) * 20 : 0) + (slipFrames === null ? 0 : runHome(slipFrames).strideDeg);
   const frontHandArt = sky || overFence || annoyed ? (
     <PointingFinger armAngleDeg={pose.kanan.bahu + pose.kanan.siku} mirrored skin={k.kulit} outline={k.garis} />
   ) : heldItemArt(r);
   const frontHandHeld = shoo ? <SandShovel angleDeg={pose.kanan.bahu + pose.kanan.siku} /> : frontHandArt;
-  const backHandArt = brushing ? <RinseCup /> : washingHandArt(r);
+  let backHandArt = brushing ? <RinseCup /> : washingHandArt(r);
+  if (slipFrames !== null) backHandArt = <HeldUmbrella />;
   // hands Mother checks turn over slowly, showing the chocolate on the fingers
   const checkedHand = r.action === 'checking-child-hands' ? <ChocolateHand flip={handFlip(r.actionFrames ?? CHECK_FLIP_END)} skin={k.kulit} outline={k.garis} /> : undefined;
 
@@ -966,8 +999,8 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
 
       {/* kaki & sandal */}
       {wudhu ? <BareLegs k={k} id={id} footLiftPx={wudhu.footLiftPx} /> : null}
-      {sitting || wudhu || swingFrames !== null || tidyFrames !== null || digFrames !== null || petFrames !== null || sockFrames !== null ? null :[0, 1].map((i) => (
-        <g key={i} transform={`translate(0 ${-i * stampPx}) rotate(${(i ? -1 : 1) * (langkah + kneeDeg) + i * kickLegDeg + legTilt}${103 + i * 34} 316)`}>
+      {sitting || wudhu || swingFrames !== null || tidyFrames !== null || digFrames !== null || petFrames !== null || sockFrames !== null || dizzySinking || slipSquatting ? null :[0, 1].map((i) => (
+        <g key={i} transform={`translate(0 ${-i * stampPx}) rotate(${(i ? -1 : 1) * (langkah + kneeDeg + dizzyStepDeg) + i * kickLegDeg + legTilt}${103 + i * 34} 316)`}>
           <rect x={90 + i * 34} y={312} width={26} height={60} rx={11} fill={`url(#celana-${id})`} />
           {/* sepatu putih */}
           <path d={`M${80 + i * 40} 388 Q${78 + i * 40} 368 ${100 + i * 40} 366 Q${122 + i * 40} 368 ${122 + i * 40} 388 Z`} fill={k.sandal} />
@@ -1058,6 +1091,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
         </g>
         {brushFrames === null ? null : <MouthFoam elapsed={brushFrames} />}
         {rolling ? <BackOfHead k={k} id={id} headwear={headwear} opacity={backView(rollDeg)} /> : null}
+        {dizzyFrames === null ? null : <DizzyStars elapsed={dizzyFrames} />}
       </g>
 
       {scratching ? <PuzzledQuestionMark f={f} /> : null}
@@ -1080,6 +1114,8 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {petFrames === null ? null : <TidyingLegs k={k} elapsed={squatFrames(petFrames)} />}
       {sockFrames === null ? null : <TidyingLegs k={k} elapsed={squatFrames(sockFrames)} />}
       {sockFrames === null ? null : <SockedCat f={f} elapsed={sockFrames} />}
+      {dizzySinking && dizzyFrames !== null ? <DizzyLegs k={k} elapsed={dizzyFrames} /> : null}
+      {slipFrames !== null && slipSquatting ? <TidyingLegs k={k} elapsed={squatTimelineFrames(slipFrames)} /> : null}
       {holdFrames !== null && r.armHoldFrames !== undefined ? <HeldFriendArm elapsed={holdFrames} leanDeg={holdLeanDeg} clipId={`panel-${id}`} /> : null}
       {backArmInFront ? tangan(false) : null}
       {tangan(true)}
@@ -1122,6 +1158,14 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       </g>
     );
   }
+  if (dizzyFrames !== null) {
+    return (
+      <g>
+        <ClosedDoor />
+        {body}
+      </g>
+    );
+  }
   if (catFrames !== null) {
     return (
       <g>
@@ -1135,6 +1179,15 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       <g>
         <PettedCat f={f} elapsed={petFrames} />
         {body}
+      </g>
+    );
+  }
+  if (slipFrames !== null) {
+    return (
+      <g>
+        <FrontDoor />
+        <g opacity={runHome(slipFrames).opacity}>{body}</g>
+        <SlippedPaper elapsed={slipFrames} />
       </g>
     );
   }
