@@ -35,12 +35,53 @@ export function openSections(value: string | string[] | undefined): Set<string> 
   return new Set(String(value ?? '').split(',').filter((key) => FOLDED_JOURNEY_SECTIONS.includes(key)));
 }
 
-/** Address of the board with one folded column opened or folded again. */
-export function toggleSectionHref(open: ReadonlySet<string>, key: string): string {
+/** Address of the board with one folded column opened or folded again, keeping the search typed. */
+export function toggleSectionHref(open: ReadonlySet<string>, key: string, query = ''): string {
   const next = new Set(open);
   if (next.has(key)) next.delete(key);
   else next.add(key);
-  return next.size ? `/journey?buka=${[...next].join(',')}` : '/journey';
+  return boardHref(next, query);
+}
+
+/** Address of the board with these folded columns open and this search. */
+export function boardHref(open: ReadonlySet<string>, query = ''): string {
+  const params = new URLSearchParams();
+  if (open.size) params.set('buka', [...open].join(','));
+  if (query.trim()) params.set('cari', query.trim());
+  const search = params.toString();
+  return search ? `/journey?${search}` : '/journey';
+}
+
+/** Text folded for searching: lower case, no accents, letters and digits only, so "Al-Qashash" finds "al qashash". */
+function searchable(text: string): string {
+  return text
+    .toLowerCase()
+    .normalize('NFKD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim();
+}
+
+type SearchedPost = {
+  idea: { theme: string; feeling: string };
+  script?: { title: string; shortTitle?: string; beats: readonly { source?: string }[]; evidences: readonly { source: string }[] };
+};
+
+/**
+ * Whether a post matches what was typed in the board's search: every word is found in its title, theme, feeling or
+ * the sources of its verses (so a surah's name finds the posts quoting it), with or without spaces and dashes.
+ */
+export function matchesSearch(post: SearchedPost, query: string): boolean {
+  const words = searchable(query).split(' ').filter(Boolean);
+  if (!words.length) return true;
+  const script = post.script;
+  const text = searchable(
+    [post.idea.theme, post.idea.feeling, script?.title, script?.shortTitle, ...(script?.beats.map((b) => b.source) ?? []), ...(script?.evidences.map((e) => e.source) ?? [])]
+      .filter(Boolean)
+      .join(' '),
+  );
+  const joined = text.replace(/ /g, '');
+  return words.every((word) => text.includes(word) || joined.includes(word));
 }
 
 /** A post's name on the board and the schedule: its title (else the feeling), marked 🎞️ for a long YouTube video. */

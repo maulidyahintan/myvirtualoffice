@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { journeyFileUrl, longVideoMark, monthTitle, openSections, shortCount, shortWhen, toggleSectionHref, postLabel, voiceSummary } from './journeyView';
+import { boardHref, journeyFileUrl, longVideoMark, matchesSearch, monthTitle, openSections, shortCount, shortWhen, toggleSectionHref, postLabel, voiceSummary } from './journeyView';
 
 describe('shortWhen', () => {
   it('shows the day, date and time in Indonesian', () => {
@@ -75,5 +75,38 @@ describe('shortCount', () => {
   it('writes big view counts short, in Indonesian', () => {
     expect(shortCount(950)).toBe('950');
     expect(shortCount(1234)).toMatch(/^1,2\s?rb$/);
+  });
+});
+
+describe('matchesSearch', () => {
+  const post = {
+    idea: { theme: 'kehilangan orang tersayang', feeling: 'hatiku kosong' },
+    script: { title: 'Hati Kosong Setelah Ditinggal Orang Tua', beats: [{ source: 'QS. Al-Qashash: 10' }, {}], evidences: [{ source: "QS. Ath-Thur: 21" }] },
+  };
+
+  it('finds a post by words of its title, in any case', () => {
+    expect(matchesSearch(post, 'hati KOSONG')).toBe(true);
+    expect(matchesSearch(post, 'hati marah')).toBe(false);
+  });
+
+  it("finds a post by the surah it quotes, typed with or without the dash and spaces", () => {
+    expect(matchesSearch(post, 'Al-Qashash')).toBe(true);
+    expect(matchesSearch(post, 'al qashash')).toBe(true);
+    expect(matchesSearch(post, 'alqashash')).toBe(true);
+    expect(matchesSearch(post, 'ath thur')).toBe(true);
+    expect(matchesSearch(post, 'Maryam')).toBe(false);
+  });
+
+  it('shows everything for an empty search, and searches an idea without a script by its theme', () => {
+    expect(matchesSearch(post, '  ')).toBe(true);
+    expect(matchesSearch({ idea: { theme: 'rezeki', feeling: 'cemas' } }, 'rezeki')).toBe(true);
+  });
+});
+
+describe('boardHref', () => {
+  it('keeps the open columns and the search in the address', () => {
+    expect(boardHref(new Set(), '')).toBe('/journey');
+    expect(boardHref(new Set(['tayang']), ' qashash ')).toBe('/journey?buka=tayang&cari=qashash');
+    expect(toggleSectionHref(new Set(), 'tolak', 'yusuf')).toBe('/journey?buka=tolak&cari=yusuf');
   });
 });

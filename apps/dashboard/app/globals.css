@@ -231,7 +231,7 @@ button.bahaya { background: #fff; color: var(--merah); border: 1.5px solid #ecc3
 button.bahaya:hover:not(:disabled) { border-color: var(--merah); background: #fff7f6; }
 button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid rgba(232, 176, 74, 0.55); outline-offset: 2px; }
 
-input[type='text'], input[type='datetime-local'], input[type='time'], input[type='number'], input[type='file'], select, textarea {
+input[type='text'], input[type='search'], input[type='datetime-local'], input[type='time'], input[type='number'], input[type='file'], select, textarea {
   font: inherit;
   padding: 9px 12px;
   border: 1.5px solid var(--line);
@@ -634,3 +634,5 @@ main:has(.halaman-papan) { padding-bottom: 20px; }
 
 /* journey compilation picker: the chosen surah */
 .badge.aktif { background: var(--hijau-muda); color: var(--hijau-tua); }
+
+.cari-papan input[type='search'] { width: 280px; max-width: 60vw; }
