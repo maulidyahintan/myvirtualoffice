@@ -21,6 +21,8 @@ export interface Staging {
   heldByShoulders?: Character;
   /** Child whose hands Mother lifts and checks, standing at her right. */
   handsChecked?: Character;
+  /** Child Mother gives medicine with a spoon, standing at her right while she sits on the bed edge. */
+  givenMedicine?: Character;
   /** Child holding out a hand to shake, and the other child who takes it. */
   handshakeGiver?: Character;
   handshakePartner?: Character;
@@ -46,15 +48,18 @@ export function stageInteractions(scene: Pick<Scene, 'characters' | 'actions'>, 
   const dried = actionOf('mother') === 'drying-face-with-towel' ? free.find((id) => id === 'mamas') ?? free[0] : undefined;
   const heldByShoulders = actionOf('mother') === 'holding-shoulders' ? free.find((id) => id === 'mamas') ?? free[0] : undefined;
   const handsChecked = actionOf('mother') === 'checking-child-hands' ? free.find((id) => id === 'mamas') ?? free[0] : undefined;
+  const givenMedicine = actionOf('mother') === 'giving-medicine-spoon' ? free.find((id) => id === 'mamas') ?? free[0] : undefined;
   // shaking hands: the other free child, not busy with an action of its own, takes the offered hand
   const handshakeGiver = free.find((id) => actionOf(id) === 'shaking-hands');
-  const handshakePartner = handshakeGiver ? free.find((id) => id !== handshakeGiver && id !== dried && id !== heldByShoulders && id !== handsChecked && actionOf(id) === undefined) : undefined;
+  const touched = [dried, heldByShoulders, handsChecked, givenMedicine];
+  const handshakePartner = handshakeGiver ? free.find((id) => id !== handshakeGiver && !touched.includes(id) && actionOf(id) === undefined) : undefined;
 
   return {
     sitterOnBed,
     dried,
     heldByShoulders,
     handsChecked,
+    givenMedicine,
     carrier,
     carriedCat: carrier ? (mochiAction === 'licking' ? 'licking' : 'calm') : undefined,
     approachTarget,

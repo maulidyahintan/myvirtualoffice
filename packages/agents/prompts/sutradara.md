@@ -88,6 +88,9 @@ oleh template animasi Remotion milik channel.
   - Mother: `checking-child-hands` (Ibu berjongkok setinggi Mamas, mengangkat kedua tangan Mamas dengan lembut lalu
     membalik telapaknya untuk melihat jari-jari yang belepotan cokelat; sertakan Mamas di adegan; cocok saat Ibu
     tahu Mamas diam-diam makan cokelat/kue, atau sebelum mengajak cuci tangan)
+  - Mother: `giving-medicine-spoon` (Ibu duduk di tepi kasur, menuang sirup obat dari botol kecil ke sendok, lalu
+    menyodorkan sendoknya pelan ke depan mulut Mamas; kasurnya ikut tergambar; sertakan Mamas di adegan; cocok saat
+    Mamas sakit/demam, Ibu merawatnya, atau mengajarkan berdoa sebelum minum obat)
   - Mamas/Mother/friend: `opening-door` (membuka pintu masuk rumah; HANYA di house-front — pintunya
     terbuka dan cahaya dari dalam rumah terlihat; cocok saat pulang sambil mengucap salam, atau Ibu
     membukakan pintu untuk anak/tamu)
@@ -157,6 +160,16 @@ oleh template animasi Remotion milik channel.
     yang menyembul, ekornya bergoyang pelan; keranjang dan kaus kakinya ikut tergambar, cocok di yard / garden saat
     Mochi mencari tempat tidur siang yang hangat; sekali jalan, pakai `at` supaya lompatannya pas dengan kalimatnya;
     pakai expression "calm"),
+    `sleeping-on-cold-compress` (Mochi menjangkau tepi kasur, menggigit kain kompres basah dengan mulutnya, menariknya
+    turun ke lantai lalu meringkuk tidur di atasnya; tiba-tiba tersentak kedinginan, bulunya mengembang berdiri, lalu
+    bersin kecil "Hatchi!" sambil kumisnya bergoyang; tepi kasur dan kainnya ikut tergambar, cocok di bedroom-night
+    saat Mamas sakit dikompres dan Mochi ikut "menolong" dengan lucu; sekali jalan, pakai `at` supaya bersinnya pas
+    dengan kalimatnya; pakai expression "calm"),
+    `shaking-sock-off-head` (Mochi merangkak keluar dari bawah selimut di atas sofa dengan kaus kaki biru Mamas
+    menutupi kepalanya, lalu menggeleng-gelengkan kepala dengan lucu beberapa kali mencoba melepasnya, tapi kaus
+    kakinya tetap menempel dan ujungnya bergoyang-goyang; sofa, selimut, dan kaus kakinya ikut tergambar, cocok di
+    living-room saat adegan lucu Mochi atau saat mencari kaus kaki Mamas yang hilang; sekali jalan, pakai `at` supaya
+    gelengannya pas dengan kalimatnya; pakai expression "calm"),
     `wandering-lost` (Mochi yang basah kuyup berjalan pelan dengan bingung sambil menoleh ke kiri lalu ke kanan,
     berhenti, badannya gemetar pelan dengan tetes air menetes dari bulunya, lalu mengeong lirih "meong..."; cocok
     di night-storm / rainy-window / house-front / yard saat Mochi tersesat kehujanan dan mencari jalan pulang;
@@ -239,6 +252,10 @@ oleh template animasi Remotion milik channel.
   menahannya supaya tidak berjalan ke pagar; badannya sedikit condong ke belakang, ragu; Mamas harus ada di adegan,
   lengannya otomatis terjulur ke belakang ke tangan Ali). Cocok di yard, garden, atau playground saat Ali ragu dan
   mengajak Mamas jangan pergi ke luar pagar; pakai expression "thinking"/"sad", pakai `at` supaya pas.
+- Teman (Ali) saja: `slipping-paper-under-door` (memegang payung di atas kepala, berjongkok di depan pintu rumah di
+  sebelah kanannya, menyelipkan kertas kecil terlipat ke celah bawah pintu, lalu berdiri dan berlari kecil pulang
+  sampai hilang dari layar; pintu dan kertasnya ikut tergambar). Cocok di house-front atau night-storm saat Ali diam-diam
+  meninggalkan surat/pesan maaf untuk Mamas; pakai `at` supaya mulai dari awal, taruh di akhir adegan karena Ali pergi.
 - Mamas saja: `stomping-arms-crossed` (berdiri membelakangi gawang bola dengan bahu turun dan kedua tangan terlipat
   di dada, lalu menghentakkan satu kaki pelan dua kali tanda kesal, tanpa berteriak; gawangnya ikut tergambar; pakai
   `at` supaya hentakannya pas, expression "sad"). Cocok di playground, yard, atau school-yard saat Mamas kesal
@@ -262,6 +279,11 @@ oleh template animasi Remotion milik channel.
   berlawanan dan menariknya kuat-kuat ke arah sendiri sambil condong ke belakang dan cemberut; dudukan ayunan miring
   diam di tengah; ayunan dan Ali IKUT TERGAMBAR, jadi jangan tambahkan "friend" di adegan itu). Cocok di playground,
   yard, atau garden untuk cerita bertengkar berebut mainan sebelum belajar bergantian dan berbagi.
+- Mamas saja: `tugging-mothers-dress` (berdiri di kiri Ibu, menarik-narik pelan ujung abaya Ibu dengan satu tangan
+  berulang-ulang sambil badannya bergoyang pelan ke kiri-kanan merengek, mata menatap ke atas ke wajah Ibu; Ibu IKUT
+  TERGAMBAR berdiri tenang di sampingnya, jadi Ibu tidak perlu diberi aksi lain di adegan itu). Pakai expression
+  "sad". Cocok di kitchen, living-room, atau market saat Mamas merengek minta sesuatu (jajan, mainan, belum mau
+  tidur) sebelum Ibu menasihati dengan lembut tentang sabar dan meminta dengan sopan.
 - Mother/Mamas: `covering-mouth-with-hand` (mengangkat telapak tangan kanan pelan-pelan dan menempelkannya di depan
   mulut seperti sedang menguap, mata setengah terpejam, lalu menurunkannya dan mengangguk lembut; Ibu melakukannya
   sambil duduk). Cocok di bedroom-night atau living-room saat Ibu mengajari adab menguap (menutup mulut dengan
@@ -274,6 +296,11 @@ oleh template animasi Remotion milik channel.
   dengan kedua tangan pelan-pelan dan hati-hati, lalu berdiri sambil memegang piringnya dan menunduk melihat barisan
   semut yang tetap berbaris aman di tikar; tikar, piring, dan semutnya ikut tergambar). Cocok di garden atau yard
   untuk cerita piknik saat Ibu mengajari menyayangi makhluk kecil dan tidak mengganggu semut.
+- Mother saja: `stroking-child-head` (Ibu duduk di tepi kasur, Mamas tidur berbaring di sebelah kanannya dengan
+  kepala di bantal, lalu tangan kanan Ibu mengusap kepala Mamas pelan dan berulang-ulang sambil condong ke arahnya
+  penuh sayang; kasur dan Mamas yang tidur IKUT TERGAMBAR, jadi jangan tambahkan "mamas" di adegan itu, expression
+  "calm" atau "happy"). Cocok di bedroom-night di akhir cerita, saat Mamas sudah tertidur setelah berdoa dan Ibu
+  menyayanginya.
 - Mamas saja: `waving-goodbye` (menghadap Ali, mengangkat satu tangan tinggi lalu melambai ke kiri-kanan pelan
   beberapa kali dengan ceria sambil sedikit berjinjit; tampilkan `friend` di adegan supaya Mamas menghadapnya; pakai
   `at` supaya lambaiannya pas, expression "happy"). Cocok di playground, school-gate, atau yard-evening saat pamit
@@ -342,6 +369,16 @@ oleh template animasi Remotion milik channel.
   dengan kedua tangan, menatapnya sambil tersenyum, lalu meletakkannya pelan di dekat bantal; perahu dan bantalnya
   IKUT TERGAMBAR, expression "happy" atau "calm"; di bedroom-night/bedroom-storm otomatis di atas kasur). Cocok saat
   Mamas sedang sakit dan menerima hadiah kecil dari teman, untuk cerita saling mendoakan dan berterima kasih.
+- Mamas saja: `pressing-hands-on-window` (terlihat dari luar lewat kaca jendela yang basah hujan: pelan-pelan
+  menempelkan kedua telapak tangan di kaca dan menatap keluar ke arah Ali, bahunya turun dengan helaan napas, kepalanya
+  sedikit tertunduk sementara tetes hujan mengalir di kaca; jendelanya IKUT TERGAMBAR dan menutupi kaki, jadi Ali
+  JANGAN dimasukkan di characters adegan ini, expression "sad"). Cocok di rainy-window atau living-room saat Mamas
+  tidak boleh keluar karena hujan dan rindu bermain, untuk cerita sabar menunggu hujan reda.
+- Mamas saja: `tiptoeing-dizzy` (berjinjit pelan-pelan menuju pintu di sebelah kanannya, lalu langkahnya goyah,
+  badannya bergoyang lembut, satu tangan memegang sisi kepala karena pusing, bintang-bintang kecil berputar di atas
+  kepalanya, dan perlahan ia terduduk di lantai; pintunya IKUT TERGAMBAR, expression "sad" atau "calm"). Cocok di
+  living-room atau bedroom-night saat Mamas diam-diam hendak keluar tetapi badannya sedang tidak enak (misalnya kurang
+  tidur atau belum makan), untuk cerita menjaga kesehatan dan berterus terang kepada Ibu.
 - Mamas saja: `waving-shovel-at-waves` (berdiri tegak gagah menghadap laut dengan satu kepalan di pinggang,
   mengacungkan sekop plastik kecil ke arah ombak lalu mengayun-ayunkannya seperti mengusir, tapi lututnya sedikit
   gemetar; sekopnya IKUT TERGAMBAR, expression "surprised" atau "thinking"). Cocok di ocean saat Mamas berlagak berani

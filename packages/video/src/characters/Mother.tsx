@@ -16,6 +16,10 @@ import { MOTHER_COVER_RIG, coverMouthArms, nodDropPx, yawnEyelid } from './cover
 import { ANTS_HEAD_TILT_DEG, GAZE_AHEAD, GAZE_DOWN, antsGaze, crouchDropPx, plateArms } from './plateLifting';
 import { AntRow, BiscuitPlate, CrouchingAbaya, PicnicMat } from './BiscuitPlate';
 import { FULLY_DUCKED, motherDuckArms, motherDuckPx } from './duckingUnderDesk';
+import { BedsideChild } from './BedsideChild';
+import { STROKE_LEAN_DEG, STROKE_PICTURE_SHIFT_X, strokeArms } from './strokingChildHead';
+import { MEDICINE_LEAN_DEG, SEATED_DROP_RIG, medicineArms } from './givingMedicine';
+import { BedSeat, MedicineSpoon, SeatedAbaya, SyrupBottle } from './MedicineSpoon';
 import { Face } from './Face';
 import { shade, useLook } from './looks';
 import { Fold, PaintedLayer } from './PaintedLayer';
@@ -114,6 +118,10 @@ function poseIbu(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return plateArms(r.actionFrames ?? f);
     case 'ducking-under-desk':
       return motherDuckArms(r.actionFrames ?? FULLY_DUCKED);
+    case 'stroking-child-head':
+      return strokeArms(r.actionFrames ?? f);
+    case 'giving-medicine-spoon':
+      return medicineArms(r.actionFrames ?? f);
   }
   if (expression === 'surprised') {
     // kedua tangan terangkat ke dada
@@ -164,7 +172,10 @@ export const Mother: React.FC<RigProps> = (r) => {
   const ducking = r.action === 'ducking-under-desk';
   if (ducking) turun += motherDuckPx(r.actionFrames ?? FULLY_DUCKED);
   const checkingHands = r.action === 'checking-child-hands';
-  const kneeling = hugging || coveringMouth || ducking || checkingHands || r.action === 'drying-face-with-towel' || r.action === 'holding-shoulders';
+  // stroking the sleeping child's head she sits on the bed's edge (drawn like kneeling), leaning towards him
+  const strokingHead = r.action === 'stroking-child-head';
+  if (strokingHead) miring += STROKE_LEAN_DEG;
+  const kneeling = hugging || coveringMouth || ducking || checkingHands || strokingHead || r.action === 'drying-face-with-towel' || r.action === 'holding-shoulders';
   const coverFrames = r.actionFrames ?? f;
   if (coveringMouth) turun += nodDropPx(coverFrames, MOTHER_COVER_RIG);
   if (r.action === 'drying-face-with-towel') miring += MOTHER_TOWEL_LEAN_DEG;
@@ -177,7 +188,10 @@ export const Mother: React.FC<RigProps> = (r) => {
   const plateFrames = r.actionFrames ?? f;
   const plateDrop = liftingPlate ? crouchDropPx(plateFrames) : 0;
   if (liftingPlate) miring += antsGaze(plateFrames) * ANTS_HEAD_TILT_DEG;
-  const bodyDrop = kneeling ? MOTHER_KNEEL_DROP : plateDrop;
+  // giving medicine she sits on the edge of the bed, her head leaning a little towards the child
+  const givingMedicine = r.action === 'giving-medicine-spoon';
+  if (givingMedicine) miring += MEDICINE_LEAN_DEG;
+  const bodyDrop = givingMedicine ? SEATED_DROP_RIG : kneelOrCrouchDrop(kneeling, plateDrop);
   const tanganDepan = r.action !== undefined && r.action !== 'sleeping';
   const alisNaik = bicara ? Math.max(0, noiseS(f / 11, r.seed + 7)) : 0;
 
@@ -202,7 +216,8 @@ export const Mother: React.FC<RigProps> = (r) => {
   const abayaOutline = `M80 186 Q64 290 ${44 + kibarBawah} 386 Q120 400 ${196 + kibarBawah} 386 Q176 290 160 186 Z`;
   const hijabOutline = `M120 30 C62 30 52 84 56 124 C58 156 ${46 + kibar} 186 ${38 + kibar} 214 Q120 ${244 + kibar} ${202 + kibar} 214 C${194 + kibar} 186 182 156 184 124 C188 84 178 30 120 30 Z`;
   return (
-    <g>
+    <g transform={strokingHead ? `translate(${STROKE_PICTURE_SHIFT_X} 0)` : undefined}>
+      {strokingHead ? <BedsideChild rig={r} /> : null}
       <defs>
         <radialGradient id={`kulit-${id}`} cx="0.42" cy="0.38" r="0.7">
           <stop offset="0" stopColor={w.kulitTerang} />
@@ -231,7 +246,13 @@ export const Mother: React.FC<RigProps> = (r) => {
         </>
       ) : null}
       {kneeling ? <KneelingAbaya w={w} id={id} /> : null}
-      {kneeling || liftingPlate ? null : (
+      {givingMedicine ? (
+        <>
+          <BedSeat />
+          <SeatedAbaya fill={`url(#abaya-${id})`} stroke={w.abayaBayang} accent={w.abayaAksen} shoe={w.sepatu} />
+        </>
+      ) : null}
+      {kneeling || liftingPlate || givingMedicine ? null : (
       <>
       {/* abaya navy, ujung bawah bergoyang pelan */}
       <path d={abayaOutline} fill={`url(#abaya-${id})`} stroke={w.abayaBayang} strokeWidth={3} strokeLinejoin="round" />
@@ -273,7 +294,7 @@ export const Mother: React.FC<RigProps> = (r) => {
             tutup={coveringMouth ? Math.max(r.tutup, yawnEyelid(coverFrames)) : r.tutup}
             mulut={r.mulut}
             bicara={bicara}
-            lihatX={r.lihatX}
+            lihatX={strokingHead ? LOOK_AT_SLEEPING_CHILD : r.lihatX}
             lihatY={liftingPlate ? GAZE_AHEAD + (GAZE_DOWN - GAZE_AHEAD) * antsGaze(plateFrames) : readingGaze(r)}
             alisNaik={alisNaik}
           />
@@ -307,7 +328,18 @@ function heldInHand(r: RigProps, rightHand: boolean): React.ReactNode {
     return rightHand === (direction === 1) ? <Flashlight elapsed={r.actionFrames ?? 0} frame={r.f} direction={direction} /> : undefined;
   }
   if (r.action === 'drying-face-with-towel') return rightHand ? <Towel /> : undefined;
+  if (r.action === 'giving-medicine-spoon') return medicineInHand(r.actionFrames ?? r.f, rightHand);
   return rightHand ? heldItemArt({ ...r, action: r.action === 'playing' ? 'holding' : r.action }) : undefined;
+}
+
+/** Giving medicine: the spoon in her right hand (towards the child), the syrup bottle in her left. */
+function medicineInHand(elapsed: number, rightHand: boolean): React.ReactNode {
+  return rightHand ? <MedicineSpoon elapsed={elapsed} /> : <SyrupBottle elapsed={elapsed} />;
+}
+
+/** How much lower she is drawn when not seated: kneeling, else crouching for the plate (rig px). */
+function kneelOrCrouchDrop(kneeling: boolean, plateDrop: number): number {
+  return kneeling ? MOTHER_KNEEL_DROP : plateDrop;
 }
 
 /** Where her eyes look vertically when not lifting the plate: down into the Qur'an while reading, else ahead. */
@@ -317,6 +349,8 @@ function readingGaze(r: RigProps): number {
 
 /** Mother kneels to hug a child at its height: drawn this much lower (rig px), the abaya spread on the floor. */
 export const MOTHER_KNEEL_DROP = 80;
+/** Stroking the sleeping child's head she looks at him, on her right (screen right). */
+const LOOK_AT_SLEEPING_CHILD = 1;
 /** Mother's head leans this far (degrees) towards the child whose face she dries. */
 const MOTHER_TOWEL_LEAN_DEG = 6;
 
