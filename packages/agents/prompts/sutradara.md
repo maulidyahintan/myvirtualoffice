@@ -291,6 +291,11 @@ oleh template animasi Remotion milik channel.
   dengan kedua tangan pelan-pelan dan hati-hati, lalu berdiri sambil memegang piringnya dan menunduk melihat barisan
   semut yang tetap berbaris aman di tikar; tikar, piring, dan semutnya ikut tergambar). Cocok di garden atau yard
   untuk cerita piknik saat Ibu mengajari menyayangi makhluk kecil dan tidak mengganggu semut.
+- Mother saja: `stroking-child-head` (Ibu duduk di tepi kasur, Mamas tidur berbaring di sebelah kanannya dengan
+  kepala di bantal, lalu tangan kanan Ibu mengusap kepala Mamas pelan dan berulang-ulang sambil condong ke arahnya
+  penuh sayang; kasur dan Mamas yang tidur IKUT TERGAMBAR, jadi jangan tambahkan "mamas" di adegan itu, expression
+  "calm" atau "happy"). Cocok di bedroom-night di akhir cerita, saat Mamas sudah tertidur setelah berdoa dan Ibu
+  menyayanginya.
 - Mamas saja: `waving-goodbye` (menghadap Ali, mengangkat satu tangan tinggi lalu melambai ke kiri-kanan pelan
   beberapa kali dengan ceria sambil sedikit berjinjit; tampilkan `friend` di adegan supaya Mamas menghadapnya; pakai
   `at` supaya lambaiannya pas, expression "happy"). Cocok di playground, school-gate, atau yard-evening saat pamit

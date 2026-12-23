@@ -271,6 +271,9 @@ export const SCENE_PROPS = [
  * the door and the paper are drawn with him).
  * Mother only: giving-medicine-spoon (sits on the edge of a bed, Mamas at her right, slowly pours pink syrup from a
  * small bottle into a little spoon, then gently holds the spoon out in front of his mouth; the bed is drawn with her).
+ * Mother only: stroking-child-head (sits on the edge of a bed where Mamas lies asleep, his head on the pillow at her
+ * right, and slowly, again and again, strokes his head with her right hand, leaning towards him lovingly; the bed and
+ * Mamas are drawn with her).
  */
 export const ACTIONS = [
   'holding',
@@ -369,6 +372,7 @@ export const ACTIONS = [
   'sleeping-on-cold-compress',
   'tiptoeing-dizzy',
   'pressing-hands-on-window',
+  'stroking-child-head',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;
