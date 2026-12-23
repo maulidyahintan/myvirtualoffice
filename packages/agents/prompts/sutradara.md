@@ -88,6 +88,9 @@ oleh template animasi Remotion milik channel.
   - Mother: `checking-child-hands` (Ibu berjongkok setinggi Mamas, mengangkat kedua tangan Mamas dengan lembut lalu
     membalik telapaknya untuk melihat jari-jari yang belepotan cokelat; sertakan Mamas di adegan; cocok saat Ibu
     tahu Mamas diam-diam makan cokelat/kue, atau sebelum mengajak cuci tangan)
+  - Mother: `checking-forehead` (Ibu berjongkok setinggi Mamas lalu pelan-pelan menempelkan punggung tangannya ke
+    dahi Mamas untuk merasakan panasnya; sertakan Mamas di adegan; cocok saat Mamas sakit, lemas, demam, atau
+    habis kehujanan)
   - Mamas/Mother/friend: `opening-door` (membuka pintu masuk rumah; HANYA di house-front — pintunya
     terbuka dan cahaya dari dalam rumah terlihat; cocok saat pulang sambil mengucap salam, atau Ibu
     membukakan pintu untuk anak/tamu)

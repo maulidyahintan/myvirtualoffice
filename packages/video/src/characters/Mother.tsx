@@ -10,6 +10,7 @@ import { Towel } from './Towel';
 import { towelArms } from './towelMotion';
 import { SHOULDERS_LEAN_DEG, holdingShouldersArms } from './holdingShoulders';
 import { CHECK_LEAN_DEG, checkingHandsArms } from './checkingHands';
+import { FOREHEAD_LEAN_DEG, checkingForeheadArms } from './foreheadCheck';
 import { ShakenBlanket } from './ShakenBlanket';
 import { MOTHER_BLANKET_RIG, shakingBlanketArms } from './shakingBlanket';
 import { MOTHER_COVER_RIG, coverMouthArms, nodDropPx, yawnEyelid } from './coveringMouth';
@@ -106,6 +107,8 @@ function poseIbu(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return holdingShouldersArms(r.actionFrames ?? 0);
     case 'checking-child-hands':
       return checkingHandsArms(r.actionFrames ?? 0);
+    case 'checking-forehead':
+      return checkingForeheadArms(r.actionFrames ?? 0);
     case 'shaking-blanket':
       return shakingBlanketArms(r.actionFrames ?? f, MOTHER_BLANKET_RIG);
     case 'covering-mouth-with-hand':
@@ -164,7 +167,9 @@ export const Mother: React.FC<RigProps> = (r) => {
   const ducking = r.action === 'ducking-under-desk';
   if (ducking) turun += motherDuckPx(r.actionFrames ?? FULLY_DUCKED);
   const checkingHands = r.action === 'checking-child-hands';
-  const kneeling = hugging || coveringMouth || ducking || checkingHands || r.action === 'drying-face-with-towel' || r.action === 'holding-shoulders';
+  const checkingForehead = r.action === 'checking-forehead';
+  const kneeling =
+    hugging || coveringMouth || ducking || checkingHands || checkingForehead || r.action === 'drying-face-with-towel' || r.action === 'holding-shoulders';
   const coverFrames = r.actionFrames ?? f;
   if (coveringMouth) turun += nodDropPx(coverFrames, MOTHER_COVER_RIG);
   if (r.action === 'drying-face-with-towel') miring += MOTHER_TOWEL_LEAN_DEG;
@@ -172,6 +177,8 @@ export const Mother: React.FC<RigProps> = (r) => {
   if (r.action === 'holding-shoulders') miring += SHOULDERS_LEAN_DEG;
   // checking the child's hands she kneels too, her head leaning towards the hands she looks at
   if (checkingHands) miring += CHECK_LEAN_DEG;
+  // feeling the child's forehead she kneels too, her head leaning towards the child
+  if (checkingForehead) miring += FOREHEAD_LEAN_DEG;
   // lifting the plate she crouches and stands up again, then looks down at the ants with her head tilted
   const liftingPlate = r.action === 'lifting-plate-carefully';
   const plateFrames = r.actionFrames ?? f;

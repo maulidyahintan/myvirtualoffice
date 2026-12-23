@@ -23,6 +23,7 @@ import { MOTHER_KNEEL_DROP } from './characters/Mother';
 import { MOTHER_RIG_HEIGHT, TOWEL_CHILD_OFFSET_RIG } from './characters/towelMotion';
 import { SHOULDERS_CHILD_OFFSET_RIG } from './characters/holdingShoulders';
 import { CHECK_CHILD_OFFSET_RIG } from './characters/checkingHands';
+import { FOREHEAD_CHILD_OFFSET_RIG } from './characters/foreheadCheck';
 import { approach, bedClimbY, childApproachGoal, hugArmAims } from './characters/interactions';
 import { handshakePair } from './characters/shakingHands';
 import { armHoldPair } from './characters/holdingFriendsArm';
@@ -780,8 +781,12 @@ export const SceneView: React.FC<{
   // hands checked: the child stands at Mother's right, its hands lifted by her kneeling arm
   const iDiperiksa = staging.handsChecked ? urut.indexOf(staging.handsChecked) : -1;
   if (iIbu >= 0 && iDiperiksa >= 0) xs[iDiperiksa] = xs[iIbu] + (CHECK_CHILD_OFFSET_RIG * tinggiDari('mother')) / MOTHER_RIG_HEIGHT;
-  // the child Mother touches with her own arms (towel, hands on the shoulders, hands lifted) is drawn behind her
-  const iDisentuh = [iDikeringkan, iDipegangBahu, iDiperiksa].find((i) => i >= 0) ?? -1;
+  // forehead felt: the child stands at Mother's right, its forehead within reach of her kneeling arm
+  const iDahiDiraba = staging.foreheadChecked ? urut.indexOf(staging.foreheadChecked) : -1;
+  if (iIbu >= 0 && iDahiDiraba >= 0) xs[iDahiDiraba] = xs[iIbu] + (FOREHEAD_CHILD_OFFSET_RIG * tinggiDari('mother')) / MOTHER_RIG_HEIGHT;
+  // the child Mother touches with her own arms (towel, hands on the shoulders, hands lifted, hand on the forehead)
+  // is drawn behind her
+  const iDisentuh = [iDikeringkan, iDipegangBahu, iDiperiksa, iDahiDiraba].find((i) => i >= 0) ?? -1;
   // on the narrow Shorts stage the child at her right could stand past its edge: move them both left
   if (iIbu >= 0 && iDisentuh >= 0) {
     const shift = pairShiftToFit(xs[iDisentuh], (tinggiDari(urut[iDisentuh]) * 240) / 400 / 2, fw);

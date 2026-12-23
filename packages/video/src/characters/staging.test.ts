@@ -99,6 +99,22 @@ describe('stageInteractions', () => {
     expect(stageInteractions(scene(['mother', 'mamas']), { hasBed: false }).handsChecked).toBeUndefined();
   });
 
+  it('picks Mamas as the child whose forehead Mother feels, else the friend, and nobody without a child', () => {
+    const checking = [{ character: 'mother' as const, action: 'checking-forehead' as const }];
+    expect(stageInteractions(scene(['friend', 'mother', 'mamas'], checking), { hasBed: false }).foreheadChecked).toBe('mamas');
+    expect(stageInteractions(scene(['mother', 'friend'], checking), { hasBed: false }).foreheadChecked).toBe('friend');
+    expect(stageInteractions(scene(['mother'], checking), { hasBed: false }).foreheadChecked).toBeUndefined();
+    expect(stageInteractions(scene(['mother', 'mamas']), { hasBed: false }).foreheadChecked).toBeUndefined();
+  });
+
+  it('does not let the child whose forehead Mother feels take a handshake', () => {
+    const actions = [
+      { character: 'mother' as const, action: 'checking-forehead' as const },
+      { character: 'friend' as const, action: 'shaking-hands' as const },
+    ];
+    expect(stageInteractions(scene(['mother', 'mamas', 'friend'], actions), { hasBed: false }).handshakePartner).toBeUndefined();
+  });
+
   it('ignores actions of characters that are not in the scene', () => {
     const s = scene(['mamas'], [{ character: 'mochi', action: 'licking' }]);
     expect(stageInteractions(s, { hasBed: false }).carrier).toBeUndefined();
