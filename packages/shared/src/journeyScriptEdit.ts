@@ -4,17 +4,17 @@
 import type { JourneyScript } from './journey.ts';
 
 /** Longest text a field takes, so a paste mistake cannot blow up the narration or a slide. */
-export const SCRIPT_FIELD_MAX_CHARS = { title: 200, shortTitle: 100, onScreen: 300, narration: 1200, source: 300, slideTitle: 200, slideBody: 1500 } as const;
+export const SCRIPT_FIELD_MAX_CHARS = { title: 200, shortTitle: 100, onScreen: 300, narration: 1200, source: 300, translation: 800, slideTitle: 200, slideBody: 1500 } as const;
 
 /** The form field names of the editable parts. */
 export const scriptFieldName = {
   title: 'title',
   shortTitle: 'shortTitle',
-  beat: (index: number, part: 'onScreen' | 'narration' | 'source') => `beat.${index}.${part}`,
+  beat: (index: number, part: 'onScreen' | 'narration' | 'source' | 'translation') => `beat.${index}.${part}`,
   slide: (index: number, part: 'title' | 'body' | 'source') => `slide.${index}.${part}`,
 };
 
-const EDITABLE_FIELD = /^(title|shortTitle|beat\.\d{1,2}\.(onScreen|narration|source)|slide\.\d{1,2}\.(title|body|source))$/;
+const EDITABLE_FIELD = /^(title|shortTitle|beat\.\d{1,2}\.(onScreen|narration|source|translation)|slide\.\d{1,2}\.(title|body|source))$/;
 
 /** Whether a field name is one the owner may edit (input from the browser is checked before it is used). */
 export const isEditableScriptField = (name: string) => EDITABLE_FIELD.test(name);
@@ -48,6 +48,8 @@ export function applyScriptEdits(script: JourneyScript, read: FieldReader): Scri
     onScreen: field(read, scriptFieldName.beat(i, 'onScreen'), beat.onScreen, max.onScreen),
     narration: field(read, scriptFieldName.beat(i, 'narration'), beat.narration, max.narration),
     source: optionalField(read, scriptFieldName.beat(i, 'source'), beat.source, max.source),
+    // only a beat quoting Arabic has a meaning to fix
+    translation: beat.arabic ? optionalField(read, scriptFieldName.beat(i, 'translation'), beat.translation, max.translation) : beat.translation,
   }));
   const slides = script.slides.map((slide, i) => ({
     ...slide,

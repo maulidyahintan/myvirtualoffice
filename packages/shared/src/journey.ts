@@ -194,6 +194,8 @@ export interface JourneyBeat {
   onScreen: string;
   /** Arabic text of a verse or prayer, shown (not spoken). */
   arabic?: string;
+  /** Indonesian meaning of exactly the quoted Arabic, shown under it (absent on posts written before it was). */
+  translation?: string;
   /** Source of the verse or hadith, e.g. "QS. Maryam: 23–26". */
   source?: string;
 }
@@ -611,6 +613,7 @@ export function journeyScriptProblems(script: JourneyScript, format: JourneyForm
     if (wordCount(beat.onScreen) > MAX_ON_SCREEN_WORDS) problems.push(`Teks layar beat ${i + 1} terlalu panjang (maks ${MAX_ON_SCREEN_WORDS} kata)`);
     if ((beat.kind === 'verse' || beat.arabic) && !beat.source?.trim()) problems.push(`Beat ${i + 1} berisi ayat/hadits tanpa sumber`);
     if (beat.arabic && /[؀-ۿ]/.test(beat.narration)) problems.push(`Narasi beat ${i + 1} tidak boleh berisi huruf Arab (suara AI hanya membaca maknanya)`);
+    if (beat.arabic && !beat.translation?.trim()) problems.push(`Beat ${i + 1} berisi teks Arab tanpa arti (isi "translation")`);
   });
   if (!script.evidences.length) problems.push('Wajib ada minimal satu dalil dengan sumber');
   const sources = [...script.evidences.map((e) => e.source), ...beats.map((b) => b.source)];

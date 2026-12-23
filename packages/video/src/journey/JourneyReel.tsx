@@ -27,6 +27,8 @@ const PROGRESS_BAR_PX = 6;
 const WATERMARK_TOP_PX = 1276;
 const WATERMARK_OPACITY = 0.42;
 const SUBTITLE_SIZE_PX = 48;
+/** The verse's meaning under its Arabic, smaller than the spoken line so the two do not compete. */
+const TRANSLATION_SIZE_PX = 34;
 const HOOK_SUBTITLE_SIZE_PX = 58;
 /** Words not yet spoken stay readable but dim, so the eye follows the voice. */
 const UNSPOKEN_OPACITY = 0.38;
@@ -88,6 +90,11 @@ const VerseHeader: React.FC<{ beat: JourneyBeat }> = ({ beat }) => (
         {beat.arabic}
       </div>
     ) : null}
+    {beat.arabic && beat.translation ? (
+      <div style={{ fontFamily: journeySerif, fontStyle: 'italic', fontWeight: 500, fontSize: TRANSLATION_SIZE_PX, lineHeight: 1.3, color: journeyColors.cream, opacity: 0.92 }}>
+        {beat.translation}
+      </div>
+    ) : null}
     {beat.source ? <div style={{ fontFamily: journeySans, fontWeight: 700, fontSize: 32, color: journeyColors.gold, letterSpacing: 1 }}>{beat.source}</div> : null}
   </div>
 );
@@ -95,7 +102,7 @@ const VerseHeader: React.FC<{ beat: JourneyBeat }> = ({ beat }) => (
 /**
  * A tasnie.journey reel: over a slowly dawning sky (and the beat's illustration, when there is one) the words
  * actually spoken appear line by line with the voice, each word lighting up as it is said. Verses show their
- * Arabic and source above the line. The voice is mixed in afterwards.
+ * Arabic, its meaning and source above the line. The voice is mixed in afterwards.
  */
 export const JourneyReel: React.FC<JourneyReelProps> = ({ beats, seconds, phrases, illustrations, handle }) => {
   const frame = useCurrentFrame();

@@ -25,7 +25,7 @@ const goodScript = () => ({
   title: 'Saat kamu lelah',
   beats: [
     { kind: 'hook', narration: 'Senyum di depan anak, nangis di kamar mandi? Maryam pernah begitu.', onScreen: 'Pura-pura kuat di depan anak?' },
-    { kind: 'verse', narration: words(50), onScreen: 'Maryam pun pernah begitu', arabic: 'يَا لَيْتَنِي', source: 'QS. Maryam: 23' },
+    { kind: 'verse', narration: words(50), onScreen: 'Maryam pun pernah begitu', arabic: 'يَا لَيْتَنِي', translation: 'Aduhai, andai aku', source: 'QS. Maryam: 23' },
     { kind: 'step', narration: words(30), onScreen: 'Satu langkah kecil' },
     { kind: 'cta', narration: words(25), onScreen: 'Serahkan semuanya kepada Allah' },
   ],

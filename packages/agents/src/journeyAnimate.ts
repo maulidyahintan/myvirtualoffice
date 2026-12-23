@@ -49,6 +49,7 @@ const ERROR_TAIL_CHARS = 1500;
 /** Fonts of the doodle look, from the video package (OFL). */
 const FONT_FILES = [
   'lora-latin-500-normal.woff2',
+  'lora-latin-500-italic.woff2',
   'lora-latin-700-normal.woff2',
   'plus-jakarta-sans-latin-500-normal.woff2',
   'plus-jakarta-sans-latin-700-normal.woff2',
@@ -104,6 +105,8 @@ export interface AnimatedBeat {
   /** Big on-screen words; the hook's is drawn as the title from the first frame. */
   onScreen: string;
   arabic: string | null;
+  /** Meaning of the Arabic, written under it by lib.js. */
+  translation: string | null;
   source: string | null;
   voice: number;
   total: number;
@@ -121,6 +124,7 @@ export function animatedBeats(post: JourneyPost, phrases: readonly SubtitlePhras
     narration: beat.narration,
     onScreen: beat.onScreen,
     arabic: beat.arabic ?? null,
+    translation: beat.translation ?? null,
     source: beat.source ?? null,
     voice: post.audioSeconds?.[i] ?? 0,
     total: totals[i],

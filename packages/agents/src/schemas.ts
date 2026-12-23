@@ -197,6 +197,7 @@ const JourneyBeatSchema = z.object({
   narration: z.string().describe('spoken by the AI voice; for a verse only its meaning in Indonesian, never Arabic letters'),
   onScreen: z.string().describe('big on-screen text, at most 14 words'),
   arabic: z.string().optional().describe('Arabic text of the verse/hadith/prayer with harakat (shown, not spoken)'),
+  translation: z.string().optional().describe('Indonesian meaning of exactly the quoted Arabic (Kemenag wording for a verse), shown under it; required with arabic'),
   source: z.string().optional().describe('exact source, e.g. "QS. Maryam: 23"'),
 });
 

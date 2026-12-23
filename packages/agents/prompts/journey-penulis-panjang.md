@@ -24,7 +24,7 @@ bertele-tele.
      membayar utang, keluar dari obrolan) dengan doa atau dzikir pendek.
    - `cta`: ajakan lembut kembali kepada Allah, satu–dua kalimat.
    - Total narasi **360–600 kata** (±3–5 menit; suaranya ±2 kata per detik). Satu beat ±15–40 kata.
-   - `narration`, `onScreen`, `arabic`, `source`: aturannya sama dengan Reel. Narasi tanpa huruf Arab, tanpa
+   - `narration`, `onScreen`, `arabic`, `translation`, `source`: aturannya sama dengan Reel. Narasi tanpa huruf Arab, tanpa
      transliterasi, dan tanpa menyebut nama kitab, perawi, "QS.", "HR.", atau nomor. Sumbernya ditulis di
      `source` dan tampil di layar.
 2. **evidences**: semua dalil yang dipakai, dengan sumber spesifik.

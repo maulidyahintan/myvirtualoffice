@@ -10,7 +10,7 @@ const script = (): JourneyScript => ({
   evidences: [],
   beats: [
     { kind: 'hook', narration: 'Capek ya?', onScreen: 'Capek?' },
-    { kind: 'verse', narration: 'Allah tidak membebani…', onScreen: 'Sesuai kesanggupan', arabic: 'لَا يُكَلِّفُ', source: 'QS. Al-Baqarah: 286' },
+    { kind: 'verse', narration: 'Allah tidak membebani…', onScreen: 'Sesuai kesanggupan', arabic: 'لَا يُكَلِّفُ', translation: 'Allah tidak membebani', source: 'QS. Al-Baqarah: 286' },
   ],
   slides: [{ kind: 'cover', title: 'Capek?', body: 'Untukmu.' }],
 });
@@ -37,6 +37,15 @@ describe('applyScriptEdits', () => {
     expect(result.script?.beats[0].onScreen).toHaveLength(SCRIPT_FIELD_MAX_CHARS.onScreen);
   });
 
+  it("takes the owner's fix to a verse's meaning, and ignores a meaning sent for a beat without Arabic", () => {
+    const result = applyScriptEdits(
+      script(),
+      reader({ [scriptFieldName.beat(1, 'translation')]: ' Allah tidak membebani seseorang ', [scriptFieldName.beat(0, 'translation')]: 'arti palsu' }),
+    );
+    expect(result.script?.beats[1].translation).toBe('Allah tidak membebani seseorang');
+    expect(result.script?.beats[0].translation).toBeUndefined();
+  });
+
   it('refuses empty narration, screen text, slide body or title, naming each', () => {
     const result = applyScriptEdits(script(), reader({ [scriptFieldName.beat(1, 'narration')]: '', [scriptFieldName.slide(0, 'body')]: '  ', [scriptFieldName.title]: '' }));
     expect(result.script).toBeUndefined();
@@ -54,7 +63,7 @@ describe('scriptChanged', () => {
 
 describe('isEditableScriptField', () => {
   it('accepts the words of beats, slides and titles, and nothing else', () => {
-    expect(['title', 'beat.0.narration', 'beat.12.onScreen', 'slide.3.body', 'beat.1.source'].every(isEditableScriptField)).toBe(true);
+    expect(['title', 'beat.0.narration', 'beat.12.onScreen', 'slide.3.body', 'beat.1.source', 'beat.2.translation'].every(isEditableScriptField)).toBe(true);
     expect(['beat.0.arabic', 'caption', 'beat.x.narration', 'beat.0.narration.extra', '__proto__'].some(isEditableScriptField)).toBe(false);
   });
 });

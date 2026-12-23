@@ -40,7 +40,7 @@ menggambar **objek metafora** tiap beat.
 - `line(g, pts, k, { color, width, seed, fill, alpha })` menggambar k (0..1) bagian pertama garis bergaya tangan.
   Animasikan k untuk efek "menggambar sendiri". Beri `seed` berbeda untuk tiap garis.
 - `glow(g, x, y, r, color, alpha)`: cahaya lembut. `wob(x, y, seed)`: titik yang ikut bergetar.
-- `verse(g, beat, alpha, y)`: ayat Arab dan sumbernya, mulai paling atas di y 420 (ayat 2–3 baris + sumber selesai di y ±700), jadi gambar di beat `verse` mulai dari y 740. Sumber beat lain yang tanpa ayat Arab (kisah, tafsir) ditulis sendiri oleh `lib.js` di y ±250, jadi di beat seperti itu gambar mulai dari y 300. `wordTime(beat, p, w)`: detik saat kata ke-w dari baris
+- `verse(g, beat, alpha, y)`: ayat Arab, artinya, dan sumbernya, mulai paling atas di y 420 (ayat 2–3 baris + arti 2–4 baris + sumber selesai di y ±860), jadi gambar di beat `verse` mulai dari y 900. Blok ayat ditulis di atas gambarmu dengan latar gelap lembut, jadi jangan taruh bagian penting gambar di atas y 900. Sumber beat lain yang tanpa ayat Arab (kisah, tafsir) ditulis sendiri oleh `lib.js` di y ±250, jadi di beat seperti itu gambar mulai dari y 300. `wordTime(beat, p, w)`: detik saat kata ke-w dari baris
   subtitle ke-p diucapkan.
 - Kamu juga boleh memakai API canvas biasa (`g.fillRect`, `g.beginPath`, `g.ellipse`, `g.fill`,
   `g.setLineDash`, dan lainnya). Bungkus perubahan state dengan `g.save()` / `g.restore()`.

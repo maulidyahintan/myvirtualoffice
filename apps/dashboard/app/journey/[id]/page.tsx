@@ -105,6 +105,11 @@ function ScriptView({ post, canEdit }: { post: JourneyPost; canEdit: boolean }) 
               {beat.arabic}
             </div>
           ) : null}
+          {beat.arabic && (beat.translation || save) ? (
+            <span className="kecil">
+              Arti: <i><InlineEdit id={post.id} field={scriptFieldName.beat(i, 'translation')} value={beat.translation ?? ''} save={save} multiline maxLength={max.translation} /></i>
+            </span>
+          ) : null}
           <span className="kecil">
             🎙️ <InlineEdit id={post.id} field={scriptFieldName.beat(i, 'narration')} value={beat.narration} save={save} multiline maxLength={max.narration} />
           </span>

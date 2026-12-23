@@ -19,8 +19,9 @@ kisah atau ayat, dan maknanya untuk masalah itu; asbabun nuzul boleh kalau ada d
    - `onScreen`: teks besar di layar, maksimal 14 kata, intisari narasi (bukan salinannya). `onScreen` beat
      `hook` tampil sebagai **judul besar sejak frame pertama**, terbaca walau video ditonton tanpa suara, jadi
      buat setajam mungkin (±5–9 kata).
-   - Beat `verse`: isi `arabic` (teks Arab ayat/hadits/doa, lengkap dengan harakat) dan `source` (misalnya
-     "QS. Maryam: 23"). `narration` hanya membacakan MAKNANYA dalam bahasa Indonesia, tanpa huruf Arab dan
+   - Beat `verse`: isi `arabic` (teks Arab ayat/hadits/doa, lengkap dengan harakat), `translation` (arti bahasa
+     Indonesia tepat untuk potongan Arab itu saja; untuk ayat pakai terjemahan Kemenag, jangan diringkas atau
+     ditambah tafsir) dan `source` (misalnya "QS. Maryam: 23"). Artinya tampil di bawah teks Arab. `narration` hanya membacakan MAKNANYA dalam bahasa Indonesia, tanpa huruf Arab dan
      tanpa transliterasi, karena suara AI tidak boleh membaca ayat.
    - Beat lain yang memakai kisah, tafsir, atau perkataan ulama juga wajib diisi `source` (misalnya "Tafsir Ibnu
      Katsir, QS. Al-Ahzab: 59"). Sumbernya tampil di layar, jadi `narration` tidak menyebut nama kitab, perawi,

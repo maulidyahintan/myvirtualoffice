@@ -53,7 +53,14 @@ function goodScript(): JourneyScript {
     beats: [
       { kind: 'hook', narration: 'Senyum di depan anak, nangis di kamar mandi? Maryam pernah begitu.', onScreen: 'Pura-pura kuat di depan anak?' },
       { kind: 'feeling', narration: words(25), onScreen: 'Menangis bukan berarti imanmu hilang' },
-      { kind: 'verse', narration: words(30), onScreen: 'Maryam pun pernah berkata begitu', arabic: 'يَا لَيْتَنِي مِتُّ قَبْلَ هَٰذَا', source: 'QS. Maryam: 23' },
+      {
+        kind: 'verse',
+        narration: words(30),
+        onScreen: 'Maryam pun pernah berkata begitu',
+        arabic: 'يَا لَيْتَنِي مِتُّ قَبْلَ هَٰذَا',
+        translation: 'Wahai, betapa baiknya aku mati sebelum ini',
+        source: 'QS. Maryam: 23',
+      },
       { kind: 'step', narration: words(25), onScreen: 'Satu langkah kecil hari ini' },
       { kind: 'cta', narration: words(20), onScreen: 'Serahkan semuanya kepada Allah' },
     ],
@@ -294,6 +301,12 @@ describe('journeyScriptProblems', () => {
     const script = goodScript();
     script.beats[2] = { ...script.beats[2], source: ' ' };
     expect(journeyScriptProblems(script)).toContain('Beat 3 berisi ayat/hadits tanpa sumber');
+  });
+
+  it('asks for the meaning of every quoted Arabic text', () => {
+    const script = goodScript();
+    script.beats[2] = { ...script.beats[2], translation: ' ' };
+    expect(journeyScriptProblems(script)).toContain('Beat 3 berisi teks Arab tanpa arti (isi "translation")');
   });
 
   it('keeps Arabic out of the spoken narration', () => {
