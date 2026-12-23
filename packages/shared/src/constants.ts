@@ -260,6 +260,8 @@ export const SCENE_PROPS = [
  * Mamas only: removing-sock-from-cat (squats in front of Mochi, whose head is stuck in a blue sock, and with both hands
  * slowly and gently draws the sock up until it comes off; Mochi shakes its head for a moment, then happily rubs its
  * body against his legs; Mochi and the sock are drawn with him).
+ * Mother only: checking-forehead (kneels at Mamas's height, Mamas at her right, and slowly lays the back of her hand
+ * on his forehead, keeping it there gently to feel whether he is warm).
  * Mamas only: holding-paper-boat (sits on the bed holding a small paper boat that reads "Cepat sembuh, Mamas!" in both
  * hands, looks at it with a smile, then slowly sets it down beside the pillow; the boat and pillow are drawn with him).
  * Mamas only: tugging-mothers-dress (stands at Mother's left and gently tugs the hem of her abaya with one hand again
@@ -371,6 +373,7 @@ export const ACTIONS = [
   'petting-cat',
   'shaking-sock-off-head',
   'removing-sock-from-cat',
+  'checking-forehead',
   'slipping-paper-under-door',
   'giving-medicine-spoon',
   'sleeping-on-cold-compress',

@@ -344,6 +344,7 @@ const ACTION_PERFORMERS: Partial<Record<Action, readonly Character[]>> = {
   'drying-face-with-towel': ['mother'],
   'holding-shoulders': ['mother'],
   'checking-child-hands': ['mother'],
+  'checking-forehead': ['mother'],
   'lifting-plate-carefully': ['mother'],
   // Mamas, asleep in bed, is drawn inside Mother's picture
   'stroking-child-head': ['mother'],
