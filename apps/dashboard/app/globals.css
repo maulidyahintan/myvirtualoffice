@@ -225,8 +225,8 @@ button, .tombol {
 .tombol { display: inline-block; text-decoration: none; }
 button:hover:not(:disabled), .tombol:hover { filter: brightness(1.06); transform: translateY(-1px); }
 button:active:not(:disabled) { transform: translateY(0); }
-button.sekunder { background: #fff; color: var(--hijau); border: 1.5px solid #bfdccf; box-shadow: none; }
-button.sekunder:hover:not(:disabled) { border-color: var(--hijau); background: #f6fbf9; }
+button.sekunder, .tombol.sekunder { background: #fff; color: var(--hijau); border: 1.5px solid #bfdccf; box-shadow: none; }
+button.sekunder:hover:not(:disabled), .tombol.sekunder:hover { border-color: var(--hijau); background: #f6fbf9; }
 button.bahaya { background: #fff; color: var(--merah); border: 1.5px solid #ecc3c1; box-shadow: none; }
 button.bahaya:hover:not(:disabled) { border-color: var(--merah); background: #fff7f6; }
 button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid rgba(232, 176, 74, 0.55); outline-offset: 2px; }
@@ -635,4 +635,11 @@ main:has(.halaman-papan) { padding-bottom: 20px; }
 /* journey compilation picker: the chosen surah */
 .badge.aktif { background: var(--hijau-muda); color: var(--hijau-tua); }
 
-.cari-papan input[type='search'] { width: 280px; max-width: 60vw; }
+
+/* the search box of list pages (board, surahs, gallery): field and button on one line */
+.kotak-cari { display: flex; align-items: center; gap: 8px; flex-wrap: nowrap; }
+.kotak-cari-isi { position: relative; display: block; width: 320px; max-width: 55vw; }
+.kotak-cari-ikon { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); font-size: 14px; opacity: 0.55; pointer-events: none; }
+.kotak-cari input[type='search'] { padding-left: 36px; border-radius: 99px; background: #fff; }
+.kotak-cari button { border-radius: 99px; white-space: nowrap; }
+.kotak-cari a { white-space: nowrap; }

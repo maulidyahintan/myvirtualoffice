@@ -1,7 +1,8 @@
 import Link from 'next/link';
 import { JOURNEY_STATUS_LABEL, isLongJourney, journeyGallery, listJourneyPosts, type JourneyPost } from '@kantor/shared';
 import { JourneyPlatformIcons } from '@/components/JourneyPlatformIcons';
-import { journeyFileUrl, shortWhen } from '@/lib/journeyView';
+import { SearchBox } from '@/components/SearchBox';
+import { journeyFileUrl, matchesSearch, shortWhen } from '@/lib/journeyView';
 
 export const dynamic = 'force-dynamic';
 
@@ -51,14 +52,25 @@ function Tile({ post }: { post: JourneyPost }) {
   );
 }
 
-export default function JourneyGalleryPage() {
-  const posts = journeyGallery(listJourneyPosts());
+export default async function JourneyGalleryPage({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
+  const { cari } = await searchParams;
+  const query = typeof cari === 'string' ? cari.trim() : '';
+  const all = journeyGallery(listJourneyPosts());
+  const posts = all.filter((post) => matchesSearch(post, query));
   return (
     <div className="stack">
-      <div>
-        <h1>🖼️ Galeri</h1>
-        <div className="muted">Semua reel, carousel & video panjang yang sudah jadi. Unduh langsung dari kotaknya, atau klik gambarnya untuk membuka detail konten.</div>
+      <div className="row" style={{ justifyContent: 'space-between', gap: 12, alignItems: 'flex-end' }}>
+        <div>
+          <h1>🖼️ Galeri</h1>
+          <div className="muted">Semua reel, carousel & video panjang yang sudah jadi. Unduh langsung dari kotaknya, atau klik gambarnya untuk membuka detail konten.</div>
+        </div>
+        <SearchBox action="/journey/galeri" value={query} placeholder="Cari judul atau nama surat…" clearHref="/journey/galeri" />
       </div>
+      {query ? (
+        <p className="kecil muted" style={{ margin: 0 }}>
+          {posts.length} dari {all.length} konten cocok dengan “{query}”
+        </p>
+      ) : null}
       {posts.length ? (
         <div className="galeri">
           {posts.map((post) => (
@@ -66,7 +78,7 @@ export default function JourneyGalleryPage() {
           ))}
         </div>
       ) : (
-        <p className="muted">Belum ada konten yang selesai dirender.</p>
+        <p className="muted">{query ? 'Tidak ada konten yang cocok. Coba kata lain atau nama surat yang berbeda.' : 'Belum ada konten yang selesai dirender.'}</p>
       )}
     </div>
   );

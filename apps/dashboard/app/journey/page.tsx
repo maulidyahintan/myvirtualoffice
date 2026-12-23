@@ -15,6 +15,7 @@ import {
 } from '@kantor/shared';
 import { AutoRefresh } from '@/components/AutoRefresh';
 import { JourneyPlatformIcons } from '@/components/JourneyPlatformIcons';
+import { SearchBox } from '@/components/SearchBox';
 import { SubmitButton } from '@/components/SubmitButton';
 import { FOLDED_JOURNEY_SECTIONS, LONG_VIDEO_MARK, boardHref, longVideoMark, matchesSearch, openSections, shortCount, shortWhen, toggleSectionHref, postLabel } from '@/lib/journeyView';
 import { proposeJourneyIdeas } from './actions';
@@ -126,18 +127,13 @@ export default async function JourneyDashboardPage({ searchParams }: { searchPar
 
       <div className="row" style={{ justifyContent: 'space-between', gap: 12, marginTop: 8 }}>
         <h2 style={{ margin: 0 }}>🗂️ Papan Kerja</h2>
-        <form action="/journey" className="row cari-papan" style={{ gap: 6 }}>
-          {open.size ? <input type="hidden" name="buka" value={[...open].join(',')} /> : null}
-          <input type="search" name="cari" defaultValue={query} placeholder="Cari judul atau nama surat…" aria-label="Cari episode" />
-          <button type="submit" className="tombol">
-            🔍 Cari
-          </button>
-          {query ? (
-            <Link href={boardHref(open)} className="kecil">
-              Hapus pencarian
-            </Link>
-          ) : null}
-        </form>
+        <SearchBox
+          action="/journey"
+          value={query}
+          placeholder="Cari judul atau nama surat…"
+          clearHref={boardHref(open)}
+          hidden={{ buka: open.size ? [...open].join(',') : undefined }}
+        />
       </div>
       {query ? (
         <p className="kecil muted" style={{ margin: 0 }}>

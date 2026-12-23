@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { SearchBox } from '@/components/SearchBox';
 import { JOURNEY_STATUS_LABEL, journeySurahIndex, listJourneyPosts, QURAN_SURAH_COUNT, verseRangeLabel, type JourneyPost, type SurahEpisode } from '@kantor/shared';
 import { postLabel } from '@/lib/journeyView';
 import { filterSurahs, parseSurahFilter, SURAH_FILTER_LABEL, SURAH_FILTERS, type SurahFilter } from '@/lib/surahView';
@@ -51,13 +52,13 @@ export default async function JourneySurahPage({ searchParams }: { searchParams:
         <span>
           <b>{used}</b> dari {QURAN_SURAH_COUNT} surat sudah punya episode · <b>{QURAN_SURAH_COUNT - used}</b> belum
         </span>
-        <form className="row" style={{ gap: 8 }} action="/journey/surat">
-          {filter === 'semua' ? null : <input type="hidden" name="tampil" value={filter} />}
-          <input type="search" name="cari" defaultValue={search} placeholder="Cari surat (nama atau nomor)" aria-label="Cari surat" />
-          <button type="submit" className="sekunder">
-            Cari
-          </button>
-        </form>
+        <SearchBox
+          action="/journey/surat"
+          value={search}
+          placeholder="Cari surat (nama atau nomor)"
+          clearHref={filterHref(filter, '')}
+          hidden={{ tampil: filter === 'semua' ? undefined : filter }}
+        />
       </div>
 
       <div className="row" style={{ gap: 8, flexWrap: 'wrap' }}>
