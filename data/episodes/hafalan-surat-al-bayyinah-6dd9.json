@@ -1,8 +1,8 @@
 {
   "id": "hafalan-surat-al-bayyinah-6dd9",
   "created": "2026-12-22T12:03:02.813Z",
-  "modified": "2026-12-23T05:04:38.877Z",
-  "status": "needs_video_approval",
+  "modified": "2026-12-23T06:17:04.107Z",
+  "status": "scheduled",
   "idea": {
     "title": "Hafalan Surat Al-Bayyinah",
     "series": "memorization",
@@ -112,9 +112,39 @@
       "time": "2026-12-23T05:04:38.877Z",
       "by": "video-creator",
       "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-23T06:16:46.078Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-24 16:00"
+    },
+    {
+      "time": "2026-12-23T06:16:47.220Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-23T06:17:03.527Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Hafalan\""
+    },
+    {
+      "time": "2026-12-23T06:17:03.528Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-24T09:00:00.000Z"
+    },
+    {
+      "time": "2026-12-23T06:17:03.529Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-12-23T06:17:04.107Z",
+      "by": "channel-manager",
+      "message": "Gagal mengirim ke Facebook: Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
     }
   ],
-  "statusNote": "Video siap ditonton & disetujui",
+  "statusNote": "Terjadwal tayang 2026-12-24T09:00:00.000Z",
   "memorization": {
     "surahName": "Al-Bayyinah",
     "surahMeaning": "Bukti Nyata",
@@ -541,5 +571,15 @@
       }
     ],
     "time": "2026-12-23T05:04:38.877Z"
+  },
+  "selectedSchedule": "2026-12-24T09:00:00.000Z",
+  "youtube": {
+    "videoId": "Ntza24Mjp80",
+    "url": "https://www.youtube.com/watch?v=Ntza24Mjp80",
+    "publishTime": "2026-12-24T09:00:00.000Z",
+    "playlist": {
+      "name": "Hafalan",
+      "id": "PLQpeKIzmWSxQ"
+    }
   }
 }

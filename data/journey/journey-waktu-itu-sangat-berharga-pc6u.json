@@ -1,8 +1,8 @@
 {
   "id": "journey-waktu-itu-sangat-berharga-pc6u",
-  "status": "needs_script_approval",
+  "status": "failed",
   "created": "2026-12-18T08:14:12.726Z",
-  "updated": "2026-12-22T13:22:03.259Z",
+  "updated": "2026-12-23T10:43:00.012Z",
   "idea": {
     "theme": "waktu itu sangat berharga",
     "feeling": "nikmat yang paling banyak tidak disadari dan buang bunag adalah nikmat waktu…",
@@ -70,9 +70,29 @@
       "time": "2026-12-22T13:22:03.259Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-23T10:42:26.852Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui; mengisi suara AI"
+    },
+    {
+      "time": "2026-12-23T10:42:59.968Z",
+      "by": "journey-caption",
+      "message": "Caption ditulis: 9 dari 9 (kata kunci: cara berhenti kecanduan scroll hp)"
+    },
+    {
+      "time": "2026-12-23T10:42:59.979Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-23T10:43:00.012Z",
+      "by": "pengisi-suara",
+      "message": "Suara berhenti di beat 1: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara AI gratis hari ini sudah habis (±10 adegan per model per hari); terisi lagi besok pukul 15.00 WIB (±21 jam 17 menit lagi)"
     }
   ],
-  "note": "Naskah siap diperiksa",
+  "note": "Suara berhenti di beat 1: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara AI gratis hari ini sudah habis (±10 adegan per model per hari); terisi lagi besok pukul 15.00 WIB (±21 jam 17 menit lagi)",
   "script": {
     "title": "Niatnya 5 Menit, Tahu-tahu Jam 1 Malam: Umur yang Terasa Cuma Sehari (HR. Bukhari 6412 & QS. Al-Mu'minun: 112–114)",
     "beats": [
@@ -211,5 +231,87 @@
       "Kalimat yang layak di-screenshot: 'Yang kamu scroll bukan cuma layar, tapi umurmu sendiri.' Ini kuat. Langkahnya konkret (cek screen time, pasang batas aplikasi, 15 menit untuk dzikir, telepon orang tua, atau tidur awal) dan sesuai catatan pemilik soal pembagian jam untuk dunia, keluarga, dan akhirat.",
       "CTA berupa doa yang lembut dan nyambung dengan masalahnya, tanpa meminta simpan, share, atau like. Suara perempuan cocok. Carousel lengkap dari cover sampai ajakan."
     ]
+  },
+  "captions": {
+    "instagram": {
+      "caption": "Jempol masih geser, mata sudah perih, jam di pojok layar sudah lewat tengah malam.\n\nKalau kamu lagi cari cara berhenti kecanduan scroll hp, mulai dari sini dulu. Niatnya cuma cek notif. Lalu satu video lagi, satu episode drama lagi. Besoknya terulang, dan rasanya susah sekali berhenti.\n\nNabi ﷺ mengingatkan, ada dua nikmat yang membuat banyak orang merugi: sehat dan waktu luang (HR. Bukhari no. 6412). Kelak, orang yang menyia-nyiakan hidupnya ditanya Allah berapa lama mereka di bumi. Jawabnya, \"Sehari atau setengah hari.\" (QS. Al-Mu'minun: 112–114)\n\nLangkah kecil malam ini: buka screen time-mu dan pasang batas di satu aplikasi. Saat habis, berikan 15 menit itu untuk Allah 🌙\n\nAplikasi mana yang paling banyak memakan jam malammu?",
+      "hashtags": [
+        "muhasabahdiri",
+        "muslimah",
+        "kecanduanhp",
+        "menghargaiwaktu",
+        "screentime"
+      ]
+    },
+    "tiktok": {
+      "caption": "Cara berhenti kecanduan scroll hp sampai larut malam, mulai dari satu ayat ini. Puluhan tahun hidup, kelak terasa cuma sehari (QS. Al-Mu'minun: 112–114). Jujur, screen time kamu kemarin berapa jam?",
+      "hashtags": [
+        "pengingatdiri",
+        "kecanduanhp",
+        "screentime",
+        "begadang"
+      ]
+    },
+    "youtube": {
+      "caption": "Cara berhenti kecanduan scroll hp dimulai dari sadar betapa singkatnya umur. Nabi ﷺ menyebut sehat dan waktu luang sebagai nikmat yang paling sering terbuang, dan Al-Qur'an menggambarkan hidup puluhan tahun yang kelak terasa cuma sehari. Ada dua langkah kecil untuk mengurangi main hp sampai larut malam.\n\nSumber: HR. Bukhari no. 6412; QS. Al-Mu'minun: 112–114; Tafsir Ibnu Katsir.",
+      "hashtags": [
+        "kecanduanhp",
+        "menghargaiwaktu",
+        "screentime"
+      ],
+      "title": "Kecanduan scroll HP sampai jam 1 malam? Ini kata Al-Qur'an"
+    },
+    "facebook": {
+      "caption": "Banyak dari kita merasa kecanduan scroll hp dan bingung cara berhenti. Awalnya cuma mau lihat notif sebentar sebelum tidur. Tahu-tahu sudah jam satu malam, Subuh terlewat, dan besok paginya badan lemas. Hari jadi bulan, bulan jadi tahun.\n\nRasulullah ﷺ bersabda, ada dua nikmat yang membuat banyak orang merugi: sehat dan waktu luang (HR. Bukhari no. 6412). Dan kelak, orang yang menyia-nyiakan hidupnya mengaku hanya tinggal di dunia sehari atau setengah hari (QS. Al-Mu'minun: 112–114).\n\nSemoga Allah menjaga sisa umur kita supaya tidak habis di layar. Aamiin 🤲",
+      "hashtags": [
+        "kecanduanhp",
+        "menghargaiwaktu",
+        "muhasabahdiri"
+      ]
+    }
+  },
+  "carouselCaptions": {
+    "instagram": {
+      "caption": "Dua langkah cara berhenti kecanduan scroll hp, dari satu hadits dan satu ayat.\n\nSlide-slide ini bukan untuk menyalahkan diri. Ini untuk menghitung ulang 24 jam yang Allah titipkan. Siapkan screen time-mu sebelum sampai di slide 6, lalu jawab pertanyaannya dengan jujur di dalam hati.\n\nGeser pelan-pelan. Doa di slide terakhir bisa kamu baca sebelum tidur malam ini 🌙\n\nDari empat pertanyaan di slide 6, mana yang jawabannya paling bikin kamu kaget?",
+      "hashtags": [
+        "muhasabahdiri",
+        "muslimah",
+        "kecanduanhp",
+        "menghargaiwaktu",
+        "waktuluang"
+      ]
+    },
+    "facebook": {
+      "caption": "Catatan kecil buat yang sering bilang \"lima menit lagi\" ke hpnya.\n\nSaya menulis ini setelah sadar, cara berhenti kecanduan scroll hp ternyata bukan soal kuat atau tidak. Ini soal sadar bahwa umur itu pendek. Nabi ﷺ mengingatkan bahwa sehat dan waktu luang adalah dua nikmat yang paling sering terbuang (HR. Bukhari no. 6412). Al-Qur'an juga bercerita, kelak ada orang yang merasa hidupnya di dunia cuma sehari atau setengah hari (QS. Al-Mu'minun: 112–114).\n\nDi album ini ada satu cara sederhana: buka screen time, pasang batas, lalu berikan 15 menitnya untuk Allah. Ya Allah, berkahilah sisa umur kami. Aamiin 🤍",
+      "hashtags": [
+        "kecanduanhp",
+        "menghargaiwaktu",
+        "pengingatdiri"
+      ]
+    },
+    "tiktok": {
+      "caption": "Geser sampai slide 6, lalu buka screen time-mu. Dari 24 jam kemarin, berapa jam yang benar-benar untuk akhirat?",
+      "hashtags": [
+        "muhasabahdiri",
+        "kecanduanhp",
+        "screentime",
+        "menghargaiwaktu"
+      ],
+      "title": "Cara berhenti kecanduan scroll HP sampai jam 1 malam"
+    },
+    "threads": {
+      "caption": "Kemarin aku buka screen time dan langsung diam. Hampir lima jam, sebagian besar lewat tengah malam. Lalu teringat ayat tentang orang yang merasa hidupnya di dunia cuma sehari (QS. Al-Mu'minun: 112–114). Kalian punya cara berhenti kecanduan scroll hp yang beneran berhasil?",
+      "hashtags": [
+        "kecanduanhp"
+      ]
+    },
+    "youtube": {
+      "caption": "Assalamu'alaikum, teman-teman Tasnie Journey 🤍 Slide kali ini untuk kita yang sedang cari cara berhenti kecanduan scroll hp sampai larut malam. Isinya hadits tentang dua nikmat yang sering terbuang (HR. Bukhari no. 6412), ayat tentang umur yang kelak terasa sehari (QS. Al-Mu'minun: 112–114), dan dua langkah kecil untuk malam ini. Kamu biasanya paling susah berhenti di aplikasi apa? Cerita di kolom komentar, ya.",
+      "hashtags": [
+        "kecanduanhp",
+        "menghargaiwaktu",
+        "waktuluang"
+      ]
+    }
   }
 }

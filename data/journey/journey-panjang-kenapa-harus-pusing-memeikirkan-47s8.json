@@ -1,10 +1,10 @@
 {
   "id": "journey-panjang-kenapa-harus-pusing-memeikirkan-47s8",
-  "status": "failed",
+  "status": "needs_review",
   "format": "long",
   "sourceId": "journey-kenapa-harus-pusing-memeikirkan-harus-be-864b",
   "created": "2026-12-22T04:20:31.208Z",
-  "updated": "2026-12-22T09:39:26.165Z",
+  "updated": "2026-12-23T10:12:34.939Z",
   "idea": {
     "theme": "kenapa harus pusing memeikirkan harus berbuat apa? bagaimana besok ?",
     "feeling": "kita manusia bingung banget harus bagaimana agar bagaimana, besok gimana nanti bagaimana, semuanya pusing difikirin",
@@ -46,9 +46,39 @@
       "time": "2026-12-22T09:39:26.165Z",
       "by": "pengisi-suara",
       "message": "Suara berhenti di beat 15: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±22 jam 21 menit lagi)"
+    },
+    {
+      "time": "2026-12-23T09:52:47.620Z",
+      "by": "pemilik",
+      "message": "Dilanjutkan dari langkah terakhir"
+    },
+    {
+      "time": "2026-12-23T09:52:51.858Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-23T09:55:37.605Z",
+      "by": "pengisi-suara",
+      "message": "20 beat sudah bersuara"
+    },
+    {
+      "time": "2026-12-23T09:55:37.609Z",
+      "by": "video-creator",
+      "message": "Merender video YouTube panjang (16:9)"
+    },
+    {
+      "time": "2026-12-23T10:11:52.563Z",
+      "by": "animator",
+      "message": "Animasi doodle 20 adegan ditulis (percobaan ke-1)"
+    },
+    {
+      "time": "2026-12-23T10:12:34.939Z",
+      "by": "video-creator",
+      "message": "Video panjang siap ditonton"
     }
   ],
-  "note": "Suara berhenti di beat 15: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±22 jam 21 menit lagi)",
+  "note": "Video panjang siap ditonton",
   "script": {
     "title": "Pusing Mikirin Besok? Belajar Tenang dari Lebah (QS. An-Nahl: 68–69) – Video Panjang",
     "beats": [
@@ -241,12 +271,12 @@
     "suara-12-mxyigzt2.wav",
     "suara-13-mxyihh5k.wav",
     "suara-14-mxyiicbu.wav",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
+    "suara-15-mxzygfd3.wav",
+    "suara-16-mxzygri0.wav",
+    "suara-17-mxzyh8j0.wav",
+    "suara-18-mxzyhr7l.wav",
+    "suara-19-mxzyigoq.wav",
+    "suara-20-mxzyj0n5.wav"
   ],
   "audioSeconds": [
     4.690958333333334,
@@ -263,12 +293,16 @@
     14.650958333333334,
     15.610958333333333,
     17.050958333333334,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
+    9.810958333333334,
+    15.250958333333333,
+    16.770958333333333,
+    12.330958333333333,
+    13.250958333333333,
+    8.130958333333334
   ],
-  "voiceModel": "gemini-2.5-flash-preview-tts"
+  "voiceModel": "gemini-2.5-flash-preview-tts",
+  "animationKey": "938d576d",
+  "files": {
+    "reel": "video-panjang.mp4"
+  }
 }

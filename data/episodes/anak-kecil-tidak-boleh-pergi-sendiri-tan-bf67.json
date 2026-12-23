@@ -1,8 +1,8 @@
 {
   "id": "anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67",
   "created": "2026-12-18T06:59:45.579Z",
-  "modified": "2026-12-23T01:06:51.695Z",
-  "status": "needs_audio",
+  "modified": "2026-12-23T10:02:13.477Z",
+  "status": "needs_video_approval",
   "idea": {
     "title": "Anak kecil tidak boleh pergi sendiri tanpa orang dewasa",
     "series": "asbabun-nuzul",
@@ -363,10 +363,45 @@
       "time": "2026-12-23T01:06:51.695Z",
       "by": "video-creator",
       "message": "Adegan 16 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-12-23T09:45:15.230Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-23T09:45:16.246Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 1 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-23T09:45:54.719Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 16 diisi suara AI (1/1)"
+    },
+    {
+      "time": "2026-12-23T09:45:54.720Z",
+      "by": "pengisi-suara",
+      "message": "1 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-12-23T09:46:08.585Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-23T09:46:09.556Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-23T10:02:13.477Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
     }
   ],
   "twin": "anak-kecil-tidak-boleh-pergi-sendiri-tan-4fdb",
-  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
+  "statusNote": "Video siap ditonton & disetujui",
   "script": {
     "title": "Mamas Pergi Tanpa Izin! Kenapa Harus Izin Ibu Dulu?",
     "summary": "Ibu selesai memasak kejutan untuk Mamas, tapi Mamas tidak ada di rumah. Ibu mencari ke ruang tamu, halaman, sampai ke rumah Ali. Di ruang tamu, Ibu malah menemukan Mochi di bawah selimut di sofa, dengan kaus kaki Mamas di kepalanya. Ternyata Mamas pergi main bola dengan Ali ke taman bermain tanpa izin. Di sana bola menggelinding ke dekat jalan, motor lewat, dan Mamas jadi takut karena tidak ada orang dewasa. Ibu datang, memeluk Mamas, lalu menjelaskan: Allah memang menjaga kita, tapi Allah juga menyuruh kita berhati-hati. Ibu bercerita tentang kaum muslimin yang menggali parit bersama Rasulullah ﷺ. Ahli tafsir mengaitkan kisah itu dengan QS. An-Nur ayat 62: orang beriman tidak pergi sebelum meminta izin. Mamas minta maaf dan berjanji selalu izin dulu. Di akhir terjawab apa kejutan masakan Ibu, dan Mamas melepas kaus kaki dari kepala Mochi dengan lembut.",
@@ -1004,7 +1039,7 @@
     "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-13-mxvqilzr.mp3",
     "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-14-ai-mxyi7zua.wav",
     "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-15-ai-mxyi8m7d.wav",
-    null
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-16-ai-mxzy6ivx.wav"
   ],
   "sceneOffsets": [
     null,
@@ -1040,7 +1075,7 @@
     false,
     true,
     true,
-    false
+    true
   ],
   "aiVoiceModels": {
     "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-1-ai-mxvlm5tl.wav": "gemini-2.5-flash-preview-tts",
@@ -1056,7 +1091,527 @@
     "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-11-ai-mxyi5lgu.wav": "gemini-2.5-flash-preview-tts",
     "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-12-ai-mxyi6nri.wav": "gemini-2.5-flash-preview-tts",
     "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-14-ai-mxyi7zua.wav": "gemini-2.5-flash-preview-tts",
-    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-15-ai-mxyi8m7d.wav": "gemini-2.5-flash-preview-tts"
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-15-ai-mxyi8m7d.wav": "gemini-2.5-flash-preview-tts",
+    "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-adegan-16-ai-mxzy6ivx.wav": "gemini-2.5-flash-preview-tts"
   },
-  "recordingMode": "per-scene"
+  "recordingMode": "per-scene",
+  "audioFile": "audio/anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67-gabung.wav",
+  "render": {
+    "video": "anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67.mp4",
+    "thumbnail": "anak-kecil-tidak-boleh-pergi-sendiri-tan-bf67.png",
+    "scenes": [
+      {
+        "start": 5,
+        "duration": 9.566666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.011604,
+              "end": 1.503354
+            },
+            {
+              "start": 3.469896,
+              "end": 4.402271
+            },
+            {
+              "start": 5.156438,
+              "end": 6.230688
+            }
+          ],
+          "seconds": 8.97
+        }
+      },
+      {
+        "start": 14.566666666666666,
+        "duration": 19,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.3815,
+              "end": 1.740896
+            },
+            {
+              "start": 4.8915,
+              "end": 5.511
+            },
+            {
+              "start": 7.423521,
+              "end": 8.061979
+            },
+            {
+              "start": 9.865875,
+              "end": 10.868396
+            },
+            {
+              "start": 12.082604,
+              "end": 12.748292
+            },
+            {
+              "start": 15.284875,
+              "end": 16.079646
+            }
+          ],
+          "seconds": 18.41
+        }
+      },
+      {
+        "start": 33.56666666666667,
+        "duration": 7.033333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.026542,
+              "end": 1.871125
+            },
+            {
+              "start": 3.219,
+              "end": 4.303896
+            }
+          ],
+          "seconds": 6.41
+        }
+      },
+      {
+        "start": 40.6,
+        "duration": 30.566666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 5.486542,
+              "end": 6.664417
+            },
+            {
+              "start": 9.408417,
+              "end": 9.907083
+            },
+            {
+              "start": 11.337979,
+              "end": 12.514833
+            },
+            {
+              "start": 14.665062,
+              "end": 15.865708
+            },
+            {
+              "start": 18.208521,
+              "end": 19.457125
+            },
+            {
+              "start": 23.208271,
+              "end": 24.270521
+            },
+            {
+              "start": 25.983458,
+              "end": 27.159812
+            }
+          ],
+          "seconds": 29.97
+        }
+      },
+      {
+        "start": 71.16666666666667,
+        "duration": 24,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.395062,
+              "end": 4.311458
+            },
+            {
+              "start": 7.127396,
+              "end": 8.222542
+            },
+            {
+              "start": 10.522021,
+              "end": 11.520417
+            },
+            {
+              "start": 12.970479,
+              "end": 13.581042
+            },
+            {
+              "start": 16.248292,
+              "end": 17.138917
+            },
+            {
+              "start": 19.176583,
+              "end": 20.05525
+            }
+          ],
+          "seconds": 23.41
+        }
+      },
+      {
+        "start": 95.16666666666667,
+        "duration": 21.466666666666665,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.275396,
+              "end": 2.892062
+            },
+            {
+              "start": 6.587604,
+              "end": 7.677333
+            },
+            {
+              "start": 11.555187,
+              "end": 11.944833
+            },
+            {
+              "start": 13.103625,
+              "end": 14.218625
+            },
+            {
+              "start": 14.82175,
+              "end": 15.548521
+            },
+            {
+              "start": 17.222229,
+              "end": 18.193417
+            },
+            {
+              "start": 19.303937,
+              "end": 19.797271
+            }
+          ],
+          "seconds": 20.85
+        }
+      },
+      {
+        "start": 116.63333333333334,
+        "duration": 9.4,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.003292,
+              "end": 1.419188
+            },
+            {
+              "start": 2.808521,
+              "end": 3.427521
+            },
+            {
+              "start": 4.149,
+              "end": 4.49925
+            },
+            {
+              "start": 5.894146,
+              "end": 6.489458
+            }
+          ],
+          "seconds": 8.8
+        }
+      },
+      {
+        "start": 126.03333333333333,
+        "duration": 12.866666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.384813,
+              "end": 1.748312
+            },
+            {
+              "start": 2.598021,
+              "end": 3.300312
+            },
+            {
+              "start": 6.744396,
+              "end": 7.401229
+            },
+            {
+              "start": 9.659979,
+              "end": 10.061021
+            }
+          ],
+          "seconds": 12.29
+        }
+      },
+      {
+        "start": 138.9,
+        "duration": 9.033333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.384417,
+              "end": 1.969083
+            },
+            {
+              "start": 4.548958,
+              "end": 5.063167
+            },
+            {
+              "start": 5.870167,
+              "end": 6.345042
+            }
+          ],
+          "seconds": 8.41
+        }
+      },
+      {
+        "start": 147.93333333333334,
+        "duration": 22,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.404042,
+              "end": 2.770979
+            },
+            {
+              "start": 5.168125,
+              "end": 5.634688
+            },
+            {
+              "start": 5.744937,
+              "end": 6.173792
+            },
+            {
+              "start": 10.046687,
+              "end": 11.019875
+            },
+            {
+              "start": 13.073792,
+              "end": 13.810187
+            },
+            {
+              "start": 15.780875,
+              "end": 16.296312
+            },
+            {
+              "start": 18.310396,
+              "end": 19.08
+            }
+          ],
+          "seconds": 21.42
+        }
+      },
+      {
+        "start": 169.93333333333334,
+        "duration": 15.033333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.381042,
+              "end": 1.869583
+            },
+            {
+              "start": 3.138125,
+              "end": 3.773396
+            },
+            {
+              "start": 5.451646,
+              "end": 6.057104
+            },
+            {
+              "start": 8.565125,
+              "end": 9.616708
+            }
+          ],
+          "seconds": 11.42
+        }
+      },
+      {
+        "start": 184.96666666666667,
+        "duration": 33.06666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0.934063,
+              "end": 1.472396
+            },
+            {
+              "start": 2.080208,
+              "end": 2.735187
+            },
+            {
+              "start": 4.199167,
+              "end": 4.642354
+            },
+            {
+              "start": 4.860812,
+              "end": 5.431167
+            },
+            {
+              "start": 6.136229,
+              "end": 6.59675
+            },
+            {
+              "start": 7.498917,
+              "end": 8.119187
+            },
+            {
+              "start": 13.699937,
+              "end": 14.469625
+            },
+            {
+              "start": 15.461396,
+              "end": 15.849979
+            },
+            {
+              "start": 17.366208,
+              "end": 18.366396
+            },
+            {
+              "start": 19.775688,
+              "end": 20.220854
+            },
+            {
+              "start": 24.721979,
+              "end": 25.316146
+            },
+            {
+              "start": 26.770229,
+              "end": 27.217104
+            },
+            {
+              "start": 29.724729,
+              "end": 30.539708
+            }
+          ],
+          "seconds": 32.49
+        }
+      },
+      {
+        "start": 218.03333333333333,
+        "duration": 28.533333333333335,
+        "speechAlignment": {
+          "pauses": [],
+          "seconds": 27.91
+        }
+      },
+      {
+        "start": 246.56666666666666,
+        "duration": 42,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.622979,
+              "end": 2.255021
+            },
+            {
+              "start": 3.748438,
+              "end": 4.263167
+            },
+            {
+              "start": 10.268042,
+              "end": 11.348125
+            },
+            {
+              "start": 17.232917,
+              "end": 17.919271
+            },
+            {
+              "start": 21.086604,
+              "end": 22.262042
+            },
+            {
+              "start": 25.064458,
+              "end": 25.567583
+            },
+            {
+              "start": 29.068729,
+              "end": 29.943417
+            },
+            {
+              "start": 32.7245,
+              "end": 33.250146
+            },
+            {
+              "start": 35.289938,
+              "end": 35.720896
+            },
+            {
+              "start": 36.643833,
+              "end": 37.369771
+            },
+            {
+              "start": 39.036437,
+              "end": 39.425417
+            }
+          ],
+          "seconds": 41.41
+        }
+      },
+      {
+        "start": 288.56666666666666,
+        "duration": 13.866666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.111208,
+              "end": 2.555083
+            },
+            {
+              "start": 6.016729,
+              "end": 6.561062
+            },
+            {
+              "start": 9.395271,
+              "end": 9.960375
+            }
+          ],
+          "seconds": 13.28
+        }
+      },
+      {
+        "start": 302.43333333333334,
+        "duration": 37.6,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 4.638875,
+              "end": 5.635979
+            },
+            {
+              "start": 8.200354,
+              "end": 9.036042
+            },
+            {
+              "start": 11.757771,
+              "end": 12.337604
+            },
+            {
+              "start": 13.289917,
+              "end": 14.217667
+            },
+            {
+              "start": 16.191896,
+              "end": 16.745271
+            },
+            {
+              "start": 18.836375,
+              "end": 19.820542
+            },
+            {
+              "start": 23.315625,
+              "end": 24.089729
+            },
+            {
+              "start": 24.977375,
+              "end": 25.431521
+            },
+            {
+              "start": 26.770125,
+              "end": 27.675896
+            },
+            {
+              "start": 29.222042,
+              "end": 29.806062
+            },
+            {
+              "start": 31.097896,
+              "end": 31.477333
+            },
+            {
+              "start": 33.689896,
+              "end": 34.289792
+            }
+          ],
+          "seconds": 35.97
+        }
+      }
+    ],
+    "time": "2026-12-23T10:02:13.475Z"
+  }
 }

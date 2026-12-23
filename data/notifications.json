@@ -1,12 +1,21 @@
 [
   {
+    "id": "6d75766e-1e43-4d49-8703-6ecd8b887ef3",
+    "time": "2026-12-23T06:17:04.107Z",
+    "kind": "error",
+    "title": "Gagal mengirim ke Facebook: Hafalan Surat Al-Bayyinah untuk Anak | Bukti Nyata, 8 Ayat",
+    "message": "Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+    "link": "/episode/hafalan-surat-al-bayyinah-6dd9",
+    "read": true
+  },
+  {
     "id": "3e460811-94c9-454f-bcaf-c6d4d6c0d16b",
     "time": "2026-12-23T05:04:43.222Z",
     "kind": "error",
     "title": "Gagal mengirim ke Facebook: Biji Kacang Belum Tumbuh? Belajar Sabar Bersama Mamas",
     "message": "Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
     "link": "/episode/biji-kacang-belum-tumbuh-belajar-sabar-b-1ce0",
-    "read": false
+    "read": true
   },
   {
     "id": "e40ba09a-5ed2-413f-b0c3-2ef79fc80ab5",
@@ -15,7 +24,7 @@
     "title": "Gagal mengirim ke Facebook: Jadwal Libur Anak Muslim: Nonton Secukupnya, Yuk!",
     "message": "Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
     "link": "/episode/jadwal-libur-anak-muslim-nonton-secukupn-f198",
-    "read": false
+    "read": true
   },
   {
     "id": "81f0d9bd-ef18-483f-9562-aa293c1f06f4",

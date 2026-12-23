@@ -1,8 +1,8 @@
 {
   "id": "journey-kehilangan-orang-tersayang-m3vc",
-  "status": "failed",
+  "status": "needs_review",
   "created": "2026-12-20T08:15:02.424Z",
-  "updated": "2026-12-22T11:53:01.210Z",
+  "updated": "2026-12-23T10:33:16.536Z",
   "idea": {
     "theme": "kehilangan orang tersayang",
     "feeling": "sejak ibu/ayah pergi, hatiku rasanya kosong. Aku tetap kerja, tetap masak, tetap senyum, tapi di dalam kayak nggak ada isinya lagi",
@@ -59,9 +59,39 @@
       "time": "2026-12-22T11:53:01.210Z",
       "by": "pengisi-suara",
       "message": "Suara berhenti di beat 6: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±20 jam 7 menit lagi)"
+    },
+    {
+      "time": "2026-12-23T10:28:34.570Z",
+      "by": "pemilik",
+      "message": "Dilanjutkan dari langkah terakhir"
+    },
+    {
+      "time": "2026-12-23T10:28:35.265Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-23T10:28:59.174Z",
+      "by": "pengisi-suara",
+      "message": "8 beat sudah bersuara"
+    },
+    {
+      "time": "2026-12-23T10:28:59.175Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-23T10:32:27.310Z",
+      "by": "animator",
+      "message": "Animasi doodle 8 adegan ditulis (percobaan ke-1)"
+    },
+    {
+      "time": "2026-12-23T10:33:16.536Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
     }
   ],
-  "note": "Suara berhenti di beat 6: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±20 jam 7 menit lagi)",
+  "note": "Reel & carousel siap ditonton",
   "script": {
     "title": "Hati Kosong Setelah Ditinggal Orang Tua: Ibunda Musa & Janji Berkumpul di Surga",
     "beats": [
@@ -302,9 +332,9 @@
     "suara-3-mxyn94t6.wav",
     "suara-4-mxyn9ax8.wav",
     "suara-5-mxyn9fnr.wav",
-    null,
-    null,
-    null
+    "suara-6-mxzzpmy8.wav",
+    "suara-7-mxzzps8r.wav",
+    "suara-8-mxzzpx2c.wav"
   ],
   "audioSeconds": [
     9.2,
@@ -312,9 +342,24 @@
     12.24,
     15.24,
     8.04,
-    null,
-    null,
-    null
+    21.48,
+    10.8,
+    9.4
   ],
-  "voiceModel": "gemini-3.1-flash-tts-preview"
+  "voiceModel": "gemini-3.1-flash-tts-preview",
+  "animationKey": "13672070",
+  "files": {
+    "reel": "reel.mp4",
+    "slides": [
+      "slide-01.jpg",
+      "slide-02.jpg",
+      "slide-03.jpg",
+      "slide-04.jpg",
+      "slide-05.jpg",
+      "slide-06.jpg",
+      "slide-07.jpg",
+      "slide-08.jpg"
+    ],
+    "carouselZip": "carousel.zip"
+  }
 }

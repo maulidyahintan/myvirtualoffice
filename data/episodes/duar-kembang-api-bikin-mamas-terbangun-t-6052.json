@@ -1,7 +1,7 @@
 {
   "id": "duar-kembang-api-bikin-mamas-terbangun-t-6052",
   "created": "2026-12-18T06:14:07.728Z",
-  "modified": "2026-12-23T02:24:48.198Z",
+  "modified": "2026-12-23T10:38:00.179Z",
   "status": "needs_audio",
   "idea": {
     "title": "Duar! Kembang Api Bikin Mamas Terbangun Tengah Malam! Ibu Ajak Ingat Malam Itu untuk Istirahat",
@@ -133,6 +133,76 @@
       "time": "2026-12-23T02:24:48.198Z",
       "by": "pembuat-aksi",
       "message": "Aksi baru \"stretching-and-rubbing-toe\" sudah tersedia untuk adegan 15; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-23T10:31:18.267Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-23T10:31:20.063Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 14 adegan dengan suara AI gratis (adegan 11, 13 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-23T10:31:35.739Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/14)"
+    },
+    {
+      "time": "2026-12-23T10:32:01.415Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/14)"
+    },
+    {
+      "time": "2026-12-23T10:32:43.865Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/14)"
+    },
+    {
+      "time": "2026-12-23T10:33:16.034Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (4/14)"
+    },
+    {
+      "time": "2026-12-23T10:33:32.548Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 5 diisi suara AI (5/14)"
+    },
+    {
+      "time": "2026-12-23T10:34:00.360Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 6 diisi suara AI (6/14)"
+    },
+    {
+      "time": "2026-12-23T10:34:31.463Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 7 diisi suara AI (7/14)"
+    },
+    {
+      "time": "2026-12-23T10:35:22.054Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 13 diupload"
+    },
+    {
+      "time": "2026-12-23T10:35:27.200Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 8 diisi suara AI (8/14)"
+    },
+    {
+      "time": "2026-12-23T10:35:47.978Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 9 diisi suara AI (9/14)"
+    },
+    {
+      "time": "2026-12-23T10:35:48.064Z",
+      "by": "pengisi-suara",
+      "message": "9 adegan diisi suara AI · berhenti: Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 24 menit lagi) · rekam sendiri adegan 10, 11, 12, 13, 14, 15, 16"
+    },
+    {
+      "time": "2026-12-23T10:38:00.179Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 11 diupload"
     }
   ],
   "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
@@ -834,5 +904,71 @@
       "belajar doa harian anak"
     ],
     "thumbnailText": "Duar! Suara Apa?"
-  }
+  },
+  "audioPerScene": [
+    "audio/duar-kembang-api-bikin-mamas-terbangun-t-6052-adegan-1-ai-mxzzt9v8.wav",
+    "audio/duar-kembang-api-bikin-mamas-terbangun-t-6052-adegan-2-ai-mxzzttok.wav",
+    "audio/duar-kembang-api-bikin-mamas-terbangun-t-6052-adegan-3-ai-mxzzuqfo.wav",
+    "audio/duar-kembang-api-bikin-mamas-terbangun-t-6052-adegan-4-ai-mxzzvf99.wav",
+    "audio/duar-kembang-api-bikin-mamas-terbangun-t-6052-adegan-5-ai-mxzzvs01.wav",
+    "audio/duar-kembang-api-bikin-mamas-terbangun-t-6052-adegan-6-ai-mxzzwdft.wav",
+    "audio/duar-kembang-api-bikin-mamas-terbangun-t-6052-adegan-7-ai-mxzzx1gj.wav",
+    "audio/duar-kembang-api-bikin-mamas-terbangun-t-6052-adegan-8-ai-mxzzy8gs.wav",
+    "audio/duar-kembang-api-bikin-mamas-terbangun-t-6052-adegan-9-ai-mxzzyohz.wav",
+    null,
+    "audio/duar-kembang-api-bikin-mamas-terbangun-t-6052-adegan-11-my001gci.mp3",
+    null,
+    "audio/duar-kembang-api-bikin-mamas-terbangun-t-6052-adegan-13-mxzzy2ig.mp3",
+    null,
+    null,
+    null
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "aiVoiceModels": {
+    "audio/duar-kembang-api-bikin-mamas-terbangun-t-6052-adegan-1-ai-mxzzt9v8.wav": "gemini-2.5-flash-preview-tts",
+    "audio/duar-kembang-api-bikin-mamas-terbangun-t-6052-adegan-2-ai-mxzzttok.wav": "gemini-2.5-flash-preview-tts",
+    "audio/duar-kembang-api-bikin-mamas-terbangun-t-6052-adegan-3-ai-mxzzuqfo.wav": "gemini-2.5-flash-preview-tts",
+    "audio/duar-kembang-api-bikin-mamas-terbangun-t-6052-adegan-4-ai-mxzzvf99.wav": "gemini-2.5-flash-preview-tts",
+    "audio/duar-kembang-api-bikin-mamas-terbangun-t-6052-adegan-5-ai-mxzzvs01.wav": "gemini-2.5-flash-preview-tts",
+    "audio/duar-kembang-api-bikin-mamas-terbangun-t-6052-adegan-6-ai-mxzzwdft.wav": "gemini-2.5-flash-preview-tts",
+    "audio/duar-kembang-api-bikin-mamas-terbangun-t-6052-adegan-7-ai-mxzzx1gj.wav": "gemini-2.5-flash-preview-tts",
+    "audio/duar-kembang-api-bikin-mamas-terbangun-t-6052-adegan-8-ai-mxzzy8gs.wav": "gemini-2.5-flash-preview-tts",
+    "audio/duar-kembang-api-bikin-mamas-terbangun-t-6052-adegan-9-ai-mxzzyohz.wav": "gemini-2.5-flash-preview-tts"
+  },
+  "recordingMode": "per-scene"
 }

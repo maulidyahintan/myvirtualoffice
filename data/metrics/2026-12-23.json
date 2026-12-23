@@ -1,14 +1,14 @@
 {
   "date": "2026-12-23",
-  "takenAt": "2026-12-22T21:27:15.041Z",
+  "takenAt": "2026-12-23T09:48:07.380Z",
   "youtube": {
-    "subscribers": 312,
+    "subscribers": 318,
     "watchHours365": 387.4,
-    "shortsViews90": 34547,
+    "shortsViews90": 34489,
     "recent": {
-      "subscribersNet": 168,
-      "watchHours": 271.4,
-      "shortsViews": 18349
+      "subscribersNet": 165,
+      "watchHours": 261.9,
+      "shortsViews": 17995
     },
     "splitByContentType": true
   },

@@ -1,10 +1,10 @@
 {
   "id": "journey-panjang-asbabun-nuzul-surat-al-fajr-v0kx",
-  "status": "needs_script_approval",
+  "status": "rejected",
   "format": "long",
   "sourceId": "journey-asbabun-nuzul-surat-al-fajr-eq8g",
   "created": "2026-12-23T01:13:04.689Z",
-  "updated": "2026-12-23T01:51:38.665Z",
+  "updated": "2026-12-23T10:23:18.272Z",
   "idea": {
     "theme": "asbabun nuzul surat al fajr",
     "feeling": "dunia ini hanya tempat sementara, nanti kita akan kembali kepadaNya. tambahin perasaan capeknya dunia, masalah masalah yang ada di dunia, tapi ketika kita bener benar melakukan kebaikan dan ibadah sesuai pedoman al Quran, maka kita akan kembali dengan bahagia. Kalau kita lali ? capek dunia siksaan akhirat.",
@@ -36,9 +36,14 @@
       "time": "2026-12-23T01:51:38.665Z",
       "by": "orchestrator",
       "message": "Batas revisi otomatis tercapai — periksa catatan reviewer"
+    },
+    {
+      "time": "2026-12-23T10:23:18.272Z",
+      "by": "pemilik",
+      "message": "Ditolak pemilik"
     }
   ],
-  "note": "Batas revisi otomatis tercapai — periksa catatan reviewer",
+  "note": "Ditolak pemilik",
   "script": {
     "title": "Al-Fajr 27–30 (Video Panjang): Dunia Tempat Singgah, Semoga Kita Dipanggil Pulang dengan Lembut",
     "beats": [

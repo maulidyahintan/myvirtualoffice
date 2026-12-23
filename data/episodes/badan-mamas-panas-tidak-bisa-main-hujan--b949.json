@@ -1,7 +1,7 @@
 {
   "id": "badan-mamas-panas-tidak-bisa-main-hujan--b949",
   "created": "2026-12-18T06:14:07.730Z",
-  "modified": "2026-12-23T02:23:36.487Z",
+  "modified": "2026-12-23T10:33:07.647Z",
   "status": "needs_audio",
   "idea": {
     "title": "Badan Mamas Panas, Tidak Bisa Main Hujan! Ibu Usap Kepala dan Baca Doa Rasulullah ﷺ",
@@ -213,6 +213,56 @@
       "time": "2026-12-23T02:23:36.487Z",
       "by": "pembuat-aksi",
       "message": "Aksi baru \"checking-forehead\" sudah tersedia untuk adegan 4; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-23T09:46:52.663Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-23T09:46:57.040Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 14 adegan dengan suara AI gratis (adegan 10, 12 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-23T09:47:06.549Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/14)"
+    },
+    {
+      "time": "2026-12-23T09:47:16.440Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/14)"
+    },
+    {
+      "time": "2026-12-23T09:47:27.596Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/14)"
+    },
+    {
+      "time": "2026-12-23T09:48:08.498Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (4/14)"
+    },
+    {
+      "time": "2026-12-23T09:48:23.161Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 5 diisi suara AI (5/14)"
+    },
+    {
+      "time": "2026-12-23T09:48:23.285Z",
+      "by": "pengisi-suara",
+      "message": "5 adegan diisi suara AI · berhenti: Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±22 jam 12 menit lagi) · rekam sendiri adegan 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16"
+    },
+    {
+      "time": "2026-12-23T10:32:42.954Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 10 diupload"
+    },
+    {
+      "time": "2026-12-23T10:33:07.647Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 10 diupload"
     }
   ],
   "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
@@ -1004,5 +1054,67 @@
       "akhlak anak muslim"
     ],
     "thumbnailText": "Sakit? Sabar & Berdoa"
-  }
+  },
+  "audioPerScene": [
+    "audio/badan-mamas-panas-tidak-bisa-main-hujan--b949-adegan-1-ai-mxzy82b1.wav",
+    "audio/badan-mamas-panas-tidak-bisa-main-hujan--b949-adegan-2-ai-mxzy89xy.wav",
+    "audio/badan-mamas-panas-tidak-bisa-main-hujan--b949-adegan-3-ai-mxzy8ijp.wav",
+    "audio/badan-mamas-panas-tidak-bisa-main-hujan--b949-adegan-4-ai-mxzy9e40.wav",
+    "audio/badan-mamas-panas-tidak-bisa-main-hujan--b949-adegan-5-ai-mxzy9pf9.wav",
+    null,
+    null,
+    null,
+    null,
+    "audio/badan-mamas-panas-tidak-bisa-main-hujan--b949-adegan-10-mxzzv5va.webm",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    2.13,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "aiVoiceModels": {
+    "audio/badan-mamas-panas-tidak-bisa-main-hujan--b949-adegan-1-ai-mxzy82b1.wav": "gemini-3.1-flash-tts-preview",
+    "audio/badan-mamas-panas-tidak-bisa-main-hujan--b949-adegan-2-ai-mxzy89xy.wav": "gemini-3.1-flash-tts-preview",
+    "audio/badan-mamas-panas-tidak-bisa-main-hujan--b949-adegan-3-ai-mxzy8ijp.wav": "gemini-3.1-flash-tts-preview",
+    "audio/badan-mamas-panas-tidak-bisa-main-hujan--b949-adegan-4-ai-mxzy9e40.wav": "gemini-3.1-flash-tts-preview",
+    "audio/badan-mamas-panas-tidak-bisa-main-hujan--b949-adegan-5-ai-mxzy9pf9.wav": "gemini-3.1-flash-tts-preview"
+  },
+  "recordingMode": "per-scene"
 }

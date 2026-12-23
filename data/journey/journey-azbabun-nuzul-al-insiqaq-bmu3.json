@@ -1,8 +1,8 @@
 {
   "id": "journey-azbabun-nuzul-al-insiqaq-bmu3",
-  "status": "needs_script_approval",
+  "status": "needs_review",
   "created": "2026-12-22T09:34:13.083Z",
-  "updated": "2026-12-22T13:36:01.535Z",
+  "updated": "2026-12-23T10:02:49.700Z",
   "idea": {
     "theme": "azbabun nuzul al insiqaq",
     "feeling": "azbabun nuzul al insiqaq",
@@ -100,9 +100,44 @@
       "time": "2026-12-22T13:36:01.535Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-23T09:52:34.838Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui; mengisi suara AI"
+    },
+    {
+      "time": "2026-12-23T09:53:05.482Z",
+      "by": "journey-caption",
+      "message": "Caption ditulis: 9 dari 9 (kata kunci: shalat terlewat saat jalan-jalan bareng keluarga)"
+    },
+    {
+      "time": "2026-12-23T09:53:05.486Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-23T09:56:10.310Z",
+      "by": "pengisi-suara",
+      "message": "7 beat sudah bersuara"
+    },
+    {
+      "time": "2026-12-23T09:56:10.312Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-23T10:02:24.561Z",
+      "by": "animator",
+      "message": "Animasi doodle 7 adegan ditulis (percobaan ke-1)"
+    },
+    {
+      "time": "2026-12-23T10:02:49.700Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
     }
   ],
-  "note": "Naskah siap diperiksa",
+  "note": "Reel & carousel siap ditonton",
   "script": {
     "title": "Al-Insyiqaq 9 & 13: Dua Jenis Gembira Bersama Keluarga",
     "beats": [
@@ -245,5 +280,121 @@
       "Hook: 'dua keluarga gembira' kurang tepat. Ayatnya bercerita tentang dua orang yang sama-sama gembira bersama keluarganya, bukan dua keluarga. Ganti dengan 'dua orang yang sama-sama gembira bersama keluarga'.",
       "Daya sebar: Kejadian Minggu sore di mall sangat khas dan belum ada di postingan sebelumnya. Kalimat 'Ajak keluargamu gembira sampai surga, bukan cuma sampai sore' layak di-screenshot. Ajakan penutupnya berupa doa yang lembut dan tidak meminta share. Suara male cocok untuk naskah ini."
     ]
+  },
+  "captions": {
+    "instagram": {
+      "caption": "Foto keluarganya bagus semua. Tapi di perjalanan pulang, ada yang mengganjal: Ashar tadi belum.\n\nShalat terlewat saat jalan-jalan bareng keluarga sering terjadi tanpa kita sadari. Bukan karena sengaja. Kita cuma terlalu asyik makan, ketawa, dan foto-foto sampai lupa waktu.\n\nDi surat Al-Insyiqaq, Allah menyebut dua orang yang sama-sama gembira bersama keluarga. Yang satu, kelak kembali kepada keluarganya dengan gembira (QS. Al-Insyiqaq: 7–9). Yang lain, gembiranya cuma di dunia, karena dia yakin tidak akan kembali kepada Allah (QS. Al-Insyiqaq: 10–14).\n\nLangkah kecil untuk akhir pekan ini: cek jadwal shalat sebelum berangkat. Saat azan, berhenti sebentar dan shalat berjamaah dulu. Kalau terlanjur lewat, segera shalat begitu ingat (HR. Bukhari no. 597 dan Muslim no. 684). 🤍\n\nKalau jalan-jalan bareng keluarga, biasanya shalat yang paling sering kelewat itu yang mana?",
+      "hashtags": [
+        "shalattepatwaktu",
+        "suratalinsyiqaq",
+        "liburankeluarga",
+        "pengingatdiri",
+        "muslimah"
+      ]
+    },
+    "tiktok": {
+      "caption": "Shalat terlewat saat jalan-jalan bareng keluarga, baru sadar pas sampai rumah? Surat Al-Insyiqaq menyebut dua jenis gembira bersama keluarga, dan nasibnya beda jauh. Kamu biasanya ingat shalat di mall, atau baru ingat pas pulang?",
+      "hashtags": [
+        "shalattepatwaktu",
+        "suratalinsyiqaq",
+        "liburankeluarga",
+        "pengingatdiri"
+      ]
+    },
+    "youtube": {
+      "caption": "Shalat terlewat saat jalan-jalan bareng keluarga, atau lupa shalat Ashar karena keasyikan di mall? Lewat tafsir surat Al-Insyiqaq, kita belajar tentang dua orang yang sama-sama gembira bersama keluarga, tapi akhirnya berbeda. Ada juga cara mengganti shalat yang terlewat dan langkah menjaga shalat saat liburan keluarga.\n\nSumber: QS. Al-Insyiqaq: 7–14; Tafsir Ibnu Katsir; HR. Bukhari no. 597 dan Muslim no. 684.",
+      "hashtags": [
+        "shalattepatwaktu",
+        "suratalinsyiqaq",
+        "liburankeluarga"
+      ],
+      "title": "Shalat Terlewat Saat Jalan-Jalan? Ini Pesan Al-Insyiqaq"
+    },
+    "facebook": {
+      "caption": "Minggu sore di mall bersama pasangan dan anak-anak. Makan bareng, ketawa, foto-foto. Sampai rumah, azan Magrib sudah terdengar. Baru sadar, Ashar terlewat. Shalat terlewat saat jalan-jalan bareng keluarga ternyata bisa terjadi pada siapa saja.\n\nDi surat Al-Insyiqaq, Allah menggambarkan dua orang yang sama-sama gembira bersama keluarga. Yang satu menerima catatan amal dari kanan, lalu kembali kepada keluarganya dengan gembira. Yang lain, dulu juga gembira bersama keluarganya, tapi lupa bahwa dia akan kembali kepada Allah (QS. Al-Insyiqaq: 7–14).\n\nGembira bersama keluarga itu nikmat. Semoga Allah menjaga shalat kita di tengah kesenangan, dan mengumpulkan kita bersama keluarga di surga. Aamiin? 🤲",
+      "hashtags": [
+        "shalattepatwaktu",
+        "keluargamuslim",
+        "suratalinsyiqaq"
+      ]
+    }
+  },
+  "carouselCaptions": {
+    "instagram": {
+      "caption": "Dua jenis gembira bersama keluarga, dan kenapa shalat terlewat saat jalan-jalan bareng keluarga jadi pembedanya.\n\nSlide ini bukan untuk melarang kamu bersenang-senang. Justru Al-Insyiqaq menunjukkan ada gembira yang berlanjut sampai akhirat. Geser pelan-pelan, slide ketujuh berisi langkah praktis untuk akhir pekanmu. 🌿\n\nDari langkah di slide 7, mana yang paling mudah kamu mulai minggu ini?",
+      "hashtags": [
+        "shalattepatwaktu",
+        "suratalinsyiqaq",
+        "liburankeluarga",
+        "muhasabahdiri",
+        "muslimah"
+      ]
+    },
+    "facebook": {
+      "caption": "Catatan kecil untuk kita yang suka jalan-jalan bersama keluarga di akhir pekan.\n\nPernah tidak, shalat terlewat saat jalan-jalan bareng keluarga? Rasanya seharian bahagia, tapi ada yang kurang. Surat Al-Insyiqaq menyebut dua orang yang sama-sama gembira bersama keluarga. Yang satu kembali kepada keluarganya dengan gembira di akhirat. Yang lain gembiranya berhenti di dunia, karena dia yakin tidak akan kembali kepada Allah (QS. Al-Insyiqaq: 7–14; Tafsir Ibnu Katsir).\n\nKita beriman, tapi kita juga bisa lupa. Jadi sebelum berangkat, yuk cek jadwal shalat dan pilih tempat yang ada mushalanya. Semoga Allah mengumpulkan kita kembali bersama keluarga di surga. Aamiin. 🤍",
+      "hashtags": [
+        "shalattepatwaktu",
+        "keluargamuslim",
+        "liburankeluarga"
+      ]
+    },
+    "tiktok": {
+      "caption": "Geser sampai slide terakhir, ada langkah sederhana untuk jalan-jalan akhir pekan ini. Keluargamu biasanya shalat di mana kalau lagi di luar?",
+      "hashtags": [
+        "shalattepatwaktu",
+        "suratalinsyiqaq",
+        "liburankeluarga",
+        "muhasabahdiri"
+      ],
+      "title": "Shalat terlewat saat jalan-jalan bareng keluarga"
+    },
+    "threads": {
+      "caption": "Jujur, pernah nggak shalat terlewat saat jalan-jalan bareng keluarga, terus baru sadar pas sudah di rumah? Baca Al-Insyiqaq bikin aku mikir: ada gembira yang berlanjut sampai akhirat, ada yang berhenti di dunia. Kalian punya trik apa biar shalat tetap jalan waktu liburan keluarga?",
+      "hashtags": [
+        "shalattepatwaktu"
+      ]
+    },
+    "youtube": {
+      "caption": "Assalamu'alaikum, teman-teman. Kali ini kita belajar dari surat Al-Insyiqaq tentang shalat terlewat saat jalan-jalan bareng keluarga. Allah menyebut dua orang yang sama-sama gembira bersama keluarga, tapi nasib akhirnya berbeda jauh, ditambah langkah kecil agar shalat tetap terjaga di akhir pekan. Tulis aamiin kalau kamu juga ingin dikumpulkan lagi bersama keluarga di surga. 🤲",
+      "hashtags": [
+        "shalattepatwaktu",
+        "suratalinsyiqaq",
+        "keluargamuslim"
+      ]
+    }
+  },
+  "audio": [
+    "suara-1-mxzyg0bb.wav",
+    "suara-2-mxzyg8u4.wav",
+    "suara-3-mxzygf8h.wav",
+    "suara-4-mxzyhn24.wav",
+    "suara-5-mxzyi601.wav",
+    "suara-6-mxzyiyhn.wav",
+    "suara-7-mxzyjpvl.wav"
+  ],
+  "audioSeconds": [
+    8.170958333333333,
+    13.290958333333334,
+    10.370958333333334,
+    19.930958333333333,
+    15.970958333333334,
+    12.650958333333334,
+    6.170958333333333
+  ],
+  "voiceModel": "gemini-2.5-flash-preview-tts",
+  "animationKey": "8665bb9e",
+  "files": {
+    "reel": "reel.mp4",
+    "slides": [
+      "slide-01.jpg",
+      "slide-02.jpg",
+      "slide-03.jpg",
+      "slide-04.jpg",
+      "slide-05.jpg",
+      "slide-06.jpg",
+      "slide-07.jpg",
+      "slide-08.jpg"
+    ],
+    "carouselZip": "carousel.zip"
   }
 }

@@ -2,7 +2,7 @@
   "id": "journey-kalau-tidak-punya-hafalan-apa-yang-kita-49li",
   "status": "needs_script_approval",
   "created": "2026-12-18T08:25:49.206Z",
-  "updated": "2026-12-22T13:19:15.713Z",
+  "updated": "2026-12-23T10:25:15.734Z",
   "idea": {
     "theme": "kalau tidak punya hafalan, apa yang kita pegang ?",
     "feeling": "pernah bayangin ga ? kamu tiba-tiba sakit, tidak bisa bergerak, atau tiba tiba…",
@@ -55,6 +55,16 @@
       "time": "2026-12-22T13:19:15.713Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-23T10:24:44.241Z",
+      "by": "pemilik",
+      "message": "Naskah diedit sendiri"
+    },
+    {
+      "time": "2026-12-23T10:25:15.734Z",
+      "by": "pemilik",
+      "message": "Naskah diedit sendiri"
     }
   ],
   "note": "Naskah siap diperiksa",
@@ -63,8 +73,8 @@
     "beats": [
       {
         "kind": "hook",
-        "narration": "Jatuh di tebing, HP mati. Mau baca apa tanpa hafalan? Ada satu kalimat pendek.",
-        "onScreen": "Jatuh di tebing, HP mati. Mau baca apa?"
+        "narration": "Jatuh di tebing, HP mati. Atau mendadak sakit parah. Mau baca apa tanpa hafalan?",
+        "onScreen": "Jatuh di tebing, HP mati. Sakit parah. Mau baca apa?"
       },
       {
         "kind": "feeling",

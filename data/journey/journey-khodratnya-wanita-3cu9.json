@@ -1,8 +1,8 @@
 {
   "id": "journey-khodratnya-wanita-3cu9",
-  "status": "needs_script_approval",
+  "status": "needs_review",
   "created": "2026-12-18T12:09:03.681Z",
-  "updated": "2026-12-22T13:48:47.384Z",
+  "updated": "2026-12-23T10:26:50.847Z",
   "idea": {
     "theme": "khodratnya wanita",
     "feeling": "seharusnya wanita itu menutup aurat, menjaga pakaian dan tingkah lakunya. bukan…",
@@ -75,21 +75,136 @@
       "time": "2026-12-22T13:48:47.384Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-23T09:57:41.002Z",
+      "by": "pemilik",
+      "message": "Minta revisi: ubah hook jadi, misal pujian tentang kecantikan , ngerasa keren karena cantik dan jogetan keren"
+    },
+    {
+      "time": "2026-12-23T09:57:45.651Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-23T09:58:52.906Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-23T10:00:00.841Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-2"
+    },
+    {
+      "time": "2026-12-23T10:01:02.849Z",
+      "by": "orchestrator",
+      "message": "Batas revisi otomatis tercapai — periksa catatan reviewer"
+    },
+    {
+      "time": "2026-12-23T10:02:59.136Z",
+      "by": "pemilik",
+      "message": "Naskah diedit sendiri"
+    },
+    {
+      "time": "2026-12-23T10:05:11.493Z",
+      "by": "pemilik",
+      "message": "Minta revisi: validasi dan langkah kecilnya perbaiki. bingung baca / mengerti bagian validasi. langkah kecilnya fokus ke yang suka jog"
+    },
+    {
+      "time": "2026-12-23T10:05:12.489Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-23T10:05:43.154Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-23T10:06:48.957Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-2"
+    },
+    {
+      "time": "2026-12-23T10:07:55.775Z",
+      "by": "orchestrator",
+      "message": "Batas revisi otomatis tercapai — periksa catatan reviewer"
+    },
+    {
+      "time": "2026-12-23T10:08:43.817Z",
+      "by": "pemilik",
+      "message": "Naskah diedit sendiri"
+    },
+    {
+      "time": "2026-12-23T10:10:13.256Z",
+      "by": "pemilik",
+      "message": "Naskah diedit sendiri"
+    },
+    {
+      "time": "2026-12-23T10:12:10.251Z",
+      "by": "pemilik",
+      "message": "Naskah diedit sendiri"
+    },
+    {
+      "time": "2026-12-23T10:14:23.718Z",
+      "by": "pemilik",
+      "message": "Naskah diedit sendiri"
+    },
+    {
+      "time": "2026-12-23T10:17:26.313Z",
+      "by": "pemilik",
+      "message": "Naskah diedit sendiri"
+    },
+    {
+      "time": "2026-12-23T10:17:32.226Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui; mengisi suara AI"
+    },
+    {
+      "time": "2026-12-23T10:18:12.628Z",
+      "by": "journey-caption",
+      "message": "Caption ditulis: 9 dari 9 (kata kunci: wanita joget di tiktok menurut islam)"
+    },
+    {
+      "time": "2026-12-23T10:18:12.633Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-23T10:20:17.860Z",
+      "by": "pengisi-suara",
+      "message": "7 beat sudah bersuara"
+    },
+    {
+      "time": "2026-12-23T10:20:17.860Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-23T10:26:24.077Z",
+      "by": "animator",
+      "message": "Animasi doodle 7 adegan ditulis (percobaan ke-1)"
+    },
+    {
+      "time": "2026-12-23T10:26:50.847Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
     }
   ],
-  "note": "Naskah siap diperiksa",
+  "note": "Reel & carousel siap ditonton",
   "script": {
-    "title": "Joget Demi Views, yang Datang Komentar Genit: Pelajaran Gelang Kaki & Kerudung dalam QS. An-Nur: 31",
+    "title": "Dipuji Cantik Saat Joget? Pelajaran Gelang Kaki di QS. An-Nur: 31",
     "beats": [
       {
         "kind": "hook",
-        "narration": "“Cantik, DM dong.” Itu yang datang setelah joget semalam. Padahal, bukan itu yang dicari.",
-        "onScreen": "Joget demi views, yang datang komentar genit?"
+        "narration": "“Cantik banget, jogetnya keren!” Seneng ya, dikomen gitu? Dengar cerita ini.",
+        "onScreen": "Joget biar dipuji, yang datang komentar genit?"
       },
       {
         "kind": "feeling",
-        "narration": "Baju ketat, lagu viral, joget di depan kamera HP. Tiap lima menit, cek jumlah penonton. Yang datang, komentar genit orang asing. Padahal, kita cuma pengin dianggap ada.",
-        "onScreen": "Kita cuma pengin dianggap ada"
+        "narration": "Baju ketat, lagu viral, joget di depan kamera. Tiap lima menit, cek penonton. Seneng banget dikomentarin orang. Pingin dipuji dan jadi pusat perhatian.",
+        "onScreen": "Sebenarnya cuma ingin diperhatikan, ingin dipuji cantik"
       },
       {
         "kind": "story",
@@ -99,25 +214,25 @@
       },
       {
         "kind": "verse",
-        "narration": "Allah melarangnya. Jangan hentakkan kaki untuk memamerkan perhiasan yang tersembunyi. Ulurkan kerudung sampai menutup dada. Kembalilah kepada Allah, kalian semua yang beriman, supaya kalian beruntung.",
-        "onScreen": "Ulurkan kerudung sampai dada, jangan pamerkan perhiasan yang tersembunyi",
+        "narration": "Allah melarangnya. Jangan hentakkan kaki, untuk memamerkan perhiasan yang tersembunyi. Ulurkan kerudung, sampai menutup dada. Kembalilah kepada Allah, wahai orang beriman, supaya kalian beruntung.",
+        "onScreen": "Ulurkan kerudung. Jangan pamerkan perhiasan.",
         "arabic": "وَلْيَضْرِبْنَ بِخُمُرِهِنَّ عَلَىٰ جُيُوبِهِنَّ ۖ ... وَلَا يَضْرِبْنَ بِأَرْجُلِهِنَّ لِيُعْلَمَ مَا يُخْفِينَ مِنْ زِينَتِهِنَّ ۚ وَتُوبُوا إِلَى اللَّهِ جَمِيعًا أَيُّهَ الْمُؤْمِنُونَ لَعَلَّكُمْ تُفْلِحُونَ",
         "source": "QS. An-Nur: 31 (sebagian)"
       },
       {
         "kind": "feeling",
-        "narration": "Coba kita renungkan. Bunyi gelang kaki saja Allah atur. Bagaimana dengan joget kita di depan kamera? Ajakan kembalinya pun untuk semua, laki-laki juga.",
-        "onScreen": "Bunyi gelang kaki saja Allah atur. Apalagi gerak tubuh kita di depan kamera."
+        "narration": "Bunyi gelang kaki saja Allah larang. Apalagi joget kita di depan kamera? Pakaian yang memamerkan aurat di social media, bersolek untuk orang asing yang bahkan kita tidak tau siapa mereka.",
+        "onScreen": "Gelang kaki saja Allah atur. Apalagi joget kita?"
       },
       {
         "kind": "step",
-        "narration": "Sebelum posting, tanya diri, aku mau dilihat siapa? Kalau bajunya belum menutup, ganti dulu. Kalau kita yang menonton, geser saja.",
+        "narration": "Sebelum posting, tanya diri, aku mau dilihat siapa? Ini bermanfaat tidak ? Berapa banyak dosa dari satu postingan ini ? Apa akhir yang aku butuhkan ? Tahan dulu. lalu coba renungkan lagi.",
         "onScreen": "Sebelum posting, tanya: aku mau dilihat siapa?"
       },
       {
         "kind": "cta",
-        "narration": "Pintu taubat Allah masih terbuka. Ya Allah, jaga aku dari ingin dilihat selain oleh-Mu.",
-        "onScreen": "Ya Allah, jaga aku dari ingin dilihat selain oleh-Mu."
+        "narration": "Yuk kita perbaiki diri, dan jangan lupa doa. \"Ya Allah, jangan jadikan aku ingin dipuji dan diperhatikan, kecuali karena-Mu.\"",
+        "onScreen": "Ya Allah, jangan jadikan aku ingin dipuji, kecuali karena-Mu."
       }
     ],
     "evidences": [
@@ -133,13 +248,13 @@
     "slides": [
       {
         "kind": "cover",
-        "title": "Joget demi views, yang datang komentar genit?",
-        "body": "“Cantik, DM dong.” Padahal, bukan itu yang dicari."
+        "title": "Joget biar dipuji, yang datang komentar genit?",
+        "body": "“Cantik banget, jogetnya!” Tapi dulu, ada gelang kaki yang dilarang berbunyi."
       },
       {
         "kind": "body",
         "title": "Kejadiannya akrab sekali",
-        "body": "Baju ketat, lagu viral, joget di depan kamera HP. Tiap lima menit cek jumlah penonton. Yang datang? Komentar genit dari orang asing. Risih, kecewa. Padahal kita cuma pengin dianggap ada."
+        "body": "Baju ketat, lagu viral, joget di depan kamera HP. Tiap lima menit cek jumlah like. Kita cuma ingin dipuji cantik. Yang datang malah komentar genit dari orang asing."
       },
       {
         "kind": "body",
@@ -150,33 +265,33 @@
       {
         "kind": "verse",
         "title": "Allah melarangnya dalam Al-Qur'an",
-        "body": "\"Ulurkan kerudung sampai menutup dada… Jangan hentakkan kaki untuk memamerkan perhiasan yang tersembunyi. Kembalilah kepada Allah, kalian semua yang beriman, supaya kalian beruntung.\"",
+        "body": "\"Ulurkan kerudung sampai menutup dada… Jangan hentakkan kaki untuk memamerkan perhiasan yang tersembunyi. Kembalilah kepada Allah, wahai orang-orang beriman, supaya kalian beruntung.\"",
         "arabic": "وَلْيَضْرِبْنَ بِخُمُرِهِنَّ عَلَىٰ جُيُوبِهِنَّ ۖ ... وَلَا يَضْرِبْنَ بِأَرْجُلِهِنَّ لِيُعْلَمَ مَا يُخْفِينَ مِنْ زِينَتِهِنَّ ۚ وَتُوبُوا إِلَى اللَّهِ جَمِيعًا أَيُّهَ الْمُؤْمِنُونَ لَعَلَّكُمْ تُفْلِحُونَ",
         "source": "QS. An-Nur: 31 (sebagian)"
       },
       {
         "kind": "body",
         "title": "Renungkan",
-        "body": "Bunyi gelang kaki saja Allah atur. Apalagi gerak tubuh kita di depan kamera."
+        "body": "Gelang kaki saja Allah atur. Apalagi joget kita?"
       },
       {
         "kind": "body",
         "title": "Untuk kita semua",
-        "body": "Ayat ini tidak ditutup dengan celaan, tapi dengan ajakan kembali kepada Allah untuk semua orang beriman. Perempuan yang tampil, dan laki-laki yang menonton.",
-        "source": "QS. An-Nur: 31"
+        "body": "Ayat ini tidak ditutup dengan celaan, tapi dengan ajakan taubat. Ajakan taubatnya untuk semua orang beriman. Yang tampil, juga yang menonton.",
+        "source": "QS. An-Nur: 31 (akhir ayat)"
       },
       {
         "kind": "body",
         "title": "Satu langkah hari ini",
-        "body": "Sebelum posting, tanya diri: aku mau dilihat siapa? Kalau bajunya belum menutup, ganti dulu. Kalau gerakannya untuk cari perhatian, tahan dulu. Video lama yang bikin nggak tenang, boleh diarsipkan. Kalau kita yang menonton, geser saja."
+        "body": "Sebelum joget di depan kamera, tanya diri: aku mau dilihat siapa? Kalau aurat belum tertutup, ganti dulu. Kalau gerakannya untuk cari perhatian, tahan dulu. Video joget yang lama, pelan-pelan diarsipkan."
       },
       {
         "kind": "cta",
         "title": "Pulang kepada Allah",
-        "body": "Mari pulang kepada Allah. Pintu taubat Allah masih terbuka. Ya Allah, jaga aku dari ingin dilihat selain oleh-Mu."
+        "body": "Mari pulang kepada Allah. Pintu taubat Allah masih terbuka. Ya Allah, jangan jadikan aku ingin dipuji dan diperhatikan, kecuali karena-Mu."
       }
     ],
-    "caption": "\\\"Cantik, DM dong.\\\" Itu yang datang setelah joget semalam. Baju ketat dipilih, lagu viral diputar, lalu tiap lima menit kita cek jumlah penonton. Tapi yang datang cuma komentar genit dari orang yang tidak kita kenal. Risih, kecewa. Padahal, kita cuma pengin dianggap ada.\\n\\nDulu, sebagian perempuan sengaja menghentakkan kaki supaya bunyi gelang kakinya terdengar orang (Tafsir Ibnu Katsir). Allah melarangnya dalam QS. An-Nur: 31. Di ayat yang sama, Allah meminta kerudung diulurkan sampai menutup dada.\\n\\nKalau bunyi gelang kaki saja Allah atur, bagaimana dengan gerak tubuh kita di depan kamera? Ayat itu pun ditutup dengan ajakan yang lembut: \\\"Kembalilah kepada Allah, kalian semua yang beriman, supaya kalian beruntung.\\\" Ajakan itu untuk kita semua, yang tampil dan yang menonton.\\n\\nMari pulang kepada Allah pelan-pelan, dan berdoa dengan bahasa kita sendiri: Ya Allah, jaga aku dari ingin dilihat selain oleh-Mu.",
+    "caption": "\"Cantik banget, jogetnya!\" Senang, ya, akhirnya diperhatikan? Kita pilih baju ketat, putar lagu viral, lalu tiap lima menit cek jumlah like. Kita cuma ingin dipuji cantik. Yang datang malah komentar genit dari orang yang tidak kita kenal.\n\nDulu, sebagian perempuan sengaja menghentakkan kaki supaya bunyi gelang kakinya terdengar orang (Tafsir Ibnu Katsir). Allah melarangnya dalam QS. An-Nur: 31. Di ayat yang sama, Allah meminta kerudung diulurkan sampai menutup dada.\n\nKalau bunyi gelang kaki saja Allah atur, bagaimana dengan joget kita di depan kamera? Ayat itu ditutup dengan ajakan yang lembut: \"Kembalilah kepada Allah, wahai orang-orang beriman, supaya kalian beruntung.\" Ajakan taubat itu untuk semua orang beriman. Yang tampil, juga yang menonton.\n\nMari pulang kepada Allah pelan-pelan, dan berdoa dengan bahasa kita sendiri: Ya Allah, jangan jadikan aku ingin dipuji dan diperhatikan, kecuali karena-Mu.",
     "hashtags": [
       "muslimah",
       "hijrah",
@@ -194,21 +309,139 @@
       "jagadiri",
       "tasniejourney"
     ],
-    "shortTitle": "Joget Demi Views, yang Datang Komentar Genit? Ayat Gelang Kaki QS. An-Nur 31",
+    "shortTitle": "Joget Biar Dipuji Cantik? Ayat Gelang Kaki di QS. An-Nur 31",
     "voice": "male"
   },
   "review": {
-    "decision": "approved",
-    "shariaScore": 9,
-    "shareScore": 8,
+    "decision": "revise",
+    "shariaScore": 8,
+    "shareScore": 6,
     "notes": [
-      "Syariat aman: teks Arab QS. An-Nur: 31 (bagian kerudung, hentakan kaki, dan ajakan taubat) sesuai mushaf, termasuk penulisan أَيُّهَ. Narasi setia pada maknanya. Keterangan gelang kaki memang ada di Tafsir Ibnu Katsir.",
-      "Hook dari potongan komentar 'Cantik, DM dong.' bentuknya berbeda dari semua hook sebelumnya, 14 kata, dan memberi alasan untuk terus menonton. Tidak ada kalimat template.",
-      "Beat cta + slide cta + teks layar + caption: doa 'Ya Allah, jaga aku dari ingin dilihat selain oleh-Mu' agak janggal diucapkan. Usulan: 'Ya Allah, cukupkan aku dengan penilaian-Mu, bukan penilaian orang.' atau 'Ya Allah, jaga aku dari haus dilihat orang.'",
-      "Caption: hapus sisa escape \\\\\\\" dan \\\\n. Pakai tanda kutip biasa dan baris baru sungguhan.",
-      "Visual hook & beat feeling pertama: jangan tampilkan perempuan berjoget, tubuh, atau pakaian ketat (termasuk siluet). Pakai layar HP, ikon komentar, ring light, cahaya, atau alam.",
-      "Beat story (opsional): tambahkan 'di masa jahiliyah' supaya penonton paham ini kebiasaan sebelum Islam, sesuai teks tafsirnya.",
-      "Teks layar beat verse sedikit panjang. Usulan: 'Ulurkan kerudung. Jangan pamerkan yang tersembunyi.'"
+      "SYARIAT – Dalil sudah benar: teks Arab QS. An-Nur: 31 sesuai mushaf, maknanya setia, dan penjelasan gelang kaki memang ada di Tafsir Ibnu Katsir (perempuan jahiliyah menghentakkan kaki agar gelang kakinya terdengar, lalu dikiaskan ke wewangian). Tidak ada hadits lemah, tidak ada visual tokoh, dan tidak ada huruf Arab di narasi. Yang perlu dirapikan hanya ketelitian kata di bawah ini.",
+      "SYARIAT/AKURASI – Slide cover: 'ada gelang kaki yang dilarang berbunyi'. Yang dilarang adalah sengaja menghentakkan kaki untuk pamer, bukan bunyi gelangnya. Ganti dengan: 'Dulu, ada hentakan kaki yang Allah larang.' Begitu juga beat feeling ke-2 dan slide 'Renungkan': ganti 'Bunyi gelang kaki saja Allah atur' dengan 'Hentakan kaki saja Allah atur. Apalagi joget kita?'",
+      "SYARIAT – Slide 'Satu langkah hari ini': 'Sebelum joget di depan kamera, tanya diri…' terkesan joget di kamera tetap boleh asal sudah ganti baju. Samakan dengan narasi: 'Sebelum posting, tanya diri: aku mau dilihat siapa?'",
+      "VOICE – Suara 'male' kurang cocok. Materinya soal aurat dan joget perempuan, dan narasinya memakai 'kita' ('Kita cuma ingin dipuji', 'Ya Allah, jaga aku dari haus dipuji orang'). Diucapkan suara laki-laki, kesannya laki-laki sedang menasihati perempuan, jadi terasa menggurui dan mudah memancing debat di komentar. Ganti ke 'female' supaya terasa seperti teman sesama perempuan yang ikut bercermin.",
+      "NADA – Beat feeling ke-1: 'Yang datang malah komentar genit.' Kalimat ini bisa terbaca seolah komentar genit itu salah si perempuan, padahal yang berkomentar juga salah. Ubah fokusnya ke rasa kosong setelah dipuji, misalnya: 'Like-nya ramai. Tapi kok hati tetap kosong, ya?' Atau, kalau komentar genit tetap dipakai, tambahkan di beat feeling ke-2 bahwa yang berkomentar juga diajak taubat. Ini sudah tersirat di 'yang menonton', jadi cukup dipertegas.",
+      "HOOK – Penutup hook 'Ada ayat soal gelang kaki.' polanya sama dengan banyak naskah terbaru ('Ada ayat tentang…', 'Ada satu ayat untukmu', 'Ada kisah untukmu', 'Ada janji Allah…'). Pakai bentuk lain yang lebih mengejutkan, misalnya: '“Cantik banget, jogetnya!” Dulu, Allah pernah menegur hentakan kaki.' Teks layar hook juga perlu diselaraskan: pilih satu, kutipan pujian atau pertanyaan joget, jangan dua gagasan berbeda.",
+      "BAHASA – Beat verse: 'Jangan hentakkan kaki, untuk memamerkan perhiasan yang tersembunyi.' Kalimat ini sudah cukup jelas. Tapi 'Kembalilah kepada Allah, wahai orang beriman, supaya kalian beruntung' menghilangkan kata 'semua' (jamii'an). Tulis: 'Kembalilah kepada Allah, kalian semua yang beriman, supaya beruntung.' Dengan begitu beat berikutnya ('untuk semua orang beriman') punya dasar langsung di terjemahan.",
+      "BAHASA – Beat step: 'Video joget yang lama, pelan-pelan diarsipkan.' Kalimatnya pasif dan agak kaku. Ganti dengan: 'Video joget yang lama? Pelan-pelan arsipkan, ya.'",
+      "KEKUATAN – Topiknya baru dan tidak mirip postingan sebelumnya. Gambaran 'cek jumlah like tiap lima menit' khas untuk masalah ini. Kalimat CTA 'Ya Allah, jaga aku dari haus dipuji orang' layak di-screenshot. Pertahankan."
     ]
+  },
+  "captions": {
+    "instagram": {
+      "caption": "Komentar \"cantik banget\" itu rasanya manis. Tapi kenapa kita sampai menunggunya tiap lima menit?\n\nKalau kamu pernah bertanya soal wanita joget di TikTok menurut Islam, renungan ini dimulai dari satu benda kecil: gelang kaki.\n\nBaju ketat, lagu viral, kamera HP sudah siap. Kita cuma ingin dilihat dan dipuji. Rasa itu kita kenal semua.\n\nDulu, sebagian perempuan sengaja menghentakkan kaki supaya gelang kakinya berbunyi dan orang menoleh (Tafsir Ibnu Katsir). Allah melarangnya di QS. An-Nur: 31. Ayat itu lalu ditutup dengan ajakan pulang: \"Kembalilah kepada Allah, wahai orang beriman, supaya kalian beruntung.\"\n\nSebelum posting berikutnya, coba tanya diri: aku mau dilihat siapa? Kalau ragu, tahan dulu.\n\nKamu biasanya posting karena ingin berbagi, atau karena ingin ditanggapi? 🤍",
+      "hashtags": [
+        "muslimah",
+        "pengingatdiri",
+        "auratwanita",
+        "menutupaurat",
+        "tabarruj"
+      ]
+    },
+    "tiktok": {
+      "caption": "Wanita joget di TikTok menurut Islam, ternyata ada pelajarannya dari gelang kaki di QS. An-Nur: 31. Sebelum posting, kamu pernah tanya ke diri sendiri: aku mau dilihat siapa?",
+      "hashtags": [
+        "pengingatdiri",
+        "auratwanita",
+        "menutupaurat",
+        "tabarruj"
+      ]
+    },
+    "youtube": {
+      "caption": "Wanita joget di TikTok menurut Islam: dulu ada perempuan yang sengaja menghentakkan kaki supaya gelang kakinya berbunyi, dan Allah melarangnya. Renungan untuk kita yang tergoda pamer aurat di sosmed demi ingin dipuji cantik, ditutup dengan ajakan taubat dan doa pendek.\nSumber: QS. An-Nur: 31 (sebagian); Tafsir Ibnu Katsir, QS. An-Nur: 31",
+      "hashtags": [
+        "auratwanita",
+        "menutupaurat",
+        "annur31"
+      ],
+      "title": "Wanita joget di TikTok? Pelajaran gelang kaki An-Nur 31"
+    },
+    "facebook": {
+      "caption": "Banyak yang bertanya, bagaimana wanita joget di TikTok menurut Islam? Coba kita mulai dari cerita lama tentang sebuah gelang kaki.\n\nDulu, sebagian perempuan sengaja menghentakkan kaki saat berjalan. Tujuannya satu: supaya bunyi gelangnya terdengar dan orang menoleh (Tafsir Ibnu Katsir). Allah melarangnya dalam QS. An-Nur: 31. Kalau bunyi gelang kaki saja Allah atur, bagaimana dengan joget kita di depan kamera, dengan baju yang memperlihatkan aurat, untuk orang asing yang tidak kita kenal?\n\nTapi ayat itu tidak ditutup dengan celaan. Allah menutupnya dengan ajakan: \"Kembalilah kepada Allah, wahai orang beriman, supaya kalian beruntung.\" Ya Allah, jangan jadikan kami ingin dipuji dan diperhatikan, kecuali karena-Mu. Aamiin 🤲",
+      "hashtags": [
+        "muslimah",
+        "auratwanita",
+        "menutupaurat"
+      ]
+    }
+  },
+  "carouselCaptions": {
+    "instagram": {
+      "caption": "Wanita joget di TikTok menurut Islam: 8 slide tentang gelang kaki yang Allah larang berbunyi di QS. An-Nur: 31.\n\nAda satu hal yang sering terlewat dari ayat ini. Ayatnya tidak ditutup dengan celaan, tapi dengan ajakan taubat untuk semua orang beriman. Yang tampil, juga yang menonton. Geser pelan-pelan, slide terakhir berisi doa pendek untukmu.\n\nDari pertanyaan di slide 7, mana yang paling susah kamu jawab dengan jujur? 🌿",
+      "hashtags": [
+        "muslimah",
+        "pengingatdiri",
+        "auratwanita",
+        "menutupaurat",
+        "tabarruj"
+      ]
+    },
+    "facebook": {
+      "caption": "Catatan kecil hari ini tentang wanita joget di TikTok menurut Islam, dan sebuah gelang kaki.\n\nDulu, sebagian perempuan menghentakkan kaki supaya gelangnya berbunyi dan orang menoleh. Allah melarangnya di QS. An-Nur: 31, dan di ayat yang sama meminta kerudung diulurkan sampai menutup dada. Saya jadi bercermin. Berapa kali kita joget di depan kamera, lalu sibuk menghitung like, padahal yang datang malah komentar genit dari orang asing?\n\nUntungnya, ayat itu ditutup dengan pintu yang terbuka: ajakan pulang kepada Allah untuk semua orang beriman. Ya Allah, jangan jadikan kami ingin dipuji dan diperhatikan, kecuali karena-Mu. Aamiin 🤍",
+      "hashtags": [
+        "muslimah",
+        "auratwanita",
+        "menutupaurat"
+      ]
+    },
+    "tiktok": {
+      "caption": "Geser sampai slide terakhir, ada doa pendek di sana. Kamu lebih sering jadi yang tampil, atau yang menonton? 🌿",
+      "hashtags": [
+        "pengingatdiri",
+        "auratwanita",
+        "menutupaurat",
+        "tabarruj"
+      ],
+      "title": "Wanita joget di TikTok menurut Islam (QS. An-Nur 31)"
+    },
+    "threads": {
+      "caption": "Lagi merenungkan soal wanita joget di TikTok menurut Islam. Dulu ada perempuan yang menghentakkan kaki supaya gelang kakinya berbunyi, dan Allah melarangnya di QS. An-Nur: 31. Menurutmu, apa sebenarnya yang kita cari dari pujian orang yang bahkan tidak kita kenal?",
+      "hashtags": [
+        "auratwanita"
+      ]
+    },
+    "youtube": {
+      "caption": "Assalamu'alaikum, teman-teman 🤍 Slide kali ini tentang wanita joget di TikTok menurut Islam, lewat kisah gelang kaki yang Allah larang berbunyi di QS. An-Nur: 31 (Tafsir Ibnu Katsir). Ayatnya ditutup dengan ajakan taubat untuk semua orang beriman, yang tampil maupun yang menonton. Tulis aamiin di kolom komentar kalau kamu juga sedang belajar berhenti mengejar pujian.",
+      "hashtags": [
+        "auratwanita",
+        "menutupaurat",
+        "annur31"
+      ]
+    }
+  },
+  "audio": [
+    "suara-1-mxzzc6lb.wav",
+    "suara-2-mxzzcd07.wav",
+    "suara-3-mxzzch8j.wav",
+    "suara-4-mxzzcp63.wav",
+    "suara-5-mxzzcvpy.wav",
+    "suara-6-mxzzeks9.wav",
+    "suara-7-mxzzeqte.wav"
+  ],
+  "audioSeconds": [
+    8.04,
+    14.12,
+    9.12,
+    18.4,
+    15.4,
+    18.64,
+    12.84
+  ],
+  "voiceModel": "gemini-3.1-flash-tts-preview",
+  "animationKey": "f3881ea0",
+  "files": {
+    "reel": "reel.mp4",
+    "slides": [
+      "slide-01.jpg",
+      "slide-02.jpg",
+      "slide-03.jpg",
+      "slide-04.jpg",
+      "slide-05.jpg",
+      "slide-06.jpg",
+      "slide-07.jpg",
+      "slide-08.jpg"
+    ],
+    "carouselZip": "carousel.zip"
   }
 }

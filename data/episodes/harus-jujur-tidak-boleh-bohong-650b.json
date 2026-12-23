@@ -1,7 +1,7 @@
 {
   "id": "harus-jujur-tidak-boleh-bohong-650b",
   "created": "2026-12-18T06:58:21.355Z",
-  "modified": "2026-12-23T01:08:32.163Z",
+  "modified": "2026-12-23T10:40:47.677Z",
   "status": "needs_audio",
   "idea": {
     "title": "harus jujur tidak boleh bohong",
@@ -93,6 +93,31 @@
       "time": "2026-12-23T01:08:32.163Z",
       "by": "orchestrator",
       "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-23T10:33:59.495Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 14 diupload"
+    },
+    {
+      "time": "2026-12-23T10:34:17.520Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 14 diupload"
+    },
+    {
+      "time": "2026-12-23T10:40:44.025Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-23T10:40:47.597Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 15 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-23T10:40:47.677Z",
+      "by": "pengisi-suara",
+      "message": "0 adegan diisi suara AI · berhenti: Jatah suara AI gratis hari ini sudah habis (±10 adegan per model per hari); terisi lagi besok pukul 15.00 WIB (±21 jam 19 menit lagi) · rekam sendiri adegan 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16"
     }
   ],
   "twin": "harus-jujur-tidak-boleh-bohong-4601",
@@ -754,5 +779,42 @@
       "cerita anak usia 4-6 tahun"
     ],
     "thumbnailText": "Kenapa Harus Jujur?"
-  }
+  },
+  "audioPerScene": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    "audio/harus-jujur-tidak-boleh-bohong-650b-adegan-14-mxzzwpae.webm",
+    null,
+    null
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    2.132,
+    null,
+    null
+  ],
+  "recordingMode": "per-scene"
 }

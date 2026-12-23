@@ -2,7 +2,7 @@
   "id": "journey-janji-allah-ada-kemudahan-setelah-kesuli-9x26",
   "status": "failed",
   "created": "2026-12-19T12:29:49.854Z",
-  "updated": "2026-12-22T12:13:53.197Z",
+  "updated": "2026-12-23T10:41:23.715Z",
   "idea": {
     "theme": "janji allah ada kemudahan setelah kesulitan",
     "feeling": "lagi ada di fase sulit ? uda mulai nyerah ? suudzon sama allah ? kenapa ya kok…",
@@ -50,9 +50,24 @@
       "time": "2026-12-22T12:13:53.197Z",
       "by": "pengisi-suara",
       "message": "Suara berhenti di beat 1: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara AI gratis hari ini sudah habis (±10 adegan per model per hari); terisi lagi besok pukul 15.00 WIB (±19 jam 46 menit lagi)"
+    },
+    {
+      "time": "2026-12-23T10:41:14.046Z",
+      "by": "pemilik",
+      "message": "Dilanjutkan dari langkah terakhir"
+    },
+    {
+      "time": "2026-12-23T10:41:16.883Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-23T10:41:23.715Z",
+      "by": "pengisi-suara",
+      "message": "Suara berhenti di beat 2: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 19 menit lagi)"
     }
   ],
-  "note": "Suara berhenti di beat 1: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara AI gratis hari ini sudah habis (±10 adegan per model per hari); terisi lagi besok pukul 15.00 WIB (±19 jam 46 menit lagi)",
+  "note": "Suara berhenti di beat 2: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 19 menit lagi)",
   "script": {
     "title": "Janji Allah: Bersama Kesulitan Ada Kemudahan (Al-Insyirah 5–6), untuk yang sedang ingin menyerah",
     "beats": [
@@ -266,5 +281,24 @@
         "husnudzon"
       ]
     }
-  }
+  },
+  "audio": [
+    "suara-1-my005vf0.wav",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "audioSeconds": [
+    5.6109583333333335,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "voiceModel": "gemini-2.5-flash-preview-tts"
 }
