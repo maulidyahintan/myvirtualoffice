@@ -260,6 +260,8 @@ export const SCENE_PROPS = [
  * Friend only: slipping-paper-under-door (holding an umbrella over his head, squats before a house's front door at his
  * right, slides a small folded paper into the gap under the door, then stands up and runs off home with little steps;
  * the door and the paper are drawn with him).
+ * Mother only: giving-medicine-spoon (sits on the edge of a bed, Mamas at her right, slowly pours pink syrup from a
+ * small bottle into a little spoon, then gently holds the spoon out in front of his mouth; the bed is drawn with her).
  */
 export const ACTIONS = [
   'holding',
@@ -354,6 +356,7 @@ export const ACTIONS = [
   'shaking-sock-off-head',
   'removing-sock-from-cat',
   'slipping-paper-under-door',
+  'giving-medicine-spoon',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;
