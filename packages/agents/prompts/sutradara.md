@@ -365,6 +365,10 @@ oleh template animasi Remotion milik channel.
   mengusapkan badannya ke kaki Mamas dengan senang; Mochi dan kaus kakinya IKUT TERGAMBAR, jadi JANGAN tambahkan
   "mochi" di characters, expression "calm" atau "happy"). Cocok di living-room atau bedroom-night saat Mochi bermain kaus
   kaki sampai kepalanya tersangkut, untuk cerita menolong binatang dengan lembut dan sabar.
+- Mamas saja: `holding-paper-boat` (duduk di kasur memegang perahu kertas kecil bertuliskan "Cepat sembuh, Mamas!"
+  dengan kedua tangan, menatapnya sambil tersenyum, lalu meletakkannya pelan di dekat bantal; perahu dan bantalnya
+  IKUT TERGAMBAR, expression "happy" atau "calm"; di bedroom-night/bedroom-storm otomatis di atas kasur). Cocok saat
+  Mamas sedang sakit dan menerima hadiah kecil dari teman, untuk cerita saling mendoakan dan berterima kasih.
 - Mamas saja: `pressing-hands-on-window` (terlihat dari luar lewat kaca jendela yang basah hujan: pelan-pelan
   menempelkan kedua telapak tangan di kaca dan menatap keluar ke arah Ali, bahunya turun dengan helaan napas, kepalanya
   sedikit tertunduk sementara tetes hujan mengalir di kaca; jendelanya IKUT TERGAMBAR dan menutupi kaki, jadi Ali

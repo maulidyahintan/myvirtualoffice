@@ -115,6 +115,8 @@ import { SockedCat } from './SockedCat';
 import { windowArms, windowLook, windowShoulderDropPx } from './pressingHandsOnWindow';
 import { WetWindowPane } from './WetWindowPane';
 import { HELD_TO_HOLDER_TRANSFORM, heldArmPose, holdLean, holdLook, holdingArms } from './holdingFriendsArm';
+import { PLACED_BOAT_POINT, boatArms, boatLook, isBoatPlaced } from './holdingPaperBoat';
+import { BedsidePillow, PaperBoat, PlacedPaperBoat } from './PaperBoat';
 import { isSquatting, runHome, slipBodyTransform, slipLook, slippingPaperArms, squatTimelineFrames } from './slippingPaper';
 import { FrontDoor, HeldUmbrella, SlippedPaper } from './FrontDoorNote';
 
@@ -491,6 +493,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return pettingArms(r.actionFrames ?? f);
     case 'removing-sock-from-cat':
       return removingSockArms(r.actionFrames ?? f);
+    case 'holding-paper-boat':
+      return boatArms(r.actionFrames ?? f, f);
     case 'pressing-hands-on-window':
       return windowArms(r.actionFrames ?? f);
     case 'tiptoeing-dizzy':
@@ -610,7 +614,9 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     miring += meal.headTiltDeg;
     turun += meal.headDropPx;
   }
-  const sitting = huggingKnees || underBlanket || stacking || drawing !== null || schedule !== null || yawn !== null || tvFrames !== null || duck !== null || meal !== null;
+  // holding the get-well paper boat he sits on the bed, the pillow beside him
+  const boatFrames = r.action === 'holding-paper-boat' ? (r.actionFrames ?? f) : null;
+  const sitting = huggingKnees || underBlanket || stacking || drawing !== null || schedule !== null || yawn !== null || tvFrames !== null || duck !== null || meal !== null || boatFrames !== null;
   const craving = r.action === 'craving';
   const blocksCollapsing = r.action === 'blocks-collapsing';
   // looking down: sad, reading, hugging the knees; a little down at the treat or the blocks
@@ -637,6 +643,14 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   if (meal) {
     gazeX = meal.gazeX;
     gazeDown = meal.gazeY;
+  }
+  // the eyes on the paper boat: at the chest, then beside the pillow
+  if (boatFrames !== null) {
+    const look = boatLook(boatFrames);
+    miring += look.headTiltDeg;
+    turun += look.headDropPx;
+    gazeX = look.gazeX;
+    gazeDown = look.gazeY;
   }
   // shaking hands, the child looks at the friend whose hand it holds
   if (r.action === 'shaking-hands') gazeX = r.handshakeSide ?? 1;
@@ -926,7 +940,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   if (fallingAsleep) faceExpression = FALLING_ASLEEP_FACE;
   if (tidy?.satisfied) faceExpression = 'happy';
   if (washing && washing.proud > PROUD_SMILE_FROM) faceExpression = 'happy';
-  if (petFrames !== null) faceExpression = 'happy';
+  if (petFrames !== null || boatFrames !== null) faceExpression = 'happy';
   if (sockFrames !== null && isSockOff(sockFrames)) faceExpression = 'happy';
   let faceMouth = yawnFrames === null ? r.mulut : yawnMouth(r.mulut, yawnFrames);
   // eating: the mouth opens round for the spoon, then chews softly (while talking it follows the words)
@@ -1009,6 +1023,8 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {annoyed ? <ScatteredBlocks /> : null}
       {drawing ? <GrassPatch /> : null}
       {brushing ? <BrushingSink /> : null}
+      {boatFrames === null ? null : <BedsidePillow />}
+      {boatFrames !== null && isBoatPlaced(boatFrames) ? <PlacedPaperBoat x={PLACED_BOAT_POINT.x} y={PLACED_BOAT_POINT.y} /> : null}
 
       {/* kaki & sandal */}
       {wudhu ? <BareLegs k={k} id={id} footLiftPx={wudhu.footLiftPx} /> : null}
@@ -1040,7 +1056,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       <ShirtShading light={k.bajuTerang} dark={k.bajuGelap} />
 
       {r.action === 'wearing-backpack' ? <BackpackStraps /> : null}
-      {huggingKnees || underBlanket || yawn || duck ? <SittingLegs k={k} id={id} /> : null}
+      {huggingKnees || underBlanket || yawn || duck || boatFrames !== null ? <SittingLegs k={k} id={id} /> : null}
       {swingFrames === null ? null : <SwingSeat />}
       {swingFrames === null ? null : <SwingLegs k={k} id={id} shinDeg={shinAngle(swingFrames)} />}
       {craving ? <CravingTreat item={r.heldItem ?? 'chocolate-cake'} f={f} /> : null}
@@ -1263,6 +1279,7 @@ export function heldItemArt(r: RigProps): React.ReactNode {
   if (r.action === 'eating-rice-right-hand') return <RiceSpoon elapsed={r.actionFrames ?? r.f} />;
   if (r.action === 'writing-schedule') return <Crayon color={crayonColor(r.actionFrames ?? r.f)} />;
   if (r.action === 'brushing-teeth') return <Toothbrush elapsed={r.actionFrames ?? r.f} />;
+  if (r.action === 'holding-paper-boat') return isBoatPlaced(r.actionFrames ?? r.f) ? null : <PaperBoat />;
   return washingHandArt(r);
 }
 
