@@ -44,3 +44,4 @@ export * from './dalil.ts';
 export * from './paintedBackgrounds.ts';
 export * from './missingAudio.ts';
 export * from './studioOrder.ts';
+export * from './qariRecitation.ts';

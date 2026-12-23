@@ -5,6 +5,7 @@
 //   npm run kantor -- sutradara <id>
 //   npm run kantor -- render <id>
 //   npm run kantor -- suara-ai <id> [adegan]  (isi adegan yang belum direkam dengan suara AI gratis)
+//   npm run kantor -- suara-qari <id>   (isi ayat hafalan yang belum direkam dengan bacaan qari Al-Husary)
 //   npm run kantor -- aksi-baru-episode <id> [aksi…]  (buat satu per satu semua aksi baru yang diminta episode ini)
 //   npm run kantor -- revisi-adegan <id> <adegan> "arahan"  (perbaiki satu adegan + render pratinjaunya)
 //   npm run kantor -- ilustrasi <id> [adegan]  (gambar AI gratis untuk adegan penting; nomor adegan = gambar ulang)
@@ -36,6 +37,7 @@
 import './env.ts';
 import { CHAT_AGENTS, contentDuration, getEpisode, autoShortsCount, listEpisodes, setStatus, STATUS_LABEL, markDone, markBusy, addChatMessage, type ChatAgent, aiJobMarker, isBusy, shortsSplitMarker, parseSceneSelection, PRODUCT_TYPES, getJourneyPost, setJourneyStatus, journeyDriveMarker, JOURNEY_SHEET_MARKER, metricsMarker, type Background, isJourneyAutoPlatform, JOURNEY_AUTO_PLATFORMS, journeyUploadMarker } from '@kantor/shared';
 import { replyToChat } from './chat.ts';
+import { fillQariRecitations } from './qariRecitation.ts';
 import { uninstallScheduler, installScheduler, runDailyResearchIfDue } from './automation.ts';
 import { makeProduct, redrawProduct, runDailyProductIfDue } from './productMaker.ts';
 import { makeJourneyPosts, makeLongJourneyVideo, researchJourney, writeJourney } from './journey.ts';
@@ -223,6 +225,8 @@ async function main() {
     case 'ai-voice':
     case 'suara-ai':
       return oneAtATime(need(arg1), () => fillAiVoices(arg1, arg2 ? Number(arg2) : undefined));
+    case 'suara-qari':
+      return oneAtATime(need(arg1), () => fillQariRecitations(arg1));
     case 'aksi-baru':
       return runMarked(`aksi-${need(arg1)}`, () => buildActionRequest(arg1));
     case 'aksi-baru-episode': {

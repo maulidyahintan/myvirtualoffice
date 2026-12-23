@@ -64,6 +64,10 @@ import {
   evidenceText,
   explainAgentError,
   isLiveOnFacebook,
+  QARI_NAME,
+  isQariRecording,
+  qariUnavailableReason,
+  versesWithoutRecording,
 } from '@kantor/shared';
 import {
   regenerateMetadata,
@@ -77,6 +81,7 @@ import {
   requestRevision,
   requestVideoRevision,
   fillAiVoices,
+  fillQariRecitations,
   generateIllustrations,
   reviseOneScene,
   editSceneText,
@@ -690,6 +695,28 @@ function PanelIlustrasi({ ep }: { ep: Episode }) {
   );
 }
 
+/** Tombol isi ayat hafalan yang kosong dengan bacaan qari; rekaman sendiri tetap bisa dipakai untuk ayat mana pun. */
+function IsiBacaanQari({ ep }: { ep: Episode }) {
+  if (ep.idea.type !== 'memorization') return null;
+  const alasan = qariUnavailableReason(ep);
+  const kosong = versesWithoutRecording(ep).length;
+  if (!alasan && !kosong) return null;
+  if (isBusy(aiJobMarker(ep.id))) return <p className="kecil muted">📖 Sedang mengambil bacaan {QARI_NAME}…</p>;
+  if (alasan) return <p className="kecil muted">📖 Bacaan qari: {alasan}.</p>;
+  return (
+    <form action={fillQariRecitations} className="stack" style={{ gap: 4 }}>
+      <Id id={ep.id} />
+      <SubmitButton type="submit" className="sekunder" teksProses="Mengambil bacaan…">
+        📖 Isi {kosong} ayat kosong dengan bacaan {QARI_NAME}
+      </SubmitButton>
+      <span className="kecil muted">
+        Efek suara anak (lebih tinggi & pelan) tetap dipasang saat render. Ayat yang sudah direkam sendiri tidak diganti, dan tiap ayat masih
+        bisa diganti rekamanmu.
+      </span>
+    </form>
+  );
+}
+
 function RekamanPerAdegan({ ep }: { ep: Episode }) {
   const hafalan = ep.idea.type === 'memorization';
   const satuan = hafalan ? 'Ayat' : 'Adegan';
@@ -726,6 +753,7 @@ function RekamanPerAdegan({ ep }: { ep: Episode }) {
             <b>
               {per[i] ? '✅' : '⬜'} {d.title}
             </b>
+            {per[i] && hafalan && isQariRecording(per[i]) ? <span className="label-suara">📖 {QARI_NAME}</span> : null}
             {per[i] && ep.aiVoiceScenes?.[i] ? (
               <span className="label-suara ai">🤖 suara AI{aiVoiceModelNote(ep.aiVoiceModels?.[per[i]])}</span>
             ) : null}
@@ -1014,6 +1042,7 @@ function PanelAksi({ ep, jadwalTerlaluDekat = false }: { ep: Episode; jadwalTerl
           </Link>
           <PilihModeRekam ep={ep} />
           <IsiSuaraAi ep={ep} />
+          <IsiBacaanQari ep={ep} />
           {effectiveRecordingMode(ep) === 'per-scene' ? <RekamanPerAdegan ep={ep} /> : <RekamanBagian ep={ep} />}
           <form action={renderVideo}>
             <Id id={ep.id} />

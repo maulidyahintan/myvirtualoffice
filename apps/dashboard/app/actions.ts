@@ -61,6 +61,9 @@ import {
   BACKGROUNDS,
   CHARACTERS,
   aiJobMarker,
+  QARI_NAME,
+  qariUnavailableReason,
+  versesWithoutRecording,
   aiVoiceInProgress,
   needsHumanVoice,
   setAiVoiceProgress,
@@ -788,6 +791,17 @@ export async function fillAiVoices(form: FormData) {
   setAiVoiceProgress(id, pertama);
   addLog(id, 'pemilik', adegan ? `Minta adegan ${adegan} diisi suara AI` : 'Minta semua adegan kosong diisi suara AI satu per satu');
   runOfficeCommand(adegan ? ['suara-ai', id, String(adegan)] : ['suara-ai', id], id);
+  segarkan(id);
+}
+
+/** Isi ayat hafalan yang belum direkam dengan bacaan qari; efek suara anak tetap dipasang saat render. */
+export async function fillQariRecitations(form: FormData) {
+  const id = teks(form, 'id');
+  if (isBusy(aiJobMarker(id))) return;
+  const ep = getEpisode(id);
+  if (qariUnavailableReason(ep) || !versesWithoutRecording(ep).length) return;
+  addLog(id, 'pemilik', `Minta ayat yang kosong diisi bacaan ${QARI_NAME}`);
+  runOfficeCommand(['suara-qari', id], id);
   segarkan(id);
 }
 
