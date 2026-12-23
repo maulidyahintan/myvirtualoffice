@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { journeyFileUrl, monthTitle, openSections, shortWhen, toggleSectionHref, postLabel, voiceSummary } from './journeyView';
+import { journeyFileUrl, longVideoMark, monthTitle, openSections, shortCount, shortWhen, toggleSectionHref, postLabel, voiceSummary } from './journeyView';
 
 describe('shortWhen', () => {
   it('shows the day, date and time in Indonesian', () => {
@@ -50,5 +50,30 @@ describe('voiceSummary', () => {
   it('is not mixed when one voice reads every beat', () => {
     expect(voiceSummary([{ voiceUrl: 'a', isOwn: true }, { voiceUrl: 'b', isOwn: true }]).isMixed).toBe(false);
     expect(voiceSummary([{ voiceUrl: 'a', isOwn: false }, { isOwn: false }]).isMixed).toBe(false);
+  });
+});
+
+describe('longVideoMark', () => {
+  const reel = { id: 'reel', status: 'posted' };
+  const long = (status: string) => ({ id: `long-${status}`, status, format: 'long', sourceId: 'reel' });
+
+  it('tells whether an approved reel has its long video, and how far it is', () => {
+    expect(longVideoMark(reel, [reel])).toBe('none');
+    expect(longVideoMark(reel, [reel, long('needs_script_approval')])).toBe('making');
+    expect(longVideoMark(reel, [reel, long('failed')])).toBe('making');
+    expect(longVideoMark(reel, [reel, long('rejected')])).toBe('rejected');
+    expect(longVideoMark(reel, [reel, long('rejected'), long('ready'), long('posted')])).toBe('posted');
+  });
+
+  it('marks nothing on a long video or a reel not approved yet', () => {
+    expect(longVideoMark(long('posted'), [])).toBeUndefined();
+    expect(longVideoMark({ id: 'x', status: 'needs_review' }, [])).toBeUndefined();
+  });
+});
+
+describe('shortCount', () => {
+  it('writes big view counts short, in Indonesian', () => {
+    expect(shortCount(950)).toBe('950');
+    expect(shortCount(1234)).toMatch(/^1,2\s?rb$/);
   });
 });

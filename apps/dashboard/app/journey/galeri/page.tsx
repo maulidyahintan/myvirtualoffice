@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { JOURNEY_STATUS_LABEL, journeyGallery, listJourneyPosts, type JourneyPost } from '@kantor/shared';
+import { JOURNEY_STATUS_LABEL, isLongJourney, journeyGallery, listJourneyPosts, type JourneyPost } from '@kantor/shared';
 import { JourneyPlatformIcons } from '@/components/JourneyPlatformIcons';
 import { journeyFileUrl, shortWhen } from '@/lib/journeyView';
 
@@ -17,11 +17,13 @@ function Thumbnail({ post }: { post: JourneyPost }) {
 
 function Tile({ post }: { post: JourneyPost }) {
   const files = post.files!;
+  // a long YouTube video is one video file, not a reel with a carousel
+  const isLong = isLongJourney(post);
   return (
-    <div className="galeri-kotak">
+    <div className={isLong ? 'galeri-kotak galeri-panjang' : 'galeri-kotak'}>
       <Link href={`/journey/${post.id}`} className="galeri-sampul" title="Buka detail konten">
         <Thumbnail post={post} />
-        {files.reel ? <span className="galeri-tanda">▶ Reel</span> : null}
+        {files.reel ? <span className="galeri-tanda">{isLong ? '🎞️ Video panjang' : '▶ Reel'}</span> : null}
       </Link>
       <div className="stack" style={{ gap: 6, padding: '10px 12px 12px' }}>
         <Link href={`/journey/${post.id}`} className="galeri-judul">
@@ -35,7 +37,7 @@ function Tile({ post }: { post: JourneyPost }) {
         <div className="row" style={{ gap: 6 }}>
           {files.reel ? (
             <a className="tombol sekunder kecil" href={journeyFileUrl(post, files.reel, true)}>
-              ⬇️ Reel
+              ⬇️ {isLong ? 'Video' : 'Reel'}
             </a>
           ) : null}
           {files.carouselZip ? (
@@ -55,7 +57,7 @@ export default function JourneyGalleryPage() {
     <div className="stack">
       <div>
         <h1>🖼️ Galeri</h1>
-        <div className="muted">Semua reel & carousel yang sudah jadi. Unduh langsung dari kotaknya, atau klik gambarnya untuk membuka detail konten.</div>
+        <div className="muted">Semua reel, carousel & video panjang yang sudah jadi. Unduh langsung dari kotaknya, atau klik gambarnya untuk membuka detail konten.</div>
       </div>
       {posts.length ? (
         <div className="galeri">

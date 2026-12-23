@@ -55,3 +55,35 @@ export function voiceSummary(beats: readonly { voiceUrl?: string; isOwn: boolean
   const ai = beats.filter((beat) => beat.voiceUrl && !beat.isOwn).length;
   return { own, ai, missing: beats.length - own - ai, isMixed: own > 0 && ai > 0 };
 }
+
+/** Where an approved reel stands with its long YouTube video. */
+export type LongVideoMark = 'posted' | 'making' | 'rejected' | 'none';
+
+/** The chip of each long-video mark on a reel's card (icon and one word), and what it says on hover. */
+export const LONG_VIDEO_MARK: Record<LongVideoMark, { icon: string; title: string }> = {
+  posted: { icon: '✅ Panjang', title: 'Video panjangnya sudah tayang' },
+  making: { icon: '⏳ Panjang', title: 'Video panjangnya sedang dibuat' },
+  rejected: { icon: '🚫 Panjang', title: 'Video panjangnya ditolak' },
+  none: { icon: '○ Panjang', title: 'Belum ada video panjang' },
+};
+
+type MarkedPost = { id: string; status: string; format?: string; sourceId?: string };
+/** A reel with several long videos shows the furthest one. */
+const MARK_ORDER: readonly LongVideoMark[] = ['posted', 'making', 'rejected'];
+
+/**
+ * The long-video mark of a reel: posted, in the making (a failed one too: it is tried again), rejected, or none;
+ * undefined for a long video or a reel not approved yet, which no long video is made from.
+ */
+export function longVideoMark(reel: MarkedPost, posts: readonly MarkedPost[]): LongVideoMark | undefined {
+  if (reel.format === 'long' || (reel.status !== 'ready' && reel.status !== 'posted')) return undefined;
+  const marks = new Set<LongVideoMark>(
+    posts.filter((p) => p.format === 'long' && p.sourceId === reel.id).map((p) => (p.status === 'posted' || p.status === 'rejected' ? p.status : 'making')),
+  );
+  return MARK_ORDER.find((mark) => marks.has(mark)) ?? 'none';
+}
+
+/** "1,2 rb" views, short as Indonesian apps write them. */
+export function shortCount(count: number): string {
+  return new Intl.NumberFormat('id-ID', { notation: 'compact', maximumFractionDigits: 1 }).format(count);
+}

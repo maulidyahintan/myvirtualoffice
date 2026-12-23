@@ -182,6 +182,19 @@ h3 { font-family: var(--font-ui); font-weight: 700; font-size: 15px; letter-spac
 }
 .kartu:hover { transform: translateY(-2px); box-shadow: var(--bayang-angkat); border-color: #d9cdb6; }
 .kartu .judul { font-weight: 700; line-height: 1.3; margin-bottom: 6px; }
+/* a reel and a long video must not be mistaken for each other on the board */
+.kartu-format { font-size: 11px; font-weight: 800; letter-spacing: 0.6px; text-transform: uppercase; margin-bottom: 6px; }
+.kartu-reel { border-left: 5px solid #e8806a; }
+.kartu-reel .kartu-format { color: #c4553f; }
+.kartu-panjang { background: linear-gradient(160deg, #2f2a58, #46386e); border: 1px solid #2f2a58; border-left: 8px solid #f2c25c; color: #f7f1e6; }
+.kartu-panjang:hover { border-color: #2f2a58; border-left-color: #f2c25c; }
+.kartu-panjang .kartu-format { color: #f2c25c; }
+.kartu-panjang .muted { color: rgba(247, 241, 230, 0.72); }
+.tanda-panjang { font-size: 12px; font-weight: 700; line-height: 1.5; padding: 1px 9px; border-radius: 99px; border: 1px solid var(--line); background: #fff; color: #5a5470; white-space: nowrap; }
+.tanda-panjang.tanda-posted { background: #e6f4ea; border-color: #b7dcc2; color: #1f6b3a; }
+.tanda-panjang.tanda-making { background: #fff4dd; border-color: #f0d79c; color: #8a5a00; }
+.tanda-panjang.tanda-none { border-style: dashed; }
+.tanda-panjang.tanda-rejected { background: #fdeaea; border-color: #f1c0c0; color: #a33a3a; }
 
 .badge {
   display: inline-block;
@@ -592,6 +605,10 @@ main:has(.halaman-papan) { padding-bottom: 20px; }
 .galeri-sampul:hover { filter: brightness(1.06); }
 .galeri-tanda { position: absolute; left: 8px; bottom: 8px; background: rgba(0, 0, 0, 0.6); color: #fff; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 99px; }
 .galeri-judul { font-weight: 700; line-height: 1.3; text-decoration: none; color: var(--ink); }
+.galeri-panjang { border-left: 6px solid #f2c25c; }
+.galeri-panjang .galeri-tanda { background: #2f2a58; color: #f2c25c; }
+/* the 16:9 picture shown whole in the 4:5 tile, not cropped */
+.galeri-panjang .galeri-sampul video { object-fit: contain; }
 
 /* in-place editing of a script's words: a pencil beside the text, ✓ / ✕ while typing */
 .inline-edit { display: inline; }

@@ -6,6 +6,7 @@ import {
   JOURNEY_SECTIONS,
   JOURNEY_STATUS_LABEL,
   isBusy,
+  isLongJourney,
   isoToLocal,
   journeyReport,
   listJourneyPosts,
@@ -16,7 +17,7 @@ import {
 import { AutoRefresh } from '@/components/AutoRefresh';
 import { JourneyPlatformIcons } from '@/components/JourneyPlatformIcons';
 import { SubmitButton } from '@/components/SubmitButton';
-import { FOLDED_JOURNEY_SECTIONS, openSections, shortWhen, toggleSectionHref, postLabel } from '@/lib/journeyView';
+import { FOLDED_JOURNEY_SECTIONS, LONG_VIDEO_MARK, longVideoMark, openSections, shortCount, shortWhen, toggleSectionHref, postLabel } from '@/lib/journeyView';
 import { proposeJourneyIdeas } from './actions';
 
 export const dynamic = 'force-dynamic';
@@ -33,10 +34,14 @@ function badgeClass(status: JourneyStatus): string {
   return 'badge';
 }
 
-function PostCard({ post }: { post: JourneyPost }) {
+/** A post on the board: a reel and a long video look clearly apart; an approved reel shows its long video's mark. */
+function PostCard({ post, posts }: { post: JourneyPost; posts: readonly JourneyPost[] }) {
   const showPlatforms = post.status === 'ready' || post.status === 'posted';
+  const isLong = isLongJourney(post);
+  const mark = longVideoMark(post, posts);
   return (
-    <Link href={`/journey/${post.id}`} className="kartu">
+    <Link href={`/journey/${post.id}`} className={isLong ? 'kartu kartu-panjang' : 'kartu kartu-reel'}>
+      <div className="kartu-format">{isLong ? '🎞️ Video panjang · 16:9' : '📱 Reel · 9:16'}</div>
       <div className="judul">{postLabel(post)}</div>
       <div className="kecil muted" style={{ marginBottom: 6 }}>
         {post.idea.theme}
@@ -44,6 +49,16 @@ function PostCard({ post }: { post: JourneyPost }) {
       <div className="row" style={{ gap: 6 }}>
         <span className={badgeClass(post.status)}>{JOURNEY_STATUS_LABEL[post.status]}</span>
         {showPlatforms ? <JourneyPlatformIcons post={post} /> : null}
+        {mark ? (
+          <span className={`tanda-panjang tanda-${mark}`} title={LONG_VIDEO_MARK[mark].title}>
+            {LONG_VIDEO_MARK[mark].icon}
+          </span>
+        ) : null}
+        {!isLong && post.youtubeViews ? (
+          <span className="kecil muted" title="Tayangan di YouTube">
+            👁 {shortCount(post.youtubeViews.count)}
+          </span>
+        ) : null}
       </div>
       {post.scheduledFor && post.status === 'ready' ? <div className="kecil muted" style={{ marginTop: 6 }}>📅 {shortWhen(post.scheduledFor)}</div> : null}
     </Link>
@@ -161,7 +176,7 @@ export default async function JourneyDashboardPage({ searchParams }: { searchPar
               </h3>
               <div className="kolom-isi">
                 {shown.map((post) => (
-                  <PostCard key={post.id} post={post} />
+                  <PostCard key={post.id} post={post} posts={posts} />
                 ))}
                 {shown.length === 0 ? <div className="kecil muted">—</div> : null}
               </div>
