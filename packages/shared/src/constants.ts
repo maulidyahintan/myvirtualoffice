@@ -251,6 +251,9 @@ export const SCENE_PROPS = [
  * Mamas only: petting-cat (squats down beside Mochi at his right, giggling softly, and slowly strokes its back with one
  * hand again and again while Mochi shuts its eyes, content; his cap is speckled with droplets from Mochi's sneeze;
  * Mochi is drawn with him).
+ * Mochi only: shaking-sock-off-head (crawls out from under a blanket on a sofa with Mamas's blue sock over its head,
+ * then shakes its head side to side a few times, funnily, trying to get it off, but the sock stays on, its floppy toe
+ * swinging; the sofa, blanket and sock are drawn with it).
  * Mamas only: removing-sock-from-cat (squats in front of Mochi, whose head is stuck in a blue sock, and with both hands
  * slowly and gently draws the sock up until it comes off; Mochi shakes its head for a moment, then happily rubs its
  * body against his legs; Mochi and the sock are drawn with him).
@@ -345,6 +348,7 @@ export const ACTIONS = [
   'jumping-on-bed',
   'pointing-over-fence',
   'petting-cat',
+  'shaking-sock-off-head',
   'removing-sock-from-cat',
 ] as const;
 
