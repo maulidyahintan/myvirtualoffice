@@ -1,5 +1,14 @@
 import { describe, expect, it } from 'vitest';
-import { PAINTED_BACKGROUNDS, backgroundsToPaint, isPaintedBackgroundsOn, paintedBackgroundKey, paintedBackgroundVideos } from './paintedBackgrounds.ts';
+import {
+  CLOSING_BACKGROUND,
+  OPENING_BACKGROUND,
+  PAINTED_BACKGROUNDS,
+  backgroundsToPaint,
+  isPaintedBackgroundsOn,
+  paintedBackgroundKey,
+  paintedBackgroundVideos,
+  videoBackgrounds,
+} from './paintedBackgrounds.ts';
 
 const sources = {
   'lib.js': 'export const W = 1920;',
@@ -54,5 +63,19 @@ describe('painting modules', () => {
     const dir = path.join(import.meta.dirname, '..', '..', 'video', 'motlab', 'backgrounds');
     const missing = PAINTED_BACKGROUNDS.filter((id) => !fs.existsSync(path.join(dir, `${id}.js`)));
     expect(missing).toEqual([]);
+  });
+});
+
+describe('videoBackgrounds', () => {
+  it('paints the opening, closing and cover places along with the scenes, once each', () => {
+    expect(videoBackgrounds(['kitchen', 'garden', 'kitchen'], 'yard', false)).toEqual([OPENING_BACKGROUND, CLOSING_BACKGROUND, 'yard', 'kitchen']);
+  });
+
+  it('paints only the opening and closing cards of a memorization video, whose verses have their own page', () => {
+    expect(videoBackgrounds(['mosque'], undefined, true)).toEqual([OPENING_BACKGROUND, CLOSING_BACKGROUND]);
+  });
+
+  it('uses painted places for the opening and closing cards', () => {
+    expect(PAINTED_BACKGROUNDS).toEqual(expect.arrayContaining([OPENING_BACKGROUND, CLOSING_BACKGROUND]));
   });
 });

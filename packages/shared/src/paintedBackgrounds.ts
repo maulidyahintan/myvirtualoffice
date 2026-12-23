@@ -62,3 +62,16 @@ export function paintedBackgroundVideos(
   }
   return videos;
 }
+
+/** The places of the opening card and the closing card, the same in every Tasnie Kids video. */
+export const OPENING_BACKGROUND: Background = 'garden';
+export const CLOSING_BACKGROUND: Background = 'night-sky';
+
+/**
+ * Every background a video shows, for painting: the opening and closing cards and the cover always, the scenes
+ * only in story videos (a memorization video draws its verses on its own page).
+ */
+export function videoBackgrounds(sceneBackgrounds: readonly Background[], cover: Background | undefined, isMemorization: boolean): Background[] {
+  const shown = [OPENING_BACKGROUND, CLOSING_BACKGROUND, ...(cover ? [cover] : []), ...(isMemorization ? [] : sceneBackgrounds)];
+  return [...new Set(shown)];
+}

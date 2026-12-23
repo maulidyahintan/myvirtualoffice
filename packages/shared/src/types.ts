@@ -400,6 +400,8 @@ export interface ThumbnailProps {
   accent?: string;
   /** Text on the right and characters on the left (alternates between episodes for variety). */
   mirror?: boolean;
+  /** The painted Motlab clip of `background`, shown in place of the drawn one (as in the video's scenes). */
+  backgroundVideo?: BackgroundVideo;
 }
 
 /** Single publish time in a day, for specific format or all. */

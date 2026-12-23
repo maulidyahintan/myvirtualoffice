@@ -1,9 +1,24 @@
 import React from 'react';
 import { AbsoluteFill, Img, staticFile } from 'remotion';
-import type { ThumbnailProps } from '@kantor/shared/types';
+import type { BackgroundVideo, ThumbnailProps } from '@kantor/shared/types';
 import { Backdrop, DARK_BACKGROUNDS } from './backgrounds/Backdrop';
+import { VideoBackdrop } from './backgrounds/VideoBackdrop';
 import { CharacterFigure, CHARACTER_SCALE } from './characters/CharacterFigure';
 import { titleFont, textFont } from './theme';
+
+const THUMBNAIL_WIDTH = 1280;
+const STAGE_WIDTH = 1920;
+
+/** The painted clip of the place when there is one (its first frame, as in the video), else the drawn place. */
+const ThumbnailBackdrop: React.FC<{ background: ThumbnailProps['background']; video?: BackgroundVideo }> = ({ background, video }) =>
+  video ? (
+    // the clip is painted at stage size: shrink it to the 1280x720 cover
+    <div style={{ position: 'absolute', left: 0, top: 0, transform: `scale(${THUMBNAIL_WIDTH / STAGE_WIDTH})`, transformOrigin: '0 0' }}>
+      <VideoBackdrop video={video} />
+    </div>
+  ) : (
+    <Backdrop id={background} />
+  );
 
 // 1280x720. Teks besar di satu sisi, tokoh di sisi lain; label & warna aksen menandai playlist.
 // Jujur: tidak ada efek clickbait.
@@ -17,6 +32,7 @@ export const Thumbnail: React.FC<ThumbnailProps> = ({
   badge,
   accent = '#2F6F5E',
   mirror = false,
+  backgroundVideo,
 }) => {
   // an illustration is treated as a light picture (soft pastel style)
   const gelap = !illustration && DARK_BACKGROUNDS.includes(background);
@@ -39,7 +55,7 @@ export const Thumbnail: React.FC<ThumbnailProps> = ({
         {illustration ? (
           <Img src={staticFile(illustration)} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
         ) : (
-          <Backdrop id={background} />
+          <ThumbnailBackdrop background={background} video={backgroundVideo} />
         )}
       </AbsoluteFill>
       <AbsoluteFill

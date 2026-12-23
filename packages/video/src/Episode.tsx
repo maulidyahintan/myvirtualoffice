@@ -11,7 +11,8 @@ import {
   type CalculateMetadataFunction,
 } from 'remotion';
 import { getAudioData, getAudioDurationInSeconds } from '@remotion/media-utils';
-import type { EpisodeVideoProps, MemorizationVideo } from '@kantor/shared/types';
+import type { Background, BackgroundVideo, EpisodeVideoProps, MemorizationVideo } from '@kantor/shared/types';
+import { CLOSING_BACKGROUND, OPENING_BACKGROUND } from '@kantor/shared/paintedBackgrounds';
 import { FPS, FORMAT_SPEC, INTRO_MUSIC_GAIN } from '@kantor/shared/constants';
 import { HOOK_SECONDS } from '@kantor/shared/shortsHook';
 import { audibleSeconds, introMusicPlaybackRate, introOutroFrames, openingAndClosingFrames, sceneFrames, memorizationFrames, memorizationSegments, totalFrames } from '@kantor/shared/timing';
@@ -19,6 +20,7 @@ import { SceneView, stageStyle, clampCamera } from './SceneView';
 import { VerseView } from './Memorization';
 import { memorizationCheer } from './memorizationProgress';
 import { Backdrop } from './backgrounds/Backdrop';
+import { VideoBackdrop } from './backgrounds/VideoBackdrop';
 import { CharacterFigure } from './characters/CharacterFigure';
 import { ExpressionEffect } from './Effects';
 import { Logo } from './brand/Logo';
@@ -55,6 +57,10 @@ const Panggung: React.FC<{ children: React.ReactNode; zoom?: number }> = ({ chil
   return <div style={stageStyle(clampCamera({ x: 975, y: 540, z: zoom }, width, height), width, height)}>{children}</div>;
 };
 
+/** The opening/closing place: its painted Motlab clip when the render has one, else the drawn place. */
+const CardBackdrop: React.FC<{ id: Background; video?: BackgroundVideo }> = ({ id, video }) =>
+  video ? <VideoBackdrop video={video} /> : <Backdrop id={id} />;
+
 /** Posisi karakter di intro/outro: [kiri, tinggi] per karakter, beda untuk 16:9 dan 9:16. */
 const SUSUNAN = {
   standard: { mother: [560, 640], mamas: [980, 440], mochi: [1280, 260] },
@@ -63,7 +69,7 @@ const SUSUNAN = {
   short: { mother: [690, 520], mamas: [960, 360], mochi: [1120, 200] },
 } as const;
 
-const Intro: React.FC<{ seriesName: string; title: string; durasi: number }> = ({ seriesName, title, durasi }) => {
+const Intro: React.FC<{ seriesName: string; title: string; durasi: number; backgroundVideo?: BackgroundVideo }> = ({ seriesName, title, durasi, backgroundVideo }) => {
   const frame = useCurrentFrame();
   const { width, height } = useVideoConfig();
   const vertikal = height > width;
@@ -73,7 +79,7 @@ const Intro: React.FC<{ seriesName: string; title: string; durasi: number }> = (
   return (
     <AbsoluteFill>
       <Panggung zoom={zoom}>
-        <Backdrop id="garden" />
+        <CardBackdrop id={OPENING_BACKGROUND} video={backgroundVideo} />
         <div style={{ position: 'absolute', left: susun.mother[0], top: 980 - susun.mother[1] }}>
           <CharacterFigure id="mother" expression="happy" bicara={false} tinggi={susun.mother[1]} offset={20} lihatX={1} masuk={vertikal ? 'muncul' : 'kiri'} />
         </div>
@@ -235,7 +241,7 @@ const EndScreenFrames: React.FC<{ appear: number }> = ({ appear }) => (
   </AbsoluteFill>
 );
 
-const Outro: React.FC<{ cheer?: { title: string; subtitle: string } }> = ({ cheer }) => {
+const Outro: React.FC<{ cheer?: { title: string; subtitle: string }; backgroundVideo?: BackgroundVideo }> = ({ cheer, backgroundVideo }) => {
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
   const vertikal = height > width;
@@ -245,7 +251,7 @@ const Outro: React.FC<{ cheer?: { title: string; subtitle: string } }> = ({ chee
   return (
     <AbsoluteFill style={{ opacity: a }}>
       <Panggung>
-        <Backdrop id="night-sky" />
+        <CardBackdrop id={CLOSING_BACKGROUND} video={backgroundVideo} />
         <div style={{ position: 'absolute', left: susun.mother[0], top: 980 - susun.mother[1] }}>
           <CharacterFigure id="mother" expression="happy" bicara={false} tinggi={susun.mother[1]} offset={15} lambai masuk="ada" />
         </div>
@@ -405,7 +411,7 @@ export const Episode: React.FC<EpisodeVideoProps> = ({
       {/* Shorts have no intro (0 frames): a zero-length Sequence is invalid in Remotion */}
       {intro > 0 ? (
         <Sequence durationInFrames={intro} name="Intro">
-          <Intro seriesName={seriesName} title={title} durasi={intro} />
+          <Intro seriesName={seriesName} title={title} durasi={intro} backgroundVideo={backgroundVideos?.[OPENING_BACKGROUND]} />
         </Sequence>
       ) : null}
 
@@ -421,6 +427,7 @@ export const Episode: React.FC<EpisodeVideoProps> = ({
         <Sequence from={mulai - TRANSISI} durationInFrames={outro} name="Outro">
           <Outro
             cheer={memorization ? memorizationCheer(memorization.surahName, memorization.verses.filter((v) => v.number > 0).length) : undefined}
+            backgroundVideo={backgroundVideos?.[CLOSING_BACKGROUND]}
           />
         </Sequence>
       ) : null}

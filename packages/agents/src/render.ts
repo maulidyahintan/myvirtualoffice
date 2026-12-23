@@ -31,6 +31,7 @@ import {
   type VideoMusic,
   faceStyleOf,
   isPaintedBackgroundsOn,
+  videoBackgrounds,
   type ThumbnailProps,
   type SpeechAlignment,
 } from '@kantor/shared';
@@ -367,9 +368,12 @@ export async function renderEpisode(ep: Episode, onLine?: (s: string) => void): 
   // efek karakter / efek hafalan sudah mengatur nada → nada episode tidak ditumpuk lagi
   const pakaiEfek = ep.characterEffects !== false && (ep.idea.type === 'memorization' || ep.recordingMode === 'per-scene');
   const nada = pakaiEfek ? 0 : (ep.voicePitch ?? 0);
-  // painted Motlab backgrounds behind the same characters (story videos; a failed painting keeps the drawn one)
-  const backgroundVideos =
-    ep.idea.type !== 'memorization' && isPaintedBackgroundsOn(cfg) ? await preparePaintedBackgrounds(ep.scenes.map((scene) => scene.background), onLine) : undefined;
+  const cover = thumbnailPlan(ep, ep.metadata?.thumbnailText ?? ep.script?.title ?? ep.idea.title, cfg);
+  // painted Motlab backgrounds behind the same characters: the scenes of story videos, the opening and closing
+  // cards and the cover (a failed painting keeps the drawn one)
+  const backgroundVideos = isPaintedBackgroundsOn(cfg)
+    ? await preparePaintedBackgrounds(videoBackgrounds(ep.scenes.map((scene) => scene.background), cover.background, ep.idea.type === 'memorization'), onLine)
+    : undefined;
   const props: KnownKeys<EpisodeVideoProps> = {
     channelName: cfg.channelName,
     title: ep.script?.title ?? ep.idea.title,
@@ -393,9 +397,10 @@ export async function renderEpisode(ep: Episode, onLine?: (s: string) => void): 
 
   // each playlist has its own look and episodes vary within it (see thumbnailPlan)
   const thumbProps: KnownKeys<ThumbnailProps> = {
-    ...thumbnailPlan(ep, ep.metadata?.thumbnailText ?? props.title, cfg),
+    ...cover,
     characterLooks: cfg.characterLooks,
     faceStyle: faceStyleOf(cfg),
+    backgroundVideo: backgroundVideos?.[cover.background],
   };
   const thumbPropsFile = path.join(dir, `${ep.id}.thumb.json`);
   fs.writeFileSync(thumbPropsFile, JSON.stringify(thumbProps));
@@ -521,10 +526,13 @@ export async function renderCompilationVideo(ep: Episode, onLine?: (s: string) =
 export async function renderThumbnail(ep: Episode, onLine?: (s: string) => void): Promise<string> {
   const cfg = loadConfig();
   const dir = ensureDir(paths.renders());
+  const cover = thumbnailPlan(ep, ep.metadata?.thumbnailText ?? ep.idea.title, cfg);
+  const backgroundVideos = isPaintedBackgroundsOn(cfg) ? await preparePaintedBackgrounds([cover.background], onLine) : undefined;
   const thumbProps: KnownKeys<ThumbnailProps> = {
-    ...thumbnailPlan(ep, ep.metadata?.thumbnailText ?? ep.idea.title, cfg),
+    ...cover,
     characterLooks: cfg.characterLooks,
     faceStyle: faceStyleOf(cfg),
+    backgroundVideo: backgroundVideos?.[cover.background],
   };
   const thumbPropsFile = path.join(dir, `${ep.id}.thumb.json`);
   fs.writeFileSync(thumbPropsFile, JSON.stringify(thumbProps));

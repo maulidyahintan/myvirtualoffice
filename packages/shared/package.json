@@ -12,6 +12,7 @@
     "./subtitleTiming": "./src/subtitleTiming.ts",
     "./shortsSelection": "./src/shortsSelection.ts",
     "./shortsHook": "./src/shortsHook.ts",
+    "./paintedBackgrounds": "./src/paintedBackgrounds.ts",
     "./notifications": "./src/notifications.ts",
     "./productContent": "./src/productContent.ts",
     "./speechAlignment": "./src/speechAlignment.ts",
