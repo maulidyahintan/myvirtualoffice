@@ -1,9 +1,9 @@
 import { describe, expect, it } from 'vitest';
 import type { JourneyPost } from './journey.ts';
-import { longVideoMadeOn, nextLongVideoSlot, nextLongVideoSource } from './journeyLong.ts';
+import { LONG_VIDEO_QUEUE_SIZE, longVideoSources, longVideosInMaking, longVideosToStart, nextLongVideoSlot, nextLongVideoSource, youtubeVideoId } from './journeyLong.ts';
 
 const script = { title: 't', beats: [], evidences: [], slides: [], caption: '', hashtags: [], shortTitle: 's' };
-type P = Pick<JourneyPost, 'id' | 'status' | 'scheduledFor' | 'format' | 'sourceId' | 'script' | 'created'>;
+type P = Pick<JourneyPost, 'id' | 'status' | 'scheduledFor' | 'format' | 'sourceId' | 'script' | 'created' | 'youtubeViews' | 'compilation'>;
 const post = (id: string, over: Partial<P> = {}): P => ({ id, status: 'ready', scheduledFor: '2026-12-22T05:00', script, created: '2026-12-21T01:00:00Z', ...over });
 
 describe('nextLongVideoSlot', () => {
@@ -16,29 +16,56 @@ describe('nextLongVideoSlot', () => {
   });
 });
 
-describe('nextLongVideoSource', () => {
-  it('picks the earliest approved reel that has no long video yet', () => {
+const views = (count: number) => ({ count, at: '2026-12-23T00:00:00Z' });
+
+describe('longVideoSources', () => {
+  it('picks approved reels without a long video, the most viewed on YouTube first', () => {
     const posts = [
-      post('later', { scheduledFor: '2026-12-23T05:00' }),
-      post('used', { scheduledFor: '2026-12-19T05:00' }),
-      post('long-of-used', { format: 'long', sourceId: 'used', status: 'rejected' }),
-      post('waiting', { status: 'needs_review', scheduledFor: '2026-12-18T05:00' }),
-      post('first', { status: 'posted', scheduledFor: '2026-12-20T11:00' }),
+      post('early-few', { status: 'posted', scheduledFor: '2026-12-18T05:00', youtubeViews: views(40) }),
+      post('popular', { status: 'posted', scheduledFor: '2026-12-21T05:00', youtubeViews: views(900) }),
+      post('used', { status: 'posted', youtubeViews: views(5000) }),
+      post('long-of-used', { format: 'long', sourceId: 'used', status: 'failed' }),
+      post('waiting', { status: 'needs_review', youtubeViews: views(800) }),
+      post('second', { scheduledFor: '2026-12-20T05:00', youtubeViews: views(300) }),
     ];
+    expect(longVideoSources(posts, 2).map((p) => p.id)).toEqual(['popular', 'second']);
+    expect(longVideoSources(posts, 0)).toEqual([]);
+  });
+
+  it('takes the earliest on YouTube among reels with the same views (none read yet)', () => {
+    const posts = [post('later', { scheduledFor: '2026-12-23T05:00' }), post('first', { scheduledFor: '2026-12-20T11:00' })];
+    expect(longVideoSources(posts, 2).map((p) => p.id)).toEqual(['first', 'later']);
     expect(nextLongVideoSource(posts)?.id).toBe('first');
-    expect(nextLongVideoSource(posts.filter((p) => p.id !== 'first'))?.id).toBe('later');
   });
 });
 
-describe('longVideoMadeOn', () => {
-  it('tells whether a long video was started on that local day', () => {
-    const toLocal = (iso: string) => iso.slice(0, 10);
-    expect(longVideoMadeOn([post('a', { format: 'long' })], '2026-12-21', toLocal)).toBe(true);
-    expect(longVideoMadeOn([post('a')], '2026-12-21', toLocal)).toBe(false);
+describe('long videos in the making', () => {
+  it('keeps two in the making: starts the missing ones once a long video is posted', () => {
+    const making = [post('a', { format: 'long', status: 'needs_script_approval' }), post('b', { format: 'long', status: 'ready' })];
+    expect(LONG_VIDEO_QUEUE_SIZE).toBe(2);
+    expect(longVideosToStart(making)).toBe(0);
+    const firstPosted = [{ ...making[0], status: 'posted' as const }, making[1]];
+    expect(longVideosToStart(firstPosted)).toBe(1);
+    expect(longVideosToStart([])).toBe(2);
   });
 
-  it("does not count a compilation, made by hand on top of the day's long video", () => {
-    const compilation = { ...post('k', { format: 'long' }), compilation: [{ id: 'a', title: 'A', beatCount: 3 }] };
-    expect(longVideoMadeOn([compilation], '2026-12-21', (iso) => iso.slice(0, 10))).toBe(false);
+  it('counts a failed long video as in the making, and leaves out rejected ones, compilations and reels', () => {
+    const posts = [
+      post('failed', { format: 'long', status: 'failed' }),
+      post('rejected', { format: 'long', status: 'rejected' }),
+      post('compilation', { format: 'long', status: 'needs_review', compilation: [{ id: 'r', title: 'R', beatCount: 3 }] }),
+      post('reel', { status: 'needs_review' }),
+    ];
+    expect(longVideosInMaking(posts)).toBe(1);
+  });
+});
+
+describe('youtubeVideoId', () => {
+  it('reads the id from Shorts, watch and short links', () => {
+    expect(youtubeVideoId('https://www.youtube.com/shorts/v15i36yJSfE')).toBe('v15i36yJSfE');
+    expect(youtubeVideoId('https://www.youtube.com/watch?v=v15i36yJSfE&t=3')).toBe('v15i36yJSfE');
+    expect(youtubeVideoId('https://youtu.be/v15i36yJSfE')).toBe('v15i36yJSfE');
+    expect(youtubeVideoId('https://www.instagram.com/reel/abc')).toBeUndefined();
+    expect(youtubeVideoId(undefined)).toBeUndefined();
   });
 });

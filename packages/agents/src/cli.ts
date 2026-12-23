@@ -41,7 +41,7 @@ import { fillQariRecitations } from './qariRecitation.ts';
 import { uninstallScheduler, installScheduler, runDailyResearchIfDue } from './automation.ts';
 import { makeProduct, redrawProduct, runDailyProductIfDue } from './productMaker.ts';
 import { makeJourneyPosts, makeLongJourneyVideo, researchJourney, writeJourney } from './journey.ts';
-import { postsPerDay, produceJourney, retryJourneysAfterLimit, runDailyJourneyIfDue, runDailyLongVideoIfDue } from './journeyDaily.ts';
+import { postsPerDay, produceJourney, retryJourneysAfterLimit, runDailyJourneyIfDue, runLongVideoQueue } from './journeyDaily.ts';
 import { uploadJourneyToDriveLogged } from './drive/journeyDrive.ts';
 import { syncJourneyCalendarLogged } from './calendar/journeyCalendar.ts';
 import { requeueJourneySocial } from './journeyRequeue.ts';
@@ -111,11 +111,11 @@ async function main() {
       // ticks made in the sheet (from a phone, say) come to the dashboard every half hour
       if (readJourneySheetState()) await runMarked(JOURNEY_SHEET_MARKER, () => syncJourneySheetLogged());
       await runDailyJourneyIfDue();
-      return runMarked('journey-panjang', () => runDailyLongVideoIfDue());
+      return runMarked('journey-panjang', () => runLongVideoQueue());
     case 'journey':
       return runMarked('journey', () => makeJourneyPosts(postsPerDay(Number(arg1) || undefined)));
     case 'journey-panjang':
-      // one long YouTube video now, from the next approved reel without one (the daily job makes one a day)
+      // one long YouTube video now, from the most viewed approved reel without one (the daily job keeps two in the making)
       return runMarked('journey-panjang', async () => console.log((await makeLongJourneyVideo())?.id ?? 'Belum ada reel disetujui tanpa video panjang'));
     case 'journey-ide':
     case 'journey-ideas':

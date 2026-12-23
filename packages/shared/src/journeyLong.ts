@@ -1,6 +1,7 @@
-// The long tasnie.journey video for YouTube (16:9, three to five minutes): once a day one approved reel's theme told
-// in full, with the story, the evidence explained and the steps spelled out. Pure, so it is tested without files.
-import { isLongJourney, type JourneyPost } from './journey.ts';
+// The long tasnie.journey video for YouTube (16:9, three to five minutes): an approved reel's theme told in full,
+// with the story, the evidence explained and the steps spelled out. The reels most watched on YouTube go first, and
+// two long videos are always in the making ahead of the last one posted. Pure, so it is tested without files.
+import { isLongJourney, type JourneyPost, type JourneyStatus } from './journey.ts';
 import { addLocalDays } from './journeyPlanning.ts';
 
 /**
@@ -23,19 +24,50 @@ export function nextLongVideoSlot(posts: readonly SlottedPost[], nowLocal: strin
   return undefined;
 }
 
+/** How many long videos are kept in the making: once one is posted, the next one is started. */
+export const LONG_VIDEO_QUEUE_SIZE = 2;
 /**
- * The reel whose theme the next long video tells: an approved reel no long video was made from yet (a rejected one
- * counts as made, so the owner is not offered it again), the earliest on YouTube first.
+ * A long video in these is out of the making. A failed one still holds its place: it is tried again after the usage
+ * limit, or the owner rejects it, so a run of failures cannot use up the reels one after another.
  */
-export function nextLongVideoSource<P extends Pick<JourneyPost, 'id' | 'status' | 'scheduledFor' | 'format' | 'sourceId' | 'script'>>(posts: readonly P[]): P | undefined {
-  const used = new Set(posts.filter(isLongJourney).map((p) => p.sourceId));
-  return posts
-    .filter((p) => !isLongJourney(p) && p.script && p.scheduledFor && (p.status === 'ready' || p.status === 'posted') && !used.has(p.id))
-    .sort((a, b) => a.scheduledFor!.localeCompare(b.scheduledFor!))[0];
+const LONG_VIDEO_DONE_STATUSES: readonly JourneyStatus[] = ['posted', 'rejected'];
+
+type LongPost = Pick<JourneyPost, 'status' | 'format' | 'compilation'>;
+
+/** Long videos started and not posted yet; a compilation, made by hand, takes no place. */
+export function longVideosInMaking(posts: readonly LongPost[]): number {
+  return posts.filter((p) => isLongJourney(p) && !p.compilation?.length && !LONG_VIDEO_DONE_STATUSES.includes(p.status)).length;
 }
 
-/** Whether today's long video was already started (one a day), by when the long posts were created (local dates). */
-export function longVideoMadeOn(posts: readonly Pick<JourneyPost, 'format' | 'created' | 'compilation'>[], date: string, toLocalDate: (iso: string) => string): boolean {
-  // a compilation is made by hand on top of the daily long video, so it never takes the day's place
-  return posts.some((p) => isLongJourney(p) && !p.compilation?.length && toLocalDate(p.created) === date);
+/** How many long videos to start now so that LONG_VIDEO_QUEUE_SIZE are in the making. */
+export function longVideosToStart(posts: readonly LongPost[]): number {
+  return Math.max(0, LONG_VIDEO_QUEUE_SIZE - longVideosInMaking(posts));
+}
+
+type SourcePost = Pick<JourneyPost, 'id' | 'status' | 'scheduledFor' | 'format' | 'sourceId' | 'script' | 'youtubeViews'>;
+
+/**
+ * The reels whose themes the next `count` long videos tell: approved reels no long video was made from yet (a
+ * rejected or failed one counts as made, so the owner is not offered it again), the most viewed on YouTube first;
+ * among equal views (none read yet) the earliest on YouTube.
+ */
+export function longVideoSources<P extends SourcePost>(posts: readonly P[], count: number): P[] {
+  const used = new Set(posts.filter(isLongJourney).map((p) => p.sourceId));
+  const views = (p: P) => p.youtubeViews?.count ?? 0;
+  return posts
+    .filter((p) => !isLongJourney(p) && p.script && p.scheduledFor && (p.status === 'ready' || p.status === 'posted') && !used.has(p.id))
+    .sort((a, b) => views(b) - views(a) || a.scheduledFor!.localeCompare(b.scheduledFor!))
+    .slice(0, Math.max(0, count));
+}
+
+/** The reel whose theme the next long video tells (see longVideoSources). */
+export function nextLongVideoSource<P extends SourcePost>(posts: readonly P[]): P | undefined {
+  return longVideoSources(posts, 1)[0];
+}
+
+const YOUTUBE_VIDEO_ID = /(?:youtube\.com\/(?:shorts\/|watch\?(?:.*&)?v=)|youtu\.be\/)([\w-]{11})/;
+
+/** The video id in a YouTube link (Shorts, watch or short link); undefined for anything else. */
+export function youtubeVideoId(url: string | undefined): string | undefined {
+  return url ? YOUTUBE_VIDEO_ID.exec(url)?.[1] : undefined;
 }

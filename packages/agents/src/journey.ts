@@ -7,6 +7,8 @@ import {
   getJourneyPost,
   isLongJourney,
   journeyId,
+  longVideoSources,
+  longVideosToStart,
   nextLongVideoSource,
   saveJourneyPost,
   stockPhraseProblems,
@@ -224,13 +226,8 @@ export function createLongJourneyPost(source: JourneyPost, now = Date.now()): Jo
   });
 }
 
-/**
- * Today's long YouTube video: the next approved reel without one, written by the long-video writer and reviewed,
- * waiting for the owner's check like a reel. Undefined when no approved reel is left to tell in full.
- */
-export async function makeLongJourneyVideo(now = Date.now()): Promise<JourneyPost | undefined> {
-  const source = nextLongVideoSource(listJourneyPosts());
-  if (!source) return undefined;
+/** Write a long video from `source`'s theme; a failure marks it failed (it keeps its place in the queue) and is thrown. */
+async function writeLongVideo(source: JourneyPost, now: number): Promise<JourneyPost> {
   const post = createLongJourneyPost(source, now);
   try {
     return await writeJourney(post.id);
@@ -239,4 +236,32 @@ export async function makeLongJourneyVideo(now = Date.now()): Promise<JourneyPos
     setJourneyStatus(post.id, 'failed', 'penulis', `Gagal menulis: ${message.slice(0, 300)}`);
     throw error;
   }
+}
+
+/**
+ * One long YouTube video now, from the most viewed approved reel without one, written by the long-video writer and
+ * reviewed, waiting for the owner's check like a reel. Undefined when no approved reel is left to tell in full.
+ */
+export async function makeLongJourneyVideo(now = Date.now()): Promise<JourneyPost | undefined> {
+  const source = nextLongVideoSource(listJourneyPosts());
+  return source ? writeLongVideo(source, now) : undefined;
+}
+
+/**
+ * Start the long videos missing from the queue (LONG_VIDEO_QUEUE_SIZE in the making), from the most viewed reels.
+ * One that fails to be written does not stop the next.
+ */
+export async function makeLongJourneyVideos(now = Date.now()): Promise<JourneyPost[]> {
+  const posts = listJourneyPosts();
+  const sources = longVideoSources(posts, longVideosToStart(posts));
+  const written: JourneyPost[] = [];
+  for (const [i, source] of sources.entries()) {
+    try {
+      // a different moment for each, so two reels of the same theme get different ids
+      written.push(await writeLongVideo(source, now + i));
+    } catch (error) {
+      console.error(`Video panjang dari ${source.id} gagal ditulis: ${error instanceof Error ? error.message : String(error)}`);
+    }
+  }
+  return written;
 }

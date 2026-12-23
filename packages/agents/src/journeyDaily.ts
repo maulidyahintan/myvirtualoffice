@@ -11,8 +11,8 @@ import {
   isLongJourney,
   isoToLocal,
   journeyRetryCommand,
-  longVideoMadeOn,
   listJourneyPosts,
+  longVideosToStart,
   loadConfig,
   markBusy,
   markDone,
@@ -21,10 +21,11 @@ import {
   setJourneyStatus,
   writeJsonAtomic,
 } from '@kantor/shared';
-import { makeLongJourneyVideo, researchJourney, writeJourney } from './journey.ts';
+import { makeLongJourneyVideos, researchJourney, writeJourney } from './journey.ts';
 import { writeJourneyCaptions } from './journeyCaptions.ts';
 import { renderJourney } from './journeyRender.ts';
 import { voiceJourney } from './journeyVoice.ts';
+import { refreshReelViews } from './journeyViews.ts';
 
 export interface DailyJourneyState {
   date: string;
@@ -68,17 +69,21 @@ export async function runDailyJourneyIfDue(): Promise<void> {
 }
 
 /**
- * Today's long YouTube video, once a day after the daily journey time: written from the next approved reel's theme
- * and left waiting for the owner's check. A day's failure is not retried the same day (its post stays, failed).
+ * The long YouTube videos: while the daily job is on, LONG_VIDEO_QUEUE_SIZE are kept in the making, so once one is
+ * posted the next is written, from the reel most viewed on YouTube. The views are read only when a video is due;
+ * when YouTube cannot be read, the views read last time order them.
  */
-export async function runDailyLongVideoIfDue(): Promise<void> {
-  const cfg = loadConfig();
-  const settings = cfg.dailyJourney ?? DEFAULT_DAILY_JOURNEY;
-  const [date, time] = isoToLocal(new Date().toISOString(), cfg.timeZone).split('T');
-  const madeToday = longVideoMadeOn(listJourneyPosts(), date, (iso) => isoToLocal(iso, cfg.timeZone).slice(0, 10));
-  if (!isDailyJourneyDue(settings, date, time, madeToday ? date : undefined)) return console.log('Video panjang harian: belum waktunya, nonaktif, atau sudah dibuat hari ini');
-  const post = await makeLongJourneyVideo();
-  console.log(post ? `✅ Video panjang harian: naskah "${post.script?.title}" menunggu diperiksa` : 'Video panjang harian: belum ada reel disetujui yang bisa dibuat versi panjangnya');
+export async function runLongVideoQueue(refreshViews: () => Promise<number> = refreshReelViews): Promise<void> {
+  const settings = loadConfig().dailyJourney ?? DEFAULT_DAILY_JOURNEY;
+  if (!settings.active) return console.log('Video panjang: job harian journey nonaktif');
+  if (!longVideosToStart(listJourneyPosts())) return console.log('Video panjang: antrean sudah penuh');
+  try {
+    console.log(`Tayangan YouTube: ${await refreshViews()} reel diperbarui`);
+  } catch (error) {
+    console.warn('Tayangan YouTube tidak terbaca, memakai data terakhir:', error instanceof Error ? error.message : error);
+  }
+  const written = await makeLongJourneyVideos();
+  console.log(written.length ? `✅ Video panjang: ${written.map((p) => `"${p.script?.title}"`).join(', ')} menunggu diperiksa` : 'Video panjang: belum ada reel disetujui yang bisa dibuat versi panjangnya');
 }
 
 /**

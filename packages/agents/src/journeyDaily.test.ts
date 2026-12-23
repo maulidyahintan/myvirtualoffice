@@ -12,14 +12,15 @@ const researchJourney = vi.fn();
 const voiceJourney = vi.fn();
 const renderJourney = vi.fn();
 const writeJourney = vi.fn();
-const makeLongJourneyVideo = vi.fn();
-vi.mock('./journey.ts', () => ({ researchJourney: (n: number) => researchJourney(n), writeJourney: (id: string) => writeJourney(id), makeLongJourneyVideo: () => makeLongJourneyVideo() }));
+const makeLongJourneyVideos = vi.fn();
+vi.mock('./journey.ts', () => ({ researchJourney: (n: number) => researchJourney(n), writeJourney: (id: string) => writeJourney(id), makeLongJourneyVideos: () => makeLongJourneyVideos() }));
+vi.mock('./journeyViews.ts', () => ({ refreshReelViews: vi.fn() }));
 vi.mock('./journeyVoice.ts', () => ({ voiceJourney: (id: string) => voiceJourney(id) }));
 vi.mock('./journeyRender.ts', () => ({ renderJourney: (id: string) => renderJourney(id) }));
 const writeJourneyCaptions = vi.fn().mockResolvedValue(undefined);
 vi.mock('./journeyCaptions.ts', () => ({ writeJourneyCaptions: (id: string) => writeJourneyCaptions(id) }));
 
-const { postsPerDay, produceJourney, readDailyJourneyState, retryJourneysAfterLimit, runDailyJourneyIfDue, runDailyLongVideoIfDue } = await import('./journeyDaily.ts');
+const { postsPerDay, produceJourney, readDailyJourneyState, retryJourneysAfterLimit, runDailyJourneyIfDue, runLongVideoQueue } = await import('./journeyDaily.ts');
 const shared = await import('@kantor/shared');
 
 afterAll(() => {
@@ -83,21 +84,46 @@ describe('runDailyJourneyIfDue', () => {
   });
 });
 
-describe('runDailyLongVideoIfDue', () => {
-  it('makes one long video a day after the set time', async () => {
+describe('runLongVideoQueue', () => {
+  const longPost = (theme: string) => shared.saveJourneyPost({ ...shared.createJourneyIdeaPost({ theme } as never, 'uji'), format: 'long', status: 'needs_review' });
+
+  it('reads the YouTube views, then starts the long videos missing from the queue', async () => {
     config({ active: true, time: '08:00', perDay: 2 });
-    makeLongJourneyVideo.mockImplementation(async () => shared.saveJourneyPost({ ...shared.createJourneyIdeaPost({ theme: 'lelah' } as never, 'uji'), format: 'long' }));
+    const refreshViews = vi.fn().mockResolvedValue(3);
+    makeLongJourneyVideos.mockResolvedValue([]);
+    await runLongVideoQueue(refreshViews);
+    expect(refreshViews).toHaveBeenCalledTimes(1);
+    expect(makeLongJourneyVideos).toHaveBeenCalledTimes(1);
+  });
 
-    await runDailyLongVideoIfDue();
-    await runDailyLongVideoIfDue();
+  it('still starts them with the last views when YouTube cannot be read', async () => {
+    config({ active: true, time: '08:00', perDay: 2 });
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => undefined);
+    makeLongJourneyVideos.mockResolvedValue([]);
+    await runLongVideoQueue(vi.fn().mockRejectedValue(new Error('kuota habis')));
+    warn.mockRestore();
+    expect(makeLongJourneyVideos).toHaveBeenCalledTimes(1);
+  });
 
-    expect(makeLongJourneyVideo).toHaveBeenCalledTimes(1);
+  it('does nothing while two long videos are in the making, and starts one once one is posted', async () => {
+    config({ active: true, time: '08:00', perDay: 2 });
+    const first = longPost('lelah');
+    longPost('cemas');
+    const refreshViews = vi.fn().mockResolvedValue(0);
+    makeLongJourneyVideos.mockResolvedValue([]);
+    await runLongVideoQueue(refreshViews);
+    expect(makeLongJourneyVideos).not.toHaveBeenCalled();
+    shared.updateJourneyPost(first.id, (p) => {
+      p.status = 'posted';
+    });
+    await runLongVideoQueue(refreshViews);
+    expect(makeLongJourneyVideos).toHaveBeenCalledTimes(1);
   });
 
   it('waits while the daily job is off', async () => {
     config();
-    await runDailyLongVideoIfDue();
-    expect(makeLongJourneyVideo).not.toHaveBeenCalled();
+    await runLongVideoQueue(vi.fn());
+    expect(makeLongJourneyVideos).not.toHaveBeenCalled();
   });
 });
 

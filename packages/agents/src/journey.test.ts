@@ -12,7 +12,7 @@ import type { JourneyPost } from '@kantor/shared';
 const runAgent = vi.fn();
 vi.mock('./run-agent.ts', () => ({ runAgent: (spec: unknown) => runAgent(spec) }));
 
-const { createJourneyPost, LONG_VIDEO_REVIEW_NOTE, makeJourneyPosts, makeLongJourneyVideo, otherScriptsNote, OWNER_NOTES_GUIDE, writeJourney } = await import('./journey.ts');
+const { createJourneyPost, LONG_VIDEO_REVIEW_NOTE, makeJourneyPosts, makeLongJourneyVideo, makeLongJourneyVideos, otherScriptsNote, OWNER_NOTES_GUIDE, writeJourney } = await import('./journey.ts');
 const { getJourneyPost, listJourneyPosts, JOURNEY_THEMES } = await import('@kantor/shared');
 const { JourneyLongScriptSchema, JourneyScriptSchema } = await import('./schemas.ts');
 
@@ -261,8 +261,8 @@ const longScript = () => {
 };
 
 describe('makeLongJourneyVideo', () => {
-  const approveReel = () => {
-    const reel = createJourneyPost(idea);
+  const approveReel = (theme: string = idea.theme) => {
+    const reel = createJourneyPost({ ...idea, theme });
     fs.writeFileSync(path.join(root, 'data', 'journey', `${reel.id}.json`), JSON.stringify({ ...reel, status: 'ready', scheduledFor: '2026-12-22T05:00', script: goodScript() }));
     return reel;
   };
@@ -279,6 +279,23 @@ describe('makeLongJourneyVideo', () => {
     expect(runAgent.mock.calls[0][0].prompt).toContain('Naskah Reel sumber');
     expect(runAgent.mock.calls[1][0].prompt).toContain(LONG_VIDEO_REVIEW_NOTE);
     expect(long?.review?.decision).toBe('approved');
+  });
+
+  it('starts two long videos, from the reels most viewed on YouTube, and none while two are in the making', async () => {
+    const reels = [approveReel('lelah'), approveReel('cemas'), approveReel('marah')];
+    const withViews = (id: string, count: number) => {
+      const file = path.join(root, 'data', 'journey', `${id}.json`);
+      fs.writeFileSync(file, JSON.stringify({ ...JSON.parse(fs.readFileSync(file, 'utf8')), youtubeViews: { count, at: 'x' } }));
+    };
+    withViews(reels[0].id, 10);
+    withViews(reels[1].id, 500);
+    withViews(reels[2].id, 90);
+    agentAnswers({ 'journey-penulis-panjang': [longScript(), longScript()], 'journey-reviewer': [approved, approved] });
+
+    const longs = await makeLongJourneyVideos();
+
+    expect(longs.map((p) => p.sourceId)).toEqual([reels[1].id, reels[2].id]);
+    expect(await makeLongJourneyVideos()).toEqual([]);
   });
 
   it('makes nothing when every approved reel already has its long video', async () => {
