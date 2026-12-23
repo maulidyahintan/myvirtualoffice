@@ -88,6 +88,9 @@ oleh template animasi Remotion milik channel.
   - Mother: `checking-child-hands` (Ibu berjongkok setinggi Mamas, mengangkat kedua tangan Mamas dengan lembut lalu
     membalik telapaknya untuk melihat jari-jari yang belepotan cokelat; sertakan Mamas di adegan; cocok saat Ibu
     tahu Mamas diam-diam makan cokelat/kue, atau sebelum mengajak cuci tangan)
+  - Mother: `giving-medicine-spoon` (Ibu duduk di tepi kasur, menuang sirup obat dari botol kecil ke sendok, lalu
+    menyodorkan sendoknya pelan ke depan mulut Mamas; kasurnya ikut tergambar; sertakan Mamas di adegan; cocok saat
+    Mamas sakit/demam, Ibu merawatnya, atau mengajarkan berdoa sebelum minum obat)
   - Mamas/Mother/friend: `opening-door` (membuka pintu masuk rumah; HANYA di house-front — pintunya
     terbuka dan cahaya dari dalam rumah terlihat; cocok saat pulang sambil mengucap salam, atau Ibu
     membukakan pintu untuk anak/tamu)
@@ -162,6 +165,11 @@ oleh template animasi Remotion milik channel.
     bersin kecil "Hatchi!" sambil kumisnya bergoyang; tepi kasur dan kainnya ikut tergambar, cocok di bedroom-night
     saat Mamas sakit dikompres dan Mochi ikut "menolong" dengan lucu; sekali jalan, pakai `at` supaya bersinnya pas
     dengan kalimatnya; pakai expression "calm"),
+    `shaking-sock-off-head` (Mochi merangkak keluar dari bawah selimut di atas sofa dengan kaus kaki biru Mamas
+    menutupi kepalanya, lalu menggeleng-gelengkan kepala dengan lucu beberapa kali mencoba melepasnya, tapi kaus
+    kakinya tetap menempel dan ujungnya bergoyang-goyang; sofa, selimut, dan kaus kakinya ikut tergambar, cocok di
+    living-room saat adegan lucu Mochi atau saat mencari kaus kaki Mamas yang hilang; sekali jalan, pakai `at` supaya
+    gelengannya pas dengan kalimatnya; pakai expression "calm"),
     `wandering-lost` (Mochi yang basah kuyup berjalan pelan dengan bingung sambil menoleh ke kiri lalu ke kanan,
     berhenti, badannya gemetar pelan dengan tetes air menetes dari bulunya, lalu mengeong lirih "meong..."; cocok
     di night-storm / rainy-window / house-front / yard saat Mochi tersesat kehujanan dan mencari jalan pulang;
@@ -244,6 +252,10 @@ oleh template animasi Remotion milik channel.
   menahannya supaya tidak berjalan ke pagar; badannya sedikit condong ke belakang, ragu; Mamas harus ada di adegan,
   lengannya otomatis terjulur ke belakang ke tangan Ali). Cocok di yard, garden, atau playground saat Ali ragu dan
   mengajak Mamas jangan pergi ke luar pagar; pakai expression "thinking"/"sad", pakai `at` supaya pas.
+- Teman (Ali) saja: `slipping-paper-under-door` (memegang payung di atas kepala, berjongkok di depan pintu rumah di
+  sebelah kanannya, menyelipkan kertas kecil terlipat ke celah bawah pintu, lalu berdiri dan berlari kecil pulang
+  sampai hilang dari layar; pintu dan kertasnya ikut tergambar). Cocok di house-front atau night-storm saat Ali diam-diam
+  meninggalkan surat/pesan maaf untuk Mamas; pakai `at` supaya mulai dari awal, taruh di akhir adegan karena Ali pergi.
 - Mamas saja: `stomping-arms-crossed` (berdiri membelakangi gawang bola dengan bahu turun dan kedua tangan terlipat
   di dada, lalu menghentakkan satu kaki pelan dua kali tanda kesal, tanpa berteriak; gawangnya ikut tergambar; pakai
   `at` supaya hentakannya pas, expression "sad"). Cocok di playground, yard, atau school-yard saat Mamas kesal

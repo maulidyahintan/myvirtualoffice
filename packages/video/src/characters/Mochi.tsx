@@ -38,6 +38,7 @@ import { seatedExpression } from './sittingInBasket';
 import { MochiChasingRibbon } from './ChasingRibbon';
 import { MochiIntoLaundryBasket } from './LaundryBasket';
 import { MochiOnColdCompress } from './MochiOnCompress';
+import { MochiShakingSock, SockOnHead } from './SockOnSofa';
 import { leafHop, swipePaw } from './chasingLeaf';
 import { DrinkingTongue, MochiDrinkingFromBowl } from './WaterBowl';
 import { drinkingBow, drinkingTailWag, eyesShutWhileDrinking, walkStep } from './drinkingFromBowl';
@@ -85,6 +86,8 @@ interface MochiPoseProps {
   frontPaw?: PawOffset;
   /** swing of the whiskers (degrees), mirrored on both sides (e.g. wiggling after a sneeze) */
   whiskerWiggleDeg?: number;
+  /** something worn on the head (e.g. a sock pulled over it), drawn inside the head so it tilts along */
+  headCover?: React.ReactNode;
 }
 
 /** Ekor dari beberapa ruas yang bergelombang seperti ekor kucing sungguhan. */
@@ -392,6 +395,25 @@ export const Mochi: React.FC<RigProps & MochiPoseProps> = (r) => {
       />
     );
   }
+  if (r.action === 'shaking-sock-off-head') {
+    return (
+      <MochiShakingSock
+        elapsed={r.actionFrames ?? 0}
+        renderMochi={(pose) => (
+          <Mochi
+            {...r}
+            action={undefined}
+            jalan={pose.step}
+            lihatX={pose.lookX}
+            expression={seatedExpression(expression)}
+            headTiltDeg={pose.headTiltDeg}
+            tailWagDeg={pose.tailWagDeg}
+            headCover={<SockOnHead pose={pose} />}
+          />
+        )}
+      />
+    );
+  }
   if (r.action === 'sleeping-on-cold-compress') {
     return (
       <MochiOnColdCompress
@@ -533,6 +555,7 @@ export const Mochi: React.FC<RigProps & MochiPoseProps> = (r) => {
         {drinking ? <DrinkingTongue elapsed={elapsed} /> : null}
           </>
         )}
+        {r.headCover}
       </g>
       </g>
     </g>

@@ -32,7 +32,7 @@ describe('canPerform', () => {
   });
 
   it('lets Mamas and Mother do every action that is not cat-only', () => {
-    const humanActions = ACTIONS.filter((action) => !MOCHI_ONLY_ACTIONS.includes(action) && !CHILD_ONLY_ACTIONS.includes(action) && action !== 'hugging' && action !== 'scratching-head' && action !== 'sleeping-in-bed' && action !== 'stacking-blocks' && action !== 'turning-on-flashlight' && action !== 'doing-wudhu' && action !== 'drying-face-with-towel' && action !== 'falling-asleep' && action !== 'kicking-ball' && action !== 'lying-on-right-side' && action !== 'praying-hastily' && action !== 'rolling-in-bed' && action !== 'shaking-pillow' && action !== 'pointing-at-sky' && action !== 'swinging' && action !== 'pointing-at-bee' && action !== 'drawing-with-crayon' && action !== 'gripping-swing-rope' && action !== 'holding-shoulders' && action !== 'pushing-swing' && action !== 'shaking-hands' && action !== 'stomping-arms-crossed' && action !== 'tugging-swing-rope' && action !== 'lifting-water-dipper' && action !== 'lifting-plate-carefully' && action !== 'yawning-wide' && action !== 'waving-goodbye' && action !== 'watching-tv-hugging-pillow' && action !== 'knocking-door' && action !== 'catching-falling-cake' && action !== 'putting-toys-in-box' && action !== 'digging-pot-with-spoon' && action !== 'writing-schedule' && action !== 'peeking-into-box-sneakily' && action !== 'ducking-under-desk' && action !== 'brushing-teeth' && action !== 'climbing-off-bed-carefully' && action !== 'pointing-at-cat' && action !== 'stomping-pointing-at-cat' && action !== 'checking-child-hands' && action !== 'waving-shovel-at-waves' && action !== 'washing-hands' && action !== 'eating-rice-right-hand' && action !== 'holding-friends-arm' && action !== 'pointing-over-fence' && action !== 'petting-cat' && action !== 'jumping-on-bed' && action !== 'removing-sock-from-cat');
+    const humanActions = ACTIONS.filter((action) => !MOCHI_ONLY_ACTIONS.includes(action) && !CHILD_ONLY_ACTIONS.includes(action) && action !== 'hugging' && action !== 'scratching-head' && action !== 'sleeping-in-bed' && action !== 'stacking-blocks' && action !== 'turning-on-flashlight' && action !== 'doing-wudhu' && action !== 'drying-face-with-towel' && action !== 'falling-asleep' && action !== 'kicking-ball' && action !== 'lying-on-right-side' && action !== 'praying-hastily' && action !== 'rolling-in-bed' && action !== 'shaking-pillow' && action !== 'pointing-at-sky' && action !== 'swinging' && action !== 'pointing-at-bee' && action !== 'drawing-with-crayon' && action !== 'gripping-swing-rope' && action !== 'holding-shoulders' && action !== 'pushing-swing' && action !== 'shaking-hands' && action !== 'stomping-arms-crossed' && action !== 'tugging-swing-rope' && action !== 'lifting-water-dipper' && action !== 'lifting-plate-carefully' && action !== 'yawning-wide' && action !== 'waving-goodbye' && action !== 'watching-tv-hugging-pillow' && action !== 'knocking-door' && action !== 'catching-falling-cake' && action !== 'putting-toys-in-box' && action !== 'digging-pot-with-spoon' && action !== 'writing-schedule' && action !== 'peeking-into-box-sneakily' && action !== 'ducking-under-desk' && action !== 'brushing-teeth' && action !== 'climbing-off-bed-carefully' && action !== 'pointing-at-cat' && action !== 'stomping-pointing-at-cat' && action !== 'checking-child-hands' && action !== 'waving-shovel-at-waves' && action !== 'washing-hands' && action !== 'eating-rice-right-hand' && action !== 'holding-friends-arm' && action !== 'pointing-over-fence' && action !== 'petting-cat' && action !== 'jumping-on-bed' && action !== 'removing-sock-from-cat' && action !== 'slipping-paper-under-door' && action !== 'giving-medicine-spoon');
     for (const action of humanActions) {
       expect(canPerform('mamas', action)).toBe(true);
       expect(canPerform('mother', action)).toBe(true);
@@ -85,6 +85,11 @@ describe('canPerform', () => {
   it("lets only Mother check a child's hands", () => {
     expect(canPerform('mother', 'checking-child-hands')).toBe(true);
     for (const character of ['mamas', 'friend', 'mochi'] as const) expect(canPerform(character, 'checking-child-hands')).toBe(false);
+  });
+
+  it('lets only Mother give a child medicine with a spoon', () => {
+    expect(canPerform('mother', 'giving-medicine-spoon')).toBe(true);
+    for (const character of ['mamas', 'friend', 'mochi', 'teacher'] as const) expect(canPerform(character, 'giving-medicine-spoon')).toBe(false);
   });
 
   it('lets only Mother lift the plate of biscuits carefully off the mat', () => {
@@ -299,6 +304,11 @@ describe('canPerform', () => {
     for (const character of ['mamas', 'mother', 'mochi'] as const) expect(canPerform(character, 'holding-friends-arm')).toBe(false);
   });
 
+  it('lets only the friend slip a folded paper under the door', () => {
+    expect(canPerform('friend', 'slipping-paper-under-door')).toBe(true);
+    for (const character of ['mamas', 'mother', 'mochi'] as const) expect(canPerform(character, 'slipping-paper-under-door')).toBe(false);
+  });
+
   it('lets only Mamas push the swing', () => {
     expect(canPerform('mamas', 'pushing-swing')).toBe(true);
     for (const character of ['friend', 'mother', 'mochi'] as const) expect(canPerform(character, 'pushing-swing')).toBe(false);
@@ -392,6 +402,11 @@ describe('canPerform', () => {
   it('lets only Mochi jump into the laundry basket', () => {
     expect(canPerform('mochi', 'jumping-into-laundry-basket')).toBe(true);
     for (const character of ['mamas', 'mother', 'friend'] as const) expect(canPerform(character, 'jumping-into-laundry-basket')).toBe(false);
+  });
+
+  it('lets only Mochi shake a sock off its head', () => {
+    expect(canPerform('mochi', 'shaking-sock-off-head')).toBe(true);
+    for (const character of ['mamas', 'mother', 'friend'] as const) expect(canPerform(character, 'shaking-sock-off-head')).toBe(false);
   });
 
   it('lets only Mochi paw at the ball on the TV screen', () => {
