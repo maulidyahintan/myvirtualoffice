@@ -173,6 +173,11 @@ oleh template animasi Remotion milik channel.
     kakinya tetap menempel dan ujungnya bergoyang-goyang; sofa, selimut, dan kaus kakinya ikut tergambar, cocok di
     living-room saat adegan lucu Mochi atau saat mencari kaus kaki Mamas yang hilang; sekali jalan, pakai `at` supaya
     gelengannya pas dengan kalimatnya; pakai expression "calm"),
+    `sliding-and-tumbling-in-sand` (Mochi meluncur turun di perosotan dengan keempat kaki terbuka lebar, sampai di
+    bawah lalu terguling lucu di bak pasir sampai bulunya berantakan dan penuh pasir, kemudian duduk sambil
+    menggeleng-gelengkan kepala; perosotan dan bak pasirnya ikut tergambar, cocok di playground saat Mochi ikut
+    bermain di taman bermain; sekali jalan, pakai `at` supaya gulingannya pas dengan kalimatnya; pakai expression
+    "calm"),
     `stretching-and-rubbing-toe` (Mochi keluar dari bawah ujung selimut Mamas, meregangkan badan panjang sekali dengan
     kaki depan terjulur dan ekor mengibas-ngibas, lalu menggesek-gesekkan kepalanya pelan ke jempol kaki Mamas yang
     menyembul dari selimut, kemudian meringkuk tidur di dekat kaki Mamas; selimut dan kaki Mamas ikut tergambar, cocok
