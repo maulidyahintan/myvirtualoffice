@@ -2,7 +2,7 @@
   "id": "journey-ibu-ibu-pengennya-marah-mulu-pvo9",
   "status": "ready",
   "created": "2026-12-18T12:26:34.521Z",
-  "updated": "2026-12-23T13:59:52.019Z",
+  "updated": "2026-12-23T15:02:41.277Z",
   "idea": {
     "theme": "ibu ibu pengennya marah mulu",
     "feeling": "sebagai seorang ibu ibu sepertinya kesabaran itu setipis tisu banget, pengen…",
@@ -424,5 +424,9 @@
     },
     "syncedAt": "2026-12-23T13:59:52.019Z"
   },
-  "note": "Reel & carousel dirender ulang; status tetap"
+  "note": "Reel & carousel dirender ulang; status tetap",
+  "youtubeViews": {
+    "count": 0,
+    "at": "2026-12-23T15:02:41.036Z"
+  }
 }

@@ -2,7 +2,7 @@
   "id": "journey-berperilaku-kepada-kedua-orang-tua-aqzn",
   "status": "ready",
   "created": "2026-12-17T10:07:10.115Z",
-  "updated": "2026-12-23T13:57:51.335Z",
+  "updated": "2026-12-23T15:02:41.282Z",
   "idea": {
     "theme": "berperilaku kepada kedua orang tua",
     "feeling": "mungkin memang ketika kita semakin dewasa, pasti ada hal yang membuat kta tidak…",
@@ -401,5 +401,9 @@
     },
     "syncedAt": "2026-12-23T13:57:51.335Z"
   },
-  "note": "Reel & carousel dirender ulang; status tetap"
+  "note": "Reel & carousel dirender ulang; status tetap",
+  "youtubeViews": {
+    "count": 0,
+    "at": "2026-12-23T15:02:41.036Z"
+  }
 }

@@ -1,0 +1,244 @@
+{
+  "id": "journey-panjang-lelah-ingin-menyerah-hwg7",
+  "status": "needs_script_approval",
+  "format": "long",
+  "sourceId": "journey-lelah-ingin-menyerah-actf",
+  "created": "2026-12-23T15:02:41.287Z",
+  "updated": "2026-12-23T15:07:32.607Z",
+  "idea": {
+    "theme": "lelah & ingin menyerah",
+    "feeling": "capek banget, rasanya pengen berhenti aja dari semuanya. Bahkan sempat kepikiran 'andai aku nggak pernah ada'",
+    "angle": "Maryam, perempuan yang paling dimuliakan di Al-Qur'an, juga pernah sampai di titik itu. Dalam sakit melahirkan, sendirian, dan takut pada omongan orang, ia berkata 'Aduhai, alangkah baiknya aku mati sebelum ini.' Allah tidak menegurnya karena 'kurang iman'. Allah langsung menjawabnya dengan lembut: 'Jangan bersedih.' Lalu Allah memberinya air, kurma, dan satu tugas kecil: goyangkan pangkal pohon kurma. Padahal batang kurma tidak mungkin terguncang oleh tangan perempuan yang sedang lemah, dan Allah sebenarnya mampu menjatuhkan kurmanya tanpa itu. Pesannya: saat kamu lelah, Allah tidak memintamu kuat. Allah hanya memintamu bergerak sedikit, dan sisanya Dia yang mengurus. Perlu dijaga: ini bukan ajakan mengharapkan mati. Ini cerita bahwa perasaan seberat itu pun didengar dan dijawab Allah. Langkah kecil: pilih satu 'goyangan kecil' hari ini (minum air, makan, wudhu, atau shalat dua rakaat), lalu bisikkan 'Hasbiyallah' (QS. At-Taubah: 129). CTA: 'Kirim ke sahabat yang lagi bilang dia capek banget.'",
+    "evidence": "Kisah Maryam saat melahirkan, QS. Maryam ayat 23–26. Ayat 23: 'Yaa laitanii mittu qabla haadzaa wa kuntu nasyan mansiyyaa' (Aduhai, alangkah baiknya aku mati sebelum ini dan menjadi sesuatu yang dilupakan). Ayat 24: 'Allaa tahzanii' (Janganlah kamu bersedih). Ayat 25: 'Wa huzzii ilaiki bijidz'in nakhlah…' (Goyangkanlah pangkal pohon kurma itu ke arahmu…). Ayat 26: 'Makan, minum, dan bersenang hatilah.' Ibnu Katsir dalam Tafsir Al-Qur'an Al-'Azhim menjelaskan bahwa ucapan Maryam itu lahir dari beratnya ujian dan rasa takut akan tuduhan kaumnya. Catatan untuk penulis naskah: jangan dibingkai sebagai bolehnya berharap mati, karena ada larangan mengharapkan kematian akibat musibah (HR. Bukhari no. 5671, Muslim no. 2680). Fokuskan pada lembutnya jawaban Allah. Visual hanya pohon kurma, air, dan cahaya. Maryam tidak boleh digambarkan."
+  },
+  "log": [
+    {
+      "time": "2026-12-23T15:02:41.287Z",
+      "by": "orchestrator",
+      "message": "Video YouTube panjang dari reel \"Maryam di Pangkal Pohon Kurma: Saat Capek Banget dan Ingin Berhenti (QS. Maryam: 23–26) — revisi 2\""
+    },
+    {
+      "time": "2026-12-23T15:02:41.315Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-23T15:05:04.892Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-23T15:07:32.607Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    }
+  ],
+  "note": "Naskah siap diperiksa",
+  "script": {
+    "title": "[YouTube 16:9] Doa Nabi Musa di Tempat Teduh: Saat Ingin Menyerah dan Rasanya Ingin Hilang (QS. Al-Qashash: 20–28), versi panjang, revisi",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Semua chat kamu bisukan, rasanya ingin hilang saja? Nabi Musa pernah sesendirian ini.",
+        "onScreen": "Semua chat kamu bisukan, rasanya ingin hilang saja?"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Grup keluarga, grup kantor, semua kamu bisukan. HP kamu taruh terbalik di kasur. Bukan karena marah. Kamu cuma nggak sanggup membalas siapa pun lagi.",
+        "onScreen": "Semua grup dibisukan. HP terbalik di kasur."
+      },
+      {
+        "kind": "feeling",
+        "narration": "Di kantor, kamu tetap datang. Tetap senyum waktu rapat. Tapi pulangnya, kamu duduk lama di parkiran. Mesin motor belum dinyalakan. Belum sanggup pulang.",
+        "onScreen": "Duduk lama di parkiran, belum sanggup pulang"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Malamnya, semua orang sudah tidur. Kamu menatap langit-langit kamar. Lalu pikiran itu datang pelan. Andai aku nggak ada, mungkin semua lebih ringan.",
+        "onScreen": "Malam, langit-langit kamar, dan pikiran yang datang pelan"
+      },
+      {
+        "kind": "story",
+        "narration": "Ada seorang nabi yang pernah sangat sendirian. Namanya Musa. Suatu hari, seorang laki-laki bergegas menemuinya. Ia membawa kabar, para pembesar sedang berunding untuk membunuhmu. Pergilah.",
+        "onScreen": "Nabi Musa diburu, dan harus pergi dari kotanya",
+        "source": "QS. Al-Qashash: 20"
+      },
+      {
+        "kind": "verse",
+        "narration": "Musa pun keluar dari kota itu dengan rasa takut. Terus waspada di sepanjang jalan. Sambil berdoa, ya Tuhanku, selamatkan aku dari orang-orang zalim.",
+        "onScreen": "Keluar dari kota dengan rasa takut, sambil berdoa",
+        "arabic": "فَخَرَجَ مِنْهَا خَائِفًا يَتَرَقَّبُ ۖ قَالَ رَبِّ نَجِّنِي مِنَ الْقَوْمِ الظَّالِمِينَ",
+        "translation": "Maka keluarlah dia (Musa) dari kota itu dengan rasa takut, waspada (kalau-kalau ada yang menangkapnya), dia berdoa, \"Ya Tuhanku, selamatkanlah aku dari orang-orang yang zalim itu.\"",
+        "source": "QS. Al-Qashash: 21"
+      },
+      {
+        "kind": "story",
+        "narration": "Ia berjalan jauh menuju negeri Madyan. Tanpa bekal. Tanpa teman. Sampai perutnya sangat lapar, dan kakinya letih sekali.",
+        "onScreen": "Berjalan jauh tanpa bekal, tanpa teman",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Qashash: 22–24"
+      },
+      {
+        "kind": "story",
+        "narration": "Sampai di sebuah sumber air, ia melihat orang-orang memberi minum ternaknya. Ada dua perempuan menunggu di belakang. Mereka tidak bisa berdesakan. Ayah mereka sudah sangat tua.",
+        "onScreen": "Dua perempuan menunggu. Ayah mereka sudah sangat tua.",
+        "source": "QS. Al-Qashash: 23"
+      },
+      {
+        "kind": "verse",
+        "narration": "Lihat apa yang Musa lakukan. Selapar itu, secapek itu, ia tetap menolong mereka. Lalu ia menyingkir ke tempat teduh. Dan berdoa, ya Tuhanku, aku sangat butuh kebaikan apa pun yang Engkau turunkan.",
+        "onScreen": "\"Ya Tuhanku, aku sangat butuh kebaikan dari-Mu.\"",
+        "arabic": "فَسَقَىٰ لَهُمَا ثُمَّ تَوَلَّىٰ إِلَى الظِّلِّ فَقَالَ رَبِّ إِنِّي لِمَا أَنزَلْتَ إِلَيَّ مِنْ خَيْرٍ فَقِيرٌ",
+        "translation": "Maka dia (Musa) memberi minum (ternak) kedua perempuan itu, kemudian dia kembali ke tempat yang teduh lalu berdoa, \"Ya Tuhanku, sesungguhnya aku sangat memerlukan sesuatu kebaikan (makanan) yang Engkau turunkan kepadaku.\"",
+        "source": "QS. Al-Qashash: 24"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Doanya pendek sekali. Tidak ada kalimat indah. Yang ia minta pun sederhana, makanan. Hanya pengakuan jujur, ya Allah, aku butuh.",
+        "onScreen": "Doa paling jujur: \"Ya Allah, aku butuh.\"",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Qashash: 24"
+      },
+      {
+        "kind": "verse",
+        "narration": "Lalu jawaban Allah datang. Salah satu perempuan itu kembali, berjalan dengan malu. Ia berkata, ayahku mengundangmu. Ayahku ingin membalas kebaikanmu.",
+        "onScreen": "Jawaban Allah datang lewat kebaikan kecil tadi",
+        "arabic": "فَجَاءَتْهُ إِحْدَاهُمَا تَمْشِي عَلَى اسْتِحْيَاءٍ قَالَتْ إِنَّ أَبِي يَدْعُوكَ لِيَجْزِيَكَ أَجْرَ مَا سَقَيْتَ لَنَا",
+        "translation": "Kemudian datanglah kepada Musa salah seorang dari kedua perempuan itu berjalan dengan malu-malu, dia berkata, \"Sesungguhnya ayahku mengundangmu untuk memberi balasan sebagai imbalan atas (kebaikan)mu memberi minum (ternak) kami.\"",
+        "source": "QS. Al-Qashash: 25"
+      },
+      {
+        "kind": "verse",
+        "narration": "Musa datang, lalu menceritakan semua yang ia alami. Orang tua itu mendengarkan. Lalu berkata, jangan takut. Kamu sudah selamat.",
+        "onScreen": "\"Jangan takut. Kamu sudah selamat.\"",
+        "arabic": "فَلَمَّا جَاءَهُ وَقَصَّ عَلَيْهِ الْقَصَصَ قَالَ لَا تَخَفْ ۖ نَجَوْتَ مِنَ الْقَوْمِ الظَّالِمِينَ",
+        "translation": "Ketika (Musa) mendatangi ayahnya dan dia menceritakan kepadanya kisah (mengenai dirinya), dia berkata, \"Janganlah engkau takut! Engkau telah selamat dari orang-orang yang zalim itu.\"",
+        "source": "QS. Al-Qashash: 25"
+      },
+      {
+        "kind": "story",
+        "narration": "Dari satu doa di tempat teduh itu, Musa mendapat tempat tinggal. Mendapat pekerjaan. Lalu mendapat keluarga. Ia tinggal di sana bertahun-tahun.",
+        "onScreen": "Tempat tinggal, pekerjaan, dan keluarga, setelah satu doa pendek",
+        "source": "QS. Al-Qashash: 26–28"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Musa tidak menunggu kuat dulu baru berdoa. Ia berdoa justru saat paling lemah. Kamu juga tidak perlu kuat dulu untuk kembali kepada Allah.",
+        "onScreen": "Tidak perlu kuat dulu untuk kembali kepada Allah."
+      },
+      {
+        "kind": "feeling",
+        "narration": "Tapi satu hal perlu jelas. Pikiran ingin tiada itu bukan untuk dituruti. Nabi melarang kita berharap mati karena musibah. Sebagai gantinya, Nabi mengajarkan sebuah doa.",
+        "onScreen": "Pikiran ingin tiada bukan untuk dituruti",
+        "source": "HR. Bukhari no. 5671, Muslim no. 2680"
+      },
+      {
+        "kind": "verse",
+        "narration": "Ya Allah, hidupkan aku selama hidup itu baik untukku. Biar Allah yang menentukan. Bukan rasa capek malam ini.",
+        "onScreen": "\"Ya Allah, hidupkan aku selama hidup itu baik untukku.\"",
+        "arabic": "اللَّهُمَّ أَحْيِنِي مَا كَانَتِ الْحَيَاةُ خَيْرًا لِي",
+        "translation": "Ya Allah, hidupkanlah aku selama kehidupan itu baik bagiku.",
+        "source": "HR. Bukhari no. 5671, Muslim no. 2680"
+      },
+      {
+        "kind": "step",
+        "narration": "Langkah pertama, berteduh seperti Musa. Minum segelas air. Makan sesuatu, walau sedikit. Rebahkan badanmu sebentar. Tubuh yang lelah juga perlu diurus.",
+        "onScreen": "Langkah 1: minum, makan, rebahkan badan sebentar",
+        "source": "QS. Al-Qashash: 24"
+      },
+      {
+        "kind": "step",
+        "narration": "Kedua, ambil air wudhu. Lalu ucapkan doa Musa, boleh dengan bahasamu sendiri. Ya Allah, aku butuh kebaikan dari-Mu. Apa pun itu.",
+        "onScreen": "Langkah 2: wudhu, lalu bisikkan doa Nabi Musa",
+        "arabic": "رَبِّ إِنِّي لِمَا أَنزَلْتَ إِلَيَّ مِنْ خَيْرٍ فَقِيرٌ",
+        "translation": "Ya Tuhanku, sesungguhnya aku sangat memerlukan sesuatu kebaikan yang Engkau turunkan kepadaku.",
+        "source": "QS. Al-Qashash: 24"
+      },
+      {
+        "kind": "step",
+        "narration": "Ketiga, satu kebaikan kecil untuk orang lain. Balas satu chat ibumu. Atau buatkan teh untuk orang rumah. Pintu untuk Musa terbuka lewat kebaikan sekecil itu.",
+        "onScreen": "Langkah 3: satu kebaikan kecil, sekecil membalas chat ibu",
+        "source": "QS. Al-Qashash: 25"
+      },
+      {
+        "kind": "step",
+        "narration": "Keempat, kirim satu pesan ke orang yang kamu percaya. Cukup tulis, aku lagi nggak baik-baik saja. Kalau pikiran itu terus datang, hubungi layanan kesehatan jiwa di layar.",
+        "onScreen": "Pikiran itu terus datang? Hubungi 119 ekstensi 8 atau orang terpercaya."
+      },
+      {
+        "kind": "cta",
+        "narration": "Allah yang mendengar doa Musa di tempat teduh itu, juga mendengarmu malam ini. Kembalilah kepada Allah, cukup dengan satu doa pendek.",
+        "onScreen": "Allah yang mendengar doa Musa, juga mendengarmu malam ini 🤍"
+      }
+    ],
+    "evidences": [
+      {
+        "text": "وَجَاءَ رَجُلٌ مِّنْ أَقْصَى الْمَدِينَةِ يَسْعَىٰ قَالَ يَا مُوسَىٰ إِنَّ الْمَلَأَ يَأْتَمِرُونَ بِكَ لِيَقْتُلُوكَ فَاخْرُجْ إِنِّي لَكَ مِنَ النَّاصِحِينَ — Dan seorang laki-laki datang bergegas dari ujung kota seraya berkata, \"Wahai Musa! Sesungguhnya para pembesar negeri sedang berunding tentang engkau untuk membunuhmu, maka keluarlah (dari kota ini), sesungguhnya aku termasuk orang-orang yang memberi nasihat kepadamu.\"",
+        "source": "QS. Al-Qashash: 20"
+      },
+      {
+        "text": "فَخَرَجَ مِنْهَا خَائِفًا يَتَرَقَّبُ ۖ قَالَ رَبِّ نَجِّنِي مِنَ الْقَوْمِ الظَّالِمِينَ — Maka keluarlah dia (Musa) dari kota itu dengan rasa takut, waspada (kalau-kalau ada yang menangkapnya), dia berdoa, \"Ya Tuhanku, selamatkanlah aku dari orang-orang yang zalim itu.\"",
+        "source": "QS. Al-Qashash: 21"
+      },
+      {
+        "text": "Musa menempuh perjalanan dari Mesir ke Madyan tanpa bekal, dalam keadaan sangat lapar dan letih; kebaikan yang ia minta dalam doanya adalah makanan.",
+        "source": "Ibnu Katsir, Tafsir Al-Qur'an Al-'Azhim, tafsir QS. Al-Qashash: 22–24"
+      },
+      {
+        "text": "Dan ketika dia sampai di sumber air negeri Madyan, dia menjumpai di sana sekumpulan orang yang sedang memberi minum (ternaknya), dan dia menjumpai di belakang orang banyak itu, dua orang perempuan sedang menghambat (ternaknya)… Kedua (perempuan) itu menjawab, \"Kami tidak dapat memberi minum (ternak kami), sebelum penggembala-penggembala itu memulangkan (ternaknya), sedang ayah kami adalah orang tua yang telah lanjut usia.\"",
+        "source": "QS. Al-Qashash: 23"
+      },
+      {
+        "text": "فَسَقَىٰ لَهُمَا ثُمَّ تَوَلَّىٰ إِلَى الظِّلِّ فَقَالَ رَبِّ إِنِّي لِمَا أَنزَلْتَ إِلَيَّ مِنْ خَيْرٍ فَقِيرٌ — Maka dia (Musa) memberi minum (ternak) kedua perempuan itu, kemudian dia kembali ke tempat yang teduh lalu berdoa, \"Ya Tuhanku, sesungguhnya aku sangat memerlukan sesuatu kebaikan (makanan) yang Engkau turunkan kepadaku.\"",
+        "source": "QS. Al-Qashash: 24"
+      },
+      {
+        "text": "فَجَاءَتْهُ إِحْدَاهُمَا تَمْشِي عَلَى اسْتِحْيَاءٍ قَالَتْ إِنَّ أَبِي يَدْعُوكَ لِيَجْزِيَكَ أَجْرَ مَا سَقَيْتَ لَنَا ۚ فَلَمَّا جَاءَهُ وَقَصَّ عَلَيْهِ الْقَصَصَ قَالَ لَا تَخَفْ ۖ نَجَوْتَ مِنَ الْقَوْمِ الظَّالِمِينَ — Kemudian datanglah kepada Musa salah seorang dari kedua perempuan itu berjalan dengan malu-malu, dia berkata, \"Sesungguhnya ayahku mengundangmu untuk memberi balasan sebagai imbalan atas (kebaikan)mu memberi minum (ternak) kami.\" Ketika (Musa) mendatangi ayahnya dan dia menceritakan kepadanya kisah (mengenai dirinya), dia berkata, \"Janganlah engkau takut! Engkau telah selamat dari orang-orang yang zalim itu.\"",
+        "source": "QS. Al-Qashash: 25"
+      },
+      {
+        "text": "Salah seorang perempuan meminta ayahnya mempekerjakan Musa (ayat 26); sang ayah menawarkan menikahkan Musa dengan salah satu putrinya dengan syarat bekerja delapan tahun, dan jika disempurnakan sepuluh tahun (ayat 27); Musa menyetujuinya (ayat 28).",
+        "source": "QS. Al-Qashash: 26–28"
+      },
+      {
+        "text": "لَا يَتَمَنَّيَنَّ أَحَدُكُمُ الْمَوْتَ مِنْ ضُرٍّ أَصَابَهُ، فَإِنْ كَانَ لَا بُدَّ فَاعِلًا فَلْيَقُلْ: اللَّهُمَّ أَحْيِنِي مَا كَانَتِ الْحَيَاةُ خَيْرًا لِي، وَتَوَفَّنِي إِذَا كَانَتِ الْوَفَاةُ خَيْرًا لِي — Janganlah salah seorang dari kalian mengharapkan kematian karena musibah yang menimpanya. Jika terpaksa, ucapkanlah: Ya Allah, hidupkanlah aku selama kehidupan itu baik bagiku, dan wafatkanlah aku jika kematian itu baik bagiku.",
+        "source": "HR. Bukhari no. 5671, Muslim no. 2680"
+      }
+    ],
+    "caption": "Ingin menyerah, sampai semua chat kamu bisukan dan rasanya ingin hilang saja? Perasaan seberat itu tidak membuatmu jauh dari Allah. Nabi Musa pun pernah sendirian, lapar, takut, dan jauh dari rumah. Di titik paling lemahnya, beliau berdoa dengan satu kalimat pendek.\n\nDi video ini kamu akan mendengar kisah Nabi Musa saat terpaksa meninggalkan kotanya. Beliau berjalan jauh ke negeri Madyan tanpa bekal dan tanpa teman. Selapar dan secapek itu, beliau tetap menolong dua perempuan yang menunggu di sumber air. Setelah itu beliau berteduh dan berdoa, \"Ya Tuhanku, aku sangat butuh kebaikan apa pun yang Engkau turunkan kepadaku.\" Jawaban Allah datang lewat kebaikan kecil itu: tempat tinggal, pekerjaan, dan keluarga. Pelajarannya, kamu tidak perlu kuat dulu untuk kembali kepada Allah.\n\nVideo ini juga mengingatkan bahwa pikiran \"ingin tiada\" bukan untuk dituruti, karena Rasulullah ﷺ melarang kita mengharapkan kematian karena musibah. Sebagai gantinya, beliau mengajarkan doa: \"Ya Allah, hidupkanlah aku selama kehidupan itu baik bagiku.\" Di akhir video ada empat langkah kecil yang bisa kamu lakukan hari ini: minum, makan, dan beristirahat sebentar; berwudhu dan membisikkan doa Nabi Musa; melakukan satu kebaikan kecil; dan bercerita kepada orang yang kamu percaya.\n\nKalau pikiran \"ingin tidak ada\" terus datang, tolong jangan dipendam sendiri. Ceritakan kepada orang yang kamu percaya atau ke tenaga profesional. Di Indonesia, kamu bisa menelepon 119 ekstensi 8 (layanan kesehatan jiwa Kemenkes), atau datang ke IGD atau puskesmas terdekat. Mencari pertolongan juga langkah kecil yang berharga.\n\nSumber dalil:\n- QS. Al-Qashash: 20–28\n- Tafsir Ibnu Katsir (Tafsir Al-Qur'an Al-'Azhim), QS. Al-Qashash: 22–24\n- HR. Bukhari no. 5671, Muslim no. 2680\n\nAllah yang mendengar doa Nabi Musa di tempat teduh itu juga mendengar doamu malam ini. Pelan-pelan saja. Bersandarlah kepada Allah, dan katakan dengan jujur, \"Ya Allah, aku butuh.\" 🤍",
+    "hashtags": [
+      "ingin menyerah",
+      "doanabimusa",
+      "kisahnabimusa",
+      "rabbiinnilimaanzalta",
+      "suratalqashash",
+      "renunganislami",
+      "lelahhidup",
+      "kesehatanmental",
+      "doasaatputusasa",
+      "nasihatislam",
+      "kajianislam",
+      "motivasiislami",
+      "tawakal",
+      "quranreflection"
+    ],
+    "shortTitle": "Ingin Menyerah, Rasanya Ingin Hilang? Doa Nabi Musa Saat Sendirian (QS. Al-Qashash: 24)",
+    "voice": "female",
+    "slides": []
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "Disetujui. Syariat: teks Arab QS. Al-Qashash: 21, 24, dan 25 sudah sesuai mushaf. Terjemahannya juga sesuai. HR. Bukhari no. 5671 dan Muslim no. 2680 (dari Anas) shahih. Penjelasan Ibnu Katsir bahwa Musa berjalan tanpa bekal dan yang ia minta adalah makanan juga benar. Narasi bersih dari huruf Arab dan transliterasi.",
+      "Pindah dari kisah Maryam ke kisah Musa itu tepat. Postingan 'saldo menipis' sudah memakai QS. Maryam: 23–25 dan pohon kurma. Larangan berharap mati juga ditempatkan dengan benar (beat 15–16). Ajakan dari ide ('Kirim ke sahabat…') sudah dibuang, juga benar.",
+      "Beat 13: kalimat 'Ia tinggal di sana bertahun-tahun' sebenarnya disebut di ayat 29 (فَلَمَّا قَضَىٰ مُوسَى الْأَجَلَ). Ubah source menjadi 'QS. Al-Qashash: 26–29'. Ubah juga evidence terkait.",
+      "Beat 10: ganti 'Tidak ada kalimat indah.' karena doa di Al-Qur'an justru sangat indah. Usulan: 'Doanya pendek sekali. Tidak panjang, tidak berbelit.'",
+      "Beat 16: doa yang dikutip hanya separuh hadits. Untuk penonton yang sedang punya pikiran ingin tiada, ini memang pilihan yang bijak, dan maknanya tidak berubah. Tapi kolom translation beat itu sebaiknya diberi tanda potongan '(potongan doa)', supaya tidak terkesan itu doa lengkap. Teks lengkapnya sudah ada di evidences.",
+      "Kalimat sedikit panjang (±13 kata). Beat 9: 'Dan berdoa, ya Tuhanku, aku sangat butuh kebaikan apa pun yang Engkau turunkan.' Usulan: 'Lalu ia berdoa. Ya Tuhanku, aku sangat butuh kebaikan dari-Mu.' CTA: 'Allah yang mendengar doa Musa di tempat teduh itu, juga mendengarmu malam ini.' Usulan: 'Allah mendengar doa Musa di tempat teduh itu. Allah juga mendengarmu malam ini.'",
+      "Beat 20: 'hubungi layanan kesehatan jiwa di layar' kurang luwes diucapkan. Usulan: 'hubungi nomor yang ada di layar.' Nomor 119 ekstensi 8 sudah benar.",
+      "Visual: semua beat kisah (beat 5–13) hanya boleh berisi gurun, jalan berpasir, sumber air, bayangan pohon, cahaya, dan teks. Jangan ada siluet Nabi Musa, dua perempuan, atau sang ayah.",
+      "Daya sebar bagus. Hook 7 kata, konkret ('chat kamu bisukan'), dan bentuknya beda dari postingan lain. 30 detik pertama kuat berkat adegan yang khas: HP terbalik di kasur, duduk lama di parkiran dengan mesin motor belum dinyalakan, menatap langit-langit. Alurnya mengalir dari ayat 20 sampai 28. Kalimat 'Tidak perlu kuat dulu untuk kembali kepada Allah' layak di-screenshot. Catatan: tema lelah sudah muncul di beberapa postingan terakhir (lembur, saldo, pekerjaan rumah). Naskah ini masih lolos karena sudutnya jelas beda (ingin hilang, menarik diri), tapi naskah berikutnya sebaiknya bukan tema lelah.",
+      "Metadata: hashtag 'ingin menyerah' berspasi, ganti jadi 'inginmenyerah'. Hapus 'versi panjang, revisi' dari title sebelum diunggah."
+    ]
+  }
+}

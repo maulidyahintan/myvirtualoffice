@@ -2,7 +2,7 @@
   "id": "journey-ain-itu-nyata-sihir-juga-nyata-mima",
   "status": "posted",
   "created": "2026-12-17T09:20:19.906Z",
-  "updated": "2026-12-21T12:45:34.769Z",
+  "updated": "2026-12-23T15:02:41.283Z",
   "idea": {
     "theme": "ain itu nyata, sihir juga nyata",
     "feeling": "tau ga ? tidak semua orang berbahagia dengan kebahagiaan kita, begitu juga…",
@@ -481,5 +481,9 @@
     }
   },
   "note": "Reel & carousel dirender ulang; status tetap",
-  "postingPlan": "extra"
+  "postingPlan": "extra",
+  "youtubeViews": {
+    "count": 1046,
+    "at": "2026-12-23T15:02:41.036Z"
+  }
 }
