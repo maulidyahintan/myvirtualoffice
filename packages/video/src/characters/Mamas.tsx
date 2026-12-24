@@ -119,6 +119,7 @@ import { PLACED_BOAT_POINT, boatArms, boatLook, isBoatPlaced } from './holdingPa
 import { BedsidePillow, PaperBoat, PlacedPaperBoat } from './PaperBoat';
 import { isSquatting, runHome, slipBodyTransform, slipLook, slippingPaperArms, squatTimelineFrames } from './slippingPaper';
 import { FrontDoor, HeldUmbrella, SlippedPaper } from './FrontDoorNote';
+import { ChildOnSlideTop } from './SlideTop';
 
 /** The usual short sleeve of the shirt over the upper arm (rig px). */
 const SLEEVE_PX = 36;
@@ -566,6 +567,8 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   if (r.action === 'performing-salah' || r.action === 'praying-hastily') {
     return <PrayingChild k={k} id={id} elapsed={r.actionFrames ?? f} hasty={r.action === 'praying-hastily'} />;
   }
+  // at the top of the slide he is drawn from the side, legs stretched out along the chute
+  if (r.action === 'sitting-on-slide-top') return <ChildOnSlideTop k={k} id={id} elapsed={r.actionFrames ?? f} headwear={headwear} />;
   const pose = poseMamas(r);
   // opening the front door: the left arm stretches out to the handle
   if (r.action === 'opening-door') pose.kiri = mixPose(pose.kiri, CHILD_DOOR_REACH, r.reach ?? 0);

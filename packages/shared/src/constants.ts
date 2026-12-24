@@ -265,6 +265,9 @@ export const SCENE_PROPS = [
  * then curls up asleep by his foot; the blanket and the foot are drawn with it).
  * Mother only: checking-forehead (kneels at Mamas's height, Mamas at her right, and slowly lays the back of her hand
  * on his forehead, keeping it there gently to feel whether he is warm).
+ * Mamas only: sitting-on-slide-top (seen from the side: sits at the top of a tall slide, both hands gripping its side
+ * rails, legs stretched straight out along the chute, taking slow deep breaths as he gets ready to slide; the slide is
+ * drawn with him).
  * Mamas only: holding-paper-boat (sits on the bed holding a small paper boat that reads "Cepat sembuh, Mamas!" in both
  * hands, looks at it with a smile, then slowly sets it down beside the pillow; the boat and pillow are drawn with him).
  * Mamas only: tugging-mothers-dress (stands at Mother's left and gently tugs the hem of her abaya with one hand again
@@ -386,6 +389,7 @@ export const ACTIONS = [
   'stroking-child-head',
   'tugging-mothers-dress',
   'holding-paper-boat',
+  'sitting-on-slide-top',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;
