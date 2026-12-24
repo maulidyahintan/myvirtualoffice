@@ -178,6 +178,11 @@ oleh template animasi Remotion milik channel.
     menyembul dari selimut, kemudian meringkuk tidur di dekat kaki Mamas; selimut dan kaki Mamas ikut tergambar, cocok
     di bedroom-night / dawn saat Mochi bangun manja atau menemani Mamas tidur; sekali jalan, pakai `at` supaya
     gesekannya pas dengan kalimatnya; pakai expression "calm"),
+    `yawning-and-sneezing-at-toothbrush` (Mochi meregangkan badan panjang lalu menguap lebar "Hoaaam", kemudian
+    berjalan ke sikat gigi di pangkuan Mamas, mengendusnya, dan kepalanya tersentak bersin lucu "Hatchi!" dengan kumis
+    bergoyang; lutut Mamas dan sikat giginya ikut tergambar, cocok di bedroom-night / living-room / ablution saat
+    Mamas malas sikat gigi sebelum tidur; sekali jalan, pakai `at` supaya bersinnya pas dengan kalimatnya; pakai
+    expression "calm"),
     `wandering-lost` (Mochi yang basah kuyup berjalan pelan dengan bingung sambil menoleh ke kiri lalu ke kanan,
     berhenti, badannya gemetar pelan dengan tetes air menetes dari bulunya, lalu mengeong lirih "meong..."; cocok
     di night-storm / rainy-window / house-front / yard saat Mochi tersesat kehujanan dan mencari jalan pulang;

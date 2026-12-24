@@ -283,6 +283,9 @@ export const SCENE_PROPS = [
  * Mother only: stroking-child-head (sits on the edge of a bed where Mamas lies asleep, his head on the pillow at her
  * right, and slowly, again and again, strokes his head with her right hand, leaning towards him lovingly; the bed and
  * Mamas are drawn with her).
+ * Mochi only: yawning-and-sneezing-at-toothbrush (stretches long and low, yawns wide "Hoaaam", then walks up to a
+ * toothbrush lying on Mamas's lap, sniffs it and gives a funny "Hatchi!" sneeze, the head jerking back and the whiskers
+ * wiggling; Mamas's knee and the toothbrush are drawn with it).
  */
 export const ACTIONS = [
   'holding',
@@ -386,6 +389,7 @@ export const ACTIONS = [
   'stroking-child-head',
   'tugging-mothers-dress',
   'holding-paper-boat',
+  'yawning-and-sneezing-at-toothbrush',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;

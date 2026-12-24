@@ -40,6 +40,7 @@ import { MochiIntoLaundryBasket } from './LaundryBasket';
 import { MochiOnColdCompress } from './MochiOnCompress';
 import { MochiShakingSock, SockOnHead } from './SockOnSofa';
 import { MochiStretchingAtToe } from './ToeBlanket';
+import { MochiYawningAndSneezing, YawningMouth } from './ToothbrushOnLap';
 import { leafHop, swipePaw } from './chasingLeaf';
 import { DrinkingTongue, MochiDrinkingFromBowl } from './WaterBowl';
 import { drinkingBow, drinkingTailWag, eyesShutWhileDrinking, walkStep } from './drinkingFromBowl';
@@ -432,6 +433,29 @@ export const Mochi: React.FC<RigProps & MochiPoseProps> = (r) => {
             headBowPx={pose.headBowPx}
             headTiltDeg={pose.headTiltDeg}
             tailWagDeg={pose.tailWagDeg}
+          />
+        )}
+      />
+    );
+  }
+  if (r.action === 'yawning-and-sneezing-at-toothbrush') {
+    return (
+      <MochiYawningAndSneezing
+        elapsed={r.actionFrames ?? 0}
+        renderMochi={(pose) => (
+          <Mochi
+            {...r}
+            action={undefined}
+            jalan={pose.step}
+            lihatX={pose.lookX}
+            tutup={pose.eyesShut ? 1 : tutup}
+            expression={pose.surprised ? 'surprised' : seatedExpression(expression)}
+            frontPaw={pose.frontPaw}
+            headBowPx={pose.headBowPx}
+            headTiltDeg={pose.headTiltDeg}
+            tailWagDeg={pose.tailWagDeg}
+            whiskerWiggleDeg={pose.whiskerDeg}
+            headCover={faceless ? null : <YawningMouth open={pose.yawnOpen} />}
           />
         )}
       />
