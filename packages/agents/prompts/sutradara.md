@@ -399,6 +399,11 @@ oleh template animasi Remotion milik channel.
   lutut pelan tiga kali sambil berhitung "1, 2, 3", lalu melompat kecil dan mendarat lembut di kasur yang memantul
   pelan; kasur dan angka hitungannya IKUT TERGAMBAR, expression "happy"). Cocok di bedroom-night saat Mamas terlalu
   bersemangat sebelum tidur, sebelum Ibu mengajaknya tenang, berdoa, dan berbaring.
+- Mamas saja: `hiding-toothbrush-under-pillow` (berdiri di balik kasur memegang sikat gigi biru, melirik ke kanan dan
+  ke kiri seolah takut ketahuan, mengangkat ujung bantal, diam-diam menyelipkan sikat gigi di bawahnya, lalu
+  menepuk-nepuk bantal supaya rapi lagi; kasur, bantal dan sikat giginya IKUT TERGAMBAR, expression "thinking" atau
+  "happy"). Cocok di bedroom-night saat Mamas malas menggosok gigi sebelum tidur dan menyembunyikan sikat giginya,
+  sebelum Ibu mengajaknya jujur dan merawat gigi.
 - **Aksi belum ada?** Kalau narasi menceritakan gerakan yang tidak ada di daftar aksi (misal Mamas merobek
   kertas, melempar bola ke atas, mengayuh sepeda), JANGAN diam-diam memakai aksi yang tidak cocok. Isi
   `requestedAction` di adegan itu: `name` = id kebab-case bahasa Inggris (misal "tearing-paper"), `character`,

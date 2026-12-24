@@ -119,6 +119,8 @@ import { PLACED_BOAT_POINT, boatArms, boatLook, isBoatPlaced } from './holdingPa
 import { BedsidePillow, PaperBoat, PlacedPaperBoat } from './PaperBoat';
 import { isSquatting, runHome, slipBodyTransform, slipLook, slippingPaperArms, squatTimelineFrames } from './slippingPaper';
 import { FrontDoor, HeldUmbrella, SlippedPaper } from './FrontDoorNote';
+import { frontPalmTarget, hidingBrushArms, hidingLook } from './hidingToothbrush';
+import { BedWithPillow, HeldToothbrush } from './HiddenToothbrush';
 
 /** The usual short sleeve of the shirt over the upper arm (rig px). */
 const SLEEVE_PX = 36;
@@ -469,6 +471,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return duckingChildArms(r.actionFrames ?? FULLY_DUCKED);
     case 'peeking-into-box-sneakily':
       return peekArms(r.actionFrames ?? f);
+    case 'hiding-toothbrush-under-pillow':
+      return hidingBrushArms(r.actionFrames ?? f);
     case 'catching-falling-cake':
       return catchArms(r.actionFrames ?? CAKE_CAUGHT);
     case 'brushing-teeth': {
@@ -757,6 +761,14 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     gazeX = peek.gazeX;
     gazeDown = peek.gazeY;
   }
+  // hiding the toothbrush under the pillow: glancing right and left, then the eyes on the pillow
+  const hideFrames = r.action === 'hiding-toothbrush-under-pillow' ? (r.actionFrames ?? f) : null;
+  const hiding = hideFrames === null ? null : hidingLook(hideFrames);
+  if (hiding) {
+    miring += hiding.headTiltDeg;
+    gazeX = hiding.gazeX;
+    gazeDown = hiding.gazeY;
+  }
   // sulking: the shoulders droop, the head bows and turns a little away, one foot stamps twice
   const sulk = r.action === 'stomping-arms-crossed' ? SULK_LOOK : null;
   const sulkFrames = r.actionFrames ?? f;
@@ -922,7 +934,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   const shakingPillow = r.action === 'shaking-pillow';
   // on the swing the child sits on the seat holding the ropes, the legs swinging with it
   const swingFrames = r.action === 'swinging' ? (r.actionFrames ?? f) : null;
-  const backArmInFront = Boolean(r.carriedCat || wudhu || shakingBlanket || shakingPillow || cross || peek || brushing || washing || holdFrames !== null || sockFrames !== null);
+  const backArmInFront = Boolean(r.carriedCat || wudhu || shakingBlanket || shakingPillow || cross || peek || hiding || brushing || washing || holdFrames !== null || sockFrames !== null);
   const backArmBehindBody = expression === 'thinking' && !backArmInFront;
   const asleepFrames = r.actionFrames ?? ASLEEP;
   let eyesShut = licked || sleeping ? 1 : r.tutup;
@@ -1135,6 +1147,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {dipperFrames === null ? null : <WaterDipper elapsed={dipperFrames} f={f} />}
       {tvFrames === null ? null : <HuggedPillow squash={pillowSquash(tvFrames)} />}
       {peekFrames === null ? null : <PeekedCakeBox elapsed={peekFrames} />}
+      {hideFrames === null ? null : <BedWithPillow elapsed={hideFrames} />}
       {tidyFrames === null ? null : <TidyingLegs k={k} elapsed={tidyFrames} />}
       {tidyFrames === null ? null : <FloorToys elapsed={tidyFrames} />}
       {tidyFrames === null ? null : <ToyBoxBack elapsed={tidyFrames} />}
@@ -1148,6 +1161,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {holdFrames !== null && r.armHoldFrames !== undefined ? <HeldFriendArm elapsed={holdFrames} leanDeg={holdLeanDeg} clipId={`panel-${id}`} /> : null}
       {backArmInFront ? tangan(false) : null}
       {tangan(true)}
+      {hideFrames === null ? null : <HeldToothbrush elapsed={hideFrames} palm={frontPalmTarget(hideFrames)} />}
       {windowFrames === null ? null : <WetWindowPane f={f} elapsed={windowFrames} arms={pose} shoulderDropPx={shoulderDrop} skin={k.kulit} outline={k.garis} />}
       {tidyFrames === null ? null : <ToyBoxFront elapsed={tidyFrames} />}
       {catchFrames === null ? null : <CaughtCake elapsed={catchFrames} />}
