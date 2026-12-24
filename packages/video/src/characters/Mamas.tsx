@@ -88,6 +88,8 @@ import { brushingMotion } from './brushingTeeth';
 import { BrushingSink, MouthFoam, RinseCup, Toothbrush } from './BrushingSink';
 import { washingHandsMotion } from './washingHands';
 import { WashingHand, WashingSink } from './WashingSink';
+import { proudLook, raiseShare as thumbRaiseShare, standTallTransform, thumbsUpArms } from './thumbsUpProud';
+import { RaisedThumb } from './RaisedThumb';
 
 /** Without a known start the cake has already been caught and the sigh of relief is over. */
 const CAKE_CAUGHT = Number.POSITIVE_INFINITY;
@@ -406,6 +408,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return childStartleArms(r.actionFrames ?? f);
     case 'scratching-head':
       return childScratchArms(f);
+    case 'thumbs-up-proud':
+      return thumbsUpArms(r.actionFrames ?? f, f);
     case 'sleeping-in-bed':
     case 'falling-asleep':
       return childSleepArms(f);
@@ -912,9 +916,19 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     gazeDown = look.gazeY;
   }
   const slipSquatting = slipFrames !== null && isSquatting(slipFrames);
+  // proud thumbs up: standing tall with the chest out and the chin up, nodding slowly twice
+  const proudFrames = r.action === 'thumbs-up-proud' ? (r.actionFrames ?? f) : null;
+  const proud = proudFrames === null ? null : proudLook(proudFrames);
+  if (proudFrames !== null && proud) {
+    bodyTransform = standTallTransform(proudFrames);
+    miring += proud.headTiltDeg;
+    turun += proud.headDropPx;
+    gazeX = 0;
+    gazeDown = proud.gazeY;
+  }
   const stampPx = stamping ? stampLiftPx(sulkFrames) : 0;
   const puff = stamping ? stampPuff(sulkFrames) : null;
-  const shoulderDrop = (sulk?.shoulderDropPx ?? 0) - (annoyed ? annoyedShoulderRaisePx(sulkFrames) : 0) - (dipperFrames === null ? 0 : shoulderRaisePx(dipperFrames)) - (yawnFrames === null ? 0 : yawnShoulderLiftPx(yawnFrames)) + (relief?.shoulderDropPx ?? 0) + (windowFrames === null ? 0 : windowShoulderDropPx(windowFrames, f));
+  const shoulderDrop = (sulk?.shoulderDropPx ?? 0) - (annoyed ? annoyedShoulderRaisePx(sulkFrames) : 0) - (dipperFrames === null ? 0 : shoulderRaisePx(dipperFrames)) - (yawnFrames === null ? 0 : yawnShoulderLiftPx(yawnFrames)) + (relief?.shoulderDropPx ?? 0) + (windowFrames === null ? 0 : windowShoulderDropPx(windowFrames, f)) - (proud?.shoulderLiftPx ?? 0);
   const frontShoulderLift =(scratching ? SCRATCH_SHOULDER_LIFT_PX : 0) - (wudhu?.shoulderDropPx ?? 0) + (sky?.shoulderLiftPx ?? 0) + (overFence?.shoulderLiftPx ?? 0) + (wave?.shoulderLiftPx ?? 0) + (shoo?.shoulderLiftPx ?? 0) + (duck?.shoulderLiftPx ?? 0) + (dizzy?.shoulderLiftPx ?? 0);
   // washing the face and mouth, the back hand comes in front of the head
   // shaking out a blanket or a pillow, both hands hold its edge in front of the body
@@ -942,6 +956,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   if (washing && washing.proud > PROUD_SMILE_FROM) faceExpression = 'happy';
   if (petFrames !== null || boatFrames !== null) faceExpression = 'happy';
   if (sockFrames !== null && isSockOff(sockFrames)) faceExpression = 'happy';
+  if (proud) faceExpression = 'happy';
   let faceMouth = yawnFrames === null ? r.mulut : yawnMouth(r.mulut, yawnFrames);
   // eating: the mouth opens round for the spoon, then chews softly (while talking it follows the words)
   if (riceFrames !== null && !bicara) faceMouth = eatingMouth(riceFrames);
@@ -951,7 +966,8 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   const frontHandArt = sky || overFence || annoyed ? (
     <PointingFinger armAngleDeg={pose.kanan.bahu + pose.kanan.siku} mirrored skin={k.kulit} outline={k.garis} />
   ) : heldItemArt(r);
-  const frontHandHeld = shoo ? <SandShovel angleDeg={pose.kanan.bahu + pose.kanan.siku} /> : frontHandArt;
+  let frontHandHeld = shoo ? <SandShovel angleDeg={pose.kanan.bahu + pose.kanan.siku} /> : frontHandArt;
+  if (proudFrames !== null) frontHandHeld = <RaisedThumb extended={thumbRaiseShare(proudFrames)} skin={k.kulit} outline={k.garis} />;
   let backHandArt = brushing ? <RinseCup /> : washingHandArt(r);
   if (slipFrames !== null) backHandArt = <HeldUmbrella />;
   // hands Mother checks turn over slowly, showing the chocolate on the fingers
