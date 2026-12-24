@@ -1,7 +1,7 @@
 {
   "id": "ali-bantu-ambilkan-bola-mamas-bilang-jaz-5670",
   "created": "2026-11-21T00:33:27.914Z",
-  "modified": "2026-12-20T08:11:46.997Z",
+  "modified": "2026-12-23T17:08:15.631Z",
   "status": "scheduled",
   "idea": {
     "title": "Ali Bantu Ambilkan Bola! Mamas Bilang \"Jazakallahu Khairan\"",
@@ -559,7 +559,7 @@
     "pageId": "1383005048238430"
   },
   "retention": {
-    "measuredAt": "2026-12-20T07:09:33.710Z",
+    "measuredAt": "2026-12-23T17:07:49.222Z",
     "videoId": "Rj3_dGpJFwI",
     "videoSeconds": 46,
     "scenes": [
@@ -567,33 +567,33 @@
         "scene": 1,
         "start": 1.5,
         "end": 16.46666666666667,
-        "audienceStart": 1.2941,
-        "audienceEnd": 0.5294,
-        "leftShare": 0.5909126033536821
+        "audienceStart": 1.2381,
+        "audienceEnd": 0.4286,
+        "leftShare": 0.6538244083676601
       },
       {
         "scene": 2,
         "start": 16.466666666666665,
         "end": 20.23333333333333,
-        "audienceStart": 0.5294,
-        "audienceEnd": 0.5294,
+        "audienceStart": 0.4286,
+        "audienceEnd": 0.4286,
         "leftShare": 0
       },
       {
         "scene": 3,
         "start": 20.233333333333334,
         "end": 22.033333333333335,
-        "audienceStart": 0.5294,
-        "audienceEnd": 0.4765652173913041,
-        "leftShare": 0.09980125162201714
+        "audienceStart": 0.4286,
+        "audienceEnd": 0.38582898550724615,
+        "leftShare": 0.09979238099102616
       },
       {
         "scene": 4,
         "start": 22.033333333333335,
         "end": 43.6,
-        "audienceStart": 0.4765652173913041,
-        "audienceEnd": 0.4118,
-        "leftShare": 0.13590000912325473
+        "audienceStart": 0.38582898550724615,
+        "audienceEnd": 0.3333,
+        "leftShare": 0.1361457730766048
       }
     ]
   }

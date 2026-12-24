@@ -1,7 +1,7 @@
 {
   "id": "hafalan-surat-al-fatihah-0d9b",
   "created": "2026-11-14T03:05:22.601Z",
-  "modified": "2026-12-20T08:11:04.945Z",
+  "modified": "2026-12-23T17:08:59.551Z",
   "status": "scheduled",
   "idea": {
     "title": "Hafalan Surat Al-Fatihah",
@@ -523,7 +523,7 @@
     "pageId": "1383005048238430"
   },
   "retention": {
-    "measuredAt": "2026-12-20T07:09:33.710Z",
+    "measuredAt": "2026-12-23T17:07:49.222Z",
     "videoId": "qLBF8D8q8f8",
     "videoSeconds": 116,
     "scenes": [
@@ -531,57 +531,57 @@
         "scene": 1,
         "start": 5,
         "end": 30,
-        "audienceStart": 0.9017793103448276,
-        "audienceEnd": 0.43075517241379313,
-        "leftShare": 0.5223275057740253
+        "audienceStart": 0.9140275862068966,
+        "audienceEnd": 0.4302413793103448,
+        "leftShare": 0.5292905971297932
       },
       {
         "scene": 2,
         "start": 30,
         "end": 39,
-        "audienceStart": 0.43075517241379313,
-        "audienceEnd": 0.36636206896551726,
-        "leftShare": 0.14948886878697398
+        "audienceStart": 0.4302413793103448,
+        "audienceEnd": 0.36592413793103445,
+        "leftShare": 0.14949106355694475
       },
       {
         "scene": 3,
         "start": 39,
         "end": 47,
-        "audienceStart": 0.36636206896551726,
-        "audienceEnd": 0.3099241379310345,
-        "leftShare": 0.1540496023342275
+        "audienceStart": 0.36592413793103445,
+        "audienceEnd": 0.30957241379310346,
+        "leftShare": 0.15399837916281867
       },
       {
         "scene": 4,
         "start": 47,
         "end": 55,
-        "audienceStart": 0.3099241379310345,
+        "audienceStart": 0.30957241379310346,
         "audienceEnd": 0.2795896551724138,
-        "leftShare": 0.09787712232136903
+        "leftShare": 0.09685216538941366
       },
       {
         "scene": 5,
         "start": 55,
         "end": 65,
         "audienceStart": 0.2795896551724138,
-        "audienceEnd": 0.2480379310344828,
-        "leftShare": 0.1128501128501127
+        "audienceEnd": 0.24824137931034487,
+        "leftShare": 0.11212244545577865
       },
       {
         "scene": 6,
         "start": 65,
         "end": 75,
-        "audienceStart": 0.2480379310344828,
-        "audienceEnd": 0.22280689655172414,
-        "leftShare": 0.10172248404721207
+        "audienceStart": 0.24824137931034487,
+        "audienceEnd": 0.22287241379310346,
+        "leftShare": 0.10219474927073213
       },
       {
         "scene": 7,
         "start": 75,
         "end": 107.9,
-        "audienceStart": 0.22280689655172414,
-        "audienceEnd": 0.15210172413793108,
-        "leftShare": 0.3173383477264987
+        "audienceStart": 0.22287241379310346,
+        "audienceEnd": 0.15230172413793108,
+        "leftShare": 0.316641653644423
       }
     ]
   }

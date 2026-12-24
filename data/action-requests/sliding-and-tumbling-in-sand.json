@@ -1,0 +1,17 @@
+{
+  "name": "sliding-and-tumbling-in-sand",
+  "description": "Mochi meluncur turun di perosotan dengan keempat kaki terbuka, sampai di bawah lalu terguling lucu di pasir, bulunya berantakan, kemudian duduk menggeleng-gelengkan kepala.",
+  "characters": [
+    "mochi"
+  ],
+  "scenes": [
+    {
+      "episodeId": "perosotannya-tinggi-naik-bilang-allahu-a-6ffd",
+      "scene": 6
+    }
+  ],
+  "status": "building",
+  "created": "2026-12-24T03:27:36.987Z",
+  "updated": "2026-12-24T03:27:51.224Z",
+  "note": "Menunggu giliran Pembuat Aksi…"
+}

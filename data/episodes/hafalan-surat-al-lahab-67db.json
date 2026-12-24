@@ -1,7 +1,7 @@
 {
   "id": "hafalan-surat-al-lahab-67db",
   "created": "2026-11-05T10:58:31.050Z",
-  "modified": "2026-12-20T08:10:51.703Z",
+  "modified": "2026-12-23T17:09:14.916Z",
   "status": "scheduled",
   "idea": {
     "title": "Hafalan Surat Al-Lahab",
@@ -430,7 +430,7 @@
     }
   },
   "retention": {
-    "measuredAt": "2026-12-20T07:09:33.710Z",
+    "measuredAt": "2026-12-23T17:07:49.222Z",
     "videoId": "vN4qslSf8UQ",
     "videoSeconds": 56,
     "scenes": [
@@ -438,49 +438,49 @@
         "scene": 1,
         "start": 1.5,
         "end": 11.5,
-        "audienceStart": 1.327617857142857,
-        "audienceEnd": 0.8777428571428572,
-        "leftShare": 0.3388588045720987
+        "audienceStart": 1.3184285714285715,
+        "audienceEnd": 0.8687035714285716,
+        "leftShare": 0.34110683714378587
       },
       {
         "scene": 2,
         "start": 11.5,
         "end": 20.5,
-        "audienceStart": 0.8777428571428572,
-        "audienceEnd": 0.6531535714285714,
-        "leftShare": 0.2558713909052439
+        "audienceStart": 0.8687035714285716,
+        "audienceEnd": 0.6504357142857143,
+        "leftShare": 0.2512570044853374
       },
       {
         "scene": 3,
         "start": 20.5,
         "end": 29.5,
-        "audienceStart": 0.6531535714285714,
-        "audienceEnd": 0.5705,
-        "leftShare": 0.12654538694137785
+        "audienceStart": 0.6504357142857143,
+        "audienceEnd": 0.5607,
+        "leftShare": 0.13796246472145057
       },
       {
         "scene": 4,
         "start": 29.5,
         "end": 35.5,
-        "audienceStart": 0.5705,
-        "audienceEnd": 0.5256000000000001,
-        "leftShare": 0.07870289219982463
+        "audienceStart": 0.5607,
+        "audienceEnd": 0.514,
+        "leftShare": 0.08328874621009441
       },
       {
         "scene": 5,
         "start": 35.5,
         "end": 42.5,
-        "audienceStart": 0.5256000000000001,
-        "audienceEnd": 0.5096,
-        "leftShare": 0.030441400304414
+        "audienceStart": 0.514,
+        "audienceEnd": 0.4953,
+        "leftShare": 0.036381322957198425
       },
       {
         "scene": 6,
         "start": 42.5,
         "end": 53.96666666666667,
-        "audienceStart": 0.5096,
-        "audienceEnd": 0.38661904761904764,
-        "leftShare": 0.24132839949166485
+        "audienceStart": 0.4953,
+        "audienceEnd": 0.37575595238095233,
+        "leftShare": 0.24135684962456627
       }
     ]
   }
