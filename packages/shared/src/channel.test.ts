@@ -406,6 +406,11 @@ describe('canPerform', () => {
     for (const character of ['mamas', 'mother', 'friend'] as const) expect(canPerform(character, 'wandering-lost')).toBe(false);
   });
 
+  it('lets only Mochi carry the toothbrush in its mouth', () => {
+    expect(canPerform('mochi', 'carrying-toothbrush-in-mouth')).toBe(true);
+    for (const character of ['mamas', 'mother', 'friend'] as const) expect(canPerform(character, 'carrying-toothbrush-in-mouth')).toBe(false);
+  });
+
   it('lets only Mochi chase the leaf over the fence', () => {
     expect(canPerform('mochi', 'chasing-leaf-over-fence')).toBe(true);
     for (const character of ['mamas', 'mother', 'friend'] as const) expect(canPerform(character, 'chasing-leaf-over-fence')).toBe(false);

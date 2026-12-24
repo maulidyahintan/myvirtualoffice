@@ -182,6 +182,10 @@ oleh template animasi Remotion milik channel.
     berhenti, badannya gemetar pelan dengan tetes air menetes dari bulunya, lalu mengeong lirih "meong..."; cocok
     di night-storm / rainy-window / house-front / yard saat Mochi tersesat kehujanan dan mencari jalan pulang;
     sekali jalan, pakai `at` supaya eongannya pas dengan kalimatnya; pakai expression "sad"),
+    `carrying-toothbrush-in-mouth` (Mochi berjalan masuk dengan bangga, kepala terangkat tinggi, menggigit sikat gigi
+    biru Mamas melintang di mulutnya, ekornya tegak bergoyang pelan, lalu berhenti dan berdiri gagah; sikat giginya
+    ikut tergambar, cocok di living-room / kitchen / ablution saat sikat gigi Mamas dicari-cari dan ternyata dibawa
+    Mochi; sekali jalan, pakai `at` supaya langkahnya pas dengan kalimatnya; pakai expression "calm" atau "happy"),
     `pawing-at-tv-screen` (Mochi melompat ke depan televisi, berdiri dengan kaki belakang dan menepuk-nepuk gambar
     bola di layar dengan kaki depan, lalu duduk lagi dan memiringkan kepala dengan bingung karena bolanya tidak bisa
     ditangkap; televisi dan tanda tanya kecil ikut tergambar, cocok di living-room saat Mochi ikut menonton; sekali
