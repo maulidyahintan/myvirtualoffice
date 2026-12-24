@@ -309,6 +309,10 @@ oleh template animasi Remotion milik channel.
   penuh sayang; kasur dan Mamas yang tidur IKUT TERGAMBAR, jadi jangan tambahkan "mamas" di adegan itu, expression
   "calm" atau "happy"). Cocok di bedroom-night di akhir cerita, saat Mamas sudah tertidur setelah berdoa dan Ibu
   menyayanginya.
+- Mamas saja: `wiping-hands-on-pants` (sedikit membungkuk, mengusap-usap kedua telapak tangannya yang kotor tanah ke
+  celana bergantian naik-turun sampai tertinggal noda cokelat di celananya, lalu menegakkan badan, menoleh ke kiri
+  dan berlari kecil keluar layar menuju rumah). Cocok di garden, yard, atau playground saat Mamas selesai bermain
+  tanah dan terburu-buru pulang tanpa mencuci tangan, sebelum Ibu mengajarinya `washing-hands`.
 - Mamas saja: `waving-goodbye` (menghadap Ali, mengangkat satu tangan tinggi lalu melambai ke kiri-kanan pelan
   beberapa kali dengan ceria sambil sedikit berjinjit; tampilkan `friend` di adegan supaya Mamas menghadapnya; pakai
   `at` supaya lambaiannya pas, expression "happy"). Cocok di playground, school-gate, atau yard-evening saat pamit

@@ -118,6 +118,8 @@ import { HELD_TO_HOLDER_TRANSFORM, heldArmPose, holdLean, holdLook, holdingArms 
 import { PLACED_BOAT_POINT, boatArms, boatLook, isBoatPlaced } from './holdingPaperBoat';
 import { BedsidePillow, PaperBoat, PlacedPaperBoat } from './PaperBoat';
 import { isSquatting, runHome, slipBodyTransform, slipLook, slippingPaperArms, squatTimelineFrames } from './slippingPaper';
+import { palmDirt, pantsStain, runOff, wipeBodyTransform, wipeLook, wipingArms } from './wipingHandsOnPants';
+import { DirtyPalm, PantsStain } from './MuddyHands';
 import { FrontDoor, HeldUmbrella, SlippedPaper } from './FrontDoorNote';
 
 /** The usual short sleeve of the shirt over the upper arm (rig px). */
@@ -501,6 +503,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return dizzyArms(r.actionFrames ?? f);
     case 'slipping-paper-under-door':
       return slippingPaperArms(r.actionFrames ?? f);
+    case 'wiping-hands-on-pants':
+      return wipingArms(r.actionFrames ?? f);
     // Mother checks his hands: both arms follow her hand up (the action is hers, passed on to the child)
     case 'checking-child-hands':
       return checkedChildArms(r.actionFrames ?? CHECK_FLIP_END);
@@ -912,9 +916,18 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     gazeDown = look.gazeY;
   }
   const slipSquatting = slipFrames !== null && isSquatting(slipFrames);
+  // wiping the muddy hands on the trousers: stooped, the eyes on the hands, then looking home and running off there
+  const wipeFrames = r.action === 'wiping-hands-on-pants' ? (r.actionFrames ?? f) : null;
+  const wipe = wipeFrames === null ? null : wipeLook(wipeFrames);
+  if (wipeFrames !== null && wipe) {
+    bodyTransform = wipeBodyTransform(wipeFrames);
+    turun += wipe.headDropPx;
+    gazeX = wipe.gazeX;
+    gazeDown = wipe.gazeY;
+  }
   const stampPx = stamping ? stampLiftPx(sulkFrames) : 0;
   const puff = stamping ? stampPuff(sulkFrames) : null;
-  const shoulderDrop = (sulk?.shoulderDropPx ?? 0) - (annoyed ? annoyedShoulderRaisePx(sulkFrames) : 0) - (dipperFrames === null ? 0 : shoulderRaisePx(dipperFrames)) - (yawnFrames === null ? 0 : yawnShoulderLiftPx(yawnFrames)) + (relief?.shoulderDropPx ?? 0) + (windowFrames === null ? 0 : windowShoulderDropPx(windowFrames, f));
+  const shoulderDrop = (sulk?.shoulderDropPx ?? 0) - (annoyed ? annoyedShoulderRaisePx(sulkFrames) : 0) - (dipperFrames === null ? 0 : shoulderRaisePx(dipperFrames)) - (yawnFrames === null ? 0 : yawnShoulderLiftPx(yawnFrames)) + (relief?.shoulderDropPx ?? 0) + (windowFrames === null ? 0 : windowShoulderDropPx(windowFrames, f)) + (wipe?.shoulderDropPx ?? 0);
   const frontShoulderLift =(scratching ? SCRATCH_SHOULDER_LIFT_PX : 0) - (wudhu?.shoulderDropPx ?? 0) + (sky?.shoulderLiftPx ?? 0) + (overFence?.shoulderLiftPx ?? 0) + (wave?.shoulderLiftPx ?? 0) + (shoo?.shoulderLiftPx ?? 0) + (duck?.shoulderLiftPx ?? 0) + (dizzy?.shoulderLiftPx ?? 0);
   // washing the face and mouth, the back hand comes in front of the head
   // shaking out a blanket or a pillow, both hands hold its edge in front of the body
@@ -947,13 +960,14 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   if (riceFrames !== null && !bicara) faceMouth = eatingMouth(riceFrames);
   const alisNaik = bicara ? Math.max(0, noiseS(f / 10, r.seed + 7)) : 0;
   const rambutAyun = Math.sin(f / 14) * 1.5;
-  const langkah = (r.jalan !== null ? Math.sin(r.jalan) * 20 : 0) + (slipFrames === null ? 0 : runHome(slipFrames).strideDeg);
+  const langkah = (r.jalan !== null ? Math.sin(r.jalan) * 20 : 0) + (slipFrames === null ? 0 : runHome(slipFrames).strideDeg) + (wipeFrames === null ? 0 : runOff(wipeFrames).strideDeg);
   const frontHandArt = sky || overFence || annoyed ? (
     <PointingFinger armAngleDeg={pose.kanan.bahu + pose.kanan.siku} mirrored skin={k.kulit} outline={k.garis} />
   ) : heldItemArt(r);
   const frontHandHeld = shoo ? <SandShovel angleDeg={pose.kanan.bahu + pose.kanan.siku} /> : frontHandArt;
   let backHandArt = brushing ? <RinseCup /> : washingHandArt(r);
   if (slipFrames !== null) backHandArt = <HeldUmbrella />;
+  const muddyPalm = wipeFrames === null ? null : <DirtyPalm amount={palmDirt(wipeFrames)} />;
   // hands Mother checks turn over slowly, showing the chocolate on the fingers
   const checkedHand = r.action === 'checking-child-hands' ? <ChocolateHand flip={handFlip(r.actionFrames ?? CHECK_FLIP_END)} skin={k.kulit} outline={k.garis} /> : undefined;
 
@@ -971,7 +985,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       warnaTangan={k.kulit}
       garis={k.garis}
       lenganBaju={catFrames === null ? { panjang: SLEEVE_PX, warna: k.lengan, garis: k.bajuGaris } : { panjang: ROLLED_SLEEVE_PX, warna: k.lengan, garis: k.bajuGaris, gulungan: k.bajuGelap }}
-      pegang={checkedHand ?? (kanan ? frontHandHeld : backHandArt)}
+      pegang={checkedHand ?? muddyPalm ?? (kanan ? frontHandHeld : backHandArt)}
     />
   );
 
@@ -1035,6 +1049,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
           <path d={`M${80 + i * 40} 388 Q${78 + i * 40} 368 ${100 + i * 40} 366 Q${122 + i * 40} 368 ${122 + i * 40} 388 Z`} fill={k.sandal} />
           <rect x={78 + i * 40} y={384} width={46} height={7} rx={3.5} fill="#D9D9D5" />
           <ellipse cx={95 + i * 40} cy={373} rx={8} ry={3} fill="#FFFFFF" />
+          {wipeFrames === null ? null : <PantsStain leg={i} amount={pantsStain(wipeFrames)} />}
         </g>
       ))}
 
@@ -1220,6 +1235,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       </g>
     );
   }
+  if (wipeFrames !== null) return <g opacity={runOff(wipeFrames).opacity}>{body}</g>;
   if (tvFrames !== null) {
     return (
       <g>
