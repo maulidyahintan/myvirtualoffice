@@ -351,6 +351,8 @@ const ACTION_PERFORMERS: Partial<Record<Action, readonly Character[]>> = {
   'stroking-child-head': ['mother'],
   // the bed she sits on is drawn with her; Mamas stands at her right
   'giving-medicine-spoon': ['mother'],
+  // the sink is drawn with her; Mamas stands at her right to take the brush
+  'washing-toothbrush': ['mother'],
   'shaking-blanket': ['mamas', 'mother'],
 };
 
