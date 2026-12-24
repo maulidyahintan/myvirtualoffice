@@ -399,6 +399,10 @@ oleh template animasi Remotion milik channel.
   lutut pelan tiga kali sambil berhitung "1, 2, 3", lalu melompat kecil dan mendarat lembut di kasur yang memantul
   pelan; kasur dan angka hitungannya IKUT TERGAMBAR, expression "happy"). Cocok di bedroom-night saat Mamas terlalu
   bersemangat sebelum tidur, sebelum Ibu mengajaknya tenang, berdoa, dan berbaring.
+- Mamas saja: `hiding-hands-behind-back` (berdiri kaku lalu cepat-cepat menyembunyikan kedua tangannya di balik
+  punggung, bahu sedikit terangkat, kepala agak menunduk sambil tersenyum kaku; expression "happy" atau "surprised").
+  Cocok saat Mamas ketahuan, misalnya tangannya belepotan cokelat atau menyembunyikan sesuatu dari Ibu, sebelum
+  belajar berkata jujur.
 - **Aksi belum ada?** Kalau narasi menceritakan gerakan yang tidak ada di daftar aksi (misal Mamas merobek
   kertas, melempar bola ke atas, mengayuh sepeda), JANGAN diam-diam memakai aksi yang tidak cocok. Isi
   `requestedAction` di adegan itu: `name` = id kebab-case bahasa Inggris (misal "tearing-paper"), `character`,
