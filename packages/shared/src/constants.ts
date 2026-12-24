@@ -283,6 +283,8 @@ export const SCENE_PROPS = [
  * Mother only: stroking-child-head (sits on the edge of a bed where Mamas lies asleep, his head on the pillow at her
  * right, and slowly, again and again, strokes his head with her right hand, leaning towards him lovingly; the bed and
  * Mamas are drawn with her).
+ * Mamas only: wiping-hands-with-napkin (sits on a dining chair and secretly rubs both hands with a napkin under the
+ * table, glancing now and then towards Mother, but the brown soil stains on his fingers stay; the table is drawn with him).
  */
 export const ACTIONS = [
   'holding',
@@ -386,6 +388,7 @@ export const ACTIONS = [
   'stroking-child-head',
   'tugging-mothers-dress',
   'holding-paper-boat',
+  'wiping-hands-with-napkin',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;
