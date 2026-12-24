@@ -377,6 +377,10 @@ oleh template animasi Remotion milik channel.
   dengan kedua tangan, menatapnya sambil tersenyum, lalu meletakkannya pelan di dekat bantal; perahu dan bantalnya
   IKUT TERGAMBAR, expression "happy" atau "calm"; di bedroom-night/bedroom-storm otomatis di atas kasur). Cocok saat
   Mamas sedang sakit dan menerima hadiah kecil dari teman, untuk cerita saling mendoakan dan berterima kasih.
+- Mamas saja: `sliding-down-slide` (duduk di puncak perosotan tinggi dengan kedua tangan memegang pegangan di sisi
+  perosotan, lalu meluncur turun pelan dengan badan sedikit condong ke belakang, sampai di ujung bawah ia duduk di pasir
+  dan mengangkat kedua tangan dengan riang; perosotan dan pasirnya IKUT TERGAMBAR, expression "happy"). Cocok di
+  playground saat Mamas bermain dengan gembira, misalnya setelah sabar mengantre giliran atau berdoa sebelum bermain.
 - Mamas saja: `pressing-hands-on-window` (terlihat dari luar lewat kaca jendela yang basah hujan: pelan-pelan
   menempelkan kedua telapak tangan di kaca dan menatap keluar ke arah Ali, bahunya turun dengan helaan napas, kepalanya
   sedikit tertunduk sementara tetes hujan mengalir di kaca; jendelanya IKUT TERGAMBAR dan menutupi kaki, jadi Ali
