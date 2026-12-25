@@ -1,7 +1,7 @@
 {
   "id": "surat-ad-dhuha-ayat-3-allah-tidak-mening-190e",
   "created": "2026-11-16T13:57:07.218Z",
-  "modified": "2026-11-16T14:01:19.392Z",
+  "modified": "2026-12-24T20:21:37.541Z",
   "status": "scheduled",
   "idea": {
     "title": "Surat Ad-Dhuha Ayat 3: Allah Tidak Meninggalkan Kita",
@@ -322,5 +322,44 @@
     "kind": "reel",
     "publishTime": "2026-11-18T05:00:00.000Z",
     "pageId": "1383005048238430"
+  },
+  "retention": {
+    "measuredAt": "2026-12-24T20:05:35.401Z",
+    "videoId": "dEos-IvhPzg",
+    "videoSeconds": 52,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 1.5,
+        "end": 6.466666666666667,
+        "audienceStart": 1.2143000000000002,
+        "audienceEnd": 0.7143,
+        "leftShare": 0.4117598616486865
+      },
+      {
+        "scene": 2,
+        "start": 6.466666666666667,
+        "end": 20.96666666666667,
+        "audienceStart": 0.7143,
+        "audienceEnd": 0.4771153846153846,
+        "leftShare": 0.3320518205020515
+      },
+      {
+        "scene": 3,
+        "start": 20.966666666666665,
+        "end": 28.03333333333333,
+        "audienceStart": 0.477115384615385,
+        "audienceEnd": 0.29210769230769273,
+        "leftShare": 0.3877629987908098
+      },
+      {
+        "scene": 4,
+        "start": 28.033333333333335,
+        "end": 49.43333333333334,
+        "audienceStart": 0.29210769230769196,
+        "audienceEnd": 0.2857,
+        "leftShare": 0.021936061515772765
+      }
+    ]
   }
 }

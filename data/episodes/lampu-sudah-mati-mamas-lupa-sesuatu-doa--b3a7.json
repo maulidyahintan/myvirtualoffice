@@ -1,8 +1,8 @@
 {
   "id": "lampu-sudah-mati-mamas-lupa-sesuatu-doa--b3a7",
   "created": "2026-12-24T00:12:26.756Z",
-  "modified": "2026-12-24T00:12:26.756Z",
-  "status": "idea",
+  "modified": "2026-12-25T10:59:54.343Z",
+  "status": "needs_audio",
   "idea": {
     "title": "Lampu Sudah Mati, Mamas Lupa Sesuatu! Doa Sebelum Tidur \"Bismika Allahumma Amutu wa Ahya\"",
     "series": "doa-harian",
@@ -17,12 +17,349 @@
     ],
     "hook": "Klik! Lampu mati… eh, Mamas lupa apa, ya?"
   },
-  "revisionCount": 0,
+  "revisionCount": 1,
   "log": [
     {
       "time": "2026-12-24T00:12:26.756Z",
       "by": "riset",
       "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-25T10:47:43.944Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-25T10:47:47.234Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-25T10:48:09.635Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-25T10:48:10.256Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-25T10:48:40.717Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-25T10:48:41.261Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-25T10:58:25.584Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-25T10:58:31.691Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-25T10:58:41.539Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-25T10:58:52.793Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-25T10:58:53.576Z",
+      "by": "sutradara",
+      "message": "Adegan 2 butuh aksi baru \"sitting-upright-on-pillow\" (Mochi melompat ke atas bantal di kasur lalu duduk tegak dengan kedua kaki depan dirapatkan seperti siap berdoa, ekornya bergoyang dan tak sengaja menyapu pipi Mamas di sebelahnya sampai Mamas tertawa geli.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-25T10:58:53.578Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-25T10:59:02.797Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-25T10:59:10.307Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 3 adegan dengan suara AI gratis (adegan 3 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-25T10:59:54.290Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/3)"
+    },
+    {
+      "time": "2026-12-25T10:59:54.343Z",
+      "by": "pengisi-suara",
+      "message": "1 adegan diisi suara AI · berhenti: Semua 2 kunci Gemini sudah habis jatahnya. Episode ini sudah memakai suara model cadangan, dan jatahnya habis hari ini; supaya suaranya tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam lagi) · rekam sendiri adegan 2, 3, 4"
     }
-  ]
+  ],
+  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
+  "script": {
+    "title": "Lampu Sudah Mati, Mamas Lupa Sesuatu! Doa Sebelum Tidur \"Bismika Allahumma Amutu wa Ahya\"",
+    "summary": "Lampu kamar sudah mati, tetapi Mamas merasa lupa sesuatu. Ternyata Mamas belum berdoa sebelum tidur. Mochi duduk tegak di bantal seperti ikut menunggu. Ibu mengajak Mamas dan adik-adik membaca \"Bismika Allahumma amutu wa ahya\". Ibu lalu menjelaskan bahwa Allah menjaga kita saat tidur sampai bangun lagi. Penutupnya menyambung kembali ke hook: lampu mati, dan kali ini Mamas sudah tidak lupa.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Klik! Lampu mati… eh, Mamas lupa apa, ya?",
+        "visualDirection": "Kamar malam yang redup, Mamas berbaring berselimut lalu tiba-tiba duduk sambil menggaruk peci rajut birunya dengan bingung."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Mas, belum berdoa! Mochi saja ikut duduk menunggu. Yuk, ikut Mamas berdoa!",
+        "visualDirection": "Ibu duduk di tepi kasur sambil tersenyum lembut, Mochi duduk tegak di atas bantal dengan kedua kaki depan dirapatkan seperti siap berdoa, lalu ekornya tak sengaja menyapu pipi Mamas."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Bismika Allahumma amutu wa ahya.",
+        "visualDirection": "Mamas menengadahkan kedua tangan di atas selimut, Ibu ikut berdoa di sampingnya, dan cahaya bulan lembut masuk dari jendela; tulisan Arab doa tampil di layar."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, dengan nama-Mu ya Allah, aku mati dan aku hidup. Allah menjaga kita saat tidur sampai bangun lagi. Klik! Lampu mati… Mamas sudah tidak lupa lagi!",
+        "visualDirection": "Ibu mengusap kepala Mamas lalu mematikan lampu, Mamas memejamkan mata dengan tenang, dan Mochi meringkuk di ujung kasur."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "doa",
+        "arabicText": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+        "latin": "Bismika Allāhumma amūtu wa aḥyā",
+        "translation": "Dengan nama-Mu, ya Allah, aku mati dan aku hidup.",
+        "source": "HR. Bukhari no. 6312 & 6324 (dari Hudzaifah radhiyallahu 'anhu)"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Lolos. Hook di scene 1 hanya 7 kata, tanpa salam, langsung membuat penasaran (\"lupa apa?\"), dan langsung dijawab di scene 2. Total sekitar 50 kata, satu konsep, dan penutupnya menyambung lagi ke hook. Strukturnya sudah bagus.",
+      "Pemisahan bacaan Arab sudah benar. Scene 3 hanya berisi bacaan doa (latin) dengan speaker mamas. Artinya ada di scene 4, terpisah dari bacaan. Tidak ada lafaz hadits yang dibacakan.",
+      "Saran (opsional, bukan syarat lolos): penonton usia 1–3 butuh pengulangan. Masih ada ruang kata (sekitar 50/65), jadi pertimbangkan menambah scene prayer kedua sesudah arti, misalnya Ibu berkata \"Yuk, sekali lagi!\" lalu scene baru yang hanya berisi \"Bismika Allahumma amutu wa ahya.\" Total kata tetap di bawah 65.",
+      "Kesinambungan lampu: scene 1 sudah 'Klik! Lampu mati', tapi di scene 4 Ibu mematikan lampu lagi. Pilih salah satu perbaikan: (a) di visual scene 2 Ibu menyalakan lampu tidur kecil dulu, atau (b) scene 4 diubah menjadi Ibu menarik selimut, dan 'Klik!' cukup jadi efek suara lampu tidur yang dimatikan.",
+      "Visual vs tokoh tanpa wajah: arahan 'Ibu tersenyum lembut' (scene 2) dan 'Mamas memejamkan mata' (scene 4) tidak bisa digambar karena tokoh tidak berwajah. Ganti dengan bahasa tubuh, misalnya 'Ibu memiringkan kepala dengan lembut' dan 'Mamas berbaring tenang, tubuhnya rileks di bawah selimut'.",
+      "Scene 2: kalimat 'Mochi saja ikut duduk menunggu' agak janggal. Bisa dipadatkan jadi 'Mas, belum berdoa! Tuh, Mochi ikut menunggu.' Selain itu, visual 'kaki depan dirapatkan seperti siap berdoa' sebaiknya diganti menjadi 'Mochi duduk tegak, menoleh ke Mamas' supaya hewan tidak digambarkan seperti sedang beribadah. Ekor yang menyapu pipi Mamas tetap dipakai karena itu momen lucunya.",
+      "Arti 'aku mati' untuk balita: penjelasan 'Allah menjaga kita saat tidur sampai bangun lagi' sudah meredam kesan menakutkan, jadi tidak perlu diubah. Kalimat itu juga sudah memakai 'Allah', bukan 'Dia'."
+    ],
+    "humanCheck": [
+      "DALIL 1 – Doa sebelum tidur: teks yang dipakai بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا, latin 'Bismika Allahumma amutu wa ahya', arti 'Dengan nama-Mu, ya Allah, aku mati dan aku hidup.' Sumber yang ditulis: 'HR. Bukhari no. 6312 & 6324 (dari Hudzaifah)'. Tolong cocokkan nomor dengan redaksinya. Seingat saya, ada riwayat Hudzaifah di Bukhari yang redaksinya 'Allahumma bismika amutu wa ahya' (urutan terbalik) dan ada yang 'Bismika amutu wa ahya' (tanpa Allahumma). Redaksi 'Bismika Allahumma amutu wa ahya' juga ada dalam riwayat al-Bara' bin 'Azib di Muslim no. 2711. Saya tidak 100% yakin nomor mana yang redaksinya persis sama. Kalau perlu, sesuaikan sumbernya, misalnya cukup satu nomor yang redaksinya persis, atau tambahkan 'HR. Muslim no. 2711'.",
+      "Pastikan teks Arab yang tampil di layar (scene 3) sama persis dengan evidences, lengkap dengan harakatnya.",
+      "Cek visual akhir: Mochi tidak tampil dengan pose 'berdoa', dan semua tokoh tetap tanpa wajah walaupun arahan visualnya menyebut senyum atau mata terpejam.",
+      "Cek bahwa tidak ada musik instrumen. Efek suara 'klik' lampu dan suasana malam cukup pelan."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Klik! Lampu mati… eh, Mamas lupa apa, ya?",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "screenText": "Lupa apa, ya?",
+      "voiceTone": "bingung dan penasaran",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "lying-on-right-side"
+        },
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "eh"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Klik"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "eh"
+        },
+        {
+          "character": "mochi",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Mas, belum berdoa! Mochi saja ikut duduk menunggu. Yuk, ikut Mamas berdoa!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Belum berdoa!",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Mochi saja"
+        },
+        {
+          "character": "mother",
+          "action": "holding-shoulders",
+          "at": "Yuk"
+        }
+      ],
+      "requestedAction": {
+        "name": "sitting-upright-on-pillow",
+        "character": "mochi",
+        "description": "Mochi melompat ke atas bantal di kasur lalu duduk tegak dengan kedua kaki depan dirapatkan seperti siap berdoa, ekornya bergoyang dan tak sengaja menyapu pipi Mamas di sebelahnya sampai Mamas tertawa geli."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "belum berdoa"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Yuk"
+        },
+        {
+          "character": "mochi",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Bismika Allahumma amutu wa ahya.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "Doa sebelum tidur",
+      "prayer": {
+        "arabic": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+        "latin": "Bismika Allāhumma amūtu wa aḥyā",
+        "meaning": "Dengan nama-Mu, ya Allah, aku mati dan aku hidup. (HR. Bukhari no. 6312 & 6324)"
+      },
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        },
+        {
+          "character": "mother",
+          "action": "praying"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya, dengan nama-Mu ya Allah, aku mati dan aku hidup. Allah menjaga kita saat tidur sampai bangun lagi. Klik! Lampu mati… Mamas sudah tidak lupa lagi!",
+      "background": "bedroom-night",
+      "characters": [
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Allah menjaga kita",
+      "voiceTone": "lembut, hangat, dan pelan",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "stroking-child-head"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping",
+          "at": "Allah menjaga"
+        }
+      ],
+      "blackout": {
+        "at": "Klik! Lampu mati"
+      },
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "happy",
+          "at": "Mamas sudah tidak lupa"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Doa Sebelum Tidur: Lampu Mati, Mamas Lupa Apa?",
+    "description": "Lampu sudah mati, tapi Mamas lupa sesuatu. Yuk, ajak si kecil membaca doa sebelum tidur \"Bismika Allahumma amutu wa ahya\" bersama Mamas, Ibu, dan Mochi (HR. Bukhari no. 6312).\n#Shorts #DoaHarian #CeritaIslamiAnak",
+    "tags": [
+      "doa sebelum tidur",
+      "doa sebelum tidur untuk anak",
+      "bismika allahumma amutu wa ahya",
+      "doa harian anak",
+      "hafalan doa anak",
+      "cerita islami anak",
+      "belajar doa balita",
+      "kartun islami anak",
+      "shorts islami anak"
+    ],
+    "thumbnailText": "Doa Sebelum Tidur"
+  },
+  "audioPerScene": [
+    "audio/lampu-sudah-mati-mamas-lupa-sesuatu-doa--b3a7-adegan-1-ai-my2vpdt0.wav",
+    null,
+    null,
+    null
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    false,
+    false,
+    false
+  ],
+  "aiVoiceModels": {
+    "audio/lampu-sudah-mati-mamas-lupa-sesuatu-doa--b3a7-adegan-1-ai-my2vpdt0.wav": "gemini-2.5-flash-preview-tts"
+  },
+  "recordingMode": "per-scene"
 }

@@ -1,8 +1,8 @@
 {
   "id": "satu-langkahnya-sejauh-mata-memandang-ke-c52f",
   "created": "2026-12-23T01:12:32.591Z",
-  "modified": "2026-12-24T03:27:42.448Z",
-  "status": "needs_audio",
+  "modified": "2026-12-25T11:22:04.507Z",
+  "status": "needs_video_approval",
   "idea": {
     "title": "Satu Langkahnya Sejauh Mata Memandang! Kendaraan Rasulullah ﷺ Saat Isra Mi'raj",
     "series": "kenapa-ya",
@@ -95,9 +95,94 @@
       "time": "2026-12-24T03:27:42.448Z",
       "by": "orchestrator",
       "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-24T09:53:23.419Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-24T09:53:24.142Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 4 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-24T09:53:30.596Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/4)"
+    },
+    {
+      "time": "2026-12-24T09:53:30.789Z",
+      "by": "pengisi-suara",
+      "message": "1 adegan diisi suara AI · berhenti: Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±22 jam 6 menit lagi) · rekam sendiri adegan 2, 3, 4"
+    },
+    {
+      "time": "2026-12-25T10:47:25.966Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-25T10:47:29.132Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 3 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-25T10:47:39.164Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (1/3)"
+    },
+    {
+      "time": "2026-12-25T10:47:49.674Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (2/3)"
+    },
+    {
+      "time": "2026-12-25T10:48:01.492Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (3/3)"
+    },
+    {
+      "time": "2026-12-25T10:48:01.494Z",
+      "by": "pengisi-suara",
+      "message": "3 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-12-25T10:50:23.634Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-25T10:50:27.124Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-25T10:54:17.421Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-25T11:17:59.152Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-27 12:00"
+    },
+    {
+      "time": "2026-12-25T11:17:59.892Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-25T11:18:16.562Z",
+      "by": "upload",
+      "message": "The user has exceeded the number of videos they may upload."
+    },
+    {
+      "time": "2026-12-25T11:22:04.507Z",
+      "by": "pemilik",
+      "message": "Dipulihkan"
     }
   ],
-  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
+  "statusNote": "Dipulihkan",
   "script": {
     "title": "Satu Langkahnya Sejauh Mata Memandang! Kendaraan Rasulullah ﷺ Saat Isra Mi'raj",
     "summary": "Mamas memandang langit malam dan penasaran pada hewan yang satu langkahnya sejauh mata memandang. Ibu menjelaskan bahwa itu Buraq, kendaraan Rasulullah ﷺ saat Isra Mi'raj (HR. Muslim no. 162). Dalam satu malam Rasulullah ﷺ pergi dari Makkah ke Baitul Maqdis lalu naik ke langit, karena bagi Allah tidak ada yang mustahil. Oleh-oleh dari perjalanan itu untuk kita adalah shalat lima waktu. Buraq tidak digambarkan, hanya cahaya di langit malam. (±64 kata, 4 scene)",
@@ -329,5 +414,158 @@
       "belajar islam anak"
     ],
     "thumbnailText": "Hewan Apa Itu?"
-  }
+  },
+  "audioPerScene": [
+    "audio/satu-langkahnya-sejauh-mata-memandang-ke-c52f-adegan-1-ai-my1dw5b7.wav",
+    "audio/satu-langkahnya-sejauh-mata-memandang-ke-c52f-adegan-2-ai-my2v9ml3.wav",
+    "audio/satu-langkahnya-sejauh-mata-memandang-ke-c52f-adegan-3-ai-my2v9up1.wav",
+    "audio/satu-langkahnya-sejauh-mata-memandang-ke-c52f-adegan-4-ai-my2va3t9.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/satu-langkahnya-sejauh-mata-memandang-ke-c52f-adegan-1-ai-my1dw5b7.wav": "gemini-3.1-flash-tts-preview",
+    "audio/satu-langkahnya-sejauh-mata-memandang-ke-c52f-adegan-2-ai-my2v9ml3.wav": "gemini-3.1-flash-tts-preview",
+    "audio/satu-langkahnya-sejauh-mata-memandang-ke-c52f-adegan-3-ai-my2v9up1.wav": "gemini-3.1-flash-tts-preview",
+    "audio/satu-langkahnya-sejauh-mata-memandang-ke-c52f-adegan-4-ai-my2va3t9.wav": "gemini-3.1-flash-tts-preview"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/satu-langkahnya-sejauh-mata-memandang-ke-c52f-gabung.wav",
+  "render": {
+    "video": "satu-langkahnya-sejauh-mata-memandang-ke-c52f.mp4",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 9.733333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.293354,
+              "end": 2.778479
+            },
+            {
+              "start": 5.604708,
+              "end": 6.271521
+            },
+            {
+              "start": 8.713979,
+              "end": 9.142208
+            }
+          ],
+          "seconds": 9.14
+        }
+      },
+      {
+        "start": 9.733333333333333,
+        "duration": 23.3,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.484229,
+              "end": 1.903333
+            },
+            {
+              "start": 3.459792,
+              "end": 4.115521
+            },
+            {
+              "start": 10.607521,
+              "end": 11.567625
+            },
+            {
+              "start": 12.999375,
+              "end": 13.575437
+            },
+            {
+              "start": 14.474562,
+              "end": 15.327104
+            },
+            {
+              "start": 20.101979,
+              "end": 20.891063
+            },
+            {
+              "start": 22.279271,
+              "end": 22.68
+            }
+          ],
+          "seconds": 22.68
+        }
+      },
+      {
+        "start": 33.03333333333333,
+        "duration": 18.8,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.837625,
+              "end": 2.470375
+            },
+            {
+              "start": 3.874208,
+              "end": 4.342021
+            },
+            {
+              "start": 5.950167,
+              "end": 6.841771
+            },
+            {
+              "start": 8.562333,
+              "end": 9.645042
+            },
+            {
+              "start": 12.747125,
+              "end": 13.926667
+            },
+            {
+              "start": 15.171563,
+              "end": 15.771229
+            },
+            {
+              "start": 17.779646,
+              "end": 18.2
+            }
+          ],
+          "seconds": 18.2
+        }
+      },
+      {
+        "start": 51.833333333333336,
+        "duration": 17.966666666666665,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 4.623479,
+              "end": 5.022896
+            },
+            {
+              "start": 8.052708,
+              "end": 8.595917
+            },
+            {
+              "start": 14.149292,
+              "end": 14.671104
+            },
+            {
+              "start": 15.931083,
+              "end": 16.364
+            }
+          ],
+          "seconds": 16.36
+        }
+      }
+    ],
+    "time": "2026-12-25T10:54:17.420Z"
+  },
+  "selectedSchedule": "2026-12-27T05:00:00.000Z"
 }

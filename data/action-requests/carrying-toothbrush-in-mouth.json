@@ -1,0 +1,18 @@
+{
+  "name": "carrying-toothbrush-in-mouth",
+  "description": "Mochi berjalan bangga dengan kepala terangkat sambil menggigit sikat gigi biru Mamas di mulutnya, ekornya tegak bergoyang pelan.",
+  "characters": [
+    "mochi"
+  ],
+  "scenes": [
+    {
+      "episodeId": "gigi-ali-copot-apa-giginya-hilang-selama-9729",
+      "scene": 4
+    }
+  ],
+  "status": "approved",
+  "created": "2026-12-24T03:35:40.430Z",
+  "updated": "2026-12-25T07:21:14.195Z",
+  "note": "Sudah digabung ke proyek dan siap dipakai Sutradara.",
+  "sample": "aksi-carrying-toothbrush-in-mouth.mp4"
+}

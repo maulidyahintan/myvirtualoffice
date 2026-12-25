@@ -1,8 +1,8 @@
 {
   "id": "baca-al-qur-an-masih-terbata-bata-mamas--1aaf",
   "created": "2026-12-20T08:14:23.504Z",
-  "modified": "2026-12-20T08:14:23.505Z",
-  "status": "idea",
+  "modified": "2026-12-25T10:59:10.276Z",
+  "status": "needs_audio",
   "idea": {
     "title": "Baca Al-Qur'an Masih Terbata-bata? Mamas Malu, Ternyata Allah Beri Dua Pahala!",
     "series": "kisah-sebelum-tidur",
@@ -16,12 +16,361 @@
     ],
     "hook": "Baca Al-Qur'an masih terbata-bata? Allah beri dua pahala!"
   },
-  "revisionCount": 0,
+  "revisionCount": 1,
   "log": [
     {
       "time": "2026-12-20T08:14:23.504Z",
       "by": "riset",
       "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-25T10:47:56.241Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-25T10:48:00.531Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-25T10:48:23.951Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-25T10:48:24.507Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-25T10:48:59.155Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-25T10:48:59.701Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-25T10:58:35.085Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-25T10:58:40.963Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-25T10:58:48.221Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-25T10:59:09.195Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-25T10:59:10.269Z",
+      "by": "sutradara",
+      "message": "Adegan 1 butuh aksi baru \"covering-face-shy\" (Mamas duduk di depan mushaf di atas rehal, lalu pelan-pelan menutup mukanya dengan kedua telapak tangan karena malu, bahu sedikit terangkat dan kepala menunduk.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-25T10:59:10.272Z",
+      "by": "sutradara",
+      "message": "Adegan 2 butuh aksi baru \"yawning-and-rolling-lazily\" (Mochi duduk di samping mushaf, merentangkan kaki depan lalu menguap lebar dengan malas, kemudian berguling pelan ke samping dengan santai dan rebahan.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-25T10:59:10.276Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
     }
-  ]
+  ],
+  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
+  "script": {
+    "title": "Baca Al-Qur'an Masih Terbata-bata? Mamas Malu, Ternyata Allah Beri Dua Pahala!",
+    "summary": "Mamas malu karena bacaan Al-Qur'annya masih tersendat. Mochi yang menguap membuatnya makin malu. Ibu menenangkan Mamas dengan hadits: orang yang membaca Al-Qur'an terbata-bata dan merasa berat mendapat dua pahala. Rasa malu Mamas berubah jadi semangat untuk terus berlatih. Penutupnya menyambung lagi ke hook.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Baca Al-Qur'an masih terbata-bata? Allah beri dua pahala!",
+        "visualDirection": "Kamar malam dengan lampu hangat. Mamas duduk di depan mushaf di atas rehal, lalu menutup muka dengan kedua tangan karena malu."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ibu, Mamas malu. Bacaan Mamas belum lancar. Mochi saja sampai menguap!",
+        "visualDirection": "Kamar malam. Mochi duduk di samping mushaf, menguap lebar lalu berguling malas. Ibu duduk di sebelah Mamas dan tersenyum lembut."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Jangan malu, Mas. Rasulullah bersabda, artinya: orang yang membaca Al-Qur'an terbata-bata, dan merasa berat, mendapat dua pahala. Hadits riwayat Muslim.",
+        "visualDirection": "Kamar malam. Ibu mengusap kepala Mamas, dan teks arti hadits muncul lembut di layar dengan cahaya hangat."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Dua pahala? Mamas mau latihan setiap hari! Yuk, adik-adik, ikut berlatih juga! Masih terbata-bata? Tidak apa-apa, Allah beri dua pahala!",
+        "visualDirection": "Kamar malam. Mamas membuka tangan dari muka dan semangat menunjuk mushaf lagi. Mochi tiba-tiba duduk tegak di sampingnya, seolah ikut belajar."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "hadits",
+        "arabicText": "الْمَاهِرُ بِالْقُرْآنِ مَعَ السَّفَرَةِ الْكِرَامِ الْبَرَرَةِ، وَالَّذِي يَقْرَأُ الْقُرْآنَ وَيَتَتَعْتَعُ فِيهِ وَهُوَ عَلَيْهِ شَاقٌّ لَهُ أَجْرَانِ",
+        "latin": "",
+        "translation": "Orang yang mahir membaca Al-Qur'an bersama para malaikat yang mulia dan taat. Orang yang membaca Al-Qur'an dengan terbata-bata dan merasa berat mendapat dua pahala.",
+        "source": "HR. Muslim no. 798 (makna serupa: HR. Bukhari no. 4937)"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Lolos. Panjang 59 kata, satu konsep. Hook scene 1 hanya 8 kata, isinya pertanyaan plus janji manfaat, tanpa salam pembuka.",
+      "Hook sudah dijawab di scene 3, tidak disimpan sampai akhir, jadi bukan clickbait. Lafaz hadits tidak dibacakan, hanya arti dan sumbernya. Tidak ada visual Nabi, sahabat, atau malaikat.",
+      "Perasaan Mamas berubah jelas (malu jadi semangat). Momen lucu Mochi (menguap, lalu duduk tegak) dan ajakan ke penonton sudah ada.",
+      "Saran kecil (scene 3): kalimat isi hadits sekitar 14 kata, padahal pedoman ≤ 12 kata. Pecah jadi dua: 'Rasulullah bersabda, artinya:' lalu 'Yang membaca Al-Qur'an terbata-bata dan merasa berat, mendapat dua pahala.'",
+      "Saran kecil (scene 4): 'Masih terbata-bata? Tidak apa-apa, Allah beri dua pahala!' mengulang isi hook. Masih wajar sebagai penutup yang menyambung ke awal. Kalau terasa padat, kalimat 'Yuk, adik-adik, ikut berlatih juga!' saja sudah cukup sebagai penutup (naskah jadi sekitar 50 kata).",
+      "Pertahankan pesan 'terus berlatih' supaya anak tidak menangkap bahwa membaca terbata-bata lebih baik daripada mahir. Menurut hadits, yang mahir bersama para malaikat yang mulia, jadi kedudukannya lebih tinggi.",
+      "Visual scene 2: Mochi jangan menyentuh, menginjak, atau berguling di atas mushaf atau rehal. Adegan berguling sebaiknya agak menjauh dari mushaf."
+    ],
+    "humanCheck": [
+      "Dalil: HR. Muslim no. 798 (dari Aisyah). Teks Arab: 'الْمَاهِرُ بِالْقُرْآنِ مَعَ السَّفَرَةِ الْكِرَامِ الْبَرَرَةِ، وَالَّذِي يَقْرَأُ الْقُرْآنَ وَيَتَتَعْتَعُ فِيهِ وَهُوَ عَلَيْهِ شَاقٌّ لَهُ أَجْرَانِ'. Terjemah: 'Orang yang mahir membaca Al-Qur'an bersama para malaikat yang mulia dan taat. Orang yang membaca Al-Qur'an dengan terbata-bata dan merasa berat mendapat dua pahala.' Cocokkan nomor, teks, dan terjemahnya dengan kitab asli.",
+      "Rujukan pendamping HR. Bukhari no. 4937 ('makna serupa'). Lafaznya berbeda ('وهو يتعاهده وهو عليه شديد فله أجران'). Cek nomornya dan bahwa keterangan 'makna serupa' sudah tepat.",
+      "Kalimat Ibu di scene 3 adalah ringkasan potongan kedua hadits: 'membaca Al-Qur'an terbata-bata, dan merasa berat, mendapat dua pahala'. Pastikan ringkasan ini tidak mengubah maknanya.",
+      "Teks arti hadits di layar (scene 3): kalau ditampilkan lengkap, termasuk bagian malaikat, pastikan tidak ada ilustrasi sosok malaikat atau Nabi. Cukup teks dan cahaya hangat.",
+      "Cek hasil gambar scene 2: Mochi tidak berada di atas atau menyentuh mushaf dan rehal."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Baca Al-Qur'an masih terbata-bata? Allah beri dua pahala!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "screenText": "Masih terbata-bata?",
+      "props": [
+        "quran-stand",
+        "prayer-mat"
+      ],
+      "voiceTone": "penasaran lalu hangat menenangkan",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head"
+        },
+        {
+          "character": "mamas",
+          "action": "reading-quran",
+          "heldItem": "quran",
+          "at": "Allah"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "requestedAction": {
+        "name": "covering-face-shy",
+        "character": "mamas",
+        "description": "Mamas duduk di depan mushaf di atas rehal, lalu pelan-pelan menutup mukanya dengan kedua telapak tangan karena malu, bahu sedikit terangkat dan kepala menunduk."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "calm",
+          "at": "Allah"
+        },
+        {
+          "character": "mochi",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ibu, Mamas malu. Bacaan Mamas belum lancar. Mochi saja sampai menguap!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "sad",
+      "screenText": "Mamas malu",
+      "props": [
+        "quran-stand",
+        "prayer-mat"
+      ],
+      "voiceTone": "malu dan sedikit sedih",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping",
+          "at": "menguap"
+        }
+      ],
+      "requestedAction": {
+        "name": "yawning-and-rolling-lazily",
+        "character": "mochi",
+        "description": "Mochi duduk di samping mushaf, merentangkan kaki depan lalu menguap lebar dengan malas, kemudian berguling pelan ke samping dengan santai dan rebahan."
+      },
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        },
+        {
+          "character": "mochi",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Jangan malu, Mas. Rasulullah bersabda, artinya: orang yang membaca Al-Qur'an terbata-bata, dan merasa berat, mendapat dua pahala. Hadits riwayat Muslim.",
+      "background": "bedroom-night",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Dua pahala!",
+      "props": [
+        "quran-stand",
+        "prayer-mat"
+      ],
+      "voiceTone": "lembut, sabar, dan menenangkan",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "dua pahala"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "terbata-bata"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "dua pahala"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Dua pahala? Mamas mau latihan setiap hari! Yuk, adik-adik, ikut berlatih juga! Masih terbata-bata? Tidak apa-apa, Allah beri dua pahala!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Terus berlatih!",
+      "props": [
+        "quran-stand",
+        "prayer-mat"
+      ],
+      "voiceTone": "bersemangat dan gembira",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "startled"
+        },
+        {
+          "character": "mamas",
+          "action": "thumbs-up-proud",
+          "at": "Yuk"
+        },
+        {
+          "character": "mamas",
+          "action": "reading-quran",
+          "heldItem": "quran",
+          "at": "Masih terbata-bata"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Mamas mau"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Mamas mau"
+        },
+        {
+          "character": "mamas",
+          "expression": "calm",
+          "at": "Masih terbata-bata"
+        },
+        {
+          "character": "mother",
+          "expression": "happy"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Baca Al-Qur'an Masih Terbata-bata? Allah Beri Dua Pahala!",
+    "description": "Mamas malu karena bacaan Al-Qur'annya belum lancar. Ibu lalu menenangkannya: orang yang membaca Al-Qur'an dengan terbata-bata dan merasa berat mendapat dua pahala (HR. Muslim no. 798).\n#Shorts #BelajarAlQuran #CeritaIslamiAnak",
+    "tags": [
+      "baca al quran terbata-bata",
+      "dua pahala baca al quran",
+      "belajar mengaji anak",
+      "cerita islami anak",
+      "hadits untuk anak",
+      "semangat belajar al quran",
+      "kisah sebelum tidur anak muslim",
+      "mamas dan ibu",
+      "shorts islami anak"
+    ],
+    "thumbnailText": "Dua Pahala!"
+  }
 }

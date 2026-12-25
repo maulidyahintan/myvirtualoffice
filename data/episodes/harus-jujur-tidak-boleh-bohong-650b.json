@@ -1,7 +1,7 @@
 {
   "id": "harus-jujur-tidak-boleh-bohong-650b",
   "created": "2026-12-18T06:58:21.355Z",
-  "modified": "2026-12-23T10:40:47.677Z",
+  "modified": "2026-12-25T10:09:48.668Z",
   "status": "needs_audio",
   "idea": {
     "title": "harus jujur tidak boleh bohong",
@@ -118,6 +118,101 @@
       "time": "2026-12-23T10:40:47.677Z",
       "by": "pengisi-suara",
       "message": "0 adegan diisi suara AI · berhenti: Jatah suara AI gratis hari ini sudah habis (±10 adegan per model per hari); terisi lagi besok pukul 15.00 WIB (±21 jam 19 menit lagi) · rekam sendiri adegan 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16"
+    },
+    {
+      "time": "2026-12-25T07:25:12.620Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"hiding-hands-behind-back\" sudah tersedia untuk adegan 6; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-25T07:26:32.282Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"wiping-hands-on-pants\" sudah tersedia untuk adegan 4; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-25T07:28:25.492Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"wiping-hands-with-napkin\" sudah tersedia untuk adegan 7; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-25T07:31:27.649Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 6: Pakai aksi baru \"hiding-hands-behind-back\" di adegan ini: Mamas berdiri kaku dan"
+    },
+    {
+      "time": "2026-12-25T07:31:31.256Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-25T07:31:32.112Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 6"
+    },
+    {
+      "time": "2026-12-25T07:31:32.114Z",
+      "by": "video-creator",
+      "message": "Adegan 6 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-12-25T07:31:32.882Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 4: Pakai aksi baru \"wiping-hands-on-pants\" di adegan ini: Mamas mengusap-usap kedua"
+    },
+    {
+      "time": "2026-12-25T07:31:37.548Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-25T07:31:38.392Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 4"
+    },
+    {
+      "time": "2026-12-25T07:31:38.393Z",
+      "by": "video-creator",
+      "message": "Adegan 4 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-12-25T07:31:39.162Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 7: Pakai aksi baru \"wiping-hands-with-napkin\" di adegan ini: Mamas duduk di kursi m"
+    },
+    {
+      "time": "2026-12-25T07:31:48.391Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-25T07:31:48.945Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 7"
+    },
+    {
+      "time": "2026-12-25T07:31:48.946Z",
+      "by": "video-creator",
+      "message": "Adegan 7 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-12-25T10:09:31.365Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-25T10:09:32.077Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 15 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-25T10:09:48.588Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/15)"
+    },
+    {
+      "time": "2026-12-25T10:09:48.668Z",
+      "by": "pengisi-suara",
+      "message": "1 adegan diisi suara AI · berhenti: Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 50 menit lagi) · rekam sendiri adegan 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16"
     }
   ],
   "twin": "harus-jujur-tidak-boleh-bohong-4601",
@@ -354,11 +449,15 @@
         "mamas"
       ],
       "expression": "happy",
-      "requestedAction": {
-        "name": "wiping-hands-on-pants",
-        "character": "mamas",
-        "description": "Mamas mengusap-usap kedua telapak tangannya yang kotor tanah ke celananya sampai meninggalkan noda cokelat, lalu berbalik dan berlari kecil keluar layar menuju rumah."
-      },
+      "screenText": "Kruuuk!",
+      "voiceTone": "bercerita lucu lalu sedikit tegang",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "wiping-hands-on-pants",
+          "at": "Mamas hanya mengelap"
+        }
+      ],
       "moods": [
         {
           "character": "mamas",
@@ -412,16 +511,17 @@
         "mamas",
         "mother"
       ],
-      "expression": "thinking",
+      "expression": "surprised",
       "props": [
         "rice-plate"
       ],
       "voiceTone": "gugup dan terbata-bata",
-      "requestedAction": {
-        "name": "hiding-hands-behind-back",
-        "character": "mamas",
-        "description": "Mamas berdiri kaku dan cepat-cepat menyembunyikan kedua tangannya di balik punggung, bahu sedikit terangkat, kepala agak menunduk sambil tersenyum kaku."
-      },
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hiding-hands-behind-back"
+        }
+      ],
       "moods": [
         {
           "character": "mother",
@@ -436,18 +536,16 @@
       "background": "kitchen",
       "characters": [
         "mamas",
+        "mother",
         "mochi"
       ],
       "expression": "sad",
       "screenText": "Deg, deg, deg",
-      "props": [
-        "rice-plate"
-      ],
       "voiceTone": "tegang lalu lucu",
       "actions": [
         {
           "character": "mamas",
-          "action": "hugging-knees"
+          "action": "wiping-hands-with-napkin"
         },
         {
           "character": "mochi",
@@ -455,28 +553,37 @@
           "at": "hup"
         },
         {
-          "character": "mamas",
-          "action": "startled",
-          "at": "Hachiii"
-        },
-        {
           "character": "mochi",
           "action": "startled",
           "at": "Hachiii"
         }
       ],
-      "requestedAction": {
-        "name": "wiping-hands-with-napkin",
-        "character": "mamas",
-        "description": "Mamas duduk di kursi makan, diam-diam menggosok-gosok kedua tangannya dengan serbet di bawah meja sambil melirik ke arah Ibu, tapi noda tanah cokelat di jarinya tetap tidak hilang."
-      },
       "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        },
         {
           "character": "mochi",
           "expression": "calm"
         },
         {
           "character": "mamas",
+          "expression": "thinking",
+          "at": "Diam-diam"
+        },
+        {
+          "character": "mamas",
+          "expression": "sad",
+          "at": "Tapi tanahnya"
+        },
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Hachiii"
+        },
+        {
+          "character": "mochi",
           "expression": "surprised",
           "at": "Hachiii"
         }
@@ -781,7 +888,7 @@
     "thumbnailText": "Kenapa Harus Jujur?"
   },
   "audioPerScene": [
-    null,
+    "audio/harus-jujur-tidak-boleh-bohong-650b-adegan-1-ai-my2twylm.wav",
     null,
     null,
     null,
@@ -816,5 +923,26 @@
     null,
     null
   ],
-  "recordingMode": "per-scene"
+  "recordingMode": "per-scene",
+  "aiVoiceScenes": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "aiVoiceModels": {
+    "audio/harus-jujur-tidak-boleh-bohong-650b-adegan-1-ai-my2twylm.wav": "gemini-2.5-flash-preview-tts"
+  }
 }

@@ -1,8 +1,8 @@
 {
   "id": "gigi-ali-copot-apa-giginya-hilang-selama-9729",
   "created": "2026-12-22T04:01:35.517Z",
-  "modified": "2026-12-24T03:31:30.840Z",
-  "status": "writing",
+  "modified": "2026-12-25T10:08:54.288Z",
+  "status": "needs_audio",
   "idea": {
     "title": "Gigi Ali Copot! Apa Giginya Hilang Selamanya? Mamas Jadi Takut",
     "series": "kisah-sebelum-tidur",
@@ -17,7 +17,7 @@
       "Data channel: 'Takut Gelap? Ingat Allah Tidak Pernah Tidur' 102,6% ditonton"
     ]
   },
-  "revisionCount": 0,
+  "revisionCount": 1,
   "log": [
     {
       "time": "2026-12-22T04:01:35.517Z",
@@ -73,12 +73,197 @@
       "time": "2026-12-24T03:31:30.840Z",
       "by": "penulis",
       "message": "Revisi otomatis ke-2"
+    },
+    {
+      "time": "2026-12-24T03:32:31.274Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-24T03:32:31.809Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-24T03:32:57.451Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-24T03:32:57.879Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-24T03:34:47.307Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-24T03:34:48.390Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-24T03:35:00.160Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-24T03:35:39.896Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-24T03:35:40.430Z",
+      "by": "sutradara",
+      "message": "Adegan 3 butuh aksi baru \"hiding-toothbrush-under-pillow\" (Mamas melirik ke kiri dan kanan, lalu mengangkat ujung bantal di kasur dan diam-diam menyelipkan sikat gigi biru di bawahnya, menepuk-nepuk bantal supaya rapi kembali.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-24T03:35:40.431Z",
+      "by": "sutradara",
+      "message": "Adegan 4 butuh aksi baru \"carrying-toothbrush-in-mouth\" (Mochi berjalan bangga dengan kepala terangkat sambil menggigit sikat gigi biru Mamas di mulutnya, ekornya tegak bergoyang pelan.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-24T03:35:40.431Z",
+      "by": "sutradara",
+      "message": "Adegan 6 butuh aksi baru \"yawning-and-sneezing-at-toothbrush\" (Mochi meregangkan badan lalu menguap lebar 'Hoaaam', kemudian mendekatkan hidung ke sikat gigi di pangkuan Mamas, mengendusnya, dan kepalanya tersentak bersin lucu 'Hatchi!' dengan kumis bergoyang.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-24T03:35:40.432Z",
+      "by": "sutradara",
+      "message": "Adegan 14 butuh aksi baru \"washing-toothbrush\" (Ibu berdiri di depan wastafel, memegang sikat gigi biru Mamas di bawah air keran yang mengalir, menggosok bulu sikatnya pelan dengan jari sampai bersih, lalu mengibaskannya sekali dan menyerahkannya kepada Mamas.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-24T03:35:40.433Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-25T07:20:21.191Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"hiding-toothbrush-under-pillow\" sudah tersedia untuk adegan 3; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-25T07:21:14.196Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"carrying-toothbrush-in-mouth\" sudah tersedia untuk adegan 4; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-25T07:22:25.087Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"yawning-and-sneezing-at-toothbrush\" sudah tersedia untuk adegan 6; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-25T07:23:35.871Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"washing-toothbrush\" sudah tersedia untuk adegan 14; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-25T07:30:54.826Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 3: Pakai aksi baru \"hiding-toothbrush-under-pillow\" di adegan ini: Mamas melirik ke"
+    },
+    {
+      "time": "2026-12-25T07:31:01.579Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-25T07:31:02.126Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 3"
+    },
+    {
+      "time": "2026-12-25T07:31:02.127Z",
+      "by": "video-creator",
+      "message": "Adegan 3 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-12-25T07:31:02.939Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 4: Pakai aksi baru \"carrying-toothbrush-in-mouth\" di adegan ini: Mochi berjalan ban"
+    },
+    {
+      "time": "2026-12-25T07:31:06.770Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-25T07:31:07.612Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 4"
+    },
+    {
+      "time": "2026-12-25T07:31:07.613Z",
+      "by": "video-creator",
+      "message": "Adegan 4 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-12-25T07:31:08.385Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 6: Pakai aksi baru \"yawning-and-sneezing-at-toothbrush\" di adegan ini: Mochi merega"
+    },
+    {
+      "time": "2026-12-25T07:31:17.924Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-25T07:31:18.470Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 6"
+    },
+    {
+      "time": "2026-12-25T07:31:18.470Z",
+      "by": "video-creator",
+      "message": "Adegan 6 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-12-25T07:31:19.235Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 14: Pakai aksi baru \"washing-toothbrush\" di adegan ini: Ibu berdiri di depan wastafe"
+    },
+    {
+      "time": "2026-12-25T07:31:26.286Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-25T07:31:26.842Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 14"
+    },
+    {
+      "time": "2026-12-25T07:31:26.843Z",
+      "by": "video-creator",
+      "message": "Adegan 14 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-12-25T10:08:46.941Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-25T10:08:47.659Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 14 adegan dengan suara AI gratis (adegan 12, 15 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-25T10:08:54.137Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/14)"
+    },
+    {
+      "time": "2026-12-25T10:08:54.288Z",
+      "by": "pengisi-suara",
+      "message": "1 adegan diisi suara AI · berhenti: Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 51 menit lagi) · rekam sendiri adegan 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16"
     }
   ],
-  "statusNote": "Revisi otomatis ke-2",
+  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
   "script": {
     "title": "Gigi Ali Copot! Apa Giginya Hilang Selamanya? Mamas Jadi Takut",
-    "summary": "Gigi Ali copot saat makan apel di sekolah. Mamas jadi takut, jangan-jangan gigi Ali hilang selamanya dan gigi Mamas juga akan copot. Mamas diam sepanjang jalan pulang dan tidak mau menggigit kerupuk. Malamnya, ia menyembunyikan sikat gigi di bawah bantal, tapi Mochi menemukannya, lalu menguap lebar dan bersin. Ibu menjelaskan dengan lembut bahwa itu gigi susu dan Allah sudah menyiapkan gigi baru di bawah gusi sejak Mamas masih bayi. Lewat QS. At-Tin: 4, Mamas belajar bahwa Allah menciptakan manusia dengan sangat baik. Ia bersyukur dengan menjaga gigi, sesuai anjuran Rasulullah ﷺ untuk bersiwak, dan menyikat gigi pagi dan malam. Rasa takut Mamas berubah menjadi tenang dan bersyukur.",
+    "summary": "Gigi Ali copot saat makan apel di sekolah. Mamas jadi takut, jangan-jangan gigi Ali hilang selamanya dan gigi Mamas juga akan copot. Mamas diam sepanjang jalan pulang dan tidak mau menggigit kerupuk. Malamnya, ia menyembunyikan sikat gigi di bawah bantal, tapi Mochi menemukannya, lalu menguap panjang dan bersin. Ibu menjelaskan dengan lembut bahwa itu gigi susu dan Allah sudah menyiapkan gigi baru di bawah gusi sejak Mamas masih bayi. Lewat QS. At-Tin: 4, Mamas belajar bahwa Allah menciptakan manusia dengan sangat baik. Ia bersyukur dengan menjaga gigi, sesuai anjuran Rasulullah ﷺ untuk bersiwak. Sikat yang digigit Mochi dicuci dulu, lalu Mamas membaca Bismillah dan menyikat gigi. Rasa takut Mamas berubah menjadi tenang dan bersyukur.",
     "scenes": [
       {
         "type": "story",
@@ -90,19 +275,13 @@
         "type": "story",
         "speaker": "friend",
         "narration": "Mamas, lihat! Gigiku copot! Sekarang ada lubang di sini. Hehe, anginnya masuk!",
-        "visualDirection": "Halaman sekolah, Ali menunjuk celah giginya dengan ceria sambil memperlihatkan gigi kecil di tangan, Mamas mundur sedikit."
+        "visualDirection": "Halaman sekolah, Ali menunjuk pipinya dengan ceria sambil mengangkat gigi kecil di telapak tangan, Mamas mundur sedikit."
       },
       {
         "type": "story",
         "speaker": "narrator",
-        "narration": "Mamas langsung menutup mulutnya rapat-rapat. Dalam hati ia bertanya, apakah gigi Ali hilang selamanya? Bagaimana kalau gigi Mamas juga copot? Sepanjang jalan pulang, Mamas diam saja. Ia takut giginya ikut copot kalau mulutnya terbuka.",
-        "visualDirection": "Halaman sekolah, Mamas menutup mulut dengan kedua tangan, tampak cemas, Ali tetap tersenyum."
-      },
-      {
-        "type": "story",
-        "speaker": "narrator",
-        "narration": "Malamnya, Mamas punya rencana. Kalau sikat giginya hilang, Mamas tidak perlu sikat gigi. Jadi giginya tidak akan goyang, pikirnya. Diam-diam, ia menyembunyikan sikat giginya di bawah bantal. Tapi hidung Mochi mengendus-endus bantal itu.",
-        "visualDirection": "Kamar malam dengan lampu tidur hangat, Mamas menyelipkan sikat gigi di bawah bantal, Mochi mengendus ujung bantal dengan penasaran."
+        "narration": "Mamas langsung menutup mulutnya rapat-rapat. Dalam hati ia bertanya, apakah gigi Ali hilang selamanya? Bagaimana kalau gigi Mamas juga copot? Sepanjang jalan pulang, Mamas diam saja. Ia takut giginya ikut copot kalau mulutnya terbuka. Malamnya, Mamas punya rencana. Kalau sikat giginya hilang, Mamas tidak perlu sikat gigi. Jadi giginya tidak akan goyang, pikirnya. Diam-diam, ia menyembunyikan sikat giginya di bawah bantal. Tapi hidung Mochi mengendus-endus bantal itu.",
+        "visualDirection": "Mamas menutup bagian bawah wajah dengan kedua tangan di halaman sekolah, lalu berganti ke kamar malam berlampu tidur hangat tempat Mamas menyelipkan sikat gigi di bawah bantal dan Mochi mengendus ujung bantal dengan penasaran."
       },
       {
         "type": "story",
@@ -119,8 +298,8 @@
       {
         "type": "story",
         "speaker": "narrator",
-        "narration": "Mochi menjatuhkan sikat gigi ke pangkuan Mamas. Lalu Mochi menguap lebaaar sekali, sampai gigi kecilnya yang runcing kelihatan semua. Lalu Mochi mencium sikat gigi itu dan bersin. Hatchi! Ibu dan Mamas jadi tertawa.",
-        "visualDirection": "Kamar malam, Mochi menguap lebar lalu bersin di samping Mamas dengan sikat gigi di pangkuan Mamas, Ibu dan Mamas tertawa kecil."
+        "narration": "Mochi menjatuhkan sikat gigi ke pangkuan Mamas. Lalu Mochi meregangkan badan dan menguap panjang. Hoaaam! Lalu Mochi mencium sikat gigi itu dan bersin. Hatchi! Ibu dan Mamas jadi tertawa.",
+        "visualDirection": "Kamar malam, Mochi meregangkan badan panjang-panjang lalu tersentak bersin di samping Mamas yang memegang sikat gigi di pangkuan, Ibu dan Mamas tertawa kecil."
       },
       {
         "type": "story",
@@ -161,20 +340,26 @@
       {
         "type": "story",
         "speaker": "mother",
-        "narration": "Artinya, sungguh Kami telah menciptakan manusia dalam bentuk yang sebaik-baiknya. Cara bersyukurnya, kita jaga gigi pemberian Allah. Rasulullah bersabda, artinya: 'Seandainya tidak memberatkan umatku, aku akan memerintahkan mereka bersiwak setiap kali shalat.' (HR. Bukhari dan Muslim)",
-        "visualDirection": "Kamar malam, Ibu memperlihatkan sebatang siwak kecil kepada Mamas, Mamas memegang sikat giginya."
+        "narration": "Artinya, sungguh Kami telah menciptakan manusia dalam bentuk yang sebaik-baiknya. Cara bersyukurnya, kita jaga gigi pemberian Allah.",
+        "visualDirection": "Kamar malam, Ibu memeluk Mamas dari samping sambil tersenyum, Mamas memegang sikat giginya."
       },
       {
         "type": "story",
         "speaker": "mother",
-        "narration": "Bersiwak artinya membersihkan gigi. Kalau tidak ada siwak, kita pakai sikat gigi. Yuk, adik-adik, ikut Mamas! Ucapkan Bismillah. Lalu gosok gigi atas, gosok gigi bawah. Sreek, sreek! Sikat gigi pagi setelah bangun, dan malam sebelum tidur. Permen cukup sedikit saja, ya.",
-        "visualDirection": "Tempat wudhu di rumah, Mamas menggosok gigi dengan semangat, Ibu menemani, Mochi duduk menjilati kakinya seolah ikut sikat gigi."
+        "narration": "Rasulullah shallallahu 'alaihi wa sallam bersabda, artinya: 'Seandainya tidak memberatkan umatku, aku akan memerintahkan mereka bersiwak setiap kali shalat.' (HR. Bukhari dan Muslim). Bersiwak artinya membersihkan gigi. Kalau tidak ada siwak, kita pakai sikat gigi. Sikat yang digigit Mochi kita cuci dulu, ya. Yuk, adik-adik, ikut Mamas! Sebelum sikat gigi, kita baca…",
+        "visualDirection": "Tempat wudhu di rumah, Ibu memperlihatkan sebatang siwak kecil lalu mencuci sikat gigi biru Mamas di bawah air mengalir, Mamas memperhatikan dan Mochi mengintip dari balik kaki Ibu."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Bismillāh.",
+        "visualDirection": "Tempat wudhu di rumah, Mamas memegang sikat gigi yang sudah bersih dengan kedua tangan, suasana tenang."
       },
       {
         "type": "story",
         "speaker": "mamas",
-        "narration": "Bu, maaf ya, tadi Mamas sembunyikan sikat gigi. Besok Mamas mau bilang ke Ali. Gigimu tidak hilang selamanya, Allah sudah siapkan yang baru! Alhamdulillah. Mochi, kamu juga jaga gigimu, ya!",
-        "visualDirection": "Kamar malam, Mamas berbaring tenang berselimut, Ibu mematikan lampu besar, Mochi tidur di kaki kasur."
+        "narration": "Gosok gigi atas, gosok gigi bawah. Sreek, sreek! Pagi dan malam, Mamas mau rajin sikat gigi. Bu, maaf ya, tadi Mamas sembunyikan sikat gigi. Besok Mamas mau bilang ke Ali. Gigimu tidak hilang selamanya, Allah sudah siapkan yang baru! Alhamdulillah. Mochi, kamu juga jaga gigimu, ya!",
+        "visualDirection": "Tempat wudhu di rumah, Mamas menggosok gigi dengan semangat lalu memeluk Ibu dengan lega, sementara Mochi duduk menjilati kakinya seolah ikut sikat gigi."
       }
     ],
     "evidences": [
@@ -191,28 +376,699 @@
         "latin": "",
         "translation": "Seandainya tidak memberatkan umatku (atau manusia), niscaya aku perintahkan mereka bersiwak setiap kali shalat.",
         "source": "HR. Bukhari no. 887 dan Muslim no. 252"
+      },
+      {
+        "type": "doa",
+        "arabicText": "بِسْمِ اللهِ",
+        "latin": "Bismillāh.",
+        "translation": "Dengan nama Allah.",
+        "source": "Anjuran membaca basmalah sebelum memulai perbuatan baik; lafaz basmalah dalam QS. An-Naml: 30"
       }
     ]
   },
   "review": {
-    "decision": "needs_revision",
-    "score": 8,
+    "decision": "approved",
+    "score": 8.5,
     "notes": [
-      "Secara umum naskah ini kuat. Kalimat pertama langsung masuk ke kejadian ('Tuk! Gigi kecil Ali copot'), tanpa salam. Pertanyaan 'apakah gigi Ali hilang selamanya?' muncul di awal dan baru dijawab di scene 10. Perasaan Mamas berubah dengan jelas dari takut menjadi tenang dan bersyukur. Momen lucu Mochi (menguap lalu bersin) ada. Ada ajakan langsung ke penonton (scene 9 dan 15). Panjangnya 411 kata, masih dalam batas. Ayat dibaca Mamas di scene sendiri (scene 13). Lafaz hadits tidak dibacakan. Perilaku negatif (menyembunyikan sikat gigi) diselesaikan dengan minta maaf di scene 16. Revisinya hanya perlu kecil.",
-      "Scene 15: 'Ucapkan Bismillah' tercampur dengan instruksi berbahasa Indonesia. Pisahkan jadi tiga scene. (a) Ibu: 'Yuk, adik-adik, ikut Mamas! Sebelum sikat gigi, kita baca…'. (b) Scene khusus `pembicara: mamas` yang isinya hanya 'Bismillāh.' (c) Lanjutkan 'Gosok gigi atas, gosok gigi bawah. Sreek, sreek!' dan seterusnya di scene berikutnya.",
-      "Scene 7 dan scene 2 bertentangan dengan desain tokoh tanpa wajah. Scene 7 berbunyi 'sampai gigi kecilnya yang runcing kelihatan semua', padahal Mochi tidak punya mulut sehingga ilustrator tidak bisa menggambarnya. Ganti dengan misalnya 'Mochi meregangkan badan dan menguap panjang, hoaaam!' (cukup bunyi dan gerakan badan). Scene 2: ubah arahan visual 'menunjuk celah giginya' menjadi 'menunjuk pipinya dengan ceria sambil mengangkat gigi kecil di telapak tangan'. Scene 3: 'menutup mulut' cukup ditulis 'menutup bagian bawah wajah dengan kedua tangan'.",
-      "Kebersihan sikat gigi: di scene 5–7 sikat gigi Mamas digigit Mochi, lalu di scene 15 Mamas memakainya. Orang tua bisa keberatan. Tambahkan satu kalimat pendek di scene 15, misalnya Ibu: 'Sikat yang digigit Mochi kita cuci dulu, ya. Atau pakai sikat yang baru.' Arahan visualnya juga perlu memperlihatkan sikat itu dicuci atau diganti.",
-      "Scene 14: tambahkan shalawat setelah menyebut Nabi, jadi 'Rasulullah ﷺ bersabda' (dibacakan 'shallallahu 'alaihi wa sallam'), supaya anak terbiasa bershalawat.",
-      "Scene 14 cukup padat: berisi arti ayat, ajakan bersyukur, dan hadits. Sebaiknya pisahkan arti ayat dan hadits menjadi dua scene Ibu agar tempo untuk usia 4–6 tidak terlalu cepat. Jumlah kata tetap aman.",
-      "Opsional: kalimat 'Permen cukup sedikit saja, ya.' di scene 15 muncul tiba-tiba. Bisa dibuang, atau dikaitkan sedikit dengan cerita, misalnya Ali yang suka permen."
+      "Syariat aman: tidak ada visualisasi Nabi, sahabat, atau malaikat. QS. At-Tin: 4 sesuai teks dan terjemahnya. Hadits siwak muttafaq 'alaih (Bukhari 887, Muslim 252) dan hanya disampaikan lewat arti, lafaznya tidak dibacakan. Ayat (scene 12) dan Bismillah (scene 15) dibaca Mamas di scene sendiri tanpa pengantar.",
+      "Hook sudah baik: kalimat pertama langsung kejadian ('Tuk! Gigi kecil Ali copot…') dan tidak ada salam. Pertanyaan awal 'apakah gigi Ali hilang selamanya?' terjawab di scene 9. Ada konfirmasi akhir di scene 16. Perasaan Mamas berubah jelas, dari takut menjadi tenang dan bersyukur.",
+      "Perilaku negatif ada penyelesaiannya: Mamas menyembunyikan sikat gigi, lalu minta maaf di scene 16. Sikat yang digigit Mochi dicuci dulu. Panjang 416 kata sudah sesuai.",
+      "Opsional, scene 3: narasinya padat dan visualnya pindah lokasi dalam satu scene (halaman sekolah ke kamar malam). Sebaiknya dipecah jadi dua scene. Scene 3a di `school-yard`: Mamas menutup mulut dan diam di jalan pulang. Scene 3b di `bedroom-night`: rencana menyembunyikan sikat gigi, lalu Mochi mengendus bantal. Ini agar generator gambar konsisten.",
+      "Opsional, scene 14–16: visualDirection menulis 'Tempat wudhu di rumah', padahal latar `ablution` biasanya tempat wudhu masjid. Ganti dengan 'tempat wudhu (`ablution`)' tanpa 'di rumah'. Atau, kalau latar `ablution` memang tempat wudhu masjid, tambahkan narasi singkat di scene 14 tentang tempat Mamas mencuci sikat dan menggosok gigi.",
+      "Opsional, scene 14: kalimat 'Bersiwak artinya membersihkan gigi' bisa diperjelas untuk usia 4–6: 'Siwak itu ranting kayu untuk membersihkan gigi.' Penjelasannya jadi lebih konkret saat Ibu memperlihatkan siwak.",
+      "Opsional, scene 14: pengantar 'Sebelum sikat gigi, kita baca…' sudah baik. Supaya anak tidak mengira ini doa khusus sikat gigi, Ibu bisa menambahkan bahwa Bismillah dibaca setiap memulai hal baik."
     ],
     "humanCheck": [
-      "Ayat: QS. At-Tin: 4. Teks Arab 'لَقَدْ خَلَقْنَا الْإِنسَانَ فِي أَحْسَنِ تَقْوِيمٍ', latin 'Laqad khalaqnal insāna fī aḥsani taqwīm', terjemah 'Sungguh, Kami telah menciptakan manusia dalam bentuk yang sebaik-baiknya.' Cocokkan dengan mushaf dan terjemah Kemenag.",
-      "Hadits siwak: HR. Bukhari no. 887 dan Muslim no. 252. Teks Arab di layar mengikuti lafaz Bukhari ('...عَلَى أُمَّتِي أَوْ عَلَى النَّاسِ ... مَعَ كُلِّ صَلَاةٍ'). Lafaz Muslim sedikit berbeda ('عِنْدَ كُلِّ صَلَاةٍ', dan dalam satu jalur 'عَلَى الْمُؤْمِنِينَ'). Pastikan nomor hadits sesuai edisi yang dipakai. Pertimbangkan menulis sumbernya 'HR. Bukhari no. 887; Muslim no. 252 dengan lafaz serupa'.",
-      "Kalimat Ibu di scene 14 ('Seandainya tidak memberatkan umatku, aku akan memerintahkan mereka bersiwak setiap kali shalat') adalah parafrase dari terjemah di evidence. Pastikan maknanya tetap sesuai.",
-      "Fakta kesehatan: 'Di bawah gusi sudah ada gigi baru yang menunggu… sejak masih bayi' dan 'gigi barunya lebih besar dan lebih kuat'. Secara umum benar (benih gigi tetap terbentuk sejak bayi). Konfirmasikan agar tidak menjadi edukasi yang keliru.",
-      "Bacaan 'Bismillah' sebelum sikat gigi disampaikan sebagai adab umum, bukan keutamaan khusus. Pastikan tidak ada narasi tambahan yang mengklaim dalil khusus untuk ini.",
-      "Cek hasil gambar: tokoh tetap tanpa wajah di scene 2, 3, dan 7 (adegan gigi dan mulut), dan latar `ablution` di scene 15 terlihat seperti kamar mandi atau tempat wudhu di rumah, bukan masjid."
+      "Dalil 1 – QS. At-Tin: 4. Arab: لَقَدْ خَلَقْنَا الْإِنسَانَ فِي أَحْسَنِ تَقْوِيمٍ. Latin: 'Laqad khalaqnal insāna fī aḥsani taqwīm.' Arti: 'Sungguh, Kami telah menciptakan manusia dalam bentuk yang sebaik-baiknya.' Cocokkan dengan mushaf dan terjemahan Kemenag, termasuk tanda panjang pada latin.",
+      "Dalil 2 – Hadits siwak, HR. Bukhari no. 887 dan Muslim no. 252. Arab: لَوْلَا أَنْ أَشُقَّ عَلَى أُمَّتِي أَوْ عَلَى النَّاسِ لَأَمَرْتُهُمْ بِالسِّوَاكِ مَعَ كُلِّ صَلَاةٍ. Pastikan penomoran sesuai edisi yang dirujuk (Fath al-Bari atau penomoran Fuad Abdul Baqi). Lafaz 'أو على الناس' ada di riwayat Bukhari, sedangkan lafaz Muslim 'عند كل صلاة' sedikit berbeda.",
+      "Dalil 3 – Bismillah sebelum sikat gigi. Sumbernya ditulis 'anjuran umum membaca basmalah, lafaz basmalah di QS. An-Naml: 30'. Pastikan pemilik channel setuju dengan rujukan umum ini. Jangan menambahkan hadits 'setiap perkara yang tidak dimulai dengan Bismillah terputus' karena derajatnya diperselisihkan dan banyak yang mendha'ifkan.",
+      "Fakta kesehatan: gigi permanen sudah mulai terbentuk di bawah gusi sejak bayi, dan gigi permanen lebih besar dan kuat. Ini umumnya benar, tapi silakan pastikan penyederhanaannya bisa diterima.",
+      "Latar `ablution` untuk adegan sikat gigi di rumah: cek apakah aset latarnya cocok untuk adegan di rumah.",
+      "Kebersihan: sikat gigi yang digigit kucing hanya dicuci. Pertimbangkan apakah perlu sikat baru agar tidak memberi contoh kurang higienis kepada anak."
     ]
-  }
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Tuk! Gigi kecil Ali copot saat ia menggigit apel di halaman sekolah.",
+      "background": "school-yard",
+      "characters": [
+        "friend",
+        "mamas"
+      ],
+      "expression": "surprised",
+      "screenText": "Gigi Ali copot!",
+      "actions": [
+        {
+          "character": "friend",
+          "action": "eating",
+          "heldItem": "apple"
+        },
+        {
+          "character": "mamas",
+          "action": "startled",
+          "at": "copot"
+        }
+      ],
+      "moods": [
+        {
+          "character": "friend",
+          "expression": "surprised",
+          "at": "copot"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "friend",
+      "narration": "Mamas, lihat! Gigiku copot! Sekarang ada lubang di sini. Hehe, anginnya masuk!",
+      "background": "school-yard",
+      "characters": [
+        "friend",
+        "mamas"
+      ],
+      "expression": "happy",
+      "voiceTone": "ceria dan bangga",
+      "actions": [
+        {
+          "character": "friend",
+          "action": "holding",
+          "heldItem": "apple"
+        },
+        {
+          "character": "mamas",
+          "action": "startled",
+          "at": "Sekarang ada lubang"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Sekarang ada lubang"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mamas langsung menutup mulutnya rapat-rapat. Dalam hati ia bertanya, apakah gigi Ali hilang selamanya? Bagaimana kalau gigi Mamas juga copot? Sepanjang jalan pulang, Mamas diam saja. Ia takut giginya ikut copot kalau mulutnya terbuka. Malamnya, Mamas punya rencana. Kalau sikat giginya hilang, Mamas tidak perlu sikat gigi. Jadi giginya tidak akan goyang, pikirnya. Diam-diam, ia menyembunyikan sikat giginya di bawah bantal. Tapi hidung Mochi mengendus-endus bantal itu.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "voiceTone": "bercerita pelan, sedikit cemas",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "covering-mouth-with-hand"
+        },
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Malamnya"
+        },
+        {
+          "character": "mamas",
+          "action": "hiding-toothbrush-under-pillow",
+          "at": "Diam-diam"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Tapi hidung"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "school-gate",
+          "at": "Sepanjang jalan pulang",
+          "until": "Malamnya"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad",
+          "at": "Bagaimana kalau"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Malamnya"
+        },
+        {
+          "character": "mochi",
+          "expression": "surprised",
+          "at": "Tapi hidung"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Mas, ayo sikat gigi dulu sebelum tidur. Lho, kok sikat gigi Mamas digigit Mochi?",
+      "background": "bedroom-night",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "approaching"
+        },
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mochi",
+          "action": "carrying-toothbrush-in-mouth",
+          "at": "Lho"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "surprised",
+          "at": "Lho"
+        },
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mochi",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Mamas tidak mau sikat gigi, Bu. Nanti gigi Mamas goyang, terus copot kayak gigi Ali. Hilang selamanya! Tadi makan malam, Mamas juga tidak mau gigit kerupuk. Takut!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "sad",
+      "screenText": "Takut gigi copot",
+      "voiceTone": "takut dan sedikit merengek",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        },
+        {
+          "character": "mamas",
+          "expression": "crying",
+          "at": "Takut"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Mochi menjatuhkan sikat gigi ke pangkuan Mamas. Lalu Mochi meregangkan badan dan menguap panjang. Hoaaam! Lalu Mochi mencium sikat gigi itu dan bersin. Hatchi! Ibu dan Mamas jadi tertawa.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "voiceTone": "lucu dan hangat",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mochi",
+          "action": "yawning-and-sneezing-at-toothbrush",
+          "at": "Lalu Mochi meregangkan"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Hatchi"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Ibu dan Mamas"
+        },
+        {
+          "character": "mother",
+          "expression": "happy",
+          "at": "Ibu dan Mamas"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Mas, gigi Mamas dan Ali sekarang namanya gigi susu. Gigi susu memang nanti copot satu per satu. Tapi Ibu punya rahasia tentang gigi yang copot itu. Mamas mau tahu?",
+      "background": "bedroom-night",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Gigi susu",
+      "props": [
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "rahasia"
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "speaker": "narrator",
+      "narration": "Menurut adik-adik, apakah gigi Ali hilang selamanya? Kalau ada gigi baru, siapa yang menyiapkannya? Coba tebak, ya!",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "screenText": "Hilang selamanya?",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Gigi Ali tidak hilang selamanya, Mas. Di bawah gusinya sudah ada gigi baru yang menunggu. Allah yang menyiapkannya, sejak Ali masih bayi. Gigi barunya lebih besar dan lebih kuat. Dulu waktu kecil, gigi susu Ibu juga copot. Sekarang lihat, gigi Ibu lengkap dan kuat, kan?",
+      "background": "bedroom-night",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Allah siapkan gigi baru",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking"
+        },
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Allah yang menyiapkannya"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Sekarang lihat"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Wah! Allah sudah siapkan dari dulu, Bu? Gigi Mamas juga? Jadi Mamas tidak usah takut lagi, ya?",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "surprised",
+      "voiceTone": "kagum dan lega",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Jadi Mamas"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Jadi Mamas"
+        },
+        {
+          "character": "mother",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Iya, gigi Mamas juga. Allah menciptakan tubuh kita dengan sangat baik. Mata untuk melihat, gigi untuk mengunyah. Allah berfirman dalam surat At-Tin. Yuk, Mas baca.",
+      "background": "bedroom-night",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "props": [
+        "quran-stand"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "quran",
+          "at": "Yuk"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "calm",
+          "at": "Yuk"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Laqad khalaqnal insāna fī aḥsani taqwīm.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "لَقَدْ خَلَقْنَا الْإِنسَانَ فِي أَحْسَنِ تَقْوِيمٍ",
+        "latin": "Laqad khalaqnal insāna fī aḥsani taqwīm.",
+        "meaning": "Sungguh, Kami telah menciptakan manusia dalam bentuk yang sebaik-baiknya. (QS. At-Tin: 4)",
+        "withoutLatin": true
+      },
+      "props": [
+        "prayer-mat",
+        "quran-stand"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "reading-quran"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya, sungguh Kami telah menciptakan manusia dalam bentuk yang sebaik-baiknya. Cara bersyukurnya, kita jaga gigi pemberian Allah.",
+      "background": "bedroom-night",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Jaga gigi, bersyukur",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Cara bersyukurnya"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Cara bersyukurnya"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Rasulullah shallallahu 'alaihi wa sallam bersabda, artinya: 'Seandainya tidak memberatkan umatku, aku akan memerintahkan mereka bersiwak setiap kali shalat.' (HR. Bukhari dan Muslim). Bersiwak artinya membersihkan gigi. Kalau tidak ada siwak, kita pakai sikat gigi. Sikat yang digigit Mochi kita cuci dulu, ya. Yuk, adik-adik, ikut Mamas! Sebelum sikat gigi, kita baca…",
+      "background": "kitchen",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Sunnah bersiwak",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mother",
+          "action": "washing-toothbrush",
+          "at": "Sikat yang digigit Mochi"
+        },
+        {
+          "character": "mochi",
+          "action": "circling",
+          "at": "Sikat yang digigit Mochi"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking"
+        },
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Bersiwak artinya"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Yuk, adik-adik"
+        },
+        {
+          "character": "mochi",
+          "expression": "happy",
+          "at": "Sikat yang digigit Mochi"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Bismillāh.",
+      "background": "kitchen",
+      "characters": [
+        "mamas"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "بِسْمِ اللهِ",
+        "latin": "Bismillāh.",
+        "meaning": "Dengan nama Allah."
+      },
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Gosok gigi atas, gosok gigi bawah. Sreek, sreek! Pagi dan malam, Mamas mau rajin sikat gigi. Bu, maaf ya, tadi Mamas sembunyikan sikat gigi. Besok Mamas mau bilang ke Ali. Gigimu tidak hilang selamanya, Allah sudah siapkan yang baru! Alhamdulillah. Mochi, kamu juga jaga gigimu, ya!",
+      "background": "kitchen",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Alhamdulillah, gigi sehat",
+      "voiceTone": "ceria, lega, dan bersyukur",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "brushing-teeth"
+        },
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Alhamdulillah"
+        },
+        {
+          "character": "mochi",
+          "action": "grooming-tail",
+          "at": "Mochi, kamu"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "calm",
+          "at": "Bu, maaf ya"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Besok Mamas"
+        },
+        {
+          "character": "mochi",
+          "expression": "calm"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Gigi Susu Copot, Hilang Selamanya? | Kisah Sebelum Tidur Mamas",
+    "description": "Gigi susu copot, apakah hilang selamanya? Cerita islami anak sebelum tidur tentang Mamas yang takut giginya copot, lalu belajar bersyukur dan rajin sikat gigi.\n\nGigi Ali copot saat makan apel di sekolah. Mamas jadi takut giginya juga copot dan hilang selamanya. Malamnya, Mamas menyembunyikan sikat gigi di bawah bantal. Tapi Mochi menemukannya! Ibu lalu menjelaskan dengan lembut bahwa gigi susu memang akan copot, dan Allah sudah menyiapkan gigi baru di bawah gusi sejak kita masih bayi.\n\nPelajaran hari ini:\n• Gigi susu copot itu wajar. Allah sudah menyiapkan gigi baru yang lebih kuat.\n• Allah menciptakan tubuh kita dengan sangat baik, jadi kita bersyukur dengan menjaganya.\n• Membaca Bismillah lalu rajin sikat gigi pagi dan malam.\n\nDalil:\n• \"Sungguh, Kami telah menciptakan manusia dalam bentuk yang sebaik-baiknya.\" (QS. At-Tin: 4)\n• \"Seandainya tidak memberatkan umatku, niscaya aku perintahkan mereka bersiwak setiap kali shalat.\" (HR. Bukhari no. 887 dan Muslim no. 252)\nTeks dan terjemah ayat mengikuti Kemenag RI.\n\nAyah dan Bunda, yuk temani si kecil menonton, lalu ajak ia bercerita tentang giginya sambil sikat gigi bersama sebelum tidur. Tonton juga cerita lain di seri Kisah Sebelum Tidur bersama Mamas, Ibu, dan Mochi.\n\n#CeritaIslamiAnak #KisahSebelumTidur #AdabAnakMuslim",
+    "tags": [
+      "cerita islami anak",
+      "kisah sebelum tidur",
+      "dongeng islami anak",
+      "gigi susu copot",
+      "gigi anak copot",
+      "cerita anak gigi copot",
+      "cerita anak sikat gigi",
+      "mengajarkan anak sikat gigi",
+      "bersyukur kepada Allah untuk anak",
+      "QS At-Tin ayat 4 untuk anak",
+      "hadits bersiwak",
+      "adab anak muslim",
+      "kartun islami anak",
+      "cerita anak takut gigi copot",
+      "Mamas dan Ibu"
+    ],
+    "thumbnailText": "Gigiku Hilang Selamanya?"
+  },
+  "audioPerScene": [
+    "audio/gigi-ali-copot-apa-giginya-hilang-selama-9729-adegan-1-ai-my2tvsl3.wav",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "aiVoiceModels": {
+    "audio/gigi-ali-copot-apa-giginya-hilang-selama-9729-adegan-1-ai-my2tvsl3.wav": "gemini-3.1-flash-tts-preview"
+  },
+  "recordingMode": "per-scene"
 }

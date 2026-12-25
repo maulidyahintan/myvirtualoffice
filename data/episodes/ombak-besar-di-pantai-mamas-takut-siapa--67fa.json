@@ -1,7 +1,7 @@
 {
   "id": "ombak-besar-di-pantai-mamas-takut-siapa--67fa",
   "created": "2026-12-19T00:54:12.370Z",
-  "modified": "2026-12-22T13:17:15.282Z",
+  "modified": "2026-12-24T20:05:39.059Z",
   "status": "scheduled",
   "idea": {
     "title": "Ombak Besar di Pantai! Mamas Takut, Siapa yang Menahan Laut?",
@@ -1689,5 +1689,140 @@
       "name": "Obrolan Islami Anak",
       "id": "PLUgYsxxA9xw8"
     }
+  },
+  "retention": {
+    "measuredAt": "2026-12-24T20:05:35.401Z",
+    "videoId": "e62ohsN12xc",
+    "videoSeconds": 350,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 5,
+        "end": 15.966666666666667,
+        "audienceStart": 0.6883428571428571,
+        "audienceEnd": 0.4943666666666667,
+        "leftShare": 0.2818017045768997
+      },
+      {
+        "scene": 2,
+        "start": 15.966666666666667,
+        "end": 45.03333333333333,
+        "audienceStart": 0.4943666666666667,
+        "audienceEnd": 0.3636,
+        "leftShare": 0.2645135189805139
+      },
+      {
+        "scene": 3,
+        "start": 45.03333333333333,
+        "end": 54.83333333333333,
+        "audienceStart": 0.3636,
+        "audienceEnd": 0.30300000000000016,
+        "leftShare": 0.16666666666666619
+      },
+      {
+        "scene": 4,
+        "start": 54.833333333333336,
+        "end": 66.66666666666667,
+        "audienceStart": 0.3029999999999999,
+        "audienceEnd": 0.2727,
+        "leftShare": 0.09999999999999964
+      },
+      {
+        "scene": 5,
+        "start": 66.66666666666667,
+        "end": 95.13333333333334,
+        "audienceStart": 0.2727,
+        "audienceEnd": 0.2727,
+        "leftShare": 0
+      },
+      {
+        "scene": 6,
+        "start": 95.13333333333334,
+        "end": 127.23333333333335,
+        "audienceStart": 0.2727,
+        "audienceEnd": 0.1818,
+        "leftShare": 0.33333333333333337
+      },
+      {
+        "scene": 7,
+        "start": 127.23333333333333,
+        "end": 133.13333333333333,
+        "audienceStart": 0.1818,
+        "audienceEnd": 0.0909,
+        "leftShare": 0.5
+      },
+      {
+        "scene": 8,
+        "start": 133.13333333333333,
+        "end": 138.43333333333334,
+        "audienceStart": 0.0909,
+        "audienceEnd": 0.0909,
+        "leftShare": 0
+      },
+      {
+        "scene": 9,
+        "start": 138.43333333333334,
+        "end": 153.70000000000002,
+        "audienceStart": 0.0909,
+        "audienceEnd": 0.0909,
+        "leftShare": 0
+      },
+      {
+        "scene": 10,
+        "start": 153.7,
+        "end": 188.33333333333331,
+        "audienceStart": 0.0909,
+        "audienceEnd": 0.0909,
+        "leftShare": 0
+      },
+      {
+        "scene": 11,
+        "start": 188.33333333333334,
+        "end": 207.3,
+        "audienceStart": 0.0909,
+        "audienceEnd": 0.0909,
+        "leftShare": 0
+      },
+      {
+        "scene": 12,
+        "start": 207.3,
+        "end": 218.20000000000002,
+        "audienceStart": 0.0909,
+        "audienceEnd": 0.0909,
+        "leftShare": 0
+      },
+      {
+        "scene": 13,
+        "start": 218.2,
+        "end": 258.76666666666665,
+        "audienceStart": 0.0909,
+        "audienceEnd": 0.0909,
+        "leftShare": 0
+      },
+      {
+        "scene": 14,
+        "start": 258.76666666666665,
+        "end": 276.5,
+        "audienceStart": 0.0909,
+        "audienceEnd": 0.0909,
+        "leftShare": 0
+      },
+      {
+        "scene": 15,
+        "start": 276.5,
+        "end": 311.56666666666666,
+        "audienceStart": 0.0909,
+        "audienceEnd": 0.0909,
+        "leftShare": 0
+      },
+      {
+        "scene": 16,
+        "start": 311.56666666666666,
+        "end": 341.0333333333333,
+        "audienceStart": 0.0909,
+        "audienceEnd": 0.0909,
+        "leftShare": 0
+      }
+    ]
   }
 }

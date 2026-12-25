@@ -1,0 +1,18 @@
+{
+  "name": "washing-toothbrush",
+  "description": "Ibu berdiri di depan wastafel, memegang sikat gigi biru Mamas di bawah air keran yang mengalir, menggosok bulu sikatnya pelan dengan jari sampai bersih, lalu mengibaskannya sekali dan menyerahkannya kepada Mamas.",
+  "characters": [
+    "mother"
+  ],
+  "scenes": [
+    {
+      "episodeId": "gigi-ali-copot-apa-giginya-hilang-selama-9729",
+      "scene": 14
+    }
+  ],
+  "status": "approved",
+  "created": "2026-12-24T03:35:40.430Z",
+  "updated": "2026-12-25T07:23:35.871Z",
+  "note": "Sudah digabung ke proyek dan siap dipakai Sutradara.",
+  "sample": "aksi-washing-toothbrush.mp4"
+}

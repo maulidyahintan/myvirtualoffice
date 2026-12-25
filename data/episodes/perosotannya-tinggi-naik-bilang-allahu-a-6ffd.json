@@ -1,8 +1,8 @@
 {
   "id": "perosotannya-tinggi-naik-bilang-allahu-a-6ffd",
   "created": "2026-12-22T04:01:35.516Z",
-  "modified": "2026-12-24T03:27:36.992Z",
-  "status": "needs_audio",
+  "modified": "2026-12-25T10:49:47.169Z",
+  "status": "scheduled",
   "idea": {
     "title": "Perosotannya Tinggi! Naik Bilang \"Allahu Akbar\", Turun Bilang Apa?",
     "series": "doa-harian",
@@ -148,9 +148,259 @@
       "time": "2026-12-24T03:27:36.992Z",
       "by": "orchestrator",
       "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-24T09:53:33.794Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-24T09:53:34.507Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 4 adegan dengan suara AI gratis (adegan 3, 5 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-24T09:54:16.808Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/4)"
+    },
+    {
+      "time": "2026-12-24T09:54:16.810Z",
+      "by": "pengisi-suara",
+      "message": "1 adegan diisi suara AI · berhenti: Jatah suara AI gratis hari ini sudah habis; terisi lagi besok pukul 15.00 WIB (±22 jam 6 menit lagi) · rekam sendiri adegan 2, 3, 4, 5, 6"
+    },
+    {
+      "time": "2026-12-25T07:15:50.909Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"climbing-slide-ladder\" sudah tersedia untuk adegan 2; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-25T07:15:50.909Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"climbing-slide-ladder\" sudah tersedia untuk adegan 3; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-25T07:16:55.718Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"sitting-on-slide-top\" sudah tersedia untuk adegan 4; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-25T07:18:11.927Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"sliding-down-slide\" sudah tersedia untuk adegan 5; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-25T07:18:59.610Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"sliding-and-tumbling-in-sand\" sudah tersedia untuk adegan 6; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-25T07:30:23.955Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 2: Pakai aksi baru \"climbing-slide-ladder\" di adegan ini: Mamas memanjat tangga per"
+    },
+    {
+      "time": "2026-12-25T07:30:29.968Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-25T07:30:30.546Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 2"
+    },
+    {
+      "time": "2026-12-25T07:30:30.547Z",
+      "by": "video-creator",
+      "message": "Adegan 2 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-12-25T07:30:31.330Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 3: Pakai aksi baru \"climbing-slide-ladder\" di adegan ini: Mamas memanjat tangga per"
+    },
+    {
+      "time": "2026-12-25T07:30:34.285Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-25T07:30:35.212Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 3"
+    },
+    {
+      "time": "2026-12-25T07:30:35.213Z",
+      "by": "video-creator",
+      "message": "Adegan 3 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-12-25T07:30:35.993Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 4: Pakai aksi baru \"sitting-on-slide-top\" di adegan ini: Mamas duduk di puncak pero"
+    },
+    {
+      "time": "2026-12-25T07:30:39.899Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-25T07:30:40.715Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 4"
+    },
+    {
+      "time": "2026-12-25T07:30:40.716Z",
+      "by": "video-creator",
+      "message": "Adegan 4 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-12-25T07:30:41.477Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 5: Pakai aksi baru \"sliding-down-slide\" di adegan ini: Mamas meluncur turun pelan d"
+    },
+    {
+      "time": "2026-12-25T07:30:44.518Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-25T07:30:45.386Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 5"
+    },
+    {
+      "time": "2026-12-25T07:30:45.387Z",
+      "by": "video-creator",
+      "message": "Adegan 5 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-12-25T07:30:46.219Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 6: Pakai aksi baru \"sliding-and-tumbling-in-sand\" di adegan ini: Mochi meluncur tur"
+    },
+    {
+      "time": "2026-12-25T07:30:53.491Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-25T07:30:54.041Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 6"
+    },
+    {
+      "time": "2026-12-25T07:30:54.042Z",
+      "by": "video-creator",
+      "message": "Adegan 6 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-12-25T10:36:12.896Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-25T10:36:15.506Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 3 adegan dengan suara AI gratis (adegan 3, 5 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-25T10:36:25.712Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (1/3)"
+    },
+    {
+      "time": "2026-12-25T10:36:34.091Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (2/3)"
+    },
+    {
+      "time": "2026-12-25T10:36:43.211Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 6 diisi suara AI (3/3)"
+    },
+    {
+      "time": "2026-12-25T10:36:43.212Z",
+      "by": "pengisi-suara",
+      "message": "3 adegan diisi suara AI · rekam sendiri adegan 3, 5"
+    },
+    {
+      "time": "2026-12-25T10:37:46.337Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 3 diupload"
+    },
+    {
+      "time": "2026-12-25T10:39:39.803Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 3 diupload"
+    },
+    {
+      "time": "2026-12-25T10:40:01.667Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 5 diupload"
+    },
+    {
+      "time": "2026-12-25T10:40:20.178Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 5 diupload"
+    },
+    {
+      "time": "2026-12-25T10:41:59.655Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 5 diupload"
+    },
+    {
+      "time": "2026-12-25T10:42:39.573Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 5 diupload"
+    },
+    {
+      "time": "2026-12-25T10:43:08.164Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-25T10:43:09.188Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-25T10:46:00.777Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-25T10:49:31.044Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-26 12:00"
+    },
+    {
+      "time": "2026-12-25T10:49:33.956Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-25T10:49:43.687Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-12-25T10:49:43.690Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-26T05:00:00.000Z"
+    },
+    {
+      "time": "2026-12-25T10:49:43.693Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-12-25T10:49:47.169Z",
+      "by": "channel-manager",
+      "message": "Gagal mengirim ke Facebook: Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
     }
   ],
-  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
+  "statusNote": "Terjadwal tayang 2026-12-26T05:00:00.000Z",
   "script": {
     "title": "Perosotannya Tinggi! Naik Bilang \"Allahu Akbar\", Turun Bilang Apa?",
     "summary": "Mamas melihat perosotan yang tinggi dan bertanya-tanya, saat naik dan turun harus bilang apa. Ibu mengingatkan bahwa Allah Maha Besar, jadi Mamas naik pelan-pelan sambil mengucapkan \"Allahu akbar\". Saat meluncur turun dengan tangan memegang sisi perosotan, Mamas mengucapkan \"Subhanallah\", seperti para sahabat Nabi yang bertakbir saat berjalan naik dan bertasbih saat turun (HR. Bukhari no. 2993). Mochi ikut meluncur lalu terguling lucu di pasir. Akhirnya Mamas tidak takut lagi.",
@@ -294,21 +544,21 @@
           "action": "hugging-knees"
         },
         {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Mamas takut"
+        },
+        {
           "character": "mother",
           "action": "holding-shoulders",
           "at": "Ibu berbisik"
         },
         {
-          "character": "mochi",
-          "action": "approaching",
-          "at": "Mamas takut"
+          "character": "mamas",
+          "action": "climbing-slide-ladder",
+          "at": "Mamas naik pelan-pelan"
         }
       ],
-      "requestedAction": {
-        "name": "climbing-slide-ladder",
-        "character": "mamas",
-        "description": "Mamas memanjat tangga perosotan tinggi satu anak tangga demi satu anak tangga dengan pelan, kedua tangan berpegangan erat pada pegangan tangga, sesekali menoleh ke bawah lalu naik lagi; perosotan dan tangganya ikut tergambar."
-      },
       "moods": [
         {
           "character": "mamas",
@@ -318,6 +568,10 @@
           "character": "mamas",
           "expression": "happy",
           "at": "Mamas naik pelan-pelan"
+        },
+        {
+          "character": "mochi",
+          "expression": "calm"
         }
       ]
     },
@@ -336,11 +590,12 @@
         "latin": "Allāhu akbar",
         "meaning": "Allah Maha Besar (diucapkan saat berjalan naik). HR. Bukhari no. 2993"
       },
-      "requestedAction": {
-        "name": "climbing-slide-ladder",
-        "character": "mamas",
-        "description": "Mamas memanjat tangga perosotan tinggi satu anak tangga demi satu anak tangga dengan pelan, kedua tangan berpegangan erat pada pegangan tangga, sesekali menoleh ke bawah lalu naik lagi; perosotan dan tangganya ikut tergambar."
-      }
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "climbing-slide-ladder"
+        }
+      ]
     },
     {
       "type": "story",
@@ -353,11 +608,13 @@
       ],
       "expression": "calm",
       "screenText": "Turun: Subhanallah",
-      "requestedAction": {
-        "name": "sitting-on-slide-top",
-        "character": "mamas",
-        "description": "Mamas duduk di puncak perosotan tinggi, kedua tangan memegang sisi perosotan, kaki lurus ke depan, menarik napas bersiap meluncur; perosotannya ikut tergambar."
-      },
+      "voiceTone": "hangat dan mengajak",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "sitting-on-slide-top"
+        }
+      ],
       "moods": [
         {
           "character": "mamas",
@@ -383,18 +640,19 @@
       "characters": [
         "mamas"
       ],
-      "expression": "calm",
+      "expression": "happy",
       "screenText": "Subhanallah",
       "prayer": {
         "arabic": "سُبْحَانَ اللهِ",
         "latin": "Subḥānallāh",
         "meaning": "Maha Suci Allah (diucapkan saat berjalan turun). HR. Bukhari no. 2993"
       },
-      "requestedAction": {
-        "name": "sliding-down-slide",
-        "character": "mamas",
-        "description": "Mamas meluncur turun pelan dari puncak perosotan tinggi dengan kedua tangan memegang sisi perosotan, badan sedikit condong ke belakang, lalu sampai di ujung bawah dan duduk riang di pasir; perosotannya ikut tergambar."
-      }
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "sliding-down-slide"
+        }
+      ]
     },
     {
       "type": "story",
@@ -412,7 +670,7 @@
       "actions": [
         {
           "character": "mochi",
-          "action": "chasing-toy-car-and-tumbling",
+          "action": "sliding-and-tumbling-in-sand",
           "at": "Mochi ikut meluncur"
         },
         {
@@ -421,15 +679,20 @@
           "at": "Perosotan tinggi?"
         }
       ],
-      "requestedAction": {
-        "name": "sliding-and-tumbling-in-sand",
-        "character": "mochi",
-        "description": "Mochi meluncur turun di perosotan dengan keempat kaki terbuka, sampai di bawah lalu terguling lucu di pasir, bulunya berantakan, kemudian duduk menggeleng-gelengkan kepala."
-      },
       "moods": [
         {
           "character": "mochi",
           "expression": "calm"
+        },
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "terguling di pasir"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Hihi"
         }
       ]
     }
@@ -449,5 +712,163 @@
       "adab bermain anak muslim"
     ],
     "thumbnailText": "Turun Bilang Apa?"
+  },
+  "audioPerScene": [
+    "audio/perosotannya-tinggi-naik-bilang-allahu-a-6ffd-adegan-1-ai-my1dx4yw.wav",
+    "audio/perosotannya-tinggi-naik-bilang-allahu-a-6ffd-adegan-2-ai-my2uv6y7.wav",
+    "audio/perosotannya-tinggi-naik-bilang-allahu-a-6ffd-adegan-3-my2uzbf8.webm",
+    "audio/perosotannya-tinggi-naik-bilang-allahu-a-6ffd-adegan-4-ai-my2uvdex.wav",
+    "audio/perosotannya-tinggi-naik-bilang-allahu-a-6ffd-adegan-5-my2v372s.webm",
+    "audio/perosotannya-tinggi-naik-bilang-allahu-a-6ffd-adegan-6-ai-my2uvkga.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    2.131,
+    null,
+    2.134,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    false,
+    true,
+    false,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/perosotannya-tinggi-naik-bilang-allahu-a-6ffd-adegan-1-ai-my1dx4yw.wav": "gemini-2.5-flash-preview-tts",
+    "audio/perosotannya-tinggi-naik-bilang-allahu-a-6ffd-adegan-2-ai-my2uv6y7.wav": "gemini-2.5-flash-preview-tts",
+    "audio/perosotannya-tinggi-naik-bilang-allahu-a-6ffd-adegan-4-ai-my2uvdex.wav": "gemini-2.5-flash-preview-tts",
+    "audio/perosotannya-tinggi-naik-bilang-allahu-a-6ffd-adegan-6-ai-my2uvkga.wav": "gemini-2.5-flash-preview-tts"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/perosotannya-tinggi-naik-bilang-allahu-a-6ffd-gabung.wav",
+  "render": {
+    "video": "perosotannya-tinggi-naik-bilang-allahu-a-6ffd.mp4",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 7.033333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 4.327104,
+              "end": 4.731958
+            }
+          ],
+          "seconds": 6.43
+        }
+      },
+      {
+        "start": 7.033333333333333,
+        "duration": 14.733333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.702417,
+              "end": 3.278938
+            },
+            {
+              "start": 5.131917,
+              "end": 5.585979
+            },
+            {
+              "start": 7.134625,
+              "end": 7.899458
+            },
+            {
+              "start": 10.549,
+              "end": 11.443167
+            }
+          ],
+          "seconds": 14.13
+        }
+      },
+      {
+        "start": 21.766666666666666,
+        "duration": 3.8666666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0,
+              "end": 1.132021
+            }
+          ],
+          "seconds": 3.26
+        }
+      },
+      {
+        "start": 25.633333333333333,
+        "duration": 12.866666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.864146,
+              "end": 2.445833
+            },
+            {
+              "start": 3.909542,
+              "end": 4.318688
+            },
+            {
+              "start": 5.680729,
+              "end": 6.288375
+            },
+            {
+              "start": 8.822792,
+              "end": 9.773937
+            }
+          ],
+          "seconds": 12.29
+        }
+      },
+      {
+        "start": 38.5,
+        "duration": 3.8666666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0,
+              "end": 0.969021
+            }
+          ],
+          "seconds": 3.26
+        }
+      },
+      {
+        "start": 42.36666666666667,
+        "duration": 15.733333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 4.551125,
+              "end": 5.254417
+            },
+            {
+              "start": 8.934292,
+              "end": 9.460896
+            },
+            {
+              "start": 10.290604,
+              "end": 10.745875
+            }
+          ],
+          "seconds": 14.13
+        }
+      }
+    ],
+    "time": "2026-12-25T10:46:00.776Z"
+  },
+  "selectedSchedule": "2026-12-26T05:00:00.000Z",
+  "youtube": {
+    "videoId": "YW05eZF5NJs",
+    "url": "https://www.youtube.com/watch?v=YW05eZF5NJs",
+    "publishTime": "2026-12-26T05:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
   }
 }

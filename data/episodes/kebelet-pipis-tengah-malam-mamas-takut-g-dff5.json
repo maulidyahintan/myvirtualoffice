@@ -1,7 +1,7 @@
 {
   "id": "kebelet-pipis-tengah-malam-mamas-takut-g-dff5",
   "created": "2026-12-02T04:25:15.847Z",
-  "modified": "2026-12-17T09:54:58.467Z",
+  "modified": "2026-12-25T10:51:02.728Z",
   "status": "needs_audio",
   "idea": {
     "title": "Kebelet Pipis Tengah Malam! Mamas Takut Gelap, Ibu Ajarkan Doa Masuk Kamar Mandi",
@@ -138,6 +138,11 @@
       "time": "2026-12-17T09:54:58.467Z",
       "by": "pemilik",
       "message": "Dipindah ke Draft (tidak ditayangkan dulu)"
+    },
+    {
+      "time": "2026-12-25T10:51:02.728Z",
+      "by": "pemilik",
+      "message": "Adegan 13: Ibu tidak lagi berbisik, cukup berkata pelan"
     }
   ],
   "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
@@ -220,7 +225,7 @@
       {
         "type": "story",
         "speaker": "narrator",
-        "narration": "Mamas masuk dengan tenang. Ia pipis, lalu cebok dan mencuci tangan sampai bersih. Mochi menunggu di depan pintu, ekornya bergoyang-goyang seperti penjaga kecil. Saat Mamas keluar, Ibu berbisik, \"Sekarang baca doa keluar kamar mandi, Mas.\"",
+        "narration": "Mamas masuk dengan tenang. Ia pipis, lalu cebok dan mencuci tangan sampai bersih. Mochi menunggu di depan pintu, ekornya bergoyang-goyang seperti penjaga kecil. Saat Mamas keluar, Ibu berkata pelan, \"Sekarang baca doa keluar kamar mandi, Mas.\"",
         "visualDirection": "living-room: Mochi duduk menunggu dengan ekor bergoyang, Ibu menunggu di sofa, lalu Mamas kembali ke ruang tamu dengan tangan bersih."
       },
       {
@@ -703,7 +708,7 @@
     {
       "type": "story",
       "speaker": "narrator",
-      "narration": "Mamas masuk dengan tenang. Ia pipis, lalu cebok dan mencuci tangan sampai bersih. Mochi menunggu di depan pintu, ekornya bergoyang-goyang seperti penjaga kecil. Saat Mamas keluar, Ibu berbisik, \"Sekarang baca doa keluar kamar mandi, Mas.\"",
+      "narration": "Mamas masuk dengan tenang. Ia pipis, lalu cebok dan mencuci tangan sampai bersih. Mochi menunggu di depan pintu, ekornya bergoyang-goyang seperti penjaga kecil. Saat Mamas keluar, Ibu berkata pelan, \"Sekarang baca doa keluar kamar mandi, Mas.\"",
       "background": "living-room",
       "characters": [
         "mother",
@@ -711,7 +716,7 @@
         "mamas"
       ],
       "expression": "calm",
-      "voiceTone": "bercerita tenang, berbisik di akhir",
+      "voiceTone": "bercerita tenang",
       "actions": [
         {
           "character": "mochi",

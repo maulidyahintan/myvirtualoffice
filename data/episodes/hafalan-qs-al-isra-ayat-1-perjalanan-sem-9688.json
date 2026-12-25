@@ -1,7 +1,7 @@
 {
   "id": "hafalan-qs-al-isra-ayat-1-perjalanan-sem-9688",
   "created": "2026-12-10T04:55:52.466Z",
-  "modified": "2026-12-18T07:25:03.707Z",
+  "modified": "2026-12-24T20:21:17.987Z",
   "status": "scheduled",
   "idea": {
     "title": "Hafalan QS Al-Isra Ayat 1: Perjalanan Semalam Rasulullah ﷺ | Menyambut Isra Mi'raj",
@@ -265,5 +265,20 @@
       "name": "Hafalan Shorts",
       "id": "PLCRBfD4cosHY"
     }
+  },
+  "retention": {
+    "measuredAt": "2026-12-24T20:05:35.401Z",
+    "videoId": "Y7iY8K-6Kd4",
+    "videoSeconds": 40,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 0,
+        "end": 37.166666666666664,
+        "audienceStart": 1.2,
+        "audienceEnd": 0.2,
+        "leftShare": 0.8333333333333333
+      }
+    ]
   }
 }

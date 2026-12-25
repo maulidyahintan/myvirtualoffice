@@ -1,8 +1,8 @@
 {
   "id": "ali-sakit-tidak-bisa-main-bola-mamas-bil-14e8",
   "created": "2026-12-21T06:27:21.867Z",
-  "modified": "2026-12-24T03:27:20.596Z",
-  "status": "needs_audio",
+  "modified": "2026-12-25T11:16:59.331Z",
+  "status": "scheduled",
   "idea": {
     "title": "Ali Sakit, Tidak Bisa Main Bola! Mamas Bilang \"La Ba'sa Thahurun Insya Allah\"",
     "series": "doa-harian",
@@ -82,9 +82,129 @@
       "time": "2026-12-24T03:27:20.596Z",
       "by": "orchestrator",
       "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-24T09:53:57.056Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-24T09:53:57.766Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 3 adegan dengan suara AI gratis (adegan 3 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-24T09:53:58.261Z",
+      "by": "pengisi-suara",
+      "message": "0 adegan diisi suara AI · berhenti: Jatah suara AI gratis hari ini sudah habis (±10 adegan per model per hari); terisi lagi besok pukul 15.00 WIB (±22 jam 6 menit lagi) · rekam sendiri adegan 1, 2, 3, 4"
+    },
+    {
+      "time": "2026-12-25T07:28:26.603Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"pushing-ball-to-friend\" sudah tersedia untuk adegan 2; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-25T07:31:49.718Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 2: Pakai aksi baru \"pushing-ball-to-friend\" di adegan ini: Mochi mendorong bola kec"
+    },
+    {
+      "time": "2026-12-25T07:31:56.804Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-25T07:31:57.360Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 2"
+    },
+    {
+      "time": "2026-12-25T07:31:57.362Z",
+      "by": "video-creator",
+      "message": "Adegan 2 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-12-25T10:43:19.146Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-25T10:43:19.902Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 3 adegan dengan suara AI gratis (adegan 3 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-25T10:43:25.086Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/3)"
+    },
+    {
+      "time": "2026-12-25T10:43:39.259Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/3)"
+    },
+    {
+      "time": "2026-12-25T10:43:47.461Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (3/3)"
+    },
+    {
+      "time": "2026-12-25T10:43:47.462Z",
+      "by": "pengisi-suara",
+      "message": "3 adegan diisi suara AI · rekam sendiri adegan 3"
+    },
+    {
+      "time": "2026-12-25T10:45:50.530Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 3 diupload"
+    },
+    {
+      "time": "2026-12-25T10:47:09.264Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-25T10:47:10.352Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-25T10:50:51.939Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-25T11:16:33.909Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-26 18:30"
+    },
+    {
+      "time": "2026-12-25T11:16:34.603Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-25T11:16:58.313Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-12-25T11:16:58.313Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-26T11:30:00.000Z"
+    },
+    {
+      "time": "2026-12-25T11:16:58.315Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-12-25T11:16:59.331Z",
+      "by": "channel-manager",
+      "message": "Gagal mengirim ke Facebook: Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
     }
   ],
-  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
+  "statusNote": "Terjadwal tayang 2026-12-26T11:30:00.000Z",
   "script": {
     "title": "Ali Sakit, Tidak Bisa Main! Mamas Bilang \"Laa Ba'sa Thahuurun Insya Allah\"",
     "summary": "Ali sakit dan berselimut di sofa. Bolanya tergeletak diam. Mochi mendorong bola ke kaki Ali dengan lucu, lalu Ibu mengajak Mamas mendoakan Ali dengan doa menjenguk orang sakit dari Rasulullah ﷺ: \"Laa ba'sa, thahuurun insya Allah.\" Pesannya: kalau teman sakit, kita jenguk dan doakan dengan lembut. Penutupnya menyambung lagi ke hook.",
@@ -186,15 +306,15 @@
       "background": "living-room",
       "characters": [
         "friend",
-        "mamas",
-        "mochi"
+        "mochi",
+        "mamas"
       ],
       "expression": "sad",
       "screenText": "Duk!",
       "props": [
-        "ball",
         "pillow"
       ],
+      "voiceTone": "lembut, lalu hangat",
       "actions": [
         {
           "character": "friend",
@@ -202,7 +322,7 @@
         },
         {
           "character": "mochi",
-          "action": "approaching",
+          "action": "pushing-ball-to-friend",
           "at": "Mochi mendorong"
         },
         {
@@ -211,21 +331,15 @@
           "at": "Ibu berbisik"
         }
       ],
-      "requestedAction": {
-        "name": "pushing-ball-to-friend",
-        "character": "mochi",
-        "description": "Mochi mendorong bola kecil dengan kepala dan kaki depannya pelan-pelan sampai bola menggelinding dan berhenti di kaki Ali yang duduk berselimut di sofa, lalu Mochi terguling lucu ke samping dan duduk lagi."
-      },
       "moods": [
+        {
+          "character": "mochi",
+          "expression": "calm"
+        },
         {
           "character": "friend",
           "expression": "happy",
           "at": "Ali tersenyum"
-        },
-        {
-          "character": "mochi",
-          "expression": "happy",
-          "at": "Duk"
         },
         {
           "character": "mamas",
@@ -327,5 +441,198 @@
       "mamas dan ali"
     ],
     "thumbnailText": "Ali Sakit!"
+  },
+  "audioPerScene": [
+    "audio/ali-sakit-tidak-bisa-main-bola-mamas-bil-14e8-adegan-1-ai-my2v46jh.wav",
+    "audio/ali-sakit-tidak-bisa-main-bola-mamas-bil-14e8-adegan-2-ai-my2v4hh1.wav",
+    "audio/ali-sakit-tidak-bisa-main-bola-mamas-bil-14e8-adegan-3-my2v78pi.webm",
+    "audio/ali-sakit-tidak-bisa-main-bola-mamas-bil-14e8-adegan-4-ai-my2v4nsz.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    2.129,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    false,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/ali-sakit-tidak-bisa-main-bola-mamas-bil-14e8-adegan-1-ai-my2v46jh.wav": "gemini-3.1-flash-tts-preview",
+    "audio/ali-sakit-tidak-bisa-main-bola-mamas-bil-14e8-adegan-2-ai-my2v4hh1.wav": "gemini-3.1-flash-tts-preview",
+    "audio/ali-sakit-tidak-bisa-main-bola-mamas-bil-14e8-adegan-4-ai-my2v4nsz.wav": "gemini-3.1-flash-tts-preview"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/ali-sakit-tidak-bisa-main-bola-mamas-bil-14e8-gabung.wav",
+  "render": {
+    "video": "ali-sakit-tidak-bisa-main-bola-mamas-bil-14e8.mp4",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 7.966666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 4.461458,
+              "end": 5.338604
+            }
+          ],
+          "seconds": 7.36
+        }
+      },
+      {
+        "start": 7.966666666666667,
+        "duration": 37.4,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.120833,
+              "end": 2.074271
+            },
+            {
+              "start": 2.845479,
+              "end": 4.156458
+            },
+            {
+              "start": 5.062875,
+              "end": 6.090438
+            },
+            {
+              "start": 6.986604,
+              "end": 8.713458
+            },
+            {
+              "start": 9.826417,
+              "end": 10.902854
+            },
+            {
+              "start": 12.165917,
+              "end": 14.140417
+            },
+            {
+              "start": 15.162333,
+              "end": 16.184833
+            },
+            {
+              "start": 18.205562,
+              "end": 19.962812
+            },
+            {
+              "start": 20.074813,
+              "end": 22.246979
+            },
+            {
+              "start": 22.994208,
+              "end": 24.026104
+            },
+            {
+              "start": 25.320354,
+              "end": 27.354563
+            },
+            {
+              "start": 27.955917,
+              "end": 28.879312
+            },
+            {
+              "start": 29.57175,
+              "end": 31.437
+            },
+            {
+              "start": 33.206229,
+              "end": 34.461542
+            },
+            {
+              "start": 34.869396,
+              "end": 35.661375
+            },
+            {
+              "start": 36.353792,
+              "end": 36.8
+            }
+          ],
+          "seconds": 36.8
+        }
+      },
+      {
+        "start": 45.36666666666667,
+        "duration": 7.966666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0.012125,
+              "end": 0.477292
+            },
+            {
+              "start": 0.483333,
+              "end": 1.121896
+            },
+            {
+              "start": 5.517854,
+              "end": 7.360479
+            }
+          ],
+          "seconds": 7.36
+        }
+      },
+      {
+        "start": 53.333333333333336,
+        "duration": 19.533333333333335,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0,
+              "end": 0.351833
+            },
+            {
+              "start": 1.547896,
+              "end": 2.071229
+            },
+            {
+              "start": 3.444771,
+              "end": 3.926187
+            },
+            {
+              "start": 6.498042,
+              "end": 7.014333
+            },
+            {
+              "start": 8.196167,
+              "end": 9.538042
+            },
+            {
+              "start": 10.701792,
+              "end": 11.433458
+            },
+            {
+              "start": 12.841583,
+              "end": 13.583771
+            },
+            {
+              "start": 15.106104,
+              "end": 15.572354
+            },
+            {
+              "start": 17.561521,
+              "end": 17.96
+            }
+          ],
+          "seconds": 17.96
+        }
+      }
+    ],
+    "time": "2026-12-25T10:50:51.938Z"
+  },
+  "selectedSchedule": "2026-12-26T11:30:00.000Z",
+  "youtube": {
+    "videoId": "yXj8kA8Iyqw",
+    "url": "https://www.youtube.com/watch?v=yXj8kA8Iyqw",
+    "publishTime": "2026-12-26T11:30:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
   }
 }

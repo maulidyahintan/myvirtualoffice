@@ -10,8 +10,9 @@
       "scene": 5
     }
   ],
-  "status": "building",
+  "status": "approved",
   "created": "2026-12-24T03:27:36.987Z",
-  "updated": "2026-12-24T03:27:51.224Z",
-  "note": "Menunggu giliran Pembuat Aksi…"
+  "updated": "2026-12-25T07:18:11.927Z",
+  "note": "Sudah digabung ke proyek dan siap dipakai Sutradara.",
+  "sample": "aksi-sliding-down-slide.mp4"
 }

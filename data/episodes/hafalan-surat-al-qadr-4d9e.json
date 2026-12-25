@@ -1,0 +1,422 @@
+{
+  "id": "hafalan-surat-al-qadr-4d9e",
+  "created": "2026-12-25T11:22:29.842Z",
+  "modified": "2026-12-25T11:24:47.685Z",
+  "status": "needs_video_approval",
+  "idea": {
+    "title": "Hafalan Surat Al-Qadr",
+    "series": "memorization",
+    "age": "1-10",
+    "moralMessage": "Menghafal Surat Al-Qadr (Kemuliaan)",
+    "type": "memorization",
+    "memorization": {
+      "surah": 97,
+      "surahName": "Al-Qadr",
+      "verseFrom": 1,
+      "verseTo": 5,
+      "repetitions": 1,
+      "basmalah": true
+    },
+    "reason": "Ide hafalan dari pemilik channel",
+    "references": [],
+    "format": "standard"
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-12-25T11:22:29.842Z",
+      "by": "pemilik",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-25T11:22:29.844Z",
+      "by": "pemilik",
+      "message": "Mengambil teks surat"
+    },
+    {
+      "time": "2026-12-25T11:22:30.536Z",
+      "by": "orchestrator",
+      "message": "Mengambil teks Surat Al-Qadr dari equran.id"
+    },
+    {
+      "time": "2026-12-25T11:22:30.825Z",
+      "by": "orchestrator",
+      "message": "Teks surat siap dicek pemilik channel"
+    },
+    {
+      "time": "2026-12-25T11:22:35.866Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-25T11:22:36.557Z",
+      "by": "sutradara",
+      "message": "Memilih latar sesuai arti ayat & menyusun metadata"
+    },
+    {
+      "time": "2026-12-25T11:22:39.242Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-25T11:22:51.280Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-25T11:22:51.830Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: baca surat ayat demi ayat, jeda ±1 detik antar bacaan"
+    },
+    {
+      "time": "2026-12-25T11:23:02.469Z",
+      "by": "pemilik",
+      "message": "Minta ayat yang kosong diisi bacaan Ali Al-Hudhaify"
+    },
+    {
+      "time": "2026-12-25T11:23:03.159Z",
+      "by": "pengisi-suara",
+      "message": "Mengambil bacaan Ali Al-Hudhaify untuk 6 ayat"
+    },
+    {
+      "time": "2026-12-25T11:23:07.916Z",
+      "by": "pengisi-suara",
+      "message": "6 ayat diisi bacaan Ali Al-Hudhaify; efek suara anak dipasang saat render"
+    },
+    {
+      "time": "2026-12-25T11:23:48.428Z",
+      "by": "pemilik",
+      "message": "Bagian 1 rekaman diupload (0.9 MB), total 1 bagian"
+    },
+    {
+      "time": "2026-12-25T11:23:49.186Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-25T11:24:47.685Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    }
+  ],
+  "statusNote": "Video siap ditonton & disetujui",
+  "memorization": {
+    "surahName": "Al-Qadr",
+    "surahMeaning": "Kemuliaan",
+    "verses": [
+      {
+        "number": 0,
+        "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "meaning": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang.",
+        "background": "night-sky",
+        "moods": [
+          "stars"
+        ]
+      },
+      {
+        "number": 1,
+        "arabic": "اِنَّآ اَنْزَلْنٰهُ فِيْ لَيْلَةِ الْقَدْرِ ",
+        "latin": "Innā anzalnāhu fī lailatil-qadr(i).",
+        "meaning": "Sesungguhnya Kami telah menurunkannya (Al-Qur’an) pada Lailatulqadar.",
+        "background": "night-sky",
+        "moods": [
+          "stars",
+          "light"
+        ]
+      },
+      {
+        "number": 2,
+        "arabic": "وَمَآ اَدْرٰىكَ مَا لَيْلَةُ الْقَدْرِۗ",
+        "latin": "Wa mā adrāka mā lailatul-qadr(i).",
+        "meaning": "Tahukah kamu apakah Lailatulqadar itu?",
+        "background": "night-sky",
+        "moods": [
+          "stars"
+        ]
+      },
+      {
+        "number": 3,
+        "arabic": "لَيْلَةُ الْقَدْرِ ەۙ خَيْرٌ مِّنْ اَلْفِ شَهْرٍۗ",
+        "latin": "Lailatul-qadri khairum min alfi syahr(in).",
+        "meaning": "Lailatulqadar itu lebih baik daripada seribu bulan.",
+        "background": "night-sky",
+        "moods": [
+          "stars",
+          "light"
+        ]
+      },
+      {
+        "number": 4,
+        "arabic": "تَنَزَّلُ الْمَلٰۤىِٕكَةُ وَالرُّوْحُ فِيْهَا بِاِذْنِ رَبِّهِمْۚ مِنْ كُلِّ اَمْرٍۛ",
+        "latin": "Tanazzalul-malā'ikatu war rūḥu fīhā bi'iżni rabbihim min kulli amr(in).",
+        "meaning": "Pada malam itu turun para malaikat dan Rūḥ (Jibril) dengan izin Tuhannya untuk mengatur semua urusan.",
+        "background": "night-sky",
+        "moods": [
+          "light"
+        ]
+      },
+      {
+        "number": 5,
+        "arabic": "سَلٰمٌ ۛهِيَ حَتّٰى مَطْلَعِ الْفَجْرِ ࣖ",
+        "latin": "Salāmun hiya ḥattā maṭla‘il-fajr(i). ",
+        "meaning": "Sejahteralah (malam) itu sampai terbit fajar.",
+        "background": "dawn",
+        "moods": [
+          "light",
+          "birds"
+        ]
+      }
+    ],
+    "segmentEffect": "aresample=48000,asetrate=57082,aresample=48000,atempo=0.71476"
+  },
+  "script": {
+    "title": "Hafalan Surat Al-Qadr",
+    "summary": "Surat ke-97 (Kemuliaan), 5 ayat. Tiap ayat dibaca 1x.",
+    "scenes": [
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "visualDirection": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang."
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Innā anzalnāhu fī lailatil-qadr(i).",
+        "visualDirection": "Sesungguhnya Kami telah menurunkannya (Al-Qur’an) pada Lailatulqadar."
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Wa mā adrāka mā lailatul-qadr(i).",
+        "visualDirection": "Tahukah kamu apakah Lailatulqadar itu?"
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Lailatul-qadri khairum min alfi syahr(in).",
+        "visualDirection": "Lailatulqadar itu lebih baik daripada seribu bulan."
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Tanazzalul-malā'ikatu war rūḥu fīhā bi'iżni rabbihim min kulli amr(in).",
+        "visualDirection": "Pada malam itu turun para malaikat dan Rūḥ (Jibril) dengan izin Tuhannya untuk mengatur semua urusan."
+      },
+      {
+        "type": "prayer",
+        "speaker": "narrator",
+        "narration": "Salāmun hiya ḥattā maṭla‘il-fajr(i). ",
+        "visualDirection": "Sejahteralah (malam) itu sampai terbit fajar."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "translation": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang.",
+        "source": "Basmalah"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "اِنَّآ اَنْزَلْنٰهُ فِيْ لَيْلَةِ الْقَدْرِ ",
+        "latin": "Innā anzalnāhu fī lailatil-qadr(i).",
+        "translation": "Sesungguhnya Kami telah menurunkannya (Al-Qur’an) pada Lailatulqadar.",
+        "source": "QS. Al-Qadr: 1"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "وَمَآ اَدْرٰىكَ مَا لَيْلَةُ الْقَدْرِۗ",
+        "latin": "Wa mā adrāka mā lailatul-qadr(i).",
+        "translation": "Tahukah kamu apakah Lailatulqadar itu?",
+        "source": "QS. Al-Qadr: 2"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "لَيْلَةُ الْقَدْرِ ەۙ خَيْرٌ مِّنْ اَلْفِ شَهْرٍۗ",
+        "latin": "Lailatul-qadri khairum min alfi syahr(in).",
+        "translation": "Lailatulqadar itu lebih baik daripada seribu bulan.",
+        "source": "QS. Al-Qadr: 3"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "تَنَزَّلُ الْمَلٰۤىِٕكَةُ وَالرُّوْحُ فِيْهَا بِاِذْنِ رَبِّهِمْۚ مِنْ كُلِّ اَمْرٍۛ",
+        "latin": "Tanazzalul-malā'ikatu war rūḥu fīhā bi'iżni rabbihim min kulli amr(in).",
+        "translation": "Pada malam itu turun para malaikat dan Rūḥ (Jibril) dengan izin Tuhannya untuk mengatur semua urusan.",
+        "source": "QS. Al-Qadr: 4"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "سَلٰمٌ ۛهِيَ حَتّٰى مَطْلَعِ الْفَجْرِ ࣖ",
+        "latin": "Salāmun hiya ḥattā maṭla‘il-fajr(i). ",
+        "translation": "Sejahteralah (malam) itu sampai terbit fajar.",
+        "source": "QS. Al-Qadr: 5"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 10,
+    "notes": [
+      "Teks diambil otomatis dari equran.id (Kemenag RI), tidak ditulis AI."
+    ],
+    "humanCheck": [
+      "Cocokkan teks Arab & harakat dengan mushaf kamu.",
+      "Pastikan rentang ayat sesuai yang ingin dihafalkan."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Bismillāhir-raḥmānir-raḥīm(i).",
+      "background": "night-sky",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+        "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+        "meaning": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Innā anzalnāhu fī lailatil-qadr(i).",
+      "background": "night-sky",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "اِنَّآ اَنْزَلْنٰهُ فِيْ لَيْلَةِ الْقَدْرِ ",
+        "latin": "Innā anzalnāhu fī lailatil-qadr(i).",
+        "meaning": "Sesungguhnya Kami telah menurunkannya (Al-Qur’an) pada Lailatulqadar."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Wa mā adrāka mā lailatul-qadr(i).",
+      "background": "night-sky",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "وَمَآ اَدْرٰىكَ مَا لَيْلَةُ الْقَدْرِۗ",
+        "latin": "Wa mā adrāka mā lailatul-qadr(i).",
+        "meaning": "Tahukah kamu apakah Lailatulqadar itu?"
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Lailatul-qadri khairum min alfi syahr(in).",
+      "background": "night-sky",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "لَيْلَةُ الْقَدْرِ ەۙ خَيْرٌ مِّنْ اَلْفِ شَهْرٍۗ",
+        "latin": "Lailatul-qadri khairum min alfi syahr(in).",
+        "meaning": "Lailatulqadar itu lebih baik daripada seribu bulan."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Tanazzalul-malā'ikatu war rūḥu fīhā bi'iżni rabbihim min kulli amr(in).",
+      "background": "night-sky",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "تَنَزَّلُ الْمَلٰۤىِٕكَةُ وَالرُّوْحُ فِيْهَا بِاِذْنِ رَبِّهِمْۚ مِنْ كُلِّ اَمْرٍۛ",
+        "latin": "Tanazzalul-malā'ikatu war rūḥu fīhā bi'iżni rabbihim min kulli amr(in).",
+        "meaning": "Pada malam itu turun para malaikat dan Rūḥ (Jibril) dengan izin Tuhannya untuk mengatur semua urusan."
+      }
+    },
+    {
+      "type": "prayer",
+      "speaker": "narrator",
+      "narration": "Salāmun hiya ḥattā maṭla‘il-fajr(i). ",
+      "background": "dawn",
+      "characters": [],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "سَلٰمٌ ۛهِيَ حَتّٰى مَطْلَعِ الْفَجْرِ ࣖ",
+        "latin": "Salāmun hiya ḥattā maṭla‘il-fajr(i). ",
+        "meaning": "Sejahteralah (malam) itu sampai terbit fajar."
+      }
+    }
+  ],
+  "metadata": {
+    "title": "Hafalan Surat Al-Qadr untuk Anak | Mengenal Malam Kemuliaan",
+    "description": "Hafalan Surat Al-Qadr untuk anak, ayat demi ayat dengan bacaan pelan dan jelas. Yuk, adik-adik menghafal bersama dan mengenal malam yang sangat mulia!\n\nSurat Al-Qadr (Kemuliaan) terdiri dari 5 ayat. Di video ini, setiap ayat dibacakan pelan lalu diulang, supaya anak mudah mengikuti dan menghafal. Surat ini bercerita tentang malam ketika Allah menurunkan Al-Qur'an. Malam itu lebih baik daripada seribu bulan. Malam itu penuh kedamaian sampai terbit fajar.\n\nPelajaran hari ini:\n• Al-Qur'an diturunkan Allah pada malam yang mulia, yaitu Lailatul Qadar.\n• Lailatul Qadar lebih baik daripada seribu bulan.\n• Malam itu penuh kedamaian sampai terbit fajar.\n\nDalil: QS. Al-Qadr ayat 1–5. Teks Arab dan terjemah dari Kementerian Agama RI (via equran.id).\n\nAyah dan Bunda, yuk dampingi si kecil mengulang hafalan ini, misalnya satu ayat setiap hari, sebelum tidur atau selepas shalat. Puji usahanya, sekecil apa pun. Jangan lupa tonton juga hafalan surat pendek lainnya di channel Tasnie Office.\n\n#HafalanSuratPendek #CeritaIslamiAnak #BelajarAlQuran",
+    "tags": [
+      "hafalan surat al qadr",
+      "surat al qadr untuk anak",
+      "hafalan surat pendek anak",
+      "al qadr 5 ayat",
+      "belajar menghafal al quran anak",
+      "surat al qadr dan artinya",
+      "lailatul qadar untuk anak",
+      "juz amma anak",
+      "murojaah surat pendek",
+      "hafalan quran anak muslim",
+      "cerita islami anak",
+      "tahfidz anak",
+      "belajar al quran untuk balita"
+    ],
+    "thumbnailText": "Al-Qadr"
+  },
+  "audioPerScene": [
+    "audio/hafalan-surat-al-qadr-4d9e-adegan-1-qari-hudhaify-my2wj6or.mp3",
+    "audio/hafalan-surat-al-qadr-4d9e-adegan-2-qari-hudhaify-my2wj7we.mp3",
+    "audio/hafalan-surat-al-qadr-4d9e-adegan-3-qari-hudhaify-my2wj86v.mp3",
+    "audio/hafalan-surat-al-qadr-4d9e-adegan-4-qari-hudhaify-my2wj8iv.mp3",
+    "audio/hafalan-surat-al-qadr-4d9e-adegan-5-qari-hudhaify-my2wj8w0.mp3",
+    "audio/hafalan-surat-al-qadr-4d9e-adegan-6-qari-hudhaify-my2wj956.mp3"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "recordingMode": "sequential",
+  "audioParts": [
+    "audio/hafalan-surat-al-qadr-4d9e-my2wk4ei-1.mp3"
+  ],
+  "audioFile": "audio/hafalan-surat-al-qadr-4d9e-my2wk4ei-1.mp3",
+  "render": {
+    "video": "hafalan-surat-al-qadr-4d9e.mp4",
+    "thumbnail": "hafalan-surat-al-qadr-4d9e.png",
+    "scenes": [
+      {
+        "start": 5,
+        "duration": 8.266666666666667
+      },
+      {
+        "start": 13.266666666666667,
+        "duration": 8.733333333333333
+      },
+      {
+        "start": 22,
+        "duration": 8.266666666666667
+      },
+      {
+        "start": 30.266666666666666,
+        "duration": 9.166666666666666
+      },
+      {
+        "start": 39.43333333333333,
+        "duration": 15.7
+      },
+      {
+        "start": 55.13333333333333,
+        "duration": 7.833333333333333
+      }
+    ],
+    "time": "2026-12-25T11:24:47.684Z"
+  }
+}

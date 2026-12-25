@@ -14,10 +14,9 @@
       "scene": 3
     }
   ],
-  "status": "ready",
+  "status": "approved",
   "created": "2026-12-24T03:27:36.987Z",
-  "updated": "2026-12-24T03:31:27.327Z",
-  "note": "Aksi `climbing-slide-ladder` sudah jadi: Mamas memanjat tangga perosotan tinggi, tangga dan perosotannya ikut tergambar. Ia naik pelan satu anak tangga setiap 3 detik: tangan kiri naik ke pegangan, lalu tangan kanan, lalu kaki depan menapak ke anak tangga berikutnya dan badannya ikut naik. Selama itu kedua tangannya tetap menggenggam pegangan tangga. Sesudah setiap dua anak tangga ia berhenti dan menoleh pelan ke bawah, lalu naik lagi. Setelah tiga anak tangga ia berhenti dan tetap berpegangan. Typecheck ketiga paket dan semua test sudah lolos.",
-  "branch": "action/climbing-slide-ladder",
+  "updated": "2026-12-25T07:15:50.908Z",
+  "note": "Sudah digabung ke proyek dan siap dipakai Sutradara.",
   "sample": "aksi-climbing-slide-ladder.mp4"
 }

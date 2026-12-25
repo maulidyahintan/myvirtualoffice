@@ -1,0 +1,533 @@
+{
+  "id": "kukuruyuk-subuh-subuh-kenapa-mamas-langs-48fe",
+  "created": "2026-12-25T01:16:27.180Z",
+  "modified": "2026-12-25T11:21:58.325Z",
+  "status": "needs_video_approval",
+  "idea": {
+    "title": "Kukuruyuk Subuh-Subuh! Kenapa Mamas Langsung Berdoa?",
+    "series": "doa-harian",
+    "age": "1-3",
+    "moralMessage": "Saat mendengar ayam berkokok, kita minta karunia kepada Allah: \"Allahumma inni as-aluka min fadhlika.\" Ayam pun membangunkan kita untuk ingat Allah.",
+    "format": "short",
+    "reason": "Topik ini sedang viral di kalangan dewasa ('POV mendengar ayam berkokok' ±12.290 dan ±9.841 views/hari). Versi anak masih sedikit (Dunia Kecil Nara ±1.380/hari). Bentuknya mengikuti pola pemenang channel: dibuka dengan suara/kejadian, seperti 'Tik tik tik! Hujan deras' yang hanya kehilangan 6% di adegan 1, dan rasa penasaran anak. Ayam cukup berupa suara (tidak digambar). Latar dawn/yard. Arti doa cukup 1 kalimat, karena adegan arti yang panjang ditinggal 80–97%. Jangan mengklaim 'harus malam hari'.",
+    "references": [
+      "HR. Bukhari no. 3303 dan Muslim no. 2729 (Abu Hurairah): jika mendengar kokok ayam jantan, mintalah karunia Allah",
+      "https://www.youtube.com/watch?v=cXbEBtQnJ-M (POV ayam berkokok, ±12.290 views/hari)",
+      "https://www.youtube.com/watch?v=OnQAx1yrYA4 (Doa Ketika Mendengar Ayam Berkokok, versi anak, ±1.380 views/hari)"
+    ],
+    "hook": "Kukuruyuk! Ayam berkokok, Mamas harus minta apa?"
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-12-25T01:16:27.180Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-25T10:47:39.848Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-25T10:47:43.120Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-25T10:48:10.849Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-25T10:48:11.410Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-25T10:48:42.521Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-25T10:48:43.108Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-25T10:50:59.126Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-25T10:51:01.729Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-25T10:51:11.622Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-25T10:51:21.918Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-25T10:51:22.501Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-25T10:52:41.821Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-25T10:52:45.220Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 3 adegan dengan suara AI gratis (adegan 3 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-25T10:52:51.684Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/3)"
+    },
+    {
+      "time": "2026-12-25T10:53:26.957Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/3)"
+    },
+    {
+      "time": "2026-12-25T10:53:45.538Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (3/3)"
+    },
+    {
+      "time": "2026-12-25T10:53:45.539Z",
+      "by": "pengisi-suara",
+      "message": "3 adegan diisi suara AI · rekam sendiri adegan 3"
+    },
+    {
+      "time": "2026-12-25T10:54:35.060Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 3 diupload"
+    },
+    {
+      "time": "2026-12-25T10:55:37.368Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 3 diupload"
+    },
+    {
+      "time": "2026-12-25T10:55:47.014Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-25T10:55:48.053Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-25T11:01:31.374Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-25T11:19:03.791Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-27 18:30"
+    },
+    {
+      "time": "2026-12-25T11:19:04.480Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-25T11:19:21.246Z",
+      "by": "upload",
+      "message": "The user has exceeded the number of videos they may upload."
+    },
+    {
+      "time": "2026-12-25T11:21:58.325Z",
+      "by": "pemilik",
+      "message": "Dipulihkan"
+    }
+  ],
+  "statusNote": "Dipulihkan",
+  "script": {
+    "title": "Kukuruyuk Subuh-Subuh! Kenapa Mamas Langsung Berdoa?",
+    "summary": "Subuh-subuh terdengar \"Kukuruyuk!\" dan Mochi kaget sampai melompat. Ibu memberi tahu pesan Rasulullah: kalau mendengar ayam berkokok, mintalah karunia kepada Allah. Mamas lalu berdoa \"Allahumma inni as-aluka min fadhlika\", dan sejak itu setiap mendengar ayam berkokok, Mamas langsung berdoa.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Kukuruyuk! Ayam berkokok, Mamas harus minta apa?",
+        "visualDirection": "Latar dawn: langit fajar jingga di jendela kamar, Mamas baru bangun mengucek mata, suara kokok ayam terdengar dari luar (ayam tidak digambar)."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Hihi, Mochi sampai kaget! Mas, kata Rasulullah, kalau dengar ayam berkokok, mintalah karunia kepada Allah. Yuk, adik-adik ikut Mamas!",
+        "visualDirection": "Latar yard saat fajar: Mochi melompat kaget dengan bulu mengembang lalu bersembunyi di balik kaki Mamas, Ibu tersenyum lembut di samping Mamas."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Allahumma inni as-aluka min fadhlika.",
+        "visualDirection": "Latar dawn: Mamas menengadahkan kedua tangan berdoa di halaman, cahaya fajar hangat, Mochi duduk tenang di sebelahnya."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Artinya, ya Allah, aku minta kebaikan dari-Mu. Ayam membangunkan kita untuk ingat Allah. Kukuruyuk lagi? Mamas langsung berdoa!",
+        "visualDirection": "Latar yard pagi cerah: Mamas tersenyum lebar mengangkat jempol, Mochi menggosokkan kepala ke kaki Mamas, suara kokok ayam terdengar lagi."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "hadits",
+        "arabicText": "إِذَا سَمِعْتُمْ صِيَاحَ الدِّيَكَةِ فَاسْأَلُوا اللَّهَ مِنْ فَضْلِهِ فَإِنَّهَا رَأَتْ مَلَكًا",
+        "latin": "",
+        "translation": "Jika kalian mendengar kokok ayam jantan, mintalah karunia kepada Allah, karena ayam itu melihat malaikat.",
+        "source": "HR. Bukhari no. 3303 dan Muslim no. 2729, dari Abu Hurairah"
+      },
+      {
+        "type": "doa",
+        "arabicText": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ",
+        "latin": "Allahumma inni as-aluka min fadhlika",
+        "translation": "Ya Allah, aku memohon kepada-Mu sebagian dari karunia-Mu.",
+        "source": "Perintah memohon karunia Allah saat mendengar ayam berkokok: HR. Bukhari no. 3303 dan Muslim no. 2729. Lafaz doa ini diajarkan Nabi ﷺ dalam HR. Muslim no. 713 (doa keluar masjid) dan dipakai untuk melaksanakan perintah tersebut."
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Lolos. Total 49 kata, satu konsep, tanpa salam pembuka. Hook scene 1 hanya 7 kata, berupa pertanyaan, dan langsung dijawab di scene 2 (jawabannya tidak ditahan sampai akhir).",
+      "Pemisahan bacaan Arab sudah benar. Scene 3 hanya berisi latin doa dan memakai speaker mamas. Lafaz hadits tidak dibacakan, hanya disampaikan artinya. Malaikat tidak disebut di narasi dan tidak digambar.",
+      "Disarankan, scene 4: 'Ayam membangunkan kita untuk ingat Allah' adalah klaim tanpa sumber. Pilih salah satu: (a) tambahkan dalilnya ke evidences, yaitu HR. Abu Dawud no. 5101, dishahihkan Al-Albani: 'Janganlah kalian mencela ayam jantan, karena ia membangunkan untuk shalat'. Kalimatnya lalu disesuaikan menjadi 'Ayam membangunkan kita untuk shalat.' (b) Atau ganti dengan kalimat tanpa klaim: 'Dengar ayam berkokok, Mamas ingat Allah.'",
+      "Disarankan, scene 4: samakan kata dengan scene 2. Scene 2 memakai 'karunia', scene 4 memakai 'kebaikan'. Untuk usia 1–3, pakai satu kata saja di kedua scene. Contoh: 'Artinya, ya Allah, aku minta karunia-Mu.' Atau ubah scene 2 menjadi 'mintalah kebaikan kepada Allah'.",
+      "Visual scene 1: latar dawn (langit fajar, luar ruangan) bertentangan dengan 'jendela kamar'. Pilih satu. Paling sederhana: pakai yard/dawn dari awal, Mamas di halaman saat fajar. Tambahkan juga Mochi yang tersentak kaget di scene 1. Dengan begitu 'Mochi sampai kaget!' di scene 2 nyambung dengan gambarnya.",
+      "Visual scene 3 ('latar dawn ... di halaman') dan scene 2/4 (yard) sebaiknya memakai satu latar yang konsisten, agar anak 1–3 tahun tidak bingung dengan perpindahan tempat.",
+      "Catatan kecil: kalau mau, tambahkan 'shallallahu 'alaihi wasallam' setelah 'Rasulullah' di visual/teks layar saja, karena kata-katanya hampir mencapai batas."
+    ],
+    "humanCheck": [
+      "Dalil 1 (hadits): HR. Bukhari no. 3303 dan Muslim no. 2729, dari Abu Hurairah. Teks: إِذَا سَمِعْتُمْ صِيَاحَ الدِّيَكَةِ فَاسْأَلُوا اللَّهَ مِنْ فَضْلِهِ فَإِنَّهَا رَأَتْ مَلَكًا. Arti: 'Jika kalian mendengar kokok ayam jantan, mintalah karunia kepada Allah, karena ayam itu melihat malaikat.' Mohon cocokkan nomor dan teksnya.",
+      "Dalil 2 (doa): اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ (Allahumma inni as-aluka min fadhlika), HR. Muslim no. 713, doa keluar masjid. Lafaz ini dipakai untuk melaksanakan perintah di hadits ayam berkokok. Lafaz khusus untuk ayam berkokok tidak ada dari Nabi ﷺ. Pastikan Anda nyaman dengan pemakaian ini. Sumbernya sudah menjelaskan hal itu dengan jujur, dan narasi tidak mengklaim Nabi mengajarkan lafaz ini khusus untuk ayam.",
+      "Kalimat scene 4 'Ayam membangunkan kita untuk ingat Allah': kalau dipertahankan dengan sumber HR. Abu Dawud no. 5101 ('ia membangunkan untuk shalat'), verifikasi nomor dan penilaian shahih dari Al-Albani. Kalau tidak, ubah kalimatnya.",
+      "Terjemah 'karunia'/'kebaikan' untuk kata fadhl: pastikan pilihan kata akhir dapat diterima."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Kukuruyuk! Ayam berkokok, Mamas harus minta apa?",
+      "background": "dawn",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "surprised",
+      "screenText": "Kukuruyuk!",
+      "voiceTone": "ceria dan penasaran",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "startled",
+          "at": "Kukuruyuk"
+        },
+        {
+          "character": "mochi",
+          "action": "startled",
+          "at": "Kukuruyuk"
+        },
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Mamas harus minta apa"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Mamas harus minta apa"
+        },
+        {
+          "character": "mochi",
+          "expression": "surprised"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Hihi, Mochi sampai kaget! Mas, kata Rasulullah, kalau dengar ayam berkokok, mintalah karunia kepada Allah. Yuk, adik-adik ikut Mamas!",
+      "background": "yard",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Minta karunia Allah",
+      "voiceTone": "lembut dan hangat",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "startled"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Mas, kata Rasulullah"
+        },
+        {
+          "character": "mother",
+          "action": "holding-shoulders",
+          "at": "Mas, kata Rasulullah"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mochi",
+          "expression": "surprised"
+        },
+        {
+          "character": "mochi",
+          "expression": "calm",
+          "at": "Mas, kata Rasulullah"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Mas, kata Rasulullah"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Yuk, adik-adik"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Allahumma inni as-aluka min fadhlika.",
+      "background": "dawn",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ",
+        "latin": "Allahumma inni as-aluka min fadhlika",
+        "meaning": "Ya Allah, aku memohon kepada-Mu sebagian dari karunia-Mu. (Perintahnya: HR. Bukhari no. 3303 dan Muslim no. 2729; lafaz: HR. Muslim no. 713)"
+      },
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Artinya, ya Allah, aku minta kebaikan dari-Mu. Ayam membangunkan kita untuk ingat Allah. Kukuruyuk lagi? Mamas langsung berdoa!",
+      "background": "yard",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Langsung berdoa!",
+      "voiceTone": "ceria dan bangga",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "circling"
+        },
+        {
+          "character": "mochi",
+          "action": "startled",
+          "at": "Kukuruyuk lagi"
+        },
+        {
+          "character": "mamas",
+          "action": "thumbs-up-proud",
+          "at": "Mamas langsung berdoa"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Kukuruyuk lagi"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Mamas langsung berdoa"
+        },
+        {
+          "character": "mochi",
+          "expression": "calm"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Kukuruyuk! Doa Saat Ayam Berkokok untuk Anak",
+    "description": "Saat mendengar ayam berkokok, Rasulullah ﷺ mengajarkan kita meminta karunia kepada Allah. Yuk, ikut Mamas berdoa \"Allahumma inni as-aluka min fadhlika\" (perintahnya: HR. Bukhari no. 3303 & Muslim no. 2729; lafaz doanya: HR. Muslim no. 713).\n#Shorts #DoaHarian #CeritaIslamiAnak",
+    "tags": [
+      "doa saat ayam berkokok",
+      "doa mendengar ayam berkokok untuk anak",
+      "allahumma inni as-aluka min fadhlika",
+      "doa harian anak",
+      "cerita islami anak",
+      "doa anak muslim",
+      "belajar doa anak balita",
+      "shorts islami anak",
+      "Mamas dan Mochi"
+    ],
+    "thumbnailText": "Kukuruyuk! Berdoa Yuk"
+  },
+  "audioPerScene": [
+    "audio/kukuruyuk-subuh-subuh-kenapa-mamas-langs-48fe-adegan-1-ai-my2vgbq8.wav",
+    "audio/kukuruyuk-subuh-subuh-kenapa-mamas-langs-48fe-adegan-2-ai-my2vh2y3.wav",
+    "audio/kukuruyuk-subuh-subuh-kenapa-mamas-langs-48fe-adegan-3-my2vjv9o.webm",
+    "audio/kukuruyuk-subuh-subuh-kenapa-mamas-langs-48fe-adegan-4-ai-my2vhha9.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    2.135,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    false,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/kukuruyuk-subuh-subuh-kenapa-mamas-langs-48fe-adegan-1-ai-my2vgbq8.wav": "gemini-2.5-flash-preview-tts",
+    "audio/kukuruyuk-subuh-subuh-kenapa-mamas-langs-48fe-adegan-2-ai-my2vh2y3.wav": "gemini-2.5-flash-preview-tts",
+    "audio/kukuruyuk-subuh-subuh-kenapa-mamas-langs-48fe-adegan-4-ai-my2vhha9.wav": "gemini-2.5-flash-preview-tts"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/kukuruyuk-subuh-subuh-kenapa-mamas-langs-48fe-gabung.wav",
+  "render": {
+    "video": "kukuruyuk-subuh-subuh-kenapa-mamas-langs-48fe.mp4",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 7.9,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.657854,
+              "end": 2.116062
+            },
+            {
+              "start": 4.027396,
+              "end": 4.458854
+            }
+          ],
+          "seconds": 7.29
+        }
+      },
+      {
+        "start": 7.9,
+        "duration": 16.733333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.293042,
+              "end": 1.854937
+            },
+            {
+              "start": 3.96225,
+              "end": 4.912063
+            },
+            {
+              "start": 5.546208,
+              "end": 5.995563
+            },
+            {
+              "start": 9.674563,
+              "end": 10.199125
+            },
+            {
+              "start": 12.8785,
+              "end": 13.668792
+            },
+            {
+              "start": 14.001021,
+              "end": 14.45825
+            }
+          ],
+          "seconds": 16.13
+        }
+      },
+      {
+        "start": 24.633333333333333,
+        "duration": 7.366666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0,
+              "end": 1.087729
+            },
+            {
+              "start": 1.088562,
+              "end": 1.473833
+            },
+            {
+              "start": 6.396458,
+              "end": 6.790458
+            }
+          ],
+          "seconds": 6.79
+        }
+      },
+      {
+        "start": 32,
+        "duration": 16.866666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.238771,
+              "end": 1.780854
+            },
+            {
+              "start": 2.623687,
+              "end": 3.130104
+            },
+            {
+              "start": 5.775771,
+              "end": 6.375125
+            },
+            {
+              "start": 10.537562,
+              "end": 11.142792
+            },
+            {
+              "start": 12.552271,
+              "end": 13.084354
+            }
+          ],
+          "seconds": 15.24
+        }
+      }
+    ],
+    "time": "2026-12-25T11:01:31.366Z"
+  },
+  "selectedSchedule": "2026-12-27T11:30:00.000Z"
+}

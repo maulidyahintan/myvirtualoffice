@@ -1,8 +1,8 @@
 {
   "id": "kamar-mandi-gelap-mamas-takut-masuk-baca-9e64",
   "created": "2026-12-20T08:14:23.505Z",
-  "modified": "2026-12-20T08:14:23.505Z",
-  "status": "idea",
+  "modified": "2026-12-25T11:21:42.651Z",
+  "status": "needs_video_approval",
   "idea": {
     "title": "Kamar Mandi Gelap, Mamas Takut Masuk! Baca Doa Ini Dulu",
     "series": "doa-harian",
@@ -16,12 +16,487 @@
     ],
     "hook": "Kamar mandi gelap! Mamas takut masuk sendirian…"
   },
-  "revisionCount": 0,
+  "revisionCount": 1,
   "log": [
     {
       "time": "2026-12-20T08:14:23.505Z",
       "by": "riset",
       "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-25T10:48:05.623Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-25T10:48:09.885Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-25T10:48:31.368Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-25T10:48:32.203Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-25T10:49:08.014Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-25T10:49:08.501Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-25T10:50:50.434Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-25T10:50:51.553Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-25T10:50:58.030Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-25T10:51:09.061Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-25T10:51:09.641Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-25T10:56:21.575Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-25T10:56:24.794Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 3 adegan dengan suara AI gratis (adegan 3 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-25T10:56:33.845Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/3)"
+    },
+    {
+      "time": "2026-12-25T10:56:43.898Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/3)"
+    },
+    {
+      "time": "2026-12-25T10:57:00.661Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (3/3)"
+    },
+    {
+      "time": "2026-12-25T10:57:00.662Z",
+      "by": "pengisi-suara",
+      "message": "3 adegan diisi suara AI · rekam sendiri adegan 3"
+    },
+    {
+      "time": "2026-12-25T10:57:58.271Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 3 diupload"
+    },
+    {
+      "time": "2026-12-25T10:58:02.692Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-25T10:58:10.711Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-25T11:04:05.228Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-25T11:21:22.953Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-27 18:30"
+    },
+    {
+      "time": "2026-12-25T11:21:23.640Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-25T11:21:37.311Z",
+      "by": "upload",
+      "message": "The user has exceeded the number of videos they may upload."
+    },
+    {
+      "time": "2026-12-25T11:21:42.651Z",
+      "by": "pemilik",
+      "message": "Dipulihkan"
     }
-  ]
+  ],
+  "statusNote": "Dipulihkan",
+  "script": {
+    "title": "Kamar Mandi Gelap, Mamas Takut Masuk! Baca Doa Ini Dulu",
+    "summary": "Malam hari Mamas takut masuk kamar mandi yang gelap. Ibu menyalakan lampu, lalu Mochi kaget melihat bayangannya sendiri. Ibu mengajak Mamas (dan adik-adik penonton) membaca doa masuk kamar mandi. Mamas jadi tenang karena Allah menjaganya. Penutupnya menyambung ke hook: kamar mandi gelap? Mamas sudah berani.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Kamar mandi gelap! Mamas takut masuk sendirian…",
+        "visualDirection": "Kamar malam (bedroom-night), Mamas memeluk guling dan berdiri ragu di depan pintu kamar mandi yang gelap, suasana remang tapi tenang."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Ibu nyalakan lampunya, ya. Eh, Mochi kaget lihat bayangannya sendiri! Ekornya mengembang. Yuk, ikut Mamas baca doa!",
+        "visualDirection": "Kamar malam (bedroom-night), Ibu menyalakan lampu, Mochi melompat kaget melihat bayangannya di dinding dengan ekor mengembang, Mamas tertawa kecil."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Allāhumma innī a'ūdzu bika minal khubutsi wal khabā'its.",
+        "visualDirection": "Kamar malam (bedroom-night), Mamas menengadahkan tangan di depan pintu kamar mandi yang kini terang, Ibu di sampingnya, Mochi duduk tenang."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya: Ya Allah, aku berlindung kepada-Mu. Dari setan laki-laki dan perempuan. Allah menjaga Mamas. Kamar mandi gelap? Mamas sudah berani!",
+        "visualDirection": "Kamar malam (bedroom-night), Mamas melangkah masuk kamar mandi dengan tenang sambil melambai, Ibu tersenyum dan Mochi mengikuti di belakang."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "doa",
+        "arabicText": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ",
+        "latin": "Allāhumma innī a'ūdzu bika minal khubutsi wal khabā'its",
+        "translation": "Ya Allah, aku berlindung kepada-Mu dari setan laki-laki dan setan perempuan.",
+        "source": "HR. Bukhari no. 142 dan Muslim no. 375"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8,
+    "notes": [
+      "Scene 3 (visual, penting): ganti 'Mamas menengadahkan tangan'. Doa masuk kamar mandi tidak dibaca sambil mengangkat tangan, jadi anak bisa meniru cara yang keliru. Usulan: 'Mamas berdiri tenang di depan pintu kamar mandi yang terang, tangan di samping badan, membaca doa sebelum masuk.'",
+      "Scene 4: sekarang keberanian Mamas seolah datang dari lampu, bukan dari doa. Usulan: 'Artinya: Ya Allah, aku berlindung kepada-Mu. Dari setan laki-laki dan perempuan. Mamas sudah baca doa. Allah menjaga Mamas. Kamar mandi gelap? Mamas sudah berani!' (total tetap ≤ 65 kata).",
+      "Latar bedroom-night tidak punya kamar mandi. Pastikan pintu kamar mandi terlihat jelas, dan di scene 4 cukup tampilkan Mamas di depan pintu yang terbuka dan terang, tanpa memperlihatkan bagian dalam kamar mandi.",
+      "Opsional: kata 'setan' bisa menambah rasa takut anak 1–3 tahun. Saat ini sudah diimbangi 'Allah menjaga Mamas'; jaga nada suara Ibu tetap lembut dan menenangkan.",
+      "Sudah baik: hook 6 kata tanpa salam dan terjawab di akhir; sekitar 51 kata dengan satu konsep; scene doa hanya berisi latin dan dibacakan mamas; ada ajakan ke penonton dan momen lucu Mochi; perasaan Mamas berubah dari takut menjadi berani."
+    ],
+    "humanCheck": [
+      "Dalil doa: sumber 'HR. Bukhari no. 142 dan Muslim no. 375'. Teks Arab: اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ. Latin: 'Allāhumma innī a'ūdzu bika minal khubutsi wal khabā'its'. Cocokkan nomor hadits dan teksnya dengan kitab atau situs hadits tepercaya.",
+      "Terjemahan 'dari setan laki-laki dan setan perempuan' adalah tafsiran yang umum (ada juga riwayat bacaan 'khubtsi' dengan makna keburukan dan pelakunya). Pastikan sesuai pegangan channel.",
+      "Pastikan arahan visual scene 3 tidak menampilkan gerakan mengangkat tangan saat membaca doa masuk kamar mandi.",
+      "Pastikan gambar pintu kamar mandi di latar bedroom-night jelas terbaca dan bagian dalam kamar mandi tidak ditampilkan."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Kamar mandi gelap! Mamas takut masuk sendirian…",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "sad",
+      "screenText": "Kamar mandi gelap!",
+      "voiceTone": "sedikit tegang dan penasaran",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        }
+      ],
+      "blackout": {},
+      "moods": [
+        {
+          "character": "mochi",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Ibu nyalakan lampunya, ya. Eh, Mochi kaget lihat bayangannya sendiri! Ekornya mengembang. Yuk, ikut Mamas baca doa!",
+      "background": "bedroom-night",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Mochi kaget!",
+      "voiceTone": "lembut lalu geli dan ceria",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "startled",
+          "at": "Mochi kaget"
+        },
+        {
+          "character": "mochi",
+          "action": "hiding-behind-pillow",
+          "at": "Ekornya mengembang"
+        },
+        {
+          "character": "mother",
+          "action": "holding-shoulders",
+          "at": "Yuk"
+        }
+      ],
+      "lightningAt": [],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Eh"
+        },
+        {
+          "character": "mochi",
+          "expression": "surprised",
+          "at": "Mochi kaget"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Allāhumma innī a'ūdzu bika minal khubutsi wal khabā'its.",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "Doa masuk kamar mandi",
+      "prayer": {
+        "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ",
+        "latin": "Allāhumma innī a'ūdzu bika minal khubutsi wal khabā'its",
+        "meaning": "Ya Allah, aku berlindung kepada-Mu dari setan laki-laki dan setan perempuan. (HR. Bukhari no. 142 dan Muslim no. 375)"
+      },
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya: Ya Allah, aku berlindung kepada-Mu. Dari setan laki-laki dan perempuan. Allah menjaga Mamas. Kamar mandi gelap? Mamas sudah berani!",
+      "background": "bedroom-night",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Mamas berani!",
+      "voiceTone": "hangat dan bangga",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "circling",
+          "at": "Allah menjaga Mamas"
+        },
+        {
+          "character": "mamas",
+          "action": "thumbs-up-proud",
+          "at": "Mamas sudah berani"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Allah menjaga Mamas"
+        },
+        {
+          "character": "mother",
+          "expression": "happy",
+          "at": "Mamas sudah berani"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Kamar Mandi Gelap? Doa Masuk Kamar Mandi untuk Anak",
+    "description": "Mamas takut masuk kamar mandi yang gelap. Yuk, belajar doa masuk kamar mandi bersama Mamas dan Ibu, supaya hati tenang karena Allah menjaga kita (HR. Bukhari no. 142 dan Muslim no. 375).\n#Shorts #DoaHarian #CeritaIslamiAnak",
+    "tags": [
+      "doa masuk kamar mandi",
+      "doa masuk kamar mandi untuk anak",
+      "doa harian anak",
+      "doa anak muslim",
+      "cerita islami anak",
+      "adab ke kamar mandi untuk anak",
+      "anak takut gelap",
+      "belajar doa balita",
+      "shorts islami anak"
+    ],
+    "thumbnailText": "Doa Masuk Kamar Mandi"
+  },
+  "audioPerScene": [
+    "audio/kamar-mandi-gelap-mamas-takut-masuk-baca-9e64-adegan-1-ai-my2vl35f.wav",
+    "audio/kamar-mandi-gelap-mamas-takut-masuk-baca-9e64-adegan-2-ai-my2vlawm.wav",
+    "audio/kamar-mandi-gelap-mamas-takut-masuk-baca-9e64-adegan-3-my2vmrd2.mp3",
+    "audio/kamar-mandi-gelap-mamas-takut-masuk-baca-9e64-adegan-4-ai-my2vlnu7.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    false,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/kamar-mandi-gelap-mamas-takut-masuk-baca-9e64-adegan-1-ai-my2vl35f.wav": "gemini-2.5-flash-preview-tts",
+    "audio/kamar-mandi-gelap-mamas-takut-masuk-baca-9e64-adegan-2-ai-my2vlawm.wav": "gemini-2.5-flash-preview-tts",
+    "audio/kamar-mandi-gelap-mamas-takut-masuk-baca-9e64-adegan-4-ai-my2vlnu7.wav": "gemini-2.5-flash-preview-tts"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/kamar-mandi-gelap-mamas-takut-masuk-baca-9e64-gabung.wav",
+  "render": {
+    "video": "kamar-mandi-gelap-mamas-takut-masuk-baca-9e64.mp4",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 8.766666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.81975,
+              "end": 2.252813
+            },
+            {
+              "start": 3.316312,
+              "end": 4.259458
+            },
+            {
+              "start": 5.326104,
+              "end": 5.857563
+            }
+          ],
+          "seconds": 8.17
+        }
+      },
+      {
+        "start": 8.766666666666667,
+        "duration": 14.366666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.357417,
+              "end": 4.241167
+            },
+            {
+              "start": 4.661167,
+              "end": 5.182583
+            },
+            {
+              "start": 8.057896,
+              "end": 8.721146
+            },
+            {
+              "start": 10.784562,
+              "end": 11.281437
+            },
+            {
+              "start": 11.609604,
+              "end": 12.03675
+            }
+          ],
+          "seconds": 13.77
+        }
+      },
+      {
+        "start": 23.133333333333333,
+        "duration": 8.833333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.233062,
+              "end": 2.008188
+            },
+            {
+              "start": 7.616417,
+              "end": 8.212562
+            }
+          ],
+          "seconds": 8.21
+        }
+      },
+      {
+        "start": 31.966666666666665,
+        "duration": 17.633333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.424375,
+              "end": 1.899292
+            },
+            {
+              "start": 3.801792,
+              "end": 4.733729
+            },
+            {
+              "start": 7.872104,
+              "end": 8.484292
+            },
+            {
+              "start": 8.484417,
+              "end": 9.318104
+            },
+            {
+              "start": 11.318646,
+              "end": 12.285625
+            },
+            {
+              "start": 13.606208,
+              "end": 14.076313
+            },
+            {
+              "start": 15.6675,
+              "end": 16.050958
+            }
+          ],
+          "seconds": 16.05
+        }
+      }
+    ],
+    "time": "2026-12-25T11:04:05.227Z"
+  },
+  "selectedSchedule": "2026-12-27T11:30:00.000Z"
 }

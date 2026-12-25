@@ -10,8 +10,9 @@
       "scene": 4
     }
   ],
-  "status": "building",
+  "status": "approved",
   "created": "2026-12-24T03:27:36.987Z",
-  "updated": "2026-12-24T03:31:27.328Z",
-  "note": "Pembuat aksi sedang menulis gerakannya…"
+  "updated": "2026-12-25T07:16:55.717Z",
+  "note": "Sudah digabung ke proyek dan siap dipakai Sutradara.",
+  "sample": "aksi-sitting-on-slide-top.mp4"
 }

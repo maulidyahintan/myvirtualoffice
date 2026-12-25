@@ -1,0 +1,565 @@
+{
+  "id": "mamas-mimpi-indah-boleh-diceritakan-ke-i-317d",
+  "created": "2026-12-25T01:16:27.181Z",
+  "modified": "2026-12-25T11:21:51.800Z",
+  "status": "needs_video_approval",
+  "idea": {
+    "title": "Mamas Mimpi Indah! Boleh Diceritakan ke Ibu?",
+    "series": "kenapa-ya",
+    "age": "4-6",
+    "moralMessage": "Mimpi indah adalah nikmat dari Allah. Kita ucapkan \"Alhamdulillah\", lalu boleh menceritakannya kepada orang yang kita sayangi.",
+    "format": "short",
+    "reason": "Pasangan dari 'Mimpi Buruk Tengah Malam' yang sudah tayang. Hook kontras memancing rasa penasaran tanpa clickbait, dan videonya langsung menjawab dengan hadits Bukhari. Emosi senang dan antusias cocok untuk Shorts satu konsep. Dibuka di tengah aksi (Mamas bangun dan berlari ke Ibu), pola yang menahan penonton (monster di dinding 588%). Latar bedroom-night lalu kitchen pagi hari.",
+    "references": [
+      "HR. Bukhari no. 6985 (Abu Sa'id al-Khudri): jika melihat mimpi yang disukai, itu dari Allah; pujilah Allah dan ceritakanlah",
+      "Episode kita: 'Mimpi Buruk Tengah Malam! Kenapa Ya Mamas Tidak Perlu Menceritakannya?'",
+      "https://www.youtube.com/watch?v=eTrw9c43wpg (Adik Takut Tidur Sendirian, Shorts anak muslim ±5.367 views/hari)"
+    ],
+    "hook": "Mimpi buruk dirahasiakan. Kalau mimpi indah, boleh diceritakan?"
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-12-25T01:16:27.181Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-25T10:47:35.860Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-25T10:47:41.128Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-25T10:48:06.866Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-25T10:48:07.535Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-25T10:48:45.868Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-25T10:48:46.450Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-25T10:51:06.242Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-25T10:51:08.703Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-25T10:51:17.177Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-25T10:51:26.576Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-25T10:51:27.290Z",
+      "by": "sutradara",
+      "message": "Adegan 4 butuh aksi baru \"rowing-arms\" (Mamas berdiri sambil mengayun kedua tangan ke depan dan ke belakang seperti mendayung perahu, badan sedikit bergoyang riang.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-25T10:51:27.292Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-25T10:52:13.703Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-25T10:52:17.349Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 3 adegan dengan suara AI gratis (adegan 3 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-25T10:52:26.672Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/3)"
+    },
+    {
+      "time": "2026-12-25T10:52:36.669Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/3)"
+    },
+    {
+      "time": "2026-12-25T10:52:47.688Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (3/3)"
+    },
+    {
+      "time": "2026-12-25T10:52:47.690Z",
+      "by": "pengisi-suara",
+      "message": "3 adegan diisi suara AI · rekam sendiri adegan 3"
+    },
+    {
+      "time": "2026-12-25T10:56:06.886Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 3 diupload"
+    },
+    {
+      "time": "2026-12-25T10:56:14.065Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-25T10:56:17.662Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-25T11:03:32.572Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-25T11:20:16.108Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-27 12:00"
+    },
+    {
+      "time": "2026-12-25T11:20:16.801Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-25T11:20:28.040Z",
+      "by": "upload",
+      "message": "The user has exceeded the number of videos they may upload."
+    },
+    {
+      "time": "2026-12-25T11:21:51.800Z",
+      "by": "pemilik",
+      "message": "Dipulihkan"
+    }
+  ],
+  "statusNote": "Dipulihkan",
+  "script": {
+    "title": "Mamas Mimpi Indah! Boleh Diceritakan ke Ibu?",
+    "summary": "Mamas bangun pagi dengan gembira dan berlari ke dapur. Mamas tahu mimpi buruk tidak perlu diceritakan, lalu bertanya: kalau mimpi indah, boleh diceritakan? Ibu menjawab dengan hadits Bukhari: mimpi yang disukai datang dari Allah, jadi pujilah Allah lalu boleh diceritakan. Mamas mengucapkan Alhamdulillah, lalu bercerita tentang mimpinya naik perahu bersama Mochi. Di dapur, Mochi ikut melompat lucu ke pelukan Ibu.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Mimpi buruk dirahasiakan. Kalau mimpi indah, boleh diceritakan?",
+        "visualDirection": "Kamar pagi (bedroom-night dengan cahaya pagi dari jendela): Mamas melompat turun dari kasur dengan gembira dan berlari keluar kamar, Mochi kaget terbangun di ujung kasur."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Boleh, Mas! Rasulullah bersabda, artinya: mimpi indah itu dari Allah. Pujilah Allah, lalu ceritakanlah. Hadits riwayat Bukhari. Yuk, adik-adik, ucapkan bersama Mamas!",
+        "visualDirection": "Dapur pagi yang hangat: Ibu tersenyum sambil berjongkok menyambut Mamas, di meja ada roti dan segelas susu."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Alhamdulillah.",
+        "visualDirection": "Dapur: Mamas menengadahkan kedua tangan dengan wajah bahagia (tanpa wajah), teks Alhamdulillah muncul lembut di layar."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ibu, aku mimpi naik perahu bersama Mochi! Mochi takut basah, lalu lompat ke pelukanku! Jadi, mimpi indah? Puji Allah dulu, lalu ceritakan!",
+        "visualDirection": "Dapur: Mamas bercerita sambil merentangkan tangan seperti mendayung, Mochi tiba-tiba melompat ke pelukan Ibu dengan bulu mengembang lucu, Ibu tertawa kecil."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "hadits",
+        "arabicText": "إِذَا رَأَى أَحَدُكُمْ رُؤْيَا يُحِبُّهَا فَإِنَّمَا هِيَ مِنَ اللَّهِ فَلْيَحْمَدِ اللَّهَ عَلَيْهَا وَلْيُحَدِّثْ بِهَا",
+        "latin": "",
+        "translation": "Jika salah seorang dari kalian melihat mimpi yang ia sukai, maka itu dari Allah. Hendaklah ia memuji Allah atasnya dan menceritakannya.",
+        "source": "HR. Bukhari no. 6985, dari Abu Sa'id al-Khudri"
+      },
+      {
+        "type": "doa",
+        "arabicText": "الْحَمْدُ لِلَّهِ",
+        "latin": "Alhamdulillah",
+        "translation": "Segala puji bagi Allah.",
+        "source": "Pelaksanaan perintah memuji Allah atas mimpi yang baik, HR. Bukhari no. 6985"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8,
+    "notes": [
+      "Scene 2: tambahkan shalawat setelah menyebut Rasulullah, misalnya \"Rasulullah shallallahu 'alaihi wa sallam bersabda\" (atau minimal tampilkan ﷺ di teks layar).",
+      "Evidence hadits: klaim 'mimpi buruk dirahasiakan' di scene 1 berasal dari lanjutan hadits yang sama, tapi terjemahan di evidence hanya memuat bagian mimpi indah. Lengkapi terjemahannya: '...dan jika ia melihat selain itu yang ia benci, maka itu dari setan; hendaklah ia berlindung dari keburukannya dan jangan menceritakannya kepada siapa pun, karena itu tidak membahayakannya.' Dengan begitu semua klaim di naskah ada dasarnya.",
+      "Scene 3 visualDirection: frasa 'wajah bahagia (tanpa wajah)' bertentangan sendiri. Ganti dengan 'gestur bahagia: badan sedikit melompat, kedua tangan terangkat' supaya ilustrator tidak menggambar ekspresi wajah.",
+      "Scene 1 latar: bedroom-night adalah kamar malam, padahal adegannya pagi. Pastikan versi 'cahaya pagi dari jendela' bisa dibuat dari aset yang ada. Kalau tidak, mulai langsung di kitchen (Mamas berlari masuk dapur).",
+      "Opsional: di scene 4 narasi menyebut Mochi lompat ke pelukan Mamas (dalam mimpi), sedangkan di visual Mochi melompat ke pelukan Ibu. Ini lucu dan boleh dipertahankan, tapi pastikan timing animasinya jelas supaya terbaca sebagai reaksi spontan Mochi.",
+      "Sudah baik: hook 8 kata tanpa salam dan langsung dijawab di scene 2; total 53 kata; satu konsep; lafaz hadits tidak dibacakan; Alhamdulillah ada di scene sendiri; ada ajakan ke penonton dan momen lucu Mochi; penutup berisi pesan moral yang jelas."
+    ],
+    "humanCheck": [
+      "Hadits: HR. Bukhari no. 6985 dari Abu Sa'id al-Khudri, teks Arab 'إِذَا رَأَى أَحَدُكُمْ رُؤْيَا يُحِبُّهَا فَإِنَّمَا هِيَ مِنَ اللَّهِ فَلْيَحْمَدِ اللَّهَ عَلَيْهَا وَلْيُحَدِّثْ بِهَا'. Cocokkan teks dan nomornya dengan kitab atau aplikasi hadits terpercaya (penomoran bisa beda antar-edisi).",
+      "Terjemahan di scene 2 ('mimpi indah itu dari Allah. Pujilah Allah, lalu ceritakanlah') adalah ringkasan dari 'mimpi yang ia sukai'. Pastikan maknanya masih Anda anggap setia pada hadits.",
+      "Doa: 'Alhamdulillah' (الْحَمْدُ لِلَّهِ), sumbernya ditulis sebagai pelaksanaan perintah memuji Allah dalam HR. Bukhari no. 6985. Pastikan Anda setuju dengan cara penulisan sumber ini.",
+      "Klaim 'mimpi buruk dirahasiakan' (scene 1): dasarnya lanjutan HR. Bukhari no. 6985. Ada juga hadits senada dari Abu Qatadah yang diriwayatkan Muslim (no. 2261, nomornya perlu dicek). Pastikan terjemahan evidence sudah dilengkapi.",
+      "Latar scene 1: pastikan aset kamar dengan cahaya pagi tersedia, karena bedroom-night adalah latar malam."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Mimpi buruk dirahasiakan. Kalau mimpi indah, boleh diceritakan?",
+      "background": "bedroom-night",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Mimpi indah, boleh?",
+      "voiceTone": "riang dan penasaran",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "jumping-on-bed"
+        },
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Kalau mimpi indah"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping"
+        },
+        {
+          "character": "mochi",
+          "action": "startled",
+          "at": "Kalau mimpi indah"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Kalau mimpi indah"
+        },
+        {
+          "character": "mochi",
+          "expression": "surprised",
+          "at": "Kalau mimpi indah"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Boleh, Mas! Rasulullah bersabda, artinya: mimpi indah itu dari Allah. Pujilah Allah, lalu ceritakanlah. Hadits riwayat Bukhari. Yuk, adik-adik, ucapkan bersama Mamas!",
+      "background": "kitchen",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Pujilah Allah",
+      "props": [
+        "milk-glass"
+      ],
+      "voiceTone": "lembut dan hangat",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mamas",
+          "action": "thumbs-up-proud",
+          "at": "Yuk, adik-adik"
+        },
+        {
+          "character": "mochi",
+          "action": "circling",
+          "at": "Pujilah Allah"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "mimpi indah itu dari Allah"
+        },
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Alhamdulillah.",
+      "background": "kitchen",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "Alhamdulillah",
+      "prayer": {
+        "arabic": "الْحَمْدُ لِلَّهِ",
+        "latin": "Alhamdulillah",
+        "meaning": "Segala puji bagi Allah. (Memuji Allah atas mimpi yang baik, HR. Bukhari no. 6985)"
+      },
+      "props": [
+        "milk-glass"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        },
+        {
+          "character": "mother",
+          "action": "praying"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Ibu, aku mimpi naik perahu bersama Mochi! Mochi takut basah, lalu lompat ke pelukanku! Jadi, mimpi indah? Puji Allah dulu, lalu ceritakan!",
+      "background": "kitchen",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Puji Allah dulu",
+      "props": [
+        "milk-glass"
+      ],
+      "voiceTone": "gembira bercerita",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "startled",
+          "at": "Mochi takut basah"
+        },
+        {
+          "character": "mochi",
+          "action": "licking",
+          "at": "lompat ke pelukanku"
+        },
+        {
+          "character": "mamas",
+          "action": "thumbs-up-proud",
+          "at": "Jadi, mimpi indah"
+        },
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Puji Allah dulu"
+        }
+      ],
+      "requestedAction": {
+        "name": "rowing-arms",
+        "character": "mamas",
+        "description": "Mamas berdiri sambil mengayun kedua tangan ke depan dan ke belakang seperti mendayung perahu, badan sedikit bergoyang riang."
+      },
+      "moods": [
+        {
+          "character": "mochi",
+          "expression": "surprised",
+          "at": "Mochi takut basah"
+        },
+        {
+          "character": "mochi",
+          "expression": "happy",
+          "at": "lompat ke pelukanku"
+        },
+        {
+          "character": "mother",
+          "expression": "calm",
+          "at": "Puji Allah dulu"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Mimpi Indah Boleh Diceritakan? Mamas Tanya Ibu",
+    "description": "Mimpi indah boleh diceritakan? Mamas belajar adab mimpi: mimpi yang baik datang dari Allah, jadi ucapkan Alhamdulillah dulu, lalu boleh diceritakan (HR. Bukhari no. 6985).\n#Shorts #AdabMimpi #CeritaIslamiAnak",
+    "tags": [
+      "mimpi indah dalam islam",
+      "adab mimpi untuk anak",
+      "cerita islami anak",
+      "hadits mimpi baik",
+      "alhamdulillah untuk anak",
+      "kenapa ya mamas",
+      "belajar adab islami anak",
+      "shorts islami anak"
+    ],
+    "thumbnailText": "Mimpi Indah, Boleh Cerita?"
+  },
+  "audioPerScene": [
+    "audio/mamas-mimpi-indah-boleh-diceritakan-ke-i-317d-adegan-1-ai-my2vfsfd.wav",
+    "audio/mamas-mimpi-indah-boleh-diceritakan-ke-i-317d-adegan-2-ai-my2vg058.wav",
+    "audio/mamas-mimpi-indah-boleh-diceritakan-ke-i-317d-adegan-3-my2vkgu2.webm",
+    "audio/mamas-mimpi-indah-boleh-diceritakan-ke-i-317d-adegan-4-ai-my2vg8na.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    2.132,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    false,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/mamas-mimpi-indah-boleh-diceritakan-ke-i-317d-adegan-1-ai-my2vfsfd.wav": "gemini-3.1-flash-tts-preview",
+    "audio/mamas-mimpi-indah-boleh-diceritakan-ke-i-317d-adegan-2-ai-my2vg058.wav": "gemini-3.1-flash-tts-preview",
+    "audio/mamas-mimpi-indah-boleh-diceritakan-ke-i-317d-adegan-4-ai-my2vg8na.wav": "gemini-3.1-flash-tts-preview"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/mamas-mimpi-indah-boleh-diceritakan-ke-i-317d-gabung.wav",
+  "render": {
+    "video": "mamas-mimpi-indah-boleh-diceritakan-ke-i-317d.mp4",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 8.866666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.737479,
+              "end": 4.54075
+            },
+            {
+              "start": 5.9195,
+              "end": 6.423958
+            },
+            {
+              "start": 7.873792,
+              "end": 8.256833
+            }
+          ],
+          "seconds": 8.26
+        }
+      },
+      {
+        "start": 8.866666666666667,
+        "duration": 22.466666666666665,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.106104,
+              "end": 2.762917
+            },
+            {
+              "start": 4.821083,
+              "end": 5.436896
+            },
+            {
+              "start": 6.288333,
+              "end": 6.964917
+            },
+            {
+              "start": 10.014563,
+              "end": 10.923167
+            },
+            {
+              "start": 12.134208,
+              "end": 12.645708
+            },
+            {
+              "start": 14.566187,
+              "end": 15.499146
+            },
+            {
+              "start": 17.789437,
+              "end": 18.681917
+            },
+            {
+              "start": 19.692583,
+              "end": 20.130333
+            }
+          ],
+          "seconds": 21.88
+        }
+      },
+      {
+        "start": 31.333333333333332,
+        "duration": 4.066666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.060146,
+              "end": 3.465854
+            }
+          ],
+          "seconds": 3.47
+        }
+      },
+      {
+        "start": 35.4,
+        "duration": 21.433333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.538292,
+              "end": 2.140333
+            },
+            {
+              "start": 6.776292,
+              "end": 7.551646
+            },
+            {
+              "start": 9.448333,
+              "end": 9.874375
+            },
+            {
+              "start": 12.533354,
+              "end": 13.285146
+            },
+            {
+              "start": 15.489917,
+              "end": 15.884042
+            },
+            {
+              "start": 19.457458,
+              "end": 19.818271
+            }
+          ],
+          "seconds": 19.82
+        }
+      }
+    ],
+    "time": "2026-12-25T11:03:32.549Z"
+  },
+  "selectedSchedule": "2026-12-27T05:00:00.000Z"
+}

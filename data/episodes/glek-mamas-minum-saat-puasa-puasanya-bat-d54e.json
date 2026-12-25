@@ -1,7 +1,7 @@
 {
   "id": "glek-mamas-minum-saat-puasa-puasanya-bat-d54e",
   "created": "2026-12-23T01:12:32.592Z",
-  "modified": "2026-12-24T03:27:57.128Z",
+  "modified": "2026-12-25T10:59:43.622Z",
   "status": "needs_audio",
   "idea": {
     "title": "Glek! Mamas Minum Saat Puasa! Puasanya Batal?",
@@ -84,6 +84,71 @@
       "time": "2026-12-24T03:27:57.128Z",
       "by": "orchestrator",
       "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-25T07:29:59.172Z",
+      "by": "pembuat-aksi",
+      "message": "Aksi baru \"thumbs-up-proud\" sudah tersedia untuk adegan 4; klik \"Pakai di adegan\" di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-25T07:31:58.128Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 4: Pakai aksi baru \"thumbs-up-proud\" di adegan ini: Mamas berdiri tegak, dada sedik"
+    },
+    {
+      "time": "2026-12-25T07:32:04.447Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-25T07:32:04.996Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 4"
+    },
+    {
+      "time": "2026-12-25T07:32:04.997Z",
+      "by": "video-creator",
+      "message": "Adegan 4 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-12-25T07:37:11.041Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 4: Aksi baru \"thumbs-up-proud\" Mamas harus TERLIHAT JELAS. Sekarang jempolnya tertu"
+    },
+    {
+      "time": "2026-12-25T07:37:15.426Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-25T07:37:16.380Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 4"
+    },
+    {
+      "time": "2026-12-25T07:37:16.381Z",
+      "by": "video-creator",
+      "message": "Adegan 4 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-12-25T10:59:19.292Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-25T10:59:28.359Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 4 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-25T10:59:43.060Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/4)"
+    },
+    {
+      "time": "2026-12-25T10:59:43.622Z",
+      "by": "pengisi-suara",
+      "message": "1 adegan diisi suara AI · berhenti: Semua 2 kunci Gemini sudah habis jatahnya. Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam lagi) · rekam sendiri adegan 2, 3, 4"
     }
   ],
   "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
@@ -286,16 +351,16 @@
           "action": "grooming-tail"
         },
         {
-          "character": "mother",
-          "action": "approaching",
-          "at": "Begitu ingat"
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Kalau glek lagi"
+        },
+        {
+          "character": "mamas",
+          "action": "thumbs-up-proud",
+          "at": "Mamas sudah"
         }
       ],
-      "requestedAction": {
-        "name": "thumbs-up-proud",
-        "character": "mamas",
-        "description": "Mamas berdiri tegak, dada sedikit membusung, lalu mengacungkan jempol tangan kanan ke depan dengan bangga sambil mengangguk pelan dua kali."
-      },
       "moods": [
         {
           "character": "mamas",
@@ -333,5 +398,27 @@
       "shorts islami anak"
     ],
     "thumbnailText": "Lupa, Puasanya Batal?"
-  }
+  },
+  "audioPerScene": [
+    "audio/glek-mamas-minum-saat-puasa-puasanya-bat-d54e-adegan-1-ai-my2vp552.wav",
+    null,
+    null,
+    null
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    false,
+    false,
+    false
+  ],
+  "aiVoiceModels": {
+    "audio/glek-mamas-minum-saat-puasa-puasanya-bat-d54e-adegan-1-ai-my2vp552.wav": "gemini-2.5-flash-preview-tts"
+  },
+  "recordingMode": "per-scene"
 }

@@ -1,0 +1,16 @@
+{
+  "name": "rowing-arms",
+  "description": "Mamas berdiri sambil mengayun kedua tangan ke depan dan ke belakang seperti mendayung perahu, badan sedikit bergoyang riang.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "mamas-mimpi-indah-boleh-diceritakan-ke-i-317d",
+      "scene": 4
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-25T10:51:27.288Z",
+  "updated": "2026-12-25T10:51:27.288Z"
+}

@@ -1,8 +1,8 @@
 {
   "id": "pergi-jauh-hanya-dalam-satu-malam-mamas--2f98",
   "created": "2026-12-17T00:26:08.540Z",
-  "modified": "2026-12-23T14:22:16.668Z",
-  "status": "needs_video_approval",
+  "modified": "2026-12-25T11:16:25.128Z",
+  "status": "scheduled",
   "idea": {
     "title": "Pergi Jauh Hanya dalam Satu Malam? Mamas Penasaran Kisah Isra Mi'raj",
     "series": "kisah-sebelum-tidur",
@@ -254,9 +254,39 @@
       "time": "2026-12-23T14:22:16.668Z",
       "by": "video-creator",
       "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-25T11:15:06.827Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-26 16:00"
+    },
+    {
+      "time": "2026-12-25T11:15:07.545Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-25T11:16:24.512Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak\""
+    },
+    {
+      "time": "2026-12-25T11:16:24.513Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-26T09:00:00.000Z"
+    },
+    {
+      "time": "2026-12-25T11:16:24.515Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-12-25T11:16:25.128Z",
+      "by": "channel-manager",
+      "message": "Gagal mengirim ke Facebook: Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
     }
   ],
-  "statusNote": "Video siap ditonton & disetujui",
+  "statusNote": "Terjadwal tayang 2026-12-26T09:00:00.000Z",
   "script": {
     "title": "Pergi Jauh Hanya dalam Satu Malam? Mamas Penasaran Kisah Isra Mi'raj",
     "summary": "Malam sebelum tidur, Mamas penasaran: kata Ali, Nabi Muhammad ﷺ pergi sangat jauh hanya dalam satu malam. Mamas mencoba melompat ke bintang dari atas kasur. Mochi ikut melompat lalu jatuh bersama bantal. Ibu kemudian menuturkan kisah Isra Mi'raj dan hadiah shalat lima waktu (HR. Bukhari no. 349). Rahasia \"bagaimana bisa sejauh itu?\" baru terjawab di akhir lewat QS. Al-Isra: 1, yaitu Allah yang memperjalankan Nabi. Tidak ada yang sulit bagi Allah. Mamas belajar mengucapkan \"Subhanallah\" saat takjub dan berniat menjaga shalat.",
@@ -1595,5 +1625,15 @@
       }
     ],
     "time": "2026-12-23T14:22:16.667Z"
+  },
+  "selectedSchedule": "2026-12-26T09:00:00.000Z",
+  "youtube": {
+    "videoId": "DR4xuLCY5Rc",
+    "url": "https://www.youtube.com/watch?v=DR4xuLCY5Rc",
+    "publishTime": "2026-12-26T09:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak",
+      "id": "PLUgYsxxA9xw8"
+    }
   }
 }

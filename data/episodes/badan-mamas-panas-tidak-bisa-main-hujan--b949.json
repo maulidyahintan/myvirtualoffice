@@ -1,8 +1,8 @@
 {
   "id": "badan-mamas-panas-tidak-bisa-main-hujan--b949",
   "created": "2026-12-18T06:14:07.730Z",
-  "modified": "2026-12-23T10:33:07.647Z",
-  "status": "needs_audio",
+  "modified": "2026-12-25T10:42:40.189Z",
+  "status": "needs_video_approval",
   "idea": {
     "title": "Badan Mamas Panas, Tidak Bisa Main Hujan! Ibu Usap Kepala dan Baca Doa Rasulullah ﷺ",
     "series": "kisah-sebelum-tidur",
@@ -263,9 +263,164 @@
       "time": "2026-12-23T10:33:07.647Z",
       "by": "pemilik",
       "message": "Rekaman adegan 10 diupload"
+    },
+    {
+      "time": "2026-12-24T09:21:18.876Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-24T09:21:19.930Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 9 adegan dengan suara AI gratis (adegan 12 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-24T09:21:30.832Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 6 diisi suara AI (1/9)"
+    },
+    {
+      "time": "2026-12-24T09:21:46.056Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 7 diisi suara AI (2/9)"
+    },
+    {
+      "time": "2026-12-24T09:21:53.053Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 8 diisi suara AI (3/9)"
+    },
+    {
+      "time": "2026-12-24T09:22:03.755Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 9 diisi suara AI (4/9)"
+    },
+    {
+      "time": "2026-12-24T09:22:12.803Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 11 diisi suara AI (5/9)"
+    },
+    {
+      "time": "2026-12-24T09:23:13.636Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 13 diisi suara AI (6/9)"
+    },
+    {
+      "time": "2026-12-24T09:23:23.478Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 14 diisi suara AI (7/9)"
+    },
+    {
+      "time": "2026-12-24T09:23:41.045Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 15 diisi suara AI (8/9)"
+    },
+    {
+      "time": "2026-12-24T09:24:00.911Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 16 diisi suara AI (9/9)"
+    },
+    {
+      "time": "2026-12-24T09:24:00.912Z",
+      "by": "pengisi-suara",
+      "message": "9 adegan diisi suara AI · rekam sendiri adegan 12"
+    },
+    {
+      "time": "2026-12-24T09:27:16.707Z",
+      "by": "pemilik",
+      "message": "Minta adegan 4 memakai aksi baru \"checking-forehead\""
+    },
+    {
+      "time": "2026-12-24T09:27:26.280Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 4: Pakai aksi baru \"checking-forehead\" di adegan ini: Ibu berjongkok setinggi Mamas"
+    },
+    {
+      "time": "2026-12-24T09:27:34.252Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-24T09:27:35.037Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 4"
+    },
+    {
+      "time": "2026-12-24T09:27:35.040Z",
+      "by": "video-creator",
+      "message": "Adegan 4 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-12-25T10:11:52.238Z",
+      "by": "pemilik",
+      "message": "Minta adegan 2 memakai aksi baru \"slipping-paper-under-door\""
+    },
+    {
+      "time": "2026-12-25T10:11:52.961Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 2: Pakai aksi baru \"slipping-paper-under-door\" di adegan ini: Ali memegang payung, "
+    },
+    {
+      "time": "2026-12-25T10:11:57.709Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-25T10:11:58.566Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 2"
+    },
+    {
+      "time": "2026-12-25T10:11:58.567Z",
+      "by": "video-creator",
+      "message": "Adegan 2 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-12-25T10:12:00.331Z",
+      "by": "pemilik",
+      "message": "Minta adegan 16 memakai aksi baru \"holding-paper-boat\""
+    },
+    {
+      "time": "2026-12-25T10:12:01.071Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 16: Pakai aksi baru \"holding-paper-boat\" di adegan ini: Mamas duduk di kasur memegan"
+    },
+    {
+      "time": "2026-12-25T10:12:10.369Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-25T10:12:10.921Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 16"
+    },
+    {
+      "time": "2026-12-25T10:12:10.922Z",
+      "by": "video-creator",
+      "message": "Adegan 16 sudah direvisi. Pratinjau belum bisa dibuat (belum ada render penuh yang cocok); render ulang untuk melihatnya."
+    },
+    {
+      "time": "2026-12-25T10:13:28.597Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 12 diupload"
+    },
+    {
+      "time": "2026-12-25T10:13:31.734Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-25T10:13:32.431Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-25T10:42:40.189Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
     }
   ],
-  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
+  "statusNote": "Video siap ditonton & disetujui",
   "script": {
     "title": "Badan Mamas Panas, Tidak Bisa Main Hujan! Ibu Usap Kepala dan Baca Doa Rasulullah ﷺ",
     "summary": "Ali mengajak Mamas main hujan, tapi Mamas sedang demam. Mamas kesal dan diam-diam mencoba keluar, tapi kepalanya pusing. Ibu memeluknya, lalu mengompres dahinya (dan Mochi malah tidur di atas kain kompres yang dingin, lalu bersin kecil). Mamas minum obat dengan Bismillah. Setelah itu Ibu mengusap kepalanya sambil membaca doa Rasulullah ﷺ untuk orang sakit, lalu menjelaskan bahwa sakit yang dihadapi dengan sabar menghapus kesalahan. Ibu juga memberi contoh sabar saat sakit: tidak marah-marah, mau minum obat, dan mau istirahat. Pertanyaan di awal terjawab di akhir: benda yang diselipkan Ali di bawah pintu ternyata perahu kertas bertuliskan \"Cepat sembuh, Mamas!\". Mamas berjanji membalasnya dan tidur dengan tenang. Sedih boleh, tapi kita bersabar, berdoa, dan ingat bahwa Allah yang menyembuhkan.",
@@ -446,15 +601,10 @@
       "actions": [
         {
           "character": "friend",
-          "action": "approaching",
+          "action": "slipping-paper-under-door",
           "at": "Lalu Ali menyelipkan"
         }
-      ],
-      "requestedAction": {
-        "name": "slipping-paper-under-door",
-        "character": "friend",
-        "description": "Ali memegang payung, membungkuk di depan pintu rumah lalu menyelipkan benda kertas kecil terlipat ke celah bawah pintu, kemudian berdiri dan berlari kecil pulang."
-      }
+      ]
     },
     {
       "type": "story",
@@ -507,18 +657,18 @@
       "actions": [
         {
           "character": "mother",
-          "action": "holding-shoulders"
+          "action": "checking-forehead"
+        },
+        {
+          "character": "mother",
+          "action": "holding-shoulders",
+          "at": "Kalau kehujanan"
         },
         {
           "character": "mochi",
           "action": "circling"
         }
       ],
-      "requestedAction": {
-        "name": "checking-forehead",
-        "character": "mother",
-        "description": "Ibu berjongkok setinggi Mamas lalu menempelkan punggung tangannya pelan-pelan ke dahi Mamas untuk merasakan panasnya."
-      },
       "moods": [
         {
           "character": "mamas",
@@ -992,6 +1142,11 @@
           "action": "hugging-knees"
         },
         {
+          "character": "mamas",
+          "action": "holding-paper-boat",
+          "at": "Ternyata perahu kertas"
+        },
+        {
           "character": "mother",
           "action": "hugging",
           "at": "Ibu mengangguk"
@@ -1006,11 +1161,6 @@
           "action": "sleeping"
         }
       ],
-      "requestedAction": {
-        "name": "holding-paper-boat",
-        "character": "mamas",
-        "description": "Mamas duduk di kasur memegang perahu kertas kecil bertuliskan 'Cepat sembuh, Mamas!' dengan kedua tangan, menatapnya sambil tersenyum, lalu meletakkannya pelan di dekat bantal."
-      },
       "moods": [
         {
           "character": "mamas",
@@ -1061,17 +1211,17 @@
     "audio/badan-mamas-panas-tidak-bisa-main-hujan--b949-adegan-3-ai-mxzy8ijp.wav",
     "audio/badan-mamas-panas-tidak-bisa-main-hujan--b949-adegan-4-ai-mxzy9e40.wav",
     "audio/badan-mamas-panas-tidak-bisa-main-hujan--b949-adegan-5-ai-mxzy9pf9.wav",
-    null,
-    null,
-    null,
-    null,
+    "audio/badan-mamas-panas-tidak-bisa-main-hujan--b949-adegan-6-ai-my1cr00d.wav",
+    "audio/badan-mamas-panas-tidak-bisa-main-hujan--b949-adegan-7-ai-my1crbr7.wav",
+    "audio/badan-mamas-panas-tidak-bisa-main-hujan--b949-adegan-8-ai-my1crh5o.wav",
+    "audio/badan-mamas-panas-tidak-bisa-main-hujan--b949-adegan-9-ai-my1crpex.wav",
     "audio/badan-mamas-panas-tidak-bisa-main-hujan--b949-adegan-10-mxzzv5va.webm",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
+    "audio/badan-mamas-panas-tidak-bisa-main-hujan--b949-adegan-11-ai-my1crwe8.wav",
+    "audio/badan-mamas-panas-tidak-bisa-main-hujan--b949-adegan-12-my2u1o1y.mp3",
+    "audio/badan-mamas-panas-tidak-bisa-main-hujan--b949-adegan-13-ai-my1ct7c1.wav",
+    "audio/badan-mamas-panas-tidak-bisa-main-hujan--b949-adegan-14-ai-my1ctexh.wav",
+    "audio/badan-mamas-panas-tidak-bisa-main-hujan--b949-adegan-15-ai-my1ctshg.wav",
+    "audio/badan-mamas-panas-tidak-bisa-main-hujan--b949-adegan-16-ai-my1cu7t4.wav"
   ],
   "sceneOffsets": [
     null,
@@ -1097,24 +1247,697 @@
     true,
     true,
     true,
+    true,
+    true,
+    true,
+    true,
     false,
+    true,
     false,
-    false,
-    false,
-    false,
-    false,
-    false,
-    false,
-    false,
-    false,
-    false
+    true,
+    true,
+    true,
+    true
   ],
   "aiVoiceModels": {
     "audio/badan-mamas-panas-tidak-bisa-main-hujan--b949-adegan-1-ai-mxzy82b1.wav": "gemini-3.1-flash-tts-preview",
     "audio/badan-mamas-panas-tidak-bisa-main-hujan--b949-adegan-2-ai-mxzy89xy.wav": "gemini-3.1-flash-tts-preview",
     "audio/badan-mamas-panas-tidak-bisa-main-hujan--b949-adegan-3-ai-mxzy8ijp.wav": "gemini-3.1-flash-tts-preview",
     "audio/badan-mamas-panas-tidak-bisa-main-hujan--b949-adegan-4-ai-mxzy9e40.wav": "gemini-3.1-flash-tts-preview",
-    "audio/badan-mamas-panas-tidak-bisa-main-hujan--b949-adegan-5-ai-mxzy9pf9.wav": "gemini-3.1-flash-tts-preview"
+    "audio/badan-mamas-panas-tidak-bisa-main-hujan--b949-adegan-5-ai-mxzy9pf9.wav": "gemini-3.1-flash-tts-preview",
+    "audio/badan-mamas-panas-tidak-bisa-main-hujan--b949-adegan-6-ai-my1cr00d.wav": "gemini-3.1-flash-tts-preview",
+    "audio/badan-mamas-panas-tidak-bisa-main-hujan--b949-adegan-7-ai-my1crbr7.wav": "gemini-3.1-flash-tts-preview",
+    "audio/badan-mamas-panas-tidak-bisa-main-hujan--b949-adegan-8-ai-my1crh5o.wav": "gemini-3.1-flash-tts-preview",
+    "audio/badan-mamas-panas-tidak-bisa-main-hujan--b949-adegan-9-ai-my1crpex.wav": "gemini-3.1-flash-tts-preview",
+    "audio/badan-mamas-panas-tidak-bisa-main-hujan--b949-adegan-11-ai-my1crwe8.wav": "gemini-3.1-flash-tts-preview",
+    "audio/badan-mamas-panas-tidak-bisa-main-hujan--b949-adegan-13-ai-my1ct7c1.wav": "gemini-3.1-flash-tts-preview",
+    "audio/badan-mamas-panas-tidak-bisa-main-hujan--b949-adegan-14-ai-my1ctexh.wav": "gemini-3.1-flash-tts-preview",
+    "audio/badan-mamas-panas-tidak-bisa-main-hujan--b949-adegan-15-ai-my1ctshg.wav": "gemini-3.1-flash-tts-preview",
+    "audio/badan-mamas-panas-tidak-bisa-main-hujan--b949-adegan-16-ai-my1cu7t4.wav": "gemini-3.1-flash-tts-preview"
   },
-  "recordingMode": "per-scene"
+  "recordingMode": "per-scene",
+  "audioFile": "audio/badan-mamas-panas-tidak-bisa-main-hujan--b949-gabung.wav",
+  "render": {
+    "video": "badan-mamas-panas-tidak-bisa-main-hujan--b949.mp4",
+    "thumbnail": "badan-mamas-panas-tidak-bisa-main-hujan--b949.png",
+    "scenes": [
+      {
+        "start": 5,
+        "duration": 9.166666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 4.110229,
+              "end": 4.556833
+            }
+          ],
+          "seconds": 8.58
+        }
+      },
+      {
+        "start": 14.166666666666666,
+        "duration": 15.6,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0,
+              "end": 0.510813
+            },
+            {
+              "start": 3.467479,
+              "end": 4.435208
+            },
+            {
+              "start": 6.652646,
+              "end": 8.210437
+            },
+            {
+              "start": 8.651583,
+              "end": 9.425479
+            },
+            {
+              "start": 12.232458,
+              "end": 13.4325
+            },
+            {
+              "start": 14.519167,
+              "end": 14.990187
+            }
+          ],
+          "seconds": 14.99
+        }
+      },
+      {
+        "start": 29.766666666666666,
+        "duration": 17.733333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 11.348083,
+              "end": 11.775208
+            },
+            {
+              "start": 16.726396,
+              "end": 17.128292
+            }
+          ],
+          "seconds": 17.13
+        }
+      },
+      {
+        "start": 47.5,
+        "duration": 14.6,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.146833,
+              "end": 1.810062
+            },
+            {
+              "start": 3.586375,
+              "end": 4.489896
+            },
+            {
+              "start": 6.306271,
+              "end": 7.491542
+            },
+            {
+              "start": 8.809833,
+              "end": 9.838812
+            },
+            {
+              "start": 11.218375,
+              "end": 11.861208
+            },
+            {
+              "start": 13.632167,
+              "end": 14
+            }
+          ],
+          "seconds": 14
+        }
+      },
+      {
+        "start": 62.1,
+        "duration": 37.93333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.860875,
+              "end": 3.22975
+            },
+            {
+              "start": 6.873125,
+              "end": 8.308229
+            },
+            {
+              "start": 10.10175,
+              "end": 11.035438
+            },
+            {
+              "start": 12.7565,
+              "end": 14.341938
+            },
+            {
+              "start": 16.440833,
+              "end": 17.810396
+            },
+            {
+              "start": 20.963625,
+              "end": 22.789479
+            },
+            {
+              "start": 23.657792,
+              "end": 24.859396
+            },
+            {
+              "start": 27.192875,
+              "end": 28.5905
+            },
+            {
+              "start": 30.108021,
+              "end": 31.557271
+            },
+            {
+              "start": 33.698437,
+              "end": 34.908687
+            },
+            {
+              "start": 36.862125,
+              "end": 37.32
+            }
+          ],
+          "seconds": 37.32
+        }
+      },
+      {
+        "start": 100.03333333333333,
+        "duration": 18,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.158437,
+              "end": 2.921667
+            },
+            {
+              "start": 4.759313,
+              "end": 5.501521
+            },
+            {
+              "start": 7.537417,
+              "end": 8.569917
+            },
+            {
+              "start": 9.542271,
+              "end": 10.161667
+            },
+            {
+              "start": 12.490187,
+              "end": 13.446521
+            },
+            {
+              "start": 14.000958,
+              "end": 14.789312
+            },
+            {
+              "start": 16.93925,
+              "end": 17.4
+            }
+          ],
+          "seconds": 17.4
+        }
+      },
+      {
+        "start": 118.03333333333333,
+        "duration": 38.266666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.859625,
+              "end": 3.682292
+            },
+            {
+              "start": 5.050167,
+              "end": 6.103208
+            },
+            {
+              "start": 8.829437,
+              "end": 9.326771
+            },
+            {
+              "start": 12.413375,
+              "end": 13.246271
+            },
+            {
+              "start": 13.780229,
+              "end": 14.232167
+            },
+            {
+              "start": 15.310083,
+              "end": 15.876021
+            },
+            {
+              "start": 19.617,
+              "end": 20.442771
+            },
+            {
+              "start": 20.624958,
+              "end": 21.124333
+            },
+            {
+              "start": 22.165917,
+              "end": 22.899437
+            },
+            {
+              "start": 24.199708,
+              "end": 24.672417
+            },
+            {
+              "start": 26.991375,
+              "end": 27.90925
+            },
+            {
+              "start": 29.369604,
+              "end": 29.979646
+            },
+            {
+              "start": 31.35975,
+              "end": 31.755875
+            },
+            {
+              "start": 32.961833,
+              "end": 33.549083
+            },
+            {
+              "start": 33.872687,
+              "end": 34.625312
+            }
+          ],
+          "seconds": 37.68
+        }
+      },
+      {
+        "start": 156.3,
+        "duration": 17.2,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.730563,
+              "end": 2.40975
+            },
+            {
+              "start": 4.050187,
+              "end": 4.424646
+            },
+            {
+              "start": 5.879375,
+              "end": 7.031896
+            },
+            {
+              "start": 9.822333,
+              "end": 11.130667
+            },
+            {
+              "start": 13.245083,
+              "end": 13.6
+            }
+          ],
+          "seconds": 13.6
+        }
+      },
+      {
+        "start": 173.5,
+        "duration": 21.266666666666666,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.253187,
+              "end": 1.718938
+            },
+            {
+              "start": 4.426021,
+              "end": 5.131167
+            },
+            {
+              "start": 9.561771,
+              "end": 10.469667
+            },
+            {
+              "start": 12.123563,
+              "end": 12.648937
+            },
+            {
+              "start": 14.346812,
+              "end": 15.338375
+            },
+            {
+              "start": 17.14675,
+              "end": 18.080063
+            }
+          ],
+          "seconds": 20.68
+        }
+      },
+      {
+        "start": 194.76666666666668,
+        "duration": 3.9,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0,
+              "end": 1.23825
+            },
+            {
+              "start": 2.807104,
+              "end": 3.274354
+            }
+          ],
+          "seconds": 3.27
+        }
+      },
+      {
+        "start": 198.66666666666666,
+        "duration": 16.5,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.337667,
+              "end": 2.8315
+            },
+            {
+              "start": 4.058562,
+              "end": 4.786
+            },
+            {
+              "start": 7.232146,
+              "end": 8.091687
+            },
+            {
+              "start": 9.982938,
+              "end": 10.483
+            }
+          ],
+          "seconds": 15.92
+        }
+      },
+      {
+        "start": 215.16666666666666,
+        "duration": 18.433333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.057458,
+              "end": 3.437333
+            },
+            {
+              "start": 5.866375,
+              "end": 6.248125
+            },
+            {
+              "start": 12.772542,
+              "end": 13.145812
+            },
+            {
+              "start": 17.373375,
+              "end": 17.820354
+            }
+          ],
+          "seconds": 17.82
+        }
+      },
+      {
+        "start": 233.6,
+        "duration": 30.466666666666665,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.349833,
+              "end": 2.132854
+            },
+            {
+              "start": 3.459875,
+              "end": 3.887563
+            },
+            {
+              "start": 5.221396,
+              "end": 5.976771
+            },
+            {
+              "start": 8.128813,
+              "end": 8.906104
+            },
+            {
+              "start": 10.585875,
+              "end": 11.524833
+            },
+            {
+              "start": 13.952792,
+              "end": 15.045875
+            },
+            {
+              "start": 17.995229,
+              "end": 18.950375
+            },
+            {
+              "start": 21.780083,
+              "end": 23.172917
+            },
+            {
+              "start": 24.205708,
+              "end": 25.006521
+            },
+            {
+              "start": 27.089396,
+              "end": 28.048333
+            },
+            {
+              "start": 29.457625,
+              "end": 29.877
+            }
+          ],
+          "seconds": 29.88
+        }
+      },
+      {
+        "start": 264.06666666666666,
+        "duration": 17.8,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.255521,
+              "end": 3.142792
+            },
+            {
+              "start": 3.899938,
+              "end": 4.433562
+            },
+            {
+              "start": 6.832625,
+              "end": 7.417917
+            },
+            {
+              "start": 9.025667,
+              "end": 9.470833
+            },
+            {
+              "start": 11.162479,
+              "end": 11.632062
+            },
+            {
+              "start": 13.073875,
+              "end": 13.861667
+            },
+            {
+              "start": 14.577979,
+              "end": 14.956667
+            },
+            {
+              "start": 16.860542,
+              "end": 17.213521
+            }
+          ],
+          "seconds": 17.21
+        }
+      },
+      {
+        "start": 281.8666666666667,
+        "duration": 50.06666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.775083,
+              "end": 2.359292
+            },
+            {
+              "start": 4.359167,
+              "end": 5.127438
+            },
+            {
+              "start": 6.195,
+              "end": 6.996104
+            },
+            {
+              "start": 10.763646,
+              "end": 11.290563
+            },
+            {
+              "start": 12.263229,
+              "end": 12.824687
+            },
+            {
+              "start": 13.973417,
+              "end": 14.652604
+            },
+            {
+              "start": 16.435063,
+              "end": 17.235104
+            },
+            {
+              "start": 21.934875,
+              "end": 22.949354
+            },
+            {
+              "start": 26.001479,
+              "end": 27.216417
+            },
+            {
+              "start": 30.077729,
+              "end": 30.575521
+            },
+            {
+              "start": 32.510542,
+              "end": 33.565979
+            },
+            {
+              "start": 36.08575,
+              "end": 36.897229
+            },
+            {
+              "start": 40.064083,
+              "end": 40.495917
+            },
+            {
+              "start": 42.108625,
+              "end": 43.115208
+            },
+            {
+              "start": 46.343458,
+              "end": 46.786458
+            },
+            {
+              "start": 49.075,
+              "end": 49.44
+            }
+          ],
+          "seconds": 49.44
+        }
+      },
+      {
+        "start": 331.93333333333334,
+        "duration": 56.733333333333334,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.118208,
+              "end": 1.671729
+            },
+            {
+              "start": 4.833167,
+              "end": 5.334083
+            },
+            {
+              "start": 8.274917,
+              "end": 8.891167
+            },
+            {
+              "start": 9.903521,
+              "end": 10.817312
+            },
+            {
+              "start": 12.461167,
+              "end": 12.850583
+            },
+            {
+              "start": 14.368688,
+              "end": 15.552375
+            },
+            {
+              "start": 17.800812,
+              "end": 18.788604
+            },
+            {
+              "start": 19.476083,
+              "end": 19.956083
+            },
+            {
+              "start": 21.45675,
+              "end": 21.9235
+            },
+            {
+              "start": 24.380208,
+              "end": 24.959563
+            },
+            {
+              "start": 26.260292,
+              "end": 27.407312
+            },
+            {
+              "start": 28.449938,
+              "end": 29.551979
+            },
+            {
+              "start": 30.885104,
+              "end": 31.313708
+            },
+            {
+              "start": 33.13825,
+              "end": 34.303458
+            },
+            {
+              "start": 35.338917,
+              "end": 36.284958
+            },
+            {
+              "start": 38.308937,
+              "end": 39.003521
+            },
+            {
+              "start": 41.003125,
+              "end": 41.87375
+            },
+            {
+              "start": 41.873771,
+              "end": 42.443271
+            },
+            {
+              "start": 43.072292,
+              "end": 43.808458
+            },
+            {
+              "start": 44.838146,
+              "end": 45.329542
+            },
+            {
+              "start": 46.556687,
+              "end": 47.356979
+            },
+            {
+              "start": 49.425667,
+              "end": 50.097313
+            },
+            {
+              "start": 51.907937,
+              "end": 53.07375
+            },
+            {
+              "start": 54.662917,
+              "end": 55.16
+            }
+          ],
+          "seconds": 55.16
+        }
+      }
+    ],
+    "time": "2026-12-25T10:42:40.188Z"
+  }
 }
