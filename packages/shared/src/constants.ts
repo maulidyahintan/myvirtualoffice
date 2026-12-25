@@ -291,6 +291,9 @@ export const SCENE_PROPS = [
  * Mamas only: sliding-down-slide (sits at the top of a tall slide holding both side rails, slides slowly down leaning
  * back a little, then slips off its end onto the sand and sits there cheering with both arms up; the slide and sand
  * are drawn with him; e.g. playground).
+ * Mochi only: sliding-and-tumbling-in-sand (slides down a playground slide with all four legs spread wide, shoots into
+ * the sand pit at the bottom and tumbles over once funnily, its fur ruffled and sandy, then sits up shaking its head;
+ * the slide and sand pit are drawn with it).
  */
 export const ACTIONS = [
   'holding',
@@ -397,6 +400,7 @@ export const ACTIONS = [
   'climbing-slide-ladder',
   'sitting-on-slide-top',
   'sliding-down-slide',
+  'sliding-and-tumbling-in-sand',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;

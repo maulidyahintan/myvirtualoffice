@@ -40,6 +40,7 @@ import { MochiIntoLaundryBasket } from './LaundryBasket';
 import { MochiOnColdCompress } from './MochiOnCompress';
 import { MochiShakingSock, SockOnHead } from './SockOnSofa';
 import { MochiStretchingAtToe } from './ToeBlanket';
+import { MochiSlidingIntoSand, RuffledHeadFur } from './SlideSandpit';
 import { leafHop, swipePaw } from './chasingLeaf';
 import { DrinkingTongue, MochiDrinkingFromBowl } from './WaterBowl';
 import { drinkingBow, drinkingTailWag, eyesShutWhileDrinking, walkStep } from './drinkingFromBowl';
@@ -452,6 +453,26 @@ export const Mochi: React.FC<RigProps & MochiPoseProps> = (r) => {
             expression={pose.surprised ? 'surprised' : seatedExpression(expression)}
             headBowPx={pose.headBowPx}
             whiskerWiggleDeg={pose.whiskerDeg}
+          />
+        )}
+      />
+    );
+  }
+  if (r.action === 'sliding-and-tumbling-in-sand') {
+    const furColors = { fur: warna.mochi, stripe: warna.mochiBelang };
+    return (
+      <MochiSlidingIntoSand
+        elapsed={r.actionFrames ?? 0}
+        colors={furColors}
+        renderMochi={(pose) => (
+          <Mochi
+            {...r}
+            action={undefined}
+            jalan={null}
+            tutup={pose.eyesShut ? 1 : tutup}
+            expression={pose.surprised ? 'surprised' : seatedExpression(expression)}
+            headTiltDeg={pose.headTiltDeg}
+            headCover={<RuffledHeadFur ruffle={pose.ruffle} colors={furColors} />}
           />
         )}
       />
