@@ -288,6 +288,8 @@ export const SCENE_PROPS = [
  * Mother only: stroking-child-head (sits on the edge of a bed where Mamas lies asleep, his head on the pillow at her
  * right, and slowly, again and again, strokes his head with her right hand, leaning towards him lovingly; the bed and
  * Mamas are drawn with her).
+ * Mamas only: hiding-hands-behind-back (stiffens and quickly tucks both hands behind his back, the shoulders lifting a
+ * little and the head bowed, with an awkward little smile, as if caught out).
  * Mother only: washing-toothbrush (stands at a small sink, Mamas at her right, holds his blue toothbrush under the
  * running tap and slowly rubs the bristles clean with her fingers, then shakes it once and holds it out to him; the
  * sink is drawn with her).
@@ -408,6 +410,7 @@ export const ACTIONS = [
   'stroking-child-head',
   'tugging-mothers-dress',
   'holding-paper-boat',
+  'hiding-hands-behind-back',
   'washing-toothbrush',
   'yawning-and-sneezing-at-toothbrush',
   'climbing-slide-ladder',

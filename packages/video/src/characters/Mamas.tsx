@@ -121,6 +121,7 @@ import { PLACED_BOAT_POINT, boatArms, boatLook, isBoatPlaced } from './holdingPa
 import { BedsidePillow, PaperBoat, PlacedPaperBoat } from './PaperBoat';
 import { isSquatting, runHome, slipBodyTransform, slipLook, slippingPaperArms, squatTimelineFrames } from './slippingPaper';
 import { FrontDoor, HeldUmbrella, SlippedPaper } from './FrontDoorNote';
+import { hiddenHandsArms, sheepishLook } from './hidingHandsBehindBack';
 import { frontPalmTarget, hidingBrushArms, hidingLook } from './hidingToothbrush';
 import { BedWithPillow, HeldToothbrush } from './HiddenToothbrush';
 import { hasLanded, slideLook, slideTransform, slidingArms } from './slidingDownSlide';
@@ -512,6 +513,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return dizzyArms(r.actionFrames ?? f);
     case 'slipping-paper-under-door':
       return slippingPaperArms(r.actionFrames ?? f);
+    case 'hiding-hands-behind-back':
+      return hiddenHandsArms(r.actionFrames ?? f, f);
     case 'sliding-down-slide':
       return slidingArms(r.actionFrames ?? f, f);
     // Mother checks his hands: both arms follow her hand up (the action is hers, passed on to the child)
@@ -955,10 +958,17 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     gazeDown = look.gazeY;
   }
   const slipSquatting = slipFrames !== null && isSquatting(slipFrames);
+  // caught out: both hands slip behind the back, the shoulders lift and the head bows with a stiff smile
+  const sheepish = r.action === 'hiding-hands-behind-back' ? sheepishLook(r.actionFrames ?? f) : null;
+  if (sheepish) {
+    miring += sheepish.headTiltDeg;
+    turun += sheepish.headDuckPx;
+    gazeDown = sheepish.gazeY;
+  }
   // the front leg lifts: stamping in annoyance, or stepping up onto the next rung of the ladder
   const stampPx = (stamping ? stampLiftPx(sulkFrames) : 0) + (ladderFrames === null ? 0 : frontFootLiftPx(ladderFrames));
   const puff = stamping ? stampPuff(sulkFrames) : null;
-  const shoulderDrop = (sulk?.shoulderDropPx ?? 0) - (annoyed ? annoyedShoulderRaisePx(sulkFrames) : 0) - (dipperFrames === null ? 0 : shoulderRaisePx(dipperFrames)) - (yawnFrames === null ? 0 : yawnShoulderLiftPx(yawnFrames)) + (relief?.shoulderDropPx ?? 0) + (windowFrames === null ? 0 : windowShoulderDropPx(windowFrames, f));
+  const shoulderDrop = (sulk?.shoulderDropPx ?? 0) - (annoyed ? annoyedShoulderRaisePx(sulkFrames) : 0) - (dipperFrames === null ? 0 : shoulderRaisePx(dipperFrames)) - (yawnFrames === null ? 0 : yawnShoulderLiftPx(yawnFrames)) + (relief?.shoulderDropPx ?? 0) + (windowFrames === null ? 0 : windowShoulderDropPx(windowFrames, f)) - (sheepish?.shoulderLiftPx ?? 0);
   const frontShoulderLift =(scratching ? SCRATCH_SHOULDER_LIFT_PX : 0) - (wudhu?.shoulderDropPx ?? 0) + (sky?.shoulderLiftPx ?? 0) + (overFence?.shoulderLiftPx ?? 0) + (wave?.shoulderLiftPx ?? 0) + (shoo?.shoulderLiftPx ?? 0) + (duck?.shoulderLiftPx ?? 0) + (dizzy?.shoulderLiftPx ?? 0);
   // washing the face and mouth, the back hand comes in front of the head
   // shaking out a blanket or a pillow, both hands hold its edge in front of the body
@@ -967,7 +977,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   // on the swing the child sits on the seat holding the ropes, the legs swinging with it
   const swingFrames = r.action === 'swinging' ? (r.actionFrames ?? f) : null;
   const backArmInFront = Boolean(r.carriedCat || wudhu || shakingBlanket || shakingPillow || cross || peek || hiding || brushing || washing || holdFrames !== null || sockFrames !== null);
-  const backArmBehindBody = expression === 'thinking' && !backArmInFront;
+  const backArmBehindBody = (expression === 'thinking' && !backArmInFront) || sheepish !== null;
   const asleepFrames = r.actionFrames ?? ASLEEP;
   let eyesShut = licked || sleeping ? 1 : r.tutup;
   if (fallingAsleep) eyesShut = Math.max(r.tutup, drowsyEyelid(asleepFrames));
@@ -987,6 +997,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   if (petFrames !== null || boatFrames !== null) faceExpression = 'happy';
   if (slideFrames !== null && hasLanded(slideFrames)) faceExpression = 'happy';
   if (sockFrames !== null && isSockOff(sockFrames)) faceExpression = 'happy';
+  if (sheepish?.smiling) faceExpression = 'happy';
   let faceMouth = yawnFrames === null ? r.mulut : yawnMouth(r.mulut, yawnFrames);
   // eating: the mouth opens round for the spoon, then chews softly (while talking it follows the words)
   if (riceFrames !== null && !bicara) faceMouth = eatingMouth(riceFrames);
@@ -1088,6 +1099,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
 
       {/* lengan di belakang badan saat tangan menyilang */}
       {backArmBehindBody ? tangan(false) : null}
+      {sheepish ? tangan(true) : null}
 
       {/* baju koko */}
       <path
@@ -1193,7 +1205,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {slipFrames !== null && slipSquatting ? <TidyingLegs k={k} elapsed={squatTimelineFrames(slipFrames)} /> : null}
       {holdFrames !== null && r.armHoldFrames !== undefined ? <HeldFriendArm elapsed={holdFrames} leanDeg={holdLeanDeg} clipId={`panel-${id}`} /> : null}
       {backArmInFront ? tangan(false) : null}
-      {tangan(true)}
+      {sheepish ? null : tangan(true)}
       {hideFrames === null ? null : <HeldToothbrush elapsed={hideFrames} palm={frontPalmTarget(hideFrames)} />}
       {windowFrames === null ? null : <WetWindowPane f={f} elapsed={windowFrames} arms={pose} shoulderDropPx={shoulderDrop} skin={k.kulit} outline={k.garis} />}
       {tidyFrames === null ? null : <ToyBoxFront elapsed={tidyFrames} />}

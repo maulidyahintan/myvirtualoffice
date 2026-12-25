@@ -425,6 +425,10 @@ oleh template animasi Remotion milik channel.
   lutut pelan tiga kali sambil berhitung "1, 2, 3", lalu melompat kecil dan mendarat lembut di kasur yang memantul
   pelan; kasur dan angka hitungannya IKUT TERGAMBAR, expression "happy"). Cocok di bedroom-night saat Mamas terlalu
   bersemangat sebelum tidur, sebelum Ibu mengajaknya tenang, berdoa, dan berbaring.
+- Mamas saja: `hiding-hands-behind-back` (berdiri kaku lalu cepat-cepat menyembunyikan kedua tangannya di balik
+  punggung, bahu sedikit terangkat, kepala agak menunduk sambil tersenyum kaku; expression "happy" atau "surprised").
+  Cocok saat Mamas ketahuan, misalnya tangannya belepotan cokelat atau menyembunyikan sesuatu dari Ibu, sebelum
+  belajar berkata jujur.
 - Mamas saja: `hiding-toothbrush-under-pillow` (berdiri di balik kasur memegang sikat gigi biru, melirik ke kanan dan
   ke kiri seolah takut ketahuan, mengangkat ujung bantal, diam-diam menyelipkan sikat gigi di bawahnya, lalu
   menepuk-nepuk bantal supaya rapi lagi; kasur, bantal dan sikat giginya IKUT TERGAMBAR, expression "thinking" atau
