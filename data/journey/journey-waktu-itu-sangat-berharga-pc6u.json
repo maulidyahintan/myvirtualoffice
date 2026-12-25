@@ -1,8 +1,8 @@
 {
   "id": "journey-waktu-itu-sangat-berharga-pc6u",
-  "status": "failed",
+  "status": "needs_review",
   "created": "2026-12-18T08:14:12.726Z",
-  "updated": "2026-12-23T10:43:00.012Z",
+  "updated": "2026-12-25T11:57:46.583Z",
   "idea": {
     "theme": "waktu itu sangat berharga",
     "feeling": "nikmat yang paling banyak tidak disadari dan buang bunag adalah nikmat waktu…",
@@ -90,9 +90,54 @@
       "time": "2026-12-23T10:43:00.012Z",
       "by": "pengisi-suara",
       "message": "Suara berhenti di beat 1: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara AI gratis hari ini sudah habis (±10 adegan per model per hari); terisi lagi besok pukul 15.00 WIB (±21 jam 17 menit lagi)"
+    },
+    {
+      "time": "2026-12-25T09:59:40.529Z",
+      "by": "pemilik",
+      "message": "Dilanjutkan dari langkah terakhir"
+    },
+    {
+      "time": "2026-12-25T09:59:41.416Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-25T10:01:28.507Z",
+      "by": "pengisi-suara",
+      "message": "Suara berhenti di beat 6: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 59 menit lagi)"
+    },
+    {
+      "time": "2026-12-25T11:53:13.469Z",
+      "by": "pemilik",
+      "message": "Dilanjutkan dari langkah terakhir"
+    },
+    {
+      "time": "2026-12-25T11:53:14.165Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-25T11:53:30.712Z",
+      "by": "pengisi-suara",
+      "message": "7 beat sudah bersuara"
+    },
+    {
+      "time": "2026-12-25T11:53:30.713Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-25T11:57:24.138Z",
+      "by": "animator",
+      "message": "Animasi doodle 7 adegan ditulis (percobaan ke-1)"
+    },
+    {
+      "time": "2026-12-25T11:57:46.583Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
     }
   ],
-  "note": "Suara berhenti di beat 1: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara AI gratis hari ini sudah habis (±10 adegan per model per hari); terisi lagi besok pukul 15.00 WIB (±21 jam 17 menit lagi)",
+  "note": "Reel & carousel siap ditonton",
   "script": {
     "title": "Niatnya 5 Menit, Tahu-tahu Jam 1 Malam: Umur yang Terasa Cuma Sehari (HR. Bukhari 6412 & QS. Al-Mu'minun: 112–114)",
     "beats": [
@@ -313,5 +358,39 @@
         "waktuluang"
       ]
     }
+  },
+  "audio": [
+    "suara-1-my2tk9yp.wav",
+    "suara-2-my2tkqq2.wav",
+    "suara-3-my2tl2z4.wav",
+    "suara-4-my2tlbd7.wav",
+    "suara-5-my2tm8o3.wav",
+    "suara-6-my2xm5rp.wav",
+    "suara-7-my2xmbmf.wav"
+  ],
+  "audioSeconds": [
+    8.130958333333334,
+    11.490958333333333,
+    18.850958333333335,
+    11.090958333333333,
+    8.450958333333332,
+    11.650958333333334,
+    4.410958333333333
+  ],
+  "voiceModel": "gemini-2.5-flash-preview-tts",
+  "animationKey": "859e568a",
+  "files": {
+    "reel": "reel.mp4",
+    "slides": [
+      "slide-01.jpg",
+      "slide-02.jpg",
+      "slide-03.jpg",
+      "slide-04.jpg",
+      "slide-05.jpg",
+      "slide-06.jpg",
+      "slide-07.jpg",
+      "slide-08.jpg"
+    ],
+    "carouselZip": "carousel.zip"
   }
 }

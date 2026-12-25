@@ -1,8 +1,8 @@
 {
   "id": "journey-istiqamah-futur-b25o",
-  "status": "idea",
+  "status": "needs_script_approval",
   "created": "2026-12-24T01:13:13.644Z",
-  "updated": "2026-12-24T01:13:13.644Z",
+  "updated": "2026-12-25T10:01:18.766Z",
   "idea": {
     "theme": "istiqamah & futur",
     "feeling": "Ramadan kemarin bisa khatam, tiap malam tarawih, subuh ke masjid. Sekarang mushaf cuma nangkring di rak, buka satu halaman sehari pun nggak. Tiap lihat rak itu rasanya malu, terus mikir 'ya udah, nanti aja tunggu Ramadan lagi'.",
@@ -14,6 +14,175 @@
       "time": "2026-12-24T01:13:13.644Z",
       "by": "riset",
       "message": "Ide: Ramadan kemarin bisa khatam, tiap malam tarawih, subuh ke masjid. Sekarang mushaf cuma nangkring di rak, buka satu halaman sehari pun nggak. Tiap lihat rak itu rasanya malu, terus mikir 'ya udah, nanti aja tunggu Ramadan lagi'."
+    },
+    {
+      "time": "2026-12-25T09:59:03.425Z",
+      "by": "pemilik",
+      "message": "Ide dipilih; mulai ditulis"
+    },
+    {
+      "time": "2026-12-25T09:59:04.143Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-25T10:00:16.306Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-25T10:01:18.766Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
     }
-  ]
+  ],
+  "note": "Naskah siap diperiksa",
+  "script": {
+    "title": "Istiqamah setelah Ramadan: mushaf yang kembali berdebu (QS. Al-Hijr: 99)",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Ramadan kemarin khatam, sekarang mushafnya cuma nangkring di rak? Satu ayat ini bikin kamu mulai lagi.",
+        "onScreen": "Ramadan khatam, sekarang mushafnya cuma nangkring di rak?"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Dulu, sehari bisa satu juz. Sekarang, buka satu halaman pun nggak. Tiap lihat rak itu, rasanya malu. Lalu kita bilang, ya udah, nanti aja, tunggu Ramadan.",
+        "onScreen": "Tiap lihat rak itu malu, lalu bilang: \"nanti aja, tunggu Ramadan\""
+      },
+      {
+        "kind": "verse",
+        "narration": "Allah berfirman: sembahlah Tuhanmu, sampai datang yang yakin, yaitu kematian.",
+        "onScreen": "Ibadah itu sampai akhir, bukan sampai Lebaran",
+        "arabic": "وَاعْبُدْ رَبَّكَ حَتّٰى يَأْتِيَكَ الْيَقِيْنُ",
+        "translation": "dan sembahlah Tuhanmu sampai yakin (ajal) datang kepadamu.",
+        "source": "QS. Al-Hijr: 99"
+      },
+      {
+        "kind": "story",
+        "narration": "Jadi ibadah bukan lomba sebulan. Ini perjalanan panjang, sampai akhir hayat.",
+        "onScreen": "Bukan lomba sebulan. Perjalanan seumur hidup.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Hijr: 99"
+      },
+      {
+        "kind": "story",
+        "narration": "Nabi bilang, amal yang paling Allah cintai, adalah yang rutin, walau sedikit.",
+        "onScreen": "Yang paling Allah cintai: bukan yang meledak, tapi yang tidak putus.",
+        "arabic": "أَحَبُّ الْأَعْمَالِ إِلَى اللهِ أَدْوَمُهَا وَإِنْ قَلَّ",
+        "translation": "Amal yang paling dicintai Allah adalah yang paling rutin dikerjakan, walaupun sedikit.",
+        "source": "HR. Bukhari no. 6464 dan Muslim no. 783, dari Aisyah"
+      },
+      {
+        "kind": "step",
+        "narration": "Jadi, turunkan targetnya. Satu halaman saja, atau lima ayat. Setelah shalat yang waktunya paling longgar.",
+        "onScreen": "Satu halaman, atau lima ayat. Setelah shalat yang paling longgar."
+      },
+      {
+        "kind": "step",
+        "narration": "Lalu pindahkan mushafnya. Taruh dekat sajadah, atau di samping charger HP. Biar terlihat setiap hari.",
+        "onScreen": "Pindahkan mushaf ke dekat sajadah atau charger HP"
+      },
+      {
+        "kind": "cta",
+        "narration": "Tidak perlu menunggu Ramadan. Yuk, mulai lagi hari ini, dan minta Allah menjaga langkah kecil kita.",
+        "onScreen": "Mulai lagi hari ini. Minta Allah menjaga langkah kecilmu."
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Dan sembahlah Tuhanmu sampai yakin (ajal) datang kepadamu.",
+        "source": "QS. Al-Hijr: 99"
+      },
+      {
+        "text": "Al-yaqin dalam ayat ini bermakna kematian, sebagaimana dikatakan Salim bin Abdullah, Mujahid, dan lainnya, dikuatkan hadits tentang Utsman bin Mazh'un dalam Shahih Bukhari.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Hijr: 99"
+      },
+      {
+        "text": "Amal yang paling dicintai Allah adalah yang paling rutin dikerjakan, walaupun sedikit.",
+        "source": "HR. Bukhari no. 6464 dan Muslim no. 783, dari Aisyah"
+      },
+      {
+        "text": "Wahai Abdullah, janganlah engkau seperti si fulan. Dulu ia biasa shalat malam, lalu ia meninggalkannya.",
+        "source": "HR. Bukhari no. 1152 dan Muslim no. 1159, dari Abdullah bin Amr bin Al-Ash"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Ramadan khatam, sekarang mushafnya berdebu?",
+        "body": "Tidak perlu menunggu Ramadan untuk mulai lagi."
+      },
+      {
+        "kind": "body",
+        "title": "Dulu dan sekarang",
+        "body": "Dulu sehari bisa satu juz, sampai khatam. Sekarang buka satu halaman pun nggak. Tiap lihat rak, malu. Lalu bilang, \"nanti aja, tunggu Ramadan.\""
+      },
+      {
+        "kind": "verse",
+        "title": "Sampai kapan beribadah?",
+        "body": "\"Dan sembahlah Tuhanmu sampai yakin (ajal) datang kepadamu.\" Yakin di sini artinya kematian. Ibadah adalah perjalanan seumur hidup, bukan lomba sebulan.",
+        "arabic": "وَاعْبُدْ رَبَّكَ حَتّٰى يَأْتِيَكَ الْيَقِيْنُ",
+        "source": "QS. Al-Hijr: 99; Tafsir Ibnu Katsir"
+      },
+      {
+        "kind": "verse",
+        "title": "Yang Allah cintai",
+        "body": "\"Amal yang paling dicintai Allah adalah yang paling rutin dikerjakan, walaupun sedikit.\"",
+        "arabic": "أَحَبُّ الْأَعْمَالِ إِلَى اللهِ أَدْوَمُهَا وَإِنْ قَلَّ",
+        "source": "HR. Bukhari no. 6464 dan Muslim no. 783"
+      },
+      {
+        "kind": "body",
+        "title": "Nasihat lembut Nabi ﷺ",
+        "body": "Nabi ﷺ pernah menasihati Abdullah bin Amr: jangan seperti si fulan, dulu rajin shalat malam lalu meninggalkannya. Bukan celaan, tapi pengingat: lebih baik kecil tapi terus.",
+        "source": "HR. Bukhari no. 1152 dan Muslim no. 1159"
+      },
+      {
+        "kind": "body",
+        "title": "Yang paling Allah cintai",
+        "body": "Bukan yang meledak, tapi yang tidak putus."
+      },
+      {
+        "kind": "body",
+        "title": "Mulai hari ini",
+        "body": "1. Turunkan target: satu halaman atau lima ayat, setelah shalat yang paling longgar.\n2. Pindahkan mushaf dari rak ke dekat sajadah atau samping charger HP."
+      },
+      {
+        "kind": "cta",
+        "body": "Tidak perlu menunggu Ramadan. Yuk, mulai lagi hari ini, dan minta Allah menjaga langkah kecil kita."
+      }
+    ],
+    "caption": "Ramadan kemarin bisa khatam. Sehari bisa satu juz. Sekarang mushafnya cuma nangkring di rak, dan tiap lihat rak itu ada rasa malu yang diam-diam.\n\nAllah berfirman, \"Dan sembahlah Tuhanmu sampai yakin (ajal) datang kepadamu\" (QS. Al-Hijr: 99). Yakin di sini artinya kematian (Tafsir Ibnu Katsir). Ibadah bukan lomba sebulan, tapi perjalanan seumur hidup.\n\nNabi ﷺ bersabda, amal yang paling dicintai Allah adalah yang paling rutin dikerjakan, walaupun sedikit (HR. Bukhari no. 6464 dan Muslim no. 783). Jadi mulai saja dari satu halaman, atau lima ayat. Taruh mushafnya di tempat yang pasti terlihat setiap hari.\n\nTidak perlu menunggu Ramadan. Mari kita mulai lagi pelan-pelan, dan serahkan kepada Allah agar Allah menjaga hati kita tetap dekat dengan Al-Qur'an.",
+    "hashtags": [
+      "istiqamah",
+      "futur",
+      "setelahramadan",
+      "bacaquran",
+      "tilawah",
+      "alquran",
+      "renunganislami",
+      "nasihatislam",
+      "pengingatdiri",
+      "hijrah",
+      "muslimindonesia",
+      "amalanrutin",
+      "istiqamahbacaquran",
+      "dakwahislam",
+      "tasniejourney"
+    ],
+    "shortTitle": "Ramadan Khatam, Sekarang Mushaf Berdebu? Cara Istiqamah Baca Quran Lagi",
+    "voice": "female"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "Syariat aman: QS. Al-Hijr: 99 (teks Arab dan makna benar), tafsir Ibnu Katsir (al-yaqin = kematian, dikuatkan hadits Utsman bin Mazh'un di Shahih Bukhari) sesuai, HR. Bukhari 6464 & Muslim 783 serta HR. Bukhari 1152 & Muslim 1159 shahih dan nomornya tepat.",
+      "Beat verse (opsional): 'sampai datang yang yakin, yaitu kematian' agak janggal untuk orang awam, dan 'yaitu kematian' terdengar seperti bagian firman. Saran: 'Allah berfirman: sembahlah Tuhanmu sampai datang \"yang yakin\". Maksudnya, sampai kematian datang.'",
+      "Hook (opsional): 'Satu ayat ini bikin kamu mulai lagi' mirip pola hook lama ('Ada satu ayat untukmu', 'Ayat ini menjawabnya') dan belum menyebut perasaan. Alternatif: 'Ramadan kemarin khatam, sekarang mushafnya nangkring di rak? Malu tiap lihat raknya?'",
+      "Beat story 1 (opsional): ganti 'sampai akhir hayat' dengan 'sampai akhir hidup' supaya lebih sehari-hari.",
+      "Carousel (opsional): judul slide 6 'Yang paling Allah cintai' hampir sama dengan slide 4 'Yang Allah cintai'. Pindahkan 'Bukan yang meledak, tapi yang tidak putus' ke slide 4, lalu hapus slide 6 atau beri judul lain."
+    ]
+  }
 }

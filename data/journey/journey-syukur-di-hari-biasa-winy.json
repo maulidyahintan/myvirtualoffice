@@ -1,0 +1,160 @@
+{
+  "id": "journey-syukur-di-hari-biasa-winy",
+  "status": "needs_script_approval",
+  "created": "2026-12-25T01:17:35.230Z",
+  "updated": "2026-12-25T09:52:56.679Z",
+  "idea": {
+    "theme": "syukur di hari biasa",
+    "feeling": "Hari Senin biasa: bangun, kerja, pulang, makan, tidur. Malamnya scroll story teman yang liburan ke Bali, terus aku ngetik di status: 'hidupku gini-gini aja, nggak ada yang spesial'. Padahal hari itu aku makan tiga kali dan pulang dengan selamat.",
+    "angle": "Surat Quraisy itu pendek dan jarang dibahas, tapi isinya justru nikmat yang paling biasa. Allah mengingatkan suku Quraisy pada rutinitas mereka sendiri: perjalanan dagang musim dingin dan musim panas yang terus berulang. Lalu Allah menyebut dua nikmat yang mereka anggap biasa: diberi makan saat lapar, dan diberi rasa aman dari takut. Jadi Allah sendiri yang mengajari kita bahwa 'hari yang gitu-gitu aja' adalah nikmat besar. Bisa makan dan bisa tidur tanpa takut itu bukan hal kecil. Dan cara berterima kasihnya juga disebut di ayat itu: beribadah kepada Allah, Pemilik rumah itu. Yang bisa dilakukan hari ini: (1) Sebelum tidur, sebut tiga hal biasa hari ini satu per satu, misalnya nasi tadi siang, motor yang nggak mogok, dan pintu rumah yang bisa dikunci. Lalu ucapkan 'alhamdulillah' untuk masing-masing. (2) Jadikan shalat Isya malam ini sebagai 'terima kasih' untuk hari yang biasa itu. Shalatlah tepat waktu, jangan ditunda sambil scroll. Catatan untuk penulis naskah: jangan membandingkan atau mengejek orang yang liburan. Fokusnya mengubah cara kita memandang hari sendiri. Visual: tanpa sosok. Cukup piring nasi sederhana di meja, kunci pintu yang diputar saat malam, lalu jalanan pagi yang sepi diterpa cahaya.",
+    "evidence": "QS. Quraisy ayat 1–4: 'Karena kebiasaan orang-orang Quraisy, (yaitu) kebiasaan mereka bepergian pada musim dingin dan musim panas. Maka hendaklah mereka menyembah Tuhan (pemilik) rumah ini (Ka'bah), yang telah memberi makanan kepada mereka untuk menghilangkan lapar dan mengamankan mereka dari rasa takut.' Rujukan tafsir: Tafsir Ibnu Katsir, QS. Quraisy. Allah mengingatkan Quraisy pada nikmat rutin mereka, yaitu perjalanan dagang yang aman, serta rezeki dan rasa aman, lalu memerintahkan mereka membalasnya dengan menyembah Allah saja. Hadits pendamping (opsional): 'Siapa yang pagi harinya merasa aman di tempat tinggalnya, sehat badannya, dan punya makanan untuk hari itu, seakan-akan dunia telah dikumpulkan untuknya.' (HR. Tirmidzi no. 2346, dari Ubaidullah bin Mihshan. Tirmidzi menilainya hasan gharib, dan Al-Albani menghasankannya dalam Shahih Sunan At-Tirmidzi.) CATATAN: derajat hadits ini belum berhasil saya cek langsung di sumber online (sunnah.com menolak akses). Penulis naskah WAJIB mengecek ulang nomor dan derajatnya sebelum tayang. Kalau ragu, buang saja haditsnya. Ayat Quraisy sudah cukup sebagai landasan."
+  },
+  "log": [
+    {
+      "time": "2026-12-25T01:17:35.230Z",
+      "by": "riset",
+      "message": "Ide: Hari Senin biasa: bangun, kerja, pulang, makan, tidur. Malamnya scroll story teman yang liburan ke Bali, terus aku ngetik di status: 'hidupku gini-gini aja, nggak ada yang spesial'. Padahal hari itu aku makan tiga kali dan pulang dengan selamat."
+    },
+    {
+      "time": "2026-12-25T09:51:51.787Z",
+      "by": "pemilik",
+      "message": "Ide dipilih; mulai ditulis"
+    },
+    {
+      "time": "2026-12-25T09:51:52.502Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-25T09:52:56.679Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    }
+  ],
+  "note": "Naskah siap diperiksa",
+  "script": {
+    "title": "Syukur di Hari Biasa: status \"hidupku gini-gini aja\" dan Surat Quraisy",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "\"Hidupku gini-gini aja.\" Ada satu surat pendek, yang bilang sebaliknya.",
+        "onScreen": "\"Hidupku gini-gini aja\"? Surat pendek ini bilang sebaliknya."
+      },
+      {
+        "kind": "feeling",
+        "narration": "Senin biasa. Bangun, kerja, pulang, tidur. Malamnya, lihat story teman yang liburan. Lalu kita ngetik status, nggak ada yang spesial. Padahal hari itu, kita makan tiga kali. Dan pulang dengan selamat.",
+        "onScreen": "Makan tiga kali, pulang selamat, tapi bilang \"nggak ada yang spesial\""
+      },
+      {
+        "kind": "verse",
+        "narration": "Allah mengingatkan orang Quraisy, pada kebiasaan mereka sendiri. Perjalanan dagang, musim dingin dan musim panas. Maka sembahlah Tuhan pemilik Ka'bah. Allah yang memberi mereka makan saat lapar, dan rasa aman dari takut.",
+        "onScreen": "Diberi makan saat lapar, diberi aman dari takut",
+        "arabic": "لِإِيلَافِ قُرَيْشٍ ۝ إِيلَافِهِمْ رِحْلَةَ الشِّتَاءِ وَالصَّيْفِ ۝ فَلْيَعْبُدُوا رَبَّ هَٰذَا الْبَيْتِ ۝ الَّذِي أَطْعَمَهُمْ مِنْ جُوعٍ وَآمَنَهُمْ مِنْ خَوْفٍ",
+        "translation": "Karena kebiasaan orang-orang Quraisy, (yaitu) kebiasaan mereka bepergian pada musim dingin dan musim panas. Maka hendaklah mereka menyembah Tuhan (pemilik) rumah ini (Ka'bah), yang telah memberi makanan kepada mereka untuk menghilangkan lapar dan mengamankan mereka dari rasa takut.",
+        "source": "QS. Quraisy: 1–4"
+      },
+      {
+        "kind": "story",
+        "narration": "Rutinitas yang sama, tiap tahun. Tapi Allah menyebutnya nikmat. Kenyang dan aman, ternyata bukan hal kecil.",
+        "onScreen": "Kenyang dan aman itu bukan hal biasa. Allah sendiri yang menyebutnya nikmat.",
+        "source": "Tafsir Ibnu Katsir, QS. Quraisy"
+      },
+      {
+        "kind": "step",
+        "narration": "Malam ini, sebelum tidur, sebut tiga hal biasa. Nasi tadi siang. Motor yang nggak mogok. Pintu yang bisa dikunci. Ucapkan alhamdulillah, satu per satu.",
+        "onScreen": "Sebelum tidur: sebut 3 hal biasa, ucapkan alhamdulillah"
+      },
+      {
+        "kind": "step",
+        "narration": "Lalu shalat Isya tepat waktu, jangan sambil scroll. Itu cara berterima kasih, yang Allah ajarkan di surat ini.",
+        "onScreen": "Shalat Isya tepat waktu = terima kasih untuk hari yang biasa"
+      },
+      {
+        "kind": "cta",
+        "narration": "Yuk, syukuri hari yang biasa. Karena Allah yang menjaganya.",
+        "onScreen": "Syukuri hari yang biasa. Allah yang menjaganya."
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Karena kebiasaan orang-orang Quraisy, (yaitu) kebiasaan mereka bepergian pada musim dingin dan musim panas. Maka hendaklah mereka menyembah Tuhan (pemilik) rumah ini (Ka'bah), yang telah memberi makanan kepada mereka untuk menghilangkan lapar dan mengamankan mereka dari rasa takut.",
+        "source": "QS. Quraisy: 1–4"
+      },
+      {
+        "text": "Allah mengingatkan Quraisy pada nikmat yang rutin mereka rasakan: perjalanan dagang musim dingin dan musim panas yang aman, rezeki makanan, dan rasa aman. Lalu Allah memerintahkan mereka membalas nikmat itu dengan menyembah Allah saja.",
+        "source": "Tafsir Ibnu Katsir, QS. Quraisy"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "\"Hidupku gini-gini aja\"",
+        "body": "Ada satu surat pendek di Al-Qur'an yang bilang sebaliknya."
+      },
+      {
+        "kind": "body",
+        "title": "Senin yang biasa",
+        "body": "Bangun, kerja, pulang, tidur. Malamnya lihat story teman liburan, lalu kita ngetik: \"nggak ada yang spesial.\" Padahal hari itu kita makan tiga kali, dan pulang dengan selamat."
+      },
+      {
+        "kind": "verse",
+        "title": "Surat Quraisy",
+        "body": "\"...yang telah memberi makanan kepada mereka untuk menghilangkan lapar dan mengamankan mereka dari rasa takut.\"",
+        "arabic": "الَّذِي أَطْعَمَهُمْ مِنْ جُوعٍ وَآمَنَهُمْ مِنْ خَوْفٍ",
+        "source": "QS. Quraisy: 4"
+      },
+      {
+        "kind": "body",
+        "title": "Rutinitas pun nikmat",
+        "body": "Allah mengingatkan Quraisy pada perjalanan dagang mereka yang berulang tiap musim. Hal yang terasa biasa, tapi Allah menyebutnya nikmat: kenyang dan aman. (Tafsir Ibnu Katsir, QS. Quraisy)"
+      },
+      {
+        "kind": "body",
+        "title": "Kenyang dan aman itu bukan hal biasa.",
+        "body": "Allah sendiri yang menyebutnya nikmat."
+      },
+      {
+        "kind": "body",
+        "title": "Malam ini, coba ini",
+        "body": "1. Sebelum tidur, sebut tiga hal biasa hari ini: nasi tadi siang, motor yang nggak mogok, pintu yang bisa dikunci. Ucapkan alhamdulillah untuk masing-masing.\n2. Shalat Isya tepat waktu, jangan sambil scroll. Itu cara berterima kasih yang Allah ajarkan di surat ini."
+      },
+      {
+        "kind": "cta",
+        "body": "Yuk, syukuri hari yang biasa. Karena Allah yang menjaganya."
+      }
+    ],
+    "caption": "Senin biasa. Bangun, kerja, pulang, tidur. Malamnya kita lihat story orang lain, lalu diam-diam berpikir, \"hidupku gini-gini aja.\"\n\nPadahal di Surat Quraisy (QS. Quraisy: 1–4), Allah mengingatkan suku Quraisy pada rutinitas mereka sendiri: perjalanan dagang musim dingin dan musim panas. Lalu Allah menyebut dua nikmat yang sering terasa biasa: diberi makan saat lapar, dan diberi rasa aman dari takut. Allah meminta mereka membalasnya dengan menyembah Allah saja (Tafsir Ibnu Katsir, QS. Quraisy).\n\nJadi hari yang \"gitu-gitu aja\" itu ternyata penuh nikmat. Malam ini, coba sebut tiga hal biasa yang kamu syukuri, lalu shalat Isya tepat waktu sebagai ucapan terima kasih.\n\nSemoga Allah menjadikan hati kita mudah bersyukur. Mari serahkan hari-hari kita kepada Allah, karena Allah yang menjaganya.",
+    "hashtags": [
+      "renunganislami",
+      "syukur",
+      "bersyukur",
+      "alhamdulillah",
+      "suratquraisy",
+      "tafsiralquran",
+      "pengingatdiri",
+      "nasihatislami",
+      "muslimindonesia",
+      "hijrah",
+      "quotesislami",
+      "kajianislam",
+      "ayatalquran",
+      "tasniejourney"
+    ],
+    "shortTitle": "Hidup Gini-Gini Aja? Surat Quraisy Bilang Sebaliknya | Renungan Syukur",
+    "voice": "male"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "Syariat aman. Teks Arab QS. Quraisy: 1–4 benar, terjemahannya sesuai terjemahan Kemenag, dan penjelasan di beat story cocok dengan Tafsir Ibnu Katsir. Ibnu Katsir menjelaskan perjalanan dagang yang aman, makanan, dan rasa aman sebagai nikmat, lalu perintah membalasnya dengan menyembah Allah saja. Hadits Tirmidzi no. 2346 yang derajatnya belum dicek tidak dipakai. Keputusan ini tepat, karena ayat Quraisy sudah cukup sebagai landasan. Tidak ada visual sosok, tidak ada khilafiyah, dan narasi tidak memuat huruf Arab atau transliterasi.",
+      "Hook sudah kuat. Bentuknya potongan kalimat status, hanya 3 kata, langsung kena perasaan penonton, lalu memancing rasa ingin tahu ('surat pendek yang bilang sebaliknya'). Temanya syukur, bukan lelah, jadi menyelingi naskah sebelumnya dengan baik. Kejadiannya juga khas: status malam setelah melihat story liburan teman.",
+      "Saran kecil di beat hook: pola 'Ada satu surat pendek…' agak mirip dengan 'Ada satu panggilan dari Allah' dan 'Ada satu ayat untukmu' di naskah lain. Supaya lebih segar, bisa diganti menjadi: '\"Hidupku gini-gini aja.\" Surat pendek ini justru bilang sebaliknya.'",
+      "Saran kecil di beat feeling: 'Lalu kita ngetik status, nggak ada yang spesial' bisa terdengar ambigu saat dibacakan. Lebih jelas kalau ditulis: 'Lalu kita ngetik status: \"Nggak ada yang spesial.\"'",
+      "Saran kecil di beat story: kaitkan langsung ke hari penonton supaya lebih menyentuh. Misalnya: 'Rutinitas yang sama, tiap tahun. Tapi Allah menyebutnya nikmat. Nasi tadi siang itu, pulang selamat tadi sore itu, juga nikmat.' Tiap kalimat tetap di bawah 12 kata.",
+      "Beat step kedua sudah tepat. Shalat Isya tepat waktu adalah bentuk ibadah, dan ibadah memang cara membalas nikmat yang diperintahkan di ayat 3. Kalimatnya pendek dan mudah dipahami.",
+      "Ajakan penutup lembut, mengajak bersyukur kepada Allah, dan tidak meminta simpan, kirim, like, atau follow. Kalimat 'Kenyang dan aman itu bukan hal biasa' layak di-screenshot. Suara laki-laki cocok dengan materinya. Tidak ada 'Dia' untuk Allah, dan tidak ada kalimat template."
+    ]
+  }
+}

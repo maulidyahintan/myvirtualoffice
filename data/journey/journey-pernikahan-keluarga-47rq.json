@@ -1,8 +1,8 @@
 {
   "id": "journey-pernikahan-keluarga-47rq",
-  "status": "needs_script_approval",
+  "status": "failed",
   "created": "2026-12-22T04:20:31.190Z",
-  "updated": "2026-12-23T11:01:53.149Z",
+  "updated": "2026-12-25T13:05:49.905Z",
   "idea": {
     "theme": "pernikahan & keluarga",
     "feeling": "tiap hari masak, nyuci, ngurus anak, beresin rumah, tapi nggak ada yang lihat. Nggak ada yang bilang makasih. Kadang aku mikir, capekku ini ada artinya nggak sih?",
@@ -29,9 +29,29 @@
       "time": "2026-12-23T11:01:53.149Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-25T13:05:20.949Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui; mengisi suara AI"
+    },
+    {
+      "time": "2026-12-25T13:05:49.712Z",
+      "by": "journey-caption",
+      "message": "Caption ditulis: 9 dari 9 (kata kunci: capek kerja rumah tapi tidak dihargai)"
+    },
+    {
+      "time": "2026-12-25T13:05:49.714Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-25T13:05:49.905Z",
+      "by": "pengisi-suara",
+      "message": "Suara berhenti di beat 1: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara AI gratis hari ini sudah habis; terisi lagi besok pukul 15.00 WIB (±18 jam 54 menit lagi)"
     }
   ],
-  "note": "Naskah siap diperiksa",
+  "note": "Suara berhenti di beat 1: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara AI gratis hari ini sudah habis; terisi lagi besok pukul 15.00 WIB (±18 jam 54 menit lagi)",
   "script": {
     "title": "Kerja rumah yang tak terlihat – QS. Ali 'Imran: 195 (Ummu Salamah)",
     "beats": [
@@ -155,5 +175,87 @@
       "Suara (saran): naskah ini ditujukan untuk istri atau ibu yang mengurus rumah, dan kisahnya tentang perempuan, jadi suara 'female' mungkin lebih menyentuh dan wajar. Suara 'male' tetap bisa dipakai, karena terdengar seperti orang terdekat yang akhirnya melihat kerja ibu atau istri. Silakan dipertimbangkan.",
       "Carousel lengkap dari cover sampai ajakan, dan teks layarnya singkat. Caption dan sumbernya rapi."
     ]
+  },
+  "captions": {
+    "instagram": {
+      "caption": "Rumah sudah rapi lagi malam ini, tapi tak satu pun yang sadar siapa yang merapikannya.\n\nKalau kamu sedang capek kerja rumah tapi tidak dihargai, rasa itu bukan hal kecil. Bangun paling pagi, cuci piring, jemur baju, beresin mainan yang berantakan lagi. Lalu diam-diam bertanya, \"capekku ini ada artinya?\"\n\nPertanyaan yang mirip pernah disampaikan Ummu Salamah ke Nabi ﷺ. Ia tidak mendengar Allah menyebut perempuan soal hijrah. Lalu Allah menjawab: Allah tidak menyia-nyiakan amal siapa pun, laki-laki maupun perempuan (QS. Ali 'Imran: 195; HR. Tirmidzi no. 3023, dishahihkan Al-Albani).\n\nCoba mulai hari ini: sebelum masak, bisikkan dalam hati, \"Ya Allah, ini untuk-Mu.\" Selesai, ucapkan alhamdulillah 🤍\n\nPekerjaan rumah apa yang paling sering tak terlihat di rumahmu?",
+      "hashtags": [
+        "ibumuslimah",
+        "pengingatdiri",
+        "iburumahtangga",
+        "ikhlas",
+        "lelahjadiibu"
+      ]
+    },
+    "tiktok": {
+      "caption": "Capek kerja rumah tapi tidak dihargai? Ada ayat yang turun menjawab rasa ini, lewat pertanyaan Ummu Salamah ke Nabi ﷺ (QS. Ali 'Imran: 195). Kerjaan rumah mana yang paling bikin kamu merasa tak terlihat?",
+      "hashtags": [
+        "pengingatdiri",
+        "iburumahtangga",
+        "lelahjadiibu",
+        "ikhlas"
+      ]
+    },
+    "youtube": {
+      "caption": "Capek kerja rumah tapi tidak dihargai? Banyak ibu rumah tangga merasa lelahnya tak terlihat. Lewat pertanyaan Ummu Salamah, Allah menegaskan bahwa amal siapa pun, laki-laki maupun perempuan, tidak pernah disia-siakan.\n\nSumber: QS. Ali 'Imran: 195; HR. Tirmidzi no. 3023, dishahihkan Al-Albani; Tafsir Ibnu Katsir.",
+      "hashtags": [
+        "iburumahtangga",
+        "lelahjadiibu",
+        "ikhlas"
+      ],
+      "title": "Capek kerja rumah tak dihargai? Ini jawaban Allah"
+    },
+    "facebook": {
+      "caption": "Pagi-pagi sudah di dapur. Siang menjemur baju, sore membereskan mainan yang berantakan lagi. Malamnya rumah rapi, tapi tak ada yang bilang makasih. Rasa capek kerja rumah tapi tidak dihargai ini sering dipendam sendiri.\n\nDulu, Ummu Salamah pernah menyampaikan rasa serupa kepada Nabi ﷺ. Ia berkata tidak mendengar Allah menyebut perempuan sedikit pun soal hijrah. Lalu Allah menurunkan jawabannya: Allah tidak menyia-nyiakan amal siapa pun, laki-laki maupun perempuan (QS. Ali 'Imran: 195; HR. Tirmidzi no. 3023, dishahihkan Al-Albani).\n\nSemoga setiap piring yang kita cuci dan setiap baju yang kita lipat dicatat Allah sebagai amal yang diterima. Aamiin 🤲",
+      "hashtags": [
+        "ibumuslimah",
+        "iburumahtangga",
+        "ikhlas"
+      ]
+    }
+  },
+  "carouselCaptions": {
+    "instagram": {
+      "caption": "Satu ayat untukmu yang capek kerja rumah tapi tidak dihargai, dan kisah Ummu Salamah di baliknya.\n\nSlide-slide ini dibuat untuk dibaca pelan, mungkin saat anak sudah tidur dan dapur akhirnya sepi. Ada pertanyaan seorang perempuan yang dijawab langsung oleh Allah (QS. Ali 'Imran: 195), dan satu kebiasaan kecil yang bisa kamu mulai besok pagi. Geser sampai slide terakhir 🌿\n\nKalau satu kalimat di slide ini harus kamu tempel di dapur, kamu pilih yang mana?",
+      "hashtags": [
+        "muslimah",
+        "renunganislam",
+        "iburumahtangga",
+        "ikhlas",
+        "lelahjadiibu"
+      ]
+    },
+    "facebook": {
+      "caption": "Catatan malam ini untuk teman-teman yang sering capek kerja rumah tapi tidak dihargai.\n\nKadang yang paling berat bukan cucian yang menumpuk. Yang berat itu rasa tak terlihat. Ummu Salamah pernah membawa rasa seperti ini kepada Nabi ﷺ, dan Allah sendiri yang menjawab: amal siapa pun, laki-laki maupun perempuan, tidak akan disia-siakan (QS. Ali 'Imran: 195; HR. Tirmidzi no. 3023, dishahihkan Al-Albani).\n\nYa Allah, jadikan setiap lelah kami di rumah sebagai amal yang Engkau terima, dan tenangkan hati kami saat tak ada yang melihat. Aamiin 🤲",
+      "hashtags": [
+        "ibumuslimah",
+        "iburumahtangga",
+        "ikhlas"
+      ]
+    },
+    "tiktok": {
+      "caption": "Geser pelan-pelan, ada jawaban Allah lewat pertanyaan Ummu Salamah. Kamu biasanya mulai beres-beres jam berapa?",
+      "hashtags": [
+        "pengingatdiri",
+        "iburumahtangga",
+        "lelahjadiibu",
+        "ikhlas"
+      ],
+      "title": "Capek kerja rumah tapi tidak dihargai? Baca ini"
+    },
+    "threads": {
+      "caption": "Rumah rapi itu baru terasa kalau sedang berantakan. Selama rapi, jarang ada yang sadar siapa yang merapikannya. Pernah nggak kamu ngerasa capek kerja rumah tapi tidak dihargai, terus diam-diam mikir \"ini ada artinya nggak sih\"?",
+      "hashtags": [
+        "iburumahtangga"
+      ]
+    },
+    "youtube": {
+      "caption": "Assalamu'alaikum, teman-teman 🤍 Slide kali ini untuk kamu yang capek kerja rumah tapi tidak dihargai. Ada kisah pertanyaan Ummu Salamah ke Nabi ﷺ, jawaban Allah di QS. Ali 'Imran: 195, dan satu niat kecil sebelum mulai beres-beres. Kalau kamu juga sedang belajar ikhlas di rumah, tulis aamiin di kolom komentar ya.",
+      "hashtags": [
+        "iburumahtangga",
+        "ikhlas",
+        "lelahjadiibu"
+      ]
+    }
   }
 }

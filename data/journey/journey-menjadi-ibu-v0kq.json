@@ -2,7 +2,7 @@
   "id": "journey-menjadi-ibu-v0kq",
   "status": "needs_script_approval",
   "created": "2026-12-23T01:13:04.682Z",
-  "updated": "2026-12-23T11:03:14.568Z",
+  "updated": "2026-12-25T09:52:53.251Z",
   "idea": {
     "theme": "menjadi ibu",
     "feeling": "tiap kumpul keluarga atau ketemu ibu-ibu lain, pasti ada yang komentar: 'Anaknya kok kurus? Kok belum bisa ngomong? Kok nggak ASI?' Aku sibuk jelasin ke semua orang, pulangnya kepikiran sampai malam.",
@@ -34,6 +34,26 @@
       "time": "2026-12-23T11:03:14.568Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-25T09:49:54.274Z",
+      "by": "pemilik",
+      "message": "Minta revisi: ubah hook dan validasinya"
+    },
+    {
+      "time": "2026-12-25T09:49:54.950Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-25T09:51:25.308Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-25T09:52:53.251Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
     }
   ],
   "note": "Naskah siap diperiksa",
@@ -42,47 +62,49 @@
     "beats": [
       {
         "kind": "hook",
-        "narration": "\"Anaknya kok kurus, sih?\" Kamu jelaskan panjang lebar. Maryam justru disuruh diam.",
-        "onScreen": "\"Anaknya kok kurus?\" Perlu dijawab semua?"
+        "narration": "\"Anaknya kok kurus?\" Kamu jelasin panjang, pulangnya masih kepikiran. Allah pernah menyuruh Maryam diam.",
+        "onScreen": "\"Anaknya kok kurus?\" Dijelasin panjang, kepikiran semalaman"
       },
       {
         "kind": "feeling",
-        "narration": "Kumpul keluarga, ada saja komentar. Kok belum bisa ngomong? Kok nggak ASI? Kamu jelaskan ke semua orang. Pulangnya, kepikiran sampai malam.",
-        "onScreen": "Sibuk menjelaskan ke semua orang, kepikiran sampai malam"
+        "narration": "Kok belum bisa ngomong? Kok nggak ASI? Kamu senyum, lalu menjelaskan. Padahal yang dikomentari, usahamu tiap hari.",
+        "onScreen": "Yang dikomentari bukan cuma anakmu, tapi usahamu setiap hari"
       },
       {
         "kind": "story",
-        "narration": "Maryam pulang menggendong bayinya. Ia tahu akan dituduh macam-macam. Tapi Allah tidak menyuruhnya menjelaskan.",
+        "narration": "Maryam pulang menggendong bayinya, tahu akan dituduh macam-macam. Tapi Allah tidak menyuruhnya menjelaskan.",
         "onScreen": "Allah tidak menyuruh Maryam menjelaskan",
         "source": "Tafsir Ibnu Katsir, QS. Maryam: 26–27"
       },
       {
         "kind": "verse",
-        "narration": "Kalau kamu bertemu seseorang, katakan, aku sudah bernazar puasa bicara untuk Allah Yang Maha Pengasih. Jadi hari ini, aku tidak bicara dengan siapa pun.",
+        "narration": "Kalau bertemu orang, katakan: aku sudah berjanji pada Allah untuk puasa bicara. Hari ini aku tidak bicara dengan siapa pun.",
         "onScreen": "\"Hari ini aku tidak bicara dengan siapa pun.\"",
         "arabic": "فَإِمَّا تَرَيِنَّ مِنَ الْبَشَرِ أَحَدًا فَقُولِي إِنِّي نَذَرْتُ لِلرَّحْمَٰنِ صَوْمًا فَلَنْ أُكَلِّمَ الْيَوْمَ إِنْسِيًّا",
+        "translation": "Jika engkau melihat seseorang, maka katakanlah, \"Sesungguhnya aku telah bernazar berpuasa untuk Tuhan Yang Maha Pengasih, maka aku tidak akan berbicara dengan siapa pun pada hari ini.\"",
         "source": "QS. Maryam: 26"
       },
       {
         "kind": "story",
-        "narration": "Kaumnya mencela. Maryam cukup menunjuk bayinya. Allah membuat bayi itu bicara, membela ibunya. Itu mukjizat yang hanya terjadi saat itu.",
+        "narration": "Maryam menyampaikannya dengan isyarat. Saat kaumnya mencela, Maryam cukup menunjuk bayinya. Allah membuat bayi itu bicara, membela ibunya. Mukjizat itu khusus untuk Maryam.",
         "onScreen": "Maryam diam. Allah yang membela.",
-        "source": "QS. Maryam: 27–30; Tafsir Ibnu Katsir, QS. Maryam: 27–33"
+        "source": "QS. Maryam: 27–30; Tafsir Ibnu Katsir, QS. Maryam: 26–33"
       },
       {
         "kind": "step",
-        "narration": "Coba siapkan satu jawaban pendek. Insya Allah, makasih ya perhatiannya. Lalu berhenti. Tenagamu lebih berguna untuk anakmu.",
-        "onScreen": "Tidak semua komentar butuh penjelasanmu"
+        "narration": "Kita tidak diminta puasa bicara. Yang kita tiru sikapnya: berhenti membela diri. Siapkan satu jawaban pendek. Insya Allah, makasih ya perhatiannya. Lalu berhenti.",
+        "onScreen": "Tidak semua komentar butuh penjelasanmu",
+        "source": "Tafsir Ibnu Katsir, QS. Maryam: 26; HR. Bukhari no. 6704"
       },
       {
         "kind": "step",
-        "narration": "Malamnya, jangan diputar ulang di kepala. Ceritakan kesalnya kepada Allah, dalam doa.",
+        "narration": "Malamnya, ceritakan kesalnya kepada Allah. Jangan diputar ulang di kepala.",
         "onScreen": "Kesalnya ceritakan ke Allah, bukan diputar di kepala"
       },
       {
         "kind": "cta",
-        "narration": "Yuk, serahkan penilaian orang kepada Allah. Biar hati lebih tenang.",
-        "onScreen": "Serahkan penilaian orang kepada Allah"
+        "narration": "Yuk, serahkan penilaian orang kepada Allah. Allah yang paling tahu usahamu untuk anakmu.",
+        "onScreen": "Allah yang paling tahu usahamu untuk anakmu"
       }
     ],
     "evidences": [
@@ -106,13 +128,13 @@
     "slides": [
       {
         "kind": "cover",
-        "title": "\"Anaknya kok kurus?\"",
-        "body": "Kok belum bisa ngomong? Kok nggak ASI? Haruskah semua komentar itu kita jawab?"
+        "title": "Satu komentar, kepikiran semalaman",
+        "body": "\"Anaknya kok kurus?\" \"Kok belum bisa ngomong?\" Haruskah semua komentar soal anak kita jawab?"
       },
       {
         "kind": "body",
-        "title": "Ini sering terjadi",
-        "body": "Tiap kumpul keluarga, ada saja yang berkomentar. Kita menjelaskan ke satu orang, lalu ke orang berikutnya. Sampai di rumah, kalimat mereka masih terngiang sampai malam."
+        "title": "Kenapa rasanya sakit",
+        "body": "Kita tersenyum, lalu menjelaskan satu per satu. Sampai di rumah, kalimat itu masih terngiang. Rasanya sakit, karena yang dikomentari adalah usaha kita setiap hari."
       },
       {
         "kind": "body",
@@ -122,14 +144,14 @@
       },
       {
         "kind": "verse",
-        "body": "\"Jika kamu melihat seseorang, katakanlah: aku sudah bernazar puasa bicara untuk Allah Yang Maha Pengasih. Jadi hari ini aku tidak akan bicara dengan siapa pun.\"",
+        "body": "\"Jika engkau melihat seseorang, maka katakanlah, 'Sesungguhnya aku telah bernazar berpuasa untuk Tuhan Yang Maha Pengasih, maka aku tidak akan berbicara dengan siapa pun pada hari ini.'\"",
         "arabic": "فَإِمَّا تَرَيِنَّ مِنَ الْبَشَرِ أَحَدًا فَقُولِي إِنِّي نَذَرْتُ لِلرَّحْمَٰنِ صَوْمًا فَلَنْ أُكَلِّمَ الْيَوْمَ إِنْسِيًّا",
         "source": "QS. Maryam: 26"
       },
       {
         "kind": "body",
         "title": "Maryam diam, Allah yang membela",
-        "body": "Kaumnya mencela. Maryam cukup menunjuk bayinya. Allah membuat bayi itu bicara, membela ibunya. Itu mukjizat yang hanya terjadi saat itu. Yang kita tiru bukan puasa bicaranya, tapi sikapnya: tidak sibuk membela diri, dan menyerahkan pembelaan kepada Allah.",
+        "body": "Maryam menyampaikannya dengan isyarat. Kaumnya mencela, Maryam cukup menunjuk bayinya. Allah membuat bayi itu bicara, membela ibunya. Mukjizat itu khusus untuk Maryam. Yang kita tiru bukan puasa bicaranya, tapi sikapnya: berhenti membela diri.",
         "source": "QS. Maryam: 27–30; Tafsir Ibnu Katsir, QS. Maryam: 26–33; HR. Bukhari no. 6704"
       },
       {
@@ -144,10 +166,10 @@
       },
       {
         "kind": "cta",
-        "body": "Yuk, serahkan penilaian orang kepada Allah. Biar hati lebih tenang."
+        "body": "Yuk, serahkan penilaian orang kepada Allah. Allah yang paling tahu usahamu untuk anakmu."
       }
     ],
-    "caption": "\"Anaknya kok kurus?\" \"Kok belum bisa ngomong?\" \"Kok nggak ASI?\" Satu per satu kita jawab, sampai lelah sendiri. Pulangnya, komentar itu masih terngiang sampai malam.\n\nMaryam pernah pulang menggendong bayinya, dan ia tahu kaumnya akan menuduh macam-macam. Allah tidak menyuruhnya menjelaskan ke setiap orang. Allah menyuruhnya puasa bicara (QS. Maryam: 26). Ketika kaumnya mencela, Maryam cukup menunjuk bayinya, lalu Allah membuat bayi itu bicara membela ibunya. Itu mukjizat yang hanya terjadi saat itu (QS. Maryam: 27–30; Tafsir Ibnu Katsir).\n\nYang kita tiru bukan puasa bicaranya, karena puasa bicara tidak disyariatkan untuk umat Nabi Muhammad ﷺ (Tafsir Ibnu Katsir, QS. Maryam: 26; HR. Bukhari no. 6704). Yang kita tiru adalah sikapnya: tidak sibuk membela diri, dan menyerahkan pembelaan kepada Allah. Cukup satu jawaban pendek yang sopan, lalu simpan tenaga untuk anak kita.\n\nMalam ini, ceritakan rasa kesal itu kepada Allah dalam doa. Yuk, serahkan penilaian orang kepada Allah, karena Allah yang paling tahu usaha kita sebagai orang tua.",
+    "caption": "\"Anaknya kok kurus?\" \"Kok belum bisa ngomong?\" \"Kok nggak ASI?\" Satu per satu kita jawab, sampai lelah sendiri. Pulangnya, komentar itu masih terngiang sampai malam.\n\nMaryam pernah pulang menggendong bayinya, dan ia tahu kaumnya akan menuduh macam-macam. Allah tidak menyuruhnya menjelaskan ke setiap orang. Allah menyuruhnya puasa bicara (QS. Maryam: 26). Ketika kaumnya mencela, Maryam cukup menunjuk bayinya, lalu Allah membuat bayi itu bicara membela ibunya. Itu mukjizat yang khusus untuk Maryam (QS. Maryam: 27–30; Tafsir Ibnu Katsir).\n\nYang kita tiru bukan puasa bicaranya, karena puasa bicara tidak disyariatkan untuk umat Nabi Muhammad ﷺ (Tafsir Ibnu Katsir, QS. Maryam: 26; HR. Bukhari no. 6704). Yang kita tiru adalah sikapnya: berhenti membela diri, dan menyerahkan pembelaan kepada Allah. Cukup satu jawaban pendek yang sopan, lalu simpan tenaga untuk anak kita.\n\nMalam ini, ceritakan rasa kesal itu kepada Allah dalam doa. Yuk, serahkan penilaian orang kepada Allah, karena Allah yang paling tahu usaha kita sebagai orang tua.",
     "hashtags": [
       "renunganislami",
       "ibumuda",
@@ -172,15 +194,13 @@
     "shariaScore": 9,
     "shareScore": 8,
     "notes": [
-      "Syariat: Arab & makna QS. Maryam: 26 sesuai; tafsir puasa = menahan bicara (Ibnu Katsir) benar; HR. Bukhari no. 6704 (Abu Israil) tepat; mukjizat tidak digeneralisasi ke bayi kita. Aman.",
-      "Beat story 1 (opsional): 'Ia tahu akan dituduh macam-macam' didukung QS. Maryam: 23. Tambahkan ke source: 'QS. Maryam: 23; Tafsir Ibnu Katsir, QS. Maryam: 23–27'.",
-      "Beat story 2 (disarankan): reel belum menyebut puasa bicara tidak disyariatkan untuk kita. Ganti kalimat terakhir jadi 'Itu mukjizat khusus. Yang kita ambil sikapnya, bukan puasa bicaranya.'",
-      "Visual: jangan ada sosok perempuan/bayi yang digendong; pakai jalan setapak gurun, kain bedong tanpa sosok, langit senja.",
-      "Beat verse: kalimat ±15 kata, pecah jadi 'Kalau kamu bertemu seseorang, katakan begini. Aku sudah bernazar puasa bicara untuk Allah Yang Maha Pengasih. Jadi hari ini, aku tidak bicara dengan siapa pun.'",
-      "Surat Maryam sudah dipakai di postingan menunggu anak (ayat 4). Ayat/kisah/masalah berbeda jadi lolos, tapi jangan pakai surat Maryam lagi dalam waktu dekat.",
-      "Voice: male masih wajar, tapi sasaran dan sudut pandang ibu; pertimbangkan 'female' agar lebih relate.",
-      "Beat step 1 (opsional): jawaban 'Insya Allah, makasih ya perhatiannya' agak janggal untuk 'Anaknya kok kurus?'. Alternatif: 'Iya, lagi diusahakan. Makasih ya perhatiannya.'",
-      "Hook kuat: potongan percakapan (bentuk baru), kalimat pertama 4 kata, total 12 kata, beri alasan menonton. Tanpa kalimat template; CTA lembut tanpa minta share/like."
+      "Syariat: Teks Arab QS. Maryam: 26 (bagian akhir ayat) cocok dengan mushaf, dan maknanya di narasi setia. HR. Bukhari no. 6704 (kisah Abu Israil) shahih dan nomornya benar. Isyarat Maryam dan bicaranya bayi Isa untuk membela ibunya sesuai Tafsir Ibnu Katsir. Pernyataan 'mukjizat itu khusus untuk Maryam' sudah menjaga kesetiaan dalil.",
+      "Visual beat 3 & beat 5 (wajib dijaga saat produksi): jangan tampilkan sosok perempuan, tangan yang menggendong, atau siluet ibu dan bayi. Cukup jalan setapak di gurun, kain bedong putih yang tertiup angin tanpa bayi di dalamnya, dan langit senja.",
+      "Hook kuat: potongan komentar '\"Anaknya kok kurus?\"' (3 kata), seluruh hook 13 kata. Bentuknya berbeda dari tiga naskah terbaru yang memakai pola '… pernah di posisi ini'.",
+      "Catatan orisinalitas: surat Maryam sudah dipakai di naskah pohon kurma (rujukan tafsirnya 23–26). Sudut naskah ini jelas berbeda (diam dan berhenti membela diri), jadi masih lolos. Naskah berikutnya sebaiknya jangan memakai surat Maryam dulu.",
+      "Opsional, suara: tema ini khas pengalaman ibu, dan beat 4 berisi ucapan Maryam dengan kata 'aku'. Suara 'female' mungkin terasa lebih pas.",
+      "Opsional, beat 6: pisahkan jawaban contoh dengan jelas agar TTS tidak membacanya menyatu: 'Siapkan satu jawaban pendek. Misalnya, \"Insya Allah, makasih ya perhatiannya.\" Lalu berhenti.'",
+      "Opsional, slide 5: isinya padat. Pindahkan kalimat 'Yang kita tiru bukan puasa bicaranya, tapi sikapnya: berhenti membela diri.' ke awal slide 6 supaya slide 5 lebih mudah dibaca sekilas."
     ]
   }
 }

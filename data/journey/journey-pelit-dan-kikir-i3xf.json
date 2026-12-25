@@ -2,7 +2,7 @@
   "id": "journey-pelit-dan-kikir-i3xf",
   "status": "ready",
   "created": "2026-12-20T08:11:55.875Z",
-  "updated": "2026-12-23T15:02:41.271Z",
+  "updated": "2026-12-25T01:16:28.603Z",
   "idea": {
     "theme": "pelit dan kikir",
     "feeling": "pernah ga sih mikir, sayang uangnya mau diamalin, sayang uangnya buat bantu…",
@@ -135,6 +135,11 @@
       "time": "2026-12-23T14:06:03.875Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 3 acara"
+    },
+    {
+      "time": "2026-12-25T01:16:27.209Z",
+      "by": "spreadsheet",
+      "message": "Centang diperbarui dari Google Spreadsheet"
     }
   ],
   "script": {
@@ -378,9 +383,18 @@
   },
   "carouselAt": "2026-12-27T12:00",
   "posted": {
+    "instagram": {
+      "at": "2026-12-25T01:16:27.209Z"
+    },
+    "tiktok": {
+      "at": "2026-12-25T01:16:27.209Z"
+    },
     "youtube": {
       "at": "2026-12-21T15:31:24.037Z",
       "url": "https://www.youtube.com/shorts/20Ctqm0Jh68"
+    },
+    "facebook": {
+      "at": "2026-12-25T01:16:27.209Z"
     }
   },
   "drive": {
@@ -411,5 +425,6 @@
   "youtubeViews": {
     "count": 0,
     "at": "2026-12-23T15:02:41.036Z"
-  }
+  },
+  "carouselPosted": {}
 }

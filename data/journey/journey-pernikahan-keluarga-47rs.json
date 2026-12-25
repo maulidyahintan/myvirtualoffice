@@ -1,8 +1,8 @@
 {
   "id": "journey-pernikahan-keluarga-47rs",
-  "status": "needs_script_approval",
+  "status": "needs_review",
   "created": "2026-12-22T04:20:31.192Z",
-  "updated": "2026-12-23T11:02:02.783Z",
+  "updated": "2026-12-25T09:57:57.494Z",
   "idea": {
     "theme": "pernikahan & keluarga",
     "feeling": "nikah udah beberapa tahun, tapi rumah rasanya dingin. Ngobrol sama suami cuma soal tagihan dan jadwal anak. Aku kangen rumah yang hangat, tapi nggak tahu mulai dari mana",
@@ -29,9 +29,44 @@
       "time": "2026-12-23T11:02:02.783Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-25T09:50:53.615Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui; mengisi suara AI"
+    },
+    {
+      "time": "2026-12-25T09:51:27.356Z",
+      "by": "journey-caption",
+      "message": "Caption ditulis: 9 dari 9 (kata kunci: doa agar rumah tangga harmonis)"
+    },
+    {
+      "time": "2026-12-25T09:51:27.359Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-25T09:53:06.741Z",
+      "by": "pengisi-suara",
+      "message": "6 beat sudah bersuara"
+    },
+    {
+      "time": "2026-12-25T09:53:06.742Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-25T09:57:35.008Z",
+      "by": "animator",
+      "message": "Animasi doodle 6 adegan ditulis (percobaan ke-1)"
+    },
+    {
+      "time": "2026-12-25T09:57:57.494Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
     }
   ],
-  "note": "Naskah siap diperiksa",
+  "note": "Reel & carousel siap ditonton",
   "script": {
     "title": "Rumah terasa dingin, obrolan dengan pasangan cuma soal tagihan: doa penyejuk mata (QS. Al-Furqan: 74)",
     "beats": [
@@ -163,5 +198,119 @@
       "Bagian yang kuat dan layak di-screenshot: 'Serumah, sekamar, tapi rasanya seperti teman sekos.' dan 'Sudah sering menuntutnya. Sudahkah sekali saja mendoakannya?' Ajakan penutup lembut, mengajak kembali kepada Allah, dan tidak meminta share atau like.",
       "Kalimat template tidak ada. Semua menyebut 'Allah', bukan 'Dia', di narasi, teks layar, slide, dan caption (kata 'Dia' hanya ada di terjemahan pada evidences, dan bagian itu tidak tampil)."
     ]
+  },
+  "captions": {
+    "instagram": {
+      "caption": "Serumah, sekamar, tapi obrolan seharian cuma \"Token udah diisi?\" \"Udah.\" Lalu hening lagi.\n\nKalau kamu sedang mencari doa agar rumah tangga harmonis lagi, video ini untuk rumah yang mulai terasa dingin. Nikah sudah beberapa tahun. Yang dibahas cuma cicilan dan jadwal anak. Duduk berdua, tapi sibuk HP masing-masing.\n\nAllah sendiri mengabadikan doa hamba-hamba pilihan-Nya: minta pasangan dan anak sebagai penyejuk mata (QS. Al-Furqan: 74). Hasan Al-Bashri menjelaskan, penyejuk mata itu saat kita melihat keluarga kita taat kepada Allah. Bukan rumah sempurna seperti di media sosial (Tafsir Ibnu Katsir, QS. Al-Furqan: 74).\n\nMalam ini, setelah shalat atau sebelum tidur, baca doa ini sekali. Sebut nama pasangan dan anakmu dalam hati. Doakan dia dulu, sebelum menuntutnya 🤍\n\nKapan terakhir kali kalian ngobrol berdua tanpa bahas tagihan?",
+      "hashtags": [
+        "doarumahtangga",
+        "rumahtangga",
+        "qurrotaayun",
+        "pengingatdiri",
+        "muslimah"
+      ]
+    },
+    "tiktok": {
+      "caption": "Doa agar rumah tangga harmonis lagi, saat obrolan sama pasangan cuma soal token dan cicilan. Allah ajarkan doanya di QS. Al-Furqan: 74. Kamu lebih sering menuntut pasangan, atau mendoakannya?",
+      "hashtags": [
+        "doarumahtangga",
+        "rumahtanggahambar",
+        "suamiistri",
+        "pengingatdiri"
+      ]
+    },
+    "youtube": {
+      "caption": "Rumah tangga terasa hambar? Obrolan dengan pasangan cuma soal token, cicilan, dan jadwal anak. Ini doa agar rumah tangga harmonis yang Allah ajarkan sendiri: doa penyejuk mata untuk pasangan dan anak (qurrota a'yun), plus satu langkah kecil yang bisa kamu mulai malam ini.\n\nSumber: QS. Al-Furqan: 74; Tafsir Ibnu Katsir, QS. Al-Furqan: 74 (penjelasan Hasan Al-Bashri)",
+      "hashtags": [
+        "doarumahtangga",
+        "qurrotaayun",
+        "rumahtangga"
+      ],
+      "title": "Doa agar rumah tangga harmonis saat obrolan cuma tagihan"
+    },
+    "facebook": {
+      "caption": "Pagi berangkat kerja, sore jemput anak, malam bayar tagihan. Lalu suatu hari kita sadar, obrolan dengan pasangan tinggal \"Token udah diisi?\" \"Udah.\" Duduk berdua di ruang tengah, tapi masing-masing sibuk dengan HP. Kangen rumah yang hangat seperti dulu, tapi bingung mulai dari mana.\n\nAllah sendiri mengajarkan doa agar rumah tangga harmonis, doa hamba-hamba pilihan-Nya: \"Ya Tuhan kami, jadikan pasangan dan anak kami penyejuk mata, dan jadikan kami teladan bagi orang yang bertakwa.\" (QS. Al-Furqan: 74). Hasan Al-Bashri menjelaskan, penyejuk mata itu saat kita melihat pasangan dan anak taat kepada Allah, bukan rumah yang sempurna (Tafsir Ibnu Katsir, QS. Al-Furqan: 74).\n\nMalam ini, coba baca doa ini sekali setelah shalat. Sebut nama pasangan dan anakmu dalam hati. Semoga Allah menghangatkan kembali rumah kita semua. Aamiin 🤲",
+      "hashtags": [
+        "doarumahtangga",
+        "keluargasakinah",
+        "qurrotaayun"
+      ]
+    }
+  },
+  "carouselCaptions": {
+    "instagram": {
+      "caption": "Doa agar rumah tangga harmonis dari QS. Al-Furqan: 74, arti \"penyejuk mata\" yang sebenarnya, dan satu langkah kecil untuk malam ini 🌿\n\nRumah tidak langsung dingin dalam sehari. Pelan-pelan obrolan berubah jadi laporan: cicilan, tagihan, jadwal anak. Slide ini mengingatkan bahwa rasa cinta dan kasih sayang itu Allah yang menumbuhkan (QS. Ar-Rum: 21), jadi kehangatan boleh kita minta lagi.\n\nGeser pelan-pelan sampai slide keenam. Ada satu pertanyaan yang mungkin perlu kita jawab jujur.\n\nKamu tim yang langsung ajak ngobrol pasangan, atau yang mulai dari doa dulu?",
+      "hashtags": [
+        "doarumahtangga",
+        "rumahtangga",
+        "qurrotaayun",
+        "pengingatdiri",
+        "muslimah"
+      ]
+    },
+    "facebook": {
+      "caption": "Ada satu catatan yang ingin saya bagikan malam ini, untuk siapa saja yang merasa rumahnya mulai sepi walau penghuninya lengkap. Obrolan dengan pasangan tinggal soal tagihan. Kita kangen yang dulu, tapi gengsi atau bingung harus mulai dari mana.\n\nTernyata Allah sudah mengajarkan doa agar rumah tangga harmonis lewat lisan hamba-hamba pilihan-Nya (QS. Al-Furqan: 74). Penyejuk mata itu, kata Hasan Al-Bashri, saat kita melihat keluarga kita taat kepada Allah (Tafsir Ibnu Katsir, QS. Al-Furqan: 74). Dan rasa cinta serta kasih sayang antara suami dan istri pun Allah yang menjadikannya (QS. Ar-Rum: 21).\n\nJadi sebelum menuntut, yuk doakan dia dulu. Ya Allah, hangatkan kembali rumah kami, dan jadikan pasangan serta anak kami penyejuk mata. Aamiin 🤲",
+      "hashtags": [
+        "doarumahtangga",
+        "keluargasakinah",
+        "suamiistri"
+      ]
+    },
+    "tiktok": {
+      "caption": "Geser sampai slide terakhir, ada langkah kecil untuk malam ini. Obrolan kalian hari ini soal apa selain tagihan?",
+      "hashtags": [
+        "doarumahtangga",
+        "rumahtanggahambar",
+        "qurrotaayun",
+        "pengingatdiri"
+      ],
+      "title": "Doa agar rumah tangga harmonis saat rumah terasa dingin"
+    },
+    "threads": {
+      "caption": "Nikah sudah beberapa tahun, dan obrolan kami seharian ternyata cuma \"Token udah diisi?\" \"Udah.\" Lalu aku sadar, aku lebih sering menuntut pasangan daripada mendoakannya. Allah mengajarkan doa penyejuk mata di QS. Al-Furqan: 74, dan malam ini aku mau mulai dari situ. Kamu pernah merasa rumah sendiri jadi dingin? Apa yang akhirnya menghangatkannya lagi?",
+      "hashtags": [
+        "rumahtangga"
+      ]
+    },
+    "youtube": {
+      "caption": "Assalamu'alaikum, teman-teman Tasnie Journey 🤍 Kali ini slide-nya tentang doa agar rumah tangga harmonis, untuk rumah yang obrolannya mulai tinggal soal cicilan dan tagihan. Isinya doa penyejuk mata dari QS. Al-Furqan: 74, arti penyejuk mata menurut Hasan Al-Bashri, dan pengingat bahwa rasa cinta itu Allah yang menumbuhkan (QS. Ar-Rum: 21). Tulis di kolom komentar: apa satu hal kecil yang bikin rumahmu terasa hangat?",
+      "hashtags": [
+        "doarumahtangga",
+        "qurrotaayun",
+        "keluargasakinah"
+      ]
+    }
+  },
+  "audio": [
+    "suara-1-my2t9nnt.wav",
+    "suara-2-my2t9v2i.wav",
+    "suara-3-my2ta2yj.wav",
+    "suara-4-my2tb5a7.wav",
+    "suara-5-my2tbdhw.wav",
+    "suara-6-my2tbhkk.wav"
+  ],
+  "audioSeconds": [
+    7.450958333333333,
+    15.370958333333334,
+    13.610958333333333,
+    19.850958333333335,
+    14.250958333333333,
+    4.330958333333333
+  ],
+  "voiceModel": "gemini-2.5-flash-preview-tts",
+  "animationKey": "03464ecd",
+  "files": {
+    "reel": "reel.mp4",
+    "slides": [
+      "slide-01.jpg",
+      "slide-02.jpg",
+      "slide-03.jpg",
+      "slide-04.jpg",
+      "slide-05.jpg",
+      "slide-06.jpg",
+      "slide-07.jpg",
+      "slide-08.jpg"
+    ],
+    "carouselZip": "carousel.zip"
   }
 }

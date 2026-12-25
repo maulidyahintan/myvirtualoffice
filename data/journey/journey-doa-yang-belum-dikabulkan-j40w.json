@@ -1,8 +1,8 @@
 {
   "id": "journey-doa-yang-belum-dikabulkan-j40w",
-  "status": "failed",
+  "status": "needs_review",
   "created": "2026-12-19T01:25:08.000Z",
-  "updated": "2026-12-23T10:30:35.958Z",
+  "updated": "2026-12-24T09:58:24.814Z",
   "idea": {
     "theme": "doa yang belum dikabulkan",
     "feeling": "aku capek berharap. Tiap kali mulai yakin, kecewa lagi. Sekarang aku takut berdoa yang besar-besar, takut sakit hati lagi kalau nggak terjadi",
@@ -174,9 +174,54 @@
       "time": "2026-12-23T10:30:35.958Z",
       "by": "pengisi-suara",
       "message": "Suara berhenti di beat 6: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 29 menit lagi)"
+    },
+    {
+      "time": "2026-12-24T09:22:04.952Z",
+      "by": "pemilik",
+      "message": "Dilanjutkan dari langkah terakhir"
+    },
+    {
+      "time": "2026-12-24T09:22:06.031Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-24T09:22:22.333Z",
+      "by": "pengisi-suara",
+      "message": "Suara berhenti di beat 6: Google membalas tanpa suara, sudah dicoba 2 kali (alasan dari Google: SAFETY). Ini bukan karena jatah habis; biasanya berhasil kalau dicoba lagi beberapa menit kemudian, atau ubah sedikit kalimat adegannya"
+    },
+    {
+      "time": "2026-12-24T09:52:37.976Z",
+      "by": "pemilik",
+      "message": "Dilanjutkan dari langkah terakhir"
+    },
+    {
+      "time": "2026-12-24T09:52:38.981Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-24T09:52:52.774Z",
+      "by": "pengisi-suara",
+      "message": "7 beat sudah bersuara"
+    },
+    {
+      "time": "2026-12-24T09:52:52.775Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-24T09:57:54.489Z",
+      "by": "animator",
+      "message": "Animasi doodle 7 adegan ditulis (percobaan ke-1)"
+    },
+    {
+      "time": "2026-12-24T09:58:24.814Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
     }
   ],
-  "note": "Suara berhenti di beat 6: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 29 menit lagi)",
+  "note": "Reel & carousel siap ditonton",
   "script": {
     "title": "Doa Jadi Kecil karena Takut Kecewa: Harapan Nabi Ya'qub (QS. Yusuf 83–87), revisi bahasa lebih runtut",
     "beats": [
@@ -422,8 +467,8 @@
     "suara-3-mxzzrn43.wav",
     "suara-4-mxzzrssm.wav",
     "suara-5-mxzzrzm3.wav",
-    null,
-    null
+    "suara-6-my1dv7op.wav",
+    "suara-7-my1dvc4j.wav"
   ],
   "audioSeconds": [
     8.36,
@@ -431,8 +476,23 @@
     17.32,
     11,
     15.48,
-    null,
-    null
+    13.44,
+    9.48
   ],
-  "voiceModel": "gemini-3.1-flash-tts-preview"
+  "voiceModel": "gemini-3.1-flash-tts-preview",
+  "animationKey": "075c4960",
+  "files": {
+    "reel": "reel.mp4",
+    "slides": [
+      "slide-01.jpg",
+      "slide-02.jpg",
+      "slide-03.jpg",
+      "slide-04.jpg",
+      "slide-05.jpg",
+      "slide-06.jpg",
+      "slide-07.jpg",
+      "slide-08.jpg"
+    ],
+    "carouselZip": "carousel.zip"
+  }
 }

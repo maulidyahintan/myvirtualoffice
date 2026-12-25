@@ -1,8 +1,8 @@
 {
   "id": "journey-jadilah-orang-tua-yang-baik-ungf",
-  "status": "ready",
+  "status": "posted",
   "created": "2026-12-19T01:06:06.783Z",
-  "updated": "2026-12-23T15:02:41.274Z",
+  "updated": "2026-12-24T06:43:58.204Z",
   "idea": {
     "theme": "jadilah orang tua yang baik",
     "feeling": "pernah ga sih kamu pengen banget jadiin anak yg terbaik, pengen dia bisa ini…",
@@ -205,6 +205,11 @@
       "time": "2026-12-23T14:01:55.334Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 3 acara"
+    },
+    {
+      "time": "2026-12-24T06:43:56.478Z",
+      "by": "spreadsheet",
+      "message": "Centang diperbarui dari Google Spreadsheet"
     }
   ],
   "script": {
@@ -486,7 +491,23 @@
   },
   "postingPlan": "evening",
   "carouselAt": "2026-12-24T12:00",
-  "carouselPosted": {},
+  "carouselPosted": {
+    "instagram": {
+      "at": "2026-12-24T06:43:56.478Z"
+    },
+    "tiktok": {
+      "at": "2026-12-24T06:43:56.478Z"
+    },
+    "youtube": {
+      "at": "2026-12-24T06:43:56.478Z"
+    },
+    "facebook": {
+      "at": "2026-12-24T06:43:56.478Z"
+    },
+    "threads": {
+      "at": "2026-12-24T06:43:56.478Z"
+    }
+  },
   "note": "Reel & carousel dirender ulang; status tetap",
   "youtubeViews": {
     "count": 1199,

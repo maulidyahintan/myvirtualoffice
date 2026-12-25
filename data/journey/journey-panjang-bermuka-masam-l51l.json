@@ -1,0 +1,247 @@
+{
+  "id": "journey-panjang-bermuka-masam-l51l",
+  "status": "failed",
+  "format": "long",
+  "sourceId": "journey-bermuka-masam-ousc",
+  "created": "2026-12-25T11:52:35.529Z",
+  "updated": "2026-12-25T13:04:10.669Z",
+  "idea": {
+    "theme": "bermuka masam",
+    "feeling": "terkadang kita suka bilang, ohh maaf saya ga bisa muka dua. padahal dalam…",
+    "angle": "",
+    "evidence": "",
+    "ownerNotes": "terkadang kita suka bilang, ohh maaf saya ga bisa muka dua. padahal dalam agama, kita tidak boleh menunjukkan rasa / perasaan tidak suka kita. kita tetap harus tersenyum atau berlaku baik. meskipun ke orang yang tidak kita suka. ada ayat ayat qurannya ga ?"
+  },
+  "log": [
+    {
+      "time": "2026-12-25T11:52:35.529Z",
+      "by": "pemilik",
+      "message": "Video YouTube panjang dari reel \"Bermuka Masam: Tetap Baik pada Orang yang Tak Disukai Bukan Muka Dua (QS. Fushshilat: 34)\""
+    },
+    {
+      "time": "2026-12-25T11:52:35.530Z",
+      "by": "pemilik",
+      "message": "Diminta dari halaman reel; mulai ditulis"
+    },
+    {
+      "time": "2026-12-25T11:52:36.279Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-25T11:54:04.440Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-25T11:55:36.780Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-2"
+    },
+    {
+      "time": "2026-12-25T11:56:56.087Z",
+      "by": "orchestrator",
+      "message": "Batas revisi otomatis tercapai — periksa catatan reviewer"
+    },
+    {
+      "time": "2026-12-25T13:04:09.803Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui; mengisi suara AI"
+    },
+    {
+      "time": "2026-12-25T13:04:10.494Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-25T13:04:10.669Z",
+      "by": "pengisi-suara",
+      "message": "Suara berhenti di beat 1: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara AI gratis hari ini sudah habis (±10 adegan per model per hari); terisi lagi besok pukul 15.00 WIB (±18 jam 56 menit lagi)"
+    }
+  ],
+  "note": "Suara berhenti di beat 1: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara AI gratis hari ini sudah habis (±10 adegan per model per hari); terisi lagi besok pukul 15.00 WIB (±18 jam 56 menit lagi)",
+  "script": {
+    "title": "Bermuka Masam ke Orang yang Tak Disukai: Ramah Itu Bukan Muka Dua (QS. Fushshilat: 34–35) – Video Panjang",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Cemberut ke yang nggak kamu suka, lalu menyebutnya jujur? Nabi justru ramah pada tamu yang buruk.",
+        "onScreen": "Cemberut ke yang tak disukai = jujur?"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Pagi di kantor, rekan yang suka cari muka menyapamu. Kamu jawab \"hm\" saja. Mata tetap ke laptop. Dalam hati, rasanya sedikit puas.",
+        "onScreen": "Disapa rekan kantor, dijawab \"hm\" tanpa menoleh."
+      },
+      {
+        "kind": "feeling",
+        "narration": "Sore hari, tetangga yang pernah protes soal parkir lewat depan rumah. Dia tersenyum ke arahmu. Kamu pura-pura sibuk dengan HP.",
+        "onScreen": "Tetangga senyum, kamu pura-pura lihat HP."
+      },
+      {
+        "kind": "feeling",
+        "narration": "Di grup WhatsApp, dia mengucapkan selamat ulang tahun untukmu. Ucapan yang lain kamu balas satu-satu. Punya dia, cuma kamu baca. Lalu kita bilang, \"Maaf, aku nggak bisa muka dua.\"",
+        "onScreen": "Ucapan semua orang dibalas. Punya dia cuma dibaca."
+      },
+      {
+        "kind": "story",
+        "narration": "Tapi sebentar. Apa sebenarnya muka dua itu? Nabi pernah menjelaskannya. Nabi bilang, orang bermuka dua termasuk manusia paling buruk. Ke satu kelompok datang dengan satu wajah. Ke kelompok lain dengan wajah yang berbeda.",
+        "onScreen": "Muka dua: satu wajah di sini, wajah lain di sana.",
+        "source": "HR. Bukhari no. 6058 dan Muslim no. 2526, dari Abu Hurairah"
+      },
+      {
+        "kind": "story",
+        "narration": "Jadi muka dua itu memuji di depan, lalu menjelekkan di belakang. Bilang setuju di sini, bilang sebaliknya di sana. Bukan tersenyum pada orang yang belum cocok di hati.",
+        "onScreen": "Muka dua itu memuji di depan, menjelekkan di belakang."
+      },
+      {
+        "kind": "story",
+        "narration": "Suatu hari, seorang laki-laki minta izin bertemu Nabi. Sebelum orang itu masuk, Nabi bilang ke Aisyah: dia orang yang buruk di kaumnya. Nabi tahu betul kelakuannya.",
+        "onScreen": "Nabi tahu kelakuan tamunya buruk.",
+        "source": "HR. Bukhari no. 6032 dan Muslim no. 2591, dari Aisyah"
+      },
+      {
+        "kind": "story",
+        "narration": "Lalu orang itu masuk. Dan Nabi menyambutnya dengan wajah berseri. Bicaranya ramah dan lembut. Setelah tamu itu pulang, Aisyah heran. Kenapa sikap Nabi begitu?",
+        "onScreen": "Tapi Nabi menyambutnya dengan wajah berseri.",
+        "source": "HR. Bukhari no. 6032 dan Muslim no. 2591, dari Aisyah"
+      },
+      {
+        "kind": "story",
+        "narration": "Nabi menjawab, orang paling buruk di sisi Allah pada hari kiamat… adalah orang yang dijauhi. Orang menjauh karena takut pada keburukan sikapnya.",
+        "onScreen": "Seburuk-buruk orang: dijauhi karena orang takut pada sikapnya.",
+        "source": "HR. Bukhari no. 6032 dan Muslim no. 2591, dari Aisyah"
+      },
+      {
+        "kind": "story",
+        "narration": "Lihat. Nabi tidak memuji orang itu. Nabi juga tidak membenarkan kelakuannya. Tapi wajah dan lisan Nabi tetap terjaga. Ramah itu bukan bohong. Ramah itu akhlak.",
+        "onScreen": "Ramah bukan berarti bohong. Ramah itu akhlak."
+      },
+      {
+        "kind": "verse",
+        "narration": "Allah berfirman, kebaikan dan keburukan itu tidak sama. Tolaklah keburukan dengan cara yang lebih baik. Maka orang yang bermusuhan denganmu, bisa menjadi seperti sahabat yang sangat setia.",
+        "onScreen": "Balas dengan yang lebih baik, lawan bisa jadi sahabat setia.",
+        "arabic": "وَلَا تَسْتَوِي الْحَسَنَةُ وَلَا السَّيِّئَةُ ۚ ادْفَعْ بِالَّتِي هِيَ أَحْسَنُ فَإِذَا الَّذِي بَيْنَكَ وَبَيْنَهُ عَدَاوَةٌ كَأَنَّهُ وَلِيٌّ حَمِيمٌ",
+        "translation": "Dan tidaklah sama kebaikan dan kejahatan. Tolaklah (kejahatan itu) dengan cara yang lebih baik, sehingga orang yang ada rasa permusuhan antara kamu dan dia akan seperti teman yang setia.",
+        "source": "QS. Fushshilat: 34"
+      },
+      {
+        "kind": "verse",
+        "narration": "Maksudnya begini. Allah menyuruh kita sabar saat marah. Tetap santun saat diperlakukan kasar. Memaafkan saat disakiti. Kalau itu dilakukan, Allah menjaga kita dari setan. Dan lawan pun luluh, seperti kerabat dekat.",
+        "onScreen": "Sabar saat marah, santun saat dikasari, memaafkan saat disakiti.",
+        "source": "Tafsir Ibnu Katsir, QS. Fushshilat: 34 (penjelasan Ibnu Abbas)"
+      },
+      {
+        "kind": "verse",
+        "narration": "Berat? Allah sendiri menyebut, sikap ini hanya diberikan kepada orang yang sabar. Dan kepada orang yang punya keberuntungan besar. Jadi kalau kamu bisa tersenyum padanya, itu bukan kalah. Itu keberuntungan.",
+        "onScreen": "Tersenyum pada yang tak kamu suka bukan kalah. Itu keberuntungan.",
+        "arabic": "وَمَا يُلَقَّاهَا إِلَّا الَّذِينَ صَبَرُوا وَمَا يُلَقَّاهَا إِلَّا ذُو حَظٍّ عَظِيمٍ",
+        "translation": "Dan (sifat-sifat yang baik itu) tidak akan dianugerahkan kecuali kepada orang-orang yang sabar, dan tidak dianugerahkan kecuali kepada orang-orang yang mempunyai keberuntungan yang besar.",
+        "source": "QS. Fushshilat: 35"
+      },
+      {
+        "kind": "story",
+        "narration": "Nabi juga berpesan, jangan remehkan kebaikan sekecil apa pun. Walau cuma menyambut saudaramu dengan wajah yang berseri. Senyum tipis yang terasa berat itu, tetap terhitung kebaikan.",
+        "onScreen": "Jangan remehkan kebaikan, walau cuma wajah yang berseri.",
+        "source": "HR. Muslim no. 2626, dari Abu Dzar"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Rasa tidak cocok itu sering datang sendiri. Kita tidak selalu bisa mengaturnya. Tapi wajah dan lisan, itu pilihan kita. Dan pilihan itulah yang Allah lihat.",
+        "onScreen": "Rasa tak cocok datang sendiri. Wajah dan lisan, itu pilihan kita."
+      },
+      {
+        "kind": "step",
+        "narration": "Langkah pertama. Sebelum bertemu dia, tarik napas pelan. Lalu bisikkan doa Nabi Musa: Ya Tuhanku, lapangkanlah dadaku.",
+        "onScreen": "Sebelum bertemu dia: \"Ya Tuhanku, lapangkanlah dadaku.\"",
+        "arabic": "رَبِّ اشْرَحْ لِي صَدْرِي",
+        "translation": "Ya Tuhanku, lapangkanlah dadaku.",
+        "source": "QS. Thaha: 25"
+      },
+      {
+        "kind": "step",
+        "narration": "Langkah kedua. Saat bertemu, ucapkan salam duluan. Tambah satu senyum tipis, atau satu tanya singkat, \"Sehat?\" Kamu tidak perlu memuji yang tidak benar.",
+        "onScreen": "Salam duluan, senyum tipis, satu tanya: \"Sehat?\""
+      },
+      {
+        "kind": "step",
+        "narration": "Langkah ketiga. Jaga juga yang di belakang. Jangan ceritakan kejelekannya ke orang lain. Di sinilah kamu benar-benar tidak bermuka dua.",
+        "onScreen": "Tidak menjelekkan di belakang. Itulah tidak bermuka dua."
+      },
+      {
+        "kind": "step",
+        "narration": "Langkah keempat. Malamnya, sebut namanya dalam doa. Minta Allah memperbaiki dia, dan memperbaiki hatimu juga. Siapa tahu, Allah melunakkan dua hati sekaligus.",
+        "onScreen": "Malam ini, sebut namanya dalam doa diam-diam."
+      },
+      {
+        "kind": "cta",
+        "narration": "Kita tidak bisa memilih siapa yang kita temui. Tapi kita bisa memilih wajah yang kita bawa, karena Allah. Titipkan hatimu kepada Allah, semoga Allah melapangkannya.",
+        "onScreen": "Pilih wajah yang kamu bawa, karena Allah."
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Dan kamu akan mendapati, di antara manusia yang paling buruk adalah orang yang bermuka dua, yang datang kepada satu kelompok dengan satu wajah dan kepada kelompok lain dengan wajah yang lain.",
+        "source": "HR. Bukhari no. 6058 dan Muslim no. 2526, dari Abu Hurairah"
+      },
+      {
+        "text": "Seorang laki-laki meminta izin menemui Nabi ﷺ. Beliau bersabda, 'Ia seburuk-buruk saudara di kaumnya.' Ketika ia masuk, Nabi ﷺ menyambutnya dengan wajah berseri dan ramah. Setelah ia pergi, Aisyah bertanya tentang hal itu. Nabi ﷺ bersabda, 'Wahai Aisyah, sesungguhnya seburuk-buruk manusia di sisi Allah pada hari kiamat adalah orang yang ditinggalkan manusia karena takut akan keburukannya.'",
+        "source": "HR. Bukhari no. 6032 dan Muslim no. 2591, dari Aisyah"
+      },
+      {
+        "text": "Dan tidaklah sama kebaikan dan kejahatan. Tolaklah (kejahatan itu) dengan cara yang lebih baik, sehingga orang yang ada rasa permusuhan antara kamu dan dia akan seperti teman yang setia.",
+        "source": "QS. Fushshilat: 34"
+      },
+      {
+        "text": "Ibnu Abbas menjelaskan ayat ini: Allah memerintahkan orang beriman untuk bersabar ketika marah, bersikap santun ketika diperlakukan bodoh, dan memaafkan ketika disakiti. Jika mereka melakukannya, Allah menjaga mereka dari setan dan musuh mereka pun tunduk seakan-akan menjadi kerabat dekat.",
+        "source": "Tafsir Ibnu Katsir, QS. Fushshilat: 34"
+      },
+      {
+        "text": "Dan (sifat-sifat yang baik itu) tidak akan dianugerahkan kecuali kepada orang-orang yang sabar, dan tidak dianugerahkan kecuali kepada orang-orang yang mempunyai keberuntungan yang besar.",
+        "source": "QS. Fushshilat: 35"
+      },
+      {
+        "text": "Janganlah engkau meremehkan kebaikan sedikit pun, walaupun hanya dengan menjumpai saudaramu dengan wajah yang berseri.",
+        "source": "HR. Muslim no. 2626, dari Abu Dzar"
+      },
+      {
+        "text": "Ya Tuhanku, lapangkanlah dadaku.",
+        "source": "QS. Thaha: 25"
+      }
+    ],
+    "caption": "\"Maaf ya, aku orangnya nggak bisa muka dua.\" Kalimat ini terdengar jujur. Padahal kadang, itu cara kita membenarkan muka masam di depan orang yang nggak kita suka, entah rekan kantor, tetangga, atau teman di grup WhatsApp.\n\nDi video ini kita belajar apa sebenarnya muka dua menurut Nabi ﷺ: datang ke satu pihak dengan satu wajah dan ke pihak lain dengan wajah berbeda. Kita juga mendengar kisah Nabi ﷺ yang tetap menyambut dengan wajah berseri seorang tamu yang beliau tahu kelakuannya buruk. Beliau tidak memujinya dan tidak membenarkan sikapnya, tapi wajah dan lisan beliau tetap terjaga. Lalu kita renungkan pesan Allah untuk menolak keburukan dengan cara yang lebih baik, dan bahwa sikap ini hanya diberikan kepada orang yang sabar dan beruntung. Di akhir ada empat langkah yang bisa dicoba hari ini: doa sebelum bertemu, salam dan senyum tipis, tidak menjelekkan di belakang, dan mendoakannya diam-diam.\n\nSumber dalil:\n- QS. Fushshilat: 34–35\n- Tafsir Ibnu Katsir, QS. Fushshilat: 34 (penjelasan Ibnu Abbas)\n- QS. Thaha: 25\n- HR. Bukhari no. 6058 dan Muslim no. 2526 (tentang orang bermuka dua)\n- HR. Bukhari no. 6032 dan Muslim no. 2591 (kisah Nabi menyambut tamu)\n- HR. Muslim no. 2626 (wajah yang berseri)\n\nHati memang tidak selalu cocok dengan semua orang. Semoga Allah melapangkan dada kita, menjaga wajah dan lisan kita, dan melunakkan hati kita dengan siapa pun yang kita temui.",
+    "hashtags": [
+      "bermukamasam",
+      "mukadua",
+      "akhlakislami",
+      "renunganislami",
+      "nasihatislam",
+      "fushshilat34",
+      "senyumsedekah",
+      "akhlaknabi",
+      "kajianislam",
+      "tasniejourney",
+      "motivasiislami",
+      "hijrah",
+      "pengingatdiri",
+      "sabar"
+    ],
+    "shortTitle": "Nggak Suka Seseorang, Bolehkah Bermuka Masam? Ramah Itu Bukan Muka Dua",
+    "voice": "female",
+    "slides": []
+  },
+  "review": {
+    "decision": "revise",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "WAJIB (format) – Beat 3 (tetangga): \"Dia tersenyum ke arahmu.\" Huruf D besar di awal kalimat terbaca seperti merujuk Allah. Ganti dengan \"Tetangga itu tersenyum ke arahmu.\" Di beat 4 (grup WhatsApp), \"dia\" juga lebih aman diganti: \"Di grup WhatsApp, orang itu mengucapkan selamat ulang tahun untukmu.\" dan \"Punya orang itu, cuma kamu baca.\"",
+      "Beat 7 (tamu minta izin): kalimat \"Sebelum orang itu masuk, Nabi bilang ke Aisyah: dia orang yang buruk di kaumnya.\" panjangnya 14 kata. Pecah jadi dua: \"Sebelum orang itu masuk, Nabi bilang ke Aisyah.\" lalu \"Orang ini buruk di kaumnya.\"",
+      "Beat 9 (jawaban Nabi): kalimat \"Nabi menjawab, orang paling buruk di sisi Allah pada hari kiamat… adalah orang yang dijauhi.\" panjangnya 15 kata. Pecah jadi: \"Nabi menjawab, ada orang yang paling buruk di sisi Allah pada hari kiamat.\" lalu \"Yaitu orang yang dijauhi, karena orang lain takut pada kasarnya.\" Tambahkan satu kalimat penghubung supaya penonton awam paham alasannya: \"Nabi tidak mau jadi orang yang ditakuti karena kasar.\" Tanpa kalimat ini, jawaban Nabi terasa tidak menjawab pertanyaan Aisyah.",
+      "Beat 11 (QS. Fushshilat: 34): \"Tolaklah keburukan dengan cara yang lebih baik\" pakai kata baku. Ganti jadi \"Balas keburukan dengan cara yang lebih baik.\" Kalimat \"Maka orang yang bermusuhan denganmu...\" juga bisa disederhanakan: \"Nanti, orang yang memusuhimu bisa jadi seperti sahabat dekat.\"",
+      "Beat 15 (rasa tidak cocok): \"Dan pilihan itulah yang Allah lihat\" bisa terdengar seolah Allah tidak melihat hati, padahal ada hadits Muslim no. 2564 bahwa Allah melihat hati dan amal. Ganti jadi \"Dan Allah melihat usahamu menjaganya.\"",
+      "Dalil sudah dicek dan benar: Bukhari 6058/Muslim 2526 (muka dua), Bukhari 6032/Muslim 2591 (tamu yang buruk), Muslim 2626 (wajah berseri), teks Arab QS. Fushshilat 34–35 dan QS. Thaha 25, serta penjelasan Ibnu Abbas di Tafsir Ibnu Katsir. Tidak ada visualisasi Nabi dan tidak ada khilafiyah. Pertahankan.",
+      "Bagian yang sudah bagus, jangan diubah: hook (9 + 7 kata) berbeda dari semua postingan sebelumnya. Tiga adegan (\"hm\" tanpa menoleh, pura-pura lihat HP, ucapan ulang tahun yang cuma dibaca) khas untuk masalah ini. Beat 5–6 meluruskan arti muka dua dan menjawab persis pertanyaan pemilik. Langkah 3 (tidak menjelekkan di belakang) menutup alur dengan rapi. Ajakan penutup lembut dan tidak meminta share."
+    ]
+  }
+}

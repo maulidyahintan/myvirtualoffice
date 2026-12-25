@@ -1,8 +1,8 @@
 {
   "id": "journey-janji-allah-ada-kemudahan-setelah-kesuli-9x26",
-  "status": "failed",
+  "status": "needs_review",
   "created": "2026-12-19T12:29:49.854Z",
-  "updated": "2026-12-23T10:41:23.715Z",
+  "updated": "2026-12-25T11:58:01.997Z",
   "idea": {
     "theme": "janji allah ada kemudahan setelah kesulitan",
     "feeling": "lagi ada di fase sulit ? uda mulai nyerah ? suudzon sama allah ? kenapa ya kok…",
@@ -65,9 +65,39 @@
       "time": "2026-12-23T10:41:23.715Z",
       "by": "pengisi-suara",
       "message": "Suara berhenti di beat 2: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 19 menit lagi)"
+    },
+    {
+      "time": "2026-12-25T11:53:09.518Z",
+      "by": "pemilik",
+      "message": "Dilanjutkan dari langkah terakhir"
+    },
+    {
+      "time": "2026-12-25T11:53:10.225Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-25T11:54:28.050Z",
+      "by": "pengisi-suara",
+      "message": "7 beat sudah bersuara"
+    },
+    {
+      "time": "2026-12-25T11:54:28.051Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-25T11:57:29.340Z",
+      "by": "animator",
+      "message": "Animasi doodle 7 adegan ditulis (percobaan ke-1)"
+    },
+    {
+      "time": "2026-12-25T11:58:01.997Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
     }
   ],
-  "note": "Suara berhenti di beat 2: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 19 menit lagi)",
+  "note": "Reel & carousel siap ditonton",
   "script": {
     "title": "Janji Allah: Bersama Kesulitan Ada Kemudahan (Al-Insyirah 5–6), untuk yang sedang ingin menyerah",
     "beats": [
@@ -284,21 +314,35 @@
   },
   "audio": [
     "suara-1-my005vf0.wav",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
+    "suara-2-my2xm74w.wav",
+    "suara-3-my2xmegy.wav",
+    "suara-4-my2xmp97.wav",
+    "suara-5-my2xn697.wav",
+    "suara-6-my2xnfb9.wav",
+    "suara-7-my2xnjv5.wav"
   ],
   "audioSeconds": [
     5.6109583333333335,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
+    12.450958333333332,
+    14.370958333333334,
+    10.250958333333333,
+    12.770958333333333,
+    14.850958333333333,
+    7.690958333333334
   ],
-  "voiceModel": "gemini-2.5-flash-preview-tts"
+  "voiceModel": "gemini-2.5-flash-preview-tts",
+  "animationKey": "07897faa",
+  "files": {
+    "reel": "reel.mp4",
+    "slides": [
+      "slide-01.jpg",
+      "slide-02.jpg",
+      "slide-03.jpg",
+      "slide-04.jpg",
+      "slide-05.jpg",
+      "slide-06.jpg",
+      "slide-07.jpg"
+    ],
+    "carouselZip": "carousel.zip"
+  }
 }

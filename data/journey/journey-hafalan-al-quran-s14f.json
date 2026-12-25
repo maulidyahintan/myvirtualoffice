@@ -2,7 +2,7 @@
   "id": "journey-hafalan-al-quran-s14f",
   "status": "ready",
   "created": "2026-12-21T10:55:16.911Z",
-  "updated": "2026-12-23T15:02:41.263Z",
+  "updated": "2026-12-24T06:43:58.205Z",
   "idea": {
     "theme": "hafalan al quran",
     "feeling": "pernah ga sih kamu mikir ? alquran itu pedoman hidup muslim. tapi al quran yg…",
@@ -105,6 +105,11 @@
       "time": "2026-12-23T13:58:51.338Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 4 acara"
+    },
+    {
+      "time": "2026-12-24T06:43:56.478Z",
+      "by": "spreadsheet",
+      "message": "Centang diperbarui dari Google Spreadsheet"
     }
   ],
   "script": {
@@ -350,9 +355,18 @@
   },
   "carouselAt": "2026-12-26T21:30",
   "posted": {
+    "instagram": {
+      "at": "2026-12-24T06:43:56.478Z"
+    },
+    "tiktok": {
+      "at": "2026-12-24T06:43:56.478Z"
+    },
     "youtube": {
       "at": "2026-12-21T15:29:41.410Z",
       "url": "https://www.youtube.com/shorts/bXqIYfxDiXw"
+    },
+    "facebook": {
+      "at": "2026-12-24T06:43:56.478Z"
     }
   },
   "drive": {
@@ -384,5 +398,6 @@
   "youtubeViews": {
     "count": 424,
     "at": "2026-12-23T15:02:41.036Z"
-  }
+  },
+  "carouselPosted": {}
 }

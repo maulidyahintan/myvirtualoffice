@@ -1,10 +1,10 @@
 {
   "id": "journey-panjang-lelah-ingin-menyerah-hwg7",
-  "status": "needs_script_approval",
+  "status": "needs_review",
   "format": "long",
   "sourceId": "journey-lelah-ingin-menyerah-actf",
   "created": "2026-12-23T15:02:41.287Z",
-  "updated": "2026-12-23T15:07:32.607Z",
+  "updated": "2026-12-25T11:37:53.989Z",
   "idea": {
     "theme": "lelah & ingin menyerah",
     "feeling": "capek banget, rasanya pengen berhenti aja dari semuanya. Bahkan sempat kepikiran 'andai aku nggak pernah ada'",
@@ -31,9 +31,54 @@
       "time": "2026-12-23T15:07:32.607Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-25T09:58:37.235Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui; mengisi suara AI"
+    },
+    {
+      "time": "2026-12-25T09:58:38.191Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-25T10:02:18.715Z",
+      "by": "pengisi-suara",
+      "message": "Suara berhenti di beat 16: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam 58 menit lagi)"
+    },
+    {
+      "time": "2026-12-25T11:24:27.108Z",
+      "by": "pemilik",
+      "message": "Dilanjutkan dari langkah terakhir"
+    },
+    {
+      "time": "2026-12-25T11:24:30.499Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-25T11:25:15.279Z",
+      "by": "pengisi-suara",
+      "message": "21 beat sudah bersuara"
+    },
+    {
+      "time": "2026-12-25T11:25:15.279Z",
+      "by": "video-creator",
+      "message": "Merender video YouTube panjang (16:9)"
+    },
+    {
+      "time": "2026-12-25T11:37:10.976Z",
+      "by": "animator",
+      "message": "Animasi doodle 21 adegan ditulis (percobaan ke-1)"
+    },
+    {
+      "time": "2026-12-25T11:37:53.989Z",
+      "by": "video-creator",
+      "message": "Video panjang siap ditonton"
     }
   ],
-  "note": "Naskah siap diperiksa",
+  "note": "Video panjang siap ditonton",
   "script": {
     "title": "[YouTube 16:9] Doa Nabi Musa di Tempat Teduh: Saat Ingin Menyerah dan Rasanya Ingin Hilang (QS. Al-Qashash: 20–28), versi panjang, revisi",
     "beats": [
@@ -240,5 +285,56 @@
       "Daya sebar bagus. Hook 7 kata, konkret ('chat kamu bisukan'), dan bentuknya beda dari postingan lain. 30 detik pertama kuat berkat adegan yang khas: HP terbalik di kasur, duduk lama di parkiran dengan mesin motor belum dinyalakan, menatap langit-langit. Alurnya mengalir dari ayat 20 sampai 28. Kalimat 'Tidak perlu kuat dulu untuk kembali kepada Allah' layak di-screenshot. Catatan: tema lelah sudah muncul di beberapa postingan terakhir (lembur, saldo, pekerjaan rumah). Naskah ini masih lolos karena sudutnya jelas beda (ingin hilang, menarik diri), tapi naskah berikutnya sebaiknya bukan tema lelah.",
       "Metadata: hashtag 'ingin menyerah' berspasi, ganti jadi 'inginmenyerah'. Hapus 'versi panjang, revisi' dari title sebelum diunggah."
     ]
+  },
+  "audio": [
+    "suara-1-my2tiqkw.wav",
+    "suara-2-my2tiwld.wav",
+    "suara-3-my2tj4cw.wav",
+    "suara-4-my2tjbk8.wav",
+    "suara-5-my2tjj13.wav",
+    "suara-6-my2tjoyt.wav",
+    "suara-7-my2tju4m.wav",
+    "suara-8-my2tkirs.wav",
+    "suara-9-my2tkpgk.wav",
+    "suara-10-my2tkwl5.wav",
+    "suara-11-my2tl35x.wav",
+    "suara-12-my2tl8fd.wav",
+    "suara-13-my2tleu4.wav",
+    "suara-14-my2tn3sf.wav",
+    "suara-15-my2tnbbc.wav",
+    "suara-16-my2wl5m1.wav",
+    "suara-17-my2wlc1i.wav",
+    "suara-18-my2wli7t.wav",
+    "suara-19-my2wlnmi.wav",
+    "suara-20-my2wltt5.wav",
+    "suara-21-my2wlzf1.wav"
+  ],
+  "audioSeconds": [
+    10.04,
+    13.48,
+    16.68,
+    15.76,
+    17.96,
+    12.92,
+    11.84,
+    13.28,
+    17.32,
+    14.88,
+    17.36,
+    12.84,
+    12.72,
+    12.28,
+    15.6,
+    9.6,
+    16.08,
+    12.84,
+    12.88,
+    14.84,
+    11.24
+  ],
+  "voiceModel": "gemini-3.1-flash-tts-preview",
+  "animationKey": "094859b3",
+  "files": {
+    "reel": "video-panjang.mp4"
   }
 }

@@ -1,10 +1,10 @@
 {
   "id": "journey-panjang-overthinking-dan-cemas-masa-depa-6r7x",
-  "status": "failed",
+  "status": "ready",
   "format": "long",
   "sourceId": "journey-overthinking-dan-cemas-masa-depan-wuda",
   "created": "2026-12-21T12:58:42.381Z",
-  "updated": "2026-12-23T14:30:49.019Z",
+  "updated": "2026-12-25T11:50:36.883Z",
   "idea": {
     "theme": "overthinking dan cemas masa depan",
     "feeling": "tiap malam berfikir bagaimana cara mendapatkan uang, bagaimana masa depan keluarga, bagaimana caranya mendapatkan ini itu banyak sekali pikiran dunia",
@@ -66,9 +66,114 @@
       "time": "2026-12-23T14:30:49.019Z",
       "by": "pengisi-suara",
       "message": "Suara berhenti di beat 1: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara AI gratis hari ini sudah habis; terisi lagi besok pukul 15.00 WIB (±17 jam 29 menit lagi)"
+    },
+    {
+      "time": "2026-12-24T09:25:11.783Z",
+      "by": "pemilik",
+      "message": "Dilanjutkan dari langkah terakhir"
+    },
+    {
+      "time": "2026-12-24T09:25:12.882Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-24T09:31:47.868Z",
+      "by": "pengisi-suara",
+      "message": "Suara berhenti di beat 10: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±22 jam 28 menit lagi)"
+    },
+    {
+      "time": "2026-12-25T09:48:21.531Z",
+      "by": "pemilik",
+      "message": "Dilanjutkan dari langkah terakhir"
+    },
+    {
+      "time": "2026-12-25T09:48:22.651Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-25T09:52:00.700Z",
+      "by": "pengisi-suara",
+      "message": "20 beat sudah bersuara"
+    },
+    {
+      "time": "2026-12-25T09:52:00.700Z",
+      "by": "video-creator",
+      "message": "Merender video YouTube panjang (16:9)"
+    },
+    {
+      "time": "2026-12-25T10:06:34.006Z",
+      "by": "animator",
+      "message": "Animasi doodle 20 adegan ditulis (percobaan ke-1)"
+    },
+    {
+      "time": "2026-12-25T10:07:15.703Z",
+      "by": "video-creator",
+      "message": "Video panjang siap ditonton"
+    },
+    {
+      "time": "2026-12-25T11:32:45.549Z",
+      "by": "pemilik",
+      "message": "Video panjang disetujui; tayang di YouTube 2026-12-26 16:00"
+    },
+    {
+      "time": "2026-12-25T11:32:46.584Z",
+      "by": "youtube",
+      "message": "Upload otomatis ke YouTube Shorts gagal: invalid_grant"
+    },
+    {
+      "time": "2026-12-25T11:32:46.586Z",
+      "by": "journey-upload",
+      "message": "Login YouTube kedaluwarsa atau dicabut (invalid_grant). Hubungkan ulang channel: jalankan `npm run auth:youtube`, lalu ulangi. Supaya tidak terulang tiap 7 hari, ubah aplikasi OAuth di Google Cloud Console dari \"Testing\" ke \"In production\"."
+    },
+    {
+      "time": "2026-12-25T11:33:21.865Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (2 file)"
+    },
+    {
+      "time": "2026-12-25T11:35:41.588Z",
+      "by": "pemilik",
+      "message": "Dilanjutkan dari langkah terakhir"
+    },
+    {
+      "time": "2026-12-25T11:35:42.412Z",
+      "by": "video-creator",
+      "message": "Merender video YouTube panjang (16:9)"
+    },
+    {
+      "time": "2026-12-25T11:35:57.097Z",
+      "by": "video-creator",
+      "message": "Video panjang siap ditonton"
+    },
+    {
+      "time": "2026-12-25T11:47:19.020Z",
+      "by": "pemilik",
+      "message": "Video panjang disetujui; tayang di YouTube 2026-12-26 16:00"
+    },
+    {
+      "time": "2026-12-25T11:47:20.202Z",
+      "by": "youtube",
+      "message": "Upload otomatis ke YouTube Shorts gagal: invalid_grant"
+    },
+    {
+      "time": "2026-12-25T11:47:20.205Z",
+      "by": "journey-upload",
+      "message": "Login YouTube kedaluwarsa atau dicabut (invalid_grant). Hubungkan ulang channel: jalankan `npm run auth:youtube`, lalu ulangi. Supaya tidak terulang tiap 7 hari, ubah aplikasi OAuth di Google Cloud Console dari \"Testing\" ke \"In production\"."
+    },
+    {
+      "time": "2026-12-25T11:48:05.637Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (2 file)"
+    },
+    {
+      "time": "2026-12-25T11:50:36.883Z",
+      "by": "orchestrator",
+      "message": "Dikembalikan ke siap diposting: videonya sudah disetujui, hanya upload yang gagal"
     }
   ],
-  "note": "Suara berhenti di beat 1: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara AI gratis hari ini sudah habis; terisi lagi besok pukul 15.00 WIB (±17 jam 29 menit lagi)",
+  "note": "Upload ke YouTube gagal karena login YouTube Tasnie Journey kedaluwarsa. Jalankan `npm run auth:youtube-journey`, lalu tekan \"Upload ke YouTube sekarang\".",
   "script": {
     "title": "[YouTube Panjang] Menghitung Gaji di Kalkulator Tiap Malam: Janji Rezeki di Tengah Surat tentang Perceraian & Tawakal yang Melangkah (QS. Ath-Thalaq: 2–3)",
     "beats": [
@@ -243,5 +348,64 @@
       "BAHASA: Kalimatnya pendek, dan tidak ada kata kitab. Istilah 'rujuk' dan 'masa tunggu' dijelaskan lewat konteksnya. Opsional, beat 5: 'Ada satu ayat tentang rezeki yang sering kita dengar' sedikit mengulang hook. Bisa dipadatkan jadi 'Janji rezeki dari arah yang tak disangka. Kamu pasti pernah dengar.'",
       "AJAKAN dan SUARA: Ajakan penutup lembut, mengajak bertawakal, dan tidak meminta share atau like. Suara laki-laki cocok dengan tema nafkah dan isi narasinya."
     ]
+  },
+  "audio": [
+    "suara-1-my1cyclu.wav",
+    "suara-2-my1cyyon.wav",
+    "suara-3-my1czo1s.wav",
+    "suara-4-my1d0itj.wav",
+    "suara-5-my1d1mb3.wav",
+    "suara-6-my1d2esp.wav",
+    "suara-7-my1d2shi.wav",
+    "suara-8-my1d3exu.wav",
+    "suara-9-my1d480b.wav",
+    "suara-10-my2t5mis.wav",
+    "suara-11-my2t5uf3.wav",
+    "suara-12-my2t60ib.wav",
+    "suara-13-my2t6vgc.wav",
+    "suara-14-my2t7mqt.wav",
+    "suara-15-my2t811d.wav",
+    "suara-16-my2t8m0u.wav",
+    "suara-17-my2t8to6.wav",
+    "suara-18-my2t919q.wav",
+    "suara-19-my2t9uwy.wav",
+    "suara-20-my2ta2m2.wav"
+  ],
+  "audioSeconds": [
+    10.010958333333333,
+    18.610958333333333,
+    15.970958333333334,
+    17.930958333333333,
+    17.410958333333333,
+    13.210958333333334,
+    12.290958333333334,
+    16.210958333333334,
+    12.530958333333333,
+    12.250958333333333,
+    16.770958333333333,
+    10.810958333333334,
+    13.170958333333333,
+    13.410958333333333,
+    12.650958333333334,
+    19.170958333333335,
+    11.650958333333334,
+    14.250958333333333,
+    15.890958333333334,
+    11.770958333333333
+  ],
+  "voiceModel": "gemini-2.5-flash-preview-tts",
+  "animationKey": "9d857869",
+  "files": {
+    "reel": "video-panjang.mp4"
+  },
+  "scheduledFor": "2026-12-26T16:00",
+  "drive": {
+    "folderId": "1Y_hGJUnToT4jW-BHEkOfjWUQMI9z5qT2",
+    "url": "https://drive.google.com/drive/folders/1Y_hGJUnToT4jW-BHEkOfjWUQMI9z5qT2",
+    "uploadedAt": "2026-12-25T11:48:05.637Z",
+    "files": {
+      "video-panjang.mp4": "1y1eudSS7cxwlwFxUytqZR7HShQBReSeU",
+      "caption.txt": "1d9ek-h8FPci95MgKwBaI2XGkRHdpufGC"
+    }
   }
 }

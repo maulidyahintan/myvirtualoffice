@@ -1,8 +1,8 @@
 {
   "id": "journey-memaafkan-luka-lama-wenv",
-  "status": "needs_script_approval",
+  "status": "needs_review",
   "created": "2026-12-23T11:02:01.531Z",
-  "updated": "2026-12-23T11:04:29.721Z",
+  "updated": "2026-12-24T09:34:28.420Z",
   "idea": {
     "theme": "memaafkan & luka lama",
     "feeling": "saudara yang dulu nyebar cerita jelek soal aku ke keluarga besar, sekarang chat minta dipinjami uang. Jari udah ngetik 'maaf, lagi nggak ada', padahal sebenarnya ada. Rasanya kok enak banget dia, dulu nyakitin, sekarang butuh",
@@ -34,9 +34,44 @@
       "time": "2026-12-23T11:04:29.721Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-24T09:23:28.566Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui; mengisi suara AI"
+    },
+    {
+      "time": "2026-12-24T09:23:56.632Z",
+      "by": "journey-caption",
+      "message": "Caption ditulis: 9 dari 9 (kata kunci: memaafkan saudara yang pernah menyakiti)"
+    },
+    {
+      "time": "2026-12-24T09:23:56.635Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-24T09:29:18.424Z",
+      "by": "pengisi-suara",
+      "message": "7 beat sudah bersuara"
+    },
+    {
+      "time": "2026-12-24T09:29:18.444Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-24T09:33:47.874Z",
+      "by": "animator",
+      "message": "Animasi doodle 7 adegan ditulis (percobaan ke-1)"
+    },
+    {
+      "time": "2026-12-24T09:34:28.420Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
     }
   ],
-  "note": "Naskah siap diperiksa",
+  "note": "Reel & carousel siap ditonton",
   "script": {
     "title": "Saudara yang dulu menyebar aib, sekarang pinjam uang (Abu Bakar & Misthah, QS. An-Nur: 22)",
     "beats": [
@@ -173,5 +208,121 @@
       "Saran kecil (tidak wajib), beat step: tambahkan pilihan untuk yang memang tidak mampu, supaya tidak terkesan menyuruh berbohong 'lagi nggak ada'. Contohnya: 'Kalau memang belum bisa, tolak dengan jujur dan baik.' Kalimat ini tetap pendek, sesuai pedoman.",
       "Ajakan penutup sudah lembut. Isinya mengajak berserah kepada Allah dan nyambung dengan masalahnya. Tidak ada permintaan simpan, kirim, like, atau follow. Teks layar singkat, dan carousel lengkap dari cover sampai ajakan. Suara laki-laki cocok untuk kisah Abu Bakar."
     ]
+  },
+  "captions": {
+    "instagram": {
+      "caption": "Namanya muncul di chat, isinya minta pinjam uang. Dulu dia yang menjelekkanmu ke keluarga besar.\n\nMemaafkan saudara yang pernah menyakiti memang berat. Apalagi lukanya belum kering, lalu tiba-tiba dia butuh bantuanmu. Wajar kalau jarimu langsung mengetik \"maaf, lagi nggak ada\".\n\nAbu Bakar pernah ada di posisi yang jauh lebih berat. Misthah, kerabat miskin yang ia nafkahi, ikut menyebar fitnah tentang Aisyah, putrinya sendiri. Lalu Allah menurunkan QS. An-Nur: 22: \"Maafkan dan lapangkan dada. Tidakkah kamu ingin Allah mengampunimu?\" Abu Bakar menjawab, \"Tentu, aku ingin Allah mengampuniku,\" lalu bantuannya diberikan lagi (HR. Bukhari no. 4750 dan Muslim no. 2770).\n\nSebelum membalas chatnya, coba bisikkan pelan: aku ingin Allah mengampuniku, kan? Kalau mampu, bantu walau sedikit, tanpa sindiran. Memaafkan bukan berarti harus percaya lagi. 🤍\n\nKalau kamu yang dapat chat itu, kira-kira apa yang paling berat: memaafkannya, atau membantunya?",
+      "hashtags": [
+        "renunganislam",
+        "muslimah",
+        "memaafkan",
+        "sakithati",
+        "kisahabubakar"
+      ]
+    },
+    "tiktok": {
+      "caption": "Memaafkan saudara yang pernah menyakiti, lalu sekarang dia pinjam uang. Abu Bakar pernah mengalaminya, dan QS. An-Nur: 22 turun karena itu. Kamu bakal balas apa ke chat itu?",
+      "hashtags": [
+        "renunganislam",
+        "memaafkan",
+        "sakithati",
+        "kisahabubakar"
+      ]
+    },
+    "youtube": {
+      "caption": "Memaafkan saudara yang pernah menyakiti terasa makin berat saat dia datang minta pinjam uang. Abu Bakar pernah bersumpah berhenti membantu Misthah, kerabat yang ikut menyebar fitnah tentang Aisyah, sampai Allah menurunkan QS. An-Nur: 22. Renungan singkat untuk kamu yang sedang sakit hati sama saudara sendiri dan ingin belajar ikhlas memaafkan keluarga.\n\nSumber: QS. An-Nur: 22; HR. Bukhari no. 4750 dan Muslim no. 2770; Tafsir Ibnu Katsir, QS. An-Nur: 22.",
+      "hashtags": [
+        "memaafkan",
+        "kisahabubakar",
+        "sakithati"
+      ],
+      "title": "Saudara yang menyakitimu pinjam uang? Ini kisah Abu Bakar"
+    },
+    "facebook": {
+      "caption": "Dulu dia bercerita jelek tentang kita ke keluarga besar. Sekarang dia mengirim pesan, minta dipinjami uang. Memaafkan saudara yang pernah menyakiti ternyata tidak semudah yang kita kira, ya.\n\nAbu Bakar pernah merasakan yang lebih berat. Misthah, kerabat miskin yang selama ini ia nafkahi, ikut menyebar fitnah tentang Aisyah, putrinya sendiri. Abu Bakar bersumpah tidak akan membantunya lagi. Lalu Allah menurunkan QS. An-Nur: 22: \"Tidakkah kamu ingin Allah mengampunimu?\" Abu Bakar menjawab, \"Tentu, aku ingin Allah mengampuniku,\" dan bantuannya diberikan lagi (HR. Bukhari no. 4750 dan Muslim no. 2770).\n\nMemaafkan bukan berarti harus percaya lagi. Tapi jangan sampai luka lama memutus kebaikan kita kepada kerabat. Ya Allah, lapangkan hati kami untuk memaafkan, sebagaimana kami berharap Engkau mengampuni dosa-dosa kami. Aamiin. 🤲",
+      "hashtags": [
+        "memaafkan",
+        "sakithati",
+        "renunganislam"
+      ]
+    }
+  },
+  "carouselCaptions": {
+    "instagram": {
+      "caption": "Kisah Abu Bakar dan Misthah: pelajaran memaafkan saudara yang pernah menyakiti, dari QS. An-Nur: 22.\n\nYang paling menyentuh dari kisah ini adalah betapa cepat Abu Bakar menjawab. Lukanya nyata, fitnahnya keji, tapi satu pertanyaan dari Allah cukup membuatnya kembali memberi. Slide 6 dan 7 untuk kamu yang sedang memegang HP, belum tahu mau membalas apa. 🌿\n\nBagian mana yang paling terasa buatmu: lukanya, atau langkah kecilnya?",
+      "hashtags": [
+        "renunganislam",
+        "muslimah",
+        "memaafkan",
+        "sakithati",
+        "kisahabubakar"
+      ]
+    },
+    "facebook": {
+      "caption": "Ada catatan kecil yang ingin saya bagikan, tentang memaafkan saudara yang pernah menyakiti.\n\nAbu Bakar biasa menafkahi Misthah, kerabatnya yang miskin. Tapi Misthah justru ikut menyebar fitnah tentang Aisyah, putri Abu Bakar. Siapa pun akan terluka. Abu Bakar pun bersumpah berhenti memberi. Lalu turun QS. An-Nur: 22, dan Abu Bakar menjawab, \"Tentu, demi Allah, aku ingin Allah mengampuniku.\"\n\nAllah tidak menyuruh kita pura-pura lukanya tidak ada. Kita hanya diajak agar luka itu tidak memutus kebaikan kepada kerabat. Semoga Allah melembutkan hati kita dan mengampuni dosa-dosa kita. Aamiin. 🤍",
+      "hashtags": [
+        "memaafkan",
+        "sakithati",
+        "renunganislam"
+      ]
+    },
+    "tiktok": {
+      "caption": "Geser pelan-pelan, slide 7 berisi dua langkah sebelum kamu membalas chatnya. Kamu termasuk yang mudah memaafkan, atau butuh waktu lama?",
+      "hashtags": [
+        "renunganislam",
+        "memaafkan",
+        "sakithati",
+        "kisahabubakar"
+      ],
+      "title": "Memaafkan saudara yang pernah menyakiti (QS. An-Nur: 22)"
+    },
+    "threads": {
+      "caption": "Saudara yang dulu menjelekkanmu ke keluarga besar, sekarang chat minta pinjam uang. Abu Bakar pernah mengalami yang mirip, dan Allah bertanya lewat QS. An-Nur: 22: \"Tidakkah kamu ingin Allah mengampunimu?\" Jujur, kalau kamu di posisi itu, bakal kamu balas apa?",
+      "hashtags": [
+        "memaafkan"
+      ]
+    },
+    "youtube": {
+      "caption": "Assalamu'alaikum, teman-teman. Kali ini tentang memaafkan saudara yang pernah menyakiti, lewat kisah Abu Bakar dan Misthah yang menjadi sebab turunnya QS. An-Nur: 22 (HR. Bukhari no. 4750 dan Muslim no. 2770). Di slide terakhir ada dua langkah kecil sebelum membalas chat saudara yang dulu melukai kita. Tulis aamiin di komentar kalau kamu juga sedang belajar melapangkan dada. 🤲",
+      "hashtags": [
+        "memaafkan",
+        "kisahabubakar",
+        "sakithati"
+      ]
+    }
+  },
+  "audio": [
+    "suara-1-my1curaz.wav",
+    "suara-2-my1cwss7.wav",
+    "suara-3-my1cxcof.wav",
+    "suara-4-my1cypbd.wav",
+    "suara-5-my1cz5vg.wav",
+    "suara-6-my1czyfh.wav",
+    "suara-7-my1d10ss.wav"
+  ],
+  "audioSeconds": [
+    7.170958333333333,
+    12.890958333333334,
+    15.090958333333333,
+    15.930958333333333,
+    9.930958333333333,
+    16.850958333333335,
+    7.050958333333333
+  ],
+  "voiceModel": "gemini-2.5-flash-preview-tts",
+  "animationKey": "7c1ed2c3",
+  "files": {
+    "reel": "reel.mp4",
+    "slides": [
+      "slide-01.jpg",
+      "slide-02.jpg",
+      "slide-03.jpg",
+      "slide-04.jpg",
+      "slide-05.jpg",
+      "slide-06.jpg",
+      "slide-07.jpg",
+      "slide-08.jpg"
+    ],
+    "carouselZip": "carousel.zip"
   }
 }

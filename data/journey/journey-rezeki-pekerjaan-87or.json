@@ -1,8 +1,8 @@
 {
   "id": "journey-rezeki-pekerjaan-87or",
-  "status": "needs_script_approval",
+  "status": "failed",
   "created": "2026-12-21T06:27:55.755Z",
-  "updated": "2026-12-23T11:03:31.316Z",
+  "updated": "2026-12-25T13:04:02.118Z",
   "idea": {
     "theme": "rezeki & pekerjaan",
     "feeling": "aku udah kerja dari pagi sampai malam, lembur juga. Tapi hasilnya kok nggak sebanding, kayak lari di tempat. Capek banget, dan mulai mikir usahaku sia-sia",
@@ -34,9 +34,44 @@
       "time": "2026-12-23T11:03:31.316Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-25T11:54:18.679Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui; mengisi suara AI"
+    },
+    {
+      "time": "2026-12-25T11:54:50.661Z",
+      "by": "journey-caption",
+      "message": "Caption ditulis: 9 dari 9 (kata kunci: kerja keras tapi rezeki tetap seret)"
+    },
+    {
+      "time": "2026-12-25T11:54:50.667Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-25T11:55:12.870Z",
+      "by": "pengisi-suara",
+      "message": "Suara berhenti di beat 4: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara model utama habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±20 jam 5 menit lagi)"
+    },
+    {
+      "time": "2026-12-25T13:04:01.229Z",
+      "by": "pemilik",
+      "message": "Dilanjutkan dari langkah terakhir"
+    },
+    {
+      "time": "2026-12-25T13:04:01.934Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-25T13:04:02.118Z",
+      "by": "pengisi-suara",
+      "message": "Suara berhenti di beat 4: Semua 3 kunci Gemini sudah habis jatahnya. Episode ini sudah memakai suara model utama, dan jatahnya habis hari ini; supaya suaranya tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±18 jam 56 menit lagi)"
     }
   ],
-  "note": "Naskah siap diperiksa",
+  "note": "Suara berhenti di beat 4: Semua 3 kunci Gemini sudah habis jatahnya. Episode ini sudah memakai suara model utama, dan jatahnya habis hari ini; supaya suaranya tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±18 jam 56 menit lagi)",
   "script": {
     "title": "Lembur terus, saldo tetap tipis: lari Hajar dan air yang datang dari arah lain",
     "beats": [
@@ -188,5 +223,108 @@
       "Saran kecil di beat feeling: 'dompet tetap kosong' agak berlebihan dan tidak sama dengan hook yang bilang 'tipis'. Ganti dengan 'saldo tetap tipis' supaya konsisten dan tidak terasa dramatis.",
       "Saran opsional untuk beat story 1: di riwayat yang sama, Hajar sempat berkata bahwa Allah tidak akan menelantarkan mereka. Kalimat ini bisa memperkuat pesan tawakal kalau durasinya cukup, misalnya 'Hajar yakin, Allah tidak akan menelantarkan mereka.' dengan source HR. Bukhari no. 3364."
     ]
-  }
+  },
+  "captions": {
+    "instagram": {
+      "caption": "Pulang lembur, anak sudah tidur, tapi saldo tanggal tua tetap segitu-gitu saja 🌙\n\nKalau kamu sedang merasa kerja keras tapi rezeki tetap seret, rasanya memang seperti lari di tempat. Badan habis, hasilnya belum kelihatan.\n\nHajar, istri Nabi Ibrahim, pernah berlari tujuh kali dari Shafa ke Marwah mencari air untuk bayinya. Di bukit itu tidak ada apa-apa. Airnya justru memancar di dekat bayinya (HR. Bukhari no. 3364). Tapi larinya tidak sia-sia. Allah menjadikan Shafa dan Marwah tanda agama Allah (QS. Al-Baqarah: 158).\n\nLari itu tugas kita. Dari mana airnya, itu urusan Allah. Pagi ini, sebelum berangkat, coba doakan keluargamu seperti doa Nabi Ibrahim di QS. Ibrahim: 37.\n\nKamu sekarang lagi di fase yang mana: masih semangat berlari, atau mulai ragu usahamu ada artinya?",
+      "hashtags": [
+        "pengingatdiri",
+        "pejuangnafkah",
+        "rezeki",
+        "ikhtiar",
+        "sitihajar"
+      ]
+    },
+    "tiktok": {
+      "caption": "Kerja keras tapi rezeki tetap seret? Hajar lari tujuh kali, airnya justru muncul di tempat lain, dan larinya tetap dicatat Allah. Kamu sudah berapa lama merasa lari di tempat?",
+      "hashtags": [
+        "renunganislam",
+        "rezeki",
+        "ikhtiar",
+        "kisahsitihajar"
+      ]
+    },
+    "youtube": {
+      "caption": "Kerja keras tapi rezeki tetap seret, lembur terus tapi gaji tidak cukup? Hajar pernah berlari tujuh kali antara Shafa dan Marwah, lalu air memancar di dekat bayinya, bukan di bukit tempat ia berlari. Usaha yang terasa tidak sebanding dengan hasil tetap dicatat Allah, ditutup dengan doa rezeki untuk keluarga dari Nabi Ibrahim.\n\nSumber: HR. Bukhari no. 3364; QS. Al-Baqarah: 158; QS. Ali 'Imran: 195; QS. Ibrahim: 37 (Tafsir Ibnu Katsir).",
+      "hashtags": [
+        "rezeki",
+        "sitihajar",
+        "tawakal"
+      ],
+      "title": "Kerja keras tapi rezeki seret? Belajar dari lari Hajar"
+    },
+    "facebook": {
+      "caption": "Berangkat sebelum anak bangun, pulang setelah anak tidur. Begitu terus, tapi kerja keras tapi rezeki tetap seret, dan tanggal tua selalu terasa panjang. Mungkin ini yang sedang Bapak dan Ibu rasakan.\n\nDulu, Hajar, istri Nabi Ibrahim, ditinggal di lembah kering bersama bayinya yang menangis kehausan. Ia berlari bolak-balik dari Shafa ke Marwah, tujuh kali, tanpa menemukan apa pun. Lalu air memancar di dekat bayinya, dari arah yang tidak ia sangka (HR. Bukhari no. 3364). Larinya pun tidak sia-sia, Allah menjadikan Shafa dan Marwah tanda agama Allah (QS. Al-Baqarah: 158).\n\nAllah tidak menyia-nyiakan amal orang yang beramal (QS. Ali 'Imran: 195). Semoga setiap langkah kita mencari nafkah halal Allah ganti dengan rezeki yang berkah untuk keluarga. Aamiin 🤲",
+      "hashtags": [
+        "rezeki",
+        "ikhtiar",
+        "pengingatdiri"
+      ]
+    }
+  },
+  "carouselCaptions": {
+    "instagram": {
+      "caption": "Kerja keras tapi rezeki tetap seret? 7 slide tentang lari Hajar dan air yang datang dari arah lain 🌿\n\nKisahnya mungkin sudah sering kamu dengar. Tapi coba baca lagi pelan-pelan sambil ingat lemburmu minggu ini. Ada satu hal yang jarang kita sadari: tempat kita berlari tidak selalu tempat hasilnya muncul. Dan itu bukan berarti larinya percuma.\n\nGeser sampai slide terakhir, ada doa Nabi Ibrahim yang bisa kamu baca sebelum berangkat kerja.\n\nSlide mana yang paling kena di hatimu?",
+      "hashtags": [
+        "muhasabahdiri",
+        "pejuangnafkah",
+        "rezeki",
+        "sitihajar",
+        "doarezeki"
+      ]
+    },
+    "facebook": {
+      "caption": "Catatan kecil untuk yang sedang merasa kerja keras tapi rezeki tetap seret. Lembur sudah, berangkat pagi sudah, tapi dompet di akhir bulan tetap tipis. Lama-lama muncul pikiran, jangan-jangan usaha ini sia-sia.\n\nSaya teringat Hajar, istri Nabi Ibrahim. Tujuh kali ia berlari dari Shafa ke Marwah mencari air untuk bayinya. Airnya justru memancar di dekat sang bayi, itulah air Zamzam (HR. Bukhari no. 3364). Dan langkahnya diabadikan Allah sampai hari ini dalam ibadah sa'i (QS. Al-Baqarah: 158).\n\nLari itu tugas kita, dari mana airnya itu urusan Allah. Ya Allah, berilah keluarga kami rezeki dari buah-buahan, agar kami bersyukur (QS. Ibrahim: 37). Aamiin 🤍",
+      "hashtags": [
+        "doarezeki",
+        "tawakal",
+        "renunganislam"
+      ]
+    },
+    "tiktok": {
+      "caption": "Geser pelan-pelan, di slide terakhir ada doa sebelum berangkat kerja. Kamu sudah lembur berapa hari minggu ini?",
+      "hashtags": [
+        "selfreminder",
+        "rezeki",
+        "ikhtiar",
+        "kisahsitihajar"
+      ],
+      "title": "Kerja keras tapi rezeki tetap seret? Kisah Hajar"
+    },
+    "threads": {
+      "caption": "Kerja keras tapi rezeki tetap seret itu rasanya kayak lari di tempat. Lalu aku ingat Hajar: tujuh kali lari ke bukit, airnya malah muncul di dekat bayinya. Kamu pernah dapat rezeki dari arah yang sama sekali tidak kamu kejar?",
+      "hashtags": [
+        "rezeki"
+      ]
+    },
+    "youtube": {
+      "caption": "Assalamu'alaikum, teman-teman 🤍 Buat kamu yang kerja keras tapi rezeki tetap seret, slide kali ini tentang Hajar yang berlari tujuh kali antara Shafa dan Marwah, lalu air memancar dari arah lain (HR. Bukhari no. 3364). Usaha kita tetap dicatat Allah (QS. Ali 'Imran: 195), dan ada doa Nabi Ibrahim untuk keluarga di slide akhir (QS. Ibrahim: 37). Tulis aamiin di komentar kalau kamu juga sedang belajar menyerahkan hasilnya kepada Allah.",
+      "hashtags": [
+        "rezeki",
+        "sitihajar",
+        "ikhtiar"
+      ]
+    }
+  },
+  "audio": [
+    "suara-1-my2xo62d.wav",
+    "suara-2-my2xoajy.wav",
+    "suara-3-my2xoibk.wav",
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "audioSeconds": [
+    9.32,
+    10.68,
+    18.52,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "voiceModel": "gemini-3.1-flash-tts-preview"
 }

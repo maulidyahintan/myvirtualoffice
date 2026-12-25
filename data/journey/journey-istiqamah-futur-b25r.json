@@ -1,8 +1,8 @@
 {
   "id": "journey-istiqamah-futur-b25r",
-  "status": "idea",
+  "status": "failed",
   "created": "2026-12-24T01:13:13.647Z",
-  "updated": "2026-12-24T01:13:13.647Z",
+  "updated": "2026-12-25T13:05:26.319Z",
   "idea": {
     "theme": "istiqamah & futur",
     "feeling": "Udah janji ke diri sendiri berhenti dari satu kebiasaan buruk, udah nangis-nangis taubat. Eh, jam satu malam kambuh lagi. Habis itu malu banget sama Allah, sampai males shalat malam dan ngaji. Mikirnya: 'percuma, aku munafik, ngapain minta ampun terus kalau ngulang lagi'.",
@@ -14,6 +14,276 @@
       "time": "2026-12-24T01:13:13.647Z",
       "by": "riset",
       "message": "Ide: Udah janji ke diri sendiri berhenti dari satu kebiasaan buruk, udah nangis-nangis taubat. Eh, jam satu malam kambuh lagi. Habis itu malu banget sama Allah, sampai males shalat malam dan ngaji. Mikirnya: 'percuma, aku munafik, ngapain minta ampun terus kalau ngulang lagi'."
+    },
+    {
+      "time": "2026-12-25T09:59:07.070Z",
+      "by": "pemilik",
+      "message": "Ide dipilih; mulai ditulis"
+    },
+    {
+      "time": "2026-12-25T09:59:07.797Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-25T10:00:35.269Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-25T10:01:31.772Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-25T13:04:44.383Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui; mengisi suara AI"
+    },
+    {
+      "time": "2026-12-25T13:05:26.086Z",
+      "by": "journey-caption",
+      "message": "Caption ditulis: 9 dari 9 (kata kunci: taubat tapi mengulangi dosa lagi)"
+    },
+    {
+      "time": "2026-12-25T13:05:26.091Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-25T13:05:26.319Z",
+      "by": "pengisi-suara",
+      "message": "Suara berhenti di beat 1: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara AI gratis hari ini sudah habis; terisi lagi besok pukul 15.00 WIB (±18 jam 55 menit lagi)"
     }
-  ]
+  ],
+  "note": "Suara berhenti di beat 1: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara AI gratis hari ini sudah habis; terisi lagi besok pukul 15.00 WIB (±18 jam 55 menit lagi)",
+  "script": {
+    "title": "Kambuh lagi setelah taubat, lalu malu kembali kepada Allah (QS. Ali 'Imran: 135)",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Kemarin nangis taubat. Malam ini kambuh lagi. Jangan menjauh dulu dari Allah.",
+        "onScreen": "Kemarin taubat. Malam ini kambuh lagi."
+      },
+      {
+        "kind": "feeling",
+        "narration": "Jam satu malam, kamu cuma bisa diam. Malu banget sama Allah. Sajadah nggak disentuh. Dalam hati bilang, percuma, aku munafik.",
+        "onScreen": "Malu sama Allah, lalu sajadah pun ikut ditinggal"
+      },
+      {
+        "kind": "verse",
+        "narration": "Allah menyebut ciri orang bertakwa. Bukan yang tak pernah jatuh. Tapi yang kalau berdosa, segera ingat Allah, lalu minta ampun. Dan tidak terus bertahan di dosa itu.",
+        "onScreen": "Orang bertakwa bukan yang tak pernah jatuh",
+        "arabic": "وَالَّذِينَ إِذَا فَعَلُوا فَاحِشَةً أَوْ ظَلَمُوا أَنْفُسَهُمْ ذَكَرُوا اللَّهَ فَاسْتَغْفَرُوا لِذُنُوبِهِمْ وَمَنْ يَغْفِرُ الذُّنُوبَ إِلَّا اللَّهُ وَلَمْ يُصِرُّوا عَلَىٰ مَا فَعَلُوا وَهُمْ يَعْلَمُونَ",
+        "translation": "Dan (juga) orang-orang yang apabila mengerjakan perbuatan keji atau menzalimi diri sendiri, (segera) mengingat Allah, lalu memohon ampunan atas dosa-dosanya, dan siapa (lagi) yang dapat mengampuni dosa-dosa selain Allah? Dan mereka tidak meneruskan perbuatan dosa itu, sedang mereka mengetahui.",
+        "source": "QS. Ali 'Imran: 135"
+      },
+      {
+        "kind": "story",
+        "narration": "Nabi pernah bercerita. Seorang hamba berdosa, lalu minta ampun. Allah berfirman, hamba-Ku tahu, ia punya Tuhan yang mengampuni dosa. Juga yang menghukum karena dosa. Ia jatuh lagi, minta ampun lagi. Dan Allah tetap mengampuninya.",
+        "onScreen": "Jatuh berulang kali, pintu ampunan Allah tetap terbuka",
+        "source": "HR. Bukhari no. 7507 dan Muslim no. 2758, dari Abu Hurairah"
+      },
+      {
+        "kind": "step",
+        "narration": "Jadi, jangan tunggu merasa pantas. Langsung wudhu, shalat dua rakaat, lalu istighfar.",
+        "onScreen": "Jangan tunggu merasa pantas untuk kembali kepada Allah",
+        "source": "HR. Abu Dawud no. 1521 dan Tirmidzi no. 406, hasan; dishahihkan Al-Albani"
+      },
+      {
+        "kind": "step",
+        "narration": "Lalu jauhi satu pemicunya malam ini. HP taruh di luar kamar setelah jam sepuluh.",
+        "onScreen": "Malam ini: HP di luar kamar setelah jam 10"
+      },
+      {
+        "kind": "cta",
+        "narration": "Yuk, ketuk lagi pintu Allah malam ini. Pintunya masih terbuka.",
+        "onScreen": "Ketuk lagi pintu Allah malam ini"
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Dan (juga) orang-orang yang apabila mengerjakan perbuatan keji atau menzalimi diri sendiri, (segera) mengingat Allah, lalu memohon ampunan atas dosa-dosanya, dan siapa (lagi) yang dapat mengampuni dosa-dosa selain Allah? Dan mereka tidak meneruskan perbuatan dosa itu, sedang mereka mengetahui.",
+        "source": "QS. Ali 'Imran: 135"
+      },
+      {
+        "text": "Penjelasan bahwa ciri orang bertakwa adalah segera ingat Allah dan beristighfar setelah berbuat dosa, serta tidak terus-menerus bertahan di atas dosa itu.",
+        "source": "Tafsir Ibnu Katsir, QS. Ali 'Imran: 135–136"
+      },
+      {
+        "text": "Hadits qudsi: seorang hamba berbuat dosa lalu berkata, 'Ya Allah, ampunilah dosaku.' Allah berfirman, 'Hamba-Ku berbuat dosa, dan ia tahu ia punya Tuhan yang mengampuni dosa dan menghukum karenanya.' Hal itu berulang, dan Allah mengampuninya.",
+        "source": "HR. Bukhari no. 7507 dan Muslim no. 2758, dari Abu Hurairah"
+      },
+      {
+        "text": "Tidaklah seseorang berbuat dosa, lalu ia bangun bersuci, kemudian shalat, lalu memohon ampun kepada Allah, kecuali Allah mengampuninya. Lalu dibacakan QS. Ali 'Imran: 135.",
+        "source": "HR. Abu Dawud no. 1521 dan Tirmidzi no. 406, hasan; dishahihkan Al-Albani"
+      },
+      {
+        "text": "Nabi ﷺ bersabda: 'Demi Allah, sungguh aku beristighfar kepada Allah dan bertaubat kepada-Nya (astaghfirullah wa atubu ilaih) dalam sehari lebih dari tujuh puluh kali.'",
+        "source": "HR. Bukhari no. 6307, dari Abu Hurairah"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Kemarin taubat. Malam ini kambuh lagi.",
+        "body": "Sekarang malu mau shalat, malu mau ngaji. Sebelum kamu ninggalin sajadah, lihat dulu apa kata Allah."
+      },
+      {
+        "kind": "body",
+        "title": "Yang sering terjadi",
+        "body": "Malu banget sama Allah. Sajadah nggak disentuh, mushaf dibiarkan di rak. Dalam hati: \"Percuma, aku munafik. Ngapain minta ampun kalau ngulang lagi?\""
+      },
+      {
+        "kind": "verse",
+        "title": "Ciri orang bertakwa",
+        "body": "Orang-orang yang apabila mengerjakan perbuatan keji atau menzalimi diri sendiri, (segera) mengingat Allah, lalu memohon ampunan atas dosa-dosanya.",
+        "arabic": "وَالَّذِينَ إِذَا فَعَلُوا فَاحِشَةً أَوْ ظَلَمُوا أَنْفُسَهُمْ ذَكَرُوا اللَّهَ فَاسْتَغْفَرُوا لِذُنُوبِهِمْ",
+        "source": "QS. Ali 'Imran: 135"
+      },
+      {
+        "kind": "body",
+        "title": "Bukan yang tak pernah jatuh",
+        "body": "Allah tidak menyebut mereka orang yang tak pernah salah. Ciri mereka: segera ingat Allah, minta ampun, dan tidak sengaja terus bertahan di dosa itu.",
+        "source": "Tafsir Ibnu Katsir, QS. Ali 'Imran: 135–136"
+      },
+      {
+        "kind": "body",
+        "title": "Jatuh lagi, minta ampun lagi",
+        "body": "Seorang hamba berdosa lalu minta ampun. Allah berfirman: hamba-Ku tahu ia punya Tuhan yang mengampuni dosa dan menghukum karenanya. Berulang, dan Allah tetap mengampuninya. Ini bukan izin menyepelekan dosa.",
+        "source": "HR. Bukhari no. 7507 dan Muslim no. 2758"
+      },
+      {
+        "kind": "body",
+        "title": "Rasa malu itu baik",
+        "body": "Tapi jangan sampai malu membuatmu berhenti kembali kepada Allah. Jangan tunggu merasa pantas untuk mengetuk pintu Allah."
+      },
+      {
+        "kind": "body",
+        "title": "Yang bisa dilakukan malam ini",
+        "body": "1. Setelah kambuh, langsung wudhu, shalat dua rakaat, lalu istighfar: \"Astaghfirullah wa atubu ilaih.\"\n2. Jauhi satu pemicunya. Misalnya, HP ditaruh di luar kamar setelah jam sepuluh.",
+        "source": "HR. Abu Dawud no. 1521 dan Tirmidzi no. 406, hasan; HR. Bukhari no. 6307, dari Abu Hurairah"
+      },
+      {
+        "kind": "cta",
+        "body": "Yuk, ketuk lagi pintu Allah malam ini. Pintunya masih terbuka."
+      }
+    ],
+    "caption": "Udah janji berhenti. Udah nangis taubat. Lalu jam satu malam, kambuh lagi. Setelah itu yang paling berat bukan dosanya, tapi rasa malu yang bikin kita menjauh: sajadah nggak disentuh, ngaji ditinggal, karena merasa \"percuma, aku munafik.\"\n\nDi QS. Ali 'Imran: 135, Allah menyebut ciri orang bertakwa. Bukan orang yang tak pernah jatuh, tapi orang yang kalau berbuat dosa segera ingat Allah, minta ampun, dan tidak sengaja terus bertahan di dosa itu (Tafsir Ibnu Katsir).\n\nNabi ﷺ juga bercerita tentang seorang hamba yang berdosa lalu minta ampun, berulang kali. Setiap kali, Allah berfirman bahwa hamba itu tahu ia punya Tuhan yang mengampuni dosa (HR. Bukhari no. 7507 dan Muslim no. 2758). Ini bukan izin untuk meremehkan dosa. Ini pengingat bahwa pintu Allah tidak tertutup karena kita jatuh lagi.\n\nMalam ini, jangan tunggu merasa pantas. Ambil wudhu, shalat dua rakaat, ucapkan \"Astaghfirullah wa atubu ilaih\", lalu tutup satu pintu pemicunya. Mari kita kembali kepada Allah, dan berserah kepada Allah yang Maha Pengampun.",
+    "hashtags": [
+      "taubat",
+      "istighfar",
+      "futur",
+      "istiqamah",
+      "hijrah",
+      "renunganislam",
+      "pengingatdiri",
+      "aliimran135",
+      "ampunanallah",
+      "shalattaubat",
+      "muhasabah",
+      "dakwahislam",
+      "quranreminder",
+      "nasihatislam",
+      "tasniejourney"
+    ],
+    "shortTitle": "Kambuh Lagi Setelah Taubat? Jangan Berhenti Istighfar | QS Ali Imran 135",
+    "voice": "female"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "Dalil sudah benar: teks Arab dan terjemahan QS. Ali 'Imran: 135 tepat. Hadits qudsi HR. Bukhari no. 7507 dan Muslim no. 2758 shahih, isinya juga diceritakan dengan setia. HR. Abu Dawud no. 1521 dan Tirmidzi no. 406 (wudhu, shalat dua rakaat, lalu istighfar) sudah ditulis derajatnya. HR. Bukhari no. 6307 tentang 'astaghfirullah wa atubu ilaih' juga sesuai. Tidak ada kisah karangan, tidak ada visual tokoh, dan tidak ada khilafiyah.",
+      "Hook sudah kuat dan bentuknya beda dari postingan lain. Bentuknya pernyataan dua kalimat pendek, bukan pertanyaan, dan tidak pakai 'Ada ayatnya' atau 'Ini untukmu'. Kalimat pertama 4 kata dan seluruh hook 12 kata. Teks layarnya tajam untuk judul besar.",
+      "Masalahnya baru dan belum pernah diangkat di daftar postingan. Kejadiannya juga khas: kambuh jam satu malam, sajadah nggak disentuh, mushaf dibiarkan di rak, lalu merasa 'percuma, aku munafik'. Jenis dosanya tidak disebut secara vulgar, sudah tepat.",
+      "Saran kecil (opsional) untuk beat story: narasi video belum memuat pengingat 'ini bukan izin menyepelekan dosa' seperti di slide 5. Syaratnya memang sudah ada di beat verse ('tidak terus bertahan di dosa itu'). Kalau mau lebih aman, tambahkan satu kalimat pendek di akhir beat story, misalnya: 'Asal kita sungguh-sungguh ingin berhenti.'",
+      "Saran kecil (opsional) untuk hook: 'Jangan menjauh dulu dari Allah' sudah memberi alasan untuk terus menonton, tapi bisa lebih memancing rasa ingin tahu. Contohnya: 'Sebelum ninggalin sajadah, lihat ayat ini.' Hook tetap di bawah 16 kata.",
+      "Bahasanya sudah sederhana, kalimatnya pendek, dan tidak ada kata kitab atau kalimat template. Ajakan penutupnya lembut, mengajak kembali kepada Allah, dan tidak meminta share, simpan, atau follow. Narasi tidak berisi huruf Arab maupun transliterasi. Suara perempuan cocok untuk nada lembut naskah ini.",
+      "Kalimat yang layak di-screenshot: 'Orang bertakwa bukan yang tak pernah jatuh' dan 'Jangan tunggu merasa pantas untuk kembali kepada Allah'."
+    ]
+  },
+  "captions": {
+    "instagram": {
+      "caption": "Jam satu malam, janji kemarin runtuh lagi. Yang tersisa cuma rasa malu. 🤍\n\nTaubat tapi mengulangi dosa lagi, lalu malu kembali kepada Allah? Rasanya ingin menjauh dulu. Sajadah dibiarkan, karena dalam hati bilang, \"percuma, aku munafik.\"\n\nDi QS. Ali 'Imran: 135, Allah menyebut ciri orang bertakwa. Bukan yang tak pernah jatuh, tapi yang kalau berdosa segera ingat Allah, minta ampun, dan tidak terus bertahan di dosa itu. Nabi ﷺ juga bercerita tentang hamba yang jatuh lagi, minta ampun lagi, dan Allah tetap mengampuninya (HR. Bukhari no. 7507 dan Muslim no. 2758).\n\nMalam ini, jangan tunggu merasa pantas. Wudhu, shalat dua rakaat, istighfar. Lalu jauhi satu pemicunya.\n\nKalau boleh jujur, yang paling bikin kamu susah kembali itu apa: rasa malunya, atau takut jatuh lagi?",
+      "hashtags": [
+        "taubat",
+        "futur",
+        "istiqamah",
+        "pengingatdiri",
+        "hijrah"
+      ]
+    },
+    "tiktok": {
+      "caption": "Taubat tapi mengulangi dosa lagi? Jangan menjauh dulu dari Allah. QS. Ali 'Imran: 135 menyebut orang bertakwa itu yang segera ingat Allah lalu minta ampun. Yang paling berat buat kamu: dosanya, atau malu buat balik lagi?",
+      "hashtags": [
+        "taubat",
+        "futur",
+        "istighfar",
+        "muhasabahdiri"
+      ]
+    },
+    "youtube": {
+      "caption": "Taubat tapi mengulangi dosa lagi, lalu malu kembali kepada Allah? Di QS. Ali 'Imran: 135, Allah menyebut ciri orang bertakwa: bukan yang tak pernah jatuh, tapi yang segera ingat Allah dan minta ampun setelah berdosa. Ada juga langkah kecil saat futur atau kambuh: wudhu, shalat dua rakaat, istighfar, lalu jauhi satu pemicunya.\n\nSumber: QS. Ali 'Imran: 135; HR. Bukhari no. 7507 dan Muslim no. 2758; HR. Abu Dawud no. 1521 dan Tirmidzi no. 406, hasan, dishahihkan Al-Albani.",
+      "hashtags": [
+        "taubat",
+        "istighfar",
+        "istiqamah"
+      ],
+      "title": "Taubat tapi mengulangi dosa lagi? Ini kata Al-Qur'an"
+    },
+    "facebook": {
+      "caption": "Kemarin sudah nangis taubat, sudah janji berhenti. Tapi malam ini kambuh lagi. Taubat tapi mengulangi dosa lagi itu rasanya berat sekali. Bukan cuma karena dosanya, tapi karena malu kembali kepada Allah. Sajadah nggak disentuh, mushaf dibiarkan, karena merasa sudah terlalu sering ingkar janji.\n\nPadahal di QS. Ali 'Imran: 135, Allah menyebut ciri orang bertakwa: yang kalau berdosa segera ingat Allah, lalu minta ampun, dan tidak terus bertahan di dosa itu. Nabi ﷺ pun bercerita tentang seorang hamba yang jatuh lagi, minta ampun lagi, dan Allah tetap mengampuninya (HR. Bukhari no. 7507 dan Muslim no. 2758).\n\nJangan tunggu merasa pantas. Ambil wudhu, shalat dua rakaat, lalu istighfar. Semoga Allah menguatkan kita untuk selalu kembali, dan menjaga kita dari dosa yang sama. Aamiin ya Rabbal 'alamin. 🤲",
+      "hashtags": [
+        "taubat",
+        "istighfar",
+        "renunganislam"
+      ]
+    }
+  },
+  "carouselCaptions": {
+    "instagram": {
+      "caption": "Taubat tapi mengulangi dosa lagi? Di slide ini ada satu ayat, satu kisah dari Nabi ﷺ, dan 2 langkah untuk malam ini. 🌙\n\nYang sering bikin kita jauh dari Allah bukan dosanya, tapi rasa malu setelahnya. Padahal Allah tidak menyebut orang bertakwa sebagai orang yang tak pernah salah. Rasa malu itu baik, asal tidak membuatmu berhenti mengetuk pintu Allah. Geser pelan-pelan sampai slide terakhir.\n\nSlide mana yang paling kena di hati kamu malam ini?",
+      "hashtags": [
+        "taubat",
+        "futur",
+        "istiqamah",
+        "muhasabahdiri",
+        "muslimah"
+      ]
+    },
+    "facebook": {
+      "caption": "Ada satu perasaan yang jarang diceritakan orang: malu kembali kepada Allah setelah taubat tapi mengulangi dosa lagi. Mau shalat, rasanya nggak pantas. Mau ngaji, rasanya munafik.\n\nCatatan ini saya rangkum dari QS. Ali 'Imran: 135 dan penjelasan Tafsir Ibnu Katsir. Ciri orang bertakwa bukan tak pernah jatuh, tapi segera ingat Allah, minta ampun, dan tidak sengaja terus bertahan di dosa itu. Nabi ﷺ sendiri beristighfar lebih dari tujuh puluh kali sehari (HR. Bukhari no. 6307).\n\nYa Allah, jangan biarkan rasa malu menjauhkan kami dari-Mu. Ampuni dosa yang terus kami ulang, dan kuatkan kami untuk berhenti. Aamiin. 🤍",
+      "hashtags": [
+        "taubat",
+        "istiqamah",
+        "nasihatislam"
+      ]
+    },
+    "tiktok": {
+      "caption": "Geser sampai akhir, ada 2 langkah kecil untuk malam ini. Kamu lebih sering kambuh karena kebiasaan, atau karena sendirian di kamar?",
+      "hashtags": [
+        "taubat",
+        "istighfar",
+        "futur",
+        "selfreminder"
+      ],
+      "title": "Taubat tapi mengulangi dosa lagi, masih diampuni?"
+    },
+    "threads": {
+      "caption": "Kadang yang bikin jauh dari Allah bukan dosanya, tapi malunya. Taubat tapi mengulangi dosa lagi, lalu merasa \"percuma, aku munafik.\" Padahal QS. Ali 'Imran: 135 menyebut orang bertakwa itu yang segera ingat Allah lalu minta ampun. Kamu pernah di titik malu mau shalat karena merasa nggak pantas?",
+      "hashtags": [
+        "taubat"
+      ]
+    },
+    "youtube": {
+      "caption": "Assalamu'alaikum, teman-teman Tasnie Journey 🤍 Slide kali ini untuk kamu yang taubat tapi mengulangi dosa lagi, lalu malu kembali kepada Allah. Isinya QS. Ali 'Imran: 135, kisah hamba yang jatuh lalu minta ampun berulang kali (HR. Bukhari no. 7507 dan Muslim no. 2758), dan dua langkah kecil untuk malam ini. Tulis aamiin di kolom komentar kalau kamu juga sedang belajar untuk terus kembali.",
+      "hashtags": [
+        "taubat",
+        "istighfar",
+        "futur"
+      ]
+    }
+  }
 }
