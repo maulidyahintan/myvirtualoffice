@@ -288,6 +288,9 @@ export const SCENE_PROPS = [
  * Mother only: stroking-child-head (sits on the edge of a bed where Mamas lies asleep, his head on the pillow at her
  * right, and slowly, again and again, strokes his head with her right hand, leaning towards him lovingly; the bed and
  * Mamas are drawn with her).
+ * Mochi only: yawning-and-sneezing-at-toothbrush (stretches long and low, yawns wide "Hoaaam", then walks up to a
+ * toothbrush lying on Mamas's lap, sniffs it and gives a funny "Hatchi!" sneeze, the head jerking back and the whiskers
+ * wiggling; Mamas's knee and the toothbrush are drawn with it).
  * Mamas only: hiding-toothbrush-under-pillow (standing behind a bed with a blue toothbrush, glances right and left,
  * lifts the near end of the pillow, quietly slips the toothbrush under it, then pats the pillow neat again; the bed,
  * pillow and toothbrush are drawn with him).
@@ -402,6 +405,7 @@ export const ACTIONS = [
   'stroking-child-head',
   'tugging-mothers-dress',
   'holding-paper-boat',
+  'yawning-and-sneezing-at-toothbrush',
   'climbing-slide-ladder',
   'sitting-on-slide-top',
   'sliding-down-slide',
