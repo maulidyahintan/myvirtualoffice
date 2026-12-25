@@ -94,6 +94,10 @@ oleh template animasi Remotion milik channel.
   - Mother: `giving-medicine-spoon` (Ibu duduk di tepi kasur, menuang sirup obat dari botol kecil ke sendok, lalu
     menyodorkan sendoknya pelan ke depan mulut Mamas; kasurnya ikut tergambar; sertakan Mamas di adegan; cocok saat
     Mamas sakit/demam, Ibu merawatnya, atau mengajarkan berdoa sebelum minum obat)
+  - Mother: `washing-toothbrush` (Ibu berdiri di depan wastafel, membilas sikat gigi biru Mamas di bawah air keran
+    sambil menggosok bulunya pelan dengan jari sampai bersih, mengibaskannya sekali, lalu menyerahkannya kepada Mamas;
+    wastafelnya ikut tergambar; sertakan Mamas di adegan; cocok setelah sikat gigi, mengajarkan menjaga kebersihan
+    dan merawat barang sendiri)
   - Mamas/Mother/friend: `opening-door` (membuka pintu masuk rumah; HANYA di house-front — pintunya
     terbuka dan cahaya dari dalam rumah terlihat; cocok saat pulang sambil mengucap salam, atau Ibu
     membukakan pintu untuk anak/tamu)
