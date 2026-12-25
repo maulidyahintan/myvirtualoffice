@@ -11,7 +11,7 @@ import { cravingHop } from './craving';
 import { tiptoeLift } from './pointingAtSky';
 import { waveTiptoeLift } from './wavingGoodbye';
 import { handshakeLean } from './shakingHands';
-import { runHome } from './slippingPaper';
+import { runningOffHome } from './wipingHandsOnPants';
 import { shoutMouth, startleJump } from './reactions';
 import { sobBounce } from './emotion';
 import { Sofa } from './Sofa';
@@ -155,8 +155,8 @@ export const CharacterFigure: React.FC<Props> = ({
   }
   // shaking hands: the whole body leans a little towards the friend, pivoting on the feet
   const lean = action === 'shaking-hands' ? handshakeLean(frame - actionStart, handshakeSide) : 0;
-  // running home after slipping the paper under the door: the shadow goes along and fades with the child
-  const runAway = action === 'slipping-paper-under-door' ? runHome(frame - actionStart) : null;
+  // running home after slipping the paper under the door or wiping the hands: the shadow goes along and fades
+  const runAway = runningOffHome(action, frame - actionStart);
   const sy = (1 + napas * 0.01 + tekanBicara + regang) * skalaMuncul;
   const sx = (1 - napas * 0.006 + tekanBicara * 0.5 - regang * 0.6) * skalaMuncul;
 

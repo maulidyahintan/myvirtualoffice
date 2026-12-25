@@ -25,6 +25,7 @@ import { SHOULDERS_CHILD_OFFSET_RIG } from './characters/holdingShoulders';
 import { CHECK_CHILD_OFFSET_RIG } from './characters/checkingHands';
 import { FOREHEAD_CHILD_OFFSET_RIG } from './characters/foreheadCheck';
 import { MEDICINE_CHILD_OFFSET_RIG } from './characters/givingMedicine';
+import { TOOTHBRUSH_CHILD_OFFSET_RIG } from './characters/washingToothbrush';
 import { approach, bedClimbY, childApproachGoal, hugArmAims } from './characters/interactions';
 import { handshakePair } from './characters/shakingHands';
 import { armHoldPair } from './characters/holdingFriendsArm';
@@ -69,7 +70,7 @@ const DEFAULT_FLASHLIGHT_SPOT = { x: 1400, y: 620 };
 /** A cutaway without an end shows its place this long (seconds). */
 const DEFAULT_CUTAWAY_SECONDS = 4;
 /** Actions done sitting or lying down: such a character does not walk into the scene. */
-const SITTING_ACTIONS: readonly Action[] = ['hugging-knees', 'hiding-under-blanket', 'sleeping-in-bed', 'falling-asleep', 'lying-on-right-side', 'rolling-in-bed', 'stacking-blocks', 'grooming-tail', 'drawing-with-crayon', 'sitting-on-swing', 'yawning-wide', 'watching-tv-hugging-pillow', 'writing-schedule', 'ducking-under-desk', 'eating-rice-right-hand', 'holding-paper-boat', 'wiping-hands-with-napkin'];
+const SITTING_ACTIONS: readonly Action[] = ['hugging-knees', 'hiding-under-blanket', 'sleeping-in-bed', 'falling-asleep', 'lying-on-right-side', 'rolling-in-bed', 'stacking-blocks', 'grooming-tail', 'drawing-with-crayon', 'sitting-on-swing', 'yawning-wide', 'watching-tv-hugging-pillow', 'writing-schedule', 'ducking-under-desk', 'eating-rice-right-hand', 'holding-paper-boat', 'sliding-down-slide', 'wiping-hands-with-napkin'];
 /** A child diving from the floor onto the bed: frames in the air and height of the leap. */
 const DIVE_FRAMES = 14;
 const DIVE_ARC_HEIGHT = 150;
@@ -785,9 +786,12 @@ export const SceneView: React.FC<{
   // given medicine: the child stands at Mother's right, the spoon in her seated arm reaching its mouth
   const iDiberiObat = staging.givenMedicine ? urut.indexOf(staging.givenMedicine) : -1;
   if (iIbu >= 0 && iDiberiObat >= 0) xs[iDiberiObat] = xs[iIbu] + (MEDICINE_CHILD_OFFSET_RIG * tinggiDari('mother')) / MOTHER_RIG_HEIGHT;
+  // washed toothbrush handed over: the child stands at Mother's right, beside her sink
+  const iTerimaSikat = staging.toothbrushReceiver ? urut.indexOf(staging.toothbrushReceiver) : -1;
+  if (iIbu >= 0 && iTerimaSikat >= 0) xs[iTerimaSikat] = xs[iIbu] + (TOOTHBRUSH_CHILD_OFFSET_RIG * tinggiDari('mother')) / MOTHER_RIG_HEIGHT;
   // the child Mother touches with her own arms (towel, hands on the shoulders, hands lifted, hand on the forehead,
-  // spoon) is drawn behind her
-  const iDisentuh = [iDikeringkan, iDipegangBahu, iDiperiksa, iDahiDiraba, iDiberiObat].find((i) => i >= 0) ?? -1;
+  // spoon, toothbrush) is drawn behind her
+  const iDisentuh = [iDikeringkan, iDipegangBahu, iDiperiksa, iDahiDiraba, iDiberiObat, iTerimaSikat].find((i) => i >= 0) ?? -1;
   // on the narrow Shorts stage the child at her right could stand past its edge: move them both left
   if (iIbu >= 0 && iDisentuh >= 0) {
     const shift = pairShiftToFit(xs[iDisentuh], (tinggiDari(urut[iDisentuh]) * 240) / 400 / 2, fw);
@@ -1071,7 +1075,8 @@ export const SceneView: React.FC<{
               (Boolean(staging.dried) && (id === 'mother' || id === staging.dried)) ||
               (Boolean(staging.heldByShoulders) && (id === 'mother' || id === staging.heldByShoulders)) ||
               (Boolean(staging.handsChecked) && (id === 'mother' || id === staging.handsChecked)) ||
-              (Boolean(staging.givenMedicine) && (id === 'mother' || id === staging.givenMedicine));
+              (Boolean(staging.givenMedicine) && (id === 'mother' || id === staging.givenMedicine)) ||
+              (Boolean(staging.toothbrushReceiver) && (id === 'mother' || id === staging.toothbrushReceiver));
             // the child whose hands Mother checks moves its arms with her, in step with her action
             const diperiksa = id === staging.handsChecked && iIbu >= 0;
             // someone sitting (hugging the knees, under a blanket) is already there instead of walking in
