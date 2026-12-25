@@ -297,6 +297,8 @@ export const SCENE_PROPS = [
  * Mochi only: sliding-and-tumbling-in-sand (slides down a playground slide with all four legs spread wide, shoots into
  * the sand pit at the bottom and tumbles over once funnily, its fur ruffled and sandy, then sits up shaking its head;
  * the slide and sand pit are drawn with it).
+ * Mochi only: carrying-toothbrush-in-mouth (walks in proudly with its head held high, Mamas's blue toothbrush held
+ * crosswise in its mouth, its tail raised upright and swaying slowly; the toothbrush is drawn with it).
  */
 export const ACTIONS = [
   'holding',
@@ -405,6 +407,7 @@ export const ACTIONS = [
   'sliding-down-slide',
   'sliding-and-tumbling-in-sand',
   'hiding-toothbrush-under-pillow',
+  'carrying-toothbrush-in-mouth',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;

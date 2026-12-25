@@ -22,6 +22,7 @@ import { MochiOverPuddle } from './Puddle';
 import { MochiIntoPuddle } from './FrogPuddle';
 import { MochiOverFence } from './FenceGap';
 import { MochiWanderingLost } from './WetLostMochi';
+import { MochiCarryingToothbrush, ToothbrushInMouth } from './CarriedToothbrush';
 import { GroomedTail, GroomingTongue } from './GroomedTail';
 import { eyesOpen, groomingHead } from './groomingTail';
 import { MochiOnSwing, SwingTail } from './Swing';
@@ -285,6 +286,26 @@ export const Mochi: React.FC<RigProps & MochiPoseProps> = (r) => {
         elapsed={r.actionFrames ?? 0}
         renderMochi={(pose) => (
           <Mochi {...r} action={undefined} expression="sad" jalan={pose.step} lihatX={pose.lookX} headTiltDeg={pose.headTiltDeg} />
+        )}
+      />
+    );
+  }
+  if (r.action === 'carrying-toothbrush-in-mouth') {
+    return (
+      <MochiCarryingToothbrush
+        elapsed={r.actionFrames ?? 0}
+        renderMochi={(pose) => (
+          <Mochi
+            {...r}
+            action={undefined}
+            jalan={pose.step}
+            lihatX={pose.lookX}
+            expression={seatedExpression(expression)}
+            headBowPx={pose.headBowPx}
+            headTiltDeg={pose.headTiltDeg}
+            tailWagDeg={pose.tailWagDeg}
+            headCover={<ToothbrushInMouth fur={warna.mochi} stripe={warna.mochiBelang} />}
+          />
         )}
       />
     );
