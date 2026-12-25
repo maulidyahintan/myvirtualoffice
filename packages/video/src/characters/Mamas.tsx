@@ -100,6 +100,8 @@ import { RiceMeal, RiceSpoon } from './RiceMeal';
 
 import { climbLook, climbTransform, climbingArms } from './climbingOffBed';
 import { BedEdge, TrailingBlanket } from './BedEdge';
+import { frontFootLiftPx, ladderArms, ladderLook, ladderTransform } from './climbingSlideLadder';
+import { SlideLadder } from './SlideLadder';
 import { bedJumpArms, bedJumpLook, bedJumpTransform } from './jumpingOnBed';
 import { CountedNumber, JumpingBed } from './JumpingBed';
 import { CHECK_FLIP_END, checkedChildArms, handFlip } from './checkingHands';
@@ -484,6 +486,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return tidyingArms(r.actionFrames ?? TOYS_PUT_AWAY);
     case 'climbing-off-bed-carefully':
       return climbingArms(r.actionFrames ?? f);
+    case 'climbing-slide-ladder':
+      return ladderArms(r.actionFrames ?? f);
     case 'jumping-on-bed':
       return bedJumpArms(r.actionFrames ?? f, f);
     case 'digging-pot-with-spoon':
@@ -833,6 +837,16 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     gazeX = look.gazeX;
     gazeDown = look.gazeY;
   }
+  // climbing the slide ladder rung by rung, holding the rails, now and then looking down at the ground
+  const ladderFrames = r.action === 'climbing-slide-ladder' ? (r.actionFrames ?? f) : null;
+  if (ladderFrames !== null) {
+    const look = ladderLook(ladderFrames);
+    bodyTransform = ladderTransform(ladderFrames);
+    miring += look.headTiltDeg;
+    turun += look.headDuckPx;
+    gazeX = 0;
+    gazeDown = look.gazeY;
+  }
   // jumping on the bed: up on the mattress, bending the knees while counting, then a small hop; eyes on the window
   const bedJumpFrames = r.action === 'jumping-on-bed' ? (r.actionFrames ?? f) : null;
   if (bedJumpFrames !== null) {
@@ -915,7 +929,8 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     gazeDown = look.gazeY;
   }
   const slipSquatting = slipFrames !== null && isSquatting(slipFrames);
-  const stampPx = stamping ? stampLiftPx(sulkFrames) : 0;
+  // the front leg lifts: stamping in annoyance, or stepping up onto the next rung of the ladder
+  const stampPx = (stamping ? stampLiftPx(sulkFrames) : 0) + (ladderFrames === null ? 0 : frontFootLiftPx(ladderFrames));
   const puff = stamping ? stampPuff(sulkFrames) : null;
   const shoulderDrop = (sulk?.shoulderDropPx ?? 0) - (annoyed ? annoyedShoulderRaisePx(sulkFrames) : 0) - (dipperFrames === null ? 0 : shoulderRaisePx(dipperFrames)) - (yawnFrames === null ? 0 : yawnShoulderLiftPx(yawnFrames)) + (relief?.shoulderDropPx ?? 0) + (windowFrames === null ? 0 : windowShoulderDropPx(windowFrames, f));
   const frontShoulderLift =(scratching ? SCRATCH_SHOULDER_LIFT_PX : 0) - (wudhu?.shoulderDropPx ?? 0) + (sky?.shoulderLiftPx ?? 0) + (overFence?.shoulderLiftPx ?? 0) + (wave?.shoulderLiftPx ?? 0) + (shoo?.shoulderLiftPx ?? 0) + (duck?.shoulderLiftPx ?? 0) + (dizzy?.shoulderLiftPx ?? 0);
@@ -1238,6 +1253,14 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       <g>
         <BedEdge />
         <TrailingBlanket elapsed={climbFrames} />
+        {body}
+      </g>
+    );
+  }
+  if (ladderFrames !== null) {
+    return (
+      <g>
+        <SlideLadder />
         {body}
       </g>
     );

@@ -1,7 +1,7 @@
 {
   "id": "kenapa-ya-hati-kita-panas-kalau-teman-pu-f8e7",
   "created": "2026-11-02T10:11:06.546Z",
-  "modified": "2026-12-20T08:11:02.163Z",
+  "modified": "2026-12-23T17:09:02.161Z",
   "status": "scheduled",
   "idea": {
     "title": "Kenapa Ya Hati Kita Panas Kalau Teman Punya Mainan Baru?",
@@ -751,7 +751,7 @@
     "hadits-ikut-senang-untuk-teman-obat-iri--4ebd"
   ],
   "retention": {
-    "measuredAt": "2026-12-20T07:09:33.710Z",
+    "measuredAt": "2026-12-23T17:07:49.222Z",
     "videoId": "-LvDasVA_eY",
     "videoSeconds": 195,
     "scenes": [
@@ -759,96 +759,96 @@
         "scene": 1,
         "start": 10,
         "end": 21.5,
-        "audienceStart": 0.8247615384615384,
-        "audienceEnd": 0.6,
-        "leftShare": 0.2725169979201447
+        "audienceStart": 0.8304307692307693,
+        "audienceEnd": 0.6129,
+        "leftShare": 0.26194931268294497
       },
       {
         "scene": 2,
         "start": 21.5,
         "end": 34.666666666666664,
-        "audienceStart": 0.6,
-        "audienceEnd": 0.4667,
-        "leftShare": 0.22216666666666662
+        "audienceStart": 0.6129,
+        "audienceEnd": 0.4839,
+        "leftShare": 0.21047479197258934
       },
       {
         "scene": 3,
         "start": 34.666666666666664,
         "end": 48.699999999999996,
-        "audienceStart": 0.4667,
-        "audienceEnd": 0.3667,
-        "leftShare": 0.21427040925648166
+        "audienceStart": 0.4839,
+        "audienceEnd": 0.3871,
+        "leftShare": 0.20004133085348208
       },
       {
         "scene": 4,
         "start": 48.7,
         "end": 68.66666666666667,
-        "audienceStart": 0.3667,
-        "audienceEnd": 0.352447863247863,
-        "leftShare": 0.03886593060304622
+        "audienceStart": 0.3871,
+        "audienceEnd": 0.37331794871794843,
+        "leftShare": 0.0356033357841683
       },
       {
         "scene": 5,
         "start": 68.66666666666667,
         "end": 84.2,
-        "audienceStart": 0.352447863247863,
-        "audienceEnd": 0.2667,
-        "leftShare": 0.24329233395737693
+        "audienceStart": 0.37331794871794843,
+        "audienceEnd": 0.2903,
+        "leftShare": 0.22237866945066354
       },
       {
         "scene": 6,
         "start": 84.2,
         "end": 106.26666666666667,
-        "audienceStart": 0.2667,
-        "audienceEnd": 0.26693504273504315,
+        "audienceStart": 0.2903,
+        "audienceEnd": 0.2906256410256415,
         "leftShare": 0
       },
       {
         "scene": 7,
         "start": 106.26666666666667,
         "end": 115.76666666666667,
-        "audienceStart": 0.26693504273504315,
-        "audienceEnd": 0.23329999999999998,
-        "leftShare": 0.12600459793669339
+        "audienceStart": 0.2906256410256415,
+        "audienceEnd": 0.2581,
+        "leftShare": 0.11191593732354743
       },
       {
         "scene": 8,
         "start": 115.76666666666667,
         "end": 128.3,
-        "audienceStart": 0.23329999999999998,
-        "audienceEnd": 0.23329999999999998,
+        "audienceStart": 0.2581,
+        "audienceEnd": 0.2581,
         "leftShare": 0
       },
       {
         "scene": 9,
         "start": 128.3,
         "end": 139.53333333333333,
-        "audienceStart": 0.23329999999999998,
-        "audienceEnd": 0.2481444444444445,
+        "audienceStart": 0.2581,
+        "audienceEnd": 0.27241111111111116,
         "leftShare": 0
       },
       {
         "scene": 10,
         "start": 139.53333333333333,
         "end": 158.63333333333333,
-        "audienceStart": 0.2481444444444445,
-        "audienceEnd": 0.16670000000000001,
-        "leftShare": 0.3282138539381185
+        "audienceStart": 0.27241111111111116,
+        "audienceEnd": 0.1935,
+        "leftShare": 0.28967655096463685
       },
       {
         "scene": 11,
         "start": 158.63333333333333,
         "end": 167.13333333333333,
-        "audienceStart": 0.16670000000000001,
-        "audienceEnd": 0.16670000000000001,
+        "audienceStart": 0.1935,
+        "audienceEnd": 0.1935,
         "leftShare": 0
       },
       {
         "scene": 12,
         "start": 167.13333333333333,
         "end": 186.1,
-        "audienceStart": 0.16670000000000001,
-        "audienceEnd": 0.16670000000000001,
+        "audienceStart": 0.1935,
+        "audienceEnd": 0.1935,
         "leftShare": 0
       }
     ]

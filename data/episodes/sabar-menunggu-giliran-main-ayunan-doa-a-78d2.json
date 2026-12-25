@@ -1,7 +1,7 @@
 {
   "id": "sabar-menunggu-giliran-main-ayunan-doa-a-78d2",
   "created": "2026-11-27T09:12:03.761Z",
-  "modified": "2026-12-20T08:11:24.492Z",
+  "modified": "2026-12-23T17:08:38.390Z",
   "status": "scheduled",
   "idea": {
     "title": "Sabar Menunggu Giliran Main Ayunan | Doa Anak Muslim",
@@ -440,7 +440,7 @@
     "pageId": "1383005048238430"
   },
   "retention": {
-    "measuredAt": "2026-12-20T07:09:33.710Z",
+    "measuredAt": "2026-12-23T17:07:49.222Z",
     "videoId": "9CcUCzWm9ts",
     "videoSeconds": 91,
     "scenes": [
@@ -449,31 +449,31 @@
         "start": 1.5,
         "end": 17.966666666666665,
         "audienceStart": 1,
-        "audienceEnd": 0.15380000000000002,
-        "leftShare": 0.8462
+        "audienceEnd": 0.1429,
+        "leftShare": 0.8571
       },
       {
         "scene": 2,
         "start": 17.966666666666665,
         "end": 36.4,
-        "audienceStart": 0.15380000000000002,
-        "audienceEnd": 0.07690000000000001,
-        "leftShare": 0.5
+        "audienceStart": 0.1429,
+        "audienceEnd": 0.07139999999999999,
+        "leftShare": 0.5003498950314906
       },
       {
         "scene": 3,
         "start": 36.4,
         "end": 46.93333333333333,
-        "audienceStart": 0.07690000000000001,
-        "audienceEnd": 0.07690000000000001,
+        "audienceStart": 0.07139999999999999,
+        "audienceEnd": 0.07139999999999999,
         "leftShare": 0
       },
       {
         "scene": 4,
         "start": 46.93333333333333,
         "end": 88.23333333333332,
-        "audienceStart": 0.07690000000000001,
-        "audienceEnd": 0.07690000000000001,
+        "audienceStart": 0.07139999999999999,
+        "audienceEnd": 0.07139999999999999,
         "leftShare": 0
       }
     ]

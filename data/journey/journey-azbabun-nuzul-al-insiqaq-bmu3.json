@@ -2,7 +2,7 @@
   "id": "journey-azbabun-nuzul-al-insiqaq-bmu3",
   "status": "ready",
   "created": "2026-12-22T09:34:13.083Z",
-  "updated": "2026-12-23T13:55:52.320Z",
+  "updated": "2026-12-23T15:02:41.261Z",
   "idea": {
     "theme": "azbabun nuzul al insiqaq",
     "feeling": "azbabun nuzul al insiqaq",
@@ -474,5 +474,9 @@
     },
     "syncedAt": "2026-12-23T13:55:52.320Z"
   },
-  "note": "Reel & carousel dirender ulang; status tetap"
+  "note": "Reel & carousel dirender ulang; status tetap",
+  "youtubeViews": {
+    "count": 0,
+    "at": "2026-12-23T15:02:41.036Z"
+  }
 }

@@ -1,7 +1,7 @@
 {
   "id": "hafalan-surat-an-nas-2f04",
   "created": "2026-10-30T08:38:36.341Z",
-  "modified": "2026-12-20T07:10:38.084Z",
+  "modified": "2026-12-23T17:09:22.776Z",
   "status": "scheduled",
   "statusNote": "Terjadwal tayang 2026-11-01T09:30:00.000Z",
   "idea": {
@@ -523,7 +523,7 @@
     }
   ],
   "retention": {
-    "measuredAt": "2026-12-20T07:09:33.710Z",
+    "measuredAt": "2026-12-23T17:07:49.222Z",
     "videoId": "O-1K2YAEzHw",
     "videoSeconds": 72,
     "scenes": [
@@ -531,57 +531,57 @@
         "scene": 1,
         "start": 10,
         "end": 15,
-        "audienceStart": 0.6232,
-        "audienceEnd": 0.5539333333333333,
-        "leftShare": 0.11114676936243051
+        "audienceStart": 0.6249888888888889,
+        "audienceEnd": 0.5563333333333333,
+        "leftShare": 0.10985084179274307
       },
       {
         "scene": 2,
         "start": 15,
         "end": 23,
-        "audienceStart": 0.5539333333333333,
-        "audienceEnd": 0.38615,
-        "leftShare": 0.3028944517992538
+        "audienceStart": 0.5563333333333333,
+        "audienceEnd": 0.3868444444444445,
+        "leftShare": 0.3046534851208308
       },
       {
         "scene": 3,
         "start": 23,
         "end": 27,
-        "audienceStart": 0.38615,
-        "audienceEnd": 0.3073,
-        "leftShare": 0.2041952609089731
+        "audienceStart": 0.3868444444444445,
+        "audienceEnd": 0.3083,
+        "leftShare": 0.2030388327205883
       },
       {
         "scene": 4,
         "start": 27,
         "end": 31,
-        "audienceStart": 0.3073,
-        "audienceEnd": 0.27999999999999997,
-        "leftShare": 0.08883826879271084
+        "audienceStart": 0.3083,
+        "audienceEnd": 0.28119999999999995,
+        "leftShare": 0.08790139474537806
       },
       {
         "scene": 5,
         "start": 31,
         "end": 39,
-        "audienceStart": 0.27999999999999997,
-        "audienceEnd": 0.2291,
-        "leftShare": 0.18178571428571422
+        "audienceStart": 0.28119999999999995,
+        "audienceEnd": 0.2306,
+        "leftShare": 0.1799431009957324
       },
       {
         "scene": 6,
         "start": 39,
         "end": 47,
-        "audienceStart": 0.2291,
-        "audienceEnd": 0.21364999999999998,
-        "leftShare": 0.06743780008729816
+        "audienceStart": 0.2306,
+        "audienceEnd": 0.21525,
+        "leftShare": 0.06656548135299223
       },
       {
         "scene": 7,
         "start": 47,
         "end": 63.33333333333333,
-        "audienceStart": 0.21364999999999998,
-        "audienceEnd": 0.16440000000000002,
-        "leftShare": 0.2305172010297214
+        "audienceStart": 0.21525,
+        "audienceEnd": 0.16620000000000001,
+        "leftShare": 0.22787456445993026
       }
     ]
   }

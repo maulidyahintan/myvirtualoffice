@@ -1,7 +1,7 @@
 {
   "id": "takut-gelap-ingat-allah-tidak-pernah-tid-183d",
   "created": "2026-10-30T12:11:11.380Z",
-  "modified": "2026-12-20T07:15:02.102Z",
+  "modified": "2026-12-23T17:09:19.955Z",
   "status": "scheduled",
   "statusNote": "Terjadwal tayang 2026-10-31T11:30:00.000Z",
   "idea": {
@@ -244,7 +244,7 @@
     }
   ],
   "retention": {
-    "measuredAt": "2026-12-20T07:09:33.710Z",
+    "measuredAt": "2026-12-23T17:07:49.222Z",
     "videoId": "L0Y3QjKatK0",
     "videoSeconds": 50,
     "scenes": [
@@ -253,24 +253,24 @@
         "start": 1.5,
         "end": 12.433333333333334,
         "audienceStart": 1,
-        "audienceEnd": 0.4545,
-        "leftShare": 0.5455
+        "audienceEnd": 0.4583,
+        "leftShare": 0.5417000000000001
       },
       {
         "scene": 2,
         "start": 12.433333333333334,
         "end": 23.9,
-        "audienceStart": 0.4545,
-        "audienceEnd": 0.40909999999999996,
-        "leftShare": 0.0998899889989
+        "audienceStart": 0.4583,
+        "audienceEnd": 0.4167,
+        "leftShare": 0.09077023783547888
       },
       {
         "scene": 3,
         "start": 23.9,
         "end": 47.33333333333333,
-        "audienceStart": 0.40909999999999996,
-        "audienceEnd": 0.1818,
-        "leftShare": 0.5556098753361036
+        "audienceStart": 0.4167,
+        "audienceEnd": 0.20829999999999999,
+        "leftShare": 0.500119990400768
       }
     ]
   }

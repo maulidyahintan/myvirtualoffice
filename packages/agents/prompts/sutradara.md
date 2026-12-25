@@ -403,6 +403,10 @@ oleh template animasi Remotion milik channel.
   lutut pelan tiga kali sambil berhitung "1, 2, 3", lalu melompat kecil dan mendarat lembut di kasur yang memantul
   pelan; kasur dan angka hitungannya IKUT TERGAMBAR, expression "happy"). Cocok di bedroom-night saat Mamas terlalu
   bersemangat sebelum tidur, sebelum Ibu mengajaknya tenang, berdoa, dan berbaring.
+- Mamas saja: `climbing-slide-ladder` (memanjat tangga perosotan yang tinggi pelan-pelan satu anak tangga demi satu,
+  kedua tangan berpegangan erat pada pegangan tangga, sesekali menoleh ke bawah lalu naik lagi; tangga dan
+  perosotannya IKUT TERGAMBAR, expression "calm", "thinking" atau "happy"). Cocok di playground untuk cerita berani
+  mencoba dengan hati-hati, bergantian antre perosotan, atau membaca bismillah sebelum naik.
 - **Aksi belum ada?** Kalau narasi menceritakan gerakan yang tidak ada di daftar aksi (misal Mamas merobek
   kertas, melempar bola ke atas, mengayuh sepeda), JANGAN diam-diam memakai aksi yang tidak cocok. Isi
   `requestedAction` di adegan itu: `name` = id kebab-case bahasa Inggris (misal "tearing-paper"), `character`,

@@ -1,7 +1,7 @@
 {
   "id": "kenapa-shalat-kita-lima-waktu-hadiah-dar-f9e5",
   "created": "2026-11-14T02:36:16.636Z",
-  "modified": "2026-12-20T08:11:07.850Z",
+  "modified": "2026-12-23T17:08:56.241Z",
   "status": "scheduled",
   "idea": {
     "title": "Kenapa Shalat Kita Lima Waktu? Hadiah dari Malam Isra Mi'raj",
@@ -1267,7 +1267,7 @@
     "pageId": "1383005048238430"
   },
   "retention": {
-    "measuredAt": "2026-12-20T07:09:33.710Z",
+    "measuredAt": "2026-12-23T17:07:49.222Z",
     "videoId": "Ids-Thv-g0Y",
     "videoSeconds": 399,
     "scenes": [
@@ -1275,129 +1275,129 @@
         "scene": 1,
         "start": 5,
         "end": 22.033333333333335,
-        "audienceStart": 0.8031075187969926,
-        "audienceEnd": 0.49253341687552216,
-        "leftShare": 0.386715470410104
+        "audienceStart": 0.8076849624060151,
+        "audienceEnd": 0.49969891395154553,
+        "leftShare": 0.3813195277735628
       },
       {
         "scene": 2,
         "start": 22.033333333333335,
         "end": 30.200000000000003,
-        "audienceStart": 0.49253341687552216,
-        "audienceEnd": 0.46135012531328323,
-        "leftShare": 0.06331203222728721
+        "audienceStart": 0.49969891395154553,
+        "audienceEnd": 0.47761152882205515,
+        "leftShare": 0.04420138710093757
       },
       {
         "scene": 3,
         "start": 30.2,
         "end": 43.53333333333333,
-        "audienceStart": 0.46135012531328323,
-        "audienceEnd": 0.4429,
-        "leftShare": 0.0399915905533883
+        "audienceStart": 0.47761152882205515,
+        "audienceEnd": 0.4521,
+        "leftShare": 0.05341480948957589
       },
       {
         "scene": 4,
         "start": 43.53333333333333,
         "end": 65.06666666666666,
-        "audienceStart": 0.4429,
-        "audienceEnd": 0.4,
-        "leftShare": 0.09686159403928651
+        "audienceStart": 0.4521,
+        "audienceEnd": 0.41100000000000003,
+        "leftShare": 0.09090909090909083
       },
       {
         "scene": 5,
         "start": 65.06666666666666,
         "end": 85.33333333333333,
-        "audienceStart": 0.4,
-        "audienceEnd": 0.46263124477861317,
+        "audienceStart": 0.41100000000000003,
+        "audienceEnd": 0.47109916457811196,
         "leftShare": 0
       },
       {
         "scene": 6,
         "start": 85.33333333333333,
         "end": 108.43333333333334,
-        "audienceStart": 0.46263124477861317,
-        "audienceEnd": 0.4311207184628237,
-        "leftShare": 0.06811153952835258
+        "audienceStart": 0.47109916457811196,
+        "audienceEnd": 0.44081495405179616,
+        "leftShare": 0.06428415247442976
       },
       {
         "scene": 7,
         "start": 108.43333333333334,
         "end": 125.60000000000001,
-        "audienceStart": 0.4311207184628237,
-        "audienceEnd": 0.4211453634085213,
-        "leftShare": 0.023138194540661017
+        "audienceStart": 0.44081495405179616,
+        "audienceEnd": 0.43125814536340856,
+        "leftShare": 0.021679864987667052
       },
       {
         "scene": 8,
         "start": 125.6,
         "end": 166.1,
-        "audienceStart": 0.42114536340852127,
-        "audienceEnd": 0.4143,
-        "leftShare": 0.016254158310372024
+        "audienceStart": 0.43125814536340845,
+        "audienceEnd": 0.42469999999999997,
+        "leftShare": 0.015207006369426623
       },
       {
         "scene": 9,
         "start": 166.1,
         "end": 201.2,
-        "audienceStart": 0.4143,
-        "audienceEnd": 0.3774927318295739,
-        "leftShare": 0.08884206654700966
+        "audienceStart": 0.42469999999999997,
+        "audienceEnd": 0.38943709273182947,
+        "leftShare": 0.08303015603524955
       },
       {
         "scene": 10,
         "start": 201.2,
         "end": 221.43333333333334,
-        "audienceStart": 0.3774927318295739,
-        "audienceEnd": 0.3500415204678364,
-        "leftShare": 0.07271984079982463
+        "audienceStart": 0.38943709273182947,
+        "audienceEnd": 0.36309005847953224,
+        "leftShare": 0.06765414682889515
       },
       {
         "scene": 11,
         "start": 221.43333333333334,
         "end": 248.4,
-        "audienceStart": 0.3500415204678364,
-        "audienceEnd": 0.3322556390977444,
-        "leftShare": 0.05081077623683283
+        "audienceStart": 0.36309005847953224,
+        "audienceEnd": 0.3460022556390978,
+        "leftShare": 0.04706216113983108
       },
       {
         "scene": 12,
         "start": 248.4,
         "end": 271.9666666666667,
-        "audienceStart": 0.3322556390977444,
-        "audienceEnd": 0.2810647451963241,
-        "leftShare": 0.1540708053606903
+        "audienceStart": 0.3460022556390978,
+        "audienceEnd": 0.29695923141186287,
+        "leftShare": 0.14174192054513635
       },
       {
         "scene": 13,
         "start": 271.96666666666664,
         "end": 300.6333333333333,
-        "audienceStart": 0.28106474519632435,
-        "audienceEnd": 0.21868437761069354,
-        "leftShare": 0.22194305280819904
+        "audienceStart": 0.2969592314118632,
+        "audienceEnd": 0.23710041771094417,
+        "leftShare": 0.20157249672396527
       },
       {
         "scene": 14,
         "start": 300.6333333333333,
         "end": 336.56666666666666,
-        "audienceStart": 0.21868437761069354,
-        "audienceEnd": 0.1714,
-        "leftShare": 0.21622201881686387
+        "audienceStart": 0.23710041771094417,
+        "audienceEnd": 0.1918,
+        "leftShare": 0.1910600502027423
       },
       {
         "scene": 15,
         "start": 336.56666666666666,
         "end": 356.2,
-        "audienceStart": 0.1714,
-        "audienceEnd": 0.17530651629072677,
+        "audienceStart": 0.1918,
+        "audienceEnd": 0.19554260651629068,
         "leftShare": 0
       },
       {
         "scene": 16,
         "start": 356.2,
         "end": 390.7,
-        "audienceStart": 0.17530651629072677,
-        "audienceEnd": 0.1429,
-        "leftShare": 0.18485631325297736
+        "audienceStart": 0.19554260651629068,
+        "audienceEnd": 0.16440000000000002,
+        "leftShare": 0.1592625109745388
       }
     ]
   }

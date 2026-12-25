@@ -2,7 +2,7 @@
   "id": "journey-istri-yang-suka-membuka-aib-suami-3r8n",
   "status": "ready",
   "created": "2026-12-21T07:20:27.047Z",
-  "updated": "2026-12-23T14:00:52.035Z",
+  "updated": "2026-12-23T15:02:41.264Z",
   "idea": {
     "theme": "istri yang suka membuka aib suami",
     "feeling": "menceritakan kesana kesini kekurangan suami",
@@ -535,5 +535,9 @@
     },
     "syncedAt": "2026-12-23T14:00:52.035Z"
   },
-  "note": "Reel & carousel dirender ulang; status tetap"
+  "note": "Reel & carousel dirender ulang; status tetap",
+  "youtubeViews": {
+    "count": 0,
+    "at": "2026-12-23T15:02:41.036Z"
+  }
 }

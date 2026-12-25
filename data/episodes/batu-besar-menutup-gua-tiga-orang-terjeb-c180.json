@@ -1,0 +1,195 @@
+{
+  "id": "batu-besar-menutup-gua-tiga-orang-terjeb-c180",
+  "created": "2026-12-24T00:12:26.757Z",
+  "modified": "2026-12-24T03:30:41.451Z",
+  "status": "needs_script_approval",
+  "idea": {
+    "title": "Batu Besar Menutup Gua! Tiga Orang Terjebak, Apa yang Membukanya?",
+    "series": "kisah-sebelum-tidur",
+    "age": "4-6",
+    "moralMessage": "Amal baik yang ikhlas, seperti berbakti kepada orang tua dan menjaga amanah, kita bawa saat berdoa kepada Allah. Allah tidak melupakan kebaikan kecil kita.",
+    "format": "standard",
+    "reason": "Kisah tiga orang di gua versi Kabi meraih ±12 rb views/hari, tapi durasinya 10,6 menit. Dibingkai sebagai pengantar tidur: Mamas diam-diam membantu Ibu, lalu bertanya 'Allah lihat tidak, Bu?'. Ibu bercerita singkat, diselingi pertanyaan Mamas supaya tidak jadi kisah panjang yang hanya dinarasikan, karena video panjang yang hanya dinarasikan paling lemah (sisa 16%). Visual cukup gunung, gua, dan batu. Tiga orang itu tidak digambar.",
+    "references": [
+      "https://www.youtube.com/watch?v=ZymFs2wuz8Y (Kabi: Kisah Tiga Orang Terjebak dalam Gua, ±12 rb views/hari)",
+      "HR. Bukhari no. 2272 & Muslim no. 2743: kisah tiga orang yang terjebak di gua dan bertawassul dengan amal shalih",
+      "Retensi per jenis: standard/cerita hanya tersisa 16% di akhir, jadi butuh misteri yang dijawab di akhir"
+    ]
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-12-24T00:12:26.757Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-24T03:28:21.127Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-24T03:28:22.090Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-24T03:30:07.489Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-24T03:30:08.058Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-24T03:30:41.065Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-24T03:30:41.451Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    }
+  ],
+  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "script": {
+    "title": "Batu Besar Menutup Gua! Tiga Orang Terjebak, Apa yang Membukanya?",
+    "summary": "Malam-malam Mamas diam-diam membereskan mainan untuk membantu Ibu. Tapi tidak ada yang melihat, jadi Mamas sedih dan bertanya, \"Allah lihat tidak, Bu?\" Sebelum tidur, Ibu bercerita tentang tiga orang yang terjebak di gua karena batu besar (HR. Bukhari & Muslim). Mamas ikut bertanya di sela cerita. Mereka berdoa dengan menyebut kebaikan yang dulu dilakukan dengan ikhlas: berbakti kepada orang tua, meninggalkan perbuatan buruk karena takut kepada Allah, dan menjaga amanah. Batu itu pun terbuka. Rahasianya dijawab di akhir: Allah yang membuka batu itu, dan Allah tidak pernah lupa kebaikan kecil yang ikhlas. Rasa sedih Mamas berubah jadi tenang, lalu ia membaca doa sebelum tidur.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Klontang! Malam-malam ada bunyi dari ruang tamu. Mamas sedang apa, ya?",
+        "visualDirection": "Ruang tamu remang dengan lampu kecil menyala, terlihat bayangan Mamas berjinjit di dekat keranjang mainan."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Ternyata Mamas diam-diam membereskan mainan. Ibu sedang capek, jadi Mamas ingin membantu tanpa bilang-bilang. Mochi ikut melompat ke keranjang. Ngiung! Mobil-mobilan berbunyi. Mochi kaget, lompat tinggi, lalu sembunyi di balik bantal! Nanti, Ibu akan bercerita tentang batu besar yang menutup gua. Apa yang bisa membukanya, ya?",
+        "visualDirection": "Di ruang tamu, Mamas memasukkan mainan ke keranjang; Mochi melompat kaget karena mobil-mobilan berbunyi lalu bersembunyi di balik bantal sofa."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Bu, tadi Mamas beres-beres sendiri. Mainannya sudah rapi. Tapi Ibu tidak lihat, Ayah juga tidak lihat. Mamas jadi sedih. Allah lihat tidak, Bu?",
+        "visualDirection": "Kamar malam yang hangat, Mamas berbaring berselimut dengan wajah tertunduk, Ibu duduk di tepi kasur."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Allah selalu melihat, Mas. Mau dengar kisah tiga orang dan batu besar? Nanti Ibu beri tahu rahasia yang membuka batu itu.",
+        "visualDirection": "Kamar malam, Ibu mengusap kepala Mamas dengan lembut; lampu tidur bercahaya kuning lembut."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Dahulu, ada tiga orang berjalan jauh. Hujan turun, mereka berteduh di dalam gua. Gruduk! Batu besar jatuh menutup pintu gua. Gelap sekali. Mereka berteriak minta tolong, tapi tidak ada yang mendengar. Batunya didorong, tapi tidak bergerak sedikit pun.",
+        "visualDirection": "Gunung berbatu saat hujan, sebuah batu besar menggelinding pelan lalu menutup mulut gua; tidak ada orang yang digambar, hanya gua dan batu."
+      },
+      {
+        "type": "question",
+        "speaker": "narrator",
+        "narration": "Menurut adik-adik, apa yang bisa membuka batu sebesar itu? Didorong ramai-ramai? Dipukul? Atau yang lain? Coba tebak dulu, ya…",
+        "visualDirection": "Gambar dekat batu besar yang menutup gua di lereng gunung, suasana tenang dan sunyi untuk jeda berpikir."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Mereka berdoa kepada Allah. Masing-masing menyebut satu kebaikan yang dulu dilakukan dengan ikhlas. Orang pertama sangat sayang orang tuanya. Suatu malam ia membawa susu, tapi ayah ibunya sudah tidur. Ia tidak mau membangunkan mereka. Anak-anaknya menangis lapar, tapi ia ingin orang tuanya minum lebih dulu. Ia menunggu sambil memegang gelas sampai pagi.",
+        "visualDirection": "Simbol cerita: segelas susu di samping lentera yang menyala, lalu langit berubah dari malam menjadi fajar; tanpa tokoh."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Sampai pagi? Wah, tangannya pasti pegal, dong! Terus batunya bagaimana, Bu?",
+        "visualDirection": "Kamar malam, Mamas bangun setengah duduk dari bantal dengan penasaran, Mochi mengintip dari ujung selimut."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Batunya bergeser sedikit, tapi belum cukup untuk keluar. Orang kedua pernah hampir berbuat buruk. Tapi ia ingat Allah, lalu ia tinggalkan perbuatan itu karena takut kepada Allah, padahal tidak ada orang yang melihat. Batunya bergeser lagi.",
+        "visualDirection": "Batu besar di mulut gua bergeser sedikit, seberkas cahaya masuk dari celahnya; tanpa tokoh."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Orang ketiga menjaga upah pekerjanya yang lupa diambil. Upah itu ia rawat sampai menjadi banyak hewan ternak. Saat pekerjanya datang, semua ia berikan, tidak ada yang ia ambil. Ia menjaga amanah, walaupun tidak ada yang tahu. Gruduk… batunya terbuka lebar! Mereka keluar dengan selamat.",
+        "visualDirection": "Simbol kambing dan sapi di padang rumput, lalu batu bergeser penuh dan cahaya pagi menerangi mulut gua yang terbuka; tanpa tokoh."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Kisah ini diceritakan Rasulullah, Mas, dalam hadits riwayat Bukhari dan Muslim. Rahasianya begini: Allah yang membuka batu itu, karena doa dan kebaikan ikhlas mereka. Dulu tidak ada orang yang melihat, tapi Allah tidak lupa.",
+        "visualDirection": "Kamar malam, Ibu tersenyum lembut kepada Mamas, cahaya lampu tidur hangat."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Berarti beres-beres Mamas tadi juga Allah lihat, ya? Walaupun tidak ada yang tahu? Asyik, Mamas tidak sedih lagi!",
+        "visualDirection": "Kamar malam, Mamas tersenyum lega dan memeluk guling, Mochi menggeliat di dekat kakinya."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Betul, Mas. Kebaikan sekecil apa pun, Allah tidak lupa. Yang penting ikhlas, karena Allah, bukan supaya dipuji. Sekarang kita berdoa sebelum tidur. Yuk, adik-adik, ikut Mamas!",
+        "visualDirection": "Kamar malam, Ibu dan Mamas mengangkat tangan bersiap berdoa, suasana tenang."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Bismika Allāhumma amūtu wa aḥyā.",
+        "visualDirection": "Kamar malam, Mamas berbaring dengan tangan menengadah berdoa, cahaya lembut."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, dengan nama-Mu ya Allah, aku mati dan aku hidup. Besok kita berbuat baik lagi, ya, Mas. Selamat tidur.",
+        "visualDirection": "Kamar malam, Ibu menyelimuti Mamas dan meredupkan lampu tidur."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas tidur sambil tersenyum. Eh, Mochi ternyata tidur di keranjang mainan, memeluk mobil-mobilan! Selamat tidur, adik-adik. Allah tidak pernah lupa kebaikan kecil kita.",
+        "visualDirection": "Ruang tamu temaram, Mochi meringkuk di keranjang mainan memeluk mobil-mobilan; terlihat pintu kamar Mamas yang tenang."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "hadits",
+        "arabicText": "انْطَلَقَ ثَلَاثَةُ رَهْطٍ مِمَّنْ كَانَ قَبْلَكُمْ حَتَّى أَوَوُا الْمَبِيتَ إِلَى غَارٍ فَدَخَلُوهُ، فَانْحَدَرَتْ صَخْرَةٌ مِنَ الْجَبَلِ فَسَدَّتْ عَلَيْهِمُ الْغَارَ",
+        "latin": "",
+        "translation": "Tiga orang dari umat sebelum kalian berjalan hingga bermalam di sebuah gua, lalu mereka masuk ke dalamnya. Kemudian sebuah batu besar jatuh dari gunung dan menutup gua itu. (Lalu mereka berdoa kepada Allah dengan menyebut amal shalih mereka: berbakti kepada orang tua, meninggalkan perbuatan dosa karena takut kepada Allah, dan menjaga upah pekerja, hingga batu itu terbuka.)",
+        "source": "HR. Bukhari no. 2272 dan Muslim no. 2743"
+      },
+      {
+        "type": "doa",
+        "arabicText": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+        "latin": "Bismika Allāhumma amūtu wa aḥyā",
+        "translation": "Dengan nama-Mu ya Allah, aku mati dan aku hidup.",
+        "source": "HR. Bukhari no. 6324, dari Hudzaifah radhiyallahu 'anhu"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Syariat aman: tidak ada visualisasi Nabi, sahabat, atau tokoh kisah. Semua adegan gua memakai simbol 'tanpa tokoh'. Lafaz hadits tidak dibacakan, cukup sumber dan artinya. Doa ada di scene 14 sendiri dan dibacakan oleh `mamas`.",
+      "Isi kisah sesuai hadits Bukhari–Muslim: batu bergeser sedikit demi sedikit, lalu terbuka penuh setelah orang ketiga berdoa. Kisah orang kedua (meninggalkan zina) disederhanakan jadi 'hampir berbuat buruk'. Penyederhanaan ini pas untuk usia 4–6 dan tidak mengubah makna.",
+      "Scene 9: kalimat 'Tapi ia ingat Allah, lalu ia tinggalkan perbuatan itu karena takut kepada Allah, padahal tidak ada orang yang melihat.' panjangnya sekitar 19 kata, lebih dari batas 12 kata. Usul dipecah: 'Tapi ia ingat Allah. Ia takut kepada Allah. Jadi ia tidak jadi berbuat buruk. Padahal tidak ada orang yang melihat.'",
+      "Arahan visual bertentangan dengan aturan tokoh tanpa wajah. Scene 3 'wajah tertunduk', scene 11 'Ibu tersenyum lembut', scene 12 'Mamas tersenyum lega', dan scene 16 'tidur sambil tersenyum' bisa membuat generator gambar menggambar wajah. Ganti dengan bahasa tubuh, misalnya 'kepala tertunduk, bahu turun', 'Ibu memiringkan kepala dengan lembut', 'Mamas merentangkan tangan lega lalu memeluk guling'. Narasi scene 16 boleh tetap memakai kata 'tersenyum'.",
+      "Scene 11: sebaiknya ditambah 'shallallahu 'alaihi wa sallam' setelah 'Rasulullah' supaya anak terbiasa bershalawat.",
+      "Opsional, untuk tempo: teaser di akhir scene 2 ('Nanti, Ibu akan bercerita… Apa yang bisa membukanya, ya?') diulang lagi oleh Ibu di scene 4. Salah satunya boleh dipadatkan. Tidak wajib, karena panjang naskah (426 kata) masih dalam batas.",
+      "Hal yang sudah bagus: hook langsung kejadian ('Klontang!') tanpa salam. Ada pertanyaan di awal ('Allah lihat tidak?' dan 'apa yang membuka batu') yang dijawab di akhir. Perasaan Mamas berubah dari sedih jadi tenang. Ada adegan pertanyaan untuk penonton, ajakan ikut berdoa, dan dua momen lucu Mochi. Pesan ikhlas sudah dibungkus masalah kecil Mamas."
+    ],
+    "humanCheck": [
+      "Dalil 1 (hadits): 'HR. Bukhari no. 2272 dan Muslim no. 2743', kisah tiga orang yang terjebak di gua. Cek nomornya (Bukhari 2272 ada di Kitab al-Ijarah). Cek juga potongan teks Arab 'انْطَلَقَ ثَلَاثَةُ رَهْطٍ مِمَّنْ كَانَ قَبْلَكُمْ ... فَسَدَّتْ عَلَيْهِمُ الْغَارَ'. Terjemahnya memuat ringkasan dalam kurung, dan ringkasan itu bukan terjemah harfiah. Pastikan formatnya bisa diterima di layar.",
+      "Dalil 2 (doa): 'Bismika Allāhumma amūtu wa aḥyā' (بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا), sumber 'HR. Bukhari no. 6324, dari Hudzaifah'. Cocokkan lafaz dengan nomornya. Beberapa riwayat Bukhari dari Hudzaifah (mis. no. 6312) berbunyi 'Bismika amūtu wa aḥyā' tanpa 'Allāhumma'. Pastikan nomor 6324 memang memuat lafaz dengan 'Allāhumma'.",
+      "Rincian kisah: orang pertama menunggu sampai fajar sambil memegang wadah susu, padahal anak-anaknya menangis lapar di dekat kakinya. Orang ketiga mengembangkan upah pekerja menjadi hewan ternak lalu menyerahkan semuanya. Pastikan ringkasan di naskah tidak menambah detail yang tidak ada di hadits.",
+      "Pastikan hasil gambar scene 5, 7, 9, 10 benar-benar tanpa sosok manusia, dan tokoh channel di semua scene tetap tanpa wajah."
+    ]
+  }
+}

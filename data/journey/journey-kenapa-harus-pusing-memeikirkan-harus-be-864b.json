@@ -2,7 +2,7 @@
   "id": "journey-kenapa-harus-pusing-memeikirkan-harus-be-864b",
   "status": "posted",
   "created": "2026-12-17T00:45:17.435Z",
-  "updated": "2026-12-21T12:45:34.768Z",
+  "updated": "2026-12-23T15:02:41.283Z",
   "idea": {
     "theme": "kenapa harus pusing memeikirkan harus berbuat apa? bagaimana besok ?",
     "feeling": "kita manusia bingung banget harus bagaimana agar bagaimana, besok gimana nanti bagaimana, semuanya pusing difikirin",
@@ -511,5 +511,9 @@
     }
   },
   "note": "Reel & carousel dirender ulang; status tetap",
-  "postingPlan": "extra"
+  "postingPlan": "extra",
+  "youtubeViews": {
+    "count": 1233,
+    "at": "2026-12-23T15:02:41.036Z"
+  }
 }
