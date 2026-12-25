@@ -123,6 +123,13 @@ describe('stageInteractions', () => {
     expect(stageInteractions(scene(['mother', 'mamas']), { hasBed: false }).givenMedicine).toBeUndefined();
   });
 
+  it('picks Mamas as the child Mother hands the washed toothbrush to, else the friend, and nobody without a child', () => {
+    const washing = [{ character: 'mother' as const, action: 'washing-toothbrush' as const }];
+    expect(stageInteractions(scene(['friend', 'mother', 'mamas'], washing), { hasBed: false }).toothbrushReceiver).toBe('mamas');
+    expect(stageInteractions(scene(['mother', 'friend'], washing), { hasBed: false }).toothbrushReceiver).toBe('friend');
+    expect(stageInteractions(scene(['mother'], washing), { hasBed: false }).toothbrushReceiver).toBeUndefined();
+  });
+
   it('ignores actions of characters that are not in the scene', () => {
     const s = scene(['mamas'], [{ character: 'mochi', action: 'licking' }]);
     expect(stageInteractions(s, { hasBed: false }).carrier).toBeUndefined();

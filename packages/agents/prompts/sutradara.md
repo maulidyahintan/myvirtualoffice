@@ -94,6 +94,10 @@ oleh template animasi Remotion milik channel.
   - Mother: `giving-medicine-spoon` (Ibu duduk di tepi kasur, menuang sirup obat dari botol kecil ke sendok, lalu
     menyodorkan sendoknya pelan ke depan mulut Mamas; kasurnya ikut tergambar; sertakan Mamas di adegan; cocok saat
     Mamas sakit/demam, Ibu merawatnya, atau mengajarkan berdoa sebelum minum obat)
+  - Mother: `washing-toothbrush` (Ibu berdiri di depan wastafel, membilas sikat gigi biru Mamas di bawah air keran
+    sambil menggosok bulunya pelan dengan jari sampai bersih, mengibaskannya sekali, lalu menyerahkannya kepada Mamas;
+    wastafelnya ikut tergambar; sertakan Mamas di adegan; cocok setelah sikat gigi, mengajarkan menjaga kebersihan
+    dan merawat barang sendiri)
   - Mamas/Mother/friend: `opening-door` (membuka pintu masuk rumah; HANYA di house-front — pintunya
     terbuka dan cahaya dari dalam rumah terlihat; cocok saat pulang sambil mengucap salam, atau Ibu
     membukakan pintu untuk anak/tamu)
@@ -153,6 +157,11 @@ oleh template animasi Remotion milik channel.
     bangun lagi sambil menggeleng-gelengkan kepala; mobil mainannya ikut tergambar, cocok di garden / yard /
     playground saat Mochi bermain; sekali jalan, pakai `at` supaya gulingannya pas dengan kalimatnya; pakai
     expression "calm"),
+    `pushing-ball-to-friend` (Mochi mendorong bola kecil pelan-pelan ke kiri dengan kepala dan kaki depannya sampai
+    bola menggelinding dan berhenti di kaki teman yang duduk di sebelah kirinya, lalu Mochi terguling lucu ke samping
+    dan duduk lagi; bolanya ikut tergambar, cocok di living-room saat Mochi menghibur Ali atau Mamas yang sedang sakit
+    atau sedih (taruh anak itu di kiri Mochi); sekali jalan, pakai `at` supaya gulingannya pas dengan kalimatnya; pakai
+    expression "calm"),
     `chasing-own-ribbon` (Mochi berputar-putar pelan di atas karpet bundar mengejar ujung pita merah di lehernya
     sendiri yang selalu terayun menjauh, lalu berhenti pusing dengan bintang-bintang kecil berputar di atas kepalanya
     dan akhirnya duduk; karpet, pita, dan bintangnya ikut tergambar, cocok di living-room / bedroom-night saat Mochi
@@ -173,15 +182,29 @@ oleh template animasi Remotion milik channel.
     kakinya tetap menempel dan ujungnya bergoyang-goyang; sofa, selimut, dan kaus kakinya ikut tergambar, cocok di
     living-room saat adegan lucu Mochi atau saat mencari kaus kaki Mamas yang hilang; sekali jalan, pakai `at` supaya
     gelengannya pas dengan kalimatnya; pakai expression "calm"),
+    `sliding-and-tumbling-in-sand` (Mochi meluncur turun di perosotan dengan keempat kaki terbuka lebar, sampai di
+    bawah lalu terguling lucu di bak pasir sampai bulunya berantakan dan penuh pasir, kemudian duduk sambil
+    menggeleng-gelengkan kepala; perosotan dan bak pasirnya ikut tergambar, cocok di playground saat Mochi ikut
+    bermain di taman bermain; sekali jalan, pakai `at` supaya gulingannya pas dengan kalimatnya; pakai expression
+    "calm"),
     `stretching-and-rubbing-toe` (Mochi keluar dari bawah ujung selimut Mamas, meregangkan badan panjang sekali dengan
     kaki depan terjulur dan ekor mengibas-ngibas, lalu menggesek-gesekkan kepalanya pelan ke jempol kaki Mamas yang
     menyembul dari selimut, kemudian meringkuk tidur di dekat kaki Mamas; selimut dan kaki Mamas ikut tergambar, cocok
     di bedroom-night / dawn saat Mochi bangun manja atau menemani Mamas tidur; sekali jalan, pakai `at` supaya
     gesekannya pas dengan kalimatnya; pakai expression "calm"),
+    `yawning-and-sneezing-at-toothbrush` (Mochi meregangkan badan panjang lalu menguap lebar "Hoaaam", kemudian
+    berjalan ke sikat gigi di pangkuan Mamas, mengendusnya, dan kepalanya tersentak bersin lucu "Hatchi!" dengan kumis
+    bergoyang; lutut Mamas dan sikat giginya ikut tergambar, cocok di bedroom-night / living-room / ablution saat
+    Mamas malas sikat gigi sebelum tidur; sekali jalan, pakai `at` supaya bersinnya pas dengan kalimatnya; pakai
+    expression "calm"),
     `wandering-lost` (Mochi yang basah kuyup berjalan pelan dengan bingung sambil menoleh ke kiri lalu ke kanan,
     berhenti, badannya gemetar pelan dengan tetes air menetes dari bulunya, lalu mengeong lirih "meong..."; cocok
     di night-storm / rainy-window / house-front / yard saat Mochi tersesat kehujanan dan mencari jalan pulang;
     sekali jalan, pakai `at` supaya eongannya pas dengan kalimatnya; pakai expression "sad"),
+    `carrying-toothbrush-in-mouth` (Mochi berjalan masuk dengan bangga, kepala terangkat tinggi, menggigit sikat gigi
+    biru Mamas melintang di mulutnya, ekornya tegak bergoyang pelan, lalu berhenti dan berdiri gagah; sikat giginya
+    ikut tergambar, cocok di living-room / kitchen / ablution saat sikat gigi Mamas dicari-cari dan ternyata dibawa
+    Mochi; sekali jalan, pakai `at` supaya langkahnya pas dengan kalimatnya; pakai expression "calm" atau "happy"),
     `pawing-at-tv-screen` (Mochi melompat ke depan televisi, berdiri dengan kaki belakang dan menepuk-nepuk gambar
     bola di layar dengan kaki depan, lalu duduk lagi dan memiringkan kepala dengan bingung karena bolanya tidak bisa
     ditangkap; televisi dan tanda tanya kecil ikut tergambar, cocok di living-room saat Mochi ikut menonton; sekali
@@ -309,6 +332,10 @@ oleh template animasi Remotion milik channel.
   penuh sayang; kasur dan Mamas yang tidur IKUT TERGAMBAR, jadi jangan tambahkan "mamas" di adegan itu, expression
   "calm" atau "happy"). Cocok di bedroom-night di akhir cerita, saat Mamas sudah tertidur setelah berdoa dan Ibu
   menyayanginya.
+- Mamas saja: `wiping-hands-on-pants` (sedikit membungkuk, mengusap-usap kedua telapak tangannya yang kotor tanah ke
+  celana bergantian naik-turun sampai tertinggal noda cokelat di celananya, lalu menegakkan badan, menoleh ke kiri
+  dan berlari kecil keluar layar menuju rumah). Cocok di garden, yard, atau playground saat Mamas selesai bermain
+  tanah dan terburu-buru pulang tanpa mencuci tangan, sebelum Ibu mengajarinya `washing-hands`.
 - Mamas saja: `waving-goodbye` (menghadap Ali, mengangkat satu tangan tinggi lalu melambai ke kiri-kanan pelan
   beberapa kali dengan ceria sambil sedikit berjinjit; tampilkan `friend` di adegan supaya Mamas menghadapnya; pakai
   `at` supaya lambaiannya pas, expression "happy"). Cocok di playground, school-gate, atau yard-evening saat pamit
@@ -381,6 +408,19 @@ oleh template animasi Remotion milik channel.
   mengacungkan jempol tangan kanan ke depan dengan bangga sambil mengangguk pelan dua kali; pakai `at` supaya
   jempolnya terangkat pas, expression "happy"). Cocok di adegan akhir saat Mamas berhasil melakukan kebaikan
   (merapikan mainan, berwudhu sendiri, menolong teman) dan bangga mengajak penonton ikut melakukannya.
+- Mamas saja: `wiping-hands-with-napkin` (duduk di kursi makan, diam-diam menggosok-gosok kedua tangannya dengan serbet
+  di bawah meja sambil sesekali melirik ke arah Ibu, lalu mengintip jarinya: noda tanah cokelat tetap tidak hilang;
+  kursi dan meja makannya IKUT TERGAMBAR, expression "thinking" atau "sad", Ibu boleh ikut di characters). Cocok di
+  kitchen atau living-room saat Mamas lupa cuci tangan sehabis bermain tanah dan malu ketahuan, untuk cerita jujur
+  dan mencuci tangan sebelum makan.
+- Mamas saja: `sliding-down-slide` (duduk di puncak perosotan tinggi dengan kedua tangan memegang pegangan di sisi
+  perosotan, lalu meluncur turun pelan dengan badan sedikit condong ke belakang, sampai di ujung bawah ia duduk di pasir
+  dan mengangkat kedua tangan dengan riang; perosotan dan pasirnya IKUT TERGAMBAR, expression "happy"). Cocok di
+  playground saat Mamas bermain dengan gembira, misalnya setelah sabar mengantre giliran atau berdoa sebelum bermain.
+- Mamas saja: `sitting-on-slide-top` (terlihat dari samping: duduk di puncak perosotan tinggi, kedua tangan memegang
+  pegangan di sisi perosotan, kaki lurus ke depan di papan luncur, menarik napas dalam pelan-pelan sambil bersiap
+  meluncur; perosotannya IKUT TERGAMBAR, expression "calm", "happy", atau "thinking"). Cocok di playground saat Mamas
+  mengumpulkan keberanian sebelum meluncur, membaca bismillah, atau sabar menunggu giliran.
 - Mamas saja: `pressing-hands-on-window` (terlihat dari luar lewat kaca jendela yang basah hujan: pelan-pelan
   menempelkan kedua telapak tangan di kaca dan menatap keluar ke arah Ali, bahunya turun dengan helaan napas, kepalanya
   sedikit tertunduk sementara tetes hujan mengalir di kaca; jendelanya IKUT TERGAMBAR dan menutupi kaki, jadi Ali
@@ -403,6 +443,19 @@ oleh template animasi Remotion milik channel.
   lutut pelan tiga kali sambil berhitung "1, 2, 3", lalu melompat kecil dan mendarat lembut di kasur yang memantul
   pelan; kasur dan angka hitungannya IKUT TERGAMBAR, expression "happy"). Cocok di bedroom-night saat Mamas terlalu
   bersemangat sebelum tidur, sebelum Ibu mengajaknya tenang, berdoa, dan berbaring.
+- Mamas saja: `hiding-hands-behind-back` (berdiri kaku lalu cepat-cepat menyembunyikan kedua tangannya di balik
+  punggung, bahu sedikit terangkat, kepala agak menunduk sambil tersenyum kaku; expression "happy" atau "surprised").
+  Cocok saat Mamas ketahuan, misalnya tangannya belepotan cokelat atau menyembunyikan sesuatu dari Ibu, sebelum
+  belajar berkata jujur.
+- Mamas saja: `hiding-toothbrush-under-pillow` (berdiri di balik kasur memegang sikat gigi biru, melirik ke kanan dan
+  ke kiri seolah takut ketahuan, mengangkat ujung bantal, diam-diam menyelipkan sikat gigi di bawahnya, lalu
+  menepuk-nepuk bantal supaya rapi lagi; kasur, bantal dan sikat giginya IKUT TERGAMBAR, expression "thinking" atau
+  "happy"). Cocok di bedroom-night saat Mamas malas menggosok gigi sebelum tidur dan menyembunyikan sikat giginya,
+  sebelum Ibu mengajaknya jujur dan merawat gigi.
+- Mamas saja: `climbing-slide-ladder` (memanjat tangga perosotan yang tinggi pelan-pelan satu anak tangga demi satu,
+  kedua tangan berpegangan erat pada pegangan tangga, sesekali menoleh ke bawah lalu naik lagi; tangga dan
+  perosotannya IKUT TERGAMBAR, expression "calm", "thinking" atau "happy"). Cocok di playground untuk cerita berani
+  mencoba dengan hati-hati, bergantian antre perosotan, atau membaca bismillah sebelum naik.
 - **Aksi belum ada?** Kalau narasi menceritakan gerakan yang tidak ada di daftar aksi (misal Mamas merobek
   kertas, melempar bola ke atas, mengayuh sepeda), JANGAN diam-diam memakai aksi yang tidak cocok. Isi
   `requestedAction` di adegan itu: `name` = id kebab-case bahasa Inggris (misal "tearing-paper"), `character`,

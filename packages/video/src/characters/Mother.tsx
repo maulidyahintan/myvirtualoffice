@@ -21,6 +21,8 @@ import { BedsideChild } from './BedsideChild';
 import { STROKE_LEAN_DEG, STROKE_PICTURE_SHIFT_X, strokeArms } from './strokingChildHead';
 import { MEDICINE_LEAN_DEG, SEATED_DROP_RIG, medicineArms } from './givingMedicine';
 import { BedSeat, MedicineSpoon, SeatedAbaya, SyrupBottle } from './MedicineSpoon';
+import { lookingDown, toothbrushArms } from './washingToothbrush';
+import { RinsedToothbrush, ToothbrushSink } from './ToothbrushSink';
 import { Face } from './Face';
 import { shade, useLook } from './looks';
 import { Fold, PaintedLayer } from './PaintedLayer';
@@ -125,6 +127,8 @@ function poseIbu(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return strokeArms(r.actionFrames ?? f);
     case 'giving-medicine-spoon':
       return medicineArms(r.actionFrames ?? f);
+    case 'washing-toothbrush':
+      return toothbrushArms(r.actionFrames ?? f);
   }
   if (expression === 'surprised') {
     // kedua tangan terangkat ke dada
@@ -322,6 +326,8 @@ export const Mother: React.FC<RigProps> = (r) => {
           <BiscuitPlate elapsed={plateFrames} />
         </g>
       ) : null}
+      {/* washing the toothbrush: the sink stands in front of her, under her arms */}
+      {r.action === 'washing-toothbrush' ? <ToothbrushSink elapsed={r.actionFrames ?? f} f={f} /> : null}
       {/* hugging: both arms are drawn around the child (HugArms) */}
       {tanganDepan && !hugging ? tangan(false) : null}
       {tanganDepan && !hugging ? tangan(true) : null}
@@ -343,6 +349,7 @@ function heldInHand(r: RigProps, rightHand: boolean): React.ReactNode {
   }
   if (r.action === 'drying-face-with-towel') return rightHand ? <Towel /> : undefined;
   if (r.action === 'giving-medicine-spoon') return medicineInHand(r.actionFrames ?? r.f, rightHand);
+  if (r.action === 'washing-toothbrush') return rightHand ? <RinsedToothbrush elapsed={r.actionFrames ?? r.f} /> : undefined;
   return rightHand ? heldItemArt({ ...r, action: r.action === 'playing' ? 'holding' : r.action }) : undefined;
 }
 
@@ -356,8 +363,12 @@ function kneelOrCrouchDrop(kneeling: boolean, plateDrop: number): number {
   return kneeling ? MOTHER_KNEEL_DROP : plateDrop;
 }
 
-/** Where her eyes look vertically when not lifting the plate: down into the Qur'an while reading, else ahead. */
+/**
+ * Where her eyes look vertically when not lifting the plate: down into the Qur'an while reading, down at the brush
+ * while washing it, else ahead.
+ */
 function readingGaze(r: RigProps): number {
+  if (r.action === 'washing-toothbrush') return GAZE_AHEAD + (GAZE_DOWN - GAZE_AHEAD) * lookingDown(r.actionFrames ?? r.f);
   return r.action === 'reading-quran' ? GAZE_DOWN : GAZE_AHEAD;
 }
 

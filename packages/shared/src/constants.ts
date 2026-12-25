@@ -210,6 +210,8 @@ export const SCENE_PROPS = [
  * Mamas only: ducking-under-desk (crouches under a sturdy wooden study desk with his head ducked, one hand covering
  * his head and the other gripping a desk leg tightly; the desk and Mother kneeling and ducking beside it are drawn
  * with him).
+ * Mamas only: climbing-slide-ladder (slowly climbs the tall ladder of a slide one rung at a time, both hands gripping
+ * its rails tightly, now and then looking down at the ground before climbing on; the ladder and slide are drawn with him).
  * Mamas only: climbing-off-bed-carefully (slides slowly down off the edge of a low bed at his right onto the floor,
  * stooping a little and holding the corner of the blanket, glancing carefully left and right; the bed is drawn with him).
  * Mamas only: digging-pot-with-spoon (squats in front of a small flower pot at his right, raises a little spoon, aims
@@ -225,6 +227,9 @@ export const SCENE_PROPS = [
  * Mochi only: chasing-toy-car-and-tumbling (trots after a little red toy car gliding over the grass, tries to pat it
  * with a front paw just as it rolls away, tumbles slowly onto its side, then gets back up shaking its head; the car is
  * drawn with it).
+ * Mochi only: pushing-ball-to-friend (nudges a small ball slowly to the left with its head and front paw, three gentle
+ * times, until it rolls away and stops at the feet of the friend sitting there, then tumbles comically onto its side
+ * and sits up again; the ball is drawn with it).
  * Mochi only: chasing-own-ribbon (slowly turns round and round on a round carpet after the loose end of the red ribbon
  * bow at its neck, then stops dizzy, sways with little stars circling its head and sits down; carpet, ribbon and stars
  * are drawn with it).
@@ -265,6 +270,9 @@ export const SCENE_PROPS = [
  * then curls up asleep by his foot; the blanket and the foot are drawn with it).
  * Mother only: checking-forehead (kneels at Mamas's height, Mamas at her right, and slowly lays the back of her hand
  * on his forehead, keeping it there gently to feel whether he is warm).
+ * Mamas only: sitting-on-slide-top (seen from the side: sits at the top of a tall slide, both hands gripping its side
+ * rails, legs stretched straight out along the chute, taking slow deep breaths as he gets ready to slide; the slide is
+ * drawn with him).
  * Mamas only: holding-paper-boat (sits on the bed holding a small paper boat that reads "Cepat sembuh, Mamas!" in both
  * hands, looks at it with a smile, then slowly sets it down beside the pillow; the boat and pillow are drawn with him).
  * Mamas only: thumbs-up-proud (stands up tall with the chest puffed out a little, proudly holds his right fist out in
@@ -285,6 +293,30 @@ export const SCENE_PROPS = [
  * Mother only: stroking-child-head (sits on the edge of a bed where Mamas lies asleep, his head on the pillow at her
  * right, and slowly, again and again, strokes his head with her right hand, leaning towards him lovingly; the bed and
  * Mamas are drawn with her).
+ * Mamas only: wiping-hands-with-napkin (sits on a dining chair and secretly rubs both hands with a napkin under the
+ * table, glancing now and then towards Mother, but the brown soil stains on his fingers stay; the table is drawn with him).
+ * Mamas only: wiping-hands-on-pants (stoops a little and rubs both muddy palms up and down on his trousers, the hands
+ * taking turns, until brown smudges of soil are left on them; then straightens up, turns to the left and runs off
+ * screen with little steps, going home).
+ * Mamas only: hiding-hands-behind-back (stiffens and quickly tucks both hands behind his back, the shoulders lifting a
+ * little and the head bowed, with an awkward little smile, as if caught out).
+ * Mother only: washing-toothbrush (stands at a small sink, Mamas at her right, holds his blue toothbrush under the
+ * running tap and slowly rubs the bristles clean with her fingers, then shakes it once and holds it out to him; the
+ * sink is drawn with her).
+ * Mochi only: yawning-and-sneezing-at-toothbrush (stretches long and low, yawns wide "Hoaaam", then walks up to a
+ * toothbrush lying on Mamas's lap, sniffs it and gives a funny "Hatchi!" sneeze, the head jerking back and the whiskers
+ * wiggling; Mamas's knee and the toothbrush are drawn with it).
+ * Mamas only: hiding-toothbrush-under-pillow (standing behind a bed with a blue toothbrush, glances right and left,
+ * lifts the near end of the pillow, quietly slips the toothbrush under it, then pats the pillow neat again; the bed,
+ * pillow and toothbrush are drawn with him).
+ * Mamas only: sliding-down-slide (sits at the top of a tall slide holding both side rails, slides slowly down leaning
+ * back a little, then slips off its end onto the sand and sits there cheering with both arms up; the slide and sand
+ * are drawn with him; e.g. playground).
+ * Mochi only: sliding-and-tumbling-in-sand (slides down a playground slide with all four legs spread wide, shoots into
+ * the sand pit at the bottom and tumbles over once funnily, its fur ruffled and sandy, then sits up shaking its head;
+ * the slide and sand pit are drawn with it).
+ * Mochi only: carrying-toothbrush-in-mouth (walks in proudly with its head held high, Mamas's blue toothbrush held
+ * crosswise in its mouth, its tail raised upright and swaying slowly; the toothbrush is drawn with it).
  */
 export const ACTIONS = [
   'holding',
@@ -365,6 +397,7 @@ export const ACTIONS = [
   'stomping-pointing-at-cat',
   'sitting-in-basket-with-ribbon',
   'chasing-toy-car-and-tumbling',
+  'pushing-ball-to-friend',
   'pointing-at-cat',
   'checking-child-hands',
   'waving-shovel-at-waves',
@@ -389,6 +422,17 @@ export const ACTIONS = [
   'tugging-mothers-dress',
   'holding-paper-boat',
   'thumbs-up-proud',
+  'wiping-hands-with-napkin',
+  'wiping-hands-on-pants',
+  'hiding-hands-behind-back',
+  'washing-toothbrush',
+  'yawning-and-sneezing-at-toothbrush',
+  'climbing-slide-ladder',
+  'sitting-on-slide-top',
+  'sliding-down-slide',
+  'sliding-and-tumbling-in-sand',
+  'hiding-toothbrush-under-pillow',
+  'carrying-toothbrush-in-mouth',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;
