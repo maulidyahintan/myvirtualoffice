@@ -378,7 +378,7 @@ export const shortsSplitMarker = (episodeId: string) => `shorts-${episodeId}`;
 export const aiJobMarker = (episodeId: string) => `${episodeId}-ai`;
 
 /** AI helper jobs that work on one scene at a time and show which one on the episode page. */
-export type SceneJob = 'suara-ai' | 'revisi-adegan';
+export type SceneJob = 'suara-ai' | 'revisi-adegan' | 'bacaan-qari';
 /** A progress file without a running worker (crashed, or not started yet) counts for at most this long. */
 const SCENE_JOB_GRACE_MS = 60_000;
 
@@ -411,6 +411,9 @@ export function sceneJobInProgress(episodeId: string, job: SceneJob): number | u
 
 export const setAiVoiceProgress = (episodeId: string, scene: number | null) => setSceneJobProgress(episodeId, 'suara-ai', scene);
 export const aiVoiceInProgress = (episodeId: string) => sceneJobInProgress(episodeId, 'suara-ai');
+/** Verse (0-based slot) being filled with the qari's reading, from the click until the last verse is stored. */
+export const setQariProgress = (episodeId: string, verse: number | null) => setSceneJobProgress(episodeId, 'bacaan-qari', verse);
+export const qariInProgress = (episodeId: string) => sceneJobInProgress(episodeId, 'bacaan-qari');
 /** Scene (0-based) the Director is fixing at the owner's request, until its preview is rendered. */
 export const setSceneRevisionProgress = (episodeId: string, scene: number | null) => setSceneJobProgress(episodeId, 'revisi-adegan', scene);
 export const sceneRevisionInProgress = (episodeId: string) => sceneJobInProgress(episodeId, 'revisi-adegan');

@@ -61,8 +61,12 @@ import {
   BACKGROUNDS,
   CHARACTERS,
   aiJobMarker,
-  QARI_NAME,
+  QARIS,
+  isQariId,
+  qariInProgress,
   qariUnavailableReason,
+  setQariProgress,
+  suggestedQari,
   versesWithoutRecording,
   aiVoiceInProgress,
   needsHumanVoice,
@@ -797,11 +801,16 @@ export async function fillAiVoices(form: FormData) {
 /** Isi ayat hafalan yang belum direkam dengan bacaan qari; efek suara anak tetap dipasang saat render. */
 export async function fillQariRecitations(form: FormData) {
   const id = teks(form, 'id');
-  if (isBusy(aiJobMarker(id))) return;
+  if (isBusy(aiJobMarker(id)) || qariInProgress(id) !== undefined) return;
   const ep = getEpisode(id);
-  if (qariUnavailableReason(ep) || !versesWithoutRecording(ep).length) return;
-  addLog(id, 'pemilik', `Minta ayat yang kosong diisi bacaan ${QARI_NAME}`);
-  runOfficeCommand(['suara-qari', id], id);
+  const [firstEmpty] = versesWithoutRecording(ep);
+  const chosen = teks(form, 'qari');
+  const qari = isQariId(chosen) ? chosen : suggestedQari(ep, loadConfig());
+  if (qariUnavailableReason(ep) || firstEmpty === undefined) return;
+  // written before the worker starts, so the page shows the progress from the click on
+  setQariProgress(id, firstEmpty);
+  addLog(id, 'pemilik', `Minta ayat yang kosong diisi bacaan ${QARIS[qari].name}`);
+  runOfficeCommand(['suara-qari', id, qari], id);
   segarkan(id);
 }
 
@@ -1170,6 +1179,16 @@ export async function saveFaceStyle(form: FormData) {
   if (!(FACE_STYLES as readonly string[]).includes(chosen)) return;
   const cfg = loadConfig();
   cfg.faceStyle = chosen as FaceStyle;
+  saveConfig(cfg);
+  revalidatePath('/settings');
+}
+
+/** Qari proposed for verses that are not recorded yet. */
+export async function saveQari(form: FormData) {
+  const chosen = teks(form, 'qari');
+  if (!isQariId(chosen)) return;
+  const cfg = loadConfig();
+  cfg.qari = chosen;
   saveConfig(cfg);
   revalidatePath('/settings');
 }

@@ -516,6 +516,8 @@ export interface AppConfig {
   backgroundLabels?: Partial<Record<Background, string>>;
   /** Voice effect for memorization video recitation (overrides DEFAULT_MEMORIZATION_VOICE). */
   memorizationVoice?: { pitch: number; tempo: number };
+  /** Qari proposed for verses that are not recorded yet (a key of QARIS; Al-Husary when empty). */
+  qari?: string;
   music?: VideoMusic & {
     /** Also used in Shorts (Shorts intro/outro limited to keep < 60 seconds) */
     inShorts: boolean;

@@ -37,6 +37,10 @@ import {
   needsFacebookPost,
   clampSpeakingTempo,
   SPEAKING_TEMPO_LIMITS,
+  QARIS,
+  QARI_IDS,
+  configuredQari,
+  qariVerseUrl,
 } from '@kantor/shared';
 import {
   deleteMusic,
@@ -53,9 +57,11 @@ import {
   disconnectFacebookPage,
   sendToFacebook,
   saveFaceStyle,
+  saveQari,
 } from '../actions';
 import path from 'node:path';
 import { Collapsible } from '@/components/Collapsible';
+import { QariSelect } from '@/components/QariSelect';
 import { SubmitButton } from '@/components/SubmitButton';
 
 /** Tempo field range in percent, from the speaking tempo limits. */
@@ -93,6 +99,7 @@ export default async function Pengaturan({ searchParams }: { searchParams: Promi
         ))}
         <PengaturanVolume />
         <PengaturanSuara />
+        <QariSettings />
         <PengaturanPlaylist />
         <PengaturanFacebook hasil={hasilFacebook} />
         <PengaturanRisetHarian />
@@ -225,6 +232,36 @@ function PengaturanSuara() {
         })}
         <SubmitButton teksProses="Menyimpan…">Simpan page suara</SubmitButton>
       </form>
+    </Collapsible>
+  );
+}
+
+/** Al-Ikhlas 1: short and familiar, to compare the qaris by ear. */
+const QARI_SAMPLE = { surah: 112, verse: 1 } as const;
+
+/** Qari proposed for verses the owner does not record, with a sample of each. */
+function QariSettings() {
+  const qari = configuredQari(loadConfig());
+  return (
+    <Collapsible id="qari" judul="🕌 Qari hafalan" ringkasan={QARIS[qari].name}>
+      <form action={saveQari} className="row" style={{ gap: 10, alignItems: 'end' }}>
+        <QariSelect selected={qari} />
+        <SubmitButton className="sekunder" teksProses="Menyimpan…">
+          Simpan
+        </SubmitButton>
+      </form>
+      <p className="muted kecil" style={{ margin: 0 }}>
+        Pilihan awal saat mengisi ayat kosong; masih bisa diganti per episode. Kalau sebagian ayat episode sudah dibacakan seorang qari, qari
+        itu yang diusulkan supaya suaranya sama. Contoh di bawah: Al-Ikhlas ayat 1, belum memakai efek suara anak.
+      </p>
+      {QARI_IDS.map((id) => (
+        <div key={id} className="row" style={{ gap: 10, alignItems: 'center' }}>
+          <span className="kecil" style={{ flex: '1 1 220px' }}>
+            <b>{QARIS[id].name}</b> <span className="muted">· {QARIS[id].note}</span>
+          </span>
+          <audio controls preload="none" src={qariVerseUrl(QARI_SAMPLE.surah, QARI_SAMPLE.verse, id)} style={{ flex: '1 1 220px', height: 36 }} />
+        </div>
+      ))}
     </Collapsible>
   );
 }

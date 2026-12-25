@@ -15,7 +15,7 @@ const ffmpeg = vi.fn(async (args: string[]) => {
 vi.mock('./render.ts', () => ({ ffmpeg: (args: string[]) => ffmpeg(args) }));
 
 const { downloadQariVerse, fillQariRecitations } = await import('./qariRecitation.ts');
-const { getEpisode, saveEpisode, paths } = await import('@kantor/shared');
+const { getEpisode, saveEpisode, paths, qariInProgress, recordedQari, setQariProgress } = await import('@kantor/shared');
 type Episode = import('@kantor/shared').Episode;
 
 afterAll(() => fs.rmSync(root, { recursive: true, force: true }));
@@ -61,13 +61,13 @@ const lastLog = (id: string) => getEpisode(id).log.at(-1)?.message;
 
 describe('downloadQariVerse', () => {
   it('returns the bytes of the verse file', async () => {
-    await expect(downloadQariVerse(98, 1)).resolves.toEqual(MP3);
+    await expect(downloadQariVerse(98, 1, 'husary')).resolves.toEqual(MP3);
     expect(fetchMock.mock.calls[0][0]).toBe('https://everyayah.com/data/Husary_128kbps/098001.mp3');
   });
 
   it('names the verse when the server refuses', async () => {
     fetchMock.mockResolvedValue(new Response('', { status: 404 }));
-    await expect(downloadQariVerse(98, 3)).rejects.toThrow('98:3 gagal diunduh (HTTP 404)');
+    await expect(downloadQariVerse(98, 3, 'husary')).rejects.toThrow('98:3 gagal diunduh (HTTP 404)');
   });
 });
 
@@ -101,15 +101,35 @@ describe('fillQariRecitations', () => {
     expect(fetchMock).toHaveBeenCalledTimes(2);
   });
 
-  it('repeats the reading when each verse is read several times', async () => {
+  it('reads with the chosen qari and names the file after them', async () => {
+    saveEpisode(episode('qari-chosen'));
+
+    await fillQariRecitations('qari-chosen', 'alafasy');
+
+    expect(fetchMock.mock.calls.every(([url]) => String(url).includes('/Alafasy_128kbps/'))).toBe(true);
+    expect(getEpisode('qari-chosen').audioPerScene?.map(recordedQari)).toEqual(['alafasy', 'alafasy', 'alafasy']);
+  });
+
+  it('goes on with the qari already heard in the episode when none is chosen', async () => {
+    saveEpisode(episode('qari-same', { recordingMode: 'per-scene', audioPerScene: ['audio/x-adegan-1-qari-sudais-mb1.mp3', null, null] }));
+
+    await fillQariRecitations('qari-same');
+
+    expect(getEpisode('qari-same').audioPerScene?.map(recordedQari)).toEqual(['sudais', 'sudais', 'sudais']);
+  });
+
+  it('repeats each verse but reads the basmalah once', async () => {
     saveEpisode(episode('qari-repeat', {}, 3));
 
     await fillQariRecitations('qari-repeat');
 
     const ep = getEpisode('qari-repeat');
-    expect(ffmpeg).toHaveBeenCalledTimes(3);
+    expect(ffmpeg).toHaveBeenCalledTimes(2);
     expect(ffmpeg.mock.calls[0][0].filter((arg) => arg === '-i')).toHaveLength(3);
-    for (const file of ep.audioPerScene!) {
+    const [basmalah, ...verses] = ep.audioPerScene!;
+    expect(fs.readFileSync(audioPath(basmalah!))).toEqual(MP3);
+    expect(verses).toHaveLength(2);
+    for (const file of verses) {
       expect(file).toMatch(/\.wav$/);
       expect(fs.readFileSync(audioPath(file!))).toEqual(REPEATED_WAV);
     }
@@ -127,6 +147,32 @@ describe('fillQariRecitations', () => {
     expect(ep.audioPerScene).toEqual([expect.stringContaining('qari'), null, null]);
     expect(fetchMock).toHaveBeenCalledTimes(2);
     expect(ep.log.map((l) => l.message)).toContainEqual(expect.stringMatching(/berhenti di ayat 1/));
+  });
+
+  it('shows the verse being fetched and clears it when every verse is filled', async () => {
+    const seen: (number | undefined)[] = [];
+    fetchMock.mockImplementation(async () => {
+      seen.push(qariInProgress('qari-progress'));
+      return new Response(new Uint8Array(MP3), { status: 200 });
+    });
+    saveEpisode(episode('qari-progress'));
+
+    await fillQariRecitations('qari-progress');
+
+    expect(seen).toEqual([0, 1, 2]);
+    expect(qariInProgress('qari-progress')).toBeUndefined();
+  });
+
+  it('clears the progress of the click when the run cannot start or a download fails', async () => {
+    fetchMock.mockResolvedValue(new Response('', { status: 500 }));
+    saveEpisode(episode('qari-clear-fail'));
+    saveEpisode(episode('qari-clear-whole', { audioFile: 'audio/whole.mp3' }));
+
+    for (const id of ['qari-clear-fail', 'qari-clear-whole']) {
+      setQariProgress(id, 0);
+      await fillQariRecitations(id);
+      expect(qariInProgress(id)).toBeUndefined();
+    }
   });
 
   it('only logs why when the episode has a whole recording', async () => {

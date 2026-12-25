@@ -64,8 +64,12 @@ import {
   evidenceText,
   explainAgentError,
   isLiveOnFacebook,
-  QARI_NAME,
-  isQariRecording,
+  QARIS,
+  recordedQari,
+  suggestedQari,
+  lastQariProblem,
+  qariInProgress,
+  qariProgressText,
   qariUnavailableReason,
   versesWithoutRecording,
 } from '@kantor/shared';
@@ -107,6 +111,7 @@ import { SubtitleTimingEditor, type SubtitleSceneRow } from '@/components/Subtit
 import { ShortsScenePicker, type PickableScene } from '@/components/ShortsScenePicker';
 import { Badge } from '@/components/Badge';
 import { AskAgentButton } from '@/components/AskAgentButton';
+import { QariSelect } from '@/components/QariSelect';
 import { SubmitButton } from '@/components/SubmitButton';
 import { EpisodeActionNeeds, actionStepSummary } from '@/components/EpisodeActionNeeds';
 import { VoiceToneField } from '@/components/VoiceToneField';
@@ -700,15 +705,30 @@ function IsiBacaanQari({ ep }: { ep: Episode }) {
   if (ep.idea.type !== 'memorization') return null;
   const alasan = qariUnavailableReason(ep);
   const kosong = versesWithoutRecording(ep).length;
-  if (!alasan && !kosong) return null;
-  if (isBusy(aiJobMarker(ep.id))) return <p className="kecil muted">📖 Sedang mengambil bacaan {QARI_NAME}…</p>;
+  const verseInProgress = qariInProgress(ep.id);
+  if (verseInProgress !== undefined) {
+    return (
+      <div className="stack" style={{ gap: 4 }} role="status">
+        <button type="button" className="sekunder" disabled aria-busy>
+          <span className="putar" aria-hidden /> {qariProgressText(ep, verseInProgress)}
+        </button>
+        <span className="kecil muted">Belum selesai. Halaman ini memperbarui sendiri; ayat yang sudah terisi langsung bertanda ✅.</span>
+      </div>
+    );
+  }
+  if (!alasan && !kosong) {
+    return ep.audioPerScene?.some((file) => recordedQari(file)) ? <p className="kecil muted">✅ Selesai: semua ayat sudah ada bacaannya.</p> : null;
+  }
+  const problem = lastQariProblem(ep.log);
   if (alasan) return <p className="kecil muted">📖 Bacaan qari: {alasan}.</p>;
   return (
     <form action={fillQariRecitations} className="stack" style={{ gap: 4 }}>
       <Id id={ep.id} />
-      <SubmitButton type="submit" className="sekunder" teksProses="Mengambil bacaan…">
-        📖 Isi {kosong} ayat kosong dengan bacaan {QARI_NAME}
+      <QariSelect selected={suggestedQari(ep, loadConfig())} />
+      <SubmitButton type="submit" className="sekunder" disabled={isBusy(aiJobMarker(ep.id))} teksProses="Memulai…" teksSelesai="⏳ Dimulai…">
+        📖 Isi {kosong} ayat kosong dengan bacaan qari ini
       </SubmitButton>
+      {problem ? <span className="kecil peringatan">⚠️ Terakhir: {problem}</span> : null}
       <span className="kecil muted">
         Efek suara anak (lebih tinggi & pelan) tetap dipasang saat render. Ayat yang sudah direkam sendiri tidak diganti, dan tiap ayat masih
         bisa diganti rekamanmu.
@@ -737,7 +757,9 @@ function RekamanPerAdegan({ ep }: { ep: Episode }) {
       <p className="kecil muted" style={{ margin: 0 }}>
         {sudah} dari {daftar.length} {satuan.toLowerCase()} sudah direkam. Upload satu per satu; bisa diganti kapan saja.
       </p>
-      {daftar.map((d, i) => (
+      {daftar.map((d, i) => {
+        const qari = hafalan ? recordedQari(per[i]) : undefined;
+        return (
         <div
           key={i}
           id={`adegan-${i + 1}`}
@@ -753,7 +775,7 @@ function RekamanPerAdegan({ ep }: { ep: Episode }) {
             <b>
               {per[i] ? '✅' : '⬜'} {d.title}
             </b>
-            {per[i] && hafalan && isQariRecording(per[i]) ? <span className="label-suara">📖 {QARI_NAME}</span> : null}
+            {qari ? <span className="label-suara">📖 {QARIS[qari].name}</span> : null}
             {per[i] && ep.aiVoiceScenes?.[i] ? (
               <span className="label-suara ai">🤖 suara AI{aiVoiceModelNote(ep.aiVoiceModels?.[per[i]])}</span>
             ) : null}
@@ -791,7 +813,8 @@ function RekamanPerAdegan({ ep }: { ep: Episode }) {
             </SubmitButton>
           </form>
         </div>
-      ))}
+        );
+      })}
       <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
         <form action={renderVideo}>
           <Id id={ep.id} />
@@ -1621,6 +1644,7 @@ export default async function HalamanEpisode({
               isBusy(`${ep.id}-metadata`) ||
               isBusy(aiJobMarker(ep.id)) ||
               aiVoiceInProgress(ep.id) !== undefined ||
+              qariInProgress(ep.id) !== undefined ||
               sceneRevisionInProgress(ep.id) !== undefined
             }
           />
