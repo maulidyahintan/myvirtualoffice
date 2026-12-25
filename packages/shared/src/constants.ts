@@ -288,6 +288,9 @@ export const SCENE_PROPS = [
  * Mother only: stroking-child-head (sits on the edge of a bed where Mamas lies asleep, his head on the pillow at her
  * right, and slowly, again and again, strokes his head with her right hand, leaning towards him lovingly; the bed and
  * Mamas are drawn with her).
+ * Mamas only: sliding-down-slide (sits at the top of a tall slide holding both side rails, slides slowly down leaning
+ * back a little, then slips off its end onto the sand and sits there cheering with both arms up; the slide and sand
+ * are drawn with him; e.g. playground).
  */
 export const ACTIONS = [
   'holding',
@@ -393,6 +396,7 @@ export const ACTIONS = [
   'holding-paper-boat',
   'climbing-slide-ladder',
   'sitting-on-slide-top',
+  'sliding-down-slide',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;

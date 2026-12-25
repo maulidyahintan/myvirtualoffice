@@ -121,6 +121,8 @@ import { PLACED_BOAT_POINT, boatArms, boatLook, isBoatPlaced } from './holdingPa
 import { BedsidePillow, PaperBoat, PlacedPaperBoat } from './PaperBoat';
 import { isSquatting, runHome, slipBodyTransform, slipLook, slippingPaperArms, squatTimelineFrames } from './slippingPaper';
 import { FrontDoor, HeldUmbrella, SlippedPaper } from './FrontDoorNote';
+import { hasLanded, slideLook, slideTransform, slidingArms } from './slidingDownSlide';
+import { PlaygroundSlide, SandPatch, SandPuff } from './Slide';
 import { ChildOnSlideTop } from './SlideTop';
 
 /** The usual short sleeve of the shirt over the upper arm (rig px). */
@@ -506,6 +508,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return dizzyArms(r.actionFrames ?? f);
     case 'slipping-paper-under-door':
       return slippingPaperArms(r.actionFrames ?? f);
+    case 'sliding-down-slide':
+      return slidingArms(r.actionFrames ?? f, f);
     // Mother checks his hands: both arms follow her hand up (the action is hers, passed on to the child)
     case 'checking-child-hands':
       return checkedChildArms(r.actionFrames ?? CHECK_FLIP_END);
@@ -623,7 +627,9 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   }
   // holding the get-well paper boat he sits on the bed, the pillow beside him
   const boatFrames = r.action === 'holding-paper-boat' ? (r.actionFrames ?? f) : null;
-  const sitting = huggingKnees || underBlanket || stacking || drawing !== null || schedule !== null || yawn !== null || tvFrames !== null || duck !== null || meal !== null || boatFrames !== null;
+  // sliding down the slide he sits on the chute, knees up, then on the sand
+  const slideFrames = r.action === 'sliding-down-slide' ? (r.actionFrames ?? f) : null;
+  const sitting = huggingKnees || underBlanket || stacking || drawing !== null || schedule !== null || yawn !== null || tvFrames !== null || duck !== null || meal !== null || boatFrames !== null || slideFrames !== null;
   const craving = r.action === 'craving';
   const blocksCollapsing = r.action === 'blocks-collapsing';
   // looking down: sad, reading, hugging the knees; a little down at the treat or the blocks
@@ -665,6 +671,14 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   if (drawing) turun += drawing.dropPx;
   let bodyTransform = sitting ? 'translate(0 64)' : undefined;
   if (pointingBee) bodyTransform = leanTransform(leanAngle(beeElapsed, f));
+  // down the chute leaning back a little, growing as he comes closer, then sitting on the sand
+  if (slideFrames !== null) {
+    const look = slideLook(slideFrames);
+    bodyTransform = slideTransform(slideFrames, f);
+    miring += look.headTiltDeg;
+    gazeX = look.gazeX;
+    gazeDown = look.gazeY;
+  }
   if (tvFrames !== null) {
     bodyTransform = tvBodyTransform(tvFrames);
     turun += tvHeadDuckPx(tvFrames);
@@ -959,6 +973,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   if (tidy?.satisfied) faceExpression = 'happy';
   if (washing && washing.proud > PROUD_SMILE_FROM) faceExpression = 'happy';
   if (petFrames !== null || boatFrames !== null) faceExpression = 'happy';
+  if (slideFrames !== null && hasLanded(slideFrames)) faceExpression = 'happy';
   if (sockFrames !== null && isSockOff(sockFrames)) faceExpression = 'happy';
   let faceMouth = yawnFrames === null ? r.mulut : yawnMouth(r.mulut, yawnFrames);
   // eating: the mouth opens round for the spoon, then chews softly (while talking it follows the words)
@@ -1074,7 +1089,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       <ShirtShading light={k.bajuTerang} dark={k.bajuGelap} />
 
       {r.action === 'wearing-backpack' ? <BackpackStraps /> : null}
-      {huggingKnees || underBlanket || yawn || duck || boatFrames !== null ? <SittingLegs k={k} id={id} /> : null}
+      {huggingKnees || underBlanket || yawn || duck || boatFrames !== null || slideFrames !== null ? <SittingLegs k={k} id={id} /> : null}
       {swingFrames === null ? null : <SwingSeat />}
       {swingFrames === null ? null : <SwingLegs k={k} id={id} shinDeg={shinAngle(swingFrames)} />}
       {craving ? <CravingTreat item={r.heldItem ?? 'chocolate-cake'} f={f} /> : null}
@@ -1271,6 +1286,16 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
         <JumpingBed elapsed={bedJumpFrames} />
         {body}
         <CountedNumber elapsed={bedJumpFrames} />
+      </g>
+    );
+  }
+  if (slideFrames !== null) {
+    return (
+      <g>
+        <SandPatch />
+        <PlaygroundSlide />
+        {body}
+        <SandPuff elapsed={slideFrames} />
       </g>
     );
   }
