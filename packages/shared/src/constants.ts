@@ -210,6 +210,8 @@ export const SCENE_PROPS = [
  * Mamas only: ducking-under-desk (crouches under a sturdy wooden study desk with his head ducked, one hand covering
  * his head and the other gripping a desk leg tightly; the desk and Mother kneeling and ducking beside it are drawn
  * with him).
+ * Mamas only: climbing-slide-ladder (slowly climbs the tall ladder of a slide one rung at a time, both hands gripping
+ * its rails tightly, now and then looking down at the ground before climbing on; the ladder and slide are drawn with him).
  * Mamas only: climbing-off-bed-carefully (slides slowly down off the edge of a low bed at his right onto the floor,
  * stooping a little and holding the corner of the blanket, glancing carefully left and right; the bed is drawn with him).
  * Mamas only: digging-pot-with-spoon (squats in front of a small flower pot at his right, raises a little spoon, aims
@@ -386,6 +388,7 @@ export const ACTIONS = [
   'stroking-child-head',
   'tugging-mothers-dress',
   'holding-paper-boat',
+  'climbing-slide-ladder',
 ] as const;
 
 export const SCENE_TYPES = ['story', 'prayer', 'question'] as const;
