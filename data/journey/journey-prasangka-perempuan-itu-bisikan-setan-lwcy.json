@@ -1,8 +1,8 @@
 {
   "id": "journey-prasangka-perempuan-itu-bisikan-setan-lwcy",
-  "status": "ready",
+  "status": "posted",
   "created": "2026-12-19T02:23:17.266Z",
-  "updated": "2026-12-23T14:07:49.461Z",
+  "updated": "2026-12-23T15:02:41.273Z",
   "idea": {
     "theme": "prasangka perempuan itu bisikan setan",
     "feeling": "kadang sebagai perempuan kita cuma berprasangka, misal \"ehh ko si dia sinis ya…",
@@ -230,6 +230,11 @@
       "time": "2026-12-23T14:07:49.461Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 3 acara"
+    },
+    {
+      "time": "2026-12-23T15:02:38.717Z",
+      "by": "spreadsheet",
+      "message": "Centang diperbarui dari Google Spreadsheet"
     }
   ],
   "script": {
@@ -534,7 +539,27 @@
     "syncedAt": "2026-12-23T14:07:49.461Z"
   },
   "postingPlan": "noon",
-  "carouselPosted": {},
+  "carouselPosted": {
+    "instagram": {
+      "at": "2026-12-23T15:02:38.717Z"
+    },
+    "tiktok": {
+      "at": "2026-12-23T15:02:38.717Z"
+    },
+    "youtube": {
+      "at": "2026-12-23T15:02:38.717Z"
+    },
+    "facebook": {
+      "at": "2026-12-23T15:02:38.717Z"
+    },
+    "threads": {
+      "at": "2026-12-23T15:02:38.717Z"
+    }
+  },
   "carouselAt": "2026-12-23T21:30",
-  "note": "Reel & carousel dirender ulang; status tetap"
+  "note": "Reel & carousel dirender ulang; status tetap",
+  "youtubeViews": {
+    "count": 600,
+    "at": "2026-12-23T15:02:41.036Z"
+  }
 }

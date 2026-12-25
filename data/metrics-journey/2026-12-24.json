@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-24",
+  "takenAt": "2026-12-24T02:35:10.857Z",
+  "youtube": {
+    "subscribers": 88,
+    "watchHours365": 0,
+    "shortsViews90": 13555,
+    "recent": {
+      "subscribersNet": 56,
+      "watchHours": 0,
+      "shortsViews": 13555
+    },
+    "splitByContentType": true
+  },
+  "facebookError": "Page Facebook belum dihubungkan"
+}

@@ -1,8 +1,8 @@
 {
   "id": "ali-sakit-tidak-bisa-main-bola-mamas-bil-14e8",
   "created": "2026-12-21T06:27:21.867Z",
-  "modified": "2026-12-23T04:55:30.234Z",
-  "status": "needs_script_approval",
+  "modified": "2026-12-24T03:27:20.596Z",
+  "status": "needs_audio",
   "idea": {
     "title": "Ali Sakit, Tidak Bisa Main Bola! Mamas Bilang \"La Ba'sa Thahurun Insya Allah\"",
     "series": "doa-harian",
@@ -52,9 +52,39 @@
       "time": "2026-12-23T04:55:30.234Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-24T03:27:01.182Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-24T03:27:02.178Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-24T03:27:10.975Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-24T03:27:20.109Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-24T03:27:20.595Z",
+      "by": "sutradara",
+      "message": "Adegan 2 butuh aksi baru \"pushing-ball-to-friend\" (Mochi mendorong bola kecil dengan kepala dan kaki depannya pelan-pelan sampai bola menggelinding dan berhenti di kaki Ali yang duduk berselimut di sofa, lalu Mochi terguling lucu ke samping dan duduk lagi.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-24T03:27:20.596Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
     }
   ],
-  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
   "script": {
     "title": "Ali Sakit, Tidak Bisa Main! Mamas Bilang \"Laa Ba'sa Thahuurun Insya Allah\"",
     "summary": "Ali sakit dan berselimut di sofa. Bolanya tergeletak diam. Mochi mendorong bola ke kaki Ali dengan lucu, lalu Ibu mengajak Mamas mendoakan Ali dengan doa menjenguk orang sakit dari Rasulullah ﷺ: \"Laa ba'sa, thahuurun insya Allah.\" Pesannya: kalau teman sakit, kita jenguk dan doakan dengan lembut. Penutupnya menyambung lagi ke hook.",
@@ -112,5 +142,190 @@
       "Ejaan latin di layar dan pelafalan TTS: 'insya Allah' sebaiknya dibaca 'in syaa Allah'. Pastikan suara mamas melafalkan 'ba'sa' dan 'thahuurun' dengan benar.",
       "Cek hasil gambar: Ali, Mamas, Ibu, dan Mochi tetap tanpa wajah walaupun arahan visual menyebut 'wajah' atau 'tersenyum'."
     ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Ali sakit, tidak bisa main! Mamas bilang apa?",
+      "background": "living-room",
+      "characters": [
+        "friend",
+        "mamas"
+      ],
+      "expression": "sad",
+      "screenText": "Ali sakit!",
+      "props": [
+        "ball",
+        "pillow"
+      ],
+      "voiceTone": "sedih dan penasaran",
+      "actions": [
+        {
+          "character": "friend",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mamas",
+          "action": "scratching-head",
+          "at": "Mamas bilang apa"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Mamas bilang apa"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Ali demam, berselimut di sofa. Bolanya diam di lantai. Mochi mendorong bola ke kaki Ali. Duk! Ali tersenyum kecil. Ibu berbisik, \"Doakan Ali, Mas. Adik ikut, ya!\"",
+      "background": "living-room",
+      "characters": [
+        "friend",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "sad",
+      "screenText": "Duk!",
+      "props": [
+        "ball",
+        "pillow"
+      ],
+      "actions": [
+        {
+          "character": "friend",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Mochi mendorong"
+        },
+        {
+          "character": "mamas",
+          "action": "approaching",
+          "at": "Ibu berbisik"
+        }
+      ],
+      "requestedAction": {
+        "name": "pushing-ball-to-friend",
+        "character": "mochi",
+        "description": "Mochi mendorong bola kecil dengan kepala dan kaki depannya pelan-pelan sampai bola menggelinding dan berhenti di kaki Ali yang duduk berselimut di sofa, lalu Mochi terguling lucu ke samping dan duduk lagi."
+      },
+      "moods": [
+        {
+          "character": "friend",
+          "expression": "happy",
+          "at": "Ali tersenyum"
+        },
+        {
+          "character": "mochi",
+          "expression": "happy",
+          "at": "Duk"
+        },
+        {
+          "character": "mamas",
+          "expression": "calm",
+          "at": "Ibu berbisik"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Laa ba'sa, thahuurun insya Allah.",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "friend"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "لَا بَأْسَ، طَهُورٌ إِنْ شَاءَ اللَّهُ",
+        "latin": "Laa ba'sa, thahuurun insya Allah.",
+        "meaning": "Tidak apa-apa, (semoga sakit ini) menjadi pembersih (dari dosa), insya Allah. (HR. Bukhari no. 3616)"
+      },
+      "voiceTone": "lembut dan tenang",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        },
+        {
+          "character": "friend",
+          "action": "hugging-knees"
+        }
+      ],
+      "moods": [
+        {
+          "character": "friend",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Artinya, tidak apa-apa, semoga jadi pembersih dosa, insya Allah. Teman sakit? Doakan begitu, ya! Kalau Ali sakit lagi, Mamas sudah tahu bilang apa!",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "friend",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Doakan teman sakit",
+      "props": [
+        "pillow"
+      ],
+      "voiceTone": "hangat dan ceria",
+      "actions": [
+        {
+          "character": "friend",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "ball"
+        },
+        {
+          "character": "mochi",
+          "action": "sleeping",
+          "at": "Teman sakit"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "calm"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Teman sakit"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Doa Menjenguk Orang Sakit | Ali Sakit, Mamas Bilang Apa?",
+    "description": "Doa menjenguk orang sakit untuk anak: Ali demam, lalu Mamas belajar mendoakannya, \"Laa ba'sa, thahuurun insya Allah\" (HR. Bukhari no. 3616 & 5656). Yuk, temani si kecil mengulang doa ini saat menjenguk teman yang sakit.\n#Shorts #DoaHarian #CeritaIslamiAnak",
+    "tags": [
+      "doa menjenguk orang sakit",
+      "doa untuk teman sakit",
+      "laa ba'sa thahuurun insya allah",
+      "doa harian anak",
+      "cerita islami anak",
+      "shorts islami anak",
+      "adab menjenguk orang sakit",
+      "belajar doa untuk balita",
+      "mamas dan ali"
+    ],
+    "thumbnailText": "Ali Sakit!"
   }
 }

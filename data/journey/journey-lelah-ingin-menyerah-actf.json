@@ -2,7 +2,7 @@
   "id": "journey-lelah-ingin-menyerah-actf",
   "status": "posted",
   "created": "2026-12-16T10:19:11.331Z",
-  "updated": "2026-12-22T09:45:07.568Z",
+  "updated": "2026-12-23T15:02:41.286Z",
   "idea": {
     "theme": "lelah & ingin menyerah",
     "feeling": "capek banget, rasanya pengen berhenti aja dari semuanya. Bahkan sempat kepikiran 'andai aku nggak pernah ada'",
@@ -716,5 +716,9 @@
       "at": "2026-12-22T09:45:05.910Z"
     }
   },
-  "carouselAt": "2026-12-22T12:00"
+  "carouselAt": "2026-12-22T12:00",
+  "youtubeViews": {
+    "count": 1301,
+    "at": "2026-12-23T15:02:41.036Z"
+  }
 }

@@ -1,7 +1,7 @@
 {
   "id": "lupa-bilang-terima-kasih-ke-teman-ternya-50d5",
   "created": "2026-12-07T05:58:23.529Z",
-  "modified": "2026-12-20T08:12:13.271Z",
+  "modified": "2026-12-23T17:07:52.974Z",
   "status": "scheduled",
   "idea": {
     "title": "Lupa Bilang Terima Kasih ke Teman? Ternyata Itu Belum Bersyukur kepada Allah",
@@ -632,7 +632,7 @@
     "pageId": "1383005048238430"
   },
   "retention": {
-    "measuredAt": "2026-12-20T07:09:33.710Z",
+    "measuredAt": "2026-12-23T17:07:49.222Z",
     "videoId": "OItTA9Gh64U",
     "videoSeconds": 54,
     "scenes": [
@@ -640,32 +640,32 @@
         "scene": 1,
         "start": 0,
         "end": 7.133333333333334,
-        "audienceStart": 1.1429,
-        "audienceEnd": 0.5414296296296295,
-        "leftShare": 0.5262668390676092
+        "audienceStart": 1.1111,
+        "audienceEnd": 0.5877827160493826,
+        "leftShare": 0.4709902654582102
       },
       {
         "scene": 2,
         "start": 7.133333333333334,
         "end": 19.46666666666667,
-        "audienceStart": 0.5414296296296295,
-        "audienceEnd": 0.2143,
-        "leftShare": 0.6041960242430875
+        "audienceStart": 0.5877827160493826,
+        "audienceEnd": 0.16670000000000001,
+        "leftShare": 0.7163917967502897
       },
       {
         "scene": 3,
         "start": 19.466666666666665,
         "end": 34.56666666666666,
-        "audienceStart": 0.2143,
-        "audienceEnd": 0.07139999999999999,
-        "leftShare": 0.6668222118525432
+        "audienceStart": 0.16670000000000001,
+        "audienceEnd": 0.0556,
+        "leftShare": 0.6664667066586683
       },
       {
         "scene": 4,
         "start": 34.56666666666667,
         "end": 51.53333333333333,
-        "audienceStart": 0.07139999999999999,
-        "audienceEnd": 0.07139999999999999,
+        "audienceStart": 0.0556,
+        "audienceEnd": 0.0556,
         "leftShare": 0
       }
     ]

@@ -1,7 +1,7 @@
 {
   "id": "doa-nabi-sulaiman-doa-syukur-qs-an-naml--94a6",
   "created": "2026-11-27T09:10:36.148Z",
-  "modified": "2026-12-20T08:11:23.960Z",
+  "modified": "2026-12-23T17:08:39.027Z",
   "status": "scheduled",
   "idea": {
     "title": "Doa Nabi Sulaiman: Doa Syukur QS An-Naml 19 untuk Anak",
@@ -321,7 +321,7 @@
     "pageId": "1383005048238430"
   },
   "retention": {
-    "measuredAt": "2026-12-20T07:09:33.710Z",
+    "measuredAt": "2026-12-23T17:07:49.222Z",
     "videoId": "Ci18RvLfXVQ",
     "videoSeconds": 55,
     "scenes": [
@@ -329,17 +329,17 @@
         "scene": 1,
         "start": 1.5,
         "end": 20.133333333333333,
-        "audienceStart": 1.8797000000000001,
-        "audienceEnd": 1.458127272727273,
-        "leftShare": 0.2242766011984504
+        "audienceStart": 1.8308000000000002,
+        "audienceEnd": 1.3770666666666669,
+        "leftShare": 0.2478333697472871
       },
       {
         "scene": 2,
         "start": 20.133333333333333,
         "end": 52.2,
-        "audienceStart": 1.458127272727273,
-        "audienceEnd": 0.2353,
-        "leftShare": 0.8386286270059977
+        "audienceStart": 1.3770666666666669,
+        "audienceEnd": 0.22219999999999998,
+        "leftShare": 0.8386425251742835
       }
     ]
   }

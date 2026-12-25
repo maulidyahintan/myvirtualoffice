@@ -1,7 +1,7 @@
 {
   "id": "arti-surat-an-nas-tiga-nama-allah-untuk--c501",
   "created": "2026-10-30T12:11:59.290Z",
-  "modified": "2026-12-20T08:10:55.691Z",
+  "modified": "2026-12-23T17:09:10.513Z",
   "status": "scheduled",
   "statusNote": "Terjadwal tayang 2026-11-12T05:00:00.000Z",
   "idea": {
@@ -202,7 +202,7 @@
     }
   },
   "retention": {
-    "measuredAt": "2026-12-20T07:09:33.710Z",
+    "measuredAt": "2026-12-23T17:07:49.222Z",
     "videoId": "5yqOZx32yFY",
     "videoSeconds": 46,
     "scenes": [
@@ -210,9 +210,9 @@
         "scene": 1,
         "start": 1.5,
         "end": 43.3,
-        "audienceStart": 1.2554695652173913,
-        "audienceEnd": 0.38778260869565223,
-        "leftShare": 0.6911254406804312
+        "audienceStart": 1.2463478260869565,
+        "audienceEnd": 0.3811478260869566,
+        "leftShare": 0.6941882369357426
       }
     ]
   }

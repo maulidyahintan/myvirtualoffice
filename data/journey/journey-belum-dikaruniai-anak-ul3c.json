@@ -2,7 +2,7 @@
   "id": "journey-belum-dikaruniai-anak-ul3c",
   "status": "ready",
   "created": "2026-12-20T08:21:37.992Z",
-  "updated": "2026-12-23T13:56:54.238Z",
+  "updated": "2026-12-23T15:02:41.268Z",
   "idea": {
     "theme": "belum dikaruniai anak",
     "feeling": "ada mereka yg tidak diminta tapi dikasih, tapi ada yg meminta dan ingin sekali…",
@@ -452,5 +452,9 @@
   },
   "carouselAt": "2026-12-25T21:30",
   "carouselPosted": {},
-  "note": "Reel & carousel dirender ulang; status tetap"
+  "note": "Reel & carousel dirender ulang; status tetap",
+  "youtubeViews": {
+    "count": 913,
+    "at": "2026-12-23T15:02:41.036Z"
+  }
 }

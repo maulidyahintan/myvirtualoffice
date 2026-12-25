@@ -10,7 +10,8 @@
       "scene": 7
     }
   ],
-  "status": "requested",
+  "status": "building",
   "created": "2026-12-23T01:08:32.161Z",
-  "updated": "2026-12-23T01:08:32.161Z"
+  "updated": "2026-12-24T03:26:31.518Z",
+  "note": "Menunggu giliran Pembuat Aksi…"
 }

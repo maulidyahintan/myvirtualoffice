@@ -2,7 +2,7 @@
   "id": "journey-sombong-zacx",
   "status": "ready",
   "created": "2026-12-20T08:25:17.361Z",
-  "updated": "2026-12-23T14:11:05.674Z",
+  "updated": "2026-12-23T15:02:41.267Z",
   "idea": {
     "theme": "sombong",
     "feeling": "manusia sering merasa ini semua milikku, ini semua karenaku, ini upayaku…",
@@ -460,5 +460,9 @@
   },
   "carouselAt": "2026-12-26T12:00",
   "carouselPosted": {},
-  "note": "Reel & carousel dirender ulang; status tetap"
+  "note": "Reel & carousel dirender ulang; status tetap",
+  "youtubeViews": {
+    "count": 1173,
+    "at": "2026-12-23T15:02:41.036Z"
+  }
 }

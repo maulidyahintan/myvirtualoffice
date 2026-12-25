@@ -1,7 +1,7 @@
 {
   "id": "al-mu-awwidzatain-dua-surat-perlindungan-89c4",
   "created": "2026-10-30T12:12:08.854Z",
-  "modified": "2026-12-20T07:10:39.423Z",
+  "modified": "2026-12-23T17:09:21.330Z",
   "status": "scheduled",
   "statusNote": "Terjadwal tayang 2026-11-07T05:00:00.000Z",
   "idea": {
@@ -200,7 +200,7 @@
     }
   ],
   "retention": {
-    "measuredAt": "2026-12-20T07:09:33.710Z",
+    "measuredAt": "2026-12-23T17:07:49.222Z",
     "videoId": "Wyss-DIUglg",
     "videoSeconds": 54,
     "scenes": [
@@ -208,9 +208,9 @@
         "scene": 1,
         "start": 1.5,
         "end": 51.9,
-        "audienceStart": 1.2462222222222221,
-        "audienceEnd": 0.3243,
-        "leftShare": 0.7397735378031384
+        "audienceStart": 1.2429555555555556,
+        "audienceEnd": 0.32,
+        "leftShare": 0.742549121270091
       }
     ]
   }

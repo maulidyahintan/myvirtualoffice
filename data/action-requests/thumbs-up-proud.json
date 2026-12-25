@@ -1,0 +1,16 @@
+{
+  "name": "thumbs-up-proud",
+  "description": "Mamas berdiri tegak, dada sedikit membusung, lalu mengacungkan jempol tangan kanan ke depan dengan bangga sambil mengangguk pelan dua kali.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "glek-mamas-minum-saat-puasa-puasanya-bat-d54e",
+      "scene": 4
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-24T03:27:57.128Z",
+  "updated": "2026-12-24T03:27:57.128Z"
+}

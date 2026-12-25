@@ -1,8 +1,8 @@
 {
   "id": "glek-mamas-minum-saat-puasa-puasanya-bat-d54e",
   "created": "2026-12-23T01:12:32.592Z",
-  "modified": "2026-12-23T04:55:18.946Z",
-  "status": "needs_script_approval",
+  "modified": "2026-12-24T03:27:57.128Z",
+  "status": "needs_audio",
   "idea": {
     "title": "Glek! Mamas Minum Saat Puasa! Puasanya Batal?",
     "series": "kenapa-ya",
@@ -54,9 +54,39 @@
       "time": "2026-12-23T04:55:18.946Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-24T03:27:37.767Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-24T03:27:38.500Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-24T03:27:46.353Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-24T03:27:56.694Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-24T03:27:57.128Z",
+      "by": "sutradara",
+      "message": "Adegan 4 butuh aksi baru \"thumbs-up-proud\" (Mamas berdiri tegak, dada sedikit membusung, lalu mengacungkan jempol tangan kanan ke depan dengan bangga sambil mengangguk pelan dua kali.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-24T03:27:57.128Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
     }
   ],
-  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
   "script": {
     "title": "Glek! Mamas Minum Saat Puasa! Puasanya Batal?",
     "summary": "Siang hari saat puasa, Mamas tidak sengaja minum karena lupa, lalu panik. Ibu menenangkannya: lupa tidak membatalkan puasa. Rasulullah ﷺ bersabda bahwa orang yang lupa lalu makan atau minum hendaknya menyempurnakan puasanya, karena Allah yang memberinya makan dan minum. Mamas lega, langsung berhenti minum, lalu melanjutkan puasa. Sementara itu Mochi ikut menyeruput air, padahal kucing tidak puasa.",
@@ -112,5 +142,196 @@
       "Ringkasan hadits yang dibacakan Ibu di scene 2 ('Siapa lupa lalu makan atau minum, sempurnakan puasanya. Allah yang memberinya makan dan minum.'): pastikan maknanya tetap setia pada aslinya.",
       "Mamas (4 tahun) digambarkan sudah berpuasa. Wajar sebagai latihan puasa, tapi cek apakah cocok untuk penonton usia 7–10 tahun."
     ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Glek! Aduh, Mamas lupa sedang puasa! Batal, dong?",
+      "background": "kitchen",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "surprised",
+      "screenText": "Glek! Batal?",
+      "voiceTone": "kaget dan panik kecil",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "milk-glass"
+        },
+        {
+          "character": "mamas",
+          "action": "startled",
+          "at": "Aduh"
+        },
+        {
+          "character": "mamas",
+          "action": "covering-mouth-with-hand",
+          "at": "Batal"
+        },
+        {
+          "character": "mochi",
+          "action": "circling"
+        },
+        {
+          "character": "mochi",
+          "action": "startled",
+          "at": "Aduh"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Batal"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Tenang, Mas. Tidak batal. Rasulullah bersabda, artinya: Siapa lupa lalu makan atau minum, sempurnakan puasanya. Allah yang memberinya makan dan minum.",
+      "background": "kitchen",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "Tidak batal",
+      "prayer": {
+        "arabic": "مَنْ نَسِيَ وَهُوَ صَائِمٌ فَأَكَلَ أَوْ شَرِبَ فَلْيُتِمَّ صَوْمَهُ، فَإِنَّمَا أَطْعَمَهُ اللَّهُ وَسَقَاهُ",
+        "latin": "",
+        "meaning": "Barang siapa lupa bahwa ia sedang berpuasa, lalu ia makan atau minum, hendaklah ia menyempurnakan puasanya, karena sesungguhnya Allah-lah yang memberinya makan dan minum. (HR. Bukhari no. 1933 dan Muslim no. 1155, dari Abu Hurairah radhiyallahu 'anhu)"
+      },
+      "voiceTone": "lembut menenangkan",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Tidak batal"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Wah, rezeki dari Allah! Mamas langsung berhenti. Eh, Mochi ikut minum. Mochi kan tidak puasa!",
+      "background": "kitchen",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Rezeki dari Allah",
+      "voiceTone": "lega lalu geli tertawa",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "holding",
+          "heldItem": "milk-glass"
+        },
+        {
+          "character": "mochi",
+          "action": "drinking-from-bowl",
+          "at": "Mochi ikut minum"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Eh"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Mochi kan"
+        },
+        {
+          "character": "mochi",
+          "expression": "calm",
+          "at": "Mochi ikut minum"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Lupa itu tidak batal. Begitu ingat, langsung berhenti. Kalau glek lagi? Mamas sudah tidak panik!",
+      "background": "kitchen",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Lupa? Tidak batal",
+      "voiceTone": "ceria dan percaya diri",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "grooming-tail"
+        },
+        {
+          "character": "mother",
+          "action": "approaching",
+          "at": "Begitu ingat"
+        }
+      ],
+      "requestedAction": {
+        "name": "thumbs-up-proud",
+        "character": "mamas",
+        "description": "Mamas berdiri tegak, dada sedikit membusung, lalu mengacungkan jempol tangan kanan ke depan dengan bangga sambil mengangguk pelan dua kali."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Kalau glek lagi"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Mamas sudah"
+        },
+        {
+          "character": "mother",
+          "expression": "calm"
+        },
+        {
+          "character": "mochi",
+          "expression": "calm"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Glek! Lupa Minum Saat Puasa, Batal atau Tidak?",
+    "description": "Mamas tidak sengaja minum saat puasa karena lupa. Apakah puasanya batal? Ibu menjelaskan: lupa tidak membatalkan puasa, begitu ingat langsung berhenti dan lanjutkan puasanya, karena Allah yang memberinya makan dan minum (HR. Bukhari no. 1933 dan Muslim no. 1155).\n#Shorts #PuasaAnak #CeritaIslamiAnak",
+    "tags": [
+      "lupa minum saat puasa",
+      "lupa makan saat puasa apakah batal",
+      "hal yang tidak membatalkan puasa",
+      "belajar puasa untuk anak",
+      "cerita islami anak",
+      "kenapa ya",
+      "hadits puasa untuk anak",
+      "Mamas dan Ibu",
+      "shorts islami anak"
+    ],
+    "thumbnailText": "Lupa, Puasanya Batal?"
   }
 }

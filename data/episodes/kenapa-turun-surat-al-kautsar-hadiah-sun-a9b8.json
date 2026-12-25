@@ -1,7 +1,7 @@
 {
   "id": "kenapa-turun-surat-al-kautsar-hadiah-sun-a9b8",
   "created": "2026-11-23T06:56:05.223Z",
-  "modified": "2026-12-20T08:11:40.961Z",
+  "modified": "2026-12-23T17:08:23.193Z",
   "status": "scheduled",
   "idea": {
     "title": "Kenapa Turun Surat Al-Kautsar? Hadiah Sungai Indah dari Allah untuk Rasulullah ﷺ",
@@ -1672,7 +1672,7 @@
     "diejek-teman-belajar-dari-surat-al-kauts-f082"
   ],
   "retention": {
-    "measuredAt": "2026-12-20T07:09:33.710Z",
+    "measuredAt": "2026-12-23T17:07:49.222Z",
     "videoId": "aH23Zzf_JVw",
     "videoSeconds": 393,
     "scenes": [
@@ -1680,129 +1680,129 @@
         "scene": 1,
         "start": 5,
         "end": 18.7,
-        "audienceStart": 0.933393893129771,
-        "audienceEnd": 0.4368361323155217,
-        "leftShare": 0.5319916537585618
+        "audienceStart": 0.9524625954198473,
+        "audienceEnd": 0.44776921119592883,
+        "leftShare": 0.5298826291456082
       },
       {
         "scene": 2,
         "start": 18.7,
         "end": 40.3,
-        "audienceStart": 0.4368361323155217,
-        "audienceEnd": 0.2875493638676844,
-        "leftShare": 0.3417454679321471
+        "audienceStart": 0.44776921119592883,
+        "audienceEnd": 0.28974580152671753,
+        "leftShare": 0.35291262935911316
       },
       {
         "scene": 3,
         "start": 40.3,
         "end": 50.86666666666666,
-        "audienceStart": 0.2875493638676844,
-        "audienceEnd": 0.2833,
-        "leftShare": 0.01477785869712367
+        "audienceStart": 0.28974580152671753,
+        "audienceEnd": 0.2857,
+        "leftShare": 0.013963279210257862
       },
       {
         "scene": 4,
         "start": 50.86666666666667,
         "end": 66.93333333333334,
-        "audienceStart": 0.2833,
-        "audienceEnd": 0.2667,
-        "leftShare": 0.058595128838686894
+        "audienceStart": 0.2857,
+        "audienceEnd": 0.2698,
+        "leftShare": 0.05565278263913209
       },
       {
         "scene": 5,
         "start": 66.93333333333334,
         "end": 92.10000000000001,
-        "audienceStart": 0.2667,
-        "audienceEnd": 0.2667,
-        "leftShare": 0
+        "audienceStart": 0.2698,
+        "audienceEnd": 0.254,
+        "leftShare": 0.058561897702001375
       },
       {
         "scene": 6,
         "start": 92.1,
         "end": 114.69999999999999,
-        "audienceStart": 0.2667,
-        "audienceEnd": 0.23329999999999998,
-        "leftShare": 0.1252343457067867
+        "audienceStart": 0.254,
+        "audienceEnd": 0.22219999999999998,
+        "leftShare": 0.12519685039370088
       },
       {
         "scene": 7,
         "start": 114.7,
         "end": 138.16666666666666,
-        "audienceStart": 0.23329999999999998,
-        "audienceEnd": 0.23069525021204412,
-        "leftShare": 0.011164808349575006
+        "audienceStart": 0.22219999999999998,
+        "audienceEnd": 0.2197050890585242,
+        "leftShare": 0.011228222058846882
       },
       {
         "scene": 8,
         "start": 138.16666666666666,
         "end": 162.1,
-        "audienceStart": 0.23069525021204412,
-        "audienceEnd": 0.2,
-        "leftShare": 0.1330554061422179
+        "audienceStart": 0.2197050890585242,
+        "audienceEnd": 0.1905,
+        "leftShare": 0.13292859616349018
       },
       {
         "scene": 9,
         "start": 162.1,
         "end": 193.79999999999998,
-        "audienceStart": 0.2,
-        "audienceEnd": 0.2281045801526718,
+        "audienceStart": 0.1905,
+        "audienceEnd": 0.21722366412213742,
         "leftShare": 0
       },
       {
         "scene": 10,
         "start": 193.8,
         "end": 217.70000000000002,
-        "audienceStart": 0.2281045801526717,
-        "audienceEnd": 0.1833,
-        "leftShare": 0.19642122101486847
+        "audienceStart": 0.21722366412213734,
+        "audienceEnd": 0.1746,
+        "leftShare": 0.19622016917167706
       },
       {
         "scene": 11,
         "start": 217.7,
         "end": 231.39999999999998,
-        "audienceStart": 0.1833,
-        "audienceEnd": 0.1833,
+        "audienceStart": 0.1746,
+        "audienceEnd": 0.1746,
         "leftShare": 0
       },
       {
         "scene": 12,
         "start": 231.4,
         "end": 257,
-        "audienceStart": 0.1833,
-        "audienceEnd": 0.2,
+        "audienceStart": 0.1746,
+        "audienceEnd": 0.1905,
         "leftShare": 0
       },
       {
         "scene": 13,
         "start": 257,
         "end": 303.3,
-        "audienceStart": 0.2,
-        "audienceEnd": 0.19706793893129776,
-        "leftShare": 0.01466030534351126
+        "audienceStart": 0.1905,
+        "audienceEnd": 0.18770839694656494,
+        "leftShare": 0.014654084270000367
       },
       {
         "scene": 14,
         "start": 303.3,
         "end": 317.4666666666667,
-        "audienceStart": 0.19706793893129776,
-        "audienceEnd": 0.19633138252756585,
-        "leftShare": 0.003737576024422151
+        "audienceStart": 0.18770839694656494,
+        "audienceEnd": 0.18700712468193395,
+        "leftShare": 0.00373596640341356
       },
       {
         "scene": 15,
         "start": 317.46666666666664,
         "end": 346,
-        "audienceStart": 0.19633138252756546,
-        "audienceEnd": 0.19932010178117052,
+        "audienceStart": 0.1870071246819336,
+        "audienceEnd": 0.18985267175572523,
         "leftShare": 0
       },
       {
         "scene": 16,
         "start": 346,
         "end": 384.8666666666667,
-        "audienceStart": 0.19932010178117052,
-        "audienceEnd": 0.18446149279050034,
-        "leftShare": 0.07454646499720907
+        "audienceStart": 0.18985267175572523,
+        "audienceEnd": 0.17570585241730272,
+        "leftShare": 0.074514723483189
       }
     ]
   }

@@ -1,7 +1,7 @@
 {
   "id": "pakai-baju-sendiri-mamas-baca-alhamdulil-4ddc",
   "created": "2026-11-05T03:35:15.737Z",
-  "modified": "2026-12-20T08:11:00.610Z",
+  "modified": "2026-12-23T17:09:03.741Z",
   "status": "scheduled",
   "idea": {
     "title": "Pakai Baju Sendiri! Mamas Baca Alhamdulillah",
@@ -417,7 +417,7 @@
     }
   },
   "retention": {
-    "measuredAt": "2026-12-20T07:09:33.710Z",
+    "measuredAt": "2026-12-23T17:07:49.222Z",
     "videoId": "r8mdOLoPbG8",
     "videoSeconds": 67,
     "scenes": [
@@ -425,41 +425,41 @@
         "scene": 1,
         "start": 1.5,
         "end": 8.766666666666666,
-        "audienceStart": 1.0324164179104476,
-        "audienceEnd": 0.5267835820895522,
-        "leftShare": 0.489756678651302
+        "audienceStart": 1.0322164179104478,
+        "audienceEnd": 0.5266004975124379,
+        "leftShare": 0.4898351853592352
       },
       {
         "scene": 2,
         "start": 8.766666666666667,
         "end": 18.9,
-        "audienceStart": 0.5267835820895522,
-        "audienceEnd": 0.20138059701492544,
-        "leftShare": 0.6177166414030513
+        "audienceStart": 0.5266004975124378,
+        "audienceEnd": 0.2036014925373135,
+        "leftShare": 0.6133663118453384
       },
       {
         "scene": 3,
         "start": 18.9,
         "end": 33.733333333333334,
-        "audienceStart": 0.20138059701492544,
-        "audienceEnd": 0.12091144278606965,
-        "leftShare": 0.39958742511271717
+        "audienceStart": 0.2036014925373135,
+        "audienceEnd": 0.12371144278606964,
+        "leftShare": 0.39238440129117724
       },
       {
         "scene": 4,
         "start": 33.733333333333334,
         "end": 53,
-        "audienceStart": 0.12091144278606965,
-        "audienceEnd": 0.0593,
-        "leftShare": 0.5095584120609631
+        "audienceStart": 0.12371144278606964,
+        "audienceEnd": 0.0625,
+        "leftShare": 0.4947920855787018
       },
       {
         "scene": 5,
         "start": 53,
         "end": 64.16666666666667,
-        "audienceStart": 0.0593,
-        "audienceEnd": 0.0519,
-        "leftShare": 0.12478920741989874
+        "audienceStart": 0.0625,
+        "audienceEnd": 0.055099999999999996,
+        "leftShare": 0.11840000000000006
       }
     ]
   }

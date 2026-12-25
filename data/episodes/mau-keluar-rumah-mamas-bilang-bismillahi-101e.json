@@ -1,7 +1,7 @@
 {
   "id": "mau-keluar-rumah-mamas-bilang-bismillahi-101e",
   "created": "2026-12-07T05:55:53.303Z",
-  "modified": "2026-12-20T08:11:57.188Z",
+  "modified": "2026-12-23T17:08:05.301Z",
   "status": "scheduled",
   "idea": {
     "title": "Mau Keluar Rumah? Mamas Bilang \"Bismillahi Tawakkaltu 'alallah\"",
@@ -528,7 +528,7 @@
     "pageId": "1383005048238430"
   },
   "retention": {
-    "measuredAt": "2026-12-20T07:09:33.710Z",
+    "measuredAt": "2026-12-23T17:07:49.222Z",
     "videoId": "kBLzAjOYN4E",
     "videoSeconds": 48,
     "scenes": [
@@ -536,33 +536,33 @@
         "scene": 1,
         "start": 0,
         "end": 9.866666666666667,
-        "audienceStart": 1.1923000000000001,
-        "audienceEnd": 0.5,
-        "leftShare": 0.5806424557577792
+        "audienceStart": 1.1723999999999999,
+        "audienceEnd": 0.4828,
+        "leftShare": 0.5881951552371204
       },
       {
         "scene": 2,
         "start": 9.866666666666667,
         "end": 20.46666666666667,
-        "audienceStart": 0.5,
-        "audienceEnd": 0.1923,
-        "leftShare": 0.6154
+        "audienceStart": 0.4828,
+        "audienceEnd": 0.1724,
+        "leftShare": 0.6429163214581608
       },
       {
         "scene": 3,
         "start": 20.466666666666665,
         "end": 25.666666666666664,
-        "audienceStart": 0.1923,
-        "audienceEnd": 0.1923,
+        "audienceStart": 0.1724,
+        "audienceEnd": 0.1724,
         "leftShare": 0
       },
       {
         "scene": 4,
         "start": 25.666666666666668,
         "end": 45.8,
-        "audienceStart": 0.1923,
-        "audienceEnd": 0.0385,
-        "leftShare": 0.7997919916796672
+        "audienceStart": 0.1724,
+        "audienceEnd": 0.0345,
+        "leftShare": 0.7998839907192575
       }
     ]
   }

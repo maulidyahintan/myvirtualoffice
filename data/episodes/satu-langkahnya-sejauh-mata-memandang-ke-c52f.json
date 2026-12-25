@@ -1,8 +1,8 @@
 {
   "id": "satu-langkahnya-sejauh-mata-memandang-ke-c52f",
   "created": "2026-12-23T01:12:32.591Z",
-  "modified": "2026-12-23T04:55:43.788Z",
-  "status": "needs_script_approval",
+  "modified": "2026-12-24T03:27:42.448Z",
+  "status": "needs_audio",
   "idea": {
     "title": "Satu Langkahnya Sejauh Mata Memandang! Kendaraan Rasulullah ﷺ Saat Isra Mi'raj",
     "series": "kenapa-ya",
@@ -70,9 +70,34 @@
       "time": "2026-12-23T04:55:43.788Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-24T03:27:24.972Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-24T03:27:25.869Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-24T03:27:35.411Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-24T03:27:41.857Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-24T03:27:42.448Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
     }
   ],
-  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
   "script": {
     "title": "Satu Langkahnya Sejauh Mata Memandang! Kendaraan Rasulullah ﷺ Saat Isra Mi'raj",
     "summary": "Mamas memandang langit malam dan penasaran pada hewan yang satu langkahnya sejauh mata memandang. Ibu menjelaskan bahwa itu Buraq, kendaraan Rasulullah ﷺ saat Isra Mi'raj (HR. Muslim no. 162). Dalam satu malam Rasulullah ﷺ pergi dari Makkah ke Baitul Maqdis lalu naik ke langit, karena bagi Allah tidak ada yang mustahil. Oleh-oleh dari perjalanan itu untuk kita adalah shalat lima waktu. Buraq tidak digambarkan, hanya cahaya di langit malam. (±64 kata, 4 scene)",
@@ -130,5 +155,179 @@
       "Cahaya di scene 2–3: pastikan hasil gambarnya tidak berbentuk sosok, siluet hewan, atau manusia; harus tetap garis/titik cahaya yang abstrak.",
       "Hasil gambar tokoh: setelah arahan visual diperbaiki, cek bahwa Mamas dan Mochi benar-benar tergambar tanpa wajah."
     ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Satu langkahnya sejauh mata memandang! Hewan apa itu?",
+      "background": "night-sky",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "surprised",
+      "screenText": "Hewan apa itu?",
+      "voiceTone": "takjub dan penasaran",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "pointing-at-sky"
+        },
+        {
+          "character": "mochi",
+          "action": "startled",
+          "at": "Hewan apa itu?"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Hewan apa itu?"
+        },
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Namanya Buraq, Mas. Kendaraan Rasulullah ﷺ saat Isra Mi'raj. Rasulullah bersabda, artinya: \"Buraq meletakkan langkahnya di ujung pandangannya.\" Riwayat Muslim.",
+      "background": "night-sky",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "HR. Muslim no. 162",
+      "voiceTone": "lembut bercerita",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "approaching"
+        },
+        {
+          "character": "mother",
+          "action": "holding-shoulders",
+          "at": "Rasulullah bersabda"
+        },
+        {
+          "character": "mochi",
+          "action": "grooming-tail"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "happy"
+        },
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "di ujung pandangannya"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Malam itu, dari Makkah ke Baitul Maqdis. Lalu naik ke langit. Semua dalam satu malam! Bagi Allah, tidak ada yang mustahil.",
+      "background": "night-sky",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Satu malam!",
+      "voiceTone": "kagum dan hangat",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "pointing-at-sky",
+          "at": "Lalu naik"
+        },
+        {
+          "character": "mochi",
+          "action": "covering-head-with-paws",
+          "at": "Semua dalam satu malam"
+        }
+      ],
+      "cutaways": [
+        {
+          "background": "desert",
+          "at": "dari Makkah",
+          "until": "Lalu naik"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Semua dalam satu malam"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Bagi Allah"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Oleh-olehnya untuk kita: shalat lima waktu! Tiap memandang sejauh mata, Mamas ingat Buraq. Yuk, shalat!",
+      "background": "night-sky",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Yuk, shalat!",
+      "voiceTone": "riang dan bersemangat",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "circling"
+        },
+        {
+          "character": "mamas",
+          "action": "pointing-at-sky",
+          "at": "Tiap memandang"
+        },
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Yuk, shalat"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Satu Langkahnya Sejauh Mata Memandang! Buraq Isra Mi'raj",
+    "description": "Kenapa ya Buraq, kendaraan Rasulullah ﷺ saat Isra Mi'raj, bisa melangkah sejauh mata memandang? Mamas dan Ibu belajar bahwa bagi Allah tidak ada yang mustahil, dan oleh-oleh Isra Mi'raj untuk kita adalah shalat lima waktu (HR. Muslim no. 162).\n#Shorts #IsraMiraj #CeritaIslamiAnak",
+    "tags": [
+      "buraq isra miraj",
+      "kisah isra miraj untuk anak",
+      "cerita islami anak",
+      "shorts islami anak",
+      "kendaraan rasulullah",
+      "shalat lima waktu anak",
+      "kenapa ya",
+      "belajar islam anak"
+    ],
+    "thumbnailText": "Hewan Apa Itu?"
   }
 }

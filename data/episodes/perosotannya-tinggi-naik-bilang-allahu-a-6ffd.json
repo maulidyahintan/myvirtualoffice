@@ -1,8 +1,8 @@
 {
   "id": "perosotannya-tinggi-naik-bilang-allahu-a-6ffd",
   "created": "2026-12-22T04:01:35.516Z",
-  "modified": "2026-12-23T04:57:15.578Z",
-  "status": "needs_script_approval",
+  "modified": "2026-12-24T03:27:36.992Z",
+  "status": "needs_audio",
   "idea": {
     "title": "Perosotannya Tinggi! Naik Bilang \"Allahu Akbar\", Turun Bilang Apa?",
     "series": "doa-harian",
@@ -98,9 +98,59 @@
       "time": "2026-12-23T04:57:15.578Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-24T03:27:13.459Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-24T03:27:14.364Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-24T03:27:20.402Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-24T03:27:36.543Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-24T03:27:36.988Z",
+      "by": "sutradara",
+      "message": "Adegan 2 butuh aksi baru \"climbing-slide-ladder\" (Mamas memanjat tangga perosotan tinggi satu anak tangga demi satu anak tangga dengan pelan, kedua tangan berpegangan erat pada pegangan tangga, sesekali menoleh ke bawah lalu naik lagi; perosotan dan tangganya ikut tergambar.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-24T03:27:36.989Z",
+      "by": "sutradara",
+      "message": "Adegan 3 butuh aksi baru \"climbing-slide-ladder\" (Mamas memanjat tangga perosotan tinggi satu anak tangga demi satu anak tangga dengan pelan, kedua tangan berpegangan erat pada pegangan tangga, sesekali menoleh ke bawah lalu naik lagi; perosotan dan tangganya ikut tergambar.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-24T03:27:36.989Z",
+      "by": "sutradara",
+      "message": "Adegan 4 butuh aksi baru \"sitting-on-slide-top\" (Mamas duduk di puncak perosotan tinggi, kedua tangan memegang sisi perosotan, kaki lurus ke depan, menarik napas bersiap meluncur; perosotannya ikut tergambar.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-24T03:27:36.991Z",
+      "by": "sutradara",
+      "message": "Adegan 5 butuh aksi baru \"sliding-down-slide\" (Mamas meluncur turun pelan dari puncak perosotan tinggi dengan kedua tangan memegang sisi perosotan, badan sedikit condong ke belakang, lalu sampai di ujung bawah dan duduk riang di pasir; perosotannya ikut tergambar.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-24T03:27:36.991Z",
+      "by": "sutradara",
+      "message": "Adegan 6 butuh aksi baru \"sliding-and-tumbling-in-sand\" (Mochi meluncur turun di perosotan dengan keempat kaki terbuka, sampai di bawah lalu terguling lucu di pasir, bulunya berantakan, kemudian duduk menggeleng-gelengkan kepala.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-24T03:27:36.992Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
     }
   ],
-  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
   "script": {
     "title": "Perosotannya Tinggi! Naik Bilang \"Allahu Akbar\", Turun Bilang Apa?",
     "summary": "Mamas melihat perosotan yang tinggi dan bertanya-tanya, saat naik dan turun harus bilang apa. Ibu mengingatkan bahwa Allah Maha Besar, jadi Mamas naik pelan-pelan sambil mengucapkan \"Allahu akbar\". Saat meluncur turun dengan tangan memegang sisi perosotan, Mamas mengucapkan \"Subhanallah\", seperti para sahabat Nabi yang bertakbir saat berjalan naik dan bertasbih saat turun (HR. Bukhari no. 2993). Mochi ikut meluncur lalu terguling lucu di pasir. Akhirnya Mamas tidak takut lagi.",
@@ -184,5 +234,220 @@
       "Konteks hadits: aslinya tentang naik dan turun saat safar, yaitu jalan menanjak atau menurun. Sebagian ulama juga menerapkannya untuk naik-turun secara umum, seperti tangga. Mohon pastikan pemakaiannya untuk perosotan di taman bermain bisa diterima. Naskah sudah aman karena tidak mengklaim ini sunnah khusus perosotan, tapi perlu keputusan Anda.",
       "Pastikan narasi akhir memakai 'menyucikan Allah' atau 'bilang Subhanallah', bukan 'memuji Allah'."
     ]
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Perosotannya tinggi! Naik dan turun, bilang apa, ya?",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "mochi"
+      ],
+      "expression": "thinking",
+      "screenText": "Turun bilang apa?",
+      "voiceTone": "penasaran dan sedikit ragu",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "scratching-head"
+        },
+        {
+          "character": "mochi",
+          "action": "circling",
+          "at": "Naik dan turun"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised"
+        },
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Naik dan turun"
+        },
+        {
+          "character": "mochi",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Perosotannya tinggi. Mamas takut. Ibu berbisik, \"Allah Maha Besar, Mas.\" Mamas naik pelan-pelan.",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "calm",
+      "screenText": "Allah Maha Besar",
+      "voiceTone": "lembut, sedikit berbisik",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "hugging-knees"
+        },
+        {
+          "character": "mother",
+          "action": "holding-shoulders",
+          "at": "Ibu berbisik"
+        },
+        {
+          "character": "mochi",
+          "action": "approaching",
+          "at": "Mamas takut"
+        }
+      ],
+      "requestedAction": {
+        "name": "climbing-slide-ladder",
+        "character": "mamas",
+        "description": "Mamas memanjat tangga perosotan tinggi satu anak tangga demi satu anak tangga dengan pelan, kedua tangan berpegangan erat pada pegangan tangga, sesekali menoleh ke bawah lalu naik lagi; perosotan dan tangganya ikut tergambar."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "sad"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Mamas naik pelan-pelan"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Allāhu akbar!",
+      "background": "playground",
+      "characters": [
+        "mamas"
+      ],
+      "expression": "calm",
+      "screenText": "Naik: Allahu akbar",
+      "prayer": {
+        "arabic": "اللهُ أَكْبَرُ",
+        "latin": "Allāhu akbar",
+        "meaning": "Allah Maha Besar (diucapkan saat berjalan naik). HR. Bukhari no. 2993"
+      },
+      "requestedAction": {
+        "name": "climbing-slide-ladder",
+        "character": "mamas",
+        "description": "Mamas memanjat tangga perosotan tinggi satu anak tangga demi satu anak tangga dengan pelan, kedua tangan berpegangan erat pada pegangan tangga, sesekali menoleh ke bawah lalu naik lagi; perosotan dan tangganya ikut tergambar."
+      }
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Kalau turun? Sahabat Nabi memuji Allah. Hadits riwayat Bukhari. Yuk, ucapkan bersama Mamas!",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "calm",
+      "screenText": "Turun: Subhanallah",
+      "requestedAction": {
+        "name": "sitting-on-slide-top",
+        "character": "mamas",
+        "description": "Mamas duduk di puncak perosotan tinggi, kedua tangan memegang sisi perosotan, kaki lurus ke depan, menarik napas bersiap meluncur; perosotannya ikut tergambar."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Yuk"
+        },
+        {
+          "character": "mother",
+          "expression": "happy",
+          "at": "Yuk"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Subḥānallāh!",
+      "background": "playground",
+      "characters": [
+        "mamas"
+      ],
+      "expression": "calm",
+      "screenText": "Subhanallah",
+      "prayer": {
+        "arabic": "سُبْحَانَ اللهِ",
+        "latin": "Subḥānallāh",
+        "meaning": "Maha Suci Allah (diucapkan saat berjalan turun). HR. Bukhari no. 2993"
+      },
+      "requestedAction": {
+        "name": "sliding-down-slide",
+        "character": "mamas",
+        "description": "Mamas meluncur turun pelan dari puncak perosotan tinggi dengan kedua tangan memegang sisi perosotan, badan sedikit condong ke belakang, lalu sampai di ujung bawah dan duduk riang di pasir; perosotannya ikut tergambar."
+      }
+    },
+    {
+      "type": "story",
+      "speaker": "narrator",
+      "narration": "Wuuush! Mamas meluncur sambil tertawa. Mochi ikut meluncur, lalu terguling di pasir. Hihi! Perosotan tinggi? Mamas tidak takut lagi!",
+      "background": "playground",
+      "characters": [
+        "mamas",
+        "mother",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Tidak takut!",
+      "voiceTone": "riang dan hangat",
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "chasing-toy-car-and-tumbling",
+          "at": "Mochi ikut meluncur"
+        },
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Perosotan tinggi?"
+        }
+      ],
+      "requestedAction": {
+        "name": "sliding-and-tumbling-in-sand",
+        "character": "mochi",
+        "description": "Mochi meluncur turun di perosotan dengan keempat kaki terbuka, sampai di bawah lalu terguling lucu di pasir, bulunya berantakan, kemudian duduk menggeleng-gelengkan kepala."
+      },
+      "moods": [
+        {
+          "character": "mochi",
+          "expression": "calm"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Naik Bilang Allahu Akbar, Turun Bilang Apa?",
+    "description": "Naik perosotan tinggi, Mamas mengucapkan \"Allahu akbar\". Saat meluncur turun, Mamas mengucapkan \"Subhanallah\", seperti para sahabat Nabi ketika berjalan naik dan turun (HR. Bukhari no. 2993). Dzikir sederhana untuk anak usia 1–3 tahun.\n#Shorts #DoaHarian #CeritaIslamiAnak",
+    "tags": [
+      "allahu akbar subhanallah anak",
+      "dzikir naik dan turun",
+      "doa harian anak",
+      "cerita islami anak",
+      "dzikir untuk balita",
+      "belajar dzikir anak muslim",
+      "shorts islami anak",
+      "mamas dan ibu",
+      "adab bermain anak muslim"
+    ],
+    "thumbnailText": "Turun Bilang Apa?"
   }
 }

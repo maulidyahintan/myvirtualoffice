@@ -1,7 +1,7 @@
 {
   "id": "kucing-hilang-saat-hujan-allah-menjaga-s-5fd0",
   "created": "2026-12-01T13:18:11.042Z",
-  "modified": "2026-12-20T08:11:31.017Z",
+  "modified": "2026-12-23T17:08:29.990Z",
   "status": "scheduled",
   "idea": {
     "title": "Kucing Hilang Saat Hujan, Allah Menjaga Semua Makhluk",
@@ -405,7 +405,7 @@
     "pageId": "1383005048238430"
   },
   "retention": {
-    "measuredAt": "2026-12-20T07:09:33.710Z",
+    "measuredAt": "2026-12-23T17:07:49.222Z",
     "videoId": "s2TesGSwHY0",
     "videoSeconds": 64,
     "scenes": [
@@ -414,23 +414,23 @@
         "start": 1.5,
         "end": 18.633333333333333,
         "audienceStart": 1,
-        "audienceEnd": 0.3182,
-        "leftShare": 0.6818
+        "audienceEnd": 0.28,
+        "leftShare": 0.72
       },
       {
         "scene": 2,
         "start": 18.633333333333333,
         "end": 36.8,
-        "audienceStart": 0.3182,
-        "audienceEnd": 0.0455,
-        "leftShare": 0.8570081709616593
+        "audienceStart": 0.28,
+        "audienceEnd": 0.04,
+        "leftShare": 0.8571428571428572
       },
       {
         "scene": 3,
         "start": 36.8,
         "end": 61.699999999999996,
-        "audienceStart": 0.0455,
-        "audienceEnd": 0.0909,
+        "audienceStart": 0.04,
+        "audienceEnd": 0.08,
         "leftShare": 0
       }
     ]

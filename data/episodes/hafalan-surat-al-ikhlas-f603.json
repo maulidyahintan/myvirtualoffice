@@ -1,7 +1,7 @@
 {
   "id": "hafalan-surat-al-ikhlas-f603",
   "created": "2026-10-29T07:23:38.619Z",
-  "modified": "2026-12-20T07:10:06.114Z",
+  "modified": "2026-12-23T17:09:30.436Z",
   "status": "scheduled",
   "statusNote": "Terjadwal tayang 2026-10-31T09:30:00.000Z",
   "idea": {
@@ -410,7 +410,7 @@
     }
   ],
   "retention": {
-    "measuredAt": "2026-12-20T07:09:33.710Z",
+    "measuredAt": "2026-12-23T17:07:49.222Z",
     "videoId": "Vg5pe5aPgpU",
     "videoSeconds": 48,
     "scenes": [
@@ -418,41 +418,41 @@
         "scene": 1,
         "start": 10,
         "end": 18.333333333333336,
-        "audienceStart": 0.5787,
-        "audienceEnd": 0.4298583333333333,
-        "leftShare": 0.257200046080295
+        "audienceStart": 0.5778,
+        "audienceEnd": 0.43339722222222216,
+        "leftShare": 0.24991827237413955
       },
       {
         "scene": 2,
         "start": 18.333333333333332,
         "end": 23.166666666666664,
-        "audienceStart": 0.4298583333333334,
-        "audienceEnd": 0.3775666666666667,
-        "leftShare": 0.12164860516061493
+        "audienceStart": 0.43339722222222227,
+        "audienceEnd": 0.3816930555555556,
+        "leftShare": 0.11929971863122746
       },
       {
         "scene": 3,
         "start": 23.166666666666668,
         "end": 27.1,
-        "audienceStart": 0.37756666666666666,
-        "audienceEnd": 0.30363333333333337,
-        "leftShare": 0.19581530855478047
+        "audienceStart": 0.3816930555555555,
+        "audienceEnd": 0.3085791666666667,
+        "leftShare": 0.19155153027992955
       },
       {
         "scene": 4,
         "start": 27.1,
         "end": 32.36666666666667,
-        "audienceStart": 0.30363333333333337,
-        "audienceEnd": 0.25077777777777777,
-        "leftShare": 0.17407692026201205
+        "audienceStart": 0.3085791666666667,
+        "audienceEnd": 0.25632083333333333,
+        "leftShare": 0.1693514630227252
       },
       {
         "scene": 5,
         "start": 32.36666666666667,
         "end": 39.36666666666667,
-        "audienceStart": 0.25077777777777777,
-        "audienceEnd": 0.19928333333333334,
-        "leftShare": 0.2053389455028799
+        "audienceStart": 0.25632083333333333,
+        "audienceEnd": 0.20268333333333333,
+        "leftShare": 0.20925922915616824
       }
     ]
   }

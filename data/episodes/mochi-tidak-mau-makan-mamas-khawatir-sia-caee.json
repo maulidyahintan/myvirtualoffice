@@ -1,0 +1,218 @@
+{
+  "id": "mochi-tidak-mau-makan-mamas-khawatir-sia-caee",
+  "created": "2026-12-24T00:12:26.756Z",
+  "modified": "2026-12-24T03:31:01.961Z",
+  "status": "needs_script_approval",
+  "idea": {
+    "title": "Mochi Tidak Mau Makan! Mamas Khawatir, Siapa yang Menyembuhkan Mochi?",
+    "series": "kisah-sebelum-tidur",
+    "age": "4-6",
+    "moralMessage": "Saat khawatir, kita berikhtiar (merawat dan membawa ke dokter hewan) lalu berdoa, karena Allah yang menyembuhkan. Menyayangi hewan juga berpahala.",
+    "format": "standard",
+    "reason": "Pola terkuat channel adalah perasaan anak yang ditenangkan dengan pelajaran Islam (Takut Gelap 97%, Hujan Deras ditonton 728% di akhir). Ini emosi baru yang belum ada di daftar, yaitu rasa khawatir dan sedih. Tokohnya Mochi, karakter yang selalu menarik di adegan kita. Misteri kecil 'kenapa Mochi tidak mau makan?' dijawab di akhir (giginya sakit karena menggigit mainan) supaya penonton video panjang bertahan sampai selesai.",
+    "references": [
+      "QS. Asy-Syu'ara: 80 (apabila aku sakit, Allah yang menyembuhkanku)",
+      "HR. Bukhari no. 2363 & Muslim no. 2244: berbuat baik kepada setiap makhluk bernyawa ada pahalanya",
+      "https://www.youtube.com/watch?v=0SaQ0g8s_Po (Kabi: 'Jangan Takut! Ada Allah!', ±10,4 rb views/hari)",
+      "Retensi per adegan: 'Mochi Hilang Saat Hujan Deras' dan 'Hujan Deras Sekali!' pola emosi + tenang"
+    ]
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-12-24T00:12:26.756Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-24T03:28:32.344Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-24T03:28:33.119Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-24T03:29:20.502Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-24T03:29:51.432Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-24T03:29:51.935Z",
+      "by": "penulis",
+      "message": "Naskah 309 kata, kurang dari 350 kata — dikembangkan"
+    },
+    {
+      "time": "2026-12-24T03:29:51.935Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-24T03:30:31.458Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-24T03:30:31.965Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-24T03:31:01.356Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-24T03:31:01.961Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    }
+  ],
+  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "script": {
+    "title": "Mochi Tidak Mau Makan! Siapa yang Menyembuhkan Mochi?",
+    "summary": "Malam itu mangkuk Mochi masih penuh. Mochi tidak mau makan, dan Mamas khawatir sekali. Ikan goreng dari Mamas ditolak, biskuit kucing digigit lalu dilepas lagi. Ibu mengajak Mamas berikhtiar: menelepon dokter hewan dan membuat Mochi nyaman. Ibu juga mengajarkan bahwa yang menyembuhkan adalah Allah (QS. Asy-Syu'ara: 80), dengan contoh waktu Mamas demam. Mamas berdoa dengan bahasanya sendiri dan belajar bahwa menyayangi hewan berpahala. Rasa khawatirnya berubah jadi tenang. Besok paginya terjawab kenapa Mochi tidak mau makan: giginya luka karena suka menggigit tutup botol yang keras.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ibu! Mangkuk Mochi masih penuh! Dari tadi pagi Mochi tidak mau makan sama sekali!",
+        "visualDirection": "Dapur malam hari, Mamas berjongkok cemas di samping mangkuk makan kucing yang masih penuh."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mochi meringkuk di bawah meja. Padahal biasanya Mochi paling cepat lari ke mangkuk. Di dekatnya ada tutup botol yang penuh bekas gigitan. Kenapa ya, Mochi tidak mau makan? Yuk, kita cari tahu sampai akhir cerita!",
+        "visualDirection": "Mochi meringkuk lesu di bawah meja dapur, di sampingnya ada tutup botol plastik penuh bekas gigitan."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Mamas tahu! Mochi suka ikan. Ini ikan goreng punya Mamas. Pasti Mochi mau. Ayo makan, Mochi!",
+        "visualDirection": "Mamas menyodorkan sepotong ikan goreng di piring kecil ke arah Mochi dengan penuh harap."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mochi mencium ikannya. Lalu, hap! Mochi menutup hidung dengan kaki depannya. Ia masuk ke kardus, sampai cuma ekornya yang kelihatan bergoyang-goyang. Mamas jadi makin bingung.",
+        "visualDirection": "Mochi menutup hidung dengan kaki depan secara lucu, lalu menyelinap ke dalam kardus hingga hanya ekornya yang bergoyang keluar."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ibu, Mochi sakit, ya? Biasanya Mochi lari-lari mengejar bola. Sekarang diam saja. Mamas takut Mochi tidak sembuh. Hiks.",
+        "visualDirection": "Mamas memeluk lutut dan menunduk sedih, Ibu datang dan berlutut di sampingnya."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Sini, Mas, Ibu peluk. Khawatir itu wajar. Kalau ada yang sakit, kita ikhtiar dulu. Ikhtiar artinya berusaha sebaik-baiknya. Ibu sudah menelepon dokter hewan. Besok pagi kita bawa Mochi ke sana. Malam ini, kita buat Mochi nyaman, ya. Mamas tolong ambilkan selimut dan air minum, ya.",
+        "visualDirection": "Ibu memeluk Mamas dengan lembut di lantai dapur sambil memegang telepon, cahaya lampu hangat."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas mengambil selimut kecil dan semangkuk air. Pelan-pelan, Mamas taruh di dalam kardus. Mochi minum sedikit. Kumisnya jadi basah semua! Lalu Mamas memberi satu biskuit kucing. Mochi menggigitnya, lalu, ngeong! Biskuitnya dilepas lagi. Hmm, kok begitu, ya?",
+        "visualDirection": "Ruang tamu malam, Mamas meletakkan selimut kecil dan mangkuk air di kardus, Mochi minum dengan kumis basah menetes lalu menjatuhkan biskuit kucing sambil mengeong."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Tuh kan, Bu, Mochi tetap tidak mau makan. Mamas sudah berusaha. Tapi, kalau dokternya tidak bisa menyembuhkan, bagaimana?",
+        "visualDirection": "Mamas duduk di samping kardus Mochi, menoleh ke Ibu dengan wajah ragu."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Dokter itu membantu, Mas. Obat juga membantu. Tapi yang menyembuhkan itu Allah. Di dalam Al-Qur'an ada ayatnya. Yuk, Mamas baca.",
+        "visualDirection": "Ibu duduk di sofa ruang tamu, mengelus kepala Mamas dengan lembut."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Wa idzā mariḍtu fahuwa yasyfīn.",
+        "visualDirection": "Mamas duduk tenang membaca ayat, cahaya lembut di ruang tamu."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya: \"Dan apabila aku sakit, Allah-lah yang menyembuhkanku.\" Itu surat Asy-Syu'ara ayat delapan puluh. Ingat waktu Mamas demam? Kita ke dokter, Mamas minum obat dan istirahat, lalu kita berdoa. Lalu Allah sembuhkan Mamas. Jadi kita ikhtiar, lalu serahkan kepada Allah.",
+        "visualDirection": "Ibu tersenyum, Mamas mengangguk pelan, tulisan ayat tampil lembut di layar."
+      },
+      {
+        "type": "question",
+        "speaker": "mother",
+        "narration": "Nah, adik-adik, sesudah berikhtiar, apa lagi yang bisa Mamas lakukan untuk Mochi? Coba tebak!",
+        "visualDirection": "Ibu menoleh ke arah penonton dengan senyum hangat, Mamas ikut menoleh penasaran."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Betul, berdoa! Boleh pakai bahasa kita sendiri. Yuk, adik-adik, angkat tangan dan ikut Mamas berdoa.",
+        "visualDirection": "Mamas dan Ibu mengangkat kedua tangan untuk berdoa di dekat kardus Mochi."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Ya Allah, Mochi sedang sakit. Sembuhkan Mochi, ya Allah. Aamiin.",
+        "visualDirection": "Mamas berdoa khusyuk dengan tangan terangkat, Mochi mengintip dari kardus."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Rasulullah bersabda, artinya: \"Berbuat baik kepada setiap makhluk yang bernyawa ada pahalanya.\" Hadits ini diriwayatkan Bukhari dan Muslim. Mengisi air minum Mochi, memberi selimut, membersihkan pasirnya, semua itu kebaikan. Mas sayang Mochi, Allah pun suka.",
+        "visualDirection": "Ibu dan Mamas duduk berdampingan, Mamas tersenyum lega sambil mengelus Mochi."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas jadi tenang dan tidur nyenyak. Besok paginya, dokter hewan memeriksa Mochi. Ternyata, gigi Mochi luka karena suka menggigit tutup botol yang keras! Mochi diberi obat dan makanan lembut. Mamas lega sekali. Alhamdulillah! Sekarang Mochi makan sampai mangkuknya bersih, lalu mengejar tutup botol lagi. Eh, jangan, Mochi! Mamas menyimpan tutup botol itu di laci yang tinggi. Ingat ya, kalau khawatir, ikhtiar dan berdoa. Allah yang menyembuhkan.",
+        "visualDirection": "Dapur pagi yang cerah, Mochi menjilati mangkuk sampai bersih lalu mengejar tutup botol, Mamas mengambil tutup botol itu sambil tertawa bersama Ibu."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "وَإِذَا مَرِضْتُ فَهُوَ يَشْفِينِ",
+        "latin": "Wa idzā mariḍtu fahuwa yasyfīn",
+        "translation": "Dan apabila aku sakit, Allah-lah yang menyembuhkanku.",
+        "source": "QS. Asy-Syu'ara: 80"
+      },
+      {
+        "type": "hadits",
+        "arabicText": "فِي كُلِّ كَبِدٍ رَطْبَةٍ أَجْرٌ",
+        "latin": "",
+        "translation": "Berbuat baik kepada setiap makhluk yang memiliki hati yang basah (makhluk bernyawa) ada pahalanya.",
+        "source": "HR. Bukhari no. 2363 dan Muslim no. 2244"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Secara keseluruhan naskah sudah layak tayang. Panjangnya 413 kata dan tidak ada salam pembuka. Kalimat pertama langsung masuk ke masalah (mangkuk Mochi masih penuh). Petunjuk tutup botol muncul di scene 2 dan baru terjawab di scene 16. Perasaan Mamas jelas berubah dari khawatir menjadi tenang, lalu lega. Doa dibungkus masalah Mamas sendiri. Ada ajakan menebak dan ikut berdoa, juga momen lucu Mochi (menutup hidung, kumis basah, mengejar tutup botol).",
+      "Syariat: ayat dibacakan oleh `mamas` di scene 10, dalam scene tersendiri yang hanya berisi bacaan latin. Lafaz hadits tidak dibacakan, cukup sumber dan artinya. Tidak ada visualisasi Nabi, sahabat, atau malaikat. Doa scene 14 berbahasa Indonesia dan tidak diklaim sebagai doa ma'tsur, jadi aman.",
+      "Perbaikan kecil (tidak wajib, tapi disarankan): tokoh channel tidak berwajah, jadi visualDirection jangan menyebut ekspresi wajah. Scene 8: ganti 'dengan wajah ragu' menjadi 'memiringkan kepala, bahu turun, tangan memegang ujung kardus'. Scene 11: ganti 'Ibu tersenyum' menjadi 'Ibu mengusap punggung Mamas'. Scene 15: ganti 'Mamas tersenyum lega' menjadi 'Mamas duduk santai, bahu rileks'. Scene 12: ganti 'senyum hangat' menjadi 'tangan terbuka ke arah penonton'.",
+      "Scene 15: setelah 'Rasulullah' sebaiknya ditambah 'shallallahu 'alaihi wa sallam' sebagai adab menyebut Nabi ﷺ.",
+      "Scene 15: 'Mas sayang Mochi, Allah pun suka' bisa dibuat lebih dekat dengan isi hadits, misalnya 'Mas sayang Mochi, Allah memberi pahala.' Hadits ini berbicara tentang pahala, jadi klaimnya tidak melebar.",
+      "Scene 3: memberi 'ikan goreng punya Mamas' ke kucing bisa ditiru anak (tulang dan bumbu berbahaya untuk kucing). Sebaiknya diganti 'ikan rebus tanpa tulang yang disiapkan Ibu', atau Ibu menambahkan satu kalimat pendek bahwa makanan kucing sebaiknya dari Ibu atau dokter.",
+      "Konsistensi latar: scene 1–6 di dapur, scene 7 di ruang tamu. Pastikan kardus Mochi ikut pindah, atau tambahkan 'Mamas membawa kardus ke ruang tamu' di narasi scene 7.",
+      "Scene 6 agak panjang untuk usia 4–6. Boleh dipadatkan sedikit, misalnya hapus 'Malam ini, kita buat Mochi nyaman, ya' karena sudah tergambar lewat permintaan selimut dan air."
+    ],
+    "humanCheck": [
+      "Ayat (scene 10–11): QS. Asy-Syu'ara: 80. Teks Arabnya وَإِذَا مَرِضْتُ فَهُوَ يَشْفِينِ, latinnya 'Wa idzā mariḍtu fahuwa yasyfīn', terjemahnya 'Dan apabila aku sakit, Allah-lah yang menyembuhkanku.' Cocokkan teks dan harakat dengan mushaf. Cocokkan juga terjemahnya dengan Kemenag ('Dialah yang menyembuhkan aku'; di naskah sengaja ditulis 'Allah-lah' sesuai pedoman channel). Ayat ini ucapan Nabi Ibrahim, jadi cek apakah perlu disebut konteksnya.",
+      "Hadits (scene 15): فِي كُلِّ كَبِدٍ رَطْبَةٍ أَجْرٌ, sumbernya HR. Bukhari no. 2363 dan Muslim no. 2244 (kisah orang yang memberi minum anjing kehausan). Verifikasi nomor hadits di kedua kitab, karena penomoran bisa beda antar-cetakan. Cek juga bahwa terjemah 'Berbuat baik kepada setiap makhluk yang bernyawa ada pahalanya' tidak melebar dari makna aslinya.",
+      "Doa scene 14 berbahasa Indonesia dan dikarang bebas ('Ya Allah, Mochi sedang sakit. Sembuhkan Mochi...'). Pastikan pemilik channel setuju ini disajikan sebagai doa bebas, bukan doa ma'tsur.",
+      "Pesan keselamatan hewan: memberi ikan goreng manusia ke kucing (scene 3) dan penyebab sakit karena gigi luka akibat menggigit tutup botol (scene 16). Cek apakah masuk akal dan aman ditiru anak.",
+      "VisualDirection yang menyebut ekspresi wajah (scene 8, 11, 12, 15) bertentangan dengan konsep tokoh tanpa wajah. Pastikan hasil gambarnya tetap tanpa mata, hidung, dan mulut."
+    ]
+  }
+}
