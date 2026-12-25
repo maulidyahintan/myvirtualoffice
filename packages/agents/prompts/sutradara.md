@@ -404,6 +404,10 @@ oleh template animasi Remotion milik channel.
   dengan kedua tangan, menatapnya sambil tersenyum, lalu meletakkannya pelan di dekat bantal; perahu dan bantalnya
   IKUT TERGAMBAR, expression "happy" atau "calm"; di bedroom-night/bedroom-storm otomatis di atas kasur). Cocok saat
   Mamas sedang sakit dan menerima hadiah kecil dari teman, untuk cerita saling mendoakan dan berterima kasih.
+- Mamas saja: `thumbs-up-proud` (berdiri tegak dengan dada sedikit membusung, tangan satunya di pinggang, lalu
+  mengacungkan jempol tangan kanan ke depan dengan bangga sambil mengangguk pelan dua kali; pakai `at` supaya
+  jempolnya terangkat pas, expression "happy"). Cocok di adegan akhir saat Mamas berhasil melakukan kebaikan
+  (merapikan mainan, berwudhu sendiri, menolong teman) dan bangga mengajak penonton ikut melakukannya.
 - Mamas saja: `wiping-hands-with-napkin` (duduk di kursi makan, diam-diam menggosok-gosok kedua tangannya dengan serbet
   di bawah meja sambil sesekali melirik ke arah Ibu, lalu mengintip jarinya: noda tanah cokelat tetap tidak hilang;
   kursi dan meja makannya IKUT TERGAMBAR, expression "thinking" atau "sad", Ibu boleh ikut di characters). Cocok di

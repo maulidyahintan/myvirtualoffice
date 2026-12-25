@@ -275,6 +275,8 @@ export const SCENE_PROPS = [
  * drawn with him).
  * Mamas only: holding-paper-boat (sits on the bed holding a small paper boat that reads "Cepat sembuh, Mamas!" in both
  * hands, looks at it with a smile, then slowly sets it down beside the pillow; the boat and pillow are drawn with him).
+ * Mamas only: thumbs-up-proud (stands up tall with the chest puffed out a little, proudly holds his right fist out in
+ * front with the thumb up, the other hand on the hip, and nods slowly twice).
  * Mamas only: tugging-mothers-dress (stands at Mother's left and gently tugs the hem of her abaya with one hand again
  * and again, his body swaying softly side to side, whining, his eyes up at her; Mother is drawn standing with him).
  * Mamas only: pressing-hands-on-window (seen from outside through a rain-wet window: he slowly presses both palms
@@ -419,6 +421,7 @@ export const ACTIONS = [
   'stroking-child-head',
   'tugging-mothers-dress',
   'holding-paper-boat',
+  'thumbs-up-proud',
   'wiping-hands-with-napkin',
   'wiping-hands-on-pants',
   'hiding-hands-behind-back',
