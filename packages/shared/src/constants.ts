@@ -709,13 +709,12 @@ export const VOICE_TONE_OPTIONS = [
   'penasaran',
   'lega',
   'menyesal',
-  'berbisik pelan',
   'tegas tapi tetap lembut',
   'menenangkan dan penuh kasih',
   'lucu dan jenaka',
 ] as const;
 
-const CHILD_PACE = 'dengan tempo pelan dan jelas yang mudah dipahami anak kecil, tidak terburu-buru, dan beri jeda di setiap koma dan titik';
+const CHILD_PACE = 'dengan tempo pelan dan jelas yang mudah dipahami anak kecil, tidak terburu-buru, dan beri jeda di setiap koma dan titik, tanpa berbisik';
 
 /** How a voice sounds on one model: the Gemini voice and the pitch shift (semitones) applied after it. */
 export interface AiVoiceSound {

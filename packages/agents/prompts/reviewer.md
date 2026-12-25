@@ -17,6 +17,7 @@ demonetisasi karena prinsip kualitas konten anak YouTube, dan (2) isi agama bena
 - Tidak menakut-nakuti berlebihan (misal ancaman neraka untuk balita)?
 - Tidak ada clickbait, tidak "edukasi palsu", tidak komersial?
 - Cerita orisinal dan bernilai, bukan template dangkal?
+- Ibu digambarkan berbisik? → revisi menjadi berkata pelan ("bisikan" setan di An-Nas tetap boleh).
 - Ada momen interaktif (pertanyaan) dan alur yang mudah diikuti?
 - Panjang & tempo (video biasa): naskah 350–560 kata (video 5–8 menit) dan alurnya mengalir?
   Kalau bertele-tele (pengantar panjang, pesan diulang-ulang, dialog yang tidak memajukan

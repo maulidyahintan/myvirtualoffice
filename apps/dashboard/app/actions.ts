@@ -63,6 +63,7 @@ import {
   aiJobMarker,
   QARIS,
   isQariId,
+  cleanVoiceTone,
   qariInProgress,
   qariUnavailableReason,
   setQariProgress,
@@ -876,7 +877,7 @@ export async function editSceneText(form: FormData) {
   const teksLayar = teks(form, 'teksLayar');
   const nadaSuara = chosenVoiceTone(teks(form, 'nadaPilih'), teks(form, 'nadaKetik'));
   const narasiBerubah = narasi !== scene.narration;
-  const nadaBerubah = nadaSuara !== (scene.voiceTone ?? '');
+  const nadaBerubah = nadaSuara !== (cleanVoiceTone(scene.voiceTone) ?? '');
   // a new tone only matters for an AI voice: the owner's own recording is kept
   const suaraAiUlang = nadaBerubah && !narasiBerubah && ep.recordingMode === 'per-scene' && Boolean(ep.aiVoiceScenes?.[i] && ep.audioPerScene?.[i]);
   if (!narasiBerubah && !nadaBerubah && !tanpaKartu && teksLayar === (scene.screenText ?? '')) return;

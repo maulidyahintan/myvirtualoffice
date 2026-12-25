@@ -18,7 +18,7 @@ export function VoiceToneField({ value }: { value?: string }) {
           </option>
         ))}
       </select>
-      <input type="text" name="nadaKetik" maxLength={MAX_VOICE_TONE_CHARS} placeholder="atau ketik sendiri, misal: berbisik ketakutan" aria-label="Ketik nada suara AI sendiri" />
+      <input type="text" name="nadaKetik" maxLength={MAX_VOICE_TONE_CHARS} placeholder="atau ketik sendiri, misal: gemetar ketakutan" aria-label="Ketik nada suara AI sendiri" />
     </fieldset>
   );
 }

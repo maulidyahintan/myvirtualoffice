@@ -14,9 +14,25 @@ export function aiVoiceFor(speaker: Speaker, model: string): Required<AiVoiceSou
   return { voice, pitch, style };
 }
 
-/** A typed voice tone on one short line, or undefined when empty. */
+const WHISPER = /bisik/i;
+const WHISPER_WORDS = /(?:\bsuara )?(?:\b(?:sedikit|agak) )?\b(?:ber)?bisik(?:an|-bisik)?\b/gi;
+/** What is left of a whispered part that says only when it happens, e.g. "di akhir". */
+const ONLY_A_MOMENT = /^(?:di|saat|menjelang)\b/i;
+
+/** The tone without its whispering, which sounds unnatural in the AI voices; the other moods are kept. */
+function withoutWhisper(tone: string): string {
+  if (!WHISPER.test(tone)) return tone;
+  return tone
+    .split(/,|\bdan\b|\blalu\b/)
+    .map((part) => ({ whispered: WHISPER.test(part), mood: part.replace(WHISPER_WORDS, ' ').replace(/\s+/g, ' ').trim() }))
+    .filter(({ whispered, mood }) => mood && !(whispered && ONLY_A_MOMENT.test(mood)))
+    .map(({ mood }) => mood)
+    .join(', ');
+}
+
+/** A voice tone on one short line and never whispered, or undefined when empty. */
 export function cleanVoiceTone(tone: string | undefined): string | undefined {
-  return tone?.replace(/\s+/g, ' ').trim().slice(0, MAX_VOICE_TONE_CHARS) || undefined;
+  return withoutWhisper(tone?.replace(/\s+/g, ' ').trim() ?? '').slice(0, MAX_VOICE_TONE_CHARS) || undefined;
 }
 
 /** The tone from a form with a list of ready-made tones and a box to type one: a typed tone wins. */

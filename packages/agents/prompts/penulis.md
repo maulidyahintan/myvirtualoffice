@@ -27,6 +27,8 @@ direkam dengan suara manusia (pemilik channel membaca naskahmu sendiri).
 2. **Cerita** (6–10 scene pendek, 1–3 kalimat per scene): Mamas menghadapi masalah kecil
    sehari-hari, Ibu membimbing dengan lembut. Dialog bergantian (Mamas ↔ Ibu) dengan aksi
    kecil (Mochi melompat, sesuatu jatuh, pindah tempat).
+   **Ibu tidak pernah berbisik** (jangan tulis "Ibu berbisik" atau "bisik Ibu", juga di arahan visual): cukup
+   "Ibu berkata pelan" atau "kata Ibu lembut". Kata "bisikan" untuk godaan setan (An-Nas) tetap boleh.
 3. **Pertanyaan** (1 scene, type `question`): tanya penonton, beri jeda berpikir.
    Contoh: "Menurut adik, apa yang harus Mamas lakukan?"
 4. **Pelajaran** (1–2 scene): penyelesaian + dalil singkat yang relevan (cukup 1 dalil

@@ -107,6 +107,27 @@ describe('aiVoiceBlock without a day-wide mark', () => {
   });
 });
 
+describe('a whispered voice tone', () => {
+  it.each([
+    ['lembut, sedikit berbisik', 'lembut'],
+    ['berbisik curiga', 'curiga'],
+    ['takjub dan berbisik kagum', 'takjub, kagum'],
+    ['bercerita tenang, berbisik di akhir', 'bercerita tenang'],
+    ['bercerita seram dan misterius, suara sedikit berbisik menegangkan', 'bercerita seram, misterius, menegangkan'],
+  ])('keeps only the other moods of "%s"', (tone, kept) => {
+    expect(cleanVoiceTone(tone)).toBe(kept);
+  });
+
+  it('is no tone at all when it only whispers', () => {
+    expect(cleanVoiceTone('berbisik')).toBeUndefined();
+    expect(aiVoicePrompt('Gaya', 'Halo', 'berbisik')).toBe('Gaya: Halo');
+  });
+
+  it('leaves a tone without whispering as it is', () => {
+    expect(cleanVoiceTone('sedih dan pelan')).toBe('sedih dan pelan');
+  });
+});
+
 describe('aiVoiceUsageSummary', () => {
   it('counts the free voices of every key', () => {
     expect(aiVoiceUsageSummary({}, 2)).toContain('±20 suara per model per hari');
@@ -160,7 +181,7 @@ describe('cleanVoiceTone', () => {
 
 describe('chosenVoiceTone', () => {
   it('prefers a typed tone over the picked one', () => {
-    expect(chosenVoiceTone('kaget', '  berbisik ketakutan ')).toBe('berbisik ketakutan');
+    expect(chosenVoiceTone('kaget', '  gemetar ketakutan ')).toBe('gemetar ketakutan');
   });
 
   it('uses the picked tone when nothing is typed, and none when neither is given', () => {
