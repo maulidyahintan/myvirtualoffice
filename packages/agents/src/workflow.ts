@@ -20,6 +20,7 @@ import {
   compilationChapters,
   withChapters,
   aiVoiceFor,
+  aiVoiceKeys,
   episodeVoiceModel,
   childFriendlyTempo,
   voiceFilter,
@@ -642,7 +643,7 @@ async function fillAiVoicesNow(id: string, sceneNo?: number) {
         ? 'Episode belum punya adegan'
         : ep.recordingMode !== 'per-scene' && (ep.audioFile || ep.audioParts?.length)
           ? 'Episode ini sudah punya rekaman utuh; pilih mode rekam per adegan dulu supaya suara AI bisa mengisi adegan yang kosong'
-          : !process.env.GEMINI_API_KEY?.trim()
+          : !aiVoiceKeys('channel').length
             ? 'Suara AI belum disiapkan: isi GEMINI_API_KEY di .env (API key Google AI Studio dari proyek tanpa akun penagihan)'
             : undefined;
   if (reason) {

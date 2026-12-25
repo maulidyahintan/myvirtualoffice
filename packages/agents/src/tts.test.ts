@@ -69,6 +69,14 @@ describe('speakJourney', () => {
   });
 });
 
+describe("a journey key that repeats the children's key", () => {
+  it("is refused instead of using the children's quota", async () => {
+    vi.stubEnv('GEMINI_API_KEY_JOURNEY', 'channel-key');
+    await expect(speakJourney('teks')).rejects.toThrow('GEMINI_API_KEY_JOURNEY di .env isinya sama dengan GEMINI_API_KEY');
+    expect(fetchMock).not.toHaveBeenCalled();
+  });
+});
+
 describe('backup journey keys', () => {
   const dailyLimit = () => new Response(JSON.stringify({ error: { message: 'Quota exceeded for quota metric GenerateRequestsPerDayPerProjectPerModel-FreeTier' } }), { status: 429 });
   const keyOf = (call: unknown[]) => (call[1] as { headers: Record<string, string> }).headers['x-goog-api-key'];
@@ -105,6 +113,15 @@ describe('backup journey keys', () => {
     await expect(speakJourney('Cukuplah Allah bagiku')).rejects.toThrow('bukan karena jatah habis');
     await expect(speakJourney('Cukuplah Allah bagiku')).rejects.toThrow('alasan dari Google: OTHER');
     expect(usage0().requests).toBe(0);
+  });
+
+  it('passes over a key whose project has no free tier', async () => {
+    const noFreeTier = () => new Response(JSON.stringify({ error: { message: 'The Gemini API free tier is not available for this project.' } }), { status: 400 });
+    fetchMock.mockImplementation(async (_url: string, init: { headers: Record<string, string> }) => (init.headers['x-goog-api-key'] === 'journey-key' ? noFreeTier() : audioAnswer()));
+
+    await speakJourney('teks');
+
+    expect(fetchMock.mock.calls.map(keyOf)).toEqual(['journey-key', 'backup-key']);
   });
 
   it('does not switch keys for a refusal that is not about quota', async () => {

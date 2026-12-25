@@ -107,16 +107,62 @@ export interface AiVoiceKey {
   key: string;
 }
 
+/** A filled-in key that is left out because an earlier variable holds the same one. */
+export interface DuplicateAiVoiceKey {
+  account: AiVoiceAccount;
+  env: string;
+  sameAs: string;
+}
+
+/** Whose key counts when two accounts hold the same one: the children's channel keeps it. */
+const ACCOUNT_PRIORITY: readonly AiVoiceAccount[] = ['channel', 'journey'];
+
+type KeyEnvironment = Record<string, string | undefined>;
+
 /**
- * The account's keys that are filled in, main key first: when one key's free quota runs out for the day, the next
- * one speaks. Every key has its own quota, so each comes from a different Google AI Studio project.
+ * Sort the filled-in keys into the ones each account uses and the duplicates. The same key twice is one quota,
+ * so counting it as two would let tasnie.journey use up the children's voices unseen.
  */
-export function aiVoiceKeys(account: AiVoiceAccount, env: Record<string, string | undefined> = process.env): AiVoiceKey[] {
-  return Array.from({ length: MAX_AI_VOICE_KEYS }, (_, i) => i + 1).flatMap((slot) => {
-    const name = aiVoiceKeyEnv(account, slot);
-    const key = env[name]?.trim();
-    return key ? [{ slot, env: name, key }] : [];
-  });
+function sortAiVoiceKeys(env: KeyEnvironment): { keys: Record<AiVoiceAccount, AiVoiceKey[]>; duplicates: DuplicateAiVoiceKey[] } {
+  const keys: Record<AiVoiceAccount, AiVoiceKey[]> = { channel: [], journey: [] };
+  const duplicates: DuplicateAiVoiceKey[] = [];
+  const firstHolder = new Map<string, string>();
+  for (const account of ACCOUNT_PRIORITY) {
+    for (let slot = 1; slot <= MAX_AI_VOICE_KEYS; slot++) {
+      const name = aiVoiceKeyEnv(account, slot);
+      const key = env[name]?.trim();
+      if (!key) continue;
+      const sameAs = firstHolder.get(key);
+      if (sameAs) {
+        duplicates.push({ account, env: name, sameAs });
+      } else {
+        firstHolder.set(key, name);
+        keys[account].push({ slot, env: name, key });
+      }
+    }
+  }
+  return { keys, duplicates };
+}
+
+/**
+ * The account's own keys, main key first: when one key's free quota runs out for the day, the next one speaks.
+ * A key already held by an earlier variable (or by the children's channel) is left out. Google counts the quota
+ * per project, so each key must come from a different Google AI Studio project.
+ */
+export const aiVoiceKeys = (account: AiVoiceAccount, env: KeyEnvironment = process.env): AiVoiceKey[] => sortAiVoiceKeys(env).keys[account];
+
+/** Filled-in keys that are not used because they repeat another one, to warn the owner. */
+export const duplicateAiVoiceKeys = (env: KeyEnvironment = process.env): DuplicateAiVoiceKey[] => sortAiVoiceKeys(env).duplicates;
+
+/** Several keys' usage as one: voices added up; a model (or the day) is used up only when it is on every key. */
+export function combineAiVoiceUsage(usages: readonly AiVoiceUsage[]): Pick<AiVoiceUsage, 'modelRequests' | 'exhaustedModels'> {
+  const modelRequests: Record<string, number> = {};
+  for (const usage of usages) {
+    for (const [model, count] of Object.entries(usage.modelRequests ?? {})) modelRequests[model] = (modelRequests[model] ?? 0) + count;
+  }
+  const [first, ...others] = usages;
+  const exhaustedModels = (first?.exhaustedModels ?? []).filter((model) => others.every((usage) => usage.exhaustedModels?.includes(model)));
+  return { modelRequests, exhaustedModels: [...new Set(exhaustedModels)] };
 }
 
 /** Usage file of an account's key: `suara-ai-journey.json` for the main key, `suara-ai-journey-2.json` for a backup. */

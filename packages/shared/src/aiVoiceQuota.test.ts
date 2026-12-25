@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { aiVoiceKeys, aiVoiceUsageFile, dateInZone, formatWait, midnightInZone, nextQuotaReset, quotaDay, quotaResetText } from './aiVoiceQuota.ts';
+import { aiVoiceKeys, aiVoiceUsageFile, combineAiVoiceUsage, duplicateAiVoiceKeys, dateInZone, formatWait, midnightInZone, nextQuotaReset, quotaDay, quotaResetText } from './aiVoiceQuota.ts';
 
 describe('quotaDay', () => {
   it('counts the day in Pacific time, not in UTC or Jakarta', () => {
@@ -83,6 +83,37 @@ describe('aiVoiceKeys', () => {
   it('skips empty keys and keeps the accounts apart', () => {
     expect(aiVoiceKeys('journey', { GEMINI_API_KEY_JOURNEY: '', GEMINI_API_KEY_JOURNEY_2: 'dua' }).map((k) => k.slot)).toEqual([2]);
     expect(aiVoiceKeys('channel', { GEMINI_API_KEY_JOURNEY: 'journey' })).toEqual([]);
+  });
+});
+
+describe('the same key in several variables', () => {
+  const env = { GEMINI_API_KEY: 'anak', GEMINI_API_KEY_JOURNEY: 'journey', GEMINI_API_KEY_JOURNEY_2: ' anak ', GEMINI_API_KEY_JOURNEY_3: 'journey' };
+
+  it("never gives tasnie.journey the children's key, nor one key twice", () => {
+    expect(aiVoiceKeys('channel', env).map((k) => k.env)).toEqual(['GEMINI_API_KEY']);
+    expect(aiVoiceKeys('journey', env).map((k) => k.env)).toEqual(['GEMINI_API_KEY_JOURNEY']);
+  });
+
+  it('names the variables left out and what they repeat, without the key itself', () => {
+    expect(duplicateAiVoiceKeys(env)).toEqual([
+      { account: 'journey', env: 'GEMINI_API_KEY_JOURNEY_2', sameAs: 'GEMINI_API_KEY' },
+      { account: 'journey', env: 'GEMINI_API_KEY_JOURNEY_3', sameAs: 'GEMINI_API_KEY_JOURNEY' },
+    ]);
+  });
+});
+
+describe('combineAiVoiceUsage', () => {
+  const day = { date: '2026-12-25', requests: 0, characters: 0 };
+
+  it('adds up the voices and calls a model used up only when it is on every key', () => {
+    const first = { ...day, modelRequests: { main: 10, older: 3 }, exhaustedModels: ['main', 'older'] };
+    const second = { ...day, modelRequests: { main: 2 }, exhaustedModels: ['older'] };
+    expect(combineAiVoiceUsage([first, second])).toEqual({ modelRequests: { main: 12, older: 3 }, exhaustedModels: ['older'] });
+  });
+
+  it('has nothing used up when a fresh key was added, or without keys', () => {
+    expect(combineAiVoiceUsage([{ ...day, exhaustedModels: ['main'] }, day]).exhaustedModels).toEqual([]);
+    expect(combineAiVoiceUsage([])).toEqual({ modelRequests: {}, exhaustedModels: [] });
   });
 });
 

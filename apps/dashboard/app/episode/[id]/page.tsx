@@ -57,6 +57,8 @@ import {
   sceneUsesAction,
   aiVoiceBlock,
   aiVoiceUsageSummary,
+  aiVoiceKeys,
+  combineAiVoiceUsage,
   aiVoiceModelLabel,
   episodeVoiceModel,
   lastAiVoiceProblem,
@@ -112,6 +114,7 @@ import { ShortsScenePicker, type PickableScene } from '@/components/ShortsSceneP
 import { Badge } from '@/components/Badge';
 import { AskAgentButton } from '@/components/AskAgentButton';
 import { QariSelect } from '@/components/QariSelect';
+import { projectEnv } from '@/lib/projectEnv';
 import { SubmitButton } from '@/components/SubmitButton';
 import { EpisodeActionNeeds, actionStepSummary } from '@/components/EpisodeActionNeeds';
 import { VoiceToneField } from '@/components/VoiceToneField';
@@ -163,26 +166,21 @@ function PilihModeRekam({ ep }: { ep: Episode }) {
 }
 
 /** Upload rekaman per scene (memorization: per verse). Bisa juga dipakai untuk merekam ulang satu scene saja. */
-/** Kunci suara AI dari .env root (dashboard tidak memuat .env proyek). */
-/** Apakah kunci ini terisi (dashboard tidak memuat .env proyek, jadi dibaca langsung). */
+/** Apakah semua kunci ini terisi di .env proyek. */
 function envAda(...nama: string[]): boolean {
-  let isi = '';
-  try {
-    isi = fs.readFileSync(path.join(rootDir(), '.env'), 'utf8');
-  } catch {
-    /* tidak ada .env */
-  }
-  return nama.every((n) => process.env[n]?.trim() || new RegExp(`^${n}=[ \\t]*\\S+`, 'm').test(isi));
+  const env = projectEnv();
+  return nama.every((n) => env[n]?.trim());
 }
 
-const suaraAiSiap = () => envAda('GEMINI_API_KEY');
+const suaraAiSiap = () => aiVoiceKeys('channel', projectEnv()).length > 0;
 
 /**
  * Free AI voice use in the current quota day for this episode: `blocked` says why it cannot be filled now (every
  * model used up, or the model this episode already speaks with), with when the quota refills.
  */
 function pemakaianSuaraAi(ep: Episode): { summary: string; exhausted: boolean; blocked?: string; reset: string } {
-  const usage = aiVoiceUsage();
+  const keys = aiVoiceKeys('channel', projectEnv());
+  const usage = combineAiVoiceUsage(keys.map(({ slot }) => aiVoiceUsage(new Date(), 'channel', slot)));
   const reset = quotaResetText(new Date(), loadConfig().timeZone);
   const block = aiVoiceBlock(usage, episodeVoiceModel(ep));
   let blocked: string | undefined;
@@ -190,7 +188,7 @@ function pemakaianSuaraAi(ep: Episode): { summary: string; exhausted: boolean; b
   if (block?.kind === 'episode-model') {
     blocked = `Episode ini memakai suara ${aiVoiceModelLabel(block.model)}, dan jatahnya habis hari ini. Supaya suara tokohnya tidak tercampur, adegan lain diisi setelah terisi lagi ${reset}.`;
   }
-  return { summary: aiVoiceUsageSummary(usage), exhausted: Boolean(block), blocked, reset };
+  return { summary: aiVoiceUsageSummary(usage, keys.length), exhausted: Boolean(block), blocked, reset };
 }
 
 /** Status suara AI gratis di atas daftar rekaman: cara pakai, jatah hari ini, atau cara menyiapkannya. */

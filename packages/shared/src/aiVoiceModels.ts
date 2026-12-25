@@ -71,7 +71,8 @@ export function aiVoiceBlock(
   usage: { exhaustedAt?: string; exhaustedModels?: string[] },
   episodeModel?: string,
 ): { kind: 'all' } | { kind: 'episode-model'; model: string } | undefined {
-  if (usage.exhaustedAt) return { kind: 'all' };
+  // the last model may have run out on an episode tied to it, which leaves `exhaustedAt` unset
+  if (usage.exhaustedAt || AI_VOICE_MODELS.every((model) => usage.exhaustedModels?.includes(model))) return { kind: 'all' };
   if (episodeModel && usage.exhaustedModels?.includes(episodeModel)) return { kind: 'episode-model', model: episodeModel };
   return undefined;
 }
@@ -86,12 +87,12 @@ export function lastAiVoiceProblem(log: readonly { by: string; message: string }
 /** Google's free quota per model per day, roughly (failed attempts count too). */
 export const FREE_VOICES_PER_MODEL_PER_DAY = 10;
 
-/** Today's voices per model for the owner, e.g. "model utama 9 · model cadangan 4 (±10 per model per hari)". */
-export function aiVoiceUsageSummary(usage: { modelRequests?: Record<string, number>; exhaustedModels?: string[] }): string {
+/** Today's voices per model for the owner over `keyCount` keys, e.g. "model utama 9 · model cadangan 4 (±10 per model per hari)". */
+export function aiVoiceUsageSummary(usage: { modelRequests?: Record<string, number>; exhaustedModels?: string[] }, keyCount = 1): string {
   const parts = AI_VOICE_MODELS.map((model) => {
     const used = usage.modelRequests?.[model] ?? 0;
     const done = usage.exhaustedModels?.includes(model) ? ' (habis)' : '';
     return `${aiVoiceModelLabel(model)} ${used}${done}`;
   });
-  return `${parts.join(' · ')} — jatah Google ±${FREE_VOICES_PER_MODEL_PER_DAY} suara per model per hari`;
+  return `${parts.join(' · ')} — jatah Google ±${FREE_VOICES_PER_MODEL_PER_DAY * keyCount} suara per model per hari`;
 }

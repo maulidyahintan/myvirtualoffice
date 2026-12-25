@@ -13,6 +13,7 @@ import {
   aiVoiceModelLabel,
   aiVoiceModelOrder,
   aiVoiceUsage,
+  duplicateAiVoiceKeys,
   loadConfig,
   quotaResetText,
   saveAiVoiceUsage,
@@ -39,8 +40,11 @@ export function noAudioMessage(finishReason?: string): string {
   return `Google membalas tanpa suara, sudah dicoba ${NO_AUDIO_RETRIES + 1} kali${reason}. Ini bukan karena jatah habis; biasanya berhasil kalau dicoba lagi beberapa menit kemudian, atau ubah sedikit kalimat adegannya`;
 }
 
-/** This key's free quota is used up for today: a backup key, if any, takes over. */
+/** This key has no free quota (left) today: a backup key, if any, takes over. */
 class AiVoiceKeyUsedUp extends AiVoiceUnavailable {}
+
+/** Google's refusal of a project that may only use the paid tier. */
+const NO_FREE_TIER = /free tier is not available/i;
 
 /** Text as it should be spoken: symbols the voice can't read are written out. */
 function spoken(text: string): string {
@@ -122,7 +126,7 @@ export async function speakJourney(text: string, postModel?: string, gender: Jou
 export async function speakAs(text: string, voice: VoiceSpec, options: SpeakOptions = {}): Promise<SpokenVoice> {
   const account = options.account ?? 'channel';
   const keys = aiVoiceKeys(account);
-  if (!keys.length) throw new AiVoiceUnavailable(`${AI_VOICE_KEY_ENV[account]} belum diisi di .env`);
+  if (!keys.length) throw new AiVoiceUnavailable(noKeyMessage(account));
   let usedUp: AiVoiceKeyUsedUp | undefined;
   for (const key of keys) {
     try {
@@ -136,8 +140,15 @@ export async function speakAs(text: string, voice: VoiceSpec, options: SpeakOpti
   throw new AiVoiceUnavailable(`${tried}${usedUp?.message ?? ''}`);
 }
 
+/** Why an account has no key to speak with: none filled in, or only one that belongs to another account. */
+function noKeyMessage(account: AiVoiceAccount): string {
+  const duplicate = duplicateAiVoiceKeys().find((key) => key.account === account);
+  if (duplicate) return `${duplicate.env} di .env isinya sama dengan ${duplicate.sameAs}; isi dengan kunci dari proyek Google AI Studio lain`;
+  return `${AI_VOICE_KEY_ENV[account]} belum diisi di .env`;
+}
+
 /** Speak on one key, trying the free models best first; throws AiVoiceKeyUsedUp when this key is done for today. */
-async function speakWithKey(text: string, voice: VoiceSpec, { key, slot }: AiVoiceKey, { episodeModel, tone, account = 'channel', models: modelOrder = MODELS }: SpeakOptions): Promise<SpokenVoice> {
+async function speakWithKey(text: string, voice: VoiceSpec, { key, slot, env }: AiVoiceKey, { episodeModel, tone, account = 'channel', models: modelOrder = MODELS }: SpeakOptions): Promise<SpokenVoice> {
   const usage = aiVoiceUsage(new Date(), account, slot);
   if (usage.exhaustedAt) throw new AiVoiceKeyUsedUp(`Jatah suara AI gratis hari ini sudah habis; terisi lagi ${quotaResetText(new Date(), loadConfig().timeZone)}`);
 
@@ -194,6 +205,8 @@ async function speakWithKey(text: string, voice: VoiceSpec, { key, slot }: AiVoi
         throw new AiVoiceUnavailable('Suara AI sedang dibatasi Google (terlalu banyak permintaan per menit); coba lagi sebentar lagi');
       }
       if (res.status === 400 || res.status === 403) {
+        // only this key's project is refused, so another key can still speak
+        if (NO_FREE_TIER.test(raw)) throw new AiVoiceKeyUsedUp(`Proyek Google untuk ${env} tidak mendapat jatah gratis; ganti dengan kunci dari proyek lain`);
         const msg = (raw.match(/"message":\s*"([^"]+)"/)?.[1] ?? raw).slice(0, 200);
         throw new AiVoiceUnavailable(`Suara AI ditolak Google: ${msg}`);
       }

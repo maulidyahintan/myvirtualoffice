@@ -101,7 +101,17 @@ describe('lastAiVoiceProblem', () => {
   });
 });
 
+describe('aiVoiceBlock without a day-wide mark', () => {
+  it('blocks every episode once each model is used up', () => {
+    expect(aiVoiceBlock({ exhaustedModels: [MAIN, OLDER] })).toEqual({ kind: 'all' });
+  });
+});
+
 describe('aiVoiceUsageSummary', () => {
+  it('counts the free voices of every key', () => {
+    expect(aiVoiceUsageSummary({}, 2)).toContain('±20 suara per model per hari');
+  });
+
   it("shows today's voices per model and which are used up", () => {
     const summary = aiVoiceUsageSummary({ modelRequests: { [MAIN]: 9, [OLDER]: 4 }, exhaustedModels: [MAIN] });
     expect(summary).toContain('model utama 9 (habis)');

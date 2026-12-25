@@ -40,6 +40,14 @@ import {
   QARIS,
   QARI_IDS,
   configuredQari,
+  aiVoiceKeys,
+  aiVoiceKeyEnv,
+  aiVoiceUsage,
+  aiVoiceUsageSummary,
+  combineAiVoiceUsage,
+  duplicateAiVoiceKeys,
+  quotaResetText,
+  type AiVoiceAccount,
   qariVerseUrl,
 } from '@kantor/shared';
 import {
@@ -61,6 +69,7 @@ import {
 } from '../actions';
 import path from 'node:path';
 import { Collapsible } from '@/components/Collapsible';
+import { projectEnv } from '@/lib/projectEnv';
 import { QariSelect } from '@/components/QariSelect';
 import { SubmitButton } from '@/components/SubmitButton';
 
@@ -100,6 +109,7 @@ export default async function Pengaturan({ searchParams }: { searchParams: Promi
         <PengaturanVolume />
         <PengaturanSuara />
         <QariSettings />
+        <AiVoiceKeySettings />
         <PengaturanPlaylist />
         <PengaturanFacebook hasil={hasilFacebook} />
         <PengaturanRisetHarian />
@@ -262,6 +272,46 @@ function QariSettings() {
           <audio controls preload="none" src={qariVerseUrl(QARI_SAMPLE.surah, QARI_SAMPLE.verse, id)} style={{ flex: '1 1 220px', height: 36 }} />
         </div>
       ))}
+    </Collapsible>
+  );
+}
+
+const AI_VOICE_ACCOUNT_LABEL: Record<AiVoiceAccount, string> = { channel: '👦 Kids', journey: '🌿 Journey' };
+const AI_VOICE_ACCOUNTS: readonly AiVoiceAccount[] = ['channel', 'journey'];
+const BACKUP_KEY_SLOT = 2;
+
+/** Each account's own Gemini keys and today's voices, and where to get another key. Only variable names are shown. */
+function AiVoiceKeySettings() {
+  const env = projectEnv();
+  const duplicates = duplicateAiVoiceKeys(env);
+  const accounts = AI_VOICE_ACCOUNTS.map((account) => ({ account, keys: aiVoiceKeys(account, env) }));
+  const counts = accounts.map(({ account, keys }) => `${AI_VOICE_ACCOUNT_LABEL[account]} ${keys.length} kunci`).join(' · ');
+  return (
+    <Collapsible id="kunci-suara" judul="🔑 Jatah suara AI" ringkasan={duplicates.length ? `${counts} · ⚠️ ada kunci kembar` : counts}>
+      {accounts.map(({ account, keys }) => (
+        <div key={account} className="kecil">
+          <b>{AI_VOICE_ACCOUNT_LABEL[account]}</b>: {keys.length ? keys.map((key) => key.env).join(', ') : `belum ada kunci (${aiVoiceKeyEnv(account, 1)})`}
+          {keys.length ? (
+            <div className="muted">
+              Hari ini: {aiVoiceUsageSummary(combineAiVoiceUsage(keys.map(({ slot }) => aiVoiceUsage(new Date(), account, slot))), keys.length)}
+            </div>
+          ) : null}
+        </div>
+      ))}
+      {duplicates.map((key) => (
+        <span key={key.env} className="kecil peringatan">
+          ⚠️ {key.env} isinya sama dengan {key.sameAs}, jadi tidak dipakai. Ganti dengan kunci dari proyek lain.
+        </span>
+      ))}
+      <p className="muted kecil" style={{ margin: 0 }}>
+        Kids dan Journey tidak pernah berbagi kunci. Tambah jatah: buat kunci di{' '}
+        <a href="https://aistudio.google.com/apikey" target="_blank" rel="noreferrer">
+          aistudio.google.com/apikey
+        </a>{' '}
+        dalam <b>proyek yang berbeda</b> (Google menghitung jatah per proyek) dan tanpa akun penagihan, lalu isi di <code>.env</code> sebagai{' '}
+        <code>{aiVoiceKeyEnv('channel', BACKUP_KEY_SLOT)}</code> (Kids) atau <code>{aiVoiceKeyEnv('journey', BACKUP_KEY_SLOT)}</code> (Journey). Jatah terisi
+        lagi {quotaResetText(new Date(), loadConfig().timeZone)}.
+      </p>
     </Collapsible>
   );
 }
