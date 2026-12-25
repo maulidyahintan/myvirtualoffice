@@ -88,6 +88,8 @@ import { brushingMotion } from './brushingTeeth';
 import { BrushingSink, MouthFoam, RinseCup, Toothbrush } from './BrushingSink';
 import { washingHandsMotion } from './washingHands';
 import { WashingHand, WashingSink } from './WashingSink';
+import { wipingArms as napkinWipingArms, wipingLook } from './wipingHandsWithNapkin';
+import { ChairBack, ChairSeat, DiningTable, NapkinHand, SoilStains } from './NapkinWiping';
 
 /** Without a known start the cake has already been caught and the sigh of relief is over. */
 const CAKE_CAUGHT = Number.POSITIVE_INFINITY;
@@ -491,6 +493,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       const { kiri, kanan } = washingHandsMotion(r.actionFrames ?? f, r.lihatX);
       return { kiri, kanan };
     }
+    case 'wiping-hands-with-napkin':
+      return napkinWipingArms(r.actionFrames ?? f);
     case 'putting-toys-in-box':
       return tidyingArms(r.actionFrames ?? TOYS_PUT_AWAY);
     case 'climbing-off-bed-carefully':
@@ -850,6 +854,15 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     gazeX = washing.gazeX;
     gazeDown = washing.gazeY;
   }
+  // wiping the hands under the dining table: bowed over them, now and then glancing sideways at Mother
+  const napkinFrames = r.action === 'wiping-hands-with-napkin' ? (r.actionFrames ?? f) : null;
+  if (napkinFrames !== null) {
+    const look = wipingLook(napkinFrames, r.lihatX);
+    miring += look.headTiltDeg;
+    turun += look.headDuckPx;
+    gazeX = look.gazeX;
+    gazeDown = look.gazeY;
+  }
   // putting the toys away: squatting low, the eyes on the busy hand, then standing up with a satisfied nod
   const tidyFrames = r.action === 'putting-toys-in-box' ? (r.actionFrames ?? TOYS_PUT_AWAY) : null;
   const tidy = tidyFrames === null ? null : tidyLook(tidyFrames);
@@ -1023,6 +1036,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   const frontHandHeld = shoo ? <SandShovel angleDeg={pose.kanan.bahu + pose.kanan.siku} /> : frontHandArt;
   let backHandArt = brushing ? <RinseCup /> : washingHandArt(r);
   if (slipFrames !== null) backHandArt = <HeldUmbrella />;
+  if (napkinFrames !== null) backHandArt = <SoilStains />;
   const muddyPalm = wipeFrames === null ? null : <DirtyPalm amount={palmDirt(wipeFrames)} />;
   // hands Mother checks turn over slowly, showing the chocolate on the fingers
   const checkedHand = r.action === 'checking-child-hands' ? <ChocolateHand flip={handFlip(r.actionFrames ?? CHECK_FLIP_END)} skin={k.kulit} outline={k.garis} /> : undefined;
@@ -1095,6 +1109,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {brushing ? <BrushingSink /> : null}
       {boatFrames === null ? null : <BedsidePillow />}
       {boatFrames !== null && isBoatPlaced(boatFrames) ? <PlacedPaperBoat x={PLACED_BOAT_POINT.x} y={PLACED_BOAT_POINT.y} /> : null}
+      {napkinFrames === null ? null : <ChairBack />}
 
       {/* kaki & sandal */}
       {wudhu ? <BareLegs k={k} id={id} footLiftPx={wudhu.footLiftPx} /> : null}
@@ -1109,6 +1124,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
         </g>
       ))}
 
+      {napkinFrames === null ? null : <ChairSeat />}
       {puff === null ? null : <StampPuff progress={puff} />}
       {cross ? <AntRow f={f} /> : null}
 
@@ -1221,6 +1237,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       {holdFrames !== null && r.armHoldFrames !== undefined ? <HeldFriendArm elapsed={holdFrames} leanDeg={holdLeanDeg} clipId={`panel-${id}`} /> : null}
       {backArmInFront ? tangan(false) : null}
       {sheepish ? null : tangan(true)}
+      {napkinFrames === null ? null : <DiningTable />}
       {hideFrames === null ? null : <HeldToothbrush elapsed={hideFrames} palm={frontPalmTarget(hideFrames)} />}
       {windowFrames === null ? null : <WetWindowPane f={f} elapsed={windowFrames} arms={pose} shoulderDropPx={shoulderDrop} skin={k.kulit} outline={k.garis} />}
       {tidyFrames === null ? null : <ToyBoxFront elapsed={tidyFrames} />}
@@ -1372,6 +1389,7 @@ export function heldItemArt(r: RigProps): React.ReactNode {
   if (r.action === 'eating-rice-right-hand') return <RiceSpoon elapsed={r.actionFrames ?? r.f} />;
   if (r.action === 'writing-schedule') return <Crayon color={crayonColor(r.actionFrames ?? r.f)} />;
   if (r.action === 'brushing-teeth') return <Toothbrush elapsed={r.actionFrames ?? r.f} />;
+  if (r.action === 'wiping-hands-with-napkin') return <NapkinHand elapsed={r.actionFrames ?? r.f} />;
   if (r.action === 'holding-paper-boat') return isBoatPlaced(r.actionFrames ?? r.f) ? null : <PaperBoat />;
   return washingHandArt(r);
 }
