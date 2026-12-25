@@ -412,6 +412,11 @@ oleh template animasi Remotion milik channel.
   lutut pelan tiga kali sambil berhitung "1, 2, 3", lalu melompat kecil dan mendarat lembut di kasur yang memantul
   pelan; kasur dan angka hitungannya IKUT TERGAMBAR, expression "happy"). Cocok di bedroom-night saat Mamas terlalu
   bersemangat sebelum tidur, sebelum Ibu mengajaknya tenang, berdoa, dan berbaring.
+- Mamas saja: `hiding-toothbrush-under-pillow` (berdiri di balik kasur memegang sikat gigi biru, melirik ke kanan dan
+  ke kiri seolah takut ketahuan, mengangkat ujung bantal, diam-diam menyelipkan sikat gigi di bawahnya, lalu
+  menepuk-nepuk bantal supaya rapi lagi; kasur, bantal dan sikat giginya IKUT TERGAMBAR, expression "thinking" atau
+  "happy"). Cocok di bedroom-night saat Mamas malas menggosok gigi sebelum tidur dan menyembunyikan sikat giginya,
+  sebelum Ibu mengajaknya jujur dan merawat gigi.
 - Mamas saja: `climbing-slide-ladder` (memanjat tangga perosotan yang tinggi pelan-pelan satu anak tangga demi satu,
   kedua tangan berpegangan erat pada pegangan tangga, sesekali menoleh ke bawah lalu naik lagi; tangga dan
   perosotannya IKUT TERGAMBAR, expression "calm", "thinking" atau "happy"). Cocok di playground untuk cerita berani
