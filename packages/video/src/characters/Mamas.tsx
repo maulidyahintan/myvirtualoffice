@@ -100,6 +100,8 @@ import { RiceMeal, RiceSpoon } from './RiceMeal';
 
 import { climbLook, climbTransform, climbingArms } from './climbingOffBed';
 import { BedEdge, TrailingBlanket } from './BedEdge';
+import { frontFootLiftPx, ladderArms, ladderLook, ladderTransform } from './climbingSlideLadder';
+import { SlideLadder } from './SlideLadder';
 import { bedJumpArms, bedJumpLook, bedJumpTransform } from './jumpingOnBed';
 import { CountedNumber, JumpingBed } from './JumpingBed';
 import { CHECK_FLIP_END, checkedChildArms, handFlip } from './checkingHands';
@@ -119,6 +121,9 @@ import { PLACED_BOAT_POINT, boatArms, boatLook, isBoatPlaced } from './holdingPa
 import { BedsidePillow, PaperBoat, PlacedPaperBoat } from './PaperBoat';
 import { isSquatting, runHome, slipBodyTransform, slipLook, slippingPaperArms, squatTimelineFrames } from './slippingPaper';
 import { FrontDoor, HeldUmbrella, SlippedPaper } from './FrontDoorNote';
+import { hasLanded, slideLook, slideTransform, slidingArms } from './slidingDownSlide';
+import { PlaygroundSlide, SandPatch, SandPuff } from './Slide';
+import { ChildOnSlideTop } from './SlideTop';
 
 /** The usual short sleeve of the shirt over the upper arm (rig px). */
 const SLEEVE_PX = 36;
@@ -483,6 +488,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return tidyingArms(r.actionFrames ?? TOYS_PUT_AWAY);
     case 'climbing-off-bed-carefully':
       return climbingArms(r.actionFrames ?? f);
+    case 'climbing-slide-ladder':
+      return ladderArms(r.actionFrames ?? f);
     case 'jumping-on-bed':
       return bedJumpArms(r.actionFrames ?? f, f);
     case 'digging-pot-with-spoon':
@@ -501,6 +508,8 @@ function poseMamas(r: RigProps): { kiri: ArmPose; kanan: ArmPose } {
       return dizzyArms(r.actionFrames ?? f);
     case 'slipping-paper-under-door':
       return slippingPaperArms(r.actionFrames ?? f);
+    case 'sliding-down-slide':
+      return slidingArms(r.actionFrames ?? f, f);
     // Mother checks his hands: both arms follow her hand up (the action is hers, passed on to the child)
     case 'checking-child-hands':
       return checkedChildArms(r.actionFrames ?? CHECK_FLIP_END);
@@ -566,6 +575,8 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   if (r.action === 'performing-salah' || r.action === 'praying-hastily') {
     return <PrayingChild k={k} id={id} elapsed={r.actionFrames ?? f} hasty={r.action === 'praying-hastily'} />;
   }
+  // at the top of the slide he is drawn from the side, legs stretched out along the chute
+  if (r.action === 'sitting-on-slide-top') return <ChildOnSlideTop k={k} id={id} elapsed={r.actionFrames ?? f} headwear={headwear} />;
   const pose = poseMamas(r);
   // opening the front door: the left arm stretches out to the handle
   if (r.action === 'opening-door') pose.kiri = mixPose(pose.kiri, CHILD_DOOR_REACH, r.reach ?? 0);
@@ -616,7 +627,9 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   }
   // holding the get-well paper boat he sits on the bed, the pillow beside him
   const boatFrames = r.action === 'holding-paper-boat' ? (r.actionFrames ?? f) : null;
-  const sitting = huggingKnees || underBlanket || stacking || drawing !== null || schedule !== null || yawn !== null || tvFrames !== null || duck !== null || meal !== null || boatFrames !== null;
+  // sliding down the slide he sits on the chute, knees up, then on the sand
+  const slideFrames = r.action === 'sliding-down-slide' ? (r.actionFrames ?? f) : null;
+  const sitting = huggingKnees || underBlanket || stacking || drawing !== null || schedule !== null || yawn !== null || tvFrames !== null || duck !== null || meal !== null || boatFrames !== null || slideFrames !== null;
   const craving = r.action === 'craving';
   const blocksCollapsing = r.action === 'blocks-collapsing';
   // looking down: sad, reading, hugging the knees; a little down at the treat or the blocks
@@ -658,6 +671,14 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   if (drawing) turun += drawing.dropPx;
   let bodyTransform = sitting ? 'translate(0 64)' : undefined;
   if (pointingBee) bodyTransform = leanTransform(leanAngle(beeElapsed, f));
+  // down the chute leaning back a little, growing as he comes closer, then sitting on the sand
+  if (slideFrames !== null) {
+    const look = slideLook(slideFrames);
+    bodyTransform = slideTransform(slideFrames, f);
+    miring += look.headTiltDeg;
+    gazeX = look.gazeX;
+    gazeDown = look.gazeY;
+  }
   if (tvFrames !== null) {
     bodyTransform = tvBodyTransform(tvFrames);
     turun += tvHeadDuckPx(tvFrames);
@@ -830,6 +851,16 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     gazeX = look.gazeX;
     gazeDown = look.gazeY;
   }
+  // climbing the slide ladder rung by rung, holding the rails, now and then looking down at the ground
+  const ladderFrames = r.action === 'climbing-slide-ladder' ? (r.actionFrames ?? f) : null;
+  if (ladderFrames !== null) {
+    const look = ladderLook(ladderFrames);
+    bodyTransform = ladderTransform(ladderFrames);
+    miring += look.headTiltDeg;
+    turun += look.headDuckPx;
+    gazeX = 0;
+    gazeDown = look.gazeY;
+  }
   // jumping on the bed: up on the mattress, bending the knees while counting, then a small hop; eyes on the window
   const bedJumpFrames = r.action === 'jumping-on-bed' ? (r.actionFrames ?? f) : null;
   if (bedJumpFrames !== null) {
@@ -912,7 +943,8 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
     gazeDown = look.gazeY;
   }
   const slipSquatting = slipFrames !== null && isSquatting(slipFrames);
-  const stampPx = stamping ? stampLiftPx(sulkFrames) : 0;
+  // the front leg lifts: stamping in annoyance, or stepping up onto the next rung of the ladder
+  const stampPx = (stamping ? stampLiftPx(sulkFrames) : 0) + (ladderFrames === null ? 0 : frontFootLiftPx(ladderFrames));
   const puff = stamping ? stampPuff(sulkFrames) : null;
   const shoulderDrop = (sulk?.shoulderDropPx ?? 0) - (annoyed ? annoyedShoulderRaisePx(sulkFrames) : 0) - (dipperFrames === null ? 0 : shoulderRaisePx(dipperFrames)) - (yawnFrames === null ? 0 : yawnShoulderLiftPx(yawnFrames)) + (relief?.shoulderDropPx ?? 0) + (windowFrames === null ? 0 : windowShoulderDropPx(windowFrames, f));
   const frontShoulderLift =(scratching ? SCRATCH_SHOULDER_LIFT_PX : 0) - (wudhu?.shoulderDropPx ?? 0) + (sky?.shoulderLiftPx ?? 0) + (overFence?.shoulderLiftPx ?? 0) + (wave?.shoulderLiftPx ?? 0) + (shoo?.shoulderLiftPx ?? 0) + (duck?.shoulderLiftPx ?? 0) + (dizzy?.shoulderLiftPx ?? 0);
@@ -941,6 +973,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
   if (tidy?.satisfied) faceExpression = 'happy';
   if (washing && washing.proud > PROUD_SMILE_FROM) faceExpression = 'happy';
   if (petFrames !== null || boatFrames !== null) faceExpression = 'happy';
+  if (slideFrames !== null && hasLanded(slideFrames)) faceExpression = 'happy';
   if (sockFrames !== null && isSockOff(sockFrames)) faceExpression = 'happy';
   let faceMouth = yawnFrames === null ? r.mulut : yawnMouth(r.mulut, yawnFrames);
   // eating: the mouth opens round for the spoon, then chews softly (while talking it follows the words)
@@ -1056,7 +1089,7 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       <ShirtShading light={k.bajuTerang} dark={k.bajuGelap} />
 
       {r.action === 'wearing-backpack' ? <BackpackStraps /> : null}
-      {huggingKnees || underBlanket || yawn || duck || boatFrames !== null ? <SittingLegs k={k} id={id} /> : null}
+      {huggingKnees || underBlanket || yawn || duck || boatFrames !== null || slideFrames !== null ? <SittingLegs k={k} id={id} /> : null}
       {swingFrames === null ? null : <SwingSeat />}
       {swingFrames === null ? null : <SwingLegs k={k} id={id} shinDeg={shinAngle(swingFrames)} />}
       {craving ? <CravingTreat item={r.heldItem ?? 'chocolate-cake'} f={f} /> : null}
@@ -1239,12 +1272,30 @@ export const Child: React.FC<RigProps & { look: ChildPalette; outfit: ChildOutfi
       </g>
     );
   }
+  if (ladderFrames !== null) {
+    return (
+      <g>
+        <SlideLadder />
+        {body}
+      </g>
+    );
+  }
   if (bedJumpFrames !== null) {
     return (
       <g>
         <JumpingBed elapsed={bedJumpFrames} />
         {body}
         <CountedNumber elapsed={bedJumpFrames} />
+      </g>
+    );
+  }
+  if (slideFrames !== null) {
+    return (
+      <g>
+        <SandPatch />
+        <PlaygroundSlide />
+        {body}
+        <SandPuff elapsed={slideFrames} />
       </g>
     );
   }
