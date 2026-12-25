@@ -66,3 +66,18 @@ export function createJourneyIdeaPost(idea: JourneyIdea, by: string, now = Date.
   const time = new Date(now).toISOString();
   return saveJourneyPost({ id: journeyId(idea.theme, now), status: 'idea', created: time, updated: time, idea, log: [{ time, by, message: `Ide: ${idea.feeling}` }] });
 }
+
+/** Save a long YouTube video post that tells a reel's theme in full, waiting to be written; `by` is who asked for it. */
+export function createLongJourneyPost(source: JourneyPost, by: string, now = Date.now()): JourneyPost {
+  const time = new Date(now).toISOString();
+  return saveJourneyPost({
+    id: journeyId(`panjang ${source.idea.theme}`, now),
+    status: 'idea',
+    format: 'long',
+    sourceId: source.id,
+    created: time,
+    updated: time,
+    idea: source.idea,
+    log: [{ time, by, message: `Video YouTube panjang dari reel "${source.script?.title ?? source.id}"` }],
+  });
+}

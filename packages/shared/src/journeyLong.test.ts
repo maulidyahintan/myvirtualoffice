@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { JourneyPost } from './journey.ts';
-import { LONG_VIDEO_QUEUE_SIZE, longVideoSources, longVideosInMaking, longVideosToStart, nextLongVideoSlot, nextLongVideoSource, projectedLongSlots, youtubeVideoId } from './journeyLong.ts';
+import { canBecomeLongVideo, longVideoOf, LONG_VIDEO_QUEUE_SIZE, longVideoSources, longVideosInMaking, longVideosToStart, nextLongVideoSlot, nextLongVideoSource, projectedLongSlots, youtubeVideoId } from './journeyLong.ts';
 
 const script = { title: 't', beats: [], evidences: [], slides: [], caption: '', hashtags: [], shortTitle: 's' };
 type P = Pick<JourneyPost, 'id' | 'status' | 'scheduledFor' | 'format' | 'sourceId' | 'script' | 'created' | 'youtubeViews' | 'compilation'>;
@@ -41,6 +41,28 @@ describe('projectedLongSlots', () => {
   it('leaves out reels and the long videos that are done or failed', () => {
     const done = (['ready', 'posted', 'rejected', 'failed'] as const).map((status) => long(status, { status, scheduledFor: '2026-12-01T16:00' }));
     expect(slots([...done, post('reel', { status: 'needs_review' })])).toEqual([]);
+  });
+});
+
+describe('canBecomeLongVideo', () => {
+  it('accepts an approved reel with a script only', () => {
+    expect(canBecomeLongVideo(post('ready'))).toBe(true);
+    expect(canBecomeLongVideo(post('posted', { status: 'posted' }))).toBe(true);
+    expect(canBecomeLongVideo(post('waiting', { status: 'needs_review' }))).toBe(false);
+    expect(canBecomeLongVideo(post('unwritten', { script: undefined }))).toBe(false);
+    expect(canBecomeLongVideo(post('long', { format: 'long' }))).toBe(false);
+  });
+});
+
+describe('longVideoOf', () => {
+  const long = (id: string, over: Partial<P> = {}) => post(id, { format: 'long', sourceId: 'reel', ...over });
+
+  it("finds the reel's long video, a failed one too", () => {
+    expect(longVideoOf('reel', [post('reel'), long('other', { sourceId: 'x' }), long('mine', { status: 'failed' })])?.id).toBe('mine');
+  });
+
+  it('finds none when it was rejected, so another can be made', () => {
+    expect(longVideoOf('reel', [long('mine', { status: 'rejected' })])).toBeUndefined();
   });
 });
 

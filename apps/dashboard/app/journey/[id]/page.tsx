@@ -19,6 +19,8 @@ import {
   journeyDriveMarker,
   journeyScriptProblems,
   isLongJourney,
+  canBecomeLongVideo,
+  longVideoOf,
   nextLongVideoSlot,
   scriptFieldName,
   SCRIPT_FIELD_MAX_CHARS,
@@ -52,6 +54,7 @@ import {
   approveJourneyScript,
   deleteJourney,
   isDriveConnected,
+  makeLongVideoFromReel,
   reanimateJourney,
   rejectJourney,
   rerenderJourney,
@@ -450,6 +453,34 @@ function RecordLink({ post }: { post: JourneyPost }) {
   );
 }
 
+/** From an approved reel: make its long YouTube video, or open the one it already has. */
+function LongVideoPanel({ reel }: { reel: JourneyPost }) {
+  if (!canBecomeLongVideo(reel)) return null;
+  const video = longVideoOf(reel.id, listJourneyPosts());
+  return (
+    <div className="panel row kecil" style={{ justifyContent: 'space-between', gap: 8 }}>
+      <div className="stack" style={{ gap: 4 }}>
+        <b>🎞️ Video panjang YouTube (16:9, 3–5 menit)</b>
+        <span className="muted">
+          {video
+            ? `Sudah ada dari reel ini: ${JOURNEY_STATUS_LABEL[video.status]}`
+            : 'Tema reel ini diceritakan lebih lengkap. Naskahnya ditulis dulu, lalu menunggu kamu periksa sebelum dibuat suara & videonya.'}
+        </span>
+      </div>
+      {video ? (
+        <Link className="tombol sekunder" href={`/journey/${video.id}`}>
+          🎞️ Buka video panjangnya
+        </Link>
+      ) : (
+        <form action={makeLongVideoFromReel}>
+          <IdField id={reel.id} />
+          <SubmitButton teksProses="Memulai…">🎞️ Buat video panjang dari reel ini</SubmitButton>
+        </form>
+      )}
+    </div>
+  );
+}
+
 function OwnerActions({ post, busy }: { post: JourneyPost; busy: boolean }) {
   if (busy) return <p className="muted">⏳ {JOURNEY_STATUS_LABEL[post.status]} Halaman ini menyegarkan sendiri.</p>;
   const reject = (
@@ -602,6 +633,7 @@ export default async function JourneyPostPage({ params }: { params: Promise<{ id
         </div>
       ) : null}
       <OwnerActions post={post} busy={busy} />
+      <LongVideoPanel reel={post} />
       {showSchedule ? <YoutubeSlot post={post} slot={slot} /> : null}
       {showPlatforms ? <DrivePanel post={post} connected={driveConnected} uploading={uploading} /> : null}
       {showManualPosting ? <CalendarPanel post={post} connected={driveConnected} busy={uploading} /> : null}

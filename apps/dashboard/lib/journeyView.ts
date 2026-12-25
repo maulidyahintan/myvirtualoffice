@@ -105,7 +105,7 @@ export const LONG_VIDEO_MARK: Record<LongVideoMark, { icon: string; title: strin
   posted: { icon: '✅ Panjang', title: 'Video panjangnya sudah tayang' },
   making: { icon: '⏳ Panjang', title: 'Video panjangnya sedang dibuat' },
   rejected: { icon: '🚫 Panjang', title: 'Video panjangnya ditolak' },
-  none: { icon: '○ Panjang', title: 'Belum ada video panjang' },
+  none: { icon: '○ Panjang', title: 'Belum ada video panjang; buka reelnya untuk membuatnya' },
 };
 
 type MarkedPost = { id: string; status: string; format?: string; sourceId?: string };

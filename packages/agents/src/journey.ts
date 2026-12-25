@@ -3,14 +3,13 @@
 // revisions, then waits for the owner to check its sources before it is voiced and rendered.
 import {
   createJourneyIdeaPost,
+  createLongJourneyPost,
   JOURNEY_VOICE_LABEL,
   getJourneyPost,
   isLongJourney,
-  journeyId,
   longVideoSources,
   longVideosToStart,
   nextLongVideoSource,
-  saveJourneyPost,
   stockPhraseProblems,
   journeyScriptProblems,
   listJourneyPosts,
@@ -211,24 +210,9 @@ export async function makeJourneyPosts(count: number): Promise<JourneyPost[]> {
   return written;
 }
 
-/** A long YouTube video post that tells a reel's theme in full, waiting to be written. */
-export function createLongJourneyPost(source: JourneyPost, now = Date.now()): JourneyPost {
-  const time = new Date(now).toISOString();
-  return saveJourneyPost({
-    id: journeyId(`panjang ${source.idea.theme}`, now),
-    status: 'idea',
-    format: 'long',
-    sourceId: source.id,
-    created: time,
-    updated: time,
-    idea: source.idea,
-    log: [{ time, by: 'orchestrator', message: `Video YouTube panjang dari reel "${source.script?.title ?? source.id}"` }],
-  });
-}
-
 /** Write a long video from `source`'s theme; a failure marks it failed (it keeps its place in the queue) and is thrown. */
 async function writeLongVideo(source: JourneyPost, now: number): Promise<JourneyPost> {
-  const post = createLongJourneyPost(source, now);
+  const post = createLongJourneyPost(source, 'orchestrator', now);
   try {
     return await writeJourney(post.id);
   } catch (error) {

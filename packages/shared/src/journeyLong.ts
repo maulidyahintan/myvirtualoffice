@@ -78,7 +78,7 @@ export function longVideoSources<P extends SourcePost>(posts: readonly P[], coun
   const used = new Set(posts.filter(isLongJourney).map((p) => p.sourceId));
   const views = (p: P) => p.youtubeViews?.count ?? 0;
   return posts
-    .filter((p) => !isLongJourney(p) && p.script && p.scheduledFor && (p.status === 'ready' || p.status === 'posted') && !used.has(p.id))
+    .filter((p) => canBecomeLongVideo(p) && p.scheduledFor && !used.has(p.id))
     .sort((a, b) => views(b) - views(a) || a.scheduledFor!.localeCompare(b.scheduledFor!))
     .slice(0, Math.max(0, count));
 }
@@ -86,6 +86,16 @@ export function longVideoSources<P extends SourcePost>(posts: readonly P[], coun
 /** The reel whose theme the next long video tells (see longVideoSources). */
 export function nextLongVideoSource<P extends SourcePost>(posts: readonly P[]): P | undefined {
   return longVideoSources(posts, 1)[0];
+}
+
+/** Whether a long video can be made from this post: an approved reel with its script. */
+export function canBecomeLongVideo(post: Pick<JourneyPost, 'status' | 'format' | 'script'>): boolean {
+  return !isLongJourney(post) && Boolean(post.script) && (post.status === 'ready' || post.status === 'posted');
+}
+
+/** The long video already made (or being made) from a reel; a rejected one doesn't count, so another can be made. */
+export function longVideoOf<P extends Pick<JourneyPost, 'status' | 'format' | 'sourceId'>>(reelId: string, posts: readonly P[]): P | undefined {
+  return posts.find((p) => isLongJourney(p) && p.sourceId === reelId && p.status !== 'rejected');
 }
 
 const YOUTUBE_VIDEO_ID = /(?:youtube\.com\/(?:shorts\/|watch\?(?:.*&)?v=)|youtu\.be\/)([\w-]{11})/;

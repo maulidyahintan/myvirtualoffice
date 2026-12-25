@@ -19,6 +19,9 @@ import {
   nextCarouselTime,
   nextReelSlot,
   createJourneyIdeaPost,
+  createLongJourneyPost,
+  canBecomeLongVideo,
+  longVideoOf,
   createJourneyCompilation,
   isEditableScriptField,
   scriptChanged,
@@ -155,6 +158,22 @@ export async function writeJourneyIdea(form: FormData) {
   setJourneyStatus(post.id, 'writing', 'pemilik', 'Ide dipilih; mulai ditulis');
   startForPost(post.id, 'journey-tulis');
   refresh(post.id);
+}
+
+/**
+ * The owner wants a long YouTube video from this reel: have its script written, and open its page. A reel that
+ * already has one opens that one instead, so a double click never makes two.
+ */
+export async function makeLongVideoFromReel(form: FormData) {
+  const reel = getJourneyPost(text(form, 'id'));
+  if (!reel || !canBecomeLongVideo(reel)) return;
+  const existing = longVideoOf(reel.id, listJourneyPosts());
+  if (existing) redirect(`/journey/${existing.id}`);
+  const video = createLongJourneyPost(reel, 'pemilik');
+  setJourneyStatus(video.id, 'writing', 'pemilik', 'Diminta dari halaman reel; mulai ditulis');
+  startForPost(video.id, 'journey-tulis');
+  refresh(reel.id);
+  redirect(`/journey/${video.id}`);
 }
 
 /** The owner checked the script and its sources: voice and render it. */
