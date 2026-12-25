@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { JourneyPost } from './journey.ts';
-import { LONG_VIDEO_QUEUE_SIZE, longVideoSources, longVideosInMaking, longVideosToStart, nextLongVideoSlot, nextLongVideoSource, youtubeVideoId } from './journeyLong.ts';
+import { LONG_VIDEO_QUEUE_SIZE, longVideoSources, longVideosInMaking, longVideosToStart, nextLongVideoSlot, nextLongVideoSource, projectedLongSlots, youtubeVideoId } from './journeyLong.ts';
 
 const script = { title: 't', beats: [], evidences: [], slides: [], caption: '', hashtags: [], shortTitle: 's' };
 type P = Pick<JourneyPost, 'id' | 'status' | 'scheduledFor' | 'format' | 'sourceId' | 'script' | 'created' | 'youtubeViews' | 'compilation'>;
@@ -13,6 +13,34 @@ describe('nextLongVideoSlot', () => {
     const held = [post('a', { format: 'long', scheduledFor: '2026-12-22T16:00' }), post('reel', { scheduledFor: '2026-12-23T16:00' })];
     expect(nextLongVideoSlot(held, '2026-12-22T09:00')).toBe('2026-12-23T16:00');
     expect(nextLongVideoSlot(held, '2026-12-22T09:00', 'a')).toBe('2026-12-22T16:00');
+  });
+});
+
+describe('projectedLongSlots', () => {
+  const long = (id: string, over: Partial<P> = {}) => post(id, { format: 'long', scheduledFor: undefined, status: 'needs_review', ...over });
+  const slots = (posts: P[], now = '2026-12-22T09:00') => projectedLongSlots(posts, now).map(({ post: p, slot }) => [p.id, slot]);
+
+  it('gives each long video its own day at 16:00: watchable ones first, then those still being made', () => {
+    const posts = [
+      long('making', { status: 'rendering', created: '2026-12-20T01:00:00Z' }),
+      long('newer', { created: '2026-12-21T02:00:00Z' }),
+      long('older', { created: '2026-12-21T01:00:00Z' }),
+    ];
+    expect(slots(posts)).toEqual([
+      ['older', '2026-12-22T16:00'],
+      ['newer', '2026-12-23T16:00'],
+      ['making', '2026-12-24T16:00'],
+    ]);
+  });
+
+  it('skips the days held by an approved long video and a slot already passed', () => {
+    const posts = [long('approved', { status: 'ready', scheduledFor: '2026-12-23T16:00' }), long('waiting')];
+    expect(slots(posts, '2026-12-22T17:00')).toEqual([['waiting', '2026-12-24T16:00']]);
+  });
+
+  it('leaves out reels and the long videos that are done or failed', () => {
+    const done = (['ready', 'posted', 'rejected', 'failed'] as const).map((status) => long(status, { status, scheduledFor: '2026-12-01T16:00' }));
+    expect(slots([...done, post('reel', { status: 'needs_review' })])).toEqual([]);
   });
 });
 

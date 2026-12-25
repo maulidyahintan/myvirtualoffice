@@ -2,7 +2,7 @@
 // with the story, the evidence explained and the steps spelled out. The reels most watched on YouTube go first, and
 // two long videos are always in the making ahead of the last one posted. Pure, so it is tested without files.
 import { isLongJourney, type JourneyPost, type JourneyStatus } from './journey.ts';
-import { addLocalDays } from './journeyPlanning.ts';
+import { addLocalDays, type ProjectedSlot } from './journeyPlanning.ts';
 
 /**
  * When the long video goes live on YouTube: late afternoon, two to three hours before the evening peak of long
@@ -22,6 +22,29 @@ export function nextLongVideoSlot(posts: readonly SlottedPost[], nowLocal: strin
     if (slot > nowLocal && !held.has(slot)) return slot;
   }
   return undefined;
+}
+
+/** A long video in these has its slot already, or will not get one unless the owner acts. */
+const NOT_PROJECTED_STATUSES: readonly JourneyStatus[] = ['ready', 'posted', 'rejected', 'failed'];
+
+/**
+ * The slots the long videos not approved yet would get, one a day at JOURNEY_LONG_TIME: the ones waiting to be
+ * watched first, then the ones still being made, each oldest first.
+ */
+export function projectedLongSlots<P extends SlottedPost & Pick<JourneyPost, 'created'>>(posts: readonly P[], nowLocal: string): ProjectedSlot<P>[] {
+  const isWaiting = (post: P) => post.status === 'needs_review';
+  const upcoming = posts
+    .filter((p) => isLongJourney(p) && !NOT_PROJECTED_STATUSES.includes(p.status))
+    .sort((a, b) => Number(isWaiting(b)) - Number(isWaiting(a)) || a.created.localeCompare(b.created));
+  const taken: SlottedPost[] = posts.filter((p) => p.status === 'ready' || p.status === 'posted');
+  const projected: ProjectedSlot<P>[] = [];
+  for (const post of upcoming) {
+    const slot = nextLongVideoSlot(taken, nowLocal);
+    if (!slot) break;
+    projected.push({ post, slot });
+    taken.push({ id: post.id, scheduledFor: slot, status: 'ready', format: 'long' });
+  }
+  return projected;
 }
 
 /** How many long videos are kept in the making: once one is posted, the next one is started. */
