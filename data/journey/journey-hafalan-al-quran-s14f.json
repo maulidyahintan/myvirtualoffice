@@ -2,7 +2,7 @@
   "id": "journey-hafalan-al-quran-s14f",
   "status": "ready",
   "created": "2026-12-21T10:55:16.911Z",
-  "updated": "2026-12-23T13:58:51.338Z",
+  "updated": "2026-12-23T15:02:41.263Z",
   "idea": {
     "theme": "hafalan al quran",
     "feeling": "pernah ga sih kamu mikir ? alquran itu pedoman hidup muslim. tapi al quran yg…",
@@ -380,5 +380,9 @@
     },
     "syncedAt": "2026-12-23T13:58:51.338Z"
   },
-  "note": "Reel & carousel dirender ulang; status tetap"
+  "note": "Reel & carousel dirender ulang; status tetap",
+  "youtubeViews": {
+    "count": 424,
+    "at": "2026-12-23T15:02:41.036Z"
+  }
 }

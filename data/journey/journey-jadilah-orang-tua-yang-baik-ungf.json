@@ -2,7 +2,7 @@
   "id": "journey-jadilah-orang-tua-yang-baik-ungf",
   "status": "ready",
   "created": "2026-12-19T01:06:06.783Z",
-  "updated": "2026-12-23T14:01:55.334Z",
+  "updated": "2026-12-23T15:02:41.274Z",
   "idea": {
     "theme": "jadilah orang tua yang baik",
     "feeling": "pernah ga sih kamu pengen banget jadiin anak yg terbaik, pengen dia bisa ini…",
@@ -487,5 +487,9 @@
   "postingPlan": "evening",
   "carouselAt": "2026-12-24T12:00",
   "carouselPosted": {},
-  "note": "Reel & carousel dirender ulang; status tetap"
+  "note": "Reel & carousel dirender ulang; status tetap",
+  "youtubeViews": {
+    "count": 1199,
+    "at": "2026-12-23T15:02:41.036Z"
+  }
 }

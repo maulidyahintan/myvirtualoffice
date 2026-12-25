@@ -1,7 +1,7 @@
 {
   "id": "bulan-sabit-muncul-mamas-baca-doa-meliha-bf0d",
   "created": "2026-11-18T01:43:36.224Z",
-  "modified": "2026-12-20T08:11:09.016Z",
+  "modified": "2026-12-23T17:08:55.513Z",
   "status": "scheduled",
   "idea": {
     "title": "Bulan Sabit Muncul! Mamas Baca Doa Melihat Hilal",
@@ -556,7 +556,7 @@
     "0": "bulan-sabit-muncul-mamas-baca-doa-meliha-bf0d-adegan-1.mp4"
   },
   "retention": {
-    "measuredAt": "2026-12-20T07:09:33.710Z",
+    "measuredAt": "2026-12-23T17:07:49.222Z",
     "videoId": "tFw2c6sP05c",
     "videoSeconds": 78,
     "scenes": [
@@ -564,33 +564,33 @@
         "scene": 1,
         "start": 1.5,
         "end": 10.633333333333333,
-        "audienceStart": 1.443769230769231,
-        "audienceEnd": 0.9337478632478634,
-        "leftShare": 0.35325684787563416
+        "audienceStart": 1.4631000000000003,
+        "audienceEnd": 0.9499128205128206,
+        "leftShare": 0.3507533179462645
       },
       {
         "scene": 2,
         "start": 10.633333333333333,
         "end": 21.433333333333334,
-        "audienceStart": 0.9337478632478634,
-        "audienceEnd": 0.7255581196581197,
-        "leftShare": 0.2229614136578535
+        "audienceStart": 0.9499128205128206,
+        "audienceEnd": 0.7428145299145299,
+        "leftShare": 0.21801820769877223
       },
       {
         "scene": 3,
         "start": 21.433333333333334,
         "end": 52.4,
-        "audienceStart": 0.7255581196581197,
-        "audienceEnd": 0.5334615384615385,
-        "leftShare": 0.2647569863694673
+        "audienceStart": 0.7428145299145299,
+        "audienceEnd": 0.5542794871794872,
+        "leftShare": 0.25381173246131317
       },
       {
         "scene": 4,
         "start": 52.4,
         "end": 75.76666666666667,
-        "audienceStart": 0.5334615384615385,
-        "audienceEnd": 0.4708444444444444,
-        "leftShare": 0.11737883521589387
+        "audienceStart": 0.5542794871794872,
+        "audienceEnd": 0.491817094017094,
+        "leftShare": 0.11269115059667822
       }
     ]
   }

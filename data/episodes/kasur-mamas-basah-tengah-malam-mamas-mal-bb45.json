@@ -1,8 +1,8 @@
 {
   "id": "kasur-mamas-basah-tengah-malam-mamas-mal-bb45",
   "created": "2026-12-23T01:12:32.592Z",
-  "modified": "2026-12-23T01:12:32.592Z",
-  "status": "idea",
+  "modified": "2026-12-24T03:31:22.754Z",
+  "status": "needs_script_approval",
   "idea": {
     "title": "Kasur Mamas Basah Tengah Malam! Mamas Malu, Apakah Ibu Akan Marah?",
     "series": "kisah-sebelum-tidur",
@@ -17,12 +17,206 @@
       "Data channel: 'Takut Gelap? Ingat Allah Tidak Pernah Tidur' 94,8% ditonton"
     ]
   },
-  "revisionCount": 0,
+  "revisionCount": 1,
   "log": [
     {
       "time": "2026-12-23T01:12:32.592Z",
       "by": "riset",
       "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-24T03:28:39.543Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-24T03:28:40.380Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-24T03:29:48.151Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-24T03:29:48.641Z",
+      "by": "penulis",
+      "message": "Naskah 310 kata, kurang dari 350 kata — dikembangkan"
+    },
+    {
+      "time": "2026-12-24T03:29:48.642Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-24T03:30:47.400Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-24T03:30:47.836Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-24T03:31:22.395Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-24T03:31:22.754Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
     }
-  ]
+  ],
+  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "script": {
+    "title": "Kasur Mamas Basah Tengah Malam! Mamas Malu, Apakah Ibu Akan Marah?",
+    "summary": "Tengah malam Mamas terbangun dengan kasur basah. Awalnya ia mengira Mochi menumpahkan air minumnya, lalu sadar mungkin ia sendiri yang mengompol. Karena malu, Mamas menggosok kasur dengan handuk, tetapi basahnya malah melebar. Ia lalu menutupinya dengan selimut, tetapi badannya jadi dingin dan ia tidak bisa tidur. Akhirnya ia memanggil Ibu. Ibu tidak marah dan berjanji menjaga rahasia Mamas. Ibu menceritakan bagaimana Rasulullah ﷺ tidak memarahi orang Arab badui, malah memudahkan (HR. Bukhari no. 220), dan bahwa Allah tidak membebani seseorang melebihi kemampuannya (QS Al-Baqarah: 286). Mamas belajar kebiasaan sebelum tidur: pipis dulu, berwudhu, lalu berdoa. Ia juga belajar untuk tidak menertawakan teman yang mengalami hal yang sama. Saat sprei diganti, Mochi bersembunyi di bawahnya. Di akhir terungkap bahwa air mangkuk Mochi masih penuh. Mamas meminta maaf kepada Mochi dan tidak malu lagi.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Brr! Tengah malam, Mamas terbangun. Kasurnya basah dan dingin!",
+        "visualDirection": "bedroom-night: kamar remang dengan lampu tidur kecil, Mamas duduk kaget di atas kasur sambil memegang selimut."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Lho, kok basah? Itu ada mangkuk air Mochi di dekat kasur. Mochi! Kamu yang menumpahkan airnya, ya?",
+        "visualDirection": "bedroom-night: Mamas menunjuk mangkuk air kecil di lantai dekat kasur, Mochi tidur meringkuk di kursi."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mochi kaget. Ekornya mengembang seperti sikat botol. Lalu... gubrak! Mochi jatuh ke atas bantal kecil. Ia menguap lebar, lalu tidur lagi sambil telentang. Hihi!",
+        "visualDirection": "bedroom-night: Mochi terguling lucu dari kursi ke bantal di lantai, lalu tidur telentang dengan kaki ke atas."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas meraba celananya. Celananya juga basah. Jangan-jangan... Mamas yang mengompol? Pipi Mamas terasa panas. Mamas malu sekali. Ia mengambil handuk kecil, lalu menggosok kasur. Gosok, gosok, gosok... Eh, basahnya malah melebar! Mamas cepat-cepat menarik selimut, menutupi bagian yang basah.",
+        "visualDirection": "bedroom-night: Mamas menggosok kasur dengan handuk kecil, noda basah makin lebar, lalu ia menunduk malu sambil menarik selimut menutupinya."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Biar Ibu tidak tahu... Brr, tapi dingin sekali. Gatal juga. Mamas tidak bisa tidur. Ibu... Ibu... Tapi Ibu jangan marah, ya. Kasur Mamas basah.",
+        "visualDirection": "bedroom-night: Mamas meringkuk kedinginan di ujung kasur, pintu kamar terbuka pelan dan Ibu masuk membawa cahaya lampu lorong."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Sini, Sayang. Ibu tidak marah. Terima kasih Mas sudah memanggil Ibu. Mengompol itu bukan dosa. Anak kecil memang masih belajar. Wah, Mas tadi sampai menggosok pakai handuk, ya? Lain kali langsung panggil Ibu saja.",
+        "visualDirection": "bedroom-night: Ibu duduk di tepi kasur, melihat handuk kecil di lantai, lalu memeluk Mamas dengan lembut."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Benar, Bu? Tapi Mamas malu. Mamas kan sudah besar. Nanti Ibu cerita ke Ali, ya?",
+        "visualDirection": "bedroom-night: Mamas bersandar di pelukan Ibu, masih menunduk malu sambil memainkan ujung selimut."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Dulu, ada seorang Arab badui buang air kecil di dalam masjid. Orang-orang ingin memarahinya. Tapi Rasulullah bersabda, artinya: 'Biarkan dia. Siramlah dengan seember air. Kalian diutus untuk memudahkan, bukan untuk menyulitkan.' (HR. Bukhari)",
+        "visualDirection": "mosque: masjid sederhana dari kejauhan di bawah langit malam berbintang, tanpa tokoh, hanya cahaya lembut dari pintu masjid."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Rasulullah tidak marah, Mas. Yang kotor cukup dibersihkan. Kasur ini juga begitu. Dicuci, lalu bersih lagi. Soal Ali, Ibu tidak akan cerita. Ini rahasia kita berdua. Allah juga berfirman dalam Al-Qur'an. Yuk, Mas ikut baca.",
+        "visualDirection": "bedroom-night: Ibu mengusap kepala Mamas dan menaruh jari di depan kerudungnya seperti tanda rahasia, Mamas mulai mengangkat kepala."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Lā yukallifullāhu nafsan illā wus‘ahā.",
+        "visualDirection": "bedroom-night: Mamas duduk tegak di samping Ibu, membaca dengan suara pelan dan tenang."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, Allah tidak membebani seseorang melebihi kemampuannya. Allah tahu Mamas masih belajar. Jadi tidak usah malu, ya. Besok kita berusaha lagi.",
+        "visualDirection": "bedroom-night: Ibu menggenggam tangan Mamas, bahu Mamas mulai turun dan tubuhnya tampak lebih santai dan lega."
+      },
+      {
+        "type": "question",
+        "speaker": "narrator",
+        "narration": "Nah, adik-adik, menurut kalian, apa yang bisa Mamas lakukan sebelum tidur supaya tidak mengompol? Coba pikirkan dulu, ya...",
+        "visualDirection": "bedroom-night: Mamas memegang dagu sambil berpikir, Mochi di bantal ikut memiringkan kepala."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Kita ganti celana dulu, ya. Lalu Mas pipis sampai tuntas. Sesudah itu kita berwudhu. Besok, jangan banyak minum menjelang tidur. Pipis dulu, wudhu, lalu berdoa. Satu lagi, Mas. Kalau ada teman di sekolah yang mengompol, jangan ditertawakan. Bantu dia, panggil Bu Guru. Kita memudahkan, seperti Rasulullah.",
+        "visualDirection": "ablution: Ibu menemani Mamas yang sudah berganti celana, Mamas berwudhu dengan air segar di bawah cahaya lampu lembut."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Kembali ke kamar, Mamas membantu Ibu memasang sprei kering. Eh, Mochi menyelinap ke bawah sprei! Sprei menggembung, lalu berjalan sendiri. Meong! Hihi, Mochi! Sesudah rapi, Mamas berbaring. Yuk, adik-adik, ikut Mamas berdoa, ya!",
+        "visualDirection": "bedroom-night: Mamas dan Ibu memasang sprei bersih, sebuah gundukan berbulu oranye bergerak di bawah sprei lalu kepala Mochi menyembul keluar, kemudian Mamas berbaring rapi."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Bismika Allāhumma amūtu wa aḥyā.",
+        "visualDirection": "bedroom-night: Mamas menengadahkan tangan kecilnya sambil berbaring, suasana tenang dan hangat."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Sebelum memejamkan mata, Mamas melirik mangkuk Mochi. Airnya masih penuh! Ternyata Mochi tidak menumpahkan apa-apa. Mamas mengelus Mochi. 'Maaf ya, Mochi, Mamas salah sangka.' Mochi mendengkur pelan. Malam itu Mamas tidur tenang, tidak malu lagi.",
+        "visualDirection": "bedroom-night: mangkuk air Mochi terlihat penuh, Mamas mengelus Mochi yang bergelung di samping kasur, lampu tidur meredup."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "hadits",
+        "arabicText": "دَعُوهُ وَهَرِيقُوا عَلَى بَوْلِهِ سَجْلًا مِنْ مَاءٍ، أَوْ ذَنُوبًا مِنْ مَاءٍ، فَإِنَّمَا بُعِثْتُمْ مُيَسِّرِينَ، وَلَمْ تُبْعَثُوا مُعَسِّرِينَ",
+        "latin": "",
+        "translation": "Biarkan dia, dan siramlah bekas kencingnya dengan seember air. Sesungguhnya kalian diutus untuk memudahkan, bukan diutus untuk menyulitkan.",
+        "source": "HR. Bukhari no. 220, dari Abu Hurairah radhiyallahu 'anhu"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا",
+        "latin": "Lā yukallifullāhu nafsan illā wus‘ahā.",
+        "translation": "Allah tidak membebani seseorang melainkan sesuai dengan kesanggupannya.",
+        "source": "QS. Al-Baqarah (2): 286"
+      },
+      {
+        "type": "doa",
+        "arabicText": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+        "latin": "Bismika Allāhumma amūtu wa aḥyā.",
+        "translation": "Dengan nama-Mu, ya Allah, aku mati dan aku hidup.",
+        "source": "HR. Bukhari no. 6324, dari Hudzaifah bin al-Yaman radhiyallahu 'anhu (doa sebelum tidur)"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Secara umum naskah ini kuat. Panjangnya 393 kata dan alurnya mengalir. Scene 1 langsung masuk ke kejadian tanpa salam. Ada pertanyaan awal ('Ibu akan marah?' dan 'siapa yang membuat basah?') yang baru terjawab di akhir lewat mangkuk Mochi yang masih penuh. Perasaan Mamas jelas berubah dari malu menjadi lega. Doa dibungkus dengan masalah kecil Mamas, Mochi punya dua momen lucu, dan perilaku negatifnya selesai: menuduh Mochi dibalas dengan minta maaf, menutupi kasur membuat Mamas kedinginan lalu memanggil Ibu.",
+      "Pemisahan bacaan Arab sudah benar. Lafaz hadits tidak dibacakan dan hanya disebut artinya (scene 8). Ayat ada di scene 10 dan doa di scene 15, masing-masing berdiri sendiri, dibacakan oleh `mamas`, dan pengantar serta artinya berada di scene lain.",
+      "Tidak ada visual Nabi atau sahabat. Scene 8 hanya menampilkan masjid dari kejauhan tanpa tokoh, jadi sudah aman.",
+      "Saran fiqih (scene 13): sebelum berwudhu, sebutkan bahwa badan yang terkena ompol dibersihkan dulu. Contoh: 'Kita ganti celana dulu, ya. Badan Mas kita bersihkan dengan air.' Ini supaya anak tidak mengira wudhu saja cukup untuk menghilangkan najis.",
+      "Saran (scene 13): wudhu sebelum tidur adalah sunnah dari hadits al-Bara' bin 'Azib (HR. Bukhari no. 247, Muslim no. 2710). Bagus kalau ditambahkan ke daftar evidences supaya semua amalan ada sumbernya. Kalau tidak ditambahkan pun tidak menyalahi aturan, karena naskah tidak menyebut keutamaan wudhu.",
+      "Ada beberapa kalimat yang lebih dari 12 kata dan bisa dipecah. Scene 12: 'Nah, adik-adik. Menurut kalian, apa yang Mamas lakukan sebelum tidur? Supaya tidak mengompol?' Scene 8: pecah kalimat arti hadits menjadi dua.",
+      "Scene 8: di teks atau subtitle, tulis 'Rasulullah ﷺ'.",
+      "Visual scene 13: latar `ablution` sebaiknya diarahkan sebagai tempat wudhu di rumah pada malam hari, bukan di masjid, supaya Mamas dan Ibu tidak terlihat keluar rumah tengah malam."
+    ],
+    "humanCheck": [
+      "Dalil 1 (hadits): HR. Bukhari no. 220 dari Abu Hurairah. Teks Arab: 'دَعُوهُ وَهَرِيقُوا عَلَى بَوْلِهِ سَجْلًا مِنْ مَاءٍ، أَوْ ذَنُوبًا مِنْ مَاءٍ، فَإِنَّمَا بُعِثْتُمْ مُيَسِّرِينَ، وَلَمْ تُبْعَثُوا مُعَسِّرِينَ'. Artinya: 'Biarkan dia, dan siramlah bekas kencingnya dengan seember air. Sesungguhnya kalian diutus untuk memudahkan, bukan diutus untuk menyulitkan.' Cek nomor dan lafaznya. Cek juga apakah ringkasan arti di narasi scene 8 sudah setia pada hadits.",
+      "Dalil 2 (ayat): QS. Al-Baqarah (2): 286. Teks: 'لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا'. Latin: 'Lā yukallifullāhu nafsan illā wus‘ahā'. Artinya: 'Allah tidak membebani seseorang melainkan sesuai dengan kesanggupannya.' Cek teks dan transliterasinya.",
+      "Dalil 3 (doa): HR. Bukhari no. 6324 dari Hudzaifah bin al-Yaman. Teks: 'بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا'. Latin: 'Bismika Allāhumma amūtu wa aḥyā'. Artinya: 'Dengan nama-Mu, ya Allah, aku mati dan aku hidup.' Cek nomor haditsnya dan pastikan pelafalan audio jelas.",
+      "Cek apakah pemilik channel nyaman memakai kisah Arab badui yang buang air kecil di masjid untuk penonton usia 4–6 tahun, dan apakah kisah ini pas sebagai analogi untuk mengompol. Konteks aslinya adalah kelembutan terhadap orang yang belum tahu, bukan tentang anak kecil.",
+      "Cek apakah ayat QS 2:286 pas dipakai untuk anak yang belum mukallaf, di sini sebagai penghibur bahwa Allah tahu Mamas masih belajar.",
+      "Kalimat Ibu 'Mengompol itu bukan dosa': benar untuk anak kecil, tapi pastikan pemilik channel setuju dengan kalimat ini.",
+      "Scene 13: cek apakah perlu menyebut membersihkan najis di badan sebelum berwudhu, dan apakah sumber wudhu sebelum tidur (HR. Bukhari no. 247, Muslim no. 2710) perlu ditambahkan."
+    ]
+  }
 }

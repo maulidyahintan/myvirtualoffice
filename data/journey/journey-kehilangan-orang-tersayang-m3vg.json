@@ -2,7 +2,7 @@
   "id": "journey-kehilangan-orang-tersayang-m3vg",
   "status": "ready",
   "created": "2026-12-20T08:15:02.428Z",
-  "updated": "2026-12-23T14:03:01.033Z",
+  "updated": "2026-12-23T15:02:41.269Z",
   "idea": {
     "theme": "kehilangan orang tersayang",
     "feeling": "aku nyesel banget. Belum sempat bahagiain beliau, belum sempat minta maaf, belum sempat bilang sayang. Sekarang semuanya udah telat",
@@ -461,5 +461,9 @@
   },
   "carouselAt": "2026-12-25T12:00",
   "carouselPosted": {},
-  "note": "Reel & carousel dirender ulang; status tetap"
+  "note": "Reel & carousel dirender ulang; status tetap",
+  "youtubeViews": {
+    "count": 1019,
+    "at": "2026-12-23T15:02:41.036Z"
+  }
 }

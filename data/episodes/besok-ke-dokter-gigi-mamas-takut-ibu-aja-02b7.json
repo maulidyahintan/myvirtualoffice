@@ -1,7 +1,7 @@
 {
   "id": "besok-ke-dokter-gigi-mamas-takut-ibu-aja-02b7",
   "created": "2026-11-22T00:55:23.185Z",
-  "modified": "2026-12-20T08:11:59.380Z",
+  "modified": "2026-12-23T17:08:03.308Z",
   "status": "scheduled",
   "idea": {
     "title": "Besok ke Dokter Gigi! Mamas Takut, Ibu Ajak Bilang \"Hasbunallah wa Ni'mal Wakil\"",
@@ -1507,7 +1507,7 @@
     "doa-saat-takut-hasbunallah-wa-ni-mal-wak-1c60"
   ],
   "retention": {
-    "measuredAt": "2026-12-20T07:09:33.710Z",
+    "measuredAt": "2026-12-23T17:07:49.222Z",
     "videoId": "2ZYIq9BaiN4",
     "videoSeconds": 302,
     "scenes": [
@@ -1515,129 +1515,129 @@
         "scene": 1,
         "start": 5,
         "end": 20,
-        "audienceStart": 0.9801324503311258,
-        "audienceEnd": 0.5391556291390729,
-        "leftShare": 0.4499155405405405
+        "audienceStart": 0.9670291390728477,
+        "audienceEnd": 0.5469721854304636,
+        "leftShare": 0.43437879653256306
       },
       {
         "scene": 2,
         "start": 20,
         "end": 29.166666666666664,
-        "audienceStart": 0.5391556291390729,
-        "audienceEnd": 0.4970474613686535,
-        "leftShare": 0.07810020983673671
+        "audienceStart": 0.5469721854304636,
+        "audienceEnd": 0.49727041942604866,
+        "leftShare": 0.0908670812306478
       },
       {
         "scene": 3,
         "start": 29.166666666666668,
         "end": 49.766666666666666,
-        "audienceStart": 0.49704746136865335,
-        "audienceEnd": 0.3684878587196468,
-        "leftShare": 0.25864653305945695
+        "audienceStart": 0.49727041942604855,
+        "audienceEnd": 0.35771302428256063,
+        "leftShare": 0.28064688686804573
       },
       {
         "scene": 4,
         "start": 49.766666666666666,
         "end": 61.766666666666666,
-        "audienceStart": 0.3684878587196468,
-        "audienceEnd": 0.33065673289183223,
-        "leftShare": 0.10266586790474763
+        "audienceStart": 0.35771302428256063,
+        "audienceEnd": 0.3233136865342163,
+        "leftShare": 0.09616462195453068
       },
       {
         "scene": 5,
         "start": 61.766666666666666,
         "end": 69.13333333333333,
-        "audienceStart": 0.33065673289183223,
-        "audienceEnd": 0.3486479028697571,
+        "audienceStart": 0.3233136865342163,
+        "audienceEnd": 0.33966688741721857,
         "leftShare": 0
       },
       {
         "scene": 6,
         "start": 69.13333333333334,
         "end": 96.36666666666667,
-        "audienceStart": 0.34864790286975716,
-        "audienceEnd": 0.28863134657836637,
-        "leftShare": 0.17214087851206983
+        "audienceStart": 0.33966688741721857,
+        "audienceEnd": 0.28513178807947015,
+        "leftShare": 0.1605546532734644
       },
       {
         "scene": 7,
         "start": 96.36666666666666,
         "end": 106.93333333333332,
-        "audienceStart": 0.2886313465783664,
-        "audienceEnd": 0.3375,
+        "audienceStart": 0.28513178807947026,
+        "audienceEnd": 0.3295,
         "leftShare": 0
       },
       {
         "scene": 8,
         "start": 106.93333333333334,
         "end": 123.56666666666666,
-        "audienceStart": 0.3375,
-        "audienceEnd": 0.2875,
-        "leftShare": 0.14814814814814825
+        "audienceStart": 0.3295,
+        "audienceEnd": 0.2841,
+        "leftShare": 0.13778452200303493
       },
       {
         "scene": 9,
         "start": 123.56666666666666,
         "end": 144.6,
-        "audienceStart": 0.2875,
-        "audienceEnd": 0.2610099337748344,
-        "leftShare": 0.09213936078318463
+        "audienceStart": 0.2841,
+        "audienceEnd": 0.260041059602649,
+        "leftShare": 0.08468476028634642
       },
       {
         "scene": 10,
         "start": 144.6,
         "end": 147.7,
-        "audienceStart": 0.2610099337748344,
-        "audienceEnd": 0.273841059602649,
+        "audienceStart": 0.260041059602649,
+        "audienceEnd": 0.2716523178807947,
         "leftShare": 0
       },
       {
         "scene": 11,
         "start": 147.7,
         "end": 176.03333333333333,
-        "audienceStart": 0.273841059602649,
-        "audienceEnd": 0.2322295805739514,
-        "leftShare": 0.1519548569125353
+        "audienceStart": 0.2716523178807947,
+        "audienceEnd": 0.23386445916114787,
+        "leftShare": 0.13910375959401433
       },
       {
         "scene": 12,
         "start": 176.03333333333333,
         "end": 208.76666666666665,
-        "audienceStart": 0.2322295805739514,
-        "audienceEnd": 0.2983995584988962,
+        "audienceStart": 0.23386445916114787,
+        "audienceEnd": 0.2940403973509933,
         "leftShare": 0
       },
       {
         "scene": 13,
         "start": 208.76666666666668,
         "end": 236.5,
-        "audienceStart": 0.2983995584988962,
-        "audienceEnd": 0.2788907284768211,
-        "leftShare": 0.0653782134270392
+        "audienceStart": 0.2940403973509933,
+        "audienceEnd": 0.2762483443708608,
+        "leftShare": 0.060508872727764285
       },
       {
         "scene": 14,
         "start": 236.5,
         "end": 260.9,
-        "audienceStart": 0.2788907284768211,
-        "audienceEnd": 0.2625,
-        "leftShare": 0.05877114870881539
+        "audienceStart": 0.2762483443708608,
+        "audienceEnd": 0.2614,
+        "leftShare": 0.053749985016840585
       },
       {
         "scene": 15,
         "start": 260.9,
         "end": 271.8666666666666,
-        "audienceStart": 0.2625,
-        "audienceEnd": 0.2625,
+        "audienceStart": 0.2614,
+        "audienceEnd": 0.2614,
         "leftShare": 0
       },
       {
         "scene": 16,
         "start": 271.8666666666667,
         "end": 293.40000000000003,
-        "audienceStart": 0.2625,
-        "audienceEnd": 0.175,
-        "leftShare": 0.33333333333333337
+        "audienceStart": 0.2614,
+        "audienceEnd": 0.1591,
+        "leftShare": 0.39135424636572314
       }
     ]
   }

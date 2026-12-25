@@ -1,7 +1,7 @@
 {
   "id": "obat-iri-pada-anak-lihat-yang-di-bawah-k-5dcc",
   "created": "2026-11-13T19:14:26.030Z",
-  "modified": "2026-12-20T08:11:04.372Z",
+  "modified": "2026-12-23T17:09:00.288Z",
   "status": "scheduled",
   "idea": {
     "title": "Obat Iri pada Anak: Lihat yang di Bawah Kita",
@@ -275,7 +275,7 @@
     "pageId": "1383005048238430"
   },
   "retention": {
-    "measuredAt": "2026-12-20T07:09:33.710Z",
+    "measuredAt": "2026-12-23T17:07:49.222Z",
     "videoId": "RrBBJRsKXhw",
     "videoSeconds": 51,
     "scenes": [
@@ -283,24 +283,24 @@
         "scene": 1,
         "start": 1.5,
         "end": 14.666666666666666,
-        "audienceStart": 0.9372235294117647,
-        "audienceEnd": 0.3333,
-        "leftShare": 0.6443751255272143
+        "audienceStart": 0.9446588235294118,
+        "audienceEnd": 0.3529,
+        "leftShare": 0.6264259738965827
       },
       {
         "scene": 2,
         "start": 14.666666666666666,
         "end": 37.86666666666667,
-        "audienceStart": 0.3333,
-        "audienceEnd": 0.1333,
-        "leftShare": 0.6000600060006
+        "audienceStart": 0.3529,
+        "audienceEnd": 0.1176,
+        "leftShare": 0.6667611221309153
       },
       {
         "scene": 3,
         "start": 37.86666666666667,
         "end": 48.333333333333336,
-        "audienceStart": 0.1333,
-        "audienceEnd": 0.1333,
+        "audienceStart": 0.1176,
+        "audienceEnd": 0.1176,
         "leftShare": 0
       }
     ]

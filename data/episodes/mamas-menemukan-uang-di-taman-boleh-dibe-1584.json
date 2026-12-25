@@ -1,0 +1,205 @@
+{
+  "id": "mamas-menemukan-uang-di-taman-boleh-dibe-1584",
+  "created": "2026-12-24T00:12:26.756Z",
+  "modified": "2026-12-24T03:30:59.113Z",
+  "status": "needs_script_approval",
+  "idea": {
+    "title": "Mamas Menemukan Uang di Taman! Boleh Dibelikan Es Krim?",
+    "series": "kenapa-ya",
+    "age": "4-6",
+    "moralMessage": "Barang temuan bukan milik kita. Kita serahkan kepada orang dewasa supaya kembali ke pemiliknya, karena Allah melihat walau tidak ada orang lain.",
+    "format": "standard",
+    "reason": "Cerita dilema moral bergaya Kabi sangat dicari: 'Kabi Menemukan Uang di Jalan' 9,3 rb views/hari, tapi durasinya 12 menit dan terlalu panjang untuk usia 4–6. Versi kita dibuat 5–6 menit dengan satu misteri ('uang siapa ini?') yang dijawab di akhir: ternyata uang Pak Hasan untuk membeli obat. Pembuka langsung aksi (selembar uang terbang ke kaki Mamas), tanpa salam, karena pembuka 'Assalamu'alaikum' di video panjang ditinggalkan 49%.",
+    "references": [
+      "https://www.youtube.com/watch?v=AHW0WVa5sP4 (Kabi: Menemukan Uang di Jalan, ±9,3 rb views/hari, 12 menit)",
+      "https://www.youtube.com/watch?v=x_UU_GYK1A8 (Kabi: Anggur Sedekah Kok Dimakan?, ±14,9 rb views/hari)",
+      "HR. Bukhari no. 2372 & Muslim no. 1722 (Zaid bin Khalid al-Juhani): barang temuan dikenali lalu diumumkan",
+      "Retensi per adegan: 'Lantai Bergoyang!' adegan salam pembuka ditinggalkan 49%"
+    ]
+  },
+  "revisionCount": 1,
+  "log": [
+    {
+      "time": "2026-12-24T00:12:26.756Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-24T03:28:27.093Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-24T03:28:28.017Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-24T03:30:24.788Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-24T03:30:25.341Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-24T03:30:58.587Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-24T03:30:59.113Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    }
+  ],
+  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "script": {
+    "title": "Mamas Menemukan Uang di Taman! Boleh Dibelikan Es Krim?",
+    "summary": "Selembar uang terbang ke kaki Mamas di taman. Mamas ingin membelikannya es krim, apalagi taman sedang sepi. Ibu mengingatkan bahwa Allah selalu melihat. Ibu juga menjelaskan ajaran Rasulullah ﷺ tentang barang temuan, yaitu barang itu diumumkan supaya kembali ke pemiliknya. Mamas menyerahkan uang itu kepada Ibu, lalu mereka mencari pemiliknya bersama-sama. Ternyata uang itu milik Pak Hasan, yang akan membeli obat untuk cucunya yang sedang demam. Rasa gelisah Mamas pun berganti menjadi tenang.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Wusss, selembar uang kertas terbang dan jatuh tepat di kaki Mamas! Uang siapa ini, ya?",
+        "visualDirection": "Taman sore yang berangin dan sepi; selembar uang kertas melayang lalu mendarat di dekat sandal Mamas."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mochi melompat mau menangkapnya. Hap! Eh, uangnya malah menempel di kepala Mochi. Mochi berputar-putar kebingungan, mencari uang yang ada di kepalanya sendiri. Meong? Mamas tertawa sampai terduduk di rumput.",
+        "visualDirection": "Taman; Mochi si kucing oranye berputar-putar dengan uang menempel di kepalanya, Mamas tertawa terduduk di rumput."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Hihi, Mochi lucu! Sini uangnya. Wah, sepuluh ribu! Cukup untuk beli es krim cokelat! Mamas lihat kiri, kanan... sepi. Cepat, masuk saku!",
+        "visualDirection": "Taman; Mamas mengambil uang dari kepala Mochi, menoleh ke kiri dan kanan, lalu buru-buru memasukkannya ke saku baju koko."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Mas, kenapa buru-buru memasukkan sesuatu ke saku? Kok Mamas kelihatan gelisah, Nak?",
+        "visualDirection": "Taman; Ibu datang menghampiri Mamas yang berdiri kaku dengan tangan di saku."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Mamas menemukan uang, Bu. Uangnya terbang sendiri ke kaki Mamas! Kata orang, siapa yang menemukan, dia yang punya. Jadi boleh beli es krim, kan?",
+        "visualDirection": "Taman; Mamas mengeluarkan uang dari saku dan menunjuk ke arah gerobak es krim di kejauhan."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Hmm, uang itu tidak tumbuh di taman, Mas. Pasti jatuh dari saku seseorang. Pemiliknya mungkin sedang bingung mencarinya. Coba bayangkan kalau uang jajan Mamas yang hilang. Bagaimana rasanya?",
+        "visualDirection": "Taman; Ibu berjongkok sejajar dengan Mamas dan berbicara dengan lembut."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Sedih, Bu. Mamas pasti menangis sampai rumah. Tapi... tadi tidak ada yang lihat, kok. Cuma Mochi, dan Mochi kan tidak bisa bilang-bilang.",
+        "visualDirection": "Taman; Mamas menunduk memegang uang, sementara Mochi duduk di sampingnya sambil memiringkan kepala."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Ada yang selalu melihat, Mas. Allah melihat kita, walau taman sedang sepi. Allah berfirman dalam surat Al-'Alaq ayat empat belas. Yuk, Mamas baca!",
+        "visualDirection": "Taman; Ibu menunjuk lembut ke langit sore yang cerah, Mamas mendongak."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "A lam ya'lam bi annallāha yarā.",
+        "visualDirection": "Langit sore yang tenang dengan awan lembut di atas taman."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, tidakkah dia tahu bahwa Allah melihat? Yuk, adik-adik, ikut bilang bersama Mamas: Allah melihat! ... Masya Allah, pintar!",
+        "visualDirection": "Taman; Mamas dan Ibu duduk di rumput, Mamas mengangkat tangan seolah mengajak penonton ikut berbicara."
+      },
+      {
+        "type": "question",
+        "speaker": "narrator",
+        "narration": "Mamas memegang sakunya. Es krim cokelat kelihatan enak sekali. Menurut adik-adik, apa yang harus Mamas lakukan dengan uang itu? Coba pikirkan dulu, ya.",
+        "visualDirection": "Taman; Mamas menatap gerobak es krim di kejauhan sambil memegang saku, suasana hening sejenak."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Rasulullah sudah mengajarkan cara mengurus barang temuan. Beliau bersabda, artinya: 'Kenali wadah dan ikatannya, lalu umumkan selama setahun.' Hadits riwayat Bukhari dan Muslim. Jadi, barang temuan kita umumkan, supaya kembali ke pemiliknya. Karena Mamas masih kecil, serahkan kepada orang dewasa, ya.",
+        "visualDirection": "Taman; Ibu menjelaskan sambil mengusap pundak Mamas, lalu Mamas mengangguk pelan."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas menyerahkan uang itu kepada Ibu. Lalu mereka berkeliling taman. 'Permisi, ada yang kehilangan uang?' tanya Mamas. Di jalan, Mamas melirik gerobak es krim. Hmm... tapi Mamas tetap berjalan. Mereka bertanya dulu kepada Bu Aminah, penjual kue. Bu Aminah menggeleng, bukan uangnya. Di dekat bangku, Pak Hasan, tetangga Mamas, sedang mencari-cari di rumput dengan cemas. Mochi ikut mengendus-endus rumput. Ibu bertanya, 'Uang Bapak seperti apa?'",
+        "visualDirection": "Taman; Mamas menggandeng Ibu melewati Bu Aminah di lapak kue, lalu menuju Pak Hasan yang membungkuk mencari di dekat bangku, sementara Mochi mengendus rumput."
+      },
+      {
+        "type": "story",
+        "speaker": "man",
+        "narration": "Sepuluh ribu, terlipat dua, Bu. Bapak sudah mencari dari tadi. Itu untuk membeli obat cucu Bapak yang sedang demam. Masya Allah, ternyata Mamas yang menemukan! Bapak doakan, ya.",
+        "visualDirection": "Taman dekat bangku; Ibu menyerahkan uang kepada Pak Hasan yang tampak lega, Mamas berdiri di samping Ibu."
+      },
+      {
+        "type": "prayer",
+        "speaker": "man",
+        "narration": "Jazākallāhu khairan.",
+        "visualDirection": "Taman; Pak Hasan menepuk lembut kepala Mamas yang berpeci biru, dengan cahaya sore yang hangat."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, semoga Allah membalasmu dengan kebaikan. Hati Mamas kini tenang, tidak gelisah lagi. Es krimnya nanti kita beli bersama, pakai uang Ibu sendiri. Lihat, Mochi juga ikut senang! Ingat, adik-adik: barang temuan bukan milik kita. Serahkan kepada orang dewasa, karena Allah selalu melihat.",
+        "visualDirection": "Taman saat senja; Mamas memeluk Ibu, Pak Hasan melambai dari kejauhan, dan Mochi berguling senang di rumput."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "أَلَمْ يَعْلَم بِأَنَّ ٱللَّهَ يَرَىٰ",
+        "latin": "A lam ya'lam bi annallāha yarā.",
+        "translation": "Tidakkah dia mengetahui bahwa sesungguhnya Allah melihat (segala perbuatannya)?",
+        "source": "QS. Al-'Alaq: 14"
+      },
+      {
+        "type": "hadits",
+        "arabicText": "اعْرِفْ عِفَاصَهَا وَوِكَاءَهَا، ثُمَّ عَرِّفْهَا سَنَةً",
+        "latin": "",
+        "translation": "Kenali wadah dan ikatannya, kemudian umumkanlah selama setahun.",
+        "source": "HR. Bukhari no. 2372 dan Muslim no. 1722, dari Zaid bin Khalid al-Juhani"
+      },
+      {
+        "type": "doa",
+        "arabicText": "جَزَاكَ اللَّهُ خَيْرًا",
+        "latin": "Jazākallāhu khairan.",
+        "translation": "Semoga Allah membalasmu dengan kebaikan.",
+        "source": "HR. Tirmidzi no. 2035, dishahihkan Al-Albani"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 9,
+    "notes": [
+      "Lolos. Tidak ada masalah syariat. Tidak ada visualisasi Nabi, sahabat, atau malaikat. Lafaz hadits tidak dibacakan (scene 12 hanya menyebut arti dan sumber). Ayat dibacakan Mamas di scene 9 sendiri, dan doa dibacakan di scene 15 sendiri.",
+      "Hook sudah bagus. Scene 1 langsung kejadian (uang terbang) dan tidak ada salam pembuka. Pertanyaan 'Uang siapa ini, ya?' baru terjawab di scene 14 (Pak Hasan).",
+      "Perasaan Mamas jelas dan berubah: senang, lalu gelisah, lalu tenang. Perilaku negatif (mengantongi uang diam-diam) dikoreksi dan diselesaikan dengan baik. Anggapan 'siapa yang menemukan, dia yang punya' juga dibantah dengan lembut.",
+      "Ajakan ke penonton (scene 10: 'Allah melihat!'), adegan pertanyaan (scene 11), dan momen lucu Mochi (scene 2) sudah ada. Panjang 402 kata, masih dalam batas.",
+      "Saran opsional untuk scene 12: frasa 'Kenali wadah dan ikatannya' abstrak untuk anak 4–6 tahun. Tambahkan satu kalimat jembatan, misalnya 'Pemiliknya pasti tahu ciri-ciri barangnya.' Nanti di scene 14, Pak Hasan menyebut 'terlipat dua', jadi anak bisa melihat hubungannya.",
+      "Saran opsional untuk scene 13: kalimat 'Permisi, ada yang kehilangan uang?' (Mamas) dan 'Uang Bapak seperti apa?' (Ibu) sekarang disuarakan narator. Supaya lebih hidup dan suara TTS tidak membingungkan, pecah jadi scene pendek dengan speaker `mamas` dan `mother`.",
+      "Saran opsional untuk scene 12: ucapkan 'Rasulullah shallallahu 'alaihi wa sallam' secara lengkap untuk membiasakan anak bershalawat.",
+      "Saran opsional untuk scene 16: es krim dari uang Ibu jangan sampai terkesan sebagai 'hadiah' karena sudah jujur. Bisa ditambah 'Jujur itu karena Allah, bukan karena hadiah.' Kalimat penutup juga bisa ditambah ajakan berdoa singkat."
+    ],
+    "humanCheck": [
+      "Ayat (scene 8–10): QS. Al-'Alaq: 14, teks Arab 'أَلَمْ يَعْلَمْ بِأَنَّ اللَّهَ يَرَىٰ', latin 'A lam ya'lam bi annallāha yarā', arti 'Tidakkah dia mengetahui bahwa sesungguhnya Allah melihat?'. Cocokkan dengan mushaf. Perhatikan juga bahwa harakat di arabicText tertulis 'يَعْلَم' tanpa sukun; sebaiknya dilengkapi menjadi 'يَعْلَمْ'.",
+      "Hadits (scene 12): 'اعْرِفْ عِفَاصَهَا وَوِكَاءَهَا، ثُمَّ عَرِّفْهَا سَنَةً', artinya 'Kenali wadah dan ikatannya, kemudian umumkanlah selama setahun', dari Zaid bin Khalid al-Juhani. Nomor hadits yang dicantumkan adalah HR. Bukhari no. 2372 dan Muslim no. 1722. Pastikan nomornya sesuai edisi yang dipakai. Hadits ini juga ada di beberapa nomor lain di Shahih Bukhari (Kitab al-Luqathah, misalnya no. 2427–2429).",
+      "Doa (scene 15): 'جَزَاكَ اللَّهُ خَيْرًا' (Jazākallāhu khairan), artinya 'Semoga Allah membalasmu dengan kebaikan'. Sumber tertulis 'HR. Tirmidzi no. 2035, dishahihkan Al-Albani'. Hadits aslinya: 'Siapa yang diberi kebaikan lalu berkata kepada pelakunya jazākallāhu khairan, maka ia telah sangat baik dalam memuji.' Pastikan nomor dan penilaian Al-Albani sesuai.",
+      "Fikih: naskah mengajarkan bahwa uang Rp10.000 tetap diumumkan dan anak menyerahkannya ke orang dewasa. Sebagian ulama memberi keringanan untuk barang temuan yang sangat remeh. Sikap hati-hati di naskah ini aman, tapi pastikan pemilik channel nyaman dengan pesan tersebut.",
+      "Penggunaan QS. Al-'Alaq: 14 untuk makna umum 'Allah melihat' (konteks asli ayat tentang Abu Jahal) adalah penggunaan yang lazim. Tetap konfirmasi bila ingin lebih hati-hati."
+    ]
+  }
+}

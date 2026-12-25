@@ -1,8 +1,8 @@
 {
   "id": "peci-biru-mamas-hilang-mamas-kira-ali-ya-56c4",
   "created": "2026-12-22T04:01:35.516Z",
-  "modified": "2026-12-22T04:01:35.516Z",
-  "status": "idea",
+  "modified": "2026-12-24T03:30:39.913Z",
+  "status": "needs_script_approval",
   "idea": {
     "title": "Peci Biru Mamas Hilang! Mamas Kira Ali yang Ambil, Ternyata…",
     "series": "kisah-sebelum-tidur",
@@ -17,12 +17,181 @@
       "https://www.youtube.com/watch?v=AHW0WVa5sP4 (Kabi Menemukan Uang di Jalan, 9,5 rb views/hari)"
     ]
   },
-  "revisionCount": 0,
+  "revisionCount": 1,
   "log": [
     {
       "time": "2026-12-22T04:01:35.516Z",
       "by": "riset",
       "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-24T03:28:55.700Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-24T03:28:56.425Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-24T03:30:11.864Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-24T03:30:12.321Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-24T03:30:39.419Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-24T03:30:39.913Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
     }
-  ]
+  ],
+  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "script": {
+    "title": "Peci Biru Mamas Hilang! Mamas Kira Ali yang Ambil, Ternyata…",
+    "summary": "Menjelang Maghrib, peci biru Mamas hilang. Mamas kesal dan langsung menuduh Ali, karena siang tadi Ali sempat memakainya. Ali pulang dengan sedih. Ibu mengingatkan bahwa menuduh tanpa bukti itu prasangka, lalu membacakan QS. Al-Hujurat ayat 12. Akhirnya teka-teki terjawab: Mochi tidur di atas peci itu di bawah sofa! Mamas malu, membaca istighfar, lalu meminta maaf kepada Ali. Mereka pun berangkat ke masjid bersama.",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Peci biru Mamas hilang! Padahal sebentar lagi azan Maghrib, dan Mamas mau ke masjid.",
+        "visualDirection": "Ruang tamu sore menjelang Maghrib, Mamas tanpa peci berdiri panik memegang kepalanya."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas mencari di balik bantal, di bawah meja, sampai di keranjang mainan. Tidak ada! Eh, Mochi juga dari tadi tidak kelihatan. Ke mana, ya, peci biru itu?",
+        "visualDirection": "Ruang tamu, Mamas mengangkat bantal sofa dan mengintip keranjang mainan; tidak ada Mochi di mana pun."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Aku tahu! Tadi siang Ali main ke sini. Ali pinjam peciku dan memakainya. Pasti Ali yang ambil!",
+        "visualDirection": "Ruang tamu, Mamas mengepalkan tangan dengan gaya kesal, Ibu datang dari arah dapur."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Sebentar, Mas. Ibu tanya dulu, ya. Mamas lihat sendiri Ali membawa peci itu pulang?",
+        "visualDirection": "Ruang tamu, Ibu berjongkok setinggi Mamas dan memegang bahunya dengan lembut."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas menggeleng. Hatinya panas dan kesal. \"Tidak lihat, Bu. Tapi pasti Ali!\" Mamas langsung berlari ke halaman. \"Ali! Kembalikan peciku! Kamu yang ambil, kan?\"",
+        "visualDirection": "Halaman rumah senja, Mamas berlari keluar dan menunjuk ke arah Ali yang sedang memegang bola."
+      },
+      {
+        "type": "story",
+        "speaker": "friend",
+        "narration": "Hah? Aku tidak ambil, Mas. Tadi siang pecinya sudah aku taruh lagi di sofa. Sungguh!",
+        "visualDirection": "Halaman rumah senja, Ali memeluk bola hijaunya, kaget dan menggeleng."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Ali menunduk sedih. Ia memeluk bolanya, lalu pulang pelan-pelan. Mamas kembali ke rumah. Kok, hatinya jadi tidak enak, ya?",
+        "visualDirection": "Halaman rumah senja, Ali berjalan pulang dengan kepala tertunduk, Mamas berdiri diam memandanginya."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Mas, sini duduk dekat Ibu. Tadi Mamas menuduh Ali, padahal tidak ada buktinya. Itu namanya prasangka. Prasangka bisa salah, dan bisa membuat teman sedih. Allah sudah mengingatkan kita dalam surat Al-Hujurat ayat dua belas. Mamas baca, ya.",
+        "visualDirection": "Ruang tamu temaram, Ibu dan Mamas duduk berdampingan di sofa, Ibu merangkul Mamas."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Yā ayyuhal-lażīna āmanujtanibū kaṡīram minaẓ-ẓann, inna ba'ḍaẓ-ẓanni iṡm.",
+        "visualDirection": "Ruang tamu, Mamas duduk tenang membaca ayat, tulisan Arab ayat tampil lembut di layar."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya: \"Wahai orang-orang yang beriman, jauhilah banyak prasangka. Sesungguhnya sebagian prasangka itu dosa.\" Jadi, jangan cepat menuduh, Mas. Cari tahu dulu dengan sabar.",
+        "visualDirection": "Ruang tamu, Ibu menjelaskan dengan lembut, Mamas mendengarkan sambil memeluk bantal."
+      },
+      {
+        "type": "question",
+        "speaker": "narrator",
+        "narration": "Adik-adik, menurut kalian, apa yang harus Mamas lakukan sekarang? Coba pikirkan dulu, ya…",
+        "visualDirection": "Ruang tamu, Mamas duduk termenung di sofa, suasana hening untuk jeda berpikir."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Mamas dan Ibu mencari lagi pelan-pelan. Tiba-tiba, dari bawah sofa terdengar suara… hatchi! Adik-adik, coba tebak, siapa itu? Ternyata Mochi! Mochi tidur meringkuk di atas peci biru Mamas. Saat Mochi keluar, peci itu menempel di kepalanya. Mochi berjalan miring-miring, seperti mau ikut ke masjid. Hihihi!",
+        "visualDirection": "Ruang tamu, Mamas dan Ibu mengintip ke bawah sofa; Mochi keluar sambil memakai peci biru yang kebesaran dan berjalan terhuyung lucu."
+      },
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Ternyata Mochi yang memakai peciku untuk tidur! Bukan Ali. Aduh, aku sudah salah menuduh, Bu. Aku malu. Aku mau minta ampun dulu kepada Allah. Adik-adik, yuk, ikut aku baca!",
+        "visualDirection": "Ruang tamu, Mamas memegang peci biru sambil menutup wajah dengan malu, Ibu mengusap kepalanya."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Astaghfirullāha wa atūbu ilaih.",
+        "visualDirection": "Ruang tamu, Mamas menengadahkan tangan dengan khusyuk, tulisan Arab istighfar tampil di layar."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Artinya, \"Aku memohon ampun kepada Allah dan bertobat kepada-Nya.\" Lalu Mamas memakai peci birunya dan berlari ke rumah Ali. \"Ali, maafkan aku, ya. Aku salah menuduhmu. Ternyata Mochi yang tidur di peciku.\" Ali tertawa kecil dan mengangguk. \"Aku maafkan, Mas. Yuk, ke masjid bareng!\" Mochi mengikuti dari belakang, masih menguap. Hati Mamas yang tadi kesal, kini lega dan hangat.",
+        "visualDirection": "Halaman rumah senja, Mamas berpeci biru menyalami Ali, Mochi menguap di belakang mereka, langit jingga menjelang Maghrib."
+      },
+      {
+        "type": "story",
+        "speaker": "narrator",
+        "narration": "Jadi, adik-adik, jangan cepat menuduh teman tanpa bukti. Kalau terlanjur salah, segera minta maaf, ya!",
+        "visualDirection": "Masjid saat senja, Mamas dan Ali berjalan berdampingan menuju pintu masjid."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "ayat",
+        "arabicText": "يَا أَيُّهَا الَّذِينَ آمَنُوا اجْتَنِبُوا كَثِيرًا مِنَ الظَّنِّ إِنَّ بَعْضَ الظَّنِّ إِثْمٌ",
+        "latin": "Yā ayyuhal-lażīna āmanujtanibū kaṡīram minaẓ-ẓann, inna ba'ḍaẓ-ẓanni iṡm.",
+        "translation": "Wahai orang-orang yang beriman, jauhilah banyak prasangka. Sesungguhnya sebagian prasangka itu dosa.",
+        "source": "QS. Al-Hujurat: 12"
+      },
+      {
+        "type": "doa",
+        "arabicText": "أَسْتَغْفِرُ اللهَ وَأَتُوبُ إِلَيْهِ",
+        "latin": "Astaghfirullāha wa atūbu ilaih.",
+        "translation": "Aku memohon ampun kepada Allah dan bertobat kepada-Nya.",
+        "source": "HR. Bukhari no. 6307"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Syariat aman. Tidak ada visualisasi Nabi, sahabat, atau malaikat. Kutipan QS. Al-Hujurat: 12 benar, baik teks Arab, latin, maupun artinya. Tidak ada klaim keutamaan amalan yang dikarang.",
+      "Bacaan Arab sudah terpisah dengan benar. Ayat ada di scene 9 dengan speaker mamas, tanpa pengantar atau arti di scene yang sama. Istighfar ada sendiri di scene 14. Artinya ada di scene 10 dan 15. Tidak ada lafaz hadits yang dibacakan.",
+      "Hook sudah kuat. Kalimat pertama langsung masalah: 'Peci biru Mamas hilang!'. Tidak ada salam pembuka. Pertanyaan 'Ke mana peci biru itu?' baru terjawab di scene 12. Petunjuk 'Mochi tidak kelihatan' di scene 2 adalah foreshadowing yang adil, jadi judulnya bukan clickbait.",
+      "Perasaan Mamas jelas berubah: kesal → tidak enak → malu → lega. Perilaku negatif (menuduh) ada akibatnya, yaitu Ali sedih. Masalahnya juga selesai: Mamas beristighfar dan minta maaf, lalu Ali memaafkan. Pesan moral jelas.",
+      "Sudah ada momen interaktif (scene 11 dan ajakan 'ikut aku baca' di scene 13) dan momen lucu Mochi (scene 12). Bagus.",
+      "Saran (opsional): di scene 5 dan scene 15, narator ikut membacakan dialog langsung Mamas dan Ali dalam tanda kutip. Supaya suara tokohnya konsisten, pecah dialog itu jadi scene sendiri. Scene 5: 'Tidak lihat, Bu. Tapi pasti Ali!' dan 'Ali! Kembalikan peciku!' pakai speaker mamas. Scene 15: permintaan maaf Mamas pakai speaker mamas, jawaban Ali pakai speaker friend. Narasi penghubungnya tetap di narator. Jumlah kata hampir tidak berubah.",
+      "Saran (opsional): di scene 12, 'Adik-adik, coba tebak, siapa itu?' langsung dijawab 'Ternyata Mochi!'. Beri jeda singkat sesudah pertanyaan itu (misalnya '…hmm?') supaya anak sempat menebak.",
+      "Jumlah kata 363, masih di batas bawah tapi aman. Kalau ada scene yang dipecah, jangan sampai jumlahnya turun di bawah 350."
+    ],
+    "humanCheck": [
+      "Dalil 1: ayat dibacakan Mamas di scene 9, artinya di scene 10. Sumber QS. Al-Hujurat: 12, potongan awal ayat. Arab: يَا أَيُّهَا الَّذِينَ آمَنُوا اجْتَنِبُوا كَثِيرًا مِنَ الظَّنِّ إِنَّ بَعْضَ الظَّنِّ إِثْمٌ. Latin: 'Yā ayyuhal-lażīna āmanujtanibū kaṡīram minaẓ-ẓann, inna ba'ḍaẓ-ẓanni iṡm.' Arti: 'Wahai orang-orang yang beriman, jauhilah banyak prasangka. Sesungguhnya sebagian prasangka itu dosa.' Cocokkan teks Arab dan harakatnya dengan mushaf. Pastikan juga pembacaan latinnya oleh TTS benar dan tidak memotong di tempat yang mengubah makna.",
+      "Dalil 2: istighfar di scene 14, artinya di scene 15. Sumber HR. Bukhari no. 6307. Arab: أَسْتَغْفِرُ اللهَ وَأَتُوبُ إِلَيْهِ. Latin: 'Astaghfirullāha wa atūbu ilaih.' Arti: 'Aku memohon ampun kepada Allah dan bertobat kepada-Nya.' Mohon dicek apakah nomor 6307 sesuai dengan edisi/penomoran yang dipakai channel. Hadits ini berisi sabda Nabi ﷺ bahwa beliau beristighfar dan bertobat lebih dari 70 kali sehari, dan lafaz dzikir ini diambil dari hadits tersebut.",
+      "Penjelasan Ibu di scene 8 dan 10: 'menuduh tanpa bukti itu prasangka' dan 'prasangka bisa salah'. Ini penyederhanaan makna ayat untuk anak. Pastikan Anda nyaman dengan penyederhanaan ini.",
+      "Visual scene 12: Mochi memakai peci dan berjalan 'seperti mau ikut ke masjid'. Pastikan Anda nyaman dengan candaan ini dan tidak menganggapnya meremehkan atribut ibadah."
+    ]
+  }
 }

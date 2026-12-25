@@ -1,0 +1,19 @@
+{
+  "name": "pushing-ball-to-friend",
+  "description": "Mochi mendorong bola kecil dengan kepala dan kaki depannya pelan-pelan sampai bola menggelinding dan berhenti di kaki Ali yang duduk berselimut di sofa, lalu Mochi terguling lucu ke samping dan duduk lagi.",
+  "characters": [
+    "mochi"
+  ],
+  "scenes": [
+    {
+      "episodeId": "ali-sakit-tidak-bisa-main-bola-mamas-bil-14e8",
+      "scene": 2
+    }
+  ],
+  "status": "ready",
+  "created": "2026-12-24T03:27:20.595Z",
+  "updated": "2026-12-24T03:31:09.249Z",
+  "note": "Mochi menunduk lalu mendorong bola biru kecil ke kiri pelan-pelan dengan kepala dan kaki depannya, tiga kali sambil ikut maju sedikit. Dorongan ketiga membuat bola menggelinding pelan, makin lambat, lalu berhenti di sebelah kiri (tempat kaki Ali). Setelah itu Mochi terguling lucu ke samping, berbaring sebentar dengan mata terpejam, lalu duduk lagi sambil memiringkan kepala. Bolanya ikut digambar bersama aksi ini, jadi Ali yang duduk berselimut di sofa perlu ditaruh di sebelah kiri Mochi.",
+  "branch": "action/pushing-ball-to-friend",
+  "sample": "aksi-pushing-ball-to-friend.mp4"
+}

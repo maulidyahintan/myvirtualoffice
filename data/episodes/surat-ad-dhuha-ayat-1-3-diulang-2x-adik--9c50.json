@@ -1,7 +1,7 @@
 {
   "id": "surat-ad-dhuha-ayat-1-3-diulang-2x-adik--9c50",
   "created": "2026-12-07T05:55:53.300Z",
-  "modified": "2026-12-20T08:12:04.164Z",
+  "modified": "2026-12-23T17:07:59.068Z",
   "status": "scheduled",
   "idea": {
     "title": "Surat Ad-Dhuha Ayat 1–3, Diulang 2x: Adik Pasti Bisa Hafal!",
@@ -354,7 +354,7 @@
     "pageId": "1383005048238430"
   },
   "retention": {
-    "measuredAt": "2026-12-20T07:09:33.710Z",
+    "measuredAt": "2026-12-23T17:07:49.222Z",
     "videoId": "8dev7XU9dkY",
     "videoSeconds": 27,
     "scenes": [
@@ -362,33 +362,33 @@
         "scene": 1,
         "start": 0,
         "end": 5.233333333333333,
-        "audienceStart": 3.3431,
-        "audienceEnd": 3.1810975308641973,
-        "leftShare": 0.048458756583949825
+        "audienceStart": 2.7422000000000004,
+        "audienceEnd": 2.6012864197530865,
+        "leftShare": 0.05138705428010859
       },
       {
         "scene": 2,
         "start": 5.233333333333333,
         "end": 9.633333333333333,
-        "audienceStart": 3.1810975308641973,
-        "audienceEnd": 2.888745679012346,
-        "leftShare": 0.09190282568055341
+        "audienceStart": 2.6012864197530865,
+        "audienceEnd": 2.3585444444444446,
+        "leftShare": 0.09331612753803675
       },
       {
         "scene": 3,
         "start": 9.633333333333333,
         "end": 15.7,
-        "audienceStart": 2.888745679012346,
-        "audienceEnd": 2.626522222222222,
-        "leftShare": 0.09077415803518485
+        "audienceStart": 2.3585444444444446,
+        "audienceEnd": 2.051451851851852,
+        "leftShare": 0.13020428481470847
       },
       {
         "scene": 4,
         "start": 15.7,
         "end": 23.96666666666667,
-        "audienceStart": 2.626522222222222,
-        "audienceEnd": 2.462324691358025,
-        "leftShare": 0.0625151881354632
+        "audienceStart": 2.051451851851852,
+        "audienceEnd": 1.8444296296296296,
+        "leftShare": 0.10091497981555975
       }
     ]
   }

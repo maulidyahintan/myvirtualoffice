@@ -2,7 +2,7 @@
   "id": "journey-rezeki-pekerjaan-87oo",
   "status": "ready",
   "created": "2026-12-21T06:27:55.752Z",
-  "updated": "2026-12-23T14:09:27.045Z",
+  "updated": "2026-12-23T15:02:41.265Z",
   "idea": {
     "theme": "rezeki & pekerjaan",
     "feeling": "udah ngirim lamaran puluhan kali, ditolak terus atau nggak ada kabar. Lama-lama aku ngerasa nggak berguna, malu ditanya 'sekarang kerja di mana?'",
@@ -407,5 +407,9 @@
     },
     "syncedAt": "2026-12-23T14:09:27.045Z"
   },
-  "note": "Reel & carousel dirender ulang; status tetap"
+  "note": "Reel & carousel dirender ulang; status tetap",
+  "youtubeViews": {
+    "count": 0,
+    "at": "2026-12-23T15:02:41.036Z"
+  }
 }

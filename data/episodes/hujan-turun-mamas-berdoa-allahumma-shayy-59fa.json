@@ -1,7 +1,7 @@
 {
   "id": "hujan-turun-mamas-berdoa-allahumma-shayy-59fa",
   "created": "2026-10-30T12:42:32.414Z",
-  "modified": "2026-12-20T07:15:02.624Z",
+  "modified": "2026-12-23T17:09:18.995Z",
   "status": "scheduled",
   "statusNote": "Terjadwal tayang 2026-11-06T05:00:00.000Z",
   "idea": {
@@ -441,7 +441,7 @@
     }
   },
   "retention": {
-    "measuredAt": "2026-12-20T07:09:33.710Z",
+    "measuredAt": "2026-12-23T17:07:49.222Z",
     "videoId": "6nANRvTS_2I",
     "videoSeconds": 58,
     "scenes": [
@@ -449,41 +449,41 @@
         "scene": 1,
         "start": 1.5,
         "end": 8.433333333333334,
-        "audienceStart": 1.1094,
-        "audienceEnd": 0.7031000000000001,
-        "leftShare": 0.3662340003605552
+        "audienceStart": 1.1077,
+        "audienceEnd": 0.7077,
+        "leftShare": 0.3611086034124763
       },
       {
         "scene": 2,
         "start": 8.433333333333334,
         "end": 19.9,
-        "audienceStart": 0.7031000000000001,
-        "audienceEnd": 0.34380000000000005,
-        "leftShare": 0.5110226141373915
+        "audienceStart": 0.7077,
+        "audienceEnd": 0.3538,
+        "leftShare": 0.500070651405963
       },
       {
         "scene": 3,
         "start": 19.9,
         "end": 33.266666666666666,
-        "audienceStart": 0.34380000000000005,
-        "audienceEnd": 0.2656,
-        "leftShare": 0.22745782431646322
+        "audienceStart": 0.3538,
+        "audienceEnd": 0.27690000000000003,
+        "leftShare": 0.21735443753533057
       },
       {
         "scene": 4,
         "start": 33.266666666666666,
         "end": 41.36666666666667,
-        "audienceStart": 0.2656,
-        "audienceEnd": 0.1980793103448275,
-        "leftShare": 0.25421946406314944
+        "audienceStart": 0.27690000000000003,
+        "audienceEnd": 0.21044367816091947,
+        "leftShare": 0.24000116229353763
       },
       {
         "scene": 5,
         "start": 41.36666666666667,
         "end": 55.266666666666666,
-        "audienceStart": 0.1980793103448275,
-        "audienceEnd": 0.17190000000000003,
-        "leftShare": 0.13216579914001658
+        "audienceStart": 0.21044367816091947,
+        "audienceEnd": 0.18460000000000001,
+        "leftShare": 0.12280567602110448
       }
     ]
   }

@@ -1,7 +1,7 @@
 {
   "id": "mau-dicintai-allah-hafalan-qs-ali-imran--bab0",
   "created": "2026-12-07T05:58:23.530Z",
-  "modified": "2026-12-20T08:12:06.546Z",
+  "modified": "2026-12-23T17:07:57.539Z",
   "status": "scheduled",
   "idea": {
     "title": "Mau Dicintai Allah? Hafalan QS Ali 'Imran 133–134 untuk Anak",
@@ -307,7 +307,7 @@
     "pageId": "1383005048238430"
   },
   "retention": {
-    "measuredAt": "2026-12-20T07:09:33.710Z",
+    "measuredAt": "2026-12-23T17:07:49.222Z",
     "videoId": "5mZ-Ulwq310",
     "videoSeconds": 61,
     "scenes": [
@@ -315,17 +315,17 @@
         "scene": 1,
         "start": 0,
         "end": 29,
-        "audienceStart": 1.0526,
-        "audienceEnd": 0.0526,
-        "leftShare": 0.9500285008550257
+        "audienceStart": 1.0612000000000001,
+        "audienceEnd": 0.12240000000000001,
+        "leftShare": 0.8846588767433095
       },
       {
         "scene": 2,
         "start": 29,
         "end": 58.733333333333334,
-        "audienceStart": 0.0526,
-        "audienceEnd": 0.0263,
-        "leftShare": 0.5
+        "audienceStart": 0.12240000000000001,
+        "audienceEnd": 0.102,
+        "leftShare": 0.16666666666666674
       }
     ]
   }

@@ -1,7 +1,7 @@
 {
   "id": "kenapa-rasulullah-minum-dengan-tiga-kali-48bc",
   "created": "2026-12-11T01:44:14.034Z",
-  "modified": "2026-12-20T08:12:09.163Z",
+  "modified": "2026-12-23T17:07:56.044Z",
   "status": "scheduled",
   "idea": {
     "title": "Kenapa Rasulullah ﷺ Minum dengan Tiga Kali Napas?",
@@ -549,7 +549,7 @@
     "pageId": "1383005048238430"
   },
   "retention": {
-    "measuredAt": "2026-12-20T07:09:33.710Z",
+    "measuredAt": "2026-12-23T17:07:49.222Z",
     "videoId": "ZQ7ElIdeIOo",
     "videoSeconds": 55,
     "scenes": [
@@ -557,33 +557,33 @@
         "scene": 1,
         "start": 0,
         "end": 9.3,
-        "audienceStart": 1.2353,
-        "audienceEnd": 0.8930909090909092,
-        "leftShare": 0.27702508775932233
+        "audienceStart": 1.1613,
+        "audienceEnd": 0.7477727272727274,
+        "leftShare": 0.35608996187658026
       },
       {
         "scene": 2,
         "start": 9.3,
         "end": 22.4,
-        "audienceStart": 0.8930909090909092,
-        "audienceEnd": 0.5294,
-        "leftShare": 0.40722719869706847
+        "audienceStart": 0.7477727272727274,
+        "audienceEnd": 0.3871,
+        "leftShare": 0.48232934168135677
       },
       {
         "scene": 3,
         "start": 22.4,
         "end": 38.2,
-        "audienceStart": 0.5294,
-        "audienceEnd": 0.5294,
-        "leftShare": 0
+        "audienceStart": 0.3871,
+        "audienceEnd": 0.2903,
+        "leftShare": 0.2500645827951433
       },
       {
         "scene": 4,
         "start": 38.2,
         "end": 52.400000000000006,
-        "audienceStart": 0.5294,
-        "audienceEnd": 0.39573636363636255,
-        "leftShare": 0.2524813682728323
+        "audienceStart": 0.2903,
+        "audienceEnd": 0.2492909090909085,
+        "leftShare": 0.14126452259418354
       }
     ]
   }

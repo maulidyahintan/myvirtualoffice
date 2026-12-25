@@ -1,0 +1,23 @@
+{
+  "name": "climbing-slide-ladder",
+  "description": "Mamas memanjat tangga perosotan tinggi satu anak tangga demi satu anak tangga dengan pelan, kedua tangan berpegangan erat pada pegangan tangga, sesekali menoleh ke bawah lalu naik lagi; perosotan dan tangganya ikut tergambar.",
+  "characters": [
+    "mamas"
+  ],
+  "scenes": [
+    {
+      "episodeId": "perosotannya-tinggi-naik-bilang-allahu-a-6ffd",
+      "scene": 2
+    },
+    {
+      "episodeId": "perosotannya-tinggi-naik-bilang-allahu-a-6ffd",
+      "scene": 3
+    }
+  ],
+  "status": "ready",
+  "created": "2026-12-24T03:27:36.987Z",
+  "updated": "2026-12-24T03:31:27.327Z",
+  "note": "Aksi `climbing-slide-ladder` sudah jadi: Mamas memanjat tangga perosotan tinggi, tangga dan perosotannya ikut tergambar. Ia naik pelan satu anak tangga setiap 3 detik: tangan kiri naik ke pegangan, lalu tangan kanan, lalu kaki depan menapak ke anak tangga berikutnya dan badannya ikut naik. Selama itu kedua tangannya tetap menggenggam pegangan tangga. Sesudah setiap dua anak tangga ia berhenti dan menoleh pelan ke bawah, lalu naik lagi. Setelah tiga anak tangga ia berhenti dan tetap berpegangan. Typecheck ketiga paket dan semua test sudah lolos.",
+  "branch": "action/climbing-slide-ladder",
+  "sample": "aksi-climbing-slide-ladder.mp4"
+}
