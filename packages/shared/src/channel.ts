@@ -272,6 +272,8 @@ const ACTION_PERFORMERS: Partial<Record<Action, readonly Character[]>> = {
   'stretching-and-rubbing-toe': ['mochi'],
   'sleeping-on-cold-compress': ['mochi'],
   'yawning-and-sneezing-at-toothbrush': ['mochi'],
+  'carrying-toothbrush-in-mouth': ['mochi'],
+  'sliding-and-tumbling-in-sand': ['mochi'],
   playing: ['mamas', 'mother', 'mochi', 'friend'],
   'wearing-backpack': CHILDREN,
   'hugging-knees': CHILDREN,
@@ -319,6 +321,7 @@ const ACTION_PERFORMERS: Partial<Record<Action, readonly Character[]>> = {
   'washing-hands': ['mamas'],
   'putting-toys-in-box': ['mamas'],
   'climbing-off-bed-carefully': ['mamas'],
+  'climbing-slide-ladder': ['mamas'],
   'jumping-on-bed': ['mamas'],
   'digging-pot-with-spoon': ['mamas'],
   'pointing-at-cat': ['mamas'],
@@ -330,14 +333,20 @@ const ACTION_PERFORMERS: Partial<Record<Action, readonly Character[]>> = {
   'removing-sock-from-cat': ['mamas'],
   // the paper boat and the pillow are drawn inside Mamas's picture, on the bed
   'holding-paper-boat': ['mamas'],
+  // the bed, the pillow and the toothbrush are drawn inside Mamas's picture
+  'hiding-toothbrush-under-pillow': ['mamas'],
   // the rain-wet window is drawn inside Mamas's picture, in front of him
   'pressing-hands-on-window': ['mamas'],
+  // the slide is drawn inside Mamas's picture, with him sitting at its top
+  'sitting-on-slide-top': ['mamas'],
   // the door he tiptoes towards is drawn inside Mamas's picture
   'tiptoeing-dizzy': ['mamas'],
   // Ali is drawn inside Mamas's picture, on the other rope
   'tugging-swing-rope': ['mamas'],
   // Mother is drawn inside Mamas's picture, standing at his right
   'tugging-mothers-dress': ['mamas'],
+  // the slide and the sand are drawn inside Mamas's picture
+  'sliding-down-slide': ['mamas'],
   'covering-mouth-with-hand': ['mother', 'mamas'],
   'hiding-under-sofa': ['mochi'],
   'jumping-over-puddle': ['mochi'],

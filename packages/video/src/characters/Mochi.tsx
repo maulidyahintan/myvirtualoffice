@@ -22,6 +22,7 @@ import { MochiOverPuddle } from './Puddle';
 import { MochiIntoPuddle } from './FrogPuddle';
 import { MochiOverFence } from './FenceGap';
 import { MochiWanderingLost } from './WetLostMochi';
+import { MochiCarryingToothbrush, ToothbrushInMouth } from './CarriedToothbrush';
 import { GroomedTail, GroomingTongue } from './GroomedTail';
 import { eyesOpen, groomingHead } from './groomingTail';
 import { MochiOnSwing, SwingTail } from './Swing';
@@ -41,6 +42,7 @@ import { MochiOnColdCompress } from './MochiOnCompress';
 import { MochiShakingSock, SockOnHead } from './SockOnSofa';
 import { MochiStretchingAtToe } from './ToeBlanket';
 import { MochiYawningAndSneezing, YawningMouth } from './ToothbrushOnLap';
+import { MochiSlidingIntoSand, RuffledHeadFur } from './SlideSandpit';
 import { leafHop, swipePaw } from './chasingLeaf';
 import { DrinkingTongue, MochiDrinkingFromBowl } from './WaterBowl';
 import { drinkingBow, drinkingTailWag, eyesShutWhileDrinking, walkStep } from './drinkingFromBowl';
@@ -289,6 +291,26 @@ export const Mochi: React.FC<RigProps & MochiPoseProps> = (r) => {
       />
     );
   }
+  if (r.action === 'carrying-toothbrush-in-mouth') {
+    return (
+      <MochiCarryingToothbrush
+        elapsed={r.actionFrames ?? 0}
+        renderMochi={(pose) => (
+          <Mochi
+            {...r}
+            action={undefined}
+            jalan={pose.step}
+            lihatX={pose.lookX}
+            expression={seatedExpression(expression)}
+            headBowPx={pose.headBowPx}
+            headTiltDeg={pose.headTiltDeg}
+            tailWagDeg={pose.tailWagDeg}
+            headCover={<ToothbrushInMouth fur={warna.mochi} stripe={warna.mochiBelang} />}
+          />
+        )}
+      />
+    );
+  }
   if (r.action === 'chasing-leaf-over-fence') {
     return <MochiOverFence elapsed={r.actionFrames ?? 0} renderMochi={(step) => <Mochi {...r} action={undefined} jalan={step} lihatX={1} />} />;
   }
@@ -476,6 +498,26 @@ export const Mochi: React.FC<RigProps & MochiPoseProps> = (r) => {
             expression={pose.surprised ? 'surprised' : seatedExpression(expression)}
             headBowPx={pose.headBowPx}
             whiskerWiggleDeg={pose.whiskerDeg}
+          />
+        )}
+      />
+    );
+  }
+  if (r.action === 'sliding-and-tumbling-in-sand') {
+    const furColors = { fur: warna.mochi, stripe: warna.mochiBelang };
+    return (
+      <MochiSlidingIntoSand
+        elapsed={r.actionFrames ?? 0}
+        colors={furColors}
+        renderMochi={(pose) => (
+          <Mochi
+            {...r}
+            action={undefined}
+            jalan={null}
+            tutup={pose.eyesShut ? 1 : tutup}
+            expression={pose.surprised ? 'surprised' : seatedExpression(expression)}
+            headTiltDeg={pose.headTiltDeg}
+            headCover={<RuffledHeadFur ruffle={pose.ruffle} colors={furColors} />}
           />
         )}
       />
