@@ -16,6 +16,7 @@ import {
   type JourneyAutoPlatform,
   type JourneyPost,
 } from '@kantor/shared';
+import { commandErrorMessage } from './commandError.ts';
 import { youtubeWrite } from './youtube/client.ts';
 
 /** YouTube category "People & Blogs": reflections for adults, not children's education. */
@@ -106,7 +107,7 @@ export async function publishJourney(id: string, platform: JourneyAutoPlatform, 
     });
     return upload;
   } catch (error) {
-    const message = `Upload otomatis ke ${label} gagal: ${error instanceof Error ? error.message : String(error)}`;
+    const message = `Upload otomatis ke ${label} gagal: ${commandErrorMessage(error instanceof Error ? error.message : String(error), 'journey-upload')}`;
     updateJourneyPost(id, (p) => {
       p.note = message;
       p.log.push({ time: deps.now().toISOString(), by: platform, message });

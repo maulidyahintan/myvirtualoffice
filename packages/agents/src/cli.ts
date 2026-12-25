@@ -37,6 +37,7 @@
 import './env.ts';
 import { CHAT_AGENTS, contentDuration, getEpisode, autoShortsCount, listEpisodes, setStatus, STATUS_LABEL, markDone, markBusy, addChatMessage, type ChatAgent, aiJobMarker, isBusy, shortsSplitMarker, parseSceneSelection, PRODUCT_TYPES, getJourneyPost, setJourneyStatus, journeyDriveMarker, JOURNEY_SHEET_MARKER, metricsMarker, type Background, isJourneyAutoPlatform, JOURNEY_AUTO_PLATFORMS, journeyUploadMarker, QARI_IDS, isQariId } from '@kantor/shared';
 import { replyToChat } from './chat.ts';
+import { commandErrorMessage } from './commandError.ts';
 import { fillQariRecitations } from './qariRecitation.ts';
 import { uninstallScheduler, installScheduler, runDailyResearchIfDue } from './automation.ts';
 import { makeProduct, redrawProduct, runDailyProductIfDue } from './productMaker.ts';
@@ -390,17 +391,7 @@ function need(id?: string): string {
 }
 
 main().catch((e: unknown) => {
-  let pesan = e instanceof Error ? e.message : String(e);
-  // the Mac was offline or DNS failed for a moment (Wi-Fi switch, waking from sleep, VPN): nothing was sent
-  if (/ENOTFOUND|EAI_AGAIN|ECONNRESET|ETIMEDOUT|ENETUNREACH|ECONNREFUSED|socket hang up|fetch failed/.test(pesan)) {
-    pesan = `Koneksi internet terputus saat menghubungi server (${pesan.match(/ENOTFOUND|EAI_AGAIN|ECONNRESET|ETIMEDOUT|ENETUNREACH|ECONNREFUSED|socket hang up|fetch failed/)?.[0]}). Belum ada yang terkirim. Cek internet, lalu tekan "Kembalikan ke langkah terakhir yang berhasil" dan ulangi.`;
-  }
-  // Google refuses the stored YouTube login (expired/revoked) — say what to do instead of the raw code
-  if (/invalid_grant/.test(pesan)) {
-    pesan =
-      'Login YouTube kedaluwarsa atau dicabut (invalid_grant). Hubungkan ulang channel: jalankan `npm run auth:youtube`, lalu ulangi. ' +
-      'Supaya tidak terulang tiap 7 hari, ubah aplikasi OAuth di Google Cloud Console dari "Testing" ke "In production".';
-  }
+  const pesan = commandErrorMessage(e instanceof Error ? e.message : String(e), cmd);
   console.error(`❌ ${pesan}`);
   const butuhId = ['write', 'tulis', 'memorization', 'hafalan', 'direct', 'sutradara', 'revise-video', 'revisi-video', 'render', 'upload'].includes(cmd ?? '');
   if (butuhId && arg1) {
@@ -411,6 +402,7 @@ main().catch((e: unknown) => {
     }
   }
   // a journey post stuck mid-step would look busy forever on the dashboard: show it failed, with the reason
-  if (cmd?.startsWith('journey-') && arg1 && getJourneyPost(arg1)) setJourneyStatus(arg1, 'failed', cmd, pesan.slice(0, 300));
+  // (a failed upload is noted by publishJourney: the approved video stays ready, so it can be uploaded again)
+  if (cmd?.startsWith('journey-') && cmd !== 'journey-upload' && arg1 && getJourneyPost(arg1)) setJourneyStatus(arg1, 'failed', cmd, pesan.slice(0, 300));
   process.exit(1);
 });
