@@ -29,6 +29,8 @@ yang paling mendorong jangkauan.
   - pertanyaan reflektif yang mudah dijawab ("Kamu sedang di fase yang mana?"),
   - pilihan singkat ("Kamu tim yang langsung cerita, atau yang dipendam dulu?"), atau
   - ajakan doa yang wajar ("Tulis aamiin kalau kamu juga sedang belajar berserah").
+- **Jangan** menulis ajakan ke YouTube atau link apa pun: sistem menambahkan sendiri satu baris ajakan menonton versi
+  lengkap di YouTube di bawah caption.
 - Tiap caption harus punya kalimat pembuka yang berbeda. Caption reel dan carousel di platform yang sama juga
   harus berbeda, karena isinya berbeda: reel = ditonton, carousel = dibaca pelan sambil digeser.
 - Emoji secukupnya (0–3), yang lembut: 🤍 🌙 🌿 🤲.

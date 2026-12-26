@@ -1,7 +1,7 @@
 // The long tasnie.journey video for YouTube (16:9, three to five minutes): an approved reel's theme told in full,
 // with the story, the evidence explained and the steps spelled out. The reels most watched on YouTube go first, and
 // two long videos are always in the making ahead of the last one posted. Pure, so it is tested without files.
-import { isLongJourney, type JourneyPost, type JourneyStatus } from './journey.ts';
+import { isLongJourney, type FullVideoLink, type JourneyPost, type JourneyStatus } from './journey.ts';
 import { addLocalDays, type ProjectedSlot } from './journeyPlanning.ts';
 
 /**
@@ -96,6 +96,16 @@ export function canBecomeLongVideo(post: Pick<JourneyPost, 'status' | 'format' |
 /** The long video already made (or being made) from a reel; a rejected one doesn't count, so another can be made. */
 export function longVideoOf<P extends Pick<JourneyPost, 'status' | 'format' | 'sourceId'>>(reelId: string, posts: readonly P[]): P | undefined {
   return posts.find((p) => isLongJourney(p) && p.sourceId === reelId && p.status !== 'rejected');
+}
+
+/** The post with the link of its long video once that is live, for the captions that send viewers to it. */
+export function withFullVideo<P extends Pick<JourneyPost, 'id'>>(
+  post: P,
+  posts: readonly Pick<JourneyPost, 'format' | 'sourceId' | 'posted' | 'scheduledFor'>[],
+  nowLocal: string,
+): P & FullVideoLink {
+  const video = posts.find((p) => isLongJourney(p) && p.sourceId === post.id && p.posted?.youtube?.url && (!p.scheduledFor || p.scheduledFor <= nowLocal));
+  return { ...post, fullVideoUrl: video?.posted?.youtube?.url };
 }
 
 const YOUTUBE_VIDEO_ID = /(?:youtube\.com\/(?:shorts\/|watch\?(?:.*&)?v=)|youtu\.be\/)([\w-]{11})/;

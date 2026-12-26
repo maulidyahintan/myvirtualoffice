@@ -7,6 +7,7 @@ import {
   JOURNEY_REEL_PLATFORMS,
   postCaption,
   postCarouselCaption,
+  type FullVideoLink,
   type JourneyPost,
 } from './journey.ts';
 import { plannedPostingTime } from './journeyCalendar.ts';
@@ -43,7 +44,7 @@ export interface JourneyDriveFile {
 const MIME_BY_EXTENSION: Record<string, string> = { mp4: 'video/mp4', jpg: 'image/jpeg', png: 'image/png', zip: 'application/zip' };
 const mimeOf = (file: string) => MIME_BY_EXTENSION[file.split('.').pop()?.toLowerCase() ?? ''] ?? 'application/octet-stream';
 
-type SheetPost = Pick<JourneyPost, 'script' | 'scheduledFor' | 'postingPlan' | 'captions' | 'carouselCaptions'>;
+type SheetPost = Pick<JourneyPost, 'script' | 'scheduledFor' | 'postingPlan' | 'captions' | 'carouselCaptions'> & FullVideoLink;
 
 /** One platform's block of the sheet: its name, when the plan posts it, its title and caption. */
 function sheetBlock(name: string, when: string | undefined, caption: { title?: string; text: string } | undefined): string {

@@ -30,6 +30,8 @@ const {
   allahPronounPlaces,
   platformCaption,
   postCaption,
+  postCarouselCaption,
+  youtubeInvite,
   threadsText,
   reelTimeline,
   JOURNEY_BREATH_SECONDS,
@@ -150,9 +152,36 @@ describe('platformCaption', () => {
 describe('postCaption', () => {
   it('prefers the caption written for the platform and falls back to the script', () => {
     const post = { script: goodScript(), captions: { tiktok: { caption: 'Khusus TikTok', hashtags: ['renungan'] } } };
-    expect(postCaption(post, 'tiktok')?.text).toBe('Khusus TikTok\n\n#Renungan');
+    expect(postCaption(post, 'tiktok')?.text).toBe('Khusus TikTok\n\n▶️ Renungan yang lebih lengkap ada di YouTube, cari: Tasnie Journey\n\n#Renungan');
     expect(postCaption(post, 'instagram')?.text).toContain('Untuk kamu yang sedang lelah.');
     expect(postCaption({}, 'instagram')).toBeUndefined();
+  });
+});
+
+describe('the invitation to YouTube', () => {
+  const URL = 'https://www.youtube.com/watch?v=QYO_X1gI3eM';
+  const written = (caption: string) => ({ caption, hashtags: ['renungan'] });
+
+  it('promises the full version only when the long video is live, with a link where it can be tapped', () => {
+    expect(youtubeInvite('facebook', URL)).toBe(`▶️ Tonton versi lengkapnya di YouTube Tasnie Journey: ${URL}`);
+    expect(youtubeInvite('instagram', URL)).toBe('▶️ Tonton versi lengkapnya di YouTube, cari: Tasnie Journey');
+    expect(youtubeInvite('instagram')).not.toContain('versi lengkapnya');
+  });
+
+  it('is on every reel and carousel caption, except on YouTube without a long video', () => {
+    const post = { script: goodScript() };
+    for (const platform of ['instagram', 'facebook', 'tiktok', 'threads'] as const) {
+      expect(postCaption(post, platform)?.text).toContain('▶️');
+      expect(postCarouselCaption(post, platform)?.text).toContain('▶️');
+    }
+    expect(postCaption({ ...post, fullVideoUrl: URL }, 'youtube')?.text).not.toContain('▶️');
+    expect(postCarouselCaption(post, 'youtube')?.text).not.toContain('▶️');
+    expect(postCarouselCaption({ ...post, fullVideoUrl: URL }, 'youtube')?.text).toContain(URL);
+  });
+
+  it('is left out when the caption has no room for it', () => {
+    const post = { script: goodScript(), carouselCaptions: { threads: written('a'.repeat(480)) } };
+    expect(postCarouselCaption(post, 'threads')?.text).toBe(`${'a'.repeat(480)}\n\n#Renungan`);
   });
 });
 

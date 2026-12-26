@@ -7,6 +7,7 @@ import {
   JOURNEY_CAROUSEL_PLATFORMS,
   JOURNEY_REEL_PEAKS,
   postCaption,
+  type FullVideoLink,
   postCarouselCaption,
   type JourneyCarouselPlatform,
   type JourneyPlanName,
@@ -248,7 +249,7 @@ function linkLines(post: Pick<JourneyPost, 'id' | 'drive' | 'files'>, kind: Jour
 }
 
 /** Ready-to-paste caption blocks, one per platform of the task, with the title where the platform asks for one. */
-function captionBlocks(post: Pick<JourneyPost, 'script' | 'captions' | 'carouselCaptions'>, kind: JourneyPostingTask['kind'], platforms: readonly JourneyPlatform[]): string[] {
+function captionBlocks(post: Pick<JourneyPost, 'script' | 'captions' | 'carouselCaptions'> & FullVideoLink, kind: JourneyPostingTask['kind'], platforms: readonly JourneyPlatform[]): string[] {
   return platforms.map((platform) => {
     const caption = kind === 'reel' ? postCaption(post, platform) : postCarouselCaption(post, platform as JourneyCarouselPlatform);
     const title = caption?.title ? `Judul: ${caption.title}\n` : '';
@@ -268,7 +269,7 @@ function platformNames(kind: JourneyPostingTask['kind'], platforms: readonly Jou
  * or a YouTube slot.
  */
 export function journeyCalendarEvents(
-  post: Pick<JourneyPost, 'id' | 'script' | 'captions' | 'carouselCaptions' | 'drive' | 'files' | 'posted' | 'carouselPosted' | 'format'> & PlannedPost,
+  post: Pick<JourneyPost, 'id' | 'script' | 'captions' | 'carouselCaptions' | 'drive' | 'files' | 'posted' | 'carouselPosted' | 'format'> & PlannedPost & FullVideoLink,
   times: readonly string[] | undefined,
 ): JourneyCalendarEvent[] {
   // a long video goes to YouTube by itself: nothing to post by hand

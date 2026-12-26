@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { JourneyPost } from './journey.ts';
-import { canBecomeLongVideo, longVideoOf, LONG_VIDEO_QUEUE_SIZE, longVideoSources, longVideosInMaking, longVideosToStart, nextLongVideoSlot, nextLongVideoSource, projectedLongSlots, youtubeVideoId } from './journeyLong.ts';
+import { canBecomeLongVideo, longVideoOf, LONG_VIDEO_QUEUE_SIZE, longVideoSources, longVideosInMaking, longVideosToStart, nextLongVideoSlot, nextLongVideoSource, projectedLongSlots, withFullVideo, youtubeVideoId } from './journeyLong.ts';
 
 const script = { title: 't', beats: [], evidences: [], slides: [], caption: '', hashtags: [], shortTitle: 's' };
 type P = Pick<JourneyPost, 'id' | 'status' | 'scheduledFor' | 'format' | 'sourceId' | 'script' | 'created' | 'youtubeViews' | 'compilation'>;
@@ -63,6 +63,21 @@ describe('longVideoOf', () => {
 
   it('finds none when it was rejected, so another can be made', () => {
     expect(longVideoOf('reel', [long('mine', { status: 'rejected' })])).toBeUndefined();
+  });
+});
+
+describe('withFullVideo', () => {
+  const url = 'https://www.youtube.com/watch?v=QYO_X1gI3eM';
+  const video = { format: 'long' as const, sourceId: 'reel', scheduledFor: '2026-12-26T16:00', posted: { youtube: { at: 'x', url } } };
+
+  it("carries the long video's link once it is live, not while it is only scheduled", () => {
+    expect(withFullVideo({ id: 'reel' }, [video], '2026-12-26T16:00').fullVideoUrl).toBe(url);
+    expect(withFullVideo({ id: 'reel' }, [video], '2026-12-26T15:59').fullVideoUrl).toBeUndefined();
+  });
+
+  it('carries nothing for another reel or a video not uploaded yet', () => {
+    expect(withFullVideo({ id: 'other' }, [video], '2026-12-27T00:00').fullVideoUrl).toBeUndefined();
+    expect(withFullVideo({ id: 'reel' }, [{ ...video, posted: undefined }], '2026-12-27T00:00').fullVideoUrl).toBeUndefined();
   });
 });
 

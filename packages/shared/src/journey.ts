@@ -10,6 +10,8 @@ import { quoteProblems } from './journeyQuotes.ts';
 import type { JourneyCompilationPart } from './journeyCompilation.ts';
 
 export const JOURNEY_HANDLE = '@tasnie.journey';
+/** The YouTube channel's name, as viewers search for it. */
+export const JOURNEY_YOUTUBE_CHANNEL = 'Tasnie Journey';
 
 /** Where tasnie.journey can be followed, shown at the end of every reel and on the last carousel slide. */
 export const JOURNEY_SOCIALS: readonly { platform: string; name: string }[] = [
@@ -409,6 +411,32 @@ const shortsTitle = (title: string) => (title.includes('#Shorts') ? title.trim()
 /** Room the hashtag line takes after the caption (two line breaks and the tags). */
 const tagRoom = (tags: readonly string[]) => (tags.length ? tags.join(' ').length + 2 : 0);
 
+/** Where a link in a caption can be tapped; elsewhere (Instagram, TikTok) viewers have to search for the channel. */
+const LINKING_PLATFORMS: readonly JourneyPlatform[] = ['facebook', 'threads', 'youtube'];
+
+/**
+ * The line that invites viewers of another platform to the YouTube channel. It promises the full version only when
+ * the post's long video is live (`fullVideoUrl`); on YouTube itself only that link is worth a line.
+ */
+export function youtubeInvite(platform: JourneyPlatform, fullVideoUrl?: string): string | undefined {
+  if (fullVideoUrl) {
+    return LINKING_PLATFORMS.includes(platform)
+      ? `▶️ Tonton versi lengkapnya di YouTube ${JOURNEY_YOUTUBE_CHANNEL}: ${fullVideoUrl}`
+      : `▶️ Tonton versi lengkapnya di YouTube, cari: ${JOURNEY_YOUTUBE_CHANNEL}`;
+  }
+  return platform === 'youtube' ? undefined : `▶️ Renungan yang lebih lengkap ada di YouTube, cari: ${JOURNEY_YOUTUBE_CHANNEL}`;
+}
+
+/** The caption, the YouTube invitation and the hashtags; the invitation is left out when the platform has no room for it. */
+function captionText(body: string, tags: readonly string[], maxChars: number, invite?: string): string {
+  const join = (...parts: (string | undefined)[]) => parts.filter(Boolean).join('\n\n');
+  const invited = join(body, invite, tags.join(' '));
+  return invited.length <= maxChars ? invited : join(body, tags.join(' '));
+}
+
+/** Room the invitation takes in a caption, with its line breaks. */
+const inviteRoom = (invite?: string) => (invite ? invite.length + 2 : 0);
+
 /**
  * The ready-to-paste caption for one platform: the caption written for that platform when there is one, else the
  * shared caption with that platform's share of the script's hashtags.
@@ -417,17 +445,28 @@ export function platformCaption(
   platform: JourneyPlatform,
   script: Pick<JourneyScript, 'caption' | 'hashtags' | 'shortTitle'>,
   written?: JourneyPlatformCaption,
+  invite?: string,
 ): PlatformCaption {
+  const { maxChars } = JOURNEY_CAPTION_LIMITS[platform];
   const tags = [...new Set((written?.hashtags ?? script.hashtags).map(normalizeHashtag).filter(Boolean))].slice(0, written ? JOURNEY_CAPTION_LIMITS[platform].maxHashtags : HASHTAGS_USED[platform]);
-  const body = written?.caption.trim() || (platform === 'threads' ? threadsText(script.caption, JOURNEY_CAPTION_LIMITS.threads.maxChars - tagRoom(tags)) : script.caption.trim());
-  const text = [body, tags.join(' ')].filter(Boolean).join('\n\n');
+  const body = written?.caption.trim() || (platform === 'threads' ? threadsText(script.caption, maxChars - tagRoom(tags) - inviteRoom(invite)) : script.caption.trim());
+  const text = captionText(body, tags, maxChars, invite);
   if (platform !== 'youtube') return { text };
   return { title: shortsTitle(written?.title?.trim() || script.shortTitle), text };
 }
 
-/** A post's caption for one platform, preferring the one written for that platform. */
-export function postCaption(post: Pick<JourneyPost, 'script' | 'captions'>, platform: JourneyPlatform): PlatformCaption | undefined {
-  return post.script ? platformCaption(platform, post.script, post.captions?.[platform]) : undefined;
+/** What a reel's captions need to know of its long video: its link once it is live (see withFullVideo). */
+export interface FullVideoLink {
+  fullVideoUrl?: string;
+}
+
+/**
+ * A post's caption for one platform, preferring the one written for that platform, with the invitation to YouTube
+ * (not on the Short itself, which goes up before its long video exists).
+ */
+export function postCaption(post: Pick<JourneyPost, 'script' | 'captions'> & FullVideoLink, platform: JourneyPlatform): PlatformCaption | undefined {
+  const invite = platform === 'youtube' ? undefined : youtubeInvite(platform, post.fullVideoUrl);
+  return post.script ? platformCaption(platform, post.script, post.captions?.[platform], invite) : undefined;
 }
 
 /**
@@ -448,18 +487,19 @@ export function carouselCaption(
   platform: JourneyCarouselPlatform,
   script: Pick<JourneyScript, 'caption' | 'hashtags' | 'shortTitle'>,
   written?: JourneyPlatformCaption,
+  invite?: string,
 ): PlatformCaption {
   const limits = JOURNEY_CAROUSEL_CAPTION_LIMITS[platform];
   const tags = [...new Set((written?.hashtags ?? script.hashtags).map(normalizeHashtag).filter(Boolean))].slice(0, written ? limits.maxHashtags : CAROUSEL_HASHTAGS_USED[platform]);
-  const body = written?.caption.trim() || (platform === 'threads' ? threadsText(script.caption, limits.maxChars - tagRoom(tags)) : script.caption.trim());
-  const text = [body, tags.join(' ')].filter(Boolean).join('\n\n');
+  const body = written?.caption.trim() || (platform === 'threads' ? threadsText(script.caption, limits.maxChars - tagRoom(tags) - inviteRoom(invite)) : script.caption.trim());
+  const text = captionText(body, tags, limits.maxChars, invite);
   return limits.maxTitleChars === undefined ? { text } : { title: (written?.title?.trim() || script.shortTitle).trim(), text };
 }
 
-/** A post's carousel caption for one platform; Threads falls back to the text written before it had a carousel. */
-export function postCarouselCaption(post: Pick<JourneyPost, 'script' | 'captions' | 'carouselCaptions'>, platform: JourneyCarouselPlatform): PlatformCaption | undefined {
+/** A post's carousel caption for one platform, with the invitation to YouTube; Threads falls back to the text written before it had a carousel. */
+export function postCarouselCaption(post: Pick<JourneyPost, 'script' | 'captions' | 'carouselCaptions'> & FullVideoLink, platform: JourneyCarouselPlatform): PlatformCaption | undefined {
   const written = post.carouselCaptions?.[platform] ?? (platform === 'threads' ? post.captions?.threads : undefined);
-  return post.script ? carouselCaption(platform, post.script, written) : undefined;
+  return post.script ? carouselCaption(platform, post.script, written, youtubeInvite(platform, post.fullVideoUrl)) : undefined;
 }
 
 /** What is wrong with a carousel caption (empty when it can be posted). */

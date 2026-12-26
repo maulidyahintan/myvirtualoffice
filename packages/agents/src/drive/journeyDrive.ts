@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { Readable } from 'node:stream';
 import type { drive_v3 } from 'googleapis';
-import { getJourneyPost, loadConfig, journeyDriveFiles, journeyDriveFolderName, journeyFilesDir, JOURNEY_DRIVE_ROOT, updateJourneyPost, type JourneyDriveFile } from '@kantor/shared';
+import { getJourneyPost, isoToLocal, listJourneyPosts, loadConfig, withFullVideo, journeyDriveFiles, journeyDriveFolderName, journeyFilesDir, JOURNEY_DRIVE_ROOT, updateJourneyPost, type JourneyDriveFile } from '@kantor/shared';
 import { driveClient } from './client.ts';
 
 const FOLDER_MIME = 'application/vnd.google-apps.folder';
@@ -71,7 +71,8 @@ export async function uploadJourneyToDrive(id: string, drive: DriveApi | undefin
   if (!drive) throw new Error('Google Drive belum terhubung. Jalankan sekali: npm run auth:drive');
   const post = getJourneyPost(id);
   if (!post) throw new Error(`Postingan journey ${id} tidak ditemukan`);
-  const files = journeyDriveFiles(post, loadConfig().journeySchedule?.times);
+  const cfg = loadConfig();
+  const files = journeyDriveFiles(withFullVideo(post, listJourneyPosts(), isoToLocal(new Date().toISOString(), cfg.timeZone)), cfg.journeySchedule?.times);
   if (!files.some((f) => f.localFile)) throw new Error('Belum ada reel atau carousel untuk diunggah');
   const dir = journeyFilesDir(id);
   const missing = files.filter((f) => f.localFile && !fs.existsSync(path.join(dir, f.localFile)));

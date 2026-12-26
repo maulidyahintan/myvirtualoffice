@@ -21,6 +21,7 @@ import {
   isLongJourney,
   canBecomeLongVideo,
   longVideoOf,
+  withFullVideo,
   nextLongVideoSlot,
   scriptFieldName,
   SCRIPT_FIELD_MAX_CHARS,
@@ -42,6 +43,7 @@ import {
   isOwnRecording,
   type JourneyPlatform,
   type JourneyPost,
+  type FullVideoLink,
 } from '@kantor/shared';
 import { AutoRefresh } from '@/components/AutoRefresh';
 import { CopyButton } from '@/components/CopyButton';
@@ -228,7 +230,7 @@ function MediaView({ post }: { post: JourneyPost }) {
 const carouselUploadUrl = (platform: JourneyCarouselPlatform) => (platform === 'youtube' ? JOURNEY_YOUTUBE_POSTS_URL : JOURNEY_UPLOAD_URL[platform]);
 
 /** One platform's ready-to-paste reel or carousel caption, with its planned time, copy buttons, the upload link and the "posted" mark. */
-function PlatformPanel({ post, platform, kind, times }: { post: JourneyPost; platform: JourneyPlatform; kind: 'reel' | 'carousel'; times?: string[] }) {
+function PlatformPanel({ post, platform, kind, times }: { post: JourneyPost & FullVideoLink; platform: JourneyPlatform; kind: 'reel' | 'carousel'; times?: string[] }) {
   const isReel = kind === 'reel';
   const carouselPlatform = platform as JourneyCarouselPlatform;
   const caption = isReel ? postCaption(post, platform) : postCarouselCaption(post, carouselPlatform);
@@ -589,7 +591,10 @@ export default async function JourneyPostPage({ params }: { params: Promise<{ id
   const source = post.sourceId ? getJourneyPost(post.sourceId) : undefined;
   const showSchedule = showPlatforms || post.status === 'needs_review';
   const slot = youtubeSlot(post);
-  const postTimes = loadConfig().journeySchedule?.times;
+  const cfg = loadConfig();
+  const postTimes = cfg.journeySchedule?.times;
+  // the captions invite to the full version once its long video is live
+  const captionedPost = withFullVideo(post, listJourneyPosts(), isoToLocal(new Date().toISOString(), cfg.timeZone));
   return (
     <div className="stack">
       <AutoRefresh aktif={busy || uploading || publishing} detik={AUTO_REFRESH_SECONDS} />
@@ -645,11 +650,11 @@ export default async function JourneyPostPage({ params }: { params: Promise<{ id
           <CaptionRewrite post={post} busy={busy} />
           <b>🎬 Reel (video)</b>
           {JOURNEY_REEL_PLATFORMS.map((platform) => (
-            <PlatformPanel key={`reel-${platform}`} post={post} platform={platform} kind="reel" times={postTimes} />
+            <PlatformPanel key={`reel-${platform}`} post={captionedPost} platform={platform} kind="reel" times={postTimes} />
           ))}
           <b>🖼️ Carousel (slide)</b>
           {JOURNEY_CAROUSEL_PLATFORMS.map((platform) => (
-            <PlatformPanel key={`carousel-${platform}`} post={post} platform={platform} kind="carousel" times={postTimes} />
+            <PlatformPanel key={`carousel-${platform}`} post={captionedPost} platform={platform} kind="carousel" times={postTimes} />
           ))}
         </div>
       ) : null}
