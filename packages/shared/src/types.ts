@@ -478,6 +478,8 @@ export interface AppConfig {
   }[];
   /** Cache playlist name → YouTube playlist ID (filled automatically when playlist found/created). */
   youtubePlaylists?: Record<string, string>;
+  /** The same for the tasnie.journey channel, whose playlists may have the same names. */
+  journeyPlaylists?: Record<string, string>;
   /** Target dates (YYYY-MM-DD) the owner wants each platform to be monetized by. */
   monetizationGoals?: { youtube?: string; facebook?: string };
   /** The same, for tasnie.journey. */

@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { AsbabSurahList } from '@/components/AsbabSurahList';
 import { AutoRefresh } from '@/components/AutoRefresh';
 import { SearchBox } from '@/components/SearchBox';
-import { asbabIndex, JOURNEY_BUSY_STATUSES, JOURNEY_STATUS_LABEL, journeySurahIndex, listJourneyPosts, QURAN_SURAH_COUNT, verseRangeLabel, type JourneyPost, type SurahEpisode, type SurahIndex } from '@kantor/shared';
+import { ASBAB_PLAYLIST, ASBAB_SHORTS_PLAYLIST, asbabIndex, loadConfig, JOURNEY_BUSY_STATUSES, JOURNEY_STATUS_LABEL, journeySurahIndex, listJourneyPosts, QURAN_SURAH_COUNT, verseRangeLabel, type JourneyPost, type SurahEpisode, type SurahIndex } from '@kantor/shared';
 import { postLabel } from '@/lib/journeyView';
 import { filterSurahs, parseSurahEdition, parseSurahFilter, SURAH_EDITION_LABEL, SURAH_EDITIONS, SURAH_FILTER_LABEL, SURAH_FILTERS, type SurahEdition, type SurahFilter } from '@/lib/surahView';
 
@@ -56,6 +56,23 @@ function EvidenceList({ surahs }: { surahs: SurahIndex<JourneyPost>['surahs'] })
             <p className="muted kecil">Belum ada episode dari surat ini.</p>
           )}
         </details>
+      ))}
+    </div>
+  );
+}
+
+/** The edition's playlists on YouTube, once made; uploaded episodes go in by themselves. */
+function PlaylistLinks() {
+  const ids = loadConfig().journeyPlaylists ?? {};
+  const made = [ASBAB_PLAYLIST, ASBAB_SHORTS_PLAYLIST].filter((name) => ids[name]);
+  if (!made.length) return null;
+  return (
+    <div className="row kecil" style={{ gap: 12, flexWrap: 'wrap' }}>
+      <span className="muted">Playlist YouTube (terisi otomatis setelah upload):</span>
+      {made.map((name) => (
+        <a key={name} href={`https://www.youtube.com/playlist?list=${ids[name]}`} target="_blank" rel="noreferrer">
+          📂 {name} ↗
+        </a>
       ))}
     </div>
   );
@@ -121,6 +138,7 @@ export default async function JourneySurahPage({ searchParams }: { searchParams:
         ))}
       </div>
 
+      {isAsbab ? <PlaylistLinks /> : null}
       {isAsbab ? <AsbabSurahList surahs={shownAsbab} /> : <EvidenceList surahs={shown} />}
       {(isAsbab ? shownAsbab : shown).length ? null : <p className="muted">Tidak ada surat yang cocok.</p>}
 

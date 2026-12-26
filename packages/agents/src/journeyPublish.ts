@@ -18,6 +18,7 @@ import {
 } from '@kantor/shared';
 import { commandErrorMessage } from './commandError.ts';
 import { youtubeWrite } from './youtube/client.ts';
+import { fillAsbabPlaylists } from './youtube/journeyPlaylist.ts';
 
 /** YouTube category "People & Blogs": reflections for adults, not children's education. */
 const PEOPLE_AND_BLOGS_CATEGORY = '22';
@@ -34,11 +35,14 @@ export interface JourneyUpload {
 export interface JourneyPublishDeps {
   youtube: () => Pick<youtube_v3.Youtube, 'videos' | 'channels'>;
   now: () => Date;
+  /** Put the uploaded asbabun nuzul episodes in their playlists. */
+  fillPlaylists: () => Promise<unknown>;
 }
 
 const defaultDeps: JourneyPublishDeps = {
   youtube: () => youtubeWrite('journey'),
   now: () => new Date(),
+  fillPlaylists: () => fillAsbabPlaylists(),
 };
 
 /** The post with its rendered reel on disk, or an error saying what is missing. */
@@ -93,6 +97,12 @@ const UPLOADERS: Record<JourneyAutoPlatform, (id: string, deps?: JourneyPublishD
 
 /** Upload to one platform and record it on the post: posted with its link, or a note saying why it failed. */
 export async function publishJourney(id: string, platform: JourneyAutoPlatform, deps: JourneyPublishDeps = defaultDeps): Promise<JourneyUpload> {
+  const upload = await uploadAndRecord(id, platform, deps);
+  if (getJourneyPost(id)?.asbab) await deps.fillPlaylists();
+  return upload;
+}
+
+async function uploadAndRecord(id: string, platform: JourneyAutoPlatform, deps: JourneyPublishDeps): Promise<JourneyUpload> {
   const label = JOURNEY_PLATFORM_LABEL[platform];
   try {
     const upload = await UPLOADERS[platform](id, deps);

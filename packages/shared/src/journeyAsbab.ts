@@ -59,6 +59,18 @@ export function asbabScriptProblems(asbab: JourneyAsbab | undefined, script: Pic
   return problems;
 }
 
+/** The edition's playlist on the journey channel; it names both kinds, so a story is never listed as asbabun nuzul. */
+export const ASBAB_PLAYLIST = 'Asbabun Nuzul & Kisah Surat';
+export const ASBAB_SHORTS_PLAYLIST = `${ASBAB_PLAYLIST} Shorts`;
+
+/** The playlist an episode's video belongs in: long videos and Shorts have one each. */
+export const asbabPlaylistName = (post: Pick<JourneyPost, 'format'>): string => (isLongJourney(post) ? ASBAB_PLAYLIST : ASBAB_SHORTS_PLAYLIST);
+
+/** The episodes on YouTube that are not in their playlist yet. */
+export function asbabPostsWithoutPlaylist<P extends Pick<JourneyPost, 'asbab' | 'format' | 'posted' | 'youtubePlaylist'>>(posts: readonly P[]): P[] {
+  return posts.filter((post) => post.asbab && post.posted?.youtube?.url && post.youtubePlaylist?.name !== asbabPlaylistName(post));
+}
+
 type AsbabPost = Pick<JourneyPost, 'id' | 'status' | 'format' | 'sourceId' | 'asbab' | 'files' | 'created'>;
 
 /** One episode: the reel and, once it is started, the long video that tells it in full. */

@@ -32,6 +32,7 @@ function savePost(fields: Partial<import('@kantor/shared').JourneyPost> = {}) {
 }
 
 function fakes() {
+  const fillPlaylists = vi.fn(async () => 1);
   const insert = vi.fn(async ({ media }: { media: { body: NodeJS.ReadableStream } }) => {
     await text(media.body);
     return { data: { id: 'yt1' } };
@@ -39,8 +40,9 @@ function fakes() {
   const deps: Deps = {
     youtube: () => ({ videos: { insert }, channels: { list: async () => ({ data: { items: [{ snippet: { title: 'Tasnie Journey' } }] } }) } }) as never,
     now: () => NOW,
+    fillPlaylists,
   };
-  return { deps, insert };
+  return { deps, insert, fillPlaylists };
 }
 
 beforeEach(() => savePost());
@@ -80,6 +82,17 @@ describe('publishJourney to YouTube', () => {
 
     const snippet = (insert.mock.calls[0][0] as unknown as { requestBody: { snippet: { title: string; description: string } } }).requestBody.snippet;
     expect(snippet).toMatchObject({ title: 'Judul YouTube #Shorts', description: 'Khusus YouTube\n\n#Tawakal' });
+  });
+
+  it('puts an asbabun nuzul episode in its playlist once it is uploaded, and no other post', async () => {
+    const { deps, fillPlaylists } = fakes();
+    await publishJourney(ID, 'youtube', deps);
+    expect(fillPlaylists).not.toHaveBeenCalled();
+
+    savePost({ asbab: { surah: 111, kind: 'asbab', verses: '1' } });
+    fillPlaylists.mockImplementation(async () => (shared.getJourneyPost(ID)?.posted?.youtube ? 1 : 0));
+    await publishJourney(ID, 'youtube', deps);
+    await expect(fillPlaylists.mock.results[0].value).resolves.toBe(1);
   });
 
   it('goes public right away when the planned time has passed', async () => {

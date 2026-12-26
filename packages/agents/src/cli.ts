@@ -29,6 +29,7 @@
 //   npm run kantor -- journey-render <id>       (render ulang reel & carousel yang sudah bersuara)
 //   npm run kantor -- journey-ilustrasi <id>    (gambar ilustrasi AI per beat untuk latar reel)
 //   npm run kantor -- journey-upload <id> youtube  (upload reel journey ke channel YouTube tasnie.journey)
+//   npm run kantor -- journey-playlist          (buat playlist asbabun nuzul di YouTube journey & masukkan video yang belum)
 //   npm run kantor -- journey-dalil <id>        (lengkapi teks Arab & arti ayat/hadits yang baru disebut sumbernya)
 //   npm run kantor -- journey-caption <id>      (tulis ulang caption khusus tiap platform)
 //   npm run kantor -- journey-animasi <id>      (tulis ulang animasi doodle Motlab lalu render ulang)
@@ -53,6 +54,7 @@ import { readJourneySheetState, syncJourneySheetLogged } from './sheet/journeySh
 import { currentKeys, paintBackground, readManifest, readPaintingSources } from './paintBackgrounds.ts';
 import { renderJourney, renderJourneyCarousel } from './journeyRender.ts';
 import { publishJourney } from './journeyPublish.ts';
+import { ensureAsbabPlaylists, fillAsbabPlaylists } from './youtube/journeyPlaylist.ts';
 import { writeJourneyCaptions } from './journeyCaptions.ts';
 import { illustrateJourney } from './journeyIllustrate.ts';
 import { animateJourney } from './journeyAnimate.ts';
@@ -161,6 +163,11 @@ async function main() {
       });
     case 'journey-calendar':
       return runMarked(journeyDriveMarker(need(arg1)), () => syncJourneyCalendarLogged(arg1!));
+    case 'journey-playlist': {
+      const playlists = await ensureAsbabPlaylists();
+      for (const [name, id] of Object.entries(playlists)) console.log(`${name}: https://www.youtube.com/playlist?list=${id}`);
+      return console.log(`${await fillAsbabPlaylists()} video dimasukkan`);
+    }
     case 'journey-dalil':
       return runMarked(`journey-${need(arg1)}`, async () => console.log(`${await completeJourneyQuotes(arg1!)} kutipan dilengkapi`));
     case 'journey-caption':

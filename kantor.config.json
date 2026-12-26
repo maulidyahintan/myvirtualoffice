@@ -115,5 +115,9 @@
   },
   "journeyCalendarGuests": [
     "vector.squad7@gmail.com"
-  ]
+  ],
+  "journeyPlaylists": {
+    "Asbabun Nuzul & Kisah Surat": "PLRctoUcMaaSQ",
+    "Asbabun Nuzul & Kisah Surat Shorts": "PLCdPzpGrmkwM"
+  }
 }

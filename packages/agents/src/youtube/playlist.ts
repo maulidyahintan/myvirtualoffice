@@ -1,7 +1,8 @@
 // Playlist YouTube per tipe video: cari playlist channel berdasarkan nama, buat kalau belum ada,
 // lalu masukkan video (tanpa dobel). Shorts punya playlist sendiri ("Hafalan Shorts"), terpisah dari video
 // biasa. ID playlist disimpan di kantor.config.json (youtubePlaylists).
-import { loadConfig, playlistName, saveConfig, type Episode } from '@kantor/shared';
+import type { youtube_v3 } from 'googleapis';
+import { loadConfig, playlistName, saveConfig, type AppConfig, type Episode } from '@kantor/shared';
 import { youtubeWrite } from './client.ts';
 
 const DESKRIPSI: Record<string, string> = {
@@ -17,13 +18,23 @@ function description(name: string): string {
   return base === name ? text : `${text} Versi Shorts (video pendek).`;
 }
 
-/** Playlist ID for this name: from cache, from channel playlist list, or create new. */
-export async function playlistId(name: string): Promise<{ id: string; isNew: boolean }> {
-  const cfg = loadConfig();
-  const cached = cfg.youtubePlaylists?.[name];
+/** Where the ids of a channel's playlists are kept in the config: each channel has its own. */
+type PlaylistCache = keyof Pick<AppConfig, 'youtubePlaylists' | 'journeyPlaylists'>;
+
+/** A playlist of one channel. */
+export interface PlaylistTarget {
+  youtube: Pick<youtube_v3.Youtube, 'playlists' | 'playlistItems'>;
+  cache: PlaylistCache;
+  name: string;
+  /** Written on the playlist when it is made. */
+  description: string;
+}
+
+/** The playlist's ID: from the config, from the channel's playlists, or newly made. */
+export async function findOrCreatePlaylist({ youtube: yt, cache, name, description: text }: PlaylistTarget): Promise<{ id: string; isNew: boolean }> {
+  const cached = loadConfig()[cache]?.[name];
   if (cached) return { id: cached, isNew: false };
 
-  const yt = youtubeWrite();
   let id: string | undefined;
   let pageToken: string | undefined;
   do {
@@ -37,7 +48,7 @@ export async function playlistId(name: string): Promise<{ id: string; isNew: boo
     const r = await yt.playlists.insert({
       part: ['snippet', 'status'],
       requestBody: {
-        snippet: { title: name, description: description(name), defaultLanguage: 'id' },
+        snippet: { title: name, description: text, defaultLanguage: 'id' },
         status: { privacyStatus: 'public' },
       },
     });
@@ -45,8 +56,21 @@ export async function playlistId(name: string): Promise<{ id: string; isNew: boo
     isNew = true;
   }
   const latest = loadConfig();
-  saveConfig({ ...latest, youtubePlaylists: { ...latest.youtubePlaylists, [name]: id } });
+  saveConfig({ ...latest, [cache]: { ...latest[cache], [name]: id } });
   return { id, isNew };
+}
+
+/** Put a video in a playlist unless it is there already; returns what was done, for the log. */
+export async function putInPlaylist({ youtube: yt, name }: PlaylistTarget, { id, isNew }: { id: string; isNew: boolean }, videoId: string): Promise<string> {
+  return retryOnNotFound(async () => {
+    const existing = await yt.playlistItems.list({ part: ['id'], playlistId: id, videoId, maxResults: 1 });
+    if (existing.data.items?.length) return `Sudah ada di playlist "${name}"`;
+    await yt.playlistItems.insert({
+      part: ['snippet'],
+      requestBody: { snippet: { playlistId: id, resourceId: { kind: 'youtube#video', videoId } } },
+    });
+    return `Dimasukkan ke playlist "${name}"${isNew ? ' (playlist baru dibuat)' : ''}`;
+  });
 }
 
 /**
@@ -55,22 +79,12 @@ export async function playlistId(name: string): Promise<{ id: string; isNew: boo
  */
 export async function addToPlaylist(ep: Episode, videoId: string): Promise<{ name: string; id: string; message: string }> {
   const cfg = loadConfig();
-  const yt = youtubeWrite();
   // Manually filled playlist ID per series is prioritized (regular videos only: Shorts go to their own playlist)
   const manual = ep.idea.format === 'short' ? undefined : cfg.series.find((s) => s.id === ep.idea.series)?.playlistId?.trim();
   const name = playlistName(ep, cfg);
-  const { id, isNew } = manual ? { id: manual, isNew: false } : await playlistId(name);
-
-  return retryOnNotFound(async () => {
-    const existing = await yt.playlistItems.list({ part: ['id'], playlistId: id, videoId, maxResults: 1 });
-    if (existing.data.items?.length) return { name, id, message: `Sudah ada di playlist "${name}"` };
-
-    await yt.playlistItems.insert({
-      part: ['snippet'],
-      requestBody: { snippet: { playlistId: id, resourceId: { kind: 'youtube#video', videoId } } },
-    });
-    return { name, id, message: `Dimasukkan ke playlist "${name}"${isNew ? ' (playlist baru dibuat)' : ''}` };
-  });
+  const target: PlaylistTarget = { youtube: youtubeWrite(), cache: 'youtubePlaylists', name, description: description(name) };
+  const playlist = manual ? { id: manual, isNew: false } : await findOrCreatePlaylist(target);
+  return { name, id: playlist.id, message: await putInPlaylist(target, playlist, videoId) };
 }
 
 /**

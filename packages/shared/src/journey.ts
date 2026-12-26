@@ -301,6 +301,8 @@ export interface JourneyPost {
   /** Files in data/journey/<id>/. */
   files?: { reel?: string; slides?: string[]; carouselZip?: string };
   posted?: Partial<Record<JourneyPlatform, JourneyUpload>>;
+  /** The playlist of the journey channel its video was put in. */
+  youtubePlaylist?: { name: string; id: string };
   /** Views of the reel on YouTube when last read (see journeyViews.ts); they order the long videos to make. */
   youtubeViews?: { count: number; at: string };
   /** Where the carousel is posted too; it does not change the status, which follows the reel. */
