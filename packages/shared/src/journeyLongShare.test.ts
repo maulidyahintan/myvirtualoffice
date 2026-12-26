@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { JourneyPost, JourneyScript } from './journey.ts';
-import { freeLongShareTime, longFacebookCaption, longShareBlock, longShareTime, longStoryText, longVideoTitle } from './journeyLongShare.ts';
+import { freeLongShareTime, longFacebookCaption, longShareBlock, longShareTime, longStoryText, longVideoTitle, airingState } from './journeyLongShare.ts';
 
 const script = (over: Partial<JourneyScript> = {}): JourneyScript => ({
   title: 'Versi panjang',
@@ -20,6 +20,20 @@ describe('longShareTime', () => {
     expect(longShareTime(long('a'))).toBe('2026-12-27T16:30');
     expect(longShareTime(long('a', { longShareAt: '2026-12-30T16:30' }))).toBe('2026-12-30T16:30');
     expect(longShareTime({})).toBeUndefined();
+  });
+});
+
+describe('airingState', () => {
+  const x = { at: 'x' };
+
+  it('is scheduled before the YouTube time, even when already uploaded', () => {
+    expect(airingState(long('a', { posted: { youtube: x } }), '2026-12-27T15:59')).toBe('scheduled');
+    expect(airingState({}, '2026-12-27T15:59')).toBe('scheduled');
+  });
+
+  it('tells reels and long videos apart from their YouTube time on, whatever is posted by hand', () => {
+    expect(airingState(long('a'), '2026-12-27T16:00')).toBe('airedLong');
+    expect(airingState({ scheduledFor: '2026-12-27T05:00' }, '2026-12-27T05:00')).toBe('airedReel');
   });
 });
 

@@ -14,7 +14,8 @@ import {
   scheduledPosts,
   stockLastsUntil,
   shiftMonth,
-  type JourneyPost,
+  airingState,
+  type AiringState,
 } from '@kantor/shared';
 import { JourneyPlatformIcons } from '@/components/JourneyPlatformIcons';
 import { SubmitButton } from '@/components/SubmitButton';
@@ -56,11 +57,8 @@ async function SheetPanel() {
   );
 }
 
-/** How a scheduled post looks: posted everywhere, waiting for its time, or its time has passed without all uploads. */
-function chipClass(post: JourneyPost, now: string): string {
-  if (post.status === 'posted') return 'jadwal-chip tayang';
-  return post.scheduledFor! < now ? 'jadwal-chip saran' : 'jadwal-chip terjadwal';
-}
+/** How a scheduled post looks: green before its YouTube time, after it grey for a reel and yellow for a long video. */
+const CHIP_CLASS: Record<AiringState, string> = { scheduled: 'jadwal-chip terjadwal', airedReel: 'jadwal-chip tayang', airedLong: 'jadwal-chip saran' };
 
 /** Why a slot is only an estimate. */
 const PROJECTION_NOTE = 'Belum disetujui: slot ini perkiraan kalau disetujui sekarang';
@@ -136,13 +134,13 @@ export default async function JourneySchedulePage({ searchParams }: { searchPara
           </div>
           <div className="legenda kecil">
             <span>
-              <i className="terjadwal" /> Terjadwal
+              <i className="terjadwal" /> Belum tayang di YouTube
             </span>
             <span>
-              <i className="tayang" /> Sudah di semua platform
+              <i className="tayang" /> Reel, sudah lewat jam tayang YouTube
             </span>
             <span>
-              <i className="saran" /> Lewat jadwal, belum lengkap
+              <i className="saran" /> Video panjang, sudah lewat jam tayang YouTube
             </span>
             <span>
               <i className="perkiraan" /> Menunggu ditonton &amp; disetujui (perkiraan slot; video panjang pukul {JOURNEY_LONG_TIME.replace(':', '.')})
@@ -165,7 +163,7 @@ export default async function JourneySchedulePage({ searchParams }: { searchPara
                     <b>{Number(date.slice(8))}</b>
                   </div>
                   {(byDate.get(date) ?? []).map((post) => (
-                    <Link key={post.id} href={`/journey/${post.id}`} className={chipClass(post, now)}>
+                    <Link key={post.id} href={`/journey/${post.id}`} className={CHIP_CLASS[airingState(post, now)]}>
                       <span className="jadwal-jam">
                         {post.scheduledFor!.slice(11, 16)} <JourneyPlatformIcons post={post} />
                       </span>

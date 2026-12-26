@@ -24,6 +24,15 @@ export const LONG_SHARE_LABEL: Record<LongShareTarget, string> = {
 export const isLongSharedOn = (post: Pick<JourneyPost, 'posted' | 'facebookStory'>, target: LongShareTarget): boolean =>
   Boolean(target === 'facebookStory' ? post.facebookStory : post.posted?.[target]);
 
+/** Where an approved post stands on the schedule: before its YouTube time, or past it as a reel or a long video. */
+export type AiringState = 'scheduled' | 'airedReel' | 'airedLong';
+
+/** The schedule follows YouTube's time only; what is still to be posted by hand shows in the platform icons. */
+export function airingState(post: Pick<JourneyPost, 'format' | 'scheduledFor'>, nowLocal: string): AiringState {
+  if (!post.scheduledFor || post.scheduledFor > nowLocal) return 'scheduled';
+  return isLongJourney(post) ? 'airedLong' : 'airedReel';
+}
+
 type SharedPost = Pick<JourneyPost, 'id' | 'status' | 'format' | 'scheduledFor' | 'longShareAt'>;
 
 /** When a long video is shared by hand, local "YYYY-MM-DDTHH:MM"; undefined before it has a YouTube slot. */
