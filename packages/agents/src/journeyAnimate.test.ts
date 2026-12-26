@@ -13,7 +13,7 @@ fs.cpSync(path.join(repo, 'packages', 'video', 'public', 'fonts'), path.join(roo
 const runAgent = vi.fn();
 vi.mock('./run-agent.ts', () => ({ runAgent: (...args: unknown[]) => runAgent(...args) }));
 
-const { SceneError, animatedBeats, compilationScenesFile, hasScenes, prepareProject, scenePage, slidePage, writeCompilationScenes, writeScenes, MAX_ANIMATION_ATTEMPTS, SLIDE_OUTPUT, WIDE_LAYOUT_GUIDE } = await import('./journeyAnimate.ts');
+const { SceneError, animatedBeats, compilationScenesFile, hasScenes, prepareProject, retryBrowserStall, scenePage, slidePage, writeCompilationScenes, writeScenes, MAX_ANIMATION_ATTEMPTS, SLIDE_OUTPUT, WIDE_LAYOUT_GUIDE } = await import('./journeyAnimate.ts');
 const { animationCodeProblems, FPS, JOURNEY_BREATH_SECONDS, journeyScenesFile } = await import('@kantor/shared');
 type JourneyPost = import('@kantor/shared').JourneyPost;
 
@@ -180,6 +180,24 @@ describe('writeScenes', () => {
 describe('the example scenes the animator learns from', () => {
   it('pass the same checks as the animator’s own code', () => {
     expect(animationCodeProblems(fs.readFileSync(path.join(repo, 'packages', 'agents', 'motlab', 'doodle', 'example-scenes.js'), 'utf8'))).toEqual([]);
+  });
+});
+
+describe('retryBrowserStall', () => {
+  const stall = () => new SceneError('FAILED: Chrome DevTools WebSocket did not open within 15 s');
+
+  it('draws again when the browser stalled', async () => {
+    const draw = vi.fn().mockRejectedValueOnce(stall()).mockResolvedValue('drawn');
+    await expect(retryBrowserStall(draw, [0])).resolves.toBe('drawn');
+  });
+
+  it('reports a stall that lasts, and a broken scene at once', async () => {
+    const stalled = vi.fn().mockRejectedValue(stall());
+    await expect(retryBrowserStall(stalled, [0, 0])).rejects.toThrow('WebSocket');
+    expect(stalled).toHaveBeenCalledTimes(3);
+    const broken = vi.fn().mockRejectedValue(new SceneError('FAILED: x is not defined'));
+    await expect(retryBrowserStall(broken, [0, 0])).rejects.toThrow('not defined');
+    expect(broken).toHaveBeenCalledTimes(1);
   });
 });
 

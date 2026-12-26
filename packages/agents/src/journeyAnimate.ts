@@ -6,6 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFile } from 'node:child_process';
 import { createRequire } from 'node:module';
+import { setTimeout as sleep } from 'node:timers/promises';
 import { promisify } from 'node:util';
 import { z } from 'zod';
 import {
@@ -61,8 +62,30 @@ const FONT_FILES = [
 /** A scene that does not draw: Motlab's message, for the animator to fix. */
 export class SceneError extends Error {}
 
+/** Chrome not opening or answering in time on a busy computer: nothing is wrong with the scene itself. */
+const BROWSER_STALL = /DevTools|WebSocket|Target closed|browser (?:did not|has disconnected)/i;
+/** Waits before each new try, for the computer to calm down. */
+const BROWSER_RETRY_DELAYS_MS: readonly number[] = [5_000, 20_000];
+
+/** Do the drawing again when only the browser stalled; a scene that fails for another reason is reported at once. */
+export async function retryBrowserStall<T>(draw: () => Promise<T>, delaysMs: readonly number[] = BROWSER_RETRY_DELAYS_MS): Promise<T> {
+  for (const delayMs of delaysMs) {
+    try {
+      return await draw();
+    } catch (error) {
+      if (!(error instanceof SceneError) || !BROWSER_STALL.test(error.message)) throw error;
+      console.warn(`Browser penggambar macet, dicoba lagi: ${error.message.slice(0, 200)}`);
+      await sleep(delayMs);
+    }
+  }
+  return draw();
+}
+
+/** Run the Motlab command line, again when its browser stalls. */
+export const motlab = (args: readonly string[]): Promise<string> => retryBrowserStall(() => runMotlab(args));
+
 /** Run the Motlab command line with the bundled ffmpeg and ffprobe on PATH. */
-export async function motlab(args: readonly string[]): Promise<string> {
+async function runMotlab(args: readonly string[]): Promise<string> {
   const cli = path.join(path.dirname(require.resolve('@motlab/cli/package.json')), 'bin', 'motlab.js');
   const ffmpegBinary: string = require('ffmpeg-static');
   const ffprobeBinary: string = require('ffprobe-static').path;

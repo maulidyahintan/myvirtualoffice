@@ -132,7 +132,7 @@ async function renderSilentReel(post: JourneyPost, dir: string): Promise<string>
     const message = error instanceof Error ? error.message : String(error);
     if (isUsageLimit(message)) throw new Error(`Animasi tertunda, dicoba lagi otomatis setelah batas Claude terisi: ${message}`);
     updateJourneyPost(post.id, (p) => {
-      p.log.push({ time: new Date().toISOString(), by: 'animator', message: `Animasi doodle gagal, memakai reel sederhana: ${message.slice(0, 300)}` });
+      p.log.push({ time: new Date().toISOString(), by: 'animator', message: `Animasi doodle gagal, memakai reel sederhana: ${message.slice(-300)}` });
     });
     return renderPlainReel(post, dir);
   }
