@@ -98,6 +98,10 @@ describe('postedChecklist', () => {
     expect(status).toBe('ready');
   });
 
+  it('keeps a long video posted once it is on YouTube, whatever else is ticked', () => {
+    expect(postedChecklist(undefined, ['youtube', 'facebook'], 'now', {}, undefined, 'long').status).toBe('posted');
+  });
+
   it('removes unticked platforms and ignores unknown ones, and Threads (it gets the carousel only)', () => {
     expect(postedChecklist({ facebook: { at: 'x' } }, ['myspace', 'threads'], 'now').posted).toEqual({});
   });

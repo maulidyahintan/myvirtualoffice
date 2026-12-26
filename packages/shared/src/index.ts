@@ -38,6 +38,7 @@ export * from './journeyCalendar.ts';
 export * from './journeySheet.ts';
 export * from './journeyScriptEdit.ts';
 export * from './journeyLong.ts';
+export * from './journeyLongShare.ts';
 export * from './journeyQuotes.ts';
 export * from './journeyAsbab.ts';
 export * from './journeyCompilation.ts';

@@ -1,5 +1,5 @@
 // Small display helpers of the tasnie.journey pages. Pure, unit-tested.
-import type { JourneyBeatKind } from '@kantor/shared';
+import { isLongJourney, isLongSharedOn, JOURNEY_PLATFORM_LABEL, JOURNEY_PLATFORMS, LONG_SHARE_LABEL, postedOn, type JourneyBeatKind, type JourneyPlatform, type JourneyPost, type LongShareTarget } from '@kantor/shared';
 
 /** What each kind of beat is called on the pages. */
 export const BEAT_LABEL: Record<JourneyBeatKind, string> = {
@@ -10,6 +10,38 @@ export const BEAT_LABEL: Record<JourneyBeatKind, string> = {
   step: '👣 Langkah kecil',
   cta: '📤 Ajakan',
 };
+
+/** One platform icon of a post: lit when all that belongs on that platform is uploaded, and what its tooltip says. */
+export interface PlatformMark {
+  platform: JourneyPlatform;
+  isOn: boolean;
+  title: string;
+}
+
+/** What a long video has on each platform it is shared on by hand; Threads gets nothing of it. */
+const LONG_ICON_TARGETS: readonly { platform: JourneyPlatform; targets: readonly LongShareTarget[] }[] = [
+  { platform: 'instagram', targets: ['instagram'] },
+  { platform: 'facebook', targets: ['facebook', 'facebookStory'] },
+  { platform: 'tiktok', targets: ['tiktok'] },
+];
+
+type UploadedPost = Pick<JourneyPost, 'posted' | 'carouselPosted' | 'format' | 'facebookStory'>;
+
+/** The platform icons of a post, in the order they are shown. */
+export function platformMarks(post: UploadedPost): PlatformMark[] {
+  const says = (isOn: boolean, label: string) => `${isOn ? 'Sudah' : 'Belum'} di ${label}`;
+  if (!isLongJourney(post)) {
+    const on = postedOn(post);
+    return JOURNEY_PLATFORMS.map((platform) => ({ platform, isOn: on[platform], title: says(on[platform], JOURNEY_PLATFORM_LABEL[platform]) }));
+  }
+  const shared = LONG_ICON_TARGETS.map(({ platform, targets }) => ({
+    platform,
+    isOn: targets.every((target) => isLongSharedOn(post, target)),
+    title: targets.map((target) => says(isLongSharedOn(post, target), LONG_SHARE_LABEL[target])).join(' · '),
+  }));
+  const isOnYoutube = Boolean(post.posted?.youtube);
+  return [...shared, { platform: 'youtube', isOn: isOnYoutube, title: says(isOnYoutube, 'YouTube (upload otomatis)') }];
+}
 
 /** "Rab, 16 Des 19.30" from a local "YYYY-MM-DDTHH:MM". */
 export function shortWhen(local: string): string {

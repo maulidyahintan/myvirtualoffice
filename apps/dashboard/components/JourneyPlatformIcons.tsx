@@ -1,5 +1,6 @@
-import { JOURNEY_PLATFORMS, JOURNEY_PLATFORM_LABEL, postedOn, type JourneyPlatform, type JourneyPost } from '@kantor/shared';
+import type { JourneyPlatform, JourneyPost } from '@kantor/shared';
 import { FacebookIcon, ICON_SIZE, YouTubeIcon } from '@/components/PlatformIcons';
+import { platformMarks } from '@/lib/journeyView';
 
 const InstagramIcon = () => (
   <svg width={ICON_SIZE} height={ICON_SIZE} viewBox="0 0 24 24" aria-hidden>
@@ -48,15 +49,13 @@ const ICONS: Record<JourneyPlatform, () => React.ReactElement> = {
 };
 
 /** The platform icons of a journey post: in colour where it is uploaded, faded where not yet. */
-export function JourneyPlatformIcons({ post }: { post: Pick<JourneyPost, 'posted' | 'carouselPosted'> }) {
-  const on = postedOn(post);
+export function JourneyPlatformIcons({ post }: { post: Pick<JourneyPost, 'posted' | 'carouselPosted' | 'format' | 'facebookStory'> }) {
   return (
     <span className="platform-icons">
-      {JOURNEY_PLATFORMS.map((platform) => {
+      {platformMarks(post).map(({ platform, isOn, title }) => {
         const Icon = ICONS[platform];
-        const label = JOURNEY_PLATFORM_LABEL[platform];
         return (
-          <span key={platform} className={on[platform] ? '' : 'belum'} title={on[platform] ? `Sudah di ${label}` : `Belum di ${label}`}>
+          <span key={platform} className={isOn ? '' : 'belum'} title={title}>
             <Icon />
           </span>
         );

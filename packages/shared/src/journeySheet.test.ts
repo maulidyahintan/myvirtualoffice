@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { cellTick, mergeTicks, overdueTicks, postTicks, postsFromTicks, sheetEpisodeLabel, sheetHeader, SHEET_TICK_COLUMNS } from './journeySheet.ts';
+import { cellTick, isAllTicked, mergeTicks, overdueTicks, postTicks, postsFromTicks, sheetEpisodeLabel, sheetHeader, SHEET_TICK_COLUMNS } from './journeySheet.ts';
 
 const x = { at: 'x' };
 
@@ -55,6 +55,41 @@ describe('postsFromTicks', () => {
 describe('sheetEpisodeLabel', () => {
   it('starts with when it goes live on YouTube', () => {
     expect(sheetEpisodeLabel({ scheduledFor: '2026-12-19T20:00', script: { title: 'Omongan Orang' } as never, idea: { theme: 't' } as never })).toBe('Sab, 19 Des 20.00 · Omongan Orang');
+  });
+});
+
+describe('a long video row', () => {
+  const long = { format: 'long' as const, scheduledFor: '2026-12-27T16:00' };
+  const reelTicks = SHEET_TICK_COLUMNS.map((c) => c.kind === 'reel');
+
+  it('has the same short label as its event and file', () => {
+    expect(sheetEpisodeLabel({ ...long, script: { title: 'Lebah, revisi', shortTitle: 'Lebah' } as never, idea: { theme: 't' } as never })).toBe('Min, 27 Des 16.00 · 🎞️ [VID] Lebah');
+  });
+
+  it('is complete with the four video boxes, and takes no carousel tick', () => {
+    expect(isAllTicked(long, reelTicks)).toBe(true);
+    expect(isAllTicked({}, reelTicks)).toBe(false);
+    const { carouselPosted, status } = postsFromTicks(long, SHEET_TICK_COLUMNS.map((c) => c.platform === 'youtube'), 'now');
+    expect(carouselPosted).toEqual({});
+    expect(status).toBe('posted');
+  });
+
+  it('has one Facebook box for the video and its story, and never loses the half that is posted', () => {
+    const facebook = SHEET_TICK_COLUMNS.findIndex((c) => c.platform === 'facebook');
+    const video = { ...long, posted: { facebook: { at: 'x' } } };
+    const both = { ...video, facebookStory: { at: 'y' } };
+    expect(postTicks(video)[facebook]).toBe(false);
+    expect(postTicks(both)[facebook]).toBe(true);
+    expect(postsFromTicks(video, postTicks(video), 'now')).toMatchObject({ posted: { facebook: { at: 'x' } }, facebookStory: undefined });
+    expect(postsFromTicks(long, reelTicks, 'now')).toMatchObject({ posted: { facebook: { at: 'now' } }, facebookStory: { at: 'now' } });
+    const cleared = postsFromTicks(both, SHEET_TICK_COLUMNS.map(() => false), 'now');
+    expect([cleared.posted.facebook, cleared.facebookStory]).toEqual([undefined, undefined]);
+  });
+
+  it('is overdue on Facebook and the stories half an hour after YouTube', () => {
+    const none = SHEET_TICK_COLUMNS.map(() => false);
+    expect(overdueTicks(long, none, undefined, '2026-12-27T16:20').filter(Boolean)).toHaveLength(1);
+    expect(overdueTicks(long, none, undefined, '2026-12-27T17:00').filter(Boolean)).toHaveLength(4);
   });
 });
 

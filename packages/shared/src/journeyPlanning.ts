@@ -144,9 +144,10 @@ export function postedChecklist(
   nowIso: string,
   links: Partial<Record<string, string>> = {},
   carouselPosted?: JourneyPost['carouselPosted'],
+  format?: JourneyPost['format'],
 ): { posted: NonNullable<JourneyPost['posted']>; status: JourneyStatus } {
   const posted = tickedUploads(JOURNEY_REEL_PLATFORMS, previous, ticked, nowIso, links);
-  return { posted, status: statusAfterPosting(posted, carouselPosted) };
+  return { posted, status: statusAfterPosting(posted, carouselPosted, format) };
 }
 
 /** Which platforms a post is fully on (its reel and its carousel, where the platform gets them), in platform order. */

@@ -351,13 +351,16 @@ export async function saveJourneyPosted(form: FormData) {
   const now = new Date().toISOString();
   const carouselLinks = Object.fromEntries(JOURNEY_CAROUSEL_PLATFORMS.map((p) => [p, text(form, `carousel-url-${p}`)]));
   const carouselPosted = tickedUploads(JOURNEY_CAROUSEL_PLATFORMS, post.carouselPosted, form.getAll('carousel').map(String), now, carouselLinks);
-  const { posted, status } = postedChecklist(post.posted, ticked, now, links, carouselPosted);
+  const { posted, status } = postedChecklist(post.posted, ticked, now, links, carouselPosted, post.format);
+  const { facebookStory } = tickedUploads(['facebookStory'], { facebookStory: post.facebookStory }, ticked, now, { facebookStory: text(form, 'url-facebookStory') });
   updateJourneyPost(post.id, (p) => {
     p.posted = posted;
+    p.facebookStory = facebookStory;
     p.carouselPosted = carouselPosted;
     p.status = status;
     const carousels = Object.keys(carouselPosted).join(', ') || 'belum ada';
-    p.log.push({ time: now, by: 'pemilik', message: `Sudah diupload: reel ${Object.keys(posted).join(', ') || 'belum ada'}; carousel ${carousels}` });
+    const reels = [...Object.keys(posted), ...(facebookStory ? ['story facebook'] : [])].join(', ') || 'belum ada';
+    p.log.push({ time: now, by: 'pemilik', message: isLongJourney(p) ? `Video panjang sudah diupload: ${reels}` : `Sudah diupload: reel ${reels}; carousel ${carousels}` });
   });
   // posted platforms drop out of the calendar, and the ticks go to the checklist sheet
   if (post.calendar && (await isDriveConnected())) startGoogleJob('journey-calendar', post.id);

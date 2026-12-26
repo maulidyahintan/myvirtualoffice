@@ -35,6 +35,14 @@ import {
   JOURNEY_YOUTUBE_POSTS_URL,
   carouselCaptionProblems,
   plannedPostingTime,
+  LONG_SHARE_LABEL,
+  LONG_SHARE_TARGETS,
+  isLongSharedOn,
+  longFacebookCaption,
+  longShareTime,
+  longStoryLink,
+  longStoryText,
+  longVideoTitle,
   postCarouselCaption,
   type JourneyCarouselPlatform,
   approvalSlot,
@@ -322,25 +330,68 @@ function CaptionRewrite({ post, busy }: { post: JourneyPost; busy: boolean }) {
   );
 }
 
+/** Sharing a long video by hand: the Facebook caption, and the text and YouTube link of the clip for the stories. */
+function LongSharePanels({ post }: { post: JourneyPost }) {
+  const at = longShareTime(post);
+  return (
+    <div className="stack" style={{ gap: 8 }}>
+      <b>📣 Bagikan video panjang{at ? ` · ${shortWhen(at)}` : ''}</b>
+      {LONG_SHARE_TARGETS.map((platform) => {
+        const text = platform === 'facebook' ? longFacebookCaption(post)?.text : longStoryText(post, platform);
+        const title = platform === 'facebook' ? longVideoTitle(post) : undefined;
+        const url = platform === 'facebook' ? undefined : post.posted?.youtube?.url;
+        return (
+          <div key={platform} className="panel stack kecil" style={{ gap: 6 }}>
+            <div className="row" style={{ justifyContent: 'space-between', gap: 8 }}>
+              <b>{LONG_SHARE_LABEL[platform]}</b>
+              {isLongSharedOn(post, platform) ? <span className="badge selesai">✓ sudah diposting</span> : null}
+            </div>
+            {title ? (
+              <div className="row" style={{ gap: 8 }}>
+                <span style={{ flex: 1 }}>
+                  <b>Judul:</b> {title}
+                </span>
+                <CopyButton text={title} />
+              </div>
+            ) : null}
+            <p style={{ whiteSpace: 'pre-wrap', margin: 0 }}>{text}</p>
+            {platform === 'facebook' ? null : <span className="muted">{longStoryLink(post, platform)}</span>}
+            <div className="row" style={{ gap: 8 }}>
+              <CopyButton text={text ?? ''} label="Salin teks" />
+              {url ? <CopyButton text={url} label="Salin link YouTube" /> : null}
+            </div>
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+
 /** Tick boxes for the platforms the post is uploaded on, with an optional link to each post. */
 function UploadChecklist({ post }: { post: JourneyPost }) {
+  const isLong = isLongJourney(post);
+  const reelBoxes = JOURNEY_REEL_PLATFORMS.map((platform) => ({ key: platform, label: JOURNEY_PLATFORM_LABEL[platform], upload: post.posted?.[platform] }));
+  const longBoxes = [
+    { key: 'youtube', label: 'YouTube (otomatis)', upload: post.posted?.youtube },
+    ...LONG_SHARE_TARGETS.map((target) => ({ key: target, label: LONG_SHARE_LABEL[target], upload: target === 'facebookStory' ? post.facebookStory : post.posted?.[target] })),
+  ];
   return (
     <form action={saveJourneyPosted} className="panel stack" style={{ gap: 8 }}>
       <IdField id={post.id} />
       <div className="row" style={{ justifyContent: 'space-between', gap: 8 }}>
-        <b>Reel sudah diupload di</b>
+        <b>{isLong ? 'Video panjang' : 'Reel'} sudah diupload di</b>
         <JourneyPlatformIcons post={post} />
       </div>
-      {JOURNEY_REEL_PLATFORMS.map((platform) => (
-        <div key={platform} className="row" style={{ gap: 8 }}>
+      {(isLong ? longBoxes : reelBoxes).map(({ key, label, upload }) => (
+        <div key={key} className="row" style={{ gap: 8 }}>
           <label className="row" style={{ gap: 6, minWidth: 170 }}>
-            <input type="checkbox" name="platform" value={platform} defaultChecked={Boolean(post.posted?.[platform])} /> {JOURNEY_PLATFORM_LABEL[platform]}
+            <input type="checkbox" name="platform" value={key} defaultChecked={Boolean(upload)} /> {label}
           </label>
-          <input type="url" name={`url-${platform}`} defaultValue={post.posted?.[platform]?.url ?? ''} placeholder="Tautan postingan (opsional)" style={{ flex: 1, minWidth: 180 }} />
+          <input type="url" name={`url-${key}`} defaultValue={upload?.url ?? ''} placeholder="Tautan postingan (opsional)" style={{ flex: 1, minWidth: 180 }} />
         </div>
       ))}
-      <b style={{ marginTop: 6 }}>Carousel sudah diupload di</b>
-      {JOURNEY_CAROUSEL_PLATFORMS.map((platform) => (
+      {isLong ? null : <b style={{ marginTop: 6 }}>Carousel sudah diupload di</b>}
+      {(isLong ? [] : JOURNEY_CAROUSEL_PLATFORMS).map((platform) => (
         <div key={platform} className="row" style={{ gap: 8 }}>
           <label className="row" style={{ gap: 6, minWidth: 170 }}>
             <input type="checkbox" name="carousel" value={platform} defaultChecked={Boolean(post.carouselPosted?.[platform])} /> 🖼️{' '}
@@ -587,7 +638,7 @@ export default async function JourneyPostPage({ params }: { params: Promise<{ id
   const driveConnected = await isDriveConnected();
   const canRevise = !busy && ['needs_script_approval', 'needs_review', 'failed'].includes(post.status);
   const showPlatforms = post.status === 'ready' || post.status === 'posted';
-  // a long video goes to YouTube by itself: no calendar, checklist or captions to paste on other platforms
+  // a long video goes to YouTube by itself; by hand it is shared on Facebook and in stories, without a carousel
   const isLong = isLongJourney(post);
   const showManualPosting = showPlatforms && !isLong;
   const source = post.sourceId ? getJourneyPost(post.sourceId) : undefined;
@@ -650,9 +701,10 @@ export default async function JourneyPostPage({ params }: { params: Promise<{ id
       <LongVideoPanel reel={post} />
       {showSchedule ? <YoutubeSlot post={post} slot={slot} /> : null}
       {showPlatforms ? <DrivePanel post={post} connected={driveConnected} uploading={uploading} /> : null}
-      {showManualPosting ? <CalendarPanel post={post} connected={driveConnected} busy={uploading} /> : null}
+      {showPlatforms ? <CalendarPanel post={post} connected={driveConnected} busy={uploading} /> : null}
       <MediaView post={post} />
-      {showManualPosting ? <UploadChecklist post={post} /> : null}
+      {showPlatforms ? <UploadChecklist post={post} /> : null}
+      {showPlatforms && isLong ? <LongSharePanels post={post} /> : null}
       {showPlatforms && isLong ? <PlatformPanel post={post} platform="youtube" kind="reel" times={postTimes} /> : null}
       {showManualPosting ? (
         <div className="stack" style={{ gap: 8 }}>

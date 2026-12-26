@@ -1,9 +1,10 @@
 // The owner's posting checklist as a Google Sheet: one row per approved tasnie.journey post, a tick box per reel
 // and carousel platform, kept in step with the ticks on the dashboard both ways. Pure, so the layout and the
 // merging of ticks are tested without Google.
-import { statusAfterPosting, type JourneyCarouselPlatform, type JourneyPost, type JourneyReelPlatform, type JourneyStatus } from './journey.ts';
+import { isLongJourney, statusAfterPosting, type JourneyCarouselPlatform, type JourneyPost, type JourneyReelPlatform, type JourneyStatus } from './journey.ts';
 import { tickedUploads } from './journeyPlanning.ts';
-import { planTimesOf, plannedPostingTime } from './journeyCalendar.ts';
+import { planTimesOf, plannedPostingTime, type PlannedPost } from './journeyCalendar.ts';
+import { longVideoLabel, withAiringTime } from './journeyLongShare.ts';
 
 /** One tick column: a reel or the carousel on one platform. */
 export interface SheetTickColumn {
@@ -38,20 +39,23 @@ export function sheetHeader(times?: readonly string[]): string[][] {
   return [top, bottom];
 }
 
+/** A long video's one Facebook box stands for two things to post there: the whole video and its story. */
+const isLongFacebookBox = (post: Pick<JourneyPost, 'format'>, column: SheetTickColumn) => isLongJourney(post) && column.kind === 'reel' && column.platform === 'facebook';
+const hasLongFacebook = (post: Pick<JourneyPost, 'posted' | 'facebookStory'>) => Boolean(post.posted?.facebook && post.facebookStory);
+
 /** The ticks of a post, in column order. */
-export function postTicks(post: Pick<JourneyPost, 'posted' | 'carouselPosted'>): boolean[] {
+export function postTicks(post: Pick<JourneyPost, 'posted' | 'carouselPosted' | 'format' | 'facebookStory'>): boolean[] {
   return SHEET_TICK_COLUMNS.map((c) =>
-    Boolean(c.kind === 'reel' ? post.posted?.[c.platform as JourneyReelPlatform] : post.carouselPosted?.[c.platform as JourneyCarouselPlatform]),
+    isLongFacebookBox(post, c) ? hasLongFacebook(post) : Boolean(c.kind === 'reel' ? post.posted?.[c.platform as JourneyReelPlatform] : post.carouselPosted?.[c.platform as JourneyCarouselPlatform]),
   );
 }
 
+/** Whether a post uses a tick column: a long video has no carousel (its IG and TikTok boxes are its stories). */
+export const usesTickColumn = (post: Pick<JourneyPost, 'format'>, column: SheetTickColumn) => !isLongJourney(post) || column.kind === 'reel';
+
 /** "Sab 19 Des 20.00 · title": when it goes live on YouTube, then its title. */
-export function sheetEpisodeLabel(post: Pick<JourneyPost, 'scheduledFor' | 'script' | 'idea'>): string {
-  const title = post.script?.title ?? post.idea.theme;
-  if (!post.scheduledFor) return title;
-  const [date, time] = post.scheduledFor.split('T');
-  const day = new Date(`${date}T00:00:00Z`).toLocaleDateString('id-ID', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' });
-  return `${day} ${time.replace(':', '.')} · ${title}`;
+export function sheetEpisodeLabel(post: Pick<JourneyPost, 'scheduledFor' | 'script' | 'captions' | 'idea' | 'format'>): string {
+  return isLongJourney(post) ? longVideoLabel(post) : withAiringTime(post.scheduledFor, post.script?.title ?? post.idea.theme);
 }
 
 /**
@@ -68,25 +72,32 @@ export function mergeTicks(dashboard: readonly boolean[], sheet: readonly boolea
 
 /** A post's posted records and status after taking `ticks`: kept boxes keep their time and link, new ones get `nowIso`. */
 export function postsFromTicks(
-  post: Pick<JourneyPost, 'posted' | 'carouselPosted'>,
+  post: Pick<JourneyPost, 'posted' | 'carouselPosted' | 'format' | 'facebookStory'>,
   ticks: readonly boolean[],
   nowIso: string,
-): { posted: NonNullable<JourneyPost['posted']>; carouselPosted: NonNullable<JourneyPost['carouselPosted']>; status: JourneyStatus } {
-  const tickedOf = (kind: SheetTickColumn['kind']) => SHEET_TICK_COLUMNS.flatMap((c, i) => (c.kind === kind && ticks[i] ? [c.platform] : []));
+): { posted: NonNullable<JourneyPost['posted']>; carouselPosted: NonNullable<JourneyPost['carouselPosted']>; facebookStory?: JourneyPost['facebookStory']; status: JourneyStatus } {
+  const tickedOf = (kind: SheetTickColumn['kind']) => SHEET_TICK_COLUMNS.flatMap((c, i) => (c.kind === kind && ticks[i] && usesTickColumn(post, c) ? [c.platform] : []));
   const reels = SHEET_TICK_COLUMNS.filter((c) => c.kind === 'reel').map((c) => c.platform as JourneyReelPlatform);
   const carousels = SHEET_TICK_COLUMNS.filter((c) => c.kind === 'carousel').map((c) => c.platform as JourneyCarouselPlatform);
   const posted = tickedUploads(reels, post.posted, tickedOf('reel'), nowIso);
   const carouselPosted = tickedUploads(carousels, post.carouselPosted, tickedOf('carousel'), nowIso);
-  return { posted, carouselPosted, status: statusAfterPosting(posted, carouselPosted) };
+  const status = statusAfterPosting(posted, carouselPosted, post.format);
+  if (!isLongJourney(post)) return { posted, carouselPosted, status };
+  const isFacebookTicked = Boolean(posted.facebook);
+  let { facebookStory } = post;
+  // a clear box that was clear before says nothing about which of the two is still missing, so what is posted stays
+  if (!isFacebookTicked && !hasLongFacebook(post)) posted.facebook = post.posted?.facebook;
+  else facebookStory = isFacebookTicked ? (post.facebookStory ?? { at: nowIso }) : undefined;
+  if (!posted.facebook) delete posted.facebook;
+  return { posted, carouselPosted, facebookStory, status };
 }
 
-/** Whether two tick lists are the same. */
 /**
  * Per tick column, whether its planned posting time ("YYYY-MM-DDTHH:MM" local) has passed while its box is still
  * clear: the boxes the sheet paints red.
  */
 export function overdueTicks(
-  post: Pick<JourneyPost, 'scheduledFor' | 'postingPlan'>,
+  post: PlannedPost,
   ticks: readonly boolean[],
   times: readonly string[] | undefined,
   nowLocal: string,
@@ -97,9 +108,11 @@ export function overdueTicks(
   });
 }
 
-/** Whether every box of a row is ticked: posted everywhere, so the row is hidden to keep the list short. */
-export const isAllTicked = (ticks: readonly boolean[]) => ticks.length > 0 && ticks.every(Boolean);
+/** Whether every box a post uses is ticked: posted everywhere, so its row is hidden to keep the list short. */
+export const isAllTicked = (post: Pick<JourneyPost, 'format'>, ticks: readonly boolean[]) =>
+  ticks.length > 0 && SHEET_TICK_COLUMNS.every((column, i) => ticks[i] || !usesTickColumn(post, column));
 
+/** Whether two tick lists are the same. */
 export const sameTicks = (a: readonly boolean[], b: readonly boolean[]) => a.length === b.length && a.every((v, i) => v === b[i]);
 
 /** Sheet cell text to a tick: Google sends TRUE/FALSE. */

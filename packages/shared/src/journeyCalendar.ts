@@ -1,11 +1,13 @@
 // The owner's daily posting plan for tasnie.journey, as Google Calendar events: at each time, which platforms get
 // the reel, the carousel or the Threads text, with the captions and the Drive links in the event. Pure, so the plan
 // is tested without Google.
+import { isLongSharedOn, LONG_SHARE_LABEL, LONG_SHARE_TARGETS, longShareBlock, longShareTime, longVideoLabel } from './journeyLongShare.ts';
 import { journeyPostTimes } from './journeyPlanning.ts';
 import {
   JOURNEY_CAROUSEL_LABEL,
   JOURNEY_CAROUSEL_PLATFORMS,
   JOURNEY_REEL_PEAKS,
+  isLongJourney,
   postCaption,
   type FullVideoLink,
   postCarouselCaption,
@@ -60,7 +62,7 @@ export const JOURNEY_CAROUSEL_TIMES: readonly string[] = ['12:00', '21:30'];
 export const JOURNEY_EVENT_MINUTES = 15;
 /** Google Calendar keeps up to 8192 characters of description; leave room for its own markup. */
 const MAX_DESCRIPTION_CHARS = 8000;
-/** Where the owner ticks what is posted. */
+/** Where the owner ticks what is posted while there is no checklist sheet yet (it only opens on the laptop). */
 export const JOURNEY_DASHBOARD_URL = 'http://localhost:3000/journey';
 
 /** One calendar event of a post. */
@@ -73,19 +75,22 @@ export interface JourneyCalendarEvent {
   description: string;
   /** Everything of the moment is posted: the event stays as a record, without a reminder. */
   isDone: boolean;
-  kind: JourneyPostingTask['kind'];
+  kind: JourneyPostingTask['kind'] | 'long';
 }
 
 /**
  * Google Calendar event colours: reels in Peacock blue, the carousels still to post in Tangerine, its warm
  * opposite, so the two stand apart at a glance; a carousel already posted falls back to the calendar's colour.
+ * A long video to share is Grape purple.
  */
 export const REEL_COLOR_ID = '7';
 export const CAROUSEL_COLOR_ID = '6';
+export const LONG_COLOR_ID = '3';
 
 /** The colour of an event, or undefined for the calendar's own. */
 export function eventColorId(event: Pick<JourneyCalendarEvent, 'kind' | 'isDone'>): string | undefined {
   if (event.kind === 'reel') return REEL_COLOR_ID;
+  if (event.kind === 'long') return LONG_COLOR_ID;
   return event.isDone ? undefined : CAROUSEL_COLOR_ID;
 }
 
@@ -162,7 +167,8 @@ interface DatedTask {
   start: string;
 }
 
-type PlannedPost = Pick<JourneyPost, 'scheduledFor' | 'postingPlan' | 'reelSlot' | 'carouselAt'>;
+/** What a post's planned times are read from. */
+export type PlannedPost = Pick<JourneyPost, 'scheduledFor' | 'postingPlan' | 'reelSlot' | 'carouselAt' | 'format' | 'longShareAt'>;
 
 /**
  * Every manual posting task of a post with when it is due: the reels at their queued peak, the carousel at its queued
@@ -212,7 +218,8 @@ export function nextCarouselTime(posts: readonly QueuedPost[], nowLocal: string,
 
 /**
  * When the plan posts a post's reel or carousel on a platform, local "YYYY-MM-DDTHH:MM" (the YouTube reel goes live
- * at its slot); undefined before the post has a slot.
+ * at its slot); undefined before the post has a slot. A long video has one moment for Facebook and its stories, and
+ * no carousel.
  */
 export function plannedPostingTime(
   post: PlannedPost,
@@ -221,6 +228,7 @@ export function plannedPostingTime(
   platform: JourneyPlatform,
 ): string | undefined {
   if (kind === 'reel' && platform === 'youtube') return post.scheduledFor;
+  if (isLongJourney(post)) return kind === 'reel' ? longShareTime(post) : undefined;
   return datedTasks(post, times).find(({ task }) => task.kind === kind && task.platforms.includes(platform))?.start;
 }
 
@@ -229,13 +237,13 @@ function platformsToDo(post: Pick<JourneyPost, 'posted' | 'carouselPosted'>, tas
   return task.platforms.filter((platform) => (task.kind === 'reel' ? !post.posted?.[platform] : !post.carouselPosted?.[platform as JourneyCarouselPlatform]));
 }
 
-/** The links an event carries: the post's Drive folder, the reel file for reels, the dashboard page to tick. */
-function linkLines(post: Pick<JourneyPost, 'id' | 'drive' | 'files'>, kind: JourneyPostingTask['kind']): string[] {
+/** The links an event carries: the post's Drive folder, the video file, the checklist to tick. */
+function linkLines(post: Pick<JourneyPost, 'id' | 'drive' | 'files'>, kind: JourneyCalendarEvent['kind'], checklistUrl?: string): string[] {
   const lines: string[] = [];
   if (post.drive) {
     lines.push(`📁 Folder Google Drive: ${post.drive.url}`);
     const reelId = post.files?.reel ? post.drive.files[post.files.reel] : undefined;
-    if (kind === 'reel' && reelId) lines.push(`🎬 Video reel: https://drive.google.com/file/d/${reelId}/view`);
+    if (kind !== 'carousel' && reelId) lines.push(`🎬 Video ${kind === 'long' ? 'panjang' : 'reel'}: https://drive.google.com/file/d/${reelId}/view`);
     if (kind === 'carousel') {
       const slides = (post.files?.slides ?? []).flatMap((name, i) => {
         const fileId = post.drive!.files[name];
@@ -244,7 +252,7 @@ function linkLines(post: Pick<JourneyPost, 'id' | 'drive' | 'files'>, kind: Jour
       lines.push('🖼️ Slide carousel (urut dari slide 1):', ...slides);
     }
   }
-  lines.push(`✅ Centang setelah diposting: ${JOURNEY_DASHBOARD_URL}/${post.id}`);
+  lines.push(`✅ Centang setelah diposting: ${checklistUrl ?? `${JOURNEY_DASHBOARD_URL}/${post.id}`}`);
   return lines;
 }
 
@@ -263,17 +271,36 @@ function platformNames(kind: JourneyPostingTask['kind'], platforms: readonly Jou
   return platforms.map((p) => (kind === 'carousel' && p === 'youtube' ? 'YouTube (tab Postingan)' : PLATFORM_NAME[p]));
 }
 
+type CalendarPost = Pick<JourneyPost, 'id' | 'script' | 'captions' | 'carouselCaptions' | 'drive' | 'files' | 'posted' | 'facebookStory' | 'carouselPosted'> & PlannedPost & FullVideoLink;
+
+/** A long video's one event: the whole video on Facebook and a clip as the Facebook, Instagram and TikTok story. */
+function longShareEvents(post: CalendarPost, checklistUrl?: string): JourneyCalendarEvent[] {
+  const start = longShareTime(post);
+  if (!start) return [];
+  const title = longVideoLabel(post);
+  const event = { key: 'long', start, end: addMinutes(start, JOURNEY_EVENT_MINUTES), kind: 'long' as const };
+  const platforms = LONG_SHARE_TARGETS.filter((target) => !isLongSharedOn(post, target));
+  const names = (platforms.length ? platforms : LONG_SHARE_TARGETS).map((platform) => LONG_SHARE_LABEL[platform]).join(', ');
+  if (!platforms.length) return [{ ...event, title: `✅ ${title}`, description: `Sudah diposting di ${names}.`, isDone: true }];
+  const header = [`🎞️ Video panjang di ${names}`, `Tayang di YouTube: ${post.scheduledFor?.replace('T', ' ') ?? '-'}`].join('\n');
+  // the short stories go first: Facebook's long caption is what may be cut off
+  const blocks = [...platforms].reverse().map((platform) => `=== ${LONG_SHARE_LABEL[platform]} ===\n${longShareBlock(post, platform)}`);
+  const description = [header, linkLines(post, 'long', checklistUrl).join('\n'), ...blocks].join('\n\n');
+  return [{ ...event, title, description: description.slice(0, MAX_DESCRIPTION_CHARS), isDone: false }];
+}
+
 /**
  * The calendar events of an approved post: one per task of its slot's day plan, for the platforms it is not on
  * yet; a task posted everywhere stays as a ✅ record, so the day still shows all its posts. Empty without a script
- * or a YouTube slot.
+ * or a YouTube slot. `checklistUrl` is the sheet where the owner ticks what is posted.
  */
 export function journeyCalendarEvents(
-  post: Pick<JourneyPost, 'id' | 'script' | 'captions' | 'carouselCaptions' | 'drive' | 'files' | 'posted' | 'carouselPosted' | 'format'> & PlannedPost & FullVideoLink,
+  post: CalendarPost,
   times: readonly string[] | undefined,
+  checklistUrl?: string,
 ): JourneyCalendarEvent[] {
-  // a long video goes to YouTube by itself: nothing to post by hand
-  if (!post.script || post.format === 'long') return [];
+  if (!post.script) return [];
+  if (isLongJourney(post)) return longShareEvents(post, checklistUrl);
   return datedTasks(post, times).map(({ task, start }) => {
     const platforms = platformsToDo(post, task);
     const end = addMinutes(start, JOURNEY_EVENT_MINUTES);
@@ -283,7 +310,7 @@ export function journeyCalendarEvents(
     }
     const names = platformNames(task.kind, platforms);
     const header = [`${KIND_LABEL[task.kind]} di ${names.join(', ')}`, ...(post.scheduledFor ? [`Tayang di YouTube Shorts: ${post.scheduledFor.replace('T', ' ')}`] : [])];
-    const description = [header.join('\n'), linkLines(post, task.kind).join('\n'), ...captionBlocks(post, task.kind, platforms)].join('\n\n');
+    const description = [header.join('\n'), linkLines(post, task.kind, checklistUrl).join('\n'), ...captionBlocks(post, task.kind, platforms)].join('\n\n');
     return { key: task.key, start, end, title: `${KIND_LABEL[task.kind]} · ${names.join(', ')} · ${post.script!.title}`, description: description.slice(0, MAX_DESCRIPTION_CHARS), isDone: false, kind: task.kind };
   });
 }

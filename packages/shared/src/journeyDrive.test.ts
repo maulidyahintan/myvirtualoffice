@@ -47,8 +47,15 @@ describe('journeyDriveFiles', () => {
     expect(files[3].text).toContain('=== Instagram Reels ===');
   });
 
+  it('names a long video by its day first, so Drive sorts by date, for its folder too', () => {
+    const long = post({ format: 'long', scheduledFor: '2026-12-24T16:00', files: { reel: 'video-panjang.mp4' }, script: script({ shortTitle: 'Pusing Mikirin Besok? | QS. An-Nahl 68' }) });
+    const label = '2026-12-24 · 🎞️ [VID] Pusing Mikirin Besok? | QS. An-Nahl 68';
+    expect(journeyDriveFolderName(long)).toBe(label);
+    expect(journeyDriveFiles(long)[0]).toMatchObject({ name: 'video-panjang.mp4', driveName: `${label}.mp4` });
+  });
+
   it('has nothing to upload before the post is rendered and written', () => {
-    expect(journeyDriveFiles({ files: undefined, script: undefined })).toEqual([]);
+    expect(journeyDriveFiles(post({ files: undefined, script: undefined }))).toEqual([]);
   });
 });
 
@@ -63,6 +70,18 @@ describe('journeyCaptionSheet', () => {
     expect(sheet).toContain('Judul: Saat capek banget #Shorts');
     expect(sheet.match(/=== /g)).toHaveLength(9);
     expect(sheet).toContain('#Renungan');
+  });
+});
+
+describe('journeyCaptionSheet of a long video', () => {
+  it('holds the Facebook caption and the text and link of each story, with when to post them', () => {
+    const sheet = journeyCaptionSheet({ script: script(), format: 'long', scheduledFor: '2026-12-27T16:00', posted: { youtube: { at: 'x', url: 'https://youtu.be/v' } } });
+    expect(sheet).toContain('=== Facebook (video panjang) ===\nPosting: 2026-12-27 16:30 WIB\nJudul: Saat capek banget');
+    expect(sheet).toContain('=== Story Facebook (cuplikan) ===');
+    expect(sheet).toContain('=== Story Instagram (cuplikan) ===');
+    expect(sheet).toContain('=== Story TikTok (cuplikan) ===');
+    expect(sheet.match(/https:\/\/youtu\.be\/v/g)).toHaveLength(4);
+    expect(sheet).not.toContain('CAROUSEL');
   });
 });
 

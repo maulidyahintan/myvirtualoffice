@@ -8,7 +8,7 @@ process.env.KANTOR_ROOT = root;
 fs.writeFileSync(path.join(root, 'kantor.config.json'), JSON.stringify({ timeZone: 'Asia/Jakarta' }));
 
 const shared = await import('@kantor/shared');
-const { syncJourneySheet } = await import('./journeySheet.ts');
+const { journeyChecklistUrl, syncJourneySheet } = await import('./journeySheet.ts');
 type SheetsApi = import('./journeySheet.ts').SheetsApi;
 
 afterAll(() => fs.rmSync(root, { recursive: true, force: true }));
@@ -76,13 +76,28 @@ describe('syncJourneySheet', () => {
     shared.updateJourneyPost(post.id, (p) => {
       p.posted = { tiktok: { at: 'x' } }; // reel TikTok ticked on the dashboard
     });
-    await syncJourneySheet(sheets, 'nanti');
+    expect((await syncJourneySheet(sheets, 'nanti')).ticked).toEqual([post.id]);
+    expect((await syncJourneySheet(sheets, 'nanti')).ticked).toEqual([]);
 
     const saved = shared.getJourneyPost(post.id)!;
     expect(saved.carouselPosted).toEqual({ instagram: { at: 'nanti' } });
     expect(saved.posted).toEqual({ tiktok: { at: 'x' } });
     expect(cells.get('3:3')).toBe(true);
     expect(saved.log.at(-1)?.by).toBe('spreadsheet');
+  });
+
+  it('gives a long video a row with boxes for the video only, and links the sheet to tick', async () => {
+    const { sheets, cells, api } = fakeSheets();
+    expect(journeyChecklistUrl()).toBeUndefined();
+    savePost('lebah', '2026-12-27T16:00', { format: 'long', script: { title: 'lebah', shortTitle: 'Lebah' }, posted: { youtube: { at: 'x' } } });
+    await syncJourneySheet(sheets, 'now');
+
+    expect(cells.get('3:1')).toContain('🎞️ [VID] Lebah');
+    expect([2, 3, 4, 5].map((c) => cells.get(`3:${c}`))).toEqual([false, false, true, false]);
+    expect(cells.get('3:6')).toBe('');
+    const { requests } = (api.batchUpdate.mock.calls.at(-1) as unknown as [{ requestBody: { requests: { setDataValidation?: { rule?: object; range: { startColumnIndex: number } } }[] } }])[0].requestBody;
+    expect(requests.filter((r) => r.setDataValidation && !r.setDataValidation.rule).map((r) => r.setDataValidation!.range.startColumnIndex)).toEqual([6]);
+    expect(journeyChecklistUrl()).toBe('https://docs.google.com/spreadsheets/d/S1?gid=0#gid=0');
   });
 
   it('hides a row once every box is ticked, and shows it again when one is cleared', async () => {

@@ -298,6 +298,8 @@ export interface JourneyPost {
   reelSlot?: JourneyReelSlot;
   /** When its carousel goes out, local "YYYY-MM-DDTHH:MM", queued two a day; absent on older posts (then the plan's). */
   carouselAt?: string;
+  /** When a long video is shared by hand on Facebook and in stories, when not on its YouTube day (see journeyLongShare.ts). */
+  longShareAt?: string;
   /** Files in data/journey/<id>/. */
   files?: { reel?: string; slides?: string[]; carouselZip?: string };
   posted?: Partial<Record<JourneyPlatform, JourneyUpload>>;
@@ -305,6 +307,8 @@ export interface JourneyPost {
   youtubePlaylist?: { name: string; id: string };
   /** Views of the reel on YouTube when last read (see journeyViews.ts); they order the long videos to make. */
   youtubeViews?: { count: number; at: string };
+  /** A long video's clip posted as a Facebook story; `posted.facebook` is the whole video there. */
+  facebookStory?: JourneyUpload;
   /** Where the carousel is posted too; it does not change the status, which follows the reel. */
   carouselPosted?: Partial<Record<JourneyCarouselPlatform, JourneyUpload>>;
   /** Reel caption written for each platform's own audience and search (see journey-caption); else derived from the script. */
@@ -859,7 +863,7 @@ export function journeyWaitingForOwner(posts: readonly Pick<JourneyPost, 'status
 
 /** After the owner ticks what is posted: posted once the reel and the carousel are on every one of their platforms. */
 export function statusAfterPosting(posted: JourneyPost['posted'], carouselPosted: JourneyPost['carouselPosted'], format: JourneyFormat = 'reel'): JourneyStatus {
-  // a long video only goes to YouTube
+  // a long video is out once it is on YouTube; sharing it on Facebook and in stories comes after
   if (format === 'long') return posted?.youtube ? 'posted' : 'ready';
   const reelsDone = JOURNEY_REEL_PLATFORMS.every((platform) => posted?.[platform]);
   const carouselsDone = JOURNEY_CAROUSEL_PLATFORMS.every((platform) => carouselPosted?.[platform]);

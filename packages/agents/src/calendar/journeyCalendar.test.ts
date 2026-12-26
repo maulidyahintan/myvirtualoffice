@@ -105,21 +105,31 @@ describe('syncJourneyCalendar', () => {
     expect(events.size).toBe(4);
   });
 
-  it('leaves a long video out of the calendar, without a note in its log', async () => {
-    const { calendar, api } = fakeCalendar();
+  it('gives a long video whose day has passed one event on a day ahead, and keeps that day from then on', async () => {
+    const { calendar, events, api } = fakeCalendar();
     shared.updateJourneyPost(ID, (p) => {
       p.format = 'long';
+      p.scheduledFor = '2020-01-01T16:00';
     });
-    const logLength = shared.getJourneyPost(ID)!.log.length;
-    try {
-      expect(await syncJourneyCalendar(ID, calendar)).toBe(0);
-      expect(api.insert).not.toHaveBeenCalled();
-      expect(shared.getJourneyPost(ID)!.log).toHaveLength(logLength);
-    } finally {
-      shared.updateJourneyPost(ID, (p) => {
-        p.format = undefined;
-      });
-    }
+    expect(await syncJourneyCalendar(ID, calendar)).toBe(1);
+    const at = shared.getJourneyPost(ID)!.longShareAt!;
+    expect(at > '2020-01-02').toBe(true);
+    expect([...events.values()][0].start?.dateTime).toBe(`${at}:00`);
+
+    await syncJourneyCalendar(ID, calendar);
+    expect(shared.getJourneyPost(ID)!.longShareAt).toBe(at);
+    expect(api.insert).toHaveBeenCalledTimes(1);
+  });
+
+  it('leaves the YouTube day of a long video still ahead as it is', async () => {
+    const { calendar, events } = fakeCalendar();
+    shared.updateJourneyPost(ID, (p) => {
+      p.format = 'long';
+      p.scheduledFor = '2099-01-01T16:00';
+    });
+    await syncJourneyCalendar(ID, calendar);
+    expect(shared.getJourneyPost(ID)!.longShareAt).toBeUndefined();
+    expect([...events.values()][0].start?.dateTime).toBe('2099-01-01T16:30:00');
   });
 
     it('asks to connect Google first', async () => {

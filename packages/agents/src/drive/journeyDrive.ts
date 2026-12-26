@@ -5,6 +5,7 @@ import path from 'node:path';
 import { Readable } from 'node:stream';
 import type { drive_v3 } from 'googleapis';
 import { getJourneyPost, isoToLocal, listJourneyPosts, loadConfig, withFullVideo, journeyDriveFiles, journeyDriveFolderName, journeyFilesDir, JOURNEY_DRIVE_ROOT, updateJourneyPost, type JourneyDriveFile } from '@kantor/shared';
+import { planLongShare } from '../journeyLongShare.ts';
 import { driveClient } from './client.ts';
 
 const FOLDER_MIME = 'application/vnd.google-apps.folder';
@@ -56,19 +57,26 @@ async function putFile(drive: DriveApi, folderId: string, file: JourneyDriveFile
   // the file is opened only when it is sent, so a check that fails leaves no open file behind
   const media = () => ({ mimeType: file.mimeType, body: body(file, dir) });
   if (previousId && (await stillThere(drive, previousId))) {
-    await drive.files.update({ fileId: previousId, media: media() });
+    await drive.files.update({ fileId: previousId, media: media(), ...(file.driveName ? { requestBody: { name: file.driveName } } : {}) });
     return previousId;
   }
-  const made = await drive.files.create({ requestBody: { name: file.name, parents: [folderId] }, media: media(), fields: 'id' });
+  const made = await drive.files.create({ requestBody: { name: file.driveName ?? file.name, parents: [folderId] }, media: media(), fields: 'id' });
   return made.data.id!;
+}
+
+/** What an upload sends. */
+export interface DriveUploadOptions {
+  textOnly?: boolean;
 }
 
 /**
  * Upload the post's ready-to-post files to Drive and remember the folder on the post. Files that went away
- * (fewer slides after a re-render) are moved to Drive's bin.
+ * (fewer slides after a re-render) are moved to Drive's bin. With `textOnly` only the caption sheet is sent again; the
+ * video and slides already there stay.
  */
-export async function uploadJourneyToDrive(id: string, drive: DriveApi | undefined = driveClient()): Promise<string> {
+export async function uploadJourneyToDrive(id: string, drive: DriveApi | undefined = driveClient(), { textOnly = false }: DriveUploadOptions = {}): Promise<string> {
   if (!drive) throw new Error('Google Drive belum terhubung. Jalankan sekali: npm run auth:drive');
+  planLongShare(id);
   const post = getJourneyPost(id);
   if (!post) throw new Error(`Postingan journey ${id} tidak ditemukan`);
   const cfg = loadConfig();
@@ -81,7 +89,12 @@ export async function uploadJourneyToDrive(id: string, drive: DriveApi | undefin
   const folder = await postFolder(drive, journeyDriveFolderName(post), post.drive?.folderId);
   const before = folder.reused ? (post.drive?.files ?? {}) : {};
   const uploaded: Record<string, string> = {};
-  for (const file of files) uploaded[file.name] = await putFile(drive, folder.id, file, dir, before[file.name]);
+  for (const file of files) {
+    const kept = textOnly && file.localFile ? before[file.name] : undefined;
+    // a video that stays still takes its current name, which follows its title and slot
+    if (kept && file.driveName) await drive.files.update({ fileId: kept, requestBody: { name: file.driveName } });
+    uploaded[file.name] = kept ?? (await putFile(drive, folder.id, file, dir, before[file.name]));
+  }
   for (const [name, fileId] of Object.entries(before)) {
     if (!uploaded[name]) await drive.files.update({ fileId, requestBody: { trashed: true } });
   }
@@ -89,15 +102,15 @@ export async function uploadJourneyToDrive(id: string, drive: DriveApi | undefin
   const url = `https://drive.google.com/drive/folders/${folder.id}`;
   updateJourneyPost(id, (p) => {
     p.drive = { folderId: folder.id, url, uploadedAt: new Date().toISOString(), files: uploaded };
-    p.log.push({ time: new Date().toISOString(), by: 'drive', message: `Diunggah ke Google Drive (${files.length} file)` });
+    p.log.push({ time: new Date().toISOString(), by: 'drive', message: textOnly ? 'Caption di Google Drive diperbarui' : `Diunggah ke Google Drive (${files.length} file)` });
   });
   return url;
 }
 
 /** Upload, and note a failure on the post instead of failing the approval that started it. */
-export async function uploadJourneyToDriveLogged(id: string): Promise<void> {
+export async function uploadJourneyToDriveLogged(id: string, options?: DriveUploadOptions): Promise<void> {
   try {
-    console.log(`Google Drive: ${await uploadJourneyToDrive(id)}`);
+    console.log(`Google Drive: ${await uploadJourneyToDrive(id, driveClient(), options)}`);
   } catch (error) {
     const message = error instanceof Error ? error.message : String(error);
     updateJourneyPost(id, (p) => {

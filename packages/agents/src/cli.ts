@@ -31,13 +31,14 @@
 //   npm run kantor -- journey-upload <id> youtube  (upload reel journey ke channel YouTube tasnie.journey)
 //   npm run kantor -- journey-playlist          (buat playlist asbabun nuzul di YouTube journey & masukkan video yang belum)
 //   npm run kantor -- journey-dalil <id>        (lengkapi teks Arab & arti ayat/hadits yang baru disebut sumbernya)
+//   npm run kantor -- journey-perbarui-caption  (perbarui caption & link di Drive dan Google Kalender untuk semua yang belum diposting)
 //   npm run kantor -- journey-caption <id>      (tulis ulang caption khusus tiap platform)
 //   npm run kantor -- journey-animasi <id>      (tulis ulang animasi doodle Motlab lalu render ulang)
 //   npm run kantor -- laporan
 //   npm run kantor -- status
 //   npm run kantor -- aksi-baru <nama> | aksi-setujui <nama> | aksi-tolak <nama>  (Pembuat Aksi: aksi baru yang diminta Sutradara)
 import './env.ts';
-import { CHAT_AGENTS, contentDuration, getEpisode, autoShortsCount, listEpisodes, setStatus, STATUS_LABEL, markDone, markBusy, addChatMessage, type ChatAgent, aiJobMarker, isBusy, shortsSplitMarker, parseSceneSelection, PRODUCT_TYPES, getJourneyPost, setJourneyStatus, journeyDriveMarker, JOURNEY_SHEET_MARKER, metricsMarker, type Background, isJourneyAutoPlatform, JOURNEY_AUTO_PLATFORMS, journeyUploadMarker, QARI_IDS, isQariId } from '@kantor/shared';
+import { CHAT_AGENTS, contentDuration, getEpisode, autoShortsCount, listEpisodes, setStatus, STATUS_LABEL, markDone, markBusy, addChatMessage, type ChatAgent, aiJobMarker, isBusy, shortsSplitMarker, parseSceneSelection, PRODUCT_TYPES, getJourneyPost, isLongJourney, setJourneyStatus, journeyDriveMarker, JOURNEY_SHEET_MARKER, metricsMarker, type Background, isJourneyAutoPlatform, JOURNEY_AUTO_PLATFORMS, journeyUploadMarker, QARI_IDS, isQariId } from '@kantor/shared';
 import { replyToChat } from './chat.ts';
 import { completeJourneyQuotes } from './journeyQuotes.ts';
 import { commandErrorMessage } from './commandError.ts';
@@ -50,7 +51,8 @@ import { postsPerDay, produceJourney, retryJourneysAfterLimit, runDailyJourneyIf
 import { uploadJourneyToDriveLogged } from './drive/journeyDrive.ts';
 import { syncJourneyCalendarLogged } from './calendar/journeyCalendar.ts';
 import { requeueJourneySocial } from './journeyRequeue.ts';
-import { readJourneySheetState, syncJourneySheetLogged } from './sheet/journeySheet.ts';
+import { readJourneySheetState } from './sheet/journeySheet.ts';
+import { refreshAllPostingTexts, refreshPostingTexts, syncChecklist } from './journeySocialSync.ts';
 import { currentKeys, paintBackground, readManifest, readPaintingSources } from './paintBackgrounds.ts';
 import { renderJourney, renderJourneyCarousel } from './journeyRender.ts';
 import { publishJourney } from './journeyPublish.ts';
@@ -115,7 +117,7 @@ async function main() {
       await runDailyProductIfDue();
       await retryJourneysAfterLimit();
       // ticks made in the sheet (from a phone, say) come to the dashboard every half hour
-      if (readJourneySheetState()) await runMarked(JOURNEY_SHEET_MARKER, () => syncJourneySheetLogged());
+      if (readJourneySheetState()) await runMarked(JOURNEY_SHEET_MARKER, () => syncChecklist());
       await runDailyJourneyIfDue();
       return runMarked('journey-panjang', () => runLongVideoQueue());
     case 'journey':
@@ -149,18 +151,21 @@ async function main() {
       return runMarked(journeyDriveMarker(need(arg1)), async () => {
         await uploadJourneyToDriveLogged(arg1!);
         await syncJourneyCalendarLogged(arg1!);
-        await syncJourneySheetLogged();
+        await syncChecklist();
       });
     case 'journey-sheet':
-      return runMarked(JOURNEY_SHEET_MARKER, () => syncJourneySheetLogged());
+      return runMarked(JOURNEY_SHEET_MARKER, () => syncChecklist());
     case 'journey-atur-ulang-sosmed':
       // the reels and carousels not posted yet go two a day from that day on; the calendar and the sheet follow
       return runMarked(JOURNEY_SHEET_MARKER, async () => {
         const moved = requeueJourneySocial(need(arg1));
         for (const id of moved) await syncJourneyCalendarLogged(id);
-        await syncJourneySheetLogged();
+        await syncChecklist();
         console.log(`Jadwal ${moved.length} postingan diatur ulang`);
       });
+    case 'journey-perbarui-caption':
+      // today's captions and links in the Drive sheets and calendar events of everything still to be posted
+      return runMarked(JOURNEY_SHEET_MARKER, async () => console.log(`${await refreshAllPostingTexts()} postingan diperbarui di Drive dan kalender`));
     case 'journey-calendar':
       return runMarked(journeyDriveMarker(need(arg1)), () => syncJourneyCalendarLogged(arg1!));
     case 'journey-playlist': {
@@ -175,7 +180,12 @@ async function main() {
     case 'journey-upload': {
       const platform = arg2 ?? '';
       if (!isJourneyAutoPlatform(platform)) throw new Error(`Platform "${platform}" tidak bisa diupload otomatis: ${JOURNEY_AUTO_PLATFORMS.join(', ')}`);
-      return runMarked(journeyUploadMarker(need(arg1), platform), async () => console.log((await publishJourney(arg1!, platform)).url));
+      return runMarked(journeyUploadMarker(need(arg1), platform), async () => {
+        console.log((await publishJourney(arg1!, platform)).url);
+        // the stories of a long video carry its YouTube link, known only now
+        const post = getJourneyPost(arg1!);
+        if (post && isLongJourney(post) && post.drive) await refreshPostingTexts(post.id);
+      });
     }
     case 'journey-render':
       return runMarked(`journey-${need(arg1)}`, () => renderJourney(arg1!));

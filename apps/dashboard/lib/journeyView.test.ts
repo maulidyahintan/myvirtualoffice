@@ -1,9 +1,24 @@
 import { describe, expect, it } from 'vitest';
-import { boardHref, journeyFileUrl, longVideoMark, matchesSearch, monthTitle, openSections, shortCount, shortWhen, toggleSectionHref, postLabel, voiceSummary } from './journeyView';
+import { boardHref, journeyFileUrl, longVideoMark, matchesSearch, monthTitle, openSections, platformMarks, shortCount, shortWhen, toggleSectionHref, postLabel, voiceSummary } from './journeyView';
 
 describe('shortWhen', () => {
   it('shows the day, date and time in Indonesian', () => {
     expect(shortWhen('2026-12-16T19:30')).toMatch(/^Rab, 16 Des 19\.30$/);
+  });
+});
+
+describe('platformMarks', () => {
+  const x = { at: 'x' };
+
+  it('shows a long video on Instagram, Facebook, TikTok and YouTube, Facebook lit only with both video and story', () => {
+    const video = { format: 'long' as const, posted: { youtube: x, instagram: x, facebook: x } };
+    expect(platformMarks(video).map((m) => [m.platform, m.isOn])).toEqual([['instagram', true], ['facebook', false], ['tiktok', false], ['youtube', true]]);
+    expect(platformMarks(video)[1].title).toBe('Sudah di Facebook (video panjang) · Belum di Story Facebook (cuplikan)');
+    expect(platformMarks({ ...video, facebookStory: x })[1].isOn).toBe(true);
+  });
+
+  it('shows a reel on all five platforms', () => {
+    expect(platformMarks({ posted: { youtube: x }, carouselPosted: { threads: x } }).map((m) => m.isOn)).toEqual([false, false, false, false, true]);
   });
 });
 

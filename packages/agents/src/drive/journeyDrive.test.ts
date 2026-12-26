@@ -98,6 +98,37 @@ describe('uploadJourneyToDrive', () => {
     expect(files.get(first.files['slide-02.jpg'])!.trashed).toBe(true);
   });
 
+  it('sends only the caption sheet again with textOnly, keeping the video and slides', async () => {
+    const { drive, api } = fakeDrive();
+    await uploadJourneyToDrive(ID, drive);
+    const first = shared.getJourneyPost(ID)!.drive!;
+    api.update.mockClear();
+
+    await uploadJourneyToDrive(ID, drive, { textOnly: true });
+
+    const sent = api.update.mock.calls.filter(([call]) => 'media' in call).map(([call]) => call.fileId);
+    expect(sent).toEqual([first.files['caption.txt']]);
+    expect(shared.getJourneyPost(ID)!.drive!.files).toEqual(first.files);
+  });
+
+  it("renames a long video already in Drive to its current name without sending it again", async () => {
+    const { drive, files, api } = fakeDrive();
+    shared.updateJourneyPost(ID, (p) => {
+      p.format = 'long';
+      p.scheduledFor = '2026-12-24T16:00';
+      p.longShareAt = '2026-12-28T16:30';
+    });
+    await uploadJourneyToDrive(ID, drive);
+    const video = shared.getJourneyPost(ID)!.drive!.files['reel.mp4'];
+    files.get(video)!.name = 'video-panjang.mp4';
+    api.update.mockClear();
+
+    await uploadJourneyToDrive(ID, drive, { textOnly: true });
+
+    expect(files.get(video)!.name).toMatch(/^2026-12-24 · 🎞️ \[VID\] .*\.mp4$/);
+    expect(api.update.mock.calls.filter(([call]) => call.fileId === video && 'media' in call)).toEqual([]);
+  });
+
   it('makes a new folder when the old one was deleted in Drive', async () => {
     const { drive, files } = fakeDrive();
     await uploadJourneyToDrive(ID, drive);

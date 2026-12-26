@@ -5,6 +5,7 @@ import {
   eventColorId,
   CAROUSEL_COLOR_ID,
   REEL_COLOR_ID,
+  LONG_COLOR_ID,
   journeyCalendarEvents,
   lastCalendarProblem,
   nextCarouselTime,
@@ -134,8 +135,32 @@ describe('queued posting', () => {
 });
 
 describe('long videos in the calendar', () => {
-  it('makes no events for a long video, which goes to YouTube by itself', () => {
-    expect(journeyCalendarEvents(post({ format: 'long' }), TIMES)).toEqual([]);
+  const SHEET = 'https://docs.google.com/spreadsheets/d/S1/edit?gid=0#gid=0';
+  const long = (over: Partial<JourneyPost> = {}) => post({ format: 'long', scheduledFor: '2026-12-27T16:00', posted: { youtube: { at: 'x', url: 'https://youtu.be/v' } }, ...over });
+
+  it('makes one event half an hour after YouTube: the video for Facebook, the stories with their link, the checklist', () => {
+    const events = journeyCalendarEvents(long(), TIMES, SHEET);
+    expect(events).toHaveLength(1);
+    expect(events[0]).toMatchObject({ key: 'long', start: '2026-12-27T16:30', end: '2026-12-27T16:45', isDone: false });
+    expect(events[0].title).toBe('Min, 27 Des 16.00 · 🎞️ [VID] Saat capek banget');
+    expect(events[0].description).toContain('🎬 Video panjang: https://drive.google.com/file/d/R1/view');
+    expect(events[0].description).toContain('=== Story Instagram (cuplikan) ===');
+    expect(events[0].description).toContain('stiker Link: https://youtu.be/v');
+    expect(events[0].description).toContain('=== Facebook (video panjang) ===\nJudul: Saat capek banget\nUntuk kamu');
+    expect(events[0].description).toContain(`Centang setelah diposting: ${SHEET}`);
+    expect(eventColorId(events[0])).toBe(LONG_COLOR_ID);
+  });
+
+  it('keeps it as a done record once shared everywhere, and makes none without a slot', () => {
+    const [event] = journeyCalendarEvents(long({ posted: { youtube: x, facebook: x, instagram: x, tiktok: x }, facebookStory: x }), TIMES);
+    expect(event).toMatchObject({ isDone: true, title: expect.stringMatching(/^✅/) });
+    expect(journeyCalendarEvents(long({ scheduledFor: undefined }), TIMES)).toEqual([]);
+  });
+
+  it('plans YouTube at its slot, the rest at the moment of sharing, and no carousel', () => {
+    expect(plannedPostingTime(long(), TIMES, 'reel', 'youtube')).toBe('2026-12-27T16:00');
+    expect(plannedPostingTime(long(), TIMES, 'reel', 'tiktok')).toBe('2026-12-27T16:30');
+    expect(plannedPostingTime(long(), TIMES, 'carousel', 'facebook')).toBeUndefined();
   });
 });
 
@@ -187,6 +212,13 @@ describe('journeyCalendarEvents', () => {
     expect(reel.description).toContain('=== Instagram ===');
     expect(reel.description).toContain('=== Facebook ===');
     expect(reel.description).toContain('http://localhost:3000/journey/journey-lelah-actf');
+  });
+
+  it('links the checklist sheet to tick instead of the dashboard, which only opens on the laptop', () => {
+    for (const event of journeyCalendarEvents(post(), TIMES, 'https://sheet')) {
+      expect(event.description).toContain('Centang setelah diposting: https://sheet');
+      expect(event.description).not.toContain('localhost');
+    }
   });
 
   it('leaves out platforms already ticked, and keeps a task posted everywhere as a done record', () => {

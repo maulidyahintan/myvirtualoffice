@@ -12,6 +12,8 @@ import {
   SHEET_TICK_COLUMNS,
   SHEET_TITLE,
   cellTick,
+  getJourneyPost,
+  isLongJourney,
   isAllTicked,
   isoToLocal,
   overdueTicks,
@@ -24,6 +26,7 @@ import {
   sameTicks,
   sheetEpisodeLabel,
   sheetHeader,
+  usesTickColumn,
   updateJourneyPost,
   writeJsonAtomic,
   type JourneyPost,
@@ -52,6 +55,12 @@ export function readJourneySheetState(): JourneySheetState | undefined {
     // no sheet made yet
     return undefined;
   }
+}
+
+/** The link the owner opens to tick what is posted; undefined before the sheet is made. */
+export function journeyChecklistUrl(): string | undefined {
+  const state = readJourneySheetState();
+  return state && `${state.url}?gid=${state.sheetId}#gid=${state.sheetId}`;
 }
 
 const LAST_COLUMN = String.fromCharCode('A'.charCodeAt(0) + SHEET_ID_COLUMN);
@@ -90,6 +99,8 @@ function headerFormat(sheetId: number): sheets_v4.Schema$Request[] {
 /** A box whose posting time passed without a tick; the others go back to white. */
 const OVERDUE_FILL = { red: 0.96, green: 0.6, blue: 0.6 };
 const CLEAR_FILL = { red: 1, green: 1, blue: 1 };
+/** A cell the row has no use for: a long video has no carousel. */
+const UNUSED_FILL = { red: 0.9, green: 0.9, blue: 0.9 };
 
 /** Paint each row's overdue boxes red and the rest white. */
 function overdueColours(rows: JourneySheetState['rows'], sheetId: number, nowLocal: string): sheets_v4.Schema$Request[] {
@@ -97,10 +108,11 @@ function overdueColours(rows: JourneySheetState['rows'], sheetId: number, nowLoc
   return Object.entries(rows).map(([id, { row, ticks }]) => {
     const post = listJourneyPosts().find((p) => p.id === id)!;
     const overdue = overdueTicks(post, ticks, times, nowLocal);
+    const usedFill = (late: boolean) => (late ? OVERDUE_FILL : CLEAR_FILL);
     return {
       updateCells: {
         range: range(row - 1, row, FIRST_TICK_COLUMN, SHEET_ID_COLUMN, sheetId),
-        rows: [{ values: overdue.map((late) => ({ userEnteredFormat: { backgroundColor: late ? OVERDUE_FILL : CLEAR_FILL } })) }],
+        rows: [{ values: overdue.map((late, i) => ({ userEnteredFormat: { backgroundColor: usesTickColumn(post, SHEET_TICK_COLUMNS[i]) ? usedFill(late) : UNUSED_FILL } })) }],
         fields: 'userEnteredFormat.backgroundColor',
       },
     };
@@ -109,13 +121,23 @@ function overdueColours(rows: JourneySheetState['rows'], sheetId: number, nowLoc
 
 /** Hide the rows posted everywhere and show the others again (a box cleared brings its row back). */
 function rowVisibility(rows: JourneySheetState['rows'], sheetId: number): sheets_v4.Schema$Request[] {
-  return Object.values(rows).map(({ row, ticks }) => ({
+  return Object.entries(rows).map(([id, { row, ticks }]) => ({
     updateDimensionProperties: {
       range: { sheetId, dimension: 'ROWS', startIndex: row - 1, endIndex: row },
-      properties: { hiddenByUser: isAllTicked(ticks) },
+      properties: { hiddenByUser: isAllTicked(getJourneyPost(id)!, ticks) },
       fields: 'hiddenByUser',
     },
   }));
+}
+
+/** Tick boxes in the cells a row uses; a long video's carousel cells have none (a box there would read as unticked). */
+function tickBoxes(rows: JourneySheetState['rows'], sheetId: number): sheets_v4.Schema$Request[] {
+  const firstCarousel = FIRST_TICK_COLUMN + SHEET_TICK_COLUMNS.findIndex((c) => c.kind === 'carousel');
+  const rule = { condition: { type: 'BOOLEAN' } };
+  return Object.entries(rows).flatMap(([id, { row }]) => [
+    { setDataValidation: { range: range(row - 1, row, FIRST_TICK_COLUMN, firstCarousel, sheetId), rule } },
+    { setDataValidation: { range: range(row - 1, row, firstCarousel, SHEET_ID_COLUMN, sheetId), ...(isLongJourney(getJourneyPost(id)!) ? {} : { rule }) } },
+  ]);
 }
 
 /** Make the sheet with its header. */
@@ -130,8 +152,7 @@ async function createSheet(api: SheetsApi): Promise<JourneySheetState> {
 /** The approved posts in the order they go live. */
 function approvedPosts(): JourneyPost[] {
   return listJourneyPosts()
-    // a long video goes to YouTube by itself: nothing to tick
-    .filter((p) => (p.status === 'ready' || p.status === 'posted') && p.scheduledFor && p.format !== 'long')
+    .filter((p) => (p.status === 'ready' || p.status === 'posted') && p.scheduledFor)
     .sort((a, b) => a.scheduledFor!.localeCompare(b.scheduledFor!));
 }
 
@@ -150,27 +171,30 @@ async function sheetTicks(api: SheetsApi, state: JourneySheetState): Promise<Map
   return found;
 }
 
-/** Take the merged ticks into the post when they differ from its own. */
-function takeTicks(post: JourneyPost, ticks: boolean[], nowIso: string): void {
-  if (sameTicks(ticks, postTicks(post))) return;
+/** Take the merged ticks into the post when they differ from its own; answers whether they did. */
+function takeTicks(post: JourneyPost, ticks: boolean[], nowIso: string): boolean {
+  if (sameTicks(ticks, postTicks(post))) return false;
   const next = postsFromTicks(post, ticks, nowIso);
   updateJourneyPost(post.id, (p) => {
     p.posted = next.posted;
     p.carouselPosted = next.carouselPosted;
+    p.facebookStory = next.facebookStory;
     p.status = next.status;
     p.log.push({ time: nowIso, by: 'spreadsheet', message: 'Centang diperbarui dari Google Spreadsheet' });
   });
+  return true;
 }
 
 /**
  * Sync the sheet and the dashboard: new approved posts get a row at the bottom (rows never move, so the owner's
- * place stays), each post takes the boxes changed in the sheet, and the sheet takes every post's ticks.
+ * place stays), each post takes the boxes changed in the sheet, and the sheet takes every post's ticks. `ticked` are
+ * the posts that took a change.
  */
 export async function syncJourneySheet(
   api: SheetsApi | undefined = sheetsClient(),
   nowIso = new Date().toISOString(),
   nowLocal = isoToLocal(new Date().toISOString(), loadConfig().timeZone).slice(0, 16),
-): Promise<JourneySheetState> {
+): Promise<{ state: JourneySheetState; ticked: string[] }> {
   if (!api) throw new Error('Google belum terhubung. Jalankan sekali: npm run auth:drive');
   const state = readJourneySheetState() ?? (await createSheet(api));
   // the header carries the posting times, so it follows the schedule each time
@@ -178,15 +202,16 @@ export async function syncJourneySheet(
   const inSheet = await sheetTicks(api, state);
   let nextRow = Math.max(SHEET_HEADER_ROWS, ...[...inSheet.values()].map((r) => r.row)) + 1;
   const rows: JourneySheetState['rows'] = {};
+  const ticked: string[] = [];
   for (const post of approvedPosts()) {
     const there = inSheet.get(post.id);
     const ticks = mergeTicks(postTicks(post), there?.ticks, state.rows[post.id]?.ticks);
-    takeTicks(post, ticks, nowIso);
+    if (takeTicks(post, ticks, nowIso)) ticked.push(post.id);
     rows[post.id] = { row: there?.row ?? nextRow++, ticks };
   }
   const data = Object.entries(rows).map(([id, { row, ticks }]) => {
     const post = listJourneyPosts().find((p) => p.id === id)!;
-    return { range: `A${row}:${LAST_COLUMN}${row}`, values: [[row - SHEET_HEADER_ROWS, sheetEpisodeLabel(post), ...ticks, id]] };
+    return { range: `A${row}:${LAST_COLUMN}${row}`, values: [[row - SHEET_HEADER_ROWS, sheetEpisodeLabel(post), ...ticks.map((tick, i) => (usesTickColumn(post, SHEET_TICK_COLUMNS[i]) ? tick : '')), id]] };
   });
   if (data.length) {
     await api.spreadsheets.values.batchUpdate({ spreadsheetId: state.spreadsheetId, requestBody: { valueInputOption: 'RAW', data } });
@@ -195,8 +220,8 @@ export async function syncJourneySheet(
       spreadsheetId: state.spreadsheetId,
       requestBody: {
         requests: [
-          { setDataValidation: { range: range(SHEET_HEADER_ROWS, lastRow, FIRST_TICK_COLUMN, SHEET_ID_COLUMN, state.sheetId), rule: { condition: { type: 'BOOLEAN' } } } },
           { repeatCell: { range: range(SHEET_HEADER_ROWS, lastRow, FIRST_TICK_COLUMN, SHEET_ID_COLUMN, state.sheetId), cell: { userEnteredFormat: { horizontalAlignment: 'CENTER' } }, fields: 'userEnteredFormat.horizontalAlignment' } },
+          ...tickBoxes(rows, state.sheetId),
           ...rowVisibility(rows, state.sheetId),
           ...overdueColours(rows, state.sheetId, nowLocal),
           // sheets made before the header carried times: let its lines wrap
@@ -208,14 +233,15 @@ export async function syncJourneySheet(
   const saved = { ...state, rows: { ...state.rows, ...rows } };
   writeJsonAtomic(journeySheetStateFile(), saved);
   fs.rmSync(journeySheetProblemFile(), { force: true });
-  return saved;
+  return { state: saved, ticked };
 }
 
-/** Sync, and report a failure without failing the job that started it. */
-export async function syncJourneySheetLogged(api: SheetsApi | undefined = sheetsClient()): Promise<void> {
+/** Sync, and report a failure without failing the job that started it. Answers the posts ticked in the sheet. */
+export async function syncJourneySheetLogged(api: SheetsApi | undefined = sheetsClient()): Promise<string[]> {
   try {
-    const state = await syncJourneySheet(api);
+    const { state, ticked } = await syncJourneySheet(api);
     console.log(`Google Spreadsheet: ${Object.keys(state.rows).length} baris · ${state.url}`);
+    return ticked;
   } catch (error) {
     const message = error instanceof Error ? error.message : String(error);
     const project = /has not been used in project (\d+)|is disabled/.test(message) ? /project (\d+)/.exec(message)?.[1] : undefined;
@@ -224,5 +250,6 @@ export async function syncJourneySheetLogged(api: SheetsApi | undefined = sheets
       : `Gagal menyinkronkan Google Spreadsheet: ${message.slice(0, 300)}`;
     console.error(problem);
     fs.writeFileSync(journeySheetProblemFile(), problem);
+    return [];
   }
 }
