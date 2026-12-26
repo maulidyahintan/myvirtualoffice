@@ -83,6 +83,20 @@ describe('writeJourney', () => {
     expect(runAgent.mock.calls.every(([spec]) => spec.guide === 'journey')).toBe(true);
   });
 
+  it('sends doubted evidence back to the writer, and holds the script back when the doubt stays', async () => {
+    const doubted = { ...approved, doubtfulEvidence: ['kisah ini tanpa sanad'] };
+    const fixed = createJourneyPost(idea);
+    agentAnswers({ 'journey-penulis': [goodScript(), goodScript()], 'journey-reviewer': [doubted, approved] });
+    expect((await writeJourney(fixed.id)).status).toBe('needs_script_approval');
+    expect(runAgent.mock.calls.filter(([spec]) => spec.peran === 'journey-penulis')[1][0].prompt).toContain('kisah ini tanpa sanad');
+
+    const stuck = createJourneyPost({ ...idea, feeling: 'masih ragu' });
+    agentAnswers({ 'journey-penulis': Array(9).fill(goodScript()), 'journey-reviewer': Array(9).fill(doubted) });
+    const held = await writeJourney(stuck.id);
+    expect(held.status).toBe('failed');
+    expect(held.note).toContain('belum pasti sahih');
+  });
+
   it('gives the next script the other voice than the one before, whatever the writer filled in', async () => {
     const first = createJourneyPost(idea);
     agentAnswers({ 'journey-penulis': [goodScript()], 'journey-reviewer': [approved] });

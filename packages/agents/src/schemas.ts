@@ -63,11 +63,16 @@ export const ScriptSchema = z.object({
   evidences: z.array(EvidenceSchema),
 });
 
+const doubtfulEvidence = z
+  .array(z.string())
+  .describe('every hadith, story or claim in the script that is not sahih or whose authenticity you are not certain of, with the reason; empty when all of it is sound');
+
 export const ReviewSchema = z.object({
   decision: z.enum(['approved', 'needs_revision']),
   score: z.number().min(1).max(10),
   notes: z.array(z.string()),
   humanCheck: z.array(z.string()),
+  doubtfulEvidence,
 });
 
 export const SceneSchema = z.object({
@@ -237,4 +242,5 @@ export const JourneyReviewSchema = z.object({
   shariaScore: z.number().int().min(1).max(10),
   shareScore: z.number().int().min(1).max(10),
   notes: z.array(z.string()),
+  doubtfulEvidence,
 });

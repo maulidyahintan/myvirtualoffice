@@ -246,6 +246,8 @@ export interface JourneyReview {
   /** 1–10: would an adult stop scrolling, save and send it on. */
   shareScore: number;
   notes: string[];
+  /** Evidence whose authenticity is not certain: the script is held back while there is any. */
+  doubtfulEvidence?: string[];
 }
 
 export interface JourneyIdea {
@@ -668,7 +670,7 @@ export function journeyScriptProblems(script: JourneyScript, format: JourneyForm
     if (beat.arabic && !beat.translation?.trim()) problems.push(`Beat ${i + 1} berisi teks Arab tanpa arti (isi "translation")`);
   });
   if (!script.evidences.length) problems.push('Wajib ada minimal satu dalil dengan sumber');
-  const sources = [...script.evidences.map((e) => e.source), ...beats.map((b) => b.source)];
+  const sources = scriptSources(script);
   problems.push(...quranProblems(sources), ...hadithGradeProblems(sources));
   problems.push(...quoteProblems({ beats, slides: format === 'reel' ? script.slides : [] }));
   // a long video has no carousel of its own (the reel of its theme has one)
@@ -681,6 +683,9 @@ export function journeyScriptProblems(script: JourneyScript, format: JourneyForm
   if (pronouns.length) problems.push(`Sebut "Allah", jangan "Dia", di ${pronouns.join(', ')}`);
   return problems;
 }
+
+/** Every source a script names, on its evidence and its beats. */
+export const scriptSources = (script: Pick<JourneyScript, 'evidences' | 'beats'>) => [...script.evidences.map((e) => e.source), ...script.beats.map((b) => b.source)];
 
 /** What is wrong with a reel's carousel slides. */
 function slideProblems(slides: readonly JourneySlide[]): string[] {

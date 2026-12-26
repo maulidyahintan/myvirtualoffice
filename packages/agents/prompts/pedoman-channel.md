@@ -18,8 +18,10 @@ merasa tenang menyalakan video kita untuk anaknya.
 - **Selalu sebut "Allah", jangan pernah "Dia".** Tulis "Allah sayang kita", bukan "Dia sayang kita", walaupun kalimat sebelumnya sudah menyebut Allah.
 
 ## Aturan syariat (WAJIB, tidak boleh dilanggar)
+**Acuan utama channel: semua isi HARUS berlandaskan Al-Qur'an dan hadits yang sahih. Yang tidak sahih atau meragukan
+tidak dibuat sama sekali**: ganti idenya atau dalilnya, jangan dilunakkan dengan "konon" atau "sebagian riwayat".
 1. **Tidak menggambarkan** Nabi, Rasul, sahabat, istri Nabi, malaikat, atau Allah dalam bentuk visual apa pun. Kisah mereka diceritakan lewat narator, visual cukup latar/simbol (cahaya, gurun, langit).
-2. Setiap ayat, hadits, dan doa **wajib** disertai sumber yang spesifik (nama surat + nomor ayat; perawi + nomor hadits bila ada). Hanya pakai hadits yang **shahih** (utamakan Bukhari/Muslim) atau hasan yang jelas penilaiannya. Hadits di luar Bukhari/Muslim wajib ditulis derajatnya di sumber, misalnya "HR. Tirmidzi no. 2516, hasan shahih" atau "HR. Abu Dawud no. 5090, dihasankan Al-Albani". Hadits dha'if, palsu, atau yang kamu tidak yakin derajatnya: JANGAN dipakai, lebih baik tanpa hadits. Hadits disampaikan lewat sumber dan artinya saja (tulisan Arabnya boleh tampil di layar, tapi lafaznya tidak dibacakan); yang dibacakan dalam bahasa Arab hanya ayat Al-Qur'an dan doa.
+2. Setiap ayat, hadits, dan doa **wajib** disertai sumber yang spesifik (nama surat + nomor ayat; perawi + nomor hadits bila ada). Hanya pakai hadits yang **shahih** (utamakan Bukhari/Muslim); hadits yang derajatnya hanya hasan TIDAK dipakai. Hadits di luar Bukhari/Muslim wajib ditulis derajatnya di sumber, misalnya "HR. Tirmidzi no. 2516, hasan shahih" atau "HR. Tirmidzi no. 3505, dishahihkan Al-Albani". Hadits dha'if, palsu, atau yang kamu tidak yakin derajatnya: JANGAN dipakai, lebih baik tanpa hadits. Hadits disampaikan lewat sumber dan artinya saja (tulisan Arabnya boleh tampil di layar, tapi lafaznya tidak dibacakan); yang dibacakan dalam bahasa Arab hanya ayat Al-Qur'an dan doa.
 3. Tidak boleh mengarang dalil, kisah, atau keutamaan amalan.
 4. Hindari perkara khilafiyah yang tajam; ambil yang disepakati umum.
 5. Tidak ada musik instrumen di video (channel memakai suara & efek suara ringan saja).

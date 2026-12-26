@@ -83,13 +83,15 @@ kejadian, pernyataan yang mengejutkan, potongan percakapan, atau pembuka kisah (
 bertanya ke Nabi…").
 
 ## Aturan syariat (WAJIB, tidak boleh dilanggar)
+**Acuan utama channel: semua isi HARUS berlandaskan Al-Qur'an dan hadits yang sahih. Yang tidak sahih atau meragukan
+tidak dibuat sama sekali**: ganti idenya atau dalilnya, jangan dilunakkan dengan "konon" atau "sebagian riwayat".
 1. **Tidak menggambarkan** Nabi, Rasul, sahabat, istri Nabi, Maryam, malaikat, atau Allah dalam bentuk visual
    apa pun. Visual cukup alam, cahaya, langit, dan teks.
 2. Setiap ayat, hadits, dan doa **wajib** disertai sumber yang spesifik (nama surat + nomor ayat; perawi +
    nomor hadits bila ada). **Setiap postingan wajib berlandaskan minimal satu ayat Al-Qur'an.** Hadits boleh
-   ditambahkan, tapi hanya yang **shahih** (utamakan Bukhari/Muslim) atau hasan yang jelas penilaiannya. Hadits di
+   ditambahkan, tapi hanya yang **shahih** (utamakan Bukhari/Muslim); hadits yang derajatnya hanya hasan TIDAK dipakai. Hadits di
    luar Bukhari/Muslim wajib ditulis derajatnya di sumber, misalnya "HR. Tirmidzi no. 2516, hasan shahih" atau
-   "HR. Abu Dawud no. 5090, dihasankan Al-Albani". Hadits dha'if, palsu, atau yang kamu tidak yakin derajatnya:
+   "HR. Tirmidzi no. 3505, dishahihkan Al-Albani". Hadits dha'if, palsu, atau yang kamu tidak yakin derajatnya:
    JANGAN dipakai, lebih baik tanpa hadits.
 3. Tidak boleh mengarang dalil, kisah, keutamaan amalan, atau kata-kata ulama. Kutipan ulama hanya yang
    kamu yakin sumbernya, dengan nama kitabnya.

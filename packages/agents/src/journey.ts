@@ -13,6 +13,10 @@ import {
   nextLongVideoSource,
   stockPhraseProblems,
   journeyScriptProblems,
+  evidenceBlockers,
+  evidenceHeldNote,
+  removeDoubtful,
+  scriptSources,
   listJourneyPosts,
   loadConfig,
   nextJourneyTheme,
@@ -187,8 +191,9 @@ export async function writeJourney(id: string): Promise<JourneyPost> {
     post = updateJourneyPost(id, (p) => {
       p.review = review;
     });
-    if (review.decision === 'approved') break;
-    feedback = `Catatan reviewer (perbaiki semua):\n- ${review.notes.join('\n- ')}`;
+    const blockers = evidenceBlockers(scriptSources(script), review);
+    if (review.decision === 'approved' && !blockers.length) break;
+    feedback = `Catatan reviewer (perbaiki semua):\n- ${[...review.notes, ...blockers.map(removeDoubtful)].join('\n- ')}`;
   }
 
   updateJourneyPost(id, (p) => {
@@ -196,6 +201,9 @@ export async function writeJourney(id: string): Promise<JourneyPost> {
   });
   // the texts come from the sources; without them (offline) the script page still tells the owner what is missing
   await completeJourneyQuotes(id).catch((error: unknown) => console.warn(`Kutipan dalil ${id} belum lengkap:`, error instanceof Error ? error.message : error));
+  // nothing doubtful reaches the owner as a script to approve: it is held back until rewritten with sound evidence
+  const held = post.script ? evidenceBlockers(scriptSources(post.script), post.review) : [];
+  if (held.length) return setJourneyStatus(id, 'failed', 'reviewer', evidenceHeldNote(held));
   const approved = post.review?.decision === 'approved';
   return setJourneyStatus(id, 'needs_script_approval', 'orchestrator', approved ? 'Naskah siap diperiksa' : 'Batas revisi otomatis tercapai — periksa catatan reviewer');
 }

@@ -13,6 +13,8 @@ import {
   parseSceneSelection,
   selectionProblem,
   getActionRequest,
+  evidenceBlockers,
+  evidenceHeldNote,
   updateActionRequest,
   actionsToBuild,
   episodeActionQueueMarker,
@@ -356,6 +358,9 @@ export async function deleteScriptScene(form: FormData) {
 export async function approveScript(form: FormData) {
   const id = teks(form, 'id');
   if (form.get('dalilDicek') !== 'on') throw new Error('Centang konfirmasi pengecekan dalil dulu');
+  const { script, review } = getEpisode(id);
+  const held = evidenceBlockers((script?.evidences ?? []).map((e) => e.source), review);
+  if (held.length) throw new Error(evidenceHeldNote(held));
   setStatus(id, 'directing', 'pemilik', 'Naskah disetujui (dalil sudah dicek pemilik)');
   runOfficeCommand(['sutradara', id], id);
   segarkan(id);

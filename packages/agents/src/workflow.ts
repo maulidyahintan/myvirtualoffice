@@ -5,6 +5,9 @@ import path from 'node:path';
 import {
   addLog,
   cleanVoiceTone,
+  evidenceBlockers,
+  evidenceHeldNote,
+  removeDoubtful,
   createEpisodeFromIdea,
   forgetSceneAudio,
   getEpisode,
@@ -216,14 +219,13 @@ export async function writeScript(id: string) {
       continue;
     }
     if (opensWithGreeting(script.scenes)) log(id, 'penulis')('Scene 1 masih berisi salam pembuka — mohon dicek pemilik channel');
-    // only hadith known to be authentic: from Bukhari/Muslim or graded shahih/hasan beside the source
+    // only hadith known to be authentic: from Bukhari/Muslim or graded sahih beside the source
     const ungraded = hadithGradeProblems(script.evidences.map((e) => e.source));
     if (ungraded.length && round < cfg.maxAutoRevisions) {
       log(id, 'penulis')(`${ungraded.length} hadits belum jelas keshahihannya — diperbaiki`);
       feedback = `Perbaiki dalil, bagian lain naskah jangan diubah:\n- ${ungraded.join('\n- ')}`;
       continue;
     }
-    if (ungraded.length) log(id, 'penulis')(`Hadits belum jelas keshahihannya — mohon dicek pemilik channel: ${ungraded.join('; ')}`);
 
     setStatus(id, 'reviewing', 'reviewer', 'Memeriksa naskah');
     const review = await runAgent({
@@ -237,8 +239,9 @@ export async function writeScript(id: string) {
       e.review = review;
     });
 
-    if (review.decision === 'approved') break;
-    feedback = `Catatan reviewer (perbaiki semua):\n- ${review.notes.join('\n- ')}`;
+    const blockers = evidenceBlockers(script.evidences.map((e) => e.source), review);
+    if (review.decision === 'approved' && !blockers.length) break;
+    feedback = `Catatan reviewer (perbaiki semua):\n- ${[...review.notes, ...blockers.map(removeDoubtful)].join('\n- ')}`;
     if (round === cfg.maxAutoRevisions) {
       log(id, 'reviewer')('Batas revisi otomatis tercapai — diserahkan ke manusia dengan catatan.');
     }
@@ -248,6 +251,12 @@ export async function writeScript(id: string) {
     e.humanFeedback = undefined;
     e.revisionCount += 1;
   });
+  // nothing doubtful reaches the owner as a script to approve: it is held back until rewritten with sound evidence
+  const held = evidenceBlockers((ep.script?.evidences ?? []).map((e) => e.source), ep.review);
+  if (held.length) {
+    setStatus(id, 'error', 'reviewer', evidenceHeldNote(held));
+    return;
+  }
   setStatus(id, 'needs_script_approval', 'orchestrator', 'Naskah siap diperiksa pemilik channel');
 }
 

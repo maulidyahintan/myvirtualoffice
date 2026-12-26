@@ -5,7 +5,7 @@ pemilik channel sebelum dijual.
 
 ## Isi produk (WAJIB)
 - Semua aturan syariat di pedoman channel berlaku. Setiap ayat, hadits, dan doa WAJIB disertai sumber yang
-  spesifik (surat + nomor ayat; perawi + nomor hadits). Pakai hanya yang shahih/hasan dan masyhur. Ragu = jangan.
+  spesifik (surat + nomor ayat; perawi + nomor hadits). Pakai hanya yang sahih dan masyhur (hasan tidak dipakai). Ragu = jangan.
 - Teks Arab ditulis lengkap dengan harakat, latin mudah dibaca anak, arti dalam bahasa Indonesia yang sederhana.
 - Untuk anak 4–8 tahun: kalimat pendek, ramah, tidak menakut-nakuti.
 - Halaman mewarnai hanya memakai gambar yang tersedia (`item`): benda dan alam, tidak ada makhluk bernyawa.

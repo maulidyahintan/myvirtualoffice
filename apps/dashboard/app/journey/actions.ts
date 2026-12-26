@@ -44,6 +44,9 @@ import {
   approvalSlot,
   paths,
   postedChecklist,
+  evidenceBlockers,
+  evidenceHeldNote,
+  scriptSources,
   tickedUploads,
   JOURNEY_CAROUSEL_PLATFORMS,
   saveConfig,
@@ -195,6 +198,11 @@ export async function createAsbabEpisode(form: FormData) {
 export async function approveJourneyScript(form: FormData) {
   const post = idlePost(form);
   if (post?.status !== 'needs_script_approval' || !post.script) return;
+  const held = evidenceBlockers(scriptSources(post.script), post.review);
+  if (held.length) {
+    setJourneyStatus(post.id, 'failed', 'reviewer', evidenceHeldNote(held));
+    return refresh(post.id);
+  }
   setJourneyStatus(post.id, 'voicing', 'pemilik', 'Naskah disetujui; mengisi suara AI');
   startForPost(post.id, 'journey-produksi');
   refresh(post.id);

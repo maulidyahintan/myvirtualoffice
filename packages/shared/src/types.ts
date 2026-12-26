@@ -123,6 +123,8 @@ export interface Review {
   notes: string[];
   /** Items that MUST be checked by human before approval (evidence, historical facts, etc). */
   humanCheck: string[];
+  /** Evidence whose authenticity is not certain: the script is held back while there is any. */
+  doubtfulEvidence?: string[];
 }
 
 /** Scene that has been "directed" and is ready to render. */

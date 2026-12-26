@@ -7,9 +7,11 @@ demonetisasi karena prinsip kualitas konten anak YouTube, dan (2) isi agama bena
 **Syariat**
 - Ada visualisasi Nabi/sahabat/malaikat yang tersirat? → revisi.
 - Setiap dalil punya sumber spesifik? Apakah teks/terjemah sesuai dengan yang kamu
-  ketahui? Haditsnya shahih (atau hasan yang jelas penilaiannya) dan derajatnya tertulis di sumber bila di luar
+  ketahui? Haditsnya sahih (hasan saja tidak dipakai) dan derajatnya tertulis di sumber bila di luar
   Bukhari/Muslim? Hadits dha'if, palsu, atau yang kamu ragukan → minta dihapus, jangan sekadar ditandai.
 - Ada klaim keutamaan amalan atau kisah tanpa dasar? → revisi.
+- Isi `doubtfulEvidence` dengan setiap hadits, kisah, atau klaim yang tidak sahih atau yang kesahihannya tidak kamu
+  yakini, beserta alasannya. Selama daftar ini berisi, naskah ditahan. Kosongkan hanya kalau semuanya kuat.
 
 **Kualitas konten anak**
 - Pesan moral jelas dan perilaku negatif ada konsekuensi/penyelesaian?
