@@ -175,6 +175,11 @@ export const SceneIllustrationSchema = z.object({
 /** Director revising a single scene from the owner's note. */
 export const SingleSceneSchema = z.object({ scene: SceneSchema });
 
+/** Putting new actions in: the scenes that changed, each with its complete list of actions. */
+export const ScenePlacementSchema = z.object({
+  scenes: z.array(z.object({ scene: z.number().int().min(1).describe('scene number, from 1'), actions: SceneSchema.shape.actions.unwrap() })),
+});
+
 /** Scene illustrator rewriting one picture description from the owner's note. */
 export const IllustrationPromptSchema = z.object({
   prompt: z.string().describe('English picture description, no people or faces'),

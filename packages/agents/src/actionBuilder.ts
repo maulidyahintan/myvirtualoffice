@@ -319,9 +319,9 @@ async function mergeApprovedAction(name: string) {
   }
   await removeWorktree(name);
   await git(['branch', '-d', request.branch]).catch(() => undefined); // already merged, deleting is tidy-up only
-  updateActionRequest(name, { status: 'approved', branch: undefined, problem: undefined, note: 'Sudah digabung ke proyek dan siap dipakai Sutradara.' });
+  updateActionRequest(name, { status: 'approved', branch: undefined, problem: undefined, note: 'Sudah digabung ke proyek; dipasang otomatis di adegan yang membutuhkan dan episode lain yang cocok.' });
   for (const ref of request.scenes) {
-    addLog(ref.episodeId, 'pembuat-aksi', `Aksi baru "${name}" sudah tersedia untuk adegan ${ref.scene}; klik "Pakai di adegan" di halaman Aksi Baru`);
+    addLog(ref.episodeId, 'pembuat-aksi', `Aksi baru "${name}" disetujui; dipasang otomatis di adegan ${ref.scene}`);
   }
 }
 

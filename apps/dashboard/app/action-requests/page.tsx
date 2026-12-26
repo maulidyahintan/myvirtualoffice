@@ -150,7 +150,7 @@ function RequestCard({ request }: { request: ActionRequest }) {
             {request.status === 'approved' && sceneUsesAction(sceneOf(ref.episodeId, ref.scene), request.name) ? (
               <span className="badge sibuk">✓ sudah dipakai</span>
             ) : null}
-            {request.status === 'approved' && !sceneUsesAction(sceneOf(ref.episodeId, ref.scene), request.name) ? (
+            {request.status === 'approved' && isEpisodeWaiting(ref.episodeId) && !sceneUsesAction(sceneOf(ref.episodeId, ref.scene), request.name) ? (
               <form action={applyNewAction}>
                 <input type="hidden" name="nama" value={request.name} />
                 <input type="hidden" name="id" value={ref.episodeId} />
@@ -269,7 +269,7 @@ export default async function NewActionsPage({ searchParams }: { searchParams: P
           <h1>🧩 Aksi Baru</h1>
           <div className="muted">
             Gerakan yang dibutuhkan cerita tapi belum ada, diminta oleh Sutradara. Pembuat Aksi menulisnya di salinan proyek terpisah, lalu
-            typecheck dan test harus lolos dan klip contoh dirender. Aksi baru masuk ke proyek hanya setelah kamu setujui.
+            typecheck dan test harus lolos dan klip contoh dirender. Setelah kamu setujui, aksinya langsung dipasang sendiri di adegan yang membutuhkan, dan di episode lain yang cocok.
           </div>
         </div>
         <AutoRefresh aktif={running} detik={8} />
@@ -284,7 +284,7 @@ export default async function NewActionsPage({ searchParams }: { searchParams: P
       </div>
       {isBoard ? null : (
         <p className="kecil muted" style={{ margin: 0 }}>
-          Sebelum merender episode, pastikan semua aksinya “Sudah dipakai”: buat yang belum, tinjau klip contohnya, lalu pasang di adegannya.
+          Sebelum merender episode, buat aksi yang belum ada dan tinjau klip contohnya. Yang sudah disetujui dipasang sendiri; video yang sudah jadi dirender ulang otomatis.
         </p>
       )}
       {isBoard ? (

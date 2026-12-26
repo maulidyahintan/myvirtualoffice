@@ -37,7 +37,9 @@
 //   npm run kantor -- laporan
 //   npm run kantor -- status
 //   npm run kantor -- aksi-baru <nama> | aksi-setujui <nama> | aksi-tolak <nama>  (Pembuat Aksi: aksi baru yang diminta Sutradara)
+//   npm run kantor -- aksi-pasang      (pasang aksi yang sudah disetujui di semua episode yang membutuhkan atau cocok)
 import './env.ts';
+import { spawn } from 'node:child_process';
 import { CHAT_AGENTS, contentDuration, getEpisode, autoShortsCount, listEpisodes, setStatus, STATUS_LABEL, markDone, markBusy, addChatMessage, type ChatAgent, aiJobMarker, isBusy, shortsSplitMarker, parseSceneSelection, PRODUCT_TYPES, getJourneyPost, isLongJourney, setJourneyStatus, journeyDriveMarker, JOURNEY_SHEET_MARKER, metricsMarker, type Background, isJourneyAutoPlatform, JOURNEY_AUTO_PLATFORMS, journeyUploadMarker, QARI_IDS, isQariId } from '@kantor/shared';
 import { replyToChat } from './chat.ts';
 import { completeJourneyQuotes } from './journeyQuotes.ts';
@@ -80,6 +82,7 @@ import {
   sendToFacebook,
   repostToFacebook,
 } from './workflow.ts';
+import { PLACE_ACTIONS_MARKER, placeActionsEverywhere, placeActionsIn } from './placeActions.ts';
 import { approveActionRequest, buildActionRequest, rejectActionRequest } from './actionBuilder.ts';
 import { buildEpisodeActions } from './actionQueue.ts';
 
@@ -114,6 +117,8 @@ async function main() {
     case 'harian':
       await collectMetricsIfDue();
       await runDailyResearchIfDue();
+      // approved actions an episode was too busy for, or that stopped at the usage limit
+      await placeActionsInTurn();
       await runDailyProductIfDue();
       await retryJourneysAfterLimit();
       // ticks made in the sheet (from a phone, say) come to the dashboard every half hour
@@ -259,7 +264,11 @@ async function main() {
       return buildEpisodeActions(need(arg1), buildActionRequest, names.length ? names : undefined);
     }
     case 'aksi-setujui':
-      return runMarked(`aksi-${need(arg1)}`, () => approveActionRequest(arg1));
+      await runMarked(`aksi-${need(arg1)}`, () => approveActionRequest(arg1));
+      // a new process: this one started before the merge and does not know the action
+      return runOwnProcess(['aksi-pasang']);
+    case 'aksi-pasang':
+      return placeActionsInTurn();
     case 'aksi-tolak':
       return runMarked(`aksi-${need(arg1)}`, () => rejectActionRequest(arg1));
     case 'revise-scene':
@@ -269,7 +278,8 @@ async function main() {
     case 'ilustrasi':
       return oneAtATime(need(arg1), () => illustrateEpisode(arg1, arg2 ? Number(arg2) : undefined));
     case 'render':
-      return render(need(arg1));
+      await placeActionsBeforeRender(need(arg1));
+      return render(arg1);
     case 'upload':
       return upload(need(arg1), arg2 ? new Date(arg2).toISOString() : undefined);
     case 'shorts': {
@@ -391,6 +401,47 @@ async function paintBackgroundsCommand(ids: string[]) {
     await paintBackground(id, sources);
   }
   console.log(`${chosen.length} latar selesai dilukis.`);
+}
+
+/** Run another office command in a process of its own and wait for it. */
+function runOwnProcess(args: string[]): Promise<void> {
+  return new Promise((resolve, reject) => {
+    const child = spawn(process.execPath, [...process.execArgv, process.argv[1], ...args], { stdio: 'inherit' });
+    child.on('error', reject);
+    child.on('exit', (code) => (code === 0 ? resolve() : reject(new Error(`Perintah ${args[0]} berhenti dengan kode ${code}`))));
+  });
+}
+
+const PLACE_ACTIONS_POLL_MS = 5_000;
+
+/** Put the approved actions in the episodes; when several approvals ask at once, the later ones wait their turn. */
+async function placeActionsInTurn(): Promise<void> {
+  while (isBusy(PLACE_ACTIONS_MARKER)) await new Promise((resolve) => setTimeout(resolve, PLACE_ACTIONS_POLL_MS));
+  await runMarked(PLACE_ACTIONS_MARKER, async () => {
+    const placed = await placeActionsEverywhere({ render: renderAgain });
+    for (const [id, scenes] of Object.entries(placed)) console.log(`${id}: ${scenes.length ? `aksi dipasang di adegan ${scenes.join(', ')}` : 'tidak ada yang cocok'}`);
+  });
+}
+
+/** Render an episode again; its own process notes a failure on the episode, the other episodes go on. */
+async function renderAgain(id: string): Promise<void> {
+  markBusy(id);
+  try {
+    await runOwnProcess(['render', id]);
+  } catch (error) {
+    console.error(`Render ulang ${id} gagal: ${error instanceof Error ? error.message : String(error)}`);
+  } finally {
+    markDone(id);
+  }
+}
+
+/** Nothing the episode asked for is missing from its video; without the Director (usage limit) it renders as it is. */
+async function placeActionsBeforeRender(id: string): Promise<void> {
+  try {
+    await placeActionsIn(id);
+  } catch (error) {
+    console.error(`Aksi baru belum bisa dipasang sebelum render: ${error instanceof Error ? error.message : String(error)}`);
+  }
 }
 
 async function oneAtATime(id: string, work: () => Promise<void>) {

@@ -53,6 +53,7 @@ import {
   type Episode,
   countActionSteps,
   episodeActionNeeds,
+  hasEpisodeAired,
   listActionRequests,
   sceneUsesAction,
   aiVoiceBlock,
@@ -1564,7 +1565,7 @@ function IsiKompilasi({ ep }: { ep: Episode }) {
  * Hidden once the episode aired: its video can no longer change.
  */
 function AksiBaruEpisode({ ep }: { ep: Episode }) {
-  if (ep.status === 'published') return null;
+  if (hasEpisodeAired(ep, Date.now())) return null;
   const needs = episodeActionNeeds(listActionRequests(), ep.id, (scene, action) => sceneUsesAction(ep.scenes?.[scene - 1], action));
   if (!needs.length) return null;
   const counts = countActionSteps(needs);
@@ -1578,7 +1579,7 @@ function AksiBaruEpisode({ ep }: { ep: Episode }) {
       <div className="stack" style={{ gap: 8, marginTop: 8 }}>
         {open ? (
           <p className="kecil peringatan" style={{ margin: 0 }}>
-            ⚠️ Render setelah semua aksi “Sudah dipakai”, supaya tidak ada gerakan yang terlewat. Kalau videonya sudah diupload, pakai “Edit ulang” lalu render ulang.
+            Aksi yang sudah disetujui dipasang sendiri di adegannya, dan video yang sudah jadi dirender ulang otomatis. Kalau videonya sudah diupload, pakai “Edit ulang” dulu.
           </p>
         ) : null}
         <EpisodeActionNeeds episodeId={ep.id} needs={needs} />

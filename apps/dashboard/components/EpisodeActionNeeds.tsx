@@ -66,13 +66,14 @@ function NeedButtons({ need, episodeId, withReview }: { need: EpisodeActionNeed;
   if (need.step === 'apply') {
     return (
       <div className="row" style={{ gap: 6, flexWrap: 'wrap' }}>
+        <span className="kecil muted">Dipasang otomatis, tidak perlu diklik. Mau dicoba lagi sekarang:</span>
         {need.unusedScenes.map((scene) => (
           <form key={scene} action={applyNewAction}>
             <input type="hidden" name="nama" value={request.name} />
             <input type="hidden" name="id" value={episodeId} />
             <input type="hidden" name="adegan" value={scene} />
             <SubmitButton className="sekunder" teksProses="Mengirim…">
-              🎬 Pakai di adegan {scene}
+              🔁 Adegan {scene}
             </SubmitButton>
           </form>
         ))}

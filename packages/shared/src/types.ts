@@ -263,6 +263,8 @@ export interface Episode {
   humanFeedback?: string;
   /** Owner's notes for the Director when asking to redo scenes/visuals of a rendered video (narration unchanged). */
   directionFeedback?: string;
+  /** New actions put in by themselves: when it last looked for them, and the placements done ("name@scene"). */
+  newActions?: { seenAt?: string; handled?: string[] };
   /**
    * Per-scene recordings kept aside while the script is being revised; after the Director re-aligns the
    * scenes, every scene whose narration is unchanged gets its old recording back.

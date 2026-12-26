@@ -14,7 +14,7 @@ export const ACTION_REQUEST_STATUS_LABEL: Record<ActionRequestStatus, string> = 
   requested: 'Diminta Sutradara',
   building: 'Sedang dibuat…',
   ready: 'Siap ditinjau',
-  approved: 'Sudah dipakai',
+  approved: 'Disetujui',
   rejected: 'Ditolak',
   failed: 'Gagal dibuat',
 };
@@ -128,7 +128,7 @@ export type EpisodeActionStep = (typeof EPISODE_ACTION_STEPS)[number];
 export const EPISODE_ACTION_STEP_LABEL: Record<EpisodeActionStep, string> = {
   build: 'Belum dibuat',
   review: 'Siap ditinjau',
-  apply: 'Belum dipasang di adegan',
+  apply: 'Menunggu dipasang otomatis',
   done: 'Sudah dipakai',
 };
 
@@ -255,7 +255,7 @@ const dir = () => {
   return d;
 };
 
-/** Whether a scene already uses the action (the Director put it in after "Pakai di adegan"). */
+/** Whether a scene already uses the action (the Director put it in after its approval). */
 export function sceneUsesAction(scene: Pick<Scene, 'actions'> | undefined, action: string): boolean {
   return Boolean(scene?.actions?.some((step) => step.action === action));
 }

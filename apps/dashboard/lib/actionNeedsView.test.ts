@@ -21,7 +21,7 @@ describe('openActionNeeds', () => {
 
 describe('actionStepSummary', () => {
   it('names the open steps, or says every action is in place', () => {
-    expect(actionStepSummary([{ step: 'build' }, { step: 'build' }, { step: 'apply' }, { step: 'done' }])).toBe('2 belum dibuat · 1 belum dipasang di adegan');
+    expect(actionStepSummary([{ step: 'build' }, { step: 'build' }, { step: 'apply' }, { step: 'done' }])).toBe('2 belum dibuat · 1 menunggu dipasang otomatis');
     expect(actionStepSummary([{ step: 'done' }, { step: 'done' }])).toBe('Semua 2 aksi baru sudah dipakai');
   });
 });

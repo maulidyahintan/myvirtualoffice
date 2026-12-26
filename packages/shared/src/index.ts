@@ -16,6 +16,7 @@ export * from './shortsCoverage.ts';
 export * from './sceneTimeline.ts';
 export * from './subtitleTiming.ts';
 export * from './actionRequests.ts';
+export * from './newActionPlacement.ts';
 export * from './products.ts';
 export * from './speechAlignment.ts';
 export * from './scriptEdit.ts';

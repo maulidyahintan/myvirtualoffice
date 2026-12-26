@@ -423,6 +423,7 @@ export async function direct(id: string) {
     return directMemorization(ep);
   }
   setStatus(id, 'directing', 'sutradara', 'Menyusun adegan & metadata');
+  const startedAt = new Date().toISOString();
 
   const [direction, metadata] = await Promise.all([
     runAgent({
@@ -449,6 +450,8 @@ export async function direct(id: string) {
   const reuse = reuseRecordings(ep, scenes);
   updateEpisode(id, (e) => {
     e.scenes = scenes;
+    // the Director just chose from every action there is; later ones are offered when they are approved
+    e.newActions = { seenAt: startedAt };
     e.metadata = metadata;
     if (reuse) {
       e.recordingMode = 'per-scene';
