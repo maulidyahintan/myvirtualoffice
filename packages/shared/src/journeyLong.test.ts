@@ -1,9 +1,9 @@
 import { describe, expect, it } from 'vitest';
 import type { JourneyPost } from './journey.ts';
-import { canBecomeLongVideo, longVideoOf, LONG_VIDEO_QUEUE_SIZE, longVideoSources, longVideosInMaking, longVideosToStart, nextLongVideoSlot, nextLongVideoSource, projectedLongSlots, withFullVideo, youtubeVideoId } from './journeyLong.ts';
+import { canBecomeLongVideo, longVersionState, longVideoOf, LONG_VIDEO_QUEUE_SIZE, longVideoSources, longVideosInMaking, longVideosToStart, nextLongVideoSlot, nextLongVideoSource, projectedLongSlots, withFullVideo, youtubeVideoId } from './journeyLong.ts';
 
 const script = { title: 't', beats: [], evidences: [], slides: [], caption: '', hashtags: [], shortTitle: 's' };
-type P = Pick<JourneyPost, 'id' | 'status' | 'scheduledFor' | 'format' | 'sourceId' | 'script' | 'created' | 'youtubeViews' | 'compilation'>;
+type P = Pick<JourneyPost, 'id' | 'status' | 'scheduledFor' | 'format' | 'sourceId' | 'script' | 'created' | 'youtubeViews' | 'compilation' | 'files'>;
 const post = (id: string, over: Partial<P> = {}): P => ({ id, status: 'ready', scheduledFor: '2026-12-22T05:00', script, created: '2026-12-21T01:00:00Z', ...over });
 
 describe('nextLongVideoSlot', () => {
@@ -63,6 +63,20 @@ describe('longVideoOf', () => {
 
   it('finds none when it was rejected, so another can be made', () => {
     expect(longVideoOf('reel', [long('mine', { status: 'rejected' })])).toBeUndefined();
+  });
+});
+
+describe('longVersionState', () => {
+  const long = (over: Partial<P> = {}) => post('mine', { format: 'long', sourceId: 'reel', ...over });
+
+  it('is done once the long video is rendered, and in the making before that', () => {
+    expect(longVersionState('reel', [long({ files: { reel: 'video-panjang.mp4' } })])).toBe('done');
+    expect(longVersionState('reel', [long({ status: 'needs_script_approval' })])).toBe('making');
+  });
+
+  it('is none without a long video or when it was rejected', () => {
+    expect(longVersionState('reel', [post('reel')])).toBe('none');
+    expect(longVersionState('reel', [long({ status: 'rejected', files: { reel: 'video-panjang.mp4' } })])).toBe('none');
   });
 });
 

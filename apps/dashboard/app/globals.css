@@ -599,7 +599,8 @@ main:has(.halaman-papan) { padding-bottom: 20px; }
 
 /* Galeri tasnie.journey: kotak-kotak konten yang bisa diunduh */
 .galeri { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 16px; }
-.galeri-kotak { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; box-shadow: var(--bayang); display: flex; flex-direction: column; }
+.galeri-lebar { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+.galeri-kotak { position: relative; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; box-shadow: var(--bayang); display: flex; flex-direction: column; }
 .galeri-sampul { position: relative; display: block; aspect-ratio: 4 / 5; background: #1b2140; }
 .galeri-sampul img, .galeri-sampul video { width: 100%; height: 100%; object-fit: cover; display: block; }
 .galeri-sampul:hover { filter: brightness(1.06); }
@@ -607,8 +608,11 @@ main:has(.halaman-papan) { padding-bottom: 20px; }
 .galeri-judul { font-weight: 700; line-height: 1.3; text-decoration: none; color: var(--ink); }
 .galeri-panjang { border-left: 6px solid #f2c25c; }
 .galeri-panjang .galeri-tanda { background: #2f2a58; color: #f2c25c; }
-/* the 16:9 picture shown whole in the 4:5 tile, not cropped */
-.galeri-panjang .galeri-sampul video { object-fit: contain; }
+.galeri-panjang .galeri-sampul { aspect-ratio: 16 / 9; }
+/* on a reel's tile: whether it has a long video yet */
+.galeri-versi { position: absolute; right: 8px; top: 8px; background: #4a4d63; color: #fff; font-size: 12px; font-weight: 800; padding: 3px 9px; border-radius: 99px; text-decoration: none; }
+.galeri-versi.done { background: var(--hijau); }
+.galeri-versi.making { background: #f2c25c; color: #2f2a58; }
 
 /* in-place editing of a script's words: a pencil beside the text, ✓ / ✕ while typing */
 .inline-edit { display: inline; }

@@ -98,6 +98,16 @@ export function longVideoOf<P extends Pick<JourneyPost, 'status' | 'format' | 's
   return posts.find((p) => isLongJourney(p) && p.sourceId === reelId && p.status !== 'rejected');
 }
 
+/** How far a reel's long video is: rendered, still being made (or failed on the way), or not started. */
+export type LongVersionState = 'done' | 'making' | 'none';
+
+/** Whether a reel already has its long video, for the mark on its gallery tile. */
+export function longVersionState(reelId: string, posts: readonly Pick<JourneyPost, 'status' | 'format' | 'sourceId' | 'files'>[]): LongVersionState {
+  const video = longVideoOf(reelId, posts);
+  if (!video) return 'none';
+  return video.files?.reel ? 'done' : 'making';
+}
+
 /** The post with the link of its long video once that is live, for the captions that send viewers to it. */
 export function withFullVideo<P extends Pick<JourneyPost, 'id'>>(
   post: P,
