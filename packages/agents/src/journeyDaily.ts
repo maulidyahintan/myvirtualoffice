@@ -22,7 +22,8 @@ import {
   writeJsonAtomic,
 } from '@kantor/shared';
 import { completeJourneyQuotes } from './journeyQuotes.ts';
-import { makeLongJourneyVideos, researchJourney, writeJourney } from './journey.ts';
+import { makeLongJourneyVideos, researchJourney } from './journey.ts';
+import { writePost } from './journeyAsbab.ts';
 import { writeJourneyCaptions } from './journeyCaptions.ts';
 import { renderJourney } from './journeyRender.ts';
 import { voiceJourney } from './journeyVoice.ts';
@@ -106,7 +107,7 @@ export async function produceJourney(id: string): Promise<void> {
 
 /** The step each retry command runs, in process. */
 const RETRY_STEP: Record<ReturnType<typeof journeyRetryCommand>, (id: string) => Promise<unknown>> = {
-  'journey-tulis': writeJourney,
+  'journey-tulis': (id) => writePost(id),
   'journey-produksi': produceJourney,
   'journey-render': renderJourney,
 };

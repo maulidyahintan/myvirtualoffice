@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { QURAN_SURAHS } from '@kantor/shared';
-import { filterSurahs, parseSurahFilter } from './surahView';
+import { filterSurahs, parseSurahEdition, parseSurahFilter } from './surahView';
 
 const surahs = QURAN_SURAHS.map((surah) => ({ surah, episodes: surah.number === 89 || surah.number === 65 ? ['x'] : [] }));
 const numbers = (list: { surah: { number: number } }[]) => list.map((s) => s.surah.number);
@@ -10,6 +10,14 @@ describe('parseSurahFilter', () => {
     expect(parseSurahFilter('belum')).toBe('belum');
     expect(parseSurahFilter('apa')).toBe('semua');
     expect(parseSurahFilter(undefined)).toBe('semua');
+  });
+});
+
+describe('parseSurahEdition', () => {
+  it('opens the asbabun nuzul list when asked, else every episode', () => {
+    expect(parseSurahEdition('asbab')).toBe('asbab');
+    expect(parseSurahEdition(['asbab'])).toBe('dalil');
+    expect(parseSurahEdition(undefined)).toBe('dalil');
   });
 });
 

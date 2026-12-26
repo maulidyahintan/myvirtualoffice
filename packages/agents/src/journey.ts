@@ -2,6 +2,7 @@
 // written by the journey writer, checked against the format and reviewed (sharia + share potential) with automatic
 // revisions, then waits for the owner to check its sources before it is voiced and rendered.
 import {
+  asbabScriptProblems,
   createJourneyIdeaPost,
   createLongJourneyPost,
   JOURNEY_VOICE_LABEL,
@@ -23,6 +24,7 @@ import {
   type JourneyScript,
   type JourneyVoiceGender,
 } from '@kantor/shared';
+import { asbabGuide } from './asbabGuide.ts';
 import { completeJourneyQuotes } from './journeyQuotes.ts';
 import { runAgent } from './run-agent.ts';
 import { JourneyLongScriptSchema, JourneyResearchSchema, JourneyReviewSchema, JourneyScriptSchema } from './schemas.ts';
@@ -105,13 +107,15 @@ function sourceReel(post: JourneyPost): string {
   const source = post.sourceId ? getJourneyPost(post.sourceId) : undefined;
   if (!source?.script) return '';
   const { title, beats, evidences, caption } = source.script;
-  return `Naskah Reel sumber (sudah disetujui pemilik; ceritakan temanya lebih lengkap):\n${JSON.stringify({ title, beats, evidences, caption }, null, 2)}`;
+  const about = post.asbab ? 'versi singkat dari video ini; ceritakan kisah yang sama lebih lengkap' : 'sudah disetujui pemilik; ceritakan temanya lebih lengkap';
+  return `Naskah Reel sumber (${about}):\n${JSON.stringify({ title, beats, evidences, caption }, null, 2)}`;
 }
 
 /** The writer's prompt for one round: the idea, the last script and the notes to follow. */
 function writerPrompt(post: JourneyPost, feedback: string, voice: JourneyVoiceGender, others: string): string {
   return [
     `Ide renungan:\n${JSON.stringify(post.idea, null, 2)}`,
+    asbabGuide(post),
     isLongJourney(post) ? sourceReel(post) : '',
     others,
     `Suara pembaca naskah ini: ${JOURNEY_VOICE_LABEL[voice]} (isi "voice": "${voice}"). Tulis narasi yang wajar diucapkan suara ini.`,
@@ -164,7 +168,7 @@ export async function writeJourney(id: string): Promise<JourneyPost> {
     });
 
     // a script that breaks the format goes back to the writer before spending a review on it
-    const problems = [...journeyScriptProblems(script, format), ...stockPhraseProblems(script.beats, otherBeats)];
+    const problems = [...journeyScriptProblems(script, format), ...stockPhraseProblems(script.beats, otherBeats), ...asbabScriptProblems(post.asbab, script)];
     if (problems.length && round < maxRounds) {
       feedback = `Naskah belum sesuai format (perbaiki semua):\n- ${problems.join('\n- ')}`;
       continue;
@@ -176,7 +180,7 @@ export async function writeJourney(id: string): Promise<JourneyPost> {
       schema: JourneyReviewSchema,
       maxTurns: WRITE_MAX_TURNS,
       onProgress: progress(id, 'journey-reviewer'),
-      prompt: [format === 'long' ? LONG_VIDEO_REVIEW_NOTE : '', `Ide:\n${JSON.stringify(post.idea, null, 2)}`, `Naskah:\n${JSON.stringify(script, null, 2)}`, others, problems.length ? `Masalah format yang masih ada:\n- ${problems.join('\n- ')}` : '', 'Periksa naskah ini.']
+      prompt: [format === 'long' ? LONG_VIDEO_REVIEW_NOTE : '', asbabGuide(post), `Ide:\n${JSON.stringify(post.idea, null, 2)}`, `Naskah:\n${JSON.stringify(script, null, 2)}`, others, problems.length ? `Masalah format yang masih ada:\n- ${problems.join('\n- ')}` : '', 'Periksa naskah ini.']
         .filter(Boolean)
         .join('\n\n'),
     });
@@ -214,7 +218,7 @@ export async function makeJourneyPosts(count: number): Promise<JourneyPost[]> {
 }
 
 /** Write a long video from `source`'s theme; a failure marks it failed (it keeps its place in the queue) and is thrown. */
-async function writeLongVideo(source: JourneyPost, now: number): Promise<JourneyPost> {
+export async function writeLongVideo(source: JourneyPost, now: number): Promise<JourneyPost> {
   const post = createLongJourneyPost(source, 'orchestrator', now);
   try {
     return await writeJourney(post.id);

@@ -12,6 +12,17 @@ export function parseSurahFilter(value: string | string[] | undefined): SurahFil
   return SURAH_FILTERS.find((filter) => filter === value) ?? 'semua';
 }
 
+/** What the page lists per surah: every post drawing on it, or its asbabun nuzul episodes. */
+export const SURAH_EDITIONS = ['dalil', 'asbab'] as const;
+export type SurahEdition = (typeof SURAH_EDITIONS)[number];
+
+export const SURAH_EDITION_LABEL: Record<SurahEdition, string> = { dalil: '📖 Semua episode', asbab: '📜 Asbabun nuzul' };
+
+/** The edition a page address asks for; every episode otherwise. */
+export function parseSurahEdition(value: string | string[] | undefined): SurahEdition {
+  return value === 'asbab' ? 'asbab' : 'dalil';
+}
+
 /** The surahs to show: by whether they have posts, then by a search on name (any spelling) or number. */
 export function filterSurahs<T extends { surah: QuranSurah; episodes: readonly unknown[] }>(surahs: readonly T[], filter: SurahFilter, search = ''): T[] {
   const wanted = search.trim();

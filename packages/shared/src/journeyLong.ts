@@ -55,11 +55,11 @@ export const LONG_VIDEO_QUEUE_SIZE = 2;
  */
 const LONG_VIDEO_DONE_STATUSES: readonly JourneyStatus[] = ['posted', 'rejected'];
 
-type LongPost = Pick<JourneyPost, 'status' | 'format' | 'compilation'>;
+type LongPost = Pick<JourneyPost, 'status' | 'format' | 'compilation' | 'asbab'>;
 
-/** Long videos started and not posted yet; a compilation, made by hand, takes no place. */
+/** Long videos started and not posted yet; a compilation or asbabun nuzul video, asked for by hand, takes no place. */
 export function longVideosInMaking(posts: readonly LongPost[]): number {
-  return posts.filter((p) => isLongJourney(p) && !p.compilation?.length && !LONG_VIDEO_DONE_STATUSES.includes(p.status)).length;
+  return posts.filter((p) => isLongJourney(p) && !p.compilation?.length && !p.asbab && !LONG_VIDEO_DONE_STATUSES.includes(p.status)).length;
 }
 
 /** How many long videos to start now so that LONG_VIDEO_QUEUE_SIZE are in the making. */

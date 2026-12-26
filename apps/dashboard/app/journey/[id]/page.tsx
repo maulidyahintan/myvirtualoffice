@@ -18,6 +18,8 @@ import {
   journeyUploadMarker,
   journeyDriveMarker,
   journeyScriptProblems,
+  ASBAB_KIND_LABEL,
+  QURAN_SURAHS,
   isLongJourney,
   canBecomeLongVideo,
   longVideoOf,
@@ -605,6 +607,13 @@ export default async function JourneyPostPage({ params }: { params: Promise<{ id
         <h1 style={{ margin: 0 }}>{post.script?.title ?? post.idea.feeling}</h1>
         <span className="badge">{JOURNEY_STATUS_LABEL[post.status]}</span>
       </div>
+      {post.asbab ? (
+        <div className="kecil">
+          📜 <b>Edisi {ASBAB_KIND_LABEL[post.asbab.kind ?? 'asbab']}</b> surat {QURAN_SURAHS[post.asbab.surah - 1].name}
+          {post.asbab.verses ? `, ayat ${post.asbab.verses}` : ''}
+          {post.asbab.hadith ? ` · ${post.asbab.hadith}` : ''} · <Link href="/journey/surat?edisi=asbab">Lihat daftar surat</Link>
+        </div>
+      ) : null}
       {isLong ? (
         <div className="kecil">
           🎞️ <b>{post.compilation?.length ? `Kompilasi ${post.compilation.length} reel (16:9, suara & animasi dari reel aslinya)` : 'Video YouTube panjang (16:9, 3–5 menit)'}</b>

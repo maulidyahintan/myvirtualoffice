@@ -7,6 +7,7 @@ import { wordWeight } from './sceneTimeline.ts';
 import { isUsageLimit } from './agentErrors.ts';
 import { hadithGradeProblems, quranProblems } from './dalil.ts';
 import { quoteProblems } from './journeyQuotes.ts';
+import type { JourneyAsbab } from './journeyAsbab.ts';
 import type { JourneyCompilationPart } from './journeyCompilation.ts';
 
 export const JOURNEY_HANDLE = '@tasnie.journey';
@@ -317,6 +318,8 @@ export interface JourneyPost {
   format?: JourneyFormat;
   /** For a long video: the reel post whose theme it tells in full. */
   sourceId?: string;
+  /** For the asbabun nuzul edition: the surah, and what the research found about it. */
+  asbab?: JourneyAsbab;
   /** For a compilation (a long video of several finished reels): the reels, in the order they play. */
   compilation?: JourneyCompilationPart[];
 }

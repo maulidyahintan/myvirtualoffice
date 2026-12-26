@@ -2,6 +2,8 @@
 // in data/journey/<id>/.
 import fs from 'node:fs';
 import path from 'node:path';
+import { ASBAB_THEME } from './journeyAsbab.ts';
+import { QURAN_SURAHS } from './quranSurahs.ts';
 import { paths, writeJsonAtomic } from './store.ts';
 import { journeyId, type JourneyIdea, type JourneyPost, type JourneyStatus } from './journey.ts';
 
@@ -67,6 +69,14 @@ export function createJourneyIdeaPost(idea: JourneyIdea, by: string, now = Date.
   return saveJourneyPost({ id: journeyId(idea.theme, now), status: 'idea', created: time, updated: time, idea, log: [{ time, by, message: `Ide: ${idea.feeling}` }] });
 }
 
+/** Save a new asbabun nuzul episode of a surah (its reel; the long video follows it), waiting to be researched. */
+export function createAsbabPost(surahNumber: number, by: string, now = Date.now()): JourneyPost {
+  const surah = QURAN_SURAHS[surahNumber - 1];
+  if (!surah) throw new Error(`Nomor surat tidak valid: ${surahNumber}`);
+  const idea = { theme: ASBAB_THEME, feeling: `Asbabun nuzul surat ${surah.name}`, angle: '', evidence: `QS. ${surah.name}` };
+  return saveJourneyPost({ ...createJourneyIdeaPost(idea, by, now), asbab: { surah: surah.number } });
+}
+
 /** Save a long YouTube video post that tells a reel's theme in full, waiting to be written; `by` is who asked for it. */
 export function createLongJourneyPost(source: JourneyPost, by: string, now = Date.now()): JourneyPost {
   const time = new Date(now).toISOString();
@@ -78,6 +88,7 @@ export function createLongJourneyPost(source: JourneyPost, by: string, now = Dat
     created: time,
     updated: time,
     idea: source.idea,
+    ...(source.asbab ? { asbab: source.asbab } : {}),
     log: [{ time, by, message: `Video YouTube panjang dari reel "${source.script?.title ?? source.id}"` }],
   });
 }

@@ -43,7 +43,8 @@ import { commandErrorMessage } from './commandError.ts';
 import { fillQariRecitations } from './qariRecitation.ts';
 import { uninstallScheduler, installScheduler, runDailyResearchIfDue } from './automation.ts';
 import { makeProduct, redrawProduct, runDailyProductIfDue } from './productMaker.ts';
-import { makeJourneyPosts, makeLongJourneyVideo, researchJourney, writeJourney } from './journey.ts';
+import { makeJourneyPosts, makeLongJourneyVideo, researchJourney } from './journey.ts';
+import { writePost } from './journeyAsbab.ts';
 import { postsPerDay, produceJourney, retryJourneysAfterLimit, runDailyJourneyIfDue, runLongVideoQueue } from './journeyDaily.ts';
 import { uploadJourneyToDriveLogged } from './drive/journeyDrive.ts';
 import { syncJourneyCalendarLogged } from './calendar/journeyCalendar.ts';
@@ -125,7 +126,7 @@ async function main() {
       return runMarked('journey', () => researchJourney(postsPerDay(Number(arg1) || undefined)));
     case 'journey-tulis':
     case 'journey-write':
-      return runMarked(`journey-${need(arg1)}`, () => writeJourney(arg1!));
+      return runMarked(`journey-${need(arg1)}`, () => writePost(arg1!));
     case 'journey-produksi':
     case 'journey-produce':
       return runMarked(`journey-${need(arg1)}`, () => produceJourney(arg1!));

@@ -18,6 +18,8 @@ import {
   nextLongVideoSlot,
   nextCarouselTime,
   nextReelSlot,
+  asbabIndex,
+  createAsbabPost,
   createJourneyIdeaPost,
   createLongJourneyPost,
   canBecomeLongVideo,
@@ -174,6 +176,19 @@ export async function makeLongVideoFromReel(form: FormData) {
   startForPost(video.id, 'journey-tulis');
   refresh(reel.id);
   redirect(`/journey/${video.id}`);
+}
+
+/**
+ * The owner wants a surah's asbabun nuzul: its story is researched, then the reel and the long video are written.
+ * Nothing starts while an episode of that surah is still being made, so a double click never makes two.
+ */
+export async function createAsbabEpisode(form: FormData) {
+  const surah = asbabIndex(listJourneyPosts()).find((s) => s.surah.number === Number(text(form, 'surat')));
+  if (!surah || surah.state === 'making') return;
+  const post = createAsbabPost(surah.surah.number, 'pemilik');
+  setJourneyStatus(post.id, 'writing', 'pemilik', 'Diminta dari daftar surat; mencari riwayatnya');
+  startForPost(post.id, 'journey-tulis');
+  refresh(post.id);
 }
 
 /** The owner checked the script and its sources: voice and render it. */
