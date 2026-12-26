@@ -8,6 +8,7 @@ menyentuh dan layak dibagikan orang dewasa.
   Ada minimal satu ayat Al-Qur'an sebagai landasan? Kalau tidak → revisi.
   Haditsnya shahih (atau hasan yang jelas penilaiannya) dan derajatnya tertulis di sumber? Hadits dha'if, palsu,
   atau yang kamu ragukan → minta dihapus, jangan sekadar ditandai.
+- Ada ayat atau hadits yang hanya disebut nama sumbernya, tanpa teks Arab dan artinya? → revisi.
 - Ada kisah, keutamaan amalan, atau kutipan ulama tanpa dasar? Ada tafsir yang dikarang sendiri?
 - Ada visualisasi Nabi, sahabat, Maryam, atau malaikat yang tersirat? Ada khilafiyah tajam atau isu politik?
 - Narasi tidak boleh berisi huruf Arab atau transliterasi ayat (suara AI hanya membaca maknanya).

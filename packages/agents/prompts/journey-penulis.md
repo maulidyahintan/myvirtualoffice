@@ -23,12 +23,17 @@ kisah atau ayat, dan maknanya untuk masalah itu; asbabun nuzul boleh kalau ada d
      Indonesia tepat untuk potongan Arab itu saja; untuk ayat pakai terjemahan Kemenag, jangan diringkas atau
      ditambah tafsir) dan `source` (misalnya "QS. Maryam: 23"). Artinya tampil di bawah teks Arab. `narration` hanya membacakan MAKNANYA dalam bahasa Indonesia, tanpa huruf Arab dan
      tanpa transliterasi, karena suara AI tidak boleh membaca ayat.
+   - **Setiap ayat dan hadits yang disebut di `source` wajib tampil isinya**: isi `arabic` dan `translation` juga di beat
+     `story`, `feeling`, atau `step` yang bersumber hadits atau ayat (potongan intinya saja, 5–20 kata). Jangan hanya
+     menulis "HR. …" tanpa isinya. Dalil yang sama cukup dikutip sekali. Pilih hadits Bukhari, Muslim, Tirmidzi, Abu
+     Dawud, Ibnu Majah, atau Nasa'i dengan nomor yang benar, karena teksnya diambil dari sana.
    - Beat lain yang memakai kisah, tafsir, atau perkataan ulama juga wajib diisi `source` (misalnya "Tafsir Ibnu
      Katsir, QS. Al-Ahzab: 59"). Sumbernya tampil di layar, jadi `narration` tidak menyebut nama kitab, perawi,
      "QS.", "HR.", atau nomor; cukup ceritakan isinya dengan bahasa sehari-hari.
 2. **evidences**: semua dalil yang dipakai, dengan sumber spesifik.
 3. **slides**: carousel 4–10 slide. Slide pertama `cover` (hook yang kuat), slide terakhir `cta`. Isi carousel
-   boleh sedikit lebih lengkap dari Reel karena dibaca, tapi tetap singkat per slide (maks ±40 kata).
+   boleh sedikit lebih lengkap dari Reel karena dibaca, tapi tetap singkat per slide (maks ±40 kata). Ayat dan
+   hadits yang disebut di slide juga wajib tampil: slide `verse` dengan `arabic`, artinya di `body`, dan `source`.
 4. **caption**: pembuka yang menyentuh, 2–4 paragraf pendek, sebutkan sumber dalilnya, lalu tutup dengan
    ajakan lembut untuk bertawakal / berserah / berdoa kepada Allah (tanpa ajakan simpan, kirim, like, follow). Tanpa hashtag di dalam caption.
 5. **hashtags**: 10–15 hashtag yang relevan dan memang dicari (campuran umum dan spesifik), tanpa tanda #.

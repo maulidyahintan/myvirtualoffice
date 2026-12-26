@@ -6,6 +6,7 @@ import { alignChunks, type SpeechPause } from './speechAlignment.ts';
 import { wordWeight } from './sceneTimeline.ts';
 import { isUsageLimit } from './agentErrors.ts';
 import { hadithGradeProblems, quranProblems } from './dalil.ts';
+import { quoteProblems } from './journeyQuotes.ts';
 import type { JourneyCompilationPart } from './journeyCompilation.ts';
 
 export const JOURNEY_HANDLE = '@tasnie.journey';
@@ -620,6 +621,7 @@ export function journeyScriptProblems(script: JourneyScript, format: JourneyForm
   if (!script.evidences.length) problems.push('Wajib ada minimal satu dalil dengan sumber');
   const sources = [...script.evidences.map((e) => e.source), ...beats.map((b) => b.source)];
   problems.push(...quranProblems(sources), ...hadithGradeProblems(sources));
+  problems.push(...quoteProblems({ beats, slides: format === 'reel' ? script.slides : [] }));
   // a long video has no carousel of its own (the reel of its theme has one)
   if (format === 'reel') problems.push(...slideProblems(script.slides));
   const spoken = spokenReferenceBeats(beats);

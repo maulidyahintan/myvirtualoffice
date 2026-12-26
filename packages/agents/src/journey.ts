@@ -23,6 +23,7 @@ import {
   type JourneyScript,
   type JourneyVoiceGender,
 } from '@kantor/shared';
+import { completeJourneyQuotes } from './journeyQuotes.ts';
 import { runAgent } from './run-agent.ts';
 import { JourneyLongScriptSchema, JourneyResearchSchema, JourneyReviewSchema, JourneyScriptSchema } from './schemas.ts';
 
@@ -189,6 +190,8 @@ export async function writeJourney(id: string): Promise<JourneyPost> {
   updateJourneyPost(id, (p) => {
     p.feedback = undefined;
   });
+  // the texts come from the sources; without them (offline) the script page still tells the owner what is missing
+  await completeJourneyQuotes(id).catch((error: unknown) => console.warn(`Kutipan dalil ${id} belum lengkap:`, error instanceof Error ? error.message : error));
   const approved = post.review?.decision === 'approved';
   return setJourneyStatus(id, 'needs_script_approval', 'orchestrator', approved ? 'Naskah siap diperiksa' : 'Batas revisi otomatis tercapai — periksa catatan reviewer');
 }

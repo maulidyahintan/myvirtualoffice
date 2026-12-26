@@ -21,6 +21,7 @@ import {
   setJourneyStatus,
   writeJsonAtomic,
 } from '@kantor/shared';
+import { completeJourneyQuotes } from './journeyQuotes.ts';
 import { makeLongJourneyVideos, researchJourney, writeJourney } from './journey.ts';
 import { writeJourneyCaptions } from './journeyCaptions.ts';
 import { renderJourney } from './journeyRender.ts';
@@ -96,6 +97,8 @@ export async function produceJourney(id: string): Promise<void> {
   if (!post?.captions && !(post && isLongJourney(post))) {
     await writeJourneyCaptions(id).catch((error: unknown) => console.warn(`Caption per platform untuk ${id} gagal, memakai caption umum:`, error instanceof Error ? error.message : error));
   }
+  // scripts written before the quotes were required get their verse and hadith texts before the drawing is made
+  await completeJourneyQuotes(id).catch((error: unknown) => console.warn(`Kutipan dalil ${id} belum lengkap:`, error instanceof Error ? error.message : error));
   const voiced = await voiceJourney(id);
   if (voiced.status !== 'rendering') return console.log(`Journey ${id}: ${voiced.note}`);
   await renderJourney(id);

@@ -33,7 +33,7 @@ const goodScript = () => ({
   slides: [
     { kind: 'cover', body: 'Kalau kamu lelah…' },
     { kind: 'body', body: 'Menangis bukan berarti lemah iman' },
-    { kind: 'verse', body: 'Maryam pun pernah begitu', source: 'QS. Maryam: 23' },
+    { kind: 'verse', body: 'Aduhai, andai aku', arabic: 'يَا لَيْتَنِي', source: 'QS. Maryam: 23' },
     { kind: 'cta', body: 'Mari bertawakal' },
   ],
   caption: 'Untuk kamu yang sedang lelah.',

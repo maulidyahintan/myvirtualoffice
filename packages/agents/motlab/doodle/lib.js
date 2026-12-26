@@ -166,35 +166,68 @@ const VERSE_TOP_Y = 420;
 const VERSE_ROW_PX = 88;
 
 /**
- * The verse's meaning under the Arabic, italic and smaller. Scenes were drawn around the Arabic and source alone,
- * so with the meaning the block may grow only by `allowancePx`: the Arabic and the meaning shrink (down to their
- * minimums) until they fit.
+ * The verse's meaning, italic, under the Arabic. The block may grow past the Arabic and source alone only by
+ * `allowancePx`, the room the scenes leave. `sizes` are the ones still easy to read on a phone; a quote that does not
+ * fit at any of them is shown in two pages instead, the Arabic first and then its meaning (`pageSizes`).
  */
-const TRANSLATION = { sizes: [34, 32, 30, 28, 26, 24], lineHeight: 1.3, belowArabicPx: 46, sourceGapPx: 52, allowancePx: 130 };
-const ARABIC_SIZES = [50, 46, 42, 38];
+const TRANSLATION = { sizes: [36, 34, 32, 30], pageSizes: [42, 40, 38, 36, 34, 32, 30, 28, 26, 24], lineHeight: 1.3, belowArabicPx: 46, sourceGapPx: 58, allowancePx: 130 };
+const ARABIC_SIZES = [50, 46, 42];
+const ARABIC_PAGE_SIZES = [50, 46, 42, 38, 34];
 const ARABIC_ROW_PER_PX = VERSE_ROW_PX / ARABIC_SIZES[0];
 /** From the Arabic's last baseline to the source's, without a meaning (px). */
 const SOURCE_BELOW_ARABIC_PX = VERSE_ROW_PX + 10;
+/** The tallest block that stays above the drawing (from y 420 to about 860), whatever the quote's length. */
+const QUOTE_MAX_PX = 440;
 
-/** The Arabic and the meaning wrapped at the largest sizes that keep the block within the scene's room. */
+/** The share of a beat its Arabic page stays, by how much there is to read; the meaning gets the rest. */
+const ARABIC_PAGE_SHARE = { min: 0.35, max: 0.5 };
+const PAGE_FADE_SECONDS = 0.35;
+
+/** Which page of a two-page quote shows at `t`, and how far it has faded in: the Arabic, then the meaning. */
+function quotePage(t, beat) {
+  const arabicWords = beat.arabic.split(/\s+/).length, meaningWords = beat.translation.split(/\s+/).length;
+  const turn = beat.total * clamp(arabicWords / (arabicWords + meaningWords), ARABIC_PAGE_SHARE.min, ARABIC_PAGE_SHARE.max);
+  return t < turn
+    ? { isMeaning: false, alpha: 1 - prog(t, turn - PAGE_FADE_SECONDS, turn) }
+    : { isMeaning: true, alpha: prog(t, turn, turn + PAGE_FADE_SECONDS) };
+}
+
+const arabicHeight = (lines, size) => (lines.length - 1) * size * ARABIC_ROW_PER_PX;
+const meaningHeight = (lines, size) => size + (lines.length - 1) * size * TRANSLATION.lineHeight + TRANSLATION.sourceGapPx;
+
+/** The first of `sizes` whose wrapped words are at most `room` tall, else the smallest. */
+function firstFit(sizes, wrapAt, heightOf, room) {
+  let fit;
+  for (const size of sizes) {
+    const lines = wrapAt(size);
+    fit = { lines, size };
+    if (heightOf(lines, size) <= room) break;
+  }
+  return fit;
+}
+
+/** The Arabic and the meaning together at readable sizes, else (`paged`) each on a page of its own. */
 function verseLayout(g, beat, width) {
-  const arabicWords = beat.arabic.split(/\s+/);
-  const wrapAt = (font, words) => ((g.font = font), wrap(g, words, width));
-  const plain = wrapAt(`500 ${ARABIC_SIZES[0]}px Naskh`, arabicWords);
-  if (!beat.translation) return { arabic: plain, arabicSize: ARABIC_SIZES[0], meaning: null };
-  const room = (plain.length - 1) * VERSE_ROW_PX + SOURCE_BELOW_ARABIC_PX + TRANSLATION.allowancePx;
-  const meaningWords = beat.translation.split(/\s+/);
-  let layout;
+  const wrapIn = (font, text) => { const words = text.split(/\s+/); return (size) => ((g.font = font(size)), wrap(g, words, width)); };
+  const arabicAt = wrapIn((size) => `500 ${size}px Naskh`, beat.arabic);
+  const plain = arabicAt(ARABIC_SIZES[0]);
+  if (!beat.translation) return { arabic: { lines: plain, size: ARABIC_SIZES[0] }, meaning: null, paged: false };
+  const meaningAt = wrapIn((size) => `italic 500 ${size}px Lora`, beat.translation);
+  const room = Math.min(QUOTE_MAX_PX, arabicHeight(plain, ARABIC_SIZES[0]) + SOURCE_BELOW_ARABIC_PX + TRANSLATION.allowancePx);
   for (const arabicSize of ARABIC_SIZES) {
-    const arabic = wrapAt(`500 ${arabicSize}px Naskh`, arabicWords);
+    const arabic = arabicAt(arabicSize);
     for (const size of TRANSLATION.sizes) {
-      const meaning = wrapAt(`italic 500 ${size}px Lora`, meaningWords);
-      const height = (arabic.length - 1) * arabicSize * ARABIC_ROW_PER_PX + TRANSLATION.belowArabicPx + size + (meaning.length - 1) * size * TRANSLATION.lineHeight + TRANSLATION.sourceGapPx;
-      layout = { arabic, arabicSize, meaning: { lines: meaning, size } };
-      if (height <= room) return layout;
+      const meaning = meaningAt(size);
+      if (arabicHeight(arabic, arabicSize) + TRANSLATION.belowArabicPx + meaningHeight(meaning, size) <= room) {
+        return { arabic: { lines: arabic, size: arabicSize }, meaning: { lines: meaning, size }, paged: false };
+      }
     }
   }
-  return layout;
+  return {
+    arabic: firstFit(ARABIC_PAGE_SIZES, arabicAt, (lines, size) => arabicHeight(lines, size) + SOURCE_BELOW_ARABIC_PX, room),
+    meaning: firstFit(TRANSLATION.pageSizes, meaningAt, meaningHeight, room),
+    paged: true,
+  };
 }
 
 /** Soft dark plate behind a verse with its meaning, so the words stay readable over the drawing. */
@@ -202,6 +235,8 @@ const VERSE_PLATE = { padX: 50, padTop: 70, padBottom: 34, radius: 36, color: 'r
 
 /** The verse a scene asked for this frame; painted by run() after the scene's drawing, so it stays on top. */
 let pendingVerse = null;
+/** Whether the scene wrote its beat's verse itself this frame. */
+let verseAsked = false;
 
 /**
  * Arabic verse, its meaning and its source, for verse beats: above the picture on a reel (never higher than
@@ -211,52 +246,60 @@ let pendingVerse = null;
 export function verse(g, beat, alpha, y = VERSE_TOP_Y) {
   // on a carousel slide the slide writes its own verse below the drawing
   if (!beat.arabic || slideMode || WIDE) return;
+  verseAsked = true;
   if (beat.translation) pendingVerse = { beat, alpha, y };
   else paintVerse(g, beat, alpha, y);
 }
 
-function paintVerse(g, beat, alpha, y) {
+function paintVerse(g, beat, alpha, y, t = 0) {
   g.save();
-  g.globalAlpha = alpha; g.textAlign = 'center'; g.direction = 'rtl'; g.fillStyle = C.cream;
+  g.globalAlpha = alpha; g.textAlign = 'center'; g.fillStyle = C.cream;
   const width = SW - 180;
-  const layout = verseLayout(g, beat, width);
-  const arabicRow = layout.arabicSize * ARABIC_ROW_PER_PX;
+  const { arabic, meaning, paged } = verseLayout(g, beat, width);
   const top = Math.max(y, VERSE_TOP_Y);
-  const lastArabicY = top + (layout.arabic.length - 1) * arabicRow;
-  let sourceY = lastArabicY + SOURCE_BELOW_ARABIC_PX;
-  const meaning = layout.meaning;
-  const meaningRow = meaning ? meaning.size * TRANSLATION.lineHeight : 0;
-  const meaningTop = meaning ? lastArabicY + TRANSLATION.belowArabicPx + meaning.size : 0;
-  if (meaning) sourceY = meaningTop + (meaning.lines.length - 1) * meaningRow + TRANSLATION.sourceGapPx;
+  const page = paged ? quotePage(t, beat) : undefined;
+  const lastArabicY = top + arabicHeight(arabic.lines, arabic.size);
+  // on a page of its own the meaning starts where the Arabic did
+  const meaningTop = meaning ? (paged ? top - VERSE_PLATE.padTop / 2 : lastArabicY + TRANSLATION.belowArabicPx) + meaning.size : 0;
+  const meaningSourceY = meaning ? meaningTop - meaning.size + meaningHeight(meaning.lines, meaning.size) : 0;
+  const arabicSourceY = lastArabicY + SOURCE_BELOW_ARABIC_PX;
   if (meaning) {
+    // the plate keeps one size over both pages
+    const bottom = paged ? Math.max(arabicSourceY, meaningSourceY) : meaningSourceY;
     g.save();
     g.fillStyle = VERSE_PLATE.color; g.shadowColor = VERSE_PLATE.color; g.shadowBlur = VERSE_PLATE.blurPx;
     const plateTop = top - VERSE_PLATE.padTop;
     g.beginPath();
-    g.roundRect((SW - width) / 2 - VERSE_PLATE.padX, plateTop, width + VERSE_PLATE.padX * 2, sourceY + VERSE_PLATE.padBottom - plateTop, VERSE_PLATE.radius);
+    g.roundRect((SW - width) / 2 - VERSE_PLATE.padX, plateTop, width + VERSE_PLATE.padX * 2, bottom + VERSE_PLATE.padBottom - plateTop, VERSE_PLATE.radius);
     g.fill();
     g.restore();
   }
   g.shadowColor = 'rgba(16,18,38,0.6)'; g.shadowBlur = 14;
-  g.font = `500 ${layout.arabicSize}px Naskh`;
-  layout.arabic.forEach((ln, row) => g.fillText(ln.join(' '), LAYOUT.textColumnX, top + row * arabicRow));
-  g.direction = 'ltr';
-  if (meaning) {
-    g.font = `italic 500 ${meaning.size}px Lora`; g.globalAlpha = alpha * 0.92;
-    meaning.lines.forEach((ln, i) => g.fillText(ln.join(' '), LAYOUT.textColumnX, meaningTop + i * meaningRow));
-    g.globalAlpha = alpha;
+  if (!page?.isMeaning) {
+    g.globalAlpha = alpha * (page?.alpha ?? 1); g.direction = 'rtl'; g.font = `500 ${arabic.size}px Naskh`;
+    arabic.lines.forEach((ln, row) => g.fillText(ln.join(' '), LAYOUT.textColumnX, top + row * arabic.size * ARABIC_ROW_PER_PX));
   }
-  g.font = '700 32px Jakarta'; g.fillStyle = C.gold;
-  if (beat.source) g.fillText(beat.source, LAYOUT.textColumnX, sourceY);
+  g.direction = 'ltr';
+  if (meaning && (!page || page.isMeaning)) {
+    g.globalAlpha = alpha * (page?.alpha ?? 1) * 0.95; g.font = `italic 500 ${meaning.size}px Lora`;
+    meaning.lines.forEach((ln, i) => g.fillText(ln.join(' '), LAYOUT.textColumnX, meaningTop + i * meaning.size * TRANSLATION.lineHeight));
+  }
+  g.globalAlpha = alpha * (page?.alpha ?? 1); g.font = '700 32px Jakarta'; g.fillStyle = C.gold;
+  if (beat.source) g.fillText(beat.source, LAYOUT.textColumnX, meaning && (!page || page.isMeaning) ? meaningSourceY : arabicSourceY, width);
   g.restore();
 }
 
-/** Paint the verse the scene asked for, over its drawing, faded with the beat. */
-function flushVerse(g, fade) {
+/**
+ * Paint the verse the scene asked for, over its drawing, faded with the beat. A scene that quotes a verse or hadith but
+ * forgot to ask gets it too: no quote is ever left out.
+ */
+function flushVerse(g, fade, t, sceneBeat) {
+  if (!verseAsked) verse(g, sceneBeat, 1);
+  verseAsked = false;
   if (!pendingVerse) return;
   const { beat, alpha, y } = pendingVerse;
   pendingVerse = null;
-  paintVerse(g, beat, alpha * fade, y);
+  paintVerse(g, beat, alpha * fade, y, t);
 }
 
 /** The source of a beat without Arabic (a story or a scholar's words), at the top where verse sources sit. */
@@ -375,10 +418,14 @@ const PANEL = { x: 60, y: 184, scale: 0.82, sceneTop: 440 };
 /** Where the drawn ground of a scene (reel y ±1210) lands, so the hills across the screen meet it. */
 const HORIZON_Y = PANEL.y + (1210 - PANEL.sceneTop) * PANEL.scale;
 /** The card of words on the right: label, key line or verse, source. */
-const CARD = { x: 990, y: 110, width: 860, height: 640, minHeight: 380, pad: 60, radius: 36, riseSeconds: 0.5, risePx: 22 };
+const CARD = { x: 990, y: 110, width: 860, height: 640, minHeight: 380, pad: 60, minPad: 40, radius: 36, riseSeconds: 0.5, risePx: 22 };
 const CARD_TEXT_WIDTH = CARD.width - CARD.pad * 2;
 /** A verse's meaning may take more of the card than a key line: it is the verse itself, in Indonesian. */
-const CARD_TRANSLATION_MAX_PX = 230;
+const CARD_TRANSLATION_MAX_PX = 210;
+/** Below this size the meaning gets a page of its own. */
+const CARD_TRANSLATION_MIN_SIZE = 28;
+/** Room for the Arabic or the meaning alone on the card. */
+const CARD_PAGE_MAX_PX = 380;
 const CARD_CENTER_X = CARD.x + CARD.width / 2;
 /** How far below its label the gold stroke runs (px). */
 const RULE_OFFSET_PX = 8;
@@ -418,19 +465,28 @@ function fitLines(g, text, family, weight, size, minSize, maxHeight, lineHeight)
   }
 }
 
+/** How tall a card's blocks stand, with the gaps between them (px). */
+const blocksHeight = (blocks) => blocks.reduce((sum, b) => sum + b.lines.length * b.size * (b.lineHeight ?? 1.25) + b.gap, 0);
+
 /** The blocks of words in a beat's card, top to bottom: label, then the verse (Arabic, source, gist) or the key line and source. */
-function cardBlocks(g, beat, index) {
+function cardBlocks(g, beat, index, t) {
   const blocks = [];
   const label = cardLabel(beat, index);
   if (label) blocks.push({ lines: [label], size: 22, family: 'Jakarta', weight: 700, color: C.gold, gap: 44, spacing: 4, rule: true });
   if (beat.arabic) {
-    const arabic = fitLines(g, beat.arabic, 'Naskh', 500, 56, 38, 300, 1.7);
-    blocks.push({ ...arabic, family: 'Naskh', weight: 500, color: C.cream, gap: 18, rtl: true, lineHeight: 1.7 });
-    if (beat.source) blocks.push({ lines: [beat.source], size: 28, family: 'Jakarta', weight: 700, color: C.gold, gap: 26, squeeze: true });
-    // the verse's meaning when the script has it, else the key line
-    if (beat.translation) blocks.push({ ...fitLines(g, beat.translation, 'Lora', 'italic 500', 34, 24, CARD_TRANSLATION_MAX_PX, 1.3), family: 'Lora', weight: 'italic 500', color: C.cream, gap: 0, lineHeight: 1.3 });
-    else if (beat.onScreen) blocks.push({ ...fitLines(g, beat.onScreen, 'Lora', 500, 38, 28, 140, 1.3), family: 'Lora', weight: 500, color: C.cream, gap: 0, lineHeight: 1.3 });
-    return blocks;
+    const source = beat.source ? [{ lines: [beat.source], size: 28, family: 'Jakarta', weight: 700, color: C.gold, gap: 26, squeeze: true }] : [];
+    const arabicBlock = (maxPx) => ({ ...fitLines(g, beat.arabic, 'Naskh', 500, 56, 38, maxPx, 1.7), family: 'Naskh', weight: 500, color: C.cream, gap: 18, rtl: true, lineHeight: 1.7 });
+    const meaningBlock = (size, minSize, maxPx) => ({ ...fitLines(g, beat.translation, 'Lora', 'italic 500', size, minSize, maxPx, 1.3), family: 'Lora', weight: 'italic 500', color: C.cream, gap: 22, lineHeight: 1.3 });
+    if (!beat.translation) {
+      const gist = beat.onScreen ? [{ ...fitLines(g, beat.onScreen, 'Lora', 500, 38, 28, 140, 1.3), family: 'Lora', weight: 500, color: C.cream, gap: 0, lineHeight: 1.3 }] : [];
+      return [...blocks, arabicBlock(300), ...source, ...gist];
+    }
+    const arabic = arabicBlock(300), meaning = meaningBlock(36, CARD_TRANSLATION_MIN_SIZE, CARD_TRANSLATION_MAX_PX);
+    const together = [...blocks, arabic, ...source, { ...meaning, gap: 0 }];
+    if (blocksHeight(together) <= CARD.height - CARD.minPad * 2) return together;
+    // too long to read together: the Arabic first, then its meaning
+    const page = quotePage(t, beat);
+    return [...blocks, ...[page.isMeaning ? meaningBlock(42, 24, CARD_PAGE_MAX_PX) : arabicBlock(CARD_PAGE_MAX_PX), ...source].map((block) => ({ ...block, alpha: page.alpha }))];
   }
   const isHook = beat.kind === 'hook';
   const headline = fitLines(g, beat.onScreen, 'Cormorant', 600, isHook ? HEADLINE.hookSize : HEADLINE.size, HEADLINE.minSize, isHook ? 470 : 400, HEADLINE.lineHeight);
@@ -443,13 +499,14 @@ function cardBlocks(g, beat, index) {
 function infoCard(g, t, beat, index, alpha) {
   if (alpha <= 0) return;
   const enter = index === 0 ? 1 : outCubic(prog(t, 0, CARD.riseSeconds));
-  const blocks = cardBlocks(g, beat, index);
-  const height = blocks.reduce((sum, b) => sum + b.lines.length * b.size * (b.lineHeight ?? 1.25) + b.gap, 0);
+  const blocks = cardBlocks(g, beat, index, t);
+  const height = blocksHeight(blocks);
   g.save();
   g.globalAlpha = alpha * enter;
   g.translate(0, (1 - enter) * CARD.risePx);
   // the card hugs its words (never smaller than minHeight), centred in the space beside the picture
-  const cardHeight = clamp(height + CARD.pad * 2, CARD.minHeight, CARD.height);
+  const isPaged = blocks.some((b) => b.alpha !== undefined);
+  const cardHeight = isPaged ? CARD.height : clamp(height + CARD.pad * 2, CARD.minHeight, CARD.height);
   const cardTop = CARD.y + (CARD.height - cardHeight) / 2;
   g.fillStyle = 'rgba(16,18,38,0.30)';
   g.beginPath(); g.roundRect(CARD.x, cardTop, CARD.width, cardHeight, CARD.radius); g.fill();
@@ -458,6 +515,7 @@ function infoCard(g, t, beat, index, alpha) {
   g.textAlign = 'center'; g.textBaseline = 'top';
   g.shadowColor = 'rgba(16,18,38,0.55)'; g.shadowBlur = 14;
   for (const b of blocks) {
+    g.globalAlpha = alpha * enter * (b.alpha ?? 1);
     g.font = `${b.weight} ${b.size}px ${b.family}`; g.fillStyle = b.color; g.direction = b.rtl ? 'rtl' : 'ltr';
     g.letterSpacing = `${b.spacing ?? 0}px`;
     const step = b.size * (b.lineHeight ?? 1.25);
@@ -544,7 +602,7 @@ export function run(index, draw) {
     const endCard = isLast && beat.kind === 'cta' ? endCardShown(t, beat) : 0;
     const fadeOut = isLast ? 1 - endCard : 1 - prog(t, beat.total - 0.3, beat.total);
     g.save(); g.globalAlpha = fadeIn * fadeOut; if (WIDE) toPanel(g); draw(g, isHook ? t + HOOK_HEAD_START_SECONDS : t, beat); g.restore();
-    flushVerse(g, fadeIn * fadeOut);
+    flushVerse(g, fadeIn * fadeOut, t, beat);
     if (WIDE) infoCard(g, t, beat, index, isHook ? fadeOut : fadeIn * fadeOut);
     else if (isHook) hookTitle(g, t, beat);
     else sourceLabel(g, beat, fadeIn * fadeOut);
@@ -621,7 +679,7 @@ export function runSlide(slide, draw) {
     g.save(); g.textAlign = 'center'; g.textBaseline = 'top'; g.shadowColor = 'rgba(16,18,38,0.6)'; g.shadowBlur = 14;
     for (const b of blocks) {
       g.font = `${b.weight} ${b.size}px ${b.family}`; g.fillStyle = b.color; g.direction = b.rtl ? 'rtl' : 'ltr';
-      for (const ln of b.lines) { g.fillText(ln, SLIDE_W / 2, y); y += b.size * 1.35; }
+      for (const ln of b.lines) { g.fillText(ln, SLIDE_W / 2, y, SLIDE_TEXT.width); y += b.size * 1.35; }
       y += b.gap;
     }
     g.restore();

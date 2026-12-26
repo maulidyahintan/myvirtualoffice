@@ -104,6 +104,11 @@ describe('slideBeats', () => {
     expect(slideBeats([{ kind: 'cover' }, { kind: 'verse' }, { kind: 'cta' }], [{ kind: 'hook' }, { kind: 'step' }, { kind: 'cta' }])).toEqual([0, 1, 2]);
   });
 
+  it('draws the beat that quotes the same passage', () => {
+    const told = [{ kind: 'hook' as const }, { kind: 'story' as const, source: 'HR. Muslim no. 2734' }, { kind: 'verse' as const, source: 'QS. Al-Baqarah: 61' }];
+    expect(slideBeats([{ kind: 'verse', source: 'QS. Al-Baqarah: 61' }, { kind: 'verse', source: 'HR. Muslim no. 2734' }], told)).toEqual([2, 1]);
+  });
+
   it('names slide pages so they sort in order', () => {
     expect(animationSlidePage(0)).toBe('scenes/slide-01.html');
   });

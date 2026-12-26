@@ -2,6 +2,7 @@
 // pictures). These are the pure parts: the scene lengths (the same timeline the voices are laid on), the Motlab
 // project file, a key telling whether the written scenes still fit the script and voice, and the checks on the
 // scene code an agent writes. Pure, no Node APIs.
+import { citations, isSameCitation } from './journeyQuotes.ts';
 import { reelTimeline, type JourneyBeat, type JourneyPost, type JourneySlide } from './journey.ts';
 
 /** The Motlab project of a post, inside the post's folder. */
@@ -81,15 +82,19 @@ export const animationSlidePage = (index: number) => `scenes/slide-${String(inde
 
 /**
  * The beat whose drawing each carousel slide shows: the cover the hook, the call to action the last beat, verse
- * slides the verse beats in order, and the other slides the beat at the same place in the story.
+ * slides the beat quoting the same passage, else the verse beats in order, and the other slides the beat at the same
+ * place in the story.
  */
-export function slideBeats(slides: readonly Pick<JourneySlide, 'kind'>[], beats: readonly Pick<JourneyBeat, 'kind'>[]): number[] {
+export function slideBeats(slides: readonly Pick<JourneySlide, 'kind' | 'source'>[], beats: readonly Pick<JourneyBeat, 'kind' | 'source'>[]): number[] {
   const last = Math.max(0, beats.length - 1);
   const verses = beats.flatMap((beat, i) => (beat.kind === 'verse' ? [i] : []));
   let verseSlide = 0;
   return slides.map((slide, i) => {
     if (slide.kind === 'cover') return 0;
     if (slide.kind === 'cta') return last;
+    const quoted = slide.kind === 'verse' ? citations(slide.source) : [];
+    const sameQuote = beats.findIndex((beat) => citations(beat.source).some((a) => quoted.some((b) => isSameCitation(a, b))));
+    if (sameQuote >= 0) return sameQuote;
     if (slide.kind === 'verse' && verses.length) return verses[Math.min(verseSlide++, verses.length - 1)];
     return slides.length > 1 ? Math.round((i * last) / (slides.length - 1)) : 0;
   });

@@ -29,6 +29,8 @@ data/produk-harian.json
 
 # tasnie.journey voices, reels and slides; the post JSON is kept
 data/journey/*/
+# hadith collections downloaded once for the journey quotes
+data/cache/
 data/suara-ai-journey.json
 data/suara-ai-*.json
 data/journey-harian.json

@@ -14,8 +14,8 @@ menggambar **objek metafora** tiap beat.
 - Satu metafora yang jelas per beat, dan ia **bergerak mengikuti ucapan**. Pakai `wordTime(beat, p, w)` atau
   `beat.phrases[p].start` supaya sesuatu muncul, jatuh, atau menyala tepat saat kata itu diucapkan. Waktu-waktu
   ini diberikan di data beat.
-- Tidak ada teks Arab buatanmu. Untuk beat `verse`, panggil `verse(g, beat, alpha, y)`: fungsi ini menulis ayat
-  Arab dan sumbernya dari data. Teks Latin hanya untuk satu kata kunci pendek (misalnya "Hasbiyallah" dengan
+- Tidak ada teks Arab buatanmu. Untuk setiap beat dengan `adaAyat: true` (beat `verse`, dan beat lain yang
+  mengutip ayat atau hadits), panggil `verse(g, beat, alpha, y)`: fungsi ini menulis teks Arab, arti, dan sumbernya dari data. Teks Latin hanya untuk satu kata kunci pendek (misalnya "Hasbiyallah" dengan
   sumbernya), dan hanya bila memang ada di naskah. Di beat `cta` jangan menulis teks ajakan: daftar media sosial
   tasnie.journey muncul sendiri sebagai kartu penutup besar di tengah layar pada 3 detik terakhir (gambarmu
   memudar saat itu, dibuat oleh `lib.js`).
@@ -23,7 +23,7 @@ menggambar **objek metafora** tiap beat.
 
 ## Tata letak kanvas 1080×1920
 - y 0–200: kosong (area antarmuka aplikasi).
-- Beat `verse`: ayat dan sumber di y ±220–520. Gambar di bawahnya (y 560–1260).
+- Beat dengan `adaAyat: true` (apa pun jenisnya): kutipan di y ±350–860. Gambar di bawahnya (y 900–1260).
 - Beat `hook` (beat pertama): y 220–520 berisi **judul hook besar** yang digambar sendiri oleh `lib.js` sejak
   frame pertama, jadi gambarnya di y 560–1260. Gambar ini sudah setengah jadi di frame pertama (adegannya
   dimulai ±0,8 detik lebih awal), jadi buat bentuk utamanya muncul dalam 1 detik pertama, bukan di akhir.
@@ -40,7 +40,7 @@ menggambar **objek metafora** tiap beat.
 - `line(g, pts, k, { color, width, seed, fill, alpha })` menggambar k (0..1) bagian pertama garis bergaya tangan.
   Animasikan k untuk efek "menggambar sendiri". Beri `seed` berbeda untuk tiap garis.
 - `glow(g, x, y, r, color, alpha)`: cahaya lembut. `wob(x, y, seed)`: titik yang ikut bergetar.
-- `verse(g, beat, alpha, y)`: ayat Arab, artinya, dan sumbernya, mulai paling atas di y 420 (ayat 2–3 baris + arti 2–4 baris + sumber selesai di y ±860), jadi gambar di beat `verse` mulai dari y 900. Blok ayat ditulis di atas gambarmu dengan latar gelap lembut, jadi jangan taruh bagian penting gambar di atas y 900. Sumber beat lain yang tanpa ayat Arab (kisah, tafsir) ditulis sendiri oleh `lib.js` di y ±250, jadi di beat seperti itu gambar mulai dari y 300. `wordTime(beat, p, w)`: detik saat kata ke-w dari baris
+- `verse(g, beat, alpha, y)`: ayat Arab, artinya, dan sumbernya, mulai paling atas di y 420 (ayat 2–3 baris + arti 2–4 baris + sumber selesai di y ±860), jadi gambar di beat seperti itu mulai dari y 900. Kutipan yang panjang tampil bergantian: teks Arab dulu, lalu artinya. Blok ayat ditulis di atas gambarmu dengan latar gelap lembut, jadi jangan taruh bagian penting gambar di atas y 900. Sumber beat lain yang tanpa ayat Arab (kisah, tafsir) ditulis sendiri oleh `lib.js` di y ±250, jadi di beat seperti itu gambar mulai dari y 300. `wordTime(beat, p, w)`: detik saat kata ke-w dari baris
   subtitle ke-p diucapkan.
 - Kamu juga boleh memakai API canvas biasa (`g.fillRect`, `g.beginPath`, `g.ellipse`, `g.fill`,
   `g.setLineDash`, dan lainnya). Bungkus perubahan state dengan `g.save()` / `g.restore()`.

@@ -22,6 +22,8 @@ import {
   compilationPartAt,
   journeyScenesFile,
   JOURNEY_HANDLE,
+  JOURNEY_SLIDES,
+  splitCrowdedSlides,
   getJourneyPost,
   journeyFilesDir,
   motlabProject,
@@ -211,7 +213,8 @@ export const SLIDE_OUTPUT = { width: 1440, height: 1800 };
  * as the reel. Writes `fileName(position)` JPEGs into `outputDir` and returns their names.
  */
 export async function renderDoodleSlides(post: JourneyPost, projectDir: string, outputDir: string, fileName: (position: number) => string): Promise<string[]> {
-  const slides = post.script!.slides;
+  // a long quote takes two slides: the Arabic, then its meaning
+  const slides = splitCrowdedSlides(post.script!.slides, JOURNEY_SLIDES.max);
   const beatOf = slideBeats(slides, post.script!.beats);
   const data = slides.map((slide, i) => ({ ...slide, beat: beatOf[i], position: i + 1, total: slides.length, handle: JOURNEY_HANDLE }));
   fs.writeFileSync(path.join(projectDir, 'slides.js'), `export const SLIDES = ${JSON.stringify(data, null, 2)};\n`);
