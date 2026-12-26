@@ -1,0 +1,373 @@
+{
+  "id": "menara-balok-mamas-akhirnya-berdiri-bila-c846",
+  "created": "2026-12-26T01:54:59.795Z",
+  "modified": "2026-12-26T10:52:26.677Z",
+  "status": "needs_script_approval",
+  "idea": {
+    "title": "Menara Balok Mamas Akhirnya Berdiri! Bilang Apa Kalau Senang?",
+    "series": "doa-harian",
+    "age": "1-3",
+    "moralMessage": "Saat senang atau berhasil, kita bersyukur dan mengucap \"Alhamdulillah\", karena semua yang baik datang dari Allah.",
+    "format": "short",
+    "reason": "Doa tanpa situasi kalah (Doa Memakai Baju 21%), sedangkan doa yang berangkat dari kejadian nyata menang (hujan deras 728%). Episode 'Qaddarallah' tentang menara yang roboh sudah ada, jadi ini pasangannya dengan emosi senang dan alur yang sama (balok + Mochi). Mamas mengulang \"Alhamdulillah\" 2 kali dan artinya cukup 1 kalimat, karena data menunjukkan adegan arti panjang ditinggalkan 80–97% penonton.",
+    "references": [
+      "HR. Muslim no. 2999, dari Shuhaib: orang mukmin kalau mendapat kesenangan ia bersyukur, dan itu baik baginya",
+      "QS. Ibrahim: 7",
+      "QS. Al-Fatihah: 2"
+    ],
+    "hook": "Yeay, menaranya jadi! Kalau senang, kita bilang apa?"
+  },
+  "revisionCount": 2,
+  "log": [
+    {
+      "time": "2026-12-26T01:54:59.795Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    },
+    {
+      "time": "2026-12-26T09:56:26.268Z",
+      "by": "dashboard",
+      "message": "Penulis mulai bekerja"
+    },
+    {
+      "time": "2026-12-26T09:56:32.354Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-26T09:57:00.195Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-26T09:57:01.179Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-26T09:57:29.386Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-26T09:57:30.461Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    },
+    {
+      "time": "2026-12-26T10:28:10.563Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui (dalil sudah dicek pemilik)"
+    },
+    {
+      "time": "2026-12-26T10:28:11.393Z",
+      "by": "sutradara",
+      "message": "Menyusun adegan & metadata"
+    },
+    {
+      "time": "2026-12-26T10:28:19.451Z",
+      "by": "channel-manager",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-26T10:28:26.417Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-26T10:28:27.113Z",
+      "by": "sutradara",
+      "message": "Adegan 2 butuh aksi baru \"peeking-with-block-on-head\" (Mochi mengintip dari balik menara balok warna-warni dengan satu balok kecil bertengger di atas kepalanya, kepalanya dimiringkan pelan sambil ekornya bergoyang, baloknya tetap seimbang.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-26T10:28:27.115Z",
+      "by": "sutradara",
+      "message": "Adegan 4 butuh aksi baru \"shaking-block-off-head\" (Mochi yang punya balok kecil di atas kepalanya menggoyang-goyangkan kepala dengan lucu sampai baloknya jatuh pelan ke karpet, lalu Mochi menatap balok itu dan duduk manis.); bisa dibuatkan di halaman Aksi Baru"
+    },
+    {
+      "time": "2026-12-26T10:28:27.120Z",
+      "by": "orchestrator",
+      "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-26T10:51:13.916Z",
+      "by": "pemilik",
+      "message": "Dalil diganti: hanya hadits sahih (yang lama hasan)"
+    },
+    {
+      "time": "2026-12-26T10:51:21.537Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-26T10:51:52.068Z",
+      "by": "penulis",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-26T10:51:53.032Z",
+      "by": "reviewer",
+      "message": "Memeriksa naskah"
+    },
+    {
+      "time": "2026-12-26T10:52:25.854Z",
+      "by": "reviewer",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-26T10:52:26.677Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa pemilik channel"
+    }
+  ],
+  "statusNote": "Naskah siap diperiksa pemilik channel",
+  "script": {
+    "title": "Menara Balok Mamas Akhirnya Berdiri! Bilang Apa Kalau Senang?",
+    "summary": "Menara balok Mamas akhirnya berdiri tinggi. Mochi ikut mengintip dengan satu balok di kepalanya. Ibu menjelaskan bahwa Rasulullah ﷺ bersabda: orang mukmin bersyukur saat mendapat kesenangan (HR. Muslim no. 2999). Mamas lalu mengucap \"Alhamdulillahi rabbil 'alamin\" (QS. Al-Fatihah: 2) dua kali. Pesannya: saat senang, kita bersyukur dan mengucap Alhamdulillah, dan Allah menambah nikmat bagi orang yang bersyukur (QS. Ibrahim: 7).",
+    "scenes": [
+      {
+        "type": "story",
+        "speaker": "mamas",
+        "narration": "Yeay, menaranya jadi! Kalau senang, kita bilang apa?",
+        "visualDirection": "Ruang tamu siang hari, Mamas melompat gembira di samping menara balok warna-warni yang tinggi dan berdiri tegak."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Wah, Mochi ikut senang. Ada balok di kepalanya! Kata Rasulullah, orang mukmin bersyukur saat senang. Yuk, ikut Mamas!",
+        "visualDirection": "Ruang tamu, Mochi mengintip dari balik menara dengan satu balok kecil bertengger di kepalanya, Ibu duduk di sebelah Mamas sambil tersenyum."
+      },
+      {
+        "type": "prayer",
+        "speaker": "mamas",
+        "narration": "Alhamdulillahi rabbil 'alamin. Alhamdulillahi rabbil 'alamin.",
+        "visualDirection": "Ruang tamu yang tenang, Mamas menengadahkan tangan di depan menara baloknya, tulisan Arab muncul pelan di layar."
+      },
+      {
+        "type": "story",
+        "speaker": "mother",
+        "narration": "Artinya, segala puji bagi Allah, Tuhan semesta alam. Kalau bersyukur, Allah tambah nikmatnya. Jadi, kalau senang, kita bilang... Alhamdulillah!",
+        "visualDirection": "Ruang tamu, Ibu memeluk Mamas di samping menara balok, Mochi menggoyangkan kepala sampai baloknya jatuh pelan ke karpet."
+      }
+    ],
+    "evidences": [
+      {
+        "type": "hadits",
+        "arabicText": "عَجَبًا لِأَمْرِ الْمُؤْمِنِ، إِنَّ أَمْرَهُ كُلَّهُ خَيْرٌ، وَلَيْسَ ذَاكَ لِأَحَدٍ إِلَّا لِلْمُؤْمِنِ، إِنْ أَصَابَتْهُ سَرَّاءُ شَكَرَ فَكَانَ خَيْرًا لَهُ، وَإِنْ أَصَابَتْهُ ضَرَّاءُ صَبَرَ فَكَانَ خَيْرًا لَهُ",
+        "latin": "",
+        "translation": "Sungguh menakjubkan urusan orang mukmin, semua urusannya baik baginya, dan itu tidak dimiliki siapa pun kecuali orang mukmin. Jika mendapat kesenangan, ia bersyukur, maka itu baik baginya. Jika ditimpa kesusahan, ia bersabar, maka itu baik baginya.",
+        "source": "HR. Muslim no. 2999, dari Shuhaib radhiyallahu 'anhu"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
+        "latin": "Alhamdulillahi rabbil 'alamin",
+        "translation": "Segala puji bagi Allah, Tuhan seluruh alam.",
+        "source": "QS. Al-Fatihah: 2"
+      },
+      {
+        "type": "ayat",
+        "arabicText": "وَإِذْ تَأَذَّنَ رَبُّكُمْ لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ ۖ وَلَئِن كَفَرْتُمْ إِنَّ عَذَابِي لَشَدِيدٌ",
+        "latin": "Wa idz ta'adzdzana rabbukum la'in syakartum la'azidannakum, wa la'in kafartum inna 'adzabi lasyadid",
+        "translation": "Dan (ingatlah) ketika Tuhanmu memaklumkan: Sesungguhnya jika kamu bersyukur, pasti Aku akan menambah (nikmat) kepadamu, tetapi jika kamu mengingkari (nikmat-Ku), maka sesungguhnya azab-Ku sangat berat.",
+        "source": "QS. Ibrahim: 7"
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "score": 8.5,
+    "notes": [
+      "Scene 2 (visual): ganti 'Ibu ... sambil tersenyum' karena semua tokoh digambar tanpa wajah. Pakai gerakan, misalnya 'Ibu bertepuk tangan pelan'.",
+      "Scene 4: ganti 'Allah tambah nikmatnya' menjadi 'Allah tambah nikmat untuk kita' supaya jelas nikmat siapa.",
+      "Scene 4 vs dalil: samakan terjemahan. Narasi memakai 'Tuhan semesta alam', dalil memakai 'Tuhan seluruh alam'. Pilih salah satu.",
+      "QS. Ibrahim: 7 di layar: untuk anak 1-3 tahun, tampilkan potongan 'la'in syakartum la'azidannakum' saja. Bagian tentang azab tidak perlu muncul.",
+      "Scene 2 (opsional): sebut 'Rasulullah ﷺ' di narasi atau teks layar, sesuai adab dan kebiasaan channel.",
+      "Hook scene 1 sudah baik: 7 kata, tanpa salam, langsung kejadian dan pertanyaan. Pertanyaannya terjawab di scene 3-4.",
+      "Total 51 kata, satu konsep. Ayat dibacakan Mamas di scene sendiri tanpa arti. Lafaz hadits tidak dibacakan. Ada ajakan ke penonton dan momen lucu Mochi."
+    ],
+    "humanCheck": [
+      "HR. Muslim no. 2999, dari Shuhaib: cocokkan teks Arab 'عَجَبًا لِأَمْرِ الْمُؤْمِنِ... إِنْ أَصَابَتْهُ سَرَّاءُ شَكَرَ فَكَانَ خَيْرًا لَهُ...' dan terjemahannya dengan kitab. Cek juga bahwa nomornya mengikuti penomoran Fuad Abdul Baqi. Ringkasan di scene 2 ('orang mukmin bersyukur saat senang') harus tetap setia pada maknanya.",
+      "QS. Al-Fatihah: 2: cocokkan teks Arab 'الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ', latin 'Alhamdulillahi rabbil 'alamin', dan arti 'Segala puji bagi Allah, Tuhan seluruh alam'.",
+      "QS. Ibrahim: 7: cocokkan teks Arab, latin, dan terjemahannya. Putuskan juga apakah bagian azab ditampilkan di layar atau tidak.",
+      "Pemakaian ayat sebagai ucapan syukur: sebaiknya tanyakan ke ustadz sebelum terbit. Mengucapkan 'Alhamdulillahi rabbil 'alamin' saat senang itu umum dan tidak diperselisihkan, dan naskah tidak menyebutnya sebagai dzikir khusus untuk saat senang."
+    ],
+    "doubtfulEvidence": []
+  },
+  "scenes": [
+    {
+      "type": "story",
+      "speaker": "mamas",
+      "narration": "Yeay, menaranya jadi! Ibu, Rasulullah baca apa kalau senang?",
+      "background": "living-room",
+      "characters": [
+        "mamas",
+        "mother"
+      ],
+      "expression": "happy",
+      "screenText": "Menaranya jadi!",
+      "props": [
+        "building-blocks"
+      ],
+      "voiceTone": "gembira dan bersemangat",
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "thumbs-up-proud"
+        }
+      ],
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Ibu, Rasulullah"
+        },
+        {
+          "character": "mother",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Wah, Mochi ikut senang. Ada balok di kepalanya! Kalau melihat yang disukai, Rasulullah memuji Allah. Yuk, ikut Mamas baca!",
+      "background": "living-room",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Memuji Allah",
+      "props": [
+        "building-blocks"
+      ],
+      "actions": [
+        {
+          "character": "mochi",
+          "action": "approaching"
+        },
+        {
+          "character": "mother",
+          "action": "holding-shoulders",
+          "at": "Kalau melihat"
+        }
+      ],
+      "requestedAction": {
+        "name": "peeking-with-block-on-head",
+        "character": "mochi",
+        "description": "Mochi mengintip dari balik menara balok warna-warni dengan satu balok kecil bertengger di atas kepalanya, kepalanya dimiringkan pelan sambil ekornya bergoyang, baloknya tetap seimbang."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "surprised",
+          "at": "Ada balok"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Kalau melihat"
+        },
+        {
+          "character": "mochi",
+          "expression": "calm"
+        }
+      ]
+    },
+    {
+      "type": "prayer",
+      "speaker": "mamas",
+      "narration": "Alhamdulillahilladzi bi ni'matihi tatimmush shalihat. Alhamdulillahilladzi bi ni'matihi tatimmush shalihat.",
+      "background": "living-room",
+      "characters": [
+        "mamas"
+      ],
+      "expression": "calm",
+      "prayer": {
+        "arabic": "الْحَمْدُ لِلَّهِ الَّذِي بِنِعْمَتِهِ تَتِمُّ الصَّالِحَاتُ",
+        "latin": "Alhamdulillahilladzi bi ni'matihi tatimmush shalihat",
+        "meaning": "Segala puji bagi Allah yang dengan nikmat-Nya sempurnalah segala kebaikan. (HR. Ibnu Majah no. 3803, dihasankan Al-Albani)"
+      },
+      "props": [
+        "building-blocks"
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "praying"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "speaker": "mother",
+      "narration": "Artinya, segala puji bagi Allah. Karena nikmat Allah, kebaikan jadi sempurna. Menaranya jadi lagi? Alhamdulillah dulu, ya!",
+      "background": "living-room",
+      "characters": [
+        "mother",
+        "mamas",
+        "mochi"
+      ],
+      "expression": "happy",
+      "screenText": "Alhamdulillah!",
+      "props": [
+        "building-blocks"
+      ],
+      "voiceTone": "hangat dan lembut",
+      "actions": [
+        {
+          "character": "mother",
+          "action": "holding-shoulders"
+        },
+        {
+          "character": "mother",
+          "action": "hugging",
+          "at": "Alhamdulillah dulu"
+        },
+        {
+          "character": "mochi",
+          "action": "circling",
+          "at": "Menaranya jadi lagi"
+        }
+      ],
+      "requestedAction": {
+        "name": "shaking-block-off-head",
+        "character": "mochi",
+        "description": "Mochi yang punya balok kecil di atas kepalanya menggoyang-goyangkan kepala dengan lucu sampai baloknya jatuh pelan ke karpet, lalu Mochi menatap balok itu dan duduk manis."
+      },
+      "moods": [
+        {
+          "character": "mamas",
+          "expression": "thinking",
+          "at": "Menaranya jadi lagi"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Alhamdulillah dulu"
+        },
+        {
+          "character": "mother",
+          "expression": "calm"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title": "Doa Saat Senang | Yeay, Menara Mamas Jadi!",
+    "description": "Doa saat senang untuk anak: menara balok Mamas berdiri, lalu Ibu mengajarkan bacaan Rasulullah ﷺ ketika melihat yang beliau sukai, \"Alhamdulillahilladzi bi ni'matihi tatimmush shalihat\". Sumber: HR. Ibnu Majah no. 3803, dihasankan Al-Albani.\n#Shorts #DoaHarian #CeritaIslamiAnak",
+    "tags": [
+      "doa saat senang",
+      "doa ketika senang untuk anak",
+      "alhamdulillahilladzi bi ni'matihi tatimmush shalihat",
+      "doa harian anak",
+      "cerita islami anak",
+      "belajar doa anak balita",
+      "adab bersyukur anak muslim",
+      "shorts islami anak"
+    ],
+    "thumbnailText": "Doa Saat Senang"
+  }
+}

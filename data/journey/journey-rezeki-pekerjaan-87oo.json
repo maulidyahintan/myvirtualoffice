@@ -2,7 +2,7 @@
   "id": "journey-rezeki-pekerjaan-87oo",
   "status": "ready",
   "created": "2026-12-21T06:27:55.752Z",
-  "updated": "2026-12-23T15:02:41.265Z",
+  "updated": "2026-12-26T11:01:03.686Z",
   "idea": {
     "theme": "rezeki & pekerjaan",
     "feeling": "udah ngirim lamaran puluhan kali, ditolak terus atau nggak ada kabar. Lama-lama aku ngerasa nggak berguna, malu ditanya 'sekarang kerja di mana?'",
@@ -102,6 +102,31 @@
     },
     {
       "time": "2026-12-23T14:09:27.045Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
+    },
+    {
+      "time": "2026-12-26T02:58:00.887Z",
+      "by": "spreadsheet",
+      "message": "Centang diperbarui dari Google Spreadsheet"
+    },
+    {
+      "time": "2026-12-26T10:18:12.779Z",
+      "by": "drive",
+      "message": "Caption di Google Drive diperbarui"
+    },
+    {
+      "time": "2026-12-26T10:18:14.440Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
+    },
+    {
+      "time": "2026-12-26T11:01:01.387Z",
+      "by": "drive",
+      "message": "Caption di Google Drive diperbarui"
+    },
+    {
+      "time": "2026-12-26T11:01:03.686Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 4 acara"
     }
@@ -376,15 +401,24 @@
   },
   "carouselAt": "2026-12-28T21:30",
   "posted": {
+    "instagram": {
+      "at": "2026-12-26T02:58:00.887Z"
+    },
+    "tiktok": {
+      "at": "2026-12-26T02:58:00.887Z"
+    },
     "youtube": {
       "at": "2026-12-21T15:36:19.743Z",
       "url": "https://www.youtube.com/shorts/Bj-3uoO6i8g"
+    },
+    "facebook": {
+      "at": "2026-12-26T02:58:00.887Z"
     }
   },
   "drive": {
     "folderId": "1m5oKN5Qx-NHz8lyaExtsbv1JjwdgaD5F",
     "url": "https://drive.google.com/drive/folders/1m5oKN5Qx-NHz8lyaExtsbv1JjwdgaD5F",
-    "uploadedAt": "2026-12-23T14:09:24.746Z",
+    "uploadedAt": "2026-12-26T11:01:01.384Z",
     "files": {
       "reel.mp4": "1nPK2CF4y2d3yzChr1F9pgA-HEkM7TPjY",
       "slide-01.jpg": "1-CgQPjKyftLOVnQfdUtNS8lADIR4eyFX",
@@ -405,11 +439,12 @@
       "reel-tiktok": "s7c4ob88bcmhuafbujdral5efo",
       "carousel": "6sbnkgktijoos7vsel2gdap95k"
     },
-    "syncedAt": "2026-12-23T14:09:27.045Z"
+    "syncedAt": "2026-12-26T11:01:03.686Z"
   },
   "note": "Reel & carousel dirender ulang; status tetap",
   "youtubeViews": {
     "count": 0,
     "at": "2026-12-23T15:02:41.036Z"
-  }
+  },
+  "carouselPosted": {}
 }

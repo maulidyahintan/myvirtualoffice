@@ -2,7 +2,7 @@
   "id": "journey-istiqamah-futur-b25r",
   "status": "failed",
   "created": "2026-12-24T01:13:13.647Z",
-  "updated": "2026-12-25T13:05:26.319Z",
+  "updated": "2026-12-26T11:24:34.450Z",
   "idea": {
     "theme": "istiqamah & futur",
     "feeling": "Udah janji ke diri sendiri berhenti dari satu kebiasaan buruk, udah nangis-nangis taubat. Eh, jam satu malam kambuh lagi. Habis itu malu banget sama Allah, sampai males shalat malam dan ngaji. Mikirnya: 'percuma, aku munafik, ngapain minta ampun terus kalau ngulang lagi'.",
@@ -54,9 +54,29 @@
       "time": "2026-12-25T13:05:26.319Z",
       "by": "pengisi-suara",
       "message": "Suara berhenti di beat 1: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara AI gratis hari ini sudah habis; terisi lagi besok pukul 15.00 WIB (±18 jam 55 menit lagi)"
+    },
+    {
+      "time": "2026-12-26T02:23:56.129Z",
+      "by": "journey-dalil",
+      "message": "Teks Arab & arti dilengkapi: HR. Bukhari no. 7507 dan Muslim no. 2758, dari Abu Hurairah; HR. Abu Dawud no. 1521 dan Tirmidzi no. 406, hasan"
+    },
+    {
+      "time": "2026-12-26T11:24:33.524Z",
+      "by": "pemilik",
+      "message": "Dilanjutkan dari langkah terakhir"
+    },
+    {
+      "time": "2026-12-26T11:24:34.234Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-26T11:24:34.450Z",
+      "by": "pengisi-suara",
+      "message": "Suara berhenti di beat 1: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara AI gratis hari ini sudah habis; terisi lagi besok pukul 15.00 WIB (±20 jam 35 menit lagi)"
     }
   ],
-  "note": "Suara berhenti di beat 1: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara AI gratis hari ini sudah habis; terisi lagi besok pukul 15.00 WIB (±18 jam 55 menit lagi)",
+  "note": "Suara berhenti di beat 1: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara AI gratis hari ini sudah habis; terisi lagi besok pukul 15.00 WIB (±20 jam 35 menit lagi)",
   "script": {
     "title": "Kambuh lagi setelah taubat, lalu malu kembali kepada Allah (QS. Ali 'Imran: 135)",
     "beats": [
@@ -82,13 +102,17 @@
         "kind": "story",
         "narration": "Nabi pernah bercerita. Seorang hamba berdosa, lalu minta ampun. Allah berfirman, hamba-Ku tahu, ia punya Tuhan yang mengampuni dosa. Juga yang menghukum karena dosa. Ia jatuh lagi, minta ampun lagi. Dan Allah tetap mengampuninya.",
         "onScreen": "Jatuh berulang kali, pintu ampunan Allah tetap terbuka",
-        "source": "HR. Bukhari no. 7507 dan Muslim no. 2758, dari Abu Hurairah"
+        "source": "HR. Bukhari no. 7507 dan Muslim no. 2758, dari Abu Hurairah",
+        "arabic": "أَعَلِمَ عَبْدِي أَنَّ لَهُ رَبًّا يَغْفِرُ الذَّنْبَ وَيَأْخُذُ بِهِ غَفَرْتُ لِعَبْدِي",
+        "translation": "Hamba-Ku tahu bahwa ia punya Tuhan yang mengampuni dosa dan juga menghukum karena dosa. Aku telah mengampuni hamba-Ku."
       },
       {
         "kind": "step",
         "narration": "Jadi, jangan tunggu merasa pantas. Langsung wudhu, shalat dua rakaat, lalu istighfar.",
         "onScreen": "Jangan tunggu merasa pantas untuk kembali kepada Allah",
-        "source": "HR. Abu Dawud no. 1521 dan Tirmidzi no. 406, hasan; dishahihkan Al-Albani"
+        "source": "HR. Abu Dawud no. 1521 dan Tirmidzi no. 406, hasan; dishahihkan Al-Albani",
+        "arabic": "مَا مِنْ عَبْدٍ يُذْنِبُ ذَنْبًا فَيُحْسِنُ الطُّهُورَ ثُمَّ يَقُومُ فَيُصَلِّي رَكْعَتَيْنِ ثُمَّ يَسْتَغْفِرُ اللَّهَ إِلاَّ غَفَرَ اللَّهُ لَهُ",
+        "translation": "Tidaklah seorang hamba berbuat dosa, lalu ia bersuci dengan baik, kemudian berdiri shalat dua rakaat, lalu memohon ampun kepada Allah, kecuali Allah pasti mengampuninya."
       },
       {
         "kind": "step",
@@ -148,6 +172,13 @@
         "source": "Tafsir Ibnu Katsir, QS. Ali 'Imran: 135–136"
       },
       {
+        "kind": "verse",
+        "title": "Bunyi haditsnya",
+        "arabic": "أَعَلِمَ عَبْدِي أَنَّ لَهُ رَبًّا يَغْفِرُ الذَّنْبَ وَيَأْخُذُ بِهِ غَفَرْتُ لِعَبْدِي",
+        "body": "Hamba-Ku tahu bahwa ia punya Tuhan yang mengampuni dosa dan juga menghukum karena dosa. Aku telah mengampuni hamba-Ku.",
+        "source": "HR. Bukhari no. 7507 dan Muslim no. 2758"
+      },
+      {
         "kind": "body",
         "title": "Jatuh lagi, minta ampun lagi",
         "body": "Seorang hamba berdosa lalu minta ampun. Allah berfirman: hamba-Ku tahu ia punya Tuhan yang mengampuni dosa dan menghukum karenanya. Berulang, dan Allah tetap mengampuninya. Ini bukan izin menyepelekan dosa.",
@@ -157,6 +188,13 @@
         "kind": "body",
         "title": "Rasa malu itu baik",
         "body": "Tapi jangan sampai malu membuatmu berhenti kembali kepada Allah. Jangan tunggu merasa pantas untuk mengetuk pintu Allah."
+      },
+      {
+        "kind": "verse",
+        "title": "Bunyi haditsnya",
+        "arabic": "مَا مِنْ عَبْدٍ يُذْنِبُ ذَنْبًا فَيُحْسِنُ الطُّهُورَ ثُمَّ يَقُومُ فَيُصَلِّي رَكْعَتَيْنِ ثُمَّ يَسْتَغْفِرُ اللَّهَ إِلاَّ غَفَرَ اللَّهُ لَهُ",
+        "body": "Tidaklah seorang hamba berbuat dosa, lalu ia bersuci dengan baik, kemudian berdiri shalat dua rakaat, lalu memohon ampun kepada Allah, kecuali Allah pasti mengampuninya.",
+        "source": "HR. Abu Dawud no. 1521 dan Tirmidzi no. 406, hasan"
       },
       {
         "kind": "body",

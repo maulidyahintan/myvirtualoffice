@@ -2,7 +2,7 @@
   "id": "journey-kalau-tidak-punya-hafalan-apa-yang-kita-49li",
   "status": "needs_script_approval",
   "created": "2026-12-18T08:25:49.206Z",
-  "updated": "2026-12-23T10:25:15.734Z",
+  "updated": "2026-12-26T02:23:59.233Z",
   "idea": {
     "theme": "kalau tidak punya hafalan, apa yang kita pegang ?",
     "feeling": "pernah bayangin ga ? kamu tiba-tiba sakit, tidak bisa bergerak, atau tiba tiba…",
@@ -65,6 +65,11 @@
       "time": "2026-12-23T10:25:15.734Z",
       "by": "pemilik",
       "message": "Naskah diedit sendiri"
+    },
+    {
+      "time": "2026-12-26T02:23:59.233Z",
+      "by": "journey-dalil",
+      "message": "Teks Arab & arti dilengkapi: QS. Al-Anbiya': 87–88; HR. Tirmidzi no. 3505, dishahihkan Al-Albani; QS. Al-Anbiya': 87"
     }
   ],
   "note": "Naskah siap diperiksa",
@@ -92,21 +97,24 @@
         "narration": "Beliau berseru, tidak ada Tuhan selain Engkau, Mahasuci Engkau. Sungguh, aku termasuk orang yang zalim, yang berbuat salah. Lalu Allah kabulkan doanya, dan Allah selamatkan beliau dari kesedihan. Begitu juga Allah selamatkan orang beriman.",
         "onScreen": "Satu kalimat pendek, dan Allah menyelamatkannya.",
         "arabic": "فَنَادَىٰ فِي الظُّلُمَاتِ أَنْ لَّا إِلَٰهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ ۝ فَاسْتَجَبْنَا لَهُ وَنَجَّيْنَاهُ مِنَ الْغَمِّ ۚ وَكَذَٰلِكَ نُنْجِي الْمُؤْمِنِينَ",
-        "source": "QS. Al-Anbiya: 87–88"
+        "source": "QS. Al-Anbiya: 87–88",
+        "translation": "Maka, dia berdoa dalam kegelapan yang berlapis-lapis, “Tidak ada tuhan selain Engkau. Maha Suci Engkau. Sesungguhnya aku termasuk orang-orang zalim.” Kami lalu mengabulkan (doa)-nya dan Kami menyelamatkannya dari kedukaan. Demikianlah Kami menyelamatkan orang-orang mukmin."
       },
       {
         "kind": "verse",
         "narration": "Rasulullah bilang, doa ini untuk urusan apa pun. Muslim yang memakainya, pasti Allah kabulkan.",
         "onScreen": "Urusan apa pun, doa ini Allah kabulkan.",
         "arabic": "دَعْوَةُ ذِي النُّونِ إِذْ دَعَا وَهُوَ فِي بَطْنِ الْحُوتِ: لَا إِلَٰهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ، فَإِنَّهُ لَمْ يَدْعُ بِهَا رَجُلٌ مُسْلِمٌ فِي شَيْءٍ قَطُّ إِلَّا اسْتَجَابَ اللَّهُ لَهُ",
-        "source": "HR. Tirmidzi no. 3505, dishahihkan Al-Albani"
+        "source": "HR. Tirmidzi no. 3505, dishahihkan Al-Albani",
+        "translation": "Doa Dzun Nun (Nabi Yunus) ketika ia berdoa di dalam perut ikan: “Tidak ada tuhan selain Engkau. Mahasuci Engkau. Sungguh, aku termasuk orang-orang yang zalim.” Sungguh, tidaklah seorang muslim berdoa dengannya untuk urusan apa pun, kecuali Allah mengabulkan doanya."
       },
       {
         "kind": "step",
         "narration": "Hari ini, hafalkan kalimat itu dan artinya. Ulangi di jalan, sebelum tidur. Supaya saat sempit, lidahmu sudah terbiasa.",
         "onScreen": "Tidak ada Tuhan selain Engkau, Mahasuci Engkau, aku termasuk orang yang zalim.",
         "arabic": "لَا إِلَٰهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ",
-        "source": "QS. Al-Anbiya: 87"
+        "source": "QS. Al-Anbiya: 87",
+        "translation": "Tidak ada tuhan selain Engkau. Maha Suci Engkau. Sesungguhnya aku termasuk orang-orang zalim."
       },
       {
         "kind": "cta",
@@ -151,6 +159,13 @@
         "body": "\"Tidak ada Tuhan selain Engkau, Mahasuci Engkau. Sungguh, aku termasuk orang yang zalim, yang berbuat salah.\" Allah mengabulkannya dan menyelamatkannya dari kedukaan. Begitulah Allah menyelamatkan orang-orang beriman.",
         "arabic": "فَنَادَىٰ فِي الظُّلُمَاتِ أَنْ لَّا إِلَٰهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ ۝ فَاسْتَجَبْنَا لَهُ وَنَجَّيْنَاهُ مِنَ الْغَمِّ ۚ وَكَذَٰلِكَ نُنْجِي الْمُؤْمِنِينَ",
         "source": "QS. Al-Anbiya: 87–88"
+      },
+      {
+        "kind": "verse",
+        "title": "Bunyi haditsnya",
+        "arabic": "دَعْوَةُ ذِي النُّونِ إِذْ دَعَا وَهُوَ فِي بَطْنِ الْحُوتِ: لَا إِلَٰهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ، فَإِنَّهُ لَمْ يَدْعُ بِهَا رَجُلٌ مُسْلِمٌ فِي شَيْءٍ قَطُّ إِلَّا اسْتَجَابَ اللَّهُ لَهُ",
+        "body": "Doa Dzun Nun (Nabi Yunus) ketika ia berdoa di dalam perut ikan: “Tidak ada tuhan selain Engkau. Mahasuci Engkau. Sungguh, aku termasuk orang-orang yang zalim.” Sungguh, tidaklah seorang muslim berdoa dengannya untuk urusan apa pun, kecuali Allah mengabulkan doanya.",
+        "source": "HR. Tirmidzi no. 3505, dishahihkan Al-Albani"
       },
       {
         "kind": "body",

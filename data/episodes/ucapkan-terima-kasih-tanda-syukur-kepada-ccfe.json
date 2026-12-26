@@ -1,7 +1,7 @@
 {
   "id": "ucapkan-terima-kasih-tanda-syukur-kepada-ccfe",
   "created": "2026-12-14T14:15:37.795Z",
-  "modified": "2026-12-14T14:16:45.849Z",
+  "modified": "2026-12-25T23:34:21.667Z",
   "status": "scheduled",
   "idea": {
     "title": "Ucapkan Terima Kasih! Tanda Syukur kepada Allah | Mamas",
@@ -308,5 +308,28 @@
     "kind": "reel",
     "publishTime": "2026-12-16T05:00:00.000Z",
     "pageId": "1383005048238430"
+  },
+  "retention": {
+    "measuredAt": "2026-12-25T17:49:52.821Z",
+    "videoId": "DPAoYVuHGeU",
+    "videoSeconds": 56,
+    "scenes": [
+      {
+        "scene": 1,
+        "start": 0,
+        "end": 17.866666666666667,
+        "audienceStart": 1,
+        "audienceEnd": 0.1818,
+        "leftShare": 0.8182
+      },
+      {
+        "scene": 2,
+        "start": 17.866666666666667,
+        "end": 53.3,
+        "audienceStart": 0.1818,
+        "audienceEnd": 0.0909,
+        "leftShare": 0.5
+      }
+    ]
   }
 }

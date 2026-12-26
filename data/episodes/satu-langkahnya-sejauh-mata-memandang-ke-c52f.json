@@ -1,8 +1,8 @@
 {
   "id": "satu-langkahnya-sejauh-mata-memandang-ke-c52f",
   "created": "2026-12-23T01:12:32.591Z",
-  "modified": "2026-12-25T11:22:04.507Z",
-  "status": "needs_video_approval",
+  "modified": "2026-12-26T10:28:38.104Z",
+  "status": "scheduled",
   "idea": {
     "title": "Satu Langkahnya Sejauh Mata Memandang! Kendaraan Rasulullah ﷺ Saat Isra Mi'raj",
     "series": "kenapa-ya",
@@ -180,9 +180,79 @@
       "time": "2026-12-25T11:22:04.507Z",
       "by": "pemilik",
       "message": "Dipulihkan"
+    },
+    {
+      "time": "2026-12-26T01:56:31.330Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-27 12:00"
+    },
+    {
+      "time": "2026-12-26T01:56:32.487Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-26T01:56:40.173Z",
+      "by": "upload",
+      "message": "The user has exceeded the number of videos they may upload."
+    },
+    {
+      "time": "2026-12-26T01:58:39.046Z",
+      "by": "pemilik",
+      "message": "Dipulihkan"
+    },
+    {
+      "time": "2026-12-26T03:53:55.128Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-27 12:00"
+    },
+    {
+      "time": "2026-12-26T03:53:56.300Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-26T03:54:11.453Z",
+      "by": "upload",
+      "message": "The user has exceeded the number of videos they may upload."
+    },
+    {
+      "time": "2026-12-26T03:54:19.324Z",
+      "by": "pemilik",
+      "message": "Dipulihkan"
+    },
+    {
+      "time": "2026-12-26T10:28:23.265Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-27 12:00"
+    },
+    {
+      "time": "2026-12-26T10:28:26.570Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-26T10:28:36.026Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-12-26T10:28:36.027Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-27T05:00:00.000Z"
+    },
+    {
+      "time": "2026-12-26T10:28:36.030Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-12-26T10:28:38.104Z",
+      "by": "channel-manager",
+      "message": "Gagal mengirim ke Facebook: Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
     }
   ],
-  "statusNote": "Dipulihkan",
+  "statusNote": "Terjadwal tayang 2026-12-27T05:00:00.000Z",
   "script": {
     "title": "Satu Langkahnya Sejauh Mata Memandang! Kendaraan Rasulullah ﷺ Saat Isra Mi'raj",
     "summary": "Mamas memandang langit malam dan penasaran pada hewan yang satu langkahnya sejauh mata memandang. Ibu menjelaskan bahwa itu Buraq, kendaraan Rasulullah ﷺ saat Isra Mi'raj (HR. Muslim no. 162). Dalam satu malam Rasulullah ﷺ pergi dari Makkah ke Baitul Maqdis lalu naik ke langit, karena bagi Allah tidak ada yang mustahil. Oleh-oleh dari perjalanan itu untuk kita adalah shalat lima waktu. Buraq tidak digambarkan, hanya cahaya di langit malam. (±64 kata, 4 scene)",
@@ -567,5 +637,14 @@
     ],
     "time": "2026-12-25T10:54:17.420Z"
   },
-  "selectedSchedule": "2026-12-27T05:00:00.000Z"
+  "selectedSchedule": "2026-12-27T05:00:00.000Z",
+  "youtube": {
+    "videoId": "ni9ulV8F0g4",
+    "url": "https://www.youtube.com/watch?v=ni9ulV8F0g4",
+    "publishTime": "2026-12-27T05:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
+  }
 }

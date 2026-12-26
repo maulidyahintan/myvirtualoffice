@@ -2,7 +2,7 @@
   "id": "journey-overthinking-cemas-masa-depan-qcus",
   "status": "needs_script_approval",
   "created": "2026-12-16T13:19:35.572Z",
-  "updated": "2026-12-23T11:04:29.187Z",
+  "updated": "2026-12-26T02:24:24.754Z",
   "idea": {
     "theme": "overthinking & cemas masa depan",
     "feeling": "tiap malam otakku muter terus: 'gimana kalau nanti gagal? gimana kalau semua yang aku takutin beneran kejadian?' Aku udah berusaha, tapi hatiku tetap nggak tenang",
@@ -39,6 +39,11 @@
       "time": "2026-12-23T11:04:29.187Z",
       "by": "orchestrator",
       "message": "Batas revisi otomatis tercapai — periksa catatan reviewer"
+    },
+    {
+      "time": "2026-12-26T02:24:24.753Z",
+      "by": "journey-dalil",
+      "message": "Teks Arab & arti dilengkapi: QS. At-Taubah: 40; HR. Bukhari no. 3653 dan Muslim no. 2381, dari Abu Bakar"
     }
   ],
   "note": "Batas revisi otomatis tercapai — periksa catatan reviewer",
@@ -59,14 +64,17 @@
         "kind": "story",
         "narration": "Saat hijrah, Nabi dan Abu Bakar bersembunyi di gua. Dari dalam, kaki para pengejar kelihatan. Abu Bakar bilang, kalau mereka melihat ke bawah, kita pasti ketahuan. Nabi menjawab, apa dugaanmu tentang dua orang, yang ketiganya Allah?",
         "onScreen": "Dua orang di dalam gua, dan yang ketiga adalah Allah",
-        "source": "HR. Bukhari no. 3653 dan Muslim no. 2381, dari Abu Bakar"
+        "source": "HR. Bukhari no. 3653 dan Muslim no. 2381, dari Abu Bakar",
+        "arabic": "مَا ظَنُّكَ يَا أَبَا بَكْرٍ بِاثْنَيْنِ اللَّهُ ثَالِثُهُمَا",
+        "translation": "Apa dugaanmu, wahai Abu Bakar, tentang dua orang yang ketiganya adalah Allah?"
       },
       {
         "kind": "verse",
         "narration": "Allah mengabadikan kalimat itu. Jangan sedih, Allah bersama kita. Lalu Allah menurunkan ketenangan-Nya.",
         "onScreen": "Kamu tidak harus tahu hasilnya. Cukup tahu Allah bersamamu.",
         "arabic": "إِذْ هُمَا فِى ٱلْغَارِ إِذْ يَقُولُ لِصَٰحِبِهِۦ لَا تَحْزَنْ إِنَّ ٱللَّهَ مَعَنَا ۖ فَأَنزَلَ ٱللَّهُ سَكِينَتَهُۥ عَلَيْهِ",
-        "source": "QS. At-Taubah: 40"
+        "source": "QS. At-Taubah: 40",
+        "translation": "Ketika keduanya berada dalam gua, ketika dia berkata kepada sahabatnya, “Janganlah engkau bersedih, sesungguhnya Allah bersama kita.” Maka, Allah menurunkan ketenangan kepadanya (Nabi Muhammad)."
       },
       {
         "kind": "step",
@@ -99,6 +107,13 @@
         "kind": "body",
         "title": "Sudah siap, tapi belum tenang",
         "body": "Slide sudah dibuka sepuluh kali. Latihan juga sudah. Tapi kepala terus bertanya: gimana kalau penguji tanya yang aku nggak tahu? Gimana kalau ayah ibu kecewa?"
+      },
+      {
+        "kind": "verse",
+        "title": "Bunyi haditsnya",
+        "arabic": "مَا ظَنُّكَ يَا أَبَا بَكْرٍ بِاثْنَيْنِ اللَّهُ ثَالِثُهُمَا",
+        "body": "Apa dugaanmu, wahai Abu Bakar, tentang dua orang yang ketiganya adalah Allah?",
+        "source": "HR. Bukhari no. 3653 dan Muslim no. 2381"
       },
       {
         "kind": "body",

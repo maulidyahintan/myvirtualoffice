@@ -1,0 +1,273 @@
+{
+  "id": "journey-panjang-asbabun-nuzul-tpt4",
+  "status": "needs_script_approval",
+  "format": "long",
+  "sourceId": "journey-asbabun-nuzul-hs6o",
+  "created": "2026-12-26T09:54:57.640Z",
+  "updated": "2026-12-26T10:00:46.324Z",
+  "idea": {
+    "theme": "asbabun nuzul",
+    "feeling": "\"Kenapa ada satu surat yang isinya khusus tentang paman Nabi sendiri? Apa yang dia lakukan sampai Allah menyebut namanya di Al-Qur'an?\" Lalu ke diri kita: \"Pernah serius cerita niat baik ke keluarga, malah diketawain dan dijatuhkan di depan semua orang.\"",
+    "angle": "Kejadiannya: Nabi ﷺ naik ke bukit Shafa dan memanggil suku-suku Quraisy. Saat mereka berkumpul, Nabi bertanya, \"Kalau aku bilang ada pasukan berkuda di balik lembah yang akan menyerang, kalian percaya?\" Mereka menjawab, \"Kami tidak pernah tahu kamu berbohong.\" Lalu Nabi mengingatkan mereka tentang azab yang berat. Justru paman Nabi sendiri, Abu Lahab, yang menyela di depan semua orang: \"Celaka kamu! Cuma untuk ini kamu kumpulkan kami?\" Nabi tidak membalas. Allah sendiri yang menjawab lewat surat ini: \"Binasalah kedua tangan Abu Lahab.\" Hartanya dan semua usahanya pun tidak menolongnya (ayat 1–2).\n\nPelajaran untuk hari ini, dari dua sisi:\n1) Kalau kamu diremehkan keluarga sendiri di depan orang banyak (di acara keluarga, di grup WA) saat menyampaikan hal baik, ingat Nabi pun pernah mengalaminya, dan dari pamannya sendiri. Nabi tidak balas memaki. Allah yang membela. Langkah konkret: tahan balasan, tetap sopan, serahkan pembelaan kepada Allah.\n2) Bercermin juga: jangan jadi \"Abu Lahab kecil\" yang langsung menyela dan menjatuhkan saat ada anggota keluarga bicara serius. Hubungan darah dan harta tidak menyelamatkan siapa pun. Yang menyelamatkan adalah sikap kita terhadap kebenaran.\n\nCatatan untuk penulis: fokus pada ayat 1–3. Ayat 4–5 tentang istri Abu Lahab cukup disebut singkat sesuai teks ayat, tanpa menambah detail riwayat lain.",
+    "evidence": "Ayat: QS. Al-Lahab (Al-Masad) 111:1–3: \"Binasalah kedua tangan Abu Lahab dan benar-benar binasa dia. Tidak berguna baginya hartanya dan apa yang dia usahakan. Kelak dia akan masuk ke dalam api yang bergejolak.\"\n\nSebab turun: HR. Bukhari no. 4971 (Kitab Tafsir, bab surat Tabbat Yada) dan Muslim no. 208 (Kitab Al-Iman), dari Ibnu Abbas radhiyallahu 'anhuma. Isinya: setelah turun ayat \"Dan berilah peringatan kepada kerabat-kerabatmu yang terdekat\" (QS. Asy-Syu'ara 26:214), Nabi ﷺ naik ke Shafa dan berseru \"Ya shabahah!\" Quraisy berkumpul. Nabi bertanya apakah mereka akan percaya jika beliau mengabarkan ada pasukan berkuda yang akan menyerang. Mereka menjawab, \"Kami tidak pernah mendapatimu berdusta.\" Nabi bersabda, \"Aku adalah pemberi peringatan bagi kalian sebelum datangnya azab yang pedih.\" Abu Lahab berkata, \"Celaka kamu! Apakah hanya untuk ini kamu mengumpulkan kami?\" Lalu turunlah \"Tabbat yada Abi Lahabin wa tabb.\" Kisah yang sama juga ada di HR. Bukhari no. 4770 (tafsir QS. Asy-Syu'ara).\n\nTafsir pendukung: Tafsir Ibnu Katsir, QS. Al-Masad, menyebut riwayat ini sebagai sebab turunnya surat."
+  },
+  "asbab": {
+    "surah": 111,
+    "kind": "asbab",
+    "verses": "1–3",
+    "hadith": "HR. Bukhari no. 4971 dan Muslim no. 208, dari Ibnu Abbas",
+    "texts": [
+      {
+        "label": "QS. Al-Lahab: 1",
+        "arabic": "تَبَّتْ يَدَآ اَبِيْ لَهَبٍ وَّتَبَّۗ",
+        "indonesian": "Binasalah kedua tangan Abu Lahab dan benar-benar binasa dia."
+      },
+      {
+        "label": "QS. Al-Lahab: 2",
+        "arabic": "مَآ اَغْنٰى عَنْهُ مَالُهٗ وَمَا كَسَبَۗ",
+        "indonesian": "Tidaklah berguna baginya hartanya dan apa yang dia usahakan."
+      },
+      {
+        "label": "QS. Al-Lahab: 3",
+        "arabic": "سَيَصْلٰى نَارًا ذَاتَ لَهَبٍۙ",
+        "indonesian": "Kelak dia akan memasuki api yang bergejolak (neraka),"
+      },
+      {
+        "label": "HR. Bukhari no. 4971 dan Muslim no. 208, dari Ibnu Abbas",
+        "arabic": "حَدَّثَنَا يُوسُفُ بْنُ مُوسَى، حَدَّثَنَا أَبُو أُسَامَةَ، حَدَّثَنَا الأَعْمَشُ، حَدَّثَنَا عَمْرُو بْنُ مُرَّةَ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، عَنِ ابْنِ عَبَّاسٍ ـ رضى الله عنهما ـ قَالَ لَمَّا نَزَلَتْ ‏{‏وَأَنْذِرْ عَشِيرَتَكَ الأَقْرَبِينَ‏}‏ وَرَهْطَكَ مِنْهُمُ الْمُخْلَصِينَ، خَرَجَ رَسُولُ اللَّهِ صلى الله عليه وسلم حَتَّى صَعِدَ الصَّفَا فَهَتَفَ ‏\"‏ يَا صَبَاحَاهْ ‏\"‏‏.‏ فَقَالُوا مَنْ هَذَا، فَاجْتَمَعُوا إِلَيْهِ‏.‏ فَقَالَ ‏\"‏ أَرَأَيْتُمْ إِنْ أَخْبَرْتُكُمْ أَنَّ خَيْلاً تَخْرُجُ مِنْ سَفْحِ هَذَا الْجَبَلِ أَكُنْتُمْ مُصَدِّقِيَّ ‏\"‏‏.‏ قَالُوا مَا جَرَّبْنَا عَلَيْكَ كَذِبًا‏.‏ قَالَ ‏\"‏ فَإِنِّي نَذِيرٌ لَكُمْ بَيْنَ يَدَىْ عَذَابٍ شَدِيدٍ ‏\"‏‏.‏ قَالَ أَبُو لَهَبٍ تَبًّا لَكَ مَا جَمَعْتَنَا إِلاَّ لِهَذَا ثُمَّ قَامَ فَنَزَلَتْ ‏{‏تَبَّتْ يَدَا أَبِي لَهَبٍ وَتَبَّ‏}‏ وَقَدْ تَبَّ هَكَذَا قَرَأَهَا الأَعْمَشُ يَوْمَئِذٍ‏.‏",
+        "indonesian": "Telah menceritakan kepada kami [Yusuf bin Musa] Telah menceritakan kepada kami [Abu Usamah] Telah menceritakan kepada kami [Al A'masy] Telah menceritakan kepada kami [Amru bin Murrah] dari [Sa'id bin Jubair] dari [Ibnu Abbas] radliallahu 'anhuma, ia berkata; Ketika turunnya ayat: \"WA ANDZIR 'ASYIIRATAKAL AQRABIIN WA RAHBATHAKA MINHUMUL MUKHLASHIIN.\" Rasulullah shallallahu 'alaihi wasallam keluar hingga naik ke atas bukit Shafa dan menyerukan: \"Wahai sekalian manusia.\" Orang-orang Quraisy pun bertanya, \"Siapakah orang ini?\" akhirnya mereka pun berkumpul kepada beliau. Beliau bersabda: \"Bagaimana pendapat kalian, jika aku mengabarkan bahwa di balik bukit ada pasukan berkuda akan segera keluar (menerkam), apakah kalain akan membenarkanku?\" Mereka menjawab, \"Ya, kami belum pernah mendengar bahwa kamu berdusta.\" Beliau kemudian bersabda: \"Sesungguhnya aku adalah seorang pemberi peringatan bagi kalian bahwa di hadapanku ada adzab yang sangat pedih.\" Maka Abu Lahab pun berkata, \"Celaka kamu wahai Muhammad. Apakah hanya lantaran ini kamu mengumpulkan kami?\" Setelah itu, ia langsung beranjak, dan turunlah firman Allah, \"TABBAT YADAA ABIY LAHABIW WATAB.\" Hari itu, Al A'masy membacanya: \"WA QAD TABBAT (sungguh, ia memang telah celaka)"
+      },
+      {
+        "label": "HR. Bukhari no. 4971 dan Muslim no. 208, dari Ibnu Abbas",
+        "arabic": "وَحَدَّثَنَا أَبُو كُرَيْبٍ، مُحَمَّدُ بْنُ الْعَلاَءِ حَدَّثَنَا أَبُو أُسَامَةَ، عَنِ الأَعْمَشِ، عَنْ عَمْرِو بْنِ مُرَّةَ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، عَنِ ابْنِ عَبَّاسٍ، قَالَ لَمَّا نَزَلَتْ هَذِهِ الآيَةُ ‏{‏ وَأَنْذِرْ عَشِيرَتَكَ الأَقْرَبِينَ‏}‏ وَرَهْطَكَ مِنْهُمُ الْمُخْلَصِينَ ‏.‏ خَرَجَ رَسُولُ اللَّهِ صلى الله عليه وسلم حَتَّى صَعِدَ الصَّفَا فَهَتَفَ ‏\"‏ يَا صَبَاحَاهْ ‏\"‏ ‏.‏ فَقَالُوا مَنْ هَذَا الَّذِي يَهْتِفُ قَالُوا مُحَمَّدٌ ‏.‏ فَاجْتَمَعُوا إِلَيْهِ فَقَالَ ‏\"‏ يَا بَنِي فُلاَنٍ يَا بَنِي فُلاَنٍ يَا بَنِي فُلاَنٍ يَا بَنِي عَبْدِ مَنَافٍ يَا بَنِي عَبْدِ الْمُطَّلِبِ ‏\"‏ فَاجْتَمَعُوا إِلَيْهِ فَقَالَ ‏\"‏ أَرَأَيْتَكُمْ لَوْ أَخْبَرْتُكُمْ أَنَّ خَيْلاً تَخْرُجُ بِسَفْحِ هَذَا الْجَبَلِ أَكُنْتُمْ مُصَدِّقِيَّ ‏\"‏ ‏.‏ قَالُوا مَا جَرَّبْنَا عَلَيْكَ كَذِبًا ‏.‏ قَالَ ‏\"‏ فَإِنِّي نَذِيرٌ لَكُمْ بَيْنَ يَدَىْ عَذَابٍ شَدِيدٍ ‏\"‏ ‏.‏ قَالَ فَقَالَ أَبُو لَهَبٍ تَبًّا لَكَ أَمَا جَمَعْتَنَا إِلاَّ لِهَذَا ثُمَّ قَامَ فَنَزَلَتْ هَذِهِ السُّورَةُ تَبَّتْ يَدَا أَبِي لَهَبٍ وَقَدْ تَبَّ ‏.‏ كَذَا قَرَأَ الأَعْمَشُ إِلَى آخِرِ السُّورَةِ ‏.‏",
+        "indonesian": "Dan telah menceritakan kepada kami [Abu Kuraib Muhammad bin al-'Ala] telah menceritakan kepada kami [Abu Usamah] dari [al-A'masy] dari [Amru bin Murrah] dari [Sa'id bin Jubair] dari [Ibnu Abbas] dia berkata, \"Tatakala turun ayat: '(Berilah peringatan kepada kaum kerabatmu yang terdekat yaitu kaum kerabatmu yang benar-benar ikhlas) ' (Qs. Asy Syu'ara`: 214). Maka Rasulullah shallallahu 'alaihi wasallam keluar dan menaiki Bukit Soffa lalu berteriak seolah-olah memanggil: 'Wahai para sahabatku'. Sebagian mereka tertanya-tanya siapakah yang berteriak. Sebagian mereka menjawab, 'Muhammad'. Maka mereka pun mulai berkumpul ke arah beliau. Lalu Beliau pun bersabda: \"Wahai Bani Fulan! Bani Fulan! Bani Fulan! Wahai Bani Abdul Manaf! Wahai Bani Abdul Muththalib! ' Maka mereka semua pun menghampiri beliau. Rasulullah shallallahu 'alaihi wasallam kemudan bersabda: \"Apakah pendapat kamu seandainya aku kabarkan kepada kamu bahwa satu pasukan tentera berkuda akan keluar melalui kaki bukit ini untuk menyerang kamu. Apakah kamu akan mempercayaiku? ' Mereka menjawab, 'Kami tidak pernah mendapati kamu berdusta'. Rasulullah shallallahu 'alaihi wasallam bersabda lagi: 'Sesungguhnya aku membawa berita ancaman kepadamu tentang azab yang pedih'.\" Ibnu Abbas berkata, \"Abu Lahab mencela, 'Celaka kamu! Apakah kamu minta kami berkumpul hanya untuk mendengar perkara ini (yaitu memberitahu berita ancaman azab).' Lantas Abu Lahab berlalu pergi. Maka turunlah surat: '(Binasalah kedua tangan Abu Lahab, dan sesungguhnya dia akan celaka) ' Demikianlah al-A'masy membaca hingga akhir surat.\" Dan telah menceritakan kepada kami [Abu Bakar bin Abu Syaibah] dan [Abu Kuraib] dia berkata, telah menceritakan kepada kami [Abu Muawiyah] dari [al-A'masy] dengan sanad ini. Dia berkata, \"Rasulullah shallallahu 'alaihi wasallam naik ke atas Shafa pada suatu hari seraya berkata, 'Wahai sahabat-sahabatku', sebagaimana hadits Abu Usamah, dan dia tidak menyebutkan turunya ayat, '(Berilah peringatan kepada kaum kerabatmu yang terdekat)"
+      },
+      {
+        "label": "HR. Bukhari no. 4971 dan Muslim no. 208, dari Ibnu Abbas",
+        "arabic": "وَحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَأَبُو كُرَيْبٍ قَالاَ حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنِ الأَعْمَشِ، بِهَذَا الإِسْنَادِ قَالَ صَعِدَ رَسُولُ اللَّهِ صلى الله عليه وسلم ذَاتَ يَوْمٍ الصَّفَا فَقَالَ ‏\"‏ يَا صَبَاحَاهْ ‏\"‏ ‏.‏ بِنَحْوِ حَدِيثِ أَبِي أُسَامَةَ وَلَمْ يَذْكُرْ نُزُولَ الآيَةِ ‏{‏ وَأَنْذِرْ عَشِيرَتَكَ الأَقْرَبِينَ‏}‏",
+        "indonesian": ""
+      }
+    ]
+  },
+  "log": [
+    {
+      "time": "2026-12-26T09:54:57.640Z",
+      "by": "orchestrator",
+      "message": "Video YouTube panjang dari reel \"Asbabun Nuzul Al-Lahab 1–3: Kalimat Abu Lahab di Bukit Shafa\""
+    },
+    {
+      "time": "2026-12-26T09:54:57.658Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-26T09:56:54.165Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-26T09:58:34.903Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-2"
+    },
+    {
+      "time": "2026-12-26T10:00:12.055Z",
+      "by": "orchestrator",
+      "message": "Batas revisi otomatis tercapai — periksa catatan reviewer"
+    },
+    {
+      "time": "2026-12-26T10:00:46.320Z",
+      "by": "penulis",
+      "message": "Tiga catatan reviewer diterapkan: tafsir ayat 1, sumber ayat 3–4, dan kalimat contoh"
+    }
+  ],
+  "note": "Naskah siap diperiksa",
+  "script": {
+    "title": "Asbabun Nuzul Al-Lahab 1–3 (Versi Panjang): Kalimat Abu Lahab di Bukit Shafa",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Kenapa paman Nabi disebut namanya di surat Al-Lahab? Semuanya berawal dari satu kalimat.",
+        "onScreen": "Kenapa paman Nabi disebut namanya di surat Al-Lahab?"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Pernah serius bicara di depan keluarga besar? Cerita mau mulai usaha, atau mengingatkan soal warisan. Belum selesai bicara, sudah ada yang memotong dengan ketus. Nabi pernah mengalaminya. Dan yang memotong, pamannya sendiri.",
+        "onScreen": "Bicara serius, malah dipotong keluarga sendiri"
+      },
+      {
+        "kind": "story",
+        "narration": "Kisahnya terjadi di Makkah. Saat itu Allah menurunkan perintah baru. Nabi diminta memberi peringatan kepada kerabatnya yang paling dekat. Mulai dari keluarga sendiri.",
+        "onScreen": "Allah menyuruh Nabi memperingatkan kerabat terdekatnya",
+        "arabic": "وَاَنْذِرْ عَشِيْرَتَكَ الْاَقْرَبِيْنَۙ",
+        "translation": "Dan berilah peringatan kepada kerabat-kerabatmu (Muhammad) yang terdekat.",
+        "source": "QS. Asy-Syu'ara: 214"
+      },
+      {
+        "kind": "story",
+        "narration": "Nabi pun keluar, lalu naik ke bukit Shafa. Dari atas bukit, beliau berseru memanggil orang-orang. Mereka bertanya, siapa yang berseru itu? Ada yang menjawab, Muhammad.",
+        "onScreen": "Nabi naik ke bukit Shafa dan berseru memanggil",
+        "arabic": "خَرَجَ رَسُولُ اللَّهِ ﷺ حَتَّى صَعِدَ الصَّفَا فَهَتَفَ: يَا صَبَاحَاهْ. فَقَالُوا: مَنْ هَذَا الَّذِي يَهْتِفُ؟ قَالُوا: مُحَمَّدٌ",
+        "translation": "Rasulullah ﷺ keluar hingga naik ke bukit Shafa, lalu berseru, \"Yaa shabaahah!\" (seruan agar orang segera berkumpul). Mereka bertanya, \"Siapa yang berseru ini?\" Orang-orang menjawab, \"Muhammad.\"",
+        "source": "HR. Bukhari no. 4971 dan Muslim no. 208 (lafaz Muslim), dari Ibnu Abbas"
+      },
+      {
+        "kind": "story",
+        "narration": "Nabi memanggil keluarga besarnya satu per satu. Wahai Bani Fulan. Wahai Bani Abdi Manaf. Wahai Bani Abdul Muthalib. Mereka pun datang dan berkumpul di sekitar beliau.",
+        "onScreen": "Satu per satu keluarga besar dipanggil",
+        "arabic": "يَا بَنِي فُلَانٍ، يَا بَنِي فُلَانٍ، يَا بَنِي فُلَانٍ، يَا بَنِي عَبْدِ مَنَافٍ، يَا بَنِي عَبْدِ الْمُطَّلِبِ",
+        "translation": "Wahai Bani Fulan! Wahai Bani Fulan! Wahai Bani Fulan! Wahai Bani Abdi Manaf! Wahai Bani Abdul Muththalib!",
+        "source": "HR. Muslim no. 208, dari Ibnu Abbas"
+      },
+      {
+        "kind": "story",
+        "narration": "Lalu Nabi bertanya. Kalau aku kabarkan, pasukan berkuda akan keluar dari kaki bukit ini. Kalian percaya padaku?",
+        "onScreen": "\"Kalian akan percaya padaku?\"",
+        "arabic": "أَرَأَيْتُمْ إِنْ أَخْبَرْتُكُمْ أَنَّ خَيْلًا تَخْرُجُ مِنْ سَفْحِ هَذَا الْجَبَلِ أَكُنْتُمْ مُصَدِّقِيَّ",
+        "translation": "Bagaimana pendapat kalian, jika aku mengabarkan bahwa pasukan berkuda akan keluar dari kaki bukit ini, apakah kalian akan membenarkanku?",
+        "source": "HR. Bukhari no. 4971 dan Muslim no. 208, dari Ibnu Abbas"
+      },
+      {
+        "kind": "story",
+        "narration": "Mereka menjawab, kami tidak pernah mendapatimu berbohong. Artinya, semua yang hadir mengakui. Nabi orang yang jujur.",
+        "onScreen": "\"Kami tidak pernah mendapatimu berdusta.\"",
+        "arabic": "مَا جَرَّبْنَا عَلَيْكَ كَذِبًا",
+        "translation": "Kami tidak pernah mendapatimu berdusta.",
+        "source": "HR. Bukhari no. 4971 dan Muslim no. 208, dari Ibnu Abbas"
+      },
+      {
+        "kind": "story",
+        "narration": "Barulah Nabi menyampaikan intinya. Aku memberi peringatan untuk kalian, sebelum datang azab yang berat.",
+        "onScreen": "\"Aku pemberi peringatan sebelum datang azab yang berat\"",
+        "arabic": "فَإِنِّي نَذِيرٌ لَكُمْ بَيْنَ يَدَيْ عَذَابٍ شَدِيدٍ",
+        "translation": "Sesungguhnya aku adalah pemberi peringatan bagi kalian sebelum datangnya azab yang berat.",
+        "source": "HR. Bukhari no. 4971 dan Muslim no. 208, dari Ibnu Abbas"
+      },
+      {
+        "kind": "story",
+        "narration": "Lalu Abu Lahab, paman Nabi sendiri, bicara di depan semua orang. Celaka kamu! Cuma untuk ini kamu kumpulkan kami? Setelah itu dia berdiri dan pergi.",
+        "onScreen": "Abu Lahab: \"Cuma untuk ini kamu kumpulkan kami?\"",
+        "arabic": "تَبًّا لَكَ، مَا جَمَعْتَنَا إِلَّا لِهَذَا؟ ثُمَّ قَامَ",
+        "translation": "Celaka kamu! Apakah hanya untuk ini kamu mengumpulkan kami? Lalu ia berdiri (pergi).",
+        "source": "HR. Bukhari no. 4971 dan Muslim no. 208, dari Ibnu Abbas"
+      },
+      {
+        "kind": "story",
+        "narration": "Bayangkan rasanya. Yang menjatuhkan bukan orang asing. Pamannya sendiri, di depan keluarga besar. Riwayat ini tidak menyebut Nabi membalas. Yang datang justru jawaban dari Allah.",
+        "onScreen": "Yang menjatuhkan bukan orang asing, tapi pamannya sendiri"
+      },
+      {
+        "kind": "verse",
+        "narration": "Lalu turunlah surat ini. Binasalah kedua tangan Abu Lahab, dan benar-benar binasa dia. Kata celaka yang dia lemparkan ke Nabi, kini kembali kepadanya.",
+        "onScreen": "Allah sendiri yang menjawab",
+        "arabic": "تَبَّتْ يَدَآ اَبِيْ لَهَبٍ وَّتَبَّۗ",
+        "translation": "Binasalah kedua tangan Abu Lahab dan benar-benar binasa dia.",
+        "source": "QS. Al-Lahab: 1; HR. Bukhari no. 4971 dan Muslim no. 208, dari Ibnu Abbas"
+      },
+      {
+        "kind": "verse",
+        "narration": "Kedua tangan di sini maksudnya amal dan usahanya. Semuanya rugi dan sia-sia. Kalimat pertama adalah doa kebinasaan untuknya. Kalimat kedua kabar yang pasti. Abu Lahab memang sudah binasa.",
+        "onScreen": "Seluruh usahanya rugi dan sia-sia",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Lahab: 1"
+      },
+      {
+        "kind": "verse",
+        "narration": "Ayat berikutnya lebih tajam. Hartanya tidak berguna. Apa yang dia usahakan juga tidak. Sebagian ulama menjelaskan, termasuk anak-anaknya. Tidak ada yang bisa menolongnya.",
+        "onScreen": "Harta dan usahanya tidak menolongnya",
+        "arabic": "مَآ اَغْنٰى عَنْهُ مَالُهٗ وَمَا كَسَبَۗ",
+        "translation": "Tidaklah berguna baginya hartanya dan apa yang dia usahakan.",
+        "source": "QS. Al-Lahab: 2; Tafsir Ibnu Katsir, QS. Al-Lahab: 2"
+      },
+      {
+        "kind": "verse",
+        "narration": "Lalu ayat ketiga. Kelak dia akan masuk api yang bergejolak. Kata bergejolak di sini sama dengan julukannya, lahab. Ayat sesudahnya juga menyebut istrinya, si pembawa kayu bakar.",
+        "onScreen": "Kelak dia masuk api yang bergejolak",
+        "arabic": "سَيَصْلٰى نَارًا ذَاتَ لَهَبٍۙ ۝ وَّامْرَاَتُهٗ ۗحَمَّالَةَ الْحَطَبِۚ",
+        "translation": "Kelak dia akan memasuki api yang bergejolak (neraka), dan (begitu pula) istrinya, pembawa kayu bakar.",
+        "source": "QS. Al-Lahab: 3–4; Tafsir Ibnu Katsir, QS. Al-Lahab: 1–3"
+      },
+      {
+        "kind": "step",
+        "narration": "Lalu apa pelajarannya untuk kita? Abu Lahab paman Nabi. Punya harta, punya kedudukan. Semua itu tidak menolongnya. Yang menentukan adalah sikapnya pada kebenaran.",
+        "onScreen": "Hubungan darah dan harta tidak menyelamatkan. Sikap pada kebenaran yang menyelamatkan."
+      },
+      {
+        "kind": "step",
+        "narration": "Kita pun bisa begitu, dalam ukuran kecil. Kakak serius bicara soal Ayah yang mulai jarang shalat. Kita langsung memotong, ah, ngumpulin kita cuma buat ceramah? Kadang kita menolak nasihat bukan karena isinya salah. Tapi karena yang bicara saudara sendiri. Hari ini, coba dengarkan sampai selesai.",
+        "onScreen": "Jangan jadi pemotong kebenaran. Dengarkan keluarga sampai selesai."
+      },
+      {
+        "kind": "step",
+        "narration": "Kalau kamu yang diremehkan di depan keluarga? Tahan dulu balasanmu. Nabi tidak pernah membalas untuk dirinya sendiri. Tetap sopan. Serahkan pembelaan kepada Allah.",
+        "onScreen": "Diremehkan? Tahan balasan, tetap sopan, serahkan kepada Allah",
+        "arabic": "وَمَا انْتَقَمَ رَسُولُ اللَّهِ ﷺ لِنَفْسِهِ إِلَّا أَنْ تُنْتَهَكَ حُرْمَةُ اللَّهِ، فَيَنْتَقِمَ لِلَّهِ بِهَا",
+        "translation": "Rasulullah ﷺ tidak pernah membalas untuk dirinya sendiri, kecuali bila larangan Allah dilanggar, maka beliau membalas karena Allah.",
+        "source": "HR. Bukhari no. 3560 dan Muslim no. 2327, dari Aisyah"
+      },
+      {
+        "kind": "cta",
+        "narration": "Kebenaran kadang datang dari orang yang paling kita kenal. Semoga Allah memberi kita hati yang lembut, yang mau mendengar.",
+        "onScreen": "Ya Allah, lembutkan hati kami menerima kebenaran"
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Dan berilah peringatan kepada kerabat-kerabatmu (Muhammad) yang terdekat.",
+        "source": "QS. Asy-Syu'ara: 214"
+      },
+      {
+        "text": "Ketika turun ayat 'Berilah peringatan kepada kerabatmu yang terdekat', Rasulullah ﷺ keluar hingga naik ke bukit Shafa dan berseru 'Ya shabahah!'. Orang-orang bertanya siapa yang berseru, lalu berkumpul. Beliau bertanya: 'Jika aku kabarkan pasukan berkuda akan keluar dari kaki bukit ini, apakah kalian membenarkanku?' Mereka menjawab: 'Kami tidak pernah mendapatimu berdusta.' Beliau bersabda: 'Aku pemberi peringatan bagi kalian sebelum datangnya azab yang berat.' Abu Lahab berkata: 'Celaka kamu! Apakah hanya untuk ini kamu mengumpulkan kami?' Lalu ia berdiri, dan turunlah 'Tabbat yada Abi Lahabin wa tabb.'",
+        "source": "HR. Bukhari no. 4971 dan Muslim no. 208, dari Ibnu Abbas"
+      },
+      {
+        "text": "Dalam lafaz Muslim: orang-orang bertanya, 'Siapa yang berseru ini?' Mereka menjawab, 'Muhammad.' Lalu Nabi ﷺ memanggil: 'Wahai Bani Fulan, wahai Bani Fulan, wahai Bani Fulan, wahai Bani Abdi Manaf, wahai Bani Abdul Muththalib!' dan mereka berkumpul.",
+        "source": "HR. Muslim no. 208, dari Ibnu Abbas"
+      },
+      {
+        "text": "Binasalah kedua tangan Abu Lahab dan benar-benar binasa dia. Tidaklah berguna baginya hartanya dan apa yang dia usahakan. Kelak dia akan memasuki api yang bergejolak (neraka), dan (begitu pula) istrinya, pembawa kayu bakar.",
+        "source": "QS. Al-Lahab: 1–4"
+      },
+      {
+        "text": "Makna 'kedua tangan' adalah amal dan usahanya yang merugi; kalimat pertama berupa doa kebinasaan, kalimat kedua kabar bahwa ia memang telah binasa. 'Apa yang dia usahakan' ditafsirkan sebagian salaf termasuk anak-anaknya. Riwayat Shafa disebut sebagai sebab turunnya surat ini.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Lahab: 1–3"
+      },
+      {
+        "text": "Rasulullah ﷺ tidak pernah membalas untuk dirinya sendiri, kecuali bila larangan Allah dilanggar, maka beliau membalas karena Allah.",
+        "source": "HR. Bukhari no. 3560 dan Muslim no. 2327, dari Aisyah"
+      }
+    ],
+    "caption": "Pernah bicara serius di depan keluarga, malah dipotong dengan ketus? Nabi ﷺ pernah mengalaminya, dan yang menjatuhkan beliau adalah pamannya sendiri, Abu Lahab. Video ini menceritakan asbabun nuzul surat Al-Lahab ayat 1–3 secara lengkap, langsung dari hadits shahih.\n\nIsi video:\n• Perintah Allah kepada Nabi untuk memperingatkan kerabat terdekat\n• Nabi naik ke bukit Shafa dan memanggil keluarga besarnya satu per satu\n• Pengakuan kaum Quraisy: \"Kami tidak pernah mendapatimu berdusta\"\n• Kalimat Abu Lahab yang membuat surat ini turun\n• Makna ayat 1–3: harta, usaha, dan hubungan darah tidak menolong orang yang menolak kebenaran\n• Pelajaran hari ini: jangan jadi pemotong kebenaran, dengarkan keluarga sampai selesai, dan tahan balasan saat diremehkan\n\nSumber dalil:\nQS. Asy-Syu'ara: 214\nQS. Al-Lahab: 1–4\nHR. Bukhari no. 4971 dan Muslim no. 208, dari Ibnu Abbas\nHR. Bukhari no. 3560 dan Muslim no. 2327, dari Aisyah\nTafsir Ibnu Katsir, QS. Al-Lahab: 1–3\n\nSemoga Allah melembutkan hati kita, supaya mau menerima kebenaran dari siapa pun datangnya, dan cukuplah Allah sebagai pembela saat kita diremehkan.",
+    "hashtags": [
+      "asbabunnuzul",
+      "suratallahab",
+      "abulahab",
+      "tafsiralquran",
+      "kisahnabi",
+      "bukitshafa",
+      "sirahnabawiyah",
+      "kajianislam",
+      "renunganislami",
+      "nasihatislami",
+      "pelajaranalquran",
+      "keluarga",
+      "tasniejourney",
+      "alquran"
+    ],
+    "shortTitle": "Asbabun Nuzul Surat Al-Lahab: Kalimat Paman Nabi di Bukit Shafa",
+    "voice": "male",
+    "slides": []
+  },
+  "review": {
+    "decision": "revise",
+    "shariaScore": 8,
+    "shareScore": 8,
+    "notes": [
+      "Kesimpulan: naskahnya kuat dan hampir siap. Alur kisahnya rapi dan sesuai hadits. Revisi diperlukan karena ada satu tafsir yang tidak sesuai dengan sumbernya (beat verse ke-2). Selain itu ada dua perbaikan kecil.",
+      "WAJIB, beat verse ke-2 (source Tafsir Ibnu Katsir, QS. Al-Lahab: 1): kalimat 'Kalimat pertama adalah ancaman' tidak tepat. Ibnu Katsir menulis kalimat pertama itu doa kebinasaan atas Abu Lahab, dan kalimat kedua kabar tentang dirinya. Ganti dengan: 'Kalimat pertama adalah doa kebinasaan untuknya. Kalimat kedua kabar yang pasti. Abu Lahab memang sudah binasa.' Perbaiki juga ringkasan yang sama di evidences (Tafsir Ibnu Katsir).",
+      "Beat verse ke-4 (ayat 3–4): kaitan antara kata 'lahab' (api yang bergejolak) dan julukan Abu Lahab adalah penjelasan tafsir, bukan teks ayat. Tambahkan 'Tafsir Ibnu Katsir, QS. Al-Lahab: 1–3' di source beat ini. Di narasi, 'sama dengan julukannya, lahab' boleh dibiarkan karena hanya satu kata, bukan transliterasi ayat.",
+      "Beat step ke-2: kalimat 'Kakak serius mengingatkan soal shalat Ayah' bisa dibaca dua arti (shalatnya Ayah, atau shalat untuk Ayah). Ganti dengan: 'Kakak serius bicara soal Ayah yang mulai jarang shalat.' Kalimat sesudahnya boleh tetap.",
+      "Isi agama yang sudah benar: urutan kisah sesuai HR. Bukhari 4971 dan Muslim 208. Lafaz Muslim (Bani Fulan, 'Muhammad') sudah diberi sumber 'lafaz Muslim'. Narasi 'Riwayat ini tidak menyebut Nabi membalas' sudah hati-hati dan tidak mengarang. Hadits Aisyah (Bukhari 3560, Muslim 2327) tepat dan shahih. Ayat 4 disebut singkat tanpa riwayat tambahan. Tidak ada visualisasi Nabi.",
+      "Daya sebar sudah baik: hook 9 kata, menyebut surat, dan memancing penasaran ('berawal dari satu kalimat'). Beat feeling langsung menyambung ke kehidupan penonton. Pelajarannya dua sisi dan konkret, dan CTA lembut tanpa meminta share. Kalimat 'Kebenaran kadang datang dari orang yang paling kita kenal' layak di-screenshot. Hook dan masalahnya berbeda dari daftar postingan sebelumnya."
+    ]
+  }
+}

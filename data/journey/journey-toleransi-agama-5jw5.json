@@ -2,7 +2,7 @@
   "id": "journey-toleransi-agama-5jw5",
   "status": "needs_script_approval",
   "created": "2026-12-18T12:10:46.133Z",
-  "updated": "2026-12-22T13:45:46.907Z",
+  "updated": "2026-12-26T02:24:47.564Z",
   "idea": {
     "theme": "toleransi agama",
     "feeling": "ambil pelajaran dari surat al kafirun dalam menyikapi toleransi agama, tdak apa…",
@@ -75,6 +75,11 @@
       "time": "2026-12-22T13:45:46.907Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-26T02:24:47.564Z",
+      "by": "journey-dalil",
+      "message": "Teks Arab & arti dilengkapi: QS. Al-Kafirun: 6; QS. Al-Mumtahanah: 8"
     }
   ],
   "note": "Naskah siap diperiksa",
@@ -102,14 +107,16 @@
         "narration": "Untukmu agamamu, dan untukku agamaku.",
         "onScreen": "Untukmu agamamu, dan untukku agamaku.",
         "arabic": "لَكُمْ دِينُكُمْ وَلِيَ دِينِ",
-        "source": "QS. Al-Kafirun: 6"
+        "source": "QS. Al-Kafirun: 6",
+        "translation": "Untukmu agamamu dan untukku agamaku."
       },
       {
         "kind": "verse",
         "narration": "Di ayat lain, Allah tidak melarang kita berbuat baik dan adil. Yaitu kepada mereka yang tidak memerangi kita karena agama. Juga tidak mengusir kita dari rumah kita. Allah menyukai orang yang adil.",
         "onScreen": "Allah tidak melarang kita berbuat baik kepada mereka",
         "arabic": "لَا يَنْهَاكُمُ اللّٰهُ عَنِ الَّذِيْنَ لَمْ يُقَاتِلُوْكُمْ فِى الدِّيْنِ وَلَمْ يُخْرِجُوْكُمْ مِّنْ دِيَارِكُمْ اَنْ تَبَرُّوْهُمْ وَتُقْسِطُوْٓا اِلَيْهِمْ ۗ اِنَّ اللّٰهَ يُحِبُّ الْمُقْسِطِيْنَ",
-        "source": "QS. Al-Mumtahanah: 8"
+        "source": "QS. Al-Mumtahanah: 8",
+        "translation": "Allah tidak melarang kamu berbuat baik dan berlaku adil terhadap orang-orang yang tidak memerangimu dalam urusan agama dan tidak mengusir kamu dari kampung halamanmu. Sesungguhnya Allah mencintai orang-orang yang berlaku adil."
       },
       {
         "kind": "step",

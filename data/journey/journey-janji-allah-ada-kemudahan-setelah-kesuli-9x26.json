@@ -1,8 +1,8 @@
 {
   "id": "journey-janji-allah-ada-kemudahan-setelah-kesuli-9x26",
-  "status": "needs_review",
+  "status": "ready",
   "created": "2026-12-19T12:29:49.854Z",
-  "updated": "2026-12-25T11:58:01.997Z",
+  "updated": "2026-12-26T11:02:08.891Z",
   "idea": {
     "theme": "janji allah ada kemudahan setelah kesulitan",
     "feeling": "lagi ada di fase sulit ? uda mulai nyerah ? suudzon sama allah ? kenapa ya kok…",
@@ -95,9 +95,63 @@
       "time": "2026-12-25T11:58:01.997Z",
       "by": "video-creator",
       "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-26T02:23:51.985Z",
+      "by": "journey-dalil",
+      "message": "Teks Arab & arti dilengkapi: QS. Asy-Syarh: 5–6; QS. Asy-Syarh: 7–8"
+    },
+    {
+      "time": "2026-12-26T02:40:30.003Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-26T02:40:57.572Z",
+      "by": "video-creator",
+      "message": "Reel & carousel dirender ulang; status tetap"
+    },
+    {
+      "time": "2026-12-26T02:41:27.766Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-26T02:41:27.782Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 0 acara"
+    },
+    {
+      "time": "2026-12-26T10:46:55.469Z",
+      "by": "pemilik",
+      "message": "Disetujui; tayang di YouTube 2026-12-30 05:00; reels sosmed 2026-12-30 malam; carousel 2027-01-02 12:00. Diposting manual sesuai jadwal lalu dicentang"
+    },
+    {
+      "time": "2026-12-26T10:47:19.632Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-29T22:00:00.000Z: https://www.youtube.com/shorts/-AvjzQjLPT4"
+    },
+    {
+      "time": "2026-12-26T10:48:05.416Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-26T10:48:07.275Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
+    },
+    {
+      "time": "2026-12-26T11:02:06.990Z",
+      "by": "drive",
+      "message": "Caption di Google Drive diperbarui"
+    },
+    {
+      "time": "2026-12-26T11:02:08.891Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
     }
   ],
-  "note": "Reel & carousel siap ditonton",
   "script": {
     "title": "Janji Allah: Bersama Kesulitan Ada Kemudahan (Al-Insyirah 5–6), untuk yang sedang ingin menyerah",
     "beats": [
@@ -116,7 +170,8 @@
         "narration": "Tapi dengar janji Allah. Sesungguhnya, bersama kesulitan ada kemudahan. Sesungguhnya, bersama kesulitan ada kemudahan. Allah mengulangnya, dua kali.",
         "onScreen": "Bersama kesulitan, ada kemudahan. Allah mengulangnya dua kali.",
         "arabic": "فَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا ۝ إِنَّ مَعَ ٱلْعُسْرِ يُسْرًا",
-        "source": "QS. Al-Insyirah: 5–6"
+        "source": "QS. Al-Insyirah: 5–6",
+        "translation": "Maka, sesungguhnya beserta kesulitan ada kemudahan. Sesungguhnya beserta kesulitan ada kemudahan."
       },
       {
         "kind": "story",
@@ -182,6 +237,13 @@
         "kind": "body",
         "title": "Jangan suudzon sama Allah",
         "body": "Allah bukan meninggalkanmu. Allah sedang menyiapkanmu, memantaskanmu, dan menunggu waktu yang paling tepat untukmu."
+      },
+      {
+        "kind": "verse",
+        "title": "Bunyi ayatnya",
+        "arabic": "فَاِذَا فَرَغْتَ فَانْصَبْۙ ۝ وَاِلٰى رَبِّكَ فَارْغَبْ",
+        "body": "Apabila engkau telah selesai (dengan suatu kebajikan), teruslah bekerja keras (untuk kebajikan yang lain) dan hanya kepada Tuhanmu berharaplah!",
+        "source": "QS. Asy-Syarh: 7–8"
       },
       {
         "kind": "body",
@@ -341,8 +403,46 @@
       "slide-04.jpg",
       "slide-05.jpg",
       "slide-06.jpg",
-      "slide-07.jpg"
+      "slide-07.jpg",
+      "slide-08.jpg"
     ],
     "carouselZip": "carousel.zip"
+  },
+  "drive": {
+    "folderId": "1CRwko9miYJwqDk--5xpTE7hnhseEpi4y",
+    "url": "https://drive.google.com/drive/folders/1CRwko9miYJwqDk--5xpTE7hnhseEpi4y",
+    "uploadedAt": "2026-12-26T11:02:06.990Z",
+    "files": {
+      "reel.mp4": "1trDm2p31HbldsmDd-MWIJLriic_FLsK3",
+      "slide-01.jpg": "1tdM1Z3gUqQmpL1XwlbY4w4Jdm52sFoRi",
+      "slide-02.jpg": "17_aVFL2dry9dA7ksnlCIn48m2UV8QGAm",
+      "slide-03.jpg": "1wuYVirLjuSJBCUZIo9xgoakp1u1fM6IL",
+      "slide-04.jpg": "1GpfBOopQwirbtRz9G6lVD6nmvz8oE2M3",
+      "slide-05.jpg": "19hIVVAenK9531ueOmGT7GTFnDMoYXTr4",
+      "slide-06.jpg": "16Kun6oVWvzPlvprK4n_97zUgYwwXHfnv",
+      "slide-07.jpg": "12z8_ROR4FtArV-PU5oCN-gTz6-VY93Q0",
+      "slide-08.jpg": "1XTQwsJjJndXmWSb2NHt_EzAzvALhNR1r",
+      "caption.txt": "1jRVIk6pJC8YXwq17otHrvPNECgOuQdvU"
+    }
+  },
+  "calendar": {
+    "events": {
+      "reel": "e8vgcedm427fogepr3mujkvnq8",
+      "reel-tiktok": "vlhit8annc6rlg5srievl6j7ho",
+      "carousel": "nomdfetro00vnohbufvmqd5blg"
+    },
+    "syncedAt": "2026-12-26T11:02:08.891Z"
+  },
+  "scheduledFor": "2026-12-30T05:00",
+  "reelSlot": {
+    "date": "2026-12-30",
+    "plan": "evening"
+  },
+  "carouselAt": "2027-01-02T12:00",
+  "posted": {
+    "youtube": {
+      "at": "2026-12-26T10:47:19.632Z",
+      "url": "https://www.youtube.com/shorts/-AvjzQjLPT4"
+    }
   }
 }

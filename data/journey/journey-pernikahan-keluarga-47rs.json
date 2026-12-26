@@ -1,8 +1,8 @@
 {
   "id": "journey-pernikahan-keluarga-47rs",
-  "status": "needs_review",
+  "status": "ready",
   "created": "2026-12-22T04:20:31.192Z",
-  "updated": "2026-12-25T09:57:57.494Z",
+  "updated": "2026-12-26T11:01:57.338Z",
   "idea": {
     "theme": "pernikahan & keluarga",
     "feeling": "nikah udah beberapa tahun, tapi rumah rasanya dingin. Ngobrol sama suami cuma soal tagihan dan jadwal anak. Aku kangen rumah yang hangat, tapi nggak tahu mulai dari mana",
@@ -64,9 +64,88 @@
       "time": "2026-12-25T09:57:57.494Z",
       "by": "video-creator",
       "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-26T02:24:29.712Z",
+      "by": "journey-dalil",
+      "message": "Teks Arab & arti dilengkapi: QS. Al-Furqan: 74"
+    },
+    {
+      "time": "2026-12-26T02:41:28.870Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-26T02:44:08.620Z",
+      "by": "animator",
+      "message": "Carousel doodle gagal, memakai slide sederhana: FAILED: Chrome DevTools WebSocket did not open within 15 s"
+    },
+    {
+      "time": "2026-12-26T02:44:22.274Z",
+      "by": "video-creator",
+      "message": "Reel & carousel dirender ulang; status tetap"
+    },
+    {
+      "time": "2026-12-26T02:44:59.368Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-26T02:44:59.383Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 0 acara"
+    },
+    {
+      "time": "2026-12-26T02:47:41.272Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-26T02:47:50.451Z",
+      "by": "video-creator",
+      "message": "Reel & carousel dirender ulang; status tetap"
+    },
+    {
+      "time": "2026-12-26T02:48:25.188Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-26T02:48:25.202Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 0 acara"
+    },
+    {
+      "time": "2026-12-26T10:46:24.531Z",
+      "by": "pemilik",
+      "message": "Disetujui; tayang di YouTube 2026-12-29 05:00; reels sosmed 2026-12-29 malam; carousel 2027-01-01 12:00. Diposting manual sesuai jadwal lalu dicentang"
+    },
+    {
+      "time": "2026-12-26T10:46:49.368Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-28T22:00:00.000Z: https://www.youtube.com/shorts/kSJ_MFR_2fA"
+    },
+    {
+      "time": "2026-12-26T10:47:20.152Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-26T10:47:23.866Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
+    },
+    {
+      "time": "2026-12-26T11:01:55.787Z",
+      "by": "drive",
+      "message": "Caption di Google Drive diperbarui"
+    },
+    {
+      "time": "2026-12-26T11:01:57.338Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
     }
   ],
-  "note": "Reel & carousel siap ditonton",
   "script": {
     "title": "Rumah terasa dingin, obrolan dengan pasangan cuma soal tagihan: doa penyejuk mata (QS. Al-Furqan: 74)",
     "beats": [
@@ -85,7 +164,8 @@
         "narration": "Allah mengabadikan doa hamba-hamba Yang Maha Pengasih. Ya Tuhan kami, jadikan pasangan dan anak kami penyejuk mata. Jadikan kami teladan, bagi orang yang bertakwa.",
         "onScreen": "Doa hamba pilihan Allah: pasangan dan anak, penyejuk mata.",
         "arabic": "وَالَّذِينَ يَقُولُونَ رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا",
-        "source": "QS. Al-Furqan: 74"
+        "source": "QS. Al-Furqan: 74",
+        "translation": "Dan, orang-orang yang berkata, “Wahai Tuhan kami, anugerahkanlah kepada kami penyejuk mata dari pasangan dan keturunan kami serta jadikanlah kami sebagai pemimpin bagi orang-orang yang bertakwa.”"
       },
       {
         "kind": "story",
@@ -312,5 +392,42 @@
       "slide-08.jpg"
     ],
     "carouselZip": "carousel.zip"
+  },
+  "drive": {
+    "folderId": "1sOLk9xAdJcfTcp9z2mVYQ18IRsigoX28",
+    "url": "https://drive.google.com/drive/folders/1sOLk9xAdJcfTcp9z2mVYQ18IRsigoX28",
+    "uploadedAt": "2026-12-26T11:01:55.787Z",
+    "files": {
+      "reel.mp4": "1zU0eLylP0TZoYZDqdb0_LP7tKKZLKWKF",
+      "slide-01.jpg": "1jrM6KpYtseNnn8A7Hxa462NuIL8lwFyL",
+      "slide-02.jpg": "1VAE9EB3f-q6_Wumd-n-UmV6qUakiv7QC",
+      "slide-03.jpg": "1BDkr_Qy1xtPB6OKTMpYJitWenWsTjtfr",
+      "slide-04.jpg": "18xZSNs8kKSLMaSROEgYgozbSJkSunlYQ",
+      "slide-05.jpg": "1iiagjqb11VcbjAFqtQyslaAZvack8-PV",
+      "slide-06.jpg": "1VdAEgGpUbFrKoX3pqflkk6w3u9SRhPK_",
+      "slide-07.jpg": "1_5Cj1H06Wtd6raCa7PGKf0nnkQIPYq_j",
+      "slide-08.jpg": "1jJbffbOoZcjjoYj8El7kGkBOzhVibgPz",
+      "caption.txt": "1NLy4ULd-Q34bMljAVJNU0D43mJJit4pX"
+    }
+  },
+  "calendar": {
+    "events": {
+      "reel": "u9100f0p0itimdpfpq0i4vcpj8",
+      "reel-tiktok": "vitsh7126m0t0sj3l0c63rcbqo",
+      "carousel": "kjsp49b4t1ijaqn5n0dobri2a8"
+    },
+    "syncedAt": "2026-12-26T11:01:57.338Z"
+  },
+  "scheduledFor": "2026-12-29T05:00",
+  "reelSlot": {
+    "date": "2026-12-29",
+    "plan": "evening"
+  },
+  "carouselAt": "2027-01-01T12:00",
+  "posted": {
+    "youtube": {
+      "at": "2026-12-26T10:46:49.368Z",
+      "url": "https://www.youtube.com/shorts/kSJ_MFR_2fA"
+    }
   }
 }

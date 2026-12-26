@@ -2,7 +2,7 @@
   "id": "journey-istiqamah-futur-b25o",
   "status": "needs_script_approval",
   "created": "2026-12-24T01:13:13.644Z",
-  "updated": "2026-12-25T10:01:18.766Z",
+  "updated": "2026-12-26T02:23:42.258Z",
   "idea": {
     "theme": "istiqamah & futur",
     "feeling": "Ramadan kemarin bisa khatam, tiap malam tarawih, subuh ke masjid. Sekarang mushaf cuma nangkring di rak, buka satu halaman sehari pun nggak. Tiap lihat rak itu rasanya malu, terus mikir 'ya udah, nanti aja tunggu Ramadan lagi'.",
@@ -34,6 +34,11 @@
       "time": "2026-12-25T10:01:18.766Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-26T02:23:42.255Z",
+      "by": "journey-dalil",
+      "message": "Teks Arab & arti dilengkapi: HR. Bukhari no. 1152 dan Muslim no. 1159"
     }
   ],
   "note": "Naskah siap diperiksa",
@@ -130,6 +135,13 @@
         "body": "\"Amal yang paling dicintai Allah adalah yang paling rutin dikerjakan, walaupun sedikit.\"",
         "arabic": "أَحَبُّ الْأَعْمَالِ إِلَى اللهِ أَدْوَمُهَا وَإِنْ قَلَّ",
         "source": "HR. Bukhari no. 6464 dan Muslim no. 783"
+      },
+      {
+        "kind": "verse",
+        "title": "Bunyi haditsnya",
+        "arabic": "يَا عَبْدَ اللَّهِ، لاَ تَكُنْ مِثْلَ فُلاَنٍ، كَانَ يَقُومُ اللَّيْلَ فَتَرَكَ قِيَامَ اللَّيْلِ",
+        "body": "Wahai Abdullah, janganlah kamu seperti si fulan. Dulu ia biasa shalat malam, lalu ia meninggalkan shalat malam.",
+        "source": "HR. Bukhari no. 1152 dan Muslim no. 1159"
       },
       {
         "kind": "body",

@@ -1,0 +1,240 @@
+{
+  "id": "journey-asbabun-nuzul-yuoq",
+  "status": "needs_script_approval",
+  "created": "2026-12-26T09:58:57.242Z",
+  "updated": "2026-12-26T10:02:37.871Z",
+  "idea": {
+    "theme": "asbabun nuzul",
+    "feeling": "Shalat jalan, Al-Fatihah kebaca cepat banget kayak hafalan otomatis, pikiran ke cucian atau kerjaan. Salam, terus mikir: \"Tadi aku baca apa aja ya? Sebenarnya Allah dengar nggak sih bacaanku yang buru-buru gitu?\"",
+    "angle": "Masalahnya sehari-hari: kita membaca Al-Fatihah 17 kali sehari, tapi sering cepat-cepat dan pikirannya ke tempat lain. Ternyata Nabi ﷺ menceritakan bahwa Allah berfirman: \"Aku membagi shalat (Al-Fatihah) antara Aku dan hamba-Ku menjadi dua bagian. Hamba-Ku akan mendapat apa yang ia minta.\" Jadi Al-Fatihah adalah percakapan, dan Allah menjawab setiap ayatnya. Saat kita membaca \"Alhamdulillahi rabbil 'alamin\", Allah menjawab, \"Hamba-Ku memuji-Ku.\" Saat kita membaca \"Ar-Rahmanir Rahim\", Allah menjawab, \"Hamba-Ku menyanjung-Ku.\" Saat kita membaca \"Maliki yaumid din\", Allah menjawab, \"Hamba-Ku mengagungkan-Ku.\" Saat kita membaca \"Iyyaka na'budu wa iyyaka nasta'in\", Allah menjawab, \"Ini antara Aku dan hamba-Ku, dan hamba-Ku akan mendapat apa yang ia minta.\" Saat kita membaca \"Ihdinash shirathal mustaqim\" sampai akhir, Allah menjawab, \"Ini untuk hamba-Ku, dan hamba-Ku akan mendapat apa yang ia minta.\" Pelajarannya: kita tidak sedang membaca sendirian, kita sedang dijawab. Langkah yang bisa dicoba hari ini: di shalat berikutnya, berhenti sebentar di ujung setiap ayat Al-Fatihah. Ini memang sunnah Nabi, yang membaca Al-Fatihah ayat demi ayat. Bayangkan Allah sedang menjawabmu. Mulai dari satu shalat saja.",
+    "evidence": "Ayat: QS. Al-Fatihah ayat 2–7 (dari \"Alhamdulillahi rabbil 'alamin\" sampai akhir surat). Hadits qudsi: \"Allah Ta'ala berfirman: Aku membagi shalat antara Aku dan hamba-Ku menjadi dua bagian, dan hamba-Ku akan mendapat apa yang ia minta...\" lalu disebutkan jawaban Allah untuk setiap ayat (HR. Muslim no. 395, dari Abu Hurairah). Hadits ini juga dibahas dalam Tafsir Ibnu Katsir pada QS. Al-Fatihah. Sunnah membaca Al-Fatihah ayat demi ayat dengan berhenti di setiap ujung ayat: hadits Ummu Salamah (HR. Abu Dawud no. 4001 dan Tirmidzi no. 2927, dishahihkan Al-Albani). Al-Fatihah tidak punya asbabun nuzul shahih yang khusus, jadi episode ini tidak memakai sebab turun."
+  },
+  "log": [
+    {
+      "time": "2026-12-26T09:58:57.242Z",
+      "by": "pemilik",
+      "message": "Ide: Asbabun nuzul surat Al-Fatihah"
+    },
+    {
+      "time": "2026-12-26T09:58:57.273Z",
+      "by": "pemilik",
+      "message": "Diminta dari daftar surat; mencari riwayatnya"
+    },
+    {
+      "time": "2026-12-26T09:59:07.053Z",
+      "by": "riset",
+      "message": "Mencari riwayat asbabun nuzul surat Al-Fatihah"
+    },
+    {
+      "time": "2026-12-26T09:59:27.318Z",
+      "by": "riset",
+      "message": "Tidak ada riwayat shahih yang bisa dipakai; memakai kisah di ayat 2–7"
+    },
+    {
+      "time": "2026-12-26T09:59:27.355Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-26T10:01:21.437Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-26T10:02:37.871Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    }
+  ],
+  "asbab": {
+    "surah": 1,
+    "kind": "kisah",
+    "verses": "2–7",
+    "texts": [
+      {
+        "label": "QS. Al-Fatihah: 2",
+        "arabic": "اَلْحَمْدُ لِلّٰهِ رَبِّ الْعٰلَمِيْنَۙ",
+        "indonesian": "Segala puji bagi Allah, Tuhan semesta alam"
+      },
+      {
+        "label": "QS. Al-Fatihah: 3",
+        "arabic": "الرَّحْمٰنِ الرَّحِيْمِۙ",
+        "indonesian": "Yang Maha Pengasih lagi Maha Penyayang,"
+      },
+      {
+        "label": "QS. Al-Fatihah: 4",
+        "arabic": "مٰلِكِ يَوْمِ الدِّيْنِۗ",
+        "indonesian": "Pemilik hari Pembalasan."
+      },
+      {
+        "label": "QS. Al-Fatihah: 5",
+        "arabic": "اِيَّاكَ نَعْبُدُ وَاِيَّاكَ نَسْتَعِيْنُۗ",
+        "indonesian": "Hanya kepada Engkaulah kami menyembah dan hanya kepada Engkaulah kami memohon pertolongan."
+      },
+      {
+        "label": "QS. Al-Fatihah: 6",
+        "arabic": "اِهْدِنَا الصِّرَاطَ الْمُسْتَقِيْمَۙ",
+        "indonesian": "Bimbinglah kami ke jalan yang lurus,"
+      },
+      {
+        "label": "QS. Al-Fatihah: 7",
+        "arabic": "صِرَاطَ الَّذِيْنَ اَنْعَمْتَ عَلَيْهِمْ ەۙ غَيْرِ الْمَغْضُوْبِ عَلَيْهِمْ وَلَا الضَّاۤلِّيْنَ ࣖ",
+        "indonesian": "(yaitu) jalan orang-orang yang telah Engkau beri nikmat, bukan (jalan) mereka yang dimurkai dan bukan (pula jalan) orang-orang yang sesat."
+      }
+    ]
+  },
+  "note": "Naskah siap diperiksa",
+  "script": {
+    "title": "Kisah Surat Al-Fatihah: setiap ayat yang kita baca dalam shalat dijawab Allah (HR. Muslim 395)",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Al-Fatihah kamu baca tujuh belas kali sehari. Tahu nggak, setiap ayatnya dijawab Allah?",
+        "onScreen": "Setiap ayat Al-Fatihah yang kamu baca, dijawab Allah"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Tapi bacanya sering ngebut, pikiran ke cucian dan kerjaan.",
+        "onScreen": "Salam… lalu bingung, \"Tadi aku baca apa aja, ya?\""
+      },
+      {
+        "kind": "story",
+        "narration": "Nabi bercerita, Allah berfirman, Aku membagi shalat antara Aku dan hamba-Ku. Hamba-Ku akan mendapat yang ia minta.",
+        "onScreen": "Al-Fatihah bukan hafalan. Al-Fatihah itu percakapan.",
+        "arabic": "قَسَمْتُ الصَّلَاةَ بَيْنِي وَبَيْنَ عَبْدِي نِصْفَيْنِ، وَلِعَبْدِي مَا سَأَلَ",
+        "translation": "Aku membagi shalat antara Aku dan hamba-Ku menjadi dua bagian, dan hamba-Ku akan mendapat apa yang ia minta.",
+        "source": "HR. Muslim no. 395, dari Abu Hurairah"
+      },
+      {
+        "kind": "story",
+        "narration": "Saat kamu memuji Allah, Tuhan semesta alam, Allah menjawab, hamba-Ku memuji-Ku. Saat kamu menyebut Maha Pengasih, Maha Penyayang, Allah menjawab, hamba-Ku menyanjung-Ku. Saat kamu menyebut Pemilik hari pembalasan, Allah menjawab, hamba-Ku mengagungkan-Ku.",
+        "onScreen": "\"Hamba-Ku memuji-Ku… menyanjung-Ku… mengagungkan-Ku.\"",
+        "arabic": "حَمِدَنِي عَبْدِي ... أَثْنَى عَلَيَّ عَبْدِي ... مَجَّدَنِي عَبْدِي",
+        "translation": "Hamba-Ku memuji-Ku ... Hamba-Ku menyanjung-Ku ... Hamba-Ku mengagungkan-Ku.",
+        "source": "HR. Muslim no. 395, dari Abu Hurairah; QS. Al-Fatihah: 2–4"
+      },
+      {
+        "kind": "verse",
+        "narration": "Lalu kamu berkata, hanya kepada Engkau kami menyembah. Hanya kepada Engkau kami minta tolong. Allah menjawab, ini antara Aku dan hamba-Ku. Hamba-Ku akan mendapat yang ia minta.",
+        "onScreen": "Hanya kepada Allah kita menyembah dan minta tolong",
+        "arabic": "اِيَّاكَ نَعْبُدُ وَاِيَّاكَ نَسْتَعِيْنُۗ",
+        "translation": "Hanya kepada Engkaulah kami menyembah dan hanya kepada Engkaulah kami memohon pertolongan.",
+        "source": "QS. Al-Fatihah: 5; HR. Muslim no. 395"
+      },
+      {
+        "kind": "step",
+        "narration": "Saat kamu minta ditunjukkan jalan yang lurus, Allah menjawab, ini untuk hamba-Ku. Ia akan mendapat yang ia minta. Shalat berikutnya, coba berhenti di ujung tiap ayat. Begitu cara Nabi membaca. Mulai dari satu shalat saja.",
+        "onScreen": "Shalat berikutnya: berhenti sebentar di ujung tiap ayat",
+        "arabic": "هَذَا لِعَبْدِي وَلِعَبْدِي مَا سَأَلَ ... يُقَطِّعُ قِرَاءَتَهُ آيَةً آيَةً",
+        "translation": "Ini untuk hamba-Ku, dan hamba-Ku akan mendapat apa yang ia minta ... Beliau memotong bacaannya ayat demi ayat.",
+        "source": "HR. Muslim no. 395; HR. Abu Dawud no. 4001 dan Tirmidzi no. 2927, dari Ummu Salamah; dishahihkan Al-Albani"
+      },
+      {
+        "kind": "cta",
+        "narration": "Kamu tidak sedang membaca sendirian. Yuk, bicara kepada Allah dengan tenang.",
+        "onScreen": "Kamu tidak membaca sendirian. Kamu sedang dijawab Allah."
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Allah Ta'ala berfirman: Aku membagi shalat antara Aku dan hamba-Ku menjadi dua bagian, dan hamba-Ku akan mendapat apa yang ia minta. Jika hamba membaca 'Alhamdulillahi rabbil 'alamin', Allah berfirman: Hamba-Ku memuji-Ku. Jika membaca 'Ar-Rahmanir Rahim', Allah berfirman: Hamba-Ku menyanjung-Ku. Jika membaca 'Maliki yaumid din', Allah berfirman: Hamba-Ku mengagungkan-Ku. Jika membaca 'Iyyaka na'budu wa iyyaka nasta'in', Allah berfirman: Ini antara Aku dan hamba-Ku, dan hamba-Ku mendapat apa yang ia minta. Jika membaca 'Ihdinash shirathal mustaqim' sampai akhir, Allah berfirman: Ini untuk hamba-Ku, dan hamba-Ku mendapat apa yang ia minta.",
+        "source": "HR. Muslim no. 395, dari Abu Hurairah (dibahas juga dalam Tafsir Ibnu Katsir, QS. Al-Fatihah)"
+      },
+      {
+        "text": "Segala puji bagi Allah, Tuhan semesta alam, Yang Maha Pengasih lagi Maha Penyayang, Pemilik hari Pembalasan.",
+        "source": "QS. Al-Fatihah: 2–4"
+      },
+      {
+        "text": "Hanya kepada Engkaulah kami menyembah dan hanya kepada Engkaulah kami memohon pertolongan.",
+        "source": "QS. Al-Fatihah: 5"
+      },
+      {
+        "text": "Bimbinglah kami ke jalan yang lurus, (yaitu) jalan orang-orang yang telah Engkau beri nikmat, bukan (jalan) mereka yang dimurkai dan bukan (pula jalan) orang-orang yang sesat.",
+        "source": "QS. Al-Fatihah: 6–7"
+      },
+      {
+        "text": "Ummu Salamah menceritakan bacaan Rasulullah ﷺ: beliau memotong bacaannya ayat demi ayat, berhenti di ujung setiap ayat.",
+        "source": "HR. Abu Dawud no. 4001 dan Tirmidzi no. 2927, dari Ummu Salamah; dishahihkan Al-Albani"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Kisah Surat Al-Fatihah",
+        "body": "Kamu membacanya 17 kali sehari. Tahu nggak, setiap ayatnya dijawab Allah?"
+      },
+      {
+        "kind": "body",
+        "title": "Shalat yang ngebut",
+        "body": "Al-Fatihah kebaca cepat seperti hafalan otomatis. Pikiran ke cucian, ke kerjaan. Salam, lalu bingung: \"Tadi aku baca apa aja, ya? Allah dengar nggak, sih?\""
+      },
+      {
+        "kind": "verse",
+        "title": "Allah membagi shalat",
+        "body": "\"Aku membagi shalat antara Aku dan hamba-Ku menjadi dua bagian, dan hamba-Ku akan mendapat apa yang ia minta.\"",
+        "arabic": "قَسَمْتُ الصَّلَاةَ بَيْنِي وَبَيْنَ عَبْدِي نِصْفَيْنِ، وَلِعَبْدِي مَا سَأَلَ",
+        "source": "HR. Muslim no. 395, dari Abu Hurairah"
+      },
+      {
+        "kind": "body",
+        "title": "Setiap ayat dijawab",
+        "body": "\"Segala puji bagi Allah…\" → \"Hamba-Ku memuji-Ku.\"\n\"Maha Pengasih, Maha Penyayang\" → \"Hamba-Ku menyanjung-Ku.\"\n\"Pemilik hari Pembalasan\" → \"Hamba-Ku mengagungkan-Ku.\"",
+        "source": "HR. Muslim no. 395; QS. Al-Fatihah: 2–4"
+      },
+      {
+        "kind": "verse",
+        "title": "Saat kamu meminta",
+        "body": "Hanya kepada Engkaulah kami menyembah dan hanya kepada Engkaulah kami memohon pertolongan. → \"Ini antara Aku dan hamba-Ku, dan hamba-Ku akan mendapat apa yang ia minta.\"\nBimbinglah kami ke jalan yang lurus… → \"Ini untuk hamba-Ku, dan hamba-Ku akan mendapat apa yang ia minta.\"",
+        "arabic": "اِيَّاكَ نَعْبُدُ وَاِيَّاكَ نَسْتَعِيْنُۗ اِهْدِنَا الصِّرَاطَ الْمُسْتَقِيْمَۙ",
+        "source": "QS. Al-Fatihah: 5–6; HR. Muslim no. 395"
+      },
+      {
+        "kind": "body",
+        "title": "Kamu tidak membaca sendirian",
+        "body": "Kamu sedang dijawab Allah. Sayang kalau percakapan seindah ini kita lewati dengan ngebut."
+      },
+      {
+        "kind": "verse",
+        "title": "Coba hari ini",
+        "body": "Nabi ﷺ memotong bacaannya ayat demi ayat. Di shalat berikutnya, berhenti sebentar di ujung tiap ayat Al-Fatihah. Mulai dari satu shalat saja.",
+        "arabic": "يُقَطِّعُ قِرَاءَتَهُ آيَةً آيَةً",
+        "source": "HR. Abu Dawud no. 4001 dan Tirmidzi no. 2927, dishahihkan Al-Albani"
+      },
+      {
+        "kind": "cta",
+        "body": "Yuk, bicara kepada Allah dengan tenang. Allah sedang mendengar dan menjawab."
+      }
+    ],
+    "caption": "Shalat jalan, Al-Fatihah kebaca cepat banget, pikiran ke cucian atau kerjaan. Salam, lalu bertanya dalam hati: \"Tadi aku baca apa aja, ya? Allah dengar nggak, sih, bacaanku yang buru-buru gitu?\"\n\nNabi ﷺ menceritakan bahwa Allah berfirman: \"Aku membagi shalat antara Aku dan hamba-Ku menjadi dua bagian, dan hamba-Ku akan mendapat apa yang ia minta.\" Setiap ayat Al-Fatihah dijawab Allah: \"Hamba-Ku memuji-Ku… Hamba-Ku menyanjung-Ku… Hamba-Ku mengagungkan-Ku…\" Saat kita membaca \"Iyyaka na'budu wa iyyaka nasta'in\", Allah menjawab, \"Ini antara Aku dan hamba-Ku.\" Saat kita meminta jalan yang lurus sampai akhir surat, Allah menjawab, \"Ini untuk hamba-Ku, dan hamba-Ku akan mendapat apa yang ia minta.\" (HR. Muslim no. 395, dari Abu Hurairah; QS. Al-Fatihah: 2–7)\n\nNabi ﷺ sendiri membaca Al-Fatihah ayat demi ayat, berhenti di ujung setiap ayat (HR. Abu Dawud no. 4001 dan Tirmidzi no. 2927, dishahihkan Al-Albani). Coba di shalat berikutnya, pelan-pelan saja, satu ayat lalu berhenti.\n\nKita tidak sedang membaca sendirian. Semoga Allah menjadikan shalat kita lebih khusyuk, dan memberi kita jalan yang lurus seperti yang kita minta setiap hari.",
+    "hashtags": [
+      "alfatihah",
+      "kisahsurat",
+      "khusyuk",
+      "shalatkhusyuk",
+      "renunganislami",
+      "hadistqudsi",
+      "tadabburquran",
+      "pengingatdiri",
+      "muslimahindonesia",
+      "sholat",
+      "quranindonesia",
+      "nasihatislam",
+      "hijrah",
+      "tasniejourney"
+    ],
+    "shortTitle": "Kisah Surat Al-Fatihah: Setiap Ayat yang Kamu Baca Dijawab Allah",
+    "voice": "female"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "Syariat aman: HR. Muslim no. 395 (hadits qudsi pembagian Al-Fatihah) dan HR. Abu Dawud no. 4001 / Tirmidzi no. 2927 (dishahihkan Al-Albani) sesuai isi dan sumbernya. Ayat inti QS. Al-Fatihah: 5 lengkap dengan Arab dan artinya. Tidak menyebut asbabun nuzul. Narasi tanpa huruf Arab atau transliterasi.",
+      "Hook (opsional): 'tujuh belas kali sehari' lebih tepat ditulis 'minimal tujuh belas kali sehari', karena 17 itu jumlah rakaat shalat fardhu saja.",
+      "CTA (opsional): 'Kamu tidak sedang membaca sendirian' dekat dengan template 'kamu tidak sendirian'. Masih sesuai isi, tapi pertimbangkan: 'Allah sedang menjawabmu. Yuk, bicara kepada Allah dengan tenang.'",
+      "Beat story kedua: tiga pasang ayat dan jawaban berturut-turut. Pastikan teks layar berganti per pasangan supaya mudah diikuti.",
+      "Slide 5: judul 'Saat kamu meminta' kurang pas untuk ayat 5 (menyembah dan minta tolong). Saran: 'Saat kamu menyembah dan meminta'."
+    ]
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "id": "journey-panjang-prasangka-perempuan-itu-bisikan-z5tm",
+  "status": "needs_script_approval",
+  "format": "long",
+  "sourceId": "journey-prasangka-perempuan-itu-bisikan-setan-lwcy",
+  "created": "2026-12-26T02:31:17.818Z",
+  "updated": "2026-12-26T02:35:55.802Z",
+  "idea": {
+    "theme": "prasangka perempuan itu bisikan setan",
+    "feeling": "kadang sebagai perempuan kita cuma berprasangka, misal \"ehh ko si dia sinis ya…",
+    "angle": "",
+    "evidence": "an nas , al falaq",
+    "ownerNotes": "kadang sebagai perempuan kita cuma berprasangka, misal \"ehh ko si dia sinis ya ke aku. perasaan aku ga salah apa-apa\". dan prasangka itu diceritakan kebanyak orang. jadinya fitnah, padahal itu bisikan setan. itulah yang suka menyebabkan permasalahan, pertikaian. makanya yuk jaga perasaan dan lisan kita"
+  },
+  "log": [
+    {
+      "time": "2026-12-26T02:31:17.818Z",
+      "by": "pemilik",
+      "message": "Video YouTube panjang dari reel \"Prasangka \"Kok dia sinis ya sama aku?\" Bisa Jadi Bisikan Setan (An-Nas 4–6)\""
+    },
+    {
+      "time": "2026-12-26T02:31:17.819Z",
+      "by": "pemilik",
+      "message": "Diminta dari halaman reel; mulai ditulis"
+    },
+    {
+      "time": "2026-12-26T02:31:18.822Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-26T02:32:45.533Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-26T02:34:14.868Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-2"
+    },
+    {
+      "time": "2026-12-26T02:35:55.802Z",
+      "by": "orchestrator",
+      "message": "Batas revisi otomatis tercapai — periksa catatan reviewer"
+    }
+  ],
+  "note": "Batas revisi otomatis tercapai — periksa catatan reviewer",
+  "script": {
+    "title": "Prasangka \"Kok dia sinis ya ke aku?\" Bisa Jadi Bisikan Setan — Versi YouTube Panjang (An-Nas, Al-Falaq, Al-Hujurat 12, Kisah Shafiyyah)",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "\"Kok dia sinis ya ke aku?\" Tahan dulu. Bisa jadi itu bisikan setan.",
+        "onScreen": "\"Kok dia sinis ya ke aku?\""
+      },
+      {
+        "kind": "feeling",
+        "narration": "Pagi di kantor, kamu menyapa rekan kerja. Balasannya cuma anggukan, tanpa senyum. Seharian kamu kepikiran. Perasaan aku nggak salah apa-apa, deh.",
+        "onScreen": "Disapa, cuma mengangguk. Seharian kepikiran."
+      },
+      {
+        "kind": "feeling",
+        "narration": "Atau di grup arisan. Kamu kirim kabar, semua membalas. Kecuali satu orang yang biasanya paling ramah. Pesanmu cuma dibaca. Lalu muncul tebakan: jangan-jangan dia nggak suka sama aku.",
+        "onScreen": "Semua membalas, kecuali satu orang. Langsung menebak-nebak."
+      },
+      {
+        "kind": "feeling",
+        "narration": "Lalu kita cerita ke satu teman. Katanya cuma curhat. Teman itu cerita lagi ke yang lain. Seminggu kemudian, yang beredar bukan lagi \"kayaknya\". Sudah jadi \"dia memang sinis\". Dugaan berubah jadi fitnah.",
+        "onScreen": "Dari \"kayaknya\" jadi \"memang\". Dugaan berubah jadi fitnah."
+      },
+      {
+        "kind": "feeling",
+        "narration": "Padahal mungkin dia sedang sakit kepala. Mungkin anaknya rewel semalaman. Kita tidak pernah bertanya. Kita langsung menyimpulkan, lalu menyebarkan.",
+        "onScreen": "Kita tidak bertanya. Kita langsung menyimpulkan."
+      },
+      {
+        "kind": "verse",
+        "narration": "Allah sudah mengingatkan soal ini. Wahai orang-orang yang beriman, jauhi banyak prasangka. Karena sebagian prasangka itu dosa.",
+        "onScreen": "Jauhi banyak prasangka. Sebagiannya dosa.",
+        "arabic": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱجْتَنِبُوا۟ كَثِيرًا مِّنَ ٱلظَّنِّ إِنَّ بَعْضَ ٱلظَّنِّ إِثْمٌ",
+        "translation": "Wahai orang-orang yang beriman! Jauhilah banyak dari prasangka, sesungguhnya sebagian prasangka itu dosa.",
+        "source": "QS. Al-Hujurat: 12"
+      },
+      {
+        "kind": "verse",
+        "narration": "Nabi juga berpesan dengan tegas. Hati-hati dengan prasangka. Karena prasangka adalah omongan yang paling dusta.",
+        "onScreen": "Prasangka adalah omongan yang paling dusta.",
+        "arabic": "إِيَّاكُمْ وَالظَّنَّ، فَإِنَّ الظَّنَّ أَكْذَبُ الْحَدِيثِ",
+        "translation": "Jauhilah oleh kalian prasangka, karena prasangka adalah ucapan yang paling dusta.",
+        "source": "HR. Bukhari no. 6066 dan Muslim no. 2563, dari Abu Hurairah"
+      },
+      {
+        "kind": "story",
+        "narration": "Lalu dari mana bisikan curiga itu datang? Surat terakhir Al-Qur'an menyebut salah satu sumbernya. Surat pendek yang sering kita baca, tapi jarang kita renungkan.",
+        "onScreen": "Dari mana bisikan curiga datang?"
+      },
+      {
+        "kind": "verse",
+        "narration": "Kita diajarkan berlindung dari kejahatan bisikan yang bersembunyi. Bisikan itu masuk ke dalam dada manusia. Datangnya dari golongan jin, dan juga dari manusia.",
+        "onScreen": "Bisikan yang bersembunyi, masuk ke dalam dada manusia.",
+        "arabic": "مِن شَرِّ ٱلْوَسْوَاسِ ٱلْخَنَّاسِ ۝ ٱلَّذِى يُوَسْوِسُ فِى صُدُورِ ٱلنَّاسِ ۝ مِنَ ٱلْجِنَّةِ وَٱلنَّاسِ",
+        "translation": "Dari kejahatan (bisikan) setan yang bersembunyi, yang membisikkan (kejahatan) ke dalam dada manusia, dari (golongan) jin dan manusia.",
+        "source": "QS. An-Nas: 4–6"
+      },
+      {
+        "kind": "story",
+        "narration": "Bisikan itu menunggu di hati kita. Saat kita lalai, ia berbisik. Saat kita ingat Allah, ia mundur dan bersembunyi. Jadi, tidak semua yang terlintas di hati itu kebenaran.",
+        "onScreen": "Tidak semua yang terlintas di hati itu kebenaran.",
+        "source": "Tafsir Ibnu Katsir, QS. An-Nas: 4"
+      },
+      {
+        "kind": "story",
+        "narration": "Ada kisah nyata soal ini. Nabi sedang i'tikaf, berdiam di masjid untuk ibadah. Istrinya, Shafiyyah, datang menjenguk di malam hari. Saat Shafiyyah pulang, Nabi ikut mengantarnya.",
+        "onScreen": "Suatu malam, Nabi mengantar istrinya pulang.",
+        "source": "HR. Bukhari no. 2035 dan Muslim no. 2175, dari Shafiyyah binti Huyay"
+      },
+      {
+        "kind": "story",
+        "narration": "Dua orang sahabat dari Anshar lewat, lalu mempercepat langkah. Nabi memanggil mereka. \"Pelan-pelan saja. Ini Shafiyyah, istriku.\" Mereka berkata, \"Subhanallah, wahai Rasulullah.\"",
+        "onScreen": "\"Pelan-pelan saja. Ini Shafiyyah, istriku.\"",
+        "source": "HR. Bukhari no. 2035 dan Muslim no. 2175, dari Shafiyyah binti Huyay"
+      },
+      {
+        "kind": "verse",
+        "narration": "Nabi menjelaskan alasannya. Setan bisa menjangkau manusia sejauh aliran darahnya. Nabi khawatir setan melempar sesuatu ke hati mereka berdua.",
+        "onScreen": "Setan menjangkau manusia sejauh aliran darahnya.",
+        "arabic": "إِنَّ الشَّيْطَانَ يَبْلُغُ مِنَ الإِنْسَانِ مَبْلَغَ الدَّمِ، وَإِنِّي خَشِيتُ أَنْ يَقْذِفَ فِي قُلُوبِكُمَا شَيْئًا",
+        "translation": "Sesungguhnya setan menjangkau manusia sejauh aliran darah, dan aku khawatir setan melemparkan sesuatu ke dalam hati kalian berdua.",
+        "source": "HR. Bukhari no. 2035 dan Muslim no. 2175, dari Shafiyyah binti Huyay"
+      },
+      {
+        "kind": "story",
+        "narration": "Nabi saja khawatir setan menanam curiga. Apalagi soal rekan kerja kita. Nabi tidak membiarkan dugaan tumbuh. Nabi langsung meluruskannya. Yang terasa di hati, belum tentu terjadi.",
+        "onScreen": "Yang terasa di hati, belum tentu terjadi."
+      },
+      {
+        "kind": "verse",
+        "narration": "Dan saat lidah sudah gatal ingin cerita, ingat pesan Nabi. Siapa yang beriman kepada Allah dan hari akhir, berkatalah yang baik. Atau diam.",
+        "onScreen": "Berkata yang baik, atau diam.",
+        "arabic": "مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ",
+        "translation": "Barang siapa beriman kepada Allah dan hari akhir, hendaklah ia berkata baik atau diam.",
+        "source": "HR. Bukhari no. 6018 dan Muslim no. 47, dari Abu Hurairah"
+      },
+      {
+        "kind": "step",
+        "narration": "Pertama, saat prasangka muncul, jangan diceritakan dulu. Tidak ke teman, tidak ke grup, tidak ke status. Biarkan berhenti di kamu.",
+        "onScreen": "1. Jangan diceritakan. Biarkan berhenti di kamu."
+      },
+      {
+        "kind": "step",
+        "narration": "Kedua, baca Al-Falaq dan An-Nas pelan-pelan. Minta Allah melindungimu dari keburukan semua makhluk-Nya. Minta Allah, Tuhannya seluruh manusia, menjaga hatimu dari bisikan itu.",
+        "onScreen": "2. Baca Al-Falaq dan An-Nas. Minta Allah menjaga hati.",
+        "arabic": "قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ ۝ مِن شَرِّ مَا خَلَقَ ۝ قُلْ أَعُوذُ بِرَبِّ ٱلنَّاسِ ۝ مَلِكِ ٱلنَّاسِ ۝ إِلَٰهِ ٱلنَّاسِ",
+        "translation": "Katakanlah, \"Aku berlindung kepada Tuhan yang (menguasai) subuh (fajar), dari kejahatan (makhluk yang) Allah ciptakan.\" Katakanlah, \"Aku berlindung kepada Tuhannya manusia, Raja manusia, sembahan manusia.\"",
+        "source": "QS. Al-Falaq: 1–2; QS. An-Nas: 1–3"
+      },
+      {
+        "kind": "step",
+        "narration": "Ketiga, carikan alasan baik untuknya. Mungkin dia capek. Mungkin ada masalah di rumahnya. Satu alasan baik bisa memadamkan satu prasangka.",
+        "onScreen": "3. Satu alasan baik memadamkan satu prasangka."
+      },
+      {
+        "kind": "step",
+        "narration": "Keempat, kalau masih mengganjal, tanya langsung dengan lembut. \"Kamu lagi capek, ya?\" Kalau terlanjur cerita, bilang ke temanmu bahwa itu cuma dugaanmu.",
+        "onScreen": "4. Tanya langsung. Terlanjur cerita? Luruskan."
+      },
+      {
+        "kind": "cta",
+        "narration": "Yuk, jaga perasaan dan lisan kita. Saat hati mulai menebak-nebak, kembalikan kepada Allah. Allah yang paling tahu isi hati setiap orang.",
+        "onScreen": "Jaga perasaan, jaga lisan. Kembalikan hati kepada Allah."
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Wahai orang-orang yang beriman! Jauhilah banyak dari prasangka, sesungguhnya sebagian prasangka itu dosa.",
+        "source": "QS. Al-Hujurat: 12"
+      },
+      {
+        "text": "Jauhilah oleh kalian prasangka, karena prasangka adalah ucapan yang paling dusta.",
+        "source": "HR. Bukhari no. 6066 dan Muslim no. 2563, dari Abu Hurairah"
+      },
+      {
+        "text": "Dari kejahatan (bisikan) setan yang bersembunyi, yang membisikkan (kejahatan) ke dalam dada manusia, dari (golongan) jin dan manusia.",
+        "source": "QS. An-Nas: 4–6"
+      },
+      {
+        "text": "Al-Waswas al-Khannas adalah setan yang bercokol di hati anak Adam; apabila ia lalai, setan membisikkan; apabila ia mengingat Allah, setan bersembunyi (mundur).",
+        "source": "Tafsir Ibnu Katsir, QS. An-Nas: 4 (riwayat dari Ibnu Abbas)"
+      },
+      {
+        "text": "Shafiyyah menjenguk Nabi ﷺ yang sedang i'tikaf, lalu Nabi mengantarnya pulang. Dua orang Anshar lewat dan mempercepat langkah. Nabi bersabda: 'Pelan-pelanlah, ini Shafiyyah binti Huyay.' Mereka berkata: 'Subhanallah, wahai Rasulullah.' Nabi bersabda: 'Sesungguhnya setan menjangkau manusia sejauh aliran darah, dan aku khawatir setan melemparkan sesuatu ke dalam hati kalian berdua.'",
+        "source": "HR. Bukhari no. 2035 dan Muslim no. 2175, dari Shafiyyah binti Huyay"
+      },
+      {
+        "text": "Barang siapa beriman kepada Allah dan hari akhir, hendaklah ia berkata baik atau diam.",
+        "source": "HR. Bukhari no. 6018 dan Muslim no. 47, dari Abu Hurairah"
+      },
+      {
+        "text": "Katakanlah, \"Aku berlindung kepada Tuhan yang (menguasai) subuh (fajar), dari kejahatan (makhluk yang) Allah ciptakan.\"",
+        "source": "QS. Al-Falaq: 1–2"
+      },
+      {
+        "text": "Katakanlah, \"Aku berlindung kepada Tuhannya manusia, Raja manusia, sembahan manusia.\"",
+        "source": "QS. An-Nas: 1–3"
+      }
+    ],
+    "caption": "\"Kok dia sinis ya ke aku? Perasaan aku nggak salah apa-apa.\" Prasangka seperti ini sering muncul diam-diam, di kantor, di grup arisan, atau di grup WhatsApp. Saat kita ceritakan ke orang lain, dugaan kecil itu pelan-pelan berubah jadi fitnah dan pertengkaran.\n\nDari mana prasangka buruk datang, dan bagaimana menghentikannya sebelum jadi fitnah? Allah melarang kita mengikuti banyak prasangka, karena sebagian prasangka itu dosa. Nabi ﷺ menyebut prasangka sebagai omongan yang paling dusta. Surat An-Nas mengajarkan bahwa ada bisikan yang bersembunyi dan masuk ke dalam dada manusia. Bisikan itu mundur saat kita ingat Allah. Ada juga kisah Nabi ﷺ yang mengantar istrinya, Shafiyyah, lalu segera meluruskan agar setan tidak menaruh curiga di hati dua sahabat.\n\nDi akhir video ada empat langkah yang bisa kamu lakukan hari ini: jangan ceritakan dugaanmu dulu, baca Al-Falaq dan An-Nas, carikan alasan baik untuknya, dan tanyakan langsung dengan lembut. Kalau terlanjur bercerita, luruskan bahwa itu hanya dugaan.\n\nSumber dalil:\n- QS. Al-Hujurat: 12\n- QS. An-Nas: 1–6\n- QS. Al-Falaq: 1–2\n- Tafsir Ibnu Katsir, QS. An-Nas: 4\n- HR. Bukhari no. 6066 dan Muslim no. 2563 (prasangka adalah ucapan paling dusta)\n- HR. Bukhari no. 2035 dan Muslim no. 2175 (kisah Shafiyyah binti Huyay)\n- HR. Bukhari no. 6018 dan Muslim no. 47 (berkata baik atau diam)\n\nSemoga Allah menjaga hati kita dari bisikan yang menyesatkan, dan menjaga lisan kita dari menyakiti saudara sendiri. Saat hati mulai menebak-nebak, yuk kembalikan semuanya kepada Allah.",
+    "hashtags": [
+      "prasangka buruk",
+      "suudzon",
+      "husnudzon",
+      "bisikan setan",
+      "surat an nas",
+      "surat al falaq",
+      "tafsir an nas",
+      "al hujurat 12",
+      "menjaga lisan",
+      "fitnah",
+      "renungan islami",
+      "nasihat islami",
+      "muslimah",
+      "hadits shahih",
+      "tasniejourney"
+    ],
+    "shortTitle": "\"Kok Dia Sinis ke Aku?\" Prasangka Buruk Bisa Jadi Bisikan Setan | Tafsir An-Nas",
+    "voice": "female",
+    "slides": []
+  },
+  "review": {
+    "decision": "revise",
+    "shariaScore": 9,
+    "shareScore": 7,
+    "notes": [
+      "SYARIAT: Semua dalil yang saya cek sesuai. Al-Hujurat 12, An-Nas 4–6, Al-Falaq 1–2 dan An-Nas 1–3 benar teks dan artinya. Hadits Bukhari 6066/Muslim 2563 (prasangka itu ucapan paling dusta), Bukhari 6018/Muslim 47 (berkata baik atau diam), dan kisah Shafiyyah (Bukhari 2035/Muslim 2175) shahih, dan nomornya benar. Penjelasan Ibnu Katsir dari Ibnu Abbas (setan bercokol di hati, berbisik saat kita lalai, mundur saat kita ingat Allah) juga ada. Tidak ada tafsir karangan, khilafiyah, atau politik.",
+      "SYARIAT (kecil), beat 12: dalam riwayat Bukhari/Muslim dari Shafiyyah, Nabi berkata 'Ini Shafiyyah binti Huyay', bukan 'Ini Shafiyyah, istriku'. Agar setia pada riwayat yang disebut di source, ganti jadi: \"Pelan-pelan saja. Ini Shafiyyah binti Huyay.\" Kalau ingin menjelaskan bahwa ia istri Nabi, sudah cukup dari beat 11.",
+      "VISUAL, beat 11–13: kisahnya melibatkan Nabi, Shafiyyah, dan dua sahabat Anshar. Pastikan tim visual hanya memakai suasana tanpa tokoh, misalnya jalan malam yang kosong, lampu masjid dari jauh, langit, atau teks. Jangan ada siluet orang berjalan berdua, dan jangan ada sosok pria atau wanita.",
+      "HOOK, beat 1: bentuk potongan kutipan sudah dipakai tiga naskah sebelumnya: \"Yah, tempe lagi.\", \"Hidupku gini-gini aja.\", dan \"Anaknya kok kurus?\". Polanya juga sama, yaitu kutipan disusul satu kalimat pembalik. Pakai bentuk lain, misalnya pernyataan yang mengejutkan: \"Satu anggukan tanpa senyum bisa jadi gosip satu kantor.\" (9 kata). Atau pertanyaan tentang kejadian: \"Dia cuma baca chatmu, lalu kamu cerita ke tiga orang?\" Kalimat \"Kok dia sinis ya ke aku?\" pindahkan ke beat 2 sebagai isi pikiran.",
+      "BAHASA, beat 7: 'omongan yang paling dusta' terdengar kaku. Ganti dengan: \"Karena prasangka itu omongan yang paling bohong.\" Teks layar juga ganti: \"Prasangka itu omongan paling bohong.\"",
+      "BAHASA, beat 13: 'menjangkau manusia sejauh aliran darahnya' sulit dipahami sekali dengar. Sederhanakan, tetap setia pada maknanya: \"Kata Nabi, setan bisa masuk ke diri manusia, seperti darah mengalir di tubuh. Nabi khawatir setan menaruh sesuatu yang buruk di hati mereka.\" Teks layar: \"Setan mengalir seperti aliran darah.\"",
+      "ALUR, beat 14: lompatan 'Nabi saja khawatir setan menanam curiga. Apalagi soal rekan kerja kita.' terasa janggal dan bisa disalahpahami. Ganti dengan: \"Dua sahabat terbaik saja dikhawatirkan bisa dibisiki curiga. Apalagi kita, yang sering lalai. Karena itu Nabi langsung meluruskan, tidak membiarkan dugaan tumbuh.\" Lalu tutup dengan kalimat screenshot 'Yang terasa di hati, belum tentu terjadi.'",
+      "BAHASA, beat 15: 'berkatalah yang baik' bahasa kitab. Ganti dengan: \"Siapa yang beriman kepada Allah dan hari akhir, bicaralah yang baik. Kalau tidak bisa, diam.\"",
+      "ISI, beat 8: kalimat 'Surat terakhir Al-Qur'an menyebut salah satu sumbernya' sebaiknya langsung menyebut nama suratnya supaya orang awam paham: \"Surat An-Nas, surat terakhir Al-Qur'an, menjawabnya.\" Al-Falaq juga masih hanya muncul di langkah 2. Kalau ingin sesuai catatan pemilik (An-Nas dan Al-Falaq), tambahkan satu kalimat pendek di beat 17, misalnya: \"Al-Falaq untuk berlindung dari keburukan di luar diri kita. An-Nas untuk berlindung dari bisikan di dalam hati.\" Ini sesuai penjelasan Ibnu Katsir tentang kedua surat.",
+      "YANG SUDAH KUAT, pertahankan: contoh di kantor dan di grup arisan sangat spesifik dan 'ini aku banget'. Beat 4 ('Dari \"kayaknya\" jadi \"memang\"') adalah inti masalah yang kuat untuk 30 detik pertama. Empat langkahnya konkret, dan langkah 4 (meluruskan cerita yang terlanjur tersebar) sangat praktis. Ajakan penutup lembut dan mengembalikan kepada Allah tanpa meminta like, share, atau follow. Tidak ada kalimat template. Suara perempuan cocok dengan materinya. Panjang ±480 kata dalam 20 beat sudah pas untuk video 3–5 menit."
+    ]
+  }
+}

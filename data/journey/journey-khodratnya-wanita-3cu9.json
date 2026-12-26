@@ -2,7 +2,7 @@
   "id": "journey-khodratnya-wanita-3cu9",
   "status": "ready",
   "created": "2026-12-18T12:09:03.681Z",
-  "updated": "2026-12-23T15:02:41.278Z",
+  "updated": "2026-12-26T11:01:42.218Z",
   "idea": {
     "theme": "khodratnya wanita",
     "feeling": "seharusnya wanita itu menutup aurat, menjaga pakaian dan tingkah lakunya. bukan…",
@@ -218,6 +218,26 @@
     },
     {
       "time": "2026-12-23T14:21:35.125Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
+    },
+    {
+      "time": "2026-12-26T10:18:46.914Z",
+      "by": "drive",
+      "message": "Caption di Google Drive diperbarui"
+    },
+    {
+      "time": "2026-12-26T10:18:48.340Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
+    },
+    {
+      "time": "2026-12-26T11:01:40.075Z",
+      "by": "drive",
+      "message": "Caption di Google Drive diperbarui"
+    },
+    {
+      "time": "2026-12-26T11:01:42.218Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 3 acara"
     }
@@ -489,7 +509,7 @@
   "drive": {
     "folderId": "108_ZJcrIpwHcNtywApI6xVtCcCVX0Hfm",
     "url": "https://drive.google.com/drive/folders/108_ZJcrIpwHcNtywApI6xVtCcCVX0Hfm",
-    "uploadedAt": "2026-12-23T14:21:33.306Z",
+    "uploadedAt": "2026-12-26T11:01:40.075Z",
     "files": {
       "reel.mp4": "1XdwSQcf4QzmjWVCQx3e067EdjIWs12TR",
       "slide-01.jpg": "1zS9XTGw-QRCv2myIbVX_Q9c1z5_Jmwxk",
@@ -509,7 +529,7 @@
       "reel-tiktok": "qj41f927scm0mcnu8fvjcfjdmc",
       "carousel": "ifa8fuov54rb1vagvg2fhnp8o4"
     },
-    "syncedAt": "2026-12-23T14:21:35.125Z"
+    "syncedAt": "2026-12-26T11:01:42.217Z"
   },
   "youtubeViews": {
     "count": 0,

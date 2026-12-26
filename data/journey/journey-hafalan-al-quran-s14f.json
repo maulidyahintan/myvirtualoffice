@@ -2,7 +2,7 @@
   "id": "journey-hafalan-al-quran-s14f",
   "status": "ready",
   "created": "2026-12-21T10:55:16.911Z",
-  "updated": "2026-12-24T06:43:58.205Z",
+  "updated": "2026-12-26T11:00:35.155Z",
   "idea": {
     "theme": "hafalan al quran",
     "feeling": "pernah ga sih kamu mikir ? alquran itu pedoman hidup muslim. tapi al quran yg…",
@@ -110,6 +110,26 @@
       "time": "2026-12-24T06:43:56.478Z",
       "by": "spreadsheet",
       "message": "Centang diperbarui dari Google Spreadsheet"
+    },
+    {
+      "time": "2026-12-26T10:17:48.249Z",
+      "by": "drive",
+      "message": "Caption di Google Drive diperbarui"
+    },
+    {
+      "time": "2026-12-26T10:17:50.337Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
+    },
+    {
+      "time": "2026-12-26T11:00:33.005Z",
+      "by": "drive",
+      "message": "Caption di Google Drive diperbarui"
+    },
+    {
+      "time": "2026-12-26T11:00:35.155Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
     }
   ],
   "script": {
@@ -372,7 +392,7 @@
   "drive": {
     "folderId": "1ZvkWK9s1mot_i-_9gQL4Ew_0M-N3x7Fw",
     "url": "https://drive.google.com/drive/folders/1ZvkWK9s1mot_i-_9gQL4Ew_0M-N3x7Fw",
-    "uploadedAt": "2026-12-23T13:58:49.747Z",
+    "uploadedAt": "2026-12-26T11:00:33.005Z",
     "files": {
       "reel.mp4": "1BT-OLQ27ODLq9U85e6iHDYkr0TyZ4slm",
       "slide-01.jpg": "1tGJ3VxW9g41a2p-7vp5xU_c2weah4vSB",
@@ -392,7 +412,7 @@
       "reel-tiktok": "r3s0fperl86pjdrcf6cl2ffrcg",
       "carousel": "cpl49f9g7rav2e43a498ogl35c"
     },
-    "syncedAt": "2026-12-23T13:58:51.338Z"
+    "syncedAt": "2026-12-26T11:00:35.155Z"
   },
   "note": "Reel & carousel dirender ulang; status tetap",
   "youtubeViews": {

@@ -1,8 +1,8 @@
 {
   "id": "hafalan-surat-al-qadr-4d9e",
   "created": "2026-12-25T11:22:29.842Z",
-  "modified": "2026-12-25T11:24:47.685Z",
-  "status": "needs_video_approval",
+  "modified": "2026-12-26T10:29:48.456Z",
+  "status": "scheduled",
   "idea": {
     "title": "Hafalan Surat Al-Qadr",
     "series": "memorization",
@@ -97,9 +97,54 @@
       "time": "2026-12-25T11:24:47.685Z",
       "by": "video-creator",
       "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-26T01:58:00.891Z",
+      "by": "pemilik",
+      "message": "Waktu bacaan dikoreksi manual"
+    },
+    {
+      "time": "2026-12-26T01:58:01.580Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-26T01:59:00.659Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-26T10:29:28.963Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-28 16:00"
+    },
+    {
+      "time": "2026-12-26T10:29:32.947Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-26T10:29:48.068Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Hafalan\""
+    },
+    {
+      "time": "2026-12-26T10:29:48.069Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-28T09:00:00.000Z"
+    },
+    {
+      "time": "2026-12-26T10:29:48.071Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook sebagai video"
+    },
+    {
+      "time": "2026-12-26T10:29:48.456Z",
+      "by": "channel-manager",
+      "message": "Gagal mengirim ke Facebook: Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
     }
   ],
-  "statusNote": "Video siap ditonton & disetujui",
+  "statusNote": "Terjadwal tayang 2026-12-28T09:00:00.000Z",
   "memorization": {
     "surahName": "Al-Qadr",
     "surahMeaning": "Kemuliaan",
@@ -168,7 +213,15 @@
         ]
       }
     ],
-    "segmentEffect": "aresample=48000,asetrate=57082,aresample=48000,atempo=0.71476"
+    "segmentEffect": "aresample=48000,asetrate=57082,aresample=48000,atempo=0.71476",
+    "segmentStarts": [
+      0,
+      6,
+      15,
+      23,
+      30,
+      43
+    ]
   },
   "script": {
     "title": "Hafalan Surat Al-Qadr",
@@ -394,29 +447,39 @@
     "scenes": [
       {
         "start": 5,
-        "duration": 8.266666666666667
+        "duration": 6
       },
       {
-        "start": 13.266666666666667,
-        "duration": 8.733333333333333
+        "start": 11,
+        "duration": 9
       },
       {
-        "start": 22,
-        "duration": 8.266666666666667
+        "start": 20,
+        "duration": 8
       },
       {
-        "start": 30.266666666666666,
-        "duration": 9.166666666666666
+        "start": 28,
+        "duration": 7
       },
       {
-        "start": 39.43333333333333,
-        "duration": 15.7
+        "start": 35,
+        "duration": 13
       },
       {
-        "start": 55.13333333333333,
-        "duration": 7.833333333333333
+        "start": 48,
+        "duration": 14.966666666666667
       }
     ],
-    "time": "2026-12-25T11:24:47.684Z"
+    "time": "2026-12-26T01:59:00.658Z"
+  },
+  "selectedSchedule": "2026-12-28T09:00:00.000Z",
+  "youtube": {
+    "videoId": "pPzGLAVHbrw",
+    "url": "https://www.youtube.com/watch?v=pPzGLAVHbrw",
+    "publishTime": "2026-12-28T09:00:00.000Z",
+    "playlist": {
+      "name": "Hafalan",
+      "id": "PLQpeKIzmWSxQ"
+    }
   }
 }

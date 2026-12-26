@@ -1,0 +1,39 @@
+{
+  "id": "sambung-ad-duha-ayat-4-6-lanjutan-surat--a398",
+  "created": "2026-12-26T01:54:59.794Z",
+  "modified": "2026-12-26T01:54:59.794Z",
+  "status": "idea",
+  "idea": {
+    "title": "Sambung Ad-Duha Ayat 4–6! Lanjutan Surat Penghibur Hati Rasulullah ﷺ",
+    "series": "hafalan",
+    "age": "1-10",
+    "moralMessage": "Allah selalu menjaga kita sejak kecil. Allah melindungi Rasulullah ﷺ ketika yatim, dan Allah juga menyayangi adik-adik.",
+    "format": "short",
+    "reason": "Hafalan Ad-Duha 1–3 adalah video teratas 28 hari terakhir: 9.031 views, ditonton 222%, 27 subscriber baru. Penonton jelas ingin lanjutannya. Kompetitor 'Ummi & dedek' dengan potongan Ad-Duha per beberapa ayat meraih 3.500–6.600 views/hari. Bentuk tantangan dan seri bertahap terbukti menaikkan retensi.",
+    "references": [
+      "Hafalan Ad-Duha Ayat 1–3 (channel kita, videoId 8dev7XU9dkY)",
+      "https://www.youtube.com/watch?v=4dNyaDVU6Ps",
+      "https://www.youtube.com/watch?v=MqmVkJYtF7w",
+      "Sebab turunnya Ad-Duha: HR. Bukhari no. 4950, Muslim no. 1797",
+      "QS. Ad-Duha: 4–6"
+    ],
+    "type": "memorization",
+    "hook": "Ayat 1–3 sudah hafal? Sekarang sambung ayat 4, yuk!",
+    "memorization": {
+      "surah": 93,
+      "surahName": "Ad-Duha",
+      "verseFrom": 4,
+      "verseTo": 6,
+      "repetitions": 2,
+      "basmalah": false
+    }
+  },
+  "revisionCount": 0,
+  "log": [
+    {
+      "time": "2026-12-26T01:54:59.794Z",
+      "by": "riset",
+      "message": "Ide dibuat"
+    }
+  ]
+}

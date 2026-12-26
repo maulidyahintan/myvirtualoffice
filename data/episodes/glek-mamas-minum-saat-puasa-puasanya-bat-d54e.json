@@ -1,7 +1,7 @@
 {
   "id": "glek-mamas-minum-saat-puasa-puasanya-bat-d54e",
   "created": "2026-12-23T01:12:32.592Z",
-  "modified": "2026-12-25T10:59:43.622Z",
+  "modified": "2026-12-26T11:22:45.935Z",
   "status": "needs_audio",
   "idea": {
     "title": "Glek! Mamas Minum Saat Puasa! Puasanya Batal?",
@@ -149,6 +149,41 @@
       "time": "2026-12-25T10:59:43.622Z",
       "by": "pengisi-suara",
       "message": "1 adegan diisi suara AI · berhenti: Semua 2 kunci Gemini sudah habis jatahnya. Jatah suara model cadangan habis hari ini; supaya suara episode ini tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam lagi) · rekam sendiri adegan 2, 3, 4"
+    },
+    {
+      "time": "2026-12-26T10:27:56.577Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-26T10:27:57.433Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 3 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-26T10:28:09.260Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (1/3)"
+    },
+    {
+      "time": "2026-12-26T10:28:21.881Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (2/3)"
+    },
+    {
+      "time": "2026-12-26T10:28:37.542Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (3/3)"
+    },
+    {
+      "time": "2026-12-26T10:28:37.543Z",
+      "by": "pengisi-suara",
+      "message": "3 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-12-26T11:22:45.384Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
     }
   ],
   "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
@@ -401,9 +436,9 @@
   },
   "audioPerScene": [
     "audio/glek-mamas-minum-saat-puasa-puasanya-bat-d54e-adegan-1-ai-my2vp552.wav",
-    null,
-    null,
-    null
+    "audio/glek-mamas-minum-saat-puasa-puasanya-bat-d54e-adegan-2-ai-my4a0ejv.wav",
+    "audio/glek-mamas-minum-saat-puasa-puasanya-bat-d54e-adegan-3-ai-my4a0oac.wav",
+    "audio/glek-mamas-minum-saat-puasa-puasanya-bat-d54e-adegan-4-ai-my4a10de.wav"
   ],
   "sceneOffsets": [
     null,
@@ -413,12 +448,19 @@
   ],
   "aiVoiceScenes": [
     true,
-    false,
-    false,
-    false
+    true,
+    true,
+    true
   ],
   "aiVoiceModels": {
-    "audio/glek-mamas-minum-saat-puasa-puasanya-bat-d54e-adegan-1-ai-my2vp552.wav": "gemini-2.5-flash-preview-tts"
+    "audio/glek-mamas-minum-saat-puasa-puasanya-bat-d54e-adegan-1-ai-my2vp552.wav": "gemini-2.5-flash-preview-tts",
+    "audio/glek-mamas-minum-saat-puasa-puasanya-bat-d54e-adegan-2-ai-my4a0ejv.wav": "gemini-2.5-flash-preview-tts",
+    "audio/glek-mamas-minum-saat-puasa-puasanya-bat-d54e-adegan-3-ai-my4a0oac.wav": "gemini-2.5-flash-preview-tts",
+    "audio/glek-mamas-minum-saat-puasa-puasanya-bat-d54e-adegan-4-ai-my4a10de.wav": "gemini-2.5-flash-preview-tts"
   },
-  "recordingMode": "per-scene"
+  "recordingMode": "per-scene",
+  "newActions": {
+    "seenAt": "2026-12-26T11:22:38.632Z",
+    "handled": []
+  }
 }

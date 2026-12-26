@@ -2,7 +2,7 @@
   "id": "journey-overthinking-cemas-masa-depan-qcuu",
   "status": "posted",
   "created": "2026-12-16T13:19:35.574Z",
-  "updated": "2026-12-23T15:02:41.285Z",
+  "updated": "2026-12-26T10:20:48.126Z",
   "idea": {
     "theme": "overthinking & cemas masa depan",
     "feeling": "aku capek sama pikiranku sendiri. Semua skenario buruk udah kubayangin. Rasanya kayak harus ngatur dan mikirin semuanya sendirian, padahal aku nggak sanggup",
@@ -209,6 +209,11 @@
       "time": "2026-12-23T05:36:19.101Z",
       "by": "spreadsheet",
       "message": "Centang diperbarui dari Google Spreadsheet"
+    },
+    {
+      "time": "2026-12-26T10:20:48.126Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
     }
   ],
   "script": {
@@ -484,7 +489,7 @@
       "reel-tiktok": "rh3sdcpm97t1d7hkhq05gh84fs",
       "carousel": "v7qfi4tp9tcu0e40fvc62th55k"
     },
-    "syncedAt": "2026-12-21T12:45:48.547Z"
+    "syncedAt": "2026-12-26T10:20:48.126Z"
   },
   "note": "Reel & carousel dirender ulang; status tetap",
   "postingPlan": "morning",

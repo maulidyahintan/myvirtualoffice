@@ -1,0 +1,220 @@
+{
+  "id": "journey-panjang-overthinking-cemas-masa-depan-91z5",
+  "status": "needs_script_approval",
+  "format": "long",
+  "sourceId": "journey-overthinking-cemas-masa-depan-qcuu",
+  "created": "2026-12-26T02:38:59.393Z",
+  "updated": "2026-12-26T10:54:29.413Z",
+  "idea": {
+    "theme": "overthinking & cemas masa depan",
+    "feeling": "aku capek sama pikiranku sendiri. Semua skenario buruk udah kubayangin. Rasanya kayak harus ngatur dan mikirin semuanya sendirian, padahal aku nggak sanggup",
+    "angle": "Overthinking sering lahir dari perasaan bahwa semuanya harus kita pegang sendiri. Nabi ﷺ sendiri sering meminta perlindungan Allah dari kecemasan dan kesedihan, juga dari lemah, malas, dan lilitan utang: hal-hal yang memutar pikiran di malam hari. Jadi merasa cemas bukan aib, dan ada tempat untuk membawanya. Merencanakan itu tugas kita, hasilnya urusan Allah. Langkah kecil: setiap kali pikiran mulai berputar, berhenti, tarik napas, lalu baca doa ini pelan.",
+    "evidence": "HR. Bukhari no. 6369, dari Anas bin Malik: Nabi ﷺ sering berdoa, \"Allahumma inni a'udzu bika minal hammi wal hazan, wal 'ajzi wal kasal, wal jubni wal bukhl, wa dhala'id dain, wa ghalabatir rijal\" (Ya Allah, aku berlindung kepada-Mu dari kecemasan dan kesedihan, lemah dan malas, pengecut dan kikir, lilitan utang, dan dikuasai orang lain). Didampingi QS. Ath-Thalaq: 3."
+  },
+  "log": [
+    {
+      "time": "2026-12-26T02:38:59.393Z",
+      "by": "pemilik",
+      "message": "Video YouTube panjang dari reel \"Overthinking & Cemas Masa Depan: Doa \"Jangan Serahkan Aku kepada Diriku Sendiri\" (HR. Abu Dawud 5090)\""
+    },
+    {
+      "time": "2026-12-26T02:38:59.394Z",
+      "by": "pemilik",
+      "message": "Diminta dari halaman reel; mulai ditulis"
+    },
+    {
+      "time": "2026-12-26T02:39:00.522Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-26T02:40:28.359Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-26T02:41:30.917Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-26T10:51:13.917Z",
+      "by": "pemilik",
+      "message": "Dalil diganti: hanya hadits sahih (yang lama hasan)"
+    },
+    {
+      "time": "2026-12-26T10:51:21.554Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-26T10:53:00.288Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-26T10:54:29.413Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    }
+  ],
+  "note": "Naskah siap diperiksa",
+  "script": {
+    "title": "Overthinking & Cemas Masa Depan (Video Panjang): Doa Berlindung dari Kecemasan dan Kesedihan (HR. Bukhari 6369) + QS. Ath-Thalaq: 3",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "\"Besok ke ruangan saya, ya.\" Kepalamu langsung memecat dirimu sendiri. Nabi punya doa untuk pikiran ini.",
+        "onScreen": "\"Besok ke ruangan saya.\" Lalu semalaman tak bisa tidur."
+      },
+      {
+        "kind": "feeling",
+        "narration": "Cuma satu kalimat dari atasan. Tapi sampai malam, kepalamu sudah menyusun semuanya. Ditegur. Dipindah. Dipecat. Lalu cicilan bulan depan bayar pakai apa?",
+        "onScreen": "Satu kalimat dari atasan, lalu semalaman menyusun skenario terburuk."
+      },
+      {
+        "kind": "feeling",
+        "narration": "Atau di rumah. Anak demam sedikit. Kamu sudah membayangkan rumah sakit dan biayanya. Bahkan hal yang tak berani kamu ucapkan. Padahal paginya, dia sudah minta sarapan.",
+        "onScreen": "Anak demam sedikit, pikiranmu sudah sampai ke mana-mana."
+      },
+      {
+        "kind": "feeling",
+        "narration": "Atau ibumu baru cek darah. Hasilnya keluar minggu depan. Belum ada kabar apa-apa. Tapi kamu sudah mencari nama penyakit di internet. Sudah menghitung biaya. Dan diam-diam kamu merasa, semua ini harus kamu atur sendirian.",
+        "onScreen": "Hasil tes ibu belum keluar, kamu sudah mencari nama penyakitnya."
+      },
+      {
+        "kind": "feeling",
+        "narration": "Di situlah lelahnya. Bukan karena masalahnya terlalu besar. Tapi karena kamu merasa semuanya harus kamu pegang. Semua kemungkinan. Semua hasil. Sendirian.",
+        "onScreen": "Yang melelahkan: merasa semuanya harus kamu pegang sendiri."
+      },
+      {
+        "kind": "story",
+        "narration": "Nabi punya satu doa yang sangat sering beliau baca. Anas bin Malik melayani Nabi bertahun-tahun. Setiap kali Nabi singgah, Anas sering mendengar doa ini. Isinya, permintaan perlindungan.",
+        "onScreen": "Doa yang sering dibaca Rasulullah ﷺ",
+        "arabic": "فَكُنْتُ أَخْدُمُ رَسُولَ اللَّهِ ﷺ إِذَا نَزَلَ، فَكُنْتُ أَسْمَعُهُ كَثِيرًا يَقُولُ",
+        "translation": "Aku melayani Rasulullah ﷺ setiap kali beliau singgah, dan aku sering mendengar beliau berdoa.",
+        "source": "HR. Bukhari no. 2893, dari Anas bin Malik"
+      },
+      {
+        "kind": "verse",
+        "narration": "Ya Allah, aku berlindung kepada-Mu dari kecemasan dan kesedihan. Dari lemah dan malas. Dari pengecut dan kikir. Dari lilitan utang, dan dari dikuasai orang lain.",
+        "onScreen": "Ya Allah, aku berlindung kepada-Mu dari kecemasan dan kesedihan.",
+        "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْجُبْنِ وَالْبُخْلِ، وَضَلَعِ الدَّيْنِ، وَغَلَبَةِ الرِّجَالِ",
+        "translation": "Ya Allah, aku berlindung kepada-Mu dari kecemasan dan kesedihan, dari lemah dan malas, dari pengecut dan kikir, dari lilitan utang, dan dari dikuasai orang lain.",
+        "source": "HR. Bukhari no. 6369, dari Anas bin Malik"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Lihat yang pertama Nabi sebut. Kecemasan. Persis yang membuatmu terjaga malam ini. Kalau Nabi saja sering berlindung darinya, berarti cemas bukan aib. Dan ada tempat untuk membawanya.",
+        "onScreen": "Cemas bukan aib. Nabi ﷺ pun sering berlindung darinya."
+      },
+      {
+        "kind": "feeling",
+        "narration": "Perhatikan juga, kecemasan disebut bersama lemah dan malas. Kita sering mengalaminya. Semalaman berpikir, besoknya badan lemas. Pekerjaan malah tertunda. Nabi meminta perlindungan dari semuanya sekaligus.",
+        "onScreen": "Semalaman berpikir, besoknya lemas dan menunda. Nabi ﷺ berlindung dari semuanya."
+      },
+      {
+        "kind": "feeling",
+        "narration": "Ada juga lilitan utang. Cicilan yang tadi terbayang itu pun disebut dalam doa ini. Jadi urusan uang yang bikin susah tidur, layak dibawa kepada Allah.",
+        "onScreen": "Cicilan yang bikin susah tidur pun disebut dalam doa Nabi ﷺ."
+      },
+      {
+        "kind": "feeling",
+        "narration": "Doa ini dimulai dengan memanggil Allah, lalu: aku berlindung kepada-Mu. Bukan, aku akan mengatasinya sendiri. Sejak awal doa, beban itu sudah diserahkan kepada Allah.",
+        "onScreen": "Bukan \"aku atasi sendiri\", tapi \"aku berlindung kepada-Mu\"."
+      },
+      {
+        "kind": "verse",
+        "narration": "Allah juga berjanji di dalam Al-Qur'an. Siapa yang bertawakal kepada Allah, Allah yang mencukupinya. Allah pasti menuntaskan urusan-Nya. Dan Allah sudah menetapkan ukuran untuk segala sesuatu.",
+        "onScreen": "Siapa yang bertawakal kepada Allah, Allah yang mencukupinya.",
+        "arabic": "وَمَن يَتَوَكَّلْ عَلَى ٱللَّهِ فَهُوَ حَسْبُهُۥٓ ۚ إِنَّ ٱللَّهَ بَٰلِغُ أَمْرِهِۦ ۚ قَدْ جَعَلَ ٱللَّهُ لِكُلِّ شَىْءٍ قَدْرًا",
+        "translation": "Siapa yang bertawakal kepada Allah, Allah yang mencukupinya. Allah pasti menuntaskan urusan-Nya. Allah sudah menetapkan ukuran untuk segala sesuatu.",
+        "source": "QS. Ath-Thalaq: 3"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Yang kamu cemaskan semalaman itu, Allah sudah tetapkan ukurannya. Rezekimu. Kesehatan anak dan ibumu. Hasil pertemuan besok. Kamu tidak perlu menulis ulang takdir di kepalamu.",
+        "onScreen": "Kamu tidak perlu menulis ulang takdir di kepalamu."
+      },
+      {
+        "kind": "feeling",
+        "narration": "Merencanakan itu tugasmu. Menentukan hasilnya, itu urusan Allah. Pikiran jadi berputar terus, saat kita mencoba memegang dua-duanya.",
+        "onScreen": "Merencanakan itu tugasmu. Menentukan hasil itu urusan Allah."
+      },
+      {
+        "kind": "step",
+        "narration": "Lalu apa yang bisa kita lakukan malam ini? Pertama, setiap kali pikiran mulai berputar, berhenti sebentar. Tarik napas. Lalu baca doa perlindungan tadi, pelan-pelan, sambil meresapi artinya.",
+        "onScreen": "Pikiran mulai berputar? Berhenti, tarik napas, baca doa ini pelan."
+      },
+      {
+        "kind": "step",
+        "narration": "Kedua, ambil kertas. Tulis semua yang kamu cemaskan. Lalu pisahkan. Mana yang bisa kamu kerjakan besok. Mana yang memang bukan di tanganmu. Yang kedua, serahkan kepada Allah.",
+        "onScreen": "Tulis cemasmu. Pisahkan: yang bisa kamu kerjakan, dan yang kamu serahkan."
+      },
+      {
+        "kind": "step",
+        "narration": "Ketiga, besok kerjakan satu hal kecil yang memang bisa. Telepon ibumu dan temani dia. Bawa anak periksa. Siapkan catatan sebelum ke ruangan atasan. Tawakal tetap berjalan sambil berusaha.",
+        "onScreen": "Besok, kerjakan satu hal kecil yang memang ada di tanganmu."
+      },
+      {
+        "kind": "step",
+        "narration": "Keempat, jangan cari-cari kemungkinan buruk di internet tengah malam. Taruh HP-nya. Ambil wudhu. Lalu ceritakan semuanya kepada Allah, dengan bahasamu sendiri.",
+        "onScreen": "Taruh HP. Ambil wudhu. Ceritakan semuanya kepada Allah."
+      },
+      {
+        "kind": "cta",
+        "narration": "Malam ini, letakkan beban itu pelan-pelan. Kamu tidak harus memegang semuanya. Berlindunglah kepada Allah, karena Allah yang mencukupi urusanmu.",
+        "onScreen": "Letakkan bebanmu. Allah yang mencukupi urusanmu."
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Dari Anas bin Malik radhiyallahu 'anhu, Nabi ﷺ biasa berdoa: \"Allahumma inni a'udzu bika minal hammi wal hazan, wal 'ajzi wal kasal, wal jubni wal bukhl, wa dhala'id dain, wa ghalabatir rijal\" (Ya Allah, aku berlindung kepada-Mu dari kecemasan dan kesedihan, dari lemah dan malas, dari pengecut dan kikir, dari lilitan utang, dan dari dikuasai orang lain).",
+        "source": "HR. Bukhari no. 6369, dari Anas bin Malik"
+      },
+      {
+        "text": "Anas bin Malik radhiyallahu 'anhu berkata: \"Aku melayani Rasulullah ﷺ setiap kali beliau singgah, dan aku sering mendengar beliau berdoa: Ya Allah, aku berlindung kepada-Mu dari kecemasan dan kesedihan...\"",
+        "source": "HR. Bukhari no. 2893, dari Anas bin Malik"
+      },
+      {
+        "text": "\"Siapa yang bertawakal kepada Allah, Allah yang mencukupinya. Allah pasti menuntaskan urusan-Nya. Allah sudah menetapkan ukuran untuk segala sesuatu.\"",
+        "source": "QS. Ath-Thalaq: 3"
+      }
+    ],
+    "caption": "Overthinking tiap malam? Atasan cuma bilang \"besok ke ruangan saya\", anak demam sedikit, atau hasil tes kesehatan ibu belum keluar, lalu semua skenario terburuk langsung terbayang. Rasanya semua harus kamu pikirkan dan atur sendirian, padahal kamu nggak sanggup.\n\nAnas bin Malik, yang bertahun-tahun melayani Rasulullah ﷺ, sering mendengar beliau berdoa: \"Ya Allah, aku berlindung kepada-Mu dari kecemasan dan kesedihan, dari lemah dan malas, dari pengecut dan kikir, dari lilitan utang, dan dari dikuasai orang lain.\" Jadi rasa cemas bukan aib, dan ada tempat untuk membawanya.\n\nIsi video:\n- Tiga kejadian sehari-hari yang bikin pikiran nggak mau diam\n- Doa yang sering dibaca Nabi ﷺ: berlindung dari kecemasan, kesedihan, lemah, malas, dan lilitan utang\n- Kenapa doa ini dimulai dengan memanggil Allah lalu \"aku berlindung kepada-Mu\", bukan \"aku atasi sendiri\"\n- Janji Allah bagi orang yang bertawakal\n- Empat langkah untuk malam ini: berhenti dan membaca doa, menulis lalu memisahkan kecemasan, mengerjakan satu hal kecil besok, dan menceritakan semuanya kepada Allah\n\nSumber dalil:\n- HR. Bukhari no. 6369, dari Anas bin Malik\n- HR. Bukhari no. 2893, dari Anas bin Malik\n- QS. Ath-Thalaq: 3\n\nMerencanakan itu tugas kita, tapi hasilnya urusan Allah. Malam ini, semoga kita bisa meletakkan beban itu pelan-pelan, berlindung kepada Allah, dan bertawakal kepada Allah yang mencukupi seluruh urusan kita.",
+    "hashtags": [
+      "overthinking",
+      "cemas masa depan",
+      "doa ketika gelisah",
+      "doa agar hati tenang",
+      "doa berlindung dari kecemasan",
+      "allahumma inni audzubika minal hammi wal hazan",
+      "doa terlilit utang",
+      "tawakal kepada Allah",
+      "Ath-Thalaq ayat 3",
+      "doa Rasulullah",
+      "renungan islami",
+      "hati gelisah",
+      "nasihat islami",
+      "tasnie journey"
+    ],
+    "shortTitle": "Overthinking Tiap Malam? Doa Nabi Berlindung dari Cemas dan Sedih",
+    "voice": "male",
+    "slides": []
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "Dalil sudah dicek dan aman. HR. Bukhari no. 6369 dari Anas memuat doa ini lengkap. Teks Arab dan artinya sesuai, dan hadits ini ada di Shahih Bukhari. HR. Bukhari no. 2893 memang memuat ucapan Anas: 'Aku melayani Rasulullah ﷺ setiap kali beliau singgah, dan aku sering mendengar beliau berdoa...'. Teks Arab QS. Ath-Thalaq: 3 juga benar, dan maknanya setia.",
+      "Beat 6 (story), opsional: di HR. Bukhari 2893, Anas mendengar doa ini dalam perjalanan ke Khaibar. Nabi meminta Abu Thalhah mencarikan anak muda untuk melayani beliau. Kalau mau ceritanya lebih hidup, detail ini boleh ditambah, misalnya: 'Dalam perjalanan ke Khaibar, Anas yang masih muda ikut melayani Nabi.' Keterangan 'bertahun-tahun' tetap benar, karena Anas melayani Nabi sekitar sepuluh tahun.",
+      "Beat 12 (verse), perbaikan kecil sesuai pedoman 'selalu sebut Allah': 'Allah pasti menuntaskan urusan-Nya' bisa diganti 'Apa pun yang Allah kehendaki, pasti terjadi.' Maknanya tetap sama dan lebih mudah dicerna.",
+      "Hook kuat. Dibuka dengan potongan ucapan atasan, bentuk yang belum dipakai postingan lain. Kalimat pertama 5 kata, seluruh hook ±16 kata. Kalimat 'Kepalamu langsung memecat dirimu sendiri' tajam dan layak di-screenshot. 'Nabi punya doa untuk pikiran ini' memberi alasan untuk terus menonton.",
+      "Temanya mirip dua naskah An-Nas, yang juga soal pikiran ramai di malam hari. Tapi kejadiannya berbeda dan spesifik: panggilan atasan, anak demam, hasil cek darah ibu. Dalilnya juga lain. Jadi masih bisa diterima. Untuk naskah berikutnya, selingi dengan tema di luar cemas, lelah, atau malam.",
+      "Alurnya enak diikuti: tiga kejadian, lalu inti masalah 'merasa harus memegang semuanya', lalu kisah Anas dan doanya. Setelah itu doanya diurai (cemas, lemah-malas, utang), ayat tawakal, empat langkah, dan ajakan penutup. Cicilan di beat 2 dipakai lagi di beat 10, dan langkah ketiga menjawab ketiga kejadian di awal. Penyambungnya rapi.",
+      "Bahasa sudah sederhana, kalimatnya pendek, dan tidak ada kata kitab. Narasi tidak memuat huruf Arab atau transliterasi. Ajakan penutup lembut dan mengajak berserah kepada Allah, tanpa meminta simpan, kirim, like, atau follow. Suara male cocok dengan naskah ±490 kata, sekitar 4–5 menit."
+    ],
+    "doubtfulEvidence": []
+  }
+}

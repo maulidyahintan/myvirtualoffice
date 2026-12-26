@@ -1,10 +1,10 @@
 {
   "id": "journey-panjang-lelah-ingin-menyerah-hwg7",
-  "status": "needs_review",
+  "status": "posted",
   "format": "long",
   "sourceId": "journey-lelah-ingin-menyerah-actf",
   "created": "2026-12-23T15:02:41.287Z",
-  "updated": "2026-12-25T11:37:53.989Z",
+  "updated": "2026-12-26T11:30:15.518Z",
   "idea": {
     "theme": "lelah & ingin menyerah",
     "feeling": "capek banget, rasanya pengen berhenti aja dari semuanya. Bahkan sempat kepikiran 'andai aku nggak pernah ada'",
@@ -76,9 +76,63 @@
       "time": "2026-12-25T11:37:53.989Z",
       "by": "video-creator",
       "message": "Video panjang siap ditonton"
+    },
+    {
+      "time": "2026-12-26T02:13:22.710Z",
+      "by": "pemilik",
+      "message": "Video panjang disetujui; tayang di YouTube 2026-12-27 16:00"
+    },
+    {
+      "time": "2026-12-26T02:14:22.618Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-27T09:00:00.000Z: https://www.youtube.com/watch?v=JGpXCrXBMwg"
+    },
+    {
+      "time": "2026-12-26T02:14:27.252Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (2 file)"
+    },
+    {
+      "time": "2026-12-26T10:18:37.261Z",
+      "by": "drive",
+      "message": "Caption di Google Drive diperbarui"
+    },
+    {
+      "time": "2026-12-26T10:18:37.908Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 1 acara"
+    },
+    {
+      "time": "2026-12-26T10:20:34.125Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 1 acara"
+    },
+    {
+      "time": "2026-12-26T11:01:28.246Z",
+      "by": "drive",
+      "message": "Caption di Google Drive diperbarui"
+    },
+    {
+      "time": "2026-12-26T11:01:28.749Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 1 acara"
+    },
+    {
+      "time": "2026-12-26T11:23:34.048Z",
+      "by": "drive",
+      "message": "Caption di Google Drive diperbarui"
+    },
+    {
+      "time": "2026-12-26T11:23:34.556Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 1 acara"
+    },
+    {
+      "time": "2026-12-26T11:30:15.518Z",
+      "by": "drive",
+      "message": "Caption di Google Drive diperbarui"
     }
   ],
-  "note": "Video panjang siap ditonton",
   "script": {
     "title": "[YouTube 16:9] Doa Nabi Musa di Tempat Teduh: Saat Ingin Menyerah dan Rasanya Ingin Hilang (QS. Al-Qashash: 20–28), versi panjang, revisi",
     "beats": [
@@ -336,5 +390,27 @@
   "animationKey": "094859b3",
   "files": {
     "reel": "video-panjang.mp4"
+  },
+  "scheduledFor": "2026-12-27T16:00",
+  "posted": {
+    "youtube": {
+      "at": "2026-12-26T02:14:22.618Z",
+      "url": "https://www.youtube.com/watch?v=JGpXCrXBMwg"
+    }
+  },
+  "drive": {
+    "folderId": "1vd1BI9OMgNuAXSWQimvR9xZEK963UGMX",
+    "url": "https://drive.google.com/drive/folders/1vd1BI9OMgNuAXSWQimvR9xZEK963UGMX",
+    "uploadedAt": "2026-12-26T11:30:15.518Z",
+    "files": {
+      "video-panjang.mp4": "1KFGNgKEDE5BGHbMwbnfLjWHPrXFJECN-",
+      "caption.txt": "1JCpc8nvHigrbWBOsRFSkV0BwjX-zdsa6"
+    }
+  },
+  "calendar": {
+    "events": {
+      "long": "io67a3boosa36jp9e8ehk0bs3g"
+    },
+    "syncedAt": "2026-12-26T11:23:34.555Z"
   }
 }

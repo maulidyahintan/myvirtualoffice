@@ -2,7 +2,7 @@
   "id": "journey-memaafkan-luka-lama-weny",
   "status": "needs_script_approval",
   "created": "2026-12-23T11:02:01.534Z",
-  "updated": "2026-12-23T11:05:32.287Z",
+  "updated": "2026-12-26T02:24:12.982Z",
   "idea": {
     "theme": "memaafkan & luka lama",
     "feeling": "tiap kumpul Lebaran atau arisan keluarga, kakak/adik yang dulu suka ngejek dan ngejatuhin aku waktu kecil bersikap biasa aja, ketawa-ketawa. Aku senyum, tapi dalam hati semua kejadian dulu muncul lagi, dan rasanya pengen banget ngungkit 'kamu inget nggak dulu kamu gimana ke aku?'",
@@ -39,6 +39,11 @@
       "time": "2026-12-23T11:05:32.287Z",
       "by": "orchestrator",
       "message": "Batas revisi otomatis tercapai — periksa catatan reviewer"
+    },
+    {
+      "time": "2026-12-26T02:24:12.981Z",
+      "by": "journey-dalil",
+      "message": "Teks Arab & arti dilengkapi: QS. Yusuf: 92; QS. Yusuf: 8–15; QS. Yusuf: 100"
     }
   ],
   "note": "Batas revisi otomatis tercapai — periksa catatan reviewer",
@@ -59,20 +64,25 @@
         "kind": "story",
         "narration": "Yusuf dibuang ke sumur oleh kakak-kakaknya sendiri. Dijual, lalu terpisah dari ayahnya bertahun-tahun. Saat mereka mengaku salah, Yusuf bisa saja mengungkit semuanya.",
         "onScreen": "Dibuang ke sumur oleh saudara sendiri",
-        "source": "QS. Yusuf: 8–15; Tafsir Ibnu Katsir, QS. Yusuf: 89–92"
+        "source": "QS. Yusuf: 8–15; Tafsir Ibnu Katsir, QS. Yusuf: 89–92",
+        "arabic": "فَلَمَّا ذَهَبُوْا بِهٖ وَاَجْمَعُوْٓا اَنْ يَّجْعَلُوْهُ فِيْ غَيٰبَتِ الْجُبِّۚ",
+        "translation": "Maka, ketika mereka membawanya serta sepakat memasukkannya ke dasar sumur, (mereka pun melaksanakan kesepakatan itu)."
       },
       {
         "kind": "verse",
         "narration": "Tapi Yusuf bilang, hari ini tidak ada celaan untuk kalian. Semoga Allah mengampuni kalian. Allah paling penyayang.",
         "onScreen": "\"Hari ini tidak ada celaan untuk kalian.\"",
         "arabic": "قَالَ لَا تَثْرِيبَ عَلَيْكُمُ ٱلْيَوْمَ ۖ يَغْفِرُ ٱللَّهُ لَكُمْ ۖ وَهُوَ أَرْحَمُ ٱلرَّٰحِمِينَ",
-        "source": "QS. Yusuf: 92"
+        "source": "QS. Yusuf: 92",
+        "translation": "Dia (Yusuf) berkata, “Pada hari ini tidak ada cercaan terhadap kamu, mudah-mudahan Allah mengampuni kamu. Allah Maha Penyayang di antara para penyayang.”"
       },
       {
         "kind": "story",
         "narration": "Saat keluarga berkumpul lagi, Yusuf hanya menyebut setan yang merusak hubungan mereka. Tidak menyebut sumur. Tidak menuding satu nama.",
         "onScreen": "Memaafkan tidak harus dimulai dengan sidang ulang",
-        "source": "QS. Yusuf: 100; Tafsir Ibnu Katsir, QS. Yusuf: 100"
+        "source": "QS. Yusuf: 100; Tafsir Ibnu Katsir, QS. Yusuf: 100",
+        "arabic": "وَقَدْ اَحْسَنَ بِيْٓ اِذْ اَخْرَجَنِيْ مِنَ السِّجْنِ وَجَاۤءَ بِكُمْ مِّنَ الْبَدْوِ مِنْۢ بَعْدِ اَنْ نَّزَغَ الشَّيْطٰنُ بَيْنِيْ وَبَيْنَ اِخْوَتِيْۗ",
+        "translation": "Sungguh, Tuhanku telah berbuat baik kepadaku, ketika membebaskan aku dari penjara dan ketika membawa kamu dari dusun, setelah setan merusak (hubungan) antara aku dengan saudara-saudaraku."
       },
       {
         "kind": "step",
@@ -115,6 +125,13 @@
         "body": "Kamu ikut senyum. Tapi di kepala, ejekan masa kecil diputar ulang. Kalimat itu sudah di ujung lidah: \"Inget nggak, dulu kamu gimana ke aku?\""
       },
       {
+        "kind": "verse",
+        "title": "Bunyi ayatnya",
+        "arabic": "فَلَمَّا ذَهَبُوْا بِهٖ وَاَجْمَعُوْٓا اَنْ يَّجْعَلُوْهُ فِيْ غَيٰبَتِ الْجُبِّۚ",
+        "body": "Maka, ketika mereka membawanya serta sepakat memasukkannya ke dasar sumur, (mereka pun melaksanakan kesepakatan itu).",
+        "source": "QS. Yusuf: 8–15"
+      },
+      {
         "kind": "body",
         "title": "Luka Yusuf lebih dalam",
         "body": "Yusuf dibuang ke sumur oleh kakak-kakaknya sendiri, lalu dijual, dan terpisah dari ayahnya bertahun-tahun. Saat mereka datang mengaku salah, Yusuf punya semua alasan untuk mengungkit.",
@@ -125,6 +142,13 @@
         "body": "\"Pada hari ini tidak ada celaan untuk kalian. Semoga Allah mengampuni kalian. Allah Maha Penyayang di antara para penyayang.\"",
         "arabic": "قَالَ لَا تَثْرِيبَ عَلَيْكُمُ ٱلْيَوْمَ ۖ يَغْفِرُ ٱللَّهُ لَكُمْ ۖ وَهُوَ أَرْحَمُ ٱلرَّٰحِمِينَ",
         "source": "QS. Yusuf: 92"
+      },
+      {
+        "kind": "verse",
+        "title": "Bunyi ayatnya",
+        "arabic": "وَقَدْ اَحْسَنَ بِيْٓ اِذْ اَخْرَجَنِيْ مِنَ السِّجْنِ وَجَاۤءَ بِكُمْ مِّنَ الْبَدْوِ مِنْۢ بَعْدِ اَنْ نَّزَغَ الشَّيْطٰنُ بَيْنِيْ وَبَيْنَ اِخْوَتِيْۗ",
+        "body": "Sungguh, Tuhanku telah berbuat baik kepadaku, ketika membebaskan aku dari penjara dan ketika membawa kamu dari dusun, setelah setan merusak (hubungan) antara aku dengan saudara-saudaraku.",
+        "source": "QS. Yusuf: 100"
       },
       {
         "kind": "body",

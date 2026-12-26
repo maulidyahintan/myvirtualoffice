@@ -1,0 +1,230 @@
+{
+  "id": "journey-asbabun-nuzul-93w6",
+  "status": "needs_script_approval",
+  "created": "2026-12-26T10:34:55.350Z",
+  "updated": "2026-12-26T10:39:35.700Z",
+  "idea": {
+    "theme": "asbabun nuzul",
+    "feeling": "Udah jam 1 malam, lampu udah dimatiin, tapi kepala malah ramai. \"Jangan-jangan dia marah sama aku.\" \"Tadi aku salah ngomong ya?\" \"Kalau besok gagal gimana?\" Kenapa bisikan begini datangnya pas mau tidur, dan Al-Qur'an bilang apa soal suara di kepala ini?",
+    "angle": "Surat An-Nas tidak punya asbabun nuzul shahih yang tegas. Riwayat yang mengaitkan turunnya surat ini dengan sihir Labid bin Al-A'sham sanadnya lemah. Hadits sihir di Bukhari/Muslim juga tidak menyebut surat ini turun karena kejadian itu. Jadi kita tidak memaksakannya. Yang diangkat adalah gambaran yang disebut di ayatnya sendiri. Allah menyebut setan sebagai \"al-waswas al-khannas\": si pembisik yang mundur dan bersembunyi. Ia membisikkan ke dalam dada manusia (ayat 4–6). Ibnu Katsir menukil penjelasan Ibnu Abbas: setan menempel di hati manusia. Saat manusia lalai, setan berbisik. Saat manusia ingat Allah, setan mundur. Pelajarannya, tidak semua suara di kepala harus kita turuti atau kita yakini. Bisikan suudzon, cemas, dan rasa minder bisa dilawan dengan mengingat Allah. Langkah konkretnya diambil dari kebiasaan Nabi ﷺ setiap malam sebelum tidur. Beliau menangkupkan kedua telapak tangan, meniupnya, lalu membaca Al-Ikhlas, Al-Falaq, dan An-Nas. Setelah itu beliau mengusapkannya ke tubuh, dimulai dari kepala dan wajah, sebanyak tiga kali. Jadi saat kepala mulai ramai sebelum tidur, jangan buka HP. Baca tiga surat itu, lalu serahkan pikiranmu kepada Allah.",
+    "evidence": "QS. An-Nas: 4–6, \"min syarril waswasil khannas, alladzi yuwaswisu fi shudurin nas, minal jinnati wan nas\" (dari kejahatan bisikan setan yang bersembunyi, yang membisikkan ke dalam dada manusia, dari golongan jin dan manusia). Tafsirnya: Tafsir Ibnu Katsir, QS. An-Nas ayat 4, yang menukil Ibnu Abbas. Isinya: setan bercokol di hati anak Adam. Bila ia lalai, setan berbisik. Bila ia mengingat Allah, setan mundur bersembunyi. Atsar ini juga disebut secara mu'allaq oleh Imam Bukhari di Kitab At-Tafsir, bab surat An-Nas. Amalan pendukung: HR. Bukhari no. 5017, dari Aisyah. Setiap malam, saat hendak tidur, Nabi ﷺ menangkupkan kedua telapak tangan, meniupnya, lalu membaca Qul huwallahu ahad, Qul a'udzu birabbil falaq, dan Qul a'udzu birabbin nas. Kemudian beliau mengusapkan kedua tangan ke tubuh semampunya, dimulai dari kepala, wajah, dan bagian depan tubuh, sebanyak tiga kali. Tambahan (opsional): HR. Muslim no. 814, dari Uqbah bin Amir. Nabi ﷺ bersabda bahwa malam itu turun ayat-ayat yang belum pernah terlihat semisalnya, yaitu Al-Falaq dan An-Nas. Catatan: riwayat yang mengaitkan turunnya Al-Falaq dan An-Nas dengan peristiwa sihir Labid bin Al-A'sham tidak dipakai karena sanad penghubungnya lemah."
+  },
+  "log": [
+    {
+      "time": "2026-12-26T10:34:55.350Z",
+      "by": "pemilik",
+      "message": "Ide: Asbabun nuzul surat An-Nas"
+    },
+    {
+      "time": "2026-12-26T10:34:55.352Z",
+      "by": "pemilik",
+      "message": "Diminta dari daftar surat; mencari riwayatnya"
+    },
+    {
+      "time": "2026-12-26T10:35:00.460Z",
+      "by": "riset",
+      "message": "Mencari riwayat asbabun nuzul surat An-Nas"
+    },
+    {
+      "time": "2026-12-26T10:35:48.662Z",
+      "by": "riset",
+      "message": "Tidak ada riwayat shahih yang bisa dipakai; memakai kisah di ayat 4–6"
+    },
+    {
+      "time": "2026-12-26T10:35:48.741Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-26T10:37:11.499Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-26T10:38:11.546Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-2"
+    },
+    {
+      "time": "2026-12-26T10:39:35.700Z",
+      "by": "orchestrator",
+      "message": "Batas revisi otomatis tercapai — periksa catatan reviewer"
+    }
+  ],
+  "asbab": {
+    "surah": 114,
+    "kind": "kisah",
+    "verses": "4–6",
+    "texts": [
+      {
+        "label": "QS. An-Nas: 4",
+        "arabic": "مِنْ شَرِّ الْوَسْوَاسِ ەۙ الْخَنَّاسِۖ",
+        "indonesian": "dari kejahatan (setan) pembisik yang bersembunyi"
+      },
+      {
+        "label": "QS. An-Nas: 5",
+        "arabic": "الَّذِيْ يُوَسْوِسُ فِيْ صُدُوْرِ النَّاسِۙ",
+        "indonesian": "yang membisikkan (kejahatan) ke dalam dada manusia,"
+      },
+      {
+        "label": "QS. An-Nas: 6",
+        "arabic": "مِنَ الْجِنَّةِ وَالنَّاسِ ࣖ ",
+        "indonesian": "dari (golongan) jin dan manusia.”"
+      }
+    ]
+  },
+  "note": "Batas revisi otomatis tercapai — periksa catatan reviewer",
+  "script": {
+    "title": "Kisah Surat An-Nas 4–6: Pembisik Itu Bisa Juga Manusia",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Teman bilang, utangnya nggak usah dibayar dulu? Surat An-Nas menyebut pembisik seperti ini.",
+        "onScreen": "\"Nggak usah bayar dulu, dia juga nggak nagih.\""
+      },
+      {
+        "kind": "feeling",
+        "narration": "Bisikan itu bisa datang dari teman sendiri. \"Resign aja, bos kayak gitu ngapain dihormatin.\"",
+        "onScreen": "\"Resign aja, bos kayak gitu ngapain dihormatin.\""
+      },
+      {
+        "kind": "story",
+        "narration": "Si pembisik ini disebut yang mundur dan bersembunyi. Ingat Allah, ia mundur. Lengah sedikit, ia datang lagi.",
+        "onScreen": "Ingat Allah, ia mundur. Lengah sedikit, ia datang lagi.",
+        "arabic": "الشَّيْطَانُ جَاثِمٌ عَلَى قَلْبِ ابْنِ آدَمَ، فَإِذَا سَهَا وَغَفَلَ وَسْوَسَ، فَإِذَا ذَكَرَ اللهَ خَنَسَ",
+        "translation": "Setan bercokol di hati anak Adam. Bila ia lupa dan lalai, setan berbisik. Bila ia mengingat Allah, setan mundur bersembunyi.",
+        "source": "Tafsir Ibnu Katsir, QS. An-Nas: 4 (dari Ibnu Abbas)"
+      },
+      {
+        "kind": "story",
+        "narration": "Pembisik itu bukan cuma jin. Allah juga menyebut setan dari golongan manusia. Kata-katanya manis, tapi menipu.",
+        "onScreen": "Ada setan dari golongan manusia. Kata-katanya manis, tapi menipu.",
+        "arabic": "شَيٰطِيْنَ الْاِنْسِ وَالْجِنِّ يُوْحِيْ بَعْضُهُمْ اِلٰى بَعْضٍ زُخْرُفَ الْقَوْلِ غُرُوْرًا",
+        "translation": "setan-setan (dari jenis) manusia dan jin, sebagian mereka membisikkan kepada sebagian yang lain perkataan yang indah-indah untuk menipu.",
+        "source": "QS. Al-An'am: 112; dirujuk dalam Tafsir Ibnu Katsir, QS. An-Nas: 6"
+      },
+      {
+        "kind": "verse",
+        "narration": "Di surat An-Nas, Allah mengajari kita berlindung. Dari kejahatan si pembisik yang bersembunyi. Yang berbisik ke dalam dada manusia. Dari golongan jin, dan manusia.",
+        "onScreen": "Pembisik itu dari golongan jin, dan manusia.",
+        "arabic": "مِنْ شَرِّ الْوَسْوَاسِ ەۙ الْخَنَّاسِۖ الَّذِيْ يُوَسْوِسُ فِيْ صُدُوْرِ النَّاسِۙ مِنَ الْجِنَّةِ وَالنَّاسِ",
+        "translation": "dari kejahatan (setan) pembisik yang bersembunyi, yang membisikkan (kejahatan) ke dalam dada manusia, dari (golongan) jin dan manusia.",
+        "source": "QS. An-Nas: 4–6"
+      },
+      {
+        "kind": "step",
+        "narration": "Jadi, tidak semua bisikan harus kamu turuti. Malam ini, taruh HP. Baca Al-Ikhlas, Al-Falaq, dan An-Nas, seperti kebiasaan Nabi sebelum tidur. Lalu usapkan ke tubuh, tiga kali.",
+        "onScreen": "Tidak semua bisikan harus kamu turuti, walau terdengar seperti nasihat teman.",
+        "arabic": "كَانَ إِذَا أَوَى إِلَى فِرَاشِهِ كُلَّ لَيْلَةٍ جَمَعَ كَفَّيْهِ ثُمَّ نَفَثَ فِيهِمَا",
+        "translation": "Setiap malam, apabila beliau hendak tidur, beliau mengumpulkan kedua telapak tangannya, lalu meniupnya.",
+        "source": "HR. Bukhari no. 5017, dari Aisyah"
+      },
+      {
+        "kind": "cta",
+        "narration": "Mari berlindung kepada Allah, dari bisikan mana pun.",
+        "onScreen": "Berlindunglah kepada Allah, dari bisikan mana pun."
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Dari kejahatan (setan) pembisik yang bersembunyi, yang membisikkan (kejahatan) ke dalam dada manusia, dari (golongan) jin dan manusia.",
+        "source": "QS. An-Nas: 4–6"
+      },
+      {
+        "text": "Ibnu Abbas: setan bercokol di hati anak Adam. Bila ia lupa dan lalai, setan berbisik. Bila ia mengingat Allah, setan mundur bersembunyi. (Makna serupa disebut secara mu'allaq oleh Imam Bukhari di Kitab At-Tafsir, bab surat An-Nas.)",
+        "source": "Tafsir Ibnu Katsir, QS. An-Nas: 4 (jalur Sa'id bin Jubair dari Ibnu Abbas)"
+      },
+      {
+        "text": "Dan demikianlah untuk setiap nabi Kami menjadikan musuh yang terdiri dari setan-setan manusia dan jin, sebagian mereka membisikkan kepada sebagian yang lain perkataan yang indah-indah untuk menipu. (Dirujuk Ibnu Katsir saat menjelaskan QS. An-Nas: 6.)",
+        "source": "QS. Al-An'am: 112; Tafsir Ibnu Katsir, QS. An-Nas: 6"
+      },
+      {
+        "text": "Setiap malam saat hendak tidur, Nabi ﷺ menangkupkan kedua telapak tangan, meniupnya, lalu membaca Al-Ikhlas, Al-Falaq, dan An-Nas, kemudian mengusapkannya ke tubuh semampunya, dimulai dari kepala, wajah, dan bagian depan tubuh, sebanyak tiga kali.",
+        "source": "HR. Bukhari no. 5017, dari Aisyah"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "\"Nggak usah bayar dulu, dia juga nggak nagih.\"",
+        "body": "Surat An-Nas menyebut siapa saja si pembisik itu. Bukan cuma jin."
+      },
+      {
+        "kind": "body",
+        "title": "Bisikan dari teman sendiri",
+        "body": "\"Udah, nggak usah bayar dulu.\"\n\"Resign aja, bos kayak gitu ngapain dihormatin.\"\nTerdengar seperti nasihat, padahal mendorong ke arah yang salah."
+      },
+      {
+        "kind": "verse",
+        "title": "Yang mundur, lalu datang lagi",
+        "body": "Setan menempel di hati manusia. Saat kita lalai, setan berbisik. Saat kita ingat Allah, setan mundur.",
+        "arabic": "الشَّيْطَانُ جَاثِمٌ عَلَى قَلْبِ ابْنِ آدَمَ، فَإِذَا سَهَا وَغَفَلَ وَسْوَسَ، فَإِذَا ذَكَرَ اللهَ خَنَسَ",
+        "source": "Tafsir Ibnu Katsir, QS. An-Nas: 4 (dari Ibnu Abbas)"
+      },
+      {
+        "kind": "verse",
+        "title": "Setan dari golongan manusia",
+        "body": "setan-setan (dari jenis) manusia dan jin, sebagian mereka membisikkan kepada sebagian yang lain perkataan yang indah-indah untuk menipu.",
+        "arabic": "شَيٰطِيْنَ الْاِنْسِ وَالْجِنِّ يُوْحِيْ بَعْضُهُمْ اِلٰى بَعْضٍ زُخْرُفَ الْقَوْلِ غُرُوْرًا",
+        "source": "QS. Al-An'am: 112; dirujuk dalam Tafsir Ibnu Katsir, QS. An-Nas: 6"
+      },
+      {
+        "kind": "verse",
+        "title": "Allah mengajari kita berlindung",
+        "body": "dari kejahatan (setan) pembisik yang bersembunyi, yang membisikkan (kejahatan) ke dalam dada manusia, dari (golongan) jin dan manusia.",
+        "arabic": "مِنْ شَرِّ الْوَسْوَاسِ ەۙ الْخَنَّاسِۖ الَّذِيْ يُوَسْوِسُ فِيْ صُدُوْرِ النَّاسِۙ مِنَ الْجِنَّةِ وَالنَّاسِ",
+        "source": "QS. An-Nas: 4–6"
+      },
+      {
+        "kind": "body",
+        "body": "Tidak semua bisikan harus kamu turuti, walau terdengar seperti nasihat teman."
+      },
+      {
+        "kind": "verse",
+        "title": "Kebiasaan Nabi sebelum tidur",
+        "body": "Setiap malam, beliau menangkupkan kedua telapak tangan dan meniupnya, membaca Al-Ikhlas, Al-Falaq, An-Nas, lalu mengusap tubuh mulai dari kepala dan wajah. Tiga kali. Malam ini, taruh HP dan coba lakukan, lalu ingat Allah sampai tertidur.",
+        "arabic": "كَانَ إِذَا أَوَى إِلَى فِرَاشِهِ كُلَّ لَيْلَةٍ جَمَعَ كَفَّيْهِ ثُمَّ نَفَثَ فِيهِمَا",
+        "source": "HR. Bukhari no. 5017, dari Aisyah"
+      },
+      {
+        "kind": "cta",
+        "body": "Mari berlindung kepada Allah, dari bisikan mana pun, agar hati lebih tenang."
+      }
+    ],
+    "caption": "\"Udah, nggak usah bayar dulu, dia juga nggak nagih.\" \"Resign aja, bos kayak gitu ngapain dihormatin.\" Kadang bisikan yang paling susah ditolak datang dari mulut teman sendiri.\n\nDi surat An-Nas ayat 4–6, Allah mengajari kita berlindung dari si pembisik yang bersembunyi, yang berbisik ke dalam dada manusia, dari golongan jin dan manusia. Ibnu Abbas menjelaskan, setan berbisik saat kita lalai dan mundur saat kita mengingat Allah (Tafsir Ibnu Katsir, QS. An-Nas: 4). Ibnu Katsir juga merujuk QS. Al-An'am: 112: ada setan dari jenis manusia dan jin, yang kata-katanya indah tapi menipu.\n\nSetiap malam sebelum tidur, Nabi ﷺ menangkupkan kedua telapak tangan, meniupnya, membaca Al-Ikhlas, Al-Falaq, dan An-Nas, lalu mengusapkannya ke tubuh tiga kali (HR. Bukhari no. 5017).\n\nMalam ini, sebelum tertidur, coba baca tiga surat itu. Berlindunglah kepada Allah dari setiap bisikan yang menjauhkan kita dari kebaikan, karena hanya Allah yang mampu menjaga hati kita.",
+    "hashtags": [
+      "suratannas",
+      "kisahsurat",
+      "tafsiralquran",
+      "waswas",
+      "bisikansetan",
+      "temantoxic",
+      "doasebelumtidur",
+      "dzikir",
+      "renunganislam",
+      "muhasabah",
+      "pengingatdiri",
+      "islamindonesia",
+      "quotesislami",
+      "tasniejourney"
+    ],
+    "shortTitle": "Kisah Surat An-Nas: Pembisik Itu Bisa Juga Temanmu Sendiri",
+    "voice": "female"
+  },
+  "review": {
+    "decision": "revise",
+    "shariaScore": 8,
+    "shareScore": 6,
+    "notes": [
+      "ALUR TIDAK NYAMBUNG (beat step & slide 7): masalah yang dibuka adalah pembisik dari golongan MANUSIA (teman yang menyuruh tidak bayar utang). Tapi langkahnya membaca Al-Ikhlas, Al-Falaq, dan An-Nas sebelum tidur, padahal konteksnya overthinking malam dari ide awal. Penonton tidak akan tahu apa yang harus dilakukan saat teman membisikkan hal buruk. Pilih satu fokus. Opsi A (disarankan, sesuai hook): langkahnya berupa tindakan nyata saat ada 'nasihat' teman. Contoh narasi: 'Sebelum ikut saran teman, tanya dulu: ini bikin aku lebih dekat ke Allah, atau malah menjauh?' lalu 'Kalau menjauh, tolak baik-baik. Lalu baca A'udzu birabbin nas dalam hati.' Kebiasaan sebelum tidur dari HR. Bukhari 5017 cukup jadi pelengkap singkat atau dibuang. Opsi B: kembali ke ide awal (kepala ramai jam 1 malam). Kalau pilih ini, hook dan beat feeling soal teman diganti.",
+      "CONTOH 'RESIGN' (beat feeling, slide 2, caption): 'Resign aja, bos kayak gitu ngapain dihormatin' kurang tepat sebagai contoh bisikan setan. Resign itu boleh, kadang malah keputusan yang benar. Ganti dengan contoh yang jelas buruk dan khas untuk masalah ini. Misalnya: 'Ambil aja, nggak ada yang lihat kok.' atau 'Bilang aja lagi sakit, bos nggak bakal ngecek.' Kata 'resign' juga bahasa asing, jadi sekalian dibuang.",
+      "JANGAN MELABELI TEMAN SEBAGAI SETAN (story beat 2, shortTitle, hashtag): tulisan 'Pembisik Itu Bisa Juga Temanmu Sendiri' dan hashtag #temantoxic bisa terasa menghakimi orang. 'Toxic' juga istilah psikologi berbahasa asing. Fokuskan pada bisikannya, bukan orangnya. Contoh narasi: 'Kadang bisikan buruk datang lewat mulut orang dekat. Bukan berarti dia jahat. Tapi sarannya tidak harus kita ikuti.' Ganti shortTitle menjadi misalnya 'Kisah Surat An-Nas: Saat Bisikan Datang dari Mulut Teman'. Hapus #temantoxic.",
+      "MIRIP POSTINGAN LAIN (story beat 1, slide 3): ucapan Ibnu Abbas 'setan bercokol di hati… bila ingat Allah ia mundur' sudah dipakai di postingan 'Kok dia sinis ya ke aku?', yang juga memakai QS. An-Nas: 4–6. Karena sudut episode ini adalah pembisik dari golongan manusia, ringkas beat ini jadi satu kalimat, atau buang saja. Jadikan inti ceritanya 'minal jinnati wan nas' dan QS. Al-An'am: 112.",
+      "SATU AYAT INTI: sekarang ada QS. Al-An'am: 112 di beat story dan QS. An-Nas: 4–6 di beat verse. Itu boleh, tapi pastikan Al-An'am hanya sebagai penjelas, tidak terasa seperti ayat inti kedua. Saran: pindahkan beat verse An-Nas lebih dulu (atau gabungkan dengan beat story), lalu Al-An'am menyusul sebagai penjelasan dari Ibnu Katsir. Dengan begitu ceritanya berpusat pada An-Nas.",
+      "HOOK: kalimatnya sudah pendek dan menyebut surat. Tapi teks layar hook ('\"Nggak usah bayar dulu, dia juga nggak nagih.\"') tidak menyebut An-Nas, jadi tidak jelas ini edisi Kisah Surat. Usul teks layar: 'Teman bilang: nggak usah bayar utang dulu. Surat An-Nas menyebut bisikan ini.' Atau tetap pakai kutipannya, lalu tambahkan baris kecil 'QS. An-Nas: 6'.",
+      "BEAT STEP (kalau amalan sebelum tidur tetap dipakai): narasinya melewatkan bagian meniup kedua telapak tangan. Supaya setia pada HR. Bukhari 5017, tulis: 'Tangkupkan kedua tangan, tiup, baca tiga surat itu. Lalu usap tubuh mulai dari kepala dan wajah. Tiga kali.'",
+      "SLIDE 7: badan teksnya terlalu panjang untuk dibaca sekilas (lebih dari 40 kata). Pecah jadi poin pendek: '1. Tangkupkan tangan, tiup. 2. Baca Al-Ikhlas, Al-Falaq, An-Nas. 3. Usap tubuh dari kepala. Ulangi tiga kali.'",
+      "CAPTION: sesuaikan dengan contoh baru (tanpa 'resign'). Tutup dengan langkah yang menjawab masalah bisikan dari teman."
+    ]
+  }
+}

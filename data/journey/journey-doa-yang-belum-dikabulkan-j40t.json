@@ -2,7 +2,7 @@
   "id": "journey-doa-yang-belum-dikabulkan-j40t",
   "status": "needs_script_approval",
   "created": "2026-12-19T01:25:07.997Z",
-  "updated": "2026-12-22T13:38:43.414Z",
+  "updated": "2026-12-26T02:23:46.357Z",
   "idea": {
     "theme": "doa yang belum dikabulkan",
     "feeling": "udah bertahun-tahun doa yang sama terus, sampai malu sendiri sama Allah karena mintanya itu-itu lagi, dan mulai mikir 'apa aku berhenti aja ya mintanya?'",
@@ -64,6 +64,11 @@
       "time": "2026-12-22T13:38:43.414Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-26T02:23:46.357Z",
+      "by": "journey-dalil",
+      "message": "Teks Arab & arti dilengkapi: HR. Muslim no. 2735, dari Abu Hurairah; QS. Al-A'raf: 55–56"
     }
   ],
   "note": "Naskah siap diperiksa",
@@ -85,14 +90,16 @@
         "narration": "Nabi bilang, doa terus dikabulkan. Asal bukan minta dosa, atau memutus silaturahmi, dan tidak terburu-buru. Yaitu berkata, aku sudah berdoa, tapi belum juga dikabulkan. Lalu putus asa, dan berhenti berdoa.",
         "onScreen": "Doa tertahan saat kita putus asa, lalu berhenti berdoa.",
         "arabic": "يَقُولُ: قَدْ دَعَوْتُ وَقَدْ دَعَوْتُ فَلَمْ أَرَ يَسْتَجِيبُ لِي، فَيَسْتَحْسِرُ عِنْدَ ذَٰلِكَ وَيَدَعُ الدُّعَاءَ",
-        "source": "HR. Muslim no. 2735, dari Abu Hurairah"
+        "source": "HR. Muslim no. 2735, dari Abu Hurairah",
+        "translation": "Ia berkata, \"Aku sudah berdoa, dan terus berdoa, tapi aku tidak melihat doaku dikabulkan.\" Lalu ia putus asa dan berhenti berdoa."
       },
       {
         "kind": "verse",
         "narration": "Allah sendiri bilang, berdoalah kepada Tuhanmu, dengan rendah hati dan suara pelan. Berdoa sambil takut pada Allah, tapi tetap berharap. Rahmat Allah dekat dengan orang yang berbuat baik.",
         "onScreen": "Allah sendiri yang menyuruh kita meminta. Rahmat Allah itu dekat.",
         "arabic": "ٱدْعُوا۟ رَبَّكُمْ تَضَرُّعًا وَخُفْيَةً ... وَٱدْعُوهُ خَوْفًا وَطَمَعًا ۚ إِنَّ رَحْمَتَ ٱللَّهِ قَرِيبٌ مِّنَ ٱلْمُحْسِنِينَ",
-        "source": "QS. Al-A'raf: 55–56; Tafsir Ibnu Katsir, QS. Al-A'raf: 55–56"
+        "source": "QS. Al-A'raf: 55–56; Tafsir Ibnu Katsir, QS. Al-A'raf: 55–56",
+        "translation": "Berdoalah kepada Tuhanmu dengan rendah hati dan suara yang lembut. ... Berdoalah kepada-Nya dengan rasa takut dan penuh harap. Sesungguhnya rahmat Allah sangat dekat dengan orang-orang yang berbuat baik."
       },
       {
         "kind": "step",

@@ -1,8 +1,8 @@
 {
   "id": "kamar-mandi-gelap-mamas-takut-masuk-baca-9e64",
   "created": "2026-12-20T08:14:23.505Z",
-  "modified": "2026-12-25T11:21:42.651Z",
-  "status": "needs_video_approval",
+  "modified": "2026-12-26T10:29:50.628Z",
+  "status": "scheduled",
   "idea": {
     "title": "Kamar Mandi Gelap, Mamas Takut Masuk! Baca Doa Ini Dulu",
     "series": "doa-harian",
@@ -147,9 +147,39 @@
       "time": "2026-12-25T11:21:42.651Z",
       "by": "pemilik",
       "message": "Dipulihkan"
+    },
+    {
+      "time": "2026-12-26T10:29:35.912Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-28 18:30"
+    },
+    {
+      "time": "2026-12-26T10:29:40.207Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-26T10:29:47.928Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-12-26T10:29:47.929Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-28T11:30:00.000Z"
+    },
+    {
+      "time": "2026-12-26T10:29:47.931Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-12-26T10:29:50.628Z",
+      "by": "channel-manager",
+      "message": "Gagal mengirim ke Facebook: Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
     }
   ],
-  "statusNote": "Dipulihkan",
+  "statusNote": "Terjadwal tayang 2026-12-28T11:30:00.000Z",
   "script": {
     "title": "Kamar Mandi Gelap, Mamas Takut Masuk! Baca Doa Ini Dulu",
     "summary": "Malam hari Mamas takut masuk kamar mandi yang gelap. Ibu menyalakan lampu, lalu Mochi kaget melihat bayangannya sendiri. Ibu mengajak Mamas (dan adik-adik penonton) membaca doa masuk kamar mandi. Mamas jadi tenang karena Allah menjaganya. Penutupnya menyambung ke hook: kamar mandi gelap? Mamas sudah berani.",
@@ -498,5 +528,14 @@
     ],
     "time": "2026-12-25T11:04:05.227Z"
   },
-  "selectedSchedule": "2026-12-27T11:30:00.000Z"
+  "selectedSchedule": "2026-12-28T11:30:00.000Z",
+  "youtube": {
+    "videoId": "zSxhw0rcDbM",
+    "url": "https://www.youtube.com/watch?v=zSxhw0rcDbM",
+    "publishTime": "2026-12-28T11:30:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
+  }
 }

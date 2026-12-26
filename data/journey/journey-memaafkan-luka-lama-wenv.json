@@ -1,8 +1,8 @@
 {
   "id": "journey-memaafkan-luka-lama-wenv",
-  "status": "needs_review",
+  "status": "ready",
   "created": "2026-12-23T11:02:01.531Z",
-  "updated": "2026-12-24T09:34:28.420Z",
+  "updated": "2026-12-26T11:02:14.308Z",
   "idea": {
     "theme": "memaafkan & luka lama",
     "feeling": "saudara yang dulu nyebar cerita jelek soal aku ke keluarga besar, sekarang chat minta dipinjami uang. Jari udah ngetik 'maaf, lagi nggak ada', padahal sebenarnya ada. Rasanya kok enak banget dia, dulu nyakitin, sekarang butuh",
@@ -69,9 +69,68 @@
       "time": "2026-12-24T09:34:28.420Z",
       "by": "video-creator",
       "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-26T02:23:20.693Z",
+      "by": "journey-dalil",
+      "message": "Teks Arab & arti dilengkapi: QS. An-Nur: 22; HR. Bukhari no. 4750 dan Muslim no. 2770, dari Aisyah"
+    },
+    {
+      "time": "2026-12-26T02:27:13.016Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-26T02:31:46.565Z",
+      "by": "animator",
+      "message": "Animasi doodle 7 adegan ditulis (percobaan ke-1)"
+    },
+    {
+      "time": "2026-12-26T02:32:10.592Z",
+      "by": "video-creator",
+      "message": "Reel & carousel dirender ulang; status tetap"
+    },
+    {
+      "time": "2026-12-26T02:32:46.449Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (11 file)"
+    },
+    {
+      "time": "2026-12-26T02:32:46.465Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 0 acara"
+    },
+    {
+      "time": "2026-12-26T10:47:04.800Z",
+      "by": "pemilik",
+      "message": "Disetujui; tayang di YouTube 2026-12-30 18:00; reels sosmed 2026-12-31 pagi; carousel 2027-01-02 21:30. Diposting manual sesuai jadwal lalu dicentang"
+    },
+    {
+      "time": "2026-12-26T10:47:45.620Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-30T11:00:00.000Z: https://www.youtube.com/shorts/MCcVqlLFSrw"
+    },
+    {
+      "time": "2026-12-26T10:48:21.726Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (11 file)"
+    },
+    {
+      "time": "2026-12-26T10:48:24.061Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
+    },
+    {
+      "time": "2026-12-26T11:02:12.195Z",
+      "by": "drive",
+      "message": "Caption di Google Drive diperbarui"
+    },
+    {
+      "time": "2026-12-26T11:02:14.308Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
     }
   ],
-  "note": "Reel & carousel siap ditonton",
   "script": {
     "title": "Saudara yang dulu menyebar aib, sekarang pinjam uang (Abu Bakar & Misthah, QS. An-Nur: 22)",
     "beats": [
@@ -89,14 +148,17 @@
         "kind": "story",
         "narration": "Abu Bakar biasa menafkahi Misthah, kerabatnya yang miskin. Lalu Misthah ikut menyebar fitnah tentang Aisyah, putri Abu Bakar. Abu Bakar pun bersumpah tidak akan membantunya lagi.",
         "onScreen": "Dibantu terus, malah ikut memfitnah putrinya",
-        "source": "HR. Bukhari no. 4750 dan Muslim no. 2770, dari Aisyah"
+        "source": "HR. Bukhari no. 4750 dan Muslim no. 2770, dari Aisyah",
+        "arabic": "فَقَالَ أَبُو بَكْرٍ وَكَانَ يُنْفِقُ عَلَى مِسْطَحٍ لِقَرَابَتِهِ مِنْهُ وَفَقْرِهِ وَاللَّهِ لاَ أُنْفِقُ عَلَيْهِ شَيْئًا أَبَدًا بَعْدَ الَّذِي قَالَ لِعَائِشَةَ",
+        "translation": "Abu Bakar, yang biasa menafkahi Misthah karena ia kerabatnya dan miskin, berkata, \"Demi Allah, aku tidak akan memberinya nafkah apa pun selamanya, setelah apa yang ia katakan tentang Aisyah.\""
       },
       {
         "kind": "verse",
         "narration": "Lalu Allah menurunkan ayat ini. Jangan bersumpah berhenti memberi kepada kerabat, orang miskin, dan yang berhijrah. Maafkan, dan lapangkan dada. Tidakkah kamu ingin Allah mengampunimu?",
         "onScreen": "Tidakkah kamu ingin Allah mengampunimu?",
         "arabic": "وَلَا يَأْتَلِ أُولُو الْفَضْلِ مِنكُمْ وَالسَّعَةِ أَن يُؤْتُوٓا۟ أُولِى الْقُرْبَىٰ وَالْمَسَٰكِينَ وَالْمُهَٰجِرِينَ فِى سَبِيلِ اللَّهِ ۖ وَلْيَعْفُوا۟ وَلْيَصْفَحُوٓا۟ ۗ أَلَا تُحِبُّونَ أَن يَغْفِرَ اللَّهُ لَكُمْ ۗ وَاللَّهُ غَفُورٌ رَّحِيمٌ",
-        "source": "QS. An-Nur: 22"
+        "source": "QS. An-Nur: 22",
+        "translation": "Janganlah orang-orang yang mempunyai kelebihan dan kelapangan (rezeki) di antara kamu bersumpah (tidak) akan memberi (bantuan) kepada kerabat(-nya), orang-orang miskin, dan orang-orang yang berhijrah di jalan Allah. Hendaklah mereka memaafkan dan berlapang dada. Apakah kamu tidak ingin Allah mengampunimu? Allah Maha Pengampun lagi Maha Penyayang."
       },
       {
         "kind": "story",
@@ -139,6 +201,13 @@
         "kind": "body",
         "title": "Jari sudah mengetik",
         "body": "Dulu dia menjelekkanmu ke keluarga besar. Sekarang dia chat, minta tolong. Kamu sudah mengetik \"Maaf, lagi nggak ada.\" Padahal sebenarnya ada."
+      },
+      {
+        "kind": "verse",
+        "title": "Bunyi haditsnya",
+        "arabic": "فَقَالَ أَبُو بَكْرٍ وَكَانَ يُنْفِقُ عَلَى مِسْطَحٍ لِقَرَابَتِهِ مِنْهُ وَفَقْرِهِ وَاللَّهِ لاَ أُنْفِقُ عَلَيْهِ شَيْئًا أَبَدًا بَعْدَ الَّذِي قَالَ لِعَائِشَةَ",
+        "body": "Abu Bakar, yang biasa menafkahi Misthah karena ia kerabatnya dan miskin, berkata, \"Demi Allah, aku tidak akan memberinya nafkah apa pun selamanya, setelah apa yang ia katakan tentang Aisyah.\"",
+        "source": "HR. Bukhari no. 4750 dan Muslim no. 2770"
       },
       {
         "kind": "body",
@@ -310,7 +379,7 @@
     7.050958333333333
   ],
   "voiceModel": "gemini-2.5-flash-preview-tts",
-  "animationKey": "7c1ed2c3",
+  "animationKey": "cc09c8f1",
   "files": {
     "reel": "reel.mp4",
     "slides": [
@@ -321,8 +390,48 @@
       "slide-05.jpg",
       "slide-06.jpg",
       "slide-07.jpg",
-      "slide-08.jpg"
+      "slide-08.jpg",
+      "slide-09.jpg"
     ],
     "carouselZip": "carousel.zip"
+  },
+  "drive": {
+    "folderId": "1Pf2DDTNXwg3bW2XVykgywV6keG4U1DqY",
+    "url": "https://drive.google.com/drive/folders/1Pf2DDTNXwg3bW2XVykgywV6keG4U1DqY",
+    "uploadedAt": "2026-12-26T11:02:12.195Z",
+    "files": {
+      "reel.mp4": "1Ek6fa08bK6Vp_47Eg1meKHuxfM5UQPeU",
+      "slide-01.jpg": "1MHRNspVl-YJy7IhwhJcPl3Yu0hBaLKcM",
+      "slide-02.jpg": "1Vw6NSw5w_fg5vUlRPqFJlYpKOb4C84tU",
+      "slide-03.jpg": "1m72llKzMXrX5-UficZ_PY7EhVdjUZfTI",
+      "slide-04.jpg": "16d9S3LahaRLZqUekzGM5xPOYUzNmtyp9",
+      "slide-05.jpg": "1RGz4KSns1_aE4wWV5AVxGyBU6hyS6TxU",
+      "slide-06.jpg": "1Eq4b_0iclQYKaDmTmledtSKxvHN3ACk-",
+      "slide-07.jpg": "17XDI9w-EXhhpZotkfCvPLZ_5duSRcT_Y",
+      "slide-08.jpg": "1darVkL0lSjotwbYhgqcE2p6Q3Me1Dfjs",
+      "slide-09.jpg": "1SjSFmN8Akzr8xmFGbGcr-0RjKErAtgdl",
+      "caption.txt": "1Gl_iMEYTVgiRUH7Z20lKQSM-NQa7aEVq"
+    }
+  },
+  "calendar": {
+    "events": {
+      "reel-facebook": "5h2gfe8j678ofa5uaafpub1j7c",
+      "reel": "g87sfm2snrcbirblgra0qlvu3c",
+      "reel-tiktok": "g3luovfedgnalvbcc0k5d04hpo",
+      "carousel": "jhugtfdvqkkcgukq3hldjg8dik"
+    },
+    "syncedAt": "2026-12-26T11:02:14.308Z"
+  },
+  "scheduledFor": "2026-12-30T18:00",
+  "reelSlot": {
+    "date": "2026-12-31",
+    "plan": "morning"
+  },
+  "carouselAt": "2027-01-02T21:30",
+  "posted": {
+    "youtube": {
+      "at": "2026-12-26T10:47:45.620Z",
+      "url": "https://www.youtube.com/shorts/MCcVqlLFSrw"
+    }
   }
 }

@@ -1,8 +1,8 @@
 {
   "id": "journey-doa-yang-belum-dikabulkan-j40w",
-  "status": "needs_review",
+  "status": "ready",
   "created": "2026-12-19T01:25:08.000Z",
-  "updated": "2026-12-24T09:58:24.814Z",
+  "updated": "2026-12-26T11:02:03.434Z",
   "idea": {
     "theme": "doa yang belum dikabulkan",
     "feeling": "aku capek berharap. Tiap kali mulai yakin, kecewa lagi. Sekarang aku takut berdoa yang besar-besar, takut sakit hati lagi kalau nggak terjadi",
@@ -219,9 +219,63 @@
       "time": "2026-12-24T09:58:24.814Z",
       "by": "video-creator",
       "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-26T02:23:48.790Z",
+      "by": "journey-dalil",
+      "message": "Teks Arab & arti dilengkapi: QS. Yusuf: 84; QS. Yusuf: 83; QS. Yusuf: 86–87, 96, 100"
+    },
+    {
+      "time": "2026-12-26T02:39:22.972Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-26T02:39:53.720Z",
+      "by": "video-creator",
+      "message": "Reel & carousel dirender ulang; status tetap"
+    },
+    {
+      "time": "2026-12-26T02:40:28.831Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-26T02:40:28.839Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 0 acara"
+    },
+    {
+      "time": "2026-12-26T10:46:41.272Z",
+      "by": "pemilik",
+      "message": "Disetujui; tayang di YouTube 2026-12-29 18:00; reels sosmed 2026-12-30 pagi; carousel 2027-01-01 21:30. Diposting manual sesuai jadwal lalu dicentang"
+    },
+    {
+      "time": "2026-12-26T10:47:30.494Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-29T11:00:00.000Z: https://www.youtube.com/shorts/sp6-QXS9Hf8"
+    },
+    {
+      "time": "2026-12-26T10:47:35.208Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-26T10:47:38.244Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
+    },
+    {
+      "time": "2026-12-26T11:02:01.459Z",
+      "by": "drive",
+      "message": "Caption di Google Drive diperbarui"
+    },
+    {
+      "time": "2026-12-26T11:02:03.434Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
     }
   ],
-  "note": "Reel & carousel siap ditonton",
   "script": {
     "title": "Doa Jadi Kecil karena Takut Kecewa: Harapan Nabi Ya'qub (QS. Yusuf 83–87), revisi bahasa lebih runtut",
     "beats": [
@@ -240,21 +294,24 @@
         "narration": "Nabi Ya'qub kehilangan Yusuf, anak kesayangannya. Bertahun-tahun, tanpa kabar. Lalu adik Yusuf ikut tertahan di negeri jauh. Beliau menangis, sampai matanya memutih.",
         "onScreen": "Bertahun-tahun menunggu, sampai matanya memutih.",
         "arabic": "وَتَوَلَّىٰ عَنْهُمْ وَقَالَ يَا أَسَفَىٰ عَلَىٰ يُوسُفَ وَابْيَضَّتْ عَيْنَاهُ مِنَ الْحُزْنِ فَهُوَ كَظِيمٌ",
-        "source": "QS. Yusuf: 84; Tafsir Ibnu Katsir, QS. Yusuf: 83–84"
+        "source": "QS. Yusuf: 84; Tafsir Ibnu Katsir, QS. Yusuf: 83–84",
+        "translation": "Dia (Ya‘qub) berpaling dari mereka (anak-anaknya) seraya berkata, “Alangkah kasihan Yusuf,” dan kedua matanya menjadi putih karena sedih. Dia adalah orang yang sungguh-sungguh menahan (amarah dan kepedihan)."
       },
       {
         "kind": "verse",
         "narration": "Harapannya makin tipis. Tapi beliau berkata, semoga Allah mendatangkan mereka semua kepadaku. Semuanya, bukan cuma satu.",
         "onScreen": "Yang mengecil itu doa kita, bukan kuasa Allah.",
         "arabic": "فَصَبْرٌ جَمِيلٌ ۖ عَسَى اللَّهُ أَن يَأْتِيَنِي بِهِمْ جَمِيعًا ۚ إِنَّهُ هُوَ الْعَلِيمُ الْحَكِيمُ",
-        "source": "QS. Yusuf: 83; Tafsir Ibnu Katsir, QS. Yusuf: 83"
+        "source": "QS. Yusuf: 83; Tafsir Ibnu Katsir, QS. Yusuf: 83",
+        "translation": "(Kesabaranku) adalah kesabaran yang baik. Mudah-mudahan Allah mendatangkan mereka semua kepadaku. Sesungguhnya hanya Dialah Yang Maha Mengetahui lagi Maha Bijaksana."
       },
       {
         "kind": "verse",
         "narration": "Sedihnya beliau adukan hanya kepada Allah. Lalu anak-anaknya disuruh pergi mencari lagi. Jangan putus asa dari rahmat Allah. Dan Allah benar-benar mengumpulkan mereka.",
         "onScreen": "Adukan ke Allah, lalu cari lagi. Jangan putus asa.",
         "arabic": "إِنَّمَا أَشْكُو بَثِّي وَحُزْنِي إِلَى اللَّهِ ... يَا بَنِيَّ اذْهَبُوا فَتَحَسَّسُوا مِن يُوسُفَ وَأَخِيهِ وَلَا تَيْأَسُوا مِن رَّوْحِ اللَّهِ",
-        "source": "QS. Yusuf: 86–87, 96, 100; Tafsir Ibnu Katsir, QS. Yusuf: 86–87"
+        "source": "QS. Yusuf: 86–87, 96, 100; Tafsir Ibnu Katsir, QS. Yusuf: 86–87",
+        "translation": "Hanya kepada Allah aku mengadukan kesusahan dan kesedihanku. ... Wahai anak-anakku, pergi dan carilah berita tentang Yusuf beserta saudaranya. Janganlah kamu berputus asa dari rahmat Allah."
       },
       {
         "kind": "step",
@@ -494,5 +551,43 @@
       "slide-08.jpg"
     ],
     "carouselZip": "carousel.zip"
+  },
+  "drive": {
+    "folderId": "1Fgo5N_NN0kux_7fQvqoWF3LeOsbddOZj",
+    "url": "https://drive.google.com/drive/folders/1Fgo5N_NN0kux_7fQvqoWF3LeOsbddOZj",
+    "uploadedAt": "2026-12-26T11:02:01.459Z",
+    "files": {
+      "reel.mp4": "16DqNYApBYbLp93nNL0SlPLsjQqfmTXk7",
+      "slide-01.jpg": "1jg2sLnTJFfAqtDwJkXNTI6S-y_lqyYqB",
+      "slide-02.jpg": "1VDKz07G5w1PlU6hGJmbkR6ZBYWQJqUYw",
+      "slide-03.jpg": "1YK_Rd3vO8KjODE56ml7T2Yt77E4IUpYz",
+      "slide-04.jpg": "1JHKv6ukYr5pO1CT3C6PyRo-hv9ltXvBS",
+      "slide-05.jpg": "1PqJhAfMflTxtCeIXNss7OEXQrjJlPkdQ",
+      "slide-06.jpg": "18UMj0Tf9s24sGvvRUs8F9cnAdLazaGqt",
+      "slide-07.jpg": "1s1mweEgtisl6rYLgx8gMXiTjPpnEMt0e",
+      "slide-08.jpg": "1i_2LVUDg2z9KNpgcKMgix2OU6V6eH1i0",
+      "caption.txt": "1_Ub2elRVwVHg1tD4sKBZZkTHXVrgNZZR"
+    }
+  },
+  "calendar": {
+    "events": {
+      "reel-facebook": "06m35hlimok173e8ehqs9etbs0",
+      "reel": "cno1h5c2e5qnti08gh3atce3nk",
+      "reel-tiktok": "881elv5smmrahijtidpcmniu18",
+      "carousel": "pgu7qn1ttvkl72h7469gfeo2h0"
+    },
+    "syncedAt": "2026-12-26T11:02:03.434Z"
+  },
+  "scheduledFor": "2026-12-29T18:00",
+  "reelSlot": {
+    "date": "2026-12-30",
+    "plan": "morning"
+  },
+  "carouselAt": "2027-01-01T21:30",
+  "posted": {
+    "youtube": {
+      "at": "2026-12-26T10:47:30.494Z",
+      "url": "https://www.youtube.com/shorts/sp6-QXS9Hf8"
+    }
   }
 }

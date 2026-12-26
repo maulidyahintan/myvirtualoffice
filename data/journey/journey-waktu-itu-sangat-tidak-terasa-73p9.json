@@ -2,7 +2,7 @@
   "id": "journey-waktu-itu-sangat-tidak-terasa-73p9",
   "status": "posted",
   "created": "2026-12-19T00:47:48.093Z",
-  "updated": "2026-12-25T01:16:28.599Z",
+  "updated": "2026-12-26T10:20:42.527Z",
   "idea": {
     "theme": "waktu itu sangat tidak terasa",
     "feeling": "sadar ga sih klo waktu itu sangat cepat, perasaan baru kemaren kita jadi…",
@@ -205,6 +205,11 @@
       "time": "2026-12-25T01:16:27.209Z",
       "by": "spreadsheet",
       "message": "Centang diperbarui dari Google Spreadsheet"
+    },
+    {
+      "time": "2026-12-26T10:20:42.527Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
     }
   ],
   "script": {
@@ -470,7 +475,7 @@
       "reel-tiktok": "lp7bcr2g9rgpd1k6nl7l9cc4u8",
       "carousel": "n98ffnhsrcal6d45u8k6tse838"
     },
-    "syncedAt": "2026-12-23T14:13:01.841Z"
+    "syncedAt": "2026-12-26T10:20:42.527Z"
   },
   "scheduledFor": "2026-12-22T05:00",
   "posted": {

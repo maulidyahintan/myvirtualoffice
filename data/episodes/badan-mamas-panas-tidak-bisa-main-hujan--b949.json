@@ -1,7 +1,7 @@
 {
   "id": "badan-mamas-panas-tidak-bisa-main-hujan--b949",
   "created": "2026-12-18T06:14:07.730Z",
-  "modified": "2026-12-25T10:42:40.189Z",
+  "modified": "2026-12-26T11:22:38.491Z",
   "status": "needs_video_approval",
   "idea": {
     "title": "Badan Mamas Panas, Tidak Bisa Main Hujan! Ibu Usap Kepala dan Baca Doa Rasulullah ﷺ",
@@ -418,6 +418,51 @@
       "time": "2026-12-25T10:42:40.189Z",
       "by": "video-creator",
       "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-26T10:30:53.996Z",
+      "by": "pemilik",
+      "message": "Minta adegan 3 memakai aksi baru \"tugging-mothers-dress\""
+    },
+    {
+      "time": "2026-12-26T10:30:57.828Z",
+      "by": "sutradara",
+      "message": "Merevisi adegan 3: Pakai aksi baru \"tugging-mothers-dress\" di adegan ini: Mamas menarik-narik pelan"
+    },
+    {
+      "time": "2026-12-26T10:31:05.429Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-26T10:31:06.067Z",
+      "by": "video-creator",
+      "message": "Merender pratinjau adegan 3"
+    },
+    {
+      "time": "2026-12-26T10:34:23.170Z",
+      "by": "video-creator",
+      "message": "Pratinjau adegan 3 siap. Kalau sudah cocok, render ulang video lengkap."
+    },
+    {
+      "time": "2026-12-26T10:36:43.626Z",
+      "by": "sutradara",
+      "message": "memakai StructuredOutput"
+    },
+    {
+      "time": "2026-12-26T10:36:44.249Z",
+      "by": "sutradara",
+      "message": "Aksi baru dipasang otomatis di adegan 1, 5, 7, 9, 10, 11, 12"
+    },
+    {
+      "time": "2026-12-26T10:36:47.039Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-26T11:22:38.491Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
     }
   ],
   "statusNote": "Video siap ditonton & disetujui",
@@ -585,6 +630,12 @@
           "expression": "sad",
           "at": "Genangannya"
         }
+      ],
+      "actions": [
+        {
+          "character": "mamas",
+          "action": "pressing-hands-on-window"
+        }
       ]
     },
     {
@@ -616,7 +667,8 @@
         "mother",
         "mochi"
       ],
-      "expression": "happy",
+      "expression": "sad",
+      "screenText": "Boleh, ya?",
       "voiceTone": "merengek manja",
       "actions": [
         {
@@ -624,20 +676,25 @@
           "action": "approaching"
         },
         {
+          "character": "mamas",
+          "action": "tugging-mothers-dress",
+          "at": "Sebentar saja"
+        },
+        {
           "character": "mochi",
           "action": "circling",
-          "at": "Boleh, ya?"
+          "at": "Mamas pakai jas hujan"
         }
       ],
-      "requestedAction": {
-        "name": "tugging-mothers-dress",
-        "character": "mamas",
-        "description": "Mamas menarik-narik pelan ujung abaya Ibu dengan satu tangan sambil badannya bergoyang merengek."
-      },
       "moods": [
         {
           "character": "mother",
           "expression": "thinking"
+        },
+        {
+          "character": "mamas",
+          "expression": "happy",
+          "at": "Mamas pakai jas hujan"
         }
       ]
     },
@@ -697,18 +754,18 @@
       "actions": [
         {
           "character": "mamas",
-          "action": "scratching-head",
-          "at": "kepalanya pusing"
-        },
-        {
-          "character": "mamas",
-          "action": "hugging-knees",
-          "at": "Mamas terduduk"
+          "action": "tiptoeing-dizzy",
+          "at": "Diam-diam dia berjinjit"
         },
         {
           "character": "mochi",
           "action": "approaching",
           "at": "Mochi datang"
+        },
+        {
+          "character": "mamas",
+          "action": "hugging-knees",
+          "at": "Mamas sedih"
         },
         {
           "character": "mother",
@@ -794,23 +851,8 @@
         },
         {
           "character": "mochi",
-          "action": "approaching",
+          "action": "sleeping-on-cold-compress",
           "at": "Tiba-tiba Mochi melompat"
-        },
-        {
-          "character": "mochi",
-          "action": "sleeping",
-          "at": "lalu tidur di atasnya"
-        },
-        {
-          "character": "mochi",
-          "action": "startled",
-          "at": "Eh, kainnya dingin"
-        },
-        {
-          "character": "mochi",
-          "action": "hiding-behind-pillow",
-          "at": "Mochi kabur"
         }
       ],
       "requestedAction": {
@@ -881,7 +923,7 @@
         },
         {
           "character": "mother",
-          "action": "holding-shoulders",
+          "action": "giving-medicine-spoon",
           "at": "Ini obatnya"
         }
       ],
@@ -925,7 +967,7 @@
         },
         {
           "character": "mother",
-          "action": "holding-shoulders"
+          "action": "giving-medicine-spoon"
         }
       ]
     },
@@ -942,13 +984,18 @@
       "screenText": "Pintar!",
       "actions": [
         {
+          "character": "mother",
+          "action": "giving-medicine-spoon"
+        },
+        {
           "character": "mamas",
           "action": "lying-on-right-side",
           "at": "Lalu kita berdoa"
         },
         {
           "character": "mother",
-          "action": "holding-shoulders"
+          "action": "stroking-child-head",
+          "at": "Ibu usap kepala Mamas"
         }
       ],
       "requestedAction": {
@@ -987,7 +1034,7 @@
         },
         {
           "character": "mother",
-          "action": "holding-shoulders"
+          "action": "stroking-child-head"
         }
       ]
     },
@@ -1938,6 +1985,16 @@
         }
       }
     ],
-    "time": "2026-12-25T10:42:40.188Z"
+    "time": "2026-12-26T11:22:38.486Z"
+  },
+  "newActions": {
+    "seenAt": "2026-12-26T10:36:30.203Z",
+    "handled": [
+      "pressing-hands-on-window@1",
+      "tiptoeing-dizzy@5",
+      "sleeping-on-cold-compress@7",
+      "giving-medicine-spoon@9",
+      "stroking-child-head@11"
+    ]
   }
 }

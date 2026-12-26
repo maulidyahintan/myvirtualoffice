@@ -2,7 +2,7 @@
   "id": "journey-pelit-ke-istri-31by",
   "status": "needs_script_approval",
   "created": "2026-12-21T07:19:53.470Z",
-  "updated": "2026-12-22T12:37:24.461Z",
+  "updated": "2026-12-26T02:24:30.030Z",
   "idea": {
     "theme": "pelit ke istri",
     "feeling": "suami yang perhitungan ke istri",
@@ -45,6 +45,11 @@
       "time": "2026-12-22T12:37:24.461Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-26T02:24:30.030Z",
+      "by": "journey-dalil",
+      "message": "Teks Arab & arti dilengkapi: QS. Al-Baqarah: 233; HR. Bukhari no. 5364 dan Muslim no. 1714"
     }
   ],
   "note": "Naskah siap diperiksa",
@@ -65,14 +70,17 @@
         "kind": "story",
         "narration": "Dulu, Hindun, istri Abu Sufyan, datang ke Nabi. Ia bilang, suamiku pelit. Nafkahnya tidak cukup untukku dan anakku. Nabi tidak memarahinya. Nabi bilang, ambil secukupnya, dengan cara yang baik.",
         "onScreen": "Nabi: \"Ambillah secukupnya, dengan cara yang baik.\"",
-        "source": "HR. Bukhari no. 5364 dan Muslim no. 1714"
+        "source": "HR. Bukhari no. 5364 dan Muslim no. 1714",
+        "arabic": "إِنَّ أَبَا سُفْيَانَ رَجُلٌ شَحِيحٌ، وَلَيْسَ يُعْطِينِي مَا يَكْفِينِي وَوَلَدِي، إِلاَّ مَا أَخَذْتُ مِنْهُ وَهْوَ لاَ يَعْلَمُ فَقَالَ \" خُذِي مَا يَكْفِيكِ وَوَلَدَكِ بِالْمَعْرُوفِ",
+        "translation": "\"Abu Sufyan itu laki-laki yang pelit. Ia tidak memberiku nafkah yang cukup untukku dan anakku, kecuali yang aku ambil darinya tanpa sepengetahuannya.\" Nabi bersabda, \"Ambillah yang cukup untukmu dan anakmu dengan cara yang baik.\""
       },
       {
         "kind": "verse",
         "narration": "Allah berfirman, ayah wajib memberi makan dan pakaian kepada ibu anaknya, dengan cara yang baik. Tidak ada yang dibebani melebihi kemampuannya.",
         "onScreen": "Nafkah istri: dengan cara yang baik, sesuai kemampuan.",
         "arabic": "وَعَلَى ٱلْمَوْلُودِ لَهُۥ رِزْقُهُنَّ وَكِسْوَتُهُنَّ بِٱلْمَعْرُوفِ ۚ لَا تُكَلَّفُ نَفْسٌ إِلَّا وُسْعَهَا",
-        "source": "QS. Al-Baqarah: 233"
+        "source": "QS. Al-Baqarah: 233",
+        "translation": "Kewajiban ayah menanggung makan dan pakaian mereka dengan cara yang patut. Seseorang tidak dibebani, kecuali sesuai dengan kemampuannya."
       },
       {
         "kind": "story",
@@ -115,6 +123,13 @@
         "kind": "body",
         "title": "Adegan yang sering terjadi",
         "body": "Istri minta tambahan uang dapur. Jawabannya: \"Kemarin kan sudah, habis buat apa?\" Padahal susu anak habis, harga cabai naik. Akhirnya istri diam-diam menambal pakai tabungannya sendiri."
+      },
+      {
+        "kind": "verse",
+        "title": "Bunyi haditsnya",
+        "arabic": "إِنَّ أَبَا سُفْيَانَ رَجُلٌ شَحِيحٌ، وَلَيْسَ يُعْطِينِي مَا يَكْفِينِي وَوَلَدِي، إِلاَّ مَا أَخَذْتُ مِنْهُ وَهْوَ لاَ يَعْلَمُ فَقَالَ \" خُذِي مَا يَكْفِيكِ وَوَلَدَكِ بِالْمَعْرُوفِ",
+        "body": "\"Abu Sufyan itu laki-laki yang pelit. Ia tidak memberiku nafkah yang cukup untukku dan anakku, kecuali yang aku ambil darinya tanpa sepengetahuannya.\" Nabi bersabda, \"Ambillah yang cukup untukmu dan anakmu dengan cara yang baik.\"",
+        "source": "HR. Bukhari no. 5364 dan Muslim no. 1714"
       },
       {
         "kind": "body",

@@ -4,7 +4,7 @@
   "format": "long",
   "sourceId": "journey-bermuka-masam-ousc",
   "created": "2026-12-25T11:52:35.529Z",
-  "updated": "2026-12-25T13:04:10.669Z",
+  "updated": "2026-12-26T02:24:29.412Z",
   "idea": {
     "theme": "bermuka masam",
     "feeling": "terkadang kita suka bilang, ohh maaf saya ga bisa muka dua. padahal dalam…",
@@ -57,6 +57,11 @@
       "time": "2026-12-25T13:04:10.669Z",
       "by": "pengisi-suara",
       "message": "Suara berhenti di beat 1: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara AI gratis hari ini sudah habis (±10 adegan per model per hari); terisi lagi besok pukul 15.00 WIB (±18 jam 56 menit lagi)"
+    },
+    {
+      "time": "2026-12-26T02:24:29.412Z",
+      "by": "journey-dalil",
+      "message": "Teks Arab & arti dilengkapi: HR. Bukhari no. 6058 dan Muslim no. 2526, dari Abu Hurairah; HR. Bukhari no. 6032 dan Muslim no. 2591, dari Aisyah; HR. Muslim no. 2626, dari Abu Dzar"
     }
   ],
   "note": "Suara berhenti di beat 1: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara AI gratis hari ini sudah habis (±10 adegan per model per hari); terisi lagi besok pukul 15.00 WIB (±18 jam 56 menit lagi)",
@@ -87,7 +92,9 @@
         "kind": "story",
         "narration": "Tapi sebentar. Apa sebenarnya muka dua itu? Nabi pernah menjelaskannya. Nabi bilang, orang bermuka dua termasuk manusia paling buruk. Ke satu kelompok datang dengan satu wajah. Ke kelompok lain dengan wajah yang berbeda.",
         "onScreen": "Muka dua: satu wajah di sini, wajah lain di sana.",
-        "source": "HR. Bukhari no. 6058 dan Muslim no. 2526, dari Abu Hurairah"
+        "source": "HR. Bukhari no. 6058 dan Muslim no. 2526, dari Abu Hurairah",
+        "arabic": "إِنَّ مِنْ شَرِّ النَّاسِ ذَا الْوَجْهَيْنِ الَّذِي يَأْتِي هَؤُلاَءِ بِوَجْهٍ وَهَؤُلاَءِ بِوَجْهٍ",
+        "translation": "Sungguh, di antara manusia yang paling buruk adalah orang yang bermuka dua. Ia datang kepada satu kelompok dengan satu wajah, dan kepada kelompok lain dengan wajah yang lain."
       },
       {
         "kind": "story",
@@ -98,7 +105,9 @@
         "kind": "story",
         "narration": "Suatu hari, seorang laki-laki minta izin bertemu Nabi. Sebelum orang itu masuk, Nabi bilang ke Aisyah: dia orang yang buruk di kaumnya. Nabi tahu betul kelakuannya.",
         "onScreen": "Nabi tahu kelakuan tamunya buruk.",
-        "source": "HR. Bukhari no. 6032 dan Muslim no. 2591, dari Aisyah"
+        "source": "HR. Bukhari no. 6032 dan Muslim no. 2591, dari Aisyah",
+        "arabic": "ائْذَنُوا لَهُ فَلَبِئْسَ ابْنُ الْعَشِيرَةِ أَوْ بِئْسَ رَجُلُ الْعَشِيرَةِ",
+        "translation": "Izinkan dia masuk. Sungguh, dia seburuk-buruk anak kabilahnya, atau seburuk-buruk laki-laki dari kabilahnya."
       },
       {
         "kind": "story",
@@ -143,7 +152,9 @@
         "kind": "story",
         "narration": "Nabi juga berpesan, jangan remehkan kebaikan sekecil apa pun. Walau cuma menyambut saudaramu dengan wajah yang berseri. Senyum tipis yang terasa berat itu, tetap terhitung kebaikan.",
         "onScreen": "Jangan remehkan kebaikan, walau cuma wajah yang berseri.",
-        "source": "HR. Muslim no. 2626, dari Abu Dzar"
+        "source": "HR. Muslim no. 2626, dari Abu Dzar",
+        "arabic": "لاَ تَحْقِرَنَّ مِنَ الْمَعْرُوفِ شَيْئًا وَلَوْ أَنْ تَلْقَى أَخَاكَ بِوَجْهٍ طَلْقٍ",
+        "translation": "Jangan sekali-kali kamu meremehkan kebaikan sedikit pun, walaupun hanya dengan menyambut saudaramu dengan wajah yang berseri."
       },
       {
         "kind": "feeling",

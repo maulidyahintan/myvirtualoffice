@@ -1,10 +1,10 @@
 {
   "id": "journey-panjang-overthinking-dan-cemas-masa-depa-6r7x",
-  "status": "ready",
+  "status": "posted",
   "format": "long",
   "sourceId": "journey-overthinking-dan-cemas-masa-depan-wuda",
   "created": "2026-12-21T12:58:42.381Z",
-  "updated": "2026-12-25T11:50:36.883Z",
+  "updated": "2026-12-26T11:30:15.642Z",
   "idea": {
     "theme": "overthinking dan cemas masa depan",
     "feeling": "tiap malam berfikir bagaimana cara mendapatkan uang, bagaimana masa depan keluarga, bagaimana caranya mendapatkan ini itu banyak sekali pikiran dunia",
@@ -171,9 +171,83 @@
       "time": "2026-12-25T11:50:36.883Z",
       "by": "orchestrator",
       "message": "Dikembalikan ke siap diposting: videonya sudah disetujui, hanya upload yang gagal"
+    },
+    {
+      "time": "2026-12-26T02:23:15.423Z",
+      "by": "journey-dalil",
+      "message": "Teks Arab & arti dilengkapi: QS. At-Talaq: 2–3; QS. At-Talaq: 3; HR. At-Tirmidzi no. 2517, dihasankan Al-Albani; QS. Ali 'Imran: 173"
+    },
+    {
+      "time": "2026-12-26T02:25:43.249Z",
+      "by": "video-creator",
+      "message": "Merender video YouTube panjang (16:9)"
+    },
+    {
+      "time": "2026-12-26T02:26:36.493Z",
+      "by": "video-creator",
+      "message": "Video panjang dirender ulang; status tetap"
+    },
+    {
+      "time": "2026-12-26T02:27:12.230Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (2 file)"
+    },
+    {
+      "time": "2026-12-26T10:18:22.722Z",
+      "by": "drive",
+      "message": "Caption di Google Drive diperbarui"
+    },
+    {
+      "time": "2026-12-26T10:18:23.218Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 1 acara"
+    },
+    {
+      "time": "2026-12-26T10:20:35.079Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 1 acara"
+    },
+    {
+      "time": "2026-12-26T11:01:13.185Z",
+      "by": "drive",
+      "message": "Caption di Google Drive diperbarui"
+    },
+    {
+      "time": "2026-12-26T11:01:13.732Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 1 acara"
+    },
+    {
+      "time": "2026-12-26T11:01:20.293Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), langsung tayang: https://www.youtube.com/watch?v=Wz6M_yiqd0c"
+    },
+    {
+      "time": "2026-12-26T11:01:23.878Z",
+      "by": "drive",
+      "message": "Caption di Google Drive diperbarui"
+    },
+    {
+      "time": "2026-12-26T11:01:24.442Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 1 acara"
+    },
+    {
+      "time": "2026-12-26T11:23:43.241Z",
+      "by": "drive",
+      "message": "Caption di Google Drive diperbarui"
+    },
+    {
+      "time": "2026-12-26T11:23:43.669Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 1 acara"
+    },
+    {
+      "time": "2026-12-26T11:30:15.642Z",
+      "by": "drive",
+      "message": "Caption di Google Drive diperbarui"
     }
   ],
-  "note": "Upload ke YouTube gagal karena login YouTube Tasnie Journey kedaluwarsa. Jalankan `npm run auth:youtube-journey`, lalu tekan \"Upload ke YouTube sekarang\".",
   "script": {
     "title": "[YouTube Panjang] Menghitung Gaji di Kalkulator Tiap Malam: Janji Rezeki di Tengah Surat tentang Perceraian & Tawakal yang Melangkah (QS. Ath-Thalaq: 2–3)",
     "beats": [
@@ -219,14 +293,16 @@
         "narration": "Tepat di tengah aturan itu, Allah menyelipkan sebuah janji. Siapa yang bertakwa kepada Allah, Allah bukakan jalan keluar untuknya. Lalu Allah beri rezeki dari arah yang tak pernah ia sangka.",
         "onScreen": "Siapa bertakwa, Allah bukakan jalan keluar",
         "arabic": "وَمَن يَتَّقِ اللَّهَ يَجْعَل لَّهُ مَخْرَجًا ۝ وَيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُ",
-        "source": "QS. Ath-Thalaq: 2–3"
+        "source": "QS. Ath-Thalaq: 2–3",
+        "translation": "Siapa yang bertakwa kepada Allah, niscaya Allah akan membukakan jalan keluar baginya dan menganugerahkan kepadanya rezeki dari arah yang tidak dia duga."
       },
       {
         "kind": "verse",
         "narration": "Siapa yang bertawakal kepada Allah, Allah yang mencukupinya. Urusan Allah pasti terlaksana. Allah sudah menetapkan ukuran untuk segala sesuatu.",
         "onScreen": "Siapa bertawakal kepada Allah, Allah yang mencukupinya",
         "arabic": "وَمَن يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ ۚ إِنَّ اللَّهَ بَالِغُ أَمْرِهِ ۚ قَدْ جَعَلَ اللَّهُ لِكُلِّ شَيْءٍ قَدْرًا",
-        "source": "QS. Ath-Thalaq: 3"
+        "source": "QS. Ath-Thalaq: 3",
+        "translation": "Siapa yang bertawakal kepada Allah, niscaya Allah akan mencukupkan (keperluan)-nya. Sesungguhnya Allahlah yang menuntaskan urusan-Nya. Sungguh, Allah telah membuat ketentuan bagi setiap sesuatu."
       },
       {
         "kind": "story",
@@ -255,7 +331,8 @@
         "narration": "Seorang laki-laki pernah bertanya ke Nabi. Untaku kulepas saja, lalu aku bertawakal? Atau kuikat dulu? Nabi menjawab singkat. Ikat dulu, lalu bertawakallah.",
         "onScreen": "Ikat dulu untamu, lalu bertawakallah",
         "arabic": "اعْقِلْهَا وَتَوَكَّلْ",
-        "source": "HR. At-Tirmidzi no. 2517, dihasankan Al-Albani"
+        "source": "HR. At-Tirmidzi no. 2517, dihasankan Al-Albani",
+        "translation": "Ikatlah untamu, lalu bertawakallah."
       },
       {
         "kind": "story",
@@ -282,7 +359,8 @@
         "narration": "Keempat, sebelum tidur, ucapkan kalimat ini. Nabi Ibrahim mengucapkannya saat dilempar ke dalam api. Cukuplah Allah bagi kami. Allah sebaik-baik tempat bersandar.",
         "onScreen": "Cukuplah Allah bagi kami, sebaik-baik tempat bersandar",
         "arabic": "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ",
-        "source": "QS. Ali 'Imran: 173; HR. Bukhari no. 4563"
+        "source": "QS. Ali 'Imran: 173; HR. Bukhari no. 4563",
+        "translation": "Cukuplah Allah (menjadi penolong) bagi kami dan Allah sebaik-baik pelindung."
       },
       {
         "kind": "cta",
@@ -402,10 +480,23 @@
   "drive": {
     "folderId": "1Y_hGJUnToT4jW-BHEkOfjWUQMI9z5qT2",
     "url": "https://drive.google.com/drive/folders/1Y_hGJUnToT4jW-BHEkOfjWUQMI9z5qT2",
-    "uploadedAt": "2026-12-25T11:48:05.637Z",
+    "uploadedAt": "2026-12-26T11:30:15.642Z",
     "files": {
       "video-panjang.mp4": "1y1eudSS7cxwlwFxUytqZR7HShQBReSeU",
       "caption.txt": "1d9ek-h8FPci95MgKwBaI2XGkRHdpufGC"
+    }
+  },
+  "longShareAt": "2026-12-29T16:30",
+  "calendar": {
+    "events": {
+      "long": "5ulq3r8f56qs9cp53osapkg33k"
+    },
+    "syncedAt": "2026-12-26T11:23:43.669Z"
+  },
+  "posted": {
+    "youtube": {
+      "at": "2026-12-26T11:01:20.293Z",
+      "url": "https://www.youtube.com/watch?v=Wz6M_yiqd0c"
     }
   }
 }

@@ -2,7 +2,7 @@
   "id": "journey-ibu-ibu-pengennya-marah-mulu-pvo9",
   "status": "ready",
   "created": "2026-12-18T12:26:34.521Z",
-  "updated": "2026-12-23T15:02:41.277Z",
+  "updated": "2026-12-26T11:01:09.629Z",
   "idea": {
     "theme": "ibu ibu pengennya marah mulu",
     "feeling": "sebagai seorang ibu ibu sepertinya kesabaran itu setipis tisu banget, pengen…",
@@ -133,6 +133,26 @@
     },
     {
       "time": "2026-12-23T13:59:52.019Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
+    },
+    {
+      "time": "2026-12-26T10:18:17.868Z",
+      "by": "drive",
+      "message": "Caption di Google Drive diperbarui"
+    },
+    {
+      "time": "2026-12-26T10:18:19.435Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
+    },
+    {
+      "time": "2026-12-26T11:01:07.419Z",
+      "by": "drive",
+      "message": "Caption di Google Drive diperbarui"
+    },
+    {
+      "time": "2026-12-26T11:01:09.629Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 3 acara"
     }
@@ -403,7 +423,7 @@
   "drive": {
     "folderId": "1BuQlI9XhsO9wLZtdfKxRmZo_n-rSgUL4",
     "url": "https://drive.google.com/drive/folders/1BuQlI9XhsO9wLZtdfKxRmZo_n-rSgUL4",
-    "uploadedAt": "2026-12-23T13:59:50.717Z",
+    "uploadedAt": "2026-12-26T11:01:07.419Z",
     "files": {
       "reel.mp4": "14liVdjcsqH6XIg109GbG3_ERL1AEJUKd",
       "slide-01.jpg": "1E-tvzd2zX0HQuto_vgJtXKOtgWg4sgbL",
@@ -422,7 +442,7 @@
       "reel-tiktok": "au8kdhn822m0cuu0fdk57kkl1s",
       "carousel": "dg8fmuee5se0e1kob8dj5u7270"
     },
-    "syncedAt": "2026-12-23T13:59:52.019Z"
+    "syncedAt": "2026-12-26T11:01:09.629Z"
   },
   "note": "Reel & carousel dirender ulang; status tetap",
   "youtubeViews": {

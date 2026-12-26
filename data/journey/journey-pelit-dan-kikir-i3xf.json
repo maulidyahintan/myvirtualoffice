@@ -2,7 +2,7 @@
   "id": "journey-pelit-dan-kikir-i3xf",
   "status": "ready",
   "created": "2026-12-20T08:11:55.875Z",
-  "updated": "2026-12-25T01:16:28.603Z",
+  "updated": "2026-12-26T11:00:40.728Z",
   "idea": {
     "theme": "pelit dan kikir",
     "feeling": "pernah ga sih mikir, sayang uangnya mau diamalin, sayang uangnya buat bantu…",
@@ -140,6 +140,26 @@
       "time": "2026-12-25T01:16:27.209Z",
       "by": "spreadsheet",
       "message": "Centang diperbarui dari Google Spreadsheet"
+    },
+    {
+      "time": "2026-12-26T10:17:53.858Z",
+      "by": "drive",
+      "message": "Caption di Google Drive diperbarui"
+    },
+    {
+      "time": "2026-12-26T10:17:55.347Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
+    },
+    {
+      "time": "2026-12-26T11:00:38.992Z",
+      "by": "drive",
+      "message": "Caption di Google Drive diperbarui"
+    },
+    {
+      "time": "2026-12-26T11:00:40.728Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
     }
   ],
   "script": {
@@ -400,7 +420,7 @@
   "drive": {
     "folderId": "1uzTuZT1KP5e6AmFsV27qLGNBMTGXhBDR",
     "url": "https://drive.google.com/drive/folders/1uzTuZT1KP5e6AmFsV27qLGNBMTGXhBDR",
-    "uploadedAt": "2026-12-23T14:06:02.276Z",
+    "uploadedAt": "2026-12-26T11:00:38.992Z",
     "files": {
       "reel.mp4": "18l0dkzftD5Lei5KjJjQBU10nO-RIivb1",
       "slide-01.jpg": "1K28K7aejN5tJjizy0ymJMeo9oQC_i7h0",
@@ -419,7 +439,7 @@
       "reel-tiktok": "4p4kvno44kt7blqh3o3m7heo9s",
       "carousel": "lj5hsbjnsnuldcujjhogtj1fl4"
     },
-    "syncedAt": "2026-12-23T14:06:03.875Z"
+    "syncedAt": "2026-12-26T11:00:40.728Z"
   },
   "note": "Reel & carousel dirender ulang; status tetap",
   "youtubeViews": {

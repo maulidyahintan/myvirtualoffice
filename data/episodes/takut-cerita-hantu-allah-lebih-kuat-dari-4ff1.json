@@ -1,7 +1,7 @@
 {
   "id": "takut-cerita-hantu-allah-lebih-kuat-dari-4ff1",
   "created": "2026-12-03T10:53:08.400Z",
-  "modified": "2026-12-22T03:21:20.606Z",
+  "modified": "2026-12-25T17:50:58.958Z",
   "status": "scheduled",
   "idea": {
     "title": "Takut Cerita Hantu? Allah Lebih Kuat dari Apa Pun",
@@ -318,7 +318,7 @@
     "pageId": "1383005048238430"
   },
   "retention": {
-    "measuredAt": "2026-12-21T23:56:26.306Z",
+    "measuredAt": "2026-12-25T17:49:52.821Z",
     "videoId": "Gqakv-G7IvE",
     "videoSeconds": 65,
     "scenes": [
@@ -326,16 +326,16 @@
         "scene": 1,
         "start": 1.5,
         "end": 25.633333333333333,
-        "audienceStart": 0.9692307692307692,
-        "audienceEnd": 0.1,
-        "leftShare": 0.8968253968253969
+        "audienceStart": 0.9720307692307693,
+        "audienceEnd": 0.0909,
+        "leftShare": 0.9064844417713906
       },
       {
         "scene": 2,
         "start": 25.633333333333333,
         "end": 62.36666666666667,
-        "audienceStart": 0.1,
-        "audienceEnd": 0.1,
+        "audienceStart": 0.0909,
+        "audienceEnd": 0.0909,
         "leftShare": 0
       }
     ]

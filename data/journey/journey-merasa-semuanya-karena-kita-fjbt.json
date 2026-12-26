@@ -2,7 +2,7 @@
   "id": "journey-merasa-semuanya-karena-kita-fjbt",
   "status": "ready",
   "created": "2026-12-18T08:34:35.033Z",
-  "updated": "2026-12-25T01:16:28.603Z",
+  "updated": "2026-12-26T11:00:50.675Z",
   "idea": {
     "theme": "merasa semuanya karena kita",
     "feeling": "kadang kita suka ngerasa, semua yg terjadi karena usaha kita. kalau kita ga ada…",
@@ -195,6 +195,26 @@
       "time": "2026-12-25T01:16:27.209Z",
       "by": "spreadsheet",
       "message": "Centang diperbarui dari Google Spreadsheet"
+    },
+    {
+      "time": "2026-12-26T10:18:02.817Z",
+      "by": "drive",
+      "message": "Caption di Google Drive diperbarui"
+    },
+    {
+      "time": "2026-12-26T10:18:04.775Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
+    },
+    {
+      "time": "2026-12-26T11:00:48.799Z",
+      "by": "drive",
+      "message": "Caption di Google Drive diperbarui"
+    },
+    {
+      "time": "2026-12-26T11:00:50.675Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
     }
   ],
   "script": {
@@ -494,7 +514,7 @@
   "drive": {
     "folderId": "11o7gCdTaV1EpCUjQ_T-rrf8OYLPnNd-N",
     "url": "https://drive.google.com/drive/folders/11o7gCdTaV1EpCUjQ_T-rrf8OYLPnNd-N",
-    "uploadedAt": "2026-12-23T14:04:20.867Z",
+    "uploadedAt": "2026-12-26T11:00:48.799Z",
     "files": {
       "reel.mp4": "1rovQTcSb9O37J1Eyq7fFlpD-YN8tcHWF",
       "slide-01.jpg": "1I34AeDFsDCliJGmFQRwv4_gOHUW_fXoc",
@@ -516,7 +536,7 @@
       "reel-tiktok": "9153psauvo399ibp7capgcclhs",
       "carousel": "vl7m1q16q46rc8kkd3nrg269eg"
     },
-    "syncedAt": "2026-12-23T14:04:22.890Z"
+    "syncedAt": "2026-12-26T11:00:50.675Z"
   },
   "note": "Reel & carousel dirender ulang; status tetap",
   "youtubeViews": {

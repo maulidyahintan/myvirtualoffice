@@ -2,7 +2,7 @@
   "id": "journey-merasa-lebih-baik-dari-orang-lain-stbq",
   "status": "needs_script_approval",
   "created": "2026-12-19T02:28:39.926Z",
-  "updated": "2026-12-22T13:37:15.160Z",
+  "updated": "2026-12-26T02:24:15.621Z",
   "idea": {
     "theme": "merasa lebih baik dari orang lain",
     "feeling": "pernah ga sih kalian merasa lebih baik dari orang lain, padahal itu tidak…",
@@ -130,6 +130,11 @@
       "time": "2026-12-22T13:37:15.160Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-26T02:24:15.621Z",
+      "by": "journey-dalil",
+      "message": "Teks Arab & arti dilengkapi: QS. Al-Hujurat: 11; HR. Muslim no. 91; QS. Al-Muddassir: 38"
     }
   ],
   "note": "Naskah siap diperiksa",
@@ -151,14 +156,16 @@
         "narration": "Wahai orang beriman, jangan mengolok-olok orang lain. Bisa jadi, mereka lebih baik. Begitu juga sesama perempuan. Artinya, orang yang kita remehkan bisa jadi lebih dicintai Allah.",
         "onScreen": "Bisa jadi, mereka lebih baik darimu",
         "arabic": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا يَسْخَرْ قَوْمٌ مِّن قَوْمٍ عَسَىٰٓ أَن يَكُونُوا۟ خَيْرًا مِّنْهُمْ وَلَا نِسَآءٌ مِّن نِّسَآءٍ عَسَىٰٓ أَن يَكُنَّ خَيْرًا مِّنْهُنَّ",
-        "source": "QS. Al-Hujurat: 11; Tafsir Ibnu Katsir, QS. Al-Hujurat: 11"
+        "source": "QS. Al-Hujurat: 11; Tafsir Ibnu Katsir, QS. Al-Hujurat: 11",
+        "translation": "Wahai orang-orang yang beriman, janganlah suatu kaum mengolok-olok kaum yang lain (karena) boleh jadi mereka (yang diolok-olokkan itu) lebih baik daripada mereka (yang mengolok-olok) dan jangan pula perempuan-perempuan (mengolok-olok) perempuan lain (karena) boleh jadi perempuan (yang diolok-olok itu) lebih baik daripada perempuan (yang mengolok-olok)."
       },
       {
         "kind": "verse",
         "narration": "Nabi pernah bilang, sombong itu menolak kebenaran dan meremehkan orang.",
         "onScreen": "Meremehkan orang, diam-diam itu bibit sombong",
         "arabic": "الْكِبْرُ بَطَرُ الْحَقِّ وَغَمْطُ النَّاسِ",
-        "source": "HR. Muslim no. 91"
+        "source": "HR. Muslim no. 91",
+        "translation": "Sombong itu menolak kebenaran dan meremehkan orang lain."
       },
       {
         "kind": "story",
@@ -174,7 +181,9 @@
         "kind": "step",
         "narration": "Nanti, setiap orang menanggung amalnya sendiri.",
         "onScreen": "Nanti, setiap orang menanggung amalnya sendiri",
-        "source": "QS. Al-Muddatsir: 38"
+        "source": "QS. Al-Muddatsir: 38",
+        "arabic": "كُلُّ نَفْسٍۢ بِمَا كَسَبَتْ رَهِيْنَةٌۙ",
+        "translation": "Setiap orang bertanggung jawab atas apa yang telah ia lakukan."
       },
       {
         "kind": "cta",
@@ -240,6 +249,13 @@
         "kind": "body",
         "title": "Yang bisa kita lakukan hari ini",
         "body": "Saat hati mulai menilai, bisikkan doa dengan bahasamu sendiri: \"Ya Allah, baikkan dia, dan baikkan aku juga.\" Lalu tanya diri sendiri: shalatku, lisanku, hatiku sudah benar?"
+      },
+      {
+        "kind": "verse",
+        "title": "Bunyi ayatnya",
+        "arabic": "كُلُّ نَفْسٍۢ بِمَا كَسَبَتْ رَهِيْنَةٌۙ",
+        "body": "Setiap orang bertanggung jawab atas apa yang telah ia lakukan.",
+        "source": "QS. Al-Muddassir: 38"
       },
       {
         "kind": "body",

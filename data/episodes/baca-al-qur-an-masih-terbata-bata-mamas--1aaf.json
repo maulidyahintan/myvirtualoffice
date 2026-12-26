@@ -1,8 +1,8 @@
 {
   "id": "baca-al-qur-an-masih-terbata-bata-mamas--1aaf",
   "created": "2026-12-20T08:14:23.504Z",
-  "modified": "2026-12-25T10:59:10.276Z",
-  "status": "needs_audio",
+  "modified": "2026-12-26T10:07:28.339Z",
+  "status": "needs_video_approval",
   "idea": {
     "title": "Baca Al-Qur'an Masih Terbata-bata? Mamas Malu, Ternyata Allah Beri Dua Pahala!",
     "series": "kisah-sebelum-tidur",
@@ -87,9 +87,59 @@
       "time": "2026-12-25T10:59:10.276Z",
       "by": "orchestrator",
       "message": "Siap direkam: bacakan narasi adegan secara berurutan"
+    },
+    {
+      "time": "2026-12-26T09:41:57.054Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-26T09:41:58.038Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 4 adegan dengan suara AI gratis"
+    },
+    {
+      "time": "2026-12-26T09:42:03.574Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 1 diisi suara AI (1/4)"
+    },
+    {
+      "time": "2026-12-26T09:42:10.773Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (2/4)"
+    },
+    {
+      "time": "2026-12-26T09:42:20.555Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 3 diisi suara AI (3/4)"
+    },
+    {
+      "time": "2026-12-26T09:42:28.894Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (4/4)"
+    },
+    {
+      "time": "2026-12-26T09:42:28.895Z",
+      "by": "pengisi-suara",
+      "message": "4 adegan diisi suara AI · semua adegan sudah ada suaranya, dengarkan lalu render"
+    },
+    {
+      "time": "2026-12-26T09:55:59.551Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-26T09:56:01.291Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-26T10:07:28.339Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
     }
   ],
-  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
+  "statusNote": "Video siap ditonton & disetujui",
   "script": {
     "title": "Baca Al-Qur'an Masih Terbata-bata? Mamas Malu, Ternyata Allah Beri Dua Pahala!",
     "summary": "Mamas malu karena bacaan Al-Qur'annya masih tersendat. Mochi yang menguap membuatnya makin malu. Ibu menenangkan Mamas dengan hadits: orang yang membaca Al-Qur'an terbata-bata dan merasa berat mendapat dua pahala. Rasa malu Mamas berubah jadi semangat untuk terus berlatih. Penutupnya menyambung lagi ke hook.",
@@ -372,5 +422,145 @@
       "shorts islami anak"
     ],
     "thumbnailText": "Dua Pahala!"
+  },
+  "audioPerScene": [
+    "audio/baca-al-qur-an-masih-terbata-bata-mamas--1aaf-adegan-1-ai-my48d4j9.wav",
+    "audio/baca-al-qur-an-masih-terbata-bata-mamas--1aaf-adegan-2-ai-my48da38.wav",
+    "audio/baca-al-qur-an-masih-terbata-bata-mamas--1aaf-adegan-3-ai-my48dhmy.wav",
+    "audio/baca-al-qur-an-masih-terbata-bata-mamas--1aaf-adegan-4-ai-my48do2m.wav"
+  ],
+  "sceneOffsets": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "aiVoiceScenes": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "aiVoiceModels": {
+    "audio/baca-al-qur-an-masih-terbata-bata-mamas--1aaf-adegan-1-ai-my48d4j9.wav": "gemini-3.1-flash-tts-preview",
+    "audio/baca-al-qur-an-masih-terbata-bata-mamas--1aaf-adegan-2-ai-my48da38.wav": "gemini-3.1-flash-tts-preview",
+    "audio/baca-al-qur-an-masih-terbata-bata-mamas--1aaf-adegan-3-ai-my48dhmy.wav": "gemini-3.1-flash-tts-preview",
+    "audio/baca-al-qur-an-masih-terbata-bata-mamas--1aaf-adegan-4-ai-my48do2m.wav": "gemini-3.1-flash-tts-preview"
+  },
+  "recordingMode": "per-scene",
+  "audioFile": "audio/baca-al-qur-an-masih-terbata-bata-mamas--1aaf-gabung.wav",
+  "render": {
+    "video": "baca-al-qur-an-masih-terbata-bata-mamas--1aaf.mp4",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 8.033333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 3.571021,
+              "end": 4.470521
+            },
+            {
+              "start": 7.070708,
+              "end": 7.44
+            }
+          ],
+          "seconds": 7.44
+        }
+      },
+      {
+        "start": 8.033333333333333,
+        "duration": 11.533333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.176979,
+              "end": 1.778312
+            },
+            {
+              "start": 3.474813,
+              "end": 4.279937
+            },
+            {
+              "start": 7.261479,
+              "end": 8.068583
+            },
+            {
+              "start": 10.516396,
+              "end": 10.93
+            }
+          ],
+          "seconds": 10.93
+        }
+      },
+      {
+        "start": 19.566666666666666,
+        "duration": 19.133333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.242062,
+              "end": 2.967958
+            },
+            {
+              "start": 4.993354,
+              "end": 5.654604
+            },
+            {
+              "start": 6.576667,
+              "end": 7.47175
+            },
+            {
+              "start": 11.094812,
+              "end": 11.591437
+            },
+            {
+              "start": 12.859771,
+              "end": 13.553542
+            },
+            {
+              "start": 15.323812,
+              "end": 16.235125
+            }
+          ],
+          "seconds": 18.52
+        }
+      },
+      {
+        "start": 38.7,
+        "duration": 18.6,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 2.031083,
+              "end": 2.60875
+            },
+            {
+              "start": 5.743896,
+              "end": 6.438625
+            },
+            {
+              "start": 7.417979,
+              "end": 7.897104
+            },
+            {
+              "start": 9.506833,
+              "end": 10.076042
+            },
+            {
+              "start": 11.722646,
+              "end": 12.241896
+            },
+            {
+              "start": 13.613292,
+              "end": 14.033979
+            }
+          ],
+          "seconds": 17.02
+        }
+      }
+    ],
+    "time": "2026-12-26T10:07:28.335Z"
   }
 }

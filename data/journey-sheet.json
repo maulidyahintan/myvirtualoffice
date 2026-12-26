@@ -192,11 +192,11 @@
         true,
         true,
         true,
-        false,
-        false,
-        false,
-        false,
-        false
+        true,
+        true,
+        true,
+        true,
+        true
       ]
     },
     "journey-belum-dikaruniai-anak-ul3c": {
@@ -206,11 +206,11 @@
         true,
         true,
         true,
-        false,
-        false,
-        false,
-        false,
-        false
+        true,
+        true,
+        true,
+        true,
+        true
       ]
     },
     "journey-sombong-zacx": {
@@ -220,11 +220,11 @@
         true,
         true,
         true,
-        false,
-        false,
-        false,
-        false,
-        false
+        true,
+        true,
+        true,
+        true,
+        true
       ]
     },
     "journey-hafalan-al-quran-s14f": {
@@ -272,10 +272,10 @@
     "journey-berperilaku-kepada-kedua-orang-tua-aqzn": {
       "row": 22,
       "ticks": [
-        false,
-        false,
         true,
-        false,
+        true,
+        true,
+        true,
         false,
         false,
         false,
@@ -286,10 +286,10 @@
     "journey-rezeki-pekerjaan-87oo": {
       "row": 23,
       "ticks": [
-        false,
-        false,
         true,
-        false,
+        true,
+        true,
+        true,
         false,
         false,
         false,
@@ -355,6 +355,160 @@
     },
     "journey-khodratnya-wanita-3cu9": {
       "row": 28,
+      "ticks": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "journey-syukur-di-hari-biasa-wio0": {
+      "row": 29,
+      "ticks": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "journey-panjang-kenapa-harus-pusing-memeikirkan-47s8": {
+      "row": 30,
+      "ticks": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "journey-panjang-overthinking-dan-cemas-masa-depa-6r7x": {
+      "row": 31,
+      "ticks": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "journey-panjang-lelah-ingin-menyerah-hwg7": {
+      "row": 32,
+      "ticks": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "journey-panjang-asbabun-nuzul-3l2e": {
+      "row": 33,
+      "ticks": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "journey-pernikahan-keluarga-47rs": {
+      "row": 34,
+      "ticks": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "journey-doa-yang-belum-dikabulkan-j40w": {
+      "row": 35,
+      "ticks": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "journey-janji-allah-ada-kemudahan-setelah-kesuli-9x26": {
+      "row": 36,
+      "ticks": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "journey-memaafkan-luka-lama-wenv": {
+      "row": 37,
+      "ticks": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "journey-waktu-itu-sangat-berharga-pc6u": {
+      "row": 38,
+      "ticks": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "journey-panjang-asbabun-nuzul-f49t": {
+      "row": 39,
       "ticks": [
         false,
         false,

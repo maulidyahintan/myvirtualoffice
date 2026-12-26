@@ -1,8 +1,8 @@
 {
   "id": "lampu-sudah-mati-mamas-lupa-sesuatu-doa--b3a7",
   "created": "2026-12-24T00:12:26.756Z",
-  "modified": "2026-12-25T10:59:54.343Z",
-  "status": "needs_audio",
+  "modified": "2026-12-26T10:30:52.978Z",
+  "status": "scheduled",
   "idea": {
     "title": "Lampu Sudah Mati, Mamas Lupa Sesuatu! Doa Sebelum Tidur \"Bismika Allahumma Amutu wa Ahya\"",
     "series": "doa-harian",
@@ -103,9 +103,84 @@
       "time": "2026-12-25T10:59:54.343Z",
       "by": "pengisi-suara",
       "message": "1 adegan diisi suara AI · berhenti: Semua 2 kunci Gemini sudah habis jatahnya. Episode ini sudah memakai suara model cadangan, dan jatahnya habis hari ini; supaya suaranya tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±21 jam lagi) · rekam sendiri adegan 2, 3, 4"
+    },
+    {
+      "time": "2026-12-26T09:41:48.587Z",
+      "by": "pemilik",
+      "message": "Minta semua adegan kosong diisi suara AI satu per satu"
+    },
+    {
+      "time": "2026-12-26T09:41:49.715Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi 2 adegan dengan suara AI gratis (adegan 3 berisi bacaan Arab, rekam sendiri)"
+    },
+    {
+      "time": "2026-12-26T09:42:10.413Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 2 diisi suara AI (1/2)"
+    },
+    {
+      "time": "2026-12-26T09:45:02.609Z",
+      "by": "pengisi-suara",
+      "message": "Adegan 4 diisi suara AI (2/2)"
+    },
+    {
+      "time": "2026-12-26T09:45:02.610Z",
+      "by": "pengisi-suara",
+      "message": "2 adegan diisi suara AI · rekam sendiri adegan 3"
+    },
+    {
+      "time": "2026-12-26T09:55:46.028Z",
+      "by": "pemilik",
+      "message": "Rekaman adegan 3 diupload"
+    },
+    {
+      "time": "2026-12-26T09:55:52.441Z",
+      "by": "pemilik",
+      "message": "Mulai render"
+    },
+    {
+      "time": "2026-12-26T09:55:53.461Z",
+      "by": "video-creator",
+      "message": "Render dengan rekaman suara"
+    },
+    {
+      "time": "2026-12-26T10:05:24.010Z",
+      "by": "video-creator",
+      "message": "Video siap ditonton & disetujui"
+    },
+    {
+      "time": "2026-12-26T10:30:40.051Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-29 12:00"
+    },
+    {
+      "time": "2026-12-26T10:30:44.162Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-26T10:30:50.602Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-12-26T10:30:50.603Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-29T05:00:00.000Z"
+    },
+    {
+      "time": "2026-12-26T10:30:50.605Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-12-26T10:30:52.978Z",
+      "by": "channel-manager",
+      "message": "Gagal mengirim ke Facebook: Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
     }
   ],
-  "statusNote": "Siap direkam: bacakan narasi adegan secara berurutan",
+  "statusNote": "Terjadwal tayang 2026-12-29T05:00:00.000Z",
   "script": {
     "title": "Lampu Sudah Mati, Mamas Lupa Sesuatu! Doa Sebelum Tidur \"Bismika Allahumma Amutu wa Ahya\"",
     "summary": "Lampu kamar sudah mati, tetapi Mamas merasa lupa sesuatu. Ternyata Mamas belum berdoa sebelum tidur. Mochi duduk tegak di bantal seperti ikut menunggu. Ibu mengajak Mamas dan adik-adik membaca \"Bismika Allahumma amutu wa ahya\". Ibu lalu menjelaskan bahwa Allah menjaga kita saat tidur sampai bangun lagi. Penutupnya menyambung kembali ke hook: lampu mati, dan kali ini Mamas sudah tidak lupa.",
@@ -342,9 +417,9 @@
   },
   "audioPerScene": [
     "audio/lampu-sudah-mati-mamas-lupa-sesuatu-doa--b3a7-adegan-1-ai-my2vpdt0.wav",
-    null,
-    null,
-    null
+    "audio/lampu-sudah-mati-mamas-lupa-sesuatu-doa--b3a7-adegan-2-ai-my48d9t8.wav",
+    "audio/lampu-sudah-mati-mamas-lupa-sesuatu-doa--b3a7-adegan-3-my48uqme.mp3",
+    "audio/lampu-sudah-mati-mamas-lupa-sesuatu-doa--b3a7-adegan-4-ai-my48gyoe.wav"
   ],
   "sceneOffsets": [
     null,
@@ -354,12 +429,126 @@
   ],
   "aiVoiceScenes": [
     true,
+    true,
     false,
-    false,
-    false
+    true
   ],
   "aiVoiceModels": {
-    "audio/lampu-sudah-mati-mamas-lupa-sesuatu-doa--b3a7-adegan-1-ai-my2vpdt0.wav": "gemini-2.5-flash-preview-tts"
+    "audio/lampu-sudah-mati-mamas-lupa-sesuatu-doa--b3a7-adegan-1-ai-my2vpdt0.wav": "gemini-2.5-flash-preview-tts",
+    "audio/lampu-sudah-mati-mamas-lupa-sesuatu-doa--b3a7-adegan-2-ai-my48d9t8.wav": "gemini-2.5-flash-preview-tts",
+    "audio/lampu-sudah-mati-mamas-lupa-sesuatu-doa--b3a7-adegan-4-ai-my48gyoe.wav": "gemini-2.5-flash-preview-tts"
   },
-  "recordingMode": "per-scene"
+  "recordingMode": "per-scene",
+  "audioFile": "audio/lampu-sudah-mati-mamas-lupa-sesuatu-doa--b3a7-gabung.wav",
+  "render": {
+    "video": "lampu-sudah-mati-mamas-lupa-sesuatu-doa--b3a7.mp4",
+    "scenes": [
+      {
+        "start": 0,
+        "duration": 7.266666666666667,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 0.534687,
+              "end": 1.328354
+            },
+            {
+              "start": 2.350521,
+              "end": 3.220521
+            },
+            {
+              "start": 3.432042,
+              "end": 4.021229
+            },
+            {
+              "start": 4.818604,
+              "end": 5.263333
+            }
+          ],
+          "seconds": 6.68
+        }
+      },
+      {
+        "start": 7.266666666666667,
+        "duration": 12.033333333333333,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.039042,
+              "end": 1.7245
+            },
+            {
+              "start": 2.939958,
+              "end": 4.421188
+            },
+            {
+              "start": 6.756958,
+              "end": 8.66525
+            },
+            {
+              "start": 8.853417,
+              "end": 9.994958
+            }
+          ],
+          "seconds": 11.41
+        }
+      },
+      {
+        "start": 19.3,
+        "duration": 5.633333333333334,
+        "speechAlignment": {
+          "pauses": [],
+          "seconds": 5.05
+        }
+      },
+      {
+        "start": 24.933333333333334,
+        "duration": 20.333333333333332,
+        "speechAlignment": {
+          "pauses": [
+            {
+              "start": 1.506271,
+              "end": 1.975313
+            },
+            {
+              "start": 3.938479,
+              "end": 4.377708
+            },
+            {
+              "start": 5.501625,
+              "end": 5.879812
+            },
+            {
+              "start": 6.985521,
+              "end": 8.041792
+            },
+            {
+              "start": 12.479792,
+              "end": 13.260438
+            },
+            {
+              "start": 13.396229,
+              "end": 14.299479
+            },
+            {
+              "start": 15.279708,
+              "end": 15.969646
+            }
+          ],
+          "seconds": 18.73
+        }
+      }
+    ],
+    "time": "2026-12-26T10:05:23.984Z"
+  },
+  "selectedSchedule": "2026-12-29T05:00:00.000Z",
+  "youtube": {
+    "videoId": "JpvovQeVcS0",
+    "url": "https://www.youtube.com/watch?v=JpvovQeVcS0",
+    "publishTime": "2026-12-29T05:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
+  }
 }

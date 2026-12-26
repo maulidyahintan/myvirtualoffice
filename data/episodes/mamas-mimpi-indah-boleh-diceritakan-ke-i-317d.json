@@ -1,8 +1,8 @@
 {
   "id": "mamas-mimpi-indah-boleh-diceritakan-ke-i-317d",
   "created": "2026-12-25T01:16:27.181Z",
-  "modified": "2026-12-25T11:21:51.800Z",
-  "status": "needs_video_approval",
+  "modified": "2026-12-26T10:29:40.808Z",
+  "status": "scheduled",
   "idea": {
     "title": "Mamas Mimpi Indah! Boleh Diceritakan ke Ibu?",
     "series": "kenapa-ya",
@@ -153,9 +153,59 @@
       "time": "2026-12-25T11:21:51.800Z",
       "by": "pemilik",
       "message": "Dipulihkan"
+    },
+    {
+      "time": "2026-12-26T01:58:08.273Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-27 12:00"
+    },
+    {
+      "time": "2026-12-26T01:58:11.714Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-26T01:58:22.024Z",
+      "by": "upload",
+      "message": "The user has exceeded the number of videos they may upload."
+    },
+    {
+      "time": "2026-12-26T01:58:24.759Z",
+      "by": "pemilik",
+      "message": "Dipulihkan"
+    },
+    {
+      "time": "2026-12-26T10:29:22.638Z",
+      "by": "pemilik",
+      "message": "Video disetujui, tayang 2026-12-28 12:00"
+    },
+    {
+      "time": "2026-12-26T10:29:26.681Z",
+      "by": "channel-manager",
+      "message": "Upload ke YouTube"
+    },
+    {
+      "time": "2026-12-26T10:29:37.247Z",
+      "by": "channel-manager",
+      "message": "Dimasukkan ke playlist \"Obrolan Islami Anak Shorts\""
+    },
+    {
+      "time": "2026-12-26T10:29:37.255Z",
+      "by": "channel-manager",
+      "message": "Terjadwal tayang 2026-12-28T05:00:00.000Z"
+    },
+    {
+      "time": "2026-12-26T10:29:37.262Z",
+      "by": "channel-manager",
+      "message": "Mengirim ke Page Facebook (Reels, atau video biasa kalau lebih dari 90 detik)"
+    },
+    {
+      "time": "2026-12-26T10:29:40.808Z",
+      "by": "channel-manager",
+      "message": "Gagal mengirim ke Facebook: Facebook: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
     }
   ],
-  "statusNote": "Dipulihkan",
+  "statusNote": "Terjadwal tayang 2026-12-28T05:00:00.000Z",
   "script": {
     "title": "Mamas Mimpi Indah! Boleh Diceritakan ke Ibu?",
     "summary": "Mamas bangun pagi dengan gembira dan berlari ke dapur. Mamas tahu mimpi buruk tidak perlu diceritakan, lalu bertanya: kalau mimpi indah, boleh diceritakan? Ibu menjawab dengan hadits Bukhari: mimpi yang disukai datang dari Allah, jadi pujilah Allah lalu boleh diceritakan. Mamas mengucapkan Alhamdulillah, lalu bercerita tentang mimpinya naik perahu bersama Mochi. Di dapur, Mochi ikut melompat lucu ke pelukan Ibu.",
@@ -561,5 +611,14 @@
     ],
     "time": "2026-12-25T11:03:32.549Z"
   },
-  "selectedSchedule": "2026-12-27T05:00:00.000Z"
+  "selectedSchedule": "2026-12-28T05:00:00.000Z",
+  "youtube": {
+    "videoId": "GtSXX-V0uDI",
+    "url": "https://www.youtube.com/watch?v=GtSXX-V0uDI",
+    "publishTime": "2026-12-28T05:00:00.000Z",
+    "playlist": {
+      "name": "Obrolan Islami Anak Shorts",
+      "id": "PLVmcdemlHVGc"
+    }
+  }
 }

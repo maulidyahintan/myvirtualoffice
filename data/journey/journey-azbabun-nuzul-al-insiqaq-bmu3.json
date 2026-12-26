@@ -2,7 +2,7 @@
   "id": "journey-azbabun-nuzul-al-insiqaq-bmu3",
   "status": "ready",
   "created": "2026-12-22T09:34:13.083Z",
-  "updated": "2026-12-23T15:02:41.261Z",
+  "updated": "2026-12-26T11:01:24.925Z",
   "idea": {
     "theme": "azbabun nuzul al insiqaq",
     "feeling": "azbabun nuzul al insiqaq",
@@ -173,6 +173,26 @@
     },
     {
       "time": "2026-12-23T13:55:52.320Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
+    },
+    {
+      "time": "2026-12-26T10:18:32.347Z",
+      "by": "drive",
+      "message": "Caption di Google Drive diperbarui"
+    },
+    {
+      "time": "2026-12-26T10:18:33.680Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
+    },
+    {
+      "time": "2026-12-26T11:01:23.354Z",
+      "by": "drive",
+      "message": "Caption di Google Drive diperbarui"
+    },
+    {
+      "time": "2026-12-26T11:01:24.925Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 3 acara"
     }
@@ -452,7 +472,7 @@
   "drive": {
     "folderId": "1SwPIH9BtJ1QLLVodpMV5YRHFmJPPmn-T",
     "url": "https://drive.google.com/drive/folders/1SwPIH9BtJ1QLLVodpMV5YRHFmJPPmn-T",
-    "uploadedAt": "2026-12-23T13:55:50.697Z",
+    "uploadedAt": "2026-12-26T11:01:23.354Z",
     "files": {
       "reel.mp4": "1UKXfWfwsbzVdnsLTwWt6F2361Hu4I9z_",
       "slide-01.jpg": "1GGAnXj-0lewMsdmIYCpVDURssEfKbWPd",
@@ -472,7 +492,7 @@
       "reel-tiktok": "97rlvjeb59h91oigvd9uptddc0",
       "carousel": "7t4jq6ugo51l39iphphp5tmrgk"
     },
-    "syncedAt": "2026-12-23T13:55:52.320Z"
+    "syncedAt": "2026-12-26T11:01:24.925Z"
   },
   "note": "Reel & carousel dirender ulang; status tetap",
   "youtubeViews": {

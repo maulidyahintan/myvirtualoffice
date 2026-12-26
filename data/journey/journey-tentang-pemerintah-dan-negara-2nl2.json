@@ -2,7 +2,7 @@
   "id": "journey-tentang-pemerintah-dan-negara-2nl2",
   "status": "needs_script_approval",
   "created": "2026-12-18T13:04:30.182Z",
-  "updated": "2026-12-22T13:43:03.999Z",
+  "updated": "2026-12-26T02:24:52.233Z",
   "idea": {
     "theme": "tentang pemerintah dan negara",
     "feeling": "bagaimana masyarakat gelisah akan pemerintah dzolim, apakah ada cerita dan…",
@@ -80,6 +80,11 @@
       "time": "2026-12-22T13:43:03.999Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-26T02:24:52.233Z",
+      "by": "journey-dalil",
+      "message": "Teks Arab & arti dilengkapi: QS. Al-A'raf: 128; QS. Yunus: 85; QS. Al-A'raf: 127; QS. Ibrahim: 42"
     }
   ],
   "note": "Naskah siap diperiksa",
@@ -100,21 +105,25 @@
         "kind": "story",
         "narration": "Kita tidak menyamakan siapa pun dengan Firaun. Tapi kaum Nabi Musa pernah resah begini. Firaun mengancam membunuh anak laki-laki mereka.",
         "onScreen": "Bukan menyamakan siapa pun. Cara kaum Nabi Musa menghadapi resah, bisa ditiru.",
-        "source": "QS. Al-A'raf: 127; Tafsir Ibnu Katsir"
+        "source": "QS. Al-A'raf: 127; Tafsir Ibnu Katsir",
+        "arabic": "قَالَ سَنُقَتِّلُ اَبْنَاۤءَهُمْ وَنَسْتَحْيٖ نِسَاۤءَهُمْۚ",
+        "translation": "(Fir‘aun) menjawab, “Akan kita bunuh anak-anak laki-laki mereka dan kita biarkan hidup anak-anak perempuan mereka.”"
       },
       {
         "kind": "verse",
         "narration": "Nabi Musa berpesan, mintalah tolong kepada Allah, dan bersabarlah. Bumi ini milik Allah. Akhir yang baik, untuk orang yang bertakwa.",
         "onScreen": "Bumi ini milik Allah. Akhir yang baik untuk orang bertakwa.",
         "arabic": "قَالَ مُوسَىٰ لِقَوْمِهِ اسْتَعِينُوا بِاللَّهِ وَاصْبِرُوا ۖ إِنَّ الْأَرْضَ لِلَّهِ يُورِثُهَا مَن يَشَاءُ مِنْ عِبَادِهِ ۖ وَالْعَاقِبَةُ لِلْمُتَّقِينَ",
-        "source": "QS. Al-A'raf: 128"
+        "source": "QS. Al-A'raf: 128",
+        "translation": "Musa berkata kepada kaumnya, “Mohonlah pertolongan kepada Allah dan bersabarlah. Sesungguhnya bumi (ini) milik Allah. Dia akan mewariskannya kepada siapa saja yang Dia kehendaki di antara hamba-hamba-Nya. Kesudahan (yang baik) adalah bagi orang-orang yang bertakwa.”"
       },
       {
         "kind": "step",
         "narration": "Jadi, ubah makian jadi doa. Seperti doa kaum Nabi Musa. Ya Allah, jangan biarkan orang zalim menindas kami.",
         "onScreen": "Ubah makian jadi doa: jangan biarkan orang zalim menindas kami.",
         "arabic": "رَبَّنَا لَا تَجْعَلْنَا فِتْنَةً لِّلْقَوْمِ الظَّالِمِينَ",
-        "source": "QS. Yunus: 85"
+        "source": "QS. Yunus: 85",
+        "translation": "Ya Tuhan kami, janganlah Engkau jadikan kami (sasaran) fitnah bagi kaum yang zalim."
       },
       {
         "kind": "step",
@@ -125,7 +134,9 @@
         "kind": "cta",
         "narration": "Allah tidak pernah lalai. Serahkan resah ini kepada Allah, dan tetaplah adil.",
         "onScreen": "Allah melihat semuanya. Serahkan resahmu, tetaplah adil.",
-        "source": "QS. Ibrahim: 42"
+        "source": "QS. Ibrahim: 42",
+        "arabic": "وَلَا تَحْسَبَنَّ اللّٰهَ غَافِلًا عَمَّا يَعْمَلُ الظّٰلِمُوْنَ",
+        "translation": "Janganlah sekali-kali engkau mengira bahwa Allah lengah terhadap apa yang orang-orang zalim perbuat."
       }
     ],
     "evidences": [
@@ -156,6 +167,13 @@
         "kind": "body",
         "title": "Tengah malam, scroll berita",
         "body": "Harga naik, rakyat kecil makin susah, ada pejabat yang malah pamer. Dada sesak, khawatir masa depan anak-anak. Jempol sudah siap mengetik makian di kolom komentar."
+      },
+      {
+        "kind": "verse",
+        "title": "Bunyi ayatnya",
+        "arabic": "قَالَ سَنُقَتِّلُ اَبْنَاۤءَهُمْ وَنَسْتَحْيٖ نِسَاۤءَهُمْۚ",
+        "body": "(Fir‘aun) menjawab, “Akan kita bunuh anak-anak laki-laki mereka dan kita biarkan hidup anak-anak perempuan mereka.”",
+        "source": "QS. Al-A'raf: 127"
       },
       {
         "kind": "body",

@@ -1,0 +1,332 @@
+{
+  "id": "journey-sabar-dengan-omongan-orang-pinb",
+  "status": "failed",
+  "created": "2026-12-26T01:55:48.263Z",
+  "updated": "2026-12-26T11:24:24.856Z",
+  "idea": {
+    "theme": "sabar dengan omongan orang",
+    "feeling": "Baru mulai berubah: pakai jilbab yang lebih panjang, atau menolak ikut nongkrong di tempat yang nggak bener. Teman kantor nyeletuk di grup, 'Cieee, sekarang alim nih, ustadzah', terus dibalas stiker ketawa. Rasanya malu dan pengen balik kayak dulu aja.",
+    "angle": "Al-Qur'an menggambarkan ejekan terhadap orang yang taat dengan sangat detail. Mereka tertawa. Mereka saling kedip-kedipan saat orang beriman lewat. Pulang ke rumah, mereka masih membicarakannya sambil senang. Artinya, Allah melihat kejadian sekecil stiker ketawa di grup. Lalu ada satu kalimat yang menenangkan di ayat 33: mereka tidak diutus untuk menjadi penjaga atau pengawas orang beriman. Jadi penilaian mereka bukan penilaian yang menentukan. Di akhir kisahnya, keadaan berbalik. Catatan kesetiaan dalil: ayat ini berbicara tentang orang-orang kafir yang mengejek orang beriman. Jangan melabeli teman kantor sebagai kafir. Yang diambil hanya polanya: ejekan karena taat itu sudah lama terjadi, dan Allah mencatatnya. Langkah hari ini: (1) Jangan balas dengan merasa lebih suci atau ikut mengejek. Cukup balas santai, atau diam saja. (2) Pertahankan satu perubahan kecilmu hari ini, lalu berdoa minta diteguhkan, misalnya 'Yā muqallibal qulūb, tsabbit qalbī 'alā dīnik'. Kalau doa ini dipakai, penulis naskah wajib mencantumkan sumbernya: HR. Tirmidzi no. 2140, dinilai hasan oleh Tirmidzi dan dishahihkan Al-Albani. Cek ulang nomornya sebelum tayang. Kalau ragu, buang saja doanya.",
+    "evidence": "QS. Al-Muthaffifin ayat 29–36. Ayat 29–32: 'Sungguh, orang-orang yang berdosa dahulu menertawakan orang-orang yang beriman. Apabila orang-orang beriman lewat di hadapan mereka, mereka saling mengedip-ngedipkan mata. Apabila kembali kepada kaumnya, mereka kembali dengan gembira. Apabila melihat orang-orang beriman, mereka berkata: Sungguh, mereka itu benar-benar orang sesat.' Ayat 33: 'Padahal mereka tidak diutus sebagai penjaga bagi orang-orang beriman.' Ayat 34–36: 'Maka pada hari ini orang-orang yang beriman yang menertawakan orang-orang kafir… Apakah orang-orang kafir itu telah diberi balasan terhadap apa yang dahulu mereka kerjakan?' Rujukan tafsir: Tafsir Ibnu Katsir, QS. Al-Muthaffifin ayat 29–36. Isinya: dulu di dunia orang-orang berdosa mengejek dan meremehkan orang beriman, dan pada hari kiamat keadaannya berbalik. Visual: tanpa sosok. Cukup layar HP dengan grup chat yang buram dan stiker ketawa, meja kantor yang kosong, lalu jalan pulang dengan cahaya sore yang tenang."
+  },
+  "log": [
+    {
+      "time": "2026-12-26T01:55:48.263Z",
+      "by": "riset",
+      "message": "Ide: Baru mulai berubah: pakai jilbab yang lebih panjang, atau menolak ikut nongkrong di tempat yang nggak bener. Teman kantor nyeletuk di grup, 'Cieee, sekarang alim nih, ustadzah', terus dibalas stiker ketawa. Rasanya malu dan pengen balik kayak dulu aja."
+    },
+    {
+      "time": "2026-12-26T02:15:05.046Z",
+      "by": "pemilik",
+      "message": "Ide dipilih; mulai ditulis"
+    },
+    {
+      "time": "2026-12-26T02:15:05.747Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-26T02:16:36.643Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-26T02:24:34.417Z",
+      "by": "journey-dalil",
+      "message": "Teks Arab & arti dilengkapi: QS. Al-Mutaffifin: 34"
+    },
+    {
+      "time": "2026-12-26T04:05:03.285Z",
+      "by": "pemilik",
+      "message": "Naskah disetujui; mengisi suara AI"
+    },
+    {
+      "time": "2026-12-26T04:05:35.824Z",
+      "by": "journey-caption",
+      "message": "Caption ditulis: 9 dari 9 (kata kunci: diejek sok alim karena hijrah)"
+    },
+    {
+      "time": "2026-12-26T04:05:35.829Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-26T04:05:36.433Z",
+      "by": "pengisi-suara",
+      "message": "Suara berhenti di beat 1: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara AI gratis hari ini sudah habis; terisi lagi hari ini pukul 15.00 WIB (±3 jam 54 menit lagi)"
+    },
+    {
+      "time": "2026-12-26T11:24:23.993Z",
+      "by": "pemilik",
+      "message": "Dilanjutkan dari langkah terakhir"
+    },
+    {
+      "time": "2026-12-26T11:24:24.713Z",
+      "by": "pengisi-suara",
+      "message": "Mengisi suara AI"
+    },
+    {
+      "time": "2026-12-26T11:24:24.856Z",
+      "by": "pengisi-suara",
+      "message": "Suara berhenti di beat 1: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara AI gratis hari ini sudah habis; terisi lagi besok pukul 15.00 WIB (±20 jam 36 menit lagi)"
+    }
+  ],
+  "note": "Suara berhenti di beat 1: Semua 3 kunci Gemini sudah habis jatahnya. Jatah suara AI gratis hari ini sudah habis; terisi lagi besok pukul 15.00 WIB (±20 jam 36 menit lagi)",
+  "script": {
+    "title": "Diejek \"alim\" di grup kantor setelah mulai berubah: QS. Al-Muthaffifin 29–33",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Baru mau taat, malah jadi bahan ketawa di grup? Allah mencatat kejadian itu.",
+        "onScreen": "Baru mau taat, malah diketawain di grup kantor"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Kamu mulai berubah. Jilbab lebih panjang, atau nolak nongkrong yang nggak bener. Terus ada teman nyeletuk di grup, 'Cieee, sekarang alim nih.' Dibalas stiker ketawa. Malu, rasanya pengen balik kayak dulu.",
+        "onScreen": "\"Cieee, sekarang alim nih\" 😂😂 … lalu kamu pengen balik kayak dulu"
+      },
+      {
+        "kind": "verse",
+        "narration": "Al-Qur'an menggambarkan ini dengan detail. Orang beriman ditertawakan. Saat mereka lewat, orang-orang itu saling kedip-kedipan.",
+        "onScreen": "Diejek karena taat, sudah terjadi sejak dulu",
+        "arabic": "إِنَّ ٱلَّذِينَ أَجْرَمُوا۟ كَانُوا۟ مِنَ ٱلَّذِينَ ءَامَنُوا۟ يَضْحَكُونَ ۝ وَإِذَا مَرُّوا۟ بِهِمْ يَتَغَامَزُونَ",
+        "translation": "Sesungguhnya orang-orang yang berdosa adalah mereka yang dahulu menertawakan orang-orang yang beriman. Apabila mereka (orang-orang yang beriman) melintas di hadapan mereka, mereka saling mengedip-ngedipkan matanya.",
+        "source": "QS. Al-Muthaffifin: 29–30"
+      },
+      {
+        "kind": "story",
+        "narration": "Ayat ini tentang orang kafir dulu, bukan tentang teman kantormu. Tapi polanya sama, diejek karena taat. Dan Allah mencatatnya, sekecil apa pun.",
+        "onScreen": "Allah melihat, bahkan sampai stiker ketawa itu",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Muthaffifin: 29–36"
+      },
+      {
+        "kind": "verse",
+        "narration": "Lalu Allah bilang, mereka tidak diutus jadi penjaga orang beriman. Jadi penilaian mereka bukan penentu.",
+        "onScreen": "Mereka bukan penjaga hatimu. Allah yang menilai.",
+        "arabic": "وَمَآ أُرْسِلُوا۟ عَلَيْهِمْ حَٰفِظِينَ",
+        "translation": "padahal (orang-orang yang berdosa itu) tidak diutus sebagai penjaga mereka (orang-orang mukmin).",
+        "source": "QS. Al-Muthaffifin: 33"
+      },
+      {
+        "kind": "step",
+        "narration": "Jadi, jangan balas dengan merasa lebih suci. Balas santai, atau diam saja. Pertahankan satu perubahan kecilmu hari ini.",
+        "onScreen": "Jangan balas mengejek. Cukup santai, dan tetap jalan."
+      },
+      {
+        "kind": "verse",
+        "narration": "Lalu berdoa, wahai Allah yang membolak-balik hati, teguhkan hatiku di atas agama-Mu.",
+        "onScreen": "Minta Allah teguhkan hatimu",
+        "arabic": "يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ",
+        "translation": "Wahai Zat yang membolak-balikkan hati, teguhkanlah hatiku di atas agama-Mu.",
+        "source": "HR. Tirmidzi no. 2140, dari Anas bin Malik; hasan menurut Tirmidzi, dishahihkan Al-Albani"
+      },
+      {
+        "kind": "cta",
+        "narration": "Yuk, serahkan penilaian kepada Allah, bukan kepada grup chat.",
+        "onScreen": "Serahkan penilaian kepada Allah, bukan kepada grup chat"
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Sesungguhnya orang-orang yang berdosa adalah mereka yang dahulu menertawakan orang-orang yang beriman. Apabila mereka (orang-orang yang beriman) melintas di hadapan mereka, mereka saling mengedip-ngedipkan matanya.",
+        "source": "QS. Al-Muthaffifin: 29–30"
+      },
+      {
+        "text": "Apabila kembali kepada kaumnya, mereka kembali dengan gembira ria. Apabila melihat mereka (orang-orang mukmin), mereka mengatakan, \"Sesungguhnya mereka benar-benar orang-orang sesat.\"",
+        "source": "QS. Al-Muthaffifin: 31–32"
+      },
+      {
+        "text": "padahal (orang-orang yang berdosa itu) tidak diutus sebagai penjaga mereka (orang-orang mukmin).",
+        "source": "QS. Al-Muthaffifin: 33"
+      },
+      {
+        "text": "Maka, pada hari ini orang-orang yang berimanlah yang menertawakan orang-orang kafir.",
+        "source": "QS. Al-Muthaffifin: 34"
+      },
+      {
+        "text": "Di dunia orang-orang yang berdosa mengejek dan meremehkan orang beriman; pada hari kiamat keadaannya berbalik.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Muthaffifin: 29–36"
+      },
+      {
+        "text": "Yā muqallibal qulūb, tsabbit qalbī 'alā dīnik (Wahai Zat yang membolak-balikkan hati, teguhkanlah hatiku di atas agama-Mu).",
+        "source": "HR. Tirmidzi no. 2140, dari Anas bin Malik; hasan menurut Tirmidzi, dishahihkan Al-Albani"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Baru mau taat, malah diketawain di grup kantor?",
+        "body": "\"Cieee, sekarang alim nih\" 😂😂 Allah mencatat kejadian itu."
+      },
+      {
+        "kind": "body",
+        "title": "Kejadiannya",
+        "body": "Kamu mulai berubah. Jilbab lebih panjang, atau nolak nongkrong yang nggak bener. Lalu ada yang nyeletuk di grup, dibalas stiker ketawa. Malu. Rasanya pengen balik kayak dulu aja."
+      },
+      {
+        "kind": "verse",
+        "title": "Al-Qur'an menggambarkannya dengan detail",
+        "body": "Sesungguhnya orang-orang yang berdosa adalah mereka yang dahulu menertawakan orang-orang yang beriman. Apabila mereka (orang-orang yang beriman) melintas di hadapan mereka, mereka saling mengedip-ngedipkan matanya.",
+        "arabic": "إِنَّ ٱلَّذِينَ أَجْرَمُوا۟ كَانُوا۟ مِنَ ٱلَّذِينَ ءَامَنُوا۟ يَضْحَكُونَ ۝ وَإِذَا مَرُّوا۟ بِهِمْ يَتَغَامَزُونَ",
+        "source": "QS. Al-Muthaffifin: 29–30"
+      },
+      {
+        "kind": "body",
+        "title": "Polanya sudah lama",
+        "body": "Ayat ini tentang orang kafir dulu, bukan tentang teman kantormu. Yang kita ambil polanya: diejek karena taat itu sudah terjadi sejak dulu. Dan Allah mencatatnya, sampai yang sekecil stiker ketawa.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Muthaffifin: 29–36"
+      },
+      {
+        "kind": "verse",
+        "title": "Kalimat yang menenangkan",
+        "body": "padahal (orang-orang yang berdosa itu) tidak diutus sebagai penjaga mereka (orang-orang mukmin).",
+        "arabic": "وَمَآ أُرْسِلُوا۟ عَلَيْهِمْ حَٰفِظِينَ",
+        "source": "QS. Al-Muthaffifin: 33"
+      },
+      {
+        "kind": "verse",
+        "title": "Bunyi ayatnya",
+        "arabic": "فَالْيَوْمَ الَّذِيْنَ اٰمَنُوْا مِنَ الْكُفَّارِ يَضْحَكُوْنَۙ",
+        "body": "Pada hari ini (hari Kiamat), orang-orang yang berimanlah yang mentertawakan orang-orang kafir.",
+        "source": "QS. Al-Mutaffifin: 34"
+      },
+      {
+        "kind": "body",
+        "title": "Mereka bukan penjaga hatimu.",
+        "body": "Penilaian mereka bukan penentu. Allah yang menilai. Di akhir kisahnya, keadaan pun berbalik.",
+        "source": "QS. Al-Muthaffifin: 34"
+      },
+      {
+        "kind": "verse",
+        "title": "Bunyi haditsnya",
+        "arabic": "يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ",
+        "body": "Wahai Zat yang membolak-balikkan hati, teguhkanlah hatiku di atas agama-Mu.",
+        "source": "HR. Tirmidzi no. 2140, hasan"
+      },
+      {
+        "kind": "body",
+        "title": "Hari ini, coba begini",
+        "body": "1. Jangan balas dengan merasa lebih suci atau ikut mengejek. Balas santai, atau diam saja.\n2. Pertahankan satu perubahan kecilmu.\n3. Berdoa: Yā muqallibal qulūb, tsabbit qalbī 'alā dīnik.",
+        "source": "HR. Tirmidzi no. 2140, hasan; dishahihkan Al-Albani"
+      },
+      {
+        "kind": "cta",
+        "body": "Yuk, serahkan penilaian kepada Allah, bukan kepada grup chat. Semoga Allah teguhkan langkah kecil kita."
+      }
+    ],
+    "caption": "Baru pakai jilbab yang lebih panjang. Baru berani bilang \"nggak\" ke ajakan nongkrong yang nggak bener. Lalu muncul satu chat di grup kantor: \"Cieee, sekarang alim nih.\" Disusul stiker ketawa. Kecil, tapi bikin malu, sampai rasanya pengen balik kayak dulu aja.\n\nAl-Qur'an menggambarkan kejadian seperti ini dengan sangat detail. Ada yang tertawa, saling kedip-kedipan, lalu pulang masih membicarakannya dengan senang (QS. Al-Muthaffifin: 29–32). Ayat ini memang tentang orang kafir zaman dulu, bukan tentang teman-teman kita. Tapi polanya sama, dan Allah mencatat semuanya.\n\nLalu ada satu kalimat yang menenangkan: \"padahal (orang-orang yang berdosa itu) tidak diutus sebagai penjaga mereka (orang-orang mukmin)\" (QS. Al-Muthaffifin: 33). Penilaian mereka bukan penentu. Di akhir kisahnya, keadaan berbalik (QS. Al-Muthaffifin: 34; Tafsir Ibnu Katsir).\n\nJadi tidak perlu membalas dengan merasa lebih suci. Balas santai, atau diam, dan pertahankan satu perubahan kecilmu. Lalu berdoa seperti doa Nabi ﷺ: \"Yā muqallibal qulūb, tsabbit qalbī 'alā dīnik\" (HR. Tirmidzi no. 2140, hasan; dishahihkan Al-Albani). Semoga Allah meneguhkan hati kita, dan mari serahkan penilaian hanya kepada Allah.",
+    "hashtags": [
+      "hijrah",
+      "istiqomah",
+      "renunganislam",
+      "pengingatdiri",
+      "alquran",
+      "tadabburquran",
+      "almuthaffifin",
+      "diejekkarenataat",
+      "teguhkanhati",
+      "doaistiqomah",
+      "muslimah",
+      "kajianislam",
+      "nasihatislam",
+      "tasniejourney"
+    ],
+    "shortTitle": "Diejek \"Alim\" Saat Mulai Hijrah? Ayat Al-Muthaffifin Ini Menenangkan",
+    "voice": "male"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 8,
+    "shareScore": 8,
+    "notes": [
+      "Beat 'story' (dan slide 4): kalimat 'Allah mencatatnya, sekecil apa pun' hanya bersumber 'Tafsir Ibnu Katsir 29–36'. Supaya dalilnya tegas, tambahkan QS. Al-Muthaffifin: 36 di source ('Apakah orang-orang kafir itu telah diberi balasan terhadap apa yang dahulu mereka kerjakan?'). Ayat ini menunjukkan perbuatan mereka tercatat dan dibalas. Contoh: 'QS. Al-Muthaffifin: 36; Tafsir Ibnu Katsir, QS. Al-Muthaffifin: 29–36'.",
+      "Beat verse ayat 33: 'mereka tidak diutus jadi penjaga orang beriman' bisa membingungkan orang awam (penjaga apa?). Sederhanakan tanpa mengubah makna, misalnya: 'Lalu Allah bilang, mereka tidak ditugasi mengawasi orang beriman. Jadi penilaian mereka bukan penentu.'",
+      "Pembalikan keadaan di ayat 34 hanya muncul di slide dan caption, tidak ada di narasi. Ini opsional. Boleh tambah satu kalimat pendek di beat ayat 33 atau di beat langkah: 'Dan di akhirat, keadaannya berbalik.' Source-nya QS. Al-Muthaffifin: 34. Ini memberi harapan yang lebih utuh.",
+      "Tema 'omongan orang lalu diam' sudah pernah dipakai di naskah Maryam ('Anaknya kok kurus?'). Naskah ini cukup berbeda (ejekan karena mulai taat, konteks grup kantor). Tapi di beat step, tekankan bedanya: bukan sekadar diam, melainkan tetap menjalankan perubahan kecilnya. Contoh: 'Besok, tetap pakai jilbab itu. Tetap tolak ajakan itu.'",
+      "Voice 'male' masih bisa dipakai karena contohnya mencakup laki-laki (menolak nongkrong). Tapi contoh jilbab dan target hashtag #muslimah lebih kena kalau suaranya perempuan. Pertimbangkan 'female' atau seimbangkan contohnya.",
+      "Nomor HR. Tirmidzi no. 2140 (hasan menurut Tirmidzi, dishahihkan Al-Albani) sesuai catatan saya. Tetap cek ulang di kitabnya sebelum tayang sesuai catatan ide."
+    ]
+  },
+  "captions": {
+    "instagram": {
+      "caption": "Satu chat \"Cieee, sekarang alim nih\" di grup, lalu stiker ketawa. Kok bisa sesakit itu ya? 🤍\n\nDiejek sok alim karena hijrah memang bikin malu. Padahal kamu cuma mulai memanjangkan jilbab, atau menolak ajakan nongkrong yang nggak bener. Rasanya pengen balik kayak dulu aja, biar nggak jadi bahan ketawa.\n\nAl-Qur'an menggambarkan kejadian seperti ini dengan detail. Orang beriman ditertawakan, dan saat mereka lewat, orang-orang itu saling kedip-kedipan (QS. Al-Muthaffifin: 29–30). Ayat ini tentang orang kafir dulu, bukan tentang teman kantormu. Tapi polanya sama, dan Allah mencatatnya, sekecil apa pun (Tafsir Ibnu Katsir). Lalu Allah menegaskan, mereka tidak diutus jadi penjaga orang beriman (QS. Al-Muthaffifin: 33).\n\nHari ini, cukup balas santai atau diam. Jangan merasa lebih suci. Pertahankan satu perubahan kecilmu, lalu berdoa: \"Yā muqallibal qulūb, tsabbit qalbī 'alā dīnik\" (HR. Tirmidzi no. 2140, hasan; dishahihkan Al-Albani).\n\nPerubahan kecil apa yang sedang kamu jaga sekarang?",
+      "hashtags": [
+        "hijrah",
+        "istiqomah",
+        "omonganorang",
+        "muslimah",
+        "pengingatdiri"
+      ]
+    },
+    "tiktok": {
+      "caption": "Diejek sok alim karena hijrah, sampai dibalas stiker ketawa di grup kantor? Al-Qur'an sudah menggambarkan kejadian ini, dan Allah mencatatnya (QS. Al-Muthaffifin: 29–33). Kamu tim yang balas bercanda, atau yang diam aja?",
+      "hashtags": [
+        "hijrah",
+        "istiqomah",
+        "omonganorang",
+        "pengingatdiri"
+      ]
+    },
+    "youtube": {
+      "caption": "Diejek sok alim karena hijrah, apalagi di grup kantor, bisa bikin pengen balik kayak dulu. Al-Qur'an menggambarkan orang beriman yang ditertawakan, lalu menegaskan bahwa yang mengejek tidak diutus jadi penjaga mereka. Ada juga doa pendek agar hati tetap istiqomah meski jadi bahan omongan orang.\nSumber: QS. Al-Muthaffifin: 29–30 & 33; Tafsir Ibnu Katsir; HR. Tirmidzi no. 2140 (hasan, dishahihkan Al-Albani).",
+      "hashtags": [
+        "hijrah",
+        "istiqomah",
+        "omonganorang"
+      ],
+      "title": "Diejek sok alim karena hijrah? Ini kata Al-Qur'an"
+    },
+    "facebook": {
+      "caption": "Pernah diejek sok alim karena hijrah? Baru saja mulai berubah, jilbab sedikit lebih panjang, mulai menolak ajakan yang nggak bener. Lalu di grup kantor muncul celetukan, \"Cieee, sekarang alim nih,\" disusul stiker ketawa dari teman-teman.\n\nAl-Qur'an ternyata menggambarkan kejadian seperti ini. Orang beriman ditertawakan dan jadi bahan kedip-kedipan (QS. Al-Muthaffifin: 29–30). Ayat ini tentang orang kafir dulu, bukan tentang rekan kerja kita, tapi polanya sama, dan Allah mencatat semuanya. Allah juga menegaskan, mereka tidak diutus menjadi penjaga orang beriman (QS. Al-Muthaffifin: 33). Jadi penilaian mereka bukan penentu.\n\nYa Allah, Zat yang membolak-balikkan hati, teguhkan hati kami di atas agama-Mu (HR. Tirmidzi no. 2140, hasan). Aamiin 🤲",
+      "hashtags": [
+        "hijrah",
+        "istiqomah",
+        "renunganislam"
+      ]
+    }
+  },
+  "carouselCaptions": {
+    "instagram": {
+      "caption": "Diejek sok alim karena hijrah? 3 ayat Al-Muthaffifin dan satu doa pendek untuk hatimu 🌿\n\nYang menarik, Al-Qur'an tidak hanya mencatat ejekannya. Allah juga menunjukkan bagaimana akhir ceritanya: di hari Kiamat, keadaan berbalik (QS. Al-Muthaffifin: 34). Jadi stiker ketawa di grup itu bukan kata terakhir tentang dirimu.\n\nGeser pelan-pelan. Slide terakhir berisi langkah kecil yang bisa kamu lakukan hari ini.\n\nSlide mana yang paling kena di hatimu?",
+      "hashtags": [
+        "hijrah",
+        "istiqomah",
+        "doaistiqomah",
+        "muslimah",
+        "selfreminder"
+      ]
+    },
+    "facebook": {
+      "caption": "Catatan kecil untuk siapa pun yang pernah diejek sok alim karena hijrah. Kadang yang paling berat dari berubah bukan ibadahnya, tapi celetukan teman sendiri. Satu kalimat \"Cieee, sekarang alim nih\" di grup kantor bisa bikin kita ragu melangkah.\n\nSaat membaca QS. Al-Muthaffifin: 29–34, rasanya lega. Allah menggambarkan orang beriman yang ditertawakan, lalu menegaskan bahwa yang mengejek tidak diutus jadi penjaga mereka. Di akhir kisahnya, keadaan pun berbalik (Tafsir Ibnu Katsir). Penilaian mereka bukan penentu. Allah yang menilai.\n\nSemoga Allah meneguhkan langkah kecil kita, sekecil apa pun itu. Aamiin 🤍",
+      "hashtags": [
+        "hijrah",
+        "sabar",
+        "nasihatislam"
+      ]
+    },
+    "tiktok": {
+      "caption": "Geser sampai akhir, ada doa pendek biar hati tetap teguh. Perubahan kecil apa yang lagi kamu pertahankan?",
+      "hashtags": [
+        "hijrah",
+        "istiqomah",
+        "doaistiqomah",
+        "renunganislam"
+      ],
+      "title": "Diejek sok alim karena hijrah? Baca ini pelan-pelan"
+    },
+    "threads": {
+      "caption": "Diejek sok alim karena hijrah itu anehnya lebih nyesek kalau datangnya dari grup kantor sendiri. Satu \"cieee alim nih\", lalu stiker ketawa. Ternyata Al-Qur'an sudah menggambarkan kejadian persis begini di QS. Al-Muthaffifin: 29–33. Kamu biasanya balas bercanda, atau milih diam?",
+      "hashtags": [
+        "hijrah"
+      ]
+    },
+    "youtube": {
+      "caption": "Assalamu'alaikum, teman-teman 🤍 Kali ini tentang diejek sok alim karena hijrah, yang sering datang dari grup kantor sendiri. Di slide ada ayat QS. Al-Muthaffifin: 29–34, pelajaran dari Tafsir Ibnu Katsir, dan doa agar hati tetap teguh (HR. Tirmidzi no. 2140, hasan). Tulis aamiin di komentar kalau kamu juga sedang belajar istiqomah.",
+      "hashtags": [
+        "hijrah",
+        "istiqomah",
+        "doaistiqomah"
+      ]
+    }
+  }
+}

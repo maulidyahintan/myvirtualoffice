@@ -2,7 +2,7 @@
   "id": "journey-kehilangan-orang-tersayang-m3vf",
   "status": "needs_script_approval",
   "created": "2026-12-20T08:15:02.427Z",
-  "updated": "2026-12-22T12:39:37.545Z",
+  "updated": "2026-12-26T02:24:01.499Z",
   "idea": {
     "theme": "kehilangan orang tersayang",
     "feeling": "udah berbulan-bulan, tapi aku masih suka nangis tiba-tiba. Orang bilang 'ikhlasin dong', dan aku jadi takut aku ini nggak ikhlas sama takdir Allah",
@@ -44,6 +44,11 @@
       "time": "2026-12-22T12:39:37.545Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-26T02:24:01.499Z",
+      "by": "journey-dalil",
+      "message": "Teks Arab & arti dilengkapi: HR. Bukhari no. 1303; QS. An-Najm: 43; QS. Al-Baqarah: 156"
     }
   ],
   "note": "Naskah siap diperiksa",
@@ -71,14 +76,16 @@
         "narration": "Lalu Nabi berkata, mata ini menangis, hati ini sedih. Tapi kami hanya mengucapkan yang diridhai Allah.",
         "onScreen": "Mata menangis, hati sedih, lisan tetap menjaga ridha Allah",
         "arabic": "إِنَّ الْعَيْنَ تَدْمَعُ، وَالْقَلْبَ يَحْزَنُ، وَلَا نَقُولُ إِلَّا مَا يَرْضَى رَبُّنَا، وَإِنَّا بِفِرَاقِكَ يَا إِبْرَاهِيمُ لَمَحْزُونُونَ",
-        "source": "HR. Bukhari no. 1303; Muslim no. 2315"
+        "source": "HR. Bukhari no. 1303; Muslim no. 2315",
+        "translation": "Sungguh, mata ini meneteskan air mata dan hati ini bersedih, tetapi kami tidak mengucapkan kecuali apa yang diridhai Tuhan kami. Dan sungguh, kami sangat bersedih berpisah denganmu, wahai Ibrahim."
       },
       {
         "kind": "verse",
         "narration": "Allah sendiri yang membuat manusia tertawa, dan Allah juga yang membuat manusia menangis.",
         "onScreen": "Tawa dan tangis, dua-duanya ciptaan Allah",
         "arabic": "وَأَنَّهُۥ هُوَ أَضْحَكَ وَأَبْكَىٰ",
-        "source": "QS. An-Najm: 43 · Tafsir Ibnu Katsir"
+        "source": "QS. An-Najm: 43 · Tafsir Ibnu Katsir",
+        "translation": "dan bahwa sesungguhnya Allah-lah yang menjadikan orang tertawa dan menangis,"
       },
       {
         "kind": "feeling",
@@ -90,7 +97,8 @@
         "narration": "Kalau tangis datang lagi, biarkan. Ucapkan, kita milik Allah, dan kepada Allah kita kembali. Lalu ceritakan rindumu kepada Allah.",
         "onScreen": "Biarkan tangisnya, ucapkan Innalillahi, ceritakan rindumu kepada Allah",
         "arabic": "إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ",
-        "source": "QS. Al-Baqarah: 156"
+        "source": "QS. Al-Baqarah: 156",
+        "translation": "Sesungguhnya kami adalah milik Allah dan sesungguhnya hanya kepada Allah kami akan kembali."
       },
       {
         "kind": "cta",

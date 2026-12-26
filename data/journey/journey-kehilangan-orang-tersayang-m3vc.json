@@ -2,7 +2,7 @@
   "id": "journey-kehilangan-orang-tersayang-m3vc",
   "status": "ready",
   "created": "2026-12-20T08:15:02.424Z",
-  "updated": "2026-12-23T15:02:41.270Z",
+  "updated": "2026-12-26T11:01:36.397Z",
   "idea": {
     "theme": "kehilangan orang tersayang",
     "feeling": "sejak ibu/ayah pergi, hatiku rasanya kosong. Aku tetap kerja, tetap masak, tetap senyum, tapi di dalam kayak nggak ada isinya lagi",
@@ -127,6 +127,26 @@
     },
     {
       "time": "2026-12-23T14:19:43.689Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
+    },
+    {
+      "time": "2026-12-26T10:18:41.573Z",
+      "by": "drive",
+      "message": "Caption di Google Drive diperbarui"
+    },
+    {
+      "time": "2026-12-26T10:18:43.550Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
+    },
+    {
+      "time": "2026-12-26T11:01:34.556Z",
+      "by": "drive",
+      "message": "Caption di Google Drive diperbarui"
+    },
+    {
+      "time": "2026-12-26T11:01:36.397Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 4 acara"
     }
@@ -418,7 +438,7 @@
   "drive": {
     "folderId": "17Zv9RT3o_HntOFVrT1or2J6T6sDYeh6D",
     "url": "https://drive.google.com/drive/folders/17Zv9RT3o_HntOFVrT1or2J6T6sDYeh6D",
-    "uploadedAt": "2026-12-23T14:19:41.407Z",
+    "uploadedAt": "2026-12-26T11:01:34.556Z",
     "files": {
       "reel.mp4": "1ns07jUd5rFOTMVlmC-ychFwkr13kw6iR",
       "slide-01.jpg": "1H1I4x1pCA1k55QLGXcfEZhho2i_IVSG3",
@@ -439,7 +459,7 @@
       "reel-tiktok": "5vikcopuvsmef080cqotr9hnls",
       "carousel": "6quslbnlasfatmnuiqlod4enks"
     },
-    "syncedAt": "2026-12-23T14:19:43.689Z"
+    "syncedAt": "2026-12-26T11:01:36.397Z"
   },
   "youtubeViews": {
     "count": 0,

@@ -2,7 +2,7 @@
   "id": "journey-rezeki-pekerjaan-87os",
   "status": "needs_script_approval",
   "created": "2026-12-21T06:27:55.756Z",
-  "updated": "2026-12-23T11:04:49.511Z",
+  "updated": "2026-12-26T02:24:41.759Z",
   "idea": {
     "theme": "rezeki & pekerjaan",
     "feeling": "gaji pas-pasan, belum akhir bulan udah habis. Tiap malam aku overthinking: nanti cukup nggak ya buat bulan depan?",
@@ -39,6 +39,11 @@
       "time": "2026-12-23T11:04:49.511Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-26T02:24:41.759Z",
+      "by": "journey-dalil",
+      "message": "Teks Arab & arti dilengkapi: QS. Maryam: 25; QS. Maryam: 23; QS. Ali 'Imran: 37"
     }
   ],
   "note": "Naskah siap diperiksa",
@@ -59,14 +64,17 @@
         "kind": "story",
         "narration": "Maryam pernah di titik paling lemah. Sendirian, jauh dari siapa pun, kesakitan karena melahirkan.",
         "onScreen": "Sendirian, kesakitan, jauh dari siapa pun",
-        "source": "QS. Maryam: 23; Tafsir Ibnu Katsir, QS. Maryam: 23–26"
+        "source": "QS. Maryam: 23; Tafsir Ibnu Katsir, QS. Maryam: 23–26",
+        "arabic": "فَاَجَاۤءَهَا الْمَخَاضُ اِلٰى جِذْعِ النَّخْلَةِۚ",
+        "translation": "Rasa sakit akan melahirkan memaksanya (bersandar) pada pangkal pohon kurma."
       },
       {
         "kind": "verse",
         "narration": "Allah berfirman, goyangkan pangkal pohon kurma itu ke arahmu. Kurma yang masak akan jatuh untukmu.",
         "onScreen": "Goyangkan pohon kurma itu, kurma masak akan jatuh untukmu",
         "arabic": "وَهُزِّيٓ إِلَيْكِ بِجِذْعِ ٱلنَّخْلَةِ تُسَٰقِطْ عَلَيْكِ رُطَبًا جَنِيًّا",
-        "source": "QS. Maryam: 25"
+        "source": "QS. Maryam: 25",
+        "translation": "Goyanglah pangkal pohon kurma itu ke arahmu, niscaya (pohon) itu akan menjatuhkan buah kurma yang masak kepadamu."
       },
       {
         "kind": "story",
@@ -78,7 +86,9 @@
         "kind": "step",
         "narration": "Malam ini, catat satu pengeluaran. Atau sisihkan dua ribu untuk sedekah. Lalu ingat kata Maryam waktu kecil, makanan ini dari Allah. Allah memberi rezeki kepada siapa yang Allah mau, tanpa batas.",
         "onScreen": "Satu langkah kecil: catat, atau sedekah dua ribu",
-        "source": "QS. Ali 'Imran: 37; Tafsir Ibnu Katsir, QS. Ali 'Imran: 37"
+        "source": "QS. Ali 'Imran: 37; Tafsir Ibnu Katsir, QS. Ali 'Imran: 37",
+        "arabic": "قَالَتْ هُوَ مِنْ عِنْدِ اللّٰهِ ۗ اِنَّ اللّٰهَ يَرْزُقُ مَنْ يَّشَاۤءُ بِغَيْرِ حِسَابٍ",
+        "translation": "Dia (Maryam) menjawab, “Itu dari Allah.” Sesungguhnya Allah memberi rezeki kepada siapa yang Dia kehendaki tanpa perhitungan."
       },
       {
         "kind": "cta",
@@ -122,6 +132,13 @@
         "kind": "body",
         "title": "Tanggal tua, pura-pura baik-baik saja",
         "body": "Tanggal dua puluh, saldo tinggal tiga digit. Keranjang belanja online dikosongkan lagi. Uang belanja diputar-putar biar cukup sampai gajian. Malu cerita, jadi pura-pura baik-baik saja."
+      },
+      {
+        "kind": "verse",
+        "title": "Bunyi ayatnya",
+        "arabic": "فَاَجَاۤءَهَا الْمَخَاضُ اِلٰى جِذْعِ النَّخْلَةِۚ",
+        "body": "Rasa sakit akan melahirkan memaksanya (bersandar) pada pangkal pohon kurma.",
+        "source": "QS. Maryam: 23"
       },
       {
         "kind": "body",

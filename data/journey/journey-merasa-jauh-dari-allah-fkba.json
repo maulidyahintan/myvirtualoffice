@@ -2,7 +2,7 @@
   "id": "journey-merasa-jauh-dari-allah-fkba",
   "status": "needs_script_approval",
   "created": "2026-12-18T06:14:38.230Z",
-  "updated": "2026-12-22T17:54:26.079Z",
+  "updated": "2026-12-26T02:24:14.728Z",
   "idea": {
     "theme": "merasa jauh dari Allah",
     "feeling": "aku yang menjauh duluan dari Allah. Sekarang hidupku rasanya gelap dan sesak, dan aku ngerasa nggak pantas minta tolong karena ini salahku sendiri",
@@ -94,6 +94,11 @@
       "time": "2026-12-22T17:54:26.079Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-26T02:24:14.727Z",
+      "by": "journey-dalil",
+      "message": "Teks Arab & arti dilengkapi: QS. Al-Anbiya': 87–88; QS. Al-Anbiya': 87"
     }
   ],
   "note": "Naskah siap diperiksa",
@@ -121,7 +126,8 @@
         "narration": "Beliau tidak mencari alasan. Beliau berdoa. Tidak ada tuhan selain Engkau. Mahasuci Engkau. Aku termasuk orang yang zalim. Allah mengabulkannya, dan menyelamatkannya dari duka. Begitulah Allah menyelamatkan orang beriman.",
         "onScreen": "Tidak mencari alasan. Langsung mengaku salah kepada Allah.",
         "arabic": "وَذَا النُّونِ إِذ ذَّهَبَ مُغَاضِبًا فَظَنَّ أَن لَّن نَّقْدِرَ عَلَيْهِ فَنَادَىٰ فِي الظُّلُمَاتِ أَن لَّا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ ۝ فَاسْتَجَبْنَا لَهُ وَنَجَّيْنَاهُ مِنَ الْغَمِّ ۚ وَكَذَٰلِكَ نُنجِي الْمُؤْمِنِينَ",
-        "source": "QS. Al-Anbiya: 87–88"
+        "source": "QS. Al-Anbiya: 87–88",
+        "translation": "(Ingatlah pula) Zun Nun (Yunus) ketika dia pergi dalam keadaan marah, lalu dia menyangka bahwa Kami tidak akan menyulitkannya. Maka, dia berdoa dalam kegelapan yang berlapis-lapis, “Tidak ada tuhan selain Engkau. Maha Suci Engkau. Sesungguhnya aku termasuk orang-orang zalim.” Kami lalu mengabulkan (doa)-nya dan Kami menyelamatkannya dari kedukaan. Demikianlah Kami menyelamatkan orang-orang mukmin."
       },
       {
         "kind": "feeling",
@@ -133,7 +139,8 @@
         "narration": "Malam ini, gelar lagi sajadahnya. Baca doa itu pelan-pelan, beberapa kali. Terutama saat dada terasa sesak.",
         "onScreen": "Saat dada sesak, gelar sajadah. Baca doa Nabi Yunus.",
         "arabic": "لَا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ",
-        "source": "QS. Al-Anbiya: 87"
+        "source": "QS. Al-Anbiya: 87",
+        "translation": "Tidak ada tuhan selain Engkau. Maha Suci Engkau. Sesungguhnya aku termasuk orang-orang zalim."
       },
       {
         "kind": "cta",

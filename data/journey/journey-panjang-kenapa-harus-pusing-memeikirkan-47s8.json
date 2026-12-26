@@ -4,7 +4,7 @@
   "format": "long",
   "sourceId": "journey-kenapa-harus-pusing-memeikirkan-harus-be-864b",
   "created": "2026-12-22T04:20:31.208Z",
-  "updated": "2026-12-23T14:30:47.037Z",
+  "updated": "2026-12-26T11:30:15.695Z",
   "idea": {
     "theme": "kenapa harus pusing memeikirkan harus berbuat apa? bagaimana besok ?",
     "feeling": "kita manusia bingung banget harus bagaimana agar bagaimana, besok gimana nanti bagaimana, semuanya pusing difikirin",
@@ -101,6 +101,46 @@
       "time": "2026-12-23T14:30:47.036Z",
       "by": "youtube",
       "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-24T09:00:00.000Z: https://www.youtube.com/watch?v=QYO_X1gI3eM"
+    },
+    {
+      "time": "2026-12-26T10:17:58.874Z",
+      "by": "drive",
+      "message": "Caption di Google Drive diperbarui"
+    },
+    {
+      "time": "2026-12-26T10:17:59.560Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 1 acara"
+    },
+    {
+      "time": "2026-12-26T10:20:34.545Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 1 acara"
+    },
+    {
+      "time": "2026-12-26T11:00:44.463Z",
+      "by": "drive",
+      "message": "Caption di Google Drive diperbarui"
+    },
+    {
+      "time": "2026-12-26T11:00:44.968Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 1 acara"
+    },
+    {
+      "time": "2026-12-26T11:23:38.767Z",
+      "by": "drive",
+      "message": "Caption di Google Drive diperbarui"
+    },
+    {
+      "time": "2026-12-26T11:23:39.234Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 1 acara"
+    },
+    {
+      "time": "2026-12-26T11:30:15.695Z",
+      "by": "drive",
+      "message": "Caption di Google Drive diperbarui"
     }
   ],
   "script": {
@@ -339,7 +379,7 @@
   "drive": {
     "folderId": "1lDkZPRMpe9vtDGix7BkLQs4fKmYwrJ-r",
     "url": "https://drive.google.com/drive/folders/1lDkZPRMpe9vtDGix7BkLQs4fKmYwrJ-r",
-    "uploadedAt": "2026-12-23T14:30:11.588Z",
+    "uploadedAt": "2026-12-26T11:30:15.695Z",
     "files": {
       "video-panjang.mp4": "1-ONCizmrw5B22KOk9gMb8A83waUHYNG7",
       "caption.txt": "1MUVpQBTkW_iPevsVPiFrv0mOw4QAkmO6"
@@ -350,5 +390,12 @@
       "at": "2026-12-23T14:30:47.036Z",
       "url": "https://www.youtube.com/watch?v=QYO_X1gI3eM"
     }
+  },
+  "longShareAt": "2026-12-28T16:30",
+  "calendar": {
+    "events": {
+      "long": "8jg7k3r74ao1pvgmli3qak4t90"
+    },
+    "syncedAt": "2026-12-26T11:23:39.234Z"
   }
 }

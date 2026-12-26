@@ -2,7 +2,7 @@
   "id": "journey-semua-doa-pasti-dikabulkan-hsjm",
   "status": "needs_script_approval",
   "created": "2026-12-17T09:16:39.490Z",
-  "updated": "2026-12-22T19:20:14.293Z",
+  "updated": "2026-12-26T02:24:45.767Z",
   "idea": {
     "theme": "semua doa pasti dikabulkan",
     "feeling": "sebenarnya semua doa baik pasti dikabulkan, hanya menunngu waktu yang tepat…",
@@ -100,6 +100,11 @@
       "time": "2026-12-22T19:20:14.293Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-26T02:24:45.766Z",
+      "by": "journey-dalil",
+      "message": "Teks Arab & arti dilengkapi: QS. Gafir: 60; HR. Bukhari no. 6340 dan Muslim no. 2735, dari Abu Hurairah; HR. Ahmad no. 11133, dari Abu Sa'id Al-Khudri, dishahihkan Al-Albani (Shahih Al-Adab Al-Mufrad no. 547)"
     }
   ],
   "note": "Naskah siap diperiksa",
@@ -121,21 +126,24 @@
         "narration": "Padahal Allah sendiri berjanji, berdoalah kepada-Ku, pasti Aku kabulkan.",
         "onScreen": "Berdoalah kepada-Ku, pasti Aku kabulkan",
         "arabic": "وَقَالَ رَبُّكُمُ ادْعُونِي أَسْتَجِبْ لَكُمْ",
-        "source": "QS. Ghafir: 60"
+        "source": "QS. Ghafir: 60",
+        "translation": "Tuhanmu berfirman, “Berdoalah kepada-Ku, niscaya akan Aku perkenankan bagimu (apa yang kamu harapkan).”"
       },
       {
         "kind": "verse",
         "narration": "Nabi berpesan, doa kita dikabulkan, selama tidak terburu-buru. Yaitu bilang, aku sudah berdoa, tapi nggak dikabulkan, lalu berhenti.",
         "onScreen": "Dikabulkan, selama kita tidak berhenti berdoa",
         "arabic": "يُسْتَجَابُ لِأَحَدِكُمْ مَا لَمْ يَعْجَلْ، يَقُولُ: دَعَوْتُ فَلَمْ يُسْتَجَبْ لِي",
-        "source": "HR. Bukhari no. 6340 dan Muslim no. 2735, dari Abu Hurairah; tambahan \"lalu berhenti berdoa\" dari riwayat Muslim"
+        "source": "HR. Bukhari no. 6340 dan Muslim no. 2735, dari Abu Hurairah; tambahan \"lalu berhenti berdoa\" dari riwayat Muslim",
+        "translation": "Doa kalian akan dikabulkan selama tidak terburu-buru, yaitu dengan berkata, “Aku sudah berdoa, tetapi tidak dikabulkan untukku.”"
       },
       {
         "kind": "verse",
         "narration": "Dan doa yang baik, tidak pernah hilang. Allah kabulkan segera, atau simpan untuk akhirat, atau jauhkan keburukan yang setara.",
         "onScreen": "Dikabulkan segera, disimpan untuk akhirat, atau dijauhkan dari keburukan",
         "arabic": "مَا مِنْ مُسْلِمٍ يَدْعُو بِدَعْوَةٍ لَيْسَ فِيهَا إِثْمٌ وَلَا قَطِيعَةُ رَحِمٍ، إِلَّا أَعْطَاهُ اللَّهُ بِهَا إِحْدَى ثَلَاثٍ: إِمَّا أَنْ تُعَجَّلَ لَهُ دَعْوَتُهُ، وَإِمَّا أَنْ يَدَّخِرَهَا لَهُ فِي الْآخِرَةِ، وَإِمَّا أَنْ يَصْرِفَ عَنْهُ مِنَ السُّوءِ مِثْلَهَا",
-        "source": "HR. Ahmad no. 11133, dari Abu Sa'id Al-Khudri, dishahihkan Al-Albani (Shahih Al-Adab Al-Mufrad no. 547)"
+        "source": "HR. Ahmad no. 11133, dari Abu Sa'id Al-Khudri, dishahihkan Al-Albani (Shahih Al-Adab Al-Mufrad no. 547)",
+        "translation": "Tidaklah seorang muslim berdoa dengan doa yang tidak mengandung dosa dan tidak memutus silaturahim, kecuali Allah memberinya salah satu dari tiga hal: doanya segera dikabulkan, atau Allah menyimpannya untuknya di akhirat, atau Allah menjauhkan darinya keburukan yang setara dengannya."
       },
       {
         "kind": "step",

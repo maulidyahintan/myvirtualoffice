@@ -2,7 +2,7 @@
   "id": "journey-jadilah-orang-tua-yang-baik-ungf",
   "status": "posted",
   "created": "2026-12-19T01:06:06.783Z",
-  "updated": "2026-12-24T06:43:58.204Z",
+  "updated": "2026-12-26T10:20:40.815Z",
   "idea": {
     "theme": "jadilah orang tua yang baik",
     "feeling": "pernah ga sih kamu pengen banget jadiin anak yg terbaik, pengen dia bisa ini…",
@@ -210,6 +210,11 @@
       "time": "2026-12-24T06:43:56.478Z",
       "by": "spreadsheet",
       "message": "Centang diperbarui dari Google Spreadsheet"
+    },
+    {
+      "time": "2026-12-26T10:20:40.815Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
     }
   ],
   "script": {
@@ -487,7 +492,7 @@
       "reel-tiktok": "sb8lipmgi1k1agm1ejjo8hhcv0",
       "carousel": "fac1sa7rvss67ocgv0qhn8hh00"
     },
-    "syncedAt": "2026-12-23T14:01:55.334Z"
+    "syncedAt": "2026-12-26T10:20:40.815Z"
   },
   "postingPlan": "evening",
   "carouselAt": "2026-12-24T12:00",

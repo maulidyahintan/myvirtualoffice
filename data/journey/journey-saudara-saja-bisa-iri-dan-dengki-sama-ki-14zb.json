@@ -2,7 +2,7 @@
   "id": "journey-saudara-saja-bisa-iri-dan-dengki-sama-ki-14zb",
   "status": "posted",
   "created": "2026-12-18T12:07:20.183Z",
-  "updated": "2026-12-23T15:02:41.279Z",
+  "updated": "2026-12-26T10:20:44.755Z",
   "idea": {
     "theme": "saudara saja bisa iri dan dengki sama kita",
     "feeling": "teladani dari kusah nabi yusuf yang dimasukkan sumur oleh saudaranya karena iri…",
@@ -215,6 +215,11 @@
       "time": "2026-12-22T21:27:55.589Z",
       "by": "spreadsheet",
       "message": "Centang diperbarui dari Google Spreadsheet"
+    },
+    {
+      "time": "2026-12-26T10:20:44.755Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
     }
   ],
   "script": {
@@ -519,7 +524,7 @@
       "reel": "ql13k9efevcn1giad28737034c",
       "carousel": "ae459gevifreq6chcp7iv7ssng"
     },
-    "syncedAt": "2026-12-21T12:45:36.164Z"
+    "syncedAt": "2026-12-26T10:20:44.755Z"
   },
   "note": "Reel & carousel dirender ulang; status tetap",
   "carouselPosted": {

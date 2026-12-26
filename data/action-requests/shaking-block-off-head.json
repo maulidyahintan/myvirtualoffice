@@ -1,0 +1,16 @@
+{
+  "name": "shaking-block-off-head",
+  "description": "Mochi yang punya balok kecil di atas kepalanya menggoyang-goyangkan kepala dengan lucu sampai baloknya jatuh pelan ke karpet, lalu Mochi menatap balok itu dan duduk manis.",
+  "characters": [
+    "mochi"
+  ],
+  "scenes": [
+    {
+      "episodeId": "menara-balok-mamas-akhirnya-berdiri-bila-c846",
+      "scene": 4
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-26T10:28:27.112Z",
+  "updated": "2026-12-26T10:28:27.112Z"
+}

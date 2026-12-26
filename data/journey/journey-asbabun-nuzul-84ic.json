@@ -1,0 +1,233 @@
+{
+  "id": "journey-asbabun-nuzul-84ic",
+  "status": "needs_script_approval",
+  "created": "2026-12-26T11:02:09.108Z",
+  "updated": "2026-12-26T11:06:16.370Z",
+  "idea": {
+    "theme": "asbabun nuzul",
+    "feeling": "\"Habis posting kabar bahagia (rumah baru, anak lulus, naik jabatan), langsung kepikiran: jangan-jangan ada yang iri, jangan-jangan kena 'ain. Jadi parno, sampai malas cerita apa pun dan curiga sama orang sekitar.\"",
+    "angle": "Ringkasan: Al-Falaq tidak punya riwayat asbabun nuzul yang shahih. Kisah sihir Labid bin Al-A'sham memang shahih (HR. Bukhari no. 5763, Muslim no. 2189), tapi riwayat Bukhari-Muslim itu tidak menyebut bahwa surat ini turun karena kejadian tersebut. Riwayat yang menghubungkannya sanadnya lemah, jadi tidak dipakai. Karena itu episode ini memakai isi surat sendiri. Allah mengajari kita satu kalimat pendek: \"Aku berlindung kepada Tuhan yang menguasai subuh\". Isinya berlindung dari kejahatan makhluk, gelapnya malam, sihir, dan orang yang iri ketika ia sedang iri (ayat 1–5). Nabi ﷺ sendiri menyebut dua surat ini sebagai ayat yang tidak ada bandingannya (Muslim no. 814). Setiap malam sebelum tidur, beliau membacanya, meniupkannya ke telapak tangan, lalu mengusap badan, tiga kali (Bukhari no. 5017). Pelajaran untuk hari ini: rasa takut didengki tidak dijawab dengan curiga ke semua orang atau berhenti bersyukur. Jawabannya berlindung kepada Allah. Langkah konkretnya: tiap malam baca Al-Ikhlas, Al-Falaq, dan An-Nas, tiup ke telapak tangan, usap badan tiga kali. Setelah itu serahkan kepada Allah, dan berhenti menebak-nebak siapa yang iri.",
+    "evidence": "1) QS. Al-Falaq 1–5, terutama ayat 5: \"wa min syarri hasidin idza hasad\". Artinya, \"dan dari kejahatan orang yang dengki apabila ia dengki\". Tafsir Ibnu Katsir QS. Al-Falaq menjelaskan bahwa ini perintah berlindung kepada Allah dari semua kejahatan, termasuk sihir dan orang yang dengki. 2) HR. Muslim no. 814, dari Uqbah bin Amir. Nabi ﷺ bersabda: \"Tidakkah engkau lihat ayat-ayat yang diturunkan malam ini? Belum pernah terlihat yang semisalnya: Qul a'udzu birabbil falaq dan Qul a'udzu birabbin nas.\" 3) HR. Bukhari no. 5017, dari Aisyah. Setiap malam, saat hendak tidur, Nabi ﷺ merapatkan kedua telapak tangannya dan meniupnya. Beliau membaca Al-Ikhlas, Al-Falaq, dan An-Nas, lalu mengusapkan tangan ke tubuh semampunya, mulai dari kepala, wajah, dan badan bagian depan. Beliau melakukannya tiga kali. Catatan: kisah sihir Labid (HR. Bukhari no. 5763, Muslim no. 2189, dari Aisyah) tidak menyebut turunnya surat ini, jadi tidak dijadikan asbabun nuzul."
+  },
+  "log": [
+    {
+      "time": "2026-12-26T11:02:09.108Z",
+      "by": "pemilik",
+      "message": "Ide: Asbabun nuzul surat Al-Falaq"
+    },
+    {
+      "time": "2026-12-26T11:02:09.110Z",
+      "by": "pemilik",
+      "message": "Diminta dari daftar surat; mencari riwayatnya"
+    },
+    {
+      "time": "2026-12-26T11:02:21.900Z",
+      "by": "riset",
+      "message": "Mencari riwayat asbabun nuzul surat Al-Falaq"
+    },
+    {
+      "time": "2026-12-26T11:02:58.105Z",
+      "by": "riset",
+      "message": "Tidak ada riwayat shahih yang bisa dipakai; memakai kisah di ayat 1–5"
+    },
+    {
+      "time": "2026-12-26T11:02:58.142Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-26T11:03:50.420Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-26T11:04:56.406Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-2"
+    },
+    {
+      "time": "2026-12-26T11:06:16.370Z",
+      "by": "orchestrator",
+      "message": "Batas revisi otomatis tercapai — periksa catatan reviewer"
+    }
+  ],
+  "asbab": {
+    "surah": 113,
+    "kind": "kisah",
+    "verses": "1–5",
+    "texts": [
+      {
+        "label": "QS. Al-Falaq: 1",
+        "arabic": "قُلْ اَعُوْذُ بِرَبِّ الْفَلَقِۙ",
+        "indonesian": "Katakanlah (Nabi Muhammad), “Aku berlindung kepada Tuhan yang (menjaga) fajar (subuh)"
+      },
+      {
+        "label": "QS. Al-Falaq: 2",
+        "arabic": "مِنْ شَرِّ مَا خَلَقَۙ",
+        "indonesian": "dari kejahatan (makhluk yang) Dia ciptakan,"
+      },
+      {
+        "label": "QS. Al-Falaq: 3",
+        "arabic": "وَمِنْ شَرِّ غَاسِقٍ اِذَا وَقَبَۙ",
+        "indonesian": "dari kejahatan malam apabila telah gelap gulita,"
+      },
+      {
+        "label": "QS. Al-Falaq: 4",
+        "arabic": "وَمِنْ شَرِّ النَّفّٰثٰتِ فِى الْعُقَدِۙ",
+        "indonesian": "dari kejahatan perempuan-perempuan (penyihir) yang meniup pada buhul-buhul (talinya),"
+      },
+      {
+        "label": "QS. Al-Falaq: 5",
+        "arabic": "وَمِنْ شَرِّ حَاسِدٍ اِذَا حَسَدَ ࣖ",
+        "indonesian": "dan dari kejahatan orang yang dengki apabila dia dengki.”"
+      }
+    ]
+  },
+  "note": "Batas revisi otomatis tercapai — periksa catatan reviewer",
+  "script": {
+    "title": "Kisah Surat Al-Falaq 1–5: Takut Diiri Setelah Posting Kabar Bahagia",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Baru posting rumah baru, langsung takut ada yang iri? Surat Al-Falaq punya jawabannya.",
+        "onScreen": "Posting kabar bahagia, lalu takut ada yang iri?"
+      },
+      {
+        "kind": "feeling",
+        "narration": "Anak lulus, naik jabatan, malah jadi parno. Malas cerita, curiga ke semua orang.",
+        "onScreen": "Bahagia, tapi malah curiga ke semua orang"
+      },
+      {
+        "kind": "story",
+        "narration": "Suatu malam, Nabi berkata ke sahabatnya, Uqbah. Tidakkah kamu lihat ayat yang turun malam ini? Belum pernah ada yang semisalnya. Al-Falaq dan An-Nas.",
+        "onScreen": "Dua surat yang tidak ada bandingannya",
+        "arabic": "أَلَمْ تَرَ آيَاتٍ أُنْزِلَتِ اللَّيْلَةَ لَمْ يُرَ مِثْلُهُنَّ قَطُّ، قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ وَقُلْ أَعُوذُ بِرَبِّ النَّاسِ",
+        "translation": "Tidakkah engkau lihat ayat-ayat yang diturunkan malam ini? Belum pernah terlihat yang semisalnya sama sekali: Qul a'udzu birabbil falaq dan Qul a'udzu birabbin nas.",
+        "source": "HR. Muslim no. 814, dari Uqbah bin Amir"
+      },
+      {
+        "kind": "verse",
+        "narration": "Isinya, berlindung kepada Tuhan yang menjaga subuh. Dari kejahatan makhluk, gelapnya malam, dan sihir. Juga dari orang yang iri, saat ia sedang iri.",
+        "onScreen": "Berlindung kepada Allah, juga dari orang yang dengki",
+        "arabic": "قُلْ اَعُوْذُ بِرَبِّ الْفَلَقِۙ ۝ مِنْ شَرِّ مَا خَلَقَۙ ۝ وَمِنْ شَرِّ غَاسِقٍ اِذَا وَقَبَۙ ۝ وَمِنْ شَرِّ النَّفّٰثٰتِ فِى الْعُقَدِۙ ۝ وَمِنْ شَرِّ حَاسِدٍ اِذَا حَسَدَ",
+        "translation": "Katakanlah (Nabi Muhammad), “Aku berlindung kepada Tuhan yang (menjaga) fajar (subuh) dari kejahatan (makhluk yang) Dia (Allah) ciptakan, dari kejahatan malam apabila telah gelap gulita, dari kejahatan perempuan-perempuan (penyihir) yang meniup pada buhul-buhul (talinya), dan dari kejahatan orang yang dengki apabila dia dengki.”",
+        "source": "QS. Al-Falaq: 1–5; Tafsir Ibnu Katsir, QS. Al-Falaq"
+      },
+      {
+        "kind": "step",
+        "narration": "Jadi, takut didengki bukan dijawab curiga. Jawabannya, berlindung kepada Allah. Habis posting, jangan sibuk cek siapa yang lihat story. Ucapkan saja, aku berlindung kepada Allah, Tuhan yang menjaga subuh. Malamnya, baca Al-Ikhlas, Al-Falaq, dan An-Nas, seperti Nabi. Tiup ke telapak tangan, usap badan, tiga kali.",
+        "onScreen": "Bukan curiga, tapi berlindung kepada Allah",
+        "arabic": "كَانَ إِذَا أَوَى إِلَى فِرَاشِهِ كُلَّ لَيْلَةٍ جَمَعَ كَفَّيْهِ ثُمَّ نَفَثَ فِيهِمَا",
+        "translation": "Apabila beliau hendak tidur setiap malam, beliau merapatkan kedua telapak tangannya lalu meniupnya.",
+        "source": "HR. Bukhari no. 5017, dari Aisyah"
+      },
+      {
+        "kind": "cta",
+        "narration": "Mari titipkan semua nikmat kita kepada Allah, agar hati lebih tenang.",
+        "onScreen": "Titipkan nikmatmu kepada Allah"
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Katakanlah (Nabi Muhammad), “Aku berlindung kepada Tuhan yang (menjaga) fajar (subuh) dari kejahatan (makhluk yang) Dia (Allah) ciptakan, dari kejahatan malam apabila telah gelap gulita, dari kejahatan perempuan-perempuan (penyihir) yang meniup pada buhul-buhul (talinya), dan dari kejahatan orang yang dengki apabila dia dengki.”",
+        "source": "QS. Al-Falaq: 1–5"
+      },
+      {
+        "text": "Surat ini adalah perintah untuk berlindung kepada Allah dari semua kejahatan, termasuk sihir dan orang yang dengki.",
+        "source": "Tafsir Ibnu Katsir, QS. Al-Falaq"
+      },
+      {
+        "text": "Tidakkah engkau lihat ayat-ayat yang diturunkan malam ini? Belum pernah terlihat yang semisalnya sama sekali: Qul a'udzu birabbil falaq dan Qul a'udzu birabbin nas.",
+        "source": "HR. Muslim no. 814, dari Uqbah bin Amir"
+      },
+      {
+        "text": "Setiap malam saat hendak tidur, Nabi ﷺ merapatkan kedua telapak tangannya, meniupnya, membaca Al-Ikhlas, Al-Falaq, dan An-Nas, lalu mengusapkannya ke tubuh semampunya, mulai dari kepala, wajah, dan badan bagian depan. Beliau melakukannya tiga kali.",
+        "source": "HR. Bukhari no. 5017, dari Aisyah"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Kisah Surat Al-Falaq",
+        "body": "Baru posting kabar bahagia, langsung takut ada yang iri? Surat Al-Falaq punya jawabannya."
+      },
+      {
+        "kind": "body",
+        "title": "Bahagia, tapi parno",
+        "body": "Rumah baru, anak lulus, naik jabatan. Bukannya tenang, kita malah jadi malas cerita, lalu curiga ke orang-orang sekitar."
+      },
+      {
+        "kind": "verse",
+        "title": "Dua surat yang tidak ada bandingannya",
+        "body": "Suatu malam, Nabi ﷺ berkata kepada Uqbah: “Tidakkah engkau lihat ayat-ayat yang diturunkan malam ini? Belum pernah terlihat yang semisalnya sama sekali: Qul a'udzu birabbil falaq dan Qul a'udzu birabbin nas.”",
+        "arabic": "أَلَمْ تَرَ آيَاتٍ أُنْزِلَتِ اللَّيْلَةَ لَمْ يُرَ مِثْلُهُنَّ قَطُّ، قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ وَقُلْ أَعُوذُ بِرَبِّ النَّاسِ",
+        "source": "HR. Muslim no. 814, dari Uqbah bin Amir"
+      },
+      {
+        "kind": "verse",
+        "title": "Isi surat Al-Falaq",
+        "body": "Katakanlah (Nabi Muhammad), “Aku berlindung kepada Tuhan yang (menjaga) fajar (subuh) dari kejahatan (makhluk yang) Dia (Allah) ciptakan, dari kejahatan malam apabila telah gelap gulita, dari kejahatan perempuan-perempuan (penyihir) yang meniup pada buhul-buhul (talinya), dan dari kejahatan orang yang dengki apabila dia dengki.”",
+        "arabic": "قُلْ اَعُوْذُ بِرَبِّ الْفَلَقِۙ ۝ مِنْ شَرِّ مَا خَلَقَۙ ۝ وَمِنْ شَرِّ غَاسِقٍ اِذَا وَقَبَۙ ۝ وَمِنْ شَرِّ النَّفّٰثٰتِ فِى الْعُقَدِۙ ۝ وَمِنْ شَرِّ حَاسِدٍ اِذَا حَسَدَ",
+        "source": "QS. Al-Falaq: 1–5"
+      },
+      {
+        "kind": "body",
+        "title": "Jawabannya bukan curiga",
+        "body": "Takut didengki tidak dijawab dengan curiga ke semua orang, apalagi berhenti bersyukur. Jawabannya: berlindung kepada Allah."
+      },
+      {
+        "kind": "body",
+        "title": "Habis posting kabar bahagia",
+        "body": "Jangan sibuk cek siapa yang lihat story. Ucapkan saja: aku berlindung kepada Allah, Tuhan yang menjaga subuh. Lalu berhenti menebak-nebak siapa yang iri."
+      },
+      {
+        "kind": "verse",
+        "title": "Pelengkapnya, sebelum tidur",
+        "body": "Setiap malam, Nabi membaca Al-Ikhlas, Al-Falaq, dan An-Nas, meniupkannya ke telapak tangan, lalu mengusap kepala, wajah, dan badan. Tiga kali.",
+        "arabic": "كَانَ إِذَا أَوَى إِلَى فِرَاشِهِ كُلَّ لَيْلَةٍ جَمَعَ كَفَّيْهِ ثُمَّ نَفَثَ فِيهِمَا",
+        "source": "HR. Bukhari no. 5017, dari Aisyah"
+      },
+      {
+        "kind": "cta",
+        "body": "Mari titipkan semua nikmat kita kepada Allah, agar hati lebih tenang."
+      }
+    ],
+    "caption": "Baru posting kabar bahagia, lalu kepikiran terus: jangan-jangan ada yang iri. Akhirnya malas cerita, sibuk cek siapa yang lihat story, dan diam-diam curiga ke orang-orang terdekat.\n\nSurat Al-Falaq mengajari kita satu hal sederhana: berlindung kepada Allah, Tuhan yang menjaga subuh, dari kejahatan makhluk, gelapnya malam, sihir, dan orang yang dengki saat ia dengki (QS. Al-Falaq: 1–5). Nabi ﷺ pernah berkata kepada Uqbah bahwa Al-Falaq dan An-Nas adalah ayat yang belum pernah ada semisalnya (HR. Muslim no. 814).\n\nJadi, jawaban rasa takut didengki bukan curiga, tapi berlindung kepada Allah. Dan setiap malam sebelum tidur, Nabi ﷺ membaca Al-Ikhlas, Al-Falaq, dan An-Nas, meniupkannya ke telapak tangan, lalu mengusap badan tiga kali (HR. Bukhari no. 5017).\n\nNikmat yang Allah beri tidak perlu disembunyikan dengan rasa takut. Titipkan kepada Allah, ucapkan perlindungan-Nya, lalu tenanglah dalam penjagaan Allah.",
+    "hashtags": [
+      "kisahsurat",
+      "alfalaq",
+      "suratalfalaq",
+      "tafsiralquran",
+      "dengki",
+      "takutdiiri",
+      "ain",
+      "almuawwidzat",
+      "dzikirsebelumtidur",
+      "sunnahnabi",
+      "renunganislami",
+      "pengingatdiri",
+      "muslimindonesia",
+      "tawakal",
+      "tasniejourney"
+    ],
+    "shortTitle": "Kisah Surat Al-Falaq: Takut Ada yang Iri Setelah Posting Kabar Bahagia",
+    "voice": "female"
+  },
+  "review": {
+    "decision": "revise",
+    "shariaScore": 9,
+    "shareScore": 7,
+    "notes": [
+      "WAJIB (alasan naskah ditahan): kata \"Dia (Allah)\" masih muncul di terjemahan beat `verse` dan di body slide 4. Pedoman meminta selalu menyebut \"Allah\". Ganti \"dari kejahatan (makhluk yang) Dia (Allah) ciptakan\" menjadi \"dari kejahatan (makhluk yang) Allah ciptakan\" di kedua tempat itu. Cek juga `evidences[0]`, karena teks yang sama tampil di layar.",
+      "Syariat sudah aman. QS. Al-Falaq 1–5 sesuai dengan teks sumber. Teks Arab HR. Muslim no. 814 (Uqbah bin Amir) dan HR. Bukhari no. 5017 (Aisyah) cocok, dan keduanya sahih. Naskah tidak menyebut asbabun nuzul dan tidak memakai riwayat Labid. Narasi tidak berisi huruf Arab atau transliterasi ayat. Tidak ada visualisasi tokoh.",
+      "Beat `story`: \"Belum pernah ada yang semisalnya.\" Kata \"semisalnya\" masih terasa kitab. Ganti dengan: \"Belum pernah ada ayat seperti ini.\"",
+      "Beat `story`: \"Suatu malam, Nabi berkata ke sahabatnya, Uqbah.\" Pecah dan perjelas supaya mudah diikuti saat didengar: \"Suatu malam, Nabi bicara ke sahabatnya, Uqbah. 'Lihat ayat yang turun malam ini?'\"",
+      "Beat `step` terlalu panjang untuk satu beat. Isinya tujuh kalimat dan dua langkah. Untuk versi singkat, sisakan satu pelajaran. Contoh: \"Takut didengki tidak dijawab dengan curiga. Jawabannya, berlindung kepada Allah. Malam ini, baca Al-Ikhlas, Al-Falaq, dan An-Nas. Tiup ke telapak tangan, lalu usap badan. Tiga kali, seperti Nabi.\" Kalimat \"jangan sibuk cek siapa yang lihat story\" boleh dipindah ke beat `feeling` karena gambarannya khas dan kuat.",
+      "Kemiripan dengan postingan lain: dua naskah An-Nas sebelumnya juga ditutup dengan HR. Muslim 814 dan HR. Bukhari 5017, dengan langkah yang sama (baca tiga surat sebelum tidur). Supaya tidak terasa diulang, buat kalimat langkahnya khas Al-Falaq. Contoh: \"Sebelum tidur, saat kepikiran 'jangan-jangan ada yang iri', baca Al-Falaq. Lalu serahkan kepada Allah.\" Jangan memakai kalimat yang sama dengan episode An-Nas.",
+      "Tema \"curiga ke orang sekitar\" juga dekat dengan naskah \"Kok dia sinis ya ke aku?\", yang memakai QS. Al-Falaq 1–2. Pertahankan pemicu yang spesifik di episode ini: habis posting rumah baru atau anak lulus, lalu sibuk cek siapa saja yang melihat story. Jangan bergeser ke prasangka secara umum.",
+      "Hook sudah bagus. Kalimat pertamanya 8 kata, menyebut kejadian nyata, ada surat Al-Falaq, dan berbeda dari hook-hook sebelumnya. Teks layar hook juga sudah tajam.",
+      "CTA lembut dan mengajak kembali kepada Allah, tanpa meminta like, simpan, atau kirim. Kalimat \"Titipkan nikmatmu kepada Allah\" layak di-screenshot. Suara female cocok dengan materinya."
+    ],
+    "doubtfulEvidence": []
+  }
+}

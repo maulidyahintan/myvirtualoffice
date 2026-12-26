@@ -1,0 +1,210 @@
+{
+  "id": "journey-asbabun-nuzul-86ur",
+  "status": "needs_script_approval",
+  "created": "2026-12-26T11:02:12.147Z",
+  "updated": "2026-12-26T11:06:08.229Z",
+  "idea": {
+    "theme": "asbabun nuzul",
+    "feeling": "\"Hafalanku cuma surat pendek. Tiap shalat yang kubaca Al-Ikhlas lagi, Al-Ikhlas lagi. Malu rasanya. Apa shalatku jadi kurang berharga?\"",
+    "angle": "Ceritanya: Nabi ﷺ pernah mengutus seorang sahabat untuk memimpin satu pasukan. Setiap kali menjadi imam shalat, sahabat itu selalu menutup bacaannya dengan Qul huwallahu ahad. Teman-temannya heran, lalu menceritakannya kepada Nabi setelah pulang. Nabi berkata, \"Tanyakan kenapa dia melakukannya.\" Sahabat itu menjawab, \"Karena surat ini berisi sifat Ar-Rahman, Allah Yang Maha Pengasih. Aku suka membacanya.\" Nabi lalu berkata, \"Sampaikan kepadanya, Allah mencintainya.\" Surat yang dia ulang-ulang tidak dicela. Yang dilihat adalah cintanya kepada Allah, yang dikenalnya lewat empat ayat itu: Allah Maha Esa, tempat bergantung, tidak beranak dan tidak diperanakkan, dan tidak ada yang setara dengan-Nya. Pelajaran untuk hari ini: jangan minder karena hafalanmu masih sedikit. Bacalah surat pendekmu sambil sungguh-sungguh mengingat maknanya. Mulai shalat berikutnya, sebelum membaca Al-Ikhlas, ingat dulu satu kalimat: \"Hanya Allah tempatku bergantung.\" Lalu pelan-pelan tambah hafalan satu surat lagi. Kalau ada riwayat tentang sebab turunnya surat ini, jangan dipakai di narasi (lihat catatan di evidence).",
+    "evidence": "Ayat: QS. Al-Ikhlas 1–4, berisi sifat Allah: Maha Esa, tempat bergantung (Ash-Shamad), tidak beranak dan tidak diperanakkan, dan tidak ada yang setara dengan-Nya. Hadits: HR. Bukhari no. 7375 (Kitab At-Tauhid) dan Muslim no. 813, dari Aisyah radhiyallahu 'anha (muttafaq 'alaih). Kisahnya tentang sahabat yang diutus memimpin pasukan dan selalu menutup bacaan shalatnya dengan Qul huwallahu ahad, \"karena surat ini adalah sifat Ar-Rahman dan aku suka membacanya\". Nabi ﷺ bersabda, \"Kabarkan kepadanya bahwa Allah mencintainya.\" Catatan peneliti: riwayat sebab turunnya surat ini (orang musyrik meminta Nabi menyebutkan nasab Rabbnya, HR. Tirmidzi no. 3364 dari Ubay bin Ka'b) sanadnya diperselisihkan. Imam Tirmidzi sendiri lebih menguatkan jalur mursal (no. 3365), dan derajat terbaiknya hanya hasan. Karena itu riwayat ini TIDAK dipakai, dan episode ini memakai kisah, bukan asbab."
+  },
+  "log": [
+    {
+      "time": "2026-12-26T11:02:12.147Z",
+      "by": "pemilik",
+      "message": "Ide: Asbabun nuzul surat Al-Ikhlas"
+    },
+    {
+      "time": "2026-12-26T11:02:12.150Z",
+      "by": "pemilik",
+      "message": "Diminta dari daftar surat; mencari riwayatnya"
+    },
+    {
+      "time": "2026-12-26T11:02:21.901Z",
+      "by": "riset",
+      "message": "Mencari riwayat asbabun nuzul surat Al-Ikhlas"
+    },
+    {
+      "time": "2026-12-26T11:03:03.243Z",
+      "by": "riset",
+      "message": "Tidak ada riwayat shahih yang bisa dipakai; memakai kisah di ayat 1–4"
+    },
+    {
+      "time": "2026-12-26T11:03:03.409Z",
+      "by": "penulis",
+      "message": "Mulai menulis naskah"
+    },
+    {
+      "time": "2026-12-26T11:03:57.519Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-1"
+    },
+    {
+      "time": "2026-12-26T11:05:04.002Z",
+      "by": "penulis",
+      "message": "Revisi otomatis ke-2"
+    },
+    {
+      "time": "2026-12-26T11:06:08.229Z",
+      "by": "orchestrator",
+      "message": "Naskah siap diperiksa"
+    }
+  ],
+  "asbab": {
+    "surah": 112,
+    "kind": "kisah",
+    "verses": "1–4",
+    "texts": [
+      {
+        "label": "QS. Al-Ikhlas: 1",
+        "arabic": "قُلْ هُوَ اللّٰهُ اَحَدٌۚ",
+        "indonesian": "Katakanlah (Nabi Muhammad), “Dialah Allah Yang Maha Esa."
+      },
+      {
+        "label": "QS. Al-Ikhlas: 2",
+        "arabic": "اَللّٰهُ الصَّمَدُۚ",
+        "indonesian": "Allah tempat meminta segala sesuatu."
+      },
+      {
+        "label": "QS. Al-Ikhlas: 3",
+        "arabic": "لَمْ يَلِدْ وَلَمْ يُوْلَدْۙ",
+        "indonesian": "Dia tidak beranak dan tidak pula diperanakkan"
+      },
+      {
+        "label": "QS. Al-Ikhlas: 4",
+        "arabic": "وَلَمْ يَكُنْ لَّهٗ كُفُوًا اَحَدٌ ࣖ",
+        "indonesian": "serta tidak ada sesuatu pun yang setara dengan-Nya.”"
+      }
+    ]
+  },
+  "note": "Naskah siap diperiksa",
+  "script": {
+    "title": "Kisah Surat Al-Ikhlas: sahabat yang selalu menutup bacaan shalat dengan Al-Ikhlas (Bukhari 7375, Muslim 813)",
+    "beats": [
+      {
+        "kind": "hook",
+        "narration": "Tiap shalat, Al-Ikhlas lagi? Ada sahabat yang sengaja begitu, dan Nabi memujinya.",
+        "onScreen": "Tiap shalat, Al-Ikhlas lagi?"
+      },
+      {
+        "kind": "story",
+        "narration": "Nabi pernah mengutus seorang sahabat, memimpin pasukan. Tiap jadi imam, dia selalu menutup bacaannya dengan Al-Ikhlas. Teman-temannya heran, lalu cerita ke Nabi.",
+        "onScreen": "Tiap jadi imam, bacaannya selalu ditutup Al-Ikhlas",
+        "arabic": "وَكَانَ يَقْرَأُ لِأَصْحَابِهِ فِي صَلَاتِهِمْ فَيَخْتِمُ بِقُلْ هُوَ اللَّهُ أَحَدٌ",
+        "translation": "Ia biasa membaca (Al-Qur'an) untuk sahabat-sahabatnya dalam shalat mereka, lalu menutupnya dengan Qul huwallahu ahad.",
+        "source": "HR. Bukhari no. 7375 dan Muslim no. 813, dari Aisyah"
+      },
+      {
+        "kind": "story",
+        "narration": "Nabi bilang, tanyakan kenapa. Sahabat itu menjawab, surat ini berisi sifat Allah Yang Maha Pengasih. Aku suka membacanya. Nabi pun bersabda, kabarkan kepadanya, Allah mencintainya.",
+        "onScreen": "Kebiasaannya tidak dicela. Cintanya kepada Allah yang dipuji.",
+        "arabic": "لِأَنَّهَا صِفَةُ الرَّحْمَنِ وَأَنَا أُحِبُّ أَنْ أَقْرَأَ بِهَا ... أَخْبِرُوهُ أَنَّ اللَّهَ يُحِبُّهُ",
+        "translation": "\"Karena surat ini adalah sifat Ar-Rahman (Allah Yang Maha Pengasih), dan aku suka membacanya.\" ... \"Kabarkan kepadanya bahwa Allah mencintainya.\"",
+        "source": "HR. Bukhari no. 7375 dan Muslim no. 813, dari Aisyah"
+      },
+      {
+        "kind": "verse",
+        "narration": "Empat ayat itu mengenalkan Allah. Allah Maha Esa, tempat meminta segala sesuatu. Tidak beranak, tidak diperanakkan. Tidak ada satu pun yang setara dengan Allah.",
+        "onScreen": "Empat ayat pendek, mengenalkan siapa Allah",
+        "arabic": "قُلْ هُوَ اللّٰهُ اَحَدٌۚ ۝١ اَللّٰهُ الصَّمَدُۚ ۝٢ لَمْ يَلِدْ وَلَمْ يُوْلَدْۙ ۝٣ وَلَمْ يَكُنْ لَّهٗ كُفُوًا اَحَدٌ ࣖ ۝٤",
+        "translation": "Katakanlah (Nabi Muhammad), “Dialah Allah Yang Maha Esa. Allah tempat meminta segala sesuatu. Dia tidak beranak dan tidak pula diperanakkan serta tidak ada sesuatu pun yang setara dengan-Nya.”",
+        "source": "QS. Al-Ikhlas: 1–4"
+      },
+      {
+        "kind": "step",
+        "narration": "Jadi, jangan minder karena hafalanmu sedikit. Sebelum membaca Al-Ikhlas nanti, ingat dulu, hanya Allah tempatku bergantung. Lalu pelan-pelan, tambah satu surat lagi.",
+        "onScreen": "Sebelum baca Al-Ikhlas, ingat: hanya Allah tempatku bergantung"
+      },
+      {
+        "kind": "cta",
+        "narration": "Yuk, bergantung hanya kepada Allah, mulai dari surat yang sudah kamu hafal.",
+        "onScreen": "Bergantunglah hanya kepada Allah"
+      }
+    ],
+    "evidences": [
+      {
+        "text": "Nabi ﷺ mengutus seorang sahabat memimpin pasukan. Ia biasa membaca untuk sahabat-sahabatnya dalam shalat mereka dan menutupnya dengan Qul huwallahu ahad. Ketika pulang, mereka menceritakannya kepada Nabi. Nabi bersabda, \"Tanyakan kepadanya, kenapa ia melakukan itu.\" Ia menjawab, \"Karena surat ini adalah sifat Ar-Rahman (Allah Yang Maha Pengasih), dan aku suka membacanya.\" Nabi bersabda, \"Kabarkan kepadanya bahwa Allah mencintainya.\"",
+        "source": "HR. Bukhari no. 7375 dan Muslim no. 813, dari Aisyah radhiyallahu 'anha"
+      },
+      {
+        "text": "Katakanlah (Nabi Muhammad), “Dialah Allah Yang Maha Esa. Allah tempat meminta segala sesuatu. Dia tidak beranak dan tidak pula diperanakkan serta tidak ada sesuatu pun yang setara dengan-Nya.”",
+        "source": "QS. Al-Ikhlas: 1–4"
+      }
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Tiap shalat, Al-Ikhlas lagi?",
+        "body": "Sering malu karena tiap shalat baca Al-Ikhlas lagi? Ada sahabat yang sengaja selalu menutup bacaannya dengan surat ini. Begini tanggapan Nabi."
+      },
+      {
+        "kind": "body",
+        "title": "Imam yang selalu membaca Al-Ikhlas",
+        "body": "Nabi ﷺ mengutus seorang sahabat memimpin pasukan. Setiap jadi imam, ia selalu menutup bacaannya dengan Qul huwallahu ahad. Teman-temannya heran, lalu menceritakannya kepada Nabi.",
+        "source": "HR. Bukhari no. 7375 dan Muslim no. 813, dari Aisyah"
+      },
+      {
+        "kind": "body",
+        "title": "Jawaban sahabat itu",
+        "body": "\"Karena surat ini adalah sifat Ar-Rahman (Allah Yang Maha Pengasih), dan aku suka membacanya.\" Nabi bersabda, \"Kabarkan kepadanya bahwa Allah mencintainya.\"",
+        "arabic": "لِأَنَّهَا صِفَةُ الرَّحْمَنِ وَأَنَا أُحِبُّ أَنْ أَقْرَأَ بِهَا ... أَخْبِرُوهُ أَنَّ اللَّهَ يُحِبُّهُ",
+        "source": "HR. Bukhari no. 7375 dan Muslim no. 813, dari Aisyah"
+      },
+      {
+        "kind": "body",
+        "title": "Yang dipuji adalah cintanya",
+        "body": "Kebiasaannya tidak dicela. Cintanya kepada Allah, yang ia kenal lewat empat ayat itu, yang dipuji."
+      },
+      {
+        "kind": "verse",
+        "title": "Empat ayat yang mengenalkan Allah",
+        "body": "Maknanya: Allah Yang Maha Esa. Allah tempat meminta segala sesuatu. Allah tidak beranak dan tidak pula diperanakkan, serta tidak ada sesuatu pun yang setara dengan Allah.",
+        "arabic": "قُلْ هُوَ اللّٰهُ اَحَدٌۚ ۝١ اَللّٰهُ الصَّمَدُۚ ۝٢ لَمْ يَلِدْ وَلَمْ يُوْلَدْۙ ۝٣ وَلَمْ يَكُنْ لَّهٗ كُفُوًا اَحَدٌ ࣖ ۝٤",
+        "source": "QS. Al-Ikhlas: 1–4"
+      },
+      {
+        "kind": "body",
+        "title": "Mulai shalat berikutnya",
+        "body": "Jangan minder karena hafalanmu masih sedikit. Sebelum membaca Al-Ikhlas, ingat dulu satu kalimat: \"Hanya Allah tempatku bergantung.\" Lalu pelan-pelan, tambah hafalan satu surat lagi."
+      },
+      {
+        "kind": "cta",
+        "body": "Yuk, bergantung hanya kepada Allah, mulai dari surat yang sudah kamu hafal."
+      }
+    ],
+    "caption": "\"Hafalanku cuma surat pendek. Tiap shalat yang kubaca Al-Ikhlas lagi, Al-Ikhlas lagi.\" Kalau kamu pernah malu karena ini, kisah ini untuk direnungkan bersama.\n\nSeorang sahabat yang diutus Nabi ﷺ memimpin pasukan selalu menutup bacaan shalatnya dengan Qul huwallahu ahad. Saat ditanya kenapa, ia menjawab, \"Karena surat ini adalah sifat Ar-Rahman (Allah Yang Maha Pengasih), dan aku suka membacanya.\" Nabi bersabda, \"Kabarkan kepadanya bahwa Allah mencintainya.\" (HR. Bukhari no. 7375 dan Muslim no. 813, dari Aisyah)\n\nEmpat ayatnya mengenalkan Allah: Maha Esa, tempat meminta segala sesuatu, tidak beranak dan tidak diperanakkan, dan tidak ada yang setara dengan Allah (QS. Al-Ikhlas: 1–4). Bacalah surat pendekmu sambil mengingat maknanya, lalu pelan-pelan tambah hafalan.\n\nMari serahkan semua urusan kita kepada Allah, satu-satunya tempat kita bergantung.",
+    "hashtags": [
+      "kisahsurat",
+      "suratalikhlas",
+      "alikhlas",
+      "kisahsahabat",
+      "kisahislami",
+      "renunganislami",
+      "hadits",
+      "haditsshahih",
+      "tadabburquran",
+      "shalat",
+      "hafalanquran",
+      "belajarislam",
+      "muslimindonesia",
+      "pengingatdiri",
+      "tasniejourney"
+    ],
+    "shortTitle": "Kisah Surat Al-Ikhlas: Sahabat yang Selalu Membacanya di Tiap Shalat",
+    "voice": "female"
+  },
+  "review": {
+    "decision": "approved",
+    "shariaScore": 9,
+    "shareScore": 8,
+    "notes": [
+      "Syariat: hadits HR. Bukhari 7375 & Muslim 813 dari Aisyah sahih dan kutipan Arab/maknanya sesuai riwayat. QS. Al-Ikhlas 1–4 cocok dengan teks sumber. Riwayat asbab Tirmidzi 3364 benar tidak dipakai, dan kisahnya tidak disebut asbabun nuzul.",
+      "Beat hook (perbaikan kecil): 'Ada sahabat yang sengaja begitu' bisa terkesan sahabat itu HANYA membaca Al-Ikhlas, padahal ia membaca surat lain lalu MENUTUPNYA dengan Al-Ikhlas. Saran: 'Tiap shalat, Al-Ikhlas lagi? Ada sahabat yang selalu menutup bacaannya dengan surat ini.'",
+      "Beat step (opsional): 'jangan minder karena hafalanmu sedikit' adalah kesimpulan yang ditarik naskah, bukan isi hadits. Sahabat itu dipuji karena cintanya pada sifat Allah, bukan karena hafalannya sedikit. Saran: 'Yang Allah lihat cintamu, bukan banyaknya hafalan. Jadi jangan minder.'",
+      "Hook berbeda dari naskah sebelumnya, kalimat pertama 5 kata, seluruh hook 13 kata, dan menyebut surat. Alur hook → story → verse → step → cta jelas. Bahasanya sederhana, tanpa kalimat template, dan CTA lembut tanpa meminta share/like.",
+      "Onscreen story 2 'Kebiasaannya tidak dicela. Cintanya kepada Allah yang dipuji.' kuat dan layak di-screenshot, pertahankan."
+    ],
+    "doubtfulEvidence": []
+  }
+}

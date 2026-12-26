@@ -2,7 +2,7 @@
   "id": "journey-rezeki-pekerjaan-87or",
   "status": "failed",
   "created": "2026-12-21T06:27:55.755Z",
-  "updated": "2026-12-25T13:04:02.118Z",
+  "updated": "2026-12-26T02:24:41.240Z",
   "idea": {
     "theme": "rezeki & pekerjaan",
     "feeling": "aku udah kerja dari pagi sampai malam, lembur juga. Tapi hasilnya kok nggak sebanding, kayak lari di tempat. Capek banget, dan mulai mikir usahaku sia-sia",
@@ -69,6 +69,11 @@
       "time": "2026-12-25T13:04:02.118Z",
       "by": "pengisi-suara",
       "message": "Suara berhenti di beat 4: Semua 3 kunci Gemini sudah habis jatahnya. Episode ini sudah memakai suara model utama, dan jatahnya habis hari ini; supaya suaranya tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±18 jam 56 menit lagi)"
+    },
+    {
+      "time": "2026-12-26T02:24:41.239Z",
+      "by": "journey-dalil",
+      "message": "Teks Arab & arti dilengkapi: QS. Al-Baqarah: 158; QS. Ibrahim: 37; HR. Bukhari no. 3364, dari Ibnu Abbas; QS. Ali 'Imran: 195"
     }
   ],
   "note": "Suara berhenti di beat 4: Semua 3 kunci Gemini sudah habis jatahnya. Episode ini sudah memakai suara model utama, dan jatahnya habis hari ini; supaya suaranya tidak tercampur, lanjutkan setelah terisi lagi besok pukul 15.00 WIB (±18 jam 56 menit lagi)",
@@ -89,7 +94,9 @@
         "kind": "story",
         "narration": "Dulu, Hajar, istri Nabi Ibrahim, ditinggal di lembah kering bersama bayinya. Bayinya menangis kehausan. Ia berlari bolak-balik, dari bukit Shafa ke Marwah. Tujuh kali. Tidak ada apa-apa.",
         "onScreen": "Tujuh kali bolak-balik, di lembah tanpa air.",
-        "source": "HR. Bukhari no. 3364, dari Ibnu Abbas"
+        "source": "HR. Bukhari no. 3364, dari Ibnu Abbas",
+        "arabic": "ثُمَّ أَتَتِ الْمَرْوَةَ، فَقَامَتْ عَلَيْهَا وَنَظَرَتْ هَلْ تَرَى أَحَدًا، فَلَمْ تَرَ أَحَدًا، فَفَعَلَتْ ذَلِكَ سَبْعَ مَرَّاتٍ",
+        "translation": "Kemudian ia sampai di Marwah. Ia berdiri di atasnya dan melihat sekeliling, adakah seseorang yang terlihat. Namun, ia tidak melihat siapa pun. Ia melakukan itu sebanyak tujuh kali."
       },
       {
         "kind": "story",
@@ -102,20 +109,24 @@
         "narration": "Tapi larinya tidak sia-sia. Allah menjadikan Shafa dan Marwah tanda agama Allah. Sampai hari ini, jutaan orang mengulang langkahnya.",
         "onScreen": "Shafa dan Marwah, tanda agama Allah.",
         "arabic": "إِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَائِرِ اللَّهِ",
-        "source": "QS. Al-Baqarah: 158"
+        "source": "QS. Al-Baqarah: 158",
+        "translation": "Sesungguhnya Safa dan Marwah merupakan sebagian syiar (agama) Allah."
       },
       {
         "kind": "step",
         "narration": "Lari itu tugas kita. Dari mana airnya, itu urusan Allah.",
         "onScreen": "Usahamu dicatat Allah, walau hasilnya datang dari arah lain.",
-        "source": "QS. Ali 'Imran: 195"
+        "source": "QS. Ali 'Imran: 195",
+        "arabic": "اَنِّيْ لَآ اُضِيْعُ عَمَلَ عَامِلٍ مِّنْكُمْ مِّنْ ذَكَرٍ اَوْ اُنْثٰى",
+        "translation": "Sesungguhnya Aku tidak menyia-nyiakan perbuatan orang yang beramal di antara kamu, baik laki-laki maupun perempuan."
       },
       {
         "kind": "step",
         "narration": "Sebelum berangkat kerja, doakan keluargamu, seperti doa Nabi Ibrahim: Ya Allah, beri mereka rezeki dari buah-buahan, agar mereka bersyukur.",
         "onScreen": "Sebelum berangkat, doakan keluargamu: Ya Allah, berilah mereka rezeki.",
         "arabic": "وَارْزُقْهُم مِّنَ الثَّمَرَاتِ لَعَلَّهُمْ يَشْكُرُونَ",
-        "source": "QS. Ibrahim: 37; Tafsir Ibnu Katsir, QS. Ibrahim: 37"
+        "source": "QS. Ibrahim: 37; Tafsir Ibnu Katsir, QS. Ibrahim: 37",
+        "translation": "Dan anugerahilah mereka rezeki dari buah-buahan. Mudah-mudahan mereka bersyukur."
       },
       {
         "kind": "cta",
@@ -170,6 +181,13 @@
         "body": "\"Sungguh, Shafa dan Marwah adalah tanda agama Allah.\" Sampai hari ini, jutaan orang mengulang langkahnya dalam ibadah sa'i, saat haji dan umrah.",
         "arabic": "إِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَائِرِ اللَّهِ",
         "source": "QS. Al-Baqarah: 158; HR. Bukhari no. 3364"
+      },
+      {
+        "kind": "verse",
+        "title": "Bunyi ayatnya",
+        "arabic": "اَنِّيْ لَآ اُضِيْعُ عَمَلَ عَامِلٍ مِّنْكُمْ مِّنْ ذَكَرٍ اَوْ اُنْثٰى",
+        "body": "Sesungguhnya Aku tidak menyia-nyiakan perbuatan orang yang beramal di antara kamu, baik laki-laki maupun perempuan.",
+        "source": "QS. Ali 'Imran: 195"
       },
       {
         "kind": "body",

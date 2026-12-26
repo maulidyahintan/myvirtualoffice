@@ -1,8 +1,8 @@
 {
   "id": "journey-waktu-itu-sangat-berharga-pc6u",
-  "status": "needs_review",
+  "status": "ready",
   "created": "2026-12-18T08:14:12.726Z",
-  "updated": "2026-12-25T11:57:46.583Z",
+  "updated": "2026-12-26T11:02:19.568Z",
   "idea": {
     "theme": "waktu itu sangat berharga",
     "feeling": "nikmat yang paling banyak tidak disadari dan buang bunag adalah nikmat waktu…",
@@ -135,9 +135,138 @@
       "time": "2026-12-25T11:57:46.583Z",
       "by": "video-creator",
       "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-26T02:24:51.694Z",
+      "by": "journey-dalil",
+      "message": "Teks Arab & arti dilengkapi: QS. Al-Mu'minun: 112–114; HR. Bukhari no. 6412"
+    },
+    {
+      "time": "2026-12-26T02:32:47.561Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-26T02:37:50.734Z",
+      "by": "animator",
+      "message": "Animasi doodle 7 adegan ditulis (percobaan ke-1)"
+    },
+    {
+      "time": "2026-12-26T02:38:00.520Z",
+      "by": "animator",
+      "message": "Animasi doodle gagal, memakai reel sederhana:  Mediabunny in the page, then ffmpeg -c copy\nColour tags: bt709 / tv (primaries bt709, transfer bt709)\nSAVED /Users/macbookprom5/.cache/motlab/parts/76742925eeb10eac/13468cf50a7dd216bfcd7af8ba18767b248364fad74eb27ed61fee38a83c4b28.mp4 (262 frames, 8.733 s, 3.7 MB; encode 5.0 s = 52.9 fps, total 5.1 "
+    },
+    {
+      "time": "2026-12-26T02:38:50.322Z",
+      "by": "video-creator",
+      "message": "Reel & carousel dirender ulang; status tetap"
+    },
+    {
+      "time": "2026-12-26T02:39:21.906Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-26T02:39:21.912Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 0 acara"
+    },
+    {
+      "time": "2026-12-26T02:46:06.422Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-26T02:46:23.977Z",
+      "by": "animator",
+      "message": "Animasi doodle gagal, memakai reel sederhana:  'arc' on 'CanvasRenderingContext2D': The radius provided (-1.39918) is negative.). Retrying with raw bitstream and ffmpeg.\n\nFAILED: Error: encode failed: Failed to execute 'arc' on 'CanvasRenderingContext2D': The radius provided (-1.39918) is negative.\n    at Object.encodeRange (<anonymous>:173:24)"
+    },
+    {
+      "time": "2026-12-26T02:47:10.146Z",
+      "by": "video-creator",
+      "message": "Reel & carousel dirender ulang; status tetap"
+    },
+    {
+      "time": "2026-12-26T02:47:39.398Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-26T02:47:39.422Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 0 acara"
+    },
+    {
+      "time": "2026-12-26T04:01:57.074Z",
+      "by": "pemilik",
+      "message": "Render ulang"
+    },
+    {
+      "time": "2026-12-26T04:01:58.121Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-26T04:02:07.851Z",
+      "by": "animator",
+      "message": "Animasi doodle gagal, memakai reel sederhana:  'arc' on 'CanvasRenderingContext2D': The radius provided (-1.39918) is negative.). Retrying with raw bitstream and ffmpeg.\n\nFAILED: Error: encode failed: Failed to execute 'arc' on 'CanvasRenderingContext2D': The radius provided (-1.39918) is negative.\n    at Object.encodeRange (<anonymous>:173:24)"
+    },
+    {
+      "time": "2026-12-26T04:03:00.024Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-26T04:03:29.651Z",
+      "by": "pemilik",
+      "message": "Animasi doodle dibuat ulang"
+    },
+    {
+      "time": "2026-12-26T04:08:33.634Z",
+      "by": "animator",
+      "message": "Animasi doodle 7 adegan ditulis (percobaan ke-1)"
+    },
+    {
+      "time": "2026-12-26T04:08:33.635Z",
+      "by": "video-creator",
+      "message": "Merender reel & carousel"
+    },
+    {
+      "time": "2026-12-26T04:08:59.026Z",
+      "by": "video-creator",
+      "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-26T10:47:12.794Z",
+      "by": "pemilik",
+      "message": "Disetujui; tayang di YouTube 2026-12-31 05:00; reels sosmed 2026-12-31 malam; carousel 2027-01-03 12:00. Diposting manual sesuai jadwal lalu dicentang"
+    },
+    {
+      "time": "2026-12-26T10:47:43.495Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-30T22:00:00.000Z: https://www.youtube.com/shorts/vQS91rydv6E"
+    },
+    {
+      "time": "2026-12-26T10:48:14.664Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-26T10:48:16.446Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
+    },
+    {
+      "time": "2026-12-26T11:02:17.783Z",
+      "by": "drive",
+      "message": "Caption di Google Drive diperbarui"
+    },
+    {
+      "time": "2026-12-26T11:02:19.568Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
     }
   ],
-  "note": "Reel & carousel siap ditonton",
   "script": {
     "title": "Niatnya 5 Menit, Tahu-tahu Jam 1 Malam: Umur yang Terasa Cuma Sehari (HR. Bukhari 6412 & QS. Al-Mu'minun: 112–114)",
     "beats": [
@@ -150,14 +279,17 @@
         "kind": "feeling",
         "narration": "Lalu satu video lagi, satu episode drama lagi. Nabi pernah bilang, ada dua nikmat yang sering terbuang. Sehat, dan waktu luang.",
         "onScreen": "Sehat dan waktu luang: dua nikmat yang paling sering terbuang.",
-        "source": "HR. Bukhari no. 6412"
+        "source": "HR. Bukhari no. 6412",
+        "arabic": "نِعْمَتَانِ مَغْبُونٌ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ، الصِّحَّةُ وَالْفَرَاغُ",
+        "translation": "Ada dua nikmat yang membuat banyak orang merugi: kesehatan dan waktu luang."
       },
       {
         "kind": "verse",
         "narration": "Kelak, orang yang menyia-nyiakan hidupnya ditanya Allah. Berapa tahun kalian di bumi? Jawabnya, sehari, atau setengah hari. Allah berfirman, kalian memang hanya sebentar, seandainya kalian tahu.",
         "onScreen": "\"Berapa tahun kalian di bumi?\" \"Sehari, atau setengah hari.\"",
         "arabic": "قَالَ كَمْ لَبِثْتُمْ فِي الْأَرْضِ عَدَدَ سِنِينَ ۝ قَالُوا لَبِثْنَا يَوْمًا أَوْ بَعْضَ يَوْمٍ فَاسْأَلِ الْعَادِّينَ ۝ قَالَ إِنْ لَبِثْتُمْ إِلَّا قَلِيلًا ۖ لَوْ أَنَّكُمْ كُنْتُمْ تَعْلَمُونَ",
-        "source": "QS. Al-Mu'minun: 112–114"
+        "source": "QS. Al-Mu'minun: 112–114",
+        "translation": "Allah berfirman, “Berapa tahunkah lamanya kamu tinggal di bumi?” Mereka menjawab, “Kami tinggal (di bumi) sehari atau setengah hari. Tanyalah kepada mereka yang menghitung.” Allah berfirman, “Kamu tinggal (di bumi) hanya sebentar jika kamu benar-benar mengetahui.”"
       },
       {
         "kind": "story",
@@ -378,7 +510,7 @@
     4.410958333333333
   ],
   "voiceModel": "gemini-2.5-flash-preview-tts",
-  "animationKey": "859e568a",
+  "animationKey": "2fa09e73",
   "files": {
     "reel": "reel.mp4",
     "slides": [
@@ -392,5 +524,42 @@
       "slide-08.jpg"
     ],
     "carouselZip": "carousel.zip"
+  },
+  "drive": {
+    "folderId": "17W3Zpbu73i5mJPNB8f9-19FO44VxHuvB",
+    "url": "https://drive.google.com/drive/folders/17W3Zpbu73i5mJPNB8f9-19FO44VxHuvB",
+    "uploadedAt": "2026-12-26T11:02:17.783Z",
+    "files": {
+      "reel.mp4": "1Heu1z4K_ACrmdGnrmr-agjOscGUuraWs",
+      "slide-01.jpg": "17k9d7AqLyP6sbwz5rVDpNG__6sHD3dm-",
+      "slide-02.jpg": "1V_ex6W4z0tmgM3YZJYp8ZPjR3kXEZRAb",
+      "slide-03.jpg": "1tuc7CJ4Dwrn0MKrBzkQaXoaNqM_bWif5",
+      "slide-04.jpg": "13GxpkuB5Ug8NdafDRJlslQF7fhZ9TTH6",
+      "slide-05.jpg": "1tEIF-CxSthgiXjygudAl9-x2vEZQibvd",
+      "slide-06.jpg": "1LKZk0g9eGdJVQle-RNZJYx3t_CMw3IYg",
+      "slide-07.jpg": "1J5EY3xDD0cWWZa4aOLgS-brvdQXq8Thu",
+      "slide-08.jpg": "1DtjbLrvQk_HMJYcxTB07-3KPDx8pj1O0",
+      "caption.txt": "1aOPWqXC-8vyDg1zJGV1806zgGebPj5ut"
+    }
+  },
+  "calendar": {
+    "events": {
+      "reel": "a7r7pmbi27hrhvon5org14nfoo",
+      "reel-tiktok": "j3odffemtki2ibpjfueagtp6ok",
+      "carousel": "scht1od5ek3di1tj51lr1dfd74"
+    },
+    "syncedAt": "2026-12-26T11:02:19.568Z"
+  },
+  "scheduledFor": "2026-12-31T05:00",
+  "reelSlot": {
+    "date": "2026-12-31",
+    "plan": "evening"
+  },
+  "carouselAt": "2027-01-03T12:00",
+  "posted": {
+    "youtube": {
+      "at": "2026-12-26T10:47:43.495Z",
+      "url": "https://www.youtube.com/shorts/vQS91rydv6E"
+    }
   }
 }

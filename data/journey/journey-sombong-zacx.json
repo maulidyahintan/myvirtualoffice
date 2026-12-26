@@ -1,8 +1,8 @@
 {
   "id": "journey-sombong-zacx",
-  "status": "ready",
+  "status": "posted",
   "created": "2026-12-20T08:25:17.361Z",
-  "updated": "2026-12-23T15:02:41.267Z",
+  "updated": "2026-12-26T10:19:04.120Z",
   "idea": {
     "theme": "sombong",
     "feeling": "manusia sering merasa ini semua milikku, ini semua karenaku, ini upayaku…",
@@ -153,6 +153,26 @@
     },
     {
       "time": "2026-12-23T14:11:05.674Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
+    },
+    {
+      "time": "2026-12-26T10:17:43.136Z",
+      "by": "drive",
+      "message": "Caption di Google Drive diperbarui"
+    },
+    {
+      "time": "2026-12-26T10:17:44.537Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 3 acara"
+    },
+    {
+      "time": "2026-12-26T10:18:53.931Z",
+      "by": "spreadsheet",
+      "message": "Centang diperbarui dari Google Spreadsheet"
+    },
+    {
+      "time": "2026-12-26T10:19:04.120Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 3 acara"
     }
@@ -432,7 +452,7 @@
   "drive": {
     "folderId": "1hXqZoGbsMuI29ClBKakOIpsoWsy4JNly",
     "url": "https://drive.google.com/drive/folders/1hXqZoGbsMuI29ClBKakOIpsoWsy4JNly",
-    "uploadedAt": "2026-12-23T14:11:04.171Z",
+    "uploadedAt": "2026-12-26T10:17:43.136Z",
     "files": {
       "reel.mp4": "1-KtiHT2KNm5OiT0GhN4wXrbgUUnTWbBj",
       "slide-01.jpg": "1aD1nrmV6j2XZIha_YLOfs-GG-DukB2yq",
@@ -451,7 +471,7 @@
       "reel-tiktok": "m7pmdhsmntr2n128qn1s6nv76c",
       "carousel": "2ha95nmm2p3pvf4t073s8dub88"
     },
-    "syncedAt": "2026-12-23T14:11:05.674Z"
+    "syncedAt": "2026-12-26T10:19:04.120Z"
   },
   "postingPlan": "morning",
   "reelSlot": {
@@ -459,7 +479,23 @@
     "plan": "evening"
   },
   "carouselAt": "2026-12-26T12:00",
-  "carouselPosted": {},
+  "carouselPosted": {
+    "instagram": {
+      "at": "2026-12-26T10:18:53.931Z"
+    },
+    "tiktok": {
+      "at": "2026-12-26T10:18:53.931Z"
+    },
+    "youtube": {
+      "at": "2026-12-26T10:18:53.931Z"
+    },
+    "facebook": {
+      "at": "2026-12-26T10:18:53.931Z"
+    },
+    "threads": {
+      "at": "2026-12-26T10:18:53.931Z"
+    }
+  },
   "note": "Reel & carousel dirender ulang; status tetap",
   "youtubeViews": {
     "count": 1173,

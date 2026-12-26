@@ -1,8 +1,8 @@
 {
   "id": "journey-syukur-di-hari-biasa-wio0",
-  "status": "needs_review",
+  "status": "ready",
   "created": "2026-12-25T01:17:35.232Z",
-  "updated": "2026-12-25T10:03:36.540Z",
+  "updated": "2026-12-26T11:01:52.126Z",
   "idea": {
     "theme": "syukur di hari biasa",
     "feeling": "Pulang kerja, buka tudung saji, isinya tempe goreng sama sayur bening lagi. Spontan nyeletuk 'yah, ini lagi, ini lagi', padahal yang masak (istri, ibu, atau ART) dengar dari dapur. Makannya juga sambil manyun.",
@@ -74,9 +74,48 @@
       "time": "2026-12-25T10:03:36.540Z",
       "by": "video-creator",
       "message": "Reel & carousel siap ditonton"
+    },
+    {
+      "time": "2026-12-26T02:02:11.443Z",
+      "by": "pemilik",
+      "message": "Disetujui; tayang di YouTube 2026-12-28 18:00; reels sosmed 2026-12-29 pagi; carousel 2026-12-31 21:30. Diposting manual sesuai jadwal lalu dicentang"
+    },
+    {
+      "time": "2026-12-26T02:02:36.187Z",
+      "by": "youtube",
+      "message": "Diupload otomatis ke YouTube Shorts (Tasnie Journey), terjadwal 2026-12-28T11:00:00.000Z: https://www.youtube.com/shorts/yKIaMB1iDnY"
+    },
+    {
+      "time": "2026-12-26T02:02:56.305Z",
+      "by": "drive",
+      "message": "Diunggah ke Google Drive (10 file)"
+    },
+    {
+      "time": "2026-12-26T02:02:59.356Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
+    },
+    {
+      "time": "2026-12-26T10:18:51.605Z",
+      "by": "drive",
+      "message": "Caption di Google Drive diperbarui"
+    },
+    {
+      "time": "2026-12-26T10:18:53.923Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
+    },
+    {
+      "time": "2026-12-26T11:01:49.796Z",
+      "by": "drive",
+      "message": "Caption di Google Drive diperbarui"
+    },
+    {
+      "time": "2026-12-26T11:01:52.126Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
     }
   ],
-  "note": "Reel & carousel siap ditonton",
   "script": {
     "title": "Syukur di hari biasa: \"Yah, tempe lagi\" dan kisah manna-salwa (QS. Al-Baqarah: 61)",
     "beats": [
@@ -340,5 +379,43 @@
       "slide-08.jpg"
     ],
     "carouselZip": "carousel.zip"
+  },
+  "scheduledFor": "2026-12-28T18:00",
+  "reelSlot": {
+    "date": "2026-12-29",
+    "plan": "morning"
+  },
+  "carouselAt": "2026-12-31T21:30",
+  "posted": {
+    "youtube": {
+      "at": "2026-12-26T02:02:36.187Z",
+      "url": "https://www.youtube.com/shorts/yKIaMB1iDnY"
+    }
+  },
+  "drive": {
+    "folderId": "1l3ZpZH6G6WbZddoToHHkCChq-JGw9MBG",
+    "url": "https://drive.google.com/drive/folders/1l3ZpZH6G6WbZddoToHHkCChq-JGw9MBG",
+    "uploadedAt": "2026-12-26T11:01:49.796Z",
+    "files": {
+      "reel.mp4": "1j-zzNBvtuOUT2aHuk-HjNsTb645IX39d",
+      "slide-01.jpg": "1AACqvjM1jEih1pE0EPM0bLAJAa3YZzzx",
+      "slide-02.jpg": "1n1IjYKrNohkYgHbiZR2ZG2ZNj2tAu8cs",
+      "slide-03.jpg": "1YD1QHWU_uMArAg0FME1HNcEW2SNA_BxQ",
+      "slide-04.jpg": "1TyP_Iy4YwVN02HqVMH8r4U_FZaV5wYsR",
+      "slide-05.jpg": "18Cj6Tu3rIBnVl55nzFcRI_Ikr0pcGXlL",
+      "slide-06.jpg": "1AdqdZ4MmA1rVuh327vwpUpXYmTP9KleL",
+      "slide-07.jpg": "1cpKVBKAvOImUuvwdd9x-0mM5ml7VoEFC",
+      "slide-08.jpg": "1yD1dO4tfKCTntOIvHyzGTl-yS0KeXZSs",
+      "caption.txt": "1yEw3_PsbUoOw86sDlYywWxV0oL9nyHrE"
+    }
+  },
+  "calendar": {
+    "events": {
+      "reel-facebook": "k43tkhevkmgmast7tkhlosr7jg",
+      "reel": "u58v4i7mmujtt48n97tkceum4c",
+      "reel-tiktok": "rtd4c7h4eb5v31pcfn24p62r2c",
+      "carousel": "vhttcj0r8drrhdgl26d9cieevs"
+    },
+    "syncedAt": "2026-12-26T11:01:52.126Z"
   }
 }

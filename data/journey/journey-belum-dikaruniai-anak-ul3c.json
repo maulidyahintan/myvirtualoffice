@@ -1,8 +1,8 @@
 {
   "id": "journey-belum-dikaruniai-anak-ul3c",
-  "status": "ready",
+  "status": "posted",
   "created": "2026-12-20T08:21:37.992Z",
-  "updated": "2026-12-23T15:02:41.268Z",
+  "updated": "2026-12-26T10:20:36.867Z",
   "idea": {
     "theme": "belum dikaruniai anak",
     "feeling": "ada mereka yg tidak diminta tapi dikasih, tapi ada yg meminta dan ingin sekali…",
@@ -143,6 +143,16 @@
     },
     {
       "time": "2026-12-23T13:56:54.238Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 4 acara"
+    },
+    {
+      "time": "2026-12-26T02:58:00.887Z",
+      "by": "spreadsheet",
+      "message": "Centang diperbarui dari Google Spreadsheet"
+    },
+    {
+      "time": "2026-12-26T10:20:36.867Z",
       "by": "kalender",
       "message": "Jadwal posting di Google Kalender: 4 acara"
     }
@@ -443,7 +453,7 @@
       "reel-tiktok": "42536ems2nr3fa9hhgdi7tnsfg",
       "carousel": "htrldoc1vd0ql00ok9danql7bs"
     },
-    "syncedAt": "2026-12-23T13:56:54.238Z"
+    "syncedAt": "2026-12-26T10:20:36.867Z"
   },
   "postingPlan": "evening",
   "reelSlot": {
@@ -451,7 +461,23 @@
     "plan": "morning"
   },
   "carouselAt": "2026-12-25T21:30",
-  "carouselPosted": {},
+  "carouselPosted": {
+    "instagram": {
+      "at": "2026-12-26T02:58:00.887Z"
+    },
+    "tiktok": {
+      "at": "2026-12-26T02:58:00.887Z"
+    },
+    "youtube": {
+      "at": "2026-12-26T02:58:00.887Z"
+    },
+    "facebook": {
+      "at": "2026-12-26T02:58:00.887Z"
+    },
+    "threads": {
+      "at": "2026-12-26T02:58:00.887Z"
+    }
+  },
   "note": "Reel & carousel dirender ulang; status tetap",
   "youtubeViews": {
     "count": 913,

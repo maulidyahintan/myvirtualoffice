@@ -1,0 +1,16 @@
+{
+  "name": "peeking-with-block-on-head",
+  "description": "Mochi mengintip dari balik menara balok warna-warni dengan satu balok kecil bertengger di atas kepalanya, kepalanya dimiringkan pelan sambil ekornya bergoyang, baloknya tetap seimbang.",
+  "characters": [
+    "mochi"
+  ],
+  "scenes": [
+    {
+      "episodeId": "menara-balok-mamas-akhirnya-berdiri-bila-c846",
+      "scene": 2
+    }
+  ],
+  "status": "requested",
+  "created": "2026-12-26T10:28:27.112Z",
+  "updated": "2026-12-26T10:28:27.112Z"
+}

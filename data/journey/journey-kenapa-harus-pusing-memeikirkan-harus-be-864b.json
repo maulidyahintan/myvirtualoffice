@@ -2,7 +2,7 @@
   "id": "journey-kenapa-harus-pusing-memeikirkan-harus-be-864b",
   "status": "posted",
   "created": "2026-12-17T00:45:17.435Z",
-  "updated": "2026-12-23T15:02:41.283Z",
+  "updated": "2026-12-26T10:20:46.499Z",
   "idea": {
     "theme": "kenapa harus pusing memeikirkan harus berbuat apa? bagaimana besok ?",
     "feeling": "kita manusia bingung banget harus bagaimana agar bagaimana, besok gimana nanti bagaimana, semuanya pusing difikirin",
@@ -219,6 +219,11 @@
       "time": "2026-12-20T10:55:49.326Z",
       "by": "spreadsheet",
       "message": "Centang diperbarui dari Google Spreadsheet"
+    },
+    {
+      "time": "2026-12-26T10:20:46.499Z",
+      "by": "kalender",
+      "message": "Jadwal posting di Google Kalender: 2 acara"
     }
   ],
   "script": {
@@ -491,7 +496,7 @@
       "reel": "8tgn3ikdg607fptb75u8mc1np4",
       "carousel": "7o4j5i4ul5br20cn7bct68sko8"
     },
-    "syncedAt": "2026-12-20T09:18:06.342Z"
+    "syncedAt": "2026-12-26T10:20:46.499Z"
   },
   "carouselPosted": {
     "instagram": {

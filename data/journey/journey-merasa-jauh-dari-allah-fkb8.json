@@ -2,7 +2,7 @@
   "id": "journey-merasa-jauh-dari-allah-fkb8",
   "status": "needs_script_approval",
   "created": "2026-12-18T06:14:38.228Z",
-  "updated": "2026-12-22T13:30:12.563Z",
+  "updated": "2026-12-26T02:24:13.891Z",
   "idea": {
     "theme": "merasa jauh dari Allah",
     "feeling": "udah lama banget aku nggak ngaji, shalat cuma biar gugur kewajiban, doa juga hampir nggak pernah. Rasanya aku udah terlalu jauh, malu mau balik lagi ke Allah",
@@ -49,6 +49,11 @@
       "time": "2026-12-22T13:30:12.563Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-26T02:24:13.890Z",
+      "by": "journey-dalil",
+      "message": "Teks Arab & arti dilengkapi: QS. Az-Zumar: 53; HR. Bukhari no. 7405 dan Muslim no. 2675"
     }
   ],
   "note": "Naskah siap diperiksa",
@@ -75,14 +80,16 @@
         "narration": "Allah sendiri memanggil. Wahai hamba-hamba-Ku yang sudah melampaui batas, jangan putus asa dari rahmat Allah. Allah mengampuni semua dosa.",
         "onScreen": "Jangan putus asa dari rahmat Allah",
         "arabic": "قُلْ يَا عِبَادِيَ الَّذِينَ أَسْرَفُوا عَلَىٰ أَنفُسِهِمْ لَا تَقْنَطُوا مِن رَّحْمَةِ اللَّهِ ۚ إِنَّ اللَّهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا ۚ إِنَّهُ هُوَ الْغَفُورُ الرَّحِيمُ",
-        "source": "QS. Az-Zumar: 53"
+        "source": "QS. Az-Zumar: 53",
+        "translation": "Katakanlah (Nabi Muhammad), “Wahai hamba-hamba-Ku yang melampaui batas (dengan menzalimi) dirinya sendiri, janganlah berputus asa dari rahmat Allah. Sesungguhnya Allah mengampuni dosa semuanya. Sesungguhnya Dialah Yang Maha Pengampun lagi Maha Penyayang.”"
       },
       {
         "kind": "verse",
         "narration": "Allah juga berfirman, Aku sesuai prasangka hamba-Ku. Jika ia mendekat sejengkal, Aku mendekat sehasta. Jika ia datang berjalan, Aku datang kepadanya dengan berlari kecil.",
         "onScreen": "Kamu mendekat sejengkal, Allah mendekat sehasta",
         "arabic": "أَنَا عِنْدَ ظَنِّ عَبْدِي بِي ... وَإِنْ تَقَرَّبَ إِلَيَّ بِشِبْرٍ تَقَرَّبْتُ إِلَيْهِ ذِرَاعًا ... وَإِنْ أَتَانِي يَمْشِي أَتَيْتُهُ هَرْوَلَةً",
-        "source": "HR. Bukhari no. 7405 dan Muslim no. 2675"
+        "source": "HR. Bukhari no. 7405 dan Muslim no. 2675",
+        "translation": "Aku sesuai prasangka hamba-Ku kepada-Ku. ... Jika ia mendekat kepada-Ku sejengkal, Aku mendekat kepadanya sehasta. ... Jika ia datang kepada-Ku dengan berjalan, Aku datang kepadanya dengan berlari kecil."
       },
       {
         "kind": "step",

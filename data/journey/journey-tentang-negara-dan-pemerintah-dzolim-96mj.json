@@ -2,7 +2,7 @@
   "id": "journey-tentang-negara-dan-pemerintah-dzolim-96mj",
   "status": "needs_script_approval",
   "created": "2026-12-18T13:09:34.795Z",
-  "updated": "2026-12-22T17:52:40.804Z",
+  "updated": "2026-12-26T02:24:43.307Z",
   "idea": {
     "theme": "tentang negara, dan pemerintah dzolim",
     "feeling": "misal masalahnya orang orang indonesia dan pemerintahannya yg dzolim ini",
@@ -90,6 +90,11 @@
       "time": "2026-12-22T13:40:03.490Z",
       "by": "orchestrator",
       "message": "Naskah siap diperiksa"
+    },
+    {
+      "time": "2026-12-26T02:24:43.306Z",
+      "by": "journey-dalil",
+      "message": "Teks Arab & arti dilengkapi: QS. Al-Balad: 5–7; QS. Al-Balad: 17"
     }
   ],
   "note": "Naskah siap diperiksa",
@@ -111,7 +116,8 @@
         "narration": "Allah bertanya, apakah manusia mengira, tidak ada yang berkuasa atasnya? Apakah manusia mengira, tidak ada yang melihatnya?",
         "onScreen": "Apakah manusia mengira tidak ada yang melihatnya?",
         "arabic": "أَيَحْسَبُ أَن لَّن يَقْدِرَ عَلَيْهِ أَحَدٌ ۝ يَقُولُ أَهْلَكْتُ مَالًا لُّبَدًا ۝ أَيَحْسَبُ أَن لَّمْ يَرَهُ أَحَدٌ",
-        "source": "QS. Al-Balad: 5–7"
+        "source": "QS. Al-Balad: 5–7",
+        "translation": "Apakah dia (manusia) itu mengira bahwa tidak ada seorang pun yang berkuasa atasnya? Dia mengatakan, “Aku telah menghabiskan harta yang banyak.” Apakah dia mengira bahwa tidak ada seorang pun yang melihatnya?"
       },
       {
         "kind": "story",
@@ -128,7 +134,9 @@
         "kind": "step",
         "narration": "Di surat yang sama, Allah memuji orang beriman. Mereka saling mengingatkan untuk sabar dan sayang. Saat mau mengetik makian, tahan dulu. Ajak teman untuk sabar. Allah juga melihat kita. Jadi jangan ikut zalim, walau kecil.",
         "onScreen": "Tahan jempol. Ajak sabar. Jangan ikut zalim, walau kecil.",
-        "source": "QS. Al-Balad: 17"
+        "source": "QS. Al-Balad: 17",
+        "arabic": "ثُمَّ كَانَ مِنَ الَّذِيْنَ اٰمَنُوْا وَتَوَاصَوْا بِالصَّبْرِ وَتَوَاصَوْا بِالْمَرْحَمَةِۗ",
+        "translation": "Kemudian, dia juga termasuk orang-orang yang beriman dan saling berpesan untuk bersabar serta saling berpesan untuk berkasih sayang."
       },
       {
         "kind": "cta",
@@ -178,6 +186,13 @@
         "kind": "body",
         "title": "Ingat ini",
         "body": "Hari ini, kita sering melihatnya pada pejabat yang merasa kebal. Lolos dari hukuman dunia, tapi tidak lolos dari pandangan Allah."
+      },
+      {
+        "kind": "verse",
+        "title": "Bunyi ayatnya",
+        "arabic": "ثُمَّ كَانَ مِنَ الَّذِيْنَ اٰمَنُوْا وَتَوَاصَوْا بِالصَّبْرِ وَتَوَاصَوْا بِالْمَرْحَمَةِۗ",
+        "body": "Kemudian, dia juga termasuk orang-orang yang beriman dan saling berpesan untuk bersabar serta saling berpesan untuk berkasih sayang.",
+        "source": "QS. Al-Balad: 17"
       },
       {
         "kind": "body",
