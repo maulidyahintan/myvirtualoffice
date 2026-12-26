@@ -20,16 +20,14 @@ describe('projectedLongSlots', () => {
   const long = (id: string, over: Partial<P> = {}) => post(id, { format: 'long', scheduledFor: undefined, status: 'needs_review', ...over });
   const slots = (posts: P[], now = '2026-12-22T09:00') => projectedLongSlots(posts, now).map(({ post: p, slot }) => [p.id, slot]);
 
-  it('gives each long video its own day at 16:00: watchable ones first, then those still being made', () => {
+  it('gives each long video its own day at 16:00, oldest first', () => {
     const posts = [
-      long('making', { status: 'rendering', created: '2026-12-20T01:00:00Z' }),
       long('newer', { created: '2026-12-21T02:00:00Z' }),
       long('older', { created: '2026-12-21T01:00:00Z' }),
     ];
     expect(slots(posts)).toEqual([
       ['older', '2026-12-22T16:00'],
       ['newer', '2026-12-23T16:00'],
-      ['making', '2026-12-24T16:00'],
     ]);
   });
 
@@ -38,8 +36,8 @@ describe('projectedLongSlots', () => {
     expect(slots(posts, '2026-12-22T17:00')).toEqual([['waiting', '2026-12-24T16:00']]);
   });
 
-  it('leaves out reels and the long videos that are done or failed', () => {
-    const done = (['ready', 'posted', 'rejected', 'failed'] as const).map((status) => long(status, { status, scheduledFor: '2026-12-01T16:00' }));
+  it('leaves out reels and the long videos not waiting to be approved: still being made, done or failed', () => {
+    const done = (['idea', 'writing', 'needs_script_approval', 'voicing', 'rendering', 'ready', 'posted', 'rejected', 'failed'] as const).map((status) => long(status, { status, scheduledFor: '2026-12-01T16:00' }));
     expect(slots([...done, post('reel', { status: 'needs_review' })])).toEqual([]);
   });
 });

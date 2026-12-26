@@ -24,18 +24,12 @@ export function nextLongVideoSlot(posts: readonly SlottedPost[], nowLocal: strin
   return undefined;
 }
 
-/** A long video in these has its slot already, or will not get one unless the owner acts. */
-const NOT_PROJECTED_STATUSES: readonly JourneyStatus[] = ['ready', 'posted', 'rejected', 'failed'];
-
 /**
- * The slots the long videos not approved yet would get, one a day at JOURNEY_LONG_TIME: the ones waiting to be
- * watched first, then the ones still being made, each oldest first.
+ * The slots the long videos waiting in "Tonton & setujui" would get, one a day at JOURNEY_LONG_TIME, oldest first.
+ * One still being made is not in the schedule yet.
  */
 export function projectedLongSlots<P extends SlottedPost & Pick<JourneyPost, 'created'>>(posts: readonly P[], nowLocal: string): ProjectedSlot<P>[] {
-  const isWaiting = (post: P) => post.status === 'needs_review';
-  const upcoming = posts
-    .filter((p) => isLongJourney(p) && !NOT_PROJECTED_STATUSES.includes(p.status))
-    .sort((a, b) => Number(isWaiting(b)) - Number(isWaiting(a)) || a.created.localeCompare(b.created));
+  const upcoming = posts.filter((p) => isLongJourney(p) && p.status === 'needs_review').sort((a, b) => a.created.localeCompare(b.created));
   const taken: SlottedPost[] = posts.filter((p) => p.status === 'ready' || p.status === 'posted');
   const projected: ProjectedSlot<P>[] = [];
   for (const post of upcoming) {

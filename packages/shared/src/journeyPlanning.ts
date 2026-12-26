@@ -180,6 +180,11 @@ export function shiftMonth(month: string, offset: number): string {
   return date.toISOString().slice(0, 7);
 }
 
+/** The posts that hold their slot: approved or posted. One sent back for a revision keeps its old time but is not scheduled. */
+export function scheduledPosts<P extends Pick<JourneyPost, 'status'>>(posts: readonly P[]): P[] {
+  return posts.filter((p) => p.status === 'ready' || p.status === 'posted');
+}
+
 /** Scheduled posts per local date, earliest first. */
 export function postsByDate<P extends Pick<JourneyPost, 'scheduledFor'>>(posts: readonly P[]): Map<string, P[]> {
   const byDate = new Map<string, P[]>();

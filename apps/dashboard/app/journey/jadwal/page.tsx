@@ -11,6 +11,7 @@ import {
   postsByDate,
   projectedLongSlots,
   projectedSlots,
+  scheduledPosts,
   stockLastsUntil,
   shiftMonth,
   type JourneyPost,
@@ -61,12 +62,8 @@ function chipClass(post: JourneyPost, now: string): string {
   return post.scheduledFor! < now ? 'jadwal-chip saran' : 'jadwal-chip terjadwal';
 }
 
-/** Why a slot is only an estimate: the video waits for the owner, or is still being made. */
-function projectionNote(post: Pick<JourneyPost, 'status'>): string {
-  return post.status === 'needs_review'
-    ? 'Belum disetujui: slot ini perkiraan kalau disetujui sekarang'
-    : 'Masih dibuat: slot ini perkiraan, bisa bergeser sampai videonya disetujui';
-}
+/** Why a slot is only an estimate. */
+const PROJECTION_NOTE = 'Belum disetujui: slot ini perkiraan kalau disetujui sekarang';
 
 export default async function JourneySchedulePage({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
   const sp = await searchParams;
@@ -75,11 +72,11 @@ export default async function JourneySchedulePage({ searchParams }: { searchPara
   const today = now.slice(0, 10);
   const month = typeof sp.bulan === 'string' && MONTH_PATTERN.test(sp.bulan) ? sp.bulan : today.slice(0, 7);
   const posts = listJourneyPosts().filter((p) => p.status !== 'rejected');
-  const byDate = postsByDate(posts);
+  const byDate = postsByDate(scheduledPosts(posts));
   const unscheduled = posts.filter((p) => p.status === 'ready' && !p.scheduledFor);
   const late = posts.filter((p) => p.status === 'ready' && p.scheduledFor && p.scheduledFor < now);
   const times = journeyPostTimes(cfg.journeySchedule?.times);
-  // reels waiting in "Tonton & setujui", placed where they would go if approved now: shows how far the stock reaches
+  // only what waits in "Tonton & setujui" is projected, placed where they would go if approved now: shows how far the stock reaches
   const projected = projectedSlots(posts, times, now);
   // the stock counts reels only; the long videos have their own daily slot
   const projectedLong = projectedLongSlots(posts, now);
@@ -148,7 +145,7 @@ export default async function JourneySchedulePage({ searchParams }: { searchPara
               <i className="saran" /> Lewat jadwal, belum lengkap
             </span>
             <span>
-              <i className="perkiraan" /> Belum disetujui (perkiraan slot; video panjang pukul {JOURNEY_LONG_TIME.replace(':', '.')})
+              <i className="perkiraan" /> Menunggu ditonton &amp; disetujui (perkiraan slot; video panjang pukul {JOURNEY_LONG_TIME.replace(':', '.')})
             </span>
           </div>
         </div>
@@ -176,7 +173,7 @@ export default async function JourneySchedulePage({ searchParams }: { searchPara
                     </Link>
                   ))}
                   {(projectedByDate.get(date) ?? []).map(({ post, scheduledFor }) => (
-                    <Link key={post.id} href={`/journey/${post.id}`} className="jadwal-chip perkiraan" title={projectionNote(post)}>
+                    <Link key={post.id} href={`/journey/${post.id}`} className="jadwal-chip perkiraan" title={PROJECTION_NOTE}>
                       <span className="jadwal-jam">{scheduledFor.slice(11, 16)} · perkiraan{isLongJourney(post) ? ' · 🎬 panjang' : ''}</span>
                       <span className="jadwal-judul">{postLabel(post)}</span>
                     </Link>

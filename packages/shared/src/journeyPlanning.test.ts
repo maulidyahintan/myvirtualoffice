@@ -241,6 +241,13 @@ describe('projectedSlots', () => {
   });
 });
 
+describe('scheduledPosts', () => {
+  it('keeps only approved and posted posts, not one being revised with its old time', () => {
+    const posts = (['ready', 'posted', 'needs_review', 'writing', 'failed'] as const).map((status) => ({ status }));
+    expect(planning.scheduledPosts(posts).map((p) => p.status)).toEqual(['ready', 'posted']);
+  });
+});
+
 describe('stockLastsUntil', () => {
   it('gives the last day ahead with a post', () => {
     expect(planning.stockLastsUntil(['2026-12-18T11:00', '2026-12-21T16:00', undefined, '2026-12-20T11:00'], '2026-12-19T09:00')).toBe('2026-12-21');
